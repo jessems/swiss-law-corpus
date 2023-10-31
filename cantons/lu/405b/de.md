@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405b"
 title: "Verordnung über die Übertrittsverfahren in der Volksschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405b/versions/3422/show_as_json"
+version: "2023-11-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405b/versions/4132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11633"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Übertrittsverfahren in der Volksschule
 
-vom 15.05.2007 (Stand 01.08.2019)
+vom 15.05.2007 (Stand 01.11.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>1</sup> Können sich die Klassenlehrperson und die Erziehungsberechtigten oder die Lernenden nicht einigen, ist ein weiteres Gespräch durchzuführen. Zu diesem Gespräch können sowohl von der Klassenlehrperson als auch von den Erziehungsberechtigten beratende Personen beigezogen werden. Diese sind den Gesprächspartnern frühzeitig bekannt zu geben. Im Fall einer Einigung wird § 8 angewendet.
 
-<sup>2</sup> Kommt bei diesem Gespräch keine Einigung zustande, wird dies im Übertrittsdossier festgehalten. Die Klassenlehrperson übergibt den Erziehungsberechtigten das Übertrittsdossier und das Fremdbeurteilungsdokument und beim Übertritt in das Kurzzeitgymnasium zusätzlich das Selbstbeurteilungsdokument und den Bogen zur Darstellung der Überlegungen zur Laufbahnwahl. Die Erziehungsberechtigten können der Schulleitung jener Schule, der sie die Lernende oder den Lernenden zuweisen möchten, innerhalb von zehn Tagen die Aufnahme beantragen. \*
+<sup>2</sup> Kommt bei diesem Gespräch keine Einigung zustande, wird dies im Übertrittsdossier festgehalten. Die Klassenlehrperson übergibt den Erziehungsberechtigten das Übertrittsdossier und beim Übertritt in das Kurzzeitgymnasium zusätzlich den Bogen zur Darstellung der Überlegungen zur Laufbahnwahl. Die Erziehungsberechtigten können der Schulleitung jener Schule, der sie die Lernende oder den Lernenden zuweisen möchten, innerhalb von zehn Tagen die Aufnahme beantragen. \*
 
 <sup>3</sup> Über die Aufnahme entscheidet die Schulleitung, an die der Antrag gestellt wird, nach Anhörung der Klassenlehrperson und der Erziehungsberechtigten.
 
@@ -132,9 +132,9 @@ beschliesst:
 <sup>2</sup> Für den Übertrittsentscheid sind zu berücksichtigen: \*
 
 - a. \* die Zeugnisnoten in den Fächern Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft während des 1. und 2. Semesters der 5. Klasse sowie des 1. Semesters der 6. Klasse,
-- b. \* die Einschätzung der fachlichen Kompetenzen der oder des Lernenden, welche durch die Klassenlehrperson im Fremdbeurteilungsdokument festgehalten wird,
-- c. \* die Einschätzung der überfachlichen Kompetenzen der oder des Lernenden, welche durch die Klassenlehrperson nach Einbezug der Erziehungsberechtigten im Fremdbeurteilungsdokument festgehalten wird,
-- c<sup>bis</sup>. \* die aus dem Fremdbeurteilungsdokument ersichtliche Entwicklung der fachlichen und überfachlichen Kompetenzen der oder des Lernenden sowie die künftige Entwicklung der oder des Lernenden, wie sie durch die Erziehungsberechtigten und die Klassenlehrperson begründet eingeschätzt wird,
+- b. \* …
+- c. \* die Beurteilung des Lern- und Arbeitsverhaltens sowie des Sozialverhaltens im Zeugnis des 1. und 2. Semesters der 5. Klasse sowie des 1. Semesters der 6. Klasse und die Einschätzung der zusätzlichen überfachlichen Kompetenzen im Übertrittsdossier durch die Klassenlehrperson,
+- c<sup>bis</sup>. \* die Entwicklung der fachlichen und überfachlichen Kompetenzen der oder des Lernenden sowie die künftige Entwicklung der oder des Lernenden, wie sie durch die Klassenlehrperson begründet eingeschätzt werden,
 - d. die Zeugnisnoten der übrigen Fächer des 1. und 2. Semesters der 5. Klasse sowie des 1. Semesters der 6. Klasse.
 
 <sup>3</sup> Bei Lernenden mit individuell reduzierten Lernzielen wird anstelle der Zeugnisnote der Lernbericht berücksichtigt. \*
@@ -174,19 +174,7 @@ beschliesst:
 - c. \* Gesprächsvorbereitungshilfe für die Erziehungsberechtigten,
 - d. \* Anforderungsprofile der drei Niveaus der Sekundarschule und des Langzeitgymnasiums.
 
-###### § 17 Beurteilung der Lernenden
-
-<sup>1</sup> Während des Übertrittsverfahrens werden festgehalten:
-
-- a. halbjährlich die fachlichen Leistungen in den Zeugnisnoten und
-- b. \* für die Beurteilungsgespräche im 2. Semester der 5. Klasse und nach dem 1. Semester der 6. Klasse die Leistungen in den fachlichen und den überfachlichen Kompetenzen.
-- c. \* …
-
-<sup>2</sup> … \*
-
-<sup>3</sup> Die Einschätzung der Leistungen der oder des Lernenden in den fachlichen Kompetenzen, welche gegen Ende der 5. Klasse und nach dem 1. Semester der 6. Klasse im Fremdbeurteilungsdokument vorzunehmen ist, gründet auf Beobachtungen der Klassenlehrperson oder der entsprechenden Fachlehrperson und auf von ihnen beurteilten Leistungen. \*
-
-<sup>4</sup> Die Einschätzung der Leistungen in den überfachlichen Kompetenzen, welche gegen Ende der 5. Klasse und nach dem 1. Semester der 6. Klasse im Fremdbeurteilungsdokument vorzunehmen ist, gründet auf Beobachtungen der Klassenlehrperson und auf Feststellungen der Erziehungsberechtigten, die von Klassenlehrperson und Erziehungsberechtigten gemeinsam als richtig erachtet werden; nicht übereinstimmende Beurteilungen sind im Fremdbeurteilungsdokument festzuhalten. \*
+###### § 17 \* …
 
 ###### § 18 Ausserordentliche Übertritte
 
@@ -219,11 +207,11 @@ beschliesst:
 <sup>2</sup> Grundlagen für den Übertrittsentscheid sind: \*
 
 - a. \* die Leistungen der Lernenden in den Niveaufächern (Deutsch, Mathematik, Französisch, Englisch) sowie im Fach Natur und Technik,
-- b. \* die erworbenen fachlichen Kompetenzen gemäss der Selbstbeurteilung durch die Lernende oder den Lernenden und der Fremdbeurteilung durch die Lehrpersonen mit Hilfe des Selbstbeurteilungsdokumentes und des Fremdbeurteilungsdokumentes,
-- c. \* die Selbstbeurteilung der Lernenden bezüglich der im Selbstbeurteilungsdokument aufgeführten überfachlichen Kompetenzen und die entsprechende Fremdbeurteilung durch die Lehrpersonen,
+- b. \* …
+- c. \* die Beurteilung des Lern- und Arbeitsverhaltens sowie des Sozialverhaltens im Zeugnis und die Einschätzung der zusätzlichen überfachlichen Kompetenzen im Übertrittsdossier durch die Klassenlehrperson,
 - d. die Leistungsentwicklung, die Überlegungen der Lernenden zur Laufbahnwahl und das Gespräch zwischen den am Entscheid beteiligten Personen.
 
-<sup>3</sup> Für den Übertritt nach der 2. Klasse der Sekundarschule sind als Leistungen gemäss Absatz 2a diejenigen des 1. Semesters der 2. Klasse massgebend, für den Übertritt nach der 3. Klasse die Leistungen des 1. Semesters der 3. Klasse. \*
+<sup>3</sup> Für den Übertritt nach der 2. Klasse der Sekundarschule sind als Leistungen gemäss Absatz 2a und 2c diejenigen des 1. Semesters der 2. Klasse massgebend, für den Übertritt nach der 3. Klasse die Leistungen des 1. Semesters der 3. Klasse. \*
 
 ###### § 23a \* Richtwerte für den Übertritt
 
@@ -246,17 +234,7 @@ beschliesst:
 
 <sup>4</sup> Auf dem Bogen zur Darstellung der Überlegungen zur Laufbahnwahl erläutern die Lernenden ihre Motive für die gewünschte Laufbahn, stellen zuvor geprüfte und verworfene andere Ausbildungsmöglichkeiten dar und nennen mögliche Alternativen zur gewünschten Laufbahn.
 
-###### § 25 Beurteilung der Lernenden
-
-<sup>1</sup> Für den Übertritt nach der 2. Klasse der Sekundarschule werden am Ende des 1. Semesters der 2. Klasse die fachlichen Leistungen in den Zeugnisnoten sowie die Selbst- und die Fremdbeurteilung der Lernenden im Selbstbeurteilungsdokument und im Fremdbeurteilungsdokument festgehalten. Für den Übertritt nach der 3. Klasse werden die Leistungen und Beurteilungen am Ende des 1. Semesters der 3. Klasse erfasst. \*
-
-<sup>2</sup> Die Zeugnisnoten ergeben sich aus der Bewertung mehrerer verschiedenartiger Leistungen der Lernenden, welche auf die vom Lehrplan vorgegebenen Kompetenzen ausgerichtet sind. \*
-
-<sup>3</sup> Die Selbstbeurteilung gründet auf Lernprozessen und Lernergebnissen der Lernenden, die mit den zuständigen Lehrpersonen immer wieder besprochen werden.
-
-<sup>4</sup> Die Fremdbeurteilung der Lernenden durch die Lehrpersonen gründet auf den beobachteten Lernprozessen und den festgestellten Lernergebnissen, welche die Lehrpersonen mit den Lernenden besprochen haben.
-
-<sup>5</sup> Nach dem 1. Semester der 2. beziehungsweise der 3. Klasse halten die Lernenden ihre Überlegungen zur Laufbahnwahl schriftlich fest.
+###### § 25 \* …
 
 ###### § 26 \* Wiederholung des Übertrittsverfahrens
 
@@ -343,6 +321,7 @@ G 2007 69
 | § 8 Abs. 1 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
 | § 8 Abs. 4 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 9 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
+| § 9 Abs. 2 | 26.09.2023 | 01.11.2023 | geändert | G 2023-083 |
 | § 10 Abs. 1 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 11 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 11 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
@@ -356,8 +335,11 @@ G 2007 69
 | § 15 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 15 Abs. 2, a. | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 15 Abs. 2, b. | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
+| § 15 Abs. 2, b. | 26.09.2023 | 01.11.2023 | aufgehoben | G 2023-083 |
 | § 15 Abs. 2, c. | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
+| § 15 Abs. 2, c. | 26.09.2023 | 01.11.2023 | geändert | G 2023-083 |
 | § 15 Abs. 2, c<sup>bis</sup>. | 23.08.2016 | 01.08.2017 | eingefügt | G 2016-35 |
+| § 15 Abs. 2, c<sup>bis</sup>. | 26.09.2023 | 01.11.2023 | geändert | G 2023-083 |
 | § 15 Abs. 3 | 12.04.2011 | 01.08.2011 | eingefügt | G 2011 135 |
 | § 15a | 07.06.2011 | 01.08.2012 | eingefügt | G 2011 174 |
 | § 15a Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
@@ -369,6 +351,7 @@ G 2007 69
 | § 16 Abs. 1, b. | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-35 |
 | § 16 Abs. 1, c. | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 16 Abs. 1, d. | 23.08.2016 | 01.08.2017 | eingefügt | G 2016-35 |
+| § 17 | 26.09.2023 | 01.11.2023 | aufgehoben | G 2023-083 |
 | § 17 Abs. 1, b. | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 17 Abs. 1, c. | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-35 |
 | § 17 Abs. 2 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-35 |
@@ -384,8 +367,11 @@ G 2007 69
 | § 23 Abs. 2, a. | 06.03.2012 | 01.08.2012 | geändert | G 2012 78 |
 | § 23 Abs. 2, a. | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 23 Abs. 2, b. | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
+| § 23 Abs. 2, b. | 26.09.2023 | 01.11.2023 | aufgehoben | G 2023-083 |
 | § 23 Abs. 2, c. | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
+| § 23 Abs. 2, c. | 26.09.2023 | 01.11.2023 | geändert | G 2023-083 |
 | § 23 Abs. 3 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
+| § 23 Abs. 3 | 26.09.2023 | 01.11.2023 | geändert | G 2023-083 |
 | § 23a | 06.03.2012 | 01.08.2012 | geändert | G 2012 78 |
 | § 23a Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 24 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
@@ -393,6 +379,7 @@ G 2007 69
 | § 24 Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 24 Abs. 3, a. | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-35 |
 | § 24 Abs. 3, b. | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-35 |
+| § 25 | 26.09.2023 | 01.11.2023 | aufgehoben | G 2023-083 |
 | § 25 Abs. 1 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 25 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 25 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
@@ -498,6 +485,15 @@ G 2007 69
 | 11.06.2019 | 01.08.2019 | § 6 Abs. 2 | geändert | G 2019-021 |
 | 11.06.2019 | 01.08.2019 | § 8 Abs. 1 | geändert | G 2019-021 |
 | 11.06.2019 | 01.08.2019 | § 13 Abs. 1 | geändert | G 2019-021 |
+| 26.09.2023 | 01.11.2023 | § 9 Abs. 2 | geändert | G 2023-083 |
+| 26.09.2023 | 01.11.2023 | § 15 Abs. 2, b. | aufgehoben | G 2023-083 |
+| 26.09.2023 | 01.11.2023 | § 15 Abs. 2, c. | geändert | G 2023-083 |
+| 26.09.2023 | 01.11.2023 | § 15 Abs. 2, c<sup>bis</sup>. | geändert | G 2023-083 |
+| 26.09.2023 | 01.11.2023 | § 17 | aufgehoben | G 2023-083 |
+| 26.09.2023 | 01.11.2023 | § 23 Abs. 2, b. | aufgehoben | G 2023-083 |
+| 26.09.2023 | 01.11.2023 | § 23 Abs. 2, c. | geändert | G 2023-083 |
+| 26.09.2023 | 01.11.2023 | § 23 Abs. 3 | geändert | G 2023-083 |
+| 26.09.2023 | 01.11.2023 | § 25 | aufgehoben | G 2023-083 |
 
 [^1]: SRL Nr. 400a
 [^2]: Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 383), wurde die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
