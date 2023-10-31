@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.211"
 title: "Verordnung über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207517/de"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/232667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33505"
 format: "pdf"
 ---
@@ -14,48 +14,9 @@ format: "pdf"
 Verordnung
 über die Gewährleistung der öffentlichen Sicherheit
 (Polizeiverordnung, PolV)
-Vom 26. Mai 2021 (Stand 1. Juli 2021)
+Vom 26. Mai 2021 (Stand 1. November 2023)
 
-Der Regierungsrat,
-gestützt auf § 91 Abs. 2bis lit. a der Kantonsverfassung, Art. 38 des Bundesgesetzes
-über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni
-1997 1), Art. 42 Abs. 2 und 44 des Bundesgesetzes über explosionsgefährliche Stoffe
-(Sprengstoffgesetz, SprstG) vom 25. März 1977 2), § 12 Abs. 2 des Gesetzes über die
-Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
-24. Oktober 2006 3), § 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts
-(Personalgesetz, PersG) vom 16. Mai 2000 4), § 30 Abs. 2 des Einführungsgesetzes
-zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010 5), § 7a des
-Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG)
-vom 6. Dezember 2005 6), § 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 7), § 8 Abs. 1 des
-Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 8), § 9
-Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom
-30. November 1999 9), die §§ 25 Abs. 3 und 26 Abs. 2 des Dekrets über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987 10) und § 2
-Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 11),
-beschliesst:
-
-1)
-
-SR 514.54
-SR 941.41
-3)
-SAR 150.700
-4)
-SAR 165.100
-5)
-SAR 251.200
-6)
-SAR 531.200
-7)
-SAR 533.100
-8)
-SAR 991.100
-9)
-SAR 165.130
-10)
-SAR 221.150
-11)
-SAR 661.110
-2)
+Der Regierungsrat des Kantons Aargau,
 
 * Änderungstabellen am Schluss des Erlasses
 2021/07-12
@@ -63,6 +24,22 @@ SAR 661.110
 1
 
 531.211
+gestützt auf § 91 Abs. 2bis lit. a der Kantonsverfassung, Art. 38 des Bundesgesetzes
+über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni
+1997 1), Art. 42 Abs. 2 und 44 des Bundesgesetzes über explosionsgefährliche Stoffe
+(Sprengstoffgesetz, SprstG) vom 25. März 1977 2), Art. 8 des Bundesgesetzes über
+den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (NISSG)
+vom 16. Juni 2017 3), § 12 Abs. 2 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 4),
+§ 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz,
+PersG) vom 16. Mai 2000 5), § 30 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010 6), § 7a des Gesetzes über
+die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 7), § 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich
+von Sportveranstaltungen vom 15. November 2007 8), § 8 Abs. 1 des Gesetzes über
+den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 9), § 9 Abs. 2 des Dekrets
+über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 10),
+die §§ 25 Abs. 3 und 26 Abs. 2 des Dekrets über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987 11) und § 2 Abs. 1 des Dekrets über die
+durch den Staat zu beziehenden Gebühren vom 23. November 1977 12), *
+beschliesst:
+
 1. Allgemeines
 § 1
 Geltungsbereich
@@ -71,7 +48,38 @@ Geltungsbereich
 Begriffe
 1 Als Angehörige der Kantonspolizei beziehungsweise der Polizeikräfte der Gemeinden gelten neben den Polizistinnen und Polizisten gemäss Absatz 2 auch die weiteren
 Mitarbeitenden der jeweiligen Polizeikorps.
-2 Als Polizistinnen und Polizisten der Kantonspolizei beziehungsweise der Polizeikräfte der Gemeinden gelten die gemäss § 3 in Pflicht genommenen Mitarbeitenden der jeweiligen Polizeikorps.
+1)
+
+SR 514.54
+SR 941.41
+3)
+SR 814.71
+4)
+SAR 150.700
+5)
+SAR 165.100
+6)
+SAR 251.200
+7)
+SAR 531.200
+8)
+SAR 533.100
+9)
+SAR 991.100
+10)
+SAR 165.130
+11)
+SAR 221.150
+12)
+SAR 661.110
+2)
+
+2
+
+531.211
+2 Als Polizistinnen und Polizisten der Kantonspolizei beziehungsweise der Polizei-
+
+kräfte der Gemeinden gelten die gemäss § 3 in Pflicht genommenen Mitarbeitenden der jeweiligen Polizeikorps.
 § 3
 Inpflichtnahme
 1 Polizistinnen und Polizisten der Kantonspolizei werden von der Vorsteherin oder
@@ -93,10 +101,6 @@ sein könnten.
 Polizeikommandantin / Polizeikommandant
 1 Die Polizeikommandantin oder der Polizeikommandant leitet als Abteilungschefin
 oder als Abteilungschef des DVI die Kantonspolizei und erlässt die für den Dienstbetrieb nötigen Weisungen.
-
-2
-
-531.211
 § 6
 Zwangsmassnahmen
 1 Zwangsmassnahmen gemäss § 30 EG StPO und polizeiliche Massnahmen gemäss
@@ -108,6 +112,9 @@ Zuteilung und Versetzung
 2 Die Angehörigen der Kantonspolizei sind vorgängig anzuhören. Ihre persönlichen
 Bedürfnisse sind angemessen zu berücksichtigen.
 
+3
+
+531.211
 2.2. Rechte und Pflichten
 § 8
 Treuepflicht
@@ -133,12 +140,7 @@ Dienstgradanstiegssperre oder Dienstgradrückstufung.
 § 11
 Aufenthalt bei Pikettdienst
 1 Die Angehörigen der Kantonspolizei im Pikettdienst müssen sich an einem Ort aufhalten, von dem aus der Arbeitsort innert 30 Minuten erreicht werden kann.
-
-3
-
-531.211
 2 In begründeten Fällen kann die Polizeikommandantin oder der Polizeikommandant
-
 Ausnahmen bewilligen.
 § 12
 Pensionierung
@@ -147,6 +149,9 @@ behalten. Die Dienstwaffe kann ihnen leihweise überlassen werden.
 2 Es ist Polizistinnen und Polizisten untersagt, die Dienstwaffe Drittpersonen zu überlassen. Handeln sie diesem Verbot zuwider, wird die Dienstwaffe eingezogen.
 3 Nach dem Tod ehemaliger Polizistinnen und Polizisten haben die Erben die Dienstwaffe umgehend der Kantonspolizei zurückzugeben.
 
+4
+
+531.211
 2.3. Dienstgrade und Lohneinstufung
 § 13
 Dienstgrad und Lohneinstufung
@@ -156,9 +161,6 @@ getrennt.
 § 14
 Bezeichnung der Dienstgrade
 1 Es bestehen folgende Dienstgrade:
-
-4
-
 Dienstgrad
 
 Abkürzung
@@ -179,10 +181,7 @@ Wachtmeister
 
 Wm
 
-Wachtmeister mit besonderen Aufgaben
-
-Wm mbA
-
+Wachtmeister mit besonderen Aufgaben Wm mbA
 Wachtmeister mit besonderer Verantwortung
 
 Wm mbV
@@ -207,11 +206,6 @@ Hauptmann
 
 Hptm
 
-531.211
-Dienstgrad
-
-Abkürzung
-
 Major
 
 Maj
@@ -224,9 +218,15 @@ Oberst
 
 Oberst
 
+5
+
+531.211
 § 15
 Dienstgrad und Funktion
 1 Die Dienstgrade werden den Funktionen wie folgt zugeordnet:
+
+6
+
 Dienstgrad
 
 Funktion
@@ -277,13 +277,6 @@ Einsatzleiter/-in 1 Mobile Polizei
 Dienstchef/-in-Stellvertreter/-in
 Dienstchef/-in 2-Stellvertreter/-in
 
-5
-
-531.211
-Dienstgrad
-
-Funktion
-
 Adj
 
 Dienstchef/-in
@@ -303,6 +296,11 @@ Abteilungschef/-in-Stellvertreter/-in
 Hptm
 
 Abteilungschef/-in
+
+531.211
+Dienstgrad
+
+Funktion
 
 Maj
 
@@ -341,11 +339,7 @@ zum Wm mbA bei langjährigen Wm mit konstant sehr guter Mitarbeitendenbeurteilun
 c)
 innerhalb der Offiziersdienstgrade nach mindestens drei Jahren in der aktuellen
 Einstufung und sehr guter Mitarbeitendenbeurteilung.
-6
-
-531.211
 2 Der Dienstgradanstieg erfolgt unabhängig vom Beschäftigungsgrad.
-
 § 18
 Dienstgradeinstufung und Dienstgradanstieg; Zuständigkeit
 1 Die Dienstgradeinstufung und der Dienstgradanstieg werden wie folgt festgelegt:
@@ -356,7 +350,12 @@ Funktionen mit Offiziersdienstgrad durch die Vorsteherin oder den Vorsteher
 DVI,
 c)
 Polizeikommandantin oder Polizeikommandant durch den Regierungsrat.
+
+7
+
+531.211
 2 Die zuständige Person beziehungsweise Behörde gemäss Absatz 1 entscheidet nach
+
 Massgabe der betrieblichen Bedürfnisse und Eignung der betroffenen Person auch
 über Ausnahmen zu den §§ 15–17.
 § 19
@@ -377,10 +376,6 @@ ist unter Vorbehalt von Absatz 2 das kantonale Personalrecht anwendbar.
 2 Auslagen der verdeckten Ermittlerinnen und Ermittler sowie deren Führungspersonen, die durch die im Personalrecht vorgesehenen Vergütungen nicht gedeckt sind,
 werden entschädigt, wenn sie für das rollenadäquate Verhalten der verdeckten Ermittlerinnen und Ermittler erforderlich sind. Die Auslagen sind zu begründen und nach
 Möglichkeit zu belegen.
-
-7
-
-531.211
 § 21
 Optisch-elektronische Überwachung
 1 Überwacht die Kantonspolizei öffentlich zugängliche Räume gemäss § 36a PolG mit
@@ -397,7 +392,13 @@ e)
 Festlegung, ob die Daten gespeichert werden und allenfalls wie lange.
 2 Die erhobenen Daten dürfen nur für den vorgesehenen Zweck verwendet werden.
 Die Kantonspolizei hat die Datensicherheit zu gewährleisten.
-3 Die Anordnung einer optisch-elektronischen Überwachung ist sowohl vor Ort gemäss § 36a Abs. 4 PolG als auch durch Allgemeinverfügung gemäss § 26 Abs. 2 lit. c
+
+8
+
+531.211
+3 Die Anordnung einer optisch-elektronischen Überwachung ist sowohl vor Ort ge-
+
+mäss § 36a Abs. 4 PolG als auch durch Allgemeinverfügung gemäss § 26 Abs. 2 lit. c
 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
 VRPG) vom 4. Dezember 2007 1) öffentlich bekannt zu machen.
 4 Die Kantonspolizei bringt Allgemeinverfügungen gemäss Absatz 3 den Standortgemeinden der optisch-elektronischen Anlagen sowie den örtlich zuständigen Chefinnen
@@ -428,30 +429,27 @@ j)
 Datenabgleich gemäss § 36b Abs. 4 PolG,
 k)
 Meldeauflage gemäss § 46d PolG.
-
-1)
-
-8
-
-SAR 271.200
-
-531.211
 2 Die Berichterstattung muss folgende Angaben enthalten:
-
 a)
-b)
-c)
-d)
-e)
-
 Anzahl der angeordneten Massnahmen gemäss Absatz 1,
+b)
 Anzahl der gegen die Massnahmen gemäss Absatz 1 erhobenen Beschwerden,
+c)
 Anzahl der im Beschwerdeverfahren erfolgten Gutheissungen,
+d)
 Dauer der angeordneten Massnahmen gemäss Absatz 1 lit. c, d und k,
+e)
 Anzahl Strafverfahren, die aufgrund der Erkenntnisse aus angeordneten Massnahmen gemäss Absatz 1 lit. e–h eröffnet worden sind.
 3 Der Bericht ist auch der Kommission für öffentliche Sicherheit des Grossen Rats
 und der Oberstaatsanwaltschaft zur Kenntnis zu bringen.
 
+1)
+
+SAR 271.200
+
+9
+
+531.211
 3.2. Polizeilicher Zwang
 § 23
 Tragen von Waffen
@@ -484,12 +482,7 @@ g)
 Lehrpersonen,
 h)
 ehemalige Mitglieder und Mitarbeitende gemäss Literae a–g, soweit die Bedrohungssituation einen konkreten Bezug zur früheren Tätigkeit aufweist.
-
-9
-
-531.211
 2 Die Kantonspolizei kann im Rahmen der verfügbaren Kapazitäten auch gegenüber
-
 folgenden Zielgruppen beratende und präventive Dienstleistungen erbringen:
 a)
 Organe und Personal der vom Kanton beherrschten Aktiengesellschaften,
@@ -501,7 +494,18 @@ die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präv
 d)
 Organe und Personal der Beratungsstellen gemäss § 2 der Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten (VOH) vom 27. April
 2011 2).
-3 Die beratenden Dienstleistungen sind für alle Zielgruppen gemäss Absatz 1 unentgeltlich. Präventive Dienstleistungen sind für alle Zielgruppen gemäss Absatz 1 unentgeltlich, ausgenommen für die kommunalen und regionalen Behördenmitglieder
+1)
+2)
+
+10
+
+SAR 851.200
+SAR 255.113
+
+531.211
+3 Die beratenden Dienstleistungen sind für alle Zielgruppen gemäss Absatz 1 unent-
+
+geltlich. Präventive Dienstleistungen sind für alle Zielgruppen gemäss Absatz 1 unentgeltlich, ausgenommen für die kommunalen und regionalen Behördenmitglieder
 und Mitarbeitenden. Diese haben die damit verbundenen Kosten zu übernehmen.
 4 Die Zielgruppen gemäss Absatz 2 haben die mit den beratenden und präventiven
 Dienstleistungen verbundenen Kosten zu übernehmen.
@@ -520,19 +524,10 @@ oder mit zusätzlichen Auflagen verbunden werden.
 Gesuchsfristen
 1 Bewilligungsgesuche für mehrere Spiele während einer bestimmten Zeitspanne sind
 drei Monate vor Durchführung des ersten Spiels zu stellen.
-2 Bewilligungsgesuche für ein einzelnes Spiel sind 20 Tage im Voraus zu stellen.
+2
+Bewilligungsgesuche für ein einzelnes Spiel sind 20 Tage im Voraus zu stellen.
 3 In begründeten Fällen kann die Kantonspolizei die Fristen gemäss den Absätzen 1
 und 2 verkürzen.
-
-1)
-2)
-
-10
-
-SAR 851.200
-SAR 255.113
-
-531.211
 § 28
 Bewilligungspflichterklärung
 1 Bewilligungspflichterklärungen gemäss Art. 3a Abs. 1 Satz 2 des Konkordats über
@@ -546,6 +541,9 @@ Anhörung der Gemeinden
 an.
 2 In begründeten Fällen kann auf diese Anhörung ausnahmsweise verzichtet werden.
 
+11
+
+531.211
 5. Waffengesetzgebung des Bundes
 § 30
 Zuständigkeit
@@ -568,20 +566,13 @@ des Waffenerwerbsscheins.
 Waffentragbewilligung
 a) Bedürfnisnachweis
 1 Das Bedürfnis zum Waffentragen gemäss Art. 27 Abs. 2 lit. b WG kann insbesondere bei Personen gegeben sein, die aufgrund ihrer beruflichen Stellung einer tatsächlichen Gefährdung ausgesetzt sind.
-
-11
-
-531.211
 2 Dazu gehören namentlich Personen, die
-
 a)
-b)
-c)
-
 im Sicherheitsdienst tätig sind,
+b)
 im Schmuck- oder Pelzwarenhandel tätig sind,
+c)
 Geld- und Wertsachentransporte begleiten.
-
 § 35
 b) Prüfung
 1 Zur Prüfung für die Waffentragbewilligung wird zugelassen, wer die Voraussetzungen gemäss Art. 27 Abs. 2 lit. a und b WG erfüllt.
@@ -590,6 +581,10 @@ c) Erteilung und Entzug
 1 Die Kantonspolizei entscheidet über die Erteilung der Waffentragbewilligung, nachdem die gesuchstellende Person den Nachweis über die bestandene Prüfung erbracht
 hat.
 2 Sie entscheidet zudem über den Entzug dieser Bewilligung.
+
+12
+
+531.211
 § 37
 
 Waffenhandelsbewilligung
@@ -612,10 +607,6 @@ Gesuch der Zentralstelle des Bundes gemäss Art. 31c WG zur Stellungnahme.
 b) Europäischer Feuerwaffenpass
 1 Die Kantonspolizei entscheidet über die Erteilung, die Verlängerung und den Entzug
 des Europäischen Feuerwaffenpasses gemäss Art. 25b WG.
-
-12
-
-531.211
 § 41
 Vermitteln
 1 Die Kantonspolizei kann das Vermitteln einer Waffe oder von Waffenzubehör gemäss Art. 5 Abs. 1 und 2 WG in begründeten Fällen bewilligen, insbesondere bei der
@@ -629,10 +620,19 @@ Zuständigkeit
 Sprengmittelbehälter gemäss den Schutz- und Sicherheitsvorschriften des Bundesrechts sind dem kantonalen Amt für Wirtschaft und Arbeit (AWA) zur Genehmigung
 vorzulegen.
 3 Die bau- und feuerpolizeilichen Vorschriften bleiben vorbehalten.
+
+13
+
+531.211
 § 43
 Kantonale Einschränkungen
 1 Die Kantonspolizei kann den Detailhandel mit pyrotechnischen Gegenständen zu
 Vergnügungszwecken zeitlich auf bestimmte Anlässe beschränken, an weitere Bedingungen knüpfen und den Verkauf bestimmter Feuerwerkskörper verbieten.
+
+6bis Bundesgesetzgebung nichtionisierende Strahlung *
+§ 43bis * Vollzug Bundesgesetzgebung nichtionisierende Strahlung durch Kantonspolizei
+1 Die Kantonspolizei vollzieht die gemäss Art. 8 NISSG vorgesehenen kantonalen
+Aufgaben betreffend Laserpointer und erlässt die erforderlichen Massnahmen.
 
 7. Datenschutz
 7.1. Allgemeines
@@ -655,12 +655,7 @@ der Dokumentation des polizeilichen Handelns.
 b) Zugriff
 1 Die Angehörigen der Kantonspolizei und der Polizeikräfte der Gemeinden haben
 Zugriff auf diejenigen Datenbanksysteme, die sie zur Erfüllung ihrer Aufgaben benötigen.
-
-13
-
-531.211
 2 Die Polizeikommandantin oder der Polizeikommandant sowie die Chefinnen und
-
 Chefs der Polizeikräfte der Gemeinden bezeichnen die zugriffsberechtigten Angehörigen der jeweiligen Polizeikorps und legen deren Zugriffsberechtigung fest.
 3 Der Zugriff der Angehörigen der Polizeikräfte der Gemeinden auf die Datenbanksysteme der Kantonspolizei bedarf einer Genehmigung der Polizeikommandantin
 oder des Polizeikommandanten.
@@ -668,9 +663,12 @@ oder des Polizeikommandanten.
 c) Datensicherheit
 1 Die Polizeikommandantin oder der Polizeikommandant sowie die Chefinnen und
 Chefs der Polizeikräfte der Gemeinden treffen die für die Gewährleistung der Datensicherheit notwendigen technischen und organisatorischen Massnahmen.
-2
-Zugriffe auf die polizeilichen Datenbanksysteme werden protokolliert.
+14
+
+531.211
+2 Zugriffe auf die polizeilichen Datenbanksysteme werden protokolliert.
 3 Die Polizeikommandantin oder der Polizeikommandant sowie die Chefinnen und
+
 Chefs der Polizeikräfte der Gemeinden können die Auswertung der Protokollierung
 der Zugriffe anordnen.
 
@@ -711,28 +709,29 @@ Zivilstand sowie Namen und Vornamen der Ehegattin oder des Ehegatten oder
 der eingetragenen Partnerin beziehungsweise des eingetragenen Partners,
 d)
 Geburtsdatum und -ort,
-14
-
-531.211
 e)
-f)
-g)
-h)
-i)
-j)
-k)
-
 Heimatort beziehungsweise Heimatland und Aufenthaltsstatus,
+f)
 Geschlecht,
+g)
 Signalement und Bilder,
+h)
 Wohn- oder Aufenthaltsort,
+i)
 Beruf,
+j)
 Firmen,
+k)
 Identifikationsnummern amtlicher Ausweise, Pass- beziehungsweise Personalnummern,
 l)
 Telefonnummern,
 m) Kommunikationsmittel,
+
+15
+
+531.211
 n)
+
 IP-Adressen, Uniform Resource Identifier (URI), E-Mail-Adressen sowie weitere Angaben zu den eingesetzten Informations- und Kommunikationstechnologien,
 o)
 Registrierungs- und Zugangsdaten für Accounts (inklusive biometrische Daten),
@@ -770,10 +769,6 @@ e)
 Schriftproben, Fingerabdrücke und Spurenvergleiche,
 f)
 administrative Angaben zu daktyloskopischen Daten und DNA-Profilen.
-
-15
-
-531.211
 § 50
 Haftdaten
 1 Die Kantonspolizei kann im Rahmen des polizeilichen Gewahrsams, der vorläufigen
@@ -792,6 +787,10 @@ f)
 administrative Hinweise.
 2 Die Polizeikräfte der Gemeinden können Haftdaten gemäss Absatz 1 im Rahmen
 des polizeilichen Gewahrsams und der vorläufigen Festnahme bearbeiten.
+
+16
+
+531.211
 § 51
 Fahndungsdaten
 1 Die Kantonspolizei und die Polizeikräfte der Gemeinden können im Rahmen von
@@ -840,13 +839,13 @@ elektronische Spuren,
 p)
 Information über Zahlungsmittel und Geldflüsse.
 2 Die Polizeikräfte der Gemeinden können die Fall- und Ereignisdaten gemäss Absatz 1 lit. a–n bearbeiten.
-
-16
-
-531.211
 § 53
 Asservatsdaten
 1 Die Kantonspolizei und die Polizeikräfte der Gemeinden können Angaben über sichergestellte Sachen und festgestellte Spuren sowie die dazugehörenden administrativen Hinweise bearbeiten.
+
+17
+
+531.211
 § 54
 Waffendaten
 1 Die Kantonspolizei kann im Rahmen des Vollzugs der Waffengesetzgebung folgende Daten zur Waffenverwaltung bearbeiten:
@@ -872,8 +871,7 @@ b)
 waffentechnische Angaben.
 § 55
 Journaldaten
-1
-Die Kantonspolizei kann im Rahmen der polizeilichen Tätigkeit und der Ereignisbewältigung folgende Journaldaten bearbeiten:
+1 Die Kantonspolizei kann im Rahmen der polizeilichen Tätigkeit und der Ereignisbewältigung folgende Journaldaten bearbeiten:
 a)
 Angaben über die meldende oder anzeigende Person,
 b)
@@ -899,13 +897,12 @@ bearbeiten.
 § 56
 Grunddaten
 1 Grunddaten werden spätestens nach sechs Monaten gelöscht, wenn keine Verbindung zu einer anderen Datenart gemäss § 47 Abs. 1 lit. b–f mehr vorliegt.
-17
+2 Ist eine Person mit mehreren Fällen oder Ereignissen erfasst, bleiben sämtliche Daten so lange gespeichert, bis die Aufbewahrungsfrist für alle Eintragungen abgelaufen
+ist.
+
+18
 
 531.211
-2 Ist eine Person mit mehreren Fällen oder Ereignissen erfasst, bleiben sämtliche Da-
-
-ten so lange gespeichert, bis die Aufbewahrungsfrist für alle Eintragungen abgelaufen
-ist.
 § 57
 Erkennungsdienstliche Daten
 1 Erkennungsdienstliche Daten werden zehn Jahre nach der Beschaffung gelöscht.
@@ -943,14 +940,15 @@ Tatzeitpunkt zu laufen.
 5 Nichtanhandnahme- und Einstellungsverfügungen sowie Freisprüche werden vermerkt. Die Daten werden nach Ablauf von 5 Jahren ab Rechtskraft der Entscheide
 gelöscht, sofern die ordentliche Aufbewahrungsfrist gemäss Absatz 2 in Verbindung
 mit Absatz 3 nicht bereits abgelaufen und damit eine Löschung bereits erfolgt ist.
-
-18
-
-531.211
 § 61
 Audio-, Bild- und Videodaten aus präventiver Polizeitätigkeit
 1 Die im Rahmen der präventiven Polizeitätigkeit erstellten Audio-, Bild- und Videodaten sind, sobald sie zur Verhinderung und Erkennung von Straftaten oder zur Gefahrenabwehr nicht mehr benötigt werden, spätestens nach 100 Tagen zu löschen, soweit sie nicht weiterhin für ein Straf-, Zivil- oder Verwaltungsverfahren benötigt werden.
+
+19
+
+531.211
 2 Absatz 1 gilt insbesondere im Zusammenhang mit Audio-, Bild- und Videodaten,
+
 die im Rahmen der folgenden Massnahmen erstellt werden:
 a)
 Einsatz von mobilen Bild- auf Tonaufnahmegeräten zur Dokumentation von
@@ -964,7 +962,8 @@ optisch-elektronische Überwachung gemäss § 36a PolG.
 § 62
 Asservatsdaten
 1 Fall- oder ereignisbezogene Asservatsdaten werden mit den dazugehörigen Falloder Ereignisdaten gelöscht.
-2 Nicht fall- oder ereignisbezogene Asservatsdaten werden zehn Jahre nach der Erfassung gelöscht.
+2
+Nicht fall- oder ereignisbezogene Asservatsdaten werden zehn Jahre nach der Erfassung gelöscht.
 § 63
 Waffendaten
 1 Waffendaten werden gelöscht, wenn kein polizeiliches Interesse mehr daran besteht.
@@ -982,9 +981,6 @@ der Datensicherheit notwendigen technischen und organisatorischen Massnahmen.
 3 Die Einsichtnahme in die beim Staatsarchiv aufbewahrten Daten richtet sich nach
 den §§ 46–48 IDAG.
 
-19
-
-531.211
 7.5. Datenaustausch mit anderen Kantonen und Bundesbehörden
 § 66
 Betriebsreglement
@@ -992,25 +988,34 @@ Betriebsreglement
 den Bundesbehörden gemeinsam betriebene Datenbanksystem ein Betriebsreglement.
 Dieses ist von allen Teilnehmenden zu beschliessen und bedarf der Genehmigung
 durch den Regierungsrat.
+
+20
+
+531.211
 2 Im Betriebsreglement ist Folgendes festzulegen:
+
 a)
-Zweck und Inhalt des jeweiligen Datenbanksystems,
 b)
-Zugriffsberechtigung auf das jeweilige Datenbanksystem,
 c)
-Gewährleistung der Rechtmässigkeit und Richtigkeit der Daten,
 d)
+
+Zweck und Inhalt des jeweiligen Datenbanksystems,
+Zugriffsberechtigung auf das jeweilige Datenbanksystem,
+Gewährleistung der Rechtmässigkeit und Richtigkeit der Daten,
 Löschung der Daten.
+
 § 67
 Inhalt der Datenbearbeitung
 1 Die Teilnehmenden bearbeiten in den gemeinsamen Datenbanksystemen ausschliesslich Daten, die von kommunalen, kantonalen oder eidgenössischen Polizeibehörden sowie anderen Bundesbehörden rechtmässig erhoben und weitergleitet wurden.
-2 In den Datenbanksystemen können folgende Daten bearbeitet werden:
+2
+In den Datenbanksystemen können folgende Daten bearbeitet werden:
 a)
 Angaben zum Ereignis und zum Ereignisort,
 b)
 Angaben zu Modi Operandi und Tatmitteln,
 c)
-Angaben zur bekannten und unbekannten Täterschaft und zu verdächtigen Personen: Namen, Vornamen, Geburtsdatum, Geschlecht, Alias-Namen, Nationalität, Signalement, Bilder, Identifikationsnummern amtlicher Ausweise, Passbeziehungsweise Personalnummern, Firmen, Telefonnummern, Adressen, IPAdressen, URI, E-Mail-Adressen, weitere Angaben zu den von diesen eingesetzten Informations- und Kommunikationstechnologien, Namensbezeichnungen in sozialen Medien und Spielen, Registrierungs- und Zugangsdaten (inklusive biometrische Daten) für Accounts und bevorzugte Modi Operandi,
+Angaben zur bekannten und unbekannten Täterschaft und zu verdächtigen Personen: Namen, Vornamen, Geburtsdatum, Geschlecht, Alias-Namen, Nationalität, Signalement, Bilder, Identifikationsnummern amtlicher Ausweise, Passbeziehungsweise Personalnummern, Firmen, Telefonnummern, Adressen,
+IP-Adressen, URI, E-Mail-Adressen, weitere Angaben zu den von diesen eingesetzten Informations- und Kommunikationstechnologien, Namensbezeichnungen in sozialen Medien und Spielen, Registrierungs- und Zugangsdaten (inklusive biometrische Daten) für Accounts und bevorzugte Modi Operandi,
 d)
 Angaben zu geschädigten natürlichen und juristischen Personen: Namen, Vornamen, Geburtsdatum und Geschlecht beziehungsweise Firma und Sitz,
 e)
@@ -1018,32 +1023,32 @@ Angaben zum Deliktsgut,
 f)
 Angaben zu Fahrzeugen, die in einem Zusammenhang mit dem Ereignis stehen
 könnten,
-
-20
-
-531.211
 g)
-h)
-i)
-j)
-
-k)
-l)
-
 Angaben zu Fallverbindungen zwischen Ereignissen (situative und auf materiellen oder elektronischen Spuren basierende Verbindungen),
+h)
 Ereignisbilder,
+i)
 Angaben zu Informationsquellen,
+j)
 Prozesskontrollnummern gemäss Art. 8 Abs. 3 des Bundesgesetzes über die
 Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von
 unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni
 2003 1),
+k)
 Informationen zu Zahlungsmitteln und zum Geldfluss,
+l)
 Verfahrensdaten.
-
 § 68
 Datenbearbeitung
 1 Die Teilnehmenden sind ermächtigt, die unter § 67 Abs. 2 aufgeführten Daten gemäss den Grundsätzen von § 67 Abs. 1 gegenseitig auszutauschen, in einem zentralen
 Datenbanksystem zu speichern sowie elektronisch auszuwerten.
+1)
+
+SR 363
+
+21
+
+531.211
 § 69
 Zugriffsberechtigung
 1 Die Zugriffsberechtigung der Angehörigen der Kantonspolizei richtet sich nach
@@ -1068,16 +1073,7 @@ besondere sicherheitsrelevante Strukturen.
 Abschluss der Vereinbarung.
 4 Die Anzeigen gemäss Strafgesetzbuch und die Anzahl der Verkehrsunfälle bestimmen sich nach dem Durchschnittswert der letzten drei Kalenderjahre vor Abschluss
 der Vereinbarung.
-
-1)
-
-SR 363
-
-21
-
-531.211
 5 Die besonderen sicherheitsrelevanten Strukturen bestimmen sich nach dem Stand
-
 bei Abschluss der Vereinbarung.
 
 8.2. Abgeltung der Unterstützungsleistungen
@@ -1088,9 +1084,14 @@ a)
 Fr. 140.– für Aus- und Weiterbildungen (pro Tag und Person),
 b)
 Fr. 120.– für technische Beratungen und Garagearbeiten (pro Stunde),
+
+22
+
+531.211
 c)
-Fr. 510.– für die Benutzung des Funknetzes (pro Jahr und Gerät),
 d)
+
+Fr. 510.– für die Benutzung des Funknetzes (pro Jahr und Gerät),
 für die Nutzung der Informatik (pro Jahr; inklusive Support und Lizenzkosten):
 1.
 Fr. 1'000.– pro Person für die Nutzung der polizeilichen Fachanwendungen zur Rapportierung, Einsatzführung, Zeit- und Leistungserfassung sowie zur Abfrage von Personen und Fahrzeugen,
@@ -1099,7 +1100,7 @@ Fr. 2'800.– pro Gerät für die Benutzung der Informatikinfrastruktur,
 3.
 Fr. 1'000.– pro mobiles Gerät für die Nutzung der Infrastruktur für mobile
 Telefonie inklusive eines Endgeräts,
-4
+4.
 Fr. 450.– pro Fahrzeug für das System zur Navigation, Ortung und Einsatzführung.
 2 Die Kantonspolizei und die Gemeinden regeln die Einzelheiten der Unterstützungsleistungen durch Vereinbarung.
 
@@ -1129,21 +1130,21 @@ b)
 beim alleinigen Ausrücken der Polizeikräfte der Gemeinden
 Fr. 300.–.
 4 Rechnungsstellerin der Gebühr gemäss Absatz 1 ist in allen Fällen die Kantonspolizei.
-
-22
-
-531.211
 § 73
 Personen- und Passkontrollen
 1 Die Gebühren für die Durchführung der Personen- und Passkontrollen auf Flugplätzen werden der Betreiberin oder dem Betreiber des Flugplatzes auferlegt und betragen:
 a)
-pro Einsatz während des Tages (Einsatzbeginn
-ab 6.00 Uhr)
+pro Einsatz während des Tages (Einsatzbeginn ab
+6.00 Uhr)
 Fr. 100.–,
 b)
-pro Einsatz während der Nacht (Einsatzbeginn
-ab 20.00 Uhr) sowie an Sonn- und Feiertagen
+pro Einsatz während der Nacht (Einsatzbeginn ab
+20.00 Uhr) sowie an Sonn- und Feiertagen
 Fr. 125.–.
+
+23
+
+531.211
 § 74
 Arbeitsbücher
 1 Die Gebühr für die Befreiung von der Pflicht zur Führung eines Arbeitsbuchs im
@@ -1169,10 +1170,6 @@ Fr. 50.– bis Fr. 2'000.–.
 Verkehrsgutachten
 1 Die Kosten der Polizei für Verkehrsgutachten werden nach Aufwand berechnet. Die
 Berechnung erfolgt nach dem Stundenansatz gemäss § 76 Abs. 1.
-
-23
-
-531.211
 § 78
 Ausnahme- und Schwertransporte
 1 Für die verkehrspolizeiliche Planung und Begleitung von Ausnahme- und Schwertransporten wird eine Gebühr von Fr. 150.– pro Stunde und Einsatzkraft erhoben.
@@ -1182,6 +1179,10 @@ wird eine Pauschale von Fr. 150.– verrechnet.
 Nukleartransporte
 1 Die Gebühr für die sicherheitspolizeiliche Planung und Begleitung von Nukleartransporten (Castor) beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde
 werden anteilsmässig berechnet.
+
+24
+
+531.211
 § 80
 Amts- und Rechtshilfe
 1 Für ausserordentliche Dienstleistungen im Rahmen der Amts- und Rechtshilfe, wie
@@ -1205,22 +1206,24 @@ Waffen
 Art. 55 der Verordnung über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) vom 2. Juli 2008 1) erhoben.
 2 Bei abgelehnten Gesuchen wird jene Gebühr erhoben, die für die nachgesuchte Bewilligung berechnet wird.
 3 Besondere Aufwendungen und Auslagen werden zusätzlich in Rechnung gestellt.
-
-1)
-
-24
-
-SR 514.541
-
-531.211
 § 84
 Explosionsgefährliche Stoffe
 1 Die Kantonspolizei erhebt für ihre Amtshandlungen Gebühren gemäss Art. 113–116
 der Verordnung über explosionsgefährliche Stoffe (Sprengstoffverordnung, SprstV)
-vom 27. November 2000 1).
+vom 27. November 2000 2).
 2 Die Gebühr wird innerhalb des bundesrechtlichen Rahmens nach Aufwand festgelegt. Pro Stunde Aufwand werden durchschnittlich Fr. 120.– berechnet.
 3 Für die Ausstellung einer Zuverlässigkeitsbescheinigung gemäss Art. 55 Abs. 1
 lit. b SprstV wird eine Gebühr von Fr. 30.– erhoben.
+
+1)
+2)
+
+SR 514.541
+SR 941.411
+
+25
+
+531.211
 § 85
 Kanzleigebühren
 1 Die Kanzleigebühren für die Erstellung von Kopien von Unfallrapporten und anderen Anzeigesachen und deren Abgabe an Versicherungsgesellschaften und weitere
@@ -1242,28 +1245,29 @@ wo nicht ausdrücklich vermerkt, in den Ansätzen gemäss den §§ 71–85 nicht
 9. Übergangs- und Schlussbestimmungen
 § 87
 Disziplinarwesen
-1 Disziplinarstrafen gemäss § 18 der bisherigen Verordnung über den Dienst des Polizeikorps (Dienstreglement) vom 11. Oktober 1976 2), die vor Inkrafttreten dieser
+1 Disziplinarstrafen gemäss § 18 der bisherigen Verordnung über den Dienst des Polizeikorps (Dienstreglement) vom 11. Oktober 1976 1), die vor Inkrafttreten dieser
 Verordnung ausgesprochen worden sind, werden gemäss bisherigem Recht vollzogen.
 2 Disziplinaruntersuchungen gemäss § 19 des bisherigen Dienstreglements, die beim
 Inkrafttreten dieser Verordnung noch hängig sind, werden nicht weitergeführt.
 3 Fristen zur Vorlage des Entscheids an die verwaltungsinterne Schlichtungskommission gemäss § 20 des bisherigen Dienstreglements laufen über den Zeitpunkt des Inkrafttretens dieser Verordnung hinaus weiter.
-
-1)
-2)
-
-SR 941.411
-SAR 531.111
-
-25
-
-531.211
 § 88
 Dienstbeschwerde
 1 Verlangte dienstliche Unterredungen gemäss § 22 des bisherigen Dienstreglements,
 die beim Inkrafttreten dieser Verordnung noch nicht erfolgt sind, werden gemäss bisherigem Recht durchgeführt.
-2 Dienstbeschwerden gemäss § 23 des bisherigen Dienstreglements, die beim Inkrafttreten dieser Verordnung bereits hängig sind, werden gemäss bisherigem Recht weiter
+2
+Dienstbeschwerden gemäss § 23 des bisherigen Dienstreglements, die beim Inkrafttreten dieser Verordnung bereits hängig sind, werden gemäss bisherigem Recht weiter
 behandelt.
-3 Fristen zur Vorlage des Entscheids an die verwaltungsinterne Schlichtungskommission gemäss § 24 in Verbindung mit § 20 des bisherigen Dienstreglements laufen über
+
+1)
+
+26
+
+SAR 531.111
+
+531.211
+3 Fristen zur Vorlage des Entscheids an die verwaltungsinterne Schlichtungskommis-
+
+sion gemäss § 24 in Verbindung mit § 20 des bisherigen Dienstreglements laufen über
 den Zeitpunkt des Inkrafttretens dieser Verordnung hinaus weiter.
 § 89
 Datenschutz, Aufbewahrungsfristen
@@ -1283,4 +1287,62 @@ ATTIGER
 Staatsschreiber
 I.V. MEIER
 
-26
+27
+
+531.211
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.08.2023
+30.08.2023
+30.08.2023
+
+28
+
+Inkrafttreten
+01.11.2023
+01.11.2023
+01.11.2023
+
+Element
+Ingress
+Titel 6bis
+§ 43bis
+
+Änderung
+geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2023/09-05
+2023/09-05
+2023/09-05
+
+531.211
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+Titel 6bis
+§ 43bis
+
+Beschluss
+30.08.2023
+30.08.2023
+30.08.2023
+
+Inkrafttreten
+01.11.2023
+01.11.2023
+01.11.2023
+
+Änderung
+geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2023/09-05
+2023/09-05
+2023/09-05
+
+29
