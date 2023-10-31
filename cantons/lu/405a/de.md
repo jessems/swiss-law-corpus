@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405a"
 title: "Verordnung über die Beurteilung der Lernenden in der Volksschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405a/versions/3421/show_as_json"
+version: "2023-11-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405a/versions/4131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11628"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Beurteilung der Lernenden in der Volksschule
 
-vom 15.05.2007 (Stand 01.08.2019)
+vom 15.05.2007 (Stand 01.11.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 ###### § 4 Beurteilungsgespräch
 
-<sup>1</sup> In jedem Schuljahr findet mindestens ein Beurteilungsgespräch zwischen Klassenlehrperson, Erziehungsberechtigten und der oder dem Lernenden statt. Es wird auf der Grundlage des Fremdbeurteilungsdokumentes geführt. \*
+<sup>1</sup> In jedem Schuljahr findet mindestens ein Beurteilungsgespräch zwischen Klassenlehrperson, Erziehungsberechtigten und der oder dem Lernenden statt. Zur Gesprächsvorbereitung wird das Fremdbeurteilungsdokument ausgefüllt. \*
 
 <sup>2</sup> Im Beurteilungsgespräch werden die Lernfortschritte in den fachlichen sowie in den überfachlichen Kompetenzen aufgezeigt und zur weiteren Förderung neue Ziele und allenfalls notwendige Unterstützungsmassnahmen vereinbart. \*
 
@@ -290,6 +290,7 @@ G 2007 59
 | § 3 Abs. 7 | 07.06.2011 | 01.08.2011 | eingefügt | G 2011 169 |
 | § 3 Abs. 8 | 07.06.2011 | 01.08.2011 | eingefügt | G 2011 169 |
 | § 4 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 4 Abs. 1 | 26.09.2023 | 01.11.2023 | geändert | G 2023-083 |
 | § 4 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 4 Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 4 Abs. 3 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
@@ -488,6 +489,7 @@ G 2007 59
 | 23.08.2016 | 01.08.2017 | § 28a | eingefügt | G 2016-34 |
 | 11.06.2019 | 01.08.2019 | § 4 Abs. 3 | geändert | G 2019-021 |
 | 11.06.2019 | 01.08.2019 | § 25 Abs. 1 | aufgehoben | G 2019-021 |
+| 26.09.2023 | 01.11.2023 | § 4 Abs. 1 | geändert | G 2023-083 |
 
 [^1]: SRL Nr. 400a
 [^2]: Gemäss Änderung vom 7. Juni 2011, in Kraft seit dem 1. August 2011 (G 2011 169), wurde in den §§ 1, 2 und 6, im Titel vor § 12 sowie in den §§ 13 und 22 die Bezeichnung «Primarstufe» durch «Primarschule» ersetzt.
