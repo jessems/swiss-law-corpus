@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Ordinanza del 1° luglio 2020 sulle sperimentazioni cliniche con dispositivi medici (OSRUm-Dmed)"
 short: "OSRUm-Dmed"
 lang: "it"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20220526/it/xml/fedlex-data-admin-ch-eli-cc-2020-553-20220526-it-xml-3.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2020-553-20231101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle sperimentazioni cliniche con dispositivi medici
 
 (OSRUm-Dmed)
 
-del 1° luglio 2020 (Stato 26 maggio 2022)
+del 1° luglio 2020 (Stato 1° novembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -71,15 +71,15 @@ Lo svolgimento di studi non interventistici delle prestazioni è retto dal capit
 
 <sup>2</sup> Lo svolgimento di studi non interventistici delle prestazioni in cui sono riutilizzati esclusivamente materiale biologico già disponibile o dati sanitari personali già raccolti è retto dal capitolo 3 ORUm.
 
-<sup>3</sup> Lo svolgimento di studi non interventistici delle prestazioni in cui sono riutilizzati esclusivamente materiale biologico anonimizzato già disponibile o dati sanitari anonimizzati già raccolti è retto dagli articoli 3 e 4 dell’ordinanza del 20 settembre 2013[^13] sulle sperimentazioni cliniche (OSRUm), l’articolo 25 ORUm e l’articolo 57 del regolamento (UE) 2017/746[^14] (UE-IVDR).
+<sup>3</sup> Lo svolgimento di studi non interventistici delle prestazioni in cui sono riutilizzati esclusivamente materiale biologico anonimizzato già disponibile o dati sanitari anonimizzati già raccolti è retto dagli articoli 3 e 4 dell’ordinanza del 20 settembre 2013[^13] sulle sperimentazioni cliniche (OSRUm), dall’articolo 25 ORUm e dall’articolo 57 del regolamento (UE) 2017/746[^14] (UE-IVDR).[^15]
 
-<sup>4</sup> Lo svolgimento di sperimentazioni cliniche con prodotti secondo l’articolo 2*a* capoverso 2 LATer o combinazioni secondo l’articolo 2 capoverso 1 lettere f, g e j ODmed[^15] è retto dall’OSRUm.
+<sup>4</sup> Lo svolgimento di sperimentazioni cliniche con prodotti secondo l’articolo 2*a* capoverso 2 LATer o combinazioni secondo l’articolo 2 capoverso 1 lettere f, g e j ODmed[^16] è retto dall’OSRUm.
 
 ###### Art. 3 Disposizioni applicabili
 
 <sup>1</sup>
 
-Alle sperimentazioni cliniche con dispositivi sono applicabili le seguenti disposizioni dell’ordinanza del 20 settembre 2013[^16] sulle sperimentazioni cliniche (OSRUm) per quanto concerne:
+Alle sperimentazioni cliniche con dispositivi sono applicabili le seguenti disposizioni dell’ordinanza del 20 settembre 2013[^17] sulle sperimentazioni cliniche (OSRUm) per quanto concerne:
 
 - a. l’integrità scientifica e la qualità scientifica: articoli 3 e 4 OSRUm;
 - b. l’informazione, il consenso e la revoca: articoli 7–9 OSRUm;
@@ -88,9 +88,9 @@ Alle sperimentazioni cliniche con dispositivi sono applicabili le seguenti dispo
 - e. la conservazione dei dati sanitari personali e del materiale biologico: articolo 18 OSRUm;
 - f. le ispezioni e le misure amministrative: articolo 46 capoversi 1, 2, 4 e 5 nonché articoli 47 e 48 OSRUm.
 
-<sup>2</sup> I poteri di Swissmedic e gli obblighi di collaborazione e di informazione del promotore e dello sperimentatore in caso di ispezioni e misure amministrative sono retti dagli articoli 77 e 78 ODmed[^17] o dagli articoli 70 e 71 ODIV[^18].[^19]
+<sup>2</sup> I poteri di Swissmedic e gli obblighi di collaborazione e di informazione del promotore e dello sperimentatore in caso di ispezioni e misure amministrative sono retti dagli articoli 77 e 78 ODmed[^18] o dagli articoli 70 e 71 ODIV[^19].[^20]
 
-<sup>3</sup> ....[^20]
+<sup>3</sup> ....[^21]
 
 ## Sezione 2: Obblighi generali del promotore e dello sperimentatore e qualifica professionale
 
@@ -100,10 +100,10 @@ Alle sperimentazioni cliniche con dispositivi sono applicabili le seguenti dispo
 
 Il promotore e lo sperimentatore devono adempiere i requisiti seguenti:
 
-- a. per le indagini cliniche: i requisiti di cui all’articolo 72 e all’allegato XV capi I e III del regolamento (UE) 2017/745[^21] (UE-MDR);
-- b. per gli studi delle prestazioni: i requisiti di cui all’articolo 68 e all’allegato XIII parte A UE-IVDR[^22].[^23]
+- a.[^22] per le indagini cliniche: i requisiti di cui all’articolo 72 e all’allegato XV capi I e III del regolamento (UE) 2017/745[^23] (UE-MDR*)*;
+- b. per gli studi delle prestazioni: i requisiti di cui all’articolo 68 e all’allegato XIII parte A UE-IVDR[^24].[^25]
 
-<sup>2</sup> L’osservanza dei requisiti di cui al capoverso 1 concretizzati in norme tecniche designate o specifiche comuni ai sensi dell’articolo 9 paragrafo 1 UE-MDR o dell’articolo 9 capoverso 1 UE-IVDR è presunta quando la sperimentazione clinica viene effettuata conformemente a dette norme o specifiche. L’articolo 6 capoverso 5 ODmed[^24] e l’articolo 6 capoverso 4 ODIV[^25] sono applicabili per analogia.[^26]
+<sup>2</sup> L’osservanza dei requisiti di cui al capoverso 1 concretizzati in norme tecniche designate o specifiche comuni ai sensi dell’articolo 9 paragrafo 1 UE-MDR o dell’articolo 9 capoverso 1 UE-IVDR è presunta quando la sperimentazione clinica viene effettuata conformemente a dette norme o specifiche. L’articolo 6 capoverso 5 ODmed[^26] e l’articolo 6 capoverso 4 ODIV[^27] sono applicabili per analogia.[^28]
 
 <sup>3</sup> Se non ha né sede né domicilio in Svizzera, il promotore designa un rappresentante con sede o domicilio in Svizzera quale domicilio di recapito. Il rappresentante deve garantire il rispetto dei doveri del promotore.
 
@@ -123,13 +123,13 @@ Lo sperimentatore di una sperimentazione clinica deve:
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 6 Classificazione delle indagini cliniche[^27]
+###### Art. 6 Classificazione delle indagini cliniche[^29]
 
 <sup>1</sup>
 
-Le indagini cliniche rientrano nella categoria A se:[^28]
+Le indagini cliniche rientrano nella categoria A se:[^30]
 
-- a. il dispositivo in esame è provvisto di un marchio di conformità di cui all’articolo 13 ODmed[^29];
+- a. il dispositivo in esame è provvisto di un marchio di conformità di cui all’articolo 13 ODmed[^31];
 - b. il dispositivo in esame viene utilizzato conformemente alle istruzioni per l’uso; e
 - c. la messa a disposizione sul mercato, la messa in servizio o l’applicazione del dispositivo in esame non sono vietate in Svizzera.
 
@@ -138,7 +138,7 @@ Le indagini cliniche rientrano nella categoria A se:[^28]
 Le indagini cliniche della categoria A rientrano nelle seguenti sottocategorie:
 
 - a. se, rispetto alla procedura applicata nelle normali condizioni d’uso del dispositivo in esame, le persone interessate non sono sottoposte a procedure supplementari invasive o gravose: nella sottocategoria A1;
-- b. se, rispetto alla procedura applicata nelle normali condizioni d’uso del dispositivo in esame, le persone interessate sono sottoposte a procedure supplementari invasive o gravose: nella sottocategoria A2.[^30]
+- b. se, rispetto alla procedura applicata nelle normali condizioni d’uso del dispositivo in esame, le persone interessate sono sottoposte a procedure supplementari invasive o gravose: nella sottocategoria A2.[^32]
 
 <sup>3</sup>
 
@@ -146,9 +146,9 @@ Le indagini cliniche rientrano nella categoria C se:
 
 - a. il dispositivo in esame è provvisto di un marchio di conformità di cui all’articolo 13 ODmed, ma non è utilizzato conformemente alle istruzioni per l’uso (sottocategoria C1);
 - b. il dispositivo in esame non è provvisto di un marchio di conformità di cui all’articolo 13 ODmed (sottocategoria C2); oppure
-- c. la messa a disposizione sul mercato, la messa in servizio o l’applicazione del dispositivo in esame è proibita in Svizzera (sottocategoria C3).[^31]
+- c. la messa a disposizione sul mercato, la messa in servizio o l’applicazione del dispositivo in esame è proibita in Svizzera (sottocategoria C3).[^33]
 
-###### Art. 6a[^32] Classificazione degli studi delle prestazioni
+###### Art. 6a[^34] Classificazione degli studi delle prestazioni
 
 <sup>1</sup>
 
@@ -156,7 +156,7 @@ Gli studi delle prestazioni rientrano nella categoria A se:
 
 - a.
   si tratta di uno studio interventistico delle prestazioni e sono soddisfatte le seguenti condizioni (sottocategoria A1):
-  - 1. il dispositivo in esame è provvisto di un marchio di conformità di cui all’articolo 12 ODIV[^33],
+  - 1. il dispositivo in esame è provvisto di un marchio di conformità di cui all’articolo 12 ODIV[^35],
   - 2. il dispositivo in esame è utilizzato conformemente alle istruzioni per l’uso,
   - 3. la messa a disposizione sul mercato, la messa in servizio o l’applicazione del dispositivo in esame non è proibita in Svizzera,
   - 4. non è applicata nessuna delle procedure di cui alla lettera b numero 2;
@@ -180,7 +180,7 @@ Gli studi delle prestazioni rientrano nella categoria C se si tratta di uno stud
 
 Le sperimentazioni cliniche della categoria A sono esonerate dall’obbligo di ottenere un’autorizzazione da parte di Swissmedic conformemente all’articolo 54 capoverso 1 LATer.
 
-###### Art. 8[^34] Trattamento dei dati in sistemi elettronici e scambio di informazioni
+###### Art. 8[^36] Trattamento dei dati in sistemi elettronici e scambio di informazioni
 
 <sup>1</sup>
 
@@ -200,7 +200,7 @@ Per l’inserimento e la trasmissione di decisioni nonché per lo scambio di inf
 
 Il sistema d’informazione sui dispositivi medici di cui all’articolo 62*c* LATer e il sistema d’informazione dei Cantoni di cui all’articolo 56*a* LRUm possono contenere informazioni su perseguimenti e sanzioni amministrativi o penali che:
 
-- a. concernono il promotore, lo sperimentatore o un operatore economico secondo l’articolo 4 capoverso 1 lettera j ODmed[^35] o l’articolo 4 capoverso 1 lettera i ODIV[^36]; e
+- a. concernono il promotore, lo sperimentatore o un operatore economico secondo l’articolo 4 capoverso 1 lettera j ODmed[^37] o l’articolo 4 capoverso 1 lettera i ODIV[^38]; e
 - b. sono necessarie a Swissmedic e alla commissione d’etica competente per adempiere i loro compiti conformemente alla presente ordinanza.
 
 <sup>4</sup> Su richiesta Swissmedic inoltra alle commissioni d’etica i dati degni di particolare protezione di cui al capoverso 3
@@ -209,7 +209,7 @@ Il sistema d’informazione sui dispositivi medici di cui all’articolo 62*c* L
 
 La commissione d’etica competente e Swissmedic si informano reciprocamente e coordinano le loro valutazioni per quanto riguarda:
 
-- a.[^37] la classificazione delle sperimentazioni cliniche secondo le prescrizioni dell’articolo 6 o 6*a*;
+- a.[^39] la classificazione delle sperimentazioni cliniche secondo le prescrizioni dell’articolo 6 o 6*a*;
 - b. aspetti che concernono gli ambiti di verifica di cui sia all’articolo 11 che all’articolo 17;
 - c. l’esecuzione di procedure di cui agli articoli 12 e 19 nonché al capitolo 3.
 
@@ -217,7 +217,7 @@ La commissione d’etica competente e Swissmedic si informano reciprocamente e c
 
 ###### Art. 10 Domanda
 
-<sup>1</sup> Il promotore presenta la documentazione di cui all’allegato 1.[^38]
+<sup>1</sup> Il promotore presenta la documentazione di cui all’allegato 1.[^40]
 
 <sup>2</sup> La commissione d’etica può esigere informazioni supplementari.
 
@@ -225,7 +225,7 @@ La commissione d’etica competente e Swissmedic si informano reciprocamente e c
 
 ###### Art. 11 Ambiti di verifica
 
-Gli ambiti che la commissione d’etica deve verificare sono retti dall’articolo 25 OSRUm[^39].
+Gli ambiti che la commissione d’etica deve verificare sono retti dall’articolo 25 OSRUm[^41].
 
 ###### Art. 12 Procedura e termini
 
@@ -249,11 +249,11 @@ Gli ambiti che la commissione d’etica deve verificare sono retti dall’artico
 
 ###### Art. 14 Procedura per gli esami con sorgenti di radiazioni
 
-<sup>1</sup> Per gli esami con sorgenti di radiazioni, il promotore presenta anche la documentazione di cui all’allegato 1 numero 4. La procedura di autorizzazione è retta dagli articoli 10–13 e 15.[^40]
+<sup>1</sup> Per gli esami con sorgenti di radiazioni, il promotore presenta anche la documentazione di cui all’allegato 1 numero 4. La procedura di autorizzazione è retta dagli articoli 10–13 e 15.[^42]
 
 <sup>2</sup>
 
-Il promotore presenta anche la documentazione di cui all’allegato 1 numero 5, nel caso in cui la dose efficace per persona, tenuto conto del fattore di incertezza, è superiore a 5 mSv all’anno e:[^41]
+Il promotore presenta anche la documentazione di cui all’allegato 1 numero 5, nel caso in cui la dose efficace per persona, tenuto conto del fattore di incertezza, è superiore a 5 mSv all’anno e:[^43]
 
 - a. viene utilizzato un radiofarmaco non omologato in Svizzera;
 - b. viene utilizzato un radiofarmaco omologato in Svizzera e non si tratta di un esame di routine di medicina nucleare; oppure
@@ -276,7 +276,7 @@ La commissione d’etica rilascia l’autorizzazione se:
 
 <sup>1</sup> Tutte le modifiche a una sperimentazione clinica autorizzata che possono avere ripercussioni significative sulla sicurezza, la salute o i diritti dei partecipanti nonché sulla solidità o l’affidabilità dei dati clinici da ottenere (modifiche essenziali) devono essere previamente autorizzate dalla commissione d’etica. Tale obbligo non si applica alle misure che devono essere adottate senza indugio per la protezione delle persone partecipanti.
 
-<sup>2</sup> Il promotore presenta la documentazione di cui all’articolo 10 capoverso 1 interessata dalla modifica. Le modifiche devono essere chiaramente contrassegnate. Nel contempo il promotore informa la commissione d’etica sui motivi e sulla natura della modifica.[^42]
+<sup>2</sup> Il promotore presenta la documentazione di cui all’articolo 10 capoverso 1 interessata dalla modifica. Le modifiche devono essere chiaramente contrassegnate. Nel contempo il promotore informa la commissione d’etica sui motivi e sulla natura della modifica.[^44]
 
 <sup>3</sup> La commissione d’etica decide delle modifiche essenziali entro 30 giorni. L’articolo 12 si applica per analogia.
 
@@ -309,10 +309,10 @@ Per le sperimentazioni cliniche Swissmedic verifica:
 
 Swissmedic esegue una verifica semplificata se il promotore comprova nella domanda che:
 
-- a.[^43]
+- a.[^45]
   si tratta di:
-  - 1. un’indagine clinica della sottocategoria C1 o C2 con un dispositivo non invasivo classificato nella classe I o IIa secondo l’articolo 15 ODmed[^44], oppure
-  - 2. uno studio interventistico delle prestazioni della sottocategoria C1 o C2 con un dispositivo della classe A o B secondo l’articolo 14 ODIV[^45].
+  - 1. un’indagine clinica della sottocategoria C1 o C2 con un dispositivo non invasivo classificato nella classe I o IIa secondo l’articolo 15 ODmed[^46], oppure
+  - 2. uno studio interventistico delle prestazioni della sottocategoria C1 o C2 con un dispositivo della classe A o B secondo l’articolo 14 ODIV[^47].
 - b. l’utilizzazione del dispositivo in esame comporta tutt’al più rischi minimi per le persone partecipanti;
 - c. lo sperimentatore ha concordato per scritto con il promotore di informarlo senza indugio di tutti gli eventi indesiderati gravi o di qualsiasi altro evento di cui all’articolo 32;
 - d. il promotore dispone di un sistema per gestire i rischi e per vigilare sulla sicurezza.
@@ -321,7 +321,7 @@ Swissmedic esegue una verifica semplificata se il promotore comprova nella doman
 
 ###### Art. 18 Sperimentazioni cliniche con dispositivi che possono emettere radiazioni ionizzanti
 
-<sup>1</sup> Per le sperimentazioni cliniche della categoria C, occorre presentare anche la documentazione di cui all’allegato 1 numeri 4 e 5.[^46]
+<sup>1</sup> Per le sperimentazioni cliniche della categoria C, occorre presentare anche la documentazione di cui all’allegato 1 numeri 4 e 5.[^48]
 
 <sup>2</sup> Prima di rilasciare l’autorizzazione, Swissmedic chiede il parere dell’UFSP. L’UFSP verifica il rispetto della legislazione sulla radioprotezione e la stima delle dosi.
 
@@ -356,13 +356,13 @@ Swissmedic rilascia l’autorizzazione se:
 
 <sup>4</sup> Le altre modifiche che concernono i documenti presentati a Swissmedic gli devono essere notificate quanto prima.
 
-<sup>4bis</sup> Per le sperimentazioni cliniche delle sottocategorie C1 e C2 riguardanti la conformità che sono o devono essere svolte anche in Stati dell’Unione europea (UE) o dello Spazio economico europeo (SEE), il promotore notifica a Swissmedic i motivi e la natura delle modifiche essenziali della sperimentazione svolta in Stati UE o SEE concernenti il protocollo della sperimentazione, il dispositivo in esame o le istruzioni per l’uso del dispositivo in esame.[^47]
+<sup>4bis</sup> Per le sperimentazioni cliniche delle sottocategorie C1 e C2 riguardanti la conformità che sono o devono essere svolte anche in Stati dell’Unione europea (UE) o dello Spazio economico europeo (SEE), il promotore notifica a Swissmedic i motivi e la natura delle modifiche essenziali della sperimentazione svolta in Stati UE o SEE concernenti il protocollo della sperimentazione, il dispositivo in esame o le istruzioni per l’uso del dispositivo in esame.[^49]
 
 <sup>5</sup> Il promotore di una sperimentazione clinica delle sottocategorie C1 e C2 riguardante la conformità informa anche gli Stati contraenti, in cui la sperimentazione clinica è o dev’essere svolta, sui motivi e sulla natura di tali modifiche; allega i documenti di cui all’allegato 1 interessati dalle modifiche.
 
 # Capitolo 3: ...
 
-###### Art. 21 a 31[^48]
+###### Art. 21 a 31[^50]
 
 # Capitolo 4: Documentazione, notifiche e rapporto
 
@@ -385,10 +385,10 @@ Il promotore deve documentare in forma standardizzata i seguenti eventi indeside
 
 Le definizioni di eventi indesiderati e difetti di un dispositivo sono rette:
 
-- a. dall’articolo 2 punti 57–59 UE-MDR[^49] per i dispositivi ai sensi dell’ODmed[^50];
-- b. dall’articolo 2 punti 60–62 UE-IVDR[^51] per i dispositivi ai sensi dell’ODIV[^52].[^53]
+- a. dall’articolo 2 punti 57–59 UE-MDR[^51] per i dispositivi ai sensi dell’ODmed[^52];
+- b. dall’articolo 2 punti 60–62 UE-IVDR[^53] per i dispositivi ai sensi dell’ODIV[^54].[^55]
 
-###### Art. 33[^54] Notifica di eventi indesiderati gravi
+###### Art. 33[^56] Notifica di eventi indesiderati gravi
 
 <sup>1</sup>
 
@@ -413,19 +413,19 @@ Le notifiche di cui al capoverso 1 devono essere presentate anche agli Stati con
 
 <sup>6</sup> Per le indagini cliniche della categoria A e gli studi delle prestazioni della sottocategoria A1 il promotore è responsabile che sia notificato senza indugio alla commissione d’etica competente qualsiasi evento indesiderato grave se è stato stabilito un nesso di causalità tra l’evento e la procedura d’esame utilizzata nella sperimentazione clinica. È applicabile il capoverso 2.
 
-<sup>7</sup> Per le sperimentazioni cliniche della categoria A il promotore è responsabile che siano notificati a Swissmedic gli eventi indesiderati gravi in applicazione dell’articolo 66 ODmed[^55] oppure dell’articolo 59 ODIV[^56].
+<sup>7</sup> Per le sperimentazioni cliniche della categoria A il promotore è responsabile che siano notificati a Swissmedic gli eventi indesiderati gravi in applicazione dell’articolo 66 ODmed[^57] oppure dell’articolo 59 ODIV[^58].
 
 ###### Art. 34 Notifica di misure di sicurezza e tutela
 
 <sup>1</sup> Se durante lo svolgimento di una sperimentazione clinica devono essere adottate senza indugio misure di sicurezza e tutela, il promotore notifica entro due giorni alla commissione d’etica tali misure e le circostanze per cui si sono rese necessarie.
 
-<sup>1bis</sup> Per le sperimentazioni cliniche che sono o devono essere svolte anche in Stati UE o SEE, il promotore notifica entro due giorni alla commissione d’etica anche tutte le misure di sicurezza e tutela disposte o adottate volontariamente negli Stati UE o SEE nonché le circostanze per cui si sono rese necessarie.[^57]
+<sup>1bis</sup> Per le sperimentazioni cliniche che sono o devono essere svolte anche in Stati UE o SEE, il promotore notifica entro due giorni alla commissione d’etica anche tutte le misure di sicurezza e tutela disposte o adottate volontariamente negli Stati UE o SEE nonché le circostanze per cui si sono rese necessarie.[^59]
 
 <sup>2</sup> Se una sperimentazione clinica deve essere arrestata o interrotta per motivi di sicurezza, il promotore deve notificarlo secondo l’articolo 36 capoverso 4.
 
-<sup>3</sup> Per le sperimentazioni cliniche della categoria C, la notifica di cui ai capoversi 1 e 1<sup>bis</sup> deve essere presentata anche a Swissmedic.[^58]
+<sup>3</sup> Per le sperimentazioni cliniche della categoria C, la notifica di cui ai capoversi 1 e 1<sup>bis</sup> deve essere presentata anche a Swissmedic.[^60]
 
-<sup>4</sup> Per gli studi delle prestazioni della sottocategoria A2 riguardanti la conformità nonché per le sperimentazioni cliniche delle sottocategorie C1 e C2 il promotore presenta entro due giorni le notifiche di cui al capoverso 1 anche agli Stati contraenti in cui la sperimentazione clinica è o dev’essere svolta.[^59]
+<sup>4</sup> Per gli studi delle prestazioni della sottocategoria A2 riguardanti la conformità nonché per le sperimentazioni cliniche delle sottocategorie C1 e C2 il promotore presenta entro due giorni le notifiche di cui al capoverso 1 anche agli Stati contraenti in cui la sperimentazione clinica è o dev’essere svolta.[^61]
 
 ## Sezione 2: Rapporto sulla sicurezza delle persone partecipanti alla sperimentazione nonché notifica e rapporto alla conclusione della sperimentazione clinica e in caso di arresto o interruzione
 
@@ -435,7 +435,7 @@ Le notifiche di cui al capoverso 1 devono essere presentate anche agli Stati con
 
 <sup>2</sup> Per le sperimentazioni cliniche della categoria C che sono condotte anche all’estero, nell’elenco e nel rapporto devono inoltre figurare gli eventi indesiderati e i difetti di un dispositivo sopraggiunti all’estero.
 
-<sup>2bis</sup> Per le sperimentazioni cliniche della categoria C che sono o devono essere svolte anche in Stati UE o SEE, il rapporto di cui al capoverso 2 deve essere completato con lo stato della sperimentazione clinica negli Stati in questione.[^60]
+<sup>2bis</sup> Per le sperimentazioni cliniche della categoria C che sono o devono essere svolte anche in Stati UE o SEE, il rapporto di cui al capoverso 2 deve essere completato con lo stato della sperimentazione clinica negli Stati in questione.[^62]
 
 ###### Art. 36 Notifica della conclusione, dell’arresto e dell’interruzione della sperimentazione clinica
 
@@ -452,7 +452,7 @@ Se l’arresto o l’interruzione avviene per motivi di sicurezza, vale quanto s
 - a. la notifica deve essere effettuata entro 24 ore;
 - b. la notifica deve essere presentata anche agli Stati contraenti in cui la sperimentazione clinica è o dev’essere svolta.
 
-<sup>4bis</sup> Per le sperimentazioni cliniche che sono svolte anche in Stati UE o SEE, il promotore notifica alla commissione d’etica entro 24 ore anche l’arresto o l’interruzione della sperimentazione clinica in Stati UE o SEE, se sono avvenuti per motivi di sicurezza.[^61]
+<sup>4bis</sup> Per le sperimentazioni cliniche che sono svolte anche in Stati UE o SEE, il promotore notifica alla commissione d’etica entro 24 ore anche l’arresto o l’interruzione della sperimentazione clinica in Stati UE o SEE, se sono avvenuti per motivi di sicurezza.[^63]
 
 <sup>5</sup> Se una sperimentazione clinica multicentrica viene arrestata o interrotta in uno dei luoghi di svolgimento, il promotore presenta la notifica di cui ai capoversi 3 e 4 anche alle altre commissioni d’etica coinvolte.
 
@@ -460,7 +460,7 @@ Se l’arresto o l’interruzione avviene per motivi di sicurezza, vale quanto s
 
 <sup>1</sup>
 
-Il promotore presenta alla commissione d’etica un rapporto finale conformemente all’allegato XV capo I punto 2.8 e capo III punto 7 UE-MDR[^62] per le indagini cliniche e conformemente all’allegato XIII parte A punto 2.3.3 UE-IVDR[^63] per gli studi delle prestazioni:[^64]
+Il promotore presenta alla commissione d’etica un rapporto finale conformemente all’allegato XV capo I punto 2.8 e capo III punto 7 UE-MDR[^64] per le indagini cliniche e conformemente all’allegato XIII parte A punto 2.3.3 UE-IVDR[^65] per gli studi delle prestazioni:[^66]
 
 - a. entro un anno dalla conclusione della sperimentazione clinica;
 - b. entro tre mesi dall’arresto o dall’interruzione della sperimentazione clinica.
@@ -477,7 +477,7 @@ Per le sperimentazioni cliniche della categoria C, le notifiche e i rapporti di 
 
 ###### Art. 39 Monitoraggio, notifica e rapporto in caso di impiego di sorgenti di radiazioni
 
-<sup>1</sup> Nel caso di sperimentazioni cliniche con dispositivi che possono emettere radiazioni ionizzanti e di esami con sorgenti di radiazioni, il promotore monitora il rispetto del vincolo di dose di cui all’articolo 45 ORaP[^65].
+<sup>1</sup> Nel caso di sperimentazioni cliniche con dispositivi che possono emettere radiazioni ionizzanti e di esami con sorgenti di radiazioni, il promotore monitora il rispetto del vincolo di dose di cui all’articolo 45 ORaP[^67].
 
 <sup>2</sup> Notifica alla commissione d’etica competente il superamento del vincolo di dose ammesso entro sette giorni dal momento in cui ne ha conoscenza.
 
@@ -497,13 +497,13 @@ Per le sperimentazioni cliniche della categoria C, le notifiche e i rapporti di 
 
 # Capitolo 5: Trasparenza
 
-###### Art. 41[^66] Registrazione
+###### Art. 41[^68] Registrazione
 
-Il promotore deve registrare le sperimentazioni cliniche secondo gli articoli 64, 65 capoversi 1 e 3, 66 e 67 OSRUm[^67].
+Il promotore deve registrare le sperimentazioni cliniche secondo gli articoli 64, 65 capoversi 1 e 3, 66 e 67 OSRUm[^69].
 
-###### Art. 42[^68] Pubblicazione dei risultati
+###### Art. 42[^70] Pubblicazione dei risultati
 
-Il promotore deve pubblicare i risultati delle sperimentazioni cliniche in un registro riconosciuto secondo l’articolo 64 capoverso 1 OSRUm[^69] entro il seguente termine:
+Il promotore deve pubblicare i risultati delle sperimentazioni cliniche in un registro riconosciuto secondo l’articolo 64 capoverso 1 OSRUm[^71] entro il seguente termine:
 
 - a. per le sperimentazioni cliniche concluse con dispositivi già provvisti di un marchio di conformità che sono utilizzati conformemente alle istruzioni per l’uso nonché in caso di arresto o interruzione della sperimentazione clinica: immediatamente dopo la presentazione del rapporto finale secondo l’articolo 37;
 - b. per tutte le altre sperimentazioni cliniche concluse: al più tardi prima che il dispositivo venga immesso in commercio, oppure un anno dopo la presentazione del rapporto finale secondo l’articolo 37 se fino a quel momento il dispositivo non è ancora stato immesso in commercio.
@@ -518,7 +518,7 @@ Il Dipartimento federale dell’interno può aggiornare l’allegato 1 conformem
 
 La modifica di altri atti normativi è disciplinata nell’allegato 2.
 
-###### Art. 45[^70] Informazione sugli atti della Commissione europea direttamente applicabili
+###### Art. 45[^72] Informazione sugli atti della Commissione europea direttamente applicabili
 
 Swissmedic informa sul proprio sito Internet sugli atti della Commissione europea la cui versione vincolante per gli Stati membri dell’UE è secondo la presente ordinanza direttamente applicabile anche per la Svizzera.
 
@@ -528,15 +528,15 @@ Swissmedic informa sul proprio sito Internet sugli atti della Commissione europe
 
 <sup>2</sup>
 
-Nell’esecuzione della presente ordinanza, in particolare per fornire moduli elettronici e aiuti all’esecuzione, Swissmedic e le commissioni d’etica si attengono agli atti di esecuzione e agli atti delegati emanati dalla Commissione europea secondo gli articoli 70, 78 e 81 UE-MDR[^71] e gli articoli 66, 74 e 77 UE-IVDR[^72], segnatamente per quanto concerne:[^73]
+Nell’esecuzione della presente ordinanza, in particolare per fornire moduli elettronici e aiuti all’esecuzione, Swissmedic e le commissioni d’etica si attengono agli atti di esecuzione e agli atti delegati emanati dalla Commissione europea secondo gli articoli 70, 78 e 81 UE-MDR[^73] e gli articoli 66, 74 e 77 UE-IVDR[^74], segnatamente per quanto concerne:[^75]
 
 - a. i moduli elettronici uniformi per le domande relative agli studi clinici e alla loro valutazione, per la procedura presso le commissioni d’etica e Swissmedic e per la procedura di valutazione coordinata;
 - b. i moduli elettronici uniformi per le modifiche essenziali;
 - c. i moduli elettronici uniformi per la notifica di eventi indesiderati gravi e dei difetti dei dispositivi;
 - d. lo scambio di informazioni tra gli Stati membri e la Svizzera nell’ambito dell’annuncio di misure, dell’arresto di una sperimentazione clinica per motivi di sicurezza, del ritiro di una domanda e del rifiuto di autorizzare una sperimentazione clinica;
 - e. i termini di notifica di eventi indesiderati gravi e dei difetti dei dispositivi che, a causa della loro gravità, sono soggetti all’obbligo di notifica;
-- f.[^74] i requisiti di cui all’allegato XV capo II UE-MDR e all’allegato XIV capo 1 UE-IVDR;
-- g.[^75] ...
+- f.[^76] i requisiti di cui all’allegato XV capo II UE-MDR e all’allegato XIV capo 1 UE-IVDR;
+- g.[^77] ...
 
 ###### Art. 47 Collaborazione con la Commissione europea e le autorità degli Stati contraenti
 
@@ -548,21 +548,21 @@ Nell’esecuzione della presente ordinanza, in particolare per fornire moduli el
 
 <sup>1</sup> Le autorizzazioni rilasciate dalla commissione d’etica competente e da Swissmedic per le sperimentazioni cliniche con dispositivi prima dell’entrata in vigore della presente ordinanza restano valide fino alla scadenza della durata dell’autorizzazione.
 
-<sup>2</sup> I risultati delle sperimentazioni cliniche con dispositivi in corso al momento dell’entrata in vigore della presente ordinanza devono essere pubblicati in un registro riconosciuto ai sensi dell’articolo 64 capoverso 1 OSRUm[^76] entro il termine di cui all’articolo 42.
+<sup>2</sup> I risultati delle sperimentazioni cliniche con dispositivi in corso al momento dell’entrata in vigore della presente ordinanza devono essere pubblicati in un registro riconosciuto ai sensi dell’articolo 64 capoverso 1 OSRUm[^78] entro il termine di cui all’articolo 42.
 
 <sup>3</sup> In caso di modifiche essenziali di sperimentazioni cliniche di cui al capoverso 1, il promotore deve richiedere nel contempo una classificazione conformemente all’articolo 6.
 
-###### Art. 48a[^77] Disposizioni transitorie per gli studi delle prestazioni autorizzati prima dell’entrata in vigore della modifica del 4 maggio 2022
+###### Art. 48a[^79] Disposizioni transitorie per gli studi delle prestazioni autorizzati prima dell’entrata in vigore della modifica del 4 maggio 2022
 
 Se la sperimentazione clinica di cui all’articolo 48 è uno studio delle prestazioni, in caso di modifiche essenziali il promotore deve richiedere nel contempo una classificazione conformemente all’articolo 6*a*.
 
-###### Art. 49[^78]
+###### Art. 49[^80]
 
 ###### Art. 50 Entrata in vigore
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 26 maggio 2021.
 
-<sup>2</sup> ...[^79]
+<sup>2</sup> ...[^81]
 
 Allegato 1
 
@@ -573,7 +573,7 @@ Allegato 1
 ## 1. Documenti per le sperimentazioni cliniche della categoria A
 
 - 1.1
-  Occorre presentare i documenti di cui all’allegato XV capo II UE-MDR[^80] o di cui all’allegato XIV capo I e all’allegato XIII punto 2.3.2 lettera c UE-IVDR[^81], tenendo conto delle modifiche a tali allegati apportate dalla Commissione europea mediante atti delegati basati sull’articolo 70 UE-MDR o sull’articolo 66 UE-IVDR, con:
+  Occorre presentare i documenti di cui all’allegato XV capo II UE-MDR[^82] o di cui all’allegato XIV capo I e all’allegato XIII punto 2.3.2 lettera c UE-IVDR[^83], tenendo conto delle modifiche a tali allegati apportate dalla Commissione europea mediante atti delegati basati sull’articolo 70 UE-MDR o sull’articolo 66 UE-IVDR, con:
   - a. le seguenti precisazioni concernenti l’allegato XV capo II punti 1.1 e 3.1.2 UE-MDR o l’allegato XIV capo I punto 1.1 UE-IVDR: nome, indirizzo e coordinate del promotore e, qualora non abbia né sede né domicilio in Svizzera, del suo rappresentante in Svizzera;
   - b. le seguenti ulteriori indicazioni concernenti l’allegato XV capo II punto 3.1.3 UE-MDR o l’allegato XIII punto 2.3.2 lettera c UE-IVDR per le sperimentazioni cliniche multicentriche in Svizzera: nome, indirizzo e dati di contatto dello sperimentatore coordinatore in Svizzera.
 - 1.1<sup>bis</sup> Per le sperimentazioni cliniche che sono o devono essere svolte anche in Stati UE o SEE, occorre inoltre presentare eventuali perizie sulla sperimentazione clinica effettuate dalla commissione d’etica estera corrispondente, inclusi gli eventuali oneri e la motivazione di questi oneri.
@@ -602,7 +602,7 @@ Allegato 1
 Per le sperimentazioni cliniche con dispositivi che possono emettere radiazioni ionizzanti e per gli esami con sorgenti di radiazioni (art. 14 cpv. 1) occorre inoltre presentare le indicazioni e i documenti seguenti:
 
 - a. indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi relative agli organi e delle eventuali dosi tumorali;
-- b. le licenze richieste conformemente alla legge federale del 22 marzo 1991[^82] sulla radioprotezione (LRaP).
+- b. le licenze richieste conformemente alla legge federale del 22 marzo 1991[^84] sulla radioprotezione (LRaP).
 
 ## 5 Ulteriori documenti per le sperimentazioni cliniche della categoria C con dispositivi che possono emettere radiazioni ionizzanti nonché per le sperimentazioni cliniche che comprendono esami con sorgenti di radiazioni e richiedono un parere dell’UFSP conformemente all’articolo 14 capoverso 2
 
@@ -612,7 +612,7 @@ Oltre ai documenti di cui al numero 4, per le sperimentazioni cliniche della cat
 - b. in caso di radiofarmaci omologati: l’informazione professionale;
 - c. in caso di radiofarmaci non omologati: indicazioni sul procedimento di fabbricazione e sul controllo di qualità del radiofarmaco, nomi delle persone responsabili e indicazioni sulle loro qualifiche specifiche;
 - d. nomi delle persone responsabili dell’utilizzazione del radiofarmaco sull’essere umano e indicazioni sulle loro qualifiche specifiche;
-- e. indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche con radiofarmaci o con sostanze contrassegnate come radioattive[^83].
+- e. indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche con radiofarmaci o con sostanze contrassegnate come radioattive[^85].
 
 Allegato 2
 
@@ -622,7 +622,7 @@ Allegato 2
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^84]
+...[^86]
 
 [^1]: RS 810.30
 [^2]: RS 812.21
@@ -637,74 +637,76 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^11]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^12]: RS 810.301
 [^13]: RS 810.305
-[^14]: Regolamento (UE) 2017/746 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medico-diagnostici in vitro e che abroga la direttiva 98/79/CE e la decisione 2010/227/UE della Commissione, GU L 117 del 5.5.2017, pag. 176, modificato da ultimo dal regolamento (UE) 2022/112, GU L 19 del 28.1.2022, pag. 3.
-[^15]: RS 812.213
-[^16]: RS 810.305
-[^17]: RS 812.213
-[^18]: RS 812.219
-[^19]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^20]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
-[^21]: Regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medici, che modifica la direttiva 2001/83/CE, il regolamento (CE) n. 178/2002 e il regolamento (CE) n. 1223/2009 e che abroga le direttive 90/385/CEE e 93/42/CEE del Consiglio, versione della GU L 117 del 5.5.2017, pag. 1, modificato da ultimo dal regolamento (UE) 2020/561, GU L 130 del 24.4.2020, pag. 18.
-[^22]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^23]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^24]: RS 812.213
-[^25]: RS 812.219
-[^26]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^27]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^14]: Regolamento (UE) 2017/746 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medico-diagnostici in vitro e che abroga la direttiva 98/79/CE e la decisione 2010/227/UE della Commissione, GU L 117 del 5.5.2017, pag. 176; modificato da ultimo dal regolamento (UE) 2023/607, GU L 80 del 20.3.2023, pag. 24.
+[^15]: Nuovo testo giusta l’all. n. 1 dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^16]: RS 812.213
+[^17]: RS 810.305
+[^18]: RS 812.213
+[^19]: RS 812.219
+[^20]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^21]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^22]: Nuovo testo giusta l’all. n. 1 dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^23]: Regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medici, che modifica la direttiva 2001/83/CE, il regolamento (CE) n. 178/2002 e il regolamento (CE) n. 1223/2009 e che abroga le direttive 90/385/CEE e 93/42/CEE del Consiglio; GU L 117 del 5.5.2017, pag. 1; modificato da ultimo dal regolamento (UE) 2023/607, GU L 80 del 20.3.2023, pag. 24.
+[^24]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
+[^25]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^26]: RS 812.213
+[^27]: RS 812.219
 [^28]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^29]: RS 812.213
+[^29]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^30]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^31]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^32]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^33]: RS 812.219
-[^34]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^35]: RS 812.213
-[^36]: RS 812.219
-[^37]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^38]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^39]: RS 810.305
+[^31]: RS 812.213
+[^32]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^33]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^34]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^35]: RS 812.219
+[^36]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^37]: RS 812.213
+[^38]: RS 812.219
+[^39]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^40]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^41]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^42]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^43]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^44]: RS 812.213
-[^45]: RS 812.219
-[^46]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^47]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021 (RU 2021 281). Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^48]: Privo di oggetto (RU 2022 294).
-[^49]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
-[^50]: RS 812.213
-[^51]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^52]: RS 812.219
-[^53]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^54]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^55]: RS 812.213
-[^56]: RS 812.219
-[^57]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^58]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^59]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^60]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^61]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^62]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
-[^63]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^64]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^65]: RS 814.501
+[^41]: RS 810.305
+[^42]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^43]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^44]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^45]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^46]: RS 812.213
+[^47]: RS 812.219
+[^48]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^49]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021 (RU 2021 281). Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^50]: Privo di oggetto (RU 2022 294).
+[^51]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
+[^52]: RS 812.213
+[^53]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
+[^54]: RS 812.219
+[^55]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^56]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^57]: RS 812.213
+[^58]: RS 812.219
+[^59]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^60]: Nuovo testo giusta l’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^61]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^62]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^63]: Introdotto dall’all. n. 1 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^64]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
+[^65]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
 [^66]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^67]: RS 810.305
+[^67]: RS 814.501
 [^68]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^69]: RS 810.305
 [^70]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^71]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
-[^72]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^73]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^74]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^75]: Abrogata dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
-[^76]: RS 810.305
-[^77]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^78]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
-[^79]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
-[^80]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
-[^81]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^82]: RS 814.50
-[^83]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
-[^84]: Le mod. possono essere consultate alla RU 2020 3033.
+[^71]: RS 810.305
+[^72]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^73]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
+[^74]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
+[^75]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^76]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^77]: Abrogata dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^78]: RS 810.305
+[^79]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^80]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^81]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^82]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
+[^83]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
+[^84]: RS 814.50
+[^85]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
+[^86]: Le mod. possono essere consultate alla RU 2020 3033.
