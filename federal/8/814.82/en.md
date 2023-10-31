@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinance of 10 November 2004 on the Rotterdam Convention on the Prior Informed Consent Procedure for Certain Chemicals in International Trade (PIC Ordinance, ChemPICO)"
 short: "ChemPICO"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2004-725-20220101-en-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20231101/en/xml/fedlex-data-admin-ch-eli-cc-2004-725-20231101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Rotterdam Convention on the Prior Informed Consent Procedure
 
 (PIC Ordinance, ChemPICO)
 
-of 10 November 2004 (Status as of 1 January 2022)
+of 10 November 2004 (Status as of 1 November 2023)
 
 The Swiss Federal Council,
 
@@ -305,7 +305,7 @@ Substances marked with the symbol # in this Annex are also substances or compone
 | DDD | 72-54-8 |  |
 | DDE | 72-55-9 | Pesticide |
 | DDT # | 50-29-3 | Pesticide |
-| Decabromodiphenyl ether | 1163-19-5 | Industrial chemical |
+| Decabromodiphenyl ether # | 1163-19-5 | Industrial chemical |
 | Diazinon | 333-41-5 | Pesticide |
 | Dichlobenil | 1194-65-6 | Pesticide |
 | Dichlorvos | 62-73-7 | Pesticide |
@@ -392,7 +392,7 @@ Substances marked with the symbol # in this Annex are also substances or compone
 | Pentachlorobenzene | 608-93-5 | Pesticide, Industrial chemical |
 | Pentachlorophenol and its salts as well as pentachlorophenoxy compounds # | 87-86-5 | Pesticide, industrial chemical |
 | Perfluorooctane sulfonates (PFOS) C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, Metal salt (O-M+), halide, amide, and other derivatives including polymers) # | 1763-23-1 2795‑39-3 and other | Industrial chemical |
-| Perfluorooctanoic acid, its salts and related compounds | 335-67-1 and others | Industrial chemical |
+| Perfluorooctanoic acid, its salts and related compounds # | 335-67-1 and others | Industrial chemical |
 | Permethrin | 52645-53-1 | Pesticide |
 | Perthane | 72-56-0 | Pesticide |
 | Phorate # | 298-02-2 | Pesticide |
@@ -503,6 +503,7 @@ Annex 2
 | Commercial Pentabromodiphenyl ether including: |  | Industrial |
 | – Tetrabromodiphenyl ether | 40088-47-9 |  |
 | – Pentabromodiphenyl ether | 32534-81-9 |  |
+| Decabromdiphenyl ether | 1163-19-5 | Industrial |
 | Hexabromocyclododecane | 25637-99-4 3194-55-6 134237-50-6 134237-51-7 134237-52-8 | Industrial |
 | Perfluorooctane sulfonic acid, Perfluorooctane sulfonate, Perfluorooctane sulfonamide and Perfluorooctane sulfonyl, including: | 1763-23-1 | Industrial |
 | – Perfluorooctane sulfonic acid | 2795-39-3 |  |
@@ -517,6 +518,8 @@ Annex 2
 | – N-ethyl-N-(2-hydroxyethyl)-perfluorooctane sulfonamide | 1691-99-2 |  |
 | – N-(2-hydroxyethyl)-N-methyl-perfluorooctane sulfonamide | 24448-09-7 |  |
 | – Perfluorooctane sulfonyl fluoride | 307-35-7 |  |
+| Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds <br>including:– any related substance and its salts and polymers with a linear or branched perfluoropheptyl group with the formula C<sub>7</sub>F<sub>15</sub>- that are directly bound to another carbon atom as a structural element,any related substance and its salts and polymers with a linear or branched perfluorooctyl group with the formula C<sub>8</sub>F<sub>17</sub>- as a structural element;with the exception of:– compounds with the formula C<sub>8</sub>F<sub>17</sub>-X, whereby X = F, Cl, or Br,compounds with the formula<br>C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ or C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (whereby X′ means any group, including salts),perfluorooctanesulfonic acid (PFOS) and its derivatives; these are compounds with the molecular formula C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (whereby X means: OH, metal salts (O-M<sup>+</sup>), halogenides, amides and other derivatives, including polymers).335-67-1Industriechemikalie | 335-67-1 | Industrial |
+| Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds <br>including:– any related substance and its salts and polymers with a linear or branched perfluoropheptyl group with the formula C<sub>7</sub>F<sub>15</sub>- that are directly bound to another carbon atom as a structural element,any related substance and its salts and polymers with a linear or branched perfluorooctyl group with the formula C<sub>8</sub>F<sub>17</sub>- as a structural element; with the exception of:– compounds with the formula C<sub>8</sub>F<sub>17</sub>-X, whereby X = F, Cl, or Br,compounds with the formula<br>C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ or C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (whereby X′ means any group, including salts),perfluorooctanesulfonic acid (PFOS) and its derivatives; these are compounds with the molecular formula C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (whereby X means: OH, metal salts (O-M<sup>+</sup>), halogenides, amides and other derivatives, including polymers). | 335-67-1 | Industriechemikalie |
 | Polybrominated biphenyls (PBB) | 36355-01-8 (hexa-) 27858‑07-7 (octa-) 13654‑09-6 (deca-) | Industrial |
 | Polychlorinated biphenyls (PCB) | 1336-36-3 | Industrial |
 | Polychlorinated terphenyls (PCT) | 61788-33-8 | Industrial |
@@ -533,7 +536,7 @@ Annex 2
 | – Tributyltin linoleate | 24124-25-2 |  |
 | – Tributyltin naphthenate | 85409-17-2 |  |
 | [tab]* Only the CAS numbers of parent compounds are listed. For a list of other relevant CAS numbers, reference may be made to the relevant decision guidance document.[^40] |  |  |
-| ** All tributyltin compounds are listed in Annex III in both the industrial and pesticide categories. These chemicals were initially listed in Annex III in the pesticide category by decision RC-4/5, with the amendment entering into force on 1 February 2009. Decision RC-8/5 subsequently amended Annex III to list all tributyltin compounds in the industrial category, with the amendment entering into force on 15 September 2017. |  |  |
+| [tab]** All tributyltin compounds are listed in Annex III in both the industrial and pesticide categories. These chemicals were initially listed in Annex III in the pesticide category by decision RC-4/5, with the amendment entering into force on 1 February 2009. Decision RC-8/5 subsequently amended Annex III to list all tributyltin compounds in the industrial category, with the amendment entering into force on 15 September 2017. |  |  |
 
 [^1]: SR 813.1
 [^2]: SR 814.01
@@ -569,7 +572,7 @@ Annex 2
 [^32]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 [^33]: www.bafu.admin.ch > Themen A-Z > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > PIC
 [^34]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
-[^35]: The list can be obtained against payment from the FOEN, 3003 Bern, or accessed free of charge on the Internet at www.pic.int/Countries/Statusofratifications/tabid/1072/language/en-US/Default.aspx
+[^35]: The list can be obtained against payment from the FOEN, 3003 Bern, or accessed free of charge on the Internet at www.pic.int > Countries
 [^36]: Amended by Annex 4 No 46 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
 [^37]: SR 813.153.1
 [^38]: Amended by No II 7 of the O of 18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act, in force since 1 August 2005 (AS 2005 2695).

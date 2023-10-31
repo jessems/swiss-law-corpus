@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20220101-it-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20231101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla Convenzione di Rotterdam sulla procedura<br>di assens
 
 (Ordinanza PIC, OPICChim)
 
-del 10 novembre 2004 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 10 novembre 2004 (Stato 1° novembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -228,33 +228,33 @@ Appendice 1
 
 Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono anche sostanze o componenti di formulati pesticidi altamente pericolosi soggetti alla procedura PIC (appendice 2).
 
-| Sostanza | Numero/i CAS rilevante/i | Categoria |
+| Sostanza | Numero/i CAS <br>rilevante/i | Categoria |
 |---|---|---|
-| 1,1,1-tricloretano | 71-55-6 | Prodotto chimico industriale |
+| 1,1,1-tricloretano | 71-55-6 | Prodotto chimico <br>industriale |
 | 1,2-dibrometano (dibromuro di etilene) # | 106-93-4 | Pesticida |
 | 1,2-dicloretano (dicloruro di etilene) # | 107-06-2 |  |
 | 1,3-dicloropropene | 542-75-6 | Pesticida |
-| 2-naftilammina e i suoi sali | 91-59-8 | Prodotto chimico industriale |
+| 2-naftilammina e i suoi sali | 91-59-8 | Prodotto chimico <br>industriale |
 | Acido 2,4,5-triclorofenossiacetico<br>e i suoi sali # | 93-76-5 | Pesticida |
 | Composti 2,4,5-triclorofenossiacetile |  |  |
 | Acido 2-(2,4,5-triclorofenossi)-propionico e i suoi sali |  |  |
 | Composti 2-(2,4,5-triclorofenossi)-propionile |  |  |
-| 2,4-dinitrotoluene<br>(2,4 DNT) | 121-14-2 | Prodotto chimico industriale |
-| 4,4’-diamminodifenilmetano<br>(MDA) | 101-77-9 | Prodotto chimico industriale |
-| 4-amminodifenile e i suoi sali | 92-67-1 | Prodotto chimico industriale |
-| 4-nitrodifenile | 92-93-3 | Prodotto chimico industriale |
-| 5-ter-butil-2,4,6-trinitro-m-xilene (muschio xilene) | 81-15-2 | Prodotto chimico industriale |
+| 2,4-dinitrotoluene<br>(2,4 DNT) | 121-14-2 | Prodotto chimico <br>industriale |
+| 4,4’-diamminodifenilmetano<br>(MDA) | 101-77-9 | Prodotto chimico <br>industriale |
+| 4-amminodifenile e i suoi sali | 92-67-1 | Prodotto chimico <br>industriale |
+| 4-nitrodifenile | 92-93-3 | Prodotto chimico <br>industriale |
+| 5-ter-butil-2,4,6-trinitro-m-xilene (muschio xilene) | 81-15-2 | Prodotto chimico <br>industriale |
 | Acefato | 30560-19-1 | Pesticida |
 | Acetoclor | 34256-82-1 | Pesticida |
 | Alaclor # | 15972-60-8 | Pesticida |
 | Aldrina # | 309-00-2 | Pesticida |
-| Alcani C<sub>10</sub>-C<sub>13</sub>, cloro- # | 85535-84-8 | Prodotto chimico industriale |
+| Alcani C<sub>10</sub>-C<sub>13</sub>, cloro- # | 85535-84-8 | Prodotto chimico <br>industriale |
 | Alletrina | 584-79-2 | Pesticida |
 | Ametrina | 834-12-8 | Pesticida |
 | Amitraz | 33089-61-1 | Pesticida |
 | Antrachinone | 84-65-1 | Pesticida |
-| Arsenico e composti dell’arsenico | 7440-38-2 e altri | Pesticida |
-| Amianto: |  | Prodotto chimico industriale |
+| Arsenico e composti dell’arsenico | 7440-38-2 e <br>altri | Pesticida |
+| Amianto: |  | Prodotto chimico <br>industriale |
 | – actinolite # | 77536-66-4 |  |
 | – antofillite # | 77536-67-5 |  |
 | – amosite # | 12172-73-5 |  |
@@ -265,22 +265,22 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Bendiocarb | 22781-23-3 | Pesticida |
 | Bensulide | 741-58-2 | Pesticida |
 | Bensultap | 17606-31-4 | Pesticida |
-| Benzidina e i suoi sali | 92-87-5 | Prodotto chimico industriale |
-| Benzolo[^37] | 71-43-2 | Prodotto chimico industriale |
+| Benzidina e i suoi sali | 92-87-5 | Prodotto chimico <br>industriale |
+| Benzolo[^37] | 71-43-2 | Prodotto chimico <br>industriale |
 | Binapacril # | 485-31-4 | Pesticida |
 | Bioalletrina | 584-79-2 | Pesticida |
 | Bioresmetrina | 28434-01-7 | Pesticida |
 | Bis(triclorometil)solfone | 3064-70-8 | Pesticida |
 | Bitertanolo | 55179-31-2 | Pesticida |
-| Cromato di piombo | 7758-97-6 | Prodotto chimico industriale |
-| Piombo cromato molibdato solfato rosso (colorante CI Pigment Red 104) | 12656-85-8 | Prodotto chimico industriale |
-| Giallo di piombo solfo-cromato (colorante CI Pigment Yellow 34) | 1344-37-2 | Prodotto chimico industriale |
+| Cromato di piombo | 7758-97-6 | Prodotto chimico <br>industriale |
+| Piombo cromato molibdato solfato rosso (colorante CI Pigment Red 104) | 12656-85-8 | Prodotto chimico <br>industriale |
+| Giallo di piombo solfo-cromato (colorante CI Pigment Yellow 34) | 1344-37-2 | Prodotto chimico <br>industriale |
 | Bromacil | 314-40-9 | Pesticida |
-| Bromuro di metano | 74-83-9 | Prodotto chimico industriale |
+| Bromuro di metano | 74-83-9 | Prodotto chimico <br>industriale |
 | Butafenacil | 134605-64-4 | Pesticida |
 | Butraline | 33629-47-9 | Pesticida |
 | Butilato | 2008-41-5 | Pesticida |
-| Cadmio e composti del cadmio | 7440-43-9 e altri | Prodotto chimico industriale |
+| Cadmio e composti del cadmio | 7440-43-9 e altri | Prodotto chimico <br>industriale |
 | Cadusafos | 95465-99-9 | Pesticida |
 | Carbaril | 63-25-2 | Pesticida |
 | Carbendazim | 10605-21-7 | Pesticida |
@@ -289,7 +289,7 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Clordano # | 57-74-9 | Pesticida |
 | Clordecone (Kepon) | 143-50-0 | Pesticida |
 | Clorfenvinfos | 470-90-6 | Pesticida |
-| Cloroformio | 67-66-3 | Prodotto chimico industriale |
+| Cloroformio | 67-66-3 | Prodotto chimico <br>industriale |
 | Cloropicrin | 76-06-2 | Pesticida |
 | Clortal-dimetile | 1861-32-1 | Pesticida |
 | Cloruro di colina | 67-48-1 | Pesticida |
@@ -302,7 +302,7 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | DDD | 72-54-8 |  |
 | DDE | 72-55-9 | Pesticida |
 | DDT # | 50-29-3 | Pesticida |
-| Decabromodifeniletere | 1163-19-5 | Prodotto chimico industriale |
+| Decabromodifeniletere # | 1163-19-5 | Prodotto chimico <br>industriale |
 | Diazinone | 333-41-5 | Pesticida |
 | Diclobenil | 1194-65-6 | Pesticida |
 | Diclorvos | 62-73-7 | Pesticida |
@@ -310,12 +310,12 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Dicofol | 115-32-2 | Pesticida |
 | Dicrotofos | 141-66-2 | Pesticida |
 | Dieldrina # | 60-57-1 | Pesticida |
-| Diisobutilftalato<br>(DIBP) | 84-69-5 | Prodotto chimico industriale |
+| Diisobutilftalato<br>(DIBP) | 84-69-5 | Prodotto chimico <br>industriale |
 | Dimetenammide | 87674-68-8 | Pesticida |
 | Diniconazolo-M | 83657-18-5 | Pesticida |
 | Dinitro-orto-cresolo (DNOC) e suoi sali (come sale di ammonio, sale di potassio e sale di sodio) # | 534-52-1 2980-64-5 5787-96-2 2312-76-7 | Pesticida |
 | Dinocap | 131-72-6 | Pesticida |
-| Di-µ-ossi-di-n-butilstannio-idrossiborano (DBB) | 75113-37-0 | Prodotto chimico industriale |
+| Di-µ-ossi-di-n-butilstannio-idrossiborano (DBB) | 75113-37-0 | Prodotto chimico <br>industriale |
 | Dinoseb e i suoi acetati e sali # | 88-85-7 | Pesticida |
 | Dinoterb | 1420-07-1 | Pesticida |
 | Endosulfan # | 115-29-7 | Pesticida |
@@ -323,7 +323,7 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Etion | 563-12-2 | Pesticida |
 | Etossichina | 91-53-2 | Pesticida |
 | Ossido di etilene # | 75-21-8 | Pesticida |
-| CFC: tutti i clorofluorocarburi completamente alogenati con fino a 3 atomi di C |  | Prodotto chimico industriale |
+| CFC: tutti i clorofluorocarburi completamente alogenati con fino a 3 atomi di C |  | Prodotto chimico <br>industriale |
 | Fenarimol | 60168-88-9 | Pesticida |
 | Fenbutatin ossido | 13356-08-6 | Pesticida |
 | Fenitrotione | 122-14-5 | Pesticida |
@@ -336,22 +336,22 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Flusilazolo | 85509-19-9 | Pesticida |
 | Furatiocarb | 65907-30-4 | Pesticida |
 | Guazatina | 108173-90-6 | Pesticida |
-| Naftaline alogenate (con formula C<sub>10</sub>H<sub>n</sub>X<sub>8-n</sub> in cui X=alogeno e 0 ≤ n ≤ 7) |  | Prodotto chimico industriale |
-| Aloni: tutti i fluorocarburi bromati completamente alogenati con fino a 3 atomi di C |  | Prodotto chimico industriale |
+| Naftaline alogenate (con formula C<sub>10</sub>H<sub>n</sub>X<sub>8-n</sub> in cui X=alogeno e 0 ≤ n ≤ 7) |  | Prodotto chimico <br>industriale |
+| Aloni: tutti i fluorocarburi bromati completamente alogenati con fino a 3 atomi di C |  | Prodotto chimico <br>industriale |
 | HCH (isomeri misti) # | 608-73-1 | Pesticida |
-| Eptabromodifeniletere C<sub>12</sub>H<sub>3</sub>Br<sub>7</sub>O # | 68928-80-3 | Prodotto chimico industriale |
+| Eptabromodifeniletere C<sub>12</sub>H<sub>3</sub>Br<sub>7</sub>O # | 68928-80-3 | Prodotto chimico <br>industriale |
 | Eptacloro # | 76-44-8 | Pesticida |
 | Eptacloroepossido | 1024-57-3 | Pesticida, prodotto chimico industriale |
-| Esabromociclododecani (HBCDD) # | 3194-55-6 25637-99-4 | Prodotto chimico industriale |
-| Alfa-esabromociclododecano# | 134237-50-6 | Prodotto chimico industriale |
-| Beta-esabromociclododecano# | 134237-51-7 | Prodotto chimico industriale |
-| Gamma-esabromociclododecano# | 134237-52-8 | Prodotto chimico industriale |
-| Esabromodifeniletere C<sub>12</sub>H<sub>4</sub>Br<sub>6</sub>O # | 36483-60-0 | Prodotto chimico industriale |
+| Esabromociclododecani (HBCDD) # | 3194-55-6 25637-99-4 | Prodotto chimico <br>industriale |
+| Alfa-esabromociclododecano# | 134237-50-6 | Prodotto chimico <br>industriale |
+| Beta-esabromociclododecano# | 134237-51-7 | Prodotto chimico <br>industriale |
+| Gamma-esabromociclododecano# | 134237-52-8 | Prodotto chimico <br>industriale |
+| Esabromodifeniletere C<sub>12</sub>H<sub>4</sub>Br<sub>6</sub>O # | 36483-60-0 | Prodotto chimico <br>industriale |
 | Esaclorobenzolo # | 118-74-1 | Pesticida |
-| Esaclorobutadiene | 87-68-3 | Prodotto chimico industriale |
+| Esaclorobutadiene | 87-68-3 | Prodotto chimico <br>industriale |
 | Esaconazolo | 79983-71-4 | Pesticida |
-| HBFC: tutti i fluorocarburi bromati parzialmente alogenati con fino a 3 atomi di C |  | Prodotto chimico industriale |
-| HCFC: tutti i clorofluorocarburi parzialmente alogenati con fino a 3 atomi di C |  | Prodotto chimico industriale |
+| HBFC: tutti i fluorocarburi bromati parzialmente alogenati con fino a 3 atomi di C |  | Prodotto chimico <br>industriale |
+| HCFC: tutti i clorofluorocarburi parzialmente alogenati con fino a 3 atomi di C |  | Prodotto chimico <br>industriale |
 | Idrametilnon | 67485-29-4 | Pesticida |
 | Ioxynil | 1689-83-4 | Pesticida |
 | Isodrina | 465-73-6 | Pesticida |
@@ -366,15 +366,15 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Mevinfos | 7786-34-7 | Pesticida |
 | Mirex | 2385-85-5 | Pesticida, prodotto chimico industriale |
 | Monolinuron | 1746-81-2 | Pesticida |
-| Monometildibromodifenilmetano | 99688-47-8 | Prodotto chimico industriale |
-| Monometildiclordifenilmetano |  | Prodotto chimico industriale |
-| Monometiltetraclorodifenilmetano | 76253-60-6 | Prodotto chimico industriale |
+| Monometildibromodifenilmetano | 99688-47-8 | Prodotto chimico <br>industriale |
+| Monometildiclordifenilmetano |  | Prodotto chimico <br>industriale |
+| Monometiltetraclorodifenilmetano | 76253-60-6 | Prodotto chimico <br>industriale |
 | Nabam | 142-59-6 | Pesticida |
 | Naled | 300-76-5 | Pesticida |
 | Nonilfenolo |  | Pesticida, prodotto chimico industriale |
 | Nonilfenolo etossilato |  | Pesticida, prodotto chimico industriale |
 | Novaluron | 116714-46-6 | Pesticida |
-| Ottabromodifeniletere C<sub>12</sub>H<sub>2</sub>Br<sub>8</sub>O | 32536-52-0 | Prodotto chimico industriale |
+| Ottabromodifeniletere C<sub>12</sub>H<sub>2</sub>Br<sub>8</sub>O | 32536-52-0 | Prodotto chimico <br>industriale |
 | Ottilfenolo |  | Pesticida, prodotto chimico industriale |
 | Ottilfenolo etossilato |  | Pesticida, prodotto chimico industriale |
 | Ometoato | 1113-02-6 | Pesticida |
@@ -382,18 +382,18 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Ossidemeton-metile | 301-12-2 | Pesticida |
 | Paratione # | 56-38-2 | Pesticida |
 | Pebulato | 1114-71-2 | Pesticida |
-| Pentabromodifeniletere C<sub>12</sub>H<sub>5</sub>Br<sub>5</sub>O # | 32534-81-9 | Prodotto chimico industriale |
+| Pentabromodifeniletere C<sub>12</sub>H<sub>5</sub>Br<sub>5</sub>O # | 32534-81-9 | Prodotto chimico <br>industriale |
 | Pentaclorobenzene | 608-93-5 | Pesticida, prodotto chimico industriale |
 | Pentaclorofenolo e i suoi sali nonché <br>i composti di pentaclorofenossici # | 87-86-5 | Pesticida, prodotto chimico industriale |
-| Acido perfluoroottanoico, i suoi sali e le sostanze correlate | 335-67-1<br>e altri | Prodotto chimico industriale |
-| Perfluorottano sulfonati (PFOS) C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, sale metallico (O<sup>–</sup>M<sup>+</sup>), alogenuro, ammide, e altri derivati compresi i polimeri) # | 1763-23-1 2795-39-3 e altri | Prodotto chimico industriale |
+| Acido perfluoroottanoico, i suoi sali e le sostanze correlate # | 335-67-1<br>e altri | Prodotto chimico <br>industriale |
+| Perfluorottano sulfonati (PFOS) C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, sale metallico (O<sup>–</sup>M<sup>+</sup>), alogenuro, ammide, e altri derivati compresi i polimeri) # | 1763-23-1 2795-39-3 e altri | Prodotto chimico <br>industriale |
 | Permetrina | 52645-53-1 | Pesticida |
 | Pertano | 72-56-0 | Pesticida |
 | Forate# | 298-02-2 | Pesticida |
 | Fosalone | 2310-17-0 | Pesticida |
-| Bifenili polibromurati (PBB) # | 36355-01-8 (esa‑) 27858-07-7 (otta-) 13654-09-6 (deca-) | Prodotto chimico industriale |
-| Bifenili policlorurati (PCB) # | 1336-36-3 | Prodotto chimico industriale |
-| Trifenili policlorurati (PCT) # | 61788-33-8 | Prodotto chimico industriale |
+| Bifenili polibromurati (PBB) # | 36355-01-8 (esa‑) 27858-07-7 (otta-) 13654-09-6 (deca-) | Prodotto chimico <br>industriale |
+| Bifenili policlorurati (PCB) # | 1336-36-3 | Prodotto chimico <br>industriale |
+| Trifenili policlorurati (PCT) # | 61788-33-8 | Prodotto chimico <br>industriale |
 | Procimidone | 32809-16-8 | Pesticida |
 | Prometrina | 7287-19-6 | Pesticida |
 | Propaclor | 1918-16-7 | Pesticida |
@@ -409,14 +409,14 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Siduron | 1982-49-6 | Pesticida |
 | Simazina | 122-34-9 | Pesticida |
 | Strobano | 8001-50-1 | Pesticida |
-| Oli di catrame | 8001-58-9, 61789-28-4, 84650-04-4, 90640-84-9, 65996-91-0, 90640-80-5, 65996-85-2, 8021-39-4, 122384-78-5 | Prodotto chimico industriale |
+| Oli di catrame | 8001-58-9, 61789-28-4, 84650-04-4, 90640-84-9, 65996-91-0, 90640-80-5, 65996-85-2, 8021-39-4, 122384-78-5 | Prodotto chimico <br>industriale |
 | Telodrina | 297-78-9 | Pesticida |
 | Temefos | 3383-96-8 | Pesticida |
 | Terbacil | 5902-51-2 | Pesticida |
 | Terbufos | 13071-79-9 | Pesticida |
 | Terbutrina | 886-50-0 | Pesticida |
-| tetrabromodifeniletere C<sub>12</sub>H<sub>6</sub>Br<sub>4</sub>O # | 40088-47-9 | Prodotto chimico industriale |
-| Tetracloruro di carbonio | 56-23-5 | Prodotto chimico industriale |
+| tetrabromodifeniletere C<sub>12</sub>H<sub>6</sub>Br<sub>4</sub>O # | 40088-47-9 | Prodotto chimico <br>industriale |
+| Tetracloruro di carbonio | 56-23-5 | Prodotto chimico <br>industriale |
 | Tetraclorofenolo e i suoi sali nonché i composti di tetraclorofenossici |  |  |
 | Tetraclorvinfos | 22248-79-9 | Pesticida |
 | Tetradifon | 116-29-0 | Pesticida |
@@ -432,9 +432,9 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Tridemorf | 24602-86-6 | Pesticida |
 | Triflumuron | 64628-44-0 | Pesticida |
 | Trifluralin | 1582-09-8 | Pesticida |
-| Fosfato di tris (2,3-dibromopropile) # | 126-72-7 | Prodotto chimico industriale |
-| Fosfato di tris(2-cloroetile) (TCEP) | 115-96-8 | Prodotto chimico industriale |
-| Tris-azidirinil-fosfinossido | 545-55-1 | Prodotto chimico industriale |
+| Fosfato di tris (2,3-dibromopropile) # | 126-72-7 | Prodotto chimico <br>industriale |
+| Fosfato di tris(2-cloroetile) (TCEP) | 115-96-8 | Prodotto chimico <br>industriale |
+| Tris-azidirinil-fosfinossido | 545-55-1 | Prodotto chimico <br>industriale |
 | Vamidotion | 2275-23-2 | Pesticida |
 | Vinclozolin | 50471-44-8 | Pesticida |
 | Zineb | 12122-67-7 | Pesticida |
@@ -448,7 +448,7 @@ Appendice 2
 
 (La presente appendice corrisponde all’allegato III della Convenzione PIC)
 
-| Sostanza/formulato pesticida altamente pericoloso | Numero/i CAS rilevante/i | Categoria |
+| Sostanza/formulato pesticida altamente pericoloso | Numero/i CAS <br>rilevante/i | Categoria |
 |---|---|---|
 | 2,4,5-T e i suoi sali ed esteri | 93-76-5* | Pesticida |
 | Alaclor | 15972-60-8 | Pesticida |
@@ -488,20 +488,21 @@ Appendice 2
 | – di tirame a una concentrazione uguale o superiore al 15 % | 137-26-8 |  |
 | Phosphamidon (formulati liquidi solubili della sostanza con oltre 1000 g/l di ingrediente attivo) | 13171-21-6 (miscela, [E] e [Z]-isomeri) 23783-98-4 ([Z]-isomero) 297-99-4 ([E]-isomero) | Formulato pesticida altamente pericoloso |
 | Methylparathion (alcuni formulati di concentrati emulsionabili (EC) con il 19,5 % o più di ingrediente attivo e polveri contenenti l’1,5 % o più di ingrediente attivo) | 298-00-0 | Formulato pesticida altamente pericoloso |
-| Amianto: |  | Prodotto chimico industriale |
+| Amianto: |  | Prodotto chimico <br>industriale |
 | – actinolite | 77536-66-4 |  |
 | – antofillite | 77536-67-5 |  |
 | – amosite | 12172-73-5 |  |
 | – crocidolite | 12001-28-4 |  |
 | – tremolite | 77536-68-6 |  |
-| Ottabromodifeniletere commerciale, incluse le seguenti sostanze: |  | Prodotto chimico industriale |
+| Ottabromodifeniletere commerciale, incluse le seguenti sostanze: |  | Prodotto chimico <br>industriale |
 | – esabromodifeniletere | 36483-60-0 |  |
 | – eptabromodifeniletere | 68928-80-3 |  |
-| Pentabromodifeniletere commerciale, incluse le seguenti sostanze: |  | Prodotto chimico industriale |
+| Pentabromodifeniletere commerciale, incluse le seguenti sostanze: |  | Prodotto chimico <br>industriale |
 | – tetrabromodifeniletere | 40088-47-9 |  |
 | – pentabromodifeniletere | 32534-81-9 |  |
-| Esabromociclododecano | 25637-99-4 3194-55-6 134237-50-6 134237-51-7 134237-52-8 | Prodotto chimico industriale |
-| Acido perfluorottano solfonico, perfluorottani sulfonati, perfluorottani sulfonamidi e perfluorottani sulfonili, incluse le seguenti sostanze: |  | Prodotto chimico industriale |
+| Decabromodifeniletere | 1163-19-5 | Prodotto chimico <br>industriale |
+| Esabromociclododecano | 25637-99-4 3194-55-6 134237-50-6 134237-51-7 134237-52-8 | Prodotto chimico <br>industriale |
+| Acido perfluorottano solfonico, perfluorottani sulfonati, perfluorottani sulfonamidi e perfluorottani sulfonili, incluse le seguenti sostanze: |  | Prodotto chimico <br>industriale |
 | – acido perfluorottano solfonico | 1763-23-1 |  |
 | – perfluorottano sulfonato di potassio | 2795-39-3 |  |
 | – perfluorottano sulfonato di litio | 29457-72-5 |  |
@@ -514,13 +515,14 @@ Appendice 2
 | – N-etil-N-(2-idrossietil) perfluorottano sulfonamide | 1691-99-2 |  |
 | – N-(2- idrossietil)-N- metilperfluorottano sulfonamide | 24448-09-7 |  |
 | – fluoruro di perfluorottano sulfonile | 307-35-7 |  |
-| Bifenili polibromurati (PBB) | 36355-01-8 (esa-) 27858-07-7 (otta-) 13654-09-6 (deca-) | Prodotto chimico industriale |
-| Bifenili policlorurati (PCB) | 1336-36-3 | Prodotto chimico industriale |
-| Trifenili policlorurati (PCT) | 61788-33-8 | Prodotto chimico industriale |
-| Paraffine clorurate a catena corta | 85535-84-8 | Prodotto chimico industriale |
-| Piombo tetraetile | 78-00-2 | Prodotto chimico industriale |
-| Piombo tetrametile | 75-74-1 | Prodotto chimico industriale |
-| Fosfato di tris (2,3-dibromopropile) | 126-72-7 | Prodotto chimico industriale |
+| Acido perfluoroottanoico (PFOA), i suoi sali e i composti correlati, <br>comprese:– tutte le sostanze correlate nonché i loro sali e polimeri con un gruppo perfluoroeptil lineare o ramificato con la formula C<sub>7</sub>F<sub>15</sub>- direttamente collegato a un altro atomo di carbonio come elemento strutturale,– tutte le sostanze correlate nonché i loro sali e polimeri con un gruppo perfluoroottil lineare o ramificato con la formula C<sub>8</sub>F<sub>17</sub>- come elemento strutturale; esclusi:− i composti con la formula C<sub>8</sub>F<sub>17</sub>-X, dove X = F, CI, Br,− i composti con la formula C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ oppure C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (dove X′ designa un qualsivoglia gruppo, compresi alcuni sali),− l’acido perfluorottano solfonico (PFOS) e i suoi derivati; (C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (dove X = OH, sale metallico (O-M+), alogenuro, ammide e altri derivati, compresi i polimeri). | 335-67-1 | Prodotto chimico <br>industriale |
+| Bifenili polibromurati (PBB) | 36355-01-8 (esa-) 27858-07-7 (otta-) 13654-09-6 (deca-) | Prodotto chimico <br>industriale |
+| Bifenili policlorurati (PCB) | 1336-36-3 | Prodotto chimico <br>industriale |
+| Trifenili policlorurati (PCT) | 61788-33-8 | Prodotto chimico <br>industriale |
+| Paraffine clorurate a catena corta | 85535-84-8 | Prodotto chimico <br>industriale |
+| Piombo tetraetile | 78-00-2 | Prodotto chimico <br>industriale |
+| Piombo tetrametile | 75-74-1 | Prodotto chimico <br>industriale |
+| Fosfato di tris (2,3-dibromopropile) | 126-72-7 | Prodotto chimico <br>industriale |
 | Tutti i composti del tributilstagno, compresi:– ossido di tributilstagno– fluoruro di tributilstagno– metacrilato di tributilstagno– benzoato di tributilstagno– cloruro di tributilstagno– linoleato di tributilstagno– naftenato di tributilstagno | 56-35-9 1983-10-4 2155-70-6 4342-36-3 1461-22-9 24124-25-2 85409-17-2 | Pesticida/<br>prodotto chimico <br>industriale** |
 | * Sono indicati solo i numeri CAS dei composti d’origine. Per ottenere un elenco degli altri numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione pertinente (Decision Guidance Document, DGD)[^38].** Tutti i composti del tributilstagno sono iscritti nell’appendice III della Convenzione PIC sia nella categoria «pesticida» sia nella categoria «prodotto chimico industriale». Dapprima questi prodotti chimici erano stati iscritti nell’appendice III nella categoria «pesticida» in seguito alla decisione RC-4/5 della Conferenza delle parti. L’emendamento all’appendice III è entrato in vigore il 1° febbraio 2009. Successivamente l’appendice III è stata modificata dalla decisione RC-8/5 della Conferenza delle Parti per includere tutti i composti di tributilstagno nella categoria «prodotto chimico industriale». Questa modifica è entrata in vigore il 15 settembre 2017. |  |  |
 
