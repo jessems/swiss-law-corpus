@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Federal Act of 17 December 2004 on Freedom of Information in the Administration (Freedom of Information Act, FoIA)"
 short: "FoIA"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2006-355-20230901-en-xml-4.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20231101/en/xml/fedlex-data-admin-ch-eli-cc-2006-355-20231101-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Freedom of Information in the Administration
 
 (Freedom of Information Act, FoIA)
 
-of 17 December 2004 (Status as of 1 September 2023)
+of 17 December 2004 (Status as of 1 November 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -77,7 +77,7 @@ Special provisions contained in other Federal Acts are reserved where they:
 - a. declare certain information secret; or
 - b. declare the access to certain information to be subject to requirements derogating from those set out herein;
 
-###### Art. 5 Official Documents
+###### Art. 5 Official documents
 
 <sup>1</sup>
 
@@ -180,52 +180,46 @@ The Federal Council shall enact regulations governing the particulars of this pr
 
 <sup>1</sup>
 
-A request for mediation may be filed by any person:
+A request for mediation may be filed by any person:[^13]
 
 - a. whose access to official documents has been restricted, deferred or refused;
 - b. whose application was not decided by the authority within the deadline;
 - c. who was consulted pursuant to Article 11, should the authority intend granting access contrary to his or her wishes.
 
-<sup>2</sup> The request for mediation must be filed in writing with the Federal Data Protection and Information Commissioner (FDPIC) within 20 days of receipt of the decision from the authority or the date of the authority’s failure to comply with the deadline.[^13]
+<sup>2</sup> The request for mediation must be filed in writing with the Federal Data Protection and Information Commissioner (FDPIC) within 20 days of receipt of the decision from the authority or the date of the authority’s failure to comply with the deadline.[^14]
 
 <sup>3</sup> If a settlement is reached through mediation, the proceedings are deemed to be concluded.
 
 ###### Art. 14 Recommendation
 
-If no settlement is reached through mediation, the FDPIC[^14] shall provide the participants to the mediation proceedings with a written recommendation within 30 days of receipt of the request for mediation.
+If no settlement is reached through mediation, the FDPIC[^15] shall provide the participants to the mediation proceedings with a written recommendation within 30 days of receipt of the request for mediation.
 
 ###### Art. 15 Ruling
 
-<sup>1</sup> Within ten days of receipt of the recommendation, the applicant or the person consulted may request a ruling pursuant to Article 5 of the Administrative Procedure Act of 20 December 1968[^15].
+<sup>1</sup> Within ten days of receipt of the recommendation, the applicant or the person consulted may request a ruling pursuant to Article 5 of the Administrative Procedure Act of 20 December 1968[^16].
 
 <sup>2</sup>
 
 Furthermore, the authority shall issue a ruling, where, contrary to the recommendation, it intends to:
 
 - a. restrict, defer or refuse the right of access to an official document;
-- b.[^16] grant the right of access to an official document where access may adversely affect the privacy of third parties.
+- b.[^17] grant the right of access to an official document where access may adversely affect the privacy of third parties.
 
 <sup>3</sup> A ruling shall be issued within 20 days of receipt of the recommendation or the request pursuant to paragraph 1 above.
 
-###### Art. 16[^17] Appeal
+###### Art. 16[^18] Appeal
 
 <sup>1</sup> The appeals procedure is subject to the general provisions found in the relevant legislation governing the federal administration of justice.
 
 <sup>2</sup> The appeal instances shall also have access to official documents which are secret.
 
-###### Art. 17 Fees
+###### Art. 17 Access to official documents free of charge[^19]
 
-<sup>1</sup> Access to official documents is normally subject to payment of a fee.[^18]
+<sup>1</sup> No fees are charged in the procedure for access to official documents.[^20]
 
-<sup>2</sup>
+<sup>2</sup> By way of exception, fees may be charged if an application for access requires particularly extensive processing. The Federal Council shall regulate the details and fee rates on the basis of the effective costs incurred. The applicant shall be notified in advance of any intention of the authority to charge a fee and of the amount of the fee.[^21]
 
-No fee is charged for:
-
-- a. the processing of an application which gives rise to minimal costs;
-- b. mediation proceedings (Art. 13); and
-- c. proceedings relating to the issuing of a ruling (Art. 15).
-
-<sup>3</sup> The Federal Council shall regulate the details and fee rates on the basis of the effective costs incurred. Specific provisions set out in other legislation are reserved.
+<sup>3</sup> No fees are charged in any cases of mediation proceedings (Art. 13) or proceedings for the issue of a ruling (Art. 15).[^22]
 
 <sup>4</sup> Fees may, in all cases, be charged for providing reports, brochures and other printed material and information carriers.
 
@@ -233,11 +227,11 @@ No fee is charged for:
 
 ###### Art. 18 Duties and Competencies
 
-The FDPIC shall, in particular, have the following duties and powers under this Act:[^19]
+The FDPIC shall, in particular, have the following duties and powers under this Act:[^23]
 
-- a.[^20] He or she shall conduct mediation proceedings (Art. 13) and make a recommendation (Art. 14), if mediation does not succeed.
-- b.[^21] He or she shall provide information, *ex officio* or at the request of individuals or authorities, on the modalities governing access to official documents.
-- c.[^22] He or she shall comment on draft federal legislation and federal measures which have a fundamental impact on the principle of freedom of information.
+- a.[^24] He or she shall conduct mediation proceedings (Art. 13) and make a recommendation (Art. 14), if mediation does not succeed.
+- b.[^25] He or she shall provide information, *ex officio* or at the request of individuals or authorities, on the modalities governing access to official documents.
+- c.[^26] He or she shall comment on draft federal legislation and federal measures which have a fundamental impact on the principle of freedom of information.
 
 ###### Art. 19 Evaluation
 
@@ -251,7 +245,7 @@ The FDPIC shall, in particular, have the following duties and powers under this 
 
 <sup>1</sup> Within the context of mediation proceedings, the FDPIC shall have access to official documents, even if they are subject to secrecy.
 
-<sup>2</sup> The FDPIC shall be subject to official secrecy to the same extent as the authorities whose official documents he or she inspects or from whom he or she obtains information.[^23]
+<sup>2</sup> The FDPIC shall be subject to official secrecy to the same extent as the authorities whose official documents he or she inspects or from whom he or she obtains information.[^27]
 
 # Section 5 Final Provisions
 
@@ -271,13 +265,17 @@ Amendments to existing legislation are regulated in the Annex.
 
 This Act applies to official documents produced or received by authorities after its commencement.
 
+###### Art. 23a[^28] Transitional provision to the Amendment of 30 September 2022
+
+The previous law applies to applications that are pending on the date that the Amendment of 30 September 2022 comes into force.
+
 ###### Art. 24 Referendum and commencement
 
 <sup>1</sup> This Act shall be subject to optional referendum.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 July 2006[^24]
+Commencement date: 1 July 2006[^29]
 
 Annex
 
@@ -287,7 +285,7 @@ Annex
 
 The federal acts below are amended as follows:
 
-...[^25]
+...[^30]
 
 [^1]: SR 101
 [^2]: BBl 2003 1963
@@ -301,16 +299,21 @@ The federal acts below are amended as follows:
 [^10]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^11]: Second sentence amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^12]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^13]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^14]: Name in accordance with Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941). This change has been made throughout the text.
-[^15]: SR 172.021
-[^16]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^17]: Amended by Annex No 7 the Federal Administrative Court Act of 17June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^18]: The correction of 19 Aug. 2014 relates to the Italian text only (AS 2014 2599).
-[^19]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^20]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^21]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^22]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^13]: The correction of 30 Sept. 2022, published on 25 Sept. 2023, relates to the Italian text only (AS 2023 538).
+[^14]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^15]: Name in accordance with Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941). This change has been made throughout the text.
+[^16]: SR 172.021
+[^17]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^18]: Amended by Annex No 7 the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^19]: Amended by No I of the FA of 30 Sept. 2022, in force since 1 Nov. 2023 (AS 2023 584; BBL 2020 8337, 9369).
+[^20]: Amended by No I of the FA of 30 Sept. 2022, in force since 1 Nov. 2023 (AS 2023 584; BBL 2020 8337, 9369).
+[^21]: Amended by No I of the FA of 30 Sept. 2022, in force since 1 Nov. 2023 (AS 2023 584; BBL 2020 8337, 9369).
+[^22]: Amended by No I of the FA of 30 Sept. 2022, in force since 1 Nov. 2023 (AS 2023 584; BBL 2020 8337, 9369).
 [^23]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^24]: FCD of 24 May 2006.
-[^25]: The amendments may be consulted under AS 2006 2319.
+[^24]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^25]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^26]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^27]: Amended by Annex 1 No II 10 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^28]: Inserted by No I of the FA of 30 Sept. 2022, in force since 1 Nov. 2023 (AS 2023 584; BBL 2020 8337, 9369).
+[^29]: FCD of 24 May 2006.
+[^30]: The amendments may be consulted under AS 2006 2319.

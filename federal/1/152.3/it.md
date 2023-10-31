@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Legge federale del 17 dicembre 2004 sul principio di trasparenza dell'amministrazione (Legge sulla trasparenza, LTras)"
 short: "LTras"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2006-355-20230901-it-xml-7.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2006-355-20231101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul principio di trasparenza dell’amministrazione
 
 (Legge sulla trasparenza, LTras)
 
-del 17 dicembre 2004 (Stato 1° settembre 2023)
+del 17 dicembre 2004 (Stato 1° novembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -177,52 +177,46 @@ Il Consiglio federale disciplina le modalità della procedura:
 
 <sup>1</sup>
 
-Può presentare una domanda scritta di mediazione la persona:
+Può presentare una domanda di mediazione la persona:[^13]
 
 - a. il cui accesso a documenti ufficiali è limitato, differito o negato;
 - b. sulla cui domanda l’autorità non si è pronunciata entro il termine; o
 - c. che è stata consultata secondo l’articolo 11, se l’autorità intende accordare l’accesso contro la sua volontà.
 
-<sup>2</sup> La domanda di mediazione deve essere presentata per scritto all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) entro venti giorni dalla ricezione della presa di posizione dell’autorità o dallo scadere del termine di cui l’autorità dispone per prendere posizione.[^13]
+<sup>2</sup> La domanda di mediazione deve essere presentata per scritto all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) entro venti giorni dalla ricezione della presa di posizione dell’autorità o dallo scadere del termine di cui l’autorità dispone per prendere posizione.[^14]
 
 <sup>3</sup> Se la mediazione ha successo, la pratica è tolta dal ruolo.
 
 ###### Art. 14 Raccomandazione
 
-Se la mediazione non ha successo, l’IFPDT[^14] emana, entro trenta giorni dalla ricezione della domanda di mediazione, una raccomandazione scritta all’attenzione dei partecipanti alla procedura.
+Se la mediazione non ha successo, l’IFPDT[^15] emana, entro trenta giorni dalla ricezione della domanda di mediazione, una raccomandazione scritta all’attenzione dei partecipanti alla procedura.
 
 ###### Art. 15 Decisione
 
-<sup>1</sup> Il richiedente o la persona consultata può chiedere, entro dieci giorni dalla ricezione della raccomandazione, l’emanazione di una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^15] sulla procedura amministrativa.
+<sup>1</sup> Il richiedente o la persona consultata può chiedere, entro dieci giorni dalla ricezione della raccomandazione, l’emanazione di una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^16] sulla procedura amministrativa.
 
 <sup>2</sup>
 
 Per il resto l’autorità pronuncia una decisione se, diversamente da quanto raccomandato:
 
 - a. intende limitare, differire o negare il diritto di accesso a un documento ufficiale;
-- b.[^16] intende accordare il diritto di accesso a un documento ufficiale la cui consultazione potrebbe ledere la sfera privata di terzi.
+- b.[^17] intende accordare il diritto di accesso a un documento ufficiale la cui consultazione potrebbe ledere la sfera privata di terzi.
 
 <sup>3</sup> La decisione è pronunciata entro venti giorni dalla ricezione della raccomandazione o dalla ricezione della richiesta di decisione ai sensi del capoverso 1.
 
-###### Art. 16[^17] Ricorso
+###### Art. 16[^18] Ricorso
 
 <sup>1</sup> La procedura di ricorso è retta dalle disposizioni generali della procedura amministrativa federale.
 
 <sup>2</sup> Le autorità di ricorso hanno anche accesso ai documenti ufficiali sottoposti al segreto d’ufficio.
 
-###### Art. 17 Emolumenti
+###### Art. 17 Gratuità dell’accesso a documenti ufficiali[^19]
 
-<sup>1</sup> L’accesso a documenti ufficiali è di norma soggetto al versamento di un emolumento.[^18]
+<sup>1</sup> Nella procedura per l’accesso a documenti ufficiali non sono riscossi emolumenti.[^20]
 
-<sup>2</sup>
+<sup>2</sup> Eccezionalmente possono essere riscossi emolumenti se la domanda di accesso richiede un trattamento particolarmente dispendioso da parte dell’autorità. Il Consiglio federale disciplina i dettagli e stabilisce la tariffa degli emolumenti in funzione del dispendio. Se intende riscuotere un emolumento, l’autorità ne informa previamente il richiedente, indicandogliene l’ammontare.[^21]
 
-Non vengono riscossi emolumenti per:
-
-- a. le domande il cui trattamento richiede poco lavoro;
-- b. la procedura di mediazione (art. 13); e
-- c. la procedura di decisione (art. 15).
-
-<sup>3</sup> Il Consiglio federale disciplina i dettagli e stabilisce la tariffa degli emolumenti in funzione del dispendio. Rimangono salve le disposizioni speciali previste in altre leggi federali.
+<sup>3</sup> Nella procedura di mediazione (art. 13) e nella procedura di decisione (art. 15) non sono mai riscossi emolumenti.[^22]
 
 <sup>4</sup> Per la fornitura di rapporti, opuscoli o altri documenti stampati e supporti di informazione può in ogni caso essere riscosso un emolumento.
 
@@ -230,7 +224,7 @@ Non vengono riscossi emolumenti per:
 
 ###### Art. 18 Compiti e competenze
 
-Secondo la presente legge, l’IFPDT ha in particolare i compiti e le competenze seguenti:[^19]
+Secondo la presente legge, l’IFPDT ha in particolare i compiti e le competenze seguenti:[^23]
 
 - a. dirige la procedura di mediazione (art. 13) ed emana una raccomandazione se la mediazione non ha successo (art. 14);
 - b. d’ufficio o su richiesta, informa i privati e le autorità sulle modalità di accesso ai documenti ufficiali;
@@ -248,7 +242,7 @@ Secondo la presente legge, l’IFPDT ha in particolare i compiti e le competenze
 
 <sup>1</sup> Nell’ambito della procedura di mediazione, l’IFPDT ha anche accesso ai documenti ufficiali soggetti al segreto d’ufficio.
 
-<sup>2</sup> L’IFPDT sottostà al segreto d’ufficio nella stessa misura delle autorità di cui consulta i documenti ufficiali o da cui ottiene informazioni.[^20]
+<sup>2</sup> L’IFPDT sottostà al segreto d’ufficio nella stessa misura delle autorità di cui consulta i documenti ufficiali o da cui ottiene informazioni.[^24]
 
 # Sezione 5: Disposizioni finali
 
@@ -268,13 +262,17 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 La presente legge è applicabile ai documenti ufficiali stilati o ricevuti da un’autorità dopo la sua entrata in vigore.
 
+###### Art. 23a[^25] Disposizione transitoria della modifica del 30 settembre 2022
+
+Alle domande di accesso pendenti al momento dell’entrata in vigore della modifica del 30 settembre 2022 si applica il diritto anteriore.
+
 ###### Art. 24 Referendum ed entrata in vigore
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 2006[^21]
+Data dell’entrata in vigore: 1° luglio 2006[^26]
 
 Allegato
 
@@ -284,12 +282,12 @@ Allegato
 
 Le leggi qui appresso sono modificate come segue:
 
-…[^22]
+…[^27]
 
 [^1]: RS 101
 [^2]: FF 2003 1783
 [^3]: RS 172.021
-[^4]: Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^4]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^5]: RS 235.1
 [^6]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^7]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
@@ -298,13 +296,18 @@ Le leggi qui appresso sono modificate come segue:
 [^10]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^11]: Nuovo testo del per. giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^12]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^13]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^14]: Nuova espr. giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939). Di detta mod. é tenuto conto in tutto il presente testo.
-[^15]: RS 172.021
-[^16]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^17]: Nuovo testo giusta il n. 7 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^18]: Correzione del 16 giu. 2014 (RU 2014 2599).
-[^19]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^20]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^21]: DCF del 24 mag. 2006.
-[^22]: Le mod. possono essere consultate alla RU 2006 2319.
+[^13]: Nuovo testo giusta il n. I della LF del 30 set. 2022, in vigore dal 1° nov. 2023 (RU 2023 584; FF 2020 7577, 8485).
+[^14]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^15]: Nuova espr. giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939). Di detta mod. é tenuto conto in tutto il presente testo.
+[^16]: RS 172.021
+[^17]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^18]: Nuovo testo giusta l’all. n. 7 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^19]: Nuovo testo giusta il n. I della LF del 30 set. 2022, in vigore dal 1° nov. 2023 (RU 2023 584; FF 2020 7577, 8485).
+[^20]: Nuovo testo giusta il n. I della LF del 30 set. 2022, in vigore dal 1° nov. 2023 (RU 2023 584; FF 2020 7577, 8485).
+[^21]: Nuovo testo giusta il n. I della LF del 30 set. 2022, in vigore dal 1° nov. 2023 (RU 2023 584; FF 2020 7577, 8485).
+[^22]: Nuovo testo giusta il n. I della LF del 30 set. 2022, in vigore dal 1° nov. 2023 (RU 2023 584; FF 2020 7577, 8485).
+[^23]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^24]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^25]: Introdotto dal n. I della LF del 30 set. 2022, in vigore dal 1° nov. 2023 (RU 2023 584; FF 2020 7577, 8485).
+[^26]: DCF del 24 mag. 2006.
+[^27]: Le mod. possono essere consultate alla RU 2006 2319.

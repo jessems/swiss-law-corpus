@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Loi fédérale du 17 décembre 2004 sur le principe de la transparence dans l'administration (Loi sur la transparence, LTrans)"
 short: "LTrans"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-355-20230901-fr-xml-7.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-355-20231101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur le principe de la transparence dans l’administration
 
 (Loi sur la transparence, LTrans)
 
-du 17 décembre 2004 (État le 1<sup>er</sup> septembre 2023)
+du 17 décembre 2004 (État le 1<sup>er</sup> novembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -211,19 +211,13 @@ Au surplus, l’autorité rend une décision si, en dérogation à la recommanda
 
 <sup>2</sup> Les autorités de recours ont aussi accès aux documents officiels protégés par le secret.
 
-###### Art. 17 Emoluments
+###### Art. 17 Gratuité de l’accès aux documents officiels[^18]
 
-<sup>1</sup> L’accès aux documents officiels est en principe soumis au paiement d’un émolument.[^18]
+<sup>1</sup> La procédure d’accès aux documents officiels n’est pas soumise au paiement d’un émolument.[^19]
 
-<sup>2</sup>
+<sup>2</sup> À titre exceptionnel, l’autorité peut percevoir un émolument lorsque la demande d’accès nécessite un surcroît important de travail de sa part. Le Conseil fédéral règle les modalités et fixe le tarif des émoluments en fonction des frais effectifs. L’autorité informe le requérant au préalable si elle envisage de prélever un émolument, et lui en communique le montant.[^20]
 
-Il n’est pas perçu d’émolument:
-
-- a. pour le règlement des demandes qui occasionnent peu de frais;
-- b. pour la procédure de médiation (art. 13);
-- c. pour la procédure en première instance (art. 15).
-
-<sup>3</sup> Le Conseil fédéral règle les modalités et fixe le tarif des émoluments en fonction des frais effectifs. Les dispositions spéciales prévues dans d’autres lois sont réservées.
+<sup>3</sup> Les procédures de médiation (art. 13) et de décision (art. 15) ne sont en aucun cas soumises au paiement d’un émolument.[^21]
 
 <sup>4</sup> La remise de rapports, de brochures ou d’autres imprimés et supports d’information, peut, dans tous les cas, être subordonnée au paiement d’un émolument.
 
@@ -231,7 +225,7 @@ Il n’est pas perçu d’émolument:
 
 ###### Art. 18 Tâches et compétences
 
-En vertu de la présente loi, le PFPDT a en particulier les tâches et compétences suivantes:[^19]
+En vertu de la présente loi, le PFPDT a en particulier les tâches et compétences suivantes:[^22]
 
 - a. conduire la procédure de médiation (art. 13) et formuler une recommandation (art. 14) lorsque la médiation n’aboutit pas;
 - b. informer d’office ou à la demande de particuliers ou d’autorités sur les modalités d’accès à des documents officiels;
@@ -249,7 +243,7 @@ En vertu de la présente loi, le PFPDT a en particulier les tâches et compéten
 
 <sup>1</sup> Le PFPDT a accès aux documents officiels dans le cadre de la procédure de médiation, même si ceux-ci sont secrets.
 
-<sup>2</sup> Le PFPDT est soumis au secret de fonction dans la même mesure que les autorités dont il consulte les documents officiels ou dont il obtient des renseignements.[^20]
+<sup>2</sup> Le PFPDT est soumis au secret de fonction dans la même mesure que les autorités dont il consulte les documents officiels ou dont il obtient des renseignements.[^23]
 
 # Section 5 Dispositions finales
 
@@ -269,6 +263,10 @@ La modification du droit en vigueur est réglée en annexe.
 
 La présente loi s’applique aux documents officiels qui ont été produits ou reçus par l’autorité après son entrée en vigueur.
 
+###### Art. 23a[^24] Disposition transitoire relative à la modification du 30 septembre 2022
+
+Les demandes d’accès pendantes au moment de l’entrée en vigueur de la modification du 30 septembre 2022 sont régies par l’ancien droit.
+
 ###### Art. 24 Référendum et entrée en vigueur
 
 <sup>1</sup> La présente loi est sujette au référendum.
@@ -285,7 +283,7 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^21]
+…[^25]
 
 [^1]: RS 101
 [^2]: FF 2003 1807
@@ -304,7 +302,11 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^15]: RS 172.021
 [^16]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^17]: Nouvelle teneur selon l’annexe ch. 7 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^18]: Erratum du 19 août 2014, ne concerne que le texte italien (RO 2014 2599).
-[^19]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^20]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^21]: Les mod. peuvent être consultées au RO 2006 2319.
+[^18]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er nov. 2023 (RO 2023 584; FF 2020 8337, 9369).
+[^19]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er nov. 2023 (RO 2023 584; FF 2020 8337, 9369).
+[^20]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er nov. 2023 (RO 2023 584; FF 2020 8337, 9369).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er nov. 2023 (RO 2023 584; FF 2020 8337, 9369).
+[^22]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^23]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^24]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er nov. 2023 (RO 2023 584; FF 2020 8337, 9369).
+[^25]: Les mod. peuvent être consultées au RO 2006 2319.
