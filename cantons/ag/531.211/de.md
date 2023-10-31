@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.211"
 title: "Verordnung über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2021-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.211/versions/2997/show_as_json"
+version: "2023-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.211/versions/3348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33505"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeiverordnung, PolV)
 
-Vom 26.05.2021 (Stand 01.07.2021)
+Vom 26.05.2021 (Stand 01.11.2023)
 
-Der Regierungsrat,
+Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 91 Abs. 2<sup>bis</sup> lit. a der Kantonsverfassung, Art. 38 des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997[^1], Art. 42 Abs. 2 und 44 des Bundesgesetzes über explosionsgefährliche Stoffe (Sprengstoffgesetz, SprstG) vom 25. März 1977[^2], § 12 Abs. 2 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^3], § 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^4], § 30 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^5], § 7a des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^6], § 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^7], § 8 Abs. 1 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^8], § 9 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^9], die §§ 25 Abs. 3 und 26 Abs. 2 des Dekrets über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^10] und § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^11],
+gestützt auf § 91 Abs. 2<sup>bis</sup> lit. a der Kantonsverfassung, Art. 38 des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997[^1], Art. 42 Abs. 2 und 44 des Bundesgesetzes über explosionsgefährliche Stoffe (Sprengstoffgesetz, SprstG) vom 25. März 1977[^2], Art. 8 des Bundesgesetzes über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (NISSG) vom 16. Juni 2017[^3], § 12 Abs. 2 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^4], § 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^5], § 30 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^6], § 7a des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^7], § 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^8], § 8 Abs. 1 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^9], § 9 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^10], die §§ 25 Abs. 3 und 26 Abs. 2 des Dekrets über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^11] und § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^12], \*
 
 beschliesst:
 
@@ -217,7 +217,7 @@ beschliesst:
 
 <sup>2</sup> Die erhobenen Daten dürfen nur für den vorgesehenen Zweck verwendet werden. Die Kantonspolizei hat die Datensicherheit zu gewährleisten.
 
-<sup>3</sup> Die Anordnung einer optisch-elektronischen Überwachung ist sowohl vor Ort gemäss § 36a Abs. 4 PolG als auch durch Allgemeinverfügung gemäss § 26 Abs. 2 lit. c des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^12] öffentlich bekannt zu machen.
+<sup>3</sup> Die Anordnung einer optisch-elektronischen Überwachung ist sowohl vor Ort gemäss § 36a Abs. 4 PolG als auch durch Allgemeinverfügung gemäss § 26 Abs. 2 lit. c des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^13] öffentlich bekannt zu machen.
 
 <sup>4</sup> Die Kantonspolizei bringt Allgemeinverfügungen gemäss Absatz 3 den Standortgemeinden der optisch-elektronischen Anlagen sowie den örtlich zuständigen Chefinnen und Chefs der Polizeikräfte der Gemeinden zur Kenntnis.
 
@@ -276,8 +276,8 @@ beschliesst:
 
 - a) Organe und Personal der vom Kanton beherrschten Aktiengesellschaften,
 - b) Organe und Personal der selbständigen kantonalen Anstalten und der selbständigen interkantonalen Anstalten mit Sitz im Kanton Aargau,
-- c) Organe und Personal der Fachstellen gemäss § 41a Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^13],
-- d) Organe und Personal der Beratungsstellen gemäss § 2 der Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten (VOH) vom 27. April 2011[^14].
+- c) Organe und Personal der Fachstellen gemäss § 41a Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^14],
+- d) Organe und Personal der Beratungsstellen gemäss § 2 der Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten (VOH) vom 27. April 2011[^15].
 
 <sup>3</sup> Die beratenden Dienstleistungen sind für alle Zielgruppen gemäss Absatz 1 unentgeltlich. Präventive Dienstleistungen sind für alle Zielgruppen gemäss Absatz 1 unentgeltlich, ausgenommen für die kommunalen und regionalen Behördenmitglieder und Mitarbeitenden. Diese haben die damit verbundenen Kosten zu übernehmen.
 
@@ -392,6 +392,12 @@ beschliesst:
 ###### § 43 Kantonale Einschränkungen
 
 <sup>1</sup> Die Kantonspolizei kann den Detailhandel mit pyrotechnischen Gegenständen zu Vergnügungszwecken zeitlich auf bestimmte Anlässe beschränken, an weitere Bedingungen knüpfen und den Verkauf bestimmter Feuerwerkskörper verbieten.
+
+# 6<sup>bis</sup> Bundesgesetzgebung nichtionisierende Strahlung \*
+
+###### § 43<sup>bis</sup> \* Vollzug Bundesgesetzgebung nichtionisierende Strahlung durch Kantonspolizei
+
+<sup>1</sup> Die Kantonspolizei vollzieht die gemäss Art. 8 NISSG vorgesehenen kantonalen Aufgaben betreffend Laserpointer und erlässt die erforderlichen Massnahmen.
 
 # 7. Datenschutz
 
@@ -670,7 +676,7 @@ beschliesst:
 - g) Angaben zu Fallverbindungen zwischen Ereignissen (situative und auf materiellen oder elektronischen Spuren basierende Verbindungen),
 - h) Ereignisbilder,
 - i) Angaben zu Informationsquellen,
-- j) Prozesskontrollnummern gemäss Art. 8 Abs. 3 des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 2003[^15],
+- j) Prozesskontrollnummern gemäss Art. 8 Abs. 3 des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 2003[^16],
 - k) Informationen zu Zahlungsmitteln und zum Geldfluss,
 - l) Verfahrensdaten.
 
@@ -796,7 +802,7 @@ beschliesst:
 
 ###### § 83 Waffen
 
-<sup>1</sup> Für die Abnahme von Prüfungen, die Erteilung von Bewilligungen und die Beschlagnahme sowie das Aufbewahren von Waffen werden die Gebühren gemäss Art. 55 der Verordnung über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) vom 2. Juli 2008[^16] erhoben.
+<sup>1</sup> Für die Abnahme von Prüfungen, die Erteilung von Bewilligungen und die Beschlagnahme sowie das Aufbewahren von Waffen werden die Gebühren gemäss Art. 55 der Verordnung über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) vom 2. Juli 2008[^17] erhoben.
 
 <sup>2</sup> Bei abgelehnten Gesuchen wird jene Gebühr erhoben, die für die nachgesuchte Bewilligung berechnet wird.
 
@@ -804,7 +810,7 @@ beschliesst:
 
 ###### § 84 Explosionsgefährliche Stoffe
 
-<sup>1</sup> Die Kantonspolizei erhebt für ihre Amtshandlungen Gebühren gemäss Art. 113–116 der Verordnung über explosionsgefährliche Stoffe (Sprengstoffverordnung, SprstV) vom 27. November 2000[^17].
+<sup>1</sup> Die Kantonspolizei erhebt für ihre Amtshandlungen Gebühren gemäss Art. 113–116 der Verordnung über explosionsgefährliche Stoffe (Sprengstoffverordnung, SprstV) vom 27. November 2000[^18].
 
 <sup>2</sup> Die Gebühr wird innerhalb des bundesrechtlichen Rahmens nach Aufwand festgelegt. Pro Stunde Aufwand werden durchschnittlich Fr. 120.– berechnet.
 
@@ -830,7 +836,7 @@ beschliesst:
 
 ###### § 87 Disziplinarwesen
 
-<sup>1</sup> Disziplinarstrafen gemäss § 18 der bisherigen Verordnung über den Dienst des Polizeikorps (Dienstreglement) vom 11. Oktober 1976[^18], die vor Inkrafttreten dieser Verordnung ausgesprochen worden sind, werden gemäss bisherigem Recht vollzogen.
+<sup>1</sup> Disziplinarstrafen gemäss § 18 der bisherigen Verordnung über den Dienst des Polizeikorps (Dienstreglement) vom 11. Oktober 1976[^19], die vor Inkrafttreten dieser Verordnung ausgesprochen worden sind, werden gemäss bisherigem Recht vollzogen.
 
 <sup>2</sup> Disziplinaruntersuchungen gemäss § 19 des bisherigen Dienstreglements, die beim Inkrafttreten dieser Verordnung noch hängig sind, werden nicht weitergeführt.
 
@@ -873,28 +879,35 @@ i.V. Meier
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 26.05.2021 | 01.07.2021 | Erlass | Erstfassung | 2021/07-12 |
+| 30.08.2023 | 01.11.2023 | Ingress | geändert | 2023/09-05 |
+| 30.08.2023 | 01.11.2023 | Titel 6<sup>bis</sup> | eingefügt | 2023/09-05 |
+| 30.08.2023 | 01.11.2023 | § 43<sup>bis</sup> | eingefügt | 2023/09-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.05.2021 | 01.07.2021 | Erstfassung | 2021/07-12 |
+| Ingress | 30.08.2023 | 01.11.2023 | geändert | 2023/09-05 |
+| Titel 6<sup>bis</sup> | 30.08.2023 | 01.11.2023 | eingefügt | 2023/09-05 |
+| § 43<sup>bis</sup> | 30.08.2023 | 01.11.2023 | eingefügt | 2023/09-05 |
 
 [^1]: SR 514.54
 [^2]: SR 941.41
-[^3]: SAR 150.700
-[^4]: SAR 165.100
-[^5]: SAR 251.200
-[^6]: SAR 531.200
-[^7]: SAR 533.100
-[^8]: SAR 991.100
-[^9]: SAR 165.130
-[^10]: SAR 221.150
-[^11]: SAR 661.110
-[^12]: SAR 271.200
-[^13]: SAR 851.200
-[^14]: SAR 255.113
-[^15]: SR 363
-[^16]: SR 514.541
-[^17]: SR 941.411
-[^18]: SAR 531.111
+[^3]: SR 814.71
+[^4]: SAR 150.700
+[^5]: SAR 165.100
+[^6]: SAR 251.200
+[^7]: SAR 531.200
+[^8]: SAR 533.100
+[^9]: SAR 991.100
+[^10]: SAR 165.130
+[^11]: SAR 221.150
+[^12]: SAR 661.110
+[^13]: SAR 271.200
+[^14]: SAR 851.200
+[^15]: SAR 255.113
+[^16]: SR 363
+[^17]: SR 514.541
+[^18]: SR 941.411
+[^19]: SAR 531.111
