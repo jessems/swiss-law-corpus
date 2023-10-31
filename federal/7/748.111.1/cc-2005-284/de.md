@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/284"
 title: "Verordnung vom 23. März 2005 über die Wahrung der Lufthoheit (VWL)"
 short: "VWL"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2005-284-20220101-de-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2005-284-20231101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Wahrung der Lufthoheit
 
 (VWL)
 
-vom 23. März 2005 (Stand am 1. Januar 2022)
+vom 23. März 2005 (Stand am 1. November 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -50,13 +50,13 @@ In dieser Verordnung bedeuten:
 
 <sup>1</sup> Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) legt im Einvernehmen mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) fest, wie der Luftraum zu überwachen ist und welche Massnahmen zur Wahrung der Lufthoheit und gegen schwer wiegende Verletzungen der Luftverkehrsregeln zu treffen sind.
 
-<sup>2</sup> Bei der Umsetzung dieser Massnahmen arbeiten das Bundesamt für Zivilluftfahrt (BAZL) und die Luftwaffe zusammen und unterstützen sich gegenseitig.
+<sup>2</sup> Bei der Umsetzung dieser Massnahmen arbeiten das Bundesamt für Zivilluftfahrt (BAZL), die Military Aviation Authority (MAA) sowie die Luftwaffe zusammen und unterstützen sich gegenseitig.[^6]
 
-###### Art. 4[^6] Ausländische Militär- und andere Staatsluftfahrzeuge
+###### Art. 4[^7] Ausländische Militär- und andere Staatsluftfahrzeuge
 
 <sup>1</sup> Ausländische Militär- und andere Staatsluftfahrzeuge dürfen nur mit einer Bewilligung (diplomatic clearance) schweizerisches Hoheitsgebiet überfliegen oder auf schweizerischem Hoheitsgebiet landen.
 
-<sup>2</sup> Das BAZL erteilt unter Vorbehalt von Absatz 4 die Bewilligungen für Überflüge und Landungen nach dem Anhang. Es erteilt sie in Absprache mit der Direktion für Völkerrecht, der Luftwaffe und dem Staatssekretariat für Wirtschaft, soweit diese Stellen betroffen sind.
+<sup>2</sup> Das BAZL erteilt unter Vorbehalt von Absatz 4 die Bewilligungen für Überflüge und Landungen nach dem Anhang. Es erteilt sie in Absprache mit der Direktion für Völkerrecht, der MAA, der Luftwaffe und dem Staatssekretariat für Wirtschaft, soweit diese Stellen betroffen sind.[^8]
 
 <sup>3</sup> Ausserhalb der Bürozeiten erteilt die Luftwaffe anstelle des BAZL die Bewilligungen. Die Voraussetzungen der Bewilligungserteilung gemäss Absatz 2 sind anwendbar. In nicht aufschiebbaren Fällen entscheidet die Luftwaffe und orientiert umgehend die beteiligten Stellen nach Absatz 2.
 
@@ -76,9 +76,9 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 6 Kontrolle
 
-<sup>1</sup> Das BAZL kontrolliert die Einhaltung der zivilen Luftverkehrsregeln.
+<sup>1</sup> Das BAZL kontrolliert die Einhaltung der zivilen Luftverkehrsregeln, die MAA die Einhaltung der militärischen Luftverkehrsregeln.[^9]
 
-<sup>2</sup> Die Organe der Flugsicherung kontrollieren im Rahmen ihrer technischen und betrieblichen Möglichkeiten die Einhaltung der Luftverkehrsregeln durch den zivilen und den militärischen Flugverkehr. Sie informieren die Luftwaffe umgehend, wenn Hinweise dafür bestehen, dass die Lufthoheit verletzt wird oder die Luftverkehrsregeln in schwerer Weise missachtet werden.[^7]
+<sup>2</sup> Die Organe der Flugsicherung kontrollieren im Rahmen ihrer technischen und betrieblichen Möglichkeiten die Einhaltung der Luftverkehrsregeln durch den zivilen und den militärischen Flugverkehr. Sie informieren die Luftwaffe umgehend, wenn Hinweise dafür bestehen, dass die Lufthoheit verletzt wird oder die Luftverkehrsregeln in schwerer Weise missachtet werden.[^10]
 
 <sup>3</sup>
 
@@ -91,23 +91,23 @@ Bei Flügen, für die Flugverkehrsleitdienst gewährleistet wird, kontrollieren 
 
 <sup>1</sup> Die Luftwaffe entscheidet über die Durchführung von luftpolizeilichen Massnahmen. Sie kann diese Befugnis ganz oder teilweise den Organen der Flugsicherung übertragen.
 
-<sup>2</sup> Das BAZL kann der Luftwaffe die Durchführung luftpolizeilicher Massnahmen beantragen.
+<sup>2</sup> Das BAZL und die MAA können der Luftwaffe die Durchführung luftpolizeilicher Massnahmen beantragen.[^11]
 
 <sup>3</sup> Gegen Luftfahrzeuge, welche die Lufthoheit verletzen oder die Luftverkehrsregeln in schwer wiegender Weise verletzen, greift die Luftwaffe, falls andere Massnahmen nicht ausreichen, im Rahmen ihrer technischen und betrieblichen Möglichkeiten zu den Mitteln der Intervention; insbesondere fängt sie sie zur Identifikation ab und zwingt sie gegebenenfalls zum Verlassen des Luftraumes oder zur Landung auf einem geeigneten Flugplatz.
 
 <sup>4</sup> Beim Abfangen von Luftfahrzeugen ist der Flugsicherheit erhöhte Beachtung zu schenken. Gegenüber zivilen Luftfahrzeugen ist die Gefährdung von Menschenleben unter allen Umständen zu vermeiden.
 
-<sup>5</sup> Für luftpolizeiliche Massnahmen gelten die für die Schweiz verbindlichen Normen der Anhänge[^8] zum Übereinkommen vom 7. Dezember 1944[^9] über die internationale Zivilluftfahrt. Im Übrigen ist der jeweilige Stand der Technik massgebend, wie er insbesondere aus den Empfehlungen des Anhanges 2 zum Übereinkommen ersichtlich ist.
+<sup>5</sup> Für luftpolizeiliche Massnahmen gelten die für die Schweiz verbindlichen Normen der Anhänge[^12] zum Übereinkommen vom 7. Dezember 1944[^13] über die internationale Zivilluftfahrt. Im Übrigen ist der jeweilige Stand der Technik massgebend, wie er insbesondere aus den Empfehlungen des Anhanges 2 zum Übereinkommen ersichtlich ist.
 
 <sup>6</sup> Die Verfahren werden im Luftfahrthandbuch der Schweiz (AIP) veröffentlicht. Das BAZL kann Abweichungen mittels Veröffentlichung in den Nachrichten für Luftfahrer (NOTAM) als anwendbar erklären, bevor sie im AIP veröffentlicht werden.
 
-<sup>7</sup> Die Luftwaffe ist berechtigt, die Abfangverfahren zu üben. Die Übungsbedingungen werden in Absprache mit dem BAZL festgelegt.
+<sup>7</sup> Die Luftwaffe ist berechtigt, die Abfangverfahren zu üben. Sie legt die Übungsbedingungen in Absprache mit dem BAZL und der MAA fest.[^14]
 
 ###### Art. 8 Strafrechtliche und administrative Massnahmen
 
 Das BAZL trifft bei Verletzung der Lufthoheit oder der Luftverkehrsregeln die notwendigen strafrechtlichen oder administrativen Massnahmen.
 
-###### Art. 9[^10]
+###### Art. 9[^15]
 
 # 3. Abschnitt: Massnahmen bei besonderen Vorkommnissen und in Zeiten <br>erhöhter Spannung
 
@@ -117,7 +117,7 @@ Das BAZL trifft bei Verletzung der Lufthoheit oder der Luftverkehrsregeln die no
 
 <sup>2</sup> In Zeiten erhöhter Spannung kann das Kommando der Luftwaffe ausserordentliche Massnahmen zur permanenten Überwachung des gesamten Luftverkehrs und zur Identifikation aller Luftfahrzeuge über schweizerischem Hoheitsgebiet anordnen.
 
-<sup>3</sup> Die Luftwaffe informiert das BAZL über die angeordneten Massnahmen.
+<sup>3</sup> Die Luftwaffe informiert das BAZL und die MAA über die angeordneten Massnahmen.[^16]
 
 ###### Art. 11 Verletzungen von Luftverkehrsregeln und der Lufthoheit
 
@@ -129,7 +129,7 @@ Kommt es zu einer Verletzung von Luftverkehrsregeln oder der Lufthoheit, so trif
 
 <sup>1</sup> Hat der Bundesrat gestützt auf Artikel 7 LFG die Benützung des schweizerischen Luftraums eingeschränkt oder verboten, so ist für die Benützung dieses Luftraums eine Bewilligung des Kommandos der Luftwaffe erforderlich.
 
-<sup>2</sup> Das Kommando der Luftwaffe bestimmt in der Bewilligung die Einzelheiten der Benützung des Luftraumes und der Flugplätze. Es hört vorher die Direktion für Völkerrecht, das BAZL, das Transportamt der wirtschaftlichen Landesversorgung und das Bundesamt für Zoll und Grenzsicherheit[^11] an.
+<sup>2</sup> Das Kommando der Luftwaffe bestimmt in der Bewilligung die Einzelheiten der Benützung des Luftraumes und der Flugplätze. Es hört vorher die Direktion für Völkerrecht, das BAZL, die MAA, das Transportamt der wirtschaftlichen Landesversorgung und das Bundesamt für Zoll und Grenzsicherheit an.[^17]
 
 <sup>3</sup> Die Verbote und Einschränkungen gelten nicht für schweizerische Militärluftfahrzeuge.
 
@@ -141,13 +141,13 @@ Kommt es zu einer Verletzung von Luftverkehrsregeln oder der Lufthoheit, so trif
 
 <sup>3</sup> Das Kommando der Luftwaffe gibt dem Gesuchsteller den Entscheid bekannt und unterrichtet die interessierten Bundesstellen.
 
-###### Art. 14[^12]
+###### Art. 14[^18]
 
 # 5. Abschnitt: Berichterstattung und Information
 
 ###### Art. 15 Berichterstattung bei Verletzungen der Lufthoheit <br>oder der Luftverkehrsregeln
 
-<sup>1</sup> Die Luftwaffe und die Organe der Flugsicherung erstatten dem BAZL im Einzelfall Bericht über festgestellte oder vermutete Verletzungen der Lufthoheit oder der Luftverkehrsregeln sowie über Landeaufforderungen und Waffeneinsätze.
+<sup>1</sup> Die Luftwaffe und die Organe der Flugsicherung erstatten dem BAZL und der MAA im Einzelfall Bericht über festgestellte oder vermutete Verletzungen der Lufthoheit oder der Luftverkehrsregeln sowie über Landeaufforderungen und Waffeneinsätze.[^19]
 
 <sup>2</sup> In schwer wiegenden Fällen unterrichtet das BAZL unverzüglich das UVEK zu handen des Bundesrates sowie gegebenenfalls die Direktion für Völkerrecht.
 
@@ -165,8 +165,8 @@ Kommt es zu einer Verletzung von Luftverkehrsregeln oder der Lufthoheit, so trif
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 17. Oktober 1984[^13] über die Wahrung der Lufthoheit (VWL);
-- b. die Verordnung vom 8. November 1989[^14] über die Wahrung der Lufthoheit bei nicht eingeschränktem Luftverkehr.
+- a. die Verordnung vom 17. Oktober 1984[^20] über die Wahrung der Lufthoheit (VWL);
+- b. die Verordnung vom 8. November 1989[^21] über die Wahrung der Lufthoheit bei nicht eingeschränktem Luftverkehr.
 
 ###### Art. 18 Inkrafttreten
 
@@ -180,28 +180,35 @@ Anhang
 
 |  | Art der Bewilligung |  | Voraussetzungen und <br>Einschränkungen |  | Absprache <br>erforderlich | Gleichzeitige <br>Information |
 |---|---|---|---|---|---|---|
-| 1. | Überflüge und Landungen von Personen, einschliesslich unbewaffneten Militärpersonen, sowie Transporte von anderem Material als Waffen, Munition und sonstigem Kriegsmaterial mit Transportluftfahrzeugen. |  |  |  | – | VBS/LW |
-| 2. | Jahresbewilligungen für Überflüge und Landungen von Personen, einschliesslich unbewaffneten Militärpersonen, sowie Transporte von anderem Material als Waffen, Munition und sonstigem Kriegsmaterial, für Ausbildungsflüge und für humanitäre Flüge. |  | 1. Jahresbewilligungen können erteilt werden, sofern die Anzahl Flüge dies rechtfertigt. 2. Die Bewilligung wird nur für die im Gesuch aufgeführten Luftfahrzeuge erteilt. |  | – | VBS/LW<br>EDA/DV |
-| 3. | Überflüge und Landungen von Transportluftfahrzeugen, die nicht nach Ziffer 1 bewilligt werden können, insbesondere für friedenssichernde Massnahmen. |  |  |  | VBS/LW<br>EDA/DV | GS-VBS (Sipol) |
-| 4. | Transporte von Waffen, Munition oder sonstigem Kriegsmaterial. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Die Bewilligung wird nur erteilt, sofern die entsprechenden Ein-, Ausfuhr- oder Transitbewilligungen vorhanden sind und die Sicherheitsanforderungen gemäss den technischen Vorschriften der Internationalen Zivilluftfahrt-Organisation (ICAO) für die Beförderung gefährlicher Güter <br>mit Luftfahrzeugen[^15] erfüllt werden. |  | WBF/SECO<br>VBS/LW<br>EDA/DV | – |
-| 5. | Überflüge und Landungen ausländischer Militärluftfahrzeuge besonderer Kategorie wie Aufklärungs- und nicht bewaffnete Kampfluftfahrzeuge, insbesondere für die Teilnahme an Flugschauen, Fliegeraustauschen oder Wettkämpfen. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Gesuche müssen die Angaben gemäss Luftfahrthandbuch (AIP)[^16] Kapitel GEN 1.2 1, Ziffer 5 enthalten. |  | – | VBS/LW |
-| 6. | Überflüge und Landungen ausländischer Militärluftfahrzeuge besonderer Kategorie wie Aufklärungs- und nicht bewaffnete Kampfluftfahrzeuge, insbesondere zu Trainingszwecken. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Gesuche müssen die Angaben gemäss Luftfahrthandbuch (AIP) Kapitel GEN 1.2 1, Ziffer 5 enthalten. |  | VBS/LW<br>EDA/DV | – |
-| 7. | Jahresbewilligungen für unbewaffnete Überflüge und Landungen, ungeachtet des Luftfahrzeugtyps, die von der UNO, der OSZE und OSZE-Teilnehmerstaaten im Rahmen von OSZE-Aktivitäten als diplomatische und friedenserhaltende Massnahmen wie die Durchführung von vertrauens- und sicherheitsbildenden Massnahmen (VSBM) und im Rahmen von Open-Sky-Abkommen[^17] erfolgen. |  | Jahresbewilligungen können erteilt werden, sofern die Anzahl Flüge dies rechtfertigt. |  | VBS/LW<br>EDA/DV | GS-VBS (Sipol) |
+| 1. | Überflüge und Landungen von Personen, einschliesslich unbewaffneten Militärpersonen, sowie Transporte von anderem Material als Waffen, Munition und sonstigem Kriegsmaterial mit Transportluftfahrzeugen. |  |  |  | – | VBS/MAA/LW |
+| 2. | Jahresbewilligungen für Überflüge und Landungen von Personen, einschliesslich unbewaffneten Militärpersonen, sowie Transporte von anderem Material als Waffen, Munition und sonstigem Kriegsmaterial, für Ausbildungsflüge und für humanitäre Flüge. |  | 1. Jahresbewilligungen können erteilt werden, sofern die Anzahl Flüge dies rechtfertigt. 2. Die Bewilligung wird nur für die im Gesuch aufgeführten Luftfahrzeuge erteilt. |  | – | VBS/MAA/LW<br>EDA/DV |
+| 3. | Überflüge und Landungen von Transportluftfahrzeugen, die nicht nach Ziffer 1 bewilligt werden können, insbesondere für friedenssichernde Massnahmen. |  |  |  | VBS/MAA/LW<br>EDA/DV | GS-VBS (Sipol) |
+| 4. | Transporte von Waffen, Munition oder sonstigem Kriegsmaterial. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Die Bewilligung wird nur erteilt, sofern die entsprechenden Ein-, Ausfuhr- oder Transitbewilligungen vorhanden sind und die Sicherheitsanforderungen gemäss den technischen Vorschriften der Internationalen Zivilluftfahrt-Organisation (ICAO) für die Beförderung gefährlicher Güter <br>mit Luftfahrzeugen[^22] erfüllt werden. |  | WBF/SECO<br>VBS/MAA/LW<br>EDA/DV | – |
+| 5. | Überflüge und Landungen ausländischer Militärluftfahrzeuge besonderer Kategorie wie Aufklärungs- und nicht bewaffnete Kampfluftfahrzeuge, insbesondere für die Teilnahme an Flugschauen, Fliegeraustauschen oder Wettkämpfen. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Gesuche müssen die Angaben gemäss Luftfahrthandbuch (AIP)[^23] Kapitel GEN 1.2 1, Ziffer 5 enthalten. |  | – | VBS/MAA/LW |
+| 6. | Überflüge und Landungen ausländischer Militärluftfahrzeuge besonderer Kategorie wie Aufklärungs- und nicht bewaffnete Kampfluftfahrzeuge, insbesondere zu Trainingszwecken. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Gesuche müssen die Angaben gemäss Luftfahrthandbuch (AIP) Kapitel GEN 1.2 1, Ziffer 5 enthalten. |  | VBS/MAA/LW<br>EDA/DV | – |
+| 7. | Jahresbewilligungen für unbewaffnete Überflüge und Landungen, ungeachtet des Luftfahrzeugtyps, die von der UNO, der OSZE und OSZE-Teilnehmerstaaten im Rahmen von OSZE-Aktivitäten als diplomatische und friedenserhaltende Massnahmen wie die Durchführung von vertrauens- und sicherheitsbildenden Massnahmen (VSBM) und im Rahmen von Open-Sky-Abkommen[^24] erfolgen. |  | Jahresbewilligungen können erteilt werden, sofern die Anzahl Flüge dies rechtfertigt. |  | VBS/MAA/LW<br>EDA/DV | GS-VBS (Sipol) |
 
 [^1]: SR 748.0
 [^2]: SR 510.10
 [^3]: SR 0.748.0
 [^4]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7561).
 [^5]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. April 2014 (AS 2014 701).
-[^6]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. April 2014 (AS 2014 701).
-[^7]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7561).
-[^8]: Die Anhänge sind in der AS nicht veröffentlicht. Sie können beim Bundesamt für Zivilluftfahrt, 3003 Bern eingesehen oder bezogen werden.
-[^9]: SR 0.748.0
-[^10]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7561).
-[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^12]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7561).
-[^13]: [AS 1984 1195, 1997 814, 2001 509, 2003 253]
-[^14]: [AS 1989 2360, 2001 511]
-[^15]: Die technischen Vorschriften sind abrufbar unter www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen. Sie können beim BAZL und bei den Informationsstellen der Landesflughäfen in französischer und englischer Sprache kostenlos eingesehen werden.
-[^16]: Das AIP (Aeronautical Information Publication) kann gegen Bezahlung bei Skyguide, Postfach 23, 8602 Wangen bei Dübendorf, www.skyguide.ch bezogen oder kostenlos beim BAZL, Mühlestrasse 2, 3063 Ittigen eingesehen werden.
-[^17]: www.osce.org/de/library/14129
+[^6]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^7]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. April 2014 (AS 2014 701).
+[^8]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^9]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^10]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7561).
+[^11]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^12]: Die Anhänge sind in der AS nicht veröffentlicht. Sie können beim Bundesamt für Zivilluftfahrt, 3003 Bern eingesehen oder bezogen werden.
+[^13]: SR 0.748.0
+[^14]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^15]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7561).
+[^16]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^17]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^18]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7561).
+[^19]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^20]: [AS 1984 1195, 1997 814, 2001 509, 2003 253]
+[^21]: [AS 1989 2360, 2001 511]
+[^22]: Die technischen Vorschriften sind abrufbar unter www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen. Sie können beim BAZL und bei den Informationsstellen der Landesflughäfen in französischer und englischer Sprache kostenlos eingesehen werden.
+[^23]: Das AIP (Aeronautical Information Publication) kann gegen Bezahlung bei Skyguide, Postfach 23, 8602 Wangen bei Dübendorf, https://www.skyguide.ch/bezogen oder kostenlos beim BAZL, Mühlestrasse 2, 3063 Ittigen eingesehen werden.
+[^24]: www.osce.org/de/library/14129
