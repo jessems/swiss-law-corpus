@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2019-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20190618/fr/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20190618-fr-xml-2.xml"
+version: "2023-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20231102/fr/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20231102-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RS **13** 619; FF **1946** III 583
 
 Texte original
 
-Convention<br>relative à l’aviation civile internationale**[^1]**
+Convention<br>relative à l’aviation civile internationale[^1]
 
 Conclue à Chicago le 7 décembre 1944
 
@@ -25,7 +25,7 @@ Instruments de ratification déposés par la Suisse le 6 février 1947
 
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 18 juin 2019)
+(État le 2 novembre 2023)
 
 *Préambule*
 
@@ -616,7 +616,7 @@ Annexe 1
 
 Licences du personnel
 
-Douzième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Quatorzième édition, juillet 2018, applicable depuis le 3 novembre 2022
 
 Dernier amendement: –
 
@@ -632,13 +632,11 @@ Annexe 3
 
 Assistance météorologique à la navigation aérienne internationale
 
-Vingtième édition, juillet 2018, applicable depuis le 8 novembre 2018
-
-Partie I: SARP essentielles
+Vingtième édition, juillet 2018
 
 Partie II: Appendices et suppléments
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 80, applicable depuis le 4 novembre 2021
 
 Annexe 4
 
@@ -646,13 +644,13 @@ Cartes aéronautiques
 
 Onzième édition, juillet 2009
 
-Dernier amendement: n<sup>o</sup> 60, applicable depuis le 8 novembre 2018
+Dernier amendement: n<sup>o</sup> 61, applicable depuis le 4 novembre 2021
 
 Annexe 5
 
 Unités de mesure à utiliser dans l’exploitation en vol et au sol
 
-Cinquième édition, juillet 2010, applicable depuis le 10 novembre 2010
+Cinquième édition, juillet 2010, applicable depuis le 18 novembre 2010
 
 Dernier amendement: –
 
@@ -664,17 +662,17 @@ Partie I: Aviation de transport commercial international – Avions
 
 Onzième édition, juillet 2018, applicable depuis le 8 novembre 2018
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 48, applicable depuis le 29 décembre 2022 et à partir du 1<sup>er</sup> janvier 2025
 
 Partie II: Aviation générale internationale – Avions
 
-Dixième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Onzième édition, juillet 2022, applicable depuis le 3 novembre 2022
 
 Dernier amendement: –
 
 Partie III: Vols internationaux d’hélicoptères
 
-Neuvième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Onzième édition, juillet 2018, applicable depuis le 3 novembre 2022
 
 Dernier amendement: –
 
@@ -682,15 +680,15 @@ Annexe 7
 
 Marques de nationalité et d’immatriculation des aéronefs
 
-Sixième édition, juillet 2012, applicable depuis le 15 novembre 2012
+Sixième édition, juillet 2012
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 7, applicable depuis le 2 novembre 2023 et à partir du 26 novembre 2026
 
 Annexe 8
 
 Navigabilité des aéronefs
 
-Douzième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Treizième édition, juillet 2022, applicable depuis le 3 novembre 2022
 
 Dernier amendement: –
 
@@ -698,7 +696,7 @@ Annexe 9
 
 Facilitation
 
-Quinzième édition, octobre 2017, applicable depuis le 23 février 2018
+Seizième édition, juillet 2022, applicable depuis le 18 novembre 2022
 
 Dernier amendement: –
 
@@ -708,27 +706,27 @@ Télécommunications aéronautiques
 
 Volume I: Aides radio à la navigation
 
-Septième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Septième édition, juillet 2018
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 92, applicable depuis le 5 novembre 2020
 
 Volume II: Procédures de télécommunication, y compris celles qui ont le caractère de procédures pour les services de navigation aérienne
 
-Septième édition, juillet 2016, applicable depuis le 10 novembre 2016
+Septième édition, juillet 2016
 
-Dernier amendement: n<sup>o</sup> 91, applicable depuis le 8 novembre 2018
+Dernier amendement: n<sup>o</sup> 92, applicable depuis le 5 novembre 2020
 
 Volume III: Systèmes de télécommunication (Partie 1 – Systèmes de communication de données numériques; Partie 2 – Systèmes de communications vocales)
 
 Deuxième édition, juillet 2007
 
-Dernier amendement: n<sup>o</sup> 90, applicable depuis le 10 novembre 2016
+Dernier amendement: n<sup>o</sup> 91, applicable depuis le 3 novembre 2022
 
 Volume IV: Systèmes de surveillance et anticollision
 
-Cinquième édition, juillet 2014, applicable depuis le 13 novembre 2014
+Cinquième édition, juillet 2014
 
-Dernier amendement: n<sup>o</sup> 90, applicable depuis le 8 novembre 2018
+Dernier amendement: n<sup>o</sup> 91, applicable depuis le 3 novembre 2022
 
 Volume V: Emploi du spectre des radiofréquences aéronautiques
 
@@ -740,9 +738,9 @@ Annexe 11
 
 Services de la circulation aérienne
 
-Quinzième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Quinzième édition, juillet 2018
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 52, applicable depuis le 5 novembre 2020
 
 Annexe 12
 
@@ -756,7 +754,7 @@ Annexe 13
 
 Enquêtes sur les accidents et incidents d’aviation
 
-Onzième édition, juillet 2016, applicable depuis le 10 novembre 2016
+Douzième édition, juillet 2020, applicable depuis le 5 novembre 2020
 
 Dernier amendement: –
 
@@ -766,23 +764,23 @@ Aérodromes
 
 Volume I: Conception et exploitation technique des aérodromes
 
-Huitième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Neuvième édition, juillet 2022, applicable depuis le 3 novembre 2022
 
 Dernier amendement: –
 
 Volume II: Hélistations
 
-Quatrième édition, juillet 2013
+Cinquième édition, applicable depuis le 5 novembre 2020
 
-Dernier amendement: n<sup>o</sup> 8, applicable depuis le 8 novembre 2018
+Dernier amendement: –
 
 Annexe 15
 
 Services d’information aéronautique
 
-Seizième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Seizième édition, juillet 2018
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 42, applicable depuis le 4 novembre 2021
 
 Annexe 16
 
@@ -790,21 +788,21 @@ Protection de l’environnement
 
 Volume I: Bruit des aéronefs
 
-Huitième édition, juillet 2017, applicable depuis le 1<sup>er</sup> janvier 2018
+Huitième édition, juillet 2017
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 13, applicable depuis le 1<sup>er</sup> janvier 2021
 
-Volume II: Emissions des moteurs d’aviation
+Volume II: Émissions des moteurs d’aviation
 
-Quatrième édition, juillet 2017, applicable depuis le 1<sup>er</sup> janvier 2018
+Quatrième édition, juillet 2017
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 10, applicable depuis le 1<sup>er</sup> janvier 2021
 
-Volume III: Emissions de CO<sub>2</sub> des avions
+Volume III: Émissions de CO<sub>2</sub> des avions
 
-Première édition, juillet 2017, applicable depuis le 1<sup>er</sup> janvier 2018
+Première édition, juillet 2017
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 1, applicable depuis le 1<sup>er</sup> janvier 2021
 
 Volume IV: Régime de compensation et de réduction de carbone pour l’aviation civile internationale (CORSIA)
 
@@ -816,9 +814,9 @@ Annexe 17
 
 Sûreté
 
-Dixième édition, avril 2017, applicable depuis le 3 août 2017
+Douzième édition, juillet 2022, applicable depuis le 18 novembre 2022
 
-Dernier amendement: n<sup>o</sup> 16, applicable depuis le 16 novembre 2018
+Dernier amendement: –
 
 Annexe 18
 
@@ -832,7 +830,7 @@ Annexe 19
 
 Gestion de la sécurité
 
-Première édition, juillet 2013, applicable depuis le 14 novembre 2013
+Deuxième édition, juillet 2016, applicable depuis le 7 novembre 2019
 
 Dernier amendement: –
 
@@ -1044,7 +1042,7 @@ Champ d’application le 18 juin 2019
 | Yémen | 17 avril | 1964 A | 17 mai | 1964 |
 | Zambie | 30 octobre | 1964 A | 29 novembre | 1964 |
 | Zimbabwe | 11 février | 1981 A | 13 mars | 1981 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique, dépositaire de cette convention: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne<sup>a</sup>Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son appartenance au territoire du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup>1<sup>er</sup> avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire de Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique, dépositaire de cette convention: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne<sup>a</sup> Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son appartenance au territoire du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> 1<sup>er</sup> avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire de Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -1058,7 +1056,7 @@ Lors du dépôt de son instrument de ratification, le 6 février 1947, la Suisse
 [^2]: RO 63 1377
 [^3]: Introduit par le prot. du 10 mai 1984, approuvé par l’Ass. féd. le 2 déc. 1985, en vigueur pour la Suisse depuis le 1er oct. 1998 (RO 2004 3999 3997; FF 1985 II 187).
 [^4]: RS 0.120
-[^5]: RS 0.232.01/.02
+[^5]: RS 0.232.01, 0.232.02
 [^6]: Amendé par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956, en vigueur depuis le 16 mai 1958 (RO 1958 289; FF 1955 II 499).
 [^7]: Amendée par les Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956 (RO 1957 206; FF 1955 II 499) et du 15 sept. 1962, approuvé par l’Ass. féd. le 19 juil. 1963, en vigueur pour la Suisse le 11 sept. 1975 (RO 1976 496; FF 1963 II 171).
 [^8]: Amendée par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956, en vigueur depuis le 12 déc. 1956 (RO 1957 206; FF 1955 II 499).
@@ -1071,5 +1069,5 @@ Lors du dépôt de son instrument de ratification, le 6 février 1947, la Suisse
 [^15]: Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de justice, RS 0.193.501).
 [^16]: Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de justice, RS 0.193.501).
 [^17]: Amendé par le prot. du 30 sept. 1977, approuvé par l’Ass. féd. le 12 déc. 1979, en vigueur pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1).
-[^18]: Site de l’OFAC: www.bazl.admin.ch
+[^18]: Lien vers les textes des annexes et de leurs amendements: www.bazl.admin.ch > Thèmes > Bases légales > Annexes à la Convention de l’OACI.
 [^19]: RS 0.631.112.514
