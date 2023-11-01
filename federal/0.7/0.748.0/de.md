@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2019-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20190618/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20190618-de-xml-2.xml"
+version: "2023-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20231102/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20231102-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ BS **13** 615; BBl **1946** III 608
 
 Übersetzung
 
-Übereinkommen <br>über die internationale Zivilluftfahrt**<sup>[^1]</sup>**
+Übereinkommen <br>über die internationale Zivilluftfahrt<sup>[^1]</sup>
 
 Abgeschlossen in Chicago am 7. Dezember 1944
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 18. Juni 2019)
+(Stand am 2. November 2023)
 
 # Einleitung
 
@@ -117,9 +117,9 @@ Jeder Vertragsstaat erklärt sich einverstanden, wirksame Massnahmen zu treffen,
 
 Jeder Flughafen in einem Vertragsstaat, der den inländischen Luftfahrzeugen zur öffentlichen Benutzung offensteht, hat vorbehaltlich der Bestimmungen des Artikels 68 auch den Luftfahrzeugen aller anderen Vertragsstaaten unter einheitlichen Bedingungen offen zu stehen. Die gleichen einheitlichen Bedingungen gelten auch für die Benutzung aller der Öffentlichkeit für die Sicherheit und rasche Abwicklung des Luftverkehrs zur Verfügung stehenden Luftfahrteinrichtungen, einschliesslich des Funk‑ und Wetterdienstes, durch die Luftfahrzeuge jedes Vertragsstaates.
 
-Die Gebühren, die von einem Vertragsstaat für die Benutzung dieser Flughäfen und Luftfahrteinrichtungen durch Luftfahrzeuge eines anderen Vertragsstaates auferlegt werden oder deren Auferlegung von einem Vertragsstaat genehmigt wird, dürfen
+Die Gebühren, die von einem Vertragsstaat für die Benutzung dieser Flughäfen und Luftfahrteinrichtungen durch Luftfahrzeuge eines anderen Vertragsstaates auferlegt werden oder deren Auferlegung von einem Vertragsstaat genehmigt wird, dürfen:
 
-- a) für Luftfahrzeuge, die nicht im internationalen Fluglinienverkehr eingesetzt sind, nicht höher sein, als die Gebühren, die von inländischen in gleicher Weise verwendeten Luftfahrzeugen derselben Klasse bezahlt würden, und
+- a) für Luftfahrzeuge, die nicht im internationalen Fluglinienverkehr eingesetzt sind, nicht höher sein, als die Gebühren, die von inländischen in gleicher Weise verwendeten Luftfahrzeugen derselben Klasse bezahlt würden; und
 - b) für Luftfahrzeuge, die im internationalen Fluglinienverkehr eingesetzt sind, nicht höher sein, als die Gebühren, die inländische in gleichartigem internationalem Fluglinienverkehr eingesetzte Luftfahrzeuge bezahlen würden.
 
 Alle diese Gebühren sind zu veröffentlichen und der Internationalen Zivilluftfahrtorganisation mitzuteilen, wobei jedoch die für die Benutzung von Flughäfen und anderen Einrichtungen auferlegten Gebühren auf Vorstellung eines interessierten Vertragsstaates einer Überprüfung durch den Rat unterliegen, der darüber einen Bericht und Empfehlungen zur Prüfung durch den oder die betroffenen Staaten vorlegt. Ein Vertragsstaat darf lediglich für das Recht des Durchflugs über oder des Einflugs in sein Hoheitsgebiet oder des Ausflugs aus diesem durch Luftfahrzeuge eines Vertragsstaates oder der an Bord befindlichen Personen oder Güter keine Gebühren, Abgaben oder sonstiges Entgelt auferlegen.
@@ -181,7 +181,7 @@ Bei einem Unfall, der dem Luftfahrzeug eines Vertragsstaates im Hoheitsgebiet ei
 
 ###### Art. 28 Luftfahrteinrichtungen und vereinheitlichte Systeme
 
-Jeder Vertragsstaat verpflichtet sich, soweit er es für durchführbar hält,
+Jeder Vertragsstaat verpflichtet sich, soweit er es für durchführbar hält:
 
 - a) in seinem Hoheitsgebiet Flughäfen, Funk‑ und Wetterdienste und andere Luftfahrteinrichtungen zur Erleichterung der internationalen Luftfahrt gemäss den Normen und Verfahren bereitzustellen, die auf Grund dieses Übereinkommens jeweils empfohlen oder festgelegt werden;
 - b) die entsprechenden vereinheitlichten Systeme für Fernmeldeverfahren, Verschlüsselungen, Markierungen, Signale, Befeuerung und andere Betriebsverfahren und ‑regeln, die auf Grund dieses Übereinkommens jeweils empfohlen oder festgelegt werden, anzunehmen und einzuführen;
@@ -250,7 +250,7 @@ Zu diesem Zweck hat die Internationale Zivilluftfahrtorganisation jeweils, sowei
 - h) Bordbücher;
 - i) Luftfahrtkarten;
 - j) Zoll‑ und Einreiseverfahren;
-- k) Luftfahrzeuge in Not und Unfalluntersuchung
+- k) Luftfahrzeuge in Not und Unfalluntersuchung;
 
 und, soweit dies jeweils angebracht erscheint, auf sonstige Angelegenheiten, welche die Sicherheit, Regelmässigkeit und Leistungsfähigkeit der Luftfahrt betreffen.
 
@@ -285,7 +285,7 @@ Durch dieses Übereinkommen wird eine Organisation gebildet, welche die Internat
 
 ###### Art. 44 Ziele
 
-Zweck und Ziel der Organisation sind die Ausarbeitung der Grundsätze und technischen Methoden für die internationale Luftfahrt sowie die Förderung der Planung und Entwicklung des internationalen Luftverkehrs, um
+Zweck und Ziel der Organisation sind die Ausarbeitung der Grundsätze und technischen Methoden für die internationale Luftfahrt sowie die Förderung der Planung und Entwicklung des internationalen Luftverkehrs, um:
 
 - a) ein sicheres und geordnetes Wachsen der internationalen Zivilluftfahrt in der ganzen Welt zu gewährleisten;
 - b) die Konstruktion und den Betrieb von Luftfahrzeugen zu friedlichen Zwecken zu fördern;
@@ -359,7 +359,7 @@ Jeder Vertragsstaat kann ohne Stimmrecht an der durch den Rat, seine Ausschüsse
 
 ###### Art. 54 Pflichten des Rates
 
-Der Rat hat
+Der Rat hat:
 
 - a) der Versammlung jährliche Berichte vorzulegen;
 - b) die Weisungen der Versammlung auszuführen und die ihm durch dieses Übereinkommen auferlegten Aufgaben und Obliegenheiten zu erfüllen;
@@ -378,7 +378,7 @@ Der Rat hat
 
 ###### Art. 55 Freiwillige Tätigkeiten des Rates
 
-Der Rat kann
+Der Rat kann:
 
 - a) sofern es angebracht und auf Grund der Erfahrungen wünschenswert ist, untergeordnete Luftverkehrskommissionen auf regionaler oder anderer Grundlage schaffen und Gruppen von Staaten oder Fluglinienunternehmen bestimmen, mit denen oder durch die er verhandeln kann, um die Verwirklichung der Ziele dieses Übereinkommens zu erleichtern;
 - b) der Luftfahrtkommission zusätzlich zu den im Übereinkommen festgelegten Aufgaben weitere übertragen und diese Vollmachtsübertragungen jederzeit widerrufen oder ändern;
@@ -595,7 +595,7 @@ Andere als die in den Artikeln 91 und 92 a) vorgesehenen Staaten können, vorbeh
 
 ###### Art. 96
 
-Für die Zwecke dieses Übereinkommens bedeutet der Ausdruck
+Für die Zwecke dieses Übereinkommens bedeutet der Ausdruck:
 
 - a) «Fluglinie» jede planmässige Luftverkehrsverbindung, die mit Luftfahrzeugen zur öffentlichen Beförderung von Fluggästen, Post oder Fracht durchgeführt wird;
 - b) «Internationale Fluglinie» eine Fluglinie, die durch den Luftraum über dem Hoheitsgebiet von mehr als einem Staat führt;
@@ -618,9 +618,9 @@ Anhang 1
 
 Lizenzierung von Luftfahrtpersonal
 
-Zwölfte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Vierzehnte Auflage, Juli 2018, anwendbar seit 3. November 2022
 
-Letzte Änderung: Nr. –
+Letzte Änderung: –
 
 Anhang 2
 
@@ -634,13 +634,11 @@ Anhang 3
 
 Meteorologische Dienste
 
-Zwanzigste Auflage, Juli 2018, anwendbar seit 8. November 2018
-
-Teil I: essentielle SARP
+Zwanzigste Auflage, Juli 2018
 
 Teil II: Beilage und Zusätze
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 80, anwendbar seit 4. November 2021
 
 Anhang 4
 
@@ -648,7 +646,7 @@ Luftfahrtkarten
 
 Elfte Auflage, Juli 2009
 
-Letzte Änderung: Nr. 60, anwendbar seit 8. November 2018
+Letzte Änderung: Nr. 61, anwendbar seit 4. November 2021
 
 Anhang 5
 
@@ -666,17 +664,17 @@ Teil I: Internationaler kommerzieller Lufttransport – Flugzeug
 
 Elfte Auflage, Juli 2018, anwendbar seit 8. November 2018
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 48, anwendbar seit 29. Dezember 2022 und ab 1. Januar 2025
 
 Teil II: Internationale allgemeine Luftfahrt – Flugzeug
 
-Zehnte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Elfte Auflage, Juli 2022, anwendbar seit 3. November 2022
 
 Letzte Änderung: –
 
 Teil III: Internationale Flüge von Helikoptern
 
-Neunte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Elfte Auflage, Juli 2018, anwendbar seit 3. November 2022
 
 Letzte Änderung: –
 
@@ -684,15 +682,15 @@ Anhang 7
 
 Nationalitäts- und Registrierungskennzeichen von Luftfahrzeugen
 
-Sechste Auflage, Juli 2012, anwendbar seit 15. November 2012
+Sechste Auflage, Juli 2012
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 7, anwendbar seit 2. November 2023 und ab 26. November 2026
 
 Anhang 8
 
 Lufttüchtigkeit von Luftfahrzeugen
 
-Zwölfte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Dreizehnte Auflage, Juli 2022, anwendbar seit 3. November 2022
 
 Letzte Änderung: –
 
@@ -700,7 +698,7 @@ Anhang 9
 
 Erleichterungen der Luftfahrt (Facilitation)
 
-Fünftzehnte Auflage, Oktober 2017, anwendbar seit 23. Februar 2018
+Sechzehnte Auflage, Juli 2022, anwendbar seit 18. November 2022
 
 Letzte Änderung: –
 
@@ -710,27 +708,27 @@ Flugfunk
 
 Volume I: Radionavigationshilfen
 
-Siebte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Siebte Auflage, Juli 2018
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 92, anwendbar seit 5. November 2020
 
 Volume II: Kommunikationsverfahren, inkl. jener mit Eigenschaften der Flugsicherungsverfahren
 
-Siebte Auflage, Juli 2016, anwendbar seit 10. November 2016
+Siebte Auflage, Juli 2016
 
-Letzte Änderung: Nr. 91, anwendbar seit 8. November 2018
+Letzte Änderung: Nr. 92, anwendbar seit 5. November 2020
 
 Volume III: Kommunikationssysteme (Teil 1 – Kommunikationssysteme digitaler Daten; Teil 2 – Sprachgestützte Kommunikationssysteme)
 
 Zweite Auflage, Juli 2007
 
-Letzte Änderung: Nr. 90, anwendbar seit 10. November 2016
+Letzte Änderung: Nr. 91, anwendbar seit 3. November 2022
 
 Volume IV: Überwachungs- und Antikollisionssysteme
 
-Fünfte Auflage, Juli 2014, anwendbar seit 13. November 2014
+Fünfte Auflage, Juli 2014
 
-Letzte Änderung: Nr. 90, anwendbar seit 8. November 2018
+Letzte Änderung: Nr. 91, anwendbar seit 3. November 2022
 
 Volume V: Anwendungsspektrum aeronautischer Frequenzen
 
@@ -742,9 +740,9 @@ Anhang 11
 
 Luftverkehrsdienste (ATC, Luftraumüberwachung)
 
-Fünfzehnte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Fünfzehnte Auflage, Juli 2018
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 52, anwendbar seit 5. November 2020
 
 Anhang 12
 
@@ -758,7 +756,7 @@ Anhang 13
 
 Flugunfalluntersuchung
 
-Elfte Auflage, Juli 2016, anwendbar seit 10. November 2016
+Zwölfte Auflage, Juli 2020, anwendbar seit 5. November 2020
 
 Letzte Änderung: –
 
@@ -768,23 +766,23 @@ Flugplätze
 
 Volume I: Konzeption und technischer Betrieb von Flugplätzen
 
-Achte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Neunte Auflage, Juli 2022, anwendbar seit 3. November 2022
 
 Letzte Änderung: –
 
 Volume II: Helikopterlandeplätze
 
-Vierte Auflage, Juli 2013
+Fünfte Auflage, anwendbar seit 5. November 2020
 
-Letzte Änderung: Nr. 8, anwendbar seit 8. November 2018
+Letzte Änderung: -
 
 Anhang 15
 
 Flugverkehrsinformationsdienste
 
-Sechszehnte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Sechszehnte Auflage, Juli 2018
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 42, anwendbar seit 4. November 2021
 
 Anhang 16
 
@@ -792,21 +790,21 @@ Umweltschutz
 
 Volume I: Flugzeuglärm
 
-Achte Auflage, Juli 2017, anwendbar seit 1. Januar 2018
+Achte Auflage, Juli 2017
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 13, anwendbar seit 1. Januar 2021
 
 Volume II: Triebwerk-Emissionen
 
-Vierte Auflage, Juli 2017, anwendbar seit 1. Januar 2018
+Vierte Auflage, Juli 2017
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 10, anwendbar seit 1. Januar 2021
 
-Volume III: CO<sub>2</sub>-Emissionen der Flugzeugen
+Volume III: CO<sub>2</sub>-Emissionen der Flugzeuge
 
-Erste Auflage, Juli 2017, anwendbar seit 1. Januar 2018
+Erste Auflage, Juli 2017
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 1, anwendbar seit 1. Januar 2021
 
 Volume IV: CORSIA
 
@@ -818,9 +816,9 @@ Anhang 17
 
 Luftsicherheit
 
-Zehnte Auflage, April 2017, anwendbar seit 3. August 2017
+Zwölfte Auflage, Juli 2022, anwendbar seit 18. November 2022
 
-Letzte Änderung: Nr. 16, anwendbar seit 16. November 2018
+Letzte Änderung: –
 
 Anhang 18
 
@@ -834,13 +832,13 @@ Anhang 19
 
 Sicherheitsmanagement
 
-Erste Auflage, Juli 2013, anwendbar seit 14. November 2013
+Zweite Auflage, Juli 2016, anwendbar seit 7. November 2019
 
 Letzte Änderung: –
 
 2. Die Anhänge und ihre Änderungen werden nicht in der Amtlichen Sammlung des Bundesrechts veröffentlicht und werden nicht in die Landessprachen übersetzt. Eine Ausnahme bildet das Französische, welches eine offizielle Sprache der Internationalen Zivilluftfahrtorganisation (ICAO) ist.
 
-3. Die Anhänge werden auf der Website des Bundesamtes für Zivilluftfahrt (BAZL) publiziert. Sie können zudem bei der Internationalen Zivilluftfahrtorganisation (ICAO)[^16] kostenpflichtig bezogen werden.
+3. Die Anhänge werden auf der Website des Bundesamtes für Zivilluftfahrt (BAZL) publiziert[^16]. Sie können zudem bei der Internationalen Zivilluftfahrtorganisation (ICAO) kostenpflichtig bezogen werden.
 
 Geltungsbereich am 18. Juni 2019
 
@@ -1058,7 +1056,7 @@ Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerisch
 [^1]: Konsolidierte Version (AS 1971 1301).
 [^2]: Eingefügt durch das Prot. vom 10. Mai 1984, von der BVers genehmigt am 2. Dez. 1985, für die Schweiz in Kraft seit 1. Okt. 1998 (AS 2004 3999 3997; BBl 1985 II 185).
 [^3]: SR 0.120
-[^4]: SR 0.232.01/.02
+[^4]: SR 0.232.01, SR0.232.02
 [^5]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 16. Mai 1958 (AS 1958 283; BBl 1955 II 495).
 [^6]: Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch die BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496, BBl 1963 II 192).
 [^7]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).
@@ -1070,5 +1068,5 @@ Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerisch
 [^13]: Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs – SR 0.193.501).
 [^14]: Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs –SR 0.193.501).
 [^15]: Fassung gemäss Prot. vom 30. Sept. 1977, von der BVers genehmigt am 12. Dez. 1979, für die Schweiz in Kraft seit 17. Aug. 1999 (AS 2004 3999 3993; BBl 1979 II 1).
-[^16]: www.bazl.admin.ch
+[^16]: Link zum Text der Anhänge: www.bazl.admin.ch > Themen > Rechtliche Grundlagen > Anhänge zur Konvention der ICAO.
 [^17]: SR 0.631.112.514
