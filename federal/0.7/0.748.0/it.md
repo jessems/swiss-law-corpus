@@ -4,26 +4,22 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2019-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20190618/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20190618-it-xml-2.xml"
+version: "2023-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20231102/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20231102-it-xml-3.xml"
 format: "akn"
 ---
 
 0.748.0
 
+<sup></sup>
+
 Traduzione
 
-Convenzione<br>relativa all’aviazione civile internazionale**<sup>[^1]</sup>**
+Convenzione<br>relativa all’aviazione civile internazionale<sup>[^1]</sup>
 
-Conchiusa a Chicago il 7 dicembre 1944
+Conchiusa a Chicago il 7 dicembre 1944<br>Approvata dall’Assemblea federale il 13 dicembre 1946<br>Ratificazione depositata dalla Svizzera il 6 febbraio 1947<br>Entrata in vigore per la Svizzera il 4 aprile 1947
 
-Approvata dall’Assemblea federale il 13 dicembre 1946
-
-Ratificazione depositata dalla Svizzera il 6 febbraio 1947
-
-Entrata in vigore per la Svizzera il 4 aprile 1947
-
-(Stato 18 giugno 2019)
+(Stato 2 novembre 2023)
 
 *Preambolo*
 
@@ -611,15 +607,15 @@ Nel senso della presente Convenzione:
 
 (Seguono le firme)
 
-Allegati[^17]
+Allegati
 
-1. Gli allegati alla Convenzione relativa all’aviazione civile internazionale in vigore sono i seguenti:
+1. Sono in vigore i seguenti allegati alla Convenzione relativa all’aviazione civile internazionale:
 
 Allegato 1
 
 Licenze del personale
 
-Dodicesima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Quattordicesima edizione, luglio 2018, applicabile dal 3 novembre 2022
 
 Ultimo emendamento: –
 
@@ -635,13 +631,11 @@ Allegato 3
 
 Servizi di meteorologia per la navigazione aerea internazionale
 
-Ventesima edizione, luglio 2018, applicabile dall’8 novembre 2018
-
-Parte I: SARPs essenziali
+Ventesima edizione, luglio 2018
 
 Parte II: Appendici e supplementi
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 80, applicabile dal 4 novembre 2021
 
 Allegato 4
 
@@ -649,7 +643,7 @@ Carte aeronautiche
 
 Undicesima edizione, luglio 2009
 
-Ultimo emendamento: n. 60, applicabile dall’8 novembre 2018
+Ultimo emendamento: n. 61, applicabile dal 4 novembre 2021
 
 Allegato 5
 
@@ -667,17 +661,17 @@ Parte I: Trasporto aereo commerciale internazionale – Aeroplani
 
 Undicesima edizione, luglio 2018, applicabile dall’8 novembre 2018
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 48, applicabile dal 29 dicembre 2022 e a partire dal 1° gennaio 2025
 
 Parte II: Aviazione generale internazionale – Aeroplani
 
-Decima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Undicesima edizione, luglio 2022, applicabile dal 3 novembre 2022
 
 Ultimo emendamento: –
 
 Parte III: Voli internazionali – Elicotteri
 
-Nona edizione, luglio 2018, applicabile dall’8 novembre 2018
+Undicesima edizione, luglio 2018, applicabile dal 3 novembre 2022
 
 Ultimo emendamento: –
 
@@ -685,15 +679,15 @@ Allegato 7
 
 Marche di nazionalità e di immatricolazione degli aeromobili
 
-Sesta edizione, luglio 2012, applicabile dal 15 novembre 2012
+Sesta edizione, luglio 2012
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 7, applicabile dal 2 novembre 2023 e a partire dal 26 novembre 2026
 
 Allegato 8
 
 Aeronavigabilità degli aeromobili
 
-Dodicesima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Tredicesima edizione, luglio 2022, applicabile dal 3 novembre 2022
 
 Ultimo emendamento: –
 
@@ -701,7 +695,7 @@ Allegato 9
 
 Facilitazioni
 
-Quindicesima edizione, ottobre 2017, applicabile dal 23 febbraio 2018
+Sedicesima edizione, luglio 2022, applicabile dal 18 novembre 2022
 
 Ultimo emendamento: –
 
@@ -711,29 +705,29 @@ Telecomunicazioni aeronautiche
 
 Volume I: Aiuti di radionavigazione
 
-Settima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Settima edizione, luglio 2018
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 92, applicabile dal 5 novembre 2020
 
-Volume II: Procedure di comunicazione
+Volume II: Procedure di comunicazione, comprese quelle che hanno il carattere di procedure per i servizi di navigazione aerea
 
-Settima edizione, luglio 2016, applicabile dal 10 novembre 2016
+Settima edizione, luglio 2016
 
-Ultimo emendamento: n. 91, applicabile dall’8 novembre 2018
+Ultimo emendamento: n. 92, applicabile dal 5 novembre 2020
 
 Volume III: Sistemi di comunicazione (Parte 1: Sistemi di comunicazione di dati digitali; Parte 2: Sistemi di comunicazione vocale)
 
 Seconda edizione, luglio 2007
 
-Ultimo emendamento: n. 90, applicabile dal 10 novembre 2016
+Ultimo emendamento: n. 91, applicabile dal 3 novembre 2022
 
 Volume IV: Sistemi di sorveglianza e anticollisione
 
-Quinta edizione, luglio 2014, applicabile dal 13 novembre 2014
+Quinta edizione, luglio 2014
 
-Ultimo emendamento: n. 90, applicabile dall’8 novembre 2018
+Ultimo emendamento: n. 91, applicabile dal 3 novembre 2022
 
-Volume V: Impiego dello spettro delle radiofrequenze
+Volume V: Impiego dello spettro delle radiofrequenze aeronautiche
 
 Terza edizione, luglio 2013, applicabile dal 14 novembre 2013
 
@@ -743,9 +737,9 @@ Allegato 11
 
 Servizi del traffico aereo
 
-Quindicesima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Quindicesima edizione, luglio 2018
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 52, applicabile dal 5 novembre 2020
 
 Allegato 12
 
@@ -759,7 +753,7 @@ Allegato 13
 
 Inchieste sugli incidenti aeronautici
 
-Undicesima edizione, luglio 2016, applicabile dal 10 novembre 2016
+Dodicesima edizione, luglio 2020, applicabile dal 5 novembre 2020
 
 Ultimo emendamento: –
 
@@ -769,23 +763,23 @@ Aerodromi
 
 Volume I: Pianificazione ed esercizio degli aerodromi
 
-Ottava edizione, luglio 2018, applicabile dall’8 novembre 2018
+Nona edizione, luglio 2022, applicabile dal 3 novembre 2022
 
 Ultimo emendamento: –
 
 Volume II: Eliporti
 
-Quarta edizione, luglio 2013
+Quinta edizione, applicabile dal 5 novembre 2020
 
-Ultimo emendamento: n. 8, applicabile dall’8 novembre 2018
+Ultimo emendamento: –
 
 Allegato 15
 
 Servizio di informazioni aeronautiche
 
-Sedicesima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Sedicesima edizione, luglio 2018
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 42, applicabile dal 4 novembre 2021
 
 Allegato 16
 
@@ -793,25 +787,25 @@ Protezione dell’ambiente
 
 Volume I: Rumore degli aeromobili
 
-Ottava edizione, luglio 2017, applicabile dal 1° gennaio 2018
+Ottava edizione, luglio 2017
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 13, applicabile dal 1° gennaio 2021
 
 Volume II: Emissioni dei motori degli aeromobili
 
-Quarta edizione, luglio 2017, applicabile dal 1° gennaio 2018
+Quarta edizione, luglio 2017
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 10, applicabile dal 1° gennaio 2021
 
-Volume III: Emissioni di CO*2* degli aeromobili
+Volume III: Emissioni di CO<sub>2</sub> degli aeromobili
 
-Prima edizione, luglio 2017, applicabile dal 1° gennaio 2018
+Prima edizione, luglio 2017
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 1, applicabile dal 1° gennaio 2021
 
 Volume IV: CORSIA
 
-Prima edizione, ottobre 2018, applicabile dal 1° settembre 2019
+Prima edizione, ottobre 2018, applicabile dal 1° gennaio 2019
 
 Ultimo emendamento: –
 
@@ -819,9 +813,9 @@ Allegato 17
 
 Misure di sicurezza contro gli atti di interferenza illecita
 
-Decima edizione, aprile 2017, applicabile dal 3 agosto 2017
+Dodicesima edizione, luglio 2022, applicabile dal 18 novembre 2022
 
-Ultimo emendamento: n. 16, applicabile dal 16 novembre 2018
+Ultimo emendamento: –
 
 Allegato 18
 
@@ -835,17 +829,17 @@ Allegato 19
 
 Gestione della sicurezza
 
-Prima edizione, luglio 2013, applicabile dal 14 novembre 2013
+Seconda edizione, luglio 2016, applicabile dal 7 novembre 2019
 
 Ultimo emendamento: –
 
-2. Gli allegati e i loro emendamenti non sono né pubblicati nella Raccolta ufficiale delle leggi federali né tradotti nelle lingue nazionali svizzere, ad eccezione del francese che è una lingua ufficiale dell’Organizzazione per l’aviazione civile internazionale (OACI).
+2. Gli allegati e i loro emendamenti non sono né pubblicati nella Raccolta ufficiale delle leggi federali né tradotti nelle lingue nazionali, ad eccezione del francese che è una lingua ufficiale dell’Organizzazione per l’aviazione civile internazionale (OACI).
 
-3. Il testo degli allegati e dei loro emendamenti è accessibile sul sito Internet dell’Ufficio federale dell’aviazione civile (UFAC)[^18]. Può essere anche acquistato presso l’OACI.
+3. Il testo degli allegati e dei loro emendamenti è accessibile sul sito Internet dell’Ufficio federale dell’aviazione civile (UFAC)[^17]. Può essere anche acquistato presso l’OACI.
 
 Campo d’applicazione il 18 giugno 2019
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 4 aprile | 1947 | 4 maggio | 1947 |
 | Albania | 28 marzo | 1991 A | 27 aprile | 1991 |
@@ -983,7 +977,7 @@ Campo d’applicazione il 18 giugno 2019
 | Paesi Bassi | 26 marzo | 1947 | 25 aprile | 1947 |
 | Aruba | 1° gennaio | 1986 | 1° gennaio | 1986 |
 | Curaçao | 1° ottobre | 2010 | 1° ottobre | 2010 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 1° ottobre | 2010 | 1° ottobre | 2010 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 1° ottobre | 2010 | 1° ottobre | 2010 |
 | Sint Maarten | 1° ottobre | 2010 | 1° ottobre | 2010 |
 | Pakistan | 6 novembre | 1947 A | 6 dicembre | 1947 |
 | Palau | 4 ottobre | 1995 A | 3 novembre | 1995 |
@@ -1047,8 +1041,8 @@ Campo d’applicazione il 18 giugno 2019
 | Zambia | 30 ottobre | 1964 A | 29 novembre | 1964 |
 | Zimbabwe | 11 febbraio | 1981 A | 13 marzo | 1981 |
 | <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in inglese può essere consultato sul sito Internet del Governo degli Stati Uniti: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 4 apr. 1947 al 30 giu. 1997, la Conv. era applicabile a Hong Kong che faceva parte del territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 giu. 1997, dal 1° lug. 1997 la Conv. è applicabile anche alla RAS Hong Kong. |  |  |  |  |
-| <sup>b</sup>In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal 20 dic. 1999 la Conv. è applicabile alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
+| <sup>a</sup> Dal 4 apr. 1947 al 30 giu. 1997, la Conv. era applicabile a Hong Kong che faceva parte del territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 giu. 1997, dal 1° lug. 1997 la Conv. è applicabile anche alla RAS Hong Kong. |  |  |  |  |
+| <sup>b</sup> In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal <br>20 dic. 1999 la Conv. è applicabile alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -1056,12 +1050,12 @@ Riserve e dichiarazioni
 
 All’atto del deposito dello strumento di ratificazione, il 6 febbraio 1947, la Svizzera ha fatto la seguente dichiarazione:
 
-«Il mio Governo mi ha incaricato di notificarvi che le autorità svizzere hanno convenuto con le autorità del Principato del Liechtenstein che la convenzione s’applicherà parimenti a detto Principato fintanto che vigerà il trattato di unione doganale conchiuso il 29 marzo 1923[^19] tra la Confederazione Svizzera e il Principato del Liechtenstein».
+«Il mio Governo mi ha incaricato di notificarvi che le autorità svizzere hanno convenuto con le autorità del Principato del Liechtenstein che la convenzione s’applicherà parimenti a detto Principato fintanto che vigerà il trattato di unione doganale conchiuso il 29 marzo 1923[^18] tra la Confederazione Svizzera e il Principato del Liechtenstein».
 
 [^1]: CS 13 569; ed. franc. FF 1946 III 583 Versione consolidata (RU 1971 1296).
 [^2]: Introdotto dal Prot. del 10 mag. 1984, approvato dall’AF il 2 dic. 1985, in vigore per la Svizzera dal 1° ott. 1998 (RU 2004 3999 3997; FF 1985 II 174).
 [^3]: RS 0.120
-[^4]: RS 0.232.01/.02
+[^4]: RS 0.232.01,0.232.02
 [^5]: Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal 16 mag. 1958 (RU 1958 295; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.).
 [^6]: Emendato dai Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.) e del 15 set. 1962, approvato dall’AF il 19 lug. 1963, in vigore per la Svizzera dall’11 set. 1975 (RU 1976 496; FF 1963 II 171 ediz. franc.; BBl 1963 II 192 ediz. ted.).
 [^7]: Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal 12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.)
@@ -1074,6 +1068,5 @@ All’atto del deposito dello strumento di ratificazione, il 6 febbraio 1947, la
 [^14]: Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di giustizia – RS 0.193.501).
 [^15]: Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di giustizia – RS 0.193.501).
 [^16]: Emendato dal Prot. del 30 set. 1977, approvato dall’AF il 12 dic. 1979, in vigore per la Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
-[^17]: RU 2019 3433
-[^18]: www.ufac.admin.ch
-[^19]: RS 0.631.112.514
+[^17]: Link al testo degli allegati e degli emendamenti: www.bazl.admin.ch > Temi > Basi legali > Allegati della Convenzione dell’OACI.
+[^18]: RS 0.631.112.514
