@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/218885/fr"
+version: "2023-11-04"
+source: "https://www.lexfind.ch/tolv/232745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30977"
 format: "pdf"
 ---
 
-rsGE L 4 19: Loi sur la protection générale et l’aménagement des rives de la Versoix ...
+rsGE L 4 19: Loi sur la protection générale et l’aménagement des rives de la Versoix (LPRVers)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2019
+Dernières modifications au 4 novembre 2023
 
 Loi sur la protection générale et
 l’aménagement des rives de la
@@ -70,7 +70,7 @@ Art. 4
 Plan de site
 Source SILGENEVE PUBLIC, 1
 
-rsGE L 4 19: Loi sur la protection générale et l’aménagement des rives de la Versoix ...
+rsGE L 4 19: Loi sur la protection générale et l’aménagement des rives de la Versoix (LPRVers)
 Le Conseil d'Etat peut établir, au fur et à mesure des besoins, des plans de site au sens de l'article 38 de la loi
 sur la protection des monuments, de la nature et des sites, du 4 juin 1976.
 Art. 5
@@ -91,17 +91,13 @@ b) l'aménagement de structure d'accueil, de chemins pédestres, d’emplacement
 pistes cavalières;
 c) la réalisation de certains ouvrages utiles au cours d'eau, à la protection des milieux naturels ou contre
 l'érosion.
-Art. 7(10)
-Autorisation de construire
-1 Les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font
-l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et
-des sites et de la commission consultative de la diversité biologique. Dans le périmètre des zones dangereuses
-dues aux crues délimitées par le plan visé à l’article 2, alinéa 1, la délivrance des autorisations de construire
-peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des mesures
-d’assainissement du site.
-2 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune
-concernée, à l’office du patrimoine et des sites, le cas échéant à l’office cantonal de l’agriculture et de la
-nature(12), ainsi qu’à la commission consultative de la diversité biologique.
+Art. 7(13) Autorisation de construire
+1 Les requêtes en autorisation de construire font l’objet d’un préavis de la commune concernée et de l’office du
+patrimoine et des sites, ainsi que de l’office cantonal de l’agriculture et de la nature lorsque le projet de
+construction touche la sauvegarde du cadre végétal.
+2 Dans le périmètre des zones dangereuses dues aux crues délimitées par le plan visé à l’article 2, alinéa 1, la
+délivrance des autorisations de construire peut être subordonnée à des mesures de protection contre les
+dangers dus aux crues ou à des mesures d’assainissement du site.
 Art. 8
 Terres agricoles
 Sauf dérogation accordée par le département du territoire (11) ou convention particulière conclue entre ce
@@ -130,13 +126,12 @@ des cours d’eau, du 2 novembre 1994 (OACE), et la loi sur les eaux, du 5 juill
 2 La zone de glissement est régie par l'article 139 de la loi d'application du code civil suisse et d’autres lois
 fédérales en matière civile, du 11 octobre 2012.(6)
 Art. 12
-
 Restriction du droit de propriété
-Source SILGENEVE PUBLIC, 2
-
-rsGE L 4 19: Loi sur la protection générale et l’aménagement des rives de la Versoix ...
 Les restrictions du droit de propriété résultant de l'application de la présente loi peuvent faire l'objet d'une
 mention au registre foncier.
+Source SILGENEVE PUBLIC, 2
+
+rsGE L 4 19: Loi sur la protection générale et l’aménagement des rives de la Versoix (LPRVers)
 Art. 13
 Recours
 1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril
@@ -149,18 +144,18 @@ l'aménagement du territoire et à la protection de l'environnement, des monumen
 Art. 14
 Oppositions
 Les oppositions à la création d'une zone à protéger formées par : la commune de Collex-Bossy, M. et Mme René
-et Danièle Buchmann, M. et Mme Michel et Suzy Mezzena ainsi que M. Christian Salzmann, M me Fabienne
+et Danièle Buchmann, M. et Mme Michel et Suzy Mezzena ainsi que M. Christian Salzmann, Mme Fabienne
 Brunet, M. et Mme Jean-François et Christiane Cohanier, représentés par M e Pierre-Louis Manfrini, avocat, la
 société Usine Electrique Jean Estier SA, la société Sarkos SA et M. Robert Louis Détraz, tous représentés par
 Me Pierre-Louis Manfrini, avocat, M. et Mme Claude et Jan Sanz, représentés par Me Antoine E. Böhler, avocat,
 MM. Jean-Philippe et Jean Cartier, Mme Helen Maria Eberstark et M. Antonio Mistro, M. et Mme Roland et
-Nathalie Muller, M. et Mme Peter et Marinette Doble, tous représentés par M e Jean-Marc Siegrist, avocat, sont
+Nathalie Muller, M. et Mme Peter et Marinette Doble, tous représentés par Me Jean-Marc Siegrist, avocat, sont
 rejetées, dans la mesure où elles sont recevables, voire devenues sans objet, pour les motifs exposés dans le
 rapport de la commission chargée de l'étude de la présente loi.
 Art. 15
 Plan
 Un exemplaire du plan N° 29206-A-514-541 visé à l'article 2, certifié conforme par la présidence du Grand
-Conseil est déposé en annexe, aux Archives d'Etat de Genève(7).
+Conseil est déposé en annexe, aux Archives d'Etat de Genève (7).
 
 RSG
 L 4 19
@@ -188,6 +183,7 @@ Modifications :
 13/1, 13/2)
 12. n.t. : rectification selon 7C/1, B 2 05 (7/2,
 9)
+13. n.t. : 7
 
 Date
 d'adoption
@@ -232,5 +228,9 @@ vigueur
 18.02.2019
 
 18.02.2019
+
+01.09.2023
+
+04.11.2023
 
 Source SILGENEVE PUBLIC, 3
