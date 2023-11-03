@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/218942/fr"
+version: "2023-11-04"
+source: "https://www.lexfind.ch/tolv/232740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 10: Loi sur les forêts (LForêts)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er octobre 2019
+Dernières modifications au 4 novembre 2023
 
 Loi sur les forêts
 (LForêts)
@@ -70,13 +70,11 @@ d) créer les conditions économiques permettant la conservation de la forêt en
 des bois de qualité;
 e) assurer, dans les possibilités de sa gestion, la participation de la forêt à la production d'énergie
 renouvelable;
+f) garantir l'aide financière publique pour la réalisation des objectifs assignés à la forêt, y compris les
+prestations de service des propriétaires forestiers;
 Source SILGENEVE PUBLIC, 1
 
 rsGE M 5 10: Loi sur les forêts (LForêts)
-f)
-
-garantir l'aide financière publique pour la réalisation des objectifs assignés à la forêt, y compris les
-prestations de service des propriétaires forestiers;
 g) maintenir, dans la mesure du possible, des lisières étagées.
 
 Chapitre II
@@ -111,7 +109,7 @@ conditions effectives se sont sensiblement modifiées.(15)
 procédure de constatation de la nature forestière, aux frais des propriétaires, lorsque la conservation de la forêt
 l'exige, en cas de situation illicite.(15)
 6 Lors d'une demande de défrichement, la constatation de la nature forestière relève de la compétence de
-l'autorité habilitée à se prononcer sur le défrichement. (15)
+l'autorité habilitée à se prononcer sur le défrichement.(15)
 7 Lorsque la constatation de la nature forestière est liée à une demande d’autorisation de construire, l’article 3A
 de la loi sur les constructions et les installations diverses, du 14 avril 1988, ne s’applique pas. (18)
 Art. 5
@@ -142,6 +140,7 @@ défrichée ou dans un site comparable, en épargnant les terres agricoles ou le
 équivalentes en faveur de la protection de la nature et du paysage, si cela permet de préserver des terres
 agricoles, en particulier des surfaces d’assolement, ou des zones d’une grande valeur écologique ou
 paysagère.
+
 Source SILGENEVE PUBLIC, 2
 
 rsGE M 5 10: Loi sur les forêts (LForêts)
@@ -194,26 +193,22 @@ c) des constructions respectant l’alignement fixé par un plan d’affectation
 s’inscrivant dans un alignement de constructions existantes, pour autant que la construction nouvelle soit
 réalisée sur un terrain en zone à bâtir et située à 10 mètres au moins de la lisière de la forêt et qu’elle ne
 porte pas atteinte à la valeur biologique de la lisière.(3)
-3 Sont consultés préalablement, hormis pour les requêtes en autorisation de construire instruites en procédure
-accélérée, le département, la commune, la commission consultative de la diversité biologique et la commission
-des monuments, de la nature et des sites.(16)
-4 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, au département,
-à la commune concernée, à la commission consultative de la diversité biologique ainsi qu’à l’office du patrimoine
-et des sites.(16)
-5 L’octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bienêtre des habitants, ainsi qu’à la sécurité de ces derniers et des installations; ces dérogations peuvent être
+3 Les demandes d’autorisation de construire sont soumises, pour préavis, à la commune concernée ainsi qu’à
+l’office cantonal de l’agriculture et de la nature.(19)
+4 L’octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bienêtre des habitants, ainsi qu’à la sécurité de ces derniers et des installations; ces dérogations peuvent être
 assorties de conditions relatives à l’entretien de la lisière et faire l’objet de compensations en faveur de la
-protection de la nature et du paysage.(18)
-6 Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent
+protection de la nature et du paysage.(19)
+5 Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent
 dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient situées dans une zone à bâtir adoptée
 conformément aux buts, principes et procédures prévues par la loi fédérale sur l’aménagement du territoire, du
-22 juin 1979, ou à des secteurs déjà largement bâtis.(16)
-Source SILGENEVE PUBLIC, 3
-
-rsGE M 5 10: Loi sur les forêts (LForêts)
+22 juin 1979, ou à des secteurs déjà largement bâtis.(19)
 Art. 12
 Responsabilité
 Pour les dommages émanant de la forêt et de sa gestion, la responsabilité des propriétaires est supprimée
 dans la mesure admise par le droit fédéral :
+Source SILGENEVE PUBLIC, 3
+
+rsGE M 5 10: Loi sur les forêts (LForêts)
 a) si les bâtiments ou installations endommagés ont été érigés en vertu d'une dérogation;
 b) si la distance par rapport à la forêt n'était pas prescrite par la législation au moment où les bâtiments ou
 installations ont été érigés;
@@ -270,19 +265,18 @@ Manifestations
 1 Les grandes manifestations en forêt sont soumises à l’autorisation de l’inspecteur. (18)
 2 L'accord des propriétaires touchés et des autres départements est réservé.
 Art. 20
-
 Activités de sports et de loisirs
-
-Source SILGENEVE PUBLIC, 4
-
-rsGE M 5 10: Loi sur les forêts (LForêts)
 1 Les activités de sports et de loisirs sont autorisées pour autant qu'elles ne nuisent pas à la conservation du
-
 milieu forestier et à sa tranquillité, notamment celle de la faune. Seules les activités de sports et de loisirs
 exercées à pied sont autorisées en dehors des chemins.
 2 L'inspecteur est habilité à restreindre l'exercice de ces activités par une réglementation fixée d'entente avec
 les autorités communales et les propriétaires des fonds concernés.
-3 Cette réglementation prévoit notamment, lors de la mise à disposition d'équipements, une participation
+Source SILGENEVE PUBLIC, 4
+
+rsGE M 5 10: Loi sur les forêts (LForêts)
+3 Cette
+
+réglementation prévoit notamment, lors de la mise à disposition d'équipements, une participation
 appropriée à l'entretien de ces derniers ainsi qu'aux éventuels dédommagements du propriétaire de l'ouvrage.
 Art. 21
 Circulation des véhicules à moteur
@@ -340,9 +334,6 @@ l’emplacement est imposé par leur destination, sous réserve de l’agrandiss
 l’adaptation ou de la transformation, qui peuvent être autorisés sous certaines conditions;
 b) les zones de danger moyen, où seuls peuvent être autorisés les ouvrages qui ne mettent pas en danger
 des biens ou des personnes;
-Source SILGENEVE PUBLIC, 5
-
-rsGE M 5 10: Loi sur les forêts (LForêts)
 c) les zones de danger faible, où les constructions peuvent faire l’objet de restrictions particulières, seules les
 constructions particulièrement vulnérables étant interdites;
 d) les zones de danger résiduel, où les constructions sont autorisées mais où les constructions
@@ -351,6 +342,9 @@ particulièrement vulnérables peuvent faire l’objet de réserves et de mesure
 Chapitre III
 
 Entretien des forêts
+Source SILGENEVE PUBLIC, 5
+
+rsGE M 5 10: Loi sur les forêts (LForêts)
 
 Section 1
 
@@ -410,16 +404,17 @@ Contrôle
 Section 2
 
 Sylviculture, modes de gestion
-Source SILGENEVE PUBLIC, 6
-
-rsGE M 5 10: Loi sur les forêts (LForêts)
 
 Art. 33
 Gestion durable
 1 La gestion des forêts incombe à leurs propriétaires respectifs.
 2 Les forêts sont gérées selon le principe du rendement soutenu, compte tenu des objectifs fixés dans les plans
 directeurs et sectoriels forestiers.
+Source SILGENEVE PUBLIC, 6
+
+rsGE M 5 10: Loi sur les forêts (LForêts)
 3 Les exploitations sont fixées dans les plans de gestion forestiers.
+
 Art. 34
 Régime forestier
 1 Les forêts sont traitées selon le régime de la futaie.
@@ -478,24 +473,23 @@ Art. 43
 Gibier
 1 Les effectifs et la répartition des populations de gibier ne doivent pas compromettre la conservation des forêts,
 ni la réalisation des objectifs d'aménagement.
-
-Source SILGENEVE PUBLIC, 7
-
-rsGE M 5 10: Loi sur les forêts (LForêts)
-2 Pour
-
-le surplus, le département prend les mesures découlant de l’article 162 de la constitution de la
+2 Pour le surplus, le département prend les mesures découlant de l’article 162 de la constitution de la
 République et canton de Genève, du 14 octobre 2012, qui interdit la chasse aux mammifères et aux oiseaux
 sur l’ensemble du territoire cantonal.(14)
 
 Section 5
+Art. 44
 
 Matériel forestier de reproduction
 
-Art. 44
 Semences
+Source SILGENEVE PUBLIC, 7
+
+rsGE M 5 10: Loi sur les forêts (LForêts)
 1 Le département est compétent pour appliquer les dispositions de la législation fédérale en la matière.
-2 Il lui appartient, en particulier, de s'assurer de la qualité et de la provenance des graines et des plants
+2 Il
+
+lui appartient, en particulier, de s'assurer de la qualité et de la provenance des graines et des plants
 nécessaires au renouvellement des peuplements forestiers.
 
 Chapitre IV
@@ -553,21 +547,22 @@ Utilisation du bois indigène
 2 Il veille notamment à ce que les institutions cantonales favorisent l'utilisation du bois indigène comme matière
 première et source d'énergie.
 Art. 55
-
 Information
-Source SILGENEVE PUBLIC, 8
-
-rsGE M 5 10: Loi sur les forêts (LForêts)
 Le département veille à l'information des autorités et de la population sur l'état des forêts, ainsi que sur
 l'économie forestière et du bois.
 
 Section 2
+Art. 56
 
 Financement
 
-Art. 56
 Principes
+
+Source SILGENEVE PUBLIC, 8
+
+rsGE M 5 10: Loi sur les forêts (LForêts)
 1 Dans la mesure de ses capacités financières, le canton peut allouer les aides nécessaires aux mesures de
+
 protection et d’encouragement prévues aux articles 25, 25A et 48 à 55, ainsi qu’à celles visant à la conservation
 et à l’amélioration des forêts.(18)
 2 Ces aides financières, comprises entre 10% et 50% du coût des mesures, ne sont versées que si le
@@ -585,7 +580,7 @@ b) des indemnités;
 c) des prestations en nature et en services.
 Art. 58
 Fonds forestier cantonal
-1 Il est créé un financement spécial destiné à financer des mesures compensatoires en matière forestière. (18)
+1 Il est créé un financement spécial destiné à financer des mesures compensatoires en matière forestière.(18)
 2 Il est alimenté par :
 a) la perception de la compensation d’avantages financiers considérables conformément à l’article 10;
 b) les dommages-intérêts, indemnités, frais de remise en état et montants compensatoires perçus en cas
@@ -621,19 +616,17 @@ Infractions
 l'amende jusqu'à 60 000 francs.
 2 La tentative et la complicité sont punissables.
 3 Un avertissement peut être donné dans les cas mineurs.
-4 L'action pénale se prescrit par 7 ans.(5)
+4 L'action pénale se prescrit par 7 ans. (5)
 Art. 63
-
 Recours au Tribunal administratif de première instance(9)
-Source SILGENEVE PUBLIC, 9
-
-rsGE M 5 10: Loi sur les forêts (LForêts)
 1 Les décisions prises par le département en application de la présente loi et de son règlement d’application
-
 peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance(9), dans sa composition
 prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.(7)
 2 Les communes et les associations d'importance cantonale ou actives depuis plus de 3 ans qui, aux termes de
 leurs statuts, se vouent par pur idéal à l'étude de questions relatives à l'aménagement du territoire, à la
+Source SILGENEVE PUBLIC, 9
+
+rsGE M 5 10: Loi sur les forêts (LForêts)
 protection de l'environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour
 recourir.(2)
 3 Les requêtes, les décisions et les autorisations délivrées en vertu des articles 4, alinéa 2, 7, 11, 13, 14, alinéa
@@ -664,8 +657,7 @@ RSG
 
 Intitulé
 
-M 5 10
-L sur les forêts
+M 5 10 L sur les forêts
 Modifications :
 1. n.t. : 11/2 phr. 1, 47
 2. n.t. : 63-64
@@ -682,16 +674,19 @@ Modifications :
 (11/2 phr. 1)
 11. n.t. : 58/2a
 12. n.t. : 4/5
-13. n.t. : rectification selon 7C/1, B 2 05 (11/2)
+13. n.t. : rectification selon 7C/1, B 2 05
+(11/2)
 14. n.t. : 43/2
 15. n. : 4/2d, (d. : 4/3-5 >> 4/5-7) 4/3, 4/4;
 n.t. : 4/5, 5 (note), 11/1
 16. n. : (d. : 11/3-4 >> 11/5-6) 11/3, 11/4;
 n.t. : 11/2 phr. 1
-17. n.t. : rectification selon 7C/1, B 2 05 (4/2, 11/2
-phr. 1)
+17. n.t. : rectification selon 7C/1, B 2 05 (4/2,
+11/2 phr. 1)
 18. n. : 25A, 25B;
-n.t. : 4/2 phr. 1, 4/3, 4/7, 8, 9, 11/5, 19/1, 25,
+n.t. : 4/2 phr. 1, 4/3, 4/7, 8, 9, 11/5, 19/1,
+25, 56/1, 58/1, 58/2, 63/3;
+a. : 4/2a (d. : 4/2b-d >> 4/2a-c)
 
 Date
 d'adoption
@@ -732,12 +727,14 @@ vigueur
 04.10.2013
 24.01.2014
 15.02.2014
-23.01.2015
-01.09.2016
 
 01.01.2014
 04.02.2015
 15.02.2014
+
+23.01.2015
+01.09.2016
+
 21.03.2015
 01.01.2017
 
@@ -756,7 +753,11 @@ vigueur
 Source SILGENEVE PUBLIC, 10
 
 rsGE M 5 10: Loi sur les forêts (LForêts)
-56/1, 58/1, 58/2, 63/3;
-a. : 4/2a (d. : 4/2b-d >> 4/2a-c)
+19. n.t. : 11/3;
+a. : 11/4 (d. : 11/5-6 >> 11/4-5)
+
+01.09.2023
+
+04.11.2023
 
 Source SILGENEVE PUBLIC, 11
