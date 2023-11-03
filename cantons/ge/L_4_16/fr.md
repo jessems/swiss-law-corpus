@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/218884/fr"
+version: "2023-11-04"
+source: "https://www.lexfind.ch/tolv/232747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31479"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 4 16: Loi sur la protection générale et l’aménagement des rives de l
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2019
+Dernières modifications au 4 novembre 2023
 
 Loi sur la protection générale et
 l’aménagement des rives de
@@ -54,28 +54,23 @@ protection des monuments, de la nature et des sites, du 4 juin 1976.
 Art. 4
 Alignements
 Les dispositions de l’article 26 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
-Art. 5(8)
-Requêtes en autorisation de construire
-1 Les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font
-l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et
-des sites, le cas échéant de l’office cantonal de l’agriculture et de la nature(10), ainsi que de la commission
-consultative de la diversité biologique.
-2 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune
-concernée, à l’office du patrimoine et des sites, le cas échéant à l’office cantonal de l’agriculture et de la
-nature(10), ainsi qu’à la commission consultative de la diversité biologique.
+Art. 5(11) Requêtes en autorisation de construire
+Les requêtes en autorisation de construire font l’objet d’un préavis de la commune concernée et de l’office du
+patrimoine et des sites, ainsi que de l’office cantonal de l’agriculture et de la nature lorsque le projet de
+construction touche la sauvegarde du cadre végétal.
 Art. 6
 Secteurs inconstructibles
 1 La rénovation, la transformation, l’agrandissement de peu d’importance, ou la reconstruction de bâtiments et
 d’installations existants, peuvent être autorisés.
-Source SILGENEVE PUBLIC, 1
-
-rsGE L 4 16: Loi sur la protection générale et l’aménagement des rives de l’Arve (LPRArve)
 2 Sous réserve de constructions ou aménagement d’intérêt général dont l’emplacement est imposé par leur
-
 destination, aucune construction ou installation nouvelle, aucune route ou chemin carrossable, aucun parc de
 stationnement, aucune modification du relief du terrain existant, aucune clôture ne peuvent être réalisés à
 l’intérieur des secteurs inconstructibles délimités par le plan visé à l’article 2.
+Source SILGENEVE PUBLIC, 1
+
+rsGE L 4 16: Loi sur la protection générale et l’aménagement des rives de l’Arve (LPRArve)
 3 Les constructions nécessaires à l’activité agricole et horticole peuvent être autorisées pour autant qu’elles
+
 n’entrent pas en contradiction avec le but de la présente loi et ne portent pas atteinte au site. L’article 20 de la
 loi d’application de la loi fédérale sur l’aménagement du territoire est applicable pour le surplus.
 4 L’aménagement de chemins pédestres et d’emplacements pour les promeneurs ainsi que la réalisation de
@@ -90,7 +85,7 @@ des lieux.
 Art. 8
 Mesures particulières
 Le Conseil d’Etat, assisté de la commission consultative de la diversité biologique, est habilité à prendre des
-mesures de protection localisées visant à préserver des biotopes ou la faune indigène. (1)
+mesures de protection localisées visant à préserver des biotopes ou la faune indigène.(1)
 Art. 9
 Restriction du droit de propriété
 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une
@@ -133,6 +128,9 @@ Modifications :
 7, 10/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (5,
 7)
+4. n.t. : rectification selon 7C/1, B 2 05
+(10/1, 10/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (12)
 
 Date
 d'adoption
@@ -153,12 +151,17 @@ vigueur
 11.11.2008
 
 11.11.2008
+
+03.09.2012
+
+03.09.2012
+
+04.03.2013
+
+04.03.2013
 Source SILGENEVE PUBLIC, 2
 
 rsGE L 4 16: Loi sur la protection générale et l’aménagement des rives de l’Arve (LPRArve)
-4. n.t. : rectification selon 7C/1, B 2 05
-(10/1, 10/2)
-5. n.t. : rectification selon 7C/1, B 2 05 (12)
 6. n.t. : rectification selon 7C/1, B 2 05
 (10/1, 10/2)
 7. n.t. : 5, 7
@@ -167,15 +170,10 @@ rsGE L 4 16: Loi sur la protection générale et l’aménagement des rives de l
 (10/1, 10/2)
 10. n.t. : rectification selon 7C/1, B 2 05 (5/1,
 5/2, 7)
+11. n.t. : 5
 
-03.09.2012
-
-03.09.2012
-
-04.03.2013
 15.05.2014
 
-04.03.2013
 15.05.2014
 
 18.03.2016
@@ -189,5 +187,9 @@ rsGE L 4 16: Loi sur la protection générale et l’aménagement des rives de l
 18.02.2019
 
 18.02.2019
+
+01.09.2023
+
+04.11.2023
 
 Source SILGENEVE PUBLIC, 3
