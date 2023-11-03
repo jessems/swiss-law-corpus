@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 lang: "fr"
-version: "2023-01-28"
-source: "https://www.lexfind.ch/tolv/225382/fr"
+version: "2023-11-04"
+source: "https://www.lexfind.ch/tolv/232739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31689"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 28 janvier 2023
+Dernières modifications au 4 novembre 2023
 
 Loi sur la protection générale des
 rives du lac
@@ -183,7 +183,9 @@ a) les destinations, implantations, gabarits et volumes des constructions;
 b) la végétation existante digne d’intérêt;
 c) les aménagements extérieurs tels que voies d’accès et places de parc;
 d) le calcul du rapport des surfaces.
-Art. 13(14) Dérogation
+Art. 13(14)
+
+Dérogation
 Source SILGENEVE PUBLIC, 3
 
 rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
@@ -192,11 +194,11 @@ rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
 présente loi, le département peut déroger aux articles 6 à 11.
 2 Dans ce cadre, les requêtes en autorisation de construire, à l’exception de celles instruites en procédure
 accélérée, font l’objet d’un préavis de la commune concernée, de la commission des monuments, de la nature
-et des sites, le cas échéant de l’office cantonal de l’agriculture et de la nature(16), ainsi que de la commission
-consultative de la diversité biologique.
+et des sites, ainsi que de l’office cantonal de l’agriculture et de la nature lorsque le projet de construction touche
+la protection des grèves et des roselières ou la sauvegarde du cadre végétal. (20)
 3 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune
-concernée, à l’office du patrimoine et des sites, le cas échéant à l’office cantonal de l’agriculture et de la
-nature(16), ainsi qu’à la commission consultative de la diversité biologique.
+concernée, à l’office du patrimoine et des sites, ainsi qu’à l’office cantonal de l’agriculture et de la nature lorsque
+le projet de construction touche la protection des grèves et des roselières ou la sauvegarde du cadre végétal.(20)
 Art. 14
 Restrictions du droit de propriété
 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une
@@ -242,6 +244,7 @@ n.t. : 2, 5, 6/4
 17. n.t. : 2/1 phr. 1
 18. n. : 2/6, 2B; n.t. : 2/1, 2/2, 2/3
 19. n. : 1A
+20. n.t. : 13/2, 13/3
 
 Date
 d'adoption
@@ -304,9 +307,11 @@ vigueur
 07.06.2019
 25.02.2022
 25.11.2022
+01.09.2023
 
 07.09.2019
 30.04.2022
 28.01.2023
+04.11.2023
 
 Source SILGENEVE PUBLIC, 4
