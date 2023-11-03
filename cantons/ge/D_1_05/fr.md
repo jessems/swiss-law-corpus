@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 lang: "fr"
-version: "2020-08-27"
-source: "https://www.lexfind.ch/tolv/218350/fr"
+version: "2023-11-04"
+source: "https://www.lexfind.ch/tolv/232746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05: Loi sur la gestion administrative et financière de l’Etat (LGAF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2020
+Dernières modifications au 4 novembre 2023
 
 Loi sur la gestion administrative
 et financière de l’Etat
@@ -529,13 +529,16 @@ Loi budgétaire
 régit la procédure de vote de la loi budgétaire annuelle.
 Art. 42
 Absence de vote de la loi budgétaire
-1 En l'absence de vote de la loi budgétaire au 1 er janvier, le Conseil d'Etat est autorisé à engager les moyens
-financiers nécessaires aux activités ordinaires de l'Etat.
+1 En l’absence de vote de la loi budgétaire annuelle, le Conseil d’Etat est autorisé à engager les moyens
+financiers nécessaires aux activités ordinaires de l’Etat.(8)
 2 Les charges de fonctionnement sont engagées sur la base et en proportion des montants figurant au budget
 de l'année précédente, selon le principe des douzièmes provisoires.
 3 Les dépenses d'investissement sont engagées conformément aux bases légales qui les ont autorisées.
 4 Le Conseil d’Etat communique au Grand Conseil les autorisations de dépenses et les estimations de revenus
 résultant de l’application des douzièmes provisoires, avant le 31 janvier. (2)
+5 Le Conseil d’Etat est tenu, en l'absence de vote de la loi budgétaire au 1 er janvier, de transmettre un nouveau
+projet de loi budgétaire annuelle au Grand Conseil avant le 31 mars. Si la nouvelle loi budgétaire annuelle n'est
+pas adoptée par le Grand Conseil, l'alinéa 1 s'applique.(8)
 
 Chapitre V
 
@@ -563,14 +566,13 @@ Subventions
 1 Les subventions sont des charges de transfert accordées à des tiers. Elles prennent la forme :
 a) d'indemnités ou d'aides financières régies par la loi sur les indemnités et les aides financières, du 15
 décembre 2005;
-b) d'allocations à des tiers régies par des lois formelles spécifiques;
-c) d'autres subventions régies par la présente loi, notamment celles qui n'entrent pas dans les catégories
-visées par les lettres a et b.
 Source SILGENEVE PUBLIC, 8
 
 rsGE D 1 05: Loi sur la gestion administrative et financière de l’Etat (LGAF)
+b) d'allocations à des tiers régies par des lois formelles spécifiques;
+c) d'autres subventions régies par la présente loi, notamment celles qui n'entrent pas dans les catégories
+visées par les lettres a et b.
 2 Les allocations à des tiers sont des subventions allouées à des personnes physiques ou morales en raison
-
 de qualités particulières qui leur sont propres et pour lesquelles une loi formelle spécifique prévoit le versement
 d'une subvention.
 3 Les subventions non monétaires ne sont pas comptabilisées dans l'état de la performance financière. Elles
@@ -632,13 +634,13 @@ instaurer un système de contrôle interne adapté à leurs missions et à leur 
 dispositions particulières qui leur sont applicables.
 2 L'instauration et la maintenance du système de contrôle interne, selon un référentiel généralement admis,
 incombent aux entités administratives elles-mêmes, soit à leurs directions.
+Source SILGENEVE PUBLIC, 9
+
+rsGE D 1 05: Loi sur la gestion administrative et financière de l’Etat (LGAF)
 Art. 52
 Système de contrôle interne transversal(5)
 1 Le système de contrôle interne de l'administration cantonale est complété par un système de contrôle interne
 transversal(5) en matière de :
-Source SILGENEVE PUBLIC, 9
-
-rsGE D 1 05: Loi sur la gestion administrative et financière de l’Etat (LGAF)
 a) flux comptables et financiers;
 b) gestion des ressources humaines;
 c) bâtiments et logistique;
@@ -702,12 +704,12 @@ h) approuver les états financiers des entités du périmètre de consolidation,
 forme d’une institution de droit public cantonal;(1)
 i) approuver les rapports de gestion des entités du périmètre de consolidation, pour autant qu’elles revêtent
 la forme d’une institution de droit public cantonal.(1)
-Art. 59
-Commissions du Grand Conseil
-Des commissions du Grand Conseil :
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 1 05: Loi sur la gestion administrative et financière de l’Etat (LGAF)
+Art. 59
+Commissions du Grand Conseil
+Des commissions du Grand Conseil :
 a) exercent les compétences qui leur sont réservées par la loi portant règlement du Grand Conseil de la
 République et canton de Genève, du 13 septembre 1985;
 b) exercent les compétences qui leur sont réservées par la présente loi en matière de crédits
@@ -756,7 +758,7 @@ b) garantir la bonne organisation de la comptabilité et du contrôle de gestion
 présente loi et de ses dispositions d'exécution;
 c) tenir et mettre à jour les inventaires prévus par la présente loi;
 d) appliquer les directives transversales édictées en application de la présente loi;
-e) instaurer, appliquer et tenir à jour le système de contrôle interne départemental (5);
+e) instaurer, appliquer et tenir à jour le système de contrôle interne départemental(5);
 f) instaurer, appliquer et tenir à jour le contrôle de gestion départemental.
 
 Chapitre XI
@@ -771,12 +773,12 @@ des tiers.
 Art. 64
 Intérêts
 Le Conseil d'Etat fixe le taux des intérêts dus sur les créances de l'Etat.
-Art. 65
-
-Exécution forcée
 Source SILGENEVE PUBLIC, 11
 
 rsGE D 1 05: Loi sur la gestion administrative et financière de l’Etat (LGAF)
+
+Art. 65
+Exécution forcée
 Les arrêtés, décisions et bordereaux d'émoluments de l'autorité administrative compétente sont assimilés à des
 jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11
 avril 1889.
@@ -790,6 +792,8 @@ faveur de l'agriculture, du 27 juin 2002.
 Art. 67
 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+Art. 68(4)
+
 Dispositions transitoires relatives à la mise en œuvre de la loi fédérale relative à la réforme
 fiscale et au financement de l’AVS (RFFA)
 Modification du 31 janvier 2019
@@ -812,8 +816,6 @@ budget dépassant le déficit budgétaire admissible et la réserve conjoncturel
 mesures d’assainissement obligatoires au sens de l’article 14, alinéa 1, lettre a, doit être initiée;(6)
 d) l’article 14, alinéa 1, lettre b, n’est pas applicable aux exercices consécutifs 2020 à 2022, 2021 à 2023,
 2022 à 2024, 2023 à 2025, 2024 à 2026 et 2025 à 2027.
-Art. 68(4)
-
 Art. 69(7) Disposition transitoire relative à la modification du 4 juin 2020
 La modification de l'article 12, alinéa 2, lettre a, du 4 juin 2020, s'applique à compter de l'approbation des états
 financiers individuels de l'Etat de Genève pour l'année 2019, approuvés en 2020.
@@ -834,6 +836,7 @@ Modifications :
 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e)
 6. n. : 68/abis; n.t. : 68/a, 68/c
 7. n. : 69; n.t. : 12/2a
+8. n. : 42/5; n.t. : 42/1
 
 Date
 d'adoption
@@ -859,8 +862,10 @@ vigueur
 
 29.08.2019
 04.06.2020
+01.09.2023
 
 02.11.2019
 27.08.2020
+04.11.2023
 
 Source SILGENEVE PUBLIC, 12
