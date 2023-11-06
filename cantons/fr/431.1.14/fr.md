@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2023/24"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2024/25"
 lang: "fr"
-version: "2022-12-12"
-source: "https://www.lexfind.ch/tolv/223579/fr"
+version: "2023-11-07"
+source: "https://www.lexfind.ch/tolv/232870/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.14
 Ordonnance concernant l'admission des candidats
 et candidates étrangers aux études de médecine
-à l'Université de Fribourg pour l'année académique 2023/24
-du 12.12.2022 (version entrée en vigueur le 12.12.2022)
+à l'Université de Fribourg pour l'année académique 2024/25
+du 07.11.2023 (version entrée en vigueur le 07.11.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
@@ -34,7 +34,7 @@ maintenu.
 Demeurent réservées les conditions d'admission générales de l'Université de
 Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l'Université de Fribourg, en sa séance du 28 novembre 2022.
+l'Université de Fribourg, en sa séance du 9 octobre 2023.
 Sur la proposition de la Direction de la formation et des affaires culturelles,
 
 Arrête:
@@ -48,7 +48,7 @@ Université, admission des étrangers aux études de médecine – O
 Art. 1
 Champ d'application et but
 1
-La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2023/24.
+La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2024/25.
 2
 Elle règle la limitation de l'accès des candidats et candidates étrangers aux
 études de médecine humaine.
@@ -152,7 +152,7 @@ Adoption
 
 Elément touché
 
-12.12.2022
+07.11.2023
 
 Acte
 
@@ -162,17 +162,17 @@ acte de base
 
 Entrée en
 vigueur
-12.12.2022
+07.11.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-12.12.2022
+07.11.2023
 
 Source (ROF depuis 2002)
 
-2022_136
+2023_094
 
 Tableau des modifications – Par article
 Elément touché
@@ -183,8 +183,8 @@ modification
 acte de base
 
 Adoption
-12.12.2022
+07.11.2023
 
 5
 
-2022_136
+2023_094
