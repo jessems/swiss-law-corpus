@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg für das akademische Jahr 2023/24"
+title: "Verordnung über die Beschränkung der Studienplätze für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg im akademischen Jahr 2024/25"
 lang: "de"
-version: "2022-12-12"
-source: "https://www.lexfind.ch/tolv/223577/de"
+version: "2023-11-07"
+source: "https://www.lexfind.ch/tolv/232868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 431.1.15
 Verordnung über die Beschränkung der Studienplätze für
 den Studiengang Bachelor of Science in Sport- und
-Bewegungswissenschaften an der Universität Freiburg für
-das akademische Jahr 2023/24
-vom 12.12.2022 (Fassung in Kraft getreten am 12.12.2022)
+Bewegungswissenschaften an der Universität Freiburg im
+akademischen Jahr 2024/25
+vom 07.11.2023 (Fassung in Kraft getreten am 07.11.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 24 des Gesetzes vom 19. November 1997 über die Universität (UniG);
@@ -22,7 +22,7 @@ in Erwägung:
 Seit Herbst 2007 bietet die Mathematisch-Naturwissenschaftliche Fakultät 1)
 der Universität Freiburg den Studiengang Bachelor of Science (BSc) in
 Sport- und Bewegungswissenschaften (SBW) an.
-Dieser Studiengang, welcher der Abteilung Medizin angegliedert ist, erfreut
+Diese Studienrichtung, die der Abteilung Medizin angegliedert ist, erfreut
 sich grosser Beliebtheit. Jedes Jahr stellen rund 100 Studienanwärterinnen
 und -anwärter bis zum 30. April ein Zulassungsgesuch für das kommende
 Studienjahr. Die Sportinfrastrukturen auf der Pérolles-Ebene und in ihrer
@@ -36,8 +36,11 @@ Art. 1
 Geltungsbereich und Zweck
 1
 Diese Verordnung gilt für alle Studienanwärterinnen und -anwärter, die ab
-dem Herbstsemester 2023 ein Studienprogramm des Bachelor of Science in
-SBW (Haupt- oder Nebenfach) an der Universität Freiburg beginnen möchten.
+dem Herbstsemester 2024 ein Studienprogramm des Bachelor of Science in
+SBW (Hauptfach oder Nebenfach) an der Universität Freiburg beginnen
+möchten.
+2
+Die Verordnung regelt die Beschränkung der Studienplätze und das Auswahlverfahren.
 1)
 
 Anmerkung des Verfassers – Heute: Mathematisch-Naturwissenschaftliche und Medizinische
@@ -49,22 +52,22 @@ Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
 431.1.15
 
-Die Verordnung regelt die Beschränkung der Studienplätze und das Auswahlverfahren.
-3
 Die Verordnung gilt nicht für Studienanwärterinnen und -anwärter, die ein
-Studienprogramm des Bachelor of Science in SBW (Haupt- oder Nebenfach)
-an der Universität Freiburg fortsetzen möchten, für welches das Volumen der
-verbleibenden Kurse der praktisch-methodischen Ausbildung von der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät als unbedeutend beurteilt wird. In diesem Fall können die Studienanwärterinnen und -anwärter ungeachtet der Aufnahmekapazität nach Artikel 2 zugelassen werden.
-2
+Studienprogramm des Bachelor of Science in SBW (Hauptfach oder Nebenfach) an der Universität Freiburg fortsetzen möchten, für welches das Volumen der verbleibenden Kurse der praktisch-methodischen Ausbildung von
+der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät als
+unbedeutend beurteilt wird. In diesem Fall können die Studienanwärterinnen
+und -anwärter ungeachtet der Aufnahmekapazität nach Artikel 2 zugelassen
+werden.
+3
 
 Art. 2
 Aufnahmekapazität
 1
-Für das akademische Jahr 2023/24 wird die Aufnahmekapazität auf insgesamt 50 neue Studienplätze für alle SBW-Studienprogramme festgelegt.
+Für das akademische Jahr 2024/25 wird die Aufnahmekapazität auf insgesamt 50 neue Studienplätze für alle SBW-Studienprogramme festgelegt.
 Art. 3
 Test der körperlichen und motorischen Fähigkeiten (TKMF)
 1
-Die Studienanwärterinnen und -anwärter, die ein Studienprogramm in SBW
+Studienanwärterinnen und -anwärter, die ein Studienprogramm in SBW
 wählen, sind verpflichtet, einen TKMF zu absolvieren. Das Bestehen dieses
 Tests ist eine Voraussetzung für die Zulassung zu diesem Studienprogramm.
 2
@@ -86,13 +89,6 @@ unerlaubter Hilfsmittel.
 Wird eine Studienanwärterin oder ein Studienanwärter wegen Unredlichkeit
 von der weiteren Teilnahme am TKMF ausgeschlossen oder werden Unredlichkeiten nach Abschluss des Tests festgestellt, so gilt ein Testergebnis von
 null Punkten.
-
-2
-
-Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
-
-431.1.15
-
 Art. 5
 
 Beschränkung der Studierendenzahl, Zulassungsentscheid und
@@ -101,7 +97,12 @@ Bestätigung des Studienplatzes
 Übersteigt die Anzahl Studienanwärterinnen und -anwärter, die den TKMF
 bestanden haben, die Anzahl zur Verfügung stehender Studienplätze, so werden die Plätze in der Reihenfolge der beim TKMF erzielten Resultate zugeteilt.
 2
-Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und -anwärtern bis spätestens am 30. Juli 2023 vom Dekanat der
+
+Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
+
+431.1.15
+
+Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und -anwärtern bis spätestens am 30. Juli 2024 vom Dekanat der
 Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät schriftlich mitgeteilt.
 3
 Damit ein Studienplatz zugeteilt werden kann, müssen alle übrigen allgemeinen Zulassungsbedingungen der Universität Freiburg erfüllt sein. Die
@@ -117,11 +118,13 @@ Dasselbe gilt, wenn die Bedingungen nach Absatz 3 nicht erfüllt sind.
 Der so frei gewordene Studienplatz wird derjenigen Person zugeteilt, die
 von den nicht ausgewählten Studienanwärterinnen und Studienanwärtern das
 beste Ergebnis erzielt hat.
+2
+
 Art. 6
 Gültigkeit des TKMF
 1
-Ein bestandener TKMF 2023 ist ausschliesslich für einen Studienbeginn im
-Herbst 2023 gültig. Er kann nicht auf das folgende akademische Jahr übertragen werden.
+Ein bestandener TKMF 2024 ist ausschliesslich für einen Studienbeginn im
+Herbst 2024 gültig. Er kann nicht auf das folgende akademische Jahr übertragen werden.
 Art. 7
 Wiederholung des TKMF
 1
@@ -131,22 +134,21 @@ Abs. 3 bleibt vorbehalten.
 Die Studienanwärterin oder der Studienanwärter kann sich frühestens im
 darauffolgenden Jahr für ein zweites und letztes Mal für den TKMF
 einschreiben.
-
+Art. 8
+Datum des TKMF
+1
+Der TKMF findet am 1. und 2. Juli 2024 statt.
+2
+Die Einschreibefrist zum TKMF endet am 10. Juni 2024. Nach diesem Datum ist keine Anmeldung mehr möglich.
+3
+Die Zahlungsfrist für die Anmeldegebühr zum TKMF endet am 10. Juni
+2024. Wird die Gebühr bis zu diesem Datum nicht bezahlt, wird die Anmeldung zum TKMF storniert.
 3
 
 Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
 431.1.15
 
-Art. 8
-Datum des TKMF
-1
-Der TKMF findet am 3. und 4. Juli 2023 statt.
-2
-Die Einschreibefrist zum TKMF endet am 10. Juni 2023. Nach diesem Datum ist keine Anmeldung mehr möglich.
-3
-Die Zahlungsfrist für die Anmeldegebühr zum TKMF endet am 10. Juni
-2023. Wird die Gebühr bis zu diesem Datum nicht bezahlt, wird die Registrierung zum TKMF storniert.
 Art. 9
 Rechtsmittel
 1
@@ -167,7 +169,7 @@ Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-12.12.2022
+07.11.2023
 
 Berührtes Element
 Erlass
@@ -176,8 +178,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-12.12.2022
-2022_139
+07.11.2023
+2023_095
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -187,10 +189,10 @@ Erlass
 Grunderlass
 
 Beschluss
-12.12.2022
+07.11.2023
 
 5
 
 Inkrafttreten Quelle (ASF seit 2002)
-12.12.2022
-2022_139
+07.11.2023
+2023_095

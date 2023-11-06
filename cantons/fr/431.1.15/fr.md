@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg für das akademische Jahr 2023/24"
+title: "Verordnung über die Beschränkung der Studienplätze für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg im akademischen Jahr 2024/25"
 lang: "fr"
-version: "2022-12-12"
-source: "https://www.lexfind.ch/tolv/223577/fr"
+version: "2023-11-07"
+source: "https://www.lexfind.ch/tolv/232868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.15
 Ordonnance limitant le nombre de places d'études
 au niveau bachelor en sciences du sport et de la motricité
-à l'Université de Fribourg pour l'année académique 2023/24
-du 12.12.2022 (version entrée en vigueur le 12.12.2022)
+à l'Université de Fribourg pour l'année académique 2024/25
+du 07.11.2023 (version entrée en vigueur le 07.11.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université (LUni);
@@ -34,7 +34,7 @@ Champ d'application et but
 1
 La présente ordonnance s'applique à tous les candidats et toutes les candidates qui souhaitent commencer un programme d'études de niveau bachelor
 en SSM (branche principale ou branche complémentaire) à l'Université de
-Fribourg dès le semestre d'automne 2023.
+Fribourg dès le semestre d'automne 2024.
 2
 Elle règle la limitation du nombre de places d'études ainsi que la procédure
 de sélection.
@@ -60,7 +60,7 @@ fixées à l'article 2.
 Art. 2
 Capacité d'accueil
 1
-Pour l'année académique 2023/24, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
+Pour l'année académique 2024/25, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
 Art. 3
 Test de capacités physiques et motrices (TCPM)
 1
@@ -94,7 +94,7 @@ au nombre de places d'études disponibles, celles-ci sont attribuées selon
 l'ordre des résultats obtenus au test.
 2
 La décision relative à l'attribution de la place d'études est communiquée aux
-candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2023.
+candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2024.
 2
 
 Université, bachelor en sciences du sport et de la motricité – O
@@ -120,8 +120,8 @@ meilleure candidate qui n'a pas été sélectionné-e.
 Art. 6
 Validité du TCPM
 1
-La validité du TCPM 2023 s'applique exclusivement pour un début d'études
-en automne 2023. Elle ne peut être reportée à l'année académique suivante.
+La validité du TCPM 2024 s'applique exclusivement pour un début d'études
+en automne 2024. Elle ne peut être reportée à l'année académique suivante.
 Art. 7
 Répétition du TCPM
 1
@@ -134,12 +134,12 @@ pour un second et dernier essai au TCPM.
 Art. 8
 Dates du TCPM
 1
-Le TCPM a lieu les 3 et 4 juillet 2023.
+Le TCPM a lieu les 1er et 2 juillet 2024.
 2
-Le délai d'inscription au TCPM est fixée au 10 juin 2023. Passé ce délai, aucune inscription n'est possible.
+Le délai d'inscription au TCPM est fixé au 10 juin 2024. Passé ce délai, aucune inscription n'est possible.
 3
-Le délai de paiement de la taxe d'inscription au TCPM est fixée au 10 juin
-2023. En cas de non-paiement de la taxe à cette date, l'inscription au TCPM
+Le délai de paiement de la taxe d'inscription au TCPM est fixé au 10 juin
+2024. En cas de non-paiement de la taxe à cette date, l'inscription au TCPM
 est annulée.
 Art. 9
 Voies de droit
@@ -169,7 +169,7 @@ Adoption
 
 Elément touché
 
-12.12.2022
+07.11.2023
 
 Acte
 
@@ -179,17 +179,17 @@ acte de base
 
 Entrée en
 vigueur
-12.12.2022
+07.11.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-12.12.2022
+07.11.2023
 
 Source (ROF depuis 2002)
 
-2022_139
+2023_095
 
 Tableau des modifications – Par article
 Elément touché
@@ -200,8 +200,8 @@ modification
 acte de base
 
 Adoption
-12.12.2022
+07.11.2023
 
 5
 
-2022_139
+2023_095
