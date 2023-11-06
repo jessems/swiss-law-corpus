@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2023/24"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2024/25"
 lang: "de"
-version: "2022-12-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/7676/show_as_json"
+version: "2023-11-07"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/7853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "lexwork"
 ---
 
 431.1.14
 
-Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2023/24
+Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2024/25
 
-vom 12.12.2022 (Fassung in Kraft getreten am 12.12.2022)
+vom 07.11.2023 (Fassung in Kraft getreten am 07.11.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ In ihrer Sitzung vom 12. Oktober 2006 hat die SHK den betroffenen Universitätsk
 
 Vorbehalten bleiben die allgemeinen Zulassungsbedingungen der Universität Freiburg.
 
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 28. November 2022 dieser Verordnung zugestimmt.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 9. Oktober 2023 dieser Verordnung zugestimmt.
 
 Auf Antrag der Direktion für Bildung und kulturelle Angelegenheiten,
 
@@ -37,22 +37,22 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich und Zweck
 
-<sup>1</sup> Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2023/24.
+<sup>1</sup> Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2024/25.
 
 <sup>2</sup> In ihr wird die Zugangsbeschränkung zum Studium der Humanmedizin für ausländische Kandidatinnen und Kandidaten geregelt.
 
 ###### Art. 2 Zulassung zum Medizinstudium
 
-<sup>1</sup> Was den Zugang zum Medizinstudium betrifft, werden wie Schweizerinnen und Schweizer behandelt:
+<sup>1</sup> Beim Zugang zum Medizinstudium werden wie Schweizerinnen und Schweizer behandelt:
 
 - a) Staatsangehörige des Fürstentums Liechtenstein;
 - b) in der Schweiz oder im Fürstentum Liechtenstein niedergelassene Ausländerinnen und Ausländer;
-- c) Staatsangehörige eines Mitgliedstaates der Europäischen Union, von Island oder Norwegen, mit einer Schweizer Aufenthaltsbewilligung EU/EFTA mit dem Vermerk «Erwerbstätigkeit», die eine berufliche Tätigkeit in engem Zusammenhang mit dem Medizinstudium nachweisen können (gemäss Freizügigkeitsabkommen mit der EU, Anhang I, Art. 9 Abs. 3 [FZA; SR 0.142.112.681]); als berufliche Tätigkeit in engem Zusammenhang mit dem Medizinstudium gilt eine mindestens einjährige Erwerbstätigkeit in der Schweiz in einem der Berufe gemäss Artikel 2 des Bundesgesetzes über die universitären Medizinalberufe (MedBG);
-- d) Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen und des Fürstentums Liechtenstein, mit einer Schweizer Aufenthaltsbewilligung als Familienmitglied einer Bürgerin oder eines Bürgers der EU/EFTA in der Schweiz mit dem Vermerk «Familiennachzug» (gemäss FZA Anhang I, Art. 3 Abs. 6);
+- c) Staatsangehörige eines Mitgliedstaates der Europäischen Union, von Island und Norwegen, mit einer Schweizer Aufenthaltsbewilligung EU/EFTA mit dem Vermerk «Erwerbstätigkeit», die eine berufliche Tätigkeit in engem Zusammenhang mit dem Medizinstudium nachweisen können (gemäss Freizügigkeitsabkommen [FZA] vom 21. Juni 1999 mit der EU, Anhang I, Art. 9 Ziff. 3); als berufliche Tätigkeit in engem Zusammenhang mit dem Medizinstudium gilt eine mindestens einjährige Erwerbstätigkeit in der Schweiz in einem der Berufe gemäss Artikel 2 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (MedBG);
+- d) Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen und des Fürstentums Liechtenstein, mit einer Schweizer Aufenthaltsbewilligung als Familienmitglied einer Bürgerin oder eines Bürgers der EU/EFTA in der Schweiz mit dem Vermerk «Familiennachzug» (gemäss FZA Anhang I, Art. 3 Ziff. 6);
 - e) Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, gemäss Artikel 23–26 des Schweizerischen Zivilgesetzbuches (ZGB):
   -  die seit mindestens fünf Jahren ununterbrochen über eine Aufenthaltsbewilligung in der Schweiz mit dem Hauptaufenthaltszweck «Erwerbstätigkeit» verfügen;
-  -  die über einen schweizerischen oder kantonalen, schweizerisch anerkannten Maturitätsausweis (nach der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen und dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 16. Januar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen) verfügen;
-  -  die über eines der folgenden Zeugnisse verfügen: Eidgenössisches Berufsmaturitätszeugnis, vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkanntes liechtensteinisches Berufsmaturitätszeugnis, gesamtschweizerisch anerkanntes Fachmaturitätszeugnis; die genannten Zeugnisse müssen mit dem Ausweis über die bestandene Ergänzungsprüfung (nach der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen) ergänzt werden;
+  -  die über einen schweizerischen oder kantonalen, gesamtschweizerisch anerkannten Maturitätsausweis (nach der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen und dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 16. Januar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen) verfügen;
+  -  die über eines der folgenden Zeugnisse verfügen: Eidgenössisches Berufsmaturitätszeugnis, vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkanntes liechtensteinisches Berufsmaturitätszeugnis, gesamtschweizerisch anerkanntes Fachmaturitätszeugnis, die genannten Zeugnisse müssen mit dem Ausweis über die bestandene Ergänzungsprüfung (nach der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen) ergänzt werden;
   -  die mit einer Schweizerin oder einem Schweizer verheiratet oder eine eingetragene Partnerschaft eingegangen sind;
   -  deren Ehegattinnen bzw. Ehegatten oder deren eingetragene Partnerinnen bzw. Partner in der Schweiz niedergelassen sind;
   -  deren Ehegattinnen bzw. Ehegatten oder deren eingetragene Partnerinnen bzw. Partner seit mindestens fünf Jahren Wohnsitz in der Schweiz haben und ununterbrochen über eine Aufenthaltsbewilligung mit dem Hauptaufenthaltszweck «Erwerbstätigkeit» verfügen;
@@ -67,18 +67,18 @@ beschliesst:
 - a) Als Stichdatum gilt jeweils der letzte Tag der von swissuniversities festgelegten Anmeldefrist für das Medizinstudium.
 - b) Ausländerinnen und Ausländer nach Absatz 1 Bst. a–h müssen die Dokumente zum Nachweis der Zugangsberechtigung spätestens am Tag der von swissuniversities festgelegten Anmeldefrist für das Medizinstudium einreichen; der Vorbildungsausweis gemäss Absatz 1 Bst. e Ziff. 2–3 kann nachgereicht werden.
 
-<sup>3</sup> Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie eine allfällige Beschränkung aufgrund eines Eignungstests bleiben vorbehalten.
+<sup>3</sup> Die allgemeinen Zulassungsbedingungen der Universität Freiburg und eine allfällige Beschränkung aufgrund eines Eignungstests bleiben vorbehalten.
 
-2022_136
+2023_094
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 12.12.2022 | Erlass | Grunderlass | 12.12.2022 | 2022_136 |
+| 07.11.2023 | Erlass | Grunderlass | 07.11.2023 | 2023_094 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 12.12.2022 | 12.12.2022 | 2022_136 |
+| Erlass | Grunderlass | 07.11.2023 | 07.11.2023 | 2023_094 |
