@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2023/24"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2024/25"
 lang: "fr"
-version: "2022-12-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/7676/show_as_json"
+version: "2023-11-07"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/7853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "lexwork"
 ---
 
 431.1.14
 
-Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2023/24
+Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2024/25
 
-du 12.12.2022 (version entrée en vigueur le 12.12.2022)
+du 07.11.2023 (version entrée en vigueur le 07.11.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ En sa séance du 12 octobre 2006, la CUS a recommandé aux cantons universitaire
 
 Demeurent réservées les conditions d'admission générales de l'Université de Fribourg.
 
-La présente ordonnance a été préavisée favorablement par le Rectorat de l'Université de Fribourg, en sa séance du 28 novembre 2022.
+La présente ordonnance a été préavisée favorablement par le Rectorat de l'Université de Fribourg, en sa séance du 9 octobre 2023.
 
 Sur la proposition de la Direction de la formation et des affaires culturelles,
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 1 Champ d'application et but
 
-<sup>1</sup> La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2023/24.
+<sup>1</sup> La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2024/25.
 
 <sup>2</sup> Elle règle la limitation de l'accès des candidats et candidates étrangers aux études de médecine humaine.
 
@@ -69,16 +69,16 @@ Arrête:
 
 <sup>3</sup> Demeurent réservées les conditions d'admission générales de l'Université de Fribourg ainsi qu'une éventuelle limitation fondée sur un test d'aptitudes.
 
-2022_136
+2023_094
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 12.12.2022 | Acte | acte de base | 12.12.2022 | 2022_136 |
+| 07.11.2023 | Acte | acte de base | 07.11.2023 | 2023_094 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 12.12.2022 | 12.12.2022 | 2022_136 |
+| Acte | acte de base | 07.11.2023 | 07.11.2023 | 2023_094 |
