@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg für das akademische Jahr 2023/24"
+title: "Verordnung über die Beschränkung der Studienplätze für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg im akademischen Jahr 2024/25"
 lang: "fr"
-version: "2022-12-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/7679/show_as_json"
+version: "2023-11-07"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/7854/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "lexwork"
 ---
 
 431.1.15
 
-Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2023/24
+Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2024/25
 
-du 12.12.2022 (version entrée en vigueur le 12.12.2022)
+du 07.11.2023 (version entrée en vigueur le 07.11.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 
 ###### Art. 1 Champ d'application et but
 
-<sup>1</sup> La présente ordonnance s'applique à tous les candidats et toutes les candidates qui souhaitent commencer un programme d'études de niveau bachelor en SSM (branche principale ou branche complémentaire) à l'Université de Fribourg dès le semestre d'automne 2023.
+<sup>1</sup> La présente ordonnance s'applique à tous les candidats et toutes les candidates qui souhaitent commencer un programme d'études de niveau bachelor en SSM (branche principale ou branche complémentaire) à l'Université de Fribourg dès le semestre d'automne 2024.
 
 <sup>2</sup> Elle règle la limitation du nombre de places d'études ainsi que la procédure de sélection.
 
@@ -39,7 +39,7 @@ Arrête:
 
 ###### Art. 2 Capacité d'accueil
 
-<sup>1</sup> Pour l'année académique 2023/24, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
+<sup>1</sup> Pour l'année académique 2024/25, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
 
 ###### Art. 3 Test de capacités physiques et motrices (TCPM)
 
@@ -61,7 +61,7 @@ Arrête:
 
 <sup>1</sup> Si le nombre de candidats et candidates ayant réussi le TCPM est supérieur au nombre de places d'études disponibles, celles-ci sont attribuées selon l'ordre des résultats obtenus au test.
 
-<sup>2</sup> La décision relative à l'attribution de la place d'études est communiquée aux candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2023.
+<sup>2</sup> La décision relative à l'attribution de la place d'études est communiquée aux candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2024.
 
 <sup>3</sup> L'attribution de la place d'études est soumise à la réserve que les autres conditions générales d'admission à l'Université de Fribourg soient remplies. Le Service d'admission et d'inscription rend sa décision indépendamment de la procédure réglée par la présente ordonnance.
 
@@ -73,7 +73,7 @@ Arrête:
 
 ###### Art. 6 Validité du TCPM
 
-<sup>1</sup> La validité du TCPM 2023 s'applique exclusivement pour un début d'études en automne 2023. Elle ne peut être reportée à l'année académique suivante.
+<sup>1</sup> La validité du TCPM 2024 s'applique exclusivement pour un début d'études en automne 2024. Elle ne peut être reportée à l'année académique suivante.
 
 ###### Art. 7 Répétition du TCPM
 
@@ -83,11 +83,11 @@ Arrête:
 
 ###### Art. 8 Dates du TCPM
 
-<sup>1</sup> Le TCPM a lieu les 3 et 4 juillet 2023.
+<sup>1</sup> Le TCPM a lieu les 1<sup>er</sup> et 2 juillet 2024.
 
-<sup>2</sup> Le délai d'inscription au TCPM est fixée au 10 juin 2023. Passé ce délai, aucune inscription n'est possible.
+<sup>2</sup> Le délai d'inscription au TCPM est fixé au 10 juin 2024. Passé ce délai, aucune inscription n'est possible.
 
-<sup>3</sup> Le délai de paiement de la taxe d'inscription au TCPM est fixée au 10 juin 2023. En cas de non-paiement de la taxe à cette date, l'inscription au TCPM est annulée.
+<sup>3</sup> Le délai de paiement de la taxe d'inscription au TCPM est fixé au 10 juin 2024. En cas de non-paiement de la taxe à cette date, l'inscription au TCPM est annulée.
 
 ###### Art. 9 Voies de droit
 
@@ -97,18 +97,18 @@ Arrête:
 
 <sup>3</sup> Les décisions du Rectorat peuvent faire l'objet d'un recours auprès de la Commission de recours de l'Université de Fribourg.
 
-2022_139
+2023_095
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 12.12.2022 | Acte | acte de base | 12.12.2022 | 2022_139 |
+| 07.11.2023 | Acte | acte de base | 07.11.2023 | 2023_095 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 12.12.2022 | 12.12.2022 | 2022_139 |
+| Acte | acte de base | 07.11.2023 | 07.11.2023 | 2023_095 |
 
 [^1]: Note d'auteur – Actuellement: Faculté des sciences et de médecine.
