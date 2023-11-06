@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.16"
-title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2023/24"
+title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2024/25"
 lang: "fr"
-version: "2022-12-12"
-source: "https://www.lexfind.ch/tolv/223578/fr"
+version: "2023-11-07"
+source: "https://www.lexfind.ch/tolv/232872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6688"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.16
 Ordonnance limitant le nombre de places d'études
 en Master of Medicine (MMed) à l'Université de Fribourg
-pour l'année académique 2023/24
-du 12.12.2022 (version entrée en vigueur le 12.12.2022)
+pour l'année académique 2024/25
+du 07.11.2023 (version entrée en vigueur le 07.11.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
@@ -26,7 +26,7 @@ inhérentes à la formation clinique. Etant donné que l'on peut s'attendre à c
 que les capacités d'accueil soient dépassées, les critères pour l'attribution des
 places d'études doivent être fixés.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l'Université de Fribourg, en sa séance du 28 novembre 2022.
+l'Université de Fribourg, en sa séance du 9 octobre 2023.
 Sur la proposition de la Direction de la formation et des affaires culturelles,
 
 Arrête:
@@ -35,7 +35,7 @@ Champ d'application
 1
 La présente ordonnance s'applique aux étudiants et étudiantes qui effectuent
 le master en médecine humaine (Master of Medicine – MMed) à l'Université
-de Fribourg à partir du semestre d'automne 2023.
+de Fribourg à partir du semestre d'automne 2024.
 Art. 2
 Nombre de places d'études
 1
@@ -129,7 +129,7 @@ Adoption
 
 Elément touché
 
-12.12.2022
+07.11.2023
 
 Acte
 
@@ -139,17 +139,17 @@ acte de base
 
 Entrée en
 vigueur
-12.12.2022
+07.11.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-12.12.2022
+07.11.2023
 
 Source (ROF depuis 2002)
 
-2022_138
+2023_096
 
 Tableau des modifications – Par article
 Elément touché
@@ -160,8 +160,8 @@ modification
 acte de base
 
 Adoption
-12.12.2022
+07.11.2023
 
 4
 
-2022_138
+2023_096
