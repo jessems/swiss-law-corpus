@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-856-20231101-fr-xml-9.xml"
+version: "2023-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20231110/fr/xml/fedlex-data-admin-ch-eli-cc-2012-856-20231110-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la réduction des émissions de CO<sub>2</sub>
 
 (Ordonnance sur le CO<sub>2</sub>)
 
-du 30 novembre 2012 (État le 1<sup>er</sup> novembre 2023)
+du 30 novembre 2012 (État le 10 novembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -2568,7 +2568,7 @@ où:
 
 Les émissions annuelles d’un projet et les émissions annuelles de chacun des projets d’un programme se calculent comme suit:
 
-*EP**<sub>y</sub>**= FE**<sub>HC</sub>*** Q**<sub>HC,y</sub>**+ FE**<sub>gaz</sub>*** Q**<sub>gaz,y</sub>**+ FE**<sub>él</sub>*** Q**<sub>él,y</sub>**+ EP**<sub>SEQE,y</sub>* (4)
+*EP**<sub>y</sub>**= FE**<sub>HC</sub>*** Q**<sub>HC,y</sub>* <sub>/ 1000</sub>*+ FE**<sub>gaz</sub>*** Q**<sub>gaz,y</sub>**+ FE**<sub>él</sub>*** Q**<sub>él,y</sub>**+ EP**<sub>SEQE,y</sub>* (4)
 
 où:
 
@@ -2577,7 +2577,7 @@ où:
 - Q<sub>gaz,y</sub> Consommation de gaz attendue au cours de l’année y pour l’exploitation de la ou des sources de chaleur centrales [Nm<sup>3</sup> ou MWh]; dans le suivi, ce paramètre est remplacé par la valeur mesurée conformément au ch. 4.5.
 - Q<sub>él,y</sub> Consommation d’énergie électrique attendue au cours de l’année y pour l’exploitation des pompes à chaleur centrales [kWh]; dans le suivi, ce paramètre est remplacé par la valeur mesurée conformément au ch. 4.6.
 - FE<sub>gaz</sub> Facteur d’émission du gaz naturel visé à l’annexe 10 converti en t éq.‑CO<sub>2</sub>Nm<sup>3</sup> ou en t éq.‑CO<sub>2</sub>MWh en fonction de l’unité employée pour le Q<sub>gaz</sub>. Pour la conversion des t éq.‑CO<sub>2</sub>/TJ en t éq.‑CO<sub>2</sub>MWh, il convient d’utiliser le facteur 0,0036 TJ/MWh.
-- FE<sub>HCl</sub> Le facteur d’émission de l’huile de chauffage vaut 2,65 t éq.‑CO<sub>2</sub>/1000 l.
+- FE<sub>HC</sub> Le facteur d’émission de l’huile de chauffage vaut 2,65 t éq.‑CO<sub>2</sub>/1000 l.
 - EP<sub>SEQE,y</sub> Paramètre destiné à éviter le double comptage des émissions du scénario de référence et de celles du SEQE; ce paramètre est égal à 0.
 - Si le réseau de chauffage à distance s’approvisionne auprès d’une source de chaleur située dans le périmètre d’une installation dont l’exploitant participe au SEQE, le paramètre est remplacé par la valeur des droits d’émission attribués au cours de l’année y [t éq.‑CO<sub>2</sub>]; cette valeur est déterminée chaque année dans le rapport de suivi; elle correspond aux droits d’émission délivrés à l’exploitant d’installations dans le SEQE.
 - FE<sub>él</sub> Le facteur d’émission de l’électricité vaut 29,6 * 10–6 t éq.‑CO<sub>2</sub>/kWh.

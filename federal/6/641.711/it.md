@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20231101-it-xml-9.xml"
+version: "2023-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20231110/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20231110-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla riduzione delle emissioni di CO<sub>2</sub>
 
 (Ordinanza sul CO<sub>2</sub>)
 
-del 30 novembre 2012 (Stato 1° novembre 2023)
+del 30 novembre 2012 (Stato 10 novembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -2570,7 +2570,7 @@ dove:
 
 Le emissioni annuali di un progetto o le emissioni annuali di ciascun progetto di un programma devono essere calcolate come segue:
 
-*EP**<sub>y</sub>**= FE**<sub>olio da riscald.</sub>*** Q**<sub>olio da riscald.,y</sub>**+ FE**<sub>gas</sub>*** Q**<sub>gas,y</sub>**+ FE**<sub>el.</sub>*** Q**<sub>el.,y</sub>**+ EP**<sub>SSQE,y</sub>* (4)
+*EP**<sub>y</sub>**= FE**<sub>olio da riscald.</sub>*** Q**<sub>olio da riscald.,y</sub>*<sub>/ 1000</sub>*+ FE**<sub>gas</sub>*** Q**<sub>gas,y</sub>**+ FE**<sub>elettricità</sub>*** Q**<sub>elettricità,y</sub>**+ EP**<sub>SSQE,y</sub>* (4)
 
 dove:
 
@@ -2663,7 +2663,7 @@ Allegato 3b
 
 (art. 6 cpv. 3[^414])
 
-# Requisiti per il calcolo della riduzione di metano e il piano di monitoraggio per progetti e programmi riguardanti il gas di discarica
+# Requisiti per il calcolo della riduzione delle emissioni e il piano di monitoraggio per progetti e programmi riguardanti il gas di discarica
 
 ## 1. Campo d’applicazione
 

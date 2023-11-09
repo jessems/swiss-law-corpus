@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinance of 30 November 2012 for the Reduction of CO<sub>2</sub> Emissions (CO<sub>2</sub> Ordinance)"
 lang: "en"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20231101/en/xml/fedlex-data-admin-ch-eli-cc-2012-856-20231101-en-xml-2.xml"
+version: "2023-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20231110/en/xml/fedlex-data-admin-ch-eli-cc-2012-856-20231110-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance<br>on the Reduction of CO<sub>2</sub>Emissions
+Ordinance<br>on the Reduction of Carbon Emissions
 
 (CO<sub>2</sub>Ordinance)
 
-of 30 November 2012 (Status as of 1 November 2023)
+of 30 November 2012 (Status as of 10 November 2023)
 
 The Swiss Federal Council,
 
@@ -38,7 +38,7 @@ This Ordinance regulates the reduction in the emission of the following greenhou
 - a. carbon dioxide (CO<sub>2</sub>);
 - b. methane (CH<sub>4</sub>);
 - c. nitrous oxide (N<sub>2</sub>O);
-- d. hydrofluorocarbons (HFCs);
+- d.[^2] partially halogenated hydrofluorocarbons (HFCs);
 - e. perfluorocarbons (PFCs);
 - f. sulphur hexafluoride (SF<sub>6</sub>);
 - g. nitrogen trifluoride (NF<sub>3</sub>).
@@ -47,7 +47,7 @@ This Ordinance regulates the reduction in the emission of the following greenhou
 
 ## Section 2 Definitions
 
-###### Art. 2[^2]
+###### Art. 2[^3]
 
 In this Ordinance:
 
@@ -74,13 +74,13 @@ The interim targets for 2015 are:
 
 ## Section 4 …
 
-###### Art. 4[^3]
+###### Art. 4[^4]
 
-###### Art. 4a[^4]
+###### Art. 4a[^5]
 
-## Section 5[^5] Attestations for Projects and Programmes for reducing Emissions or increasing Carbon Sequestration in Switzerland and Abroad[^6]
+## Section 5[^6] Attestations for Projects and Programmes for reducing Emissions or increasing Carbon Sequestration in Switzerland and Abroad[^7]
 
-###### Art. 5[^7] Requirements
+###### Art. 5[^8] Requirements
 
 <sup>1</sup>
 
@@ -112,18 +112,18 @@ National and international attestations (attestations) shall be issued for proje
 
 <sup>1</sup>
 
-Projects can be grouped together into a programme if:[^8]
+Projects can be grouped together into a programme if:[^9]
 
-- a.[^9] they have a common purpose in addition to reducing emissions or increasing the carbon sink effect;
+- a.[^10] they have a common purpose in addition to reducing emissions or increasing the carbon sink effect;
 - b. they apply one of the technologies specified in the programme description;
-- c. they fulfil the inclusion criteria specified in the programme description that guarantee that the projects[^10] meet the requirements of Article 5; and
+- c. they fulfil the inclusion criteria specified in the programme description that guarantee that the projects[^11] meet the requirements of Article 5; and
 - d. implementation has not yet begun.
 
 <sup>2</sup> Projects may be included in existing programmes if they meet the conditions of paragraph 1 and had already been demonstrably registered in the programme before inclusion.
 
-<sup>3</sup> Programmes that only comprise one planned project on expiry of the first crediting period shall be continued as projects under Article 5.[^11]
+<sup>3</sup> Programmes that only comprise one planned project on expiry of the first crediting period shall be continued as projects under Article 5.[^12]
 
-###### Art. 5b[^12] Scientific support
+###### Art. 5b[^13] Scientific support
 
 <sup>1</sup> In the case of projects or programmes whose effect in accordance with Article 5 paragraph 1 letter c number 1 is cannot be quantified with sufficient precision, the applicant shall take measures to support the project according to scientific principles (scientific support).
 
@@ -137,11 +137,11 @@ The applicant shall submit a plan for the scientific support to the Federal Offi
 - d. the specialist qualifications of the persons providing scientific support;
 - e. the independence and potential conflicts of interest of the persons providing scientific support.
 
-<sup>3</sup> The scientific support shall be terminated if the effect of the project or programme has been quantified with sufficient precision. The FOEN shall decide when scientific support is to be terminated.[^13]
+<sup>3</sup> The scientific support shall be terminated if the effect of the project or programme has been quantified with sufficient precision. The FOEN shall decide when scientific support is to be terminated.[^14]
 
 <sup>4</sup> The results of the scientific support shall be published, subject to preservation of manufacturing and business secrecy.
 
-###### Art. 6[^14] Validation of projects and programmes
+###### Art. 6[^15] Validation of projects and programmes
 
 <sup>1</sup> Installation operators or persons wishing to apply for attestations for a project or programme must have it validated at their own expense by a validator approved by the FOEN.
 
@@ -171,13 +171,13 @@ A description of the project or programme is to be submitted to the validator. T
 
 <sup>4</sup> The applicant may arrange for the FOEN to carry out a preliminary assessment of a project outline. If the FOEN has carried out a preliminary assessment of the project outline, the project outline and the results of the preliminary assessment must be submitted to the validator in addition to the information in paragraph 2.
 
-<sup>5</sup> The validator examines the information specified in paragraph 2 and whether the project meets the requirements of Article 5 or the programme meets the requirements of Articles 5 and 5*a*. Where necessary, it shall carry out inspections. The applicant and the FOEN shall be given reasonable notice of such inspections.[^15]
+<sup>5</sup> The validator examines the information specified in paragraph 2 and whether the project meets the requirements of Article 5 or the programme meets the requirements of Articles 5 and 5*a*. Where necessary, it shall carry out inspections. The applicant and the FOEN shall be given reasonable notice of such inspections.[^16]
 
 <sup>4</sup> The validator summarises the results of the examination in a validation report.
 
 <sup>7</sup> The FOEN shall specify the form of the description of the project or programme and of the validation report.
 
-###### Art. 7[^16] Application for assessing whether a project or programme qualifies for issuing attestations
+###### Art. 7[^17] Application for assessing whether a project or programme qualifies for issuing attestations
 
 <sup>1</sup> Any person who wishes to request attestations for a project or a programme must submit an application to the FOEN for assessing whether it qualifies for issuing attestations. The application shall include the project or programme description and the validation report.
 
@@ -185,7 +185,7 @@ A description of the project or programme is to be submitted to the validator. T
 
 <sup>3</sup> The FOEN may request additional information from the applicant if required for evaluating the application.
 
-###### Art. 8[^17] Decisions on the qualification of a project or programme for issuing attestations
+###### Art. 8[^18] Decisions on the qualification of a project or programme for issuing attestations
 
 <sup>1</sup> The FOEN shall decide whether a project or programme qualifies for issuing attestations on the basis of the application and, if applicable, the additional information in accordance with Article 7 paragraph 3.
 
@@ -193,7 +193,7 @@ A description of the project or programme is to be submitted to the validator. T
 
 <sup>3</sup> The decision is valid from the start of the implementation of the project or programme until 31 December 2030 at the latest (crediting period).
 
-###### Art. 8a[^18] Note in the land register
+###### Art. 8a[^19] Note in the land register
 
 <sup>1</sup> The restriction on use as a biological or geological carbon store must be noted in the land register at the FOEN’s request. The foregoing does not apply to storing carbon in construction materials.
 
@@ -208,7 +208,7 @@ The FOEN shall request the deletion of the note in the land register if:
 
 <sup>4</sup> The cantons shall notify the FOEN immediately if the property concerned is used for a different purpose.
 
-###### Art. 8b[^19] Extension of the crediting period
+###### Art. 8b[^20] Extension of the crediting period
 
 <sup>1</sup>
 
@@ -219,7 +219,7 @@ The crediting period shall be extended for projects or programmes in Switzerland
 
 <sup>2</sup> The FOEN shall approve the extension if the essential requirements of Articles 5 and 5*a* are still met.
 
-###### Art. 9[^20] Monitoring report and verification of the monitoring report
+###### Art. 9[^21] Monitoring report and verification of the monitoring report
 
 <sup>1</sup> The applicant shall collect all the data required in accordance with the monitoring plan to prove the emission reductions or increase in the carbon sink effect and shall record them in a monitoring report.
 
@@ -227,7 +227,7 @@ The crediting period shall be extended for projects or programmes in Switzerland
 
 <sup>3</sup> The verifier shall examine whether the verified emission reductions or increase in the carbon sink effect meet the requirements of Article 5. For programmes, it shall also examine whether the projects meet the inclusion criteria of Article 5*a* paragraph 1 letter c. It may limit the verification to a single representative project in the programme.
 
-<sup>3bis</sup> Where necessary, it shall carry out inspections. The applicant and the FOEN shall be given reasonable notice of such inspections.[^21]
+<sup>3bis</sup> Where necessary, it shall carry out inspections. The applicant and the FOEN shall be given reasonable notice of such inspections.[^22]
 
 <sup>4</sup> The verifier shall record the results of the verification in a verification report.
 
@@ -241,7 +241,7 @@ The crediting period shall be extended for projects or programmes in Switzerland
 
 <sup>6</sup> The FOEN shall specify the form of the monitoring and verification reports.
 
-###### Art. 10[^22] Issuance of attestations
+###### Art. 10[^23] Issuance of attestations
 
 <sup>1</sup> The FOEN shall check the monitoring report and the corresponding verification report. Where required in order to issue attestations, the FOEN shall conduct further enquiries relating to the applicant.
 
@@ -255,11 +255,11 @@ The crediting period shall be extended for projects or programmes in Switzerland
 
 <sup>6</sup> The attestations shall be issued to the extent of the proven entire annual reduction in emissions or increase in the carbon sink effect.
 
-<sup>7</sup> Emission reductions or the increase in the carbon sink effect that are attributable to non-refundable payments from the Confederation, cantons or communes for promoting renewable energies, energy efficiency or climate protection are only attested to the applicant if it proves that the responsible public bodies have not otherwise claimed the emission reductions. Emission reductions that are attributable to funds obtained on the basis of Article 19 of the Energy Act of 30 September 2016[^23] (EnA) are not attested.
+<sup>7</sup> Emission reductions or the increase in the carbon sink effect that are attributable to non-refundable payments from the Confederation, cantons or communes for promoting renewable energies, energy efficiency or climate protection are only attested to the applicant if it proves that the responsible public bodies have not otherwise claimed the emission reductions. Emission reductions that are attributable to funds obtained on the basis of Article 19 of the Energy Act of 30 September 2016[^24] (EnA) are not attested.
 
 <sup>8</sup> The added ecological value of the emission reductions or the increase in the carbon sink effect shall be offset by issuing attestations. If the added ecological value has already been offset, no attestations are issued.
 
-###### Art. 11[^24] Substantial modifications to the project or programme
+###### Art. 11[^25] Substantial modifications to the project or programme
 
 <sup>1</sup> Substantial modifications of the project or programme carried out after the decision has been made regarding qualification or the extension of the crediting period must be reported to the FOEN.
 
@@ -280,7 +280,7 @@ A modification to the project or programme is in particular deemed substantial i
 
 <sup>6</sup> After revalidation, from the time the substantial modification is made the crediting period lasts until 31 December 2030 at the latest.
 
-###### Art. 11a[^25] Validators and verifiers
+###### Art. 11a[^26] Validators and verifiers
 
 <sup>1</sup>
 
@@ -292,78 +292,78 @@ The FOEN shall approve a validator and verifier on request provided they:
 
 <sup>2</sup> If a validator or verifier no longer meets the requirements of paragraph 1, the FOEN shall order measures. If these measures are not implemented in a satisfactory manner, approval may be withdrawn.
 
-## Section 5a Attestations for Installation Operators[^26]
+## Section 5a Attestations for Installation Operators[^27]
 
-###### Art. 12[^27] Attestations for installation operators with reduction obligations[^28]
+###### Art. 12[^28] Attestations for installation operators with reduction obligations[^29]
 
 <sup>1</sup>
 
-Installation operators with reduction obligations under Article 66 paragraph 1 to which an emission target under Article 67 applies and which are not carrying out any projects or programmes in accordance with Article 5 or 5*a* that result in emission reductions covered by the emissions target shall on application be issued with attestations for domestic emission reductions for the years 2013–2021 if:[^29]
+Installation operators with reduction obligations under Article 66 paragraph 1 to which an emission target under Article 67 applies and which are not carrying out any projects or programmes in accordance with Article 5 or 5*a* that result in emission reductions covered by the emissions target shall on application be issued with attestations for domestic emission reductions for the years 2013–2021 if:[^30]
 
 - a. the installation operator credibly reports that its emissions target will be reached without counting emission-reduction certificates;
-- b.[^30]
+- b.[^31]
   the installation’s greenhouse gas emissions in the relevant year have been reduced when compared with the reduction course determined in accordance with Article 67 by the following percentages:
   - 1. from 2013–2020: by more than 5 per cent,
   - 2. in 2021: by more than 10 per cent; and
-- c. for emission-reduction measures, the installation operator has received no non-refundable payments from the Confederation, cantons or communes for promoting renewable energies, energy efficiency or climate protection or from surcharges obtained in accordance with Article 35 EnA[^31] for geothermal power, biomass and waste from biomass; excepted from this are installation operators that had already registered for the receipt of such funds before the amendment of 8 October 2014[^32] came into force.[^33]
+- c. for emission-reduction measures, the installation operator has received no non-refundable payments from the Confederation, cantons or communes for promoting renewable energies, energy efficiency or climate protection or from surcharges obtained in accordance with Article 35 EnA[^32] for geothermal power, biomass and waste from biomass; excepted from this are installation operators that had already registered for the receipt of such funds before the amendment of 8 October 2014[^33] came into force.[^34]
 
-<sup>1bis</sup> The application for the issue of attestations must be submitted to the FOEN by 31 December 2023.[^34]
+<sup>1bis</sup> The application for the issue of attestations must be submitted to the FOEN by 31 December 2023.[^35]
 
-<sup>2</sup> Attestations are issued for emission reductions to the extent of the difference between the reduction course under deduction of the relevant percentage under paragraph 1 letter b and the greenhouse gas emissions in the relevant year, for the last time in 2020.[^35]
+<sup>2</sup> Attestations are issued for emission reductions to the extent of the difference between the reduction course under deduction of the relevant percentage under paragraph 1 letter b and the greenhouse gas emissions in the relevant year, for the last time in 2020.[^36]
 
-<sup>3</sup> ...[^36]
+<sup>3</sup> ...[^37]
 
-###### Art. 12a[^37] Attestations for installation operators with a target agreement regarding the progression of energy consumption[^38]
+###### Art. 12a[^38] Attestations for installation operators with a target agreement regarding the progression of energy consumption[^39]
 
 <sup>1</sup>
 
-Installation operators that have agreed with the Confederation on targets for the progression of energy consumption and also have commitments to reduce CO<sub>2</sub> emissions (target agreement with an emissions target), without being exempt from the CO<sub>2</sub> levy for this purpose, are issued attestations for domestic emission reductions on application for 2013–2021 if:[^39]
+Installation operators that have agreed with the Confederation on targets for the progression of energy consumption and also have commitments to reduce carbon emissions (target agreement with an emissions target), without being exempt from the CO<sub>2</sub> levy for this purpose, are issued attestations for domestic emission reductions on application for 2013–2021 if:[^40]
 
 - a. the target agreement with an emissions target meets the requirements of Article 67 Paragraphs 1–3, is validated at the operator’s own expense by a FOEN-approved validator and has been assessed by the FOEN as qualified;
 - b. the operator submits a monitoring report annually no later than 31 May in accordance with Article 72;
-- c.[^40]
-  the installations’ CO<sub>2</sub> emissions during the preceding three years have in each year fallen short of the agreed reduction course in the target agreement with an emissions target by the following percentages:
+- c.[^41]
+  the installations’ carbon emissions during the preceding three years have in each year fallen short of the agreed reduction course in the target agreement with an emissions target by the following percentages:
   - 1. from 2013–2020: in each year by more than 5 per cent,
   - 2. in 2021: by more than 10 per cent; and
-- d. for emission-reduction measures, the operator has received no non-refundable payments from the Confederation, cantons or communes for promoting renewable energies, energy efficiency or climate protection or from surcharges obtained in accordance with Article 35 paragraph 1 EnA[^41] for geothermal power, biomass and waste from biomass; excepted from this are operators that had already registered for the receipt of such funds before the amendment of 8 October 2014[^42] came into force.[^43]
+- d. for emission-reduction measures, the operator has received no non-refundable payments from the Confederation, cantons or communes for promoting renewable energies, energy efficiency or climate protection or from surcharges obtained in accordance with Article 35 paragraph 1 EnA[^42] for geothermal power, biomass and waste from biomass; excepted from this are operators that had already registered for the receipt of such funds before the amendment of 8 October 2014[^43] came into force.[^44]
 
-<sup>1bis</sup> The application for the issue of attestations must be submitted to the FOEN by 31 December 2023.[^44]
+<sup>1bis</sup> The application for the issue of attestations must be submitted to the FOEN by 31 December 2023.[^45]
 
 <sup>2</sup> The validated target agreement with emissions target must be submitted to the FOEN no later than 31 May of the year in which attestations are being applied for.
 
 <sup>3</sup> Substantial and permanent changes under Article 73 as well as changes under Article 78 must be reported to the FOEN. If necessary, the FOEN orders a revalidation.
 
-<sup>4</sup> Attestations are issued for emission reductions to the extent of the difference between the reduction course under deduction of the relevant percentage under paragraph 1 letter c and the greenhouse gas emissions in the relevant year, for the last time in 2020.[^45]
+<sup>4</sup> Attestations are issued for emission reductions to the extent of the difference between the reduction course under deduction of the relevant percentage under paragraph 1 letter c and the greenhouse gas emissions in the relevant year, for the last time in 2020.[^46]
 
-## Section 5b Administration of Attestations and Data Protection[^46]
+## Section 5b Administration of Attestations and Data Protection[^47]
 
-###### Art. 13[^47] Administration of attestations and data
+###### Art. 13[^48] Administration of attestations and data
 
-<sup>1</sup> Operators and persons that have applied for issuing attestations must at the same time provide the FOEN the account to which the attestations should be issued. Attestations are issued and administered in the Emissions Trading Registry in accordance with Articles 57–65.[^48]
+<sup>1</sup> Operators and persons that have applied for issuing attestations must at the same time provide the FOEN the account to which the attestations should be issued. Attestations are issued and administered in the Emissions Trading Registry in accordance with Articles 57–65.[^49]
 
 <sup>2</sup>
 
 The following data and documents are managed in a FOEN-administered database:
 
-- a. first names, surnames and contact information of the applicant[^49], the validator and the verifier;
+- a. first names, surnames and contact information of the applicant[^50], the validator and the verifier;
 - b. the number of attestations issued;
 - c. the core data for the project or programme; and
-- d.[^50] the project and programme description, the validation, monitoring and verification reports and the related data.
+- d.[^51] the project and programme description, the validation, monitoring and verification reports and the related data.
 
 <sup>3</sup> On request, the holder of an attestation is granted access to the data described in paragraph 2 letters a and b in connection with the attestation. Access to the data and documents described in paragraph 2 letters c and d may be granted subject to the preservation of manufacturing and trade secrecy.
 
-###### Art. 14[^51] Publication of information on projects and programmes
+###### Art. 14[^52] Publication of information on projects and programmes
 
 <sup>1</sup>
 
 The FOEN may, subject to preservation of manufacturing and trade secrecy, publish:
 
-- a.[^52] descriptions of projects and programmes for reducing emissions or increasing the carbon sink effect;
-- b.[^53] validation reports in accordance with Article 6 paragraph 6;
+- a.[^53] descriptions of projects and programmes for reducing emissions or increasing the carbon sink effect;
+- b.[^54] validation reports in accordance with Article 6 paragraph 6;
 - c. monitoring reports in accordance with Article 9 paragraph 1;
 - d. verification reports in accordance with Article 9 paragraph 4;
-- e.[^54] the decisions in accordance with Articles 8 paragraph 1 and 10 paragraph 1<sup>bis</sup>.
-- [tab] <sup>2</sup> Before publication, the FOEN shall provide the applicant with the documentation specified in paragraph 1. It shall require the applicant to indicate the information that in the applicant’s opinion is subject to manufacturing and trade secrecy.[^55]
+- e.[^55] the decisions in accordance with Articles 8 paragraph 1 and 10 paragraph 1<sup>bis</sup>.
+- [tab] <sup>2</sup> Before publication, the FOEN shall provide the applicant with the documentation specified in paragraph 1. It shall require the applicant to indicate the information that in the applicant’s opinion is subject to manufacturing and trade secrecy.[^56]
 
 ## Section 6 Coordination of Adaptation Measures
 
@@ -375,26 +375,26 @@ The FOEN may, subject to preservation of manufacturing and trade secrecy, publis
 
 <sup>3</sup> The cantons regularly inform the FOEN about their measures.
 
-# Chapter 2 Technical Measures for Reducing CO<sub>2</sub>Emissions from Buildings
+# Chapter 2 Technical Measures for Reducing Carbon Emissions from Buildings
 
 ###### Art. 16
 
-<sup>1</sup> The cantons regularly report to the FOEN on technical measures for reducing CO<sub>2</sub>emissions from buildings.
+<sup>1</sup> The cantons regularly report to the FOEN on technical measures for reducing carbon<sub></sub>emissions from buildings.
 
 <sup>2</sup>
 
 The report must contain information regarding:
 
 - a. the CO<sub>2</sub>measures taken and planned and their effectiveness; and
-- b. the progression of CO<sub>2</sub>emissions from buildings within the canton.
+- b. the progression of carbon emissions from buildings within the canton.
 
 <sup>3</sup> On request, the cantons make available to the FOEN all necessary documents that form the basis of the report.
 
-# Chapter 3[^56] Measures for reducing CO<sub>2</sub>Emissions from Passenger Cars, Vans and Light Articulated Vehicles
+# Chapter 3[^57] Measures for reducing Carbon Emissions from Passenger Cars, Vans and Light Articulated Vehicles
 
 ## Section 1 General Provisions
 
-###### Art. 17[^57] Personal scope of application[^58]
+###### Art. 17[^58] Personal scope of application[^59]
 
 <sup>1</sup>
 
@@ -408,33 +408,33 @@ The provisions of this Chapter apply to any person who imports into Switzerland 
 
 The importer of a vehicle is the person who:
 
-- a. is the holder of the type-approval or the data sheet referred to in Articles 3 and 3*a* of the Ordinance of 19 June 1995[^59] on the Type Approval of Road Vehicles (RVTAO): if its type approval or the corresponding data sheet is used for the registration of the vehicle for use;
-- b.[^60] is the importer of the vehicle according to the customs declaration: if the electronic Certificate of Conformity (COC) under Article 37 of Regulation (EU) 2018/858[^61] is used for the registration of the vehicle; or
+- a. is the holder of the type-approval or the data sheet referred to in Articles 3 and 3*a* of the Ordinance of 19 June 1995[^60] on the Type Approval of Road Vehicles (RVTAO): if its type approval or the corresponding data sheet is used for the registration of the vehicle for use;
+- b.[^61] is the importer of the vehicle according to the customs declaration: if the electronic Certificate of Conformity (COC) under Article 37 of Regulation (EU) 2018/858[^62] is used for the registration of the vehicle; or
 - c. is certified by the Federal Roads Office (FEDRO) as the importer: if none of the documents referred to in letters a and b is used for the registration.
 
-###### Art. 17a[^62] Passenger cars
+###### Art. 17a[^63] Passenger cars
 
-<sup>1</sup> The provisions of this Chapter apply to passenger cars in accordance with Article 11 paragraph 2 letter a of the Ordinance of 19 June 1995[^63] on the Technical Requirements for Road Vehicles (RVTRO).
+<sup>1</sup> The provisions of this Chapter apply to passenger cars in accordance with Article 11 paragraph 2 letter a of the Ordinance of 19 June 1995[^64] on the Technical Requirements for Road Vehicles (RVTRO).
 
-<sup>2</sup> They do not apply to special-purpose vehicles in accordance with Annex I Part A number 5 of Regulation (EU) 2018/858[^64].[^65]
+<sup>2</sup> They do not apply to special-purpose vehicles in accordance with Annex I Part A number 5 of Regulation (EU) 2018/858[^65].[^66]
 
-###### Art. 17b[^66] Vans
+###### Art. 17b[^67] Vans
 
 <sup>1</sup> The provisions of this Chapter apply to vans in accordance with Article 11 paragraph 2 letter e RVTRO with a maximum permissible weight not exceeding 3.50 t and vehicles with an emission-free drive system and a maximum permissible weight of between 3.50 t and 4.25 t that apart from their weight correspond to the definition of a van and whose weight in excess of 3.50 t is caused solely by the additional weight of the emission-free drive system.
 
-<sup>2</sup> They do not apply to vans with an unladen weight of over 2.585 t measured in accordance with the measurement procedure for heavy vehicles in Regulation (EC) No 595/2009[^67] and which are not exclusively electrically powered with electricity or with hydrogen as the energy source, and to special-purpose vehicles in accordance with Annex I Part A number 5 of Regulation (EU) 2018/858[^68].[^69]
+<sup>2</sup> They do not apply to vans with an unladen weight of over 2.585 t measured in accordance with the measurement procedure for heavy vehicles in Regulation (EC) No 595/2009[^68] and which are not exclusively electrically powered with electricity or with hydrogen as the energy source, and to special-purpose vehicles in accordance with Annex I Part A number 5 of Regulation (EU) 2018/858[^69].[^70]
 
-###### Art. 17c[^70] Light articulated vehicles
+###### Art. 17c[^71] Light articulated vehicles
 
 <sup>1</sup> The provisions of this Chapter apply to articulated vehicles in accordance with Article 11 paragraph 2 letter i RVTRO with a maximum permissible weight not exceeding 3.50 t.
 
-<sup>2</sup> They do not apply to articulated vehicles with an unladen weight of over 2.585 t, measured in accordance with the measurement procedure for heavy vehicles in Regulation (EC) No 595/2009[^71], and to special-purpose vehicles in accordance with Annex 1 Part A number 5 of Regulation (EU) 2018/858[^72].[^73]
+<sup>2</sup> They do not apply to articulated vehicles with an unladen weight of over 2.585 t, measured in accordance with the measurement procedure for heavy vehicles in Regulation (EC) No 595/2009[^72], and to special-purpose vehicles in accordance with Annex 1 Part A number 5 of Regulation (EU) 2018/858[^73].[^74]
 
-###### Art. 17d[^74] Placing vehicles on the market for the first time
+###### Art. 17d[^75] Placing vehicles on the market for the first time
 
 <sup>1</sup> Vehicles that are placed on the market in Switzerland for the first time are those that are registered for use in Switzerland for the first time and whose use specified in their initial registration corresponds to their actual use by the end user.
 
-<sup>2</sup> Placing on the market in a customs enclave in accordance with Article 3 paragraph 3 of the Customs Act of 18 March 2005[^75] (CustA) and in Liechtenstein is deemed registration in Switzerland. Registration in a customs enclave in accordance with Article 3 paragraph 2 CustA, with the exception of Liechtenstein, is deemed placing on the market abroad.
+<sup>2</sup> Placing on the market in a customs enclave in accordance with Article 3 paragraph 3 of the Customs Act of 18 March 2005[^76] (CustA) and in Liechtenstein is deemed registration in Switzerland. Registration in a customs enclave in accordance with Article 3 paragraph 2 CustA, with the exception of Liechtenstein, is deemed placing on the market abroad.
 
 <sup>3</sup> Imported vehicles that have been registered for use abroad more than six months before the customs declaration are not regarded as placed on the market for the first time.
 
@@ -445,19 +445,19 @@ If the deadline specified in paragraph 3 leads to the significant unequal treatm
 - a. shorten or extend the deadline by no more than one year; or
 - b. define a required minimum number of kilometres covered.
 
-###### Art. 17e[^76] Reference year
+###### Art. 17e[^77] Reference year
 
 - [tab] The reference year is deemed to be the calendar year in which achievement of the individual target is verified.
 
-###### Art. 17f[^77] Applicable test and correlation procedures and target values in accordance with Article 10 paragraphs 1 and 2 of the CO<sub>2</sub> Act
+###### Art. 17f[^78] Applicable test and correlation procedures and target values in accordance with Article 10 paragraphs 1 and 2 of the CO<sub>2</sub> Act
 
 <sup>1</sup>
 
 The following test and correlation procedures are used to determine the target values under Article 10 paragraphs 1 and 2 of the CO<sub>2</sub> Act:
 
-- a. the worldwide harmonised test procedure for light-duty vehicles in accordance with Annex XXI of Regulation (EU) 2017/1151[^78] (WLTP);
-- b. the test and correlation procedures in accordance with Annex I of Implementing Regulation (EU) 2017/1152[^79];
-- c. the test and correlation procedures in accordance with Annex I of Implementing Regulation 2017/1153[^80].
+- a. the worldwide harmonised test procedure for light-duty vehicles in accordance with Annex XXI of Regulation (EU) 2017/1151[^79] (WLTP);
+- b. the test and correlation procedures in accordance with Annex I of Implementing Regulation (EU) 2017/1152[^80];
+- c. the test and correlation procedures in accordance with Annex I of Implementing Regulation 2017/1153[^81].
 
 <sup>2</sup>
 
@@ -468,7 +468,7 @@ Pursuant to the test and correlation procedures in accordance with paragraph 1, 
 
 ## Section 2 Importers and Manufacturers
 
-###### Art. 18[^81] Large-scale importer
+###### Art. 18[^82] Large-scale importer
 
 <sup>1</sup>
 
@@ -479,13 +479,13 @@ An importer is deemed to be a large-scale importer in a reference year with resp
 
 <sup>2</sup> If an importer's fleet of new vehicles in the previous year comprised the number of vehicles specified in paragraph 1 or more, the importer shall be treated provisionally as a large-scale importer in the reference year for the vehicles in question.
 
-<sup>3</sup> If an importer's fleet of new vehicles in the previous year comprised fewer vehicles than those specified in paragraph 1, the importer may apply to the SFOE to be treated provisionally as a large-scale importer in the reference year in relation to the vehicles in question from the date of approval of the application.[^82]
+<sup>3</sup> If an importer's fleet of new vehicles in the previous year comprised fewer vehicles than those specified in paragraph 1, the importer may apply to the SFOE to be treated provisionally as a large-scale importer in the reference year in relation to the vehicles in question from the date of approval of the application.[^83]
 
 <sup>4</sup> If, on 31 December of the reference year, the fleet of new vehicles referred to in paragraph 2 or 3 comprises fewer vehicles than those specified in paragraph 1, the importer shall be deemed to be a small-scale importer in relation to the vehicles concerned in the reference year.
 
-###### Art. 19[^83]
+###### Art. 19[^84]
 
-###### Art. 20[^84] Small-scale importer
+###### Art. 20[^85] Small-scale importer
 
 An importer is deemed to be a small-scale importer in a reference year with respect to the vehicles in question if the new fleet comprises fewer than the following number of vehicles on 31 December of the reference year:
 
@@ -498,77 +498,77 @@ Depending on the number of a manufacturer’s vehicles that are registered for t
 
 ###### Art. 22 Emission pools
 
-<sup>1</sup> Importers and manufacturers that wish to be treated as an emission pool must apply to the SFOE by 31 December of the year before the reference year to be treated as an emission pool for a duration of one to five years.[^85]
+<sup>1</sup> Importers and manufacturers that wish to be treated as an emission pool must apply to the SFOE by 31 December of the year before the reference year to be treated as an emission pool for a duration of one to five years.[^86]
 
 <sup>2</sup> An emission pool must appoint a representative.
 
-###### Art. 22a[^86] Agreement to take over vehicles
+###### Art. 22a[^87] Agreement to take over vehicles
 
 <sup>1</sup> An importer may agree with a large-scale importer that the latter will take over vehicles from the importer and thereby enter into all the obligations under this Chapter in respect of these vehicles.
 
 <sup>2</sup> The importer must notify FEDRO of this before the vehicles concerned are placed on the market for the first time. The notification must include a declaration of consent from the large-scale importer taking over the vehicles.
 
-<sup>3</sup> Vehicles may only be assigned to another importer once. It is not possible to revoke an assignment.[^87]
+<sup>3</sup> Vehicles may only be assigned to another importer once. It is not possible to revoke an assignment.[^88]
 
 ## Section 3 Bases for Assessments
 
-###### Art. 23[^88] Obligations of importers
+###### Art. 23[^89] Obligations of importers
 
 <sup>1</sup> Before placing a vehicle on the market for the first time, importers must provide FEDRO with the data required for its allocation to the importer and for the calculation of any penalty.
 
-<sup>1bis</sup> In the case of vehicles with a type approval or a data sheet in accordance with Articles 3 and 3*a* RVTAO and in the case of vans and light articulated vehicles with a multi-stage type approval in accordance with Article 3 number 7 of Directive 2007/46/EC[^89] or in accordance with Article 3 number 8 of Regulation (EU) 2018/858[^90], a large-scale importer may submit COC-based data to the SFOE for the sanctions calculation by 31 January of the year following the reference year. In order to verify the data, the SFOE may request the large-scale importer to provide a duplicate or a copy of the COC.[^91]
+<sup>1bis</sup> In the case of vehicles with a type approval or a data sheet in accordance with Articles 3 and 3*a* RVTAO and in the case of vans and light articulated vehicles with a multi-stage type approval in accordance with Article 3 number 7 of Directive 2007/46/EC[^90] or in accordance with Article 3 number 8 of Regulation (EU) 2018/858[^91], a large-scale importer may submit COC-based data to the SFOE for the sanctions calculation by 31 January of the year following the reference year. In order to verify the data, the SFOE may request the large-scale importer to provide a duplicate or a copy of the COC.[^92]
 
 <sup>2</sup> A small importer must also pay FEDRO the penalty under Article 13 of the CO<sub>2</sub> Act before placing a vehicle on the market for the first time, if such a penalty is due.
 
-###### Art. 24[^92] Sources of data used for the calculation of the target and the average CO<sub>2</sub> emissions of the new car fleet
+###### Art. 24[^93] Sources of data used for the calculation of the target and the average carbon emissions of the new car fleet
 
-The data used for the calculation of the individual target and for the calculation of the average CO<sub>2</sub> emissions of the new car fleet shall originate from a document issued by the vehicle manufacturer, by a governmental authority or by a RVTAO[^93] inspection centre or a foreign inspection centre listed in Annex 2, which is equivalent to the COC.
+The data used for the calculation of the individual target and for the calculation of the average carbon emissions of the new car fleet shall originate from a document issued by the vehicle manufacturer, by a governmental authority or by a RVTAO[^94] inspection centre or a foreign inspection centre listed in Annex 2, which is equivalent to the COC.
 
-###### Art. 25[^94] Determining the CO<sub>2</sub> emissions of a vehicle
+###### Art. 25[^95] Determining the carbon emissions of a vehicle
 
-<sup>1</sup> For the determination of the CO<sub>2</sub> emissions of a vehicle, the emissions according to the WLTP are used.[^95]
+<sup>1</sup> For the determination of the carbon emissions of a vehicle, the emissions according to the WLTP are used.[^96]
 
-<sup>2</sup> For vehicles for which no values determined in accordance with the WLTP are available, the CO<sub>2</sub> emissions are calculated in accordance with Annex 4.
+<sup>2</sup> For vehicles for which no values determined in accordance with the WLTP are available, the carbon emissions are calculated in accordance with Annex 4.
 
-<sup>4</sup> If the CO<sub>2</sub> emissions cannot be calculated in accordance with Annex 4, passenger cars shall be assumed to produce emissions of 300 g CO<sub>2</sub>/km and vans and light articulated vehicles 400 g CO<sub>2</sub>/km.
+<sup>4</sup> If the carbon emissions cannot be calculated in accordance with Annex 4, passenger cars shall be assumed to produce emissions of 300 g CO<sub>2</sub>/km and vans and light articulated vehicles 400 g CO<sub>2</sub>/km.
 
-###### Art. 26[^96] CO<sub>2</sub>-reducing factors for vehicles
+###### Art. 26[^97] Carbon-reducing factors for vehicles
 
-<sup>1</sup> If the average CO<sub>2</sub> emissions of a fleet of new vehicles of a large-scale importer or of any vehicle of a small-scale importer are reduced by using eco-innovations, the reduction shall be taken into account up to a maximum of 7g CO<sub>2</sub>/km.
+<sup>1</sup> If the average carbon emissions of a fleet of new vehicles of a large-scale importer or of any vehicle of a small-scale importer are reduced by using eco-innovations, the reduction shall be taken into account up to a maximum of 7g CO<sub>2</sub>/km.
 
 <sup>2</sup>
 
-The CO<sub>2</sub> reductions achieved as a result of eco-innovations that are indicated in the COC shall be multiplied by the following factors and the result arithmetically rounded up to the next tenth of a gram CO<sub>2</sub>/km:
+The carbon reductions achieved as a result of eco-innovations that are indicated in the COC shall be multiplied by the following factors and the result arithmetically rounded up to the next tenth of a gram CO<sub>2</sub>/km:
 
 - a. in the reference year 2021: 1.9;
 - b. in the reference year 2022: 1.7;
 - c. in the reference year 2023: 1.5.
 
-<sup>3</sup> In the case of vehicles that can be fuelled by a mixture of natural gas and biogas, the percentage of the biogenic component under Article 12*a*paragraph 2 the Energy Efficiency Ordinance of 1 November 2017[^97] shall be deducted from the CO<sub>2</sub> emissions; the result shall be arithmetically rounded up to the next tenth of a gram CO<sub>2</sub>/km.
+<sup>3</sup> In the case of vehicles that can be fuelled by a mixture of natural gas and biogas, the percentage of the biogenic component under Article 12*a*paragraph 2 the Energy Efficiency Ordinance of 1 November 2017[^98] shall be deducted from the carbon emissions; the result shall be arithmetically rounded up to the next tenth of a gram CO<sub>2</sub>/km.
 
-###### Art. 27 Calculating the average CO<sub>2</sub> emissions for large-scale importers
+###### Art. 27 Calculating the average carbon emissions for large-scale importers
 
-<sup>1</sup> The average CO<sub>2</sub> emissions of a fleet of new vehicles of a large-scale importer is calculated based on the arithmetical mean of the CO<sub>2</sub> emissions of the passenger cars or, where applicable, vans and light articulated vehicles of the large-scale importer registered for the first time in the reference year, rounded to three decimal places.
+<sup>1</sup> The average carbon emissions of a fleet of new vehicles of a large-scale importer is calculated based on the arithmetical mean of the carbon emissions of the passenger cars or, where applicable, vans and light articulated vehicles of the large-scale importer registered for the first time in the reference year, rounded to three decimal places.
 
-<sup>2</sup> In order to calculate the average CO<sub>2</sub> emissions of a fleet of new vans and light articulated vehicles, only those 95 per cent of the vehicles with the lowest CO<sub>2</sub> emissions from the new vehicle fleet in the reference year 2022 shall be taken into account.[^98]
+<sup>2</sup> In order to calculate the average carbon emissions of a fleet of new vans and light articulated vehicles, only those 95 per cent of the vehicles with the lowest carbon emissions from the new vehicle fleet in the reference year 2022 shall be taken into account.[^99]
 
 <sup>3</sup>
 
-In order to calculate the average CO<sub>2</sub> emissions of a fleet of new passenger cars and a fleet of new vans and light articulated vehicles, vehicles with CO<sub>2</sub> emissions of less than 50 g CO<sub>2</sub>/km shall be taken into account for the reference years 2020–2022 as follows:[^99]
+In order to calculate the average carbon emissions of a fleet of new passenger cars and a fleet of new vans and light articulated vehicles, vehicles with carbon emissions of less than 50 g CO<sub>2</sub>/km shall be taken into account for the reference years 2020–2022 as follows:[^100]
 
 - a. in the reference year 2020: double;
 - b. in the reference year 2021: 1.67 times;
-- c. in the reference year 2022: 1.33 times.[^100]
+- c. in the reference year 2022: 1.33 times.[^101]
 
-<sup>4</sup> The multiple accounting for vehicles under paragraph 3 applies only up to a reduction in the average CO<sub>2</sub> emissions of the fleet of new vehicles of a maximum total of 9.3 g CO<sub>2</sub>/km in accordance with the WLTP. Reductions achieved in 2020, the extent of which have been determined using measurement methods applied the until the end of 2020, shall be multiplied by a factor of 1.24.[^101]
+<sup>4</sup> The multiple accounting for vehicles under paragraph 3 applies only up to a reduction in the average carbon emissions of the fleet of new vehicles of a maximum total of 9.3 g CO<sub>2</sub>/km in accordance with the WLTP. Reductions achieved in 2020, the extent of which have been determined using measurement methods applied the until the end of 2020, shall be multiplied by a factor of 1.24.[^102]
 
-###### Art. 28[^102] Individual target
+###### Art. 28[^103] Individual target
 
-The individual target for CO<sub>2</sub>emissions of the fleet of new vehicles of a large-scale importer or of the individual vehicle of a small-scale importer is calculated in accordance with Annex 4*a*.
+The individual target for carbon emissions of the fleet of new vehicles of a large-scale importer or of the individual vehicle of a small-scale importer is calculated in accordance with Annex 4*a*.
 
 ###### Art. 29 Sanction amounts
 
-<sup>1</sup> DETEC shall determine the amounts in accordance with Article 13 paragraph 1 of the CO<sub>2</sub> Act each year for the following reference year in Annex 5. It shall use as a basis the amounts applicable in the European Union in accordance with Article 8 of Regulation (EU) 2019/631[^103] and the exchange rate in accordance with paragraph 2.[^104]
+<sup>1</sup> DETEC shall determine the amounts in accordance with Article 13 paragraph 1 of the CO<sub>2</sub> Act each year for the following reference year in Annex 5. It shall use as a basis the amounts applicable in the European Union in accordance with Article 8 of Regulation (EU) 2019/631[^104] and the exchange rate in accordance with paragraph 2.[^105]
 
 <sup>2</sup> For the conversion into Swiss francs, the average daily exchange rate for selling francs in the twelve months prior to 30 June in the year before the reference year applies.
 
@@ -576,31 +576,31 @@ The individual target for CO<sub>2</sub>emissions of the fleet of new vehicles o
 
 ###### Art. 30 Sanction for exceeding individual targets
 
-<sup>1</sup> If the average CO<sub>2</sub> emissions of the fleet of new vehicles of a large-scale importer exceed the individual target, then the SFOE shall impose a penalty.[^105]
+<sup>1</sup> If the average carbon emissions of the fleet of new vehicles of a large-scale importer exceed the individual target, then the SFOE shall impose a penalty.[^106]
 
 <sup>2</sup> Emissions exceeding the individual target are rounded down to the nearest tenth of a gram of CO<sub>2</sub>/km to calculate the penalty.
 
-<sup>3</sup> If a large-scale importer fails to pay the penalty on time, he or she shall owe default interest. The Federal Department of Finance (FDF) shall fix the interest rate.[^106]
+<sup>3</sup> If a large-scale importer fails to pay the penalty on time, he or she shall owe default interest. The Federal Department of Finance (FDF) shall fix the interest rate.[^107]
 
-<sup>4</sup> …[^107]
+<sup>4</sup> …[^108]
 
 ###### Art. 31 Quarterly advance payments
 
-<sup>1</sup> The SFOE shall send each large-scale importer a quarterly list of vehicles first placed on the market in the current reference year, and of the average CO<sub>2</sub> emissions and the individual target for its fleets of new vehicles.
+<sup>1</sup> The SFOE shall send each large-scale importer a quarterly list of vehicles first placed on the market in the current reference year, and of the average carbon emissions and the individual target for its fleets of new vehicles.
 
 <sup>2</sup>
 
 It may invoice large-scale importers for quarterly advance payments for any sanction in the reference year, in particular if:
 
-- a. the average CO<sub>2</sub> emissions of a fleet of new vehicles exceed the individual target in the reference year by more than 5g CO<sub>2</sub> / km:
+- a. the average carbon emissions of a fleet of new vehicles exceed the individual target in the reference year by more than 5g CO<sub>2</sub> / km:
 - b. the large-scale importer is based abroad;
-- c. the large-scale importer is currently subject to debt enforcement proceedings or has existing certificates of loss.[^108]
+- c. the large-scale importer is currently subject to debt enforcement proceedings or has existing certificates of loss.[^109]
 
 <sup>3</sup> The SFOE shall calculate the amount of the advance payments on the basis of the data in paragraph 1. Advance payments already made are taken into account in preparing the invoice.
 
-<sup>4</sup> If the payments made exceed the penalty owed for the entire year for the fleet of new vehicles, the SFOE shall refund the difference together with the reimbursement interest thereon.[^109]
+<sup>4</sup> If the payments made exceed the penalty owed for the entire year for the fleet of new vehicles, the SFOE shall refund the difference together with the reimbursement interest thereon.[^110]
 
-###### Art. 32 and 33[^110]
+###### Art. 32 and 33[^111]
 
 ###### Art. 34 Security
 
@@ -610,19 +610,19 @@ It may invoice large-scale importers for quarterly advance payments for any sanc
 
 ## Section 5 Calculation and Levying of Sanctions for Small-Scale Importers
 
-###### Art. 35[^111]
+###### Art. 35[^112]
 
-<sup>1</sup> If the CO<sub>2</sub> emissions of a small-scale importer's vehicle exceed the individual target, then FEDRO shall impose a penalty.
+<sup>1</sup> If the carbon emissions of a small-scale importer's vehicle exceed the individual target, then FEDRO shall impose a penalty.
 
 <sup>2</sup> Article 30 paras 2 and 3 apply mutatis mutandis.
 
-<sup>3</sup> Any sanctions for vans and light articulated vehicles shall be reduced by 5 per cent in 2022.<sup>[^112]</sup>
+<sup>3</sup> Any sanctions for vans and light articulated vehicles shall be reduced by 5 per cent in 2022.<sup>[^113]</sup>
 
 ## Section 6 Reporting and Informing the Public
 
 ###### Art. 36
 
-<sup>1</sup> In 2019 and every three years thereafter, DETEC shall report to the responsible committees of the National Council and the Council of States on the individual targets reached and the effectiveness of measures to reduce CO<sub>2</sub> emissions from passenger cars.
+<sup>1</sup> In 2019 and every three years thereafter, DETEC shall report to the responsible committees of the National Council and the Council of States on the individual targets reached and the effectiveness of measures to reduce carbon emissions from passenger cars.
 
 <sup>2</sup> Reports on vans and light articulated vehicles shall be submitted for the first time in 2022 and every three years thereafter.
 
@@ -638,7 +638,7 @@ The SFOE shall inform the public in some suitable form about the targets reached
 
 ###### Art. 37
 
-<sup>1</sup> Any income from the sanction under Article 13 of the CO<sub>2</sub>Act shall be allocated to the fund in accordance with the Federal Act of 30 September 2016[^113] on the National Highways and Suburban Transport Fund (HSFA).[^114]
+<sup>1</sup> Any income from the sanction under Article 13 of the CO<sub>2</sub>Act shall be allocated to the fund in accordance with the Federal Act of 30 September 2016[^114] on the National Highways and Suburban Transport Fund (HSFA).[^115]
 
 <sup>2</sup> The proceeds are equal to the sanctions levied for the reference year, including default interest and less implementation costs, bad debt losses and reimbursement interest.
 
@@ -648,29 +648,29 @@ Repealed
 
 # Chapter 4 Emissions Trading Scheme
 
-## Section 1 Installation Operators[^115]
+## Section 1 Installation Operators[^116]
 
-###### Art. 40 Installation operators obliged to participate[^116]
+###### Art. 40 Installation operators obliged to participate[^117]
 
-<sup>1</sup> An installation operator is obliged to participate in the ETS if it is engaged in an activity listed in Annex 6.[^117]
+<sup>1</sup> An installation operator is obliged to participate in the ETS if it is engaged in an activity listed in Annex 6.[^118]
 
-<sup>2</sup> An installation operator that wishes to engage in an activity listed in Annex 6 for the first time must notify the FOEN no later than three months before the planned start to the activity.[^118]
+<sup>2</sup> An installation operator that wishes to engage in an activity listed in Annex 6 for the first time must notify the FOEN no later than three months before the planned start to the activity.[^119]
 
-<sup>3</sup> The notification must contain details of the activities in accordance with Annex 6 and the greenhouse gas emissions.[^119]
+<sup>3</sup> The notification must contain details of the activities in accordance with Annex 6 and the greenhouse gas emissions.[^120]
 
-<sup>4</sup> The FOEN may request further details if these are necessary in order to assess the notification.[^120]
+<sup>4</sup> The FOEN may request further details if these are necessary in order to assess the notification.[^121]
 
-###### Art. 41[^121] Exemption from the obligation to participate
+###### Art. 41[^122] Exemption from the obligation to participate
 
 <sup>1</sup> An installation operator may apply each year by 1 June in accordance with Article 40 paragraph 1 to be exempted from the obligation to participate in the ETS with effect from the beginning of the following year if the greenhouse gas emissions of the installations in the preceding three years were less than 25,000 tonnes CO<sub>2</sub>eq per year.
 
 <sup>1bis</sup> An installation operator under Article 40 paragraph 2 that credibly reports that the greenhouse gas emissions of the installations are permanently less than 25,000 tonnes CO<sub>2</sub>eq per year may apply for the exemption to the obligation to participate in the ETS with immediate effect.
 
-<sup>1ter</sup> An operator of reserve power plants run on gas or other energy sources that produces electricity and feeds it into the grid when the reserve is called up in accordance with the Winter Reserve Ordinance of 25 January 2023[^122] may not apply for exemptions in accordance with paragraphs 1 and 1<sup>bis</sup>.[^123]
+<sup>1ter</sup> An operator of reserve power plants run on gas or other energy sources that produces electricity and feeds it into the grid when the reserve is called up in accordance with the Winter Reserve Ordinance of 25 January 2023[^123] may not apply for exemptions in accordance with paragraphs 1 and 1<sup>bis</sup>.[^124]
 
 <sup>2</sup> The installation operator must continue to submit a monitoring plan (Art. 51) and a monitoring report (Art. 52) in accordance with paragraphs 1 and 1<sup>bis</sup> unless it has made a commitment to reduce greenhouse gas emissions in accordance with Article 31 paragraph 1 of the CO<sub>2</sub> Act.
 
-<sup>3</sup> If the greenhouse gas emissions of the installations increase to more than 25,000 tonnes CO<sub>2</sub>eq during a year, then the operator must again participate in the ETS from the beginning of the following year. Emissions from emergency power groups and CHP plants that are caused by a reserve call for electricity production under the Winter Reserve Ordinance are not taken into account here.[^124]
+<sup>3</sup> If the greenhouse gas emissions of the installations increase to more than 25,000 tonnes CO<sub>2</sub>eq during a year, then the operator must again participate in the ETS from the beginning of the following year. Emissions from emergency power groups and CHP plants that are caused by a reserve call for electricity production under the Winter Reserve Ordinance are not taken into account here.[^125]
 
 ###### Art. 42 Participation by application
 
@@ -679,44 +679,44 @@ Repealed
 An installation operator may participate in the ETS by application if:
 
 - a. it is engaged in an activity listed in Annex 7; and
-- b. the total rated thermal input of the installations is at least 10 MW.[^125]
+- b. the total rated thermal input of the installations is at least 10 MW.[^126]
 
-<sup>2</sup> If an operator anticipates that it will fulfil the participation conditions listed in paragraph 1 for the first time, it must submit the application no later than three months before the date of fulfilment.[^126]
+<sup>2</sup> If an operator anticipates that it will fulfil the participation conditions listed in paragraph 1 for the first time, it must submit the application no later than three months before the date of fulfilment.[^127]
 
-<sup>2bis</sup> ...[^127]
+<sup>2bis</sup> ...[^128]
 
 <sup>3</sup>
 
 The application must contain information about:
 
 - a. the activities listed in Annex 7;
-- b.[^128] the installed rated thermal inputs of the installations;
-- c.[^129] the greenhouse gases emitted from the installations in the preceding three years.
+- b.[^129] the installed rated thermal inputs of the installations;
+- c.[^130] the greenhouse gases emitted from the installations in the preceding three years.
 
 <sup>4</sup> The FOEN may request additional information if required for assessing the application.
 
-###### Art. 43 Installations not taken into account[^130]
+###### Art. 43 Installations not taken into account[^131]
 
-<sup>1</sup> In determining whether the conditions of Article 40 paragraph 1 or Article 42 paragraph 1 are met, and in calculating the extent to which the operator must surrender emission allowances annually to the Confederation, installations in hospitals are not taken into account.[^131]
+<sup>1</sup> In determining whether the conditions of Article 40 paragraph 1 or Article 42 paragraph 1 are met, and in calculating the extent to which the operator must surrender emission allowances annually to the Confederation, installations in hospitals are not taken into account.[^132]
 
 <sup>2</sup>
 
-The installation operator may request that the following installations are not taken into account:[^132]
+The installation operator may request that the following installations are not taken into account:[^133]
 
 - a. installations used exclusively for the research, development and testing of new products and processes;
-- b.[^133] installations used primarily for the disposal of special waste in accordance with Article 3 letter c of the Waste Management Ordinance of 4 December 2015[^134] (ADWO).
+- b.[^134] installations used primarily for the disposal of special waste in accordance with Article 3 letter c of the Waste Management Ordinance of 4 December 2015[^135] (ADWO).
 
-<sup>3</sup> For thermal fuels used in installations that are not taken into account, the CO<sub>2</sub>levy is not refunded.[^135]
+<sup>3</sup> For thermal fuels used in installations that are not taken into account, the CO<sub>2</sub>levy is not refunded.[^136]
 
-###### Art. 43a[^136] Withdrawal
+###### Art. 43a[^137] Withdrawal
 
 An installation operator may, no later than 1 June, apply to withdraw from the ETS with effect from the beginning of the following year if it permanently ceases to meet the conditions of Article 40 paragraph 1 or 42 paragraph 1.
 
-###### Art. 44[^137] Ruling
+###### Art. 44[^138] Ruling
 
 The FOEN decides by issuing a ruling on the participation of installation operators in the ETS and regarding installations not taken into account in accordance with Article 43.
 
-###### Art. 45[^138] Maximum available quantity of emission allowances
+###### Art. 45[^139] Maximum available quantity of emission allowances
 
 <sup>1</sup> The FOEN shall calculate the available quantity of emission allowances each year for all installation operators in the ETS as a whole. The calculation is made in accordance with Annex 8.
 
@@ -724,7 +724,7 @@ The FOEN decides by issuing a ruling on the participation of installation operat
 
 It shall each year retain a portion of the quantity calculated pursuant to paragraph 1 in order to make it accessible to the following installation operators:
 
-- a.[^139] installation operators that are entitled to the allocation of emission allowances free of charge pursuant to Article 46*a* paragraph 1; and
+- a.[^140] installation operators that are entitled to the allocation of emission allowances free of charge pursuant to Article 46*a* paragraph 1; and
 - b.
   installation operators that are already participating in the ETS, provided:
   - 1. they bring additional sub-installations under Article 46*a* paragraph 2 into operation, or
@@ -734,7 +734,7 @@ It shall each year retain a portion of the quantity calculated pursuant to parag
 
 The portion under paragraph 2 is the sum of:
 
-- a.[^140] at least 5 per cent of the emission allowances under paragraph 1; and
+- a.[^141] at least 5 per cent of the emission allowances under paragraph 1; and
 - b.
   all the emission allowances that are no longer allocated free of charge based on:
   - 1. the exemption from the requirement to participate in the ETS under Article 41 or as a result of withdrawals from the ETS under Article 43*a*,
@@ -748,19 +748,19 @@ If the portion under paragraph 2 is insufficient to meet claims in full, the emi
 - a. operators under Article 46*a* that have been participating in the ETS for at least one full calendar year or that have been operating their new sub-installations for at least one full calendar year;
 - b. operators under Article 46*a* that began participating in the ETS in the previous year or that brought their new sub-installations into operation in the previous year;
 - c. installation operators under paragraph 2 letter b number 2;
-- d. installation operators under Article 46*a* that are participating in the ETS for the first time in the year concerned that brought their new sub-installations into operation in the year concerned.[^141]
+- d. installation operators under Article 46*a* that are participating in the ETS for the first time in the year concerned that brought their new sub-installations into operation in the year concerned.[^142]
 
-<sup>5</sup> If the claims cannot be met in full within a group under paragraph 4 letter a, b or d, the time that participation in the ETS began or when the new sub-installations came into operation determines how the emission allowances are allocated to the individual operators. If notification is made after starting the activity or after the new sub-installation comes into operation, the date of notification applies.[^142]
+<sup>5</sup> If the claims cannot be met in full within a group under paragraph 4 letter a, b or d, the time that participation in the ETS began or when the new sub-installations came into operation determines how the emission allowances are allocated to the individual operators. If notification is made after starting the activity or after the new sub-installation comes into operation, the date of notification applies.[^143]
 
-<sup>6</sup> If the claims cannot be met in full within the group under paragraph 4 letter c, the FOEN shall reduce the quantity of emission allowances allocated to the individual operators free of charge on a pro rata basis.[^143]
+<sup>6</sup> If the claims cannot be met in full within the group under paragraph 4 letter c, the FOEN shall reduce the quantity of emission allowances allocated to the individual operators free of charge on a pro rata basis.[^144]
 
-###### Art. 46[^144] Emission allowances to be allocated free of charge
+###### Art. 46[^145] Emission allowances to be allocated free of charge
 
 <sup>1</sup> The FOEN calculates the quantity of emission allowances to be allocated free of charge annually to installation operators, based on the benchmarks and adaptation factors described in Annex 9 and taking account of European Union regulations.
 
-<sup>2</sup> If the total quantity of emission allowances to be allocated free of charge exceeds the maximum quantity available minus the quantity in accordance with Article 45 paragraph 3 letter a, then the FOEN reduces the emission allowances allocated to individual installation operators pro rata.[^145]
+<sup>2</sup> If the total quantity of emission allowances to be allocated free of charge exceeds the maximum quantity available minus the quantity in accordance with Article 45 paragraph 3 letter a, then the FOEN reduces the emission allowances allocated to individual installation operators pro rata.[^146]
 
-###### Art. 46a[^146] Allocating emission allowances free of charge to installation operators participating in the ETS for the first time and to installation operators with new sub-installations
+###### Art. 46a[^147] Allocating emission allowances free of charge to installation operators participating in the ETS for the first time and to installation operators with new sub-installations
 
 <sup>1</sup> An installation operator that participates for the first time in the ETS after 1 January 2021 shall receive an allocation of emission allowances free of charge from the reserve in accordance with Article 45 paragraph 2 from the start of its participation in the ETS.
 
@@ -768,7 +768,7 @@ If the portion under paragraph 2 is insufficient to meet claims in full, the emi
 
 <sup>3</sup> Emission allowances are allocated free of charge in accordance with Article 46 and 46*b*.
 
-###### Art. 46b[^147] Adjustment of the quantity of emission allowances to be allocated free of charge
+###### Art. 46b[^148] Adjustment of the quantity of emission allowances to be allocated free of charge
 
 <sup>1</sup> The quantity of emission allowances allocated free of charge annually to an installation operator is adjusted if the activity rate of a sub-installation is changed to the extent specified in Annex 9 number 5.1.1. The adjustment is made in accordance with Annex 9 number 5.1.
 
@@ -780,13 +780,13 @@ If the portion under paragraph 2 is insufficient to meet claims in full, the emi
 
 <sup>5</sup> If a sub-installation ceases to operate, the operator shall no longer be allocated emission allowances free of charge for this sub-installation from the time that operations cease.
 
-###### Art. 46c[^148]
+###### Art. 46c[^149]
 
-## Section 1a[^149] Aircraft Operators
+## Section 1a[^150] Aircraft Operators
 
 ###### Art. 46d Aircraft operators with the obligation to participate
 
-<sup>1</sup> An aircraft operator is obliged to participate in the ETS in accordance with the Annex of the Ordinance on Air Navigation of 14 November 1973[^150] (aircraft operators) if it performs flights in accordance with Annex 13.
+<sup>1</sup> An aircraft operator is obliged to participate in the ETS in accordance with the Annex of the Ordinance on Air Navigation of 14 November 1973[^151] (aircraft operators) if it performs flights in accordance with Annex 13.
 
 <sup>2</sup> An aircraft operator obliged to participate in the ETS must register immediately with the competent authority in accordance with Annex 14.
 
@@ -794,7 +794,7 @@ If the portion under paragraph 2 is insufficient to meet claims in full, the emi
 
 <sup>4</sup> The FOEN may request an aircraft operator to designate an address for service in Switzerland.
 
-###### Art. 46e[^151] Maximum quantity of emission allowances available
+###### Art. 46e[^152] Maximum quantity of emission allowances available
 
 <sup>1</sup> The FOEN shall calculate the maximum quantity of emission allowances to be made available each year to all aircraft operators. The calculation is made in accordance with Annex 15 Sections 1–3.
 
@@ -802,19 +802,19 @@ If the portion under paragraph 2 is insufficient to meet claims in full, the emi
 
 <sup>3</sup> It shall each year retain a portion of the quantity calculated in accordance with paragraph 1 calculated in order to make it accessible to new or rapidly growing aircraft operators. The size of the portion shall be calculated in accordance with Annex 15 number 4.
 
-<sup>4</sup> The quantity of emission allowances under paragraph 3 shall be allocated to the special reserve under Annex IB of the Agreement of 23 November 2017[^152] between the Swiss Confederation and the European Union on the linking of their greenhouse gas emissions trading systems (ETS Agreement).
+<sup>4</sup> The quantity of emission allowances under paragraph 3 shall be allocated to the special reserve under Annex IB of the Agreement of 23 November 2017[^153] between the Swiss Confederation and the European Union on the linking of their greenhouse gas emissions trading systems (ETS Agreement).
 
 ###### Art. 46f Allocation of emission allowances free of charge
 
-<sup>1</sup> The FOEN shall calculate the quantity of emission allowances available for allocation free of charge to aircraft operators in accordance with Annex 15 Sections 6 and 7. The allocation is made only if the aircraft operators have submitted a tonne-kilometre monitoring report in accordance with the Ordinance of 2 June 2017[^153] on the acquisition of tonne-kilometre data and the drawing-up of monitoring plans for flight routes.[^154]
+<sup>1</sup> The FOEN shall calculate the quantity of emission allowances available for allocation free of charge to aircraft operators in accordance with Annex 15 Sections 6 and 7. The allocation is made only if the aircraft operators have submitted a tonne-kilometre monitoring report in accordance with the Ordinance of 2 June 2017[^154] on the acquisition of tonne-kilometre data and the drawing-up of monitoring plans for flight routes.[^155]
 
-<sup>2</sup> ... [^155]
+<sup>2</sup> ... [^156]
 
-<sup>3</sup> If an aircraft operator that is allocated emission allowances free of charge does not perform any flights in a particular year in accordance with Annex 13, it must surrender to the FOEN the emission allowances allocated free of charge for this year by 30 November of the following year. The returned emission allowances are cancelled.[^156]
+<sup>3</sup> If an aircraft operator that is allocated emission allowances free of charge does not perform any flights in a particular year in accordance with Annex 13, it must surrender to the FOEN the emission allowances allocated free of charge for this year by 30 November of the following year. The returned emission allowances are cancelled.[^157]
 
 <sup>4</sup> Emission allowances which cannot be allocated free of charge are cancelled.
 
-## Section 2[^157] Auction of Emission Allowances
+## Section 2[^158] Auction of Emission Allowances
 
 ###### Art. 47 Eligibility for admission
 
@@ -826,10 +826,10 @@ Installation and aircraft operators participating in the Swiss and the EU emissi
 
 The FOEN shall regularly auction:
 
-- a.[^158] the emission allowances for installations of the corresponding year that are not allocated free of charge;
-- b.[^159] 15 per cent of the maximum quantity of emission allowances for aircraft available annually in accordance with Annex 15 number 3.
+- a.[^159] the emission allowances for installations of the corresponding year that are not allocated free of charge;
+- b.[^160] 15 per cent of the maximum quantity of emission allowances for aircraft available annually in accordance with Annex 15 number 3.
 
-<sup>1bis</sup> The quantity of emission allowances to be auctioned in accordance with paragraph 1 letter a shall be reduced by fifty per cent if the difference between the supply of emission allowances for installations and the demand for emission allowances for installations (quantity in circulation) is more than fifty percent of the maximum quantity of emission allowances for installations available in the previous year in accordance with Article 45 paragraph 1. The calculation of the quantity in circulation shall be carried out in accordance with the provisions of Annex 8 number 2.[^160]
+<sup>1bis</sup> The quantity of emission allowances to be auctioned in accordance with paragraph 1 letter a shall be reduced by fifty per cent if the difference between the supply of emission allowances for installations and the demand for emission allowances for installations (quantity in circulation) is more than fifty percent of the maximum quantity of emission allowances for installations available in the previous year in accordance with Article 45 paragraph 1. The calculation of the quantity in circulation shall be carried out in accordance with the provisions of Annex 8 number 2.[^161]
 
 <sup>2</sup>
 
@@ -881,36 +881,36 @@ The companies from the EEA admitted to bid in auctions in the European Union mus
 
 ## Section 3 Data Collection and Monitoring
 
-###### Art. 50[^161] Data collection
+###### Art. 50[^162] Data collection
 
 <sup>1</sup>
 
 The FOEN or a FOEN-authorised entity shall collect the data concerning installation operators required for:
 
 - a. calculating the maximum quantity of emission allowances available each year to all installation operators in the ETS;
-- b. the very first calculation of the quantity of emission allowances to be allocated free of charge.[^162]
+- b. the very first calculation of the quantity of emission allowances to be allocated free of charge.[^163]
 
-<sup>1bis</sup> The operator shall collect the data required to adjust the quantity of emission allowances allocated free of charge under Article 46*b*.[^163]
+<sup>1bis</sup> The operator shall collect the data required to adjust the quantity of emission allowances allocated free of charge under Article 46*b*.[^164]
 
 <sup>2</sup> The installation operator is required to cooperate. If it violates its obligation to cooperate, then it shall be denied emission allowances free of charge.
 
 <sup>3</sup> Aircraft operators are responsible for collecting the data relating to their activities under this Ordinance.
 
-###### Art. 51[^164] Monitoring plan
+###### Art. 51[^165] Monitoring plan
 
-<sup>1</sup> Installation operators participating shall submit a monitoring plan to the competent authority for approval in accordance with Annex 14 no later than three months after the deadline for notification under Article 40 paragraph 2 or after the submission of an application to participate under Article 42. They use the template provided or approved by the FOEN.[^165]
+<sup>1</sup> Installation operators participating shall submit a monitoring plan to the competent authority for approval in accordance with Annex 14 no later than three months after the deadline for notification under Article 40 paragraph 2 or after the submission of an application to participate under Article 42. They use the template provided or approved by the FOEN.[^166]
 
-<sup>2</sup> Aircraft operators participating in the Swiss ETS shall submit a monitoring plan to the competent authority for approval in accordance with Annex 14 no later than three months after notification of the obligation to participate in accordance with Article 46*d* paragraph 2 for the first time. If the monitoring plan must be submitted to the FOEN, they use the template provided or approved by the FOEN.[^166]
+<sup>2</sup> Aircraft operators participating in the Swiss ETS shall submit a monitoring plan to the competent authority for approval in accordance with Annex 14 no later than three months after notification of the obligation to participate in accordance with Article 46*d* paragraph 2 for the first time. If the monitoring plan must be submitted to the FOEN, they use the template provided or approved by the FOEN.[^167]
 
 <sup>3</sup> The monitoring plan must meet the requirements set out in Annex 16.
 
-<sup>4</sup> The monitoring plan must be amended if it no longer meets the requirements of Annex 16. The amended monitoring plan must be submitted to the competent authority for approval in accordance with Annex 14.[^167]
+<sup>4</sup> The monitoring plan must be amended if it no longer meets the requirements of Annex 16. The amended monitoring plan must be submitted to the competent authority for approval in accordance with Annex 14.[^168]
 
-<sup>5</sup> The CO<sub>2</sub> monitoring plan in accordance with the Ordinance of 2 June 2017[^168] on the acquisition of tonne-kilometre data and the drawing-up of monitoring plans for flight routes is deemed the monitoring plan.
+<sup>5</sup> The CO<sub>2</sub> monitoring plan in accordance with the Ordinance of 2 June 2017[^169] on the acquisition of tonne-kilometre data and the drawing-up of monitoring plans for flight routes is deemed the monitoring plan.
 
-###### Art. 52[^169] Monitoring report
+###### Art. 52[^170] Monitoring report
 
-<sup>1</sup> Installation or aircraft operators shall submit the monitoring report to the competent authority for each year by 31 March of the following year in accordance with Annex 14. If the monitoring report must be submitted to the FOEN, the template provided or approved by the FOEN must be used.[^170]
+<sup>1</sup> Installation or aircraft operators shall submit the monitoring report to the competent authority for each year by 31 March of the following year in accordance with Annex 14. If the monitoring report must be submitted to the FOEN, the template provided or approved by the FOEN must be used.[^171]
 
 <sup>2</sup> The monitoring report must contain the relevant information in accordance with Annex 17. The FOEN may request additional information if required for monitoring.
 
@@ -918,15 +918,15 @@ The FOEN or a FOEN-authorised entity shall collect the data concerning installat
 
 <sup>4</sup> Aircraft operators must have their monitoring report verified by a verifier in accordance with Annex 18.
 
-<sup>5</sup> The monitoring report of aircraft operators with CO<sub>2</sub> emissions that fall below the thresholds set out in Article 28*a* paragraph 6 of Directive 2003/87/EC[^171] is deemed to be verified if the aircraft operator uses an instrument in accordance with Article 55 paragraph 2 of the Implementing Regulation (EU) 2018/2066[^172].[^173]
+<sup>5</sup> The monitoring report of aircraft operators with carbon emissions that fall below the thresholds set out in Article 28*a* paragraph 6 of Directive 2003/87/EC[^172] is deemed to be verified if the aircraft operator uses an instrument in accordance with Article 55 paragraph 2 of the Implementing Regulation (EU) 2018/2066[^173].[^174]
 
-<sup>6</sup> If a monitoring report contains errors, is incomplete or is not submitted by the deadline, the competent authority shall estimate the relevant emissions in accordance with Annex 14 at the expense of the installation or aircraft operator.[^174]
+<sup>6</sup> If a monitoring report contains errors, is incomplete or is not submitted by the deadline, the competent authority shall estimate the relevant emissions in accordance with Annex 14 at the expense of the installation or aircraft operator.[^175]
 
 <sup>7</sup> If there are doubts about the correctness of the verified monitoring report, the competent authority may adjust the emissions at its own dutiful discretion in accordance with Annex 14.
 
-<sup>8</sup> If the information in the monitoring report required for an adjustment under Article 46*b* is incorrect or incomplete, the FOEN shall fix an appropriate deadline for its rectification. If the monitoring report is not rectified by this deadline, no emission allowances shall be allocated free of charge to the sub-installations concerned for the year concerned.[^175]
+<sup>8</sup> If the information in the monitoring report required for an adjustment under Article 46*b* is incorrect or incomplete, the FOEN shall fix an appropriate deadline for its rectification. If the monitoring report is not rectified by this deadline, no emission allowances shall be allocated free of charge to the sub-installations concerned for the year concerned.[^176]
 
-###### Art. 53[^176] An ETS installation operator’s obligation to report changes
+###### Art. 53[^177] An ETS installation operator’s obligation to report changes
 
 <sup>1</sup>
 
@@ -941,35 +941,35 @@ ETS participants shall inform the competent authority without delay in accordanc
 Installation operators that carry on an activity in accordance with Annex 6 and that are exempt from the requirement to participate in the ETS shall notify the FOEN immediately:
 
 - a. if the annual greenhouse gas emissions from the installations amount to 25 000 tonnes of CO<sub>2</sub>eq or more;
-- b. of any changes to their contact details.[^177]
+- b. of any changes to their contact details.[^178]
 
 ###### Art. 54 The cantons’ duties
 
-<sup>1</sup> The cantons shall verify whether installation operators have met their information obligations under Article 40 paragraph 2 and Article 53 paragraph 1 and 3 and whether the information provided is complete and traceable.[^178]
+<sup>1</sup> The cantons shall verify whether installation operators have met their information obligations under Article 40 paragraph 2 and Article 53 paragraph 1 and 3 and whether the information provided is complete and traceable.[^179]
 
 <sup>2</sup> The FOEN makes the required information available to the cantons.
 
 <sup>3</sup> If a canton determines that the requirements of this Ordinance have not been met, it informs the FOEN without delay.
 
-<sup>4</sup> The FOEN may consult the cantons in order to answer questions if this is necessary in order to implement the provisions on the ETS.[^179]
+<sup>4</sup> The FOEN may consult the cantons in order to answer questions if this is necessary in order to implement the provisions on the ETS.[^180]
 
-## Section 4 Obligation to Surrender Emission Allowances[^180]
+## Section 4 Obligation to Surrender Emission Allowances[^181]
 
-###### Art. 55[^181] Obligation
+###### Art. 55[^182] Obligation
 
-<sup>1</sup> Each year installation operators shall surrender to the FOEN emission allowances. Decisive are the relevant greenhouse gas emissions of the installations that have been taken into account.[^182]
+<sup>1</sup> Each year installation operators shall surrender to the FOEN emission allowances. Decisive are the relevant greenhouse gas emissions of the installations that have been taken into account.[^183]
 
-<sup>2</sup> Each year aircraft operators shall surrender to the competent authority under Annex 14 emission allowances. Decisive are the aircraft operator’s CO<sub>2</sub> emissions as recorded in accordance with Article 52.[^183]
+<sup>2</sup> Each year aircraft operators shall surrender to the competent authority under Annex 14 emission allowances. Decisive are the aircraft operator’s carbon emissions as recorded in accordance with Article 52.[^184]
 
-<sup>2bis</sup> If an aircraft operator has to fulfil obligations under both the Swiss ETS and the EU ETS, the FOEN shall first count the emission allowances surrendered by the operators it manages towards fulfilling the obligation under the EU ETS.[^184]
+<sup>2bis</sup> If an aircraft operator has to fulfil obligations under both the Swiss ETS and the EU ETS, the FOEN shall first count the emission allowances surrendered by the operators it manages towards fulfilling the obligation under the EU ETS.[^185]
 
 <sup>3</sup> ETS participants shall meet these obligations each year by 30 April for the greenhouse gas emissions of the previous year.
 
-###### Art. 55a[^185] Case of hardship
+###### Art. 55a[^186] Case of hardship
 
 <sup>1</sup>
 
-On application, the FOEN may, in cases where European emission allowances are not recognised in the Swiss ETS in accordance with Article 4 paragraph 1 of the ETS Agreement[^186], count European emission allowances towards meeting the obligation of an ETS participant in accordance with Article 55 if the ETS participant proves that:
+On application, the FOEN may, in cases where European emission allowances are not recognised in the Swiss ETS in accordance with Article 4 paragraph 1 of the ETS Agreement[^187], count European emission allowances towards meeting the obligation of an ETS participant in accordance with Article 55 if the ETS participant proves that:
 
 - a. it cannot meet its surrender obligation in accordance with Article 55 without these allowances being counted;
 - b. it has participated in an auction of emission allowances in accordance with Article 48 and thus has made offers for the required quantity of emission allowances at market prices;
@@ -981,25 +981,25 @@ On application, the FOEN may, in cases where European emission allowances are no
 
 <sup>4</sup> If no linking with the European Emissions Trading Registry exists or is likely to exist in the foreseeable future, the European emission allowances must be transferred annually to a Swiss Confederation account in the European Union Emissions Trading Registry.
 
-### 55b–55d[^187]
+### 55b–55d[^188]
 
 ###### Art. 56 Non-compliance with obligations
 
-<sup>1</sup> If an ETS participant does not meet its obligations to surrender emission allowances by the deadline, then the FOEN shall impose a penalty in accordance with Article 21 of the CO<sub>2</sub> Act.[^188]
+<sup>1</sup> If an ETS participant does not meet its obligations to surrender emission allowances by the deadline, then the FOEN shall impose a penalty in accordance with Article 21 of the CO<sub>2</sub> Act.[^189]
 
-<sup>2</sup> The payment deadline is 30 days from the issue of the ruling. If a payment is late, default interest is charged. The FDF shall fix the rate of interest.[^189]
+<sup>2</sup> The payment deadline is 30 days from the issue of the ruling. If a payment is late, default interest is charged. The FDF shall fix the rate of interest.[^190]
 
-<sup>3</sup> If an ETS participant does not surrender emission allowances by 31 January of the following year, then they shall be offset against the emission allowances allocated to the installation operator free of charge for that year.[^190]
+<sup>3</sup> If an ETS participant does not surrender emission allowances by 31 January of the following year, then they shall be offset against the emission allowances allocated to the installation operator free of charge for that year.[^191]
 
-## Section 5 Emissions Trading Registry[^191]
+## Section 5 Emissions Trading Registry[^192]
 
-###### Art. 57[^192] Principles
+###### Art. 57[^193] Principles
 
 <sup>1</sup> ETS participants must have an operator account in the Emissions Trading Registry; aircraft operators under the administration of a foreign authority in accordance with Annex 14 are exempted.
 
 <sup>2</sup> Installation and aircraft operators participating in the European Union ETS and the other companies from the EEA admitted to bid in auctions in the European Union that wish to take part in the auction must have a personal account.
 
-<sup>3</sup> Importers and manufacturers of fossil motor fuels in accordance with Chapter 7 that hold emission allowances, emission-reduction certifications or attestations in the Emissions Trading Registry, or that want to trade them, must have an operator or a personal account.[^193]
+<sup>3</sup> Importers and manufacturers of fossil motor fuels in accordance with Chapter 7 that hold emission allowances, emission-reduction certifications or attestations in the Emissions Trading Registry, or that want to trade them, must have an operator or a personal account.[^194]
 
 <sup>4</sup> All other companies and persons that hold emission allowances, emission-reduction certificates or attestations in the Emissions Trading Registry, or that want to trade them, must have a personal account.
 
@@ -1007,7 +1007,7 @@ On application, the FOEN may, in cases where European emission allowances are no
 
 <sup>6</sup> A personal account holder may keep not more than a million emission allowances in his or her personal accounts.
 
-###### Art. 58[^194] Opening an account
+###### Art. 58[^195] Opening an account
 
 <sup>1</sup> Companies, operators and persons under Article 57 must apply to the FOEN to open an account.
 
@@ -1017,7 +1017,7 @@ The application must include:
 
 - a. for installation or aircraft operators and other companies: an extract from the commercial register and a copy of the proof of identity of the person authorised to represent the operator or company;
 - b. for natural persons: proof of identity;
-- b<sup>bis</sup>.[^195] for competent authorities of a partner state: official confirmation from the government and a copy of the proof of identity of the person authorised to represent the operator or company;
+- b<sup>bis</sup>.[^196] for competent authorities of a partner state: official confirmation from the government and a copy of the proof of identity of the person authorised to represent the operator or company;
 - c. first names, surnames, postal and e-mail addresses and proof of identity of the applicant;
 - d. first names, surnames, postal address, personal e-mail address, mobile phone number, proof of identity and criminal record certificate of at least one and no more than four authorised representatives for the account;
 - e. first names, surnames, postal address, personal e-mail address, mobile phone number, proof of identity and criminal record certificate of at least one and no more than four transaction validators;
@@ -1035,7 +1035,7 @@ The application must include:
 
 <sup>8</sup> Aircraft operators administered by the FOEN must submit an application to open an account in the Emissions Trading Registry within 30 working days after the approval of the aircraft operator’s monitoring plan or its transferral to Switzerland. The application must contain the unique aircraft code(s) of the aircraft operated by the applicant which fall under the Swiss ETS or the European Union ETS.
 
-###### Art. 59[^196] Address for service and registered office or domicile
+###### Art. 59[^197] Address for service and registered office or domicile
 
 <sup>1</sup>
 
@@ -1052,7 +1052,7 @@ Any operator or person with an operator or personal account under Article 57 mus
 - a. the auction agents; and
 - b. the bid validators.
 
-<sup>2bis</sup> Any person or company resident or based in the United Kingdom may designate an address for service in the United Kingdom for persons under paragraph 2 instead of an address for service in Switzerland or in the EEA.[^197]
+<sup>2bis</sup> Any person or company resident or based in the United Kingdom may designate an address for service in the United Kingdom for persons under paragraph 2 instead of an address for service in Switzerland or in the EEA.[^198]
 
 <sup>3</sup> A company that has an operator account or personal account in accordance with Article 57 must designate a registered office in Switzerland or in the EEA and hold a bank account in Switzerland or in the EEA.
 
@@ -1064,9 +1064,9 @@ Paragraphs 3 and 4 do not apply:
 
 - a. to accounts of aircraft operators outside of Switzerland and the EEA;
 - b. to companies and persons based or registered in the United Kingdom, provided that they hold a bank account in Switzerland, the EEA or the United Kingdom;
-- c.[^198] to the competent authority of a partner state.[^199]
+- c.[^199] to the competent authority of a partner state.[^200]
 
-###### Art. 59a[^200] Rejection of account opening
+###### Art. 59a[^201] Rejection of account opening
 
 <sup>1</sup>
 
@@ -1076,9 +1076,9 @@ The FOEN shall reject the account opening or entry of authorised representatives
 - b. the company, the managing director or one of the persons mentioned in the introductory sentence has been convicted in the previous ten years of money laundering or criminal offences against property or of other criminal offences in connection with emissions trading or the legislation on financial market infrastructures, the financing of terrorism or other serious offences where the account was misused.
 - [tab] <sup>2</sup> It shall suspend the account opening or entry if an investigation is pending against the company or a person mentioned in paragraph 1 letter b due to any of the criminal offences mentioned in paragraph 1 letter b.
 
-<sup>3</sup> If the FOEN rejects the account opening of an installation or aircraft operator that is obliged to participate in the ETS, then the FOEN shall open a frozen account to which the emission allowances allocated under Article 46, 46*b* or 46*f* are credited. The account remains frozen until the reasons that led to the rejection of the account opening have been eliminated.[^201]
+<sup>3</sup> If the FOEN rejects the account opening of an installation or aircraft operator that is obliged to participate in the ETS, then the FOEN shall open a frozen account to which the emission allowances allocated under Article 46, 46*b* or 46*f* are credited. The account remains frozen until the reasons that led to the rejection of the account opening have been eliminated.[^202]
 
-###### Art. 60[^202] Entry in the Emissions Trading Registry
+###### Art. 60[^203] Entry in the Emissions Trading Registry
 
 <sup>1</sup> All emission allowances, emission-reduction certificates, attestations and auction bids must be recorded in the Emissions Trading Registry.
 
@@ -1092,9 +1092,9 @@ Emission-reduction certificates for the following emission reductions may not be
 - b. temporary certified emission reductions (tCER);
 - c. certified emission reductions from projects for CO<sub>2</sub> capture and geological CO<sub>2</sub> sequestration (CCS).
 
-<sup>4</sup> The FOEN maintains a record of issuing attestations and emission allowances in the form of an electronic database.[^203]
+<sup>4</sup> The FOEN maintains a record of issuing attestations and emission allowances in the form of an electronic database.[^204]
 
-###### Art. 61[^204] Transactions
+###### Art. 61[^205] Transactions
 
 <sup>1</sup> Emission allowances, emission-reduction certificates and attestations are freely tradable.
 
@@ -1111,7 +1111,7 @@ When ordering a transaction involving emission allowances, emission-reduction ce
 
 <sup>5</sup> The transaction is carried out according to a standardised procedure.
 
-###### Art. 62[^205] Registry management
+###### Art. 62[^206] Registry management
 
 <sup>1</sup> The FOEN manages the Emissions Trading Registry electronically and records all transactions and auction bids.
 
@@ -1119,17 +1119,17 @@ When ordering a transaction involving emission allowances, emission-reduction ce
 
 <sup>3</sup> In addition to the information submitted when an account is opened, it may also require further information at any time if necessary for the secure operation of the Registry.
 
-<sup>4</sup> The FOEN shall review whether the information transmitted for the account opening is still complete, current and correct at least once every three years and requires the account holder to report any changes if applicable.[^206]
+<sup>4</sup> The FOEN shall review whether the information transmitted for the account opening is still complete, current and correct at least once every three years and requires the account holder to report any changes if applicable.[^207]
 
 ###### Art. 63 Exclusion of liability
 
 The Confederation accepts no liability for any losses incurred due to:
 
-- a.[^207] errors in transactions involving emission allowances, emission-reduction certificates, attestations and auction bids;
+- a.[^208] errors in transactions involving emission allowances, emission-reduction certificates, attestations and auction bids;
 - b. restricted access to the Emissions Trading Registry;
 - c. misuse of the Emissions Trading Registry by third parties.
 
-###### Art. 64[^208] Account freezing and closure
+###### Art. 64[^209] Account freezing and closure
 
 <sup>1</sup> If the Emissions Trading Registry regulations are contravened or if an investigation is pending due to an offence under Article 59*a* paragraph 1 letter b, then the FOEN freezes the user access or accounts concerned. The freeze lasts until such time as the regulations are adhered to or the investigation is concluded.
 
@@ -1139,13 +1139,13 @@ The FOEN may close accounts:
 
 - a. that do not contain any emission allowances, emission-reduction certificates or attestations and that have not been used for at least a year;
 - b. whose holder or registered user has contravened the Emissions Trading Registry regulations for at least a year;
-- c. if the annual account management fees have not been paid for over a year.[^209]
+- c. if the annual account management fees have not been paid for over a year.[^210]
 
-<sup>2bis</sup> The FOEN shall from 1 January 2026 close the operator accounts of operators with a reduction obligation in accordance with Article 31 of the CO<sub>2</sub> Act. The operators concerned may open a personal account in accordance with Article 57 paragraph 4.[^210]
+<sup>2bis</sup> The FOEN shall from 1 January 2026 close the operator accounts of operators with a reduction obligation in accordance with Article 31 of the CO<sub>2</sub> Act. The operators concerned may open a personal account in accordance with Article 57 paragraph 4.[^211]
 
-<sup>3</sup> If an account to be closed has a positive balance, the FOEN shall request the account holder to designate another account within 40 working days to which the units are to be transferred. If this request is not met, the FOEN shall cancel the applicable units.[^211]
+<sup>3</sup> If an account to be closed has a positive balance, the FOEN shall request the account holder to designate another account within 40 working days to which the units are to be transferred. If this request is not met, the FOEN shall cancel the applicable units.[^212]
 
-###### Art. 65[^212] Publication of information and data protection
+###### Art. 65[^213] Publication of information and data protection
 
 The FOEN may, subject to preservation of manufacturing and trade secrecy, electronically publish the following data held in the Emissions Trading Registry:
 
@@ -1159,20 +1159,20 @@ The FOEN may, subject to preservation of manufacturing and trade secrecy, electr
   - 5. transaction validators;
 - c. emission allowances, emission-reduction certificates and attestations per account;
 - c<sup>bis</sup>. transactions;
-- d.[^213] for ETS participants: installation, aircraft and emissions data, the quantity of emission allowances allocated free of charge, the quantity of emission allowances and emission-reduction certificates delivered to meet their obligation;
-- d<sup>bis</sup>.[^214] for aircraft operators that were administered by a foreign authority before the ETS Agreement[^215] came into force: aircraft and emissions data, the quantity of emission allowances allocated free of charge, the quantity of emission allowances and emission reduction certificates surrendered to meet their obligation, in each case since 2012 at the earliest;
-- d<sup>ter</sup>.[^216] for auctions: auction bids, auction date and quantity, minimum and maximum bid quantity, purchase price and purchased quantity, participants in the auction;
-- e.[^217] for projects and programmes for domestic and foreign emission-reductions or increases in the carbon sink effect: the quantity of attestations issued per monitoring period and account number of the operator or personal accounts to which the attestations for the project or programme have been issued;
-- f.[^218] for persons with offsetting obligations: the amount of the offsetting obligation and the quantity of attestations, emission-reduction certificates and emission allowances delivered to meet the obligation;
-- g.[^219] for operators with reduction obligations: the quantity of emission-reduction certificates and emission allowances delivered to meet the obligation.
+- d.[^214] for ETS participants: installation, aircraft and emissions data, the quantity of emission allowances allocated free of charge, the quantity of emission allowances and emission-reduction certificates delivered to meet their obligation;
+- d<sup>bis</sup>.[^215] for aircraft operators that were administered by a foreign authority before the ETS Agreement[^216] came into force: aircraft and emissions data, the quantity of emission allowances allocated free of charge, the quantity of emission allowances and emission reduction certificates surrendered to meet their obligation, in each case since 2012 at the earliest;
+- d<sup>ter</sup>.[^217] for auctions: auction bids, auction date and quantity, minimum and maximum bid quantity, purchase price and purchased quantity, participants in the auction;
+- e.[^218] for projects and programmes for domestic and foreign emission-reductions or increases in the carbon sink effect: the quantity of attestations issued per monitoring period and account number of the operator or personal accounts to which the attestations for the project or programme have been issued;
+- f.[^219] for persons with offsetting obligations: the amount of the offsetting obligation and the quantity of attestations, emission-reduction certificates and emission allowances delivered to meet the obligation;
+- g.[^220] for operators with reduction obligations: the quantity of emission-reduction certificates and emission allowances delivered to meet the obligation.
 
 # Chapter 5 Commitment to reduce Greenhouse Gas Emissions
 
-###### Art. 66[^220] Requirements
+###### Art. 66[^221] Requirements
 
 <sup>1</sup>
 
-In accordance with Article 31 paragraph 1 of the CO<sub>2</sub> Act, an installation operator may commit to reduce its greenhouse gas emissions (operators with reduction obligations) if it:[^221]
+In accordance with Article 31 paragraph 1 of the CO<sub>2</sub> Act, an installation operator may commit to reduce its greenhouse gas emissions (operators with reduction obligations) if it:[^222]
 
 - a. is engaged in an activity listed in Annex 7;
 - b. produces at least 60 per cent of its greenhouse gas emissions due to an activity listed in Annex 7; and
@@ -1186,13 +1186,13 @@ Two or more installation operators may make a joint commitment to reduce greenho
 
 - a. each of them is engaged in an activity listed in Annex 7;
 - b. the source of at least 60 per cent of each of their greenhouse gas emissions is an activity listed in Annex 7; and
-- c. together they have emitted more than 100 tonnes CO<sub>2</sub>eq of greenhouse gases in one of the preceding two years.[^222]
+- c. together they have emitted more than 100 tonnes CO<sub>2</sub>eq of greenhouse gases in one of the preceding two years.[^223]
 
-<sup>4</sup> The installation operators referred to in paragraph 3 are deemed a single operator. They must designate a representative.[^223]
+<sup>4</sup> The installation operators referred to in paragraph 3 are deemed a single operator. They must designate a representative.[^224]
 
 ###### Art. 67 Emissions target
 
-<sup>1</sup> The emissions target is the maximum total amount of greenhouse gases that an installation operator may emit by the end of 2020.[^224]
+<sup>1</sup> The emissions target is the maximum total amount of greenhouse gases that an installation operator may emit by the end of 2020.[^225]
 
 <sup>2</sup> The FOEN calculates the emissions target on the basis of a linear reduction course.
 
@@ -1200,39 +1200,39 @@ Two or more installation operators may make a joint commitment to reduce greenho
 
 The linear reduction course is based on Article 31 paragraph 3 of the CO<sub>2</sub>Act and:
 
-- a.[^225] on the greenhouse gas emissions of the installations in the preceding two years;
-- b.[^226] on the state of the art of the technology used in the installations;
+- a.[^226] on the greenhouse gas emissions of the installations in the preceding two years;
+- b.[^227] on the state of the art of the technology used in the installations;
 - c. on the already realised greenhouse-gas-effective measures and their effect;
 - d. on the remaining reduction potential;
 - e. on the economic efficiency of the possible greenhouse-gas-effective measures;
-- f.[^227] ...
+- f.[^228] ...
 - g. on the portion of district heating or cooling produced;
 - h. on the extent to which CO<sub>2</sub>levies can be saved.
 
-<sup>4</sup> An installation operator that was under a reduction obligation in the years 2008–12 and would like to seamlessly continue from 2013 may apply for a simplified determination of the reduction course.[^228]
+<sup>4</sup> An installation operator that was under a reduction obligation in the years 2008–12 and would like to seamlessly continue from 2013 may apply for a simplified determination of the reduction course.[^229]
 
-<sup>5</sup> A simplified determination of the reduction course is based on the greenhouse gas emissions of the installations in 2010 and 2011 and Article 3 of the CO<sub>2</sub> Act. Insofar as installation operators have achieved additional reductions that exceed their commitments in the years 2008–12, this will be taken into account in determining the reduction course, except for additional reductions achieved as the result of using waste fuels.[^229]
+<sup>5</sup> A simplified determination of the reduction course is based on the greenhouse gas emissions of the installations in 2010 and 2011 and Article 3 of the CO<sub>2</sub> Act. Insofar as installation operators have achieved additional reductions that exceed their commitments in the years 2008–12, this will be taken into account in determining the reduction course, except for additional reductions achieved as the result of using waste fuels.[^230]
 
 ###### Art. 68 Measures target
 
-<sup>1</sup> An operator whose installations normally emit no more than 1500 tonnes CO<sub>2</sub>eq per year may request that the extent of its reduction be determined by means of a measures target.[^230]
+<sup>1</sup> An operator whose installations normally emit no more than 1500 tonnes CO<sub>2</sub>eq per year may request that the extent of its reduction be determined by means of a measures target.[^231]
 
-<sup>2</sup> The measures target includes the total amount of greenhouse gas emissions that the installation operator must reduce by the end of 2020 by means of measures.[^231]
+<sup>2</sup> The measures target includes the total amount of greenhouse gas emissions that the installation operator must reduce by the end of 2020 by means of measures.[^232]
 
 <sup>3</sup>
 
 The measures target is determined based on Article 31 paragraph 3 of the CO<sub>2</sub> Act and:
 
-- a.[^232] on the state of the art of the technology used in the installations;
+- a.[^233] on the state of the art of the technology used in the installations;
 - b. the remaining reduction potential;
 - c. on the economic efficiency of the possible greenhouse-gas-effective measures;
-- d.[^233] ...
+- d.[^234] ...
 - e. on the portion of district heating or cooling produced;
 - f. on the extent to which CO<sub>2</sub>levies can be saved.
 
 ###### Art. 69 Application for the determination of a reduction obligation
 
-<sup>1</sup> An application for the determination of a reduction obligation must be submitted to the FOEN by 1 September of the previous year. On request, the FOEN may appropriately extend the application deadline. It issues guidelines on the form of the application.[^234]
+<sup>1</sup> An application for the determination of a reduction obligation must be submitted to the FOEN by 1 September of the previous year. On request, the FOEN may appropriately extend the application deadline. It issues guidelines on the form of the application.[^235]
 
 <sup>2</sup>
 
@@ -1242,17 +1242,17 @@ The application must contain information about:
 - b. the greenhouse gas emissions and production volumes of the preceding two years;
 - c. the emissions target or measures target that the installation operator strives for.
 
-<sup>2bis</sup> The proposal for the measures target must be prepared in consultation with one of the private organisations commissioned by the FOEN in accordance with Article 130 paragraph 6.[^235]
+<sup>2bis</sup> The proposal for the measures target must be prepared in consultation with one of the private organisations commissioned by the FOEN in accordance with Article 130 paragraph 6.[^236]
 
 <sup>3</sup>
 
 The FOEN may request additional information if required for the determination of reduction obligations, particularly about:
 
-- a.[^236] the state of the art of the technology used in the installations;
-- b.[^237] already implemented greenhouse-gas-effective measures, their effect and financing;
+- a.[^237] the state of the art of the technology used in the installations;
+- b.[^238] already implemented greenhouse-gas-effective measures, their effect and financing;
 - c. the possible technical and economic greenhouse-gas-effective measures, with an evaluation of their effect and costs.
 
-<sup>4</sup> It may request the installation operator to submit a monitoring plan in accordance with Article 51.[^238]
+<sup>4</sup> It may request the installation operator to submit a monitoring plan in accordance with Article 51.[^239]
 
 ###### Art. 70 Ruling
 
@@ -1269,9 +1269,9 @@ Emission reductions that an installation operator has achieved due to product im
 
 <sup>2</sup> The procedure is described in Articles 6–11.
 
-###### Art. 72[^239] Monitoring report
+###### Art. 72[^240] Monitoring report
 
-<sup>1</sup> An installation operator must submit annually by 31 May of the following year a monitoring report to a private organisation commissioned by the FOEN in accordance with Article 130 paragraph 6. If cooperation with the private organisations ends, the operator shall submit the monitoring report to the SFOE. The private organisations commissioned or the SFOE shall forward the monitoring report to the FOEN.[^240]
+<sup>1</sup> An installation operator must submit annually by 31 May of the following year a monitoring report to a private organisation commissioned by the FOEN in accordance with Article 130 paragraph 6. If cooperation with the private organisations ends, the operator shall submit the monitoring report to the SFOE. The private organisations commissioned or the SFOE shall forward the monitoring report to the FOEN.[^241]
 
 <sup>2</sup>
 
@@ -1291,7 +1291,7 @@ The monitoring report must contain:
 
 <sup>1</sup>
 
-The FOEN shall amend the emissions target if the installations’ greenhouse gas emissions exceed or fall short of the reduction course due to a significant and permanent change in production amount or product mix or due to the procurement of heating or cooling from a third party:[^241]
+The FOEN shall amend the emissions target if the installations’ greenhouse gas emissions exceed or fall short of the reduction course due to a significant and permanent change in production amount or product mix or due to the procurement of heating or cooling from a third party:[^242]
 
 - a. in three consecutive years by at least 10 per cent per year; or
 - b. in one year by at least 30 per cent.
@@ -1302,17 +1302,17 @@ The FOEN shall amend the emissions target if the installations’ greenhouse gas
 
 ###### Art. 74 Amendment of the measures target
 
-<sup>1</sup> The FOEN shall amend the measures target if the installations’ greenhouse gas emissions change significantly due to a change in production amount or product mix or due to the procurement of heating or cooling from a third party.[^242]
+<sup>1</sup> The FOEN shall amend the measures target if the installations’ greenhouse gas emissions change significantly due to a change in production amount or product mix or due to the procurement of heating or cooling from a third party.[^243]
 
 <sup>2</sup> It takes account of the criteria in Article 68 paragraph 3.
 
-###### Art. 74a[^243] Deducting attestations from the emissions target
+###### Art. 74a[^244] Deducting attestations from the emissions target
 
 Emission reductions for which attestations in accordance with Articles 5 or 12 paragraph 2 have been issued shall be considered to be the greenhouse gas emissions of the installation operators concerned with a view to meeting the emissions target.
 
-###### Art. 74b[^244] Adjustment of the reduction obligation of CHP plant operators[^245]
+###### Art. 74b[^245] Adjustment of the reduction obligation of CHP plant operators[^246]
 
-<sup>1</sup> On request, the FOEN shall adjust the reduction obligation of CHP plant operators that apply for a refund of the CO<sub>2</sub> levy in accordance with Article 96*a*.[^246]
+<sup>1</sup> On request, the FOEN shall adjust the reduction obligation of CHP plant operators that apply for a refund of the CO<sub>2</sub> levy in accordance with Article 96*a*.[^247]
 
 <sup>2</sup> Applications must be submitted to the FOEN by 31 May of the following year.
 
@@ -1320,12 +1320,12 @@ Emission reductions for which attestations in accordance with Articles 5 or 12 p
 
 Applications must contain information on:
 
-- a. CO<sub>2</sub> emissions in 2012 resulting from the measured production of electricity fed into the grid;
-- b. the annual development of CO<sub>2</sub> emissions resulting from the measured production of electricity fed into the grid.
+- a. carbon emissions in 2012 resulting from the measured production of electricity fed into the grid;
+- b. the annual development of carbon emissions resulting from the measured production of electricity fed into the grid.
 
 <sup>4</sup> The FOEN shall specify the form of the application.
 
-###### Art. 75[^247] Counting emission reduction certificates
+###### Art. 75[^248] Counting emission reduction certificates
 
 <sup>1</sup>
 
@@ -1333,38 +1333,38 @@ An installation operator that has not reached its emissions target or measures t
 
 - a. for installation operators that were already subject to a reduction obligation in the years 2008–2012: 8 per cent of five times the average allowed emissions annually in this period, minus the emission reduction certificates that were taken into account during 2008-2012 but that were not required for meeting the operator’s 2008–2012 reduction obligations;
 - b. for the remaining installation operators and greenhouse gas emissions: 4.5 per cent of the greenhouse gas emissions for 2013–2020;
-- c.[^248] for installation operators that extend their reduction obligation under Article 31 paragraph 1<sup>bis</sup> of the CO<sub>2</sub> Act until the end of 2021: 4.5 per cent of the greenhouse gas emissions for 2013–2021.
+- c.[^249] for installation operators that extend their reduction obligation under Article 31 paragraph 1<sup>bis</sup> of the CO<sub>2</sub> Act until the end of 2021: 4.5 per cent of the greenhouse gas emissions for 2013–2021.
 
 <sup>2</sup>
 
 The extent to which emission-reduction certificates are taken into account in accordance with paragraph 1 is as follows:
 
 - a. for an installation operator that was only intermittently subject to a reduction obligation in the years 2013–2020: correspondingly reduced for this time period;
-- b.[^249] for an installation operator that, in comparison with 2012, produces additional electricity by 2021 that is used outside the installations: increased by 50 per cent of the required increase in additional reduction performance;
+- b.[^250] for an installation operator that, in comparison with 2012, produces additional electricity by 2021 that is used outside the installations: increased by 50 per cent of the required increase in additional reduction performance;
 - c. for an installation operator under paragraph 1 letter a, the emissions or measures target of which has been amended: increased or reduced in accordance with the amendment; the quantity of eligible emission-reduction certificates are thereby reduced to a maximum of 8 per cent of five times the average allowed emissions annually in this period, minus the emission-reduction certificates that were taken into account in the years 2008–2012.
 
-###### Art. 76 Failure to meet reduction obligations and the investment obligation[^250]
+###### Art. 76 Failure to meet reduction obligations and the investment obligation[^251]
 
-<sup>1</sup> If an operator fails to meet its reduction obligation, then the FOEN shall impose a penalty in accordance with Article 32 of the CO<sub>2</sub>Act.[^251]
+<sup>1</sup> If an operator fails to meet its reduction obligation, then the FOEN shall impose a penalty in accordance with Article 32 of the CO<sub>2</sub>Act.[^252]
 
-<sup>1bis</sup> If a CHP plant operator fails to meet the investment obligation in accordance with Article 96*a* paragraph 2 or Article 98*a* paragraph 2, the FOEN shall order the repayment of 40 per cent of the refund paid for fuels used for electricity production in accordance with Article 32*a* of the CO<sub>2</sub> Act.[^252]
+<sup>1bis</sup> If a CHP plant operator fails to meet the investment obligation in accordance with Article 96*a* paragraph 2 or Article 98*a* paragraph 2, the FOEN shall order the repayment of 40 per cent of the refund paid for fuels used for electricity production in accordance with Article 32*a* of the CO<sub>2</sub> Act.[^253]
 
-<sup>2</sup> The payment deadline is 30 days from the entry of the ruling. If a payment is late, default interest is charged. The FDF shall fix the rate of interest.[^253]
+<sup>2</sup> The payment deadline is 30 days from the entry of the ruling. If a payment is late, default interest is charged. The FDF shall fix the rate of interest.[^254]
 
-<sup>3</sup> The amounts repaid in accordance with paragraph 1<sup>bis</sup> shall be deemed to be revenue from the CO<sub>2</sub>levy.[^254]
+<sup>3</sup> The amounts repaid in accordance with paragraph 1<sup>bis</sup> shall be deemed to be revenue from the CO<sub>2</sub>levy.[^255]
 
 ###### Art. 77 Security for the penalty
 
 If an installation operator is at risk of not meeting its target, then the FOEN may require security for the expected penalty until the risk no longer exists.
 
-###### Art. 78 Obligation to give notice of changes[^255]
+###### Art. 78 Obligation to give notice of changes[^256]
 
-An installation operator shall notify the FOEN without delay about:[^256]
+An installation operator shall notify the FOEN without delay about:[^257]
 
 - a. changes that could affect its reduction obligations;
 - b. changes in contact information.
 
-###### Art. 79[^257] Publication of information
+###### Art. 79[^258] Publication of information
 
 The FOEN may subject to the preservation of manufacturing and trade secrecy, publish:
 
@@ -1372,17 +1372,17 @@ The FOEN may subject to the preservation of manufacturing and trade secrecy, pub
 - b. the emissions targets or measures targets;
 - c. the greenhouse gas emissions of each installation;
 - d. the extent to which emission reductions were taken into account in meeting each installation operator’s reduction obligation in accordance with Article 71;
-- e.[^258] the quantity of emission-reduction certificates or emission allowances that each installation operator surrenders;
+- e.[^259] the quantity of emission-reduction certificates or emission allowances that each installation operator surrenders;
 - f. the quantity of credits that have been taken into account towards meeting each installation operator’s reduction obligations in accordance with Article 138 paragraph 1 letter b;
 - g. the quantity of attestations that have been issued to each installation operator in accordance with Article 12;
 - h the extent of the investment made in accordance with Article 96*a* paragraph 2 or Article 98*a* paragraph 2;
-- i.[^259] the private organisation commission in accordance with Article 69 paragraph 2<sup>bis</sup>.
+- i.[^260] the private organisation commission in accordance with Article 69 paragraph 2<sup>bis</sup>.
 
 # Chapter 6 ...
 
-###### Art. 80–85[^260]
+###### Art. 80–85[^261]
 
-# Chapter 7 Offsetting CO<sub>2</sub>Emissions from Motor Fuels
+# Chapter 7 Offsetting Carbon Emissions from Motor Fuels
 
 ###### Art. 86 Offsetting obligation
 
@@ -1393,13 +1393,13 @@ Persons or installation operators are subject to offsetting obligations if:
 - a. they release motor fuels for consumption in accordance with Annex 10; or
 - b. they convert fossil gases for combustion purposes to gases for use as motor fuels in accordance with Annex 10.
 
-<sup>2</sup> CO<sub>2</sub> emissions from motor fuels that, in accordance with Article 17 of the Mineral Oil Tax Act of 21 June 1996[^261], are entirely exempt from mineral oil tax, need not be offset.
+<sup>2</sup> Carbon emissions from motor fuels that, in accordance with Article 17 of the Mineral Oil Tax Act of 21 June 1996[^262], are entirely exempt from mineral oil tax, need not be offset.
 
 ###### Art. 87 Exemptions from the offsetting obligation for small quantities
 
 <sup>1</sup> The obligations in Article 86 paragraph 1 do not apply to persons who, in the preceding three years, have released such small quantities of motor fuels for consumption that their use as a source of energy has resulted in emissions of less than 1000 tonnes CO<sub>2</sub> per year.
 
-<sup>2</sup> The exemption from the offsetting obligation extends until the beginning of the year in which the CO<sub>2</sub>emissions resulting from the use as a source of energy of motor fuels for consumption exceed 1000 tonnes.
+<sup>2</sup> The exemption from the offsetting obligation extends until the beginning of the year in which the carbon emissions resulting from the use as a source of energy of motor fuels for consumption exceed 1000 tonnes.
 
 ###### Art. 88 Offsetting pools
 
@@ -1409,9 +1409,9 @@ Persons or installation operators are subject to offsetting obligations if:
 
 <sup>3</sup> It has a designated representative.
 
-###### Art. 89[^262] Offsetting rate
+###### Art. 89[^263] Offsetting rate
 
-<sup>1</sup> CO<sub>2</sub>emissions that result from the use of motor fuels as a source of energy released for consumption in the relevant year must be offset.
+<sup>1</sup> Carbon emissions that result from the use of motor fuels as a source of energy released for consumption in the relevant year must be offset.
 
 <sup>2</sup> The domestic offsetting rate from 2022 amounts to at least 15 per cent.
 
@@ -1423,9 +1423,9 @@ The offsetting rate in total amounts to:
 - b. for 2023: 20 per cent;
 - c. from 2024: 23 per cent.
 
-<sup>4</sup> The CO<sub>2</sub>emissions of each motor fuel are calculated using the emission factors listed in Annex 10.
+<sup>4</sup> The carbon emissions of each motor fuel are calculated using the emission factors listed in Annex 10.
 
-###### Art. 90[^263] Permissible offsetting measures
+###### Art. 90[^264] Permissible offsetting measures
 
 <sup>1</sup> Certificates for emission reductions or increasing the carbon sink effect may be surrendered in order to meet the offsetting obligation.
 
@@ -1435,21 +1435,21 @@ The offsetting rate in total amounts to:
 
 ###### Art. 91 Meeting the offsetting obligation
 
-<sup>1</sup> The person with offsetting obligations shall meet their offsetting obligation by 31 December of the year following the year in question.[^264]
+<sup>1</sup> The person with offsetting obligations shall meet their offsetting obligation by 31 December of the year following the year in question.[^265]
 
-<sup>2</sup> ...[^265]
+<sup>2</sup> ...[^266]
 
-<sup>3</sup> ... [^266]
+<sup>3</sup> ... [^267]
 
-<sup>4</sup> To meet an offsetting obligation, the installation operator or person submits a detailed and transparent report on the costs of each tonne of CO<sub>2</sub> offset.[^267]
+<sup>4</sup> To meet an offsetting obligation, the installation operator or person submits a detailed and transparent report on the costs of each tonne of CO<sub>2</sub> offset.[^268]
 
 <sup>5</sup>
 
 The following data and documents are managed in a FOEN-administered database for each person with an offsetting obligation:
 
-- a. the quantity of CO<sub>2</sub> emissions that must be offset;
+- a. the quantity of carbon emissions that must be offset;
 - b. the number of attestations not yet used to meet the offsetting obligation;
-- c. the costs of each tonne of CO<sub>2</sub>that is offset.[^268]
+- c. the costs of each tonne of CO<sub>2</sub>that is offset.[^269]
 
 ###### Art. 92 Failure to meet an offsetting obligation
 
@@ -1457,9 +1457,9 @@ The following data and documents are managed in a FOEN-administered database for
 
 <sup>2</sup> If an installation operator or person with offsetting obligations does not do so within the grace period, then the FOEN rules on a penalty in accordance with Article 28 of the CO<sub>2</sub>Act.
 
-<sup>3</sup> The payment deadline is 30 days from the issue of the ruling. If a payment is late, default interest is charged. The FDF shall fix the rate of interest.[^269]
+<sup>3</sup> The payment deadline is 30 days from the issue of the ruling. If a payment is late, default interest is charged. The FDF shall fix the rate of interest.[^270]
 
-<sup>4</sup> The deadline for surrendering emission allowances and international attestations is 1 June of the following year.[^270]
+<sup>4</sup> The deadline for surrendering emission allowances and international attestations is 1 June of the following year.[^271]
 
 # Chapter 8 CO<sub>2</sub>Levy
 
@@ -1470,7 +1470,7 @@ The following data and documents are managed in a FOEN-administered database for
 The production, extraction and import of the following are subject to the CO<sub>2</sub>levy:
 
 - a. coal;
-- b. other thermal fuels listed in Article 2 paragraph 1 of the CO<sub>2</sub> Act insofar as they are subject to a mineral oil tax under the Mineral Oil Tax Act of 21 June 1996[^271].
+- b. other thermal fuels listed in Article 2 paragraph 1 of the CO<sub>2</sub> Act insofar as they are subject to a mineral oil tax under the Mineral Oil Tax Act of 21 June 1996[^272].
 
 ###### Art. 94 Rate of the levy
 
@@ -1478,20 +1478,20 @@ The production, extraction and import of the following are subject to the CO<sub
 
 The levy shall be increased as follows:
 
-- a. from 1 January 2014: at 60 francs per tonne of CO<sub>2</sub>, if the CO<sub>2</sub>emissions from thermal fuels in 2012 exceed 79 per cent of 1990 emissions;
+- a. from 1 January 2014: at 60 francs per tonne of CO<sub>2</sub>, if the carbon emissions from thermal fuels in 2012 exceed 79 per cent of 1990 emissions;
 - b.
   from 1 January 2016:
-  - 1. at 72 francs per tonne of CO<sub>2</sub> if the CO<sub>2</sub>emissions from thermal fuels in 2014 exceed 76 per cent of 1990 emissions,
-  - 2. at 84 francs per tonne of CO<sub>2</sub> if the CO<sub>2</sub>emissions from thermal fuels in 2014 exceed 78 per cent of 1990 emissions;
+  - 1. at 72 francs per tonne of CO<sub>2</sub> if the carbon emissions from thermal fuels in 2014 exceed 76 per cent of 1990 emissions,
+  - 2. at 84 francs per tonne of CO<sub>2</sub> if the carbon emissions from thermal fuels in 2014 exceed 78 per cent of 1990 emissions;
 - c.
   from 1 January 2018:
-  - 1. at 96 francs per tonne of CO<sub>2</sub> if the CO<sub>2</sub>emissions from thermal fuels in 2016 exceed 73 per cent of 1990 emissions,
-  - 2. at 120 francs per tonne of CO<sub>2</sub> if the CO<sub>2</sub>emissions from thermal fuels in 2016 exceed 76 per cent of 1990 emissions;
-- d.[^272] from 1 January 2022: at 120 francs per tonne of CO<sub>2</sub> if the CO<sub>2</sub> emissions from thermal fuels in 2020 exceed 67 per cent of the 1990 emissions.
+  - 1. at 96 francs per tonne of CO<sub>2</sub> if the carbon emissions from thermal fuels in 2016 exceed 73 per cent of 1990 emissions,
+  - 2. at 120 francs per tonne of CO<sub>2</sub> if the carbon emissions from thermal fuels in 2016 exceed 76 per cent of 1990 emissions;
+- d.[^273] from 1 January 2022: at 120 francs per tonne of CO<sub>2</sub> if the carbon emissions from thermal fuels in 2020 exceed 67 per cent of the 1990 emissions.
 
 <sup>2</sup> The CO<sub>2</sub>levy is imposed in accordance with the tariffs listed in Annex 11.
 
-###### Art. 95[^273] Declaration of payment of the levy
+###### Art. 95[^274] Declaration of payment of the levy
 
 Any installation operator or person that trades in thermal fuels in accordance with Article 93 must declare the quantity of thermal fuels on which the CO<sub>2</sub> levy is paid and the applicable rate of the levy on invoices submitted to buyers.
 
@@ -1501,11 +1501,11 @@ Any installation operator or person that trades in thermal fuels in accordance w
 
 <sup>1</sup>
 
-The following installation operators and persons may apply for a refund of the CO<sub>2</sub>levy:[^274]
+The following installation operators and persons may apply for a refund of the CO<sub>2</sub>levy:[^275]
 
 - a. those exempt from the CO<sub>2</sub>levy;
 - b. those that operate CHP plants, which neither participate in the ETS nor are subject to a reduction obligation (Art. 32*a* para. 1 CO<sub>2</sub> Act); or
-- c. those that have paid a levy on thermal fuels that were not used as a source of energy (Art. 32*c* CO<sub>2</sub> Act).[^275]
+- c. those that have paid a levy on thermal fuels that were not used as a source of energy (Art. 32*c* CO<sub>2</sub> Act).[^276]
 
 <sup>2</sup>
 
@@ -1513,32 +1513,32 @@ The following are exempt from the CO<sub>2</sub>levy:
 
 - a. installation operators participating in the ETS (Art. 17 CO<sub>2</sub> Act);
 - b. *repealed*
-- c. installation operators with reduction obligations (Art. 31 CO<sub>2</sub> Act).[^276]
+- c. installation operators with reduction obligations (Art. 31 CO<sub>2</sub> Act).[^277]
 
-###### Art. 96a[^277] Refund for CHP plant operators with a reduction obligation[^278]
+###### Art. 96a[^278] Refund for CHP plant operators with a reduction obligation[^279]
 
 <sup>1</sup>
 
-On request, a CHP plant operator with a reduction obligation shall be refunded 60 per cent of the CO<sub>2</sub> levy on fuel used for electricity production in accordance with Article 32*a* of the CO<sub>2</sub> Act if:[^279]
+On request, a CHP plant operator with a reduction obligation shall be refunded 60 per cent of the CO<sub>2</sub> levy on fuel used for electricity production in accordance with Article 32*a* of the CO<sub>2</sub> Act if:[^280]
 
 - a. one or more CHP plants each have a rated thermal input of at least 0.5 MW and no more than 20 MW;
 - b. one or more CHP plants produced an additional 1.22GWh per year of fossil fuel electricity per year compared to 2012; and
-- c.[^280] the additional electricity produced was used outside the plants.
+- c.[^281] the additional electricity produced was used outside the plants.
 
 <sup>2</sup>
 
-It is entitled to the refund of the remaining 40 per cent of the CO<sub>2</sub> levy on the fuels used for electricity production in accordance with Article 32*a* of the CO<sub>2</sub> Act if:[^281]
+It is entitled to the refund of the remaining 40 per cent of the CO<sub>2</sub> levy on the fuels used for electricity production in accordance with Article 32*a* of the CO<sub>2</sub> Act if:[^282]
 
 - a. it allocates this amount to the measures set out in Article 31*a* paragraph 2 of the CO<sub>2</sub> Act;
 - b. the measure effectively serves to increase energy efficiency;
-- c.[^282] it does not implement the measures in another plant whose operator is subject to a reduction obligation or is participating in the ETS;
+- c.[^283] it does not implement the measures in another plant whose operator is subject to a reduction obligation or is participating in the ETS;
 - d. it does not claim the effect of the measures elsewhere;
-- e.[^283] it implements the measures by 2021;
+- e.[^284] it implements the measures by 2021;
 - f. it regularly reports to the FOEN in accordance with Article 72; and
 - g. it notifies the FOEN of any derogations from the investment obligation in accordance with letter a with reasons and details of the planned corrective measures.
 - [tab] <sup>3</sup> On application, the FOEN may extend the period referred to in paragraph 2 letter e by two years.
 
-###### Art. 96b[^284] Refund for operators of fossil-thermal power plants
+###### Art. 96b[^285] Refund for operators of fossil-thermal power plants
 
 <sup>1</sup> On request, an operator of fossil-thermal power plants shall be refunded the difference between the CO<sub>2</sub> levy on thermal fuels paid and the minimum price in accordance with Article 17 of the CO<sub>2</sub> Act.
 
@@ -1551,32 +1551,32 @@ Fossil-thermal power plants are installations that produce either solely electri
 - c. that sell electricity to third parties;
 - d. that are operated at a location for at least two years or for more than 50 hours per year;
 - e. that are not used exclusively for the research, development and testing of new products and processes; and
-- f. that are not used primarily for the disposal of municipal or special waste in accordance with Article 3 letters a and c respectively ADWO[^285].
+- f. that are not used primarily for the disposal of municipal or special waste in accordance with Article 3 letters a and c respectively ADWO[^286].
 
 <sup>3</sup> In the evaluation of external costs in accordance with Article 17 of the CO<sub>2</sub> Act the FOEN takes into account the current state of scientific knowledge in particular.
 
 <sup>4</sup> Operators of fossil-thermal power plants shall submit the refund application to the FOEN by 30 June for the attention of the implementation authorities. The application must contain the prices for the purchase of emission allowances in the preceding twelve months. The relevant documents must be attached.
 
-- [tab] <sup>5</sup> If the operator does not submit any verifiable information on the amounts paid, a value of zero francs shall be assumed.[^286]
+- [tab] <sup>5</sup> If the operator does not submit any verifiable information on the amounts paid, a value of zero francs shall be assumed.[^287]
 
-###### Art. 97 Application for refund[^287]
+###### Art. 97 Application for refund[^288]
 
-<sup>1</sup> An application for refund must be submitted to the Federal Office for Customs and Border Security (FOCBS)[^288] in the form that it prescribes.
+<sup>1</sup> An application for refund must be submitted to the Federal Office for Customs and Border Security (FOCBS)[^289] in the form that it prescribes.
 
 <sup>2</sup>
 
 It must include:
 
 - a. a complete compilation of the CO<sub>2</sub>levy paid;
-- b.[^289] ...
+- b.[^290] ...
 - c. the quantity and type of acquired thermal fuels;
 - d. the applicable rate of the CO<sub>2</sub>levy.
 
-<sup>3</sup> The FOCBS may demand further evidence if required for determining the refund. In particular, the invoices for the CO<sub>2</sub> levy paid must be produced if it so requests.[^290]
+<sup>3</sup> The FOCBS may demand further evidence if required for determining the refund. In particular, the invoices for the CO<sub>2</sub> levy paid must be produced if it so requests.[^291]
 
-###### Art. 98 Periodicity of the refund[^291]
+###### Art. 98 Periodicity of the refund[^292]
 
-<sup>1</sup> An application for refund shall cover a period of 12 months. It may cover a shorter period, provided that the amount requested is at least CHF 100,000.[^292]
+<sup>1</sup> An application for refund shall cover a period of 12 months. It may cover a shorter period, provided that the amount requested is at least CHF 100,000.[^293]
 
 <sup>2</sup>
 
@@ -1587,7 +1587,7 @@ It must be submitted by 30 June for the CO<sub>2</sub>levy paid for:
 
 <sup>3</sup> A claim for refund is forfeited if the application is not submitted by the deadline.
 
-###### Art. 98a[^293] Refund for CHP plant operators that are neither participating in the ETS nor are subject to a reduction obligation
+###### Art. 98a[^294] Refund for CHP plant operators that are neither participating in the ETS nor are subject to a reduction obligation
 
 <sup>1</sup> On request, an installation operator that is neither a participant in the ETS nor subject to a reduction obligation and which operates CHP plants in accordance with Article 32*a* paragraph 1 of the CO<sub>2</sub> Act shall be refunded 60 per cent of the CO<sub>2</sub> levy on the fuels used for electricity production for each CHP plant which has a rated thermal input of at least 0.5 MW and no more than 20 MW.
 
@@ -1603,31 +1603,31 @@ The CHP plant operator is entitled to a refund of the remaining 40 per cent of t
 
 <sup>3</sup> The FOEN may, on request, extend the period referred to in paragraph 2 letter e by two years.
 
-###### Art. 98b[^294] Application for a refund for CHP plant operators that are neither participating in the ETS nor subject to a reduction obligation[^295]
+###### Art. 98b[^295] Application for a refund for CHP plant operators that are neither participating in the ETS nor subject to a reduction obligation[^296]
 
 <sup>1</sup>
 
-CHP plant operators that are neither participating in the ETS nor subject to a reduction obligation shall submit the application for a refund for the attention of the enforcement authority by 30 June. In particular, it must contain:[^296]
+CHP plant operators that are neither participating in the ETS nor subject to a reduction obligation shall submit the application for a refund for the attention of the enforcement authority by 30 June. In particular, it must contain:[^297]
 
 - a. the quantity of taxed fuels used for electricity production, calculated on the basis of the annual quantity of electricity shown on the guarantee of origin and of the calorific value of the energy source used;
-- b. the proof of origin in accordance with Article 9 paragraph 1 EnA[^297];
+- b. the proof of origin in accordance with Article 9 paragraph 1 EnA[^298];
 - c. information on the rated thermal input;
 - d. the monitoring report;
-- e. information on the annual development of the CO<sub>2</sub> emissions resulting from the measured production of electricity;
+- e. information on the annual development of the carbon emissions resulting from the measured production of electricity;
 - f. confirmation from the local canton that the Ordinance on Air Pollution Control has been complied with;
 - g. information on planned measures;
-- [tab] h. and i.[^298] ...
-- j.[^299] confirmation that thermal fuels on which the levy was paid were used to operate the CHP plants, together with details of the CO<sub>2</sub> levy rate applied.
+- [tab] h. and i.[^299] ...
+- j.[^300] confirmation that thermal fuels on which the levy was paid were used to operate the CHP plants, together with details of the CO<sub>2</sub> levy rate applied.
 
 <sup>2</sup> The FOEN shall specify the form of the application.
 
 <sup>3</sup> It shall check compliance with the requirements specified in paragraph 1 letters a–g and forward the application to the FOCBS for a decision.
 
-<sup>3bis</sup> Invoices for the CO<sub>2</sub> levy paid must be submitted to the FOCBS if it so requests.[^300]
+<sup>3bis</sup> Invoices for the CO<sub>2</sub> levy paid must be submitted to the FOCBS if it so requests.[^301]
 
-<sup>4</sup> The monitoring report referred to in paragraph 1 letter d shall in particular contain information on the development of CO<sub>2</sub> emissions resulting from electricity production and a description of the measures and investments implemented. The FOEN specifies the form of the report.
+<sup>4</sup> The monitoring report referred to in paragraph 1 letter d shall in particular contain information on the development of carbon emissions resulting from electricity production and a description of the measures and investments implemented. The FOEN specifies the form of the report.
 
-###### Art. 98c[^301] Periodicity of refunds for CHP plant operators that are neither participating in the ETS nor subject to a reduction obligation[^302]
+###### Art. 98c[^302] Periodicity of refunds for CHP plant operators that are neither participating in the ETS nor subject to a reduction obligation[^303]
 
 <sup>1</sup> Applications for a refund in accordance with Article 98*b*shall be submitted for a period of 12 months and apply to fuels consumed in the previous year or in the financial year that ended in the previous year.
 
@@ -1639,7 +1639,7 @@ CHP plant operators that are neither participating in the ETS nor subject to a r
 
 <sup>1</sup> Any person who has paid a levy on thermal fuels that were not used as a source of energy and wants to apply for a refund must prove the quantity that was not used as a source of energy. To this end, records (consumption control) must be maintained for the input, output and consumption of the thermal fuels as well as for warehouse stocks.
 
-<sup>1bis</sup> The FOCBS may the refund the levy for thermal fuels not used as a source of energy based on the purchased quantity, provided the applicant’s operating conditions leave no doubt that the use was not related to energy production and the applicant provides the FOCBS with binding confirmation that using the thermal fuels was not related to energy production.[^303]
+<sup>1bis</sup> The FOCBS may the refund the levy for thermal fuels not used as a source of energy based on the purchased quantity, provided the applicant’s operating conditions leave no doubt that the use was not related to energy production and the applicant provides the FOCBS with binding confirmation that using the thermal fuels was not related to energy production.[^304]
 
 <sup>2</sup> The refund application must be submitted to the FOCBS in the prescribed form.
 
@@ -1651,7 +1651,7 @@ It must contain information about:
 - b. the quantity and type of thermal fuels that were not used as a source of energy;
 - c. the applicable rate of the CO<sub>2</sub> levy.
 
-<sup>4</sup> The FOCBS may request additional evidence if required for the refund. Invoices for the CO<sub>2</sub> levy paid must be produced if it so requests.[^304]
+<sup>4</sup> The FOCBS may request additional evidence if required for the refund. Invoices for the CO<sub>2</sub> levy paid must be produced if it so requests.[^305]
 
 ###### Art. 100 Periodicity of the refund for fuels not used as a source of energy
 
@@ -1665,7 +1665,7 @@ It must contain information about:
 
 All documents relevant to the refund are to be retained for five years and submitted to the FOCBS if requested.
 
-###### Art. 102[^305] Minimum refund amount
+###### Art. 102[^306] Minimum refund amount
 
 Refund amounts of less than 100 francs per request will not be paid out.
 
@@ -1675,36 +1675,36 @@ If an installation operator or person referred to in Article 96 violates the obl
 
 # Chapter 9 Use of the Revenues from the CO<sub>2</sub>Levy
 
-## Section 1[^306] Global Financial Assistance for the long-term Reduction of CO<sub>2</sub> Emissions from Buildings
+## Section 1[^307] Global Financial Assistance for the long-term Reduction of Carbon Emissions from Buildings
 
 ###### Art. 104 Eligibility for global financial assistance
 
 <sup>1</sup>
 
-The Confederation shall grant the cantons global financial assistance in accordance with Article 34 paragraph 1 of the CO<sub>2</sub> Act for the promotion of measures for the long-term reduction of CO<sub>2</sub> emissions from buildings, including a reduction in power consumption in the winter period if:
+The Confederation shall grant the cantons global financial assistance in accordance with Article 34 paragraph 1 of the CO<sub>2</sub> Act for the promotion of measures for the long-term reduction of carbon emissions from buildings, including a reduction in power consumption in the winter period if:
 
-- a. the requirements set out in Articles 55–60 of the Energy Ordinance of 1 November 2017[^307] (EnO) are met;
-- b. the measures effectively reduce CO<sub>2</sub> emissions, including reducing power consumption in the winter period; and
+- a. the requirements set out in Articles 55–60 of the Energy Ordinance of 1 November 2017[^308] (EnO) are met;
+- b. the measures effectively reduce carbon emissions, including reducing power consumption in the winter period; and
 - c. the measures are implemented in a harmonised manner throughout the cantons.
 
 <sup>2</sup>
 
 It shall not grant global financial assistance in particular for measures:
 
-- a.[^308] that are implemented in plants whose operator is subject to a reduction obligation under the CO<sub>2</sub> Act or that is participating in the ETS;
+- a.[^309] that are implemented in plants whose operator is subject to a reduction obligation under the CO<sub>2</sub> Act or that is participating in the ETS;
 - b. that are implemented within the framework of agreements with the Confederation in accordance with Article 4 paragraph 3 of the CO<sub>2</sub> Act to achieve the statutory reduction target where no additional emission target is thereby achieved;
 - c. the measures are already supported elsewhere by the Confederation or a private organisation in the climate sector, if no additional emission target is thereby achieved.
 
 ###### Art. 105 Procedure
 
-The procedure is governed by Articles 63, 64 and 67 EnO[^309], whereby:
+The procedure is governed by Articles 63, 64 and 67 EnO[^310], whereby:
 
 - a. the canton applying for global financial assistance must additionally declare its willingness to implement a programme with measures in accordance with Article 104;
 - b. the SFOE forwards the application to the FOEN for information.
 
 ###### Art. 106 Use of funds
 
-The canton must use at least 80 per cent the funds resulting from the Confederation’s global financial assistance and the loans provided by the canton for the relevant programme for energy and waste heat measures in accordance with Article 50 EnA[^310].
+The canton must use at least 80 per cent the funds resulting from the Confederation’s global financial assistance and the loans provided by the canton for the relevant programme for energy and waste heat measures in accordance with Article 50 EnA[^311].
 
 ###### Art. 107 Payment of global financial assistance
 
@@ -1712,19 +1712,19 @@ Global financial assistance is paid annually to the cantons.
 
 ###### Art. 108 Implementation costs
 
-<sup>1</sup> In return for implementing the measures, the canton is paid a lump sum from the funds made available for the long-term reduction the CO<sub>2</sub> emissions from buildings in accordance with Article 34 paragraph 1 of the CO<sub>2</sub> Act and in the form of global financial assistance. The lump sum amounts to five per cent of the allocated promotional contributions credited as the federal share of the subsidy.
+<sup>1</sup> In return for implementing the measures, the canton is paid a lump sum from the funds made available for the long-term reduction the carbon emissions from buildings in accordance with Article 34 paragraph 1 of the CO<sub>2</sub> Act and in the form of global financial assistance. The lump sum amounts to five per cent of the allocated promotional contributions credited as the federal share of the subsidy.
 
 <sup>2</sup> Out of the same funds, the SFOE is paid a maximum of one million francs per year for programme communication.
 
 ###### Art. 109 Communication
 
-<sup>1</sup> The SFOE is responsible for the nationwide communication of the programme to reduce CO<sub>2</sub> emissions from buildings. It also lays down basic principles to ensure uniform communication across cantons.
+<sup>1</sup> The SFOE is responsible for the nationwide communication of the programme to reduce carbon emissions from buildings. It also lays down basic principles to ensure uniform communication across cantons.
 
 <sup>2</sup> The cantons shall publicise the funding programme and draw appropriate attention to the fact that part of the funding comes from the proceeds of the CO<sub>2</sub> levy.
 
 ###### Art. 110 Reporting
 
-<sup>1</sup> Reporting is based on Article 59 EnO[^311].
+<sup>1</sup> Reporting is based on Article 59 EnO[^312].
 
 <sup>2</sup> The report must provide adequate information on the emission reductions expected and achieved with the funding programme, in addition to the information in accordance with Article 59 paragraph 3 EnO per project funded and broken down by the individual measures.
 
@@ -1732,25 +1732,25 @@ Global financial assistance is paid annually to the cantons.
 
 ###### Art. 111 Control
 
-Control of the correct use of the global financial assistance is governed by Article 60 EnO[^312].
+Control of the correct use of the global financial assistance is governed by Article 60 EnO[^313].
 
 ###### Art. 111a
 
 Repealed
 
-## Section 1a Support for Projects for the Direct Use of Geothermal Energy for the Provision of Heat[^313]
+## Section 1a Support for Projects for the Direct Use of Geothermal Energy for the Provision of Heat[^314]
 
-###### Art. 112[^314] Projects eligible for assistance
+###### Art. 112[^315] Projects eligible for assistance
 
 <sup>1</sup> For projects involving the direct use of geothermal energy to provide heat (Art. 34 para. 2 CO<sub>2</sub> Act), assistance may be granted for prospecting and developing geothermal reservoirs if the projects meet the requirements of Annex 12.
 
 <sup>2</sup> Assistance shall not exceed 60 per cent of the eligible investment costs of the project as set out in Annex 12.
 
-###### Art. 113[^315] Application
+###### Art. 113[^316] Application
 
 <sup>1</sup> Applications for financial assistance must be submitted the SFOE.
 
-<sup>2</sup> Applications for support for prospecting must meet the requirements of Annex 12 number 3.1, and applications for support for developing must meet the requirements of Annex 12 numbers 4.1 and 4.2. The applications must include evidence that the applications for the authorisations and licences required for the project have been submitted in full to the competent authorities and that the financing of the project has been secured.[^316]
+<sup>2</sup> Applications for support for prospecting must meet the requirements of Annex 12 number 3.1, and applications for support for developing must meet the requirements of Annex 12 numbers 4.1 and 4.2. The applications must include evidence that the applications for the authorisations and licences required for the project have been submitted in full to the competent authorities and that the financing of the project has been secured.[^317]
 
 <sup>3</sup> The SFOE will consult a panel of up to six experts, independent of the project, to examine applications. In addition, the canton concerned may appoint a representative to the expert panel.
 
@@ -1758,15 +1758,15 @@ Repealed
 
 <sup>5</sup> If the conditions for granting financial assistance are met, the Confederation shall conclude an administrative contract with the applicant. In particular, it shall specify the conditions for reclaiming the financial assistance in accordance with Article 113*b*.
 
-###### Art. 113a[^317] Order of consideration
+###### Art. 113a[^318] Order of consideration
 
 <sup>1</sup> If no funds or insufficient funds are available for a project, the SFOE shall place the project on a waiting list unless it clearly does not meet the eligibility criteria. The SFOE shall inform the applicant accordingly.
 
 <sup>2</sup> When funds are again available, the SFOE shall take the most advanced projects into account. If several projects are equally advanced, the project for which the application was submitted in full earliest will be considered.
 
-###### Art. 113b[^318] Reclaiming financial assistance
+###### Art. 113b[^319] Reclaiming financial assistance
 
-<sup>1</sup> Articles 28–30 of the Subsidies Act of 5 October 1990[^319] (SubA) apply mutatis mutandis to reclaiming financial assistance. Financial assistance can also be reclaimed if the operations of the plant generate profits that subsequently make the financial assistance appear unnecessary.
+<sup>1</sup> Articles 28–30 of the Subsidies Act of 5 October 1990[^320] (SubA) apply mutatis mutandis to reclaiming financial assistance. Financial assistance can also be reclaimed if the operations of the plant generate profits that subsequently make the financial assistance appear unnecessary.
 
 <sup>2</sup> If the project is used for other purposes and a profit is made, the SFOE may demand a pro rata or full repayment of the financial assistance paid out.
 
@@ -1790,7 +1790,7 @@ The Confederation guarantees loans for equipment and processes in accordance wit
 - b. the borrower can credibly demonstrate creditworthiness; and
 - c. the lender takes the guarantee into account in determining the interest on the loan.
 
-<sup>2</sup> It only guarantees loans granted by a bank in accordance with the Federal Act of 8 November 1934[^320] on Banks and Savings Banks or another appropriate lender.
+<sup>2</sup> It only guarantees loans granted by a bank in accordance with the Federal Act of 8 November 1934[^321] on Banks and Savings Banks or another appropriate lender.
 
 <sup>3</sup> The guarantee may secure all or part of the loan but may not exceed three million francs.
 
@@ -1809,7 +1809,7 @@ The application for granting the guarantee must include:
 
 <sup>3</sup> The FOEN may request additional information if it is required for assessing the application.
 
-<sup>4</sup> It may require collateral to secure the guarantee in well-founded cases.[^321]
+<sup>4</sup> It may require collateral to secure the guarantee in well-founded cases.[^322]
 
 ###### Art. 116 Notification obligation and reporting
 
@@ -1822,15 +1822,15 @@ A borrower who has received a loan guarantee must inform the FOEN without delay 
 
 <sup>2</sup>
 
-It must submit a report every quarter to the FOEN on:[^322]
+It must submit a report every quarter to the FOEN on:[^323]
 
 - a. the status of the guaranteed loans;
-- b.[^323] the course of business and its expected development; and
-- c.[^324] the liquidity and financial structure.
+- b.[^324] the course of business and its expected development; and
+- c.[^325] the liquidity and financial structure.
 
-<sup>3</sup> It provides the business report, balance sheet and statement of financial performance to the FOEN annually. These must be submitted no later than three months following their completion.[^325]
+<sup>3</sup> It provides the business report, balance sheet and statement of financial performance to the FOEN annually. These must be submitted no later than three months following their completion.[^326]
 
-###### Art. 117[^326] Implementation
+###### Art. 117[^327] Implementation
 
 <sup>1</sup> DETEC appoints a steering committee to administer the technology fund and by means of an administrative contract, a guarantee committee and an administrative office. It determines the principles for awarding guarantees and for the organisation.
 
@@ -1840,7 +1840,7 @@ It must submit a report every quarter to the FOEN on:[^322]
 
 <sup>4</sup> The administrative office manages the technology fund’s operations. It is responsible in particular for the assessment of guarantee requests, administration of the guarantees and the processing of guarantee cases as well as control of the reporting under Article 116. It submits a report on the technology fund’s activities and financial situation to the steering committee.
 
-<sup>5</sup> The administrative office invoices guarantee holders for fees for the evaluation of guarantee requests and carrying out controls on guarantee holders for the term of the guarantee. The fee for the evaluation of the guarantee request is calculated using a flat rate and is based on number 9 of the Annex to the Ordinance on the Fees charged by the Federal Office for the Environment of 3 June 2005[^327] (FeeO-FOEN). The annual guarantee fee is calculated according to costs (Art. 4 FeeO-FOEN); it amounts to no more than 0.9 per cent of the guarantee amount per year.[^328]
+<sup>5</sup> The administrative office invoices guarantee holders for fees for the evaluation of guarantee requests and carrying out controls on guarantee holders for the term of the guarantee. The fee for the evaluation of the guarantee request is calculated using a flat rate and is based on number 9 of the Annex to the Ordinance on the Fees charged by the Federal Office for the Environment of 3 June 2005[^328] (FeeO-FOEN). The annual guarantee fee is calculated according to costs (Art. 4 FeeO-FOEN); it amounts to no more than 0.9 per cent of the guarantee amount per year.[^329]
 
 ###### Art. 118 Financing
 
@@ -1854,20 +1854,20 @@ It must submit a report every quarter to the FOEN on:[^322]
 
 ###### Art. 119 Portion of the revenue for the public
 
-<sup>1</sup> The portion of the levy revenue for the public includes the portion of the collection year’s estimated annual revenue for the public and the difference from the amount estimated two years earlier and the public’s share of the funds not used two years earlier in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act.[^329]
+<sup>1</sup> The portion of the levy revenue for the public includes the portion of the collection year’s estimated annual revenue for the public and the difference from the amount estimated two years earlier and the public’s share of the funds not used two years earlier in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act.[^330]
 
 <sup>2</sup> The estimated annual revenue equals the anticipated receipts plus positive or minus negative interest as of 31 December.
 
 ###### Art. 120 Distribution
 
-<sup>1</sup> The portion of the revenue for the public is distributed by insurers in each collection year on behalf of, and under the supervision of, the FOEN. The difference between estimated and actual annual revenues and the public’s share of the unused funds in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act are balanced in the distribution two years later.[^330]
+<sup>1</sup> The portion of the revenue for the public is distributed by insurers in each collection year on behalf of, and under the supervision of, the FOEN. The difference between estimated and actual annual revenues and the public’s share of the unused funds in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act are balanced in the distribution two years later.[^331]
 
 <sup>2</sup>
 
 The following are deemed insurers:
 
-- a. providers of mandatory health insurance under the Federal Act of 18 March 1994[^331] on Health Insurance (HInsA);
-- b. providers of military insurance under the Federal Act of 19 June 1992[^332] on Military Insurance (MilIA).
+- a. providers of mandatory health insurance under the Federal Act of 18 March 1994[^332] on Health Insurance (HInsA);
+- b. providers of military insurance under the Federal Act of 19 June 1992[^333] on Military Insurance (MilIA).
 
 <sup>3</sup>
 
@@ -1897,31 +1897,31 @@ Each insurer shall notify the Federal Office of Public Health (FOPH) by 20 March
 - a. the number of persons it has insured who, as of 1 January of the collection year, meet the requirements of Article 120 paragraph 3;
 - b. the sum of its actual distributions in the previous year.
 
-<sup>2</sup> Insurers shall inform the insured persons regarding the amounts to be distributed when they inform them of new premiums for the collection year. In addition they must provide the insured persons with a factsheet prepared by the FOEN on the procedure for redistribution.[^333]
+<sup>2</sup> Insurers shall inform the insured persons regarding the amounts to be distributed when they inform them of new premiums for the collection year. In addition they must provide the insured persons with a factsheet prepared by the FOEN on the procedure for redistribution.[^334]
 
 ###### Art. 123 Offsetting the insurers
 
-For the expenses for implementation of this Ordinance as well as the Ordinance of 12 November 1997[^334] on the Incentive Tax on Volatile Organic Compounds, insurers shall be compensated a total of 30 cents per insured person who, as of 1 January of the collection year, meets the requirements of Article 120 paragraph 3.
+For the expenses for implementation of this Ordinance as well as the Ordinance of 12 November 1997[^335] on the Incentive Tax on Volatile Organic Compounds, insurers shall be compensated a total of 30 cents per insured person who, as of 1 January of the collection year, meets the requirements of Article 120 paragraph 3.
 
 ## Section 4 Distribution to the Private Sector
 
 ###### Art. 124 Portion of the revenue for the business community
 
-<sup>1</sup> The portion of the levy revenue for the business community (portion of the revenue for the business community) includes the portion of the collection year’s estimated annual revenue for the business community and the difference from the amount estimated two years earlier and the amount of unused funds in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act minus the public’s share of the funds not used two years earlier in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act.[^335]
+<sup>1</sup> The portion of the levy revenue for the business community (portion of the revenue for the business community) includes the portion of the collection year’s estimated annual revenue for the business community and the difference from the amount estimated two years earlier and the amount of unused funds in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act minus the public’s share of the funds not used two years earlier in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act.[^336]
 
 <sup>2</sup> The estimated annual revenue equals the anticipated receipts plus positive or minus negative interest as of 31 December.
 
 ###### Art. 125 Distribution
 
-<sup>1</sup> The portion of the revenue for the business community is distributed to employers in accordance with the directives of the Federal Social Insurance Office by the OASI compensation offices (compensation offices) in each collection year on behalf of and under the supervision of the FOEN and with the involvement of the Central Compensation Office. The difference between estimated and actual annual revenues and the public’s share of the unused funds in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act are balanced in the distribution two years later.[^336]
+<sup>1</sup> The portion of the revenue for the business community is distributed to employers in accordance with the directives of the Federal Social Insurance Office by the OASI compensation offices (compensation offices) in each collection year on behalf of and under the supervision of the FOEN and with the involvement of the Central Compensation Office. The difference between estimated and actual annual revenues and the public’s share of the unused funds in accordance with Article 34 paragraph 4 of the CO<sub>2</sub> Act are balanced in the distribution two years later.[^337]
 
-<sup>2</sup> The compensation offices shall distribute the portion of the revenue for the business community by 30 September of the collection year. If justified, these deadlines may be appropriately extended by the FOEN on application.[^337]
+<sup>2</sup> The compensation offices shall distribute the portion of the revenue for the business community by 30 September of the collection year. If justified, these deadlines may be appropriately extended by the FOEN on application.[^338]
 
 <sup>3</sup> They distribute the portion of the revenue for the business community in proportion to the employees’ qualifying salary for OASI two years before the collection year. Salaries subsequently corrected due to employer reviews will not be taken into account.
 
-<sup>4</sup> The compensation offices distribute the portion of the revenue for the business community by offsetting them against employers’ contributions due in the collection year or by a pay-out to employers. Amounts of 50 francs or more that cannot be offset will be paid out. In the event of changes being made, amounts of 50 francs or more will be offset or paid out.[^338]
+<sup>4</sup> The compensation offices distribute the portion of the revenue for the business community by offsetting them against employers’ contributions due in the collection year or by a pay-out to employers. Amounts of 50 francs or more that cannot be offset will be paid out. In the event of changes being made, amounts of 50 francs or more will be offset or paid out.[^339]
 
-<sup>5</sup> The auditors for the compensation offices shall review the distribution of the portion of the revenue for the business community in the final audit and submit a report thereon to the FOEN in accordance with the directives issued by the Federal Social Insurance Office.[^339]
+<sup>5</sup> The auditors for the compensation offices shall review the distribution of the portion of the revenue for the business community in the final audit and submit a report thereon to the FOEN in accordance with the directives issued by the Federal Social Insurance Office.[^340]
 
 ###### Art. 126 Organisation
 
@@ -1939,7 +1939,7 @@ For the expenses for implementation of this Ordinance as well as the Ordinance o
 
 ###### Art. 128 Promotion of basic and advanced training
 
-<sup>1</sup> In cooperation with the cantons and professional organisations in accordance with Article 1 of the Federal Act of 13 December 2002[^340] on Vocational and Professional Education and Training, the FOEN shall promote the basic and advanced training of persons engaged in activities related to the reduction of greenhouse gas emissions or coping with the consequences of increased greenhouse gas concentrations in the atmosphere.
+<sup>1</sup> In cooperation with the cantons and professional organisations in accordance with Article 1 of the Federal Act of 13 December 2002[^341] on Vocational and Professional Education and Training, the FOEN shall promote the basic and advanced training of persons engaged in activities related to the reduction of greenhouse gas emissions or coping with the consequences of increased greenhouse gas concentrations in the atmosphere.
 
 <sup>2</sup> Within the scope of authorised financial assistance, the FOEN shall provide grants to public and private organisations that offer basic and advanced training in the field of climate protection and coping with the consequences of increased greenhouse gas concentrations in the atmosphere.
 
@@ -1955,9 +1955,9 @@ The FOEN informs the public particularly about:
 
 ###### Art. 130 Implementation authorities
 
-<sup>1</sup> The FOEN shall implement this Ordinance. Paragraphs 2–7 and Annex 14 number 2.1 remain reserved.[^341]
+<sup>1</sup> The FOEN shall implement this Ordinance. Paragraphs 2–7 and Annex 14 number 2.1 remain reserved.[^342]
 
-<sup>2</sup> The SFOE shall implement the provisions relating to the reduction of CO<sub>2</sub>emissions from passenger cars, vans and light articulated vehicles. It is supported by the FEDRO.[^342]
+<sup>2</sup> The SFOE shall implement the provisions relating to the reduction of carbon emissions from passenger cars, vans and light articulated vehicles. It is supported by the FEDRO.[^343]
 
 <sup>3</sup> The FOCBS shall implement the provisions relating to the CO<sub>2</sub>levy.
 
@@ -1966,17 +1966,17 @@ The FOEN informs the public particularly about:
 The FOEN shall implement:
 
 - a. in consultation with the SFOE: the provisions on attestations for domestic emission reductions and increasing the carbon sink effect and on the promotion of technologies for the reduction of greenhouse gas emissions;
-- b. in consultation with the SFOE, the State Secretariat for Economic Affairs and the Federal Department of Foreign Affairs: the provisions on the attestations for emission reductions and increasing the carbon sink effect outside Switzerland.[^343]
+- b. in consultation with the SFOE, the State Secretariat for Economic Affairs and the Federal Department of Foreign Affairs: the provisions on the attestations for emission reductions and increasing the carbon sink effect outside Switzerland.[^344]
 
-<sup>4bis</sup> The SFOE shall implement the provisions on global financial assistance with the long-term reduction of CO<sub>2</sub> emissions from buildings and on assistance with the direct use of geothermal energy.[^344]
+<sup>4bis</sup> The SFOE shall implement the provisions on global financial assistance with the long-term reduction of carbon emissions from buildings and on assistance with the direct use of geothermal energy.[^345]
 
 <sup>5</sup> In consultation with the SFOE, the FOEN implements provisions relating to the promotion of basic and advanced training.
 
 <sup>6</sup> The SFOE and private organisations commissioned by the SFOE or the FOEN support the FOEN in implementing the provisions relating to commitments to reduce greenhouse gas emissions.
 
-<sup>7</sup> The Federal Office of Civil Aviation (FOCA) shall support the FOEN in implementing the provisions on emissions trading for aircraft operators.[^345]
+<sup>7</sup> The Federal Office of Civil Aviation (FOCA) shall support the FOEN in implementing the provisions on emissions trading for aircraft operators.[^346]
 
-###### Art. 130a[^346] Information and documentation systems
+###### Art. 130a[^347] Information and documentation systems
 
 - [tab] <sup>1</sup> The following procedures shall be conducted electronically via the FOEN’s information and documentation systems:
 - a. procedures for issuing attestations for emission reductions or increases in the carbon sink effect (Art. 5–11);
@@ -1994,19 +1994,19 @@ The FOEN shall implement:
 Based on the greenhouse gas inventory, it calculates whether the reduction target under Article 3 of the CO<sub>2</sub> Act has been met. The emission allowances surrendered by installation operators participating in the ETS from the European Union are taken into account if:
 
 - a. the emissions of these installations as recorded in the Swiss ETS are higher than the total quantity of Swiss emission allowances for installations in the Swiss ETS; and
-- b. the total emissions of Switzerland exceed the reduction target under Article 3 paragraph 1 of the CO<sub>2</sub> Act.[^347]
+- b. the total emissions of Switzerland exceed the reduction target under Article 3 paragraph 1 of the CO<sub>2</sub> Act.[^348]
 
-<sup>3</sup> These emission allowances are taken into account in the domestic target to the extent of the additional emissions caused in accordance with paragraph 2 after deducting the emission-reduction certificates surrendered. The FOEN discloses this in the reporting on target achievement.[^348]
+<sup>3</sup> These emission allowances are taken into account in the domestic target to the extent of the additional emissions caused in accordance with paragraph 2 after deducting the emission-reduction certificates surrendered. The FOEN discloses this in the reporting on target achievement.[^349]
 
-<sup>4</sup> The total quantity of Swiss emission allowances is calculated as the sum of the available quantity of emission allowances for installations in accordance with Article 18 paragraph 1 of the CO<sub>2</sub> Act and the emission allowances transferred in accordance with Article 48 paragraph 1 of the CO<sub>2</sub> Act minus the cancelled emission allowances in accordance with Article 19 paragraph 5 of the CO<sub>2</sub> Act.[^349]
+<sup>4</sup> The total quantity of Swiss emission allowances is calculated as the sum of the available quantity of emission allowances for installations in accordance with Article 18 paragraph 1 of the CO<sub>2</sub> Act and the emission allowances transferred in accordance with Article 48 paragraph 1 of the CO<sub>2</sub> Act minus the cancelled emission allowances in accordance with Article 19 paragraph 5 of the CO<sub>2</sub> Act.[^350]
 
-###### Art. 132[^350] Compensation for expenses
+###### Art. 132[^351] Compensation for expenses
 
 Compensation for implementation expenses is 1.85 per cent of the receipts received from the CO<sub>2</sub> levy (receipts). If receipts increase, the DETEC appropriately reduces the percentage in consultation with the Federal Department of Finance.
 
 ###### Art. 133 Controls and disclosure obligations
 
-<sup>1</sup> Implementation authorities may at any time carry out controls without prior notification, particularly of ETS participants, installation operators with reduction obligations, CHP plant operators, companies and persons obliged to pay the CO<sub>2</sub> levy and persons that have applied for a refund of the CO<sub>2</sub> levy.[^351]
+<sup>1</sup> Implementation authorities may at any time carry out controls without prior notification, particularly of ETS participants, installation operators with reduction obligations, CHP plant operators, companies and persons obliged to pay the CO<sub>2</sub> levy and persons that have applied for a refund of the CO<sub>2</sub> levy.[^352]
 
 <sup>2</sup>
 
@@ -2021,31 +2021,31 @@ The implementation authorities must on request:
 
 The data collected for implementation of this Ordinance shall be made available to the implementation authorities concerned if required for implementation. In particular:
 
-- a.[^352] FEDRO shall transmit to the SFOE the data required for implementation of Chapter 3 of this Ordinance (Art. 31);
-- b.[^353]
+- a.[^353] FEDRO shall transmit to the SFOE the data required for implementation of Chapter 3 of this Ordinance (Art. 31);
+- b.[^354]
   the FOEN shall transmit to the SFOE the data required for the assessment of:
   - 1. applications for issuing attestations (Art. 7, 12 and 12*a*),
   - 2. applications for the determination of a reduction obligation, and
   - 3. monitoring reports (Art. 9, 52, 72 and 91);
-- c.[^354]
+- c.[^355]
   the FOCBS shall transmit to the FOEN the data required for the assessment of:
   - 1. the fulfilment of an offsetting obligation for motor fuels,
   - 2. monitoring reports (Art. 9, 52, 72 and 91), and
   - 3. applications for issuing attestations (Art. 7, 12 and 12*a*);
-- d.[^355] the FOEN shall transmit to the FOCBS the data required for the refund of the CO<sub>2</sub>levy;
-- e.[^356]
+- d.[^356] the FOEN shall transmit to the FOCBS the data required for the refund of the CO<sub>2</sub>levy;
+- e.[^357]
   the FOCA shall transmit to the FOEN the data required for the assessment of:
   - 1. obligations to participate (Art. 46*d*),
   - 2. monitoring plans (Art. 51), and
   - 3. monitoring reports (Art. 52).
 
-<sup>2</sup> The General Directorate of Customs and the Swiss Organisation for Compulsory Stockpiling of Oil Products (Carbura) may exchange data in order to implement provisions relating to the offsetting CO<sub>2</sub>emissions from motor fuels.[^357]
+<sup>2</sup> The General Directorate of Customs and the Swiss Organisation for Compulsory Stockpiling of Oil Products (Carbura) may exchange data in order to implement provisions relating to the offsetting carbon emissions from motor fuels.[^358]
 
-<sup>3</sup> The FOEN shall pass on personal data that it no longer permanently requires to the Swiss Federal Archives for storage in accordance with the Archiving Act of 26 June 1998.[^358] Data deemed not worthy of archiving by the Swiss Federal Archives is destroyed.[^359]
+<sup>3</sup> The FOEN shall pass on personal data that it no longer permanently requires to the Swiss Federal Archives for storage in accordance with the Archiving Act of 26 June 1998.[^359] Data deemed not worthy of archiving by the Swiss Federal Archives is destroyed.[^360]
 
-###### Art. 134a[^360] Coordination with the European Union
+###### Art. 134a[^361] Coordination with the European Union
 
-The FOEN shall support the European Commission in accordance with Article 11 of the ETS Agreement.[^361] In particular it shall transmit to it the information required for this purpose.
+The FOEN shall support the European Commission in accordance with Article 11 of the ETS Agreement.[^362] In particular it shall transmit to it the information required for this purpose.
 
 ###### Art. 135 Amendments to the Annexes
 
@@ -2053,20 +2053,20 @@ DETEC shall amend:
 
 - a. Annex 2: in accordance with the criteria of Article 6 paragraph 2 of the CO<sub>2</sub>Act;
 - b. Annex 3: in accordance with technical and economic development;
-- b<sup>bis</sup>.[^362] Annex 3*a*: in accordance with technical and economic development;
-- b<sup>ter</sup>.[^363] Annex 3*b*: in accordance with technical and economic development;
-- c.[^364] Annex 4*a* number 2: for determining each year the average unladen weight of passenger cars, vans and light articulated vehicles registered for the first time in the previous calendar year;
-- c<sup>bis</sup>.[^365] Annex 5: for determining each year the amounts in accordance with Article 13 paragraph 1 of the CO<sub>2</sub> Act;
-- c<sup>ter</sup>.[^366] Annex 6: if the installation categories change based on comparable international regulations;
+- b<sup>bis</sup>.[^363] Annex 3*a*: in accordance with technical and economic development;
+- b<sup>ter</sup>.[^364] Annex 3*b*: in accordance with technical and economic development;
+- c.[^365] Annex 4*a* number 2: for determining each year the average unladen weight of passenger cars, vans and light articulated vehicles registered for the first time in the previous calendar year;
+- c<sup>bis</sup>.[^366] Annex 5: for determining each year the amounts in accordance with Article 13 paragraph 1 of the CO<sub>2</sub> Act;
+- c<sup>ter</sup>.[^367] Annex 6: if the installation categories change based on comparable international regulations;
 - d. Annex 7: if additional economic sectors are subject to similar framework conditions;
-- [tab] d<sup>bis</sup>.[^367] Annex 9 numbers 1 and 4: if the Implementing Regulation (EU) 2021/447[^368] is amended or replaced;
-- d<sup>ter</sup>.[^369] Annex 9 number 3: if the Delegated Decision 2019/708/EU[^370] is amended or replaced;
+- [tab] d<sup>bis</sup>.[^368] Annex 9 numbers 1 and 4: if the Implementing Regulation (EU) 2021/447[^369] is amended or replaced;
+- d<sup>ter</sup>.[^370] Annex 9 number 3: if the Delegated Decision 2019/708/EU[^371] is amended or replaced;
 - e. Annex 11: corresponding to increases in the rate of the levy (Art. 94, para. 1);
-- f.[^371] Annex 14: if Ordinance (EC) No 748/2009[^372] changes.
+- f.[^372] Annex 14: if Ordinance (EC) No 748/2009[^373] changes.
 
-###### Art. 135a[^373] Approval of decisions of minor importance
+###### Art. 135a[^374] Approval of decisions of minor importance
 
-DETEC may approve technical and administrative decisions of minor importance of the ETS Agreement’s[^374] Joint Committee.
+DETEC may approve technical and administrative decisions of minor importance of the ETS Agreement’s[^375] Joint Committee.
 
 # Chapter 12 Final Provisions
 
@@ -2076,19 +2076,19 @@ DETEC may approve technical and administrative decisions of minor importance of 
 
 The following ordinances are being repealed:
 
-- 1. CO<sub>2</sub>Crediting Ordinance of 22 June 2005[^375];
-- 2. CO<sub>2</sub>Ordinance of 8 June 2007[^376];
-- 3. DETEC Ordinance of 27 September 2007[^377] on the National Emissions Trading Registry;
-- 4. CO<sub>2</sub>Offsetting Ordinance of 24 November 2010[^378];
-- 5. Ordinance of 16 December 2011[^379] on the Reduction of CO<sub>2</sub>Emissions from Passenger Cars.
+- 1. CO<sub>2</sub>Crediting Ordinance of 22 June 2005[^376];
+- 2. CO<sub>2</sub>Ordinance of 8 June 2007[^377];
+- 3. DETEC Ordinance of 27 September 2007[^378] on the National Emissions Trading Registry;
+- 4. CO<sub>2</sub>Offsetting Ordinance of 24 November 2010[^379];
+- 5. Ordinance of 16 December 2011[^380] on the Reduction of Carbon Emissions from Passenger Cars.
 
 ###### Art. 137 Amendment of current legislation
 
-...[^380]
+...[^381]
 
 ## Section 2 Transitional Provisions
 
-###### Art. 138[^381] Conversion of unused emission allowances
+###### Art. 138[^382] Conversion of unused emission allowances
 
 <sup>1</sup>
 
@@ -2100,19 +2100,19 @@ Emission allowances that have not been used in the years 2008–2012 shall be co
 
 <sup>2</sup> Installation operators with reduction obligations may apply at any time to have their credits converted into attestations in accordance with paragraph 1 letter b.
 
-###### Art. 139 Carry-over of unused emission-reduction certificates from the 2008‑2012 period[^382]
+###### Art. 139 Carry-over of unused emission-reduction certificates from the 2008‑2012 period[^383]
 
-<sup>1</sup> Installation operators participating in the ETS or installation operators with reduction obligations may apply to the FOEN to carry-over a maximum of as many unused emission-reduction certificates from the 2008–2012 period into the 2013–2020 period as it is anticipated they will be permitted to surrender to meet their obligations under this Ordinance.[^383]
+<sup>1</sup> Installation operators participating in the ETS or installation operators with reduction obligations may apply to the FOEN to carry-over a maximum of as many unused emission-reduction certificates from the 2008–2012 period into the 2013–2020 period as it is anticipated they will be permitted to surrender to meet their obligations under this Ordinance.[^384]
 
 <sup>2</sup> Only emission reduction certificates that comply with the requirements of Article 4 may be carried over.
 
 <sup>3</sup> The FOEN determines the total amount that may be carried over on the basis of Switzerland’s international commitments.
 
-<sup>4</sup> Installation operators participating in the ETS and installation operators with reduction obligations are given priority for the carry over.[^384]
+<sup>4</sup> Installation operators participating in the ETS and installation operators with reduction obligations are given priority for the carry over.[^385]
 
-<sup>5</sup> Emission-reduction certificates that have not been carried over can be surrendered towards meeting commitments under this Ordinance by 30 April 2015 if they comply with the requirements of Article 4.[^385]
+<sup>5</sup> Emission-reduction certificates that have not been carried over can be surrendered towards meeting commitments under this Ordinance by 30 April 2015 if they comply with the requirements of Article 4.[^386]
 
-<sup>6</sup> Emission-reduction certificates that have not been carried over will be cancelled by the FOEN after 30 April 2015.[^386]
+<sup>6</sup> Emission-reduction certificates that have not been carried over will be cancelled by the FOEN after 30 April 2015.[^387]
 
 ###### Art. 140 Attestations for domestic emission-reduction projects
 
@@ -2120,9 +2120,9 @@ Emission allowances that have not been used in the years 2008–2012 shall be co
 
 <sup>2</sup> Emission reductions achieved from projects in accordance with paragraph 1 before 1 January 2013 and confirmed by the FOEN are eligible for application by 31 December 2014 for attestations for emission reductions under this Ordinance.
 
-###### Art. 141 Calculation of CO<sub>2</sub>emissions from passenger cars
+###### Art. 141 Calculation of carbon emissions from passenger cars
 
-To calculate decisive CO<sub>2</sub>emissions from large-scale importers, passenger cars with CO<sub>2</sub>emissions of less than 50 g CO<sub>2</sub>/km will be taken into account as follows:
+To calculate decisive carbon emissions from large-scale importers, passenger cars with carbon emissions of less than 50 g CO<sub>2</sub>/km will be taken into account as follows:
 
 - a. 2013: 3.5 times;
 - b. 2014: 2.5 times;
@@ -2136,11 +2136,11 @@ To calculate decisive CO<sub>2</sub>emissions from large-scale importers, passen
 
 <sup>3</sup> Installation operators participating in the ETS that wish to be exempted from the obligation to participate in the ETS starting in 2013 must submit an application to do so by 1 June 2013.
 
-###### Art. 142a[^387] Deadline for giving notice of a registered office or domicile for personal accounts
+###### Art. 142a[^388] Deadline for giving notice of a registered office or domicile for personal accounts
 
 Holders of personal accounts with a registered office or domicile outside of Switzerland or the EEA must designate a registered office or domicile in Switzerland or in the EEA within 12 months of the amendment of 13 November 2019 coming into force. After this deadline has expired, the FOEN may close the accounts concerned in accordance with Article 64.
 
-###### Art. 143[^388]
+###### Art. 143[^389]
 
 ###### Art. 144 Commitment to reduce greenhouse gas emissions
 
@@ -2148,7 +2148,7 @@ Holders of personal accounts with a registered office or domicile outside of Swi
 
 <sup>2</sup> To assess whether the commitment has been met and to assess penalties for a possible failure to meet the commitment in the 2008–2012 period, the previous legislation applies.
 
-###### Art. 145[^389]
+###### Art. 145[^390]
 
 ###### Art. 146 Refund of the CO<sub>2</sub>levy
 
@@ -2161,7 +2161,7 @@ The FOCBS may on request provisionally refund the CO<sub>2</sub>levy if the inst
 
 <sup>2</sup> If an installation operator fails to fulfil the requirements for participation in the ETS or if its application for a determination of its reduction obligation is rejected, then it must fully repay the refunded amounts with interest.
 
-## Section 2a[^390] Transitional Provisions to the Amendment of 8 October 2014
+## Section 2a[^391] Transitional Provisions to the Amendment of 8 October 2014
 
 ###### Art. 146a Attestations for domestic emission reductions
 
@@ -2173,14 +2173,14 @@ The FOEN must transfer attestations for domestic emission reductions that have b
 
 Emission-reduction certificates under Article 60 paragraph 3 that are entered into the Emissions Trading Registry before the amendment of 8 October 2014 comes into force must no later than 30 April 2015:
 
-- a. be transferred into the emissions trading registry of another contractual party under Annex B of the Kyoto Protocol of 11 December 1997[^391]; or
+- a. be transferred into the emissions trading registry of another contractual party under Annex B of the Kyoto Protocol of 11 December 1997[^392]; or
 - b. be voluntarily cancelled under the rules of the Kyoto Protocol.
 
 <sup>2</sup> Emission-reduction certificates under Article 60 paragraph 3 that expire before 30 April 2015 may be replaced with the corresponding number of emission-reduction certificates that may be counted in accordance with Article 4 under the rules of the Kyoto Protocol.
 
 <sup>3</sup> Expired emission-reduction certificates will be cancelled.
 
-## Section 2b[^392] Transitional Provisions[^393]
+## Section 2b[^393] Transitional Provisions[^394]
 
 ###### Art. 146c
 
@@ -2188,15 +2188,15 @@ Emission-reduction certificates under Article 60 paragraph 3 that are entered in
 
 <sup>2</sup> Unused funds from programme agreements entered into before the Amendment of 22 June 2016 comes into force shall be returned by the canton to the Confederation within three years at the latest of the expiry of the programme agreement.
 
-###### Art. 146d[^394]
+###### Art. 146d[^395]
 
 The provisions of Chapter 3, insofar as they concern vans and light articulated vehicles, apply from the reference year 2020.
 
-###### Art. 146e[^395]
+###### Art. 146e[^396]
 
 When Article 37 is applied for the first time, the final accounts shall also include the funds from the sanctions imposed under the Article 13 of the CO<sub>2</sub> Act up to the date on which this Ordinance comes into force.
 
-## Section 2c[^396] Transitional provisions to the Amendment of 25 November 2020
+## Section 2c[^397] Transitional provisions to the Amendment of 25 November 2020
 
 ###### Art. 146f Credits
 
@@ -2250,19 +2250,19 @@ The following operators must repay provisionally refunded amounts, including int
 
 <sup>2</sup> The FOEN shall adjust the emissions target under Article 67 and the measures target under Article 68 for 2020 in the event of the operator failing to maintain the reduction course only as a result of the procurement of heating or cooling from a third party or of the closure of an installation.
 
-## Section 2d[^397] Transitional Provisions to the Amendment of 24 November 2021
+## Section 2d[^398] Transitional Provisions to the Amendment of 24 November 2021
 
 ###### Art. 146k
 
 The FOEN may postpone the deadline under Article 55 paragraph 3 for the surrender of 2021 emission allowances to a date after 30 April 2022 if the calculation of the quantity of emission allowances to be allocated free of charge is delayed.
 
-## Section 2e[^398] Transitional Provisions to the Amendment of 4 May 2022
+## Section 2e[^399] Transitional Provisions to the Amendment of 4 May 2022
 
 ###### Art. 146l Counting emission reductions for projects outside Switzerland up to 2021
 
 Emission reductions achieved outside Switzerland up to 2021 may be counted if:
 
-- a. they are attested to by an emission-reduction certificate under the United Nations Framework Convention on Climate Change (UNFCCC) of 9 May 1992[^399]; and
+- a. they are attested to by an emission-reduction certificate under the United Nations Framework Convention on Climate Change (UNFCCC) of 9 May 1992[^400]; and
 - b. Annex 2 does not preclude their being counted.
 
 ###### Art. 146m Start of implementation for projects and programmes outside Switzerland or to increase the carbon sink effect in Switzerland
@@ -2307,36 +2307,36 @@ Installation operators that extend their reduction obligation in accordance with
 
 <sup>2</sup> The FOEN shall adjust the emissions target in accordance with Article 67 and the measures target in accordance with Article 68 for 2021 in the event of a failure to maintain the reduction course only if it is due to the procurement of heating or cooling from a third party or the closure of an installation.
 
-###### Art. 146s[^400]
+###### Art. 146s[^401]
 
 ###### Art. 146t Counting emission allowances
 
 An installation operator that fails to achieve its emissions or measures target and has not been issued with any attestations in accordance with Article 12 may count emission allowances amounting to 4.5 per cent of the greenhouse gas emissions in the 2022–2024 period towards meeting its reduction obligation for the 2022–2024 period.
 
-###### Art. 146u[^401] Adjustment of the emission and measures target for the 2022 to 2024 period
+###### Art. 146u[^402] Adjustment of the emission and measures target for the 2022 to 2024 period
 
 The FOEN shall adjust the emissions target in accordance with Article 67 and the measures target in accordance with Article 68 for the period from 2022 to 2024 in the event of a failure to maintain the reduction course only if it is due to the procurement of heating or cooling from a third party or the closure of an installation.
 
-###### Art. 146v[^402] Disregard of CO<sub>2</sub> emissions on changing the energy source
+###### Art. 146v[^403] Disregard of carbon emissions on changing the energy source
 
-<sup>1</sup> CO<sub>2</sub> emissions caused by a change of energy source recommended by the Federal Department for Economic Affairs, Education and Research and DETEC or ordered by the Federal Council shall on request be disregarded when assessing whether or not the reduction obligation has been met in the period from 2022 to 2024.
+<sup>1</sup> Carbon emissions caused by a change of energy source recommended by the Federal Department for Economic Affairs, Education and Research and DETEC or ordered by the Federal Council shall on request be disregarded when assessing whether or not the reduction obligation has been met in the period from 2022 to 2024.
 
 <sup>2</sup>
 
-The request to disregard CO<sub>2</sub> emissions in accordance with paragraph 1 must be submitted to the FOEN for each year by 31 May of the following year in the form specified. It must contain the following information in particular:
+The request to disregard carbon emissions in accordance with paragraph 1 must be submitted to the FOEN for each year by 31 May of the following year in the form specified. It must contain the following information in particular:
 
 - a. the type and volume of the energy source now being used following the change in energy source;
 - b. the type and volume of the energy source replaced following the change in energy source;
-- c. the quantity of additional CO<sub>2</sub> emissions caused by the change in energy source;
+- c. the quantity of additional carbon emissions caused by the change in energy source;
 - d. the duration of the change in energy source.
 
-<sup>3</sup> The FOEN may publish the quantity of CO<sub>2</sub> emissions related to the change in energy source.
+<sup>3</sup> The FOEN may publish the quantity of carbon emissions related to the change in energy source.
 
-## Section 2f[^403] Transitional Provision to the Amendment of 25 January 2023
+## Section 2f[^404] Transitional Provision to the Amendment of 25 January 2023
 
 ###### Art. 146w
 
-Emissions caused by a reserve call for electricity production under the Winter Reserve Ordinance of 25 January 2023[^404] shall not be taken into account before 2024 when assessing whether or not the reduction obligation has been met.
+Emissions caused by a reserve call for electricity production under the Winter Reserve Ordinance of 25 January 2023[^405] shall not be taken into account before 2024 when assessing whether or not the reduction obligation has been met.
 
 ## Section 3 Commencement
 
@@ -2355,7 +2355,7 @@ Annex 1
 | Carbon dioxide | CO<sub>2</sub> | 1 |
 | Methane | CH<sub>4</sub> | 25 |
 | Nitrous oxide | N<sub>2</sub>O | 298 |
-| Hydrofluorocarbons (HFCs) |  |  |
+| Partially halogenated hydrofluorocarbons (HFCs) |  |  |
 | – HFC-23 | CHF<sub>3</sub> | 14 800 |
 | – HFC-32 | CH<sub>2</sub>F<sub>2</sub> | 675 |
 | – HFC-41 | CH<sub>3</sub>F | 92 |
@@ -2396,7 +2396,7 @@ Annex 2
 1. The following emission reduction certificates are not taken into account:
 
 - a. certificates for emission reductions that were not achieved in one of the least developed countries (Least Developed Countries, LDC) on the list of the United Nations;
-- b. certificates for emission reductions that were achieved from projects for biological CO<sub>2</sub> sequestration or geological CO<sub>2</sub> capture and CO<sub>2</sub> sequestration;
+- b. certificates for emission reductions that were achieved from projects for biological carbon sequestration or geological carbon capture and sequestration;
 - c. certificates for emission reductions that were achieved through using hydro power plants with an installed production capacity of over 20 MW;
 - d. other certificates for emission reductions that were not achieved through using renewable energy, the end user’s improved energy efficiency, methane flaring and avoidance of methane emissions at landfills, municipal waste recycling or waste incineration plants, recycling of agricultural waste, waste water treatment or through composting;
 - e. already used emission reduction certificates;
@@ -2410,7 +2410,7 @@ Annex 2
 
 3. Number 1 letter a does not apply to:
 
-- a. emission reduction certificates from projects that have been registered before 1 January 2013 in accordance with Article 12 of the Kyoto Protocol of 11 December 1997[^405];
+- a. emission reduction certificates from projects that have been registered before 1 January 2013 in accordance with Article 12 of the Kyoto Protocol of 11 December 1997[^406];
 - b. emission reduction certificates for emission reductions achieved before 1 January 2013 from projects in accordance with Article 6 of the Kyoto Protocol of 11 December 1997.
 
 Annex 2a
@@ -2445,19 +2445,19 @@ No attestations are issued for a domestic emission-reduction project or programm
 
 - a. using nuclear energy;
 - b. research and development or information and consultation;
-- c. using biogenic thermal and motor fuels that do not meet the ecological and social requirements of Article 12*b* of the Mineral Oil Tax Act of 21 June 1996[^406] and associated implementing regulations;
+- c. using biogenic thermal and motor fuels that do not meet the ecological and social requirements of Article 12*b* of the Mineral Oil Tax Act of 21 June 1996[^407] and associated implementing regulations;
 - d. replacing fossil energy sources with fossil energy sources (e.g. in boilers, vehicles and hybrid vehicles);
 - e.
   using hydrogen, with the exception of using:
-  - 1. hydrogen from biomass or other renewable energy sources as a biogenic fuel (Art. 19*a* let. f Mineral Oil Tax Ordinance of 20 Nov. 1996[^407]) that meets the requirements of Article 12*b* of the Mineral Oil Tax Act of 21 June 1996[^408], or
+  - 1. hydrogen from biomass or other renewable energy sources as a biogenic fuel (Art. 19*a* let. f Mineral Oil Tax Ordinance of 20 Nov. 1996[^408]) that meets the requirements of Article 12*b* of the Mineral Oil Tax Act of 21 June 1996[^409], or
   - 2. hydrogen from biomass or other renewable energy sources that meets the requirements of Article 12*b* of the Mineral Oil Tax Act but is not used as fuel;
 - f. using electricity as a fuel substitute for process heating, with the exception of its use in heat pumps;
 - g. under-use or avoiding use;
 - h.
   using vegetable carbon, with the exception of using:
-  - 1. fertiliser if less than eight tonnes per hectare is used in each crediting period provided the vegetable carbon used meets the requirements of the Fertiliser Ordinance of 10 January 2001[^409], or
+  - 1. fertiliser if less than eight tonnes per hectare is used in each crediting period provided the vegetable carbon used meets the requirements of the Fertiliser Ordinance of 10 January 2001[^410], or
   - 2. construction material;
-- i. using ad- and absorption technologies to produce cold or heat, with the exception of the decentralised use of sufficiently available waste heat in accordance with Article 2 letter e of the Energy Promotion Ordinance of 1 November 2017[^410].
+- i. using ad- and absorption technologies to produce cold or heat, with the exception of the decentralised use of sufficiently available waste heat in accordance with Article 2 letter e of the Energy Promotion Ordinance of 1 November 2017[^411].
 
 Annex 3a
 
@@ -2604,7 +2604,7 @@ When measuring the heat supplied (W<sub>new,1,y</sub>) (W<sub>existing,l,y</sub>
 - b. a heat meter must be used as the data source;
 - c. the measurement must be recorded in kilowatt hours (kWh) or megawatt hours (MWh);
 - d. the measurement must be made continuously;
-- e. quality assurance must meet the requirements of the Measuring Instruments Ordinance of 15 February 2006[^411] (MIO) and the related implementing provisions issued by the Federal Department of Justice and Police (FDJP); and
+- e. quality assurance must meet the requirements of the Measuring Instruments Ordinance of 15 February 2006[^412] (MIO) and the related implementing provisions issued by the Federal Department of Justice and Police (FDJP); and
 - f. the point of transfer to the heat consumer must be used as the measuring point.
 
 ### 4.3 Age of the centralised fossil heat source to be replaced
@@ -2651,9 +2651,9 @@ When measuring electrical energy (M<sub>el,y</sub>), all the following requireme
 
 Annex 3b
 
-(Art. 6 para. 3[^412])
+(Art. 6 para. 3[^413])
 
-# Requirements for calculating the reduction in methane and for the monitoring concept for landfill gas projects and programmes
+# Requirements for calculating the reduction in emissions and for the monitoring concept for landfill gas projects and programmes
 
 ## 1 Scope of application
 
@@ -2818,9 +2818,9 @@ Annex 4
 
 (Art. 25 para. 2)
 
-# Calculation of CO<sub>2</sub>emissions from vehicles lacking the information listed in Article 25 paragraph 2
+# Calculation of carbon emissions from vehicles lacking the information listed in Article 25 paragraph 2
 
-## 1 Calculation of CO<sub>2</sub> emissions from cars
+## 1 Calculation of carbon emissions from cars
 
 - 1.1
   Petrol engine and manual transmission:
@@ -2843,13 +2843,13 @@ Annex 4
 - 1.7
   Plug-in-Hybrid-electrical-drive system:
   - [tab] CO<sub>2</sub> = 0,027 m + 3,730
-- 1.8. The CO<sub>2</sub> emissions of cars with internal combustion engines that are powered neither by petrol nor diesel are calculated using the corresponding equations for petrol-powered vehicles, depending on the transmission system used.
-- 1.9 In the case of cars driven solely by electricity and cars with a fuel-cell drive system, a CO2 emission value of 0 g/km applies.
-- CO<sub>2</sub>: CO<sub>2</sub>emissions (combined) in g/km
+- 1.8. The carbon emissions of cars with internal combustion engines that are powered neither by petrol nor diesel are calculated using the corresponding equations for petrol-powered vehicles, depending on the transmission system used.
+- 1.9 In the case of cars driven solely by electricity and cars with a fuel-cell drive system, a carbon emission value of 0 g/km applies.
+- CO<sub>2</sub>: carbon emissions (combined) in g/km
 - m: unladen weight of the vehicle in kg
 - p: maximum engine power in kW
 
-## 2 Calculation of the CO<sub>2</sub> emissions of vans and light articulated vehicles
+## 2 Calculation of the carbon emissions of vans and light articulated vehicles
 
 - 2.1
   Diesel engine and manual transmission:
@@ -2857,14 +2857,14 @@ Annex 4
 - 2.2
   Diesel engine and automatic transmission:
   - [tab] CO<sub>2</sub> = 0,108 m – 11,462
-  - CO<sub>2</sub>: CO<sub>2</sub> emissions (combined) in g/km
+  - CO<sub>2</sub>: carbon emissions (combined) in g/km
   - m: unladen weight of the vehicle in kg
   - p: maximum engine power in kW
-- 2.3 The CO<sub>2</sub> emissions of vans and light articulated vehicles not covered by numbers 2.1 or 2.2 are calculated using the corresponding equations for cars in accordance with Number 1.
+- 2.3 The carbon emissions of vans and light articulated vehicles not covered by numbers 2.1 or 2.2 are calculated using the corresponding equations for cars in accordance with Number 1.
 
-## 3 Rounding of the CO<sub>2</sub>emissions
+## 3 Rounding of the carbon emissions
 
-The CO<sub>2</sub>emissions are rounded to the first digit following the decimal point as follows:
+The carbon emissions are rounded to the first digit following the decimal point as follows:
 
 - a. If the second digit following the decimal point is 4 or less, then the number is rounded down.
 - b. If the second digit following the decimal point is 5 or greater, then the number is rounded up.
@@ -2877,11 +2877,11 @@ Annex 4a
 
 ## 1 Calculation of the individual target for small-scale importers and manufacturers
 
-- 1.1 For small-scale importers, the individual CO<sub>2</sub> emissions target is calculated individually for each vehicle using the following formula and rounded to three decimal places:
+- 1.1 For small-scale importers, the individual carbon emissions target is calculated individually for each vehicle using the following formula and rounded to three decimal places:
 - Individual target for the vehicle: z + a ∙ (m – M<sub>t-2</sub>) g CO<sub>2</sub>/km;
-- 1.2 For large-scale importers, the individual target for the average CO<sub>2</sub> emissions is calculated individually for each fleet of new vehicles using the following formula and rounded to three decimal places:
+- 1.2 For large-scale importers, the individual target for the average carbon emissions is calculated individually for each fleet of new vehicles using the following formula and rounded to three decimal places:
 - Individual target for the fleet of new vehicles: z + a ∙ (M<sub>i,t</sub>– M<sub>t-2</sub>) g CO<sub>2</sub>/km;
-  - z: target value for CO<sub>2</sub> emissions in accordance with Article 10 para. 4 of the CO<sub>2</sub> Act and Article 17*b* of this Ordinance:
+  - z: target value for carbon emissions in accordance with Article 10 para. 4 of the CO<sub>2</sub> Act and Article 17*b* of this Ordinance:
   - for passenger cars: 118g CO<sub>2</sub>/km
   - for vans and light articulated vehicles: 186g CO<sub>2</sub>/km
   - a: slope of the target value line:
@@ -2957,7 +2957,7 @@ Annex 6
 
 An installation operator that engages in at least one of the following activities must participate in the ETS:
 
-- 1. combustion of fossil-fuel or partial fossil-fuel fuels with a total rated thermal input of over 20 MW; excluded is the combustion of fossil-fuel or partial fossil-fuel fuels in installations whose main function is the disposal of municipal waste in accordance with Article 3 letter a of the ADWO[^413];
+- 1. combustion of fossil-fuel or partial fossil-fuel fuels with a total rated thermal input of over 20 MW; excluded is the combustion of fossil-fuel or partial fossil-fuel fuels in installations whose main function is the disposal of municipal waste in accordance with Article 3 letter a of the ADWO[^414];
 - 2. refining of mineral oil;
 - 3. production of coke;
 - 4. roasting or sintering, including palletisation, of metal ore, including sulphide ore;
@@ -3111,7 +3111,7 @@ Annex 9
 - 1.3 If neither a product benchmark nor a heat benchmark applies, then the quantity of emission allowances to be allocated free of charge annually is calculated on the basis on the following thermal-fuel benchmark:
 - 42.6 emission allowances per TJ of energy input from thermal fuels.
 - 1.4 If none of the benchmarks described in numbers 1.1–1.3 is applicable, then the quantity of emission allowances to be allocated free of charge annually is calculated on the basis of 0.97 times process emissions.
-- 1.5 For using gases that come from processes and contain a high proportion of partially oxidised carbon (residual gas), there is an additional free-of-charge allocation to compensate for higher CO<sub>2</sub> emissions and lower efficiency in using residual gases in comparison with natural gas. This allocation is only made if the residual gas is created outside of a sub-installation with product benchmark and is used within the installation in the ETS to generate measurable or non-measurable heat or for the production of electricity.
+- 1.5 For using gases that come from processes and contain a high proportion of partially oxidised carbon (residual gas), there is an additional free-of-charge allocation to compensate for higher carbon emissions and lower efficiency in using residual gases in comparison with natural gas. This allocation is only made if the residual gas is created outside of a sub-installation with product benchmark and is used within the installation in the ETS to generate measurable or non-measurable heat or for the production of electricity.
 - 1.6 No emission allowances are allocated free of charge for heat resulting from the manufacture of nitric acid.
 - 1.7 If heat used within a sub-installation with product benchmark is imported from third parties outside the ETS, if the heat originates from the manufacture of nitric acid or if it is generated from electricity or by using nuclear energy, the quantity of emission allowances to be allocated free of charge that is calculated according to the product benchmark shall be reduced by this quantity of heat multiplied by the heat benchmark of 47.3 emission allowances per TJ.
 
@@ -3131,7 +3131,7 @@ Annex 9
 ## 3 Adaptation factors
 
 - 3.1
-  For sectors and subsectors that are not listed in the Annex to Decision 2019/708/EU[^414], the quantities calculated in accordance with numbers 2 and 4 are multiplied by the following adaptation factors:
+  For sectors and subsectors that are not listed in the Annex to Decision 2019/708/EU[^415], the quantities calculated in accordance with numbers 2 and 4 are multiplied by the following adaptation factors:
   - 3.1.1 for 2021: 0.3
   - 3.1.2 for 2022: 0.3
   - 3.1.3 for 2023: 0.3
@@ -3146,7 +3146,7 @@ Annex 9
 3.2 If an installation operator delivers heat to a third party, then the customer’s adaptation factor is decisive.
 
 - 3.3 The adaptation factor for measurable heat amounts to 0.3 if it is distributed via a network and used for heating water, space heating or space cooling in buildings or at locations whose operator does not participate in the ETS,; the foregoing does not apply to measurable heat that is directly or indirectly used to manufacture products or generate electricity.
-- 3.4 For the manufacture of niacin and installations whose main purpose is the disposal of special waste as defined in Article 3 letter c ADWO[^415], the adaptation factor amounts to 1.
+- 3.4 For the manufacture of niacin and installations whose main purpose is the disposal of special waste as defined in Article 3 letter c ADWO[^416], the adaptation factor amounts to 1.
 
 ## 4 Special adaptation factors for thermal fuels and electricity operated production processes
 
@@ -3208,9 +3208,9 @@ Annex 10
 
 (Art. 86 para. 1 and 89 para. 2)
 
-# Motor fuels for which CO<sub>2</sub>emissions must be offset
+# Motor fuels for which carbon emissions must be offset
 
-| Customs tariff number<sup>[^416]</sup> | Description | Emission factor t CO<sub>2</sub> per 1000 kg | Emission factor t CO<sub>2</sub>per TJ | Emission factor t CO<sub>2</sub> per m<sup>3</sup> |
+| Customs tariff number<sup>[^417]</sup> | Description | Emission factor t CO<sub>2</sub> per 1000 kg | Emission factor t CO<sub>2</sub>per TJ | Emission factor t CO<sub>2</sub> per m<sup>3</sup> |
 |---|---|---|---|---|
 | 2710.1211 | Petroleum spirit and fractions thereof, and mineral oil content in mixtures of this number, not including aviation fuel | 3.15 | 73.80 at a calorific value (Hu) of 42.6 MJ/kg | 2.32 with a density* of 737 kg/m<sup>3</sup> |
 | ex 2710.1211 | Aviation fuel | 3.17 | 72.50 at a calorific value (Hu) of 43.7 MJ/kg | 2. 27 with a density* of 715 kg/m<sup>3</sup> |
@@ -3238,7 +3238,7 @@ Annex 11
 
 The following tax rates apply to the following fuels:
 
-| Customs tariff number[^417] | Description | Levy<br>in CHF |
+| Customs tariff number[^418] | Description | Levy<br>in CHF |
 |---|---|---|
 |  |  | per 1000 kg |
 | [tab]2701. | Coal; briquettes, ovoids and similar solid fuels manufactured from coal: |  |
@@ -3410,7 +3410,7 @@ Annex 12
   - g. the importance of development works in relation to the exploration of Switzerland’s subsoil for geothermal reservoirs;
   - h. the intended legal form or name and business of the operating installation operator;
   - i. the financing and administrative costs of the development, construction, extension, operation and dismantling phases;
-  - j. using the hot groundwater obtained on the basis of a utilisation concept, a description of the planned heat consumers and their integration into the project, including the expected reductions in CO<sub>2</sub> emissions.
+  - j. using the hot groundwater obtained on the basis of a utilisation concept, a description of the planned heat consumers and their integration into the project, including the expected reductions in carbon emissions.
 - 4.3 Examination of the application
 - 4.3.1 The SFOE shall appoint a representative of swisstopo to the independent panel of experts, in particular to assess the geoscientific project components and the added value for exploration in Switzerland.
 - 4.3.2
@@ -3445,7 +3445,7 @@ Annex 12
 ## 5 Geodata
 
 - 5.1 The applicant shall make the respective geodata available free of charge to swisstopo and to the canton where the prospecting and development is taking place in accordance with the technical specifications of swisstopo no later than six months after the data was collected.
-- 5.2 swisstopo may use and process these geodata in accordance with the objectives of the Geoinformation Act of 5 October 2007[^418] and the Geological Survey Ordinance of 21 May 2008[^419]; the cantons with prospecting and development sites may do so in accordance with their respective regulations.
+- 5.2 swisstopo may use and process these geodata in accordance with the objectives of the Geoinformation Act of 5 October 2007[^419] and the Geological Survey Ordinance of 21 May 2008[^420]; the cantons with prospecting and development sites may do so in accordance with their respective regulations.
 - 5.3 It shall make the primary and the processed primary geodata available to the public within 24 months after completion of prospecting and within 12 months after completion of development.
 
 Annex 13
@@ -3464,7 +3464,7 @@ Annex 13
   - a. flights performed exclusively for the transport on official mission of a reigning monarch and his/her immediate family, heads of state, heads of government and government ministers, where this is substantiated by an appropriate status indicator in the flight plan;
   - b. military, customs and police flights;
   - c. flights relating to search and rescue, fire-fighting flights, humanitarian flights and emergency medical service flights;
-  - d. flights performed exclusively under visual flight rules as defined in Annex 2 of the Convention of 7 December 1944[^420] on International Civil Aviation;
+  - d. flights performed exclusively under visual flight rules as defined in Annex 2 of the Convention of 7 December 1944[^421] on International Civil Aviation;
   - e. flights terminating at the aerodrome from which the aircraft has taken off and during which no planned intermediate landing has been made;
   - f. training flights performed exclusively in order to acquire or maintain a licence, or a rating in the case of cockpit flight crew, where this is substantiated by an appropriate remark in the flight plan provided that the flights are not for the transport of passengers and/or cargo or for the positioning or ferrying of aircraft;
   - g. flights performed exclusively for the purpose of scientific research;
@@ -3498,13 +3498,13 @@ For installation operators participating in the ETS, the FOEN is the competent a
 
 ## 2 Aircraft operators
 
-2.1 For aircraft operators obliged to participate in the ETS, the state competent for their administration is determined in accordance with the Ordinance (EC) No 748/2009[^421].
+2.1 For aircraft operators obliged to participate in the ETS, the state competent for their administration is determined in accordance with the Ordinance (EC) No 748/2009[^422].
 
 2.2 Decisive for the administration of aircraft operators is:
 
 a. which state issued the operating licence; or
 
-b. the highest attributed estimated value for CO<sub>2</sub> emissions of the respective aircraft operator in comparison with the other states.
+b. the highest attributed estimated value for carbon emissions of the respective aircraft operator in comparison with the other states.
 
 2.3 In the case of administration by Switzerland, the FOEN is the competent authority.
 
@@ -3571,28 +3571,28 @@ Annex 16
 
 ## 2 Monitoring plan for aircraft operators
 
-- 2.1 The monitoring plan must guarantee that all flights for which CO<sub>2</sub> emission data have to be collected are included and that the CO<sub>2</sub> emissions for each flight are calculated accurately. The emissions are calculated in accordance with no. 3.
+- 2.1 The monitoring plan must guarantee that all flights for which carbon emission data have to be collected are included and that the carbon emissions for each flight are calculated accurately. The emissions are calculated in accordance with no. 3.
 - 2.2
   The monitoring plan must include the following information:
   - a. the details required to identify the aircraft operator;
   - b. the details required to identify the aircraft operated and fuel type assigned to each type of aircraft;
   - c. a description of the methodology for ensuring the complete acquisition of data for all aircraft for which data have to be recorded;
   - d. a description of the methodology for ensuring the complete recording of all flights for which data have to be recorded;
-  - e. a description of the methodology for calculating the CO<sub>2</sub> emissions for each flight.
-- 2.3 In the case of aircraft operators that generate CO<sub>2</sub> emissions of more than 25,000 tonnes per year, the monitoring plan must also include the following information:
+  - e. a description of the methodology for calculating the carbon emissions for each flight.
+- 2.3 In the case of aircraft operators that generate carbon emissions of more than 25,000 tonnes per year, the monitoring plan must also include the following information:
 - a. a procedure for recording the fuel consumption of each aircraft;
 - b. a methodology for eliminating data gaps.
 - 2.4 In the event of a change in the status of the aircraft operator in accordance with Article 52 paragraph 5 (qualification as a small emitter) the monitoring plan must be resubmitted to the FOEN for evaluation.
 
-## 3 Calculation of the CO<sub>2</sub> emissions of aircraft
+## 3 Calculation of the carbon emissions of aircraft
 
-- 3.1 The CO<sub>2</sub> emissions in tonnes are calculated according to the following formula:
-- CO<sub>2</sub> emissions [f CO<sub>2</sub>] = fuel consumed [f fuel] x emission factor [f CO<sub>2</sub>/f fuel].
+- 3.1 The carbon emissions in tonnes are calculated according to the following formula:
+- Carbon emissions [f CO<sub>2</sub>] = fuel consumed [f fuel] x emission factor [f CO<sub>2</sub>/f fuel].
 - 3.2 The following emission factors [f CO<sub>2</sub>/f fuel] apply to the following fuels:
 - Kerosene (jet A-1 or jet A): 3.15
 - Jet B: 3.10
 - Aviation gasoline (AvGas): 3.10
-- 3.3 The emission factor of biomass fuels is zero provided the biomass used meets the sustainability criteria in accordance with Article 29 of Directive (EU) 2018/2001<sup>[^422]</sup>.
+- 3.3 The emission factor of biomass fuels is zero provided the biomass used meets the sustainability criteria in accordance with Article 29 of Directive (EU) 2018/2001<sup>[^423]</sup>.
 - [tab]
 
 Annex 17
@@ -3623,12 +3623,12 @@ Annex 17
 - c. a reference to the approved monitoring plan and a description and substantiation of any deviations from the underlying monitoring plan;
 - d. the information required to identify the aircraft used;
 - e. the total number of flights recorded;
-- f. the emission factor and fuel consumption for each fuel type for which the CO<sub>2</sub> emissions are calculated;
-- g. the total of all CO<sub>2</sub> emissions for flights for which data have to be recorded and which were performed by the operator in the calendar year, broken down by state of departure and state of arrival and broken down by Swiss ETS and European Union ETS;
+- f. the emission factor and fuel consumption for each fuel type for which the carbon emissions are calculated;
+- g. the total of all carbon emissions for flights for which data have to be recorded and which were performed by the operator in the calendar year, broken down by state of departure and state of arrival and broken down by Swiss ETS and European Union ETS;
 - h. in the event of data gaps, a description of the reasons for the data gaps, the method used to estimate the substitute data and the emissions calculated on the basis of it;
 - i. for each aerodrome pair, the ICAO aerodrome designation and the number of flights for which the data have to be recorded and the respective annual emissions.
 
-2.2 Small emitters under Article 54 paragraph 1 of Implementing Regulation (EU) 2018/2066[^423] may estimate their fuel consumption using an instrument for small emitters in accordance with Article 54 paragraph 2 of Implementing Regulation (EU) No 2018/2066.
+2.2 Small emitters under Article 54 paragraph 1 of Implementing Regulation (EU) 2018/2066[^424] may estimate their fuel consumption using an instrument for small emitters in accordance with Article 54 paragraph 2 of Implementing Regulation (EU) No 2018/2066.
 
 - [tab]
 
@@ -3640,7 +3640,7 @@ Annex 18
 
 ## 1 Duties of the verifier and the aircraft operator
 
-- 1.1 The verifier shall verify the reliability, credibility and accuracy of the monitoring systems, the submitted data and other information as specified in Annex 18 number 2. In particular it shall ensure that the data permit the calculation of the CO<sub>2</sub> emissions.
+- 1.1 The verifier shall verify the reliability, credibility and accuracy of the monitoring systems, the submitted data and other information as specified in Annex 18 number 2. In particular it shall ensure that the data permit the calculation of the carbon emissions.
 - 1.2 The aircraft operator shall grant the verifier access to all data and documentation that are required for the verification procedure. In particular, the aircraft operator shall obtain from Eurocontrol the necessary flight operator data or equivalent data and make them available to the verifier.
 
 ## 2 Specific requirements concerning verification
@@ -3665,435 +3665,436 @@ The verification of monitoring reports shall be carried out as follows:
 
 - 4.1
   The verifier must be accredited for the mandated verification activity in accordance with:
-  - a. the Accreditation and Designation Ordinance of 17 June 1996;<sup>[^424]</sup> or
-  - b. Ordinance (EC) No 765/2008<sup>[^425]</sup> and Implementing Regulation (EU) 2018/2067<sup>[^426]</sup>.
+  - a. the Accreditation and Designation Ordinance of 17 June 1996;<sup>[^425]</sup> or
+  - b. Ordinance (EC) No 765/2008<sup>[^426]</sup> and Implementing Regulation (EU) 2018/2067<sup>[^427]</sup>.
 - 4.2 The verifier must be independent of the aircraft operator and perform its duties professionally and objectively.
-- 4.3 The verifier must be able to demonstrate that it possesses the required professional abilities to verify CO<sub>2</sub> emission data in the civil aviation sector and is familiar with the way in which all information for the monitoring report is produced, in particular with respect to the acquisition, calculation and transmission of data.
+- 4.3 The verifier must be able to demonstrate that it possesses the required professional abilities to verify carbon emission data in the civil aviation sector and is familiar with the way in which all information for the monitoring report is produced, in particular with respect to the acquisition, calculation and transmission of data.
 - 4.4 The verifier must be familiar with all the relevant provisions and applicable legal and administrative regulations.
 
 [^1]: SR 641.71
-[^2]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^3]: Repealed by No I of the O of 4 May 2022, with effect from 1 June 2022 (AS 2022 311).
-[^4]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Repealed by No I of the O of 4 May 2022, with effect from 1 June 2022 (AS 2022 311).
-[^5]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^6]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^2]: Correction of 10 Nov. 2023 (AS 2023 640).
+[^3]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^4]: Repealed by No I of the O of 4 May 2022, with effect from 1 June 2022 (AS 2022 311).
+[^5]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Repealed by No I of the O of 4 May 2022, with effect from 1 June 2022 (AS 2022 311).
+[^6]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
 [^7]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
 [^8]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
 [^9]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^10]: Term in accordance with No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311). This change has been made throughout the text.
-[^11]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^12]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^13]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^14]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^15]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^16]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^10]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^11]: Term in accordance with No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311). This change has been made throughout the text.
+[^12]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^13]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^14]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^15]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^16]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
 [^17]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
 [^18]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^19]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^20]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^21]: Inserted by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^22]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^23]: SR 730.0
-[^24]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^25]: Inserted by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^26]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^27]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^28]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^29]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^19]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^20]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^21]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^22]: Inserted by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^23]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^24]: SR 730.0
+[^25]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^26]: Inserted by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^27]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^28]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^29]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^30]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^31]: SR 730.0
-[^32]: AS 2014 3293
-[^33]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^34]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^35]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^36]: Repealed by No I of the O of 1 Nov. 2017, with effect from 1 Jan. 2018 (AS 2017 6753).
-[^37]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293). The revision of 9 Dec. 2014 relates only to the French text (AS 2014 4437).
-[^38]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^39]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^31]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^32]: SR 730.0
+[^33]: AS 2014 3293
+[^34]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^35]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^36]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^37]: Repealed by No I of the O of 1 Nov. 2017, with effect from 1 Jan. 2018 (AS 2017 6753).
+[^38]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293). The revision of 9 Dec. 2014 relates only to the French text (AS 2014 4437).
+[^39]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^40]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^41]: SR 730.0
-[^42]: AS 2014 3293
-[^43]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^44]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^45]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^46]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^47]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^48]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^49]: Term in accordance with No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311). This change has been made throughout the text.
-[^50]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^51]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^52]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^41]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^42]: SR 730.0
+[^43]: AS 2014 3293
+[^44]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^45]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^46]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^47]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^48]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^49]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^50]: Term in accordance with No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311). This change has been made throughout the text.
+[^51]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^52]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
 [^53]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^54]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^55]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^56]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^57]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^58]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^59]: SR 741.511
-[^60]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^61]: Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC, OJ L 151 of 14.6.2018, p. 1; last amended by Regulation (EU) 2019/2144, OJ L 325 of 16.12.2019, p. 1.
-[^62]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^63]: SR 741.41
-[^64]: Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC, OJ L 151 of 14.6.2018, S. 1; last amended by Regulation (EU) 2019/2144, OJ L 325 of 16.12.2019, S. 1.
-[^65]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^66]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^67]: Regulation (EC) No 595/2009 of the European Parliament and of the Council of 18 June 2009 on type-approval of motor vehicles and engines with respect to emissions from heavy duty vehicles (Euro VI) and on access to vehicle repair and maintenance information and amending Regulation (EC) No 715/2007 and Directive 2007/46/EC and repealing Directives 80/1269/EEC, 2005/55/EC and 2005/78/EC, OJ L 188 of 18.7.2009, p. 1; last amended by Regulation (EU) No 133/2014, OJ L 47 of 18.2.2014, p. 1.
-[^68]: See footnote to Art. 17a para. 2.
-[^69]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^70]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^71]: See footnote to Art. 17b para. 2.
-[^72]: See footnote to Art. 17a para. 2.
-[^73]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^74]: Originally Art.17a. Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^75]: SR 631.0
-[^76]: Originally: Art. 17a, then Art. 17abis. Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^77]: Originally Art. 17b. Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^78]: Commission Regulation (EU) No 2017/1151 of 1 June 2017 supplementing Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information, amending Directive 2007/46/EC of the European Parliament and of the Council, Commission Regulation (EC) No 692/2008 and Commission Regulation (EU) No 1230/2012 and repealing Commission Regulation (EC) No 692/2008, OJ L 175 of 7.7.2017, p. 1; last amended by Regulation (EU) 2020/49, OJ L 17 of 22.1.2020, p. 1.
-[^79]: Commission Implementing Regulation (EU) 2017/1152 of 2 June 2017 setting out a methodology for determining the correlation parameters necessary for reflecting the change in the regulatory test procedure with regard to light commercial vehicles and amending Implementing Regulation (EU) No 293/2012, OJ L 175 of 7.7.2017, p. 644; last amended by Commission Implementing Regulation (EU) 2019/1839, OJ L 282 of 4.11.2019, p. 1.
-[^80]: Commission Implementing Regulation (EU) 2017/1153 of 2 June 2017 setting out a methodology for determining the correlation parameters necessary for reflecting the change in the regulatory test procedure and amending Regulation (EU) No 1014/2010, OJ L 175 of 7.7.2017, p. 679; last amended by Commission Implementing Regulation (EU) 2019/1840, OJ L 282 of 4.11.2019, p. 9.
-[^81]: Amended by No I of the O of 4 May 2022, in force since 1 Jan. 2023 (AS 2022 311).
-[^82]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^83]: Repealed by No I of the O of 4 May 2022, in force since 1 Jan. 2023 (AS 2022 311).
-[^84]: Amended by No I of the O of 4 May 2022, in force since 1 Jan. 2023 (AS 2022 311).
-[^85]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^86]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^87]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^88]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^89]: See footnote to Art. 17a para. 2.
-[^90]: See footnote to Art. 17 para. 2 let. b.
-[^91]: Inserted by No I of the O of 4 May 2022, in force since 1 Jan. 2022 (AS 2022 311).
-[^92]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^93]: SR 741.511
-[^94]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^95]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^96]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^97]: SR 730.02
-[^98]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^54]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^55]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^56]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^57]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^58]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^59]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^60]: SR 741.511
+[^61]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^62]: Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC, OJ L 151 of 14.6.2018, p. 1; last amended by Regulation (EU) 2019/2144, OJ L 325 of 16.12.2019, p. 1.
+[^63]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^64]: SR 741.41
+[^65]: Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC, OJ L 151 of 14.6.2018, S. 1; last amended by Regulation (EU) 2019/2144, OJ L 325 of 16.12.2019, S. 1.
+[^66]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^67]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^68]: Regulation (EC) No 595/2009 of the European Parliament and of the Council of 18 June 2009 on type-approval of motor vehicles and engines with respect to emissions from heavy duty vehicles (Euro VI) and on access to vehicle repair and maintenance information and amending Regulation (EC) No 715/2007 and Directive 2007/46/EC and repealing Directives 80/1269/EEC, 2005/55/EC and 2005/78/EC, OJ L 188 of 18.7.2009, p. 1; last amended by Regulation (EU) No 133/2014, OJ L 47 of 18.2.2014, p. 1.
+[^69]: See footnote to Art. 17a para. 2.
+[^70]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^71]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^72]: See footnote to Art. 17b para. 2.
+[^73]: See footnote to Art. 17a para. 2.
+[^74]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^75]: Originally Art.17a. Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^76]: SR 631.0
+[^77]: Originally: Art. 17a, then Art. 17abis. Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^78]: Originally Art. 17b. Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^79]: Commission Regulation (EU) No 2017/1151 of 1 June 2017 supplementing Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information, amending Directive 2007/46/EC of the European Parliament and of the Council, Commission Regulation (EC) No 692/2008 and Commission Regulation (EU) No 1230/2012 and repealing Commission Regulation (EC) No 692/2008, OJ L 175 of 7.7.2017, p. 1; last amended by Regulation (EU) 2020/49, OJ L 17 of 22.1.2020, p. 1.
+[^80]: Commission Implementing Regulation (EU) 2017/1152 of 2 June 2017 setting out a methodology for determining the correlation parameters necessary for reflecting the change in the regulatory test procedure with regard to light commercial vehicles and amending Implementing Regulation (EU) No 293/2012, OJ L 175 of 7.7.2017, p. 644; last amended by Commission Implementing Regulation (EU) 2019/1839, OJ L 282 of 4.11.2019, p. 1.
+[^81]: Commission Implementing Regulation (EU) 2017/1153 of 2 June 2017 setting out a methodology for determining the correlation parameters necessary for reflecting the change in the regulatory test procedure and amending Regulation (EU) No 1014/2010, OJ L 175 of 7.7.2017, p. 679; last amended by Commission Implementing Regulation (EU) 2019/1840, OJ L 282 of 4.11.2019, p. 9.
+[^82]: Amended by No I of the O of 4 May 2022, in force since 1 Jan. 2023 (AS 2022 311).
+[^83]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^84]: Repealed by No I of the O of 4 May 2022, in force since 1 Jan. 2023 (AS 2022 311).
+[^85]: Amended by No I of the O of 4 May 2022, in force since 1 Jan. 2023 (AS 2022 311).
+[^86]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^87]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^88]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^89]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^90]: See footnote to Art. 17a para. 2.
+[^91]: See footnote to Art. 17 para. 2 let. b.
+[^92]: Inserted by No I of the O of 4 May 2022, in force since 1 Jan. 2022 (AS 2022 311).
+[^93]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^94]: SR 741.511
+[^95]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^96]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^97]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^98]: SR 730.02
 [^99]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^100]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^100]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
 [^101]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^102]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^103]: See footnote to Art. 24 para. 3 let. a No 3.
-[^104]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^105]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^106]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^107]: Repealed by No I of the O of 24 Nov. 2021, with effect from 1 Jan. 2022 (AS 2021 859).
-[^108]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^109]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^110]: Repealed by No I of the O of 24 Nov. 2021, with effect from 1 Jan. 2022 (AS 2021 859).
-[^111]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^112]: Inserted by No I of the O of 4 May 2022, in force since 1 Jan. 2022 (AS 2022 311).
-[^113]: SR 725.13
-[^114]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^115]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^116]: Term in accordance with No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335). This amendment has been made throughout the text. The correction of 4 March 2022 concerns the French text only (AS 2022 150).
-[^117]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^118]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^119]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^102]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^103]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^104]: See footnote to Art. 24 para. 3 let. a No 3.
+[^105]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^106]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^107]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^108]: Repealed by No I of the O of 24 Nov. 2021, with effect from 1 Jan. 2022 (AS 2021 859).
+[^109]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^110]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^111]: Repealed by No I of the O of 24 Nov. 2021, with effect from 1 Jan. 2022 (AS 2021 859).
+[^112]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^113]: Inserted by No I of the O of 4 May 2022, in force since 1 Jan. 2022 (AS 2022 311).
+[^114]: SR 725.13
+[^115]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^116]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^117]: Term in accordance with No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335). This amendment has been made throughout the text. The correction of 4 March 2022 concerns the French text only (AS 2022 150).
+[^118]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^119]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
 [^120]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^121]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^122]: SR 734.722
-[^123]: Inserted by Annex No II 1 of the Winter Reserve Ordinance of 25 Jan. 2023, in force from 15 Feb. 2023 to 31 Dec. 2026 (AS 2023 43).
-[^124]: Amended by Annex No II 1 of the Winter Reserve Ordinance of 25 Jan. 2023, in force from 15 Feb. 2023 to 31 Dec. 2026 (AS 2023 43).
-[^125]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^126]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^127]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
-[^128]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^121]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^122]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^123]: SR 734.722
+[^124]: Inserted by Annex No II 1 of the Winter Reserve Ordinance of 25 Jan. 2023, in force from 15 Feb. 2023 to 31 Dec. 2026 (AS 2023 43).
+[^125]: Amended by Annex No II 1 of the Winter Reserve Ordinance of 25 Jan. 2023, in force from 15 Feb. 2023 to 31 Dec. 2026 (AS 2023 43).
+[^126]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^127]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^128]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
 [^129]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^130]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^131]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^132]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^133]: Amended by Annex 6 No 2 of the Waste Management Ordinance of 4 Dec. 2015, in force since 1 Jan. 2016 (AS 2015 5699).
-[^134]: SR 814.600
-[^135]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^136]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^137]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^138]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^139]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^131]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^132]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^133]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^134]: Amended by Annex 6 No 2 of the Waste Management Ordinance of 4 Dec. 2015, in force since 1 Jan. 2016 (AS 2015 5699).
+[^135]: SR 814.600
+[^136]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^137]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^138]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^139]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
 [^140]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
 [^141]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
 [^142]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^143]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^144]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^145]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^146]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293) Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^147]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^148]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
-[^149]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^150]: SR 748.01
-[^151]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^152]: SR 0.814.011.268
-[^153]: [AS 2017 3477; 2019 1477]
-[^154]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^155]: Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
-[^156]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^157]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^158]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^159]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^160]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^161]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^162]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^163]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^164]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^165]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^166]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^167]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^168]: [AS 2017 3477; 2019 1477]
-[^169]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^170]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^171]: Directive 2003/87/EC of the European Parliament and of the Council of 13 October 2003 establishing a system for greenhouse gas emission allowance trading within the Community and amending Council Directive 96/61/EC, OJ L 275 of 25.10.2003, p. 32; last amended by Directive (EU) 2018/410, OJ L 76 of 19.3.2018, p. 3.
-[^172]: Commission Implementing Regulation (EU) 2018/2066 of 19 December 2018 on the monitoring and reporting of greenhouse gas emissions pursuant to Directive 2003/87/EC of the European Parliament and of the Council and amending Commission Regulation (EU) No 601/2012, OJ L 334 of 31.12.2018, p. 1; last amended by Implementing Regulation (EU) 2020/2085, OJ L 423 of 15.12.2020, p. 37.
-[^173]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^143]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^144]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^145]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^146]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^147]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293) Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^148]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^149]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
+[^150]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^151]: SR 748.01
+[^152]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^153]: SR 0.814.011.268
+[^154]: [AS 2017 3477; 2019 1477]
+[^155]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^156]: Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
+[^157]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^158]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^159]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^160]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^161]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^162]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^163]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^164]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^165]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^166]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^167]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^168]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^169]: [AS 2017 3477; 2019 1477]
+[^170]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^171]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^172]: Directive 2003/87/EC of the European Parliament and of the Council of 13 October 2003 establishing a system for greenhouse gas emission allowance trading within the Community and amending Council Directive 96/61/EC, OJ L 275 of 25.10.2003, p. 32; last amended by Directive (EU) 2018/410, OJ L 76 of 19.3.2018, p. 3.
+[^173]: Commission Implementing Regulation (EU) 2018/2066 of 19 December 2018 on the monitoring and reporting of greenhouse gas emissions pursuant to Directive 2003/87/EC of the European Parliament and of the Council and amending Commission Regulation (EU) No 601/2012, OJ L 334 of 31.12.2018, p. 1; last amended by Implementing Regulation (EU) 2020/2085, OJ L 423 of 15.12.2020, p. 37.
 [^174]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^175]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^176]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^177]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^178]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^179]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^180]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^181]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^182]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^175]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^176]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^177]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^178]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^179]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^180]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^181]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^182]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^183]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^184]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^185]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^186]: SR 0.814.011.268
-[^187]: Inserted by No I of the O of 13. Nov. 2019 (AS 2019 4335). Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
-[^188]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^189]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^190]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^191]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^192]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^193]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^194]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^195]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^196]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^197]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^198]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^199]: Amended by No I of the O of 25. Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^200]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^201]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^202]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^203]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^204]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^184]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^185]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^186]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^187]: SR 0.814.011.268
+[^188]: Inserted by No I of the O of 13. Nov. 2019 (AS 2019 4335). Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
+[^189]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^190]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^191]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^192]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^193]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^194]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^195]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^196]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^197]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^198]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^199]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^200]: Amended by No I of the O of 25. Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^201]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^202]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^203]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^204]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
 [^205]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^206]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^207]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^206]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^207]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^208]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^209]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^210]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^211]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^212]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^213]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^209]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^210]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^211]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^212]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^213]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^214]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^215]: SR 0.814.011.268
-[^216]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^215]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^216]: SR 0.814.011.268
 [^217]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
 [^218]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
 [^219]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^220]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^221]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^220]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^221]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
 [^222]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^223]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^224]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^225]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^226]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^227]: Repealed by No I of the O of 4 May 2022, with effect from 1 Jan. 2022 (AS 2022 311).
-[^228]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^227]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^228]: Repealed by No I of the O of 4 May 2022, with effect from 1 Jan. 2022 (AS 2022 311).
 [^229]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^230]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^231]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^232]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^233]: Repealed by No I of the O of 4 May 2022, with effect from 1 Jan. 2022 (AS 2022 311).
-[^234]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^235]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 22 June 2016, in force since 1 Aug. 2016 (AS 2016 2473).
-[^236]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^237]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^238]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^239]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^240]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^241]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^233]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^234]: Repealed by No I of the O of 4 May 2022, with effect from 1 Jan. 2022 (AS 2022 311).
+[^235]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^236]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 22 June 2016, in force since 1 Aug. 2016 (AS 2016 2473).
+[^237]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^238]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^239]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^240]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^241]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
 [^242]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^243]: Inserted by No I of the O of 1 Nov. 2017 (AS 2017 6753). Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^244]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^245]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^243]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^244]: Inserted by No I of the O of 1 Nov. 2017 (AS 2017 6753). Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^245]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
 [^246]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^247]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^248]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^249]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^250]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^251]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^252]: Inserted by No I of the O of 1 Nov. 2017 (AS 2017 6753). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^253]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^254]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^255]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^248]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^249]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^250]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^251]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^252]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^253]: Inserted by No I of the O of 1 Nov. 2017 (AS 2017 6753). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^254]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^255]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
 [^256]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^257]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^258]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^259]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^260]: Repealed by No I of the O of 13 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4335).
-[^261]: SR 641.61
-[^262]: Amended by No I of the O of 4 May 2022, in force since 1 Jan. 2022 (AS 2022 311).
+[^257]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^258]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^259]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^260]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^261]: Repealed by No I of the O of 13 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4335).
+[^262]: SR 641.61
 [^263]: Amended by No I of the O of 4 May 2022, in force since 1 Jan. 2022 (AS 2022 311).
-[^264]: Amended by No I of the O of 13. Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^265]: Repealed by No I of the O of 4 May 2022, with effect from 1 Jan. 2022 (AS 2022 311).
-[^266]: Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
-[^267]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^268]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^269]: Amended by No I of the O of 4 May 2022, in force since 1 Jan. 2022 (AS 2022 311).
-[^270]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^271]: SR 641.61
-[^272]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^273]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^274]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^275]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^276]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^277]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^278]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^264]: Amended by No I of the O of 4 May 2022, in force since 1 Jan. 2022 (AS 2022 311).
+[^265]: Amended by No I of the O of 13. Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^266]: Repealed by No I of the O of 4 May 2022, with effect from 1 Jan. 2022 (AS 2022 311).
+[^267]: Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
+[^268]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^269]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^270]: Amended by No I of the O of 4 May 2022, in force since 1 Jan. 2022 (AS 2022 311).
+[^271]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^272]: SR 641.61
+[^273]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^274]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^275]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^276]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^277]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^278]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
 [^279]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^280]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^281]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^282]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^283]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^284]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^285]: SR 814.600
-[^286]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^287]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^288]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
-[^289]: Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
-[^290]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^291]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^292]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^293]: Inserted by No I of the O of 1 Nov. 2017 (AS 2017 6753). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^294]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^295]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^296]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^297]: SR 730.0
-[^298]: Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
-[^299]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^300]: Inserted by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
-[^301]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^302]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^303]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^304]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^305]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^306]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^307]: SR 730.01
-[^308]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^309]: SR 730.01
-[^310]: SR 730.0
-[^311]: SR 730.01
+[^283]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^284]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^285]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^286]: SR 814.600
+[^287]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^288]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^289]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^290]: Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
+[^291]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^292]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^293]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^294]: Inserted by No I of the O of 1 Nov. 2017 (AS 2017 6753). Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^295]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^296]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^297]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^298]: SR 730.0
+[^299]: Repealed by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
+[^300]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^301]: Inserted by No I of the O of 25 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6081).
+[^302]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^303]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^304]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^305]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^306]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^307]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^308]: SR 730.01
+[^309]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^310]: SR 730.01
+[^311]: SR 730.0
 [^312]: SR 730.01
-[^313]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^314]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^313]: SR 730.01
+[^314]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
 [^315]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^316]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^317]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^316]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^317]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
 [^318]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^319]: SR 616.1
-[^320]: SR 952.0
-[^321]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^322]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^319]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^320]: SR 616.1
+[^321]: SR 952.0
+[^322]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
 [^323]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
 [^324]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^325]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^326]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^327]: SR 814.014
-[^328]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^329]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^325]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^326]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^327]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^328]: SR 814.014
+[^329]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
 [^330]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^331]: SR 832.10
-[^332]: SR 833.1
-[^333]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^334]: SR 814.018
-[^335]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^336]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^337]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^338]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^339]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^340]: SR 412.10
-[^341]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^342]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^343]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^344]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^345]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^346]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^347]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 AS 2019 4335).
-[^348]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^331]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^332]: SR 832.10
+[^333]: SR 833.1
+[^334]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^335]: SR 814.018
+[^336]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^337]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^338]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^339]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^340]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^341]: SR 412.10
+[^342]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^343]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^344]: Amended by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^345]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^346]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^347]: Inserted by No I of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^348]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 AS 2019 4335).
 [^349]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^350]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
-[^351]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^352]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^353]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^350]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^351]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 581).
+[^352]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^353]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
 [^354]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^355]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^356]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^357]: Amended by Annex No 1 of the O of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4479).
-[^358]: SR 152.1
-[^359]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^355]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^356]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^357]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^358]: Amended by Annex No 1 of the O of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4479).
+[^359]: SR 152.1
 [^360]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^361]: SR 0.814.011.268
-[^362]: Inserted by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3477).
+[^361]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^362]: SR 0.814.011.268
 [^363]: Inserted by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3477).
-[^364]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^365]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^366]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^367]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^368]: Commission Implementing Regulation (EU) 2021/447 of 12 March 2021 determining revised benchmark values for free allocation of emission allowances for the period from 2021 to 2025 pursuant to Article 10a(2) of directive 2003/87/EC of the European Parliament and of the Council, amended by OJ L 87 of 15.3.2021, p. 29.
-[^369]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^370]: Commission Delegated Decision (EU) 2019/708 of 15 February 2019 supplementing Directive 2003/87/EC of the European Parliament and of the Council concerning the determination of sectors and subsectors deemed at risk of carbon leakage for the period 2021 to 2030, amended by OJ L 120 of 8.5.2019, p. 20.
-[^371]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^372]: Commission Ordinance (EC) No 748/2009 of 5 August 2009 on the list of aircraft operators which performed an aviation activity listed in Annex I to Directive 2003/87/EC on or after 1 January 2006 specifying the administering Member State for each aircraft operator, OJ L 219 of 22.8.2009, p. 1; last amended by Ordinance (EU) 2018/336, OJ L 70 of 13.3.2018, p. 1.
-[^373]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^374]: SR 0.814.011.268
-[^375]: [AS 2005 3581, 2007 2915 Art. 33, 2012 1195]
-[^376]: [AS 2007 2915; 2009 5945; 2010 953, 2167; 2011 17 Art. 6, 1945, 3331 Annex 3 No 15; 2012 355 Art. 29]
-[^377]: [AS 2007 4531, 2011 6205]
-[^378]: [AS 2011 17]
-[^379]: [AS 2012 355, 1817]
-[^380]: The amendments may be consulted under AS 2012 7005.
-[^381]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^382]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^383]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^364]: Inserted by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3477).
+[^365]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^366]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^367]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^368]: Inserted by No I of the O of 8 Oct. 2014 (AS 2014 3293). Amended No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^369]: Commission Implementing Regulation (EU) 2021/447 of 12 March 2021 determining revised benchmark values for free allocation of emission allowances for the period from 2021 to 2025 pursuant to Article 10a(2) of directive 2003/87/EC of the European Parliament and of the Council, amended by OJ L 87 of 15.3.2021, p. 29.
+[^370]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^371]: Commission Delegated Decision (EU) 2019/708 of 15 February 2019 supplementing Directive 2003/87/EC of the European Parliament and of the Council concerning the determination of sectors and subsectors deemed at risk of carbon leakage for the period 2021 to 2030, amended by OJ L 120 of 8.5.2019, p. 20.
+[^372]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^373]: Commission Ordinance (EC) No 748/2009 of 5 August 2009 on the list of aircraft operators which performed an aviation activity listed in Annex I to Directive 2003/87/EC on or after 1 January 2006 specifying the administering Member State for each aircraft operator, OJ L 219 of 22.8.2009, p. 1; last amended by Ordinance (EU) 2018/336, OJ L 70 of 13.3.2018, p. 1.
+[^374]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^375]: SR 0.814.011.268
+[^376]: [AS 2005 3581, 2007 2915 Art. 33, 2012 1195]
+[^377]: [AS 2007 2915; 2009 5945; 2010 953, 2167; 2011 17 Art. 6, 1945, 3331 Annex 3 No 15; 2012 355 Art. 29]
+[^378]: [AS 2007 4531, 2011 6205]
+[^379]: [AS 2011 17]
+[^380]: [AS 2012 355, 1817]
+[^381]: The amendments may be consulted under AS 2012 7005.
+[^382]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^383]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
 [^384]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^385]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^386]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^387]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^388]: Repealed by No I of the O of 8 Oct. 2014, with effect from 1 Dec. 2014 (AS 2014 3293).
-[^389]: Repealed by No I of the O of 13 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4335).
-[^390]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
-[^391]: SR 0.814.011
-[^392]: Inserted by No I of the O of 22 June 2016, in force since 1 Aug. 2016 (AS 2016 2473).
-[^393]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^394]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
-[^395]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Dec. 2017 (AS 2017 6753).
-[^396]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
-[^397]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^398]: Inserted by No I of the O of 4 May 2022, in force since 1 Jan. 2022, Art. 146m since 1 June 2022 (AS 2022 311).
-[^399]: SR 0.814.01
-[^400]: Repealed by No I of the O of 16 Sept. 2022, with effect from 1 Oct. 2022 (AS 2022 513).
-[^401]: Inserted by No I of the O of 16 Sept. 2022, in force since 1 Oct. 2022 (AS 2022 513).
+[^385]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^386]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^387]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^388]: Inserted by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
+[^389]: Repealed by No I of the O of 8 Oct. 2014, with effect from 1 Dec. 2014 (AS 2014 3293).
+[^390]: Repealed by No I of the O of 13 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4335).
+[^391]: Inserted by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
+[^392]: SR 0.814.011
+[^393]: Inserted by No I of the O of 22 June 2016, in force since 1 Aug. 2016 (AS 2016 2473).
+[^394]: Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^395]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6753).
+[^396]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Dec. 2017 (AS 2017 6753).
+[^397]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
+[^398]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
+[^399]: Inserted by No I of the O of 4 May 2022, in force since 1 Jan. 2022, Art. 146m since 1 June 2022 (AS 2022 311).
+[^400]: SR 0.814.01
+[^401]: Repealed by No I of the O of 16 Sept. 2022, with effect from 1 Oct. 2022 (AS 2022 513).
 [^402]: Inserted by No I of the O of 16 Sept. 2022, in force since 1 Oct. 2022 (AS 2022 513).
-[^403]: Inserted by Annex No II 1 of the Winter Reserve Ordinance of 25 Jan. 2023, in force from 15 Feb. 2023 to 31 Dec. 2026 (AS 2023 43).
-[^404]: SR 734.722
-[^405]: SR 0.814.011
-[^406]: SR 641.61
-[^407]: SR 641.611
-[^408]: SR 641.61
-[^409]: SR 916.171
-[^410]: SR 730.03
-[^411]: SR 941.210
-[^412]: The reference was amended in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
-[^413]: SR 814.600
-[^414]: Commission Delegated Decision (EU) 2019/708 of 15 February 2019 supplementing Directive 2003/87/EC of the European Parliament and of the Council concerning the determination of sectors and subsectors deemed at risk of carbon leakage for the period 2021 to 2030, Amended by OJ L 120 of 8.5.2019, p. 20.
-[^415]: SR 814.600
-[^416]: SR 632.10 Annex
+[^403]: Inserted by No I of the O of 16 Sept. 2022, in force since 1 Oct. 2022 (AS 2022 513).
+[^404]: Inserted by Annex No II 1 of the Winter Reserve Ordinance of 25 Jan. 2023, in force from 15 Feb. 2023 to 31 Dec. 2026 (AS 2023 43).
+[^405]: SR 734.722
+[^406]: SR 0.814.011
+[^407]: SR 641.61
+[^408]: SR 641.611
+[^409]: SR 641.61
+[^410]: SR 916.171
+[^411]: SR 730.03
+[^412]: SR 941.210
+[^413]: The reference was amended in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
+[^414]: SR 814.600
+[^415]: Commission Delegated Decision (EU) 2019/708 of 15 February 2019 supplementing Directive 2003/87/EC of the European Parliament and of the Council concerning the determination of sectors and subsectors deemed at risk of carbon leakage for the period 2021 to 2030, Amended by OJ L 120 of 8.5.2019, p. 20.
+[^416]: SR 814.600
 [^417]: SR 632.10 Annex
-[^418]: SR 510.62
-[^419]: SR 510.624
-[^420]: SR 0.748.0
-[^421]: See footnote to Art. 135 let. f.
-[^422]: Directive (EU) 2018/2001 of the European Parliament and of the Council of 11 Dec. 2018 on the promotion of the use of energy from renewable sources (new version), OJ L 328 of 21.12.2018, p. 82
-[^423]: See footnote to Art. 52 para. 5.
-[^424]: SR 946.512
-[^425]: Ordinance (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Ordinance (EEC) No 339/93 of the Council, OJ L 218 of 13.8.2008, p. 30, last amended by Regulation (EU) 2019/1020, OJ L 169 of 25.6.2019, p. 1.
-[^426]: Commission Implementing Ordinance (EU) 2018/2067 of 19 December 2018 on the verification of data and on the accreditation of verifiers pursuant to Directive 2003/87/EC of the European Parliament and of the Council, OJ L 334 of 31.12.2018, p. 94, last amended by Implementing Regulation (EU) 2020/2084, OJ L 423 of 15.12.2020, p. 23.
+[^418]: SR 632.10 Annex
+[^419]: SR 510.62
+[^420]: SR 510.624
+[^421]: SR 0.748.0
+[^422]: See footnote to Art. 135 let. f.
+[^423]: Directive (EU) 2018/2001 of the European Parliament and of the Council of 11 Dec. 2018 on the promotion of the use of energy from renewable sources (new version), OJ L 328 of 21.12.2018, p. 82
+[^424]: See footnote to Art. 52 para. 5.
+[^425]: SR 946.512
+[^426]: Ordinance (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Ordinance (EEC) No 339/93 of the Council, OJ L 218 of 13.8.2008, p. 30, last amended by Regulation (EU) 2019/1020, OJ L 169 of 25.6.2019, p. 1.
+[^427]: Commission Implementing Ordinance (EU) 2018/2067 of 19 December 2018 on the verification of data and on the accreditation of verifiers pursuant to Directive 2003/87/EC of the European Parliament and of the Council, OJ L 334 of 31.12.2018, p. 94, last amended by Implementing Regulation (EU) 2020/2084, OJ L 423 of 15.12.2020, p. 23.
