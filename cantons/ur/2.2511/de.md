@@ -1,529 +1,355 @@
 ---
 jurisdiction: "UR"
 number: "2.2511"
-title: "GESETZ über den Schutz von Personendaten"
+title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/87634/de"
+version: "2023-11-11"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.2511/versions/950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17774"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.2511
-GESETZ
-über den Schutz von Personendaten 1
-(Datenschutzgesetz; DSG)
-(vom 20. Februar 19942; Stand am 1. Januar 2008)
+
+Gesetz<br>über den Schutz von Personendaten
+
+(Kantonales Datenschutzgesetz, KDSG)
+
+Vom 22.10.2023 (Stand 11.11.2023)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 37 Absatz 2 des Bundesgesetzes vom 19. Juni 1992
-über den Datenschutz3 sowie Artikel 90 Absatz 1 der Kantonsverfassung4,
+
+gestützt auf Artikel 90 Absatz 1 der Verfassung des Kantons Uri (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Zweck, Geltungsbereich und Begriffe
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Zweck
 
-Zweck
+<sup>1</sup> Dieses Gesetz bezweckt den Schutz der Persönlichkeit und der Grundrechte von natürlichen Personen, über die Personendaten bearbeitet werden.
 
-Dieses Gesetz bezweckt den Schutz der Persönlichkeit und der Grundrechte von Personen, über welche Behörden Daten bearbeiten.
-Artikel 2
+###### Artikel 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz gilt für jedes Bearbeiten von Personendaten natürlicher Personen durch Behörden des Kantons, der Gemeinden sowie der öffentlich-rechtlichen Körperschaften und Anstalten.
 
-1 Dieses Gesetz gilt für jedes Bearbeiten von Personendaten durch
+<sup>2</sup> Es ist nicht anwendbar, wenn Personendaten aus rechtlichen, historischen oder wissenschaftlichen Gründen bereits im Staatsarchiv oder anderen zuständigen öffentlichen Archiven archiviert sind oder gemäss Artikel 15 noch archiviert werden und ihre Bearbeitung aufgrund ihres Alters keine schutzwürdigen Interessen von Personen mehr verletzen kann.
 
-Behörden des Kantons, der Gemeinden sowie der öffentlich-rechtlichen
-Körperschaften und Anstalten.
-2 Es ist nicht anwendbar:
+<sup>3</sup> Nimmt eine Behörde am wirtschaftlichen Wettbewerb teil und handelt dabei nicht hoheitlich, gelten sinngemäss die Regeln des Bundesrechts für die Datenbearbeitung durch private Personen. Vorbehalten bleiben die Bestimmungen über die Aufsichtsstelle.
 
-a) wenn eine Behörde am wirtschaftlichen Wettbewerb teilnimmt und dabei
-nicht hoheitlich handelt;
-b) wenn Personendaten aus rechtlichen, historischen und wissenschaftlichen Gründen bereits im Staatsarchiv oder anderen zuständigen öffentlichen Archiven archiviert sind oder gemäss Artikel 13 noch archiviert
-werden und ihre Bearbeitung aufgrund ihres Alters keine schutzwürdigen
-Interessen von Personen mehr verletzen kann sowie;
+<sup>4</sup> Die Rechte und Ansprüche von betroffenen Personen während hängigen Verfahren der Zivil- und Strafrechtspflege sowie während staats- und verwaltungsrechtlichen Verfahren mit Ausnahme erstinstanzlicher Verwaltungsverfahren richten sich ausschliesslich nach dem jeweils anwendbaren Verfahrensrecht.
 
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-2
-AB vom 14. Januar 1994
-3
-SR 235.1
-4
-RB 1.1101
-1
+<sup>5</sup> Abweichende und ergänzende Vorschriften bleiben vorbehalten, sofern sie den Schutz vor widerrechtlicher Bearbeitung von Personendaten im Sinne dieses Gesetzes sicherstellen.
 
-1
+###### Artikel 3 Begriffe
 
-2.2511
-c) in hängigen Zivilprozessen, Strafverfahren sowie staats- und verwaltungsrechtlichen Verfahren mit Ausnahme erstinstanzlicher Verwaltungsverfahren.
-3 Abweichende und ergänzende Vorschriften bleiben vorbehalten, sofern sie
+<sup>1</sup> Die folgenden Ausdrücke bedeuten:
 
-den Schutz vor widerrechtlicher Bearbeitung von Personendaten im Sinne
-dieses Gesetzes sicherstellen.
-Artikel 3
+- a) Personendaten: alle Angaben, die sich auf eine bestimmte oder bestimmbare natürliche Person beziehen
+- b) besonders schützenswerte Personendaten:
+  -  Daten über religiöse, weltanschauliche, politische oder gewerkschaftliche Ansichten oder Tätigkeiten
+  -  Daten über die Gesundheit, die Intimsphäre oder die Zugehörigkeit zu einer Rasse oder Ethnie
+  -  genetische Daten
+  -  biometrische Daten, die eine natürliche Person eindeutig identifizieren
+  -  Daten über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen
+  -  Daten über Massnahmen der sozialen Hilfe
+- c) Datensammlung: jeder Bestand von Personendaten, der so aufgebaut ist, dass die Daten nach den betroffenen Personen erschliessbar sind
+- d) Bearbeiten: jeder Umgang mit Personendaten, unabhängig von den angewandten Mitteln und Verfahren, insbesondere das Beschaffen, Speichern, Aufbewahren, Verwenden, Verändern, Bekanntgeben, Archivieren, Löschen oder Vernichten von Daten
+- e) Profiling: jede Art der automatisierten Bearbeitung von Personendaten, die darin besteht, dass diese Daten verwendet werden, um bestimmte persönliche Aspekte, die sich auf eine natürliche Person beziehen, zu bewerten, insbesondere um Aspekte bezüglich Arbeitsleistung, wirtschaftlicher Lage, Gesundheit, persönlicher Vorlieben, Interessen, Zuverlässigkeit, Verhalten, Aufenthaltsort oder Ortswechsel dieser natürlichen Person zu analysieren oder vorherzusagen
+- f) Verletzung der Datensicherheit: eine Verletzung der Sicherheit, die dazu führt, dass Personendaten unbeabsichtigt oder widerrechtlich verlorengehen, gelöscht, vernichtet oder verändert werden oder Unbefugten offengelegt oder zugänglich gemacht werden
+- g) Behörden: alle Organe und Dienststellen des Kantons, der Gemeinden, der öffentlich-rechtlichen Anstalten und Körperschaften sowie Kommissionen und private Personen, die mit der Erfüllung öffentlicher Aufgaben betraut sind
+- h) verantwortliche Behörde: Behörde, die alleine oder zusammen mit anderen über den Zweck und die Mittel der Bearbeitung entscheidet
+- i) Auftragsbearbeiterin oder Auftragsbearbeiter: private Person oder Behörde, die im Auftrag der verantwortlichen Behörde Personendaten bearbeitet
 
-Begriffe
+# 2 Bearbeiten von Personendaten
 
-1 Die folgenden Ausdrücke bedeuten:
+###### Artikel 4 Allgemeine Voraussetzungen
 
-a) Personendaten: alle Angaben, die sich auf eine bestimmte oder
-bestimmbare Person beziehen;
-b) Bearbeiten: jeder Umgang mit Personendaten, unabhängig von den
-angewandten Mitteln und Verfahren, insbesondere das Beschaffen,
-Aufbewahren, Verwenden, Umarbeiten, Bekanntgeben, Archivieren oder
-Vernichten von Daten;
-c) Datensammlung: jeder Bestand von Personendaten, der so aufgebaut
-ist, dass die Daten nach den betroffenen Personen erschliessbar sind;
-d) Behörden: alle Organe der Verwaltung des Kantons, der Gemeinden,
-der öffentlich-rechtlichen Anstalten und Körperschaften sowie
-Kommissionen und private Personen, die mit der Erfüllung öffentlicher
-Aufgaben betraut sind.
-e) Inhaber der Datensammlung: Behörden, die über den Zweck und den
-Inhalt einer Datensammlung entscheiden.
-f) besonders schützenswerte Personendaten: Daten über: 5
-1. die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen Ansichten oder Tätigkeiten,
-2. die Gesundheit, die Intimsphäre oder die ethnische Zugehörigkeit,
-3. Massnahmen der sozialen Hilfe,
-4. administrative oder strafrechtliche Verfolgungen und Sanktionen.
-2 Wo dieses Gesetz Behörden und Funktionen bezeichnet, gilt es für beide
+<sup>1</sup> Personendaten dürfen nur bearbeitet werden, wenn:
 
-Geschlechter.
+- a) dafür eine gesetzliche Grundlage besteht oder
+- b) das Bearbeiten zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist
 
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-5
+<sup>2</sup> Für die Bearbeitung besonders schützenswerter Personendaten oder für ein Profiling ist eine Grundlage in einem Gesetz im formellen Sinn erforderlich, es sei denn, die Bearbeitung ist für eine in einem Gesetz im formellen Sinn festgelegte Aufgabe unentbehrlich.
 
-2
+<sup>3</sup> Die Behörden sorgen dafür, dass Personendaten richtig und, soweit es der Zweck des Bearbeitens verlangt, vollständig und aktualisiert sind.
 
-2.2511
-2. Abschnitt:
+<sup>4</sup> Personendaten dürfen nur rechtmässig, verhältnismässig und nach dem Grundsatz von Treu und Glauben bearbeitet werden. Sie dürfen nicht für einen Zweck bearbeitet werden, der mit dem Zweck der ursprünglichen Beschaffung unvereinbar ist.
 
-Bearbeiten von Personendaten
+###### Artikel 5 Auftragsbearbeitung
 
-Artikel 4
+<sup>1</sup> Die Bearbeitung von Personendaten kann vertraglich oder durch die Gesetzgebung einer Auftragsbearbeiterin oder einem Auftragsbearbeiter übertragen werden, wenn:
 
-Allgemeine Voraussetzungen
+- a) die Daten so bearbeitet werden, wie die verantwortliche Behörde selbst es tun dürfte und
+- b) keine gesetzliche oder vertragliche Geheimhaltungspflicht die Übertragung verbietet
 
-1 Personendaten dürfen nur bearbeitet werden, wenn
+<sup>2</sup> Die verantwortliche Behörde muss sich insbesondere vergewissern, dass die Auftragsbearbeiterin oder der Auftragsbearbeiter in der Lage ist, die Datensicherheit zu gewährleisten.
 
-a) dafür eine gesetzliche Grundlage besteht, oder
-b) das Bearbeiten zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist.
-2 Personendaten müssen richtig und, soweit es der Zweck des Bearbeitens
+<sup>3</sup> Die Auftragsbearbeiterin oder der Auftragsbearbeiter darf die Bearbeitung nur mit vorgängiger Genehmigung der verantwortlichen Behörde einem Dritten übertragen.
 
-verlangt, vollständig sein.
+<sup>4</sup> Sie oder er kann dieselben Rechtfertigungsgründe geltend machen wie die verantwortliche Behörde.
 
-3 Personendaten dürfen nur rechtmässig, verhältnismässig und nach dem
+###### Artikel 6 Beschaffen von Personendaten
 
-Grundsatz von Treu und Glauben bearbeitet werden. Sie dürfen nicht für
-einen Zweck bearbeitet werden, der mit dem Zweck der ursprünglichen
-Beschaffung unvereinbar ist.6
-Artikel 5
+<sup>1</sup> Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt die Behörde den Zweck und die Rechtsgrundlage des Bearbeitens bekannt.
 
-Verantwortlichkeit
+###### Artikel 7 Folgenabschätzung
 
-1 Für jede Datensammlung ist die Behörde verantwortlich, die sie zur Erfül-
+<sup>1</sup> Die verantwortliche Behörde erstellt vorgängig eine Datenschutz-Folgenabschätzung, wenn eine Bearbeitung ein hohes Risiko für die Persönlichkeit oder die Grundrechte der betroffenen Person mit sich bringen kann. Sind mehrere ähnliche Bearbeitungsvorgänge geplant, so kann eine gemeinsame Abschätzung erstellt werden.
 
-lung ihrer Aufgabe benötigt.
+<sup>2</sup> Das hohe Risiko ergibt sich, insbesondere bei Verwendung neuer Technologien, aus der Art, dem Umfang, den Umständen und dem Zweck der Bearbeitung. Es liegt namentlich vor:
 
-2 Bearbeiten mehrere Behörden Personendaten aus einer gemeinsamen
+- a) bei der umfangreichen Bearbeitung besonders schützenswerter Personendaten
+- b) wenn systematisch umfangreiche öffentliche Bereiche überwacht werden
 
-Datensammlung, trägt in erster Linie der Inhaber der Datensammlung die
-Verantwortung; jede Behörde bleibt aber für ihren Bereich verantwortlich.
-Artikel 6
+<sup>3</sup> Die Datenschutz-Folgenabschätzung enthält eine Beschreibung der geplanten Bearbeitung, eine Bewertung der Risiken für die Persönlichkeit oder die Grundrechte der betroffenen Person sowie die Massnahmen zum Schutz der Persönlichkeit und der Grundrechte.
 
-Beschaffen von Personendaten
+###### Artikel 8 Konsultation der beauftragten Person für Datenschutz
 
-Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt die
-Behörde den Zweck und die Rechtsgrundlage des Bearbeitens bekannt.
-Artikel 7
+<sup>1</sup> Ergibt sich aus der Datenschutz-Folgenabschätzung, dass die geplante Bearbeitung trotz der von der verantwortlichen Behörde vorgesehenen Massnahmen noch ein hohes Risiko für die Persönlichkeit oder die Grundrechte der betroffenen Person zur Folge hat, so holt sie vorgängig die Stellungnahme der beauftragten Person für Datenschutz ein.
 
-Bekanntgabe von Personendaten
-a) an andere Behörden
+<sup>2</sup> Die beauftragte Person für Datenschutz teilt der verantwortlichen Behörde innerhalb von zwei Monaten ihre Einwände gegen die geplante Bearbeitung mit. Diese Frist kann um einen Monat verlängert werden, wenn es sich um eine komplexe Datenbearbeitung handelt.
 
-1 Personendaten dürfen anderen Behörden nur bekanntgegeben werden,
+<sup>3</sup> Hat die beauftragte Person für Datenschutz Einwände gegen die geplante Bearbeitung, so schlägt sie der verantwortlichen Behörde geeignete Massnahmen vor.
 
-wenn
-a) hiezu eine gesetzliche Verpflichtung oder Ermächtigung besteht oder
-b) die Personendaten für den Empfänger zur Erfüllung einer gesetzlichen
-Aufgabe erforderlich sind oder
-c) es im Interesse der betroffenen Person liegt und diese ausdrücklich
-zugestimmt hat oder, falls sie dazu nicht in der Lage ist, ihre Zustimmung vorausgesetzt werden darf.
+###### Artikel 9 Bekanntgabe von Personendaten: Grundsatz
 
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-6
+<sup>1</sup> Personendaten dürfen nur bekanntgegeben werden, wenn:
 
-3
+- a) hierzu eine gesetzliche Grundlage gemäss Artikel 4 Absatz 1 und 2 besteht
+- b) die Bekanntgabe der Daten für die Empfängerin oder den Empfänger zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist
+- c) die betroffene Person der Bekanntgabe ausdrücklich zugestimmt hat oder, falls sie dazu nicht in der Lage ist, die Bekanntgabe im Interesse der betroffenen Person liegt und ihre Zustimmung vorausgesetzt werden darf
+- d) die Bekanntgabe notwendig ist, um das Leben oder die körperliche Unversehrtheit der betroffenen Person oder eines Dritten zu schützen, und es nicht möglich ist, innerhalb einer angemessenen Frist die Einwilligung der betroffenen Person einzuholen
+- e) die betroffene Person ihre Daten allgemein zugänglich gemacht und eine Bekanntgabe nicht ausdrücklich untersagt hat oder
+- f) die Empfängerin oder der Empfänger glaubhaft macht, dass die betroffene Person die Einwilligung verweigert oder Widerspruch gegen die Bekanntgabe einlegt, um ihr oder ihm die Durchsetzung von Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger Interessen zu verwehren; der betroffenen Person ist vorgängig Gelegenheit zur Stellungnahme zu geben, es sei denn, dies ist unmöglich oder mit unverhältnismässigem Aufwand verbunden
 
-2.2511
-2 Besondere Geheimhaltungspflichten bleiben vorbehalten.
+<sup>2</sup> Personendaten, die in allgemein zugänglichen amtlichen oder amtlich bewilligten Veröffentlichungen enthalten sind, dürfen nur in dem Umfang und entsprechend der Ordnung bekanntgegeben werden, wie sie veröffentlicht sind.
 
-Artikel 8
+<sup>3</sup> Die verantwortliche Behörde lehnt die Bekanntgabe ab, schränkt sie ein oder verbindet sie mit Auflagen, wenn:
 
-b) an Private
+- a) wesentliche öffentliche Interessen oder offensichtlich schutzwürdige Interessen der betroffenen Person es verlangen oder
+- b) gesetzliche Geheimhaltungspflichten oder besondere Datenschutzvorschriften es verlangen
 
-1 Personendaten dürfen Privaten nur bekanntgegeben werden, wenn
+###### Artikel 10 Bekanntgabe von Personendaten: ins Ausland
 
-a) hiezu eine gesetzliche Verpflichtung oder Ermächtigung besteht, oder
-b) es zur Erfüllung einer gesetzlichen Aufgabe erforderlich, oder
-c) es im Interesse der betroffenen Person liegt und diese ausdrücklich
-zugestimmt hat oder, falls sie dazu nicht in der Lage ist, ihre Zustimmung vorausgesetzt werden darf.
-2 Besondere Geheimhaltungspflichten bleiben vorbehalten.
-3 Personendaten, die in allgemein zugänglichen amtlichen oder amtlich
+<sup>1</sup> Personendaten dürfen in Länder der Europäischen Union sowie in Vertragsstaaten des Übereinkommens 108 des Europarats zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten bekannt gegeben werden, wenn die Voraussetzungen erfüllt sind, die für die Bekanntgabe von Daten im Inland erfüllt sein müssen.
 
-bewilligten Veröffentlichungen enthalten sind, dürfen nur in dem Umfang
-und entsprechend der Ordnung bekanntgegeben werden, wie sie veröffentlicht sind.
-Artikel 8a7
+<sup>2</sup> In Drittstaaten dürfen Personendaten nur bekannt gegeben werden, wenn zusätzlich zu den Voraussetzungen nach Absatz 1 eine der Voraussetzungen von Artikel 16 des Bundesgesetzes über den Datenschutz (SR 235.1) erfüllt ist.
 
-c) ins Ausland
+<sup>3</sup> Abweichend von Absatz 1 und 2 dürfen Personendaten ins Ausland bekanntgegeben werden, wenn:
 
-1 Personendaten dürfen ausländischen Stellen der Europäischen Union
+- a) die Bekanntgabe notwendig ist:
+  -  für die Wahrung eines überwiegenden öffentlichen Interesses
+  -  für die Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor einem Gericht oder einer anderen zuständigen ausländischen Behörde
+  -  um das Leben oder die körperliche Unversehrtheit der betroffenen Person oder einer Drittperson zu schützen, und es ist nicht möglich, innerhalb einer angemessenen Frist die Einwilligung der betroffenen Person einzuholen
+- b) die betroffene Person die Daten allgemein zugänglich gemacht und eine Bearbeitung nicht ausdrücklich untersagt hat
+- c) die Daten aus einem gesetzlich vorgesehenen Register stammen, das öffentlich oder Personen mit einem schutzwürdigen Interesse zugänglich ist, soweit im Einzelfall die gesetzlichen Voraussetzungen der Einsichtnahme erfüllt sind
 
-sowie Vertragsstaaten des Abkommens über den europäischen Wirtschaftsraum bekannt gegeben werden, wenn die Voraussetzungen erfüllt sind, die
-für die Bekanntgabe von Daten im Inland erfüllt sein müssen.
-2 Drittstaaten dürfen Personendaten nur bekannt gegeben werden, wenn
+<sup>4</sup> Werden Personendaten zur Information der Öffentlichkeit mittels automatisierter Informations- und Kommunikationsdienste allgemein zugänglich gemacht, so gilt dies nicht als Bekanntgabe ins Ausland, auch wenn die Daten vom Ausland aus zugänglich sind.
 
-zusätzlich zu den Voraussetzungen nach Absatz 1 feststeht, dass dadurch
-die Persönlichkeit der betroffenen Person nicht schwerwiegend gefährdet
-wird. Namentlich muss die Gesetzgebung des ersuchenden Drittstaats
-einen Datenschutz gewährleisten, der dem vorliegenden Gesetz entspricht.
-Der ersuchende Drittstaat hat das nachzuweisen.
-3 Im Zweifelsfall entscheidet die beauftragte Person für Datenschutz, ob die
+###### Artikel 11 Bearbeiten für nicht personenbezogene Zwecke
 
-datenschutzrechtlichen Voraussetzungen für den Datenaustausch erfüllt
-sind.
-Artikel 8b8
+<sup>1</sup> Personendaten dürfen für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung oder Statistik, bearbeiten, wenn:
 
-d) Abrufverfahren
+- a) die Daten anonymisiert werden, sobald der Bearbeitungszweck dies erlaubt
+- b) die verantwortliche Behörde privaten Personen besonders schützenswerte Personendaten nur so bekanntgibt, dass die betroffenen Personen nicht bestimmbar sind
+- c) die Empfängerin oder der Empfänger Dritten die Daten nur mit der Zustimmung der verantwortlichen Behörde weitergibt, welche die Daten bekanntgegeben hat und
+- d) die Ergebnisse nur so veröffentlicht werden, dass die betroffenen Personen nicht bestimmbar sind
 
-1 Personendaten dürfen durch ein Abrufverfahren zugänglich gemacht
+###### Artikel 12 Datensicherheit
 
-werden, wenn die Voraussetzungen nach Artikel 7 und 8 erfüllt sind.
+<sup>1</sup> Die verantwortliche Behörde und die Auftragsbearbeiterin oder der Auftragsbearbeiter gewährleisten durch geeignete technische und organisatorische Massnahmen eine dem Risiko angemessene Datensicherheit.
 
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-8
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-7
+<sup>2</sup> Die Massnahmen müssen es ermöglichen, Verletzungen der Datensicherheit zu vermeiden.
 
-4
+###### Artikel 13 Meldung der Verletzungen der Datensicherheit
 
-2.2511
-2 Bei besonders schützenswerten Personendaten ist zudem eine ausdrück-
+<sup>1</sup> Die verantwortliche Behörde meldet der beauftragten Person für Datenschutz so rasch als möglich eine Verletzung der Datensicherheit, die voraussichtlich zu einem hohen Risiko für die Persönlichkeit oder die Grundrechte der betroffenen Person führt.
 
-liche gesetzliche Grundlage erforderlich.
-Artikel 9
+<sup>2</sup> Die Auftragsbearbeiterin oder der Auftragsbearbeiter meldet der verantwortlichen Behörde so rasch als möglich eine Verletzung der Datensicherheit.
 
-e) weitere Einschränkungen9
+<sup>3</sup> Die verantwortliche Behörde informiert die betroffene Person, wenn es zu ihrem Schutz erforderlich ist oder die beauftragte Person für Datenschutz es verlangt. Sie nennt dabei mindestens die Art der Verletzung der Datensicherheit, deren Folgen und die ergriffenen oder vorgesehenen Massnahmen.
 
-Die verantwortliche Behörde kann die Bekanntgabe von Personendaten aus
-wichtigen öffentlichen oder schutzwürdigen privaten Interessen
-einschränken, mit Auflagen verbinden oder verweigern.
-Artikel 10
+<sup>4</sup> Die verantwortliche Behörde kann die Information an die betroffene Person einschränken, aufschieben oder darauf verzichten, wenn:
 
-Bearbeiten für Forschung, Planung und Statistik
+- a) private oder öffentliche Geheimhaltungsinteressen überwiegen
+- b) die Information unmöglich ist oder einen unverhältnismässigen Aufwand erfordert oder
+- c) die Information der betroffenen Person durch eine öffentliche Bekanntmachung in vergleichbarer Weise sichergestellt ist
 
-1 Personendaten dürfen für nicht personenbezogene Zwecke, insbesondere
+<sup>5</sup> Eine Meldung, die aufgrund dieses Artikels erfolgt, darf in einem Strafverfahren gegen die meldepflichtige Person nur mit deren Einverständnis verwendet werden.
 
-für Forschung, Planung und Statistik bearbeitet werden, wenn
-a) die Daten anonymisiert werden, sobald der Zweck des Bearbeitens es
-erlaubt, und
-b) die Ergebnisse so veröffentlicht werden, dass die betroffenen Personen
-nicht bestimmbar sind.
-2 Anderen Behörden werden Personendaten, die sie für nicht personenbe-
+# 3 Datensammlungen
 
-zogene Zwecke zu bearbeiten haben, bekanntgegeben, wenn keine besonderen Geheimhaltungsbestimmungen entgegenstehen und sichergestellt ist,
-dass diese Behörden die Anforderungen nach Absatz 1 erfüllen.
-Artikel 11
+###### Artikel 14 Register
 
-Datensicherung
+<sup>1</sup> Der Kanton, die Gemeinden sowie die öffentlich-rechtlichen Körperschaften und Anstalten führen über ihre Datensammlungen ein öffentliches Register.
 
-Wer Personendaten bearbeitet, sorgt für ihre Sicherung vor Verlust,
-Entwendung, unbefugter Bearbeitung oder Kenntnisnahme.
-3. Abschnitt:
+<sup>2</sup> Das Register enthält für jede Datensammlung Angaben über die Rechtsgrundlage, den Zweck und die Mittel der Bearbeitung, die Art und die Herkunft der bearbeiteten Personendaten sowie die an der Datensammlung beteiligten Stellen und die regelmässigen Datenempfängerinnen und ‑empfänger.
 
-Datensammlungen
+###### Artikel 15 Archivierung oder Vernichtung
 
-Artikel 12
+<sup>1</sup> Werden Datensammlungen und Personendaten nicht mehr ständig benötigt, hat die verantwortliche Behörde die allfällige Archivierung mit den zuständigen öffentlichen Archiven abzuklären.
 
-Register
+<sup>2</sup> Nicht als archivwürdig bezeichnete Personendaten werden vernichtet, es sei denn, diese:
 
-1 Der Kanton, die Gemeinden sowie die öffentlich-rechtlichen Körper-
+- a) werden anonymisiert oder
+- b) müssen zu Beweis- oder Sicherheitszwecken oder zur Wahrung der schutzwürdigen Interessen der betroffenen Person aufbewahrt werden
 
-schaften und Anstalten führen über ihre Datensammlungen ein öffentliches
-Register.
-2 Das Register enthält für jede Datensammlung Angaben über die Rechts-
+<sup>3</sup> Der Regierungsrat regelt in einem Reglement das Verfahren der Archivierung und die Benützung des Staatsarchivs.
 
-grundlage, den Zweck und die Mittel der Bearbeitung, die Art und die
-Herkunft der bearbeiteten Personendaten sowie die an der Datensammlung
-beteiligten Stellen und die regelmässigen Datenempfänger.
+# 4 Rechte der betroffenen Personen
 
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-9
+###### Artikel 16 Einsicht in die Register
 
-5
+<sup>1</sup> Jede Person kann in die Register der Datensammlungen Einsicht nehmen.
 
-2.2511
-Artikel 13
+###### Artikel 17 Auskunftsrecht
 
-Archivierung oder Vernichtung
+<sup>1</sup> Jede Person kann von der verantwortlichen Behörde Auskunft verlangen, ob Personendaten über sie bearbeitet werden.
 
-1 Werden Datensammlungen und Personendaten nicht mehr benötigt, sind
+<sup>2</sup> Die betroffene Person erhält diejenigen Informationen, die erforderlich sind, damit sie ihre Rechte nach diesem Gesetz geltend machen kann und eine transparente Datenbearbeitung gewährleistet ist.
 
-sie zu vernichten. Vor der Vernichtung hat die verantwortliche Behörde die
-allfällige Archivierung mit den zuständigen öffentlichen Archiven abzuklären.
-2 Datensammlungen und Personendaten werden archiviert, soweit sie zu
+<sup>3</sup> Lässt die verantwortliche Behörde Personendaten von einer Auftragsbearbeiterin oder einem Auftragsbearbeiter bearbeiten, so bleibt sie auskunftspflichtig.
 
-Sicherungs- und Beweiszwecken oder für die wissenschaftliche Forschung
-benötigt werden. Für alle übrigen Personendaten stellt die verantwortliche
-Behörde in Zusammenarbeit mit dem zuständigen Archiv fest, wann und
-unter welchen Bedingungen diese zu vernichten sind.
-3 Der Regierungsrat regelt in einem Reglement das Verfahren der Archi-
+<sup>4</sup> Niemand kann im Voraus auf das Auskunftsrecht verzichten.
 
-vierung und die Benützung des Staatsarchives.
-4. Abschnitt:
+###### Artikel 18 Einschränkungen
 
-Rechte der betroffenen Personen
+<sup>1</sup> Die Auskunft kann eingeschränkt oder verweigert werden, wenn wichtige öffentliche oder schutzwürdige private Interessen dies erfordern.
 
-Artikel 14
+<sup>2</sup> Kann die Auskunft der gesuchstellenden Person nicht gewährt werden, weil sie zu stark belastet würde, kann sie einer Person ihres Vertrauens erteilt werden.
 
-Einsicht in die Register
+###### Artikel 19 Berichtigung
 
-Jede Person kann in die Register der Datensammlungen Einsicht nehmen.
-Artikel 15
+<sup>1</sup> Jede Person kann bezüglich ihrer eigenen Daten von der verantwortlichen Behörde verlangen, dass unrichtige Personendaten berichtigt oder ergänzt werden.
 
-Einsichtnahme in Daten
+<sup>2</sup> Bestreitet die verantwortliche Behörde die Unrichtigkeit, so hat sie die Richtigkeit der Personendaten zu beweisen.
 
-Jede Person kann von der verantwortlichen Behörde Einsicht in die Daten
-verlangen, die über sie in einer im Register enthaltenen Datensammlung
-vorhanden sind.
-Artikel 16
+<sup>3</sup> Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen werden, insbesondere von solchen, die eine Wertung menschlichen Verhaltens enthalten, kann die betroffene Person die Aufnahme einer Gegendarstellung verlangen.
 
-Einschränkungen
+###### Artikel 20 Unterlassungs-, Beseitigungs- und Feststellungsanspruch
 
-1 Die Einsicht in Personendaten kann eingeschränkt oder verweigert
+<sup>1</sup> Jede Person kann bezüglich ihrer eigenen Daten von der verantwortlichen Behörde verlangen, dass:
 
-werden, wenn wichtige öffentliche oder schutzwürdige private Interessen
-dies erfordern.
-2 Kann die Einsicht der gesuchstellenden Person nicht gewährt werden, weil
+- a) ein widerrechtliches Bearbeiten von Personendaten unterlassen wird
+- b) die Folgen eines widerrechtlichen Bearbeitens beseitigt werden
+- c) die Widerrechtlichkeit einer Bearbeitung schriftlich festgestellt wird
 
-sie zu stark belastet würde, kann sie einer Person ihres Vertrauens ermöglicht werden.
-Artikel 17
+###### Artikel 21 Rechtsschutz
 
-Berichtigung
+<sup>1</sup> Die Einschränkung oder Verweigerung des Rechts auf Einsicht, Berichtigung oder Unterlassung ist der gesuchstellenden Person in Form einer beschwerdefähigen Verfügung zu eröffnen.
 
-1 Jede Person kann bezüglich ihrer eigenen Daten von der verantwortlichen
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-Behörde verlangen, dass unrichtige Personendaten berichtigt oder ergänzt
-werden.
-2 Bestreitet die Behörde die Unrichtigkeit, so hat sie die Richtigkeit der
+###### Artikel 22 Gebühren
 
-Personendaten zu beweisen.
+<sup>1</sup> Einsichtnahme, Auskunft und Berichtigung sind grundsätzlich gebührenfrei.
 
-6
+<sup>2</sup> Ausnahmsweise kann eine Gebühr erhoben werden, wenn die Behandlung eines Auskunftsgesuchs einen erheblichen Verwaltungsaufwand erfordert oder wenn die betroffene Person wiederholt in dieselben Daten Einsicht nimmt oder darüber Auskunft verlangt.
 
-2.2511
-3 Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten
+# 5 Kantonale Datenschutzbeauftragte oder kantonaler Datenschutzbeauftragter
 
-bewiesen werden, insbesondere von solchen, die eine Wertung menschlichen Verhaltens enthalten, kann die betroffene Person die Aufnahme einer
-Gegendarstellung verlangen.
-Artikel 18
+###### Artikel 23 Beauftragte Person für Datenschutz: Wahl und Stellung
 
-Unterlassungs-, Beseitigungs- und Feststellungsanspruch
+<sup>1</sup> Der Landrat wählt auf Antrag des Regierungsrats die beauftragte Person für Datenschutz sowie eine Stellvertretung. Die Amtsdauer beträgt vier Jahre.
 
-Jede Person kann bezüglich ihrer eigenen Daten von der verantwortlichen
-Behörde verlangen, dass:
-a) ein widerrechtliches Bearbeiten von Personendaten unterlassen wird;
-b) die Folgen eines widerrechtlichen Bearbeitens beseitigt werden;
-c) die Widerrechtlichkeit einer Bearbeitung schriftlich festgestellt wird.
-Artikel 19
+<sup>2</sup> Die beauftragte Person für Datenschutz erfüllt ihre Aufgaben selbstständig, unabhängig, unparteilich und ohne fachliche Weisungsgebundenheit.
 
-Rechtsschutz
+<sup>3</sup> Ein öffentliches Amt, eine Nebenbeschäftigung oder eine allfällige zusätzliche Erwerbstätigkeit bedarf der Bewilligung des Regierungsrats. Die Bewilligung wird erteilt, wenn die Tätigkeit die Ausübung der Funktion sowie Unabhängigkeit und Ansehen nicht beeinträchtigt.
 
-1 Die Einschränkung oder Verweigerung des Rechts auf Einsicht, Berichti-
+<sup>4</sup> Die beauftragte Person für Datenschutz steht unter der Oberaufsicht des Landrats, beantragt ihm die finanziellen Mittel, die erforderlich sind, um ihre Aufgabe zu erfüllen, verfügt über diese Mittel und ist im Rahmen der bewilligten Kredite zuständig, Angestellte zu beschäftigen und deren Arbeitsverhältnis zu regeln. Administrativ ist sie der zuständigen Direktion[^1] zugeordnet.
 
-gung oder Unterlassung ist der gesuchstellenden Person in Form einer
-beschwerdefähigen Verfügung zu eröffnen.
+<sup>5</sup> Der Landrat kann die beauftragte Person für Datenschutz vor Ablauf der Amtsdauer des Amtes entheben, wenn diese:
 
-2 Das Verfahren richtet sich nach den Bestimmungen der Verordnung über
+- a) vorsätzlich oder grobfahrlässig Amtspflichten schwer verletzt hat oder
+- b) die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat
 
-die Verwaltungsrechtspflege.10 11
-Artikel 20
+<sup>6</sup> Mit Genehmigung des Landrats kann der Regierungsrat die Aufgaben der beauftragten Person für Datenschutz einer geeigneten Person oder Stelle eines andern Kantons übertragen oder mit andern Kantonen ein gemeinsames Organ für diese Aufgaben einrichten.
 
-Gebühren
+###### Artikel 24 Beauftragte Person für Datenschutz: Aufgaben
 
-1 Einsichtnahme und Auskunft sind gebührenfrei.
-2 Ausnahmsweise kann eine Gebühr erhoben werden, wenn die Behand-
+<sup>1</sup> Die beauftragte Person für Datenschutz ist das kantonale Kontrollorgan für Datenschutz.
 
-lung eines Auskunftsgesuches einen erheblichen Verwaltungsaufwand
-erfordert oder wenn die betroffene Person wiederholt in dieselben Daten
-Einsicht nimmt oder darüber Auskunft verlangt.
-5. Abschnitt:
+<sup>2</sup> Sie:
 
-Aufsichtsstelle
+- a) überwacht die Anwendung der Vorschriften über den Datenschutz
+- b) berät die Behörden bei der Anwendung der Vorschriften über den Datenschutz
+- c) nimmt Stellung zu Entwürfen von Erlassen und zu Massnahmen, die für den Datenschutz von erheblicher Bedeutung sind
+- d) vermittelt zwischen Behörden untereinander und zwischen Behörden und Privaten
+- e) verfolgt die für den Schutz von Personendaten massgeblichen Entwicklungen
+- f) sensibilisiert die datenbearbeitenden Behörden für ihre datenschutzrechtlichen Pflichten und die Öffentlichkeit für die Anliegen des Datenschutzes
 
-Artikel 2112
+<sup>3</sup> Die beauftragte Person für Datenschutz erfüllt diese Aufgaben, indem sie insbesondere:
 
-Beauftragte Person für Datenschutz
-a) Wahl und Stellung
+- a) Kontrollen bei den Behörden durchführt, die diesem Gesetz unterstehen
+- b) geplante Einrichtungen zu Datenbearbeitungen, die besondere Risiken für die Rechte und Freiheit der betroffenen Personen in sich bergen, vor der Inbetriebnahme überprüft
+- c) Anfragen und Eingaben, die betroffene Personen hinsichtlich ihrer Rechte auf Datenschutz vorbringen, behandelt und allenfalls Empfehlungen oder Verfügungen gegenüber den verantwortlichen Behörden erlässt
+- d) mit den Kontrollorganen der anderen Kantone, des Bundes und des Auslands zusammenarbeitet
+- e) dem Landrat gegenüber regelmässig Rechenschaft über ihre Tätigkeit ablegt. Sie kann wichtige Feststellungen und Massnahmen im Bereich des Datenschutzes veröffentlichen
 
-1 Der Regierungsrat wählt eine Person als Beauftragte für Datenschutz
+<sup>4</sup> Nicht der Aufsicht der beauftragten Person für Datenschutz unterstehen Personendatenbearbeitungen in hängigen Verfahren der Zivil- und Strafrechtspflege sowie während staats- und verwaltungsrechtlichen Verfahren mit Ausnahme erstinstanzlicher Verwaltungsverfahren.
 
-sowie eine Stellvertretung. Das Auftragsverhältnis darf nur gekündigt
+###### Artikel 25 Beauftragte Person für Datenschutz: Befugnisse
 
-RB 2.2345
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-12
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-10
-11
+<sup>1</sup> Die beauftragte Person für Datenschutz wird von Amtes wegen oder auf Anzeige hin tätig.
 
-7
+<sup>2</sup> Sie klärt den Sachverhalt von Amtes wegen ab und ist berechtigt, bei den verantwortlichen Behörden und bei Auftragsbearbeiterinnen oder Auftragsbearbeitern ungeachtet einer allfälligen Geheimhaltungspflicht Auskünfte einzuholen, Akten und Dokumente herauszuverlangen und sich Datenbearbeitungen vorführen zu lassen. Die verantwortlichen Behörden und die Auftragsbearbeiterinnen oder Auftragsbearbeiter sind zur Mitwirkung verpflichtet.
 
-2.2511
-werden, wenn ein sachlich zureichender Grund vorliegt. Dabei sind die
-Bestimmungen über den Kündigungsschutz nach der Personalverordnung 13
-sinngemäss anzuwenden.
-2 Die beauftragte Person für Datenschutz erfüllt ihre Aufgaben unabhängig
+<sup>3</sup> Stellt die beauftragte Person für Datenschutz fest, dass Vorschriften über den Datenschutz verletzt werden, versucht sie mit der verantwortlichen Behörde oder der Auftragsbearbeiterin oder dem Auftragsbearbeiter eine einvernehmliche Lösung zu finden.
 
-und selbstständig. Administrativ ist sie der zuständigen Direktion 14 zugeordnet.
+<sup>4</sup> Bei Uneinigkeit kann die beauftragte Person für Datenschutz gegenüber der verantwortlichen Behörde oder der Auftragsbearbeiterin oder dem Auftragsbearbeiter eine Verfügung erlassen.
 
-3 Sie steht unter der Oberaufsicht des Landrats, beantragt ihm die finanzi-
+<sup>5</sup> Verfügungen der beauftragten Person für Datenschutz sind direkt mit Verwaltungsgerichtsbeschwerde beim Obergericht anfechtbar.
 
-ellen Mittel, die erforderlich sind, um ihre Aufgabe zu erfüllen, verfügt über
-diese Mittel und ist im Rahmen der bewilligten Kredite zuständig, Angestellte zu beschäftigen und deren Arbeitsverhältnis zu regeln.
-4 Im Rahmen dieser Bestimmung ist der Regierungsrat ermächtigt, die
+###### Artikel 26 Beauftragte Person für Datenschutz: Schweigepflicht
 
-Aufgaben der beauftragten Person für Datenschutz einer geeigneten Person
-oder Stelle eines andern Kantons zu übertragen oder mit andern Kantonen
-ein gemeinsames Organ für diese Aufgaben einzurichten.
-Artikel 2215
+<sup>1</sup> Die beauftragte Person für Datenschutz, ihre Stellvertretung sowie ihre Hilfspersonen sind in Bezug auf Informationen und Personendaten, die sie bei ihrer Tätigkeit erfahren, zur gleichen Verschwiegenheit verpflichtet wie die verantwortliche Behörde.
 
-b) Aufgaben
+# 6 Übergangs- und Schlussbestimmungen
 
-1 Die beauftragte Person für Datenschutz ist kantonales Kontrollorgan im
+###### Artikel 27 Ausführungsbestimmungen
 
-Sinne des Bundesgesetzes über den Datenschutz 16.
-2 Sie:
+<sup>1</sup> Der Regierungsrat kann zu diesem Gesetz Ausführungsbestimmungen erlassen.
 
-a) überwacht die Anwendung der Vorschriften über den Datenschutz;
-b) berät die Behörden bei der Anwendung der Vorschriften über den Datenschutz;
-c) nimmt Stellung zu Entwürfen von Erlassen und zu Massnahmen, die für
-den Datenschutz von erheblicher Bedeutung sind;
-d) vermittelt zwischen Behörden und Privaten.
-3 Die beauftragte Person für Datenschutz erfüllt diese Aufgaben, indem sie
+###### Artikel 28 Strafbestimmungen
 
-insbesondere:
-a) Kontrollen bei den Behörden durchführt, die dem Datenschutzgesetz 17
-unterstehen;
-b) geplante Einrichtungen zu Datenbearbeitungen, die besondere Risiken
-für die Rechte und Freiheit der betroffenen Personen in sich bergen, vor
-der Inbetriebnahme überprüft;
-c) Eingaben behandelt, die den Datenschutz betreffen;
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-RB 2.4211
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-15
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-16
-SR 235.1
-17
-RB 2.2511
-13
-14
+- a) der beauftragten Person für Datenschutz bei der Abklärung des Sachverhalts vorsätzlich falsche Auskünfte erteilt oder die Mitwirkung verweigert
+- b) Personendaten im Sinne von Artikel 11 bearbeitet und dabei die Voraussetzungen dieser Bestimmung missachtet
+- c) Personendaten im Auftrag einer Behörde bearbeitet und dabei die Daten auftragswidrig verwendet oder bekannt gibt
 
-8
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der Strafrechtspflege.
 
-2.2511
-d) gemäss Artikel 22a Rechtsmittel ergreift, falls ihren Empfehlungen nicht
-entsprochen wird;
-e) mit den Kontrollorganen der anderen Kantone, des Bundes und des
-Auslandes zusammenarbeitet;
-f) dem Landrat gegenüber Rechenschaft über ihre Tätigkeit ablegt. Sie
-kann wichtige Feststellungen und Massnahmen im Bereich des Datenschutzes veröffentlichen.
-Artikel 22a18 c) Befugnisse
-1 Die beauftragte Person für Datenschutz wird von Amtes wegen oder auf
+###### Artikel 29 Aufhebung bisherigen Rechts
 
-Anzeige hin tätig.
+<sup>1</sup> Das Gesetz vom 20. Februar 1994 über den Schutz von Personendaten (Datenschutzgesetz; DSG) wird aufgehoben.
 
-2 Sie klärt den Sachverhalt von Amtes wegen ab und ist berechtigt, bei den
+###### Artikel 30 Änderung bisherigen Rechts[^2]
 
-verantwortlichen Behörden und bei Dritten, die beauftragt sind, Daten zu
-bearbeiten, oder denen Daten bekannt gegeben worden sind, ungeachtet
-einer allfälligen Geheimhaltungspflicht Auskünfte einzuholen, Akten und
-Dokumente herauszuverlangen und sich Datenbearbeitungen vorführen zu
-lassen. Die verantwortlichen Behörden und die Dritten sind zur Mitwirkung
-verpflichtet.
-3 Stellt die beauftragte Person für Datenschutz fest, dass Vorschriften über
+###### Artikel 31 Übergangsbestimmung
 
-den Datenschutz verletzt werden, gibt sie den verantwortlichen Behörden
-und den Dritten eine Empfehlung ab. Weigern sie sich, der Empfehlung
-stattzugeben, teilen sie das der beauftragten Person für Datenschutz innert
-30 Tagen mit einer anfechtbaren Verfügung mit.
-4 Die beauftragte Person für Datenschutz ist berechtigt, die Verfügung
+<sup>1</sup> Die Rechtmässigkeit bestehender Datenbearbeitungen beurteilt sich während längstens zwei Jahren nach Inkrafttreten dieses Gesetzes nach dem alten Recht, wenn der Bearbeitungszweck unverändert bleibt und keine neuen Daten beschafft werden.
 
-gemäss Absatz 3 nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege19 anzufechten.
-Artikel 22b20 d) Schweigepflicht
-Die beauftragte Person für Datenschutz, ihre Stellvertretung sowie ihre
-Hilfspersonen sind in Bezug auf Informationen und Personendaten, die sie
-bei ihrer Tätigkeit erfahren, zur gleichen Verschwiegenheit verpflichtet wie
-die verantwortliche Behörde.
+<sup>2</sup> Die beauftragte Person für Datenschutz wird erstmals zu Beginn der nächsten Legislaturperiode nach neuem Recht gewählt.
 
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-19
-RB 2.2345
-20
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-18
+###### Artikel 32 Inkrafttreten
 
-9
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Es tritt am 11. November 2023 in Kraft.
 
-2.2511
-6. Abschnitt:
+AB 02.06.2023
 
-Übergangs- und Schlussbestimmungen
+# Änderungstabelle - Nach Beschluss
 
-Artikel 2321
-Artikel 24
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 22.10.2023 | 11.11.2023 | Erlass | Erstfassung | AB 02.06.2023 |
 
-Ausführungsbestimmungen
+# Änderungstabelle - Nach Artikel
 
-Der Regierungsrat kann zu diesem Gesetz Ausführungsbestimmungen
-erlassen.
-Artikel 24a22 Strafbestimmungen
-1 Mit Busse wird bestraft, wer:
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.10.2023 | 11.11.2023 | Erstfassung | AB 02.06.2023 |
 
-a) der beauftragten Person für Datenschutz bei der Abklärung des Sachverhalts vorsätzlich falsche Auskünfte erteilt oder die Mitwirkung verweigert;
-b) Personendaten im Sinne von Artikel 10 bearbeitet und dabei die Voraussetzungen dieser Bestimmung missachtet;
-c) Personendaten im Auftrag einer Behörde bearbeitet und dabei die Daten
-auftragswidrig verwendet oder bekannt gibt.
-2 Das Verfahren richtet sich nach den Bestimmungen der Strafrechtspflege.
-
-Artikel 25
-
-Inkrafttreten
-
-1 Dieses Gesetz unterliegt der Volksabstimmung.
-2 Es tritt am 1. Mai 1994 in Kraft.
-
-Im Namen des Volkes
-Der Landammann: Dr. Hansruedi Stadler
-Der Kanzleidirektor: Dr. Peter Huber
-
-Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-22
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-21
-
-10
+[^1]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Die Änderungen wurden in den entsprechenden Erlassen eingefügt.
