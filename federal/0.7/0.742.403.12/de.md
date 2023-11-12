@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2006-485-20231101-de-xml-2.xml"
+version: "2023-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20231113/de/xml/fedlex-data-admin-ch-eli-cc-2006-485-20231113-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Originaltext
 
 Abgeschlossen in Vilnius am 3. Juni 1999 <br>Von der Bundesversammlung genehmigt am 14. Dezember 2001[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 2002 <br>Für die Schweiz in Kraft getreten am 1. Juli 2006
 
-(Stand am 1. November 2023)
+(Stand am 13. November 2023)
 
 In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 1980[^2], im Folgenden «COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte Generalversammlung der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF) abgehalten.
 
@@ -3238,10 +3238,11 @@ Meinungsverschiedenheiten betreffend die technische Zulassung von zur Verwendung
 
 § 4 Der Fachausschuss für technische Fragen kann Verfahren und Vorgehensweisen im Zusammenhang mit der technischen Zulassung von im internationalen Verkehr eingesetztem Eisenbahnmaterial empfehlen.
 
-Geltungsbereich am 8. August 2017
+Geltungsbereich am 13. November 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afghanistan <sup>a</sup> | 7. November | 2018 B | 1. Mai | 2019 |
 | Albanien* | 28. September | 2000 B | 1. Juli | 2006 |
 | Algerien | 4. Februar | 2003 | 1. Juli | 2006 |
 | Armenien <sup>a</sup> | 30. Dezember | 2010 B | 1. Juli | 2011 |
@@ -3251,7 +3252,7 @@ Geltungsbereich am 8. August 2017
 | Bulgarien | 29. November | 2004 | 1. Juli | 2006 |
 | Dänemark | 29. September | 2004 | 1. Juli | 2006 |
 | Deutschland | 05. September | 2003 | 1. Juli | 2006 |
-| Estland <sup>a</sup> | 20. August | 2008 B | 1. Januar | 2009 |
+| Estland <sup>b</sup> | 20. August | 2008 B | 1. Januar | 2009 |
 | Europäische Union | 23. Juni | 2011 B | 1. Juli | 2011 |
 | Finnland | 4. August | 2004 | 1. Juli | 2006 |
 | Frankreich | 29. Mai | 2006 | 1. Juli | 2006 |

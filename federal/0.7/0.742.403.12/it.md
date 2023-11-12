@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2006-485-20231101-it-xml-2.xml"
+version: "2023-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20231113/it/xml/fedlex-data-admin-ch-eli-cc-2006-485-20231113-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione <br>relativa ai trasporti internazionali ferroviari nel tenore del P
 
 Concluso a Vilnius il 3 giugno 1999<br>Approvato dall’Assemblea federale il 14 dicembre 2001[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 7 maggio 2002<br>Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 1° novembre 2023)
+(Stato 13 novembre 2023)
 
 In applicazione degli articoli 6 e 19 paragrafo 2 della Convenzione relativa ai trasporti internazionali ferroviari[^2], firmata a Berna il 9 maggio 1980, di seguito denominata «COTIF 1980», la quinta Assemblea generale dell’Organizzazione inter-governativa per i trasporti internazionali ferroviari (OTIF) si è tenuta a Vilnius dal 26 maggio al 3 giugno 1999.
 
@@ -3220,10 +3220,11 @@ Le controversie relative all’ammissione tecnica di veicoli destinati ad essere
 
 § 4 La Commissione di esperti tecnici può raccomandare procedure e procedimenti in relazione all’ammissione tecnica di materiale ferroviario impiegato nel traffico internazionale.
 
-Campo d’applicazione l’8 agosto 2017
+Campo d’applicazione il 13 novembre 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Afghanistan <sup>a</sup> | 7 novembre | 2018 A | 1° maggio | 2019 |
 | Albania<sup>*</sup> | 28 settembre | 2000 A | 1° luglio | 2006 |
 | Algeria | 4 febbraio | 2003 | 1° luglio | 2006 |
 | Armenia <sup>a</sup> | 30 dicembre | 2010 A | 1° luglio | 2011 |
@@ -3235,7 +3236,7 @@ Campo d’applicazione l’8 agosto 2017
 | Ceca, Repubblica<sup>*</sup> | 22 dicembre | 2003 | 1° luglio | 2006 |
 | Croazia | 9 marzo | 2001 | 1° luglio | 2006 |
 | Danimarca | 29 settembre | 2004 | 1° luglio | 2006 |
-| Estonia<sup>*</sup> <sup>a</sup> | 20 agosto | 2008 A | 1° gennaio | 2009 |
+| Estonia<sup>a</sup> | 20 agosto | 2008 A | 1° gennaio | 2009 |
 | Finlandia | 4 agosto | 2004 | 1° luglio | 2006 |
 | Francia | 29 maggio | 2006 | 1° luglio | 2006 |
 | Georgia<sup>*</sup> <sup>a</sup> | 24 ottobre | 2011 A | 1° maggio | 2012 |
@@ -3244,7 +3245,7 @@ Campo d’applicazione l’8 agosto 2017
 | Iran <sup>b</sup> | 15 giugno | 2004 A | 1° luglio | 2006 |
 | Irlanda <sup>b</sup> | 14 aprile | 2016 A | 14 aprile | 2016 |
 | Italia | 5 febbraio | 2015 | 5 febbraio | 2015 |
-| Lettonia<sup>* c</sup> | 2 aprile | 2004 | 1° luglio | 2006 |
+| Lettonia<sup>* c</sup> | 2 aprile | 2004 A | 1° luglio | 2006 |
 | Liechtenstein | 13 maggio | 2003 | 1° luglio | 2006 |
 | Lituania | 10 novembre | 2003 | 1° luglio | 2006 |
 | Lussemburgo | 29 giugno | 2006 | 1° luglio | 2006 |
@@ -3257,12 +3258,12 @@ Campo d’applicazione l’8 agosto 2017
 | Pakistan<sup>*</sup> <sup>a</sup> | 21 febbraio | 2013 A | 1° settembre | 2013 |
 | Polonia | 3 marzo | 2003 | 1° luglio | 2006 |
 | Portogallo<sup>*</sup> | 7 aprile | 2005 | 1° luglio | 2006 |
-| Regno Unito* | 29 giugno | 2006 | 1° luglio | 2006 |
+| Regno Unito<sup>*</sup> | 29 giugno | 2006 | 1° luglio | 2006 |
 | Romania<sup>*</sup> | 8 marzo | 2002 | 1° luglio | 2006 |
 | Russia<sup>*</sup> <sup>a</sup> | 21 agosto | 2009 A | 1° febbraio | 2010 |
 | Serbia <sup>b</sup> | 24 gennaio | 2001 A | 1° luglio | 2006 |
 | Siria | 4 luglio | 2005 | 1° luglio | 2006 |
-| Slovacchia* | 11 giugno | 2004 | 1° luglio | 2006 |
+| Slovacchia<sup>*</sup> | 11 giugno | 2004 | 1° luglio | 2006 |
 | Slovenia | 10 febbraio | 2004 | 1° luglio | 2006 |
 | Spagna <sup>b</sup> | 18 giugno | 2002 | 1° luglio | 2006 |
 | Svezia | 12 giugno | 2015 | 12 giugno | 2015 |
@@ -3272,18 +3273,13 @@ Campo d’applicazione l’8 agosto 2017
 | Ucraina<sup>*</sup> <sup>b</sup> | 26 ottobre | 2007 A | 1° novembre | 2007 |
 | Ungheria | 15 aprile | 2004 | 1° luglio | 2006 |
 | Unione europea | 23 giugno | 2011 A | 1° luglio | 2011 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell'Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF): www.otif.org > Français > L’OTIF > Convention, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
-| <sup>a</sup> Adesione alla Conv. dopo il 1° lug. 2006. |  |  |  |  |
-| <sup>d</sup> Adesione al Prot. del 1999. |  |  |  |  |
-| <sup>g</sup> Adesione alla Conv. entro il 3 giu. 1999 e l’entrata in vigore del Prot. 1999. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell'Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF): www.otif.org > Français > L’OTIF > Convention, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Adesione alla Conv. dopo il 1° lug. 2006.<sup>b</sup> Adesione al Prot. del 1999.<sup>c</sup> Adesione alla Conv. entro il 3 giu. 1999 e l’entrata in vigore del Prot. 1999. |  |  |  |  |
 
 Riserve e dichiarazioni
 
 **Dichiarazione della Confederazione Svizzera in relazione all’adesione dell’Unione europea alla COTIF**
 
-Depositata il 23 giugno 2011
-
-Entrata in vigore per la Svizzera il 1° luglio 2011
+Depositata il 23 giugno 2011<br>Entrata in vigore per la Svizzera il 1° luglio 2011
 
 A seguito della decisione relativa all’adesione dell’Unione europea alla COTIF, adottata il 23 giugno 2011 dalla 10<sup>a</sup> Assemblea generale dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF), la Svizzera ha depositato la seguente dichiarazione:
 
@@ -3302,7 +3298,7 @@ senza pregiudizio dell’oggetto e della finalità della COTIF, ma anche della s
 [^6]: Nuovo testo giusta la Dec. della Commissione di revisione del 26 giu. 2014, in vigore per la Svizzera dal 1° lug. 2015 (RU 2015 2131).
 [^7]: RS 0.111
 [^8]: Nuovo testo giusta la Dec. della Commissione di revisione del 10 dic. 2009 (RU 2011 5075). Aggiornata dalla Dec. della Commissione di revisione del 20 apr. 2015, in vigore per la Svizzera dal 1° mag. 2016 (RU 2019 2973).
-[^9]: Nuovo testo giusta le Dec. della Commissione di esperti RID dei 20 nov. 2009/20 mag. 2010, in vigore dal 1° gen. 2011 (RU 2011 2345).
+[^9]: Nuovo testo giusta le Dec. della Commissione di esperti RID dei 20 nov. 2009 /20 mag. 2010, in vigore dal 1° gen. 2011 (RU 2011 2345).
 [^10]: L’All. e le sue mod. non sono pubblicati né nella RU né nella RS. Il RID incluso il suo All. possono essere consultati sul sito Internet dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF): www.otif.org/.
 [^11]: Non pubblicata nella RU.
 [^12]: Direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, relativa all’interoperabilità del sistema ferroviario dell’Unione europea (GU L 138, del 26.5.2016, p. 44)
