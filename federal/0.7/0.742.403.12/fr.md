@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-485-20231101-fr-xml-2.xml"
+version: "2023-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20231113/fr/xml/fedlex-data-admin-ch-eli-cc-2006-485-20231113-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification suisse déposé le 7 mai 2002
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2006
 
-(État le 1<sup>er</sup> novembre 2023)
+(État le 13 novembre 2023)
 
 En application des art. 6 et 19, par. 2 de la Convention relative aux transports internationaux ferroviaires[^2], signée à Berne, le 9 mai 1980, ci-après appelée «COTIF 1980», la cinquième Assemblée générale de l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF) s’est tenue à Vilnius du 26 mai au 3 juin 1999.
 
@@ -3232,10 +3232,11 @@ Les différends relatifs à l’admission technique de véhicules destinés à �
 
 § 4 La Commission d’experts techniques peut recommander des méthodes et pratiques relatives à l’admission technique de matériel ferroviaire utilisé en trafic international.
 
-Champ d’application le 8 août 2017
+Champ d’application 13 novembre 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Afghanistan <sup>a</sup> | 7 novembre | 2018 A | 1<sup>er</sup> mai | 2019 |
 | Albanie* | 28 septembre | 2000 A | 1<sup>er</sup> juillet | 2006 |
 | Algérie | 4 février | 2003 | 1<sup>er</sup> juillet | 2006 |
 | Allemagne | 5 septembre | 2003 | 1<sup>er</sup> juillet | 2006 |
@@ -3248,16 +3249,16 @@ Champ d’application le 8 août 2017
 | Croatie | 9 mars | 2001 | 1<sup>er</sup> juillet | 2006 |
 | Danemark | 29 septembre | 2004 | 1<sup>er</sup> juillet | 2006 |
 | Espagne<sup>b</sup> | 18 juin | 2002 | 1<sup>er</sup> juillet | 2006 |
-| Estonie* <sup>a</sup> | 20 août | 2008 A | 1<sup>er</sup> janvier | 2009 |
+| Estonie <sup>a</sup> | 20 août | 2008 A | 1<sup>er</sup> janvier | 2009 |
 | Finlande | 4 août | 2004 | 1<sup>er</sup> juillet | 2006 |
-| France* | 29 mai | 2006 | 1<sup>er</sup> juillet | 2006 |
+| France | 29 mai | 2006 | 1<sup>er</sup> juillet | 2006 |
 | Géorgie* <sup>a</sup> | 24 octobre | 2011 A | 1<sup>er</sup> mai | 2012 |
 | Grèce | 2 juin | 2008 | 2 juin | 2008 |
 | Hongrie | 15 avril | 2004 | 1<sup>er</sup> juillet | 2006 |
 | Iran <sup>b</sup> | 15 juin | 2004 A | 1<sup>er</sup> juillet | 2006 |
 | Irlande <sup>b</sup> | 14 avril | 2016 A | 14 avril | 2016 |
 | Italie | 5 février | 2015 | 5 février | 2015 |
-| Lettonie*<sup>c</sup> | 2 avril | 2004 | 1<sup>er</sup> juillet | 2006 |
+| Lettonie*<sup>c</sup> | 2 avril | 2004 A | 1<sup>er</sup> juillet | 2006 |
 | Liechtenstein | 13 mai | 2003 | 1<sup>er</sup> juillet | 2006 |
 | Lituanie | 10 novembre | 2003 | 1<sup>er</sup> juillet | 2006 |
 | Luxembourg | 29 juin | 2006 | 1<sup>er</sup> juillet | 2006 |
@@ -3284,7 +3285,7 @@ Champ d’application le 8 août 2017
 | Turquie | 3 avril | 2006 | 1<sup>er</sup> juillet | 2006 |
 | Ukraine* <sup>b</sup> | 26 octobre | 2007 A | 1<sup>er</sup> novembre | 2007 |
 | Union européenne | 23 juin | 2011 A | 1<sup>er</sup> juillet | 2011 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation intergouvernementale pour les transports internationaux ferroviaires: www.otif.org > Français > L’OTIF > Convention, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Adhésion à la convention après le 1<sup>er</sup> juillet 2006.<sup>b</sup> Adhésion au Protocole de 1999.<sup>c</sup> Adhésion à la convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation intergouvernementale pour les transports internationaux ferroviaires: www.otif.org > Français > L’OTIF > Convention, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne<sup>a</sup> Adhésion à la convention après le 1<sup>er</sup> juillet 2006.<sup>b</sup> Adhésion au Protocole de 1999.<sup>c</sup> Adhésion à la convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999. |  |  |  |  |
 
 Réserves et déclarations
 
