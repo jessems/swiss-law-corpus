@@ -4,8 +4,8 @@ sr: "0.732.031.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/286"
 title: "Änderung vom 8. Juli 2005 des Übereinkommens vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial"
 lang: "de"
-version: "2022-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20220407/de/xml/fedlex-data-admin-ch-eli-cc-2016-286-20220407-de-xml-5.xml"
+version: "2023-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20231114/de/xml/fedlex-data-admin-ch-eli-cc-2016-286-20231114-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 
 In Kraft getreten für die Schweiz am 8. Mai 2016
 
-(Stand am 7. April 2022)
+(Stand am 14. November 2023)
 
 1. Der Titel des am 26. Oktober 1979[^2] angenommenen Übereinkommens über den physischen Schutz von Kernmaterial (im Folgenden als «Übereinkommen» bezeichnet) wird durch folgenden Titel ersetzt:
 
