@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.05"
 title: "Règlement sur l’exécution des peines et mesures"
 lang: "fr"
-version: "2019-05-15"
-source: "https://www.lexfind.ch/tolv/220686/fr"
+version: "2023-11-14"
+source: "https://www.lexfind.ch/tolv/232823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31951"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 4 55.05: Règlement sur l’exécution des peines et mesures(5) (REPM)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 mai 2019
+Dernières modifications au 14 novembre 2023
 
 Règlement sur l’exécution des
 peines et mesures
@@ -123,7 +123,7 @@ Office cantonal de la détention
 Art. 6
 Organisation
 L'organisation de l'office cantonal de la détention est définie par le règlement sur l'organisation de
-l'administration cantonale, du 1er juin 2018(6).
+l'administration cantonale, du 1er juin 2023(8).
 Art. 7
 Missions
 1 L'office cantonal de la détention conduit et met en œuvre la politique pénitentiaire définie par le Conseil d'Etat,
@@ -172,7 +172,7 @@ Compétences
 a) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 79a, al. 5, CP); (5)
 b) exprimer son point de vue en cas d’échec de la mise à l’épreuve consécutive à la libération conditionnelle
 de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a, al. 1, CP);
-c) faire exécuter la peine privative de liberté de substitution (art. 36, al. 1, et 106, al. 5, CP);(5)
+c) faire exécuter la peine privative de liberté de substitution (art. 36, al. 1, et 106, al. 5, CP); (5)
 d) statuer sur la demande de la victime, de ses proches ou d'un tiers à être informés en matière d'exécution
 d'une peine ou d'une mesure (art. 92a CP);(2)
 e) prendre toutes les décisions relatives à l'exécution des peines privatives de liberté et des mesures
@@ -286,7 +286,7 @@ rsGE E 4 55.05: Règlement sur l’exécution des peines et mesures(5) (REPM)
 missions de l'établissement de détention administrative de Favra sont régies par le
 concordat sur l'exécution de la détention administrative à l'égard des étrangers, du 4 juillet 1996, par la loi sur
 l'organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016, et par son
-règlement d'application, ainsi que par le règlement relatif à cet établissement.(4)
+règlement d'application, ainsi que par le règlement relatif à cet établissement. (4)
 Art. 17
 Plan d’exécution de la sanction pénale
 1 Un plan d’exécution de la sanction pénale en force ou subie à titre anticipé est établi par la direction de
@@ -385,11 +385,14 @@ rsGE E 4 55.05: Règlement sur l’exécution des peines et mesures(5) (REPM)
 a. : 11/2 (d. : 11/3 >> 11/2)
 6. n.t. : rectification selon 7C/1, B 2 05 (6)
 7. n. : 4
+8. n.t. : rectification selon 7C/1, B 2 05 (6)
 
 15.11.2018
 08.05.2019
+14.11.2023
 
 15.11.2018
 15.05.2019
+14.11.2023
 
 Source SILGENEVE PUBLIC, 6
