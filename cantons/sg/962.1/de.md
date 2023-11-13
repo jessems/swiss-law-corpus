@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.1"
 title: "Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.1/versions/2860/show_as_json"
+version: "2023-11-14"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.1/versions/3546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16343"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Schweizerischen Straf- und Jugendstrafprozessordnung
 
 (EG-StPO)
 
-vom 03.08.2010 (Stand 01.01.2020)
+vom 03.08.2010 (Stand 14.11.2023)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -497,15 +497,15 @@ als Gesetz:[^4]
 
 <sup>1</sup> Mit der Begnadigung können rechtskräftige Strafen ganz oder teilweise erlassen oder in mildere Strafen umgewandelt werden, wenn aussergewöhnliche Umstände vorliegen, die den Vollzug der Strafe im konkreten Fall als eine unbillige, nicht gerechtfertigte Massnahme erscheinen lassen.
 
-<sup>2</sup> Der Kantonsrat übt das Begnadigungsrecht bei Freiheitsstrafen von mehr als fünf Jahren aus. Im Übrigen übt die Regierung das Begnadigungsrecht aus.
+<sup>2</sup> Die Regierung übt das Begnadigungsrecht aus.\*
 
 ###### Art. 54 Gesuch und Verfahren
 
-<sup>1</sup> Die verurteilte Person oder eine andere in Art. 382 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^88] bezeichnete Person reicht das Begnadigungsgesuch schriftlich und begründet der Regierung ein. Ist diese zum Entscheid nicht zuständig, stellt sie dem Kantonsrat Antrag.
+<sup>1</sup> Die verurteilte Person oder eine andere in Art. 382 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^88] bezeichnete Person reicht das Begnadigungsgesuch schriftlich und begründet der Regierung ein.\*
 
-<sup>2</sup> Ist das Begnadigungsgesuch nicht offensichtlich unzulässig oder unbegründet, führt das zuständige Departement die notwendigen Erhebungen durch. Es kann den Strafvollzug bis zum Entscheid der Begnadigungsinstanz aufschieben oder unterbrechen. Auf Verfahren und Kosten werden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^89] sachgemäss angewendet.
+<sup>2</sup> Ist das Begnadigungsgesuch nicht offensichtlich unzulässig oder unbegründet, führt das zuständige Departement die notwendigen Erhebungen durch. Es kann den Strafvollzug bis zum Entscheid der Regierung aufschieben oder unterbrechen. Auf Verfahren und Kosten werden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^89] sachgemäss angewendet.\*
 
-<sup>3</sup> Der Entscheid über das Begnadigungsgesuch muss nicht begründet werden. Die Begnadigungsbehörde kann bestimmen, bis zu welchem Zeitpunkt ein neues Gesuch nicht zugelassen wird.
+<sup>3</sup> Der Entscheid über das Begnadigungsgesuch muss nicht begründet werden. Die Regierung kann bestimmen, bis zu welchem Zeitpunkt ein neues Gesuch nicht zugelassen wird.\*
 
 # (5.) V. Vollzug
 
@@ -893,6 +893,10 @@ nGS 45-102
 | Art. 50, Abs. 2 | geändert | 2018-028 | 30.01.2018 | 01.01.2018 |
 | Art. 51, Abs. 1, a) | aufgehoben | 2018-028 | 30.01.2018 | 01.01.2018 |
 | Art. 51, Abs. 1, b) | aufgehoben | 2018-028 | 30.01.2018 | 01.01.2018 |
+| Art. 53, Abs. 2 | geändert | 2023-062 | 14.11.2023 | 14.11.2023 |
+| Art. 54, Abs. 1 | geändert | 2023-062 | 14.11.2023 | 14.11.2023 |
+| Art. 54, Abs. 2 | geändert | 2023-062 | 14.11.2023 | 14.11.2023 |
+| Art. 54, Abs. 3 | geändert | 2023-062 | 14.11.2023 | 14.11.2023 |
 | Art. 55, Abs. 2 | geändert | 2018-028 | 30.01.2018 | 01.01.2018 |
 | Art. 55, Abs. 3 | geändert | 2018-028 | 30.01.2018 | 01.01.2018 |
 | Art. 55, Abs. 4 | eingefügt | 2018-028 | 30.01.2018 | 01.01.2018 |
@@ -996,6 +1000,10 @@ nGS 45-102
 | 30.01.2018 | 30.01.2018 | Art. 77, Abs. 2, b) | aufgehoben | 2018-028 |
 | 30.01.2018 | 30.01.2018 | Art. 78, Abs. 2 | geändert | 2018-028 |
 | 29.01.2019 | 01.01.2020 | Art. 30a | eingefügt | 2019-024 |
+| 14.11.2023 | 14.11.2023 | Art. 53, Abs. 2 | geändert | 2023-062 |
+| 14.11.2023 | 14.11.2023 | Art. 54, Abs. 1 | geändert | 2023-062 |
+| 14.11.2023 | 14.11.2023 | Art. 54, Abs. 2 | geändert | 2023-062 |
+| 14.11.2023 | 14.11.2023 | Art. 54, Abs. 3 | geändert | 2023-062 |
 
 [^1]: ABl 2009, 3121 ff.
 [^2]: SR 312.0; AS 1881 ff.
