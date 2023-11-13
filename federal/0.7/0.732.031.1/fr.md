@@ -4,8 +4,8 @@ sr: "0.732.031.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/286"
 title: "Amendement du 8 juillet 2005 de la Convention du 26 octobre 1979 sur la protection physique des matières nucléaires"
 lang: "fr"
-version: "2022-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20220407/fr/xml/fedlex-data-admin-ch-eli-cc-2016-286-20220407-fr-xml-5.xml"
+version: "2023-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20231114/fr/xml/fedlex-data-admin-ch-eli-cc-2016-286-20231114-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 octobre 2008
 
 Entré en vigueur pour la Suisse le 8 mai 2016
 
-(État le 7 avril 2022)
+(État le 14 novembre 2023)
 
 1. Le Titre de la Convention sur la protection physique des matières nucléaires[^2], adoptée le 26 octobre 1979 (ci-après dénommée «la Convention») est remplacé par le titre suivant:
 

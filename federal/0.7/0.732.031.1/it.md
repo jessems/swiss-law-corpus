@@ -4,8 +4,8 @@ sr: "0.732.031.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/286"
 title: "Modifica dell' 8 luglio 2005 della Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari"
 lang: "it"
-version: "2022-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20220407/it/xml/fedlex-data-admin-ch-eli-cc-2016-286-20220407-it-xml-5.xml"
+version: "2023-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20231114/it/xml/fedlex-data-admin-ch-eli-cc-2016-286-20231114-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Modifica della Convenzione del 26 ottobre 1979<br>sulla protezione fisica delle 
 
 Conclusa a Vienna l’8 luglio 2005<br>Approvata dall’Assemblea federale il 13 giugno 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 15 ottobre 2008<br>Entrata in vigore per la Svizzera l’8 maggio 2016
 
-(Stato 7 aprile 2022)
+(Stato 14 novembre 2023)
 
 1. Il titolo della Convenzione sulla protezione fisica delle materie nucleari, adottata il 26 ottobre 1979[^2](qui di seguito denominata «la Convenzione») è sostituito dal titolo seguente:
 
