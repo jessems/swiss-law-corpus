@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231726/fr"
+version: "2023-11-14"
+source: "https://www.lexfind.ch/tolv/232845/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 14 novembre 2023
 
 Règlement d'application de la loi
 sur l'information du public,
@@ -28,7 +28,7 @@ du 21 décembre 2011
 (Entrée en vigueur : 29 décembre 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 9, 11, 21 et 28 de la constitution de la République et canton de Genève, du 14 octobre 2012;(10)
+vu les articles 9, 11, 21 et 28 de la constitution de la République et canton de Genève, du 14 octobre 2012; (10)
 vu les articles 1 et suivants, notamment 3, 4, 10, 11, 19A, 28, alinéa 7, 36, alinéa 2, 39, 41, alinéa 1, lettre f, 50,
 alinéas 2 et 3, 51, alinéa 1, lettre b, 53, alinéa 3(7), 54, alinéa 3, 55, alinéa 4, 59, lettre d, 65 et 69, alinéa 8, de
 la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre
@@ -39,7 +39,7 @@ vu l’article 9 de la loi sur l’exercice des compétences du Conseil d’Etat
 16 septembre 1993;(8)
 vu l’article 2B de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
 établissements publics médicaux, du 4 décembre 1997;
-vu l’article 125 de la loi sur l’instruction publique, du 17 septembre 2015;(12)
+vu l’article 125 de la loi sur l’instruction publique, du 17 septembre 2015; (12)
 vu les articles 6 et 19 de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août
 2013(6);
 vu les articles 7 et 12 de la loi sur l’université, du 13 juin 2008;
@@ -57,18 +57,15 @@ Le présent règlement contient les dispositions d’exécution de la loi sur l'
 documents et la protection des données personnelles, du 5 octobre 2001 (ci-après : la loi).
 Art. 2
 Champ d’application
-1
-Le présent règlement s’applique :
+1 Le présent règlement s’applique :
 a) aux institutions publiques entrant dans le champ d’application de la loi selon l’article 3, alinéa 1, de la loi,
 sous réserve des compétences organisationnelles propres des institutions garanties par l’article 50 de la
 loi;
 b) aux personnes physiques et morales de droit privé au sens de l’article 3, alinéa 2, de la loi dans la seule
 mesure où elles remplissent les conditions légales et où leurs actes relèvent du titre II de la loi.
-2
-Le présent règlement vaut également comme prescriptions de substitution prises par le Conseil d’Etat en
+2 Le présent règlement vaut également comme prescriptions de substitution prises par le Conseil d’Etat en
 application de l’article 50, alinéa 3, de la loi, si les conditions préalables en sont remplies.
-3
-Le présent règlement ne s’applique pas au traitement de données personnelles par des institutions visées à
+3 Le présent règlement ne s’applique pas au traitement de données personnelles par des institutions visées à
 l’article 3 de la loi, lorsque celles-ci agissent en application de dispositions de droit fédéral, de droit intercantonal
 ou d’une législation spéciale de droit cantonal.
 Source SILGENEVE PUBLIC, 1
@@ -76,21 +73,18 @@ Source SILGENEVE PUBLIC, 1
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès aux ...
 Art. 3
 Liste des entités soumises à la loi
-1
-Les différentes institutions publiques auxquelles s’applique la loi selon l’article 3, alinéa 1, font l’objet d’une
+1 Les différentes institutions publiques auxquelles s’applique la loi selon l’article 3, alinéa 1, font l’objet d’une
 liste établie par le pouvoir dont elles dépendent ou sous la surveillance duquel elles sont placées. Cette liste
 est régulièrement mise à jour et rendue publique.
-2
-En ce qui concerne l’administration et les commissions dépendant du pouvoir exécutif, tiennent lieu de liste
+2 En ce qui concerne l’administration et les commissions dépendant du pouvoir exécutif, tiennent lieu de liste
 faisant foi :
-a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 1er juin 2018(19);
+a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 1 er juin 2023(25);
 b) pour les commissions dépendant du Conseil d'Etat, de la chancellerie d'Etat ou d'un département, le
 règlement sur les commissions officielles, du 10 mars 2010.
-3
-Les personnes physiques et morales de droit privé sur lesquelles une institution publique exerce une maîtrise
+3 Les personnes physiques et morales de droit privé sur lesquelles une institution publique exerce une maîtrise
 effective ou qui sont chargées de remplir des tâches de droit public cantonal ou communal en vertu de l’article 3,
 alinéa 2, de la loi font l’objet d’une liste établie et publiée chaque année par le département des finances, des
-ressources humaines et des affaires extérieures(24), au plus tard simultanément au dépôt du budget annuel.(15)
+ressources humaines et des affaires extérieures (24), au plus tard simultanément au dépôt du budget annuel.(15)
 
 Chapitre II
 
@@ -98,8 +92,7 @@ Information du public et accès aux documents
 
 Art. 4
 Information active (art. 18 de la loi)
-1
-Les institutions publiques entrant dans le champ d’application de la loi et du présent règlement sont tenues de
+1 Les institutions publiques entrant dans le champ d’application de la loi et du présent règlement sont tenues de
 rendre spontanément publics, prioritairement sous forme électronique :
 a) l’ensemble des ordonnances administratives organisationnelles ou interprétatives, sous réserve de l’article
 7, alinéas 2 et 3, du présent règlement;
@@ -110,19 +103,15 @@ d) la liste des commissions officielles comprenant la désignation de celles-ci,
 année de naissance des membres de celles-ci, la mention des entités qu’ils représentent et qui les ont
 désignés, l’adresse du secrétariat de la commission et le département ou le pouvoir dont la commission
 dépend.
-2
-Elles tiennent à jour les actes visés à la lettre a de l’alinéa 1 et communiquent toute modification de ceux-ci à
+2 Elles tiennent à jour les actes visés à la lettre a de l’alinéa 1 et communiquent toute modification de ceux-ci à
 leur responsable LIPAD ainsi qu’à leur autorité de surveillance.
-3
-Une information active par le biais d’Internet suffit à satisfaire au devoir d’information, au sens de l’article 18,
+3 Une information active par le biais d’Internet suffit à satisfaire au devoir d’information, au sens de l’article 18,
 alinéa 3, 2e phrase, de la loi, sauf disposition légale ou réglementaire contraire.
 Art. 5
 Documents accessibles sur requête (art. 24 de la loi)
-1
-Les types de documents accessibles ainsi que le service auprès duquel ils peuvent être demandés sur la base
+1 Les types de documents accessibles ainsi que le service auprès duquel ils peuvent être demandés sur la base
 de l’article 24, alinéa 1, de la loi figurent sur le site Internet de chaque département.
-2
-Demeurent réservés la faculté pour chaque département de faire également figurer sur son site les documents
+2 Demeurent réservés la faculté pour chaque département de faire également figurer sur son site les documents
 eux-mêmes, ainsi que les cas des articles 25 à 27 de la loi.
 Art. 6
 Notes à usage personnel (art. 25 de la loi)
@@ -135,11 +124,9 @@ c) les notes prises dans le cadre d’un entretien d’embauche et les écrits o
 la procédure, jusqu’à l’engagement ou la réponse négative à une postulation.
 Art. 7
 Exceptions à la transmission (art. 26 de la loi)
-1
-Les documents à la communication desquels un intérêt public ou privé prépondérant s’oppose sont soustraits
+1 Les documents à la communication desquels un intérêt public ou privé prépondérant s’oppose sont soustraits
 au droit d’accès institué par la loi.
-2
-Sont notamment soustraits au droit d'accès les documents suivants :
+2 Sont notamment soustraits au droit d'accès les documents suivants :
 a) toute directive organisationnelle qui vise à aménager des mesures de surveillance ou de contrôle dans les
 domaines de la sécurité de l'Etat, de la sécurité publique, des relations internationales de la Suisse et de
 la fiscalité notamment, et qui ont pour but de prévenir la commission d'infractions à des lois ou des
@@ -156,8 +143,7 @@ HES, du 10 octobre 2001, et 15 du règlement sur la collaboration hospitalo-univ
 corps professoral, du 19 janvier 2011;(14)
 d) le fichier contenant l’ensemble des données relatives au personnel (système d’information des ressources
 humaines).
-3
-Sont également soustraits au droit d’accès au sens de l’article 26, alinéa 3, de la loi les notes, avis de droit,
+3 Sont également soustraits au droit d’accès au sens de l’article 26, alinéa 3, de la loi les notes, avis de droit,
 correspondances, courriels, rapports et autres écrits échangés :
 a) entre membres du Conseil d’Etat, de délégations de celui-ci, du collège des secrétaires généraux ou des
 collèges spécialisés;
@@ -173,56 +159,45 @@ Art. 9
 
 Interpellation de tiers ou d’institutions
 (art. 28, al. 4, de la loi)
-1
-Ne constitue pas un tiers devant être consulté au sens de l’article 28, alinéa 4, de la loi :
+1 Ne constitue pas un tiers devant être consulté au sens de l’article 28, alinéa 4, de la loi :
 a) le mandataire, le prestataire de service lié à une institution par un contrat de droit privé ou public ou le
 représentant autorisé de l’institution;
 b) un autre organe au sein de la même institution;
 c) le délégataire d’une tâche publique;
 d) la personne physique agissant comme organe de fait de l’institution.
-2
-Il n’y a pas lieu à consultation d’une autre institution au sens de l’article 28, alinéa 4, de la loi, lorsque le
+2 Il n’y a pas lieu à consultation d’une autre institution au sens de l’article 28, alinéa 4, de la loi, lorsque le
 document concerne les membres d’une même unité organisationnelle (secrétariat général, services généraux,
 office, service, direction générale, direction) et pour autant que celle-ci soit définie dans le règlement sur
-l'organisation de l'administration cantonale, du 1er juin 2018(19).
-3
-Les institutions et les tiers détenteurs d’un document dont ils ne sont ni les auteurs, ni les destinataires directs,
+l'organisation de l'administration cantonale, du 1er juin 2023(25).
+3 Les institutions et les tiers détenteurs d’un document dont ils ne sont ni les auteurs, ni les destinataires directs,
 doivent transmettre à ceux-ci, pour avis, en application de l’article 28, alinéa 4, toute requête relative à ce
 document.
 Acceptation tacite
-4
-Le silence d’une institution ou d’un tiers interpellés par l’institution en application de l’article 28, alinéa 4, de la
+4 Le silence d’une institution ou d’un tiers interpellés par l’institution en application de l’article 28, alinéa 4, de la
 loi, vaut acceptation de la transmission du document, pour autant que leur attention ait été au préalable attirée
 sur cette conséquence et que l’objet de la requête ait été précisément annoncé, tout comme le délai dans lequel
 la réponse est attendue.
-5
-Le bref délai prévu à l’article 28, alinéa 4, de la loi doit être fixé en considération de la nature de la requête et
+5 Le bref délai prévu à l’article 28, alinéa 4, de la loi doit être fixé en considération de la nature de la requête et
 du temps prévisible pour y répondre. Ce délai ne doit pas excéder en principe une semaine.
 Art. 10
 
 Procédure de médiation (art. 30 de la loi)
 En général
-1
-La procédure de médiation a pour but la recherche d’une solution consensuelle relative à la communication
+1 La procédure de médiation a pour but la recherche d’une solution consensuelle relative à la communication
 d’un ou de plusieurs documents détenus par l’institution, suite à une requête individuelle d’accès d’une
 personne physique ou morale.
-2
-La médiation nécessite le consentement de toutes les parties. La procédure se déroule avec le concours du
+2 La médiation nécessite le consentement de toutes les parties. La procédure se déroule avec le concours du
 préposé cantonal à la protection des données et à la transparence (ci-après : préposé cantonal) et des parties.
 Elle doit être simple et rapide, afin de faciliter son issue.
-3
-La confidentialité des échanges oraux ou écrits qui ont lieu entre les parties à cette occasion est garantie.
-4
-Le document dont l’accès est contesté doit, sur demande du préposé cantonal, lui être communiqué. Cette
+3 La confidentialité des échanges oraux ou écrits qui ont lieu entre les parties à cette occasion est garantie.
+4 Le document dont l’accès est contesté doit, sur demande du préposé cantonal, lui être communiqué. Cette
 communication se fait en principe au moyen de la consultation sur place du document; exceptionnellement, le
 préposé cantonal peut en recevoir une copie, à charge pour lui de la restituer ou de la détruire à la fin de la
 procédure de médiation.
 Saisine
-5
-La forme écrite de la saisine du préposé cantonal par le requérant est exigée tant pour la requête ordinaire de
-l’article 30, alinéa 1, de la loi que pour celle de l’article 30, alinéa 2, 2e phrase.
-6
-Si le préposé cantonal est saisi d’une requête de médiation sans que l’institution concernée n’ait au préalable
+5 La forme écrite de la saisine du préposé cantonal par le requérant est exigée tant pour la requête ordinaire de
+l’article 30, alinéa 1, de la loi que pour celle de l’article 30, alinéa 2, 2 e phrase.
+6 Si le préposé cantonal est saisi d’une requête de médiation sans que l’institution concernée n’ait au préalable
 confirmé par écrit son intention au sens des articles 28, alinéas 5 ou 6, de la loi et sans que l’institution n’ait
 tardé à se déterminer, la requête est renvoyée sans délai par le préposé cantonal pour traitement à l’institution
 concernée.
@@ -230,32 +205,27 @@ Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès aux ...
 Déroulement de la médiation
-Dès qu’il est saisi d’une requête de médiation, le préposé cantonal informe le responsable LIPAD de
+qu’il est saisi d’une requête de médiation, le préposé cantonal informe le responsable LIPAD de
 l’institution concernée; il incombe à celui-ci de renseigner le préposé cantonal et de représenter l’institution dans
 le cadre de la procédure de médiation. En fonction des circonstances, le responsable LIPAD peut se faire
 accompagner de tout organe ou membre de l’institution dont le concours serait propice à l’éclaircissement des
 faits et à la recherche d’une solution consensuelle.
-8
-Le préposé cantonal mène la procédure de manière informelle, en recueillant la position des institutions et des
+8 Le préposé cantonal mène la procédure de manière informelle, en recueillant la position des institutions et des
 personnes concernées sur le document demandé et sur son accès, selon un mode de communication adapté
 à la complexité de la requête et conformément au principe d'économie de procédure.
-9
-Il entend les parties et peut les réunir. Il s'efforce de les amener à un accord. Il leur soumet, si nécessaire, des
+9 Il entend les parties et peut les réunir. Il s'efforce de les amener à un accord. Il leur soumet, si nécessaire, des
 propositions.
 Accord
-10
-En cas d’issue positive de la médiation, le résultat de l’accord des parties est formalisé dans un document
+10 En cas d’issue positive de la médiation, le résultat de l’accord des parties est formalisé dans un document
 écrit, avec le concours du préposé cantonal.
 Recommandation en cas d’échec de la médiation
-11
-Dans la rédaction de la recommandation, le préposé cantonal doit veiller à ne rien divulguer des échanges
+11 Dans la rédaction de la recommandation, le préposé cantonal doit veiller à ne rien divulguer des échanges
 survenus au cours de la procédure de médiation, ni dévoiler le contenu des documents dont la transmission est
 contestée. La recommandation doit être rédigée dans le respect des institutions et de la personnalité des
 personnes et institutions concernées.
-12
-La recommandation du préposé cantonal ainsi que les décisions liées à la requête ne peuvent être rendues
+12 La recommandation du préposé cantonal ainsi que les décisions liées à la requête ne peuvent être rendues
 publiques qu’une fois prise la décision de l’institution, en application de l’article 30, alinéa 5, de la loi.(11)
-7
+7 Dès
 
 Chapitre III
 
@@ -265,30 +235,25 @@ Art. 11
 
 Identifiant sectoriel commun
 (art. 35, al. 4, 2e phrase, de la loi)
-1
-Le numéro AVS visé à l’article 35, alinéa 4, de la loi, s’entend du numéro tel qu’attribué par les organes
+1 Le numéro AVS visé à l’article 35, alinéa 4, de la loi, s’entend du numéro tel qu’attribué par les organes
 fédéraux en application de l’article 50c de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre
 1946, aux conditions des articles 50d et 50e de ladite loi.
-2
-L’article 35, alinéa 4, 2e phrase, de la loi constitue en soi la base légale formelle de droit cantonal nécessaire
+2 L’article 35, alinéa 4, 2e phrase, de la loi constitue en soi la base légale formelle de droit cantonal nécessaire
 mentionnée à l’article 50e, alinéa 3, de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre
 1946.
-3
-Lorsqu’une institution est autorisée à utiliser directement le numéro AVS par la Centrale de compensation
-(CdC), elle doit informer l’office cantonal de la population et des migrations(7) de cette autorisation.
+3 Lorsqu’une institution est autorisée à utiliser directement le numéro AVS par la Centrale de compensation
+(CdC), elle doit informer l’office cantonal de la population et des migrations (7) de cette autorisation.
 Art. 12
 Signalement spontané de données erronées (art. 36, al. 2, de la loi)
-L'administration fiscale cantonale et les offices cantonaux des poursuites et des faillites(19) signalent
+L'administration fiscale cantonale et les offices cantonaux des poursuites et des faillites (19) signalent
 spontanément à l'office cantonal de la population et des migrations(7) les données personnelles inexactes,
 incomplètes ou obsolètes relatives au domicile des personnes, à l'exception de celles se rapportant aux
 personnes en situation irrégulière au sens de la législation fédérale réglant le séjour des étrangers.
 Art. 13(15) Sécurité des données personnelles (art. 37 de la loi)
 En général
-1
-Les institutions publiques prennent les mesures organisationnelles et techniques propres à assurer la sécurité
+1 Les institutions publiques prennent les mesures organisationnelles et techniques propres à assurer la sécurité
 des données personnelles.
-2
-Pour l’administration cantonale, les mesures techniques et organisationnelles nécessaires à la sécurité des
+2 Pour l’administration cantonale, les mesures techniques et organisationnelles nécessaires à la sécurité des
 données personnelles sont définies notamment par le respect :
 a) du règlement sur l’organisation et la gouvernance des systèmes d’information et de communication, du 26
 juin 2013;
@@ -297,42 +262,34 @@ l’administration cantonale, du pouvoir judiciaire et des établissements publi
 c) des directives approuvées par la commission de gouvernance des systèmes d’information et de
 communication;
 d) des règles et mesures de sécurité édictées par les maîtres de fichiers, les responsables départementaux
-de la sécurité de l’information et l’office cantonal des systèmes d’information et du numérique(19), sur la base
+de la sécurité de l’information et l’office cantonal des systèmes d’information et du numérique (19), sur la base
 des compétences définies par les règlements visés aux lettres a et b;
 e) des prescriptions réglementaires et des directives en matière d’archivage.
 Accès aux systèmes d'information
-3
-Les institutions publiques tiennent à jour un répertoire des personnes ayant accès aux systèmes d’information
+3 Les institutions publiques tiennent à jour un répertoire des personnes ayant accès aux systèmes d’information
 contenant des données personnelles.
 Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès aux ...
 
 Art. 13A(15) Sous-traitance (art. 37, al. 2, de la loi)
-1
-Le traitement de données personnelles peut être confié à un tiers pour autant qu'aucune obligation légale ou
+1 Le traitement de données personnelles peut être confié à un tiers pour autant qu'aucune obligation légale ou
 contractuelle de garder le secret ne l'interdise.
-2
-L'institution demeure responsable des données personnelles qu'elle fait traiter au même titre que si elle les
+2 L'institution demeure responsable des données personnelles qu'elle fait traiter au même titre que si elle les
 traitait elle-même.
-3
-La sous-traitance de données personnelles fait l'objet d'un contrat de droit privé ou de droit public avec le
+3 La sous-traitance de données personnelles fait l'objet d'un contrat de droit privé ou de droit public avec le
 prestataire tiers, prévoyant pour chaque étape du traitement le respect des prescriptions de la loi et du présent
 règlement ainsi que la possibilité d'effectuer des audits sur le site du sous-traitant.
-4
-Le recours par un sous-traitant à un autre sous-traitant (sous-traitance en cascade) n'est possible qu'avec
+4 Le recours par un sous-traitant à un autre sous-traitant (sous-traitance en cascade) n'est possible qu'avec
 l'accord préalable écrit de l'institution et moyennant le respect, à chaque niveau de substitution, de toutes les
 prescriptions du présent article.
-5
-S'il implique un traitement à l'étranger, le recours à un prestataire tiers n'est possible que si la législation de
+5 S'il implique un traitement à l'étranger, le recours à un prestataire tiers n'est possible que si la législation de
 l'Etat destinataire assure un niveau de protection adéquat.
-6
-Le préposé cantonal publie une liste des Etats qui disposent d'une législation assurant un niveau de protection
+6 Le préposé cantonal publie une liste des Etats qui disposent d'une législation assurant un niveau de protection
 adéquat.
 Art. 14
 Communication de données personnelles (art. 39 de la loi)
-1
-Aux fins du présent règlement, et en exécution de l’article 39, alinéa 1, de la loi :
+1 Aux fins du présent règlement, et en exécution de l’article 39, alinéa 1, de la loi :
 a) doit être considérée comme une « instance hiérarchique supérieure » au bénéfice du droit d’être
 renseignée toute personne exerçant un pouvoir hiérarchique sur l’organe requis au sein du département
 dont il fait partie (chef de service, directeur, directeur général, secrétaire général, conseiller d’Etat chargé
@@ -340,32 +297,28 @@ d’un département);
 b) doit être considérée comme intervenant « au sein » d’une même institution publique la communication
 entre membres d’une même unité organisationnelle (secrétariat général, services généraux, office, service,
 direction générale, direction), pour autant que celle-ci soit définie dans le règlement sur l'organisation de
-l'administration cantonale, du 1er juin 2018(19);
+l'administration cantonale, du 1er juin 2023(25);
 c) doit être considérée comme émanant d’une « autre institution publique soumise à la loi » la requête formée
 par une personne ou un organe non membre de la même unité organisationnelle, ne revêtant pas la qualité
 d’instance hiérarchique supérieure, mais faisant partie d’une institution entrant dans le champ d’application
 de la loi et du présent règlement.
-2
-La démonstration du respect des conditions posées à l’article 39, alinéa 1, lettres a et b, peut s’effectuer de
+2 La démonstration du respect des conditions posées à l’article 39, alinéa 1, lettres a et b, peut s’effectuer de
 manière simplifiée en indiquant cumulativement :
 a) le contexte légal ou réglementaire dans lequel s’inscrit la mission de l’institution requérante, y compris
 l’existence d’éventuelles règles spéciales ou la mention de leur défaut;
 b) le fait que le fichier destiné à recevoir les données personnelles figure ou non dans le catalogue institué
 par l’article 43 de la loi, avec son numéro de référence;
 c) la finalité de la transmission souhaitée.
-3
-Le responsable LIPAD de chaque institution dresse, met à jour régulièrement et rend accessible sous forme
+3 Le responsable LIPAD de chaque institution dresse, met à jour régulièrement et rend accessible sous forme
 d’aide-mémoire à destination des organes saisis et requérants de son institution :
 a) une liste indicative des communications d’ores et déjà prévues par la législation genevoise, au sens de
 l’article 39, alinéas 2 in fine, 5 et 9, lettre a, de la loi;
 b) une liste des cas dans lesquels la législation genevoise fait obstacle à la communication souhaitée, au
 sens de l’article 39, alinéas 1, lettre b, 4, lettre b, 6, lettre b, et 7, de la loi.
-4
-Ne constitue pas une communication à un tiers de droit privé au sens de l’article 39, alinéa 9, de la loi la
+4 Ne constitue pas une communication à un tiers de droit privé au sens de l’article 39, alinéa 9, de la loi la
 transmission d’informations à un mandataire, à un prestataire de service lié à une institution par un contrat de
 droit privé ou public ou à un représentant autorisé. L'article 13A du présent règlement est applicable.(15)
-5
-Constitue notamment un travail disproportionné, au sens de l’article 39, alinéa 10, de la loi :
+5 Constitue notamment un travail disproportionné, au sens de l’article 39, alinéa 10, de la loi :
 a) la consultation de personnes concernées sans résidence ou domicile connus;
 b) l’identification et la consultation d’héritiers des personnes concernées lorsque celles-ci sont décédées.
 Art. 15
@@ -384,47 +337,40 @@ Source SILGENEVE PUBLIC, 5
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès aux ...
 Planification
-Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur
+1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur
+
 proposition du département des institutions et du numérique(24), planifie la vidéosurveillance sur le domaine
 public du canton.
 Commission consultative de sécurité municipale
-2
-Le département des institutions et du numérique(24) informe la commission consultative de sécurité municipale
+2 Le département des institutions et du numérique(24) informe la commission consultative de sécurité municipale
 instaurée par l’article 12 de la loi sur les agents de la police municipale, les contrôleurs municipaux du
 stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
 Interconnexion entre systèmes de vidéosurveillance
-3
-Toute institution publique exploitant un système de vidéosurveillance sur le domaine public peut autoriser une
+3 Toute institution publique exploitant un système de vidéosurveillance sur le domaine public peut autoriser une
 autre institution publique disposant d'ores et déjà d'un système de vidéosurveillance à utiliser les caméras dont
 elle est la détentrice. L'utilisation des caméras par l'institution publique requérante doit se faire dans le respect
 des buts de son propre système de vidéosurveillance.
-4
-La police cantonale peut être autorisée à accéder à tous les systèmes de vidéosurveillance des institutions
+4 La police cantonale peut être autorisée à accéder à tous les systèmes de vidéosurveillance des institutions
 publiques, que ceux-ci filment ou non le domaine public.
 Inventaire
-5
-La police cantonale tient et met à jour un inventaire et une cartographie des systèmes de vidéosurveillance
+5 La police cantonale tient et met à jour un inventaire et une cartographie des systèmes de vidéosurveillance
 installés par les institutions publiques dont le champ de surveillance porte sur le domaine public. Les institutions
 publiques sont tenues d'annoncer à la police cantonale tout système de vidéosurveillance dont le champ de
 surveillance porte sur le domaine public.(2)
-6
-Outre les zones placées sous vidéosurveillance, l'inventaire mentionne pour chaque dispositif répertorié :
+6 Outre les zones placées sous vidéosurveillance, l'inventaire mentionne pour chaque dispositif répertorié :
 a) la finalité de la vidéosurveillance;
 b) l'enregistrement ou non des images et sa durée de conservation;
 c) le type de visionnement qu'implique le dispositif (en direct ou en différé);
 d) le cercle et le statut des personnes autorisées à visionner les images.
 Etablissements scolaires
-7
-Une institution publique exploitant un système de vidéosurveillance ne peut filmer un établissement scolaire
+7 Une institution publique exploitant un système de vidéosurveillance ne peut filmer un établissement scolaire
 ou ses abords immédiats durant les heures des activités scolaires et parascolaires, sauf autorisation expresse
 contraire du département de l'instruction publique, de la formation et de la jeunesse(18).
 Surveillance du trafic routier
-8
-Les caméras affectées à la vidéosurveillance du trafic routier peuvent enregistrer les images en continu, aux
-fins d’analyses et d’études du trafic. Elles constituent un système de vidéosurveillance sur le domaine public.(13)
+8 Les caméras affectées à la vidéosurveillance du trafic routier peuvent enregistrer les images en continu, aux
+fins d’analyses et d’études du trafic. Elles constituent un système de vidéosurveillance sur le domaine public. (13)
 Délégation à un tiers
-9
-La délégation à un tiers par l’institution publique exploitant le système de surveillance de l’enregistrement de
+9 La délégation à un tiers par l’institution publique exploitant le système de surveillance de l’enregistrement de
 la visualisation des images ou d’une manière générale de l’exploitation du système de vidéosurveillance n’est
 licite que moyennant l’accord préalable des instances dirigeantes de l’institution publique responsable, et pour
 autant que les conditions cumulatives suivantes soient remplies :
@@ -435,25 +381,19 @@ c) le délégataire est la police cantonale, moyennant une convention passée av
 défaut, une entreprise de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre
 1996, qui en remplit les conditions légales.
 Statistiques
-10
-Toute institution publique exploitant un système de vidéosurveillance est tenue de tenir des statistiques,
+10 Toute institution publique exploitant un système de vidéosurveillance est tenue de tenir des statistiques,
 mises à jour semestriellement, sur le nombre d’atteintes aux personnes, y compris à son personnel propre, ou
 aux biens dont elle est la victime.
-11
-La République et canton de Genève est considérée comme une seule et unique institution publique aux fins
+11 La République et canton de Genève est considérée comme une seule et unique institution publique aux fins
 de l’application de l’alinéa 10; la police cantonale tient les statistiques visées par cette disposition, qui portent
 également sur les atteintes à des tiers.(2)
-12
-En ce qui concerne les caméras affectées à la vidéosurveillance du trafic routier, le département chargé des
+12 En ce qui concerne les caméras affectées à la vidéosurveillance du trafic routier, le département chargé des
 transports(20) tient une statistique séparée de ce mode d’utilisation.
-1
-
 Art. 17
 
 Fichiers
 Notion (art. 4, lettre d, de la loi)
-1
-Ne constituent pas des fichiers, au sens de l’article 4, lettre d, de la loi, même s’ils contiennent des données
+1 Ne constituent pas des fichiers, au sens de l’article 4, lettre d, de la loi, même s’ils contiennent des données
 personnelles, les documents, tableaux, listes ou outils :
 a) synthétisant des informations à caractère scientifique ou technique à des fins internes de contrôle interne
 ou d’analyse;
@@ -465,8 +405,7 @@ c) récapitulant les procédures et dossiers en cours dans une institution;
 d) présentant un état de situation des débiteurs d’une institution;
 e) récapitulant les situations potentielles de conflits d’intérêts avec des mandataires ou partenaires extérieurs.
 Fichiers éphémères (art. 43, al. 2, de la loi)
-2
-Constituent notamment des fichiers éphémères, pour autant qu’ils ne contiennent ni données sensibles ni
+2 Constituent notamment des fichiers éphémères, pour autant qu’ils ne contiennent ni données sensibles ni
 profils de la personnalité et que leur durée de vie n’excède pas 1 an :
 a) des extraits ou des copies à un moment donné d’un fichier régulièrement mis à jour et accessible à un
 cercle restreint de personnes;
@@ -477,32 +416,25 @@ d) les journaux techniques qui permettent à l’institution de maîtriser ses r
 l’information.(15)
 Art. 18
 Catalogue des fichiers (art. 43 de la loi)
-1
-Les informations imposées par l’article 43 de la loi sont les seules qui doivent figurer dans le catalogue des
+1 Les informations imposées par l’article 43 de la loi sont les seules qui doivent figurer dans le catalogue des
 fichiers, à l’exclusion notamment des fichiers eux-mêmes, des requêtes formées en vertu des articles 24 ou 39
 de la loi et de leur issue et, d’une manière générale, des traitements, statistiques, rapports ou activités des
 organes des institutions.
-2
-Les fichiers tenus par des personnes physiques et morales de droit privé, qu’elles soient ou non par ailleurs
+2 Les fichiers tenus par des personnes physiques et morales de droit privé, qu’elles soient ou non par ailleurs
 soumises au volet transparence de la loi (art. 3, al. 2, de la loi), ne sont pas recensés dans le catalogue des
 fichiers et n’ont pas à être annoncés au préposé cantonal.
-3
-Il appartient à l’institution qui gère le fichier de déclarer au préposé cantonal les accès durables qu’elle octroie
+3 Il appartient à l’institution qui gère le fichier de déclarer au préposé cantonal les accès durables qu’elle octroie
 à d’autres institutions publiques ou des institutions privées et d’actualiser la liste de ceux-ci; une déclaration
 subséquente ou parallèle de l’institution à qui l’accès a été octroyé est exclue.
-4
-La publicité du catalogue des fichiers n’implique pas celle des fichiers eux-mêmes ni des documents
+4 La publicité du catalogue des fichiers n’implique pas celle des fichiers eux-mêmes ni des documents
 d’annonce de ceux-ci.
-5
-La compétence de mettre à jour et de dresser le catalogue des fichiers incombant au préposé cantonal en
+5 La compétence de mettre à jour et de dresser le catalogue des fichiers incombant au préposé cantonal en
 vertu de l’article 43, alinéa 1, de la loi doit être exercée au moyen des ressources budgétaires propres allouées
 en vertu de la loi.
-6
-Cette compétence n’implique pas le pouvoir de donner des instructions ou d’impartir des délais aux membres
+6 Cette compétence n’implique pas le pouvoir de donner des instructions ou d’impartir des délais aux membres
 des institutions, y compris les responsables LIPAD chargés de l’annonce des fichiers, ou de réquisitionner tout
 ou partie des moyens de celles-ci.
-7
-Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête
+7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête
 individuelle d’accès à un document ou requête de communication de données personnelles ne peut survenir
 au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par
 l’institution pour répondre à des requêtes individuelles au regard de chaque fichier dont la déclaration s’impose
@@ -511,13 +443,11 @@ Art. 19
 
 Annonces liées à des fichiers (art. 51 de la loi)
 En général
-1
-L’extraction d’un fichier de données pour un usage unique ou temporaire ne donne pas lieu à obligation
+1 L’extraction d’un fichier de données pour un usage unique ou temporaire ne donne pas lieu à obligation
 d’annonce, pour autant que par ailleurs les conditions d’exploitation de cette extraction soient identiques à celle
 du fichier principal soumis à l’obligation d’annonce.
 Des organes aux responsables LIPAD
-2
-L’ensemble des organes et services d’une institution sont tenus d’informer spontanément et sur demande, de
+2 L’ensemble des organes et services d’une institution sont tenus d’informer spontanément et sur demande, de
 prêter assistance et de donner suite aux requêtes ou instructions qui leur sont adressées par les responsables
 LIPAD désignés aux fins d’application de la présente loi au sens de l’article 51, alinéas 1 à 3, de la loi; les
 responsables des systèmes d’information fournissent notamment toute l’assistance requise aux responsables
@@ -525,8 +455,7 @@ LIPAD pour l’établissement et la mise à jour de la liste des fichiers exista
 responsables, indépendamment de tout lien hiérarchique ou contrainte organisationnelle, aux fins de favoriser
 l’application aisée de la loi.
 Des responsables LIPAD au préposé cantonal
-3
-La communication de la liste des fichiers et de ses mises à jour prévues par l’article 51, alinéa 3, de la loi
+3 La communication de la liste des fichiers et de ses mises à jour prévues par l’article 51, alinéa 3, de la loi
 intervient sous la forme choisie par le responsable LIPAD, compte tenu du temps et des moyens à sa
 disposition, afin de favoriser la transmission et l’actualisation rapide de l’information. Une communication par
 courriel au préposé cantonal suffit à respecter l’exigence légale.
@@ -538,12 +467,10 @@ Art. 20
 
 Recommandation en matière de données personnelles
 (art. 49 et 56, al. 3, lettre a, et al. 5, de la loi)
-1
-La recommandation du préposé cantonal ne peut faire l'objet d'une publication tant et aussi longtemps que
+1 La recommandation du préposé cantonal ne peut faire l'objet d'une publication tant et aussi longtemps que
 l'affaire est susceptible de recours et, en cas de recours, qu’elle n’est pas définitivement tranchée par les
 autorités judiciaires.
-2
-Lors de la publication, le préposé cantonal prend les mesures appropriées pour garantir la protection des
+2 Lors de la publication, le préposé cantonal prend les mesures appropriées pour garantir la protection des
 données personnelles des parties. Lorsqu'une telle protection ne peut être garantie, il renonce à publier sa
 recommandation.
 
@@ -555,24 +482,19 @@ Art. 21
 
 Responsables LIPAD (art. 50, al. 1, de la loi)
 Compétences et formation
-1
-Chaque département ainsi que la chancellerie d’Etat désigne un responsable LIPAD doté d’une formation
+1 Chaque département ainsi que la chancellerie d’Etat désigne un responsable LIPAD doté d’une formation
 juridique et d’une expérience dans les domaines de la transparence et de la protection des données, et portant
 un intérêt aux nouvelles technologies.
-2
-Le responsable LIPAD est chargé d’exercer les compétences visées aux articles 39, alinéas 2 et 5, 42, alinéa
+2 Le responsable LIPAD est chargé d’exercer les compétences visées aux articles 39, alinéas 2 et 5, 42, alinéa
 3, 44, alinéas 1 et 2, 49 et 51 de la loi. Il a en outre la tâche de défendre la position de l’institution devant les
 autorités judiciaires dans le cadre de recours intentés en matière de protection des données et de transparence.
-3
-Le responsable LIPAD collabore dans toute la mesure utile avec la direction et les organes de l’unité
+3 Le responsable LIPAD collabore dans toute la mesure utile avec la direction et les organes de l’unité
 administrative concernée, ainsi qu’avec les responsables départementaux de la sécurité de l’information et
 l’office cantonal des systèmes d’information et du numérique(19).
-4
-Il est institué un groupe interdépartemental constitué des responsables LIPAD visés à l’alinéa 1, qui coordonne
+4 Il est institué un groupe interdépartemental constitué des responsables LIPAD visés à l’alinéa 1, qui coordonne
 l’application de la loi au sein des départements et échange régulièrement sur les pratiques en matière de
 transparence et de protection des données.
-5
-Un membre de l’office cantonal des systèmes d’information et du numérique(19) est invité aux séances du
+5 Un membre de l’office cantonal des systèmes d’information et du numérique (19) est invité aux séances du
 groupe interdépartemental, mais s'abstient lors de prises de décision.(15)
 Art. 22
 Mesures de substitution (art. 50, al. 3, de la loi)
@@ -582,96 +504,76 @@ et à la complexité du processus décisionnel interne nécessaire à la prise d
 appropriées; il n’excède en principe pas une année.
 Art. 22A(3) Modalités de l'élection du préposé (art. 53, al. 3(7), de la loi)
 Appel à candidatures
-1
-La chancellerie d’Etat fait paraître durant l'année qui précède l'échéance du mandat électif du préposé
+1 La chancellerie d’Etat fait paraître durant l'année qui précède l'échéance du mandat électif du préposé
 cantonal et du préposé adjoint un appel à candidatures en vue de repourvoir ces postes. Le délai de postulation
 est au moins d'un mois.(10)
-2
-L'appel à candidatures est diffusé simultanément dans le bulletin des places vacantes de l'Etat de Genève et
+2 L'appel à candidatures est diffusé simultanément dans le bulletin des places vacantes de l'Etat de Genève et
 dans la Feuille d'avis officielle. La chancellerie d’Etat peut prolonger ou renouveler l'appel à candidatures par
-toute voie utile si aucune candidature ne répondant aux exigences légales ne lui parvient dans le délai prescrit.(17)
-3
-Les titulaires des postes en fonction sont en parallèle interpellés formellement par écrit par le Conseil d'Etat
+toute voie utile si aucune candidature ne répondant aux exigences légales ne lui parvient dans le délai prescrit. (17)
+3 Les titulaires des postes en fonction sont en parallèle interpellés formellement par écrit par le Conseil d'Etat
 sur leur souhait d'être candidat ou non à leur réélection et invités à postuler formellement à ces fins dans le
 même délai que celui prévu par l'appel à candidatures et selon les mêmes modalités.
 Comité de sélection
-4
-Avant l'échéance du délai de postulation, le Conseil d'Etat désigne un comité de sélection ad hoc composé
+4 Avant l'échéance du délai de postulation, le Conseil d'Etat désigne un comité de sélection ad hoc composé
 de 4 personnes, dont 2 nommées sur proposition du bureau du Grand Conseil.
-5
-La chancellerie d’Etat procède à une première sélection des dossiers et soumet l'intégralité de ceux-ci ainsi
+5 La chancellerie d’Etat procède à une première sélection des dossiers et soumet l'intégralité de ceux-ci ainsi
 que ses propositions d'auditions au comité de sélection.
-6
-Le comité de sélection procède aux auditions qu'il estime nécessaires. Il peut solliciter des candidats tout
-éclaircissement complémentaire ainsi que la production de toute pièce utile.(17)
-7
-A l'issue des auditions, le comité de sélection dresse un tableau récapitulatif de l'ensemble des candidatures
+6 Le comité de sélection procède aux auditions qu'il estime nécessaires. Il peut solliciter des candidats tout
+éclaircissement complémentaire ainsi que la production de toute pièce utile. (17)
+7 A l'issue des auditions, le comité de sélection dresse un tableau récapitulatif de l'ensemble des candidatures
 répondant aux exigences légales et parvenues dans les délais; après en avoir délibéré, il dresse une liste des
 dossiers pour lesquels une audition a eu lieu, puis procède pour chaque poste à un classement des
 candidatures en lice en indiquant les critères pertinents retenus par le comité de sélection. En cas de
 divergence, le comité de sélection vote. Le classement est arrêté à la majorité.
-8
-Sur la base du classement opéré en application de l'alinéa 7, le comité de sélection propose au Conseil d'Etat
+8 Sur la base du classement opéré en application de l'alinéa 7, le comité de sélection propose au Conseil d'Etat
 une candidature pour chacun des 2 postes au concours, en lui fournissant le tableau récapitulatif des
-candidatures retenues pour le classement final ainsi que leurs dossiers.(17)
+candidatures retenues pour le classement final ainsi que leurs dossiers. (17)
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès aux ...
 Proposition de candidats au Grand Conseil
-Le Conseil d'Etat arrête, après en avoir délibéré, son choix quant aux personnes à proposer au Grand Conseil
+9 Le Conseil d'Etat arrête, après en avoir délibéré, son choix quant aux personnes à proposer au Grand Conseil
+
 pour l'élection aux postes de préposé cantonal et de préposé adjoint en retenant une seule candidature pour
 chacun des postes.(10)
-10
-Il communique sa proposition à la présidence du Grand Conseil dans un délai suffisant afin de permettre
-l'élection du préposé cantonal et du préposé adjoint au moins 3 mois avant l'échéance du mandat à repourvoir.(17)
-11
-L'absence d'élection dans le délai prescrit à l'alinéa 10 pour l'un ou l'autre poste à repourvoir n'a pas pour
+10 Il communique sa proposition à la présidence du Grand Conseil dans un délai suffisant afin de permettre
+l'élection du préposé cantonal et du préposé adjoint au moins 3 mois avant l'échéance du mandat à repourvoir. (17)
+11 L'absence d'élection dans le délai prescrit à l'alinéa 10 pour l'un ou l'autre poste à repourvoir n'a pas pour
 effet de prolonger d'office la fin du mandat électif correspondant en cours ni de retarder d'autant le début du
 nouveau.(17)
-9
-
 Art. 23
 
 Compétences du préposé cantonal (art. 56 de la loi)
 Renseignement au public
-1
-La personne qui saisit le préposé cantonal, en application de l’article 56, alinéa 3, lettre h, de la loi, d’une
+1 La personne qui saisit le préposé cantonal, en application de l’article 56, alinéa 3, lettre h, de la loi, d’une
 question quant à ses droits garantis par le chapitre II du titre III de la loi est tenue de s’identifier, de justifier de
 ses pouvoirs en cas de représentation et de donner toute indication utile de nature à faciliter le traitement de sa
 demande.
-2
-Le préposé cantonal saisi d’une demande doit en informer le responsable LIPAD de l’institution concernée et
+2 Le préposé cantonal saisi d’une demande doit en informer le responsable LIPAD de l’institution concernée et
 la transmettre pour traitement à celui-ci s’il s’agit d’une demande au sens des articles 44 à 48 de la loi.
-3
-Si la réponse à la demande doit émaner du préposé cantonal, celui-ci la transmet auparavant pour information
+3 Si la réponse à la demande doit émaner du préposé cantonal, celui-ci la transmet auparavant pour information
 au responsable LIPAD de l’institution concernée et de la réponse qui est donnée.
-4
-Si la réponse à la demande de renseignements nécessite des éléments de fait complémentaires en
+4 Si la réponse à la demande de renseignements nécessite des éléments de fait complémentaires en
 possession de l’institution concernée, le préposé cantonal sollicite tout renseignement en rapport exclusivement
 auprès du responsable LIPAD de cette institution.
 Dénonciation
-5
-Une dénonciation visant un comportement illicite d’une institution ou de l’un de ses membres doit être
+5 Une dénonciation visant un comportement illicite d’une institution ou de l’un de ses membres doit être
 adressée en principe aux instances visées à l’article 50, alinéa 2, de la loi. Si le préposé cantonal reçoit une
 telle dénonciation, il la transmet sans délai à l’autorité compétente et en informe le responsable LIPAD de
 l’institution concernée.
-6
-Une éventuelle dénonciation doit être faite par écrit et mentionner l’identité de son auteur, justifier de ses
+6 Une éventuelle dénonciation doit être faite par écrit et mentionner l’identité de son auteur, justifier de ses
 pouvoirs en cas de représentation et donner tout renseignement utile quant à son instruction. Il n’est donné
 aucune suite aux dénonciations anonymes.
-7
-La dénonciation et son suivi ne sont pas publics. Le préposé cantonal est informé de la suite à la dénonciation
+7 La dénonciation et son suivi ne sont pas publics. Le préposé cantonal est informé de la suite à la dénonciation
 une fois l’éventuelle procédure subséquente définitivement close.
 Consultation en matière de projets d’actes législatifs
-8
-En application de l’article 56, alinéas 2, lettre e, et 3, lettre e, de la loi, le Conseil d’Etat communique les avantprojets de loi et les projets de règlement qui lui sont soumis et qui concernent l’information du public, l’accès
+8 En application de l’article 56, alinéas 2, lettre e, et 3, lettre e, de la loi, le Conseil d’Etat communique les avantprojets de loi et les projets de règlement qui lui sont soumis et qui concernent l’information du public, l’accès
 aux documents ou à la protection des données.
 Art. 24
 
 Emoluments
 Remise de copies de documents (art. 28, al. 7, de la loi)
-1
-La remise d’une copie d'un document dont l'accès a été octroyé intervient contre le paiement d'un émolument
+1 La remise d’une copie d'un document dont l'accès a été octroyé intervient contre le paiement d'un émolument
 qui est calculé de la manière suivante :
 a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20
 pages, il est perçu un montant forfaitaire de 30 francs, puis 1 franc supplémentaire par page à partir de la
@@ -686,8 +588,7 @@ défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour 
 concernée.
 e) sont réservés les tarifs de prestations particulières prévus par des règlements spécifiques.
 Accès aux données personnelles concernant le requérant (art. 44 de la loi)
-2
-La communication de données personnelles à la personne concernée est gratuite, sauf lorsque la requête
+2 La communication de données personnelles à la personne concernée est gratuite, sauf lorsque la requête
 implique un traitement informatique, des recherches ou des opérations dont le temps excède la demi-heure.
 Dans ce cas, l’émolument est calculé en fonction de la durée des opérations à effectuer, à raison de 50 francs
 par demi-heure supplémentaire. Lorsque le travail nécessaire apparaît disproportionné, l’émolument est
@@ -696,19 +597,18 @@ Source SILGENEVE PUBLIC, 9
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès aux ...
 Communication de données (art. 39 de la loi)
-La communication de données effectuée en application de l’article 39 de la loi intervient :
+3 La communication de données effectuée en application de l’article 39 de la loi intervient :
+
 a) sans frais pour les institutions soumises à la loi, à l’exception des institutions autonomes de droit public et
 des communes, qui doivent s’acquitter d’un émolument fixé conformément à l’alinéa 1, lettres a à c;
 b) moyennant un émolument calculé en application de l'alinéa 1, lettres a à c, pour les corporations et
 établissements de droit public suisses non soumis à la loi;
 c) au prix du marché, en application de l'alinéa 1, lettre d, pour les tierces personnes de droit privé et, en
 règle générale, pour les collectivités, corporations ou établissements de droit public étrangers.
-4
-L’organe de l’institution requis attire au préalable l’attention du requérant sur le caractère onéreux de la
+4 L’organe de l’institution requis attire au préalable l’attention du requérant sur le caractère onéreux de la
 prestation servie en application du présent article et du coût approximatif prévisible de celle-ci. En règle
 générale, le requérant s’acquitte de l’émolument préalablement à la remise de la prestation ou au plus tard au
 moment de celle-ci, auprès des services financiers de l’institution.
-3
 
 Chapitre V
 
@@ -726,16 +626,13 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 27
 Dispositions transitoires
-1
-Les départements disposent d’un délai de 6 mois pour la mise en œuvre des articles 3, alinéas 3 à 5, 4, alinéas
+1 Les départements disposent d’un délai de 6 mois pour la mise en œuvre des articles 3, alinéas 3 à 5, 4, alinéas
 1 et 2, 5, 12, 13, alinéa 3, 14, alinéa 3, du présent règlement.
-2
-Les statistiques qui doivent être tenues en vertu de l’article 16, alinéas 10 à 12, ne portent que sur la période
+2 Les statistiques qui doivent être tenues en vertu de l’article 16, alinéas 10 à 12, ne portent que sur la période
 postérieure à l’entrée en vigueur du présent règlement.
 Modifications du 27 mars 2013
-3
-Les délais de 6 mois, 5 mois et 3 mois prévus aux alinéas 8, 10 et 11 de l'article 22A sont réduits à
-respectivement 4 mois, 3 mois et 1 mois pour l'élection devant survenir en 2013.(3)
+3 Les délais de 6 mois, 5 mois et 3 mois prévus aux alinéas 8, 10 et 11 de l'article 22A sont réduits à
+respectivement 4 mois, 3 mois et 1 mois pour l'élection devant survenir en 2013. (3)
 
 RSG
 
@@ -833,6 +730,8 @@ a. : 22A/11 (d. : 22A/12 >> 22A/11)
 (16/1, 16/2)
 24. n.t. : rectification selon 7C/1, B 2 05 (3/3,
 16/1, 16/2)
+25. n.t. : rectification selon 7C/1, B 2 05
+(3/2a, 9/2, 14/1b)
 
 20.01.2016
 29.06.2016
@@ -875,5 +774,9 @@ a. : 22A/11 (d. : 22A/12 >> 22A/11)
 29.08.2023
 
 29.08.2023
+
+14.11.2023
+
+14.11.2023
 
 Source SILGENEVE PUBLIC, 11
