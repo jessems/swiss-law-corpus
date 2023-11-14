@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accordo del 1<sup>o</sup> luglio 1959 su i privilegi e le immunità dell'Agenzia internazionale dell'energia nucleare"
 lang: "it"
-version: "2020-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20201020/it/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20201020-it-xml-5.xml"
+version: "2023-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20231115/it/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20231115-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo<br>sui privilegi e le immunità dell’Agenzia<br>internazionale dell’energia nucleare
 
-Approvato dal Consiglio direttivo il 1° luglio 1959
+Approvato dal Consiglio direttivo il 1° luglio 1959<br>Approvato dall’Assemblea federale il 18 giugno 1969[^1]<br>Accettato dalla Svizzera con strumento depositato il 16 settembre 1969<br>Entrato in vigore per la Svizzera il 16 settembre 1969
 
-Approvato dall’Assemblea federale il 18 giugno 1969[^1]
-
-Accettato dalla Svizzera con strumento depositato il 16 settembre 1969
-
-Entrato in vigore per la Svizzera il 16 settembre 1969
-
-(Stato 20 ottobre 2020)
+(Stato 15 novembre 2023)
 
 Considerato che il paragrafo C dell’Articolo XV dello Statuto dell’Agenzia internazionale dell’energia nucleare[^2] (dappresso «Agenzia») dispone che la capacità giuridica, i privilegi e le immunità ivi menzionati vanno definiti in uno o più accordi da stipularsi tra l’Agenzia (all’uopo rappresentata dal Direttore generale su istruzioni del Consiglio direttivo) ed i suoi Membri;
 
@@ -276,9 +270,9 @@ Il presente Accordo rimane in vigore tra l’Agenzia e ciascun Membro che abbia 
 
 Il Consiglio direttivo dell’Agenzia, a domanda d’un terzo degli Stati partecipi del presente Accordo, esamina se occorra emendarlo. Gli emendamenti approvati dal Consiglio entrano in vigore dopo che siano stati accettati giusta la procedura definita nella sezione 38.
 
-Campo d’applicazione il 20 ottobre 2020
+Campo d’applicazione il 15 novembre 2023
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 10 aprile | 2003 | 10 aprile | 2003 |
 | Argentina | 15 ottobre | 1963 | 15 ottobre | 1963 |
@@ -329,6 +323,7 @@ Campo d’applicazione il 20 ottobre 2020
 | Kuwait | 15 settembre | 1998 | 15 settembre | 1998 |
 | Lesotho | 16 settembre | 2019 | 16 settembre | 2019 |
 | Lettonia | 5 gennaio | 2000 | 5 gennaio | 2000 |
+| Libano | 13 aprile | 2022 | 13 aprile | 2022 |
 | Lituania | 28 febbraio | 2001 | 28 febbraio | 2001 |
 | Lussemburgo<sup>*</sup> | 24 marzo | 1972 | 24 marzo | 1972 |
 | Marocco<sup>*</sup> | 30 marzo | 1977 | 30 marzo | 1977 |
@@ -347,7 +342,7 @@ Campo d’applicazione il 20 ottobre 2020
 | Paesi Bassi<sup>*</sup> | 29 agosto | 1963 | 29 agosto | 1963 |
 | Aruba | 29 agosto | 1963 | 29 agosto | 1963 |
 | Curaçao | 29 agosto | 1963 | 29 agosto | 1963 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 29 agosto | 1963 | 29 agosto | 1963 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 29 agosto | 1963 | 29 agosto | 1963 |
 | Sint Maarten | 29 agosto | 1963 | 29 agosto | 1963 |
 | Pakistan<sup>*</sup> | 16 aprile | 1963 | 16 aprile | 1963 |
 | Palau | 5 settembre | 2013 | 5 settembre | 2013 |
@@ -357,6 +352,7 @@ Campo d’applicazione il 20 ottobre 2020
 | Regno Unito | 19 settembre | 1961 | 19 settembre | 1961 |
 | Romania<sup>*</sup> | 7 ottobre | 1970 | 7 ottobre | 1970 |
 | Russia<sup>*</sup> | 1° luglio | 1966 | 1° luglio | 1966 |
+| Saint Kitts e Nevis | 12 giugno | 2023 | 12 giugno | 2023 |
 | Santa Sede | 21 gennaio | 1986 | 21 gennaio | 1986 |
 | Senegal | 15 dicembre | 2006 | 15 dicembre | 2006 |
 | Serbia | 28 aprile | 1992 | 27 aprile | 1992 |
@@ -374,7 +370,9 @@ Campo d’applicazione il 20 ottobre 2020
 | Turchia<sup>*</sup> | 26 giugno | 1978 | 26 giugno | 1978 |
 | Ucraina<sup>*</sup> | 5 ottobre | 1966 | 5 ottobre | 1966 |
 | Ungheria<sup>*</sup> | 14 luglio | 1967 | 14 luglio | 1967 |
+| Uruguay | 17 marzo | 2023 | 17 marzo | 2023 |
 | Vietnam | 31 luglio | 1969 | 31 luglio | 1969 |
+| Zimbabwe | 25 settembre | 2023 | 25 settembre | 2023 |
 | * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.<br>I testi in inglese possono essere consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/ > Resources > Treaties, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
