@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Ordinanza dell’USAV del 6 agosto 2021 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell’Unione europea, Islanda e Norvegia"
 lang: "it"
-version: "2023-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20230927/it/xml/fedlex-data-admin-ch-eli-cc-2021-474-20230927-it-xml-4.xml"
+version: "2023-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20231115/it/xml/fedlex-data-admin-ch-eli-cc-2021-474-20231115-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV<br>che istituisce provvedimenti contro la propagazione della <br>peste suina africana nel traffico con Stati membri dell’Unione europea, Islanda e Norvegia
 
-del 6 agosto 2021 (Stato 27 settembre 2023)
+del 6 agosto 2021 (Stato 15 novembre 2023)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -46,8 +46,8 @@ Essa disciplina l’importazione dagli Stati membri dell’Unione europea (UE), 
 
 L’importazione di animali vivi e prodotti di origine animale di cui all’articolo 1 capoverso 2 provenienti dalle seguenti zone degli Stati membri interessati è vietata:
 
-- a.[^4] zone soggette a restrizioni e zone infette disciplinate nel regolamento di esecuzione (UE) 2023/594[^5];
-- b. zone infette e zone soggette a restrizioni stabilite secondo il regolamento delegato (UE) 2020/687[^6].
+- a. zone soggette a restrizioni e zone infette disciplinate nel regolamento di esecuzione (UE) 2023/594[^4];
+- b. zone infette e zone soggette a restrizioni stabilite secondo il regolamento delegato (UE) 2020/687[^5].[^6]
 
 <sup>2</sup> L’importazione di cinghiali vivi provenienti dall’intero territorio degli Stati membri dell’UE, dell’Islanda e della Norvegia è vietata.
 
@@ -99,7 +99,7 @@ Gli Stati membri dell’UE e le relative zone soggette a restrizioni e zone infe
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Regolamento di esecuzione (UE) 2023/594 | Regolamento di esecuzione (UE) 2023/594 della Commissione, del 16 marzo 2023, che stabilisce misure speciali di controllo delle malattie per la peste suina africana e abroga il regolamento di esecuzione (UE) 2021/605, GU L 79 del 17.3.2023, pag. 65; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1590, GU L 195 del 3.8.2023, pag. 4 |
+| Regolamento di esecuzione (UE) 2023/594 | Regolamento di esecuzione (UE) 2023/594 della Commissione, del 16 marzo 2023, che stabilisce misure speciali di controllo delle malattie per la peste suina africana e abroga il regolamento di esecuzione (UE) 2021/605, GU L 79 del 17.3.2023, pag. 65; modificato da ultimo dal regolamento di esecuzione (UE) 2023/2469, GU L del 3.11.2023 |
 
 ### 1.1 Zone soggette a restrizioni disciplinate secondo l’allegato I del regolamento di esecuzione (UE) 2023/594
 
@@ -115,6 +115,8 @@ Nei seguenti Stati membri dell’UE vi sono zone soggette a restrizioni I:
 
 Cechia
 
+Croazia
+
 Estonia
 
 Germania
@@ -124,8 +126,6 @@ Grecia
 Italia
 
 Lettonia
-
-Lituania
 
 Polonia
 
@@ -140,6 +140,8 @@ Nei seguenti Stati membri dell’UE vi sono zone soggette a restrizioni II:
 Bulgaria
 
 Cechia
+
+Croazia
 
 Estonia
 
@@ -194,38 +196,32 @@ Croazia
 
 Italia
 
+Svezia
+
 ### Stati membri con zone soggette a restrizioni
 
 Nei seguenti Stati membri dell’UE vi sono zone soggette a restrizioni:
 
 Croazia
 
-Grecia
+Italia
 
 ## 2 Zone infette e zone soggette a restrizioni secondo il regolamento delegato (UE) 2020/687
 
 ### 2.1 Zone infette
 
-Gli Stati membri dell’UE con zone infette secondo il regolamento delegato (UE) 2020/687[^16] ubicate al di fuori delle zone di cui al numero 1 sono stabiliti nella seguente decisione di esecuzione:
-
-| Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
-|---|---|
-| Decisione di esecuzione (UE) 2023/1778 | Decisione di esecuzione (UE) 2023/1778 della Commissione, del 12 settembre 2023, relativa ad alcune misure di emergenza provvisorie contro la peste suina africana in Svezia, versione della GU L 228 del 15.9.2023, pag. 251. |
+Non vi sono Stati membri dell’UE con zone infette secondo il regolamento delegato (UE) 2020/687[^16] ubicate al di fuori delle zone di cui al numero 1.
 
 ### 2.2 Zone soggette a restrizioni
 
-Gli Stati membri dell’UE con zone soggette a restrizioni secondo il regolamento delegato (UE) 2020/687 ubicate al di fuori delle zone di cui al numero 1 sono stabiliti nella seguente decisione di esecuzione:
-
-| Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
-|---|---|
-| Decisione di esecuzione (UE) 2023/1684 | Decisione di esecuzione (UE) 2023/1684 della Commissione, del 31 agosto 2023, relativa ad alcune misure di emergenza provvisorie contro la peste suina africana in Italia, versione della GU L 217 del 4.9.2023, pag. 123. |
+Non vi sono Stati membri dell’UE con zone soggette a restrizioni secondo il regolamento delegato (UE) 2020/687 ubicate al di fuori delle zone di cui al numero 1.
 
 [^1]: RS 916.40
 [^2]: RS 916.443.11
 [^3]: RS 817.190
-[^4]: Nuovo testo giusta il n. I dell’O dell’USAV del 22 set. 2023, in vigore dal 27 set. 2023 (RU 2023 545).
-[^5]: Regolamento di esecuzione (UE) 2023/594 della Commissione, del 16 marzo 2023, che stabilisce misure speciali di controllo delle malattie per la peste suina africana e abroga il regolamento di esecuzione (UE) 2021/605, GU L 79 del 17.3.2023, pag. 65; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1677, GU L 216 del 1.9.2023, pag. 39.
-[^6]: Regolamento delegato (UE) 2020/687 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla prevenzione e al controllo di determinate malattie elencate; modificato dal regolamento delegato (UE) 2021/1140, GU L 247 del 13.7.2021, pag. 50
+[^4]: Regolamento di esecuzione (UE) 2023/594 della Commissione, del 16 marzo 2023, che stabilisce misure speciali di controllo delle malattie per la peste suina africana e abroga il regolamento di esecuzione (UE) 2021/605, GU L 79 del 17.3.2023, pag. 65; modificato da ultimo dal regolamento di esecuzione (UE) 2023/2469, GU L del 3.11.2023.
+[^5]: Regolamento delegato (UE) 2020/687 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla prevenzione e al controllo di determinate malattie elencate, GU L 174 del 3.6.2020, pag. 64; modificato da ultimo dal regolamento delegato (UE) 2023/751, GU L 100 del 13.4.2023, pag. 7.
+[^6]: Nuovo testo giusta il n. I dell’O dell’USAV del 10 nov. 2023, in vigore dal 15 nov. 2023 (RU 2023 644).
 [^7]: Nuovo testo giusta il n. I dell’O dell’USAV del 1° mag. 2023, in vigore dal 3 mag. 2023 (RU 2023 212).
 [^8]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a.
 [^9]: Nuovo testo giusta il n. I dell’O dell’USAV del 16 giu. 2023, in vigore dal 20 giu. 2023 (RU 2023 298).
