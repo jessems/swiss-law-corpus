@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Vereinbarung vom 1. Juli 1959 über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur"
 lang: "de"
-version: "2020-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20201020/de/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20201020-de-xml-5.xml"
+version: "2023-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20231115/de/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20231115-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vereinbarung <br>über die Privilegien und Immunitäten der Internationalen <br>
 
 Vom Direktionskomitee genehmigt am 1. Juli 1959 <br>Von der Bundesversammlung genehmigt am 18. Juni 1969[^1] <br>Schweizerische Annahmeurkunde hinterlegt am 16. September 1969 <br>In Kraft getreten für die Schweiz am 16. September 1969
 
-(Stand am 20. Oktober 2020)
+(Stand am 15. November 2023)
 
 In der Erwägung, dass Artikel XV.C. des Statuts der Internationalen Atomenergie‑Agentur[^2] bestimmt, dass die Rechtsfähigkeit und die Privilegien und Immunitäten, die in dem genannten Artikel erwähnt sind, gesondert in einer oder mehreren Vereinbarungen zwischen der Agentur, die zu diesem Zwecke von dem nach den Weisungen des Direktionskomitees handelnden Generaldirektor vertreten wird, und den Mitgliedern festgelegt werden;
 
@@ -63,7 +63,7 @@ Die Agentur besitzt juristische Persönlichkeit. Sie kann
 
 ## Abschnitt 3
 
-Die Agentur, ihre Vermögenswerte und Guthaben sind ohne Rücksicht darauf, wo und in wessen Verwahrung sie sich befinden, von der Gerichtsbarkeit befreit, soweit sie nicht in einem Einzelfall darauf ausdrücklich verzichtet. Der Verzicht kann sich jedoch nicht auf Vollstreckungsmassnahrnen erstrecken.
+Die Agentur, ihre Vermögenswerte und Guthaben sind ohne Rücksicht darauf, wo und in wessen Verwahrung sie sich befinden, von der Gerichtsbarkeit befreit, soweit sie nicht in einem Einzelfall darauf ausdrücklich verzichtet. Der Verzicht kann sich jedoch nicht auf Vollstreckungsmassnahmen erstrecken.
 
 ## Abschnitt 4
 
@@ -275,7 +275,7 @@ Diese Vereinbarung bleibt zwischen der Agentur und jedem Mitglied, das eine Anna
 
 Auf Verlangen eines Drittels der Vertragsstaaten dieser Vereinbarung zieht das Direktionskomitee der Agentur die Genehmigung von Änderungen in Erwägung. Vom Komitee genehmigte Änderungen treten in Kraft, sobald sie nach dem in Abschnitt 38 vorgesehenen Verfahren angenommen worden sind.
 
-Geltungsbereich am 20. Oktober 2020
+Geltungsbereich am 15. November 2023
 
 | Vertragsstaaten | Ratifikation Nachfolge-<br>erklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -326,6 +326,7 @@ Geltungsbereich am 20. Oktober 2020
 | Kuwait | 15. September | 1998 | 15. September | 1998 |
 | Lesotho | 16. September | 2019 | 16. September | 2019 |
 | Lettland | 5. Januar | 2000 | 5. Januar | 2000 |
+| Libanon | 13. April | 2022 | 13. April | 2022 |
 | Litauen | 28. Februar | 2001 | 28. Februar | 2001 |
 | Luxemburg* | 24. März | 1972 | 24. März | 1972 |
 | Marokko* | 30. März | 1977 | 30. März | 1977 |
@@ -358,10 +359,12 @@ Geltungsbereich am 20. Oktober 2020
 | Schweiz* | 16. September | 1969 | 16. September | 1969 |
 | Senegal | 15. Dezember | 2006 | 15. Dezember | 2006 |
 | Serbien | 28. April | 1992 | 27. April | 1992 |
+| Simbabwe | 25. September | 2023 | 25. September | 2023 |
 | Singapur* | 19. Juli | 1973 | 19. Juli | 1973 |
 | Slowakei | 10. Februar | 1993 N | 27. September | 1993 |
 | Slowenien | 7. Juli | 1992 N | 21. September | 1992 |
 | Spanien | 21. Mai | 1984 | 21. Mai | 1984 |
+| St. Kitts und Nevis | 12. Juni | 2023 | 12. Juni | 2023 |
 | Südafrika* | 13. September | 2002 | 13. September | 2002 |
 | Syrien | 18. Dezember | 1989 | 18. Dezember | 1989 |
 | Tadschikistan | 11. Mai | 2009 | 11. Mai | 2009 |
@@ -371,6 +374,7 @@ Geltungsbereich am 20. Oktober 2020
 | Türkei* | 26. Juni | 1978 | 26. Juni | 1978 |
 | Ukraine* | 5. Oktober | 1966 | 5. Oktober | 1966 |
 | Ungarn* | 14. Juli | 1967 | 14. Juli | 1967 |
+| Uruguay | 17. März | 2023 | 17. März | 2023 |
 | Vereinigtes Königreich | 19. September | 1961 | 19. September | 1961 |
 | Vietnam | 31. Juli | 1969 | 31. Juli | 1969 |
 | Zypern | 27. Juli | 1983 | 27. Juli | 1983 |
@@ -379,7 +383,7 @@ Geltungsbereich am 20. Oktober 2020
 
 Vorbehalte und Erklärungen
 
-Schweiz**[^5]**
+Schweiz[^5]
 
 Artikel VI Abschnitt 19 Absatz 2
 

@@ -4,14 +4,14 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accord du 1<sup>er</sup> juillet 1959 sur les privilèges et immunités de l'Agence internationale de l'énergie atomique"
 lang: "fr"
-version: "2020-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20201020/fr/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20201020-fr-xml-5.xml"
+version: "2023-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20231115/fr/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20231115-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.192.110.127.32
 
-RO **1970** 118; FF **196****9** I 217
+RO **1970** 118; FF **1969** I 217
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument d’acceptation déposé par la Suisse le 16 septembre 1969
 
 Entré en vigueur pour la Suisse le 16 septembre 1969
 
-(Etat le 20 octobre 2020)
+(État le 15 novembre 2023)
 
 Attendu que le par. C de l’Art. XV du Statut de l’Agence internationale de l’énergie atomique[^2] dispose que la capacité juridique et les privilèges et immunités mentionnés dans ledit Article doivent être définis dans un accord ou des accords distincts qui seront conclus entre l’Agence, représentée à cette fin par le Directeur général agissant conformément aux instructions du Conseil des gouverneurs, et ses Membres;
 
@@ -274,7 +274,7 @@ Le présent Accord reste en vigueur entre l’Agence et tout Membre qui a dépos
 
 A la demande d’un tiers des États parties au présent Accord, le Conseil des gouverneurs de l’Agence examine s’il y a lieu d’approuver des amendements audit Accord. Les amendements approuvés par le Conseil entrent en vigueur après leur acceptation conformément à la procédure prévue à la section 38.
 
-Champ d’application le 20 octobre 2020
+Champ d’application le 15 novembre 2023
 
 | États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -328,6 +328,7 @@ Champ d’application le 20 octobre 2020
 | Koweït | 15 septembre | 1998 | 15 septembre | 1998 |
 | Lesotho | 16 septembre | 2019 | 16 septembre | 2019 |
 | Lettonie | 5 janvier | 2000 | 5 janvier | 2000 |
+| Liban | 13 avril | 2022 | 13 avril | 2022 |
 | Lituanie | 28 février | 2001 | 28 février | 2001 |
 | Luxembourg* | 24 mars | 1972 | 24 mars | 1972 |
 | Maroc* | 30 mars | 1977 | 30 mars | 1977 |
@@ -358,6 +359,7 @@ Champ d’application le 20 octobre 2020
 | Roumanie* | 7 octobre | 1970 | 7 octobre | 1970 |
 | Royaume-Uni | 19 septembre | 1961 | 19 septembre | 1961 |
 | Russie* | 1<sup>er</sup> juillet | 1966 | 1<sup>er</sup> juillet | 1966 |
+| Saint-Kitts-et-Nevis | 12 juin | 2023 | 12 juin | 2023 |
 | Saint-Siège | 21 janvier | 1986 | 21 janvier | 1986 |
 | Sénégal | 15 décembre | 2006 | 15 décembre | 2006 |
 | Serbie | 28 avril | 1992 | 27 avril | 1992 |
@@ -372,12 +374,14 @@ Champ d’application le 20 octobre 2020
 | Tunisie | 28 décembre | 1967 | 28 décembre | 1967 |
 | Turquie* | 26 juin | 1978 | 26 juin | 1978 |
 | Ukraine* | 5 octobre | 1966 | 5 octobre | 1966 |
+| Uruguay | 17 mars | 2023 | 17 mars | 2023 |
 | Vietnam | 31 juillet | 1969 | 31 juillet | 1969 |
-| * Réserves et déclarations;Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Zimbabwe | 25 septembre | 2023 | 25 septembre | 2023 |
+| * Réserves et déclarations;Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
-Suisse**[^5]**
+Suisse[^5]
 
 Art. VI, section 19, al. 2
 
