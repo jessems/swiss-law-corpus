@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.33"
 title: "Arrêté fixant la liste des établissements médico-sociaux (EMS) du Canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des soins"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225166/fr"
+version: "2023-11-15"
+source: "https://www.lexfind.ch/tolv/235055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11586"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du Canton de Neuchâtel admis à pratiquer à charge de
 l’assurance obligatoire des soins
 
 État au
-1er janvier 2023
+15 novembre 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -55,25 +55,30 @@ réintègrent l’établissement après un séjour hospitalier.
 
 Places
 
-Art. 4 Les places indiquées comme « à attribuer » le seront ultérieurement par
-décision du Département des finances et de la santé (DFS).
+Art. 45) 1Les places indiquées comme « à attribuer » le seront ultérieurement
+par décision du Département des finances et de la santé (DFS).
+2
 
-Recours
-
-Art. 5 1Le nombre de lits ou de places fixé dans l’annexe pour chaque EMS ou
-foyer de jour devant être considéré comme une décision individuelle, chaque
-institution est habilitée à déposer un recours devant le Tribunal administratif
-fédéral au sens de l'article 53 LAMal, pour ce qui le concerne.
+Afin de garantir une capacité suffisante dans les EMS du canton, le service de
+la santé publique est habilité à octroyer des dérogations au cas par cas, et
+d’ouvrir un maximum de 25 lits complémentaires.
 
 FO 2022 No 51
 1) RS 832.10
 2) RSN 800.1
 3) RSN 800.100.1
 4) RSN 832.30
+5) Teneur selon A du 15 novembre 2023 (FO 2023 N° 46) avec effet immédiat
 
 1
 
 832.33
+Recours
+
+Art. 5 1Le nombre de lits ou de places fixé dans l’annexe pour chaque EMS ou
+foyer de jour devant être considéré comme une décision individuelle, chaque
+institution est habilitée à déposer un recours devant le Tribunal administratif
+fédéral au sens de l'article 53 LAMal, pour ce qui le concerne.
 Le recours est dépourvu d’effet suspensif.
 
 2
@@ -93,7 +98,7 @@ Le présent arrêté prend effet au du 1er janvier 2023.
 
 Il remplace l’arrêté fixant la liste des établissements médico-sociaux (EMS) du
 Canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des
-soins, du 21 décembre 20205), dont l’échéance est fixée au 31 décembre 2022 ;
+soins, du 21 décembre 20206), dont l’échéance est fixée au 31 décembre 2022 ;
 2
 
 3
@@ -101,27 +106,42 @@ soins, du 21 décembre 20205), dont l’échéance est fixée au 31 décembre 20
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+6)
 
 2
 
 FO 2020 N° 22
 
 832.33
-Annexe à l'arrêté fixant la liste des établissements médico-sociaux (EMS) du canton de Neuchâtel
-admis à pratiquer à charge de l'assurance obligatoire des soins
-Nom de l'ES
+
+Annexe à l’arrêté fixant la liste des établissements médico-sociaux (EMS) du canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des soins 7)
+
+Liste de base et
+surcapacités - lits totaux
+
+7)
 
 Clairval
-Dubied
+
+38
+
+Dubied-Piaget
+
+36
+
 Foyer du Bonheur
+
+13
+
 Home des Bayards
+
+12
+
 Marronniers
 Sugits
 Valfleuri
 Foyer de jour L'entourâge (Valfleuri)
-A attribuer
-Totaux pour le Val-de-Travers
+Places à attribuer – région Val-de-Travers
 Arc-en-Ciel
 Home du Petit-Chézard
 Home médicalisé du Val-de-Ruz (Landeyeux)
@@ -129,14 +149,59 @@ Licorne
 Lilas
 Pivert
 Foyer de jour Landeyeux
-A attribuer
-Totaux pour le Val-de-Ruz
+Places à attribuer – région Val-de-Ruz
 Arbres
 Châtelard
+
+23
+58
+30
+
+Nombre de places
+d'accueil de jour LAMAL
+
+Nombre de places
+d'accueil de nuit
+LAMAL
+
+12
+23
+
+4
+
+12
+31
+
+2
+
+Remarques
+
+16
+20
+68
+23
+16
+16
+
+83
+21
+
+Teneur selon A du 15 novembre 2023 (FO 2023 N° 46) avec effet immédiat
+
+3
+
+832.33
+
 Escale
 Fondation La Résidence
 Foyer de La Sagne
 Fritillaires
+
+39
+160
+67
+19
+
 Gentilhommière
 Jaluse
 Martagon
@@ -144,14 +209,33 @@ Sombaille
 Temps Présent
 Foyer de jour Á la Belle Vie (Résidence)
 Foyer de jour La Belle Escapade (Escale)
-Foyer de jour Les Fritillaires
 Foyer de jour L'Esprit de Famille
+
+22
+9
+74
+121
+35
+17
+10
+10
+
 Foyer de jour Le Temps Présent
-A attribuer
-Totaux pour les Montagnes
+Foyer de jour Les Fritillaires
+Places à attribuer – région des Montagnes
 Beaulieu
 Bellerive
 Bellevue
+Carpe Diem
+
+11
+0
+51
+20
+36
+37
+57
+
 Castel
 Cèdres
 Chantevent
@@ -162,179 +246,7 @@ Colombe
 Ermitage
 Fontanette
 Foyer de la Côte
-Foyer de l'Armée du Salut
-Jonchères
-Lorraine
-Myosotis
-Perlaz
-Peupliers
-Pommiers
-Résidence des Trois-Portes
-Résidence En Segrin
-Résidence Le Littoral
-Saint-Joseph
-Résidence La Source
-Foyer de jour Au 10b (Charmettes)
-Foyer de jour La Fontanette
-Foyer de jour L'Air DuPeyrou (Ligue pulmonaire)
-Foyer de jour Les Trois Portes
-A attribuer
-Totaux pour le Littoral
 
-Liste de base
-au 1.1.2023
-
-Lits
-supplémentaires
-(surcapacités)
-
-Lits totaux
-
-34
-29
-12
-12
-19
-53
-25
-
-4
-7
-1
-0
-4
-5
-5
-
-38
-36
-13
-12
-23
-58
-30
-
-184
-16
-20
-68
-23
-16
-16
-
-159
-80
-21
-39
-157
-63
-18
-22
-9
-67
-121
-35
-
-632
-19
-36
-37
-60
-18
-31
-111
-20
-76
-30
-20
-38
-62
-29
-12
-45
-23
-27
-37
-10
-12
-38
-59
-65
-49
-
-26
-0
-0
-0
-0
-0
-0
-
-0
-3
-0
-0
-3
-4
-0
-0
-0
-7
-0
-0
-
-17
-1
-0
-0
-0
-0
-1
-0
-0
-1
-0
-0
-1
-0
-1
-0
-0
-0
-1
-1
-0
-0
-0
-1
-0
-0
-
-210
-16
-20
-68
-23
-16
-16
-
-159
-83
-21
-39
-160
-67
-18
-22
-9
-74
-121
-35
-
-649
-20
-36
-37
 60
 18
 32
@@ -345,82 +257,62 @@ Lits totaux
 20
 39
 62
+
+11 places dès le 01.01.2024
+
+4
+
+dès le 24.01.24
+
+1) 2)
+
+832.33
+
+Foyer de l'Armée du Salut
+Jonchères
+
 30
 12
+
+jusqu'au 24.01.24
+
+1)
+
+Lorraine
+Myosotis
+Perlaz
+Peupliers
+
 45
 23
 28
 38
+
+jusqu'au 24.01.24
+
+1)
+
+Pommiers
+Résidence des Trois-Portes
+
 10
-12
+11
+
+Résidence En Segrin
+Résidence Le Littoral
+Saint-Joseph
+Résidence La Source
+Foyer de jour Au 10b (Charmettes)
+Foyer de jour La Fontanette
+Foyer de jour L'Air DuPeyrou (Ligue pulmonaire)
+Foyer de jour Les Trois Portes
+Foyer de jour Les Cerisiers (Clos-Brochet)
+Places à attribuer – région du Littoral
+
 38
 60
 65
 49
-
-Nombre de
-places
-d'accueil de
-jour LAMAL
-au 1.1.2023
-
-Nombre de
-places
-d'accueil de
-nuit LAMAL
-au 1.1.2023
-
-12
-23
-35
-
-4
-4
-
-12
-31
-43
-
-2
-2
-
-17
-10
-4
-10
-11
-48
-100
-
-4
-4
-
-4
-4
-14
-
-964
-
-8
-
-972
-
-17
-10
-13
-8
-24
-72
-
-Totaux Canton - PMS
-
-1'939
-
-51
-
-1'990
-
-250
 
 Foyer du Parc
 Foyer Handicap
@@ -430,23 +322,24 @@ Foyer Vert-Bois
 61
 19
 
-0
-0
-0
+17
+10
+13
+8
+20
+4
 
-32
-61
-19
+dès le 1er avril 2024
 
-Totaux Canton - liste LAMal
+2)
 
-2'051
+4
 
-51
+1)
 
-2'102
+Date prévisionnelle ; transfert des résidents des Jonchères et des Peupliers au sein du nouvel EMS Carpe Diem
+Sous réserve de l’octroi de l’autorisation d’exploiter
 
-3
-250
+2)
 
-14
+5
