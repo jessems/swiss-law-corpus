@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Traité du 1<sup>er</sup> décembre 1959 sur l'Antarctique"
 lang: "fr"
-version: "2020-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20200417/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20200417-fr-xml-2.xml"
+version: "2023-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20231116/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20231116-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 15 novembre 1990
 
 Entré en vigueur pour la Suisse le 15 novembre 1990
 
-(Etat le 17 avril 2020)
+(État le 16 novembre 2023)
 
 Les Gouvernements de l’Argentine, de l’Australie, de la Belgique, du Chili, de la République Française, du Japon, de la Nouvelle-Zélande, de la Norvège, de l’Union Sud-Africaine, de l’Union des Républiques Socialistes Soviétiques, du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, et des États-Unis d’Amérique,
 
@@ -170,7 +170,7 @@ Fait à Washington, le premier décembre mille neuf cent cinquante-neuf.
 
 (Suivent les signatures)
 
-Champ d’application le 17 avril 2020
+Champ d’application le 16 novembre 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -189,13 +189,14 @@ Champ d’application le 17 avril 2020
 | Colombie | 31 janvier | 1989 A | 31 janvier | 1989 |
 | Corée (Nord) | 21 janvier | 1987 A | 21 janvier | 1987 |
 | Corée (Sud) <sup>a</sup> | 28 novembre | 1986 A | 28 novembre | 1986 |
+| Costa Rica | 11 août | 2022 A | 11 août | 2022 |
 | Cuba | 16 août | 1984 A | 16 août | 1984 |
 | Danemark | 20 mai | 1965 A | 20 mai | 1965 |
 | Équateur <sup>a</sup> | 15 septembre | 1987 A | 15 septembre | 1987 |
 | Espagne <sup>a</sup> | 31 mars | 1982 A | 31 mars | 1982 |
 | Estonie | 17 mai | 2001 A | 17 mai | 2001 |
 | États-Unis <sup>a</sup> | 18 août | 1960 | 23 juin | 1961 |
-| Finlande <sup>a</sup> | 5 mai | 1984 A | 5 mai | 1984 |
+| Finlande <sup>a</sup> | 15 mai | 1984 A | 15 mai | 1984 |
 | France <sup>a</sup> | 16 septembre | 1960 | 23 juin | 1961 |
 | Grèce | 8 janvier | 1987 A | 8 janvier | 1987 |
 | Guatemala | 31 juillet | 1991 A | 31 juillet | 1991 |
@@ -224,6 +225,7 @@ Champ d’application le 17 avril 2020
 | Roumanie | 15 septembre | 1971 A | 15 septembre | 1971 |
 | Royaume-Uni <sup>a</sup> | 31 mai | 1960 | 23 juin | 1961 |
 | Russie <sup>a</sup> | 2 novembre | 1960 | 23 juin | 1961 |
+| Saint-Marin | 14 février | 2023 A | 14 février | 2023 |
 | Slovaquie | 15 septembre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 22 avril | 2019 A | 22 avril | 2019 |
 | Suède <sup>a</sup> | 24 avril | 1984 A | 24 avril | 1984 |

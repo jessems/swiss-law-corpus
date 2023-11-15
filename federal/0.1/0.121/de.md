@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Antarktis-Vertrag vom 1. Dezember 1959"
 lang: "de"
-version: "2020-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20200417/de/xml/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20200417-de-xml-2.xml"
+version: "2023-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20231116/de/xml/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20231116-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Antarktis-Vertrag
 
 Abgeschlossen in Washington am 1. Dezember 1959 <br>Von der Bundesversammlung genehmigt am 22. Juni 1990[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. November 1990 <br>In Kraft getreten für die Schweiz am 15. November 1990
 
-(Stand am 17. April 2020)
+(Stand am 16. November 2023)
 
 Die Regierungen <br>Argentiniens, Australiens, Belgiens, Chiles, der Französischen Republik, Japans, Neuseelands, Norwegens, der Südafrikanischen Union, der Union der <br>Sozialistischen Sowjetrepubliken, des Vereinigten Königreichs Grossbritanniens, Nordirland und der Vereinigten Staaten von Amerika,
 
@@ -45,7 +45,9 @@ Die Freiheit der wissenschaftlichen Forschung in der Antarktis und die Zusammena
 
 ###### Art. III
 
-<sup>(1)</sup> Um die in Artikel II vorgesehene internationale Zusammenarbeit bei der wissenschaftlichen Forschung in der Antarktis zu fördern, vereinbaren die Vertragsparteien, dass, soweit möglich und durchführbar,
+<sup>(1)</sup>
+
+Um die in Artikel II vorgesehene internationale Zusammenarbeit bei der wissenschaftlichen Forschung in der Antarktis zu fördern, vereinbaren die Vertragsparteien, dass, soweit möglich und durchführbar:
 
 - a) Informationen über Pläne für wissenschaftliche Programme in der Antarktis ausgetauscht werden, um ein Höchstmass an Wirtschaftlichkeit und Leistungsfähigkeit der Unternehmungen zu ermöglichen;
 - b) wissenschaftliches Personal in der Antarktis zwischen Expeditionen und Stationen ausgetauscht wird;
@@ -55,7 +57,9 @@ Die Freiheit der wissenschaftlichen Forschung in der Antarktis und die Zusammena
 
 ###### Art. IV
 
-<sup>(1)</sup> Dieser Vertrag ist nicht so auszulegen,
+<sup>(1)</sup>
+
+Dieser Vertrag ist nicht so auszulegen:
 
 - a) als stellte er einen Verzicht einer Vertragspartei auf vorher geltend gemachte Rechte und Ansprüche auf Gebietshoheit in der Antarktis dar;
 - b) als stellte er einen vollständigen oder teilweisen Verzicht einer Vertragspartei auf die Grundlage eines Anspruchs auf Gebietshoheit in der Antarktis dar, die sich aus ihrer Tätigkeit oder derjenigen ihrer Staatsangehörigkeiten in der Antarktis oder auf andere Weise ergeben könnte;
@@ -83,7 +87,9 @@ Dieser Vertrag gilt für das Gebiet südlich von 60° südlicher Breite einschli
 
 <sup>(4)</sup> Jede der Vertragsparteien, die ein Recht auf Benennung von Beobachtern haben, kann jederzeit Luftbeobachtungen über einzelne oder allen Gebieten der Antarktis durchführen.
 
-<sup>(5)</sup> Jede Vertragspartei unterrichtet zu dem Zeitpunkt, zu dem dieser Vertrag für sie in Kraft tritt, und danach jeweils im voraus die anderen Vertragsparteien
+<sup>(5)</sup>
+
+Jede Vertragspartei unterrichtet zu dem Zeitpunkt, zu dem dieser Vertrag für sie in Kraft tritt, und danach jeweils im voraus die anderen Vertragsparteien:
 
 - a) über alle nach und innerhalb der Antarktis von ihren Schiffen oder Staatsangehörigen durchgeführten Expeditionen und alle in ihrem Hoheitsgebiet organisierten oder von dort aus durchgeführten Expeditionen nach der Antarktis;
 - b) über alle von ihren Staatsangehörigen besetzten Stationen in der Antarktis und
@@ -97,7 +103,9 @@ Dieser Vertrag gilt für das Gebiet südlich von 60° südlicher Breite einschli
 
 ###### Art. IX
 
-<sup>(1)</sup> Vertreter der in der Präambel genannten Vertragsparteien halten binnen zwei Monaten nach Inkrafttreten dieses Vertrags in der Stadt Canberra und danach in angemessenen Abständen und an geeigneten Orten Tagungen ab, um Informationen auszutauschen, sich über Fragen von gemeinsamem Interesse im Zusammenhang mit der Antarktis zu konsultieren und Massnahmen auszuarbeiten, zu erörtern und ihren Regierungen zu empfehlen, durch welche die Grundsätze und Ziele des Vertrags gefördert werden, darunter Massnahmen
+<sup>(1)</sup>
+
+Vertreter der in der Präambel genannten Vertragsparteien halten binnen zwei Monaten nach Inkrafttreten dieses Vertrags in der Stadt Canberra und danach in angemessenen Abständen und an geeigneten Orten Tagungen ab, um Informationen auszutauschen, sich über Fragen von gemeinsamem Interesse im Zusammenhang mit der Antarktis zu konsultieren und Massnahmen auszuarbeiten, zu erörtern und ihren Regierungen zu empfehlen, durch welche die Grundsätze und Ziele des Vertrags gefördert werden, darunter Massnahmen:
 
 - a) zur Nutzung der Antarktis für ausschliesslich friedliche Zwecke;
 - b) zur Erleichterung der wissenschaftlichen Forschung in der Antarktis;
@@ -156,7 +164,7 @@ Geschehen zu Washington am 1. Dezember 1959.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 17. April 2020
+Geltungsbereich am 16. November 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -168,11 +176,12 @@ Geltungsbereich am 17. April 2020
 | Bulgarien <sup>a</sup> <sup>b</sup> | 11. September | 1978 B | 11. September | 1978 |
 | Chile <sup>a</sup> | 23. Juni | 1961 | 23. Juni | 1961 |
 | China <sup>a</sup> | 8. Juni | 1983 B | 8. Juni | 1983 |
+| Costa Rica | 11. August | 2022 B | 11. August | 2022 |
 | Dänemark | 20. Mai | 1965 B | 20. Mai | 1965 |
 | Deutschland <sup>a</sup> | 5. Februar | 1979 B | 5. Februar | 1979 |
 | Ecuador <sup>a</sup> | 15. September | 1987 B | 15. September | 1987 |
 | Estland | 17. Mai | 2001 B | 17. Mai | 2001 |
-| Finnland <sup>a</sup> | 5. Mai | 1984 B | 5. Mai | 1984 |
+| Finnland <sup>a</sup> | 15. Mai | 1984 B | 15. Mai | 1984 |
 | Frankreich <sup>a</sup> | 16. September | 1960 | 23. Juni | 1961 |
 | Griechenland | 8. Januar | 1987 B | 8. Januar | 1987 |
 | Guatemala | 31. Juli | 1991 B | 31. Juli | 1991 |
@@ -204,6 +213,7 @@ Geltungsbereich am 17. April 2020
 | Portugal | 29. Januar | 2010 B | 29. Oktober | 2010 |
 | Rumänien | 15. September | 1971 B | 15. September | 1971 |
 | Russland <sup>a</sup> | 2. November | 1960 | 23. Juni | 1961 |
+| San Marino | 14. Februar | 2023 B | 14. Februar | 2023 |
 | Schweden <sup>a</sup> | 24. April | 1984 B | 24. April | 1984 |
 | Schweiz | 15. November | 1990 B | 15. November | 1990 |
 | Slowakei | 15. September | 1993 N | 1. Januar | 1993 |

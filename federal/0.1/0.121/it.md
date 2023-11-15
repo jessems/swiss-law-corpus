@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Trattato del 1<sup>o</sup> dicembre 1959 sull'Antartide"
 lang: "it"
-version: "2020-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20200417/it/xml/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20200417-it-xml-2.xml"
+version: "2023-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20231116/it/xml/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20231116-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Trattato sull’Antartide
 
-Firmato a Washington il 1° dicembre 1959
+Firmato a Washington il 1° dicembre 1959<br>Approvato dall’Assemblea federale il 22 giugno 1990[^1]<br>Istrumento di adesione depositato dalla Svizzera il 15 novembre 1990<br>Entrato in vigore per la Svizzera il 15 novembre 1990
 
-Approvato dall’Assemblea federale il 22 giugno 1990[^1]
-
-Istrumento di adesione depositato dalla Svizzera il 15 novembre 1990
-
-Entrato in vigore per la Svizzera il 15 novembre 1990
-
-(Stato 17 aprile 2020)
+(Stato 16 novembre 2023)
 
 I Governi dell’Argentina, dell’Australia, dei Belgio, del Cile, della Repubblica Francese, del Giappone, della Nuova Zelanda, della Norvegia, dell’Unione Sud-Africana, dell’Unione delle Repubbliche Socialiste Sovietiche, del Regno Unito di Gran Bretagna e d’Irlanda del Nord e degli Stati Uniti d’America,
 
@@ -170,9 +164,9 @@ Fatto a Washington il primo dicembre millenovecentocinquantanove.
 
 (Seguono le firme)
 
-Campo d’applicazione il 17 aprile 2020
+Campo d’applicazione il 16 novembre 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Argentina <sup>a</sup> | 23 giugno | 1961 | 23 giugno | 1961 |
 | Australia <sup>a</sup> | 23 giugno | 1961 | 23 giugno | 1961 |
@@ -188,11 +182,12 @@ Campo d’applicazione il 17 aprile 2020
 | Colombia | 31 gennaio | 1989 A | 31 gennaio | 1989 |
 | Corea (Nord) | 21 gennaio | 1987 A | 21 gennaio | 1987 |
 | Corea (Sud) <sup>a</sup> | 28 novembre | 1986 A | 28 novembre | 1986 |
+| Costa Rica | 11 agosto | 2022 A | 11 agosto | 2022 |
 | Cuba | 16 agosto | 1984 A | 16 agosto | 1984 |
 | Danimarca | 20 maggio | 1965 A | 20 maggio | 1965 |
 | Ecuador <sup>a</sup> | 15 settembre | 1987 A | 15 settembre | 1987 |
 | Estonia | 17 maggio | 2001 A | 17 maggio | 2001 |
-| Finlandia <sup>a</sup> | 5 maggio | 1984 A | 5 maggio | 1984 |
+| Finlandia <sup>a</sup> | 15 maggio | 1984 A | 15 maggio | 1984 |
 | Francia <sup>a</sup> | 16 settembre | 1960 | 23 giugno | 1961 |
 | Germania <sup>a</sup> | 5 febbraio | 1979 A | 5 febbraio | 1979 |
 | Giappone <sup>a</sup> | 4 agosto | 1960 | 23 giugno | 1961 |
@@ -210,7 +205,7 @@ Campo d’applicazione il 17 aprile 2020
 | Peasi Bassi <sup>a</sup> | 30 marzo | 1967 A | 30 marzo | 1967 |
 | Aruba | 1° gennaio | 1986 | 1° gennaio | 1986 |
 | Curaçao | 30 marzo | 1967 | 30 marzo | 1967 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 30 marzo | 1967 | 30 marzo | 1967 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 30 marzo | 1967 | 30 marzo | 1967 |
 | Sint Maarten | 30 marzo | 1967 | 30 marzo | 1967 |
 | Pakistan | 1° marzo | 2012 A | 1° marzo | 2012 |
 | Papua Nuova Guinea | 16 marzo | 1981 S | 16 marzo | 1981 |
@@ -220,6 +215,7 @@ Campo d’applicazione il 17 aprile 2020
 | Regno Unito <sup>a</sup> | 31 maggio | 1960 | 23 giugno | 1961 |
 | Romania | 15 settembre | 1971 A | 15 settembre | 1971 |
 | Russia <sup>a</sup> | 2 novembre | 1960 | 23 giugno | 1961 |
+| San Marino | 14 febbraio | 2023 A | 14 febbraio | 2023 |
 | Slovacchia | 15 settembre | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 22 aprile | 2019 A | 22 aprile | 2019 |
 | Spagna <sup>a</sup> | 31 marzo | 1982 A | 31 marzo | 1982 |
