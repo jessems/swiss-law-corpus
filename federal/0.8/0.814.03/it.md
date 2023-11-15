@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2022-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20220513/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20220513-it-xml-4.xml"
+version: "2023-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20231116/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20231116-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione di Stoccolma<br>sugli inquinanti organici persistenti
 
 Conclusa a Stoccolma il 22 maggio 2001<br>Approvata dall’Assemblea federale il 2 giugno 2003[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003<br>Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 13 maggio 2022)
+(Stato 16 novembre 2023)
 
 Le Parti alla presente Convenzione,
 
@@ -583,7 +583,7 @@ Allegato A
 | Endrina* N. CAS: 72-20-8 | Produzione | Nessuna |
 |  | Uso | Nessuno |
 | Eptacloro* N. CAS: 76-44-8 | Produzione | Nessuna |
-|  | Uso | *Insetticida contro le termiti* *Insetticida contro le termiti in strutture di case* *Insetticida contro le termiti (sotterr**a**neo)* *Trattamento del legno* *In cassette di diramazione dei cavi interrate* |
+|  | Uso | *Insetticida contro le termiti* *Insetticida contro le termiti in strutture di case* *Insetticida contro le termiti (sotterraneo)* *Trattamento del legno* *In cassette di diramazione dei cavi interrate* |
 | Esabromobifenile* N. CAS: 36355-01-8 | Produzione | Nessuna |
 |  | Uso | Nessuno |
 | Esabromociclododecano | Produzione | Come ammessa per le Parti iscritte nel registro, conformemente alle disposizioni della parte VII del presente allegato |
@@ -604,6 +604,8 @@ Allegato A
 |  | Uso | Nessuno |
 | Pentaclorofenolo e i suoi sali ed esteri | Produzione | Come ammessa per le Parti iscritte nel registro conformemente alle disposizioni della parte VIII del presente allegato |
 |  | Uso | Come ammessa per le Parti iscritte nel registro conformemente alle disposizioni della parte VIII del presente allegato |
+| Acido perfluoroesansolfonico (PFHxS), suoi sali e composti a esso correlati Per «acido perfluoroesansolfonico (PFHxS), suoi sali e composti a esso correlati» si intende:i) L’acido perfluoroesansolfonico (PFHxS; n. CAS: 355-46-4), compresi i suoi isomeri ramificati;ii) i suoi sali;iii) qualsiasi sostanza che contiene il gruppo C<sub>6</sub>F<sub>13</sub>SO<sub>2</sub>- come elemento strutturale e che potenzialmente si degrada in PFHxS. | Produzione | Nessuna |
+|  | Uso | Nessuna |
 | Acido perfluoroottanoico (PFOA), i suoi sali e i composti a esso correlati Per «acido perfluoroottanoico (PFOA), i suoi sali e i composti a esso correlati» si intende: i) l’acido perfluoroottanoico (PFOA; n. CAS 335-67-1), compresi i suoi isomeri ramificati;ii) i suoi sali;iii) i composti a esso correlati che siano, ai fini della presente Convenzione, sostanze che degradano in PFOA, compresa qualsiasi sostanza (a inclusione di sali e polimeri) avente, come uno degli elementi strutturali, un gruppo perfluoroeptil lineare o ramificato con la frazione (C<sub>7</sub>F<sub>15</sub>)C direttamente correlato a un altro atomo di carbonio; I composti seguenti non sono inclusi tra i composti correlati al PFOA:i) composti con la formula C<sub>8</sub>F<sub>17</sub>-X, dove X= F, Cl, Br;ii) fluoropolimeri con la formula CF<sub>3</sub>[CF<sub>2</sub>]n-R’, dove R’ designa un gruppo qualsiasi, con n>16;iii) acidi perfluorocarbossilici e acidi fosfonici (compresi i loro sali, esteri, alogenuri e anidridi) con almeno otto atomi di perfluorocarburi;iv) acidi perfluoroalcani solfonici (compresi i loro sali, esteri, alogenuri e anidridi) con almeno nove atomi di perfluorocarburi;v) acido perfluoroottansolfonico (PFOS), i suoi sali e il fluoruro di solfato di perfluorottano sulfonile (PFOSF), che figurano nell’allegato B della Convenzione di Stoccolma. | Produzione | Schiume antincendio: nessuna Altre produzioni: quali quelle autorizzate dalle Parti iscritte nel registro, conformemente alle disposizioni della parte X del presente allegato |
 |  | Uso | Conformemente alle disposizioni della parte X del presente allegato: fotolitografia o processi di incisione rivestimenti fotografici applicati alle pellicole tessuti idrorepellenti e oleorepellenti per la protezione dei lavoratori dai liquidi pericolosi che comportano rischi per la loro salute e la loro sicurezza dispositivi medici invasivi e impiantabili |
 | [tab] |  | Schiume antincendio per l’eliminazione dei vapori dei combustibili liquidi e per gli incendi di combustibili liquidi (incendi di classe B) già installate in sistemi, sia mobili sia fissi, conformemente al paragrafo 2 della parte X del presente allegato. Uso di ioduro di perfluoroottile per la produzione di bromuro di perfluoroottile per la fabbricazione di prodotti farmaceutici conformemente alle disposizioni del paragrafo 3 della parte X del presente allegato. Produzione di politetrafluoroetilene (PTFE) e di fluoruro di polivinilidene (PVDF) per la fabbricazione di:– membrane per la filtrazione del gas, membrane per la filtrazione dell’acqua e membrane per tessuti medicali ad alte prestazioni e resistenti alla corrosione– scambiatori di calore per il recupero di calore residuo industriale– sigillanti industriali in grado di impedire la dispersione di composti organici volatili e particolato PM2,5 Produzione di polifluoroetilene-propilene per la fabbricazione di fili e cavi elettrici ad alta tensione per la trasmissione di corrente Produzione di fluoroelastomeri per la fabbricazione di guarnizioni O-ring, di cinghie di trasmissione trapezoidali e di accessori in plastica per gli interni dei veicoli automobili |
@@ -1155,7 +1157,7 @@ Le spese della commissione sono sostenute dalle Parti in causa secondo le propor
 
 Campo d’applicazione il 13 maggio 2022
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 20 febbraio | 2013 A | 21 maggio | 2013 |
 | Albania | 4 ottobre | 2004 | 2 gennaio | 2005 |

@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2022-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20220513/fr/xml/fedlex-data-admin-ch-eli-cc-2004-347-20220513-fr-xml-4.xml"
+version: "2023-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20231116/fr/xml/fedlex-data-admin-ch-eli-cc-2004-347-20231116-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 30 juillet 2003
 
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 13 mai 2022)
+(État le 16 novembre 2023)
 
 Les Parties à la présente Convention,
 
@@ -613,7 +613,9 @@ Annexe A
 |  | Utilisation | Néant |
 | Pentachlorophénol et ses sels et esters | Production | Telle qu’autorisée pour les Parties inscrites au Registre, conformément aux dispositions de la partie VIII de la présente Annexe |
 |  | Utilisation | Pentachlorophénol pour traiter les poteaux électriques et leurs traverses, conformément aux dispositions de la partie VIII de la présente Annexe |
-| Acide perfluorooctanoïque (APFO), ses sels et les composés apparentés On entend par «acide perfluorooctanoïque (APFO), ses sels et les composés apparentés»:i) L’acide perfluorooctanoïque (APFO; n<sup>o</sup> CAS 335-67-1) y compris ses isomères ramifiés;ii) Ses selsiii) Les composés apparentés à l’APFO qui, aux fins de la présente Convention, se définissent comme toute substance qui se dégrade en APFO, notamment les substances (y compris les sels et polymères) dont l’un des éléments structurels est un groupe perfluoroheptyle linéaire ou ramifié de formule (C<sub>7</sub>F<sub>15</sub>)C directement rattaché à un autre atome de carbone; Les composés ci-après n’en font pas partie:i) Composés de formule C<sub>8</sub>F<sub>17</sub>-X, où X= F, Cl, Br;ii) Fluoropolymères de formule CF<sub>3</sub>[CF<sub>2</sub>]n-R’, où R’ désigne un groupe quelconque, avec n>16;iii) Acides perfluorocarboxyliques et acides phosphoniques (y compris leurs sels, esters, halogénures et anhydrides) avec au moins huit atomes de carbone perfluorés;iv) Acides perfluoroalcanes sulfoniques (y compris leurs sels, esters, halogénures et anhydrides) avec au moins neuf atomes de carbone perfluorés; v) Acide perfluorooctane sulfonique (SPFO), ses sels et le fluorure de perfluorooctane sulfonyle (FSPFO), qui figurent dans l’Annexe B de la Convention de Stockholm. | Production | Mousses anti-incendie: néant Autres productions: telles qu’autorisées pour les Parties inscrites au registre, conformément aux dispositions de la partie X de la présente Annexe |
+| Acide perfluorohexane sulfonique (PFHxS), ses sels et les composés apparentés On entend par «acide perfluorohexane sulfonique (PFHxS), ses sels et les composés apparentés»:i) L’acide perfluorohexane sulfonique (n<sup>o</sup> CAS: 355‑46‑4, PFHxS), y compris ses isomères ramifiés;ii) Ses sels;iii) Toute substance qui comporte le groupe fonctionnel C<sub>6</sub>F<sub>13</sub>SO<sub>2</sub>- parmi ses éléments structurels et est susceptible de se dégrader en PFHxS. | Production | Néant |
+|  | Utilisation | Néant |
+| Acide perfluorooctanoïque (APFO), ses sels et les composés apparentés On entend par «acide perfluorooctanoïque (APFO), ses sels et les composés apparentés»:i) L’acide perfluorooctanoïque (APFO; n<sup>o</sup> CAS 335-67-1) y compris ses isomères ramifiés;ii) Ses selsiii) Les composés apparentés à l’APFO qui, aux fins de la présente Convention, se définissent comme toute substance qui se dégrade en APFO, notamment les substances (y compris les sels et polymères) dont l’un des éléments structurels est un groupe perfluoroheptyle linéaire ou ramifié de formule (C<sub>7</sub>F<sub>15</sub>)C directement rattaché à un autre atome de carbone; Les composés ci-après n’en font pas partie:i) Composés de formule C<sub>8</sub>F<sub>17</sub>-X, où X= F, Cl, Br;ii) Fluoropolymères de formule CF<sub>3</sub>[CF<sub>2</sub>]n-R’, où R’ désigne un groupe quelconque, avec n>16;iii) Acides perfluorocarboxyliques et acides phosphoniques (y compris leurs sels, esters, halogénures et anhydrides) avec au moins huit atomes de carbone perfluorés;iv) Acides perfluoroalcanes sulfoniques (y compris leurs sels, esters, halogénures et anhydrides) avec au moins neuf atomes de carbone perfluorés;v) Acide perfluorooctane sulfonique (SPFO), ses sels et le fluorure de perfluorooctane sulfonyle (FSPFO), qui figurent dans l’Annexe B de la Convention de Stockholm. | Production | Mousses anti-incendie: néant Autres productions: telles qu’autorisées pour les Parties inscrites au registre, conformément aux dispositions de la partie X de la présente Annexe |
 |  | Utilisation | Conformément aux dispositions de la partie X de la présente Annexe: Procédés de photolithographie ou de gravure Revêtements photographiques appliqués aux films Textiles hydrofuges ou oléofuges pour vêtements de protection contre les accidents du travail et les maladies professionnelles dus à des liquides dangereux Dispositifs médicaux invasifs et implantables |
 |  |  | Mousses anti-incendie pour la suppression des vapeurs de combustibles liquides et la lutte contre les incendies provoqués par des combustibles liquides (incendies de classe B) déjà présentes dans des systèmes installés, qu’ils soient mobiles ou fixes, conformément au par. 2 de la partie X de la présente Annexe Utilisation d’iodure de perfluorooctyle pour la production de bromure de perfluorooctyle en vue de la fabrication de produits pharmaceutiques, conformément aux dispositions du par. 3 de la partie X de la présente Annexe Production de polytétrafluoroéthylène (PTFE) et de fluorure de polyvinylidène (PVDF) pour la fabrication de:– Membranes haute performance anti-corrosion pour filtres à gaz, filtres à eau et textiles médicaux– Dispositifs industriels de récupération de chaleur résiduelle– Matériaux d’étanchéité capables de prévenir les fuites de composés organiques volatils et de particules fines PM 2,5 Production de polyfluoroéthylène-propylène pour la fabrication de fils et câbles électriques à haute tension pour la transmission de courant Production de fluoroélastomères pour la fabrication de joints toriques, de courroies trapézoïdales et d’accessoires en plastique pour l’intérieur des véhicules automobiles |
 | Polychlorobiphényles (PCB)* | Production | Néant |
@@ -1356,7 +1358,7 @@ Champ d’application le 13 mai 2022
 | Yémen | 9 janvier | 2004 | 17 mai | 2004 |
 | Zambie | 7 juillet | 2006 | 5 octobre | 2006 |
 | Zimbabwe | 1<sup>er</sup> mars | 2012 | 30 mai | 2012 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La Convention ne s’applique pas au Groenland.<sup>b</sup>La Convention ne s’applique pas aux Tokélaou.<sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Groenland.<sup>b</sup> La Convention ne s’applique pas aux Tokélaou.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2004 2795
 [^2]: RS 0.916.21
