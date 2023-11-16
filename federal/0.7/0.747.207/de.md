@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Europäisches Übereinkommen vom 19. Januar 1996 über die grossen Wasserstrassen von internationaler Bedeutung (AGN) (mit Anhängen)"
 short: "AGN"
 lang: "de"
-version: "2020-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20200414/de/xml/fedlex-data-admin-ch-eli-cc-2007-938-20200414-de-xml-2.xml"
+version: "2023-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20231117/de/xml/fedlex-data-admin-ch-eli-cc-2007-938-20231117-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ AS **2007** 7147
 
 Übersetzung
 
-Europäisches Übereinkommen <br>über die grossen Wasserstrassen <br>von internationaler Bedeutung (AGN)
+Europäisches Übereinkommen <br>über die grossen Wasserstrassen <br>von internationaler Bedeutung<sup>[^1]</sup> (AGN)
 
 Abgeschlossen in Genf am 19. Januar 1996
 
@@ -24,7 +24,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 21. August 1997
 
 In Kraft getreten für die Schweiz am 26. Juli 1999
 
-(Stand am 14. April 2020)
+(Stand am 17. November 2023)
 
 Die Vertragsparteien,
 
@@ -34,7 +34,7 @@ in Anbetracht, der erwarteten Zunahme des internationalen Güterverkehrs infolge
 
 im Hinblick auf die Wichtigkeit der Rolle der Binnenschifffahrt als, im Vergleich zu anderen Binnenverkehrsträgern, ökonomisch und ökologisch vorteilhaftes Transportmittel, welches über freie Transportkapazitäten verfügt und somit die Möglichkeit einer Sozialkostenreduktion bietet sowie die negativen Auswirkungen der Binnentransporte auf die Umwelt verringert,
 
-in der Überzeugung, dass es zur leistungsfähigeren und kundenfreundlicheren Gestaltung des internationalen Transportes auf Wasserstrassen in Europa, einschliesslich der Küstenschifffahrt mit Küstenmotorschiffen, unerlässlich ist, gesetzliche Rahmenbedingungen zu schaffen, die einen abgestimmten Plan für den Ausbau, die Entwicklung und den Bau für ein Wasserstrassennetz von internationaler Bedeutung und der für den Betrieb erforderlichen Infrastruktur festlegen, welcher sich auf international vereinbarte Infrastruktur- und Nutzungsparameter stützt[^1],
+in der Überzeugung, dass es zur leistungsfähigeren und kundenfreundlicheren Gestaltung des internationalen Transportes auf Wasserstrassen in Europa, einschliesslich der Küstenschifffahrt mit Küstenmotorschiffen, unerlässlich ist, gesetzliche Rahmenbedingungen zu schaffen, die einen abgestimmten Plan für den Ausbau, die Entwicklung und den Bau für ein Wasserstrassennetz von internationaler Bedeutung und der für den Betrieb erforderlichen Infrastruktur festlegen, welcher sich auf international vereinbarte Infrastruktur- und Nutzungsparameter stützt[^2],
 
 sind wie folgt übereingekommen:
 
@@ -42,9 +42,9 @@ sind wie folgt übereingekommen:
 
 <sup>1.</sup> Die Vertragsparteien nehmen die Bestimmungen des vorliegenden Übereinkommens in der Form eines abgestimmten Entwicklungs-, und Bauplans eines Wasserstrassennetzes, nachstehend «Wasserstrassennetz von internationaler Bedeutung» oder «Wasserstrassennetz E» genannt, an in der Absicht, diese im Rahmen ihrer diesbezüglichen Programme auszuführen.
 
-Das Wasserstrassennetz E im Sinne dieses Übereinkommens besteht aus den Wasserstrassen und Küstenstrecken, die von Küstenmotorschiffen befahren werden, sowie den Häfen von internationaler Bedeutung, die in den Anhängen I und II des vorliegenden Übereinkommens erwähnt sind[^2].
+Das Wasserstrassennetz E im Sinne dieses Übereinkommens besteht aus den Wasserstrassen und Küstenstrecken, die von Küstenmotorschiffen befahren werden, sowie den Häfen von internationaler Bedeutung, die in den Anhängen I und II des vorliegenden Übereinkommens erwähnt sind[^3].
 
-<sup>2.</sup> Die Vertragsparteien treffen die erforderlichen Freihaltemassnahmen zum Schutz der Strecke, die für diejenigen Teile des Wasserstrassennetzes E geplant ist, die bis zum heutigen Zeitpunkt noch nicht existieren, jedoch Teil der Infrastrukturausbauprogramme sind, dies unter gebührender Berücksichtigung ihrer künftigen Parameter und so lange, bis ein Entscheid betreffend ihren Bau gefällt ist.[^3]
+<sup>2.</sup> Die Vertragsparteien treffen die erforderlichen Freihaltemassnahmen zum Schutz der Strecke, die für diejenigen Teile des Wasserstrassennetzes E geplant ist, die bis zum heutigen Zeitpunkt noch nicht existieren, jedoch Teil der Infrastrukturausbauprogramme sind, dies unter gebührender Berücksichtigung ihrer künftigen Parameter und so lange, bis ein Entscheid betreffend ihren Bau gefällt ist.[^4]
 
 ###### Art. 2 Technische und wirtschaftliche Merkmale des Netzes
 
@@ -88,7 +88,7 @@ Verwahrer des Übereinkommens ist der Generalsekretär der Vereinten Nationen.
 
 ###### Art. 9 Grenzen der Anwendung des Übereinkommens
 
-<sup>1.</sup> Keine Bestimmung des vorliegenden Übereinkommens kann einer der Vertragsparteien verbieten, jederlei Massnahmen, die mit den Bestimmungen der Charta der Vereinten Nationen[^4] in Einklang sind und sich auf die Bedürfnisse der Situation beschränken, zu ergreifen, falls er diese für die innere oder äussere Sicherheit als notwendig erachtet.
+<sup>1.</sup> Keine Bestimmung des vorliegenden Übereinkommens kann einer der Vertragsparteien verbieten, jederlei Massnahmen, die mit den Bestimmungen der Charta der Vereinten Nationen[^5] in Einklang sind und sich auf die Bedürfnisse der Situation beschränken, zu ergreifen, falls er diese für die innere oder äussere Sicherheit als notwendig erachtet.
 
 <sup>2.</sup> Solche Massnahmen, die zeitlich begrenzt sein müssen, sind dem Verwahrer unter Angabe ihrer Art umgehend zu notifizieren.
 
@@ -120,7 +120,7 @@ Jeder Staat kann, bei der Unterzeichnung des vorliegenden Übereinkommens oder b
 
 <sup>2.</sup> Auf Antrag einer Vertragspartei wird jede von dieser Partei vorgeschlagene Änderung der Anhänge I und II von der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen geprüft.
 
-<sup>3.</sup> Falls diese von den anwesenden und abstimmenden Vertragsparteien mehrheitlich angenommen wird, gibt der Generalsekretär der Vereinten Nationen die Änderung den direkt betroffenen Vertragsparteien zur Annahme bekannt. Eine Vertragspartei gilt als direkt betroffen, wenn, im Falle einer Einbeziehung einer neuen Wasserstrasse oder eines Hafens von internationaler Bedeutung oder im Falle einer Änderung der Anhänge, die Wasserstrasse durch ihr Hoheitsgebiet führt oder der in Betracht gezogene Hafen sich auf ihrem Hoheitsgebiet befindet.
+<sup>3.</sup> Falls diese von den anwesenden und abstimmenden Vertragsparteien mehrheitlich angenommen wird, gibt der Generalsekretär der Vereinten Nationen die Änderung den direkt betroffenen Vertragsparteien zur Annahme bekannt. Eine Vertragspartei gilt als direkt betroffen, wenn, im Falle einer Einbeziehung einer neuen Wasserstrasse oder eines Hafens von internationaler Bedeutung oder im Falle einer Änderung der Anhänge, die Wasserstrasse durch ihr Hoheitsgebiet führt oder der in Betracht gezogene Hafen sich auf ihrem Hoheitsgebiet befindet.[^6]
 
 <sup>4.</sup> Änderungsanträge, die nach den Bestimmungen der Absätze 2 und 3 des vorliegenden Artikels bekannt gegeben wurden, gelten als angenommen, wenn, in einem Zeitraum von sechs Monaten nach Bekanntgabe durch den Verwahrer, keine der direkt betroffenen Vertragsparteien Einspruch gegen diesen Änderungsantrag beim Generalsekretär der Vereinten Nationen erhoben hat.
 
@@ -156,7 +156,7 @@ Ist nach dem Inkrafttreten dieses Übereinkommens die Anzahl der Vertragsparteie
 
 ###### Art. 17 Notifikationen und Mitteilungen des Verwalters
 
-Neben den in diesem Übereinkommen angegebenen Notifikationen und Mitteilungen nimmt der Generalsekretär der Vereinten Nationen die Aufgaben wahr, die in Teil VII des Wiener Übereinkommens vom 23. Mai 1969[^5] über das Recht der Verträge niedergelegt sind.
+Neben den in diesem Übereinkommen angegebenen Notifikationen und Mitteilungen nimmt der Generalsekretär der Vereinten Nationen die Aufgaben wahr, die in Teil VII des Wiener Übereinkommens vom 23. Mai 1969[^7] über das Recht der Verträge niedergelegt sind.
 
 ###### Art. 18 Verbindlicher Wortlaut
 
@@ -780,7 +780,7 @@ Liste der Binnenhäfen von internationaler Bedeutung
 | P 91-10 | Nogaro (Seitenstrasse des Veneta, 355,0 km vom Mailänder Terminal) |
 | P 91-11 | Monfalcone (Seitenstrasse des Veneta, 410,0 km vom Mailänder <br>Terminal) |
 | P 91-12 | Triest (Adria) |
-| Firmenzugehörige Privathäfen sind durch ein *) gekennzeichnet.<sup>1</sup>Die Entfernungen, die Häfen an der Elbe betreffen wurden wie folgt gemessen: in Deutschland, beginnend mit 0,0 km, ab der deutsch-tschechischen Grenze; in der Tschechischen Republik, ab der deutsch-tschechischen Grenze, beginnend mit 726,15 km, um zu vermeiden, dass sich die in den beiden betroffenen Ländern gemessenen Distanzen überschneiden.<sup>2</sup>Die Entfernungen, die litauische Häfen betreffen werden ab dem Seehafen Klaipeda gemessen.<sup>3</sup>Entfernung ab Moskauer Südhafen.<sup>4</sup>Schifffahrt im Hafenbecken verboten.<sup>5</sup> In Planung.<sup>6</sup>Im Bau oder in Planung. |  |
+| Firmenzugehörige Privathäfen sind durch ein *) gekennzeichnet.<sup>1</sup> Die Entfernungen, die Häfen an der Elbe betreffen wurden wie folgt gemessen: in Deutschland, beginnend mit 0,0 km, ab der deutsch-tschechischen Grenze; in der Tschechischen Republik, ab der deutsch-tschechischen Grenze, beginnend mit 726,15 km, um zu vermeiden, dass sich die in den beiden betroffenen Ländern gemessenen Distanzen überschneiden.<sup>2</sup> Die Entfernungen, die litauische Häfen betreffen werden ab dem Seehafen Klaipeda gemessen.<sup>3</sup> Entfernung ab Moskauer Südhafen.<sup>4</sup> Schifffahrt im Hafenbecken verboten.<sup>5</sup> In Planung.<sup>6</sup> Im Bau oder in Planung. |  |
 
 Anhang III
 
@@ -797,9 +797,9 @@ Zur Beurteilung der verschiedenen Wasserstrassen E, nimmt man die Merkmale der K
 - iii) Bei einer Modernisierung der Wasserstrassen der Klasse IV (sowie der kleineren regionalen Wasserstrassen), wird empfohlen, zumindest die Anforderungen der Klasse V a) zu erfüllen.
 - iv) Jedoch sollten die neuen Wasserstrassen E mindestens den Anforderungen der Klasse V b) genügen. Ein Tiefgang von mindestens 2,80 m sollte garantiert werden.
 - v) Bei einer Modernisierung der existierenden Wasserstrassen und beim Bau von neuen Wasserstrassen, sind wachsende Hauptabmessungen der Schiffe und Verbände zu berücksichtigen.
-- vi) Für effizienteren Containertransport, sollte immer auf die grösstmögliche Brückendurchfahrtshöhe gemäss Fussnote 4 der Tabelle 1[^6] geachtet werden.
+- vi) Für effizienteren Containertransport, sollte immer auf die grösstmögliche Brückendurchfahrtshöhe gemäss Fussnote 4 der Tabelle 1[^8] geachtet werden.
 - vii) Die Wasserstrassen, für die wichtige Containertransporte vorgesehen sind, müssen wenigstens der Klasse V b) genügen. Man könnte auch eine Erhöhung der Breite von 11,4 m um 7–10 % für Schiffe, die nur auf den Wasserstrassen der Klasse Va fahren, in Erwägung ziehen um eine künftige Entwicklung der Containerdimensionen mit einzubeziehen und den Transport von Anhängern zu erleichtern.
-- viii) Auf den Wasserstrassen mit variablem Wasserstand sollte der empfohlene Tiefgang demjenigen Tiefgang entsprechen, der an durchschnittlich 240 Tagen des Jahres erreicht oder überschritten wird (oder 60 % der Schifffahrtsperiode)[^7]. Der empfohlene Wert für die Brückendurchfahrtshöhe (5,25 m, 7,00 m oder 9,10 m) sollte für den höchsten schiffbaren Wasserstand erhalten bleiben, falls dies wirtschaftlich vertretbar ist.
+- viii) Auf den Wasserstrassen mit variablem Wasserstand sollte der empfohlene Tiefgang demjenigen Tiefgang entsprechen, der an durchschnittlich 240 Tagen des Jahres erreicht oder überschritten wird (oder 60 % der Schifffahrtsperiode)[^9]. Der empfohlene Wert für die Brückendurchfahrtshöhe (5,25 m, 7,00 m oder 9,10 m) sollte für den höchsten schiffbaren Wasserstand erhalten bleiben, falls dies wirtschaftlich vertretbar ist.
 - ix) Auf allen Wasserstrassen oder zumindest auf deren grösstmöglichen Strecken sollten einheitliche Normen betreffend die Klasse, den Tiefgang und die Brückendurchfahrtshöhe gelten.
 - x) Falls dies möglich ist, sollten die Parameter der anliegenden Wasserstrassen identisch oder ähnlich sein.
 - xi) Der grösste Tiefgang (4,50 m) und die grösste Brückendurchfahrtshöhe (9,10 m) sollten in allen Teilen des Netzes, die direkt mit den Küstenstrassen verbunden sind, gewährleistet sein.
@@ -812,7 +812,7 @@ Binnenschiffe mit einer Breite von 11,4 m und einer Länge von 110 m müssen Con
 
 Tabelle 1
 
-Auflistung der Wasserstrassen von internationaler Bedeutung**[^8]**
+Auflistung der Wasserstrassen von internationaler Bedeutung[^10]
 
 | Art der Wasser-strasse | Klasse der Wasser-<br>strasse | Selbstfahrer und Schleppverbände | Schubverbände | Mindest-durchfahrtshöhe unter Brücken<sup>2)</sup> | Graphische Symbole auf<br>den Karten |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -855,7 +855,7 @@ Das Wasserstrassennetz E wird durch ein Binnenhafensystem von internationaler Be
 
 - i) Er muss an einer Wasserstrasse E liegen.
 - ii) Er muss Schiffe oder Schubverbände, die auf dieser Wasserstrasse eingesetzt werden, gemäss deren Klasse aufnehmen können.
-- iii) Er muss von Strassen oder Eisenbahnlinien von grosser Bedeutung bedient werden (vorzugsweise von solchen Strassen oder Eisenbahnlinien die Teil des Europäischen Übereinkommens über die Hauptstrassen des internationalen Verkehrs[^9] (AGR), des Europäischen Übereinkommens über die Hauptlinien des internationalen Eisenbahnverkehrs[^10] (AGC) und des Europäischen Übereinkommens über wichtige Linien des internationalen kombinierten Verkehrs und damit zusammenhängende Einrichtungen[^11] (AGTC) sind).
+- iii) Er muss von Strassen oder Eisenbahnlinien von grosser Bedeutung bedient werden (vorzugsweise von solchen Strassen oder Eisenbahnlinien die Teil des Europäischen Übereinkommens über die Hauptstrassen des internationalen Verkehrs[^11] (AGR), des Europäischen Übereinkommens über die Hauptlinien des internationalen Eisenbahnverkehrs[^12] (AGC) und des Europäischen Übereinkommens über wichtige Linien des internationalen kombinierten Verkehrs und damit zusammenhängende Einrichtungen[^13] (AGTC) sind).
 - iv) Er muss einen Warenumschlag von mindestens 0,5 Millionen Tonnen pro Jahr aufweisen.
 - v) Er muss über zufrieden stellende Möglichkeiten für einen allfälligen Ausbau der Hafenanlagen aufweisen.
 - vi) Er muss die Instandhaltung der Normcontainer garantieren (ausser im Falle eines auf Schüttgut spezialisierten Hafens).
@@ -885,17 +885,19 @@ Geltungsbereich am 14. April 2020
 | Tschechische Republik | 8. August | 1997 | 26. Juli | 1999 |
 | Ukraine | 5. Januar | 2010 B | 5. April | 2010 |
 | Ungarn | 22. Oktober | 1997 | 26. Juli | 1999 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 | <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: Übereink. geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 18.–20. Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
+[^1]: Die Berichtigung vom 17. Nov. 2023 betrifft nur den italienischen Text (AS 2023 658).
 [^2]: Übereink. geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 18.–20. Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
-[^3]: Übereink. geändert anlässlich der 50. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 11.–13. Okt. 2006, mit Wirkung für die Vertragsparteien am 31. Jan. 2008.
-[^4]: SR 0.120
-[^5]: SR 0.111
-[^6]: Falls der Anteil der leeren transportierten Container auf jedem Schiff 50 % übersteigt, sollte die Mindestbrückendurchfahrtshöhe auf den in der Fussnote 4 erwähnten Wert erhöht werden.
-[^7]: Bei Wasserstrassen, die oberhalb von natürlichen Gewässern liegen und die durch variable Wasserstände charakterisiert sind, die eng und unmittelbar durch die klimatischen Verhältnisse beeinflusst werden, wird empfohlen, eine Referenzperiode von mindestens 300 Tagen pro Jahr zu verwenden.
-[^8]: Die Klassen I−III sind nicht aufgeführt, da sie nur von regionaler Bedeutung sind.
-[^9]: SR 0.725.11
-[^10]: Nicht publiziert in der AS.
-[^11]: SR 0.740.81
+[^3]: Übereink. geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 18.–20. Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
+[^4]: Übereink. geändert anlässlich der 50. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 11.–13. Okt. 2006, mit Wirkung für die Vertragsparteien am 31. Jan. 2008.
+[^5]: SR 0.120
+[^6]: Die Berichtigung vom 17. Nov. 2023 betrifft nur den italienischen Text (AS 2023 658).
+[^7]: SR 0.111
+[^8]: Falls der Anteil der leeren transportierten Container auf jedem Schiff 50 % übersteigt, sollte die Mindestbrückendurchfahrtshöhe auf den in der Fussnote 4 erwähnten Wert erhöht werden.
+[^9]: Bei Wasserstrassen, die oberhalb von natürlichen Gewässern liegen und die durch variable Wasserstände charakterisiert sind, die eng und unmittelbar durch die klimatischen Verhältnisse beeinflusst werden, wird empfohlen, eine Referenzperiode von mindestens 300 Tagen pro Jahr zu verwenden.
+[^10]: Die Klassen I−III sind nicht aufgeführt, da sie nur von regionaler Bedeutung sind.
+[^11]: SR 0.725.11
+[^12]: Nicht publiziert in der AS.
+[^13]: SR 0.740.81
