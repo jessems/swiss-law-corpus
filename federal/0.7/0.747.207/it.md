@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accordo europeo del 19 gennaio 1996 sulle grandi idrovie d'importanza internazionale (AGN) (con allegati)"
 short: "AGN"
 lang: "it"
-version: "2020-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20200414/it/xml/fedlex-data-admin-ch-eli-cc-2007-938-20200414-it-xml-2.xml"
+version: "2023-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20231117/it/xml/fedlex-data-admin-ch-eli-cc-2007-938-20231117-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,15 +16,11 @@ RU **2007** 7147
 
 Traduzione
 
-Accordo europeo<br>sulle grandi idrovie d’importanza nazionale<br>(AGN)
+Accordo europeo<br>sulle grandi idrovie d’importanza internazionale<br>(AGN)[^1]
 
-Adottato a Ginevra il 19 gennaio 1996
+Adottato a Ginevra il 19 gennaio 1996<br>Ratificazione depositata dalla Svizzera il 21 agosto 1997<br>Entrato in vigore per la Svizzera il 26 luglio 1999
 
-Ratificazione depositata dalla Svizzera il 21 agosto 1997
-
-Entrato in vigore per la Svizzera il 26 luglio 1999
-
-(Stato 14 aprile 2020)
+(Stato 17 novembre 2023)
 
 Le Parti contraenti,
 
@@ -34,15 +30,15 @@ consapevoli che il trasporto internazionale delle merci dovrebbe svilupparsi par
 
 sottolineata l’importanza del ruolo del trasporto per idrovia che, paragonato ad altri modi di trasporto interno, presenta vantaggi economici ed ecologici e dispone di una capacità eccedentaria d’infrastruttura e di battelli ed è dunque in grado di ridurre i costi sociali e l’impatto negativo sull’ambiente dei trasporti interni nel loro insieme;
 
-convinte che, per rendere più efficace e più attrattivo per la clientela il trasporto internazionale per idrovia in Europa, compreso il trasporto fluvio-marittimo per nave lungo i percorsi costieri, è indispensabile instaurare un quadro giuridico per un piano coordinato di sviluppo e di costruzione di una rete di idrovie d’importanza internazionale, sulla base di parametri convenuti in materia d’infrastruttura e di esercizio[^1],
+convinte che, per rendere più efficace e più attrattivo per la clientela il trasporto internazionale per idrovia in Europa, compreso il trasporto fluvio-marittimo per nave lungo i percorsi costieri, è indispensabile instaurare un quadro giuridico per un piano coordinato di sviluppo e di costruzione di una rete di idrovie d’importanza internazionale, sulla base di parametri convenuti in materia d’infrastruttura e di esercizio[^2],
 
 hanno convenuto quanto segue:
 
 ###### Art. 1 Designazione della rete
 
-<sup>1.</sup> Le Parti contraenti adottano le disposizioni del presente Accordo sotto forma di un piano coordinato di sviluppo e di costruzione di una rete di idrovie, denominata qui appresso «rete di idrovie d’importanza nazionale» o «rete di idrovie E», e intendono attuarlo nel quadro di adeguati programmi. Nell’ambito del presente Accordo, la rete di idrovie E è costituita dalle idrovie e dai percorsi costieri seguiti dalle navi per il trasporto fluvio-marittimo come pure dai porti d’importanza internazionale situati su tali idrovie e percorsi, menzionati negli allegati I e II del presente Accordo[^2].
+<sup>1.</sup> Le Parti contraenti adottano le disposizioni del presente Accordo sotto forma di un piano coordinato di sviluppo e di costruzione di una rete di idrovie, denominata qui appresso «rete di idrovie d’importanza internazionale» o «rete di idrovie E», e intendono attuarlo nel quadro di adeguati programmi. Nell’ambito del presente Accordo, la rete di idrovie E è costituita dalle idrovie e dai percorsi costieri seguiti dalle navi per il trasporto fluvio-marittimo come pure dai porti d’importanza internazionale situati su tali idrovie e percorsi, menzionati negli allegati I e II del presente Accordo[^3].[^4]
 
-<sup>2.</sup> Le Parti contraenti adottano le misure necessarie all’effettiva protezione del percorso previsto per le parti di idrovie E che non esistono ancora ma che rientrano nei programmi di pianificazione delle infrastrutture, e ciò tenendo debito conto dei loro futuri parametri e fino alla data in cui sarà presa una decisione sulla loro costruzione[^3].
+<sup>2.</sup> Le Parti contraenti adottano le misure necessarie all’effettiva protezione del percorso previsto per le parti di idrovie E che non esistono ancora ma che rientrano nei programmi di pianificazione delle infrastrutture, e ciò tenendo debito conto dei loro futuri parametri e fino alla data in cui sarà presa una decisione sulla loro costruzione[^5].
 
 ###### Art. 2 Caratteristiche tecniche e di esercizio della rete
 
@@ -86,7 +82,7 @@ Il Segretario generale dell’Organizzazione delle Nazioni Unite è il depositar
 
 ###### Art. 9 Limiti all’applicazione dell’Accordo
 
-<sup>1.</sup> Nessuna disposizione del presente Accordo può essere interpretata nel senso di vietare a una Parte contraente di prendere i provvedimenti, compatibili con le disposizioni dello Statuto delle Nazioni Unite[^4] e limitati alle esigenze della situazione, che ritenga necessari per la propria sicurezza esterna o interna.
+<sup>1.</sup> Nessuna disposizione del presente Accordo può essere interpretata nel senso di vietare a una Parte contraente di prendere i provvedimenti, compatibili con le disposizioni dello Statuto delle Nazioni Unite[^6] e limitati alle esigenze della situazione, che ritenga necessari per la propria sicurezza esterna o interna.
 
 <sup>2.</sup> Questi provvedimenti, che devono essere temporanei, sono immediatamente notificati al depositario; la loro natura dev’essere precisata.
 
@@ -104,7 +100,7 @@ Qualsiasi Stato può, al momento della firma del presente Accordo o del deposito
 
 <sup>1.</sup> Il presente Accordo può essere emendato secondo la procedura definita nel presente articolo, fatte salve le disposizioni degli articoli 13 e 14.
 
-2.[^5] A domanda di una Parte contraente, qualsiasi emendamento del presente Accordo proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per idrovia della Commissione economica delle Nazioni Unite per l’Europa.
+<sup>2.</sup> A domanda di una Parte contraente, qualsiasi emendamento del presente Accordo proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per idrovia della Commissione economica delle Nazioni Unite per l’Europa. [^7]
 
 <sup>3.</sup> Se è adottato a maggioranza dei due terzi delle Parti contraenti presenti e votanti, l’emendamento è comunicato per accettazione a tutte le Parti contraenti dal Segretario generale dell’Organizzazione delle Nazioni Unite.
 
@@ -116,9 +112,9 @@ Qualsiasi Stato può, al momento della firma del presente Accordo o del deposito
 
 <sup>1.</sup> Gli allegati I e II del presente Accordo possono essere emendati secondo la procedura definita nel presente articolo.
 
-2.[^6] A domanda di una Parte contraente, qualsiasi emendamento degli allegati I e II proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per idrovia della Commissione economica delle Nazioni Unite per l’Europa.
+<sup>2.</sup> A domanda di una Parte contraente, qualsiasi emendamento degli allegati I e II proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per idrovia della Commissione economica delle Nazioni Unite per l’Europa.[^8]
 
-<sup>3.</sup> Se è adottata a maggioranza delle Parti contraenti presenti e votanti, la proposta di emendamento è comunicata per accettazione alle Parti contraenti direttamente interessate dal Segretario generale dell’Organizzazione delle Nazioni Unite. Ai fini del presente articolo, una Parte contraente è considerata direttamente interessata se, in caso d’inclusione di una nuova idrovia o di un porto d’importanza nazionale o in caso di modifica di tali impianti, il suo territorio è attraversato da questa idrovia o il porto di cui si tratta è situato su tale territorio.
+<sup>3.</sup> Se è adottata a maggioranza delle Parti contraenti presenti e votanti, la proposta di emendamento è comunicata per accettazione alle Parti contraenti direttamente interessate dal Segretario generale dell’Organizzazione delle Nazioni Unite. Ai fini del presente articolo, una Parte contraente è considerata direttamente interessata se, in caso d’inclusione di una nuova idrovia o di un porto d’importanza internazionale o in caso di modifica di tali impianti, il suo territorio è attraversato da questa idrovia o il porto di cui si tratta è situato su tale territorio.[^9]
 
 <sup>4.</sup> Qualsiasi proposta di emendamento comunicata conformemente alle disposizioni dei paragrafi 2 e 3 del presente articolo è considerata accettata se, nei sei mesi dopo la data della sua comunicazione da parte del depositario, nessuna Parte contraente direttamente interessata ha notificato la propria obiezione contro tale proposta di emendamento al Segretario generale dell’Organizzazione delle Nazioni Unite.
 
@@ -132,7 +128,7 @@ Qualsiasi Stato può, al momento della firma del presente Accordo o del deposito
 
 <sup>1.</sup> L’allegato III del presente Accordo può essere emendato conformemente alla procedura definita nel presente articolo.
 
-2.[^7] A domanda di una Parte contraente, qualsiasi emendamento dell’allegato III del presente Accordo proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per idrovia della Commissione economica delle Nazioni Unite per l’Europa.
+<sup>2.</sup> A domanda di una Parte contraente, qualsiasi emendamento dell’allegato III del presente Accordo proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per idrovia della Commissione economica delle Nazioni Unite per l’Europa.[^10]
 
 <sup>3.</sup> Se è adottato a maggioranza delle Parti contraenti presenti e votanti, l’emendamento è comunicato per accettazione a tutte le Parti contraenti dal Segretario generale dell’Organizzazione delle Nazioni Unite.
 
@@ -154,7 +150,7 @@ Se, dopo l’entrata in vigore del presente Accordo, il numero degli Stati Parti
 
 ###### Art. 17 Notificazioni e comunicazioni del depositario
 
-Oltre alle notificazioni e comunicazioni menzionate nel presente Accordo, le funzioni di depositario del Segretario generale dell’Organizzazione delle Nazioni Unite sono quelle definite nella Parte VII della Convenzione di Vienna sul diritto dei trattati, conclusa a Vienna il 23 maggio 1969[^8].
+Oltre alle notificazioni e comunicazioni menzionate nel presente Accordo, le funzioni di depositario del Segretario generale dell’Organizzazione delle Nazioni Unite sono quelle definite nella Parte VII della Convenzione di Vienna sul diritto dei trattati, conclusa a Vienna il 23 maggio 1969[^11].
 
 ###### Art. 18 Testi autentici
 
@@ -786,7 +782,7 @@ Ad ogni porto di navigazione interna d’importanza internazionale (porto E) è 
 | <sup>3</sup> Distanza dal porto sud di Mosca. |  |
 | <sup>4</sup> Navigazione vietata nel bacino del porto. |  |
 | <sup>5</sup> Costruzione prevista. |  |
-| <sup>6</sup>In costruzione o in previsione. |  |
+| <sup>6</sup> In costruzione o in previsione. |  |
 
 Allegato III
 
@@ -803,9 +799,9 @@ Per valutare le diverse idrovie E, ci si fonda sulle caratteristiche delle class
 - iii) in caso di ammodernamento delle idrovie della classe IV (nonché delle idrovie regionali più piccole), si raccomanda di provvedere affinché siano soddisfatti almeno i parametri della classe V a);
 - iv) tuttavia, le nuove idrovie E dovrebbero soddisfare almeno le condizioni della classe V b). A questo proposito, dovrebbe essere garantito un tirante d’acqua minimo di 2,80 m;
 - v) in caso di ammodernamento delle idrovie esistenti e in caso di costruzione di nuove idrovie, si dovrebbe sempre tenere conto di un aumento della dimensione dei battelli e dei convogli;
-- vi) onde migliorare l’efficacia del trasporto per contenitori, si dovrebbe provvedere ad offrire la maggior altezza libera possibile sotto i ponti conformemente alla nota 4 della tabella 1;[^9]
+- vi) onde migliorare l’efficacia del trasporto per contenitori, si dovrebbe provvedere ad offrire la maggior altezza libera possibile sotto i ponti conformemente alla nota 4 della tabella 1;[^12]
 - vii) le idrovie su cui si prevede un importante traffico di contenitori o rimorchi dovrebbero almeno soddisfare le condizioni della classe Vb. Si potrebbe parimenti prevedere un aumento dal 7 al 10 per cento della larghezza di 11,4 m sui battelli che navigano esclusivamente su idrovie della classe Va e oltre per tener conto dell’evoluzione futura delle dimensioni dei contenitori e facilitare il trasporto dei rimorchi;
-- viii) sulle idrovie con livello d’acqua variabile, il valore raccomandato del tirante d’acqua dovrebbe corrispondere a quello raggiunto o superato in media 240 giorni all’anno (o il 60 per cento del periodo di navigazione).[^10] Il valore dell’altezza libera raccomandata sotto i ponti (5,25 m, 7,00 o 9,10 m) dovrebbe essere mantenuto per il livello di navigazione più alto per quanto possibile ed economicamente fattibile;
+- viii) sulle idrovie con livello d’acqua variabile, il valore raccomandato del tirante d’acqua dovrebbe corrispondere a quello raggiunto o superato in media 240 giorni all’anno (o il 60 per cento del periodo di navigazione).[^13] Il valore dell’altezza libera raccomandata sotto i ponti (5,25 m, 7,00 o 9,10 m) dovrebbe essere mantenuto per il livello di navigazione più alto per quanto possibile ed economicamente fattibile;
 - ix) si dovrebbero mantenere norme uniformi di classe, di tirante d’acqua e di altezza libera sotto i ponti su ogni idrovia o perlomeno su porzioni importanti della sua lunghezza;
 - x) per quanto possibile, i parametri delle idrovie adiacenti dovrebbero essere identici o simili;
 - xi) il maggior tirante d’acqua (4,50 m) e la maggior altezza libera minima sotto i ponti (9,10 m) dovrebbero essere mantenuti su tutte le porzioni della rete direttamente raccordate alle rotte costiere;
@@ -816,7 +812,7 @@ Si considera che le esigenze minime qui appresso devono essere rispettate affinc
 
 i battelli della navigazione interna larghi 11,4 m e lunghi 110 m circa devono poter trasportare contenitori su tre o più livelli; se tale non è il caso, si dovrebbe autorizzare una lunghezza massima di 185 m per i convogli spinti, nel qual caso questi ultimi dovrebbero poter trasportare contenitori su due livelli.
 
-Classifica delle idrovie interne d’importanza internazionale**[^11]**
+Classifica delle idrovie interne d’importanza internazionale[^14]
 
 | Tipo di idrovia | Classe di idrovie | Semoventi e chiatte | Convogli spinti | Altezza minima sotto i ponti<sup>2)</sup> | Simboli grafici sulle carte |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -860,7 +856,7 @@ La rete delle idrovie E è completata con un sistema di porti di navigazione int
 
 - i) dev’essere situato su un’idrovia E;
 - ii) deve poter accogliere battelli o convogli spinti utilizzati su questa idrovia conformemente alla classe di quest’ultima;
-- iii) dev’essere servito da strade o linee ferroviarie di grande importanza (preferibilmente facenti parte della rete delle strade internazionali e delle linee ferroviarie internazionali stabilita dall’Accordo europeo sulle grandi linee di traffico internazionale[^12] (AGR), dall’Accordo europeo sulle grandi linee ferroviarie internazionali[^13] (AGC) e dall’Accordo europeo sulle grandi linee di trasporto internazionale intermodale e sugli impianti connessi[^14] (AGTC);
+- iii) dev’essere servito da strade o linee ferroviarie di grande importanza (preferibilmente facenti parte della rete delle strade internazionali e delle linee ferroviarie internazionali stabilita dall’Accordo europeo sulle grandi linee di traffico internazionale[^15] (AGR), dall’Accordo europeo sulle grandi linee ferroviarie internazionali[^16] (AGC) e dall’Accordo europeo sulle grandi linee di trasporto internazionale intermodale e sugli impianti connessi[^17] (AGTC);
 - iv) deve poter trattare un volume di merci di almeno 0,5 milioni di tonnellate all’anno;
 - v) deve offrire condizioni soddisfacenti per lo sviluppo di una zona portuale industriale;
 - vi) deve permettere la manutenzione di contenitori normati (tranne nel caso di un porto specializzato per merce non condizionata);
@@ -890,20 +886,23 @@ Campo d’applicazione il 14 aprile 2020
 | Svizzera | 21 agosto | 1997 | 26 luglio | 1999 |
 | Ucraina | 5 gennaio | 2010 A | 5 aprile | 2010 |
 | Ungheria | 22 ottobre | 1997 | 26 luglio | 1999 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Applicabile al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Applicabile al Regno in Europa. |  |  |  |  |
 
-[^1]: Modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dal 18 al 20 ott. 2005, con effetto per le Parti dal 1° giu. 2007.
+[^1]: Correzione del 17 nov. 2023 (RU 2023 658).
 [^2]: Modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dal 18 al 20 ott. 2005, con effetto per le Parti dal 1° giu. 2007.
-[^3]: Modificato in occasione della 50a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dall’11 al 13 ott. 2006, con effetto per le Parti dal 31 gen. 2008.
-[^4]: RS 0.120
-[^5]: Modificato il 12 ott. 2012 in occasione della 56a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite, tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal 15 ott. 2013 (RU 2014 1379).
-[^6]: Modificato il 12 ott. 2012 in occasione della 56a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite, tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal 15 ott. 2013 (RU 2014 1379).
+[^3]: Accordo modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dal 18 al 20 ottobre 2005, con effetto per le Parti dal 1° giugno 2007.
+[^4]: Correzione del 17 nov. 2023 (RU 2023 658).
+[^5]: Modificato in occasione della 50a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dall’11 al 13 ott. 2006, con effetto per le Parti dal 31 gen. 2008.
+[^6]: RS 0.120
 [^7]: Modificato il 12 ott. 2012 in occasione della 56a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite, tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal 15 ott. 2013 (RU 2014 1379).
-[^8]: RS 0.111
-[^9]: Se tuttavia la proporzione di contenitori vuoti trasportati su ogni battello supera il 50 per cento, occorrerebbe prevedere di aumentare l’altezza libera minima sotto i ponti ad un valore superiore a quello indicato nella nota 4.
-[^10]: Tuttavia, per i tratti a monte dei corsi d’acqua naturali caratterizzati da livelli d’acqua variabili, direttamente e strettamente dipendenti dalle condizioni climatiche, si raccomanda di prendere come riferimento un periodo medio di almeno 300 giorni l’anno.
-[^11]: Le classi I–III non figurano in questa tabella, poiché hanno importanza unicamente regionale.
-[^12]: RS 0.725.11
-[^13]: Non pubblicato nella RU.
-[^14]: RS 0.740.81
+[^8]: Modificato il 12 ott. 2012 in occasione della 56a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite, tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal 15 ott. 2013 (RU 2014 1379).
+[^9]: Correzione del 17 nov. 2023 (RU 2023 658).
+[^10]: Modificato il 12 ott. 2012 in occasione della 56a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite, tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal 15 ott. 2013 (RU 2014 1379).
+[^11]: RS 0.111
+[^12]: Se tuttavia la proporzione di contenitori vuoti trasportati su ogni battello supera il 50 per cento, occorrerebbe prevedere di aumentare l’altezza libera minima sotto i ponti ad un valore superiore a quello indicato nella nota 4.
+[^13]: Tuttavia, per i tratti a monte dei corsi d’acqua naturali caratterizzati da livelli d’acqua variabili, direttamente e strettamente dipendenti dalle condizioni climatiche, si raccomanda di prendere come riferimento un periodo medio di almeno 300 giorni l’anno.
+[^14]: Le classi I–III non figurano in questa tabella, poiché hanno importanza unicamente regionale.
+[^15]: RS 0.725.11
+[^16]: Non pubblicato nella RU.
+[^17]: RS 0.740.81

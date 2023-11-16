@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accord européen du 19 janvier 1996 sur les grandes voies navigables d'importance internationale (AGN) (avec annexes)"
 short: "AGN"
 lang: "fr"
-version: "2020-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20200414/fr/xml/fedlex-data-admin-ch-eli-cc-2007-938-20200414-fr-xml-2.xml"
+version: "2023-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20231117/fr/xml/fedlex-data-admin-ch-eli-cc-2007-938-20231117-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ RO **2007**7147
 
 Texte original
 
-Accord européen <br>sur les grandes voies navigables d’importance internationale
+Accord européen <br>sur les grandes voies navigables d’importance internationale[^1]
 
 (AGN)
 
@@ -26,7 +26,7 @@ Instrument de ratification déposé par la Suisse le 21 août 1997
 
 Entré en vigueur pour la Suisse le 26 juillet 1999
 
-(Etat le 14 avril 2020)
+(État le 17 novembre 2023)
 
 Les Parties contractantes,
 
@@ -36,15 +36,15 @@ sachant que le transport international des marchandises devrait se développer e
 
 soulignant l’importance du rôle du transport par voie navigable qui, comparé à d’autres modes de transport intérieur, présente des avantages économiques et écologiques et dispose d’une capacité excédentaire d’infrastructure et de bateaux et est donc en mesure de réduire les coûts sociaux et l’impact négatif sur l’environnement des transports intérieurs dans leur ensemble,
 
-convaincues qu’il est indispensable, pour rendre le transport international par voie navigable en Europe, y compris le transport par les navires fluvio-maritimes suivant les parcours côtiers, plus efficace et plus attrayant pour la clientèle, de mettre en place un cadre juridique établissant un plan coordonné de développement et de construction d’un réseau de voies navigables d’importance internationale, sur la base de paramètres convenus d’infrastructure et d’exploitation[^1],
+convaincues qu’il est indispensable, pour rendre le transport international par voie navigable en Europe, y compris le transport par les navires fluvio-maritimes suivant les parcours côtiers, plus efficace et plus attrayant pour la clientèle, de mettre en place un cadre juridique établissant un plan coordonné de développement et de construction d’un réseau de voies navigables d’importance internationale, sur la base de paramètres convenus d’infrastructure et d’exploitation[^2],
 
 sont convenues de ce qui suit:
 
 ###### Art. 1 Designation du réseau
 
-<sup>1.</sup> Les Parties contractantes adoptent les dispositions du présent Accord sous la forme d’un plan coordonné de développement et de construction d’un réseau de voies navigables, ci‑après dénommé «réseau de voies navigables d’importance internationale» ou «réseau de voies navigables E», qu’elles entendent mettre en place dans le cadre de leurs programmes appropriés. Le réseau de voies navigables E, en ce qui concerne le présent Accord, est constitué des voies navigables et des parcours côtiers empruntés par les navires fluvio-maritimes, ainsi que des ports d’importance internationale situés sur ces voies et ces parcours, qui sont mentionnés dans les annexes I et II du présent Accord[^2].
+<sup>1.</sup> Les Parties contractantes adoptent les dispositions du présent Accord sous la forme d’un plan coordonné de développement et de construction d’un réseau de voies navigables, ci‑après dénommé «réseau de voies navigables d’importance internationale» ou «réseau de voies navigables E», qu’elles entendent mettre en place dans le cadre de leurs programmes appropriés. Le réseau de voies navigables E, en ce qui concerne le présent Accord, est constitué des voies navigables et des parcours côtiers empruntés par les navires fluvio-maritimes, ainsi que des ports d’importance internationale situés sur ces voies et ces parcours, qui sont mentionnés dans les annexes I et II du présent Accord[^3].
 
-<sup>2.</sup> Les Parties contractantes prennent les mesures nécessaires à la protection effective du parcours envisagé pour les portions de voies navigables E qui n’existent pas encore à l’heure actuelle – compte dûment tenu de leurs futurs paramètres – mais qui sont inscrites aux programmes d’aménagement des infrastructures, et ce jusqu’à la date où sera prise une décision sur leur construction[^3].
+<sup>2.</sup> Les Parties contractantes prennent les mesures nécessaires à la protection effective du parcours envisagé pour les portions de voies navigables E qui n’existent pas encore à l’heure actuelle – compte dûment tenu de leurs futurs paramètres – mais qui sont inscrites aux programmes d’aménagement des infrastructures, et ce jusqu’à la date où sera prise une décision sur leur construction[^4].
 
 ###### Art. 2 Caractéristiques techniques et d’exploitation du réseau
 
@@ -88,7 +88,7 @@ Le Secrétaire général de l’Organisation des Nations Unies est le dépositai
 
 ###### Art. 9 Limites à l’application de l’accord
 
-<sup>1.</sup> Aucune disposition du présent Accord ne sera interprétée comme interdisant à une Partie contractante de prendre les mesures, compatibles avec les dispositions de la Charte des Nations Unies[^4] et limitées aux exigences de la situation, qu’elle estime nécessaires pour sa sécurité extérieure ou intérieure.
+<sup>1.</sup> Aucune disposition du présent Accord ne sera interprétée comme interdisant à une Partie contractante de prendre les mesures, compatibles avec les dispositions de la Charte des Nations Unies[^5] et limitées aux exigences de la situation, qu’elle estime nécessaires pour sa sécurité extérieure ou intérieure.
 
 <sup>2.</sup> Ces mesures, qui doivent être temporaires, sont immédiatement notifiées au dépositaire; leur nature doit être précisée.
 
@@ -106,7 +106,7 @@ Tout État peut, au moment où il signe le présent Accord ou dépose son instru
 
 <sup>1.</sup> Le présent Accord peut être amendé suivant la procédure définie dans le présent article, sous réserve des dispositions des art. 13 et 14.
 
-2.[^5] A la demande d’une Partie contractante, tout amendement du présent Accord proposé par cette Partie est examiné par le Groupe de travail des transports par voie navigable de la Commission économique des Nations Unies pour l’Europe.
+2.[^6] A la demande d’une Partie contractante, tout amendement du présent Accord proposé par cette Partie est examiné par le Groupe de travail des transports par voie navigable de la Commission économique des Nations Unies pour l’Europe.
 
 <sup>3.</sup> S’il est adopté à la majorité des deux tiers des Parties contractantes présentes et votantes, l’amendement est communiqué pour acceptation à toutes les Parties contractantes par le Secrétaire général de l’Organisation des Nations Unies.
 
@@ -118,7 +118,7 @@ Tout État peut, au moment où il signe le présent Accord ou dépose son instru
 
 <sup>1.</sup> Les annexes I et II du présent Accord peuvent être amendées suivant la procédure définie dans le présent article.
 
-2.[^6] A la demande d’une Partie contractante, tout amendement des annexes I et II proposé par cette Partie est examiné par le Groupe de travail des transports par voie navigable de la Commission économique des Nations Unies pour l’Europe.
+2.[^7] A la demande d’une Partie contractante, tout amendement des annexes I et II proposé par cette Partie est examiné par le Groupe de travail des transports par voie navigable de la Commission économique des Nations Unies pour l’Europe.
 
 <sup>3.</sup> Si elle est adoptée à la majorité des Parties contractantes présentes et votantes, la proposition d’amendement est communiquée pour acceptation aux Parties contractantes directement intéressées par le Secrétaire général de l’Organisation des Nations Unies. Aux fins du présent article, une Partie contractante est considérée comme directement intéressée si, dans le cas de l’inclusion d’une nouvelle voie navigable ou d’un port d’importance internationale ou dans le cas de la modification de ces installations, son territoire est traversé par cette voie navigable ou si le port envisagé est situé sur ledit territoire.
 
@@ -134,7 +134,7 @@ Tout État peut, au moment où il signe le présent Accord ou dépose son instru
 
 <sup>1.</sup> L’annexe III du présent Accord peut être amendée conformément à la procédure définie dans le présent article.
 
-2.[^7] A la demande d’une Partie contractante, tout amendement de l’annexe III du présent Accord proposé par cette Partie est examiné par le Groupe de travail des transports par voie navigable de la Commission économique des Nations Unies pour l’Europe.
+2.[^8] A la demande d’une Partie contractante, tout amendement de l’annexe III du présent Accord proposé par cette Partie est examiné par le Groupe de travail des transports par voie navigable de la Commission économique des Nations Unies pour l’Europe.
 
 <sup>3.</sup> S’il est adopté à la majorité des Parties contractantes présentes et votantes, l’amendement est communiqué pour acceptation à toutes les Parties contractantes par le Secrétaire général de l’Organisation des Nations Unies.
 
@@ -156,7 +156,7 @@ Si, après l’entrée en vigueur du présent Accord, le nombre des États qui s
 
 ###### Art. 17 Notifications et communications du dépositaire
 
-Outre les notifications et communications mentionnées dans le présent Accord, les fonctions de dépositaire du Secrétaire général de l’Organisation des Nations Unies sont celles définies dans la Partie VII de la Convention de Vienne sur le droit des traités[^8], conclue à Vienne le 23 mai 1969.
+Outre les notifications et communications mentionnées dans le présent Accord, les fonctions de dépositaire du Secrétaire général de l’Organisation des Nations Unies sont celles définies dans la Partie VII de la Convention de Vienne sur le droit des traités[^9], conclue à Vienne le 23 mai 1969.
 
 ###### Art. 18 Textes authentiques
 
@@ -778,7 +778,7 @@ A chaque port de navigation intérieure d’importance internationale (port E) e
 | P 91-10 | Nogaro (voie latérale de Veneta, 355,0 km du Terminal de Milano) |
 | P 91-11 | Monfalcone (voie latérale de Veneta, 410,0 km du Terminal de Milano) |
 | P 91-12 | Trieste (mer Adriatique) |
-| <sup>1</sup>Les distances relatives aux ports situés sur l’Elbe sont mesurées de la manière suivante: en Allemagne à partir de la frontière germano-tchèque en commençant à 0,0 km; en République tchèque à partir de la frontière germano-tchèque en commençant à 726,15 km pour éviter que les distances mesurées dans les deux pays concernés fassent double emploi.<sup>2</sup>La distance à laquelle se situent les ports lituaniens est calculée à partir du port maritime de Klaipeda.<sup>3</sup>Distance à partir du port Sud de Moskva.[tab]<sup>4</sup>Navigation interdite dans le bassin portuaire.<sup>5</sup>Construction prévue.<sup>6</sup>En construction ou en prévision. |  |
+| <sup>1</sup> Les distances relatives aux ports situés sur l’Elbe sont mesurées de la manière suivante: en Allemagne à partir de la frontière germano-tchèque en commençant à 0,0 km; en République tchèque à partir de la frontière germano-tchèque en commençant à 726,15 km pour éviter que les distances mesurées dans les deux pays concernés fassent double emploi.<sup>2</sup> La distance à laquelle se situent les ports lituaniens est calculée à partir du port maritime de Klaipeda.<sup>3</sup> Distance à partir du port Sud de Moskva.[tab]<sup>4</sup>Navigation interdite dans le bassin portuaire.<sup>5</sup> Construction prévue.<sup>6</sup> En construction ou en prévision. |  |
 
 Annexe III
 
@@ -795,9 +795,9 @@ Pour évaluer les différentes voies navigables E, on doit se fonder sur les car
 - iii) Lors de la modernisation des voies navigables de la classe IV (ainsi que des voies navigables régionales plus petites), il est recommandé de veiller à satisfaire au moins aux paramètres de la classe V a);
 - iv) Toutefois, les nouvelles voies navigables E devraient au moins satisfaire aux conditions de la classe V b). A ce propos, un tirant d’eau minimum de 2,80 m devrait être garanti;
 - v) Lors de la modernisation des voies navigables existantes et lors de la construction de nouvelles voies, on devrait toujours prendre en compte un accroissement de la dimension des bateaux et des convois;
-- vi) Afin d’améliorer l’efficacité du transport par conteneurs, on devrait veiller à offrir la hauteur libre la plus grande possible sous les ponts conformément à la note 4 du tableau 1[^9];
+- vi) Afin d’améliorer l’efficacité du transport par conteneurs, on devrait veiller à offrir la hauteur libre la plus grande possible sous les ponts conformément à la note 4 du tableau 1[^10];
 - vii) Les voies navigables sur lesquelles on prévoit un important trafic conteneurisé ou transroulé devraient au moins satisfaire aux conditions de la classe Vb. On pourrait aussi envisager un accroissement de 7 à 10 % de la largeur de 11,4 m sur les bateaux naviguant exclusivement sur des voies navigables de la classe Va et au-dessus pour tenir compte de l’évolution future des dimensions des conteneurs et faciliter le transport des remorques;
-- viii) Sur les voies navigables à niveau d’eau variable, la valeur recommandée du tirant d’eau devrait correspondre à celui atteint ou dépassé en moyenne 240 jours par an (ou 60 % de la période de navigation)[^10]. La valeur de la hauteur libre recommandée sous les ponts (5,25 m, 7,00 m ou 9,10 m) devrait être maintenue pour le niveau de navigation le plus haut pour autant que cela soit possible et économiquement faisable;
+- viii) Sur les voies navigables à niveau d’eau variable, la valeur recommandée du tirant d’eau devrait correspondre à celui atteint ou dépassé en moyenne 240 jours par an (ou 60 % de la période de navigation)[^11]. La valeur de la hauteur libre recommandée sous les ponts (5,25 m, 7,00 m ou 9,10 m) devrait être maintenue pour le niveau de navigation le plus haut pour autant que cela soit possible et économiquement faisable;
 - ix) Il devrait être maintenu des normes uniformes de classe, de tirant d’eau et de hauteur libre sous les ponts sur toute voie navigable ou du moins sur des portions importantes de sa longueur;
 - x) Pour autant que cela soit possible, les paramètres des voies navigables adjacentes devraient être identiques ou similaires;
 - xi) Le plus fort tirant d’eau (4,50 m) et la plus grande hauteur libre minimale sous les ponts (9,10 m) devraient être maintenus sur toutes les portions du réseau qui sont directement raccordées aux routes côtières;
@@ -810,7 +810,7 @@ les bateaux de navigation intérieure d’une largeur de 11,4 m et d’une longu
 
 Tableau 1
 
-**Classification des voies navigables européennes d’importance internationale****[^11]**
+**Classification des voies navigables européennes d’importance internationale****[^12]**
 
 | Type de voie navigable | Classes de voies navigables | Automoteurs et chalands |  |  |  |  | Convois poussés |  |  |  |  | Hauteur minimale sous les ponts<sup>2)</sup> | Symboles graphiques sur les cartes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -867,7 +867,7 @@ Le réseau de voies navigables E est complété par un système de ports de navi
 
 - i) il doit être situé sur une voie navigable E;
 - ii) il doit pouvoir recevoir des bateaux ou des convois poussés utilisés sur cette voie navigable conformément à la classe de celle-ci;
-- iii) il doit être desservi par des routes ou lignes ferroviaires de grande importance (de préférence faisant partie du réseau de routes internationales et de lignes internationales de chemin de fer établi par l’Accord européen sur les grandes routes de trafic international [AGR][^12], l’Accord européen sur les grandes lignes internationales de chemin de fer [AGC][^13] et l’Accord européen sur les grandes lignes de transport international combiné et les installations connexes [AGTC][^14]);
+- iii) il doit être desservi par des routes ou lignes ferroviaires de grande importance (de préférence faisant partie du réseau de routes internationales et de lignes internationales de chemin de fer établi par l’Accord européen sur les grandes routes de trafic international [AGR][^13], l’Accord européen sur les grandes lignes internationales de chemin de fer [AGC][^14] et l’Accord européen sur les grandes lignes de transport international combiné et les installations connexes [AGTC][^15]);
 - iv) il doit pouvoir traiter un volume de marchandises d’au moins 0,5 million de tonnes par an;
 - v) il doit offrir des conditions satisfaisantes pour le développement d’une zone portuaire industrielle;
 - vi) il doit permettre la manutention de conteneurs normalisés (sauf dans le cas d’un port vraquier spécialisé);
@@ -897,19 +897,20 @@ Champ d’application le 14 avril 2020
 | Slovaquie | 2 février | 1998 | 26 juillet | 1999 |
 | Suisse | 21 août | 1997 | 26 juillet | 1999 |
 | Ukraine | 5 janvier | 2010 A | 5 avril | 2010 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-[^1]: Accord amendé à la 49e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 18 au 20 oct. 2005, en vigueur pour les Parties contractantes depuis le 1er juin 2007.
+[^1]: Erratum du 17 nov. 2023, ne concerne que le texte italien (RO 2023 658).
 [^2]: Accord amendé à la 49e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 18 au 20 oct. 2005, en vigueur pour les Parties contractantes depuis le 1er juin 2007.
-[^3]: Accord amendé à la 50e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 11 au 13 oct. 2006, en vigueur pour les Parties contractantes depuis le 31 janv. 2008.
-[^4]: RS 0.120
-[^5]: Amendé le 12 oct. 2012 lors la 56e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies tenue à Genève, en vigueur pour les Parties contractantes depuis le 15 oct. 2013 (RO 2014 1379).
+[^3]: Accord amendé à la 49e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 18 au 20 oct. 2005, en vigueur pour les Parties contractantes depuis le 1er juin 2007.
+[^4]: Accord amendé à la 50e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 11 au 13 oct. 2006, en vigueur pour les Parties contractantes depuis le 31 janv. 2008.
+[^5]: RS 0.120
 [^6]: Amendé le 12 oct. 2012 lors la 56e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies tenue à Genève, en vigueur pour les Parties contractantes depuis le 15 oct. 2013 (RO 2014 1379).
 [^7]: Amendé le 12 oct. 2012 lors la 56e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies tenue à Genève, en vigueur pour les Parties contractantes depuis le 15 oct. 2013 (RO 2014 1379).
-[^8]: RS 0.111
-[^9]: Si toutefois la proportion de conteneurs vides transportés sur chaque bateau dépasse 50 %, il conviendrait d’envisager de porter la hauteur libre minimale sous les ponts à une valeur supérieure à celle qui est indiquée à la note 4.
-[^10]: Cependant, pour les tronçons amont des cours d’eau naturels caractérisés par des niveaux d’eau variables dépendant étroitement et directement des conditions climatiques, il est recommandé de prendre pour référence une période moyenne d’au moins 300 jours par an.
-[^11]: Les classes I à III, ayant seulement une importance régionale, ne figurent pas dans ce tableau.
-[^12]: RS 0.725.11
-[^13]: Non publié dans le RO.
-[^14]: RS 0.740.81
+[^8]: Amendé le 12 oct. 2012 lors la 56e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies tenue à Genève, en vigueur pour les Parties contractantes depuis le 15 oct. 2013 (RO 2014 1379).
+[^9]: RS 0.111
+[^10]: Si toutefois la proportion de conteneurs vides transportés sur chaque bateau dépasse 50 %, il conviendrait d’envisager de porter la hauteur libre minimale sous les ponts à une valeur supérieure à celle qui est indiquée à la note 4.
+[^11]: Cependant, pour les tronçons amont des cours d’eau naturels caractérisés par des niveaux d’eau variables dépendant étroitement et directement des conditions climatiques, il est recommandé de prendre pour référence une période moyenne d’au moins 300 jours par an.
+[^12]: Les classes I à III, ayant seulement une importance régionale, ne figurent pas dans ce tableau.
+[^13]: RS 0.725.11
+[^14]: Non publié dans le RO.
+[^15]: RS 0.740.81
