@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984"
 lang: "de"
-version: "2023-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20230306/de/xml/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20230306-de-xml-3.xml"
+version: "2023-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20231120/de/xml/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20231120-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Basel-Landschaft
 
-vom 17. Mai 1984 (Stand am 6. März 2023)[^1]
+vom 17. Mai 1984 (Stand am 20. November 2023)[^1]
 
 Das Baselbieter Volk,
 
@@ -1245,7 +1245,8 @@ Der Kanton erhebt:
 - f. Kirchensteuern von den juristischen Personen;
 - g. Motorfahrzeugsteuern;
 - h.[^93] Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
-- i.[^94] Gasttaxen.
+- i.[^94] Gasttaxen;
+- j.[^95] Abgaben für die Ablagerung von Abfällen auf Deponien.
 
 <sup>2</sup> Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -1285,7 +1286,7 @@ Steuerlich zu begünstigen sind insbesondere:
 
 <sup>3</sup> Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämpfen.
 
-###### § 133a[^95] Einfaches, leicht verständliches und nachvollziehbares Steuergesetz
+###### § 133a[^96] Einfaches, leicht verständliches und nachvollziehbares Steuergesetz
 
 <sup>1</sup> Das Steuergesetz ist einfach, leicht verständlich und nachvollziehbar auszugestalten. Das Ausfüllen der Steuererklärung soll wenig Zeit und ihre Überprüfung wenig Kontrollaufwand erfordern.
 
@@ -1387,7 +1388,7 @@ Diese Verfassung tritt nach der Annahme durch das Volk und der Gewährleistung d
 
 ###### § 147 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 1892[^96] ist aufgehoben.
+<sup>1</sup> Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 1892[^97] ist aufgehoben.
 
 <sup>2</sup> Bestimmungen, welche der vorliegenden Verfassung inhaltlich widersprechen, treten ausser Kraft.
 
@@ -1428,24 +1429,26 @@ Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbar
 
 Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsmässigen Grundlage gemäss § 90 entbehren, bleiben bis zu ihrer Änderung in Kraft.
 
-###### § 155[^97] Vermögensausscheidung betreffend das Laufental
+###### § 155[^98] Vermögensausscheidung betreffend das Laufental
 
 Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit dem Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
 
-###### § 156[^98] Verkürzung der Amtsperiode infolge Umstellung auf das <br>Staatsanwaltschaftsmodell
+###### § 156[^99] Verkürzung der Amtsperiode infolge Umstellung auf das <br>Staatsanwaltschaftsmodell
 
 Die Amtsperiode 2010–2014 folgender Behördenmitglieder endet am 31. Dezember 2010:
 
 - a. Leiterinnen und Leiter der Statthalterämter;
 - b. Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 
-###### § 157[^99] Amtsperiode des Verfahrensgerichts in Strafsachen
+###### § 157[^100] Amtsperiode des Verfahrensgerichts in Strafsachen
 
-Die Amtsperiode 2010–2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung[^100] abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
+Die Amtsperiode 2010–2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung[^101] abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
 # Sachregister
 
 Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
+
+**Abfälle** und **Abwässer** s. Umweltschutz
 
 **Abgaben** s. Steuern
 
@@ -1658,7 +1661,7 @@ Kirchen
 
 - – Landeskirchen
   - – Anerkennung 136
-  - – Kirchensteuern und Beiträge 140
+  - – Kirchensteuern und Beiträge 131, 140
   - – Selbständigkeit 137
   - – Zugehörigkeit 138
 - – Religionsgemeinschaften
@@ -1850,7 +1853,7 @@ Regierungsrat
 
 **Sozialrechte** Existenzgarantie, soziale Sicherheit, Bildung, Arbeit, Wohnung 16–17
 
-**Spielautomaten, -lokale und -banken.****<br>**Abgabe131<sup>1/h</sup>
+**Spielautomaten, -lokale und -banken****<br>**Abgabe131<sup>1/h</sup>
 
 **Spitalwesen** s. Gesundheitswesen
 
@@ -1905,7 +1908,9 @@ Stimm- und Wahlrecht
 
 Umweltschutz
 
-- – Abwässer und Abfälle 113
+- – Abfälle 113
+- – Abgaben für die Ablagerung <br> von Abfällen auf Deponien 131<sup>1j</sup>
+- – Abwässer 113
 - – Grundsätze 112
 - – Lärmbekämpfung 112<sup>2</sup>
 
@@ -2006,7 +2011,7 @@ Wirtschaft
 
 **Zwangsmassnahmengericht** 84<sup>1c</sup>, 85<sup>1e</sup>
 
-[^1]: Angenommen in der Volksabstimmung vom 4. Nov. 1984, in Kraft seit 1. Jan. 1987. Gewährleistungsbeschluss vom 11. Juni 1986 (BBl 1986 II 681 Art. 1; 1985 II 1157). Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^1]: Angenommen in der Volksabstimmung vom 4. Nov. 1984, in Kraft seit 1. Jan. 1987. Gewährleistungsbeschluss vom 11. Juni 1986 (BBl 1986 II 681 Art. 1; 1985 II 1157). Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
 [^2]: Angenommen in der Volksabstimmung vom 12. Juni 1988, in Kraft seit 1. Nov. 1989. Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 6, I 565).
 [^3]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Okt. 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 2, 3705).
 [^4]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2; 2010 7945).
@@ -2100,9 +2105,10 @@ Wirtschaft
 [^92]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
 [^93]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5, 4879).
 [^94]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 1. Jan. 2014. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 5, 3723).
-[^95]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2; 2013 195).
-[^96]: [GS 14 177]
-[^97]: Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994. Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129, I 1029).
-[^98]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2; 2010 7945).
+[^95]: Angenommen in der Volksabstimmung vom 19. Nov. 2023, in Kraft seit 20. Nov. 2023. Gewährleistungsbeschluss vom 17. März 2025 (BBl 2025 966 Art. 4; 2024 2852).
+[^96]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2; 2013 195).
+[^97]: [GS 14 177]
+[^98]: Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994. Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129, I 1029).
 [^99]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2; 2010 7945).
-[^100]: SR 312.0
+[^100]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2; 2010 7945).
+[^101]: SR 312.0
