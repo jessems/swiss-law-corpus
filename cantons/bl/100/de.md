@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2022-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/3582/show_as_json"
+version: "2023-11-20"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/3853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.08.2022)
+Vom 17.05.1984 (Stand 20.11.2023)
 
 Das Baselbieter Volk,
 
@@ -1213,7 +1213,8 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 - f. Kirchensteuern von den juristischen Personen;
 - g. Motorfahrzeugsteuern;
 - h. \* Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
-- i. \* Gasttaxen.
+- i. \* Gasttaxen;
+- j. \* Abgaben für die Ablagerung von Abfällen auf Deponien.
 
 <sup>2</sup> Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -1409,7 +1410,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/15837)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19894)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1551,6 +1552,9 @@ GS 29.276
 | 15.05.2022 | 01.08.2022 | § 89 Abs. 3 | geändert | GS 2022.063 |
 | 15.05.2022 | 01.08.2022 | § 89 Abs. 4 | geändert | GS 2022.063 |
 | 15.05.2022 | 01.08.2022 | Anhang 1 | Inhalt geändert | GS 2022.063 |
+| 19.11.2023 | 20.11.2023 | § 131 Abs. 1, Bst. i. | geändert | GS 2023.111 |
+| 19.11.2023 | 20.11.2023 | § 131 Abs. 1, Bst. j. | eingefügt | GS 2023.111 |
+| 19.11.2023 | 20.11.2023 | Anhang 1 | Inhalt geändert | GS 2023.111 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1678,6 +1682,8 @@ GS 29.276
 | § 129 Abs. 1<sup>ter</sup> | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.092 |
 | § 131 Abs. 1, Bst. h. | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1371 |
 | § 131 Abs. 1, Bst. i. | 29.11.2012 | 01.01.2014 | geändert | GS 38.137 |
+| § 131 Abs. 1, Bst. i. | 19.11.2023 | 20.11.2023 | geändert | GS 2023.111 |
+| § 131 Abs. 1, Bst. j. | 19.11.2023 | 20.11.2023 | eingefügt | GS 2023.111 |
 | § 133a | 27.01.2011 | 28.11.2011 | eingefügt | GS 37.720 |
 | § 155 | 19.10.1989 | 01.01.1994 | eingefügt | GS 31.488 |
 | § 156 | 12.03.2009 | 01.01.2011 | eingefügt | GS 37.112 |
@@ -1692,6 +1698,7 @@ GS 29.276
 | Anhang 1 | 25.11.2018 | 01.04.2019 | Inhalt geändert | GS 2018.069 |
 | Anhang 1 | 13.02.2022 | 14.02.2022 | Inhalt geändert | GS 2022.029 |
 | Anhang 1 | 15.05.2022 | 01.08.2022 | Inhalt geändert | GS 2022.063 |
+| Anhang 1 | 19.11.2023 | 20.11.2023 | Inhalt geändert | GS 2023.111 |
 
 [^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 [^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
