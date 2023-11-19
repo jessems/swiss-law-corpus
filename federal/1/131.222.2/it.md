@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Costituzione del Cantone di Basilea Campagna, del 17 maggio 1984"
 lang: "it"
-version: "2023-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20230306/it/xml/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20230306-it-xml-3.xml"
+version: "2023-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20231120/it/xml/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20231120-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Basilea Campagna
 
-del 17 maggio 1984 (Stato 6 marzo 2023)[^2]
+del 17 maggio 1984 (Stato 20 novembre 2023)[^2]
 
 Il Popolo del Cantone di Basilea Campagna,
 
@@ -1257,7 +1257,8 @@ Il Cantone riscuote:
 - f. un’imposta di culto presso le persone giuridiche;
 - g. una tassa sui veicoli a motore;
 - h.[^89] una tassa sugli apparecchi automatici da gioco, sulle sale da gioco e sulle case da gioco;
-- i.[^90] una tassa di soggiorno.
+- i.[^90] una tassa di soggiorno;
+- j.[^91] una tassa sul deposito definitivo di rifiuti nelle discariche.
 
 <sup>2</sup> L’introduzione di nuove imposte cantonali esige une modifica della Costituzione. Tale modifica dev’essere sottoposta al Popolo simultaneamente alle disposizioni legali di esecuzione.
 
@@ -1297,7 +1298,7 @@ Devono essere favoriti fiscalmente in particolare:
 
 <sup>3</sup> La sottrazione e la frode fiscali devono essere combattute con sanzioni efficaci.
 
-###### § 133a[^91] Legge fiscale semplice, facilmente comprensibile e trasparente
+###### § 133a[^92] Legge fiscale semplice, facilmente comprensibile e trasparente
 
 <sup>1</sup> La legge fiscale dev’essere semplice, facilmente comprensibile e trasparente. La dichiarazione d’imposta deve poter essere compilata in poco tempo e verificata agevolmente.
 
@@ -1399,7 +1400,7 @@ La presente Costituzione entra in vigore il 1° gennaio successivo alla sua acce
 
 ###### § 147 Abrogazione del diritto anteriore
 
-<sup>1</sup> La Costituzione del Cantone di Basilea Campagna del 4 aprile 1892[^92] è abrogata.
+<sup>1</sup> La Costituzione del Cantone di Basilea Campagna del 4 aprile 1892[^93] è abrogata.
 
 <sup>2</sup> Le disposizioni di contenuto contrario alla presente Costituzione cessano di avere vigore.
 
@@ -1440,18 +1441,18 @@ Fino all’entrata in vigore di pertinenti disposizioni di legge, alla procedura
 
 Le disposizioni concernenti l’adempimento di compiti pubblici prive di base costituzionale conformemente al § 90 rimangono in vigore fintanto che non saranno modificate.
 
-###### § 155[^93] Liquidazione patrimoniale concernente il Laufental
+###### § 155[^94] Liquidazione patrimoniale concernente il Laufental
 
 Le spese che dovessero risultare per il Cantone di Basilea Campagna dalla liquidazione patrimoniale con il Cantone di Berna concernente il Laufental sono considerate definitivamente accettate.
 
-###### § 156[^94] Riduzione del periodo amministrativo in seguito al passaggio al modello «pubblico ministero»
+###### § 156[^95] Riduzione del periodo amministrativo in seguito al passaggio al modello «pubblico ministero»
 
 Il periodo amministrativo 2010–2014 termina il 31 dicembre 2010 per:
 
 - a. i capi delle prefetture;
 - b. il capo dell’Ufficio speciale dei giudici istruttori.
 
-###### § 157[^95] Periodo amministrativo del Tribunale di procedura in materia penale
+###### § 157[^96] Periodo amministrativo del Tribunale di procedura in materia penale
 
 Per la presidenza e gli altri membri del Tribunale di procedura in materia penale il periodo amministrativo 2010–2014 termina appena saranno conclusi tutti i procedimenti di ricorso a tenore dell’articolo 453 capoverso 1 del Codice di diritto processuale penale svizzero. Dopo di che, la Sezione diritto penale del Tribunale cantonale subentrerà al Tribunale di procedura in materia penale, sempre che il diritto federale non preveda un’altra competenza giurisdizionale.
 
@@ -2704,7 +2705,7 @@ Voto
   - [tab] – obbligatorio 30
 
 [^1]: Accettata nella votazione popolare del 4 nov. 1984, in vigore dal 1° gen. 1987. Garanzia dell’AF dell’11 giu. 1986 (FF 1986 II 511 art. 1, 1985 II 1041). Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
 [^3]: Accettato nella votazione popolare del 12 giu. 1988, in vigore dal 1° nov. 1989. Garanzia dell’AF del 21 giu. 1989 (FF 1989 II 776 art. 1 n. 6,I 457).
 [^4]: Accettata nella votazione popolare del 14 giu. 2015, in vigore dal 1° ott. 2016. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 2 3273).
 [^5]: Accettata nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 2, 2010 7007).
@@ -2793,8 +2794,9 @@ Voto
 [^88]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 3 3161).
 [^89]: Accettata nella votazione popolare del 24 set. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 5 4365).
 [^90]: Accettata nella votazione popolare del 3 mar. 2013, in vigore dal 1° gen. 2014. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 5 3183).
-[^91]: Accettato nella votazione popolare del 27 nov. 2011, in vigore dal 28 nov. 2011. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 2 195).
-[^92]: [Übersicht Systematische Gesetzessammlung (SGS) Basel-Landschaft, GS 14 177]
-[^93]: Accettato nella votazione popolare del 22 set. 1991, in vigore dal 1° gen. 1994. Garanzia dell’AF del 9 giu. 1993 (FF 1993 II 992 art. 1I 805).
-[^94]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 2, 2010 7007).
+[^91]: Accettata nella votazione popolare del 19 nov. 2023, in vigore dal 20 nov. 2023. Garanzia dell’AF del 17 mar. 2025 (FF 2025 966 art. 4; 2024 2852).
+[^92]: Accettato nella votazione popolare del 27 nov. 2011, in vigore dal 28 nov. 2011. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 2 195).
+[^93]: [Übersicht Systematische Gesetzessammlung (SGS) Basel-Landschaft, GS 14 177]
+[^94]: Accettato nella votazione popolare del 22 set. 1991, in vigore dal 1° gen. 1994. Garanzia dell’AF del 9 giu. 1993 (FF 1993 II 992 art. 1I 805).
 [^95]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 2, 2010 7007).
+[^96]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 2, 2010 7007).

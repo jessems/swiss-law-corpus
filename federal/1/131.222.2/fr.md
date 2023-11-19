@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Constitution du canton de Bâle-Campagne, du 17 mai 1984"
 lang: "fr"
-version: "2023-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20230306/fr/xml/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20230306-fr-xml-3.xml"
+version: "2023-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20231120/fr/xml/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20231120-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du canton de Bâle-Campagne
 
-du 17 mai 1984 (État le 6 mars 2023)[^2]
+du 17 mai 1984 (État le 20 novembre 2023)[^2]
 
 Le peuple du canton de Bâle-Campagne,
 
@@ -1243,7 +1243,8 @@ Le canton perçoit:
 - f. un impôt ecclésiastique auprès des personnes morales;
 - g. une taxe sur les véhicules à moteur;
 - h.[^89] une taxe sur les appareils à sous, les salons de jeu et les maisons de jeu;
-- i.[^90] une taxe de séjour.
+- i.[^90] une taxe de séjour;
+- j.[^91] une taxe sur le stockage définitif de déchets dans les décharges.
 
 <sup>2</sup> L’introduction de nouveaux impôts cantonaux exige une modification de la Constitution. Celle-ci doit être soumise au peuple en même temps que les dispositions légales d’exécution.
 
@@ -1283,7 +1284,7 @@ Doivent être favorisées fiscalement en particulier:
 
 <sup>3</sup> La fraude et l’escroquerie fiscales doivent être combattues par des sanctions efficaces.
 
-###### § 133a[^91] Loi sur les impôts simple, facilement compréhensible et cohérente
+###### § 133a[^92] Loi sur les impôts simple, facilement compréhensible et cohérente
 
 <sup>1</sup> La loi sur les impôts doit être simple, facilement compréhensible et cohérente. La déclaration d’impôt doit pouvoir être remplie en peu de temps et être aisément vérifiable.
 
@@ -1385,7 +1386,7 @@ La présente Constitution entre en vigueur le 1<sup>er</sup> janvier qui suit so
 
 ###### § 147 Abrogation de dispositions en vigueur
 
-<sup>1</sup> La Constitution du canton de Bâle-Campagne du 4 avril 1892[^92] est abrogée.
+<sup>1</sup> La Constitution du canton de Bâle-Campagne du 4 avril 1892[^93] est abrogée.
 
 <sup>2</sup> Les dispositions dont le contenu est contraire à la présente Constitution, cessent d’avoir effet.
 
@@ -1426,20 +1427,20 @@ Jusqu’à l’entrée en vigueur de dispositions légales sur la juridiction co
 
 Les dispositions concernant l’exécution de tâches publiques qui sont dénuées de base constitutionnelle conformément au § 90, restent en vigueur jusqu’à leur modification.
 
-###### § 155[^93] Liquidation patrimoniale concernant le Laufonnais
+###### § 155[^94] Liquidation patrimoniale concernant le Laufonnais
 
 Si la liquidation patrimoniale avec le canton de Berne concernant le Laufonnais entraîne des dépenses pour le canton de Bâle-Campagne, elles sont définitivement acceptées.
 
-###### § 156[^94] Réduction de la période administrative en raison du passage <br>au modèle «ministère public»
+###### § 156[^95] Réduction de la période administrative en raison du passage <br>au modèle «ministère public»
 
 La période administrative 2010–2014 expire le 31 décembre 2010 pour les membres des autorités suivants:
 
 - a. les préfets;
 - b. le chef des juges d’instruction spéciaux.
 
-###### § 157[^95] Période administrative du tribunal de procédure en matière pénale
+###### § 157[^96] Période administrative du tribunal de procédure en matière pénale
 
-La période administrative 2010–2014 expirera pour les présidents et les autres membres du tribunal de procédure en matière pénale aussitôt que l’ensemble des procédures de recours au sens de l’art. 453, al. 1, du code de procédure pénale suisse[^96] seront closes. La division du droit pénal du Tribunal cantonal prendra ensuite la relève du tribunal de procédure en matière pénale, pour autant que le droit fédéral ne prévoie pas d’autre juridiction.
+La période administrative 2010–2014 expirera pour les présidents et les autres membres du tribunal de procédure en matière pénale aussitôt que l’ensemble des procédures de recours au sens de l’art. 453, al. 1, du code de procédure pénale suisse[^97] seront closes. La division du droit pénal du Tribunal cantonal prendra ensuite la relève du tribunal de procédure en matière pénale, pour autant que le droit fédéral ne prévoie pas d’autre juridiction.
 
 # Index des matières
 
@@ -1931,6 +1932,8 @@ Santé
 
 **Stationnement facilité 118**<sup>3</sup>
 
+**Stockage des déchets,**taxe 131<sup>1 j</sup>
+
 **T****âches de la Confédération** participation dans l’accomplissement 1<sup>2</sup>
 
 **Tâches publiques** 90–128
@@ -1978,7 +1981,7 @@ Votations populaires
 - – votations spéciales
 
 [^1]: Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
 [^3]: Accepté en votation populaire du 12 juin 1988, en vigueur depuis le 1er nov. 1989. Garantie de l’Ass. féd. du 21 juin 1989 (FF 1989 II 882 art. 1 ch. 6,I 545).
 [^4]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er oct. 2016. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 2 3547).
 [^5]: Acceptée en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
@@ -2067,9 +2070,10 @@ Votations populaires
 [^88]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 3 3849).
 [^89]: Acceptée en votation populaire du 24 sept. 2000, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 5 4659).
 [^90]: Acceptée en votation populaire du 3 mars 2013, en vigueur depuis le 1er janv. 2014. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 5 3573).
-[^91]: Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 28 nov. 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
-[^92]: [Recueil des lois du canton de Bâle-Campagne, GS 14 177]
-[^93]: Accepté en votation populaire du 22 sept. 1991, en vigueur depuis le 1er janv. 1994. Garantie de l’Ass. féd. du 9 juin 1993 (FF 1993 II 1069 art. 1,I 965).
-[^94]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
+[^91]: Acceptée en votation populaire du 19 nov. 2023, en vigueur depuis le 20 nov. 2023. Garantie de l’Ass. féd. du 17 mars 2025 (FF 2025 966 art. 4; 2024 2852).
+[^92]: Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 28 nov. 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
+[^93]: [Recueil des lois du canton de Bâle-Campagne, GS 14 177]
+[^94]: Accepté en votation populaire du 22 sept. 1991, en vigueur depuis le 1er janv. 1994. Garantie de l’Ass. féd. du 9 juin 1993 (FF 1993 II 1069 art. 1,I 965).
 [^95]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
-[^96]: RS 312.0
+[^96]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
+[^97]: RS 312.0
