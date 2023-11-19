@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/230018/de"
+version: "2023-11-20"
+source: "https://www.lexfind.ch/tolv/252334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Basel-Landschaft
-Vom 17. Mai 1984 (Stand 1. August 2022)
+Vom 17. Mai 1984 (Stand 20. November 2023)
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition
 und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am
@@ -189,8 +189,7 @@ zurückgreift oder zu einer unverhältnismässigen Belastung führt.
 § 12
 Inkrafttreten von Erlassen
 1
-Erlasse, über die eine Volksabstimmung stattfindet, treten frühestens am
-Tage nach der Abstimmung in Kraft.
+Erlasse, über die eine Volksabstimmung stattfindet, treten frühestens am Tage nach der Abstimmung in Kraft.
 2
 Alle übrigen Erlasse treten in der Regel frühestens acht Tage nach der ordnungsgemässen Publikation in Kraft.
 § 13
@@ -571,7 +570,7 @@ Volksrechte sowie über politische Parteien.
 § 39
 Kantonsgebiet
 1
-Der Kanton Basel-Landschaft umfasst das Gebiet, das ihm durch die Schwei zerische Eidgenossenschaft gewährleistet ist.
+Der Kanton Basel-Landschaft umfasst das Gebiet, das ihm durch die Schweizerische Eidgenossenschaft gewährleistet ist.
 2
 Für Änderungen im Bestand des Kantonsgebietes ist eine Volksabstimmung
 erforderlich.
@@ -674,16 +673,16 @@ Organisation
 Die Einwohnergemeinden legen im Rahmen von Verfassung und Gesetz ihre
 Organisation in einer Gemeindeordnung fest.
 2
-In der ordentlichen Gemeindeorganisation werden die Volksrechte an der
-Urne und in der Gemeindeversammlung, in der ausserordentlichen Gemeindeorganisation an der Urne und durch den Einwohnerrat ausgeübt.
+In der ordentlichen Gemeindeorganisation werden die Volksrechte an der Urne und in der Gemeindeversammlung, in der ausserordentlichen Gemeindeorganisation an der Urne und durch den Einwohnerrat ausgeübt.
 3
-Der Gemeinderat ist die oberste vollziehende Behörde. Er leitet die Verwal tung.
+Der Gemeinderat ist die oberste vollziehende Behörde. Er leitet die Verwaltung.
 § 47a * Aufgabenzuordnung
 1
 Die Erlassgeber ordnen den Gemeinden die Aufgaben nach dem Grundsatz
 der Vorrangigkeit der Gemeinde zu (Subsidiarität). Sie tragen nach Möglichkeit
 dem Grundsatz Rechnung, dass die Zuständigkeit für eine Aufgabe und die dafür notwendigen finanziellen Ressourcen beim gleichen Gemeinwesen liegen
 (fiskalische Äquivalenz).
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1019,6 +1018,7 @@ Gesetzen und Dekreten vor.
 Er erlässt Verordnungen auf der Grundlage und im Rahmen der Gesetze und
 Staatsverträge, soweit nicht durch Gesetz ausnahmsweise der Landrat zum
 Erlass ausführender Bestimmungen ermächtigt ist.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1116,7 +1116,7 @@ Der Kanton kann sich zur Erfüllung seiner Aufgaben an Zweckverbänden sowie an 
 3
 Er kann Verwaltungsaufgaben selbständigen Verwaltungsbetrieben, Gemeinden, interkantonalen und interkommunalen Organisationen, gemischtwirtschaftlichen Unternehmungen sowie privatrechtlichen Organisationen übertragen.
 4
-Der Rechtsschutz der Bürger und die Aufsicht durch Landrat und Regierungs rat müssen in jedem Fall sichergestellt sein.
+Der Rechtsschutz der Bürger und die Aufsicht durch Landrat und Regierungsrat müssen in jedem Fall sichergestellt sein.
 § 81
 Organisation und Verfahren
 1
@@ -1293,6 +1293,7 @@ Grundsätze des Schulwesens
 1
 Die Schule sorgt in Verbindung mit den Eltern für eine den Anlagen und den
 Fähigkeiten der Schüler entsprechende Erziehung und Bildung. Das Unterrichtsangebot ist für Schülerinnen und Schüler gleich.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1525,7 +1526,7 @@ GS 29.276
 100
 
 Namentlich sind Erde, Luft und Wasser rein zu halten, die Schönheit und
-Eigenart der Landschaft zu bewahren, die Tier- und Pflanzenwelt mit ausrei chenden Lebensräumen zu schützen und der Lärm einzudämmen.
+Eigenart der Landschaft zu bewahren, die Tier- und Pflanzenwelt mit ausreichenden Lebensräumen zu schützen und der Lärm einzudämmen.
 4
 Der Kanton fördert die Anwendung umweltgerechter Technologien.
 3
@@ -1577,7 +1578,7 @@ Planungsziele.
 3
 Die Gemeinden erlassen die Nutzungspläne im Rahmen der Richtplanung.
 4
-Erhebliche Vor- und Nachteile, die durch Planung entstehen, werden im Rah men des Gesetzes angemessen ausgeglichen.
+Erhebliche Vor- und Nachteile, die durch Planung entstehen, werden im Rahmen des Gesetzes angemessen ausgeglichen.
 5
 Die für land- und forstwirtschaftliche Nutzung gesamthaft ausgeschiedene Zonenfläche soll erhalten werden.
 2
@@ -1775,7 +1776,8 @@ Kirchensteuern von den juristischen Personen;
 g.
 Motorfahrzeugsteuern;
 h. * Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
-i. * Gasttaxen.
+i. * Gasttaxen;
+j. * Abgaben für die Ablagerung von Abfällen auf Deponien.
 2
 Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung.
 Diese ist gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem
@@ -1832,7 +1834,7 @@ das selbstgenutzte Wohnungseigentum.
 Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämpfen.
 § 133a * Einfaches, leicht verständliches und nachvollziehbares Steuergesetz
 1
-Das Steuergesetz ist einfach, leicht verständlich und nachvollziehbar auszugestalten. Das Ausfüllen der Steuererklärung soll wenig Zeit und ihre Überprü fung wenig Kontrollaufwand erfordern.
+Das Steuergesetz ist einfach, leicht verständlich und nachvollziehbar auszugestalten. Das Ausfüllen der Steuererklärung soll wenig Zeit und ihre Überprüfung wenig Kontrollaufwand erfordern.
 2
 Die Kantonsbehörden setzen sich für eine Vereinfachung der Bundesgesetzgebung im Sinne von Absatz 1 ein.
 § 134
@@ -1910,7 +1912,7 @@ Erfüllung ihrer Aufgaben Kirchensteuern nach den Bestimmungen des Gesetzes und 
 Der Ertrag der von den juristischen Personen erhobenen kantonalen Kirchensteuern wird an die Landeskirchen entsprechend der Zahl ihrer Kirchenglieder
 verteilt.
 3
-Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Geset zes.
+Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
 § 141
 Rechtspflege
 1
@@ -1974,7 +1976,7 @@ zur Abstimmung unterbreiten.
 § 146
 Inkrafttreten
 1
-Diese Verfassung tritt nach der Annahme durch das Volk 4) und der Gewährleistung durch die Bundesversammlung 5) am darauffolgenden 1. Januar in
+Diese Verfassung tritt nach der Annahme durch das Volk 4) und der Gewährleistung durch die Bundesversammlung5) am darauffolgenden 1. Januar in
 Kraft6).
 § 147
 Aufhebung bisherigen Rechts
@@ -2036,7 +2038,7 @@ Behörden, die durch die Verfassung neu geschaffen werden, sind ohne Verzug zu w
 § 153
 Verfassungsgerichtsbarkeit
 1
-Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbarkeit gilt für das Verfahren sinngemäss das Gesetz über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen 8).
+Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbarkeit gilt für das Verfahren sinngemäss das Gesetz über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen8).
 § 154
 Verfassungsrechtliche Grundlage
 1
@@ -2082,8 +2084,8 @@ GS 29.276
 
 40
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -2227,7 +2229,7 @@ GS 32.1032
 
 01.04.1998
 
-§ 81 Abs. 1, lit. b.
+§ 81 Abs. 1, Bst. b.
 
 geändert
 
@@ -2257,7 +2259,7 @@ GS 33.749
 
 01.01.2000
 
-§ 31 Abs. 1, lit. c.
+§ 31 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -2287,7 +2289,7 @@ GS 33.1308
 
 01.01.2001
 
-§ 131 Abs. 1, lit. h.
+§ 131 Abs. 1, Bst. h.
 
 eingefügt
 
@@ -2337,7 +2339,7 @@ GS 34.158
 
 01.04.2002
 
-§ 83 Abs. 1, lit. c.
+§ 83 Abs. 1, Bst. c.
 
 geändert
 
@@ -2347,7 +2349,7 @@ GS 34.158
 
 01.04.2002
 
-§ 85 Abs. 1, lit. a.
+§ 85 Abs. 1, Bst. a.
 
 geändert
 
@@ -2357,7 +2359,7 @@ GS 34.158
 
 01.04.2002
 
-§ 85 Abs. 1, lit. b.
+§ 85 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -2367,7 +2369,7 @@ GS 34.158
 
 01.04.2002
 
-§ 85 Abs. 1, lit. c.
+§ 85 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -2377,7 +2379,7 @@ GS 34.158
 
 01.04.2002
 
-§ 85 Abs. 1, lit. d.
+§ 85 Abs. 1, Bst. d.
 
 geändert
 
@@ -2480,7 +2482,7 @@ GS 29.276
 100
 
 41
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2514,7 +2516,7 @@ GS 36.107
 
 01.01.2011
 
-§ 9 Abs. 4, lit. b.
+§ 9 Abs. 4, Bst. b.
 
 geändert
 
@@ -2554,7 +2556,7 @@ GS 37.112
 
 01.01.2011
 
-§ 85 Abs. 1, lit. e.
+§ 85 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -2634,7 +2636,7 @@ GS 37.1056
 
 01.04.2014
 
-§ 25 Abs. 1, lit. c.
+§ 25 Abs. 1, Bst. c.
 
 geändert
 
@@ -2664,7 +2666,7 @@ GS 38.109
 
 01.04.2014
 
-§ 83 Abs. 1, lit. b.
+§ 83 Abs. 1, Bst. b.
 
 geändert
 
@@ -2674,7 +2676,7 @@ GS 38.109
 
 01.01.2014
 
-§ 131 Abs. 1, lit. i.
+§ 131 Abs. 1, Bst. i.
 
 geändert
 
@@ -2884,7 +2886,7 @@ GS 2017.091
 
 01.01.2018
 
-§ 48 Abs. 3, lit. a.
+§ 48 Abs. 3, Bst. a.
 
 eingefügt
 
@@ -2894,7 +2896,7 @@ GS 2017.091
 
 01.01.2018
 
-§ 48 Abs. 3, lit. b.
+§ 48 Abs. 3, Bst. b.
 
 eingefügt
 
@@ -2907,7 +2909,7 @@ GS 29.276
 100
 
 42
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2941,7 +2943,7 @@ GS 2017.091
 
 01.01.2018
 
-§ 31 Abs. 1, lit. b.
+§ 31 Abs. 1, Bst. b.
 
 geändert
 
@@ -2981,7 +2983,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 66 Abs. 1, lit. a.
+§ 66 Abs. 1, Bst. a.
 
 geändert
 
@@ -2991,7 +2993,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 66 Abs. 1, lit. b.
+§ 66 Abs. 1, Bst. b.
 
 geändert
 
@@ -3001,7 +3003,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 66 Abs. 1, lit. c.
+§ 66 Abs. 1, Bst. c.
 
 geändert
 
@@ -3011,7 +3013,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 67 Abs. 1, lit. a.
+§ 67 Abs. 1, Bst. a.
 
 geändert
 
@@ -3051,7 +3053,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 75 Abs. 1, lit. a.
+§ 75 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -3061,7 +3063,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 75 Abs. 1, lit. b.
+§ 75 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -3071,7 +3073,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 75 Abs. 1, lit. c.
+§ 75 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -3081,7 +3083,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 75 Abs. 1, lit. d.
+§ 75 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -3091,7 +3093,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 75 Abs. 1, lit. e.
+§ 75 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -3161,7 +3163,7 @@ GS 2017.092
 
 01.01.2018
 
-§ 31 Abs. 1, lit. c.
+§ 31 Abs. 1, Bst. c.
 
 geändert
 
@@ -3171,7 +3173,7 @@ GS 2017.093
 
 01.01.2018
 
-§ 31 Abs. 1, lit. d.
+§ 31 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -3211,7 +3213,7 @@ GS 2018.063
 
 01.04.2019
 
-§ 25 Abs. 1, lit. c.
+§ 25 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -3221,7 +3223,7 @@ GS 2018.069
 
 01.04.2019
 
-§ 25 Abs. 1, lit. d.
+§ 25 Abs. 1, Bst. d.
 
 geändert
 
@@ -3301,7 +3303,7 @@ GS 2022.029
 
 14.02.2022
 
-§ 30 Abs. 1, lit. b.
+§ 30 Abs. 1, Bst. b.
 
 geändert
 
@@ -3311,7 +3313,7 @@ GS 2022.029
 
 14.02.2022
 
-§ 30 Abs. 1, lit. c.
+§ 30 Abs. 1, Bst. c.
 
 geändert
 
@@ -3321,7 +3323,7 @@ GS 2022.029
 
 14.02.2022
 
-§ 30 Abs. 1, lit. d.
+§ 30 Abs. 1, Bst. d.
 
 geändert
 
@@ -3334,7 +3336,7 @@ GS 29.276
 100
 
 43
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3348,7 +3350,7 @@ Publiziert mit
 
 14.02.2022
 
-§ 31 Abs. 1, lit. c.
+§ 31 Abs. 1, Bst. c.
 
 geändert
 
@@ -3398,7 +3400,7 @@ GS 2022.063
 
 01.08.2022
 
-§ 67 Abs. 1, lit. e.
+§ 67 Abs. 1, Bst. e.
 
 geändert
 
@@ -3504,6 +3506,36 @@ Inhalt geändert
 
 GS 2022.063
 
+19.11.2023
+
+20.11.2023
+
+§ 131 Abs. 1, Bst. i.
+
+geändert
+
+GS 2023.111
+
+19.11.2023
+
+20.11.2023
+
+§ 131 Abs. 1, Bst. j.
+
+eingefügt
+
+GS 2023.111
+
+19.11.2023
+
+20.11.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.111
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -3512,10 +3544,10 @@ GS 29.276
 
 44
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3593,7 +3625,7 @@ eingefügt
 
 GS 2016.053
 
-§ 9 Abs. 4, lit. b.
+§ 9 Abs. 4, Bst. b.
 
 12.03.2009
 
@@ -3623,7 +3655,7 @@ geändert
 
 GS 2022.063
 
-§ 25 Abs. 1, lit. c.
+§ 25 Abs. 1, Bst. c.
 
 22.03.2012
 
@@ -3633,7 +3665,7 @@ geändert
 
 GS 38.109
 
-§ 25 Abs. 1, lit. c.
+§ 25 Abs. 1, Bst. c.
 
 25.11.2018
 
@@ -3643,7 +3675,7 @@ aufgehoben
 
 GS 2018.069
 
-§ 25 Abs. 1, lit. d.
+§ 25 Abs. 1, Bst. d.
 
 25.11.2018
 
@@ -3723,7 +3755,7 @@ totalrevidiert
 
 GS 33.749
 
-§ 30 Abs. 1, lit. b.
+§ 30 Abs. 1, Bst. b.
 
 13.02.2022
 
@@ -3733,7 +3765,7 @@ geändert
 
 GS 2022.029
 
-§ 30 Abs. 1, lit. c.
+§ 30 Abs. 1, Bst. c.
 
 13.02.2022
 
@@ -3743,7 +3775,7 @@ geändert
 
 GS 2022.029
 
-§ 30 Abs. 1, lit. d.
+§ 30 Abs. 1, Bst. d.
 
 13.02.2022
 
@@ -3753,7 +3785,7 @@ geändert
 
 GS 2022.029
 
-§ 31 Abs. 1, lit. b.
+§ 31 Abs. 1, Bst. b.
 
 24.09.2017
 
@@ -3763,7 +3795,7 @@ geändert
 
 GS 2017.092
 
-§ 31 Abs. 1, lit. c.
+§ 31 Abs. 1, Bst. c.
 
 12.03.1998
 
@@ -3773,7 +3805,7 @@ eingefügt
 
 GS 33.749
 
-§ 31 Abs. 1, lit. c.
+§ 31 Abs. 1, Bst. c.
 
 24.09.2017
 
@@ -3783,7 +3815,7 @@ geändert
 
 GS 2017.093
 
-§ 31 Abs. 1, lit. c.
+§ 31 Abs. 1, Bst. c.
 
 13.02.2022
 
@@ -3793,7 +3825,7 @@ geändert
 
 GS 2022.029
 
-§ 31 Abs. 1, lit. d.
+§ 31 Abs. 1, Bst. d.
 
 24.09.2017
 
@@ -3912,7 +3944,7 @@ GS 29.276
 45
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3970,7 +4002,7 @@ geändert
 
 GS 2017.091
 
-§ 48 Abs. 3, lit. a.
+§ 48 Abs. 3, Bst. a.
 
 21.05.2017
 
@@ -3980,7 +4012,7 @@ eingefügt
 
 GS 2017.091
 
-§ 48 Abs. 3, lit. b.
+§ 48 Abs. 3, Bst. b.
 
 21.05.2017
 
@@ -4150,7 +4182,7 @@ geändert
 
 GS 2017.092
 
-§ 66 Abs. 1, lit. a.
+§ 66 Abs. 1, Bst. a.
 
 24.09.2017
 
@@ -4160,7 +4192,7 @@ geändert
 
 GS 2017.092
 
-§ 66 Abs. 1, lit. b.
+§ 66 Abs. 1, Bst. b.
 
 24.09.2017
 
@@ -4170,7 +4202,7 @@ geändert
 
 GS 2017.092
 
-§ 66 Abs. 1, lit. c.
+§ 66 Abs. 1, Bst. c.
 
 24.09.2017
 
@@ -4180,7 +4212,7 @@ geändert
 
 GS 2017.092
 
-§ 67 Abs. 1, lit. a.
+§ 67 Abs. 1, Bst. a.
 
 24.09.2017
 
@@ -4190,7 +4222,7 @@ geändert
 
 GS 2017.092
 
-§ 67 Abs. 1, lit. e.
+§ 67 Abs. 1, Bst. e.
 
 15.05.2022
 
@@ -4250,7 +4282,7 @@ geändert
 
 GS 2017.092
 
-§ 75 Abs. 1, lit. a.
+§ 75 Abs. 1, Bst. a.
 
 24.09.2017
 
@@ -4260,7 +4292,7 @@ eingefügt
 
 GS 2017.092
 
-§ 75 Abs. 1, lit. b.
+§ 75 Abs. 1, Bst. b.
 
 24.09.2017
 
@@ -4270,7 +4302,7 @@ eingefügt
 
 GS 2017.092
 
-§ 75 Abs. 1, lit. c.
+§ 75 Abs. 1, Bst. c.
 
 24.09.2017
 
@@ -4280,7 +4312,7 @@ eingefügt
 
 GS 2017.092
 
-§ 75 Abs. 1, lit. d.
+§ 75 Abs. 1, Bst. d.
 
 24.09.2017
 
@@ -4290,7 +4322,7 @@ eingefügt
 
 GS 2017.092
 
-§ 75 Abs. 1, lit. e.
+§ 75 Abs. 1, Bst. e.
 
 24.09.2017
 
@@ -4339,7 +4371,7 @@ GS 29.276
 46
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4347,7 +4379,7 @@ Wirkung
 
 Publiziert mit
 
-§ 81 Abs. 1, lit. b.
+§ 81 Abs. 1, Bst. b.
 
 25.09.1997
 
@@ -4377,7 +4409,7 @@ geändert
 
 GS 34.158
 
-§ 83 Abs. 1, lit. b.
+§ 83 Abs. 1, Bst. b.
 
 22.03.2012
 
@@ -4387,7 +4419,7 @@ geändert
 
 GS 38.109
 
-§ 83 Abs. 1, lit. c.
+§ 83 Abs. 1, Bst. c.
 
 22.02.2001
 
@@ -4407,7 +4439,7 @@ totalrevidiert
 
 GS 37.112
 
-§ 85 Abs. 1, lit. a.
+§ 85 Abs. 1, Bst. a.
 
 22.02.2001
 
@@ -4417,7 +4449,7 @@ geändert
 
 GS 34.158
 
-§ 85 Abs. 1, lit. b.
+§ 85 Abs. 1, Bst. b.
 
 22.02.2001
 
@@ -4427,7 +4459,7 @@ aufgehoben
 
 GS 34.158
 
-§ 85 Abs. 1, lit. c.
+§ 85 Abs. 1, Bst. c.
 
 22.02.2001
 
@@ -4437,7 +4469,7 @@ aufgehoben
 
 GS 34.158
 
-§ 85 Abs. 1, lit. d.
+§ 85 Abs. 1, Bst. d.
 
 22.02.2001
 
@@ -4447,7 +4479,7 @@ geändert
 
 GS 34.158
 
-§ 85 Abs. 1, lit. e.
+§ 85 Abs. 1, Bst. e.
 
 23.09.2010
 
@@ -4766,7 +4798,7 @@ GS 29.276
 47
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4774,7 +4806,7 @@ Wirkung
 
 Publiziert mit
 
-§ 131 Abs. 1, lit. h.
+§ 131 Abs. 1, Bst. h.
 
 18.05.2000
 
@@ -4784,7 +4816,7 @@ eingefügt
 
 GS 33.1371
 
-§ 131 Abs. 1, lit. i.
+§ 131 Abs. 1, Bst. i.
 
 29.11.2012
 
@@ -4793,6 +4825,26 @@ GS 33.1371
 geändert
 
 GS 38.137
+
+§ 131 Abs. 1, Bst. i.
+
+19.11.2023
+
+20.11.2023
+
+geändert
+
+GS 2023.111
+
+§ 131 Abs. 1, Bst. j.
+
+19.11.2023
+
+20.11.2023
+
+eingefügt
+
+GS 2023.111
 
 § 133a
 
@@ -4934,6 +4986,16 @@ Inhalt geändert
 
 GS 2022.063
 
+Anhang 1
+
+19.11.2023
+
+20.11.2023
+
+Inhalt geändert
+
+GS 2023.111
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -4960,16 +5022,25 @@ In Kraft seit
 
 01.01.1987
 
-> Übersicht Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2. Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+- Weitere Informationen zu den Gesetzessammlungen finden sich unter
+«Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+19.11.2023
+
+2023.111 20.11.2023 2022/657, Einführung kantonaler Deponieabgaben
 
 15.05.2022
 
@@ -5003,6 +5074,9 @@ Verf.initiative «Für gesunde Staatsfinanzen
 ohne Steuererhöhung»
 2014/348, Gegenvorschlag zur formulierten
 Verfassungsinitiative “Für gesunde Staatsfinanzen ohne Steuererhöhung”
+1/4
+
+Vademecum SGS 100
 
 24.09.2017
 
@@ -5025,9 +5099,6 @@ Finanzhaushaltsgesetzes
 2016.053
 
 01.10.2016 2014/265, Regio-Kooperationsinitiative, Abstimmung: 14.06.2015
-1/4
-
-Vademecum SGS 100
 
 10.04.2014
 
@@ -5088,6 +5159,12 @@ Datenschutz, Abstimmung: 27.11.2011
 
 28.11.2011 2010/235, Form. Verfassungsinitiative «Einfachere Steuern im Baselbiet» und Gegenvorschlag, Abstimmung: 27.11.2011
 
+Abstimmung:
+
+2/4
+
+Vademecum SGS 100
+
 23.09.2010
 
 37.278
@@ -5108,12 +5185,6 @@ Datenschutz, Abstimmung: 27.11.2011
 Paare,
 Abstimmung:
 11.03.2007
-
-Abstimmung:
-
-2/4
-
-Vademecum SGS 100
 
 05.06.2005
 
@@ -5174,6 +5245,14 @@ Spielbankengesetz des Bundes, Abstimmung:
 15.06.1999 1997/223, Einführung des Besonderen Untersuchungsrichteramt für bestimmte Wirtschaftsdelikte und für Delikte im Zusammenhang mit der organisierten Kriminalität, Abstimmung: 07.06.1998 (§ 84 per 01.01.2011
 totalrevidiert)
 
+Waldgesetz,
+
+Abstimmung:
+
+3/4
+
+Vademecum SGS 100
+
 12.03.1998
 
 33.749
@@ -5199,14 +5278,6 @@ totalrevidiert)
 01.01.1994 1989/139, Aufnahme des Bezirks Laufen in
 den Kanton Basel-Landschaft, Abstimmung:
 22.09.1991
-
-Waldgesetz,
-
-Abstimmung:
-
-3/4
-
-Vademecum SGS 100
 
 05.12.1988
 
