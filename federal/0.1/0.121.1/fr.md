@@ -4,8 +4,8 @@ sr: "0.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/297"
 title: "Protocole du 4 octobre 1991 au Traité sur l'Antarctique, relatif à la protection de l'environnement (avec app. et annexes)"
 lang: "fr"
-version: "2020-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/297/20200417/fr/xml/fedlex-data-admin-ch-eli-cc-2017-297-20200417-fr-xml-2.xml"
+version: "2023-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/297/20231122/fr/xml/fedlex-data-admin-ch-eli-cc-2017-297-20231122-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 2 mai 2017
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juin 2017
 
-(Etat le 17 avril 2020)
+(État le 22 novembre 2023)
 
 *Préambule*
 
@@ -1113,47 +1113,48 @@ Les Parties prennent des dispositions pour:
 
 <sup>2.</sup> Tout amendement ou toute modification de la présente Annexe qui prend effet conformément au par. 1 ci-dessus, entrera par la suite en vigueur à l’égard de toute autre Partie dès qu’un avis d’approbation émanant de celle-ci aura été reçu par l’État dépositaire.
 
-Champ d’application du protocole le 17 avril 2020
+Champ d’application du protocole le 22 novembre 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Afrique du Sud <sup>a</sup> | 3 août | 1995 | 14 janvier | 1998 |
+| Afrique du Sud <sup>a</sup> <sup>b</sup> | 3 août | 1995 | 14 janvier | 1998 |
 | Allemagne <sup>a</sup> <sup>b</sup> | 25 novembre | 1994 | 14 janvier | 1998 |
 | Argentine* <sup>a</sup> <sup>b</sup> | 28 octobre | 1993 | 14 janvier | 1998 |
 | Australie <sup>a</sup> <sup>b</sup> | 6 avril | 1994 | 14 janvier | 1998 |
+| Autriche* <sup>b</sup> | 27 juillet | 2021 | 26 août | 2021 |
 | Belgique <sup>a</sup> <sup>b</sup> | 26 avril | 1996 | 14 janvier | 1998 |
-| Brésil <sup>a</sup> | 15 août | 1995 | 14 janvier | 1998 |
+| Brésil <sup>a b</sup> | 15 août | 1995 | 14 janvier | 1998 |
 | Bulgarie <sup>a</sup> <sup>b</sup> | 21 avril | 1998 A | 21 mai | 1998 |
-| Bélarus | 16 juillet | 2008 A | 15 août | 2008 |
-| Canada | 13 novembre | 2003 | 13 décembre | 2003 |
-| Chili <sup>a</sup> | 11 janvier | 1995 | 14 janvier | 1998 |
-| Chine <sup>a</sup> <sup>b</sup> | 2 août | 1994 | 14 janvier | 1998 |
-| Colombie | 14 février | 2020 | 14 mars | 2020 |
-| Corée (Sud) <sup>a</sup> | 2 janvier | 1996 | 14 janvier | 1998 |
+| Bélarus <sup>b</sup> | 16 juillet | 2008 A | 15 août | 2008 |
+| Canada <sup>b</sup> | 13 novembre | 2003 | 13 décembre | 2003 |
+| Chili <sup>a b</sup> | 11 janvier | 1995 | 14 janvier | 1998 |
+| Chine <sup>b</sup> | 2 août | 1994 | 14 janvier | 1998 |
+| Colombie <sup>b</sup> | 14 février | 2020 | 14 mars | 2020 |
+| Corée (Sud) <sup>a b</sup> | 2 janvier | 1996 | 14 janvier | 1998 |
 | Équateur <sup>a</sup> <sup>b</sup> | 4 janvier | 1993 | 14 janvier | 1998 |
 | Espagne <sup>a</sup> <sup>b</sup> | 1<sup>er</sup> juillet | 1992 | 14 janvier | 1998 |
 | États-Unis <sup>a</sup> <sup>b</sup> | 17 avril | 1997 | 14 janvier | 1998 |
 | Finlande <sup>a</sup> <sup>b</sup> | 1<sup>er</sup> novembre | 1996 | 14 janvier | 1998 |
 | France <sup>a</sup> <sup>b</sup> | 5 février | 1993 | 14 janvier | 1998 |
 | Grèce | 23 mai | 1995 | 14 janvier | 1998 |
-| Inde <sup>a</sup> | 26 avril | 1996 | 14 janvier | 1998 |
+| Inde <sup>a b</sup> | 26 avril | 1996 | 14 janvier | 1998 |
 | Italie <sup>a</sup> <sup>b</sup> | 31 mars | 1995 | 14 janvier | 1998 |
 | Japon <sup>a</sup> <sup>b</sup> | 15 décembre | 1997 | 14 janvier | 1998 |
-| Malaisie | 14 septembre | 2016 A | 14 octobre | 2016 |
+| Malaisie | 15 août | 2016 A | 14 septembre | 2016 |
 | Monaco | 1<sup>er</sup> juillet | 2009 A | 31 juillet | 2009 |
-| Norvège <sup>a</sup> | 16 juin | 1993 | 14 janvier | 1998 |
-| Nouvelle-Zélande <sup>a</sup> | 22 décembre | 1994 | 14 janvier | 1998 |
+| Norvège <sup>a b</sup> | 16 juin | 1993 | 14 janvier | 1998 |
+| Nouvelle-Zélande <sup>a b</sup> | 22 décembre | 1994 | 14 janvier | 1998 |
 | Pakistan | 1<sup>er</sup> mars | 2012 A | 31 mars | 2012 |
-| Pays-Bas* <sup>a</sup> | 14 avril | 1994 | 14 janvier | 1998 |
+| Pays-Bas* <sup>a b</sup> | 14 avril | 1994 | 14 janvier | 1998 |
 | [tab]Aruba* | 15 octobre | 2004 | 15 octobre | 2004 |
 | [tab]Curaçao* | 15 octobre | 2004 | 15 octobre | 2004 |
 | [tab]Partie caraïbe (Bonaire, Sint Eustatius et Saba)* | 15 octobre | 2004 | 15 octobre | 2004 |
 | [tab]Sint Maarten* | 27 octobre | 2004 | 27 octobre | 2004 |
 | Pérou <sup>a</sup> <sup>b</sup> | 8 mars | 1993 | 14 janvier | 1998 |
-| Pologne <sup>a</sup> | 1<sup>er</sup> novembre | 1995 | 14 janvier | 1998 |
+| Pologne <sup>a b</sup> | 1<sup>er</sup> novembre | 1995 | 14 janvier | 1998 |
 | Portugal | 10 septembre | 2014 A | 10 octobre | 2014 |
 | Roumanie <sup>b</sup> | 3 février | 2003 | 5 mars | 2003 |
-| Royaume-Uni <sup>a</sup> | 25 avril | 1995 | 14 janvier | 1998 |
+| Royaume-Uni <sup>a b</sup> | 25 avril | 1995 | 14 janvier | 1998 |
 | [tab]Anguilla | 25 avril | 1995 | 14 janvier | 1998 |
 | [tab]Bermudes | 25 avril | 1995 | 14 janvier | 1998 |
 | [tab]Guernesey | 25 avril | 1995 | 14 janvier | 1998 |
@@ -1167,15 +1168,15 @@ Champ d’application du protocole le 17 avril 2020
 | [tab]Montserrat | 25 avril | 1995 | 14 janvier | 1998 |
 | [tab]Sainte-Hélène et dépendances (Ascension et Tristan da Cunha) | 25 avril | 1995 | 14 janvier | 1998 |
 | [tab]Territoire antarctique britannique | 25 avril | 1995 | 14 janvier | 1998 |
-| Russie <sup>a</sup> | 6 août | 1997 | 14 janvier | 1998 |
-| République tchèque* <sup>a</sup> | 25 août | 2004 | 24 septembre | 2004 |
+| Russie <sup>a b</sup> | 6 août | 1997 | 14 janvier | 1998 |
+| République tchèque* <sup>a b</sup> | 25 août | 2004 | 24 septembre | 2004 |
 | Suisse* <sup>b</sup> | 2 mai | 2017 | 1<sup>er</sup> juin | 2017 |
 | Suède <sup>a</sup> <sup>b</sup> | 30 mars | 1994 | 14 janvier | 1998 |
 | Turquie | 27 septembre | 2017 A | 27 octobre | 2017 |
 | Ukraine <sup>b</sup> | 25 mai | 2001 A | 24 juin | 2001 |
-| Uruguay <sup>a</sup> | 11 janvier | 1995 | 14 janvier | 1998 |
+| Uruguay <sup>a b</sup> | 11 janvier | 1995 | 14 janvier | 1998 |
 | Venezuela | 1<sup>er</sup> août | 2014 A | 31 août | 2014 |
-| * Réserves et déclarations, voir ci-après.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État partie a accepté les Recommandations XVI-10.<sup>b</sup> Cet État partie a accepté l’annexe V. |  |  |  |  |
+| * Réserves et déclarations, voir ci-après.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais pourront être consultés à l’adresse du site Internet des États-Unis www.state.gov > policy issues > Treaties and International Agreements > Office of Treaty Affairs > Depositary Information ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État partie a accepté les Recommandations XVI-10.<sup>b</sup> Cet État partie a accepté l’annexe V. |  |  |  |  |
 
 Déclaration de la Suisse
 
