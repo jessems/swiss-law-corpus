@@ -4,8 +4,8 @@ sr: "0.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/297"
 title: "Protocollo del 4 ottobre 1991 sulla protezione ambientale relativo al Trattato sull'Antartide (con appendice allegati)"
 lang: "it"
-version: "2020-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/297/20200417/it/xml/fedlex-data-admin-ch-eli-cc-2017-297-20200417-it-xml-2.xml"
+version: "2023-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/297/20231122/it/xml/fedlex-data-admin-ch-eli-cc-2017-297-20231122-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo sulla protezione ambientale <br>relativo al Trattato sull’Antartide
 
-Concluso a Madrid il 4 ottobre 1991
+Concluso a Madrid il 4 ottobre 1991<br>Approvato dall’Assemblea federale il 16 dicembre 2016[^1]<br>Strumento di ratifica depositato dalla Svizzera il 2 maggio 2017<br>Entrato in vigore per la Svizzera il 1° giugno 2017
 
-Approvato dall’Assemblea federale il 16 dicembre 2016[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 2 maggio 2017
-
-Entrato in vigore per la Svizzera il 1° giugno 2017
-
-(Stato 17 aprile 2020)
+(Stato 22 novembre 2023)
 
 *Preambolo*
 
@@ -328,7 +322,8 @@ Non sono consentite riserve al presente Protocollo.
 
 <sup>4.</sup> Una modifica o un emendamento adottato conformemente al paragrafo 3 entra in vigore all’atto della ratifica, accettazione, approvazione o adesione dei tre quarti delle Parti consultive al Trattato sull’Antartide, compresa la ratifica, accettazione, approvazione o adesione di tutti gli Stati che sono Parti consultive al momento dell’adozione del presente Protocollo.
 
-- 5. a) Per quanto concerne l’articolo 7, il divieto di esercitare attività relative alle risorse minerarie presenti nell’Antartide continua a sussistere, a meno che non sia in vigore una regolamentazione giuridicamente vincolante concernente tali attività che preveda mezzi convenuti di comune accordo per determinare se, e in tal caso a quali condizioni, tali attività potrebbero essere accettabili. Tale regolamentazione deve tutelare pienamente gli interessi di tutti gli Stati di cui all’articolo IV del Trattato sull’Antartide e applicare i principi in esso contenuti. Di conseguenza, eventuali modifiche o emendamenti all’articolo 7 proposto durante una conferenza di revisione ai sensi del paragrafo 2 del presente articolo devono includere una tale regolamentazione giuridicamente vincolante.
+<sup>5.</sup> a) Per quanto concerne l’articolo 7, il divieto di esercitare attività relative alle risorse minerarie presenti nell’Antartide continua a sussistere, a meno che non sia in vigore una regolamentazione giuridicamente vincolante concernente tali attività che preveda mezzi convenuti di comune accordo per determinare se, e in tal caso a quali condizioni, tali attività potrebbero essere accettabili. Tale regolamentazione deve tutelare pienamente gli interessi di tutti gli Stati di cui all’articolo IV del Trattato sull’Antartide e applicare i principi in esso contenuti. Di conseguenza, eventuali modifiche o emendamenti all’articolo 7 proposto durante una conferenza di revisione ai sensi del paragrafo 2 del presente articolo devono includere una tale regolamentazione giuridicamente vincolante.
+
 - b) Se tali modifiche o emendamenti non entrano in vigore entro tre anni dalla data in cui vengono comunicati a tutte le Parti, ogni Parte può successivamente, in qualsiasi momento, notificare al Depositario il proprio ritiro dal presente Protocollo e tale ritiro ha effetto due anni dopo il ricevimento della notifica da parte del Depositario.
 
 ###### Art. 26 Notifiche da parte del Depositario
@@ -1113,44 +1108,44 @@ Le Parti devono prendere provvedimenti per:
 
 <sup>2.</sup> Ogni emendamento o modifica del presente allegato che entra in vigore conformemente al paragrafo 1 acquista in seguito efficacia per ogni altra Parte alla data in cui la rispettiva notifica di approvazione giunge al Depositario.
 
-Campo d’applicazione il 17 aprile 2020
+Campo d’applicazione il 22 novembre 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Argentina* <sup>a</sup> <sup>b</sup> | 28 ottobre | 1993 | 14 gennaio | 1998 |
 | Australia <sup>a</sup> <sup>b</sup> | 6 aprile | 1994 | 14 gennaio | 1998 |
-| Belarus | 16 luglio | 2008 A | 15 agosto | 2008 |
+| Austria <sup>*</sup> <sup>a</sup> | 27 luglio | 2021 | 26 agosto | 2021 |
 | Belgio <sup>a</sup> <sup>b</sup> | 26 aprile | 1996 | 14 gennaio | 1998 |
-| Brasile <sup>b</sup> | 15 agosto | 1995 | 14 gennaio | 1998 |
+| Bielorussia <sup>a</sup> | 16 luglio | 2008 A | 15 agosto | 2008 |
+| Brasile <sup>a</sup> <sup>b</sup> | 15 agosto | 1995 | 14 gennaio | 1998 |
 | Bulgaria <sup>a</sup> <sup>b</sup> | 21 aprile | 1998 A | 21 maggio | 1998 |
-| Canada | 13 novembre | 2003 | 13 dicembre | 2003 |
-| Ceca, Repubblica* <sup>b</sup> | 25 agosto | 2004 | 24 settembre | 2004 |
-| Cile <sup>b</sup> | 11 gennaio | 1995 | 14 gennaio | 1998 |
-| Cina <sup>a</sup> <sup>b</sup> | 2 agosto | 1994 | 14 gennaio | 1998 |
-| Colombia | 14 febbraio | 2020 | 14 marzo | 2020 |
-| Corea (Sud) <sup>b</sup> | 2 gennaio | 1996 | 14 gennaio | 1998 |
+| Canada <sup>a</sup> | 13 novembre | 2003 | 13 dicembre | 2003 |
+| Cile <sup>a</sup> <sup>b</sup> | 11 gennaio | 1995 | 14 gennaio | 1998 |
+| Cina <sup>a</sup> | 2 agosto | 1994 | 14 gennaio | 1998 |
+| Colombia <sup>a</sup> | 13 febbraio | 2020 | 14 marzo | 2020 |
+| Corea del Sud <sup>a</sup> <sup>b</sup> | 2 gennaio | 1996 | 14 gennaio | 1998 |
 | Ecuador <sup>a</sup> <sup>b</sup> | 4 gennaio | 1993 | 14 gennaio | 1998 |
 | Finlandia <sup>a</sup> <sup>b</sup> | 1° novembre | 1996 | 14 gennaio | 1998 |
 | Francia <sup>a</sup> <sup>b</sup> | 5 febbraio | 1993 | 14 gennaio | 1998 |
 | Germania <sup>a</sup> <sup>b</sup> | 25 novembre | 1994 | 14 gennaio | 1998 |
 | Giappone <sup>a</sup> <sup>b</sup> | 15 dicembre | 1997 | 14 gennaio | 1998 |
 | Grecia | 23 maggio | 1995 | 14 gennaio | 1998 |
-| India <sup>b</sup> | 26 aprile | 1996 | 14 gennaio | 1998 |
+| India <sup>a</sup> <sup>b</sup> | 26 aprile | 1996 | 14 gennaio | 1998 |
 | Italia <sup>a</sup> <sup>b</sup> | 31 marzo | 1995 | 14 gennaio | 1998 |
-| Malaysia | 14 settembre | 2016 A | 14 ottobre | 2016 |
+| Malaysia | 15 agosto | 2016 A | 14 settembre | 2016 |
 | Monaco | 1° luglio | 2009 A | 31 luglio | 2009 |
-| Norvegia <sup>b</sup> | 16 giugno | 1993 | 14 gennaio | 1998 |
-| Nuova Zelanda <sup>b</sup> | 22 dicembre | 1994 | 14 gennaio | 1998 |
-| Paesi Bassi* <sup>b</sup> | 14 aprile | 1994 | 14 gennaio | 1998 |
+| Norvegia <sup>a</sup> <sup>b</sup> | 16 giugno | 1993 | 14 gennaio | 1998 |
+| Nuova Zelanda <sup>a</sup> <sup>b</sup> | 22 dicembre | 1994 | 14 gennaio | 1998 |
+| Paesi Bassi <sup>*</sup> <sup>a</sup> <sup>b</sup> | 14 aprile | 1994 | 14 gennaio | 1998 |
 | Aruba* | 15 ottobre | 2004 | 15 ottobre | 2004 |
 | Curaçao* | 15 ottobre | 2004 | 15 ottobre | 2004 |
 | Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba)* | 15 ottobre | 2004 | 15 ottobre | 2004 |
 | Sint Maarten* | 27 ottobre | 2004 | 27 ottobre | 2004 |
 | Pakistan | 1° marzo | 2012 A | 31 marzo | 2012 |
 | Perù <sup>a</sup> <sup>b</sup> | 8 marzo | 1993 | 14 gennaio | 1998 |
-| Polonia <sup>b</sup> | 1° novembre | 1995 | 14 gennaio | 1998 |
+| Polonia <sup>a</sup> <sup>b</sup> | 1° novembre | 1995 | 14 gennaio | 1998 |
 | Portogallo | 10 settembre | 2014 A | 10 ottobre | 2014 |
-| Regno Unito <sup>b</sup> | 25 aprile | 1995 | 14 gennaio | 1998 |
+| Regno Unito <sup>a</sup> <sup>b</sup> | 25 aprile | 1995 | 14 gennaio | 1998 |
 | Anguilla | 25 aprile | 1995 | 14 gennaio | 1998 |
 | Bermuda | 25 aprile | 1995 | 14 gennaio | 1998 |
 | Georgia del Sud e Isole Sandwich<br> del Sud | 25 aprile | 1995 | 14 gennaio | 1998 |
@@ -1164,18 +1159,19 @@ Campo d’applicazione il 17 aprile 2020
 | Montserrat | 25 aprile | 1995 | 14 gennaio | 1998 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 25 aprile | 1995 | 14 gennaio | 1998 |
 | Terra antartica britannica | 25 aprile | 1995 | 14 gennaio | 1998 |
+| Repubblica Ceca <sup>*</sup> <sup>a</sup> <sup>b</sup> | 25 agosto | 2004 | 24 settembre | 2004 |
 | Romania <sup>a</sup> | 3 febbraio | 2003 | 5 marzo | 2003 |
-| Russia <sup>b</sup> | 6 agosto | 1997 | 14 gennaio | 1998 |
+| Russia <sup>a</sup> <sup>b</sup> | 6 agosto | 1997 | 14 gennaio | 1998 |
 | Spagna <sup>a</sup> <sup>b</sup> | 1° luglio | 1992 | 14 gennaio | 1998 |
 | Stati Uniti <sup>a</sup> <sup>b</sup> | 17 aprile | 1997 | 14 gennaio | 1998 |
-| Sudafrica <sup>b</sup> | 3 agosto | 1995 | 14 gennaio | 1998 |
+| Sudafrica <sup>a</sup> <sup>b</sup> | 3 agosto | 1995 | 14 gennaio | 1998 |
 | Svezia <sup>a</sup> <sup>b</sup> | 30 marzo | 1994 | 14 gennaio | 1998 |
 | Svizzera* | 2 maggio | 2017 | 1° giugno | 2017 |
 | Turchia | 27 settembre | 2017 A | 27 ottobre | 2017 |
 | Ucraina <sup>a</sup> | 25 maggio | 2001 A | 24 giugno | 2001 |
-| Uruguay <sup>b</sup> | 11 gennaio | 1995 | 14 gennaio | 1998 |
+| Uruguay <sup>a</sup> <sup>b</sup> | 11 gennaio | 1995 | 14 gennaio | 1998 |
 | Venezuela | 1° agosto | 2014 A | 31 agosto | 2014 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Questo Stato partecipante ha accettato l’all. V.<sup>b</sup> Questo Stato partecipante ha accettato le raccomandazioni XVI-10. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in inglese possono essere consultati sul sito Internet degli Stati Uniti www.state.gov > policy issues > Treaties and International Agreements > Office of Treaty Affairs > Depositary Information oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Questo Stato partecipante ha accettato l’all. V.<sup>b</sup> Questo Stato partecipante ha accettato le raccomandazioni XVI-10. |  |  |  |  |
 
 Dichiarazione della Svizzera
 
