@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/231070/fr"
+version: "2023-11-22"
+source: "https://www.lexfind.ch/tolv/235021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ juin
 Loi
 sur les finances de l'Etat et des communes (LFinEC)
 
-Etat au
-1er janvier 2023
+État au
+22 novembre 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 28 août 2013,
@@ -604,10 +604,10 @@ politique financière
 
 Le budget est établi de manière à présenter:
 
-a) un volume d’investissements nets compris entre 4% et 5% des revenus
+a) un volume d’investissements nets compris entre 4,5% et 5,5% des revenus
 déterminants (totalité des revenus hors subventions à redistribuer et
 imputations internes), incluant un écart statistique pour soldes non utilisés de
-0,5 point (%);
+1 point (%);
 b) un compte de résultats équilibré ou positif, permettant d’atteindre un degré
 d’autofinancement (DA) de 70% au moins.
 Le volume des investissements nets prévu par l’alinéa 1 peut être augmenté
@@ -625,19 +625,21 @@ a) l’autofinancement correspond à la somme du solde du compte de résultats e
 des amortissements du patrimoine administratif, déduction faite du
 prélèvement à la réserve pour amortissements;
 b) les investissements nets pris en compte correspondent au montant net total
-porté au budget, déduction faite d’un écart statistique représentant 0,5% des
+porté au budget, déduction faite d’un écart statistique représentant 1% des
 revenus déterminants;
-c) un volume correspondant à l'écart entre le montant net constaté dans les
-comptes et le montant minimum selon l'alinéa 1, déduction faite de l’écart
+
 9)
 
 8
 
 Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne
 s’applique pas aux comptes de l’exercice 2019), L du 29 mars 2022 (FO 2022 N° 17) avec
-effet au 1er juin 2022 et un rectificatif du 5 mai 2023 (FO 2023 N° 18) avec effet immédiat
+effet au 1er juin 2022 et un rectificatif du 5 mai 2023 (FO 2023 N° 18) avec effet immédiat et L
+du 22 novembre 2023 (FO 2023 N°42) avec effet immédiat
 
 601
+c) un volume correspondant à l'écart entre le montant net constaté dans les
+comptes et le montant minimum selon l'alinéa 1, déduction faite de l’écart
 statistique, peut être reporté à des exercices futurs dans une limite de cinq
 ans sans être inclus dans le calcul du degré d’autofinancement. Ce volume
 est toutefois limité aux investissements autofinancés à 100%.
@@ -955,8 +957,8 @@ compensés par:
 
 14)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
 16) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et L du 29
 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 15)
@@ -1431,7 +1433,7 @@ Il tient compte des risques encourus et du rapport coût-utilité.
 
 Teneur selon L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
-27) Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+27) Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 26)
 
 18
@@ -1514,7 +1516,7 @@ Le contrôle de gestion est obligatoire pour les unités administratives GEM.
 
 28)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 
 19
 
@@ -1857,7 +1859,7 @@ mais de 10% au moins.
 
 Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 25
 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes
-de l’exercice 2019) et L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+de l’exercice 2019) et L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 33) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
 34) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
@@ -1924,8 +1926,8 @@ et la BNS, ne sont attribués à aucune réserve.
 36)
 
 Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
-38) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+38) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
 39) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019) et modifié par L du 7 décembre 2022 (FO 2022 N° 51)
