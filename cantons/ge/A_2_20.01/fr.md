@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2023-07-05"
-source: "https://www.lexfind.ch/tolv/231011/fr"
+version: "2023-11-22"
+source: "https://www.lexfind.ch/tolv/232920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 5 juillet 2023
+Dernières modifications au 22 novembre 2023
 
 Règlement sur les commissions
 officielles
@@ -53,7 +53,7 @@ h) la commission consultative de la solidarité internationale;(53)
 i) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire. (70)
 Art. 3(44) Département de l’instruction publique, de la formation et de la jeunesse
 Dépendent du département de l’instruction publique, de la formation et de la jeunesse :
-a) la commission consultative de l'école inclusive;
+a) la commission consultative de l'école et de la formation;(71)
 b) la plateforme pour l'accueil préscolaire;(62)
 c) le conseil interprofessionnel pour la formation;
 d) le groupe pour le développement de la politique de formation continue à des fins professionnelles;
@@ -113,7 +113,7 @@ m) la commission des monuments, de la nature et des sites;
 n) la commission cantonale de nomenclature;
 o) la commission de gestion globale des déchets;
 p) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers;
-q) la commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog; (61)
+q) la commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog;(61)
 r) la commission de suivi des projets d'assainissement du bruit des routes;
 s) la commission consultative pour la gestion du Rhône et de l’Arve;
 t) la commission des ports;
@@ -128,7 +128,7 @@ bb) la commission de dégustation chargée de procéder à la contre-expertise;
 cc) la commission technique des arbres;
 dd) la commission consultative de la diversité biologique;
 ee) la commission consultative instituée par l’article 37 de la loi sur la faune;
-ff) la commission consultative instituée par le règlement sur la passation des marchés publics.(70)
+ff) la commission consultative instituée par le règlement sur la passation des marchés publics. (70)
 Art. 6(70)
 
 Département de la santé et des mobilités
@@ -354,7 +354,7 @@ droits des personnes à besoin éducatif particulier ou handicapées, en applica
 f, du règlement sur la pédagogie spécialisée, du 23 juin 2021, est rémunéré à raison de 80 francs pour chaque
 heure d'étude de dossiers et de séance.(67)
 13 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée.(67)
+commission au secrétariat général du département auquel la commission est rattachée. (67)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -682,6 +682,7 @@ n.t. : 25/4, 28/3
 70. n. : 2/i, 5/ff, 32/5;
 n.t. : 2 (note), 2 phr. 1, 4, 6, 9/2, 33;
 a. : 8/d (d. : 8/e-k >> 8/d-j), 31/2
+71. n.t. : 3/a
 
 30.04.2021
 
@@ -714,5 +715,9 @@ a. : 8/d (d. : 8/e-k >> 8/d-j), 31/2
 08.03.2023
 01.06.2023
 05.07.2023
+
+15.11.2023
+
+22.11.2023
 
 Source SILGENEVE PUBLIC, 9
