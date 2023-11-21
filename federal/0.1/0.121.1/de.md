@@ -4,8 +4,8 @@ sr: "0.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/297"
 title: "Umweltschutzprotokoll vom 4. Oktober 1991 zum Antarktis-Vertrag (mit Anhang und Anlagen)"
 lang: "de"
-version: "2020-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/297/20200417/de/xml/fedlex-data-admin-ch-eli-cc-2017-297-20200417-de-xml-2.xml"
+version: "2023-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/297/20231122/de/xml/fedlex-data-admin-ch-eli-cc-2017-297-20231122-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,11 +25,11 @@ Schweizerische Ratifikationsurkunde hinterlegt am 2. Mai 2017
 
 In Kraft getreten für die Schweiz am 1. Juni 2017
 
-(Stand am 17. April 2020)
+(Stand am 22. November 2023)
 
 *Präambel*
 
-Die Staaten, die Vertragsparteien dieses Protokolls zum Antarktis-Vertrag*[^2]* sind, im Folgenden als Vertragsparteien bezeichnet,
+Die Staaten, die Vertragsparteien dieses Protokolls zum Antarktis-Vertrag[^2] sind, im Folgenden als Vertragsparteien bezeichnet,
 
 überzeugt von der Notwendigkeit, den Schutz der antarktischen Umwelt sowie der abhängigen und verbundenen Ökosysteme zu verbessern;
 
@@ -1112,55 +1112,56 @@ Die Vertragsparteien treffen Vorkehrungen:
 
 <sup>(2)</sup> Eine Änderung oder Ergänzung dieser Anlage, die nach Absatz 1 in Kraft tritt, tritt danach für jede andere Vertragspartei in Kraft, sobald ihre Genehmigungsanzeige beim Verwahrer eingegangen ist.
 
-Geltungsbereich am 17. April 2020
+Geltungsbereich am 22. November 2023
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Argentinien* <sup>a</sup> <sup>b</sup> | 28. Oktober | 1993 | 14. Januar | 1998 |
 | Australien <sup>a</sup> <sup>b</sup> | 6. April | 1994 | 14. Januar | 1998 |
-| Belarus | 16. Juli | 2008 B | 15. August | 2008 |
+| Belarus <sup>a</sup> | 16. Juli | 2008 B | 15. August | 2008 |
 | Belgien <sup>a</sup> <sup>b</sup> | 26. April | 1996 | 14. Januar | 1998 |
-| Brasilien <sup>b</sup> | 15. August | 1995 | 14. Januar | 1998 |
+| Brasilien <sup>a</sup> <sup>b</sup> | 15. August | 1995 | 14. Januar | 1998 |
 | Bulgarien <sup>a</sup> <sup>b</sup> | 21. April | 1998 B | 21. Mai | 1998 |
-| Chile <sup>b</sup> | 11. Januar | 1995 | 14. Januar | 1998 |
-| China <sup>a</sup> <sup>b</sup> | 2. August | 1994 | 14. Januar | 1998 |
+| Chile <sup>a</sup> <sup>b</sup> | 11. Januar | 1995 | 14. Januar | 1998 |
+| China <sup>a</sup> | 2. August | 1994 | 14. Januar | 1998 |
 | Deutschland <sup>a</sup> <sup>b</sup> | 25. November | 1994 | 14. Januar | 1998 |
 | Ecuador <sup>a</sup> <sup>b</sup> | 4. Januar | 1993 | 14. Januar | 1998 |
 | Finnland <sup>a</sup> <sup>b</sup> | 1. November | 1996 | 14. Januar | 1998 |
 | Frankreich <sup>a</sup> <sup>b</sup> | 5. Februar | 1993 | 14. Januar | 1998 |
 | Griechenland | 23. Mai | 1995 | 14. Januar | 1998 |
-| Indien <sup>b</sup> | 26. April | 1996 | 14. Januar | 1998 |
+| Indien <sup>a b</sup> | 26. April | 1996 | 14. Januar | 1998 |
 | Italien <sup>a</sup> <sup>b</sup> | 31. März | 1995 | 14. Januar | 1998 |
 | Japan <sup>a</sup> <sup>b</sup> | 15. Dezember | 1997 | 14. Januar | 1998 |
-| Kanada | 13. November | 2003 | 13. Dezember | 2003 |
-| Kolumbien | 14. Februar | 2020 | 14. März | 2020 |
-| Korea (Süd-) <sup>b</sup> | 2. Januar | 1996 | 14. Januar | 1998 |
-| Malaysia | 14. September | 2016 B | 14. Oktober | 2016 |
+| Kanada <sup>a</sup> | 13. November | 2003 | 13. Dezember | 2003 |
+| Kolumbien <sup>a</sup> | 13. Februar | 2020 | 14. März | 2020 |
+| Korea (Süd-) <sup>a</sup> <sup>b</sup> | 2. Januar | 1996 | 14. Januar | 1998 |
+| Malaysia | 15. August | 2016 B | 14. September | 2016 |
 | Monaco | 1. Juli | 2009 B | 31. Juli | 2009 |
-| Neuseeland <sup>b</sup> | 22. Dezember | 1994 | 14. Januar | 1998 |
-| Niederlande* <sup>b</sup> | 14. April | 1994 | 14. Januar | 1998 |
+| Neuseeland <sup>a</sup> <sup>b</sup> | 22. Dezember | 1994 | 14. Januar | 1998 |
+| Niederlande* <sup>a</sup> <sup>b</sup> | 14. April | 1994 | 14. Januar | 1998 |
 | Aruba* | 15. Oktober | 2004 | 15. Oktober | 2004 |
 | Curaçao* | 15. Oktober | 2004 | 15. Oktober | 2004 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba)* | 15. Oktober | 2004 | 15. Oktober | 2004 |
 | Sint Maarten* | 27. Oktober | 2004 | 27. Oktober | 2004 |
-| Norwegen <sup>b</sup> | 16. Juni | 1993 | 14. Januar | 1998 |
+| Norwegen <sup>a b</sup> | 16. Juni | 1993 | 14. Januar | 1998 |
+| Österreich* <sup>a</sup> | 27. Juli | 2021 | 26. August | 2021 |
 | Pakistan | 1. März | 2012 B | 31. März | 2012 |
 | Peru <sup>a</sup> <sup>b</sup> | 8. März | 1993 | 14. Januar | 1998 |
-| Polen <sup>b</sup> | 1. November | 1995 | 14. Januar | 1998 |
+| Polen <sup>a</sup> <sup>b</sup> | 1. November | 1995 | 14. Januar | 1998 |
 | Portugal | 10. September | 2014 B | 10. Oktober | 2014 |
 | Rumänien <sup>a</sup> | 3. Februar | 2003 | 5. März | 2003 |
-| Russland <sup>b</sup> | 6. August | 1997 | 14. Januar | 1998 |
+| Russland <sup>a b</sup> | 6. August | 1997 | 14. Januar | 1998 |
 | Schweden <sup>a</sup> <sup>b</sup> | 30. März | 1994 | 14. Januar | 1998 |
 | Schweiz* | 2. Mai | 2017 | 1. Juni | 2017 |
 | Spanien <sup>a</sup> <sup>b</sup> | 1. Juli | 1992 | 14. Januar | 1998 |
-| Südafrika <sup>b</sup> | 3. August | 1995 | 14. Januar | 1998 |
-| Tschechische Republik* <sup>b</sup> | 25. August | 2004 | 24. September | 2004 |
+| Südafrika <sup>a</sup> <sup>b</sup> | 3. August | 1995 | 14. Januar | 1998 |
+| Tschechische Republik* <sup>a</sup> <sup>b</sup> | 25. August | 2004 | 24. September | 2004 |
 | Türkei | 27. September | 2017 B | 27. Oktober | 2017 |
 | Ukraine <sup>a</sup> | 25. Mai | 2001 B | 24. Juni | 2001 |
-| Uruguay <sup>b</sup> | 11. Januar | 1995 | 14. Januar | 1998 |
+| Uruguay <sup>a</sup> <sup>b</sup> | 11. Januar | 1995 | 14. Januar | 1998 |
 | Venezuela | 1. August | 2014 B | 31. August | 2014 |
 | Vereinigte Staaten <sup>a</sup> <sup>b</sup> | 17. April | 1997 | 14. Januar | 1998 |
-| Vereinigtes Königreich <sup>b</sup> | 25. April | 1995 | 14. Januar | 1998 |
+| Vereinigtes Königreich <sup>a</sup> <sup>b</sup> | 25. April | 1995 | 14. Januar | 1998 |
 | Anguilla | 25. April | 1995 | 14. Januar | 1998 |
 | Bermudas | 25. April | 1995 | 14. Januar | 1998 |
 | Britische Jungferninseln | 25. April | 1995 | 14. Januar | 1998 |
@@ -1174,7 +1175,7 @@ Geltungsbereich am 17. April 2020
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha) | 25. April | 1995 | 14. Januar | 1998 |
 | Südgeorgien und Südliche <br> Sandwichinseln | 25. April | 1995 | 14. Januar | 1998 |
 | Turks- und Caicosinseln | 25. April | 1995 | 14. Januar | 1998 |
-| * Vorbehalte und Erklärungen siehe hiernach.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Vereinigten Staaten: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat Anlage V angenommen.<sup>b</sup> Dieser Vertragsstaat hat die Empfehlungen XVI-10 angenommen. |  |  |  |  |
+| * Vorbehalte und Erklärungen siehe hiernach.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Vereinigten Staaten: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Depository Information eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat Anlage V angenommen.<sup>b</sup> Dieser Vertragsstaat hat die Empfehlungen XVI-10 angenommen. |  |  |  |  |
 
 Erklärung der Schweiz
 
