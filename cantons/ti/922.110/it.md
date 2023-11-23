@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.110"
 title: "Regolamento sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2023-07-14"
-source: "https://www.lexfind.ch/tolv/231139/it"
+version: "2023-11-24"
+source: "https://www.lexfind.ch/tolv/232934/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21482"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 922.110
 Regolamento
 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici
-dell’11 luglio 2006 (stato 14 luglio 2023)
+dell’11 luglio 2006 (stato 24 novembre 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla caccia e la protezione dei mammiferi e degli uccelli selvatici dell’11 dicembre
@@ -1145,8 +1145,8 @@ di risarcimento decade senza ulteriori formalità.78
 2L’Ufficio della caccia e della pesca è competente per i necessari accertamenti. Il richiedente riceve
 seduta stante copia dell’esito dell’accertamento eseguito con possibilità di formulare osservazioni
 all’Ufficio della caccia e della pesca nel termine di 5 giorni.79
-3I risarcimenti sino a fr. 10'000.-- sono decisi dall’Ufficio della caccia e della pesca, quelli sino a fr.
-50'000.-- alla Divisione e quelli di importo superiore dal Consiglio di Stato.
+2bisIn caso di danni causati da grandi predatori, l’Ufficio della caccia e della pesca è competente per
+i necessari accertamenti, tranne la verifica della presenza di misure di protezione, che viene
 Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
 Art. introdotto dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
 77 Nota marginale modificata dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
@@ -1158,21 +1158,24 @@ Art. introdotto dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
 17
 
 922.110
+eseguita dall'Ufficio della consulenza agricola. Gli accertamenti sono svolti alla presenza del
+richiedente, o di un suo rappresentante, con possibilità di formulare osservazioni seduta stante.80
+3I risarcimenti sino a fr. 10'000.-- sono decisi dall’Ufficio della caccia e della pesca, quelli sino a fr.
+50'000.-- alla Divisione e quelli di importo superiore dal Consiglio di Stato.
 4Contro le decisioni dell’Ufficio della caccia e della pesca e della Divisione è dato ricorso al Consiglio
-di Stato entro il termine di 30 giorni dalla notifica.80
-
+di Stato entro il termine di 30 giorni dalla notifica.81
 Capitolo VI
 Norme penali
-Contravvenzioni81
+Contravvenzioni82
 1Le infrazioni alle disposizioni del presente regolamento, come pure alle prescrizioni
 Art. 67
 emanate dal Dipartimento e dall’Ufficio della caccia e della pesca per la sua esecuzione, sono
 perseguite giusta gli art. 41 e ss LCC.
 2Le contravvenzioni di competenza dell’Ufficio della caccia e della pesca (art. 26 e 27) relative al
 fatto di indossare indumenti ad alta visibilità durante le battute di caccia tardo autunnale al cervo e
-al capriolo e di caccia invernale al cinghiale sono punite con multa disciplinare.82
+al capriolo e di caccia invernale al cinghiale sono punite con multa disciplinare.83
 Multe disciplinari
-Art. 67a83 Le contravvenzioni di diritto cantonale punite con multa disciplinare e i relativi importi
+Art. 67a84 Le contravvenzioni di diritto cantonale punite con multa disciplinare e i relativi importi
 sono elencati nell’allegato 1.
 Capitolo VII
 Norme transitorie
@@ -1189,14 +1192,12 @@ esecutivi ed entra in vigore il 31 agosto 2006.
 2Esso sostituisce il regolamento di applicazione della legge cantonale sulla caccia del 4 agosto 1993
 e modifica del 6 luglio 2005.
 Pubblicato nel BU 2006, 263.
-Allegato 184
+Allegato 185
 1
 C1.1
 C1.2
 C1.3
 C1.4
-C1.5
-C1.6
 
 Esercizio della caccia
 Mancato rispetto delle prescrizioni in materia di controllo della
@@ -1209,23 +1210,18 @@ Lasciare vagare cani senza sorveglianza (art. 37 cpv. 1), fatte salve
 le eccezioni previste dall’art. 37 cpv. 1
 Mancato rispetto delle norme per la detenzione di armi e munizioni
 durante il periodo di caccia
-(art. 47 cpv. 2 e cpv. 3)
-Uso di veicoli a motore e di ciclomotori su strade vietate
-(art. 20 LCC, art. 50)
-Posteggio non consentito
 
 fr. 50.00
 fr. 150.00
 fr. 100.00
 fr. 100.00
-fr. 200.00
-fr. 70.00
 
+Cpv. introdotto dal R 22.11.2023; in vigore dal 24.11.2023 - BU 2023, 316.
 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
-Nota marginale modificata dal R 12.7.2023; in vigore dal 14.7.2023 - BU 2023, 264.
-82 Cpv. introdotto dal R 31.8.2022; in vigore dal 2.9.2022 - BU 2022, 214.
-83 Art. introdotto dal R 31.8.2022; in vigore dal 2.9.2022 - BU 2022, 214.
-84 Allegato introdotto dal R 31.8.2022; in vigore dal 2.9.2022 - BU 2022, 214.
+82 Nota marginale modificata dal R 12.7.2023; in vigore dal 14.7.2023 - BU 2023, 264.
+83 Cpv. introdotto dal R 31.8.2022; in vigore dal 2.9.2022 - BU 2022, 214.
+84 Art. introdotto dal R 31.8.2022; in vigore dal 2.9.2022 - BU 2022, 214.
+85 Allegato introdotto dal R 31.8.2022; in vigore dal 2.9.2022 - BU 2022, 214.
 80
 81
 
@@ -1233,6 +1229,8 @@ Nota marginale modificata dal R 12.7.2023; in vigore dal 14.7.2023 - BU 2023, 26
 
 922.110
 
+C1.5
+C1.6
 C1.7
 C1.8
 C1.9
@@ -1242,6 +1240,10 @@ C1.12
 C1.13
 C1.14
 
+(art. 47 cpv. 2 e cpv. 3)
+Uso di veicoli a motore e di ciclomotori su strade vietate
+(art. 20 LCC, art. 50)
+Posteggio non consentito
 (art. 51)
 Impiego di mezzi d’illuminazione artificiali fissi o mobili per
 l’osservazione della selvaggina a scopo non venatorio
@@ -1263,6 +1265,8 @@ indossare durante le battute di caccia tardo autunnale al cervo e al
 capriolo e di caccia invernale al cinghiale
 (art. 26, art. 27, art. 67 cpv. 2)
 
+fr. 200.00
+fr. 70.00
 fr. 50.00
 fr. 200.00
 fr. 200.00
