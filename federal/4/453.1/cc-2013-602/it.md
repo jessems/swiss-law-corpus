@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2023-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20230501/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20230501-it-xml-3.xml"
+version: "2023-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20231126/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20231126-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sui controlli della circolazione delle specie di fauna<br>e
 
 (Ordinanza sui controlli CITES)
 
-del 4 settembre 2013 (Stato 1° maggio 2023)
+del 4 settembre 2013 (Stato 26 novembre 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -165,6 +165,8 @@ Allegato 1
 
 ## 1 Animali, parti e prodotti di origine animale
 
+## 1 Animali, parti e prodotti di origine animale
+
 | Voce di tariffa doganale | Designazione della merce |
 |---|---|
 | 1.1 Animali |  |
@@ -184,7 +186,7 @@ Allegato 1
 | ex 0301.1900 | Pesce napoleone (*Cheilinus undulatus*), pesce angelo di Clarion (*Holacanthus clarionensis*) |
 | ex 0301.9200 | Anguilla (*Anguilla anguilla*) |
 | ex 0301.9920 | Tutte le specie di storione (Acipenseriformes) e *Arapaima gigas* e trigoni d’acqua dolce (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*e *P. wallacei*) |
-| ex 0301.9980 | Alopidi (*Alopias* spp.), squali martello (Spyrnidae spp.), <br>smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo seta <br>(*Carcharhinus falciformis*), squalo balena (*Rhinocodon typus*), squalo bianco (*Carcharodon carcharias*) e squalo longimano (*Carcharhinus longimanus*), mante (*Manta*spp.), pesce violino o pesce chitarra (Rhinidae spp., Rhinobatidae spp.) e diavoli di mare (*Mobula* spp.), pesce napoleone (*Cheilinus undulatus*), <br>pesce angelo di Clarion (*Holacanthus clarionensis*) e pesci sega (Pristidae) |
+| ex 0301.9980 | Alopidi (*Alopias* spp.), squali martello (Spyrnidae spp.), <br>smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo balena (*Rhinocodon typus*) e squalo bianco (*Carcharodon carcharias*), mante (*Manta*spp.), pesce violino o pesce chitarra (Rhinidae spp., Rhinobatidae spp.) e diavoli di mare (*Mobula* spp.), pesce napoleone (*Cheilinus undulatus*), <br>pesce angelo di Clarion (*Holacanthus clarionensis*) e pesci sega (Pristidae) |
 | ex 0307.7100 | Tridacnidi (Tridacnidae) |
 | ex 0307. 8200 | Strombi giganti (Queen conch, *Strombus* *gigas*) |
 | [tab]ex 0307.9100 | Nautilidae |
@@ -198,15 +200,15 @@ Allegato 1
 | ex 0208.6000 | Carne di: guanaco (*Lama guanicoe*) e vigogna (*Vicugna*<br>*vicugna*) |
 | ex 0208.9090; 0210.9990 | Carne di specie soggette alle disposizioni CITES |
 | ex 0302.7400; 0303.2600; 0304.3900; 0304.5100; 0304.6900; 0304.9300; 0305.3100; 0305.4400; 0305.5200; 0305.6400 | Carne di anguilla (*Anguilla anguilla*) |
-| ex 0302.8100; 0303.8100; 0304.4700; 0304.5600; 0304.8800; 0304.9600 | Carne di: alopidi (*Alopias* spp.), squali martello (Spyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus*<br>*oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo seta (*Carcharhinus falciformis*), squalo balena (*Rhinocodon typus*), squalo bianco (*Carcharodon carcharia*s) e squalo longimano (*Carcharhinus longimanus*) |
+| ex 0302.8100; 0303.8100; 0304.4700; 0304.5600; 0304.8800; 0304.9600 | Carne di: alopidi (*Alopias* spp.), squali martello (Spyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus*<br>*oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo balena (*Rhinocodon typus*) e squalo bianco (*Carcharodon carcharia*s) |
 | ex 0302.8200; 0303.8200; 0304.4800; 0304.5700; 0304.8800; 0304.9700 | Carne di: mante (*Manta* spp.), pesce violino o pesce chitarra (Rhinidae spp., Rhinobatidae spp.) e diavoli di mare (*Mobula*spp.) |
 | ex 0302.8920; 0303.8920; 0304.4920; 0304.5920; 0304.8920; 0305.3920; 0305.4920; 0305.5920; 0305.6920 | Carne di: tutte le specie di storione (Acipenseriformes) e *Arapaima gigas* e trigoni d’acqua dolce (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*e *P. wallacei*) |
 | ex 0302.8980; 0303.8980; 0304.4980; 0304.5980; 0304.8980 | Carne di: pesce napoleone (*Cheilinus undulatus*), pesce angelo di Clarion (*Holacanthus clarionensis*) e pesci sega (Pristidae) |
-| ex 0302.9200; 0303.9200; 0305.7100 | Pinne di: alopidi (*Alopias* spp.), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus*<br>*oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo seta (*Carcharhinus falciformis*), squalo balena (*Rhinocodon typus*), squalo bianco (*Carcharodon carcharia*s) e squalo longimano (*Carcharhinus longimanus*) |
-| ex. 0302.9900; 0303.9900; 0302.9100; 0303.9100 | Sottoprodotti ittici di: alopidi (*Alopias spp.*), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo seta (*Carcharhinus falciformis*), squalo balena (*Rhinocodon typus*), squalo bianco (*Carcharodon carcharias*) e squalo longimano (*Carcharhinus longimanus*), mante (*Manta* spp.), pesce violino o pesce chitarra (Rhinidae spp., Rhinobatidae spp.), trigoni d’acqua dolce (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*e *P. wallacei*) e diavoli di mare (*Mobula* spp.), *Arapaima gigas,* anguilla (*Anguilla anguilla*), pesce napoleone (*Cheilinus undulatus*), pesce angelo di Clarion (*Holacanthus clarionensis*), pesci sega (Pristidae) e storioni (Acipenseriformes) |
+| ex 0302.9200; 0303.9200; 0305.7100 | Pinne di: alopidi (*Alopias* spp.), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus*<br>*oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo balena (*Rhinocodon typus*) e squalo bianco (*Carcharodon carcharia*s) |
+| ex. 0302.9900; 0303.9900; 0302.9100; 0303.9100 | Sottoprodotti ittici di: alopidi (*Alopias spp.*), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo balena (*Rhinocodon typus*) e squalo bianco (*Carcharodon carcharias*), mante (*Manta* spp.), pesce violino o pesce chitarra (Rhinidae spp., Rhinobatidae spp.), trigoni d’acqua dolce (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*e *P. wallacei*) e diavoli di mare (*Mobula* spp.), *Arapaima gigas,* anguilla (*Anguilla anguilla*), pesce napoleone (*Cheilinus undulatus*), pesce angelo di Clarion (*Holacanthus clarionensis*), pesci sega (Pristidae) e storioni (Acipenseriformes) |
 | ex 0304.9970 | Sottoprodotti ittici di: *Arapaima gigas,*pesce napoleone (*Cheilinus undulatus*), pesce angelo di Clarion (*Holacanthus clarionensis*), pesci sega (Pristidae) e storioni (Acipenseriformes) |
-| ex 0305.3990; 0305.4990; 0305.5980; 0305.6990 | Carne di: alopidi (*Alopias* spp.), squali martello (*Sphyrnidae* spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus**oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (*Carcharhinidae* spp.), squalo gigante (*Cetorhinus maximus*), squalo seta (*Carcharhinus falciformis*), squalo balena (*Rhinocodon typus*), squalo bianco (*Carcharodon carcharias*) e squalo longimano (*Carcharhinus longimanus*), mante (*Manta*spp*.*), pesce violino o pesce chitarra (Rhinidae spp.; Rhinobatidae spp.), e diavoli di mare (*Mobula* spp.), pesce napoleone <br>(*Cheilinus undulatus*), pesce angelo di Clarion (*Holacanthus clarionensis*) e pesci sega (Pristidae) |
-| ex 0305.7200; 0305.7900 | Teste, code, vesciche e altri sottoprodotti ittici commestibili di: tutte le specie di storione (Acipenseriformes), anguilla (*Anguilla anguilla*), *Arapaima gigas*, alopidi (*Alopias* spp.), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo seta (*Carcharhinus falciformis*), squalo balena (*Rhinocodon typus*), squalo bianco (*Carcharodon carcharias*) e squalo longimano (*Carcharhinus longimanus*), mante (*Manta*spp*.*), pesce violino o pesce chitarra (Rhinidae spp., Rhinobatidae spp.), trigoni d’acqua dolce (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*e *P. wallacei*) e diavoli di mare (*Mobula* spp.), pesce napoleone (*Cheilinus undulatus*), pesce angelo di Clarion (*Holacanthus clarionensis*) e pesci sega (Pristidae) |
+| ex 0305.3990; 0305.4990; 0305.5980; 0305.6990 | Carne di: alopidi (*Alopias* spp.), squali martello (*Sphyrnidae* spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus**oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (*Carcharhinidae* spp.), squalo gigante (*Cetorhinus maximus*), squalo balena (*Rhinocodon typus*) e squalo bianco (*Carcharodon carcharias*), mante (*Manta*spp*.*), pesce violino o pesce chitarra (Rhinidae spp.; Rhinobatidae spp.), e diavoli di mare (*Mobula* spp.), pesce napoleone <br>(*Cheilinus undulatus*), pesce angelo di Clarion (*Holacanthus clarionensis*) e pesci sega (Pristidae) |
+| ex 0305.7200; 0305.7900 | Teste, code, vesciche e altri sottoprodotti ittici commestibili di: tutte le specie di storione (Acipenseriformes), anguilla (*Anguilla anguilla*), *Arapaima gigas*, alopidi (*Alopias* spp.), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo balena (*Rhinocodon typus*) e squalo bianco (*Carcharodon carcharias*), mante (*Manta*spp*.*), pesce violino o pesce chitarra (Rhinidae spp., Rhinobatidae spp.), trigoni d’acqua dolce (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*e *P. wallacei*) e diavoli di mare (*Mobula* spp.), pesce napoleone (*Cheilinus undulatus*), pesce angelo di Clarion (*Holacanthus clarionensis*) e pesci sega (Pristidae) |
 | ex 0307.7100; 0307.7200; 0307.7900; | Tridacnidi (Tridacnidae) |
 | ex 0307.8200; 0307.8400; 0307.8800; | Strombi giganti (Queen conch, *Strombus* *gigas*) |
 | ex 0307.9100; 0307.9200; 0307.9900; 0309.9000 | Nautilidae |
@@ -214,12 +216,12 @@ Allegato 1
 | ex 0407.1990; 0407.2990; 0407.9090 | Uova di uccelli selvatici |
 | ex 1602.9088 | Preparati e conserve di: coccodrillo (*Crocodylia*spp.) |
 | ex 1604.1700 | Preparati e conserve di: anguilla (*Anguilla anguilla*) |
-| ex 1604.1800 | Preparati e conserve di: alopidi (*Alopias* spp.), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo seta (*Carcharhinus falciformis*), squalo balena (*Rhinocodon typus*), squalo bianco (*Carcharodon carcharia*s) e squalo longimano (*Carcharhinus longimanus*) |
+| ex 1604.1800 | Preparati e conserve di: alopidi (*Alopias* spp.), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo balena (*Rhinocodon typus*) e squalo bianco (*Carcharodon carcharia*s) |
 | ex 1604.3100 | Preparati e conserve di: caviale di tutte le specie di storione (Acipenseriformes) |
 | [tab]ex 1605.5600 | Preparati e conserve di: tridacnidi (Tridacnidae) |
 | ex 1605.5900 | Preparati e conserve di: strombi giganti (Queen conch, *Strombus gigas*), Nautilidae |
 | ex 1605.6100 | Preparati e conserve di cetrioli di mare |
-| ex 2104.1000 | Zuppa di pinne di: alopidi (*Alopias* spp.), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo seta (*Carcharhinus falciformis*), squalo balena (*Rhinocodon typus*), squalo bianco (*Carcharodon carcharia*s) e squalo longimano (*Carcharhinus longimanus*) |
+| ex 2104.1000 | Zuppa di pinne di: alopidi (*Alopias* spp.), squali martello (Sphyrnidae spp.), smeriglio (*Lamna nasus*), mako pinna corta (*Isurus oxyrinchus*), mako pinna lunga (*Isurus paucus*), carcarinidi (Carcharhinidae spp.), squalo gigante (*Cetorhinus maximus*), squalo balena (*Rhinocodon typus*) e squalo bianco (*Carcharodon carcharia*s) |
 | 1.3 Altri prodotti di origine animale |  |
 | ex 0505.9090 | Pelli ed altre parti di uccelli, gregge, escluse quelle di volatili domestici e di struzzi africani |
 | ex 0507.1000 | Avorio di specie protette, greggio o semplicemente preparato, inclusi le polveri e i cascami di avorio |
@@ -509,9 +511,6 @@ Allegato 3
 | Guinea Equatoriale | Prunus africana | N. 2020/006 (20 gen. 2020) |
 |  | Trioceros feae <br>(nome precedente Chamaeleo spp.) | N. 2020/006 (20 gen. 2020) |
 | Haiti (Stato non contraente) | Strombus gigas | N. 2020/006 (20 gen. 2020) |
-
-| Paese | Animale, pianta, prodotto | Notifica |
-|---|---|---|
 | Isole Salomone | Corucia zebrata | N. 2020/006 (20 gen. 2020) |
 |  | Ornithoptera priamus <br>(nome precedente O. urvillianus) | N. 2020/006 (20 gen. 2020) |
 |  | Ornithoptera victoriae | N. 2020/006 (20 gen. 2020) |
@@ -568,7 +567,7 @@ Allegato 5
 - 3. Regno Unito
 - 4. Norvegia
 
-[^1]: RS 453
+[^1]: RU 2013 3137 RS 453
 [^2]: RS 453.0
 [^3]: Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 130).
 [^4]: Abrogato dal n. I dell’O del DFI del 1° feb. 2022, con effetto dal 1° mar. 2022 (RU 2022 130).
