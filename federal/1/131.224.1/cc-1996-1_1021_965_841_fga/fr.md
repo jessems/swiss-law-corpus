@@ -4,8 +4,8 @@ sr: "131.224.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1_1021_965_841_fga"
 title: "Constitution du canton d'Appenzell (Rh.-Ext.), du 30 avril 1995"
 lang: "fr"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1_1021_965_841_fga/20150311/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1_1021_965_841_fga-20150311-fr-xml-4.xml"
+version: "2023-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1_1021_965_841_fga/20231126/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1_1021_965_841_fga-20231126-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du canton d’Appenzell Rhodes-Extérieures
 
-du 30 avril 1995 (État le 11 mars 2015)[^2]
+du 30 avril 1995 (État le 26 novembre 2023)[^2]
 
 Nous, femmes et hommes d’Appenzell Rhodes-Extérieures, voulons respecter dans la foi la création dans sa diversité.
 
@@ -35,7 +35,7 @@ Conscients du lien indissoluble entre le bien de la communauté et celui de l’
 
 ###### Art. 2 Territoire cantonal
 
-Le canton d’Appenzell Rhodes-Extérieures se compose des communes d’Urnäsch, de Herisau, Schwellbrunn, Hundwil, Stein, Schönengrund, Waldstatt, Teufen, Bühler, Gais, Speicher, Trogen, Rehetobel, Wald, Grub, Heiden, Wolfhalden, Lutzenberg, Walzenhausen et Reute.
+Le canton d’Appenzell Rhodes-Extérieures est divisé en communes. La loi règle l’existence et le territoire des communes.[^3]
 
 ###### Art. 3 Droit de cité
 
@@ -451,7 +451,7 @@ Une initiative est entièrement ou partiellement invalidée si:
 
 ## 6.3 Droit de participer au processus de décision
 
-###### Art. 56[^3] a. Intervention populaire
+###### Art. 56[^4] a. Intervention populaire
 
 Tout habitant du canton peut remettre au Grand Conseil des propositions écrites concernant les affaires qui sont soumises au référendum obligatoire ou facultatif et les motiver en personne devant le Conseil, en se conformant au règlement.
 
@@ -461,35 +461,35 @@ Tout habitant du canton peut remettre au Grand Conseil des propositions écrites
 
 <sup>2</sup> Les résultats de la procédure de consultation sont publiés.
 
-# 7.[^4] Les citoyens
+# 7.[^5] Les citoyens
 
 ###### Art. 58 et 59
 
 Abrogés
 
-###### Art. 60 Référendum obligatoire et élections[^5]
+###### Art. 60 Référendum obligatoire et élections[^6]
 
 <sup>1</sup>
 
 Les citoyens se prononcent sur:
 
 - a. les révisions totales ou partielles de la constitution;
-- [tab] b. et c.[^6] …
+- [tab] b. et c.[^7] …
 - d. les arrêtés de principe;
 - e. les dépenses dépassant les attributions du Grand Conseil;
-- f.[^7] …
-- g.[^8] les initiatives que le Grand Conseil n’approuve pas ou auxquelles il oppose un contre-projet;
-- h.[^9] les décisions du Grand Conseil qui sont soumises au référendum facultatif selon l’art. 60<sup>bis</sup>, lorsqu’un tiers des membres présents l’exige.
+- f.[^8] …
+- g.[^9] les initiatives que le Grand Conseil n’approuve pas ou auxquelles il oppose un contre-projet;
+- h.[^10] les décisions du Grand Conseil qui sont soumises au référendum facultatif selon l’art. 60<sup>bis</sup>, lorsqu’un tiers des membres présents l’exige.
 
 <sup>2</sup>
 
 Les citoyens élisent:
 
 - a. les membres du Conseil d’État et, parmi ceux-ci, le *landamman*;
-- b.[^10] les membres du Tribunal supérieur;
+- b.[^11] les membres du Tribunal supérieur;
 - c. le représentant du canton au Conseil des États, pour une durée de quatre ans.
 
-###### Art. 60<sup>bis</sup>[^11] Référendum facultatif
+###### Art. 60<sup>bis</sup>[^12] Référendum facultatif
 
 Lorsqu’au moins 300 personnes ayant le droit de vote l’exigent dans les 60 jours suivant la publication officielle, les citoyens se prononcent sur:
 
@@ -500,13 +500,13 @@ Lorsqu’au moins 300 personnes ayant le droit de vote l’exigent dans les 60 j
 
 ## 8.1 Généralités
 
-###### Art. 61[^12] Séparation des pouvoirs
+###### Art. 61[^13] Séparation des pouvoirs
 
 <sup>1</sup> Le Grand Conseil, le Conseil d’État et les tribunaux sont organisés selon le principe de la séparation des pouvoirs.
 
 <sup>2</sup> Les autorités collaborent entre elles et coordonnent leurs activités.
 
-###### Art. 61<sup>bis</sup>[^13] Principes de l’État de droit
+###### Art. 61<sup>bis</sup>[^14] Principes de l’État de droit
 
 <sup>1</sup> Toute personne qui assume une tâche publique doit se conformer à la constitution et à la loi. Elle doit agir dans l’intérêt public, selon les principes de la bonne foi, de l’interdiction de l’arbitraire et de la proportionnalité.
 
@@ -523,13 +523,13 @@ Les citoyens du canton sont éligibles aux autorités cantonales. La loi règle 
 Nul ne peut être simultanément membre des autorités suivantes:
 
 - a. du Grand Conseil, du Conseil d’État et d’une autorité judiciaire cantonale;
-- b.[^14] d’un tribunal cantonal et d’un conseil communal ou du personnel du canton ou de l’un de ses établissements;
-- b<sup>bis</sup>.[^15] du Grand Conseil et du personnel du canton ou de l’un de ses établissements, s’il y assume une fonction supérieure désignée par la loi ou une fonction de soutien direct au Conseil d’État;
+- b.[^15] d’un tribunal cantonal et d’un conseil communal ou du personnel du canton ou de l’un de ses établissements;
+- b<sup>bis</sup>.[^16] du Grand Conseil et du personnel du canton ou de l’un de ses établissements, s’il y assume une fonction supérieure désignée par la loi ou une fonction de soutien direct au Conseil d’État;
 - c. du Conseil d’État et d’un parlement ou d’un conseil communal;
-- d.[^16] du Tribunal cantonal et du Tribunal supérieur;
-- e.[^17] en tant que membre d’une autorité de conciliation, d’une autorité judiciaire cantonale.
+- d.[^17] du Tribunal cantonal et du Tribunal supérieur;
+- e.[^18] en tant que membre d’une autorité de conciliation, d’une autorité judiciaire cantonale.
 
-<sup>2</sup> Les parents et les enfants, les frères et sœurs, les époux et les personnes liées par un partenariat enregistré ou menant de fait une vie de couple ne peuvent faire partie simultanément de la même autorité, à l’exception du Grand Conseil.[^18]
+<sup>2</sup> Les parents et les enfants, les frères et sœurs, les époux et les personnes liées par un partenariat enregistré ou menant de fait une vie de couple ne peuvent faire partie simultanément de la même autorité, à l’exception du Grand Conseil.[^19]
 
 ###### Art. 64 Récusation
 
@@ -539,11 +539,11 @@ Nul ne peut être simultanément membre des autorités suivantes:
 
 ###### Art. 65 Durée du mandat
 
-<sup>1</sup> Les membres des autorités cantonales sont élus pour quatre ans.[^19]
+<sup>1</sup> Les membres des autorités cantonales sont élus pour quatre ans.[^20]
 
 <sup>2</sup> Tous les candidats élus le sont pour la durée d’un mandat ou pour le reste de cette durée.
 
-###### Art. 66[^20]
+###### Art. 66[^21]
 
 ###### Art. 67 Obligation d’informer, publicité des débats
 
@@ -553,15 +553,15 @@ Nul ne peut être simultanément membre des autorités suivantes:
 
 <sup>3</sup> Les débats du Grand Conseil et des tribunaux sont publics. La loi règle les exceptions.
 
-<sup>4</sup> Les membres du Grand Conseil et du Conseil d’État rendent publics les liens qu’ils ont avec des groupes d’intérêts.[^21]
+<sup>4</sup> Les membres du Grand Conseil et du Conseil d’État rendent publics les liens qu’ils ont avec des groupes d’intérêts.[^22]
 
 ###### Art. 68 Délégation de compétences
 
-<sup>1</sup> La loi peut déléguer des compétences au Grand Conseil ou au Conseil d’État si la délégation se limite à un domaine précis et que la loi en détermine le cadre. La délégation de compétences directe à d’autres autorités est exclue.[^22]
+<sup>1</sup> La loi peut déléguer des compétences au Grand Conseil ou au Conseil d’État si la délégation se limite à un domaine précis et que la loi en détermine le cadre. La délégation de compétences directe à d’autres autorités est exclue.[^23]
 
 <sup>2</sup> La délégation de compétences du Grand Conseil au Conseil d’État est possible aux mêmes conditions.
 
-<sup>3</sup> Le Conseil d’État peut déléguer ses compétences aux départements et à d’autres organes si le Grand Conseil l’y autorise. Il peut déléguer les compétences des départements sans l’autorisation du Grand Conseil.[^23]
+<sup>3</sup> Le Conseil d’État peut déléguer ses compétences aux départements et à d’autres organes si le Grand Conseil l’y autorise. Il peut déléguer les compétences des départements sans l’autorisation du Grand Conseil.[^24]
 
 ###### Art. 69 Formes législatives
 
@@ -583,7 +583,7 @@ Toutes les normes fondamentales ou importantes du droit cantonal doivent être �
 
 ## 8.2 Le Grand Conseil
 
-###### Art. 70<sup>bis</sup>[^24] Statut
+###### Art. 70<sup>bis</sup>[^25] Statut
 
 Le Grand Conseil est l’autorité législative du canton; il exerce la haute surveillance.
 
@@ -612,23 +612,23 @@ Le Grand Conseil est l’autorité législative du canton; il exerce la haute su
 Le Grand Conseil élit:
 
 - a. le président du Grand Conseil et les autres membres du Bureau du Grand Conseil pour un an;
-- a<sup>bis</sup>.[^25] le président et le vice-président du Tribunal supérieur;
-- b.[^26] le président, le vice-président et les autres membres du Tribunal cantonal;
-- b<sup>bis</sup>.[^27] les présidents et les autres membres des autorités de conciliation;
-- c.[^28] sur proposition du Conseil d’État, le chancelier d’État;
+- a<sup>bis</sup>.[^26] le président et le vice-président du Tribunal supérieur;
+- b.[^27] le président, le vice-président et les autres membres du Tribunal cantonal;
+- b<sup>bis</sup>.[^28] les présidents et les autres membres des autorités de conciliation;
+- c.[^29] sur proposition du Conseil d’État, le chancelier d’État;
 - d. le chef du Service du Parlement;
 - e. le Contrôle des finances;
 - f. l’organe de contrôle en matière de protection des données.
 
 <sup>2</sup> D’autres compétences électorales peuvent être attribuées au Grand Conseil par la loi.
 
-###### Art. 74[^29] c. Législation
+###### Art. 74[^30] c. Législation
 
 <sup>1</sup> Le Grand Conseil approuve les projets de révision de la constitution cantonale à l’intention des citoyens. Il peut leur soumettre des propositions subsidiaires.
 
-<sup>2</sup> Il édicte les lois sous réserve du référendum facultatif et les ordonnances dans le cadre de la constitution et de la loi.[^30]
+<sup>2</sup> Il édicte les lois sous réserve du référendum facultatif et les ordonnances dans le cadre de la constitution et de la loi.[^31]
 
-###### Art. 74<sup>bis</sup>[^31] Relations avec l’extérieur
+###### Art. 74<sup>bis</sup>[^32] Relations avec l’extérieur
 
 <sup>1</sup> Le Grand Conseil participe à la définition des relations avec l’extérieur.
 
@@ -657,43 +657,43 @@ Sous réserve de dispositions légales contraires, il arrête:
 
 Le Grand Conseil:
 
-- a. exerce les droits de participation que la constitution fédérale[^32] confère aux cantons;
+- a. exerce les droits de participation que la constitution fédérale[^33] confère aux cantons;
 - b. adopte des arrêtés de principe dans le cadre de ses compétences;
 - c. statue sur les recours en grâce;
 - d. statue sur les conflits de compétences qui surgissent entre les autorités supérieures du canton;
-- e.[^33] approuve le compte d’État.
+- e.[^34] approuve le compte d’État.
 
-<sup>1bis</sup> Si un membre du Conseil d’État n’est, manifestement et durablement, plus en mesure d’exercer sa fonction, le Grand Conseil peut constater son incapacité à la majorité des trois quarts des membres présents.[^34]
+<sup>1bis</sup> Si un membre du Conseil d’État n’est, manifestement et durablement, plus en mesure d’exercer sa fonction, le Grand Conseil peut constater son incapacité à la majorité des trois quarts des membres présents.[^35]
 
 <sup>2</sup> Le Grand Conseil peut charger le Conseil d’État de procéder à un examen préliminaire des affaires.
 
 <sup>3</sup> D’autres tâches peuvent être confiées au Grand Conseil par la loi.
 
-###### Art. 78[^35] Organisation<br>a. Principes
+###### Art. 78[^36] Organisation<br>a. Principes
 
 <sup>1</sup> La loi règle les principes de l’organisation et du déroulement des affaires du Grand Conseil.
 
 <sup>2</sup> Le Grand Conseil dispose d’un Service du Parlement.
 
-###### Art. 79 b. Commissions[^36]
+###### Art. 79 b. Commissions[^37]
 
 <sup>1</sup> Le Grand Conseil peut instituer des commissions permanentes et confier à des commissions ad hoc l’examen préliminaire de certains, objets.
 
 <sup>2</sup> Le Conseil d’État et l’administration donnent aux commissions toutes les informations dont elles ont besoin pour leur activité.
 
-<sup>3</sup> La loi peut déléguer certaines compétences mineures aux commissions, à l’exclusion des compétences législatives.[^37]
+<sup>3</sup> La loi peut déléguer certaines compétences mineures aux commissions, à l’exclusion des compétences législatives.[^38]
 
-###### Art. 80 c. Participation du Conseil d’État[^38]
+###### Art. 80 c. Participation du Conseil d’État[^39]
 
 <sup>1</sup> Les membres du Conseil d’État prennent part aux réunions du Grand Conseil.
 
 <sup>2</sup> Ils ont une voix consultative et peuvent faire des propositions.
 
-###### Art. 81 d. Immunité, interdiction de recevoir des instructions[^39]
+###### Art. 81 d. Immunité, interdiction de recevoir des instructions[^40]
 
 <sup>1</sup> Les membres du Grand Conseil et du Conseil d’État s’expriment librement devant les Conseils et les commissions; ils ne peuvent être poursuivis sur le plan pénal ou civil que si deux tiers des membres présents en donnent l’autorisation.
 
-<sup>2</sup> Ils votent et délibèrent sans instructions.[^40]
+<sup>2</sup> Ils votent et délibèrent sans instructions.[^41]
 
 ## 8.3 Le Conseil d’État
 
@@ -701,15 +701,15 @@ Le Grand Conseil:
 
 <sup>1</sup> Le Conseil d’État est l’autorité dirigeante, planificatrice et exécutive supérieure du canton.
 
-<sup>2</sup> Il dirige l’administration cantonale et exerce la surveillance sur le ministère public et les communes conformément à la loi.[^41]
+<sup>2</sup> Il dirige l’administration cantonale et exerce la surveillance sur le ministère public et les communes conformément à la loi.[^42]
 
-###### Art. 83 Nombre de sièges, activité à plein temps, réélection[^42]
+###### Art. 83 Nombre de sièges, activité à plein temps, réélection[^43]
 
-<sup>1</sup> Le Conseil d’État compte cinq membres exerçant leur fonction à plein temps.[^43]
+<sup>1</sup> Le Conseil d’État compte cinq membres exerçant leur fonction à plein temps.[^44]
 
-<sup>1bis</sup> Ses membres peuvent être réélus trois fois.[^44]
+<sup>1bis</sup> Ses membres peuvent être réélus trois fois.[^45]
 
-<sup>2</sup> …[^45]
+<sup>2</sup> …[^46]
 
 <sup>3</sup> Le Grand Conseil fixe le traitement et règle la prévoyance professionnelle des conseillers d’État.
 
@@ -719,13 +719,13 @@ Le Grand Conseil:
 
 <sup>2</sup> II dirige, planifie et coordonne les travaux du Conseil d’État.
 
-<sup>3</sup> L’élection du *landamman* a lieu tous les deux ans. À la fin d’un mandat complet, il doit se retirer pendant la durée d’un mandat.[^46]
+<sup>3</sup> L’élection du *landamman* a lieu tous les deux ans. À la fin d’un mandat complet, il doit se retirer pendant la durée d’un mandat.[^47]
 
-###### Art. 85[^47]
+###### Art. 85[^48]
 
 ###### Art. 86 Compétences <br>a. Planification et coordination
 
-<sup>1</sup> Le Conseil d’État détermine, sous réserve des compétences des citoyens et du Grand Conseil, les objectifs et les moyens de l’activité étatique.[^48]
+<sup>1</sup> Le Conseil d’État détermine, sous réserve des compétences des citoyens et du Grand Conseil, les objectifs et les moyens de l’activité étatique.[^49]
 
 <sup>2</sup> II planifie et coordonne les activités étatiques. Il établit, pour le moyen terme, la planification des affaires et le calendrier, et il élabore à l’intention du Grand Conseil un plan financier, un plan d’investissement et les autres plans importants.
 
@@ -733,15 +733,15 @@ Le Grand Conseil:
 
 <sup>1</sup> Le Conseil d’État élabore à l’intention du Grand Conseil les actes législatifs et les arrêtés.
 
-<sup>2</sup> …[^49]
+<sup>2</sup> …[^50]
 
 <sup>3</sup> II édicte des ordonnances dans le cadre de la constitution et de la législation.
 
 <sup>4</sup> En cas d’urgence, il peut édicter par voie d’ordonnance les dispositions qui sont nécessaires à l’introduction du droit supérieur; ces dispositions doivent être introduites dans le droit ordinaire sans retard.
 
-<sup>5</sup> Il peut édicter les dispositions nécessaires à l’exécution du droit supérieur, dans la mesure où elles se limitent à l’organisation et aux tâches des autorités cantonales.[^50]
+<sup>5</sup> Il peut édicter les dispositions nécessaires à l’exécution du droit supérieur, dans la mesure où elles se limitent à l’organisation et aux tâches des autorités cantonales.[^51]
 
-###### Art. 87<sup>bis</sup>[^51] Relations avec l’extérieur
+###### Art. 87<sup>bis</sup>[^52] Relations avec l’extérieur
 
 <sup>1</sup> Le Conseil d’État définit la collaboration avec la Confédération, les autres cantons et l’étranger et représente le canton à l’extérieur.
 
@@ -772,10 +772,10 @@ II arrête:
 II lui incombe en particulier:
 
 - a. de répondre de l’ordre et de la sécurité publics;
-- b.[^52] …
+- b.[^53] …
 - c. de rédiger les avis lors des procédures de consultation fédérales;
 - d. de décider, en cas d’urgence, de déposer ou de soutenir un référendum des cantons;
-- e.[^53] d’exécuter la législation ainsi que les jugements entrés en force;
+- e.[^54] d’exécuter la législation ainsi que les jugements entrés en force;
 - f. d’attribuer le droit de cité cantonal;
 - g. de nommer les membres de l’administration cantonale, dans la mesure où aucun autre organe n’est compétent en la matière;
 - h. d’élaborer un rapport de gestion annuel à l’intention du Grand Conseil.
@@ -812,15 +812,15 @@ Des commissions permanentes ou des commissions ad hoc chargées de l’examen pr
 
 Le pouvoir judiciaire est exercé par:
 
-- a.[^54] les autorités de conciliation, en matière civile;
-- b.[^55] …
-- c.[^56] le Tribunal cantonal, chargé de la juridiction civile et pénale en première instance;
-- d.[^57] le Tribunal supérieur, chargé de la juridiction civile, pénale et administrative en tant qu’instance unique ou instance de recours;
-- e.[^58] …
+- a.[^55] les autorités de conciliation, en matière civile;
+- b.[^56] …
+- c.[^57] le Tribunal cantonal, chargé de la juridiction civile et pénale en première instance;
+- d.[^58] le Tribunal supérieur, chargé de la juridiction civile, pénale et administrative en tant qu’instance unique ou instance de recours;
+- e.[^59] …
 
 <sup>2</sup> La loi règle l’organisation, la procédure et les compétences.
 
-<sup>3</sup> Le Grand Conseil fixe le traitement et règle la prévoyance professionnelle et les indemnités des membres de tribunaux.[^59]
+<sup>3</sup> Le Grand Conseil fixe le traitement et règle la prévoyance professionnelle et les indemnités des membres de tribunaux.[^60]
 
 ###### Art. 95 Obligation de motiver les jugements
 
@@ -878,6 +878,14 @@ Toute dépense présuppose une base juridique, un crédit et une décision de l�
 <sup>1</sup> L’autonomie communale est garantie. Le droit cantonal et le droit fédéral déterminent son étendue.
 
 <sup>2</sup> Les organes cantonaux accordent aux communes la plus grande autonomie possible.
+
+###### Art. 101<sup>bis</sup>[^61] Modification du nombre et du territoire des communes
+
+<sup>1</sup> La modification du nombre et du territoire des communes est soumise à l’approbation du corps électoral de chaque commune concernée.
+
+<sup>2</sup> Le canton apporte un soutien administratif et financier aux communes qui ont l’intention de fusionner.
+
+<sup>3</sup> La loi fixe les modalités.
 
 ###### Art. 102 Organisation
 
@@ -963,7 +971,7 @@ La révision partielle permet de modifier une disposition ou plusieurs dispositi
 
 <sup>1</sup> Le Grand Conseil examine tous les vingt ans, à compter de l’entrée en vigueur de la présente constitution, s’il convient d’entreprendre une révision totale.
 
-<sup>2</sup> La décision d’entreprendre une révision totale doit être soumise aux citoyens. Ceux-ci décident par ailleurs si la révision doit être entreprise par le Grand Conseil ou par une assemblée constituante.[^60]
+<sup>2</sup> La décision d’entreprendre une révision totale doit être soumise aux citoyens. Ceux-ci décident par ailleurs si la révision doit être entreprise par le Grand Conseil ou par une assemblée constituante.[^62]
 
 # 14. Dispositions finales et transitoires
 
@@ -977,11 +985,11 @@ La révision partielle permet de modifier une disposition ou plusieurs dispositi
 
 Lorsque les édifices ecclésiastiques appartiennent à la commune municipale, les droits de co-utilisation doivent être réglés et un accord relatif à l’utilisation et à l’entretien conclu dans les cinq ans qui suivent l’entrée en vigueur de la présente constitution.
 
-###### Art. 117[^61]
+###### Art. 117[^63]
 
-###### Art. 117<sup>bis</sup>[^62]
+###### Art. 117<sup>bis</sup>[^64]
 
-###### Art. 117<sup>ter</sup>[^63] Période de fonction
+###### Art. 117<sup>ter</sup>[^65] Période de fonction
 
 <sup>1</sup> Les incompatibilités découlant de la présente révision partielle de la constitution sont éliminées jusqu’à la fin de la période de fonction en cours.
 
@@ -1048,7 +1056,6 @@ Autonomie
 Canton
 
 - – administration 93
-- – banque cantonale 2
 - – principes 1
 - – territoire cantonal 2
 - – Tribunal cantonal 94<sup>1c</sup>, v. aussi Tribunaux
@@ -1103,8 +1110,10 @@ Commun, vie en commun
 - – droit de cité 3
 - – droit de vote 105
 - – droit d’initiative 106
+- – fusion 101<sup>bis</sup>
 - – loi communale 107
 - – organisation 102
+- – nombre et territoire 101<sup>bis</sup>
 - – parlement communal 102<sup>3</sup>
 - – péréquation financière 104
 - – relations des communes entre elles et avec le canton 103
@@ -1569,65 +1578,67 @@ Tribunaux
 **Vote**v. Droit de vote, Élections
 
 [^1]: Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
-[^3]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
-[^4]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1, ch. 2, 1998 3441).
-[^5]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
-[^6]: Abrogées en votation populaire du 21 mai 2000, avec effet au 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
-[^7]: Abrogée en votation populaire du 21 mai 2000, avec effet au 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
-[^8]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
+[^3]: Accepté en votation populaire du 26 nov. 2023, en vigueur depuis le 26 nov. 2023. Garantie de l’Ass. féd. du 17 mars 2025 (FF 2025 966 art. 5; 2024 2852).
+[^4]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^5]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1, ch. 2, 1998 3441).
+[^6]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^7]: Abrogées en votation populaire du 21 mai 2000, avec effet au 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^8]: Abrogée en votation populaire du 21 mai 2000, avec effet au 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
 [^9]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
-[^10]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^11]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
-[^12]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^10]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
+[^11]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^12]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
 [^13]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^14]: Acceptée en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^14]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^15]: Acceptée en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^16]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^16]: Acceptée en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^17]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^18]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^19]: Accepté en votation populaire du 27 sept. 1998, en vigueur depuis le 27 sept. 1998. de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
-[^20]: Abrogé en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^21]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^18]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^19]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^20]: Accepté en votation populaire du 27 sept. 1998, en vigueur depuis le 27 sept. 1998. de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
+[^21]: Abrogé en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^22]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^23]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^24]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^25]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^25]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^26]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
 [^27]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
 [^28]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^29]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^29]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
 [^30]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^31]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^32]: RS 101
-[^33]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
-[^34]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^32]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^33]: RS 101
+[^34]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er juin 2000. de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1, ch. 4, 2000 4851).
 [^35]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^36]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^37]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^38]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^39]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^40]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^41]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^42]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^41]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^42]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
 [^43]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^44]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^45]: Abrogé en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^46]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^47]: Abrogé en votation populaire du 27 sept. 1998, avec effet au 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
-[^48]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 28 sept. 1997. de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1, ch. 2, 1998 3441).
-[^49]: Abrogé en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^50]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^45]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^46]: Abrogé en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^47]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^48]: Abrogé en votation populaire du 27 sept. 1998, avec effet au 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
+[^49]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 28 sept. 1997. de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1, ch. 2, 1998 3441).
+[^50]: Abrogé en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
 [^51]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^52]: Abrogée en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^53]: Acceptée en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
-[^54]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^55]: Abrogée en votation populaire du 13 juin 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^56]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^52]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^53]: Abrogée en votation populaire du 18 mai 2014, avec effet au 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^54]: Acceptée en votation populaire du 18 mai 2014, en vigueur depuis le 1er juin 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1, ch. 6, 2014 8899).
+[^55]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^56]: Abrogée en votation populaire du 13 juin 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
 [^57]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^58]: Abrogée en votation populaire du 13 juin 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^59]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
-[^60]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1, ch. 2, 1998 3441).
-[^61]: Abrogé en votation populaire du 27 sept. 1998, avec effet au 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
-[^62]: Accepté par la Landsgemeinde du 27 avril 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 2, 1998 3441). Abrogé en votation populaire du 27 sept. 1998, avec effet au 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
-[^63]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^58]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^59]: Abrogée en votation populaire du 13 juin 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^60]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).
+[^61]: Accepté en votation populaire du 26 nov. 2023, en vigueur depuis le 26 nov. 2023. Garantie de l’Ass. féd. du 17 mars 2025 (FF 2025 966 art. 5; 2024 2852).
+[^62]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 28 sept. 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1, ch. 2, 1998 3441).
+[^63]: Abrogé en votation populaire du 27 sept. 1998, avec effet au 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
+[^64]: Accepté par la Landsgemeinde du 27 avril 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 2, 1998 3441). Abrogé en votation populaire du 27 sept. 1998, avec effet au 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1, ch. 6, 2299).
+[^65]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1, ch. 6, 4149).

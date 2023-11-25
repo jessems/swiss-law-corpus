@@ -4,8 +4,8 @@ sr: "131.224.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1_1021_965_841_fga"
 title: "Verfassung des Kantons Appenzell A. Rh., vom 30. April 1995"
 lang: "de"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1_1021_965_841_fga/20150311/de/xml/fedlex-data-admin-ch-eli-cc-1996-1_1021_965_841_fga-20150311-de-xml-4.xml"
+version: "2023-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1_1021_965_841_fga/20231126/de/xml/fedlex-data-admin-ch-eli-cc-1996-1_1021_965_841_fga-20231126-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Appenzell Ausserrhoden
 
-vom 30. April 1995 (Stand am 11. März 2015)[^1]
+vom 30. April 1995 (Stand am 26. November 2023)[^1]
 
 Im Vertrauen auf Gott wollen wir, Frauen und Männer von Appenzell Ausserrhoden, die Schöpfung in ihrer Vielfalt achten.
 
@@ -33,7 +33,7 @@ Im Bewusstsein, dass das Wohl der Gemeinschaft und das Wohl der Einzelnen <br>un
 
 ###### Art. 2 Kantonsgebiet
 
-Der Kanton Appenzell Ausserrhoden besteht aus den Gemeinden Urnäsch, Herisau, Schwellbrunn, Hundwil, Stein, Schönengrund, Waldstatt, Teufen, Bühler, Gais, Speicher, Trogen, Rehetobel, Wald, Grub, Heiden, Wolfhalden, Lutzenberg, Walzenhausen und Reute.
+Der Kanton Appenzell Ausserrhoden gliedert sich in Gemeinden. Das Gesetz regelt Bestand und Gebiet der Gemeinden.[^2]
 
 ###### Art. 3 Bürgerrecht
 
@@ -445,7 +445,7 @@ Soweit mit einer Initiative nicht die Totalrevision oder ausdrücklich eine Teil
 
 ## 6.3 Mitwirkungsrechte
 
-###### Art. 56[^2] a. Volksdiskussion
+###### Art. 56[^3] a. Volksdiskussion
 
 Wer im Kanton wohnt, kann zu Sachvorlagen, die dem obligatorischen oder fakultativen Referendum unterliegen, dem Kantonsrat schriftliche Anträge einreichen und diese nach Massgabe der Geschäftsordnung vor dem Rat persönlich begründen.
 
@@ -455,33 +455,33 @@ Wer im Kanton wohnt, kann zu Sachvorlagen, die dem obligatorischen oder fakultat
 
 <sup>2</sup> Die Ergebnisse des Vernehmlassungsverfahrens sind zu veröffentlichen.
 
-# 7.[^3] Die Stimmberechtigten
+# 7.[^4] Die Stimmberechtigten
 
 ###### Art. 58 und 59
 
 Aufgehoben
 
-###### Art. 60 Obligatorisches Referendum und Wahlen[^4]
+###### Art. 60 Obligatorisches Referendum und Wahlen[^5]
 
 <sup>1</sup>
 
 Die Stimmberechtigten entscheiden über:
 
 - a. die Total- oder Teilrevision der Verfassung;
-- [tab] b. und c.[^5] …
+- [tab] b. und c.[^6] …
 - d. Grundsatzbeschlüsse;
 - e. Ausgaben, welche die Zuständigkeit des Kantonsrates übersteigen;
-- f.[^6] …
-- g.[^7] Initiativen, denen der Kantonsrat nicht zustimmt oder denen er einen Gegenvorschlag gegenüberstellt;
-- h.[^8] Beschlüsse des Kantonsrates, die gemäss Artikel 60<sup>bis</sup>dem fakultativen Referendum unterliegen, wenn ein Drittel der anwesenden Mitglieder dies verlangt.
+- f.[^7] …
+- g.[^8] Initiativen, denen der Kantonsrat nicht zustimmt oder denen er einen Gegenvorschlag gegenüberstellt;
+- h.[^9] Beschlüsse des Kantonsrates, die gemäss Artikel 60<sup>bis</sup>dem fakultativen Referendum unterliegen, wenn ein Drittel der anwesenden Mitglieder dies verlangt.
 
 <sup>2</sup> Die Stimmberechtigten wählen
 
 - a. die Mitglieder des Regierungsrates und aus deren Mitte die Person, die das Landammannamt bekleidet;
-- b.[^9] die Mitglieder des Obergerichtes;
+- b.[^10] die Mitglieder des Obergerichtes;
 - c. den Vertreter oder die Vertreterin des Kantons im Ständerat auf eine Amtsdauer von vier Jahren.
 
-###### Art. 60<sup>bis</sup>[^10] Fakultatives Referendum
+###### Art. 60<sup>bis</sup>[^11] Fakultatives Referendum
 
 Wenn wenigstens 300 Stimmberechtigte dies innert 60 Tagen nach der amtlichen Publikation verlangen, so entscheiden die Stimmberechtigten über:
 
@@ -492,13 +492,13 @@ Wenn wenigstens 300 Stimmberechtigte dies innert 60 Tagen nach der amtlichen Pub
 
 ## 8.1 Allgemeines
 
-###### Art. 61[^11] Gewaltenteilung
+###### Art. 61[^12] Gewaltenteilung
 
 <sup>1</sup> Kantonsrat, Regierungsrat und Gerichte sind nach dem Grundsatz der Gewaltenteilung organisiert.
 
 <sup>2</sup> Die Behörden wirken zusammen und stimmen ihre Tätigkeit aufeinander ab.
 
-###### Art. 61<sup>bis</sup>[^12] Rechtsstaatliche Grundsätze
+###### Art. 61<sup>bis</sup>[^13] Rechtsstaatliche Grundsätze
 
 <sup>1</sup> Wer öffentliche Aufgaben wahrnimmt, ist an Verfassung und Gesetz gebunden. Er handelt im öffentlichen Interesse nach Treu und Glauben, willkürfrei und nach dem Grundsatz der Verhältnismässigkeit.
 
@@ -513,13 +513,13 @@ Wählbar in kantonale Behörden sind die im Kanton Stimmberechtigten. Ausnahmen 
 <sup>1</sup> Niemand kann gleichzeitig angehören
 
 - a. dem Kantonsrat, dem Regierungsrat und einem kantonalen Gericht;
-- b.[^13] einem kantonalen Gericht und einem Gemeinderat oder dem Personal des Kantons und seiner Anstalten;
-- b<sup>bis</sup>.[^14] dem Kantonsrat und dem Personal des Kantons und seiner Anstalten in einer durch das Gesetz bezeichneten leitenden oder den Regierungsrat unmittelbar unterstützenden Stellung;
+- b.[^14] einem kantonalen Gericht und einem Gemeinderat oder dem Personal des Kantons und seiner Anstalten;
+- b<sup>bis</sup>.[^15] dem Kantonsrat und dem Personal des Kantons und seiner Anstalten in einer durch das Gesetz bezeichneten leitenden oder den Regierungsrat unmittelbar unterstützenden Stellung;
 - c. dem Regierungsrat und einem Gemeindeparlament oder einem Gemeinderat;
-- d.[^15] dem Kantonsgericht und dem Obergericht;
-- e.[^16] als Mitglied einer Schlichtungsbehörde einem kantonalen Gericht.
+- d.[^16] dem Kantonsgericht und dem Obergericht;
+- e.[^17] als Mitglied einer Schlichtungsbehörde einem kantonalen Gericht.
 
-<sup>2</sup> Ausser dem Kantonsrat dürfen der gleichen Behörde nicht gleichzeitig angehören: Eltern und Kinder, Geschwister, Ehegatten sowie Partner und Partnerinnen einer eingetragenen Partnerschaft oder einer faktischen Lebensgemeinschaft.[^17]
+<sup>2</sup> Ausser dem Kantonsrat dürfen der gleichen Behörde nicht gleichzeitig angehören: Eltern und Kinder, Geschwister, Ehegatten sowie Partner und Partnerinnen einer eingetragenen Partnerschaft oder einer faktischen Lebensgemeinschaft.[^18]
 
 ###### Art. 64 Ausstand
 
@@ -529,11 +529,11 @@ Wählbar in kantonale Behörden sind die im Kanton Stimmberechtigten. Ausnahmen 
 
 ###### Art. 65 Amtsdauer
 
-<sup>1</sup> Die Amtsdauer der kantonalen Behörden beträgt vier Jahre.[^18]
+<sup>1</sup> Die Amtsdauer der kantonalen Behörden beträgt vier Jahre.[^19]
 
 <sup>2</sup> Alle Wahlen erfolgen für eine Amtsdauer oder für den Rest einer solchen.
 
-###### Art. 66[^19]
+###### Art. 66[^20]
 
 ###### Art. 67 Informationspflicht, Öffentlichkeit
 
@@ -543,15 +543,15 @@ Wählbar in kantonale Behörden sind die im Kanton Stimmberechtigten. Ausnahmen 
 
 <sup>3</sup> Die Verhandlungen des Kantonsrates und der Gerichte sind öffentlich. Ausnahmen regelt das Gesetz.
 
-<sup>4</sup> Die Mitglieder des Kantonsrates und des Regierungsrates legen ihre Interessensbindungen offen.[^20]
+<sup>4</sup> Die Mitglieder des Kantonsrates und des Regierungsrates legen ihre Interessensbindungen offen.[^21]
 
 ###### Art. 68 Delegationen
 
-<sup>1</sup> Das Gesetz kann Befugnisse an den Kantonsrat oder an den Regierungsrat übertragen, falls die Delegation auf ein bestimmtes Gebiet beschränkt ist und das Gesetz ihren Rahmen festlegt. Die direkte Delegation an andere Behörden ist ausgeschlossen.[^21]
+<sup>1</sup> Das Gesetz kann Befugnisse an den Kantonsrat oder an den Regierungsrat übertragen, falls die Delegation auf ein bestimmtes Gebiet beschränkt ist und das Gesetz ihren Rahmen festlegt. Die direkte Delegation an andere Behörden ist ausgeschlossen.[^22]
 
 <sup>2</sup> Unter den gleichen Voraussetzungen können Befugnisse des Kantonsrates an den Regierungsrat übertragen werden.
 
-<sup>3</sup> Der Regierungsrat darf seine Befugnisse auf Departemente und andere Organe übertragen, wenn ihn der Kantonsrat dazu ermächtigt. Befugnisse der Departemente darf er ohne Ermächtigung übertragen.[^22]
+<sup>3</sup> Der Regierungsrat darf seine Befugnisse auf Departemente und andere Organe übertragen, wenn ihn der Kantonsrat dazu ermächtigt. Befugnisse der Departemente darf er ohne Ermächtigung übertragen.[^23]
 
 ###### Art. 69 Rechtssetzungsformen
 
@@ -573,7 +573,7 @@ Alle grundlegenden und wichtigen Rechtssätze des kantonalen Rechtes sind in der
 
 ## 8.2 Der Kantonsrat
 
-###### Art. 70<sup>bis</sup>[^23] Stellung
+###### Art. 70<sup>bis</sup>[^24] Stellung
 
 Der Kantonsrat ist die gesetzgebende Behörde des Kantons und führt die Oberaufsicht.
 
@@ -600,23 +600,23 @@ Der Kantonsrat ist die gesetzgebende Behörde des Kantons und führt die Oberauf
 <sup>1</sup> Der Kantonsrat wählt
 
 - a. den Kantonsratspräsidenten oder die Kantonsratspräsidentin sowie die übrigen Mitglieder des kantonsrätlichen Büros jeweils für ein Jahr;
-- [tab] a<sup>bis</sup>.[^24] den Präsidenten oder die Präsidentin und die Vizepräsidenten oder die Vizepräsidentinnen des Obergerichtes;
-- b.[^25] den Präsidenten oder die Präsidentin und die Vizepräsidenten oder die Vizepräsidentinnen und die weiteren Mitglieder des Kantonsgerichtes;
-- b<sup>bis</sup>.[^26] die Präsidenten oder die Präsidentinnen und die weiteren Mitglieder der Schlichtungsbehörden;
-- c.[^27] auf Vorschlag des Regierungsrates: den Ratschreiber oder die Ratschreiberin;
+- [tab] a<sup>bis</sup>.[^25] den Präsidenten oder die Präsidentin und die Vizepräsidenten oder die Vizepräsidentinnen des Obergerichtes;
+- b.[^26] den Präsidenten oder die Präsidentin und die Vizepräsidenten oder die Vizepräsidentinnen und die weiteren Mitglieder des Kantonsgerichtes;
+- b<sup>bis</sup>.[^27] die Präsidenten oder die Präsidentinnen und die weiteren Mitglieder der Schlichtungsbehörden;
+- c.[^28] auf Vorschlag des Regierungsrates: den Ratschreiber oder die Ratschreiberin;
 - d. den Leiter oder die Leiterin des Parlamentsdienstes;
 - e. die Finanzkontrolle;
 - f. das Datenschutz-Kontrollorgan.
 
 <sup>2</sup> Durch Gesetz können dem Kantonsrat weitere Wahlbefugnisse übertragen werden.
 
-###### Art. 74[^28] c. Rechtssetzung
+###### Art. 74[^29] c. Rechtssetzung
 
 <sup>1</sup> Der Kantonsrat beschliesst über Vorlagen zur Revision der Kantonsverfassung zuhanden der Stimmberechtigten. Er kann Eventualanträge stellen.
 
 <sup>2</sup> Er erlässt Gesetze unter Vorbehalt des fakultativen Referendums sowie Verordnungen im Rahmen von Verfassung und Gesetz.
 
-###### Art. 74<sup>bis</sup>[^29] Aussenbeziehungen
+###### Art. 74<sup>bis</sup>[^30] Aussenbeziehungen
 
 <sup>1</sup> Der Kantonsrat wirkt an der Gestaltung der Aussenbeziehungen mit.
 
@@ -645,43 +645,43 @@ Unter Vorbehalt abweichender gesetzlicher Bestimmungen beschliesst er über:
 
 Der Kantonsrat:
 
-- a. übt die den Kantonen von der Bundesverfassung[^30] eingeräumten Mitwirkungsrechte aus;
+- a. übt die den Kantonen von der Bundesverfassung[^31] eingeräumten Mitwirkungsrechte aus;
 - b. fasst Grundsatzbeschlüsse im Rahmen seiner Zuständigkeiten;
 - c. beschliesst über Begnadigungen;
 - d. entscheidet Zuständigkeitskonflikte zwischen den obersten kantonalen Behörden;
-- e.[^31] genehmigt die Staatsrechnung.
+- e.[^32] genehmigt die Staatsrechnung.
 
-<sup>1bis</sup> Ist ein Mitglied des Regierungsrates offensichtlich und dauerhaft nicht mehr in der Lage, sein Amt auszuüben, kann der Kantonsrat mit einer Mehrheit von drei Vierteln der anwesenden Ratsmitglieder die Amtsunfähigkeit feststellen.[^32]
+<sup>1bis</sup> Ist ein Mitglied des Regierungsrates offensichtlich und dauerhaft nicht mehr in der Lage, sein Amt auszuüben, kann der Kantonsrat mit einer Mehrheit von drei Vierteln der anwesenden Ratsmitglieder die Amtsunfähigkeit feststellen.[^33]
 
 <sup>2</sup> Der Kantonsrat kann den Regierungsrat mit der Vorbereitung seiner Geschäfte beauftragen.
 
 <sup>3</sup> Durch Gesetz können ihm weitere Aufgaben übertragen werden.
 
-###### Art. 78[^33] Organisation <br>a) Grundsätze
+###### Art. 78[^34] Organisation <br>a) Grundsätze
 
 <sup>1</sup> Das Gesetz regelt die Grundzüge der Organisation und des Geschäftsverkehrs des Kantonsrates.
 
 <sup>2</sup> Der Kantonsrat verfügt über einen Parlamentsdienst.
 
-###### Art. 79 b)Kommissionen[^34]
+###### Art. 79 b)Kommissionen[^35]
 
 <sup>1</sup> Der Kantonsrat kann ständige Kommissionen einsetzen und mit der Vorbereitung einzelner Geschäfte besondere Kommissionen betrauen.
 
 <sup>2</sup> Regierungsrat und Verwaltung erteilen den Kommissionen alle Auskünfte, die sie für ihre Tätigkeit benötigen.
 
-<sup>3</sup> Das Gesetz kann den Kommissionen einzelne untergeordnet Befugnisse übertragen. Die Delegation von rechtsetzenden Befugnissen ist ausgeschlossen.[^35]
+<sup>3</sup> Das Gesetz kann den Kommissionen einzelne untergeordnet Befugnisse übertragen. Die Delegation von rechtsetzenden Befugnissen ist ausgeschlossen.[^36]
 
-###### Art. 80 c) Stellung des Regierungsrates[^36]
+###### Art. 80 c) Stellung des Regierungsrates[^37]
 
 <sup>1</sup> Die Mitglieder des Regierungsrates nehmen an den Sitzungen des Kantonsrates teil.
 
 <sup>2</sup> Sie haben beratende Stimme und das Antragsrecht.
 
-###### Art. 81 d) Immunität, Instruktionsverbot[^37]
+###### Art. 81 d) Immunität, Instruktionsverbot[^38]
 
 <sup>1</sup> Die Mitglieder des Kantonsrates und des Regierungsrates sind in ihren Äusserungen im Rat und in den Kommissionen frei und können dafür nur strafrechtlich verfolgt oder zivilrechtlich belangt werden, wenn zwei Drittel der anwesenden Ratsmitglieder dazu ihre Ermächtigung erteilen.
 
-<sup>2</sup> Die Mitglieder des Kantonsrates stimmen und beraten ohne Instruktion.[^38]
+<sup>2</sup> Die Mitglieder des Kantonsrates stimmen und beraten ohne Instruktion.[^39]
 
 ## 8.3 Der Regierungsrat
 
@@ -689,15 +689,15 @@ Der Kantonsrat:
 
 <sup>1</sup> Der Regierungsrat ist die oberste leitende, planende und vollziehende Behörde des Kantons.
 
-<sup>2</sup> Er führt die kantonale Verwaltung und beaufsichtigt gemäss Gesetz die Staatsanwaltschaft und die Gemeinden.[^39]
+<sup>2</sup> Er führt die kantonale Verwaltung und beaufsichtigt gemäss Gesetz die Staatsanwaltschaft und die Gemeinden.[^40]
 
-###### Art. 83 Sitzzahl, Vollamt, Wiederwahl[^40]
+###### Art. 83 Sitzzahl, Vollamt, Wiederwahl[^41]
 
-<sup>1</sup> Der Regierungsrat besteht aus fünf vollamtlichen Mitgliedern.[^41]
+<sup>1</sup> Der Regierungsrat besteht aus fünf vollamtlichen Mitgliedern.[^42]
 
-<sup>1bis</sup> Eine Wiederwahl ist dreimal möglich.[^42]
+<sup>1bis</sup> Eine Wiederwahl ist dreimal möglich.[^43]
 
-<sup>2</sup> …[^43]
+<sup>2</sup> …[^44]
 
 <sup>3</sup> Der Kantonsrat regelt die Besoldung und die berufliche Vorsorge.
 
@@ -707,13 +707,13 @@ Der Kantonsrat:
 
 <sup>2</sup> Er oder sie leitet, plant und koordiniert die Arbeit des Regierungsrates.
 
-<sup>3</sup> Die Wahl ins Landammannamt findet alle zwei Jahre statt. Nach Ablauf einer vollen Amtsdauer ist für eine Amtsdauer auszusetzen.[^44]
+<sup>3</sup> Die Wahl ins Landammannamt findet alle zwei Jahre statt. Nach Ablauf einer vollen Amtsdauer ist für eine Amtsdauer auszusetzen.[^45]
 
-###### Art. 85[^45]
+###### Art. 85[^46]
 
 ###### Art. 86 Zuständigkeiten <br>a. Planung und Koordination
 
-<sup>1</sup> Der Regierungsrat bestimmt unter Vorbehalt der Zuständigkeiten der Stimmberechtigten und des Kantonsrates die Ziele und Mittel des staatlichen Handelns.[^46]
+<sup>1</sup> Der Regierungsrat bestimmt unter Vorbehalt der Zuständigkeiten der Stimmberechtigten und des Kantonsrates die Ziele und Mittel des staatlichen Handelns.[^47]
 
 <sup>2</sup> Er plant und koordiniert die staatlichen Tätigkeiten. Er führt die mittelfristige Sach- und Terminplanung und erstellt zuhanden des Kantonsrates einen Finanzplan, einen Investitionsplan und weitere grundlegende Pläne.
 
@@ -721,15 +721,15 @@ Der Kantonsrat:
 
 <sup>1</sup> Der Regierungsrat entwirft zuhanden des Kantonsrates Erlasse und Beschlüsse.
 
-<sup>2</sup> …[^47]
+<sup>2</sup> …[^48]
 
 <sup>3</sup> Er erlässt im Rahmen der Verfassung und der Gesetzgebung Verordnungen.
 
 <sup>4</sup> Bei zeitlicher Dringlichkeit kann er, soweit dies zur Einführung übergeordneten Rechts nötig ist, Verordnungen erlassen; diese sind ohne Verzug ins ordentliche Recht überzuführen.
 
-<sup>5</sup> Zum Vollzug übergeordneten Rechts kann er die notwendigen Bestimmungen erlassen, soweit sich diese auf die Organisation und die Aufgaben der kantonalen Behörden beschränken.[^48]
+<sup>5</sup> Zum Vollzug übergeordneten Rechts kann er die notwendigen Bestimmungen erlassen, soweit sich diese auf die Organisation und die Aufgaben der kantonalen Behörden beschränken.[^49]
 
-###### Art. 87<sup>bis</sup>[^49] Aussenbeziehungen
+###### Art. 87<sup>bis</sup>[^50] Aussenbeziehungen
 
 <sup>1</sup> Der Regierungsrat gestaltet die Zusammenarbeit mit dem Bund, mit anderen Kantonen und mit dem Ausland und vertritt den Kanton nach aussen.
 
@@ -756,10 +756,10 @@ Der Kantonsrat:
 <sup>2</sup> Insbesondere obliegen ihm
 
 - a. die Verantwortung für die öffentliche Ordnung und Sicherheit;
-- b.[^50] …
+- b.[^51] …
 - c. die Abfassung von Vernehmlassungen zuhanden der Bundesbehörden;
 - d. der Entscheid über die Ergreifung oder die Unterstützung des Standesreferendums in dringlichen Fällen;
-- e.[^51] der Vollzug der Gesetzgebung sowie der rechtskräftigen Urteile;
+- e.[^52] der Vollzug der Gesetzgebung sowie der rechtskräftigen Urteile;
 - f. die Erteilung des Landrechts;
 - g. die Wahl der Angehörigen der kantonalen Verwaltung, soweit dafür keine andere Stelle zuständig ist;
 - h. die Erstellung eines jährlichen Rechenschaftsberichtes an den Kantonsrat.
@@ -796,15 +796,15 @@ Durch Gesetz, Verordnung oder Beschluss des Regierungsrates können ständige be
 
 Die Gerichtsbarkeit wird ausgeübt durch:
 
-- a.[^52] die Schlichtungsbehörden in Zivilsachen;
-- b.[^53] …
-- c.[^54] das Kantonsgericht zur Beurteilung von Zivil- und Strafsachen in erster Instanz;
-- d.[^55] das Obergericht als einzige oder Rechtsmittelinstanz in Zivil-, Straf- und Verwaltungssachen.
-- e [^56] …
+- a.[^53] die Schlichtungsbehörden in Zivilsachen;
+- b.[^54] …
+- c.[^55] das Kantonsgericht zur Beurteilung von Zivil- und Strafsachen in erster Instanz;
+- d.[^56] das Obergericht als einzige oder Rechtsmittelinstanz in Zivil-, Straf- und Verwaltungssachen.
+- e [^57] …
 
 <sup>2</sup> Das Gesetz regelt Organisation, Verfahren und Zuständigkeiten.
 
-<sup>3</sup> Der Kantonsrat regelt die Besoldung, die berufliche Vorsorge und die Entschädigungen der Mitglieder der Gerichte.[^57]
+<sup>3</sup> Der Kantonsrat regelt die Besoldung, die berufliche Vorsorge und die Entschädigungen der Mitglieder der Gerichte.[^58]
 
 ###### Art. 95 Begründungspflicht
 
@@ -862,6 +862,14 @@ Jede Ausgabe setzt eine Rechtsgrundlage, einen entsprechenden Kredit sowie einen
 <sup>1</sup> Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang ist durch das kantonale und das eidgenössische Recht bestimmt.
 
 <sup>2</sup> Alle kantonalen Organe wahren eine möglichst grosse Selbständigkeit der Gemeinden.
+
+###### Art. 101<sup>bis</sup>[^59] Bestandes- und Gebietsänderungen
+
+<sup>1</sup> Bestandes- und Gebietsänderungen benötigen die Zustimmung der Stimmberechtigten jeder betroffenen Gemeinde.
+
+<sup>2</sup> Der Kanton leistet administrative und finanzielle Unterstützung an Gemeinden, die sich zusammenschliessen wollen.
+
+<sup>3</sup> Das Gesetz regelt das Nähere.
 
 ###### Art. 102 Organisation
 
@@ -947,7 +955,7 @@ Eine Teilrevision kann eine einzelne Bestimmung oder mehrere sachlich zusammenh�
 
 <sup>1</sup> Der Kantonsrat prüft in Zeitabständen von jeweils 20 Jahren nach Inkrafttreten dieser Verfassung, ob eine Totalrevision an die Hand genommen werden soll.
 
-<sup>2</sup> Die Frage, ob eine Totalrevision durchzuführen sei, ist den Stimmberechtigten vorzulegen. Diese entscheiden ferner, ob der Kantonsrat oder ein Verfassungsrat die Revision vorbereiten soll.[^58]
+<sup>2</sup> Die Frage, ob eine Totalrevision durchzuführen sei, ist den Stimmberechtigten vorzulegen. Diese entscheiden ferner, ob der Kantonsrat oder ein Verfassungsrat die Revision vorbereiten soll.[^60]
 
 # 14. Schluss- und Übergangsbestimmungen
 
@@ -961,9 +969,9 @@ Eine Teilrevision kann eine einzelne Bestimmung oder mehrere sachlich zusammenh�
 
 In den Gemeinden, in denen die kirchlichen Gebäulichkeiten im Eigentum der Einwohnergemeinde stehen, ist innert einer Frist von fünf Jahren seit Inkrafttreten dieser Verfassung eine Sicherung der bisherigen Mitbenutzungsrechte sowie eine Vereinbarung über Benutzung und Unterhalt zu treffen.
 
-###### Art. 117[^59]
+###### Art. 117[^61]
 
-###### Art. 117<sup>bis</sup>[^60]
+###### Art. 117<sup>bis</sup>[^62]
 
 ###### Art. 117<sup>ter</sup> Amtsdauer
 
@@ -1143,6 +1151,7 @@ Garantien
 **Gemeinden** 2, 100–107
 
 - – Arten 100
+- – Bestandes- und Gebietsänderungen 101<sup>bis</sup>
 - – Bürgergemeinden 115
 - – Bürgerrecht 3
 - – Finanzausgleich 104
@@ -1585,63 +1594,65 @@ Zuständigkeiten
 
 **Zweckverbände** 103
 
-[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
-[^2]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
-[^3]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 28. Sept. 1997. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 2, 1998 3945).
-[^4]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
-[^5]: Aufgehoben in der Volksabstimmung vom 21. Mai 2000, mit Wirkung seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
+[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
+[^2]: Angenommen in der Volksabstimmung vom 26. Nov. 2023, in Kraft seit 26. Nov. 2023. Gewährleistungsbeschluss vom 17. März 2025 (BBl 2025 966 Art. 5; 2024 2852).
+[^3]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
+[^4]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 28. Sept. 1997. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 2, 1998 3945).
+[^5]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
 [^6]: Aufgehoben in der Volksabstimmung vom 21. Mai 2000, mit Wirkung seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
-[^7]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
+[^7]: Aufgehoben in der Volksabstimmung vom 21. Mai 2000, mit Wirkung seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
 [^8]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
-[^9]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
-[^10]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
-[^11]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^9]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
+[^10]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
+[^11]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
 [^12]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^13]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^14]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^15]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
+[^15]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^16]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
 [^17]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
-[^18]: Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 27. Sept. 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 6 2514).
-[^19]: Aufgehoben in der Volksabstimmung vom 18. Mai 2014, mit Wirkung seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^20]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^18]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
+[^19]: Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 27. Sept. 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 6 2514).
+[^20]: Aufgehoben in der Volksabstimmung vom 18. Mai 2014, mit Wirkung seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^21]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^22]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^23]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^24]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
+[^24]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^25]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
 [^26]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
 [^27]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
-[^28]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^28]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
 [^29]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^30]: SR 101
-[^31]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
-[^32]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^30]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^31]: SR 101
+[^32]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 4, 2000 5255).
 [^33]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^34]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^35]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^36]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^37]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^38]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^39]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
-[^40]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^39]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^40]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
 [^41]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^42]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^43]: Aufgehoben in der Volksabstimmung vom 18. Mai 2014, mit Wirkung seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^44]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^45]: Aufgehoben in der Volksabstimmung vom 27. Sept. 1998, mit Wirkung seit 27. Sept. 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 6 2514).
-[^46]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 28. Sept. 1997. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 2, 1998 3945).
-[^47]: Aufgehoben in der Volksabstimmung vom 18. Mai 2014, mit Wirkung seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^48]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^43]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^44]: Aufgehoben in der Volksabstimmung vom 18. Mai 2014, mit Wirkung seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^45]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^46]: Aufgehoben in der Volksabstimmung vom 27. Sept. 1998, mit Wirkung seit 27. Sept. 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 6 2514).
+[^47]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 28. Sept. 1997. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 2, 1998 3945).
+[^48]: Aufgehoben in der Volksabstimmung vom 18. Mai 2014, mit Wirkung seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
 [^49]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^50]: Aufgehoben in der Volksabstimmung vom 18. Mai 2014, mit Wirkung seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^51]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
-[^52]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
-[^53]: Aufgehoben in der Volksabstimmung vom 13. Juni 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
-[^54]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
+[^50]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^51]: Aufgehoben in der Volksabstimmung vom 18. Mai 2014, mit Wirkung seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^52]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juni 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 6, 2014 9091).
+[^53]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
+[^54]: Aufgehoben in der Volksabstimmung vom 13. Juni 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
 [^55]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
-[^56]: Aufgehoben in der Volksabstimmung vom 13. Juni 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
-[^57]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
-[^58]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 28. Sept. 1997. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 2, 1998 3945).
-[^59]: Aufgehoben in der Volksabstimmung vom 27. Sept. 1998, mit Wirkung seit 27. Sept. 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 6 2514).
-[^60]: Angenommen in der Volksabstimmung vom 27. April 1997. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 2, 1998 3945). Aufgehoben in der Volksabstimmung vom 27. Sept. 1998, mit Wirkung seit 27. Sept. 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 6 2514).
+[^56]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
+[^57]: Aufgehoben in der Volksabstimmung vom 13. Juni 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
+[^58]: Angenommen in der Volksabstimmung vom 13. Juni 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 6 4467).
+[^59]: Angenommen in der Volksabstimmung vom 26. Nov. 2023, in Kraft seit 26. Nov. 2023. Gewährleistungsbeschluss vom 17. März 2025 (BBl 2025 966 Art. 5; 2024 2852).
+[^60]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 28. Sept. 1997. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 2, 1998 3945).
+[^61]: Aufgehoben in der Volksabstimmung vom 27. Sept. 1998, mit Wirkung seit 27. Sept. 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 6 2514).
+[^62]: Angenommen in der Volksabstimmung vom 27. April 1997. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 2, 1998 3945). Aufgehoben in der Volksabstimmung vom 27. Sept. 1998, mit Wirkung seit 27. Sept. 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 6 2514).
