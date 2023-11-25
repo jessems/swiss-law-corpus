@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "111.1"
 title: "Verfassung des Kantons Appenzell A.Rh."
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/191396/de"
+version: "2023-11-26"
+source: "https://www.lexfind.ch/tolv/244399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2368"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Appenzell A.Rh.
-vom 30. April 1995 (Stand 1. Juni 2015)
+vom 30. April 1995 (Stand 26. November 2023)
 
 Von der Landsgemeinde erlassen am 30. April 1995
 Im Vertrauen auf Gott wollen wir, Frauen und Männer von Appenzell Ausserrhoden, die Schöpfung in ihrer Vielfalt achten.
@@ -46,10 +46,7 @@ Kantonsgebiet
 
 1
 
-Der Kanton Appenzell Ausserrhoden besteht aus den Gemeinden Urnäsch,
-Herisau, Schwellbrunn, Hundwil, Stein, Schönengrund, Waldstatt, Teufen,
-Bühler, Gais, Speicher, Trogen, Rehetobel, Wald, Grub, Heiden, Wolfhalden,
-Lutzenberg, Walzenhausen und Reute.
+Der Kanton Appenzell Ausserrhoden gliedert sich in Gemeinden. Das Gesetz regelt Bestand und Gebiet der Gemeinden. *
 Art. 3
 1
 
@@ -334,8 +331,7 @@ Die Grundrechte sind in der gesamten Rechtsordnung wirksam.
 
 2
 
-Sie gelten auch für Ausländerinnen und Ausländer, sofern das Bundesrecht
-nichts anderes vorsieht.
+Sie gelten auch für Ausländerinnen und Ausländer, sofern das Bundesrecht nichts anderes vorsieht.
 3
 
 Urteilsfähige Unmündige können diejenigen Grundrechte, die ihnen um ihrer Persönlichkeit willen zustehen, selbständig geltend machen.
@@ -865,7 +861,8 @@ c) Einheitsinitiative
 
 1
 
-Soweit mit einer Initiative nicht die Totalrevision oder ausdrücklich eine Teilrevision der Verfassung verlangt wird, entscheidet der Kantonsrat, ob die
+Soweit mit einer Initiative nicht die Totalrevision oder ausdrücklich eine
+Teilrevision der Verfassung verlangt wird, entscheidet der Kantonsrat, ob die
 Vorlage auf Verfassungs- oder Gesetzesstufe auszuarbeiten ist.
 Art. 54
 1
@@ -1017,8 +1014,7 @@ ab. *
 Art. 61bis * Rechtsstaatliche Grundsätze
 1
 
-Wer öffentliche Aufgaben wahrnimmt, ist an Verfassung und Gesetz gebunden. Er handelt im öffentlichen Interesse nach Treu und Glauben, willkürfrei
-und nach dem Grundsatz der Verhältnismässigkeit.
+Wer öffentliche Aufgaben wahrnimmt, ist an Verfassung und Gesetz gebunden. Er handelt im öffentlichen Interesse nach Treu und Glauben, willkürfrei und nach dem Grundsatz der Verhältnismässigkeit.
 2
 
 Kantonale Erlasse, die übergeordnetem Recht widersprechen, dürfen vom
@@ -1073,8 +1069,7 @@ Ausstand
 
 1
 
-Mitglieder von Behörden und Angehörige der kantonalen Verwaltung haben
-bei Geschäften, die sie betreffen, in den Ausstand zu treten.
+Mitglieder von Behörden und Angehörige der kantonalen Verwaltung haben bei Geschäften, die sie betreffen, in den Ausstand zu treten.
 2
 
 Das Nähere bestimmt das Gesetz.
@@ -1166,7 +1161,8 @@ Verantwortlichkeit
 1
 
 Der Kanton und die anderen Körperschaften, die öffentliche Aufgaben
-wahrnehmen, haften für den Schaden, den ihre Organe bei der Ausübung ihrer hoheitlichen Tätigkeit widerrechtlich verursachen.
+wahrnehmen, haften für den Schaden, den ihre Organe bei der Ausübung
+ihrer hoheitlichen Tätigkeit widerrechtlich verursachen.
 2
 
 Sie haften auch für Schäden, die ihre Organe rechtmässig verursacht haben, wenn Einzelne davon schwer betroffen sind und ihnen nicht zugemutet
@@ -1441,9 +1437,9 @@ Sitzzahl, Vollamt, Wiederwahl *
 
 Der Regierungsrat besteht aus fünf vollamtlichen Mitgliedern. *
 
-1bis
+1bis)
 
-) Eine Wiederwahl ist dreimal möglich. *
+Eine Wiederwahl ist dreimal möglich. *
 
 2
 
@@ -1549,11 +1545,11 @@ a)
 b)
 c)
 
-gebundene Ausgaben und Änderungen im Finanzvermögen ohne Beschränkung;
+gebundene Ausgaben und Änderungen im Finanzvermögen ohne
+Beschränkung;
 über neue einmalige Ausgaben bis zum Betrag von 1 % einer
 Steuereinheit;
-über neue wiederkehrende Ausgaben bis zum Betrag von 0,5 % einer
-Steuereinheit.
+über neue wiederkehrende Ausgaben bis zum Betrag von 0,5 % einer Steuereinheit.
 
 Art. 89
 
@@ -1637,8 +1633,9 @@ Das Gesetz regelt die Grundzüge der Verwaltungsorganisation und das
 Verwaltungsverfahren.
 3
 
-Stabs-, Koordinations- und Verbindungsstelle des Regierungsrates und des
-Kantonsrates ist die Kantonskanzlei, die vom Ratschreiber oder von der Ratschreiberin geleitet wird.
+Stabs-, Koordinations- und Verbindungsstelle des Regierungsrates und
+des Kantonsrates ist die Kantonskanzlei, die vom Ratschreiber oder von der
+Ratschreiberin geleitet wird.
 8.4 Die Gerichte
 Art. 94
 1
@@ -1786,6 +1783,24 @@ kantonale und das eidgenössische Recht bestimmt.
 
 Alle kantonalen Organe wahren eine möglichst grosse Selbständigkeit der
 Gemeinden.
+Art. 101bis *Bestandes und Gebietsänderungen
+1
+
+Bestandes- und Gebietsänderungen benötigen die Zustimmung der Stimmberechtigten jeder betroffenen Gemeinde.
+
+27
+
+111.1
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+Der Kanton leistet administrative und finanzielle Unterstützung an Gemeinden, die sich zusammenschliessen wollen.
+3
+
+Das Gesetz regelt das Nähere.
+
 Art. 102
 
 Organisation
@@ -1794,13 +1809,6 @@ Organisation
 
 Die Gemeinden legen ihre Organisation im Rahmen von Verfassung und
 Gesetz in einer Gemeindeordnung fest.
-
-27
-
-111.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die Gemeindeordnung unterliegt der Volksabstimmung und bedarf zu ihrer
@@ -1823,8 +1831,8 @@ Sie können mit Zustimmung des Regierungsrates Zweckverbände gründen
 oder sich zu anderen Organisationen zusammenschliessen.
 3
 
-Ist eine Aufgabe anders nicht zu erfüllen, kann der Regierungsrat zwei oder
-mehrere Gemeinden zur Zusammenarbeit verpflichten.
+Ist eine Aufgabe anders nicht zu erfüllen, kann der Regierungsrat zwei
+oder mehrere Gemeinden zur Zusammenarbeit verpflichten.
 Art. 104
 
 Finanzausgleich
@@ -1844,7 +1852,14 @@ Das Stimmrecht in der Gemeinde steht allen Personen zu, die in kantonalen Angele
 Die Gemeinden können das Stimmrecht ausserdem Ausländerinnen und
 Ausländern erteilen, die seit zehn Jahren in der Schweiz und davon seit fünf
 Jahren im Kanton wohnen und ein entsprechendes Begehren stellen.
+
+28
+
+Ausserrhodische Gesetzessammlung
+
 Art. 106
+
+111.1
 
 Initiativrecht
 
@@ -1864,13 +1879,7 @@ nur als allgemeine Anregung zulässig.
 
 Die Artikel 51 Abs. 1, 52, 54 und 55 gelten im übrigen sinngemäss.
 
-28
-
-Ausserrhodische Gesetzessammlung
-
 Art. 107
-
-111.1
 
 Gemeindegesetz
 
@@ -1907,7 +1916,12 @@ Die kirchlichen Körperschaften regeln ihre inneren Angelegenheiten selbständig
 
 Beschlüsse und Verfügungen kirchlicher Organe können nicht an staatliche
 Stellen weitergezogen werden.
+29
+
+111.1
 Art. 110
+
+Ausserrhodische Gesetzessammlung
 
 b) Zugehörigkeit
 
@@ -1916,13 +1930,6 @@ b) Zugehörigkeit
 Die Zugehörigkeit zu einer Kirche regelt sich nach deren Verfassung. Das
 Recht, durch schriftliche Erklärung aus einer Kirche auszutreten, ist
 gewährleistet.
-
-29
-
-111.1
-
-Ausserrhodische Gesetzessammlung
-
 12.2 Andere Religionsgemeinschaften
 
 (12.2.)
@@ -2337,6 +2344,8 @@ Beschluss
 18.05.2014
 18.05.2014
 18.05.2014
+26.11.2023
+26.11.2023
 
 34
 
@@ -2383,6 +2392,8 @@ Inkrafttreten
 01.06.2015
 01.06.2015
 01.06.2015
+26.11.2023
+26.11.2023
 
 Element
 Art. 94 Abs. 1, c)
@@ -2425,6 +2436,8 @@ Art. 87 Abs. 5
 Art. 87bis
 Art. 89 Abs. 2, b)
 Art. 89 Abs. 2, e)
+Art. 2 Abs. 1
+Art. 101bis
 
 Änderung
 geändert
@@ -2467,6 +2480,8 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
+geändert
+eingefügt
 
 Lf. Nr. / Abl.
 1165 / 2010, S. 522
@@ -2509,6 +2524,8 @@ Lf. Nr. / Abl.
 1268 / 2014, S. 231
 1268 / 2014, S. 231
 1268 / 2014, S. 231
+1494 / 01.12.2023
+1494 / 01.12.2023
 
 Ausserrhodische Gesetzessammlung
 
@@ -2516,6 +2533,7 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 2 Abs. 1
 Art. 56 Abs. 1
 Art. 56 Abs. 1
 Titel 7.
@@ -2564,9 +2582,9 @@ Art. 74 Abs. 2
 Art. 74 Abs. 3
 Art. 74 Abs. 3
 Art. 74 Abs. 3
-Art. 74bis
 
 Beschluss
+26.11.2023
 28.09.1997
 21.05.2000
 28.09.1997
@@ -2614,10 +2632,10 @@ Beschluss
 18.05.2014
 28.09.1997
 21.05.2000
-18.05.2014
 18.05.2014
 
 Inkrafttreten
+26.11.2023
 28.09.1997
 01.06.2000
 28.09.1997
@@ -2665,10 +2683,10 @@ Inkrafttreten
 01.06.2015
 28.09.1997
 01.06.2000
-01.06.2015
 01.06.2015
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -2717,9 +2735,9 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
 
 Lf. Nr. / Abl.
+1494 / 01.12.2023
 665 / 1997, S. 779
 729 / 2000, S. 192
 665 / 1997, S. 779
@@ -2767,13 +2785,13 @@ Lf. Nr. / Abl.
 1268 / 2014, S. 231
 665 / 1997, S. 779
 729 / 2000, S. 192
-1268 / 2014, S. 231
 1268 / 2014, S. 231
 
 35
 
 111.1
 Element
+Art. 74bis
 Art. 77 Abs. 1, e)
 Art. 77 Abs. 1bis
 Art. 78
@@ -2804,6 +2822,7 @@ Art. 94 Abs. 1, c)
 Art. 94 Abs. 1, d)
 Art. 94 Abs. 1, e)
 Art. 94 Abs. 3
+Art. 101bis
 Art. 114 Abs. 2
 Art. 117
 Art. 117bis
@@ -2820,6 +2839,7 @@ Anhang 1
 Ausserrhodische Gesetzessammlung
 
 Beschluss
+18.05.2014
 21.05.2000
 18.05.2014
 18.05.2014
@@ -2850,6 +2870,7 @@ Beschluss
 13.06.2010
 13.06.2010
 13.06.2010
+26.11.2023
 28.09.1997
 27.09.1998
 27.04.1997
@@ -2862,6 +2883,7 @@ Beschluss
 13.06.2010
 
 Inkrafttreten
+01.06.2015
 01.06.2000
 01.06.2015
 01.06.2015
@@ -2892,6 +2914,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+26.11.2023
 28.09.1997
 01.11.1998
 27.04.1997
@@ -2906,12 +2929,13 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
 eingefügt
 Titel geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+Titel geändert
 Titel geändert
 eingefügt
 geändert
@@ -2933,6 +2957,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -2946,6 +2971,7 @@ Inhalt geändert
 Inhalt geändert
 
 Lf. Nr. / Abl.
+1268 / 2014, S. 231
 729 / 2000, S. 192
 1268 / 2014, S. 231
 1268 / 2014, S. 231
@@ -2976,6 +3002,7 @@ Lf. Nr. / Abl.
 1165 / 2010, S. 522
 1165 / 2010, S. 522
 1165 / 2010, S. 522
+1494 / 01.12.2023
 665 / 1997, S. 779
 695 / 1998, S. 675
 640 / 1997, S. 140
