@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordonnance du 17 octobre 2018 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2023-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20230803/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20230803-fr-xml-2.xml"
+version: "2023-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20231128/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20231128-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Myanmar
 
-du 17 octobre 2018 (État le 3 août 2023)
+du 17 octobre 2018 (État le 28 novembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -275,6 +275,6 @@ Les ch. 1 à 3 ne s’appliquent pas:
 [^9]: RO 2006 2759; 2008 4549; 2012 2885
 [^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^11]: [RO 2006 2759; 2008 4549; 2012 2885]
-[^12]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/439 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^12]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/692 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^13]: RS 514.511
 [^14]: RS 946.202.1 L’annexe 3 de l’OCB peut être consultée sur www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
