@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordinanza del 28 marzo 2018 che istituisce provvedimenti nei confronti del Venezuela"
 lang: "it"
-version: "2023-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20230124/it/xml/fedlex-data-admin-ch-eli-cc-2018-191-20230124-it-xml-2.xml"
+version: "2023-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20231128/it/xml/fedlex-data-admin-ch-eli-cc-2018-191-20231128-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>del Venezuela
 
-del 28 marzo 2018 (Stato 24 gennaio 2023)
+del 28 marzo 2018 (Stato 28 novembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -244,6 +244,6 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
 [^3]: RS 946.202.1
 [^4]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^5]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/27 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^5]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/693 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^6]: RS 514.511
 [^7]: RS 946.202.1

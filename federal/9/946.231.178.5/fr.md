@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordonnance du 28 mars 2018 instituant des mesures à l'encontre du Venezuela"
 lang: "fr"
-version: "2023-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20230124/fr/xml/fedlex-data-admin-ch-eli-cc-2018-191-20230124-fr-xml-2.xml"
+version: "2023-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20231128/fr/xml/fedlex-data-admin-ch-eli-cc-2018-191-20231128-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Venezuela
 
-du 28 mars 2018 (État le 24 janvier 2023)
+du 28 mars 2018 (État le 28 novembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -241,6 +241,6 @@ Les ch. 1 à 3 ne s’appliquent pas:
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
 [^3]: RS 946.202.1
 [^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^5]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/27 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^5]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/693 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^6]: RS 514.511
 [^7]: RS 946.202.1
