@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2011-203-20230601-de-xml-2.xml"
+version: "2023-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20231128/de/xml/fedlex-data-admin-ch-eli-cc-2011-203-20231128-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Libyen
 
-vom 30. März 2011 (Stand am 1. Juni 2023)
+vom 30. März 2011 (Stand am 28. November 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -276,7 +276,7 @@ Anhang 5
 [^21]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
 [^22]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/ > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
 [^23]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
-[^24]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/24 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^24]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/691 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^25]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/ > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
 [^26]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
-[^27]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/24 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^27]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/691 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
