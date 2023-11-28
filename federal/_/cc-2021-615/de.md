@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Verordnung des BLV vom 15. Oktober 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union sowie Nordirland"
 lang: "de"
-version: "2023-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230825/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230825-de-xml-3.xml"
+version: "2023-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20231129/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20231129-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung <br>der Einschleppung der Aviären Influenza aus bestimmten <br>Mitgliedstaaten der Europäischen Union<sup>[^1]</sup>
 
-vom 15. Oktober 2021 (Stand am 25. August 2023)
+vom 15. Oktober 2021 (Stand am 29. November 2023)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -56,7 +56,7 @@ Diese Verordnung tritt am 19. Oktober 2021 in Kraft.
 
 Anhang
 
-(Art. 1, 2 Abs. 1 sowie Art. 3–5)
+(Art. 1, 2 Abs. 1 und Art. 3–5)
 
 # Betroffene Gebiete und Sperrzonen
 
@@ -64,27 +64,23 @@ Anhang
 
 Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Sperrzonen werden in folgendem Durchführungsbeschluss festgelegt:
 
-| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
+| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
 |---|---|
-| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20.4.2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2023/1604, ABl. L 197 vom 7.8.2023, S. 9 |
+| Durchführungsbeschluss (EU) 2023/2447 | Durchführungsbeschluss (EU) 2023/2447 der Kommission vom 24. Oktober 2023 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L vom 30.10.2023; zuletzt geändert durch Durchführungsbeschluss (EU) 2023/2578, ABl. L vom 20.11.2023 |
 
 ## 2 Betroffene Mitgliedstaaten der EU
 
 In folgenden Mitgliedstaaten der EU bestehen Sperrzonen:
 
+Bulgarien
+
 Dänemark
-
-Deutschland
-
-Frankreich
-
-Italien
-
-Niederlande
 
 Polen
 
-Schweden
+Rumänien
+
+Ungarn
 
 [^1]: Fassung gemäss Ziff. I der V des BLV vom 23. Jan. 2023, in Kraft seit 25. Jan. 2023 (AS 2023 22).
 [^2]: SR 916.40

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordonnance de l’OSAV du 15 octobre 2021 instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord"
 lang: "fr"
-version: "2023-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230825/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230825-fr-xml-3.xml"
+version: "2023-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20231129/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20231129-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir l’introduction<br>de l’influenza aviaire présente dans certains États membres <br>de l’Union européenne<sup>[^1]</sup>
 
-du 15 octobre 2021 (État le 25 août 2023)
+du 15 octobre 2021 (État le 29 novembre 2023)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -64,27 +64,23 @@ Annexe
 
 Les États membres de l’UE concernés ainsi que leurs zones réglementées sont inscrits dans la décision d’exécution suivante:
 
-| Acte législatif de l’UE | Titre et date de publication du texte législatif et dates de publication <br>des actes modificateurs |
+| Acte législatif de l’UE | Titre et date de publication du texte législatif et dates de publication des actes modificateurs |
 |---|---|
-| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2023/1604, JO L 197 du 7.8.2023, p. 9 |
+| Décision d’exécution (UE) 2023/2447 | Décision d’exécution (UE) 2023/2447 de la Commission du 24 octobre 2023 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L du 30.10.2023; modifiée en dernier lieu par la décision d’exécution (UE) 2023/2578, JO L du 20.11.2023 |
 
 ## 2 États membres de l’UE
 
 Des zones réglementées ont été délimitées dans les États membres de l’UE suivants:
 
-Allemagne
+Bulgarie
 
 Danemark
 
-France
-
-Italie
-
-Pays-Bas
+Hongrie
 
 Pologne
 
-Suède
+Roumanie
 
 [^1]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 janv. 2023, en vigueur depuis le 25 janv. 2023 (RO 2023 22).
 [^2]: RS 916.40
