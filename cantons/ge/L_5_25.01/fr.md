@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2022-01-19"
-source: "https://www.lexfind.ch/tolv/218902/fr"
+version: "2023-11-29"
+source: "https://www.lexfind.ch/tolv/232946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 19 janvier 2022
+Dernières modifications au 29 novembre 2023
 
 Règlement d’application de la loi
 sur le ramonage et les contrôles
@@ -57,8 +57,8 @@ f) le président du syndicat des ouvriers ramoneurs;
 g) un membre de la commission technique de l’Association professionnelle des gérants et courtiers en
 immeubles;
 h) le président du rassemblement en faveur d’une politique sociale du logement;
-i) un représentant d’associations de techniciens en chauffage et en climatisation; (12)
-j) un représentant de l’Association genevoise des entreprises de chauffage et de ventilation.(13)
+i) un représentant d’associations de techniciens en chauffage et en climatisation;(12)
+j) un représentant de l’Association genevoise des entreprises de chauffage et de ventilation. (13)
 2 La présidence de la commission est assurée de droit par le directeur général de l'office cantonal de la
 protection de la population et des affaires militaires.(21)
 3 La commission est convoquée par son président lorsque les circonstances le justifient, mais au moins une fois
@@ -73,7 +73,7 @@ Chapitre II
 Concession et arrondissements
 Source SILGENEVE PUBLIC, 1
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 
 Art. 3(19) Requête
 1 Le candidat doit, pour obtenir une concession, adresser au département chargé de la sécurité civile une
@@ -127,7 +127,7 @@ Travaux exécutés par le maître ramoneur officiel
 
 Art. 10
 Obligations du maître ramoneur officiel
-Le maître ramoneur officiel doit, dans les limites de sa concession :
+La ou le maître ramoneur officiel doit, dans les limites de sa concession :(26)
 a) procéder aux ramonages obligatoires;
 b) procéder aux contrôles spécifiques;
 c) vérifier les cheminées et les chaufferies avant leur mise en service;
@@ -136,11 +136,11 @@ leurs caractéristiques principales;(23)
 e) transmettre et synchroniser de manière informatisée les informations requises par l'Etat; (23)
 Source SILGENEVE PUBLIC, 2
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 f) donner suite à toute requête d’un intéressé ou d’un service public;(23)
 g) annoncer son passage aux intéressés 48 heures à l’avance au moins; (23)
-h) inscrire au fur et à mesure, dans un carnet à souche, les travaux effectués en précisant leur nature, leur
-date et le prix détaillé et remettre le bulletin détachable aux intéressés;(23)
+h) délivrer aux intéressés un bulletin détaillant la nature, la date et le prix détaillé des travaux effectués, en
+format papier ou électronique;(26)
 i) donner les renseignements nécessaires relatifs à leur profession et tenir à la disposition des intéressés la
 loi sur le ramonage et les contrôles spécifiques des émanations de fumées, du 17 décembre 1981, et le
 présent règlement;(23)
@@ -201,7 +201,7 @@ Champ d’application
 Doivent être ramonées les installations suivantes :
 Source SILGENEVE PUBLIC, 3
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 a) les cheminées et autres conduits de fumée en maçonnerie ainsi que les tuyaux métalliques surmontant les
 souches;
 b) les appareils producteurs de chaleur, alimentés en combustible solide, liquide ou gazeux et leurs tuyaux
@@ -269,7 +269,7 @@ Art. 22(12) Fréquence
 1 La fréquence minimale pour ces installations est la suivante :
 Source SILGENEVE PUBLIC, 4
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 Fréquences annuelles
 minimales de ramonage
 
@@ -329,8 +329,8 @@ e) équipements de traitement de produits pétroliers (raffineries, notamment).
 Art. 26
 Fréquence
 1 La fréquence, les limites de ramonage et les tarifs sont fixés d'un commun accord entre l'exploitant, le
-département chargé de la sécurité civile et le maître ramoneur officiel.(19)
-2 A défaut d'entente entre les intéressés, le département chargé de la sécurité civile statue. (19)
+département chargé de la sécurité civile et le maître ramoneur officiel. (19)
+2 A défaut d'entente entre les intéressés, le département chargé de la sécurité civile statue.(19)
 3 La commission consultative en matière de ramonage peut être consultée.
 
 § 6 Conduits d’évacuation
@@ -340,7 +340,7 @@ Les conduits d’évacuation sont les cheminées, les traînasses et les tuyaux 
 Art. 28(12) Fréquence
 Source SILGENEVE PUBLIC, 5
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 1 Pour les catégories d’installations figurant aux § 1, 3, 4, 5, les conduits d’évacuation doivent être ramonés aux
 
 mêmes fréquences que ces installations.
@@ -376,10 +376,10 @@ Autorisation
 2 L'autorisation doit être demandée au département chargé de la sécurité civile au moins 48 heures avant
 l'exécution des travaux.(19)
 3 Elle est établie en 3 exemplaires, à charge par le requérant d’en transmettre 1 exemplaire au service du feu,
-1 auprès d’un poste de la police cantonale chargé du secteur, au plus tard 24 heures avant le brûlage.(25)
+1 auprès d’un poste de la police cantonale chargé du secteur, au plus tard 24 heures avant le brûlage. (25)
 Mesures de précaution
 4 Avant de procéder à un brûlage, l’entreprise chargée du travail doit placer un fanion rouge, bien visible, audessus de la porte d’entrée de l’immeuble.(25)
-5 Pendant et après le brûlage, elle doit exercer la surveillance nécessaire pour prévenir tout risque d’incendie.(25)
+5 Pendant et après le brûlage, elle doit exercer la surveillance nécessaire pour prévenir tout risque d’incendie. (25)
 
 Chapitre V
 
@@ -419,7 +419,7 @@ Art. 55(19) Remise en état de l’installation
 1985, le maître ramoneur officiel en informe les intéressés et le département chargé de l'environnement.
 Source SILGENEVE PUBLIC, 6
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 2 Les intéressés disposent d'un délai de 30 jours pour faire procéder au réglage de leur installation par une
 
 entreprise spécialisée, reconnue par le département chargé de l'environnement et dont les employés ont suivi
@@ -431,7 +431,7 @@ spécialisée ou par le maître ramoneur officiel.
 par le règlement sur la protection de l'air, du 22 février 2012.
 Art. 56(5) Contrôle des appareils
 1 Les appareils destinés aux contrôles spécifiques doivent être contrôlés une fois par année par un laboratoire
-agréé par l’Office fédéral de métrologie et d’accréditation. (12)
+agréé par l’Office fédéral de métrologie et d’accréditation.(12)
 2 Une copie du procès-verbal du laboratoire est remise par l'entreprise intéressée au département chargé de
 l'environnement avant le 30 septembre de chaque année.(19)
 3 Les frais sont à la charge des maîtres ramoneurs et entreprises spécialisées.
@@ -498,7 +498,7 @@ e) Cheminée pour centrales thermiques industrielles
 de gré à gré
 Source SILGENEVE PUBLIC, 7
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 (art. 24)
 
 f) Cheminée pour installations spéciales
@@ -585,7 +585,7 @@ t) Tarif unitaire
 pénétration dans la chaudière
 Source SILGENEVE PUBLIC, 8
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 u) Turbulateurs de la chaudière, par mètre ou fraction de
 mètre
 1° Chicane de carneau par mètre ou fraction de
@@ -658,12 +658,12 @@ l'heure
 14,80 fr.
 1,20 fr.
 
-55 fr.
+66 fr.(26)
 33 fr.
 17 fr.
 27 fr.
 
-60 fr.
+72 fr.(26)
 39 fr.
 17 fr.
 27 fr.
@@ -682,7 +682,7 @@ en régie
 90 fr.
 Source SILGENEVE PUBLIC, 9
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 2° Contrôle de la nécessité de ramoner une
 chaudière ou une cheminée
 3° Travaux non tarifés
@@ -783,7 +783,7 @@ vigueur
 
 Source SILGENEVE PUBLIC, 10
 
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des ...
 6. n.t. : 2°cons., 2/1d, 3, 30B, 30D, 31,
 55/1, 55/4, 56/2, 58/24°, 58/27°, 58A/1;
 a. : 30E, 32-54
@@ -830,6 +830,7 @@ a. : 29/3 (d. : 29/4-6 >> 29/3-5), 30B,
 30C, section 2 du chap. V (d. : sections
 3-4 du chap. V >> sections 2-3 du chap.
 V), 30D
+26. n.t. : 10 phr. 1, 10/h, 58/w 1°, 58/x 1°
 
 13.12.1993
 
@@ -892,5 +893,9 @@ V), 30D
 
 01.07.2016
 19.01.2022
+
+22.11.2023
+
+29.11.2023
 
 Source SILGENEVE PUBLIC, 11
