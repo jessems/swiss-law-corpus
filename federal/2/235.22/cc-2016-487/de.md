@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Verordnung vom 17. August 2016 über das Informationssystem E-VERA (Verordnung E-VERA, VEVERA)"
 short: "VEVERA"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20230901-de-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20231201/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20231201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über das Informationssystem E-VERA
 
 (Verordnung E-VERA, VEVERA)
 
-vom 17. August 2016 (Stand am 1. September 2023)
+vom 17. August 2016 (Stand am 1. Dezember 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 2000[^1] <br>über die Bearbeitung von Personendaten im Eidgenössischen Departement <br>für auswärtige Angelegenheiten <br>und Artikel 63 Absatz 2 des Auslandschweizergesetzes vom 26. September 2014[^2],
+gestützt auf Artikel 29 Absatz 1 Buchstabe a des Bundesgesetzes vom 18. Dezember 2020[^1] über die Bearbeitung von Personendaten durch das Eidgenössische Departement für auswärtige Angelegenheiten <br>und Artikel 63 Absatz 2 des Auslandschweizergesetzes vom 26. September 2014[^2] (ASG),[^3]
 
 verordnet:
 
@@ -39,7 +39,7 @@ Das E-VERA dient dem EDA zur Erfüllung der konsularischen Aufgaben durch die sc
 - c. die Verwaltung und den Versand von Publikationen;
 - d. die Erstellung von Auswertungen und Statistiken;
 - e die Bewältigung von Krisen und Katastrophen;
-- f. die Unterstützung der Schweizerischen Ausgleichskasse (SAK) im Rahmen der freiwilligen Versicherung nach Artikel 2 des Bundesgesetzes vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung (AHVG) und Artikel 3 der Verordnung vom 26. Mai 1961[^4] über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung.
+- f. die Unterstützung der Schweizerischen Ausgleichskasse (SAK) im Rahmen der freiwilligen Versicherung nach Artikel 2 des Bundesgesetzes vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung (AHVG) und Artikel 3 der Verordnung vom 26. Mai 1961[^5] über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung.
 
 ###### Art. 3 Verantwortung
 
@@ -69,7 +69,11 @@ Im E-VERA werden die Daten folgender Personen bearbeitet:
 
 <sup>1</sup> Sämtliche Daten des E-VERA werden von den Vertretungen erfasst. Das System teilt jeder Person automatisch eine Nummer zu.
 
-<sup>2</sup> Die im E-VERA erfassten AHV-Nummern werden nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^5] über die Alters- und Hinterlassenenversicherung verifiziert und gegebenenfalls berichtigt. Personen ohne AHV-Nummer weist die Zentrale Ausgleichsstelle (ZAS) die AHV-Nummer zu.[^6]
+<sup>1bis</sup> Die Schweizer Einwohnergemeinden können dem E-VERA den Wegzug ins Ausland (Art. 12 Abs. 4 ASG) oder den Zuzug in die Schweiz (Art. 13 Abs. 3 ASG) von Personen nach Artikel 5 Buchstaben a–d elektronisch melden. Die Daten über den Zuzug in die Schweiz werden in das E-VERA übernommen.[^6]
+
+<sup>1ter</sup> Das E-VERA überprüft, ob die im E-VERA erfassten Daten zur Identität mit den im Personenstandsregister (Art. 39 des Zivilgesetzbuchs[^7]) erfassten Daten übereinstimmen. Im E-VERA falsch erfasste Daten werden im E-VERA berichtigt und fehlende Daten ergänzt.[^8]
+
+<sup>2</sup> Die im E-VERA erfassten AHV-Nummern werden nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^9] über die Alters- und Hinterlassenenversicherung verifiziert und gegebenenfalls berichtigt. Personen ohne AHV-Nummer weist die Zentrale Ausgleichsstelle (ZAS) die AHV-Nummer zu.[^10]
 
 <sup>3</sup> Das E-VERA überprüft mittels Online-Abfrage, ob im E-VERA erfasste Personen wegen eines Verbrechens oder Vergehens im automatisierten Polizeifahndungssystem (RIPOL) verzeichnet sind. Das Resultat der Abfrage wird im E-VERA nicht gespeichert.
 
@@ -77,7 +81,7 @@ Im E-VERA werden die Daten folgender Personen bearbeitet:
 
 <sup>1</sup> Die Vertretungen und die KD verfügen für alle Daten im E-VERA über sämtliche Bearbeitungsrechte.
 
-<sup>2</sup> Die Personen nach Artikel 5 können die Daten nach Anhang 1, die sie oder ihre im gleichen Haushalt lebenden Angehörigen betreffen, im Rahmen ihrer Zugriffsrechte einsehen; sie können konsularische Dienstleistungen sowie die Änderung unrichtiger oder nicht mehr aktueller Daten beantragen.
+<sup>2</sup> Die Personen nach Artikel 5 können die Daten nach Anhang 1, die sie oder ihre im gleichen Haushalt lebenden Angehörigen betreffen, im Rahmen ihrer Zugriffsrechte über den Online-Schalter einsehen; sie können konsularische Dienstleistungen sowie die Änderung unrichtiger oder nicht mehr aktueller Daten beantragen und Dokumente elektronisch über den Online-Schalter übermitteln.[^11]
 
 <sup>3</sup>
 
@@ -88,9 +92,11 @@ Die folgenden Stellen können für die nachstehenden Zwecke die Daten nach Anhan
 - c. das Krisenmanagementzentrum des EDA: zur raschen Lokalisierung von Schweizer Bürgerinnen und Bürgern in Krisensituationen;
 - d. das Passbüro EDA: zum Auffinden von Inhaberinnen und Inhabern von Diplomaten- und Dienstpässen im Ausland;
 - e. die SAK: zur Erfüllung der gesetzlichen Aufgaben im Bereich der Alters- und Hinterlassenenversicherung sowie der Invalidenversicherung;
-- f. die ZAS: zur Zuweisung der AHV-Nummer[^7].
+- f. die ZAS: zur Zuweisung der AHV-Nummer[^12].
 
 <sup>4</sup> Die Einheit für Informatik des EDA verfügt über diejenigen Zugriffsrechte, die zur Erfüllung ihrer Aufgaben notwendig sind.
+
+<sup>5</sup> Die für das Stimmregister zuständigen Behörden verfügen für den Online-Schalter über diejenigen Zugriffsrechte, die für den Bezug von Meldungen zu Änderungen betreffend das Stimmrecht notwendig sind.[^13]
 
 ###### Art. 8 Bekanntgabe von Daten
 
@@ -100,17 +106,23 @@ Die folgenden Stellen können für die nachstehenden Zwecke die Daten nach Anhan
 
 Den folgenden Stellen werden die Daten nach Anhang 1 automatisch und verschlüsselt übermittelt:
 
-- a. dem Bundesamt für Statistik: im Rahmen der Statistikerhebungsverordnung vom 30. Juni 1993[^8] und der Registerharmonisierungsverordnung vom 21. November 2007[^9];
+- a. dem Bundesamt für Statistik: im Rahmen der Statistikerhebungsverordnung vom 30. Juni 1993[^14] und der Registerharmonisierungsverordnung vom 21. November 2007[^15];
 - b. der SAK: zur Vornahme der den Vertretungen gemeldeten Mutationen, die Dossiers betreffen, die von der SAK verwaltet werden;
 - c. der ZAS: zur Verifizierung und Zuweisung der AHV-Nummer.
 
 <sup>3</sup> Die Vertretungen und die KD können im E-VERA erfasste Daten anderen Behörden bekannt geben, sofern diese die Daten zur Erfüllung ihrer Aufgaben benötigen.
 
-###### Art. 9 Vernichtung von Daten[^10]
+<sup>4</sup> Den für das Stimmregister zuständigen Behörden werden Meldungen zu Änderungen betreffend das Stimmrecht automatisch und verschlüsselt übermittelt oder über den Online-Schalter bereitgestellt.[^16]
+
+###### Art. 8a[^17] Bearbeitung von Dokumenten
+
+Die Ablage von Dokumenten, die im E-VERA bearbeitet werden, erfolgt im jeweiligen Geschäftsverwaltungssystem. Im E-VERA werden sie im Anschluss an die Bearbeitung gelöscht.
+
+###### Art. 9 Vernichtung von Daten[^18]
 
 <sup>1</sup>
 
-Fünf Jahre nach der Erfassung einer der folgenden Angaben, spätestens aber nach Vollendung des 115. Altersjahrs, werden die Daten der betreffenden Person vernichtet:[^11]
+Fünf Jahre nach der Erfassung einer der folgenden Angaben, spätestens aber nach Vollendung des 115. Altersjahrs, werden die Daten der betreffenden Person vernichtet:[^19]
 
 - a. abgemeldet;
 - b. gestorben;
@@ -136,9 +148,15 @@ Fünf Jahre nach der Erfassung einer der folgenden Angaben, spätestens aber nac
 
 <sup>3</sup> Die oder der Anwendungsverantwortliche bildet die Schnittstelle zwischen der Systemadministratorin oder dem Systemadministrator und den Benutzerinnen und Benutzern. Sie oder er gehört der KD an.
 
-###### Art. 12 Schnittstelle
+###### Art. 12[^20] Schnittstellen
 
-Das E-VERA weist eine elektronische Schnittstelle zum Informationssystem EDAssist+ auf. Anhang 2 enthält die Angabe der Daten, die vom E-VERA an das Informationssystem EDAssist+ übermittelt werden, sowie die Periodizität der Übermittlung.
+<sup>1</sup> Das E-VERA verfügt über eine Schnittstelle zum Informationssystem EDAssist+.
+
+<sup>2</sup> Anhang 2 enthält die Angabe der Daten, die vom E-VERA an das Informationssystem EDAssist+ übermittelt werden, und legt die Periodizität der Übermittlung fest.
+
+<sup>3</sup> Dokumente nach Artikel 7 Absatz 2 werden über eine Schnittstelle an das EDAssist+ übermittelt, sofern dies zur Erfüllung der Aufgaben nach Artikel 3 der Verordnung vom 18. Juni 2021[^21] über die konsularischen Informationssysteme des Eidgenössischen Departements für auswärtige Angelegenheiten erforderlich ist.
+
+<sup>4</sup> Zur Erstellung elektronischer Personendossiers im standardisierten Geschäftsverwaltungssystem GEVER werden die erforderlichen Daten über eine Schnittstelle an GEVER übermittelt.
 
 # 4. Abschnitt: Datensicherheit
 
@@ -154,9 +172,9 @@ Das E-VERA weist eine elektronische Schnittstelle zum Informationssystem EDAssis
 
 Die Informatiksicherheit richtet sich nach:
 
-- a.[^12] der Datenschutzverordnung vom 31. August 2022[^13];
-- b.[^14] der Cyberrisikenverordnung vom 27. Mai 2020[^15];
-- c.[^16] …
+- a.[^22] der Datenschutzverordnung vom 31. August 2022[^23];
+- b.[^24] der Cyberrisikenverordnung vom 27. Mai 2020[^25];
+- c.[^26] …
 
 <sup>2</sup> Die KD erlässt ein Bearbeitungsreglement. Dieses enthält die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie zur Kontrolle der Datenbearbeitung.
 
@@ -164,19 +182,19 @@ Die Informatiksicherheit richtet sich nach:
 
 <sup>1</sup> Die Zugriffe auf das E-VERA und die Bearbeitungen im E-VERA werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^17]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^27]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die VERA-Verordnung vom 7. Juni 2004[^18] wird aufgehoben.
+Die VERA-Verordnung vom 7. Juni 2004[^28] wird aufgehoben.
 
 ###### Art. 17 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^19]
+…[^29]
 
 ###### Art. 18 Inkrafttreten
 
@@ -190,7 +208,7 @@ Anhang 1
 
 Zeichenerklärung
 
-| Zugriffsberechtigte / Daten empfangende Stellen |  | Bearbeitungsrechte |  |
+| Zugriffsberechtigte / Daten-empfangende Stellen |  | Bearbeitungsrechte |  |
 |---|---|---|---|
 | Vertretungen | Schweizerische Vertretungen im Ausland | A | Sämtliche Bearbeitungsrechte |
 | KD | Konsularische Direktion | B | Leserecht |
@@ -226,9 +244,10 @@ Zeichenerklärung
 | Angaben zu Kindern und Sorgerecht: Name, Vorname, Geburtsdatum, AHV-Nummer, Sorgerechtsberechtigte | A | A | B | B | B | B | B/D | B |  | C |
 | Kontaktangaben: Adressen, GPS-Daten, E-Mail-Adresse, Telefonnummer, Faxnummer | A | A | B | B | B | B | B/D | B | D | C |
 | Angaben zum Konsularkreis | A | A | B | B | B | B | B/D |  | D | C |
-| Personennummer nach Art. 6 Abs. 1 | A | A | B | B | B | B | B/D | B/D |  |  |
+| Personennummer nach Art. 6 Abs. 1 | A | A | B | B | B | B | B/D | B/D | D |  |
 | Angaben zu Eltern: Name, Vorname | A | A | B | B | B | B | B/D | B/D |  | C |
 | Angaben zu Kontaktperson bei Tod: Name, Vorname, Kontakt | A | A | B | B | B | B | B/D |  |  | C |
+| Notfallangaben (freiwillig): Informationen zu Krankenkasse, Reiseversicherung, Patientenverfügung, Testament, Notfalladresse | A | A | B | B | B |  |  |  |  | C |
 | Angaben zum Wegzug: Datum, Ort, Adresse, Grund | A | A | B | B | B | B | B/D |  | D | C |
 | Angaben zum Zuzug: Datum, Ort, Adresse, Grund | A | A | B | B | B | B | B/D |  | D | C |
 | Angaben zu Stimmrecht: Datum An-/Abmeldung, Stimmgemeinde, Sprache Stimmmaterial | A | A | B | B | B | B |  |  | D | C |
@@ -236,9 +255,9 @@ Zeichenerklärung
 | Logindaten Online-Schalter E-VERA | A | A | B | B | B | B |  |  |  | C |
 | Pass: Passnummer, Ausstellungsdatum, ausstellende Behörde, Gültigkeit | A | A | B | B | B | B |  |  |  |  |
 | Verlustmeldung: Reisedokument, Modell, Nummer, Grund, Ort, Datum, Polizeirapport, Ausstellungsdatum, ausstellende Behörde, Gültigkeit, Meldungsdatum | A | A | B | B | B | B |  |  |  | C |
-| Verschollenenmeldung: Datum, Behörde, Ort | A | A | B | B | B | B | B/D |  |  | C |
+| Verschollenmeldung: Datum, Behörde, Ort | A | A | B | B | B | B | B/D |  |  | C |
 | RIPOL-Check | B | B |  |  |  |  |  |  |  |  |
-| Hinterlage: Art, Ausweisnummer, Datum der Entgegennahme und der Aushändigung | A | A | B | B | B | B |  |  |  | C |
+| Hinterlegung: Art, Ausweisnummer, Datum der Entgegennahme und der Aushändigung | A | A | B | B | B | B |  |  |  | C |
 | Person mit Relevanz für diplomatische Aufgaben | A | A | B | B | B | B |  |  |  |  |
 | Abonnierte Publikationen | A | A | B | B | B | B |  |  |  | C |
 | Militärische Meldepflicht | A | A | B | B | B | B |  |  |  |  |
@@ -255,20 +274,30 @@ Anhang 2
 
 [^1]: SR 235.2
 [^2]: SR 195.1
-[^3]: SR 831.10
-[^4]: SR 831.111
-[^5]: SR 831.101
-[^6]: Fassung gemäss Anhang Ziff. II 11 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^7]: Ausdruck gemäss Anhang Ziff. II 11 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^8]: SR 431.012.1
-[^9]: SR 431.021
-[^10]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^11]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^12]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^13]: SR 235.11
-[^14]: Fassung gemäss Anhang Ziff. 12 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^15]: SR 120.73
-[^16]: Aufgehoben durch Anhang Ziff. 12 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^17]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^18]: [AS 2004 2997; 2007 6719 Anhang Ziff. 4; 2012 337 Art. 19]
-[^19]: Die Änderungen können unter AS 2016 2933 konsultiert werden.
+[^3]: Fassung gemäss Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^4]: SR 831.10
+[^5]: SR 831.111
+[^6]: Eingefügt durch Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^7]: SR 210
+[^8]: Eingefügt durch Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^9]: SR 831.101
+[^10]: Fassung gemäss Anhang Ziff. II 11 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^11]: Fassung gemäss Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^12]: Ausdruck gemäss Anhang Ziff. II 11 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^13]: Eingefügt durch Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^14]: SR 431.012.1
+[^15]: SR 431.021
+[^16]: Eingefügt durch Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^17]: Eingefügt durch Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^18]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^19]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^20]: Fassung gemäss Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^21]: SR 852.12
+[^22]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^23]: SR 235.11
+[^24]: Fassung gemäss Anhang Ziff. 12 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^25]: SR 120.73
+[^26]: Aufgehoben durch Anhang Ziff. 12 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^27]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^28]: [AS 2004 2997; 2007 6719 Anhang Ziff. 4; 2012 337 Art. 19]
+[^29]: Die Änderungen können unter AS 2016 2933 konsultiert werden.
