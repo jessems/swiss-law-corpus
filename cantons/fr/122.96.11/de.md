@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2023-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7795/show_as_json"
+version: "2023-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates
 
-vom 28.06.2021 (Fassung in Kraft getreten am 01.08.2023)
+(GDISV)
+
+vom 28.06.2021 (Fassung in Kraft getreten am 01.12.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -429,6 +431,7 @@ beschliesst:
 <sup>1</sup> Die EGovK hat folgende besondere Aufgaben:
 
 - a) Sie schlägt unter Berücksichtigung der Entwicklungen auf nationaler Ebene die E-Government-Projekte im Rahmen des Richtplans vor und unterstützt sie.
+- a1) Sie legt die Priorisierung der zu entwickelnden E-Government-Leistungen fest.
 - b) Sie wird zu Entwürfen von Dokumenten mit Bezug zum E-Government (Gesetze, Verordnungen, Richtlinien, Strategien, Konzepte usw.) angehört.
 - c) Sie fördert die Erarbeitung und Umsetzung von E-Government-Initiativen.
 - d) Sie koordiniert die Umsetzung des Richtplans im Bereich E-Government.
@@ -569,12 +572,15 @@ beschliesst:
 | 06.07.2023 | Art. 17 Abs. 1, d) | geändert | 01.08.2023 | 2023_062 |
 | 06.07.2023 | Art. 21 | Titel geändert | 01.08.2023 | 2023_062 |
 | 06.07.2023 | Art. A7-3 Abs. 1, a) | geändert | 01.08.2023 | 2023_062 |
+| 20.11.2023 | Erlasstitel | geändert | 01.12.2023 | 2023_102 |
+| 20.11.2023 | Art. A3-3 Abs. 1, a1) | eingefügt | 01.12.2023 | 2023_102 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.06.2021 | 01.07.2021 | 2021_087 |
+| Erlasstitel | geändert | 20.11.2023 | 01.12.2023 | 2023_102 |
 | Art. 4 Abs. 1, b) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. 5 Abs. 2, f) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. 17 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
@@ -586,5 +592,6 @@ beschliesst:
 | Art. A1-2 Abs. 1, g) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-1 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-2 Abs. 1, a) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. A3-3 Abs. 1, a1) | eingefügt | 20.11.2023 | 01.12.2023 | 2023_102 |
 | Art. A6-1 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A7-3 Abs. 1, a) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
