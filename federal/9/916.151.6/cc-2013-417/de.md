@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Verordnung des BLW vom 12. Juni 2013 über Sortenkataloge und Sortenlisten landwirtschaftlich genutzter Pflanzenarten (Sortenverordnung)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20230101-de-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20231201/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20231201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW <br>über Sortenkataloge und Sortenlisten landwirtschaftlich 
 
 (Sortenverordnung)
 
-vom 12. Juni 2013 (Stand am 1. Januar 2023)
+vom 12. Juni 2013 (Stand am 1. Dezember 2023)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -94,6 +94,7 @@ Anhang 1
 | Carasso | 2005 | Sommerform | 41 |
 | Caroti | 2010 | Winterform | 266 |
 | Cassagno | 2019 | Sommerform | 41 |
+| CH 211.14074 | 2023 | Winterform, Sortenkomponente | 41 |
 | CH Camedo | 2007 | Winterform | 41 |
 | CH Campala | 2008 | Sommerform | 41 |
 | CH Claro | 2007 | Winterform | 41 |
@@ -107,6 +108,7 @@ Anhang 1
 | Digana | 2011 | Sommerform | 41 |
 | Dilago | 2017 | Winterform | 41 |
 | Diribia | 2022 | Winterform | 41 |
+| Dumidi | 2023 | Winterform, Linienmischung | 41 |
 | Falotta | 2020 | Winterform | 41 |
 | Federis | 2022 | Winterform | 41 |
 | Fiorina | 2001 | Sommerform | 41 |
@@ -125,7 +127,9 @@ Anhang 1
 | Logia | 2006 | Winterform | 41 |
 | Lorenzo | 2011 | Winterform | 41 |
 | Luteus | 2010 | Winterform | 266 |
+| Mashatu | 2023 | Winterform | 41 |
 | Mayen | 2007 | Winterform | 41 |
+| Mischabel | 2023 | Winterform, Linienmischung | 41 |
 | Molinera | 2010 | Winterform | 41 |
 | Montalbano | 2016 | Winterform | 41 |
 | Montalto | 2014 | Winterform | 41 |
@@ -133,6 +137,7 @@ Anhang 1
 | Mossette | 2020 | Winterform | 41 |
 | Nufenen | 2018 | Sommerform | 41 |
 | Paradisin | 2016 | Winterform | 41 |
+| Pianalto | 2023 | Winterform | 41 |
 | Pilatus | 2022 | Winterform | 41 |
 | Piznair | 2018 | Winterform | 41 |
 | Pizza | 2013 | Winterform | 56 |
@@ -155,6 +160,7 @@ Anhang 1
 | Siala | 2005 | Winterform | 41 |
 | Simano | 2011 | Winterform | 41 |
 | Spigolo | 2017 | Winterform | 41 |
+| Spinas | 2023 | Winterform | 41 |
 | Spluga | 2017 | Winterform | 41 |
 | Stanga | 2011 | Sommerform | 41 |
 | SU Hymonta | 2022 | Winterform, Hybride | 987 |
@@ -201,7 +207,9 @@ Anhang 1
 |---|---|---|---|---|---|
 | 7. Mais/*Zea mays* L. |  |  |  |  |  |
 | Delcampo | 2011 | K.M. | N | mittelspät | 41 |
+| Gedeo | 2023 | S.M. | N | mittelfrüh | 78 |
 | Gottardo KWS | 2014 | K.M./S.M. | N | früh | 78 |
+| KWS Chiasso | 2023 | K.M, S.M. | N | mittelfrüh | 78 |
 | Poya | 2010 | S.M. | N | früh | 41 |
 | Pralinia | 2008 | S.M. | N | früh | 41 |
 | Quattro | 2015 | S.M. | N | früh | 41 |
@@ -301,6 +309,7 @@ Anhang 3
 | Artonis | 2017 | früh | 162 |
 | Arvicola | 1996 | früh | 162 |
 | Bellator | 2019 | spät | 162 |
+| Bubalus | 2022 | spät | 162 |
 | Calibra | 2001 | spät | 192 |
 | Koala | 2018 | spät, diploid | 162 |
 | Lacerta | 1996 | früh | 162 |
@@ -308,7 +317,6 @@ Anhang 3
 | Salmo | 2013 | früh | 162 |
 | Soraya | 2012 | spät | 162 |
 | Soronia | 2017 | spät | 162 |
-| Vercade | 2013 | früh | 205 |
 | Vidalia | 2014 | spät | 162 |
 | Bastard-Raigras/*Lolium x hybridum* Hausskn. |  |  |  |
 | Antilope | 1995 |  | 162 |
@@ -397,7 +405,9 @@ Anhang 4
 | Sortenbezeichnung | Registrierung | Verantwortliche für die Erhaltungszüchtung |
 |---|---|---|
 | 2. Soja/*Glycine max* (L.) Merr. |  |  |
+| Alambix | 2023 | 41 |
 | Amandine | 2012 | 41 |
+| Arnold | 2023 | 41 |
 | Aveline | 2005 | 41 |
 | Bagera | 2007 | 41 |
 | Cataline | 2007 | 41 |
@@ -412,6 +422,7 @@ Anhang 4
 | Paradis | 2000 | 41 |
 | Pollux | 2012 | 41 |
 | Protéix | 2009 | 41 |
+| Talisse | 2023 | 41 |
 | Tamarix | 2022 | 41 |
 | Tequila | 2014 | 41 |
 | Tourmaline | 2013 | 41 |
@@ -432,6 +443,8 @@ Anhang 5
 | Sortenbezeichnung | Registrierung | Verantwortlich für <br>die Erhaltungszüchtung |
 |---|---|---|
 | Agueda KWS | 2020 | 78 |
+| Antonica KWS | 2023 | 78 |
+| BTS 2030 | 2023 | 992 |
 | BTS 2725 | 2020 | 992 |
 | BTS Smart 4825 | 2022 | 992 |
 | Caroll | 2020 | 990 |
@@ -439,12 +452,13 @@ Anhang 5
 | Dunant | 2021 | 990 |
 | Escadia KWS | 2021 | 78 |
 | Interessa KWS | 2022 | 78 |
+| Michelangelo | 2023 | 990 |
+| Monteverdi | 2023 | 990 |
 | Novalina KWS | 2020 | 78 |
 | Smart Arosa KWS | 2022 | 78 |
 | Smart Belamia KWS | 2020 | 78 |
-| Smart Dilarta KWS | 2022 | 78 |
 | Smart Manja KWS | 2020 | 78 |
-| Smart Sunnita KWS | 2022 | 78 |
+| St Gotthard | 2023 | 990 |
 | Tesla | 2020 | 990 |
 
 Anhang 6
@@ -796,8 +810,11 @@ Anhang 8
 |  | RAC 45 |  |
 |  | RAC 46 |  |
 |  | RAC 91 |  |
+| Arvine grande B | RAC 92 | Grosse Arvine/Arvine de Martigny |
+| Bondola N | RAC 95 | Briegler |
 | Bondoletta N |  |  |
 |  | RAC 81 |  |
+| Bourgogne gros B | RAC 94 | Bordeaux blanc/Plantscher |
 | Cabernello |  |  |
 |  | RAC 52 |  |
 | Carminoir N |  |  |
@@ -856,6 +873,7 @@ Anhang 8
 | Gewürztraminer RS |  | Roter Traminer/Savagnin rose aromatique/<br>Traminer |
 |  | RAC 25 |  |
 |  | RAC 64 |  |
+| Himbertscha B | RAC 93 |  |
 | Humagne blanc B |  |  |
 |  | RAC 33 |  |
 | Humagne rouge N |  |  |
@@ -871,6 +889,7 @@ Anhang 8
 |  | RAC 36 |  |
 | Merello |  |  |
 |  | RAC 50 |  |
+| Merlot G | RAC 96 |  |
 | Merlot N |  |  |
 |  | ENTAV 181 |  |
 |  | RAC 19 |  |
@@ -931,6 +950,9 @@ Anhang 8
 | Syrah N |  |  |
 |  | RAC 78 |  |
 |  | ENTAV 470 |  |
+|  | RAC 97 |  |
+|  | RAC 98 |  |
+|  | RAC 99 |  |
 
 ## Liste B: <br>Sorten, deren Vermehrungsmaterial als Standardmaterial produziert und in Verkehr gebracht werden darf
 
@@ -956,7 +978,6 @@ Nebst dem Vermehrungsmaterial der folgenden Sorten darf auch das Vermehrungsmate
 | Bianca B |  |
 | Blanc des Hombes B | Stciucaera bianca |
 | Bonarda Piemontese N |  |
-| Bondola N | Briegler |
 | Bourgeois B | Elbling |
 | Bourgeois bleu N | Elbling blau |
 | Brachetto N |  |
@@ -990,11 +1011,9 @@ Nebst dem Vermehrungsmaterial der folgenden Sorten darf auch das Vermehrungsmate
 | Goron de Bovernier N |  |
 | Gouais B | Gwäss, Weisser Heunisch |
 | Gouais N | Blauer Heunisch |
-| Gros Bourgogne B |  |
 | Gros Framboisé blanc B | Isabella bianca, Porza |
 | Heunisch rouge N | Roter Heunisch, Grauer Heunisch |
 | Hibou rouge N | Eyholzer Roter |
-| Himbertscha B |  |
 | Humagne gris G |  |
 | Isabelle N | Isabella |
 | Kerner B |  |
@@ -1059,8 +1078,8 @@ Anhang 9
 | Alexandrinerklee*/Trifolium alexandrinum* L. |  |
 | Tabor | 30. Juni 2023 |
 | Englisches Raigras/*Lolium perenne* L. |  |
-| Lipresso | 30. Juni 2023 |
 | Premium | 31. Dezember 2024 |
+| Vercade | 31. Dezember 2025 |
 | Luzerne*/Medicago sativa* L. |  |
 | Filla | 30. Juni 2023 |
 | Fraver | 30. Juni 2023 |
@@ -1088,7 +1107,6 @@ Anhang 10
 | 162 | Agroscope, Zürich, CH |
 | 192 | DLF Seeds A/S, Store Heddinge, DK |
 | 193 | Barenbrug Holland B.V., BH Nijmegen, NL |
-| 205 | Carneau Frères S.A., Orchies Cédex, FR |
 | 224 | Feldsaaten Freudenberger GmbH & Co KG, Krefeld, DE |
 | 254 | St. Gallische Saatzuchtgenossenschaft, Flawil, CH |
 | 255 | Freiherr von Moreau Saatzucht GmbH, Alburg, DE |
