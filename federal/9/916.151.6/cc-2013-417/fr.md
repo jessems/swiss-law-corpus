@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Ordonnance de l'OFAG du 12 juin 2013 sur les catalogues et les listes de variétés végétales utilisées à des fins agricoles (Ordonnance sur les variétés)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-417-20230101-fr-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20231201/fr/xml/fedlex-data-admin-ch-eli-cc-2013-417-20231201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OFAG <br>sur les catalogues et les listes de variétés végé
 
 (Ordonnance sur les variétés)
 
-du 12 juin 2013 (État le 1<sup>er</sup> janvier 2023)
+du 12 juin 2013 (État le 1<sup>er</sup> décembre 2023)
 
 L’Office fédéral de l’agriculture (OFAG),
 
@@ -94,6 +94,7 @@ Annexe 1
 | Carasso | 2005 | Forme de printemps | 41 |
 | Caroti | 2010 | Forme d’automne | 266 |
 | Cassagno | 2019 | Forme de printemps | 41 |
+| CH 211.14074 | 2023 | Forme d’automne, variété composante | 41 |
 | CH Camedo | 2007 | Forme d’automne | 41 |
 | CH Campala | 2008 | Forme de printemps | 41 |
 | CH Claro | 2007 | Forme d’automne | 41 |
@@ -107,6 +108,7 @@ Annexe 1
 | Digana | 2011 | Forme de printemps | 41 |
 | Dilago | 2017 | Forme d’automne | 41 |
 | Diribia | 2022 | Forme d’automne | 41 |
+| Dumidi | 2023 | Forme d’automne, mélange de lignées | 41 |
 | Falotta | 2020 | Forme d’automne | 41 |
 | Federis | 2022 | Forme d’automne | 41 |
 | Fiorina | 2001 | Forme de printemps | 41 |
@@ -125,7 +127,9 @@ Annexe 1
 | Logia | 2006 | Forme d’automne | 41 |
 | Lorenzo | 2011 | Forme d’automne | 41 |
 | Luteus | 2010 | Forme d’automne | 266 |
+| Mashatu | 2023 | Forme d’automne | 41 |
 | Mayen | 2007 | Forme d’automne | 41 |
+| Mischabel | 2023 | Forme d’automne, mélange de lignées | 41 |
 | Molinera | 2010 | Forme d’automne | 41 |
 | Montalbano | 2016 | Forme d’automne | 41 |
 | Montalto | 2014 | Forme d’automne | 41 |
@@ -133,6 +137,7 @@ Annexe 1
 | Mossette | 2020 | Forme d’automne | 41 |
 | Nufenen | 2018 | Forme de printemps | 41 |
 | Paradisin | 2016 | Forme d’automne | 41 |
+| Pianalto | 2023 | Forme d’automne | 41 |
 | Pilatus | 2022 | Forme d’automne | 41 |
 | Piznair | 2018 | Forme d’automne | 41 |
 | Pizza | 2013 | Forme d’automne | 56 |
@@ -155,6 +160,7 @@ Annexe 1
 | Siala | 2005 | Forme d’automne | 41 |
 | Simano | 2011 | Forme d’automne | 41 |
 | Spigolo | 2017 | Forme d’automne | 41 |
+| Spinas | 2023 | Forme d’automne | 41 |
 | Spluga | 2017 | Forme d’automne | 41 |
 | Stanga | 2011 | Forme de printemps | 41 |
 | SU Hymonta | 2022 | Forme d’automne, hybride | 987 |
@@ -201,7 +207,9 @@ Annexe 1
 |---|---|---|---|---|---|
 | 7. Maïs/*Zea mays* L. |  |  |  |  |  |
 | Delcampo | 2011 | M.G. | N | mi-tardive | 41 |
+| Gedeo | 2023 | M.E. | N | mi-précoce | 78 |
 | Gottardo KWS | 2014 | M.G./M.E. | N | précoce | 78 |
+| KWS Chiasso | 2023 | M.G., M.E. | N | mi-précoce | 78 |
 | Poya | 2010 | M.E. | N | précoce | 41 |
 | Pralinia | 2008 | M.E. | N | précoce | 41 |
 | Quattro | 2015 | M.E. | N | précoce | 41 |
@@ -301,6 +309,7 @@ Annexe 3
 | Artonis | 2017 | précoce | 162 |
 | Arvicola | 1996 | précoce | 162 |
 | Bellator | 2019 | tardive | 162 |
+| Bubalus | 2022 | tardive | 162 |
 | Calibra | 2001 | tardive | 192 |
 | Koala | 2018 | tardive, diploïde | 162 |
 | Lacerta | 1996 | précoce | 162 |
@@ -308,7 +317,6 @@ Annexe 3
 | Salmo | 2013 | précoce | 162 |
 | Soraya | 2012 | tardive | 162 |
 | Soronia | 2017 | tardive | 162 |
-| Vercade | 2013 | précoce | 205 |
 | Vidalia | 2014 | tardive | 162 |
 | Ray-grass hybride/*Lolium x hybridum* Hausskn. |  |  |  |
 | Antilope | 1995 |  | 162 |
@@ -396,7 +404,9 @@ Annexe 4
 |---|---|---|
 | 1. ... |  |  |
 | 2. Soja/*Glycine max.* |  |  |
+| Alambix | 2023 | 41 |
 | Amandine | 2012 | 41 |
+| Arnold | 2023 | 41 |
 | Aveline | 2005 | 41 |
 | Bagera | 2007 | 41 |
 | Cataline | 2007 | 41 |
@@ -411,6 +421,7 @@ Annexe 4
 | Paprika | 2020 | 41 |
 | Pollux | 2012 | 41 |
 | Protéix | 2009 | 41 |
+| Talisse | 2023 | 41 |
 | Tamarix | 2022 | 41 |
 | Tequila | 2014 | 41 |
 | Tourmaline | 2013 | 41 |
@@ -431,6 +442,8 @@ Annexe 5
 | Dénomination de la variété | Enregistrement | Responsable de la <br>sélection conservatrice |
 |---|---|---|
 | Agueda KWS | 2020 | 78 |
+| Antonica KWS | 2023 | 78 |
+| BTS 2030 | 2023 | 992 |
 | BTS 2725 | 2020 | 992 |
 | BTS Smart 4825 | 2022 | 992 |
 | Caroll | 2020 | 990 |
@@ -438,12 +451,13 @@ Annexe 5
 | Dunant | 2021 | 990 |
 | Escadia KWS | 2021 | 78 |
 | Interessa KWS | 2022 | 78 |
+| Michelangelo | 2023 | 990 |
+| Monteverdi | 2023 | 990 |
 | Novalina KWS | 2020 | 78 |
 | Smart Arosa KWS | 2022 | 78 |
 | Smart Belamia KWS | 2020 | 78 |
-| Smart Dilarta KWS | 2022 | 78 |
 | Smart Manja KWS | 2020 | 78 |
-| Smart Sunnita KWS | 2022 | 78 |
+| St Gotthard | 2023 | 990 |
 | Tesla | 2020 | 990 |
 
 Annexe 6
@@ -795,8 +809,14 @@ Annexe 8
 |  | RAC 44 |  |
 |  | RAC 45 |  |
 |  | RAC 46 |  |
+| Arvine grande B |  |  |
+|  | RAC 92 | Grosse Arvine/Arvine de Martigny |
+| Bondola N |  |  |
+|  | RAC 95 | Briegler |
 | Bondoletta N |  |  |
 |  | RAC 81 |  |
+| Bourgogne gros B |  |  |
+|  | RAC 94 | Bordeaux blanc/Plantscher |
 | Cabernello |  |  |
 |  | RAC 52 |  |
 | Carminoir N |  |  |
@@ -855,6 +875,8 @@ Annexe 8
 | Gewürztraminer RS |  | Roter Traminer/Savagnin rose aromatique/Traminer |
 |  | RAC 25 |  |
 |  | RAC 64 |  |
+| Himbertscha B |  |  |
+|  | RAC 93 |  |
 | Humagne blanc B |  |  |
 |  | RAC 33 |  |
 | Humagne rouge N |  |  |
@@ -870,6 +892,8 @@ Annexe 8
 |  | RAC 36 |  |
 | Merello |  |  |
 |  | RAC 50 |  |
+| Merlot G |  |  |
+|  | RAC 96 |  |
 | Merlot N |  |  |
 |  | ENTAV 181 |  |
 |  | RAC 19 |  |
@@ -930,6 +954,9 @@ Annexe 8
 | Syrah N |  |  |
 |  | ENTAV 470 |  |
 |  | RAC 78 |  |
+|  | RAC 97 |  |
+|  | RAC 98 |  |
+|  | RAC 99 |  |
 
 ## Liste B:<br>Variétés de cépages dont la production et la commercialisation du matériel de multiplication en tant que matériel standard sont autorisées
 
@@ -955,7 +982,6 @@ Outre le matériel de multiplication des variétés suivantes, il est également
 | Bianca B |  |
 | Blanc des Hombes B | Stciucaera bianca |
 | Bonarda Piemontese N |  |
-| Bondola N | Briegler |
 | Bourgeois B | Elbling |
 | Bourgeois bleu N | Elbling blau |
 | Brachetto N |  |
@@ -989,11 +1015,9 @@ Outre le matériel de multiplication des variétés suivantes, il est également
 | Goron de Bovernier N |  |
 | Gouais B | Gwäss, Weisser Heunisch |
 | Gouais N | Blauer Heunisch |
-| Gros Bourgogne B |  |
 | Gros Framboisé blanc B | Isabella bianca, Porza |
 | Heunisch rouge N | Roter Heunisch, Grauer Heunisch |
 | Hibou rouge N | Eyholzer Roter |
-| Himbertscha B |  |
 | Humagne gris G |  |
 | Isabelle N | Isabella |
 | Kerner B |  |
@@ -1057,16 +1081,11 @@ Annexe 9
 |---|---|
 | Blé tendre (blé)/*Triticum aestivum* L. |  |
 | Chaumont | 31 décembre 2024 |
-| Luzerne/*Medicago sativa* L. |  |
-| Filla | 30 juin 2023 |
-| Fraver | 30 juin 2023 |
 | Maïs/*Zea mays* L. |  |
 | Farmgold | 31 décembre 2024 |
 | Ray-grass anglais/*Lolium perenne* L. |  |
-| Lipresso | 30 juin 2023 |
 | Premium | 31 décembre 2024 |
-| Trèfle d’Alexandrie/*Trifolium alexandrinum* L. |  |
-| Tabor | 30 juin 2023 |
+| Vercade | 31 décembre 2025 |
 
 Annexe 10
 
@@ -1087,7 +1106,6 @@ Annexe 10
 | 162 | Agroscope, Zürich, CH |
 | 192 | DLF Seeds A/S, Store Heddinge, DK |
 | 193 | Barenbrug Holland B.V., BH Nijmegen, NL |
-| 205 | Carneau Frères S.A., Orchies Cédex, FR |
 | 224 | Feldsaaten Freudenberger GmbH & Co KG, Krefeld, DE |
 | 254 | St.Gallische Saatzuchtgenossenschaft, Flawil, CH |
 | 255 | Freiherr von Moreau Saatzucht GmbH, Alburg, DE |
