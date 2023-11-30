@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232442/de"
+version: "2023-12-01"
+source: "https://www.lexfind.ch/tolv/232961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Oktober 2023)
+vom 25. Oktober 2004 (Stand 1. Dezember 2023)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -944,12 +944,12 @@ alten Arbeitnehmenden nach 20 oder mehr Dienstjahren, so hat er oder
 sie Anspruch auf eine Abgangsentschädigung in der Höhe von 6 Monatslöhnen, sofern kein Anspruch auf eine Altersrente der Pensionskasse besteht. Maßgebend für ein Monatsgehalt ist der Durchschnitt des in den
 letzten 12 Monaten erzielten Verdienstes.
 § 53ter.3) Sozialmassnahmen (§ 50ter StPG)
+1
 Der Regierungsrat erlässt nach Anhören der Personalverbände einen Sozialplan, wenn infolge wirtschaftlicher oder betrieblicher Massnahmen
 grösseren Personalbeständen gekündigt werden muss.
 2
 Er kann weitere Massnahmen oder Leistungen zur sozialen Sicherung der
 Arbeitnehmenden vorsehen, insbesondere die Unterstützung bei beruflicher Umorientierung oder Überbrückungsleistungen bei vorzeitiger Pensionierung.
-1
 
 )
 )
@@ -4582,44 +4582,10 @@ Mitarbeitende mit Stellenantritt ab dem 1. Januar 2016 gilt der Erfahrungszuschl
 83
 
 1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
 
-126.3
+)
 
-LK
-
-NB AT Anhang 2 AHV-Ersatzrente (§ 203 ff. GAV)
-
-§ 245 Fassung vom 24. Oktober 2016.
+84
 
 1
 2
@@ -4869,17 +4835,51 @@ E20
 45%
 45%
 
+LK Erfahrungsstufen
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+
+LK
+
+126.3
+
+NB AT Anhang 2 AHV-Ersatzrente (§ 203 ff. GAV)
+
 §245.
 Berechnung der AHV-Ersatzrente1)
 Die AHV-Ersatzrente berechnet sich wie folgt: Jahresbruttolohn inkl. 13 Monatslohn und unkl. Teuerungszulagen ohne Leistungsbonus.
 
-)
-
-1
-
-84
-
-LK Erfahrungsstufen
+§ 245 Fassung vom 24. Oktober 2016.
 
 126.3
 Normative Bestimmungen,
@@ -6831,14 +6831,16 @@ Berufsausbildung oder Maturität
 akademisches Äquivalent gelten.
 § 385.4) Einreihung der Stellvertretenden
 1
-Die Entschädigung für Stellvertretungen entspricht dem Grundlohn in
-der jeweils massgebenden Lohnklasse. Dazu kommt der 13. Monatslohn
-und die Teuerungszulage.
-
+Stellvertreterinnen und Stellvertreter in der Volksschule werden wie folgt
+entschädigt:5)
+a) Stellvertreterinnen und Stellvertreter, welche als Lehrpersonen oder
+Lehrbeauftragte bei der Anstellungsbehörde angestellt sind, werden
 )
 )
 )
 4
+)
+5
 )
 1
 2
@@ -6848,15 +6850,21 @@ EDK Rechtssammlung 4.2.2.3.
 § 384 Absatz 5 Kategorie «Lehrbeauftragte» Fassung vom 4. Juli 2023.
 EDK Rechtssammlung 4.2.2.5.
 § 385 Fassung vom 20. Juni 2011.
+§ 385 Absatz 1 Fassung vom 20. November 2023.
 
 125
 
 126.3
+für die Stellvertretungslektionen mit dem Grundlohn und dem Erfahrungszuschlag der ordentlichen Anstellung entschädigt.
+b) Stellvertreterinnen und Stellvertreter, welche nicht als Lehrpersonen
+oder Lehrbeauftragte bei der Anstellungsbehörde angestellt sind, werden für die Stellvertretungslektionen nach einem altersabhängigen Tarifsystem entschädigt. Die Tarife werden vom Volksschulamt festgelegt
+(§ 5 Abs. 3 PRV).
+c) Lehrpersonen und Lehrbeauftragte, welche nach Erreichen der Altersgrenze (§ 49 GAV) als Stellvertretende eingesetzt werden, werden für
+die Stellvertretungslektionen mit dem Grundlohn und dem Erfahrungszuschlag im Zeitpunkt, in welchem sie das 65. Altersjahrs vollendet hatten, entschädigt.
 2
 Hat eine Stellvertretung an der gleichen Stelle mindestens ein Schulhalbjahr oder 19 Schulwochen gedauert, so ist der stellvertretenden Person
 rückwirkend ab Beginn der Vertretung der Lohn auszurichten, der ihr als
 Lehrperson beziehungsweise Lehrbeauftragte oder Lehrbeauftragter zustünde.
-
 a. …1)
 §§ 386. – 392. ...2)
 b. …3)
@@ -8578,4 +8586,5 @@ Bst. d);
 28. März 2023 am 1. April 2023;
 24. Oktober 2022 am 1. August 2023;
 4. Juli 2023 am 1. August 2023;
-26. September 2023 am 1. Oktober 2023.
+26. September 2023 am 1. Oktober 2023;
+20. November 2023 am 1. Dezember 2023.
