@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.42"
 title: "Loi concernant le guichet virtuel sécurisé"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/51012/fr"
+version: "2023-12-01"
+source: "https://www.lexfind.ch/tolv/233001/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9653"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.42
 
 Loi
-concernant le guichet virtuel sécurisé
+concernant le guichet virtuel sécurisé (LGVS)6)
 du 26 octobre 2011
 
 Le Parlement de la République et Canton du Jura,
@@ -33,13 +33,15 @@ Champ
 d'application
 
 Art. 2 1 La présente loi s'applique :
-a) à l'administration cantonale;
-b) aux administrations communales qui passent, à cet effet, une convention
-avec l'Etat;
-c) aux organes publics ou privés qui accomplissent des tâches d'intérêt
+a)7) à Etat;
+b)7) aux communes mixtes et municipales ainsi qu’aux sections, syndicats,
+associations et autres groupements de communes (dénommés ciaprès : "instances communales");
+c)
+aux organes publics ou privés qui accomplissent des tâches d'intérêt
 public ou déléguées par l'Etat ou les communes, et qui passent, à cet
 effet, une convention avec l'Etat (dénommés ci-après : "organes tiers");
-d) aux utilisateurs du guichet virtuel sécurisé.
+d)
+aux utilisateurs du guichet virtuel sécurisé.
 2 Elle n'est pas applicable aux procédures devant les autorités judiciaires.
 
 Terminologie
@@ -54,16 +56,39 @@ mentionnés à l'article 2, alinéa 1, lettres a, b et c;
 1
 
 170.42
-b) "utilisateur" désigne les personnes physiques et morales, ainsi que les
-collectivités, qui ont signé un contrat d'utilisation du guichet virtuel sécurisé
-avec l'Etat;
-c) "transaction" désigne une transmission d'informations ou de données
+b)7) "utilisateur" désigne les personnes physiques et morales, ainsi que les
+collectivités, qui ont passé un contrat d'utilisation du guichet virtuel
+sécurisé avec l'Etat;
+c)
+"transaction" désigne une transmission d'informations ou de données
 personnelles entre un utilisateur et une administration publique, ou entre
 administrations publiques;
-d) "guichet virtuel sécurisé" désignent l'infrastructure sécurisée de
-communication utilisée entre les administrations publiques et les
+7)
+d)
+"guichet virtuel sécurisé" désignent l'infrastructure cantonale sécurisée
+de communication utilisée entre les administrations publiques et les
 utilisateurs pour les prestations s'appuyant sur les technologies de
 l'information et de la communication.
+Encouragement
+de la
+numérisation
+
+Art. 3a8) 1 Les administrations publiques encouragent la numérisation de
+leurs processus, en particulier :
+a) en informant le public et les personnes qui effectuent des échanges avec
+elles au sujet des prestations numériques et des méthodes pour effectuer
+les échanges avec l'administration par voie électronique;
+b) en formant leur personnel à la marche à suivre et aux ressources de la
+numérisation, et en le sensibilisant aux opportunités et aux risques qu'elle
+présente;
+c) en créant des incitations à effectuer volontairement les échanges avec les
+administrations publiques par voie électronique;
+d) en prêtant une attention particulière à l’expérience des utilisateurs et à la
+transparence des processus afin d’assurer la confiance des utilisateurs.
+2 L’Etat
+
+met en place des mesures d’accompagnement et de support aux
+citoyens en plus de l’accompagnement opéré par les instances communales.
 SECTION 2 : Organisation
 Gouvernement
 
@@ -71,12 +96,17 @@ Art. 4 1 Le Gouvernement exerce la surveillance sur le guichet virtuel
 sécurisé.
 2 Il assume en particulier les tâches suivantes :
 
-a) il nomme les membres de la commission du guichet virtuel sécurisé (art. 7,
-al. 1);
-b) il définit les prestations pouvant être offertes aux utilisateurs par le biais du
-guichet virtuel sécurisé (art. 11);
-c) il passe les conventions avec les communes et les organes tiers (art. 12);
+a) il nomme les membres de la commission du guichet virtuel sécurisé (art.
+7, al. 1);
+b) il définit les prestations pouvant être offertes aux utilisateurs par le biais
+du guichet virtuel sécurisé (art. 11);
+c)7) il passe les conventions avec les organes tiers (art. 12);
 d) il édicte les dispositions d'exécution de la présente loi (art. 24).
+
+2
+
+170.42
+
 Chancellerie
 d'Etat
 
@@ -91,20 +121,15 @@ Service de
 l'informatique
 
 Art. 6 Le Service de l'informatique exerce les tâches suivantes :
-a) il est responsable de l'infrastructure technique du guichet virtuel sécurisé;
-b) il assure le développement des prestations du guichet virtuel sécurisé, en
+d) il est responsable de l'infrastructure technique du guichet virtuel sécurisé;
+e) il assure le développement des prestations du guichet virtuel sécurisé, en
 collaboration avec les administrations publiques;
-c) il veille à la sécurité du guichet virtuel (art. 10).
+f) il veille à la sécurité du guichet virtuel (art. 10).
 
 Commission
 
 Art. 7 1 Une commission du guichet virtuel sécurisé (dénommée ci-après : "la
 commission") est instituée. Elle est nommée par le Gouvernement.
-
-2
-
-170.42
-
 2 Elle se compose notamment de représentants de la Chancellerie d'Etat, du
 
 Service de l'informatique et d'administrations publiques offrant des prestations
@@ -116,10 +141,12 @@ SECTION 3 : Guichet virtuel sécurisé
 Droit d'accès
 
 Art. 8 1 Chaque utilisateur reçoit un droit d'accès personnel.
-2 Afin d'identifier l'utilisateur, la Chancellerie d'Etat a l'autorisation d'utiliser les
+2
 
+Afin d'identifier l'utilisateur et de lui assurer un support technique, la
+Chancellerie d'Etat et le service de l'informatique ont l'autorisation d'utiliser les
 informations existantes dans les bases de données cantonales relatives aux
-personnes et aux entreprises.
+personnes et aux entreprises.7)
 3
 
 Les droits d'accès font l'objet d'un contrôle permanent par le système
@@ -128,6 +155,11 @@ Historique
 
 Art. 9 1 Chaque transaction d'un utilisateur, à l'exception des données
 transmises, est enregistrée dans un historique durant une période limitée.
+
+3
+
+170.42
+
 2 Le Gouvernement règle, par voie d'ordonnance, les dispositions d'exécution,
 
 en particulier celles portant sur la destruction des transactions enregistrées
@@ -146,10 +178,6 @@ Définition
 
 Art. 11 1 Les prestations du guichet virtuel sécurisé sont définies par le
 Gouvernement.
-
-3
-
-170.42
 2 Elles permettent notamment :
 
 a) d'offrir aux utilisateurs un accès simplifié aux services des administrations
@@ -173,19 +201,89 @@ voie de droit ne commence à courir qu'à partir de la confirmation écrite.
 Gouvernement peut, par voie d'ordonnance, prévoir d'autres cas dans
 lesquels l'utilisateur ou l'administration publique peut avoir recours au guichet
 virtuel sécurisé.
+
+4
+
+170.42
+
+Prestations des
+instances
+communales
+
+Art. 11a8) 1 Les instances communales offrent des prestations en ligne
+essentiellement par le biais du guichet virtuel sécurisé.
+2 L’investissement de base et les coûts de fonctionnement du guichet virtuel
+
+sécurisé sont pris en charge par l’Etat.
+3
+
+Les coûts de développement et de fonctionnement des prestations
+bénéficiant totalement ou partiellement aux instances communales sont
+répartis à raison de 50 % à charge des communes municipales ainsi que des
+communes mixtes et 50 % à charge de l’Etat.
+4 Les
+
+coûts facturés aux communes municipales et aux communes mixtes
+sont répartis au prorata du nombre d’habitants déterminé annuellement par la
+statistique publique cantonale relative à la population résidante permanente.
+5 Les instances communales peuvent financer entièrement le développement
+
+de prestations, qui ne sont pas priorisées par la commission pour l’ensemble
+des instances communales, moyennant l’avis favorable de cette dernière.
+Dans le cas où des prestations développées selon l’alinéa 5 sont
+ultérieurement mises à la disposition de l’ensemble des instances
+communales, les frais initialement engagés par l’instance concernée peuvent
+lui être remboursés. Le cas échéant, le remboursement intervient dans le
+cadre du budget triennal des coûts d’investissement mentionné à l’article 11b,
+alinéa 1.
+6
+
+Budget et
+facturation des
+prestations
+dédiées aux
+instances
+communales
+
+1 Un budget triennal des coûts d’investissement et de
+Art. 11b8)
+fonctionnement qui incombent aux communes municipales et aux communes
+mixtes est établi par la commission.
+2 La part facturée aux communes municipales et aux communes mixtes est
+
+calculée sur la base des montants effectivement comptabilisés sur la période.
+Ressources
+humaines liées
+aux prestations
+dédiées aux
+instances
+communales
+
+Art. 11c8) 1 Le Service de l’informatique met à la disposition des instances
+communales le personnel nécessaire à la réalisation des prestations qui leur
+sont dédiées et à la coordination avec les prestations offertes par l’Etat.
+2 Les coûts relatifs au
+
+personnel sont portés au budget triennal et répartis
+conformément à l’article 11a, alinéa 3.
+
+5
+
+170.42
+
+3 Les autres prestations propres des représentants de l’Etat et des instances
+
+communales ne sont pas facturées.
 Extension aux
 prestations des
-communes et
-des organes tiers
+organes tiers
 
-Art. 12 1 Sur la base d'une convention passée avec l'Etat, les communes et
-les organes tiers peuvent également offrir des prestations par le biais du
-guichet virtuel sécurisé.
-2 La convention définit
+Art. 127) 1 Sur la base d'une convention passée avec l'Etat, les organes tiers
+peuvent également offrir des prestations par le biais du guichet virtuel
+sécurisé.
+2 La convention définit en particulier la participation de l'organe tiers aux frais
 
-en particulier la participation de la commune ou de
-l'organe tiers aux frais d'investissement et de fonctionnement du guichet
-virtuel sécurisé.
+d'investissement et de fonctionnement du guichet virtuel sécurisé.
 Utilisation du
 guichet virtuel
 sécurisé
@@ -204,23 +302,15 @@ sécurisé pour certaines prestations; il peut en particulier prévoir une rédu
 des émoluments prévus par la législation si une baisse effective et
 correspondante de la charge de travail des administrations publiques peut en
 découler.
-
-4
-
-170.42
 3. Obligation
 
-3 Le Gouvernement peut, par voie d'ordonnance, astreindre des communes,
+3
 
-des organes tiers et certaines catégories d'utilisateurs, par exemple un corps
-de métier, à utiliser le guichet virtuel sécurisé pour des prestations
-particulières si cela entraîne une amélioration sensible de l'efficience de
-l'administration publique.
 Contrat
 d'utilisation
 
-Art. 14 L'utilisateur passe un contrat écrit d'utilisation avec la Chancellerie
-d'Etat afin d'accéder aux prestations du guichet virtuel sécurisé.
+Art. 147) L'utilisateur passe un contrat d'utilisation afin d'accéder aux
+prestations du guichet virtuel sécurisé.
 
 Représentant
 
@@ -228,8 +318,14 @@ Art. 15 Un représentant légal ou contractuel peut avoir accès aux données et
 aux informations relatives à la personne qu'il représente et agir en son nom
 par le biais du guichet virtuel sécurisé, s'il justifie de ses pouvoirs de
 représentation auprès de la Chancellerie d'Etat.
-SECTION 5 : Protection des données
 
+Le Gouvernement peut, par voie d'ordonnance, astreindre des instances
+communales, des organes tiers et certaines catégories d'utilisateurs, par
+exemple un corps de métier, à utiliser le guichet virtuel sécurisé pour des
+prestations particulières si cela entraîne une amélioration sensible de
+l'efficience de l'administration publique.7)
+
+SECTION 5 : Protection des données
 Accès à des
 données
 personnelles
@@ -237,6 +333,9 @@ personnelles
 Art. 16 1 Des données personnelles concernant un utilisateur peuvent être
 rendues accessibles :
 a) à l'utilisateur lui-même;
+6
+
+170.42
 b) au représentant de l'utilisateur, lorsque ce dernier y a expressément
 consenti.
 2 Après avoir consulté la commission, le Gouvernement peut prévoir, par voie
@@ -257,26 +356,41 @@ Les administrations publiques et les utilisateurs au sens de l'alinéa 2 ne
 peuvent avoir accès aux informations disponibles sur le guichet virtuel
 sécurisé que si celles-ci sont en rapport étroit avec leurs activités légales et
 professionnelles.
-
-5
-
-170.42
-
 Conservation
 des données
 
 Art. 17 1 A l’exception de l’historique temporaire des transactions (art. 9), les
 données transmises par les utilisateurs ne sont pas conservées dans le
 système du guichet virtuel sécurisé.
-2 Des données sur les utilisateurs ne peuvent être enregistrées, à l’exception
+2 Des statistiques anonymes de fréquentation du site peuvent être constituées
 
-de la constitution de statistiques anonymes de fréquentation du site.
+et enregistrées sur le système du guichet virtuel sécurisé.7)
+3 Les données, y compris sensibles, envoyées par l’utilisateur sur le guichet
+
+virtuel sécurisé sont susceptibles d’être stockées dans les systèmes
+informatiques de l’Etat et mises à la disposition des unités administratives ou
+des instances communales qui en sont les destinataires.8)
+Hébergement et
+utilisation de
+services
+informatiques en
+nuage
+
+Art. 17a8) Le recours à des services informatiques en nuage pour héberger
+tout ou partie du guichet virtuel sécurisé ou l’utilisation de solutions
+informatiques en nuage est possible moyennant le respect de la législation
+relative à la protection des données.
+
 Renvoi
 
 Art. 18 Au surplus, la législation relative à la protection des données
 s'applique.
-SECTION 6 : Responsabilité
 
+7
+
+170.42
+
+SECTION 6 : Responsabilité
 Responsabilité
 de l'Etat
 
@@ -287,13 +401,14 @@ de l'incapacité d'accéder au guichet virtuel sécurisé ou d'utiliser celui-ci
 guichet virtuel sécurisé, sans garantie quant à leur véracité; leur inexactitude
 éventuelle n'entraîne aucune responsabilité de l'Etat.
 Responsabilité
-des communes
-et des organes
-tiers
+des instances
+communales et
+des organes tiers
 
-Art. 20 Les communes et les organes tiers qui offrent des prestations par le
-biais du guichet virtuel sécurisé sont seuls responsables des données
-fournies et des dommages qu'ils pourraient causer aux utilisateurs.
+Art. 207) Les instances communales et les organes tiers qui offrent des
+prestations par le biais du guichet virtuel sécurisé sont seuls responsables
+des données fournies et des dommages qu'ils pourraient causer aux
+utilisateurs.
 
 Responsabilité
 de l'utilisateur
@@ -302,7 +417,7 @@ Art. 21 1 L'utilisateur est seul responsable de son système informatique.
 2 Il supporte tous les risques résultant de l'utilisation par un tiers de ses droits
 
 d'accès.
-SECTION 7 : Dispositions diverses et finales
+SECTION 7 : Dispositions diverses, transitoire et finales7)
 Renvoi
 
 Art. 22 Pour le surplus, le Code de procédure administrative 2) régit la
@@ -316,15 +431,26 @@ Art. 23 1 L'utilisation du guichet virtuel sécurisé est en principe gratuite.
 Un émolument peut toutefois être prévu dans le contrat d'utilisation
 lorsqu'une catégorie d'utilisateurs a accès à des prestations particulières
 occasionnant des frais aux administrations publiques.
-6
-
-170.42
 3 Un émolument peut être prélevé lorsqu'un utilisateur requiert un nouveau
 
 droit d'accès ou une intervention technique particulière.
 4 Pour le surplus, les dispositions de la législation sur les émoluments sont
 
 réservées.
+
+8
+
+170.42
+
+Disposition
+transitoire
+
+Art 23a8) En dérogation aux articles 11a, alinéa 3, et 11c, alinéa 2, les coûts
+de développement et de fonctionnement des prestations bénéficiant
+totalement ou partiellement aux instances communales ainsi que les coûts
+relatifs au personnel des années 2023 et 2024 sont pris en charge par l’Etat
+jusqu’à un montant maximum de 556 400 francs.
+
 Exécution
 
 Art. 24 1 Le Gouvernement règle, par voie d'ordonnance, les dispositions
@@ -353,6 +479,10 @@ Référendum
 
 Art. 26 La présente loi est soumise au référendum facultatif.
 
+9
+
+170.42
+
 Entrée en
 vigueur
 
@@ -365,20 +495,26 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : André Burri
 Le secrétaire : Jean-Baptiste Maître
 
-7
-
-170.42
-
 1)
 2)
 3)
 4)
 5)
+6)
+
+7)
+
+8)
 
 RSJU 101
 RSJU 175.1
 RSJU 176.21
 Texte inséré dans ledit décret
 1er mai 2012
+Nouvelle teneur du titre selon le ch. I de la loi du 6 septembre 2023, en vigueur depuis le
+1er décembre 2023
+Nouvelle teneur selon le ch. I de la loi du 6 septembre 2023, en vigueur depuis le
+1er décembre 2023
+Introduit par le ch. I de la loi du 6 septembre 2023, en vigueur depuis le 1er décembre 2023
 
-8
+10
