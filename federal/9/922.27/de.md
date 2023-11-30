@@ -5,20 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1678_1678_1678"
 title: "Verordnung vom 30. April 1990 über die Regulierung von Steinbockbeständen (VRS)"
 short: "VRS"
 lang: "de"
-version: "1996-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1678_1678_1678/19960801/de/xml/fedlex-data-admin-ch-eli-cc-1990-1678_1678_1678-19960801-de-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1678_1678_1678/20231201/de/xml/fedlex-data-admin-ch-eli-cc-1990-1678_1678_1678-20231201-de-xml.xml"
 format: "akn"
 ---
 
 922.27
 
+Diese Verordnung wird vom 1. Dez. 2023 bis zum 31. Jan. 2025 <br>aufgehoben (AS **2023** 662).
+
 Verordnung <br>über die Regulierung von Steinbockbeständen
 
 (VRS)
 
-vom 30. April 1990 (Stand am 1. Oktober 1996)
+vom 30. April 1990 (Stand am 1. Dezember 2023)
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation*[^1]*,
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation[^1],
 
 gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes vom 20. Juni 1986[^2] <br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) <br>und Artikel 4 Absatz 4 der Verordnung vom 29. Februar 1988[^3] <br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel,
 
