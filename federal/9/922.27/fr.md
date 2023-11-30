@@ -5,20 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1678_1678_1678"
 title: "Ordonnance du 30 avril 1990 sur la régulation des populations de bouquetins (ORB)"
 short: "ORB"
 lang: "fr"
-version: "1996-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1678_1678_1678/19960801/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1678_1678_1678-19960801-fr-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1678_1678_1678/20231201/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1678_1678_1678-20231201-fr-xml.xml"
 format: "akn"
 ---
 
 922.27
 
+Cette ordonnance est abrogée du 1<sup>er</sup> déc. 2023 au 31 janv. 2025 <br>(RO **2023** 662).
+
 Ordonnance <br>sur la régulation des populations de bouquetins
 
 (ORB)
 
-du 30 avril 1990 (Etat le 1<sup>er</sup> octobre 1996)
+du 30 avril 1990 (État le 1<sup>er</sup> décembre 2023)
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication,*[^1]*
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication,[^1]
 
 vu l’art. 7, al. 3, de la loi du 20 juin 1986[^2] sur la chasse (LChP);<br>vu l’art. 4, al. 4, de l’ordonnance du 29 février 1988[^3] sur la chasse (OChP),
 
