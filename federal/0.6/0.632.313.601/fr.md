@@ -4,8 +4,8 @@ sr: "0.632.313.601"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/240"
 title: "Accord de libre-échange du 27 juin 2016 entre les États de l'AELE et la Géorgie (avec annexes)"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/240/20180501/fr/xml/fedlex-data-admin-ch-eli-cc-2018-240-20180501-fr-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/240/20231201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-240-20231201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 8 février 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> mai 2018
 
-(Etat le 1<sup>er</sup> mai 2018)
+(État le 1<sup>er</sup> décembre 2023)
 
 *Préambule*
 
@@ -184,7 +184,7 @@ Conformément à l’Annexe III et dans le but de faciliter les échanges entre 
 
 ###### Art. 2.12 Entreprises commerciales d’État
 
-L’art. XVII du GATT 1994[^19] et le Mémorandum d’accord sur l’interprétation de l’Article XVII de l’Accord général sur les tarifs douaniers et le commerce de 1994[^20] s’appliquent; ils sont incorporés au présent Accord et en font partie intégrante *mut**a**tis mutandis*.
+L’art. XVII du GATT 1994[^19] et le Mémorandum d’accord sur l’interprétation de l’Article XVII de l’Accord général sur les tarifs douaniers et le commerce de 1994[^20] s’appliquent; ils sont incorporés au présent Accord et en font partie intégrante *mutatis mutandis*.
 
 ###### Art. 2.13 Subventions et mesures compensatoires
 
@@ -194,7 +194,7 @@ L’art. XVII du GATT 1994[^19] et le Mémorandum d’accord sur l’interpréta
 
 ###### Art. 2.14 Mesures antidumping
 
-<sup>1.</sup> Les Parties s’efforcent de ne pas engager des procédures antidumping les unes contre les autres en vertu de l’art. VI du GATT 1994[^23] et de l’Accord de l’OMC sur la mise en œuvre de l’art. VI du GATT 1994 (ci-après dénommé «Accord *antidu**m**ping*»)[^24].
+<sup>1.</sup> Les Parties s’efforcent de ne pas engager des procédures antidumping les unes contre les autres en vertu de l’art. VI du GATT 1994[^23] et de l’Accord de l’OMC sur la mise en œuvre de l’art. VI du GATT 1994 (ci-après dénommé «Accord *antidumping*»)[^24].
 
 <sup>2.</sup> Avant d’ouvrir une enquête en vertu de l’Accord *antidumping*, une Partie qui a été saisie d’une demande dûment documentée adresse une notification écrite à la Partie dont les marchandises sont soupçonnées faire l’objet de dumping, tout en ménageant une période de 60 jours pour mener des consultations en vue de trouver une solution mutuellement acceptable. Les consultations ont lieu au sein du Comité mixte, si l’une des Parties en fait la demande, dans un délai de 20 jours à compter de la réception de la notification[^25].
 
@@ -1349,6 +1349,8 @@ Liste des annexes
 | **Annex XIV** | Reservations Appendix 1 – Georgia Appendix 2 – Iceland Appendix 3 – Liechtenstein Appendix 4 – Norway Appendix 5 – Switzerland |
 | **Annex XV** | Protection of Intellectual Property |
 | **Annex XVI** | Government Procurement |
+| **Joint Committee Decisions** |  |
+| No 2/22 | Amendment to Annex II |
 
 Champ d’application le 14 mars 2018
 
