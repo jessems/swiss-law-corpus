@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20C/1/1/versions/2357/show_as_json"
+version: "2023-12-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20C/1/1/versions/2449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7162"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Brandschutz und die Feuerwehr
 
 (Brandschutzgesetz)
 
-Vom 07.05.1995 (Stand 01.01.2023)
+Vom 07.05.1995 (Stand 01.12.2023)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -78,7 +78,7 @@ Vom 07.05.1995 (Stand 01.01.2023)
 - c. Ausbildung der Vollzugsorgane;
 - d. \* Beratung von Bauherrschaft und Baufachleuten in Belangen der Verhütung von Feuer-, Elementar- und anderen Schadenereignissen sowie die Erteilung von Empfehlungen;
 - e. Information der Öffentlichkeit über die Schadenverhütung.
-- f. \* Erteilung der Zulassung für die Kaminfeger und deren Beaufsichtigung.
+- f. \* Erteilung und Entzug der Zulassung für die Kaminfeger und deren Beaufsichtigung.
 
 <sup>2</sup> Besteht bei Trockenheit oder Wasserknappheit bzw. bei Veranstaltungen die Möglichkeit erhöhter Brandgefahr, ordnet die Glarnersach die erforderlichen Massnahmen an; sie kann Verbote aussprechen. \*
 
@@ -132,8 +132,8 @@ Vom 07.05.1995 (Stand 01.01.2023)
 
 - a. \* höhere Fachprüfung;
 - b. \* ausreichende Berufshaftpflichtversicherung;
-- c. \* Kenntnisse der Brandschutzvorschriften;
-- d. \* Gegenrecht des betreffenden Kantons bei ausserkantonalen Gesuchstellenden.
+- c. \* Kenntnisse der Brandschutzvorschriften.
+- d. \* …
 
 <sup>3</sup> Die Zulassung kann mit Auflagen verbunden werden, insbesondere mit der Pflicht, die Kontroll- und Reinigungsarbeiten im ganzen Kanton, auch in abgelegenen Gebieten, zu verhältnismässigen Kosten auszuführen. \*
 
@@ -151,14 +151,30 @@ Vom 07.05.1995 (Stand 01.01.2023)
 
 ###### Art. 19 Entzug der Zulassung \*
 
-<sup>1</sup> Die Zulassung für die Ausübung der Kaminfegertätigkeit kann entzogen werden, wenn deren Inhaber \*
+<sup>1</sup> Die Zulassung für die Ausübung der Kaminfegertätigkeit kann von der Glarnersach entzogen werden, wenn deren Inhaber: \*
 
 - a. \* gegen Berufspflichten verstösst oder brandschutzrechtliche Bestimmungen verletzt;
 - b. \* die berufliche Stellung missbräuchlich ausnützt oder Handlungen vornimmt, die mit dem Kaminfegerdienst unvereinbar sind.
 
 <sup>2</sup> … \*
 
+<sup>3</sup> Der Regierungsrat regelt die erforderlichen Einzelheiten. \*
+
 ###### Art. 20 \* …
+
+## 2.4. Gebühren \*
+
+###### Art. 20a \* Grundsatz
+
+<sup>1</sup> Die Glarnersach kann für ihre Verrichtungen, insbesondere die Erteilung der Zulassung an Kaminfeger, die Durchführung von Kontrollen und weitere Dienstleistungen kostendeckende Gebühren erheben.
+
+<sup>2</sup> Die Gebühren sind von derjenigen Person zu tragen, welche die Amtshandlung in eigenem Interesse beantragt oder durch ihr Verhalten veranlasst hat.
+
+###### Art. 20b \* Höhe
+
+<sup>1</sup> Die Gebühren werden nach Aufwand festgelegt und können bis 5000 Franken betragen.
+
+<sup>2</sup> Der Verwaltungsrat der Glarnersach bestimmt die Ansätze in einem Gebührentarif und regelt die weiteren Einzelheiten der Bemessung.
 
 # 3. Schadenbekämpfung
 
@@ -610,6 +626,14 @@ SBE VI/1 48
 | 05.05.2013 | 01.01.2014 | Art. 49a | eingefügt | SBE 2013 22 |
 | 04.05.2014 | 01.09.2014 | Art. 45 Abs. 4 | geändert | SBE 2014 41 |
 | 05.09.2021 | 01.01.2023 | Art. 6a | eingefügt | SBE 2022 47 |
+| 01.05.2022 | 01.12.2023 | Art. 9 Abs. 1, f. | geändert | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 17 Abs. 2, c. | geändert | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 17 Abs. 2, d. | aufgehoben | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 19 Abs. 1 | geändert | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 19 Abs. 3 | eingefügt | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Titel 2.4. | eingefügt | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 20a | eingefügt | SBE 2023 35 |
+| 01.05.2022 | 01.12.2023 | Art. 20b | eingefügt | SBE 2023 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -633,6 +657,7 @@ SBE VI/1 48
 | Art. 9 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 9 Abs. 1, d. | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 9 Abs. 1, f. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 9 Abs. 1, f. | 01.05.2022 | 01.12.2023 | geändert | SBE 2023 35 |
 | Art. 9 Abs. 2 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 10 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
 | Art. 11 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
@@ -655,7 +680,9 @@ SBE VI/1 48
 | Art. 17 Abs. 2, a. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 17 Abs. 2, b. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 17 Abs. 2, c. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 17 Abs. 2, c. | 01.05.2022 | 01.12.2023 | geändert | SBE 2023 35 |
 | Art. 17 Abs. 2, d. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 17 Abs. 2, d. | 01.05.2022 | 01.12.2023 | aufgehoben | SBE 2023 35 |
 | Art. 17 Abs. 3 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 17 Abs. 4 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 18 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
@@ -668,11 +695,16 @@ SBE VI/1 48
 | Art. 19 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
 | Art. 19 Abs. 1 | 04.05.2003 | 01.01.2004 | geändert | SBE VIII/8 437 |
 | Art. 19 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 19 Abs. 1 | 01.05.2022 | 01.12.2023 | geändert | SBE 2023 35 |
 | Art. 19 Abs. 1, a. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 19 Abs. 1, b. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 19 Abs. 2 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Art. 19 Abs. 3 | 01.05.2022 | 01.12.2023 | eingefügt | SBE 2023 35 |
 | Art. 20 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 44 |
 | Art. 20 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Titel 2.4. | 01.05.2022 | 01.12.2023 | eingefügt | SBE 2023 35 |
+| Art. 20a | 01.05.2022 | 01.12.2023 | eingefügt | SBE 2023 35 |
+| Art. 20b | 01.05.2022 | 01.12.2023 | eingefügt | SBE 2023 35 |
 | Art. 21 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 22 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 22 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 44 |
