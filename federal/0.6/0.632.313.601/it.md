@@ -4,8 +4,8 @@ sr: "0.632.313.601"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/240"
 title: "Accordo di libero scambio del 27 giugno 2016 tra gli Stati dell'AELS e la Georgia (con allegati)"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/240/20180501/it/xml/fedlex-data-admin-ch-eli-cc-2018-240-20180501-it-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/240/20231201/it/xml/fedlex-data-admin-ch-eli-cc-2018-240-20231201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo di libero scambio<br>tra gli Stati dell’AELS e la Georgia
 
-Concluso a Berna il 27 giugno 2016
+Concluso a Berna il 27 giugno 2016<br>Approvato dall’Assemblea federale il 29 settembre 2017[^1]<br>Strumento di ratifica depositato dalla Svizzera l’8 febbraio 2018<br>Entrato in vigore per la Svizzera il 1° maggio 2018
 
-Approvato dall’Assemblea federale il 29 settembre 2017[^1]
-
-Strumento di ratifica depositato dalla Svizzera l’8 febbraio 2018
-
-Entrato in vigore per la Svizzera il 1° maggio 2018
-
-(Stato 1° maggio 2018)
+(Stato 1° dicembre 2023)
 
 *Preambolo*
 
@@ -1218,7 +1212,7 @@ Il Comitato misto:
 
 ###### Art. 12.5 Procedure del tribunale arbitrale
 
-<sup>1.</sup> Salvo altrimenti disposto dal presente Accordo o convenuto dalle Parti in causa, le procedure del tribunale sono disciplinate dalle Regole opzionali, *mutatis muta**n**dis*.
+<sup>1.</sup> Salvo altrimenti disposto dal presente Accordo o convenuto dalle Parti in causa, le procedure del tribunale sono disciplinate dalle Regole opzionali, *mutatis mutandis*.
 
 <sup>2.</sup> Il tribunale arbitrale esamina la questione per la quale è stata richiesta la sua istituzione alla luce delle disposizioni pertinenti del presente Accordo, interpretate conformemente alle norme di interpretazione consuetudinarie del diritto internazionale pubblico.
 
@@ -1349,6 +1343,8 @@ Lista degli allegati
 | **Annex XIV** | Reservations Appendix 1 – Georgia Appendix 2 – Iceland Appendix 3 – Liechtenstein Appendix 4 – Norway Appendix 5 – Switzerland |
 | **Annex XV** | Protection of Intellectual Property |
 | **Annex XVI** | Government Procurement |
+| **Joint Committee Decisions** |  |
+| No 2/22 | Amendment to Annex II |
 
 Campo d’applicazione il 14 marzo 2018
 
@@ -1369,7 +1365,7 @@ Campo d’applicazione il 14 marzo 2018
 [^7]: RS 0.632.20, all. 1A.6
 [^8]: RS 0.632.20, all. 1A.4
 [^9]: RS 0.631.112.514
-[^10]: RS 0.632.20, allegato 1A.1
+[^10]: RS 0.632.20, all. 1A.1
 [^11]: La Svizzera applica dazi in base al peso e alla quantità piuttosto che secondo il principio ad valorem.
 [^12]: RS 0.632.20, all. 1A.1
 [^13]: RS 0.632.20, all. 1A.9

@@ -4,8 +4,8 @@ sr: "0.632.313.601"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/240"
 title: "Freihandelsabkommen vom 27. Juni 2016 zwischen den EFTA-Staaten und Georgien (mit Anhängen)"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/240/20180501/de/xml/fedlex-data-admin-ch-eli-cc-2018-240-20180501-de-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/240/20231201/de/xml/fedlex-data-admin-ch-eli-cc-2018-240-20231201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 8. Februar 2018
 
 In Kraft getreten am 1. Mai 2018
 
-(Stand am 1. Mai 2018)
+(Stand am 1. Dezember 2023)
 
 *Präambel*
 
@@ -624,7 +624,7 @@ Artikel XIV des GATS[^63] ist anwendbar und wird hiermit *mutatis mutandis* in d
 
 ###### Art. 6.11 Ausnahmen zur Wahrung der Sicherheit
 
-Artikel XIV<sup>bis</sup> Absatz 1 des GATS[^64] ist anwendbar und wird hiermit *mutatis muta**n**dis* in dieses Kapitel übernommen und zu dessen Bestandteil erklärt.
+Artikel XIV<sup>bis</sup> Absatz 1 des GATS[^64] ist anwendbar und wird hiermit *mutatis mutandis* in dieses Kapitel übernommen und zu dessen Bestandteil erklärt.
 
 ###### Art. 6.12 Überprüfung
 
@@ -1337,8 +1337,8 @@ Liste der Anhänge
 | **Annex II** | Rules of Origin |
 | **Annex III** | Trade Facilitation |
 | **Annex IV** | Mandate Sub-committee on Trade in Goods |
-| **Annex V** | Schedule of Tariff Commitments on Agricultural Products – Iceland and Georgia |
-| **Annex VI** | Schedule of Tariff Commitments on Agricultural Products – Norway and Georgia |
+| **Annex V** | Schedule of Tariff Commitments on Agricultural Products – Iceland and <br>Georgia |
+| **Annex VI** | Schedule of Tariff Commitments on Agricultural Products – Norway and <br>Georgia |
 | **Annex VII** | Schedule of Tariff Commitments on Agricultural Products – Switzerland and the Georgia |
 | **Annex VIII** | Schedule of Specific Commitments Appendix 1 – Georgia Appendix 2 – Iceland Appendix 3 – Liechtenstein Appendix 4 – Norway Appendix 5 – Switzerland |
 | **Annex IX** | List of MFN Exemptions Appendix 1 – Georgia Appendix 2 – Iceland Appendix 3 – Liechtenstein Appendix 4 – Norway Appendix 5 – Switzerland |
@@ -1349,6 +1349,8 @@ Liste der Anhänge
 | **Annex XIV** | Reservations Appendix 1 – Georgia Appendix 2 – Iceland Appendix 3 – Liechtenstein Appendix 4 – Norway Appendix 5 – Switzerland |
 | **Annex XV** | Protection of Intellectual Property |
 | **Annex XVI** | Government Procurement |
+| **Joint Committee Decisions** |  |
+| No 2/2022 | Amendment to Annex II |
 
 Geltungsbereich am 14. März 2018
 
