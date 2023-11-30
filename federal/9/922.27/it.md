@@ -5,26 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1678_1678_1678"
 title: "Ordinanza del 30 aprile 1990 sulla regolazione degli effettivi degli stambecchi (ORES)"
 short: "ORES"
 lang: "it"
-version: "1996-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1678_1678_1678/19960801/it/xml/fedlex-data-admin-ch-eli-cc-1990-1678_1678_1678-19960801-it-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1678_1678_1678/20231201/it/xml/fedlex-data-admin-ch-eli-cc-1990-1678_1678_1678-20231201-it-xml.xml"
 format: "akn"
 ---
 
-[^1]¶ (Stato il 1° ottobre 1996)
-
-922.27<br>
-
 922.27
+
+La presente ordinanza è abrogata dal 1° dic. 2023 al 31 gen. 2025 <br>(RU **2023** 662).
 
 Ordinanza<br>sulla regolazione degli effettivi degli stambecchi
 
 (ORES)
 
-del 30 aprile 1990 (Stato il 1° ottobre 1996)
+del 30 aprile 1990 (Stato 1° dicembre 2023)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle <br>comunicazioni,*[^2]*
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle <br>comunicazioni,[^1]
 
-visto l’articolo 7 capoverso 3 della legge del 20 giugno 1986[^3] sulla caccia (LCP);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 29 febbraio 1988[^4] sulla caccia (OCP),
+visto l’articolo 7 capoverso 3 della legge del 20 giugno 1986[^2] sulla caccia (LCP);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 29 febbraio 1988[^3] sulla caccia (OCP),
 
 ordina:
 
@@ -63,7 +61,7 @@ Si distinguono le seguenti classi d’età e di sesso:
 
 ###### Art. 4 Notificazione dei dati riguardanti le singole colonie
 
-<sup>1</sup> Gli effettivi vanno notificati entro la fine dell’anno all’Ufficio federale dell’am-biente (UFAM)[^5].
+<sup>1</sup> Gli effettivi vanno notificati entro la fine dell’anno all’Ufficio federale dell’am-biente (UFAM)[^4].
 
 <sup>2</sup> L’UFAM elabora i moduli per la notificazione e li mette a disposizione dei Cantoni.
 
@@ -101,7 +99,7 @@ Si distinguono le seguenti classi d’età e di sesso:
 
 <sup>2</sup>
 
-L’UFAM approva i piani di abbattimento. Esso può far dipendere da oneri l’approvazione quando:[^6]
+L’UFAM approva i piani di abbattimento. Esso può far dipendere da oneri l’approvazione quando:[^5]
 
 - a. detti piani non sono conformi all’articolo 6;
 - b. i controlli mostrano un’esecuzione insufficiente dei piani di abbattimento dell’anno precedente;
@@ -147,9 +145,8 @@ Per le notificazioni e le approvazioni nel senso degli articoli 8 e 9 vale, per 
 
 La presente ordinanza entra in vigore il 1° gennaio 1991.
 
-[^1]: RU 1990 1678
-[^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^3]: RS 922.0
-[^4]: RS 922.01
-[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^6]: Nuovo testo giusta il n. I 29 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^2]: RS 922.0
+[^3]: RS 922.01
+[^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta il n. I 29 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
