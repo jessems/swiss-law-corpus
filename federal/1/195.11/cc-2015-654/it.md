@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/654"
 title: "Ordinanza del 7 ottobre 2015 concernente persone e istituzioni svizzere all'estero (Ordinanza sugli Svizzeri all'estero, OSEst)"
 short: "OSEst"
 lang: "it"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20151101/it/xml/fedlex-data-admin-ch-eli-cc-2015-654-20151101-it-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20231201/it/xml/fedlex-data-admin-ch-eli-cc-2015-654-20231201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente persone e istituzioni svizzere all’estero
 
 (Ordinanza sugli Svizzeri all’estero, OSEst)
 
-del 7 ottobre 2015 (Stato 1° novembre 2015)
+del 7 ottobre 2015 (Stato 1° dicembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -84,7 +84,7 @@ Le persone iscritte nel registro degli Svizzeri all’estero sono tenute a notif
 
 <sup>1</sup> Gli Svizzeri all’estero che intendono esercitare i loro diritti politici lo comunicano alla rappresentanza competente per scritto o presentandosi di persona.
 
-<sup>2</sup> Gli Svizzeri all’estero con domicilio nel Principato del Liechtenstein si annunciano presso l’ufficio designato dal Cantone di San Gallo, che assume nei loro confronti i compiti di una rappresentanza. Il DFAE disciplina le relative procedure amministrative con il Cantone di San Gallo.
+<sup>2</sup> ...[^3]
 
 <sup>3</sup>
 
@@ -97,7 +97,7 @@ Al momento dell’annuncio, gli Svizzeri all’estero indicano:
 - e. l’ultimo Comune di domicilio in Svizzera e, se diverso, l’ultimo domicilio politico in Svizzera;
 - f. tutti i Comuni e i Cantoni d’origine.
 
-<sup>4</sup> La rappresentanza o l’ufficio designato dal Cantone di San Gallo inoltra l’annuncio al Comune di voto.
+<sup>4</sup> La rappresentanza inoltra l’annuncio al Comune di voto.[^4]
 
 ###### Art. 8 Comune di voto (art. 18 cpv. 1 e 2 LSEst)
 
@@ -426,7 +426,7 @@ La Confederazione rimborsa le spese sostenute al Cantone di dimora se sono soddi
 
 ###### Art. 42 Diritto di azione della DC
 
-Se la Confederazione, in virtù delle disposizioni del presente capitolo, presta aiuto sociale a una persona che ha diritto a contributi di mantenimento secondo l’articolo 276 o all’assistenza secondo l’articolo 328 del Codice civile[^3] (CC), la DC è legittimata a fare valere, nei confronti del debitore del mantenimento, i diritti trasmessi alla Confederazione secondo gli articoli 289 capoverso 2 e 329 capoverso 3 CC.
+Se la Confederazione, in virtù delle disposizioni del presente capitolo, presta aiuto sociale a una persona che ha diritto a contributi di mantenimento secondo l’articolo 276 o all’assistenza secondo l’articolo 328 del Codice civile[^5] (CC), la DC è legittimata a fare valere, nei confronti del debitore del mantenimento, i diritti trasmessi alla Confederazione secondo gli articoli 289 capoverso 2 e 329 capoverso 3 CC.
 
 ## Capitolo 5: Altre prestazioni di sostegno
 
@@ -434,7 +434,7 @@ Se la Confederazione, in virtù delle disposizioni del presente capitolo, presta
 
 ###### Art. 43 Scopo
 
-<sup>1</sup> Con la designazione di «Fondo di aiuto per i cittadini svizzeri all’estero» (Fondo) è istituito un fondo speciale ai sensi dell’articolo 52 della legge federale del 7 ottobre 2005[^4] sulle finanze della Confederazione. Il Fondo è composto dai fondi speciali, dalle donazioni e dai legati menzionati nell’allegato e rimane vincolato agli scopi e alle condizioni di questi ultimi.
+<sup>1</sup> Con la designazione di «Fondo di aiuto per i cittadini svizzeri all’estero» (Fondo) è istituito un fondo speciale ai sensi dell’articolo 52 della legge federale del 7 ottobre 2005[^6] sulle finanze della Confederazione. Il Fondo è composto dai fondi speciali, dalle donazioni e dai legati menzionati nell’allegato e rimane vincolato agli scopi e alle condizioni di questi ultimi.
 
 <sup>2</sup> Il Fondo serve a prevenire o attenuare casi di rigore e situazioni di indigenza di Svizzeri all’estero qualora non siano possibili altre forme di aiuto basate sulla presente ordinanza.
 
@@ -455,7 +455,7 @@ Possono beneficiare delle prestazioni del Fondo:
 
 <sup>1</sup> Il patrimonio del Fondo è amministrato separatamente dall’Amministrazione federale delle finanze.
 
-<sup>2</sup> La rimunerazione del patrimonio del Fondo è retta dall’articolo 70 capoverso 2 dell’ordinanza del 5 aprile 2006[^5] sulle finanze della Confederazione.
+<sup>2</sup> La rimunerazione del patrimonio del Fondo è retta dall’articolo 70 capoverso 2 dell’ordinanza del 5 aprile 2006[^7] sulle finanze della Confederazione.
 
 <sup>3</sup> Gli utili da capitale, i proventi degli interessi e gli altri ricavi sono accreditati annualmente al Fondo.
 
@@ -593,9 +593,9 @@ In caso di rapimenti di minori, gli aiuti del DFAE al genitore interessato o al 
 
 Sono fatte salve le disposizioni delle seguenti convenzioni:
 
-- a. Convenzione europea del 20 maggio 1980[^6] sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
-- b. Convenzione del 25 ottobre 1980[^7] sugli aspetti civili del rapimento internazionale di minori;
-- c. Convenzione dell’Aia del 19 ottobre 1996[^8] sulla protezione dei minori.
+- a. Convenzione europea del 20 maggio 1980[^8] sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
+- b. Convenzione del 25 ottobre 1980[^9] sugli aspetti civili del rapimento internazionale di minori;
+- c. Convenzione dell’Aia del 19 ottobre 1996[^10] sulla protezione dei minori.
 
 ###### Art. 56 Procedimenti giudiziari all’estero (art. 45 LSEst)
 
@@ -722,11 +722,11 @@ La legalizzazione è rifiutata in particolare se:
 - b. sussistono dubbi circa l’autenticità del sigillo o della firma;
 - c. non si può escludere del tutto il rischio di ripercussioni negative sull’immagine della Svizzera, in particolare se vi sono sospetti di riciclaggio di denaro, fuga di capitali o evasione fiscale;
 - d. il contenuto dei documenti presentati è palesemente dubbio;
-- e. per la legalizzazione del documento è richiesta la postilla secondo la Convenzione del 5 ottobre 1961[^9] che sopprime la legalizzazione degli atti pubblici esteri.
+- e. per la legalizzazione del documento è richiesta la postilla secondo la Convenzione del 5 ottobre 1961[^11] che sopprime la legalizzazione degli atti pubblici esteri.
 
 ###### Art. 70 Legalizzazione di decisioni e documenti esteri concernenti lo stato civile
 
-La legalizzazione di decisioni e documenti esteri concernenti lo stato civile trasmessi alla rappresentanza per l’inoltro alle autorità svizzere competenti in materia di stato civile al fine della documentazione nel registro dello stato civile svizzero è disciplinata, fatti salvi i trattati internazionali, dall’articolo 5 dell’ordinanza del 28 aprile 2004[^10] sullo stato civile.
+La legalizzazione di decisioni e documenti esteri concernenti lo stato civile trasmessi alla rappresentanza per l’inoltro alle autorità svizzere competenti in materia di stato civile al fine della documentazione nel registro dello stato civile svizzero è disciplinata, fatti salvi i trattati internazionali, dall’articolo 5 dell’ordinanza del 28 aprile 2004[^12] sullo stato civile.
 
 ###### Art. 71 Attestazione
 
@@ -774,18 +774,18 @@ Il DFAE può emanare disposizioni concernenti la nomina, i compiti e le competen
 
 Sono abrogati:
 
-- 1. l’ordinanza del 16 ottobre 1991[^11] sui diritti politici degli Svizzeri all’estero;
-- 2. il regolamento del servizio diplomatico e consolare svizzero, del 24 novembre 1967[^12];
-- 3. l’ordinanza del 26 febbraio 2003[^13] concernente il sostegno finanziario alle istituzioni degli Svizzeri all’estero;
-- 4. l’ordinanza del 4 novembre 2009[^14] sull’aiuto sociale e i prestiti ai cittadini svizzeri all’estero.
+- 1. l’ordinanza del 16 ottobre 1991[^13] sui diritti politici degli Svizzeri all’estero;
+- 2. il regolamento del servizio diplomatico e consolare svizzero, del 24 novembre 1967[^14];
+- 3. l’ordinanza del 26 febbraio 2003[^15] concernente il sostegno finanziario alle istituzioni degli Svizzeri all’estero;
+- 4. l’ordinanza del 4 novembre 2009[^16] sull’aiuto sociale e i prestiti ai cittadini svizzeri all’estero.
 
 ###### Art. 76 Modifica di altri atti normativi
 
-…[^15]
+…[^17]
 
 ###### Art. 77 Disposizione transitoria
 
-I Cantoni possono presentare domande di rimborso delle spese secondo l’articolo 3 della legge federale del 21 marzo 1973[^16] sull’aiuto sociale e i prestiti ai cittadini svizzeri all’estero fino al 30 aprile 2016.
+I Cantoni possono presentare domande di rimborso delle spese secondo l’articolo 3 della legge federale del 21 marzo 1973[^18] sull’aiuto sociale e i prestiti ai cittadini svizzeri all’estero fino al 30 aprile 2016.
 
 ###### Art. 78 Entrata in vigore
 
@@ -817,17 +817,19 @@ Il Fondo di aiuto per i cittadini svizzeri all’estero è composto dai seguenti
 
 [^1]: RS 195.1
 [^2]: RS 211.112.2
-[^3]: RS 210
-[^4]: RS 611.0
-[^5]: RS 611.01
-[^6]: RS 0.211.230.01
-[^7]: RS 0.211.230.02
-[^8]: RS 0.211.231.011
-[^9]: RS 0.172.030.4
-[^10]: RS 211.112.2
-[^11]: [RU 1991 2391, 2002 1758]
-[^12]: [RU 1967 2033, 1978 1402, 2004 2915 art. 99 cpv. 2, 2007 4477 IV n. 8, 2015 357 II]
-[^13]: [RU 2003 505, 2009 6425]
-[^14]: [RU 2009 5861, 2014 3789 I n. 6]
-[^15]: Le mod. possono essere consultate alla RU 2015 3879.
-[^16]: RS 852.1
+[^3]: Abrogato dal n. III dell’O del 25 ott. 2023, con effetto dal 1° dic. 2023 (RU 2023 636).
+[^4]: Nuovo testo giusta il n. III dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^5]: RS 210
+[^6]: RS 611.0
+[^7]: RS 611.01
+[^8]: RS 0.211.230.01
+[^9]: RS 0.211.230.02
+[^10]: RS 0.211.231.011
+[^11]: RS 0.172.030.4
+[^12]: RS 211.112.2
+[^13]: [RU 1991 2391, 2002 1758]
+[^14]: [RU 1967 2033, 1978 1402, 2004 2915 art. 99 cpv. 2, 2007 4477 IV n. 8, 2015 357 II]
+[^15]: [RU 2003 505, 2009 6425]
+[^16]: [RU 2009 5861, 2014 3789 I n. 6]
+[^17]: Le mod. possono essere consultate alla RU 2015 3879.
+[^18]: RS 852.1
