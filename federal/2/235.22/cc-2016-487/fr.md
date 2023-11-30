@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordonnance du 17 août 2016 sur le système d'information E-VERA (O E-VERA)"
 short: "O E-VERA"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20230901-fr-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20231201/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20231201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le système d’information E-VERA
 
 (O E-VERA)
 
-du 17 août 2016 (État le 1<sup>er</sup> septembre 2023)
+du 17 août 2016 (État le 1<sup>er</sup> décembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^1], <br>vu l’art. 63, al. 2, de la loi du 26 septembre 2014 sur les Suisses de l’étranger[^2],
+vu l’art. 29, al. 1, let. a, de la loi fédérale du 18 décembre 2020 sur le traitement des données personnelles par le Département fédéral des affaires étrangères[^1], <br>vu l’art. 63, al. 2, de la loi du 26 septembre 2014 sur les Suisses de l’étranger (LSEtr)[^2],[^3]
 
 arrête:
 
@@ -39,7 +39,7 @@ E-VERA permet au DFAE de remplir ses tâches consulaires au sein des représenta
 - c. la gestion et l’envoi de publications;
 - d. l’établissement de relevés et de statistiques;
 - e la gestion de crises et de catastrophes;
-- f. le concours prêté à la Caisse suisse de compensation (CSC) dans le cadre de l’assurance facultative conformément à l’art. 2 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^3] et à l’art. 3 de l’ordonnance du 26 mai 1961 concernant l’assurance-vieillesse, survivants et invalidité facultative (OAF)[^4].
+- f. le concours prêté à la Caisse suisse de compensation (CSC) dans le cadre de l’assurance facultative conformément à l’art. 2 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^4] et à l’art. 3 de l’ordonnance du 26 mai 1961 concernant l’assurance-vieillesse, survivants et invalidité facultative (OAF)[^5].
 
 ###### Art. 3 Responsabilité
 
@@ -69,7 +69,11 @@ Sont traitées dans E-VERA les données relatives aux personnnes ci‑après:
 
 <sup>1</sup> Toutes les données sont saisies dans E-VERA par les représentations. Le système attribue automatiquement un numéro à toute personne qui y est saisie.
 
-<sup>2</sup> Les numéros AVS saisis dans E-VERA sont vérifiés conformément aux art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^5] et, le cas échéant, corrigés. La Centrale de compensation (CdC) attribue un numéro AVS aux personnes qui n’en ont pas.[^6]
+<sup>1bis</sup> Les communes suisses peuvent transmettre sous forme électronique à E-VERA les annonces des personnes visées à l’art. 5, let. a à d, qui partent à l’étranger (art. 12, al. 4, LSEtr) ou qui rentrent en Suisse (art. 13, al. 3, LSEtr). Les données relatives au retour en Suisse sont reprises dans E-VERA.[^6]
+
+<sup>1ter</sup> E-VERA vérifie si les données relatives à l’identité de la personne saisies dans le système correspondent à celles qui figurent dans le registre de l’état civil (art. 39 CC[^7]). Les données saisies dans E-VERA de manière erronée y sont corrigées et, le cas échéant, complétées.[^8]
+
+<sup>2</sup> Les numéros AVS saisis dans E-VERA sont vérifiés conformément aux art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^9] et, le cas échéant, corrigés. La Centrale de compensation (CdC) attribue un numéro AVS aux personnes qui n’en ont pas.[^10]
 
 <sup>3</sup> E-VERA vérifie par consultation en ligne si les personnes qui y sont saisies sont inscrites dans le système de recherches informatisées de police (RIPOL) en raison d’un crime ou d’un délit. Le résultat de la consultation n’est pas enregistré dans E‑VERA.
 
@@ -77,7 +81,7 @@ Sont traitées dans E-VERA les données relatives aux personnnes ci‑après:
 
 <sup>1</sup> Les représentations et la DC disposent de tous les droits de traitement pour l’ensemble des données figurant dans E-VERA.
 
-<sup>2</sup> Les personnes visées à l’art. 5 peuvent consulter les données mentionnées à l’annexe 1 qui les concernent ou qui concernent leurs proches vivant dans le même foyer; elles peuvent requérir des prestations consulaires ainsi que la modification de données inexactes ou périmées.
+<sup>2</sup> Les personnes visées à l’art. 5 peuvent consulter les données mentionnées à l’annexe 1 qui les concernent ou qui concernent leurs proches vivant dans le même foyer conformément aux droits dont elles disposent pour accéder au guichet en ligne; ce dernier leur permet en outre de requérir des prestations consulaires, de demander que des données inexactes ou périmées soient modifiées et de transmettre des documents par voie électronique.[^11]
 
 <sup>3</sup>
 
@@ -92,6 +96,8 @@ Les services énumérés ci-après peuvent consulter en ligne les données menti
 
 <sup>4</sup> L’unité Informatique DFAE dispose des droits d’accès nécessaires à l’accomplissement de ses tâches.
 
+<sup>5</sup> Les autorités responsables du registre électoral disposent des droits nécessaires pour obtenir, sur le guichet en ligne, les annonces relatives aux changements concernant le droit de vote.[^12]
+
 ###### Art. 8 Communication de données
 
 <sup>1</sup> Les représentations et la DC peuvent communiquer à des services de sauvetage, des représentations étrangères et des autorités locales les données saisies dans E‑VERA concernant des personnes touchées par une crise ou une catastrophe, si cela est dans l’intérêt de ces dernières.
@@ -100,17 +106,23 @@ Les services énumérés ci-après peuvent consulter en ligne les données menti
 
 Les données mentionnées à l’annexe 1 sont transmises automatiquement et sous forme chiffrée aux services énumérés ci-après:
 
-- a. l’Office fédéral de la statistique: dans le cadre de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^7] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation des registres[^8];
+- a. l’Office fédéral de la statistique: dans le cadre de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^13] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation des registres[^14];
 - b. la CSC: pour la réalisation des mutations signalées par les représentations et qui concernent des dossiers gérés par la CSC;
 - c. la CdC: pour la vérification et l’attribution du numéro AVS.
 
 <sup>3</sup> Les représentations et la DC peuvent également communiquer des données saisies dans E-VERA à d’autres autorités, si ces dernières ont besoin de ces données pour accomplir leurs tâches.
 
-###### Art. 9 Destruction des données[^9]
+<sup>4</sup> Les annonces relatives aux changements concernant le droit de vote sont transmises de manière automatique et chiffrée aux autorités responsables du registre électoral, ou mises à leur disposition au moyen du guichet en ligne.[^15]
+
+###### Art. 8a[^16] Traitement des documents
+
+Les documents traités dans E-VERA sont classés dans le système de gestion des affaires pertinent. Une fois traités, ils sont effacés d’E-VERA.
+
+###### Art. 9 Destruction des données[^17]
 
 <sup>1</sup>
 
-Les données relatives à une personne sont détruites cinq ans après la saisie de l’une des indications énumérées ci-après, mais au plus tard après que la personne concernée a atteint l’âge de 115 ans:[^10]
+Les données relatives à une personne sont détruites cinq ans après la saisie de l’une des indications énumérées ci-après, mais au plus tard après que la personne concernée a atteint l’âge de 115 ans:[^18]
 
 - a. départ annoncé;
 - b. personne décédée;
@@ -136,9 +148,15 @@ Les données relatives à une personne sont détruites cinq ans après la saisie
 
 <sup>3</sup> La personne responsable de l’application sert d’interface entre l’administrateur système et les utilisateurs. Elle est rattachée à la DC.
 
-###### Art. 12 Interface
+###### Art. 12[^19] Interfaces
 
-E-VERA présente une interface électronique avec le système d’information EDAssist+. L’annexe 2 indique les données qui doivent être transmises par E-VERA au système d’information EDAssist+, ainsi que la périodicité de la transmission de ces données.
+<sup>1</sup> E-VERA dispose d’une interface avec le système d’information EDAssist+.
+
+<sup>2</sup> L’annexe 2 indique les données qui sont transmises par E-VERA au système d’information EDAssist+ et précise à quelle périodicité elles doivent l’être.
+
+<sup>3</sup> Les documents visés à l’art. 7, al. 2, sont transmis à EDAssist+ au moyen d’une interface dans la mesure où le DFAE en a besoin pour effectuer les tâches décrites à l’art. 3 de l’ordonnance du 18 juin 2021 sur les systèmes d’information consulaires du Département fédéral des affaires étrangères[^20].
+
+<sup>4</sup> Les données nécessaires à la création de dossiers personnels électroniques dans le système standardisé de gestion des affaires GEVER sont transmises au système au moyen d’une interface.
 
 # Section 4 Sécurité des données
 
@@ -154,9 +172,9 @@ E-VERA présente une interface électronique avec le système d’information ED
 
 La sécurité informatique est régie par:
 
-- a.[^11] l’ordonnance du 31 août 2022 sur la protection des données[^12];
-- b.[^13] l’ordonnance du 27 mai 2020 sur les cyberrisques[^14];
-- c.[^15] …
+- a.[^21] l’ordonnance du 31 août 2022 sur la protection des données[^22];
+- b.[^23] l’ordonnance du 27 mai 2020 sur les cyberrisques[^24];
+- c.[^25] …
 
 <sup>2</sup> La DC édicte un règlement relatif au traitement des données. Ce dernier définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -164,19 +182,19 @@ La sécurité informatique est régie par:
 
 <sup>1</sup> Les accès à E-VERA et les modifications qui y sont effectuées sont journalisés en permanence.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^16]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^26]
 
 # Section 5 Dispositions finales
 
 ###### Art. 16 Abrogation d’un autre acte
 
-L’ordonnance VERA du 7 juin 2004[^17] est abrogée.
+L’ordonnance VERA du 7 juin 2004[^27] est abrogée.
 
 ###### Art. 17 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^18]
+…[^28]
 
 ###### Art. 18 Entrée en vigueur
 
@@ -188,55 +206,56 @@ Annexe 1
 
 # Droits de traitement
 
-Explication des signes:
+Explication des signes
 
-| Bénéficiaires de droits d’accès / destinataires de données | Droits de traitement |
-|---|---|
-| Représentations Représentations suisses à l’étranger | A Tous les droits de traitement |
-| DC Direction consulaire | B Droit de lecture |
-| Organe Organe pour la protection des données, la transparence et la sécurité de l’information DFAE | C Droit de requête et droit de lecture |
-|  | D Transmission des données sous forme chiffrée |
-| AI Audit interne DFAE |  |
-| KMZ Centre de gestion des crises |  |
-| CSC Caisse suisse de compensation |  |
-| CdC Centrale de compensation |  |
-| OFS Office fédéral de la statistique |  |
+| Bénéficiaires de droits d’accès / destinataires de données |  | Droits de traitement |  |
+|---|---|---|---|
+| Représentations | Représentations suisses à l’étranger | A | Tous les droits de traitement |
+| DC | Direction consulaire | B | Droit de lecture |
+| Organe | Organe pour la protection des données, la transparence et la sécurité de l’information DFAE | C | Droit de requête et droit de lecture |
+|  | la transparence et la sécurité de l’information | D | Transmission des données sous forme chiffrée |
+| AI | Audit interne DFAE |  |  |
+| KMZ | Centre de gestion des crises |  |  |
+| CSC | Caisse suisse de compensation |  |  |
+| CdC | Centrale de compensation |  |  |
+| OFS | Office fédéral de la statistique |  |  |
 
 | Données | Représentations | DC | Organe | AI | KMZ | Bureau des passeports DFAE | CSC | CdC | OFS | Personnes concernées (art. 5) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Nom | A | A | B | B | B | B | B/D | B/D | D | C |
-| Prénom | A | A | B | B | B | B | B/D | B/D | D | C |
-| Date de naissance | A | A | B | B | B | B | B/D | B/D | D | C |
-| Lieu de naissance | A | A | B | B | B | B | B/D | B/D | D | C |
-| Sexe | A | A | B | B | B | B | B/D | B/D | D | C |
-| État civil | A | A | B | B | B | B | B/D | B/D | D | C |
-| Lieu d’origine | A | A | B | B | B | B | B/D | B | D | C |
-| Nationalité / Droit de cité | A | A | B | B | B | B | B/D | B/D | D | C |
-| Indications relatives à la naturalisation, perte de la nationalité: lieu, date, autorité, force de chose jugée | A | A | B | B | B | B | B/D | B/D | D | C |
+| Nom | A | A | B | B | B | B | B / D | B / D | D | C |
+| Prénom | A | A | B | B | B | B | B / D | B / D | D | C |
+| Date de naissance | A | A | B | B | B | B | B / D | B / D | D | C |
+| Lieu de naissance | A | A | B | B | B | B | B / D | B / D | D | C |
+| Sexe | A | A | B | B | B | B | B / D | B / D | D | C |
+| État civil | A | A | B | B | B | B | B / D | B / D | D | C |
+| Lieu d’origine | A | A | B | B | B | B | B / D | B | D | C |
+| Nationalité / Droit de cité | A | A | B | B | B | B | B / D | B / D | D | C |
+| Indications relatives à la naturalisation, perte de la nationalité: lieu, date, autorité, force de chose jugée | A | A | B | B | B | B | B / D | B / D | D | C |
 | Formule de civilité | A | A | B | B | B | B | D |  |  | C |
 | Titre | A | A | B | B | B | B | D |  |  | C |
-| Numéro AVS | A | A | B | B | B | B | B/D | B/D | D | C |
+| Numéro AVS | A | A | B | B | B | B | B / D | B / D | D | C |
 | Niveau d’éducation | A | A | B | B | B | B |  |  | D | C |
 | Profession: dénomination de la profession, catégorie professionnelle, diplôme le plus élevé obtenu, date de saisie | A | A | B | B | B | B |  |  | D | C |
-| Indications relatives à des faits d’état civil: mariage, divorce, enregistrement du partenariat, dissolution du partenariat, séparation, début de la séparation, fin de la séparation, motif de dissolution de l’union, annulation, adoption, naissance, changement de nom, attestation officielle, date, lieu, jugement, date d’entrée en force | A | A | B | B | B | B | B/D | B/D | D | C |
-| Indications relatives au décès: date, lieu, mode de signalement | A | A | B | B | B | B | B/D | B/D | D | C |
-| Langue | A | A | B | B | B | B | B/D | B/D | D | C |
+| Indications relatives à des faits d’état civil: mariage, divorce, enregistrement du partenariat, dissolution du partenariat, séparation, début de la séparation, fin de la séparation, motif de dissolution de l’union, annulation, adoption, naissance, changement de nom, attestation officielle, date, lieu, jugement, date d’entrée en force | A | A | B | B | B | B | B / D | B / D | D | C |
+| Indications relatives au décès: date, lieu, mode de signalement | A | A | B | B | B | B | B / D | B / D | D | C |
+| Langue | A | A | B | B | B | B | B / D | B / D | D | C |
 | Langue de correspondance | A | A | B | B | B | B |  |  | D | C |
-| Indications relatives à l’époux / à l’épouse, au partenaire / à la partenaire: nom, prénom, date de naissance, numéro AVS | A | A | B | B | B | B | B/D | B |  | C |
-| Indications relatives aux enfants et à l’autorité parentale: nom, prénom, date de naissance, numéro AVS, détenteurs de l’autorité parentale | A | A | B | B | B | B | B/D | B |  | C |
-| Coordonnées: adresses, données GPS, adresse électronique, numéro de téléphone, numéro de fax | A | A | B | B | B | B | B/D | B | D | C |
-| Indications relatives à la circonscription consulaire | A | A | B | B | B | B | B/D |  | D | C |
-| Numéro personnel tel que prévu à l’art. 6, al. 1 | A | A | B | B | B | B | B/D | B/D |  |  |
-| Indications relatives aux parents: nom, prénom | A | A | B | B | B | B | B/D | B/D |  | C |
-| Indications relatives aux personnes à contacter en cas de décès: nom, prénom, coordonnées | A | A | B | B | B | B | B/D |  |  | C |
-| Indications relatives au départ: date, lieu de destination, adresse, motif | A | A | B | B | B | B | B/D |  | D | C |
-| Indications relatives à l’arrivée: date, lieu de provenance, adresse, motif | A | A | B | B | B | B | B/D |  | D | C |
-| Indications relatives au droit de vote: date de l’annonce d’arrivée/ de départ, commune de vote, langue du matériel de vote | A | A | B | B | B | B |  |  | D | C |
-| Annonce d’arrivée/de départ | A | A | B | B | B | B | B/D |  |  | C |
+| Indications relatives à l’époux / à l’épouse, au partenaire / à la partenaire: nom, prénom, date de naissance, numéro AVS | A | A | B | B | B | B | B / D | B |  | C |
+| Indications relatives aux enfants et à l’autorité parentale: nom, prénom, date de naissance, numéro AVS, détenteurs de l’autorité parentale | A | A | B | B | B | B | B / D | B |  | C |
+| Coordonnées: adresses, données GPS, adresse électronique, numéro de téléphone, numéro de fax | A | A | B | B | B | B | B / D | B | D | C |
+| Indications relatives à la circonscription consulaire | A | A | B | B | B | B | B / D |  | D | C |
+| Numéro personnel tel que prévu à l’art. 6, al. 1 | A | A | B | B | B | B | B / D | B / D | D |  |
+| Indications relatives aux parents: nom, prénom | A | A | B | B | B | B | B / D | B / D |  | C |
+| Indications relatives aux personnes à contacter en cas de décès: nom, prénom, coordonnées | A | A | B | B | B | B | B / D |  |  | C |
+| Indications en cas d’urgence (facultatif): caisse-maladie, assurance voyage, directives anticipées, testament et adresse en cas d’urgence | A | A | B | B | B |  |  |  |  | C |
+| Indications relatives au départ: date, lieu de destination, adresse, motif | A | A | B | B | B | B | B / D |  | D | C |
+| Indications relatives à l’arrivée: date, lieu de provenance, adresse, motif | A | A | B | B | B | B | B / D |  | D | C |
+| Indications relatives au droit de vote: date de l’annonce d’arrivée / <br>de départ, commune de vote, langue du matériel de vote | A | A | B | B | B | B |  |  | D | C |
+| Annonce d’arrivée / de départ | A | A | B | B | B | B | B / D |  |  | C |
 | Identifiants d’accès au guichet en ligne E-VERA | A | A | B | B | B | B |  |  |  | C |
 | Passeport: numéro du passeport, date d’établissement, autorité d’établissement, date d’expiration | A | A | B | B | B | B |  |  |  |  |
 | Déclaration de perte: document de voyage, type, numéro, motif, lieu, date, rapport de police, date d’établissement, autorité d’établissement, date d’expiration, date de déclaration | A | A | B | B | B | B |  |  |  | C |
-| Avis de disparition: date, autorité, lieu | A | A | B | B | B | B | B/D |  |  | C |
+| Avis de disparition: date, autorité, lieu | A | A | B | B | B | B | B / D |  |  | C |
 | Vérification-RIPOL | B | B |  |  |  |  |  |  |  |  |
 | Dépôt: type, numéro du document d’identité, date de prise en dépôt et date de restitution | A | A | B | B | B | B |  |  |  | C |
 | Personne d’intérêt dans le cadre de tâches diplomatiques | A | A | B | B | B | B |  |  |  |  |
@@ -255,19 +274,29 @@ Annexe 2
 
 [^1]: RS 235.2
 [^2]: RS 195.1
-[^3]: RS 831.10
-[^4]: RS 831.111
-[^5]: RS 831.101
-[^6]: Nouvelle teneur selon l’annexe ch. II 11 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^7]: RS 431.012.1
-[^8]: RS 431.021
-[^9]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^10]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^11]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^12]: RS 235.11
-[^13]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^14]: RS 120.73
-[^15]: Abrogée par l’annexe ch. 12 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^16]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^17]: [RO 2004 2997, 2007 6719 annexe ch. 4,2012 337 art. 19]
-[^18]: Les mod. peuvent être consultées au RO 2016 2933.
+[^3]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^4]: RS 831.10
+[^5]: RS 831.111
+[^6]: Introduit par le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^7]: RS 210
+[^8]: Introduit par le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^9]: RS 831.101
+[^10]: Nouvelle teneur selon l’annexe ch. II 11 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^12]: Introduit par le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^13]: RS 431.012.1
+[^14]: RS 431.021
+[^15]: Introduit par le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^16]: Introduit par le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^17]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^18]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^20]: RS 852.12
+[^21]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^22]: RS 235.11
+[^23]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^24]: RS 120.73
+[^25]: Abrogée par l’annexe ch. 12 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^26]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^27]: [RO 2004 2997, 2007 6719 annexe ch. 4,2012 337 art. 19]
+[^28]: Les mod. peuvent être consultées au RO 2016 2933.

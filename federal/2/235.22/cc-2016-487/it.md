@@ -4,8 +4,8 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordinanza del 17 agosto 2016 concernente il sistema d'informazione E-VERA (Ordinanza E-VERA)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20230901-it-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20231201/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20231201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>concernente il sistema d’informazione E-VERA
 
 (Ordinanza E-VERA)
 
-del 17 agosto 2016 (Stato 1° settembre 2023)
+del 17 agosto 2016 (Stato 1° dicembre 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 6 della legge federale del 24 marzo 2000[^1] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri;<br>visto l’articolo 63 capoverso 2 della legge federale del 26 settembre 2014[^2] sugli Svizzeri all’estero,
+visto l’articolo 29 capoverso 1 lettera a della legge federale del 18 dicembre 2020[^1] sul trattamento dei dati personali da parte del Dipartimento federale degli affari esteri; <br>visto l’articolo 63 capoverso 2 della legge federale del 26 settembre 2014[^2] sugli svizzeri all’estero (LSEst),[^3]
 
 ordina:
 
@@ -38,7 +38,7 @@ E-VERA serve al DFAE per adempiere i compiti consolari tramite le rappresentanze
 - c. amministrare e inviare pubblicazioni;
 - d. elaborare rilevazioni e statistiche;
 - e. far fronte a crisi e catastrofi;
-- f. sostenere la Cassa svizzera di compensazione (CSC) nell’ambito dell’assicurazione facoltativa ai sensi dell’articolo 2 della legge federale del 20 dicembre 1946[^3] su l’assicurazione per la vecchiaia e per i superstiti (LAVS) e dell’articolo 3 dell’ordinanza del 26 maggio 1961[^4] concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità.
+- f. sostenere la Cassa svizzera di compensazione (CSC) nell’ambito dell’assicurazione facoltativa ai sensi dell’articolo 2 della legge federale del 20 dicembre 1946[^4] su l’assicurazione per la vecchiaia e per i superstiti (LAVS) e dell’articolo 3 dell’ordinanza del 26 maggio 1961[^5] concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità.
 
 ###### Art. 3 Responsabilità
 
@@ -68,7 +68,11 @@ In E-VERA sono trattati i dati delle persone seguenti:
 
 <sup>1</sup> Tutti i dati contenuti in E-VERA sono registrati dalle rappresentanze. Il sistema attribuisce automaticamente un numero a ogni persona registrata.
 
-<sup>2</sup> I numeri AVS registrati in E-VERA sono verificati e, se del caso, rettificati secondo gli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^5] sull’assicurazione per la vecchiaia e per i superstiti. L’Ufficio centrale di compensazione (UCC) assegna un numero AVS alle persone che ne sono prive.[^6]
+<sup>1bis</sup> I Comuni svizzeri possono notificare per via elettronica a E‑VERA la partenza all’estero (art. 12 cpv. 4 LSEst) o l’arrivo in Svizzera (art. 13 cpv. 3 LSEst) di persone di cui all’articolo 5 lettere a–d. I dati sull’arrivo in Svizzera sono ripresi in E‑VERA.[^6]
+
+<sup>1ter</sup> E-VERA verifica se i dati sull’identità registrati in E-VERA corrispondono a quelli nel registro dello stato civile (art. 39 del Codice civile[^7]). I dati registrati in E‑VERA in modo errato sono rettificati in E‑VERA e i dati mancanti aggiunti.[^8]
+
+<sup>2</sup> I numeri AVS registrati in E-VERA sono verificati e, se del caso, rettificati secondo gli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^9] sull’assicurazione per la vecchiaia e per i superstiti. L’Ufficio centrale di compensazione (UCC) assegna un numero AVS alle persone che ne sono prive.[^10]
 
 <sup>3</sup> E-VERA verifica mediante una consultazione online se le persone registrate in E‑VERA sono segnalate nel sistema di ricerca informatizzato di polizia (RIPOL) per aver commesso un crimine o un delitto. Il risultato della consultazione non viene memorizzato in E-VERA.
 
@@ -76,7 +80,7 @@ In E-VERA sono trattati i dati delle persone seguenti:
 
 <sup>1</sup> Le rappresentanze e la DC dispongono di diritti di trattamento completi per tutti i dati registrati in E-VERA.
 
-<sup>2</sup> Per quanto i loro diritti di accesso lo consentano, le persone di cui all’articolo 5 possono visionare i dati di cui all’allegato 1 che li riguardano o che riguardano i congiunti che vivono nella stessa economia domestica; possono chiedere servizi consolari nonché la modifica di dati inesatti o non più attuali.
+<sup>2</sup> Per quanto i loro diritti di accesso lo consentano, le persone di cui all’articolo 5 possono visionare mediante lo sportello online i dati di cui all’allegato 1 che li riguardano o che riguardano i congiunti che vivono nella stessa economia domestica; possono chiedere servizi consolari nonché la modifica di dati inesatti o non più attuali e trasmettere documenti per via elettronica mediante lo sportello online.[^11]
 
 <sup>3</sup>
 
@@ -87,9 +91,11 @@ I seguenti servizi possono consultare mediante procedura di richiamo tutti i dat
 - c. il Centro di gestione delle crisi DFAE: per localizzare rapidamente i cittadini svizzeri nelle situazioni di crisi;
 - d. l’Ufficio passaporti DFAE: per rintracciare i titolari di passaporti diplomatici o di servizio all’estero;
 - e. la CSC: per adempiere i compiti previsti dalla legge nell’ambito dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione per l’invalidità;
-- f. l’UCC: per assegnare il numero AVS[^7].
+- f. l’UCC: per assegnare il numero AVS[^12].
 
 <sup>4</sup> L’unità Informatica DFAE dispone dei diritti di accesso necessari per adempiere i propri compiti.
+
+<sup>5</sup> Le autorità competenti per il catalogo elettorale dispongono, per lo sportello online, dei diritti di accesso necessari a ricevere le notifiche concernenti cambiamenti relativi al diritto di voto.[^13]
 
 ###### Art. 8 Comunicazione di dati
 
@@ -99,17 +105,23 @@ I seguenti servizi possono consultare mediante procedura di richiamo tutti i dat
 
 I dati di cui all’allegato 1 vengono trasmessi automaticamente e in forma cifrata ai seguenti servizi:
 
-- a. all’Ufficio federale di statistica: nell’ambito dell’ordinanza del 30 giugno 1993[^8] sulle rilevazioni statistiche e dell’ordinanza del 21 novembre 2007[^9] sull’armonizzazione dei registri;
+- a. all’Ufficio federale di statistica: nell’ambito dell’ordinanza del 30 giugno 1993[^14] sulle rilevazioni statistiche e dell’ordinanza del 21 novembre 2007[^15] sull’armonizzazione dei registri;
 - b. alla CSC: per l’esecuzione delle mutazioni notificate alle rappresentanze che riguardano dossier gestiti dalla CSC;
 - c. all’UCC: per la verifica e l’assegnazione del numero AVS.
 
 <sup>3</sup> Se altre autorità hanno bisogno dei dati registrati in E-VERA per l’adempimento dei loro compiti, le rappresentanze e la DC possono comunicarglieli.
 
-###### Art. 9 Distruzione di dati[^10]
+<sup>4</sup> Le notifiche concernenti cambiamenti relativi al diritto di voto vengono trasmesse alle autorità competenti per il catalogo elettorale automaticamente e in forma cifrata oppure mediante lo sportello online.[^16]
+
+###### Art. 8a[^17] Elaborazione di documenti
+
+I documenti elaborati in E-VERA sono archiviati nel pertinente sistema di gestione degli affari. In E-VERA sono eliminati dopo l’elaborazione.
+
+###### Art. 9 Distruzione di dati[^18]
 
 <sup>1</sup>
 
-I dati relativi a una persona vengono distrutti dopo cinque anni dalla registrazione di una delle informazioni elencate di seguito, o al più tardi al compimento del 115° anno di età:[^11]
+I dati relativi a una persona vengono distrutti dopo cinque anni dalla registrazione di una delle informazioni elencate di seguito, o al più tardi al compimento del 115° anno di età:[^19]
 
 - a. partito;
 - b. deceduto;
@@ -135,9 +147,15 @@ I dati relativi a una persona vengono distrutti dopo cinque anni dalla registraz
 
 <sup>3</sup> Il responsabile delle applicazioni funge da interfaccia tra l’amministratore di sistema e gli utenti. Fa parte della DC.
 
-###### Art. 12 Interfaccia
+###### Art. 12[^20] Interfacce
 
-E-VERA dispone di un’interfaccia elettronica con il sistema d’informazione EDAssist+. L’allegato 2 contiene le informazioni sui dati trasmessi da E-VERA a EDAssist+ nonché sulla periodicità della trasmissione.
+<sup>1</sup> E-VERA dispone di un’interfaccia con il sistema d’informazione EDAssist+.
+
+<sup>2</sup> L’allegato 2 contiene le informazioni sui dati che sono trasmessi da E‑VERA a EDAssist+ e definisce la periodicità della trasmissione.
+
+<sup>3</sup> I documenti di cui all’articolo 7 capoverso 2 sono trasmessi a EDAssist+ mediante un’interfaccia nella misura in cui sono necessari all’adempimento dei compiti di cui all’articolo 3 dell’ordinanza del 18 giugno 2021[^21] sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri.
+
+<sup>4</sup> I dati necessari per creare dossier personali elettronici nel sistema di gestione degli affari standardizzato GEVER sono trasmessi a GEVER mediante un’interfaccia.
 
 # Sezione 4: Sicurezza dei dati
 
@@ -153,9 +171,9 @@ E-VERA dispone di un’interfaccia elettronica con il sistema d’informazione E
 
 La sicurezza informatica è retta:
 
-- a.[^12] dall’ordinanza del 31 agosto 2022<sup>[^13]</sup> sulla protezione dei dati;
-- b.[^14] dall’ordinanza del 27 maggio 2020[^15] sui ciber-rischi;
-- c.[^16] ...
+- a.[^22] dall’ordinanza del 31 agosto 2022<sup>[^23]</sup> sulla protezione dei dati;
+- b.[^24] dall’ordinanza del 27 maggio 2020[^25] sui ciber-rischi;
+- c.[^26] ...
 
 <sup>2</sup> La DC emana un regolamento per il trattamento dei dati. Il regolamento contiene le misure organizzative e tecniche volte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -163,19 +181,19 @@ La sicurezza informatica è retta:
 
 <sup>1</sup> Gli accessi a E-VERA e il trattamento dei dati in E-VERA sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^17]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^27]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza VERA del 7 giugno 2004[^18] è abrogata.
+L’ordinanza VERA del 7 giugno 2004[^28] è abrogata.
 
 ###### Art. 17 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^19]
+...[^29]
 
 ###### Art. 18 Entrata in vigore
 
@@ -193,9 +211,8 @@ Legenda:
 |---|---|---|---|
 | Rappresentanze | Rappresentanze svizzere all’estero | A | Diritti di trattamento completi |
 | DC | Direzione consolare | B | Diritto di lettura |
-| Organo | Organo per la protezione dei dati, trasparenza | C | Diritto di lettura e di richiesta |
-|  | e sicurezza dell’informazione DFAE | D | Trasmissione cifrata dei dati |
-| RI | Revisione interna DFAE |  |  |
+| Organo | Organo per la protezione dei dati, trasparenza e sicurezza dell’informazione DFAE | C | Diritto di lettura e di richiesta |
+| RI | Revisione interna DFAE | D | Trasmissione cifrata dei dati |
 | KMZ | Centro di gestione delle crisi |  |  |
 | CSC | Cassa svizzera di compensazione |  |  |
 | UCC | Ufficio centrale di compensazione |  |  |
@@ -225,9 +242,10 @@ Legenda:
 | Dati su figli e autorità parentale: cognome, nome, data di nascita, numero AVS, titolari dell’autorità parentale | A | A | B | B | B | B | B/D | B |  | C |
 | Dati di contatto: indirizzi, coordinate GPS, indirizzo e-mail, numero di telefono, numero di fax | A | A | B | B | B | B | B/D | B | D | C |
 | Dati sulla circoscrizione consolare | A | A | B | B | B | B | B/D |  | D | C |
-| N. personale, art. 6 cpv. 1 | A | A | B | B | B | B | B/D | B/D |  |  |
+| N. personale, art. 6 cpv. 1 | A | A | B | B | B | B | B/D | B/D | D |  |
 | Dati sui genitori: cognome, nome | A | A | B | B | B | B | B/D | B/D |  | C |
 | Dati della persona di contatto in caso di decesso: cognome, nome, contatto | A | A | B | B | B | B | B/D |  |  | C |
+| Dati di emergenza (facoltativi): informazioni sulla cassa malati, sull’assicurazione viaggi, direttive del paziente, testamento, indirizzo di emergenza | A | A | B | B | B |  |  |  |  | C |
 | Dati sulla partenza: data, luogo, indirizzo, motivo | A | A | B | B | B | B | B/D |  | D | C |
 | Dati sull’arrivo: data, luogo, indirizzo, motivo | A | A | B | B | B | B | B/D |  | D | C |
 | Dati sul diritto di voto: data di annuncio di arrivo/partenza, Comune di voto, lingua del materiale di voto | A | A | B | B | B | B |  |  | D | C |
@@ -254,20 +272,30 @@ Allegato 2
 
 [^1]: RS 235.2
 [^2]: RS 195.1
-[^3]: RS 831.10
-[^4]: RS 831.111
-[^5]: RS 831.101
-[^6]: Nuovo testo giusta l’all. n. II 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^7]: Nuova espr. giusta l’all. n. II 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^8]: RS 431.012.1
-[^9]: RS 431.021
-[^10]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^11]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^12]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^13]: RS 235.11
-[^14]: Nuovo testo giusta l’all. n. 12 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^15]: RS 120.73
-[^16]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^17]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^18]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
-[^19]: Le mod. possono essere consultate alla RU 2016 2933.
+[^3]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^4]: RS 831.10
+[^5]: RS 831.111
+[^6]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^7]: RS 210
+[^8]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^9]: RS 831.101
+[^10]: Nuovo testo giusta l’all. n. II 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^11]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^12]: Nuova espr. giusta l’all. n. II 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^13]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^14]: RS 431.012.1
+[^15]: RS 431.021
+[^16]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^17]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^18]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^19]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^20]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^21]: RS 852.12
+[^22]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^23]: RS 235.11
+[^24]: Nuovo testo giusta l’all. n. 12 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^25]: RS 120.73
+[^26]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^27]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^28]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
+[^29]: Le mod. possono essere consultate alla RU 2016 2933.
