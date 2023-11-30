@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/231890/de"
+version: "2023-12-01"
+source: "https://www.lexfind.ch/tolv/232960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Gesetz über die Organisation des Regierungsrates
 und der Verwaltung *
 (Regierungsratsverordnung, RRV)
-vom 7. Juli 1998 (Stand 1. September 2023)
+vom 7. Juli 1998 (Stand 1. Dezember 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 26,
@@ -1178,8 +1178,7 @@ Seepolizei
 Sprengstoffe
 4.
 Waffen
-5.
-Strafregister
+5. * …
 Amt für Militär und Zivilschutz
 1.
 Militärverwaltung
@@ -2156,6 +2155,16 @@ eingefügt
 
 2023-018
 
+24.10.2023
+
+01.12.2023
+
+§ A1-4 Abs. 1, e., 5.
+
+aufgehoben
+
+2023-038
+
 27
 
 152.11
@@ -2440,6 +2449,16 @@ eingefügt
 
 A 2021, 2297
 
+§ A1-4 Abs. 1, e., 5.
+
+24.10.2023
+
+01.12.2023
+
+aufgehoben
+
+2023-038
+
 § A1-4 Abs. 1, f.
 
 21.06.2022
@@ -2510,16 +2529,6 @@ aufgehoben
 
 2023-018
 
-§ A1-6 Abs. 1, c., 10.
-
-16.05.2023
-
-01.09.2023
-
-aufgehoben
-
-2023-018
-
 28
 
 152.11
@@ -2532,6 +2541,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ A1-6 Abs. 1, c., 10.
+
+16.05.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-018
 
 § A1-6 Abs. 1, c., 11.
 
