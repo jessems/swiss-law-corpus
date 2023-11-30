@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20231101-de-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20231201/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20231201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. November 2023)
+vom 4. April 2007 (Stand am 1. Dezember 2023)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -401,7 +401,7 @@ Anhang 1
 | 1104. 19 29 | Körner von Gerste, gequetscht oder in Flocken | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 19 99 | Körner von anderem Getreide, gequetscht oder in Flocken | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln ohne Futtermittelanfall | 10.— |
-| 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 9.60 |
+| 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 8.40 |
 | 1104. 22 20 | Mahlhafer, geschält, noch circa 10 % ungeschälte Körner enthaltend | zur Herstellung von fertigen Haferprodukten für die menschliche Ernährung | —.60 |
 | 1104. 23 90 | Anders bearbeitete Körner von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 23 90 | Maisgrütze, d.h. grob gebrochene <br>(geschrotete) Maiskörner, entkeimt und geschält | zur Herstellung von Cornflakes | —.20 |
