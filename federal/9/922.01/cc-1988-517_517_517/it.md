@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20230701-it-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20231201/it/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20231201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla caccia e la protezione dei mammiferi <br>e degli uccelli selv
 
 (Ordinanza sulla caccia, OCP)
 
-del 29 febbraio 1988 (Stato 1° luglio 2023)
+del 29 febbraio 1988 (Stato 1° dicembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -108,15 +108,14 @@ I periodi di protezione secondo l’articolo 5 della legge sulla caccia vengono 
 
 <sup>1</sup>
 
-Previa approvazione dell’UFAM, i Cantoni possono prendere provvedimenti temporanei per la regolazione degli effettivi di specie animali protette se animali di una determinata specie, nonostante misure ragionevolmente esigibili per la prevenzione dei danni:[^13]
+Previa approvazione dell’UFAM, i Cantoni possono prendere provvedimenti temporanei per la regolazione degli effettivi di specie animali protette secondo l’articolo 12 capoverso 4 della legge sulla caccia se animali di una determinata specie, nonostante misure ragionevolmente esigibili per la prevenzione dei danni:[^13]
 
-- a. nocciono al proprio biotopo;
-- b. mettono in pericolo la diversità delle specie;
-- c.[^14] causano danni ingenti alla foresta, alle colture agricole o agli animali da reddito;
+- [tab] a. e b.[^14] ...
+- c.[^15] causano danni ingenti alla foresta, alle colture agricole o agli animali da reddito;
 - d. mettono gravemente in pericolo le persone;
 - e. propagano epizoozie;
-- f.[^15] costituiscono un grave pericolo per insediamenti o edifici e impianti d’interesse pubblico;
-- g.[^16] causano forti perdite nell’ambito dell’esercizio delle regalie cantonali della caccia.
+- f.[^16] costituiscono un grave pericolo per insediamenti o edifici e impianti d’interesse pubblico;
+- g.[^17] causano forti perdite nell’ambito dell’esercizio delle regalie cantonali della caccia.
 
 <sup>2</sup>
 
@@ -127,29 +126,15 @@ Nella loro istanza, i Cantoni indicano all’UFAM:
 - c. la proporzione del danno e l’area interessata dallo stesso;
 - d. le misure di prevenzione dei danni adottate;
 - e. il genere di intervento previsto e le sue ripercussioni sull’effettivo;
-- f. la situazione della rigenerazione nel bosco.[^17]
+- f. la situazione della rigenerazione nel bosco.[^18]
 
-<sup>3</sup> Comunicano annualmente all’UFAM[^18] il luogo, il momento e il risultato degli interventi.
+<sup>3</sup> Comunicano annualmente all’UFAM[^19] il luogo, il momento e il risultato degli interventi.
 
-<sup>4</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento)[^19] stabilisce in un’ordinanza la regolazione dell’effettivo degli stambecchi. Consulta previamente i Cantoni.
+<sup>4</sup> ...[^20]
 
-###### Art. 4<sup>bis</sup>[^20] Regolazione del lupo
+###### Art. 4<sup>bis</sup> [^21]
 
-<sup>1</sup> I lupi di un branco possono essere regolati solo se il branco interessato si è riprodotto con successo nell’anno in cui è stata autorizzata la regolazione. La regolazione avviene abbattendo giovani animali. Può essere abbattuto al massimo un numero di lupi non superiore alla metà dei giovani animali nati nell’anno in questione. Nelle regioni in cui sono presenti più branchi di lupi, possono essere abbattuti al massimo due terzi dei giovani animali nati nell’anno in questione.[^21]
-
-<sup>1bis</sup> Negli anni in cui non avviene la riproduzione, nelle regioni in cui sono presenti più branchi di lupi può essere abbattuto un giovane animale nato nell’anno precedente.[^22]
-
-<sup>1ter</sup> Nel quadro della regolazione di cui al capoverso 1, da novembre a gennaio può essere abbattuto, in via eccezionale, anche un genitore che risulta essere particolarmente dannoso. Segnatamente, un genitore è considerato particolarmente dannoso se nell’arco di diversi anni causa annualmente almeno i due terzi dei danni di cui al capoverso 2.[^23]
-
-<sup>1quater</sup> L’abbattimento dei lupi deve avvenire, per quanto possibile, in prossimità di insediamenti e di greggi e mandrie di animali da reddito.[^24]
-
-<sup>2</sup> In caso di danni ad animali da reddito, la regolazione è autorizzata se nell’areale abituale di attività di un branco di lupi sono stati uccisi almeno otto animali da reddito nell’arco di quattro mesi oppure se è stato ucciso o gravemente ferito un bovino, un equino o un camelide del nuovo mondo. Per valutare i danni è applicabile per analogia l’articolo 9<sup>bis</sup> capoverso 4.[^25]
-
-<sup>3</sup> In caso di grave pericolo per le persone, la regolazione è autorizzata in particolare se lupi appartenenti a un branco si aggirano regolarmente e spontaneamente all’interno o nelle immediate vicinanze di insediamenti mostrandosi aggressivi o troppo poco timorosi nei confronti delle persone.[^26]
-
-<sup>4</sup> Le autorizzazioni di abbattimento devono essere limitate all’areale abituale di attività del branco di lupi. Devono essere rilasciate entro il 31 dicembre dell’anno in questione e la loro validità non può andare oltre il 31 marzo dell’anno successivo.
-
-###### Art. 4<sup>ter</sup>[^27] Zone di tranquillità per la selvaggina
+###### Art. 4<sup>ter</sup>[^22] Zone di tranquillità per la selvaggina
 
 <sup>1</sup> Se necessario per proteggere sufficientemente i mammiferi e gli uccelli selvatici dai disturbi provocati dalle attività ricreative e dal turismo, i Cantoni hanno facoltà di definire zone di tranquillità per la selvaggina e i percorsi e sentieri utilizzabili al loro interno.
 
@@ -158,6 +143,91 @@ Nella loro istanza, i Cantoni indicano all’UFAM:
 <sup>3</sup> L’UFAM emana direttive per la definizione e la segnalazione uniforme delle zone di tranquillità per la selvaggina. Sostiene i Cantoni nell’informazione alla popolazione in merito a tali zone.
 
 <sup>4</sup> L’Ufficio federale di topografia definisce nelle carte nazionali per attività sulla neve le zone di tranquillità per la selvaggina e i percorsi utilizzabili al loro interno.
+
+###### Art. 4a[^23] Regolazione degli effettivi di stambecchi
+
+<sup>1</sup> Mediante decisione e previa approvazione dell’UFAM, i Cantoni possono regolare le comunità di riproduzione di stambecchi secondo l’articolo 7*a* capoverso 1 lettera a della legge sulla caccia.
+
+<sup>2</sup>
+
+Nella loro domanda all’UFAM, per ogni colonia di stambecchi indicano:
+
+- a.
+  l’evoluzione dell’effettivo negli ultimi tre anni, fornendo il numero di:
+  - 1. nuovi nati,
+  - 2. giovani animali di entrambi i sessi di uno e due anni di età,
+
+<sup>3.</sup> femmine di tre anni di età e più,
+
+- 4. maschi di tre-cinque anni di età,
+- 5. maschi di sei-dieci anni di età,
+- 6. maschi di undici anni di età e più;
+
+- b.
+  la giustificazione della necessità di regolazione per:
+  - 1. prevenire danni al biotopo, indicando l’impatto dell’effettivo di stambecchi sul bosco se la regolazione è volta a prevenire danni al bosco di montagna, oppure
+  - 2. mantenere un effettivo di selvaggina sano;
+- c. il tipo di provvedimenti previsti;
+- d. l’effettivo auspicato.
+
+<sup>3</sup>
+
+Per la regolazione di una colonia valgono le seguenti condizioni:
+
+- a. a lungo termine la struttura naturale dell’effettivo in merito a età e sesso deve essere mantenuta;
+- b. almeno il 50 per cento degli animali abbattuti deve essere di sesso femminile.
+
+<sup>4</sup> I Cantoni coordinano il censimento annuale degli effettivi e le autorizzazioni per la regolazione di colonie che si estendono su più Cantoni.
+
+<sup>5</sup> L’UFAM accorda l’approvazione al Cantone per ogni colonia per un massimo di quattro anni.
+
+###### Art. 4b[^24] Regolazione degli effettivi di lupi secondo l’articolo 7a capoverso 1 lettera b della legge sulla caccia
+
+<sup>1</sup> Mediante decisione e previa approvazione dell’UFAM, i Cantoni possono regolare i lupi di un branco secondo l’articolo 7*a* capoverso 1 lettera b della legge sulla caccia.
+
+<sup>2</sup>
+
+Nella loro domanda all’UFAM indicano:
+
+- a.
+  l’evoluzione dell’effettivo di lupi in relazione:
+  - 1. al numero di branchi e di coppie di lupi stanziali, al loro areale abituale di attività negli ultimi 12 mesi, nonché alla loro appartenenza alle regioni di cui all’allegato 3,
+  - 2. alla composizione attuale del branco, fornendo il numero di giovani animali nati nell’anno precedente e, se già noto, nell’anno in corso,
+  - 3. agli abbattimenti di lupi ordinati dalle autorità e ai lupi cacciati di frodo per branco durante gli ultimi 12 mesi;
+- b.
+  la giustificazione della necessità di regolazione dei singoli branchi per:
+  - 1. prevenire danni ad animali da reddito in aziende detentrici di animali che hanno attuato le misure di protezione del bestiame ragionevolmente esigibili conformemente alla consulenza agricola cantonale,
+  - 2. prevenire danni alle persone, oppure
+  - 3. prevenire una riduzione eccessiva dell’effettivo regionale di artiodattili selvatici; la regolazione non è ammessa se gli effettivi di artiodattili selvatici impediscono la rigenerazione naturale del bosco nell’areale abituale di attività del branco in misura tale da rendere necessari piani di prevenzione dei danni causati dalla selvaggina secondo l’articolo 31 dell’ordinanza del 30 novembre 1992[^25] sulle foreste;
+- c. il risultato del coordinamento intercantonale all’interno della regione determinante secondo l’allegato 3.
+
+<sup>3</sup>
+
+Per la regolazione di branchi di lupi, in funzione dell’effettivo di lupi nelle regioni di cui all’allegato 3 valgono le seguenti condizioni:
+
+- a. in presenza di un branco, è possibile abbattere fino alla metà dei giovani animali del branco nati nell’anno della regolazione;
+- b. in presenza di più branchi, è possibile abbattere in ogni branco fino a due terzi dei giovani animali nati nell’anno della regolazione;
+- c. in caso di superamento del valore soglia secondo l’allegato 3, è possibile abbattere tutti i lupi di un branco, purché così facendo non si scenda al di sotto del valore soglia della regione.
+
+<sup>4</sup> Nel quadro della regolazione di cui al capoverso 3 lettere a e b può essere abbattuto, in via eccezionale, anche un genitore che risulta essere particolarmente dannoso.
+
+<sup>5</sup> I lupi che nell’areale abituale di attività del branco in questione sono stati cacciati di frodo o abbattuti secondo gli articoli 4*c* o 9<sup>ter</sup> durante i 12 mesi precedenti il rilascio dell’autorizzazione di regolazione devono essere computati al numero di lupi che possono essere regolati.
+
+<sup>6</sup> L’autorizzazione deve essere limitata all’areale abituale di attività del branco in questione. L’abbattimento dei lupi deve avvenire nel branco e, per quanto possibile, in prossimità di greggi e mandrie di animali da reddito, insediamenti, edifici abitati tutto l’anno o impianti a forte utilizzo antropico. Ciò non si applica all’abbattimento dei lupi di un branco di cui al capoverso 3 lettera c.
+
+<sup>7</sup> I Cantoni coordinano il censimento annuale degli effettivi e le autorizzazioni di regolazione all’interno delle regioni di cui all’allegato 3.
+
+<sup>8</sup> L’UFAM accorda l’approvazione al Cantone per la durata di un anno; tiene conto a tale scopo della distribuzione dei branchi nei Cantoni di una regione di cui all’allegato 3. I branchi con un areale abituale di attività che si estende su più regioni di cui all’allegato 3 vengono computati in modo proporzionale.
+
+###### Art. 4c[^26] Regolazione degli effettivi di lupi secondo l’articolo 12 capoverso 4<sup>bis</sup> della legge sulla caccia
+
+<sup>1</sup> I lupi di un branco causano danni ad animali da reddito secondo l’articolo 12 capoverso 4<sup>bis</sup> della legge sulla caccia se, nel loro areale abituale di attività e durante il periodo di estivazione in corso, uccidono almeno otto animali da reddito oppure uccidono o feriscono in modo grave almeno un animale delle specie bovina o equina, sempreché siano state preventivamente adottate misure di protezione del bestiame ragionevolmente esigibili.
+
+<sup>2</sup> Possono essere abbattuti fino a due terzi dei giovani animali nati nell’anno della regolazione.
+
+<sup>3</sup> I lupi devono essere abbattuti in prossimità del gregge o della mandria di animali da reddito da cui proviene il bestiame predato.
+
+<sup>4</sup> Nella loro domanda, i Cantoni forniscono all’UFAM le informazioni di cui all’articolo 4 capoverso 2.
 
 ###### Art. 5 Imbalsamatura di animali protetti
 
@@ -184,7 +254,7 @@ Chi vuole imbalsamare un animale delle seguenti specie protette deve dichiararlo
 
 <sup>5</sup> Il commercio a scopo lucrativo di animali protetti imbalsamati e la pubblicità relativa sono vietati. I Cantoni possono prevedere eccezioni per il commercio di vecchi prodotti imbalsamati restaurati.
 
-###### Art. 6[^28] Tenuta in cattività e cura di animali protetti
+###### Art. 6[^27] Tenuta in cattività e cura di animali protetti
 
 <sup>1</sup> L’autorizzazione di tenere in cattività e curare animali protetti è accordata solamente se è provato che l’acquisto, la tenuta in cattività o la cura degli animali soddisfano la legislazione sulla protezione degli animali nonché sulla caccia e la conservazione delle specie.
 
@@ -192,7 +262,7 @@ Chi vuole imbalsamare un animale delle seguenti specie protette deve dichiararlo
 
 <sup>3</sup> Se necessario e previa consultazione dell’Ufficio federale della sicurezza alimentare e di veterinaria (USAV), l’UFAM emana direttive sulla cura di animali protetti.
 
-###### Art. 6<sup>bis</sup>[^29] Tenuta in cattività di rapaci per falconeria
+###### Art. 6<sup>bis</sup>[^28] Tenuta in cattività di rapaci per falconeria
 
 <sup>1</sup>
 
@@ -218,13 +288,13 @@ I rapaci in cattività per falconeria possono essere tenuti:
 
 <sup>1</sup> È vietato offrire e vendere animali vivi delle specie protette. Sono eccettuati gli animali nati in cattività per i quali esiste un attestato di allevamento oppure che sono adeguatamente contrassegnati nonché gli stambecchi catturati giusta l’articolo 4 capoverso 4.
 
-<sup>2</sup> Sono fatte salve le disposizioni dell’ordinanza del 4 settembre 2013<sup>[^30]</sup> sulla circolazione delle specie di fauna e di flora protette relative all’importazione, al transito e all’esportazione.[^31]
+<sup>2</sup> Sono fatte salve le disposizioni dell’ordinanza del 4 settembre 2013<sup>[^29]</sup> sulla circolazione delle specie di fauna e di flora protette relative all’importazione, al transito e all’esportazione.[^30]
 
-###### Art. 8[^32] Messa in libertà di animali indigeni
+###### Art. 8[^31] Messa in libertà di animali indigeni
 
 <sup>1</sup>
 
-Il Dipartimento può, con l’approvazione dei Cantoni interessati, autorizzare la messa in libertà di animali di specie indigene ormai scomparse dalla Svizzera, a condizione che sia dimostrato che:
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento)[^32] può, con l’approvazione dei Cantoni interessati, autorizzare la messa in libertà di animali di specie indigene ormai scomparse dalla Svizzera, a condizione che sia dimostrato che:
 
 - a. esiste un biotopo sufficientemente grande adatto alla specie;
 - b. sono state prese le disposizioni legali relative alla protezione della specie;
@@ -501,6 +571,54 @@ Allegato 2
 | Oxyura jamaicensis | Gobbo della Giamaica |
 |  | Ibridi di rapace |
 
+Allegato 3
+
+(art. 4b cpv. 3)
+
+# Le cinque regioni di presenza del lupo
+
+[Bild]
+
+| Denominazione della regione | Numero | Cantoni | Superficie | Valore soglia per i branchi di lupi |
+|---|---|---|---|---|
+| «Giura» | I |  | 7641 km<sup>2</sup> | 2 |
+|  |  | VD |  |  |
+|  |  | AG |  |  |
+|  |  | NE |  |  |
+|  |  | FR |  |  |
+|  |  | BE |  |  |
+|  |  | SO |  |  |
+|  |  | JU |  |  |
+|  |  | BL |  |  |
+|  |  | BS |  |  |
+|  |  | GE |  |  |
+| «Svizzera nordorientale» | II |  | 4739 km<sup>2</sup> | 2 |
+|  |  | SG |  |  |
+|  |  | ZH |  |  |
+|  |  | SH |  |  |
+|  |  | AR |  |  |
+|  |  | AI |  |  |
+|  |  | TG |  |  |
+| «Svizzera centrale» | III |  | 6226 km<sup>2</sup> | 2 |
+|  |  | LU |  |  |
+|  |  | BE |  |  |
+|  |  | SZ |  |  |
+|  |  | UR |  |  |
+|  |  | GL |  |  |
+|  |  | OW |  |  |
+|  |  | SG |  |  |
+|  |  | NW |  |  |
+|  |  | ZG |  |  |
+| «Alpi svizzere occidentali» | IV |  | 11 380 km<sup>2</sup> | 3 |
+|  |  | VS |  |  |
+|  |  | BE |  |  |
+|  |  | FR |  |  |
+|  |  | VD |  |  |
+| «Svizzera sudorientale» | V |  | 10 038 km<sup>2</sup> | 3 |
+|  |  | GR |  |  |
+|  |  | TI |  |  |
+|  |  | SG |  |  |
+
 [^1]: RU 1988 517 RS 922.0
 [^2]: RS 814.01
 [^3]: RS 455
@@ -513,26 +631,26 @@ Allegato 2
 [^10]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^11]: Nuovo testo giusta l’all. 5 n. 17 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 [^12]: Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 708). Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^13]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^14]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^15]: Introdotta dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^13]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° dic. 2023 al 31 gen. 2025 (RU 2023 662).
+[^14]: Abrogate dal n. I dell’O del 1° nov. 2023, con effetto dal 1° dic. 2023 al 31 gen. 2025 (RU 2023 662).
+[^15]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^16]: Introdotta dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^17]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^18]: Nuova espr. giusta l’all. 5 n. 17 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-[^19]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
-[^20]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2207).
-[^21]: Nuovo testo giusta il n. I dell’O del 2 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 286).
-[^22]: Introdotto dal n. I dell’O del 30 giu. 2021 (RU 2021 418). Nuovo testo giusta il n. I dell’O del 2 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 286).
-[^23]: Introdotto dal n. I dell’O del 30 giu. 2021 (RU 2021 418). Nuovo testo giusta il n. I dell’O del 2 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 286).
-[^24]: Introdotto dal n. I dell’O del 2 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 286).
-[^25]: Nuovo testo giusta il n. I dell’O del 2 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 286).
-[^26]: Nuovo testo giusta il n. I dell’O del 2 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 286).
-[^27]: Originario art. 4bis . Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^28]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-[^29]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-[^30]: RS 453.0
-[^31]: Nuovo testo giusta l’all. n. II 5 dell’O del 4 set. 2013 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
-[^32]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^17]: Introdotta dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^18]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^19]: Nuova espr. giusta l’all. 5 n. 17 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^20]: Abrogato dal n. I dell’O del 1° nov. 2023, con effetto dal 1° dic. 2023 al 31 gen. 2025 (RU 2023 662).
+[^21]: Introdotto dal n. I dell’O del 1° lug. 2015 (RU 2015 2207). Abrogato dal n. I dell’O del 1° nov. 2023, con effetto dal 1° dic. 2023 al 31 gen. 2025 (RU 2023 662).
+[^22]: Originario art. 4bis . Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^23]: Introdotto dal n. I dell’O del 1° nov. 2023, in vigore dal 1° dic. 2023 al 31 gen. 2025 (RU 2023 662).
+[^24]: Introdotto dal n. I dell’O del 1° nov. 2023, in vigore dal 1° dic. 2023 al 31 gen. 2025 (RU 2023 662).
+[^25]: RS 921.01
+[^26]: Introdotto dal n. I dell’O del 1° nov. 2023, in vigore dal 1° dic. 2023 al 31 gen. 2025 (RU 2023 662).
+[^27]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+[^28]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+[^29]: RS 453.0
+[^30]: Nuovo testo giusta l’all. n. II 5 dell’O del 4 set. 2013 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
+[^31]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^32]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
 [^33]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^34]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014.
 [^35]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)"
 short: "JSV"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20230701-de-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20231201/de/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20231201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Jagd und den Schutz <br>wildlebender Säugetiere und Vö
 
 (Jagdverordnung, JSV)
 
-vom 29. Februar 1988 (Stand am 1. Juli 2023)
+vom 29. Februar 1988 (Stand am 1. Dezember 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -108,15 +108,14 @@ Die Schonzeiten nach Artikel 5 des Jagdgesetzes werden wie folgt beschränkt ode
 
 <sup>1</sup>
 
-Mit vorheriger Zustimmung des BAFU können die Kantone befristete Massnahmen zur Regulierung von Beständen geschützter Tierarten treffen, wenn Tiere einer bestimmten Art trotz zumutbarer Massnahmen zur Schadenverhütung:[^13]
+Mit vorheriger Zustimmung des BAFU können die Kantone befristete Massnahmen zur Regulierung von Beständen geschützter Tierarten nach Artikel 12 Absatz 4 Jagdgesetz treffen, wenn Tiere einer bestimmten Art trotz zumutbarer Massnahmen zur Schadenverhütung:[^13]
 
-- a. ihren Lebensraum beeinträchtigen;
-- b. die Artenvielfalt gefährden;
-- c.[^14] grosse Schäden an Wald, landwirtschaftlichen Kulturen oder Nutztierbeständen verursachen;
+- a. und b.[^14] …
+- c.[^15] grosse Schäden an Wald, landwirtschaftlichen Kulturen oder Nutztierbeständen verursachen;
 - d. Menschen erheblich gefährden;
 - e. Tierseuchen verbreiten;
-- f.[^15] Siedlungen oder im öffentlichen Interesse stehende Bauten und Anlagen erheblich gefährden;
-- g.[^16] hohe Einbussen bei der Nutzung der Jagdregale durch die Kantone verursachen.
+- f.[^16] Siedlungen oder im öffentlichen Interesse stehende Bauten und Anlagen erheblich gefährden;
+- g.[^17] hohe Einbussen bei der Nutzung der Jagdregale durch die Kantone verursachen.
 
 <sup>2</sup>
 
@@ -127,29 +126,15 @@ Die Kantone geben dem BAFU in ihrem Antrag an:
 - c. das Ausmass und den örtlichen Bereich des Schadens;
 - d. die getroffenen Massnahmen zur Schadenverhütung;
 - e. die Art des geplanten Eingriffs und dessen Auswirkung auf den Bestand;
-- f. die Verjüngungssituation im Wald.[^17]
+- f. die Verjüngungssituation im Wald.[^18]
 
-<sup>3</sup> Sie melden dem BAFU[^18] jährlich Ort, Zeit und Erfolg der Eingriffe.
+<sup>3</sup> Sie melden dem BAFU[^19] jährlich Ort, Zeit und Erfolg der Eingriffe.
 
-<sup>4</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^19] (Departement) legt in einer Verordnung die Regulierung von Steinbockbeständen fest. Es hört zuvor die Kantone an.
+<sup>4</sup> …[^20]
 
-###### Art. 4<sup>bis</sup>[^20] Regulierung von Wölfen
+###### Art. 4<sup>bis</sup>[^21]
 
-<sup>1</sup> Wölfe eines Rudels dürfen nur reguliert werden, wenn sich das betroffene Rudel im Jahr, in dem die Regulierung bewilligt wird, erfolgreich fortgepflanzt hat. Die Regulierung erfolgt über den Abschuss von Jungtieren. Es darf höchstens eine Anzahl Wölfe erlegt werden, welche die Hälfte der im betreffenden Jahr geborenen Jungtiere nicht übersteigt. In Regionen, in denen es mehr als ein Wolfsrudel gibt, dürfen höchstens zwei Drittel der im betreffenden Jahr geborenen Jungtiere erlegt werden.[^21]
-
-<sup>1bis</sup> In Jahren ohne Fortpflanzung darf in Regionen, in denen es mehr als ein Wolfsrudel gibt, ein Jungtier, das im Vorjahr geboren wurde, erlegt werden.[^22]
-
-<sup>1ter</sup> Ausnahmsweise kann im Rahmen der Regulierung nach Absatz 1 auch ein Elterntier, das besonders schadenstiftend in Erscheinung tritt, in den Monaten November bis Januar erlegt werden. Ein Elterntier gilt insbesondere dann als besonders schadenstiftend, wenn es über mehrere Jahre jeweils mindestens zwei Drittel des Schadens nach Absatz 2 verursacht.[^23]
-
-<sup>1quater</sup> Die Wölfe sind soweit möglich nahe von Siedlungen und Nutztierherden zu erlegen.[^24]
-
-<sup>2</sup> Eine Regulierung aufgrund von Schäden an Nutztierbeständen ist zulässig, wenn im Streifgebiet eines Wolfsrudels innerhalb von vier Monaten mindestens 8 Nutztiere getötet worden oder ein Tier der Rinder- oder Pferdegattung oder Neuweltkameliden getötet oder schwer verletzt worden sind. Bei der Beurteilung der Schäden ist Artikel 9<sup>bis</sup> Absatz 4 sinngemäss anwendbar.[^25]
-
-<sup>3</sup> Eine Regulierung aufgrund einer erheblichen Gefährdung von Menschen ist insbesondere zulässig, wenn sich Wölfe eines Rudels aus eigenem Antrieb regelmässig innerhalb oder in unmittelbarer Nähe von Siedlungen aufhalten und sich dabei gegenüber Menschen zu wenig scheu oder aggressiv zeigen.[^26]
-
-<sup>4</sup> Abschussbewilligungen sind auf das Streifgebiet des betreffenden Wolfsrudels zu beschränken. Sie sind bis spätestens am 31. Dezember des betreffenden Jahres zu erteilen und bis längstens am 31. März des nachfolgenden Jahres zu befristen.
-
-###### Art. 4<sup>ter</sup>[^27] Ruhezonen für Wildtiere
+###### Art. 4<sup>ter</sup>[^22] Ruhezonen für Wildtiere
 
 <sup>1</sup> Soweit es für den ausreichenden Schutz der wildlebenden Säugetiere und Vögel vor Störung durch Freizeitaktivitäten und Tourismus erforderlich ist, können die Kantone Wildruhezonen und die darin zur Benutzung erlaubten Routen und Wege bezeichnen.
 
@@ -158,6 +143,88 @@ Die Kantone geben dem BAFU in ihrem Antrag an:
 <sup>3</sup> Das BAFU erlässt Richtlinien zur Bezeichnung und einheitlichen Markierung der Wildruhezonen. Es unterstützt die Kantone bei der Bekanntmachung dieser Zonen in der Bevölkerung.
 
 <sup>4</sup> Das Bundesamt für Landestopografie bezeichnet in den Landeskarten mit Schneesportthematik die Wildruhezonen sowie die darin zur Benutzung erlaubten Routen.
+
+###### Art. 4a[^23] Regulierung von Steinböcken
+
+<sup>1</sup> Die Kantone können mittels Verfügung und nach vorheriger Zustimmung des BAFU Fortpflanzungsgemeinschaften von Steinböcken nach Artikel 7*a* Absatz 1 Buchstabe a Jagdgesetz regulieren.
+
+<sup>2</sup>
+
+Sie geben in ihrem Antrag an das BAFU pro Steinbock-Kolonie an:
+
+- a.
+  die Entwicklung des Bestandes in den letzten drei Jahren unter Angabe der Anzahl an:
+  - 1. Kitzen,
+  - 2. ein- und zweijährigen Jungtieren beiderlei Geschlechts,
+  - 3. dreijährigen und älteren Geissen,
+  - 4. drei- bis fünfjährigen Böcken,
+  - 5. sechs- bis zehnjährigen Böcken,
+  - 6. elfjährigen und älteren Böcken;
+- b.
+  eine Begründung, inwiefern die Regulierung erforderlich ist für:
+  - 1. das Verhüten von Schäden am Lebensraum, unter Angabe der Einwirkung des Steinbockbestands auf den Wald, falls die Regulierung die Verhütung von Schäden am Gebirgswald bezweckt, oder
+  - 2. den Erhalt eines gesunden Wildbestands;
+- c. die Art der geplanten Massnahme;
+- d. den gewünschten Zielbestand.
+
+<sup>3</sup>
+
+Bei der Regulierung einer Kolonie gelten folgende Vorgaben:
+
+- a. Die natürlichen Alters- und Geschlechtsstrukturen im Bestand müssen langfristig erhalten bleiben.
+- b. Von den erlegten Tieren müssen mindestens 50 Prozent weiblich sein.
+
+<sup>4</sup> Die Kantone koordinieren die jährlichen Bestandserhebungen und Bewilligungen zur Regulierung von Kolonien, die sich über mehrere Kantone erstrecken.
+
+<sup>5</sup> Das BAFU erteilt die Zustimmung an den Kanton pro Kolonie für höchstens vier Jahre.
+
+###### Art. 4b[^24] Regulierung von Wölfen nach Artikel 7a Absatz 1 Buchstabe b Jagdgesetz
+
+<sup>1</sup> Die Kantone können mittels Verfügung und nach vorheriger Zustimmung des BAFU die Wölfe von Rudeln nach Artikel 7*a* Absatz 1 Buchstabe b Jagdgesetz regulieren.
+
+<sup>2</sup>
+
+Sie geben in ihrem Antrag an das BAFU an:
+
+- a.
+  die Entwicklung des Wolfsbestands in Bezug auf:
+  - 1. die Anzahl an Rudeln und sesshaft lebenden Wolfspaaren, deren Streifgebiet während den letzten 12 Monaten, sowie deren Zugehörigkeit zu den Regionen nach Anhang 3,
+  - 2. die aktuelle Zusammensetzung der Rudel, unter Angabe der Anzahl an Jungwölfen, die im Vorjahr und, soweit bereits bekannt, im laufenden Jahr geboren wurden,
+  - 3. die behördlich angeordneten Abschüsse von Wölfen sowie gewilderten Wölfe pro Rudel während den letzten 12 Monaten;
+- b.
+  eine Begründung, inwiefern die Regulierung des betreffenden Rudels erforderlich ist für:
+  - 1. die Verhütung von Schäden an landwirtschaftlichen Nutztieren bei Tierhaltungen, welche die zumutbaren Herdenschutzmassnahmen gemäss der kantonalen landwirtschaftlichen Beratung umgesetzt haben,
+  - 2. die Verhütung einer Gefährdung des Menschen, oder
+  - 3. die Verhütung einer übermässigen Senkung des regionalen Bestands an wildlebenden Paarhufern; eine Regulierung ist nicht zulässig, solange die Bestände an wildlebenden Paarhufern die natürliche Verjüngung des Waldes im Streifgebiet so stark hemmen, dass Konzepte zur Verhütung von Wildschäden nach Artikel 31 Waldverordnung vom 30. November 1992[^25] notwendig sind;
+- c. das Ergebnis der interkantonalen Koordination innerhalb der massgebenden Region gemäss Anhang 3.
+
+<sup>3</sup>
+
+Bei der Regulierung von Wolfsrudeln gelten abhängig vom Wolfsbestand in den Regionen gemäss Anhang 3 die folgenden Vorgaben:
+
+- a. bei einem Rudel: es dürfen bis zur Hälfte der im Jahr der Regulierung geborenen Jungwölfe des Rudels erlegt werden;
+- b. bei mehreren Rudeln: es dürfen pro Rudel bis zu zwei Drittel der im Jahr der Regulierung geborenen Jungwölfe erlegt werden;
+- c. bei überschrittenem Schwellenwert an Rudeln gemäss Anhang 3: es dürfen sämtliche Wölfe eines Rudels erlegt werden, sofern dadurch der Schwellenwert der Region nicht unterschritten wird.
+
+<sup>4</sup> Ausnahmsweise kann im Rahmen der Regulierung nach Absatz 3 Buchstabe a und b auch ein Elterntier, das besonders schadenstiftend in Erscheinung tritt, erlegt werden.
+
+<sup>5</sup> Wölfe, die im Streifgebiet des betreffenden Rudels innerhalb von 12 Monaten vor der Erteilung der Bewilligung zur Regulierung gewildert oder nach den Artikeln 4*c* sowie 9<sup>ter</sup>erlegt wurden, sind der Anzahl Wölfe, die reguliert werden dürfen, anzurechnen.
+
+<sup>6</sup> Die Bewilligung ist auf die Streifgebiete der betreffenden Rudel zu beschränken. Die Wölfe sind dabei aus dem Rudelverband und soweit möglich nahe von Nutztierherden, Siedlungen, ganzjährig bewohnten Gebäuden oder stark vom Menschen genutzten Anlagen zu erlegen. Dies gilt nicht für die Erlegung der Wölfe eines Rudels nach Absatz 3 Buchstabe c.
+
+<sup>7</sup> Die Kantone koordinieren die jährlichen Bestandserhebungen und die Bewilligung innerhalb der Regionen gemäss Anhang 3.
+
+<sup>8</sup> Das BAFU erteilt seine Zustimmung an den Kanton für ein Jahr; es berücksichtigt dabei die Verteilung der Rudel auf die Kantone einer Region gemäss Anhang 3. Rudel, deren Streifgebiet in mehreren Regionen nach Anhang 3 liegt, werden anteilmässig angerechnet.
+
+###### Art. 4c[^26] Regulierung von Wölfen nach Artikel 12 Absatz 4<sup>bis</sup> Jagdgesetz
+
+<sup>1</sup> Ein Schaden nach Artikel 12 Absatz 4<sup>bis</sup> Jagdgesetz an Nutztieren liegt vor, wenn Wölfe eines Rudels in ihrem Streifgebiet innerhalb der aktuellen Sömmerungsperiode mindestens 8 Nutztiere getötet oder ein Tier der Rinder- und Pferdegattung getötet oder schwer verletzt haben und sofern die zumutbaren Massnahmen zum Herdenschutz vorgängig ergriffen wurden.
+
+<sup>2</sup> Es dürfen bis zu zwei Drittel der im Jahr der Regulierung geborenen Jungtiere erlegt werden.
+
+<sup>3</sup> Die Wölfe sind bei der Nutztierherde zu erlegen, aus der die geschädigten Nutztiere stammen.
+
+<sup>4</sup> Die Kantone liefern dem BAFU in ihrem Antrag die Angaben nach Artikel 4 Absatz 2.
 
 ###### Art. 5 Präparation von geschützten Tieren
 
@@ -184,7 +251,7 @@ Wer ein Tier der folgenden geschützten Arten präparieren will, muss dies der J
 
 <sup>5</sup> Der gewerbsmässige Handel mit Präparaten geschützter Tiere und die Werbung dafür sind verboten. Für den Handel mit alten, restaurierten Präparaten können die Kantone Ausnahmen vorsehen.
 
-###### Art. 6[^28] Haltung und Pflege geschützter Tiere
+###### Art. 6[^27] Haltung und Pflege geschützter Tiere
 
 <sup>1</sup> Die Bewilligung zur Haltung oder Pflege geschützter Tiere wird nur erteilt, wenn nachgewiesen ist, dass Erwerb, Haltung oder Pflege der Tiere der Gesetzgebung über Tierschutz sowie über Jagd und Artenschutz genügt.
 
@@ -192,7 +259,7 @@ Wer ein Tier der folgenden geschützten Arten präparieren will, muss dies der J
 
 <sup>3</sup> Das BAFU erlässt bei Bedarf und nach Anhörung des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV) Richtlinien über die Pflege von geschützten Tieren.
 
-###### Art. 6<sup>bis</sup>[^29] Falknerische Haltung von Greifvögeln
+###### Art. 6<sup>bis</sup>[^28] Falknerische Haltung von Greifvögeln
 
 <sup>1</sup>
 
@@ -218,13 +285,13 @@ Bei der falknerischen Haltung von Greifvögeln ist die folgende Haltung zulässi
 
 <sup>1</sup> Es ist verboten, lebende Tiere geschützter Arten anzubieten und zu veräussern. Ausgenommen sind Tiere, die in Gefangenschaft geboren wurden und für die eine Zuchtbestätigung vorliegt, oder die entsprechend gekennzeichnet sind, sowie Steinböcke, die gemäss Artikel 4 Absatz 4 gefangen wurden.
 
-<sup>2</sup> Die Bestimmungen der Verordnung vom 4. September 2013[^30] über den Verkehr mit Tieren und Pflanzen geschützter Arten über Ein-, Durch- und Ausfuhr bleiben vorbehalten.[^31]
+<sup>2</sup> Die Bestimmungen der Verordnung vom 4. September 2013[^29] über den Verkehr mit Tieren und Pflanzen geschützter Arten über Ein-, Durch- und Ausfuhr bleiben vorbehalten.[^30]
 
-###### Art. 8[^32] Aussetzen von einheimischen Tieren
+###### Art. 8[^31] Aussetzen von einheimischen Tieren
 
 <sup>1</sup>
 
-Das Departement kann mit Zustimmung der betroffenen Kantone bewilligen, dass Tiere von Arten, die früher zur einheimischen Artenvielfalt zählten, die heute aber in der Schweiz nicht mehr vorkommen, ausgesetzt werden. Voraussetzung ist der Nachweis, dass:
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^32] (Departement) kann mit Zustimmung der betroffenen Kantone bewilligen, dass Tiere von Arten, die früher zur einheimischen Artenvielfalt zählten, die heute aber in der Schweiz nicht mehr vorkommen, ausgesetzt werden. Voraussetzung ist der Nachweis, dass:
 
 - a. ein genügend grosser artspezifischer Lebensraum vorhanden ist;
 - b. rechtliche Vorkehren zum Schutz der Art getroffen worden sind;
@@ -501,6 +568,54 @@ Anhang 2
 | Oxyura jamaicensis | Schwarzkopfruderente |
 |  | Greifvogel-Arthybriden |
 
+Anhang 3
+
+(Art. 4*b* Abs. 3)
+
+# Die fünf Wolfsregionen der Schweiz
+
+[Bild]
+
+| Bezeichnung der Region | Nummer | Kantone | Fläche | Schwellenwert an Wolfsrudeln |
+|---|---|---|---|---|
+| «Jura» | I |  | 7641 km<sup>2</sup> | 2 |
+|  |  | VD |  |  |
+|  |  | AG |  |  |
+|  |  | NE |  |  |
+|  |  | FR |  |  |
+|  |  | BE |  |  |
+|  |  | SO |  |  |
+|  |  | JU |  |  |
+|  |  | BL |  |  |
+|  |  | BS |  |  |
+|  |  | GE |  |  |
+| «Nordostschweiz» | II |  | 4739 km<sup>2</sup> | 2 |
+|  |  | SG |  |  |
+|  |  | ZH |  |  |
+|  |  | SH |  |  |
+|  |  | AR |  |  |
+|  |  | AI |  |  |
+|  |  | TG |  |  |
+| «Zentralschweiz» | III |  | 6226 km<sup>2</sup> | 2 |
+|  |  | LU |  |  |
+|  |  | BE |  |  |
+|  |  | SZ |  |  |
+|  |  | UR |  |  |
+|  |  | GL |  |  |
+|  |  | OW |  |  |
+|  |  | SG |  |  |
+|  |  | NW |  |  |
+|  |  | ZG |  |  |
+| «Westschweizer Alpen» | IV |  | 11 380 km<sup>2</sup> | 3 |
+|  |  | VS |  |  |
+|  |  | BE |  |  |
+|  |  | FR |  |  |
+|  |  | VD |  |  |
+| «Südostschweiz» | V |  | 10 038 km<sup>2</sup> | 3 |
+|  |  | GR |  |  |
+|  |  | TI |  |  |
+|  |  | SG |  |  |
+
 [^1]: SR 922.0
 [^2]: SR 814.01
 [^3]: SR 455
@@ -513,26 +628,26 @@ Anhang 2
 [^10]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
 [^11]: Fassung gemäss Anhang 5 Ziff. 17 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 [^12]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 708). Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^13]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^14]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^15]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^13]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft vom 1. Dez. 2023 bis zum 31. Jan. 2025 (AS 2023 662).
+[^14]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2023, mit Wirkung vom 1. Dez. 2023 bis zum 31. Jan. 2025 (AS 2023 662).
+[^15]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
 [^16]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^17]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^18]: Ausdruck gemäss Anhang 5 Ziff. 17 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377). Die Anpassung wurde im ganzen Text vorgenommen.
-[^19]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^20]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2207).
-[^21]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
-[^22]: Eingefügt durch Ziff. I der V vom 30. Juni 2021 (AS 2021 418). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
-[^23]: Eingefügt durch Ziff. I der V vom 30. Juni 2021 (AS 2021 418). Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
-[^24]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
-[^25]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
-[^26]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Juli 2023 (AS 2023 286).
-[^27]: Ursprünglich: Art. 4bis. Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^28]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
-[^29]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
-[^30]: SR 453.0
-[^31]: Fassung gemäss Anhang Ziff. II 5 der V vom 4. Sept. 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
-[^32]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^17]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^18]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^19]: Ausdruck gemäss Anhang 5 Ziff. 17 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377). Die Anpassung wurde im ganzen Text vorgenommen.
+[^20]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2023, mit Wirkung vom 1. Dez. 2023 bis zum 31. Jan. 2025 (AS 2023 662).
+[^21]: Eingefügt durch Ziff. I der V vom 1. Juli 2015 (AS 2015 2207). Aufgehoben durch Ziff. I der V vom 1. Nov. 2023, mit Wirkung vom 1. Dez. 2023 bis zum 31. Jan. 2025 (AS 2023 662).
+[^22]: Ursprünglich: Art. 4bis. Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^23]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft vom 1. Dez. 2023 bis zum 31. Jan. 2025 (AS 2023 662).
+[^24]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft vom 1. Dez. 2023 bis zum 31. Jan. 2025 (AS 2023 662).
+[^25]: SR 922.01
+[^26]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft vom 1. Dez. 2023 bis zum 31. Jan. 2025 (AS 2023 662).
+[^27]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
+[^28]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4315).
+[^29]: SR 453.0
+[^30]: Fassung gemäss Anhang Ziff. II 5 der V vom 4. Sept. 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
+[^31]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 [^33]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
 [^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst.
 [^35]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).

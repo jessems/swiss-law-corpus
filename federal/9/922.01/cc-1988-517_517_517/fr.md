@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)"
 short: "OChP"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20230701-fr-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20231201/fr/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20231201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la chasse et la protection des mammifères <br>et oiseaux sauv
 
 (Ordonnance sur la chasse, OChP)
 
-du 29 février 1988 (État le 1<sup>er</sup> juillet 2023)
+du 29 février 1988 (État le 1<sup>er</sup> décembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -108,48 +108,33 @@ Les périodes de protection selon l’art. 5 de la loi sur la chasse sont limit�
 
 <sup>1</sup>
 
-Les cantons peuvent, avec l’assentiment préalable de l’OFEV, prendre des mesures temporaires visant la régulation de populations d’animaux protégés, lorsque, en dépit de mesures raisonnables prises pour empêcher les dommages, des animaux d’une espèce déterminée:[^13]
+En vertu de l’art. 12, al. 4, de la loi sur la chasse, les cantons peuvent, avec l’assentiment préalable de l’OFEV, prendre des mesures temporaires visant la régulation de populations d’animaux protégés, lorsque, en dépit de mesures raisonnables prises pour empêcher les dommages, des animaux d’une espèce déterminée:[^13]
 
-- a. portent atteinte à leur habitat;
-- b. mettent en péril la diversité des espèces;
-- c.[^14] causent d’importants dommages aux forêts, aux cultures ou aux animaux de rente;
-- d.[^15] représentent un grave danger pour l’homme;
+- [tab] a. et b.[^14] ...
+- c.[^15] causent d’importants dommages aux forêts, aux cultures ou aux animaux de rente;
+- d.[^16] représentent un grave danger pour l’homme;
 - e. répandent des épizooties;
-- f.[^16] constituent une grave menace pour les zones habitées ou les bâtiments et installations d’intérêt public;
-- g.[^17] causent des pertes sévères dans l’utilisation des régales cantonales de la chasse.
+- f.[^17] constituent une grave menace pour les zones habitées ou les bâtiments et installations d’intérêt public;
+- g.[^18] causent des pertes sévères dans l’utilisation des régales cantonales de la chasse.
 
 <sup>2</sup>
 
-Dans leur proposition, les cantons indiquent à l’OFEV:[^18]
+Dans leur proposition, les cantons indiquent à l’OFEV:[^19]
 
 - a. la grandeur des populations;
 - b. le type et la localisation du danger;
 - c. l’ampleur et la localisation des dégâts;
 - d. les mesures prises pour prévenir les dégâts;
 - e. le genre d’intervention prévue et son impact sur les populations;
-- f. l’état de régénération des peuplements forestiers.[^19]
+- f. l’état de régénération des peuplements forestiers.[^20]
 
-<sup>3</sup> Ils communiquent chaque année à l’OFEV[^20] le lieu, le moment et le résultat des interventions.
+<sup>3</sup> Ils communiquent chaque année à l’OFEV[^21] le lieu, le moment et le résultat des interventions.
 
-<sup>4</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^21] (Département) détermine dans une ordonnance le mode de régulation des populations de bouquetins. Il prend au préalable l’avis des cantons.
+<sup>4</sup> …[^22]
 
-###### Art. 4<sup>bis</sup>[^22] Régulation du loup
+###### Art. 4<sup>bis</sup>[^23]
 
-<sup>1</sup> Le loup ne peut être régulé que si la meute concernée s’est reproduite avec succès pendant l’année durant laquelle la régulation a été autorisée. La régulation se fait par le tir de jeunes animaux. Le nombre d’individus abattus ne doit pas dépasser la moitié des jeunes animaux nés l’année en question. Dans les régions où il y a plus d’une meute de loups, deux tiers au maximum des jeunes animaux nés dans l’année peuvent être abattus.[^23]
-
-<sup>1bis</sup> Les années sans reproduction, un jeune animal né l’année précédente peut être abattu dans les régions où il y a plus d’une meute de loups.[^24]
-
-<sup>1ter</sup> À titre exceptionnel, un géniteur particulièrement nuisible peut être abattu de novembre à janvier dans le cadre de la régulation visée à l’al. 1. Un géniteur est considéré comme particulièrement nuisible notamment s’il cause chaque année, durant plusieurs années, au moins deux tiers des dommages au sens de l’al. 2.[^25]
-
-<sup>1quater</sup> Les loups doivent être abattus, dans la mesure du possible, à proximité des zones habitées et des troupeaux d’animaux de rente.[^26]
-
-<sup>2</sup> Une régulation en cas de dommages causés aux animaux de rente est admissible si en quatre mois, sur le territoire d’une meute de loups, au moins huit animaux de rente ont été tués ou au moins un bovidé, un équidé ou un camélidé du Nouveau-Monde a été tué ou gravement blessé. Pour l’évaluation des dommages, l’art. 9<sup>bis</sup>, al. 4, s’applique par analogie.[^27]
-
-<sup>3</sup> Une régulation en cas de grave danger pour l’homme est en particulier admissible si, de leur propre initiative, des loups d’une meute s’approchent régulièrement de zones habitées ou y pénètrent en se montrant trop peu farouches ou agressifs envers l’homme.[^28]
-
-<sup>4</sup> Les autorisations de tir sont restreintes au territoire de la meute concernée. Elles sont accordées au plus tard le 31 décembre de l’année en question pour une durée limitée au 31 mars de l’année suivante.
-
-###### Art. 4<sup>ter</sup>[^29] Zones de tranquillité pour la faune sauvage
+###### Art. 4<sup>ter</sup>[^24] Zones de tranquillité pour la faune sauvage
 
 <sup>1</sup> Si la protection suffisante des mammifères et oiseaux sauvages contre les dérangements dus aux activités de loisirs et au tourisme l’exige, les cantons peuvent désigner des zones de tranquillité pour la faune sauvage ainsi que les chemins et itinéraires qu’il est autorisé d’y emprunter.
 
@@ -158,6 +143,88 @@ Dans leur proposition, les cantons indiquent à l’OFEV:[^18]
 <sup>3</sup> L’OFEV édicte des directives pour la désignation et la signalisation uniforme des zones de tranquillité pour la faune sauvage. Il aide les cantons à faire connaître ces zones au public.
 
 <sup>4</sup> L’Office fédéral de la topographie indique les zones de tranquillité pour la faune sauvage ainsi que les itinéraires autorisés sur les cartes nationales avec activités sportives de neige.
+
+###### Art. 4a[^25] Régulation du bouquetin
+
+<sup>1</sup> En vertu de l’art. 7*a*, al. 1, let. a, de la loi sur la chasse, les cantons peuvent, avec l’assentiment préalable de l’OFEV, réguler par voie de décision les unités de reproduction des bouquetins.
+
+<sup>2</sup>
+
+Dans leur demande, ils indiquent à l’OFEV, pour chaque colonie de bouquetins:
+
+- a.
+  quelle a été l’évolution de la population au cours des trois dernières années, en précisant le nombre:
+  - 1. de cabris,
+  - 2. de jeunes animaux des deux sexes d’un à deux ans,
+  - 3. d’étagnes de trois ans et plus,
+  - 4. de boucs de trois à cinq ans,
+  - 5. de boucs de six à dix ans,
+  - 6. de boucs d’onze ans et plus;
+- b.
+  dans quelle mesure, justification à l’appui, la régulation est nécessaire pour:
+  - 1. prévenir les dégâts causés à des biotopes, avec indication de l’effet de la population de bouquetins sur la forêt si la régulation vise à prévenir les dégâts dans des forêts de montagne, ou
+  - 2. conserver des populations de gibier saines;
+- c. quel est le genre d’intervention prévue;
+- d. quelle est la population cible souhaitée.
+
+<sup>3</sup>
+
+Les exigences suivantes s’appliquent à la régulation d’une colonie:
+
+- a. les structures naturelles des classes d’âge et de sexe au sein de la population sont conservées à long terme;
+- b. au moins 50 % des animaux abattus sont des femelles.
+
+<sup>4</sup> Les cantons coordonnent le relevé annuel des populations et les autorisations de régulation dans des colonies réparties sur plusieurs cantons.
+
+<sup>5</sup> L’OFEV donne son assentiment au canton pour chaque colonie pour quatre ans au plus.
+
+###### Art. 4b[^26] Régulation du loup en vertu de l’art. 7a, al. 1, let. b, de la loi sur la chasse
+
+<sup>1</sup> En vertu de l’art. 7*a*, al. 1, let. b, de la loi sur la chasse, les cantons peuvent, avec l’assentiment préalable de l’OFEV, réguler par voie de décision les meutes de loups.
+
+<sup>2</sup>
+
+Dans leur demande, ils indiquent à l’OFEV:
+
+- a.
+  quelle est l’évolution de la population de loups en précisant:
+  - 1. le nombre de couples sédentaires et de meutes, leur territoire au cours des douze derniers mois et leur appartenance aux régions définies à l’annexe 3,
+  - 2. la composition des meutes, avec indication du nombre de jeunes loups nés l’année précédente et, s’il est connu, durant l’année en cours,
+  - 3. le nombre de tirs de loups ordonnés par les autorités et le nombre de loups victimes de braconnage, par meute, au cours des douze derniers mois;
+- b.
+  dans quelle mesure, justification à l’appui, la régulation de la meute concernée est nécessaire pour:
+  - 1. prévenir les dégâts causés aux animaux de rente agricoles détenus dans des unités d’élevage appliquant les mesures raisonnables de protection des troupeaux prévues par la vulgarisation agricole cantonale,
+  - 2. prévenir un danger pour l’homme, ou
+  - 3. prévenir une baisse excessive de la population régionale d’artiodactyles sauvages; une régulation n’est pas admise tant que les populations d’artiodactyles sauvages entravent la régénération naturelle de la forêt sur le territoire de la meute à tel point que des stratégies pour la prévention des dégâts causés par le gibier sont requises en vertu de l’art. 31 de l’ordonnance du 30 novembre 1992 sur les forêts[^27];
+- c. quel est le résultat de la coordination intercantonale au sein de la région concernée définie à l’annexe 3.
+
+<sup>3</sup>
+
+Les exigences suivantes s’appliquent à la régulation des meutes de loups en fonction de la population de loups dans les régions définies à l’annexe 3:
+
+- a. si la région compte une seule meute: jusqu’à la moitié des jeunes loups nés l’année de la régulation peuvent être abattus;
+- b. si la région compte plusieurs meutes: jusqu’à deux tiers des jeunes loups nés l’année de la régulation peuvent être abattus par meute;
+- c. dans les régions où le seuil fixé à l’annexe 3 est dépassé: tous les loups d’une meute peuvent être abattus, pour autant que le seuil relatif à la région soit respecté.
+
+<sup>4</sup> À titre exceptionnel, un géniteur particulièrement nuisible peut être abattu dans le cadre de la régulation visée à l’al. 3, let. a et b .
+
+<sup>5</sup> Les loups victimes de braconnage ou abattus en vertu de l’art. 4*c* ou 9<sup>ter</sup> sur le territoire de la meute concernée dans les douze mois précédant l’octroi de l’autorisation de régulation doivent être comptabilisés parmi les loups pouvant être régulés.
+
+<sup>6</sup> L’autorisation doit être restreinte au territoire de la meute concernée. Les loups doivent être abattus au sein de la meute et, dans la mesure du possible, à proximité de troupeaux d’animaux de rente, de zones habitées, de bâtiments habités toute l’année ou d’installations fréquemment utilisées par l’homme. Cette exigence ne s’applique pas au tir des loups d’une meute visés à l’al. 3, let. c.
+
+<sup>7</sup> Les cantons coordonnent le relevé annuel des populations et les autorisations de régulation dans les régions définies à l’annexe 3.
+
+<sup>8</sup> L’OFEV donne son assentiment au canton pour un an; il tient compte de la répartition des meutes sur les cantons de la région concernée définie à l’annexe 3. Les meutes dont le territoire s’étend sur plusieurs des régions définies à l’annexe 3 sont comptabilisées proportionnellement.
+
+###### Art. 4c[^28] Régulation du loup en vertu de l’art. 12, al. 4<sup>bis</sup>, de la loi sur la chasse
+
+<sup>1</sup> Des loups appartenant à une meute causent des dommages aux animaux de rente au sens de l’art. 12, al. 4<sup>bis</sup>, de la loi sur la chasse lorsque, sur leur territoire durant la période d’estivage en cours, ils tuent au moins huit animaux de rente ou ils tuent ou blessent gravement au moins un bovidé ou un équidé, pour autant que les mesures raisonnables de protection des troupeaux aient été prises au préalable.
+
+<sup>2</sup> Jusqu’à deux tiers des jeunes loups nés l’année de la régulation peuvent être abattus.
+
+<sup>3</sup> Les loups doivent être abattus à proximité du troupeau d’animaux de rente auquel appartiennent les animaux attaqués.
+
+<sup>4</sup> Dans leur demande, les cantons fournissent à l’OFEV les indications visées à l’art. 4, al. 2.
 
 ###### Art. 5 Naturalisation d’animaux protégés
 
@@ -184,7 +251,7 @@ Celui qui souhaite naturaliser un animal des espèces suivantes doit le déclare
 
 <sup>5</sup> Le commerce à des fins lucratives d’animaux protégés naturalisés et toute publicité les concernant sont interdits. Les cantons peuvent prévoir des exceptions pour d’anciens produits de naturalisation qui ont été restaurés.
 
-###### Art. 6[^30] Détention d’animaux protégés et soins à leur prodiguer
+###### Art. 6[^29] Détention d’animaux protégés et soins à leur prodiguer
 
 <sup>1</sup> L’autorisation de détenir et de soigner des animaux protégés n’est accordée que lorsqu’il est prouvé que l’acquisition et la détention des animaux ainsi que les soins prodigués répondent à la législation en matière de protection des animaux ainsi qu’en matière de chasse et de conservation des espèces.
 
@@ -192,7 +259,7 @@ Celui qui souhaite naturaliser un animal des espèces suivantes doit le déclare
 
 <sup>3</sup> L’OFEV édicte au besoin des directives sur les soins à prodiguer aux animaux protégés, après avoir consulté l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).
 
-###### Art. 6<sup>bis</sup>[^31] Détention de rapaces pour la fauconnerie
+###### Art. 6<sup>bis</sup>[^30] Détention de rapaces pour la fauconnerie
 
 <sup>1</sup>
 
@@ -218,13 +285,13 @@ Si les rapaces sont détenus pour la fauconnerie, les modes de détention suivan
 
 <sup>1</sup> Il est interdit de mettre en vente et d’aliéner des animaux vivants d’espèces protégées. Font exception les animaux qui sont nés en captivité et pour lesquels il existe une attestation d’élevage, ou qui portent une marque distinctive correspondante, ainsi que les bouquetins qui ont été capturés en vertu de l’art. 4, al. 4.
 
-Les dispositions de l’ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées[^32] relatives à l’importation, au transit et à l’exportation demeurent réservées.[^33]
+Les dispositions de l’ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées[^31] relatives à l’importation, au transit et à l’exportation demeurent réservées.[^32]
 
-###### Art. 8[^34] Lâcher d’animaux indigènes
+###### Art. 8[^33] Lâcher d’animaux indigènes
 
 <sup>1</sup>
 
-Le Département peut, avec l’approbation des cantons concernés, autoriser le lâcher d’animaux qui faisaient autrefois partie de l’ensemble des espèces indigènes mais qu’on ne rencontre plus en Suisse. Pour ce faire, il faut que soit prouvé:
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^34] (Département) peut, avec l’approbation des cantons concernés, autoriser le lâcher d’animaux qui faisaient autrefois partie de l’ensemble des espèces indigènes mais qu’on ne rencontre plus en Suisse. Pour ce faire, il faut que soit prouvé:
 
 - a. qu’il existe des biotopes spécifiques à l’espèce qui soient de dimension suffisante;
 - b. que des dispositions légales ont été prises en vue de protéger l’espèce;
@@ -501,6 +568,54 @@ Annexe 2
 | Oxyura jamaicensis | Érismature rousse |
 |  | Rapaces hybrides |
 
+Annexe 3
+
+(art. 4*b*, al. 3)
+
+# Les cinq régions définies pour le loup en Suisse
+
+[Bild]
+
+| Nom de la région | Numéro | Cantons | Surface | Seuil pour les meutes de loups |
+|---|---|---|---|---|
+| Jura | I |  | 7641 km<sup>2</sup> | 2 |
+|  |  | VD |  |  |
+|  |  | AG |  |  |
+|  |  | NE |  |  |
+|  |  | FR |  |  |
+|  |  | BE |  |  |
+|  |  | SO |  |  |
+|  |  | JU |  |  |
+|  |  | BL |  |  |
+|  |  | BS |  |  |
+|  |  | GE |  |  |
+| Nord-est de la Suisse | II |  | 4739 km<sup>2</sup> | 2 |
+|  |  | SG |  |  |
+|  |  | ZH |  |  |
+|  |  | SH |  |  |
+|  |  | AR |  |  |
+|  |  | AI |  |  |
+|  |  | TG |  |  |
+| Suisse centrale | III |  | 6226 km<sup>2</sup> | 2 |
+|  |  | LU |  |  |
+|  |  | BE |  |  |
+|  |  | SZ |  |  |
+|  |  | UR |  |  |
+|  |  | GL |  |  |
+|  |  | OW |  |  |
+|  |  | SG |  |  |
+|  |  | NW |  |  |
+|  |  | ZG |  |  |
+| Ouest des Alpes | IV |  | 11 380 km<sup>2</sup> | 3 |
+|  |  | VS |  |  |
+|  |  | BE |  |  |
+|  |  | FR |  |  |
+|  |  | VD |  |  |
+| Sud-est de la Suisse | V |  | 10 038 km<sup>2</sup> | 3 |
+|  |  | GR |  |  |
+|  |  | TI |  |  |
+|  |  | SG |  |  |
+
 [^1]: RS 922.0
 [^2]: RS 814.01
 [^3]: RS 455
@@ -513,28 +628,28 @@ Annexe 2
 [^10]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
 [^11]: Nouvelle teneur selon l’annexe 5 ch. 17 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 [^12]: Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 708). Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2207).
-[^16]: Introduite par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur du 1er déc. 2023 au 31 janv. 2025 (RO 2023 662).
+[^14]: Abrogées par le ch. I de l’O du 1er nov. 2023, avec effet du 1er déc. 2023 au 31 janv. 2025 (RO 2023 662).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2207).
 [^17]: Introduite par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001 (RO 2001 1005).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^20]: Nouvelle expression selon l’annexe 5 ch. 17 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377). Il a été tenu compte de cette mod. dans tout le texte.
-[^21]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^22]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2207).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 286).
-[^24]: Introduit par le ch. I de l’O du 30 juin 2021 (RO 2021 418). Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 286).
-[^25]: Introduit par le ch. I de l’O du 30 juin 2021 (RO 2021 418). Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 286).
-[^26]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 286).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 286).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 286).
-[^29]: Anciennement art. 4bis. Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
-[^31]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
-[^32]: RS 453.0
-[^33]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 4 sept. 2013 sur la circulation des espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^18]: Introduite par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001 (RO 2001 1005).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^21]: Nouvelle expression selon l’annexe 5 ch. 17 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377). Il a été tenu compte de cette mod. dans tout le texte.
+[^22]: Abrogé par le ch. I de l’O du 1er nov. 2023, avec effet du 1er déc. 2023 au 31 janv. 2025 (RO 2023 662).
+[^23]: Introduit par le ch. I de l’O du 1er juil. 2015 (RO 2015 2207). Abrogé par le ch. I de l’O du 1er nov. 2023, avec effet du 1er déc. 2023 au 31 janv. 2025 (RO 2023 662).
+[^24]: Anciennement art. 4bis. Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^25]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur du 1er déc. 2023 au 31 janv. 2025 (RO 2023 662).
+[^26]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur du 1er déc. 2023 au 31 janv. 2025 (RO 2023 662).
+[^27]: RS 921.01
+[^28]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur du 1er déc. 2023 au 31 janv. 2025 (RO 2023 662).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
+[^30]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
+[^31]: RS 453.0
+[^32]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 4 sept. 2013 sur la circulation des espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^34]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^35]: Erratum du 15 oct. 2013 (RO 2013 3325).
 [^36]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
 [^37]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
