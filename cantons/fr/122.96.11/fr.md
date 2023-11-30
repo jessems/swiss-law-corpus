@@ -3,16 +3,16 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231293/fr"
+version: "2023-12-01"
+source: "https://www.lexfind.ch/tolv/232952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
 
 122.96.11
 Ordonnance sur la gouvernance de la digitalisation et des
-systèmes d'information de l'Etat
-du 28.06.2021 (version entrée en vigueur le 01.08.2023)
+systèmes d'information de l'Etat (OGDSI)
+du 28.06.2021 (version entrée en vigueur le 01.12.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA);
@@ -698,6 +698,7 @@ Art. A3-3 Attributions spécifiques
 La CoCyb a les attributions spécifiques suivantes:
 a) elle propose et/ou soutient les projets de cyberadministration dans le
 cadre du PDI, en tenant compte des développements sur le plan national;
+a1) elle fixe l'ordre de priorité des prestations de cyberadministration à développer;
 b) elle est consultée sur les projets de documents en lien avec la cyberadministration (lois, ordonnances, directives, stratégies, concepts, etc.);
 c) elle promeut l'élaboration et la réalisation d'initiatives en lien avec la
 cyberadministration;
@@ -724,9 +725,6 @@ commission spécialisée au sens de l'article 15.
 2
 Elle est rattachée administrativement à la Chancellerie d'Etat et est présidée
 par un ou une secrétaire général-e.
-Art. A4-2 Domaine de compétence
-La CSGI couvre les domaines qui ne sont pas couverts par d'autres commissions spécialisées.
-1
 
 16
 
@@ -734,6 +732,9 @@ Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 122.96.11
 
+Art. A4-2 Domaine de compétence
+1
+La CSGI couvre les domaines qui ne sont pas couverts par d'autres commissions spécialisées.
 Art. A4-3 Attributions spécifiques
 1
 La CSGI a les attributions spécifiques suivantes:
@@ -934,6 +935,8 @@ Elément touché
 06.07.2023
 06.07.2023
 06.07.2023
+20.11.2023
+20.11.2023
 
 Acte
 Art. A2-2 al. 1, a)
@@ -949,6 +952,8 @@ Art. 17 al. 1, c)
 Art. 17 al. 1, d)
 Art. 21
 Art. A7-3 al. 1, a)
+Titre de l'acte
+Art. A3-3 al. 1, a1)
 
 Type de
 modification
@@ -966,6 +971,8 @@ modifié
 modifié
 titre modifié
 modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -983,12 +990,15 @@ vigueur
 01.08.2023
 01.08.2023
 01.08.2023
+01.12.2023
+01.12.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2021
+01.12.2023
 01.08.2023
 01.08.2023
 01.08.2023
@@ -1000,6 +1010,7 @@ vigueur
 01.02.2022
 01.02.2022
 01.01.2022
+01.12.2023
 01.02.2022
 01.08.2023
 
@@ -1019,10 +1030,13 @@ Source (ROF depuis 2002)
 2023_062
 2023_062
 2023_062
+2023_102
+2023_102
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Titre de l'acte
 Art. 4 al. 1, b)
 Art. 5 al. 2, f)
 Art. 17 al. 1
@@ -1034,6 +1048,7 @@ Art. A1-1 al. 2
 Art. A1-2 al. 1, g)
 Art. A2-1 al. 2
 Art. A2-2 al. 1, a)
+Art. A3-3 al. 1, a1)
 Art. A6-1 al. 1
 Art. A7-3 al. 1, a)
 
@@ -1046,16 +1061,19 @@ modifié
 modifié
 modifié
 modifié
+modifié
 titre modifié
 modifié
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
 
 Adoption
 28.06.2021
+20.11.2023
 06.07.2023
 06.07.2023
 06.07.2023
@@ -1067,12 +1085,14 @@ Adoption
 18.02.2022
 18.02.2022
 14.12.2021
+20.11.2023
 18.02.2022
 06.07.2023
 
 22
 
 2021_087
+2023_102
 2023_062
 2023_062
 2023_062
@@ -1084,5 +1104,6 @@ Adoption
 2022_018
 2022_018
 2021_186
+2023_102
 2022_018
 2023_062

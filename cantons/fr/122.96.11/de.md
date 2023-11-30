@@ -3,16 +3,16 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231293/de"
+version: "2023-12-01"
+source: "https://www.lexfind.ch/tolv/232952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
 
 122.96.11
 Verordnung über die Governance der Digitalisierung und
-der Informationssysteme des Staates
-vom 28.06.2021 (Fassung in Kraft getreten am 01.08.2023)
+der Informationssysteme des Staates (GDISV)
+vom 28.06.2021 (Fassung in Kraft getreten am 01.12.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
@@ -690,6 +690,7 @@ Die EGovK hat folgende besondere Aufgaben:
 a) Sie schlägt unter Berücksichtigung der Entwicklungen auf nationaler
 Ebene die E-Government-Projekte im Rahmen des Richtplans vor und
 unterstützt sie.
+a1) Sie legt die Priorisierung der zu entwickelnden E-Government-Leistungen fest.
 b) Sie wird zu Entwürfen von Dokumenten mit Bezug zum E-Government
 (Gesetze, Verordnungen, Richtlinien, Strategien, Konzepte usw.) angehört.
 c) Sie fördert die Erarbeitung und Umsetzung von E-Government-Initiativen.
@@ -929,6 +930,8 @@ Beschluss
 06.07.2023
 06.07.2023
 06.07.2023
+20.11.2023
+20.11.2023
 
 Berührtes Element
 Erlass
@@ -945,6 +948,8 @@ Art. 17 Abs. 1, c)
 Art. 17 Abs. 1, d)
 Art. 21
 Art. A7-3 Abs. 1, a)
+Erlasstitel
+Art. A3-3 Abs. 1, a1)
 
 Änderungstyp
 Grunderlass
@@ -961,6 +966,8 @@ geändert
 geändert
 Titel geändert
 geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.07.2021
@@ -977,6 +984,8 @@ Inkrafttreten
 01.08.2023
 01.08.2023
 01.08.2023
+01.12.2023
+01.12.2023
 
 Quelle (ASF seit 2002)
 2021_087
@@ -993,9 +1002,12 @@ Quelle (ASF seit 2002)
 2023_062
 2023_062
 2023_062
+2023_102
+2023_102
 
 Inkrafttreten
 01.07.2021
+01.12.2023
 01.08.2023
 01.08.2023
 01.08.2023
@@ -1007,11 +1019,13 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.01.2022
+01.12.2023
 01.02.2022
 01.08.2023
 
 Quelle (ASF seit 2002)
 2021_087
+2023_102
 2023_062
 2023_062
 2023_062
@@ -1023,12 +1037,14 @@ Quelle (ASF seit 2002)
 2022_018
 2022_018
 2021_186
+2023_102
 2022_018
 2023_062
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Erlasstitel
 Art. 4 Abs. 1, b)
 Art. 5 Abs. 2, f)
 Art. 17 Abs. 1
@@ -1040,6 +1056,7 @@ Art. A1-1 Abs. 2
 Art. A1-2 Abs. 1, g)
 Art. A2-1 Abs. 2
 Art. A2-2 Abs. 1, a)
+Art. A3-3 Abs. 1, a1)
 Art. A6-1 Abs. 1
 Art. A7-3 Abs. 1, a)
 
@@ -1051,16 +1068,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 
 Beschluss
 28.06.2021
+20.11.2023
 06.07.2023
 06.07.2023
 06.07.2023
@@ -1072,6 +1092,7 @@ Beschluss
 18.02.2022
 18.02.2022
 14.12.2021
+20.11.2023
 18.02.2022
 06.07.2023
 
