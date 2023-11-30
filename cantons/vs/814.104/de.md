@@ -3,449 +3,299 @@ jurisdiction: "VS"
 number: "814.104"
 title: "Beschluss über die Kostentarife für behördliche Leistungen im Umwelt- und Gewässerschutz"
 lang: "de"
-version: "2018-01-26"
-source: "https://www.lexfind.ch/tolv/94960/de"
+version: "2023-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/814.104/versions/3244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18804"
-format: "pdf"
+format: "lexwork"
 ---
 
 814.104
 
-Beschluss
-über die Kostentarife für behördliche
-Leistungen im Umwelt- und Gewässerschutz
-vom 17.01.2018 (Stand 26.01.2018)
+Beschluss<br>über die Kostentarife für behördliche Leistungen im Umwelt- und Gewässerschutz
+
+vom 17.01.2018 (Stand 01.12.2023)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen die Artikel 2, 48 und 59 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 (USG);
-eingesehen die Artikel 10 und 11 des kantonalen Umweltschutzgesetzes
-vom 18. November 2010 (kUSG);
-eingesehen die Artikel 3a und 54 des Bundesgesetzes über den Schutz der
-Gewässer vom 24. Januar 1991 (GSchG);
-eingesehen die Artikel 15 und 16 des kantonalen Gewässerschutzgesetzes
-vom 16. Mai 2013 (kGSchG);
+
+eingesehen die Artikel 10 und 11 des kantonalen Umweltschutzgesetzes vom 18. November 2010 (kUSG);
+
+eingesehen die Artikel 3a und 54 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991 (GSchG);
+
+eingesehen die Artikel 15 und 16 des kantonalen Gewässerschutzgesetzes vom 16. Mai 2013 (kGSchG);
+
 eingesehen den Artikel 1, Absatz 3 des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG);
-eingesehen den Artikel 1 Absatz 3 Buchstabe a des Gesetzes betreffend
-den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
+
+eingesehen den Artikel 1 Absatz 3 Buchstabe a des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
+
 auf Antrag des für den Umwelt- und Gewässerschutz zuständigen Departements,
+
 beschliesst:
 
-* Änderungstabellen am Schluss des Erlasses
+# 1 Allgemeine Bestimmungen
 
-1
+###### Art. 1 Geltungsbereich
 
-814.104
-1 Allgemeine Bestimmungen
-Art. 1
+<sup>1</sup> Dieser Beschluss regelt die Kosten, die zu erheben sind, wenn die für den Umweltschutz zuständige Behörde (nachstehend: Behörde) oder eine im Auftrag der Behörde handelnde öffentlich-rechtliche oder private Organisation oder Person (nachstehend: Vollzugsorgane) beim Vollzug der kantonalen und eidgenössischen Gesetzgebung eine Leistung im Umweltschutz (nachstehend: behördliche Leistung) erbringt. Als Leistungen gelten namentlich: Verfügungen, Strafbefehle, Bewilligungen, Dossierprüfungen, Stellungnahmen, Gutachten, Beprobungen, Interventionen in Verschmutzungsfällen, Analysen, technische Massnahmen und Anlagenkontrollen.
 
-Geltungsbereich
+<sup>2</sup> Unabhängig hiervon bleiben das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) und das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden (GTar) anwendbar.
 
-Dieser Beschluss regelt die Kosten, die zu erheben sind, wenn die für den
-Umweltschutz zuständige Behörde (nachstehend: Behörde) oder eine im
-Auftrag der Behörde handelnde öffentlich-rechtliche oder private Organisation oder Person (nachstehend: Vollzugsorgane) beim Vollzug der kantonalen und eidgenössischen Gesetzgebung eine Leistung im Umweltschutz
-(nachstehend: behördliche Leistung) erbringt. Als Leistungen gelten namentlich: Verfügungen, Strafbefehle, Bewilligungen, Dossierprüfungen,
-Stellungnahmen, Gutachten, Beprobungen, Interventionen in Verschmutzungsfällen, Analysen, technische Massnahmen und Anlagenkontrollen.
-1
+<sup>3</sup> Die im vorliegenden Erlass verwendeten Personen-, Funktions- oder Berufsbezeichnungen gelten für beide Geschlechter.
 
-Unabhängig hiervon bleiben das Gesetz über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege (VVRG) und das Gesetz betreffend den
-Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden (GTar) anwendbar.
-2
+###### Art. 2 Kostenerhebung durch ein Vollzugsorgan
 
-Die im vorliegenden Erlass verwendeten Personen-, Funktions- oder
-Berufsbezeichnungen gelten für beide Geschlechter.
-3
+<sup>1</sup> Wenn die Behörde eine Aufgabe an ein Vollzugsorgan delegiert, ist dieses dazu befugt, Kosten in Rechnung zu stellen, über Anfechtungen der in Rechnung gestellten Kosten zu entscheiden und das Inkasso zu veranlassen. Die Behörde kann aber bei Delegation der Vollzugsaufgabe verfügen, dass sie selber für die Inrechnungstellung der Kosten zuständig bleibt, was sie namentlich dann tut, wenn das Vollzugsorgan selber die Kosten nicht erheben kann.
 
-Art. 2
+<sup>2</sup> Die Behörde und das Vollzugsorgan vereinbaren untereinander, welcher Anteil an den Kosten dem Vollzugsorgan zur Deckung seiner Ausgaben zusteht.
 
-Kostenerhebung durch ein Vollzugsorgan
+###### Art. 3 Kostenpflichtige Personen
 
-Wenn die Behörde eine Aufgabe an ein Vollzugsorgan delegiert, ist dieses
-dazu befugt, Kosten in Rechnung zu stellen, über Anfechtungen der in
-Rechnung gestellten Kosten zu entscheiden und das Inkasso zu veranlassen. Die Behörde kann aber bei Delegation der Vollzugsaufgabe verfügen,
-dass sie selber für die Inrechnungstellung der Kosten zuständig bleibt, was
-sie namentlich dann tut, wenn das Vollzugsorgan selber die Kosten nicht
-erheben kann.
-1
+<sup>1</sup> Kostenpflichtig wird, wer eine behördliche Leistung in Anspruch nimmt, eine solche verursacht oder unumgänglich macht.
 
-Die Behörde und das Vollzugsorgan vereinbaren untereinander, welcher
-Anteil an den Kosten dem Vollzugsorgan zur Deckung seiner Ausgaben zusteht.
-2
+###### Art. 4 Kostenbegriff
 
-Art. 3
+<sup>1</sup> Die Kosten setzen sich aus Gebühren und Auslagen der Behörde zusammen.
 
-Kostenpflichtige Personen
+<sup>2</sup> Als Auslagen verrechnet die Behörde die Kosten, die ihr aus Leistungen Dritter entstehen, so etwa Honorare für Experten, Dolmetscher und Übersetzer und weitere notwendige Ausgaben.
 
-Kostenpflichtig wird, wer eine behördliche Leistung in Anspruch nimmt,
-eine solche verursacht oder unumgänglich macht.
-1
+<sup>3</sup> Als Gebühr verrechnet die Behörde den Aufwand an Personal, Gerätschaften, Laboranalysen, Sekretariatsarbeiten und ähnlichem, der ihr bei Erbringung einer behördlichen Leistung entsteht.
 
-2
+# 2 Bestimmungen über die Auslagen
 
-814.104
-Art. 4
+###### Art. 5 Berechnung der Auslagen
 
-Kostenbegriff
+<sup>1</sup> Die Honorare für Experten, Dolmetscher und Übersetzer werden gemäss ihren effektiven Kosten berechnet.
 
-Die Kosten setzen sich aus Gebühren und Auslagen der Behörde zusam men.
-1
+<sup>2</sup> Zeugen erhalten eine Einvernahmeentschädigung von 50 Franken und eine Pauschale von 120 Franken pro Nacht, wenn sie wegen der Einvernahme ihrem Wohnsitz fernbleiben müssen.
 
-Als Auslagen verrechnet die Behörde die Kosten, die ihr aus Leistungen
-Dritter entstehen, so etwa Honorare für Experten, Dolmetscher und Übersetzer und weitere notwendige Ausgaben.
-2
+<sup>3</sup> Der Tarif für Fahrspesen wird auf 0,70 Franken pro effektiv zurückgelegten Kilometer festgesetzt. \*
 
-Als Gebühr verrechnet die Behörde den Aufwand an Personal, Gerätschaften, Laboranalysen, Sekretariatsarbeiten und ähnlichem, der ihr bei
-Erbringung einer behördlichen Leistung entsteht.
-3
+<sup>4</sup> Die übrigen leistungsbedingten Auslagen werden zu ihrem Nennbetrag in Rechnung gestellt. Für Auslagen unter 200 Franken kann ein Pauschalbetrag eingesetzt werden.
 
-2 Bestimmungen über die Auslagen
-Art. 5
+# 3 Bestimmungen über die Gebühren
 
-Berechnung der Auslagen
+###### Art. 6 Berechnung der Gebühr
 
-Die Honorare für Experten, Dolmetscher und Übersetzer werden gemäss
-ihren effektiven Kosten berechnet.
-1
+<sup>1</sup> Die Gebühren werden nach dem Kostendeckungs- und Äquivalenzprinzip festgelegt.
 
-Zeugen erhalten eine Einvernahmeentschädigung von 50 Franken und
-eine Pauschale von 120 Franken pro Nacht, wenn sie wegen der Einvernahme ihrem Wohnsitz fernbleiben müssen.
-2
+<sup>2</sup> Für behördliche Leistungen, die aussergewöhnlich umfangreich, mit besonderen Schwierigkeiten verbunden, dringlich oder ausserhalb der normalen Bürozeiten zu erbringen sind, namentlich bei Piketteinsätzen in Verschmutzungsfällen, kann auf die nachfolgend aufgeführten Tarife ein Aufschlag von bis zu 50 Prozent erfolgen. \*
 
-Der Tarif für Fahrspesen wird auf 70 Rappen pro effektiv zurückgelegten
-Kilometer festgesetzt.
-3
+###### Art. 7 Personalkosten
 
-Die übrigen leistungsbedingten Auslagen werden zu ihrem Nennbetrag in
-Rechnung gestellt. Für Auslagen unter 200 Franken kann ein Pauschalbetrag eingesetzt werden.
-4
+<sup>1</sup> Die Kosten für das Behördenpersonal werden gemäss effektivem Zeitaufwand und folgenden Stundentarifen berechnet:
 
-3 Bestimmungen über die Gebühren
-Art. 6
+- a) \* Dienstchef oder Adjunkt: 185 Franken pro Stunde;
+- b) \* Sektionschef: 140 Franken pro Stunde;
+- c) \* interner Mitarbeiter mit (natur- oder rechtswissenschaftlichem) Hochschulabschluss: 120 Franken pro Stunde;
+- d) für nach öffentlichem Beschaffungsrecht extern vergebene (natur- oder rechtswissenschaftliche) Mandate: gemäss Rechnung;
+- e) \* Ingenieur FH: 105 Franken pro Stunde;
+- f) \* Techniker, Fachlaborant: 90 Franken pro Stunde;
+- g) \* Laborant, technischer Zeichner: 80 Franken pro Stunde;
+- h) \* Sekretariatsangestellter: 65 Franken pro Stunde.
 
-Berechnung der Gebühr
+###### Art. 8 Reisespesen
 
-Die Gebühren werden nach dem Kostendeckungs- und Äquivalenzprinzip
-festgelegt.
-1
+<sup>1</sup> Der Tarif für Fahrspesen wird auf 0,70 Franken pro effektiv zurückgelegten Kilometer festgesetzt. \*
 
-Für behördliche Leistungen, die aussergewöhnlich umfangreich, mit besonderen Schwierigkeiten verbunden, dringlich oder ausserhalb der normalen Bürozeiten zu erbringen sind, kann auf die nachfolgend aufgeführten
-Tarife ein Aufschlag von bis zu 50 Prozent erfolgen.
-2
+###### Art. 9 Geräte- und Analysekosten
 
-3
+<sup>1</sup> Die Gerätekosten werden nach den Unterhalts und Amortisierungskosten der eingesetzten Geräte berechnet.
 
-814.104
-Art. 7
+<sup>2</sup> Die Kosten für gängige Analyseverfahren werden nach den Gerätekosten und dem durchschnittlichen Zeitaufwand pro Analyse berechnet. Sie dürfen die branchenüblichen Tarife privater Laboratorien in der Schweiz nicht übersteigen. Die Behörde gibt jedes Jahr eine Preisliste der gängigen Analyseverfahren heraus.
 
-Personalkosten
+###### Art. 10 Sekretariatsarbeiten
 
-Die Kosten für das Behördenpersonal werden gemäss effektivem Zeitaufwand und folgenden Stundentarifen berechnet:
-1
+<sup>1</sup> Für Sekretariatsarbeiten wird der folgende Kostentarif festgesetzt:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-
-Dienstchef oder Adjunkt: 175 Franken pro Stunde;
-Sektionschef: 135 Franken pro Stunde;
-interner Mitarbeiter mit (natur- oder rechtswissenschaftlichem) Hochschulabschluss: 115 Franken pro Stunde;
-für nach öffentlichem Beschaffungsrecht extern vergebene (naturoder rechtswissenschaftliche) Mandate: gemäss Rechnung;
-Ingenieur FH: 100 Franken pro Stunde;
-Techniker, Fachlaborant: 85 Franken pro Stunde;
-Laborant, technischer Zeichner: 75 Franken pro Stunde;
-Sekretariatsangestellter: 60 Franken pro Stunde.
-
-Art. 8
-
-Reisespesen
-
-Der Tarif für Fahrspesen wird auf 70 Rappen pro effektiv zurückgelegten
-Kilometer festgesetzt.
-1
-
-Art. 9
-
-Geräte- und Analysekosten
-
-Die Gerätekosten werden nach den Unterhalts und Amortisierungskosten
-der eingesetzten Geräte berechnet.
-1
-
-Die Kosten für gängige Analyseverfahren werden nach den Gerätekosten
-und dem durchschnittlichen Zeitaufwand pro Analyse berechnet. Sie dürfen
-die branchenüblichen Tarife privater Laboratorien in der Schweiz nicht übersteigen. Die Behörde gibt jedes Jahr eine Preisliste der gängigen Analyseverfahren heraus.
-2
-
-Art. 10
-1
-
-Für Sekretariatsarbeiten wird der folgende Kostentarif festgesetzt:
-
-a)
-b)
-c)
-
-4
-
-Sekretariatsarbeiten
-
-Kopierkosten: 1 Franken pro Seite;
-Versandkosten: zum Selbstkostenpreis;
-Verbrauchsmaterial, Diverses: zum Selbstkostenpreis.
-
-814.104
-Art. 11
-
-Pauschalen für einfache Fälle
-
-Einfache Fälle sind solche ohne besonderen Abklärungs- und Ermittlungsbedarf, deren Sachverhalt sowohl technisch als auch rechtlich eindeutig ist.
-Repetitive, standardisierte Leistungen werden als einfache Fälle behandelt,
-für die eine Pauschale verrechnet werden kann.
-1
-
-2
-
-Für einfache Fälle gelten die folgenden Pauschalen:
-
-a)
-b)
-
-c)
-
-d)
-
-e)
-
-für anfechtbare Verfügungen und Strafbefehle: 120 Franken pro Seite;
-für Mobilfunkanlagen:
-1.
-Vormeinung (zu Baubewilligung oder Massnahmenbericht): 300
-Franken pro Anlage,
-2.
-Kontrollen vor Ort: 300 Franken pro Anlage,
-3.
-Qualitätskontrolle bei den Betreibern: 300 Franken pro Anlage,
-4.
-Kontrolle des Standortdatenblatts (m. kl. Änderungen): 200
-Franken pro Anlage,
-5.
-Kontrolle des Standortdatenblatts (NIS shift): 100 Franken pro
-Anlage;
-Heizungen:
-1.
-Periodische Kontrolle einer Öl - oder Gasheizung > 1 MW: 500
-Franken pro Anlage,
-2.
-Periodische Kontrolle einer Holzheizung > 1 MW : 2'000 Franken pro Anlage,
-3.
-Periodische Kontrolle einer Holzheizung (70 kW - 1 MW): 1'000
-Franken pro Anlage,
-4.
-Manuelle Eingabe eines Formulars in Papierform: 10 Franken
-pro Stück,
-5.
-Importieren eines Formulars in elektronischer Form: gratis,
-6.
-Kontrollvignette: 20 Franken pro Stück;
-Tankanlagen:
-1.
-Vignetten nach Artikel 35 Absatz 2 kGSchG: 50 Franken pro
-Stück,
-2.
-Manuelle Eingabe eines Formulars in Papierform: 10 Franken
-pro Stück,
-3.
-Importieren eines Formulars in elektronischer Form: gratis;
-Kontrollen von Landwirtschaftsbetrieben:
-1.
-Konformitätserklärung: 120 Franken pro Betrieb,
-5
-
-814.104
-2.
-f)
-
-g)
-
-Nachkontrolle (der DUW) bei lückenhaften Angaben oder nach
-Erlass einer Sanierungsverfügung: 100 Franken pro Betrieb;
-Belastete Standorte, Deponien, Anlagen zur Verwertung mineralischer
-(Bau)abfälle oder zur Behandlung VeVA-pflichtiger Abfälle:
-1.
-Bescheinigung über die Erfassung beziehungsweise NichtErfassung im Kataster der belastete Standorte: 120 Franken pro
-Parzelle,
-2.
-Kontrolle einer Deponie vor Ort: 500 Franken pro Fall,
-3.
-Kontrolle einer Verwertungsanlage für mineralische (Bau)abfälle:
-300 Franken pro Fall,
-4.
-Kontrolle einer Anlage für VeVA-pflichtige Abfälle: 300 Franken
-pro Fall;
-Gewässer:
-1.
-Entscheid über eine Bohrbewilligung: 400 für bis zu 5 Bohrungen,
-2.
-Entscheid über eine Entnahmebewilligung: 120 Franken pro Seite,
-3.
-Jährliche ARA-bilanz (Grundpauschale): 250 Franken pro ARA,
-4.
-Kontrollen vor Ort in Grundwasserschutzzonen S1, S2 und Sh
-(Grundpauschale): 250 Franken pro Kontrolle,
-5.
-Abnahme von Bohrarbeiten in der Bauzone: 250 Franken pro
-Kontrolle.
-
-Art. 12
+- a) \* Kopierkosten: 1 Franken pro Seite;
+- b) Versandkosten: zum Selbstkostenpreis;
+- c) Verbrauchsmaterial, Diverses: zum Selbstkostenpreis.
 
-Teuerungsausgleich
-
-Die in Artikel 7 bis 10 aufgeführten Kostentarife basieren auf dem Landesindex der Konsumentenpreise, Stand vom 31. Dezember 2016 (= 100
-Punkte). Sie können jährlich an den Index angepasst werden, wenn sich
-dieser um mindestens 5 Punkte verändert. Die angepassten Tarife werden
-auf 5 Franken. genau gerundet.
-1
+###### Art. 11 Pauschalen für einfache Fälle
 
-6
+<sup>1</sup> Einfache Fälle sind solche ohne besonderen Abklärungs- und Ermittlungsbedarf, deren Sachverhalt sowohl technisch als auch rechtlich eindeutig ist. Repetitive, standardisierte Leistungen werden als einfache Fälle behandelt, für die eine Pauschale verrechnet werden kann.
 
-814.104
-4 Für Gebühren und Auslagen gleichermassen gültige
-Bestimmungen
-Art. 13
+<sup>2</sup> Für einfache Fälle gelten die folgenden Pauschalen:
 
-Leistungswiederholung
+- a) \* Für alle einfachen Entscheide und Bewilligungen: 120 Franken pro Seite;
+- b) für Mobilfunkanlagen:
+  -  Prüfung des Massnahmenberichts: 300 Franken,
+  -  Kontrollen vor Ort: 300 Franken pro Anlage,
+  -  Qualitätskontrolle bei den Betreibern: 300 Franken pro Anlage,
+  -  Kontrolle des Standortdatenblatts (m. kl. Änderungen): 200 Franken pro Anlage,
+  -  Kontrolle des Standortdatenblatts (NIS shift): 100 Franken pro Anlage,
+  -  Prüfung des Standortdatenblatts (mit grösseren Änderungen): 300 Franken pro Anlage;
+- c) Heizungen:
+  -  Periodische Kontrolle einer Öl - oder Gasheizung > 1 MW: 500 Franken pro Anlage,
+  -  Periodische Kontrolle einer Holzheizung > 1 MW: 2'000 Franken pro Anlage,
+  -  Periodische Kontrolle einer Holzheizung (70 kW - 1 MW): 1'000 Franken pro Anlage,
+  -  Manuelle Eingabe eines Formulars in Papierform: 10 Franken pro Stück,
+  -  Importieren eines Formulars in elektronischer Form: gratis,
+  -  Kontrollvignette: 20 Franken pro Stück;
+- c)<sup>bis</sup> \* Gewässerschutz:
+  -  Bohrbewilligung: 100 bis 3000 Franken, je nach Komplexität der Bohrung,
+  -  Kontrolle der Bohrausführung in der Bauzone: 250 Franken pro Kontrolle,
+  -  Kontrolle vor Ort betreffend Einhaltung der Vorschriften in den Grundwasserschutzzonen S1, S2 und Sh (Grundpauschale): 250 Franken pro Kontrolle,
+  -  Jahresbilanz ARA (Grundpauschale): 250 Franken pro ARA,
+  -  Tankvignette gemäss Art. 35 Abs. 2 kGSchG: 50 Franken pro Stück;
+- d) \* …
+- e) \* Kontrollen von Landwirtschaftsbetrieben hinsichtlich des Gewässerschutzes:
+  -  Konformitätserklärung: 120 Franken pro Betrieb,
+  -  Nachkontrolle (der DUW) bei lückenhaften Angaben oder nach Erlass einer Sanierungsverfügung: 100 Franken pro Betrieb;
+- f) \* Deponien, Abfallsammelstellen (Ökohöfe), Anlagen zur Verwertung mineralischer (Bau)abfälle oder zur Behandlung VeVA-pflichtiger Abfälle:
+  -  …
+  -  …
+  -  Kontrolle einer Deponie vor Ort: 500 Franken pro Kontrolle,
+  -  Kontrolle einer Abfallsammelstelle (Ökohofs): 300 Franken pro Kontrolle,
+  -  Kontrolle einer Anlage zur Verwertung mineralischer (Bau)abfälle: 300 Franken pro Kontrolle,
+  -  Kontrolle einer Anlage zur Verwertung VeVA-pflichtiger Abfälle: 300 Franken pro Kontrolle;
+- g) \* …
+- h) \* Belastete Standorte: Bescheinigung für den Eintrag oder Nichteintrag im Kataster der belasteten Standorte: 120 Franken pro Parzelle.
 
-Wird dieselbe Leistung ein zweites Mal, namentlich infolge Anfechtung eines Entscheids, beansprucht, wird diese grundsätzlich zum selben Betrag
-noch einmal in Rechnung gestellt.
-1
+<sup>3</sup> In den folgenden Fällen erfolgt die Rechnungstellung nach Stundentarif gemäss Artikel 7 dieses Beschlusses: \*
 
-Art. 14
+- a) wenn die Grundpauschalen für einfache Fälle in Bezug auf die Arbeitsstunden weit überschritten werden;
+- b) für Aufgaben, welche der Dienststelle gemäss der Verordnung des Bundes über die Umweltverträglichkeitsprüfung (UVPV) oder deren kantonalem Ausführungsreglement (RUVPV) obliegen.
 
-Kostenvorschuss
+###### Art. 12 Teuerungsausgleich
 
-In begründeten Ausnahmefällen kann die Behörde vom Pflichtigen einen
-angemessenen Vorschuss fordern.
-1
+<sup>1</sup> Die in Artikel 7 bis 10 aufgeführten Kostentarife basieren auf dem Landesindex der Konsumentenpreise, Stand vom 31. Dezember 2022 (= 100 Punkte). Sie können jährlich an den Index angepasst werden, wenn sich dieser um mindestens 5 Punkte verändert. Die angepassten Tarife werden auf 5 Franken genau gerundet. \*
 
-Art. 15
+# 4 Für Gebühren und Auslagen gleichermassen gültige Bestimmungen
 
-Inrechnungstellung der Leistungen
+###### Art. 13 Leistungswiederholung
 
-Die Behörde kann ihre Leistungen in Rechnung stellen, sobald sie diese
-erfüllt hat.
-1
+<sup>1</sup> Wird dieselbe Leistung ein zweites Mal, namentlich infolge Anfechtung eines Entscheids, beansprucht, wird diese grundsätzlich zum selben Betrag noch einmal in Rechnung gestellt.
 
-Art. 16
-1
+###### Art. 14 Kostenvorschuss
 
-Fälligkeit
+<sup>1</sup> In begründeten Ausnahmefällen kann die Behörde vom Pflichtigen einen angemessenen Vorschuss fordern.
 
-Die Gebühren und Auslagen werden fällig:
+###### Art. 15 Inrechnungstellung der Leistungen
 
-a)
-b)
-c)
+<sup>1</sup> Die Behörde kann ihre Leistungen in Rechnung stellen, sobald sie diese erfüllt hat.
 
-bei Entscheiden mit deren Inkrafttreten;
-bei Leistungen mit deren Inrechnungstellung;
-nach Anfechtung der Rechnungstellung mit
-Kostenerkenntnis.
+<sup>2</sup> Vorbehalten bleiben die eidgenössischen Gesetzesbestimmungen des Bundesgesetzes über die Mehrwertsteuer (MWSTG) sowie der Mehrwertsteuerverordnung (MWSTV). \*
 
-Inkrafttreten
+###### Art. 16 Fälligkeit
 
-der
+<sup>1</sup> Die Gebühren und Auslagen werden fällig:
 
-Die Zahlungsfrist beträgt dreissig Tage ab Fälligkeitsdatum. In Ausnahmefällen kann die Behörde die Zahlungsfrist verlängern.
-2
-
-Art. 17
-
-Aufschub, teilweiser oder vollständiger Erlass der Zahlung
-
-Ausnahmsweise, zum Beispiel wenn die Kosten einer verursachten Leistung vernachlässigbar sind, kann die Behörde ganz oder teilweise auf deren Bezahlung verzichten.
-1
-
-Bei Zahlungsnot des Pflichtigen oder aus anderen gewichtigen Gründen
-kann die Behörde den Aufschub, die Herabsetzung oder den Erlass der
-Zahlung gewähren.
-2
-
-7
-
-814.104
-Art. 18
-1
-
-Verjährung
-
-Die Forderungen verjähren fünf Jahre nach ihrer Fälligkeit.
-
-Die Verjährungsfrist wird durch jede Verfahrenshandlung unterbrochen,
-mit welcher die Forderung beim Zahlungspflichtigen geltend gemacht wird.
-2
-
-3
-
-Nach jedem Unterbruch beginnt die Verjährungsfrist von neuem zu laufen.
-
-5 Schlussbestimmung
-Art. 19
-
-Vollzug
-
-Die für den Umweltschutz zuständige Behörde sorgt für den Vollzug dieses Beschlusses.
-1
-
-T1 Übergangsbestimmung
-Art. T1-1
-Leistungen, die unter altem Recht vereinbart und bei Inkrafttreten dieses
-Beschlusses noch nicht in Rechnung gestellt worden sind, werden nach
-neuem Recht geregelt.
-1
-
-8
-
-814.104
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-17.01.2018
-
-Inkrafttreten
-26.01.2018
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 4/2018
-
-9
-
-814.104
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-10
-
-Beschluss
-17.01.2018
-
-Inkrafttreten
-26.01.2018
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 4/2018
+- a) bei Entscheiden mit deren Inkrafttreten;
+- b) bei Leistungen mit deren Inrechnungstellung;
+- c) nach Anfechtung der Rechnungstellung mit Inkrafttreten der Kostenerkenntnis.
+
+<sup>2</sup> Die Zahlungsfrist beträgt dreissig Tage ab Fälligkeitsdatum. In Ausnahmefällen kann die Behörde die Zahlungsfrist verlängern.
+
+###### Art. 17 Aufschub, teilweiser oder vollständiger Erlass der Zahlung
+
+<sup>1</sup> Ausnahmsweise, zum Beispiel wenn die Kosten einer verursachten Leistung vernachlässigbar sind, kann die Behörde ganz oder teilweise auf deren Bezahlung verzichten.
+
+<sup>2</sup> Bei Zahlungsnot des Pflichtigen oder aus anderen gewichtigen Gründen kann die Behörde den Aufschub, die Herabsetzung oder den Erlass der Zahlung gewähren.
+
+###### Art. 18 Verjährung
+
+<sup>1</sup> Die Forderungen verjähren fünf Jahre nach ihrer Fälligkeit.
+
+<sup>2</sup> Die Verjährungsfrist wird durch jede Verfahrenshandlung unterbrochen, mit welcher die Forderung beim Zahlungspflichtigen geltend gemacht wird.
+
+<sup>3</sup> Nach jedem Unterbruch beginnt die Verjährungsfrist von neuem zu laufen.
+
+# 5 Schlussbestimmung
+
+###### Art. 19 Vollzug
+
+<sup>1</sup> Die für den Umweltschutz zuständige Behörde sorgt für den Vollzug dieses Beschlusses.
+
+# T1 Übergangsbestimmung
+
+###### Art. T1-1
+
+<sup>1</sup> Leistungen, die unter altem Recht vereinbart und bei Inkrafttreten dieses Beschlusses noch nicht in Rechnung gestellt worden sind, werden nach neuem Recht geregelt.
+
+# T2 Übergangsbestimmung der Änderung vom 22. November 2023 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Leistungen, die schon vereinbart und bei Inkrafttreten der Änderung vom 22. November 2023 noch nicht in Rechnung gestellt worden sind, werden nach neuem Recht geregelt.
+
+CSW BO/Abl. 4/2018
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 17.01.2018 | 26.01.2018 | Erlass | Erstfassung | BO/Abl. 4/2018 |
+| 22.11.2023 | 01.12.2023 | Art. 5 Abs. 3 | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 6 Abs. 2 | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, a) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, b) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, c) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, e) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, f) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, g) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, h) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 8 Abs. 1 | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 10 Abs. 1, a) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, a) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, b), 1. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, b), 5. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, b), 6. | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, c), 2. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, c)<sup>bis</sup> | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, d) | aufgehoben | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, e) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 1. | aufgehoben | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 2. | aufgehoben | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 2<sup>bis</sup>. | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 2<sup>ter</sup>. | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 3. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 4. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, g) | aufgehoben | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, h) | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 3 | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 12 Abs. 1 | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 15 Abs. 2 | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Titel T2 | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. T2-1 | eingefügt | RO/AGS 2023-109 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 17.01.2018 | 26.01.2018 | Erstfassung | BO/Abl. 4/2018 |
+| Art. 5 Abs. 3 | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 6 Abs. 2 | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, a) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, b) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, c) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, e) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, f) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, g) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, h) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 8 Abs. 1 | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 10 Abs. 1, a) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, a) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, b), 1. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, b), 5. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, b), 6. | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, c), 2. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, c)<sup>bis</sup> | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, d) | 22.11.2023 | 01.12.2023 | aufgehoben | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, e) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 1. | 22.11.2023 | 01.12.2023 | aufgehoben | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 2. | 22.11.2023 | 01.12.2023 | aufgehoben | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 2<sup>bis</sup>. | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 2<sup>ter</sup>. | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 3. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 4. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, g) | 22.11.2023 | 01.12.2023 | aufgehoben | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, h) | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 3 | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 12 Abs. 1 | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 15 Abs. 2 | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Titel T2 | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. T2-1 | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
