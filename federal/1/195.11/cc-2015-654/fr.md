@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/654"
 title: "Ordonnance du 7 octobre 2015 sur les personnes et les institutions suisses à l'étranger (Ordonnance sur les Suisses de l'étranger, OSEtr)"
 short: "OSEtr"
 lang: "fr"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20151101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-654-20151101-fr-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20231201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-654-20231201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les personnes et les institutions suisses à l’étranger
 
 (Ordonnance sur les Suisses de l’étranger, OSEtr)
 
-du 7 octobre 2015 (Etat le 1<sup>er</sup> novembre 2015)
+du 7 octobre 2015 (État le 1<sup>er</sup> décembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -84,7 +84,7 @@ Lorsqu’une personne est inscrite au registre des Suisses de l’étranger, ell
 
 <sup>1</sup> Les Suisses de l’étranger qui entendent exercer leurs droits politiques en font la demande soit par écrit, soit en se présentant en personne à la représentation compétente.
 
-<sup>2</sup> Les Suisses de l’étranger domiciliés dans la Principauté de Liechtenstein déposent la demande d’exercice des droits politiques auprès de l’instance désignée par le canton de Saint-Gall, laquelle exerce à leur égard les fonctions d’une représentation. Le DFAE règle les processus administratifs avec le canton de Saint-Gall.
+<sup>2</sup> …[^3]
 
 <sup>3</sup>
 
@@ -97,7 +97,7 @@ Lors du dépôt de la demande, les Suisses de l’étranger fournissent les donn
 - e. leur dernière commune de domicile et, s’il diffère de cette dernière, leur dernier domicile politique en Suisse;
 - f. leurs communes et cantons d’origine.
 
-<sup>4</sup> La représentation ou, le cas échéant, l’instance désignée par le canton de Saint-Gall transmet la demande d’exercice des droits politiques à la commune de vote.
+<sup>4</sup> La représentation transmet la demande d’exercice des droits politiques à la commune de vote.[^4]
 
 ###### Art. 8 Commune de vote (art. 18, al. 1 et 2, LSEtr)
 
@@ -426,7 +426,7 @@ La Confédération indemnise le canton de séjour pour les frais encourus, lorsq
 
 ###### Art. 42 Qualité pour agir de la DC
 
-Si la Confédération fournit, en vertu des dispositions du présent chapitre, une aide sociale à une personne ayant droit à des contributions d’entretien au sens de l’art. 276 ou d’un soutien prévu à l’art. 328 du code civil[^3] (CC), la DC a qualité pour faire valoir à l’encontre du débiteur d’aliments les droits transférés à la Confédération conformément à l’art. 289, al. 2, ou à l’art. 329, al. 3, CC.
+Si la Confédération fournit, en vertu des dispositions du présent chapitre, une aide sociale à une personne ayant droit à des contributions d’entretien au sens de l’art. 276 ou d’un soutien prévu à l’art. 328 du code civil[^5] (CC), la DC a qualité pour faire valoir à l’encontre du débiteur d’aliments les droits transférés à la Confédération conformément à l’art. 289, al. 2, ou à l’art. 329, al. 3, CC.
 
 ## Chapitre 5 Autres prestations d’assistance
 
@@ -434,7 +434,7 @@ Si la Confédération fournit, en vertu des dispositions du présent chapitre, u
 
 ###### Art. 43 But
 
-<sup>1</sup> Sous le nom «Fonds d’aide aux ressortissants suisses à l’étranger» (fonds), il existe un fonds spécial au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances de la Confédération[^4]. Il est constitué par les fonds spéciaux, les donations et les legs énumérés dans l’annexe, dont les objectifs et les clauses lui restent applicables.
+<sup>1</sup> Sous le nom «Fonds d’aide aux ressortissants suisses à l’étranger» (fonds), il existe un fonds spécial au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances de la Confédération[^6]. Il est constitué par les fonds spéciaux, les donations et les legs énumérés dans l’annexe, dont les objectifs et les clauses lui restent applicables.
 
 <sup>2</sup> Ce fonds sert à prévenir ou à atténuer les cas de rigueur et d’indigence, lorsque des Suisses de l’étranger ne peuvent bénéficier d’un autre soutien en vertu de la présente ordonnance.
 
@@ -455,7 +455,7 @@ Des prestations du fonds peuvent être accordées:
 
 <sup>1</sup> Le patrimoine du fonds est géré séparément par l’Administration fédérale des finances.
 
-<sup>2</sup> Les intérêts du patrimoine du fonds sont régis par l’art. 70, al. 2, de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^5].
+<sup>2</sup> Les intérêts du patrimoine du fonds sont régis par l’art. 70, al. 2, de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^7].
 
 <sup>3</sup> Chaque année, les gains en capital, le produit des intérêts et les autres rendements sont crédités au fonds.
 
@@ -593,9 +593,9 @@ En cas d’enlèvement d’enfants, les prestations d’aide fournies par le DFA
 
 Les dispositions des conventions suivantes sont réservées:
 
-- a. Convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants[^6];
-- b. Convention du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^7];
-- c. Convention du 19 octobre 1996 concernant la compétence, la loi applicable, la reconnaissance, l’exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants[^8].
+- a. Convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants[^8];
+- b. Convention du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^9];
+- c. Convention du 19 octobre 1996 concernant la compétence, la loi applicable, la reconnaissance, l’exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants[^10].
 
 ###### Art. 56 Procédures judiciaires à l’étranger (art. 45 LSEtr)
 
@@ -722,11 +722,11 @@ La légalisation est refusée en particulier:
 - b. s’il y a un doute sur l’authenticité du sceau ou de la signature;
 - c. si le risque d’atteinte à l’image de la Suisse ne peut être exclu d’emblée, notamment en cas de soupçon de blanchiment d’argent, de fuite de capitaux ou d’évasion fiscale;
 - d. si le contenu des documents présentés semble douteux;
-- e. si la légalisation du document doit se faire par apposition d’une apostille conformément à la Convention du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers[^9].
+- e. si la légalisation du document doit se faire par apposition d’une apostille conformément à la Convention du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers[^11].
 
 ###### Art. 70 Légalisation des décisions et des documents étrangers relatifs à l’état civil
 
-La légalisation des décisions et des documents étrangers relatifs à l’état civil qui sont déposés auprès de la représentation en vue de leur transmission aux autorités suisses compétentes en matière d’état civil à des fins d’enregistrement au registre de l’état civil est régie par l’art. 5 de l’ordonnance du 28 avril 2004 sur l’état civil[^10], sous réserve de traités internationaux.
+La légalisation des décisions et des documents étrangers relatifs à l’état civil qui sont déposés auprès de la représentation en vue de leur transmission aux autorités suisses compétentes en matière d’état civil à des fins d’enregistrement au registre de l’état civil est régie par l’art. 5 de l’ordonnance du 28 avril 2004 sur l’état civil[^12], sous réserve de traités internationaux.
 
 ###### Art. 71 Attestation
 
@@ -774,18 +774,18 @@ Le DFAE peut édicter des dispositions relatives à la nomination et aux mission
 
 Sont abrogés:
 
-- 1. l’ordonnance du 16 octobre 1991 sur les droits politiques des Suisses de l’étranger[^11];
-- 2. le règlement du 24 novembre 1967 du Service diplomatique et consulaire suisse[^12];
-- 3. l’ordonnance du 26 février 2003 sur le soutien financier aux institutions des Suisses de l’étranger[^13];
-- 4. l’ordonnance du 4 novembre 2009 sur l’aide sociale et les prêts alloués aux ressortissants suisses à l’étranger[^14].
+- 1. l’ordonnance du 16 octobre 1991 sur les droits politiques des Suisses de l’étranger[^13];
+- 2. le règlement du 24 novembre 1967 du Service diplomatique et consulaire suisse[^14];
+- 3. l’ordonnance du 26 février 2003 sur le soutien financier aux institutions des Suisses de l’étranger[^15];
+- 4. l’ordonnance du 4 novembre 2009 sur l’aide sociale et les prêts alloués aux ressortissants suisses à l’étranger[^16].
 
 ###### Art. 76 Modification d’autres actes
 
-…[^15]
+…[^17]
 
 ###### Art. 77 Disposition transitoire
 
-Les cantons ont encore la possibilité de déposer une demande d’indemnisation au titre des frais visés à l’art. 3 de la loi fédérale du 21 mars 1973 sur l’aide sociale et les prêts alloués aux ressortissants suisses à l’étranger[^16] jusqu’au 30 avril 2016.
+Les cantons ont encore la possibilité de déposer une demande d’indemnisation au titre des frais visés à l’art. 3 de la loi fédérale du 21 mars 1973 sur l’aide sociale et les prêts alloués aux ressortissants suisses à l’étranger[^18] jusqu’au 30 avril 2016.
 
 ###### Art. 78 Entrée en vigueur
 
@@ -817,17 +817,19 @@ Le «Fonds d’aide aux ressortissants suisses à l’étranger» est constitué
 
 [^1]: RS 195.1
 [^2]: RS 211.112.2
-[^3]: RS 210
-[^4]: RS 611.0
-[^5]: RS 611.01
-[^6]: RS 0.211.230.01
-[^7]: RS 0.211.230.02
-[^8]: RS 0.211.231.011
-[^9]: RS 0.172.030.4
-[^10]: RS 211.112.2
-[^11]: [RO 1991 2391, 2002 1758]
-[^12]: [RO 1967 2039, 1978 1402, 2004 2915 art. 99 al. 2, 2007 4477 ch. IV 8, 2015 357 ch. II]
-[^13]: [RO 2003 505, 2009 6425]
-[^14]: [RO 2009 5861, 2014 3789 ch. I 6]
-[^15]: Les mod. peuvent être consultées au RO 2015 3879.
-[^16]: RS 852.1
+[^3]: Abrogé par le ch. III de l’O du 25 oct. 2023, avec effet au 1er déc. 2023 (RO 2023 636).
+[^4]: Nouvelle teneur selon le ch. III de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^5]: RS 210
+[^6]: RS 611.0
+[^7]: RS 611.01
+[^8]: RS 0.211.230.01
+[^9]: RS 0.211.230.02
+[^10]: RS 0.211.231.011
+[^11]: RS 0.172.030.4
+[^12]: RS 211.112.2
+[^13]: [RO 1991 2391, 2002 1758]
+[^14]: [RO 1967 2039, 1978 1402, 2004 2915 art. 99 al. 2, 2007 4477 ch. IV 8, 2015 357 ch. II]
+[^15]: [RO 2003 505, 2009 6425]
+[^16]: [RO 2009 5861, 2014 3789 ch. I 6]
+[^17]: Les mod. peuvent être consultées au RO 2015 3879.
+[^18]: RS 852.1

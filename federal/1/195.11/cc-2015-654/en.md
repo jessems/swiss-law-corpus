@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/654"
 title: "Ordinance of 7 October 2015 on Swiss Persons and Institutions Abroad (Swiss Abroad Ordinance, SAO)"
 short: "SAO"
 lang: "en"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20151101/en/xml/fedlex-data-admin-ch-eli-cc-2015-654-20151101-en-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/654/20231201/en/xml/fedlex-data-admin-ch-eli-cc-2015-654-20231201-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Swiss Persons and Institutions Abroad
 
 (Swiss Abroad Ordinance, SAO)
 
-of 7 October 2015 (Status as of 1 November 2015)
+of 7 October 2015 (Status as of 1 December 2023)
 
 The Swiss Federal Council,
 
@@ -86,7 +86,7 @@ Any person who is entered in the Register of the Swiss Abroad must notify the co
 
 <sup>1</sup> The Swiss Abroad who wish to exercise their political rights must register with the competent representation either in writing or in person.
 
-<sup>2</sup> Swiss nationals who are resident in the Principality of Liechtenstein must register with the authority designated by the Canton of St. Gallen; this authority performs the tasks of the representation for them. The FDFA regulates the administrative processes with the Canton of St. Gallen.
+<sup>2</sup> …[^3]
 
 <sup>3</sup>
 
@@ -99,7 +99,7 @@ When they register, the Swiss Abroad must state:
 - e. their last commune of domicile and, if different, their last political domicile in Switzerland;
 - f. all communes and cantons of origin.
 
-<sup>4</sup> The representation or, where applicable, the authority designated by the Canton of St. Gallen shall forward the registration to the electoral commune.
+<sup>4</sup> The representation shall forward the registration to the electoral commune.[^4]
 
 ###### Art. 8 Electoral commune (Art. 18 para. 1 and 2 SAA)
 
@@ -428,7 +428,7 @@ The Confederation reimburses these costs to the canton of stay, provided the fol
 
 ###### Art. 42 Right of the CD to file an action
 
-If the Confederation, on the basis of the provisions set out in this Chapter, provides social assistance to a person who is entitled to maintenance contributions in accordance with Article 276 or support in accordance with Article 328 of the Swiss Civil Code[^3], the CD is entitled, in accordance with Article 289 paragraph 2 and Article 329 paragraph 3 of the Swiss Civil Code, to assert the claims transferred to the Confederation from the maintenance debtor.
+If the Confederation, on the basis of the provisions set out in this Chapter, provides social assistance to a person who is entitled to maintenance contributions in accordance with Article 276 or support in accordance with Article 328 of the Swiss Civil Code[^5], the CD is entitled, in accordance with Article 289 paragraph 2 and Article 329 paragraph 3 of the Swiss Civil Code, to assert the claims transferred to the Confederation from the maintenance debtor.
 
 ## Chapter 5 Additional Support
 
@@ -436,7 +436,7 @@ If the Confederation, on the basis of the provisions set out in this Chapter, pr
 
 ###### Art. 43 Purpose
 
-<sup>1</sup> A special fund (known as the Support Fund for Swiss Nationals Abroad) is provided for in Article 52 of the Financial Budget Act of 7 October 2005[^4]. It is made up of the special funds, donations and legacies referred to in the Annex, the purposes and requirements of which remain binding.
+<sup>1</sup> A special fund (known as the Support Fund for Swiss Nationals Abroad) is provided for in Article 52 of the Financial Budget Act of 7 October 2005[^6]. It is made up of the special funds, donations and legacies referred to in the Annex, the purposes and requirements of which remain binding.
 
 <sup>2</sup> The Fund is designed to prevent or mitigate cases of hardship and need if Swiss nationals living abroad have no other means of support based on this Ordinance.
 
@@ -457,7 +457,7 @@ The Fund may pay benefits to:
 
 <sup>1</sup> The assets of the Fund are managed separately by the Federal Finance Administration.
 
-<sup>2</sup> The return on the Fund's assets is governed by Article 70 paragraph 2 of the Financial Budget Ordinance of 5 April 2006[^5].
+<sup>2</sup> The return on the Fund's assets is governed by Article 70 paragraph 2 of the Financial Budget Ordinance of 5 April 2006[^7].
 
 <sup>3</sup> The capital gains, interest yields and other revenues are allocated to the Fund annually.
 
@@ -595,9 +595,9 @@ In the event of child abductions, the FDFA may provide the following assistance 
 
 The provisions of the following agreements shall remain reserved:
 
-- a. European Convention of 20 May 1980[^6] on the Recognition and Enforcement of Decisions concerning Custody of Children and on Restoration of Custody of Children;
-- b. Convention of 25 October 1980[^7] on the Civil Aspects of International Child Abduction;
-- c. Hague Convention of 19 October 1996[^8] on the Protection of Children.
+- a. European Convention of 20 May 1980[^8] on the Recognition and Enforcement of Decisions concerning Custody of Children and on Restoration of Custody of Children;
+- b. Convention of 25 October 1980[^9] on the Civil Aspects of International Child Abduction;
+- c. Hague Convention of 19 October 1996[^10] on the Protection of Children.
 
 ###### Art. 56 Foreign legal proceedings (Art. 45 SAA)
 
@@ -724,11 +724,11 @@ Legalisation requests will be rejected, in particular if:
 - b. there is doubt about the authenticity of the seal or signature;
 - c. the risk of negative implications for Switzerland's image cannot automatically be ruled out, in particular where money laundering, capital flight or tax evasion is suspected;
 - d. documents with obviously dubious content are presented;
-- e. the document requires legalisation by means of apostille in accordance with the Hague Convention of 5 October 1961[^9] Abolishing the Requirement of Legalisation for Foreign Public Documents.
+- e. the document requires legalisation by means of apostille in accordance with the Hague Convention of 5 October 1961[^11] Abolishing the Requirement of Legalisation for Foreign Public Documents.
 
 ###### Art. 70 Certification of foreign decisions and documents regarding civil status
 
-The certification of foreign decisions and documents regarding civil status that are submitted to the representation to be forwarded to the competent Swiss civil status authorities for registration in the Swiss civil status register is, subject to international agreements, governed by Article 5 of the Ordinance of 28 April 2004[^10] on Civil Status.
+The certification of foreign decisions and documents regarding civil status that are submitted to the representation to be forwarded to the competent Swiss civil status authorities for registration in the Swiss civil status register is, subject to international agreements, governed by Article 5 of the Ordinance of 28 April 2004[^12] on Civil Status.
 
 ###### Art. 71 Certificate
 
@@ -776,20 +776,20 @@ The FDFA may issue provisions regarding the appointment, tasks and powers of hon
 
 The following legislation is repealed:
 
-- 1. Ordinance of 16 October 1991[^11] on the Political Rights of Swiss Nationals Living Abroad;
-- 2. Regulations of the Swiss Diplomatic and Consular Service of 24 November 1967[^12];
-- 3. Ordinance of 26 February 2003[^13] on Financial Support for Swiss Abroad Institutions;
-- 4. Ordinance of 4 November 2009[^14] on Social Assistance and Loans to Swiss Citizens Abroad.
+- 1. Ordinance of 16 October 1991[^13] on the Political Rights of Swiss Nationals Living Abroad;
+- 2. Regulations of the Swiss Diplomatic and Consular Service of 24 November 1967[^14];
+- 3. Ordinance of 26 February 2003[^15] on Financial Support for Swiss Abroad Institutions;
+- 4. Ordinance of 4 November 2009[^16] on Social Assistance and Loans to Swiss Citizens Abroad.
 
 ###### Art. 76 Amendment of other pieces of legislation
 
 The following legislation is amended as follows:
 
-…[^15]
+…[^17]
 
 ###### Art. 77 Transitional provision
 
-The cantons may submit applications for the reimbursement of costs in accordance with Article 3 of the Federal Act of 21 March 1973[^16] on Social Assistance and Loans to Swiss Citizens Abroad until 30 April 2016.
+The cantons may submit applications for the reimbursement of costs in accordance with Article 3 of the Federal Act of 21 March 1973[^18] on Social Assistance and Loans to Swiss Citizens Abroad until 30 April 2016.
 
 ###### Art. 78 Commencement
 
@@ -821,17 +821,19 @@ The Support Fund for Swiss Nationals Abroad is made up of the following special 
 
 [^1]: SR 195.1
 [^2]: SR 211.112.2
-[^3]: SR 210
-[^4]: SR 611.0
-[^5]: SR 611.01
-[^6]: SR 0.211.230.01
-[^7]: SR 0.211.230.02
-[^8]: SR 0.211.231.011
-[^9]: SR 0.172.030.4
-[^10]: SR 211.112.2
-[^11]: [AS 1991 2391, 2002 1758, 2007 4477 No IV 4]
-[^12]: [AS 1967 1994, 1978 1402, 2004 2915 Art. 99 para. 2, 2007 4477 No IV 8, 2015 357 No II]
-[^13]: [AS 2003 505, 2009 6425]
-[^14]: [AS 2009 5861, 2014 3789 No I 6]
-[^15]: The amendments may be consulted under AS 2015 3879.
-[^16]: SR 852.1
+[^3]: Repealed by No III of the FA of 25 Oct., with effect from 1 Dec. 2023 (AS 2023 636).
+[^4]: Amended by No III of the FA of 25 Oct. 2023, in force since 1 Dec. 2023 (AS 2023 636).
+[^5]: SR 210
+[^6]: SR 611.0
+[^7]: SR 611.01
+[^8]: SR 0.211.230.01
+[^9]: SR 0.211.230.02
+[^10]: SR 0.211.231.011
+[^11]: SR 0.172.030.4
+[^12]: SR 211.112.2
+[^13]: [AS 1991 2391, 2002 1758, 2007 4477 No IV 4]
+[^14]: [AS 1967 1994, 1978 1402, 2004 2915 Art. 99 para. 2, 2007 4477 No IV 8, 2015 357 No II]
+[^15]: [AS 2003 505, 2009 6425]
+[^16]: [AS 2009 5861, 2014 3789 No I 6]
+[^17]: The amendments may be consulted under AS 2015 3879.
+[^18]: SR 852.1
