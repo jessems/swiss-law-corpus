@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/310"
 title: "Ordonnance du 18 mai 2022 sur la garantie des capacités de livraison en cas de pénurie grave de gaz naturel"
 lang: "fr"
-version: "2023-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20230501/fr/xml/fedlex-data-admin-ch-eli-cc-2022-310-20230501-fr-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20231201/fr/xml/fedlex-data-admin-ch-eli-cc-2022-310-20231201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>sur la garantie des capacités de livraison <br>en cas de pénurie grave de gaz naturel
 
-du 18 mai 2022 (État le 1<sup>er</sup> mai 2023)
+du 18 mai 2022 (État le 1<sup>er</sup> décembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -28,7 +28,7 @@ La présente ordonnance vise à ce que des préparatifs soient effectués en vue
 
 <sup>1</sup>
 
-Les gestionnaires régionaux de réseaux de gaz naturel suivants sont tenus de prendre les mesures adéquates pour garantir un approvisionnement suffisant de la Suisse en gaz naturel d’octobre 2023 à avril 2024 au cas où surviendrait une pénurie grave:
+Les gestionnaires régionaux de réseaux de gaz naturel suivants sont tenus de prendre les mesures adéquates pour garantir un approvisionnement suffisant de la Suisse en gaz naturel d’octobre à avril pendant les années 2023 à 2025 au cas où surviendrait une pénurie grave:
 
 - a. Aziende Industriali di Lugano SA;
 - b. Erdgas Ostschweiz AG;
@@ -36,7 +36,9 @@ Les gestionnaires régionaux de réseaux de gaz naturel suivants sont tenus de p
 - d. Gasverbund Mittelland AG;
 - e. Gaznat SA.
 
-<sup>2</sup> Ils doivent faire en sorte qu’à partir du 1<sup>er</sup> novembre 2023, un volume de gaz naturel correspondant à au moins 15 % de la consommation annuelle moyenne de gaz naturel de la Suisse soit stocké en qualité marchande dans des installations de stockage et disponible.
+<sup>2</sup> Ils doivent garantir qu’un volume de gaz naturel correspondant à au moins 15 % de la consommation annuelle moyenne de gaz naturel de la Suisse est stocké en qualité marchande dans des installations de stockage et disponible à partir du 1<sup>er</sup> novembre 2023 et à partir du 1<sup>er</sup> novembre 2024.
+
+<sup>3</sup> Les gestionnaires régionaux de réseaux de gaz naturel visés à l’al. 1, let. b à e, doivent garantir qu’ils disposent, du 1<sup>er</sup> octobre 2023 au 30 septembre 2024, d’options donnant droit au soutirage de gaz naturel dans le système de gazoducs de transit en cas de restriction des livraisons de gaz en provenance d’Allemagne. Le soutirage doit permettre d’atteindre une puissance de 4000 MWh/h pendant le semestre d’hiver et de 2000 MWh/h pendant le semestre d’été.
 
 ###### Art. 3 Mesures
 
@@ -68,6 +70,9 @@ Sur demande, les gestionnaires régionaux de réseaux de gaz naturel visés à l
 
 <sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2024.[^3]
 
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2025.[^4]
+
 [^1]: RS 531
-[^2]: Nouvelle teneur selon le ch. I de l’O du 1er fév. 2023, en vigueur depuis le 1er mai 2023 (RO 2023 52).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 580).
 [^3]: Introduit par le ch. I de l’O du 1er fév. 2023, en vigueur depuis le 1er mai 2023 (RO 2023 52).
+[^4]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 580).
