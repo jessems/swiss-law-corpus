@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Multilaterale Vereinbarung vom 27. Januar 2016 der zuständigen Behörden über den Austausch länderbezogener Berichte"
 lang: "de"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20230323/de/xml/fedlex-data-admin-ch-eli-cc-2017-785-20230323-de-xml-2.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20231201/de/xml/fedlex-data-admin-ch-eli-cc-2017-785-20231201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 16. Juni 2017[^1]
 
 In Kraft getreten am 1. Dezember 2017
 
-(Stand am 23. März 2023)
+(Stand am 1. Dezember 2023)
 
 In der Erwägung, dass die Staaten der Unterzeichner der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen oder des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll geänderten Fassung («Amtshilfeübereinkommen»)[^2] oder darunter fallende Hoheitsgebiete sind oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem Beginn des automatischen Austauschs länderbezogener Berichte für sie in Kraft und wirksam sein muss;
 
@@ -105,7 +105,7 @@ Eine zuständige Behörde benachrichtigt die andere zuständige Behörde, wenn s
 
 1. Alle ausgetauschten Informationen unterliegen den im Amtshilfeübereinkommen vorgesehenen Vertraulichkeitsvorschriften und sonstigen Schutzvorkehrungen einschliesslich der Bestimmungen, welche die Verwendung der ausgetauschten Informationen einschränken.
 
-2. Zusätzlich zu den Einschränkungen nach Absatz 1 dürfen die Informationen ausschliesslich zu den nach diesem Absatz zulässigen Zwecken verwendet werden. Insbesondere können die Informationen des länderbezogenen Berichts für die Bewertung erheblicher Risiken im Zusammenhang mit Verrechnungspreisen, Gewinnverkürzung und Gewinnverlagerung sowie gegebenenfalls für wirtschaftliche und statistische Analysen verwendet werden. Die Informationen dürfen nicht als Ersatz für eine eingehende Verrechnungspreisanalyse einzelner Geschäftsvorfälle und Preise auf der Grundlage einer umfassenden Funktionsanalyse und einer umfassenden Vergleichbarkeitsanalyse verwendet werden. Es besteht Einvernehmen, dass die Informationen im länderbezogenen Bericht für sich genommen nicht erlauben, abschliessend zu bestimmen, ob die Verrechnungspreise korrekt berechnet wurden oder nicht, und dass sie folglich nicht als Grundlage für Verrechnungspreiskorrekturen verwendet werden dürfen. In Widerhandlung gegen diesen Absatz vorgenommene unangemessene Korrekturen örtlicher Steuerverwaltungen werden in jedem Verfahren der zuständigen Behörden zurückgenommen. Ungeachtet der vorstehenden Bestimmungen ist es nicht untersagt, die Informationen des länderbezogenen Berichts im Rahmen einer Steuerprüfung als Grundlage für weitere Untersuchungen der Verrechnungspreisgestaltungen des multinationalen Konzerns oder anderer Steuerfragen zu verwenden, und infolgedessen kann der steuerbare Gewinn eines konstitutiven Rechtsträgers angemessen korrigiert werden.
+2. Zusätzlich zu den Einschränkungen nach Absatz 1 dürfen die Informationen ausschliesslich zu den nach diesem Absatz zulässigen Zwecken verwendet werden. Insbesondere können die Informationen des länderbezogenen Berichts für die Bewertung erheblicher Risiken im Zusammenhang mit Verrechnungspreisen, Gewinnverkürzung und Gewinnverlagerung sowie gegebenenfalls für wirtschaftliche und statistische Analysen verwendet werden. Die Informationen dürfen nicht als Ersatz für eine eingehende Verrechnungspreisanalyse einzelner Geschäftsvorfälle und Preise auf der Grundlage einer umfassenden Funktionsanalyse und einer umfassenden Vergleichbarkeitsanalyse verwendet werden. Es besteht Einvernehmen, dass die Informationen im länderbezogenen Bericht für sich genommen nicht erlauben, abschliessend zu bestimmen, ob die Verrechnungspreise korrekt berechnet wurden oder nicht, und dass sie folglich nicht als Grundlage für Verrechnungspreiskorrekturen verwendet werden dürfen. In Widerhandlung gegen diesen Absatz vorgenommene unangemessene Korrekturen örtlicher Steuerverwaltungen werden in jedem Verfahren der zuständigen Behörden zurückgenommen. Ungeachtet der vorstehenden Bestimmungen ist es nicht untersagt, die Informationen des länderbezogenen Berichts im Rahmen einer Steuerprüfung als Grundlage für weitere Untersuchungen der Verrechnungspreisgestaltungen des multinationalen Konzerns oder anderer Steuerfragen zu verwenden, und <br>infolgedessen kann der steuerbare Gewinn eines konstitutiven Rechtsträgers angemessen korrigiert werden.
 
 3. Soweit das innerstaatliche Recht dies zulässt, benachrichtigt eine zuständige Behörde das Sekretariat des Koordinierungsgremiums unverzüglich über alle Widerhandlungen gegen die Absätze 1 und 2, einschliesslich der Gegenmassnahmen und aller anderen sich daraus ergebenden Massnahmen. Das Sekretariat des Koordinierungsgremiums benachrichtigt sämtliche zuständigen Behörden, für die diese Vereinbarung eine wirksame Vereinbarung mit der erstgenannten zuständigen Behörde darstellt.
 
@@ -152,7 +152,7 @@ Sofern die Vereinbarung nichts anderes vorsieht, benachrichtigt das Sekretariat 
 
 Geschehen in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
-Geltungsbereich am 23. März 2023
+Geltungsbereich am 1. Dezember 2023
 
 Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte in Bezug auf die folgenden Staaten und Gebiete gebunden, gemäss Abschnitt 8 Absatz 2 dieser Vereinbarung:
 
@@ -161,6 +161,7 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Andorra | 1. Januar 2018 |
 | Anguilla | 1. Januar 2018* |
 | Argentinien | 1. Januar 2018** |
+| Aruba | 1. Januar 2019 |
 | Australien | 1. Januar 2018** |
 | Aserbaidschan | 1. Januar 2018 |
 | Bahamas | 1. Januar 2019* |
@@ -174,12 +175,12 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Bulgarien | 1. Januar 2018** |
 | Chile | 1. Januar 2018 |
 | China | 1. Januar 2018 |
-| China - Macau | 1. Januar 2019* |
 | Costa Rica | 1. Januar 2018* |
-| Curacao | 1. Januar 2018* |
+| Curaçao | 1. Januar 2018* |
 | Dänemark | 1. Januar 2018** |
 | Deutschland | 1. Januar 2018** |
 | Estland | 1. Januar 2018** |
+| Färöer | 1. Januar 2024 |
 | Finnland | 1. Januar 2018** |
 | Frankreich | 1. Januar 2018** |
 | Gibraltar | 1. Januar 2018 |
@@ -200,18 +201,22 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Kanada | 1. Januar 2018 |
 | Kasachstan | 1. Januar 2018 |
 | Katar | 1. Januar 2018* |
+| Kenia | 1. Januar 2022 |
 | Kolumbien | 1. Januar 2018** |
 | Kroatien | 1. Januar 2018 |
 | Lettland | 1. Januar 2018 |
+| Liberia | 1. Januar 2024* |
 | Liechtenstein | 1. Januar 2018** |
 | Litauen | 1. Januar 2018** |
 | Luxemburg | 1. Januar 2018** |
+| Macau | 1. Januar 2019* |
 | Malaysia | 1. Januar 2018** |
 | Malediven | 1. Januar 2018** |
 | Malta | 1. Januar 2018** |
 | Mauritius | 1. Januar 2018 |
 | Mexiko | 1. Januar 2018** |
 | Monaco | 1. Januar 2018 |
+| Montserrat | 1. Januar 2024* |
 | Neuseeland | 1. Januar 2018** |
 | Niederlande | 1. Januar 2018** |
 | Nigeria | 1. Januar 2018 |
