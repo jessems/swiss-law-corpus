@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "814.104"
 title: "Beschluss über die Kostentarife für behördliche Leistungen im Umwelt- und Gewässerschutz"
 lang: "fr"
-version: "2018-01-26"
-source: "https://lex.vs.ch/api/fr/texts_of_law/814.104/versions/2401/show_as_json"
+version: "2023-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/814.104/versions/3244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18804"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant les frais pour les prestations en matière d'environnement et des eaux
 
-du 17.01.2018 (état 26.01.2018)
+du 17.01.2018 (état 01.12.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -69,7 +69,7 @@ arrête:
 
 <sup>2</sup> L'indemnité de présence pour un témoin est de 50 francs, et de 120 francs par nuit s'ils ne peuvent regagner leur domicile.
 
-<sup>3</sup> L'indemnité de déplacement est calculée à 0.70 franc par kilomètre effectif parcouru.
+<sup>3</sup> L'indemnité de déplacement est calculée à 0,70 franc par kilomètre effectif parcouru. \*
 
 <sup>4</sup> Les autres débours nécessités par la prestation sont portés en compte à leur montant effectif. Dans la mesure où ils n'excèdent pas le montant de 200 francs, ils peuvent être remplacés par un montant forfaitaire.
 
@@ -79,24 +79,24 @@ arrête:
 
 <sup>1</sup> L'émolument est déterminé conformément aux principes de la couverture des coûts et de l'équivalence.
 
-<sup>2</sup> Pour les prestations d'une ampleur extraordinaire, présentant des difficultés particulières, ayant un caractère urgent ou devant être accomplies en dehors des heures de travail de l'autorité, les tarifs ci-dessous fixés peuvent être majorés jusqu'à concurrence de 50 pour cent.
+<sup>2</sup> Pour les prestations d'une ampleur extraordinaire, présentant des difficultés particulières, ayant un caractère urgent ou devant être accomplies en dehors des heures de travail de l'autorité, notamment service de piquet en cas de pollution, les tarifs ci-dessous fixés peuvent être majorés jusqu'à concurrence de 50 pour cent. \*
 
 ###### Art. 7 Coûts de personnel
 
 <sup>1</sup> Les coûts de personnel de l'autorité sont facturés selon le temps effectif consacré et sur les taux horaires définis comme suit:
 
-- a) chef de service ou adjoint: 175 francs l'heure;
-- b) chef de section: 135 francs l'heure;
-- c) collaborateur interne de formation universitaire (scientifique et juridique): 115 francs l'heure;
+- a) \* chef de service ou adjoint: 185 francs l'heure;
+- b) \* chef de section: 140 francs l'heure;
+- c) \* collaborateur interne de formation universitaire (scientifique et juridique): 120 francs l'heure;
 - d) mandat externe adjugé selon les dispositions des marchés publiques (scientifique ou juridique): coût effectif;
-- e) ingénieur HES: 100 francs l'heure;
-- f) technicien, laborant spécialisé: 85 francs l'heure;
-- g) laborant, dessinateur: 75 francs l'heure;
-- h) secrétariat: 60 francs l'heure.
+- e) \* ingénieur HES: 105 francs l'heure;
+- f) \* technicien, laborant spécialisé: 90 francs l'heure;
+- g) \* laborant, dessinateur: 80 francs l'heure;
+- h) \* secrétariat: 65 francs l'heure.
 
 ###### Art. 8 Frais de déplacement
 
-<sup>1</sup> Les frais de déplacement sont fixés à 0.70 franc par kilomètre effectif parcouru.
+<sup>1</sup> Les frais de déplacement sont fixés à 0,70 franc par kilomètre effectif parcouru. \*
 
 ###### Art. 9 Coûts d'appareillage et d'analyse
 
@@ -108,7 +108,7 @@ arrête:
 
 <sup>1</sup> Les coûts de secrétariat sont fixés comme suit:
 
-- a) photocopie: 1 par page;
+- a) \* photocopie: 1 franc par page;
 - b) frais d'expédition: au prix coûtant;
 - c) matériel et autres: au prix coûtant.
 
@@ -118,13 +118,14 @@ arrête:
 
 <sup>2</sup> Pour les cas simples sont applicables les forfaits suivants:
 
-- a) décisions et ordonnances pénales avec voies de recours: 120 francs par page;
+- a) \* toutes décisions et autorisations simples: 120 francs par page;
 - b) installations de téléphonie mobile:
-  -  préavis (autorisation de construire ou rapport de mesure): 300 francs par installation,
+  -  contrôle de rapport de mesure: 300 francs,
   -  contrôle sur site: 300 francs par installation,
   -  contrôle qualité chez les opérateurs: 300 francs par installation,
   -  contrôle de fiches de données (modifications mineures): 200 francs par installation,
-  -  contrôle de fiches de données (NIS shift): 100 francs par installation;
+  -  contrôle de fiches de données (NIS shift): 100 francs par installation,
+  -  contrôle de fiches de données (modifications majeures): 300 francs par installation;
 - c) chauffages:
   -  contrôle périodique chauffage mazout et gaz > 1 MW: 500 francs par installation,
   -  contrôle périodique chauffages à bois > 1 MW: 2'000 francs par installation,
@@ -132,28 +133,34 @@ arrête:
   -  saisie manuelle d'un formulaire papier: 10 francs par pièce,
   -  importation formulaire électronique: gratuit,
   -  vignettes de contrôle: 20 francs par pièce;
-- d) citernes:
-  -  vignettes au sens de l'article 35 alinéa 2 LcEaux: 50 francs par pièce,
-  -  saisie manuelle d'un formulaire papier: 10 francs par pièce,
-  -  importation formulaire électronique: gratuit;
-- e) contrôle des exploitations agricoles:
+- c)<sup>bis</sup> \* protection des eaux:
+  -  décision de forage: de 100 à 3000 francs en fonction de la complexité du forage,
+  -  contrôles d'exécution des travaux de forage en zone à bâtir: 250 francs par contrôle,
+  -  contrôles sur le terrain des prescriptions en zones de protection, S1, S2 et Sh (forfait de base): 250 francs par contrôle,
+  -  bilan annuel STEP (forfait de base): 250 francs par STEP,
+  -  vignettes citernes au sens de l'article 35 alinéa 2 LcEaux: 50 francs par pièce;
+- d) \* …
+- e) \* contrôle des exploitations agricoles relatif à la protection des eaux:
   -  attestation de conformité: 120 francs par exploitation,
   -  contrôle du SEN suite au constat de lacunes ou d'assainissement: 100 francs par exploitation;
-- f) sites pollués, décharges, installations de valorisation de déchets minéraux et installations soumises à l'OMoD:
-  -  attestation d'inscription ou de non-inscription au cadastre des sites pollués: 120 francs par parcelle,
+- f) \* décharges, déchetteries, installations de valorisation de déchets minéraux et installations soumises à l'OMoD:
+  -  …
+  -  …
   -  contrôle de décharge sur site: 500 francs par contrôle,
+  -  contrôle de déchetterie: 300 francs par contrôle;
   -  contrôle d'installation de valorisation de déchets minéraux: 300 francs par contrôle,
   -  contrôle d'installation soumise à l'OMoD: 300 francs par contrôle;
-- g) eaux:
-  -  décision de forage: 400 francs pour 1 à 5 forages,
-  -  décision d'autorisation de prélèvement d'eau: 120 francs par page,
-  -  bilan annuel STEP (forfait de base): 250 francs par STEP,
-  -  contrôles sur le terrain des prescriptions en zones de protection, S1, S2 et Sh (forfait de base): 250 francs par contrôle,
-  -  contrôles d'exécution des travaux de forage en zone à bâtir: 250 francs par contrôle.
+- g) \* …
+- h) \* sites pollués: attestation d'inscription ou de non-inscription au cadastre des sites pollués: 120 francs par parcelle.
+
+<sup>3</sup> Pour les cas suivants la facturation se fait au taux horaire selon l'article 7 du présent arrêté: \*
+
+- a) lorsque les forfaits de base définis pour cas simples sont largement dépassés en termes de temps de travail;
+- b) pour les tâches attribuées au service selon l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement (OEIE) et son règlement d'application cantonal (ROEIE).
 
 ###### Art. 12 Adaptation au renchérissement
 
-<sup>1</sup> Les tarifs mentionnés aux articles 7 à 10 correspondent à l'indice suisse des prix à la consommation de 100 points au 31 décembre 2016. Ils pourront être adaptés chaque année à l'évolution de l'indice des prix à la consommation, à la condition que cet indice ait subi une modification d'au moins 5 points. Les montants adaptés sont arrondis aux 5 francs supérieurs ou inférieurs.
+<sup>1</sup> Les tarifs mentionnés aux articles 7 à 10 correspondent à l'indice suisse des prix à la consommation de 100 points au 31 décembre 2022. Ils pourront être adaptés chaque année à l'évolution de l'indice des prix à la consommation, à la condition que cet indice ait subi une modification d'au moins 5 points. Les montants adaptés sont arrondis aux 5 francs supérieurs ou inférieurs. \*
 
 # 4 Dispositions communes
 
@@ -168,6 +175,8 @@ arrête:
 ###### Art. 15 Facturation des prestations
 
 <sup>1</sup> L'autorité peut facturer les frais dès qu'elle a fourni sa prestation.
+
+<sup>2</sup> La loi fédérale régissant la taxe sur la valeur ajoutée (LTVA) ainsi que l’ordonnance fédérale régissant la taxe sur la valeur ajoutée (OTVA) restent applicables. \*
 
 ###### Art. 16 Echéance
 
@@ -205,6 +214,12 @@ arrête:
 
 <sup>1</sup> Les prestations débutées selon l'ancien droit et non encore facturées à l'entrée en vigueur du présent arrêté sont régies par le nouveau droit.
 
+# T2 Disposition transitoire de la modification du 22 novembre 2023 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Les prestations déjà débutées et non encore facturées à l'entrée en vigueur de la modification du 22 novembre 2023 sont régies par le nouveau droit.
+
 RCV BO/Abl. 4/2018
 
 # Tableau des modifications par date de décision
@@ -212,9 +227,75 @@ RCV BO/Abl. 4/2018
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 17.01.2018 | 26.01.2018 | Acte législatif | première version | BO/Abl. 4/2018 |
+| 22.11.2023 | 01.12.2023 | Art. 5 al. 3 | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 6 al. 2 | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 al. 1, a) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 al. 1, b) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 al. 1, c) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 al. 1, e) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 al. 1, f) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 al. 1, g) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 al. 1, h) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 8 al. 1 | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 10 al. 1, a) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, a) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, b), 1. | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, b), 5. | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, b), 6. | introduit | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, c), 2. | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, c)<sup>bis</sup> | introduit | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, d) | abrogé | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, e) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, f) | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, f), 1. | abrogé | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, f), 2. | abrogé | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, f), 2<sup>bis</sup>. | introduit | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, f), 2<sup>ter</sup>. | introduit | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, f), 3. | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, f), 4. | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, g) | abrogé | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 2, h) | introduit | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 al. 3 | introduit | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 12 al. 1 | modifié | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 15 al. 2 | introduit | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Titre T2 | introduit | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. T2-1 | introduit | RO/AGS 2023-109 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 17.01.2018 | 26.01.2018 | première version | BO/Abl. 4/2018 |
+| Art. 5 al. 3 | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 6 al. 2 | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 7 al. 1, a) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 7 al. 1, b) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 7 al. 1, c) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 7 al. 1, e) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 7 al. 1, f) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 7 al. 1, g) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 7 al. 1, h) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 8 al. 1 | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 10 al. 1, a) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 11 al. 2, a) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 11 al. 2, b), 1. | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 11 al. 2, b), 5. | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 11 al. 2, b), 6. | 22.11.2023 | 01.12.2023 | introduit | RO/AGS 2023-109 |
+| Art. 11 al. 2, c), 2. | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 11 al. 2, c)<sup>bis</sup> | 22.11.2023 | 01.12.2023 | introduit | RO/AGS 2023-109 |
+| Art. 11 al. 2, d) | 22.11.2023 | 01.12.2023 | abrogé | RO/AGS 2023-109 |
+| Art. 11 al. 2, e) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 11 al. 2, f) | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 11 al. 2, f), 1. | 22.11.2023 | 01.12.2023 | abrogé | RO/AGS 2023-109 |
+| Art. 11 al. 2, f), 2. | 22.11.2023 | 01.12.2023 | abrogé | RO/AGS 2023-109 |
+| Art. 11 al. 2, f), 2<sup>bis</sup>. | 22.11.2023 | 01.12.2023 | introduit | RO/AGS 2023-109 |
+| Art. 11 al. 2, f), 2<sup>ter</sup>. | 22.11.2023 | 01.12.2023 | introduit | RO/AGS 2023-109 |
+| Art. 11 al. 2, f), 3. | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 11 al. 2, f), 4. | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 11 al. 2, g) | 22.11.2023 | 01.12.2023 | abrogé | RO/AGS 2023-109 |
+| Art. 11 al. 2, h) | 22.11.2023 | 01.12.2023 | introduit | RO/AGS 2023-109 |
+| Art. 11 al. 3 | 22.11.2023 | 01.12.2023 | introduit | RO/AGS 2023-109 |
+| Art. 12 al. 1 | 22.11.2023 | 01.12.2023 | modifié | RO/AGS 2023-109 |
+| Art. 15 al. 2 | 22.11.2023 | 01.12.2023 | introduit | RO/AGS 2023-109 |
+| Titre T2 | 22.11.2023 | 01.12.2023 | introduit | RO/AGS 2023-109 |
+| Art. T2-1 | 22.11.2023 | 01.12.2023 | introduit | RO/AGS 2023-109 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "814.104"
 title: "Beschluss über die Kostentarife für behördliche Leistungen im Umwelt- und Gewässerschutz"
 lang: "de"
-version: "2018-01-26"
-source: "https://lex.vs.ch/api/fr/texts_of_law/814.104/versions/2401/show_as_json"
+version: "2023-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/814.104/versions/3244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18804"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die Kostentarife für behördliche Leistungen im Umwelt- und Gewässerschutz
 
-vom 17.01.2018 (Stand 26.01.2018)
+vom 17.01.2018 (Stand 01.12.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>2</sup> Zeugen erhalten eine Einvernahmeentschädigung von 50 Franken und eine Pauschale von 120 Franken pro Nacht, wenn sie wegen der Einvernahme ihrem Wohnsitz fernbleiben müssen.
 
-<sup>3</sup> Der Tarif für Fahrspesen wird auf 70 Rappen pro effektiv zurückgelegten Kilometer festgesetzt.
+<sup>3</sup> Der Tarif für Fahrspesen wird auf 0,70 Franken pro effektiv zurückgelegten Kilometer festgesetzt. \*
 
 <sup>4</sup> Die übrigen leistungsbedingten Auslagen werden zu ihrem Nennbetrag in Rechnung gestellt. Für Auslagen unter 200 Franken kann ein Pauschalbetrag eingesetzt werden.
 
@@ -79,24 +79,24 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren werden nach dem Kostendeckungs- und Äquivalenzprinzip festgelegt.
 
-<sup>2</sup> Für behördliche Leistungen, die aussergewöhnlich umfangreich, mit besonderen Schwierigkeiten verbunden, dringlich oder ausserhalb der normalen Bürozeiten zu erbringen sind, kann auf die nachfolgend aufgeführten Tarife ein Aufschlag von bis zu 50 Prozent erfolgen.
+<sup>2</sup> Für behördliche Leistungen, die aussergewöhnlich umfangreich, mit besonderen Schwierigkeiten verbunden, dringlich oder ausserhalb der normalen Bürozeiten zu erbringen sind, namentlich bei Piketteinsätzen in Verschmutzungsfällen, kann auf die nachfolgend aufgeführten Tarife ein Aufschlag von bis zu 50 Prozent erfolgen. \*
 
 ###### Art. 7 Personalkosten
 
 <sup>1</sup> Die Kosten für das Behördenpersonal werden gemäss effektivem Zeitaufwand und folgenden Stundentarifen berechnet:
 
-- a) Dienstchef oder Adjunkt: 175 Franken pro Stunde;
-- b) Sektionschef: 135 Franken pro Stunde;
-- c) interner Mitarbeiter mit (natur- oder rechtswissenschaftlichem) Hochschulabschluss: 115 Franken pro Stunde;
+- a) \* Dienstchef oder Adjunkt: 185 Franken pro Stunde;
+- b) \* Sektionschef: 140 Franken pro Stunde;
+- c) \* interner Mitarbeiter mit (natur- oder rechtswissenschaftlichem) Hochschulabschluss: 120 Franken pro Stunde;
 - d) für nach öffentlichem Beschaffungsrecht extern vergebene (natur- oder rechtswissenschaftliche) Mandate: gemäss Rechnung;
-- e) Ingenieur FH: 100 Franken pro Stunde;
-- f) Techniker, Fachlaborant: 85 Franken pro Stunde;
-- g) Laborant, technischer Zeichner: 75 Franken pro Stunde;
-- h) Sekretariatsangestellter: 60 Franken pro Stunde.
+- e) \* Ingenieur FH: 105 Franken pro Stunde;
+- f) \* Techniker, Fachlaborant: 90 Franken pro Stunde;
+- g) \* Laborant, technischer Zeichner: 80 Franken pro Stunde;
+- h) \* Sekretariatsangestellter: 65 Franken pro Stunde.
 
 ###### Art. 8 Reisespesen
 
-<sup>1</sup> Der Tarif für Fahrspesen wird auf 70 Rappen pro effektiv zurückgelegten Kilometer festgesetzt.
+<sup>1</sup> Der Tarif für Fahrspesen wird auf 0,70 Franken pro effektiv zurückgelegten Kilometer festgesetzt. \*
 
 ###### Art. 9 Geräte- und Analysekosten
 
@@ -108,7 +108,7 @@ beschliesst:
 
 <sup>1</sup> Für Sekretariatsarbeiten wird der folgende Kostentarif festgesetzt:
 
-- a) Kopierkosten: 1 Franken pro Seite;
+- a) \* Kopierkosten: 1 Franken pro Seite;
 - b) Versandkosten: zum Selbstkostenpreis;
 - c) Verbrauchsmaterial, Diverses: zum Selbstkostenpreis.
 
@@ -118,42 +118,49 @@ beschliesst:
 
 <sup>2</sup> Für einfache Fälle gelten die folgenden Pauschalen:
 
-- a) für anfechtbare Verfügungen und Strafbefehle: 120 Franken pro Seite;
+- a) \* Für alle einfachen Entscheide und Bewilligungen: 120 Franken pro Seite;
 - b) für Mobilfunkanlagen:
-  -  Vormeinung (zu Baubewilligung oder Massnahmenbericht): 300 Franken pro Anlage,
+  -  Prüfung des Massnahmenberichts: 300 Franken,
   -  Kontrollen vor Ort: 300 Franken pro Anlage,
   -  Qualitätskontrolle bei den Betreibern: 300 Franken pro Anlage,
   -  Kontrolle des Standortdatenblatts (m. kl. Änderungen): 200 Franken pro Anlage,
-  -  Kontrolle des Standortdatenblatts (NIS shift): 100 Franken pro Anlage;
+  -  Kontrolle des Standortdatenblatts (NIS shift): 100 Franken pro Anlage,
+  -  Prüfung des Standortdatenblatts (mit grösseren Änderungen): 300 Franken pro Anlage;
 - c) Heizungen:
   -  Periodische Kontrolle einer Öl - oder Gasheizung > 1 MW: 500 Franken pro Anlage,
-  -  Periodische Kontrolle einer Holzheizung > 1 MW : 2'000 Franken pro Anlage,
+  -  Periodische Kontrolle einer Holzheizung > 1 MW: 2'000 Franken pro Anlage,
   -  Periodische Kontrolle einer Holzheizung (70 kW - 1 MW): 1'000 Franken pro Anlage,
   -  Manuelle Eingabe eines Formulars in Papierform: 10 Franken pro Stück,
   -  Importieren eines Formulars in elektronischer Form: gratis,
   -  Kontrollvignette: 20 Franken pro Stück;
-- d) Tankanlagen:
-  -  Vignetten nach Artikel 35 Absatz 2 kGSchG: 50 Franken pro Stück,
-  -  Manuelle Eingabe eines Formulars in Papierform: 10 Franken pro Stück,
-  -  Importieren eines Formulars in elektronischer Form: gratis;
-- e) Kontrollen von Landwirtschaftsbetrieben:
+- c)<sup>bis</sup> \* Gewässerschutz:
+  -  Bohrbewilligung: 100 bis 3000 Franken, je nach Komplexität der Bohrung,
+  -  Kontrolle der Bohrausführung in der Bauzone: 250 Franken pro Kontrolle,
+  -  Kontrolle vor Ort betreffend Einhaltung der Vorschriften in den Grundwasserschutzzonen S1, S2 und Sh (Grundpauschale): 250 Franken pro Kontrolle,
+  -  Jahresbilanz ARA (Grundpauschale): 250 Franken pro ARA,
+  -  Tankvignette gemäss Art. 35 Abs. 2 kGSchG: 50 Franken pro Stück;
+- d) \* …
+- e) \* Kontrollen von Landwirtschaftsbetrieben hinsichtlich des Gewässerschutzes:
   -  Konformitätserklärung: 120 Franken pro Betrieb,
   -  Nachkontrolle (der DUW) bei lückenhaften Angaben oder nach Erlass einer Sanierungsverfügung: 100 Franken pro Betrieb;
-- f) Belastete Standorte, Deponien, Anlagen zur Verwertung mineralischer (Bau)abfälle oder zur Behandlung VeVA-pflichtiger Abfälle:
-  -  Bescheinigung über die Erfassung beziehungsweise Nicht-Erfassung im Kataster der belastete Standorte: 120 Franken pro Parzelle,
-  -  Kontrolle einer Deponie vor Ort: 500 Franken pro Fall,
-  -  Kontrolle einer Verwertungsanlage für mineralische (Bau)abfälle: 300 Franken pro Fall,
-  -  Kontrolle einer Anlage für VeVA-pflichtige Abfälle: 300 Franken pro Fall;
-- g) Gewässer:
-  -  Entscheid über eine Bohrbewilligung: 400 für bis zu 5 Bohrungen,
-  -  Entscheid über eine Entnahmebewilligung: 120 Franken pro Seite,
-  -  Jährliche ARA-bilanz (Grundpauschale): 250 Franken pro ARA,
-  -  Kontrollen vor Ort in Grundwasserschutzzonen S1, S2 und Sh (Grundpauschale): 250 Franken pro Kontrolle,
-  -  Abnahme von Bohrarbeiten in der Bauzone: 250 Franken pro Kontrolle.
+- f) \* Deponien, Abfallsammelstellen (Ökohöfe), Anlagen zur Verwertung mineralischer (Bau)abfälle oder zur Behandlung VeVA-pflichtiger Abfälle:
+  -  …
+  -  …
+  -  Kontrolle einer Deponie vor Ort: 500 Franken pro Kontrolle,
+  -  Kontrolle einer Abfallsammelstelle (Ökohofs): 300 Franken pro Kontrolle,
+  -  Kontrolle einer Anlage zur Verwertung mineralischer (Bau)abfälle: 300 Franken pro Kontrolle,
+  -  Kontrolle einer Anlage zur Verwertung VeVA-pflichtiger Abfälle: 300 Franken pro Kontrolle;
+- g) \* …
+- h) \* Belastete Standorte: Bescheinigung für den Eintrag oder Nichteintrag im Kataster der belasteten Standorte: 120 Franken pro Parzelle.
+
+<sup>3</sup> In den folgenden Fällen erfolgt die Rechnungstellung nach Stundentarif gemäss Artikel 7 dieses Beschlusses: \*
+
+- a) wenn die Grundpauschalen für einfache Fälle in Bezug auf die Arbeitsstunden weit überschritten werden;
+- b) für Aufgaben, welche der Dienststelle gemäss der Verordnung des Bundes über die Umweltverträglichkeitsprüfung (UVPV) oder deren kantonalem Ausführungsreglement (RUVPV) obliegen.
 
 ###### Art. 12 Teuerungsausgleich
 
-<sup>1</sup> Die in Artikel 7 bis 10 aufgeführten Kostentarife basieren auf dem Landesindex der Konsumentenpreise, Stand vom 31. Dezember 2016 (= 100 Punkte). Sie können jährlich an den Index angepasst werden, wenn sich dieser um mindestens 5 Punkte verändert. Die angepassten Tarife werden auf 5 Franken. genau gerundet.
+<sup>1</sup> Die in Artikel 7 bis 10 aufgeführten Kostentarife basieren auf dem Landesindex der Konsumentenpreise, Stand vom 31. Dezember 2022 (= 100 Punkte). Sie können jährlich an den Index angepasst werden, wenn sich dieser um mindestens 5 Punkte verändert. Die angepassten Tarife werden auf 5 Franken genau gerundet. \*
 
 # 4 Für Gebühren und Auslagen gleichermassen gültige Bestimmungen
 
@@ -168,6 +175,8 @@ beschliesst:
 ###### Art. 15 Inrechnungstellung der Leistungen
 
 <sup>1</sup> Die Behörde kann ihre Leistungen in Rechnung stellen, sobald sie diese erfüllt hat.
+
+<sup>2</sup> Vorbehalten bleiben die eidgenössischen Gesetzesbestimmungen des Bundesgesetzes über die Mehrwertsteuer (MWSTG) sowie der Mehrwertsteuerverordnung (MWSTV). \*
 
 ###### Art. 16 Fälligkeit
 
@@ -205,6 +214,12 @@ beschliesst:
 
 <sup>1</sup> Leistungen, die unter altem Recht vereinbart und bei Inkrafttreten dieses Beschlusses noch nicht in Rechnung gestellt worden sind, werden nach neuem Recht geregelt.
 
+# T2 Übergangsbestimmung der Änderung vom 22. November 2023 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Leistungen, die schon vereinbart und bei Inkrafttreten der Änderung vom 22. November 2023 noch nicht in Rechnung gestellt worden sind, werden nach neuem Recht geregelt.
+
 CSW BO/Abl. 4/2018
 
 # Änderungstabelle - Nach Beschluss
@@ -212,9 +227,75 @@ CSW BO/Abl. 4/2018
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 17.01.2018 | 26.01.2018 | Erlass | Erstfassung | BO/Abl. 4/2018 |
+| 22.11.2023 | 01.12.2023 | Art. 5 Abs. 3 | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 6 Abs. 2 | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, a) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, b) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, c) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, e) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, f) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, g) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 7 Abs. 1, h) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 8 Abs. 1 | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 10 Abs. 1, a) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, a) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, b), 1. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, b), 5. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, b), 6. | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, c), 2. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, c)<sup>bis</sup> | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, d) | aufgehoben | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, e) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f) | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 1. | aufgehoben | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 2. | aufgehoben | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 2<sup>bis</sup>. | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 2<sup>ter</sup>. | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 3. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, f), 4. | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, g) | aufgehoben | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 2, h) | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 11 Abs. 3 | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 12 Abs. 1 | geändert | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. 15 Abs. 2 | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Titel T2 | eingefügt | RO/AGS 2023-109 |
+| 22.11.2023 | 01.12.2023 | Art. T2-1 | eingefügt | RO/AGS 2023-109 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 17.01.2018 | 26.01.2018 | Erstfassung | BO/Abl. 4/2018 |
+| Art. 5 Abs. 3 | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 6 Abs. 2 | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, a) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, b) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, c) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, e) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, f) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, g) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 7 Abs. 1, h) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 8 Abs. 1 | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 10 Abs. 1, a) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, a) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, b), 1. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, b), 5. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, b), 6. | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, c), 2. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, c)<sup>bis</sup> | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, d) | 22.11.2023 | 01.12.2023 | aufgehoben | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, e) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f) | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 1. | 22.11.2023 | 01.12.2023 | aufgehoben | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 2. | 22.11.2023 | 01.12.2023 | aufgehoben | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 2<sup>bis</sup>. | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 2<sup>ter</sup>. | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 3. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, f), 4. | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, g) | 22.11.2023 | 01.12.2023 | aufgehoben | RO/AGS 2023-109 |
+| Art. 11 Abs. 2, h) | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 11 Abs. 3 | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. 12 Abs. 1 | 22.11.2023 | 01.12.2023 | geändert | RO/AGS 2023-109 |
+| Art. 15 Abs. 2 | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Titel T2 | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
+| Art. T2-1 | 22.11.2023 | 01.12.2023 | eingefügt | RO/AGS 2023-109 |
