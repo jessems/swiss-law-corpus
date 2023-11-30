@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "fr"
-version: "2023-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7795/show_as_json"
+version: "2023-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ordonnance sur la gouvernance de la digitalisation et des systèmes d'information de l'Etat
 
-du 28.06.2021 (version entrée en vigueur le 01.08.2023)
+(OGDSI)
+
+du 28.06.2021 (version entrée en vigueur le 01.12.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -429,6 +431,7 @@ Arrête:
 <sup>1</sup> La CoCyb a les attributions spécifiques suivantes:
 
 - a) elle propose et/ou soutient les projets de cyberadministration dans le cadre du PDI, en tenant compte des développements sur le plan national;
+- a1) elle fixe l'ordre de priorité des prestations de cyberadministration à développer;
 - b) elle est consultée sur les projets de documents en lien avec la cyberadministration (lois, ordonnances, directives, stratégies, concepts, etc.);
 - c) elle promeut l'élaboration et la réalisation d'initiatives en lien avec la cyberadministration;
 - d) elle coordonne la mise en œuvre du PDI dans le domaine de la cyberadministration;
@@ -569,12 +572,15 @@ Arrête:
 | 06.07.2023 | Art. 17 al. 1, d) | modifié | 01.08.2023 | 2023_062 |
 | 06.07.2023 | Art. 21 | titre modifié | 01.08.2023 | 2023_062 |
 | 06.07.2023 | Art. A7-3 al. 1, a) | modifié | 01.08.2023 | 2023_062 |
+| 20.11.2023 | Titre de l'acte | modifié | 01.12.2023 | 2023_102 |
+| 20.11.2023 | Art. A3-3 al. 1, a1) | introduit | 01.12.2023 | 2023_102 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 28.06.2021 | 01.07.2021 | 2021_087 |
+| Titre de l'acte | modifié | 20.11.2023 | 01.12.2023 | 2023_102 |
 | Art. 4 al. 1, b) | modifié | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. 5 al. 2, f) | modifié | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. 17 al. 1 | modifié | 06.07.2023 | 01.08.2023 | 2023_062 |
@@ -586,5 +592,6 @@ Arrête:
 | Art. A1-2 al. 1, g) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-1 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-2 al. 1, a) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. A3-3 al. 1, a1) | introduit | 20.11.2023 | 01.12.2023 | 2023_102 |
 | Art. A6-1 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A7-3 al. 1, a) | modifié | 06.07.2023 | 01.08.2023 | 2023_062 |
