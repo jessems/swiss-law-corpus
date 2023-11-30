@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.11"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211954/de"
+version: "2023-12-01"
+source: "https://www.lexfind.ch/tolv/232968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24059"
 format: "pdf"
 ---
@@ -34,14 +34,17 @@ erlasse sowie die rechtsetzenden Verträge, insbesondere Zweckverbandsstatuten.
 und Budget
 das Budget.
 
-2. Abschnitt: Organisation
+2. Abschnitt: Organisation und Zusammenarbeit17
 § 4. 1 Die Versammlungsleitung gibt vor der geheimen Abstim- Geheime
 Abstimmung in
 mung zu einem Geschäft die Abstimmungsfrage bekannt.
 der Gemeinde2 Die Stimmberechtigten erhalten einen vorgedruckten Stimmzetversammlung
 tel und Schreibzeug. Die Versammlungsleitung stellt die Anzahl ausgegebener Stimmzettel fest.
-
-1. 1. 22 - 115
+3 Die Stimmenzählenden sammeln die ausgefüllten Stimmzettel in
+einer Urne. Die Versammlungsleitung stellt die Anzahl eingegangener
+Stimmzettel fest, sorgt für die Auszählung der Stimmen und gibt das
+Ergebnis bekannt.
+1. 1. 24 - 123
 
 1
 
@@ -49,13 +52,23 @@ tel und Schreibzeug. Die Versammlungsleitung stellt die Anzahl ausgegebener Stim
 
 Gemeindeverordnung (VGG)
 
-3 Die Stimmenzählenden sammeln die ausgefüllten Stimmzettel in
-einer Urne. Die Versammlungsleitung stellt die Anzahl eingegangener
-Stimmzettel fest, sorgt für die Auszählung der Stimmen und gibt das
-Ergebnis bekannt.
-4 Bei Stimmengleichheit ist das Geschäft abgelehnt.
-5 Für die Sicherung des Ergebnisses gilt § 48 Abs. 4 der Verordnung
+4
+
+Bei Stimmengleichheit ist das Geschäft abgelehnt.
+Für die Sicherung des Ergebnisses gilt § 48 Abs. 4 der Verordnung
 über die politischen Rechte vom 27. Oktober 20046 sinngemäss.
+5
+
+Urnenabstimmungen
+von Zweckverbänden
+
+§ 4 a.16 1 Auf Antrag des Zweckverbands stimmen die Stimmberechtigten der am Zweckverband beteiligten Gemeinden an der Urne
+ab über
+a. die Änderung der Rechtsgrundlage des Zweckverbands,
+b. die Umwandlung des Zweckverbands in eine andere Rechtsform,
+c. die Auflösung des Zweckverbands.
+2 In den Gemeinden des Zweckverbands geben die Gemeindevorstände und in Parlamentsgemeinden zusätzlich die Gemeindeparlamente
+ihre Abstimmungsempfehlung ab.
 
 2. Teil: Finanzhaushalt
 1. Abschnitt: Grundsätze
@@ -84,25 +97,20 @@ b. ohne Einlage unverhältnismässig hohe Gebühren erforderlich wären
 und
 c. das übergeordnete Recht eine Einlage zulässt.
 3 Entnahmen können gestützt auf einen Gemeindeerlass vorgenommen werden, soweit das übergeordnete Recht dies zulässt.
-
-Liegenschaftenfonds
-
-§ 8. 1 Die Gemeinden können für Wohn- und Gewerbeliegenschaften, die durch Dritte genutzt werden, Liegenschaftenfonds bilden. Diese
-sind zweckgebundenes Eigenkapital.
-2 Liegenschaftenfonds erfordern eine Regelung in einem Gemeindeerlass.
-
 2
 
 Gemeindeverordnung (VGG)
 
 131.11
 
+§ 8. 1 Die Gemeinden können für Wohn- und Gewerbeliegenschaf- Liegenschaftenten, die durch Dritte genutzt werden, Liegenschaftenfonds bilden. Diese fonds
+sind zweckgebundenes Eigenkapital.
+2 Liegenschaftenfonds erfordern eine Regelung in einem Gemeindeerlass.
 3 Die Äufnung erfolgt ausschliesslich aus Einnahmen aus den Wohnund Gewerbeliegenschaften.
 4 Die Fondsmittel werden für werterhaltende Erneuerungen und
 den Unterhalt verwendet.
 5 Fondsentnahmen werden im gleichen Beschluss bewilligt, mit dem
 die Ausgabenbewilligung für Erneuerungen oder Unterhalt erfolgt.
-
 § 9. 1 Sonderrechnungen werden im Anhang zur Jahresrechnung Sonderrechnungen
 dargestellt.
 2 Sie werden mit der Jahresrechnung genehmigt.
@@ -123,17 +131,19 @@ B. Budget
 § 13. Das Budget zeigt einen Vergleich mit dem Budget des Vor- Darstellung
 jahres und mit der letzten Jahresrechnung.
 
-3. Abschnitt: Ausgaben
-§ 14. Verweigert das Budgetorgan die Aufnahme gebundener Aus- Prüfung gebungaben ins Budget, kann der Gemeindevorstand diesen Beschluss beim dener Ausgaben
-Bezirksrat aufsichtsrechtlich überprüfen lassen.
-
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 3
 
 131.11
 
 Gemeindeverordnung (VGG)
+
+3. Abschnitt: Ausgaben
+Prüfung gebundener Ausgaben
+
+§ 14. Verweigert das Budgetorgan die Aufnahme gebundener Ausgaben ins Budget, kann der Gemeindevorstand diesen Beschluss beim
+Bezirksrat aufsichtsrechtlich überprüfen lassen.
 
 Inhalt des
 Verpflichtungskredits
@@ -177,18 +187,23 @@ Jahresrechnung
 Ertragslage enthält der Anhang der Jahresrechnung mindestens
 a. den Anlagenspiegel der Sachanlagen des Finanzvermögens und
 der Anlagen des Verwaltungsvermögens und der jeweiligen Eigenwirtschaftsbetriebe,
-b. den Beteiligungs- und den Gewährleistungsspiegel,
-c. den Rückstellungsspiegel,
-d. den Eigenkapitalnachweis,
-e. die Sonderrechnungen,
-
 4
 
 Gemeindeverordnung (VGG)
 
 131.11
 
-f. das Verzeichnis der von den Stimmberechtigten oder dem Gemeindeparlament beschlossenen Verpflichtungskredite.
+b.
+c.
+d.
+e.
+f.
+
+den Beteiligungs- und den Gewährleistungsspiegel,
+den Rückstellungsspiegel,
+den Eigenkapitalnachweis,
+die Sonderrechnungen,
+das Verzeichnis der von den Stimmberechtigten oder dem Gemeindeparlament beschlossenen Verpflichtungskredite.
 2 Bei Zweckverbänden und interkommunalen Anstalten werden
 zudem die Beteiligungsverhältnisse der Trägergemeinden am Eigenkapital im Anhang aufgeführt.
 
@@ -213,16 +228,19 @@ c. die Höhe der Verpflichtung zuverlässig geschätzt werden kann und
 d. der Gesamtbetrag die Wesentlichkeitsgrenze übersteigt.
 2 Die Wesentlichkeitsgrenze entspricht der Aktivierungsgrenze gemäss § 21.
 3 Die Bildung, Verwendung und Auflösung von Rückstellungen werden über die Aufwand- und Ausgabenkonten verbucht.
-4 Die Vorgänge gemäss Abs. 3 werden im Rückstellungsspiegel erläutert.
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 5
 
 131.11
+4
 
 Gemeindeverordnung (VGG)
 
+Die Vorgänge gemäss Abs. 3 werden im Rückstellungsspiegel erläu-
+
+tert.
 Bewertung des
 Finanzvermögens
 a. im
@@ -309,7 +327,7 @@ ordnungsgemässen Buchführung und Aufbewahrung einzuhalten.
 formationsträger zulässig, namentlich Papier, Bildträger und Daten- a. Zulässigkeit
 träger.
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 7
 
@@ -395,7 +413,7 @@ zerischen Prüfungsstandards der EXPERTsuisse*.
 
 *Bezugsquelle: www.expertsuisse.ch. Einsehbar beim Gemeindeamt des Kantons
 Zürich.
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 9
 
@@ -483,7 +501,7 @@ und
 b. die den beteiligten Gemeinden unter der Annahme ihres Zusammenschlusses auf der Grundlage eines rechnerischen Steuerfusses
 gemäss Abs. 2 in den vier Jahren vor dem Zusammenschluss durchschnittlich zugestanden hätten.
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 11
 
@@ -565,7 +583,11 @@ Kraft seit 1. Januar 2021.
 seit 1. Januar 2022.
 15 Fassung gemäss RRB vom 14. Juli 2021 (OS 76, 539; ABl 2021-07-23). In Kraft
 seit 1. Januar 2022.
-1. 1. 22 - 115
+16 Eingefügt durch RRB vom 14. Dezember 2022 (OS 78, 413; ABl 2022-12-23).
+In Kraft seit 1. Dezember 2023 (ABl 2023-09-22).
+17 Fassung gemäss RRB vom 14. Dezember 2022 (OS 78, 413; ABl 2022-12-23).
+In Kraft seit 1. Dezember 2023 (ABl 2023-09-22).
+1. 1. 24 - 123
 
 13
 
@@ -714,7 +736,7 @@ Medien
 Film und Kino
 Massenmedien
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 15
 
@@ -876,7 +898,7 @@ Strassen, Übriges
 Regional- und Agglomerationsverkehr
 Öffentlicher Verkehr, Übriges
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -1032,7 +1054,7 @@ Fernwärmebetrieb nichtelektrische Energie (Gemeindebetrieb)
 8730
 8731
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 19
 
@@ -1151,7 +1173,7 @@ Sachgruppe Bezeichnung
 1043.2
 1044
 1045
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 Bilanz
 Aktiven
@@ -1307,7 +1329,7 @@ Gemeindeverordnung (VGG)
 1441.1–9
 1442
 1442.0
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -1482,7 +1504,7 @@ Investitionsbeiträge an private Haushalte
 Allgemeiner Haushalt
 Eigenwirtschaftsbetriebe
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 25
 
@@ -1627,7 +1649,7 @@ Gemeindeverordnung (VGG)
 2083
 2084
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -1784,7 +1806,7 @@ Gemeindeverordnung (VGG)
 3053
 3054
 3055
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -1942,7 +1964,7 @@ Gemeindeverordnung (VGG)
 3180
 3181
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -2084,7 +2106,7 @@ Gemeindeverordnung (VGG)
 3320.1
 3320.9
 3321
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -2240,7 +2262,7 @@ Gemeindeverordnung (VGG)
 3638
 3630
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -2383,7 +2405,7 @@ Gemeindeverordnung (VGG)
 366015
 3660.0
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -2526,7 +2548,7 @@ Gemeindeverordnung (VGG)
 3950
 398
 3980
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -2680,7 +2702,7 @@ Gemeindeverordnung (VGG)
 423
 4230
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -2804,7 +2826,7 @@ Gemeindeverordnung (VGG)
 4300
 4301
 4309
-431
+43117
 4310
 4311
 4312
@@ -2819,7 +2841,7 @@ Gemeindeverordnung (VGG)
 4400
 4401
 4401.1
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -2840,7 +2862,7 @@ Nachzahlung abgeschriebener Rückerstattungsforderungen ÜL-Krankheits- und Behi
 Honorare privatärztlicher Tätigkeit
 Beschlagnahmte Vermögenswerte
 Übriger betrieblicher Ertrag
-Aktivierung Eigenleistungen
+Übertragungen in die Investitionsrechnung
 Aktivierbare Eigenleistungen auf Sachanlagen
 Aktivierbare Eigenleistungen auf immateriellen Anlagen
 Aktivierbare Projektierungskosten
@@ -2969,7 +2991,7 @@ Gemeindeverordnung (VGG)
 4600.5
 4601
 4601.0
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -3110,7 +3132,7 @@ Gemeindeverordnung (VGG)
 4637.3
 4637.30
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -3295,7 +3317,7 @@ Mobilien
 495
 4950
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 49
 
@@ -3414,7 +3436,7 @@ Gemeindeverordnung (VGG)
 5600
 561
 5610
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -3605,7 +3627,7 @@ Hochbauten
 6130
 614
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 53
 
@@ -3717,7 +3739,7 @@ Gemeindeverordnung (VGG)
 653
 6530
 654
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 131.11
 
@@ -3831,14 +3853,34 @@ Gemeindeverordnung (VGG)
 6700
 671
 6710
-
-131.11
-
+672
+6720
+673
+6730
+674
+6740
+675
+6750
+676
+6760
+677
+6770
 678
 6780
 69
 690
 6900
+
+717
+7017
+700
+7000
+704
+7040
+
+1. 1. 24 - 123
+
+131.11
 
 Durchlaufende Investitionsbeiträge
 Bund
@@ -3867,46 +3909,23 @@ Durchlaufende Investitionsbeiträge aus dem Ausland
 Übertrag an Bilanz
 Aktivierungen
 Aktivierte Ausgaben
-
-7
-70
-700
-7000
-704
-7040
-706
-
 Investitionsrechnung Finanzvermögen
-Ausgaben für Sachanlagen des Finanzvermögens
-Investitionen in Sachanlagen
+Ausgaben für Sach- und immaterielle Anlagen
+des Finanzvermögens
+Investitionen in Sach- und immaterielle Anlagen
 Grundstücke
 Investitionen in Grundstücke
 Gebäude
 Investitionen in Gebäude
-Mobilien
-
-672
-6720
-673
-6730
-674
-6740
-675
-6750
-676
-6760
-677
-6770
-
-1. 1. 22 - 115
 
 57
 
 131.11
+706
 7060
-709
-7090
-72
+70917
+709017
+7217
 720
 7200
 7201
@@ -3916,30 +3935,30 @@ Mobilien
 726
 7260
 7261
-729
-7290
-7291
-75
+72917
+729017
+729117
+7517
 750
 7500
 754
 7540
 756
 7560
-759
-7590
-77
-770
-7700
+75917
+759017
+7717
 
 58
 
 Gemeindeverordnung (VGG)
 
+Mobilien
 Investitionen in Mobilien
-Übrige Sachanlagen
-Investitionen in übrige Sachanlagen
-Erwerbs- und Verkaufsnebenkosten von Sachanlagen
+Übrige Sach- und immaterielle Anlagen
+Investitionen in übrige Sach- und immaterielle Anlagen
+Erwerbs- und Verkaufsnebenkosten von Sach- und
+immateriellen Anlagen
 Grundstücke
 Erwerbs- und Verkaufsnebenkosten von Grundstücken
 (liquiditätswirksam)
@@ -3955,126 +3974,127 @@ Erwerbs- und Verkaufsnebenkosten von Mobilien
 (liquiditätswirksam)
 Erwerbs- und Verkaufsnebenkosten von Mobilien
 (nicht liquiditätswirksam)
-Übrige Sachanlagen
-Erwerbs- und Verkaufsnebenkosten von übrigen Sachanlagen (liquiditätswirksam)
-Erwerbs- und Verkaufsnebenkosten von übrigen Sachanlagen (nicht liquiditätswirksam)
-Übertragung von Sachanlagen aus dem Verwaltungsvermögen
+Übrige Sach- und immaterielle Anlagen
+Erwerbs- und Verkaufsnebenkosten von übrigen Sachund immateriellen Anlagen (liquiditätswirksam)
+Erwerbs- und Verkaufsnebenkosten von übrigen Sachund immateriellen Anlagen (nicht liquiditätswirksam)
+Übertragung von Sach- und immateriellen Anlagen
+aus dem Verwaltungsvermögen
 Grundstücke
 Übertragung von Grundstücken aus dem VV
 Gebäude
 Übertragung von Gebäuden aus dem VV
 Mobilien
 Übertragung von Mobilien aus dem VV
-Übrige Sachanlagen
-Übertragung von übrigen Sachanlagen aus dem VV
-Übertragung von realisierten Gewinnen aus Sachanlagen
-in die Erfolgsrechnung
-Grundstücke
-Übertragung von realisierten Gewinnen aus Grundstücken
-in die Erfolgsrechnung
+Übrige Sach- und immaterielle Anlagen
+Übertragung von übrigen Sach- und immateriellen
+Anlagen aus dem VV
+Übertragung von realisierten Gewinnen aus Sach- und
+immateriellen Anlagen in die Erfolgsrechnung
 
 Gemeindeverordnung (VGG)
 
+770
+7700
 774
 7740
-
-131.11
-
+776
+7760
+77917
+779017
 79
-799
-7990
-
-Gebäude
-Übertragung von realisierten Gewinnen aus Gebäuden
-in die Erfolgsrechnung
-Mobilien
-Übertragung von realisierten Gewinnen aus Mobilien
-in die Erfolgsrechnung
-Übrige Sachanlagen
-Übertragung von realisierten Gewinnen aus übrigen
-Sachanlagen in die Erfolgsrechnung
-Übertrag an Bilanz
-Abgang Sachanlagen Finanzvermögen
-Abgang Sachanlagen FV
-
-8
-80
+79917
+799017
+817
+8017
 800
 8000
 804
 8040
 806
 8060
-809
-8090
-82
+80917
+809017
+8217
 820
 8200
 824
 8240
 826
 8260
-829
-8290
-85
-850
-8500
-854
-8540
+82917
+829017
+8517
 
-Einnahmen für Sachanlagen des Finanzvermögens
-Verkauf von Sachanlagen
+1. 1. 24 - 123
+
+131.11
+
+Grundstücke
+Übertragung von realisierten Gewinnen aus Grundstücken
+in die Erfolgsrechnung
+Gebäude
+Übertragung von realisierten Gewinnen aus Gebäuden
+in die Erfolgsrechnung
+Mobilien
+Übertragung von realisierten Gewinnen aus Mobilien
+in die Erfolgsrechnung
+Übrige Sach- und immaterielle Anlagen
+Übertragung von realisierten Gewinnen aus übrigen
+Sach- und immateriellen Anlagen in die Erfolgsrechnung
+Übertrag an Bilanz
+Abgang Sach- und immaterielle Anlagen Finanzvermögen
+Abgang Sach- und immaterielle Anlagen FV
+Einnahmen für Sach- und immaterielle Anlagen des
+Finanzvermögens
+Verkauf von Sach- und immateriellen Anlagen
 Grundstücke
 Verkauf von Grundstücken
 Gebäude
 Verkauf von Gebäuden
 Mobilien
 Verkauf von Mobilien
-Übrige Sachanlagen
-Verkauf von übrigen Sachanlagen
-Beiträge Dritter für Sachanlagen
+Übrige Sach- und immaterielle Anlagen
+Verkauf von übrigen Sach- und immateriellen Anlagen
+Beiträge Dritter für Sach- und immaterielle Anlagen
 Grundstücke
 Beiträge Dritter für Grundstücke
 Gebäude
 Beiträge Dritter für Gebäude
 Mobilien
 Beiträge Dritter für Mobilien
-Übrige Sachanlagen
-Beiträge Dritter für übrige Sachanlagen
-Übertragung von Sachanlagen ins Verwaltungsvermögen
-Grundstücke
-Übertragung von Grundstücken ins VV
-Gebäude
-Übertragung von Gebäuden ins VV
-
-776
-7760
-779
-7790
-
-1. 1. 22 - 115
-
+Übrige Sach- und immaterielle Anlagen
+Beiträge Dritter für übrige Sach- und immaterielle Anlagen
+Übertragung von Sach- und immateriellen Anlagen
+ins Verwaltungsvermögen
 59
 
 131.11
+850
+8500
+854
+8540
 856
 8560
-859
-8590
-87
+85917
+859017
 
 Gemeindeverordnung (VGG)
 
 89
-899
-8990
+89917
+899017
 
+Grundstücke
+Übertragung von Grundstücken ins VV
+Gebäude
+Übertragung von Gebäuden ins VV
 Mobilien
 Übertragung von Mobilien ins VV
-Übrige Sachanlagen
-Übertragung von übrigen Sachanlagen ins VV
-Übertragung von realisierten Verlusten aus Sachanlagen
-in die Erfolgsrechnung
+Übrige Sach- und immaterielle Anlagen
+Übertragung von übrigen Sach- und immateriellen Anlagen
+ins VV
+Übertragung von realisierten Verlusten aus Sach- und
+immateriellen Anlagen in die Erfolgsrechnung
 Grundstücke
 Übertragung von realisierten Verlusten aus Grundstücken
 in die Erfolgsrechnung
@@ -4084,12 +4104,11 @@ in die Erfolgsrechnung
 Mobilien
 Übertragung von realisierten Verlusten aus Mobilien in die
 Erfolgsrechnung
-Übrige Sachanlagen
-Übertragung von realisierten Verlusten aus übrigen
-Sachanlagen in die Erfolgsrechnung
+Übrige Sach- und immaterielle Anlagen
+Übertragung von realisierten Verlusten aus übrigen Sachund immateriellen Anlagen in die Erfolgsrechnung
 Übertrag an Bilanz
-Zugang Sachanlagen Finanzvermögen
-Zugang Sachanlagen FV
+Zugang Sach- und immaterielle Anlagen Finanzvermögen
+Zugang Sach- und immaterielle Anlagen FV
 
 9
 90
@@ -4104,14 +4123,15 @@ Abschluss allgemeiner Haushalt
 Ertragsüberschuss
 Aufwandüberschuss
 
+8717
 870
 8700
 874
 8740
 876
 8760
-879
-8790
+87917
+879017
 
 60
 
@@ -4152,7 +4172,7 @@ zum kapitalisierten Ertragswert.
 8.
 9.
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 61
 
@@ -4224,7 +4244,7 @@ Zinsbelastungsanteil (in %) =
 (340 – 440) × 100
 40 + 41 + 42 + 43 + 44 + 45 + 46
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 63
 
@@ -4307,7 +4327,7 @@ Verkehrsanlagen
 27. Betriebseinrichtungen (Installationen, BKP-Nr. 3)
 28. Umgebung (BKP-Nr. 4)
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 Nutzungsdauern
 Mindest- erweiterter
@@ -4490,7 +4510,7 @@ gem. Anlage
 F. Investitionsbeiträge – Beiträge von Dritten (Einnahmen)
 Anschlussgebühren
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 40
 
@@ -4607,7 +4627,7 @@ Abgestufter Entschuldungsbeitrag (in Fr.)
 
 (
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 )
 69
