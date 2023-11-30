@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20231101-fr-xml-3.xml"
+version: "2023-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20231201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20231201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (État le 1<sup>er</sup> novembre 2023)
+du 4 avril 2007 (État le 1<sup>er</sup> décembre 2023)
 
 Le Département fédéral des finances (DFF),
 
@@ -401,7 +401,7 @@ Annexe 1
 | 1104. 19 29 | Grains aplatis ou en flocons d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 19 99 | Grains aplatis ou en flocons d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 22 20 | Autres grains travaillés d’avoine | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
-| 1104. 22 20 | Autres grains travaillés d’avoine | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 9.60 |
+| 1104. 22 20 | Autres grains travaillés d’avoine | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 8.40 |
 | 1104. 22 20 | Avoine de mouture, décortiquée, contenant environ 10 % de grains non décortiqués | pour la fabrication de produits de mouture finis pour l’alimentation humaine | —.60 |
 | 1104. 23 90 | Autres grains travaillés de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 23 90 | Gruaux de maïs, c.-à-d. grains de maïs grossièrement cassés (concassés) dégermés et mondés | pour la fabrication de corn flakes | —.20 |
@@ -475,7 +475,7 @@ Annexe 1
 | 1514. 11 9019 9119 9991 9099 9199 99 | Huiles de colza, de navette ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées | pour usages techniques | 1.— |
 | 1514. 11 9019 9119 9991 9099 9199 99 | Huiles de colza, de navette ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées | pour la fabrication industrielle de produits du numéro du tarif 2103.9000 | 1.— |
 | 1514. 19 9199 91 | Huiles de colza, de navette ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées | pour raffinage subséquent et puis fabrication de graisses et huiles alimentaires (Par raffinage subséquent, on entend une ou plusieurs des étapes suivantes du raffinage: désacidification, décoloration, désodorisation.) | 133.15 |
-| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9960 9160 9990 13 90 1890 1990 2890 2990 3890 3990 9890 99 | Autres graisses et huiles végétales <br>ou d’origine microbienne (y compris l’huile de jojoba) et leurs fractions, même raffinées, mais non <br>chimiquement modifiées | pour usages techniques | 1.–– |
+| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9960 9160 9990 1390 1890 1990 2890 2990 3890 3990 9890 99 | Autres graisses et huiles végétales <br>ou d’origine microbienne (y compris l’huile de jojoba) et leurs fractions, même raffinées, mais non <br>chimiquement modifiées | pour usages techniques | 1.–– |
 | 1515. 29 9129 9950 9150 9990 9890 99 | Graisses et huiles de maïs, sésame et autres huiles végétales et leurs fractions, même raffinées, mais non chimiquement modifiées | pour la fabrication industrielle de produits du numéro du tarif 2103.9000 | 1.— |
 | 1515. 19 9129 9130 9150 9190 1890 2890 3890 98 | Autres graisses et huiles végétales (y compris l’huile de jojoba) et leurs fractions, même raffinées, mais non chimiquement modifiées | pour raffinage subséquent et puis fabrication de graisses et huiles alimentaires (Par raffinage subséquent, on entend une ou plusieurs des étapes suivantes du raffinage: désacidification, décoloration, désodorisation.) | 133.15 |
 | 1516. 10 9110 9920 9220 9320 9720 9830 9330 99 | Graisses et huiles animales, végétales ou d’origine microbienne et leurs <br>fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées | pour usages techniques | 1.–– |
@@ -497,7 +497,7 @@ Annexe 1
 | 2001. 90 91 | Oignons perlés, en récipients excédant 50 kg | pour la mise en œuvre industrielle | 3.— |
 | 2001. 90 98 | Peperoncini *(capsicum annuum L.)*, en récipients de plus de 50 kg | pour la mise en œuvre industrielle | 3.— |
 | 2005. 40 1051 1099 11 | Légumes à cosse, écossés, précuits ou étuvés, séchés, en récipients de plus de 5 kg | pour la fabrication de soupes et de sauces prêtes à la cuisson ou à la consommation | 4.50 |
-| 2008. 19 1020 0030 1030 90 70 1070 9080 0099 1199 96 | Pulpes | pour la mise en œuvre industrielle | —.10 |
+| 2008. 19 1020 0030 1030 9070 1070 9080 0099 1199 96 | Pulpes | pour la mise en œuvre industrielle | —.10 |
 | 2008. 40 1050 1050 9093 1093 9099 1999 97 | Pulpes | pour la fabrication de produits du numéro du tarif 2007 | —.10 |
 | 2008. 99 99 | Aloe vera | pour la fabrication de substances de base pour la mise en œuvre ultérieure | 10.— |
 | 2009. 61 11 | Jus de raisin, non concentré, non fermenté, sans addition d’alcool, en récipients d’une contenance excédant 3 l | pour la préparation de jus de raisins sans alcool ou mélanges de jus de raisins avec d’autres jus de fruits sans alcool | 15.— |
