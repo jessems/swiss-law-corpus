@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/542"
 title: "Loi fédérale du 18 mars 2005 sur la procédure de consultation (Loi sur la consultation, LCo)"
 short: "LCo"
 lang: "fr"
-version: "2018-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20181126/fr/xml/fedlex-data-admin-ch-eli-cc-2005-542-20181126-fr-xml-5.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20231204/fr/xml/fedlex-data-admin-ch-eli-cc-2005-542-20231204-fr-xml-5.xml"
 format: "akn"
 ---
 
 172.061
 
-Loi fédérale <br>sur la procédure de consultation<sup>[^1]</sup>
+Loi fédérale <br>sur la procédure de consultation[^1]*
 
 (Loi sur la consultation, LCo)
 
-du 18 mars 2005 (État le 26 novembre 2018)
+du 18 mars 2005 (État le 4 décembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -57,7 +57,8 @@ Une consultation est organisée lors des travaux préparatoires concernant:
 Il est possible de renoncer à une procédure de consultation lorsqu’une des conditions suivantes est remplie:
 
 - a. le projet porte principalement sur l’organisation ou les procédures des autorités fédérales ou sur la répartition des compétences entre autorités fédérales;
-- b. aucune information nouvelle n’est à attendre du fait que les positions des milieux intéressés sont connues, notamment parce que l’objet dont traite le projet a déjà été mis en consultation précédemment.
+- b. aucune information nouvelle n’est à attendre du fait que les positions des milieux intéressés sont connues, notamment parce que l’objet dont traite le projet a déjà été mis en consultation précédemment;
+- c.[^7] le projet porte sur l’édiction ou la modification d’une loi fédérale au sens de l’art. 165 de la Constitution ou d’une ordonnance au sens des art. 173, al. 1, let. c, 184, al. 3, ou 185, al. 3, de la Constitution.
 
 <sup>2</sup> La renonciation à la procédure de consultation doit être justifiée par des motifs objectifs.
 
@@ -69,15 +70,15 @@ Il est possible de renoncer à une procédure de consultation lorsqu’une des c
 
 Sont invités à donner un avis:
 
-- a.[^7] les gouvernements cantonaux;
+- a.[^8] les gouvernements cantonaux;
 - b. les partis politiques représentés à l’Assemblée fédérale;
 - c. les associations faîtières des communes, des villes et des régions de montagne qui œuvrent au niveau national;
 - d. les associations faîtières de l’économie qui œuvrent au niveau national;
-- e.[^8] les autres milieux et les commissions extraparlementaires concernés par le projet dans le cas d’espèce.
+- e.[^9] les autres milieux et les commissions extraparlementaires concernés par le projet dans le cas d’espèce.
 
 <sup>3</sup> La Chancellerie fédérale tient une liste des organisations consultées systématiquement en vertu de l’al. 2, let. a à d.
 
-###### Art. 5[^9] Ouverture
+###### Art. 5[^10] Ouverture
 
 <sup>1</sup>
 
@@ -91,17 +92,17 @@ La procédure de consultation concernant un projet issu de l’administration f�
 
 <sup>3</sup> La Chancellerie fédérale coordonne les consultations. Elle publie l’ouverture de toute procédure de consultation, en mentionnant le délai de consultation et le service auprès duquel le dossier peut être obtenu.
 
-###### Art. 6[^10] Déroulement
+###### Art. 6[^11] Déroulement
 
 <sup>1</sup> L’autorité compétente pour ouvrir la consultation prépare la procédure de consultation, en assure le déroulement, en rassemble les résultats et les évalue. Lorsque c’est le Conseil fédéral qui ouvre la consultation, les tâches en question sont assumées par le département compétent.
 
 <sup>2</sup> Les commissions parlementaires peuvent faire appel aux services de l’administration fédérale pour préparer une consultation et en rassembler les résultats.
 
-###### Art. 6a[^11] Contenu du rapport explicatif relatif au projet
+###### Art. 6a[^12] Contenu du rapport explicatif relatif au projet
 
-Les exigences applicables aux messages du Conseil fédéral, énumérées à l’art. 141, al. 2, de la loi du 13 décembre 2002[^12] sur le Parlement, s’appliquent par analogie au rapport explicatif relatif au projet.
+Les exigences applicables aux messages du Conseil fédéral, énumérées à l’art. 141, al. 2, de la loi du 13 décembre 2002[^13] sur le Parlement, s’appliquent par analogie au rapport explicatif relatif au projet.
 
-###### Art. 7[^13] Forme et délai
+###### Art. 7[^14] Forme et délai
 
 <sup>1</sup> Les dossiers soumis à consultation sont disponibles sur support papier ou sous forme électronique. Le Conseil fédéral peut prévoir qu’une consultation sera menée exclusivement par voie électronique dès lors que les conditions techniques sont réunies.
 
@@ -121,7 +122,7 @@ Le délai de consultation est de trois mois au moins. Il est prolongé de maniè
 
 <sup>1</sup> Il est pris connaissance des avis exprimés, qui sont pondérés et évalués.
 
-<sup>2</sup> Les résultats de la consultation sont résumés dans un rapport.[^14]
+<sup>2</sup> Les résultats de la consultation sont résumés dans un rapport.[^15]
 
 ###### Art. 9 Publicité
 
@@ -131,13 +132,15 @@ Sont accessibles au public:
 
 - a. le dossier soumis à consultation, ainsi que tous les documents, prises de position ou avis de droit mentionnés dans le rapport explicatif;
 - b. les avis exprimés et, le cas échéant, les procès-verbaux prévus à l’art. 7, al. 2: après expiration du délai de consultation;
-- c. le rapport rendant compte des résultats de la consultation (art. 8, al. 2): après que l’autorité ayant ouvert la procédure a pris connaissance de ce rapport.[^15]
+- c. le rapport rendant compte des résultats de la consultation (art. 8, al. 2): après que l’autorité ayant ouvert la procédure a pris connaissance de ce rapport.[^16]
 
 <sup>2</sup> La Confédération assure l’accès aux avis exprimés en autorisant leur consultation sur place, en en fournissant des copies ou en les publiant sous forme électronique; les avis peuvent être préparés à cet effet.
 
-<sup>3</sup> La loi du 17 décembre 2004 sur la transparence[^16] n’est pas applicable.
+<sup>3</sup> La loi du 17 décembre 2004 sur la transparence[^17] n’est pas applicable.
 
-###### Art. 10[^17]
+###### Art. 10[^18] Consultation informelle en cas d’urgence
+
+Si, conformément à l’art. 3*a*, al. 1, let. c, aucune consultation n’est menée, l’autorité compétente sollicite, dans la mesure du possible, l’avis des gouvernements cantonaux et des milieux particulièrement concernés par le projet.
 
 ###### Art. 11 Dispositions d’exécution
 
@@ -150,7 +153,7 @@ Le Conseil fédéral règle les modalités par voie d’ordonnance, notamment:
 
 ###### Art. 12 Modification du droit en vigueur
 
-…[^18]
+…[^19]
 
 ###### Art. 13 Référendum et entrée en vigueur
 
@@ -158,24 +161,25 @@ Le Conseil fédéral règle les modalités par voie d’ordonnance, notamment:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2005[^19]
+Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2005[^20]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2004 485
 [^4]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
 [^5]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
 [^6]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
-[^7]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
+[^7]: Introduite par le ch. III 2 de la LF du 17 mars 2023 (Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 4 déc. 2023 (RO 2023 483; FF 2022 301, 433).
 [^8]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
 [^9]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
 [^10]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
-[^11]: Introduit par le ch. II de la LF du 15 juin 2018 (Modifications diverses du droit parlementaire), en vigueur depuis le 26 nov. 2018 (RO 2018 3461; FF 2017 6425 6493).
-[^12]: RS 171.10
-[^13]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
-[^14]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
-[^15]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
-[^16]: RS 152.3
-[^17]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er avr. 2016 (RO 2016 925; FF 2013 7957).
-[^18]: Les mod. peuvent être consultées au RO 2005 4099.
-[^19]: ACF du 17 août 2005
+[^11]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
+[^12]: Introduit par le ch. II de la LF du 15 juin 2018 (Modifications diverses du droit parlementaire), en vigueur depuis le 26 nov. 2018 (RO 2018 3461; FF 2017 6425, 6493).
+[^13]: RS 171.10
+[^14]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
+[^15]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
+[^16]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2016 925; FF 2013 7957).
+[^17]: RS 152.3
+[^18]: Nouvelle teneur selon le ch. III 2 de la LF du 17 mars 2023 (Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 4 déc. 2023 (RO 2023 483; FF 2022 301, 433).
+[^19]: Les mod. peuvent être consultées au RO 2005 4099.
+[^20]: ACF du 17 août 2005
