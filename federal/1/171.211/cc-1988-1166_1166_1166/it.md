@@ -4,8 +4,8 @@ sr: "171.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Ordinanza dell'Assemblea federale del 18 marzo 1988 concernente la legge sulle indennità parlamentari"
 lang: "it"
-version: "2022-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20220530/it/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20220530-it-xml-2.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20231204/it/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20231204-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’Assemblea federale<br>concernente la legge sulle indennità parlamentari<sup>[^1]</sup>
 
-del 18 marzo 1988 (Stato 30 maggio 2022) (Stato 30 maggio 2022)
+del 18 marzo 1988 (Stato 4 dicembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -144,23 +144,23 @@ La Confederazione conclude un’assicurazione che, in caso di malattia o infortu
 
 <sup>2</sup> Durante i primi 30 giorni civili il parlamentare ha diritto a un importo pari al 100 per cento della diaria persa. Dal 31° giorno civile ha diritto all’80 per cento della diaria persa.
 
-<sup>3</sup> La parlamentare in congedo maternità ha diritto a un importo pari al 100 per cento della diaria persa.
+<sup>3</sup> I parlamentari in congedo maternità o in congedo paternità hanno diritto a un importo pari al 100 per cento della diaria persa.[^27]
 
 <sup>4</sup> Il parlamentare che fa valere un diritto al versamento di un importo sostitutivo di più di cinque diarie deve produrre un certificato medico.
 
-###### Art. 8b[^27] Aiuto transitorio
+###### Art. 8b[^28] Aiuto transitorio
 
-<sup>1</sup> L’aiuto transitorio non può superare il 100 per cento dell’importo massimo della rendita di vecchiaia annua secondo l’articolo 34 LAVS[^28].
+<sup>1</sup> L’aiuto transitorio non può superare il 100 per cento dell’importo massimo della rendita di vecchiaia annua secondo l’articolo 34 LAVS[^29].
 
 <sup>2</sup> Il reddito del mandato parlamentare secondo l’articolo 8*a* capoverso 1 lettera a della legge federale del 18 marzo 1988 sulle indennità parlamentari si determina in base alla retribuzione annua e alla somma media delle diarie versate ai parlamentari durante l’anno civile precedente.
 
 ###### Art. 9 Assegno di presidenza e di vicepresidenza
 
-<sup>1</sup> L’assegno ai presidenti dei due Consigli è di 44 000[^29] franchi e quello ai vicepresidenti di 11 000[^30] franchi.
+<sup>1</sup> L’assegno ai presidenti dei due Consigli è di 44 000[^30] franchi e quello ai vicepresidenti di 11 000[^31] franchi.
 
 <sup>2</sup> L’assegno compensa i disborsi e le spese insorte nell’esercizio del mandato. Le spese per la partecipazione a sedute all’estero e per l’accompagnamento di delegazioni parlamentari estere in Svizzera sono indennizzate a parte.
 
-###### Art. 10[^31] Contributi ai gruppi parlamentari
+###### Art. 10[^32] Contributi ai gruppi parlamentari
 
 <sup>1</sup> Il contributo di base è di 144 500 franchi e il contributo per membro di 26 800 franchi.
 
@@ -170,19 +170,19 @@ La Confederazione conclude un’assicurazione che, in caso di malattia o infortu
 
 <sup>1</sup> I presidenti dei due Consigli amministrano il credito per le spese di rappresentanza.
 
-<sup>2</sup> I periti e le altre persone consultate dalle commissioni e dalle delegazioni ricevono di norma la stessa indennità dei parlamentari, sempreché non diano informazioni nel loro proprio interesse.[^32] Per perizie e consulenza peritale permanente è convenuta per scritto un’indennità che tenga conto dell’onere lavorativo, della difficoltà e dell’importanza del mandato. È tenuto conto delle tariffe comparabili delle associazioni professionali. La Delegazione amministrativa può stabilire altre indennità, segnatamente per periti stranieri e in casi speciali.[^33]
+<sup>2</sup> I periti e le altre persone consultate dalle commissioni e dalle delegazioni ricevono di norma la stessa indennità dei parlamentari, sempreché non diano informazioni nel loro proprio interesse.[^33] Per perizie e consulenza peritale permanente è convenuta per scritto un’indennità che tenga conto dell’onere lavorativo, della difficoltà e dell’importanza del mandato. È tenuto conto delle tariffe comparabili delle associazioni professionali. La Delegazione amministrativa può stabilire altre indennità, segnatamente per periti stranieri e in casi speciali.[^34]
 
-###### Art. 12[^34] Restrizioni
+###### Art. 12[^35] Restrizioni
 
 <sup>1</sup> Le retribuzioni, le indennità e i contributi di cui agli articoli 2 e 3*a* della legge del 18 marzo 1988 sulle indennità parlamentari e agli articoli 7, 9 e 10 della presente ordinanza sono proporzionalmente aumentate o ridotte in caso di entrata in funzione o di dimissioni nel corso dell’anno parlamentare.
 
 <sup>2</sup> Le retribuzioni e le indennità sono adeguatamente ridotte se il parlamentare non partecipa ai lavori consiliari e commissionali per un trimestre o più e la sua assenza non è dovuta a malattia o infortunio.
 
-###### Art. 13[^35] Referendum e entrata in vigore
+###### Art. 13[^36] Referendum e entrata in vigore
 
-<sup>1</sup> Il presente decreto, di obbligatorietà generale[^36], non sottostà al referendum in virtù dell’articolo 14 capoverso 1 della legge del 18 marzo 1988 sulle indennità parlamentari.
+<sup>1</sup> Il presente decreto, di obbligatorietà generale[^37], non sottostà al referendum in virtù dell’articolo 14 capoverso 1 della legge del 18 marzo 1988 sulle indennità parlamentari.
 
-<sup>2</sup> Esso entra in vigore simultaneamente alla legge del 18 marzo 1988[^37] sulle indennità parlamentari.
+<sup>2</sup> Esso entra in vigore simultaneamente alla legge del 18 marzo 1988[^38] sulle indennità parlamentari.
 
 [^1]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
 [^2]: RS 171.21
@@ -210,14 +210,15 @@ La Confederazione conclude un’assicurazione che, in caso di malattia o infortu
 [^24]: RS 831.425
 [^25]: Nuovo testo giusta il n. I dell’O dell’AF dell’8 ott. 2004, in vigore dal 1° gen. 2005 (RU 2005 713; FF 2004 1287 1297).
 [^26]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
-[^27]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
-[^28]: RS 831.10
-[^29]: Nuova indennità giusta il n. I lett. h dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
-[^30]: Nuova indennità giusta il n. I lett. i dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
-[^31]: Nuovo testo giusta il n. I dell’O dell’AF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6571; FF 2009 5381 5389).
-[^32]: Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1219; FF 2008 109 121).
-[^33]: Nuovo testo del per. giusta il n. I dell’O dell’AF del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1219; FF 2008 109 121).
-[^34]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
+[^27]: Nuovo testo giusta il n. I dell’O dell’AF del 17 mar. 2023 (Congedo di paternità: importo sostitutivo della diaria), in vigore dal 4 dic. 2023 (RU 2023 484; FF 2022 301, 433).
+[^28]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
+[^29]: RS 831.10
+[^30]: Nuova indennità giusta il n. I lett. h dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
+[^31]: Nuova indennità giusta il n. I lett. i dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
+[^32]: Nuovo testo giusta il n. I dell’O dell’AF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6571; FF 2009 5381 5389).
+[^33]: Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1219; FF 2008 109 121).
+[^34]: Nuovo testo del per. giusta il n. I dell’O dell’AF del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1219; FF 2008 109 121).
 [^35]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
-[^36]: Ora: O dell’AF (art. 163 cpv. 1 Cost. – RS 101).
-[^37]: Questa L è entrata in vigore il 1° lug. 1988.
+[^36]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
+[^37]: Ora: O dell’AF (art. 163 cpv. 1 Cost. – RS 101).
+[^38]: Questa L è entrata in vigore il 1° lug. 1988.

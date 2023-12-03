@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Ordonnance de l'Assemblée fédérale du 18 mars 1988 relative à la loi sur les moyens alloués aux parlementaires (OMAP)"
 short: "OMAP"
 lang: "fr"
-version: "2022-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20220530/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20220530-fr-xml-2.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20231204/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20231204-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’Assemblée fédérale <br>relative à la loi sur les moyens al
 
 (OMAP)[^1]
 
-du 18 mars 1988 (État le 30 mai 2022)
+du 18 mars 1988 (État le 4 décembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -147,23 +147,23 @@ La Confédération conclut une assurance qui, en cas de maladie ou d’accident 
 
 <sup>2</sup> Pendant les 30 premiers jours, le député perçoit 100 % de l’indemnité journalière. À partir du 31<sup>e</sup> jour, il n’en perçoit plus que 80 %.
 
-<sup>3</sup> Toute députée absente pour cause de congé maternité perçoit l’indemnité journalière.
+<sup>3</sup> Toute députée absente et tout député absent pour cause de congé de maternité ou de paternité perçoit 100 % de l’indemnité journalière.[^27]
 
 <sup>4</sup> Tout député absent pour raison de maladie ou d’accident qui fait valoir un droit au versement de plus de cinq indemnités journalières doit produire un certificat médical.
 
-###### Art. 8b[^27] Aide transitoire
+###### Art. 8b[^28] Aide transitoire
 
-<sup>1</sup> L’aide transitoire s’élève au plus au montant maximum de la rente annuelle de vieillesse prévue à l’art. 34 LAVS[^28].
+<sup>1</sup> L’aide transitoire s’élève au plus au montant maximum de la rente annuelle de vieillesse prévue à l’art. 34 LAVS[^29].
 
 <sup>2</sup> Le revenu d’un député visé à l’art. 8*a*, al. 1, let. a, de la loi du 18 mars 1988 sur les moyens alloués aux parlementaires est calculé d’après l’indemnité annuelle et la somme moyenne des indemnités journalières versées aux députés au cours de l’année civile précédente.
 
 ###### Art. 9 Suppléments pour les présidents et les vice-présidents des conseils
 
-<sup>1</sup> Le supplément s’élève à 44 000 francs[^29] pour les présidents et à 11 000 francs[^30] pour les vice-présidents.
+<sup>1</sup> Le supplément s’élève à 44 000 francs[^30] pour les présidents et à 11 000 francs[^31] pour les vice-présidents.
 
 <sup>2</sup> Le supplément est réputé couvrir les dépenses et les frais qu’ils assument dans l’exercice de leur mandat. Ils reçoivent une indemnité spéciale lorsqu’ils participent à des séances à l’étranger ou qu’ils accompagnent des délégations parlementaires étrangères en Suisse.
 
-###### Art. 10[^31] Contributions aux groupes
+###### Art. 10[^32] Contributions aux groupes
 
 <sup>1</sup> Le montant de base s’élève à 144 500 francs, celui par député à 26 800 francs.
 
@@ -173,55 +173,56 @@ La Confédération conclut une assurance qui, en cas de maladie ou d’accident 
 
 <sup>1</sup> Les présidents des conseils gèrent le crédit destiné à couvrir les frais de représentation.
 
-<sup>1</sup> Les experts et autres personnes consultés par les commissions ou les délégations reçoivent en règle générale les mêmes indemnités que les députés, à moins qu’ils ne donnent des renseignements dans leur propre intérêt.[^32] Les honoraires versés pour des expertises et des consultations régulières sont fixés par contrat écrit; il est tenu compte en l’occurrence du travail effectif, des difficultés rencontrées et de l’importance du mandat donné. Les tarifs comparables des associations professionnelles sont pris en considération. La Délégation administrative peut fixer d’autres indemnités, notamment pour les experts étrangers, ainsi que dans des cas spéciaux.[^33]
+<sup>2</sup> Les experts et autres personnes consultés par les commissions ou les délégations reçoivent en règle générale les mêmes indemnités que les députés, à moins qu’ils ne donnent des renseignements dans leur propre intérêt.[^33] Les honoraires versés pour des expertises et des consultations régulières sont fixés par contrat écrit; il est tenu compte en l’occurrence du travail effectif, des difficultés rencontrées et de l’importance du mandat donné. Les tarifs comparables des associations professionnelles sont pris en considération. La Délégation administrative peut fixer d’autres indemnités, notamment pour les experts étrangers, ainsi que dans des cas spéciaux.[^34]
 
-###### Art. 12[^34] Restrictions
+###### Art. 12[^35] Restrictions
 
 <sup>1</sup> Lorsqu’un député entre en fonction ou se retire en cours d’exercice, les indemnités et les contributions mentionnées aux art. 2 et 3*a* de la loi du 18 mars 1988 sur les moyens alloués aux parlementaires et 7, 9 et 10 de la présente ordonnance sont adaptées en conséquence.
 
 <sup>2</sup> L’indemnité annuelle et la contribution annuelle aux dépenses sont réduites de façon équitable lorsque le député, pour un motif autre que la maladie ou l’accident, n’a pas participé aux travaux du conseil ou des commissions durant un trimestre au moins.
 
-###### Art. 13[^35] Référendum; entrée en vigueur
+###### Art. 13[^36] Référendum; entrée en vigueur
 
-<sup>1</sup> Le présent arrêté est de portée générale[^36]; toutefois, en vertu de l’art. 14, al. 1, de la loi du 18 mars 1988 sur les indemnités parlementaires[^37], il n’est pas sujet au référendum.
+<sup>1</sup> Le présent arrêté est de portée générale[^37]; toutefois, en vertu de l’art. 14, al. 1, de la loi du 18 mars 1988 sur les indemnités parlementaires[^38], il n’est pas sujet au référendum.
 
-<sup>2</sup> Il entre en vigueur en même temps que la loi du 18 mars 1988 sur les indemnités parlementaires[^38].
+<sup>2</sup> Il entre en vigueur en même temps que la loi du 18 mars 1988 sur les indemnités parlementaires[^39].
 
-[^1]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715 3737).
+[^1]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715, 3737).
 [^2]: RS 171.21
-[^3]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 713; FF 2004 1363 1375).
-[^4]: Abrogés par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er déc. 2002 (RO 2002 3632; FF 2002 3715 3737).
-[^5]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715 3737).
-[^6]: Nouveau montant selon le ch. I let. d de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291 303).
-[^7]: Nouveau montant selon le ch. I let. e de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291 303).
-[^8]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 mars 2014, en vigueur depuis le 1er sept. 2014 (RO 2015 1135; FF 2013 7161 7167).
-[^9]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2011 (Députés domiciliés à l’étranger), en vigueur depuis le 5 déc. 2011 (RO 2011 5005; FF 2010 8009 8015).
-[^10]: Nouveau montant selon le ch. I let. f de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291 303).
-[^11]: Nouvelle expression selon le ch. I de l’O de l’Ass. féd. du 18 mars 2011 (Députés domiciliés à l’étranger), en vigueur depuis le 5 déc. 2011 (RO 2011 5005; FF 2010 8009 8015). Il a été tenu compte de cette mod. dans tout le présent texte.
+[^3]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 713; FF 2004 1363, 1375).
+[^4]: Abrogés par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er déc. 2002 (RO 2002 3632; FF 2002 3715, 3737).
+[^5]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715, 3737).
+[^6]: Nouveau montant selon le ch. I let. d de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291, 303).
+[^7]: Nouveau montant selon le ch. I let. e de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291, 303).
+[^8]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 mars 2014, en vigueur depuis le 1er sept. 2014 (RO 2015 1135; FF 2013 7161, 7167).
+[^9]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2011 (Députés domiciliés à l’étranger), en vigueur depuis le 5 déc. 2011 (RO 2011 5005; FF 2010 8009, 8015).
+[^10]: Nouveau montant selon le ch. I let. f de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291, 303).
+[^11]: Nouvelle expression selon le ch. I de l’O de l’Ass. féd. du 18 mars 2011 (Députés domiciliés à l’étranger), en vigueur depuis le 5 déc. 2011 (RO 2011 5005; FF 2010 8009, 8015). Il a été tenu compte de cette mod. dans tout le présent texte.
 [^12]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 déc. 2021, en vigueur depuis le 30 mai 2022 (RO 2022 141; FF 2021 2074).
-[^13]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715 3737).
-[^14]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715 3737).
-[^15]: Nouveau montant selon le ch. I let. g de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291 303).
-[^16]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2011 (Députés domiciliés à l’étranger), en vigueur depuis le 5 déc. 2011 (RO 2011 5005; FF 2010 8009 8015).
-[^17]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 713; FF 2004 1363 1375).
+[^13]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715, 3737).
+[^14]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715, 3737).
+[^15]: Nouveau montant selon le ch. I let. g de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291, 303).
+[^16]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2011 (Députés domiciliés à l’étranger), en vigueur depuis le 5 déc. 2011 (RO 2011 5005; FF 2010 8009, 8015).
+[^17]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 713; FF 2004 1363, 1375).
 [^18]: RS 831.40
-[^19]: Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3665; FF 2002 6597 6617).
+[^19]: Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3665; FF 2002 6597, 6617).
 [^20]: RS 831.20
 [^21]: RS 831.10
-[^22]: Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3665; FF 2002 6597 6617).
+[^22]: Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3665; FF 2002 6597, 6617).
 [^23]: RS 831.10
 [^24]: RS 831.425
-[^25]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 713; FF 2004 1363 1375).
-[^26]: Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3665; FF 2002 6597 6617).
-[^27]: Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3665; FF 2002 6597 6617).
-[^28]: RS 831.10
-[^29]: Nouveau montant selon le ch. I let. h de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291 303).
-[^30]: Nouveau montant selon le ch. I let. i de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291 303).
-[^31]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6571; FF 2009 5583 5591).
-[^32]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 20 mars 2008, en vigueur depuis le 1er avril 2008 (RO 2008 1219; FF 2008 117 129).
-[^33]: Nouvelle teneur de la phrase selon le ch. I de l’O de l’Ass. féd. du 20 mars 2008, en vigueur depuis le 1er avril 2008 (RO 2008 1219; FF 2008 117 129).
-[^34]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715 3737).
-[^35]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715 3737).
-[^36]: Actuellement «O de l’Ass. féd.» (art. 163, al. 1, Cst. – RS 101).
-[^37]: Actuellement «loi sur les moyens alloués aux parlementaires».
-[^38]: Actuellement «loi sur les moyens alloués aux parlementaires». Cette loi est entrée en vigueur le 1er juil. 1988.
+[^25]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 713; FF 2004 1363, 1375).
+[^26]: Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3665; FF 2002 6597, 6617).
+[^27]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 mars 2023 (Congé de paternité: compensation de l’indemnité journalière), en vigueur depuis le 4 déc. 2023 (RO 2023 484; FF 2022 301, 433).
+[^28]: Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3665; FF 2002 6597, 6617).
+[^29]: RS 831.10
+[^30]: Nouveau montant selon le ch. I let. h de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291, 303).
+[^31]: Nouveau montant selon le ch. I let. i de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291, 303).
+[^32]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6571; FF 2009 5583, 5591).
+[^33]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 20 mars 2008, en vigueur depuis le 1er avril 2008 (RO 2008 1219; FF 2008 117, 129).
+[^34]: Nouvelle teneur de la phrase selon le ch. I de l’O de l’Ass. féd. du 20 mars 2008, en vigueur depuis le 1er avril 2008 (RO 2008 1219; FF 2008 117, 129).
+[^35]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715, 3737).
+[^36]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3632; FF 2002 3715, 3737).
+[^37]: Actuellement «O de l’Ass. féd.» (art. 163, al. 1, Cst. – RS 101).
+[^38]: Actuellement «loi sur les moyens alloués aux parlementaires».
+[^39]: Actuellement «loi sur les moyens alloués aux parlementaires». Cette loi est entrée en vigueur le 1er juil. 1988.

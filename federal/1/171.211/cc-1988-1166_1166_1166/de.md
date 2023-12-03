@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Verordnung der Bundesversammlung vom 18. März 1988 zum Parlamentsressourcengesetz (VPRG)"
 short: "VPRG"
 lang: "de"
-version: "2022-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20220530/de/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20220530-de-xml-2.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20231204/de/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20231204-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der Bundesversammlung <br>zum Parlamentsressourcengesetz
 
 (VPRG)[^1]
 
-vom 18. März 1988 (Stand am 30. Mai 2022)
+vom 18. März 1988 (Stand am 4. Dezember 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -147,23 +147,23 @@ Der Bund schliesst eine Versicherung ab, die bei Krankheit oder Unfall eines Rat
 
 <sup>2</sup> Während den ersten 30 Kalendertagen hat das Ratsmitglied Anspruch auf 100 Prozent des entgangenen Taggeldes. Ab dem 31. Kalendertag beträgt der Anspruch 80 Prozent.
 
-<sup>3</sup> Während des Mutterschaftsurlaubes hat die Parlamentarierin Anspruch auf 100 Prozent des entgangenen Taggeldes.
+<sup>3</sup> Während des Mutterschaftsurlaubes oder des Vaterschaftsurlaubes hat die Parlamentarierin oder der Parlamentarier Anspruch auf 100 Prozent des entgangenen Taggeldes.[^27]
 
 <sup>4</sup> Wird ein Anspruch auf mehr als fünf Taggeldersatzzahlungen geltend gemacht, so ist ein Arztzeugnis vorzulegen.
 
-###### Art. 8b[^27] Überbrückungshilfe
+###### Art. 8b[^28] Überbrückungshilfe
 
-<sup>1</sup> Die Überbrückungshilfe beträgt höchstens 100 Prozent des Höchstbetrages der jährlichen Altersrente nach Artikel 34 AHVG[^28].
+<sup>1</sup> Die Überbrückungshilfe beträgt höchstens 100 Prozent des Höchstbetrages der jährlichen Altersrente nach Artikel 34 AHVG[^29].
 
 <sup>2</sup> Das Einkommen eines Ratsmitgliedes gemäss Artikel 8*a* Absatz 1 Buchstabe a des Parlamentsressourcengesetzes vom 18. März 1988 bemisst sich nach dem Jahreseinkommen und der durchschnittlichen Summe der während des letzten Kalenderjahres an die Ratsmitglieder entrichteten Taggelder.
 
 ###### Art. 9 Zulage für Ratspräsidenten und Vizepräsidenten
 
-<sup>1</sup> Die Zulage beträgt für die Ratspräsidenten 44 000 Franken[^29], für die Vizepräsidenten 11 000 Franken[^30].
+<sup>1</sup> Die Zulage beträgt für die Ratspräsidenten 44 000 Franken[^30], für die Vizepräsidenten 11 000 Franken[^31].
 
 <sup>2</sup> Sie ist Ersatz für die Auslagen und Spesen, die ihnen aus dem Amt erwachsen. Für die Teilnahme an Veranstaltungen im Ausland sowie für die Begleitung von ausländischen Parlamentsdelegationen in der Schweiz werden sie jedoch gesondert entschädigt.
 
-###### Art. 10[^31] Fraktionsbeiträge
+###### Art. 10[^32] Fraktionsbeiträge
 
 <sup>1</sup> Der Grundbeitrag beträgt 144 500 Franken, der Beitrag pro Mitglied 26 800 Franken.
 
@@ -173,19 +173,19 @@ Der Bund schliesst eine Versicherung ab, die bei Krankheit oder Unfall eines Rat
 
 <sup>1</sup> Die Ratspräsidenten verwalten den Kredit für die Repräsentationsauslagen.
 
-<sup>2</sup> Die von den Kommissionen und Delegationen beigezogenen Experten und Auskunftspersonen erhalten in der Regel die gleiche Entschädigung wie die Ratsmitglieder, sofern sie nicht im eigenen Interesse Auskunft erteilen.[^32] Für Gutachten und ständige Expertenbegleitung wird in einem schriftlichen Vertrag eine Entschädigung festgelegt, die dem Arbeitsaufwand, der Schwierigkeit und der Bedeutung des Auftrages Rechnung trägt. Es werden die vergleichbaren Tarife der Berufsorganisationen berücksichtigt. Die Verwaltungsdelegation kann abweichende Entschädigungen festlegen, insbesondere bei ausländischen Experten und in Sonderfällen.[^33]
+<sup>2</sup> Die von den Kommissionen und Delegationen beigezogenen Experten und Auskunftspersonen erhalten in der Regel die gleiche Entschädigung wie die Ratsmitglieder, sofern sie nicht im eigenen Interesse Auskunft erteilen.[^33] Für Gutachten und ständige Expertenbegleitung wird in einem schriftlichen Vertrag eine Entschädigung festgelegt, die dem Arbeitsaufwand, der Schwierigkeit und der Bedeutung des Auftrages Rechnung trägt. Es werden die vergleichbaren Tarife der Berufsorganisationen berücksichtigt. Die Verwaltungsdelegation kann abweichende Entschädigungen festlegen, insbesondere bei ausländischen Experten und in Sonderfällen.[^34]
 
-###### Art. 12[^34] Einschränkungen
+###### Art. 12[^35] Einschränkungen
 
 <sup>1</sup> Die Einkommen, Entschädigungen und Beiträge nach den Artikeln 2 und 3*a* des Parlamentsressourcengesetzes vom 18. März 1988 und nach den Artikeln 7, 9 und 10 dieser Verordnung werden bei Ein- und Rücktritten im Laufe eines Amtsjahres entsprechend angepasst.
 
 <sup>2</sup> Die Jahreseinkommen und -entschädigungen werden angemessen gekürzt, wenn ein Ratsmitglied während eines Quartals oder länger aus andern als aus Krankheits- oder Unfallgründen nicht an den Arbeiten seines Rates und der Kommissionen teilnimmt.
 
-###### Art. 13[^35] Referendum und Inkrafttreten
+###### Art. 13[^36] Referendum und Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss ist allgemeinverbindlich[^36]; er untersteht jedoch auf Grund von Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 1988[^37] nicht dem Referendum.
+<sup>1</sup> Dieser Beschluss ist allgemeinverbindlich[^37]; er untersteht jedoch auf Grund von Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 1988[^38] nicht dem Referendum.
 
-<sup>2</sup> Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 1988[^38] in Kraft.
+<sup>2</sup> Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 1988[^39] in Kraft.
 
 [^1]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
 [^2]: SR 171.21
@@ -213,15 +213,16 @@ Der Bund schliesst eine Versicherung ab, die bei Krankheit oder Unfall eines Rat
 [^24]: SR 831.425
 [^25]: Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 713; BBl 2004 1485 1497).
 [^26]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
-[^27]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
-[^28]: SR 831.10
-[^29]: Entschädigung gemäss gemäss Ziff. I Bst. h der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
-[^30]: Entschädigung gemäss gemäss Ziff. I Bst. i der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
-[^31]: Fassung gemäss Ziff. I der V der BVers vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6571; BBl 2009 6197 6205).
-[^32]: Fassung gemäss Ziff. I der V der BVers vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1219; BBl 2008 149 161).
-[^33]: Fassung des vierten Satzes gemäss Ziff. I der V der BVers vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1219; BBl 2008 149 161).
-[^34]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
+[^27]: Fassung gemäss Ziff. I der V der BVers vom 17. März. 2023 (Vaterschaftsurlaub: Taggeldersatz), in Kraft seit 4. Dez. 2023 (AS 2023 484; BBl 2022 301, 433).
+[^28]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
+[^29]: SR 831.10
+[^30]: Entschädigung gemäss gemäss Ziff. I Bst. h der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
+[^31]: Entschädigung gemäss gemäss Ziff. I Bst. i der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
+[^32]: Fassung gemäss Ziff. I der V der BVers vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6571; BBl 2009 6197 6205).
+[^33]: Fassung gemäss Ziff. I der V der BVers vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1219; BBl 2008 149 161).
+[^34]: Fassung des vierten Satzes gemäss Ziff. I der V der BVers vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1219; BBl 2008 149 161).
 [^35]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
-[^36]: Heute: Verordnung der BVers (Art. 163 Abs. 1 der BV – SR 101).
-[^37]: Heute: Parlamentsressourcengesetz.
-[^38]: Dieses BG ist am 1. Juli 1988 in Kraft getreten.
+[^36]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
+[^37]: Heute: Verordnung der BVers (Art. 163 Abs. 1 der BV – SR 101).
+[^38]: Heute: Parlamentsressourcengesetz.
+[^39]: Dieses BG ist am 1. Juli 1988 in Kraft getreten.
