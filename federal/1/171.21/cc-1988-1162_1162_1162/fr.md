@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Loi fédérale du 18 mars 1988 sur les moyens alloués aux membres de l'Assemblée fédérale et sur les contributions allouées aux groupes (Loi sur les moyens alloués aux parlementaires, LMAP)"
 short: "LMAP"
 lang: "fr"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20120901/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20120901-fr-xml-2.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20231204/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20231204-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur les moyens alloués aux membres de l’Assemblée<br>féd�
 
 (Loi sur les moyens alloués aux parlementaires, LMAP)[^1]
 
-du 18 mars 1988 (État le 1<sup>er</sup> septembre 2012)
+du 18 mars 1988 (État le 4 décembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 79 et 83 de la constitution[^2],[^3]<br>après examen d’une initiative parlementaire,<br>vu les rapports du Bureau du Conseil des Etats du 12 février 1988 et du Bureau<br>du Conseil national du 26 février 1988[^4],
+vu les art. 79 et 83 de la constitution[^2],[^3]<br>après examen d’une initiative parlementaire,<br>vu les rapports du Bureau du Conseil des États du 12 février 1988 et du Bureau<br>du Conseil national du 26 février 1988[^4],
 
 arrête:
 
@@ -40,29 +40,29 @@ Les députés perçoivent une indemnité annuelle de 26 000 francs[^7] au titre 
 
 <sup>2</sup> En cas de maladie ou d’accident entraînant l’incapacité de participer aux séances et la perte de l’indemnité journalière, le député perçoit une compensation d’un montant approprié.[^10]
 
-<sup>3</sup> Toute députée absente pour cause de congé maternité continue de percevoir l’indemnité journalière. L’art. 35*a* de la loi du 13 mars 1964 sur le travail[^11] est applicable par analogie à la durée du congé maternité.[^12]
+<sup>3</sup> Toute députée absente et tout député absent pour cause de congé de maternité ou de paternité continue de percevoir l’indemnité journalière. L’art. 35*a* de la loi du 13 mars 1964 sur le travail[^11], ainsi que les art. 16*c*, 16*d*, 16*j* et 16*k*de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain[^12], sont applicables par analogie à la durée du congé de maternité ou de paternité.[^13]
 
-###### Art. 3a[^13] Contribution annuelle aux dépenses de personnel et de matériel
+###### Art. 3a[^14] Contribution annuelle aux dépenses de personnel et de matériel
 
-Les députés perçoivent un montant annuel de 33 000 francs[^14] à titre de contribution aux dépenses de personnel et de matériel liées à l’exercice de leur mandat parlementaire.
+Les députés perçoivent un montant annuel de 33 000 francs[^15] à titre de contribution aux dépenses de personnel et de matériel liées à l’exercice de leur mandat parlementaire.
 
-###### Art. 4[^15] Défraiement pour repas et nuitées
+###### Art. 4[^16] Défraiement pour repas et nuitées
 
 Les députés sont défrayés pour les repas et les nuitées.
 
-###### Art. 5[^16] Frais de déplacement
+###### Art. 5[^17] Frais de déplacement
 
 Les députés sont défrayés pour les déplacements qu’ils effectuent sur le territoire national ou à l’étranger, pour autant qu’il s’agisse de déplacements liés à leur mandat parlementaire.
 
-###### Art. 6[^17] Défraiement longue distance
+###### Art. 6[^18] Défraiement longue distance
 
 Les députés qui, en raison de l’éloignement de leur domicile, doivent effectuer des trajets particulièrement longs pour se rendre à Berne perçoivent un défraiement.
 
-###### Art. 6a[^18] Allocations familiales
+###### Art. 6a[^19] Allocations familiales
 
-Les députés perçoivent les mêmes allocations familiales que celles accordées aux collaborateurs de l’administration fédérale conformément à la loi du 24 mars 2000 sur le personnel de la Confédération[^19]. Les allocations familiales perçues par le député ou l’autre parent au titre d’une autre activité sont décomptées. La Délégation administrative de l’Assemblée fédérale peut conclure une convention d’affiliation avec la Caisse de compensation pour allocations familiales de la Caisse fédérale de compensation conformément à la loi du 24 mars 2006 sur les allocations familiales[^20].
+Les députés perçoivent les mêmes allocations familiales que celles accordées aux collaborateurs de l’administration fédérale conformément à la loi du 24 mars 2000 sur le personnel de la Confédération[^20]. Les allocations familiales perçues par le député ou l’autre parent au titre d’une autre activité sont décomptées. La Délégation administrative de l’Assemblée fédérale peut conclure une convention d’affiliation avec la Caisse de compensation pour allocations familiales de la Caisse fédérale de compensation conformément à la loi du 24 mars 2006 sur les allocations familiales[^21].
 
-###### Art. 7[^21] Prévoyance
+###### Art. 7[^22] Prévoyance
 
 <sup>1</sup> Tout député reçoit, jusqu’à l’âge de 65 ans, une contribution au titre de la prévoyance vieillesse, invalidité et décès.
 
@@ -70,7 +70,7 @@ Les députés perçoivent les mêmes allocations familiales que celles accordée
 
 La contribution est versée par la Confédération:
 
-- a. soit à une institution de prévoyance choisie par le député et reconnue par la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^22];
+- a. soit à une institution de prévoyance choisie par le député et reconnue par la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^23];
 - b. soit à une institution de prévoyance individuelle liée.
 
 <sup>3</sup> Si la contribution d’un député au titre de la prévoyance ne peut pas ou pas entièrement être déposée auprès d’une institution au sens de l’al. 2, la part correspondante de cette contribution est transférée à une caisse de pensions affiliée choisie par le Parlement auprès d’une institution de prévoyance non enregistrée.
@@ -79,13 +79,13 @@ La contribution est versée par la Confédération:
 
 <sup>5</sup> L’ordonnance de l’Assemblée fédérale règle les modalités.
 
-###### Art. 8[^23] Assurance-maladie et accidents
+###### Art. 8[^24] Assurance-maladie et accidents
 
 <sup>1</sup> L’assurance-maladie et accidents relève de la responsabilité du député pour son activité parlementaire en Suisse.
 
-<sup>2</sup> La Confédération prend en charge les frais causés par la maladie ou l’accident subi durant l’exercice de ses fonctions par un député séjournant à l’étranger, pour autant que des frais ne soient pas déjà assumés par l’assurance-maladie et accidents personnelle du député. L’ordonnance de l’Assemblée fédérale du 18 mars 1988 relative à la loi sur les moyens alloués aux parlementaires[^24] règle les modalités.
+<sup>2</sup> La Confédération prend en charge les frais causés par la maladie ou l’accident subi durant l’exercice de ses fonctions par un député séjournant à l’étranger, pour autant que des frais ne soient pas déjà assumés par l’assurance-maladie et accidents personnelle du député. L’ordonnance de l’Assemblée fédérale du 18 mars 1988 relative à la loi sur les moyens alloués aux parlementaires[^25] règle les modalités.
 
-###### Art. 8a[^25] Aide transitoire
+###### Art. 8a[^26] Aide transitoire
 
 <sup>1</sup>
 
@@ -108,7 +108,7 @@ Un député peut demander une aide transitoire:
 
 <sup>1</sup> Les députés reçoivent une indemnité spéciale lorsqu’ils remplissent une tâche spéciale pour le compte du président du conseil, des bureaux ou d’une commission (examen de questions particulières, de dossiers volumineux, etc.).
 
-<sup>2</sup> La Délégation administrative de l’Assemblée fédérale se prononce sur l’octroi de l’indemnité spéciale et en fixe le montant.[^26]
+<sup>2</sup> La Délégation administrative de l’Assemblée fédérale se prononce sur l’octroi de l’indemnité spéciale et en fixe le montant.[^27]
 
 ###### Art. 11 Supplément pour les présidents et les vice-présidents
 
@@ -122,7 +122,7 @@ Les groupes reçoivent une contribution annuelle destinée à couvrir les frais 
 
 Les frais de représentation des conseils, des présidents des conseils et des commissions et les dépenses occasionnées par les relations avec les parlements étrangers et par la participation aux travaux d’organisations parlementaires internationales, ainsi que les frais de rétribution d’experts et d’autres personnes consultées par les commissions sont couverts par des crédits inscrits au budget.
 
-###### Art. 14[^27] Exécution de la loi
+###### Art. 14[^28] Exécution de la loi
 
 <sup>1</sup> L’Assemblée fédérale règle par voie d’ordonnance les modalités d’exécution de la présente loi.
 
@@ -132,11 +132,9 @@ Les frais de représentation des conseils, des présidents des conseils et des c
 
 ###### Art. 15 Abrogation du droit en vigueur
 
-La loi fédérale du 17 mars 1972[^28] sur les indemnités dues aux membres des conseils législatifs et l’arrêté fédéral du 28 juin 1972[^29] relatif à la loi sur les indemnités sont abrogés.
+La loi fédérale du 17 mars 1972[^29] sur les indemnités dues aux membres des conseils législatifs et l’arrêté fédéral du 28 juin 1972[^30] relatif à la loi sur les indemnités sont abrogés.
 
-###### Art. 15a[^30] Dispositions transitoires relatives à l’art. 2
-
-En raison de restrictions budgétaires, l’indemnité annuelle versée aux députés au titre de la préparation des travaux parlementaires est réduite de 3000 francs entre 2004 et 2007.
+###### Art. 15a[^31]
 
 ###### Art. 16 Référendum et entrée en vigueur
 
@@ -144,40 +142,41 @@ En raison de restrictions budgétaires, l’indemnité annuelle versée aux dép
 
 <sup>2</sup> Elle entre en vigueur le 1<sup>er</sup> juillet 1988.
 
-# Disposition transitoire de la modification du 13 décembre 2002[^31]
+# Disposition transitoire de la modification du 13 décembre 2002[^32]
 
-Les députés qui, conformément à l’art. 7[^32] de la loi du 18 mars 1988 sur les moyens alloués aux parlementaires (version du 4 octobre 1996)[^33], ont droit à une contribution au titre de la prévoyance professionnelle privée, continuent de percevoir cette contribution jusqu’à la fin de leur activité parlementaire même après l’entrée en vigueur de la présente modification, pour autant qu’ils aient exercé ce mandat de manière ininterrompue et qu’ils aient atteint l’âge de 65 ans. Les sommes perçues sont assimilées à un revenu et sont à ce titre imposables.
+Les députés qui, conformément à l’art. 7[^33] de la loi du 18 mars 1988 sur les moyens alloués aux parlementaires (version du 4 octobre 1996)[^34], ont droit à une contribution au titre de la prévoyance professionnelle privée, continuent de percevoir cette contribution jusqu’à la fin de leur activité parlementaire même après l’entrée en vigueur de la présente modification, pour autant qu’ils aient exercé ce mandat de manière ininterrompue et qu’ils aient atteint l’âge de 65 ans. Les sommes perçues sont assimilées à un revenu et sont à ce titre imposables.
 
-[^1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715 3737).
+[^1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715, 3737).
 [^2]: [RS 1 3]. Aux dispositions mentionnées correspond actuellement l’art. 164, al. 1, let. g, de la Constitution du 18 avril 1999 (RS 101).
-[^3]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3661; FF 2002 6597 6617).
+[^3]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3661; FF 2002 6597, 6617).
 [^4]: FF 1988 II 849
-[^5]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715 3737).
-[^6]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715 3737). Voir toutefois l’art. 15a ci-après.
-[^7]: Nouveau montant selon le ch. I let. a de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291 303).
-[^8]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715 3737).
-[^9]: Nouveau montant selon le ch. I let. b de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291 303).
-[^10]: Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3661; FF 2002 6597 6617).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715, 3737).
+[^6]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715, 3737). Voir toutefois l’art. 15a ci-après.
+[^7]: Nouveau montant selon le ch. I let. a de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291, 303).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715, 3737).
+[^9]: Nouveau montant selon le ch. I let. b de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291, 303).
+[^10]: Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3661; FF 2002 6597, 6617).
 [^11]: RS 822.11
-[^12]: Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3661; FF 2002 6597 6617).
-[^13]: Introduit par le ch. I de la LF du 21 juin 2002 (RO 2002 3629; FF 2002 3715 3737). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er août 2008 (RO 2008 3459; FF 2008 117 129).
-[^14]: Nouveau montant selon le ch. I let. c de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291 303).
-[^15]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715 3737).
-[^16]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715 3737).
-[^17]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715 3737).
-[^18]: Introduit par le ch. I de la LF du 13 déc. 2002 (RO 2003 3661; FF 2002 6597 6617). Nouvelle teneur selon le ch. II de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
-[^19]: RS 172.220.1
-[^20]: RS 836.2
-[^21]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 711; FF 2004 1363 1375).
-[^22]: RS 831.40
-[^23]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3661; FF 2002 6597 6617).
-[^24]: RS 171.211
-[^25]: Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3661; FF 2002 6597 6617).
-[^26]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er août 2008 (RO 2008 3459; FF 2008 117 129).
-[^27]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715 3737).
-[^28]: [RO 1972 1516, 1981 1602, 1983 1940]
-[^29]: [RO 1972 1520, 1983 1442 1940 ch. II]
-[^30]: Introduit par le ch. I de la LF du 19 déc. 2003, en vigueur jusqu’au 31 déc. 2007 (RO 2003 5007; FF 2003 5091).
-[^31]: RO 2003 3661; FF 2002 6597 6617
-[^32]: Cet article a actuellement une nouvelle teneur.
-[^33]: RO 1997 539; FF 1996 III 129 140
+[^12]: RS 834.1
+[^13]: Introduit par le ch. I de la LF du 13 déc. 2002 (RO 2003 3661; FF 2002 6597, 6617). Nouvelle teneur selon le ch. III 1 de la LF du 17 mars 2023 (Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 4 déc. 2023 (RO 2023 483; FF 2022 301, 433).
+[^14]: Introduit par le ch. I de la LF du 21 juin 2002 (RO 2002 3629; FF 2002 3715, 3737). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er août 2008 (RO 2008 3459; FF 2008 117, 129).
+[^15]: Nouveau montant selon le ch. I let. c de l’O de l’Ass. féd. du 15 juin 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4573; FF 2012 291, 303).
+[^16]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715, 3737).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715, 3737).
+[^18]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715, 3737).
+[^19]: Introduit par le ch. I de la LF du 13 déc. 2002 (RO 2003 3661; FF 2002 6597, 6617). Nouvelle teneur selon le ch. II de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
+[^20]: RS 172.220.1
+[^21]: RS 836.2
+[^22]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 711; FF 2004 1363, 1375).
+[^23]: RS 831.40
+[^24]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3661; FF 2002 6597, 6617).
+[^25]: RS 171.211
+[^26]: Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003 (RO 2003 3661; FF 2002 6597, 6617).
+[^27]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er août 2008 (RO 2008 3459; FF 2008 117, 129).
+[^28]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3629; FF 2002 3715, 3737).
+[^29]: [RO 1972 1516; 1981 1602; 1983 1940]
+[^30]: [RO 1972 1520; 1983 1442, 1940 ch. II]
+[^31]: Introduit par le ch. I de la LF du 19 déc. 2003, en vigueur jusqu’au 31 déc. 2007 (RO 2003 5007; FF 2003 5091).
+[^32]: RO 2003 3661; FF 2002 6597, 6617
+[^33]: Cet article a actuellement une nouvelle teneur.
+[^34]: RO 1997 539; FF 1996 III 129 140
