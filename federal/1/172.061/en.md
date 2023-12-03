@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/542"
 title: "Federal Act of 18 March 2005 on the Consultation Procedure (Consultation Procedure Act, CPA)"
 short: "CPA"
 lang: "en"
-version: "2018-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20181126/en/xml/fedlex-data-admin-ch-eli-cc-2005-542-20181126-en-xml-5.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20231204/en/xml/fedlex-data-admin-ch-eli-cc-2005-542-20231204-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Consultation Procedure
 
 (Consultation Procedure Act, CPA)
 
-of 18 March 2005 (Status as of 26 November 2018)
+of 18 March 2005 (Status as of 4 December 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -58,8 +58,9 @@ A consultation procedure takes place when drafting:
 
 A consultation procedure may be dispensed with if:
 
-- a. the project relates primarily to the organisation or procedures of federal authorities or to the allocation of responsibilities among federal authorities; or
-- b. no new findings are expected because the positions of the interested groups are known, in particular because a consultation procedure on the subject matter of the project has already been carried out.
+- a. the project relates primarily to the organisation or procedures of federal authorities or to the allocation of responsibilities among federal authorities;
+- b. no new findings are expected because the positions of the interested groups are known, in particular because a consultation procedure on the subject matter of the project has already been carried out; or
+- c.[^6] the project relates to the enactment or amendment of a federal act in accordance with Article 165 of the Federal Constitution or an ordinance in accordance with Article 173 paragraph 1 letter c, Article 184 paragraph 3 or Article 185 paragraph 3 of the Federal Constitution.
 
 <sup>2</sup> Well-founded justification must be provided for a decision to dispense with a consultation procedure.
 
@@ -71,15 +72,15 @@ A consultation procedure may be dispensed with if:
 
 The following are invited to submit an opinion:
 
-- a.[^6] the cantonal governments;
+- a.[^7] the cantonal governments;
 - b. the political parties represented in the Federal Assembly;
 - c. the national umbrella organisations for the communes, cities and mountain regions;
 - d. the national umbrella organisations for the economic sector;
-- e.[^7] the extra-parliamentary committees and any further interest groups relevant to the individual case.
+- e.[^8] the extra-parliamentary committees and any further interest groups relevant to the individual case.
 
 <sup>3</sup> The Federal Chancellery maintains a list of parties consulted in terms of paragraph 2 letters a–d.
 
-###### Art. 5[^8] Initiation
+###### Art. 5[^9] Initiation
 
 <sup>1</sup>
 
@@ -93,17 +94,17 @@ Consultation procedures on projects from the Federal Administration are initiate
 
 <sup>3</sup> The Federal Chancellery coordinates the consultation procedures. It gives public notice of any consultation procedure that has been initiated, providing details of the consultation period and the office where the consultation documents may be obtained.
 
-###### Art. 6[^9] Procedure
+###### Art. 6[^10] Procedure
 
 <sup>1</sup> The authority responsible for initiating the consultation procedure makes the required preparations, carries the procedure out, compiles the results and evaluates the same. Where the Federal Council initiates a consultation procedure, the relevant department carries out the tasks required.
 
 <sup>2</sup> Parliamentary committees may call on the assistance of offices and agencies of the Federal Administration for the preparation of the consultation procedure and the compilation of the results thereof.
 
-###### Art. 6a[^10] Requirements for the explanation of the project
+###### Art. 6a[^11] Requirements for the explanation of the project
 
-The requirements for Federal Council dispatches in terms of Article 141 paragraph 2 of the Parliament Act of 13 December 2002[^11] apply by analogy to the explanation of the project.
+The requirements for Federal Council dispatches in terms of Article 141 paragraph 2 of the Parliament Act of 13 December 2002[^12] apply by analogy to the explanation of the project.
 
-###### Art. 7[^12] Form and duration
+###### Art. 7[^13] Form and duration
 
 <sup>1</sup> The consultation documents are made available in paper or electronic form. The Federal Council may provide that consultation procedures be carried out exclusively online provided the necessary technical requirements are met.
 
@@ -123,7 +124,7 @@ The duration of the consultation period is at least three months. This period ma
 
 <sup>1</sup> The opinions are acknowledged, considered and evaluated.
 
-<sup>2</sup> The results of the consultation procedure are summarised in a report.[^13]
+<sup>2</sup> The results of the consultation procedure are summarised in a report.[^14]
 
 ###### Art. 9 Transparency
 
@@ -133,13 +134,15 @@ The following are made available to the public:
 
 - a. the consultation documents;
 - b. on expiry of the consultation period, the opinions and the minutes of consultation procedure conferences;
-- c. after acknowledgement by the initiating authority, the summary of the results of the consultation procedure. (Art. 8 para. 2).[^14]
+- c. after acknowledgement by the initiating authority, the summary of the results of the consultation procedure. (Art. 8 para. 2).[^15]
 
 <sup>2</sup> Opinions are made publicly available by permitting their inspection, providing copies or by publishing them in electronic form, and they may for this purpose be subjected to technical processing.
 
-<sup>3</sup> The Freedom of Information Act of 17 December 2004[^15] does not apply.
+<sup>3</sup> The Freedom of Information Act of 17 December 2004[^16] does not apply.
 
-###### Art. 10[^16]
+###### Art. 10[^17] Consultation in urgent cases
+
+If a consultation procedure is dispensed with on the basis of Article 3*a* paragraph 1 letter c, the authority responsible shall, if possible, consult the cantonal governments as well as the groups significantly affected by the project.
 
 ###### Art. 11 Implementing provisions
 
@@ -152,7 +155,7 @@ The Federal Council regulates the details in an ordinance, including in particul
 
 ###### Art. 12 Amendment of current legislation
 
-…[^17]
+…[^18]
 
 ###### Art. 13 Referendum and commencement
 
@@ -160,23 +163,24 @@ The Federal Council regulates the details in an ordinance, including in particul
 
 <sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-Commencement date: 1 September 2005[^18]
+Commencement date: 1 September 2005[^19]
 
 [^1]: SR 101
 [^2]: BBl 2004 533
 [^3]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
 [^4]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
 [^5]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
-[^6]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
+[^6]: Inserted by No III 2 of the FA of 17 March 2023 (Improvements to the Functioning of Parliament, particularly in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^7]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
 [^8]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
 [^9]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
-[^10]: Inserted by No II 2 of the FA of 15 June 2018 (Miscellaneous Amendments to Parliamentary Law), in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^11]: SR 171.10
-[^12]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
-[^13]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
-[^14]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
-[^15]: SR 152.3
-[^16]: Repealed by the Federal Act of 26 Sept. 2014, with effect from 1 April 2016 (AS 2016 925; BBl 2013 8875).
-[^17]: The amendments may be consulted under AS 2005 4099.
-[^18]: FCD of 17 Aug. 2005.
+[^10]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
+[^11]: Inserted by No II 2 of the FA of 15 June 2018 (Miscellaneous Amendments to Parliamentary Law), in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^12]: SR 171.10
+[^13]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
+[^14]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
+[^15]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2016 (AS 2016 925; BBl 2013 8875).
+[^16]: SR 152.3
+[^17]: Amended by No III 2 of the FA of 17 March 2023 (Improvements to the Functioning of Parliament, particularly in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^18]: The amendments may be consulted under AS 2005 4099.
+[^19]: FCD of 17 Aug. 2005.
