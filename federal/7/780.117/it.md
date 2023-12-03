@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordinanza del DFGP del 15 novembre 2017 sull'esecuzione della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OE-SCPT)"
 short: "OE-SCPT"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20220601-it-xml-2.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20231204/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20231204-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFGP<br>sull’esecuzione della sorveglianza della corrispondenza 
 
 (OE-SCPT)
 
-del 15 novembre 2017 (Stato 1° giugno 2022)
+del 15 novembre 2017 (Stato 4 dicembre 2023)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -213,7 +213,7 @@ L’annullamento è eseguito nel modo seguente:
 
 ###### Art. 20 Collegamento dei sistemi del fornitore con il sistema di trattamento del Servizio SCPT
 
-<sup>1</sup> I fornitori di servizi di telecomunicazione e i fornitori di servizi di comunicazione derivati con obblighi di informazione supplementari comunicano al Servizio SCPT la loro disponibilità a informare sui servizi offerti e sulle modalità di realizzazione dei tipi d’informazione standardizzati per i singoli servizi.
+<sup>1</sup> I fornitori di servizi di telecomunicazione e i fornitori di servizi di comunicazione derivati con obblighi di informazione supplementari comunicano al Servizio SCPT la loro disponibilità a informare sui servizi offerti e sulle modalità di realizzazione dei tipi d’informazione standardizzati per i singoli servizi.[^6]
 
 <sup>2</sup> I fornitori di servizi di telecomunicazione, eccetto quelli con obblighi di sorveglianza ridotti, e i fornitori di servizi di comunicazione derivati con obblighi di sorveglianza supplementari secondo l’articolo 52 OSCPT informano il Servizio SCPT in merito alla loro disponibilità a sorvegliare riguardo ai servizi da loro offerti e alle modalità secondo cui realizzano i tipi di sorveglianza standardizzati per i singoli servizi.
 
@@ -277,7 +277,7 @@ Le prescrizioni tecniche in materia di esecuzione della sorveglianza delle telec
 
 Finché i fornitori di servizi di telecomunicazione e i fornitori di servizi di comunicazione derivati non hanno adeguato i loro sistemi secondo l’articolo 74 capoverso 8 OSCPT, per il trattamento delle domande di informazioni secondo gli articoli 36 e 41 OSCPT vale un termine massimo di un giorno lavorativo.
 
-###### Art. 27a[^6] Disposizione transitoria della modifica del 4 maggio 2022 relativa alla localizzazione di potenziali terroristi tramite telefonia mobile
+###### Art. 27a[^7] Disposizione transitoria della modifica del 4 maggio 2022 relativa alla localizzazione di potenziali terroristi tramite telefonia mobile
 
 Finché i fornitori non hanno adeguato i loro sistemi per la localizzazione di potenziali terroristi tramite telefonia mobile, ma al più tardi fino allo scadere del periodo transitorio di cui all’articolo 74*a* capoverso 2 OSCPT, il termine per il trattamento è prorogato di un terzo.
 
@@ -289,7 +289,7 @@ Allegato 1
 
 (art. 7 cpv. 3 lett. a, 26 e 27*a*)
 
-# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 2.2)<sup>[^7]</sup>
+# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 2.2)<sup>[^8]</sup>
 
 Allegato 2
 
@@ -302,5 +302,6 @@ Allegato 2
 [^3]: RS 311.0
 [^4]: L’istruzione può essere consultata gratuitamente sul sito Internet della Segreteria di Stato della migrazione all’indirizzo: www.sem.admin.ch > Pubblicazioni & servizi > Istruzioni e circolari > I. Settore degli stranieri > 3 Regolamentazione del soggiorno.
 [^5]: Nuovo testo giusta il n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
-[^6]: Introdotto dal n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
-[^7]: Il testo dell’all. 1 non è pubblicato nella RU. Può essere consultato gratuitamente in Internet all’indirizzo www.li.admin.ch > Documentazione > Downloads o presso il Servizio SCPT, 3003 Berna.
+[^6]: La correzione del 4 dic. 2023 concerne soltanto il testo francese (RU 2023 730).
+[^7]: Introdotto dal n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
+[^8]: Il testo dell’all. 1 non è pubblicato nella RU. Può essere consultato gratuitamente in Internet all’indirizzo www.li.admin.ch > Documentazione > Downloads o presso il Servizio SCPT, 3003 Berna.

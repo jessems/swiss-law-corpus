@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordonnance du DFJP du 15 novembre 2017 sur la mise en uvre de la surveillance de la correspondance par poste et télécommunication (OME-SCPT)"
 short: "OME-SCPT"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-35-20220601-fr-xml-2.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20231204/fr/xml/fedlex-data-admin-ch-eli-cc-2018-35-20231204-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFJP<br>sur la mise en œuvre de la surveillance<br>de la correspo
 
 (OME-SCPT)
 
-du 15 novembre 2017 (Etat le 1<sup>er</sup> juin 2022)
+du 15 novembre 2017 (État le 4 décembre 2023)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -213,7 +213,7 @@ L’annulation s’effectue comme suit:
 
 ###### Art. 20 Raccordement des systèmes des fournisseurs au système de traitement du Service SCPT
 
-<sup>1</sup> Les fournisseurs de services de télécommunication et les fournisseurs de services de communication dérivés ayant des obligations étendues en matière de fourniture de renseignements informent le Service SCPT de leur disponibilité à renseigner concernant les services qu’ils offrent et des modalités d’exécution, pour chacun de leurs services, des demandes portant sur des types de renseignements ayant fait l’objet d’une standardisation. Les fournisseurs de services de télécommunication ayant des obligations restreintes en matière de surveillance, visés à l’art. 51 OSCPT, sont dispensés de cette obligation d’informer le Service SCPT.
+<sup>1</sup> Les fournisseurs de services de télécommunication et les fournisseurs de services de communication dérivés ayant des obligations étendues en matière de fourniture de renseignements informent le Service SCPT de leur disponibilité à renseigner concernant les services qu’ils offrent et des modalités d’exécution, pour chacun de leurs services, des demandes portant sur des types de renseignements ayant fait l’objet d’une standardisation.[^6]
 
 <sup>2</sup> Les fournisseurs de services de télécommunication, à l’exception de ceux qui ont des obligations restreintes en matière de surveillance, et les fournisseurs de services de communication dérivés ayant des obligations étendues en matière de surveillance visés à l’art. 52 OSCPT informent le Service SCPT de leur disponibilité à surveiller les services qu’ils offrent et des modalités d’exécution, pour chacun de leurs services, des types de surveillance ayant fait l’objet d’une standardisation.
 
@@ -277,7 +277,7 @@ Les prescriptions techniques relatives à la mise en œuvre de la surveillance e
 
 Jusqu’à ce que les fournisseurs de services de télécommunication et les fournisseurs de services de communication dérivés ayant des obligations étendues en matière de fourniture de renseignements aient adapté leurs systèmes conformément à l’art. 74, al. 8, OSCPT, le délai imparti pour le traitement des demandes de renseignements selon les art. 36 et 41 OSCPT est d’un jour ouvré au plus.
 
-###### Art. 27a[^6] Disposition transitoire relative à la modification du 4 mai 2022 concernant la localisation par téléphonie mobile de terroristes potentiels
+###### Art. 27a[^7] Disposition transitoire relative à la modification du 4 mai 2022 concernant la localisation par téléphonie mobile de terroristes potentiels
 
 Jusqu’à ce que les fournisseurs aient adapté leurs systèmes pour la localisation par téléphonie mobile de terroristes potentiels, mais au plus tard jusqu’à l’arrivée à terme de la phase transitoire prévue à l’art. 74*a*, al. 2, OSCPT, le délai imparti pour le traitement est prolongé d’un tiers.
 
@@ -289,7 +289,7 @@ Annexe 1
 
 (art. 7, al. 3, let. a, 26 et 27*a*)
 
-# Prescriptions techniques relatives aux interfaces pour la mise en œuvre de la surveillance de la correspondance par poste et télécommunication (version 2.2)<sup>[^7]</sup>
+# Prescriptions techniques relatives aux interfaces pour la mise en œuvre de la surveillance de la correspondance par poste et télécommunication (version 2.2)<sup>[^8]</sup>
 
 Annexe 2
 
@@ -302,5 +302,6 @@ Annexe 2
 [^3]: RS 311.0
 [^4]: La directive peut être téléchargée gratuitement à partir du site internet du Secrétariat d’État aux migrations: www.sem.admin.ch > Publications & services > Directives et circulaires > I. Domaine des étrangers > 3 Réglementation du séjour.
 [^5]: Nouvelle teneur selon le ch. I de l’O du DFJP du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 302).
-[^6]: Introduit par le ch. I de l’O du DFJP du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 302).
-[^7]: La présente annexe n’est pas publiée au RO. Elle peut être obtenue gratuitement sur le site www.li.admin.ch > Documentation > Téléchargements ou auprès du Service SCPT, 3003 Berne.
+[^6]: Erratum du 4 déc. 2023 (RO 2023 730).
+[^7]: Introduit par le ch. I de l’O du DFJP du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 302).
+[^8]: La présente annexe n’est pas publiée au RO. Elle peut être obtenue gratuitement sur le site www.li.admin.ch > Documentation > Téléchargements ou auprès du Service SCPT, 3003 Berne.

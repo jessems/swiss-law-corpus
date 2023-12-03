@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Verordnung des EJPD vom 15. November 2017 über die Durchführung der Überwachung des Post- und Fernmeldeverkehrs (VD-ÜPF)"
 short: "VD-ÜPF"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20220601-de-xml-2.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20231204/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20231204-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über die Durchführung der Überwachung<br>des Post- und
 
 (VD-ÜPF)
 
-vom 15. November 2017 (Stand am 1. Juni 2022)
+vom 15. November 2017 (Stand am 4. Dezember 2023)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -211,7 +211,7 @@ Die Annullierung ist wie folgt durchzuführen:
 
 ###### Art. 20 Anbindung der Systeme einer Anbieterin an das Verarbeitungssystem des Dienstes ÜPF
 
-<sup>1</sup> Die Anbieterinnen von Fernmeldediensten und die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Auskunftspflichten informieren den Dienst ÜPF über ihre Auskunftsbereitschaft bezüglich der von ihnen angebotenen Dienste und wie sie die standardisierten Auskunftstypen für die einzelnen Dienste realisieren.
+<sup>1</sup> Die Anbieterinnen von Fernmeldediensten und die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Auskunftspflichten informieren den Dienst ÜPF über ihre Auskunftsbereitschaft bezüglich der von ihnen angebotenen Dienste und wie sie die standardisierten Auskunftstypen für die einzelnen Dienste realisieren.[^7]
 
 <sup>2</sup> Die Anbieterinnen von Fernmeldediensten, ausser jenen mit reduzierten Überwachungspflichten, und die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Überwachungspflichten gemäss Artikel 52 VÜPF informieren den Dienst ÜPF über ihre Überwachungsbereitschaft bezüglich der von ihnen angebotenen Dienste und wie sie die standardisierten Überwachungstypen für die einzelnen Dienste realisieren.
 
@@ -275,7 +275,7 @@ Die technischen Vorschriften zur Durchführung der Überwachung des Fernmeldever
 
 Bis die Anbieterinnen von Fernmeldediensten und die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Auskunftspflichten ihre Systeme nach Artikel 74 Absatz 8 VÜPF angepasst haben, gilt für die Bearbeitung der Auskunftsgesuche gemäss den Artikeln 36 und 41 VÜPF eine Frist von höchstens einem Arbeitstag.
 
-###### Art. 27a[^7] Übergangsbestimmung zur Änderung vom 4. Mai 2022 betreffend die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder
+###### Art. 27a[^8] Übergangsbestimmung zur Änderung vom 4. Mai 2022 betreffend die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder
 
 Bis die Anbieterinnen ihre Systeme für die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder angepasst haben, spätestens aber bis zum Ablauf der Übergangsfrist nach Artikel 74*a* Absatz 2 VÜPF, ist die Bearbeitungsfrist ein Drittel länger.
 
@@ -287,7 +287,7 @@ Anhang 1
 
 (Art. 7 Abs. 3 Bst. a, 26 und 27*a*)
 
-# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 2.2)<sup>[^8]</sup>
+# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 2.2)<sup>[^9]</sup>
 
 Anhang 2
 
@@ -301,5 +301,6 @@ Anhang 2
 [^4]: Fassung gemäss Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
 [^5]: Die Weisung kann im Internet beim Staatssekretariat für Migration unter www.sem.admin.ch > Publikationen & Service > Weisungen und Kreisschreiben > I. Ausländerbereich > 3 Aufenthaltsregelung kostenlos abgerufen werden.
 [^6]: Fassung gemäss Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
-[^7]: Fassung gemäss Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
-[^8]: Dieser Anhang wird in der AS nicht veröffentlicht. Er kann kostenlos im Internet unter www.li.admin.ch > Dokumentation > Downloads abgerufen oder beim Dienst ÜPF, 3003 Bern bezogen werden.
+[^7]: Die Berichtigung vom 4. Dez. 2023 betrifft nur den französischen Text (AS 2023 730).
+[^8]: Fassung gemäss Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
+[^9]: Dieser Anhang wird in der AS nicht veröffentlicht. Er kann kostenlos im Internet unter www.li.admin.ch > Dokumentation > Downloads abgerufen oder beim Dienst ÜPF, 3003 Bern bezogen werden.
