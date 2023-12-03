@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Federal Act of 13 December 2002 on the Federal Assembly (Parliament Act, ParlA)"
 short: "ParlA"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2003-510-20230901-en-xml-5.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20231204/en/xml/fedlex-data-admin-ch-eli-cc-2003-510-20231204-en-xml-5.xml"
 format: "akn"
 ---
 
