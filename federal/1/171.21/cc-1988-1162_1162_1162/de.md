@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Bundesgesetz vom 18. März 1988 über Bezüge und Infrastruktur der Mitglieder der eidgenössischen Räte und über die Beiträge an die Fraktionen (Parlamentsressourcengesetz, PRG)"
 short: "PRG"
 lang: "de"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20120901/de/xml/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20120901-de-xml-2.xml"
+version: "2023-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20231204/de/xml/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20231204-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Bezüge und Infrastruktur der Mitglieder <br>der eidgenö
 
 (Parlamentsressourcengesetz, PRG)[^1]
 
-vom 18. März 1988 (Stand am 1. September 2012)
+vom 18. März 1988 (Stand am 4. Dezember 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -40,17 +40,17 @@ Die Ratsmitglieder erhalten für die Vorbereitung der Ratsarbeit ein Jahreseinko
 
 <sup>2</sup> Kann ein Ratsmitglied wegen Krankheit oder Unfall an einer Sitzung nicht teilnehmen, so hat es Anspruch auf einen angemessenen Ersatz für das entgangene Taggeld.[^10]
 
-<sup>3</sup> Während eines Mutterschaftsurlaubs wird der Parlamentarierin das entgangene Taggeld ausbezahlt. Für die Bemessung eines Mutterschaftsurlaubs ist Artikel 35*a* des Arbeitsgesetzes vom 13. März 1964[^11] sinngemäss anwendbar.[^12]
+<sup>3</sup> Während eines Mutterschaftsurlaubes oder eines Vaterschaftsurlaubes wird der Parlamentarierin oder dem Parlamentarier das entgangene Taggeld ausbezahlt. Für die Bemessung eines Mutterschaftsurlaubs oder eines Vaterschaftsurlaubs sind Artikel 35*a* des Arbeitsgesetzes vom 13. März 1964[^11] sowie die Artikel 16*c*, 16*d*, 16*j* und 16*k* des Erwerbsersatzgesetzes vom 25. September 1952[^12] sinngemäss anwendbar.[^13]
 
-###### Art. 3a[^13] Jahresentschädigung für Personal- und Sachausgaben
+###### Art. 3a[^14] Jahresentschädigung für Personal- und Sachausgaben
 
-Die Ratsmitglieder erhalten eine Jahresentschädigung von 33 000 Franken[^14] als Beitrag zur Deckung der Personal- und Sachausgaben, die der Erfüllung ihres parlamentarischen Mandates dienen.
+Die Ratsmitglieder erhalten eine Jahresentschädigung von 33 000 Franken[^15] als Beitrag zur Deckung der Personal- und Sachausgaben, die der Erfüllung ihres parlamentarischen Mandates dienen.
 
 ###### Art. 4 Mahlzeiten- und Übernachtungsentschädigung
 
 Die Ratsmitglieder erhalten eine Mahlzeiten- und eine Übernachtungsentschädigung.
 
-###### Art. 5[^15] Reiseentschädigung
+###### Art. 5[^16] Reiseentschädigung
 
 Die Ratsmitglieder werden für Reisekosten, die im Rahmen der parlamentarischen Tätigkeit im In- und Ausland entstehen, entschädigt.
 
@@ -58,11 +58,11 @@ Die Ratsmitglieder werden für Reisekosten, die im Rahmen der parlamentarischen 
 
 Die Ratsmitglieder, die weit von Bern entfernt wohnen und lange Reisezeiten benötigen, erhalten eine Distanzentschädigung.
 
-###### Art. 6a[^16] Familienzulage
+###### Art. 6a[^17] Familienzulage
 
-Die Ratsmitglieder erhalten im gleichen Umfang Familienzulagen wie das Personal der allgemeinen Bundesverwaltung gemäss Bundespersonalgesetz vom 24. März 2000[^17]. Familienzulagen, die das Ratsmitglied oder der andere Elternteil aus einer anderen Tätigkeit erhalten, werden angerechnet. Die Verwaltungsdelegation der Bundesversammlung kann mit der Familienausgleichskasse der Eidgenössischen Ausgleichskasse eine Anschlussvereinbarung gemäss Familienzulagengesetz vom 24. März 2006[^18] abschliessen.
+Die Ratsmitglieder erhalten im gleichen Umfang Familienzulagen wie das Personal der allgemeinen Bundesverwaltung gemäss Bundespersonalgesetz vom 24. März 2000[^18]. Familienzulagen, die das Ratsmitglied oder der andere Elternteil aus einer anderen Tätigkeit erhalten, werden angerechnet. Die Verwaltungsdelegation der Bundesversammlung kann mit der Familienausgleichskasse der Eidgenössischen Ausgleichskasse eine Anschlussvereinbarung gemäss Familienzulagengesetz vom 24. März 2006[^19] abschliessen.
 
-###### Art. 7[^19] Vorsorge
+###### Art. 7[^20] Vorsorge
 
 <sup>1</sup> Die Ratsmitglieder erhalten bis zum vollendeten 65. Altersjahr einen Beitrag an die Vorsorge für Alter, Invalidität und Tod.
 
@@ -70,7 +70,7 @@ Die Ratsmitglieder erhalten im gleichen Umfang Familienzulagen wie das Personal 
 
 Der Bund entrichtet die Vorsorgeentschädigung:
 
-- a. an eine vom Ratsmitglied bezeichnete Vorsorgeeinrichtung im Sinne des Bundesgesetzes vom 25. Juni 1982[^20] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge; oder
+- a. an eine vom Ratsmitglied bezeichnete Vorsorgeeinrichtung im Sinne des Bundesgesetzes vom 25. Juni 1982[^21] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge; oder
 - b. an eine Einrichtung der gebundenen Selbstvorsorge.
 
 <sup>3</sup> Kann die Vorsorgeentschädigung eines Ratsmitgliedes nicht oder nicht vollständig in eine Einrichtung nach Absatz 2 eingebracht werden, so wird der entsprechende Teil der Vorsorgeentschädigung auf ein vom Parlament bezeichnetes Vorsorgewerk bei einer nicht registrierten Vorsorgeeinrichtung überwiesen.
@@ -79,13 +79,13 @@ Der Bund entrichtet die Vorsorgeentschädigung:
 
 <sup>5</sup> Die Verordnung der Bundesversammlung regelt die Einzelheiten.
 
-###### Art. 8[^21] Kranken- und Unfallversicherung
+###### Art. 8[^22] Kranken- und Unfallversicherung
 
 <sup>1</sup> Die Versicherung gegen Krankheit und Unfall während der parlamentarischen Tätigkeit in der Schweiz ist Sache des Ratsmitgliedes.
 
-<sup>2</sup> Bei Erkrankungen und Unfällen, die ein Ratsmitglied in amtlicher Funktion im Ausland erleidet, werden die Kosten vom Bund übernommen, soweit sie nicht von der persönlichen Kranken- und Unfallversicherung des Ratsmitgliedes getragen werden. Die Verordnung der Bundesversammlung vom 18. März 1988[^22] zum Parlamentsressourcengesetz regelt die Einzelheiten.
+<sup>2</sup> Bei Erkrankungen und Unfällen, die ein Ratsmitglied in amtlicher Funktion im Ausland erleidet, werden die Kosten vom Bund übernommen, soweit sie nicht von der persönlichen Kranken- und Unfallversicherung des Ratsmitgliedes getragen werden. Die Verordnung der Bundesversammlung vom 18. März 1988[^23] zum Parlamentsressourcengesetz regelt die Einzelheiten.
 
-###### Art. 8a[^23] Überbrückungshilfe
+###### Art. 8a[^24] Überbrückungshilfe
 
 <sup>1</sup>
 
@@ -108,7 +108,7 @@ Ein Ratsmitglied kann eine Überbrückungshilfe geltend machen, wenn es:
 
 <sup>1</sup> Die Ratsmitglieder erhalten eine Sonderentschädigung, wenn sie im Auftrag des Ratspräsidenten, des Büros oder einer Kommission eine Sonderaufgabe erfüllen (Untersuchung von Einzelfragen, Prüfung umfangreicher Akten usw.).
 
-<sup>2</sup> Über die Gewährung dieser Sonderentschädigung und über deren Höhe entscheidet die Verwaltungsdelegation der Bundesversammlung.[^24]
+<sup>2</sup> Über die Gewährung dieser Sonderentschädigung und über deren Höhe entscheidet die Verwaltungsdelegation der Bundesversammlung.[^25]
 
 ###### Art. 11 Zulage für Ratspräsidenten und Vizepräsidenten
 
@@ -122,7 +122,7 @@ Die Fraktionen erhalten einen jährlichen Beitrag zur Deckung der Kosten ihrer S
 
 Für Repräsentationsauslagen der Räte, der Ratspräsidenten und der Kommissionen, für die Wahrung der Beziehungen zu den ausländischen Parlamenten, für die Tätigkeit in internationalen parlamentarischen Organisationen und für den Beizug von Experten und Auskunftspersonen werden die erforderlichen Kredite auf dem Weg des Voranschlages eingeräumt.
 
-###### Art. 14[^25] Ausführung des Gesetzes
+###### Art. 14[^26] Ausführung des Gesetzes
 
 <sup>1</sup> Die Ausführung dieses Gesetzes wird durch eine Verordnung der Bundesversammlung geregelt.
 
@@ -132,11 +132,9 @@ Für Repräsentationsauslagen der Räte, der Ratspräsidenten und der Kommission
 
 ###### Art. 15 Aufhebung des bisherigen Rechts
 
-Das Bundesgesetz vom 17. März 1972[^26] über die Bezüge der Mitglieder der eidgenössischen Räte und der Bundesbeschluss vom 28. Juni 1972[^27] zum Taggeldergesetz werden aufgehoben.
+Das Bundesgesetz vom 17. März 1972[^27] über die Bezüge der Mitglieder der eidgenössischen Räte und der Bundesbeschluss vom 28. Juni 1972[^28] zum Taggeldergesetz werden aufgehoben.
 
-###### Art. 15a[^28] Übergangsbestimmung zu Artikel 2
-
-In den Jahren 2004 bis und mit 2007 erhalten die Ratsmitglieder aus Spargründen für die Vorbereitung der Ratsarbeit ein um 3000 Franken reduziertes Jahreseinkommen.
+###### Art. 15a[^29]
 
 ###### Art. 16 Referendum und Inkrafttreten
 
@@ -144,9 +142,9 @@ In den Jahren 2004 bis und mit 2007 erhalten die Ratsmitglieder aus Spargründen
 
 <sup>2</sup> Es tritt am 1. Juli 1988 in Kraft.
 
-# Übergangsbestimmung der Änderung vom 13. Dezember 2002[^29]
+# Übergangsbestimmung der Änderung vom 13. Dezember 2002[^30]
 
-Ratsmitglieder, die gemäss Artikel 7[^30] des Parlamentsressourcengesetzes vom 18. März 1988 in der Fassung vom 4. Oktober 1996[^31] Anspruch auf einen Beitrag an ihre private Vorsorge haben, erhalten diesen Beitrag nach Inkrafttreten dieser Gesetzesänderung weiter bis zum Ende ihrer ununterbrochenen parlamentarischen Tätigkeit, auch wenn sie das 65. Altersjahr vollendet haben. Diese Beträge sind als Einkommen zu versteuern.
+Ratsmitglieder, die gemäss Artikel 7[^31] des Parlamentsressourcengesetzes vom 18. März 1988 in der Fassung vom 4. Oktober 1996[^32] Anspruch auf einen Beitrag an ihre private Vorsorge haben, erhalten diesen Beitrag nach Inkrafttreten dieser Gesetzesänderung weiter bis zum Ende ihrer ununterbrochenen parlamentarischen Tätigkeit, auch wenn sie das 65. Altersjahr vollendet haben. Diese Beträge sind als Einkommen zu versteuern.
 
 [^1]: Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3629; BBl 2002 4001 4006).
 [^2]: [BS 1 3]. Diesen Bestimmungen entspricht Art. 164 Abs. 1 Bst. g der Bundesverfassung vom 18. April 1999 (SR 101).
@@ -159,23 +157,24 @@ Ratsmitglieder, die gemäss Artikel 7[^30] des Parlamentsressourcengesetzes vom 
 [^9]: Taggeld gemäss Ziff. I Bst. b der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
 [^10]: Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3661; BBl 2002 7082 7102).
 [^11]: SR 822.11
-[^12]: Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3661; BBl 2002 7082 7102).
-[^13]: Eingefügt durch Ziff. I des BG vom 21. Juni 2002 (AS 2002 3629; BBl 2002 4001 4006). Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3459; BBl 2008 2267).
-[^14]: Jahresentschädigung gemäss Ziff. I Bst. c der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
-[^15]: Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3629; BBl 2002 4001 4006).
-[^16]: Eingefügt durch Ziff. I des BG vom 13. Dez. 2002 (AS 2003 3661; BBl 2002 7082 7102). Fassung gemäss Ziff. II des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
-[^17]: SR 172.220.1
-[^18]: SR 836.2
-[^19]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 711; BBl 2004 1485 1497).
-[^20]: SR 831.40
-[^21]: Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3661; BBl 2002 7082 7102).
-[^22]: SR 171.211
-[^23]: Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3661; BBl 2002 7082 7102).
-[^24]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3459; BBl 2008 2267).
-[^25]: Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3629; BBl 2002 4001 4006).
-[^26]: [AS 1972 1488, 1981 1602, 1983 1940]
-[^27]: [AS 1972 1492, 1983 1442 1940 Ziff. II]
-[^28]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2003, in Kraft bis 31. Dez. 2007 (AS 2003 5007; BBl 2003 5615).
-[^29]: AS 2003 3661; BBl 2002 7082 7102
-[^30]: Diese Bestimmung hat heute eine neue Fassung.
-[^31]: AS 1997 539; BBl 1996 III 129 140
+[^12]: SR 834.1
+[^13]: Eingefügt durch Ziff. I des BG vom 13. Dez. 2002 (AS 2003 3661; BBl 2002 7082 7102). Fassung gemäss Ziff. III 1 des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301 433).
+[^14]: Eingefügt durch Ziff. I des BG vom 21. Juni 2002 (AS 2002 3629; BBl 2002 4001 4006). Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3459; BBl 2008 2267).
+[^15]: Jahresentschädigung gemäss Ziff. I Bst. c der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
+[^16]: Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3629; BBl 2002 4001 4006).
+[^17]: Eingefügt durch Ziff. I des BG vom 13. Dez. 2002 (AS 2003 3661; BBl 2002 7082 7102). Fassung gemäss Ziff. II des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
+[^18]: SR 172.220.1
+[^19]: SR 836.2
+[^20]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 711; BBl 2004 1485 1497).
+[^21]: SR 831.40
+[^22]: Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3661; BBl 2002 7082 7102).
+[^23]: SR 171.211
+[^24]: Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3661; BBl 2002 7082 7102).
+[^25]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3459; BBl 2008 2267).
+[^26]: Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3629; BBl 2002 4001 4006).
+[^27]: [AS 1972 1488, 1981 1602, 1983 1940]
+[^28]: [AS 1972 1492, 1983 1442 1940 Ziff. II]
+[^29]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2003, in Kraft bis 31. Dez. 2007 (AS 2003 5007; BBl 2003 5615).
+[^30]: AS 2003 3661; BBl 2002 7082 7102
+[^31]: Diese Bestimmung hat heute eine neue Fassung.
+[^32]: AS 1997 539; BBl 1996 III 129 140
