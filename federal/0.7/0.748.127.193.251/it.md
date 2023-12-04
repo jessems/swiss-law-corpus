@@ -4,8 +4,8 @@ sr: "0.748.127.193.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/431"
 title: "Accordo del 7 dicembre 2017 tra la Confederazione Svizzera e gli Emirati Arabi Uniti concernente il traffico aereo di linea fra i rispettivi territori e oltre (con all.)"
 lang: "it"
-version: "2023-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20230720/it/xml/fedlex-data-admin-ch-eli-cc-2018-431-20230720-it-xml-3.xml"
+version: "2023-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20231205/it/xml/fedlex-data-admin-ch-eli-cc-2018-431-20231205-it-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Applicato provvisoriamente dal 7 dicembre 2017
 
 Entrato in vigore il 20 luglio 2023[^1]
 
-(Stato 20 luglio 2023)
+(Stato 5 dicembre 2023)
 
 La Confederazione Svizzera<br>e<br>gli Emirati Arabi Uniti<br>(di seguito «Parti»);
 
@@ -195,6 +195,10 @@ Le autorità aeronautiche di una Parte trasmettono alle autorità aeronautiche d
 
 <sup>2.</sup> Se una Parte impone limitazioni concernenti il trasferimento delle eccedenze di introiti delle imprese designate dell’altra Parte, quest’ultima è autorizzata a imporre limitazioni reciproche alle imprese designate dalla prima Parte.
 
+###### Art. 13<sup>bis</sup>[^7] Servizi intermodali
+
+Le imprese designate di ciascuna Parte sono autorizzate a impiegare, in connessione con i servizi aerei internazionali, qualsiasi servizio di trasporto terrestre da o verso qualsiasi punto situato nel territorio delle Parti o in Paesi terzi, conformemente al presente Accordo e al suo Allegato. L’impresa designata può scegliere di effettuare essa stessa il trasporto terrestre oppure di farlo eseguire in base ad accordi, inclusi gli accordi di ripartizione di codici («code sharing»), stipulati con altri trasportatori terrestri, in conformità con la pertinente legislazione nazionale sul trasporto terrestre. Tale servizio intermodale può essere offerto a un prezzo unico come servizio continuo, comprensivo di tutto il trasporto combinato aria-terra, a condizione che i passeggeri e gli speditori di merci siano informati dei fornitori del servizio in questione.
+
 ###### Art. 14 Personale
 
 Nel rispetto delle regole e dei regolamenti in materia di entrata, soggiorno e occupazione, le imprese designate di una Parte hanno il diritto di trasferire e mantenere sul territorio dell’altra Parte impiegati e altri collaboratori amministrativi, tecnici e operativi, responsabili delle attività dei servizi aerei.
@@ -237,9 +241,9 @@ Ciascuna Parte può, in ogni momento, notificare per scritto all’altra Parte l
 
 ###### Art. 21 Data dell’entrata in vigore dell’Accordo
 
-Il presente Accordo sarà applicato provvisoriamente dal giorno della sua firma e abrogherà l’Accordo del 13 marzo 1989[^7] tra la Confederazione Svizzera e gli Emirati Arabi Uniti concernente i servizi aerei regolari tra e oltre i loro territori. Esso entra in vigore appena le Parti si sono notificate l’un l’altra l’adempimento delle loro formalità costituzionali concernenti la conclusione e l’entrata in vigore degli accordi internazionali.
+Il presente Accordo sarà applicato provvisoriamente dal giorno della sua firma e abrogherà l’Accordo del 13 marzo 1989[^8] tra la Confederazione Svizzera e gli Emirati Arabi Uniti concernente i servizi aerei regolari tra e oltre i loro territori. Esso entra in vigore appena le Parti si sono notificate l’un l’altra l’adempimento delle loro formalità costituzionali concernenti la conclusione e l’entrata in vigore degli accordi internazionali.
 
-Con l’entrata in vigore del presente Accordo è abrogato l’Accordo tra le due Parti del 13 marzo 1989[^8] concernente i servizi aerei regolari tra e oltre i loro territori.
+Con l’entrata in vigore del presente Accordo è abrogato l’Accordo tra le due Parti del 13 marzo 1989[^9] concernente i servizi aerei regolari tra e oltre i loro territori.
 
 *In fede di che,*i sottoscritti, debitamente incaricati dai rispettivi Governi, hanno firmato il presente Accordo.
 
@@ -290,5 +294,6 @@ Note:
 [^4]: RS 0.748.710.2
 [^5]: RS 0.748.710.3
 [^6]: RS 0.748.710.31
-[^7]: RS 0.748.127.193.25
-[^8]: RU 1993 1526
+[^7]: Introdotto dall’art. 1 del Prot. del 5 dic. 2023, applicato provvisoriamente dal 5 dic. 2023 (RU 2025 241)
+[^8]: RS 0.748.127.193.25
+[^9]: RU 1993 1526

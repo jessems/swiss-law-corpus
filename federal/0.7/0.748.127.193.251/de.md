@@ -4,8 +4,8 @@ sr: "0.748.127.193.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/431"
 title: "Abkommen vom 7. Dezember 2017 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten über den Luftlinienverkehr zwischen ihren Gebieten und darüber hinaus (mit Anhang)"
 lang: "de"
-version: "2023-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20230720/de/xml/fedlex-data-admin-ch-eli-cc-2018-431-20230720-de-xml-3.xml"
+version: "2023-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20231205/de/xml/fedlex-data-admin-ch-eli-cc-2018-431-20231205-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Provisorisch angewendet ab 7. Dezember 2017
 
 In Kraft getreten am 20. Juli 2023[^1]
 
-(Stand am 20. Juli 2023)
+(Stand am 5. Dezember 2023)
 
 Die Schweizerische Eidgenossenschaft <br>und <br>die Vereinigten Arabischen Emirate <br>(nachstehend die «Vertragsparteien»):
 
@@ -195,6 +195,10 @@ Die Luftfahrtbehörden einer Vertragspartei übermitteln den Luftfahrtbehörden 
 
 <sup>2.</sup> Wenn eine Vertragspartei für die Überweisung von Einnahmenüberschüssen der bezeichneten Luftverkehrsunternehmen der anderen Vertragspartei Beschränkungen auferlegt, ist letztere umgekehrt berechtigt, den von der ersten Vertragspartei bezeichneten Luftverkehrsunternehmen entsprechende Beschränkungen aufzuerlegen.
 
+###### Art. 13<sup>bis</sup>[^7] Intermodale Beförderung
+
+Die bezeichneten Luftverkehrsunternehmen jeder Vertragspartei dürfen in Verbindung mit internationalen Luftverkehrslinien jedes Landverkehrsmittel zur Beförderung von und nach jedem Punkt im Gebiet der Vertragsparteien oder in Drittstaaten gemäss diesem Abkommen und seinem Anhang benutzen. Das bezeichnete Luftverkehrsunternehmen kann wählen, ob es den Landverkehr selbst durchführt oder ob es ihn durch Vereinbarungen mit anderen Landverkehrsträgern, einschliesslich «Code Sharing»-Vereinbarungen, durchführen lässt, in Übereinstimmung mit der einschlägigen nationalen Gesetzgebung über Beförderung im Landverkehr. Diese intermodale Beförderung kann als durchgehender Dienst und zu einem einzigen Preis, der für die Beförderung in der Luft und auf dem Landweg gemeinsam gilt, angeboten werden, vorausgesetzt, dass Fluggäste und Versender als Anbieter der betreffenden Beförderung informiert werden.
+
 ###### Art. 14 Personal
 
 Die bezeichneten Luftverkehrsunternehmen einer Vertragspartei haben das Recht, Angestellte und anderes für die Verwaltung, den technischen und betrieblichen Ablauf der Luftverkehrstätigkeiten verantwortliches Personal in Übereinstimmung mit den Regeln und Verordnungen über die Einreise, die Niederlassung und die Beschäftigung einzubringen und aufrechtzuerhalten.
@@ -237,9 +241,9 @@ Jede Vertragspartei kann der anderen Vertragspartei jederzeit schriftlich ihren 
 
 ###### Art. 21 Datum des Inkrafttretens des Abkommens
 
-Dieses Abkommen wird vom Zeitpunkt seiner Unterzeichnung an vorläufig angewandt und suspendiert die Anwendung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten vom 13. März 1989[^7] über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus. Es tritt in Kraft, sobald sich die Vertragsparteien einander die Erfüllung ihrer verfassungsrechtlichen Vorschriften über den Abschluss und das Inkrafttreten von Staatsverträgen angezeigt haben.
+Dieses Abkommen wird vom Zeitpunkt seiner Unterzeichnung an vorläufig angewandt und suspendiert die Anwendung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten vom 13. März 1989[^8] über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus. Es tritt in Kraft, sobald sich die Vertragsparteien einander die Erfüllung ihrer verfassungsrechtlichen Vorschriften über den Abschluss und das Inkrafttreten von Staatsverträgen angezeigt haben.
 
-Mit dem Inkrafttreten dieses Abkommens wird das Abkommen zwischen den beiden Vertragsparteien vom 13. März 1989[^8] über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus aufgehoben.
+Mit dem Inkrafttreten dieses Abkommens wird das Abkommen zwischen den beiden Vertragsparteien vom 13. März 1989[^9] über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus aufgehoben.
 
 *Zu Urkund dessen* haben die durch ihre Regierungen entsprechend bevollmächtigten Unterzeichnenden dieses Abkommen unterzeichnet.
 
@@ -267,7 +271,6 @@ Anmerkungen:
 - 3. Die bezeichneten Luftverkehrsunternehmen können jede der vereinbarten Linien auf dem Gebiet der anderen Vertragspartei enden lassen.
 - 4. Die bezeichneten Luftverkehrsunternehmen können nicht erwähnte Punkte unter der Bedingung bedienen, dass zwischen diesen Punkten und dem Gebiet der anderen Vertragspartei keine Verkehrsrechte ausgeübt werden.
 - 5. Punkte im Gebiet jeder Vertragspartei können in jeder Reihenfolge bedient werden, vorausgesetzt, dass zwischen diesen Punkten keine Verkehrsrechte ausgeübt werden.
-- [tab]
 
 ## Linienplan II
 
@@ -291,5 +294,6 @@ Anmerkungen:
 [^4]: SR 0.748.710.2
 [^5]: SR 0.748.710.3
 [^6]: SR 0.748.710.31
-[^7]: SR 0.748.127.193.25
-[^8]: AS 1993 1526
+[^7]: Eingefügt durch Art. 1 des Prot. vom 5. Dez. 2023, vorläufig angewendet seit 5. Dez. 2023 (AS 2025 241).
+[^8]: SR 0.748.127.193.25
+[^9]: [AS 1993 1526]
