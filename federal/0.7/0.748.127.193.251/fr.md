@@ -4,8 +4,8 @@ sr: "0.748.127.193.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/431"
 title: "Accord du 7 décembre 2017 entre la Confédération suisse et les Émirats arabes unis relatif aux services aériens réguliers entre leurs territoires respectifs et au-delà (avec annexe)"
 lang: "fr"
-version: "2023-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20230720/fr/xml/fedlex-data-admin-ch-eli-cc-2018-431-20230720-fr-xml-3.xml"
+version: "2023-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/431/20231205/fr/xml/fedlex-data-admin-ch-eli-cc-2018-431-20231205-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Appliqué provisoirement dès le 7 décembre 2017
 
 Entré en vigueur le 20 juillet 2023[^1]
 
-(État le 20 juillet 2023)
+(État le 5 décembre 2023)
 
 La Confédération suisse <br>et <br>les Émirats arabes unis<br>(ci-après dénommées «les Parties contractantes»);
 
@@ -195,6 +195,10 @@ Les autorités aéronautiques d’une Partie contractante fournissent aux autori
 
 <sup>2.</sup> Si une Partie contractante impose des restrictions au transfert des excédents de revenus par la ou les entreprises désignées de l’autre Partie contractante, cette dernière aura le droit d’imposer à son tour des restrictions à la ou aux entreprises désignées de la première Partie contractante.
 
+###### Art. 13<sup>bis</sup>[^7] Transport intermodal
+
+Les entreprises désignées de chacune des Parties contractantes sont habilitées à utiliser, dans le cadre des services aériens internationaux, tout moyen de transport de surface vers n’importe quel point des territoires des Parties contractantes ou de pays tiers ou à partir de ces points, conformément au présent Accord et à son annexe. Les entreprises désignées peuvent choisir d’effectuer le transport de surface par leurs propres moyens ou par accord, y compris en partage de codes, avec d’autres transporteurs de surface, conformément à la législation nationale pertinente régissant le transport de surface. Ce transport intermodal peut être offert de point à point et à un prix unique pour les services aériens et le transport de surface combinés, à condition que les passagers et les expéditeurs soient informés des fournisseurs de transport impliqués.
+
 ###### Art. 14 Personnel
 
 La ou les entreprises désignées par l’une des Parties contractantes seront autorisées à affecter et à maintenir sur le territoire de l’autre Partie contractante des employés et d’autres responsables pour l’administration, les services techniques et l’exploitation de leurs services aériens, conformément aux lois et règlements de l’autre Partie contractante relatives à l’accès, au séjour et aux conditions de travail.
@@ -237,9 +241,9 @@ L’une ou l’autre Partie contractante peut à tout moment notifier par écrit
 
 ###### Art. 21 Date de l’entrée en vigueur de l’Accord
 
-Le présent Accord sera appliqué à titre provisoire à compter de la date de sa signature et suspend l’application de l’Accord entre la Confédération suisse et les Émirats arabes unis relatif à l’établissement de services aériens réguliers entre leurs territoires respectifs et au-delà[^7] conclu le 13 mars 1989. Il entre en vigueur dès que les Parties contractantes se seront notifié l’accomplissement de leurs formalités constitutionnelles qui permettent la conclusion et l’entrée en vigueur des accords internationaux.
+Le présent Accord sera appliqué à titre provisoire à compter de la date de sa signature et suspend l’application de l’Accord entre la Confédération suisse et les Émirats arabes unis relatif à l’établissement de services aériens réguliers entre leurs territoires respectifs et au-delà[^8] conclu le 13 mars 1989. Il entre en vigueur dès que les Parties contractantes se seront notifié l’accomplissement de leurs formalités constitutionnelles qui permettent la conclusion et l’entrée en vigueur des accords internationaux.
 
-En entrant en vigueur, le présent Accord remplace l’Accord entre les deux Parties contractantes relatif à l’établissement de services aériens réguliers entre leurs territoires respectifs et au-delà[^8] conclu le 13 mars 1989.
+En entrant en vigueur, le présent Accord remplace l’Accord entre les deux Parties contractantes relatif à l’établissement de services aériens réguliers entre leurs territoires respectifs et au-delà[^9] conclu le 13 mars 1989.
 
 *En foi de quoi*, les soussignés, dûment habilités à cet effet par leurs gouvernements respectifs, ont signé le présent Accord.
 
@@ -290,5 +294,6 @@ Notes:
 [^4]: RS 0.748.710.2
 [^5]: RS 0.748.710.3
 [^6]: RS 0.748.710.31
-[^7]: RS 0.748.127.193.25
-[^8]: RO 1993 1526
+[^7]: Introduit par l’art. 1 du Prot. du 5 déc. 2023, appliqué provisoirement dès le 5 déc. 2023 (RO 2025 241).
+[^8]: RS 0.748.127.193.25
+[^9]: RO 1993 1526
