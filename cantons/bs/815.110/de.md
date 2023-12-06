@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.110"
 title: "Verordnung über die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/232993/de"
+version: "2023-12-07"
+source: "https://www.lexfind.ch/tolv/240599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3254"
 format: "pdf"
 ---
@@ -16,12 +16,10 @@ Kinderbetreuung
 Verordnung über die Betreuung von Kindern in Kindertagesstätten und
 Tagesfamilien
 (Kindertagesstätten- und Tagesfamilienverordnung, KTV)
-Vom 24. August 2021 (Stand 1. Januar 2022)
+Vom 24. August 2021 (Stand 7. Dezember 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf die Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung,
-PAVO) vom 19. Oktober 1977 1), das Gesetz betreffend Tagesbetreuung von Kindern (Tagesbetreuungsgesetz, TBG) vom 8. Mai 2019 2) sowie auf das Gesetz betreffend Förder- und Hilfeleistungen für
-Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014 3), unter Verweis
-auf seine Erläuterungen Nr. P211103,
+gestützt auf die Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 1), das Gesetz betreffend Tagesbetreuung von Kindern (Tagesbetreuungsgesetz, TBG) vom 8. Mai 2019 2) sowie auf das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014 3), unter Verweis auf
+seine Erläuterungen Nr. P211103,
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -307,7 +305,7 @@ Betreuung von Kindern mit Bedarf an früher Deutschförderung
 Die Betreuung von Kindern mit Bedarf an früher Deutschförderung findet vorrangig in deutschsprachigen Kindertagesstätten mit Betreuungsbeiträgen statt.
 2
 Zweisprachige Kindertagesstätten können Kinder mit Bedarf an früher Deutschförderung betreuen,
-sofern die Einrichtung über ein Konzept für die frühe Deutschförderung verfügt und Personal mit ge nügenden Deutschkenntnissen beschäftigt.
+sofern die Einrichtung über ein Konzept für die frühe Deutschförderung verfügt und Personal mit genügenden Deutschkenntnissen beschäftigt.
 3
 Für die Betreuung von Kindern mit obligatorischer Deutschförderung gelten folgende Voraussetzungen:
 a)
@@ -381,6 +379,18 @@ Beitragsgewährung und -bemessung.
 2
 3
 
+§ 24a *
+
+Teuerungsausgleich
+
+Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden gewähren den Kindertagesstätten mit Betreuungsbeiträgen einen Teuerungsausgleich auf die in den Modellkosten hinterlegten
+Lohnkosten.
+2
+Den Kindertagesstätten mit Betreuungsbeiträgen wird zu Jahresbeginn mitgeteilt, ob ein Teuerungsausgleich gewährt wird.
+3
+Der Teuerungsausgleich wird monatlich gemäss effektiver Belegung der Kindertagestätte mit Betreuungsbeiträgen zusammen mit den Betreuungsbeiträgen ausbezahlt.
+1
+
 4. Tagesfamilien mit Betreuungsbeiträgen und Tagesfamilienorganisationen mit
 Leistungsvereinbarung
 § 25
@@ -418,6 +428,12 @@ Verzeichnis der Minderjährigen
 Kindertagesstätten und Tagesfamilienorganisationen führen das nach Art. 17 PAVO verlangte Verzeichnis der Minderjährigen.
 1
 
+5
+
+815.110
+
+Kinderbetreuung
+
 § 28
 
 Aufsichtsbesuche
@@ -428,12 +444,6 @@ mindestens einmal jährlich ein Aufsichtsbesuch durchgeführt wird.
 Der Fachstelle Tagesbetreuung sind auf Verlangen Zutritt zu den Räumlichkeiten zu gewähren, die
 erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.
 1
-
-5
-
-815.110
-
-Kinderbetreuung
 
 § 29
 
@@ -490,10 +500,16 @@ Es erlässt Richtlinien über die weiteren Kriterien und die Modalitäten der Be
 
 Gebührenerhebung
 
-Gibt eine Kindertagesstätte zu schwerwiegenden Beanstandungen Anlass und sind deswegen wieder holt ausserordentliche Kontrollen vorzunehmen, kann pro durchgeführter Kontrolle für den entstandenen Aufwand eine Gebühr bis zu Fr. 1'000 erhoben werden.
+Gibt eine Kindertagesstätte zu schwerwiegenden Beanstandungen Anlass und sind deswegen wiederholt ausserordentliche Kontrollen vorzunehmen, kann pro durchgeführter Kontrolle für den entstandenen Aufwand eine Gebühr bis zu Fr. 1'000 erhoben werden.
 2
 Für nicht rechtzeitig bezahlte Gebühren und Auslagen können Mahngebühren erhoben werden. Allfällige Mahngebühren richten sich nach § 14b der Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972.
 1
+
+6
+
+815.110
+
+Kinderbetreuung
 
 § 34
 
@@ -502,12 +518,6 @@ Sanktionen
 Wer Pflichten, die sich aus dieser Verordnung und aus darauf gestützten behördlichen Anordnungen
 ergeben, verletzt, wird vom Erziehungsdepartement mit einer Busse bis Fr. 1'000 belegt.
 1
-
-6
-
-815.110
-
-Kinderbetreuung
 
 8. Rechtsmittel
 § 35
@@ -555,8 +565,115 @@ Tagesbetreuungsbetrieb in der Übergangszeit gemäss Abs. 3 ein, können die Rü
 Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden regeln die Rückzahlungsmodalitäten.
 1
 
+§ 38 *
+
+Rückwirkende Auszahlung des Teuerungsausgleichs
+
+Der Teuerungsausgleich nach § 24a für das Jahr 2023 wird den Kindertagesstätten mit Betreuungs beiträgen rückwirkend ausbezahlt.
+1
+
+7
+
+Kinderbetreuung
+
+815.110
+
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2022 in Kraft. Auf den gleichen Zeitpunkt
 wird die Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsverordnung, TBV) vom 25. November 2008 aufgehoben.
 
-7
+8
+
+815.110
+
+Kinderbetreuung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+24.08.2021
+
+01.01.2022
+
+Erlass
+
+Erstfassung
+
+KB 28.08.2021
+
+28.11.2023
+
+07.12.2023
+
+§ 24a
+
+eingefügt
+
+KB 02.12.2023
+
+28.11.2023
+
+07.12.2023
+
+§ 38
+
+eingefügt
+
+KB 02.12.2023
+
+9
+
+815.110
+
+Kinderbetreuung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+24.08.2021
+
+01.01.2022
+
+Erstfassung
+
+KB 28.08.2021
+
+§ 24a
+
+28.11.2023
+
+07.12.2023
+
+eingefügt
+
+KB 02.12.2023
+
+§ 38
+
+28.11.2023
+
+07.12.2023
+
+eingefügt
+
+KB 02.12.2023
+
+10
