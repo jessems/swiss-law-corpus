@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.110"
 title: "Verordnung über die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.110/versions/6074/show_as_json"
+version: "2023-12-07"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.110/versions/6075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3254"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Betreuung von Kindern in Kindertagesstätten und Tagesfamil
 
 (Kindertagesstätten- und Tagesfamilienverordnung, KTV)
 
-Vom 24. August 2021 (Stand 1. Januar 2022)
+Vom 24. August 2021 (Stand 7. Dezember 2023)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -211,6 +211,14 @@ beschliesst:
 
 <sup>3</sup> Das Erziehungsdepartement erlässt Richtlinien über die weiteren Kriterien und die Modalitäten der Beitragsgewährung und -bemessung.
 
+###### § 24a \* Teuerungsausgleich
+
+<sup>1</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden gewähren den Kindertagesstätten mit Betreuungsbeiträgen einen Teuerungsausgleich auf die in den Modellkosten hinterlegten Lohnkosten.
+
+<sup>2</sup> Den Kindertagesstätten mit Betreuungsbeiträgen wird zu Jahresbeginn mitgeteilt, ob ein Teuerungsausgleich gewährt wird.
+
+<sup>3</sup> Der Teuerungsausgleich wird monatlich gemäss effektiver Belegung der Kindertagestätte mit Betreuungsbeiträgen zusammen mit den Betreuungsbeiträgen ausbezahlt.
+
 # 4. Tagesfamilien mit Betreuungsbeiträgen und Tagesfamilienorganisationen mit Leistungsvereinbarung
 
 ###### § 25 Anforderungen an Tagesfamilien mit Betreuungsbeiträgen
@@ -314,6 +322,10 @@ beschliesst:
 
 <sup>6</sup> Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden regeln die Rückzahlungsmodalitäten.
 
+###### § 38 \* Rückwirkende Auszahlung des Teuerungsausgleichs
+
+<sup>1</sup> Der Teuerungsausgleich nach § 24a für das Jahr 2023 wird den Kindertagesstätten mit Betreuungsbeiträgen rückwirkend ausbezahlt.
+
 *Schlussbestimmung*
 
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2022 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsverordnung, TBV) vom 25. November 2008 aufgehoben.
@@ -325,12 +337,16 @@ KB 28.08.2021
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 24.08.2021 | 01.01.2022 | Erlass | Erstfassung | KB 28.08.2021 |
+| 28.11.2023 | 07.12.2023 | § 24a | eingefügt | KB 02.12.2023 |
+| 28.11.2023 | 07.12.2023 | § 38 | eingefügt | KB 02.12.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.08.2021 | 01.01.2022 | Erstfassung | KB 28.08.2021 |
+| § 24a | 28.11.2023 | 07.12.2023 | eingefügt | KB 02.12.2023 |
+| § 38 | 28.11.2023 | 07.12.2023 | eingefügt | KB 02.12.2023 |
 
 [^1]: SR 211.222.338
 [^2]: SG 815.100
