@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.223"
 title: "Reglement über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern"
 lang: "de"
-version: "2021-12-04"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.223/versions/2279/show_as_json"
+version: "2023-12-08"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.223/versions/2506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20231"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern
 
-Vom 22. Dezember 2010 (Stand 4. Dezember 2021)
+Vom 22. Dezember 2010 (Stand 8. Dezember 2023)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -61,12 +61,20 @@ verfügt:
 
 ###### § 4 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Amt für Grundbuch und Geoinformation (AGG) \*
 
-<sup>1</sup> Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Amt für Grundbuch und Geoinformation (AGG) keine Ausrüstungsgegenstände oder Arbeitskleider zur Verfügung gestellt. \*
+<sup>1</sup> Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Amt für Grundbuch und Geoinformation (AGG) Sicherheitsausrüstung und Arbeitskleider zur Verfügung gestellt. Die abgegebenen Ausrüstungsgegenstände dienen dem Schutz der Gesundheit, der Arbeitssicherheit in den Tätigkeitsbereichen sowie der Erkennbarkeit als kantonale Mitarbeitende bei Feldeinsätzen. \*
 
-<sup>2</sup> Für die Arbeitskleider und -schuhe sowie für die für die Feldarbeit benötigten Sicherheitsausrüstungsgegenstände, welche die Mitarbeitenden mit regelmässiger Feldarbeit auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – werden diesen – je nach Umfang der durchschnittlich geleisteten Feldarbeit – monatlich folgende Pauschalentschädigungen ausgerichtet:
+<sup>2</sup> Die Sicherheitsausrüstung richtet sich nach den Empfehlungen der SUVA und umfasst Sicherheitsweste und Helm. Sie wird allen Mitarbeitenden abgegeben, die diese für ihre Tätigkeit tragen müssen. \*
 
-- a) Fr. 50.– bei monatlich bis 120 Stunden Feldarbeit;
-- b) Fr. 80.– bei monatlich ab 121 Stunden Feldarbeit.
+- a) \* …
+- b) \* …
+
+<sup>3</sup> Die Arbeitskleidung umfasst eine Regenjacke, Oberteile und feldtaugliche Hosen in Signalfarben. Die abgegebenen Mengen decken den normalen Bedarf beim üblichen Feldeinsatz und werden von der Leitung der Abteilung Vermessung bestimmt. \*
+
+<sup>4</sup> Die Mitarbeitenden reinigen die abgegebene Sicherheitsausrüstung und Arbeitskleider selbst. Für die Reinigung wird keine Entschädigung entrichtet. \*
+
+<sup>5</sup> Der Ersatz der abgegebenen Sicherheitsausrüstung und Arbeitskleider richtet sich nach dem üblichen Bedarf. Bei übermässiger Abnützung oder vorsätzlich verursachten Schäden haben die Mitarbeitenden für den Ersatz aufzukommen. \*
+
+<sup>6</sup> Für die Arbeitsschuhe und weitere Kleidung, welche die Mitarbeitenden mit regelmässiger Feldarbeit auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen - um ihre Arbeit verrichten zu können - wird diesen monatlich eine Pauschalentschädigung in der Höhe von Fr. 20.– ausgerichtet. \*
 
 ###### § 5 Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Kantonalen Sozialamt \*
 
@@ -86,13 +94,9 @@ verfügt:
 
 <sup>1</sup> Die Mitarbeitenden der Direktion des Innern, denen Sicherheitsausrüstung und Arbeitskleider gemäss diesem Reglement abgegeben wird oder die Sicherheitsausrüstung und Arbeitskleider selbst anschaffen müssen und dafür gemäss diesem Reglement entschädigt werden, sind verpflichtet Sicherheitsausrüstung und Arbeitskleider bei der Ausführung der Arbeit zu benutzen, diese stets funktionstüchtig zu halten und bei defekten Gegenständen sofort für die Reparatur oder den Ersatz zu sorgen.
 
-###### § 7 Aufhebung bisherigen Rechts
+###### § 7 \* …
 
-<sup>1</sup> Die Richtlinien des Kantonsforstamtes zur Entschädigung von Bekleidung, Schuhwerk und Schutzmittel vom September 2010 sowie das Reglement der Direktion des Innern über die Kleiderentschädigung im Bereich der Kantonsarchäologie vom 1. Juli 1997 werden aufgehoben.
-
-###### § 8 Inkrafttreten
-
-<sup>1</sup> Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+###### § 8 \* …
 
 GS 30, 845
 
@@ -123,6 +127,16 @@ GS 30, 845
 | 23.11.2021 | 04.12.2021 | § 5 Abs. 4 | aufgehoben | GS 2021/062 |
 | 23.11.2021 | 04.12.2021 | § 5 Abs. 5 | aufgehoben | GS 2021/062 |
 | 23.11.2021 | 04.12.2021 | § 5 Abs. 6 | aufgehoben | GS 2021/062 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 1 | geändert | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 2 | geändert | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 2, a) | aufgehoben | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 2, b) | aufgehoben | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 3 | eingefügt | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 4 | eingefügt | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 5 | eingefügt | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 6 | eingefügt | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 7 | aufgehoben | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 8 | aufgehoben | GS 2023/073 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -144,6 +158,14 @@ GS 30, 845
 | § 3 Abs. 10 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
 | § 4 | 02.10.2018 | 01.01.2019 | Titel geändert | GS 2018/060 |
 | § 4 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 4 Abs. 1 | 06.12.2023 | 08.12.2023 | geändert | GS 2023/073 |
+| § 4 Abs. 2 | 06.12.2023 | 08.12.2023 | geändert | GS 2023/073 |
+| § 4 Abs. 2, a) | 06.12.2023 | 08.12.2023 | aufgehoben | GS 2023/073 |
+| § 4 Abs. 2, b) | 06.12.2023 | 08.12.2023 | aufgehoben | GS 2023/073 |
+| § 4 Abs. 3 | 06.12.2023 | 08.12.2023 | eingefügt | GS 2023/073 |
+| § 4 Abs. 4 | 06.12.2023 | 08.12.2023 | eingefügt | GS 2023/073 |
+| § 4 Abs. 5 | 06.12.2023 | 08.12.2023 | eingefügt | GS 2023/073 |
+| § 4 Abs. 6 | 06.12.2023 | 08.12.2023 | eingefügt | GS 2023/073 |
 | § 5 | 23.11.2021 | 04.12.2021 | Titel geändert | GS 2021/062 |
 | § 5 Abs. 1 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
 | § 5 Abs. 2 | 23.11.2021 | 04.12.2021 | aufgehoben | GS 2021/062 |
@@ -151,6 +173,8 @@ GS 30, 845
 | § 5 Abs. 4 | 23.11.2021 | 04.12.2021 | aufgehoben | GS 2021/062 |
 | § 5 Abs. 5 | 23.11.2021 | 04.12.2021 | aufgehoben | GS 2021/062 |
 | § 5 Abs. 6 | 23.11.2021 | 04.12.2021 | aufgehoben | GS 2021/062 |
+| § 7 | 06.12.2023 | 08.12.2023 | aufgehoben | GS 2023/073 |
+| § 8 | 06.12.2023 | 08.12.2023 | aufgehoben | GS 2023/073 |
 
 [^1]: BGS 154.221
 [^2]: Gemäss der aktuellen SUVA-Richtlinie
