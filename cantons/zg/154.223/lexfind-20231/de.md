@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.223"
 title: "Reglement über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern"
 lang: "de"
-version: "2021-12-04"
-source: "https://www.lexfind.ch/tolv/211044/de"
+version: "2023-12-08"
+source: "https://www.lexfind.ch/tolv/243701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20231"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Abgabe und Entschädigung von Arbeitskleidern
 und Sicherheitsausrüstung in der Direktion des Innern
-Vom 22. Dezember 2010 (Stand 4. Dezember 2021)
+Vom 22. Dezember 2010 (Stand 8. Dezember 2023)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf § 9 der Verordnung über besondere Entschädigung (Entschädigungsverordnung) vom 10. August 20101),
@@ -53,8 +53,7 @@ GS 30, 845
 
 Für die Arbeitskleider und -schuhe sowie für weitere in Abs. 1 nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleider, welche die
 Mitarbeitenden mit regelmässiger Feldarbeit auf eigene Kosten anschaffen,
-reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um
-ihre Arbeit verrichten zu können – werden diesen – je nach Umfang der
+reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – werden diesen – je nach Umfang der
 durchschnittlich geleisteten Feldarbeit – monatlich folgende Pauschalentschädigungen ausgerichtet: *
 a) Fr. 40.– bei monatlich bis 70 Stunden Feldarbeit;
 b) Fr. 60.– bei monatlich 71 bis 120 Stunden Feldarbeit;
@@ -96,7 +95,7 @@ oder der Lehrmeister stellen den von ihr oder ihm unterzeichneten Lieferschein z
 Wild zu. *
 7
 Für die Arbeitskleider und -schuhe sowie für weitere Ausrüstungsgegenstände und Arbeitskleider, welche Forstwarte, Waldarbeitende und Forstwart-Lernende ab dem zweiten Lehrjahr auf eigene Kosten anschaffen müssen, um ihre Arbeit verrichten zu können, wird diesen – ausgehend von einem Arbeitspensum von 100 % – jährlich 100 % der Bekleidungs- und
-Schutzmittelpauschale1) ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. *
+Schutzmittelpauschale2) ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. *
 8
 Für die Arbeitskleider und -schuhe sowie für weitere Ausrüstungsgegenstände, welche Försterinnen und Förster auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre
 Arbeit verrichten zu können, wird diesen – ausgehend von einem Arbeitspensum von 100 % – jährlich eine Pauschale von Fr. 1'100.– ausgerichtet.
@@ -113,7 +112,7 @@ für Wald und Wild zu tragen. Diese ist bei Bedarf zu ersetzen. Die Kosten
 werden im Rahmen der Pauschalentschädigung von den Mitarbeitenden
 übernommen. *
 
-1)
+2)
 
 Gemäss der aktuellen SUVA-Richtlinie
 
@@ -127,14 +126,33 @@ Arbeitskleidern im Amt für Grundbuch und Geoinformation
 (AGG) *
 1
 Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Amt für
-Grundbuch und Geoinformation (AGG) keine Ausrüstungsgegenstände oder
-Arbeitskleider zur Verfügung gestellt. *
+Grundbuch und Geoinformation (AGG) Sicherheitsausrüstung und Arbeitskleider zur Verfügung gestellt. Die abgegebenen Ausrüstungsgegenstände
+dienen dem Schutz der Gesundheit, der Arbeitssicherheit in den Tätigkeitsbereichen sowie der Erkennbarkeit als kantonale Mitarbeitende bei Feldeinsätzen. *
 2
-Für die Arbeitskleider und -schuhe sowie für die für die Feldarbeit benötigten Sicherheitsausrüstungsgegenstände, welche die Mitarbeitenden mit
-regelmässiger Feldarbeit auf eigene Kosten anschaffen, reinigen, pflegen
-und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – werden diesen – je nach Umfang der durchschnittlich geleisteten Feldarbeit – monatlich folgende Pauschalentschädigungen ausgerichtet:
-a) Fr. 50.– bei monatlich bis 120 Stunden Feldarbeit;
-b) Fr. 80.– bei monatlich ab 121 Stunden Feldarbeit.
+Die Sicherheitsausrüstung richtet sich nach den Empfehlungen der SUVA
+und umfasst Sicherheitsweste und Helm. Sie wird allen Mitarbeitenden abgegeben, die diese für ihre Tätigkeit tragen müssen. *
+a) * …
+b) * …
+3
+Die Arbeitskleidung umfasst eine Regenjacke, Oberteile und feldtaugliche
+Hosen in Signalfarben. Die abgegebenen Mengen decken den normalen Bedarf beim üblichen Feldeinsatz und werden von der Leitung der Abteilung
+Vermessung bestimmt. *
+4
+Die Mitarbeitenden reinigen die abgegebene Sicherheitsausrüstung und
+Arbeitskleider selbst. Für die Reinigung wird keine Entschädigung entrichtet. *
+5
+Der Ersatz der abgegebenen Sicherheitsausrüstung und Arbeitskleider
+richtet sich nach dem üblichen Bedarf. Bei übermässiger Abnützung oder
+vorsätzlich verursachten Schäden haben die Mitarbeitenden für den Ersatz
+aufzukommen. *
+6
+Für die Arbeitsschuhe und weitere Kleidung, welche die Mitarbeitenden
+mit regelmässiger Feldarbeit auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen - um ihre Arbeit verrichten zu können - wird diesen monatlich eine Pauschalentschädigung in
+der Höhe von Fr. 20.– ausgerichtet. *
+
+4
+
+154.223
 § 5
 
 Entschädigung von Sicherheitsausrüstung und Arbeitskleidern
@@ -154,10 +172,6 @@ Pauschalentschädigung entsprechend zu kürzen. *
 …*
 6
 …*
-
-4
-
-154.223
 § 6
 
 Pflicht zur Benutzung der Sicherheitsausrüstung und der
@@ -167,17 +181,13 @@ Die Mitarbeitenden der Direktion des Innern, denen Sicherheitsausrüstung
 und Arbeitskleider gemäss diesem Reglement abgegeben wird oder die Sicherheitsausrüstung und Arbeitskleider selbst anschaffen müssen und dafür
 gemäss diesem Reglement entschädigt werden, sind verpflichtet Sicherheitsausrüstung und Arbeitskleider bei der Ausführung der Arbeit zu benutzen, diese stets funktionstüchtig zu halten und bei defekten Gegenständen
 sofort für die Reparatur oder den Ersatz zu sorgen.
-§ 7
-Aufhebung bisherigen Rechts
-1
-Die Richtlinien des Kantonsforstamtes zur Entschädigung von Bekleidung,
-Schuhwerk und Schutzmittel vom September 2010 sowie das Reglement
-der Direktion des Innern über die Kleiderentschädigung im Bereich der
-Kantonsarchäologie vom 1. Juli 1997 werden aufgehoben.
-§ 8
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+§ 7*
+
+…
+
+§ 8*
+
+…
 
 5
 
@@ -208,6 +218,16 @@ Beschluss
 23.11.2021
 23.11.2021
 23.11.2021
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
 
 6
 
@@ -235,6 +255,16 @@ Inkrafttreten
 04.12.2021
 04.12.2021
 04.12.2021
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
 
 Element
 Erlass
@@ -260,6 +290,16 @@ Erlass
 § 5 Abs. 4
 § 5 Abs. 5
 § 5 Abs. 6
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 2, a)
+§ 4 Abs. 2, b)
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 5
+§ 4 Abs. 6
+§7
+§8
 
 Änderung
 Erstfassung
@@ -283,6 +323,16 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 
@@ -310,6 +360,16 @@ GS 2021/062
 GS 2021/062
 GS 2021/062
 GS 2021/062
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
 
 154.223
 
@@ -331,6 +391,14 @@ Erlass
 § 3 Abs. 10
 §4
 § 4 Abs. 1
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 2, a)
+§ 4 Abs. 2, b)
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 5
+§ 4 Abs. 6
 §5
 § 5 Abs. 1
 § 5 Abs. 2
@@ -338,6 +406,8 @@ Erlass
 § 5 Abs. 4
 § 5 Abs. 5
 § 5 Abs. 6
+§7
+§8
 
 Beschluss
 22.12.2010
@@ -356,6 +426,14 @@ Beschluss
 23.11.2021
 02.10.2018
 02.10.2018
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
 23.11.2021
 23.11.2021
 23.11.2021
@@ -363,6 +441,8 @@ Beschluss
 23.11.2021
 23.11.2021
 23.11.2021
+06.12.2023
+06.12.2023
 
 Inkrafttreten
 01.01.2011
@@ -381,6 +461,14 @@ Inkrafttreten
 04.12.2021
 01.01.2019
 01.01.2019
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
 04.12.2021
 04.12.2021
 04.12.2021
@@ -388,6 +476,8 @@ Inkrafttreten
 04.12.2021
 04.12.2021
 04.12.2021
+08.12.2023
+08.12.2023
 
 Änderung
 Erstfassung
@@ -406,8 +496,18 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -431,6 +531,14 @@ GS 2021/062
 GS 2021/062
 GS 2018/060
 GS 2018/060
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
 GS 2021/062
 GS 2021/062
 GS 2021/062
@@ -438,5 +546,7 @@ GS 2021/062
 GS 2021/062
 GS 2021/062
 GS 2021/062
+GS 2023/073
+GS 2023/073
 
 7
