@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231765/fr"
+version: "2023-12-09"
+source: "https://www.lexfind.ch/tolv/239416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31401"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 9 décembre 2023
 
 Loi sur les droits d’enregistrement
 (LDE)
@@ -32,24 +32,19 @@ Objet des droits
 
 Art. 1
 Définition
-1
-Les droits d’enregistrement sont un impôt qui frappe toute pièce, constatation, déclaration, condamnation,
+1 Les droits d’enregistrement sont un impôt qui frappe toute pièce, constatation, déclaration, condamnation,
 convention, transmission, cession et en général toute opération ayant un caractère civil ou judiciaire,
 dénommées dans la présente loi : « actes et opérations », soumises soit obligatoirement soit facultativement à
 la formalité de l’enregistrement; ils sont perçus par l’administration de l’enregistrement et des droits de
 succession du canton de Genève (ci-après : administration de l’enregistrement).(61)
-2
-L’enregistrement consiste à analyser et à mentionner dans un registre spécial tous actes et opérations soumis
+2 L’enregistrement consiste à analyser et à mentionner dans un registre spécial tous actes et opérations soumis
 à cette formalité.
-3
-Au sens de la présente loi, l’expression « enregistré » ne vise que les opérations effectuées par
+3 Au sens de la présente loi, l’expression « enregistré » ne vise que les opérations effectuées par
 l’administration mentionnée ci-dessus.
 Art. 1A(48) Partenaires enregistrés
-1
-Dans la présente loi, les partenaires enregistrés au sens de la loi fédérale sur le partenariat ont le même statut
+1 Dans la présente loi, les partenaires enregistrés au sens de la loi fédérale sur le partenariat ont le même statut
 que des conjoints.
-2
-Les dispositions de la présente loi relatives aux régimes matrimoniaux, à leurs aménagements contractuels
+2 Les dispositions de la présente loi relatives aux régimes matrimoniaux, à leurs aménagements contractuels
 et à leur liquidation sont applicables par analogie au régime des biens des partenaires enregistrés.
 Art. 2
 Caractère de l’enregistrement
@@ -80,7 +75,7 @@ Source SILGENEVE PUBLIC, 1
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 j) les reprises de biens visées à l’article 57 ainsi que les souscriptions d’actions de sociétés anonymes et de
 parts de sociétés à responsabilité limitée;
-k) les contrats d’entreprise mentionnés à l’article 83, alinéa 2, et autres contrats analogues;(5)
+k) les contrats d’entreprise mentionnés à l’article 83, alinéa 2, et autres contrats analogues; (5)
 l) les actes et opérations mentionnés dans un acte civil, un compromis ou un jugement arbitral, ou dont il est
 fait état dans une opération présentée à l’enregistrement, à la condition qu’ils n’aient pas été auparavant
 enregistrés ou ne soient pas exempts de cette formalité;(5)
@@ -90,12 +85,10 @@ si les actes et les opérations dont il est fait état ont été effectués hors
 n’en résulte une double imposition contraire au droit fédéral.(5)
 Art. 4
 Enregistrement facultatif
-1
-Peuvent être enregistrés tous les actes et opérations auxquels les parties veulent assurer date certaine; dans
+1 Peuvent être enregistrés tous les actes et opérations auxquels les parties veulent assurer date certaine; dans
 ce cas, les droits prévus par la présente loi sont exigibles, même s’il s’agit d’actes et d’opérations énumérés à
 l’article 6.
-2
-Les dispositions des lettres 1 et m de l’article 3 sont applicables.(5)
+2 Les dispositions des lettres 1 et m de l’article 3 sont applicables. (5)
 Art. 5
 Actes enregistrés gratuitement
 Sont soumis gratuitement à l’enregistrement :
@@ -125,11 +118,11 @@ suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012;(60
 i) les extraits ou attestations délivrés par l’office du registre foncier(63);
 j) les actes et pièces administratifs faits à l’occasion de l’établissement du registre foncier fédéral et de la
 révision du cadastre;
-k) les actes dressés par l’office du registre foncier(63) en vue de la suppression des anciens droits d’étage,
+k) les actes dressés par l’office du registre foncier (63) en vue de la suppression des anciens droits d’étage,
 ainsi que ceux destinés à adapter ces anciens droits d’étage aux dispositions du chapitre 3 du titre XIX du
 code civil;
 l) les actes et opérations prévus par la loi sur les améliorations foncières, du 5 juin 1987, à l’exception des
-ventes, échanges, donations, partages et emprunts hypothécaires;(18)
+ventes, échanges, donations, partages et emprunts hypothécaires; (18)
 m) les actes de reconnaissance d’enfant naturel autres que ceux établis par acte notarié;
 n) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un
 huissier ou par voie postale;(55)
@@ -150,7 +143,7 @@ t) les actes, écrits et pièces portant partage sous seing privé de biens excl
 successions ouvertes dans le canton de Genève, lorsque l'actif net successoral est inférieur à
 50 000 francs et à la condition que cet actif soit dévolu aux héritiers mentionnés aux articles 6A et 17 de
 la loi sur les droits de succession, du 26 novembre 1960;(43)
-u) les donations faites aux institutions visées à l’article 28;(50)
+u) les donations faites aux institutions visées à l’article 28, alinéa 1; (67)
 v) les donations de biens mobiliers dont il est fait état à l’article 29, alinéa 5;
 w) les autres actes et opérations spécialement exemptés par des dispositions légales.
 
@@ -160,82 +153,64 @@ Assiette des droits
 
 Art. 7
 Principe
-1
-Les droits d’enregistrement sont fixes, proportionnels ou progressifs.
+1 Les droits d’enregistrement sont fixes, proportionnels ou progressifs.
 Droit fixe
-2
-Le droit fixe est celui dont la quotité est invariable et dont le montant se détermine uniquement d’après la
+2 Le droit fixe est celui dont la quotité est invariable et dont le montant se détermine uniquement d’après la
 nature de l’acte.
 Droit proportionnel
-3
-Le droit proportionnel est celui dont la quotité est variable et dont le montant se détermine en proportion des
+3 Le droit proportionnel est celui dont la quotité est variable et dont le montant se détermine en proportion des
 sommes et valeurs qui font l’objet des actes et opérations.
 Droit progressif
-4
-Le droit progressif est celui dont la quotité se détermine en fonction des sommes et valeurs et dont le taux
+4 Le droit progressif est celui dont la quotité se détermine en fonction des sommes et valeurs et dont le taux
 croît selon les tranches imposables.
 Art. 8
 Nature de l’acte
-1
-Est déterminante pour la fixation des droits, la nature réelle des actes et opérations ainsi que celle des
+1 Est déterminante pour la fixation des droits, la nature réelle des actes et opérations ainsi que celle des
 stipulations qui y sont contenues.
 Dispositions indépendantes
-2
-Lorsque dans un acte ou une opération quelconque, il existe plusieurs dispositions indépendantes ou ne
+2 Lorsque dans un acte ou une opération quelconque, il existe plusieurs dispositions indépendantes ou ne
 découlant pas nécessairement les unes des autres, chacune d’elles, selon sa nature, est soumise au droit fixé
 par la présente loi.
 Confirmation d’actes
-3
-Tout acte ou opération qui ne contient que l’exécution ou la confirmation d’actes ou opérations antérieurement
+3 Tout acte ou opération qui ne contient que l’exécution ou la confirmation d’actes ou opérations antérieurement
 enregistrés, ne supporte qu’un droit fixe de 2 francs.
 Actes refaits
-4
-Il en est de même des actes refaits entre les mêmes parties, à la condition qu’aucun changement ne soit
+4 Il en est de même des actes refaits entre les mêmes parties, à la condition qu’aucun changement ne soit
 apporté ni à la nature des conventions, ni aux biens qui en font l’objet, ni aux valeurs stipulées.
 Intérêts distincts des parties
-5
-Le droit fixe est dû autant de fois qu’il y a de personnes ayant un intérêt distinct qui paraissent dans un acte,
+5 Le droit fixe est dû autant de fois qu’il y a de personnes ayant un intérêt distinct qui paraissent dans un acte,
 sauf si elles agissent en qualité de cohéritiers, de coassociés, de copropriétaires, de colocataires ou de
 codébiteurs.
 Justification en cas de réduction ou d’exonération
-6
-Il appartient à celui qui prétend bénéficier d’une réduction ou d’une exonération de droits de fournir toutes
+6 Il appartient à celui qui prétend bénéficier d’une réduction ou d’une exonération de droits de fournir toutes
 justifications nécessaires et d’en faire état dans l’acte soumis à l’enregistrement.
 Déclaration obligatoire
-7
-Cette déclaration est également obligatoire en cas de nouvelle donation.(14)
+7 Cette déclaration est également obligatoire en cas de nouvelle donation. (14)
 Mode de calcul
-8
-La perception des droits proportionnels et progressifs suit les sommes et valeurs de 10 en 10 francs
+8 La perception des droits proportionnels et progressifs suit les sommes et valeurs de 10 en 10 francs
 inclusivement et sans fraction, sans que, dans aucun cas, ce droit puisse être inférieur à 2 francs.
 Caractère définitif de la perception
-9
-Sous réserve des exceptions prévues par la présente loi, les droits d’enregistrement sont définitivement acquis
+9 Sous réserve des exceptions prévues par la présente loi, les droits d’enregistrement sont définitivement acquis
 à l’Etat de Genève et ne peuvent être restitués.
 Art. 8A(42) Acquisition de son logement
-1
-En cas de transfert qui a pour objet la propriété d’un immeuble destiné à servir de résidence principale à
+1 En cas de transfert qui a pour objet la propriété d’un immeuble destiné à servir de résidence principale à
 l’acquéreur, les droits d’enregistrement sur l’acte de vente sont réduits de 15 000 francs pour les opérations
 n’excédant pas 1 million de francs. Ces montants sont indexés annuellement à l’indice genevois de la
 construction.
 Source SILGENEVE PUBLIC, 3
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-2
+2 Les droits d’enregistrement sur les actes hypothécaires, y compris les centimes additionnels, sont réduits de
 
-Les droits d’enregistrement sur les actes hypothécaires, y compris les centimes additionnels, sont réduits de
 moitié pour les opérations n’excédant pas 1 million de francs au sens de l’alinéa 1.
-3
-Le bénéficiaire de la réduction doit, dans tous les cas, 2 ans au maximum après l’enregistrement de l’acte
+3 Le bénéficiaire de la réduction doit, dans tous les cas, 2 ans au maximum après l’enregistrement de l’acte
 d’acquisition, remettre à l’administration la preuve de l’affectation de l’immeuble à sa résidence principale. Il
 doit, en outre, dès ce moment, occuper ce dernier, conformément à l’alinéa 1, durant une période continue de
 3 ans. A défaut, le solde non perçu des droits est immédiatement exigible. Fait exception le cas du décès du
 bénéficiaire.
-4
-En cas d’aliénation de l’immeuble, le débiteur des droits au sens de l’article 161, alinéa 1, est responsable du
+4 En cas d’aliénation de l’immeuble, le débiteur des droits au sens de l’article 161, alinéa 1, est responsable du
 paiement de la reprise des droits.
-5
-Le Conseil d’Etat fixe dans un règlement les modalités permettant la vérification de l’occupation de l’immeuble
+5 Le Conseil d’Etat fixe dans un règlement les modalités permettant la vérification de l’occupation de l’immeuble
 par son propriétaire et, le cas échéant, le recouvrement de la reprise des droits.
 
 Titre III
@@ -244,57 +219,46 @@ Estimation
 
 Art. 9
 Principe
-1
-Les droits proportionnels et progressifs sont calculés sur les sommes et valeurs indiquées dans les actes et
+1 Les droits proportionnels et progressifs sont calculés sur les sommes et valeurs indiquées dans les actes et
 opérations soumis à l’enregistrement.
 Déclaration estimative
-2
-Si les sommes et valeurs n’y sont pas déterminées, les parties doivent suppléer à cette lacune, par une
+2 Si les sommes et valeurs n’y sont pas déterminées, les parties doivent suppléer à cette lacune, par une
 déclaration estimative signée ou par toute autre pièce justificative certifiée conforme, déposée en même temps
 que l’acte ou la déclaration d’opération.
 Art. 10
 
 Expertise
 Principe
-1
-Si le capital, la valeur ou le prix énoncé dans tout acte ou opération, soumis aux droits proportionnels ou
+1 Si le capital, la valeur ou le prix énoncé dans tout acte ou opération, soumis aux droits proportionnels ou
 progressifs, paraît inférieur au prix réel ou à la valeur vénale, le directeur de l’administration de
 l’enregistrement(61) peut, dans le délai d’un an à compter du jour de l’enregistrement de l’acte ou de la déclaration
 d’opération, ordonner une estimation par expert.
 Procédure amiable
-2
-Le directeur de l’administration de l’enregistrement(61) peut convenir avec le débiteur des droits ou son
+2 Le directeur de l’administration de l’enregistrement (61) peut convenir avec le débiteur des droits ou son
 mandataire que l’estimation doit être faite par un ou des experts désignés d’un commun accord.
 Procédure judiciaire
-3
-Si, dans les 10 jours qui suivent la proposition du directeur de l’administration de l’enregistrement(61) de
+3 Si, dans les 10 jours qui suivent la proposition du directeur de l’administration de l’enregistrement (61) de
 procéder à une expertise amiable, le débiteur ou son mandataire n'accepte pas cette procédure, le directeur de
 l’administration de l’enregistrement(61) peut faire procéder à une expertise judiciaire; dans ce cas, le président
 du Tribunal civil nomme 1 ou 3 experts, sur requête du directeur de l’administration de l’enregistrement(61);
-toutefois, si les parties y consentent, il n'est désigné qu'un seul expert.(55)
-4
-Le président du tribunal, après avoir convoqué les parties dans les 10 jours, sans frais, par lettre
+toutefois, si les parties y consentent, il n'est désigné qu'un seul expert. (55)
+4 Le président du tribunal, après avoir convoqué les parties dans les 10 jours, sans frais, par lettre
 recommandée, et les avoir entendues si elles se présentent, décide souverainement du choix des experts.
-5
-Le président du tribunal établit la mission d’expertise et la communique aux experts avec l’indication du délai
+5 Le président du tribunal établit la mission d’expertise et la communique aux experts avec l’indication du délai
 fixé pour le dépôt du rapport; les experts ne procèdent que parties entendues ou dûment appelées.
 Rapport d’expertise
-6
-Le rapport est remis par les experts en 2 exemplaires à l’administration de l’enregistrement(61); il énonce l’avis
+6 Le rapport est remis par les experts en 2 exemplaires à l’administration de l’enregistrement (61); il énonce l’avis
 motivé des experts et, en cas de diversité d’opinions, celle de chacun d’eux; il est daté et muni de la signature
 des experts.
 Communication
-7
-L’administration de l’enregistrement(61) communique sans retard au débiteur des droits ou à son mandataire un
+7 L’administration de l’enregistrement(61) communique sans retard au débiteur des droits ou à son mandataire un
 exemplaire du rapport d’expertise.
-8
-Le directeur de l’administration de l’enregistrement(61) et le débiteur des droits ou son mandataire sont liés par
+8 Le directeur de l’administration de l’enregistrement (61) et le débiteur des droits ou son mandataire sont liés par
 un avis unanime des experts ou par l’avis de la majorité d’entre eux; en l’absence d’avis unanime ou majoritaire,
 le directeur de l’administration de l’enregistrement(61) décide. Dans ce dernier cas, le débiteur des droits ou son
 mandataire peut utiliser les voies de recours prévues au titre XXIV.
 Frais et honoraires d’expertise
-9
-Les frais et honoraires résultant soit de la procédure amiable, soit de la procédure judiciaire, sont à la charge
+9 Les frais et honoraires résultant soit de la procédure amiable, soit de la procédure judiciaire, sont à la charge
 du débiteur des droits, si l’expertise donne un résultat supérieur au prix indiqué dans l’acte ou la déclaration
 d’opération; dans les autres cas, l’Etat de Genève prend à sa charge les frais et honoraires d’expertise.
 
@@ -306,78 +270,61 @@ Source SILGENEVE PUBLIC, 4
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 11
 Principe
-1
-Sous réserve des exceptions mentionnées aux articles 6, lettres u et v, 28 et 29, alinéa 5, toute disposition
+1 Sous réserve des exceptions mentionnées aux articles 6, lettres u et v, 28 et 29, alinéa 5, toute disposition
 entre vifs par laquelle une personne physique ou morale cède, sans contrepartie correspondante, à une autre
 personne physique ou morale, tout ou partie de ses biens ou de ses droits, en propriété, en nue-propriété ou
 en usufruit, est, en tant que donation, soumise obligatoirement aux droits d’enregistrement.(50)
-2
-Est également réputé donation, tout abandon de biens, de droits ou d’autres avantages semblables, ainsi que
+2 Est également réputé donation, tout abandon de biens, de droits ou d’autres avantages semblables, ainsi que
 toute remise de dette, concédés à titre gratuit.
-3
-La différence de valeur constatée dans un acte à titre onéreux entre les prestations des parties, est présumée
+3 La différence de valeur constatée dans un acte à titre onéreux entre les prestations des parties, est présumée
 donation, sauf preuve contraire.
-4
-Le transfert au conjoint survivant ou l’inscription à son nom, en propriété, en nue-propriété ou en usufruit, de
+4 Le transfert au conjoint survivant ou l’inscription à son nom, en propriété, en nue-propriété ou en usufruit, de
 droits successoraux autres que ceux que lui attribuent la dévolution légale ou les dispositions testamentaires,
 est soumis aux dispositions de la présente loi.
 Cas d’espèces
-5
-Ne constituent pas une donation :
+5 Ne constituent pas une donation :
 a) le fait par un héritier légal du prémourant des époux de différer en faveur du conjoint survivant, sans
 contrepartie, l’exercice de ses droits héréditaires dans la succession du défunt;
 b) le fait par un descendant du prémourant des époux de renoncer en faveur du conjoint survivant à ses droits
 héréditaires dans la succession du défunt, à condition que cette renonciation soit faite sans contrepartie,
 par écrit, et dans le délai de 3 mois à compter du décès du prémourant.
-6
-Les cadeaux d’usage ne sont pas considérés comme une donation au sens de la présente loi.
+6 Les cadeaux d’usage ne sont pas considérés comme une donation au sens de la présente loi.
 Art. 12
 Assujettissement obligatoire
-1
-En matière de donations de biens immobiliers sis dans le canton de Genève, les droits sont dus quel que soit
+1 En matière de donations de biens immobiliers sis dans le canton de Genève, les droits sont dus quel que soit
 le domicile du donateur.
-2
-En matière de donations de biens mobiliers, les droits ne sont exigibles que si le donateur est domicilié dans
+2 En matière de donations de biens mobiliers, les droits ne sont exigibles que si le donateur est domicilié dans
 le canton de Genève.
-3
-En matière de donations de biens mobiliers sis dans le canton de Genève, appartenant à un donateur domicilié
+3 En matière de donations de biens mobiliers sis dans le canton de Genève, appartenant à un donateur domicilié
 à l’étranger, les droits de donation sont exigibles, si une convention en la matière conclue entre la Suisse et le
 pays du domicile du donateur autorise leur assujettissement aux droits au lieu de leur situation.
 Art. 13
 Enregistrement facultatif
-1
-Est enregistrée facultativement à la demande de l’une des parties à l’acte, aux taux prévus par le présent titre,
+1 Est enregistrée facultativement à la demande de l’une des parties à l’acte, aux taux prévus par le présent titre,
 toute donation mobilière qui n’est pas soumise obligatoirement à cette formalité dans le canton de Genève, à
 condition qu’il n’en résulte pas une double imposition contraire au droit fédéral.
 Immeubles à l’étranger
-2
-Pour les donations d’immeubles situés à l’étranger, il n’est perçu qu’un droit fixe de 10 francs.
+2 Pour les donations d’immeubles situés à l’étranger, il n’est perçu qu’un droit fixe de 10 francs.
 Art. 14
 
 Estimation
 Principe
-1
-L’estimation des biens donnés s’établit d’après leur valeur au jour de la donation.
-2
-Cette estimation, sous réserve de l’expertise prévue par la présente loi, est établie :
+1 L’estimation des biens donnés s’établit d’après leur valeur au jour de la donation.
+2 Cette estimation, sous réserve de l’expertise prévue par la présente loi, est établie :
 a) par la déclaration des parties;
 b) par toutes pièces justificatives.
 Art. 15
 Meubles
-1
-Les meubles meublants, collections, objets d’art, tableaux et généralement tous objets et effets mobiliers sont
+1 Les meubles meublants, collections, objets d’art, tableaux et généralement tous objets et effets mobiliers sont
 estimés à leur valeur vénale.
 Biens agricoles
-2
-Il en est de même des cheptels, matériels et approvisionnements de ferme et de tous produits agricoles.
+2 Il en est de même des cheptels, matériels et approvisionnements de ferme et de tous produits agricoles.
 Fonds de commerce
-3
-Les fonds de commerce, les industries, les bureaux et autres établissements sont estimés en déterminant la
+3 Les fonds de commerce, les industries, les bureaux et autres établissements sont estimés en déterminant la
 valeur de l’agencement, du mobilier, du matériel, des marchandises et de tous autres éléments incorporels, tels
 que bail et clientèle, qui font partie intégrante du fonds, le tout en tenant compte des usages locaux existants.
 Titres
-4
-Les actions, obligations, parts sociales et autres titres sont estimés au cours ou à leur valeur au jour de la
+4 Les actions, obligations, parts sociales et autres titres sont estimés au cours ou à leur valeur au jour de la
 donation. En ce qui concerne les actions de sociétés anonymes immobilières, leur estimation est effectuée en
 prenant comme base la valeur vénale des biens immobiliers et autres actifs de ces sociétés, sous déduction du
 passif dont il est justifié.
@@ -385,20 +332,16 @@ Créances
 Source SILGENEVE PUBLIC, 5
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-5
+5 Les créances sont estimées au pair, à moins qu’à raison de l’insolvabilité plus ou moins complète du débiteur,
 
-Les créances sont estimées au pair, à moins qu’à raison de l’insolvabilité plus ou moins complète du débiteur,
 il n’y ait lieu de les considérer comme partiellement ou totalement perdues.
 Assurances
-6
-Les assurances sur la vie sont taxées sur leur valeur de rachat au jour de la donation.
+6 Les assurances sur la vie sont taxées sur leur valeur de rachat au jour de la donation.
 Art. 16
 Rentes viagères
-1
-Les rentes viagères, pensions et autres prestations analogues, créées à titre gratuit, sont estimées en tenant
+1 Les rentes viagères, pensions et autres prestations analogues, créées à titre gratuit, sont estimées en tenant
 compte de l’âge de la personne sur la tête de laquelle elles sont constituées.
-2
-Le capital est évalué comme suit :
+2 Le capital est évalué comme suit :
 17 fois la rente annuelle jusqu’à l’âge de 39 ans
 15 fois la rente annuelle de 40 à 44 ans
 13 fois la rente annuelle de 45 à 49 ans
@@ -410,8 +353,7 @@ Le capital est évalué comme suit :
 4 fois la rente annuelle de 75 à 79 ans
 3 fois la rente annuelle de 80 à 84 ans
 2 fois la rente annuelle à partir de 85 ans.
-3
-Les rentes et pensions temporaires ou différées créées à titre gratuit, sont estimées conformément à l’article
+3 Les rentes et pensions temporaires ou différées créées à titre gratuit, sont estimées conformément à l’article
 95, alinéa 3, sans toutefois que le capital résultant de ce calcul puisse dépasser celui qui serait obtenu par
 l’application de l’alinéa 2 du présent article pour une rente viagère immédiate.
 Art. 17(13) Immeubles
@@ -419,41 +361,33 @@ Principe
 Les immeubles et droits immobiliers sont estimés à leur valeur vénale au jour des actes et opérations soumis à
 l’enregistrement.
 Art. 17A(13) Exception
-1
-Les immeubles et droits immobiliers ruraux sont estimés à leur valeur de rendement au jour des actes et
+1 Les immeubles et droits immobiliers ruraux sont estimés à leur valeur de rendement au jour des actes et
 opérations soumis à l’enregistrement pour autant que le ou les donataires continuent à les exploiter ou à les
 faire exploiter à des fins exclusivement agricoles durant dix ans, au moins, dès l’acte de donation.
-2
-Si, dans cette période, le ou les donataires cessent partiellement ou totalement l’exploitation, sauf pour cause
+2 Si, dans cette période, le ou les donataires cessent partiellement ou totalement l’exploitation, sauf pour cause
 de décès, l’administration perçoit les droits d’enregistrement tels qu’ils auraient été dus si les immeubles et
 droits immobiliers, ainsi désaffectés de leur vocation agricole, avaient été estimés à leur valeur vénale lors de
 la donation. La reprise est calculée sur la différence entre la valeur de rendement retenue pour la perception
 des droits d’enregistrement et la valeur vénale qui doit être déclarée, pour mémoire, au jour de l’acte ou de
 l’opération.
-3
-Le Conseil d’Etat fixe le mode d’estimation de la valeur de rendement en fonction des dispositions fédérales
+3 Le Conseil d’Etat fixe le mode d’estimation de la valeur de rendement en fonction des dispositions fédérales
 en la matière.
-4
-Une mention au registre foncier est prise par l’administration lorsque la valeur de rendement est retenue pour
+4 Une mention au registre foncier est prise par l’administration lorsque la valeur de rendement est retenue pour
 la taxation.
-5
-L’estimation fiscale de l’administration des contributions publiques est communiquée, à titre indicatif, à
+5 L’estimation fiscale de l’administration des contributions publiques est communiquée, à titre indicatif, à
 l’administration de l’enregistrement(61).
 Art. 18
 
 Calcul des droits
 Principes
-1
-Les droits sur les donations entre vifs sont perçus sur la valeur des biens donnés, sous déduction de celle des
+1 Les droits sur les donations entre vifs sont perçus sur la valeur des biens donnés, sous déduction de celle des
 dettes non prescrites du donateur, mises à la charge du donataire par l’acte de donation et dûment justifiées,
 mais sans aucune distraction pour les charges et sans tenir compte des conditions de la donation. Sont
 réservées les dispositions prévues à l’article 31 concernant les donations sous condition suspensive de la survie
 du donataire.
-2
-La déduction des dettes ne peut avoir lieu que si ces dernières ont été contractées une année au moins avant
+2 La déduction des dettes ne peut avoir lieu que si ces dernières ont été contractées une année au moins avant
 la date de l’enregistrement de la donation.
-3
-Les dettes hypothécaires constituées sous forme de titres au porteur ne peuvent être déduites que si les
+3 Les dettes hypothécaires constituées sous forme de titres au porteur ne peuvent être déduites que si les
 porteurs sont indiqués par le donateur et déterminés d’une façon certaine. Sans qu’il soit dérogé aux
 dispositions de l’alinéa 2, l’administration de l’enregistrement(61) peut en outre exiger que le donateur apporte la
 preuve, par une attestation fiscale, que la créance ou les intérêts en dérivant ont été effectivement déclarés
@@ -461,29 +395,23 @@ antérieurement à la donation à l’administration fiscale du domicile du port
 Source SILGENEVE PUBLIC, 6
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-4
+4 Il n’est admis aucune déduction sur les donations d’immeubles faites par un donateur domicilié hors du canton.
 
-Il n’est admis aucune déduction sur les donations d’immeubles faites par un donateur domicilié hors du canton.
 Toutefois, les dettes hypothécaires grevant ces immeubles au moment de l’enregistrement de la donation
 depuis une année au moins, sont déduites, si le créancier est domicilié en Suisse et à la condition que la
 créance ait été effectivement déclarée antérieurement à la donation à l’administration fiscale du domicile du
 créancier ou que la créance ait été constituée par des établissements non assujettis à cette déclaration.
-5
-Pour la perception des droits, il n’est pas tenu compte de la réserve d’usufruit faite au profit du donateur.
-6
-Dans le cas où un même donateur a fait successivement plus d’une donation à la même personne, le droit sur
+5 Pour la perception des droits, il n’est pas tenu compte de la réserve d’usufruit faite au profit du donateur.
+6 Dans le cas où un même donateur a fait successivement plus d’une donation à la même personne, le droit sur
 les donations postérieures à la première est calculé en tenant compte du montant des donations antérieures,
 lesquelles doivent être rappelées dans l’acte ou la déclaration d’opération.
-7
-Pour le calcul des droits, il est tenu compte des donations assujetties à l’enregistrement depuis moins de 10
+7 Pour le calcul des droits, il est tenu compte des donations assujetties à l’enregistrement depuis moins de 10
 ans.
 Art. 19
 1re catégorie : ligne directe, époux et alliés(43)
-1
-La présente disposition est applicable pour les donations en faveur de bénéficiaires de la première catégorie
+1 La présente disposition est applicable pour les donations en faveur de bénéficiaires de la première catégorie
 qui ne sont pas exemptées de tous droits selon l'article 27A, alinéa 1.(43)
-2
-Le tarif des droits de donation pour les enfants, pour les père et mère et entre époux est fixé à :(43)
+2 Le tarif des droits de donation pour les enfants, pour les père et mère et entre époux est fixé à :(43)
 3% de
 10 001 à
 50 000 fr.
@@ -500,30 +428,23 @@ Le tarif des droits de donation pour les enfants, pour les père et mère et ent
 300 001 à
 500 000 fr.
 6% au-dessus de 500 000 fr.
-3
-Les donations faites en faveur de bénéficiaires de la présente catégorie, qui n’ont pas au moment de la
+3 Les donations faites en faveur de bénéficiaires de la présente catégorie, qui n’ont pas au moment de la
 donation la qualité d’héritiers présomptifs sont, dans tous les cas, taxés au taux de 3% sur la tranche de
 5 001 francs à 10 000 francs.(43)
-4
-Les droits prévus aux alinéas 2 et 3 ci-dessus sont applicables aux petits-enfants et aux grands-parents avec
+4 Les droits prévus aux alinéas 2 et 3 ci-dessus sont applicables aux petits-enfants et aux grands-parents avec
 une majoration de 20%.(43)
-5
-Pour les autres descendants et ascendants, les droits prévus aux alinéas 2 et 3 ci-dessus sont majorés de
+5 Pour les autres descendants et ascendants, les droits prévus aux alinéas 2 et 3 ci-dessus sont majorés de
 30%.(43)
-6
-Pour les conjoints des descendants du donateur jusqu’aux petits-enfants inclus, pour les conjoints de ses
+6 Pour les conjoints des descendants du donateur jusqu’aux petits-enfants inclus, pour les conjoints de ses
 ascendants jusqu’aux grands-parents inclus, pour ses beaux-fils et belles-filles ainsi que pour le père et la mère
 du conjoint, le droit est doublé.(43)
-7
-L’enfant adopté au sens du code civil suisse a le statut d’un enfant de l’adoptant.(43)
-8
-L’enfant d’un des époux que l’autre a adopté, ou l’enfant qu’ils ont adopté tous les deux est réputé issu de leur
+7 L’enfant adopté au sens du code civil suisse a le statut d’un enfant de l’adoptant.(43)
+8 L’enfant d’un des époux que l’autre a adopté, ou l’enfant qu’ils ont adopté tous les deux est réputé issu de leur
 mariage.(43)
 Art. 20(43)
 Art. 21
 3e catégorie : frères et soeurs
-1
-Le tarif des droits de donation entre frères et soeurs est fixé à :
+1 Le tarif des droits de donation entre frères et soeurs est fixé à :
 9% de
 5 001 à
 100 000 fr.
@@ -534,8 +455,7 @@ Le tarif des droits de donation entre frères et soeurs est fixé à :
 200 001 à
 300 000 fr.
 12% au-dessus de 300 000 fr.
-2
-Pour les conjoints des frères et soeurs du donateur et pour les frères et soeurs du conjoint du donateur, les
+2 Pour les conjoints des frères et soeurs du donateur et pour les frères et soeurs du conjoint du donateur, les
 droits sont doublés.
 4e catégorie : oncles, tantes, grands-oncles, grands-tantes, neveux, nièces, petits-neveux,
 petites-nièces
@@ -571,8 +491,7 @@ Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 
 des taux applicables aux tranches inférieures ainsi que de l'exonération de base.
 Art. 26
 Usufruit
-1
-Lorsque la donation a pour objet l’exercice d’un droit d’usufruit, son abandon ou sa cession, la valeur de cet
+1 Lorsque la donation a pour objet l’exercice d’un droit d’usufruit, son abandon ou sa cession, la valeur de cet
 usufruit se détermine, pour la perception des droits, en tenant compte de l’âge de l’usufruitier et d’après les
 normes de calcul ci-après :
 a) s’il est âgé de moins de 50 ans, sur la moitié de la valeur des biens grevés de l’usufruit;
@@ -580,77 +499,61 @@ b) s’il est âgé de 50 à 59 ans révolus, sur le tiers de la même valeur;
 c) s’il est âgé de 60 à 69 ans révolus, sur le quart de la même valeur;
 d) s’il est âgé de plus de 69 ans, sur le huitième de la même valeur.
 Nue-propriété
-2
-Lorsque la donation a pour objet la nue-propriété de biens grevés d’usufruit au profit d’un tiers, le droit est
+2 Lorsque la donation a pour objet la nue-propriété de biens grevés d’usufruit au profit d’un tiers, le droit est
 perçu sur la valeur de la pleine propriété, diminuée de la valeur de l’usufruit calculé comme indiqué ci-dessus.
 Art. 27
 Exonérations de base
-1
-Lorsque les conditions à l'exonération selon l'article 27A, alinéa 1, ne sont pas réunies, sont exemptes de tous
+1 Lorsque les conditions à l'exonération selon l'article 27A, alinéa 1, ne sont pas réunies, sont exemptes de tous
 droits :(43)
 a) les donations n'excédant pas 10 000 francs faites par le donateur aux personnes appartenant à la première
 catégorie visée à l'article 19; toutefois, les donations faites aux bénéficiaires de cette catégorie qui au
 moment de la donation n'ont pas la qualité d'héritiers présomptifs ne sont exemptes de droits que sur la
 première tranche de 5 000 francs;(43)
 b) les donations n’excédant pas 5 000 francs faites par le donateur à toute autre personne.
-2
-Pour les donations faites à tout employé de maison qui lors de la donation est ou a été au service personnel
+2 Pour les donations faites à tout employé de maison qui lors de la donation est ou a été au service personnel
 du donateur ou de son conjoint, la tranche d’exonération de base de 5 000 francs est augmentée de
 1 000 francs par année entière de ce service personnel.
-3
-Les exonérations ci-dessus ne sont applicables que dans le cas où le donateur est domicilié dans le canton
+3 Les exonérations ci-dessus ne sont applicables que dans le cas où le donateur est domicilié dans le canton
 de Genève. Dans le cas contraire, le montant, qui de ce chef n’est pas exonéré, est assujetti aux droits, sans
 exonération de base, au taux prévu pour la première tranche de la catégorie correspondante.
 Art. 27A(43) Exonération totale
-1
-Sont exemptes de tous droits les donations ultérieures à l'entrée en vigueur de la présente disposition faites
+1 Sont exemptes de tous droits les donations ultérieures à l'entrée en vigueur de la présente disposition faites
 par le donateur :
 a) à son conjoint;
 b) à ses parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de
 l'adoptant.
-2
-L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation
+2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation
 définitives au moment de la donation, le donateur était au bénéfice d'une imposition d'après la dépense au sens
 de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.(53)
 Art. 28(50) Exemptions
-1
-Sont exemptes de tous droits, les donations à des personnes morales ayant leur siège en Suisse, qui sont
+1 Sont exemptes de tous droits, les donations à des personnes morales ayant leur siège en Suisse, qui sont
 exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique,
 cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements.
-2
-Le Conseil d'Etat peut exempter partiellement ou totalement des droits les donations faites à des personnes
-morales qui ont leur siège à l'étranger, lorsqu'elles poursuivent un but de service public ou d'utilité publique.
-Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi fédérale sur le Tribunal
-fédéral, du 17 juin 2005, les décisions du Conseil d'Etat ne sont pas sujettes à recours cantonal. Le Conseil
-d’Etat présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur les réductions des
-droits d’enregistrement octroyées à des institutions à l’étranger.(53)
-3
-Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction
+2 Le Conseil d’Etat peut exempter partiellement ou totalement des droits les donations faites à des personnes
+morales qui ont leur siège à l’étranger, lorsqu’elles poursuivent un but de service public ou d’utilité publique.
+Les décisions du Conseil d’Etat peuvent faire l’objet d’un recours au Tribunal administratif de première
+instance.(67)
+3 Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction
 des droits d’enregistrement prévus au présent titre, à l'effet d'étendre la portée de l'alinéa 1 à des personnes
 morales ayant leur siège à l'étranger.(53)
 Art. 29
-
 Capital de dotation d’une fondation
+1 Le capital de dotation des fondations est soumis aux dispositions du présent titre.
+Personnes morales
 Source SILGENEVE PUBLIC, 8
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-1
+2 Les donations subséquentes faites à ces fondations ainsi que les donations faites à toute autre personne
 
-Le capital de dotation des fondations est soumis aux dispositions du présent titre.
-Personnes morales
-2
-Les donations subséquentes faites à ces fondations ainsi que les donations faites à toute autre personne
 morale sont soumises aux dispositions du présent titre.
 Fondations de famille
-3
-Pour les libéralités entre vifs consenties en faveur de fondations de famille à créer ou créées, les droits sont
+3 Pour les libéralités entre vifs consenties en faveur de fondations de famille à créer ou créées, les droits sont
 perçus tant sur le capital constitutif que sur les libéralités subséquentes, en tenant compte du degré de parenté
 existant entre le donateur et le bénéficiaire de la fondation; s'il y a plusieurs bénéficiaires, c'est le degré de
 parenté existant entre le donateur et le bénéficiaire au degré de parenté le plus éloigné qui est déterminant pour
 l'application du tarif prévu aux articles 19, 21, 22 et 23.(43)
 Institutions de prévoyance en faveur du personnel
-4
-Le capital constitutif des institutions de prévoyance en faveur du personnel, possédant la personnalité
+4 Le capital constitutif des institutions de prévoyance en faveur du personnel, possédant la personnalité
 juridique, est soumis au droit de 1%, et au minimum de 200 francs lorsque ces institutions remplissent les
 conditions suivantes :
 a) les capitaux de ces institutions doivent être affectés exclusivement à l’un ou à plusieurs des buts ci-après :
@@ -661,23 +564,18 @@ de la maladie, des accidents, du chômage ou de l’état de gêne exceptionnel,
 personnel;
 b) l’institution doit, en outre, bénéficier de l’exonération des impôts sur les biens affectés aux buts ci-dessus
 et, dans le cas où il s’agit d’une fondation, être soumise à la surveillance de l’autorité compétente.
-5
-Ne sont soumis à aucun droit les versements et donations de biens mobiliers faits postérieurement à la
+5 Ne sont soumis à aucun droit les versements et donations de biens mobiliers faits postérieurement à la
 constitution de l’institution de prévoyance.
 Exonération des centimes additionnels
-6
-Il n’est perçu aucun centime additionnel sur les droits prévus à l’alinéa 4.
+6 Il n’est perçu aucun centime additionnel sur les droits prévus à l’alinéa 4.
 Libéralités à cause de mort
-7
-Les dispositions du présent article ne sont pas applicables aux libéralités faites à cause de mort, lesquelles
+7 Les dispositions du présent article ne sont pas applicables aux libéralités faites à cause de mort, lesquelles
 restent soumises aux dispositions de la loi sur les droits de succession.
 Art. 30
 Donation lors du mariage
-1
-Toute donation faite aux futurs époux ou à l'un d'eux dans les 15 jours qui précèdent le mariage n'est soumise
+1 Toute donation faite aux futurs époux ou à l'un d'eux dans les 15 jours qui précèdent le mariage n'est soumise
 qu'au demi-droit lorsque les conditions à l'exonération selon l'article 27A, alinéa 1, ne sont pas réunies.(43)
-2
-Les parties doivent justifier de la célébration du mariage.
+2 Les parties doivent justifier de la célébration du mariage.
 Art. 31
 Donation sous condition suspensive de la survie du donataire
 L’acte contenant donation sous la condition suspensive de la survie du donataire donne ouverture lors de son
@@ -697,53 +595,46 @@ Ventes
 
 Art. 33
 Transferts de biens immobiliers
-1
-Sont soumis obligatoirement au droit de 3%, sous réserve des exceptions prévues par la présente loi, tous les
+1 Sont soumis obligatoirement au droit de 3%, sous réserve des exceptions prévues par la présente loi, tous les
 actes translatifs à titre onéreux de la propriété, de la nue-propriété ou de l’usufruit de biens immobiliers sis dans
 le canton de Genève, notamment les ventes, substitutions d’acquéreur, adjudications, apports et reprises de
 biens.
-2
-Les cessions et reprises de biens immobiliers qui ne constituent pas une donation, un échange ou un partage,
+2 Les cessions et reprises de biens immobiliers qui ne constituent pas une donation, un échange ou un partage,
 sont soumises au droit prévu pour les actes translatifs à titre onéreux de la propriété immobilière.
-3
-Le transfert de biens immobiliers résultant de la fusion ou de l’absorption de patrimoines est soumis au même
+3 Le transfert de biens immobiliers résultant de la fusion ou de l’absorption de patrimoines est soumis au même
 droit.
+Art. 34
+
+Transferts d’actions de sociétés immobilières
+
 Source SILGENEVE PUBLIC, 9
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-Art. 34
-Transferts d’actions de sociétés immobilières
 Sous réserve des exceptions mentionnées à l’article 6, lettre r, les transferts d’actions de sociétés anonymes
 immobilières sont soumis au droit de vente prévu à l’article 33, lorsqu’ils sont constatés dans des actes
 présentés obligatoirement ou facultativement à l’enregistrement.
 Art. 35
 Principes en matière d’estimation des biens immobiliers
-1
-La valeur de la propriété, de la nue-propriété et de l’usufruit de biens immobiliers est déterminée, pour les
+1 La valeur de la propriété, de la nue-propriété et de l’usufruit de biens immobiliers est déterminée, pour les
 actes visés aux articles 33 et 34, par le prix indiqué dans l’acte ou par la valeur vénale, en y ajoutant la valeur
 de toutes les charges exprimées en capital et sans aucune déduction des dettes hypothécaires et
 chirographaires.(24)
 Transfert de la nue-propriété ou de l’usufruit
-2
-Pour le transfert de la nue-propriété ou de l’usufruit de biens immobiliers, la valeur taxable ne peut être
+2 Pour le transfert de la nue-propriété ou de l’usufruit de biens immobiliers, la valeur taxable ne peut être
 inférieure à la valeur vénale de l’immeuble, diminuée, en appliquant les normes de l’article 26, de la valeur de
 l’usufruit s’il s’agit de la vente de la nue-propriété, ou de la valeur de la nue-propriété s’il s’agit du transfert de
 l’usufruit.
 Réserve d’usufruit en faveur du vendeur
-3
-Toutefois, le transfert de la propriété immobilière avec réserve d’usufruit en faveur du vendeur est taxée sans
+3 Toutefois, le transfert de la propriété immobilière avec réserve d’usufruit en faveur du vendeur est taxée sans
 déduire la valeur de cet usufruit.
 Estimation des actions des sociétés immobilières
-4
-Le transfert d’actions de sociétés anonymes immobilières est régi par les dispositions ci-dessus, en prenant
+4 Le transfert d’actions de sociétés anonymes immobilières est régi par les dispositions ci-dessus, en prenant
 pour base la valeur vénale des biens immobiliers et autres actifs de ces sociétés.
 Art. 35A(24) Exception – Immeubles ruraux
-1
-En cas de vente d’un immeuble rural, la valeur déterminante est la valeur de rendement, pour autant que
+1 En cas de vente d’un immeuble rural, la valeur déterminante est la valeur de rendement, pour autant que
 l’acquéreur continue à exploiter ou à le faire exploiter à des fins exclusivement agricoles durant dix ans, au
 moins, dès l’acte de vente.
-2
-Si, dans cette période, l’acquéreur cesse partiellement ou totalement l’exploitation, sauf pour cause de décès,
+2 Si, dans cette période, l’acquéreur cesse partiellement ou totalement l’exploitation, sauf pour cause de décès,
 l’administration perçoit les droits d’enregistrement tels qu’ils auraient été dus si l’immeuble, ainsi désaffecté de
 sa vocation agricole, avait été estimé à sa valeur vénale lors de la vente. La reprise est calculée sur la différence
 entre la valeur de rendement retenue pour la perception des droits d’enregistrement et la valeur vénale qui doit
@@ -773,34 +664,27 @@ En cas d’exercice d’un droit de préemption légal, les droits perçus sur l
 à la personne qui les a acquittés, après l’enregistrement de l’acte constatant le transfert de l’immeuble au
 bénéficiaire du droit de préemption.
 Art. 41
-
 Rescision de vente
-
+1 En cas de rescision de vente par décision judiciaire, les droits perçus sur cette vente sont restitués, si le
+jugement, qui a prononcé cette rescision, a ordonné, eu égard à la bonne foi du débiteur des droits, la restitution
+de ces derniers.
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-1
+2 Les droits sont dus sur le retour de l’immeuble au propriétaire primitif, sauf si l’autorité judiciaire a constaté,
 
-En cas de rescision de vente par décision judiciaire, les droits perçus sur cette vente sont restitués, si le
-jugement, qui a prononcé cette rescision, a ordonné, eu égard à la bonne foi du débiteur des droits, la restitution
-de ces derniers.
-2
-Les droits sont dus sur le retour de l’immeuble au propriétaire primitif, sauf si l’autorité judiciaire a constaté,
 lors de la rescision de la vente, la bonne foi du débiteur des nouveaux droits et ordonné cette restitution.
 Art. 42(50) Acquisition d’immeubles par une entité visée à l’art. 28
-1
-Les acquisitions d’immeubles faites dans un but d’utilité publique ou cultuel par les entités visées à l’article 28
+1 Les acquisitions d’immeubles faites dans un but d’utilité publique ou cultuel par les entités visées à l’article 28
 sont exemptées des droits prévus au présent titre.
-2
-L’entité bénéficiaire de l’exonération doit, dans tous les cas, deux ans au maximum après l’enregistrement de
+2 L’entité bénéficiaire de l’exonération doit, dans tous les cas, deux ans au maximum après l’enregistrement de
 l’acte d’acquisition, ou l’achèvement des travaux en cas de construction, remettre à l’administration la preuve
 de l’affectation de l’immeuble à un but d’utilité publique ou cultuel. Elle doit, en outre, dès ce moment, affecter
 l’immeuble à un but d’utilité publique ou cultuel pendant une période continue de trois ans. A défaut, le droit
 d’enregistrement est dû. Toutefois, le droit d’enregistrement demeure exonéré dans la mesure où l’entité vend
 l’immeuble avant l’expiration de la période de trois ans et affecte, dans un délai raisonnable, le produit de la
 vente à l’acquisition d’un immeuble affecté à un but d’utilité publique ou cultuel.
-3
-Le Conseil d’Etat constate, dans chaque cas, par un arrêté spécial, si l’acquisition poursuit un but d’utilité
+3 Le Conseil d’Etat constate, dans chaque cas, par un arrêté spécial, si l’acquisition poursuit un but d’utilité
 publique ou cultuel et remplit les conditions exigées.
 Art. 43(24)
 Art. 44
@@ -809,65 +693,51 @@ Les rectifications de limites de propriétés agricoles faites par voie de vente
 d’enregistrement.
 Art. 45
 Droit de superficie
-1
-Lors de la constitution ou du transfert d’un droit de superficie distinct et permanent ou d’une servitude de
+1 Lors de la constitution ou du transfert d’un droit de superficie distinct et permanent ou d’une servitude de
 superficie personnelle et cessible, d’une durée de 30 ans au moins, le droit de vente au taux de 3% prévu à
 l’article 33 est perçu sur la valeur de l’immeuble (terrain et bâtiment) sur lequel s’exerce le droit ou la servitude.
-2
-Il en est de même lors de la transformation en droit cessible d’une servitude de superficie incessible d’une
+2 Il en est de même lors de la transformation en droit cessible d’une servitude de superficie incessible d’une
 durée de 30 ans au moins.
-3
-La valeur de l’immeuble est déterminée par capitalisation au taux de 5% de la rente foncière.
-4
-En cas d’augmentation de la rente foncière, un supplément de droit est exigible sur l’augmentation de la valeur
+3 La valeur de l’immeuble est déterminée par capitalisation au taux de 5% de la rente foncière.
+4 En cas d’augmentation de la rente foncière, un supplément de droit est exigible sur l’augmentation de la valeur
 de l’immeuble. Les parties sont tenues de signaler cette modification de la rente à l’administration de
 l’enregistrement(61) dans les 10 jours à compter de son entrée en vigueur. Un bordereau est notifié au débiteur
 des droits.
 Extinction du droit de superficie
-5
-Lors du transfert au propriétaire du sol des constructions édifiées sur son fonds, le droit de vente au taux de
+5 Lors du transfert au propriétaire du sol des constructions édifiées sur son fonds, le droit de vente au taux de
 3% est perçu sur leur valeur vénale. Dans ce cas, les charges et les dettes ne sont pas déduites pour le calcul
 des droits.
 Obligations des parties
-6
-Les parties sont tenues de donner par écrit toutes les précisions nécessaires à la perception des droits.
+6 Les parties sont tenues de donner par écrit toutes les précisions nécessaires à la perception des droits.
 Art. 46
 Servitude de superficie incessible ou constituée en faveur d’un fonds dominant
-1
-Il est perçu un droit fixe de 5 francs, lors de la constitution d’une servitude de superficie personnelle et
+1 Il est perçu un droit fixe de 5 francs, lors de la constitution d’une servitude de superficie personnelle et
 incessible ou constituée en faveur d’un fonds dominant; néanmoins, si la constitution de cette servitude donne
 lieu à un prix ou à une prestation quelconque, le droit de vente prévu à l’article 33 est exigible.
-2
-Il en est de même lors de la constitution ou du transfert d’une servitude de superficie personnelle et cessible,
+2 Il en est de même lors de la constitution ou du transfert d’une servitude de superficie personnelle et cessible,
 si sa durée est inférieure à 30 ans.
 Art. 47
 Autres servitudes
-1
-La constitution de toutes les servitudes qui ne sont pas l’objet d’une disposition spéciale de la présente loi est
+1 La constitution de toutes les servitudes qui ne sont pas l’objet d’une disposition spéciale de la présente loi est
 soumise au droit de vente prévu à l’article 33, si elle donne lieu à un prix ou à toute autre prestation.
-2
-Il en est de même lors du transfert des servitudes personnelles établies en vertu des articles 780 et 781 du
+2 Il en est de même lors du transfert des servitudes personnelles établies en vertu des articles 780 et 781 du
 code civil.
-3
-Si la constitution ou le transfert de servitude ne donne pas lieu à perception d’un droit proportionnel, il est
+3 Si la constitution ou le transfert de servitude ne donne pas lieu à perception d’un droit proportionnel, il est
 perçu un droit fixe de 2 francs par propriétaire intéressé ayant un intérêt distinct.
 Constructions à titre précaire
+4 La convention par laquelle, sans constituer de droit de superficie, l’une des parties accorde à l’autre le droit
+de construire à titre précaire est soumise aux mêmes droits que ceux prévus aux alinéas précédents.
+Charges foncières
 
 Source SILGENEVE PUBLIC, 11
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-4
+5 La constitution de charges foncières est soumise au droit de 1‰ sur la valeur indiquée dans la réquisition
 
-La convention par laquelle, sans constituer de droit de superficie, l’une des parties accorde à l’autre le droit
-de construire à titre précaire est soumise aux mêmes droits que ceux prévus aux alinéas précédents.
-Charges foncières
-5
-La constitution de charges foncières est soumise au droit de 1‰ sur la valeur indiquée dans la réquisition
 d’inscription au registre foncier; toutefois, aucun droit n’est perçu si la charge foncière garantit la rente due par
 le bénéficiaire d’un droit de superficie.
 Obligations des parties
-6
-Les parties sont tenues de donner dans l’acte ou dans une annexe toutes les précisions nécessaires à la
+6 Les parties sont tenues de donner dans l’acte ou dans une annexe toutes les précisions nécessaires à la
 perception des droits.
 Art. 48(49)
 Art. 49
@@ -876,83 +746,63 @@ Il n’est perçu aucun centime additionnel sur les droits de vente de biens imm
 présent titre.
 Art. 50
 Promesses de vente et pactes d’emption
-1
-Les actes portant promesse de vente, d’achat ou d’échange, ainsi que les pactes d’emption, sont soumis au
+1 Les actes portant promesse de vente, d’achat ou d’échange, ainsi que les pactes d’emption, sont soumis au
 droit de 1‰, calculé sur la valeur vénale de l’immeuble, sans aucune déduction pour les dettes et les charges
 qui peuvent le grever.
-2
-Le même taux est applicable à la cession des droits mentionnés dans les actes visés à l’alinéa 1.
-3
-Pour les opérations visées aux alinéas 1 et 2 concernant des actions de sociétés immobilières, le droit de 1‰
+2 Le même taux est applicable à la cession des droits mentionnés dans les actes visés à l’alinéa 1.
+3 Pour les opérations visées aux alinéas 1 et 2 concernant des actions de sociétés immobilières, le droit de 1‰
 est calculé sur la valeur des actions estimées conformément à l’article 35, alinéa 4.
-4
-Il n’est perçu aucun droit sur la quittance des acomptes payés lorsqu’elle est renfermée dans les actes
+4 Il n’est perçu aucun droit sur la quittance des acomptes payés lorsqu’elle est renfermée dans les actes
 énoncés ci-dessus. La quittance mentionnée dans un acte de prorogation de délai visé dans un des actes cidessus reste soumise au droit.
 Art. 51(50) Utilité publique
 L'exemption prévue à l'article 42, alinéas 1 et 3, est applicable aux actes énoncés à l'article 50.
 Art. 52
 Transferts de biens mobiliers
-1
-Sont soumis au droit de 1% dans les limites de l’article 2, tous les actes translatifs à titre onéreux de la
+1 Sont soumis au droit de 1% dans les limites de l’article 2, tous les actes translatifs à titre onéreux de la
 propriété, de la nue-propriété ou de l’usufruit de biens mobiliers, notamment les ventes, adjudications, apports
 et reprises de biens, sous réserve des dispositions particulières du présent titre et de celles de l’article 93.
-2
-Les cessions et reprises de biens mobiliers qui ne constituent pas une donation, un échange ou un partage,
+2 Les cessions et reprises de biens mobiliers qui ne constituent pas une donation, un échange ou un partage,
 sont soumises au droit prévu pour les actes translatifs à titre onéreux de la propriété mobilière.
-3
-Toutefois, le transfert de biens mobiliers résultant d’une fusion ou de l’absorption de patrimoines n’est soumis
+3 Toutefois, le transfert de biens mobiliers résultant d’une fusion ou de l’absorption de patrimoines n’est soumis
 à aucun droit.(26)
 Art. 53
 Estimation des biens mobiliers
-1
-La valeur de la propriété, de la nue-propriété et de l’usufruit de biens mobiliers est déterminée pour les actes
+1 La valeur de la propriété, de la nue-propriété et de l’usufruit de biens mobiliers est déterminée pour les actes
 visés à l’article 52, par le prix net résultant de l’acte, en y ajoutant la valeur des prestations imposées à
 l’acquéreur, mais en déduisant seulement les dettes qui les grèvent, sauf ce qui est dit à l’article 35, alinéa 4.
 Les nantissements ne sont déduits que s’ils ont été constitués depuis plus d’une année. Les parties doivent
 fournir toutes justifications utiles à la déduction des dettes.
 Transferts de la nue-propriété ou de l’usufruit
-2
-Pour le transfert de la nue-propriété ou de l’usufruit de biens mobiliers, la valeur taxable ne peut être inférieure
+2 Pour le transfert de la nue-propriété ou de l’usufruit de biens mobiliers, la valeur taxable ne peut être inférieure
 à la valeur exprimée à l’alinéa 1, diminuée en appliquant les normes de l’article 26, de la valeur de l’usufruit, s’il
 s’agit de la vente de la nue-propriété, ou de la valeur de la nue-propriété, s’il s’agit du transfert de l’usufruit.
 Réserve d’usufruit en faveur du vendeur
-3
-Toutefois, le transfert de la propriété mobilière avec réserve d’usufruit en faveur du vendeur est taxé sans tenir
+3 Toutefois, le transfert de la propriété mobilière avec réserve d’usufruit en faveur du vendeur est taxé sans tenir
 compte de cet usufruit.
 Ventes de fonds de commerce
-4
-Les ventes et tous autres actes portant mutation de fonds de commerce, industries, bureaux et autres
+4 Les ventes et tous autres actes portant mutation de fonds de commerce, industries, bureaux et autres
 établissements sont taxés sur le prix indiqué dans l’acte. Pour la perception des droits, les parties doivent
 indiquer la valeur de l’agencement, du mobilier, du matériel, des marchandises et de tous éléments incorporels
 tels que bail, clientèle, qui font partie intégrante du fonds, le tout en tenant compte des usages locaux existants.
 Art. 54
-
 Ventes volontaires aux enchères publiques de biens mobiliers
+1 Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%.
+2 Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou
+littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du
 Source SILGENEVE PUBLIC, 12
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-1
-
-Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%.
-Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou
-littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du
 département des finances, des ressources humaines et des affaires extérieures(66), 10 jours au moins avant le
 début de la vente.
-3
-Ces droits sont perçus sur le produit brut des ventes.
-4
-Le conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires
+3 Ces droits sont perçus sur le produit brut des ventes.
+4 Le conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires
 extérieures(66) a la faculté d’exonérer les intéressés de tout ou partie des droits indiqués ci-dessus.
-5
-Le quart des droits est attribué à la commune où les ventes ont eu lieu; la répartition est faite à la fin de chaque
+5 Le quart des droits est attribué à la commune où les ventes ont eu lieu; la répartition est faite à la fin de chaque
 année.(29)
-6
-Sont exemptes des droits les ventes volontaires aux enchères publiques des produits des biens-fonds
+6 Sont exemptes des droits les ventes volontaires aux enchères publiques des produits des biens-fonds
 communaux et des récoltes sur pied, ainsi que celles que fait un particulier de son bétail ou de son matériel de
 ferme, à la condition qu’il en soit le réel propriétaire et que la vente ait lieu dans les locaux de ferme dont il est
 propriétaire ou fermier.
-2
-
 Art. 55(60) Ventes aux enchères ordonnées par autorité de justice
 Les ventes aux enchères publiques de biens mobiliers ordonnées par autorité de justice dans les cas de tutelle
 d’enfants, de curatelle et d’administration d’office sont soumises au droit de 1%.
@@ -965,39 +815,30 @@ b) la vente porte exclusivement sur les biens successoraux et sur les biens matr
 biens propres du survivant des époux;
 c) aucun partage n’a eu lieu préalablement.
 Art. 57(26) Apports et reprises de biens mobiliers
-1
-Il n’est perçu aucun droit sur les apports de biens meubles ou mises de fonds des personnes qui fondent une
+1 Il n’est perçu aucun droit sur les apports de biens meubles ou mises de fonds des personnes qui fondent une
 société simple, en nom collectif ou en commandite.
-2
-Il en est de même lors de la constitution ou de l’augmentation de capital des autres sociétés.
-3
-Il n’est perçu aucun droit proportionnel pour les reprises de biens mobiliers dont il est fait état, soit dans l’acte
+2 Il en est de même lors de la constitution ou de l’augmentation de capital des autres sociétés.
+3 Il n’est perçu aucun droit proportionnel pour les reprises de biens mobiliers dont il est fait état, soit dans l’acte
 de fondation d’une société anonyme ou d’une société à responsabilité limitée, soit dans leurs statuts ou dans
 toute autre pièce.
-4
-La libération d’actions ou de parts sociales en compensation de créance n’est soumise à aucun droit.
+4 La libération d’actions ou de parts sociales en compensation de créance n’est soumise à aucun droit.
 Art. 58
 Ventes communes de biens mobiliers et immobiliers
-1
-Lorsqu’un acte translatif de propriété, de nue-propriété ou d’usufruit comprend des meubles et des immeubles,
+1 Lorsqu’un acte translatif de propriété, de nue-propriété ou d’usufruit comprend des meubles et des immeubles,
 le droit d’enregistrement est perçu sur la totalité du prix, au taux fixé pour les immeubles, à moins qu’il ne soit
 stipulé un prix séparé pour les objets mobiliers, lesquels, dans ce cas, doivent être désignés et estimés, article
 par article, dans le contrat ou dans un état annexe.
-2
-En cas de vente aux enchères publiques, la discrimination entre biens immobiliers et mobiliers doit être faite
+2 En cas de vente aux enchères publiques, la discrimination entre biens immobiliers et mobiliers doit être faite
 par les parties. Sont applicables les tarifs prévus par le présent titre. A défaut de discrimination, le taux le plus
 élevé est appliqué.
 Art. 59
 Dispositions particulières
-1
-Il n’est perçu aucun droit particulier sur la quittance donnée par le vendeur, ni sur l’obligation contractée par
+1 Il n’est perçu aucun droit particulier sur la quittance donnée par le vendeur, ni sur l’obligation contractée par
 l’acquéreur de payer le prix à des termes fixés, lorsqu’elles font partie intégrante de l’acte de vente.
-2
-Cette disposition est aussi applicable si la créance du vendeur à concurrence du solde du prix impayé est
+2 Cette disposition est aussi applicable si la créance du vendeur à concurrence du solde du prix impayé est
 garantie par une cédule hypothécaire à son nom, non transmissible par voie d’endossement, constituée dans
 l’acte même ou par acte séparé du même jour.
-3
-S’il est constitué dans l’acte même ou par acte séparé un ou des titres au porteur ou nominatifs transmissibles
+3 S’il est constitué dans l’acte même ou par acte séparé un ou des titres au porteur ou nominatifs transmissibles
 par voie d’endossement à concurrence du solde à payer du prix de vente, les droits prévus à l’article 84 sont
 exigibles.(14)
 Art. 60
@@ -1005,21 +846,18 @@ Dation en paiement
 La dation en paiement est soumise aux droits d’enregistrement applicables au transfert des biens et des droits
 qui en font l’objet.
 Art. 61
-
 Cession à la masse
+Il n’est dû qu’un droit fixe de 5 francs sur l’acte par lequel un débiteur fait cession de tous ses biens à la masse
+de ses créanciers, en cas de faillite ou de concordat.
 Source SILGENEVE PUBLIC, 13
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-Il n’est dû qu’un droit fixe de 5 francs sur l’acte par lequel un débiteur fait cession de tous ses biens à la masse
-de ses créanciers, en cas de faillite ou de concordat.
 Art. 61A(53) Restructurations
-1
-Il n'est perçu aucun droit prévu au présent titre en cas de restructuration en franchise d’impôts au sens des
+1 Il n'est perçu aucun droit prévu au présent titre en cas de restructuration en franchise d’impôts au sens des
 articles 20, alinéa 1, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, et 24, alinéas 3
 et 3quater de la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre
 1990.
-2
-En cas de non-respect du délai de blocage prévu par les lois mentionnées à l'alinéa précédent, les droits
+2 En cas de non-respect du délai de blocage prévu par les lois mentionnées à l'alinéa précédent, les droits
 d’enregistrement sont perçus après coup. Le droit de procéder à la reprise des droits se prescrit par 5 ans à
 compter de la date du non-respect du délai de blocage.
 
@@ -1029,27 +867,23 @@ Partages
 
 Art. 62
 Principe
-1
-Sous réserve de l’exception mentionnée à l’article 6, lettre t, est soumis obligatoirement à l’enregistrement au
+1 Sous réserve de l’exception mentionnée à l’article 6, lettre t, est soumis obligatoirement à l’enregistrement au
 droit de 1‰ et au minimum de 10 francs :
 a) le partage entre héritiers de biens dépendant d’une succession, quelle que soit leur nature, y compris ceux
 qui sont soumis au rapport;
 b) le partage des biens matrimoniaux existant au moment du changement ou de la liquidation du régime
 matrimonial, que ce partage ait lieu après le décès de l’un des conjoints ou de leur vivant.
 Soultes et reprises
-2
-Dans les cas visés ci-dessus, il n’est perçu aucun droit :
+2 Dans les cas visés ci-dessus, il n’est perçu aucun droit :
 a) sur les soultes;
 b) sur la valeur nette des biens propres ou des apports et des biens réservés du conjoint survivant repris en
 nature, en cas de partage de la succession de l’un des époux;
 c) sur la valeur nette des biens propres ou des apports et des biens réservés des époux repris en nature au
-cas où, de leur vivant, il est procédé au changement ou à la liquidation de leur régime matrimonial.(19)
-3
-Si les biens propres ou les apports ou les biens réservés n’existent plus en nature, l’exemption des droits ne
-s’applique qu’aux biens acquis en remploi ou, à défaut de remploi, à la créance qui en résulte.(19)
+cas où, de leur vivant, il est procédé au changement ou à la liquidation de leur régime matrimonial. (19)
+3 Si les biens propres ou les apports ou les biens réservés n’existent plus en nature, l’exemption des droits ne
+s’applique qu’aux biens acquis en remploi ou, à défaut de remploi, à la créance qui en résulte. (19)
 Exonération de base
-4
-Est exonérée des droits prévus à l'alinéa 1 la première tranche de 50 000 francs de la valeur des biens
+4 Est exonérée des droits prévus à l'alinéa 1 la première tranche de 50 000 francs de la valeur des biens
 énumérés dans un partage sous seing privé de succession exclusivement mobilière, ouverte dans le canton de
 Genève. Le bénéfice de cette exonération, applicable une fois seulement par succession, n'est accordé que si
 les copartageants sont des ayants droit mentionnés aux articles 6A et 17 de la loi sur les droits de succession,
@@ -1063,30 +897,27 @@ tenir compte du passif successoral ou matrimonial; les biens qui font l’objet 
 admise pour la perception des droits de succession.
 Art. 63A(24) Exceptions
 Immeubles ruraux
-1
-La valeur déterminante est la valeur de rendement si les biens sont affectés à une exploitation agricole, pour
+1 La valeur déterminante est la valeur de rendement si les biens sont affectés à une exploitation agricole, pour
 autant que le bénéficiaire continue à les exploiter ou à les faire exploiter à des fins exclusivement agricoles
 durant dix ans, au moins, dès le partage successoral, le changement ou la liquidation du régime matrimonial.
-2
-Si, dans cette période, le bénéficiaire cesse partiellement ou totalement l’exploitation, sauf pour cause de
+2 Si, dans cette période, le bénéficiaire cesse partiellement ou totalement l’exploitation, sauf pour cause de
 décès, l’administration perçoit les droits d’enregistrement tels qu’ils auraient été dus si les biens, ainsi
 désaffectés de leur vocation agricole, avaient été estimés à leur valeur vénale lors du partage successoral, du
 changement ou de la liquidation du régime matrimonial. La reprise est calculée sur la différence entre la valeur
 de rendement retenue pour la perception des droits d’enregistrement et la valeur vénale qui doit être déclarée,
 pour mémoire, au jour du partage successoral, du changement ou de la liquidation du régime matrimonial.
 Actions de sociétés anonymes immobilières
-3
-Les règles prévues à l’article 11 de la loi sur les droits de succession sont applicables à l’estimation des actions
+3 Les règles prévues à l’article 11 de la loi sur les droits de succession sont applicables à l’estimation des actions
 de sociétés anonymes immobilières.
 Art. 64
-
 1er partage
-Source SILGENEVE PUBLIC, 14
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Le droit de partage n’est applicable qu’une seule fois sur les biens faisant l’objet des opérations prévues aux
 articles 62 et 63, qu’il s’agisse d’un partage total ou de partages partiels et à condition que tous les ayants droit
 participent à l’opération ou y soient représentés.
+Source SILGENEVE PUBLIC, 14
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+
 Art. 65
 Partage avec constitution de rente viagère
 Lorsque l’un des copartageants est désintéressé de ses droits au moyen d’une rente viagère ou d’une autre
@@ -1095,36 +926,30 @@ abandonné en contrepartie de la rente, sans préjudice du droit de donation, si
 donation indirecte.
 Art. 66
 Autres partages
-1
-Dans les actes de partage autres que ceux visés aux articles 62, 63 et 64, le droit de vente est perçu sur les
+1 Dans les actes de partage autres que ceux visés aux articles 62, 63 et 64, le droit de vente est perçu sur les
 soultes et retours. Il est perçu en outre le droit de partage sur le surplus de la valeur des biens, y compris sur
 les reprises du conjoint survivant, s’il s’agit de liquidation successorale. Ces dispositions s’appliquent
 notamment aux partages autres que le premier partage entre héritiers ainsi qu’à ceux intervenus entre
 colégataires ou entre codonataires.
 Acte de cession par un héritier
-2
-Les dispositions de l’alinéa 1 du présent article s’appliquent aussi à l’acte de cession par un héritier à un
+2 Les dispositions de l’alinéa 1 du présent article s’appliquent aussi à l’acte de cession par un héritier à un
 cohéritier de ses droits dans la communauté héréditaire, à moins que les conditions prévues à l’article 64 ne se
 trouvent réalisées.
 Art. 67
 Mutation en copropriété
-1
-L’acte de mutation en copropriété entre héritiers d’immeubles dépendant d’une succession n’est pas soumis
+1 L’acte de mutation en copropriété entre héritiers d’immeubles dépendant d’une succession n’est pas soumis
 au droit de partage, mais à un droit fixe de 10 francs, à condition toutefois que l’inscription au registre foncier
 soit faite conformément aux droits successoraux des héritiers.
 Mutation en propriété commune
-2
-L’acte de mutation en communauté héréditaire, en communauté prolongée ou en communauté en liquidation
+2 L’acte de mutation en communauté héréditaire, en communauté prolongée ou en communauté en liquidation
 n’est taxé qu’au même droit fixe.
 Art. 68
 Constitution d’une indivision de famille
-1
-La constitution d’une indivision de famille est soumise à un droit fixe de 10 francs, si les biens de cette
+1 La constitution d’une indivision de famille est soumise à un droit fixe de 10 francs, si les biens de cette
 indivision proviennent aux indivis d’un héritage; les autres biens apportés à l’indivision par les membres de
 celle-ci sont soumis au droit de vente.
 Dissolution d’une indivision de famille
-2
-En cas de dissolution d’une indivision de famille, le droit de partage est seul perçu, à condition que les parts
+2 En cas de dissolution d’une indivision de famille, le droit de partage est seul perçu, à condition que les parts
 attribuées aux membres de l’indivision soient conformes aux droits que ces derniers ou ceux qu’ils représentent
 avaient au moment de la création de cette indivision.
 Art. 69(43) Régime matrimonial – Modification dans l’attribution des biens
@@ -1134,57 +959,45 @@ de valeur est soumise au droit de donation à moins que l'époux ne bénéficie 
 alinéa 1.
 Art. 70
 Transfert aux associés d’une société en nom collectif ou en commandite
-1
-L’acte par lequel un immeuble inscrit depuis 5 ans au moins au nom d’une société en nom collectif ou en
+1 L’acte par lequel un immeuble inscrit depuis 5 ans au moins au nom d’une société en nom collectif ou en
 commandite est transféré au nom des associés existant lors de son acquisition par la société et dans la
 proportion de leurs droits respectifs lors de cette acquisition, est considéré comme une réquisition de mutation
 au registre foncier soumise à un droit fixe de 10 francs.
-2
-Si par l’effet de ce transfert, la proportion des droits des associés est modifiée, ou si des droits sont attribués
+2 Si par l’effet de ce transfert, la proportion des droits des associés est modifiée, ou si des droits sont attribués
 à des personnes qui n’étaient pas inscrites au registre du commerce lors de l’acquisition de l’immeuble,
 l’opération est considérée comme une vente immobilière. Le transfert au nom des héritiers en conformité de
 leurs parts héréditaires, de la part leur revenant dans la succession d’un associé décédé, n’est soumis qu’au
 même droit fixe.
-3
-Est réservée la perception du droit de partage, si des biens déterminés sont attribués aux ayants droit.
+3 Est réservée la perception du droit de partage, si des biens déterminés sont attribués aux ayants droit.
 Art. 71
 Cession de biens entre époux séparés judiciairement pour cause d’insolvabilité
-1
-Il n’est perçu qu’un droit fixe de 10 francs sur l’acte par lequel un des époux séparé judiciairement d’avec
+1 Il n’est perçu qu’un droit fixe de 10 francs sur l’acte par lequel un des époux séparé judiciairement d’avec
 l’autre pour cause d’insolvabilité, lui cède des biens en paiement et jusqu’à concurrence de ses droits.
-Source SILGENEVE PUBLIC, 15
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-2
-
-Cette disposition est applicable seulement si la cession a lieu dans l’année qui suit le jour où le jugement de
+2 Cette disposition est applicable seulement si la cession a lieu dans l’année qui suit le jour où le jugement de
 séparation de biens est devenu définitif.
 
 Titre VII
 
 Echanges
+Source SILGENEVE PUBLIC, 15
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
 Art. 72
 Principes en matière d’estimation des biens immobiliers(24)
-1
-Sont soumis obligatoirement au droit de 1½%, sous réserve des exceptions prévues par la présente loi, les
+1 Sont soumis obligatoirement au droit de 1½%, sous réserve des exceptions prévues par la présente loi, les
 échanges de biens immobiliers sis dans le canton de Genève.
-2
-Le droit est perçu sur la valeur vénale de chacun des immeubles échangés ainsi que sur la soulte ou sur la
+2 Le droit est perçu sur la valeur vénale de chacun des immeubles échangés ainsi que sur la soulte ou sur la
 différence de valeur entre eux.
-3
-Les dispositions de l’article 35 sont applicables à la détermination de la valeur des immeubles soumis au droit
+3 Les dispositions de l’article 35 sont applicables à la détermination de la valeur des immeubles soumis au droit
 d’échange.
 Art. 73(24) Exception immeubles ruraux
-1
-Les échanges de biens ruraux sont soumis au droit de 2‰ sur la valeur de rendement de chacun des biens
+1 Les échanges de biens ruraux sont soumis au droit de 2‰ sur la valeur de rendement de chacun des biens
 échangés; les soultes sont soumises au droit de 1½%.
-2
-La valeur de rendement n’est cependant déterminante qu’à la condition que chacune des parties à l’échange
+2 La valeur de rendement n’est cependant déterminante qu’à la condition que chacune des parties à l’échange
 continue à exploiter ou à faire exploiter le bien échangé à des fins exclusivement agricoles durant dix ans, au
 moins, dès l’échange.
-3
-Si, dans cette période, une des parties cesse partiellement ou totalement l’exploitation, sauf pour cause de
+3 Si, dans cette période, une des parties cesse partiellement ou totalement l’exploitation, sauf pour cause de
 décès, l’administration perçoit les droits d’enregistrement tels qu’ils auraient été dus si le bien, ainsi désaffecté
 de sa vocation agricole, avait été estimé à sa valeur vénale lors de l’échange (droit de 1½% sur la valeur vénale
 totale du bien échangé). La reprise est calculée compte tenu de ce droit et sur la différence entre la valeur de
@@ -1195,17 +1008,14 @@ Les rectifications de limites de propriétés agricoles faites par voie d’éch
 d’enregistrement.
 Art. 74
 Echanges d’utilité publique
-1
-Lors d’échanges d’immeubles entre les institutions visées à l’article 28 et des personnes privées, physiques
+1 Lors d’échanges d’immeubles entre les institutions visées à l’article 28 et des personnes privées, physiques
 ou morales, le Conseil d’Etat accorde aux dites institutions l’exonération des droits si l’opération est reconnue
 comme poursuivant un but d’utilité publique ou cultuel. Dans ce cas, les personnes privées, physiques ou
 morales, restent soumises aux droits d’échange sur l’immeuble qu’elles acquièrent ainsi que sur la soulte dont
-elles sont débitrices. Au surplus, l’article 42, alinéas 2 et 3, est applicable par analogie.(50)
-2
-Les échanges d’immeubles entre l’Etat, les communes et les institutions visées à l’article 28 sont exonérés
+elles sont débitrices. Au surplus, l’article 42, alinéas 2 et 3, est applicable par analogie. (50)
+2 Les échanges d’immeubles entre l’Etat, les communes et les institutions visées à l’article 28 sont exonérés
 des droits comme il est prévu à l’article 42.(50)
-3
-Le Conseil d’Etat constate, dans chaque cas, par un arrêté spécial, si l’échange a un but d’utilité publique et
+3 Le Conseil d’Etat constate, dans chaque cas, par un arrêté spécial, si l’échange a un but d’utilité publique et
 remplit les conditions exigées.
 Art. 75
 Immeubles dont l’un est sis hors du canton
@@ -1223,23 +1033,20 @@ Art. 78
 
 Biens mobiliers
 Taux
-1
-Les échanges de biens mobiliers sont soumis au droit de 1½% sur la totalité de la valeur des biens échangés
+1 Les échanges de biens mobiliers sont soumis au droit de 1½% sur la totalité de la valeur des biens échangés
 ainsi que sur la soulte ou sur la différence de valeur entre eux.
 Estimation
-2
-Les dispositions de l’article 53 sont applicables à la détermination de la valeur des biens mobiliers soumis au
+2 Les dispositions de l’article 53 sont applicables à la détermination de la valeur des biens mobiliers soumis au
 droit d’échange.
+
+Titre VIII
+Art. 79
+
+Baux
+Taux
 Source SILGENEVE PUBLIC, 16
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-
-Titre VIII
-
-Baux
-
-Art. 79
-Taux
 Sont soumis au droit de 2‰, les baux, sous-baux et autres conventions de location ainsi que leur prorogation.
 Art. 80
 Valeur
@@ -1251,13 +1058,10 @@ Si la durée du contrat est indéterminée, le droit est perçu sur 10 annuités
 l’expiration de cette période, le droit est à nouveau perçu pour 10 années.
 Art. 82
 Cession
-1
-La cession de ces contrats est soumise au droit de 1‰ à condition que l’acte initial ait déjà été enregistré au
+1 La cession de ces contrats est soumise au droit de 1‰ à condition que l’acte initial ait déjà été enregistré au
 taux de 2‰ et que leur durée ne soit pas prolongée, ni les prestations augmentées.
-2
-Si la valeur de la location est augmentée, le droit de 2‰ est perçu sur la différence.
-3
-Dans les 2 cas ci-dessus, le droit est perçu pour le temps restant à courir.
+2 Si la valeur de la location est augmentée, le droit de 2‰ est perçu sur la différence.
+3 Dans les 2 cas ci-dessus, le droit est perçu pour le temps restant à courir.
 
 Titre IX
 
@@ -1266,12 +1070,10 @@ Titre IX
 Contrats d’entreprise et contrats analogues
 
 Art. 83(5) Taux
-1
-Le droit d’enregistrement du contrat d’entreprise ou de tout autre contrat analogue, notamment contrat
+1 Le droit d’enregistrement du contrat d’entreprise ou de tout autre contrat analogue, notamment contrat
 d’architecte, contrat « clés en mains », est fixé au taux de 1% du prix ou de la valeur de toutes les prestations
 prévues dans le contrat.
-2
-Lorsqu’un des contrats visés à l’alinéa 1 est lié à un acte translatif à titre onéreux de la propriété d’un bienfonds sis dans le canton de Genève, de telle sorte que l’une des parties, ou un tiers étroitement lié à celle-ci,
+2 Lorsqu’un des contrats visés à l’alinéa 1 est lié à un acte translatif à titre onéreux de la propriété d’un bienfonds sis dans le canton de Genève, de telle sorte que l’une des parties, ou un tiers étroitement lié à celle-ci,
 s’oblige aux termes de ce contrat à exécuter pour l’autre partie la construction d’un immeuble sur le susdit bienfonds moyennant un prix, le droit d’enregistrement de ce contrat est fixé à 1% de la valeur des prestations
 prévues dans le contrat; toutefois, dans ce cas, le taux de 3% fixé à l’article 33 demeure applicable à la valeur
 du bien-fonds, ainsi qu’à celle de la construction éventuellement déjà effectuée à la date du transfert; le surplus
@@ -1286,45 +1088,36 @@ Il est perçu un droit de 0,65% sur le montant des sommes dues en vertu de recon
 actes emportant obligation de payer une somme et de tous engagements similaires.
 Art. 85
 Gages immobiliers
-1
-Les actes prévus à l’article 84, qui renferment la constitution d’une hypothèque ou requièrent la création d’une
+1 Les actes prévus à l’article 84, qui renferment la constitution d’une hypothèque ou requièrent la création d’une
 cédule hypothécaire ou d’une lettre de rente, même au nom du propriétaire de l’immeuble, sont soumis au
 même droit.
-2
-Le même taux est applicable à l’inscription définitive de l’hypothèque légale prévue à l’article 839 du code civil.
-3
-L’hypothèque légale du vendeur ou du copartageant n’est soumise à aucun droit.
+2 Le même taux est applicable à l’inscription définitive de l’hypothèque légale prévue à l’article 839 du code civil.
+3 L’hypothèque légale du vendeur ou du copartageant n’est soumise à aucun droit.
 Art. 86
 Titre nouvel
-1
-Lors de l’enregistrement d’un acte constituant titre nouvel, il n’est perçu qu’un droit fixe de 2 francs par acte
+1 Lors de l’enregistrement d’un acte constituant titre nouvel, il n’est perçu qu’un droit fixe de 2 francs par acte
 rappelé, déjà enregistré, et constatant la même dette.
-2
-Il en est de même si l’acte précédemment enregistré constate une créance garantie par une hypothèque légale
+2 Il en est de même si l’acte précédemment enregistré constate une créance garantie par une hypothèque légale
 du vendeur à concurrence du solde restant dû.
-3
-Le droit prévu à l’article 84 est perçu sur tout emprunt supplémentaire contracté aux termes de l’acte
+3 Le droit prévu à l’article 84 est perçu sur tout emprunt supplémentaire contracté aux termes de l’acte
 constituant titre nouvel, à l’exclusion de tout droit proportionnel sur l’inscription, la modification ou la radiation
 d’une inscription hypothécaire afférente à une créance préalablement enregistrée.
 Art. 87
 Titres fonciers
 Les titres régis par les articles 875 à 883 du code civil ne sont pas soumis au droit proportionnel
 d’enregistrement.
-Source SILGENEVE PUBLIC, 17
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-
 Art. 88
 
 Exemption
 Communes
 Les emprunts contractés par les communes du canton de Genève sont exempts des droits d’enregistrement.
+Source SILGENEVE PUBLIC, 17
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 89(50) Autres institutions
-1
-Les emprunts contractés exclusivement dans un but d’utilité publique par les institutions visées à l’article 28
+1 Les emprunts contractés exclusivement dans un but d’utilité publique par les institutions visées à l’article 28
 sont exemptés des droits d’enregistrement.
-2
-Le Conseil d'Etat constate par arrêté si les conditions sont remplies.
+2 Le Conseil d'Etat constate par arrêté si les conditions sont remplies.
 Art. 90
 Reconnaissances de biens
 Ne sont soumis qu’à un droit fixe de 5 francs :
@@ -1335,19 +1128,15 @@ d’apports et de biens réservés ou de remploi;(19)
 b) les reconnaissances faites par les parents, tuteurs d’enfants, curateurs et conseils légaux, de biens dont
 ils sont redevables en raison de leurs fonctions.(60)
 Art. 90A(59) Titres authentiques exécutoires
-1
-Sont exempts de tous droits les titres authentiques exécutoires portant sur des prestations qui découlent
+1 Sont exempts de tous droits les titres authentiques exécutoires portant sur des prestations qui découlent
 d’actes, écrits et pièces obligatoirement soumis à l’enregistrement.
-2
-Il est perçu un droit de 1‰ sur les titres authentiques exécutoires portant sur des prestations en argent qui
+2 Il est perçu un droit de 1‰ sur les titres authentiques exécutoires portant sur des prestations en argent qui
 découlent d’autres actes, écrits et pièces. Si plusieurs prestations y sont prévues dans un rapport de réciprocité
 ou de subsidiarité entre elles, le droit n’est perçu que sur la prestation du plus haut montant. Si le titre porte
 aussi sur des prestations autres qu’en argent, aucun droit n’est perçu sur celles-ci.
-3
-Sont soumis au droit fixe de 50 francs les titres authentiques exécutoires ne portant que sur des prestations
+3 Sont soumis au droit fixe de 50 francs les titres authentiques exécutoires ne portant que sur des prestations
 autres qu’en argent, quel que soit le nombre de ces prestations.
-4
-Dans le cas des alinéas 2 et 3, les conventions de base et leurs annexes éventuelles ne sont soumises ellesmêmes à aucun droit.
+4 Dans le cas des alinéas 2 et 3, les conventions de base et leurs annexes éventuelles ne sont soumises ellesmêmes à aucun droit.
 
 Titre XI
 
@@ -1365,11 +1154,9 @@ Les cessions des créances hypothécaires grevant exclusivement des immeubles si
 sont soumises au droit de 2‰.
 Art. 93
 Cessions de titres et valeurs
-1
-Les cessions à titre onéreux de fonds publics, actions, obligations, commandites, parts sociales, autres que
+1 Les cessions à titre onéreux de fonds publics, actions, obligations, commandites, parts sociales, autres que
 celles prévues à l’article 34, sont soumises au droit de 1‰.
-2
-Le droit est perçu sur le prix des cessions.
+2 Le droit est perçu sur le prix des cessions.
 Art. 94(14)
 
 Titre XII
@@ -1378,42 +1165,34 @@ Constitution de rentes et de pensions
 
 Art. 95
 Taux
-1
-Les constitutions de rentes temporaires, viagères différées ou perpétuelles et de pensions créées à titre
+1 Les constitutions de rentes temporaires, viagères différées ou perpétuelles et de pensions créées à titre
 onéreux, sont soumises au droit de 0,85% du capital aliéné, que la rente ou pension soit ou non garantie par
 une inscription de gage immobilier.
-2
-Si le capital aliéné ne consiste pas en espèces, le droit de vente, quand il est plus élevé, est perçu en lieu et
+2 Si le capital aliéné ne consiste pas en espèces, le droit de vente, quand il est plus élevé, est perçu en lieu et
 place du droit de constitution de rente.
-3
-Le droit est perçu sur la base du barème d’une des institutions d’assurances habilitées à pratiquer à Genève
+3 Le droit est perçu sur la base du barème d’une des institutions d’assurances habilitées à pratiquer à Genève
 ce genre d’opérations.
+Art. 96
+Cas d’exemption
+1 Il n’est perçu aucun droit proportionnel sur la rente ou pension constituée en paiement du prix de vente ou de
+la soulte dans les cas visés aux articles 33, 52, 66 et 72, lorsque cette rente ou pension est constituée par l’acte
+même de vente ou d’échange.
 Source SILGENEVE PUBLIC, 18
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-Art. 96
-Cas d’exemption
-1
-Il n’est perçu aucun droit proportionnel sur la rente ou pension constituée en paiement du prix de vente ou de
-la soulte dans les cas visés aux articles 33, 52, 66 et 72, lorsque cette rente ou pension est constituée par l’acte
-même de vente ou d’échange.
-2
-La conversion d’un usufruit conventionnel en rente viagère intervenue au cours d’un acte de partage ou de
+2 La conversion d’un usufruit conventionnel en rente viagère intervenue au cours d’un acte de partage ou de
+
 donation, ainsi que la conversion de l’usufruit légal du conjoint survivant en rente viagère, n’est passible d’aucun
 droit, à condition que les prestations soient équivalentes en valeur.
 Art. 97
 Dispositions diverses
-1
-Si la valeur capitalisée de la rente est inférieure ou supérieure au capital aliéné, le droit de donation est perçu
+1 Si la valeur capitalisée de la rente est inférieure ou supérieure au capital aliéné, le droit de donation est perçu
 sur la différence.
-2
-Les contrats de rentes viagères établis par une institution habilitée à pratiquer ce genre d’opérations ne sont
+2 Les contrats de rentes viagères établis par une institution habilitée à pratiquer ce genre d’opérations ne sont
 pas assujettis au droit prévu à l’article 95, s’ils sont soumis au droit fiscal fédéral.
-3
-Les pensions constituées auprès des institutions de prévoyance en faveur du personnel, visées à l’article 29,
+3 Les pensions constituées auprès des institutions de prévoyance en faveur du personnel, visées à l’article 29,
 alinéa 4, sont exemptes de droits.
-4
-Les pensions alimentaires et les rentes payées en vertu d’une obligation légale ou naturelle ou d’un jugement,
+4 Les pensions alimentaires et les rentes payées en vertu d’une obligation légale ou naturelle ou d’un jugement,
 n’excédant pas 2 400 francs par an et par ayant droit, ne sont soumises qu’à un droit fixe de 2 francs.
 Art. 98
 Rentes perpétuelles
@@ -1421,11 +1200,9 @@ Quelles que soient les énonciations de l’acte constitutif d’une rente perp�
 capital qui ne peut être inférieur à 30 fois la rente stipulée pour une année.
 Art. 99
 Contrats d’entretien viager
-1
-Les contrats d’entretien viager sont taxés sur la valeur du capital aliéné; toutefois, si la valeur capitalisée de
+1 Les contrats d’entretien viager sont taxés sur la valeur du capital aliéné; toutefois, si la valeur capitalisée de
 l’entretien viager est inférieure ou supérieure au capital aliéné, le droit de donation est perçu sur la différence.
-2
-La valeur de l’entretien viager est calculée selon les normes du droit civil (art. 521 et suivants du code des
+2 La valeur de l’entretien viager est calculée selon les normes du droit civil (art. 521 et suivants du code des
 obligations).
 
 Titre XIII
@@ -1433,8 +1210,7 @@ Titre XIII
 Cautionnements
 
 Art. 100 Tarif
-1
-Tout acte de cautionnement, même garanti par une constitution de gage immobilier, est soumis aux droits
+1 Tout acte de cautionnement, même garanti par une constitution de gage immobilier, est soumis aux droits
 fixes suivants :
 a) 2 francs pour les cautionnements d’un montant total exprimé ne dépassant pas 10 000 francs;
 b) 4 francs pour les cautionnements d’un montant total exprimé supérieur à 10 000 francs, mais ne dépassant
@@ -1444,13 +1220,10 @@ dépassant pas 50 000 francs;
 d) 20 francs pour les cautionnements d’un montant total exprimé supérieur à 50 000 francs, mais ne
 dépassant pas 100 000 francs;
 e) 50 francs pour les cautionnements d’un montant total exprimé supérieur à 100 000 francs.
-2
-En cas de pluralité de cautions garantissant dans un même acte la même dette, il est perçu en outre un droit
+2 En cas de pluralité de cautions garantissant dans un même acte la même dette, il est perçu en outre un droit
 fixe de 2 francs par caution en sus de la première.
-3
-Il n’est perçu aucun droit pour le consentement du conjoint prévu par l’article 494 du code des obligations.
-4
-Il n’est perçu aucun droit sur la remise en garantie de valeurs mobilières mentionnées dans l’acte de
+3 Il n’est perçu aucun droit pour le consentement du conjoint prévu par l’article 494 du code des obligations.
+4 Il n’est perçu aucun droit sur la remise en garantie de valeurs mobilières mentionnées dans l’acte de
 cautionnement.
 Art. 101 Cas d’exemption
 Sont exempts de l’enregistrement :
@@ -1462,28 +1235,23 @@ Titre XIV
 Délégations et reprises de dettes
 
 Art. 102 Taux
-1
-Il est perçu sur l’acte par lequel un débiteur nouveau prend à sa charge exclusive la dette du débiteur
+1 Il est perçu sur l’acte par lequel un débiteur nouveau prend à sa charge exclusive la dette du débiteur
 précédent un droit de 0,65%.(14)
 Assiette
+2 Le droit est perçu sur le montant de la dette exprimée dans l’acte.
+Reprises de dettes dans les actes translatifs de la propriété de biens immobiliers
+3 Toutefois, il n’est dû aucun droit sur les reprises de dettes résultant d’actes enregistrés contenues dans les
+actes translatifs de la propriété de biens immobiliers.
 Source SILGENEVE PUBLIC, 19
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-2
-
-Le droit est perçu sur le montant de la dette exprimée dans l’acte.
-Reprises de dettes dans les actes translatifs de la propriété de biens immobiliers
-3
-Toutefois, il n’est dû aucun droit sur les reprises de dettes résultant d’actes enregistrés contenues dans les
-actes translatifs de la propriété de biens immobiliers.
 Reprises de dettes dans d’autres actes
-4
-Il n’est dû aucun droit sur les reprises de dettes, qu’elles résultent ou non d’actes enregistrés, lorsqu’elles sont
+4 Il n’est dû aucun droit sur les reprises de dettes, qu’elles résultent ou non d’actes enregistrés, lorsqu’elles sont
+
 contenues dans un partage, dans une donation, dans un changement ou une liquidation du régime matrimonial
 ou dans un acte translatif de la propriété de biens mobiliers visé à l’article 52.
 Droit afférent à la dette
-5
-Le droit afférent à la dette est d’autre part exigible, si celle-ci, par sa nature, aurait dû faire l’objet d’un acte
+5 Le droit afférent à la dette est d’autre part exigible, si celle-ci, par sa nature, aurait dû faire l’objet d’un acte
 soumis obligatoirement à l’enregistrement.
 
 Titre XV
@@ -1509,20 +1277,16 @@ Chapitre II
 Affectations hypothécaires
 
 Art. 106 Taux
-1
-Il est perçu un droit de 3‰ sur la somme la plus élevée exprimée dans les actes portant constitution de gage
+1 Il est perçu un droit de 3‰ sur la somme la plus élevée exprimée dans les actes portant constitution de gage
 immobilier en garantie de toutes sommes pouvant être dues, à concurrence d’un montant maximum, mais ne
 comportant pas reconnaissance de dette. Ce droit ne se cumule pas avec celui prévu à l’article 103.
-2
-Si l’opération en garantie de laquelle le gage est constitué ne résulte pas d’un titre déjà enregistré, le droit
+2 Si l’opération en garantie de laquelle le gage est constitué ne résulte pas d’un titre déjà enregistré, le droit
 prévu par la présente loi, pour cette opération, est exigible en sus du droit de 3‰, prévu à l’alinéa précédent.
 Art. 107 Inscription provisoire
-1
-L’inscription provisoire au registre foncier de l’hypothèque légale des artisans et entrepreneurs est soumise
+1 L’inscription provisoire au registre foncier de l’hypothèque légale des artisans et entrepreneurs est soumise
 au droit de 1‰.
 Autres garanties hypothécaires
-2
-Il est perçu un droit de 1‰ sur la constitution d’un gage immobilier non taxée en vertu d’autres dispositions de
+2 Il est perçu un droit de 1‰ sur la constitution d’un gage immobilier non taxée en vertu d’autres dispositions de
 la présente loi.
 
 Titre XVI
@@ -1530,34 +1294,31 @@ Titre XVI
 Nantissements
 
 Art. 108 Taux
-1
-Il est perçu un droit de 1‰ sur la somme la plus élevée exprimée dans l’acte de nantissement.
-2
-Ce droit n’est pas perçu dans le cas où le nantissement est destiné à garantir un acte d’ouverture de crédit
+1 Il est perçu un droit de 1‰ sur la somme la plus élevée exprimée dans l’acte de nantissement.
+2 Ce droit n’est pas perçu dans le cas où le nantissement est destiné à garantir un acte d’ouverture de crédit
 déjà enregistré.
 Art. 109 Titre non encore enregistré
 Si l’opération en garantie de laquelle le gage est constitué ne résulte pas d’un titre déjà enregistré, le droit prévu
 par la présente loi, pour cette opération, est exigible en sus du droit de 1‰ prévu à l’alinéa 1 de l’article 108.
 
 Titre XVII
-Art. 110
 
 Quittances
 
-Taux
+Art. 110 Taux
+Il est perçu un droit de 1‰ sur le montant des quittances, décharges, remboursements et tous autres actes ou
+opérations portant libération de sommes, prestations et valeurs.
+Art. 111
+
+Exemption
 Source SILGENEVE PUBLIC, 20
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-Il est perçu un droit de 1‰ sur le montant des quittances, décharges, remboursements et tous autres actes ou
-opérations portant libération de sommes, prestations et valeurs.
-Art. 111 Exemption
 Le droit prévu à l’article 110 n’est pas perçu lorsque l’acte ou l’opération, qui donne lieu à quittance, est luimême assujetti à un autre droit proportionnel.
 Art. 112 Droit fixe
-1
-Il n’est perçu qu’un droit fixe de 2 francs pour les décharges pures et simples sans indication de montant ainsi
+1 Il n’est perçu qu’un droit fixe de 2 francs pour les décharges pures et simples sans indication de montant ainsi
 que pour les récépissés de pièces et quittances de legs.
-2
-Il n’est perçu qu’un seul droit fixe par personne donnant décharge.
+2 Il n’est perçu qu’un seul droit fixe par personne donnant décharge.
 
 Titre XVIII
 
@@ -1606,9 +1367,6 @@ présente loi selon la nature de l’acte ou de l’opération sont exigibles. L
 dans l’acte ou dans une annexe toutes précisions nécessaires à la perception des droits;
 i) tous titres, pièces et autres actes qui, par une disposition spéciale, ne sont pas soumis à un autre droit ou
 exemptés de tout droit.
-Source SILGENEVE PUBLIC, 21
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
 Titre XIX
 
@@ -1617,7 +1375,9 @@ Jugements, actes et décisions judiciaires
 Chapitre I
 
 Principe
+Source SILGENEVE PUBLIC, 21
 
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 117 Principe
 Tous les actes ou opérations que la présente loi assujettit obligatoirement à l’enregistrement, mais qui n’ont pas
 été soumis à cette formalité, doivent être enregistrés, dès que ces actes ou opérations sont mentionnés dans
@@ -1634,7 +1394,7 @@ Art. 118 Objet
 Sont soumis obligatoirement à l’enregistrement en matière civile :
 a) les procès-verbaux de conciliation, les jugements, décisions et ordonnances au fond, dont il est demandé
 une expédition;
-b) les actes établis ou reçus en dépôt par le Tribunal de protection de l’adulte et de l’enfant;(60)
+b) les actes établis ou reçus en dépôt par le Tribunal de protection de l’adulte et de l’enfant; (60)
 c) les copies certifiées conformes, les attestations, les certificats, les extraits de jugements, de décisions et
 d’ordonnances délivrés par leur greffe, si l’acte original n’a pas été enregistré;
 d) les ordonnances relatives aux ventes aux enchères publiques;
@@ -1643,12 +1403,10 @@ successions;
 f) les actes de nomination de tuteurs d’enfants et de curateurs, quand ces nominations ont lieu en raison de
 l’ouverture de successions.(60)
 Art. 119 Tarif
-1
-Indépendamment des droits prévus par la présente loi pour les actes et opérations qui y sont qualifiés, il est
+1 Indépendamment des droits prévus par la présente loi pour les actes et opérations qui y sont qualifiés, il est
 perçu un droit fixe de 2 francs sur les actes et documents visés à l’article 118, sous réserve des exceptions
 prévues aux articles 120 et 121.
-2
-Ce droit fixe n’est pas perçu si l’acte est soumis à l’un des droits prévus aux articles 115 et 116.
+2 Ce droit fixe n’est pas perçu si l’acte est soumis à l’un des droits prévus aux articles 115 et 116.
 Art. 120 Actes enregistrés gratuitement
 Sont enregistrés gratuitement :
 a) les inventaires dressés par la Justice de paix en application de la loi civile, si l’actif net est inférieur à
@@ -1670,7 +1428,7 @@ f) les ordonnances rendues en application de la législation sur le relèvement 
 g) les inventaires dressés par le juge de paix à la réquisition du directeur de l’administration de
 l’enregistrement(61);
 h) les procès-verbaux de répudiation et d’acceptation de successions, les ordonnances relatives à
-l’administration de tutelles d’enfant et de curatelles, le tout lorsqu’il n’est pas demandé d’expédition;(60)
+l’administration de tutelles d’enfant et de curatelles, le tout lorsqu’il n’est pas demandé d’expédition; (60)
 i) les actes de nomination de tuteurs d’enfants et de curateurs, sauf quand ces nominations ont lieu en raison
 de l’ouverture de successions;(60)
 (19)
@@ -1679,13 +1437,13 @@ k) les sommations faites par les juges de paix;
 l) les comptes, les reconnaissances et tous autres documents servant à établir la comptabilité des tuteurs
 d’enfants et des curateurs, à moins que lesdites pièces ne soient par elles-mêmes soumises
 obligatoirement à l’enregistrement;(60)
+m) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, d’objets et de valeurs;
+n) les certificats relatifs à la capacité civile et à l’exercice de la puissance paternelle;
+o) les actes de signification et les citations faits par le ministère d’un huissier ou par voie postale; (55)
+p) tous les autres actes et opérations spécialement exemptés par des dispositions légales.
 Source SILGENEVE PUBLIC, 22
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-m) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, d’objets et de valeurs;
-n) les certificats relatifs à la capacité civile et à l’exercice de la puissance paternelle;
-o) les actes de signification et les citations faits par le ministère d’un huissier ou par voie postale;(55)
-p) tous les autres actes et opérations spécialement exemptés par des dispositions légales.
 
 Chapitre III
 
@@ -1709,32 +1467,26 @@ b) 2 francs sur tout extrait, copie certifiée conforme ou expédition de commis
 c) 2 francs sur toute attestation ou tout certificat délivré par le greffe;
 d) 5 francs sur tout extrait, copie certifiée conforme ou expédition de tout autre jugement.
 Art. 124 Compromis et jugements arbitraux
-1
-Est obligatoirement soumise à l’enregistrement, toute convention valant compromis d’arbitrage donnant lieu à
+1 Est obligatoirement soumise à l’enregistrement, toute convention valant compromis d’arbitrage donnant lieu à
 un jugement arbitral rendu exécutoire par l’autorité genevoise compétente, si aucune des parties n’est
 effectivement domiciliée dans le canton, le jour de la signature de ce compromis d’arbitrage.
-2
-Cette convention est assujettie :
+2 Cette convention est assujettie :
 a) à un droit fixe de 5 francs;
 b) à un droit proportionnel de 1‰, qui ne peut excéder la somme de 1 500 francs, sur l’obligation de payer
 une somme ou sur tous engagements similaires; il n’est perçu aucun centime additionnel sur ces droits;(32)
 c) aux droits prévus par la présente loi, sur tous les autres actes et opérations mentionnés dans ladite
 convention et ses annexes, à moins que lesdits actes et opérations n’aient été préalablement enregistrés.(32)
-3
-Sont obligatoirement soumis à l’enregistrement, les jugements arbitraux rendus exécutoires par l’autorité
+3 Sont obligatoirement soumis à l’enregistrement, les jugements arbitraux rendus exécutoires par l’autorité
 genevoise compétente, si aucune des parties n’est effectivement domiciliée dans le canton, le jour de la
 signature du compromis d’arbitrage.
-4
-Ces jugements sont soumis :
+4 Ces jugements sont soumis :
 a) à un droit fixe de 20 francs;
 b) à un droit proportionnel de 1‰, qui ne peut excéder la somme de 1 500 francs, sur toute condamnation au
-paiement de sommes ou à des prestations; il n’est perçu aucun centime additionnel sur ces droits;(32)
+paiement de sommes ou à des prestations; il n’est perçu aucun centime additionnel sur ces droits; (32)
 c) aux droits prévus par la présente loi sur tous les actes et opérations mentionnés dans la minute et ses
 annexes, à moins que lesdits actes et opérations n’aient été préalablement enregistrés.
-5
-Ces droits fixes et proportionnels sont perçus sur la minute du jugement.
-6
-L’élection de domicile dans le canton de Genève ne constitue pas un domicile effectif au sens du présent
+5 Ces droits fixes et proportionnels sont perçus sur la minute du jugement.
+6 L’élection de domicile dans le canton de Genève ne constitue pas un domicile effectif au sens du présent
 article.
 Art. 125 Actes exempts de l’enregistrement
 Sont exempts de la formalité de l’enregistrement, les extraits, copies certifiées conformes et expéditions
@@ -1744,20 +1496,21 @@ b) les jugements, décisions et ordonnances rendus dans les cas où le Ministèr
 c) les jugements rendus par voie de procédure sommaire au sens du code de procédure civile suisse et ceux
 relevant de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, au sens de l'article 198,
 lettre e, de ce code;(55)
-d) (55)
+(55)
+d)
 e) les jugements relatifs aux faillites et aux concordats;
 f) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, d’objets et de valeurs;
 g) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un
 huissier ou par voie postale;(55)
-Source SILGENEVE PUBLIC, 23
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 h) les jugements rendus en application de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, de la loi
 fédérale sur l’assurance-accidents, du 20 mars 1981, et de la loi fédérale sur l’assurance-invalidité, du
 19 juin 1959;(33)
 i) les compromis et jugements arbitraux lorsqu’une des parties au moins est domiciliée dans le canton de
 Genève;
 j) les procès-verbaux de non-conciliation;
+Source SILGENEVE PUBLIC, 23
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 k) tous les autres actes et opérations spécialement exemptés par des dispositions légales.
 
 Chapitre IV
@@ -1775,21 +1528,18 @@ d) les arrêts, jugements et décisions statuant sur sentences arbitrales, lorsq
 124, alinéas 3 et 6, sont réalisées;
 e) les expéditions et extraits des arrêts pénaux statuant sur conclusions civiles.
 Art. 127 Tarif
-1
-Il est perçu un droit fixe de :
+1 Il est perçu un droit fixe de :
 a) 2 francs sur toute expédition, copie certifiée conforme ou extrait de commission rogatoire;
 b) 10 francs sur toutes les pièces mentionnées à l’article 126, sous lettres a, b et e;
 c) 20 francs sur tout arrêt, jugement ou décision statuant sur sentence arbitrale.
-2
-Il est perçu en outre un droit proportionnel de 3/4% sur toute condamnation au paiement de sommes ou à des
+2 Il est perçu en outre un droit proportionnel de 3/ % sur toute condamnation au paiement de sommes ou à des
+4
 prestations résultant d’un arrêt, d’un jugement ou d’une décision statuant sur sentence arbitrale, lorsque
 l’enregistrement en est obligatoire.
-3
-Sont en outre exigibles les droits prévus par la présente loi sur tous les actes et opérations cités ou mentionnés
+3 Sont en outre exigibles les droits prévus par la présente loi sur tous les actes et opérations cités ou mentionnés
 dans la minute de l’arrêt, du jugement ou de la décision statuant en matière de sentence arbitrale, à moins que
 lesdits actes et opérations n’aient été préalablement enregistrés.
-4
-Les droits fixes et proportionnels sont perçus sur la minute.
+4 Les droits fixes et proportionnels sont perçus sur la minute.
 Art. 128 Actes exempts de l’enregistrement
 Sont exempts de la formalité de l’enregistrement, les expéditions, copies certifiées conformes et extraits
 afférents aux actes suivants :
@@ -1819,18 +1569,17 @@ opérations obligatoirement soumis à l’enregistrement, à moins qu’ils n’
 b) au droit proportionnel prévu par la présente loi, s’il s’agit d’un arrêt, d’un jugement, d’une décision ou d’une
 ordonnance au fond ayant pour effet de faire apparaître l’existence d’actes ou d’opérations, qui auraient
 dû être obligatoirement soumis à l’enregistrement.
+Art. 130 Sursis à perception
+1 Le droit proportionnel, prévu à l’article 129, lettre b, n’est perçu que lorsque l’arrêt, le jugement, la décision du
+tribunal ou celle d’une autorité administrative genevoise, le jugement arbitral rendu exécutoire ou le procèsverbal de conciliation, ont pris force de chose jugée.
+
 Source SILGENEVE PUBLIC, 24
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-Art. 130 Sursis à perception
-1
-Le droit proportionnel, prévu à l’article 129, lettre b, n’est perçu que lorsque l’arrêt, le jugement, la décision du
-tribunal ou celle d’une autorité administrative genevoise, le jugement arbitral rendu exécutoire ou le procèsverbal de conciliation, ont pris force de chose jugée.
-2
-Toutefois, ce droit peut être perçu antérieurement, si la nature de l’opération obligatoirement taxable et le
+2 Toutefois, ce droit peut être perçu antérieurement, si la nature de l’opération obligatoirement taxable et le
+
 montant du droit à percevoir ne sont contestés par aucune des parties à l’instance.
-3
-Ces dispositions s’appliquent également en cas de recours aux tribunaux fédéraux.
+3 Ces dispositions s’appliquent également en cas de recours aux tribunaux fédéraux.
 Art. 131 Actes judiciaires passés hors du canton
 En dérogation à l’article 6, lettre r, les jugements et décisions judiciaires tant provisoires que définitifs passés
 hors du canton, sont soumis au droit fixe de 5 francs, lorsqu’ils sont présentés à l’enregistrement; il en est de
@@ -1846,99 +1595,81 @@ actes authentiques ainsi que les vidimus dressés par eux.
 Art. 133(55) Dispositions relatives aux huissiers judiciaires
 Les huissiers judiciaires sont tenus de faire enregistrer tous les actes de leur ministère, y compris les constats.
 Art. 134 Dispositions relatives aux greffiers
-1
-Le greffier du Tribunal de protection de l’adulte et de l’enfant est tenu de faire enregistrer tous les actes, pièces
+1 Le greffier du Tribunal de protection de l’adulte et de l’enfant est tenu de faire enregistrer tous les actes, pièces
 et documents énumérés aux articles 118, 120, 129 et 130.(60)
-2
-Le greffier du Tribunal civil(56) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux
+2 Le greffier du Tribunal civil(56) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux
 articles 122, 124, 129 et 130.
-3
-Le greffier de la Cour de justice est tenu de faire enregistrer tous les actes, pièces et documents énumérés
+3 Le greffier de la Cour de justice est tenu de faire enregistrer tous les actes, pièces et documents énumérés
 aux articles 126, 129 et 130.
 Art. 135 Dispositions relatives aux préposés aux offices cantonaux des poursuites et des faillites(63)
-Les préposés aux offices cantonaux des poursuites et des faillites(63) sont tenus de faire enregistrer tous les
+Les préposés aux offices cantonaux des poursuites et des faillites (63) sont tenus de faire enregistrer tous les
 actes et procès-verbaux dressés par eux, portant transfert d’immeubles, tant en pleine propriété qu’en nuepropriété ou usufruit.
 Art. 136 Dispositions relatives au conservateur du registre foncier
-1
-Le conservateur du registre foncier est tenu de faire enregistrer tous les actes dressés par lui dont
+1 Le conservateur du registre foncier est tenu de faire enregistrer tous les actes dressés par lui dont
 l’enregistrement est obligatoire en application de la présente loi.
-2
-Sous réserve des exceptions prévues par la loi, il ne peut accepter aucune réquisition qui ne soit enregistrée
+2 Sous réserve des exceptions prévues par la loi, il ne peut accepter aucune réquisition qui ne soit enregistrée
 ou qui ne résulte pas d’un titre enregistré.
 Art. 137
 
 Dispositions relatives au service de surveillance des fondations et des institutions de
 prévoyance
-1
-L'autorité cantonale de surveillance des fondations et des institutions de prévoyance est tenue d'informer
+1 L'autorité cantonale de surveillance des fondations et des institutions de prévoyance est tenue d'informer
 l’administration de l’enregistrement(61) de toute libéralité faite aux institutions placées sous sa surveillance et ce
-dans le délai de 10 jours à compter de la date où elle en a eu connaissance.(57)
-2
-Ne font pas l’objet de cette communication, les versements et donations visés à l’article 29, alinéa 5.
+dans le délai de 10 jours à compter de la date où elle en a eu connaissance. (57)
+2 Ne font pas l’objet de cette communication, les versements et donations visés à l’article 29, alinéa 5.
 Art. 138 Dispositions relatives aux parties
-1
-Les parties sont tenues de faire enregistrer tous les actes et opérations ainsi que les déclarations de transfert
+1 Les parties sont tenues de faire enregistrer tous les actes et opérations ainsi que les déclarations de transfert
 et d’autres opérations dont l’enregistrement est obligatoire en application de la présente loi.
-2
-Cette obligation incombe solidairement aux donateur et donataire, aux cohéritiers en matière de partage
+2 Cette obligation incombe solidairement aux donateur et donataire, aux cohéritiers en matière de partage
 successoral et aux époux dont le régime matrimonial est modifié ou liquidé.
 Art. 139 Dispositions à cause de mort
-1
-Les dépositaires de dispositions à cause de mort ne sont pas tenus de les faire enregistrer du vivant des
+1 Les dépositaires de dispositions à cause de mort ne sont pas tenus de les faire enregistrer du vivant des
 testateurs, même si elles revêtent la forme authentique.
-2
-Toutefois, les pactes successoraux donnant lieu à un transfert de biens quelconques ou au paiement d’une
+2 Toutefois, les pactes successoraux donnant lieu à un transfert de biens quelconques ou au paiement d’une
 indemnité avant le décès du disposant doivent être enregistrés dans le délai prévu à l’article 154.
+Art. 140 Dispense de reçus
+L’administration de l’enregistrement(61) est dispensée de délivrer des reçus pour les dépôts d’actes et pièces.
+Art. 141
+
+Délivrance d’expéditions, extraits et copies
 Source SILGENEVE PUBLIC, 25
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-Art. 140 Dispense de reçus
-L’administration de l’enregistrement(61) est dispensée de délivrer des reçus pour les dépôts d’actes et pièces.
-Art. 141 Délivrance d’expéditions, extraits et copies
-1
-Les notaires, les huissiers judiciaires, les préposés aux offices cantonaux des poursuites et des faillites(63) et
+1 Les notaires, les huissiers judiciaires, les préposés aux offices cantonaux des poursuites et des faillites (63) et
+
 le conservateur du registre foncier ne peuvent délivrer aucune expédition, aucun extrait ou copie certifié
 conforme d’actes civils ou judiciaires soumis à l’enregistrement, sans que ces actes civils ou judiciaires n’aient
 été préalablement enregistrés.
 Actes annexés ou mentionnés
-2
-Il en est de même de tous actes civils, judiciaires et sous seing privé que les notaires, les huissiers judiciaires,
-les préposés aux offices cantonaux des poursuites et des faillites(63) et le conservateur du registre foncier ne
+2 Il en est de même de tous actes civils, judiciaires et sous seing privé que les notaires, les huissiers judiciaires,
+les préposés aux offices cantonaux des poursuites et des faillites (63) et le conservateur du registre foncier ne
 peuvent ni annexer aux actes et procès-verbaux de leur ministère, ni mentionner dans ceux-ci, ni recevoir en
 dépôt au rang de leurs minutes, s’ils n’ont pas été soumis à l’enregistrement ou n’y sont soumis en même
 temps, à moins qu’ils ne soient exemptés de cette formalité.
-3
-Les greffiers sont tenus aux obligations visées à l’alinéa 2 ci-dessus, mais seulement pour les actes civils
+3 Les greffiers sont tenus aux obligations visées à l’alinéa 2 ci-dessus, mais seulement pour les actes civils
 qu’ils sont appelés à signer.
-4
-Les obligations visées à l’alinéa 2 ci-dessus incombent de même aux parties pour les actes sous seing privé
+4 Les obligations visées à l’alinéa 2 ci-dessus incombent de même aux parties pour les actes sous seing privé
 qu’elles sont appelées à faire enregistrer.
 Art. 142 Infractions à signaler
-1
-Les juges, les arbitres, les greffiers et tous les autres fonctionnaires de l’administration cantonale, qui, dans
+1 Les juges, les arbitres, les greffiers et tous les autres fonctionnaires de l’administration cantonale, qui, dans
 l’exercice de leurs fonctions, constatent qu’un acte ou une opération obligatoirement assujetti à l’enregistrement
-n’a pas été soumis à cette formalité, doivent signaler cette infraction à l’administration de l’enregistrement(61).
-2
-Ils doivent faire cette communication par écrit, dès la constatation de l’infraction précitée avec indication des
+n’a pas été soumis à cette formalité, doivent signaler cette infraction à l’administration de l’enregistrement (61).
+2 Ils doivent faire cette communication par écrit, dès la constatation de l’infraction précitée avec indication des
 éléments dont ils ont eu connaissance.
 Art. 143 Mention de l’enregistrement
-1
-Il est fait mention par les notaires, les huissiers judiciaires, les greffiers, les préposés aux offices cantonaux
+1 Il est fait mention par les notaires, les huissiers judiciaires, les greffiers, les préposés aux offices cantonaux
 des poursuites et des faillites(63) et par le conservateur du registre foncier de la quittance des droits par une
 transcription littérale sur les expéditions, extraits et copies certifiés conformes des actes civils et judiciaires
-enregistrés. Toutefois, en cas d’urgence, l’expédition destinée à l’office du registre foncier(63), au registre du
+enregistrés. Toutefois, en cas d’urgence, l’expédition destinée à l’office du registre foncier (63), au registre du
 commerce et au registre des régimes matrimoniaux peut ne mentionner que la date, le volume et le numéro de
 l’enregistrement.
-2
-Toute décision judiciaire concernant un acte ou une opération obligatoirement soumis à l’enregistrement doit
+2 Toute décision judiciaire concernant un acte ou une opération obligatoirement soumis à l’enregistrement doit
 énoncer la date, le volume et le numéro de l’enregistrement de cet acte ou de cette opération.
 Art. 144 Répertoires des notaires et des huissiers judiciaires
-1
-Les notaires et les huissiers judiciaires sont tenus d’inscrire chaque jour, sans blanc ni interligne et par numéro
+1 Les notaires et les huissiers judiciaires sont tenus d’inscrire chaque jour, sans blanc ni interligne et par numéro
 d’ordre, sur des répertoires à colonnes, cotés et paraphés par le président du Tribunal de première instance,
 les actes mentionnés aux articles 132 et 133.
-2
-Chaque article doit contenir :
+2 Chaque article doit contenir :
 a) son numéro d’ordre;
 b) la date de l’acte;
 c) la nature de l’acte;
@@ -1949,92 +1680,78 @@ Les notaires et les huissiers judiciaires sont tenus de présenter leurs répert
 des mois de janvier, avril, juillet et octobre, à l’administration de l’enregistrement(61), qui les vise et qui indique
 dans son visa le nombre des actes inscrits.
 Art. 146 Obligation de communiquer
-1
-En outre, les notaires, les huissiers judiciaires, les greffiers, les préposés aux offices cantonaux des poursuites
+1 En outre, les notaires, les huissiers judiciaires, les greffiers, les préposés aux offices cantonaux des poursuites
 et des faillites(63) et le conservateur du registre foncier doivent communiquer au directeur de l’administration de
 l’enregistrement(61) ou à tout fonctionnaire mandaté par lui, leurs répertoires, leurs rôles, leurs minutes et leurs
 procès-verbaux, toutefois sans déplacement et en présence des dépositaires ou de leurs mandataires.
-2
-Du vivant des disposants, sont exceptés de cette communication les testaments et autres actes de disposition
+2 Du vivant des disposants, sont exceptés de cette communication les testaments et autres actes de disposition
 à cause de mort.
-Source SILGENEVE PUBLIC, 26
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 147 Obligations et responsabilité des notaires
-1
-Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d’immeubles, sans qu’ils
+1 Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d’immeubles, sans qu’ils
 se soient préalablement assurés du paiement des droits de succession afférents à l’immeuble dont ils requièrent
 la mutation ou le transfert, sous réserve des dispositions de l’article 73 de la loi sur les droits de succession, du
 26 novembre 1960.
-2
-En cas d’infraction à l’alinéa 1, les notaires sont personnellement responsables des droits dus à l’Etat.
+Source SILGENEVE PUBLIC, 26
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+2 En cas d’infraction à l’alinéa 1, les notaires sont personnellement responsables des droits dus à l’Etat.
+
 Art. 148 Obligations des huissiers judiciaires
 L’huissier judiciaire chargé de la vente aux enchères de biens meubles doit au moins 24 heures avant d’y
-procéder en faire la déclaration à l’administration de l’enregistrement(61).
+procéder en faire la déclaration à l’administration de l’enregistrement (61).
 Art. 149 Serment et secret fiscal
-1
-Le personnel de l’administration de l’enregistrement(61) prête le serment de remplir ses fonctions avec
+1 Le personnel de l’administration de l’enregistrement (61) prête le serment de remplir ses fonctions avec
 ponctualité et impartialité et de garder le secret le plus absolu sur tout ce dont il a connaissance dans l’exercice
 de ses fonctions. Ce personnel reste tenu au secret fiscal lors même qu’il n’exerce plus ses fonctions.
-2
-Tout employé ou fonctionnaire qui, sans autorisation, révèle à un tiers un renseignement dont il a eu
+2 Tout employé ou fonctionnaire qui, sans autorisation, révèle à un tiers un renseignement dont il a eu
 connaissance dans l’exercice de ses fonctions, est passible de la révocation, sans préjudice des peines prévues
 par le code pénal suisse, du 21 décembre 1937.
 Exceptions
-3
-Par exception, les fonctionnaires de l’administration de l’enregistrement(61) communiquent :
+3 Par exception, les fonctionnaires de l’administration de l’enregistrement (61) communiquent :
 a) aux administrations fiscales fédérales,
 b) aux divers départements de l’administration cantonale genevoise,
 tout renseignement utile à leurs services, à condition qu’une disposition légale oblige les fonctionnaires de
 l’administration de l’enregistrement(61) à cette communication.
-4
-Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs.
-5
-Le directeur de l’administration de l’enregistrement(61) communique tout renseignement ou extrait concernant
+4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs.
+5 Le directeur de l’administration de l’enregistrement (61) communique tout renseignement ou extrait concernant
 les actes et opérations enregistrés par cette administration :
 a) sur leur demande et à condition qu’ils justifient de leurs qualités, aux parties à l’acte ou à l’opération, ou à
 leurs ayants cause;
 b) en vertu d’une ordonnance motivée, aux juges du Tribunal de protection de l’adulte et de l’enfant, du
-Tribunal civil et de la Cour de justice du canton de Genève, pour les causes portées devant eux.(60)
+Tribunal civil et de la Cour de justice du canton de Genève, pour les causes portées devant eux. (60)
 Art. 150 Renseignements à fournir par les administrations et par les autorités judiciaires
-1
-Les administrations publiques cantonales et communales, les institutions dépendant de l’Etat, les greffes des
+1 Les administrations publiques cantonales et communales, les institutions dépendant de l’Etat, les greffes des
 tribunaux et, sur demande, les autorités judiciaires, sont tenus de fournir gratuitement à l’administration de
 l’enregistrement(61) tous les renseignements dont ils disposent, utiles au contrôle des actes et opérations soumis
 obligatoirement ou facultativement à l’enregistrement.
-2
-Il en est de même des administrations fédérales dans la mesure où elles sont tenues elles-mêmes de fournir
+2 Il en est de même des administrations fédérales dans la mesure où elles sont tenues elles-mêmes de fournir
 ces renseignements.
 Art. 151 Attributions de l’administration de l’enregistrement(61)
-Toutes les décisions et opérations incombant à l’administration de l’enregistrement(61) en vertu de la présente loi
+Toutes les décisions et opérations incombant à l’administration de l’enregistrement (61) en vertu de la présente loi
 sont prises et exécutées sous la signature de son directeur ou du remplaçant de celui-ci et sous l’autorité du
-conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures(66).
+conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures (66).
 Art. 152 Dispositions relatives au préposé à l’enregistrement
-1
-Dès le dépôt de la pièce à enregistrer ou de la déclaration relative aux opérations soumises à l’enregistrement,
+1 Dès le dépôt de la pièce à enregistrer ou de la déclaration relative aux opérations soumises à l’enregistrement,
 le préposé à l’enregistrement doit procéder :
 a) en vue de la perception des droits, au contrôle de la nature et de la valeur des éléments de l’acte ou de
 l’opération;
 b) à la transcription résumée de l’acte ou de l’opération sur un registre destiné à cet effet; il mentionne le droit
 afférent à chacune des dispositions donnant lieu à taxation.
 Attestation d’enregistrement et de paiement
-2
-La mention de l’enregistrement est apposée par le préposé à l’enregistrement sur les pièces et déclarations
+2 La mention de l’enregistrement est apposée par le préposé à l’enregistrement sur les pièces et déclarations
 d’opérations. Elle comprend la date de l’enregistrement, le numéro du volume et celui attribué à la transcription
 résumée de l’acte, le montant des droits; elle mentionne en outre les renvois, interlignes et ratures ou exprime
 qu’il n’en existe pas.
 Exceptions
-3
-Lorsque le notaire atteste l’urgence de la réquisition d’inscription au registre foncier, au registre du commerce
-ou au registre des régimes matrimoniaux, il peut obtenir de l’administration de l’enregistrement(61), dès la
+3 Lorsque le notaire atteste l’urgence de la réquisition d’inscription au registre foncier, au registre du commerce
+ou au registre des régimes matrimoniaux, il peut obtenir de l’administration de l’enregistrement (61), dès la
+transcription de l’acte sur le registre approprié, le numéro du volume et celui de l’acte pour les apposer sur
+l’expédition.
+4 Pour les droits dont le recouvrement s’opère ensuite de l’envoi d’un bordereau, la mention de l’enregistrement
+n’est transcrite que lorsque la totalité des droits a été acquittée.
 Source SILGENEVE PUBLIC, 27
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-transcription de l’acte sur le registre approprié, le numéro du volume et celui de l’acte pour les apposer sur
-l’expédition.
-4
-Pour les droits dont le recouvrement s’opère ensuite de l’envoi d’un bordereau, la mention de l’enregistrement
-n’est transcrite que lorsque la totalité des droits a été acquittée.
 Art. 153(61)
 
 Titre XXI
@@ -2053,11 +1770,9 @@ la date de la vente;(12)
 c) les constats et tous les autres actes de leur ministère dans le délai de 10 jours à compter de la date de
 l’acte.
 Art. 156 Actes des tribunaux
-1
-Les actes des tribunaux et les compromis d’arbitrage, énumérés aux articles 117 à 130, doivent être déposés
+1 Les actes des tribunaux et les compromis d’arbitrage, énumérés aux articles 117 à 130, doivent être déposés
 en vue de leur enregistrement dans le délai de 10 jours.
-2
-Ce délai court :
+2 Ce délai court :
 a) pour les expéditions, les copies certifiées conformes, les attestations, les certificats, les extraits de
 jugements, de procès-verbaux de conciliation, de décisions et d’ordonnances, dès la date de leur
 établissement par le greffe;
@@ -2090,37 +1805,33 @@ Tous les autres actes et opérations obligatoirement soumis à l’enregistremen
 notamment les donations, les partages de succession, les liquidations résultant de changement de régime
 matrimonial, les reprises de biens, visés à l’article 3, doivent être déposés en vue de cette formalité, dans le
 délai de 2 mois à compter de la date de l’acte ou de l’opération.
-Source SILGENEVE PUBLIC, 28
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
 Titre XXII
 
 Perception, paiement et recouvrement
 
 Art. 161 Débiteurs des droits
-1
-Les droits dus sur les actes et opérations soumis obligatoirement ou facultativement à l’enregistrement doivent
+1 Les droits dus sur les actes et opérations soumis obligatoirement ou facultativement à l’enregistrement doivent
 être payés avant cette formalité :
+Source SILGENEVE PUBLIC, 28
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 a) par les notaires, pour les actes de leur ministère;
 b) par les huissiers judiciaires, pour les actes de leur ministère;
 c) par les greffiers, pour les actes des tribunaux y compris les compromis et jugements arbitraux qualifiés à
 l’article 124;
-d) par les préposés aux offices cantonaux des poursuites et des faillites(63), pour les procès-verbaux portant
+d) par les préposés aux offices cantonaux des poursuites et des faillites (63), pour les procès-verbaux portant
 transfert d’immeuble;
 e) par le conservateur du registre foncier, pour les actes dressés par lui;
 f) par les parties, pour tous autres actes et opérations.
 Comptes des notaires
-2
-Toutefois, les notaires sont autorisés à verser le montant total des droits afférents aux actes de leur ministère
+2 Toutefois, les notaires sont autorisés à verser le montant total des droits afférents aux actes de leur ministère
 déposés à l’enregistrement au cours du mois civil précédent, au plus tard 2 jours ouvrables après indication par
 l’administration de l’enregistrement(61) du montant de leur compte des droits. A défaut de paiement dans le délai
 prévu ci-dessus, une amende égale à 2‰ du montant du compte des droits est exigible par jour ouvrable de
 retard. Dans tous les cas l’amende ne peut être inférieure à 20 francs par jour ouvrable de retard.
-3
-Les notaires sont responsables du paiement des droits, intérêts et amendes.
-4
-Le débiteur peut demander que l’administration de l’enregistrement(61) lui indique le détail du calcul des droits.
+3 Les notaires sont responsables du paiement des droits, intérêts et amendes.
+4 Le débiteur peut demander que l’administration de l’enregistrement (61) lui indique le détail du calcul des droits.
 Art. 162 Prolongation des délais
 Dans des cas exceptionnels, le directeur de l’administration de l’enregistrement(61) est autorisé à prolonger les
 délais fixés pour le paiement des droits.
@@ -2128,173 +1839,133 @@ Art. 163
 
 Personnes devant supporter les droits
 En général
-1
-Les droits afférents à tous actes et opérations comportant translation de la propriété, de la nue-propriété ou
+1 Les droits afférents à tous actes et opérations comportant translation de la propriété, de la nue-propriété ou
 de l’exercice de l’usufruit de biens meubles ou immeubles sont supportés par les nouveaux propriétaires ou
 titulaires. Les droits afférents à une soulte dans les actes d’échange sont à la charge du débiteur de celle-ci.
-2
-Les droits afférents à tous les autres actes et opérations sont supportés par les parties auxquelles ces actes
+2 Les droits afférents à tous les autres actes et opérations sont supportés par les parties auxquelles ces actes
 et opérations profitent.
-3
-Aucune stipulation contraire n’est opposable à l’administration de l’enregistrement(61).
+3 Aucune stipulation contraire n’est opposable à l’administration de l’enregistrement(61).
 Cas particuliers – Actes judiciaires
-4
-Les droits afférents aux actes judiciaires énoncés aux articles 118, 119, 122, 123, 126, 127, 129 et 130 sont
+4 Les droits afférents aux actes judiciaires énoncés aux articles 118, 119, 122, 123, 126, 127, 129 et 130 sont
 supportés par les parties qui ont demandé les expéditions, les copies certifiées conformes, les attestations, les
 certificats et les extraits de jugement, de décisions, d’arrêts ou d’ordonnances.
-5
-Dans les cas autres que ceux visés à l’alinéa 4, notamment pour les actes établis par le Tribunal de protection
+5 Dans les cas autres que ceux visés à l’alinéa 4, notamment pour les actes établis par le Tribunal de protection
 de l’adulte et de l’enfant, ainsi que pour les actes et opérations mentionnés à l’article 117 et les jugements,
 arrêts, ordonnances, décisions et expéditions qualifiés à l’article 129, les droits sont supportés par les personnes
 mentionnées aux alinéas 1 et 2.(60)
-6
-Les droits peuvent être inclus dans les dépens au sens de l’article 95, alinéa 3, du code de procédure civile
+6 Les droits peuvent être inclus dans les dépens au sens de l’article 95, alinéa 3, du code de procédure civile
 suisse.(55)
 Compromis et jugements arbitraux
-7
-Les droits afférents à toute convention valant compromis d’arbitrage défini à l’article 124, alinéa 1, sont
+7 Les droits afférents à toute convention valant compromis d’arbitrage défini à l’article 124, alinéa 1, sont
 supportés par les parties signataires de la convention.
-8
-Les droits afférents aux jugements arbitraux rendus exécutoires, définis à l’article 124, alinéa 3, sont supportés
+8 Les droits afférents aux jugements arbitraux rendus exécutoires, définis à l’article 124, alinéa 3, sont supportés
 en ce qui concerne les droits fixes et proportionnels visés audit article par les personnes condamnées au
 paiement de sommes ou de prestations.
-9
-Toutefois, les droits prévus à l’article 124, alinéa 4, lettre c, sont supportés par les personnes mentionnées
+9 Toutefois, les droits prévus à l’article 124, alinéa 4, lettre c, sont supportés par les personnes mentionnées
 aux alinéas 1 et 2 du présent article.
 Art. 164 Assistance judiciaire
-1
-Les droits prévus par la présente loi sont dus, même si la personne qui doit les supporter est au bénéfice de
+1 Les droits prévus par la présente loi sont dus, même si la personne qui doit les supporter est au bénéfice de
 l’assistance judiciaire.
-2
-Le greffier verse ces droits à l’administration de l’enregistrement(61), dans le délai prévu par la présente loi.
-Art. 165
-
-Envoi d’un bordereau
+2 Le greffier verse ces droits à l’administration de l’enregistrement (61), dans le délai prévu par la présente loi.
+Art. 165 Envoi d’un bordereau
+1 L ’administration de l’enregistrement(61) envoie un bordereau dans les cas où la loi prévoit une telle notification,
+notamment pour le recouvrement des droits prévus aux articles 45, 57, alinéa 5, et 130, ainsi que dans le cas
+où cette administration le juge nécessaire.
+2 Le délai de paiement des droits est de 30 jours au moins à compter de l’envoi du bordereau. Ce dernier indique
+les modalités de réclamation et de recours.
 Source SILGENEVE PUBLIC, 29
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-1
+3 Dans
 
-L ’administration de l’enregistrement(61) envoie un bordereau dans les cas où la loi prévoit une telle notification,
-notamment pour le recouvrement des droits prévus aux articles 45, 57, alinéa 5, et 130, ainsi que dans le cas
-où cette administration le juge nécessaire.
-2
-Le délai de paiement des droits est de 30 jours au moins à compter de l’envoi du bordereau. Ce dernier indique
-les modalités de réclamation et de recours.
-3
-Dans les cas visés ci-dessus, la mention de l’enregistrement n’est transcrite sur l’acte ou la déclaration
+les cas visés ci-dessus, la mention de l’enregistrement n’est transcrite sur l’acte ou la déclaration
 d’opération que lorsque la totalité des droits a été acquittée.
 Art. 166 Solidarité
-1
-Sont solidairement responsables du paiement des droits, intérêts et frais, les cohéritiers qui se partagent une
+1 Sont solidairement responsables du paiement des droits, intérêts et frais, les cohéritiers qui se partagent une
 succession, les époux dont le régime matrimonial est modifié ou liquidé et les parties aux compromis et
 jugements arbitraux.
-2
-En matière de donations, le donateur est subsidiairement responsable du paiement des droits, intérêts et frais.
+2 En matière de donations, le donateur est subsidiairement responsable du paiement des droits, intérêts et frais.
 Art. 167 Lieu de paiement
-1
-Les droits d’enregistrement sont payables à la caisse de l’Etat de Genève.
+1 Les droits d’enregistrement sont payables à la caisse de l’Etat de Genève.
 2 (23)
 
 Maintien du droit de recours de l’Etat
-Le fait, par l’administration de l’enregistrement(61), de recevoir en paiement tout ou partie des droits contestés,
-n’emporte pas renonciation par l’Etat au droit de recourir aux juridictions compétentes.
-3
+3 Le fait, par l’administration de l’enregistrement (61), de recevoir en paiement tout ou partie des droits contestés,
 
+n’emporte pas renonciation par l’Etat au droit de recourir aux juridictions compétentes.
 Art. 167A(23) Intérêts
-1
-Le montant des droits porte intérêt au taux fixé selon les dispositions de l’article 28 de la loi relative à la
+1 Le montant des droits porte intérêt au taux fixé selon les dispositions de l’article 28 de la loi relative à la
 perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008,
 dès l’expiration des délais prescrits par la présente loi.(51)
-2
-L’intérêt se calcule sur tous les montants impayés à l’expiration de ces délais, pour quelque raison que ce
+2 L’intérêt se calcule sur tous les montants impayés à l’expiration de ces délais, pour quelque raison que ce
 soit, dans la mesure où ils sont finalement dus.
 Art. 168(23) Sommation de payer avec surtaxe
-1
-Les débiteurs qui ne se sont pas acquittés des droits, intérêts, amendes, pénalités, frais et débours selon
+1 Les débiteurs qui ne se sont pas acquittés des droits, intérêts, amendes, pénalités, frais et débours selon
 décision entrée en force dans le délai de paiement imparti sont astreints à une surtaxe d’un vingtième du
 montant dû, sans qu’il soit besoin d’un rappel préalable.
-2
-Le directeur de l’administration de l’enregistrement(61) leur adresse une sommation de payer les montants dus,
+2 Le directeur de l’administration de l’enregistrement (61) leur adresse une sommation de payer les montants dus,
 y compris la surtaxe, dans un délai de 10 jours, précisant qu’à défaut de paiement l’administration de
 l’enregistrement(61) procède au recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la
 faillite, du 11 avril 1889.
-3
-Cette sommation est assimilée à un jugement exécutoire selon ladite loi fédérale.
+3 Cette sommation est assimilée à un jugement exécutoire selon ladite loi fédérale.
 Art. 169 Recouvrement
-1
-Si les droits, intérêts, amendes, pénalités, frais et débours ne sont pas payés à l’expiration du délai imparti
+1 Si les droits, intérêts, amendes, pénalités, frais et débours ne sont pas payés à l’expiration du délai imparti
 dans la sommation, l’administration de l’enregistrement(61) procède à leur recouvrement conformément à la loi
 fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
-2
-Les poursuites en matière de droits d’enregistrement sont faites à la requête du conseiller d’Etat chargé du
-département des finances, des ressources humaines et des affaires extérieures(66), au nom de l’Etat.
+2 Les poursuites en matière de droits d’enregistrement sont faites à la requête du conseiller d’Etat chargé du
+département des finances, des ressources humaines et des affaires extérieures (66), au nom de l’Etat.
 Art. 170 Taxation d’office
-1
-L’administration de l’enregistrement(61) peut taxer d’office un acte ou une opération soumis à l’enregistrement,
+1 L’administration de l’enregistrement(61) peut taxer d’office un acte ou une opération soumis à l’enregistrement,
 si les pièces et éléments justificatifs ne sont pas fournis dans le délai imparti, par l’envoi d’un avis recommandé
 adressé au débiteur des droits ou à celui qui est tenu de faire enregistrer l’acte ou l’opération.
 2 (52)
-3
+3 L’administration de l’enregistrement(61) procède à la taxation d’office d’après les renseignements et indications
 
-L’administration de l’enregistrement(61) procède à la taxation d’office d’après les renseignements et indications
 dont elle dispose.
 Art. 171 Mesures de sûreté
-1
-Les mesures de sûreté sont, outre les mesures conservatoires prévues par la loi fédérale sur la poursuite pour
+1 Les mesures de sûreté sont, outre les mesures conservatoires prévues par la loi fédérale sur la poursuite pour
 dettes et la faillite, du 11 avril 1889 :
 a) la mainmise;
 b) l’hypothèque légale.
-
+2 Ces mesures sont requises par le directeur de l’administration de l’enregistrement (61) et levées par lui dès qu’il
+ne les juge plus nécessaires.
+Art. 172 Mainmise
+1 Le directeur de l’administration de l’enregistrement (61) peut bloquer par écrit en mains de toutes personnes, de
+tous établissements et de toutes administrations publiques, les fonds, les valeurs et tous autres biens meubles
 Source SILGENEVE PUBLIC, 30
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-2
-
-Ces mesures sont requises par le directeur de l’administration de l’enregistrement(61) et levées par lui dès qu’il
-ne les juge plus nécessaires.
-Art. 172 Mainmise
-1
-Le directeur de l’administration de l’enregistrement(61) peut bloquer par écrit en mains de toutes personnes, de
-tous établissements et de toutes administrations publiques, les fonds, les valeurs et tous autres biens meubles
 appartenant à celui qui, aux termes de l’acte enregistré ou à enregistrer, est personnellement ou solidairement
 débiteur des droits :
 a) lorsqu’il y a lieu de craindre le non-paiement des droits;
 b) en cas de silence du débiteur des droits ou de son mandataire;
 c) en cas de refus du débiteur ou de son mandataire de fournir les justifications requises.
-2
-Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement (61) et
+2 Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement (61) et
 rend ceux qui l’ont fait solidairement responsables des droits. Le recouvrement des droits s’opère comme à
 l’égard de tout débiteur de droits d’enregistrement.
 Art. 173(58) Hypothèque légale
-1
-La part des droits d'enregistrement, qui se rapporte à des immeubles, est au bénéfice d'une hypothèque légale
+1 La part des droits d'enregistrement, qui se rapporte à des immeubles, est au bénéfice d'une hypothèque légale
 sans inscription au sens de l'article 836 du code civil suisse et dans les termes prévus par l'article 147 de la loi
-d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(60)
-2
-L’hypothèque légale ne peut viser que des immeubles qui sont ou ont été la propriété du contribuable.
+d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. (60)
+2 L’hypothèque légale ne peut viser que des immeubles qui sont ou ont été la propriété du contribuable.
 
 Titre XXIII
 
 Pénalités
 
 Art. 174(64) Inobservation des délais de déclaration
-1
-Est passible d’une amende celui qui, tenu de faire enregistrer un acte ou une opération obligatoirement soumis
+1 Est passible d’une amende celui qui, tenu de faire enregistrer un acte ou une opération obligatoirement soumis
 à l’enregistrement, en vertu du titre I de la présente loi, n’accomplit pas, intentionnellement ou par négligence,
 cette formalité dans les délais prescrits, même si l’acte ou l’opération ne génère aucun droit.
-2
-Cette amende peut s’élever :
+2 Cette amende peut s’élever :
 a) au double du droit s’il s’agit de droits fixes;
 b) à 1 000 francs au plus ou à 10 000 francs au plus dans les cas graves ou en cas de récidive s’il s’agit de
 droits proportionnels ou progressifs;
 c) à 100 francs, si l’acte ou l’opération ne génère aucun droit.
 Art. 175 Fraude
-1
-Celui qui frustre l’Etat de tout ou partie des droits d’enregistrement est passible d’une amende égale au double
+1 Celui qui frustre l’Etat de tout ou partie des droits d’enregistrement est passible d’une amende égale au double
 des droits éludés.
-2
-Se rend notamment coupable de fraude celui qui, en vue de frustrer l’Etat :
+2 Se rend notamment coupable de fraude celui qui, en vue de frustrer l’Etat :
 a) n’indique pas, n’indique que d’une manière incomplète, déclare sciemment d’une manière fausse l’état, la
 valeur ou le montant des biens ou des prestations faisant l’objet de l’acte ou de l’opération soumis à
 l’enregistrement;
@@ -2313,150 +1984,118 @@ h) appose une fausse mention d’enregistrement soit sur l’acte original, soit
 expédition ou répertoire;
 i) fait usage de documents, livres, pièces ou actes falsifiés, contrefaits ou altérés pour se soustraire
 totalement ou en partie au paiement des droits.
-3
-Celui qui déclare un bien pour une valeur qui, ensuite de la procédure d’expertise prévue à l’article 10, se
+3 Celui qui déclare un bien pour une valeur qui, ensuite de la procédure d’expertise prévue à l’article 10, se
 trouve majorée d’un tiers ou plus, est passible d’une amende; celle-ci est au maximum égale au montant de la
 différence des droits dus par le fait du supplément d’estimation; en cas de fraude, l’alinéa 1 reste applicable.
-4
-Alors même que l’acte ou l’opération ne donne pas lieu à perception de droits, une amende de 20 francs à
+4 Alors même que l’acte ou l’opération ne donne pas lieu à perception de droits, une amende de 20 francs à
 200 francs peut être infligée dans les cas prévus au présent article.
+5 Est passible des amendes prévues aux alinéas 1 et 4, celui qui ne fait pas enregistrer un acte ou une opération
+obligatoirement soumis à l’enregistrement.
+6 Est passible des mêmes pénalités que l’auteur des actes et omissions mentionnés au présent article, celui qui
+y incite ou qui intentionnellement ou par négligence y participe ou les favorise.
+Art. 176
+
+Dispositions diverses
 Source SILGENEVE PUBLIC, 31
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-5
+1 Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées.
+2 Le directeur de l’administration de l’enregistrement (61) fixe la quotité des amendes prévues aux articles 174 et
 
-Est passible des amendes prévues aux alinéas 1 et 4, celui qui ne fait pas enregistrer un acte ou une opération
-obligatoirement soumis à l’enregistrement.
-6
-Est passible des mêmes pénalités que l’auteur des actes et omissions mentionnés au présent article, celui qui
-y incite ou qui intentionnellement ou par négligence y participe ou les favorise.
-Art. 176 Dispositions diverses
-1
-Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées.
-2
-Le directeur de l’administration de l’enregistrement(61) fixe la quotité des amendes prévues aux articles 174 et
 175.
-3
-Le recouvrement des amendes a lieu de la même manière que celui des droits d’enregistrement.
+3 Le recouvrement des amendes a lieu de la même manière que celui des droits d’enregistrement.
 Art. 177 Poursuite pénale
-1
-Celui qui, au sens des dispositions de l'article 175, frustre l'Etat des droits d'enregistrement peut en outre être
+1 Celui qui, au sens des dispositions de l'article 175, frustre l'Etat des droits d'enregistrement peut en outre être
 puni de l'amende.(47)
 2 (47)
 3 (47)
 4 (47)
-5
-6
-
-La complicité est punissable.(47)
-Ces dispositions s’appliquent également aux représentants des parties à l’acte ou à l’opération.
-
+5 La complicité est punissable.(47)
+6 Ces dispositions s’appliquent également aux représentants des parties à l’acte ou à l’opération.
 7 (47)
-8
+8 Le département des finances, des ressources humaines et des affaires extérieures(66) dénonce les faits au
 
-Le département des finances, des ressources humaines et des affaires extérieures(66) dénonce les faits au
 Ministère public, qui décide de la poursuite pénale.(54)
-9
-Lorsque la décision relative aux faits reprochés peut être l'objet d'un recours cantonal, la poursuite pénale ne
+9 Lorsque la décision relative aux faits reprochés peut être l'objet d'un recours cantonal, la poursuite pénale ne
 peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais de recours sont
 expirés.(52)
-10
-La prescription de l’action pénale ne court pas pendant la procédure de recours.
+10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
 
 Titre XXIV
 
 Réclamation et recours
 
 Art. 178 Réclamation
-1
-Tout débiteur de droits d’enregistrement peut réclamer contre la taxation de l’administration de
+1 Tout débiteur de droits d’enregistrement peut réclamer contre la taxation de l’administration de
 l’enregistrement(61).
 Délai
-2
-Le délai de réclamation est de 30 jours à compter de l’enregistrement de l’acte ou de l’opération, ou de la
+2 Le délai de réclamation est de 30 jours à compter de l’enregistrement de l’acte ou de l’opération, ou de la
 notification du bordereau dans les cas prévus à l’article 165.
 Procédure
-3
-La réclamation motivée est adressée au département des finances, des ressources humaines et des affaires
+3 La réclamation motivée est adressée au département des finances, des ressources humaines et des affaires
 extérieures(66), par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
 Paiement partiel
-4
-Le montant non contesté des droits doit être versé à la caisse de l’Etat, au plus tard dans le délai légal de
+4 Le montant non contesté des droits doit être versé à la caisse de l’Etat, au plus tard dans le délai légal de
 paiement des droits.
 5 (23)
 
 Notification de la décision
-La décision motivée du département des finances, des ressources humaines et des affaires extérieures(66) est
-notifiée au débiteur par lettre recommandée.
-7
-Cette décision mentionne qu'elle peut être l'objet d'un recours dans les 30 jours et en application des
-dispositions des articles 179 et 180, sans préjudice des possibilités de recours prévues par le droit fédéral.(52)
-6
+6 La décision motivée du département des finances, des ressources humaines et des affaires extérieures (66) est
 
+notifiée au débiteur par lettre recommandée.
+7 Cette décision mentionne qu'elle peut être l'objet d'un recours dans les 30 jours et en application des
+dispositions des articles 179 et 180, sans préjudice des possibilités de recours prévues par le droit fédéral. (52)
 Art. 179 Recours ordinaire au Tribunal administratif de première instance(56)
-1
-Le débiteur, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du
+1 Le débiteur, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du
 département des finances, des ressources humaines et des affaires extérieures(66) au Tribunal administratif de
 première instance(56), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre
 2001.(52)
 Procédure
-2
-Le recours est adressé au Tribunal administratif de première instance(56).(52)
+2 Le recours est adressé au Tribunal administratif de première instance (56).(52)
 Paiement partiel
-Source SILGENEVE PUBLIC, 32
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-3
-
-Le montant non contesté des droits d'enregistrement doit être versé à la caisse de l'Etat, au plus tard dans le
-délai légal de paiement des droits; à l'expiration de ce délai, le Tribunal administratif de première instance(56)
-peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169.(52)
+3 Le montant non contesté des droits d'enregistrement doit être versé à la caisse de l'Etat, au plus tard dans le
+délai légal de paiement des droits; à l'expiration de ce délai, le Tribunal administratif de première instance (56)
+peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169. (52)
 4 (23)
 
 Notification de la décision
-La décision du Tribunal administratif de première instance(56) est notifiée aux deux parties, en copie certifiée
+5 La décision du Tribunal administratif de première instance (56) est notifiée aux deux parties, en copie certifiée
+
 conforme, par lettre recommandée, avec accusé de réception.(52)
-5
+Source SILGENEVE PUBLIC, 32
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
 Art. 180 Recours à la chambre administrative de la Cour de justice(56)
-1
-En cas de recours à la chambre administrative de la Cour de justice(56) contre la décision du Tribunal
+1 En cas de recours à la chambre administrative de la Cour de justice (56) contre la décision du Tribunal
 administratif de première instance(56), si le débiteur n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat
-peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(52)
-2
-Ce jugement est immédiatement exécutoire.(35)
+peut, à la première audience, obtenir par provision jugement pour la somme reconnue. (52)
+2 Ce jugement est immédiatement exécutoire.(35)
 Art. 181 Remise exceptionnelle
-1
-Dans des cas exceptionnels, une remise partielle des droits d'enregistrement peut être accordée par le
-département des finances, des ressources humaines et des affaires extérieures(66) au débiteur qui se trouve, par
+1 Dans des cas exceptionnels, une remise partielle des droits d'enregistrement peut être accordée par le
+département des finances, des ressources humaines et des affaires extérieures (66) au débiteur qui se trouve, par
 suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la
-somme due aurait pour lui des conséquences particulièrement dures.(51)
+somme due aurait pour lui des conséquences particulièrement dures. (51)
 Procédure
-2
-La demande de remise partielle des droits doit être présentée dans le délai de réclamation; toutefois, en cas
+2 La demande de remise partielle des droits doit être présentée dans le délai de réclamation; toutefois, en cas
 de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les 30 jours de la date où
 la taxation est devenue définitive.
-3
-Elle est adressée au département des finances, des ressources humaines et des affaires extérieures(66), par
-écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives.(51)
-4
-Les décisions du département des finances, des ressources humaines et des affaires extérieures(66) ouvrent
+3 Elle est adressée au département des finances, des ressources humaines et des affaires extérieures (66), par
+écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives. (51)
+4 Les décisions du département des finances, des ressources humaines et des affaires extérieures (66) ouvrent
 les mêmes voies de droit que les décisions de taxation.(51)
 Art. 182 Restitution des droits
-1
-Le débiteur des droits peut demander, dans le délai d’une année à compter de l’enregistrement de l’acte ou
+1 Le débiteur des droits peut demander, dans le délai d’une année à compter de l’enregistrement de l’acte ou
 de l’opération, restitution de l’indu, avec intérêts au taux fixé selon les dispositions de l’article 28 de la loi relative
 à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin
 2008, s’il établit :(51)
 a) qu’il a payé une somme supérieure au montant qui lui était réclamé;
-b) qu’une erreur de calcul ou de taux a été commise par l’administration de l’enregistrement(61) concernant la
+b) qu’une erreur de calcul ou de taux a été commise par l’administration de l’enregistrement (61) concernant la
 taxation de l’acte ou de l’opération;
 c) que tout ou partie de la taxation constitue manifestement un déni de justice.
-2
-La demande motivée est adressée au département des finances, des ressources humaines et des affaires
+2 La demande motivée est adressée au département des finances, des ressources humaines et des affaires
 extérieures(66), par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
-3
-La décision du département des finances, des ressources humaines et des affaires extérieures(66) est
+3 La décision du département des finances, des ressources humaines et des affaires extérieures (66) est
 susceptible des recours prévus aux articles 179 et 180.
 
 Titre XXV
@@ -2464,41 +2103,34 @@ Titre XXV
 Computation des délais et prescription
 
 Art. 183 Computation des délais
-1
-Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour.
-2
-Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir
+1 Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour.
+2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir
 duquel il court.
-3
-S’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois.
-4
-Lorsque le dernier jour du délai tombe sur un samedi, un dimanche ou un jour légalement férié, le délai expire
+3 S’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois.
+4 Lorsque le dernier jour du délai tombe sur un samedi, un dimanche ou un jour légalement férié, le délai expire
 à la fin du premier jour ouvrable suivant.
-5
-Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 162
-et 184 de la présente loi ou en cas de décès de la partie à laquelle ils s’appliquent.(55)
+5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 162
+et 184 de la présente loi ou en cas de décès de la partie à laquelle ils s’appliquent. (55)
 Art. 184 Prolongation de délais
-1
-La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie
+1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie
 grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en
 temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement.
 2 (52)
+3 Le
 
+conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires
+extérieures(66) statue sur la prolongation du délai en matière de réclamation tardive.
+4 Le Tribunal administratif de première instance(56) statue sur la prolongation de délai en matière de recours
+tardif.(52)
+5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 179 et 180.
+Art. 185
+
+Prescription en matière fiscale
 Source SILGENEVE PUBLIC, 33
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-3
+1 Le droit de l’Etat d’assujettir aux droits d’enregistrement se prescrit par :
 
-Le conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires
-extérieures(66) statue sur la prolongation du délai en matière de réclamation tardive.
-4
-Le Tribunal administratif de première instance(56) statue sur la prolongation de délai en matière de recours
-tardif.(52)
-5
-Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 179 et 180.
-Art. 185 Prescription en matière fiscale
-1
-Le droit de l’Etat d’assujettir aux droits d’enregistrement se prescrit par :
 a) 2 ans :
 1° à compter du jour de l’enregistrement de l’acte ou de l’opération, en cas de perception insuffisante à la
 suite d’une estimation erronée d’un élément de l’acte ou de l’opération enregistrée, d’une erreur de
@@ -2517,51 +2149,38 @@ b) 5 ans :
 être assujetti à cette formalité,
 2° à compter du jour de l’enregistrement de l’acte ou de l’opération en cas d’omission, de fausse déclaration
 des biens ou de simulation.
-2
-Toutefois, la prescription de 5 ans ne court que du décès du donateur pour les donations faites aux héritiers
+2 Toutefois, la prescription de 5 ans ne court que du décès du donateur pour les donations faites aux héritiers
 légaux et institués.
-3
-Sans préjudice des dispositions ci-dessus, les droits d’enregistrement, intérêts, amendes, frais et débours se
+3 Sans préjudice des dispositions ci-dessus, les droits d’enregistrement, intérêts, amendes, frais et débours se
 prescrivent par 5 ans à compter de leur exigibilité.
-4
-Les articles 129 et 142 du code des obligations sont applicables par analogie.
+4 Les articles 129 et 142 du code des obligations sont applicables par analogie.
 
 Titre XXVI
 
 Dispositions finales et transitoires
 
 Art. 186 Dispositions finales
-1
-Ne s'appliquent pas aux droits d'enregistrement les articles 92 à 265 et 285 de la loi générale sur les
+1 Ne s'appliquent pas aux droits d'enregistrement les articles 92 à 265 et 285 de la loi générale sur les
 contributions publiques, du 9 novembre 1887.(51)
-2
-Toutefois, restent applicables les dispositions résultant de lois, de règlements ou d’arrêtés particuliers, non
+2 Toutefois, restent applicables les dispositions résultant de lois, de règlements ou d’arrêtés particuliers, non
 incorporés dans la présente loi, même s’ils se réfèrent à l’un des articles mentionnés à l’alinéa précédent.
 Art. 187 Entrée en vigueur
 La présente loi entre en vigueur le 1er janvier 1970.
 Art. 188 Dispositions transitoires
-1
-Les actes et opérations enregistrés avant l’entrée en vigueur de la présente loi restent soumis aux dispositions
+1 Les actes et opérations enregistrés avant l’entrée en vigueur de la présente loi restent soumis aux dispositions
 des lois qui étaient alors en vigueur, sauf en ce qui concerne les attributions et compétences administratives,
 le contrôle, les modalités de paiement, de recouvrement et de recours, qui sont régis par la présente loi.
-2
-Les actes et opérations antérieurs à l’entrée en vigueur de la présente loi, dont l’enregistrement n’était pas
+2 Les actes et opérations antérieurs à l’entrée en vigueur de la présente loi, dont l’enregistrement n’était pas
 obligatoire, demeurent exemptés de l’enregistrement, sous réserve de l’article 13 de la loi sur les droits de
 succession, du 26 novembre 1960.
 Art. 189(28) Liquidation de sociétés immobilières
-1
-En cas de liquidation d’une société immobilière fondée avant le 1er janvier 1995 et de transfert de la propriété
+1 En cas de liquidation d’une société immobilière fondée avant le 1 er janvier 1995 et de transfert de la propriété
 de l’immeuble à son actionnaire, le droit de vente prévu à l’article 33 est réduit de moitié.
-2
-La liquidation et le dépôt de la réquisition de radiation de la société immobilière doivent intervenir au plus tard
+2 La liquidation et le dépôt de la réquisition de radiation de la société immobilière doivent intervenir au plus tard
 le 31 décembre 2003.(37)
-3
-Le droit de vente prévu à l’article 33 est également réduit de moitié dans les cas prévus à l’article 42, alinéa
+3 Le droit de vente prévu à l’article 33 est également réduit de moitié dans les cas prévus à l’article 42, alinéa
 5, de la loi sur l’imposition des personnes morales, du 23 septembre 1994, si le transfert de l’immeuble à
-l’actionnaire est inscrit au Registre foncier au plus tard le 31 décembre 2003.(37)
-Source SILGENEVE PUBLIC, 34
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+l’actionnaire est inscrit au Registre foncier au plus tard le 31 décembre 2003. (37)
 
 RSG
 
@@ -2569,7 +2188,24 @@ Intitulé
 
 D 3 30 L sur les droits d’enregistrement
 Modifications et commentaire :
-1. n.t. : 180/1; a. : 179/6-7
+1. n.t. : 180/1; a. : 179/6, 179/7
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+09.10.1969
+
+01.01.1970
+
+29.05.1970
+
+21.06.1971
+Source SILGENEVE PUBLIC, 34
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 2. n.t. : 28/1d selon statuts approuvés par
 le Conseil d’Etat
 3. n.t. : 28/1o
@@ -2591,7 +2227,7 @@ applicable
 12. n.t. : 155/b
 13. n. : 17A, 185/1a 3°; n.t. : 17
 14. n.t. : 8/7, 59/3, 84, titre XI, 91, 102/1,
-104-105;
+104, 105;
 a. : 94
 15. n. : 48/2 dérogation temporaire (du
 01.01.1986 au 31.12.1989) au taux de
@@ -2599,20 +2235,22 @@ a. : 94
 16. n.t. : 125/h, 128/c
 17. n.t. : 6/h, 163/6, 180/4
 18. n.t. : 6/l
-19. n.t. : 62/2-3, 90/a, 113/b; a. : 116/a, 121/j
+19. n.t. : 62/2, 62/3, 90/a, 113/b;
+a. : 116/a, 121/j
 20. n.t. : 48/2 dérogation temporaire (du
 01.01.1990 au 31.12.1991) au taux de
 48/1
-21. n.t. : 28/1e-h
+21. n.t. : 28/1e, 28/1f, 28/1g, 28/1h
 22. n.t. : 48/2 dérogation temporaire (du
 01.01.1992 au 31.12.1992) au taux de
 48/1
 a. Taux de 48/1 à nouveau applicable du
 fait de la caducité de 48/2
 23. n. : 167A;
-n.t. : 168, 174/1, 174/2b-c, 182/1 phr. 1;
-a. : 167/2, 174/3-4, 174/6-7, 178/5,
-179/4, 180/5
+n.t. : 168, 174/1, 174/2b, 174/2c, 182/1
+phr. 1;
+a. : 167/2, 174/3, 174/4, 174/6, 174/7,
+178/5, 179/4, 180/5
 24. n. : 35A, 63A, 73A;
 n.t. : 35/1, 63 (note), 72 (note), 73;
 a. : 43, 63/2
@@ -2620,21 +2258,15 @@ a. : 43, 63/2
 26. n.t. : 52/3, 57
 27. n.t. : dénomination du département
 (54/2, 54/4, 151, 169/2, 177/8, 178/3,
+178/6, 179/1, 181/1, 181/3, 181/4, 182/2,
+182/3, 184/3)
+28. n. : 189
+29. n.t. : 54/5, 48/2 dérogation temporaire
+(du 01.01.1995 au 31.12.1997) au taux
+de 48/1
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-09.10.1969
-
-01.01.1970
-
-29.05.1970
 20.11.1970
 
-21.06.1971
 —
 
 19.02.1971
@@ -2679,12 +2311,14 @@ vigueur
 10.04.1987
 05.06.1987
 04.11.1988
-02.03.1990
 
 13.06.1987
 01.08.1987
 01.08.1987
 01.01.1989
+
+02.03.1990
+
 01.01.1990
 
 09.11.1990
@@ -2713,15 +2347,15 @@ vigueur
 01.07.1994
 25.06.1994
 
+23.06.1994
+16.12.1994
+
+01.01.1995
+01.01.1995
+
 Source SILGENEVE PUBLIC, 35
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-178/6, 179/1, 181/1, 181/3-4, 182/2-3,
-184/3)
-28. n. : 189
-29. n.t. : 54/5, 48/2 dérogation temporaire
-(du 01.01.1995 au 31.12.1997) au taux
-de 48/1
 30. n.t. : 48/2 dérogation temporaire (du
 01.01.1996 au 31.12.1997) au taux de
 48/1
@@ -2733,7 +2367,8 @@ de 48/1
 01.01.1998 au 31.12.1998) au taux de
 48/1
 35. n.t. : 28/1e, 28/3, 180/1;
-a. : 28/1f-g, 180/2 (d. : 180/3-4 >> 180/23)
+a. : 28/1f, 28/1g, 180/2 (d. : 180/3-4 >>
+180/2-3)
 36. n.t. : 48/2 dérogation temporaire (du
 01.01.1999 au 31.12.1999) au taux de
 48/1
@@ -2748,7 +2383,7 @@ a. : 28/1f-g, 180/2 (d. : 180/3-4 >> 180/23)
 41. n. : 48/3; n.t. : 48/2
 42. n. : 8A
 43. n. : (d. : 19/1-7 >> 19/2-8) 19/1, 27A;
-n.t. : 6/t, 19/2, 19/4, 19/5, 24-25, 27/1a,
+n.t. : 6/t, 19/2, 19/4, 19/5, 24, 25, 27/1a,
 29/3, 30/1, 36, 62/4, 69;
 a. : 20
 44. n.t. : 48/2
@@ -2773,12 +2408,12 @@ l’impôt), du 22 septembre 2000 » par
 « loi sur l’imposition des personnes
 physiques, du 27 septembre 2009 » :
 27A/2
-
-23.06.1994
-16.12.1994
-
-01.01.1995
-01.01.1995
+54. n.t. : 177/8
+55. n.t. : 6/h, 6/n, 10/3, 121/o, 125/c, 125/g,
+128/g, 133, 163/6, 173, 183/5;
+a. : 125/d, 180/3
+56. n.t. : rectification selon 7C/1, B 2 05
+(chap. III du titre XIX, 134/2, 149/5b,
 
 15.12.1995
 
@@ -2854,15 +2489,18 @@ physiques, du 27 septembre 2009 » :
 
 01.01.2010
 
+26.09.2010
+28.11.2010
+
+01.01.2011
+01.01.2011
+
+01.01.2011
+
+01.01.2011
 Source SILGENEVE PUBLIC, 36
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-54. n.t. : 177/8
-55. n.t. : 6/h, 6/n, 10/3, 121/o, 125/c, 125/g,
-128/g, 133, 163/6, 173, 183/5;
-a. : 125/d, 180/3
-56. n.t. : rectification selon 7C/1, B 2 05
-(chap. III du titre XIX, 134/2, 149/5b,
 179 (note), 179/1, 179/2, 179/3, 179/5,
 180 (note), 180/1, 184/4)
 57. n.t. : 137/1
@@ -2898,16 +2536,7 @@ a. : 153
 (54/2, 54/4, 151, 169/2, 177/8, 178/3,
 178/6, 179/1, 181/1, 181/3, 181/4, 182/2,
 182/3, 184/3)
-
-26.09.2010
-28.11.2010
-
-01.01.2011
-01.01.2011
-
-01.01.2011
-
-01.01.2011
+67. n.t. : 6/u, 28/2
 
 14.10.2011
 18.11.2011
@@ -2938,5 +2567,9 @@ a. : 153
 01.01.2020
 01.01.2022
 29.08.2023
+
+13.10.2023
+
+09.12.2023
 
 Source SILGENEVE PUBLIC, 37
