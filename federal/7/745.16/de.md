@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/741"
 title: "Verordnung vom 11. November 2009 über die Abgeltung des regionalen Personenverkehrs (ARPV)"
 short: "ARPV"
 lang: "de"
-version: "2019-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20191215/de/xml/fedlex-data-admin-ch-eli-cc-2009-741-20191215-de-xml-2.xml"
+version: "2023-12-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20231210/de/xml/fedlex-data-admin-ch-eli-cc-2009-741-20231210-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Abgeltung des regionalen Personenverkehrs
 
 (ARPV)
 
-vom 11. November 2009 (Stand am 15. Dezember 2019)
+vom 11. November 2009 (Stand am 10. Dezember 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 30 Absatz 3 und 63 Absatz 1 des Personenbeförderungsgesetzes vom 20. März 2009[^1] (PBG), <br>Artikel 97 des Eisenbahngesetzes vom 20. Dezember 1957[^2] (EBG) <br>und Artikel 26 des Seilbahngesetzes vom 23. Juni 2006[^3], [^4]
+gestützt auf die Artikel 30 Absatz 3 und 63 Absatz 1 des Personenbeförderungsgesetzes vom 20. März 2009[^1] (PBG), <br>Artikel 97 des Eisenbahngesetzes vom 20. Dezember 1957[^2] (EBG) <br>und Artikel 26 des Seilbahngesetzes vom 23. Juni 2006[^3],[^4]
 
 verordnet:
 
@@ -663,7 +663,7 @@ Anhang 2
 
 | Kanton | Kantonsbeteiligung (in %) |
 |---|---|
-|  | Fahrplanjahre <br>2020–2023 |
+|  | Fahrplanjahre <br>2020–2024 |
 | ZH | 67 |
 | BE | 46 |
 | LU | 52 |
@@ -720,5 +720,5 @@ Anhang 2
 [^27]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2013 angepasst.
 [^28]: SR 616.1
 [^29]: Eingefügt durch Ziff. I der V vom 14. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4165).
-[^30]: [AS 1996 169, 2007 5823 Ziff. I 11, 2009 5959 Ziff. I 3, 2011 5261, 2013 1641]
+[^30]: [AS 1996 169; 2007 5823 Ziff. I 11; 2009 5959 Ziff. I 3; 2011 5261; 2013 1641]
 [^31]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1701).
