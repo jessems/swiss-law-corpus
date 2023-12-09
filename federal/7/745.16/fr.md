@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/741"
 title: "Ordonnance du 11 novembre 2009 sur l'indemnisation du trafic régional de voyageurs (OITRV)"
 short: "OITRV"
 lang: "fr"
-version: "2019-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20191215/fr/xml/fedlex-data-admin-ch-eli-cc-2009-741-20191215-fr-xml-2.xml"
+version: "2023-12-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20231210/fr/xml/fedlex-data-admin-ch-eli-cc-2009-741-20231210-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’indemnisation du trafic régional de voyageurs
 
 (OITRV)
 
-du 11 novembre 2009 (Etat le 15 décembre 2019)
+du 11 novembre 2009 (État le 10 décembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -663,7 +663,7 @@ Annexe 2
 
 | Canton | Participation cantonale (en %) |
 |---|---|
-|  | Années de l’horaire <br>2020 à 2023 |
+|  | Années de l’horaire <br>2020 à 2024 |
 | ZH | 67 |
 | BE | 46 |
 | LU | 52 |
