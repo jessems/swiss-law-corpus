@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2023-11-28"
-source: "https://www.lexfind.ch/tolv/233002/de"
+version: "2023-12-12"
+source: "https://www.lexfind.ch/tolv/233075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 28. November 2023)
+vom 4. Juli 2017 (Stand 12. Dezember 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -111,6 +111,7 @@ Ufhusen *
 Schwarzenberg *
 Hildisrieden *
 Schlierbach *
+Schongau *
 
 4. März 2018
 9. März 2018
@@ -144,6 +145,7 @@ Schlierbach *
 7. Juli 2022
 23. Mai 2023
 20. Juni 2023
+5. Juni 2023
 
 3. Juli 2018
 19. März 2019
@@ -177,6 +179,7 @@ Schlierbach *
 31. Oktober 2023
 28. November 2023
 28. November 2023
+12. Dezember 2023
 
 Nr. 736a
 
@@ -506,6 +509,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Hildisrieden"
 Ziff. 1 Abs. 1, Tabelle,
 "Schlierbach"
+Ziff. 1 Abs. 1, Tabelle,
+"Schongau"
 
 Nr. 736a
 Beschlussdatum
@@ -535,6 +540,14 @@ G 2023-093
 eingefügt
 
 G 2023-093
+
+12.12.2023
+
+12.12.2023
+
+eingefügt
+
+G 2023-101
 
 Nr. 736a
 
@@ -874,6 +887,10 @@ Inkrafttreten
 
 28.11.2023
 
+12.12.2023
+
+12.12.2023
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -881,6 +898,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Hildisrieden"
 Ziff. 1 Abs. 1, Tabelle,
 "Schlierbach"
+Ziff. 1 Abs. 1, Tabelle,
+"Schongau"
 
 Änderung
 eingefügt
@@ -895,3 +914,7 @@ G 2023-093
 eingefügt
 
 G 2023-093
+
+eingefügt
+
+G 2023-101
