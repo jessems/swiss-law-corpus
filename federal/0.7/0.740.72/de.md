@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und Strasse (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2022-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20221221/de/xml/fedlex-data-admin-ch-eli-cc-2002-257-20221221-de-xml-2.xml"
+version: "2023-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20231214/de/xml/fedlex-data-admin-ch-eli-cc-2002-257-20231214-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen <br>zwischen der Schweizerischen Eidgenossenschaft <br>und der Europäi
 
 Abgeschlossen am 21. Juni 1999 <br>Von der Bundesversammlung genehmigt am 8. Oktober 1999[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000 <br>In Kraft getreten am 1. Juni 2002
 
-(Stand am 21. Dezember 2022)
+(Stand am 14. Dezember 2023)
 
 Die Schweizerische Eidgenossenschaft,
 
@@ -723,7 +723,7 @@ Verordnung (EU) 2016/403 der Kommission vom 18. März 2016 zur Ergänzung der Ve
 
 Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Strassentransports ausüben, ABl. L 80 vom 23.3.2002, S. 35.
 
-Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15. Juli 2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. L 226 vom 10.9.2003, S. 4.[^14]
+Richtlinie (EU) 2022/2561 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr (kodifizierter Text), ABl. L 330 vom 23.12.2022, S. 46.
 
 Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates vom 15. März 2006 zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr und zur Änderung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 2135/98 des Rates sowie zur Aufhebung der Verordnung (EWG) Nr. 3820/85 des Rates, ABl. L 102 vom 11.4.2006, S. 1; zuletzt geändert durch die Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates vom 4. Februar 2014, ABl. L 60 vom 28.2.2014, S. 1.
 
@@ -775,7 +775,7 @@ Gefahrguttransporte
 
 Richtlinie (EU) 2022/1999 des Europäischen Parlaments und des Rates vom 19. Oktober 2022 über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Strasse (kodifizierter Text; ABl. L 274, 24.10.2022, S. 1).
 
-Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland, ABl. L 260 vom 30.9.2008, S. 13; zuletzt geändert durch Delegierte Richtlinie (EU) 2020/1833 der Kommission vom 2. Oktober 2020, ABl. L 408 vom 4.12.2020, S. 1.
+Richtlinie (EU) 2008/68/EG des Europäischen Parlaments und des Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland, ABl. L 260 vom 30.9.2008, S. 13; zuletzt geändert durch Delegierte Richtlinie (EU) 2022/2407 der Kommission vom 20. September 2022, ABl. L 317 vom 9.12.2022, S. 64.
 
 Für die Zwecke dieses Abkommens gelten in Bezug auf die Richtlinie 2008/68/EG für die Schweiz folgende Ausnahmeregelungen:
 
@@ -1022,32 +1022,36 @@ In der Schweiz gelten die folgenden nationalen Vorschriften nach Artikel 6 des B
 - – CH-TSI LOC&PAS-003 (Version 2.0, Juni 2021): Enge Radien r < 250 m;
 - – CH-TSI LOC&PAS-006 (Version 2.0, Juni 2021): Zulassung von Fahrzeugen mit Neigeeinrichtung nach Reihe N;
 - – CH-TSI LOC&PAS-007 (Version 2.0, Juni 2021): Spurkranzschmierung;
-- – CH-TSI LOC&PAS-009 (Version 1.0, Juni 2015): Abgasemissionen thermischer Fahrzeuge (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 2016/1628 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
+- – CH-TSI LOC&PAS-009 (Version 1.0, Juni 2015): Abgasemissionen thermischer Fahrzeuge (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 2016/1628 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
 - – CH-TSI LOC&PAS-011 (Version 2.0, Juni 2021): Traktionsleistungsbegrenzung;
 - – CH-TSI LOC&PAS-012 (Version 1.0, Juli 2016): Admittanz;
 - – CH-TSI LOC&PAS-013 (Version 1.0, Juli 2016): Stromabnehmer/Fahrleitung-Interaktion;
 - – CH-TSI LOC&PAS-014*a* (Version 2.0, Juni 2021): Kompatibilität der Fahrzeugmerkmale mit Zugortungsanlagen/Gleisfreimeldeeinrichtungen auf der Basis von Gleisstromkreisen;
 - – CH-TSI LOC&PAS-014*b* (Version 2.0, Juni 2021): Kompatibilität der Fahrzeugmerkmale mit Zugortungsanlagen/Gleisfreimeldeeinrichtungen auf der Basis von Achszählern;
-- – CH-TSI LOC&PAS-019 (Version 2.0, Juni 2019): Das «non leading input signal» (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
-- – CH-TSI LOC&PAS-020 (Version 2.0, Juni 2019): Das «sleeping input signal» bei Vielfachsteuerung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
+- – CH-TSI LOC&PAS-019 (Version 2.0, Juni 2019): Das «non leading input signal» (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
+- – CH-TSI LOC&PAS-020 (Version 2.0, Juni 2019): Das «sleeping input signal» bei Vielfachsteuerung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
 - – CH-TSI LOC&PAS-022 (Version 2.1, Juni 2021): Rückstellung der Zwangsbremse;
-- – CH-TSI LOC&PAS-025 (Version 2.0, Juni 2019): Gehemmte Bedienbarkeit zum Abtrennen der ETCS-Fahrzeugausrüstung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
+- – CH-TSI LOC&PAS-025 (Version 2.0, Juni 2019): Gehemmte Bedienbarkeit zum Abtrennen der ETCS-Fahrzeugausrüstung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
 - – CH-TSI LOC&PAS-026 (Version 2.0, Juni 2019): Verbot von SIGNUM/ZUB auf Fahrzeugen mit ERTMS/ETCS Baseline 3;
-- – CH-TSI LOC&PAS-027 (Version 2.0, Juni 2019): Manuelle Funkfernsteuerung im Rangierbetrieb (Betriebsart «Shunting») (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
+- – CH-TSI LOC&PAS-027 (Version 2.0, Juni 2019): Manuelle Funkfernsteuerung im Rangierbetrieb (Betriebsart «Shunting») (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
 - – CH-TSI LOC&PAS-030 (Version 2.0, Juni 2021): Einsatz haftreibungsfreier Bremssysteme;
-- – CH-TSI LOC&PAS-031 (Version 2.1, November 2020): Sichere Traktionsabschaltung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
-- – CH-TSI LOC&PAS-035 (Version 2.1, November 2020): Ausreichende Bremsleistung bei Zwangsbremsung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
-- – CH-TSI LOC&PAS-036 (Version 2.0, Juni 2019): Fahrzeuge mit einem Führerpult für beide Fahrrichtungen (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen).
+- – CH-TSI LOC&PAS-031 (Version 2.1, November 2020): Sichere Traktionsabschaltung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
+- – CH-TSI LOC&PAS-035 (Version 2.1, November 2020): Ausreichende Bremsleistung bei Zwangsbremsung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
+- – CH-TSI LOC&PAS-036 (Version 2.0, Juni 2019): Fahrzeuge mit einem Führerpult für beide Fahrrichtungen (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen).
 
 Verordnung (EU) Nr. 1303/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität bezüglich der «Sicherheit in Eisenbahntunneln» im Eisenbahnsystem der Europäischen Union, ABl. L 356 vom 12.12.2014, S. 394; zuletzt geändert durch Durchführungsverordnung (EU) 2019/776 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 108.
 
-Verordnung (EU) Nr. 1304/2014 der Kommission vom 26. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge – Lärm» sowie zur Änderung der Entscheidung 2008/232/EG und Aufhebung des Beschlusses 2011/229/EU, ABl. L 356 vom 12.12.2014, S. 421.
+Verordnung (EU) Nr. 1304/2014 der Kommission vom 26. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge – Lärm» sowie zur Änderung der Entscheidung 2008/232/EG und Aufhebung des Beschlusses 2011/229/EU, ABl. L 356 vom 12.12.2014, S. 421; zuletzt geändert durch Durchführungsverordnung (EU) 2019/774 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 89.
 
 Verordnung (EU) Nr. 1305/2014 der Kommission vom 11. Dezember 2014 über die technische Spezifikation für die Interoperabilität zum Teilsystem «Telematikanwendungen für den Güterverkehr» des Eisenbahnsystems in der Europäischen Union und zur Aufhebung der Verordnung (EG) Nr. 62/2006, ABl. L 356 vom 12.12.2014, S. 438; zuletzt geändert durch Durchführungsverordnung (EU) 2019/778 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 356.
 
 Durchführungsverordnung (EU) 2015/171 der Kommission vom 4. Februar 2015 über bestimmte Aspekte des Verfahrens der Genehmigung von Eisenbahnunternehmen, ABl. L 29 vom 5.2.2015, S. 3.
 
+Durchführungsverordnung (EU) 2015/429 der Kommission vom 13. März 2015 zur Festlegung der Modalitäten für die Anlastung der Kosten von Lärmauswirkungen, ABl. L 70 vom 13.3.2015, S. 36.
+
 Durchführungsverordnung (EU) 2015/909 der Kommission vom 12. Juni 2015 über die Modalitäten für die Berechnung der Kosten, die unmittelbar aufgrund des Zugbetriebs anfallen, ABl. L 148 vom 13.6.2015, S. 17.
+
+Durchführungsverordnung (EU) 2015/1100 der Kommission vom 7. Juli 2015 über die Berichtspflichten der Mitgliedstaaten im Rahmen der Überwachung des Schienenverkehrsmarkts, ABl. L 181 vom 9.7.2015, S. 1.
 
 Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über die Interoperabilität des Eisenbahnsystems in der Europäischen Union, ABl. L 138 vom 26.5.2016, S. 44; nur die folgenden Bestimmungen finden in der Schweiz Anwendung: Artikel 7 (Abs. 1 bis 3), Artikel 8 bis 10, Artikel 12, Artikel 15, Artikel 17, Artikel 21 (ohne Abs. 7), Artikel 22 bis 25, Artikel 27 bis 42, Artikel 44, Artikel 45 und Artikel 49 sowie die Anhänge II, III und IV.
 
@@ -1058,23 +1062,23 @@ Verordnung (EU) 2016/919 der Kommission vom 27. Mai 2016 über die technische Sp
 In der Schweiz gelten die folgenden nationalen Vorschriften nach Artikel 6 des Beschlusses Nr. 2/2019 des Gemischten Ausschusses:
 
 - – CH-TSI CCS-003 (Version 2.0, Juni 2019): Aktivierung/Deaktivierung der Weiterleitung des Pakets 44 an SIGNUM/ZUB;
-- – CH-TSI CCS-006 (Version 2.1, November 2020): Verlust «non leading permitted» in der Betriebsart «Non Leading» (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
+- – CH-TSI CCS-006 (Version 2.1, November 2020): Verlust «non leading permitted» in der Betriebsart «Non Leading» (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
 - – CH-TSI CCS-007 (Version 3.0, November 2020): Bremskurvenvorgabe für ERTMS/ETCS Baseline 2;
 - – CH-TSI CCS-008 (Version 3.0, Juni 2021): Minimal implementierte Change Requests;
 - – CH-TSI CCS-011 (Version 2.0, Juni 2019): Euroloop-Funktionalität;
 - – CH-TSI CCS-015 (Version 2.0, Juni 2019): Gleichzeitiges Beherrschen von zwei GSM-R-Datenkanälen;
 - – CH-TSI CCS-016 (Version 3.0, Juni 2021): Verwendung länderspezifischer Projektierung und Funktionen;
 - – CH-TSI CCS-018 (Version 2.0, Juni 2019): Verbot von Level STM/NTC für SIGNUM/ZUB;
-- – CH-TSI CCS-019 (Version 3.0, November 2020): Übernahme und Anzeige von Zugdaten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
+- – CH-TSI CCS-019 (Version 3.0, November 2020): Übernahme und Anzeige von Zugdaten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
 - – CH-TSI CCS-022 (Version 2.0, Juni 2019): Rückwärtsfahren in der Betriebsart «Unfitted»;
 - – CH-TSI CCS-023 (Version 2.0, Juni 2019): Anzeige von Textmeldungen;
 - – CH-TSI CCS-024 (Version 3.0, Juni 2021): Zugdaten: NC_TRAIN, M_AXLELOAD, V_MAXTRAIN;
-- – CH-TSI CCS-026 (Version 2.1, November 2020): Online-Monitoring der Streckenausrüstung auf Fahrzeugen (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
-- – CH-TSI CCS-032 (Version 2.1, November 2020): Einmalige Zugnummerneingabe für die ETCS-Fahrzeugausrüstung und das GSM-R-CabRadio (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
-- – CH-TSI CCS-033 (Version 1.1, November 2020): GSM-R Voice Funktionalitäten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
+- – CH-TSI CCS-026 (Version 2.1, November 2020): Online-Monitoring der Streckenausrüstung auf Fahrzeugen (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
+- – CH-TSI CCS-032 (Version 2.1, November 2020): Einmalige Zugnummerneingabe für die ETCS-Fahrzeugausrüstung und das GSM-R-CabRadio (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
+- – CH-TSI CCS-033 (Version 1.1, November 2020): GSM-R Voice Funktionalitäten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
 - – CH-TSI CCS-034 (Version 1.0, Juni 2019): Betriebsart «Non Leading»;
-- – CH-TSI CCS-038 (Version 1.1, November 2020): Offenbarung bei grosser Aufweitung des Odometrie-Vertrauensintervalls (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen);
-- – CH-CSM-RA-001 (Version 1.0, Juni 2019): Sicherheitsnachweiskonzept für die Erlangung einer ETCS-Zulassung in der Schweiz (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2023 zu überprüfen).
+- – CH-TSI CCS-038 (Version 1.1, November 2020): Offenbarung bei grosser Aufweitung des Odometrie-Vertrauensintervalls (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen);
+- – CH-CSM-RA-001 (Version 1.0, Juni 2019): Sicherheitsnachweiskonzept für die Erlangung einer ETCS-Zulassung in der Schweiz (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2024 zu überprüfen).
 
 Durchführungsverordnung (EU) 2018/545 der Kommission vom 4. April 2018 über die praktischen Modalitäten für die Genehmigung für das Inverkehrbringen von Schienenfahrzeugen und die Genehmigung von Schienenfahrzeugtypen gemäss der Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates, ABl. L 90 vom 6.4.2018, S. 66.
 
@@ -1097,6 +1101,8 @@ In der Schweiz gelten die folgenden nationalen Vorschriften nach Artikel 6 des B
 Durchführungsverordnung (EU) 2019/777 der Kommission vom 16. Mai 2019 zu gemeinsamen Spezifikationen für das Eisenbahn-Infrastrukturregister und zur Aufhebung des Durchführungsbeschlusses 2014/880/EU der Kommission, ABl. L 139 I vom 27.5.2019, S. 312.
 
 Empfehlung (EU) 2019/780 der Kommission vom 16. Mai 2019 über praktische Festlegungen für die Ausstellung von Sicherheitsgenehmigungen für Infrastrukturbetreiber, ABl. L 139 I vom 27.5.2019, S. 390.
+
+Durchführungsbeschluss (EU) 2020/453 der Kommission vom 27. März 2020 über die harmonisierten Normen für Eisenbahnprodukte zur Unterstützung der Richtlinie 2008/57/EG des Europäischen Parlaments und des Rates über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft, ABl. L 95 vom 30.3.2020, S. 1.
 
 ## Abschnitt 5: Sonstige Bereiche
 
@@ -1133,14 +1139,14 @@ Anhang 3
 
 (Wortlaut in der, in den oder in einer der Amtssprachen des Mitgliedstaats, der die Lizenz erteilt)
 
-| Nationalitätszeichen[^15] des Mitgliedstaates, der die Lizenz erteilt |  | Bezeichnung der zuständigen Behörde oder Stelle |
+| Nationalitätszeichen[^14] des Mitgliedstaates, der die Lizenz erteilt |  | Bezeichnung der zuständigen Behörde oder Stelle |
 |---|---|---|
 
 # Lizenz Nr. …….. <br>oder <br>beglaubigte Kopie der Gemeinschaftslizenz Nr. ……..
 
 # für den grenzüberschreitenden gewerblichen Güterkraftverkehr
 
-Diese Lizenz berechtigt[^16]
+Diese Lizenz berechtigt[^15]
 
 auf allen Verkehrsverbindungen für die Wegstrecken in der Gemeinschaft zum grenzüberschreitenden gewerblichen Güterkraftverkehr im Sinne der Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs und der allgemeinen Bestimmungen dieser Lizenz.
 
@@ -1148,7 +1154,7 @@ auf allen Verkehrsverbindungen für die Wegstrecken in der Gemeinschaft zum gren
 |---|---|
 | Dieses Lizenz ist gültig vom …………………………………………………………….. | <br>bis ……………………………………………. |
 | Erteilt in ……………………………………………… | am …………………………………………………… |
-| ………………………………………………………………………..[^17] |  |
+| ………………………………………………………………………..[^16] |  |
 
 (b)
 
@@ -1178,7 +1184,7 @@ Sie kann von der zuständigen Behörde des Mitgliedstaats, der sie ausgestellt h
 
 Das Original der Lizenz ist vom Transportunternehmen aufzubewahren.
 
-Eine beglaubigte Abschrift der Lizenz ist im Fahrzeug mitzuführen[^18]. Bei Fahrzeugkombinationen ist sie im Kraftfahrzeug mitzuführen. Sie gilt für die gesamte Fahrzeugkombination auch dann, wenn der Anhänger oder Sattelanhänger nicht auf den Namen des Lizenzinhabers amtlich zugelassen oder zum Verkehr zugelassen sind oder wenn sie in einem anderen Staat amtlich zugelassen oder zum Verkehr zugelassen sind.
+Eine beglaubigte Abschrift der Lizenz ist im Fahrzeug mitzuführen[^17]. Bei Fahrzeugkombinationen ist sie im Kraftfahrzeug mitzuführen. Sie gilt für die gesamte Fahrzeugkombination auch dann, wenn der Anhänger oder Sattelanhänger nicht auf den Namen des Lizenzinhabers amtlich zugelassen oder zum Verkehr zugelassen sind oder wenn sie in einem anderen Staat amtlich zugelassen oder zum Verkehr zugelassen sind.
 
 Die Lizenz ist den Kontrollberechtigten auf Verlangen vorzuzeigen.
 
@@ -1199,7 +1205,7 @@ Anhang 4
 - a) Die beförderten Güter sind Eigentum des Unternehmens oder wurden von ihm verkauft, gekauft, vermietet, gemietet, erzeugt, gewonnen, bearbeitet oder wieder instand gesetzt.
 - b) Die Beförderung dient der Anlieferung der Güter zum Unternehmen, ihrem Versand ab dem Unternehmen, ihrer Verbringung innerhalb oder – zum Eigengebrauch – ausserhalb des Unternehmens.
 - c) Die für die Beförderung verwendeten Kraftfahrzeuge werden von Personal geführt, das bei dem Unternehmen angestellt ist oder ihm in Erfüllung einer vertraglichen Verpflichtung zur Verfügung gestellt wurde.
-- d) Die Güter befördernden Fahrzeuge gehören dem Unternehmen oder wurden von ihm auf Abzahlung gekauft oder gemietet, wobei sie in letzterem Fall die Voraussetzungen der Richtlinie 2006/1/EG[^19] erfüllen müssen.
+- d) Die Güter befördernden Fahrzeuge gehören dem Unternehmen oder wurden von ihm auf Abzahlung gekauft oder gemietet, wobei sie in letzterem Fall die Voraussetzungen der Richtlinie 2006/1/EG[^18] erfüllen müssen.
 - Dies gilt nicht bei Einsatz eines Ersatzfahrzeugs für die Dauer eines kurzfristigen Ausfalls des sonst verwendeten Kraftfahrzeugs.
 - e) Die Beförderung darf nur eine Hilfstätigkeit im Rahmen der gesamten Tätigkeit des Unternehmens darstellen.
 
@@ -1211,22 +1217,22 @@ Anhang 5
 
 | Land | Abkommen unterzeichnet am | In Kraft seit | Bedingungen |
 |---|---|---|---|
-| Deutschland | 17.12.1953[^20] | 1.2.1954 | Art. 7 Nach nationalem Recht: echter Dreiländerverkehr zugelassen, unechter Dreiländerverkehr untersagt. |
-| Österreich | 22.10.1958[^21] | 4.4.1959 | Art. 8 Zur Güterbeförderung berechtigte Unternehmer dürfen mit Fahrzeugen, die in einem der Vertragsstaaten zugelassen sind, a. Güter mit Bestimmungsort oder Ausgangsort in einem der Staaten befördern. Echter Dreiländerverkehr zugelassen, unechter Dreiländerverkehr untersagt. |
-| Belgien | 25.2.1975[^22] | 24.7.1975 | Art. 4 Ziff. 1 Bst. b Echter Dreiländerverkehr zugelassen, unechter Dreiländerverkehr untersagt. |
-| Dänemark | 27.8.1981[^23] | 25.3.1982 | Art. 4 Ziff. 2 Fahrten mit Ausgangsort in einem Drittland und Bestimmungsort im Land der anderen Vertragspartei oder mit Ausgangsort im Land der anderen Vertragspartei und Bestimmungsort in einem Drittland bedürfen von Fall zu Fall der Genehmigung durch die andere Vertragspartei. |
-| Spanien | 23.1.1963[^24] | 21.8.1963 | Protokoll vom 29. Oktober 1971 Echter Dreiländerverkehr zugelassen, unechter Dreiländerverkehr untersagt. |
-| Finnland | 16.1.1980[^25] | 28.5.1981 | *Art. 6 Ziff. 2 und Protokoll* der Sitzung des Gemischten Ausschusses Finnland-Schweiz vom 23. und 24 Mai 1989 zu Punkt 2.2: echter und unechter Dreiländerverkehr sind mit Genehmigung zulässig. |
-| Frankreich | 20.11.1951[^26] | 1.4.1952 | Nach nationalem Recht. *Schweizerische Verkehrsunternehmen:* echter und unechter Dreiländerverkehr in Frankreich untersagt. |
+| Deutschland | 17.12.1953[^19] | 1.2.1954 | Art. 7 Nach nationalem Recht: echter Dreiländerverkehr zugelassen, unechter Dreiländerverkehr untersagt. |
+| Österreich | 22.10.1958[^20] | 4.4.1959 | Art. 8 Zur Güterbeförderung berechtigte Unternehmer dürfen mit Fahrzeugen, die in einem der Vertragsstaaten zugelassen sind, a. Güter mit Bestimmungsort oder Ausgangsort in einem der Staaten befördern. Echter Dreiländerverkehr zugelassen, unechter Dreiländerverkehr untersagt. |
+| Belgien | 25.2.1975[^21] | 24.7.1975 | Art. 4 Ziff. 1 Bst. b Echter Dreiländerverkehr zugelassen, unechter Dreiländerverkehr untersagt. |
+| Dänemark | 27.8.1981[^22] | 25.3.1982 | Art. 4 Ziff. 2 Fahrten mit Ausgangsort in einem Drittland und Bestimmungsort im Land der anderen Vertragspartei oder mit Ausgangsort im Land der anderen Vertragspartei und Bestimmungsort in einem Drittland bedürfen von Fall zu Fall der Genehmigung durch die andere Vertragspartei. |
+| Spanien | 23.1.1963[^23] | 21.8.1963 | Protokoll vom 29. Oktober 1971 Echter Dreiländerverkehr zugelassen, unechter Dreiländerverkehr untersagt. |
+| Finnland | 16.1.1980[^24] | 28.5.1981 | *Art. 6 Ziff. 2 und Protokoll* der Sitzung des Gemischten Ausschusses Finnland-Schweiz vom 23. und 24 Mai 1989 zu Punkt 2.2: echter und unechter Dreiländerverkehr sind mit Genehmigung zulässig. |
+| Frankreich | 20.11.1951[^25] | 1.4.1952 | Nach nationalem Recht. *Schweizerische Verkehrsunternehmen:* echter und unechter Dreiländerverkehr in Frankreich untersagt. |
 |  |  |  | *Französische Verkehrsunternehmen:* echter und unechter Dreiländerverkehr in der Schweiz zulässig. |
-| Griechenland | 8.8.1970[^27] | 6.9.1971 | *Art. 3 und Protokoll* der Sitzung des Gemischten Ausschusses Schweiz-Griechenland vom 11. bis 13. Dezember 1972: echter und unechter Dreiländerverkehr zugelassen (Kontingentierte Sondergenehmigungen) |
+| Griechenland | 8.8.1970[^26] | 6.9.1971 | *Art. 3 und Protokoll* der Sitzung des Gemischten Ausschusses Schweiz-Griechenland vom 11. bis 13. Dezember 1972: echter und unechter Dreiländerverkehr zugelassen (Kontingentierte Sondergenehmigungen) |
 | Italien | – | – | Protokoll der Sitzung des Gemischten Ausschusses Schweiz-Italien vom 14. Juni 1993 *Schweizerische Verkehrsunternehmen:* Kontingentierte Genehmigungen für den echten Dreiländerverkehr. Der unechte Dreiländerverkehr ist untersagt. *Italienische Verkehrsunternehmen*: Echter Dreiländerverkehr ohne Genehmigung zulässig. Kontingentierte Genehmigungen für den unechten Dreiländerverkehr. |
 | Irland | – | – | Nach nationalem Recht. *Schweizerische Verkehrsunternehmen:* Echter und unechter Dreiländerverkehr nur mit Genehmigung der irischen Behörden zulässig. *Irische Verkehrsunternehmen:* Echter und unechter Dreiländerverkehr mit der Schweiz zulässig. |
-| Luxemburg | 17.5.1972[^28] | 1.6.1972 | Das Abkommen gilt nur für die Personenbeförderung. Für die Güterbeförderung wurde keine Regelung getroffen. Der Dreiländerverkehr ist nach dem nationalen Recht zulässig (Anwendung des Grundsatzes der Gegenseitigkeit). Echter und unechter Dreiländerverkehr zulässig. |
-| Niederlande | 20.5.1952[^29] | 15.6.1952 | Das Abkommen gilt nur für die Personenbeförderung. Für die Güterbeförderung wurde keine Regelung getroffen. Der Dreiländerverkehr ist nach dem nationalen Recht zulässig (Anwendung des Grundsatzes der Gegenseitigkeit). Echter und unechter Dreiländerverkehr zulässig. |
-| Portugal | 28.6.1973[^30] | 1.1.1974 | Echter und unechter Dreiländerverkehr liberalisiert auf Beschluss der Sitzung des Gemischten Ausschusses Portugal-Schweiz vom 6. Juni 1996. |
-| Vereinigtes Königreich | 20.12.1974[^31] | 21.11.1975 | *Art. 3 Bst. b* Echter Dreiländerverkehr zulässig. Unechter Dreiländerverkehr unzulässig. |
-| Schweden | 12.12.1973[^32] | 22.4.1974 | *Art. 4 Ziff. 1 und 2* Dreiländerverkehr zulässig über kontingentierte Sondergenehmigung |
+| Luxemburg | 17.5.1972[^27] | 1.6.1972 | Das Abkommen gilt nur für die Personenbeförderung. Für die Güterbeförderung wurde keine Regelung getroffen. Der Dreiländerverkehr ist nach dem nationalen Recht zulässig (Anwendung des Grundsatzes der Gegenseitigkeit). Echter und unechter Dreiländerverkehr zulässig. |
+| Niederlande | 20.5.1952[^28] | 15.6.1952 | Das Abkommen gilt nur für die Personenbeförderung. Für die Güterbeförderung wurde keine Regelung getroffen. Der Dreiländerverkehr ist nach dem nationalen Recht zulässig (Anwendung des Grundsatzes der Gegenseitigkeit). Echter und unechter Dreiländerverkehr zulässig. |
+| Portugal | 28.6.1973[^29] | 1.1.1974 | Echter und unechter Dreiländerverkehr liberalisiert auf Beschluss der Sitzung des Gemischten Ausschusses Portugal-Schweiz vom 6. Juni 1996. |
+| Vereinigtes Königreich | 20.12.1974[^30] | 21.11.1975 | *Art. 3 Bst. b* Echter Dreiländerverkehr zulässig. Unechter Dreiländerverkehr unzulässig. |
+| Schweden | 12.12.1973[^31] | 22.4.1974 | *Art. 4 Ziff. 1 und 2* Dreiländerverkehr zulässig über kontingentierte Sondergenehmigung |
 
 Echter Dreiländerverkehr: Das Fahrzeug durchfährt auf der gewöhnlichen Route den Zulassungsstaat. Beispiel: Schweizerisches Fahrzeug führt einen Transport von Deutschland nach Italien im Transit durch die Schweiz durch.
 
@@ -1238,11 +1244,11 @@ Anhang 6
 
 # I. Ausnahmen von der Gewichtsbegrenzung für den Zeitraum bis zum 31. Dezember 2004
 
-Bei Fahrten aus dem Ausland in das schweizerische Grenzgebiet[^33] (und umgekehrt) werden für sämtliche Güter bis zu einem Gesamtgewicht von 40 Tonnen und für die Beförderung von 40 Fuss langen ISO-Containern im kombinierten Verkehr bis zu einem Gesamtgewicht von 44 Tonnen Ausnahmen gebührenfrei genehmigt. Aus strassenbautechnischen Gründen schreiben einige Zollämter niedrigere Gewichte vor.
+Bei Fahrten aus dem Ausland in das schweizerische Grenzgebiet[^32] (und umgekehrt) werden für sämtliche Güter bis zu einem Gesamtgewicht von 40 Tonnen und für die Beförderung von 40 Fuss langen ISO-Containern im kombinierten Verkehr bis zu einem Gesamtgewicht von 44 Tonnen Ausnahmen gebührenfrei genehmigt. Aus strassenbautechnischen Gründen schreiben einige Zollämter niedrigere Gewichte vor.
 
 # II. Sonstige Ausnahmen von der Gewichtsbegrenzung
 
-Bei Fahrten aus dem Ausland zu einem Ort ausserhalb des schweizerischen Grenzgebiets[^34] (und umgekehrt) sowie für den Transit durch die Schweiz kann für die nicht unter Artikel 8 fallenden Fahrten ein tatsächliches Gesamtgewicht in beladenem Zustand genehmigt werden, das über dem in der Schweiz zugelassenen Höchstgewicht liegt:
+Bei Fahrten aus dem Ausland zu einem Ort ausserhalb des schweizerischen Grenzgebiets[^33] (und umgekehrt) sowie für den Transit durch die Schweiz kann für die nicht unter Artikel 8 fallenden Fahrten ein tatsächliches Gesamtgewicht in beladenem Zustand genehmigt werden, das über dem in der Schweiz zugelassenen Höchstgewicht liegt:
 
 - a) für die Beförderung unteilbarer Güter, wenn die Vorschriften trotz der Verwendung eines geeigneten Fahrzeugs nicht eingehalten werden können;
 - b) für die Überführung und Verwendung von Ausnahmefahrzeugen, namentlich Arbeitsfahrzeugen, die wegen ihrer Zweckbestimmung den Gewichtsvorschriften nicht entsprechen können;
@@ -1318,7 +1324,7 @@ In der Genehmigung ist Folgendes festzulegen:
 - c) die Gültigkeitsdauer der Genehmigung;
 - d) die Haltestellen und die Fahrpläne.
 
-<sup>(4)</sup> Die Genehmigung muss dem in der Verordnung (EG) Nr. 361/2014[^35] enthaltenen Muster entsprechen.
+<sup>(4)</sup> Die Genehmigung muss dem in der Verordnung (EG) Nr. 361/2014[^34] enthaltenen Muster entsprechen.
 
 <sup>(5)</sup> Die Genehmigung berechtigt den oder die Genehmigungsinhaber zu Beförderungen im Rahmen des Linienverkehrs im Hoheitsgebiet der Vertragsparteien.
 
@@ -1332,7 +1338,7 @@ In diesem Fall hat der Verkehrsunternehmer dafür zu sorgen, dass folgende Dokum
 
 ###### Art. 3 Genehmigungsanträge
 
-<sup>(1)</sup> Die Einreichung der Genehmigungsanträge durch Verkehrsunternehmer der Europäischen Union erfolgt gemäss den Bestimmungen des Artikels 7 der Verordnung (EG) Nr. 1073/2009[^36] und die Einreichung der Genehmigungsanträge durch schweizerische Verkehrsunternehmer erfolgt gemäss den Bestimmungen des Kapitels 3 der Verordnung vom 4. November 2009[^37] über die Personenbeförderung (VPB). Für Verkehrsdienste, die in der Schweiz genehmigungsfrei, in der Europäischen Union jedoch genehmigungspflichtig sind, beantragen die schweizerischen Verkehrsunternehmer die Genehmigung bei den zuständigen schweizerischen Behörden, wenn sich der Ausgangspunkt dieser Verkehrsdienste in der Schweiz befindet.
+<sup>(1)</sup> Die Einreichung der Genehmigungsanträge durch Verkehrsunternehmer der Europäischen Union erfolgt gemäss den Bestimmungen des Artikels 7 der Verordnung (EG) Nr. 1073/2009[^35] und die Einreichung der Genehmigungsanträge durch schweizerische Verkehrsunternehmer erfolgt gemäss den Bestimmungen des Kapitels 3 der Verordnung vom 4. November 2009[^36] über die Personenbeförderung (VPB). Für Verkehrsdienste, die in der Schweiz genehmigungsfrei, in der Europäischen Union jedoch genehmigungspflichtig sind, beantragen die schweizerischen Verkehrsunternehmer die Genehmigung bei den zuständigen schweizerischen Behörden, wenn sich der Ausgangspunkt dieser Verkehrsdienste in der Schweiz befindet.
 
 <sup>(2)</sup> Die Genehmigungsanträge müssen dem in der Verordnung (EG) Nr. 361/2014 enthaltenen Muster entsprechen.
 
@@ -1432,7 +1438,7 @@ Im Werkverkehr ist die Bescheinigung (oder eine beglaubigte Kopie davon) im Fahr
 
 ###### Art. 12 Gegenseitige Amtshilfe und Sanktionen
 
-<sup>(1)</sup> Die zuständigen Behörden der Vertragsparteien leisten einander Amtshilfe bei der Durchführung und Überwachung der Bestimmungen dieses Anhangs. Sie tauschen Informationen über die gemäss Artikel 18 der Verordnung (EG) Nr. 1071/2009[^38] eingerichteten einzelstaatlichen Kontaktstellen aus.
+<sup>(1)</sup> Die zuständigen Behörden der Vertragsparteien leisten einander Amtshilfe bei der Durchführung und Überwachung der Bestimmungen dieses Anhangs. Sie tauschen Informationen über die gemäss Artikel 18 der Verordnung (EG) Nr. 1071/2009[^37] eingerichteten einzelstaatlichen Kontaktstellen aus.
 
 <sup>(2)</sup>
 
@@ -1471,21 +1477,21 @@ Anhang 8
 
 | Land | Abkommen unterzeichnet am | In Kraft seit | Bedingungen |
 |---|---|---|---|
-| Deutschland | 17.12.1953[^39] | 1.2.1954 | *Art. 4 und 5* – nach nationalem Recht– Wahrung der Gegenseitigkeit |
-| Österreich | 22.10.1958[^40] | 4.4.1959 | *Art. 6* – nach nationalem Recht– Wahrung der Gegenseitigkeit |
-| Belgien | 25.2.1975[^41] | 24.7.1975 | *Art. 3* – nach nationalem Recht |
-| Dänemark | 27.8.1981[^42] | 25.3.1982 | *Art. 3 und 5* – nach nationalem Recht |
-| Spanien | 23.1.1963[^43] | 21.8.1963 | *Art. 2 und 3* – ausdrückliche Genehmigung der anderen Vertragspartei– gemeinsames Einvernehmen (Gegenseitigkeit) |
-| Finnland | 16.1.1980[^44] | 28.5.1981 | *Art. 3* – nach nationalem Recht |
-| Frankreich | 20.11.1951[^45] | 1.4.1952 | *Kap. II* – gemeinsames Einvernehmen– Wahrung der Gegenseitigkeit |
-| Griechenland | 08.08.1970[^46] | 6.9.1971 | *Art. 2* – gemeinsames Einvernehmen (Gegenseitigkeit) |
+| Deutschland | 17.12.1953[^38] | 1.2.1954 | *Art. 4 und 5* – nach nationalem Recht– Wahrung der Gegenseitigkeit |
+| Österreich | 22.10.1958[^39] | 4.4.1959 | *Art. 6* – nach nationalem Recht– Wahrung der Gegenseitigkeit |
+| Belgien | 25.2.1975[^40] | 24.7.1975 | *Art. 3* – nach nationalem Recht |
+| Dänemark | 27.8.1981[^41] | 25.3.1982 | *Art. 3 und 5* – nach nationalem Recht |
+| Spanien | 23.1.1963[^42] | 21.8.1963 | *Art. 2 und 3* – ausdrückliche Genehmigung der anderen Vertragspartei– gemeinsames Einvernehmen (Gegenseitigkeit) |
+| Finnland | 16.1.1980[^43] | 28.5.1981 | *Art. 3* – nach nationalem Recht |
+| Frankreich | 20.11.1951[^44] | 1.4.1952 | *Kap. II* – gemeinsames Einvernehmen– Wahrung der Gegenseitigkeit |
+| Griechenland | 08.08.1970[^45] | 6.9.1971 | *Art. 2* – gemeinsames Einvernehmen (Gegenseitigkeit) |
 | Italien | – | – | Nach nationalem Recht (kein bilaterales Abkommen) |
 | Irland | – | – | Nach nationalem Recht (kein bilaterales Abkommen) |
-| Luxemburg | 17.5.1972[^47] | 1.6.1972 | *Art. 3* – nach nationalem Recht |
-| Niederlande | 20.5.1952[^48] | 15.6.1952 | *Abs. 2 Ziff. 2* – nach nationalem Recht |
-| Portugal | 28.6.1973[^49] | 1.1.1974 | *Protokoll zum Abkommen, Ziff. 5 und 6* – gegenseitiges Einverständnis– Gegenseitigkeit |
-| Vereinigtes Königreich | 20.12.1974[^50] | 21.11.1975 | Nach nationalem Recht (Abkommen betrifft nur den Güterverkehr) |
-| Schweden | 12.12.1973[^51] | 22.4.1974 | *Art. 3* – nach nationalem Recht |
+| Luxemburg | 17.5.1972[^46] | 1.6.1972 | *Art. 3* – nach nationalem Recht |
+| Niederlande | 20.5.1952[^47] | 15.6.1952 | *Abs. 2 Ziff. 2* – nach nationalem Recht |
+| Portugal | 28.6.1973[^48] | 1.1.1974 | *Protokoll zum Abkommen, Ziff. 5 und 6* – gegenseitiges Einverständnis– Gegenseitigkeit |
+| Vereinigtes Königreich | 20.12.1974[^49] | 21.11.1975 | Nach nationalem Recht (Abkommen betrifft nur den Güterverkehr) |
+| Schweden | 12.12.1973[^50] | 22.4.1974 | *Art. 3* – nach nationalem Recht |
 
 Anhang 9
 
@@ -1550,7 +1556,7 @@ Die Vertragsparteien erklären, dass die Bestimmungen des Artikels 38 Absatz 6 d
 
 ## Gemeinsame Erklärung <br>über künftige zusätzliche Verhandlungen
 
-Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären, dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung des Protokolls 2[^52] des Freihandelsabkommens von 1972 und der Beteiligung der Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung, Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
+Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären, dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung des Protokolls 2[^51] des Freihandelsabkommens von 1972 und der Beteiligung der Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung, Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
 
 ## Erklärung zur Teilnahme der Schweiz an den Ausschüssen
 
@@ -1563,7 +1569,7 @@ Der Rat kommt überein, dass die Vertreter der Schweiz für die sie betreffenden
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 
-Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen[^53] konsultieren.
+Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen[^52] konsultieren.
 
 ## Erklärung der Schweiz <br>über die Verwendung der Kontingente (40 t)
 
@@ -1598,43 +1604,42 @@ In Zusammenarbeit mit den Zollbehörden ihrer Nachbarländer wird die Schweiz f�
 [^11]: SR 0.946.526.81
 [^12]: SR 0.172.052.68
 [^13]: SR 0.420.513.1
-[^14]: Diese Richtlinie wurde am 12. Januar 2023 ersetzt durch: Richtlinie (EU) 2022/2561 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. L 330 vom 23.12.2022, S. 46.
-[^15]: Nationalitätszeichen: (B) Belgien, (BG) Bulgarien, (CZ) Tschechische Republik (DK) Dänemark, (D) Deutschland, (EST) Estland, (IRL) Irland, (GR) Griechenland, (E) Spanien, (F) Frankreich, (HR) Kroatien, (I) Italien, (CY) Zypern, (LV) Lettland, (LT) Litauen, (L) Luxemburg, (H) Ungarn, (MT) Malta, (NL) Niederlande, (A) Österreich, (PL) Polen, (P) Portugal, (RO) Rumänien, (SLO) Slowenien, (SK) Slowakische Republik, (FIN) Finnland, (S) Schweden, (UK) Vereinigtes Königreich.
-[^16]: Name oder Firma und vollständige Anschrift des Transportunternehmers
-[^17]: Unterschrift und Dienstsiegel der zuständigen Behörde oder Stelle, die die Lizenz erteilt.
-[^18]: «Fahrzeug» ist ein in einem Mitgliedstaat amtlich zugelassenes Kraftfahrzeug oder eine Fahrzeugkombination, bei der zumindest das Kraftfahrzeug in einem Mitgliedstaat amtlich zugelassen ist, sofern sie ausschliesslich für die Güterbeförderung verwendet werden.
-[^19]: Richtlinie 2006/1/EG des Europäischen Parlaments und des Rates vom 18. Januar 2006 über die Verwendung von ohne Fahrer gemieteten Fahrzeugen im Güterkraftverkehr (kodifizierte Fassung), ABl. L 33, 4.02.2006, S. 82
-[^20]: SR 0.741.619.136
-[^21]: SR 0.741.619.163
-[^22]: SR 0.741.619.172
-[^23]: SR 0.741.619.314
-[^24]: SR 0.741.619.332
-[^25]: SR 0.741.619.345
-[^26]: SR 0.741.619.349.1
-[^27]: SR 0.741.619.372
-[^28]: SR 0.741.619.518
-[^29]: SR 0.741.619.636
-[^30]: SR 0.741.619.654
-[^31]: SR 0.741.619.367
-[^32]: SR 0.741.619.714
+[^14]: Nationalitätszeichen: (B) Belgien, (BG) Bulgarien, (CZ) Tschechische Republik (DK) Dänemark, (D) Deutschland, (EST) Estland, (IRL) Irland, (GR) Griechenland, (E) Spanien, (F) Frankreich, (HR) Kroatien, (I) Italien, (CY) Zypern, (LV) Lettland, (LT) Litauen, (L) Luxemburg, (H) Ungarn, (MT) Malta, (NL) Niederlande, (A) Österreich, (PL) Polen, (P) Portugal, (RO) Rumänien, (SLO) Slowenien, (SK) Slowakische Republik, (FIN) Finnland, (S) Schweden, (UK) Vereinigtes Königreich.
+[^15]: Name oder Firma und vollständige Anschrift des Transportunternehmers
+[^16]: Unterschrift und Dienstsiegel der zuständigen Behörde oder Stelle, die die Lizenz erteilt.
+[^17]: «Fahrzeug» ist ein in einem Mitgliedstaat amtlich zugelassenes Kraftfahrzeug oder eine Fahrzeugkombination, bei der zumindest das Kraftfahrzeug in einem Mitgliedstaat amtlich zugelassen ist, sofern sie ausschliesslich für die Güterbeförderung verwendet werden.
+[^18]: Richtlinie 2006/1/EG des Europäischen Parlaments und des Rates vom 18. Januar 2006 über die Verwendung von ohne Fahrer gemieteten Fahrzeugen im Güterkraftverkehr (kodifizierte Fassung), ABl. L 33, 4.02.2006, S. 82
+[^19]: SR 0.741.619.136
+[^20]: SR 0.741.619.163
+[^21]: SR 0.741.619.172
+[^22]: SR 0.741.619.314
+[^23]: SR 0.741.619.332
+[^24]: SR 0.741.619.345
+[^25]: SR 0.741.619.349.1
+[^26]: SR 0.741.619.372
+[^27]: SR 0.741.619.518
+[^28]: SR 0.741.619.636
+[^29]: SR 0.741.619.654
+[^30]: SR 0.741.619.367
+[^31]: SR 0.741.619.714
+[^32]: Das Grenzgebiet wird in Anhang 4 des Sitzungsberichts der 5. Sitzung des gemäss dem Abkommen von 1992 eingesetzten Gemischten Ausschusses definiert, die am 2. April 1998 in Brüssel stattgefunden hat. In der Regel handelt es sich um das Gebiet im Umkreis von 10 km einer Zollstelle.
 [^33]: Das Grenzgebiet wird in Anhang 4 des Sitzungsberichts der 5. Sitzung des gemäss dem Abkommen von 1992 eingesetzten Gemischten Ausschusses definiert, die am 2. April 1998 in Brüssel stattgefunden hat. In der Regel handelt es sich um das Gebiet im Umkreis von 10 km einer Zollstelle.
-[^34]: Das Grenzgebiet wird in Anhang 4 des Sitzungsberichts der 5. Sitzung des gemäss dem Abkommen von 1992 eingesetzten Gemischten Ausschusses definiert, die am 2. April 1998 in Brüssel stattgefunden hat. In der Regel handelt es sich um das Gebiet im Umkreis von 10 km einer Zollstelle.
-[^35]: Verordnung (EU) Nr. 361/2014 der Kommission vom 9. April 2014 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1073/2009 hinsichtlich der Beförderungsdokumente für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen und zur Aufhebung der Verordnung (EG) Nr. 2121/98 der Kommission, ABl. L 107 vom 10.4.2014, S. 39.
-[^36]: Verordnung (EG) Nr. 1073/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl. L 300 vom 14.11.2009, S. 88; zuletzt geändert durch Verordnung (EU) Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
-[^37]: SR 745.11
-[^38]: Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. L 300 vom 14.11.2009, S. 51; zuletzt geändert durch Verordnung (EU) Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
-[^39]: SR 0.741.619.136
-[^40]: SR 0.741.619.163
-[^41]: SR 0.741.619.172
-[^42]: SR 0.741.619.314
-[^43]: SR 0.741.619.332
-[^44]: SR 0.741.619.345
-[^45]: SR 0.741.619.349.1
-[^46]: SR 0.741.619.372
-[^47]: SR 0.741.619.518
-[^48]: SR 0.741.619.636
-[^49]: SR 0.741.619.654
-[^50]: SR 0.741.619.367
-[^51]: SR 0.741.619.714
-[^52]: SR 0.632.401.2
-[^53]: BBl 1992 IV 668
+[^34]: Verordnung (EU) Nr. 361/2014 der Kommission vom 9. April 2014 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1073/2009 hinsichtlich der Beförderungsdokumente für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen und zur Aufhebung der Verordnung (EG) Nr. 2121/98 der Kommission, ABl. L 107 vom 10.4.2014, S. 39.
+[^35]: Verordnung (EG) Nr. 1073/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl. L 300 vom 14.11.2009, S. 88; zuletzt geändert durch Verordnung (EU) Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
+[^36]: SR 745.11
+[^37]: Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. L 300 vom 14.11.2009, S. 51; zuletzt geändert durch Verordnung (EU) Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
+[^38]: SR 0.741.619.136
+[^39]: SR 0.741.619.163
+[^40]: SR 0.741.619.172
+[^41]: SR 0.741.619.314
+[^42]: SR 0.741.619.332
+[^43]: SR 0.741.619.345
+[^44]: SR 0.741.619.349.1
+[^45]: SR 0.741.619.372
+[^46]: SR 0.741.619.518
+[^47]: SR 0.741.619.636
+[^48]: SR 0.741.619.654
+[^49]: SR 0.741.619.367
+[^50]: SR 0.741.619.714
+[^51]: SR 0.632.401.2
+[^52]: BBl 1992 IV 668
