@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Beschluss Nr. 2/2019 vom 13. Dezember 2019 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz zu den Übergangsmassnahmen zur Aufrechterhaltung eines reibungslosen Eisenbahnverkehrs zwischen der Schweiz und der Europäischen Union"
 lang: "de"
-version: "2022-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20221221/de/xml/fedlex-data-admin-ch-eli-cc-2020-53-20221221-de-xml-2.xml"
+version: "2023-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20231214/de/xml/fedlex-data-admin-ch-eli-cc-2020-53-20231214-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Angenommen am 13. Dezember 2019
 
 In Kraft getreten für die Schweiz am 13. Dezember 2019
 
-(Stand am 21. Dezember 2022)
+(Stand am 14. Dezember 2023)
 
 Originaltext
 
@@ -129,7 +129,7 @@ Die Kommission veröffentlicht die Liste der notifizierten schweizerischen Stell
 
 <sup>2.</sup> Die Schweiz notifiziert der Agentur die in Absatz 1 genannten nationalen Vorschriften zwecks Veröffentlichung über das IT-System nach Artikel 27 der Verordnung (EU) 2016/796.
 
-<sup>3.</sup> Anhang 1 des Abkommens führt die nationalen Vorschriften und Sonderfälle auf, die möglicherweise nicht mit dem Recht der Europäischen Union vereinbar sind. Ist die Vereinbarkeit mit dem Unionsrecht bis zum 31. Dezember 2023 nicht hergestellt, dürfen diese nationalen Vorschriften und Sonderfälle nicht mehr angewandt werden, es sei denn, der Gemeinsame Ausschuss beschliesst etwas anderes.[^11]
+<sup>3.</sup> Anhang 1 des Abkommens führt die nationalen Vorschriften und Sonderfälle auf, die möglicherweise nicht mit dem Recht der Europäischen Union vereinbar sind. Ist die Vereinbarkeit mit dem Unionsrecht bis zum 31. Dezember 2024 nicht hergestellt, dürfen diese nationalen Vorschriften und Sonderfälle nicht mehr angewandt werden, es sei denn, der Gemeinsame Ausschuss beschliesst etwas anderes.[^11]
 
 ###### Art. 7
 
@@ -147,7 +147,7 @@ Die Kommission veröffentlicht die Liste der notifizierten schweizerischen Stell
 
 Dieser Beschluss tritt am 13. Dezember 2019 in Kraft.
 
-Die Artikel 2, 3, 4 und 5 gelten bis zum 31. Dezember 2023.[^14]
+Die Artikel 2, 3, 4 und 5 gelten bis zum 31. Dezember 2024.[^14]
 
 Brüssel, 13. Dezember 2019
 
@@ -168,8 +168,8 @@ Anhang 1
 [^8]: Durchführungsverordnung (EU) 2018/763 der Kommission vom 9. April 2018 über die praktischen Festlegungen für die Erteilung von einheitlichen Sicherheits-bescheinigungen an Eisenbahnunternehmen gemäss der Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 653/2007 der Kommission, ABl. L 129 vom 25.5.2018, S. 49.
 [^9]: Durchführungsverordnung (EU) 2018/545 der Kommission vom 4. April 2018 über die praktischen Modalitäten für die Genehmigung für das Inverkehrbringen von Schienenfahrzeugen und die Genehmigung von Schienenfahrzeugtypen gemäss der Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates, ABl. L 90 vom 6.4.2018, S. 66.
 [^10]: Fassung gemäss Art. 2 des Beschlusses 2/2020 des Gemischten Landverkehrsausschusses vom 11. Dez. 2020, in Kraft für die Schweiz seit 11. Dez. 2020 (AS 2021 14).
-[^11]: Fassung gemäss Art. 2 des Beschlusses 1/2022 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 21. Dez. 2022, in Kraft für die Schweiz seit 21. Dez. 2022 (AS 2023 15).
+[^11]: Fassung gemäss Art. 2 des Beschlusses Nr. 1/2023 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 14. Dez. 2023, in Kraft für die Schweiz seit 14. Dez. 2023 (AS 2024 32).
 [^12]: [AS 2014 225]
 [^13]: Eingefügt durch Beschluss des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 19. Juni 2020, in Kraft für die Schweiz seit 19. Juni 2020 (AS 2020 2899).
-[^14]: Fassung gemäss Art. 2 des Beschlusses 1/2022 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 21. Dez. 2022, in Kraft für die Schweiz seit 21. Dez. 2022 (AS 2023 15).
+[^14]: Fassung gemäss Art. 2 des Beschlusses Nr. 1/2023 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 14. Dez. 2023, in Kraft für die Schweiz seit 14. Dez. 2023 (AS 2024 32).
 [^15]: Der Inhalt des Anhangs wurde in SR 0.740.72 eingefügt und kann auch unter AS 2020 287 konsultiert werden.

@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Décision n<sup>o</sup> 2/2019 du Comité des transports terrestres Communauté/Suisse du 13 décembre 2019 sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l'Union européenne"
 lang: "fr"
-version: "2022-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20221221/fr/xml/fedlex-data-admin-ch-eli-cc-2020-53-20221221-fr-xml-2.xml"
+version: "2023-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20231214/fr/xml/fedlex-data-admin-ch-eli-cc-2020-53-20231214-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Adoptée le 13 décembre 2019
 
 Entrée en vigueur pour la Suisse le 13 décembre 2019
 
-(État le 21 décembre 2022)
+(État le 14 décembre 2023)
 
 Texte original
 
@@ -129,7 +129,7 @@ La Commission rend publique la liste des organismes notifiés suisses.
 
 <sup>2.</sup> La Suisse notifie les règles nationales visées au par. 1 à l’Agence en vue de leur publication au moyen du système informatique visé à l’art. 27 du règlement (UE) 2016/796.
 
-<sup>3.</sup> L’annexe 1 identifie les règles nationales et cas spécifiques applicables qui sont potentiellement incompatibles avec le droit de l’Union. Si la compatibilité avec le droit de l’Union n’a pas été établie au 31 décembre 2023, ces règles nationales et cas spécifiques ne peuvent plus être appliquées sauf si le Comité mixte en décide autrement.[^11]
+<sup>3.</sup> L’annexe 1 identifie les règles nationales et cas spécifiques applicables qui sont potentiellement incompatibles avec le droit de l’Union. Si la compatibilité avec le droit de l’Union n’a pas été établie au 31 décembre 2024, ces règles nationales et cas spécifiques ne peuvent plus être appliquées sauf si le Comité mixte en décide autrement.[^11]
 
 ###### Art. 7
 
@@ -147,7 +147,7 @@ La Commission rend publique la liste des organismes notifiés suisses.
 
 La présente décision entre en vigueur le jour de son adoption.
 
-Les art. 2, 3, 4 et 5 s’appliquent jusqu’au 31 décembre 2023.[^14]
+Les art. 2, 3, 4 et 5 s’appliquent jusqu’au 31 décembre 2024.[^14]
 
 Fait à Bruxelles, le 13 décembre 2019.
 
@@ -168,8 +168,8 @@ Annexe 1
 [^8]: Règlement d’exécution (UE) 2018/763 de la Commission du 9 avril 2018 établissant les modalités pratiques de la délivrance des certificats de sécurité uniques aux entreprises ferroviaires en application de la directive (UE) 2016/798 du Parlement européen et du Conseil, et abrogeant le règlement (CE) no 653/2007 de la Commission (JO L 129 du 25.5.2018, p. 49).
 [^9]: Règlement d’exécution (UE) 2018/545 de la Commission du 4 avril 2018 établissant les modalités pratiques du processus d’autorisation des véhicules ferroviaires et d’autorisation par type de véhicule ferroviaire conformément à la directive (UE) 2016/797 du Parlement européen et du Conseil (JO L 90 du 6.4.2018, p. 66).
 [^10]: Nouvelle teneur selon l’art. 2 de la D no 2/2020 du Comité sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l’Union européenne du 11 déc. 2020, en vigueur pour la Suisse depuis le 11 déc. 2020 (RO 2021 14).
-[^11]: Nouvelle teneur selon l’art. 2 de la D no 1/2022 du Comité des transports terrestres Communauté/Suisse du 21 déc. 2022, en vigueur pour la Suisse depuis le 21 déc. 2022 (RO 2023 15).
+[^11]: Nouvelle teneur selon l’art. 2 de la D no 1/2023 du Comité des transports terrestres Communauté/Suisse du 14 déc. 2023, en vigueur pour la Suisse depuis le 14 déc. 2023 (RO 2024 32).
 [^12]: [RO 2014 225]
 [^13]: Introduit par la D du Comité des transports terrestres Communauté/Suisse du 19 juin 2020, en vigueur pour la Suisse depuis le 19 juin 2020 (RO 2020 2899).
-[^14]: Nouvelle teneur selon l’art. 2 de la D no 1/2022 du Comité des transports terrestres Communauté/Suisse du 21 déc. 2022, en vigueur pour la Suisse depuis le 21 déc. 2022 (RO 2023 15).
+[^14]: Nouvelle teneur selon l’art. 2 de la D no 1/2023 du Comité des transports terrestres Communauté/Suisse du 14 déc. 2023, en vigueur pour la Suisse depuis le 14 déc. 2023 (RO 2024 32).
 [^15]: Le contenu de l’annexe a été inséré dans le RS 0.740.72 et peut également être consulté dans le RO 2020 287.
