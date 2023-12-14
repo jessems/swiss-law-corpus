@@ -3,184 +3,94 @@ jurisdiction: "NE"
 number: "410.420.12"
 title: "Arrêté concernant l'enseignement à temps partiel au cours des sept premières années de la scolarité obligatoire"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226065/fr"
+version: "2023-12-15"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.420.12.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10397"
-format: "pdf"
+format: "portal-html"
 ---
 
-410.420.12
-11
-décembre
-1989
+11 décembre 1989
 
-Arrêté
-concernant l'enseignement à temps partiel au cours des
-sept premières années de la scolarité obligatoire1)
+Arrêté<br>concernant l'enseignement à temps partiel au cours des sept premières années de la scolarité obligatoire[^1]
 
-Etat au
-25 mai 2021
+[^2]
+
+Etat au<br>15 décembre 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
-du 4 février 19812), et son règlement d'application pour le personnel des
-établissements d'enseignement public, du 14 juillet 19823);
-sur la proposition du conseiller d'Etat, chef du département de l'Instruction
-publique,
+
+vu la loi concernant le statut général du personnel relevant du budget de l'Etat, du 4 février 1981[^3], et son règlement d'application pour le personnel des établissements d'enseignement public, du 14 juillet 1982[^4];
+
+sur la proposition du conseiller d'Etat, chef du département de l'Instruction publique,
+
 arrête:
 
-CHAPITRE PREMIER
-Dispositions générales
-Principe
+# Chapitre premier Dispositions générales
 
-Article premier4) 1 En règle générale, les classes des sept premières années
-de la scolarité obligatoire sont placées sous la direction d'un maître unique,
-responsable des activités inscrites au programme scolaire.
-2
+###### Article premier[^5] Principe
 
-Une autorité d'engagement peut toutefois confier la direction d'une classe à
-deux enseignants travaillant à temps partiel.
-3
+<sup>1</sup> En règle générale, les classes des sept premières années de la scolarité obligatoire sont placées sous la direction d'un-e enseignant-e unique, responsable des activités inscrites au programme scolaire.
 
-Le présent arrêté définit à quelles conditions cette collaboration peut être
-instituée.
+<sup>2</sup> Une autorité d'engagement peut toutefois confier la direction d'une classe à plusieurs enseignant-e-s travaillant à temps partiel.
 
-CHAPITRE 2
-Procédure d'engagement
-Bénéficiaires
+# Chapitre 2 Procédure d'engagement
 
-Art. 25) Peut solliciter un enseignement à temps partiel toute personne
-porteuse des titres exigés par la loi sur l'organisation scolaire (LOS), du 28 mars
-19846).
+###### Art. 2[^6] Bénéficiaires
 
-Décision de
-l'autorité
+###### Art. 3[^7] Décision de l'autorité
 
-Art. 37) 1La décision d'octroi du statut d'enseignant à temps partiel relève de la
-compétence de l'autorité d'engagement.
-2
+# Chapitre 3 Conditions
 
-Dans chaque cas, la direction d'école, où à défaut le service de l'enseignement
-obligatoire, donne son préavis.
+###### Art. 4 Conditions générales
 
-1)
+<sup>1</sup> L'autorisation d'enseigner à temps partiel ne doit porter aucun préjudice aux élèves.
 
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-RLN XIV 386
-2) RSN 152.510; actuellement L du 28 juin 1995
-3) RSN 152.513.0; actuellement R du 21 décembre 2005 (RSN 152.513)
-4) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
-5) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
-6) RSN 410.10
-7) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
+<sup>2</sup> Elle est subordonnée au maintien d'une unité d'action pédagogique.
 
-1
+###### Art. 5[^8]
 
-410.420.12
-CHAPITRE 3
-Conditions
-Conditions
-générales
+<sup>1</sup> Les enseignant-e-s qui s'associent pour travailler à temps partiel s'engagent à agir selon des conceptions pédagogiques et méthodologiques semblables.
 
-Art. 4 1L'autorisation d'enseigner à temps partiel ne doit porter aucun préjudice
-aux élèves.
-2
+<sup>2</sup> Cet engagement porte notamment sur les objectifs et l'organisation du travail, l'appréciation du travail scolaire des élèves, la communication des résultats aux parents, la responsabilité à l'égard des autorités scolaires.
 
-Elle est subordonnée au maintien d'une unité d'action pédagogique.
+# Chapitre 4 Statut des enseignants à temps partiel
 
-Art. 5 1Les deux enseignants qui s'associent pour travailler à temps partiel
-s'engagent à agir selon des conceptions pédagogiques et méthodologiques
-semblables.
-2
+###### Art. 6[^9] Période d'essai
 
-Cet engagement porte notamment sur les objectifs et l'organisation du travail,
-l'appréciation du travail scolaire des élèves, la communication des résultats aux
-parents, la responsabilité à l'égard des autorités scolaires.
+###### Art. 7[^10] Nomination et réintégration
 
-CHAPITRE 4
-Statut des enseignants à temps partiel
-Période d'essai
+###### Art. 8[^11] Changement de statut
 
-Art. 68) 1Dans une première phase, l'engagement des enseignants à temps
-partiel est temporaire et s'effectue pour la durée d'une année scolaire complète
-considérée comme période d'essai.
-2
+###### Art. 9[^12] Démission
 
-Cette période d'essai peut être prolongée pour une année scolaire
-supplémentaire.
-3
+###### Art. 10[^13] Statut financier
 
-L'avis la direction d'école, ou à défaut celui du service de l'enseignement
-obligatoire, est sollicité au terme de la période d'essai.
-Nomination et
-réintégration
+# Chapitre 5 Dispositions finales et transitoires
 
-Art. 7 1A l'issue de la période d'essai, l'autorité scolaire compétente peut
-procéder à la nomination de chacun des deux enseignants à un poste partiel.
-2
+###### Art. 11 Entrée en vigueur
 
-Dans le cas contraire, chacun des deux enseignants retrouve son statut
-antérieur, sous réserve des postes à disposition.
-Changement de
-statut
+Le présent arrêté entre en vigueur le 20 août 1990. Il abroge et remplace l'arrêté concernant l'enseignement à mi-temps, du 19 décembre 1983[^14].
 
-Art. 89) Dès que leur titularisation à temps partiel est intervenue, les
-enseignants intéressés ne peuvent revenir à une activité à temps complet que
-si un poste devient vacant dans leur cercle scolaire ou, le cas échéant, en
-présentant leur candidature dans un autre cercle scolaire.
+###### Art. 12[^15] Application
 
-Démission
+Le département en charge de la formation est chargé de son application. Les enseignants nommés à mi-temps demeurent au bénéfice de la situation acquise.
 
-Art. 9 1En cas de démission d'un enseignant à temps partiel, la personne qui
-partage le poste peut devenir maître unique tout en conservant sont statut
-antérieur de titulaire ou d'auxiliaire.
-2
+###### Art. 13 Publication
 
-Elle a cependant la faculté de présenter immédiatement une requête visant à
-lui permettre de continuer à travailler à temps partiel ou de présenter sa
-démission dans un délai convenu.
-Statut financier
+Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 1010) Les conditions légales et réglementaires concernant le statut et la
-caisse de pensions sont applicables au personnel enseignant à temps partiel.
-
-8)
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
-10) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
-9)
-
-2
-
-410.420.12
-CHAPITRE 5
-Dispositions finales et transitoires
-Entrée en vigueur
-
-Art. 11 Le présent arrêté entre en vigueur le 20 août 1990. Il abroge et
-remplace l'arrêté concernant l'enseignement à mi-temps, du 19 décembre
-198311).
-
-Application
-
-Art. 1212) Le Département de la formation, de la digitalisation et des sports est
-chargé de son application. Les enseignants nommés à mi-temps demeurent au
-bénéfice de la situation acquise.
-
-Publication
-
-Art. 13 Le présent arrêté sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
-
-11)
-12)
-
-RLN X 71
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013 et de l’A portant modification de l’A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO
-2021 N° 21), avec effet immédiat.
-
-3
+[^1]: Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1<sup>er</sup> août 2011
+[^2]: RLN XIV 386
+[^3]: RSN 152.510; actuellement L du 28 juin 1995
+[^4]: RSN 152.513.0; actuellement R du 21 décembre 2005 (RSN 152.513)
+[^5]: Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1<sup>er</sup> août 2011 et A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^6]: Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^7]: Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^8]: Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1<sup>er</sup> août 2011 et A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^9]: Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^10]: Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^11]: Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^12]: Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^13]: Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^14]: RLN X 71
+[^15]: Teneur selon A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
