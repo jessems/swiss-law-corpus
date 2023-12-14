@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 15"
 title: "Loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2023-01-14"
-source: "https://www.lexfind.ch/tolv/225103/fr"
+version: "2023-12-15"
+source: "https://www.lexfind.ch/tolv/233119/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31218"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 15: Loi concernant la Chambre des relations collectives de travail (LCR
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 janvier 2023
+Dernières modifications au 15 décembre 2023
 
 Loi concernant la Chambre des
 relations collectives de travail
@@ -64,18 +64,21 @@ président du Tribunal des prud'hommes, ou professeurs de droit à l'université
 compétences jugées équivalentes, élus par le Grand Conseil après consultation des partenaires sociaux; (8)
 b) de 4 assesseurs (2 employeurs et 2 salariés) et de leurs suppléants (8 employeurs et 8 salariés), nommés
 par les juges prud’hommes.
-2 Le président et le suppléant sont soumis par analogie aux articles 5, alinéa 1, lettres a à c, f et g, et 6, alinéa
-1, lettres a à c, de la loi sur l’organisation judiciaire, du 26 septembre 2010.
+2 La présidence et sa suppléance sont soumises par analogie à l’article 5, alinéa 1, lettres a, f et g, et à l’article
+6, alinéa 1, lettres a à c, de la loi sur l’organisation judiciaire, du 26 septembre 2010, ainsi qu’à l’article 121,
+alinéa 1, lettre a, et alinéa 2, de la loi sur l’exercice des droits politiques, du 15 octobre 1982.(11)
 Art. 4
+
 Désignation du président et des membres
-1 Tous les 6 ans, au début de chaque législature prud’homale, le Grand Conseil élit le président de la chambre
-et son suppléant. Des anciens juges, qui ne sont plus en fonction, peuvent être nommés par le Grand Conseil
-pour suppléer le président de la chambre ou son suppléant, en cas de besoin. (9)
+
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 15: Loi concernant la Chambre des relations collectives de travail (LCRCT)
-2 Les juges assesseurs et leurs suppléants sont désignés de la manière suivante :
+1 Tous les 6 ans, au début de chaque législature prud’homale, le Grand Conseil élit le président de la chambre
 
+et son suppléant. Des anciens juges, qui ne sont plus en fonction, peuvent être nommés par le Grand Conseil
+pour suppléer le président de la chambre ou son suppléant, en cas de besoin. (9)
+2 Les juges assesseurs et leurs suppléants sont désignés de la manière suivante :
 a) dans les 30 jours qui suivent la publication de l’arrêté de validation de l’élection des juges prud’hommes,
 les présidents, vice-présidents de groupe et présidents de tribunal, au sens de l’article 6, alinéas 2 et 3, de
 la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont réunis en 2 assemblées distinctes,
@@ -137,20 +140,19 @@ peut prendre des mesures provisionnelles.
 Chapitre III
 
 Dispositions particulières
-
-Art. 11
-Huis clos
-Les débats devant la chambre, en tant qu’instance de conciliation, ont lieu à huis clos.
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 1 15: Loi concernant la Chambre des relations collectives de travail (LCRCT)
+Art. 11
+Huis clos
+Les débats devant la chambre, en tant qu’instance de conciliation, ont lieu à huis clos.
 Art. 12
 Interdiction de médiatisation et de mesures de combat
 1 Jusqu’à la fin de la procédure de conciliation, les parties doivent s’abstenir de toute médiatisation et de toutes
 mesures de combat telles que suspension générale ou partielle du travail, grève, lock-out, boycottage.
 2 Celui qui enfreint l’interdiction statuée à l’alinéa premier sera puni d’une amende de 5 000 francs au plus.(2)
 3 La chambre prononce l'amende.(2)
-4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
+4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.(4)
 Art. 13
 Information du public
 Si elle le juge opportun, la chambre peut, après consultation des parties, renseigner le public par voie de
@@ -168,7 +170,9 @@ Secret de fonction
 Les personnes désignées à l’article 3 de la présente loi, ainsi que le médiateur, sont tenus de garder le secret
 absolu sur les renseignements, documents et pièces dont ils ont connaissance dans les fonctions que la
 présente loi leur confère.
-Art. 17(7)
+Art. 17(11) Indemnités
+Le Conseil d’Etat fixe la rémunération des personnes désignées à l’article 3. L’article 19 de la présente loi n’est
+pas applicable.
 Art. 18(2) Citation à comparaître
 1 Les personnes citées par la chambre sont tenues de prendre part aux débats et de fournir tous
 renseignements.
@@ -197,34 +201,24 @@ La loi s’applique aux requêtes dont l’office cantonal de conciliation étai
 vigueur.
 
 RSG
-J 1 15
 
 Intitulé
-
-L concernant la Chambre des
-relations collectives de travail
-Modifications :
-1. n. : 1/1f; n.t. : 1/1c, 7
-2. n. : 12/3-4; n.t. : 12/2, 18
 
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-29.04.1999
-
-26.06.1999
-
-12.03.2004
-17.11.2006
-
-15.05.2004
-27.01.2007
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 1 15: Loi concernant la Chambre des relations collectives de travail (LCRCT)
+J 1 15
+
+L concernant la Chambre des
+relations collectives de travail
+Modifications :
+1. n. : 1/1f; n.t. : 1/1c, 7
+2. n. : 12/3-4; n.t. : 12/2, 18
 3. n.t. : 6/1b, 6/1d, 6/1e
 4. n.t. : 12/4, 18/4
 5. n.t. : 6/3, 7; a. : 9/4, 10/3, 10/4
@@ -236,12 +230,21 @@ a. : 1/1d, 4/1 phr. 2, 6/6, 9, 17
 8. n.t. : 3/1a, 4/1
 9. n.t. : 4/1, 4/2
 10. n.t. : 4/2b
+11. n. : 17; n.t. : 3/2
 
+29.04.1999
+
+26.06.1999
+
+12.03.2004
+17.11.2006
 24.01.2008
 27.08.2009
 28.11.2010
 01.01.2011
 
+15.05.2004
+27.01.2007
 01.07.2008
 01.01.2011
 01.01.2011
@@ -254,9 +257,11 @@ a. : 1/1d, 4/1 phr. 2, 6/6, 9, 17
 29.11.2013
 13.11.2015
 03.11.2022
+15.12.2023
 
 01.02.2014
 16.01.2016
 14.01.2023
+15.12.2023
 
 Source SILGENEVE PUBLIC, 4
