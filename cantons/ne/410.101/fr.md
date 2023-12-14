@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.101"
 title: "Règlement du cycle 3 de la scolarité obligatoire"
 lang: "fr"
-version: "2022-08-15"
-source: "https://www.lexfind.ch/tolv/221286/fr"
+version: "2023-12-15"
+source: "https://www.lexfind.ch/tolv/235038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12436"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ mai
 Règlement
 du cycle 3 de la scolarité obligatoire
 
-Etat en
-août 2022
+Etat au
+15 décembre 2023
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -71,8 +71,10 @@ MUS
 CTR
 
 Education physique
+Economie familiale
 
 EPH
+EFA
 
 FO 2015 No 18
 1) RSN 410.23
@@ -82,10 +84,6 @@ FO 2015 No 18
 1
 
 410.101
-Economie familiale
-
-EFA
-
 Formation générale
 
 Formation générale
@@ -929,9 +927,9 @@ b) est non promu-e en fin de 11e année;
 c) est non francophone et/ou externe, et scolarisé-e dans le canton depuis une
 durée inférieure à deux ans;
 d) a terminé la 11e année:
-- en ayant une moyenne annuelle égale ou supérieure à 5,1, au terme du
-1er semestre ou en fin d’année, dans au moins deux disciplines suivies au
-niveau 1, lui permettant ainsi d'être transféré-e au niveau 2 dans les
+- en ayant une moyenne égale ou supérieure à 5,1, au terme du 1er
+semestre ou en fin d’année, dans au moins deux disciplines suivies au
+niveau 1, lui permettant ainsi d’être transféré-e au niveau 2 dans les
 disciplines en question;
 - et une moyenne générale de 4,8 au moins.
 
@@ -983,7 +981,7 @@ et de culture d’origine.
 22)
 
 Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet au début de la rentrée scolaire
-2022-2023
+2022-2023 et A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
 23) Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet au début de la rentrée scolaire
 2022-2023
 24) Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet au début de la rentrée scolaire
@@ -1000,7 +998,7 @@ niveaux de 10e
 année
 
 Art. 4325) 1A la fin du deuxième semestre de la 9e année, le ou la titulaire de
-classe établit un rapport d’évaluation pour chacun de ses élèves dont la
+classe établit un rapport d’évaluation pour chacun-e de ses élèves dont la
 moyenne annuelle en allemand ou en anglais ou en sciences de la nature est
 de 4,7 ou 4,8.
 2
@@ -1049,5 +1047,6 @@ neuchâteloise.
 
 12
 
-Teneur selon A du 6 novembre 2017 (FO 2017 N°45) avec effet au 13 novembre 2017 A du
-19 mai 2021 (FO 2021 N° 20) avec effet au début de la rentrée scolaire 2022-2023
+Teneur selon A du 6 novembre 2017 (FO 2017 N°45) avec effet au 13 novembre 2017, A du
+19 mai 2021 (FO 2021 N° 20) avec effet au début de la rentrée scolaire 2022-2023 et A du 15
+décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
