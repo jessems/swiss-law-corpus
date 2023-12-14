@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "410.106"
-title: "Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire)"
+title: "Arrêté fixant les modalités de subventionnement ou la participation de l’Etat à des dépenses scolaires (scolarité obligatoire)"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208793/fr"
+version: "2023-12-15"
+source: "https://www.lexfind.ch/tolv/235039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10234"
 format: "pdf"
 ---
@@ -15,20 +15,21 @@ décembre
 2000
 
 Arrêté
-fixant les modalités de subventionnement des dépenses
-scolaires (scolarité obligatoire)
+fixant les modalités de subventionnement ou la
+participation de l’Etat à des dépenses scolaires (scolarité
+obligatoire)1)
 
 Etat au
-25 mai 2021
+15 décembre 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation scolaire, du 28 mars 19841), révisée les 20 et 21 juin
+vu la loi sur l'organisation scolaire, du 28 mars 19842), révisée les 20 et 21 juin
 2000;
-vu la loi sur l'éducation physique et les sports, du 27 février 19732), modifiée le
+vu la loi sur l'éducation physique et les sports, du 27 février 19733), modifiée le
 24 janvier 1983;
 vu la loi donnant compétence au Conseil d'Etat de fixer les modalités de
 paiement des subventions cantonales accordées au titre des constructions
-scolaires et des installations sportives, du 17 décembre 19853);
+scolaires et des installations sportives, du 17 décembre 19854);
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
 arrête:
@@ -41,42 +42,51 @@ en considération à ce propos, dans le cadre de la scolarité obligatoire.
 
 Traitement
 
-Art. 2 1Par traitement, il faut entendre le salaire brut, y compris l'allocation
-complémentaire.
+Art. 25) 1Par traitements légaux, il faut entendre le salaire brut, y compris
+l'allocation complémentaire pour enfant.
 2
 
-Les allocations pour enfants et de formation professionnelle n'entrent pas dans
-le calcul de subventionnement.
-Charges sociales
+Les allocations familiales n'entrent pas dans le calcul du subventionnement.
 
-Art. 3 1Par charges sociales, il faut entendre celles relatives à l'AVS/ALFA, au
-chômage et à l'assurance-accident.
+Cotisations
+sociales
+
+Art. 36) 1Par cotisations sociales à charge de l’employeur, il faut entendre les
+cotisations suivantes (année de référence 2023): assurance vieillesse et
+survivants (AVS), assurance-invalidité (AI), allocations pour perte de gain
+(APG), frais d’administration calculés sur le montant des cotisations
+AVS/AI/APG, assurance chômage (AC), allocations familiales (AF), fonds pour
+la formation et le perfectionnement professionnel (FFPP), fonds pour les
+structures d'accueil extrafamilial (LAE), fonds d'encouragement à la formation
+professionnelle initiale en mode dual (LFFD), assurance accidents
+professionnels et assurance accidents non professionnels sur la base du taux
+de cotisation de l’Etat pour ses collaboratrices et collaborateurs.
 2
 
-La prise en compte des charges relatives à la Caisse de pensions de l'Etat fait
-l'objet de dispositions particulières.
-Modalités de
-paiement
+La prise en compte des charges relatives à la Caisse de pension de la fonction
+publique du Canton de Neuchâtel fait l'objet de dispositions particulières.
 
-Art. 44) 1La subvention cantonale sur les traitements ainsi que sur les charges
-sociales additionnelles fait l'objet:
-a) du versement trimestriel d'un acompte provisoire;
-b) d'un ajustement définitif différé établi sur la base des comptes scolaires
-annuels qui doivent être adressés sur formule adéquate au Département de
+1)
 
+Teneur selon A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
 FO 2000 No 99
-1) RSN 410.10
-2) RSN 417.10
-3) RSN 419.10
-4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+2) RSN 410.10
+3) RSN 417.10
+4) RSN 419.10
+5) Teneur selon A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+6) Teneur selon A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
 
 1
 
 410.106
+Modalités de
+paiement
+
+Art. 47) 1La subvention cantonale sur les traitements ainsi que sur les charges
+sociales additionnelles fait l'objet:
+a) du versement trimestriel d'un acompte provisoire;
+b) d'un ajustement définitif différé établi sur la base des comptes scolaires
+annuels qui doivent être adressés sur formule adéquate au Département de
 la formation, de la digitalisation et des sports (ci-après: le département)
 jusqu'au 31 mars au plus tard.
 2
@@ -91,117 +101,91 @@ annuellement au prorata des salaires versés dans chaque commune ou école.
 Elles sont facturées en fin d'année civile après déduction de la subvention
 cantonale.
 
-Elèves en écoles
+Elève en écoles
 spécialisées
 
-Art. 5a5)
+Art. 5a8)
 
 Soutien
 pédagogique
 
-Art. 66)
+Art. 69)
 
 Allocations de
 renchérissement
 servies aux
 anciens titulaires
 
-Art. 7 Les allocations de renchérissement servies aux anciens membres de la
-direction et aux anciens membres du personnel enseignant des établissements
-communaux d'enseignement public sont subventionnées en fin d'année civile
-sur la base d'un décompte présenté par la Caisse de pensions de l'Etat.
+Art. 710)
 
 Constructions
 scolaires et
 installations
 sportives
 
-Art. 8 Les subventions accordées aux communes pour les constructions
-scolaires et les installations sportives sont versées de la manière suivante:
-a) dans les deux mois qui suivent la reconnaissance et l'approbation des
-comptes, si le montant de la subvention cantonale est inférieur à 50.000
-francs;
-b) dans l'année qui suit la reconnaissance et l'approbation des comptes, si le
-montant de la subvention cantonale est supérieur à 50.000 francs, mais ne
-dépasse pas 100.000 francs;
-c) en deux annuités, à compter de la reconnaissance et l'approbation des
-comptes, si le montant de la subvention cantonale est supérieur à 100.000
-francs, mais ne dépasse pas 300.000 francs;
-d) en trois annuités, à compter de la reconnaissance et l'approbation des
-comptes, si le montant de la subvention cantonale est supérieur à 300.000
-francs.
+Art. 811)
 
-Location de locaux Art. 97)
-
-1
-
-Les communes autorisées par le département à louer temporairement
-des locaux à des fins scolaires peuvent être mises au bénéfice d'une subvention
-annuelle dont le montant est arrêté par le Conseil d'Etat.
-2
-
-Le montant de la subvention annuelle accordée pour la location temporaire de
-locaux à des fins scolaires est calculé en tenant compte du loyer (sans les
-charges) payé par la commune.
-
-5)
-
-6)
-7)
-
-2
-
-Introduit par A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 18 août 2008, annulé
-par arrêt du TF du 24 février 2009 en la cause 2C_692/2008
-Abrogé par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-410.106
+Location de locaux Art. 912)
 Transports
 d'élèves de
 l'enseignement
 primaire
 
-Art. 10 1Les frais de transports d'élèves primaires pris en charge par les
-communes sont subventionnés par l'Etat lorsqu'ils découlent des mesures
-d'organisation suivantes:
-a) fermeture d'un collège d'environs;
-b) regroupement intercommunal faisant l'objet d'une convention ou
-fréquentation d'une classe intercommunale du degré primaire (classe
-spéciale);
-c) déplacements réguliers justifiés par l'accès aux installations sportives d'une
-autre commune.
+Art. 1013)
+
+Matériel scolaire
+
+Art. 1114) 1L’Etat prend totalement en charge le matériel scolaire, selon liste
+officielle, qui se compose de moyens d’enseignement et de fournitures scolaires
+destinés aux élèves des écoles des cycles 1, 2 et 3 reconnues par le
+département en charge de la formation (ci-après: le département).
 2
 
-Les dispositions de cet article sont également applicables aux frais de
-transports pris en charge par les communes dans l'organisation de l'école
-enfantine publique.
-Matériel général
-d'enseignement
+Le département établit la liste officielle du matériel scolaire qu'il reconnaît.
 
-Art. 118)
+7)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+8) Introduit par A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 18 août 2008, annulé
+par arrêt du TF du 24 février 2009 en la cause 2C_692/2008
+9) Abrogé par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+10) Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+11) Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+12) Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+13) Abrogé par A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+14) Teneur selon A du 15 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+
+2
+
+410.106
+3
+
+Tout le matériel qui ne figure pas sur cette liste est à la charge des communes.
 
 Entrée en vigueur
 
-Art. 129) 1Le département est chargé de l'exécution du présent arrêté qui entre
+Art. 1215) 1Le département est chargé de l'exécution du présent arrêté qui entre
 en vigueur avec effet au 1er janvier 2001.
 2
 
 Il abroge l'arrêté fixant les modalités de subventionnement des dépenses
-scolaires (scolarité obligatoire), du 3 février 198610), et l'arrêté modifiant l'arrêté
+scolaires (scolarité obligatoire), du 3 février 198616), et l'arrêté modifiant l'arrêté
 fixant les modalités de subventionnement des dépenses scolaires (scolarité
-obligatoire), du 22 août 200011).
+obligatoire), du 22 août 200017).
 3
 
 Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-8)
+15)
 
-Abrogé par A du 27 avril 2005 (FO 2005 N° 33) avec effet rétroactif au 1 er janvier 2005
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-10) RLN XI 324
-11) FO 2000 N° 64
-9)
+RLN XI 324
+17) FO 2000 N° 64
+16)
 
 3
