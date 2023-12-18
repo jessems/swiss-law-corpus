@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convention du 9 septembre 1996 relative à la collecte, au dépôt et à la réception des déchets survenant en navigation rhénane et intérieure (avec annexes)"
 lang: "fr"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20230801-fr-xml-5.xml"
+version: "2023-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20231219/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20231219-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>relative à la collecte, au dépôt et à la réception des déche
 
 Conclue à Strasbourg le 9 septembre 1996<br>Approuvée par l’Assemblée fédérale le 19 décembre 1997[^1]<br>Instrument de ratification déposé par la Suisse le 16 juillet 1998<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> novembre 2009
 
-(État le 1<sup>er</sup> août 2023)
+(État le 19 décembre 2023)
 
 La République fédérale d’Allemagne,<br>le Royaume de Belgique,<br>la République française,<br>le Grand Duché de Luxembourg,<br>le Royaume des Pays-Bas,<br>la Confédération suisse,
 
@@ -615,21 +615,22 @@ Lorsque les cales ou citernes:
 
 <sup>(7)</sup>
 
-Les par. 1 et 4 ne s’appliquent pas aux bateaux qui, de par leur type et construction, conviennent et sont utilisés pour:
+Les paragraphes 1 et 4 ne s’appliquent pas aux bateaux qui sont utilisés pour:
 
 - a) le transport de conteneurs;
-- b) le transport de cargaisons mobiles (bateaux rouliers), de colis, de colis lourds et de grands appareils;
-- c) la livraison de carburants, d’eau potable et d’avitaillements de bord à des navires de mer et bateaux de la navigation intérieure (bateaux avitailleurs);
-- d) la collecte de déchets huileux et graisseux provenant de navires de mer et bateaux de la navigation intérieure;
-- e) le transport de gaz liquéfiés (ADN, Type G);
-- f) le transport de soufre brut liquide (à 180 °C), de ciment, de cendres volantes et de matières comparables qui sont transportées en vrac ou pouvant être pompées, lorsqu’un système approprié exclusivement pour la catégorie de cargaison concernée est utilisé pour le chargement, le déchargement et le stockage à bord;
-- g) le transport de sable, de graviers ou de produits de dragage depuis le lieu d’extraction vers le site de déchargement pour autant que le bateau concerné n’est construit et aménagé que pour de tels transports,
+- b) le transport de cargaisons mobiles (bateaux rouliers), de colis, de colis lourds et de grands appareils.
 
-sous réserve que le bateau concerné transporte exclusivement les marchandises et chargements susmentionnés et que ceux-ci ont constitué sa dernière cargaison.
+Les chiffres 1 et 4 ne s’appliquent pas aux bateaux uniquement utilisés pour:
+
+- a) la livraison de carburants, d’eau potable et d’avitaillements de bord à des navires de mer et bateaux de la navigation intérieure (bateaux avitailleurs);
+- b) la collecte de déchets huileux et graisseux provenant de navires de mer et bateaux de la navigation intérieure;
+- c) le transport de gaz liquéfiés (ADN, Type G);
+- d) le transport de soufre brut liquide (à 180 °C), de ciment, de cendres volantes et de matières comparables qui sont transportées en vrac ou pouvant être pompées, lorsqu’un système approprié exclusivement pour la catégorie de cargaison concernée est utilisé pour le chargement, le déchargement et le stockage à bord;
+- e) le transport de sable, de graviers et/ou de produits de dragage depuis le lieu d’extraction vers le site de déchargement.
 
 La présente disposition ne s’applique pas au transport de cargaisons mixtes à bord de tels bateaux.
 
-L’autorité compétente peut exonérer au cas par cas un bâtiment de l’application des par. 1 et 4 dans le cadre de l’exécution de transports spécifiques si prévalent des conditions comparables. La preuve de cette exonération doit se trouver à bord du bâtiment.
+L’autorité compétente peut exonérer au cas par cas un bâtiment de l’application des paragraphes 1 et 4 dans le cadre de l’exécution de transports spécifiques si prévalent des conditions comparables. La preuve de cette exonération doit se trouver à bord du bâtiment.
 
 <sup>(8)</sup> Les art. 1 et 4 ne sont pas non plus applicables au transport lorsqu’il s’agit d’un déchargement dans un navire de mer. Le conducteur est dans l’obligation de pouvoir justifier un tel déchargement sur la base des documents de transport concernés qu’il doit présenter sur demande aux autorités de surveillance.
 
