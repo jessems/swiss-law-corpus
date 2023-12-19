@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/218594/fr"
+version: "2023-12-20"
+source: "https://www.lexfind.ch/tolv/233099/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
 
-rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux ...
+rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux genevoises (RNav)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 mai 2016
+Dernières modifications au 20 décembre 2023
 
 Règlement d’application de la loi
 sur la navigation dans les eaux
@@ -45,10 +45,8 @@ a) assurer la police et la sécurité de la navigation;
 b) autoriser les manifestations nautiques;(12)
 c) prendre les mesures qui s'imposent, d'entente avec les autorités compétentes, lorsqu'une voie d'eau
 touche le territoire d'autres cantons.(12)
-Art. 3
-Compétences du département de l’environnement, des transports et de l’agriculture (12)
-1 Le département de l’environnement, des transports et de l’agriculture (ci-après : département) est compétent
-pour :
+Art. 3(15) Compétences
+1 Le département du territoire (ci-après : département) est compétent pour :
 a) émettre des préavis en matière de construction, d'exploitation et de surveillance d'installations portuaires;
 b) prendre toutes mesures relatives à la protection des eaux;
 c) désigner les membres de la commission des ports;
@@ -57,12 +55,13 @@ publiques de navigation;
 e) prendre toutes décisions relatives à l'usage privatif et accru du lac et des cours d'eau publics;
 f) délivrer les autorisations à bien plaire pour l'amarrage et le dépôt des bateaux dans les eaux publiques et
 sur le domaine public;
-g) autoriser le louage des bateaux;
-h) délivrer les permis de conduire et de navigation;
-i) prendre toutes les décisions liées aux conducteurs de bateaux et aux bateaux qui ne sont pas attribuées
-à une autre autorité.(12)
-2 Le département agit notamment par l'intermédiaire de la direction générale de l'eau à laquelle est rattachée la
-capitainerie cantonale du service du lac, de la renaturation des cours d'eau et de la pêche (ci-après : service).(14)
+g) autoriser le louage des bateaux.
+2 Le département agit notamment par l'intermédiaire de l'office cantonal de l'eau, auquel est rattaché le service
+du domaine public lacustre et de la capitainerie (ci-après : service).
+3 Le département de la santé et des mobilités est compétent pour :
+a) délivrer les permis de conduire et de navigation;
+b) prendre toutes les décisions liées aux conducteurs de bateaux et aux bateaux qui ne sont pas attribuées
+à une autre autorité.
 Art. 4
 Ports
 1 Un port est une portion du territoire affectée à l'amarrage des bateaux, y compris les constructions et
@@ -72,7 +71,7 @@ stationnement d'embarcations hors eau et des planches à voile, les accès, les 
 endroits munis d'épuisoirs.
 Source SILGENEVE PUBLIC, 1
 
-rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux ...
+rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux genevoises (RNav)
 
 Chapitre II
 
@@ -134,23 +133,25 @@ Places d'amarrage et places à terre
 obtenu une autorisation.
 2 En principe, une seule place peut être attribuée par détenteur, sous réserve des places pour planches à voiles
 et annexes.(2)
-3 Les autorisations sont délivrées « à bien plaire » par le service(1); les conditions d'usage sont définies dans
-des directives.(2)
+3 Les autorisations sont délivrées « à bien plaire » par le service(1); les conditions d'usage sont définies dans des
+directives.(2)
 4 Les places d'amarrage et les places à terre sont attribuées en fonction des caractéristiques des bateaux
 (longueur, largeur, tirant d'eau, tirant d'air et poids), ainsi qu'en considération de la compatibilité des dimensions
 des bateaux avec les caractéristiques des ports genevois.(3)
 5 La procédure et les critères d'attribution sont précisés dans une directive édictée par le service et accessible
 au public.(7)
+Art. 12
+
+Conditions de délivrance des autorisations
 Source SILGENEVE PUBLIC, 2
 
-rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux ...
-Art. 12
-Conditions de délivrance des autorisations
+rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux genevoises (RNav)
 1 Les autorisations sont délivrées aux conditions suivantes :
+
 a) le détenteur doit être domicilié dans le canton de Genève. Le service peut accorder des dérogations, en
 particulier en cas de déménagement en dehors du canton; le service édicte une directive en la matière,
 accessible au public;(7)
-b) il doit fournir au service les caractéristiques du bateau (longueur, largeur, tirant d'eau, tirant d'air et poids);(2)
+b) il doit fournir au service les caractéristiques du bateau (longueur, largeur, tirant d'eau, tirant d'air et poids); (2)
 c) le bateau doit être immatriculé dans le canton de Genève;
 d) la place octroyée doit être occupée par le bateau bénéficiant de l'autorisation;
 e) la place octroyée doit être occupée au plus tard le 1er juin de chaque année, sauf autorisation spéciale du
@@ -167,7 +168,7 @@ Changement de bateau ou de détenteur
 1 Lorsque le bénéficiaire d'une autorisation envisage de changer de bateau, il doit obtenir au préalable une
 nouvelle autorisation. Celle-ci peut être refusée notamment s'il s'est écoulé moins de 2 ans depuis la délivrance
 de la précédente autorisation.
-2 En cas de changement de détenteur, le service (1) dispose de l'emplacement et une nouvelle demande
+2 En cas de changement de détenteur, le service(1) dispose de l'emplacement et une nouvelle demande
 d'autorisation doit lui être présentée par l'acquéreur, si ce dernier désire occuper une place.
 3 L'achat, la vente ou le changement de bateau n'implique pas l'octroi de la même place d'amarrage.
 4 En cas de renonciation à la place, le bénéficiaire de l'autorisation est tenu d'aviser immédiatement le service (1).
@@ -176,7 +177,7 @@ Matériel d'amarrage
 1 Les bateaux doivent être amarrés conformément aux directives. Le matériel d'amarrage doit être adapté aux
 dimensions et au poids du bateau, ainsi qu'à la spécificité du lieu d'amarrage et ne pas créer de gêne à la
 navigation.
-2 Les utilisateurs veillent au bon état de leur matériel et signalent au service (1) les défectuosités qu'ils pourraient
+2 Les utilisateurs veillent au bon état de leur matériel et signalent au service(1) les défectuosités qu'ils pourraient
 constater sur le matériel d'amarrage fourni par l'Etat.
 Art. 15
 Pare-battages
@@ -203,11 +204,12 @@ propriétaire ou au détenteur du bateau.
 6 Les usagers doivent s'abstenir de tout dépôt ou installation sur les pontons, passerelles, radiers ou terrepleins, sans autorisation du service.(2)
 7 Les installations qui ne répondent pas aux prescriptions ci-dessus peuvent être mises en fourrière aux frais,
 risques et périls de leur propriétaire ou de leur détenteur, sans préjudice des sanctions prévues par la loi. (2)
+Art. 16A(2) Usage des installations portuaires
 Source SILGENEVE PUBLIC, 3
 
-rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux ...
-Art. 16A(2) Usage des installations portuaires
+rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux genevoises (RNav)
 1 On entend par installations portuaires, toutes les infrastructures ainsi que les engins et machines en relation
+
 avec les activités nautiques, à savoir notamment les estacades, les grues, les pompes à eaux usées, les portails
 d'accès et les épuisoirs.
 2 Les installations portuaires sont placées sous la sauvegarde des utilisateurs et il est interdit d'y apporter des
@@ -231,15 +233,15 @@ des quais ou de sécurité notamment.
 Art. 19(6) Redevances
 1 Pour l'adaptation en 2015, le niveau de l'indice s'élève à 103,8 points. (13)
 2 Les montants indexés (TVA non comprise) s'élèvent à :
-a) place d'amarrage sur le lac, par m2 (longueur x
+a) place d'amarrage sur le lac, par m 2 (longueur x
 largeur du bateau, selon le permis de navigation)
-43 fr.
 et par an
+43 fr.
 b) place d'amarrage sur les cours d'eau, par an
 127 fr.
 c) place d'amarrage sur corps-morts, par m2
-(longueur x largeur du bateau) et par an
 26 fr.
+(longueur x largeur du bateau) et par an
 1° Lorsque les chaînes et les corps-morts sont
 fournis, placés et entretenus par un particulier
 ou un professionnel, la redevance est réduite
@@ -257,8 +259,8 @@ d'un bateau standard pour ce corps-mort, la
 redevance étant alors calculée sur la base
 des dimensions de ce bateau.(11)
 d) tout autre point d'amarrage, fourni et placé par un
-190 fr.(11)
 particulier, par an
+190 fr.(11)
 e) place à terre
 254 fr.
 f) râtelier planche à voile, par an
@@ -269,17 +271,17 @@ h) râtelier youyou, par an
 103 fr.
 i) place de travail (dépôt provisoire), durée limitée à
 3 semaines,
-par semaine (du lundi au dimanche)
 70 fr.
+par semaine (du lundi au dimanche)
 j) place pour annexe à l'eau, par an
 127 fr.
 Source SILGENEVE PUBLIC, 4
 
-rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux ...
+rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux genevoises (RNav)
 k)
 
 place d'amarrage sur le lac, à usage des
-professionnels, par m2 (longueur x largeur de la
+professionnels, par m 2 (longueur x largeur de la
 place) et par an
 43 fr.(10)
 3 Le montant fixé à l'alinéa 2, lettre e, est majoré de 50% pour les bateaux ayant plusieurs coques, dont la
@@ -293,7 +295,7 @@ Art. 20
 Navigateurs de passage
 1 Sont considérés de passage les navigateurs qui s’arrêtent sur une place visiteur, pour y séjourner une nuitée
 au moins à bord de leur bateau.
-2 Ils doivent s’annoncer immédiatement au service(1) ou à toute autre personne désignée par l’autorité.
+2 Ils doivent s’annoncer immédiatement au service (1) ou à toute autre personne désignée par l’autorité.
 3 Un navigateur de passage ne peut séjourner plus de 3 nuitées par mois dans les ports disposant de places
 pour les visiteurs.
 Art. 21
@@ -309,7 +311,7 @@ doivent être maintenus en permanence en parfait état d’entretien et de propr
 2 En cas de défaut d'entretien ou de propreté, le service met le détenteur en demeure d'y remédier et lui impartit
 un délai à cet effet. Si une nouvelle mise en demeure doit être adressée au même détenteur dans un délai de
 2 ans après la première, le service peut retirer l'autorisation d'amarrage ou de dépôt.(2)
-3 Les eaux polluées des bateaux doivent être dépotées à terre.(2)
+3 Les eaux polluées des bateaux doivent être dépotées à terre. (2)
 Art. 23
 Bâches et autres protections
 1 Les bâches et autres moyens de protection des bateaux doivent être tenus en bon état et ne pas nuire au bon
@@ -346,7 +348,7 @@ Art. 27
 Prises électriques publiques
 Source SILGENEVE PUBLIC, 5
 
-rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux ...
+rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux genevoises (RNav)
 1 Les prises d’électricité publiques ne doivent être utilisées qu’avec du matériel conforme aux prescriptions de
 
 l’Association suisse des électriciens et pour le temps strictement limité aux travaux d’entretien.
@@ -415,7 +417,7 @@ a) du détenteur pour les bateaux dont le détenteur est connu;
 b) du dernier détenteur connu, pour les bateaux sans immatriculation.
 Source SILGENEVE PUBLIC, 6
 
-rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux ...
+rsGE H 2 05.01: Règlement d’application de la loi sur la navigation dans les eaux genevoises (RNav)
 
 Art. 38A(2) Poursuites
 Les décisions définitives qui portent obligation à payer une somme d’argent à l’autorité, y compris les
@@ -445,8 +447,8 @@ navigation dans les eaux
 genevoises
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2,
-11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4,
-14/2, 17/1, 20/2, 25/2, 29)
+11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2,
+13/4, 14/2, 17/1, 20/2, 25/2, 29)
 2. n. : (d. : 11/2-3 >> 11/3-4) 11/2,
 (d. : 16/6 >> 16/7) 16/6, 16A,
 (d. : 22/2 >> 22/3) 22/2, 38A;
@@ -454,20 +456,22 @@ n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h,
 16 (note), 16/2, 18, 19/a
 3. n.t. : 11/4
 4. n.t. : 6/1
-5. n.t. : rectification selon 7C/1, B 2 05 (2 (note),
-2, 3 (note), 3/1, 31, 32/1, 34/1)
+5. n.t. : rectification selon 7C/1, B 2 05
+(2 (note), 2, 3 (note), 3/1, 31, 32/1, 34/1)
 6. n.t. : 19
 7. n. :11/5; n.t. : 3/2, 12/1a
-8. n.t. : rectification selon 7C/1, B 2 05 (2 (note),
-2 phr. 1, 3 (note), 3/1 phr. 1, 31, 32/1, 34/1)
+8. n.t. : rectification selon 7C/1, B 2 05
+(2 (note), 2 phr. 1, 3 (note), 3/1 phr. 1,
+31, 32/1, 34/1)
 9. n. : 19/2j, 19/2k, 19/3; n.t. : 6/2, 19/2a
 10. n.t. : 19/1, 19/2
 11. n.t. : 19/2c, 19/2d
-12. n.t. : 2 (note), 2 phr. 1, 3 (note), 3/1, 31, 32/1,
-34/1;
+12. n.t. : 2 (note), 2 phr. 1, 3 (note), 3/1, 31,
+32/1, 34/1;
 a. : 2/b, 2/c (d. : 2/d-e >> 2/b-c)
 13. n.t. : 19/1
 14. n.t. : 3/2
+15. n.t. : 3
 
 Date
 d'adoption
@@ -515,8 +519,10 @@ vigueur
 
 25.02.2015
 25.11.2015
+13.12.2023
 
 01.01.2015
 17.05.2016
+20.12.2023
 
 Source SILGENEVE PUBLIC, 7
