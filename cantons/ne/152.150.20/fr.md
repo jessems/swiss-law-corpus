@@ -1,570 +1,491 @@
 ---
 jurisdiction: "NE"
 number: "152.150.20"
-title: "Arrêté fixant les émoluments relatifs à la santé publique"
+title: "Règlement fixant les émoluments relatifs à la santé publique"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/226010/fr"
+version: "2023-12-20"
+source: "https://www.lexfind.ch/tolv/235032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12406"
 format: "pdf"
 ---
 
 152.150.20
-12
-novembre
-2014
+20
+décembre
+2023
 
-Arrêté
+Règlement
 fixant les émoluments relatifs à la santé publique
 
-Etat au
-5 mai 2018
+État au
+20 décembre 2023
 
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi concernant les émoluments, du 10 novembre 19201);
-vu la loi de santé du, 6 février 19952);
-vu le préavis positif du Conseil de santé, du 22 octobre 2014;
-sur la proposition du conseiller d'Etat, chef du Département des finances et de
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi de santé (LS), du 6 février 19951) ;
+sur la proposition du conseiller d'État, chef du Département des finances et de
 la santé,
-arrête:
+arrête :
 
-Emolument
+Champ
+d’application
 
-Article premier3) Les divers émoluments perçus pour les actes émanant du
-Conseil d'Etat et du département chargé de la santé publique sont fixés
-comme suit:
+Article premier Le présent règlement fixe les émoluments qui peuvent être
+facturés en lien avec les procédures menées et les prestations réalisées par les
+autorités de première instance relevant de la loi fédérale sur
+l’assurance- maladie (LAMal), de la loi de santé (LS), de la loi sur les sépultures
+et de la loi sur l’accompagnement et le soutien à domicile (LASDom).
 
+Procédures liées à Art. 2 Les émoluments liés aux procédures en matière d’assurance obligatoire
+l'assurance
+des soins (AOS) selon la LAMal sont les suivants :
+obligatoire des
+soins
+Fr.
+
+– traitement d’une demande d’approbation de tarif, au
+sens de l’article 46, alinéa 4, LAMal ;
+– traitement d’une demande de fixation de tarif au
+sens de l’article 47, alinéas 1 et 2, LAMal ;
+– traitement d’une demande de prolongation tarif au
+sens de l’article 47, alinéa 3, LAMal ;
+– traitement d’une demande d’admission à pratiquer à
+charge de l’AOS par un fournisseur de prestations
+au sens de l’article 35, alinéa 2, lettres h et i, LAMal
+(liste hospitalière) ;
+– traitement d’une demande d’admission à pratiquer
+à charge de l’AOS par un fournisseur de prestations
+au sens de l’article 35, alinéa 2, lettres a à g et m à
+n, LAMal.
 Professions de la
 santé
 
-1. Professions de la santé
+de 500.- à 1'000.–
+de 1'500.- à 5'000.de 500.- à 1'000.-
+
+de 500.- à 2'000.-
+
+de 200.- à 500.-
+
+Art. 3 Les émoluments liés aux procédures d’autorisation de pratique pour les
+professions du domaine de la santé selon l’article 52, de la LS sont les suivants :
 Fr.
+a) Professions médicales universitaires soumises
+autorisation au sens de l’article 52, lettre a, LS :
+– Médecin
+ Médecin-assistant-e
 
-1.1.
-
-Autorisations de pratiquer en qualité de:
-
-a) Professions universitaires:
-–
-–
-–
-–
-–
-–
-–
-
-Chiropraticien
-Médecin
-Médecin-assistant
-Médecin-dentiste
-Médecin-dentiste assistant
-Pharmacie
-Psychologue-psychothérapeute
-
-b) Autres professions de la santé:
-– Audioprothésiste
-– Bandagiste-orthopédiste
-– Diététicien
-– Droguiste diplômé
-– Ergothérapeute
-– Hygiéniste dentaire
-– Infirmier
-– Logopédiste-orthophoniste
-– Opticien ou optométriste
-– Ostéopathe
-– Physiothérapeute
-
-600.–
-600.–
+à
+650.–
 150.–
-600.–
-150.–
-600.–
-550.–
 
-420.–
-420.–
-420.–
-420.–
-420.–
-420.–
-420.–
-420.–
-420.–
-420.–
-420.–
-
-FO 2014 No 46
-1) RSN 152.150
-2) RSN 800.1
-3) Teneur selon A du 15 mars 2017 (FO 2017 N° 11) avec effet rétroactif au 1 er janvier 2017 et
-A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit
-le 5 mai 2018
+FO 2023 No 51
+1) RSN 800.1
 
 1
 
 152.150.20
-–
-–
-–
-1.2.
-–
-–
+– Médecin-dentiste
+ Médecin-dentiste assistant-e
+– Pharmacien-ne, responsable de pharmacie
+ Pharmacien-ne dépendant-e
+– Chiropraticien-ne
+ Chiropraticien-ne assistant-e
+b) Autres professions du domaine de la santé soumises
+à autorisation au sens de l’article 52, lettres b, c et d,
+LS
+3.2.
 
-–
-–
-–
+Traitement d’autres demandes
+l'autorisation de pratique :
 
-1.3.
-–
-–
+liées
 
-Institutions
+3.4.Intervention de l’autorité de surveillance
+- contrôle de la qualité des prestations et/ou du
+respect des droits des patients dans le cadre d’une
+visite annoncée ou inopinée, si le contrôle met en
+perspective des manquements impliquant des
+mesures de correction avec un suivi (72, LS)
 
-Podologue-pédicure
-Sage-femme
-Technicien-dentiste
+2
 
-420.–
-420.–
-420.–
-
-Autres émoluments liés à l'autorisation pour:
-traitement de l'autorisation d'un professionnel
-autorisé dans un autre canton (LMI) / frais
-administratifs
-traitement de l'annonce d'un professionnel
-autorisé dans un autre canton ou dans un pays
-de l'Union européenne (règle des 90 jours) / frais
-administratifs
-prolongation
-ou
-renouvellement
-d'une
-autorisation de pratiquer, dès 70 ans
-prolongation
-ou
-renouvellement
-d'une
-autorisation de pratiquer pour un médecinassistant ou un médecin-dentiste assistant
-frais supplémentaires d'instruction liés à une
-demande d'autorisation de pratiquer incomplète
-
-60.–
+100.–
 
 80.–
 200.–
 
 100.–
+80.–
+400.–
 100.–
 
-Certificats / autres frais:
-certificat de good standing / attestation de
-situation professionnelle
+Traitement d’autres demandes
+
+– certificat de good standing / attestation de situation
+professionnelle ;
+– attestations, duplicata et déclarations diverses ;
+– dépôt de dossiers de soins auprès du service de la
+santé publique en cas de décès d’une-e
+professionnel-le de santé ou autres causes
+apparentées :
+ dossiers en ordre ;
+ dossiers en désordre ou en vrac.
+
+Institutions
+
+450.–
+
+à
+
+– modification de l’autorisation de pratique ;
+– annonce d'un-e professionnel-le autorisé-e dans un
+autre canton ou dans un pays de l'Union européenne
+(règle des 90 jours) (frais administratifs) ;
+– prolongation ou renouvellement d'une autorisation de
+pratique, dès 70 ans ;
+– prolongation ou renouvellement d'une autorisation de
+pratique pour un-e médecin-assistante-, un-e
+médecin-dentiste assistant-e, un-e chiropraticien-ne
+assistant-e, un-e pharmacien-ne dépendant-e ;
+– autorisation pour un-e professionnel-le de se faire
+remplacer ;
+– autorisation de pratiquer la procréation médicalement
+assistée ;
+– frais supplémentaires d'instruction liés à une
+demande d'autorisation de pratique incomplète ;
+3.3.
+
+650.–
+150.–
+650.–
+150.–
+650.–
+150.–
 
 100.–
+60.–
 
-attestations,
-diverses
+1’000.–
+de 1’000.– à
+2’000.–
 
-50.–
+Selon tarif-horaire
+(art. 11)
 
-duplicata
-
-et
-
-déclarations
-
-2. Institutions – Autorisations d'exploiter
-2.1. Service de prévention et de conseil, de soins à
-domicile et service extrahospitalier:
-–
-–
-–
-
-–
-2.2.
-–
-–
-–
-
-–
-
-2
-
-l'heure
-
-autorisation
-1.000.–
-renouvellement de l'autorisation sans visite de
-contrôle
-300.–
-renouvellement de l'autorisation avec visite de
-max.
-contrôle, dont:
-2.000.–
-- travail administratif par autorisation
-100.–
-- supplément visite de contrôle
-500.–
-- supplément visite ciblée
-300.–
-retrait de l'autorisation
-1.000.–
-Etablissement spécialisé:
-autorisation
-1.000.–
-renouvellement de l'autorisation sans visite de
-contrôle
-300.–
-renouvellement de l'autorisation avec visite de
-max.
-contrôle, dont :
-2.000.–
-- travail administratif par autorisation
-100.–
-- supplément visite de contrôle
-500.–
-- supplément visite ciblée
-300.–
-retrait de l'autorisation
-max.
-1.000.–
-
-le document
+Art. 4 Les émoluments liés aux procédures d’autorisation d’exploiter des
+institutions de santé au sens de l’article 78 LS et à leur surveillance sont les
+suivants :
 
 152.150.20
-–
-
-2.3.
-–
-–
+Fr.
 –
 
 –
 
-2.4.
+Services
+d’ambulances et
+SMUR
 
-des
+traitement
+d’une
+demande
+d’octroi,
+de
+renouvellement, de modification d’une autorisation
+de 100.– à 2’000.–
+d’exploiter ;
+démarches de surveillance entreprises par le Selon tarif-horaire
+service en raison d’un dysfonctionnement de
+(art. 11)
+l’institution
 
-appartements
-
-avec
-400.–
-
-Hôpital et clinique:
-autorisation
-2.000.–
-renouvellement de l'autorisation sans visite de
-contrôle
-300.–
-renouvellement de l'autorisation avec visite de
-max.
-contrôle, dont:
-2.000.–
-- travail administratif par autorisation
-100.–
-- supplément visite de contrôle
-500.–
-- supplément visite ciblée
-300.–
-retrait de l'autorisation
-max.
-1.500.–
-Maison de naissance:
-
+Art. 5 Les émoluments liés aux procédures d’autorisation d’exploiter des
+services d’ambulance et services mobiles d'urgence et de réanimation (SMUR)
+ainsi qu’à leur surveillance selon l’article 117, de la LS et son règlement
+d’application sont les suivants :
+Fr.
 –
 
-autorisation
-
-–
-
-renouvellement de l'autorisation sans visite de
-contrôle
-300.–
-renouvellement de l'autorisation avec visite de
-max.
-contrôle, dont:
-2.000.–
-- travail administratif par autorisation
-100.–
-- supplément visite de contrôle
-500.–
-- supplément visite ciblée
-300.–
-retrait de l'autorisation
-1.500.–
-
-–
-
-–
-2.5.
-
-max.
-2.000.–
-
-Institution parahospitalière et autres institutions:
-
-–
-
-autorisation
-
-–
-
-renouvellement de l'autorisation sans visite de
-contrôle
-300.–
-renouvellement de l'autorisation avec visite de
-max.
-contrôle, dont:
-2.000.–
-- travail administratif par autorisation
-100.–
-- supplément visite de contrôle
-500.–
-- supplément visite ciblée
-300.–
-retrait de l'autorisation
-1.500.–
-
-–
-
-–
-2.6.
-
-Equipements
+Équipements
 techniques lourds
+et de pointe
 
-reconnaissance
-encadrement
+traitement
+d’une
+renouvellement, de
+d’exploiter
 
-max.
-2.000.–
+demande
+d’octroi,
+de
+modification d’autorisation
 
-Service d'ambulance:
+de 100.– à 2’000.–
 
+Art. 6 Les émoluments liées aux procédures d’autorisation de mise en service
+d'équipements techniques lourds et d'autres équipements de médecine de
+pointe selon l’article 83b LS sont les suivants :
+Fr.
 –
 
-autorisation, renouvellement, retrait
+Produits
+thérapeutiques
 
+traitement d’une demande d’octroi (y compris
+renouvellement) d’une autorisation de mise en
+service
+
+de 500.– à 3’000.–
+
+Art. 7 Les émoluments concernant les procédures d’autorisation en matière de
+produits thérapeutiques selon les articles 106 et suivants LS sont les suivants :
+Fr.
+a) Traitement d’une demande d’autorisation d’exploiter
+pour :
+–
+–
+–
 –
 
-modification de l'autorisation
+pharmacie publique ;
+pharmacie d'hôpital ;
+pharmacie d'autres institutions ;
+droguerie.
 
-max.
-2.000.–
+500.–
+500.–
+500.–
+500.–
+
+b) Traitement d’une demande d’autorisation et/ou de
+renouvellement
+en
+matière
+de
+produits
+thérapeutiques :
+–
+–
+–
+–
+–
+
+fabrication de médicaments ;
+mise sur le marché de formules propres ;
+vente par correspondance de médicaments ;
+stockage de sang et de produits sanguins ;
+fabrication, préparation, détention ou commerce
+de stupéfiants.
+
+300.–
+200.–
+300.–
+300.–
 200.–
 
-3. Mise en service d'équipements techniques lourds et d'autres
-équipements de médecine de pointe
+c) Inspections
 
 3
 
 152.150.20
 –
 
-autorisation, renouvellement, retrait
-
-max.
-2.000.–
-
-Procédures liées à 4. Procédures liées à l'assurance obligatoire des soins
-l'assurancemaladie
-
-–
-–
-–
-–
-
-Produits
-thérapeutiques
-
-approbation du tarif
-fixation ou prolongation du tarif
-
-500.–
-max.
-2.000.–
-autorisation de pratiquer à charge de l'assurance
-max.
-obligatoire des soins (liste hospitalière)
-2.000.–
-autorisation de pratiquer à charge de l'assurance
-obligatoire des soins pour un médecin
-300.–
-
-5. Commerce des agents thérapeutiques / dispositifs médicaux
-a) Autorisation d'exploiter, renouvellement:
-–
-–
-–
-–
-–
-
-pharmacie publique
-pharmacie d'hôpital
-pharmacie d'autre institution
-droguerie
-laboratoire d'analyses médicales
-
-b) Modification de l'autorisation d'exploiter (changement
-du responsable, modification de la raison sociale,
-etc.)
-
-500.–
-400.–
-300.–
-400.–
-500.–
-
-200.–
-
-c) Autorisation et/ou renouvellement en matière de
-produits thérapeutiques:
-–
-–
-–
-–
-–
-–
-
-fabrication de médicaments
-mise sur le marché de spécialités de comptoir
-vente par correspondance de médicaments
-droguerie
-stockage de sang et de produits sanguins
-fabrication, préparation, détention ou commerce
-de stupéfiants
-
-300.–
-200.–
-300.–
-200.–
-300.–
-200.–
-
-d) Inspections
-– travaux d'inspection, étude de dossier, rédaction
-de rapport
-– inspection
-d'ouverture,
-supplémentaire
-ou
-extraordinaire, étude dossier, rédaction de rapport
-– inspection de commerce de gros, y compris étude
-de dossier, rédaction de rapport
-– inspection de commerce dans le cadre du contrôle
-ultérieur selon l'article 24 de l'Ordonnance sur les
-dispositifs médicaux (ODim)4)
-
 Police des
 inhumations
 
-6.
-4)
+–
+–
+–
 
-4
+traitement d’une demande de délivrance d’un
+laissez-passer pour cadavres par le département ;
+traitement
+d’une
+demande
+d’autorisation
+d’exhumation ;
+surveillance de l’exhumation par le médecin
+cantonal ou un médecin délégué ;
+traitement
+d’une
+demande
+d’autorisation
+d'aménagement et d'agrandissement d'un
+cimetière
 
-Police des inhumations
-RS 812.213
-
-250.–
-
-l'heure
-
-250.–
-
-l'heure
-
-250.–
-
-l'heure
-
-250.–
-
-l'heure
-
-152.150.20
-– laissez-passer pour cadavres
-– autorisation pour exhumation
-– autorisation
-du
-médecin
-cantonal lors d'une exhumation
-– autorisation d'agrandissement et
-d'aménagement d'un cimetière
-
+Fr.
 150.–
+
 200.–
+Selon tarif-horaire
+(art. 11)
+
 250.–
 
-l'heure
+Art. 9 Les émoluments concernant la procédure de reconnaissance des
+appartements avec encadrement selon la LASDom sont les suivants :
+–
+–
 
-250.–
+Frais de
+secrétariat
 
-Frais administratifs 7. Frais de secrétariat
+Selon tarif-horaire
+(art. 11)
 
-– photocopie de dossier
+Art. 8 Les émoluments liés aux procédures en matière de police des
+inhumations (loi sur les sépultures) dans le domaine de la santé publique sont
+les suivants :
+–
+
+Appartements
+LASDOM
+
+inspections ordinaire, d’ouverture, de commerce
+de gros, de commerce dans le cadre du contrôle
+ultérieur selon l'article 75, de l'ordonnance sur les
+dispositifs médicaux (ODim), y compris étude de
+dossier, rédaction de rapport
+
+traitement d’une demande de reconnaissance pour
+appartement avec encadrement ;
+procédure de retrait de la reconnaissance.
+
+Art. 10
+
+Fr.
+400.–
+de 50.– à 400.–
+
+1
+
+Les émoluments concernant les frais de secrétariat sont les suivants :
+
+– photocopie de dossier ;
 – photocopie
-Cours
+
+Fr.
+100.–
+0.20
 
 l'heure
 la page
 
-8. Formations ou interventions lors des débats ou de conférences
-– salaire horaire (préparation et
-présence)
-
-Procédure
-disciplinaire
-
-100.–
-0.20
-
-100.–
-
-l'heure
-
-Art. 2 1En matière disciplinaire, l'autorité de surveillance et l'autorité de
-recours perçoivent, pour les décisions qu'elles rendent, un émolument de 100
-à 500 francs.
 2
 
-L'émolument peut être supérieur à 500 francs si la cause nécessite un travail
-particulièrement important.
-Evaluation des
+Les frais de secrétariat peuvent être cumulés aux autres émoluments.
+
+Tarifs horaires
+
+Art. 11 Les prestations du personnel des autorités impliquées sont fixées selon
+les tarifs horaires suivants :
+Fr.
+–
+–
+–
+–
+–
+
+chef-fe
+de
+service,
+médecin
+cantonal-e,
+pharmacien-ne cantonal-e, secrétaire général-e et
+leurs adjoint-e-s ;
+chef-fe-s d’office ;
+collaborateur-trice-s scientifiques ;
+infirmier-ière-s de santé publique ;
+collaborateur-trice-s administratif-ive-s
+
+200.–
+160.–
+140.–
+130.–
+100.–
+
+l’heure
+l’heure
+l’heure
+l’heure
+l’heure
+
+Mesures
+disciplinaires
+
+Art. 12 Lorsque l’autorité de décision est amenée à prendre des mesures
+disciplinaires au sens des articles 123 a et b, LS, elle peut facturer un émolument
+allant de 200 jusqu’à 5’000 francs.
+
+Mesures
+administratives
+
+Art. 13 Lorsque l’autorité de décision est appelée à prononcer des retraits de
+sécurité d’autorisations ou d’autres mesures administratives au sens des articles
+
+4
+
+152.150.20
+57a, 72, 72a, 82, 110c et 123, LS, elle peut facturer un émolument allant de 200
+jusqu’à 5’000 francs.
+Calcul de
+l’émolument
+
+Art. 14 1Lorsque le présent tarif laisse une marge d'appréciation à l'autorité,
+celle-ci fixe les frais à raison de sa mise à contribution, de l'importance de la
+cause et de ses difficultés.
+2
+
+L'autorité tient compte notamment du fait qu'elle a dû ou non motiver sa
+décision par écrit.
+Augmentation des
 émoluments
 
-Art. 3 Lorsque le présent arrêté laisse une marge d'appréciation, l'émolument
-est fixé en fonction de la mise à contribution de l'autorité, de l'importance de la
-cause et des difficultés qui en découlent.
+Art. 15 Les émoluments peuvent être augmentés jusqu'au double lorsque la
+cause présente des difficultés particulières.
 
-Autres
+Réduction ou
+renonciation aux
 émoluments
 
-Art. 4 L'arrêté d'exécution de la loi du 10 novembre 1920 concernant les
-émoluments, du 7 janvier 19215), est applicable pour le surplus.
+Art. 16 Lorsque la cause ne se termine pas par une décision au fond, les
+émoluments peuvent être réduits en conséquence.
+
+Remise des
+émoluments
+
+Art. 17 1Les émoluments peuvent être remis, en tout ou en partie, lorsque
+l'équité ou l'opportunité l'exige.
+2
+
+La remise est de la compétence de l'autorité saisie de la cause.
+
+Application du
+nouveau droit
+
+Art. 18 Le présent règlement est applicable à toutes les procédures pendantes
+devant les autorités dès son entrée en vigueur.
 
 Abrogation
 
-Art. 5 L'article 1, lettre b de l'arrêté d'exécution de la loi du 10 novembre 1920
-concernant les émoluments, du 7 janvier 1921, est abrogé.
+Art. 19 Le présent règlement abroge et remplace l’arrêté fixant les émoluments
+relatifs à la santé publique, du 12 novembre 20142).
 
 Entrée en vigueur
 
-Art. 6
+Art. 20
 
 1
 
-Le présent arrêté entre en vigueur immédiatement.
+Le présent règlement entre en vigueur immédiatement.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au recueil de la législation
 neuchâteloise.
 
-5)
+2)
 
-RSN 152.150.10
+FO 2014 N° 46
 
 5
