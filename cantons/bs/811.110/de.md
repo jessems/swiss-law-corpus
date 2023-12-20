@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "811.110"
 title: "Verordnung zum Gesetz über öffentliche Ruhetage und Ladenöffnung"
 lang: "de"
-version: "2019-07-11"
-source: "https://www.lexfind.ch/tolv/223064/de"
+version: "2023-12-21"
+source: "https://www.lexfind.ch/tolv/240584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4537"
 format: "pdf"
 ---
 
-Ruhetage und Ladenöffnung: Verordnung
+Arbeitszeit / Ruhetage / Ladenschlusszeiten
 
 811.110
 
 Verordnung zum Gesetz über öffentliche Ruhetage und Ladenöffnung
-Vom 30. August 2005 (Stand 11. Juli 2019)
+Vom 30. August 2005 (Stand 21. Dezember 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 10 des Gesetzes über öffentliche Ruhetage und Ladenöffnung vom 29. Juni 2005 1),
 beschliesst:
@@ -46,8 +46,10 @@ Ausstellungen und Vorführungen mit Verkauf.
 Nicht als Verkaufslokale im Sinne des Gesetzes gelten:
 a)
 an Tankstellen angegliederte Detailverkaufsgeschäfte mit dem üblichen Tankstellensortiment bis zu 100 m² Verkaufsfläche;
-b)
-Kunstgalerien und Kunstausstellungen.
+b) *
+Kunstgalerien und Kunstausstellungen;
+c) *
+unbediente Verkaufslokale.
 
 § 3
 
@@ -86,7 +88,7 @@ SG 811.100.
 
 1
 
-Ruhetage und Ladenöffnung: Verordnung
+Arbeitszeit / Ruhetage / Ladenschlusszeiten
 
 811.110
 
@@ -105,7 +107,7 @@ c)
 den Verkauf von Waren an Vereinsfesten und dergleichen;
 d)
 die Durchführung von Werbeveranstaltungen, Ausstellungen, Vorführungen und dergleichen ausserhalb der eigenen Geschäftsräume;
-e) 2)
+e) *
 die Verlängerung der Öffnungszeiten eines Verkaufslokales bis höchstens 22.00 Uhr, an
 bis zu drei Tagen pro Jahr, während der Monate Januar bis November, zwischen Montag
 und Freitag.
@@ -127,16 +129,129 @@ Bahnhöfe
 Die Perimeter gemäss § 8 des Gesetzes sind im Anhang festgelegt.
 
 V. Schlussbestimmungen
-Diese Verordnung ist zu publizieren; sie wird am 14. August 2005 wirksam. 3) Gleichzeitig wird die
+
+Diese Verordnung ist zu publizieren; sie wird am 14. August 2005 wirksam. 2) Gleichzeitig wird die
 Verordnung zum Gesetz betreffend die öffentlichen Ruhetage sowie die Ladenschlusszeiten der Verkaufslokale an Werktagen (Ruhetags- und Ladenschlussverordnung) vom 7. Dezember 1993 aufgehoben.
 
 2)
-3)
 
-Fassung vom 2. Juli 2019, in Kraft seit 11. Juli 2019 (KB 06.07.2019)
 Publiziert am 3. 9. 2005.
 
 2
+
+811.110
+
+Arbeitszeit / Ruhetage / Ladenschlusszeiten
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+30.08.2005
+
+14.08.2005
+
+Erlass
+
+Erstfassung
+
+KB 03.09.2005
+
+02.07.2019
+
+11.07.2019
+
+§ 5 Abs. 1, lit. e)
+
+geändert
+
+KB 06.07.2019
+
+12.12.2023
+
+21.12.2023
+
+§ 2 Abs. 2, lit. b)
+
+geändert
+
+KB 16.12.2023
+
+12.12.2023
+
+21.12.2023
+
+§ 2 Abs. 2, lit. c)
+
+eingefügt
+
+KB 16.12.2023
+
+3
+
+811.110
+
+Arbeitszeit / Ruhetage / Ladenschlusszeiten
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+30.08.2005
+
+14.08.2005
+
+Erstfassung
+
+KB 03.09.2005
+
+§ 2 Abs. 2, lit. b)
+
+12.12.2023
+
+21.12.2023
+
+geändert
+
+KB 16.12.2023
+
+§ 2 Abs. 2, lit. c)
+
+12.12.2023
+
+21.12.2023
+
+eingefügt
+
+KB 16.12.2023
+
+§ 5 Abs. 1, lit. e)
+
+02.07.2019
+
+11.07.2019
+
+geändert
+
+KB 06.07.2019
+
+4
 
 Ruhetage und Ladenöffnung: Verordnung
 
