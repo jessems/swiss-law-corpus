@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/218340/fr"
+version: "2023-12-23"
+source: "https://www.lexfind.ch/tolv/234535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
 
-rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) ...
+rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) (RFCA)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er avril 2021
+Dernières modifications au 23 décembre 2023
 
 Règlement d’application de la loi
 sur la formation continue des
@@ -81,7 +81,7 @@ Modalités d’évaluation à l’admission
 
 Source SILGENEVE PUBLIC, 1
 
-rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) ...
+rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) (RFCA)
 1 Les établissements et institutions qui participent à la formation continue au sens de l’article 5, alinéa 1, de la
 
 loi, mettent en place des modalités d’évaluation pour décider de l’admission et de la promotion des candidats à
@@ -100,7 +100,7 @@ système modulaire de la formation continue.
 2 Un module correspond à une compétence ou qualification partielle qui peut se retrouver dans plusieurs
 champs professionnels regroupant différents métiers et pouvant être liés à plusieurs diplômes. Sa durée est au
 minimum de 20 heures.(12)
-3 Les modules de formation continue proposés sont reconnus par le canton. (12)
+3 Les modules de formation continue proposés sont reconnus par le canton.(12)
 Art. 8
 Niveaux de certification
 Les niveaux de certification sont au nombre de deux :
@@ -151,7 +151,7 @@ La procédure en vue de la reconnaissance et de la validation des acquis de l'ex
 suivantes :
 Source SILGENEVE PUBLIC, 2
 
-rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) ...
+rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) (RFCA)
 a) l'information et le conseil;
 b) le bilan de compétences, à savoir l'identification des compétences développées dans le cadre des activités
 personnelles et professionnelles;
@@ -205,45 +205,34 @@ e) d’entretenir et de coordonner un réseau de partenaires engagés dans la fo
 
 Titre III
 
-Budget extraordinaire en cas de chômage élevé
+(20)
 
-Art. 18(3) Détermination du taux de chômage
-1 Le taux de chômage au sens de l’article 8 de la loi, est déterminé sur la base de la moyenne du premier
-semestre de l’année civile qui précède celle pour laquelle le montant extraordinaire en cas de chômage élevé
-est alloué, corrections saisonnières établies.
-2 L’office cantonal de l’emploi communique les références statistiques servant à déterminer le taux de chômage.
-Art. 19(3) Affectation du montant extraordinaire
-1 Dans les limites des crédits disponibles, le montant extraordinaire prévu à l’article 8 de la loi est destiné à
-pallier une pénurie de qualifications constatée dans un secteur spécifique de l’économie du canton.
-Source SILGENEVE PUBLIC, 3
+Prise en charge et présentation des requêtes
 
-rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) ...
-2 Le montant extraordinaire est affecté au financement d’actions de formation continue qu’entreprennent :
-
-a) les entreprises privées, domiciliées sur le territoire du canton, pour leur personnel qui y est occupé;
-b) les associations professionnelles agissant individuellement ou paritairement.
-3 Le montant total du budget extraordinaire alloué à la fondation en faveur de la formation professionnelle et
-continue (ci-après : la fondation) est engagé, durant l’année civile en cours, pour couvrir des actions de
-formation continue. Dans la règle, les montants non engagés au terme de cette période, doivent être restitués
-à l’Etat.(6)
+[Art. 18, 19](20)
 Art. 20(3) Procédure
-1 La fondation(6) reçoit les demandes de participations financières.
+1 La Fondation en faveur de la formation professionnelle et continue (ci-après : la fondation) reçoit les demandes
+de participations financières.(20)
 2 La participation financière est attribuée :
 a) sur la base d’un programme initié par la fondation(6);
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) (RFCA)
 b) à la demande d’une entreprise privée, d’une association professionnelle ou d’associations professionnelles
 agissant paritairement. Elles sont tenues de mettre en place un système par unités capitalisables au sens
 de l’article 10, alinéa 2, du présent règlement.
-3 Les personnels des entreprises concernées par les actions de formation continue financée par la fondation (6)
-au sens de l'article 19, alinéa 2, du présent règlement, doivent pouvoir suivre les cours, pour moitié, durant le
-temps de travail, sans retenue de salaire, ni compensation des heures manquées. L'accord des entreprises
-privées est requis lorsque l'action de formation continue est initiée par une association professionnelle ou des
-associations professionnelles agissant paritairement.(3)
+3 Les personnels des entreprises concernées par les actions de formation continue financée par la fondation au
+sens de l'article 60 de la loi sur la formation professionnelle, du 15 juin 2007, doivent pouvoir suivre les cours,
+pour moitié, durant le temps de travail, sans retenue de salaire, ni compensation des heures manquées.
+L'accord des entreprises privées est requis lorsque l'action de formation continue est initiée par une association
+professionnelle ou des associations professionnelles agissant paritairement. (20)
 4 Pour décider de l’octroi de la participation financière, il est tenu compte des critères suivants :
 a) la conséquence de l’action de formation continue en termes de maintien d’emplois ou d’emplois à créer;
 b) l’adaptation de l’action de formation continue aux innovations contenues dans la loi.
 5 Il est pris en considération les autres aides financières qui peuvent être accordées par l’Etat.
 6 Sont applicables par analogie l'article 71 de la loi sur la formation professionnelle, du 15 juin 2007, et les
-articles 69 à 73 du règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008. (5)
+articles 69 à 73 du règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008.(5)
 
 Titre IV
 
@@ -266,7 +255,7 @@ Art. 22(12) Liste des établissements et des cours agréés
 a) la liste des établissements et institutions habilités à dispenser les cours de formation continue au sens de
 la loi dont la fréquentation peut donner lieu à la délivrance d’un chèque annuel de formation;
 b) la liste des cours de formation continue utiles professionnellement au sens des articles 2, alinéa 1, et 9 de
-la loi, dispensés par les établissements et institutions agréés. (17)
+la loi, dispensés par les établissements et institutions agréés.(17)
 2 Si les conditions légales et réglementaires ne sont pas respectées, l'office peut suspendre, refuser ou retirer
 l'agrément délivré au sens de l'alinéa 1, lettre a ou b.
 3 Les décisions prises par l'office au sens du présent article peuvent faire l'objet d’une opposition en application
@@ -279,11 +268,7 @@ Art. 23(17)
 Art. 24(3) Modalités d'octroi(12)
 1 Le service décide de l’octroi d’un chèque annuel de formation, valant titre de paiement, aux personnes
 majeures qui remplissent les conditions posées aux articles 10 et 11 de la loi.
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) ...
 2 La personne majeure qui sollicite un chèque annuel de formation doit être domiciliée et contribuable dans le
-
 canton, sans interruption depuis une année au moins, au moment du début de la formation pour laquelle la
 demande est présentée.
 3 Le chèque annuel de formation ne peut pas être délivré successivement plus de 3 années. (12)
@@ -293,7 +278,11 @@ individuelle en vertu d’une autre législation ou réglementation.(12)
 Art. 25(3) Information sur la délivrance du chèque annuel de formation
 1 Conformément à l’article 7 de la loi, l’office veille à une large diffusion de l’information sur la délivrance du
 chèque annuel de formation.
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) (RFCA)
 2 L’information relative à la délivrance du chèque annuel de formation est disponible auprès :
+
 a) de l’office et de ses centres;
 b) du service;
 c) des établissements et institutions agréés;
@@ -339,10 +328,6 @@ Art. 31(3) Rapport quadriennal d’évaluation
 prévu à l’article 12, alinéas 1 et 3, de la loi.(17)
 2 A cet effet l’office, en collaboration avec les services compétents concernés, recueille toutes les informations
 nécessaires, notamment auprès des bénéficiaires du chèque annuel de formation.
-Source SILGENEVE PUBLIC, 5
-
-rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) ...
-
 Art. 32(3) Rapport annuel des institutions de formation
 1 En vue de l’élaboration du rapport annuel prévu à l’article 12, alinéa 2, de la loi, les établissements et les
 institutions agréés remettent à l’office, au terme de chaque année civile, un dossier concernant l’ensemble des
@@ -353,6 +338,10 @@ b) le type de cours suivis selon le domaine choisi : langues, informatique, gest
 et artisanat, tourisme, hôtellerie et restauration, santé, social, artistique;
 c) le nombre des titres délivrés;
 d) la durée des formations suivies.
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) (RFCA)
+
 Art. 33(7) Vérification du suivi effectif des cours, mise en conformité et restitution du chèque (12)
 1 Les établissements et institutions agréés au sens de l'article 22 du présent règlement tiennent à la disposition
 de l'office :
@@ -395,11 +384,23 @@ Modifications :
 2. n.t. : 5/3
 3. n. : (d. : chap. IV du titre II >> chap. V du
 titre II) chap. IV du titre II;
-(d. : 11-28 >> 16-33) 11-15;
+(d. : 11-28 >> 16-33) 11, 12, 13, 14, 15;
 n.t. : 20/3, 23, 27/2, 28/1
 4. n.t. : 1/1, 5/2b
 5. n.t. : intitulé du règlement, 20/6;
 a. : 14, 15
+6. n.t. : 19/3;
+Remplacement de « fonds » par
+« fondation » : 20/1, 20/2a, 20/3
+7. n. : 21/2, (d. : 33 >> 35) 33, 34
+8. n.t. : 5/3
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+11/4)
+10. a. : 28/2
+11. n.t. : rectification selon 7C/1, B 2 05 (1/3)
+12. n. : 24/4, 24/5;
+n.t. : 4/1a, 4/2b, 7/2, 7/3, 8/a, chap. IV du
+titre II, 11/2, 11/4, 12, 13, 17 (note), 21/2
 
 Date
 d'adoption
@@ -425,36 +426,6 @@ vigueur
 02.04.2005
 01.04.2008
 
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) ...
-6. n.t. : 19/3;
-Remplacement de « fonds » par
-« fondation » : 20/1, 20/2a, 20/3
-7. n. : 21/2, (d. : 33 >> 35) 33, 34
-8. n.t. : 5/3
-9. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-11/4)
-10. a. : 28/2
-11. n.t. : rectification selon 7C/1, B 2 05 (1/3)
-12. n. : 24/4, 24/5;
-n.t. : 4/1a, 4/2b, 7/2, 7/3, 8/a, chap. IV du
-titre II, 11/2, 11/4, 12, 13, 17 (note), 21/2
-phr. 1, 21/2a, 22, 23, 24 (note), 24/3,
-26/2, 31/1, 33 (note), 33/5, 34;
-a. : 4/2c
-13. n.t. : rectification selon 7C/1, B 2 05
-(16/1)
-14. n.t. : 5/1 phr. 1, 5/3
-15. n.t. : 16/1
-16. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-11/4, 23/1b, 23/2)
-17. n.t. : 21, 22/1b, 26/1, 26/2, 27, 28, 29/1,
-29/3, 31/1, 34/1;
-a. : 23, 26/4
-18. n.t. : 16/1
-19. a. : 4, 5
-
 22.04.2009
 
 01.05.2009
@@ -475,6 +446,25 @@ a. : 23, 26/4
 03.09.2012
 01.01.2013
 
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 2 08.01: Règlement d’application de la loi sur la formation continue des adultes(5) (RFCA)
+phr. 1, 21/2a, 22, 23, 24 (note), 24/3,
+26/2, 31/1, 33 (note), 33/5, 34;
+a. : 4/2c
+13. n.t. : rectification selon 7C/1, B 2 05
+(16/1)
+14. n.t. : 5/1 phr. 1, 5/3
+15. n.t. : 16/1
+16. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+11/4, 23/1b, 23/2)
+17. n.t. : 21, 22/1b, 26/1, 26/2, 27, 28, 29/1,
+29/3, 31/1, 34/1;
+a. : 23, 26/4
+18. n.t. : 16/1
+19. a. : 4, 5
+20. n.t. : titre III, 20/1, 20/3; a. : 18, 19
+
 04.03.2013
 
 04.03.2013
@@ -493,8 +483,10 @@ a. : 23, 26/4
 
 21.08.2019
 17.03.2021
+20.12.2023
 
 28.08.2019
 01.04.2021
+23.12.2023
 
 Source SILGENEVE PUBLIC, 7
