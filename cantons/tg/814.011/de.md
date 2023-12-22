@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "814.011"
-title: "Verordnung des Regierungsrates zur Umweltverträglichkeitsprüfung"
+title: "Verordnung zur Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/214313/de"
+version: "2023-12-23"
+source: "https://www.lexfind.ch/tolv/237364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18040"
 format: "pdf"
 ---
 
 814.011
 
-Verordnung des Regierungsrates zur
-Umweltverträglichkeitsprüfung
-vom 15. Dezember 1992 (Stand 1. Januar 2018)
+Verordnung zur Umweltverträglichkeitsprüfung *
+vom 15. Dezember 1992 (Stand 23. Dezember 2023)
 
 1. Allgemeines, Zuständigkeit
 § 1*
@@ -33,14 +32,18 @@ mehrstufige UVP statt. *
 4 Die Behörde, die gemäss Abs. 1 im Rahmen des massgeblichen Verfahrens über
 das Projekt entscheidet, bestimmt nach Anhören der Umweltschutzfachstelle, ob das
 spezielle Verfahren gemäss Abs. 2 und Abs. 3 Anwendung findet.
-
+5 Legt der Anhang für die Prüfung einer Anlage das Baubewilligungsverfahren als
+das massgebliche Verfahren fest und ist für das Vorhaben zusätzlich ein Entscheid
+des Kantons nach Art. 25 Abs. 2 des Bundesgesetzes über die Raumplanung4) erforderlich, wird die Prüfung unabhängig von der Festlegung im Anhang in diesem Verfahren durchgeführt. Zuständige Behörde ist in diesen Fällen das Amt für Raumentwicklung. *
 1)
 2)
 3)
+4)
 
 SR 814.01
 SR 814.011
 RB 700
+SR 700
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -49,11 +52,6 @@ RB 700
 814.011
 
 RRV Umweltverträglichkeitsprüfung
-
-Legt der Anhang für die Prüfung einer Anlage das Baubewilligungsverfahren als
-das massgebliche Verfahren fest und ist für das Vorhaben zusätzlich ein Entscheid
-des Kantons nach Art. 25 Abs. 2 des Bundesgesetzes über die Raumplanung 1) erforderlich, wird die Prüfung unabhängig von der Festlegung im Anhang in diesem Verfahren durchgeführt. Zuständige Behörde ist in diesen Fällen das Amt für Raumentwicklung. *
-5
 
 § 3*
 Umweltschutzfachstelle des Kantons
@@ -69,38 +67,35 @@ Umwelteinwirkungen die betreffenden Kantone zur Stellungnahme ein.
 Ursprungspartei nach der Espoo-Konvention wahr.
 § 3a *
 Fristen für die Umweltschutzfachstelle
-1 Die kantonale Umweltschutzfachstelle nimmt zum Pflichtenheft innerhalb von
-zwei Monaten Stellung. *
-2 Die kantonale Umweltschutzfachstelle beurteilt innerhalb von zwei Monaten die
-Berichte zu Projekten.
+1 Die kantonale Umweltschutzfachstelle nimmt zu Voruntersuchung und Pflichtenheft innerhalb von drei Monaten Stellung. *
+1bis Stellungnahmen zu Voruntersuchung und Pflichtenheft können auch in Form einer Besprechung zwischen der Gesuchstellerin oder dem Gesuchsteller und der
+kantonalen Umweltschutzfachstelle sowie weiteren relevanten Fachstellen erfolgen.
+Die Ergebnisse der Besprechung sind zu protokollieren. *
+2 Die kantonale Umweltschutzfachstelle beurteilt innerhalb von drei Monaten die
+Berichte zu Projekten. *
 
 2. Besondere Verfahrensbestimmungen
 § 4*
 
-1)
-
-2
-
-SR 700
-
 …
 
-RRV Umweltverträglichkeitsprüfung
-
 § 5
-
-814.011
-
 Koordination mit anderen Bewilligungen
-
-Stellt die zuständige Behörde fest, dass die Verwirklichung eines Projektes weitere
+1 Stellt die zuständige Behörde fest, dass die Verwirklichung eines Projektes weitere
 umweltrelevante Bewilligungen nach Art. 21 UVPV oder nach dem kantonalen
 Recht erfordert, so stellt sie der Bewilligungsbehörde alle nötigen Unterlagen zu,
 fordert sie zur Stellungnahme auf und leitet diese an die Umweltschutzfachstelle
 weiter.
-2 Hat eine kantonale Bewilligungsbehörde im Verfahren nach Abs. 1 eine Stellungnahme abgegeben, ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
+
+2
+
+RRV Umweltverträglichkeitsprüfung
+
+814.011
+
+Hat eine kantonale Bewilligungsbehörde im Verfahren nach Abs. 1 eine Stellungnahme abgegeben, ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
 geändert haben.
-1
+2
 
 § 6
 Koordination mit Subventionsentscheiden
@@ -124,28 +119,9 @@ Kantons werden aussenstehende Fachleute beigezogen.
 Hängige Verfahren
 1 Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden nach altem
 Recht beurteilt. *
-§ 10
-
-…
+§ 10–11 * …
 
 3
-
-814.011
-§ 11
-
-RRV Umweltverträglichkeitsprüfung
-
-Inkrafttreten
-
-Diese Verordnung tritt nach Genehmigung durch den Bund mit der Publikation im
-Amtsblatt in Kraft1).
-1
-
-1)
-
-4
-
-Vom Bund genehmigt am 18. Januar 1993, in Kraft getreten am 30. Januar 1993.
 
 814.011
 
@@ -154,6 +130,7 @@ RRV Umweltverträglichkeitsprüfung
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 §1
 § 2 Abs. 2
 § 2 Abs. 3
@@ -164,16 +141,23 @@ Erlass
 § 3 Abs. 4
 § 3a
 § 3a Abs. 1
+§ 3a Abs. 1
+§ 3a Abs. 1bis
+§ 3a Abs. 2
 §4
 § 7 Abs. 1
 §9
 § 9 Abs. 1
+§ 11
 Anhang 1
 Anhang 1
 Anhang 1
 
+4
+
 Beschluss
 15.12.1992
+19.12.2023
 18.08.2009
 23.04.1996
 23.04.1996
@@ -184,16 +168,21 @@ Beschluss
 23.04.1996
 23.04.1996
 18.08.2009
+19.12.2023
+19.12.2023
+19.12.2023
 18.08.2009
 18.08.2009
 18.08.2009
 18.01.2016
+19.12.2023
 18.01.2016
 25.10.2016
 12.12.2017
 
 Inkrafttreten
 30.01.1993
+23.12.2023
 19.09.2009
 27.04.1996
 27.04.1996
@@ -204,10 +193,14 @@ Inkrafttreten
 27.04.1996
 27.04.1996
 19.09.2009
+23.12.2023
+23.12.2023
+23.12.2023
 19.09.2009
 19.09.2009
 19.09.2009
 23.04.2016
+23.12.2023
 23.04.2016
 28.01.2017
 01.01.2018
@@ -222,18 +215,24 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
 4/1993
+51/2023
 38/2009
 17/1996
 17/1996
@@ -244,15 +243,17 @@ Amtsblatt
 17/1996
 17/1996
 38/2009
+51/2023
+51/2023
+51/2023
 38/2009
 38/2009
 38/2009
 16/2016
+51/2023
 16/2016
 4/2017
 50/2017
-
-5
 
 814.011
 
