@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224675/fr"
+version: "2023-12-23"
+source: "https://www.lexfind.ch/tolv/234534/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionne
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 23 décembre 2023
 
 Règlement d'application de la loi
 sur la formation professionnelle
@@ -209,13 +209,13 @@ Art. 15
 Mesures particulières
 1 L’office s’assure régulièrement du bon déroulement de la formation de l’ensemble des personnes en formation
 professionnelle de 3 ou 4 ans (ci-après : formation avec certificat) en concertation avec l’école professionnelle,
-
+les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours
+interentreprises.
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
-les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours
-interentreprises.
 2 L’office peut soumettre une personne en formation avec certificat à un examen intermédiaire, soit de sa propre
+
 initiative, soit à la demande de l’école professionnelle, du prestataire de la formation, des représentants légaux
 de la personne en formation ou du commissaire ou de la commissaire de formation lorsque :
 a) il y a doute sur les aptitudes professionnelles de la personne en formation, notamment si ses résultats sont
@@ -259,7 +259,7 @@ d’un brevet cantonal établissent un règlement d’examen qui est soumis à l
 consultation du conseil interprofessionnel pour la formation.
 2 L'organisation de l'examen professionnel cantonal est confiée à une commission d'examen. Ses membres
 sont nommés par le Conseil d'Etat pour un mandat de 5 ans. Ils sont rémunérés selon les modalités prévues
-par le règlement sur les commissions officielles, du 10 mars 2010. (10)
+par le règlement sur les commissions officielles, du 10 mars 2010.(10)
 3 Le règlement d’examen fixe en particulier :
 a) la composition et les attributions de la commission d’examen;
 b) les conditions d’admission à l’examen;
@@ -274,10 +274,10 @@ est membre de droit de la commission d’examen.
 Art. 18(6) Recours
 1 Peuvent faire l'objet d'un recours auprès de l'office dans un délai de 30 jours à compter de la notification de la
 décision :
+a) les décisions prises par la commission d'examen prévue à l'article 17, alinéa 2, du présent règlement;
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
-a) les décisions prises par la commission d'examen prévue à l'article 17, alinéa 2, du présent règlement;
 b) les décisions prises par un établissement privé d'enseignement supérieur (ES) reconnu par le secrétariat
 d’Etat(7) et ayant un mandat du canton au sens de l'article 61, alinéa 1, lettre a, de la loi fédérale sur la
 formation professionnelle, du 13 décembre 2002.
@@ -888,8 +888,8 @@ a) en ce qui concerne les cours interentreprises, par les articles 20 à 24 rela
 l'organisation de ces cours;
 b) en ce qui concerne les demandes de prise en charge des frais découlant des mesures d'aide à la formation
 continue à des fins professionnelles ou à la préparation d'examens professionnels supérieurs ne faisant
-pas l'objet d'une subvention, par les articles 18 à 20 du règlement d’application de la loi sur la formation
-continue des adultes, du 13 décembre 2000.
+pas l'objet d'une subvention, par l'article 20 du règlement d’application de la loi sur la formation continue
+des adultes, du 13 décembre 2000.(19)
 2 Le conseil fixe les directives propres à faciliter dans les autres cas la présentation des requêtes et leur analyse.
 Art. 71
 Relation avec d'autres services de l'Etat
@@ -1052,7 +1052,7 @@ représentant les associations professionnelles d'employeurs et d'employeuses ai
 professionnelles de travailleurs et de travailleuses;
 b) d'une personne représentant la direction générale de l'office;
 c) d'une personne représentant la direction générale de l'enseignement secondaire II (16);
-d) d'une personne représentant la direction générale de l'office de l’enfance et de la jeunesse (8);
+d) d'une personne représentant la direction générale de l'office de l’enfance et de la jeunesse(8);
 e) d'une personne représentant la direction générale de l'office cantonal de l'emploi;
 f) d'une personne représentant la direction générale de l'Hospice général;
 g) d'une personne représentant la Fondation genevoise pour l'animation socioculturelle;
@@ -1131,6 +1131,7 @@ président ou la présidente de la commission spécifique doit obligatoirement �
 représentantes des établissements de droit public au sein des commissions spécifiques.
 4 Les commissions spécifiques ont pour attribution de veiller au bon fonctionnement de l’ensemble des filières
 de formation relatives à un champ professionnel ou à un métier.
+
 Source SILGENEVE PUBLIC, 17
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
@@ -1261,6 +1262,7 @@ titre IX, 61, 62/2, 63, 64/3, 67, 72, 74, 75
 (note), 75 phr. 1, 75/a, 75/b, 75/d, 75/e,
 75/f, 76, 77;
 a. : 58, 78
+19. n.t. : 70/1b
 
 06.12.2017
 16.05.2018
@@ -1277,5 +1279,9 @@ a. : 58, 78
 
 02.09.2020
 01.01.2023
+
+20.12.2023
+
+23.12.2023
 
 Source SILGENEVE PUBLIC, 19
