@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 01.01"
 title: "Règlement d'application de la loi sur l'enfance et la jeunesse"
 lang: "fr"
-version: "2023-07-05"
-source: "https://www.lexfind.ch/tolv/231010/fr"
+version: "2023-12-23"
+source: "https://www.lexfind.ch/tolv/234563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33491"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 5 juillet 2023
+Dernières modifications au 23 décembre 2023
 
 Règlement d'application de la loi
 sur l'enfance et la jeunesse
@@ -130,7 +130,9 @@ a) d'émettre un préavis sur des projets de loi ou des objets parlementaires ca
 concernant la jeunesse;
 b) de formuler des propositions aux autorités cantonales et communales concernant la jeunesse;
 c) de représenter les jeunes auprès des autorités politiques et administratives du canton;
-d) de participer par ses représentantes ou ses représentants aux travaux de la commission.
+d) de participer par ses représentantes ou ses représentants aux travaux de commissions; (3)
+e) de contribuer à l'encouragement de la participation des enfants et des jeunes par des actions de
+sensibilisation et de promotion.(3)
 Art. 8
 Nomination
 1 Le Conseil d'Etat nomme entre 20 et 25 membres sur proposition du département.
@@ -140,18 +142,17 @@ dossier déposé auprès du département.
 représentation de la diversité des jeunes âgé de 14 à 21 ans dans le canton, notamment de l'âge, du sexe et
 de la filière de formation scolaire ou professionnelle.
 4 La durée du mandat est de 2 ans renouvelable deux fois.
-5 La présidence du conseil de la jeunesse est désignée par le Conseil d'Etat sur proposition des membres du
-conseil.
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
+5 La présidence du conseil de la jeunesse est désignée par le Conseil d'Etat sur proposition des membres du
+
+conseil.
 Art. 9
 Secrétariat
 1 Le secrétariat du conseil de la jeunesse est assuré par le département.
 2 Le secrétariat accompagne, facilite et soutient les travaux du conseil de la jeunesse. Il répond aux questions
 d'ordre général et à titre consultatif.
-3 Toutes les requêtes externes adressées au conseil de la jeunesse sont envoyées au secrétariat qui les lui
-transmet.
 Art. 10
 Fonctionnement
 1 Le conseil de la jeunesse se réunit autant de fois que nécessaire mais au moins trois fois par an.
@@ -212,11 +213,11 @@ de l'enfance et de la jeunesse intervient spécialement en matière de santé se
 comportements et consommations à risque.
 2 Par ailleurs, le service de santé de l'enfance et de la jeunesse, sur délégation de la direction générale de la
 santé :
-a) organise dans les établissements scolaires publics des campagnes de vaccination contre l'hépatite B et
-les papillomavirus humains;
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
+a) organise dans les établissements scolaires publics des campagnes de vaccination contre l'hépatite B et
+les papillomavirus humains;
 b) prévient et organise la prise en charge initiale de problèmes de santé en lien avec les risques épidémiques.
 Art. 14
 Interventions individuelles
@@ -274,14 +275,11 @@ revenu pour
 1 enfant*
 Rabais du
 service
-dentaire
-scolaire
 
 0à
 50 001 à 65 001 à 80 001 à
 + de
 50 000 fr. 65 000 fr. 80 000 fr. 95 000 fr. 95 000 fr.
-
 80%
 
 60%
@@ -294,7 +292,8 @@ scolaire
 Source SILGENEVE PUBLIC, 4
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
-
+dentaire
+scolaire
 * dès le 2e enfant à charge, ajouter 7 500 francs par enfant au revenu pour déterminer la limite du revenu familial.
 3 La limite de revenu est identique pour un couple marié ou une famille monoparentale.
 4 Par enfant supplémentaire, on entend enfant à charge selon l'administration fiscale cantonale, ou enfant
@@ -358,24 +357,31 @@ de
 6
 revenu
 Limite du
-revenu
 0 à
 57 001 à 69 001 à 84 001 à 95 001 à 150 001 à
-familial
+revenu
 57 000 fr. 69 000 fr. 84 000 fr. 95 000 fr. 150 000 fr. 180 000 fr.
-pour
-1 enfant*
-Rabais
-100%
-80%
-60%
-40%
-20%
-0%
+familial
 
 Source SILGENEVE PUBLIC, 5
 
 rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
+pour
+1 enfant*
+Rabais
+
+100%
+
+80%
+
+60%
+
+40%
+
+20%
+
+0%
+
 * dès le 2e enfant à charge, ajouter 7 500 francs par enfant au revenu pour déterminer la limite du revenu familial.
 5 Les limites de revenus sont exprimées en francs, calculées en application de la loi sur le revenu déterminant
 
@@ -387,15 +393,10 @@ Collaboration avec le pouvoir judiciaire
 1 L'office médico-pédagogique peut être désigné par le Tribunal des mineurs pour l'exécution d'un traitement
 ambulatoire au sens de l'article 14 de la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003.
 2 Il peut être désigné pour l’exécution des expertises pédopsychiatriques.
-Art. 25
-Centres et foyers thérapeutiques
-1 Des centres et des foyers assurent une prise en charge thérapeutique, pour une durée déterminée, de mineurs
-dont les troubles exigent une prise en soins spécialisée intensive en soutien d'une réinsertion progressive dans
-la vie sociale et scolaire.
-2 Une commission interdépartementale statue sur les demandes d'admissions au foyer thérapeutique, qui
-accueille des enfants entre 12 et 18 ans présentant un trouble psychique sévère, sur une base volontaire de
-l’enfant et de ses représentants légaux ou sur mandat judiciaire. Les critères d'admission sont définis par voie
-de directive au regard du bien de l'enfant, d'une part, et compte tenu des places disponibles, d'autre part.
+Art. 25(3) Centres de jour
+Des centres de jour assurent une prise en charge thérapeutique, pour une durée déterminée, de mineurs dont
+les troubles exigent une prise en soins spécialisée intensive en soutien d'une réinsertion progressive dans la
+vie sociale et scolaire.
 Art. 26
 
 Interventions en milieu scolaire
@@ -452,7 +453,7 @@ Principe
 mandat. Ces organismes interviennent sous le contrôle et la direction du service à qui ils rendent des rapports
 de manière régulière en tant que de besoin.
 Art. 30
-Missions de protection sans mandat judiciaire
+Missions de protection avec ou sans mandat judiciaire(3)
 1 Le service de protection des mineurs intervient pour aider les parents, avec leur accord, à exercer l'autorité
 parentale dans l'intérêt de leur enfant, lorsqu'ils traversent des difficultés passagères ou durables.
 2 Dans ce cadre, le service de protection des mineurs a pour vocation de protéger l'enfant et d'aider ses parents
@@ -464,13 +465,21 @@ une évaluation interdisciplinaire de sa situation personnelle, sociale et famil
 tout ou partie, au domicile des parents ou au lieu de vie de l'enfant, en veillant à entourer l’enfant, ainsi que sa
 famille, de tous les services et professionnels compétents pour leur apporter de l'aide.
 5 Si une séparation de l'enfant de sa famille est nécessaire, elle est envisagée en priorité par un accueil dans
-le cercle familial, ou, à défaut, dans une famille d'accueil avec hébergement ou dans un établissement qui offre
-toutes les garanties d'une prise en charge complète et adaptée à son bon développement. Le service de
-protection des mineurs contrôle de façon permanente si la séparation entre l'enfant et ses parents est toujours
-nécessaire. Pour ce faire, les objectifs du placement de l'enfant sont fixés d'entente entre le service de
-protection des mineurs, le lieu d'accueil et les parents et vérifiés régulièrement.
-6 Le service de protection des mineurs s’assure que l’enfant conserve des liens affectifs nécessaires à son bon
-développement avec ses parents, sa famille et ses proches.
+le cercle familial ou, à défaut, dans une famille d'accueil avec hébergement ou dans une institution au sens de
+l'article 59 qui offre toutes les garanties d'une prise en charge complète et adaptée à son bon développement.
+Le service de protection des mineurs contrôle de façon permanente si la séparation entre l'enfant et ses parents
+est toujours nécessaire. Pour ce faire, les objectifs du placement de l'enfant sont fixés d'entente entre le service
+de protection des mineurs, le lieu d'accueil et les parents et vérifiés régulièrement. (3)
+6 Certains enfants âgés de 12 à 18 ans présentant un ou des troubles psychiques sévères et nécessitant des
+soins spécialisés intensifs en vue d'une réinsertion progressive dans la vie sociale et scolaire peuvent être
+orientés vers une institution de protection à visée thérapeutique.(3)
+7 Les demandes d'admission dans une institution de protection à visée thérapeutique se font sur une base
+volontaire de l’enfant s'il a la capacité de discernement et de ses représentants légaux ou sur mandat judiciaire
+ordonné par le Tribunal de protection de l'adulte et de l'enfant, sur la base d'un préavis formulé par le service
+de protection des mineurs. Les critères d'admission sont définis par voie de directive, d'une part, et compte tenu
+des places disponibles, d'autre part.(3)
+8 Le service de protection des mineurs s’assure que l’enfant conserve des liens affectifs nécessaires à son bon
+développement avec ses parents, sa famille et ses proches.(3)
 Art. 31
 Assistance éducative en milieu ouvert
 1 L'assistance éducative en milieu ouvert peut être exercée directement par le service de protection des mineurs
@@ -495,7 +504,11 @@ l’enfant la ratification des mesures prises.
 4 La directrice ou le directeur reste compétent pour toute autre mesure à prendre en ce domaine jusqu’à la
 décision du Tribunal de protection de l’adulte et de l’enfant.
 Art. 34
+
 Protection internationale de l'enfant
+Source SILGENEVE PUBLIC, 7
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 Le service de protection des mineurs est l'autorité compétente au sens de l'article 2, alinéa 1, de la loi fédérale
 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des
 adultes, du 21 décembre 2007.
@@ -504,9 +517,6 @@ Maltraitance
 En application de l'article 26 de la loi, afin de garantir la coordination des partenaires et de créer des références
 et des outils communs, la direction générale de l’office de l'enfance et de la jeunesse, en collaboration avec les
 représentantes ou les représentants désignés par la commission, est chargée :
-Source SILGENEVE PUBLIC, 7
-
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 a) d'organiser et de proposer des formations communes aux entités concernées par la maltraitance envers
 les enfants et les jeunes;
 b) de favoriser les échanges en vue de l'harmonisation des pratiques pour la détection et la prise en charge
@@ -569,17 +579,17 @@ de la personne qui souhaite accueillir un enfant et des autres personnes vivant 
 conditions de logement offrent toute garantie que l'enfant placé bénéficie de soins adéquats, d'une prise en
 charge respectant ses besoins fondamentaux et favorisant son développement et que le bien-être des autres
 enfants vivant dans la famille est sauvegardé.
+Source SILGENEVE PUBLIC, 8
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 2 Ces critères sont réglés par voie de directive.
+
 Art. 41
 Délivrance de l'autorisation
 En cas d'évaluation positive, le service délivre une autorisation qui peut être limitée dans le temps et/ou assortie
 de charges et de conditions.
 Art. 42
-
 Surveillance
-Source SILGENEVE PUBLIC, 8
-
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 Le service surveille l'activité des familles d'accueil avec hébergement par une visite annuelle au minimum afin
 de vérifier que les conditions d'accueil sont respectées.
 Art. 43
@@ -634,21 +644,22 @@ du Tribunal de protection de l'adulte et de l'enfant.
 consentement libre et éclairé dans le respect des conditions légales requises par son pays d'origine, en sus
 des exigences légales suisses.
 Art. 50
+
 Evaluation
+
+Source SILGENEVE PUBLIC, 9
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 1 Le service procède à l'évaluation des conditions légales requises, par une enquête psycho-sociale au sens
+
 de l'article 268a du code civil suisse, du 10 décembre 1907. Il peut, si nécessaire, faire appel à une, un ou des
 experts pour se déterminer.
 2 Il évalue également si les requérantes ou les requérants sont suffisamment préparés pour l'adoption de l'enfant
 proposé en lien avec ses caractéristiques personnelles, son état de santé et son origine.
 3 Il vérifie que les requérantes ou les requérants ont participé à des ateliers de préparation dûment accrédités.
 Art. 51
-
 Délivrance de l'agrément
-Source SILGENEVE PUBLIC, 9
-
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 1 Au terme de l'évaluation, si les conditions sont réunies, le service rédige un rapport d'évaluation et délivre un
-
 agrément indiquant le profil de l'enfant, son état de santé, son âge et le pays d'origine choisi.
 2 L'agrément est limité à 3 ans au maximum. Il tient compte des exigences légales du pays d'origine de l'enfant.
 Art. 52
@@ -703,6 +714,9 @@ Art. 59
 Définition
 Au sens du présent règlement, on entend par institution tout lieu collectif hébergeant des mineures et des
 mineurs, soit les institutions d'éducation spécialisée, les résidences accueillant des mineures et des mineurs
+Source SILGENEVE PUBLIC, 10
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 sans projet éducatif spécifique, les organismes proposant des séjours de rupture ou de remise à niveau de
 mineures et de mineurs déscolarisés, les internats scolaires ou de formation, les résidences pour majeures et
 majeurs accueillant également des mineures et des mineurs.
@@ -710,9 +724,6 @@ Art. 60
 Demande d'autorisation
 La demande d'autorisation d'exploiter une institution soumise à l'article 13 de l'ordonnance fédérale sur le
 placement d'enfants, du 19 octobre 1977, est adressée par écrit au service.
-Source SILGENEVE PUBLIC, 10
-
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 Art. 61
 Evaluation
 1 Le service procède à l'évaluation selon les critères fixés par l'ordonnance fédérale sur le placement d'enfants,
@@ -770,16 +781,17 @@ de donner des conseils ou d'intervenir, le service met la personne responsable d
 prendre sans délai les mesures nécessaires pour remédier aux manques constatés.
 3 Le service peut soumettre l'institution à une surveillance spéciale et arrêter à cet effet des prescriptions
 particulières.
+Source SILGENEVE PUBLIC, 11
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 4 Si ces mesures n'ont pas d'effet ou apparaissent d'emblée insuffisantes, le service retire l'autorisation pour
+
 une durée déterminée ou indéterminée.
 Art. 68
 Sanctions
 En cas de manquement aux obligations découlant de la loi ou des prescriptions du service, le service peut
 prononcer une sanction contre le milieu d'accueil sous la forme d'une amende de 1 000 francs au plus,
 conformément à l'ordonnance fédérale sur le placement d'enfants, du 19 octobre 1977.
-Source SILGENEVE PUBLIC, 11
-
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 Art. 69
 Interdiction
 1 Indépendamment du régime de l'autorisation et de la surveillance, le service peut interdire l'accueil de
@@ -836,8 +848,13 @@ Procédure
 des prestations déléguées et de la surveillance.
 3 Les directives d'exécution sont élaborées par le département.
 Art. 76
+
 Examen et décision
+Source SILGENEVE PUBLIC, 12
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 1 Le montant de la subvention d’exploitation est déterminé sur la base des éléments suivants :
+
 a) le budget;
 b) les comptes révisés;
 c) le rapport d'activité;
@@ -845,9 +862,6 @@ d) le projet institutionnel;
 e) le nombre de places d'accueil;
 f) le taux d'occupation;
 g) les prestations d'encadrement et d'accompagnement fournies aux personnes accueillies;
-Source SILGENEVE PUBLIC, 12
-
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 h) les prix d'accueil ou de pension facturés aux personnes accueillies et agréés par le département;
 i) les recettes propres de l'établissement, provenant notamment des ventes de produits fabriqués dans les
 ateliers ou des prestations effectuées pour des tiers.
@@ -901,18 +915,18 @@ Art. 81
 Réduction et restitution d'une subvention d’investissement
 1 Lorsque l’objectif visé par l’octroi d’une subvention d’investissement est modifié, le département peut
 demander la rétrocession de tout ou partie de la subvention d’investissement versée.
+Source SILGENEVE PUBLIC, 13
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 2 En outre, la subvention d’investissement prévue doit être réduite, notamment lorsqu’une institution :
+
 a) ne respecte pas ses engagements;
 b) cesse de remplir les charges fixées et ne se conforme pas aux conditions mises à l’octroi des subventions
 d’investissement;
 c) s’est vu attribuer une subvention d’investissement dont le montant excède ses besoins;
 d) ferme ou diminue son activité en cours d’exercice;
 e) détourne l’aide financière de l’Etat du but qui lui est assigné.
-Source SILGENEVE PUBLIC, 13
-
-rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
 3 Dans la mesure où la subvention d’investissement a été versée, sa restitution partielle ou totale doit, en règle
-
 générale, être exigée pour les mêmes motifs; elle peut s’opérer par compensation avec la subvention
 d’investissement de l’année suivante.
 4 Si la subvention d’investissement a été obtenue sur la base d'allégations inexactes ou si elle n'a pas été
@@ -988,5 +1002,15 @@ vigueur
 
 06.07.2022
 05.07.2023
-
 Source SILGENEVE PUBLIC, 14
+
+rsGE J 6 01.01: Règlement d'application de la loi sur l'enfance et la jeunesse (REJ)
+3. n. : 7/e, (d. : 30/6 >> 30/8) 30/6, 30/7;
+n.t. : 7/d, 25, 30 (note), 30/5;
+a. : 9/3
+
+20.12.2023
+
+23.12.2023
+
+Source SILGENEVE PUBLIC, 15
