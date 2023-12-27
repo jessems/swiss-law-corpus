@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Vertrag von Marrakesch vom 27. Juni 2013 über die Erleichterung des Zugangs zu veröffentlichten Werken für blinde, sehbehinderte oder sonst lesebehinderte Menschen (mit vereinbarten Erklärungen)"
 lang: "de"
-version: "2022-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20220614/de/xml/fedlex-data-admin-ch-eli-cc-2020-186-20220614-de-xml-3.xml"
+version: "2023-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20231228/de/xml/fedlex-data-admin-ch-eli-cc-2020-186-20231228-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2020
 
 In Kraft getreten für die Schweiz am 11. Mai 2020
 
-(Stand am 14. Juni 2022)
+(Stand am 28. Dezember 2023)
 
 Die Vertragsparteien,
 
@@ -290,15 +290,18 @@ Vereinbarte Erklärung zu Artikel 10 Absatz 2
 
 In Bezug auf Werke, die Werke im Sinne von Artikel 2 Buchstabe a) dieses Vertrags bilden, einschliesslich Werke in Audioformat, gelten die in diesem Vertrag vorgesehenen Beschränkungen und Ausnahmen *mutatis mutandis* und sofern für die Erstellung, Verbreitung und Bereitstellung des Werkexemplars in einer zugänglichen Form an die Begünstigten notwendig auch für die verwandten Schutzrechte.
 
-Geltungsbereich am 14. Juni 2022
+Geltungsbereich am 28. Dezember 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 26. Juli | 2018 | 26. Oktober | 2018 |
 | Argentinien | 1. April | 2015 | 30. September | 2016 |
+| Armenien* | 1. Juni | 2022 B | 1. September | 2022 |
 | Aserbaidschan* | 24. September | 2018 B | 24. Dezember | 2018 |
 | Äthiopien | 2. November | 2020 | 2. Februar | 2021 |
 | Australien* | 10. Dezember | 2015 | 30. September | 2016 |
+| Bangladesch | 26. September | 2022 B | 26. Dezember | 2022 |
+| Barbados | 20. Februar | 2023 B | 20. Mai | 2023 |
 | Belarus | 22. Juli | 2020 | 22. Oktober | 2020 |
 | Belize | 9. November | 2018 B | 9. Februar | 2019 |
 | Bolivien | 12. März | 2019 B | 12. Juni | 2019 |
@@ -376,6 +379,7 @@ Geltungsbereich am 14. Juni 2022
 | Tunesien | 7. September | 2016 | 7. Dezember | 2016 |
 | Turkmenistan | 15. Oktober | 2020 B | 15. Januar | 2021 |
 | Uganda | 23. April | 2018 | 23. Juli | 2018 |
+| Ukraine | 8. Juni | 2023 B | 8. September | 2023 |
 | Uruguay | 1. Dezember | 2014 | 30. September | 2016 |
 | Usbekistan | 7. März | 2022 B | 7. Juni | 2022 |
 | Vanuatu | 6. Mai | 2020 B | 6. August | 2020 |
@@ -387,8 +391,9 @@ Geltungsbereich am 14. Juni 2022
 | Insel Man | 1. Oktober | 2020 | 1. Januar | 2021 |
 | Jersey | 1. Oktober | 2020 | 1. Januar | 2021 |
 | Vereinigte Staaten | 8. Februar | 2019 | 8. Mai | 2019 |
+| Vietnam | 6. Dezember | 2022 B | 6. März | 2023 |
 | Zentralafrikanische Republik | 19. August | 2020 | 19. November | 2020 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Der Vertrag von Marrakesch gilt nicht für Macao. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Der Vertrag von Marrakesch gilt nicht für Macao. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 21. Juni 2019 (AS 2020 1013).
 [^2]: SR 0.109
