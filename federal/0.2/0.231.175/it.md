@@ -4,14 +4,14 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Trattato di Marrakech del 27 giugno 2013 volto a facilitare l'accesso alle opere pubblicate per le persone non vedenti, con disabilità visive o con altre difficoltà nella lettura di testi a stampa (con Dichiarazioni concordate)"
 lang: "it"
-version: "2022-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20220614/it/xml/fedlex-data-admin-ch-eli-cc-2020-186-20220614-it-xml-3.xml"
+version: "2023-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20231228/it/xml/fedlex-data-admin-ch-eli-cc-2020-186-20231228-it-xml-2.xml"
 format: "akn"
 ---
 
 0.231.175
 
-RU **2020** 1041; FF **2018** 505
+<sup></sup>RU **2020** 1041; FF **2018** 505
 
 Traduzione
 
@@ -19,7 +19,7 @@ Trattato di Marrakech <br>volto a facilitare l’accesso alle opere pubblicate <
 
 Concluso a Marrakech il 27 giugno 2013<br>Approvato dall’Assemblea federale il 21 giugno 2019[^1]<br>Ratificato dalla Svizzera con strumento depositato l’11 febbraio 2020<br>Entrato in vigore per la Svizzera l’11 maggio 2020
 
-(Stato 14 giugno 2022)
+(Stato 28 dicembre 2023)
 
 Le Parti contraenti,
 
@@ -284,15 +284,18 @@ In merito all’art. 10 par. 2
 
 Resta inteso che per le opere, anche in formato audio, che rientrano nella definizione di cui all’articolo 2 lettera a, le limitazioni e le eccezioni previste dal presente Trattato si applicano, in quanto compatibili, ai diritti affini necessari per produrne esemplari in formato accessibile, distribuirli e renderli disponibili ai beneficiari.
 
-Campo d’applicazione il 14 giugno 2022
+Campo d’applicazione il 28 dicembre 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 26 luglio | 2018 | 26 ottobre | 2018 |
 | Arabia Saudita | 21 novembre | 2018 A | 21 febbraio | 2019 |
 | Argentina | 1° aprile | 2015 | 30 settembre | 2016 |
+| Armenia* | 1° giugno | 2022 A | 1° settembre | 2022 |
 | Australia* | 10 dicembre | 2015 | 30 settembre | 2016 |
 | Azerbaigian* | 24 settembre | 2018 A | 24 dicembre | 2018 |
+| Bangladesh | 26 settembre | 2022 A | 26 dicembre | 2022 |
+| Barbados | 20 febbraio | 2023 A | 20 maggio | 2023 |
 | Belize | 9 novembre | 2018 A | 9 febbraio | 2019 |
 | Bielorussia | 22 luglio | 2020 | 22 ottobre | 2020 |
 | Bolivia | 12 marzo | 2019 A | 12 giugno | 2019 |
@@ -375,14 +378,16 @@ Campo d’applicazione il 14 giugno 2022
 | Trinidad e Tobago | 4 ottobre | 2019 A | 4 gennaio | 2020 |
 | Tunisia | 7 settembre | 2016 | 7 dicembre | 2016 |
 | Turkmenistan | 15 ottobre | 2020 A | 15 gennaio | 2021 |
+| Ucraina | 8 giugno | 2023 A | 8 settembre | 2023 |
 | Uganda | 23 aprile | 2018 | 23 luglio | 2018 |
 | Unione europea (UE) | 1° ottobre | 2018 | 1° gennaio | 2019 |
 | Uruguay | 1° dicembre | 2014 | 30 settembre | 2016 |
 | Uzbekistan | 7 marzo | 2022 A | 7 giugno | 2022 |
 | Vanuatu | 6 maggio | 2020 A | 6 agosto | 2020 |
 | Venezuela | 2 ottobre | 2019 A | 2 gennaio | 2020 |
+| Vietnam | 6 dicembre | 2022 A | 6 marzo | 2023 |
 | Zimbabwe | 12 settembre | 2019 | 12 dicembre | 2019 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): <br>www.wipo.int/treaties/fr/ip/marrakesh/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Trattato di Marrakech non si applica a Macao.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/treaties/fr/ip/marrakesh/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Trattato di Marrakech non si applica a Macao.[tab] |  |  |  |  |
 
 [^1]: Art. 1 cpv. del DF del 21 giu. 2019 (RU 2020 1013).
 [^2]: RS 0.109
