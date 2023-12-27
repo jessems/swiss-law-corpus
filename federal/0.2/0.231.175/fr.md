@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Traité de Marrakech du 27 juin 2013 visant à faciliter l'accès des aveugles, des déficients visuels et des personnes ayant d'autres difficultés de lecture des textes imprimés aux uvres publiées (avec décl. communes)"
 lang: "fr"
-version: "2022-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20220614/fr/xml/fedlex-data-admin-ch-eli-cc-2020-186-20220614-fr-xml-3.xml"
+version: "2023-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20231228/fr/xml/fedlex-data-admin-ch-eli-cc-2020-186-20231228-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 février 2020
 
 Entré en vigueur pour la Suisse le 11 mai 2020
 
-(Etat le 14 juin 2022)
+(État le 28 décembre 2023)
 
 Les Parties contractantes,
 
@@ -236,7 +236,7 @@ Fait à Marrakech, le 27 juin 2013
 
 (Suivent les signatures)
 
-# Déclarations communes:
+Déclarations communes
 
 Déclaration commune concernant l’art. 2.a)
 
@@ -290,15 +290,18 @@ Déclaration commune concernant l’art. 10.2)
 
 Il est entendu que lorsqu’une œuvre constitue une œuvre au sens de l’art. 2.a) du présent Traité, y compris les œuvres sous forme audio, les limitations et exceptions prévues dans le présent Traité s’appliquent *mutatis mutandis* aux droits connexes dans la mesure nécessaire pour réaliser l’exemplaire en format accessible, le distribuer et le mettre à la disposition des personnes bénéficiaires.
 
-Champ d’application le 14 juin 2022
+Champ d’application le 28 décembre 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 26 juillet | 2018 | 26 octobre | 2018 |
 | Arabie Saoudite | 21 novembre | 2018 A | 21 février | 2019 |
 | Argentine | 1<sup>er</sup> avril | 2015 | 30 septembre | 2016 |
+| Arménie* | 1<sup>er</sup> juin | 2022 A | 1<sup>er</sup> septembre | 2022 |
 | Australie* | 10 décembre | 2015 | 30 septembre | 2016 |
 | Azerbaïdjan* | 24 septembre | 2018 A | 24 décembre | 2018 |
+| Bangladesh | 26 septembre | 2022 A | 26 décembre | 2022 |
+| Barbade | 20 février | 2023 A | 20 mai | 2023 |
 | Bélarus | 22 juillet | 2020 | 22 octobre | 2020 |
 | Belize | 9 novembre | 2018 A | 9 février | 2019 |
 | Bolivie | 12 mars | 2019 A | 12 juin | 2019 |
@@ -383,14 +386,16 @@ Champ d’application le 14 juin 2022
 | Trinité-et-Tobago | 4 octobre | 2019 A | 4 janvier | 2020 |
 | Tunisie | 7 septembre | 2016 | 7 décembre | 2016 |
 | Turkménistan | 15 octobre | 2020 A | 15 janvier | 2021 |
+| Ukraine | 8 juin | 2023 A | 8 septembre | 2023 |
 | Union européenne (UE) | 1<sup>er</sup> octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Uruguay | 1<sup>er</sup> décembre | 2014 | 30 septembre | 2016 |
 | Vanuatu | 6 mai | 2020 A | 6 août | 2020 |
 | Venezuela | 2 octobre | 2019 A | 2 janvier | 2020 |
+| Vietnam | 6 décembre | 2022 A | 6 mars | 2023 |
 | Zimbabwe | 12 septembre | 2019 | 12 décembre | 2019 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/> Français > Savoirs > Traités administrés par l’OMPI ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Traité de Marrakech ne s’applique pas à Macao. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Traité de Marrakech ne s’applique pas à Macao. |  |  |  |  |
 
-[^1]: art. 1, al. 1 de l’AF du 21 juin 2019 (RO 2020 1013)
+[^1]: Art. 1, al. 1 de l’AF du 21 juin 2019 (RO 2020 1013).
 [^2]: RS 0.109
 [^3]: RS 0.231.15
 [^4]: RS 0.231.151
