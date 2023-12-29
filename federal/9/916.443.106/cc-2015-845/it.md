@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2023-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20231006/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20231006-it-xml-2.xml"
+version: "2023-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20231230/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20231230-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente l’importazione, il transito e l’esportazion
 
 (OITE-PT-DFI)
 
-del 18 novembre 2015 (Stato 6 ottobre 2023)
+del 18 novembre 2015 (Stato 30 dicembre 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -99,77 +99,77 @@ Allegato 1
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| [tab]1. a 9. ... |  |
+| [tab]1. a 9. … |  |
 | 10. Direttiva 96/22/CE | Direttiva 96/22/CE del Consiglio, del 29 aprile 1996, concernente il divieto d’utilizzazione di talune sostanze ad azione ormonica, tireostatica e delle sostanze β-agoniste nelle produzioni animali e che abroga le direttive 81/602/CEE, 88/146/CEE e 88/299/CEE, GU L 125 del 23.5.1996, pag. 3; modificata da ultimo dalla direttiva 2008/97/CE, GU L 318 del 28.11.2008, pag. 9. |
-| [tab]11.e 12. ... |  |
+| [tab]11.e 12. … |  |
 | 13. Regolamento (CE) n. 999/2001 | Regolamento (CE) n. 999/2001 del Parlamento europeo e del Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal regolamento (UE) 2022/2246, GU L 295 del 16.11.2022, pag. 1. |
 | 14. Regolamento (CE) n. 178/2002 | Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consiglio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali della legislazione alimentare, istituisce l’Autorità europea per la sicurezza alimentare e fissa procedure nel campo della sicurezza alimentare, GU L 31 del 1.2.2002, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1381, GU L 231 del 6.9.2019, pag. 1. |
 | 15. Decisione 2002/805/CE | Decisione 2002/805/CE della Commissione, del 15 ottobre 2002, recante misure di protezione applicabili a taluni prodotti di origine animale destinati all’alimentazione animale e importati dall’Ucraina, versione della GU L 278 del 16.10.2002, pag. 24. |
-| [tab]16. ... | . |
-| 17. Decisione 2002/994/CE | Decisione 2002/994/CE della Commissione, del 20 dicembre 2002, recante misure di protezione nei confronti di prodotti di origine animale importati dalla Cina, GU L 348 del 21.12.2002, pag. 154; modificata da ultimo dalla decisione di esecuzione (UE) 2015/1068, GU L 174 del 3.7.2015, pag. 30. |
-| 18. ... |  |
+| 16. … | . |
+| 17. Decisione 2002/994/CE | Decisione 2002/994/CE della Commissione, del 20 dicembre 2002, recante misure di protezione nei confronti di prodotti di origine animale importati dalla Cina, GU L 348 del 21.12.2002, pag. 154; modificata da ultimo dalla decisione di esecuzione (UE) 2023/1016, GU L 136 del 24.5.2023, pag. 75. |
+| 18. … |  |
 | 19. Decisione 2003/459/CE | Decisione 2003/459/CE della Commissione, del 20 giugno 2003, recante misure protettive nei confronti del virus monkeypox, versione della GU L 154 del 21.6.2003, pag. 112. |
-| [tab]20. e 21. ... |  |
+| [tab]20. e 21. … |  |
 | 22. Regolamento (CE) n. 2160/2003 | Regolamento (CE) n. 2160/2003 del Parlamento europeo e del Consiglio, del 17 novembre 2003, sul controllo della salmonella e di altri agenti zoonotici specifici presenti negli alimenti, GU L 325 del 12.12.2003, pag. 1; modificato da ultimo dal regolamento (UE) n. 517/2013, GU L 158 del. 10.6.2013, p. 1. |
 | 23. Decisione 2003/845/CE | Decisione 2003/845/CE della Commissione, del 5 dicembre 2003, recante misure di protezione contro la febbre catarrale degli ovini per le importazioni di alcuni animali, del loro sperma, dei loro ovuli e dei loro embrioni provenienti dall’Albania, dall’ex Repubblica iugoslava di Macedonia e dalla Serbia e Montenegro, versione di GU L 321 del 6.12.2003, pag. 61. |
-| [tab]24. e 25. ... |  |
+| [tab]24. e 25. … |  |
 | 26. Decisione 2004/225/CE | Decisione 2004/225/CE della Commissione, del 2 marzo 2004, recante misure di protezione per quanto riguarda alcuni animali vivi e prodotti animali originari o provenienti dall’Albania, versione della GU L 68 del 6.3.2004, pag. 34. |
-| [tab]27. ... |  |
+| 27. … |  |
 | 28. Regolamento (CE) n. 852/2004 | Regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, sull’igiene dei prodotti alimentari, GU L 139 del 30.4.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009, pag. 109. |
 | 29. Regolamento (CE) n. 853/2004 | Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in materia diigiene per gli alimenti di origine animale, GU L 139 del 30.4.2004, pag. 55; modificato da ultimo dal regolamento delegato (UE) 2021/2258, GU L 299 del 18.11.2022, pag. 5. |
-| 30. ... |  |
+| 30. … |  |
 | 30*a*. Regolamento (CE) n. 1/2005 | Regolamento (CE) n. 1/2005 del Consiglio, del 22 dicembre 2004, sulla protezione degli animali durante il trasporto e le operazioni correlate che modifica le direttive 64/432/CEE e 93/119/CE e il regolamento (CE) n. 1255/97, GU L 3 del 5.1.2005, pag. 1; modificato dal regolamento (UE) 2017/625, GU L 95 del 7.4.2017, pag. 1. |
-| [tab]31. ... |  |
+| 31. … |  |
 | 32. Decisione 2005/290/CE | Decisione 2005/290/CE della Commissione, del 4 aprile 2005, che stabilisce certificati semplificati per l’importazione di sperma della specie bovina e di carni fresche della specie porcina provenienti dal Canada e recante modifica della decisione 2004/639/CE; pag. 34; modificato da ultimo dalla decisione di esecuzione 2011/630/UE, GU L 247 del 24.9.2011, pag. 32. |
 | 33. Regolamento (CE) n. 2073/2005 | Regolamento (CE) n. 2073/2005 della Commissione, del 15 novembre 2005, sui criteri microbiologici applicabili ai prodotti alimentari, GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal regolamento (UE) 2020/205, GU L 43 del 17.2.2020, pag. 63. |
 | 34. Regolamento (CE) n. 2074/2005 | Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre 2005, recante modalità di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei regolamenti <br>del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato <br>da ultimo dal regolamento di esecuzione (UE) 2019/1139, GU L 180 del 4.7.2019, pag. 12. |
-| [tab]35. ... |  |
+| 35. … |  |
 | 36. Decisione 2006/27/CE | Decisione 2006/27/CE della Commissione, del 16 gennaio 2006, relativa alle condizioni particolari di importazione della carne equina e dei prodotti a base di carne equina originari del Messico e destinati al consumo umano, versione della GU L 19 del 24.1.2006, pag. 30. |
 | 37. Decisione 2006/146/CE | Decisione 2006/146/CE della Commissione, del 21 febbraio 2006, relativa a talune misure di protezione nei confronti di volpi volanti, cani e gatti provenienti dalla Malaysia (territorio continentale) e dall’Australia, versione della GU L 55 del 25.2.2006, pag. 44. |
 | 38. Decisione 2006/199/CE | Decisione 2006/199/CE della Commissione, del 22 febbraio 2006, che stabilisce condizioni particolari d’importazione dei prodotti della pesca originari degli Stati Uniti d’America, versione della GU L 71 del 10.3.2006, pag. 17. |
-| [tab]39. a 42. ... |  |
+| [tab]39. a 42. … |  |
 | 43. Decisione 2007/453/CE | Decisione 2007/453/CE della Commissione, del 29 giugno 2007, che fissa la qualifica sanitaria con riguardo alla BSE di uno Stato membro, di un paese terzo o di una delle loro regioni sulla base del loro rischio di BSE, GU L 172 del 30.6.2007, pag. 84; modificata da ultimo dalla decisione di esecuzione (UE) 2021/1321, GU L 286 del 10.8.2021, pag. 17. |
 | 44. Decisione 2007/642/CE | Decisione 2007/642/CE della Commissione, del 4 ottobre 2007, relativa a misure d’emergenza che si applicano ai prodotti della pesca importati dall’Albania e destinati al consumo umano, versione della GU L 260 del 5.10.2007, pag. 21. |
-| [tab]45. a 47. ... |  |
+| [tab]45. a 47. … |  |
 | 48. Decisione 2008/698/CE | Decisione 2008/698/CE della Commissione, dell’8 agosto 2008, relativa all’ammissione temporanea e alle importazioni nella Comunità di cavalli registrati in provenienza dal Sudafrica, versione della GU L 235 del 2.9.2008, pag. 16. |
-| [tab]49. e 50. ... |  |
+| [tab]49. e 50. … |  |
 | 51. Decisione 2008/946/CE | Decisione 2008/946/CE della Commissione, del 12 dicembre 2008, recante modalità di applicazione della direttiva 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in materia di quarantena degli animali d’acquacoltura, versione della GU L 337 del 16.12.2008, pag. 94. |
-| [tab]52. ... |  |
+| 52. … |  |
 | 53. Regolamento (CE) n. 1252/2008 | Regolamento (CE) n. 1252/2008 della Commissione, del 12 dicembre 2008, che deroga al regolamento (CE) n. 1251/2008 e sospende le importazioni dalla Malaysia nella Comunità delle partite di alcuni animali d’acquacoltura, versione della GU L 337 del 16.12.2008, pag. 76. |
-| [tab]54. ... |  |
+| 54. … |  |
 | 55. Regolamento (CE) n. 1069/2009 | Regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano e che abroga il regolamento (CE) n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2023/1605, GU L 198 dell’8.8.2023, pag. 1. |
-| [tab]56. a 60. ... |  |
+| [tab]56. a 60. … |  |
 | 61. Decisione 2010/381/UE | Decisione 2010/381/UE della Commissione, dell’8 luglio 2010, relativa a misure urgenti da applicare alle partite di prodotti dell’acquicoltura importati dall’India e destinati al consumo umano, GU L 174 del 9.7.2010, pag. 51; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1774, GU L 271 del 6.10.2016, pag. 7. |
-| [tab]62. e 63. ... |  |
-| 64. Regolamento (UE) n. 142/2011 | Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2022/384, GU L 78 dell’8.3.2022, pag. 1. |
-| [tab]65. a 69. ... |  |
+| [tab]62. e 63. … |  |
+| 64. Regolamento (UE) n. 142/2011 | Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2023/2613, GU L del 24.11.2023. |
+| [tab]65. a 69. … |  |
 | 69*a*. Regolamento<br>(UE) n. 576/2013 | Regolamento (UE) n. 576/2013 del Parlamento europeo e del Consiglio, del 12 giugno 2013 , sui movimenti a carattere non commerciale di animali da compagnia e che abroga il regolamento (CE) n. 998/2003, GU L 178 del 28.6.2013, pag. 1, modificato da ultimo dal regolamento delegato (UE) 2021/1933, GU L 396 del 10.11.2021, pag. 4. |
 | 70. Regolamento di esecuzione (UE) n. 577/2013 | Regolamento di esecuzione (UE) n. 577/2013 della Commissione, del 28 giugno 2013, relativo ai modelli dei documenti di identificazione per i movimenti a carattere non commerciale di cani, gatti e furetti, alla definizione di elenchi di territori e paesi terzi, e ai requisiti relativi al formato, all’aspetto e alle lingue delle dichiarazioni attestanti il rispetto di determinate condizioni di cui al regolamento (UE) n. 576/2013 del Parlamento europeo e del Consiglio, GU L 178 del 28.6.2013, pag. 109; modificato da ultimo dal regolamento di esecuzione (UE) 2020/2016, GU L 415 del 10.12.2020, pag. 39. |
-| 71. ... |  |
+| 71. … |  |
 | 72. Decisione di esecuzione 2013/503/UE | Decisione di esecuzione 2013/503/UE della Commissione, dell’11 ottobre 2013, relativa al riconoscimento di parti dell’Unione come indenni dalla varroasi nelle api e che stabilisce le garanzie complementari richieste per gli scambi all’interno dell’Unione e per le importazioni a tutela della loro indennità da tale malattia, GU L 273 del 15.10.2013, pag. 38; modificata da ultimo dalla decisione di esecuzione (UE) 2019/1895, GU L 291 del 12.11.2019, pag. 54. |
-| [tab]73. a 77. ... |  |
+| [tab]73. a 77. … |  |
 | 78. Regolamento di esecuzione (UE) 2015/262 | Regolamento di esecuzione (UE) 2015/262 della Commissione, del 17 febbraio 2015, recante disposizioni a norma delle direttive 90/427/CEE e 2009/156/CE del Consiglio per quanto riguarda i metodi di identificazione degli equidi (regolamento sul passaporto equino), versione della GU L 59 del 3.3.2015, pag. 1. |
 | 79. Decisione di esecuzione (UE) 2015/1901 | Decisione di esecuzione (UE) 2015/1901 della Commissione, del 20 ottobre 2015, che stabilisce norme di certificazione e un modello di certificato sanitario per l’importazione nell’Unione di partite di animali vivi e di prodotti di origine animale dalla Nuova Zelanda e che abroga la decisione 2003/56/CE, versione della GU L 277 del 22.10.2015, pag. 32. |
-| [tab]80. a 82. ... |  |
-| 82*a*. ... |  |
-| [tab]83. a 88. ... |  |
+| [tab]80. a 82. … |  |
+| 82*a*. … |  |
+| [tab]83. a 88. … |  |
 | 89. Decisione di esecuzione (UE) 2019/294[tab] | Decisione di esecuzione (UE) 2019/294 della Commissione del 18 febbraio 2019 che stabilisce l’elenco dei territori e dei paesi terzi da cui sono autorizzate le importazioni nell’Unione di cani, gatti e furetti e il modello di certificato sanitario per tali importazioni, versione della GU L 48 del 20.2.2019, pag. 41. |
-| [tab]90. e 94. ... |  |
+| [tab]90. e 94. … |  |
 | 95. Regolamento di esecuzione (UE) 2020/1641 | Regolamento di esecuzione (UE) 2020/1641 della Commissione, del 5 novembre 2020, relativo alle importazioni dagli Stati Uniti d’America di molluschi bivalvi, echinodermi, tunicati e gasteropodi marini vivi, refrigerati, congelati o trasformati destinati al consumo umano, GU L 370 del 6.11.2020, pag. 4; modificato da ultimo dal regolamento di esecuzione (UE) 2022/158, GU L 26 del 7.2.2022, pag. 1. |
-| [tab]96. ... |  |
+| 96. … |  |
 | 97. Regolamento (UE) 2016/429 | Regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, del 9 marzo 2016, relativo alle malattie animali trasmissibili e che modifica e abroga taluni atti in materia di sanità animale («normativa in materia di sanità animale»), GU L 84 del 31.3.2016, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2022/139, GU L 23 del 2.2.2022, pag. 1. |
-| [tab]98. Regolamento delegato <br>(UE) 2020/692 | Regolamento delegato (UE) 2020/692 della Commissione, del 30 gennaio 2020, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme per l’ingresso nell’Unione, e per i movimenti e la manipolazione dopo l’ingresso, di partite di determinati animali, materiale germinale e prodotti di origine animale, GU L 174 del 3.6.2020, pag. 379; modificato da ultimo dal regolamento delegato (UE) 2023/119, GU L 16 del 18.1.2023, pag. 5. |
-| [tab]99. Regolamento di esecuzione <br>(UE) 2020/2235 | Regolamento di esecuzione (UE) 2020/2235 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari, i modelli di certificati ufficiali e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di determinate categorie di animali e merci nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 599/2004, i regolamenti di esecuzione (UE) n. 636/2014 e (UE) 2019/628, la direttiva 98/68/CE e le decisioni 2000/572/CE, 2003/779/CE e 2007/240/CE, GU L 442 del 30.12.2020, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2022/2504, GU L 325 del 20.12.2022, pag. 62. |
+| 98. Regolamento delegato (UE) 2020/692 | Regolamento delegato (UE) 2020/692 della Commissione, del 30 gennaio 2020, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme per l’ingresso nell’Unione, e per i movimenti e la manipolazione dopo l’ingresso, di partite di determinati animali, materiale germinale e prodotti di origine animale, GU L 174 del 3.6.2020, pag. 379; modificato da ultimo dal regolamento delegato (UE) 2023/119, GU L 16 del 18.1.2023, pag. 5. |
+| 99. Regolamento di esecuzione <br>(UE) 2020/2235 | Regolamento di esecuzione (UE) 2020/2235 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari, i modelli di certificati ufficiali e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di determinate categorie di animali e merci nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 599/2004, i regolamenti di esecuzione (UE) n. 636/2014 e (UE) 2019/628, la direttiva 98/68/CE e le decisioni 2000/572/CE, 2003/779/CE e 2007/240/CE, GU L 442 del 30.12.2020, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/2744, GU L del 15.12.2023. |
 | 100. Regolamento di esecuzione <br>(UE) 2020/2236 | Regolamento di esecuzione (UE) 2020/2236 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di animali acquatici e di determinati prodotti di origine animale ottenuti da animali acquatici nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 1251/2008, GU L 442 del 30.12.2020, pag. 410; modificato da ultimo dal regolamento di esecuzione (UE) 2023/516, GU L 71 del 9.3.2023, pag. 27. |
-| [tab]101. ... |  |
+| 101. … |  |
 | 102. Regolamento di esecuzione (UE) 2021/403 | Regolamento di esecuzione (UE) 2021/403 della Commissione, del 24 marzo 2021, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti tra Stati membri di partite di determinate categorie di animali terrestri e del relativo materiale germinale nonché la certificazione ufficiale relativa a tali certificati e che abroga la decisione 2010/470/UE, GU L 113 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/308, GU L 40 del 10.2.2023, pag. 1. |
-| 103. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/2084, GU L 241 del 29.9.2023, pag. 64. |
+| 103. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2023/2886, GU L del 22.12.2023. |
 | 104. Regolamento di esecuzione (UE) 2021/405 | Regolamento di esecuzione (UE) 2021/405 della Commissione, del 24 marzo 2021, che istituisce gli elenchi dei paesi terzi o loro regioni da cui è autorizzato l’ingresso nell’Unione di determinati animali e merci destinati al consumo umano in conformità al regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 118; modificato da ultimo dal regolamento di esecuzione (UE) 2023/514, GU L 71 del 9.3.2023, pag. 11. |
-| [tab]105. ... |  |
+| 105. … |  |
 | 106. Regolamento di<br>esecuzione (UE)<br>2021/1938 | Decisione di esecuzione (UE) 2021/1938 della Commissione del 9 novembre 2021 che stabilisce il modello di documento di identificazione per i movimenti a carattere non commerciale di uccelli da compagnia verso uno Stato membro da un territorio o un paese terzo e che abroga la decisione 2007/25/CE, versione della GU L 396 del 10.11.2021, pag. 47. |
 | 107. Regolamento<br>di esecuzione<br>(UE) 2022/478 | Regolamento di esecuzione (UE) 2022/478 della Commissione, del 24 marzo 2022, relativo al mantenimento di misure di protezione sulle importazioni di molluschi bivalvi originari della Turchia destinati al consumo umano, versione della GU L 98 del 25.3.2022, pag. 54. |
 | 108. Decisione<br>di esecuzione<br>(UE) 2022/575 | Decisione di esecuzione (UE) 2022/575 della Commissione, del 6 aprile 2022, relativa a misure di emergenza volte a impedire l’introduzione nell’Unione dell’afta epizootica tramite partite di fieno e paglia provenienti da paesi terzi o territori e che abroga il regolamento di esecuzione (UE) 2020/2208, versione della GU L 109 dell’8.4.2022, pag. 69. |
-| 109. Regolamento delegato (UE) 2022/2292 | Regolamento delegato (UE) 2022/2292 della Commissione, del 6 settembre 2022, che integra il regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda le prescrizioni per l’ingresso nell’Unione di partite di animali destinati alla produzione di alimenti e di determinate merci destinate al consumo umano, GU L 304 del 24.11.2022, pag. 1 |
+| 109. Regolamento delegato (UE) 2022/2292 | Regolamento delegato (UE) 2022/2292 della Commissione, del 6 settembre 2022, che integra il regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda le prescrizioni per l’ingresso nell’Unione di partite di animali destinati alla produzione di alimenti e di determinate merci destinate al consumo umano, GU L 304 del 24.11.2022, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2023/2652, GU L del 28.11.2023 |
 
 Allegato 2
 
@@ -295,12 +295,12 @@ Allegato 6
 - 6 Eventuali modifiche si effettuano depennando le indicazioni erronee e aggiungendo la firma e il timbro della persona autorizzata a firmare.
 - 7 I certificati sanitari devono essere rilasciati prima che la partita cui si riferiscono esca dal controllo dell’autorità competente.
 
-### 2 Requisiti formali per i certificati sanitari in forma elettronica<br>trasmessi mediante TRACES
+## 2 Requisiti formali per i certificati sanitari in forma elettronica<br>trasmessi mediante TRACES
 
 - 1 I certificati sanitari devono corrispondere al modello stabilito per l’animale o il prodotto animale e il Paese in questione.
 - 2 I certificati sanitari devono essere trasmessi mediante TRACES prima che la partita cui si riferiscono esca dal controllo dell’autorità competente.
 
-#### 3 Certificati sostitutivi
+## 3 Certificati sostitutivi
 
 - 1
   L’autorità competente può rilasciare un certificato sostitutivo se il certificato originale:
@@ -378,7 +378,7 @@ Allegato 8
 - 1.5 Laddove necessario, devono essere disponibili le istruzioni dettagliate sul campionamento per l’analisi e il trasporto di tali campioni al laboratorio.
 - 1.6 I posti d’ispezione frontalieri riconosciuti presso lo stesso ufficio doganale devono essere situati a una distanza reciproca operativamente efficace.
 
-### 2 Requisiti specifici per i posti d’ispezione frontalieri riconosciuti<br>per il controllo degli animali
+## 2 Requisiti specifici per i posti d’ispezione frontalieri riconosciuti<br>per il controllo degli animali
 
 - 2.1
   Oltre ai requisiti di cui al punto 1, i posti d’ispezione frontalieri riconosciuti per il controllo degli animali devono disporre:
@@ -389,7 +389,7 @@ Allegato 8
   - e. spogliatoi con docce utilizzabili unicamente dalle persone che partecipano ai controlli ufficiali.
 - 2.2 I locali e le zone di scarico devono essere sufficientemente ampi, luminosi e ventilati.
 
-#### 3 Requisiti specifici per i posti d’ispezione frontalieri riconosciuti<br>per il controllo dei prodotti animali
+## 3 Requisiti specifici per i posti d’ispezione frontalieri riconosciuti<br>per il controllo dei prodotti animali
 
 - 3.1
   Oltre ai requisiti di cui al punto 1, i posti d’ispezione frontalieri riconosciuti per il controllo dei prodotti animali devono disporre:
@@ -409,7 +409,7 @@ Allegato 8
 - 3.6 I prodotti animali immagazzinati in locali o zone di magazzinaggio commerciali devono essere immagazzinati in condizioni igieniche e adeguatamente identificati. Inoltre, in caso di rischio di polizia epizootica o di igiene delle derrate alimentari, essi devono essere tenuti in un locale separato e chiudibile a chiave o in zone separate da tutti gli altri prodotti immagazzinati nei locali e nelle zone di magazzinaggio commerciali.
 - 3.7 Le rane vive, i pesci vivi e gli invertebrati vivi destinati al consumo umano nonché le uova da cova e le esche da pesca possono essere ispezionati presso i locali e le zone destinati al controllo di prodotti animali.
 
-[^1]: RS 916.443.100
+[^1]: RS 916.443.10
 [^2]: Nuovo testo giusta il n. I dell’O del DFI del 26 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 64).
 [^3]: Regolamento di esecuzione (UE) 2019/2007 della Commissione, del 18 novembre 2019, recante modalità di applicazione del regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda gli elenchi di animali, prodotti di origine animale, materiale germinale, sottoprodotti di origine animale e prodotti derivati, fieno e paglia soggetti a controlli ufficiali ai posti di controllo frontalieri e recante modifica della decisione 2007/275/CE, versione della GU L 312 del 3.12.2019, pag. 1.
 [^4]: Regolamento delegato (UE) 2019/2122 della Commissione, del 10 ottobre 2019, che integra il regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda alcune categorie di animali e merci esenti da controlli ufficiali ai posti di controllo frontalieri, i controlli specifici relativamente al bagaglio personale dei passeggeri e a piccole partite di merci spedite a persone fisiche, non destinate all’immissione in commercio, e che modifica il regolamento (UE) n. 142/2011 della Commissione, versione della GU L 321 del 12.12.2019, pag. 9.
