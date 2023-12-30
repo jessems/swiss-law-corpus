@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28m"
 title: "Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/61704/de"
+version: "2023-12-31"
+source: "https://www.lexfind.ch/tolv/233157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11656"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 28m
 Verordnung
 über die Errichtung, Organisation und Finanzierung
 der zentralen Statistikstelle
-vom 15. Juni 2007 (Stand 1. Januar 2019)
+vom 15. Juni 2007 (Stand 31. Dezember 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 7 Absatz 2 des Statistikgesetzes vom 13. Februar 2006 1,
@@ -94,8 +94,7 @@ entscheidet über die Entlassung der Mitglieder des Statistikrates.
 § 4
 
 Finanzdepartement
-Das Finanzdepartement schliesst unter Vorbehalt seiner Ausgabenbefugnis die jährliche
-Leistungsvereinbarung für die Aufgaben bei der Berechnung der Finanzausgleichsleistungen ab. *
+Das Finanzdepartement schliesst unter Vorbehalt seiner Ausgabenbefugnis die jährliche Leistungsvereinbarung für die Aufgaben bei der Berechnung der Finanzausgleichsleistungen ab. *
 1
 
 2
@@ -150,9 +149,8 @@ Der Direktor oder die Direktorin hat direkten Zugang zu den Verwaltungsstellen d
 Kantons.
 1
 
-3
-
 Er oder sie nimmt in der Regel an den Sitzungen des Statistikrates mit beratender Stimme teil und hat das Recht, Anträge zu stellen.
+3
 
 4
 
@@ -173,10 +171,9 @@ Der Kanton stellt der Lustat ein Dotationskapital zur Verfügung. Dieses kann au
 und mit zusätzlichen 25 Basispunkten verzinst.
 1
 
+Der Regierungsrat legt im Rahmen des bewilligten Voranschlagskredites die Aufteilung des Dotationskapitals in Bar- und Sacheinlagen fest.
 2
 
-Der Regierungsrat legt im Rahmen des bewilligten Voranschlagskredites die Aufteilung
-des Dotationskapitals in Bar- und Sacheinlagen fest.
 3
 
 Die Lustat kann die Bareinlage ganz oder teilweise beziehen.
@@ -203,8 +200,6 @@ Abgeltung *
 
 …*
 
-2
-
 Die Leistungsvereinbarung für die Aufgaben der kantonalen Statistik berücksichtigt bei
 der Abgeltung insbesondere die Kosten für *
 a. * die Durchführung der vom Regierungsrat angeordneten und der Lustat übertragenen Erhebungen,
@@ -215,6 +210,8 @@ e. * die Koordination der statistischen Aktivitäten gemäss Statistikgesetz,
 f. * die methodische Beratung der kantonalen Dienststellen,
 g. * …
 h. * die Zusammenarbeit mit den Statistikstellen des Bundes und der Kantone,
+2
+
 4
 5
 
@@ -228,13 +225,13 @@ Nr. 28m
 i. * die Entschädigung der Mitglieder des Statistikrates.
 3
 Die Abgeltungen für die Aufgaben der Registerharmonisierung und der Führung der
-kantonalen Register nach dem Registergesetz 6 und für die Berechnung der Finanzausgleichsleistungen nach dem Gesetz über den Finanzausgleich vom 5. März 20027 werden in den Verordnungen zu diesen Gesetzen geregelt. *
+kantonalen Register nach dem Registergesetz6 und für die Berechnung der Finanzausgleichsleistungen nach dem Gesetz über den Finanzausgleich vom 5. März 20027 werden in den Verordnungen zu diesen Gesetzen geregelt. *
 
 § 10
 
 Eigenkapital *
-Ein allfälliger Betriebsgewinn fällt an die Lustat. Diese hat daraus angemessene Reserven zu bilden. Die Eigenkapitalbildung darf die Summe von 10 Prozent der jährlichen
-Abgeltung und von 10 Prozent der restlichen Erträge nicht überschreiten. Ein Überschuss geht an den Kanton. *
+Ein allfälliger Betriebsgewinn fällt an die Lustat. Diese hat daraus angemessene Reserven zu bilden. Die Eigenkapitalbildung darf die Summe von 20 Prozent der jährlichen
+Abgeltung und von 20 Prozent der restlichen Erträge nicht überschreiten. Ein Überschuss geht an den Kanton. *
 1
 
 2
@@ -249,9 +246,8 @@ Die Lustat erstellt einen Finanzplan. Dieser umfasst alle Bereiche, die in die J
 der Leistungen und der Ressourcen. Der Finanzplan ist jährlich zu aktualisieren. *
 1
 
-2
-
 Die Lustat bringt dem Finanzdepartement den Finanzplan im Hinblick auf den Aufgaben- und Finanzplan des Kantons rechtzeitig zur Kenntnis. *
+2
 
 § 12
 
@@ -282,10 +278,9 @@ SRL Nr. 610
 
 Nr. 28m
 
-2
-
 Ersatz- und Neuinvestitionen sowie der Unterhalt der Betriebseinrichtungen sind Sache
 der Lustat.
+2
 
 § 14
 
@@ -299,8 +294,7 @@ Informatik.
 § 15
 
 Änderung von Erlassen
-Die im Zusammenhang mit dieser Verordnung erforderlichen Änderungen von Erlassen
-werden gemäss Anhang8 vorgenommen.
+Die im Zusammenhang mit dieser Verordnung erforderlichen Änderungen von Erlassen werden gemäss Anhang8 vorgenommen.
 1
 
 § 16
@@ -353,6 +347,7 @@ Erlass
 § 9 Abs. 3
 § 10
 § 10 Abs. 1
+§ 10 Abs. 1
 § 11
 § 11 Abs. 1
 § 11 Abs. 2
@@ -390,6 +385,7 @@ Beschlussdatum
 27.11.2018
 27.11.2018
 27.11.2018
+19.12.2023
 27.11.2018
 27.11.2018
 27.11.2018
@@ -427,6 +423,7 @@ Inkrafttreten
 01.01.2019
 01.12.2018
 01.12.2018
+31.12.2023
 01.01.2019
 01.01.2019
 01.01.2019
@@ -463,6 +460,7 @@ geändert
 geändert
 eingefügt
 Titel geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -501,6 +499,7 @@ G 2018-098
 G 2018-098
 G 2018-098
 G 2018-098
+G 2023-108
 G 2018-098
 G 2018-098
 G 2018-098
@@ -547,6 +546,7 @@ Beschlussdatum
 27.11.2018
 27.11.2018
 27.11.2018
+19.12.2023
 
 Inkrafttreten
 01.01.2008
@@ -584,6 +584,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+31.12.2023
 
 Element
 Erlass
@@ -621,6 +622,7 @@ Erlass
 § 11 Abs. 1
 § 11 Abs. 2
 § 12 Abs. 2
+§ 10 Abs. 1
 
 Änderung
 Erstfassung
@@ -658,6 +660,7 @@ Titel geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 Fundstelle G
 G 2007 208
@@ -695,3 +698,4 @@ G 2018-098
 G 2018-098
 G 2018-098
 G 2018-098
+G 2023-108
