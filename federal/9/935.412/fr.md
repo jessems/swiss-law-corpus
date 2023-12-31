@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/530"
 title: "Ordonnance du 12 août 2015 sur le système de traitement des données relatives aux prestations de sécurité privées (OTPSP)"
 short: "OTPSP"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-530-20230901-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-530-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système de traitement des données relatives <br>aux prest
 
 (OTPSP)
 
-du 12 août 2015 (État le 1<sup>er</sup> septembre 2023)
+du 12 août 2015 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -88,10 +88,10 @@ Tout document relatif aux affaires enregistrées électroniquement peut être en
 
 <sup>1</sup>
 
-La sécurité des données et la sécurité informatique sont régies par:
+La sécurité des données et de l’information est régie par:[^5]
 
-- a.[^5] l’ordonnance du 31 août 2022 sur la protection des données[^6];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^7].[^8]
+- a.[^6] l’ordonnance du 31 août 2022 sur la protection des données[^7];
+- b.[^8] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^9].
 
 <sup>2</sup> La DP édicte un règlement relatif au traitement des données. Celui-ci définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -99,7 +99,7 @@ La sécurité des données et la sécurité informatique sont régies par:
 
 <sup>1</sup> Les accès au système TPSP et les modifications sont journalisés en continu.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^9]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^10]
 
 # Section 4 Conservation, archivage et destruction des données
 
@@ -172,8 +172,9 @@ Annexe 3
 [^2]: RS 935.41
 [^3]: Nouvelle teneur selon l’annexe 2 ch. II 133 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^4]: RS 935.411
-[^5]: Nouvelle teneur selon l’annexe 2 ch. II 133 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^6]: RS 235.11
-[^7]: RS 120.73
-[^8]: Nouvelle teneur selon l’annexe ch. 36 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^9]: Nouvelle teneur selon l’annexe 2 ch. II 133 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 133 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^7]: RS 235.11
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^9]: RS 128.1
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 133 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
