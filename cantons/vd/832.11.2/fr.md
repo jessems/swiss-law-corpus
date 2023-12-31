@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "832.11.2"
 title: "ARRÊTÉ fixant les montants destinés à couvrir la part du coût, non prise en charge par l'assurance-maladie (financement résiduel), des soins effectués par des infirmiers et infirmières exerçant de façon professionnellement indépendante et par des organisations de soins à domicile privées"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/208906/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/247925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 (Actuelle)
-Document généré le : 23.09.2021
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 28.11.2024
 
 ARRÊTÉ
 832.11.2
@@ -39,7 +39,7 @@ maladie (RS 832.112.31)
 
 Art. 1
 
-But
+But 4
 
 1 Le présent arrêté a pour but de fixer les montants destinés à couvrir la part du coût, non prise en
 
@@ -47,16 +47,18 @@ charge par l'assurance-maladie (financement résiduel), des soins délivrés à 
 dans le Canton de Vaud effectués par :
 a.
 
+4
+
 des infirmiers et infirmières exerçant de façon professionnellement indépendante, autorisés à
 pratiquer dans le Canton de Vaud, et
+
+Modifié par le arrêté du 17.04.2024 entré en vigueur le 01.01.2024
 
 1
 
 b.
 
-des organisations de soins à domicile privées autorisées à exercer dans le Canton de Vaud, en
-distinguant celles qui dispensent leurs prestations sur une aire géographique délimitée par au moins
-l'entier d'un réseau de soins (Osàd de type 1) des autres (Osàd de type 2).
+des organisations de soins à domicile privées autorisées à exercer dans le Canton de Vaud.
 
 2 La loi sur l'Association vaudoise d'aide et de soins à domicile (LAVASAD)[E] est réservée.
 
@@ -90,20 +92,41 @@ maladie (RS 832.112.31)
 
 Art. 3
 
-Montants 3
+Montants 3, 4
 
 1 Les montants, par heure, couvrant le financement résiduel pour les soins délivrés par les infirmiers et
 
 infirmières exerçant de façon professionnellement indépendante, sont définis à l'annexe I.
+
+1bis Suite à la décision du Conseil d'Etat d'augmenter dans le cadre du budget 2023 les rétributions de
+
+1.4% des employés de l'Administration cantonale et des secteurs parapublics, les infirmiers et
+infirmières exerçant de façon professionnellement indépendante, autorisés à pratiquer dans le Canton
+de Vaud, peuvent bénéficier sur demande de montants supplémentaires rétroactifs pour l'année 2023
+conformément à l'annexe III.
 2 Les montants, par heure, couvrant le financement résiduel pour les soins délivrés par les
 
 organisations de soins à domicile privées, sont définis à l'annexe II.
 
-2bis Les modalités d'octroi de la contribution de l'Etat au surcoût de la bascule sur la grille salariale HRC
+2bis Les organisations de soins à domicile privées autorisées à exercer dans le Canton de Vaud, qui ont
 
-sont définies par le département.
-
+octroyé de manière effective l'indexation de 1.4% à leur personnel, suite à la décision du Conseil d'Etat,
+dans le cadre du budget 2023, d'augmenter les rétributions de 1.4% des employés de l'Administration
+cantonale et des secteurs parapublics, peuvent bénéficier sur demande de montants supplémentaires
+rétroactifs pour l'année 2023 conformément à l'annexe III.
 3 Aucune participation n'est demandée au patient pour le financement résiduel.
+4 Le Département peut décider de confier la gestion du flux de facturation des prestations à la Centrale
+
+d'encaissement des établissements sanitaires vaudois (CEESV), selon les conditions définies par cette
+dernière et le Département.
+
+3
+4
+
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 01.01.2021
+Modifié par le arrêté du 17.04.2024 entré en vigueur le 01.01.2024
+
+2
 
 Art. 3a
 
@@ -119,15 +142,6 @@ Canton de Vaud.
 
 canton est régi par les règles du canton où se situe le fournisseur de soins.
 3 Le Département définit les modalités de versement.
-
-3
-1
-
-Modifié par le arrêté du 20.01.2021 entré en vigueur le 01.01.2021
-Modifié par le arrêté du 16.08.2017 entré en vigueur le 01.08.2017
-
-2
-
 4 Les conventions intercantonales sont réservées.
 
 Art. 4
@@ -138,33 +152,264 @@ Entrée en vigueur
 
 en vigueur avec effet au 1er janvier 2012.
 
-Annexes 2, 3
+Annexes 2, 3, 4, 5
 1. Annexe I
 2. Annexe II
+3. Annexe III
 
-2
+1
 3
+2
+4
+5
 
-Modifié par le arrêté du 11.12.2019 entré en vigueur le 01.01.2020
+Modifié par le arrêté du 16.08.2017 entré en vigueur le 01.08.2017
 Modifié par le arrêté du 20.01.2021 entré en vigueur le 01.01.2021
+Modifié par le arrêté du 11.12.2019 entré en vigueur le 01.01.2020
+Modifié par le arrêté du 17.04.2024 entré en vigueur le 01.01.2024
+Modifié par le arrêté du 03.07.2024 entré en vigueur le 01.01.2024
 
 3
 
 Annexe I
 
-Annexe I – Montants, par heure, couvrant le financement résiduel pour les soins délivrés par des
-infirmiers et infirmières exerçant de façon professionnellement indépendante et autorisés à
-pratiquer dans le canton de Vaud
+Annexe I – Montants, par heure, couvrant dès le 1er janvier 2024 le financement résiduel pour les soins délivrés par
+des infirmiers et infirmières exerçant de façon professionnellement indépendante et autorisé-e-s à pratiquer dans le
+Canton de Vaud
 
 Annexe II
 
-Annexe II – Montants, par heure, couvrant le financement résiduel pour les soins délivrés par des
-organisations de soins à domicile privées autorisées à exercer dans le canton de Vaud
+Annexe II – Montants, par heure, couvrant dès le 1er janvier 2024 le financement résiduel pour les soins délivrés par
+des organisations de soins à domicile privées autorisées à exercer dans le Canton de Vaud
 
-*Sont des Osàd de type 1, les organisations de soins à domicile qui dispensent leurs prestations sur une aire
-géographique délimitée par au moins l’entier d’un réseau de soins.
-**Sont des Osàd de type 2, les organisations de soins à domicile qui n’entrent pas dans la catégorie des Osàd de
-type 1.
-***Cette contribution est destinée aux Osàd de type 1 et 2, au bénéfice d’une autorisation d’exploiter dans le
-canton de Vaud, produisant la preuve de l’application correcte de la grille salariale de la CCT San pour le
-personnel concerné.
+Prestations "SPITEX" fournies par des Organisations de soins à domicile de Type I (*)
+
+Type OPAS
+
+Evaluation et conseil (art. 7 al. 2 let. a, art 7
+al. 2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b
+OPAS)
+Soins de base (art. 7 al. 2 let. c OPAS)
+
+Coût total des soins
+(CHF)
+
+Part assurance
+obligatoire des
+soins (AOS) selon
+art. 7a al. 1 let. a
+(CHF)
+
+Part Etat selon art.
+25a al. 5 LAMal
+(CHF)
+
+127.38
+
+76.90
+
+50.48
+
+103.99
+
+63.00
+
+40.99
+
+81.17
+
+52.60
+
+28.57
+
+*Prestations SPITEX (avec déplacements entre chaque client) par des Osàd de type I qui déploient leurs activités dans une
+ou plusieurs régions et dont le personnel se déplace au domicile de clients.
+
+Prestations "SPITIN" fournies par des Organisations de soins à domicile de Type I (**)
+
+Type OPAS
+
+Evaluation et conseil (art. 7 al. 2 let. a, art 7
+al. 2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b
+OPAS)
+Soins de base (art. 7 al. 2 let. c OPAS)
+
+Coût total des soins
+(CHF)
+
+Part assurance
+obligatoire des
+soins (AOS) selon
+art. 7a al. 1 let. a
+(CHF)
+
+Part Etat selon art.
+25a al. 5 LAMal
+(CHF)
+
+96.85
+
+76.90
+
+19.95
+
+82.45
+
+63.00
+
+19.45
+
+65.94
+
+52.60
+
+13.34
+
+**Prestations SPITIN (sans déplacement entre chaque client) par des Osàd de type I qui déploient leurs activités dans une
+ou plusieurs régions et dont le personnel se déplace au domicile de clients situés dans un groupement de logements sur un
+même site1. Si la planification implique que toutes les prestations ne se succèdent pas dans un groupement de logements
+sur un même site, l’Osàd peut revendiquer, preuves à l’appui, s’agissant des clients pour lesquels un déplacement est
+effectué, un financement pour des prestations SPITEX fournies par des Osàd de type I.
+1Par groupement de logements sur un même site, l’on entend notamment un Home non médicalisé (HNM), un site de
+logements LADA ou de logements protégés non conventionnés.
+
+Prestations "SPITIN" fournies par des Organisations de soins à domicile de Type II (***)
+
+Type OPAS
+
+Evaluation et conseil (art. 7 al. 2 let. a, art 7
+al. 2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b
+OPAS)
+Soins de base (art. 7 al. 2 let. c OPAS)
+
+Coût total des soins
+(CHF)
+
+Part assurance
+obligatoire des
+soins (AOS) selon
+art. 7a al. 1 let. a
+(CHF)
+
+Part Etat selon art.
+25a al. 5 LAMal
+(CHF)
+
+86.92
+
+76.90
+
+10.02
+
+73.99
+
+63.00
+
+10.99
+
+59.18
+
+52.60
+
+6.58
+
+*** Prestations SPITIN (sans déplacement entre chaque client) par des Osàd de type II qui dépendent juridiquement et
+structurellement d’une institution de soins au bénéfice d’une autorisation d’exploiter en tant qu’EMS, hôpital ou EPSM et qui
+déploient également des activités dans des appartements regroupés, ou dans un foyer de jour ou de nuit, situés à proximité
+de son site stationnaire.
+
+Prestations "SPITEX" fournies par des Organisations de soins à domicile extracantonales de Type I (****)
+
+Type OPAS
+
+Evaluation et conseil (art. 7 al. 2 let. a, art 7
+al. 2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b
+OPAS)
+Soins de base (art. 7 al. 2 let. c OPAS)
+
+Coût total des soins
+(CHF)
+
+Part assurance
+obligatoire des
+soins (AOS) selon
+art. 7a al. 1 let. a
+(CHF)
+
+Part Etat selon art.
+25a al. 5 LAMal
+(CHF)
+
+115.36
+
+76.90
+
+38.46
+
+94.09
+
+63.00
+
+31.09
+
+73.41
+
+52.60
+
+20.81
+
+**** Prestations SPITEX (avec déplacements entre chaque client) par des Osàd de type I extracantonales autorisées à
+exercer dans le Canton de Vaud au sens de l’art. 4 al. 1 let. c. ROSAD, d’une part, de même que les Osàd de type I
+extracantonales que le Canton de Vaud autorise à exercer conformément à la loi fédérale sur le marché intérieur (LMI) et qui
+ne remplissent pas du fait de leur siège hors du Canton de Vaud toutes les conditions d’exploitation figurant dans le ROSAD,
+notamment dans la CCTSan, d’autre part. Par contre, les Osàd de type I extracantonales autorisées à exercer dans le
+Canton de Vaud et qui remplissent également, malgré leur siège hors du Canton de Vaud, toutes les conditions
+d’exploitation figurant dans le ROSAD, notamment dans la CCTSan, peuvent revendiquer, preuves à l’appui, un financement
+pour des prestations SPITEX fournies par des Osàd de type I.
+
+Annexe III
+
+Annexe III – Montants supplémentaires, par heure, du financement rétroactif pour l’année 2023.
+
+OSAD Type II
+
+(CHF)
+
+(CHF)
+
+1.53
+
+1.12
+
+1.45
+
+1.26
+
+0.92
+
+1.19
+
+1.06
+
+0.74
+
+0.93
+
+Rétroactif 2023
+
+Evaluation et conseil (art. 7 al. 2 let. a, art 7
+al. 2bis OPAS)
+Examens et traitements (art. 7 al. 2 let. b
+OPAS)
+Soins de base (art. 7 al. 2 let. c OPAS)
+
+Infirmiers et
+infirmières
+indépendant-e-s
+(CHF)
+
+OSAD Type I
