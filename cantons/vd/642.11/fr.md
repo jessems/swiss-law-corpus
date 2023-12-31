@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/233160/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2023 jusqu'au 31.12.2023 (Actuelle)
-Document généré le : 29.12.2023
+Entrée en vigueur dès le 01.01.2024 jusqu'au 31.12.2024 (Actuelle)
+Document généré le : 12.03.2024
 
 LOI
 sur les impôts directs cantonaux
@@ -1620,7 +1620,7 @@ avoir obtenu au moins 3% des voix lors des dernières élections au parlement d'
 
 k.
 
-un montant de 10'100 francs au maximum pour chaque enfant dont la garde est assurée par un tiers,
+un montant de 15'000 francs au maximum pour chaque enfant dont la garde est assurée par un tiers,
 si l'enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien
 et si les frais de garde, documentés, ont un lien de causalité direct avec l'activité lucrative, la
 formation ou l'incapacité de gain du contribuable.
@@ -5086,13 +5086,22 @@ Offre de preuves
 
 Art. 163
 
-Notification 16
+Notification 16, 44
 
-1 Les décisions sont notifiées selon les dispositions de la loi sur la procédure administrative [D] .
+1 Les décisions et les prononcés sont notifiés au contribuable par écrit et doivent indiquer les voies de
+
+droit.
+
+1bis Les décisions et les prononcés sont notifiés en règle générale par voie postale.
+1ter L'autorité fiscale peut notifier ses décisions de taxation de l'impôt sur le revenu et la fortune (art.
+
+181) par voie électronique au contribuable avec l'accord de ce dernier. Le Conseil d'Etat édicte les
+dispositions d'application réglant les conditions de la notification par voie électronique, notamment le
+format de la décision, les modalités de la transmission et le moment auquel la décision est réputée
+notifiée.
 2 Lorsque le contribuable n'a ni domicile connu, ni représentant en Suisse, les décisions et prononcés
 
 peuvent lui être notifiés valablement par publication dans la « Feuille des avis officiels ».
-[D] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 164
 
@@ -5116,23 +5125,26 @@ Art. 166
 
 Délais
 
-Principes 16
+Principes 16, 44
 
-1 Les principes relatifs aux délais, à leur computation et à leur prolongation sont régis par la loi sur la
+1 Exception faite de l'article 20, alinéa 1bis de la loi sur la procédure administrative, les principes relatifs
 
-procédure administrative [D] .
-2…
-3…
-
-[D] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-16
-39
+aux délais, à leur computation et à leur prolongation sont régis par la loi sur la procédure
+administrative.
 
 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
+39 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+16
+44
 
 72
+
+1bis En cas de communication par voie électronique, le moment déterminant pour l'observation du délai
+
+résulte de l'article 163, alinéa 1ter de la présente loi.
+2…
+3…
 
 Art. 167
 
@@ -5201,10 +5213,6 @@ d.
 lorsqu'une poursuite pénale est introduite ensuite d'une soustraction d'impôt consommée ou d'un
 délit fiscal.
 
-4 La prescription du droit de procéder à la taxation est acquise dans tous les cas quinze ans après la fin
-
-de la période fiscale.
-
 16
 1
 
@@ -5212,6 +5220,10 @@ Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
 Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
 
 73
+
+4 La prescription du droit de procéder à la taxation est acquise dans tous les cas quinze ans après la fin
+
+de la période fiscale.
 
 Titre III
 
@@ -5273,10 +5285,6 @@ autre support.
 fin de l'assujettissement aux personnes physiques inscrites au rôle des contribuables. L'article 8,
 alinéas 3 et 6 est réservé. Les personnes qui n'en ont pas reçu doivent en demander à l'autorité fiscale
 dans un délai raisonnable.
-4 Les formules de déclaration des personnes morales sont remises après la clôture de l'exercice
-
-commercial. Les personnes morales qui n'en ont pas reçu doivent en demander à l'autorité fiscale dans
-un délai raisonnable.
 
 1
 21
@@ -5285,6 +5293,11 @@ Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
 
 74
+
+4 Les formules de déclaration des personnes morales sont remises après la clôture de l'exercice
+
+commercial. Les personnes morales qui n'en ont pas reçu doivent en demander à l'autorité fiscale dans
+un délai raisonnable.
 
 Art. 174
 
@@ -5338,25 +5351,23 @@ concernant la période fiscale.
 envoyer les pièces prévues aux alinéas 1 et 2 par voie électronique ou par courrier à l'adresse indiquée.
 [W] Code des obligations du 30 mars 1911, RS 220
 
-Art. 176
-
-Collaboration ultérieure 29, 31
-
-1 Le contribuable doit faire tout ce qui est nécessaire pour assurer une taxation complète et exacte.
-
 Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
 Modifié par la loi du 08.11.2011 entrée en vigueur le 01.01.2012
 34 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
 36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
 40 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
 31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-29 Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
 3
 
 24
 
 75
 
+Art. 176
+
+Collaboration ultérieure 29, 31
+
+1 Le contribuable doit faire tout ce qui est nécessaire pour assurer une taxation complète et exacte.
 2 Sur demande de l'autorité de taxation, il doit notamment fournir des renseignements oraux ou écrits,
 
 présenter ses livres comptables, les pièces justificatives et autres attestations ainsi que les pièces
@@ -5414,6 +5425,14 @@ prestations réciproques.
 
 peut les exiger directement du tiers. Le secret professionnel protégé légalement est réservé.
 
+Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+39 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+29
+31
+
+76
+
 Section IV
 Art. 178
 
@@ -5424,12 +5443,6 @@ Renseignements de tiers
 
 autorités fiscales des renseignements sur leurs rapports de droit avec le contribuable, notamment sur
 sa part, ses droits et ses revenus.
-
-39
-
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-
-76
 
 Section V
 Art. 179
@@ -5491,6 +5504,15 @@ certificat de salaire (al. 1, let. d) doit être adressé au contribuable.
 doivent remettre aux autorités fiscales, pour chaque période fiscale, une attestation portant sur tous
 les éléments déterminants pour l'imposition de ces immeubles et de leur rendement.
 
+Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+Modifié par la loi du 08.11.2011 entrée en vigueur le 01.01.2012
+26 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
+40 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+12
+24
+
+77
+
 Chapitre III
 Art. 180
 
@@ -5502,15 +5524,6 @@ Exécution
 
 nécessaires.
 
-Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 08.11.2011 entrée en vigueur le 01.01.2012
-26 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
-40 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-12
-24
-
-77
-
 2 Elle effectue la taxation d'office sur la base d'une appréciation consciencieuse si, malgré sommation,
 
 le contribuable n'a pas satisfait à ses obligations de procédure ou que les éléments imposables ne
@@ -5520,12 +5533,12 @@ contribuable.
 
 Art. 181
 
-Notification 1
+Notification 1, 44
 
-1 Les décisions de taxation sont notifiées par écrit au contribuable. Elles indiquent les éléments
+1 Les décisions de taxation sont notifiées par écrit au contribuable ; l'article 163 est réservé. Elles
 
-imposables (revenu et fortune imposables, bénéfice net et capital propre imposables), le taux et le
-montant de l'impôt.
+indiquent les éléments imposables (revenu et fortune imposables, bénéfice net et capital propre
+imposables), le taux et le montant de l'impôt.
 2 Lorsque la taxation s'écarte de la déclaration, la décision en indique brièvement les motifs.
 
 Art. 182
@@ -5565,6 +5578,17 @@ conditions fixées par le Conseil d'Etat [AE] .
 
 assujettis aux impôts directs cantonaux (BLV 642.11.9.4)
 
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
+3
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+26 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
+1
+
+44
+
+78
+
 Chapitre V
 Art. 185
 
@@ -5576,14 +5600,6 @@ Principe 16
 
 des décisions fixant le for fiscal et celles relatives à la récusation. Ce droit appartient également à
 toute personne qui conteste être contribuable.
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-26 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
-16 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-1
-3
-
-78
 
 Art. 186
 
@@ -5621,7 +5637,7 @@ l'Administration cantonale des impôts.
 
 Art. 188
 
-Examen par l'Administration cantonale des impôts 1, 16
+Examen par l'Administration cantonale des impôts 1, 16, 44
 
 1 L'Administration cantonale des impôts élucide les faits. Elle convoque le contribuable si elle le juge
 
@@ -5637,24 +5653,26 @@ impôts rend une décision motivée sur la réclamation.
 arrêter des propositions de règlement au sens de l'alinéa premier, si la détermination des éléments
 imposables a été motivée au niveau des Offices d'impôt de district ou de l'Office d'impôt des personnes
 morales.
+
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+14 Modifié par le décret du 06.05.2008 entré en vigueur le 01.01.2009
+1
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+44 Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
+16
+11
+
+79
+
 4 La procédure de réclamation est gratuite. Toutefois, l'article 172, alinéa 2 dernière phrase, est
 
 applicable par analogie.
 5…
 
-6 Pour le surplus, la loi sur la procédure administrative [D] est applicable.
+6 Pour le surplus, la loi sur la procédure administrative est applicable à l'exception des articles 17, 27a
 
-[D] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-Modifié par le décret du 06.05.2008 entré en vigueur le 01.01.2009
-1
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-16 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-11
-14
-
-79
+et 44a.
 
 Chapitre VI
 Art. 189
@@ -5707,6 +5725,12 @@ l'assujettissement.
 
 décision.
 
+39
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+
+80
+
 Art. 192
 
 Paiement complémentaire et restitution d'impôt 39
@@ -5718,12 +5742,6 @@ de se retourner contre le contribuable est réservé.
 2 Lorsque le débiteur de la prestation imposable a opéré une retenue d'impôt trop élevée, il doit restituer
 
 la différence au contribuable.
-
-39
-
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-
-80
 
 3 Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n'en a effectué
 
@@ -5787,6 +5805,12 @@ b.
 pour les personnes au sens de l'alinéa 1, lettre b : le canton dans lequel le contribuable exerçait son
 activité à la fin de la période fiscale ou de l'assujettissement ;
 
+39
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+
+81
+
 c.
 
 pour les travailleurs au sens de l'alinéa 2 : le canton dans lequel le contribuable séjournait à la
@@ -5794,22 +5818,12 @@ semaine à la fin de la période fiscale ou de l'assujettissement.
 
 Art. 195
 
-Voies de droit 13
+Voies de droit 13, 44
 
-1 Les décisions concernant l'existence et l'étendue de l'assujettissement (art. 191) sont assimilées à
+1 Les décisions concernant l'existence et l'étendue de l'assujettissement (art. 191) et les décisions de
 
-des décisions de taxation.
-39
-13
-
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-
-81
-
-2 Ces décisions et les décisions de perception peuvent faire l'objet d'une réclamation. Les
-
-articles 185 à 188 sont applicables.
+perception peuvent faire l'objet d'une réclamation. Les articles 185 à 188 sont applicables.
+2 ...
 
 Art. 196
 
@@ -5849,6 +5863,17 @@ impôts une déclaration sur la formule établie par le Département des finance
 justifications requises.
 2 Les dispositions relatives à la procédure de taxation ordinaire sont applicables par analogie.
 
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
+29 Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
+3
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
+13
+44
+
+82
+
 Titre VI
 Art. 199
 
@@ -5858,18 +5883,6 @@ Principe 11, 16
 1 Le recours au Tribunal cantonal s'exerce conformément à la loi sur la procédure administrative [D] .
 
 [D] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
-3
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
-11 Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-16 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-13
-29
-
-82
 
 Art. 200
 
@@ -5933,6 +5946,14 @@ Procédure et décision
 
 décision ou ce prononcé.
 
+11
+16
+
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+
+83
+
 2 Lorsque l'autorité admet la révision, elle annule sa décision ou le prononcé antérieur et statue à
 
 nouveau.
@@ -5944,14 +5965,6 @@ attaqués par les mêmes voies de droit que la décision ou le prononcé antéri
 4 Au surplus, les dispositions relatives à la procédure suivie lors de la décision ou du prononcé
 
 antérieur sont applicables.
-
-16
-11
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-
-83
 
 Chapitre II
 Art. 206
@@ -6004,6 +6017,12 @@ entraîne également l'ouverture de la procédure de rappel d'impôt.
 
 il se rapporte.
 
+18
+
+Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+
+84
+
 Art. 209
 
 Procédure 18
@@ -6016,12 +6035,6 @@ avisé qu'une procédure pénale pour soustraction d'impôt pourra ultérieureme
 2 Lorsqu'au décès du contribuable, la procédure n'est pas encore introduite ou qu'elle n'est pas
 
 terminée, elle peut être ouverte ou continuée contre les héritiers.
-
-18
-
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-
-84
 
 3 Au surplus, les dispositions concernant les principes généraux de procédure, les procédures de
 
@@ -6076,6 +6089,12 @@ Obligation de procéder à un inventaire
 
 laissé de fortune.
 
+18
+
+Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+
+85
+
 Chapitre II
 Art. 211
 
@@ -6088,12 +6107,6 @@ Objet de l'inventaire
 et celle des enfants mineurs sous son autorité parentale, estimées au jour du décès.
 
 2 Les faits revêtant de l'importance pour la taxation sont établis et mentionnés dans l'inventaire.
-
-18
-
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-
-85
 
 Chapitre III
 Art. 212
@@ -6153,13 +6166,14 @@ demande, à l'intention de l'autorité compétente, tous les renseignements écr
 2 Si des motifs sérieux s'opposent à ce que le tiers remplisse l'obligation de renseigner celui-ci, le tiers
 
 peut fournir directement à l'autorité compétente les renseignements demandés.
-3 Au surplus, les articles 177 et 178 s'appliquent par analogie.
 
 4
 
 Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
 
 86
+
+3 Au surplus, les articles 177 et 178 s'appliquent par analogie.
 
 Chapitre IV
 Art. 215
@@ -7743,7 +7757,7 @@ fiscale 2030.
 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
 33 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-43 Modifié par la loi du 03.10.2023, entrée en vigueur pas fixée
+43 Modifié par la loi du 03.10.2023 entrée en vigueur le 01.01.2025
 31
 36
 
