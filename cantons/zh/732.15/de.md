@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.15"
 title: "Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für Endverbraucher und Produzenten"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/732.15-119.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/732.15-124.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23379"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -260,7 +260,12 @@ Rechnungsstellung und Zahlung
 Allgemein
 
 - 17.1 [^1] Diese Bestimmungen regeln die Einspeisung von elektrischer Energie in das Netz der EKZ aus Energieerzeugungsanlagen (EEA) von unabhängigen Produzenten sowie deren Vergütung und Verrechnung. Die EKZ übernehmen die durch unabhängige Produzenten erzeugte erneuerbare und nicht erneuerbare Energie nach Tarifen und/oder speziellen Vereinbarungen. Für erneuerbare Energie gelten die Vorgaben aus dem Energiegesetz[^8] und der Energieverordnung[^20]. Grundsätzlich gelten für den Anschluss und den Betrieb von Rücklieferanlagen die anerkannten Regeln der Technik und die Werkvorschriften inkl. spezieller Bestimmungen der EKZ (siehe www.ekz.ch).
-- 17.2 Die nachstehenden Bestimmungen bilden zusammen mit den auf die Gesetzgebung gestützten Verordnungen und den jeweils gültigen Tarifen der Elektrizitätswerke des Kantons Zürich EKZ ( LS 732.151 ) die Grundlage des Rechtsverhältnisses zwischen den EKZ und dem Produzenten. Als Produzent gilt der Anlageneigentümer der EEA. Art. 1831 Anschluss und Betrieb von EEA
+- 17.2 Die nachstehenden Bestimmungen bilden zusammen mit den auf die Gesetzgebung gestützten Verordnungen und den jeweils gültigen Tarifen der Elektrizitätswerke des Kantons Zürich EKZ ( LS 732.151 ) die Grundlage des Rechtsverhältnisses zwischen den EKZ und dem Produzenten. Als Produzent gilt der Anlageneigentümer der EEA.
+
+###### Art. 18[^1]
+
+Anschluss und Betrieb von EEA
+
 - 18.1 Der Anschluss und Betrieb von EEA unterliegt den folgenden Regelungen, verfügbar auf der EKZ-Homepage ( www.ekz.ch):
 - a. Die Bedingungen genannt im Art. 7.9.
 - b. Die technischen Bedingungen für den Parallelbetrieb von Energieerzeugungsanlagen (EEA) mit dem Stromversorgungsnetz der EKZ.
@@ -284,7 +289,7 @@ Vergütung
 
 - 22.1 [^1] Die Rücklieferungen von elektrischer Energie in das Netz der EKZ werden zu den jeweils anwendbaren Vergütungssätzen (gemäss Produktblatt oder Vertrag) und Bestimmungen für Neuanlagen, die nach dem 1. Januar 2006 in Betrieb genommen wurden, entschädigt.
 - 22.2 Die Entschädigung des ökologischen Mehrwerts aus Anlagen mit erneuerbaren Energien in Form von Herkunftsnachweisen ist Bestandteil einer separaten Vereinbarung, sofern in den Tarifbestimmungen nichts Abweichendes geregelt ist.
-- 22.3 [^24] Für die Beendigung der Rücklieferung an die EKZ gelten, mit Ausnahme der Aufnahme einer EEA in das Einspeisevergütungssystem, die Bedingungen gemäss Produktblatt «Vergütung für Energie aus Rücklieferanlagen» (verfügbar unter www.ekz.ch). Über den Verkauf der elektrischen Energie an Dritte hat der Produzent die EKZ zusätzlich zur Beendigung der Rücklieferung nach Massgabe der erwähnten Bedingungen bis spätestens zehn Arbeitstage vor Lieferbeginn mittels E-Mail an produzenten@ekz.ch zu benachrichtigen. Ab dem Zeitpunkt der Abnahme der Energie durch Dritte entfallen die Vergütungen durch die EKZ vollständig. Eine Wiederaufnahme der Rücklieferung einer EEA an die EKZ ist zu jedem Quartalsbeginn mit einer Ankündigung mindestens zwei Monate vorher mittels E-Mail an produzenten@ekz.ch möglich.
+- 22.3 [^24] Für die Beendigung und die Wiederaufnahme der Rücklieferung an die EKZ gelten, mit Ausnahme der Aufnahme einer EEA in das Einspeisevergütungssystem, die Bedingungen gemäss Produktblatt «Vergütung für Energie aus Rücklieferanlagen» (verfügbar unter www.ekz.ch). Über den Verkauf der elektrischen Energie an Dritte hat der Produzent die EKZ zusätzlich zur Beendigung der Rücklieferung nach Massgabe der erwähnten Bedingungen bis spätestens zehn Arbeitstage vor Lieferbeginn per Mail an produzenten@ekz.ch zu benachrichtigen. Ab dem Zeitpunkt der Abnahme der Energie durch Dritte entfallen die Vergütungen durch die EKZ vollständig.
 - 22.4 EEA, die im Fördermodell Kostendeckende Einspeisevergütung (KEV) sind, verpflichten sich, bei einem Austritt aus dieser die EKZ termingerecht zu informieren.
 
 ###### Art. 23[^25]
@@ -339,7 +344,7 @@ Art. 2617 Inkrafttreten
 [^21]: Aufgehoben durch B vom 11. Juni 2018 (OS 73, 318; ABl 2018-07-06). In Kraft seit 1. Januar 2019.
 [^22]: SR 734.0.
 [^23]: Eingefügt durch B vom 28. September 2015 (OS 70, 428; ABl 2015-10-16). In Kraft seit 1. Januar 2016.
-[^24]: Fassung gemäss B vom 3. Oktober 2022 (OS 77, 549; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
+[^24]: Fassung gemäss B vom 12. Dezember 2023 (OS 79, 43; ABl 2023-12-22). In Kraft seit 1. Januar 2024.
 [^25]: Fassung gemäss B vom 11. Juni 2018 (OS 73, 318; ABl 2018-07-06). In Kraft seit 1. Januar 2019.
 [^26]: LS 732.152.
 [^27]: Eingefügt durch B vom 1. September 2010 (OS 65, 971; ABl 2010, 2744). Berichtigung: OS 66, 59; ABl 2011, 65. In Kraft seit 1. Januar 2011.
@@ -349,3 +354,4 @@ Art. 2617 Inkrafttreten
 [^31]: Fassung gemäss B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft seit 1. Januar 2015.
 [^32]: Eingefügt durch B vom 4. Juli 2016 (OS 71, 447; ABl 2016-09-09). In Kraft seit 1. Januar 2017.
 [^33]: Eingefügt durch B vom 19. März 2018 (OS 73, 189; ABl 2018-05-04). In Kraft seit 1. Juni 2018.
+[^34]: Fassung gemäss B vom 3. Oktober 2022 (OS 77, 549; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
