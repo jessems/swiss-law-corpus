@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192724/rm"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245137/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar il cudesch da
 procedura penala svizzer (ORtLItCPP)
-dals 21-12-2010 (versiun dals 01-01-2021)
+dals 21-12-2010 (versiun dals 01-01-2024)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) sco er sin ils art. 7 al. 4, 11
 al. 2, 29 al. 2, 34 al. 1 lit. c e d, 34 al. 2, 37 al. 4 lit. a e 41 al. 2 da la lescha
-introductiva tar il cudesch da procedura penala svizzer 2)
+introductiva tar il cudesch da procedura penala svizzer2)
 relaschada da la regenza ils 21 da december 2010
 
 1. Organisaziun da la procura publica
@@ -129,14 +129,25 @@ publica a norma dal dretg federal.
 2
 
 Ella sto ademplir er las ulteriuras incumbensas tenor l'ordinaziun dal cussegl
-federal davart il register penal1).
+federal davart il register penal3).
+Art. 5a *
+Sistem automatic d'identificaziun da las improntas dal det
+1
+La Polizia chantunala (Servetsch per la tecnica criminala) è il post central (post
+d'annunzia central) en il senn da l'artitgel 22 alinea 3 da l'Ordinaziun davart
+l'elavuraziun da las datas biometricas dal servetsch d'identificaziun 4) per l'annunzia
+d'eveniments da stizzada.
+2
+Las autoritads che suttastattan a l'obligaziun d'annunzia, communitgeschan ils
+eveniments da stizzada al post d'annunzia central entaifer 20 dis suenter che
+l'eveniment ch'è decisiv per la stizzada ha gì lieu.
 
 2. Disposiziuns cumplementaras
 Art. 6
 Communicaziun da decisiuns penalas
 1
 A la procura publica ston vegnir communitgadas tut las decisiuns en chaussas
-penalas, nua che las disposiziuns dal cudesch da procedura penala 2) èn vegnidas
+penalas, nua che las disposiziuns dal cudesch da procedura penala 5) èn vegnidas
 applitgadas.
 2
 A l'uffizi per l'execuziun giudiziala ston vegnir communitgadas tut las decisiuns en
@@ -159,14 +170,28 @@ Art. 7
 Annunzia da proceduras penalas e da sentenzias a las autoritads
 1. en general
 1
-Mesiras extrapenalas en il senn da la lescha introductiva 3) èn en spezial:
+Mesiras extrapenalas en il senn da la lescha introductiva6) èn en spezial:
 a)
 la retratga u la refusa d'ina permissiun per pratitgar la professiun;
 b)
 la pronunzia d'in scumond da pratitgar la professiun;
 c)
 la retratga d'in attest da qualificaziun;
+3)
+4)
+5)
+6)
+
+CS 331
+CS 361.3
+CS 312.0
+art. 29 LItCPP, DG 350.100
+
+3
+
+350.110
 d)
+
 la terminaziun d'ina relaziun da lavur u d'ina activitad en uffizi d'onur pervia
 da violaziun d'obligaziuns professiunalas u pervia d'in cumportament
 chastiabel che pudess restrenscher la pratica da la professiun u l'activitad en
@@ -181,23 +206,10 @@ L'obligaziun d'annunzia premetta in connex objectiv tranter il cumportament
 chastiabel e la mesira extrapenala. La procura publica e l'autoritad da surveglianza
 respectiva sa cunvegnan davart ils fatgs correspundents sco er davart la furma e
 davart la dimensiun da l'annunzia.
-1)
-2)
-3)
-
-CS 331
-CS 312.0
-art. 29 LItCPP, DG 350.100
-
 3
-
-350.110
-3
-4
-
 L'annunzia vegn per regla fatga a l'autoritad da surveglianza respectiva.
+4
 Obligaziuns d'annunzia tenor la legislaziun speziala restan resalvadas.
-
 Art. 8
 2. champs d'applicaziun
 1
@@ -240,13 +252,17 @@ la legislaziun forestala.
 4
 La procura publica e l'autoritad da surveglianza respectiva sa cunvegnan davart las
 activitads e davart ils fatgs correspundents.
+
+4
+
+350.110
 Art. 9
 
 Expertas ed experts uffizials
 1. instituziuns
 1
 Sco expertas ed experts uffizials u nominads permanentamain en il senn da la
-procedura penala1) e da la legislaziun introductiva chantunala2) vegnan designads:
+procedura penala7) e da la legislaziun introductiva chantunala8) vegnan designads:
 a)
 sco institut da medischina legala: la partiziun per medischina legala da
 l'ospital chantunal dal Grischun;
@@ -255,16 +271,6 @@ psichiatrics dal Grischun, psichiatria d'uffants e da giuvenils;
 c)
 sco instituziun per la protecziun d'uffants: la gruppa per la protecziun d'uffants
 da l'ospital chantunal dal Grischun.
-
-1)
-2)
-
-4
-
-CS 312.0
-art. 34 LItCPP, DG 350.100
-
-350.110
 Art. 10
 2. secturs spezials
 1
@@ -315,7 +321,15 @@ d'instrucziun cunter la violenza che vegnan ordinads da la procura publica e da 
 dretgiras.
 2
 Per questa prestaziun pretenda el ina taxa da 50 fin 500 francs.
+7)
+8)
 
+CS 312.0
+art. 34 LItCPP, DG 350.100
+
+5
+
+350.110
 3. Taxas per proceduras davant autoritads administrativas e
 davant la procura publica
 Art. 11
@@ -332,12 +346,7 @@ b)
 inquisiziun e decisiun en la procedura da mandat penal en cas da
 surpassaments
 fr. 100.– fin 1000.–
-
-5
-
-350.110
 c)
-
 inquisiziun e decisiun en autras proceduras da mandat penal
 fr. 100.– fin
 2000.–
@@ -348,7 +357,7 @@ e)
 relasch da decisiuns posteriuras ed autonomas
 fr. 50.– fin 2000.–
 2
-En proceduras penalas tenor la procedura penala per giuvenils 1) sto il rom da taxas
+En proceduras penalas tenor la procedura penala per giuvenils 9) sto il rom da taxas
 vegnir reducì per la mesadad.
 3
 En proceduras penalas d'ina dimensiun extraordinaria, d'ina difficultad speziala u
@@ -356,7 +365,7 @@ cun pliras persunas inculpadas pon las taxas maximalas vegnir augmentadas
 correspundentamain.
 4
 Ordaifer la procedura penala sa drizzan las taxas da la procura publica tenor las
-disposiziuns che valan per la procedura administrativa 2).
+disposiziuns che valan per la procedura administrativa10).
 Art. 12
 2. autoritads administrativas
 1
@@ -364,7 +373,7 @@ La taxa per cuvrir ils custs da proceduras penalas davant autoritads administrat
 sa cumpona d'ina taxa dal stadi e da las taxas d'emissiun e da communicaziun.
 2
 Las tariffas da taxas sa drizzan tenor las disposiziuns che valan per la procedura
-administrativa3).
+administrativa11).
 Art. 13
 Indemnisaziun da perditgas
 1
@@ -374,8 +383,23 @@ indemnisadas cun 30 francs per ura.
 Sche la perditga fa valair ina perdita da gudogn pli gronda, sto ella cumprovar quai.
 L'indemnisaziun importa maximalmain 500 francs per di.
 3
-Spesas tenor il dretg chantunal da persunal4) vegnan pajadas sin dumonda.
+Spesas tenor il dretg chantunal da persunal12) vegnan pajadas sin dumonda.
 
+9)
+
+CS 312.1
+art. 72 LGA, DG 370.100, ed ordinaziun davart ils custs en proceduras administrativas, DG
+370.120
+11)
+ordinaziun davart ils custs en proceduras administrativas, DG 370.120, u regulaziun tenor la
+legislaziun speziala
+12)
+art. 26 ss. OP, DG 170.410
+10)
+
+6
+
+350.110
 4. Contabilitad
 Art. 14
 Procura publica
@@ -387,23 +411,6 @@ Prestaziuns da garanzia e confiscaziuns che han l'intent da cuvrir ils custs sto
 vegnir assegnadas immediatamain a l'administraziun da finanzas. Suenter che las
 inquisiziuns èn terminadas, communitgescha la procura publica a l'administraziun da
 finanzas l'ulteriura utilisaziun.
-1)
-2)
-
-3)
-
-4)
-
-6
-
-CS 312.1
-art. 72 LGA, DG 370.100, ed ordinaziun davart ils custs en proceduras administrativas, DG
-370.120
-ordinaziun davart ils custs en proceduras administrativas, DG 370.120, u regulaziun tenor la
-legislaziun speziala
-art. 26 ss. OP, DG 170.410
-
-350.110
 Art. 15
 Dretgiras regiunalas *
 1
@@ -432,46 +439,38 @@ Aboliziun da relaschs
 Cun l'entrada en vigur da questa ordinaziun vegnan abolids ils suandants relaschs:
 a)
 ordinaziun davart l'organisaziun e la gestiun da la procura publica dals 16 da
-december 19741);
+december 197413);
 b)
 ordinaziun davart l'incassament da multas disciplinaras sin il lieu dals 11 da
-november 19742);
+november 197414);
 c)
 ordinaziun davart las taxas e l'indemnisaziun da las persunas che
 coopereschan en la procedura penala sco er davart la contabilitad dals 16 da
-december 19743);
-d)
-ordinaziun davart la communicaziun en scrit da decisiuns penalas dals 24 da
-favrer 19754).
-2
-Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
-ordinaziun, vegnan applitgadas las disposiziuns correspundentas dal cudesch da
-procedura penala svizzer5) respectivamain da la procedura penala per giuvenils 6) e da
-la legislaziun introductiva chantunala respectiva 7).
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+december 197415);
+13)
 
 CUL 1974, 682
 CUL 1974, 628
+15)
 CUL 1974, 687
-CUL 1975, 723
-CS 312.0
-CS 312.1
-DG 350.100
+14)
 
 7
 
 350.110
+d)
+
+ordinaziun davart la communicaziun en scrit da decisiuns penalas dals 24 da
+favrer 197516).
+2
+Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
+ordinaziun, vegnan applitgadas las disposiziuns correspundentas dal cudesch da
+procedura penala svizzer17) respectivamain da la procedura penala per giuvenils 18) e
+da la legislaziun introductiva chantunala respectiva19).
 Art. 17
 Midada dal dretg vertent
 1
-La midada d'ordinaziuns da la regenza vegn reglada en l'agiunta 8).
+La midada d'ordinaziuns da la regenza vegn reglada en l'agiunta20).
 Art. 18
 Cumpetenza da las autoritads penalas administrativas
 1
@@ -482,11 +481,19 @@ Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. da schaner 2011.
 
-8)
+16)
+
+CUL 1975, 723
+CS 312.0
+18)
+CS 312.1
+19)
+DG 350.100
+20)
+L'agiunta n'è betg cuntegnida en il DG, vesair FUC 2010, p. 4814 ss.
+17)
 
 8
-
-L'agiunta n'è betg cuntegnida en il DG, vesair FUC 2010, p. 4814 ss.
 
 350.110
 
@@ -505,6 +512,7 @@ Conclus
 12-11-2019
 12-11-2019
 15-12-2020
+19-12-2023
 
 Entrada en vigur
 01-01-2011
@@ -520,6 +528,7 @@ Entrada en vigur
 01-01-2020
 01-01-2020
 01-01-2021
+01-01-2024
 
 Element
 relasch
@@ -535,6 +544,7 @@ Art. 1 al. 1, d)
 Art. 9 al. 1, b)
 Art. 10a
 Art. 6 al. 5
+Art. 5a
 
 Modificaziun
 emprima versiun
@@ -550,6 +560,7 @@ midada
 midada
 integraziun
 midada
+integraziun
 
 Publicaziun en la CUL
 2015-019
@@ -563,6 +574,7 @@ Publicaziun en la CUL
 2019-025
 2019-025
 2020-063
+2023-040
 
 9
 
@@ -573,6 +585,7 @@ Element
 relasch
 Art. 1 al. 1, d)
 Art. 2 al. 2
+Art. 5a
 Art. 6 al. 5
 Art. 6 al. 5
 Art. 6 al. 6
@@ -590,6 +603,7 @@ Conclus
 21-12-2010
 12-11-2019
 26-11-2013
+19-12-2023
 20-09-2016
 15-12-2020
 18-12-2018
@@ -605,6 +619,7 @@ Entrada en vigur
 01-01-2011
 01-01-2020
 01-01-2014
+01-01-2024
 01-10-2016
 01-01-2021
 01-01-2019
@@ -621,6 +636,7 @@ emprima versiun
 midada
 midada
 integraziun
+integraziun
 midada
 integraziun
 midada
@@ -633,6 +649,7 @@ midada
 
 Publicaziun en la CUL
 2019-025
+2023-040
 2016-021
 2020-063
 2018-024
