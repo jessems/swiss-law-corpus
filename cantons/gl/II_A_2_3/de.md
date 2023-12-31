@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/2/3"
 title: "Landratsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211687/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7042"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II A/2/3
 Landratsverordnung *
 (LRV)
-Vom 13. April 1994 (Stand 1. Januar 2022)
+Vom 13. April 1994 (Stand 1. Januar 2024)
 
 Der Landrat des Kantons Glarus,
 gestützt auf Artikel 86 Absatz 1 der Kantonsverfassung (KV)1)
@@ -114,7 +114,7 @@ Art. 7
 
 Fristen
 
-Die Einberufung mit Traktandenliste und Beratungsunterlagen hat spätestens zehn Tage vor der Sitzung zu erfolgen. Sie ist im Amtsblatt zu veröf fentlichen.
+Die Einberufung mit Traktandenliste und Beratungsunterlagen hat spätestens zehn Tage vor der Sitzung zu erfolgen. Sie ist im Amtsblatt zu veröffentlichen.
 2
 In dringlichen Fällen kann die Einberufung und die Zustellung der Unterlagen bis spätestens fünf Tage vor der Sitzung erfolgen. Die Öffentlichkeit ist
 angemessen zu informieren. *
@@ -186,7 +186,7 @@ Die Sitzungen des Landrates sind öffentlich.
 II A/2/3
 Wenn es im Interesse der öffentlichen Ordnung und Sicherheit als geboten
 erscheint oder wenn schützenswerte private Interessen es rechtfertigen,
-kann der Präsident, jedes Ratsmitglied oder der Regierungsrat geheime Be ratung beantragen. Über einen solchen Antrag wird unter Ausschluss der Öffentlichkeit geheim abgestimmt. Zum Beschluss sind die Stimmen von zwei
+kann der Präsident, jedes Ratsmitglied oder der Regierungsrat geheime Beratung beantragen. Über einen solchen Antrag wird unter Ausschluss der Öffentlichkeit geheim abgestimmt. Zum Beschluss sind die Stimmen von zwei
 Dritteln der anwesenden Mitglieder notwendig.
 3
 Bei geheimen Verhandlungen ist jedermann verpflichtet, über die Verhandlungen Stillschweigen zu bewahren.
@@ -326,7 +326,7 @@ Art. 20
 
 Wahl und Amtsdauer
 
-Der Landrat wählt in geheimer Wahl alljährlich aus seiner Mitte den Präsi denten und Vizepräsidenten.
+Der Landrat wählt in geheimer Wahl alljährlich aus seiner Mitte den Präsidenten und Vizepräsidenten.
 2
 Die Amtsdauer des Präsidenten und Vizepräsidenten beträgt ein Jahr. Der
 Präsident ist in der folgenden Amtsdauer weder als Präsident noch als Vizepräsident, der Vizepräsident nicht wieder als solcher wählbar.
@@ -362,8 +362,7 @@ bilden das Büro. Jede Fraktion stellt mindestens einen Vertreter.
 Der Landrat wählt alljährlich aus seiner Mitte die Fraktionsvertreter. Die
 erstmalige Wahl ins Büro erfolgt geheim. Im Übrigen werden die Fraktionsvertreter offen gewählt, es sei denn, der Landrat beschliesse geheime Wahl.
 3
-Als Stimmenzähler amtieren diejenigen vier Fraktionsvertreter, die dem
-Büro am längsten angehören. Ihre Reihenfolge bestimmt sich ebenfalls nach
+Als Stimmenzähler amtieren diejenigen vier Fraktionsvertreter, die dem Büro am längsten angehören. Ihre Reihenfolge bestimmt sich ebenfalls nach
 der Amtsdauer. Bei gleicher Amtsdauer entscheidet die Reihenfolge der
 Wahl.
 4
@@ -430,7 +429,7 @@ die Berichtigung von durch den Landrat verabschiedeten Erlasstexten bei offensic
 q. *
 die Bedienung der elektronischen Abstimmungsanlage;
 r. *
-die Prüfung und Weiterleitung eines Auskunftsbegehrens nach Artikel 23 Absatz 3 des Kantonalbankgesetzes1) an die Kantonalbank
+die Prüfung und Weiterleitung eines Auskunftsbegehrens nach Artikel 23 Absatz 3 des Kantonalbankgesetzes2) an die Kantonalbank
 oder ihre Revisionsstelle.
 1a
 Es kann Beschlüsse auf dem Zirkularweg fassen. *
@@ -440,7 +439,7 @@ Es kann von Regierungsrat und Kommissionen das Ausarbeiten von Mitberichten, zus
 Es wird in seiner Tätigkeit durch die Finanzkontrolle unterstützt. *
 1
 
-1)
+2)
 
 GS IX B/31/1
 
@@ -489,7 +488,7 @@ Die Kommissionen dienen dem Landrat zur Vorbereitung seiner Beratungsgegenständ
 Sie haben das Recht, Motionen und Postulate in ihrem Zuständigkeitsbereich einzureichen. Dazu ist eine Mehrheit von zwei Dritteln der anwesenden
 Kommissionsmitglieder erforderlich. *
 2
-Sie beraten die ihnen zugewiesenen Ratsgeschäfte, treffen die notwendi gen Abklärungen und erstatten dem Landrat Bericht und Antrag.
+Sie beraten die ihnen zugewiesenen Ratsgeschäfte, treffen die notwendigen Abklärungen und erstatten dem Landrat Bericht und Antrag.
 3
 Das zuständige Mitglied des Regierungsrates nimmt in der Regel mit beratender Stimme an den Sitzungen teil.
 4
@@ -524,7 +523,7 @@ Ein Ratsmitglied kann nicht mehr als einer Aufsichtskommission angehören; auch 
 
 Art. 27a * Vertretung
 Sofern die ordentlichen Mitglieder und das Ersatzmitglied verhindert sind,
-können sich die Verhinderten für einzelne Sitzungen durch ein anderes Rats mitglied aus ihrer Fraktion vertreten lassen.
+können sich die Verhinderten für einzelne Sitzungen durch ein anderes Ratsmitglied aus ihrer Fraktion vertreten lassen.
 2
 Die Verhinderten orientieren den Kommissionspräsidenten und übergeben
 dem betreffenden Ratsmitglied die Sitzungsunterlagen.
@@ -535,8 +534,7 @@ Art. 28
 Amtsdauer und Amtszeitbeschränkung
 
 Die Amtsdauer in den ständigen Kommissionen beträgt vier Jahre.
-Einer ständigen Kommission gemäss Artikel 37 kann ein Mitglied höchstens während zwölf Jahren angehören, wovon höchstens vier Jahre als Prä sident. Erfolgt der Amtsantritt während einer laufenden Legislatur, so ist
-eine einmalige Wiederwahl zum Präsidenten zulässig. Für die Amtszeitbeschränkung fällt die Ersatzmitgliedschaft ausser Betracht. *
+Einer ständigen Kommission gemäss Artikel 37 kann ein Mitglied höchstens während zwölf Jahren angehören, wovon höchstens vier Jahre als Präsident. Erfolgt der Amtsantritt während einer laufenden Legislatur, so ist eine einmalige Wiederwahl zum Präsidenten zulässig. Für die Amtszeitbeschränkung fällt die Ersatzmitgliedschaft ausser Betracht. *
 3
 Vorbehalten bleiben die Fälle, in denen der Präsident oder ein Mitglied der
 betreffenden Kommission von Amtes wegen angehört.
@@ -590,7 +588,7 @@ gestimmt hat.
 
 Art. 32 *
 
-……
+…
 
 Art. 33
 
@@ -633,7 +631,7 @@ sind, Aussagen zu machen.
 Die Sitzungsprotokolle und Unterlagen dürfen nur den Mitgliedern und
 Ersatzmitgliedern der betreffenden Kommission zugänglich gemacht werden. Vorbehalten bleiben die Vorschriften zum Informationsaustausch zwischen den Aufsichtskommissionen.
 3
-…… *
+…*
 4
 Über die Einsichtnahme in Sitzungsprotokolle und Unterlagen abgeschlossener Geschäfte zu wissenschaftlichen Zwecken entscheidet das Büro. *
 1
@@ -681,7 +679,7 @@ Energie und Umwelt.
 
 Art. 38 *
 
-……
+…
 
 11
 
@@ -689,7 +687,7 @@ II A/2/3
 2.4.3. Aufsichtskommissionen
 Art. 39 *
 
-……
+…
 
 Art. 40
 
@@ -702,7 +700,7 @@ b. *
 vom Regierungsrat oder der Verwaltungskommission der Gerichte
 gewählte kantonale Angestellte.
 2
-…… *
+…*
 1
 
 Art. 41
@@ -718,7 +716,7 @@ das Büro nach Anhörung der Kommissionspräsidenten.
 
 Art. 42 *
 
-……
+…
 
 Art. 43 *
 
@@ -764,7 +762,7 @@ Art. 44
 Finanzaufsichtskommission *
 
 Die Finanzaufsichtskommission überwacht den gesamten kantonalen
-Finanzhaushalt gemäss den Grundsätzen der Haushaltführung im Finanzhaushaltgesetz1).
+Finanzhaushalt gemäss den Grundsätzen der Haushaltführung im Finanzhaushaltgesetz3).
 2
 Sie berät insbesondere den Finanzplan, das Budget inkl. Steuerfuss und
 gestützt auf den Revisionsbericht die Jahresrechnung.
@@ -808,7 +806,7 @@ Soziales (Sozialhilfe, Kindes- und Erwachsenenschutzwesen) und
 Sozialversicherungen (Ausgleichskasse, BVG, UVG, IV-Stelle, Familienausgleichskasse).
 1
 
-1)
+3)
 
 GS VI A/1/2
 
@@ -942,12 +940,12 @@ Verfahren
 Die Untersuchungskommission bestimmt die für ihre Ermittlungen erforderlichen verfahrensmässigen und personellen Vorkehrungen.
 2
 Für die Ermittlung des Sachverhaltes und die Beweiserhebung gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
-(VRG)1). Anwendbar ist ebenfalls Artikel 292 des Schweizerischen Strafgesetzbuches.
+(VRG)4). Anwendbar ist ebenfalls Artikel 292 des Schweizerischen Strafgesetzbuches.
 3
 Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 1
 
-1)
+4)
 
 GS III G/1
 
@@ -1082,13 +1080,13 @@ Landrates, des Büros und des erweiterten Büros teil.
 
 Art. 61 *
 
-……
+…
 
 Art. 62 *
 
 Ratssekretariat, a. Stellung und Aufgaben *
 
-…… *
+…*
 1a
 Das Ratssekretariat ist gegenüber dem Präsidenten und dem Büro verantwortlich. Es arbeitet nach deren Weisungen. *
 2
@@ -1111,7 +1109,7 @@ Vorbereitung parlamentseigener Projekte, Vorlagen und Geschäfte;
 g.
 Vertretung des Landrates in Gremien gemäss Auftrag.
 3–4
-…… *
+…*
 1
 
 Art. 62a * Ratssekretariat, b. Leitung und Aufsicht
@@ -1230,7 +1228,7 @@ selbstständigen Anstalten sowie Mitglieder von Gerichten können nur vom
 Regierungsrat bzw. von der Verwaltungskommission der Gerichte vom
 Amtsgeheimnis entbunden werden.
 2
-Die Behörde darf am Amtsgeheimnis nur festhalten, soweit die Geheimhal tung zur Wahrung überwiegender öffentlicher Interessen, zum Schutz der
+Die Behörde darf am Amtsgeheimnis nur festhalten, soweit die Geheimhaltung zur Wahrung überwiegender öffentlicher Interessen, zum Schutz der
 Persönlichkeit von Privaten oder aus Rücksicht auf ein hängiges Verfahren
 geboten ist.
 3
@@ -1291,7 +1289,7 @@ Art. 72
 
 Teilnahmepflicht
 
-Die Ratsmitglieder nehmen an den Sitzungen des Landrates und der Rats organe, denen sie angehören, teil.
+Die Ratsmitglieder nehmen an den Sitzungen des Landrates und der Ratsorgane, denen sie angehören, teil.
 2
 Bei Verhinderung entschuldigen sie sich rechtzeitig beim zuständigen Präsidenten.
 1
@@ -1438,7 +1436,7 @@ Verabschiedung der Landsgemeindevorlagen
 Der Regierungsrat verabschiedet spätestens bis zum 10. Dezember alle
 Vorlagen zuhanden des Landrates, welche der Landsgemeinde des nächsten Jahres vorzulegen sind. Über Ausnahmen entscheidet das Büro. *
 2
-Der Landrat verabschiedet spätestens bis zum 10. März alle Vorlagen, wel che der Landsgemeinde des gleichen Jahres vorzulegen sind. *
+Der Landrat verabschiedet spätestens bis zum 10. März alle Vorlagen, welche der Landsgemeinde des gleichen Jahres vorzulegen sind. *
 1
 
 5.3. Parlamentarische Vorstösse
@@ -1546,7 +1544,7 @@ Art. 88
 
 Stellungnahme des Regierungsrates
 
-Der Regierungsrat nimmt längstens innert sechs Monaten schriftlich Stel lung zur Frage, ob der Landrat die Motion oder das Postulat überweisen
+Der Regierungsrat nimmt längstens innert sechs Monaten schriftlich Stellung zur Frage, ob der Landrat die Motion oder das Postulat überweisen
 oder ablehnen soll. Eine Erstreckung dieser Frist ist auf begründetes Ersuchen des Regierungsrates möglich und durch den Rat zu beschliessen.
 2
 Der Regierungsrat kann dem Landrat beantragen, die Motion als Postulat
@@ -1810,7 +1808,7 @@ Lesung statt. In dringenden Fällen kann der Rat beschliessen, dass die
 zweite Lesung eine Woche nach der ersten Lesung stattfindet. Ausnahmsweise kann er auch beschliessen, die zweite Lesung an demselben Tag wie
 die erste Lesung durchzuführen. *
 3
-Bei der zweiten Lesung entfällt die Eintretensfrage. Die Vorlage wird so gleich artikelweise beraten. Behandelt werden vorab diejenigen Bestimmungen, zu denen Anträge der vorberatenden Kommission, des Büros oder des
+Bei der zweiten Lesung entfällt die Eintretensfrage. Die Vorlage wird sogleich artikelweise beraten. Behandelt werden vorab diejenigen Bestimmungen, zu denen Anträge der vorberatenden Kommission, des Büros oder des
 Regierungsrates vorliegen. Anträge können zu allen Bestimmungen unterbreitet werden. In zweiter Lesung Beschlossenes unterliegt keiner weiteren
 Lesung mehr. *
 4
@@ -1899,7 +1897,7 @@ Art. 111
 
 Namensaufruf
 
-Die Abstimmung findet unter Namensaufruf statt, wenn wenigstens 15 Mit glieder dies verlangen.
+Die Abstimmung findet unter Namensaufruf statt, wenn wenigstens 15 Mitglieder dies verlangen.
 2
 Die Mitglieder antworten auf die vom Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit: «Ja», «Nein» oder «Enthaltung».
 3
@@ -2020,7 +2018,7 @@ Finanz- resp. Justizbereich zuständigen Departementskommission vorliegt.
 Über den Antrag, den Angestellten nicht wiederzuwählen, wird sodann aufgrund dieser Stellungnahmen geheim abgestimmt. Wird der Antrag abgelehnt, ist der Angestellte wiedergewählt.
 1
 
-Art. 118 * ……
+Art. 118 * …
 Art. 119
 
 Offene Wahlen
@@ -2103,10 +2101,10 @@ Der Regierungsrat vollzieht die Beschlüsse des Landrates, soweit die Gesetzgebu
 
 7.2. Richterliche Behörden
 Art. 125 * Mitwirkung Verwaltungskommission der Gerichte *
-Die Mitwirkung der Verwaltungskommission der Gerichte an den Beratungen des Landrates über Budget und Rechnung richtet sich nach dem Gerichtsorganisationsgesetz1).
+Die Mitwirkung der Verwaltungskommission der Gerichte an den Beratungen des Landrates über Budget und Rechnung richtet sich nach dem Gerichtsorganisationsgesetz5).
 1
 
-1)
+5)
 
 GS III A/2
 
@@ -2181,7 +2179,7 @@ die Ordnungsrufe;
 bei elektronischen Abstimmungen das Abstimmungsverhalten der
 Stimmenden.
 
-…… *
+…*
 Das Protokoll ist innerhalb einer Amtsdauer fortlaufend zu nummerieren.
 4
 Das schriftliche, vom Büro genehmigte Protokoll ist massgebend. *
@@ -2192,7 +2190,7 @@ Art. 127a * Hilfsmittel
 Zur Erstellung des Protokolls können technische Hilfsmittel verwendet werden.
 1
 
-Art. 128 * ……
+Art. 128 * …
 Art. 129
 
 Beilagen
@@ -2231,7 +2229,7 @@ Art. 132
 Veröffentlichung der Landratsbeschlüsse
 
 Die Beschlüsse des Landrates werden im Amtsblatt nach den Vorschriften
-der Publikationsverordnung1) veröffentlicht.
+der Publikationsverordnung6) veröffentlicht.
 1
 
 9. Entschädigungen
@@ -2239,9 +2237,17 @@ Art. 133 * Ratsmitglieder
 Die Entschädigung der Ratsmitglieder richtet sich nach der Lohnverordnung.
 1
 
+Art. 133a * Fraktionen
+Die Fraktionen erhalten:
+a.
+einen Grundbeitrag von 500 Franken pro Jahr; und
+b.
+einen Beitrag von 50 Franken pro Mitglied und Jahr.
+1
+
 Art. 134–137 *
 
-……
+…
 
 10. Schlussbestimmungen
 Art. 138
@@ -2250,11 +2256,16 @@ Notrecht
 
 Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen
 oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die
-Zwecke des Notrechtsgesetzes 2) erfordern, an die Vorschriften der Artikel 7
+Zwecke des Notrechtsgesetzes7) erfordern, an die Vorschriften der Artikel 7
 (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
 1
 
-Art. 139 * ……
+Art. 138a * Übergangsbestimmung zur Änderung vom 22. November 2023
+Der Fraktionsbeitrag nach Artikel 133a wird erstmals für das Amtsjahr
+2024/2025 ausgerichtet.
+1
+
+Art. 139 * …
 Art. 140
 
 Aufhebung bisherigen Rechts
@@ -2263,24 +2274,29 @@ Das Reglement vom 2. Juli 1958 für den Landrat des Kantons Glarus wird
 aufgehoben.
 1
 
+6)
+7)
+
+GS I D/24/3
+GS V H/2
+
+38
+
+II A/2/3
 Art. 141
 
 Inkrafttreten
 
 Diese Verordnung tritt auf die konstituierende Sitzung des Landrates nach
-den Gesamterneuerungswahlen 1994 in Kraft.3)
+den Gesamterneuerungswahlen 1994 in Kraft.8)
 1
 
-1)
-2)
-3)
+8)
 
-38
-
-GS I D/24/3
-GS V H/2
 Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29.
 Juni 1994
+
+39
 
 II A/2/3
 
@@ -2665,7 +2681,7 @@ eingefügt
 
 SBE XI/6 423
 
-39
+40
 
 II A/2/3
 Beschluss
@@ -3088,7 +3104,7 @@ totalrevidiert
 
 SBE XI/6 423
 
-40
+41
 
 II A/2/3
 Beschluss
@@ -3511,7 +3527,7 @@ eingefügt
 
 SBE 2018 32
 
-41
+42
 
 II A/2/3
 Beschluss
@@ -3934,7 +3950,7 @@ eingefügt
 
 SBE 2018 32
 
-42
+43
 
 II A/2/3
 Beschluss
@@ -4357,7 +4373,7 @@ geändert
 
 SBE 2018 32
 
-43
+44
 
 II A/2/3
 Beschluss
@@ -4470,7 +4486,27 @@ geändert
 
 SBE 2021 34
 
-44
+22.11.2023
+
+01.01.2024
+
+Art. 133a
+
+eingefügt
+
+SBE 2023 41
+
+22.11.2023
+
+01.01.2024
+
+Art. 138a
+
+eingefügt
+
+SBE 2023 41
+
+45
 
 II A/2/3
 
@@ -4855,7 +4891,7 @@ geändert
 
 SBE XI/6 423
 
-45
+46
 
 II A/2/3
 Element
@@ -5278,7 +5314,7 @@ eingefügt
 
 SBE 2018 32
 
-46
+47
 
 II A/2/3
 Element
@@ -5701,7 +5737,7 @@ geändert
 
 SBE XI/6 423
 
-47
+48
 
 II A/2/3
 Element
@@ -6124,7 +6160,7 @@ eingefügt
 
 SBE 2018 32
 
-48
+49
 
 II A/2/3
 Element
@@ -6547,7 +6583,7 @@ eingefügt
 
 SBE 2018 32
 
-49
+50
 
 II A/2/3
 Element
@@ -6600,6 +6636,16 @@ eingefügt
 
 SBE XI/6 423
 
+Art. 133a
+
+22.11.2023
+
+01.01.2024
+
+eingefügt
+
+SBE 2023 41
+
 Art. 134
 
 21.11.2007
@@ -6650,6 +6696,16 @@ aufgehoben
 
 SBE X/6 388
 
+Art. 138a
+
+22.11.2023
+
+01.01.2024
+
+eingefügt
+
+SBE 2023 41
+
 Art. 139
 
 05.05.2010
@@ -6660,4 +6716,4 @@ aufgehoben
 
 SBE XI/6 423
 
-50
+51
