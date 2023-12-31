@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2023-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20231204/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20231204-de-xml-10.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240101-de-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bundesversammlung
 
 (Parlamentsgesetz, ParlG)
 
-vom 13. Dezember 2002 (Stand am 4. Dezember 2023)
+vom 13. Dezember 2002 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -275,7 +275,7 @@ Für die Aufhebung des Post- und Fernmeldegeheimnisses im Sinne von Artikel 321<
 
 <sup>1</sup> Die Ratspräsidien entscheiden in gemeinsamer und geheimer Beratung. Die Erteilung der Ermächtigung nach Artikel 18 bedarf der Zustimmung von mindestens fünf Mitgliedern.
 
-<sup>2</sup> Die Ermächtigung zur Aufhebung des Post- und Fernmeldegeheimnisses kann erst erteilt werden, wenn die zuständige Behörde die Anordnung zur Überwachung gemäss Artikel 7 des Bundesgesetzes vom 6. Oktober 2000[^25] betreffend Überwachung des Post- und Fernmeldeverkehrs genehmigt.
+<sup>2</sup> Die Ermächtigung zur Aufhebung des Post- und Fernmeldegeheimnisses kann erst erteilt werden, wenn die zuständige Behörde die Anordnung zur Überwachung genehmigt.[^25]
 
 ###### Art. 20 Sessionsteilnahmegarantie
 
@@ -1623,7 +1623,7 @@ In der Botschaft begründet er den Erlassentwurf und kommentiert soweit nötig d
 - a. die Rechtsgrundlage, die Auswirkungen auf die Grundrechte, die Vereinbarkeit mit übergeordnetem Recht und das Verhältnis zum europäischen Recht;
 - a<sup>bis</sup>.[^144] die Nutzung des Handlungsspielraumes der Schweiz bei der Übernahme von internationalem Recht;
 - a<sup>ter</sup>.[^145] die Beachtung des Grundsatzes der Subsidiarität bei der Zuweisung und Erfüllung staatlicher Aufgaben und die Auswirkungen des Erlassentwurfs auf Gemeinden, Städte, städtische Agglomerationen und Berggebiete;
-- [tab] a<sup>quater</sup>.[^146] die Prüfung einer Befristung des Erlassentwurfs;
+- a<sup>quater</sup>.[^146] die Prüfung einer Befristung des Erlassentwurfs;
 - b. die in einem Gesetzesentwurf vorgesehenen Kompetenzdelegationen;
 - c. im vorparlamentarischen Verfahren diskutierte Standpunkte und Alternativen und die diesbezügliche Stellungnahme des Bundesrates;
 - d. die geplante Umsetzung des Erlasses, die geplante Auswertung dieser Umsetzung und die Prüfung der Vollzugstauglichkeit im vorparlamentarischen Verfahren;
@@ -2102,7 +2102,7 @@ In den nachfolgenden Bestimmungen sind gesetzliche Ermächtigungen zur Bewältig
 [^22]: SR 311.0
 [^23]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
 [^24]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^25]: SR 780.1
+[^25]: Fassung gemäss Anhang 1 Ziff. 1 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
 [^26]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
 [^27]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
 [^28]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
@@ -2123,7 +2123,7 @@ In den nachfolgenden Bestimmungen sind gesetzliche Ermächtigungen zur Bewältig
 [^43]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^44]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^45]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^46]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen mit Wirkung seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^46]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), mit Wirkung seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^47]: Aufgehoben durch Ziff. I des BG vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
 [^48]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^49]: Eingefügt durch Ziff. II des BG vom 13. Dez. 2002, in Kraft seit 1. Aug. 2003 (AS 2003 2119; BBl 2001 4202, 2002 1181).
