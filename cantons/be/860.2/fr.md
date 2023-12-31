@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.2"
 title: "Gesetz über die sozialen Leistungsangebote"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211467/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33701"
 format: "pdf"
 ---
@@ -15,17 +15,16 @@ format: "pdf"
 
 Loi
 sur les programmes d’action sociale (LPASoc)
-du 09.03.2021 (état au 01.01.2022)
+du 09.03.2021 (état au 01.01.2024)
 
 Le Grand Conseil du canton de Berne,
-vu l’article 38 de la Constitution cantonale (ConstC) 1),
+vu l’article 38 de la Constitution cantonale (ConstC)1),
 sur proposition du Conseil-exécutif,
 arrête:
 
 1 Dispositions générales
 1.1 Principes
-Art. 1
-Objectifs
+Art. 1 Objectifs
 1
 Les programmes d’action sociale au sens de la présente loi visent à
 a
@@ -46,8 +45,7 @@ protéger les personnes concernées.
 2
 Ils sont axés sur la mobilisation des ressources propres de la personne ainsi
 que sur l’encouragement de l’initiative privée et de la responsabilité individuelle.
-Art. 2
-Programmes d’action sociale
+Art. 2 Programmes d’action sociale
 1
 Les programmes d’action sociale englobent en particulier les prestations cantonales et communales d’appui et d’aide dans les situations de vie et domaines
 suivants:
@@ -83,8 +81,7 @@ Sont également considérées comme des programmes d’action sociale
 les prestations de soutien aux adultes en situation de handicap,
 les prestations de formation et de prise en charge fournies aux adolescents et aux jeunes adultes par les institutions financées par l’assuranceinvalidité.
 
-Art. 3
-Accessibilité
+Art. 3 Accessibilité
 1
 Sous réserve de la preuve du besoin, les programmes d’action sociale mis en
 place par le canton sont accessibles à toutes les personnes domiciliées sur
@@ -97,8 +94,7 @@ Dans des cas exceptionnels, ils sont aussi ouverts à des personnes domiciliées
 Sous réserve de la preuve du besoin, les programmes d’action sociale mis en
 place par une commune sont accessibles à toutes les personnes domiciliées
 sur son territoire.
-Art. 4
-Subsidiarité
+Art. 4 Subsidiarité
 1
 Le canton et les communes mettent en place et financent des programmes
 d’action sociale pour compléter l’offre privée, les prestations des assurances
@@ -106,8 +102,7 @@ sociales et d’autres formes de prestations uniquement dans la mesure où ces
 programmes sont nécessaires pour assurer la couverture des besoins.
 
 1.2 Compétences et tâches
-Art. 5
-Direction de la santé, des affaires sociales et de l’intégration
+Art. 5 Direction de la santé, des affaires sociales et de l’intégration
 1
 La Direction de la santé, des affaires sociales et de l’intégration (DSSI)
 a
@@ -135,8 +130,7 @@ assure le contrôle de gestion financier et spécialisé au moyen des indicateur
 
 Elle peut encourager la constitution d’organes de médiation et soutenir de tels
 organes.
-Art. 6
-Communes
+Art. 6 Communes
 1
 Les communes
 a
@@ -162,8 +156,7 @@ allocataires, les personnes physiques ou morales qui reçoivent des subventions 
 
 1.4 Mise à disposition de programmes d’action sociale
 1.4.1 Généralités
-Art. 8
-Accent sur les prestations
+Art. 8 Accent sur les prestations
 1
 Les contributions versées aux allocataires sont axées sur les prestations et
 fixées, si possible, de manière prospective et, si cela est judicieux, sur la base
@@ -178,8 +171,7 @@ pris en compte, en particulier, les dons et les legs versés à des fins déterm
 Le Conseil-exécutif peut édicter par voie d'ordonnance des prescriptions plus
 détaillées concernant la fixation du montant de la contribution, la tarification
 des prestations et la prise en compte des fonds propres des allocataires.
-Art. 9
-Législation sur les subventions cantonales
+Art. 9 Législation sur les subventions cantonales
 1
 La législation sur les subventions cantonales s’applique sauf réglementation
 particulière de la présente loi.
@@ -188,41 +180,35 @@ particulière de la présente loi.
 
 4
 
-Art. 10
-Usage conforme au but convenu
+Art. 10 Usage conforme au but convenu
 1
 Les services compétents de la DSSI vérifient si les contributions sont utilisées
 en conformité avec leur but et avec la loi.
-Art. 11
-Compensation de créances
+Art. 11 Compensation de créances
 1
 Le canton peut compenser ses créances envers des allocataires avec les
 créances des allocataires envers le canton.
 2
 
 Les allocataires peuvent compenser leurs créances envers le canton moyennant l’autorisation de ce dernier.
-Art. 12
-Usage réservé
+Art. 12 Usage réservé
 1
 Les contributions peuvent être versées à des tiers afin de s’assurer qu’il en
 soit fait l’usage convenu.
-Art. 13
-Interdiction de mise en gage et de cession
+Art. 13 Interdiction de mise en gage et de cession
 1
 Les contributions aux bénéficiaires ne peuvent pas être mises en gage ni cédées, sauf disposition contraire de la présente loi.
-Art. 14
-Rapports juridiques
+Art. 14 Rapports juridiques
 1
 Les rapports juridiques entre les fournisseurs de prestations et les bénéficiaires se fondent sur des contrats de droit public.
 2
 
 Les prétentions découlant de tels contrats font l’objet d’une action devant le
 tribunal régional. La procédure est régie par le code de procédure civile du 19
-décembre 2008 (CPC)1).
+décembre 2008 (CPC)2).
 
 1.4.2 Mise en place
-Art. 15
-Prestations assurées par le canton
+Art. 15 Prestations assurées par le canton
 1
 La DSSI met en place les programmes d'action sociale nécessaires dans les
 limites des directives stratégiques du Conseil-exécutif et des ressources disponibles.
@@ -232,7 +218,7 @@ a
 b
 c
 
-1)
+2)
 
 A cette fin, les services compétents de la DSSI peuvent
 conclure des contrats de prestations;
@@ -254,8 +240,7 @@ fournir eux-mêmes des prestations, à titre exceptionnel.
 e
 f
 
-Art. 16
-Prestations assurées par les communes
+Art. 16 Prestations assurées par les communes
 1
 Les communes peuvent mettre en place des programmes d'action sociale selon les dispositions de la présente loi moyennant l’autorisation de la DSSI.
 2
@@ -275,8 +260,7 @@ doivent satisfaire.
 Les communes peuvent mettre en place à leurs frais des programmes d’action sociale dépassant le cadre des prescriptions cantonales ou de l’autorisation de la DSSI.
 
 1.4.3 Contrats de prestations
-Art. 17
-Principes
+Art. 17 Principes
 1
 Dans le cadre de l’exécution de la présente loi, les services compétents de la
 DSSI peuvent faire appel à des tiers appropriés en concluant avec eux des
@@ -302,8 +286,7 @@ du lieu et de la branche.
 Dans le cadre de leurs tâches contractuelles, les fournisseurs de prestations
 s’efforcent de tenir compte de manière appropriée, dans leurs processus d’exploitation, des personnes bénéficiant de l’aide sociale, issues de la migration
 ou en situation de handicap, en particulier lors de l’engagement de collaborateurs et de collaboratrices, et de proposer des places de formation et de stage.
-Art. 18
-Violation des obligations
+Art. 18 Violation des obligations
 1
 En cas de violation d’obligations contractuelles par le fournisseur de prestations, les services compétents de la DSSI ou de la commune peuvent, après
 une sommation infructueuse, réduire la contribution, cesser son versement ou,
@@ -314,8 +297,7 @@ En cas de violation grave, le contrat de prestations peut être résilié avec e
 immédiat.
 
 1.4.4 Subventions d’investissement, cautionnements et prêts
-Art. 19
-Subventions d’investissement
+Art. 19 Subventions d’investissement
 1
 Les services compétents de la DSSI peuvent, dans le cadre des dépenses
 autorisées, octroyer des subventions d’investissement aux fournisseurs de
@@ -336,15 +318,14 @@ concorde avec le programme d’exploitation du fournisseur de prestations.
 Les fournisseurs de prestations qui bénéficient de forfaits d’infrastructure
 peuvent se voir octroyer une subvention d’investissement uniquement dans
 des cas exceptionnels définis par le Conseil-exécutif.
-Art. 20
-Cautionnements et prêts
+Art. 20 Cautionnements et prêts
 1
 Les services compétents de la DSSI peuvent, dans le cadre des dépenses
 autorisées, octroyer aux fournisseurs de prestations des cautionnements
-conformément aux articles 492 à 512 du Code des obligations (CO)1) ainsi que
+conformément aux articles 492 à 512 du Code des obligations (CO)3) ainsi que
 des prêts.
 
-1)
+3)
 
 RS 220
 
@@ -364,8 +345,7 @@ c
 que l'investissement concorde avec le programme d’exploitation du fournisseur de prestations.
 3
 Le Conseil-exécutif règle par voie d’ordonnance les principes régissant les intérêts perçus sur les prêts et les modalités de leur remboursement.
-Art. 21
-Remboursement
+Art. 21 Remboursement
 1
 Le remboursement est assorti d’intérêts.
 2
@@ -373,13 +353,11 @@ Le remboursement est assorti d’intérêts.
 Si le canton y a un intérêt majeur, il peut exceptionnellement renoncer totalement ou partiellement au remboursement.
 
 1.5 Collaboration
-Art. 22
-Devoir de collaborer
+Art. 22 Devoir de collaborer
 1
 Les fournisseurs de prestations collaborent entre eux ainsi qu’avec les autres
 partenaires travaillant dans leur domaine et avec les autorités.
-Art. 23
-Collaboration interinstitutionnelle
+Art. 23 Collaboration interinstitutionnelle
 1
 Les fournisseurs de prestations collaborent avec d’autres institutions, en particulier avec les services sociaux ainsi que les organes de l’assurance-chômage,
 de l’assurance-invalidité et de l’orientation professionnelle et personnelle, afin
@@ -391,8 +369,7 @@ Les institutions concernées coordonnent leurs mesures d’insertion.
 3
 
 Le traitement et la communication des données dans le cadre de la collaboration interinstitutionnelle (CII) sont régis par la législation cantonale sur le marché du travail.
-Art. 24
-Collaboration intercantonale
+Art. 24 Collaboration intercantonale
 1
 La DSSI et les communes peuvent également faire appel à des fournisseurs
 de prestations d’autres cantons pour mettre en place les programmes d’action
@@ -420,8 +397,7 @@ le financement réciproque de prestations.
 2 Soutien aux personnes ayant besoin d’une prise en charge et de
 soins
 2.1 Programmes
-Art. 25
-But
+Art. 25 But
 1
 La DSSI veille à la mise à disposition des programmes requis pour les personnes ayant besoin d’une prise en charge et de soins.
 2
@@ -439,8 +415,7 @@ préserver et favoriser l’autonomie et la santé des personnes ayant besoin
 d’une prise en charge et de soins;
 soutenir ces dernières durant le traitement et dans la gestion des conséquences des maladies et des thérapies.
 
-Art. 26
-Prestations
+Art. 26 Prestations
 1
 Les programmes à l’intention des personnes ayant besoin d’une prise en
 charge et de soins comprennent en particulier les prestations fournies dans les
@@ -458,8 +433,7 @@ assistance, aide et soins à domicile,
 prise en charge en foyer de jour,
 prise en charge en établissement médico-social.
 
-Art. 27
-Compétence
+Art. 27 Compétence
 1
 La DSSI met en place les prestations requises en vertu de l’article 26.
 
@@ -468,15 +442,13 @@ La DSSI met en place les prestations requises en vertu de l’article 26.
 860.2
 
 2.2 Financement
-Art. 28
-Contributions aux fournisseurs de prestations
+Art. 28 Contributions aux fournisseurs de prestations
 1
 La DSSI octroie des contributions aux fournisseurs de prestations qu’elle a
 mandatés.
-Art. 29
-Financement des soins
+Art. 29 Financement des soins
 1
-Conformément à l’article 25a de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)1), la DSSI rémunère les fournisseurs de prestations
+Conformément à l’article 25a de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)4), la DSSI rémunère les fournisseurs de prestations
 pour les coûts des soins qui ne sont pas couverts par les assureurs-maladie et
 les bénéficiaires.
 2
@@ -486,8 +458,7 @@ voie d’ordonnance la participation des bénéficiaires aux frais des prestatio
 
 3 Promotion de la santé et aide en cas d’addiction
 3.1 Programmes
-Art. 30
-But
+Art. 30 But
 1
 La DSSI et les communes veillent à la mise à disposition de programmes de
 promotion de la santé et d’aide en cas d’addiction conformes aux besoins.
@@ -511,13 +482,12 @@ réduire les répercussions d’ordre individuel, social et sanitaire imputables
 à l’abus de stupéfiants et diminuer les conséquences négatives pour la
 société.
 
-Art. 31
-Promotion de la santé
+Art. 31 Promotion de la santé
 1
 Les programmes comprennent en particulier les prestations fournies dans les
 domaines suivants:
 a
-1)
+4)
 
 promotion de la santé physique et psychique,
 RS 832.10
@@ -529,8 +499,7 @@ b
 
 prévention des maladies transmissibles et non transmissibles.
 
-Art. 32
-Aide en cas d'addiction
+Art. 32 Aide en cas d'addiction
 1
 Les programmes comprennent en particulier les prestations fournies dans les
 domaines suivants:
@@ -550,8 +519,7 @@ réduction des risques et aide à la survie,
 hébergement des sans-abri et logement encadré ou accompagné,
 travail.
 
-Art. 33
-Compétence
+Art. 33 Compétence
 1
 La DSSI met en place les prestations requises en vertu des articles 31 et 32.
 2
@@ -560,12 +528,11 @@ Les communes peuvent mettre en place des prestations prévues à l’article
 32, alinéa 1, lettres e et f.
 
 3.2 Financement
-Art. 34
-Fonds de lutte contre la toxicomanie
+Art. 34 Fonds de lutte contre la toxicomanie
 1
 Le Fonds de lutte contre la toxicomanie constitue un financement spécial au
 sens de l’article 14 de la loi du 26 mars 2002 sur le pilotage des finances et
-des prestations (LFP)1).
+des prestations (LFP)5).
 2
 
 Le Fonds, auquel des ressources supplémentaires peuvent être versées par
@@ -575,18 +542,18 @@ b
 c
 d
 
-1)
-2)
-3)
-4)
+5)
+6)
+7)
+8)
 
 la part allouée au canton de Berne sur le bénéfice net de la Régie fédérale des alcools selon la législation fédérale sur l’alcool,
 la redevance d’alcool selon la loi du 11 novembre 1993 sur l’hôtellerie et
-la restauration (LHR)2),
+la restauration (LHR)6),
 la part cantonale de l'impôt sur les maisons de jeu selon la loi cantonale
-du 10 juin 2020 sur les jeux d'argent (LCJAr)3) ,
+du 10 juin 2020 sur les jeux d'argent (LCJAr)7) ,
 la taxe sur la dépendance au jeu selon le concordat du 20 mai 2019 sur
-les jeux d'argent au niveau suisse (CJA)4) .
+les jeux d'argent au niveau suisse (CJA)8) .
 RSB 620.0
 RSB 935.11
 RSB 935.52
@@ -604,21 +571,18 @@ de l’aide en cas d’addiction (art. 32).
 4
 
 Elles sont attribuées conformément au règlement du Fonds et aux affectations liées.
-Art. 35
-Contributions aux fournisseurs de prestations
+Art. 35 Contributions aux fournisseurs de prestations
 1
 La DSSI ou les communes octroient des contributions aux fournisseurs de
 prestations qu’elles ont mandatés.
-Art. 36
-Contributions aux bénéficiaires
+Art. 36 Contributions aux bénéficiaires
 1
 Le service compétent de la DSSI peut octroyer des contributions à des particuliers pour leur permettre de recourir aux prestations prévues aux articles 31
 et 32, pour autant que celles-ci ne puissent pas être financées par des contributions personnelles des bénéficiaires, des contributions de tiers ou des subventions d’exploitation de la DSSI.
 
 4 Soutien à l’enfance, à la jeunesse et à la famille
 4.1 Programmes
-Art. 37
-Prestations
+Art. 37 Prestations
 1
 La DSSI et les communes veillent à la mise à disposition des programmes requis pour le soutien à l’enfance, à la jeunesse et à la famille.
 2
@@ -638,8 +602,7 @@ animation de jeunesse;
 conseil et information aux enfants et aux adolescents en situation de handicap et à leurs familles;
 mesures pédago-thérapeutiques.
 
-Art. 38
-Compétence
+Art. 38 Compétence
 1
 La DSSI met en place les prestations requises en vertu de l’article 37, alinéa
 2.
@@ -657,8 +620,7 @@ Les communes peuvent mettre en place des prestations prévues à l’article
 Elles peuvent déléguer l’exécution des tâches d’accueil extrafamilial, compétence décisionnelle incluse, à une autorité ou à une institution appropriées.
 
 4.2 Développement de la petite enfance
-Art. 39
-But
+Art. 39 But
 1
 Le développement de la petite enfance vise à renforcer de manière préventive les ressources des enfants et de leur famille, en général et plus spécifiquement en cas de cumul des risques, de manière à favoriser le développement
 optimal des enfants selon leur âge et leur situation individuelle.
@@ -676,8 +638,7 @@ insertion sociale,
 conseil et formation pour les parents,
 information et mise en réseau.
 
-Art. 40
-Encouragement linguistique préscolaire
+Art. 40 Encouragement linguistique préscolaire
 1
 Les enfants dont le niveau dans la langue d’enseignement de leur domicile
 sera manifestement insuffisant, d’après leur développement, à leur entrée à
@@ -685,14 +646,12 @@ l’école obligatoire peuvent bénéficier d’un encouragement précoce à l�
 2
 
 La DSSI et les communes encouragent l’apprentissage linguistique préscolaire en premier lieu dans le cadre des structures d’accueil extrafamilial.
-Art. 41
-Puériculture
+Art. 41 Puériculture
 1
 Les centres de puériculture prennent contact avec les parents et parents
 nourriciers d’enfants jusqu’à cinq ans révolus, auxquels ils fournissent des
 prestations décentralisées de conseil et de soutien en matière de soins, d’alimentation, de santé, de développement et d’éducation.
-Art. 42
-Formation des parents
+Art. 42 Formation des parents
 1
 La formation des parents vise à transmettre à ces derniers des connaissances et des capacités et à leur proposer des solutions qui leur permettent
 d’accomplir leurs tâches d’éducation et de socialisation.
@@ -709,8 +668,7 @@ aux offres générales d’information et de formation dans le domaine éducatif
 
 4.3 Accueil extrafamilial
 4.3.1 Principes
-Art. 43
-But et forme
+Art. 43 But et forme
 1
 Les prestations d’accueil extrafamilial visent à ce que
 a
@@ -730,8 +688,7 @@ Elles sont destinées en premier lieu aux personnes détenant l’autorité pare
 
 Les prestations d’accueil extrafamilial font l’objet de bons de garde.
 
-Art. 44
-Bons de garde
+Art. 44 Bons de garde
 1
 Les bons de garde sont des contributions appréciables en argent aux frais
 d’accueil extrafamilial accordées par les communes aux personnes détenant
@@ -748,8 +705,7 @@ Le montant des bons de garde est calculé en fonction du revenu et de la fortune
 besoin.
 
 4.3.2 Communes
-Art. 45
-Participation au système des bons de garde
+Art. 45 Participation au système des bons de garde
 1
 La participation des communes au système des bons de garde est facultative.
 2
@@ -761,8 +717,7 @@ en ligne mise à disposition par la DSSI.
 
 14
 
-Art. 46
-Accessibilité
+Art. 46 Accessibilité
 1
 Les communes peuvent contingenter les bons de garde.
 2
@@ -771,8 +726,7 @@ Le Conseil-exécutif peut définir par voie d'ordonnance les priorités à respe
 en cas de contingentement.
 
 4.3.3 Bénéficiaires
-Art. 47
-Besoin
+Art. 47 Besoin
 1
 Sont considérées comme ayant besoin de bons de garde les personnes détenant l’autorité parentale
 a
@@ -787,8 +741,7 @@ prolongée.
 2
 Le Conseil-exécutif règle les détails par voie d’ordonnance. Il détermine notamment les éventuelles prestations supplémentaires en faveur des enfants
 présentant des besoins particuliers et la prise en compte de la situation économique.
-Art. 48
-Obligation de collaborer
+Art. 48 Obligation de collaborer
 1
 En tant que bénéficiaires, les personnes détenant l’autorité parentale sont tenues
 a
@@ -808,8 +761,7 @@ refusées temporairement ou définitivement.
 860.2
 
 4.3.4 Fournisseurs de prestations
-Art. 49
-Admission
+Art. 49 Admission
 1
 Le service compétent de la DSSI autorise les crèches et les organisations
 d’accueil familial de jour remplissant les exigences à participer au système des
@@ -825,13 +777,11 @@ en particulier les consignes qualitatives.
 
 L’admission des fournisseurs de prestations se fait sur demande et sans frais.
 
-Art. 50
-Restriction, retrait et extinction de l’admission
+Art. 50 Restriction, retrait et extinction de l’admission
 1
 Les articles 93 et 94 s’appliquent par analogie à la restriction, au retrait et à
 l’extinction de l’admission.
-Art. 51
-Obligations
+Art. 51 Obligations
 1
 Les fournisseurs de prestations admis dans le système des bons de garde
 sont tenus
@@ -847,12 +797,10 @@ de communiquer aux autorités compétentes des indications sur les enfants accue
 de collaborer si nécessaire avec les autres services concernés;
 d’utiliser l’application en ligne mise à disposition par la DSSI.
 
-Art. 52
-Violation des obligations
+Art. 52 Violation des obligations
 1
 L’article 103 s’applique par analogie en cas de violation des obligations.
-Art. 53
-Publication
+Art. 53 Publication
 1
 Le service compétent de la DSSI publie une liste des fournisseurs de prestations admis.
 
@@ -861,21 +809,19 @@ Le service compétent de la DSSI publie une liste des fournisseurs de prestation
 16
 
 4.3.5 Procédure et protection des données
-Art. 54
-Procédure
+Art. 54 Procédure
 1
 Les personnes détenant l’autorité parentale soumettent une demande d’octroi
 de bons de garde au service compétent.
 2
 
 Le service compétent statue par voie de décision sur le droit aux bons de
-garde et sur leur montant. Les bons de garde sont établis pour une durée dé terminée.
+garde et sur leur montant. Les bons de garde sont établis pour une durée déterminée.
 3
 
 Le service compétent verse le montant des bons de garde au fournisseur de
 prestations qui accueille l’enfant.
-Art. 55
-Remboursement
+Art. 55 Remboursement
 1
 La commune de domicile exige le remboursement des contributions accordées à tort à des personnes détenant l’autorité parentale ou versées à tort à
 des fournisseurs de prestations parce que des données incorrectes ont été
@@ -885,8 +831,7 @@ perçus.
 
 Si elle omet de faire valoir le remboursement, le service compétent de
 la DSSI réduit le montant admis à la compensation des charges.
-Art. 56
-Traitement des données
+Art. 56 Traitement des données
 1
 Le service chargé d’émettre les bons de garde est habilité à traiter les données figurant dans la demande, y compris les données personnelles particulièrement dignes de protection.
 2
@@ -897,8 +842,7 @@ prise en charge.
 3
 
 Les données sont traitées par procédure d’appel électronique dans l’application en ligne mise à disposition par la DSSI.
-Art. 57
-Données fiscales
+Art. 57 Données fiscales
 1
 Moyennant l’autorisation des personnes concernées, le service compétent
 pour l’émission des bons de garde est habilité à accéder par procédure d’appel
@@ -935,8 +879,7 @@ mesures pédago-thérapeutiques préscolaires et postscolaires,
 Elle peut déléguer l’exécution des tâches visées à l’alinéa 1, compétence décisionnelle incluse, à une autre autorité ou à un autre service appropriés.
 
 4.7 Financement
-Art. 61
-Contributions aux fournisseurs de prestations
+Art. 61 Contributions aux fournisseurs de prestations
 1
 La DSSI ou les communes octroient des contributions aux fournisseurs de
 prestations qu’elles ont mandatés.
@@ -949,23 +892,20 @@ contributions visant à assurer la relève professionnelle.
 
 18
 
-Art. 62
-Contributions aux bénéficiaires
+Art. 62 Contributions aux bénéficiaires
 1
 Le service compétent de la DSSI peut octroyer des contributions à des particuliers pour leur permettre de recourir aux prestations prévues à l’article 37,
 pour autant que celles-ci ne puissent pas être financées par des contributions
 personnelles des bénéficiaires, des contributions de tiers ou des subventions
 d’exploitation de la DSSI.
-Art. 63
-Contributions aux frais d’accueil extrafamilial
+Art. 63 Contributions aux frais d’accueil extrafamilial
 1
 Les communes octroient des contributions aux frais d’accueil extrafamilial
 sous forme de bons de garde.
 
 5 Insertion professionnelle et sociale
 5.1 Programmes
-Art. 64
-But
+Art. 64 But
 1
 La DSSI et les communes veillent à la mise à disposition des programmes requis pour l’insertion professionnelle et sociale.
 2
@@ -973,8 +913,7 @@ La DSSI et les communes veillent à la mise à disposition des programmes requis
 Ces programmes visent à favoriser l’insertion professionnelle et sociale de
 personnes sans emploi qui n’ont pas ou pas suffisamment droit à des indemnités de l’assurance-chômage ou de l’assurance-invalidité ainsi que de tous les
 adolescents et jeunes adultes sans emploi.
-Art. 65
-Prestations
+Art. 65 Prestations
 1
 Les programmes comprennent en particulier les prestations fournies dans les
 domaines suivants:
@@ -991,8 +930,7 @@ mesures visant à préparer l’insertion professionnelle et à procéder à des
 évaluations en la matière,
 mesures d’insertion sociale.
 
-Art. 66
-Collaboration avec l’économie
+Art. 66 Collaboration avec l’économie
 1
 Les fournisseurs de prestations et les autorités compétentes collaborent avec
 les milieux économiques, les syndicats et les associations.
@@ -1001,12 +939,9 @@ les milieux économiques, les syndicats et les associations.
 
 860.2
 
-Art. 67
+Art. 67 Compétence
 1
 La DSSI
-
-Compétence
-
 a
 b
 c
@@ -1020,17 +955,14 @@ Les communes peuvent mettre en place des prestations additionnelles aux
 programmes prévus à l’article 65.
 
 5.2 Financement
-Art. 68
-Contributions aux fournisseurs de prestations
+Art. 68 Contributions aux fournisseurs de prestations
 1
 La DSSI octroie des contributions aux fournisseurs de prestations qu’elle a
 mandatés.
-Art. 69
-Contributions aux communes
+Art. 69 Contributions aux communes
 1
 La DSSI peut octroyer aux communes mettant en place des prestations additionnelles à leurs frais des contributions aux dépenses encourues.
-Art. 70
-Contributions aux services sociaux et aux services spécialisés
+Art. 70 Contributions aux services sociaux et aux services spécialisés
 1
 La DSSI peut octroyer aux services sociaux ainsi qu’aux services qui placent
 des personnes dans un programme prévu à l’article 65 des contributions pour
@@ -1038,16 +970,14 @@ financer la participation des bénéficiaires.
 
 6 Autres programmes d’action sociale
 6.1 Programmes
-Art. 71
-But
+Art. 71 But
 1
 La DSSI et les communes veillent à la mise à disposition des autres programmes requis pour l’insertion sociale.
 2
 
 Ces programmes visent la stabilisation sociale, l’activation des ressources
 personnelles et, partant, la responsabilisation et l’autonomisation.
-Art. 72
-Prestations
+Art. 72 Prestations
 1
 Les programmes comprennent en particulier les prestations fournies dans les
 domaines suivants:
@@ -1073,17 +1003,14 @@ prise en charge de personnes présentant des besoins d’ordre social particuli�
 transports requis pour permettre la participation sociale des personnes à
 mobilité réduite.
 
-Art. 73
-Compétence
+Art. 73 Compétence
 1
 La DSSI met en place les prestations requises en vertu de l’article 72.
 2
 
 Les communes peuvent mettre en place des prestations additionnelles.
 
-Art. 74
-
-Transports en vue de la participation sociale des personnes à mobilité réduite
+Art. 74 Transports en vue de la participation sociale des personnes à mobilité réduite
 1
 Le service compétent de la DSSI peut charger une personne morale appropriée de fournir les prestations suivantes:
 a
@@ -1103,13 +1030,11 @@ procéder au décompte des trajets.
 Il incombe au service compétent de la DSSI d’approuver les critères fixés selon l’alinéa 1, lettres a et c.
 
 6.2 Financement
-Art. 75
-Contributions aux fournisseurs de prestations
+Art. 75 Contributions aux fournisseurs de prestations
 1
 La DSSI octroie des contributions aux fournisseurs de prestations qu’elle a
 mandatés.
-Art. 76
-Contributions aux bénéficiaires
+Art. 76 Contributions aux bénéficiaires
 1
 Le service compétent de la DSSI peut octroyer des contributions à des particuliers pour leur permettre de recourir aux prestations prévues à l’article 72,
 pour autant que celles-ci ne puissent pas être financées par des contributions
@@ -1121,26 +1046,25 @@ d’exploitation de la DSSI.
 860.2
 
 7 Mesures particulières et essais pilotes
-Art. 77
-Mesures particulières
+Art. 77 Mesures particulières
 1
 La DSSI peut prendre des mesures particulières pour atteindre les objectifs
 de la présente loi.
 2
+
+Elle peut
 
 a
 b
 c
 d
 
-Elle peut
 mettre en place des programmes répondant à des besoins spécifiques;
 octroyer des contributions à des organisations ou aux tiers mandatés;
 promouvoir et soutenir le travail bénévole;
 encourager des études et des évaluations.
 
-Art. 78
-Essais pilotes
+Art. 78 Essais pilotes
 1
 La DSSI peut réaliser ou, dans le cadre des dépenses autorisées, encourager
 et soutenir par des contributions des essais pilotes destinés à tester des méthodes, stratégies, réglementations, formes ou procédures totalement ou partiellement nouvelles
@@ -1149,13 +1073,12 @@ b
 
 dans le domaine des programmes d’action sociale,
 dans les domaines à la jonction entre le champ d’application de la présente loi et ceux de la loi du 2 décembre 1984 sur la santé publique
-(LSP)1), de la loi du 13 juin 2013 sur les soins hospitaliers (LSH) 2) ainsi
-que de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 3) dès lors que les
+(LSP)9), de la loi du 13 juin 2013 sur les soins hospitaliers (LSH) 10) ainsi
+que de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 11) dès lors que les
 essais pilotes concernent la prise en charge en amont et en aval.
 2
 Elle encourage et soutient en particulier les projets axés sur le développement et la mise en œuvre de modèles de prise en charge intégrée et de perméabilité, d’approches de prévention et d’insertion novatrices ainsi que de nouveaux systèmes d’incitation et modes de rétribution.
-Art. 79
-Principes
+Art. 79 Principes
 1
 Les essais pilotes doivent respecter les principes suivants:
 a
@@ -1168,13 +1091,13 @@ faire l’objet d’un contrôle de gestion et d’une évaluation.
 2
 Le service compétent de la DSSI règle les modalités dans des contrats de
 prestations conclus avec les fournisseurs ou avec d’autres organisations appropriées.
-1)
-2)
-3)
+9)
 
 RSB 811.01
 RSB 812.11
+11)
 RSB 860.1
+10)
 
 860.2
 
@@ -1182,14 +1105,14 @@ RSB 860.1
 
 3
 
-Le Conseil-exécutif peut édicter, pour la réalisation d’essais pilotes, des ordonnances exploratoires selon l’article 44 de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation, LOCA) 4).
+Le Conseil-exécutif peut édicter, pour la réalisation d’essais pilotes, des ordonnances exploratoires selon l’article 44 de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation, LOCA)12).
 
 8 Formation et perfectionnement
 8.1 Généralités
 Art. 80
 1
-Le service compétent de la DSSI peut prendre des mesures touchant la formation et le perfectionnement dans les professions de la santé non universitaires quand la relève est menacée dans les entreprises des fournisseurs de
-prestations visés à l’alinéa 2.
+Le service compétent de la DSSI peut prendre des mesures touchant la formation et le perfectionnement dans les professions de la santé et du social non
+universitaires quand la relève est menacée dans les entreprises des fournisseurs de prestations visés à l’alinéa 2. *
 2
 
 Les dispositions sur la formation et le perfectionnement s’appliquent aux fournisseurs de prestations suivants:
@@ -1197,6 +1120,7 @@ a
 
 institutions médico-sociales accueillant des personnes ayant besoin de
 soins ou d’une prise en charge;
+a1 * homes pour personnes en situation de handicap,
 b
 services d’assistance, d’aide et de soins à domicile (services de maintien
 à domicile).
@@ -1204,8 +1128,7 @@ services d’assistance, d’aide et de soins à domicile (services de maintien
 Le Conseil-exécutif désigne par voie d’ordonnance les professions de la santé non universitaires concernées.
 
 8.2 Formation et perfectionnement pratiques
-Art. 81
-Obligation
+Art. 81 Obligation
 1
 Les fournisseurs de prestations participent à la formation et au perfectionnement pratiques dans les professions de la santé non universitaires désignées
 par le Conseil-exécutif en mettant des places à cet effet à la disposition d’instituts de formation situés dans le canton.
@@ -1213,12 +1136,11 @@ par le Conseil-exécutif en mettant des places à cet effet à la disposition d�
 
 Ils peuvent mettre des places à la disposition d’instituts de formation situés
 dans un autre canton lorsque certaines filières ne sont pas proposées dans celui de Berne ou pas dans une langue officielle de ce dernier.
-Art. 82
-Stratégie de formation
+Art. 82 Stratégie de formation
 1
 Chaque fournisseur de prestations établit une stratégie de formation.
 
-4)
+12)
 
 RSB 152.01
 
@@ -1231,8 +1153,7 @@ RSB 152.01
 La stratégie de formation décrit les conditions d’exploitation requises ainsi
 que les objectifs et les grands axes de la formation et du perfectionnement pratiques dans les professions de la santé non universitaires désignées par le
 Conseil-exécutif.
-Art. 83
-Prestation de formation et de perfectionnement
+Art. 83 Prestation de formation et de perfectionnement
 1
 Le service compétent de la DSSI fixe la prestation de formation et de perfectionnement à réaliser par chaque fournisseur durant l’exercice. Pour ce faire, il
 se fonde sur la planification cantonale des soins et sur les consignes cantonales relatives au calcul du potentiel de formation.
@@ -1256,8 +1177,7 @@ Le fournisseur de prestations peut organiser la formation et le perfectionnement
 Le Conseil-exécutif fixe la pondération applicable à chaque type de formation
 et de perfectionnement par voie d’ordonnance et édicte les consignes relatives
 au calcul du potentiel de formation des fournisseurs de prestations.
-Art. 84
-Indemnisation
+Art. 84 Indemnisation
 1
 A la fin de l’exercice, le fournisseur de prestations communique au service
 compétent de la DSSI, pour chaque profession de la santé non universitaire, le
@@ -1282,8 +1202,7 @@ d’ordonnance.
 
 24
 
-Art. 85
-Versement compensatoire
+Art. 85 Versement compensatoire
 1
 Si la prestation de formation et de perfectionnement est inférieure au volume
 convenu, le fournisseur s’acquitte d’un versement compensatoire.
@@ -1308,8 +1227,7 @@ peut prouver qu’il n’est pas responsable du dépassement de la marge de tol�
 Le Conseil-exécutif règle par voie d’ordonnance les détails relatifs au versement compensatoire et en particulier le niveau de la marge de tolérance.
 
 8.3 Formation et perfectionnement théoriques
-Art. 86
-But et rapport
+Art. 86 But et rapport
 1
 Afin de garantir la relève dans les professions de la santé non universitaires,
 le service compétent de la DSSI peut octroyer aux fournisseurs de prestations
@@ -1319,8 +1237,7 @@ théoriques de leur personnel.
 
 Il soumet au Conseil-exécutif un rapport annuel portant en particulier sur le
 montant des subventions octroyées.
-Art. 87
-Conditions
+Art. 87 Conditions
 1
 Des subventions peuvent être octroyées pour la formation et le perfectionnement du personnel du fournisseur de prestations quand il s’agit d’une profession de la santé non universitaire désignée par le Conseil-exécutif dont le besoin est attesté dans la planification cantonale des soins.
 
@@ -1328,8 +1245,7 @@ Des subventions peuvent être octroyées pour la formation et le perfectionnemen
 
 860.2
 
-Art. 88
-Montant des subventions
+Art. 88 Montant des subventions
 1
 Les subventions couvrent les coûts de formation et de perfectionnement facturés par les instituts qui les organisent aux fournisseurs de prestations ou aux
 personnes engagées par ceux-ci.
@@ -1337,8 +1253,7 @@ personnes engagées par ceux-ci.
 9 Autorisation et surveillance des foyers et des services de
 maintien à domicile
 9.1 Autorisation d’exploiter
-Art. 89
-Obligation
+Art. 89 Obligation
 1
 Doivent disposer d’une autorisation d’exploiter
 a
@@ -1352,8 +1267,7 @@ Le Conseil-exécutif définit par voie d'ordonnance les institutions qui ne sont
 pas considérées comme des foyers soumis à autorisation dès lors qu’elles ne
 prennent pas en charge des personnes particulièrement vulnérables vu les
 prestations de soutien fournies.
-Art. 90
-Conditions d’octroi applicables aux foyers
+Art. 90 Conditions d’octroi applicables aux foyers
 1
 L’autorisation d’exploiter habilitant à gérer un foyer est délivrée à une personne morale qui atteste que le foyer
 a
@@ -1383,9 +1297,7 @@ conditions énumérées à l’alinéa 1 soient remplies.
 
 Les établissements médico-sociaux doivent en outre attester qu’ils ont placé
 le secteur des soins sous la responsabilité d’un professionnel ou d’une professionnelle titulaire d’une autorisation d’exercer.
-Art. 91
-
-Conditions d’octroi applicables aux services de maintien à domicile
+Art. 91 Conditions d’octroi applicables aux services de maintien à domicile
 1
 L’autorisation d’exploiter habilitant à gérer un service de maintien à domicile
 est délivrée à une personne morale qui atteste que ce service
@@ -1407,8 +1319,7 @@ de manière appropriée ses risques d’exploitation spécifiques;
 a placé le secteur des soins sous la responsabilité d’un professionnel ou
 d’une professionnelle titulaire d’une autorisation d’exercer.
 
-Art. 92
-Compétence
+Art. 92 Compétence
 1
 L’autorisation d’exploiter un foyer ou un service de maintien à domicile est délivrée par le service compétent de la DSSI.
 2
@@ -1416,32 +1327,28 @@ L’autorisation d’exploiter un foyer ou un service de maintien à domicile es
 Le Conseil-exécutif peut déléguer par voie d’ordonnance aux communessièges la compétence de délivrer l’autorisation d’exploiter un ménage privé offrant logement et soutien aux pensionnaires.
 
 9.2 Restriction, retrait et extinction de l’autorisation d’exploiter
-Art. 93
-Restriction
+Art. 93 Restriction
 1
 L’autorisation d’exploiter peut être délivrée pour une durée limitée ou être assortie de conditions ou de charges.
 2
 
 L’activité envisagée peut aussi être autorisée seulement partiellement.
 
-Art. 94
-Retrait et extinction
+Art. 94 Retrait et extinction
 1
 Le service compétent pour l’autorisation et la surveillance retire l’autorisation
 d’exploiter lorsque les conditions d’octroi ne sont plus remplies ou s’il constate
 que celle-ci n’aurait pas dû être délivrée.
+2
+
+L’autorisation s’éteint avec la cessation de l’activité du fournisseur de prestations.
 
 27
 
 860.2
 
-2
-
-L’autorisation s’éteint avec la cessation de l’activité du fournisseur de prestations.
-
 9.3 Obligations des titulaires d’une autorisation d’exploiter
-Art. 95
-Obligations liées à l’exploitation
+Art. 95 Obligations liées à l’exploitation
 1
 Quiconque gère un foyer ou un service de maintien à domicile doit
 a
@@ -1467,8 +1374,7 @@ la gestion satisfait aux dispositions légales;
 la direction opérationnelle assume ses tâches.
 4
 Ces obligations s’appliquent par analogie aux ménages privés.
-Art. 96
-Obligations spécifiques aux foyers
+Art. 96 Obligations spécifiques aux foyers
 1
 Outre les obligations définies à l’article 95, les foyers doivent
 a
@@ -1482,28 +1388,25 @@ informer de manière appropriée les bénéficiaires ainsi que leurs proches
 de leurs droits et obligations.
 2
 Le Conseil-exécutif peut définir par voie d'ordonnance des exigences minimales concernant les contrats entre les bénéficiaires et les foyers.
-Art. 97
-Obligations liées à la comptabilité
+Art. 97 Obligations liées à la comptabilité
 1
 Quiconque gère un foyer ou un service de maintien à domicile doit
 a
-b
 
 établir ses comptes annuels sur la base du modèle de présentation des
 comptes défini par le Conseil-exécutif;
+b
 appliquer le modèle de comptabilité analytique défini par le Conseil-exécutif.
+2
+Quiconque gère un foyer doit en outre communiquer au service compétent de
+la DSSI la part de la rétribution imputée aux frais d’investissement, déduction
+faite des coûts d’utilisation des immobilisations, et justifier son utilisation.
 
 860.2
 
 28
 
-2
-
-Quiconque gère un foyer doit en outre communiquer au service compétent de
-la DSSI la part de la rétribution imputée aux frais d’investissement, déduction
-faite des coûts d’utilisation des immobilisations, et justifier son utilisation.
-Art. 98
-Obligation d’informer
+Art. 98 Obligation d’informer
 1
 Quiconque propose un programme soumis à autorisation informe l’autorité de
 surveillance compétente
@@ -1515,8 +1418,7 @@ b
 immédiatement de toute autre modification majeure concernant les conditions d’autorisation ou de tout changement majeur susceptible de compromettre l’accomplissement des tâches publiques qui lui sont déléguées.
 2
 Le Conseil-exécutif peut étendre l’obligation d’informer, par voie d’ordonnance.
-Art. 99
-Obligation d’admission exceptionnelle
+Art. 99 Obligation d’admission exceptionnelle
 1
 Dans des cas exceptionnels, le service compétent de la DSSI peut imposer,
 par voie de décision, l’admission d’une personne donnée à un foyer approprié.
@@ -1544,31 +1446,28 @@ frais supplémentaires justifiés nécessités par l’admission ordonnée.
 Si le foyer s’oppose à l’admission, le service compétent de la DSSI peut ordonner les mesures énoncées à l’article 103.
 
 9.4 Surveillance
-Art. 100
-Compétence
+Art. 100 Compétence
 1
 Quiconque propose un programme soumis à autorisation cantonale relève de
 la surveillance du service compétent de la DSSI.
+2
+
+Les communes surveillent les fournisseurs de prestations soumis à autorisation communale. Elles peuvent déléguer cette compétence à une autre commune.
 
 29
 
 860.2
 
-2
-
-Les communes surveillent les fournisseurs de prestations soumis à autorisation communale. Elles peuvent déléguer cette compétence à une autre commune.
 3
 
 L’autorité de surveillance compétente vérifie, en fonction des risques, si les
 fournisseurs de prestations remplissent les exigences légales à respecter pour
 l’exercice de leur activité et si leurs prestations sont de bonne qualité. Elle peut
 pour ce faire procéder en tout temps à des contrôles.
-Art. 101
-Délégation de tâches de surveillance à des tiers
+Art. 101 Délégation de tâches de surveillance à des tiers
 1
 Dans le cadre de sa mission de surveillance, l’autorité compétente peut mandater des tiers pour effectuer des contrôles auprès des fournisseurs de prestations et lui rendre rapport.
-Art. 102
-Obligation de collaborer
+Art. 102 Obligation de collaborer
 1
 Les fournisseurs de prestations communiquent des informations à l’autorité
 de surveillance compétente et lui permettent de consulter les dossiers ainsi
@@ -1581,8 +1480,7 @@ mandat.
 3
 
 Leurs organes et leurs auxiliaires ne peuvent pas invoquer d’obligations légales ou contractuelles de garder le secret vis-à-vis de l’autorité de surveillance compétente.
-Art. 103
-Mesures envers les titulaires d’une autorisation d’exploiter
+Art. 103 Mesures envers les titulaires d’une autorisation d’exploiter
 1
 En cas de violation des obligations liées à l’exploitation, de non-respect des
 charges ou des conditions dont l’autorisation est assortie, ou d’infraction à la
@@ -1599,15 +1497,14 @@ retrait de l’autorisation.
 L’autorisation peut être totalement ou partiellement retirée pour une période
 déterminée ou indéterminée, assortie de conditions et de charges, ou convertie
 en une autorisation limitée dans le temps.
+Art. 104 Prescription
+1
+La poursuite administrative se prescrit par deux ans à compter de la date à laquelle l’autorité de surveillance compétente a eu connaissance des faits incriminés.
 
 860.2
 
 30
 
-Art. 104
-Prescription
-1
-La poursuite administrative se prescrit par deux ans à compter de la date à laquelle l’autorité de surveillance compétente a eu connaissance des faits incriminés.
 2
 
 Le délai de prescription est interrompu par tout acte d’instruction ou de procédure que l’autorité de surveillance compétente, une autorité de poursuite pénale ou un tribunal opère en rapport avec les faits incriminés.
@@ -1615,14 +1512,12 @@ Le délai de prescription est interrompu par tout acte d’instruction ou de pro
 
 La poursuite administrative se prescrit en tout cas par dix ans à compter du
 jour où les faits incriminés se sont produits.
-Art. 105
-Assistance administrative
+Art. 105 Assistance administrative
 1
 Les autorités judiciaires et administratives annoncent sans retard à l’autorité
 de surveillance compétente les faits susceptibles de constituer une violation
 des obligations liées à l’exploitation.
-Art. 106
-Dispositions d’exécution
+Art. 106 Dispositions d’exécution
 1
 Le Conseil-exécutif règle par voie d’ordonnance les détails concernant
 a
@@ -1638,8 +1533,7 @@ respect des obligations liées à l’exploitation.
 
 10 Autorisation et surveillance dans le domaine de l’accueil
 extrafamilial
-Art. 107
-Autorisation et surveillance des crèches
+Art. 107 Autorisation et surveillance des crèches
 1
 L’exploitation d’une crèche requiert l’autorisation du service compétent de la
 DSSI et est soumise à la surveillance de ce dernier.
@@ -1651,14 +1545,7 @@ placement d’enfants.
 
 Le Conseil-exécutif fixe d’autres conditions d’octroi et édicte des prescriptions
 sur la qualité par voie d’ordonnance.
-
-31
-
-860.2
-
-Art. 108
-
-Autorisation et surveillance des organisations d’accueil familial de
+Art. 108 Autorisation et surveillance des organisations d’accueil familial de
 jour
 1
 Les organisations d’accueil familial de jour requièrent une autorisation et sont
@@ -1666,30 +1553,31 @@ soumises à la surveillance du service compétent de la DSSI.
 2
 
 a
-b
 
 Ces organisations
 assurent la prise en charge régulière d’enfants par les parents de jour
 qu’elles emploient;
+
+31
+b
+
+860.2
 exercent la surveillance sur ces derniers.
 
-Art. 109
-Surveillance des parents de jour
+Art. 109 Surveillance des parents de jour
 1
 Les organisations d’accueil familial de jour bénéficiant d’une autorisation surveillent les parents de jour qu’elles emploient.
 2
 
 La DSSI exerce la surveillance sur les autres parents de jour. Elle perçoit un
 émolument pour cette tâche.
-Art. 110
-Délégation de tâches de surveillance à des tiers
+Art. 110 Délégation de tâches de surveillance à des tiers
 1
 Dans le cadre de sa mission, l’autorité de surveillance compétente peut mandater des tiers pour effectuer des contrôles et lui rendre rapport.
 
 11 Protection des données
 11.1 Traitement des données
-Art. 111
-Droit applicable et données particulièrement dignes de protection
+Art. 111 Droit applicable et données particulièrement dignes de protection
 1
 La législation cantonale sur la protection des données est déterminante pour
 l’exécution de la présente loi.
@@ -1705,30 +1593,28 @@ Si l’accomplissement de leurs tâches l’exige impérativement, ils peuvent
 consulter dans les fichiers centralisés du canton les données personnelles anciennes et actuelles suivantes:
 a
 b
+c
 
 données relatives à des mesures de protection de l’enfant et de l’adulte
 ou à des mesures d’aide sociale,
 données relatives au ménage,
-
-860.2
-c
-
-32
-
 données relatives à la santé.
 
-Art. 112
-Obligation de renseigner
+Art. 112 Obligation de renseigner
 1
 Sauf dispositions contraires du droit fédéral, les autorités fiscales sont tenues
 de fournir aux services chargés d’exécuter la présente loi les renseignements
 et informations nécessaires pour examiner la situation financière de bénéficiaires au sens de la présente loi.
-Art. 113
-Obligations et droits de dénoncer
+
+860.2
+
+32
+
+Art. 113 Obligations et droits de dénoncer
 1
 Les obligations de dénoncer figurant à l’article 48, alinéa 1 de la loi du 11 juin
 2009 portant introduction du code de procédure civile, du code de procédure
-pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM) 1)
+pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM) 13)
 disparaissent si
 a
 b
@@ -1743,37 +1629,28 @@ enregistrée, le concubin ou la concubine, le père ou la mère, le frère ou la
 sœur ou l’enfant de l’auteur présumé ou de l’auteure présumée de l’infraction.
 
 11.2 Remise des données
-Art. 114
-Fournisseurs de prestations et communes
+Art. 114 Fournisseurs de prestations et communes
 1
 Les fournisseurs de prestations remettent, dans le délai imparti, au service
 compétent de la DSSI toutes les données requises pour
 a
-b
-c
-d
-e
-f
-g
-1)
 
 évaluer les besoins ainsi qu’analyser, planifier et contrôler les effets des
 programmes d’action sociale;
+b
 procéder au contrôle comparatif de la qualité;
+c
 procéder au contrôle comparatif du coût des prestations;
+d
 contrôler le respect des obligations légales;
+e
 vérifier la réalisation des objectifs et des effets des programmes d'action
 sociale ainsi que le respect des indicateurs;
+f
 vérifier le financement des programmes;
+g
 contrôler les mesures destinées à assurer la relève professionnelle prévues dans le cadre des articles 80 à 88.
-RSB 271.1
-
-33
-
-860.2
-
 2
-
 Les fournisseurs de prestations relevant de la compétence d’une commune
 sont tenus de fournir à celle-ci les données visées à l’alinéa 1, lettres a à f.
 3
@@ -1784,8 +1661,15 @@ fournisseurs de prestations.
 
 Les données relatives aux bénéficiaires ou au personnel doivent être remises
 sous la forme anonymisée.
-Art. 115
-Bénéficiaires
+13)
+
+RSB 271.1
+
+33
+
+860.2
+
+Art. 115 Bénéficiaires
 1
 Le service compétent de la DSSI relève des données auprès des bénéficiaires et les traite en vue de
 a
@@ -1796,13 +1680,11 @@ s’assurer de la conformité aux besoins des prestations fournies dans l’ense
 calculer et vérifier le financement;
 planifier et piloter les programmes et les coûts.
 
-Art. 116
-Modalités de détail
+Art. 116 Modalités de détail
 1
 Le Conseil-exécutif règle les détails par voie d’ordonnance. Il peut en particulier préciser la nature et le volume des données à remettre ainsi que le moment
 de leur remise.
-Art. 117
-Sanction
+Art. 117 Sanction
 1
 Si un fournisseur de prestations ne remet pas les données requises ou ne
 respecte pas les consignes du Conseil-exécutif en la matière, le service compétent de la DSSI lui inflige, après sommation infructueuse, une sanction administrative sous la forme d’une amende pouvant atteindre 500'000 francs au
@@ -1826,15 +1708,10 @@ b
 4
 La gravité de la faute dépend en particulier
 a
-
-du nombre de remises manquantes,
-
-860.2
 b
 c
 
-34
-
+du nombre de remises manquantes,
 du nombre de remises hors délai et de la durée du retard,
 des circonstances qui ont mené à la violation de l’obligation.
 
@@ -1845,10 +1722,13 @@ La DSSI est habilitée à traiter les données d’exploitation relevées selon 
 consignes de la Confédération auprès des fournisseurs de prestations et à les
 publier sous une forme permettant d’identifier ces derniers.
 
+860.2
+
+34
+
 12 Compensation des charges
 12.1 Charges admises
-Art. 119
-Charges du canton
+Art. 119 Charges du canton
 1
 Les dépenses encourues par le canton pour le financement de programmes
 d’action sociale et de mesures particulières sont admises à la compensation
@@ -1857,27 +1737,31 @@ adultes ayant besoin d’une prise en charge et de soins et des transports en
 vue de la participation sociale des personnes à mobilité réduite.
 2
 
-Le Conseil-exécutif règle par voie d'ordonnance les détails concernant les dépenses imputables.1)
-Art. 120
-Charges des communes
+Le Conseil-exécutif règle par voie d'ordonnance les détails concernant les dépenses imputables.14)
+Art. 120 Charges des communes
 1
 Les dépenses suivantes des communes sont admises à la compensation des
 charges du secteur social à condition que les contributions en question aient
 été accordées conformément aux dispositions légales:
 a
-b
-c
-
-1)
 
 80 pour cent des contributions imputables versées aux fournisseurs de
 prestations proposant des programmes d’action sociale, dans les limites
 de l’autorisation délivrée par le service compétent de la DSSI;
+b
 au moins 80 pour cent des dépenses imputables engagées pour les bons
 de garde;
+c
 les dépenses imputables engagées pour l’hébergement des sans-abri et
 le logement encadré ou accompagné de personnes présentant une addiction ainsi que pour la réduction des risques et l’aide à la survie, dans les
 limites de l’autorisation délivrée par le service compétent de la DSSI.
+2
+Le Conseil-exécutif règle par voie d'ordonnance les détails concernant les dépenses admissibles.
+3
+
+Il définit en particulier la part des recettes à déduire.
+
+14)
 
 Rectifié par la Commission de rédaction le 29 octobre 2021 en application de l’article 25 de la loi
 sur les publications officielles.
@@ -1886,23 +1770,14 @@ sur les publications officielles.
 
 860.2
 
-2
-
-Le Conseil-exécutif règle par voie d'ordonnance les détails concernant les dépenses admissibles.
-3
-
-Il définit en particulier la part des recettes à déduire.
-
 12.2 Procédure
-Art. 121
-Livraison de données par les communes
+Art. 121 Livraison de données par les communes
 1
 Les communes sont tenues de remettre régulièrement au service compétent
 de la DSSI les données requises pour pouvoir contrôler les dépenses qu’elles
 ont portées à la compensation des charges en vertu de la législation sur l’aide
 sociale.
-Art. 122
-Sanctions
+Art. 122 Sanctions
 1
 Si une commune lui fournit, pour l’établissement du décompte de compensation des charges, des données incomplètes ou fausses ou ne lui remet pas, ou
 pas dans les délais, les rapports et statistiques nécessaires, le service compétent de la DSSI peut
@@ -1917,8 +1792,7 @@ données complétées ou corrigées.
 Le préfet ou la préfète prend les mesures de surveillance requises.
 
 13 Dispositions pénales
-Art. 123
-Obtention illicite de prestations
+Art. 123 Obtention illicite de prestations
 1
 Quiconque a bénéficié de prestations ou de contributions du canton ou d'une
 commune en fournissant des indications fausses ou incomplètes ou en dissimulant des faits sera puni de l’amende.
@@ -1926,30 +1800,26 @@ commune en fournissant des indications fausses ou incomplètes ou en dissimulant
 
 Les fautes commises par négligence ne sont pas punissables.
 
-Art. 124
-Autorisation d'exploiter fondée sur des indications fausses
+Art. 124 Autorisation d'exploiter fondée sur des indications fausses
 1
 Quiconque a sciemment fourni des indications fausses sur des faits essentiels ou caché de tels faits dans l’intention d’obtenir une autorisation d’exploiter,
 d’empêcher qu’il lui soit apporté des restrictions ou d’éviter son retrait sera puni
 d’une amende de 100'000 francs au plus.
+Art. 125 Exercice de l’activité sans autorisation
+1
+Si un fournisseur de prestations agit sans l’autorisation de l’autorité compétente, en se fondant sur une autorisation obtenue illicitement ou en outrepassant l’autorisation délivrée, les personnes responsables seront punies d’une
+amende de 100'000 francs au plus.
 
 860.2
 
 36
 
-Art. 125
-Exercice de l’activité sans autorisation
-1
-Si un fournisseur de prestations agit sans l’autorisation de l’autorité compétente, en se fondant sur une autorisation obtenue illicitement ou en outrepassant l’autorisation délivrée, les personnes responsables seront punies d’une
-amende de 100'000 francs au plus.
-Art. 126
-Violation d’autres obligations
+Art. 126 Violation d’autres obligations
 1
 Si un fournisseur de prestations viole d’autres obligations qui lui incombent en
 vertu de la présente loi, les personnes responsables seront punies d’une
-amende de 60'000 francs au plus, ou de 100'000 francs au plus en cas de réci dive.
-Art. 127
-Infraction dans la gestion
+amende de 60'000 francs au plus, ou de 100'000 francs au plus en cas de récidive.
+Art. 127 Infraction dans la gestion
 1
 Si l’infraction a été commise dans la gestion d’une personne morale, d’une
 société en nom collectif ou d’une société en commandite, celle-ci est solidairement responsable de l’amende, des émoluments et des frais.
@@ -1961,46 +1831,42 @@ Elle peut exercer les droits de partie en procédure pénale.
 Art. 128
 1
 Sauf disposition contraire de la présente loi, la procédure est régie par la loi
-du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) 1).
+du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)15).
 
 15 Autorisations de dépenses
-Art. 129
-Crédit-cadre
+Art. 129 Crédit-cadre
 1
 Le Grand Conseil arrête en règle générale tous les quatre ans un crédit-cadre
 concernant le financement des programmes en faveur des adultes ayant besoin d’une prise en charge et de soins, hors financement résiduel des soins et
-services de transport requis pour permettre la participation sociale des personnes à mobilité réduite.2)
+services de transport requis pour permettre la participation sociale des personnes à mobilité réduite.16)
 2
 
 Il arrête en règle générale tous les quatre ans un crédit-cadre concernant la
 part cantonale
 a
 b
+c
+d
 
 des programmes de promotion de la santé et d’aide en cas d’addiction,
 des programmes de soutien à l’enfance, à la jeunesse et à la famille,
+des programmes d’insertion professionnelle et sociale,
+d’autres programmes d’action sociale.
+3
+La DSSI décide de l’utilisation du crédit-cadre.
 
-1)
+15)
+16)
 
 RSB 155.21
 Rectifié par la Commission de rédaction le 29 octobre 2021 en application de l’article 25 de la loi
 sur les publications officielles.
 
-2)
-
 37
 
 860.2
 
-c
-d
-
-des programmes d’insertion professionnelle et sociale,
-d’autres programmes d’action sociale.
-3
-La DSSI décide de l’utilisation du crédit-cadre.
-Art. 130
-Autres autorisations de dépenses
+Art. 130 Autres autorisations de dépenses
 1
 La DSSI autorise les dépenses concernant
 a
@@ -2015,7 +1881,7 @@ le financement résiduel des soins.
 Les dépenses concernant les subventions d’investissement, les cautionnements et les prêts sont autorisées par le Conseil-exécutif. Ce dernier peut déléguer par voie d'ordonnance tout ou partie de cette compétence à la DSSI.
 3
 
-La compétence pour l’autorisation d’autres dépenses est régie par la Constitution cantonale et par la législation sur le pilotage des finances et des presta tions.
+La compétence pour l’autorisation d’autres dépenses est régie par la Constitution cantonale et par la législation sur le pilotage des finances et des prestations.
 
 16 Dispositions d’exécution
 Art. 131
@@ -2034,14 +1900,9 @@ Les dispositions portant sur le remboursement de subventions cantonales
 s’appliquent également aux contributions versées en vertu des dispositions de
 l’ancien chapitre 4 de la LASoc.
 
-860.2
-
-38
-
 17.2 Soutien aux enfants et aux adolescents présentant des besoins
 particuliers de soins, de prise en charge ou de formation
-Art. 133
-Programmes d'action sociale
+Art. 133 Programmes d'action sociale
 1
 Les services compétents de la DSSI mettent en place les programmes requis
 pour les enfants et les adolescents ayant des besoins particuliers de soins, de
@@ -2049,6 +1910,11 @@ prise en charge ou de formation jusqu’à l’entrée en vigueur de la législa
 les prestations particulières d’encouragement et de protection destinées aux
 enfants et de la loi révisée sur l’école obligatoire mettant en œuvre la stratégie
 sur la pédagogie spécialisée.
+
+860.2
+
+38
+
 2
 
 Les programmes comprennent en particulier les prestations fournies dans les
@@ -2062,8 +1928,7 @@ mesures de pédagogie spécialisée à l’âge scolaire, enseignement spéciali
 3
 Les prestations sont mises en place en coordination avec les programmes
 d’autres Directions.
-Art. 134
-Financement
+Art. 134 Financement
 1
 Le service compétent de la DSSI octroie des contributions aux fournisseurs
 de prestations qu’il a mandatés pour mettre en place les prestations prévues à
@@ -2079,22 +1944,20 @@ Le Conseil-exécutif est seul compétent pour autoriser les dépenses correspond
 
 Les contributions sont admises à la compensation des charges conformément
 aux dispositions de la présente loi.
-
-39
-
-860.2
-
-Art. 135
-Autorisation et surveillance
+Art. 135 Autorisation et surveillance
 1
 Les foyers pour enfants et pour adolescents ainsi que les écoles spécialisées
 requièrent une autorisation des services compétents de la DSSI et sont soumis
 à leur surveillance jusqu’à l’entrée en vigueur de la législation sur les prestations particulières d’encouragement et de protection destinées aux enfants et
-de la loi révisée sur l’école obligatoire mettant en œuvre la stratégie sur la pé dagogie spécialisée.
+de la loi révisée sur l’école obligatoire mettant en œuvre la stratégie sur la pédagogie spécialisée.
 2
 
 Les dispositions de la présente loi sont applicables par analogie. Il convient
 de tenir compte des besoins particuliers des enfants et des adolescents.
+
+39
+
+860.2
 
 17.3 Garderies avec approche sociopédagogique pour les enfants
 d’âge scolaire
@@ -2103,31 +1966,23 @@ Art. 136
 Les communes qui étaient jusque-là habilitées à porter à la compensation des
 charges les dépenses encourues pour les garderies proposant une prise en
 charge axée sur une approche sociopédagogique à des enfants d’âge scolaire
-à partir de la première année d’école peuvent continuer à imputer ces dépenses jusqu’à la fin de l’année scolaire durant laquelle entre en vigueur la lé gislation sur les prestations particulières d’encouragement et de protection destinées aux enfants, moyennant l’autorisation du service compétent de la DSSI.
+à partir de la première année d’école peuvent continuer à imputer ces dépenses jusqu’à la fin de l’année scolaire durant laquelle entre en vigueur la législation sur les prestations particulières d’encouragement et de protection destinées aux enfants, moyennant l’autorisation du service compétent de la DSSI.
 
 17.4 Autorisations
-Art. 137
-
-Autorisation d’exploiter un foyer ou un service de maintien à domicile
+Art. 137 Autorisation d’exploiter un foyer ou un service de maintien à domicile
 1
 Les autorisations d’exploiter délivrées selon l’ancien droit restent valables.
 2
 
 Les foyers et les services de maintien à domicile bénéficiant d’une autorisation selon l’ancien droit doivent avoir pour organisme responsable une personne morale indépendante du secteur opérationnel au plus tard cinq ans
 après l’entrée en vigueur de la présente loi.
-Art. 138
-Autorisation d’exploiter une crèche
+Art. 138 Autorisation d’exploiter une crèche
 1
 Les crèches doivent disposer d’une autorisation selon la présente loi au plus
 tard deux ans après l’entrée en vigueur de cette dernière.
 2
 
 La demande d’autorisation doit être déposée au moins six mois avant l’expiration du délai transitoire.
-
-860.2
-
-40
-
 3
 
 Dans l’intervalle, les crèches qui étaient soumises à la surveillance d’une
@@ -2138,19 +1993,20 @@ de relever de l’autorité de surveillance selon l’ancien droit.
 Le Conseil-exécutif fixe la date à partir de laquelle la surveillance des autres
 crèches passe de la compétence de la Direction de l’intérieur et de la justice à
 celle du service compétent de la DSSI.
-Art. 139
-
-Autorisation et surveillance des organisations d’accueil familial de
+Art. 139 Autorisation et surveillance des organisations d’accueil familial de
 jour et des parents de jour
 1
 Les dispositions réglant l’autorisation et la surveillance des organisations
 d’accueil familial de jour ainsi que la surveillance des parents de jour sont applicables deux ans après l’entrée en vigueur de la présente loi.
+
+860.2
 2
+
+40
 
 Les dispositions des articles 140 et 141 s’appliquent dans l’intervalle.
 
-Art. 140
-Surveillance des parents de jour
+Art. 140 Surveillance des parents de jour
 1
 Les autorités cantonales de protection de l’enfant et de l’adulte exercent la
 surveillance sur les parents de jour domiciliés dans leur territoire de compétence.
@@ -2164,8 +2020,7 @@ sur les parents de jour ressortissants d’une commune bourgeoise pour laquelle 
 sur les structures de coordination pour les parents de jour exploitées ou
 mandatées par une telle commune.
 
-Art. 141
-Surveillance des parents de jour par des personnes privées
+Art. 141 Surveillance des parents de jour par des personnes privées
 1
 La délégation durable de tâches de surveillance des parents de jour à des
 personnes privées nécessite la conclusion d’un contrat de prestations.
@@ -2173,26 +2028,50 @@ personnes privées nécessite la conclusion d’un contrat de prestations.
 
 Le contrat de prestations est soumis à l’approbation du directoire des autorités de protection de l’enfant et de l’adulte et doit être porté à la connaissance
 du service compétent de la Direction de l'intérieur et de la justice.
-Art. 142
-Autorisations et contrats existants
+Art. 142 Autorisations et contrats existants
 1
 Les contrats de prestations et les autorisations selon l’article 60, alinéa 2 LASoc restent valables à l’entrée en vigueur de la présente loi jusqu’à l’échéance
 convenue dans le contrat ou dans l’autorisation.
 
-41
-
-860.2
-
 18 Dispositions finales
-Art. 143
-Modification d’actes législatifs
+Art. 143 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
 b
 c
 d
+17)
+
+loi du 10 mars 2020 sur les fichiers centralisés de données personnelles
+(LFDP)17),
+loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)18),
+loi du 1er février 2012 sur la protection de l’enfant et de l’adulte (LPEA)19),
+loi du 23 janvier 2018 sur l’exécution judiciaire (LEJ)20),
+
+RSB 152.05
+RSB 211.1
+19)
+RSB 213.316
+20)
+RSB 341.1
+18)
+
+41
+
+860.2
+
 e
+
+loi du 27 novembre 2000 sur la péréquation financière et la compensation
+des charges (LPFC)21),
+loi du 2 décembre 1984 sur la santé publique (LSP)22),
+loi du 13 juin 2013 sur les soins hospitaliers (LSH)23),
+loi du 23 juin 2003 sur le marché du travail (LMT)24),
+loi du 11 juin 2001 sur l’aide sociale (LASoc)25),
+loi cantonale du 10 juin 2020 sur les jeux d'argent (LCJAr)26),
+loi du 7 juin 2012 sur l’exercice de la prostitution (LEP)27).
+
 f
 g
 h
@@ -2200,58 +2079,15 @@ i
 k
 l
 
-loi du 10 mars 2020 sur les fichiers centralisés de données personnelles
-(LFDP)1),
-loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS) 2),
-loi du 1er février 2012 sur la protection de l’enfant et de l’adulte (LPEA) 3),
-loi du 23 janvier 2018 sur l’exécution judiciaire (LEJ) 4),
-loi du 27 novembre 2000 sur la péréquation financière et la compensation
-des charges (LPFC)5),
-loi du 2 décembre 1984 sur la santé publique (LSP) 6),
-loi du 13 juin 2013 sur les soins hospitaliers (LSH) 7),
-loi du 23 juin 2003 sur le marché du travail (LMT) 8),
-loi du 11 juin 2001 sur l’aide sociale (LASoc)9),
-loi cantonale du 10 juin 2020 sur les jeux d'argent (LCJAr)10),
-loi du 7 juin 2012 sur l’exercice de la prostitution (LEP)11).
-
-Art. 144
-Entrée en vigueur
+Art. 144 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
 Berne, le 9 mars 2021
 
-1)
-
-RSB 152.05
-RSB 211.1
-3)
-RSB 213.316
-4)
-RSB 341.1
-5)
-RSB 631.1
-6)
-RSB 811.01
-7)
-RSB 812.11
-8)
-RSB 836.11
-9)
-RSB 860.1
-10)
-RSB 935.52
-11)
-RSB 935.90
-2)
-
 Au nom du Grand Conseil,
 le président: Costa
 le secrétaire général: Trees
-
-860.2
-
-42
 
 Extrait du procès-verbal du Conseil-exécutif du 18 août 2021
 Le Conseil-exécutif constate que durant le délai référendaire il n’a pas été fait
@@ -2263,16 +2099,36 @@ Le chancelier: Auer
 ACE n° 1371 du 24 novembre 2021:
 entrée en vigueur le 1er janvier 2022
 
-43
+21)
+
+RSB 631.1
+RSB 811.01
+23)
+RSB 812.11
+24)
+RSB 836.11
+25)
+RSB 860.1
+26)
+RSB 935.52
+27)
+RSB 935.90
+22)
 
 860.2
+
+42
 
 Tableau des modifications par date de décision
 Décision
 09.03.2021
+13.06.2023
+13.06.2023
 
 Entrée en vigueur
 01.01.2022
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -2281,14 +2137,20 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 80 al. 1
+Art. 80 al. 2, a1
 
 première version
+modifié
+introduit
 
 21-121
+23-086
+23-086
+
+43
 
 860.2
-
-44
 
 Tableau des modifications par disposition
 Elément
@@ -2296,16 +2158,26 @@ Elément
 Décision
 
 Texte législatif
+Art. 80 al. 1
+Art. 80 al. 2, a1
 
 09.03.2021
+13.06.2023
+13.06.2023
 
 Entrée en vigueur
 01.01.2022
+01.01.2024
+01.01.2024
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+introduit
 
 21-121
+23-086
+23-086
