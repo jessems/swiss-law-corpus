@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.2"
 title: "Direktionsverordnung über die Berechtigungen der Direktion für Inneres und Justiz für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215427/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33622"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Direktion für Inneres und Justiz für die
 zentralen Personendatensammlungen (PDS DV DIJ)
-vom 24.09.2021 (Stand 01.05.2022)
+vom 24.09.2021 (Stand 01.01.2024)
 
 Die Direktion für Inneres und Justiz des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -48,7 +48,7 @@ c
 Unterstellte Organisationseinheiten,
 Beaufsichtigte selbstständige Trägerinnen und Träger öffentlicher Aufgaben,
 Beauftragte, die im Auftrag der Behörde Personendaten bearbeiten (Art.
-16 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] 4)).
+16 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG]4)).
 
 BSG 152.05
 BSG 152.051
@@ -96,21 +96,25 @@ Beschluss
 20.12.2021
 20.12.2021
 31.03.2022
+04.12.2023
 
 Inkrafttreten
 01.11.2021
 01.02.2022
 01.02.2022
 01.05.2022
+01.01.2024
 
 Element
 Erlass
 Anhang 1
 Anhang 2
 Anhang 1
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -120,6 +124,7 @@ BAG-Fundstelle
 22-001
 22-001
 22-032
+23-110
 
 152.053.2
 
@@ -130,22 +135,26 @@ Element
 Erlass
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 
 Beschluss
 24.09.2021
 20.12.2021
 31.03.2022
+04.12.2023
 20.12.2021
 
 Inkrafttreten
 01.11.2021
 01.02.2022
 01.05.2022
+01.01.2024
 01.02.2022
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -154,6 +163,7 @@ BAG-Fundstelle
 21-083
 22-001
 22-032
+23-110
 22-001
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
@@ -234,7 +244,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 152.053.2-A1
 
-(01.05.2022)
+(01.01.2024)
 
 Berechtigungsregeln der DIJ für die GERES-Plattform
 
@@ -404,9 +414,20 @@ Basisprofil
 3
 152.053.2-A1
 
-GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
-GERES V
+Alle
 
+Alle
+
+Alle
+
+Alle
+
+aktiv,
+weggezogen
+
+Alle
+
+2.2 Systeme Antragsrecht: Applikationsverantwortliche und Stellvertretung ASV
 2.2.1 EVOK
 - Bezug von Personendaten via GERES-Webservice
 zur vollständigen Abbildung von Personendossiers,
@@ -414,44 +435,70 @@ da in der Applikation u.a. Namen und Adressinformationen weder persistent gespei
 - Bezug der Registermeldungen über die GERESSchnittstelle (sedex) zwecks Pflege der Personendossiers im Ereignisfall (Zuzug, Heirat, Wegzug,
 etc.)
 - Entwicklung, Wartung, Betrieb und Support:
-DV Bern AG (siehe Ziff. 2.3.1)
-X
-X
-X
-X
-X
-X
-X
+DV Bern AG
+2.2.2 Prozessplattform DIJ (PPF) – EVOK
+- Bezug von Personendaten via GERES-Webservice
+zur vollständigen Abbildung von Personendossiers
+im Kundenportal des ASV (Kundenonlineservice
+KOS)
+- Entwicklung, Wartung, Betrieb und Support:
+o PPF: Zinitrionic
+o KOS: Nexplore
+
 X
 
-Alter
-Geschlecht
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 5 J.
+
 Kt.
-Alle
-Alle
-
-Personenstatus (aktiv, weggezogen, verstorben)
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
 
 Alle
-Alle
+
 Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
-Staatsangehörigkeit
+Alle
 
-Konfession
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+
+Geschlecht
+
+Alle
+
+Personenstatus (aktiv, weggezogen, verstorben)
+
+Alter
+
+Kt.
+
+Staatsangehörigkeit
 
 Datenraum
 
-Mutationsrecht
+5 J.
+
+Konfession
+
 Historisierung
 
-X
+Mutationsrecht
 
 Standardprofil 12: Ausweis- und Schriftensperre
 
@@ -461,13 +508,15 @@ Standardprofil 10: Konfession
 
 Standardprofil 9: Eltern-/Kindbeziehungen
 
-Standardprofil 8: KS-Massnahmen
+X
 
-Standardprofil 7: ES-Massnahmen
+Standardprofil 8: KS-Massnahmen
 
 Standardprofil 6: ZEMIS-Nummer
 
-2.2 Systeme Antragsrecht: Applikationsverantwortliche und Stellvertretung ASV
+X
+
+Standardprofil 7: ES-Massnahmen
 
 Standardprofil 5: Ausländerrecht
 
@@ -475,14 +524,18 @@ Standardprofil 4: Bevölkerungsbewegung
 
 Standardprofil 3: Zivilstandsangaben
 
+Basisprofil
+
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
+
 Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+152.053.2-A1
 
 Standardprofil 1: AHV - Nummer
 
-Basisprofil
-
 4
-152.053.2-A1
 
 3 Grundbuchämter
 3.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Leitung und Stellvertretung kantonales Grundbuchamt; Delegation an Leitungen der regionalen Ämter bzw. Dienststellen-Leiterinnen und Leiter
@@ -1021,11 +1074,13 @@ Datum Version
 14.09.2021
 01.02.2022
 01.05.2022
+01.01.2024
 
 Datum Stellungnahme
 14.09.2021
 09.12.2021
 31.03.2022
+20.11.2023
 
 1
 
