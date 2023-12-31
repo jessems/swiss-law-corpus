@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2021-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2935/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3540/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 12.05.2016 (Stand 01.09.2021)
+vom 12.05.2016 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -232,6 +232,12 @@ verordnet:[^1]
 ###### Art. 24 d) Departement, in dessen Aufgabenbereich das öffentliche Gesundheitswesen fällt
 
 <sup>1</sup> Das Departement, in dessen Aufgabenbereich das öffentliche Gesundheitswesen fällt, ist die zuständige Behörde, der zu statistischen Zwecken Schwangerschaftsabbrüche gemeldet werden.
+
+###### Art. 24a \* e) Datenschutz- und Öffentlichkeitsbeauftragter
+
+<sup>1</sup> Im Bereich des Schutzes von Personendaten und wenn die für die Bearbeitung zuständige Behörde kantonal ist, ist der kantonale Datenschutz- und Öffentlichkeitsbeauftragte (kantonaler Beauftragter) anstelle des eidgenössischen Beauftragten zuständig.
+
+<sup>2</sup> Der Prüfung gemäss Artikel 349g StGB kann ausschliesslich eine kantonale Behörde unterzogen werden, die der Aufsicht des kantonalen Beauftragten untersteht.
 
 ## 2.3 Verfahren
 
@@ -855,12 +861,14 @@ CSW BO/Abl. 24/2016, 40/2017
 | 13.09.2019 | 01.01.2020 | Art. T2-1 | eingefügt | RO/AGS 2020-014, 2020-015 |
 | 08.06.2021 | 01.09.2021 | Titel 5.3 | eingefügt | RO/AGS 2021-101, 2021-102 |
 | 08.06.2021 | 01.09.2021 | Art. 86a | eingefügt | RO/AGS 2021-101, 2021-102 |
+| 16.03.2023 | 01.01.2024 | Art. 24a | eingefügt | RO/AGS 2023-089 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.05.2016 | 01.01.2018 | Erstfassung | BO/Abl. 24/2016, 40/2017 |
+| Art. 24a | 16.03.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-089 |
 | Art. 28 Abs. 3 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-014, 2020-015 |
 | Art. 28 Abs. 4 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-014, 2020-015 |
 | Titel 5.3 | 08.06.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-101, 2021-102 |
