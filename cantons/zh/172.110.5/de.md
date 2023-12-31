@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.5"
 title: "Organisationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/232648/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23844"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ a. Generalsekretariat (GS),
 b. Abteilung Kommunikation (KOM),
 c. Ämter:
 1. Amt für Gesundheit (AFG),
-2. Kantonsapotheke (KAZ),
+2.7
 3. Kantonale Heilmittelkontrolle (KHZ),
 4. Kantonales Labor (KLZH),
 5. Veterinäramt (VETA).
@@ -303,7 +303,7 @@ oder Amtsleiter
 
 § 13. 1 Die Amtsleiterin oder der Amtsleiter trägt die Verantwortung für die Führung und Steuerung des Amts und die Erfüllung seiner
 Aufgaben.
-2 Sie oder er nimmlt dazu insbesondere folgenden Aufgaben wahr:
+2 Sie oder er nimmt dazu insbesondere folgenden Aufgaben wahr:
 a. Organisation des Amts,
 b. Festlegung von kurz-, mittel- und langfristigen Zielen des Amts hinsichtlich des Vollzugs des Rechts und anderer Vorgaben sowie der
 Weiterentwicklung des Amts in seinem Aufgabenfeld,
@@ -616,6 +616,8 @@ LS 170.4.
 Kraft seit 1. September 2023.
 6 Fassung gemäss Vfg. vom 25. August 2023 (OS 78, 379; ABl 2023-09-15). In
 Kraft seit 1. September 2023.
+7 Aufgehoben durch Vfg. vom 25. August 2023 (OS 78, 379; ABl 2023-09-15).
+In Kraft seit 1. Januar 2024.
 2
 
 1. 1. 24 - 123
@@ -636,32 +638,7 @@ Das Amt für Gesundheit (AFG) ist wie folgt gegliedert:
 5. Abteilung Datenanalyse (DA)
 6. Abteilung Recht (RA)
 7. Amtsstab sowie weitere Fach- und Stabsstellen
-B. Kantonsapotheke
-Die Kantonsapotheke (KAZ) ist wie folgt gegliedert:
-1. Bereich Produktion (P)
-a. Abteilung Herstellung Steril (SS)
-b. Abteilung Herstellung Nichtsteril (NS)
-c. Abteilung Qualitätskontrolle (QK)
-d. Supportstelle Facility Management (FM)
-e. Supportstelle Studienkoordination
-2. Bereich Pharmazeutische Dienste (PD)
-a. Abteilung Supply Chain Management (SCM)
-b. Abteilung Offizin (OZ)
-c. Abteilung Klinikbetreuung (KZ)
-d. Abteilung Kantonsspitalapotheke Winterthur (KAW)
-3. Support- und Stabsstellen
-a. Abteilung Finanzen und Controlling (FiCo)
-b. Abteilung Informatik (IT)
-c. Abteilung Qualitätsmanagement (QM)
-d. Stabsstelle Personal (PB)
-e. Stabsstelle Sekretariat
-
-16
-
-Organisationsverordnung der Gesundheitsdirektion (OV GD)
-
-172.110.5
-
+B.7
 C. Kantonale Heilmittelkontrolle
 Die Kantonale Heilmittelkontrolle (KHZ) ist wie folgt gegliedert:
 1. Abteilung Inspektorat A
@@ -676,6 +653,13 @@ Das Kantonale Labor (KLZH) ist wie folgt gegliedert:
 4. Bereich Inspektorate
 5. Bereich Dienste
 6. Bereich Stab
+
+16
+
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
+
+172.110.5
+
 E. Veterinäramt
 Das Veterinäramt (VETA) ist wie folgt gegliedert:
 1. Abteilung Tierschutz (A-Tsch)
@@ -746,38 +730,25 @@ g.
 Organisationsverordnung der Gesundheitsdirektion (OV GD)
 Amt
 2.
-
 3.
 
 4.
 
+5.
+
 172.110.5
 
 Zuständigkeitsbereich
-Kantonsapotheke
+
+7
 
 Kantonale Heilmittelkontrolle
 
 Kantonales Labor
 
+Veterinäramt
+
 1. 1. 24 - 123
-
-a.
-
-Beschaffung, Lagerung, Verkauf/Abgabe und Vertrieb
-von Heilmitteln an Institutionen und Private
-
-b.
-
-Herstellung von Arzneimitteln
-
-d.
-
-Vorhalteleistungen für Epidemien und andere aussergewöhnliche Ereignisse
-
-e.
-
-Pharmazeutische Fachberatung und Wissensvermittlung
 
 a.
 
@@ -820,19 +791,6 @@ e.
 
 Kontrolle der Solarien nach NISSG
 
-19
-
-172.110.5
-Amt
-5.
-
-20
-
-Organisationsverordnung der Gesundheitsdirektion (OV GD)
-Zuständigkeitsbereich
-
-Veterinäramt
-
 a.
 
 Prävention und Bekämpfung von Tierseuchen und anderen übertragbaren Krankheiten
@@ -858,3 +816,5 @@ Tätigkeiten mit Tieren betreffen
 f.
 
 Findeltiermeldestelle
+
+19
