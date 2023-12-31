@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208987/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. Oktober 2021)
+vom 7. Dezember 1951 (Stand 1. Januar 2024)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -146,7 +146,7 @@ bter) Jagd- und Fischerei;
 141.3
 c) Meliorationen;
 cbis) …
-cter) Gewerbepolizei (insbesondere Reisendengewerbe 2, Preisbekanntgabe3, Aufsicht über das Kinogewerbe, Ruhetag und Ladenöffnung);
+cter) Gewerbepolizei (insbesondere Reisendengewerbe2, Preisbekanntgabe3, Aufsicht über das Kinogewerbe, Ruhetag und Ladenöffnung);
 cquater) Arbeitnehmerschutz, Arbeitsrecht, Einigungsamt;
 cquinquies) Arbeitslosenversicherung und -fürsorge, Arbeitsvermittlung;
 d) Förderung von Handel, Gewerbe, Industrie und Verkehr, wirtschaftlicher
@@ -430,18 +430,17 @@ und Medienorientierungen sowie über den Internet-Auftritt des Kantons;
 d) die Ausfertigung und der Versand der von der Regierung oder vom Regierungspräsidenten ausgehenden Schriftstücke;
 e) die Herausgabe der Gesetzessammlung, des Amtsblattes, des Staatskalenders
 und allfälliger weiterer Veröffentlichungen;
-ebis)* die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im Auftrag
-der Regierung oder in Zusammenarbeit mit dem zuständigen Departement;
+ebis)* die Mitwirkung in Rechtsetzungsvorhaben in Zusammenarbeit mit dem zuständigen Departement;
 eter) die Vorprüfung von Erlassentwürfen der Departemente;
+eter1)*die fachliche Verantwortung betreffend Rechtsetzung in den Bereichen:
+1. allgemeines Verfassungs- und Staatsrecht;
+2. amtliche Publikationen;
+3. politische Rechte;
+4. Datenschutz auf eidgenössischer und kantonaler Ebene;
 equater) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
 equinquies)* die Wahrnehmung der Aufgaben im Bereich politische Planung und
 Controlling7;
-sexies
-e )* die Geschäftsführung der Generalsekretäre-Konferenz 8;
-esepties)* die Unterstützung der Regierung bei der Pflege der Aussenbeziehungen
-und die Koordination der nationalen, interkantonalen, grenzüberschreitenden
-und internationalen Zusammenarbeit des Kantons;
-f)* …
+esexies)* die Geschäftsführung der Generalsekretäre-Konferenz8;
 1
 
 6
@@ -456,13 +455,17 @@ Art. 40 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
 Art. 35 Abs. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
 
 141.3
+esepties)* die Unterstützung der Regierung bei der Pflege der Aussenbeziehungen
+und die Koordination der nationalen, interkantonalen, grenzüberschreitenden
+und internationalen Zusammenarbeit des Kantons;
+f)* …
 fbis)*die fachliche Verantwortung für Einführung, Wartung und Pflege für die
 elektronische Geschäftsverwaltung von Departementen, Regierung und
 Kantonsrat. Ausgenommen sind die Zuständigkeiten des Staatsarchivs in der
 Aktenführung und Archivierung;
 fter)* der Postdienst für die Departemente, die Staatskanzlei und die Gerichte;
 g) die Beglaubigung von Unterschriften;
-h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
+h)* …
 Art. 36*
 
 Büromaterial und Drucksachen*
@@ -498,10 +501,34 @@ Art. 37*
 
 …
 
-V. Schlussbestimmung
-Art. 38
+IVbis. Gebühren der Regierung*
+Art. 37bis*
+
+(4.1)
+
+Gebühreneinzug
+
+Die Departemente und die Staatskanzlei ziehen die Gebühren der Regierung in
+ihrem jeweiligen Zuständigkeitsbereich ein.
+1
+
+9
+
+141.3
+
+V. Schlussbestimmungen*
+Art. 37ter*
 
 (5.)
+
+Übergangsbestimmung des XVII. Nachtrags vom 21. November 2023
+
+Der Einzug von Gebühren der Regierung in Verfahren, in denen der Entscheid
+der Regierung bei Vollzugsbeginn dieses Nachtrags bereits erfolgt ist, obliegt der
+Staatskanzlei.
+1
+
+Art. 38
 
 Vollzug; Aufhebung bisherigen Rechtes
 
@@ -510,9 +537,9 @@ Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das Geschäftsreglemen
 
 9
 
-GS 17, 367.
+10
 
-9
+GS 17, 367.
 
 141.3
 
@@ -559,8 +586,6 @@ Art. 23bis
 Art. 24
 Art. 24, Abs. 1, f)
 
-10
-
 Änderungstyp
 Grunderlass
 geändert
@@ -729,6 +754,8 @@ keine Angabe
 keine Angabe
 01.06.2016
 
+11
+
 141.3
 Bestimmung
 Art. 24, Abs. 1, l)
@@ -769,11 +796,13 @@ Art. 34
 Art. 34, Abs. 1
 Art. 35
 Art. 35, Abs. 1, ebis)
+Art. 35, Abs. 1, ebis)
+Art. 35, Abs. 1, eter1)
 Art. 35, Abs. 1, equinquies)
 Art. 35, Abs. 1, esexies)
 Art. 35, Abs. 1, esepties)
-Art. 35, Abs. 1, f)
-Art. 35, Abs. 1, fbis)
+
+12
 
 Änderungstyp
 aufgehoben
@@ -814,10 +843,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
 eingefügt
 
 nGS-Fundstelle
@@ -882,11 +911,11 @@ keine Angabe
 2020-099
 44–100
 2020-099
+2023-069
+2023-069
 2020-099
 2020-099
 2020-099
-2020-099
-2017-054
 
 29.06.2021
 29.06.2021
@@ -917,11 +946,11 @@ keine Angabe
 08.12.2020
 25.08.2009
 08.12.2020
+21.11.2023
+21.11.2023
 08.12.2020
 08.12.2020
 08.12.2020
-08.12.2020
-04.04.2017
 
 01.10.2021
 01.10.2021
@@ -952,17 +981,18 @@ keine Angabe
 01.01.2021
 01.09.2009
 01.01.2021
+01.01.2024
+01.01.2024
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2018
-
-11
 
 141.3
 Bestimmung
+Art. 35, Abs. 1, f)
+Art. 35, Abs. 1, fbis)
 Art. 35, Abs. 1, fter)
+Art. 35, Abs. 1, h)
 Art. 36
 Art. 36
 Art. 36, Abs. 1
@@ -970,9 +1000,16 @@ Art. 36, Abs. 2
 Art. 36, Abs. 3
 Art. 36bis
 Art. 37
+Gliederungstitel 4.1
+Art. 37bis
+Gliederungstitel 5.
+Art. 37ter
 
 Änderungstyp
+aufgehoben
 eingefügt
+eingefügt
+aufgehoben
 geändert
 Artikeltitel geändert
 geändert
@@ -980,19 +1017,32 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 nGS-Fundstelle
 2020-099
+2017-054
+2020-099
+2023-069
 42–101
 2020-099
 
 Erlassdatum
 08.12.2020
+04.04.2017
+08.12.2020
+21.11.2023
 30.10.2007
 08.12.2020
 
 Vollzugsbeginn
 01.01.2021
+01.01.2018
+01.01.2021
+01.01.2024
 keine Angabe
 01.01.2021
 
@@ -1001,18 +1051,30 @@ keine Angabe
 2020-099
 2014-045
 32-38
+2023-069
+2023-069
+2023-069
+2023-069
 
 08.12.2020
 08.12.2020
 08.12.2020
 29.04.2014
 05.05.1997
+21.11.2023
+21.11.2023
+21.11.2023
+21.11.2023
 
 01.01.2021
 01.01.2021
 01.01.2021
 01.10.2014
 keine Angabe
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Änderungstyp
 Grunderlass
@@ -1038,13 +1100,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
 GS 20, 74
@@ -1070,13 +1125,6 @@ GS 20, 74
 32–38
 32–38
 32–38
-32–38
-32–38
-32–38
-32–38
-32-38
-33–1
-33–1
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1103,25 +1151,9 @@ Erlassdatum
 05.05.1997
 05.05.1997
 05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-16.12.1997
-16.12.1997
-
-12
 
 Vollzugsbeginn
 01.01.1952
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1169,16 +1201,18 @@ Art. 17
 Art. 18
 Art. 19
 Art. 29
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 37
-Erlasstitel
-Ingress
+
+13
 
 141.3
 Erlassdatum
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+16.12.1997
+16.12.1997
 16.12.1997
 16.12.1997
 30.10.2007
@@ -1215,11 +1249,17 @@ Erlassdatum
 08.12.2020
 08.12.2020
 08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
+
+14
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1256,11 +1296,15 @@ keine Angabe
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
 
 Bestimmung
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 37
+Erlasstitel
+Ingress
 Gliederungstitel 2.
 Art. 23bis
 Art. 20
@@ -1297,26 +1341,15 @@ Art. 35, Abs. 1, ebis)
 Art. 35, Abs. 1, equinquies)
 Art. 35, Abs. 1, esexies)
 Art. 35, Abs. 1, esepties)
-Art. 35, Abs. 1, f)
-Art. 35, Abs. 1, fter)
-Art. 36
-
-08.12.2020
-08.12.2020
-08.12.2020
-26.01.2021
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.02.2021
-
-Art. 36, Abs. 1
-Art. 36, Abs. 2
-Art. 36, Abs. 3
-Art. 24, Abs. 1, n)
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -1349,19 +1382,19 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-Artikeltitel geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 
 nGS-Fundstelle
+32–38
+32–38
+32–38
+32–38
+32-38
+33–1
+33–1
 33–1
 33–1
 42–101
@@ -1376,8 +1409,8 @@ nGS-Fundstelle
 46–46
 46–8
 46–95
-48–38
 48–47
+48–38
 2014-045
 2014-045
 2016-033
@@ -1398,32 +1431,47 @@ nGS-Fundstelle
 2020-099
 2020-099
 2020-099
-2020-099
-2020-099
-2020-099
-2020-099
-2020-099
-2020-099
-2021-009
-
-13
 
 141.3
 Erlassdatum
+08.12.2020
+08.12.2020
+08.12.2020
+
+Vollzugsbeginn
+01.01.2021
+01.01.2021
+01.01.2021
+
+Bestimmung
+Art. 35, Abs. 1, f)
+Art. 35, Abs. 1, fter)
+Art. 36
+
+08.12.2020
+08.12.2020
+08.12.2020
+26.01.2021
 26.01.2021
 26.01.2021
 27.04.2021
 29.06.2021
 29.06.2021
 
-Vollzugsbeginn
+01.01.2021
+01.01.2021
+01.01.2021
+01.02.2021
 01.02.2021
 01.02.2021
 01.01.2021
 01.10.2021
 01.10.2021
 
-Bestimmung
+Art. 36, Abs. 1
+Art. 36, Abs. 2
+Art. 36, Abs. 3
+Art. 24, Abs. 1, n)
 Art. 25, Abs. 1, m)
 Art. 25, Abs. 1, n)
 Art. 26, Abs. 1, l)
@@ -1443,6 +1491,13 @@ Art. 25
 06.07.2021
 06.07.2021
 06.07.2021
+21.11.2023
+21.11.2023
+21.11.2023
+21.11.2023
+21.11.2023
+21.11.2023
+21.11.2023
 
 01.10.2021
 01.10.2021
@@ -1457,6 +1512,13 @@ Art. 25
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Art. 25, Abs. 1
 Art. 25, Abs. 1, a)
@@ -1471,10 +1533,22 @@ Art. 24, Abs. 1, o)
 Art. 24, Abs. 1, p)
 Art. 24, Abs. 1, q)
 Art. 24, Abs. 2
-
-14
+Art. 35, Abs. 1, ebis)
+Art. 35, Abs. 1, eter1)
+Art. 35, Abs. 1, h)
+Gliederungstitel 4.1
+Art. 37bis
+Gliederungstitel 5.
+Art. 37ter
 
 Änderungstyp
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1493,8 +1567,22 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 nGS-Fundstelle
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2021-009
 2021-009
 2021-009
 2021-037
@@ -1513,3 +1601,12 @@ nGS-Fundstelle
 2021-068
 2021-068
 2021-068
+2023-069
+2023-069
+2023-069
+2023-069
+2023-069
+2023-069
+2023-069
+
+15
