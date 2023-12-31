@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "836.11"
-title: "Verordnung des Regierungsrates zum Gesetz über die Familienzulagen"
+title: "Familienzulagenverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.11/versions/1946/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.11/versions/2714/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "lexwork"
 ---
 
 836.11
 
-Verordnung des Regierungsrates zum Gesetz über die Familienzulagen \*
+Familienzulagenverordnung \*
 
 (TG FamZV)
 
-vom 11.11.2008 (Stand 01.01.2022)
+vom 11.11.2008 (Stand 01.01.2024)
 
 ###### § 1 Pflichten des Arbeitgebers
 
@@ -61,7 +61,11 @@ vom 11.11.2008 (Stand 01.01.2022)
 
 ###### § 7a \* Finanzierung der Familienzulagen für Nichterwerbstätige
 
-<sup>1</sup> Nichterwerbstätige haben einen Anteil von 34 % ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^1] übersteigen. \*
+<sup>1</sup> Nichterwerbstätige leisten einen prozentualen Anteil ihrer AHV-Beiträge, sofern diese den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^1] übersteigen. \*
+
+<sup>2</sup> Die Höhe des prozentualen Anteils wird jährlich für das Folgejahr berechnet und auf eine Dezimalstelle gerundet. \*
+
+<sup>3</sup> Er entspricht dem auf der Grundlage der vorangehenden acht Jahre ermittelten Verhältnis der durchschnittlich von der kantonalen Familienausgleichskasse geleisteten Aufwendungen für die Familienzulagen an Nichterwerbstätige und der durchschnittlichen Gesamtsumme der eingenommenen Beiträge der Nichterwerbstätigen aus der AHV. \*
 
 ###### § 8 Vergütung
 
@@ -77,6 +81,7 @@ ABl. 47/2008
 |---|---|---|---|---|
 | Erlass | 11.11.2008 | 01.01.2009 | Erstfassung | ABl. 47/2008 |
 | Erlasstitel | 19.05.2020 | 01.01.2021 | geändert | 22/2020 |
+| Erlasstitel | 04.07.2023 | 01.01.2024 | geändert | 27/2023 |
 | § 3 Abs. 1 | 26.10.2021 | 01.01.2022 | geändert | 43/2021 |
 | § 7 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 18/2011 |
 | § 7 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
@@ -84,6 +89,9 @@ ABl. 47/2008
 | § 7 Abs. 1<sup>bis</sup> | 18.12.2012 | 01.01.2013 | eingefügt | 51/2012 |
 | § 7a | 10.04.2018 | 01.01.2019 | eingefügt | 15/2018 |
 | § 7a Abs. 1 | 19.05.2020 | 01.01.2021 | geändert | 22/2020 |
+| § 7a Abs. 1 | 04.07.2023 | 01.01.2024 | geändert | 27/2023 |
+| § 7a Abs. 2 | 04.07.2023 | 01.01.2024 | eingefügt | 27/2023 |
+| § 7a Abs. 3 | 04.07.2023 | 01.01.2024 | eingefügt | 27/2023 |
 | § 9 | 19.05.2020 | 01.01.2021 | aufgehoben | 22/2020 |
 | § 10 | 19.05.2020 | 01.01.2021 | aufgehoben | 22/2020 |
 
