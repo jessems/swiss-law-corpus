@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2023-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/3460/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/3788/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Sozialhilfeverordnung
 
 (SHV)
 
-Vom 25.09.2001 (Stand 01.04.2023)
+Vom 25.09.2001 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Kantonsverfassung[^1] sowie gestützt auf die §§ 4c Abs. 3, 6 Abs. 3, 7 Abs. 3, 11 Abs. 4, 18 Abs. 1, 33 Abs. 4, 34 Abs. 2 und 42a Abs. 8 des Sozialhilfegesetzes (SHG) vom 21. Juni 2001[^2], \*
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Gesetz über die Sozial- und die Jugendhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 2001[^2], \*
 
 beschliesst:
 
@@ -132,9 +132,9 @@ beschliesst:
 
 ###### § 14 Verfahren bei Zahnarztkosten
 
-<sup>1</sup> Für Unterstützungen an die Aufwendungen für Zahnbehandlungen und Zahnsanierungen gemäss § 13 Bst. c und d ist der Sozialhilfebehörde ein Kostenvoranschlag einzureichen.
+<sup>1</sup> Für Unterstützungen an die Aufwendungen für Zahnbehandlungen und Zahnsanierungen gemäss § 13 Bst. c und d und § 14 kAV ist der Sozialhilfebehörde vor der Durchführung der Behandlung ein Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig vorzunehmender, schmerzstillender Zahnbehandlungen. \*
 
-<sup>2</sup> Die Sozialhilfebehörde reicht den Kostenvoranschlag der zuständigen zahnärztlichen Person zur Plausibilitätsprüfung ein. \*
+<sup>2</sup> Die Sozialhilfebehörde entscheidet über die Gesuche bis CHF 300.– direkt. Höhere Kostenvoranschläge reicht die Sozialhilfebehörde der zuständigen zahnärztlichen Person zur Plausibilitätsprüfung ein. Die zahnärztliche Person erstattet der Sozialhilfebehörde Bericht nach Massgabe des Vertrags gemäss Abs. 3. \*
 
 <sup>3</sup> Die Finanz- und Kirchendirektion und die Volkswirtschafts- und Gesundheitsdirektion bestimmen gemeinsam die für die Sozialhilfebehörden zuständigen zahnärztlichen Personen aus dem Kreis der im Kanton praktizierenden Zahnärztinnen und Zahnärzte. Sie schliessen mit diesen einen Vertrag mit mindestens folgendem Inhalt ab: \*
 
@@ -837,6 +837,9 @@ GS 34.0262
 | 29.11.2022 | 01.04.2023 | § 16 Abs. 5 | eingefügt | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 18 Abs. 5 | geändert | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 18a Abs. 2 | geändert | GS 2022.093 |
+| 12.12.2023 | 01.01.2024 | Ingress | geändert | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 14 Abs. 1 | geändert | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 14 Abs. 2 | geändert | GS 2023.086 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -845,6 +848,7 @@ GS 34.0262
 | Erlass | 25.09.2001 | 01.01.2002 | Erstfassung | GS 34.0262 |
 | Ingress | 19.11.2013 | 01.01.2014 | geändert | GS 38.301 |
 | Ingress | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| Ingress | 12.12.2023 | 01.01.2024 | geändert | GS 2023.086 |
 | § 2 Abs. 2 | 18.10.2005 | 01.01.2006 | eingefügt | GS 35.708 |
 | § 2 Abs. 3 | 26.05.2009 | 01.06.2009 | aufgehoben | GS 36.1105 |
 | § 4 Abs. 1 | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
@@ -901,7 +905,9 @@ GS 34.0262
 | § 13 Abs. 1, Bst. a. | 19.11.2013 | 01.01.2014 | geändert | GS 38.301 |
 | § 13 Abs. 1, Bst. b. | 24.10.2006 | 01.01.2007 | geändert | GS 35.1011 |
 | § 13a | 24.10.2006 | 01.01.2007 | eingefügt | GS 35.1011 |
+| § 14 Abs. 1 | 12.12.2023 | 01.01.2024 | geändert | GS 2023.086 |
 | § 14 Abs. 2 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1105 |
+| § 14 Abs. 2 | 12.12.2023 | 01.01.2024 | geändert | GS 2023.086 |
 | § 14 Abs. 3 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1105 |
 | § 14 Abs. 4 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1105 |
 | § 14a | 05.09.2006 | 01.01.2007 | totalrevidiert | GS 35.981 |
