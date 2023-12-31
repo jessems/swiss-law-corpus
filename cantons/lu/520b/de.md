@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2022-12-31"
-source: "https://www.lexfind.ch/tolv/231210/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9955"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 520b
 Statut
 der Hochschule Luzern, FH Zentralschweiz
 (FHZ-Statut)
-vom 26. August 2021 (Stand 31. Dezember 2022)
+vom 26. August 2021 (Stand 1. Januar 2024)
 
 Der Fachhochschulrat,
 gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111,
@@ -313,8 +313,7 @@ c.
 Hochschule Luzern - Informatik,
 d.
 Hochschule Luzern - Soziale Arbeit,
-e.
-Hochschule Luzern - Design und Kunst,
+e. * Hochschule Luzern - Design Film Kunst,
 f.
 Hochschule Luzern - Musik.
 1
@@ -653,7 +652,7 @@ des Diversity-Grundsatzes selber.
 Art. 41
 
 Studierendenvertretungen
-Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Technik und Architektur, Wirtschaft, Informatik, Soziale Arbeit, Design und Kunst und Musik ein.
+Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Technik und Architektur, Wirtschaft, Informatik, Soziale Arbeit, Design Film Kunst und Musik ein. *
 1
 
 Nr. 520b
@@ -693,30 +692,40 @@ Nr. 520b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Art. 19 Abs. 1, e.
 Art. 35 Abs. 1, a.
 Art. 35 Abs. 1, c.
 Art. 35 Abs. 1, d.
+Art. 41 Abs. 1
 
 Beschlussdatum
 26.08.2021
 13.06.2023
 13.06.2023
 13.06.2023
+13.06.2023
+13.06.2023
 
 Inkrafttreten
 01.09.2021
+01.01.2024
 31.12.2022
 31.12.2022
 31.12.2022
+01.01.2024
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2021-070
+G 2023-074
+G 2023-074
 G 2023-074
 G 2023-074
 G 2023-074
@@ -731,27 +740,37 @@ Beschlussdatum
 13.06.2023
 13.06.2023
 13.06.2023
+13.06.2023
+13.06.2023
 
 Inkrafttreten
 01.09.2021
+01.01.2024
 31.12.2022
 31.12.2022
 31.12.2022
+01.01.2024
 
 Element
 Erlass
+Art. 19 Abs. 1, e.
 Art. 35 Abs. 1, a.
 Art. 35 Abs. 1, c.
 Art. 35 Abs. 1, d.
+Art. 41 Abs. 1
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2021-070
+G 2023-074
+G 2023-074
 G 2023-074
 G 2023-074
 G 2023-074
