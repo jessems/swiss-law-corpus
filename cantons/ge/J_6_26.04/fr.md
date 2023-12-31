@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "J 6 26.04"
 title: "Règlement fixant la participation financière des père et mère aux frais de placement, ainsi qu’aux mesures de soutien et de protection du mineur"
 lang: "fr"
-version: "2021-06-30"
-source: "https://www.lexfind.ch/tolv/218745/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31776"
 format: "pdf"
 ---
 
-rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
+rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux frais de ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 juin 2021
+Dernières modifications au 1er janvier 2024
 
 Règlement fixant la participation
 financière des père et mère aux
@@ -70,7 +70,7 @@ astreint à y participer dans une juste proportion.
 l'objet d'une mesure de protection ou d'une décision de placement ordonné par le pouvoir judiciaire.
 Source SILGENEVE PUBLIC, 1
 
-rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
+rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux frais de ...
 4 En cas de placement extra-cantonal, lorsque le for est déplacé dans un autre canton mais que le canton de
 
 Genève reste compétent pour la prise en charge du placement et des frais y relatifs, le service de protection
@@ -109,15 +109,15 @@ centre thérapeutique de jour de l’office médico-pédagogique.(1)
 Art. 5
 Montant de la participation financière
 1 Lors de placements résidentiels au sens de l'article 4, la participation financière aux frais de placement et
-d'entretien est de 38 francs par jour et par mineur.
+d'entretien est de 39,45 francs par jour et par mineur.(2)
 2 Lorsque l'office compétent reçoit le mandat du Tribunal de protection de l’adulte et de l’enfant de gérer
 l'assurance-maladie du mineur, les prestations non remboursées selon la loi fédérale sur l’assurance-maladie,
 du 18 mars 1994, sont refacturées aux père et mère.
 3 D'autres frais nécessaires aux activités ordinaires peuvent être mis à la charge des père et mère jusqu'à
 concurrence des frais effectifs. Une directive fixe ces frais et leur montant.
 4 Le Conseil d'Etat indexe le montant mentionné à l'alinéa 1 tous les 2 ans, à compter de l'entrée en vigueur du
-présent règlement, au mois de novembre pour le 1er janvier de l'année qui suit, en fonction de l'indice genevois
-des prix à la consommation du mois de septembre de l'année en cours.
+présent règlement, pour le 1er janvier de l'année qui suit, en fonction de l'indice genevois des prix à la
+consommation du mois de septembre de l'année en cours.(2)
 
 Section 2(1)
 
@@ -145,7 +145,7 @@ responsables du paiement au sens de l'article 143, alinéa 2, du code des obliga
 
 Source SILGENEVE PUBLIC, 2
 
-rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
+rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux frais de ...
 2 Lorsque les père et mère ne font pas ménage commun, la participation financière est perçue auprès du dernier
 
 parent qui avait la garde de fait du mineur et qui, le cas échéant, perçoit les contributions d'entretien fixées
@@ -253,13 +253,18 @@ vigueur
 
 Source SILGENEVE PUBLIC, 3
 
-rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
+rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux frais de ...
 Modifications :
 1. n.t. : 1, 2/b, 4/f, section 2 du chap. II, 6/1,
 6/2
+2. n.t. : 5/1, 5/4
 
 23.06.2021
 
 30.06.2021
+
+13.12.2023
+
+01.01.2024
 
 Source SILGENEVE PUBLIC, 4
