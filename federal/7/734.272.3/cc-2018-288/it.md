@@ -4,8 +4,8 @@ sr: "734.272.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/288"
 title: "Ordinanza del DATEC del 30 aprile 2018 sugli impianti elettrici a bassa tensione"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-288-20230101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-288-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DATEC <br>sugli impianti elettrici a bassa tensione
 
-del 30 aprile 2018 (Stato 1° gennaio 2023)
+del 30 aprile 2018 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC),
 
@@ -87,7 +87,7 @@ La Commissione d’esame è composta:
 
 - a. dal direttore dell’Ispettorato federale degli impianti a corrente forte (Ispettorato);
 - b. da due collaboratori dell’Ispettorato nominati dal direttore aventi qualità di persone del mestiere o autorizzati a eseguire controlli;
-- c. da due rappresentanti delle usuali organizzazioni del mondo del lavoro (OrLav) aventi qualità di persone del mestiere o autorizzati a eseguire controlli.
+- c.[^3] da due rappresentanti delle usuali organizzazioni del mondo del lavoro (OrLav) aventi qualità di esperti.
 
 <sup>2</sup> La Commissione d’esame è presieduta dal direttore dell’Ispettorato.
 
@@ -118,15 +118,15 @@ L’esame comprende le materie seguenti:
 - b. utilizzazione sicura dell’elettricità;
 - c. prescrizioni e norme d’installazione;
 - d. controllo degli impianti e metrologia;
-- e. tecnica di raccordo e scienza dei materiali.[^3]
+- e. tecnica di raccordo e scienza dei materiali.[^4]
 
-<sup>3</sup> La Commissione d’esame stabilisce la durata dell’esame di ogni singola materia.[^4]
+<sup>3</sup> La Commissione d’esame stabilisce la durata dell’esame di ogni singola materia.[^5]
 
 ###### Art. 8 Esame per l’installazione di impianti elettrici speciali e per il raccordo di materiali elettrici
 
 <sup>1</sup> Durante l’esame per l’installazione di impianti elettrici speciali e per il raccordo di materiali elettrici si verifica se il candidato possiede le necessarie capacità e conoscenze.
 
-<sup>2</sup> Alle materie e alla durata dell’esame di ogni singola materia si applica per analogia l’articolo 7 capoversi 2 e 3.[^5]
+<sup>2</sup> Alle materie e alla durata dell’esame di ogni singola materia si applica per analogia l’articolo 7 capoversi 2 e 3.[^6]
 
 <sup>3</sup> I requisiti e le materie d’esame sono definiti di volta in volta dalla Commissione d’esame in funzione del tipo d’impianto per il quale deve essere sostenuto l’esame.
 
@@ -134,9 +134,9 @@ L’esame comprende le materie seguenti:
 
 <sup>1</sup> La Commissione d’esame organizza gli esami almeno una volta all’anno.
 
-<sup>2</sup> L’iscrizione all’esame può essere presentata per iscritto o in formato elettronico. Vanno allegati i documenti comprovanti l’adempimento delle condizioni di ammissione, in particolare certificati di capacità, diplomi e attestati di lavoro a dimostrazione dell’attività pratica svolta.[^6]
+<sup>2</sup> L’iscrizione all’esame può essere presentata per iscritto o in formato elettronico. Vanno allegati i documenti comprovanti l’adempimento delle condizioni di ammissione, in particolare certificati di capacità, diplomi e attestati di lavoro a dimostrazione dell’attività pratica svolta.[^7]
 
-<sup>3</sup> La Commissione d’esame decide sull’ammissione dei candidati e comunica loro la decisione per iscritto al più tardi quattro settimane prima dell’esame. Se il candidato ha acconsentito alla trasmissione per via elettronica, la comunicazione della decisione può essere notificata in formato elettronico.[^7]
+<sup>3</sup> La Commissione d’esame decide sull’ammissione dei candidati e comunica loro la decisione per iscritto al più tardi quattro settimane prima dell’esame. Se il candidato ha acconsentito alla trasmissione per via elettronica, la comunicazione della decisione può essere notificata in formato elettronico.[^8]
 
 <sup>4</sup> Gli esami sono svolti in tedesco, francese o italiano.
 
@@ -212,9 +212,9 @@ Esso deve essere redatto per i seguenti controlli:
 
 # Sezione 5: Tasse
 
-###### Art. 15[^8]
+###### Art. 15[^9]
 
-<sup>1</sup> Per lo svolgimento degli esami l’Ispettorato riscuote tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre 1992[^9] sull’Ispettorato federale degli impianti a corrente forte. Al momento dell’iscrizione l’Ispettorato richiede il pagamento anticipato della tassa d’esame.
+<sup>1</sup> Per lo svolgimento degli esami l’Ispettorato riscuote tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre 1992[^10] sull’Ispettorato federale degli impianti a corrente forte. Al momento dell’iscrizione l’Ispettorato richiede il pagamento anticipato della tassa d’esame.
 
 <sup>2</sup> La tassa è ridotta se il candidato non può partecipare all’esame per motivi validi subentrati dopo l’iscrizione. In questo caso la quota corrispondente del pagamento anticipato è rimborsata.
 
@@ -222,7 +222,7 @@ Esso deve essere redatto per i seguenti controlli:
 
 ###### Art. 16 Abrogazione di altri atti normativi
 
-L’ordinanza del DATEC del 15 maggio 2002[^10] sugli impianti elettrici a bassa tensione è abrogata.
+L’ordinanza del DATEC del 15 maggio 2002[^11] sugli impianti elettrici a bassa tensione è abrogata.
 
 ###### Art. 17 Entrata in vigore
 
@@ -230,11 +230,12 @@ La presente ordinanza entra in vigore il 1° giugno 2018.
 
 [^1]: RS 734.27
 [^2]: RS 412.101
-[^3]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
-[^4]: Introdotto dal n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
-[^5]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^3]: Nuovo testo giusta il n. I dell’O del DATEC del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 767).
+[^4]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^5]: Introdotto dal n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
 [^6]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
 [^7]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
 [^8]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
-[^9]: RS 734.24
-[^10]: [RU 2002 1367]
+[^9]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^10]: RS 734.24
+[^11]: [RU 2002 1367]
