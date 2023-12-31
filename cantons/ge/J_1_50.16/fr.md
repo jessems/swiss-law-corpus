@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.16"
 title: "Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225516/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31767"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des e
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 1er janvier 2024
 
 Contrat-type de travail avec
 salaires minimaux impératifs des
@@ -91,41 +91,41 @@ fr./h.
 
 Personnel qualifié porteur
 d'un CFC ou d'un titre
-équivalent (durée d'étude
-équivalente)
+équivalent (durée de
+formation équivalente)
 
-4 260,00
+4 316,00
 
-3 932,31
+3 984,00
 
-24,58
+24,90
 
 Personnel avec 4 ans
 d’expérience professionnelle
 
-4 210,00
+4 265,73
 
-3 886,15
+3 937,60
 
-24,29
+24,61
 
 Personnel sans qualification
 ou avec une expérience
 professionnelle inférieure à
 4 ans
 
-4 160,00
+4 215,47
 
-3 840,00
+3 891,20
 
-24,00(5)
+24,32(6)
 
 2 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l’article 360a CO; les salaires
 
 mensualisés sont calculés pour une durée de travail hebdomadaire de 40 heures.(5)
 3 En cas de travail à temps partiel, le salaire minimum est calculé prorata temporis.
-4 Le caractère impératif des salaires minimaux est prorogé pour une durée de 3 ans, soit jusqu’au 31 décembre
-2023.(3)
+4 Le caractère impératif des salaires minimaux est prorogé pour une durée de 3 ans, soit jusqu'au 31 décembre
+2026.(6)
 Art. 6bis(2) Registre des heures
 1 L’employeur tient un registre des heures de travail et des jours de repos effectifs. Le travailleur peut s’informer
 en tout temps sur ses heures de travail, jours de repos, jours fériés et vacances qui lui restent à prendre.
@@ -172,7 +172,7 @@ rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des e
 
 a) 3 jours de congé en cas de mariage du travailleur ou d’enregistrement de partenariat;
 b) 3 jours de congé lors de la naissance ou de l'adoption d’un enfant, si les conditions d'un congé maternité,
-paternité ou adoption au sens de l'alinéa 3 ne sont pas réalisées; (5)
+paternité ou adoption au sens de l'alinéa 3 ne sont pas réalisées;(5)
 c) 3 jours de congé en cas de décès du conjoint, d'un partenaire enregistré, d’un père, d’une mère ou d’un
 enfant;
 d) 2 jours de congé en cas de décès d’un frère, d’une sœur ou de leur conjoint, des grands-parents, ainsi que
@@ -276,6 +276,7 @@ n.t. : 6/1, 6/2, 7;
 a. : annexe (paragraphe 2)
 5. n.t. : 3/1, 6/1, 6/2, 11/1 phr. 1, 11/1b,
 11/3, 11/4
+6. n.t. : 6/1, 6/4
 
 Date
 d'adoption
@@ -306,5 +307,9 @@ vigueur
 15.12.2022
 
 01.01.2023
+
+14.11.2023
+
+01.01.2024
 
 Source SILGENEVE PUBLIC, 4
