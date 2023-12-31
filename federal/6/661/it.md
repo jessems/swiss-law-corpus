@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
 title: "Legge federale del 12 giugno 1959 sulla tassa d'esenzione dall'obbligo militare (LTEO)"
 short: "LTEO"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale <br>sulla tassa d’esenzione dall’obbligo militare
 
-(LTEO)**[^1]**
+(LTEO)[^1]
 
-del 12 giugno 1959 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 12 giugno 1959 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -63,8 +63,8 @@ Sono sottoposti alla tassa gli uomini assoggettati agli obblighi militari, domic
 È esentato dalla tassa chiunque, nell’anno di assoggettamento:
 
 - a.[^17] consegue, per notevole menomazione fisica, mentale o psichica, un reddito imponibile che, dopo deduzione supplementare di prestazioni d’assicurazione di cui all’articolo 12 capoverso 1 lettera c nonché delle spese di sostentamento causate dall’invalidità, non supera di oltre il 100 per cento il minimo vitale ai sensi del diritto in materia di esecuzione per debiti;
-- [tab] a<sup>bis</sup>.[^18] è considerato inabile al servizio a causa di una notevole menomazione e percepisce una rendita o un assegno per grandi invalidi dall’assicurazione federale per l’invalidità o dall’assicurazione contro gli infortuni;
-- [tab] a<sup>ter</sup>.[^19] è considerato inabile al servizio a causa di una notevole menomazione e non riceve un assegno per grandi invalidi, ancorché ne adempia una delle due esigenze minime;
+- a<sup>bis</sup>.[^18] è considerato inabile al servizio a causa di una notevole menomazione e percepisce una rendita o un assegno per grandi invalidi dall’assicurazione federale per l’invalidità o dall’assicurazione contro gli infortuni;
+- a<sup>ter</sup>.[^19] è considerato inabile al servizio a causa di una notevole menomazione e non riceve un assegno per grandi invalidi, ancorché ne adempia una delle due esigenze minime;
 - b.[^20] è, per un danno cagionato alla sua salute dal servizio militare o dal servizio civile, dichiarato inabile al servizio o è dispensato dallo stesso;
 - c.[^21] quale membro dell’Assemblea federale, dovendo essere presente alle sessioni della stessa non ha potuto prestare il servizio militare o il servizio civile cui era tenuto, appartiene al personale militare oppure è esentato dal servizio personale giusta la legislazione sul servizio militare o quella sul servizio civile;
 - d.[^22] ...
@@ -329,23 +329,31 @@ A richiesta dell’assoggettato, sono tenuti a dargli attestazioni:
 
 <sup>5</sup> La procedura di reclamo è gratuita; nondimeno, qualunque sia il risultato della procedura, possono essere addossate al reclamante le spese delle indagini che egli avesse abusivamente cagionato.
 
+###### Art. 30a[^100] Procedure elettroniche
+
+<sup>1</sup> I Cantoni prevedono la possibilità di svolgere procedure per via elettronica. Garantiscono conformemente al diritto cantonale l’autenticità e l’integrità dei dati trasmessi.
+
+<sup>2</sup> In caso di presentazione per via elettronica di atti scritti per i quali la legge prescrive la firma, i Cantoni prevedono, invece della firma, la possibilità per l’assoggettato di confermare i dati per via elettronica.
+
+<sup>3</sup> I Cantoni prevedono che l’autorità competente per la tassa notifichi all’assoggettato, previo suo assenso, documenti in formato elettronico.
+
 ###### Art. 31 Ricorso
 
 <sup>1</sup> La decisione su reclamo può essere impugnata per iscritto, nel termine di 30 giorni dalla notificazione, mediante ricorso alla commissione cantonale di ricorso. È applicabile, per analogia, l’articolo 30 capoversi 2, 3 e 4.
 
-<sup>2</sup> Le spese di procedura innanzi alla commissione di ricorso sono a carico, di regola, della parte soccombente; se il ricorso è parzialmente ammesso, le spese di procedura sono ridotte, o, in via eccezionale, condonate. Esse sono nondimeno addossate al ricorrente ancorché abbia vinto il ricorso, se, con l’adempiere i suoi obblighi, fosse stato in facoltà sua di conseguire il medesimo risultato nell’istanza precedente.[^100]
+<sup>2</sup> Le spese di procedura innanzi alla commissione di ricorso sono a carico, di regola, della parte soccombente; se il ricorso è parzialmente ammesso, le spese di procedura sono ridotte, o, in via eccezionale, condonate. Esse sono nondimeno addossate al ricorrente ancorché abbia vinto il ricorso, se, con l’adempiere i suoi obblighi, fosse stato in facoltà sua di conseguire il medesimo risultato nell’istanza precedente.[^101]
 
-<sup>2bis</sup> L’ammontare delle tasse di decisione e di cancelleria e delle spese ripetibili è stabilito secondo il diritto cantonale.[^101]
+<sup>2bis</sup> L’ammontare delle tasse di decisione e di cancelleria e delle spese ripetibili è stabilito secondo il diritto cantonale.[^102]
 
-<sup>3</sup> Le decisioni pronunciate dalle autorità cantonali di ultima istanza possono essere impugnate con ricorso al Tribunale federale conformemente alla legge del 17 giugno 2005[^102] sul Tribunale federale.[^103]
+<sup>3</sup> Le decisioni pronunciate dalle autorità cantonali di ultima istanza possono essere impugnate con ricorso al Tribunale federale conformemente alla legge del 17 giugno 2005[^103] sul Tribunale federale.[^104]
 
-###### Art. 31a[^104] Sospensione dei termini
+###### Art. 31a[^105] Sospensione dei termini
 
-Alle procedure di reclamo e di ricorso di cui agli articoli 30 e 31 non si applica la sospensione dei termini di cui all’articolo 22*a* della legge federale del 20 dicembre 1968[^105] sulla procedura amministrativa.
+Alle procedure di reclamo e di ricorso di cui agli articoli 30 e 31 non si applica la sospensione dei termini di cui all’articolo 22*a* della legge federale del 20 dicembre 1968[^106] sulla procedura amministrativa.
 
 # Capitolo sesto: Esazione della tassa
 
-###### Art. 32[^106] Scadenza
+###### Art. 32[^107] Scadenza
 
 <sup>1</sup> La tassa scade, di regola, il 1° maggio dell’anno civile successivo all’anno di assoggettamento (termine generale di scadenza).
 
@@ -361,12 +369,12 @@ Con la notificazione della decisione di tassazione scadono:
 La tassa scade in ogni caso:
 
 - a. il giorno in cui l’assoggettato che vuol lasciare durevolmente il Paese prende i provvedimenti necessari per la partenza;
-- b.[^107] all’atto della dichiarazione di fallimento a carico dell’assoggettato, solo per quanto riguarda le tasse degli anni precedenti alla dichiarazione di fallimento;
+- b.[^108] all’atto della dichiarazione di fallimento a carico dell’assoggettato, solo per quanto riguarda le tasse degli anni precedenti alla dichiarazione di fallimento;
 - c. alla morte dell’assoggettato.
 
 <sup>4</sup> Il termine non muta anche se l’assoggettato ha ricevuto a tale data solamente un calcolo provvisorio della tassa oppure se ha presentato un reclamo o un ricorso contro la tassazione.
 
-###### Art. 32a[^108] Riscossione provvisoria e riscossione definitiva
+###### Art. 32a[^109] Riscossione provvisoria e riscossione definitiva
 
 <sup>1</sup> La tassa è riscossa conformemente alla tassazione. Se alla scadenza la tassazione non è ancora stata operata, la tassa è riscossa provvisoriamente. Determinanti al riguardo sono la dichiarazione d’imposta per l’imposta federale diretta, l’ultima tassazione relativa all’imposta federale diretta, l’ultima tassazione relativa alla tassa d’esenzione o l’importo presumibilmente dovuto.
 
@@ -374,33 +382,33 @@ La tassa scade in ogni caso:
 
 <sup>3</sup> Se l’importo riscosso è insufficiente, è chiesta la differenza; le somme eccedenti sono restituite. Per gli interessi si applicano le disposizioni sull’imposta federale diretta.
 
-###### Art. 32b[^109] Pagamento
+###### Art. 32b[^110] Pagamento
 
 <sup>1</sup> La tassa deve essere pagata entro 30 giorni dalla scadenza.
 
 <sup>2</sup> Per i pagamenti anticipati effettuati prima della scadenza è versato un interesse rimunerativo conformemente alle disposizioni sull’imposta federale diretta.
 
-###### Art. 32c[^110] Interesse di mora
+###### Art. 32c[^111] Interesse di mora
 
 <sup>1</sup> Il debitore della tassa deve pagare, per gli importi che non ha versato entro il termine stabilito, un interesse di mora. L’interesse è determinato in base alle disposizioni sull’imposta federale diretta.
 
 <sup>2</sup> Se il debitore della tassa, per motivi di cui non deve rispondere, non ha ancora ricevuto il conteggio al momento della scadenza, l’interesse decorre dopo trenta giorni dalla sua notificazione.
 
-###### Art. 33[^111] Diffida
+###### Art. 33[^112] Diffida
 
 Se la tassa, divenuta esecutoria, non è pagata alla scadenza, all’assoggettato viene intimata una diffida nella quale gli è assegnato un termine suppletivo di 15 giorni.
 
-###### Art. 34[^112] Esecuzione forzata
+###### Art. 34[^113] Esecuzione forzata
 
 <sup>1</sup> Se la tassa, divenuta esecutoria, non è pagata nonostante la diffida, si procede in via esecutiva contro il debitore.
 
 <sup>2</sup> Se il debitore non ha il domicilio in Svizzera o se è stato ordinato il sequestro di beni che gli appartengono, l’esecuzione può essere promossa senza precedente diffida.
 
-<sup>3</sup> Le decisioni di tassazione nonché le decisioni su reclamo e su ricorso, divenute esecutorie, sono equiparate alle sentenze esecutive di cui all’articolo 80 della legge federale dell’11 aprile 1889[^113] sulla esecuzione e sul fallimento.
+<sup>3</sup> Le decisioni di tassazione nonché le decisioni su reclamo e su ricorso, divenute esecutorie, sono equiparate alle sentenze esecutive di cui all’articolo 80 della legge federale dell’11 aprile 1889[^114] sulla esecuzione e sul fallimento.
 
 <sup>4</sup> Non è necessario indicare i crediti di tassa negli inventari pubblici, né insinuarli in caso di diffida pubblica ai creditori.
 
-###### Art. 34a[^114] Restituzione delle tasse pagate per errore
+###### Art. 34a[^115] Restituzione delle tasse pagate per errore
 
 <sup>1</sup> L’assoggettato può chiedere la restituzione di una tassa non dovuta o dovuta solo in parte, che egli ha pagato per errore.
 
@@ -408,37 +416,37 @@ Se la tassa, divenuta esecutoria, non è pagata alla scadenza, all’assoggettat
 
 <sup>3</sup> La domanda di restituzione dev’essere presentata all’autorità cantonale della tassa, entro cinque anni dalla fine dell’anno civile in cui è stato eseguito il versamento. Se l’autorità respinge la domanda, l’interessato può avvalersi dei rimedi giuridici ammessi contro una decisione di tassazione. Il diritto alla restituzione si estingue dieci anni dopo la fine dell’anno del versamento.
 
-###### Art. 35 Garanzie[^115]
+###### Art. 35 Garanzie[^116]
 
-<sup>1</sup> Per gli obbligati al servizio, la concessione e la proroga di un congedo per l’estero dal servizio militare o civile possono essere vincolate al pagamento della tassa dovuta o alla costituzione di garanzie.[^116]
+<sup>1</sup> Per gli obbligati al servizio, la concessione e la proroga di un congedo per l’estero dal servizio militare o civile possono essere vincolate al pagamento della tassa dovuta o alla costituzione di garanzie.[^117]
 
-<sup>2</sup> Il Consiglio federale emana le norme che devono disciplinare l’applicazione dei provvedimenti di garanzia. Esso vigila affinché gli interessi degli assoggettati non subiscano un pregiudizio sproporzionato.[^117]
+<sup>2</sup> Il Consiglio federale emana le norme che devono disciplinare l’applicazione dei provvedimenti di garanzia. Esso vigila affinché gli interessi degli assoggettati non subiscano un pregiudizio sproporzionato.[^118]
 
-###### Art. 36 Costituzione di garanzie[^118]
+###### Art. 36 Costituzione di garanzie[^119]
 
 <sup>1</sup>
 
 L’autorità incaricata dell’esazione può esigere garanzie per le tasse dell’anno corrente e degli anni anteriori, anche se non siano fissate con decisione passata in giudicato, né scadute:
 
 - a. quando l’esazione sembri pregiudicata;
-- b.[^119] quando l’assoggettato non ha domicilio in Svizzera e contravviene alle prescrizioni militari e a quelle che reggono il servizio civile o alle disposizioni sulla tassa d’esenzione applicabili agli assenti dalla Svizzera;
+- b.[^120] quando l’assoggettato non ha domicilio in Svizzera e contravviene alle prescrizioni militari e a quelle che reggono il servizio civile o alle disposizioni sulla tassa d’esenzione applicabili agli assenti dalla Svizzera;
 - c. quando l’assoggettato si appresta ad abbandonare il domicilio in Svizzera.
 
-<sup>2</sup> La richiesta di garanzie deve indicarne la causa giuridica, l’ammontare da garantire e l’ufficio incaricato di riceverle. Essa vale come decreto di sequestro, di cui all’articolo 274 della legge federale dell’11 aprile 1889[^120] sulla esecuzione e sul fallimento, ed è parificata a una sentenza esecutiva, di cui all’articolo 80 della medesima legge. L’azione intesa a revocare il sequestro non è ammessa.
+<sup>2</sup> La richiesta di garanzie deve indicarne la causa giuridica, l’ammontare da garantire e l’ufficio incaricato di riceverle. Essa vale come decreto di sequestro, di cui all’articolo 274 della legge federale dell’11 aprile 1889[^121] sulla esecuzione e sul fallimento, ed è parificata a una sentenza esecutiva, di cui all’articolo 80 della medesima legge. L’azione intesa a revocare il sequestro non è ammessa.
 
-<sup>3</sup> Contro la richiesta di garanzie è ammissibile, nel termine di 30 giorni dalla notificazione, il ricorso alla commissione cantonale di ricorso. È applicabile l’articolo 31 capoverso 3.[^121]
+<sup>3</sup> Contro la richiesta di garanzie è ammissibile, nel termine di 30 giorni dalla notificazione, il ricorso alla commissione cantonale di ricorso. È applicabile l’articolo 31 capoverso 3.[^122]
 
-<sup>4</sup> Il ricorso contro la richiesta di garanzie non ha effetto sospensivo.[^122]
+<sup>4</sup> Il ricorso contro la richiesta di garanzie non ha effetto sospensivo.[^123]
 
-###### Art. 37[^123] Proroga e condono
+###### Art. 37[^124] Proroga e condono
 
-<sup>1</sup> Se il pagamento entro il termine prescritto della tassa militare e delle spese dovesse essere particolarmente gravoso per l’assoggettato, può essere concessa una proroga del termine oppure la possibilità di pagare a rate. In tali casi si può rinunciare alla riscossione degli interessi.[^124]
+<sup>1</sup> Se il pagamento entro il termine prescritto della tassa militare e delle spese dovesse essere particolarmente gravoso per l’assoggettato, può essere concessa una proroga del termine oppure la possibilità di pagare a rate. In tali casi si può rinunciare alla riscossione degli interessi.[^125]
 
-<sup>2</sup> A istanza scritta dell’interessato, la tassa militare[^125] e le spese possono essere condonate, del tutto o in parte, qualora il pagamento avesse conseguenze eccessivamente gravose per l’interessato, in particolare se questi si trova nel bisogno o se possa occorrere che pagando vi abbia a cadere.
+<sup>2</sup> A istanza scritta dell’interessato, la tassa militare[^126] e le spese possono essere condonate, del tutto o in parte, qualora il pagamento avesse conseguenze eccessivamente gravose per l’interessato, in particolare se questi si trova nel bisogno o se possa occorrere che pagando vi abbia a cadere.
 
-###### Art. 38 Prescrizione[^126]
+###### Art. 38 Prescrizione[^127]
 
-<sup>1</sup> La tassa si prescrive in cinque anni. Il termine di prescrizione decorre dalla fine dell’anno civile successivo all’anno in cui la tassazione dell’imposta federale diretta è passata in giudicato. Una tassa sottratta non si prescrive fintanto che non siano prescritte l’azione penale e l’esecuzione della pena. La tassa stabilita sulla base di una dichiarazione speciale si prescrive in cinque anni a decorrere dalla fine dell’anno di assoggettamento.[^127]
+<sup>1</sup> La tassa si prescrive in cinque anni. Il termine di prescrizione decorre dalla fine dell’anno civile successivo all’anno in cui la tassazione dell’imposta federale diretta è passata in giudicato. Una tassa sottratta non si prescrive fintanto che non siano prescritte l’azione penale e l’esecuzione della pena. La tassa stabilita sulla base di una dichiarazione speciale si prescrive in cinque anni a decorrere dalla fine dell’anno di assoggettamento.[^128]
 
 <sup>2</sup> La prescrizione non comincia, ed è sospesa, durante la procedura di reclamo, o di ricorso, e fintanto che nessuna delle persone tenute al pagamento ha il domicilio in Svizzera.
 
@@ -446,7 +454,7 @@ L’autorità incaricata dell’esazione può esigere garanzie per le tasse dell
 
 La prescrizione è interrotta:
 
-- a.[^128] ogni volta che sia ordinata la ricerca dell’assoggettato che ha violato l’obbligo di notificazione militare o del servizio civile;
+- a.[^129] ogni volta che sia ordinata la ricerca dell’assoggettato che ha violato l’obbligo di notificazione militare o del servizio civile;
 - b. ogni volta che un atto ufficiale inteso ad accertare, o a esigere, la tassa sia fatto noto a una persona tenuta a pagarla;
 - c. ogni volta che una persona tenuta a pagare la tassa riconosca espressamente il debito.
 
@@ -454,7 +462,7 @@ In ogni caso d’interruzione, incomincia a decorrere una nuova prescrizione.
 
 <sup>4</sup> La sospensione e l’interruzione non possono differire la prescrizione oltre cinque anni.
 
-# Capitolo settimo:[^129] Rimborso della tassa
+# Capitolo settimo:[^130] Rimborso della tassa
 
 ###### Art. 39
 
@@ -477,7 +485,7 @@ La tassa è rimborsata:
 
 # Capitolo ottavo: Disposizioni penali
 
-###### Art. 40[^130] Frode
+###### Art. 40[^131] Frode
 
 Chiunque, al fine di sottrarsi al pagamento di una tassa o di procacciare a sé o a un terzo un altro indebito profitto pecuniario, forma un documento falso o altera un documento vero o forma un documento suppositizio, o fa uso, a scopo d’inganno, di un tale documento formato o alterato da un terzo, è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
@@ -489,11 +497,11 @@ Chiunque, al fine di sottrarsi al pagamento di una tassa o di procacciare a sé 
 
 <sup>3</sup> Il tentativo di sottrazione e la complicità sono punibili.
 
-<sup>4</sup> La sottrazione e la pena applicabile in caso di sottrazione si prescrivono in cinque anni.[^131]
+<sup>4</sup> La sottrazione e la pena applicabile in caso di sottrazione si prescrivono in cinque anni.[^132]
 
 <sup>5</sup> L’assoggettato, indipendentemente dalla punibilità di una data persona, è tenuto a pagare o a restituire la tassa non riscossa o rimborsata o condonata a torto. L’esazione complementare è fatta valere mediante decisione di tassazione, con riserva del reclamo e del ricorso.
 
-###### Art. 42[^132]
+###### Art. 42[^133]
 
 ###### Art. 43 Inosservanza di prescrizioni d’ordine
 
@@ -501,37 +509,37 @@ Chiunque, intenzionalmente o per negligenza, non si conforma, nonostante diffida
 
 ###### Art. 44 Azione penale e giudizio
 
-<sup>1</sup> L’azione penale e il giudizio delle infrazioni alla presente legge spettano alle autorità del Cantone di tassazione; sono disciplinati dal Codice di procedura penale del 5 ottobre 2007[^133].[^134]
+<sup>1</sup> L’azione penale e il giudizio delle infrazioni alla presente legge spettano alle autorità del Cantone di tassazione; sono disciplinati dal Codice di procedura penale del 5 ottobre 2007[^134].[^135]
 
-<sup>2</sup> L’amministrazione cantonale della tassa d’esenzione è competente a giudicare le infrazioni, quando non sono adempiute le condizioni richieste per l’inflizione di una pena privativa della libertà.[^135] Ove quell’amministrazione reputi che tali condizioni sono adempiute, essa trasmette gli atti all’autorità cui spetta l’azione penale ordinaria.
+<sup>2</sup> L’amministrazione cantonale della tassa d’esenzione è competente a giudicare le infrazioni, quando non sono adempiute le condizioni richieste per l’inflizione di una pena privativa della libertà.[^136] Ove quell’amministrazione reputi che tali condizioni sono adempiute, essa trasmette gli atti all’autorità cui spetta l’azione penale ordinaria.
 
 <sup>3</sup> L’amministrazione deve notificare per iscritto la decisione amministrativa all’incolpato e informarlo che ha la facoltà di rivolgersi ad essa, nel termine di 30 giorni dalla notificazione, per chiedere una decisione giudiziaria.
 
-<sup>4</sup> Se la decisione giudiziaria è chiesta tempestivamente, l’amministrazione trasmette gli atti al giudice penale. Qualora la decisione giudiziaria non sia chiesta tempestivamente, la decisione amministrativa è equiparata a una sentenza passata in giudicato.[^136]
+<sup>4</sup> Se la decisione giudiziaria è chiesta tempestivamente, l’amministrazione trasmette gli atti al giudice penale. Qualora la decisione giudiziaria non sia chiesta tempestivamente, la decisione amministrativa è equiparata a una sentenza passata in giudicato.[^137]
 
 # Capitolo nono: Regolamento dei conti con la Confederazione
 
 ###### Art. 45
 
-<sup>1</sup> I Cantoni versano alla Confederazione il gettito lordo della tassa d’esenzione, detratto un emolumento di riscossione, nel termine di 30 giorni dalla fine dell’anno civile di riscossione.[^137]
+<sup>1</sup> I Cantoni versano alla Confederazione il gettito lordo della tassa d’esenzione, detratto un emolumento di riscossione, nel termine di 30 giorni dalla fine dell’anno civile di riscossione.[^138]
 
-<sup>2</sup> Per gettito lordo, s’intende l’ammontare delle tasse e degli interessi riscossi dai Cantoni in virtù delle loro competenze in materia di tassazione, detratto quello delle tasse che fossero state rimborsate ai sensi dell’articolo 39.[^138]
+<sup>2</sup> Per gettito lordo, s’intende l’ammontare delle tasse e degli interessi riscossi dai Cantoni in virtù delle loro competenze in materia di tassazione, detratto quello delle tasse che fossero state rimborsate ai sensi dell’articolo 39.[^139]
 
-<sup>3</sup> L’emolumento di riscossione ammonta al 20 per cento del gettito lordo della tassa d’esenzione.[^139]
+<sup>3</sup> L’emolumento di riscossione ammonta al 20 per cento del gettito lordo della tassa d’esenzione.[^140]
 
 # Capitolo decimo: Disposizioni finali e transitorie
 
-###### Art. 46[^140]
+###### Art. 46[^141]
 
 L’uso di documenti nella procedura d’applicazione della presente legge non comporta l’obbligo di pagare tasse di bollo cantonali.
 
-###### Art. 47 Competenze del Consiglio federale[^141]
+###### Art. 47 Competenze del Consiglio federale[^142]
 
-<sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione. Disciplina in particolare la tassazione e la riscossione della tassa militare[^142] degli assoggettati con congedo per l’estero, nonché la revisione delle decisioni e sentenze passate in giudicato.[^143]
+<sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione. Disciplina in particolare la tassazione e la riscossione della tassa militare[^143] degli assoggettati con congedo per l’estero, nonché la revisione delle decisioni e sentenze passate in giudicato.[^144]
 
-<sup>2</sup> Il Consiglio federale può estendere l’applicazione della presente legge ai cittadini di uno Stato straniero, domiciliati in Svizzera, qualora quello Stato sottoponga i cittadini svizzeri a un servizio militare o civile personale o al pagamento di una tassa d’esenzione.[^144]
+<sup>2</sup> Il Consiglio federale può estendere l’applicazione della presente legge ai cittadini di uno Stato straniero, domiciliati in Svizzera, qualora quello Stato sottoponga i cittadini svizzeri a un servizio militare o civile personale o al pagamento di una tassa d’esenzione.[^145]
 
-<sup>3</sup> ...[^145]
+<sup>3</sup> ...[^146]
 
 ###### Art. 48 Abrogazioni
 
@@ -541,34 +549,34 @@ L’uso di documenti nella procedura d’applicazione della presente legge non c
 
 Sono segnatamente abrogate:
 
-- a. la legge federale del 28 giugno 1878[^146] sulla tassa d’esenzione dal servizio militare;
-- b. la legge federale del 29 marzo 1901[^147] che completa quella del 28 giugno 1878 sulla tassa d’esenzione dal servizio militare;
-- c. il decreto federale del 4 aprile 1946[^148] concernente il computo del servizio militare prestato pel calcolo della tassa militare;
-- d. l’articolo 166 dell’Organizzazione militare del 12 aprile 1907[^149].
+- a. la legge federale del 28 giugno 1878[^147] sulla tassa d’esenzione dal servizio militare;
+- b. la legge federale del 29 marzo 1901[^148] che completa quella del 28 giugno 1878 sulla tassa d’esenzione dal servizio militare;
+- c. il decreto federale del 4 aprile 1946[^149] concernente il computo del servizio militare prestato pel calcolo della tassa militare;
+- d. l’articolo 166 dell’Organizzazione militare del 12 aprile 1907[^150].
 
-###### Art. 49 Entrata in vigore[^150]
+###### Art. 49 Entrata in vigore[^151]
 
 <sup>1</sup> Il Consiglio federale fissa la data in cui la presente legge entra in vigore.
 
-<sup>2</sup> e <sup>3</sup> ...[^151]
+<sup>2</sup> e <sup>3</sup> ...[^152]
 
-Data dell’entrata in vigore: 1° gennaio 1960[^152]
+Data dell’entrata in vigore: 1° gennaio 1960[^153]
 
-# Disposizioni finali della modifica del 22 giugno 1979[^153]
+# Disposizioni finali della modifica del 22 giugno 1979[^154]
 
 II
 
-<sup>1</sup> Il decreto federale del 9 ottobre 1964[^154] sulla tassa d’esenzione dal servizio militare per le classi di landsturm è abrogato.
+<sup>1</sup> Il decreto federale del 9 ottobre 1964[^155] sulla tassa d’esenzione dal servizio militare per le classi di landsturm è abrogato.
 
-<sup>2</sup> ...[^155]
+<sup>2</sup> ...[^156]
 
 III
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore e l’anno di assoggettamento a cui essa è applicabile per la prima volta.[^156]
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore e l’anno di assoggettamento a cui essa è applicabile per la prima volta.[^157]
 
-# Disposizioni finali della modifica del 17 giugno 1994[^157]
+# Disposizioni finali della modifica del 17 giugno 1994[^158]
 
 III
 
@@ -580,9 +588,9 @@ IV
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale determina l’entrata in vigore della presente legge e l’anno di assoggettamento cui essa si applica per la prima volta.[^158]
+<sup>2</sup> Il Consiglio federale determina l’entrata in vigore della presente legge e l’anno di assoggettamento cui essa si applica per la prima volta.[^159]
 
-# Disposizioni transitorie della modifica del 16 marzo 2018[^159]
+# Disposizioni transitorie della modifica del 16 marzo 2018[^160]
 
 <sup>1</sup> La tassa d’esenzione finale di cui all’articolo 9*a* è riscossa per la prima volta sugli obbligati al servizio che sono prosciolti dall’obbligo di prestare servizio l’anno successivo a quello in cui entra in vigore la presente modifica.
 
@@ -687,63 +695,64 @@ IV
 [^97]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
 [^98]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733; FF 1978 II 913).
 [^99]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
-[^100]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733; FF 1978 II 913).
-[^101]: Introdotto dal n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733; FF 1978 II 913).
-[^102]: RS 173.110
-[^103]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
-[^104]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
-[^105]: RS 172.021
-[^106]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
-[^107]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
-[^108]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^100]: Introdotto dal n. I 9 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2024 (RU 2021 673; FF 2020 4215).
+[^101]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733; FF 1978 II 913).
+[^102]: Introdotto dal n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733; FF 1978 II 913).
+[^103]: RS 173.110
+[^104]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
+[^105]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
+[^106]: RS 172.021
+[^107]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^108]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
 [^109]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
 [^110]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
-[^111]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085; FF 2008 2255).
-[^112]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
-[^113]: RS 281.1
-[^114]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
-[^115]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777 2784art. 1; FF 1993 II 639).
-[^116]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
-[^117]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^111]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^112]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085; FF 2008 2255).
+[^113]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^114]: RS 281.1
+[^115]: Introdotto dal n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^116]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777 2784art. 1; FF 1993 II 639).
+[^117]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
 [^118]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
-[^119]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 1445; FF 1994 III 1445).
-[^120]: RS 281.1
-[^121]: Nuovo testo giusta il n. 62 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^122]: Introdotto dal n. 62 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^123]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777 2784art. 1; FF 1993 II 639).
-[^124]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
-[^125]: Ora: «tassa».
-[^126]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733; FF 1978 II 913).
-[^127]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
-[^128]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 1445; FF 1994 III 1445).
-[^129]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
-[^130]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085; FF 2008 2255).
+[^119]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^120]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 1445; FF 1994 III 1445).
+[^121]: RS 281.1
+[^122]: Nuovo testo giusta il n. 62 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^123]: Introdotto dal n. 62 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^124]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777 2784art. 1; FF 1993 II 639).
+[^125]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^126]: Ora: «tassa».
+[^127]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733; FF 1978 II 913).
+[^128]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
+[^129]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 1445; FF 1994 III 1445).
+[^130]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
 [^131]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085; FF 2008 2255).
-[^132]: Abrogato dal n. I della LF del 17 giu. 1994, con effetto dal 1° gen. 1995 (RU 1994 2777; FF 1993 II 639).
-[^133]: RS 312.0
-[^134]: Nuovo testo giusta il n. II 20 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^135]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 1445; FF 1994 III 1445).
-[^136]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
-[^137]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 327; FF 1999 6784).
-[^138]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
-[^139]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 327; FF 1999 6784).
-[^140]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
-[^141]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733; FF 1978 II 913).
-[^142]: Ora: «tassa».
-[^143]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777 2784art. 1; FF 1993 II 639).
-[^144]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 1445; FF 1994 III 1445).
-[^145]: Introdotto dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 1085; FF 2008 2255).
-[^146]: [CS 5 151]
-[^147]: [CS 5 155]
-[^148]: [CS 5 184]
-[^149]: [CS 5 3; RU 1948 365, 1949 1525 art. 1 a 3, 5 lett. a – d, 1952 339 346 art. 2, 1959 2125 art. 48 cpv. 2 lett. d, 1961 241, 1968 74 n. I, III, 1970 46, 1972 1069 art. 15 n. 3, 1975 11, 1984 1324, 1990 1882, 1991 857 all. n. 10 1412, 1992 288 all. n. 20 2521 art. 55 n. 3 2392 n. I 2, 1993 901 all. n. 5 3043 all. n. 2, 1994 1622 art. 22 cpv. 2, 1997 2022 art. 72 lett. e. RU 1995 4093 all. n. 7]
-[^150]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
-[^151]: Abrogati dal n. I della LF del 16 mar. 2018, con effetto dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
-[^152]: DCF del 14 dic. 1959
-[^153]: RU 1979 1733; FF 1978 II 913.
-[^154]: [RU 1964 914]
-[^155]: Abrogato dal n. 8 dell’all. alla LF del 22 giu. 1990, con effetto dal 1° gen. 1991 (RU 1990 1882; FF 1989 II 942).
-[^156]: Essa si applica per la prima volta per l’anno 1979 (cpv. 2 del DCF del 7 nov. 1979 – RU 1979 1739).
-[^157]: RU 1994 2777; FF 1993 II 639
-[^158]: Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 – RU 1994 2874).
-[^159]: RU 2018 3269; FF 2017 5277
+[^132]: Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010 (RU 2009 1085; FF 2008 2255).
+[^133]: Abrogato dal n. I della LF del 17 giu. 1994, con effetto dal 1° gen. 1995 (RU 1994 2777; FF 1993 II 639).
+[^134]: RS 312.0
+[^135]: Nuovo testo giusta il n. II 20 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^136]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 1445; FF 1994 III 1445).
+[^137]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^138]: Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 327; FF 1999 6784).
+[^139]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^140]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 327; FF 1999 6784).
+[^141]: Nuovo testo giusta il n. I della LF del 4 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 3707; FF 2002 768).
+[^142]: Nuovo testo giusta il n. I della LF del 22 giu. 1979, in vigore dal 1° gen. 1980 (RU 1979 1733; FF 1978 II 913).
+[^143]: Ora: «tassa».
+[^144]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2777 2784art. 1; FF 1993 II 639).
+[^145]: Nuovo testo giusta il n. 9 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 1445; FF 1994 III 1445).
+[^146]: Introdotto dal n. I della LF del 22 giu. 1979 (RU 1979 1733; FF 1978 II 913). Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 1085; FF 2008 2255).
+[^147]: [CS 5 151]
+[^148]: [CS 5 155]
+[^149]: [CS 5 184]
+[^150]: [CS 5 3; RU 1948 365; 1949 1525 art. 1 a 3, 5 lett. a – d; 1952 339, 346 art. 2; 1959 2125 art. 48 cpv. 2 lett. d; 1961 241; 1968 74 n. I, III; 1970 46; 1972 1069 art. 15 n. 3; 1975 11; 1984 1324; 1990 1882; 1991 857 all. n. 10, 1412; 1992 288 all. n. 20, 2521 art. 55 n. 3, 2392 n. I 2; 1993 901 all. n. 5, 3043 all. n. 2; 1994 1622 art. 22 cpv. 2; 1997 2022 art. 72 lett. e. RU 1995 4093 all. n. 7]
+[^151]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
+[^152]: Abrogati dal n. I della LF del 16 mar. 2018, con effetto dal 1° gen. 2019 (RU 2018 3269; FF 2017 5277).
+[^153]: DCF del 14 dic. 1959
+[^154]: RU 1979 1733; FF 1978 II 913.
+[^155]: [RU 1964 914]
+[^156]: Abrogato dal n. 8 dell’all. alla LF del 22 giu. 1990, con effetto dal 1° gen. 1991 (RU 1990 1882; FF 1989 II 942).
+[^157]: Essa si applica per la prima volta per l’anno 1979 (cpv. 2 del DCF del 7 nov. 1979 – RU 1979 1739).
+[^158]: RU 1994 2777; FF 1993 II 639
+[^159]: Essa si applica per la prima volta per l’anno 1995 (art. 1 dell’O del 9 nov. 1994 – RU 1994 2874).
+[^160]: RU 2018 3269; FF 2017 5277
