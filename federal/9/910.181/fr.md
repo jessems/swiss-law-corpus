@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20230101-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DEFR<br>sur l’agriculture biologique
 
-du 22 septembre 1997 (État le 1<sup>er</sup> janvier 2023)
+du 22 septembre 1997 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^1],
 
@@ -112,36 +112,24 @@ Sont interdits les additifs pour l’alimentation animale et les auxiliaires tec
 Pour la transformation des aliments biologiques pour animaux et pour l’alimentation des animaux élevés selon les prescriptions de la présente ordonnance, seuls peuvent être utilisés les produits suivants:
 
 - a. matières premières d’aliments pour animaux, sous forme biologique;
-- b. matières premières d’aliments pour animaux et additifs pour l’alimentation animale selon l’annexe 7, partie A, ch. 1, et partie B;
-- c. matières premières d’aliments pour animaux, sous une forme non biologique, selon l’annexe 7, partie A, ch. 2, pour autant qu’elles ont été produites ou préparées sans recours à un solvant chimique;
-- d.
-  épices, herbes aromatiques, et mélasses, sous une forme non biologique, pour autant:
-  - 1. qu’ils ne sont pas disponibles sous une forme biologique,
-  - 2. qu’ils ont été produits ou préparés sans recours à un solvant chimique, et
-  - 3. que leur incorporation se limite à 1 % de la ration alimentaire annuelle totale de chaque catégorie d’animaux; ce chiffre est calculé en pourcentage de matière sèche des aliments pour animaux d’origine agricole;
-- e. matières premières d’aliments pour animaux d’origine animale, sous une forme biologique;
-- f.
-  produits de la pêche respectant le principe d’exploitation durable, pour autant:
-  - 1. qu’ils ont été produits ou préparés sans recours à un solvant chimique,
-  - 2. qu’ils sont utilisés uniquement pour les animaux non herbivores,
-  - 3. que les hydrolysats de protéines de poisson sont utilisés uniquement pour les jeunes animaux;
-- g. sel sous forme de sel marin ou de sel gemme brut de mine.
+- b. matières premières d’aliments pour animaux et additifs pour l’alimentation animale selon l’annexe 7;
+- c. sel sous forme de sel marin ou obtenu à partir de gisements de sel gemme.[^29]
 
-<sup>2</sup> Les dispositions de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^29] sont réservées.
+<sup>2</sup> Les dispositions de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^30] sont réservées.
 
-###### Art. 4c[^30] Produits de nettoyage et de désinfection
+###### Art. 4c[^31] Produits de nettoyage et de désinfection
 
 Les produits de nettoyage et de désinfection selon l’annexe 8 sont autorisés dans la garde biologique des animaux de rente.
 
-###### Art. 4d[^31]
+###### Art. 4d[^32]
 
-###### Art. 4e[^32] Transmission des données par les organismes de certification
+###### Art. 4e[^33] Transmission des données par les organismes de certification
 
 <sup>1</sup> Les données de l’année précédente doivent être transmises à l’Office fédéral de l’agriculture (OFAG) chaque année avant le 31 janvier.
 
 <sup>2</sup> Les organismes de certification transmettent les données du rapport annuel visées à l’art. 30*d*, al. 3, de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique en utilisant les modèles figurant à l’annexe 12 de la présente ordonnance. L’organe compétent du contrôle cantonal des denrées alimentaires peut réclamer aux organes de certification le rapport annuel sur les entreprises de leur canton.
 
-# Section 2[^33] Exigences concernant l’apiculture et les produits apicoles
+# Section 2[^34] Exigences concernant l’apiculture et les produits apicoles
 
 ###### Art. 5 Surface agricole utile
 
@@ -165,21 +153,21 @@ Les produits des exploitations apicoles ne disposant pas de surface agricole uti
 
 <sup>2</sup> Aux fins du renouvellement de l’effectif, 10 % par an de reines et d’essaims ne répondant pas aux dispositions de la présente ordonnance peuvent être intégrés à l’unité biologique, à condition d’être placés dans des ruches dont les rayons ou les cires gaufrées proviennent d’unités biologiques. Dans ce cas, il n’y a pas de période de reconversion.
 
-<sup>2bis</sup> Aux fins des épreuves de performance visées à l’art. 4 de l’ordonnance du 14 novembre 2007 sur l’élevage[^34], des abeilles qui ne proviennent pas d’exploitations biologiques peuvent être détenues dans l’exploitation biologique, à condition d’être placées dans des ruches dont les rayons ou les cires gaufrées proviennent d’unités biologiques. Dans ce cas, il n’y a pas de période de reconversion.[^35]
+<sup>2bis</sup> Aux fins des épreuves de performance visées à l’art. 4 de l’ordonnance du 14 novembre 2007 sur l’élevage[^35], des abeilles qui ne proviennent pas d’exploitations biologiques peuvent être détenues dans l’exploitation biologique, à condition d’être placées dans des ruches dont les rayons ou les cires gaufrées proviennent d’unités biologiques. Dans ce cas, il n’y a pas de période de reconversion.[^36]
 
-<sup>3</sup> En cas de mortalité élevée causée par des maladies ou par des catastrophes, il est possible, après approbation écrite de l’organisme de certification, de reconstituer l’effectif par l’achat de colonies traditionnelles, lorsque des colonies conformes aux prescriptions de la présente ordonnance ne sont pas disponibles; la période de reconversion d’un an est requise en l’espèce.[^36]
+<sup>3</sup> En cas de mortalité élevée causée par des maladies ou par des catastrophes, il est possible, après approbation écrite de l’organisme de certification, de reconstituer l’effectif par l’achat de colonies traditionnelles, lorsque des colonies conformes aux prescriptions de la présente ordonnance ne sont pas disponibles; la période de reconversion d’un an est requise en l’espèce.[^37]
 
 ###### Art. 9 Emplacement des ruches
 
 L’emplacement de la ruche doit:
 
 - a. être tel que, dans un rayon de 3 km, les sources de nectar et de pollen soient constituées essentiellement de cultures produites selon le mode biologique et/ou d’une flore spontanée visée au chap. 2 de l’ordonnance sur l’agriculture biologique, ou encore de cultures non conformes à la présente ordonnance; l’entretien de ces dernières doit toutefois être assuré par des méthodes compatibles avec les exigences des prestations écologiques requises, c’est-à-dire ayant un impact minimal sur la qualité biologique des produits apicoles.
-- b.[^37] être suffisamment éloigné de toute source de pollution susceptible de contaminer les produits apicoles ou de nuire à la santé des abeilles. L’organisme de certification définit des mesures propres à garantir le respect de ces exigences. Les dispositions de la présente lettre ne s’appliquent ni aux régions sans floraison ni à la période de sommeil des colonies.
+- b.[^38] être suffisamment éloigné de toute source de pollution susceptible de contaminer les produits apicoles ou de nuire à la santé des abeilles. L’organisme de certification définit des mesures propres à garantir le respect de ces exigences. Les dispositions de la présente lettre ne s’appliquent ni aux régions sans floraison ni à la période de sommeil des colonies.
 - c. garantir que les abeilles disposent de sources naturelles suffisantes de nectar, de miellat, de pollen et d’eau.
 
 ###### Art. 10 Registre des emplacements
 
-<sup>1</sup> L’apiculteur fournit à l’organisme de certification une carte à l’échelle appropriée, indiquant l’emplacement des ruches (information sur les champs, le terrain), la miellée, le nombre de colonies, les entrepôts pour la production et éventuellement les lieux où sont effectuées certaines opérations de transformation et/ou d’emballage. Si le DEFR n’a pas désigné de zone ou de région visée à l’art. 16*h*, al. 3, de l’ordonnance sur l’agriculture biologique, l’exploitant fournit à l’organisme de certification la documentation et les justificatifs appropriés, y compris les analyses appropriées, si nécessaire, prouvant que les zones accessibles à ses colonies répondent aux conditions prévues dans la présente ordonnance.[^38]
+<sup>1</sup> L’apiculteur fournit à l’organisme de certification une carte à l’échelle appropriée, indiquant l’emplacement des ruches (information sur les champs, le terrain), la miellée, le nombre de colonies, les entrepôts pour la production et éventuellement les lieux où sont effectuées certaines opérations de transformation et/ou d’emballage. Si le DEFR n’a pas désigné de zone ou de région visée à l’art. 16*h*, al. 3, de l’ordonnance sur l’agriculture biologique, l’exploitant fournit à l’organisme de certification la documentation et les justificatifs appropriés, y compris les analyses appropriées, si nécessaire, prouvant que les zones accessibles à ses colonies répondent aux conditions prévues dans la présente ordonnance.[^39]
 
 <sup>2</sup> L’organisme de certification doit être informé des déplacements des ruches dans un délai convenu avec lui (p. ex. registre des migrations).
 
@@ -188,7 +176,7 @@ L’emplacement de la ruche doit:
 Chaque colonie doit être inscrite dans un registre des colonies qui renseigne sur:
 
 - a. l’emplacement de la ruche;
-- b. l’identification des colonies (en vertu de l’O du 27 juin 1995 sur les épizooties[^39]: contrôle d’effectif des colonies d’abeilles);
+- b. l’identification des colonies (en vertu de l’O du 27 juin 1995 sur les épizooties[^40]: contrôle d’effectif des colonies d’abeilles);
 - c. l’alimentation artificielle;
 - d. le retrait des rayons et les opérations d’extraction.
 
@@ -198,7 +186,7 @@ Chaque colonie doit être inscrite dans un registre des colonies qui renseigne s
 
 <sup>2</sup> La colonie d’abeilles peut être alimentée artificiellement lorsque les réserves constituées par cette dernière ne sont pas suffisantes. L’alimentation artificielle doit être constituée de miel issu de l’apiculture biologique, provenant de préférence de la même unité biologique.
 
-<sup>3</sup> Pour l’alimentation artificielle il est possible d’utiliser, avec l’approbation de l’organisme de certification, du sirop de sucre ou des pâtes à sucre produits biologiquement au lieu de miel issu de l’agriculture biologique, en particulier lorsque des conditions climatiques provoquant la cristallisation du miel l’exigent (p. ex. formation de miel à mélicitose).[^40]
+<sup>3</sup> Pour l’alimentation artificielle il est possible d’utiliser, avec l’approbation de l’organisme de certification, du sirop de sucre ou des pâtes à sucre produits biologiquement au lieu de miel issu de l’agriculture biologique, en particulier lorsque des conditions climatiques provoquant la cristallisation du miel l’exigent (p. ex. formation de miel à mélicitose).[^41]
 
 <sup>4</sup> La colonie ne peut être alimentée artificiellement qu’entre la dernière récolte de miel et les quinze jours précédant le début de la miellée suivante.
 
@@ -217,7 +205,7 @@ La prévention des maladies dans l’apiculture se fonde sur:
 
 ###### Art. 14 Traitement vétérinaire
 
-<sup>1</sup> Les colonies d’abeilles malades et contaminées doivent être traitées immédiatement conformément à l’ordonnance du 27 juin 1995 sur les épizooties[^41]. Elles doivent, s’il y a lieu, être transférées dans des ruches d’isolement.
+<sup>1</sup> Les colonies d’abeilles malades et contaminées doivent être traitées immédiatement conformément à l’ordonnance du 27 juin 1995 sur les épizooties[^42]. Elles doivent, s’il y a lieu, être transférées dans des ruches d’isolement.
 
 <sup>2</sup> Ne peuvent être administrés que les médicaments vétérinaires homologués par l’Institut suisse des produits thérapeutiques. Font exception les acides formique, lactique, acétique et oxalique ainsi que le menthol, le thymol, l’eucalyptol et le camphre, utilisés dans la lutte contre la varroase.
 
@@ -235,9 +223,9 @@ La prévention des maladies dans l’apiculture se fonde sur:
 
 <sup>1</sup> La destruction des abeilles dans les rayons pour récolter des produits apicoles est interdite.
 
-<sup>2</sup> Toute mutilation telle que le rognage des ailes des reines est interdite. Est excepté le rognage des ailes des reines aux fins des épreuves de performance visées à l’art. 4 de l’ordonnance du 14 novembre 2007 sur l’élevage[^42].[^43]
+<sup>2</sup> Toute mutilation telle que le rognage des ailes des reines est interdite. Est excepté le rognage des ailes des reines aux fins des épreuves de performance visées à l’art. 4 de l’ordonnance du 14 novembre 2007 sur l’élevage[^43].[^44]
 
-<sup>3</sup> L’élimination des anciennes reines aux fins de remplacement est autorisée. Seront utilisés de préférence des procédés de sélection et de multiplication naturels. Il sera tenu compte, en l’occurrence, de la fièvre d’essaimage. L’utilisation d’abeilles génétiquement modifiées est interdite.[^44]
+<sup>3</sup> L’élimination des anciennes reines aux fins de remplacement est autorisée. Seront utilisés de préférence des procédés de sélection et de multiplication naturels. Il sera tenu compte, en l’occurrence, de la fièvre d’essaimage. L’utilisation d’abeilles génétiquement modifiées est interdite.[^45]
 
 <sup>4</sup> L’élimination du couvain de faux-bourdons n’est autorisée que pour endiguer la varroase.
 
@@ -263,22 +251,22 @@ La prévention des maladies dans l’apiculture se fonde sur:
 
 <sup>7</sup> Seules les substances appropriées énumérées à l’annexe 8 sont autorisées pour le nettoyage et la désinfection du matériel, des bâtiments, des équipements et des ustensiles ou des produits utilisés en apiculture.
 
-# Section 2a[^45] Certificats de contrôle pour les importations
+# Section 2a[^46] Certificats de contrôle pour les importations
 
-###### Art. 16a[^46] Gestion des droits d’accès à Traces
+###### Art. 16a[^47] Gestion des droits d’accès à Traces
 
 <sup>1</sup> L’OFAG informe l’organe compétent de la Commission européenne à qui il a octroyé les droits d’accès à Traces et coordonne avec cet organe la collaboration et les contacts relatifs à Traces.
 
 <sup>2</sup> Il met à jour les droits d’accès en cas de modifications.
 
-###### Art. 16b[^47] Délivrance du certificat de contrôle
+###### Art. 16b[^48] Délivrance du certificat de contrôle
 
 <sup>1</sup>
 
 Le certificat de contrôle doit être délivré avant que l’envoi quitte le pays tiers d’exportation ou d’origine:
 
 - a. par l’autorité ou l’organisme de certification du producteur ou transformateur;
-- b. si la dernière opération de préparation n’est pas réalisée par le producteur ou le transformateur, mais par une autre entreprise: par l’autorité ou l’organisme de certification de cette entreprise.[^48]
+- b. si la dernière opération de préparation n’est pas réalisée par le producteur ou le transformateur, mais par une autre entreprise: par l’autorité ou l’organisme de certification de cette entreprise.[^49]
 
 <sup>2</sup>
 
@@ -301,11 +289,11 @@ L’autorité ou l’organisme de certification doit, avant de délivrer le cert
   - 2. s’assurer que le produit a été contrôlé par une autorité ou un organisme de certification habilité à le faire conformément à l’art. 23 ou 23*a* de l’ordonnance sur l’agriculture biologique, et
   - 3. le cas échéant, effectuer un contrôle de la marchandise conformément à l’évaluation des risques.
 
-<sup>4</sup> Avant que l’envoi quitte le pays tiers d’exportation ou d’origine, l’autorité ou l’organisme de certification doit confirmer par la déclaration faite sous la rubrique 18 du certificat de contrôle que le produit concerné a été produit conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement (CE) n<sup>o</sup> 834/2007[^49].[^50]
+<sup>4</sup> Avant que l’envoi quitte le pays tiers d’exportation ou d’origine, l’autorité ou l’organisme de certification doit confirmer par la déclaration faite sous la rubrique 18 du certificat de contrôle que le produit concerné a été produit conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement (CE) n<sup>o</sup> 834/2007[^50].[^51]
 
 ###### Art. 16c Exigences relatives au certificat de contrôle
 
-<sup>1</sup> Le certificat de contrôle doit être établi conformément à l’annexe 9, partie A, ou selon le modèle à l’annexe V du règlement (CE) n<sup>o</sup> 1235/2008[^51]. Il doit être rédigé en allemand, en français, en italien ou en anglais.[^52]
+<sup>1</sup> Le certificat de contrôle doit être établi conformément à l’annexe 9, partie A, ou selon le modèle à l’annexe V du règlement (CE) n<sup>o</sup> 1235/2008[^52]. Il doit être rédigé en allemand, en français, en italien ou en anglais.[^53]
 
 <sup>2</sup> Les modifications apportées après coup doivent être authentifiées par l’autorité ou l’organisme de certification ayant délivré le certificat.
 
@@ -316,14 +304,14 @@ L’autorité ou l’organisme de certification doit, avant de délivrer le cert
 Le certificat de contrôle original est:
 
 - a. la copie imprimée et signée à la main du certificat rempli dans Traces, ou
-- b.[^53]
+- b.[^54]
   un certificat de contrôle muni:
-  - 1. d’une signature électronique avancée au sens de l’art. 2, let. b, de la loi du 18 mars 2016 sur la signature électronique[^54], ou
-  - 2. d’un cachet électronique qualifié au sens de l’art. 3, numéro 27, du règlement (UE) n<sup>o</sup> 910/2014[^55].[^56]
+  - 1. d’une signature électronique avancée au sens de l’art. 2, let. b, de la loi du 18 mars 2016 sur la signature électronique[^55], ou
+  - 2. d’un cachet électronique qualifié au sens de l’art. 3, numéro 27, du règlement (UE) n<sup>o</sup> 910/2014[^56].[^57]
 
-<sup>5</sup> Si le certificat de contrôle original est une copie imprimée et signée à la main du certificat rempli dans Traces, l’autorité ou l’organisme de certification du pays tiers, l’organisme de certification dans le cadre de l’examen visé à l’art. 16*d* et le premier destinataire examinent la conformité de la copie signée avec les données dans Traces, à chaque phase de l’établissement du certificat de contrôle et de sa présentation et lors de l’apposition d’un cachet sur ce dernier.[^57]
+<sup>5</sup> Si le certificat de contrôle original est une copie imprimée et signée à la main du certificat rempli dans Traces, l’autorité ou l’organisme de certification du pays tiers, l’organisme de certification dans le cadre de l’examen visé à l’art. 16*d* et le premier destinataire examinent la conformité de la copie signée avec les données dans Traces, à chaque phase de l’établissement du certificat de contrôle et de sa présentation et lors de l’apposition d’un cachet sur ce dernier.[^58]
 
-###### Art. 16d[^58] Vérification du certificat de contrôle et de l’envoi
+###### Art. 16d[^59] Vérification du certificat de contrôle et de l’envoi
 
 <sup>1</sup> Pour chaque envoi, l’importateur doit présenter le certificat de contrôle à son organisme de certification. Celui-ci ne peut commercialiser et préparer l’envoi que lorsque l’organisme de certification a examiné ledit envoi et rempli la rubrique 20 du certificat de contrôle. L’examen de l’envoi par l’organisme de certification comprend un examen systématique des documents, des contrôles d’identité par sondage, afin de déterminer si les données figurant dans les documents d’accompagnement sont conformes à l’envoi, et des contrôles de marchandises fondés sur une évaluation des risques.
 
@@ -331,7 +319,7 @@ Le certificat de contrôle original est:
 
 <sup>3</sup> Après la réception de l’envoi, le premier titulaire confirme par la déclaration faite sous la rubrique 21 du certificat de contrôle que l’envoi a été reçu conformément à l’annexe 1, ch. 8.5, de l’ordonnance sur l’agriculture biologique. Il transmet ensuite l’original à l’importateur mentionné sous la rubrique 11 du certificat de contrôle. L’importateur est tenu de conserver le certificat de contrôle durant au moins deux ans.
 
-###### Art. 16e[^59] Préparation d’un envoi avant le dédouanement
+###### Art. 16e[^60] Préparation d’un envoi avant le dédouanement
 
 Si un envoi doit faire l’objet d’une ou de plusieurs préparations relevant de l’art. 4, let. c, de l’ordonnance sur l’agriculture biologique, la procédure visée à l’art. 16*d*, al. 1, doit être achevée avant la première préparation. Le numéro de référence de la déclaration en douane pour l’entrepôt douanier ou le perfectionnement actif doit être indiqué dans la rubrique 19 du certificat de contrôle.
 
@@ -339,19 +327,19 @@ Si un envoi doit faire l’objet d’une ou de plusieurs préparations relevant 
 
 <sup>1</sup> Si un envoi doit être subdivisé en plusieurs lots avant le dédouanement, la procédure visée à l’art. 16*d*, al. 1, doit être achevée avant la subdivision.
 
-<sup>2</sup> L’importateur doit en plus transmettre via Traces un certificat de contrôle partiel à son organisme de certification pour chaque lot issu de cette subdivision.[^60]
+<sup>2</sup> L’importateur doit en plus transmettre via Traces un certificat de contrôle partiel à son organisme de certification pour chaque lot issu de cette subdivision.[^61]
 
-<sup>3</sup> Le certificat de contrôle partiel doit être conforme aux exigences prévues à l’annexe 9, partie B.[^61]
+<sup>3</sup> Le certificat de contrôle partiel doit être conforme aux exigences prévues à l’annexe 9, partie B.[^62]
 
-<sup>4</sup> L’organisme de certification de l’importateur confirme, par la déclaration faite sous la rubrique 13, que le certificat de contrôle partiel se rapporte au certificat de contrôle mentionné sous la rubrique 3.[^62]
+<sup>4</sup> L’organisme de certification de l’importateur confirme, par la déclaration faite sous la rubrique 13, que le certificat de contrôle partiel se rapporte au certificat de contrôle mentionné sous la rubrique 3.[^63]
 
 <sup>5</sup> Une copie de chaque certificat de contrôle partiel doit être conservée par l’importateur avec l’original du certificat de contrôle. Le terme «COPIE» ou «DUPLICATA» doit figurer sur cette copie.
 
-<sup>6</sup> …[^63]
+<sup>6</sup> …[^64]
 
-<sup>7</sup> Après la réception d’un lot, le titulaire confirme par la déclaration faite sous la rubrique 14 du certificat de contrôle partiel que l’envoi a été reçu conformément à l’annexe 1, ch. 8.5, de l’ordonnance sur l’agriculture biologique. Il doit conserver le certificat de contrôle partiel durant deux ans au moins.[^64]
+<sup>7</sup> Après la réception d’un lot, le titulaire confirme par la déclaration faite sous la rubrique 14 du certificat de contrôle partiel que l’envoi a été reçu conformément à l’annexe 1, ch. 8.5, de l’ordonnance sur l’agriculture biologique. Il doit conserver le certificat de contrôle partiel durant deux ans au moins.[^65]
 
-# Section 2b[^65] Système d’information sur les semences et le matériel de multiplication végétatif issus de la culture biologique
+# Section 2b[^66] Système d’information sur les semences et le matériel de multiplication végétatif issus de la culture biologique
 
 ###### Art. 16g Enregistrement dans le système d’information
 
@@ -400,21 +388,21 @@ Pour chaque espèce concernée par une notification selon l’art. 16*k*, al. 1,
 - c. la quantité totale de semences et de matériel de multiplication végétatif non biologiques ayant été utilisée par les titulaires d’une attestation;
 - d. les traitements chimiques prescrits pour des raisons tenant à la santé des plantes conformément à l’art. 13*a*, al. 6, de l’ordonnance sur l’agriculture biologique.
 
-# Section 3[^66] Dispositions finales
+# Section 3[^67] Dispositions finales
 
-###### Art. 17[^67]
+###### Art. 17[^68]
 
-###### Art. 18[^68] Entrée en vigueur
+###### Art. 18[^69] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1998.
 
-# Disposition transitoire de la modification du 2 novembre 2006[^69]
+# Disposition transitoire de la modification du 2 novembre 2006[^70]
 
 Les produits biologiques peuvent encore être produits et remis selon les dispositions actuelles de l’annexe 3, parties A et B, jusqu’au 31 décembre 2007. Les stocks existants au 31 décembre 2007 peuvent être écoulés jusqu’à leur épuisement.
 
-# Disposition transitoire de la modification du 1<sup>er</sup> décembre 2011[^70]
+# Disposition transitoire de la modification du 1<sup>er</sup> décembre 2011[^71]
 
-# Dispositions transitoires de la modification du 31 octobre 2012[^71]
+# Dispositions transitoires de la modification du 31 octobre 2012[^72]
 
 <sup>1</sup> Lorsque des aliments pour animaux doivent être achetés pour compléter la base fourragère de l’exploitation destinée à des non ruminants et que des aliments biologiques ne sont pas disponibles en quantité suffisante, l’achat de matières premières riches en protéines non biologiques est autorisé jusqu’au 31 décembre 2015, d’un commun accord avec l’organisme de certification. La part de matières premières riches en protéines ne provenant pas de la culture biologique peut atteindre annuellement 5 %, en matière sèche, de la consommation totale pour les porcins et les volailles. Les matières premières d’aliments pour animaux selon l’annexe 7, partie A, ch. 2 sont considérées comme des matières premières riches en protéines non biologiques pour animaux.
 
@@ -422,15 +410,15 @@ Les produits biologiques peuvent encore être produits et remis selon les dispos
 
 <sup>3</sup>Les stocks existants le 1<sup>er</sup> janvier 2015 d’aliments pour animaux, fabriqués selon le droit actuel peuvent être mis en circulation jusqu’à épuisement des stocks et utilisés pour l’alimentation des animaux jusqu’à la date limite de consommation.
 
-<sup>4</sup> Le délai visé à l’al. 1 est prolongé jusqu’au 31 décembre 2018.[^72]
+<sup>4</sup> Le délai visé à l’al. 1 est prolongé jusqu’au 31 décembre 2018.[^73]
 
-<sup>5</sup> Le délai visé à l’al. 4 est prolongé jusqu’au 31 décembre 2020.[^73]
+<sup>5</sup> Le délai visé à l’al. 4 est prolongé jusqu’au 31 décembre 2020.[^74]
 
-<sup>6</sup> Le délai visé à l’al. 5 est prolongé jusqu’au 31 décembre 2022.[^74]
+<sup>6</sup> Le délai visé à l’al. 5 est prolongé jusqu’au 31 décembre 2022.[^75]
 
-<sup>7</sup> Le délai visé à l’al. 6 pour les porcelets jusqu’à 35 kg et la jeune volaille est prolongé jusqu’au 31 décembre 2025.[^75]
+<sup>7</sup> Le délai visé à l’al. 6 pour les porcelets jusqu’à 35 kg et la jeune volaille est prolongé jusqu’au 31 décembre 2025.[^76]
 
-# Dispositions transitoires relative à la modification du 1<sup>er</sup> septembre 2016[^76]
+# Dispositions transitoires relative à la modification du 1<sup>er</sup> septembre 2016[^77]
 
 <sup>1</sup> Les substances suivantes peuvent être utilisées jusqu’au 31 décembre 2018 pour la fabrication de denrées alimentaires transformées:
 
@@ -441,23 +429,29 @@ Les produits biologiques peuvent encore être produits et remis selon les dispos
 
 <sup>2</sup> Les huiles végétales mentionnées à l’annexe 3*a*, non issues de la production biologique, peuvent être utilisées jusqu’au 31 décembre 2018 pour la fabrication de levures et de produits à base de levures.
 
-<sup>3</sup> Le délai visé à l’al. 1 est prolongé jusqu’au 31 décembre 2019 pour les additifs alimentaires et les auxiliaires technologiques visés à l’al. 1, let. b, c et d.[^77]
+<sup>3</sup> Le délai visé à l’al. 1 est prolongé jusqu’au 31 décembre 2019 pour les additifs alimentaires et les auxiliaires technologiques visés à l’al. 1, let. b, c et d.[^78]
 
-# Dispositions transitoires de la modification du 3 novembre 2021[^78]
+# Dispositions transitoires de la modification du 3 novembre 2021[^79]
 
 <sup>1</sup> Les substances suivantes peuvent être utilisées jusqu’au 31 décembre 2022 pour la fabrication de denrées alimentaires transformées:
 
 - a. lécithine (E 322) et cire de carnauba (E 903) mentionnées à l’annexe 3, partie A, issues de matières premières biologiques;
-- b.[^79] farine de graines de caroube (E 410), farine de graines de guar (E 412), gomme arabique (E 414), gomme gellane (E 418) et glycérine (E 422) mentionnées à l’annexe 3, partie A, issues de production non biologique;
+- b.[^80] farine de graines de caroube (E 410), farine de graines de guar (E 412), gomme arabique (E 414), gomme gellane (E 418) et glycérine (E 422) mentionnées à l’annexe 3, partie A, issues de production non biologique;
 - c. cire de carnauba pour la préparation des denrées alimentaires d’origine végétale mentionnée à l’annexe 3, partie B, ch. 1, issue de matières premières biologiques.
 
 <sup>2</sup> Les produits biologiques peuvent encore être fabriqués et remis selon les prescriptions actuelles de l’annexe 3, partie C, jusqu’au 31 décembre 2023. Les stocks encore disponibles le 31 décembre 2023 peuvent être écoulés jusqu’à leur épuisement.
 
-# Dispositions transitoires relatives à la modification du<br>2 novembre 2022[^80]
+# Dispositions transitoires relatives à la modification du<br>2 novembre 2022[^81]
 
 <sup>1</sup> Jusqu’au 31 décembre 2023, l’addition au substrat (calculé en matière sèche) d’extrait ou d’autolysat de levure non biologique à concurrence de 5 % est autorisée pour la production de levures biologiques, lorsqu’il est prouvé que l’extrait ou l’autolysat de levure issu de la production biologique n’est pas disponible.
 
-<sup>2</sup> Les procédés d’échange d’ions et de résines adsorbantes sont encore autorisés pour la préparation de denrées alimentaires biologiques transformées jusqu’au 31 décembre 2024, à condition qu’il ne s’agisse pas des denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers visées à l’art. 2, let. a à c, OBNP[^81]. Les stocks existants au 31 décembre 2024 peuvent être écoulés jusqu’à leur épuisement.
+<sup>2</sup> Les procédés d’échange d’ions et de résines adsorbantes sont encore autorisés pour la préparation de denrées alimentaires biologiques transformées jusqu’au 31 décembre 2024, à condition qu’il ne s’agisse pas des denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers visées à l’art. 2, let. a à c, OBNP[^82]. Les stocks existants au 31 décembre 2024 peuvent être écoulés jusqu’à leur épuisement.
+
+# Dispositions transitoires relatives à la modification du 1<sup>er</sup> novembre 2023[^83]
+
+<sup>1</sup> Jusqu’au 31 décembre 2024, l’utilisation d’extrait ou d’autolysat de levure non biologique (calculé en matière sèche) à concurrence de 5 % est autorisée pour la production de levures biologiques, lorsqu’il est prouvé que l’extrait ou l’autolysat de levure issu de la production biologique n’est pas disponible.
+
+<sup>2</sup> Il est possible d’utiliser de la gomme gellane (E 418) selon l’annexe 3, partie A, issue de la production non biologique pour la fabrication de denrées alimentaires transformées jusqu’au 31 décembre 2025.
 
 Annexe 1
 
@@ -465,7 +459,7 @@ Annexe 1
 
 # Produits phytosanitaires autorisés et prescriptions d’utilisation
 
-Les produits phytosanitaires mentionnés dans la liste sont tous soumis aux prescriptions d’utilisation de l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^82]. Des prescriptions d’utilisation plus strictes concernant la production biologique figurent dans la deuxième colonne des tableaux.
+Les produits phytosanitaires mentionnés dans la liste sont tous soumis aux prescriptions d’utilisation de l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^84]. Des prescriptions d’utilisation plus strictes concernant la production biologique figurent dans la deuxième colonne des tableaux.
 
 ## 1. Substances végétales ou animales
 
@@ -486,7 +480,7 @@ Les produits phytosanitaires mentionnés dans la liste sont tous soumis aux pres
 | Pyréthroïdes (uniquement deltaméthrine ou lambdacyhalothrine) | Uniquement pour pièges avec appâts spécifiques; uniquement contre *Bactrocera oleae* et *Ceratitis capitata Wied* |
 | Répulsifs d’origine végétale ou animale | Uniquement sur les parties non comestibles des cultures et pour le cas où la graisse de mouton serait utilisée, uniquement si le matériel végétal n’est pas destiné à l’alimentation des moutons ou des chèvres |
 | *Salix spp. Cortex* (extrait d’écorce de saule) |  |
-| Substances de base qui sont mentionnées dans l’annexe 1, partie D, OPPh et qui sont considérées comme des denrées alimentaires selon la loi du 20 juin 2014 sur les denrées alimentaires (LDAl)[^83] et qui sont d’origine animale ou végétale | Substances qui ne sont pas destinées à être utilisées comme herbicides, mais uniquement pour lutter contre les organismes nuisibles et les maladies. |
+| Substances de base qui sont mentionnées dans l’annexe 1, partie D, OPPh et qui sont considérées comme des denrées alimentaires selon la loi du 20 juin 2014 sur les denrées alimentaires (LDAl)[^85] et qui sont d’origine animale ou végétale | Substances qui ne sont pas destinées à être utilisées comme herbicides, mais uniquement pour lutter contre les organismes nuisibles et les maladies. |
 | Terpènes | Uniquement eugenol, geraniol et thymol |
 
 ## 2. Micro-organismes ou substances produites par des micro-organismes
@@ -535,7 +529,7 @@ Annexe
 
 Les engrais et les préparations peuvent être désignés comme biodynamiques lorsqu’ils sont produits selon les directives de l’agriculture biodynamique.
 
-Les dispositions de l’ordonnance du 10 janvier 2001 sur les engrais[^84] et de l’ordonnance du 16 novembre 2007 sur le Livre des engrais[^85] sont réservées.
+Les dispositions de l’ordonnance du 1<sup>er</sup> novembre 2023 sur les engrais[^86] sont réservées.
 
 | Dénomination | Description; exigences concernant la composition; règles d’utilisation |
 |---|---|
@@ -548,7 +542,7 @@ Les dispositions de l’ordonnance du 10 janvier 2001 sur les engrais[^84] et de
 | 2.1. Produits d’origine minérale |  |
 | Argiles préparées (p. ex. perlite, vermiculite) |  |
 | Carbonate de calcium d’origine naturelle (p. ex. craie, marne, roche calcique moulue, maërl [lithotamne, calcaire d’algues marines], craie phosphatée) |  |
-| Carbonate de calcium et de magnésium (p. ex. : craie magnésienne, roche calcique magnésienne moulue, dolomite) |  |
+| Carbonate de calcium et de magnésium (p. ex.: craie magnésienne, roche calcique magnésienne moulue, dolomite) |  |
 | Chaux dérivée de la production de sucre* |  |
 | Chlorure de sodium* | Uniquement sel gemme |
 | Farines de pierre (p. ex. farines de quartz, de basalte, d’argile) |  |
@@ -561,14 +555,14 @@ Les dispositions de l’ordonnance du 10 janvier 2001 sur les engrais[^84] et de
 | Sulfate de calcium (gypse) | Uniquement d’origine naturelle |
 | Sulfate de magnésium (p. ex. kiésérite)* | Uniquement d’origine naturelle |
 | Sulfate de potassium* | Tiré de sel brut de potasse. À utiliser uniquement après mise en évidence d’une carence en potassium à l’aide d’échantillons du sol |
-| 2.2. Produits organiques et organo-minéraux |  |
+| 2.2 Produits organiques et organo-minéraux |  |
 | Charbon végétal*** | Seul le bois à l’état naturel est autorisé en tant que matériel initial pour la fabrication. |
 | Acides humiques, acides fulviques | Uniquement produits à l’aide de sels/solutions anorganiques, à l’exclusion des sels d’ammonium, ou issus du traitement de l’eau potable. |
 | Fumier* | Mélange d’excréments animaux et de matière végétale (litière) Indication des espèces animales |
 | Fumier séché et fiente de volaille déshydratée* | Indication des espèces animales |
 | Excréments animaux compostés, y compris les fientes de volaille et le fumier composté* | Indication des espèces animales |
 | Excréments animaux liquides (lisier, urine)* | Utilisation après fermentation contrôlée et/ou dilution appropriée |
-| Compost ou digestats provenant de déchets ménagers* | Déchets ménagers triés, compostés ou issus de la méthanisation lors de la production de biogaz. Uniquement déchets végétaux et animaux. Produits dans un système de collecte fermé et contrôlé. Teneur maximale de la matière sèche en mg/kg: cadmium: 0,7 ; cuivre: 70; nickel: 25; plomb: 45; zinc: 200; mercure: 0,4; chrome (au total): 70; chrome (VI): 0** |
+| Compost ou digestats provenant de déchets ménagers* | Déchets ménagers triés, compostés ou issus de la méthanisation lors de la production de biogaz. Uniquement déchets végétaux et animaux. Produits dans un système de collecte fermé et contrôlé. Teneur maximale de la matière sèche en mg/kg: cadmium: 0,7; cuivre: 70; nickel: 25; plomb: 45; zinc: 200; mercure: 0,4; chrome (au total): 70; chrome (VI): 0** |
 | Tourbe | Uniquement pour la sélection végétale et les terres de bruyère |
 | Substrat de champignonnières | La composition initiale du substrat doit être limitée à des produits mentionnés dans la présente liste |
 | Déjections de vers (lombricompost) et d’insectes |  |
@@ -605,10 +599,12 @@ Les dispositions de l’ordonnance du 10 janvier 2001 sur les engrais[^84] et de
 | Sédiments anaérobies riches en matières organiques provenant de masses d’eau douce (p. ex. sapropèle) | Uniquement les sédiments organiques qui sont des sous-produits de la gestion des masses d’eau douce ou qui sont extraits d’anciennes masses d’eau douce |
 |  | Le cas échéant, l’extraction doit être effectuée de manière à limiter autant que possible l’incidence sur le milieu aquatique |
 |  | Uniquement les sédiments provenant de sources exemples de contaminations par pesticides, polluants organiques persistants et substances telles que l’essence |
-|  | Concentrations maximales en mg/kg de matière sèche: cadmium: 0,7; cuivre: 70; nickel: 25; plomb: 45; zinc: 200; mercure: 0,4 ; chrome (total): 70; chrome (VI): 0** |
+|  | Concentrations maximales en mg/kg de matière sèche: cadmium: 0,7; cuivre: 70; nickel: 25; plomb: 45; zinc: 200; mercure: 0,4; chrome (total): 70; chrome (VI): 0** |
 | Sciures et copeaux de bois | Bois non traité chimiquement |
 | Compost d’écorces | Bois non traité chimiquement |
 | Cendres de bois | Bois non traité chimiquement, ainsi que seules les cendres produites dans l’exploitation ou avec une autorisation selon l’ordonnance sur les engrais*** |
+| Struvite récupérée et sels de phosphate précipités | Les produits doivent répondre aux exigences de l’ordonnance sur les engrais |
+| Chlorure de potassium | Uniquement d’origine naturelle |
 | 2.3 Oligo-éléments |  |
 | Oligo-éléments* |  |
 | 2.4 Cultures de micro-organismes pour le traitement des sols |  |
@@ -644,7 +640,7 @@ Annexe 3
 
 ## Partie A Additifs alimentaires autorisés, y compris les supports
 
-L’utilisation de tous les additifs est soumise aux restrictions prévues par l’ordonnance du 25 novembre 2013 sur les additifs[^86].
+L’utilisation de tous les additifs est soumise aux restrictions prévues par l’ordonnance du 25 novembre 2013 sur les additifs[^87].
 
 | Code | Dénomination | Conditions d’utilisation pour la préparation de denrées alimentaires |  |  |
 |---|---|---|---|---|
@@ -696,7 +692,7 @@ L’utilisation de tous les additifs est soumise aux restrictions prévues par l
 | E 551 | Dioxyde de silicium | Uniquement pour herbes et épices séchées en poudre, arômes | Uniquement pour les arômes |  |
 | E 553b | Talc | Admis | Admis uniquement comme agent d’enrobage pour les produits à base de viande |  |
 | E 901 | Cire d’abeilles | Uniquement en tant qu’agent d’enrobage en confiserie Uniquement de la cire d’abeille issue de l’apiculture biologique | Non admis |  |
-| E 903 | Cire de carnauba | Admis uniquement en tant qu’agent d’enrobage en confiserie; Admis uniquement pour l’enrobage de conservation des fruits qui sont soumis à un traitement par le froid extrême dans le cadre d’une mesure de quarantaine visant à les protéger contre les organismes nuisibles (conformément à l’annexe 7, ch. 46, de l’ordonnance du DEFR et du DETEC du 14 novembre 2019 relative à l’ordonnance sur la santé des végétaux[^87]) Production biologique uniquement | Non admis |  |
+| E 903 | Cire de carnauba | Admis uniquement en tant qu’agent d’enrobage en confiserie; Admis uniquement pour l’enrobage de conservation des fruits qui sont soumis à un traitement par le froid extrême dans le cadre d’une mesure de quarantaine visant à les protéger contre les organismes nuisibles (conformément à l’annexe 7, ch. 46, de l’ordonnance du DEFR et du DETEC du 14 novembre 2019 relative à l’ordonnance sur la santé des végétaux[^88]) Production biologique uniquement | Non admis |  |
 | E 938 | Argon | Admis | Admis |  |
 | E 939 | Hélium | Admis | Admis |  |
 | E 941 | Azote | Admis | Admis |  |
@@ -711,7 +707,7 @@ L’utilisation de tous les additifs est soumise aux restrictions prévues par l
 | Dénomination | Conditions d’utilisation pour la préparation de denrées alimentaires |  |
 |---|---|---|
 |  | d’origine végétale | d’origine animale |
-| Eau | Eau potable au sens de l’ordonnance du DFI du 16 décembre 2016 sur l’eau potable et l’eau des installations de baignade et de douche accessibles au public[^88] | Eau potable au sens de l’ordonnance du DFI du 16 décembre 2016 sur l’eau potable et l’eau des installations de baignade et de douche accessibles au public |
+| Eau | Eau potable au sens de l’ordonnance du DFI du 16 décembre 2016 sur l’eau potable et l’eau des installations de baignade et de douche accessibles au public[^89] | Eau potable au sens de l’ordonnance du DFI du 16 décembre 2016 sur l’eau potable et l’eau des installations de baignade et de douche accessibles au public |
 | Chlorure de calcium | Admis uniquement comme agent de coagulation | Admis uniquement dans la charcuterie à base de viande |
 | Carbonate de calcium | Admis | Non admis |
 | Hydroxyde de calcium | Admis | Non admis |
@@ -725,8 +721,8 @@ L’utilisation de tous les additifs est soumise aux restrictions prévues par l
 | Hydroxyde de sodium | Admis uniquement pour la production de sucre(s), pour la production d’huile (à l’exclusion de la production d’huile d’olive) et pour la production d’extraits de protéine végétale | Non admis |
 | Gypse naturel | Admis uniquement pour la production de sucre | Non admis |
 | Acide sulfurique | Admis uniquement pour la production de sucre | Admis uniquement pour la production de gélatine |
-| Extrait de houblon | Uniquement pour le traitement antimicrobien lors de la fabrication du sucre Issu de la production biologique, dans la mesure des disponibilités | Non admis |
-| Extrait de résine du pin | Uniquement pour le traitement antimicrobien lors de la fabrication du sucre Issu de la production biologique, dans la mesure des disponibilités | Non admis |
+| Extrait de houblon | Uniquement pour le traitement antimicrobien Issu de la production biologique, dans la mesure des disponibilités | Non admis |
+| Extrait de résine du pin | Uniquement pour le traitement antimicrobien Issu de la production biologique, dans la mesure des disponibilités | Non admis |
 | Acide chlorhydrique | Non admis | Admis uniquement pour la production de gélatine et pour la régulation du pH de la saumure dans la fabrication de Gouda, d’Edam, de Maasdammer, de Boerenkaas, de Friese et de Leidse Nagelkaas |
 | Hydroxyde d’ammonium | Non admis | Admis uniquement pour la production de gélatine |
 | Peroxyde d’hydrogène | Non admis | Admis uniquement pour la production de gélatine |
@@ -751,7 +747,7 @@ L’utilisation de tous les additifs est soumise aux restrictions prévues par l
 | Farine de riz | Admis | Non admis |
 | Cire d’abeilles | Admis uniquement comme agent antiadhérent Uniquement quand elle est issue de matières premières biologiques | Non admis |
 | Cire de carnauba | Admis uniquement comme agent antiadhérent Production biologique uniquement | Non admis |
-| Acide acétique/vinaigre | Non admis | Uniquement quand il est issu de la production biologique Pour la transformation du poisson, uniquement de source biotechnologique, sauf s’il est produit à partir d’OGM ou par des OGM |
+| Acide acétique/vinaigre | Uniquement quand il est issu de la production biologique et de la fermentation naturelle | Uniquement pour les produits à base de poisson Uniquement quand il est issu de la production biologique et de la fermentation naturelle |
 | Chlorhydrate de thiamine | Uniquement dans la transformation des vins de fruits, y c. le cidre, le poiré et l’hydromel | uniquement pour la fabrication de l’hydromel |
 | Phosphate diammonique | Uniquement dans la transformation des vins de fruits, y c. le cidre, le poiré et l’hydromel | uniquement pour la fabrication de l’hydromel |
 | Poudre de fleur de foin | Non admis | Uniquement pour la constitution de trous dans la fabrication de fromage Uniquement issue de la production biologique |
@@ -762,7 +758,7 @@ L’utilisation de tous les additifs est soumise aux restrictions prévues par l
 | Bois, rognures et farines de bois non traités | Production de fumée pour la fumaison |
 |---|---|
 | Colles d’origine naturelle | Étiquetage de meules de fromage |
-| Colorants naturels selon l’art. 95 de l’ordonnance du DFI du 16 novembre 2016 sur les denrées alimentaires d’origine animale[^89] | Coloration de coquilles d’œufs |
+| Colorants naturels selon l’art. 95 de l’ordonnance du DFI du 16 novembre 2016 sur les denrées alimentaires d’origine animale[^90] | Coloration de coquilles d’œufs |
 | Shellac | Agent d’enrobage pour œufs |
 | Hydroxyde d’ammonium | Auxiliaire pour agent d’enrobage pour œufs |
 | Silicates de calcium et de magnésium | Agent d’enrobage pour œufs |
@@ -776,6 +772,7 @@ L’utilisation de tous les additifs est soumise aux restrictions prévues par l
 |---|---|
 | Algues Arame (*Eisenia bicyclis*), non transformées ainsi que les produits du premier échelon de transformation qui sont en lien direct avec ces algues |  |
 | Algues Hijiki (*Hizikia fusiforme*), non transformées ainsi que les produits du premier échelon de transformation qui sont en lien direct avec ces algues |  |
+| Algues, y compris les algues marines, pouvant être utilisées pour la production de denrées alimentaires courante. | Uniquement issues de l’aquaculture biologique conformément aux normes internationales reconnues |
 | Écorce de Pau d’Arco (*Handroanthus impetiginosus*) «lapacho» | Seulement dans le Kombucha et les mélanges d’infusions |
 | Boyaux | Issus de matières premières naturelles d’origine végétale ou animale |
 | Gélatine | Issue d’autres espèces animales que le porc |
@@ -805,15 +802,17 @@ Annexe 3b
 
 (art. 3*c*)
 
-# Actes de l’Union européenne relatifs à l’agriculture biologique
+# Actes de l’Union européenne concernant l’agriculture biologique
 
-Règlement (UE) 2018/848 du Parlement européen et du Conseil du 30 mai 2018 relatif à la production biologique et à l’étiquetage des produits biologiques et abrogeant le règlement (CE) n<sup>o</sup> 834/2007 du Conseil, JO L 150 du 14.6.2018, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2022/474, JO L 98 du 25.3.2022, p. 1.
+- 1. La version suivante du règlement (UE) 2018/848 fait foi:
+- Règlement (UE) 2018/848 du Parlement européen et du Conseil du 30 mai 2018 relatif à la production biologique et à l’étiquetage des produits biologiques, et abrogeant le règlement (CE) n<sup>o</sup> 834/2007 du Conseil, JO L 150 du 14.6.2018, p. 1; modifié en dernier lieu par le règlement (UE) 2023/207, JO L 29 du 1.2.2023, p. 6.
+- 2. Pour le règlement (UE) n<sup>o</sup> 1308/2013, cité dans le règlement (UE) 2018/848, la version suivante fait foi:
+- Règlement (UE) n<sup>o</sup> 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) n<sup>o</sup> 922/72, (CEE) n<sup>o</sup> 234/79, (CE) n<sup>o</sup> 1037/2001 et (CE) n<sup>o</sup> 1234/2007 du Conseil, JO L 347 du 20.12.2013, p. 671; modifié en dernier lieu par le règlement (UE) 2021/2117 JO L 435 du 6.12.21, p. 262.
+- 3. En lieu et place du règlement (UE) n<sup>o</sup> 606/2009 et du règlement (CE) n<sup>o</sup> 1234/2007, cités dans le règlement (UE) 2018/848, les règlements suivants s’appliquent:
 
-Pour le règlement (UE) n<sup>o</sup> 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) n 922/72, (CEE) n<sup>o</sup> 234/79, (CE) n<sup>o</sup> 1037/2001 et (CE) n<sup>o</sup> 1234/2007 du Conseil s’applique dans la version figurant au JO L 347 du 20.12.2013, p. 671; modifié en dernier lieu par le règlement (UE) 2020/2220, JO L 437 du 28.12.2020, p. 1.
-
-Le règlement délégué (UE) 2019/934 de la Commission du 12 mars 2019 complétant le règlement (UE) n<sup>o</sup> 1308/2013 du Parlement européen et du Conseil en ce qui concerne les zones viticoles où le titre alcoométrique peut être augmenté, les pratiques œnologiques autorisées et les restrictions applicables à la production et à la conservation de produits de la vigne, le pourcentage minimal d’alcool pour les sous-produits et leur élimination, et la publication des fiches de l’OIV, JO L 149 du 7.6.2019, p. 1, modifié en dernier lieu par le règlement délégué (UE) 2022/68, JO L 12 du 19.1.2022, p. 1, s’applique en lieu et place du règlement (CE) n<sup>o</sup> 606/2009 de la Commission du 10 juillet 2009 fixant certaines modalités d’application du règlement (CE) n<sup>o</sup> 479/2008 du Conseil en ce qui concerne les catégories de produits de la vigne, les pratiques œnologiques et les restrictions qui s’y appliquent, cité dans le règlement (UE) 2018/848.
-
-Le règlement (UE) n<sup>o</sup> 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) n<sup>o</sup> 922/72, (CEE) n<sup>o</sup> 234/79, (CE) n<sup>o</sup> 1037/2001 et (CE) n<sup>o</sup> 1234/2007 du Conseil, JO L 347 du 20.12.2013, p. 671; modifié en dernier lieu par le règlement (UE) 2020/2220, JO L 437 du 28.12.2020, p. 1, s’applique en lieu et place du règlement (CE) n<sup>o</sup> 1234/2007 du Conseil du 22 octobre 2007 portant organisation commune des marchés dans le secteur agricole et dispositions spécifiques en ce qui concerne certains produits de ce secteur (règlement OCM unique), cité dans le règlement (UE) 2018/848.
+| Règlement (CE) n<sup>o</sup> 606/2009 | Règlement délégué (UE) 2019/934[^91] |
+|---|---|
+| Règlement (CE) n<sup>o</sup> 1234/2007 | Règlement (UE) n<sup>o</sup> 1308/2013[^92] |
 
 Annexe 4
 
@@ -825,7 +824,7 @@ Annexe 5
 
 # Exigences propres au genre en matière de garde d’animaux de rente
 
-Les exigences prévues pour le programme SRPA dans l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^90] doivent être respectées. Pour les caprins et les ovins ne relevant pas de l’art. 73, let. c et d, OPD, ces exigences s’appliquent par analogie.
+Les exigences prévues pour le programme SRPA dans l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^93] doivent être respectées. Pour les caprins et les ovins ne relevant pas de l’art. 73, let. c et d, OPD, ces exigences s’appliquent par analogie.
 
 ## 1. Sorties et bâtiments destinés à la garde d’animaux
 
@@ -876,13 +875,13 @@ Annexe 6
 
 ## 1. Parcours (ou aire d’exercice) pour les bovins, les buffles d’Asie, les ovins et les caprins (production de lait et de viande)
 
-Les exigences fixées à l’annexe 6, let. E, ch. 3, 4 et 5, OPD[^91] doivent être respectées. Pour les caprins et les ovins ne relevant pas de l’art. 73, let. c et d, OPD, ces exigences s’appliquent par analogie.
+Les exigences fixées à l’annexe 6, let. B, OPD[^94] doivent être respectées.
 
 ## 2. Surface totale pour les porcins
 
-Les exigences concernant l’aire d’exercice fixées à l’annexe 6, let. E, ch. 6, OPD doivent être respectées.
+Les exigences concernant l’aire d’exercice fixées à l’annexe 6, let. B, ch. 3, OPD doivent être respectées.
 
-| Animaux | Surface totale (étable et parcours) au moins ... m<sup>2</sup>/animal |
+| Animaux | Surface totale (étable et parcours) au moins … m<sup>2</sup>/animal |
 |---|---|
 | Truies d’élevage non allaitantes | 2,8 |
 | Verrats | 10 |
@@ -892,134 +891,159 @@ Les exigences concernant l’aire d’exercice fixées à l’annexe 6, let. E, 
 
 ## 3. Aire à climat extérieur pour la volaille de rente
 
-Les exigences fixées à l’annexe 6, let. B, OPD doivent être respectées.
+Les exigences fixées à l’annexe 6, let. B, ch. 4, OPD doivent être respectées.
 
 Annexe 7
 
-(art. 4*b,*al. 1, let. b et c)
+(art. 4*b*, al. 1, let. b)
 
 # Matières premières d’aliments pour animaux et additifs pour l’alimentation animale
 
-## Partie A <br>Matières premières d’aliments pour animaux
+Les dispositions de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^95] et de l’ordonnance du 26 octobre 2011 sur le Livre des aliments pour animaux (OLALA)[^96] sont réservées.
+
+## Partie A Matières premières d’aliments pour animaux
+
+Les numéros figurant dans le catalogue des matières premières d’aliments pour animaux proviennent de l’annexe 1.4, ch. 3, OLALA).
 
 ### 1. Matières premières d’aliments pour animaux, d’origine minérale
 
-- – coquilles marines calcaires
-- – maërl
-- – lithotamne
-- – gluconate de calcium
-- – carbonate de calcium
-- – oxyde de magnésium (magnésie anhydre)
-- – sulfate de magnésium
-- – chlorure de magnésium
-- – carbonate de magnésium
-- – phosphate monocalcique défluoré
-- – phosphate dicalcique défluoré
-- – phosphate de calcium et de magnésium
-- – phosphate de magnésium
-- – phosphate de monosodium
-- – phosphate de calcium et de sodium
-- – chlorure de sodium
-- – bicarbonate de sodium
-- – carbonate de sodium
-- – sulfate de sodium
-- – chlorure de potassium
+| Numéro dans le catalogue des matières premières d’aliments pour animaux | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| 11.1.1 | carbonate de calcium |  |
+| 11.1.2 | coquilles marines calcaires |  |
+| 11.1.4 | maërl |  |
+| 11.1.5 | lithotamne |  |
+| 11.1.13 | gluconate de calcium |  |
+| 11.2.1 | oxyde de magnésium |  |
+| 11.2.4 | sulfate de magnésium, anhydre |  |
+| 11.2.6 | chlorure de magnésium |  |
+| 11.2.7 | carbonate de magnésium |  |
+| 11.3.1 | phosphate dicalcique |  |
+| 11.3.3 | phosphate monocalcique |  |
+| 11.3.5 | phosphate de calcium et de magnésium |  |
+| 11.3.8 | phosphate de magnésium |  |
+| 11.3.10 | phosphate de monosodium |  |
+| 11.3.16 | phosphate de calcium et de sodium |  |
+| 11.4.1 | chlorure de sodium |  |
+| 11.4.2 | bicarbonate de sodium |  |
+| 11.4.4 | carbonate de sodium |  |
+| 11.4.6 | sulfate de sodium |  |
+| 11.5.1 | chlorure de potassium |  |
 
 ### 2. Autres matières premières d’aliments pour animaux
 
-Produits/sous-produits de la fermentation de micro-organismes dont les cellules ont été inactivées ou tuées:
-
-- – *Saccharomyces cerevisiae*
-- – *Saccharomyces carlsbergiensis*
+| Numéro dans le catalogue des matières premières d’aliments pour animaux | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| 10 | Farines, huiles et autres matières premières d’aliments pour animaux obtenues à partir de poissons ou d’autres animaux aquatiques | Seuls sont autorisés les produits de la pêche respectant le principe d’exploitation durable et produits ou préparés sans recours à un solvant chimique. Les restrictions d’utilisation suivantes s’appliquent:1. les produits sont utilisés uniquement pour les animaux non herbivores,2. les hydrolysats de protéines de poisson sont utilisés uniquement pour les jeunes animaux. |
+| ex 12.1.5 | Levures | Levures de *Saccharomyces**cerevisiae* ou *Saccharomyces carlsbergensis*, inactivées, de sorte qu’aucun micro-organisme vivant n’est présent Si non disponibles à partir de la production biologique |
+| ex 12.1.12 | Produits à base de levures | Produit de fermentation issu de *Saccharomyces cerevisiae*ou *Saccharomyces**carlsbergensis*, inactivées, de sorte qu’aucun micro-organisme vivant n’est présent, contient des levures Si non disponibles à partir de la production biologique |
+|  | Herbes aromatiques Mélasses Épices | Peuvent être utilisées, pour autant:1. qu’elles ne soient pas disponibles à partir de la production biologique, et2. qu’elles aient été produites ou préparées sans recours à un solvant chimique. La restriction d’utilisation suivante s’applique: leur incorporation doit se limiter à 1 % de la ration alimentaire annuelle totale de chaque catégorie d’animaux; ce chiffre est calculé en pourcentage de matière sèche des aliments pour animaux d’origine agricole. |
 
 ## Partie B Additifs pour l’alimentation animale
 
-Tous les additifs doivent satisfaire aux exigences de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^92]. Les catégories et les groupes fonctionnels sont repris des annexes 2 et 6.1 de l’ordonnance 26 octobre 2011 sur le Livre des aliments pour animaux OLALA[^93].
+Les numéros d’identification et les groupes fonctionnels proviennent des annexes 2 et 6.1 de l’OLALA.
 
-### Catégorie 1:Additifs technologiques
+### Catégorie 1: Additifs technologiques
 
-Groupe fonctionnel: a) Agents conservateurs:
+Groupe fonctionnel a) Agents conservateurs:
 
-| Code | Catégorie/ Groupe fonctionnel | Désignation | Description, conditions d’utilisation |
-|---|---|---|---|
-| E 200 | 1a | Acide sorbique |  |
-| E 236 | 1a | Acide formique |  |
-| E 237 | 1a | Formiate de sodium |  |
-| E 260 | 1a | Acide acétique |  |
-| E 270 | 1a | Acide lactique |  |
-| E 280 | 1a | Acide propionique |  |
-| E 330 | 1a | Acide citrique |  |
+| Numéro d’identification ou groupe fonctionnel | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| 1a200 | Acide sorbique |  |
+| 1k236 | Acide formique |  |
+| 1k237i | Formiate de sodium |  |
+| 1a260 | Acide acétique |  |
+| 1a270 | Acide lactique |  |
+| 1k280 | Acide propionique |  |
+| 1a330 | Acide citrique |  |
 
-Groupe fonctionnel: b) Antioxigènes:
+Groupe fonctionnel b) Antioxigènes:
 
-| Code | Catégorie/ Groupe fonctionnel | Désignation | Description, conditions d’utilisation |
-|---|---|---|---|
-| 1b306(i) | 1b | Extraits de tocophérols tirés d’huiles végétales |  |
-| 1b306(ii) | 1b | Extraits riches en tocophérols tirés d’huiles végétales (riches en delta-tocophérols) |  |
+| Numéro d’identification ou groupe fonctionnel | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| 1b306(i) | Extraits de tocophérols tirés d’huiles végétales |  |
+| 1b306(ii) | Extraits riches en tocophérols tirés d’huiles végétales (riches en delta-tocophérols) |  |
 
-Groupes fonctionnels: g) Liants et i) antiagglomérants:
+Groupe fonctionnel c) Émulsifiants, stabilisants, épaississants et gélifiants:
 
-| Code | Catégorie/ Groupe fonctionnel | Désignation | Description, conditions d’utilisation |
-|---|---|---|---|
-| E 412 | 1 | Farine de graines de guar |  |
-| E 535 | 1 | Ferrocyanure de sodium | Teneur maximale: 20 mg/kg NaCl (calculé en anions ferrocyanure) |
-| E 551b | 1 | Silice colloïdale |  |
-| E 551c | 1 | Kieselgur (terre de diatomée purifiée) |  |
-| 1m558 | 1 | Bentonite |  |
-| E 559 | 1 | Argiles kaolinitiques, exemptes d’amiante |  |
-| E 560 | 1 | Mélanges naturels de stéatites et de chlorite |  |
-| E 561 | 1 | Vermiculite |  |
-| E 562 | 1 | Sépiolite |  |
-| E 566 | 1 | Natrolite-phonolite |  |
-| 1g568 | 1 | Clinoptilolite d’origine sédimentaire |  |
-| E 599 | 1 | Perlite |  |
+| Numéro d’identification ou groupe fonctionnel | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| E 415 | Xanthan |  |
+| E 412 | Farine de graines de guar |  |
 
-Groupe fonctionnel: k) Additifs d’ensilage:
+Groupes fonctionnels g) Liants et i) Antiagglomérants:
 
-| Code | Catégorie/ Groupe fonctionnel | Désignation | Description, conditions d’utilisation |
-|---|---|---|---|
-|  | 1k | Enzymes, micro-organismes | Pour ensilage: uniquement si les conditions climatiques ne permettent pas une fermentation suffisante |
-| E236 | 1k | Acide formique |  |
-| E237 | 1k | Formiate de sodium |  |
-| E280 | 1k | Acide propionique |  |
-| E281 | 1k | Propionate de sodium |  |
+| Numéro d’identification ou groupe fonctionnel | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| E 535 | Ferrocyanure de sodium | Teneur maximale: 20 mg/kg NaCl (calculé en anions ferrocyanure) |
+| E551b | Silice colloïdale |  |
+| E551c | Kieselgur (terre de diatomée purifiée) |  |
+| 1m558i | Bentonite |  |
+| E559 | Argiles kaolinitiques, exemptes d’amiante |  |
+| E560 | Mélanges naturels de stéatites et de chlorite |  |
+| E562 | Sépiolite |  |
+| E566 | Natrolite-phonolite |  |
+| 1g568 | Clinoptilolite d’origine sédimentaire |  |
+
+Groupe fonctionnel k) Additifs d’ensilage:
+
+| Numéro d’identification ou groupe fonctionnel | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| 1k 1k236 1k237 1k280 1k281 | Enzymes, micro-organismes Acide formique Formiate de sodium Acide propionique Propionate de sodium | Uniquement pour garantir une fermentation suffisante |
 
 ### Catégorie 2: Additifs sensoriels
 
-Groupe fonctionnel: b) Substances aromatisantes
+Groupe fonctionnel b) Substances aromatisantes:
 
-| Code | Catégorie/ Groupe fonctionnel | Désignation | Description, conditions d’utilisation |
-|---|---|---|---|
-|  | 2b | Substances aromatisantes | Seulement des extraits issus de produits agricoles |
-|  | *2b* | *Castanea sativa Mill.: Extrait de bois de châtaignier* |  |
+| Numéro d’identification ou groupe fonctionnel | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| ex2b | Substances aromatisantes | Seulement des extraits issus de produits agricoles, y compris l’extrait de bois de châtaignier (*Castanea sativa* Mill.) |
 
 ### Catégorie 3: Additifs nutritionnels
 
-Groupe fonctionnel: a) Vitamines, provitamines et substances à effet analogue chimiquement bien définies
+Groupe fonctionnel a) Vitamines, provitamines et substances à effet analogue chimiquement bien définies:
 
-| Code | Catégorie/ Groupe fonctionnel | Désignation | Description, conditions d’utilisation |
-|---|---|---|---|
-|  | 3a | vitamines et provitamines | – issues de produits agricoles– si elles sont synthétiques, seules les vitamines qui sont identiques à celles provenant de produits agricoles peuvent être utilisées pour les monogastriques– dans le cas des vitamines synthétiques, seules les vitamines A, D et E identiques à celles provenant de produits agricoles peuvent être utilisées pour les ruminants |
-|  | 3a | Betaïne anhydre | Uniquement pour les monogastriques Uniquement d’origine naturelle, et d’origine biologique si elle est disponible |
+| Numéro d’identification ou groupe fonctionnel | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| 3a | Vitamines et provitamines | Issues de produits agricoles Si elles ne sont pas disponibles à partir de produits agricoles, les vitamines et provitamines synthétiques sont autorisées, aux conditions suivantes:– seules les vitamines qui sont identiques à celles provenant de produits agricoles peuvent être utilisées pour les monogastriques– seules les vitamines A, D et E identiques à celles provenant de produits agricoles peuvent être utilisées pour les ruminants |
+| 3a920 | Betaïne anhydre | Uniquement pour les monogastriques Issue de la production biologique; si non disponible, d’origine naturelle |
 
-Groupe fonctionnel: b) Oligo-éléments
+Groupe fonctionnel b) Oligo-éléments:
 
-| Code | Catégorie/ Groupe fonctionnel | Désignation | Description, conditions d’utilisation |
-|---|---|---|---|
-| E1 Fer | 3b | – Oxyde ferrique– Carbonate ferreux– Sulfate ferreux, heptahydraté– Sulfate ferreux, monohydraté |  |
-| E2 Iode | 3b | – Iodate de calcium, anhydre– Iodure de potassium– Granulés enrobés d’iodate de calcium anhydre |  |
-| E3 Cobalt | 3b | – Acétate de cobalt(II) tétrahydraté– Carbonate de cobalt(II)– Carbonate hydroxyde (2:3) de cobalt(II) monohydraté– Granulés enrobés de carbonate de cobalt(II)– Sulfate de cobalt(II) heptahydraté |  |
-| E4 Cuivre | 3b | – carbonate basique de cuivre, monohydraté– oxyde de cuivre– sulfate de cuivre, pentahydraté– trihydroxychlorure de dicuivre (TBCC) |  |
-| E5 Manga-nèse | 3b | – carbonate manganeux– oxyde manganeux– sulfate manganeux, monohydraté |  |
-| E6 Zinc | 3b | – oxyde de zinc– sulfate de zinc monohydraté– sulfate de zinc heptahydraté– hydroxychlorure de zinc monohydraté (TBZC) |  |
-| E7 Molybdène | 3b | – molybdate de sodium |  |
-| E8 Sélénium | 3b | – sélénate de sodium– sélénite de sodium Sélénium sous forme organique issu de *Saccharomyces cerevisiae* (levure séléniée inactivée) |  |
+| Numéro d’identification ou groupe fonctionnel | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| 3b101 | Carbonate de fer (II) (sidérite) |  |
+| 3b103 | Sulfate de fer (II), monohydraté |  |
+| 3b104 | Sulfate de fer (II), heptahydraté |  |
+| 3b201 | Iodure de potassium |  |
+| 3b202 | Iodate de calcium, anhydre |  |
+| 3b203 | Granulés enrobés d’iodate de calcium anhydre |  |
+| 3b304 | Granulés enrobés de carbonate de cobalt(II) |  |
+| 3b402 | Dihydroxycarbonate de cuivre(II) monohydraté |  |
+| 3b404 | Oxyde de cuivre(II) |  |
+| 3b405 | Sulfate de cuivre(II) pentahydraté |  |
+| 3b409 | Trihydroxychlorure de dicuivre |  |
+| 3b502 | Oxyde de manganèse(II) |  |
+| 3b503 | Sulfate de manganèse(II), monohydraté |  |
+| 3b603 | Oxyde de zinc |  |
+| 3b604 | Sulfate de zinc heptahydraté |  |
+| 3b605 | Sulfate de zinc monohydraté |  |
+| 3b609 | Hydroxychlorure de zinc monohydraté |  |
+| 3b701 | Molybdate de sodium dihydraté |  |
+| 3b801 | Sélénite de sodium |  |
+| 3b802 | Granulés enrobés de sélénite de sodium |  |
+| 3b803 | Sélénate de sodium |  |
+| 3b810 | Levure séléniée, *Saccharomyces cerevisiae*CNCM I-3060, inactivée |  |
+| 3b811 | Levure séléniée, *Saccharomyces cerevisiae*NCYC R397, inactivée |  |
+| 3b812 | Levure séléniée, *Saccharomyces cerevisiae*CNCM I-3399, inactivée |  |
+| 3b813 | Levure séléniée, *Saccharomyces cerevisiae*NCYC R646, inactivée |  |
+| 3b817 | Levure séléniée, *Saccharomyces cerevisiae*NCYC R645, inactivée |  |
 
 ### Catégorie 4: Additifs zootechniques
 
-| Code | Catégorie/ Groupe fonctionnel | Désignation | Description, conditions d’utilisation |
-|---|---|---|---|
-|  | 4a, 4b, 4c, 4d | Enzymes et micro-organismes dans la catégorie des «additifs zootechniques». |  |
+| Numéro d’identification ou groupe fonctionnel | Dénomination | Conditions et restrictions spécifiques |
+|---|---|---|
+| 4a, 4b, 4c et 4d | Enzymes et microorganismes |  |
 
 Annexe 8
 
@@ -1049,7 +1073,7 @@ Annexe 8
 ## 2. En outre, sont autorisés
 
 - – les produits à base de iode pour la désinfection des trayons
-- – les produits détergents et désinfectants destinés aux installations de traite mentionnés dans la liste des produits biocides pour machines à traire[^94].
+- – les produits détergents et désinfectants destinés aux installations de traite mentionnés dans la liste des produits biocides pour machines à traire[^97].
 
 Annexe 9
 
@@ -1069,7 +1093,7 @@ Confédération suisse Certificat de contrôle pour l’importation de produits 
 | 13. Description des produits Numéro du tarif douanier Dénomination de vente Nombre de conditionnements Numéro du lot Poids net |  |  |
 | 14. Numéro de container | 15. Numéro du scellé douanier | 16. Poids total brut |
 | 17. Moyen de transport jusqu’au point d’entrée en Suisse Mode de transport Numéro d’immatriculation Documents de transport internationaux |  |  |
-| 18. Déclaration de l’autorité ou de l’organisme mentionnés sous la rubrique 1 Il est confirmé que le présent certificat de contrôle a été établi sur la base des contrôles visés à l’art. 16*d*, al. 1, et que les produits concernés ont été fabriqués conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement (CE) n<sup>o</sup> 834/2007[^95]. Date: Nom et signature de la personne autorisée Timbre de l’autorité ou du service chargé de délivrer le certificat |  |  |
+| 18. Déclaration de l’autorité ou de l’organisme mentionnés sous la rubrique 1 Il est confirmé que le présent certificat de contrôle a été établi sur la base des contrôles visés à l’art. 16*d*, al. 1, et que les produits concernés ont été fabriqués conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement (CE) n<sup>o</sup> 834/2007[^98]. Date: Nom et signature de la personne autorisée Timbre de l’autorité ou du service chargé de délivrer le certificat |  |  |
 | 19. Entrepôt douanier □ Régime du perfectionnement actif □ Nom et adresse de l’entreprise: Organisme de certification ou autorité (nom, adresse et numéro de code) Numéro de référence de la déclaration en douane pour l’entrepôt de douane ou le perfectionnement actif |  |  |
 | 20. Examen de l’envoi par l’organisme de certification suisse Enregistrement de l’importation (numéro de la quittance douanière, date de l’importation et bureau de douane de déclaration douanière) Date: Nom et signature de la personne autorisée Timbre |  |  |
 | 21. Déclaration du premier destinataire Il est confirmé que les marchandises ont été reçues conformément à l’annexe 1, ch. 8.5, de l’ordonnance sur l’agriculture biologique. |  |  |
@@ -1078,7 +1102,7 @@ Confédération suisse Certificat de contrôle pour l’importation de produits 
 
 # Partie B Certificat de contrôle partiel
 
-Confédération suisse <br>Certificat de contrôle partiel n<sup>o</sup> ...
+Confédération suisse <br>Certificat de contrôle partiel n<sup>o</sup> …
 
 | 1. Organisme de certification ou autorité qui a délivré le certificat de contrôle initial (nom, adresse et numéro de code) | 2. Importation selon: O sur l’agriculture biologique, art. 23 (Liste de pays) □<br>O sur l’agriculture biologique, art. 23*a* (Reconnaissance des organismes de certification et des autorités de contrôle en dehors de la liste des pays) □<br> |
 |---|---|
@@ -1107,25 +1131,29 @@ Annexe 12
 
 # Modèle de rapport annuel des organismes de certification sur les contrôles dans le secteur de la production biologique
 
-## 1. Informations relatives au contrôle des opérateurs
-
-| Organisme de certification | Nombre d’opérateurs enregistrés par organisme de certification | Nombre d’opérateurs enregistrés |  |  |  |  | Nombre de contrôles réguliers |  |  |  |  | Nombre de contrôles fondés sur des risques additionnels |  |  |  |  | Total des contrôles |  |  |  |  |
+| Organisme de certification | Nombre d’opérateurs enregistrés par organisme de certification | Nombre d’opérateurs enregistrés |  |  |  |  | Nombre de contrôles réguliers |  |  |  |  | Nombre de contrôles additionnels fondés sur des risques |  |  |  |  | Total des contrôles |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  | Producteurs <br>agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs <br>agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs <br>agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs <br>agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** |
+|  |  | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** |
 
-| Organisme de certification | Nombre de contrôles non annoncés |  |  |  |  | Nombre d’échantillons analysés |  |  |  |  | Nombre d’échantillons indiquant une infraction à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique et à la présente ordonnance |  |  |  |  |
+| Organisme de certification | Nombre de contrôles non annoncés |  |  |  |  | Nombre d’échantillons analysés |  |  |  |  | Nombre d’échantillons indiquant une infraction à l’ordonnance sur l’agriculture biologique et à la présente ordonnance |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** |
 
-| Organisme de certification | Nombre d’irrégularités ou d’infractions constatées<sup>(1)</sup> |  |  |  |  | Nombre de mesures appliquées au lot ou à la production<sup>(2)</sup> |  |  |  |  | Nombre de mesures appliquées à l’opérateur<sup>(3)</sup> |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Producteurs agricoles<br>* | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** |
+| Organisme de certification | Nombre d’irrégularités et d’infractions constatées – **TOTAL**<sup>(1)</sup> | Nombre de charges liés à la commercialisation (concernant le statut biologique des produits)<sup>(2)</sup> | Nombre de retraits ou de non-octrois de la reconnaissance d’exploitations agricoles<sup>(3)</sup> |
+|---|---|---|---|
+|  | Producteurs agricoles* | Producteurs agricoles* | Producteurs agricoles* |
 
-<sup>(1)</sup> Seules les irrégularités et les infractions qui altèrent le caractère biologique des produits et/ou qui ont donné lieu à une mesure (y compris une simple observation) sont indiquées.
+| Organisme de certification | Nombre d’irrégularités et d’infractions constatées -**TOTAL** |  |  |  | Nombre d’irrégularités et d’infractions constatées **A**<sup>(4)</sup> |  |  |  | Nombre d’irrégularités et d’infractions constatées **B**<sup>(4)</sup> |  |  |  | Nombre d’irrégularités et d’infractions constatées **C**<sup>(4)</sup> |  |  |  | Nombre d’irrégularités et d’infractions constatées **D**<sup>(4)</sup> |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** | Transformateurs<br>** | Importateurs | Exportateurs | Autres opérateurs<br>*** |
 
-<sup>(2)</sup> Lorsque l’irrégularité constatée concerne la non-conformité avec les exigences établies par la présente ordonnance et que l’organisme de certification s’assure qu’aucune référence au mode de production biologique ne figure sur l’étiquetage et dans la publicité relatifs à l’ensemble du lot ou de la production concerné par cette irrégularité.
+<sup>(1)</sup> Toutes les irrégularités et infractions, même celles qui n’ont pas donné lieu à des mesures.
 
-<sup>(3)</sup> Lorsqu’une infraction grave ou une infraction avec effet prolongé est constatée, l’organisme de certification interdit à l’opérateur en cause de commercialiser des produits comportant une référence au mode de production biologique sur l’étiquetage et dans la publicité pendant une période à convenir avec l’autorité compétente.
+<sup>(2)</sup> Seules les irrégularités et infractions qui ont donné lieu à des charges en matière de commercialisation et à une mesure s’y rapportant.
+
+<sup>(3)</sup> Seules les irrégularités et infractions qui ont donné lieu au retrait ou au non-octroi de la reconnaissance du statut biologique.
+
+<sup>(4)</sup> Selon les niveaux de sanction A à D figurant dans les instructions de l’OFAG aux organismes de certification, destinées à l’harmonisation de leurs procédures en cas d’irrégularités dans les certifications dans le domaine de la transformation et du commerce bio
 
 * Les producteurs agricoles incluent uniquement les producteurs agricoles, les producteurs qui sont également transformateurs, les producteurs qui sont également importateurs ainsi que les autres producteurs mixtes non spécifiés.
 
@@ -1161,70 +1189,73 @@ Annexe 12
 [^26]: Anciennement art. 4a. Introduit par le ch. I de l’O du DEFR du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2508).
 [^27]: Anciennement art.4abis. Introduit par le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6357).
 [^28]: Introduit par le ch. I de l’O du DEFR du 23 août 2000 (RO 2000 2508). Nouvelle teneur selon le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6357).
-[^29]: RS 916.307
-[^30]: Introduit par le ch. I de l’O du DEFR du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2508).
-[^31]: Introduit par le ch. I de l’O du DEFR du 18 nov. 2009 (RO 2009 6337). Abrogé par le ch. I de l’O du DEFR du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5863).
-[^32]: Introduit par le ch. I de l’O du DEFR du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3979).
-[^33]: Introduite par le ch. I de l’O du DEFR du 7 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 228).
-[^34]: [RO 2007 6411, 2008 2275 ch. II 1 5871, 2009 6365, 2010 2525 ch. II, 2011 5297 annexe 2 ch. 7. RO 2012 6407 art. 38 al. 1]. Voir actuellement l’O du 31 oct. 2012 (RS 916.310).
-[^35]: Introduit par le ch. I de l’O du DEFR du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5863).
-[^36]: Nouvelle teneur selon le ch. I de l’O du DEFR du 10 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4895).
-[^37]: Nouvelle teneur selon le ch. I de l’O du DEFR du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3979).
-[^38]: Nouvelle teneur selon le ch. I de l’O du DEFR du 10 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4895).
-[^39]: RS 916.401
-[^40]: Nouvelle teneur selon le ch. I de l’O du DEFR du 10 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4895).
-[^41]: RS 916.401
-[^42]: [RO 2007 6411, 2008 2275 ch. II 1 5871, 2009 6365, 2010 2525 ch. II, 2011 5297 annexe 2 ch. 7. RO 2012 6407 art. 38 al. 1]. Voir actuellement l’O du 31 oct. 2012 (RS 916.310).
-[^43]: Nouvelle teneur selon le ch. I de l’O du DEFR du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5863).
+[^29]: Nouvelle teneur selon le ch. I de l’O du DEFR du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 744).
+[^30]: RS 916.307
+[^31]: Introduit par le ch. I de l’O du DEFR du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2508).
+[^32]: Introduit par le ch. I de l’O du DEFR du 18 nov. 2009 (RO 2009 6337). Abrogé par le ch. I de l’O du DEFR du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5863).
+[^33]: Introduit par le ch. I de l’O du DEFR du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3979).
+[^34]: Introduite par le ch. I de l’O du DEFR du 7 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 228).
+[^35]: [RO 2007 6411, 2008 2275 ch. II 1 5871, 2009 6365, 2010 2525 ch. II, 2011 5297 annexe 2 ch. 7. RO 2012 6407 art. 38 al. 1]. Voir actuellement l’O du 31 oct. 2012 (RS 916.310).
+[^36]: Introduit par le ch. I de l’O du DEFR du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5863).
+[^37]: Nouvelle teneur selon le ch. I de l’O du DEFR du 10 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4895).
+[^38]: Nouvelle teneur selon le ch. I de l’O du DEFR du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3979).
+[^39]: Nouvelle teneur selon le ch. I de l’O du DEFR du 10 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4895).
+[^40]: RS 916.401
+[^41]: Nouvelle teneur selon le ch. I de l’O du DEFR du 10 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4895).
+[^42]: RS 916.401
+[^43]: [RO 2007 6411, 2008 2275 ch. II 1 5871, 2009 6365, 2010 2525 ch. II, 2011 5297 annexe 2 ch. 7. RO 2012 6407 art. 38 al. 1]. Voir actuellement l’O du 31 oct. 2012 (RS 916.310).
 [^44]: Nouvelle teneur selon le ch. I de l’O du DEFR du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5863).
-[^45]: Introduite par le ch. I de l’O du DEFR du 25 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4292).
-[^46]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
+[^45]: Nouvelle teneur selon le ch. I de l’O du DEFR du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5863).
+[^46]: Introduite par le ch. I de l’O du DEFR du 25 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4292).
 [^47]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
-[^48]: Nouvelle teneur selon le ch. I de l’O du DEFR du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5461).
-[^49]: Règlement (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à l’étiquetage des produits biologiques et abrogeant le règlement (CEE) no 2092/91, JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le règlement (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
-[^50]: Nouvelle teneur selon le ch. I de l’O du DEFR du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5461).
-[^51]: Règlement (CE) no 1235/2008 de la Commission du 8 décembre 2008 portant modalités d’application du règlement (CE) no 834/2007 du Conseil en ce qui concerne le régime d’importation de produits biologiques en provenance des pays tiers, JO L 334 du 12.12.2008, p. 25; modifié en dernier lieu par le règlement d’exécution (UE) 2017/1473, JO L 210 du 15.8.2017, p. 4.
-[^52]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
-[^53]: Nouvelle teneur selon le ch. I de l’O du DEFR du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3591).
-[^54]: RS 943.03
-[^55]: Règlement (UE) no 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l’identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE, version du JO L 257 du 28.8.2014, p. 73.
-[^56]: Introduit par le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
+[^48]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
+[^49]: Nouvelle teneur selon le ch. I de l’O du DEFR du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5461).
+[^50]: Règlement (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à l’étiquetage des produits biologiques et abrogeant le règlement (CEE) no 2092/91, JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le règlement (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
+[^51]: Nouvelle teneur selon le ch. I de l’O du DEFR du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5461).
+[^52]: Règlement (CE) no 1235/2008 de la Commission du 8 décembre 2008 portant modalités d’application du règlement (CE) no 834/2007 du Conseil en ce qui concerne le régime d’importation de produits biologiques en provenance des pays tiers, JO L 334 du 12.12.2008, p. 25; modifié en dernier lieu par le règlement d’exécution (UE) 2017/1473, JO L 210 du 15.8.2017, p. 4.
+[^53]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
+[^54]: Nouvelle teneur selon le ch. I de l’O du DEFR du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3591).
+[^55]: RS 943.03
+[^56]: Règlement (UE) no 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l’identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE, version du JO L 257 du 28.8.2014, p. 73.
 [^57]: Introduit par le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
-[^58]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
+[^58]: Introduit par le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
 [^59]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
 [^60]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
 [^61]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
 [^62]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
-[^63]: Abrogé par le ch. I de l’O du DEFR du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6349).
-[^64]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
-[^65]: Introduite par le ch. I de l’O du DEFR du 26 nov. 2003 (RO 2003 5357). Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
-[^66]: Introduite par le ch. I de l’O du DEFR du 7 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 228).
-[^67]: Abrogé par le ch. V 16 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^68]: Anciennement art. 5.
-[^69]: RO 2006 5165
-[^70]: RO 2011 5975. Abrogée par le ch. I de l’O du DEFR du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6357).
-[^71]: RO 2012 6357
-[^72]: Introduit par le ch. I de l’O du DEFR du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4519).
-[^73]: Introduit par le ch. I de l’O du DEFR du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4367).
-[^74]: Introduit par le ch. I de l’O du DEFR du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3591).
-[^75]: Introduit par le ch. I de l’O du DEFR du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 683).
-[^76]: RO 2016 3183
-[^77]: Introduit par le ch. I de l’O du DEFR du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4367).
-[^78]: RO 2021 683
-[^79]: Erratum du 10 déc. 2021 (RO 2021 840).
-[^80]: RO 2022 733
-[^81]: RS 817.022.104
-[^82]: RS 916.161
-[^83]: RS 817.0
-[^84]: RS 916.171
-[^85]: RS 916.171.1
-[^86]: RS 817.022.31
-[^87]: RS 916.201
-[^88]: RS 817.022.11
-[^89]: RS 817.022.108
-[^90]: RS 910.13
-[^91]: RS 910.13
-[^92]: RS 916.307
-[^93]: RS 916.307.1
-[^94]: La liste des substances actives notifiées peut être obtenue, contre facture, auprès de l’Organe de réception des notifications des produits chimiques, 3003 Berne, ou consultée gratuitement à l’adresse Internet www.cheminfo.ch.
-[^95]: Règlement (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à l’étiquetage des produits biologiques et abrogeant le règlement (CEE) no 2092/91, JO L 189 du 20.7.2007, p. 1; modifié modifié en dernier lieu par le règlement (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
+[^63]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
+[^64]: Abrogé par le ch. I de l’O du DEFR du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6349).
+[^65]: Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
+[^66]: Introduite par le ch. I de l’O du DEFR du 26 nov. 2003 (RO 2003 5357). Nouvelle teneur selon le ch. I de l’O du DEFR du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6349).
+[^67]: Introduite par le ch. I de l’O du DEFR du 7 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 228).
+[^68]: Abrogé par le ch. V 16 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^69]: Anciennement art. 5.
+[^70]: RO 2006 5165
+[^71]: RO 2011 5975. Abrogée par le ch. I de l’O du DEFR du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6357).
+[^72]: RO 2012 6357
+[^73]: Introduit par le ch. I de l’O du DEFR du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4519).
+[^74]: Introduit par le ch. I de l’O du DEFR du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4367).
+[^75]: Introduit par le ch. I de l’O du DEFR du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3591).
+[^76]: Introduit par le ch. I de l’O du DEFR du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 683).
+[^77]: RO 2016 3183
+[^78]: Introduit par le ch. I de l’O du DEFR du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4367).
+[^79]: RO 2021 683
+[^80]: Erratum du 10 déc. 2021 (RO 2021 840).
+[^81]: RO 2022 733
+[^82]: RS 817.022.104
+[^83]: RO 2023 744
+[^84]: RS 916.161
+[^85]: RS 817.0
+[^86]: RS 916.171
+[^87]: RS 817.022.31
+[^88]: RS 916.201
+[^89]: RS 817.022.11
+[^90]: RS 817.022.108
+[^91]: Règlement délégué (UE) 2019/934 de la Commission du 12 mars 2019 complétant le règlement (UE) no 1308/2013 du Parlement européen et du Conseil en ce qui concerne les zones viticoles où le titre alcoométrique peut être augmenté, les pratiques œnologiques autorisées et les restrictions applicables à la production et à la conservation de produits de la vigne, le pourcentage minimal d’alcool pour les sous-produits et leur élimination, et la publication des fiches de l’OIV, JO L 149 du 7.6.2019, p. 1; modifié en dernier lieu par le Règlement délégué (UE) 2022/68, JO L 12 du 19.2.2022, p. 1.
+[^92]: Règlement (UE) no 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) no 922/72, (CEE) no 234/79, (CE) no 1037/2001 et (CE) no 1234/2007 du Conseil, JO L 347 du 20.12.2013, p. 671; modifié en dernier lieu par le règlement (UE) 2021/2117 JO L 435 du 6.12.2021, p. 262.
+[^93]: RS 910.13
+[^94]: RS 910.13
+[^95]: RS 916.307
+[^96]: RS 916.307.1
+[^97]: La liste des substances actives notifiées peut être obtenue, contre facture, auprès de l’Organe de réception des notifications des produits chimiques, 3003 Berne, ou consultée gratuitement à l’adresse Internet www.cheminfo.ch.
+[^98]: Règlement (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à l’étiquetage des produits biologiques et abrogeant le règlement (CEE) no 2092/91, JO L 189 du 20.7.2007, p. 1; modifié modifié en dernier lieu par le règlement (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
