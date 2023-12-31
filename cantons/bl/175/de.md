@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175/versions/3900/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175/versions/3905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verwaltungsverfahrensgesetz Basel-Landschaft \*
 
 (VwVG BL)
 
-Vom 13.06.1988 (Stand 01.01.2022)
+Vom 13.06.1988 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -260,7 +260,8 @@ zu schaffen oder zu erhalten.
 - f. Beschwerden gegen den Umlegungsperimeter gemäss § 59 Abs. 3 des Raumplanungs- und Baugesetzes (RBG) vom 8. Januar 1998[^7];
 - g. Beschwerden gegen den Neuzuteilungsplan gemäss § 69 Abs. 4 des Raumplanungs- und Baugesetzes (RBG) vom 8. Januar 1998[^8];
 - h. Beschwerden gegen den Perimeter gemäss § 28 Abs. 2 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 1998[^9];
-- i. Beschwerden gegen Einsprachen gemäss § 29a Abs. 5 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 1998[^10].
+- i. \* Beschwerden gegen Einsprachen gemäss § 29a Abs. 5 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 1998[^10];
+- j. \* Beschwerden wegen Verletzung der Rechte von Menschen mit Behinderungen.
 
 <sup>6</sup> Wenn nichts anderes bestimmt wird, haben mehrere Personen die ihnen gemeinsam auferlegten Verfahrenskosten zu gleichen Teilen und in solidarischer Haftung zu tragen. \*
 
@@ -694,7 +695,7 @@ GS 29.677
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11529)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/20970)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -755,6 +756,9 @@ GS 29.677
 | 10.09.2020 | 01.01.2022 | § 19 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.115 |
 | 10.09.2020 | 01.01.2022 | § 19 Abs. 4 | eingefügt | GS 2021.115 |
 | 10.09.2020 | 01.01.2022 | Anhang 1 | Name und Inhalt geändert | GS 2021.115 |
+| 26.01.2023 | 01.01.2024 | § 20a Abs. 5, Bst. i. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 20a Abs. 5, Bst. j. | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -787,6 +791,8 @@ GS 29.677
 | § 20 | 10.06.2004 | 01.01.2005 | totalrevidiert | GS 35.295 |
 | § 20a | 10.06.2004 | 01.01.2005 | eingefügt | GS 35.295 |
 | § 20a Abs. 5, Bst. a. | 26.11.2009 | 01.07.2010 | geändert | GS 37.64 |
+| § 20a Abs. 5, Bst. i. | 26.01.2023 | 01.01.2024 | geändert | GS 2023.088 |
+| § 20a Abs. 5, Bst. j. | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
 | § 20a Abs. 6 | 24.01.2008 | 01.05.2008 | eingefügt | GS 36.579 |
 | § 22 | 10.06.2004 | 01.01.2005 | totalrevidiert | GS 35.295 |
 | § 23 | 10.06.2004 | 01.01.2005 | totalrevidiert | GS 35.295 |
@@ -815,6 +821,7 @@ GS 29.677
 | § 47 | 10.06.2004 | 01.01.2005 | totalrevidiert | GS 35.295 |
 | § 51 | 08.01.1998 | 01.01.1999 | aufgehoben | GS 33.331 |
 | Anhang 1 | 10.09.2020 | 01.01.2022 | Name und Inhalt geändert | GS 2021.115 |
+| Anhang 1 | 26.01.2023 | 01.01.2024 | Inhalt geändert | GS 2023.088 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 25. September 1988 angenommen.
