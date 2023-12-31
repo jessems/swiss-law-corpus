@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/225032/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über das Verwaltungsverfahren und die
 Verwaltungsrechtspflege
 (VVRG)
-vom 06.10.1976 (Stand 01.01.2018)
+vom 06.10.1976 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 65 der Kantonsverfassung;
@@ -57,11 +57,9 @@ die Artikel 62 und 63;
 1
 
 172.6
-b)
-
-auf das Verfahren vor den Steuerbehörden und vor der kantonalen
-Steuerrekurskommission;
-c) * wenn der Rechtsweg an den Grossen Rat oder ein anderer Rechtsweg offen steht.
+b) * auf das Verfahren vor den Steuerbehörden;
+c) * wenn der Rechtsweg an den Grossen Rat oder ein anderer Rechtsweg
+offen steht.
 1.2 Begriffe
 Art. 3
 
@@ -98,9 +96,8 @@ c)
 Begründung, Änderung oder Aufhebung von Rechten oder Pflichten;
 Feststellung des Bestehens, Nichtbestehens oder Umfanges von
 Rechten oder Pflichten;
-Abweisung von Begehren auf Begründung, Änderung, Aufhebung
-oder Feststellung von Rechten oder Pflichten, oder Nichteintreten auf
-solche Begehren.
+Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder
+Feststellung von Rechten oder Pflichten, oder Nichteintreten auf solche Begehren.
 
 Als Verfügungen gelten auch die in Artikel 38 Absatz 1 Buchstabe a und b
 vorgesehenen Vollstreckungsverfügungen, Zwischenverfügungen, Einspracheentscheide, Beschwerdeentscheide, Entscheide im Rahmen einer Revision und die Erläuterung. *
@@ -109,13 +106,13 @@ vorgesehenen Vollstreckungsverfügungen, Zwischenverfügungen, Einspracheentsche
 Erklärungen von Behörden über Ablehnung oder Erhebung von Ansprüchen, die auf dem Klageweg zu verfolgen sind, gelten nicht als Verfügungen.
 3
 
-2
-
-172.6
 Das unrechtmässige Verweigern oder Verzögern einer Verfügung (Art. 34)
 gilt als Verfügung.
 4
 
+2
+
+172.6
 Art. 6
 1
 
@@ -159,9 +156,6 @@ die Sache nicht ein, wenn eine Partei die Zuständigkeit behauptet (Art.
 42 Bst. a).
 2
 
-3
-
-172.6
 Art. 9
 
 Gerichtshof der Kompetenzkonflikte
@@ -169,6 +163,9 @@ Gerichtshof der Kompetenzkonflikte
 Streitigkeiten über die Zuständigkeit der letztinstanzlichen Verwaltungsbehörde, oder des Kantonsgerichtes werden durch den Gerichtshof der Kompetenzkonflikte endgültig entschieden. *
 1
 
+3
+
+172.6
 2.2 Ausstand
 Art. 10
 Personen, die eine Verfügung zu treffen oder diese vorzubereiten haben,
@@ -188,8 +185,8 @@ d) * wenn ein Verwandter oder ein Verschwägerter, bis einschliesslich
 zweiten Grades, als Anwalt, Vertreter oder Beauftragter einer der Parteien handelt;
 e)
 aus andern Gründen befangen sein könnten.
-Das Mitglied einer Kollegialbehörde, dessen Departement oder Gerichtshof die angefochtene Verfügung erlassen hat, begibt sich für den Entscheid
-dieser Behörde in den Ausstand. Bei Gleichheit der Stimmen fällt das präsidierende Mitglied den Stichentscheid. *
+Das Mitglied einer Kollegialbehörde, dessen Departement oder Gerichtshof
+die angefochtene Verfügung erlassen hat, begibt sich für den Entscheid dieser Behörde in den Ausstand. Bei Gleichheit der Stimmen fällt das präsidierende Mitglied den Stichentscheid. *
 2
 
 Ist der Ausstand eines Mitgliedes einer Kollegialbehörde streitig, so entscheidet diese Behörde unter Ausschluss des betreffenden Mitgliedes. In
@@ -203,37 +200,37 @@ Art. 11
 
 Freiwillige Vertretung und Zustellungsdomizil
 
-Die Partei kann sich auf jeder Stufe des Verfahrens vertreten lassen,
-wenn sie nicht von Gesetzes wegen oder aus Verfahrensgründen persönlich zu handeln hat. Sie kann sich auch verbeiständen lassen.
+Die Partei kann sich auf jeder Stufe des Verfahrens vertreten lassen, wenn
+sie nicht von Gesetzes wegen oder aus Verfahrensgründen persönlich zu
+handeln hat. Sie kann sich auch verbeiständen lassen.
 1
+
+Die Behörde kann den Vertreter auffordern, sich durch schriftliche Vollmacht auszuweisen. Kommt er der Aufforderung nicht nach, setzt sie ihm eine kurze Nachfrist mit der Androhung, dass bei nicht fristgemässer Nachreichung der Vollmacht auf seine Eingabe nicht eingetreten werde. *
+2
 
 4
 
 172.6
-Die Behörde kann den Vertreter auffordern, sich durch schriftliche Vollmacht auszuweisen. Kommt er der Aufforderung nicht nach, setzt sie ihm
-eine kurze Nachfrist mit der Androhung, dass bei nicht fristgemässer Nachreichung der Vollmacht auf seine Eingabe nicht eingetreten werde. *
-2
-
-Parteien mit Wohnsitz oder Sitz im Ausland haben auf Verlangen der Behörde in der Schweiz ein Zustellungsdomizil zu bezeichnen. Zustellungen
-an Parteien, die dieser Auflage nicht Folge leisten, können unterbleiben
-oder durch Publikation im Amtsblatt erfolgen. Vorbehalten bleibt der Artikel
-30. *
+Parteien mit Wohnsitz oder Sitz im Ausland haben auf Verlangen der Behörde in der Schweiz ein Zustellungsdomizil zu bezeichnen. Zustellungen an
+Parteien, die dieser Auflage nicht Folge leisten, können unterbleiben oder
+durch Publikation im Amtsblatt erfolgen. Vorbehalten bleibt der Artikel 30. *
 3
 
 Art. 11a * Bezeichneter Vertreter oder Beauftragter
-Gegenteilige Bestimmungen der Spezialgesetzgebung vorbehalten, können die Parteien zur Wahrnehmung gemeinsamer Rechtsinteressen, welche auf demselben Sachverhalt beruhen, gemeinsam handeln. Es muss ein
-Vertreter bezeichnet werden; ansonsten gilt der erste der Unterzeichneter
-als Vertreter.
+Gegenteilige Bestimmungen der Spezialgesetzgebung vorbehalten, können die Parteien zur Wahrnehmung gemeinsamer Rechtsinteressen, welche
+auf demselben Sachverhalt beruhen, gemeinsam handeln. Es muss ein Vertreter bezeichnet werden; ansonsten gilt der erste der Unterzeichneter als
+Vertreter.
 1
 
 Wenn zahlreiche Personen gemeinsam oder einzeln zur Wahrnehmung
-der gleichen Interessen handeln, können sie verpflichtet werden, einen
-oder mehrere gemeinsame Vertreter für das Verfahren zu bezeichnen.
+der gleichen Interessen handeln, können sie verpflichtet werden, einen oder
+mehrere gemeinsame Vertreter für das Verfahren zu bezeichnen.
 2
 
 Art. 11b * Vereinigung und Trennung
 Die Behörde kann von Amtes wegen oder auf Gesuch hin die Vereinigung
-von Verfahren anordnen, die auf dem gleichen Sachverhalt oder auf gleicher rechtlicher Grundlage beruhen.
+von Verfahren anordnen, die auf dem gleichen Sachverhalt oder auf gleicher
+rechtlicher Grundlage beruhen.
 1
 
 Sie kann, aus Gründen der Zweckmässigkeit, die Trennung der Verfahren
@@ -245,19 +242,15 @@ Art. 12
 
 Arten
 
-Gesetzlich bestimmte Fristen können nur dann verkürzt oder erstreckt
-werden, wenn das Gesetz es vorsieht.
+Gesetzlich bestimmte Fristen können nur dann verkürzt oder erstreckt werden, wenn das Gesetz es vorsieht.
 1
 
 Behördlich angesetzte Fristen können auf schriftliches Gesuch erstreckt
 werden, wenn vor Ablauf der Frist darum nachgesucht wird. *
 2
 
-5
-
-172.6
-Wiederherstellung einer Frist kann erteilt werden, wenn der Betroffene
-binnen zehn Tagen nach Wegfall des Hindernisses schriftlich aus zureichenden Gründen darum ersucht.
+Wiederherstellung einer Frist kann erteilt werden, wenn der Betroffene binnen zehn Tagen nach Wegfall des Hindernisses schriftlich aus zureichenden
+Gründen darum ersucht.
 3
 
 Art. 13
@@ -267,6 +260,9 @@ Versäumnis
 Die Behörde, die eine Frist ansetzt, droht gleichzeitig die Folgen der Versäumnis an. Im Versäumnisfall treten nur die angedrohten Folgen ein.
 1
 
+5
+
+172.6
 Art. 14
 
 Einhaltung
@@ -276,7 +272,8 @@ Frist als gewahrt.
 1
 
 Wird in einer Verfügung irrtümlich eine längere als die gesetzliche Frist
-angegeben, so erwächst der Partei kein Nachteil, sofern sie die angegebene Frist einhält.
+angegeben, so erwächst der Partei kein Nachteil, sofern sie die angegebene
+Frist einhält.
 2
 
 Art. 15
@@ -292,8 +289,8 @@ nicht mitgezählt. Die Frist endet um Mitternacht des letzten Tages.
 Es gelten folgende Feiertage: *
 
 a) * die vom Bundesrecht festgesetzten Tage;
-b) * die im kantonalen Gesetz über die Ruhe an Sonn- und Feiertagen
-und in dessen Ausführungsreglement festgesetzten Tage;
+b) * die im kantonalen Gesetz über die Ruhe an Sonn- und Feiertagen und
+in dessen Ausführungsreglement festgesetzten Tage;
 c) * der 2. Januar, der Ostermontag, der Pfingstmontag und der 26. Dezember.
 Eingaben, die den Poststempel des letzten Tages der Frist tragen, gelten
 als fristgerecht eingereicht.
@@ -307,21 +304,20 @@ Art. 16
 Die Verwaltungsbehörden des Kantons und der Gemeinden sind verpflichtet, dem Kantonsgericht kostenlos die Auskünfte zu erteilen und die Aktenstücke herauszugeben, die es verlangt. *
 1
 
-6
-
-172.6
 2
+
+6
 
 …*
 
+172.6
 2.6 Ermittlung des Sachverhalts
 2.6.1 Im Allgemeinen
 Art. 17
 
 Grundsatz
 
-Die Behörde ermittelt den Sachverhalt von Amtes wegen, ohne an die
-Vorbringen und Beweisanträge der Parteien gebunden zu sein.
+Die Behörde ermittelt den Sachverhalt von Amtes wegen, ohne an die Vorbringen und Beweisanträge der Parteien gebunden zu sein.
 1
 
 Die Parteien sind berechtigt, am Beweisverfahren teilzunehmen und Beweismittel anzubieten. Diese werden berücksichtigt, soweit sie zur Abklärung des Sachverhalts geeignet erscheinen.
@@ -346,23 +342,23 @@ der Akten ohne ergänzende Untersuchung getroffen wird. *
 Art. 18a * Auskunftsperson und Zeuge
 Die Verwaltungsbehörde kann Auskunftspersonen einvernehmen und
 muss über deren Aussagen eine Aktennotiz erstellen. Gegebenenfalls kann
-ein Protokoll abgefasst werden. Wenn die einvernommene Person ein
-Recht zur Verweigerung der Aussage hat, so ist sie darauf aufmerksam zu
-machen, dass sie nicht verpflichtet ist, zu antworten.
+ein Protokoll abgefasst werden. Wenn die einvernommene Person ein Recht
+zur Verweigerung der Aussage hat, so ist sie darauf aufmerksam zu machen, dass sie nicht verpflichtet ist, zu antworten.
 1
 
-7
-
-172.6
 Lässt sich der Sachverhalt auf andere Weise nicht hinreichend abklären,
 so können:
 2
 
 a)
 
+der Staatsrat oder der Departementsvorsteher durch einen geeigneten, juristisch geschulten Beamten der Staatskanzlei oder einer anderen Dienststelle;
+
+7
+
+172.6
 b)
 
-der Staatsrat oder der Departementsvorsteher durch einen geeigneten, juristisch geschulten Beamten der Staatskanzlei oder einer anderen Dienststelle;
 eine Rekurskommission durch eines ihrer Mitglieder, das über eine juristische Ausbildung verfügt, oder ihren juristischen Sekretär die Einvernahme von Zeugen anordnen.
 
 Eine förmliche Zeugeneinvernahme ist gegeben, wenn der Zeuge auf das
@@ -385,8 +381,10 @@ oder mündlich angehört zu werden, bevor die Verfügung ergeht.
 
 Kann eine unbestimmte Zahl von Personen durch eine Verfügung berührt
 werden, so kann die Behörde zu ihrer Anhörung vor Verfügungserlass das
-Gesuch oder den Verfügungsentwurf im Amtsblatt veröffentlichen, mit Angabe des Ortes, wo die Akten eingesehen werden können. Die Behörde
-setzt eine angemessene Frist zur Erhebung von Einwendungen unter Hinweis auf die Verwirkungsfolgen. Vorbehalten bleibt die Spezialgesetzgebung, welche eine öffentliche Vernehmlassung vorschreibt. *
+Gesuch oder den Verfügungsentwurf im Amtsblatt veröffentlichen, mit Angabe des Ortes, wo die Akten eingesehen werden können. Die Behörde setzt
+eine angemessene Frist zur Erhebung von Einwendungen unter Hinweis auf
+die Verwirkungsfolgen. Vorbehalten bleibt die Spezialgesetzgebung, welche
+eine öffentliche Vernehmlassung vorschreibt. *
 2
 
 Art. 20
@@ -400,12 +398,12 @@ Sie können durch die Behörde Fragen an die Zeugen stellen lassen.
 Sofern der Schutz wichtiger öffentlicher oder privater Interessen es verlangt, können Zeugen unter Ausschluss der Parteien befragt und kann diesen die Einsichtnahme in die Einvernahmeprotokolle verweigert werden. Artikel 26 ist alsdann anwendbar.
 2
 
-8
-
-172.6
 Wenn es die Natur der Sache erfordert, kann der Augenschein in Abwesenheit der Parteien durchgeführt werden.
 3
 
+8
+
+172.6
 Art. 21
 1
 
@@ -438,20 +436,17 @@ In einer Sache mit widerstreitenden Interessen mehrerer Parteien hört die
 Behörde jede Partei zu den erheblichen Vorbringen einer Gegenpartei an.
 1
 
-Die Behörde würdigt alle erheblichen rechtzeitigen Vorbringen der Parteien sowie verspätete Parteivorbringen, die ausschlaggebend erscheinen.
+Die Behörde würdigt alle erheblichen rechtzeitigen Vorbringen der Parteien
+sowie verspätete Parteivorbringen, die ausschlaggebend erscheinen.
 2
 
 Art. 24
 
 Nachträgliche Abänderung
 
-Eine Verfügung, die die Rechtslage für eine Partei festlegt, darf nachträglich zu deren Ungunsten weder durch die verfügende noch durch eine
-andere Behörde ohne vorgängige Anhörung der Partei geändert werden.
+Eine Verfügung, die die Rechtslage für eine Partei festlegt, darf nachträglich zu deren Ungunsten weder durch die verfügende noch durch eine andere Behörde ohne vorgängige Anhörung der Partei geändert werden.
 1
 
-9
-
-172.6
 2.6.3 Akteneinsicht
 Art. 25
 
@@ -466,6 +461,9 @@ unverhältnismässigen Aufwand verursacht. *
 Sie kann grundsätzlich gegen Entgelt die Ausstellung von Kopien verlangen. *
 2
 
+9
+
+172.6
 Wird die Partei von einem Anwalt vertreten, der in einem kantonalen Anwaltsregister oder in der öffentlichen Liste eingetragen ist, kann die Akte auf
 Anfrage und gegen Bezahlung eines berechneten Pauschalbetrags zur Einsichtnahme an seine Kanzlei geschickt werden. *
 3
@@ -484,8 +482,9 @@ Aktenstückes mündlich oder schriftlich bekanntzugeben.
 2
 
 Wird einer Partei die Einsichtnahme in ein Aktenstück verweigert, so darf
-auf dieses zum Nachteil der Partei nur abgestellt werden, wenn ihr die Behörde von seinem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis und ihr ausserdem Gelegenheit gegeben hat, sich zu äussern
-und Gegenbeweismittel zu bezeichnen.
+auf dieses zum Nachteil der Partei nur abgestellt werden, wenn ihr die Be hörde von seinem für die Sache wesentlichen Inhalt mündlich oder schriftlich
+Kenntnis und ihr ausserdem Gelegenheit gegeben hat, sich zu äussern und
+Gegenbeweismittel zu bezeichnen.
 3
 
 Art. 27
@@ -500,9 +499,6 @@ dies erfordert.
 Die Einsichtnahme in die von der Partei selbst eingereichten Rechtsschriften und Akten darf nicht verweigert werden.
 2
 
-10
-
-172.6
 2.6.4 Subsidiär anwendbares Recht
 Art. 28 *
 1
@@ -512,9 +508,12 @@ Betreffend den Beweis sind subsidiär anwendbar: *
 a)
 b)
 
+10
+
 die Bestimmungen der Schweizerischen Zivilprozessordnung;
 die Bestimmungen der Schweizerischen Strafprozessordnung für ausgesprochene Strafverfügungen.
 
+172.6
 2.7 Vorsorgliche Massnahmen
 Art. 28a *
 Die Behörde oder ihr Präsident trifft von Amtes wegen oder auf Begehren
@@ -528,38 +527,39 @@ Art. 29
 
 Begründung und Eröffnung
 
-Die Behörde eröffnet die Verfügung den Parteien schriftlich. Die Verfügung ist diesfalls als solche zu bezeichnen, auch wenn sie in Briefform eröffnet wird. *
+Die Behörde eröffnet die Verfügung den Parteien schriftlich. Die Verfügung
+ist diesfalls als solche zu bezeichnen, auch wenn sie in Briefform eröffnet
+wird. *
 1
 
 Erfordert es die Natur der Sache, kann die Verfügung mündlich eröffnet
 werden. Sie ist schriftlich zu bestätigen, wenn der Betroffene, welcher über
-sein Recht bei der mündlichen Eröffnung informiert wurde, es innert fünf
-Tagen verlangt. *
+sein Recht bei der mündlichen Eröffnung informiert wurde, es innert fünf Tagen verlangt. *
 2
 
-Die schriftliche Verfügung ist in tatsächlicher und rechtlicher Hinsicht zu
-begründen. Sie ist zu datieren und zu unterzeichnen. Sie hat eine Belehrung über das zulässige ordentliche Rechtsmittel mit Einschluss der Frist zu
-enthalten.
+Die schriftliche Verfügung ist in tatsächlicher und rechtlicher Hinsicht zu begründen. Sie ist zu datieren und zu unterzeichnen. Sie hat eine Belehrung
+über das zulässige ordentliche Rechtsmittel mit Einschluss der Frist zu enthalten.
 3
 
 Die Rechtsmittelfrist läuft von der schriftlichen Eröffnung oder Bestätigung
 an.
 4
 
-11
-
-172.6
 Art. 30
 
 Amtliche Publikation
 
-Die Behörde eröffnet ihre Verfügung durch Publikation im Amtsblatt gegenüber einer Partei, deren Identität, Wohnsitz oder Aufenthalt nicht bekannt ist und die keinen erreichbaren Vertreter hat.
+Die Behörde eröffnet ihre Verfügung durch Publikation im Amtsblatt gegenüber einer Partei, deren Identität, Wohnsitz oder Aufenthalt nicht bekannt ist
+und die keinen erreichbaren Vertreter hat.
 1
 
 Die Publikation im Amtsblatt kann auch in einer Sache erfolgen, die eine
 grosse Zahl Interessierter betrifft. Den Parteien, die am Verfahren teilgenommen haben, ist jedoch die Verfügung einzeln zu eröffnen.
 2
 
+11
+
+172.6
 Art. 31
 1
 
@@ -573,7 +573,8 @@ Widerruf und Abänderung
 
 Soweit besondere Vorschriften, die Natur der Sache, der Grundsatz von
 Treu und Glauben oder andere allgemein anerkannte Rechtsgrundsätze
-nicht entgegenstehen, kann die Behörde von Amtes wegen oder auf Gesuch hin: *
+nicht entgegenstehen, kann die Behörde von Amtes wegen oder auf Gesuch
+hin: *
 1
 
 a) * eine mangelhafte Verfügung zurücknehmen, wenn wichtige öffentliche
@@ -586,8 +587,9 @@ Rechtskraft erwachsen ist. *
 
 Die Partei hat Anspruch auf Entschädigung, sofern sie durch den Widerruf
 oder die Abänderung einen Schaden erleidet, für den sie die Verantwortung
-nicht zu tragen hat. Geltendmachung und Verjährung des Anspruchs richten sich nach den Bestimmungen des Gesetzes über die Verantwortlichkeit
-der öffentlichen Gemeinwesen und ihrer Amtsträger. *
+nicht zu tragen hat. Geltendmachung und Verjährung des Anspruchs richten
+sich nach den Bestimmungen des Gesetzes über die Verantwortlichkeit der
+öffentlichen Gemeinwesen und ihrer Amtsträger. *
 3
 
 Art. 33
@@ -597,27 +599,26 @@ Wiedererwägungsgesuch
 Ein Wiedererwägungsgesuch ist jederzeit zulässig. Es hemmt den Fristenlauf nicht. *
 1
 
-Die Behörde ist nur verpflichtet, eine Verfügung in Wiedererwägung zu
-ziehen, wenn: *
+Die Behörde ist nur verpflichtet, eine Verfügung in Wiedererwägung zu ziehen, wenn: *
 2
 
 a) * sich die Sachlage seit der ersten Verfügung wesentlich geändert hat;
-12
-
-172.6
 b) * der Gesuchsteller erhebliche Tatsachen oder Beweismittel anruft, die
 er im früheren Verfahren nicht geltend machte, weil er dazu nicht in
 der Lage war oder dafür keine Veranlassung bestand.
 3
 
+12
+
 …*
 
+172.6
 Art. 34
 
 Rechtsverweigerung und -verzögerung
 
-Das unrechtmässige Verweigern oder Verzögern einer Verfügung kann jederzeit bei der ordentlichen Rechtsbehörde angefochten werden (Art. 5
-Abs. 4). *
+Das unrechtmässige Verweigern oder Verzögern einer Verfügung kann jederzeit bei der ordentlichen Rechtsbehörde angefochten werden (Art. 5 Abs.
+4). *
 1
 
 Heisst die Beschwerdeinstanz die Rechtsverweigerungsbeschwerde gut,
@@ -647,9 +648,6 @@ Art. 34b * Legitimation
 
 Einsprache kann erheben, wer zur Beschwerde befugt ist (Art. 44).
 
-13
-
-172.6
 Art. 34c * Form
 Die Einsprache ist schriftlich einzureichen und unter Angabe allfälliger Beweismittel kurz zu begründen.
 1
@@ -659,12 +657,15 @@ Art. 34d * Aufschiebende Wirkung
 
 Die Einsprache hat aufschiebende Wirkung.
 
+13
+
+172.6
 Art. 34e * Einspracheentscheid
 Die Behörde unterzieht ihre Verfügung einer neuen, in tatsächlicher und
 rechtlicher Hinsicht freien Prüfung.
 1
 
-Sie kann den Entscheid nur unter den in Artikel 61 Absätze 2 und 3 aufgeführten Bedingungen zum Nachteil des Einsprechers abändern.
+Sie kann den Entscheid nur unter den in Artikel 61 Absätze 2 und 3 aufge führten Bedingungen zum Nachteil des Einsprechers abändern.
 2
 
 Der Weiterziehung mit der Beschwerde unterliegt nur der Einspracheentscheid.
@@ -693,21 +694,20 @@ Die zuständige Verwaltungsbehörde muss sich zugunsten der Untersuchungsbehörd
 a) * wenn sie aufgrund des Sachverhalts auf eine Straftat im Sinne eines
 Verbrechens oder Vergehens schliesst;
 b) * …
-14
-
-172.6
 c) * wenn der Geschädigte seine Rechte im Strafverfahren geltend macht.
 Art. 34i *
 
 Verfahren
 
-Die Schweizerische Strafprozessordnung ist für die Verfolgung und die
-Beurteilung einer bundesrechtlichen Übertretung anwendbar.
+Die Schweizerische Strafprozessordnung ist für die Verfolgung und die Beurteilung einer bundesrechtlichen Übertretung anwendbar.
 1
 
 Die Artikel 34j und folgende des vorliegenden Gesetzes sind auf die Verfolgung und die Beurteilung einer kantonalen Übertretung anwendbar.
 2
 
+14
+
+172.6
 Art. 34j *
 
 Summarisches Verfahren
@@ -743,15 +743,10 @@ Art. 34l *
 
 Ordentliches Verfahren
 
-Sind die Voraussetzungen für ein summarisches Verfahren (Art. 34j Abs.
-1) nicht erfüllt, hat die Behörde nach den allgemeinen Bestimmungen des
-vorliegenden Gesetzes oder der Sondergesetzgebung zu verfahren. Ihr
-Entscheid unterliegt der Berufung an einen Richter des Kantonsgerichts. *
+Sind die Voraussetzungen für ein summarisches Verfahren (Art. 34j Abs. 1)
+nicht erfüllt, hat die Behörde nach den allgemeinen Bestimmungen des vorliegenden Gesetzes oder der Sondergesetzgebung zu verfahren. Ihr Entscheid unterliegt der Berufung an einen Richter des Kantonsgerichts. *
 1
 
-15
-
-172.6
 Art. 34m * Berufungsverfahren
 Die Schweizerische Strafprozessordnung regelt das Berufungsverfahren
 unter Vorbehalt nachfolgender Bestimmungen:
@@ -763,19 +758,22 @@ c)
 
 d)
 e)
-f)
 
 nur der Verurteilte kann Berufung einlegen;
 die Berufungserklärung ist innert 30 Tagen nach Zustellung des Entscheids beim zuständigen Richter zu hinterlegen;
-der zuständige Richter teilt der Verwaltungsbehörde die Berufungserklärung mit und gewährt ihr eine Frist zur Hinterlegung des Aktendossiers und Einreichung ihrer Bemerkungen, welche ihrerseits dem
-Berufungskläger unter Fristansetzung zur Stellungnahme mitgeteilt
-werden;
+der zuständige Richter teilt der Verwaltungsbehörde die Berufungserklärung mit und gewährt ihr eine Frist zur Hinterlegung des Aktendossiers und Einreichung ihrer Bemerkungen, welche ihrerseits dem Berufungskläger unter Fristansetzung zur Stellungnahme mitgeteilt werden;
 er vervollständigt die Untersuchung, wenn es ihm notwendig erscheint;
 mit Einverständnis des Berufungsklägers entscheidet er ohne Verhandlungen;
+15
+
+172.6
+f)
+
 er kann den Entscheid bestätigen oder mildern.
 
 Art. 34n * Bekanntmachung
-Auf Gesuch hin kann jede sich über ein rechtmässiges Interesse ausweisende Person Kenntnis vom Dispositiv des Strafbescheids oder der Strafverfügung, gemäss den von der Verwaltungsbehörde festgelegten Modalitäten, erhalten.
+Auf Gesuch hin kann jede sich über ein rechtmässiges Interesse ausweisende Person Kenntnis vom Dispositiv des Strafbescheids oder der Strafverfügung, gemäss den von der Verwaltungsbehörde festgelegten Modalitäten,
+erhalten.
 1
 
 3.2 Feststellungsverfahren
@@ -788,18 +786,17 @@ Dem Begehren um eine Feststellungsverfügung ist zu entsprechen, wenn
 der Gesuchsteller ein schutzwürdiges Interesse glaubhaft macht.
 2
 
-Keiner Partei dürfen daraus Nachteile erwachsen, dass sie im berechtigten Vertrauen auf eine Feststellungsverfügung gehandelt hat.
+Keiner Partei dürfen daraus Nachteile erwachsen, dass sie im berechtigten
+Vertrauen auf eine Feststellungsverfügung gehandelt hat.
 3
 
-16
-
-172.6
 3.3 Vollstreckung
 Art. 36
 
 Voraussetzungen
 
-Eine Verfügung kann vollstreckt werden, wenn sie mit keinem Rechtsmittel mehr angefochten werden kann, oder wenn dem Rechtsmittel keine aufschiebende Wirkung zukommt oder die ihm zukommende aufschiebende
+Eine Verfügung kann vollstreckt werden, wenn sie mit keinem Rechtsmittel
+mehr angefochten werden kann, oder wenn dem Rechtsmittel keine aufschiebende Wirkung zukommt oder die ihm zukommende aufschiebende
 Wirkung entzogen wird. *
 1
 
@@ -810,6 +807,9 @@ Die erstinstanzliche Behörde vollstreckt die von ihr erlassenen Verfügungen se
 Sie ist befugt, die Vollstreckung einer ihr unterstellten Behörde zu übertragen.
 2
 
+16
+
+172.6
 Art. 37
 
 Zwangsmittel
@@ -821,8 +821,9 @@ Konkurs zu vollstrecken. Sie stehen vollstreckbaren Urteilen im Sinne von
 Artikel 80 jenes Gesetzes gleich.
 1
 
-Die Vorschriften des interkantonalen Konkordates über die Gewährung
-der gegenseitigen Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche bleiben vorhanden. *
+Die Vorschriften des interkantonalen Konkordates über die Gewährung der
+gegenseitigen Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche
+bleiben vorhanden. *
 2
 
 Art. 38
@@ -837,15 +838,11 @@ a) * die Ersatzvornahme durch die zuständige Behörde selbst oder durch
 einen beauftragten Dritten auf Kosten des Verpflichteten. Die Kosten
 sind durch besondere Verfügung festzusetzen;
 b)
-den unmittelbaren Zwang gegen die Person des Verpflichteten oder
-an seinen Sachen;
+den unmittelbaren Zwang gegen die Person des Verpflichteten oder an
+seinen Sachen;
 c)
 die Strafverfolgung, soweit das Gesetz die Strafe vorsieht;
 d) * die Strafverfolgung nach Artikel 292 StGB, soweit wegen Ungehorsams keine andere Strafbestimmung zutrifft.
-
-17
-
-172.6
 Bevor die Behörde zu einem Zwangsmittel greift, fordert sie den Verpflichteten zur Erfüllung auf und räumt ihm hierzu eine angemessene Frist ein.
 Liegt Gefahr im Verzug, ist die Verfügung sofort zu vollstrecken.
 2
@@ -864,6 +861,9 @@ Die Behörde erstattet von sich aus zurück, was nicht geschuldet war oder
 zuviel entrichtet worden ist.
 1
 
+17
+
+172.6
 Sowohl die Behörde als auch der Bürger können verlangen, dass zurückerstattet werde, was irrtümlich geleistet worden ist. Das Rückerstattungsbegehren muss, bei Folge der Verwirkung, innert Jahresfrist seit Entdeckung
 des Irrtums, spätestens aber innert zehn Jahren seit der irrtümlichen Leistung, gestellt werden. Der Entscheid der Behörde unterliegt der Beschwerde. *
 2
@@ -885,15 +885,12 @@ Vor- oder Zwischenverfügungen, die einen nicht wieder gutzumachenden
 Nachteil bewirken können, sind selbständig anfechtbar. *
 2
 
-18
-
-172.6
 Art. 42
 
 Beschwerde gegen Zwischenverfügungen
 
-Als selbständig anfechtbare Zwischenverfügungen im Sinne von Artikel
-41, Absatz 2 gelten insbesondere Verfügungen über:
+Als selbständig anfechtbare Zwischenverfügungen im Sinne von Artikel 41,
+Absatz 2 gelten insbesondere Verfügungen über:
 1
 
 a)
@@ -907,8 +904,7 @@ die Zuständigkeit (Art. 7 und 8);
 den Ausstand (Art. 10);
 die Sistierung des Verfahrens;
 die Ermittlung des Sachverhalts (Art. 17 bis 28);
-vorsorgliche Massnahmen, namentlich die Verweigerung oder der
-Entzug der aufschiebenden Wirkung (Art. 51 und 52);
+vorsorgliche Massnahmen, namentlich die Verweigerung oder der Entzug der aufschiebenden Wirkung (Art. 51 und 52);
 die unentgeltliche Rechtspflege (Art. 93).
 
 Art. 43
@@ -920,6 +916,9 @@ kein anderer Rechtsmittelweg an das kantonale Versicherungsgericht oder
 an den Grossen Rat oder kein anderer Rechtsweg offen steht.
 1
 
+18
+
+172.6
 Fehlt eine ausdrückliche gesetzliche Bestimmung ist der Staatsrat Beschwerdeinstanz. *
 2
 
@@ -945,9 +944,6 @@ Art. 45 *
 
 …
 
-19
-
-172.6
 4.3 Beschwerdefrist, Beschwerdegründe und Beschwerdeschrift
 Art. 46
 
@@ -976,6 +972,9 @@ Die unrichtige oder unvollständige Feststellung des Sachverhalts, die Verletzun
 oder der Missbrauch des Ermessens gelten als Rechtsverletzungen.
 2
 
+19
+
+172.6
 Die Rüge der Unzweckmässigkeit ist unzulässig, wenn die Angelegenheit
 in den autonomen Bereich der Gemeinde oder eines Gemeindeverbandes
 fällt. *
@@ -1001,22 +1000,15 @@ angerufenen Urkunden sind beizulegen, soweit der Beschwerdeführer sie in
 Händen hat.
 3
 
-20
-
-172.6
 Art. 49
 
 Verbesserung
 
-Genügt die Beschwerde diesen Anforderungen nicht oder lassen die Begehren oder die Begründung des Beschwerdeführers die nötige Klarheit
-vermissen und stellt sich die Beschwerde nicht als offensichtlich unzulässig
-heraus, so räumt die Beschwerdeinstanz dem Beschwerdeführer eine
-kurze Nachfrist zur Verbesserung der Beschwerdeschrift ein. *
+Genügt die Beschwerde diesen Anforderungen nicht oder lassen die Begehren oder die Begründung des Beschwerdeführers die nötige Klarheit vermissen und stellt sich die Beschwerde nicht als offensichtlich unzulässig heraus, so räumt die Beschwerdeinstanz dem Beschwerdeführer eine kurze
+Nachfrist zur Verbesserung der Beschwerdeschrift ein. *
 1
 
-Sie verbindet die Nachfrist mit der Androhung, dass nach unbenütztem
-Ablauf der Frist aufgrund der Akten entschieden oder, wenn Begehren, Begründung oder Unterschrift fehlen, auf die Beschwerde nicht eingetreten
-werde. *
+Sie verbindet die Nachfrist mit der Androhung, dass nach unbenütztem Ablauf der Frist aufgrund der Akten entschieden oder, wenn Begehren, Begründung oder Unterschrift fehlen, auf die Beschwerde nicht eingetreten werde. *
 2
 
 Art. 50
@@ -1030,15 +1022,16 @@ Dem Beschwerdeführer kann auf begründetes Verlangen eine angemessene Nachfrist
 Art. 51
 1
 
+20
+
 Aufschiebende Wirkung
 
 Die Beschwerde hat aufschiebende Wirkung.
 
+172.6
 Hat die Verfügung nicht eine Geldleistung zum Gegenstand, so kann die
-Vorinstanz aus hinreichenden Gründen einer allfälligen Beschwerde die
-aufschiebende Wirkung ganz oder teilweise entziehen; dieselbe Befugnis
-steht der Beschwerdeinstanz oder, wenn es sich um eine Kollegialbehörde
-handelt, ihrem Vorsitzenden nach Einreichung der Beschwerde zu. *
+Vorinstanz aus hinreichenden Gründen einer allfälligen Beschwerde die aufschiebende Wirkung ganz oder teilweise entziehen; dieselbe Befugnis steht
+der Beschwerdeinstanz oder, wenn es sich um eine Kollegialbehörde handelt, ihrem Vorsitzenden nach Einreichung der Beschwerde zu. *
 2
 
 Die Beschwerdeinstanz oder ihr Vorsitzender kann von Amtes wegen oder
@@ -1052,13 +1045,11 @@ betreffend Verweigerung oder Entzug der aufschiebenden Wirkung haben
 keine aufschiebende Wirkung und sind ohne Verzug zu entscheiden. *
 4
 
-21
-
-172.6
-Wird einerseits die aufschiebende Wirkung willkürlich entzogen oder
-andererseits ein Begehren um aufschiebende Wirkung oder eine selbständige Beschwerde gegen eine Zwischenverfügung betreffend Verweigerung
-oder Entzug der aufschiebenden Wirkung willkürlich abgewiesen oder verspätet entschieden, haftet für den daraus erwachsenen Schaden die Körperschaft oder autonome Anstalt, in deren Namen die Behörde verfügt
-hat. *
+Wird einerseits die aufschiebende Wirkung willkürlich entzogen oder andererseits ein Begehren um aufschiebende Wirkung oder eine selbständige
+Beschwerde gegen eine Zwischenverfügung betreffend Verweigerung oder
+Entzug der aufschiebenden Wirkung willkürlich abgewiesen oder verspätet
+entschieden, haftet für den daraus erwachsenen Schaden die Körperschaft
+oder autonome Anstalt, in deren Namen die Behörde verfügt hat. *
 5
 
 Art. 52 *
@@ -1083,11 +1074,14 @@ Art. 54
 
 b) Anhörung der Vorinstanz
 
-Erweist sich die Beschwerde nicht als offensichtlich unzulässig, so stellt
-die Beschwerdeinstanz sie der Behörde oder Amtsstelle, gegen deren Verfügung sie sich richtet, zur Vernehmlassung zu mit der Aufforderung, ihre
-Akten einzusenden. Allfälligen anderen Parteien gibt sie von der Beschwerde Kenntnis und setzt ihnen Frist zur Vernehmlassung. *
+Erweist sich die Beschwerde nicht als offensichtlich unzulässig, so stellt die
+Beschwerdeinstanz sie der Behörde oder Amtsstelle, gegen deren Verfügung sie sich richtet, zur Vernehmlassung zu mit der Aufforderung, ihre Akten einzusenden. Allfälligen anderen Parteien gibt sie von der Beschwerde
+Kenntnis und setzt ihnen Frist zur Vernehmlassung. *
 1
 
+21
+
+172.6
 Die Vernehmlassungen werden dem Beschwerdeführer zu Kenntnis gebracht. *
 2
 
@@ -1095,8 +1089,9 @@ Art. 55
 
 c) Schriftenwechsel und gütliche Verständigung
 
-Die Beschwerdeinstanz lädt, sofern sie es als tunlich erachtet, die Parteien zu einem weitern Schriftenwechsel ein. Sie verursacht in geeigneten
-Fällen eine gütliche Verständigung.
+Die Beschwerdeinstanz lädt, sofern sie es als tunlich erachtet, die Parteien
+zu einem weitern Schriftenwechsel ein. Sie verursacht in geeigneten Fällen
+eine gütliche Verständigung.
 1
 
 Art. 56
@@ -1107,11 +1102,9 @@ Die allgemeinen Verfahrensgrundsätze, insbesondere die Bestimmungen
 über die Ermittlung des Sachverhalts (Art. 17-28a) sind anwendbar. *
 1
 
-22
-
-172.6
 Die Beschwerdebehörde stellt den Parteien die Aktennotiz oder das Protokoll über die Einvernahme von Auskunftspersonen zu, wenn diese zu den
-Akten gelegt werden, nachdem die Parteien ins Dossier Einsicht genommen haben. *
+Akten gelegt werden, nachdem die Parteien ins Dossier Einsicht genommen
+haben. *
 2
 
 Art. 57
@@ -1121,23 +1114,25 @@ Neue Verfügung
 Die Vorinstanz kann die angefochtene Verfügung in Wiedererwägung ziehen.
 1
 
-Sie teilt ihre neue Verfügung ohne Verzug der Beschwerdeinstanz und
-den Parteien mit.
+Sie teilt ihre neue Verfügung ohne Verzug der Beschwerdeinstanz und den
+Parteien mit.
 2
 
 Die Beschwerdeinstanz setzt die Behandlung der Beschwerde fort, soweit
-diese durch die neue Verfügung der Vorinstanz nicht gegenstandslos
-geworden ist.
+diese durch die neue Verfügung der Vorinstanz nicht gegenstandslos geworden ist.
 3
 
 Art. 58
 
 Rückzug der Beschwerde
 
-Die Beschwerde kann zurückgezogen werden, solange in der Sache
-selbst nicht entschieden ist.
+Die Beschwerde kann zurückgezogen werden, solange in der Sache selbst
+nicht entschieden ist.
 1
 
+22
+
+172.6
 4.5 Beschwerdeentscheid
 Art. 59
 
@@ -1156,16 +1151,14 @@ Tritt die Beschwerdeinstanz auf die Sache ein, entscheidet sie in der Sache selb
 zur Neuentscheidung zurück.
 1
 
-23
-
-172.6
-Es kann den Parteien nur das Judikatum zugestellt werden; diese Ausfertigung enthält die Bezeichnung der Beschwerdebehörde, der Parteien und
-ihrer Vertreter, das Dispositiv, das Datum und den Ort des Entscheides sowie die Unterschrift des Präsidenten. Das Judikatum erwächst 30 Tage
-nach Zustellung in Rechtskraft, wenn innert dieser Frist keine der Parteien
-schriftlich einen ausgefertigten Entscheid mit Motiven und Erwägungen verlangt; gegebenenfalls beginnt die Beschwerdefrist mit Zustellung des ausgefertigten Entscheides zu laufen. *
+Es kann den Parteien nur das Judikatum zugestellt werden; diese Ausfertigung enthält die Bezeichnung der Beschwerdebehörde, der Parteien und ihrer Vertreter, das Dispositiv, das Datum und den Ort des Entscheides sowie
+die Unterschrift des Präsidenten. Das Judikatum erwächst 30 Tage nach Zustellung in Rechtskraft, wenn innert dieser Frist keine der Parteien schriftlich
+einen ausgefertigten Entscheid mit Motiven und Erwägungen verlangt; gegebenenfalls beginnt die Beschwerdefrist mit Zustellung des ausgefertigten
+Entscheides zu laufen. *
 2
 
-Die Behörde richtet sich im übrigen nach den Artikeln 29 und 30 betreffend die Begründung und Zustellung. *
+Die Behörde richtet sich im übrigen nach den Artikeln 29 und 30 betreffend
+die Begründung und Zustellung. *
 3
 
 Art. 61
@@ -1180,9 +1173,13 @@ Zuungunsten einer Partei kann sie die angefochtene Verfügung ändern,
 soweit die Verfügung rechtswidrig ist oder auf einer unrichtigen oder unvollständigen Feststellung des Sachverhalts beruht.
 2
 
-Beabsichtigt die Beschwerdeinstanz, die angefochtene Verfügung zuungunsten der beschwerdeführenden Partei zu ändern, so bringt sie diese Absicht der Partei zur Kenntnis und räumt ihr Gelegenheit zur Gegenäusserung ein.
+Beabsichtigt die Beschwerdeinstanz, die angefochtene Verfügung zuungunsten der beschwerdeführenden Partei zu ändern, so bringt sie diese Absicht der Partei zur Kenntnis und räumt ihr Gelegenheit zur Gegenäusserung
+ein.
 3
 
+23
+
+172.6
 Art. 61a * Entscheidungsfrist
 Die Beschwerde ist innert der Frist von sechs Monaten, gerechnet ab deren Hinterlegung, zu entscheiden.
 1
@@ -1200,9 +1197,6 @@ Die Beschwerdeinstanz zieht ihren Beschwerdeentscheid von Amtes wegen oder auf B
 oder Vergehen beeinflusst hat.
 1
 
-24
-
-172.6
 Ausserdem zieht sie ihn auf Begehren einer Partei in Revision, wenn die
 Partei:
 2
@@ -1221,9 +1215,10 @@ Gründe im Sinne von Absatz 2 gelten nicht als Revisionsgründe, wenn die
 Partei sie im Rahmen des Verfahrens, das dem Beschwerdeentscheid voranging, oder auf dem Wege einer Beschwerde, die ihr gegen den Beschwerdeentscheid zustand, hätten geltend machen können.
 3
 
-Ausserdem ist die Revision zulässig, wenn der Europäische Gerichtshof
-für Menschenrechte, das Ministerkomitee des Europarates oder eine andere anerkannte europäische Instanz eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten und deren Protokolle gutgeheissen hat
-und eine Wiedergutmachung nur durch eine Revision möglich ist. *
+Ausserdem ist die Revision zulässig, wenn der Europäische Gerichtshof für
+Menschenrechte, das Ministerkomitee des Europarates oder eine andere
+anerkannte europäische Instanz eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten und deren Protokolle gutgeheissen hat und eine
+Wiedergutmachung nur durch eine Revision möglich ist. *
 4
 
 Art. 63
@@ -1235,6 +1230,9 @@ Entdeckung des Revisionsgrundes, spätestens aber innert zehn Jahren seit
 Eröffnung des Beschwerdeentscheides schriftlich einzureichen.
 1
 
+24
+
+172.6
 Nach Ablauf von zehn Jahren seit Eröffnung des Beschwerdeentscheides
 ist ein Revisionsbegehren nur aus dem Grunde von Artikel 62 Absatz 1 zulässig.
 2
@@ -1244,9 +1242,6 @@ finden die Artikel 48 bis 50 Anwendung; die Begründung hat insbesondere
 den Revisionsgrund und die Rechtzeitigkeit des Revisionsbegehrens darzutun. Dieses hat auch die Begehren für den Fall eines neuen Beschwerdeentscheides zu enthalten.
 3
 
-25
-
-172.6
 4.7 Erläuterung und Berichtigung *
 Art. 64 *
 Die Beschwerdeinstanz erläutert auf schriftliches Begehren einer Partei
@@ -1254,8 +1249,7 @@ den Beschwerdeentscheid, der unter Unklarheiten oder Widersprüchen des
 Dispositivs oder zwischen diesem und der Begründung leidet.
 1
 
-Eine neue Rechtsmittelfrist beginnt nur im Falle der Erläuterung und mit
-ihrer Zustellung zu laufen.
+Eine neue Rechtsmittelfrist beginnt nur im Falle der Erläuterung und mit ihrer Zustellung zu laufen.
 2
 
 Von Amtes wegen oder auf schriftliches Begehren einer Partei, kann die
@@ -1266,23 +1260,41 @@ Beschwerdeinstanz Redaktions- und Rechnungsfehler oder andere Versehen in ihrem 
 5.1 Organisation des Kantonsgerichtes *
 Art. 65 *
 
-Verwaltungs- und Sozialversicherungsgerichtsbarkeit
+Verwaltungs-, Steuer- und Sozialversicherungsgerichtsbarkeit *
 
 Das kantonale Verwaltungsgericht bildet eine Abteilung des Kantonsgerichts: die öffentlichrechtliche Abteilung.
 1
 
+Das kantonale Steuergericht bildet eine Abteilung des Kantonsgerichts:
+die steuerrechtliche Abteilung. Sie setzt sich zusammen aus Richtern,
+Ersatzrichtern und Beisitzern. *
+1bis
+
 Das kantonale Versicherungsgericht bildet eine Abteilung des Kantonsgerichts: die sozialversicherungsrechtliche Abteilung.
 2
 
-Ein Einzelrichter der öffentlichrechtlichen und der sozialversicherungsrechtlichen Abteilungen kann in folgenden Fällen allein entscheiden:
+25
+
+172.6
+Ein Einzelrichter der öffentlichrechtlichen und der sozialversicherungsrechtlichen Abteilungen kann in folgenden Fällen allein entscheiden: *
 3
 
 a)
 b)
 c)
-4
 
 bei Beschwerden gegen einen Departementsentscheid;
+bei Beschwerden gegen Verfahrensentscheide;
+bei Beschwerden gegen vorsorgliche Massnahmen, Vor- oder Zwischenentscheide, die selbständig anfechtbar sind.
+
+Ein Einzelrichter der steuerrechtlichen Abteilung kann in folgenden Fällen
+allein entscheiden: *
+3bis
+
+a)
+b)
+4
+
 bei Beschwerden gegen Verfahrensentscheide;
 bei Beschwerden gegen vorsorgliche Massnahmen, Vor- oder Zwischenentscheide, die selbständig anfechtbar sind.
 
@@ -1293,16 +1305,14 @@ Art. 66 *
 Gerichtsorganisation
 
 Die Bestimmungen des Gesetzes über die Gerichtsbehörden und des
-Vollzugsdekretes sind anwendbar, in bezug auf:
+Vollzugsdekretes sind anwendbar, in Bezug auf: *
 1
 
 a)
-26
 
 die Richter, die Gerichtsschreiber, die Weibel und das Kanzleipersonal;
-
-172.6
-b) * die Arbeitsweise der öffentlichrechtlichen Abteilung und der sozialversicherungsrechtlichen Abteilung;
+b) * die Arbeitsweise der öffentlichrechtlichen, der steuerrechtlichen und
+der sozialversicherungsrechtlichen Abteilung;
 c)
 die Oberaufsicht durch den Grossen Rat;
 d)
@@ -1327,37 +1337,35 @@ Art. 71 *
 
 …
 
+26
+
+172.6
 5.2 Das Kantonsgericht als Beschwerdeinstanz *
 5.2.1 Verwaltungsgerichtsbarkeit
 Art. 72
 
 Zuständigkeit
 
-Unter Vorbehalt anders lautender gesetzlicher Bestimmungen beurteilt
-das Kantonsgericht Verwaltungsgerichtsbeschwerden gegen letztinstanzliche Verfügungen der Verwaltungsbehörden (Art. 3) in Verwaltungssachen
-(Art. 4 und 5). *
+Unter Vorbehalt anders lautender gesetzlicher Bestimmungen beurteilt das
+Kantonsgericht Verwaltungsgerichtsbeschwerden gegen letztinstanzliche
+Verfügungen der Verwaltungsbehörden (Art. 3) in Verwaltungssachen (Art. 4
+und 5). *
 1
 
 Art. 73
 
 Kompetenzdelegation
 
-In Verwaltungssachen, die der Staatsrat nach dem bisherigen Recht (1.
-Januar 1978) als einzige Verwaltungsinstanz entscheidet, die aber nach
-dem Inkrafttreten dieses Gesetzes letztinstanzlich in die Zuständigkeit des
+In Verwaltungssachen, die der Staatsrat nach dem bisherigen Recht (1. Januar 1978) als einzige Verwaltungsinstanz entscheidet, die aber nach dem
+Inkrafttreten dieses Gesetzes letztinstanzlich in die Zuständigkeit des
 Kantonsgerichts fallen, wird die erstinstanzliche Entscheidbefugnis an die
 sachlich zuständigen Departemente übertragen, soweit nicht die Kantonsverfassung die alleinige Zuständigkeit des Staatsrates vorsieht. *
 1
 
-27
-
-172.6
 Art. 73a * Direkte Beschwerde
-Hat der Staatsrat in einer Sache, die der Beschwerde an das Kantonsgericht unterliegt, der Vorinstanz ausserhalb eines Beschwerdeverfahrens wegen Rechtsverweigerung (Art. 34) oder ausserhalb eines Rückweisungsverfahrens (Art. 60 Abs. 1) eine Weisung erteilt, dass oder wie sie verfügen
-soll, so hat er eine an ihn gerichtete Beschwerde dem Kantonsgericht zur
-direkten Behandlung zu überweisen. Dieses überprüft in diesem Fall die
-Rüge der Unzweckmässigkeit, wenn der Staatsrat sie hätte überprüfen
-können.
+Hat der Staatsrat in einer Sache, die der Beschwerde an das Kantonsgericht unterliegt, der Vorinstanz ausserhalb eines Beschwerdeverfahrens wegen Rechtsverweigerung (Art. 34) oder ausserhalb eines Rückweisungsverfahrens (Art. 60 Abs. 1) eine Weisung erteilt, dass oder wie sie verfügen soll,
+so hat er eine an ihn gerichtete Beschwerde dem Kantonsgericht zur direkten Behandlung zu überweisen. Dieses überprüft in diesem Fall die Rüge
+der Unzweckmässigkeit, wenn der Staatsrat sie hätte überprüfen können.
 1
 
 Steht gegen den Beschwerdeentscheid des Staatsrates der Rechtsmittelweg an das Kantonsgericht offen, kann der Staatsrat mit Zustimmung des
@@ -1372,6 +1380,9 @@ wenn lediglich Rechtsfragen streitig sind (Art. 78 Bst. a);
 wenn die Unzweckmässigkeit geltend gemacht wird und diese Rüge
 beim Kantonsgericht zulässig ist (Art. 78 Bst. b)
 
+27
+
+172.6
 Art. 74
 
 Unzulässigkeit der Verwaltungsgerichtsbeschwerde
@@ -1386,6 +1397,8 @@ b) * …
 Art. 75
 1
 
+b) Nach dem Gegenstand der Verfügung
+
 Die Verwaltungsgerichtsbeschwerde ist unzulässig:
 
 a) *
@@ -1394,28 +1407,16 @@ c) *
 d) *
 e)
 
-f) *
-
-28
-
-b) Nach dem Gegenstand der Verfügung
-
 gegen Verfügungen über die Genehmigung von Erlassen;
 …
 …
 gegen Verfügungen betreffend die Aufsicht über kantonale Behörden;
-gegen die Bewilligung oder Verweigerung von Beiträgen, Krediten,
-Garantien, Entschädigungen und anderen öffentlichrechtlichen Zuwendungen, auf die kein Rechtsanspruch besteht;
-…
-
-172.6
+gegen die Bewilligung oder Verweigerung von Beiträgen, Krediten, Garantien, Entschädigungen und anderen öffentlichrechtlichen Zuwendungen, auf die kein Rechtsanspruch besteht;
+f) * …
 g) * gegen die Entscheide in Sachen Gesundheitsplanung;
-h) * gegen Verfügungen über die Ernennung, die Beförderung und die
-Versetzung von Amtsträgern.
+h) * gegen Verfügungen über die Ernennung, die Beförderung und die Versetzung von Amtsträgern.
 Art. 76
 1
-
-c) Nach Sachgebieten
 
 Die Verwaltungsgerichtsbeschwerde ist unzulässig:
 
@@ -1427,6 +1428,10 @@ e) *
 f) *
 g) *
 h) *
+i) *
+28
+
+c) Nach Sachgebieten
 
 gegen Verfügungen betreffend die innere Sicherheit des Kantons;
 …
@@ -1436,13 +1441,17 @@ gegen Verfügungen betreffend die innere Sicherheit des Kantons;
 …
 …
 gegen Entscheide des Grossen Rates auf dem Gebiete des Strassenbaus, wenn es um die Klassierung von Strassen geht;
-i) * …
-k) * …
+…
+
+172.6
+k) *
 l)
+
+…
 auf dem Gebiete des Steuerrechts gegen Verfügungen über die Indexierung auf kommunaler Ebene (Art. 178 des Steuergesetzes), über
-den Beitritt zu einem Steueraufteilungsabkommen oder betreffend
-den Verteilungsmodus (Art. 186 des Steuergesetzes) und über die
-Abgabe der Rechnungen und des Voranschlages (Art. 231 des Steuergesetzes).
+den Beitritt zu einem Steueraufteilungsabkommen oder betreffend den
+Verteilungsmodus (Art. 186 des Steuergesetzes) und über die Abgabe
+der Rechnungen und des Voranschlages (Art. 231 des Steuergesetzes).
 m) * …
 Art. 77
 1
@@ -1457,21 +1466,18 @@ b)
 
 c)
 
+d)
+
 gegen Zwischenverfügungen und Entscheide über Rechtsverweigerungs- und Rechtsverzögerungsbeschwerden, wenn gegen die Endverfügung die Verwaltungsgerichtsbeschwerde unzulässig ist;
 gegen Verfügungen über Verfahrenskosten und Parteientschädigungen, wenn in der Hauptsache die Verwaltungsgerichtsbeschwerde unzulässig ist;
 gegen Verfügungen über die Vollstreckung von Verfügungen, soweit
 nicht die Verletzung von Artikel 39 (Grundsatz der Verhältnismässigkeit) gerügt wird;
-29
-
-172.6
-d)
-
 gegen Verfügungen über den ganzen oder teilweisen Widerruf von
 Verfügungen, gegen welche die Verwaltungsgerichtsbeschwerde unzulässig ist.
 
 Art. 77a * e) Ausnahme von der Unzulässigkeit der Verwaltungsgerichtsbeschwerde
-In den in Artikel 75 und 76 genannten Fällen ist die Verwaltungsgerichts beschwerde dennoch zulässig, wenn das Bundesrecht ein oberes Gericht
-als ummittelbar dem Bundesgericht vorangehende Instanz verlangt.
+In den in Artikel 75 und 76 genannten Fällen ist die Verwaltungsgerichtsbeschwerde dennoch zulässig, wenn das Bundesrecht ein oberes Gericht als
+ummittelbar dem Bundesgericht vorangehende Instanz verlangt.
 1
 
 Art. 78
@@ -1484,11 +1490,15 @@ Der Beschwerdeführer kann mit der Beschwerde rügen:
 
 a)
 
-b)
-
 Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch
 des Ermessens und unrichtige oder unvollständige Feststellung des
 rechtserheblichen Sachverhalts;
+
+29
+
+172.6
+b)
+
 die Unzweckmässigkeit:
 1.
 von Verfügungen über die Zulassung zu öffentlichen Anstalten,
@@ -1498,6 +1508,7 @@ von Verfügungen über den Schutz der Minderjährigen,
 von Verfügungen über die Zulassung zu öffentlichen Anstalten,
 4.
 von Verfügungen, die an eine Bundesbehörde mit unbeschränkter Kognitionsbefugnis weitergezogen werden können,
+4.bis * von Verfügungen der Steuerbehörden,
 5.
 von andern Verfügungen, sofern das Gesetz es vorsieht.
 
@@ -1505,24 +1516,21 @@ Art. 79
 
 b) Entscheidkompetenz
 
-Das Kantonsgericht darf weder über die Begehren des Beschwerdeführers hinausgehen noch die angefochtene Verfügung zu dessen Nachteil ändern. *
+Das Kantonsgericht darf weder über die Begehren des Beschwerdeführers
+hinausgehen noch die angefochtene Verfügung zu dessen Nachteil ändern. *
 1
 
 Es wird durch die Begründung der Begehren des Beschwerdeführers nicht
 gebunden. *
 2
 
-Das Vorbringen neuer tatsächlicher und rechtlicher Gründe ist zulässig,
-sofern dies durch das Gesetz nicht ausdrücklich ausgeschlossen wird. *
+Das Vorbringen neuer tatsächlicher und rechtlicher Gründe ist zulässig, sofern dies durch das Gesetz nicht ausdrücklich ausgeschlossen wird. *
 3
 
 4
 
-30
-
 …*
 
-172.6
 Art. 79a * c) Stillstand der Fristen
 1
 
@@ -1536,25 +1544,25 @@ Art. 80
 
 d) Verweisung
 
-Auf das Beschwerdeverfahren sind die nachfolgenden Bestimmungen
-analog anwendbar:
+Auf das Beschwerdeverfahren sind die nachfolgenden Bestimmungen analog anwendbar:
 1
 
 a) *
 b)
 c)
 d) *
-e) *
-f) *
+
+30
 
 Beschwerdelegitimation: Art. 44;
 Beschwerdefrist: Art. 46;
 Beschwerdeschrift: Art. 48 bis 50;
 Wirkung und Instruktion der Beschwerde: Artikeln 51 und 53 bis 58;
-Zulässigkeit der Beschwerde und Beschwerdeentscheid: Artikeln 59,
-60 und 61a;
-Erläuterung und Berichtigung: Artikel 64.
 
+172.6
+e) * Zulässigkeit der Beschwerde und Beschwerdeentscheid: Artikeln 59,
+60 und 61a;
+f) * Erläuterung und Berichtigung: Artikel 64.
 Bezüglich Begründung und Eröffnung des Entscheids sind die Artikel 29
 und 30 anwendbar. Sofern ein ordentliches Rechtsmittel an eine Bundesinstanz besteht, ist es anzugeben.
 2
@@ -1567,23 +1575,18 @@ Im Übrigen finden die Bestimmungen der Zivilprozessordnung subsidiäre
 Anwendung.
 1
 
-5.2.2 Sozialversicherungsgerichtsbarkeit *
+5.2.2 Steuer- und Sozialversicherungsgerichtsbarkeit *
 Art. 81a * Zuständigkeit
-Das Kantonsgericht beurteilt als einzige Instanz Beschwerden auf dem
-Gebiet des Sozialversicherungsrechts.
+Das Kantonsgericht beurteilt als einzige Instanz Beschwerden auf dem Gebiet des Steuer- und des Sozialversicherungsrechts. *
 1
 
 Unter Vorbehalt spezieller Bundes- oder kantonaler Vorschriften findet das
 Verfahren der Verwaltungsgerichtsbarkeit analog Anwendung.
 2
 
-31
-
-172.6
-Die sozialversicherungsrechtliche Abteilung ist nicht an die Begehren der
-Parteien gebunden. Sie kann den Entscheid zum Nachteil des Beschwerdeführers ändern oder ihm mehr als verlangt gewähren. Sie muss in diesem
-Fall den Parteien die Möglichkeit geben, sich zur Sache zu äussern oder
-die Beschwerde zurückzuziehen.
+Die steuer- und die sozialversicherungsrechtliche Abteilung sind nicht an
+die Begehren der Parteien gebunden. Sie können den Entscheid zum Nachteil des Beschwerdeführers ändern oder ihm mehr als verlangt gewähren.
+Sie müssen in diesem Fall den Parteien die Möglichkeit geben, sich zur Sache zu äussern oder die Beschwerde zurückzuziehen. *
 3
 
 5.3 Das Kantonsgericht als einzige Instanz *
@@ -1597,6 +1600,9 @@ Das Kantonsgericht beurteilt als einzige Instanz Klagen in öffentlichrechtliche
 dieses Gericht weiterziehbaren Verfügung (Art. 41 und 72) sein können. *
 1
 
+31
+
+172.6
 Art. 83
 
 b) Einzelfälle
@@ -1606,32 +1612,21 @@ zulässig: *
 1
 
 a)
-b)
-
-c) *
-d)
-
-e) *
-f) *
-g) *
-h) *
-
-32
 
 in vermögensrechtlichen Streitigkeiten zwischen öffentlich-rechtlichen
 Körperschaften;
+b)
 in vermögensrechtlichen Streitigkeiten aus Konzessionen und verwaltungsrechtlichen Verträgen bei denen eine öffentlich-rechtliche Korporation oder Anstalt Partei ist;
-…
+c) * …
+d)
 in Streitigkeiten über die Bestimmung der Gemeindegrenzen unter
 Vorbehalt der Zuständigkeit des Grossen Rates zur Zuteilung von Gebieten;
-…
-…
-in anderen Angelegenheiten, die das Kantonsgericht als einzige Instanz beurteilt, soweit es ein kantonales Gesetz vorsieht;
-in andern öffentlich-rechtlichen Streitigkeiten, für deren Beurteilung
+e) * …
+f) * …
+g) * in anderen Angelegenheiten, die das Kantonsgericht als einzige Instanz beurteilt, soweit es ein kantonales Gesetz vorsieht;
+h) * in andern öffentlich-rechtlichen Streitigkeiten, für deren Beurteilung
 das Bundesrecht eine kantonale Gerichtsbehörde als erste Instanz
 vorsieht.
-
-172.6
 Art. 84
 1
 
@@ -1639,15 +1634,19 @@ c) Vorbehalt zugunsten der Zivilgerichtsbarkeit
 
 In folgenden Fällen ist die Zuständigkeit der Zivilgerichte vorbehalten:
 
-a) * Streitigkeiten über Schadenersatz, Genugtuungs- und Regressansprüche aus der Verantwortlichkeit der öffentlichen Gemeinwesen und
-ihrer Amtsträger;
+a) * Streitigkeiten über Schadenersatz, Genugtuungs- und Regressansprüche aus der Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer
+Amtsträger;
 b) * Streitigkeiten vermögensrechtlicher Art zwischen dem Notar und den
 Parteien, im Rahmen einer öffentlichen Verurkundung sowie Streitigkeiten zwischen dem Nachführungsgeometer und Dritten im Rahmen
 seiner amtlichen Tätigkeit; vorbehalten bleiben die Befugnisse, welche
 die Sondergesetzgebung der Verwaltungsbehörde überträgt;
 c)
-Streitigkeiten zwischen Staat oder Gemeinden und den Unternehmern oder Lieferanten öffentlicher Arbeiten über den Sinn und die
-Ausführung der getroffenen Vereinbarungen.
+Streitigkeiten zwischen Staat oder Gemeinden und den Unternehmern
+oder Lieferanten öffentlicher Arbeiten über den Sinn und die Ausführung der getroffenen Vereinbarungen.
+
+32
+
+172.6
 Art. 85
 
 Verfahren
@@ -1671,26 +1670,21 @@ Art. 87
 
 c) Verfahren *
 
-In einfachen Fällen kann das Kantonsgericht folgendes summarisches
-Verfahren einhalten: *
+In einfachen Fällen kann das Kantonsgericht folgendes summarisches Verfahren einhalten: *
 1
 
 a)
 b)
 
 c)
+d)
+e)
 
 es lädt die Partei mit eingeschriebenem Brief unter Angabe des Grundes kurzfristig vor;
 grundsätzlich entscheidet es aufgrund der mit der Klage oder in der
 Sitzung eingereichten Belegen; nötigenfalls kann es die Akten ergänzen, namentlich Parteien oder Zeugen befragen und Belege verlangen;
 es hält in der Regel unter Beizug des Gerichtsschreibers Sitzung; es
 entscheidet kurzfristig auch in Abwesenheit der Parteien;
-33
-
-172.6
-d)
-e)
-
 der Entscheid führt kurz den Gang des Verfahrens, die wichtigen Vorbringen der Parteien, den Sachverhalt und die Begründung an;
 der in Abwesenheit der Parteien gefällte Entscheid wirkt nicht wie ein
 Säumnisurteil.
@@ -1700,6 +1694,9 @@ Art. 87a * Verfahren
 Das öffentlichrechtliche Klageverfahren ist für die Beurteilung der sozialversicherungsrechtlichen Klagen vor der sozialversicherungsrechtlichen Abteilung analog anwendbar.
 1
 
+33
+
+172.6
 6 Kosten und Parteientschädigung
 Art. 88
 
@@ -1713,16 +1710,15 @@ Ersatz der Auslagen verpflichtet werden.
 
 Haben mehrere Parteien gemeinsam gehandelt, haften sie für die Kosten
 solidarisch, soweit die Behörde nichts anderes verfügt. Diese Bestimmung
-ist auf den Fall der gemeinsamen Vertretung (Art. 11a) und den Fall der
-Vereinigung von Verfahren (Art. 11b) anwendbar. *
+ist auf den Fall der gemeinsamen Vertretung (Art. 11a) und den Fall der Vereinigung von Verfahren (Art. 11b) anwendbar. *
 2
 
 3
 
 …*
 
-Die Barauslagen umfassen die Expertenhonorare, Zeugengelder sowie
-die übrigen durch die Instruktion der Sache verursachten Kosten. *
+Die Barauslagen umfassen die Expertenhonorare, Zeugengelder sowie die
+übrigen durch die Instruktion der Sache verursachten Kosten. *
 4
 
 Für unnötigen Aufwand hat in jedem Fall der Verursacher einzustehen,
@@ -1734,9 +1730,6 @@ kann die Behörde deren Abnahme davon abhängig machen, dass die Partei
 innert Frist die Kosten vorschiesst. *
 6
 
-34
-
-172.6
 Art. 89
 
 b) Im Beschwerdeverfahren
@@ -1745,14 +1738,17 @@ Im Beschwerdeverfahren hat in der Regel die unterliegende Partei die
 Kosten zu tragen. Unterliegt sie nur teilweise, so werden die Kosten ermässigt. *
 1
 
-Ausnahmsweise können die Kosten ganz oder teilweise erlassen werden. *
 2
+
+Ausnahmsweise können die Kosten ganz oder teilweise erlassen werden. *
 
 3
 
 …*
 
-Den Behörden des Bundes, des Kantons und der Gemeinden, die in ihrem amtlichen Wirkungskreis und ohne dass es sich um ihr Vermögensinteresse handelt, als Parteien oder Vorinstanzen in einem Verfahren auftreten, werden in der Regel keine Kosten auferlegt. *
+Den Behörden des Bundes, des Kantons und der Gemeinden, die in ihrem
+amtlichen Wirkungskreis und ohne dass es sich um ihr Vermögensinteresse
+handelt, als Parteien oder Vorinstanzen in einem Verfahren auftreten, werden in der Regel keine Kosten auferlegt. *
 4
 
 Art. 90
@@ -1761,10 +1757,13 @@ Kostenvorschuss
 
 Die Beschwerdeinstanz oder die von ihr mit der Instruktion der Sache
 betraute Amtsstelle kann vom Beschwerdeführer einen Kostenvorschuss
-verlangen. Sie setzt ihm hierzu eine Frist von 30 Tagen und droht ihm an,
-im Säumnisfall auf die Beschwerde nicht einzutreten. *
+verlangen. Sie setzt ihm hierzu eine Frist von 30 Tagen und droht ihm an, im
+Säumnisfall auf die Beschwerde nicht einzutreten. *
 1
 
+34
+
+172.6
 Art. 91
 
 Parteientschädigung
@@ -1787,16 +1786,13 @@ Art. 92
 Kosten und Parteientschädigung vor dem Kantonsgericht als
 einziger Instanz
 
-Von öffentlichen Körperschaften wird weder ein Kostenvorschuss noch
-eine Kostenbürgschaft verlangt. *
+Von öffentlichen Körperschaften wird weder ein Kostenvorschuss noch eine Kostenbürgschaft verlangt. *
 1
 
 Art. 93 *
 
 …
-35
 
-172.6
 Art. 94 *
 
 …
@@ -1818,10 +1814,13 @@ der Beschluss über das Verwaltungsverfahren vor dem Staatsrat und
 seinen Departementen vom 11. Oktober 1966.
 
 Dieses Gesetz und die zugehörigen Ausführungserlasse sind anwendbar
-anstelle von Bestimmungen, die durch sie aufgehoben werden und auf die
-in der geltenden Gesetzgebung verwiesen wird.
+anstelle von Bestimmungen, die durch sie aufgehoben werden und auf die in
+der geltenden Gesetzgebung verwiesen wird.
 2
 
+35
+
+172.6
 Art. 96 *
 1
 
@@ -1856,2378 +1855,1320 @@ des bisherigen Rechts zu Ende geführt.
 Das Beschwerdeverfahren richtet sich nach dem neuen Recht.
 
 Art. 98
-1
-
-36
 
 Inkrafttreten
 
+1
+
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-172.6
 2
 
 Dieses Gesetz wird der Volksabstimmung unterstellt.
 
-37
+36
 
 172.6
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-06.10.1976
-
-Inkrafttreten
-02.01.1978
-
-Element
+Beschluss Inkrafttreten Element
+06.10.1976 02.01.1978
 Erlass
 
 Änderung
 Erstfassung
 
 13.11.1980
-
-01.01.1981
-
-Art. 10 Abs. 1, d)
-
-geändert
-
 13.11.1980
-
-01.01.1981
-
-Art. 75 Abs. 1, a)
-
-aufgehoben
-
 13.11.1980
-
-01.01.1981
-
-Art. 75 Abs. 1, d)
-
-geändert
-
 29.01.1988
-
-01.09.1989
-
-Art. 93
-
-aufgehoben
-
 28.06.1989
 16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
 
-01.01.1991
-01.01.1993
-
-Art. 83 Abs. 1, e)
-Art. 2 Abs. 1, c)
-
+geändert
 aufgehoben
 geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 4 Abs. 1
-
+aufgehoben
+aufgehoben
 geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 5 Abs. 2
-
 geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 6 Abs. 1
-
 geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 6 Abs. 1, a)
-
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 
-16.05.1991
-
+01.01.1981
+01.01.1981
+01.01.1981
+01.09.1989
+01.01.1991
 01.01.1993
-
-Art. 6 Abs. 1, b)
-
-eingefügt
-
-16.05.1991
-
 01.01.1993
-
-Art. 7 Abs. 1
-
-geändert
-
-16.05.1991
-
 01.01.1993
-
-Art. 7 Abs. 3
-
-geändert
-
-16.05.1991
-
 01.01.1993
-
-Art. 9 Abs. 1
-
-geändert
-
-16.05.1991
-
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
 01.01.1993
 
 Art. 10 Abs. 1, d)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
+Art. 75 Abs. 1, a)
+Art. 75 Abs. 1, d)
+Art. 93
+Art. 83 Abs. 1, e)
+Art. 2 Abs. 1, c)
+Art. 4 Abs. 1
+Art. 5 Abs. 2
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, b)
+Art. 7 Abs. 1
+Art. 7 Abs. 3
+Art. 9 Abs. 1
+Art. 10 Abs. 1, d)
 Art. 10 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 10 Abs. 3
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
 Art. 11 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 11 Abs. 3
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 11a
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
 Art. 11b
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
 Art. 12 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 16 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 16 Abs. 2
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
 Art. 18 Abs. 1
-
-geändert
-
-38
+Art. 18 Abs. 1, a)
+Art. 18 Abs. 1, b)
+Art. 18 Abs. 2
+Art. 18a
+Art. 19 Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 1, a)
+Art. 21 Abs. 1, b)
+Art. 21 Abs. 1, c)
+Art. 21 Abs. 1, d)
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 28a
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 32 Abs. 1
+Art. 32 Abs. 1, a)
+Art. 32 Abs. 1, b)
+Art. 32 Abs. 2
+Art. 32 Abs. 3
+Art. 33 Abs. 1
+Art. 33 Abs. 2
+Art. 33 Abs. 2, a)
+Art. 33 Abs. 2, b)
 
 Quelle Publikation
 RO/AGS 1976 f 285 | d
 291, 1977 f 175 | d 138
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1989 f 12 | d
-11
+RO/AGS 1980 f 23 | d 25
+RO/AGS 1980 f 23 | d 25
+RO/AGS 1980 f 23 | d 25
+RO/AGS 1989 f 12 | d 11
 RO/AGS 1990 f 6 | d 6
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+
+37
 
 172.6
 Beschluss
 16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+
+38
 
 Inkrafttreten
 01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
 
 Element
-Art. 18 Abs. 1, a)
+Art. 33 Abs. 3
+Art. 34 Abs. 1
+Art. 34 Abs. 3
+Titel 3.1.1
+Titel 3.1.1.1
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 34f
+Art. 34g
+Titel 3.1.1.2
+Art. 34h
+Art. 34i
+Art. 34k
+Art. 34l
+Art. 36 Abs. 1
+Art. 36a
+Art. 37 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 1, a)
+Art. 38 Abs. 1, d)
+Art. 40 Abs. 2
+Art. 40 Abs. 3
+Art. 41 Abs. 2
+Art. 43 Abs. 2
+Art. 44 Abs. 1
+Art. 44 Abs. 1, a)
+Art. 44 Abs. 1, b)
+Art. 45
+Art. 46 Abs. 2
+Art. 46 Abs. 3
+Art. 47 Abs. 3
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 51 Abs. 2
+Art. 51 Abs. 4
+Art. 51 Abs. 5
+Art. 52
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 56 Abs. 1
+Art. 56 Abs. 2
+Art. 59 Abs. 1
+Art. 60 Abs. 2
+Art. 60 Abs. 3
+Art. 61a
+Art. 62 Abs. 4
+Titel 4.7
+Art. 64
+Titel 5
+Titel 5.1
+Art. 65
+Art. 66
 
 Änderung
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 18 Abs. 1, b)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 18 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 18a
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 19 Abs. 2
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 21 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 21 Abs. 1, a)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 21 Abs. 1, b)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 21 Abs. 1, c)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 21 Abs. 1, d)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 25 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 25 Abs. 2
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 28a
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 29 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 29 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 32 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 32 Abs. 1, a)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 32 Abs. 1, b)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 32 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 32 Abs. 3
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 33 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 33 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 33 Abs. 2, a)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 33 Abs. 2, b)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 33 Abs. 3
-
 aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 34 Abs. 1
-
 geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 34 Abs. 3
-
 geändert
-
-16.05.1991
-
-01.01.1993
-
-Titel 3.1.1
-
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
 
 Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+
+172.6
+Beschluss
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+
+Inkrafttreten
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+
+Element
+Art. 67
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Titel 5.2
+Art. 72 Abs. 1
+Art. 73 Abs. 1
+Art. 73a
+Art. 74 Abs. 1
+Art. 74 Abs. 1, a)
+Art. 74 Abs. 1, b)
+Art. 75 Abs. 1, a)
+Art. 75 Abs. 1, c)
+Art. 75 Abs. 1, f)
+Art. 75 Abs. 1, g)
+Art. 76 Abs. 1, a)
+Art. 76 Abs. 1, d)
+Art. 76 Abs. 1, e)
+Art. 76 Abs. 1, f)
+Art. 76 Abs. 1, g)
+Art. 76 Abs. 1, m)
+Art. 79 Abs. 1
+Art. 79 Abs. 2
+Art. 79 Abs. 3
+Art. 79 Abs. 4
+Art. 79a
+Art. 80 Abs. 1, a)
+Art. 80 Abs. 1, d)
+Art. 80 Abs. 1, e)
+Art. 80 Abs. 1, f)
+Titel 5.3
+Art. 82 Abs. 1
+Art. 83 Abs. 1
+Art. 83 Abs. 1, c)
+Art. 83 Abs. 1, f)
+Art. 83 Abs. 1, g)
+Art. 83 Abs. 1, h)
+Art. 84 Abs. 1, a)
+Art. 84 Abs. 1, b)
+Art. 85 Abs. 1
+Art. 85 Abs. 1, a)
+Art. 85 Abs. 1, b)
+Art. 87
+Art. 87 Abs. 1
+Art. 88 Abs. 2
+Art. 88 Abs. 4
+Art. 88 Abs. 5
+Art. 88 Abs. 6
+Art. 89 Abs. 1
+Art. 89 Abs. 2
+Art. 89 Abs. 3
+Art. 89 Abs. 4
+Art. 90 Abs. 1
+Art. 91 Abs. 1
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+wieder in Kraft
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+Quelle Publikation
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
 
 39
 
 172.6
 Beschluss
 16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+09.02.1996
+24.03.1998
+24.03.1998
+24.03.1998
+14.05.1998
+14.05.1998
+14.05.1998
+14.05.1998
+23.06.1998
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+14.09.2006
+14.09.2006
+14.09.2006
+14.09.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+09.11.2006
+13.03.2008
+13.03.2008
+16.03.2008
+11.02.2009
 
 Inkrafttreten
 01.01.1993
-
-Element
-Titel 3.1.1.1
-
-Änderung
-eingefügt
-
-16.05.1991
-
 01.01.1993
-
-Art. 34a
-
-eingefügt
-
-16.05.1991
-
 01.01.1993
-
-Art. 34b
-
-eingefügt
-
-16.05.1991
-
 01.01.1993
-
-Art. 34c
-
-eingefügt
-
-16.05.1991
-
 01.01.1993
-
-Art. 34d
-
-eingefügt
-
-16.05.1991
-
 01.01.1993
-
-Art. 34e
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 34f
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 34g
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Titel 3.1.1.2
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 34h
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 34i
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 34k
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 34l
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 36 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 36a
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 37 Abs. 2
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 38 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 38 Abs. 1, a)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 38 Abs. 1, d)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 40 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 40 Abs. 3
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 41 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 43 Abs. 2
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 44 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 44 Abs. 1, a)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 44 Abs. 1, b)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 45
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 46 Abs. 2
-
-geändert
+01.12.1996
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.07.1998
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.10.2008
+01.10.2008
+01.10.2008
+01.01.2011
+
+11.02.2009 01.01.2011
 
 40
 
-Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
-172.6
-Beschluss
-16.05.1991
-
-Inkrafttreten
-01.01.1993
-
 Element
-Art. 46 Abs. 3
-
-Änderung
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 47 Abs. 3
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 49 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 49 Abs. 2
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 51 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 51 Abs. 4
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 51 Abs. 5
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 52
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 54 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 54 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 56 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 56 Abs. 2
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 59 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 60 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 60 Abs. 3
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 61a
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 62 Abs. 4
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Titel 4.7
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 64
-
-totalrevidiert
-
-16.05.1991
-
-01.01.1993
-
-Titel 5
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Titel 5.1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 65
-
-totalrevidiert
-
-16.05.1991
-
-01.01.1993
-
-Art. 66
-
-totalrevidiert
-
-16.05.1991
-
-01.01.1993
-
-Art. 67
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 68
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 69
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 70
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 71
-
-aufgehoben
-
-Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
-41
-
-172.6
-Beschluss
-16.05.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Titel 5.2
-
-Änderung
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 72 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 73 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 73a
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 74 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 74 Abs. 1, a)
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 74 Abs. 1, b)
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 75 Abs. 1, a)
-
-wieder in Kraft
-
-16.05.1991
-
-01.01.1993
-
-Art. 75 Abs. 1, c)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 75 Abs. 1, f)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 75 Abs. 1, g)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 76 Abs. 1, a)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 76 Abs. 1, d)
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 76 Abs. 1, e)
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 76 Abs. 1, f)
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 76 Abs. 1, g)
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 76 Abs. 1, m)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 79 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 79 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 79 Abs. 3
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 79 Abs. 4
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 79a
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 80 Abs. 1, a)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 80 Abs. 1, d)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 80 Abs. 1, e)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 80 Abs. 1, f)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Titel 5.3
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 82 Abs. 1
-
-geändert
-
-42
-
-Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
-172.6
-Beschluss
-16.05.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 83 Abs. 1
-
-Änderung
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 83 Abs. 1, c)
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 83 Abs. 1, f)
-
-aufgehoben
-
-16.05.1991
-
-01.01.1993
-
-Art. 83 Abs. 1, g)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 83 Abs. 1, h)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 84 Abs. 1, a)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 84 Abs. 1, b)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 85 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 85 Abs. 1, a)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 85 Abs. 1, b)
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 87
-
-Titel geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 87 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 88 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 88 Abs. 4
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 88 Abs. 5
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 88 Abs. 6
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 89 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 89 Abs. 2
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 89 Abs. 3
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 89 Abs. 4
-
-eingefügt
-
-16.05.1991
-
-01.01.1993
-
-Art. 90 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
-Art. 91 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 92 Abs. 1
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 94 Abs. 3, b)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 94 Abs. 3, c)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 94 Abs. 3, d)
-
-geändert
-
-16.05.1991
-
-01.01.1993
-
 Art. 96
-
-totalrevidiert
-
-16.05.1991
-
-01.01.1993
-
 Art. 18 Abs. 1, c)
-
-eingefügt
-
-Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 27 | d
-17
-
-43
-
-172.6
-Beschluss
-09.02.1996
-
-Inkrafttreten
-01.12.1996
-
-Element
 Art. 75 Abs. 1, f)
-
-Änderung
-geändert
-
-24.03.1998
-
-01.01.1999
-
 Art. 28 Abs. 1
-
-geändert
-
-24.03.1998
-
-01.01.1999
-
 Art. 79a Abs. 1, a)
-
-geändert
-
-24.03.1998
-
-01.01.1999
-
 Art. 79a Abs. 1, c)
-
-geändert
-
-14.05.1998
-
-01.01.1999
-
 Art. 88 Abs. 3
-
-aufgehoben
-
-14.05.1998
-
-01.01.1999
-
 Art. 89 Abs. 3
-
-aufgehoben
-
-14.05.1998
-
-01.01.1999
-
 Art. 92 Abs. 1
-
-geändert
-
-14.05.1998
-
-01.01.1999
-
 Art. 94
-
-aufgehoben
-
-23.06.1998
-
-01.07.1998
-
 Art. 75 Abs. 1, c)
-
-aufgehoben
-
-27.06.2000
-
-01.01.2001
-
 Art. 34h Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 34k Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 34l Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 34m
-
-eingefügt
-
-14.09.2006
-
-01.01.2007
-
 Art. 34h
-
-totalrevidiert
-
-14.09.2006
-
-01.01.2007
-
 Art. 34i
-
-totalrevidiert
-
-14.09.2006
-
-01.01.2007
-
 Art. 34k
-
-totalrevidiert
-
-14.09.2006
-
-01.01.2007
-
 Art. 34l Abs. 1
-
-geändert
-
-09.11.2006
-
-01.07.2007
-
 Art. 1 Abs. 2
-
-eingefügt
-
-09.11.2006
-
-01.07.2007
-
 Art. 1 Abs. 3
-
-eingefügt
-
-09.11.2006
-
-01.07.2007
-
 Art. 2 Abs. 1, c)
-
-geändert
-
-09.11.2006
-
-01.07.2007
-
 Art. 65
-
-totalrevidiert
-
-09.11.2006
-
-01.07.2007
-
 Art. 66 Abs. 1, b)
-
-geändert
-
-09.11.2006
-
-01.07.2007
-
 Art. 72 Abs. 1
-
-geändert
-
-09.11.2006
-
-01.07.2007
-
 Art. 74 Abs. 1
-
-geändert
-
-09.11.2006
-
-01.07.2007
-
 Art. 75 Abs. 1, a)
-
-geändert
-
-09.11.2006
-
-01.07.2007
-
 Art. 75 Abs. 1, b)
-
-aufgehoben
-
-09.11.2006
-
-01.07.2007
-
 Art. 75 Abs. 1, f)
-
-aufgehoben
-
-09.11.2006
-
-01.07.2007
-
 Art. 75 Abs. 1, g)
-
-geändert
-
-44
-
-Quelle Publikation
-RO/AGS 1996 f 98 | d
-101
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1998 f 165 | d
-178
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-
-172.6
-Beschluss
-09.11.2006
-
-Inkrafttreten
-01.07.2007
-
-Element
 Art. 75 Abs. 1, h)
-
-Änderung
-eingefügt
-
-09.11.2006
-
-01.07.2007
-
 Art. 76 Abs. 1, a)
-
-geändert
-
-09.11.2006
-
-01.07.2007
-
 Art. 76 Abs. 1, b)
-
-aufgehoben
-
-09.11.2006
-
-01.07.2007
-
 Art. 76 Abs. 1, c)
-
-aufgehoben
-
-09.11.2006
-
-01.07.2007
-
 Art. 76 Abs. 1, h)
-
-geändert
-
-09.11.2006
-
-01.07.2007
-
 Art. 76 Abs. 1, i)
-
-aufgehoben
-
-09.11.2006
-
-01.07.2007
-
 Art. 76 Abs. 1, k)
-
-aufgehoben
-
-09.11.2006
-
-01.07.2007
-
 Art. 76 Abs. 1, m)
-
-aufgehoben
-
-09.11.2006
-
-01.07.2007
-
 Art. 77a
-
-eingefügt
-
-09.11.2006
-
-01.07.2007
-
 Titel 5.2.2
-
-eingefügt
-
-09.11.2006
-
-01.07.2007
-
 Art. 81a
-
-eingefügt
-
-09.11.2006
-
-01.07.2007
-
 Titel 5.3.1
-
-eingefügt
-
-09.11.2006
-
-01.07.2007
-
 Titel 5.3.2
-
-eingefügt
-
-09.11.2006
-
-01.07.2007
-
 Art. 87a
-
-eingefügt
-
-13.03.2008
-
-01.10.2008
-
 Art. 51 Abs. 3
-
-geändert
-
-13.03.2008
-
-01.10.2008
-
 Art. 51 Abs. 4
-
-geändert
-
-16.03.2008
-
-01.10.2008
-
 Art. 51 Abs. 5
-
-geändert
-
-11.02.2009
-
-01.01.2011
-
 Art. 15
 
+Änderung
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 Titel geändert
-
-11.02.2009
-
-01.01.2011
 
 Art. 15 Abs. 2
 
 geändert
 
-11.02.2009
+Quelle Publikation
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 27 | d 17
+RO/AGS 1996 f 98 | d 101
+RO/AGS 1998 f 85 | d 92
+RO/AGS 1998 f 85 | d 92
+RO/AGS 1998 f 85 | d 92
+RO/AGS 1998 f 149 | d 161
+RO/AGS 1998 f 149 | d 161
+RO/AGS 1998 f 149 | d 161
+RO/AGS 1998 f 149 | d 161
+RO/AGS 1998 f 165 | d 178
+BO/Abl. 28/2000, 51/2000
+BO/Abl. 28/2000, 51/2000
+BO/Abl. 28/2000, 51/2000
+BO/Abl. 28/2000, 51/2000
+BO/Abl. 38/2006, 52/2006
+BO/Abl. 38/2006, 52/2006
+BO/Abl. 38/2006, 52/2006
+BO/Abl. 38/2006, 52/2006
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 14/2008, 35/2008
+BO/Abl. 14/2008, 35/2008
+BO/Abl. 14/2008, 35/2008
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
 
-01.01.2011
-
+172.6
+Beschluss Inkrafttreten Element
+11.02.2009 01.01.2011
 Art. 15 Abs. 2, a)
 
+Änderung
 eingefügt
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 15 Abs. 2, b)
 
 eingefügt
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 15 Abs. 2, c)
 
 eingefügt
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 28
 
 totalrevidiert
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34h Abs. 2, a)
 
 geändert
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34h Abs. 2, b)
 
 geändert
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34h Abs. 2, c)
 
 eingefügt
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34i
 
 totalrevidiert
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34j
 
 eingefügt
 
-Quelle Publikation
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 14/2008,
-35/2008
-BO/Abl. 14/2008,
-35/2008
-BO/Abl. 14/2008,
-35/2008
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
+11.02.2009 01.01.2011
 
-45
-
-172.6
-Beschluss
-11.02.2009
-
-Inkrafttreten
-01.01.2011
-
-Element
 Art. 34k Abs. 3
 
-Änderung
 geändert
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34l Abs. 1
 
 geändert
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34m
 
 totalrevidiert
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34n
 
 eingefügt
 
 12.11.2015
-
-01.04.2016
+12.05.2016
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
 
 Art. 25 Abs. 3
+Art. 34h Abs. 2, b)
+Art. 2 Abs. 1, b)
+Art. 65
+Art. 65 Abs. 1bis
+Art. 65 Abs. 3
+Art. 65 Abs. 3bis
+Art. 66 Abs. 1
+Art. 66 Abs. 1, b)
+Art. 78 Abs. 1, b), 4.bis
+Titel 5.2.2
+Art. 81a Abs. 1
+Art. 81a Abs. 3
 
 eingefügt
-
-12.05.2016
-
-01.01.2018
-
-Art. 34h Abs. 2, b)
-
 aufgehoben
+geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
-46
+01.04.2016
+01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle Publikation
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 49/2015,
-13/2016
-BO/Abl. 24/2016,
-40/2017
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 49/2015, 13/2016
+BO/Abl. 24/2016, 40/2017
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+
+41
 
 172.6
 
@@ -4235,2354 +3176,1300 @@ BO/Abl. 24/2016,
 Element
 Erlass
 
-Beschluss
-06.10.1976
-
-Inkrafttreten
-02.01.1978
-
-Änderung
+Beschluss Inkrafttreten Änderung
+06.10.1976 02.01.1978
 Erstfassung
 
 Art. 1 Abs. 2
-
-09.11.2006
-
-01.07.2007
-
-eingefügt
-
 Art. 1 Abs. 3
-
-09.11.2006
-
-01.07.2007
-
-eingefügt
-
+Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, c)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 2 Abs. 1, c)
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
 Art. 4 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 5 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 6 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 6 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 6 Abs. 1, b)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 7 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 7 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 9 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 10 Abs. 1, d)
-
-13.11.1980
-
-01.01.1981
-
-geändert
-
 Art. 10 Abs. 1, d)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 10 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 10 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 11 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 11 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 11a
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 11b
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 12 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 15
 
+09.11.2006
+09.11.2006
+11.03.2022
+16.05.1991
+09.11.2006
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+13.11.1980
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
 11.02.2009
-
-01.01.2011
-
-Titel geändert
 
 Art. 15 Abs. 2
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 geändert
 
 Art. 15 Abs. 2, a)
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 eingefügt
 
 Art. 15 Abs. 2, b)
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 eingefügt
+
+Art. 15 Abs. 2, c)
+
+11.02.2009 01.01.2011
+
+eingefügt
+
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 18 Abs. 1
+Art. 18 Abs. 1, a)
+Art. 18 Abs. 1, b)
+Art. 18 Abs. 1, c)
+Art. 18 Abs. 2
+Art. 18a
+Art. 19 Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 1, a)
+Art. 21 Abs. 1, b)
+Art. 21 Abs. 1, c)
+Art. 21 Abs. 1, d)
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+12.11.2015
+
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+42
+
+01.07.2007
+01.07.2007
+01.01.2024
+01.01.1993
+01.07.2007
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1981
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.2011
+
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.04.2016
+
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
 
 Quelle Publikation
 RO/AGS 1976 f 285 | d
 291, 1977 f 175 | d 138
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-
-47
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+RO/AGS 2022-102
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1980 f 23 | d 25
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 27 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 49/2015, 13/2016
 
 172.6
 Element
-Art. 15 Abs. 2, c)
-
-Beschluss
-11.02.2009
-
-Inkrafttreten
-01.01.2011
-
-Änderung
-eingefügt
-
-Art. 16 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 16 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
-Art. 18 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 18 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 18 Abs. 1, b)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 18 Abs. 1, c)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 18 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 18a
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 19 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 21 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 21 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 21 Abs. 1, b)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 21 Abs. 1, c)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 21 Abs. 1, d)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 25 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 25 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 25 Abs. 3
-
-12.11.2015
-
-01.04.2016
-
-eingefügt
-
 Art. 28
 
-11.02.2009
-
-01.01.2011
-
+Beschluss Inkrafttreten Änderung
+11.02.2009 01.01.2011
 totalrevidiert
 
 Art. 28 Abs. 1
-
-24.03.1998
-
-01.01.1999
-
-geändert
-
 Art. 28a
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 29 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 29 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 32 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 32 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 32 Abs. 1, b)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 32 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 32 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-48
-
-Quelle Publikation
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 27 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 49/2015,
-13/2016
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
-172.6
-Element
 Art. 33 Abs. 1
-
-Beschluss
-16.05.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-geändert
-
 Art. 33 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 33 Abs. 2, a)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 33 Abs. 2, b)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 33 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Art. 34 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 34 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Titel 3.1.1
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Titel 3.1.1.1
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 34a
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 34b
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 34c
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 34d
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 34e
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 34f
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 34g
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Titel 3.1.1.2
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 34h
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 34h
-
-14.09.2006
-
-01.01.2007
-
-totalrevidiert
-
 Art. 34h Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 34h Abs. 2, a)
 
+24.03.1998
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+14.09.2006
+27.06.2000
 11.02.2009
 
-01.01.2011
+Art. 34h Abs. 2, b)
+
+11.02.2009 01.01.2011
 
 geändert
 
 Art. 34h Abs. 2, b)
-
-11.02.2009
-
-01.01.2011
-
-geändert
-
-Art. 34h Abs. 2, b)
-
-12.05.2016
-
-01.01.2018
-
-aufgehoben
-
 Art. 34h Abs. 2, c)
 
-11.02.2009
+12.05.2016 01.01.2018
+11.02.2009 01.01.2011
 
-01.01.2011
-
+aufgehoben
 eingefügt
 
 Art. 34i
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
+Art. 34i
 Art. 34i
 
-14.09.2006
+16.05.1991 01.01.1993
+14.09.2006 01.01.2007
+11.02.2009 01.01.2011
 
-01.01.2007
-
+eingefügt
 totalrevidiert
-
-Art. 34i
-
-11.02.2009
-
-01.01.2011
-
 totalrevidiert
 
 Art. 34j
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 eingefügt
 
-Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 24/2016,
-40/2017
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-
-49
-
-172.6
-Element
 Art. 34k
-
-Beschluss
-16.05.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-eingefügt
-
 Art. 34k
-
-14.09.2006
-
-01.01.2007
-
-totalrevidiert
-
 Art. 34k Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 34k Abs. 3
 
+16.05.1991
+14.09.2006
+27.06.2000
 11.02.2009
 
+01.01.1993
+01.01.2007
+01.01.2001
 01.01.2011
 
+eingefügt
+totalrevidiert
+geändert
 geändert
 
 Art. 34l
+Art. 34l Abs. 1
+Art. 34l Abs. 1
+Art. 34l Abs. 1
 
 16.05.1991
+27.06.2000
+14.09.2006
+11.02.2009
 
 01.01.1993
-
-eingefügt
-
-Art. 34l Abs. 1
-
-27.06.2000
-
 01.01.2001
-
-geändert
-
-Art. 34l Abs. 1
-
-14.09.2006
-
 01.01.2007
-
-geändert
-
-Art. 34l Abs. 1
-
-11.02.2009
-
 01.01.2011
 
+eingefügt
+geändert
+geändert
 geändert
 
 Art. 34m
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
 
 eingefügt
 
-Art. 34m
-
-11.02.2009
-
+01.01.1999
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.2007
+01.01.2001
 01.01.2011
 
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+
+Quelle Publikation
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+RO/AGS 1998 f 85 | d 92
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 38/2006, 52/2006
+BO/Abl. 28/2000, 51/2000
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 24/2016, 40/2017
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 38/2006, 52/2006
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 38/2006, 52/2006
+BO/Abl. 28/2000, 51/2000
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 28/2000, 51/2000
+BO/Abl. 38/2006, 52/2006
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 28/2000, 51/2000
+
+43
+
+172.6
+Element
+Art. 34m
+
+Beschluss Inkrafttreten Änderung
+11.02.2009 01.01.2011
 totalrevidiert
 
 Art. 34n
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 eingefügt
 
 Art. 36 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 36a
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 37 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 38 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 38 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 38 Abs. 1, d)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 40 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 40 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 41 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 43 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 44 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 44 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 44 Abs. 1, b)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 45
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Art. 46 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 46 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 47 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-50
-
-Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
-172.6
-Element
 Art. 49 Abs. 1
-
-Beschluss
-16.05.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-geändert
-
 Art. 49 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 51 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 51 Abs. 3
-
-13.03.2008
-
-01.10.2008
-
-geändert
-
 Art. 51 Abs. 4
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 51 Abs. 4
-
-13.03.2008
-
-01.10.2008
-
-geändert
-
 Art. 51 Abs. 5
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 51 Abs. 5
-
-16.03.2008
-
-01.10.2008
-
-geändert
-
 Art. 52
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Art. 54 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 54 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 56 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 56 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 59 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 60 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 60 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 61a
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 62 Abs. 4
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Titel 4.7
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 64
-
-16.05.1991
-
-01.01.1993
-
-totalrevidiert
-
 Titel 5
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Titel 5.1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 65
-
-16.05.1991
-
-01.01.1993
-
-totalrevidiert
-
 Art. 65
-
-09.11.2006
-
-01.07.2007
-
-totalrevidiert
-
+Art. 65
+Art. 65 Abs. 1bis
+Art. 65 Abs. 3
+Art. 65 Abs. 3bis
 Art. 66
-
-16.05.1991
-
-01.01.1993
-
-totalrevidiert
-
+Art. 66 Abs. 1
 Art. 66 Abs. 1, b)
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
+Art. 66 Abs. 1, b)
 Art. 67
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Art. 68
 
 16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+13.03.2008
+16.05.1991
+13.03.2008
+16.05.1991
+16.03.2008
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+09.11.2006
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+16.05.1991
+11.03.2022
+09.11.2006
+11.03.2022
+16.05.1991
+16.05.1991
 
-01.01.1993
-
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 
-Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 14/2008,
-35/2008
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 14/2008,
-35/2008
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 14/2008,
-35/2008
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+44
 
-51
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.10.2008
+01.01.1993
+01.10.2008
+01.01.1993
+01.10.2008
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.07.2007
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.1993
+01.01.2024
+01.07.2007
+01.01.2024
+01.01.1993
+01.01.1993
+
+Quelle Publikation
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+BO/Abl. 13/2009; RO/AGS
+f 390 | d 399
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 14/2008, 35/2008
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 14/2008, 35/2008
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 14/2008, 35/2008
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 1992 f 17 | d 17
+RO/AGS 2022-102
+BO/Abl. 48/2006, 22/2007
+RO/AGS 2022-102
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
 
 172.6
 Element
 Art. 69
-
-Beschluss
-16.05.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-aufgehoben
-
 Art. 70
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Art. 71
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Titel 5.2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 72 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 72 Abs. 1
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
 Art. 73 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 73a
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 74 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 74 Abs. 1
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
 Art. 74 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Art. 74 Abs. 1, b)
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Art. 75 Abs. 1, a)
-
-13.11.1980
-
-01.01.1981
-
-aufgehoben
-
 Art. 75 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-wieder in Kraft
-
 Art. 75 Abs. 1, a)
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
 Art. 75 Abs. 1, b)
-
-09.11.2006
-
-01.07.2007
-
-aufgehoben
-
 Art. 75 Abs. 1, c)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 75 Abs. 1, c)
-
-23.06.1998
-
-01.07.1998
-
-aufgehoben
-
 Art. 75 Abs. 1, d)
-
-13.11.1980
-
-01.01.1981
-
-geändert
-
 Art. 75 Abs. 1, f)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 75 Abs. 1, f)
-
-09.02.1996
-
-01.12.1996
-
-geändert
-
 Art. 75 Abs. 1, f)
-
-09.11.2006
-
-01.07.2007
-
-aufgehoben
-
 Art. 75 Abs. 1, g)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 75 Abs. 1, g)
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
 Art. 75 Abs. 1, h)
-
-09.11.2006
-
-01.07.2007
-
-eingefügt
-
 Art. 76 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 76 Abs. 1, a)
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
 Art. 76 Abs. 1, b)
-
-09.11.2006
-
-01.07.2007
-
-aufgehoben
-
-52
-
-Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 165 | d
-178
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1996 f 98 | d
-101
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-
-172.6
-Element
 Art. 76 Abs. 1, c)
+Art. 76 Abs. 1, d)
+Art. 76 Abs. 1, e)
+Art. 76 Abs. 1, f)
+Art. 76 Abs. 1, g)
+Art. 76 Abs. 1, h)
+Art. 76 Abs. 1, i)
+Art. 76 Abs. 1, k)
+Art. 76 Abs. 1, m)
+Art. 76 Abs. 1, m)
+Art. 77a
+Art. 78 Abs. 1, b), 4.bis
+Art. 79 Abs. 1
+Art. 79 Abs. 2
+Art. 79 Abs. 3
+Art. 79 Abs. 4
+Art. 79a
+Art. 79a Abs. 1, a)
+Art. 79a Abs. 1, c)
+Art. 80 Abs. 1, a)
+Art. 80 Abs. 1, d)
+Art. 80 Abs. 1, e)
+Art. 80 Abs. 1, f)
+Titel 5.2.2
+Titel 5.2.2
+Art. 81a
+Art. 81a Abs. 1
 
 Beschluss
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
 09.11.2006
+16.05.1991
+16.05.1991
+16.05.1991
+09.11.2006
+16.05.1991
+16.05.1991
+13.11.1980
+16.05.1991
+09.11.2006
+09.11.2006
+16.05.1991
+23.06.1998
+13.11.1980
+16.05.1991
+09.02.1996
+09.11.2006
+16.05.1991
+09.11.2006
+09.11.2006
+16.05.1991
+09.11.2006
+09.11.2006
+09.11.2006
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+09.11.2006
+09.11.2006
+09.11.2006
+16.05.1991
+09.11.2006
+09.11.2006
+11.03.2022
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+24.03.1998
+24.03.1998
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+09.11.2006
+11.03.2022
+09.11.2006
+11.03.2022
 
 Inkrafttreten
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
 01.07.2007
+01.01.1993
+01.01.1993
+01.01.1993
+01.07.2007
+01.01.1993
+01.01.1993
+01.01.1981
+01.01.1993
+01.07.2007
+01.07.2007
+01.01.1993
+01.07.1998
+01.01.1981
+01.01.1993
+01.12.1996
+01.07.2007
+01.01.1993
+01.07.2007
+01.07.2007
+01.01.1993
+01.07.2007
+01.07.2007
+01.07.2007
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.07.2007
+01.07.2007
+01.07.2007
+01.01.1993
+01.07.2007
+01.07.2007
+01.01.2024
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1999
+01.01.1999
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.07.2007
+01.01.2024
+01.07.2007
+01.01.2024
 
 Änderung
 aufgehoben
-
-Art. 76 Abs. 1, d)
-
-16.05.1991
-
-01.01.1993
-
 aufgehoben
-
-Art. 76 Abs. 1, e)
-
-16.05.1991
-
-01.01.1993
-
 aufgehoben
-
-Art. 76 Abs. 1, f)
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
-Art. 76 Abs. 1, g)
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
-Art. 76 Abs. 1, h)
-
-09.11.2006
-
-01.07.2007
-
 geändert
-
-Art. 76 Abs. 1, i)
-
-09.11.2006
-
-01.07.2007
-
-aufgehoben
-
-Art. 76 Abs. 1, k)
-
-09.11.2006
-
-01.07.2007
-
-aufgehoben
-
-Art. 76 Abs. 1, m)
-
-16.05.1991
-
-01.01.1993
-
+geändert
+geändert
+geändert
 eingefügt
-
-Art. 76 Abs. 1, m)
-
-09.11.2006
-
-01.07.2007
-
+geändert
+geändert
 aufgehoben
-
-Art. 77a
-
-09.11.2006
-
-01.07.2007
-
-eingefügt
-
-Art. 79 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 79 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 79 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 79 Abs. 4
-
-16.05.1991
-
-01.01.1993
-
 aufgehoben
-
-Art. 79a
-
-16.05.1991
-
-01.01.1993
-
+aufgehoben
+wieder in Kraft
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
-
-Art. 79a Abs. 1, a)
-
-24.03.1998
-
-01.01.1999
-
 geändert
-
-Art. 79a Abs. 1, c)
-
-24.03.1998
-
-01.01.1999
-
-geändert
-
-Art. 80 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 80 Abs. 1, d)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 80 Abs. 1, e)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Art. 80 Abs. 1, f)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
-Titel 5.2.2
-
-09.11.2006
-
-01.07.2007
-
 eingefügt
-
-Art. 81a
-
-09.11.2006
-
-01.07.2007
-
-eingefügt
-
-Titel 5.3
-
-16.05.1991
-
-01.01.1993
-
 geändert
-
-Titel 5.3.1
-
-09.11.2006
-
-01.07.2007
-
-eingefügt
-
-Art. 82 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
 geändert
-
-Art. 83 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 
 Quelle Publikation
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1980 f 23 | d 25
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1998 f 165 | d 178
+RO/AGS 1980 f 23 | d 25
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1996 f 98 | d 101
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+RO/AGS 2022-102
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1998 f 85 | d 92
+RO/AGS 1998 f 85 | d 92
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+RO/AGS 2022-102
+BO/Abl. 48/2006, 22/2007
+RO/AGS 2022-102
 
-53
+45
 
 172.6
 Element
+Art. 81a Abs. 3
+Titel 5.3
+Titel 5.3.1
+Art. 82 Abs. 1
+Art. 83 Abs. 1
 Art. 83 Abs. 1, c)
-
-Beschluss
-16.05.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-aufgehoben
-
 Art. 83 Abs. 1, e)
 Art. 83 Abs. 1, f)
-
-28.06.1989
-16.05.1991
-
-01.01.1991
-01.01.1993
-
-aufgehoben
-aufgehoben
-
 Art. 83 Abs. 1, g)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 83 Abs. 1, h)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 84 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 84 Abs. 1, b)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 85 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 85 Abs. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 85 Abs. 1, b)
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 87
-
-16.05.1991
-
-01.01.1993
-
-Titel geändert
-
 Art. 87 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Titel 5.3.2
-
-09.11.2006
-
-01.07.2007
-
-eingefügt
-
 Art. 87a
-
-09.11.2006
-
-01.07.2007
-
-eingefügt
-
 Art. 88 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 88 Abs. 3
-
-14.05.1998
-
-01.01.1999
-
-aufgehoben
-
 Art. 88 Abs. 4
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 88 Abs. 5
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 88 Abs. 6
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 89 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 89 Abs. 2
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 89 Abs. 3
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 89 Abs. 3
-
-14.05.1998
-
-01.01.1999
-
-aufgehoben
-
 Art. 89 Abs. 4
-
-16.05.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 90 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 91 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 92 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 92 Abs. 1
-
-14.05.1998
-
-01.01.1999
-
-geändert
-
-54
-
-Quelle Publikation
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1990 f 6 | d 6
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 149 | d
-161
-
-172.6
-Element
 Art. 93
-
-Beschluss
-29.01.1988
-
-Inkrafttreten
-01.09.1989
-
-Änderung
-aufgehoben
-
 Art. 94
-
-14.05.1998
-
-01.01.1999
-
-aufgehoben
-
 Art. 94 Abs. 3, b)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 94 Abs. 3, c)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 94 Abs. 3, d)
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 Art. 96
 
+46
+
+Beschluss
+11.03.2022
+16.05.1991
+09.11.2006
+16.05.1991
+16.05.1991
+16.05.1991
+28.06.1989
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+09.11.2006
+09.11.2006
+16.05.1991
+14.05.1998
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+14.05.1998
+16.05.1991
+16.05.1991
+16.05.1991
+16.05.1991
+14.05.1998
+29.01.1988
+14.05.1998
+16.05.1991
+16.05.1991
+16.05.1991
 16.05.1991
 
+Inkrafttreten
+01.01.2024
+01.01.1993
+01.07.2007
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1991
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.07.2007
+01.07.2007
+01.01.1993
+01.01.1999
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1999
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1999
+01.09.1989
+01.01.1999
+01.01.1993
+01.01.1993
+01.01.1993
 01.01.1993
 
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
 totalrevidiert
 
 Quelle Publikation
-RO/AGS 1989 f 12 | d
-11
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
-55
+RO/AGS 2022-102
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1990 f 6 | d 6
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1998 f 149 | d 161
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1998 f 149 | d 161
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1998 f 149 | d 161
+RO/AGS 1989 f 12 | d 11
+RO/AGS 1998 f 149 | d 161
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17
+RO/AGS 1992 f 17 | d 17

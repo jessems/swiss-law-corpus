@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/225032/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 sur la procédure et la juridiction
 administratives
 (LPJA)
-du 06.10.1976 (état 01.01.2018)
+du 06.10.1976 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 vu l'article 65 de la Constitution cantonale;
@@ -28,8 +28,7 @@ Art. 1
 
 Principes
 
-La présente loi régit la procédure suivie pour les affaires administratives
-relevant de l'administration et de la juridiction administrative.
+La présente loi régit la procédure suivie pour les affaires administratives relevant de l'administration et de la juridiction administrative.
 1
 
 En outre, elle trouve application dans les affaires du droit des assurances
@@ -51,16 +50,16 @@ a)
 
 aux décisions administratives de première instance dont la nature
 exige qu'elles soient tranchées sur-le-champ et deviennent immédiatement exécutoires. Demeurent réservés les articles 62 et 63;
-
+b) * à la procédure par-devant les autorités fiscales;
 * Tableaux des modifications à la fin du document
 
 1
 
 172.6
-b)
+c) *
 
-à la procédure par-devant les autorités fiscales et à la procédure pardevant la commission cantonale de recours en matière d'impôt;
-c) * lorsqu'il existe une voie de recours auprès du Grand Conseil, ou encore lorsqu'il existe une autre voie de droit.
+lorsqu'il existe une voie de recours auprès du Grand Conseil, ou encore lorsqu'il existe une autre voie de droit.
+
 1.2 Définitions
 Art. 3
 
@@ -69,7 +68,7 @@ Autorités administratives
 Sont considérés comme des autorités administratives les organes de l'administration du canton, des districts et des communes, ainsi que des corporations et établissements de droit public.
 1
 
-Il en va de même des personnes et des organes privés chargés de l'accomplissement de tâches relevant du droit public.
+Il en va de même des personnes et des organes privés chargés de l'ac complissement de tâches relevant du droit public.
 2
 
 Art. 4
@@ -77,15 +76,16 @@ Art. 4
 Affaires administratives
 
 Sont réputées affaires administratives celles qui font l'objet d'une décision
-de la part d'une autorité administrative ou du Tribunal cantonal, appliquant
-le droit public fédéral, cantonal ou communal. *
+de la part d'une autorité administrative ou du Tribunal cantonal, appliquant le
+droit public fédéral, cantonal ou communal. *
 1
 
 Art. 5
 
 Décision administrative
 
-Sont considérées comme des décisions, au sens de l'article 4, les mesures prises par les autorités dans des cas d'espèce ayant pour objet:
+Sont considérées comme des décisions, au sens de l'article 4, les mesures
+prises par les autorités dans des cas d'espèce ayant pour objet:
 1
 
 a)
@@ -98,7 +98,8 @@ de rejeter ou de déclarer irrecevables des demandes tendant à créer,
 modifier, annuler ou constater des droits ou des obligations.
 
 Sont également considérées comme décisions les mesures en matière
-d'exécution prévues à l'article 38 alinéa 1 lettres a et b les décisions incidentes, les décisions sur opposition, les décisions sur recours, les décisions prises en matière de révision et l'interprétation. *
+d'exécution prévues à l'article 38 alinéa 1 lettres a et b les décisions incidentes, les décisions sur opposition, les décisions sur recours, les décisions
+prises en matière de révision et l'interprétation. *
 2
 
 Lorsqu'une autorité rejette ou invoque des prétentions à faire valoir par
@@ -130,8 +131,8 @@ Art. 7
 
 Examen d'office
 
-La législation fixe la compétence à raison du lieu et de la matière, ainsi
-que la compétence fonctionnelle de l'autorité. *
+La législation fixe la compétence à raison du lieu et de la matière, ainsi que
+la compétence fonctionnelle de l'autorité. *
 1
 
 2
@@ -191,10 +192,10 @@ pris la décision attaquée se récuse lorsque cette autorité statue. En cas
 d'égalité des voix, celui qui préside tranche. *
 2
 
-En cas de conflit sur la récusation d'un membre d'une autorité collégiale,
-la décision est prise par cette dernière en l'absence de ce membre. Dans
-les autres cas, la décision est prise par l'autorité ordinaire de recours (art.
-42 let. b). *
+En cas de conflit sur la récusation d'un membre d'une autorité collégiale, la
+décision est prise par cette dernière en l'absence de ce membre. Dans les
+autres cas, la décision est prise par l'autorité ordinaire de recours (art. 42 let.
+b). *
 3
 
 2.3 Représentation et assistance, jonction et disjonction des causes
@@ -202,8 +203,9 @@ Art. 11
 
 Mandataire et domicile élus
 
-La partie peut se faire représenter dans toutes les phases de la procédure, à moins qu'elle ne doive agir personnellement en vertu de la loi ou
-pour les besoins de l'instruction. Elle peut également se faire assister.
+La partie peut se faire représenter dans toutes les phases de la procédure,
+à moins qu'elle ne doive agir personnellement en vertu de la loi ou pour les
+besoins de l'instruction. Elle peut également se faire assister.
 1
 
 L'autorité peut exiger du mandataire qu'il justifie ses pouvoirs par une procuration écrite. S'il ne donne pas suite à la sommation, elle lui impartit un
@@ -215,26 +217,24 @@ bref délai supplémentaire en l'avertissant que son écriture sera déclarée i
 172.6
 Les parties domiciliées à l'étranger doivent, sur requête de l'autorité, élire
 en Suisse un domicile où les notifications peuvent leur être adressées. Si
-elles ne le font pas, l'autorité peut s'abstenir de leur adresser des notifica tions ou les faire par voie de publication dans le Bulletin officiel. Demeure
-réservé l'article 30. *
+elles ne le font pas, l'autorité peut s'abstenir de leur adresser des notifications ou les faire par voie de publication dans le Bulletin officiel. Demeure ré servé l'article 30. *
 3
 
 Art. 11a * Représentant ou mandataire désigné
-Sauf disposition contraire de la législation spéciale, les parties peuvent
-agir collectivement pour la défense d'un intérêt juridique commun reposant
-sur un même état de fait. Un représentant doit être désigné; à défaut, le
-premier des signataires est considéré comme représentant.
+Sauf disposition contraire de la législation spéciale, les parties peuvent agir
+collectivement pour la défense d'un intérêt juridique commun reposant sur
+un même état de fait. Un représentant doit être désigné; à défaut, le premier
+des signataires est considéré comme représentant.
 1
 
 Si de nombreuses personnes agissent collectivement ou individuellement
-pour défendre les mêmes intérêts, elles peuvent être invitées à choisir un
-ou plusieurs représentants communs pour la procédure.
+pour défendre les mêmes intérêts, elles peuvent être invitées à choisir un ou
+plusieurs représentants communs pour la procédure.
 2
 
 Art. 11b * Jonction et disjonction
-L'autorité peut, d'office ou sur requête, joindre en une même procédure
-des affaires qui se rapportent à une situation de fait identique ou à une
-cause juridique commune.
+L'autorité peut, d'office ou sur requête, joindre en une même procédure des
+affaires qui se rapportent à une situation de fait identique ou à une cause juridique commune.
 1
 
 Elle peut, pour des raisons d'opportunité, prononcer la disjonction des affaires jusqu'à la clôture de l'instruction.
@@ -275,8 +275,7 @@ Lorsque la partie s'adresse en temps utile à une autorité incompétente, le
 délai est réputé observé.
 1
 
-Lorsque la décision mentionne par erreur un délai plus long que le délai
-légal, la partie ne subit aucun préjudice si elle respecte le délai indiqué.
+Lorsque la décision mentionne par erreur un délai plus long que le délai légal, la partie ne subit aucun préjudice si elle respecte le délai indiqué.
 2
 
 Art. 15
@@ -326,8 +325,8 @@ L'autorité établit d'office les faits sans être limitée par les allégations
 offres de preuve des parties.
 1
 
-Les parties ont le droit de participer à la procédure probatoire et de pré senter leurs moyens de preuve. Ceux-ci seront pris en considération dans
-la mesure où ils paraissent propres à favoriser l'établissement des faits.
+Les parties ont le droit de participer à la procédure probatoire et de présenter leurs moyens de preuve. Ceux-ci seront pris en considération dans la
+mesure où ils paraissent propres à favoriser l'établissement des faits.
 2
 
 Art. 18
@@ -338,7 +337,8 @@ Coopération
 Les parties sont tenues de collaborer à la constatation des faits: *
 
 a) * dans une procédure qu'elles introduisent elles-mêmes;
-b) * dans une autre procédure, en tant qu'elles y prennent des conclusions indépendantes;
+b) * dans une autre procédure, en tant qu'elles y prennent des conclusions
+indépendantes;
 c) * dans la mesure où la loi leur impose une obligation plus étendue de
 renseigner ou de révéler.
 Si la procédure ne présente pas un intérêt public et si la partie refuse sa
@@ -347,10 +347,9 @@ dossier sans investigation complémentaire. *
 2
 
 Art. 18a * Personne entendue à titre de renseignement et témoin
-L'autorité peut requérir des informations de personnes entendues à titre
-de renseignement; celui-ci est noté au dossier et, cas échéant, il peut en
-être dressé procès-verbal. Si la personne entendue a le droit de refuser
-son témoignage, elle doit être avisée qu'elle n'est pas obligée de répondre.
+L'autorité peut requérir des informations de personnes entendues à titre de
+renseignement; celui-ci est noté au dossier et, cas échéant, il peut en être
+dressé procès-verbal. Si la personne entendue a le droit de refuser son témoignage, elle doit être avisée qu'elle n'est pas obligée de répondre.
 1
 
 Si les faits ne peuvent être suffisamment établis d'une autre façon, les autorités suivantes peuvent ordonner l'audition de témoins:
@@ -360,15 +359,15 @@ a)
 
 b)
 
-le Conseil d'Etat ou le chef d'un département, qui procèdent par l'intermédiaire du Service juridique de la chancellerie d'Etat ou d'un fonctionnaire d'un autre service, spécialement qualifié et au bénéfice
-d'une formation juridique;
+le Conseil d'Etat ou le chef d'un département, qui procèdent par l'intermédiaire du Service juridique de la chancellerie d'Etat ou d'un fonctionnaire d'un autre service, spécialement qualifié et au bénéfice d'une formation juridique;
 une commission de recours, qui procède par l'intermédiaire d'un de
 ses membres, au bénéfice d'une formation juridique, ou de son secrétaire juriste.
 7
 
 172.6
-Il y a audition formelle d'un témoin lorsqu'il est avisé de son droit de refuser de déposer, invité à dire la vérité et rendu attentif aux sanctions pénales que le Code pénal suisse attache au faux témoignage (art. 307 et
-309 CP).
+Il y a audition formelle d'un témoin lorsqu'il est avisé de son droit de refuser
+de déposer, invité à dire la vérité et rendu attentif aux sanctions pénales que
+le Code pénal suisse attache au faux témoignage (art. 307 et 309 CP).
 3
 
 Le Tribunal cantonal procède à l'audition des témoins selon les dispositions du Code de procédure civile.
@@ -379,14 +378,13 @@ Art. 19
 
 Principe
 
-Les parties ont le droit d'être entendues par l'autorité compétente, verba lement ou par écrit, avant que ne soit prise une décision.
+Les parties ont le droit d'être entendues par l'autorité compétente, verbalement ou par écrit, avant que ne soit prise une décision.
 1
 
-Lorsqu'un nombre indéterminé de personnes peut être touché par une décision, l'autorité, avant de prendre celle-ci, peut, pour les entendre, mettre
-à l'enquête publique la requête ou le projet de décision, en indiquant le lieu
-où les dossiers peuvent être consultés. L'autorité impartit un délai suffisant
-pour formuler des objections à peine de déchéance. Demeure réservée la
-législation spéciale prescrivant une enquête publique. *
+Lorsqu'un nombre indéterminé de personnes peut être touché par une décision, l'autorité, avant de prendre celle-ci, peut, pour les entendre, mettre à
+l'enquête publique la requête ou le projet de décision, en indiquant le lieu où
+les dossiers peuvent être consultés. L'autorité impartit un délai suffisant pour
+formuler des objections à peine de déchéance. Demeure réservée la législation spéciale prescrivant une enquête publique. *
 2
 
 Art. 20
@@ -397,12 +395,12 @@ Les parties seront conviées aux visites des lieux et à l'audition des témoins
 1
 
 Lorsque la sauvegarde d'importants intérêts publics ou privés l'exige, les
-témoins peuvent être entendus en l'absence des parties et celles-ci
-peuvent se voir refuser l'autorisation de prendre connaissance des procèsverbaux d'audition. L'article 26 est alors applicable.
+témoins peuvent être entendus en l'absence des parties et celles-ci peuvent
+se voir refuser l'autorisation de prendre connaissance des procès-verbaux
+d'audition. L'article 26 est alors applicable.
 2
 
-Lorsque la nature de l'affaire l'exige, la visite des lieux peut se faire en
-l'absence des parties.
+Lorsque la nature de l'affaire l'exige, la visite des lieux peut se faire en l'ab sence des parties.
 3
 
 Art. 21
@@ -417,10 +415,10 @@ a) * lorsqu'elle prend des mesures d'exécution;
 b) * lorsqu'elle rend des décisions incidentes qui ne sont pas séparément
 susceptibles de recours;
 c) * lorsque la décision fait entièrement droit aux conclusions des parties;
+d) * lorsque la décision peut être frappée de réclamation.
 8
 
 172.6
-d) * lorsque la décision peut être frappée de réclamation.
 Art. 22
 1
 
@@ -428,15 +426,15 @@ b) Urgence
 
 En cas d'urgence, l'autorité peut renoncer à l'audition des parties.
 
-Celle-ci sera néanmoins garantie si elle est demandée en procédure de
-recours.
+Celle-ci sera néanmoins garantie si elle est demandée en procédure de recours.
 2
 
 Art. 23
 
 Audition de la partie adverse et examen des allégations
 
-Lorsque plusieurs parties défendent des intérêts opposés, l'autorité entend chacune d'elles sur les allégations importantes des autres parties.
+Lorsque plusieurs parties défendent des intérêts opposés, l'autorité entend
+chacune d'elles sur les allégations importantes des autres parties.
 1
 
 L'autorité prend en considération les allégations importantes qu'une partie
@@ -448,8 +446,9 @@ Art. 24
 Modification ultérieure
 
 Lorsque la situation juridique d'une partie a été fixée par une décision,
-celle-ci ne doit pas être modifiée à son détriment, soit par l'autorité qui a
-pris la décision, soit par une autre autorité, sans que la possibilité ait été offerte à la partie de se déterminer sur les motifs invoqués.
+celle-ci ne doit pas être modifiée à son détriment, soit par l'autorité qui a pris
+la décision, soit par une autre autorité, sans que la possibilité ait été offerte à
+la partie de se déterminer sur les motifs invoqués.
 1
 
 2.6.3 Consultation du dossier
@@ -458,8 +457,7 @@ Art. 25
 Principe
 
 La partie ou son mandataire a le droit de consulter le dossier de l'affaire
-administrative en cause au siège de l'autorité ou auprès de l'office que
-celle-ci désigne, pour autant que cet envoi ne provoque pas de charges excessives. *
+administrative en cause au siège de l'autorité ou auprès de l'office que celleci désigne, pour autant que cet envoi ne provoque pas de charges excessives. *
 1
 
 Elle peut exiger, en règle générale, la délivrance de copies contre émolument. *
@@ -477,18 +475,19 @@ Art. 26
 Exceptions
 a) Document secret
 
-Lorsqu'un intérêt public ou privé prépondérant requiert qu'un document
-soit tenu secret à l'égard d'une partie, l'autorité appréciera s'il est possible
-de le porter confidentiellement à la connaissance de son mandataire.
+Lorsqu'un intérêt public ou privé prépondérant requiert qu'un document soit
+tenu secret à l'égard d'une partie, l'autorité appréciera s'il est possible de le
+porter confidentiellement à la connaissance de son mandataire.
 1
 
 L'autorité peut aussi se borner à ne révéler, verbalement ou par écrit, que
 le contenu essentiel du document.
 2
 
-Une pièce dont la consultation a été refusée à la partie ne peut être utilisée à son désavantage que si l'autorité lui en a communiqué, oralement ou
-par écrit, le contenu essentiel se rapportant à l'affaire et lui a donné en
-outre l'occasion de s'exprimer et de fournir des contre-preuves.
+Une pièce dont la consultation a été refusée à la partie ne peut être utilisée
+à son désavantage que si l'autorité lui en a communiqué, oralement ou par
+écrit, le contenu essentiel se rapportant à l'affaire et lui a donné en outre
+l'occasion de s'exprimer et de fournir des contre-preuves.
 3
 
 Art. 27
@@ -516,8 +515,7 @@ les dispositions du code de procédure pénale suisse pour les prononcés pénau
 
 2.7 Mesures provisionnelles
 Art. 28a *
-L'autorité ou son président prend d'office ou sur demande les mesures
-provisionnelles nécessaires au maintien d'un état de fait ou de droit, ou à la
+L'autorité ou son président prend d'office ou sur demande les mesures provisionnelles nécessaires au maintien d'un état de fait ou de droit, ou à la
 sauvegarde d'intérêts compromis.
 1
 
@@ -530,17 +528,14 @@ Art. 29
 
 Motivation et notification
 
-L'autorité notifie sa décision à chaque partie par écrit. Même lorsque la
-décision est notifiée sous forme de lettre, elle doit être désignée comme
-telle. *
+L'autorité notifie sa décision à chaque partie par écrit. Même lorsque la décision est notifiée sous forme de lettre, elle doit être désignée comme telle. *
 1
 
-Si la nature de l'affaire l'exige, la décision est notifiée verbalement. Elle
-sera confirmée par écrit si l'intéressé, informé de son droit lors de la notification orale, le demande dans les cinq jours. *
+Si la nature de l'affaire l'exige, la décision est notifiée verbalement. Elle sera confirmée par écrit si l'intéressé, informé de son droit lors de la notification orale, le demande dans les cinq jours. *
 2
 
-La décision écrite doit être motivée en fait et en droit. Elle est datée et si gnée. Elle mentionne les voies de recours ordinaires ouvertes aux parties
-et le délai de recours.
+La décision écrite doit être motivée en fait et en droit. Elle est datée et signée. Elle mentionne les voies de recours ordinaires ouvertes aux parties et
+le délai de recours.
 3
 
 4
@@ -551,13 +546,14 @@ Art. 30
 
 Publication officielle
 
-Lorsque la partie ne peut être identifiée ou lorsqu'elle n'a ni domicile, ni
-lieu de séjour, ni mandataire connu, la notification a lieu par voie de publication dans le Bulletin officiel.
+Lorsque la partie ne peut être identifiée ou lorsqu'elle n'a ni domicile, ni lieu
+de séjour, ni mandataire connu, la notification a lieu par voie de publication
+dans le Bulletin officiel.
 1
 
 Il en va de même lorsque l'affaire concerne un grand nombre d'intéressés.
-Toutefois, une notification personnelle sera adressée à ceux qui ont pris
-part à la procédure.
+Toutefois, une notification personnelle sera adressée à ceux qui ont pris part
+à la procédure.
 2
 
 Art. 31
@@ -576,8 +572,8 @@ le principe de la bonne foi ou d'autres principes généraux du droit reconnus
 ne s'y opposent pas, l'autorité peut d'office ou sur demande: *
 1
 
-a) * révoquer une décision viciée lorsque d'importants intérêts publics,
-qu'il n'est pas possible de préserver autrement, le demandent;
+a) * révoquer une décision viciée lorsque d'importants intérêts publics, qu'il
+n'est pas possible de préserver autrement, le demandent;
 
 11
 
@@ -585,8 +581,8 @@ qu'il n'est pas possible de préserver autrement, le demandent;
 b) * modifier ou annuler une décision correcte lorsque les conditions dont
 la loi fait dépendre sa validité ne sont plus remplies en raison d'un
 changement notable de la loi ou des circonstances.
-Une décision peut être révoquée même si elle est formellement passée
-en force. *
+Une décision peut être révoquée même si elle est formellement passée en
+force. *
 2
 
 La partie a droit à une indemnité lorsque la révocation ou la modification
@@ -606,11 +602,12 @@ n'entraîne aucune interruption de délai. *
 
 L'autorité n'est tenue de reconsidérer sa décision que: *
 
-a) * si les circonstances ont été modifiées dans une notable mesure depuis la première décision;
+a) * si les circonstances ont été modifiées dans une notable mesure depuis
+la première décision;
 b) * si le requérant invoque des faits ou des moyens de preuve importants
 dont il ne s'est pas prévalu dans la procédure antérieure, soit qu'il
-n'était pas en mesure de le faire, soit qu'il n'existait aucun motif pour
-le faire.
+n'était pas en mesure de le faire, soit qu'il n'existait aucun motif pour le
+faire.
 3
 
 …*
@@ -619,15 +616,14 @@ Art. 34
 
 Défaut de décision
 
-Une partie peut en tout temps recourir pour déni de justice ou retard injustifié à l'autorité ordinaire de recours (art. 5 al. 4). *
+Une partie peut en tout temps recourir pour déni de justice ou retard injusti fié à l'autorité ordinaire de recours (art. 5 al. 4). *
 1
 
 Si l'autorité saisie admet le recours, elle renvoie l'affaire à l'autorité inférieure en lui donnant des instructions impératives.
 2
 
 La partie qui subit un dommage du fait du retard non justifié a droit à une
-indemnité. Les dispositions de la loi sur la responsabilité des collectivités
-publiques et de leurs agents s'appliquent à la mise en oeuvre et à la prescription de ce droit. *
+indemnité. Les dispositions de la loi sur la responsabilité des collectivités publiques et de leurs agents s'appliquent à la mise en oeuvre et à la prescription de ce droit. *
 3
 
 12
@@ -639,8 +635,8 @@ Art. 34a * Principes
 La législation fixe les cas dans lesquels la voie de la réclamation (opposition) contre une décision est ouverte.
 1
 
-La réclamation est formée auprès de l'autorité qui a rendu la décision,
-dans les 30 jours dès sa notification.
+La réclamation est formée auprès de l'autorité qui a rendu la décision, dans
+les 30 jours dès sa notification.
 2
 
 3
@@ -653,8 +649,7 @@ Art. 34b * Qualité pour agir
 A qualité pour former réclamation celui qui a qualité pour recourir (art. 44).
 
 Art. 34c * Forme
-La réclamation est adressée par écrit, brièvement motivée et comporte
-l'indication des moyens de preuve éventuels.
+La réclamation est adressée par écrit, brièvement motivée et comporte l'indication des moyens de preuve éventuels.
 1
 
 Art. 34d * Effet suspensif
@@ -694,7 +689,8 @@ Art. 34h * Compétence matérielle
 La législation cantonale ou communale peut attribuer à une autorité administrative la poursuite et le jugement d'une contravention.
 1
 
-L'autorité administrative compétente doit se dessaisir en faveur de l'autorité d'instruction du for de l'infraction: *
+L'autorité administrative compétente doit se dessaisir en faveur de l'autorité
+d'instruction du for de l'infraction: *
 2
 
 a) * si elle infère de l'état de fait que l'infraction commise est un crime ou
@@ -718,8 +714,7 @@ Procédure sommaire
 a) Principe
 
 Un prononcé pénal administratif peut être rendu, sans audition préalable
-du contrevenant, en la forme d'un mandat de répression sommairement
-motivé, pour autant que:
+du contrevenant, en la forme d'un mandat de répression sommairement motivé, pour autant que:
 1
 
 a)
@@ -729,15 +724,14 @@ b)
 14
 
 la situation de fait paraisse clairement établie;
-l'infraction puisse être réprimée par une amende n'excédant pas
-5'000 francs.
+l'infraction puisse être réprimée par une amende n'excédant pas 5'000
+francs.
 
 Le mandat de répression est rendu sans émolument.
 
 172.6
 Art. 34k * b) Réclamation - Appel
-Le prévenu peut former réclamation contre le mandat de répression
-conformément aux dispositions des articles 34a à 34g. *
+Le prévenu peut former réclamation contre le mandat de répression conformément aux dispositions des articles 34a à 34g. *
 1
 
 A défaut de réclamation ou en cas de retrait de celle-ci, le mandat de répression est assimilé à un jugement exécutoire.
@@ -772,9 +766,10 @@ f)
 
 seul le condamné a qualité pour appeler;
 la déclaration d'appel doit être déposée dans les 30 jours dès la notification du prononcé auprès du juge compétent;
-le juge compétent communique la déclaration d'appel à l'administration en lui impartissant un délai pour produire le dossier de la cause et
-ses observations qui sont portées à la connaissance du recourant
-avec un délai pour se déterminer;
+le juge compétent communique la déclaration d'appel à l'administration
+en lui impartissant un délai pour produire le dossier de la cause et ses
+observations qui sont portées à la connaissance du recourant avec un
+délai pour se déterminer;
 il complète l'instruction lorsqu'il l'estime utile;
 il peut statuer sans débats avec l'accord de l'appelant;
 il peut confirmer ou atténuer le prononcé.
@@ -790,8 +785,8 @@ administratif, selon les modalités arrêtées par l'autorité administrative.
 172.6
 3.2 Procédure en constatation
 Art. 35
-L'autorité compétente a qualité pour constater par une décision, d'office
-ou sur demande, l'existence, l'inexistence ou l'étendue de droits ou d'obligations fondés sur le droit public.
+L'autorité compétente a qualité pour constater par une décision, d'office ou
+sur demande, l'existence, l'inexistence ou l'étendue de droits ou d'obligations fondés sur le droit public.
 1
 
 Elle donne suite à une demande en constatation si le requérant rend vraisemblable qu'il a un intérêt digne de protection.
@@ -825,7 +820,8 @@ Moyens de contrainte
 a) Poursuite
 
 Les décisions portant condamnation à payer une somme d'argent ou à
-fournir des sûretés sont exécutées par la voie de la poursuite, conformément à la loi fédérale sur la poursuite pour dettes et la faillite. Elles sont as similées aux jugements exécutoires au sens de l'article 80 de ladite loi.
+fournir des sûretés sont exécutées par la voie de la poursuite, conformément
+à la loi fédérale sur la poursuite pour dettes et la faillite. Elles sont assimi lées aux jugements exécutoires au sens de l'article 80 de ladite loi.
 1
 
 Demeurent réservées les dispositions du concordat intercantonal sur l'entraide judiciaire pour l'exécution des prétentions de droit public. *
@@ -838,19 +834,16 @@ Art. 38
 
 b) Autres moyens
 
-Pour la mise en application des autres décisions, l'autorité recourt aux
-mesures suivantes: *
+Pour la mise en application des autres décisions, l'autorité recourt aux mesures suivantes: *
 1
 
-a) * l'exécution aux frais de l'administré par l'autorité compétente qui a
-statué ou par un tiers mandaté par elle. Ces frais sont fixés par une
-décision spéciale;
+a) * l'exécution aux frais de l'administré par l'autorité compétente qui a statué ou par un tiers mandaté par elle. Ces frais sont fixés par une décision spéciale;
 b)
 l'exécution directe contre les biens ou contre la personne de l'obligé;
 c)
 la poursuite pénale dans la mesure où la loi la prévoit;
-d) * la poursuite pénale pour insoumission au sens de l'article 292 du
-Code pénal suisse si aucune autre disposition pénale n'est applicable.
+d) * la poursuite pénale pour insoumission au sens de l'article 292 du Code
+pénal suisse si aucune autre disposition pénale n'est applicable.
 Avant de recourir à un moyen de contrainte, l'autorité somme l'administré
 et lui impartit un délai suffisant pour s'exécuter. L'exécution est immédiate
 en cas d'urgence.
@@ -871,8 +864,8 @@ ce qui a été versé en trop.
 1
 
 Tant l'autorité que l'administré peuvent demander le remboursement de ce
-qui a été versé par erreur. La demande doit être faite dans le délai d'un an
-à partir du moment où le requérant a eu connaissance de son erreur et au
+qui a été versé par erreur. La demande doit être faite dans le délai d'un an à
+partir du moment où le requérant a eu connaissance de son erreur et au
 plus tard dans les dix ans dès le paiement sous peine de déchéance. L'autorité statue par décision sujette à recours. *
 2
 
@@ -899,7 +892,8 @@ Art. 42
 
 Recours contre les décisions incidentes
 
-Sont notamment susceptibles d'un recours séparé, dans le sens de l'article 41 alinéa 2 les décisions incidentes concernant:
+Sont notamment susceptibles d'un recours séparé, dans le sens de l'article
+41 alinéa 2 les décisions incidentes concernant:
 1
 
 a)
@@ -913,16 +907,16 @@ la compétence (art. 7 et 8);
 la récusation (art. 10);
 la suspension de procédure;
 l'établissement des faits (art. 17 à 28);
-les mesures provisionnelles, en particulier le refus ou le retrait de l'effet suspensif (articles 51 et 52);
+les mesures provisionnelles, en particulier le refus ou le retrait de l'effet
+suspensif (articles 51 et 52);
 l'assistance judiciaire (art. 93).
 
 Art. 43
 
 Admissibilité du recours administratif
 
-Le recours devant l'autorité administrative est recevable lorsqu'une voie
-de recours n'est pas ouverte devant le Tribunal cantonal des assurances ou
-devant le Grand Conseil, ou encore lorsqu'il n'existe aucune autre voie de
+Le recours devant l'autorité administrative est recevable lorsqu'une voie de
+recours n'est pas ouverte devant le Tribunal cantonal des assurances ou devant le Grand Conseil, ou encore lorsqu'il n'existe aucune autre voie de
 droit.
 1
 
@@ -939,7 +933,8 @@ Art. 44
 
 A qualité pour recourir: *
 
-a) * quiconque est atteint par la décision et a un intérêt digne de protection à ce qu'elle soit annulée ou modifiée;
+a) * quiconque est atteint par la décision et a un intérêt digne de protection
+à ce qu'elle soit annulée ou modifiée;
 b) * toute autre personne, organisation ou autorité que la loi autorise à recourir.
 En revanche n'a pas qualité pour recourir celui qui a négligé d'agir devant
 une instance inférieure alors qu'il en avait la possibilité.
@@ -1002,8 +997,8 @@ doubles qu'il y a d'intéressés.
 1
 
 Le mémoire contient un exposé concis des faits, des motifs accompagnés
-des moyens de preuve, ainsi que des conclusions. Il est daté et signé par
-le recourant ou son mandataire.
+des moyens de preuve, ainsi que des conclusions. Il est daté et signé par le
+recourant ou son mandataire.
 2
 
 La décision attaquée et les documents servant de moyens de preuve, en
@@ -1014,9 +1009,9 @@ Art. 49
 
 Rectification
 
-Si le recours ne satisfait pas aux exigences qui précèdent, ou si les
-conclusions ou les motifs du recourant n'ont pas la clarté nécessaire, sans
-que le recours soit manifestement irrecevable, l'autorité impartit au recourant un court délai supplémentaire pour rectifier son mémoire. *
+Si le recours ne satisfait pas aux exigences qui précèdent, ou si les conclu sions ou les motifs du recourant n'ont pas la clarté nécessaire, sans que le
+recours soit manifestement irrecevable, l'autorité impartit au recourant un
+court délai supplémentaire pour rectifier son mémoire. *
 1
 
 Elle avise en même temps le recourant que si le délai n'est pas utilisé, elle
@@ -1027,8 +1022,8 @@ Art. 50
 
 Mémoire complémentaire sollicité
 
-L'autorité de recours peut accorder, pour de justes motifs, au recourant
-qui le demande, un délai convenable pour compléter son recours.
+L'autorité de recours peut accorder, pour de justes motifs, au recourant qui
+le demande, un délai convenable pour compléter son recours.
 1
 
 4.4 Effets du recours et instructions
@@ -1039,8 +1034,9 @@ Effet suspensif
 
 Le recours a effet suspensif.
 
-Sauf si elle porte sur une prestation pécuniaire, la décision de l'autorité inférieure peut, pour de justes motifs, retirer totalement ou partiellement l'effet suspensif d'un éventuel recours. L'autorité de recours, ou son président
-s'il s'agit d'un collège, a le même droit après le dépôt du recours. *
+Sauf si elle porte sur une prestation pécuniaire, la décision de l'autorité inférieure peut, pour de justes motifs, retirer totalement ou partiellement l'effet
+suspensif d'un éventuel recours. L'autorité de recours, ou son président s'il
+s'agit d'un collège, a le même droit après le dépôt du recours. *
 2
 
 L'autorité de recours, ou son président, peut d'office ou sur demande restituer l'effet suspensif à un recours auquel l'autorité inférieure l'avait retiré. *
@@ -1056,9 +1052,9 @@ suspensif et doivent être traités sans délai. *
 4
 
 Si, d'une part, l'effet suspensif est arbitrairement retiré ou si, d'autre part,
-une demande d'effet suspensif ou un recours séparé contre la décision incidente de refus ou de retrait de l'effet suspensif sont arbitrairement rejetés
-ou traités tardivement, la collectivité ou l'établissement autonome au nom
-de qui l'autorité a statué répond du dommage qui en résulte. *
+une demande d'effet suspensif ou un recours séparé contre la décision incidente de refus ou de retrait de l'effet suspensif sont arbitrairement rejetés ou
+traités tardivement, la collectivité ou l'établissement autonome au nom de
+qui l'autorité a statué répond du dommage qui en résulte. *
 5
 
 Art. 52 *
@@ -1074,18 +1070,20 @@ L'instruction du recours ne peut être confiée à l'autorité qui a participé 
 l'élaboration de la décision attaquée.
 1
 
-Les affaires de la compétence du Conseil d'Etat, en tant qu'autorité de recours, sont instruites par la chancellerie ou par un autre organe désigné
-par le Conseil d'Etat. L'organe désigné procède d'office à l'instruction de
-l'affaire et soumet ses propositions au Conseil d'Etat.
+Les affaires de la compétence du Conseil d'Etat, en tant qu'autorité de recours, sont instruites par la chancellerie ou par un autre organe désigné par
+le Conseil d'Etat. L'organe désigné procède d'office à l'instruction de l'affaire
+et soumet ses propositions au Conseil d'Etat.
 2
 
 Art. 54
 
 b) Audition de l'autorité de décision
 
-Si le recours ne paraît pas manifestement irrecevable, l'autorité chargée
-de l'instruction transmet le mémoire de recours à l'autorité de décision pour
-lui permettre de formuler ses observations et l'invite à transmettre son dossier. Le cas échéant, elle donne connaissance du recours aux autres parties en leur fixant un délai pour présenter leur réponse. *
+Si le recours ne paraît pas manifestement irrecevable, l'autorité chargée de
+l'instruction transmet le mémoire de recours à l'autorité de décision pour lui
+permettre de formuler ses observations et l'invite à transmettre son dossier.
+Le cas échéant, elle donne connaissance du recours aux autres parties en
+leur fixant un délai pour présenter leur réponse. *
 1
 
 2
@@ -1111,7 +1109,8 @@ d) Dispositions applicables
 Les règles générales de procédure, notamment celles relatives à l'établissement des faits (art. 17 à 28a) sont applicables. *
 1
 
-Toutefois, l'autorité de recours notifiera aux parties la note ou le procèsverbal se rapportant à l'audition de personnes entendues à titre de renseignement lorsqu'ils sont versés au dossier postérieurement à sa consultation par les parties. *
+Toutefois, l'autorité de recours notifiera aux parties la note ou le procèsverbal se rapportant à l'audition de personnes entendues à titre de renseignement lorsqu'ils sont versés au dossier postérieurement à sa consultation
+par les parties. *
 2
 
 Art. 57
@@ -1149,23 +1148,23 @@ Art. 60
 
 Décision au fond
 
-Lorsque l'autorité de recours entre en matière, elle statue elle-même sur
-le fond ou renvoie le dossier avec des instructions obligatoires à l'autorité
-inférieure pour qu'elle prononce à nouveau.
+Lorsque l'autorité de recours entre en matière, elle statue elle-même sur le
+fond ou renvoie le dossier avec des instructions obligatoires à l'autorité inférieure pour qu'elle prononce à nouveau.
 1
 
 22
 
 172.6
-Seul le judicatum peut être notifié aux parties; cette expédition comporte
-la désignation de l'autorité de recours, des parties et de leurs représentants, le dispositif, la date et le lieu de l'arrêt ainsi que la signature du président. Le judicatum acquiert force exécutoire 30 jours après sa notification
-si, dans ce délai, aucune des parties n'a demandé par écrit à recevoir une
-expédition complète de l'arrêt avec motifs et considérants; cas échéant, le
-délai pour recourir court dès la notification de l'expédition complète. *
+Seul le judicatum peut être notifié aux parties; cette expédition comporte la
+désignation de l'autorité de recours, des parties et de leurs représentants, le
+dispositif, la date et le lieu de l'arrêt ainsi que la signature du président. Le
+judicatum acquiert force exécutoire 30 jours après sa notification si, dans ce
+délai, aucune des parties n'a demandé par écrit à recevoir une expédition
+complète de l'arrêt avec motifs et considérants; cas échéant, le délai pour
+recourir court dès la notification de l'expédition complète. *
 2
 
-L'autorité se conforme, pour le surplus, aux règles des articles 29 et 30
-relatives à la motivation et à la notification. *
+L'autorité se conforme, pour le surplus, aux règles des articles 29 et 30 re latives à la motivation et à la notification. *
 3
 
 Art. 61
@@ -1180,8 +1179,7 @@ celle-là viole la loi ou repose sur une constatation inexacte ou incomplète
 des faits.
 2
 
-Si l'autorité de recours envisage de modifier la décision attaquée au détriment de la partie recourante, elle l'informe de son intention et lui donne
-l'occasion de s'exprimer.
+Si l'autorité de recours envisage de modifier la décision attaquée au détriment de la partie recourante, elle l'informe de son intention et lui donne l'occasion de s'exprimer.
 3
 
 Art. 61a * Délai pour statuer
@@ -1209,8 +1207,8 @@ celle-ci:
 a)
 b)
 
-allègue des faits nouveaux importants ou produit de nouveaux
-moyens de preuve, ou
+allègue des faits nouveaux importants ou produit de nouveaux moyens
+de preuve, ou
 prouve que l'autorité de recours n'a pas tenu compte de faits importants établis par pièces, ou
 23
 
@@ -1220,9 +1218,8 @@ c)
 prouve que l'autorité de recours a violé les dispositions relatives à la
 récusation (art. 10) ou à la constatation des faits (art. 17 à 28a).
 
-Les moyens mentionnés au deuxième alinéa n'ouvrent pas la révision,
-lorsqu'ils eussent pu être invoqués dans la procédure précédant la décision
-sur recours ou par la voie du recours contre cette décision.
+Les moyens mentionnés au deuxième alinéa n'ouvrent pas la révision, lorsqu'ils eussent pu être invoqués dans la procédure précédant la décision sur
+recours ou par la voie du recours contre cette décision.
 3
 
 En outre, la demande de révision est recevable lorsque la Cour européenne des droits de l'homme, le Comité des ministres du Conseil de l'Europe ou une autre instance européenne agréée a admis le bien-fondé d'une
@@ -1236,13 +1233,13 @@ Art. 63
 
 Demande
 
-La demande doit être adressée par écrit à l'autorité de recours dans les
-90 jours dès la découverte du motif de révision, mais au plus tard dans les
-dix ans dès la notification de la décision sur recours.
+La demande doit être adressée par écrit à l'autorité de recours dans les 90
+jours dès la découverte du motif de révision, mais au plus tard dans les dix
+ans dès la notification de la décision sur recours.
 1
 
-Après dix ans, la révision ne peut être demandée qu'en vertu de l'article
-62, premier alinéa.
+Après dix ans, la révision ne peut être demandée qu'en vertu de l'article 62,
+premier alinéa.
 2
 
 Les articles 48 à 50 s'appliquent à la demande de révision qui doit notamment indiquer pour quel motif la demande est présentée et que le délai utile
@@ -1268,25 +1265,40 @@ D'office ou à la demande écrite d'une partie, l'autorité de recours peut rect
 5.1 Organisation du Tribunal cantonal *
 Art. 65 *
 
-Juridiction de droit administratif et de droit des assurances sociales
+Juridiction de droit administratif, de droit fiscal et de droit des
+assurances sociales *
 
 Le Tribunal administratif cantonal constitue une cour du Tribunal cantonal:
 la Cour de droit public.
 1
 
+Le Tribunal fiscal cantonal constitue une cour du Tribunal cantonal: la
+Cour de droit fiscal. Elle est composée de juges, de juges suppléants et de
+juges assesseurs. *
+1bis
+
 Le Tribunal cantonal des assurances constitue une cour du Tribunal cantonal: la Cour des assurances sociales.
 2
 
-La Cour de droit public et la Cour des assurances sociales peuvent
-connaître par un juge unique:
+Un juge unique de la Cour de droit public et de la Cour des assurances sociales peut statuer seul dans les cas suivants: *
 3
 
 a)
 b)
 c)
-4
 
 des recours contre une décision d'un département;
+des recours portant sur un point de procédure;
+des recours contre les décisions provisionnelles, incidentes et préjudicielles susceptibles d'un recours séparé.
+
+Un juge unique de la Cour de droit fiscal peut statuer seul dans les cas
+suivants: *
+3bis
+
+a)
+b)
+4
+
 des recours portant sur un point de procédure;
 des recours contre les décisions provisionnelles, incidentes et préjudicielles susceptibles d'un recours séparé.
 
@@ -1297,16 +1309,20 @@ Art. 66 *
 Organisation judiciaire
 
 Les dispositions de la loi d'organisation judiciaire et de son règlement
-d'exécution sont applicables en ce qui concerne:
+d'exécution sont applicables en ce qui concerne: *
 1
 
 a)
 les juges, les greffiers, les huissiers et le personnel de chancellerie;
-b) * le fonctionnement de la Cour de droit public et de la Cour des assurances sociales;
+b) * le fonctionnement de la Cour de droit public, de la Cour de droit fiscal
+et de la Cour des assurances sociales;
 c)
 la haute surveillance exercée par le Grand Conseil;
 d)
 l'autonomie financière.
+25
+
+172.6
 Art. 67 *
 
 …
@@ -1322,9 +1338,7 @@ Art. 69 *
 Art. 70 *
 
 …
-25
 
-172.6
 Art. 71 *
 
 …
@@ -1344,23 +1358,22 @@ Art. 73
 
 Délégation de compétence
 
-Dans les affaires administratives, pour lesquelles le Conseil d'Etat était
-jusqu'ici (1er janvier 1978) seule autorité de décision, mais qui seront en
-dernière instance de la compétence du Tribunal cantonal dès l'entrée en vigueur de la présente loi, la compétence de statuer en première instance
-est transférée du Conseil d'Etat au département intéressé, sauf si la
-Constitution cantonale prévoit la compétence unique du Conseil d'Etat. *
+Dans les affaires administratives, pour lesquelles le Conseil d'Etat était jusqu'ici (1er janvier 1978) seule autorité de décision, mais qui seront en dernière instance de la compétence du Tribunal cantonal dès l'entrée en vigueur de la présente loi, la compétence de statuer en première instance est
+transférée du Conseil d'Etat au département intéressé, sauf si la Constitution cantonale prévoit la compétence unique du Conseil d'Etat. *
 1
 
 Art. 73a * Recours direct
-Lorsque, dans une affaire sujette à recours auprès du Tribunal cantonal,
-le Conseil d'Etat a prescrit à l'autorité inférieure, en dehors d'une procédure
-de recours pour déni de justice (art. 34) ou de renvoi (art. 60 al. 1), de
-prendre une décision ou lui a donné des instructions sur son contenu, il doit
-transmettre directement au Tribunal cantonal le recours qui lui est adressé.
-Dans ce cas, ce dernier examine le grief d'inopportunité si le Conseil d'Etat
-avait pu le faire.
+Lorsque, dans une affaire sujette à recours auprès du Tribunal cantonal, le
+Conseil d'Etat a prescrit à l'autorité inférieure, en dehors d'une procédure de
+recours pour déni de justice (art. 34) ou de renvoi (art. 60 al. 1), de prendre
+une décision ou lui a donné des instructions sur son contenu, il doit transmettre directement au Tribunal cantonal le recours qui lui est adressé. Dans
+ce cas, ce dernier examine le grief d'inopportunité si le Conseil d'Etat avait
+pu le faire.
 1
 
+26
+
+172.6
 Lorsque la voie de recours au Tribunal cantonal est ouverte contre la décision sur recours du Conseil d'Etat, celui-ci peut, avec l'accord du recourant
 et sans rendre une décision, saisir directement le Tribunal cantonal du litige
 si:
@@ -1369,21 +1382,17 @@ si:
 a)
 b)
 
-26
-
 seule une question de droit est soulevée (art. 78 let. a);
-l'inopportunité est invoquée et que ce grief est recevable devant le
-Tribunal cantonal (art. 78 let. a).
+l'inopportunité est invoquée et que ce grief est recevable devant le Tribunal cantonal (art. 78 let. a).
 
-172.6
 Art. 74
 
 Irrecevabilité du recours de droit administratif
 a) En raison de l'instance compétente
 
 Le recours de droit administratif n'est pas recevable lorsque l'affaire relève
-de la compétence du Grand Conseil, de la Cour des assurances sociales
-ou lorsqu'il existe une autre voie de droit ordinaire. *
+de la compétence du Grand Conseil, de la Cour des assurances sociales ou
+lorsqu'il existe une autre voie de droit ordinaire. *
 1
 
 a) * …
@@ -1406,8 +1415,8 @@ contre les décisions relatives à l'approbation d'actes législatifs;
 contre les décisions relatives à l'exercice de la haute surveillance sur
 l'administration cantonale;
 e)
-contre l'octroi ou le refus de subventions, de crédits, de garanties,
-d'indemnités et d'autres prestations pécuniaires de droit public auxquels la législation ne confère pas un droit;
+contre l'octroi ou le refus de subventions, de crédits, de garanties, d'indemnités et d'autres prestations pécuniaires de droit public auxquels la
+législation ne confère pas un droit;
 f) * …
 g) * contre les décisions en matière de planification sanitaire;
 h) * contre les décisions concernant les nominations, les promotions et les
@@ -1419,18 +1428,18 @@ c) Selon le domaine juridique
 
 Le recours de droit administratif n'est pas recevable:
 
-a) *
-b) *
+a) * contre les décisions concernant la sûreté intérieure du canton;
+b) * …
+27
+
+172.6
 c) *
 d) *
 e) *
 f) *
 g) *
 h) *
-i) *
 
-contre les décisions concernant la sûreté intérieure du canton;
-…
 …
 …
 …
@@ -1438,14 +1447,12 @@ contre les décisions concernant la sûreté intérieure du canton;
 …
 contre les décisions du Grand Conseil en matière de ponts et de
 chaussées lorsqu'elles ont trait à la classification des routes;
-…
-27
-
-172.6
+i) * …
 k) * …
 l)
 contre les décisions en matière d'impôt lorsqu'elles concernent l'indexation sur le plan communal (art. 178 de la loi fiscale), le principe
-d'adhérer à une convention sur la répartition intercommunale de l'impôt ou les modalités de répartition (art. 186 de la loi fiscale) et le dépôt des comptes et du budget (art. 231 de la loi fiscale).
+d'adhérer à une convention sur la répartition intercommunale de l'impôt ou les modalités de répartition (art. 186 de la loi fiscale) et le dépôt
+des comptes et du budget (art. 231 de la loi fiscale).
 m) * …
 Art. 77
 1
@@ -1473,18 +1480,19 @@ Dans les causes visées aux articles 75 et 76, le recours de droit administratif
 supérieur statue comme autorité précédant immédiatement le Tribunal fédéral.
 1
 
+28
+
+172.6
 Art. 78
 1
+
+Règles de procédure
+a) Motifs de recours
 
 Le recours peut être formé:
 
 a)
 b)
-
-28
-
-Règles de procédure
-a) Motifs de recours
 
 pour violation du droit, y compris l'excès ou l'abus du pouvoir d'appréciation et la constatation inexacte ou incomplète de faits pertinents;
 pour inopportunité:
@@ -1494,26 +1502,27 @@ de décisions sur l'accès à un établissement de droit public,
 de décisions sur la protection des mineurs,
 3.
 de décisions sur l'internement administratif,
-
-172.6
 4.
+de décisions susceptibles d'être attaquées auprès d'une instance
+fédérale avec examen illimité,
+4.bis * de décisions des autorités fiscales,
 5.
+lorsque la loi le prévoit.
+
 Art. 79
 
-de décisions susceptibles d'être attaquées auprès d'une instance fédérale avec examen illimité,
-lorsque la loi le prévoit.
 b) Pouvoir de décision
 
-Le Tribunal cantonal ne peut aller au-delà des conclusions du recourant,
-ni modifier la décision attaquée à son détriment. *
+Le Tribunal cantonal ne peut aller au-delà des conclusions du recourant, ni
+modifier la décision attaquée à son détriment. *
 1
 
 2
 
 Il n'est pas lié par la motivation des conclusions du recourant. *
 
-La présentation de moyens nouveaux en fait et en droit est recevable,
-sauf disposition légale contraire. *
+La présentation de moyens nouveaux en fait et en droit est recevable, sauf
+disposition légale contraire. *
 3
 
 4
@@ -1537,28 +1546,26 @@ d) Renvois
 Les articles suivants sont applicables par analogie à la procédure de recours:
 1
 
-a) *
+a) * qualité pour agir: article 44;
 b)
+délais de recours: article 46;
+29
+
+172.6
 c)
 d) *
 e) *
 f) *
 
-qualité pour agir: article 44;
-délais de recours: article 46;
 mémoire de recours: articles 48 à 50;
 effets et instruction du recours: articles 51, 53 à 58;
 recevabilité du recours et arrêt: articles 59, 60 et 61a;
 interprétation et rectification: article 64.
 
-Les articles 29 et 30 sur la motivation et la notification sont applicables.
-Les moyens de droit sont mentionnés pour autant qu'il existe une voie de
-recours ordinaire à l'autorité fédérale.
+Les articles 29 et 30 sur la motivation et la notification sont applicables. Les
+moyens de droit sont mentionnés pour autant qu'il existe une voie de recours ordinaire à l'autorité fédérale.
 2
 
-29
-
-172.6
 Art. 81
 
 d) Application subsidiaire
@@ -1566,19 +1573,23 @@ d) Application subsidiaire
 Pour le surplus, les dispositions du Code de procédure civile sont applicables subsidiairement.
 1
 
-5.2.2 Juridiction de droit des assurances sociales *
+5.2.2 Juridiction de droit fiscal et des assurances sociales *
 Art. 81a * Compétence
-Le Tribunal cantonal connaît, en instance unique, des recours dans le domaine des assurances sociales.
+Le Tribunal cantonal connaît, en instance unique, des recours dans le domaine fiscal et des assurances sociales. *
 1
 
 Sous réserve des dispositions spéciales de la législation fédérale et cantonale, la procédure devant la juridiction de droit administratif s'applique par
 analogie.
 2
 
-Toutefois, la Cour des assurances sociales n'est pas liée par les conclusions des parties. Elle peut réformer la décision au détriment du recourant
-ou lui accorder plus que requis; elle doit cependant donner aux parties l'occasion de se prononcer ou de retirer le recours.
+Toutefois, la Cour de droit fiscal et la Cour des assurances sociales ne
+sont pas liées par les conclusions des parties. Elles peuvent réformer la décision au détriment du recourant ou lui accorder plus que requis; elles
+doivent cependant donner aux parties l'occasion de se prononcer ou de retirer le recours. *
 3
 
+30
+
+172.6
 5.3 Le Tribunal cantonal comme juridiction unique *
 5.3.1 Action de droit public *
 Art. 82
@@ -1587,8 +1598,7 @@ Compétence
 a) Recevabilité de l'action
 
 Le Tribunal cantonal connaît, comme juridiction unique, des actions relatives à des prétentions de nature patrimoniale, fondées sur le droit public,
-qui ne peuvent être l'objet d'une décision (art. 41 et 72) susceptibles d'un
-recours relevant de sa compétence. *
+qui ne peuvent être l'objet d'une décision (art. 41 et 72) susceptibles d'un recours relevant de sa compétence. *
 1
 
 Art. 83
@@ -1605,11 +1615,7 @@ contestation de nature patrimoniale entre corporations de droit public;
 contestation de nature patrimoniale en relation avec des concessions
 ou des contrats administratifs auxquels une corporation ou un établissement de droit public est partie;
 c) * …
-30
-
-172.6
 d)
-
 contestation concernant la fixation des limites territoriales des communes sous réserve de la compétence du Grand Conseil concernant
 l'attribution d'un territoire;
 e) * …
@@ -1625,9 +1631,12 @@ c) Juridiction civile réservée
 La juridiction civile est réservée dans les cas suivants:
 
 a) * contestations relatives au droit à des dommages-intérêts, à la prétention pour tort moral et au droit de recours découlant de la responsabilité des collectivités publiques et de leurs agents;
-b) * contestations de nature patrimoniale entre le notaire et les parties intéressées à un acte ministériel ainsi qu'entre le géomètre officiel et
-des tiers pour des actes relevant de sa fonction, sous réserve des
-compétences que la législation spéciale attribue à l'autorité administrative;
+
+31
+
+172.6
+b) * contestations de nature patrimoniale entre le notaire et les parties intéressées à un acte ministériel ainsi qu'entre le géomètre officiel et des
+tiers pour des actes relevant de sa fonction, sous réserve des compétences que la législation spéciale attribue à l'autorité administrative;
 c)
 contestation entre l'Etat ou les communes et les entrepreneurs de travaux publics ou les fournisseurs concernant le sens et l'exécution de
 leurs marchés.
@@ -1650,14 +1659,12 @@ Le juge chargé d'instruire la cause peut, spontanément ou à la demande
 d'une partie, tenter une conciliation.
 1
 
-31
-
-172.6
 Art. 87
 
 c) Procédure *
 
-Le Tribunal cantonal peut, dans les causes simples, appliquer la procédure sommaire suivante: *
+Le Tribunal cantonal peut, dans les causes simples, appliquer la procédure
+sommaire suivante: *
 1
 
 a)
@@ -1665,18 +1672,21 @@ b)
 
 c)
 d)
-
 e)
+
+32
 
 il cite les parties à bref délai, par lettre recommandée énonçant le but
 de la citation;
 en principe, il statue au vu des pièces produites avec l'action ou
-séance tenante; au besoin, il peut ordonner des mesures complémentaires d'instruction, notamment interroger les parties ou des témoins et ordonner la production de pièces;
+séance tenante; au besoin, il peut ordonner des mesures complémentaires d'instruction, notamment interroger les parties ou des témoins et
+ordonner la production de pièces;
 il siège, en règle générale, avec l'assistance du greffier. Il statue, nonobstant l'absence des parties, à bref délai;
 le prononcé mentionne brièvement les opérations de l'instruction, les
 déclarations importantes des parties, les faits de la cause et les motifs;
 le jugement rendu en l'absence des parties n'a pas les effets d'un jugement contumacial.
 
+172.6
 5.3.2 Action de droit des assurances sociales *
 Art. 87a * Procédure
 La procédure de l'action de droit public s'applique par analogie devant la
@@ -1694,23 +1704,20 @@ l'émolument fixé par l'autorité. Il peut être tenu de rembourser tout ou par
 des débours.
 1
 
-Si plusieurs parties ont procédé conjointement, elles répondent solidairement des frais sous réserve d'une décision contraire de l'autorité. Il en va
-de même en cas de représentation commune (art. 11a) et de jonction des
+Si plusieurs parties ont procédé conjointement, elles répondent solidairement des frais sous réserve d'une décision contraire de l'autorité. Il en va de
+même en cas de représentation commune (art. 11a) et de jonction des
 causes (art. 11b). *
 2
 
 3
 
-32
-
 …*
 
-172.6
 Les débours comprennent notamment les honoraires des experts, les indemnités aux témoins et les autres dépenses nécessitées par l'instruction. *
 4
 
-Celui qui provoque des frais inutiles est tenu de les supporter dans
-chaque cas, même s'il obtient gain de cause. *
+Celui qui provoque des frais inutiles est tenu de les supporter dans chaque
+cas, même s'il obtient gain de cause. *
 5
 
 Si l'administration de preuves entraîne des frais relativement élevés, l'autorité peut subordonner l'admission des preuves à la condition que la partie
@@ -1732,11 +1739,11 @@ A titre exceptionnel, les frais peuvent être remis totalement ou partiellement.
 
 …*
 
-Les frais ne peuvent normalement être exigés des autorités fédérales,
-cantonales et communales lorsque, sans que leurs intérêts patrimoniaux
-soient en cause, elles ont agi dans l'exercice de leurs attributions officielles
-en qualité de partie dans une procédure administrative ou lorsqu'elles sont
-intervenues dans celle-ci à titre d'instance inférieure. *
+33
+
+172.6
+Les frais ne peuvent normalement être exigés des autorités fédérales, cantonales et communales lorsque, sans que leurs intérêts patrimoniaux soient
+en cause, elles ont agi dans l'exercice de leurs attributions officielles en qualité de partie dans une procédure administrative ou lorsqu'elles sont intervenues dans celle-ci à titre d'instance inférieure. *
 4
 
 Art. 90
@@ -1757,15 +1764,11 @@ gain de cause le remboursement des frais nécessaires qui lui ont été occasion
 1
 
 Le dispositif indique le montant des dépens alloués qui, lorsqu'il n'est pas
-équitable de les mettre à la charge de la partie déboutée, sont supportés
-par le fisc cantonal ou communal.
+équitable de les mettre à la charge de la partie déboutée, sont supportés par
+le fisc cantonal ou communal.
 2
 
-33
-
-172.6
-Aucune indemnité pour les frais de procédure n'est allouée, en règle générale, aux autorités et organismes chargés de tâches de droit public qui
-obtiennent gain de cause.
+Aucune indemnité pour les frais de procédure n'est allouée, en règle générale, aux autorités et organismes chargés de tâches de droit public qui obtiennent gain de cause.
 3
 
 Art. 92
@@ -1785,18 +1788,22 @@ Art. 94 *
 
 …
 
+34
+
+172.6
 7 Dispositions finales et transitoires
 Art. 95
 
 Abrogations
 
-Sont abrogées toutes les dispositions contraires à la présente loi, notam ment:
+Sont abrogées toutes les dispositions contraires à la présente loi, notamment:
 1
 
 a)
 b)
 
-la loi du sur l'organisation et les attributions du Tribunal du contentieux de l'administration 1er décembre 1877;
+la loi du sur l'organisation et les attributions du Tribunal du contentieux
+de l'administration 1er décembre 1877;
 l'arrêté concernant la procédure administrative par-devant le Conseil
 d'Etat et ses départements du 11 octobre 1966.
 
@@ -1807,27 +1814,22 @@ place des dispositions qu'elles abrogent et auxquelles la législation en vigueu
 Art. 96 *
 1
 
+Modification et adaptation des lois
+
 Sont notamment modifiées et adaptées les lois suivantes:
 
 a)
 b)
 
 c)
-
-34
-
-Modification et adaptation des lois
+d)
+e)
 
 loi d'organisation judiciaire du 13 mai 1960;
 loi sur l'organisation de la cour chargée de statuer sur les conflits de
 compétence entre le pouvoir administratif et le pouvoir judiciaire du 25
 mai 1877;
 loi fiscale du 10 avril 1976;
-
-172.6
-d)
-e)
-
 loi sur la profession d'avocat et l'assistance judiciaire et administrative
 du 29 janvier 1988;
 loi sur le régime communal du 13 novembre 1980.
@@ -1861,4799 +1863,3742 @@ La présente loi sera soumise à la votation populaire.
 172.6
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-06.10.1976
-
-Entrée en
-vigueur
-02.01.1978
-
+Adoption
+Entrée en vigueur Elément
+06.10.1976 02.01.1978
 Acte législatif
 
-13.11.1980
+Modification
+première version
 
-01.01.1981
+13.11.1980 01.01.1981
 
 Art. 10 al. 1, d)
 
-première
-version
 modifié
 
-13.11.1980
-
-01.01.1981
+13.11.1980 01.01.1981
 
 Art. 75 al. 1, a)
 
 abrogé
 
-13.11.1980
-
-01.01.1981
+13.11.1980 01.01.1981
 
 Art. 75 al. 1, d)
 
 modifié
 
-29.01.1988
-
-01.09.1989
+29.01.1988 01.09.1989
 
 Art. 93
 
 abrogé
 
-28.06.1989
-16.05.1991
-
-01.01.1991
-01.01.1993
+28.06.1989 01.01.1991
 
 Art. 83 al. 1, e)
-Art. 2 al. 1, c)
 
 abrogé
+
+16.05.1991 01.01.1993
+
+Art. 2 al. 1, c)
+
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 4 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 5 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 6 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 6 al. 1, a)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 6 al. 1, b)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 7 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 7 al. 3
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 9 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 10 al. 1, d)
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 10 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 10 al. 3
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 11 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 11 al. 3
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 11a
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 11b
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 12 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 16 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 16 al. 2
 
 abrogé
 
-16.05.1991
-
-01.01.1993
-
-Art. 18 al. 1
-
-modifié
-
-RO/AGS 1976 f 285 | d
-291, 1977 f 175 | d 138
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1989 f 12 | d
-11
-RO/AGS 1990 f 6 | d 6
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
 36
 
-172.6
-Décision
+Source publication
+RO/AGS 1976 f 285
+| d 291, 1977 f 175 |
+d 138
+RO/AGS 1980 f 23 |
+d 25
+RO/AGS 1980 f 23 |
+d 25
+RO/AGS 1980 f 23 |
+d 25
+RO/AGS 1989 f 12 |
+d 11
+RO/AGS 1990 f 6 | d
+6
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 
-Elément
+172.6
+Adoption
+Entrée en vigueur Elément
+16.05.1991 01.01.1993
+Art. 18 al. 1
 
 Modification
+modifié
 
-Source publication
-
-16.05.1991
-
-Entrée en
-vigueur
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 18 al. 1, a)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 18 al. 1, b)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 18 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 18a
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 19 al. 2
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 21 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 21 al. 1, a)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 21 al. 1, b)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 21 al. 1, c)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 21 al. 1, d)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 25 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 25 al. 2
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 28a
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 29 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 29 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 32 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 32 al. 1, a)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 32 al. 1, b)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 32 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 32 al. 3
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 33 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 33 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 33 al. 2, a)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 33 al. 2, b)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 33 al. 3
 
 abrogé
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34 al. 3
 
 modifié
 
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+Source publication
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 
 37
 
 172.6
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-16.05.1991
-
-Entrée en
-vigueur
-01.01.1993
-
+Adoption
+Entrée en vigueur Elément
+16.05.1991 01.01.1993
 Titre 3.1.1
 
+Modification
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Titre 3.1.1.1
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34a
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34b
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34c
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34d
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34e
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34f
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34g
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Titre 3.1.1.2
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34h
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34i
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34k
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 34l
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 36 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 36a
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 37 al. 2
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 38 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 38 al. 1, a)
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 38 al. 1, d)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 40 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 40 al. 3
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 41 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 43 al. 2
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 44 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 44 al. 1, a)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 44 al. 1, b)
 
 introduit
 
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
-38
-
-172.6
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-16.05.1991
-
-Entrée en
-vigueur
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 45
 
 abrogé
 
-16.05.1991
+38
 
-01.01.1993
+Source publication
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 
+172.6
+Adoption
+Entrée en vigueur Elément
+16.05.1991 01.01.1993
 Art. 46 al. 2
-
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 46 al. 3
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 47 al. 3
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 49 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 49 al. 2
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 51 al. 2
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 51 al. 4
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 51 al. 5
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 52
 
-abrogé
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 54 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 54 al. 2
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 56 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 56 al. 2
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 59 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 60 al. 2
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 60 al. 3
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 61a
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 62 al. 4
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Titre 4.7
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 64
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Titre 5
 
-révisé
-totalement
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Titre 5.1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 65
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 66
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 67
 
-révisé
-totalement
-révisé
-totalement
-abrogé
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 68
 
-abrogé
+16.05.1991 01.01.1993
 
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+Art. 69
+
+16.05.1991 01.01.1993
+
+Art. 70
+
+Modification
+modifié
+
+Source publication
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+révisé totalement RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+révisé totalement RO/AGS 1992 f 17 |
+d 17
+révisé totalement RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1992 f 17 |
+d 17
 
 39
 
 172.6
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-16.05.1991
-
-Entrée en
-vigueur
-01.01.1993
-
-Art. 69
-
-abrogé
-
-16.05.1991
-
-01.01.1993
-
-Art. 70
-
-abrogé
-
-16.05.1991
-
-01.01.1993
-
+Adoption
+Entrée en vigueur Elément
+16.05.1991 01.01.1993
 Art. 71
 
+Modification
 abrogé
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Titre 5.2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 72 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 73 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 73a
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 74 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 74 al. 1, a)
 
 abrogé
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 74 al. 1, b)
 
 abrogé
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 75 al. 1, a)
 
-16.05.1991
+remis en vigueur
 
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 75 al. 1, c)
 
-remis en
-vigueur
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 75 al. 1, f)
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 75 al. 1, g)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 76 al. 1, a)
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 76 al. 1, d)
 
 abrogé
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 76 al. 1, e)
 
 abrogé
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 76 al. 1, f)
 
 abrogé
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 76 al. 1, g)
 
 abrogé
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 76 al. 1, m)
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 79 al. 1
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 79 al. 2
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 79 al. 3
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 79 al. 4
 
 abrogé
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 79a
 
 introduit
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 80 al. 1, a)
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 80 al. 1, d)
 
 modifié
 
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
-40
-
-172.6
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-16.05.1991
-
-Entrée en
-vigueur
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 80 al. 1, e)
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 80 al. 1, f)
 
 modifié
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Titre 5.3
 
 modifié
 
-16.05.1991
+40
 
-01.01.1993
+Source publication
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 
+172.6
+Adoption
+Entrée en vigueur Elément
+16.05.1991 01.01.1993
 Art. 82 al. 1
-
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 83 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 83 al. 1, c)
 
-abrogé
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 83 al. 1, f)
 
-abrogé
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 83 al. 1, g)
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 83 al. 1, h)
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 84 al. 1, a)
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 84 al. 1, b)
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 85 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 85 al. 1, a)
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 85 al. 1, b)
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 87
 
-titre modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 87 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 88 al. 2
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 88 al. 4
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 88 al. 5
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 88 al. 6
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 89 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 89 al. 2
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 89 al. 3
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 89 al. 4
 
-introduit
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 90 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 91 al. 1
 
-modifié
-
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 Art. 92 al. 1
 
+16.05.1991 01.01.1993
+
+Art. 94 al. 3, b)
+
+16.05.1991 01.01.1993
+
+Art. 94 al. 3, c)
+
+16.05.1991 01.01.1993
+
+Art. 94 al. 3, d)
+
+16.05.1991 01.01.1993
+
+Art. 96
+
+Modification
 modifié
 
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+Source publication
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+titre modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+révisé totalement RO/AGS 1992 f 17 |
+d 17
 
 41
 
 172.6
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-16.05.1991
-
-Entrée en
-vigueur
-01.01.1993
-
-Art. 94 al. 3, b)
-
-modifié
-
-16.05.1991
-
-01.01.1993
-
-Art. 94 al. 3, c)
-
-modifié
-
-16.05.1991
-
-01.01.1993
-
-Art. 94 al. 3, d)
-
-modifié
-
-16.05.1991
-
-01.01.1993
-
-Art. 96
-
-16.05.1991
-
-01.01.1993
-
+Adoption
+Entrée en vigueur Elément
+16.05.1991 01.01.1993
 Art. 18 al. 1, c)
 
-révisé
-totalement
+Modification
 introduit
 
-09.02.1996
-
-01.12.1996
+09.02.1996 01.12.1996
 
 Art. 75 al. 1, f)
 
 modifié
 
-24.03.1998
-
-01.01.1999
+24.03.1998 01.01.1999
 
 Art. 28 al. 1
 
 modifié
 
-24.03.1998
-
-01.01.1999
+24.03.1998 01.01.1999
 
 Art. 79a al. 1, a)
 
 modifié
 
-24.03.1998
-
-01.01.1999
+24.03.1998 01.01.1999
 
 Art. 79a al. 1, c)
 
 modifié
 
-14.05.1998
-
-01.01.1999
+14.05.1998 01.01.1999
 
 Art. 88 al. 3
 
 abrogé
 
-14.05.1998
-
-01.01.1999
+14.05.1998 01.01.1999
 
 Art. 89 al. 3
 
 abrogé
 
-14.05.1998
-
-01.01.1999
+14.05.1998 01.01.1999
 
 Art. 92 al. 1
 
 modifié
 
-14.05.1998
-
-01.01.1999
+14.05.1998 01.01.1999
 
 Art. 94
 
 abrogé
 
-23.06.1998
-
-01.07.1998
+23.06.1998 01.07.1998
 
 Art. 75 al. 1, c)
 
 abrogé
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
 
 Art. 34h al. 2
 
 modifié
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
 
 Art. 34k al. 1
 
 modifié
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
 
 Art. 34l al. 1
 
 modifié
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
 
 Art. 34m
 
 introduit
 
-14.09.2006
-
-01.01.2007
+14.09.2006 01.01.2007
 
 Art. 34h
 
-14.09.2006
+révisé totalement
 
-01.01.2007
+14.09.2006 01.01.2007
 
 Art. 34i
 
-14.09.2006
+révisé totalement
 
-01.01.2007
+14.09.2006 01.01.2007
 
 Art. 34k
 
-14.09.2006
+révisé totalement
 
-01.01.2007
+14.09.2006 01.01.2007
 
 Art. 34l al. 1
 
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
 modifié
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 1 al. 2
 
 introduit
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 1 al. 3
 
 introduit
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 2 al. 1, c)
 
 modifié
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 65
 
-09.11.2006
+révisé totalement
 
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 66 al. 1, b)
 
-révisé
-totalement
 modifié
 
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 27 | d
-17
-RO/AGS 1996 f 98 | d
-101
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1998 f 165 | d
-178
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-
-42
-
-172.6
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-09.11.2006
-
-Entrée en
-vigueur
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 72 al. 1
 
 modifié
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 74 al. 1
 
 modifié
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 75 al. 1, a)
 
 modifié
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 75 al. 1, b)
 
 abrogé
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 75 al. 1, f)
 
 abrogé
 
-09.11.2006
+42
 
-01.07.2007
+Source publication
+RO/AGS 1992 f 27 |
+d 17
+RO/AGS 1996 f 98 |
+d 101
+RO/AGS 1998 f 85 |
+d 92
+RO/AGS 1998 f 85 |
+d 92
+RO/AGS 1998 f 85 |
+d 92
+RO/AGS 1998 f 149
+| d 161
+RO/AGS 1998 f 149
+| d 161
+RO/AGS 1998 f 149
+| d 161
+RO/AGS 1998 f 149
+| d 161
+RO/AGS 1998 f 165
+| d 178
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 38/2006,
+52/2006
+BO/Abl. 38/2006,
+52/2006
+BO/Abl. 38/2006,
+52/2006
+BO/Abl. 38/2006,
+52/2006
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
 
+172.6
+Adoption
+Entrée en vigueur Elément
+09.11.2006 01.07.2007
 Art. 75 al. 1, g)
-
-modifié
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 75 al. 1, h)
 
-introduit
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 76 al. 1, a)
 
-modifié
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 76 al. 1, b)
 
-abrogé
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 76 al. 1, c)
 
-abrogé
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 76 al. 1, h)
 
-modifié
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 76 al. 1, i)
 
-abrogé
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 76 al. 1, k)
 
-abrogé
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 76 al. 1, m)
 
-abrogé
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 77a
 
-introduit
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Titre 5.2.2
 
-introduit
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 81a
 
-introduit
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Titre 5.3.1
 
-introduit
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Titre 5.3.2
 
-introduit
-
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 Art. 87a
 
-introduit
-
-13.03.2008
-
-01.10.2008
+13.03.2008 01.10.2008
 
 Art. 51 al. 3
 
-modifié
-
-13.03.2008
-
-01.10.2008
+13.03.2008 01.10.2008
 
 Art. 51 al. 4
 
-modifié
-
-16.03.2008
-
-01.10.2008
+16.03.2008 01.10.2008
 
 Art. 51 al. 5
 
-modifié
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 15
 
-titre modifié
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 15 al. 2
 
-modifié
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 15 al. 2, a)
 
-introduit
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 15 al. 2, b)
 
-introduit
+11.02.2009 01.01.2011
 
+Art. 15 al. 2, c)
+
+11.02.2009 01.01.2011
+
+Art. 28
+
+Modification
+modifié
+
+Source publication
 BO/Abl. 48/2006,
 22/2007
+introduit
 BO/Abl. 48/2006,
 22/2007
+modifié
 BO/Abl. 48/2006,
 22/2007
+abrogé
 BO/Abl. 48/2006,
 22/2007
+abrogé
 BO/Abl. 48/2006,
 22/2007
+modifié
 BO/Abl. 48/2006,
 22/2007
+abrogé
 BO/Abl. 48/2006,
 22/2007
+abrogé
 BO/Abl. 48/2006,
 22/2007
+abrogé
 BO/Abl. 48/2006,
 22/2007
+introduit
 BO/Abl. 48/2006,
 22/2007
+introduit
 BO/Abl. 48/2006,
 22/2007
+introduit
 BO/Abl. 48/2006,
 22/2007
+introduit
 BO/Abl. 48/2006,
 22/2007
+introduit
 BO/Abl. 48/2006,
 22/2007
+introduit
 BO/Abl. 48/2006,
 22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
+modifié
 BO/Abl. 14/2008,
 35/2008
+modifié
 BO/Abl. 14/2008,
 35/2008
+modifié
 BO/Abl. 14/2008,
 35/2008
+titre modifié
 BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
+RO/AGS f 390 | d
+399
+modifié
 BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
+RO/AGS f 390 | d
+399
+introduit
 BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
+RO/AGS f 390 | d
+399
+introduit
 BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
+RO/AGS f 390 | d
+399
+introduit
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+révisé totalement BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
 
 43
 
 172.6
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-11.02.2009
-
-Entrée en
-vigueur
-01.01.2011
-
-Art. 15 al. 2, c)
-
-introduit
-
-11.02.2009
-
-01.01.2011
-
-Art. 28
-
-11.02.2009
-
-01.01.2011
-
+Adoption
+Entrée en vigueur Elément
+11.02.2009 01.01.2011
 Art. 34h al. 2, a)
-
-révisé
-totalement
-modifié
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34h al. 2, b)
 
-modifié
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34h al. 2, c)
 
-introduit
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34i
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34j
 
-révisé
-totalement
-introduit
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34k al. 3
 
-modifié
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34l al. 1
 
-modifié
-
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34m
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 34n
 
-révisé
-totalement
-introduit
-
-12.11.2015
-
-01.04.2016
+12.11.2015 01.04.2016
 
 Art. 25 al. 3
 
-introduit
-
-12.05.2016
-
-01.01.2018
+12.05.2016 01.01.2018
 
 Art. 34h al. 2, b)
 
-abrogé
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
 
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 49/2015,
-13/2016
-BO/Abl. 24/2016,
-40/2017
+Art. 2 al. 1, b)
+Art. 65
+Art. 65 al. 1bis
+Art. 65 al. 3
+Art. 65 al. 3bis
+Art. 66 al. 1
+Art. 66 al. 1, b)
+Art. 78 al. 1, b), 4.bis
+Titre 5.2.2
+Art. 81a al. 1
+Art. 81a al. 3
 
 44
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Modification
+modifié
+
+Source publication
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+modifié
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+introduit
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+révisé totalement BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+introduit
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+modifié
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+modifié
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+révisé totalement BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+introduit
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+introduit
+BO/Abl. 49/2015,
+13/2016
+abrogé
+BO/Abl. 24/2016,
+40/2017
+modifié
+RO/AGS 2022-102
+titre modifié
+RO/AGS 2022-102
+introduit
+RO/AGS 2022-102
+modifié
+RO/AGS 2022-102
+introduit
+RO/AGS 2022-102
+modifié
+RO/AGS 2022-102
+modifié
+RO/AGS 2022-102
+introduit
+RO/AGS 2022-102
+modifié
+RO/AGS 2022-102
+modifié
+RO/AGS 2022-102
+modifié
+RO/AGS 2022-102
 
 172.6
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
 
-06.10.1976
+Adoption
+Entrée en vigueur Modification
+06.10.1976 02.01.1978
+première version
 
-Entrée en
-vigueur
-02.01.1978
+Art. 1 al. 2
 
-Modification
-
-Source publication
-
-01.07.2007
-
-première
-version
-introduit
-
-01.07.2007
+09.11.2006 01.07.2007
 
 introduit
 
-16.05.1991
+Art. 1 al. 3
 
-01.01.1993
+09.11.2006 01.07.2007
 
+introduit
+
+Art. 2 al. 1, b)
+Art. 2 al. 1, c)
+
+11.03.2022 01.01.2024
+16.05.1991 01.01.1993
+
+modifié
 modifié
 
 Art. 2 al. 1, c)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 modifié
 
 Art. 4 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 5 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 6 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 6 al. 1, a)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 6 al. 1, b)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 7 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 7 al. 3
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 9 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 10 al. 1, d)
 
-13.11.1980
-
-01.01.1981
+13.11.1980 01.01.1981
 
 modifié
 
 Art. 10 al. 1, d)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 10 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 10 al. 3
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 11 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 11 al. 3
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 11a
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 11b
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 12 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 15
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 titre modifié
 
-Art. 15 al. 2
-
-11.02.2009
-
-01.01.2011
-
-modifié
-
-Art. 15 al. 2, a)
-
-11.02.2009
-
-01.01.2011
-
-introduit
-
-RO/AGS 1976 f 285 | d
-291, 1977 f 175 | d 138
+Source publication
+RO/AGS 1976 f 285
+| d 291, 1977 f 175 |
+d 138
 BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
 22/2007
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 2022-102
+RO/AGS 1992 f 17 |
+d 17
 BO/Abl. 48/2006,
 22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1980 f 23 |
+d 25
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-
-Art. 1 al. 2
-
-09.11.2006
-
-Art. 1 al. 3
-
-09.11.2006
-
-Art. 2 al. 1, c)
+RO/AGS f 390 | d
+399
 
 45
 
 172.6
 Elément
+Art. 15 al. 2
 
-Décision
+Adoption
+Entrée en vigueur Modification
+11.02.2009 01.01.2011
+modifié
 
-Modification
+Art. 15 al. 2, a)
 
-Source publication
-
-11.02.2009
-
-Entrée en
-vigueur
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 15 al. 2, b)
+
+11.02.2009 01.01.2011
+
 Art. 15 al. 2, c)
 
-introduit
-
-11.02.2009
-
-01.01.2011
-
-introduit
+11.02.2009 01.01.2011
 
 Art. 16 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 16 al. 2
 
-16.05.1991
-
-01.01.1993
-
-abrogé
+16.05.1991 01.01.1993
 
 Art. 18 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 18 al. 1, a)
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 18 al. 1, b)
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 18 al. 1, c)
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 18 al. 2
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 18a
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 19 al. 2
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 21 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 21 al. 1, a)
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 21 al. 1, b)
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 21 al. 1, c)
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 21 al. 1, d)
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 25 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 25 al. 2
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 25 al. 3
 
-12.11.2015
-
-01.04.2016
-
-introduit
+12.11.2015 01.04.2016
 
 Art. 28
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 Art. 28 al. 1
 
-24.03.1998
-
-01.01.1999
-
-révisé
-totalement
-modifié
+24.03.1998 01.01.1999
 
 Art. 28a
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 29 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 29 al. 2
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 32 al. 1
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 32 al. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-introduit
-
-Art. 32 al. 1, b)
-
-16.05.1991
-
-01.01.1993
-
-introduit
-
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 27 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 49/2015,
-13/2016
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+16.05.1991 01.01.1993
 
 46
 
+Source publication
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+introduit
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+introduit
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+introduit
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+modifié
+RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 27 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+BO/Abl. 49/2015,
+13/2016
+révisé totalement BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+modifié
+RO/AGS 1998 f 85 |
+d 92
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+
 172.6
 Elément
+Art. 29 al. 2
 
-Décision
-
-Modification
+Adoption
+Entrée en vigueur Modification
+16.05.1991 01.01.1993
+modifié
 
 Source publication
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+révisé totalement BO/Abl. 38/2006,
+52/2006
+modifié
+BO/Abl. 28/2000,
+51/2000
+modifié
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
 
-16.05.1991
+Art. 32 al. 1
 
-Entrée en
-vigueur
-01.01.1993
+16.05.1991 01.01.1993
+
+Art. 32 al. 1, a)
+
+16.05.1991 01.01.1993
+
+Art. 32 al. 1, b)
+
+16.05.1991 01.01.1993
 
 Art. 32 al. 2
+
+16.05.1991 01.01.1993
+
 Art. 32 al. 3
 
-modifié
-
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 33 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 33 al. 2
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 33 al. 2, a)
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 33 al. 2, b)
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 33 al. 3
 
-16.05.1991
-
-01.01.1993
-
-abrogé
+16.05.1991 01.01.1993
 
 Art. 34 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 34 al. 3
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Titre 3.1.1
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Titre 3.1.1.1
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 34a
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 34b
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 34c
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 34d
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 34e
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 34f
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 34g
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Titre 3.1.1.2
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 34h
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 34h
 
-14.09.2006
-
-01.01.2007
+14.09.2006 01.01.2007
 
 Art. 34h al. 2
 
-27.06.2000
-
-01.01.2001
-
-révisé
-totalement
-modifié
+27.06.2000 01.01.2001
 
 Art. 34h al. 2, a)
 
-11.02.2009
-
-01.01.2011
-
-modifié
-
-Art. 34h al. 2, b)
-
-11.02.2009
-
-01.01.2011
-
-modifié
-
-Art. 34h al. 2, b)
-
-12.05.2016
-
-01.01.2018
-
-abrogé
-
-Art. 34h al. 2, c)
-
-11.02.2009
-
-01.01.2011
-
-introduit
-
-Art. 34i
-
-16.05.1991
-
-01.01.1993
-
-introduit
-
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 24/2016,
-40/2017
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
+11.02.2009 01.01.2011
 
 47
 
 172.6
 Elément
+Art. 34h al. 2, b)
 
-Décision
+Adoption
+Entrée en vigueur Modification
+11.02.2009 01.01.2011
+modifié
 
-Art. 34i
+Art. 34h al. 2, b)
 
-14.09.2006
+12.05.2016 01.01.2018
 
-Entrée en
-vigueur
-01.01.2007
+abrogé
 
-Modification
+Art. 34h al. 2, c)
 
-Source publication
+11.02.2009 01.01.2011
 
-Art. 34i
-
-11.02.2009
-
-01.01.2011
-01.01.2011
-
-révisé
-totalement
-révisé
-totalement
 introduit
 
-16.05.1991
+Art. 34i
 
-01.01.1993
+16.05.1991 01.01.1993
+
+introduit
+
+Art. 34i
+
+14.09.2006 01.01.2007
+
+révisé totalement
+
+Art. 34i
+
+11.02.2009 01.01.2011
+
+révisé totalement
+
+Art. 34j
+
+11.02.2009 01.01.2011
 
 introduit
 
 Art. 34k
 
-14.09.2006
+16.05.1991 01.01.1993
 
-01.01.2007
+introduit
+
+Art. 34k
+
+14.09.2006 01.01.2007
+
+révisé totalement
 
 Art. 34k al. 1
 
-27.06.2000
+27.06.2000 01.01.2001
 
-01.01.2001
-
-révisé
-totalement
 modifié
 
 Art. 34k al. 3
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 modifié
 
 Art. 34l
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 34l al. 1
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
 
 modifié
 
 Art. 34l al. 1
 
-14.09.2006
-
-01.01.2007
+14.09.2006 01.01.2007
 
 modifié
 
 Art. 34l al. 1
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 modifié
 
 Art. 34m
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
 
 introduit
 
 Art. 34m
 
-11.02.2009
+11.02.2009 01.01.2011
 
-01.01.2011
+révisé totalement
 
 Art. 34n
 
-11.02.2009
+11.02.2009 01.01.2011
 
-01.01.2011
-
-révisé
-totalement
 introduit
 
 Art. 36 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 36a
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 37 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 38 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 38 al. 1, a)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 38 al. 1, d)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
+48
+
+Source publication
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+RO/AGS 1992 f 17 |
+d 17
+BO/Abl. 38/2006,
+52/2006
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+RO/AGS 1992 f 17 |
+d 17
+BO/Abl. 38/2006,
+52/2006
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+RO/AGS 1992 f 17 |
+d 17
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 38/2006,
+52/2006
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+BO/Abl. 13/2009;
+RO/AGS f 390 | d
+399
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+
+172.6
+Elément
 Art. 40 al. 2
 
-16.05.1991
-
-01.01.1993
-
+Adoption
+Entrée en vigueur Modification
+16.05.1991 01.01.1993
 modifié
 
 Art. 40 al. 3
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 41 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 43 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 44 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 44 al. 1, a)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 44 al. 1, b)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-BO/Abl. 13/2009;
-RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
-Art. 34j
-
-11.02.2009
-
-Art. 34k
-
-48
-
-172.6
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-16.05.1991
-
-Entrée en
-vigueur
-01.01.1993
-
 Art. 45
-Art. 46 al. 2
+
+16.05.1991 01.01.1993
 
 abrogé
 
-16.05.1991
+Art. 46 al. 2
 
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 46 al. 3
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 47 al. 3
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 49 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 49 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 51 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 51 al. 3
 
-13.03.2008
-
-01.10.2008
+13.03.2008 01.10.2008
 
 modifié
 
 Art. 51 al. 4
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 51 al. 4
 
-13.03.2008
-
-01.10.2008
+13.03.2008 01.10.2008
 
 modifié
 
 Art. 51 al. 5
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 51 al. 5
 
-16.03.2008
-
-01.10.2008
+16.03.2008 01.10.2008
 
 modifié
 
 Art. 52
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 54 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 54 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 56 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 56 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 59 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 60 al. 2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 60 al. 3
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 61a
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
-Art. 62 al. 4
-
-16.05.1991
-
-01.01.1993
-
-introduit
-
-Titre 4.7
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 64
-
-16.05.1991
-
-01.01.1993
-
-Titre 5
-
-16.05.1991
-
-01.01.1993
-
-révisé
-totalement
-modifié
-
-Titre 5.1
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 65
-
-16.05.1991
-
-01.01.1993
-
-révisé
-totalement
-
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+Source publication
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 BO/Abl. 14/2008,
 35/2008
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 |
+d 17
 BO/Abl. 14/2008,
 35/2008
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 |
+d 17
 BO/Abl. 14/2008,
 35/2008
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 
 49
 
 172.6
 Elément
+Art. 62 al. 4
 
-Décision
+Adoption
+Entrée en vigueur Modification
+16.05.1991 01.01.1993
+introduit
+
+Titre 4.7
+
+16.05.1991 01.01.1993
+
+modifié
+
+Art. 64
+
+16.05.1991 01.01.1993
+
+révisé totalement
+
+Titre 5
+
+16.05.1991 01.01.1993
+
+modifié
+
+Titre 5.1
+
+16.05.1991 01.01.1993
+
+modifié
 
 Art. 65
 
-09.11.2006
+16.05.1991 01.01.1993
 
-Entrée en
-vigueur
-01.07.2007
+révisé totalement
 
-Modification
+Art. 65
 
-Source publication
+09.11.2006 01.07.2007
 
+révisé totalement
+
+Art. 65
+Art. 65 al. 1bis
+Art. 65 al. 3
+Art. 65 al. 3bis
 Art. 66
 
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
 16.05.1991
 
-01.01.1993
-01.07.2007
+titre modifié
+introduit
+modifié
+introduit
+révisé totalement
 
-révisé
-totalement
-révisé
-totalement
+Art. 66 al. 1
+Art. 66 al. 1, b)
+
+11.03.2022 01.01.2024
+09.11.2006 01.07.2007
+
+modifié
 modifié
 
-16.05.1991
+Art. 66 al. 1, b)
+Art. 67
 
-01.01.1993
+11.03.2022 01.01.2024
+16.05.1991 01.01.1993
 
+modifié
 abrogé
 
 Art. 68
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 69
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 70
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 71
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Titre 5.2
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 72 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 72 al. 1
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 modifié
 
 Art. 73 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 73a
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 74 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 74 al. 1
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 modifié
 
 Art. 74 al. 1, a)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 74 al. 1, b)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 75 al. 1, a)
 
-13.11.1980
-
-01.01.1981
+13.11.1980 01.01.1981
 
 abrogé
 
 Art. 75 al. 1, a)
 
-16.05.1991
+16.05.1991 01.01.1993
 
+remis en vigueur
+
+50
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.1993
 
+Source publication
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+BO/Abl. 48/2006,
+22/2007
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 2022-102
+BO/Abl. 48/2006,
+22/2007
+RO/AGS 2022-102
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+BO/Abl. 48/2006,
+22/2007
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+BO/Abl. 48/2006,
+22/2007
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1980 f 23 |
+d 25
+RO/AGS 1992 f 17 |
+d 17
+
+172.6
+Elément
 Art. 75 al. 1, a)
 
-09.11.2006
-
-01.07.2007
-
-remis en
-vigueur
+Adoption
+Entrée en vigueur Modification
+09.11.2006 01.07.2007
 modifié
 
 Art. 75 al. 1, b)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 abrogé
 
 Art. 75 al. 1, c)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 75 al. 1, c)
 
-23.06.1998
-
-01.07.1998
+23.06.1998 01.07.1998
 
 abrogé
 
 Art. 75 al. 1, d)
 
-13.11.1980
-
-01.01.1981
+13.11.1980 01.01.1981
 
 modifié
 
 Art. 75 al. 1, f)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 75 al. 1, f)
 
-09.02.1996
-
-01.12.1996
+09.02.1996 01.12.1996
 
 modifié
 
 Art. 75 al. 1, f)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 abrogé
 
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 165 | d
-178
-RO/AGS 1980 f 23 | d
-25
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1996 f 98 | d
-101
-BO/Abl. 48/2006,
-22/2007
-
-Art. 66 al. 1, b)
-
-09.11.2006
-
-Art. 67
-
-50
-
-172.6
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-16.05.1991
-
-Entrée en
-vigueur
-01.01.1993
-
 Art. 75 al. 1, g)
-Art. 75 al. 1, g)
+
+16.05.1991 01.01.1993
 
 introduit
 
-09.11.2006
+Art. 75 al. 1, g)
 
-01.07.2007
+09.11.2006 01.07.2007
 
 modifié
 
 Art. 75 al. 1, h)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 introduit
 
 Art. 76 al. 1, a)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 76 al. 1, a)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 modifié
 
 Art. 76 al. 1, b)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 abrogé
 
 Art. 76 al. 1, c)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 abrogé
 
 Art. 76 al. 1, d)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 76 al. 1, e)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 76 al. 1, f)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 76 al. 1, g)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 76 al. 1, h)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 modifié
 
 Art. 76 al. 1, i)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 abrogé
 
 Art. 76 al. 1, k)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 abrogé
 
 Art. 76 al. 1, m)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 76 al. 1, m)
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 abrogé
 
 Art. 77a
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 introduit
 
+Art. 78 al. 1, b), 4.bis 11.03.2022 01.01.2024
 Art. 79 al. 1
+16.05.1991 01.01.1993
 
-16.05.1991
-
-01.01.1993
-
+introduit
 modifié
 
 Art. 79 al. 2
 
-16.05.1991
-
-01.01.1993
-
 modifié
 
-Art. 79 al. 3
+16.05.1991 01.01.1993
 
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 79 al. 4
-
-16.05.1991
-
-01.01.1993
-
-abrogé
-
-Art. 79a
-
-16.05.1991
-
-01.01.1993
-
-introduit
-
-Art. 79a al. 1, a)
-
-24.03.1998
-
-01.01.1999
-
-modifié
-
-Art. 79a al. 1, c)
-
-24.03.1998
-
-01.01.1999
-
-modifié
-
-Art. 80 al. 1, a)
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 80 al. 1, d)
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 80 al. 1, e)
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-RO/AGS 1992 f 17 | d
-17
+Source publication
 BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
 22/2007
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1998 f 165
+| d 178
+RO/AGS 1980 f 23 |
+d 25
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1996 f 98 |
+d 101
+BO/Abl. 48/2006,
+22/2007
+RO/AGS 1992 f 17 |
+d 17
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+RO/AGS 1992 f 17 |
+d 17
 BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
 22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
 22/2007
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 1992 f 17 |
+d 17
 BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
 22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1998 f 85 | d
-92
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+RO/AGS 2022-102
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 
 51
 
 172.6
 Elément
+Art. 79 al. 3
 
-Décision
+Adoption
+Entrée en vigueur Modification
+16.05.1991 01.01.1993
+modifié
 
-Modification
+Art. 79 al. 4
 
-Source publication
+16.05.1991 01.01.1993
 
-16.05.1991
+abrogé
 
-Entrée en
-vigueur
-01.01.1993
+Art. 79a
 
-Art. 80 al. 1, f)
-Titre 5.2.2
+16.05.1991 01.01.1993
+
+introduit
+
+Art. 79a al. 1, a)
+
+24.03.1998 01.01.1999
 
 modifié
 
-09.11.2006
+Art. 79a al. 1, c)
 
-01.07.2007
+24.03.1998 01.01.1999
+
+modifié
+
+Art. 80 al. 1, a)
+
+16.05.1991 01.01.1993
+
+modifié
+
+Art. 80 al. 1, d)
+
+16.05.1991 01.01.1993
+
+modifié
+
+Art. 80 al. 1, e)
+
+16.05.1991 01.01.1993
+
+modifié
+
+Art. 80 al. 1, f)
+
+16.05.1991 01.01.1993
+
+modifié
+
+Titre 5.2.2
+
+09.11.2006 01.07.2007
 
 introduit
 
+Titre 5.2.2
 Art. 81a
 
-09.11.2006
+11.03.2022 01.01.2024
+09.11.2006 01.07.2007
 
-01.07.2007
-
+modifié
 introduit
 
+Art. 81a al. 1
+Art. 81a al. 3
 Titre 5.3
 
-16.05.1991
+11.03.2022 01.01.2024
+11.03.2022 01.01.2024
+16.05.1991 01.01.1993
 
-01.01.1993
-
+modifié
+modifié
 modifié
 
 Titre 5.3.1
 
-09.11.2006
-
-01.07.2007
+09.11.2006 01.07.2007
 
 introduit
 
 Art. 82 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 83 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 83 al. 1, c)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 abrogé
 
 Art. 83 al. 1, e)
-Art. 83 al. 1, f)
 
-28.06.1989
-16.05.1991
-
-01.01.1991
-01.01.1993
+28.06.1989 01.01.1991
 
 abrogé
+
+Art. 83 al. 1, f)
+
+16.05.1991 01.01.1993
+
 abrogé
 
 Art. 83 al. 1, g)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 83 al. 1, h)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 84 al. 1, a)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 84 al. 1, b)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 85 al. 1
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 modifié
 
 Art. 85 al. 1, a)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 85 al. 1, b)
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 introduit
 
 Art. 87
 
-16.05.1991
-
-01.01.1993
+16.05.1991 01.01.1993
 
 titre modifié
 
-Art. 87 al. 1
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Titre 5.3.2
-
-09.11.2006
-
-01.07.2007
-
-introduit
-
-Art. 87a
-
-09.11.2006
-
-01.07.2007
-
-introduit
-
-Art. 88 al. 2
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 88 al. 3
-
-14.05.1998
-
-01.01.1999
-
-abrogé
-
-Art. 88 al. 4
-
-16.05.1991
-
-01.01.1993
-
-introduit
-
-Art. 88 al. 5
-
-16.05.1991
-
-01.01.1993
-
-introduit
-
-Art. 88 al. 6
-
-16.05.1991
-
-01.01.1993
-
-introduit
-
-Art. 89 al. 1
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-Art. 89 al. 2
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1990 f 6 | d 6
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-
 52
+
+Source publication
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1998 f 85 |
+d 92
+RO/AGS 1998 f 85 |
+d 92
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+BO/Abl. 48/2006,
+22/2007
+RO/AGS 2022-102
+BO/Abl. 48/2006,
+22/2007
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 1992 f 17 |
+d 17
+BO/Abl. 48/2006,
+22/2007
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1990 f 6 | d
+6
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
+RO/AGS 1992 f 17 |
+d 17
 
 172.6
 Elément
+Art. 87 al. 1
 
-Décision
-
-Modification
-
-Source publication
-
-16.05.1991
-
-Entrée en
-vigueur
-01.01.1993
-
-Art. 89 al. 3
-Art. 89 al. 3
-
+Adoption
+Entrée en vigueur Modification
+16.05.1991 01.01.1993
 modifié
 
-14.05.1998
-
-01.01.1999
-
+Source publication
+RO/AGS 1992 f 17 |
+d 17
+introduit
+BO/Abl. 48/2006,
+22/2007
+introduit
+BO/Abl. 48/2006,
+22/2007
+modifié
+RO/AGS 1992 f 17 |
+d 17
 abrogé
+RO/AGS 1998 f 149
+| d 161
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+abrogé
+RO/AGS 1998 f 149
+| d 161
+introduit
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1998 f 149
+| d 161
+abrogé
+RO/AGS 1989 f 12 |
+d 11
+abrogé
+RO/AGS 1998 f 149
+| d 161
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+modifié
+RO/AGS 1992 f 17 |
+d 17
+révisé totalement RO/AGS 1992 f 17 |
+d 17
+
+Titre 5.3.2
+
+09.11.2006 01.07.2007
+
+Art. 87a
+
+09.11.2006 01.07.2007
+
+Art. 88 al. 2
+
+16.05.1991 01.01.1993
+
+Art. 88 al. 3
+
+14.05.1998 01.01.1999
+
+Art. 88 al. 4
+
+16.05.1991 01.01.1993
+
+Art. 88 al. 5
+
+16.05.1991 01.01.1993
+
+Art. 88 al. 6
+
+16.05.1991 01.01.1993
+
+Art. 89 al. 1
+
+16.05.1991 01.01.1993
+
+Art. 89 al. 2
+
+16.05.1991 01.01.1993
+
+Art. 89 al. 3
+
+16.05.1991 01.01.1993
+
+Art. 89 al. 3
+
+14.05.1998 01.01.1999
 
 Art. 89 al. 4
 
-16.05.1991
-
-01.01.1993
-
-introduit
+16.05.1991 01.01.1993
 
 Art. 90 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 91 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 92 al. 1
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 92 al. 1
 
-14.05.1998
-
-01.01.1999
-
-modifié
+14.05.1998 01.01.1999
 
 Art. 93
 
-29.01.1988
-
-01.09.1989
-
-abrogé
+29.01.1988 01.09.1989
 
 Art. 94
 
-14.05.1998
-
-01.01.1999
-
-abrogé
+14.05.1998 01.01.1999
 
 Art. 94 al. 3, b)
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 94 al. 3, c)
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 94 al. 3, d)
 
-16.05.1991
-
-01.01.1993
-
-modifié
+16.05.1991 01.01.1993
 
 Art. 96
 
-16.05.1991
-
-01.01.1993
-
-révisé
-totalement
-
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1989 f 12 | d
-11
-RO/AGS 1998 f 149 | d
-161
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
-RO/AGS 1992 f 17 | d
-17
+16.05.1991 01.01.1993
 
 53
