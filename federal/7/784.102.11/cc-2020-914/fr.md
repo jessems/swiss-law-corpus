@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordonnance de l'OFCOM du 18 novembre 2020 sur l'utilisation du spectre des fréquences de radiocommunication (OOUS)"
 short: "OOUS"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20230101-fr-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM <br>sur l’utilisation du spectre des fréquences <br>d
 
 (OOUS)
 
-du 18 novembre 2020 (État le 1<sup>er</sup> janvier 2023)
+du 18 novembre 2020 (État le 1<sup>er</sup> janvier 2024)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -140,9 +140,9 @@ Annexe 1
 
 (art. 1, al. 1)
 
-# Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité[^6]
+# Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité<sup>[^6]</sup>
 
-Version 5 du 8 novembre 2022
+Version 6 du 6 novembre 2023
 
 Annexe 2
 
@@ -273,5 +273,5 @@ Annexe 5
 [^3]: RS 784.10
 [^4]: RS 784.104
 [^5]: [RO 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^6]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante : https://fedlex.data.admin.ch/eli/oc/2022/671 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Des tirés à part peuvent être obtenus contre paiement auprès de l’OFCL, Vente des publications fédérales, 3003 Berne (www.publicationsfederales.admin.ch).
+[^6]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/666 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Des tirés à part peuvent être obtenus contre paiement auprès de l’OFCL, Vente des publications fédérales, 3003 Berne (www.publicationsfederales.admin.ch).
 [^7]: Le texte des prescriptions d’examen peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet www.ofcom.admin.ch > Fréquences et antennes > Examens de radiocommunication.
