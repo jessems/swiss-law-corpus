@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211413/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
@@ -14,8 +14,9 @@ Kanton Appenzell Innerrhoden
 640.011
 
 Standeskommissionsbeschluss zum
-Steuergesetz und zur Steuerverordnung
-vom 5. Dezember 2000 (Stand 1. Januar 2022)
+Steuergesetz und zur Steuerverordnung *
+(StKB Steuern)
+vom 5. Dezember 2000 (Stand 1. Januar 2024)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf verschiedene Bestimmungen des Steuergesetzes (StG) vom
 25. April 1999 und der dazugehörenden Steuerverordnung (StV) vom
@@ -157,8 +158,7 @@ Die Ansätze nach Abs. 3 und 4 gelten auch für die Benutzung eines Autos
 oder Motorrads für den Weg zur nächsten Haltestelle eines öffentlichen Verkehrsmittels. *
 5
 
-Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die
-Höhe des vollen Abzugs für die auswärtige Verpflegung beschränkt. *
+Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die Hö he des vollen Abzugs für die auswärtige Verpflegung beschränkt. *
 6
 
 2
@@ -267,7 +267,9 @@ Pauschalansätzen abgezogen.
 
 Nebenamtliche Behördenmitglieder von Kanton, Bezirk und Gemeinden
 können pro Jahr für allgemeine und besondere Aufwendungen pauschal
-20% des entsprechenden Nettoeinkommens (Entschädigungen, Sitzungsgelder etc.) abziehen. Der Abzug beträgt höchstens Fr. 10'000.--.
+20% des entsprechenden Nettoeinkommens (Funktionsentschädigungen
+etc., ohne Sitzungsgelder) abziehen. Der Abzug beträgt höchstens
+Fr. 10'000.--. *
 2
 
 Der Pauschalabzug gemäss Abs. 1 und 2 ist ausgeschlossen, wenn die
@@ -460,9 +462,9 @@ Für Grundstücke, die dem bäuerlichen Bodenrecht unterstellt sind und alle
 übrigen Grundstücke gilt die amtliche Verkehrswertschätzung unverändert.
 2
 
-Der für die jeweilige Steuerperiode anwendbare Steuerwert wird den Liegenschaftseigentümern mittels Liegenschaftsblatt jährlich im Rahmen des
-Steuererklärungsversands mitgeteilt. *
 3
+
+…*
 
 Art. 13 *
 
@@ -763,12 +765,101 @@ die Erbschaftsämter: die Verfügungen von Todes wegen;
 Gerichte und alle Amtsstellen von Staat und Bezirken: Tatsachen, die
 Anlass für die Einleitung eines Nachsteuerverfahrens sein können.
 
+Art. 21bis * Elektronische Steuerdeklarationslösung (Art. 123ter StG)
+Die elektronische Eingabe von Steuererklärungen muss mit einer von der
+Steuerverwaltung zur Verfügung gestellten Steuerdeklarationslösung vorgenommen werden. *
+1
+
 13
 
 640.011
-Art. 22
 
 Kanton Appenzell Innerrhoden
+
+Das Finanzdepartement kann die Verwendung anderer elektronischer Lösungen bewilligen. Es kann für deren Einsatz Auflagen anordnen und das
+Erforderliche festlegen.
+2
+
+Steuerpflichtige, die im Kanton nur aufgrund wirtschaftlicher Zugehörigkeit
+steuerpflichtig sind, können eine Kopie der Steuererklärung des Wohnsitzkantons über die zugelassene Steuerdeklarationslösung einreichen.
+3
+
+Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der
+Schweiz können zur Erfüllung ihrer Deklarationspflicht die Steuererklärung
+des Kantons mit dem grössten Teil der steuerbaren Werte elektronisch einlesen, sofern dies technisch möglich ist.
+4
+
+Art. 21ter * Authentifizierung
+Die persönliche Mitteilung zur Einreichung der elektronischen Steuererklärung enthält den persönlichen Zugangscode für die elektronische Einreichung.
+1
+
+Für die Nutzung der Steuerdeklarationslösung ist eine Authentifizierung mit
+dem persönlichen Zugangscode erforderlich. Es können weitere Authentifizierungsmerkmale verlangt werden (Multifaktor-Authentifizierung). *
+2
+
+Die Zugangsdaten dürfen für die Bearbeitung und Einreichung der Steuererklärung an damit beauftragte Personen weitergegeben werden, müssen
+aber ansonsten vertraulich behandelt und sicher aufbewahrt werden. *
+3
+
+Art. 21quater *
+
+Einreichefrist
+
+Die Steuererklärung muss samt Beilagen in der von der kantonalen Steuerverwaltung vorgegebenen Frist elektronisch eingereicht werden.
+1
+
+2
+
+Sie gilt mit dem Erhalt der Übermittlungsquittung als eingereicht.
+
+Die Bestimmungen über die verspätete Einreichung und die Fristerstreckung für die in Papierform eingereichte Steuererklärung gelten auch für die
+elektronisch eingereichte Steuererklärung.
+3
+
+Art. 21quinquies * Übermittlung und Übermittlungsquittung
+Nach erfolgreicher Übermittlung der Steuererklärung erhalten die Steuerpflichtigen auf elektronischem Weg umgehend eine Meldung über den Eingang und eine Übermittlungsquittung. Die Meldung und die Quittung sind zu
+kontrollieren. *
+1
+
+14
+
+Kanton Appenzell Innerrhoden
+
+640.011
+
+Ist die Übermittlung fehlgeschlagen und danach die Einreichungsfrist abgelaufen, gilt die Frist auch dann noch als gewahrt, wenn die Steuererklärung
+innert zehn Arbeitstagen nach dem fristgerechten Übermittlungsversuch mit
+dem amtlichen Steuererklärungsformular physisch nachgereicht wird. Der
+Ausdruck aus der webbasierten Steuerdeklarationslösung gilt nicht als amtliches Steuererklärungsformular. *
+2
+
+Art. 21sexies *
+
+Korrektur der Steuererklärung
+
+Nach der erfolgreichen Übermittlung haben die Steuerpflichtigen 72 Stunden Zeit, um ihre Steuererklärung elektronisch zu korrigieren und erneut zu
+übermitteln. Als Einreichungszeitpunkt gilt der Zeitpunkt der Erstübermittlung. *
+1
+
+Nach Ablauf der 72 Stunden sind allfällige Änderungen an der elektronisch
+eingereichten Steuererklärung nur noch mittels schriftlicher Meldung an die
+kantonale Steuerverwaltung möglich. *
+2
+
+Art. 21septies *
+
+Datenhaltung und Verschlüsselung (Art. 123quater StG)
+
+Die von den Steuerpflichtigen übermittelten Daten werden während 72
+Stunden nach der ersten elektronischen Übermittlung (Korrekturfrist) verschlüsselt gespeichert.
+1
+
+Nach Ablauf dieser Frist werden die Daten verschlüsselt an den Kanton zur
+Weiterverarbeitung zugestellt.
+2
+
+Art. 22
+
 Rückerstattung des Kirchensteueranteils (Art. 148 Abs. 3 StG)
 
 Gehört der Steuerpflichtige keiner staatlich anerkannten Kirchgemeinde an,
@@ -785,8 +876,12 @@ Nachsteuerzins (Art. 153 StG)
 Auf der Nachsteuer werden ab Fälligkeitstermin (Art. 53 StV) der nicht erhobenen Steuern Verzugszinsen geschuldet. *
 1
 
+15
+
+640.011
 Art. 24
 
+Kanton Appenzell Innerrhoden
 Inventarpflicht (Art. 156 StG)
 
 Die Inventarbehörde entscheidet nach dem Tod eines Steuerpflichtigen
@@ -823,12 +918,7 @@ stehenden minderjährigen Kinder nach Bestand und Wert am Todestag aufgenommen.
 Tatsachen, die für die Veranlagung von Bedeutung sind, werden festgestellt und im Inventar vorgemerkt.
 2
 
-14
-
-Kanton Appenzell Innerrhoden
 Art. 26
-
-640.011
 
 Inventarverfahren
 a) Sicherung der Inventaraufnahme
@@ -849,12 +939,19 @@ und die Willensvollstrecker sind verpflichtet:
 1
 
 a)
-b)
-c)
+
+16
 
 über alle Verhältnisse, die für die Feststellung der Steuerfaktoren des
 Erblassers von Bedeutung sein können, wahrheitsgemäss Auskunft
 zu erteilen;
+
+Kanton Appenzell Innerrhoden
+b)
+c)
+
+640.011
+
 alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über den
 Nachlass Aufschluss verschaffen können, vorzuweisen;
 alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser zur
@@ -883,12 +980,6 @@ oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind
 schriftlich alle damit zusammenhängenden Auskünfte zu erteilen.
 1
 
-15
-
-640.011
-
-Kanton Appenzell Innerrhoden
-
 Stehen der Erfüllung dieser Auskunftspflicht wichtige Gründe entgegen,
 kann der Dritte die verlangten Angaben direkt der Inventarbehörde machen.
 2
@@ -911,13 +1002,21 @@ Die von dieser erstellten Inventare sind der Steuerverwaltung umgehend zur
 Kontrolle zuzustellen. *
 2
 
+17
+
+640.011
 Art. 30
 
+Kanton Appenzell Innerrhoden
 Zinsen und Bezugsuntergrenze (Art. 160 StG)
 
-Die Standeskommission setzt periodisch die Sätze für den Ausgleichs- und
-den Verzugszins aufgrund der Marktverhältnisse durch besonderen Beschluss fest.
+Der Ausgleichszins zugunsten und zulasten der Steuerpflichtigen beträgt
+1,0 Prozent. *
 1
+
+Der Verzugszins sowie der Vergütungszins betragen 4,5 Prozent. Dies
+gilt auch für die im Sinne von Art. 161 StG gestundeten Forderungen. *
+1bis
 
 Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung sowie Verzugszinsen werden nicht bezogen bzw. nicht vergütet,
 wenn sie pro betroffene Steuerperiode nicht mehr als Fr. 40.-- betragen.
@@ -936,8 +1035,6 @@ e)
 f)
 g)
 h)
-
-16
 
 elektronische oder Papierkopien, pro Stück
 Fr. 1.--;
@@ -959,9 +1056,6 @@ Fr. 30.--;
 Ausstellen individueller Bestätigungen der Steuerbehörden
 nach Aufwand, mindestens Fr. 30.--.
 
-640.011
-
-Kanton Appenzell Innerrhoden
 Art. 31
 
 Inkrafttreten
@@ -970,6 +1064,12 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission am
 1. Januar 2001 in Kraft. Gleichzeitig wird der Standeskommissionsbeschluss
 vom 23. Dezember 1968 aufgehoben.
 1
+
+18
+
+640.011
+
+Kanton Appenzell Innerrhoden
 
 A1. Anhang 1: Abschreibungsansätze (Art. 9 StKB zum StG)
 Art. A1-1
@@ -1063,29 +1163,6 @@ Hochregallager und
 
 -
 
-Wohnhäuser:
-
-Geschäftshäuser,
-Büro- und Ladengebäude
-
-Gebäude des Gastgewerbes und der Hotellerie
-
-Fabrik- und Gewerbegebäude, Lagerhäuser, Werkstätten, Garagen, Silogebäude
-
-17
-
-640.011
-
-Kanton Appenzell Innerrhoden
-
-Gegenstand
-
-Normalabschreibung Zuschlag in % der
-in % des Buchwertes Überabschreibung
-
-Endwerte in % des
-Steuerwertes
-
 Fahrnisbauten auf
 fremdem Grund und
 Boden; Tank- und
@@ -1102,9 +1179,32 @@ Klima-, Belüftungsund Kühlanlagen
 Geschäftsmobiliar, mo- 25
 bile Werkstatt- und Lagereinrichtungen
 
-01)
+02)
 
 -
+
+Wohnhäuser:
+
+Geschäftshäuser,
+Büro- und Ladengebäude
+
+Gebäude des Gastgewerbes und der Hotellerie
+
+Fabrik- und Gewerbegebäude, Lagerhäuser, Werkstätten, Garagen, Silogebäude
+
+19
+
+640.011
+
+Kanton Appenzell Innerrhoden
+
+Gegenstand
+
+Normalabschreibung Zuschlag in % der
+in % des Buchwertes Überabschreibung
+
+Endwerte in % des
+Steuerwertes
 
 Apparate, Maschinen;
 Transportmittel ohne
@@ -1112,7 +1212,7 @@ Motor
 
 30
 
-02)
+03)
 
 -
 
@@ -1124,7 +1224,7 @@ Software); immaterielle
 Werte (Patente, Verlags-, Konzessions-,
 Lizenzrechte, Goodwill); Sicherheitseinrichtungen, elektronische Mess- und Prüfgeräte
 
-03)
+04)
 
 -
 
@@ -1133,32 +1233,13 @@ schirr, Geräte, Gebinde, Gerüstmaterial,
 Paletten; Geschirr- und
 Wäsche im Gastgewerbe
 
-04)
+05)
 
 -
 
 Der höhere Abschreibungssatz für Gebäude allein setzt voraus, dass Gebäude und Land von Beginn an separat bilanziert werden. Auf dem Land
 können in diesem Fall steuerlich keine Abschreibungen vorgenommen werden.
 2
-
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-2)
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-3)
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-4)
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-1)
-
-18
-
-Kanton Appenzell Innerrhoden
-
-640.011
 
 Der Satz für Gebäude und Land zusammen ist anzuwenden, wenn Gebäude und Land von Beginn an zusammen bilanziert werden. Es darf jedoch
 nicht unter den wirklichen Wert des Landes abgeschrieben werden.
@@ -1169,11 +1250,30 @@ Büro, Wohnungen), so sind die einzelnen Abschreibungssätze angemessen
 zu berück-sichtigen.
 4
 
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+3)
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+4)
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+5)
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+2)
+
+20
+
+Kanton Appenzell Innerrhoden
+
+640.011
+
 Für Spezialanlagen und für die Landwirtschaft gelten die von der Eidg.
 Steuerverwaltung erlassenen Richtlinien.
 5
 
-19
+21
 
 640.011
 
@@ -1274,9 +1374,7 @@ eingefügt
 
 01.01.2011
 
-Art. 17
-
-ter
+Art. 17ter
 
 eingefügt
 
@@ -1286,7 +1384,9 @@ eingefügt
 
 01.01.2013
 
-Art. 17bis
+Art. 17
+
+bis
 
 eingefügt
 
@@ -1502,7 +1602,7 @@ geändert
 
 2020-56
 
-20
+22
 
 640.011
 
@@ -1857,7 +1957,7 @@ geändert
 
 2020-56
 
-21
+23
 
 640.011
 
@@ -1903,7 +2003,185 @@ eingefügt
 
 2021-42
 
-22
+19.12.2023
+
+01.01.2024
+
+Erlasstitel
+
+geändert
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 8 Abs. 2
+
+geändert
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 12ter Abs. 3
+
+aufgehoben
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 21bis
+
+eingefügt
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 21ter
+
+eingefügt
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 21quater
+
+eingefügt
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 21quinquies
+
+eingefügt
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 21sexies
+
+eingefügt
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 21septies
+
+eingefügt
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 30 Abs. 1
+
+geändert
+
+2023-25
+
+19.12.2023
+
+01.01.2024
+
+Art. 30 Abs. 1
+
+bis
+
+eingefügt
+
+2023-25
+
+23.01.2024
+
+01.01.2024
+
+Art. 21bis Abs. 1
+
+geändert
+
+2024-1
+
+23.01.2024
+
+01.01.2024
+
+Art. 21ter Abs. 2
+
+geändert
+
+2024-1
+
+23.01.2024
+
+01.01.2024
+
+Art. 21ter Abs. 3
+
+geändert
+
+2024-1
+
+23.01.2024
+
+01.01.2024
+
+Art. 21quinquies Abs. 1 geändert
+
+2024-1
+
+23.01.2024
+
+01.01.2024
+
+Art. 21quinquies Abs. 2 geändert
+
+2024-1
+
+23.01.2024
+
+01.01.2024
+
+Art. 21sexies Abs. 1
+
+geändert
+
+2024-1
+
+23.01.2024
+
+01.01.2024
+
+Art. 21sexies Abs. 2
+
+geändert
+
+2024-1
+
+24
 
 640.011
 
@@ -1929,6 +2207,16 @@ Erlass
 Erstfassung
 
 -
+
+Erlasstitel
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+2023-25
 
 Art. 1
 
@@ -2090,6 +2378,16 @@ geändert
 
 2020-56
 
+Art. 8 Abs. 2
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+2023-25
+
 Art. 12
 
 22.06.2010
@@ -2160,6 +2458,16 @@ eingefügt
 
 2020-8
 
+Art. 12ter Abs. 3
+
+19.12.2023
+
+01.01.2024
+
+aufgehoben
+
+2023-25
+
 Art. 13
 
 12.09.2006
@@ -2200,6 +2508,22 @@ eingefügt
 
 2020-56
 
+25
+
+640.011
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 13bis
 
 17.11.2020
@@ -2229,22 +2553,6 @@ Art. 15
 Titel geändert
 
 2020-56
-
-23
-
-640.011
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 15 Abs. 1
 
@@ -2556,6 +2864,21 @@ geändert
 
 2020-56
 
+26
+
+640.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 19
 
 17.11.2020
@@ -2565,6 +2888,132 @@ Art. 19
 Titel geändert
 
 2020-56
+
+Art. 21bis
+
+19.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-25
+
+Art. 21bis Abs. 1
+
+23.01.2024
+
+01.01.2024
+
+geändert
+
+2024-1
+
+Art. 21ter
+
+19.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-25
+
+Art. 21ter Abs. 2
+
+23.01.2024
+
+01.01.2024
+
+geändert
+
+2024-1
+
+Art. 21ter Abs. 3
+
+23.01.2024
+
+01.01.2024
+
+geändert
+
+2024-1
+
+Art. 21quater
+
+19.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-25
+
+Art. 21quinquies
+
+19.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-25
+
+Art. 21quinquies Abs. 1 23.01.2024
+
+01.01.2024
+
+geändert
+
+2024-1
+
+Art. 21quinquies Abs. 2 23.01.2024
+
+01.01.2024
+
+geändert
+
+2024-1
+
+Art. 21sexies
+
+19.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-25
+
+Art. 21sexies Abs. 1
+
+23.01.2024
+
+01.01.2024
+
+geändert
+
+2024-1
+
+Art. 21sexies Abs. 2
+
+23.01.2024
+
+01.01.2024
+
+geändert
+
+2024-1
+
+Art. 21
+
+19.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-25
 
 Art. 23 Abs. 1
 
@@ -2586,21 +3035,6 @@ geändert
 
 -
 
-24
-
-640.011
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. 27 Abs. 4
 
 16.09.2014
@@ -2621,6 +3055,26 @@ geändert
 
 -
 
+Art. 30 Abs. 1
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+2023-25
+
+Art. 30 Abs. 1bis
+
+19.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-25
+
 Art. 30a
 
 17.09.2019
@@ -2631,4 +3085,6 @@ eingefügt
 
 2019-23
 
-25
+septies
+
+27
