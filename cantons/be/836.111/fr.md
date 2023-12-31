@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211431/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242357/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Ordonnance
 sur le marché du travail (OMT)
-du 29.10.2003 (état au 01.01.2022)
+du 29.10.2003 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 41, alinéa 2 de la loi fédérale du 6 octobre 1989 sur le service de
-l’emploi et la location de services (LSE) 1), ainsi que les articles 31 et 35, alinéa
-1 de la loi du 23 juin 2003 sur le marché du travail (LMT) 2),
+l’emploi et la location de services (LSE)1), ainsi que les articles 31 et 35, alinéa
+1 de la loi du 23 juin 2003 sur le marché du travail (LMT)2),
 sur proposition de la Direction de l'économie publique, *
 arrête:
 
@@ -101,7 +101,7 @@ Art. 4
 Délégation de tâches
 1
 La CCMT est habilitée à conclure des conventions-cadre qui réglementent, en
-particulier, la procédure d'exécution des mandats selon l'article 4 LMT 1), leur
+particulier, la procédure d'exécution des mandats selon l'article 4 LMT 3), leur
 étendue et l'indemnisation due.
 Art. 5
 Collaboration
@@ -117,7 +117,7 @@ Secrétariat
 L'Office de l'économie (OEC) est chargé du secrétariat. *
 2
 
-1)
+3)
 
 Le secrétariat assume les tâches prévues à l'article 4, alinéa 1, lettre d LMT. *
 RSB 836.11
@@ -131,7 +131,7 @@ Indemnisation
 1
 Les membres de la CCMT sont indemnisés conformément à l'ordonnance du
 2 juillet 1980 concernant les indemnités journalières et de déplacement des
-membres des commissions cantonales2).
+membres des commissions cantonales4).
 2
 
 Les experts et les expertes, les personnes mandatées ainsi que les représentants ou les représentantes des employeurs et des employés au sein de la
@@ -175,7 +175,7 @@ Il documente les conventions collectives ainsi que les accords et les recommanda
 3
 
 Pour l'appréciation de certains cas, il peut recenser des données pour des régions, des secteurs économiques ou des branches spécifiques.
-2)
+4)
 
 RSB 152.256
 
@@ -190,70 +190,83 @@ Art. 15–17 *
 …*
 
 2.1a Collaboration interinstitutionnelle *
-Art. 17a * Tâches et composition du groupe de pilotage
+Art. 17a * Objectif et tâches du groupe de pilotage *
 1
-En vue de la collaboration interinstitutionnelle au sens de l’article 13, alinéa 2
-LMT1), un groupe de pilotage est créé ayant pour tâches principales de
+En vue de la collaboration interinstitutionnelle (CII) au sens de l’article 13, alinéa 2 LMT5), un groupe de pilotage est créé ayant pour tâches principales *
+a–e *
+…
+f * d'augmenter l'impact de la CII grâce à une collaboration ciblée entre les
+différentes institutions,
+g * de coordonner efficacement les interfaces entre les institutions et
+h * d’encourager l’accès à la formation et la réinsertion sur le marché du travail lorsque différents facteurs liés à la personne concernée y font obstacle.
+1a
+Le groupe de pilotage *
 a
-
-déterminer la stratégie et l’étendue de la collaboration interinstitutionnelle
-en tenant compte de l’égalité des sexes,
 b
-piloter les offres de réinsertion et d’intégration,
+
+détermine la stratégie guidant la CII;
+lance, approuve et classe par ordre de priorité des projets dont il assure
+ensuite le suivi et
 c
-coordonner les mesures en faveur des personnes,
-d
-donner des informations sur la collaboration interinstitutionnelle et
-e
-procéder au controlling.
+sert d'organe d’échange et d’information sur des thèmes liés à la CII.
 2
-Les décisions du groupe de pilotage lient les autorités impliquées.
+Les décisions du groupe de pilotage lient les institutions visées à l'article
+17a1, alinéa 2. *
 3
 
-Le groupe de pilotage se compose des directeurs et directrices des autorités
-suivantes:
-a*
-b*
-c*
+…*
+
+Art. 17a1 * Composition du groupe de pilotage
+1
+Le groupe de pilotage se compose de membres ayant le droit de vote et
+d'autres ayant voix consultative.
+2
+
+Les institutions suivantes y délèguent chacune un membre ayant le droit de
+vote:
+a
+b
+c
 d
-e*
-f*
-g*
+5)
 
 Office de l'assurance-chômage (OAC),
 Office des écoles moyennes et de la formation professionnelle (OMP),
-Orientation professionnelle et personnelle (centres OP) de l'OMP,
-Office AI de Berne (OAIB),
-Office de l’intégration et de l’action sociale (OIAS) du canton de Berne,
-Service social de la Ville de Berne,
-Office de la population (OPOP).
+Office AI du canton de Berne (OAIB),
+Office de l'intégration et de l'action sociale (OIAS),
+RSB 836.11
 
+5
+
+836.111
+
+e
+
+Conférence bernoise d’aide sociale et de protection de l’enfant et de
+l’adulte (BKSE),
+f
+Office des assurances sociales (OAS).
+3
+Le groupe de pilotage désigne les membres ayant voix consultative dans son
+règlement d'organisation visé à l'article 17b, alinéa 1.
 Art. 17b * Organisation du groupe de pilotage
 1
-Le groupe de pilotage se constitue lui-même.
+Le groupe de pilotage se constitue lui-même et édicte un règlement d'organisation. *
 2
 
-Il peut former des groupes de travail permanents ou spécifiques aux projets.
-
+Il peut former des groupes de travail permanents ou spécifiques aux projets et
+faire appel à des spécialistes. *
 3
 
 L'OAC assure le secrétariat du groupe de pilotage. *
 
 Art. 17c *
 
-1)
-
-RSB 836.11
-
 …
 
-5
-
-836.111
-
-Art. 17d * Traitement des données
+Art. 17d * Traitement et communication des données *
 1
-Le service sollicité pour gérer un cas recueille une déclaration de consentement pour le traitement et la communication des données auprès de la personne soumise à examen.
+Le service sollicité pour gérer un cas recueille une déclaration de consentement pour le traitement et la communication des données auprès de la personne soumise à examen. *
 2
 
 Les institutions visées à l'article 14 LMT ne transmettent que les données personnelles nécessaires pour l'examen au service sollicité pour gérer le cas.
@@ -275,6 +288,11 @@ avant d'enregistrer l'entretien.
 Avant tout enregistrement d'un entretien, les clients et les clientes concernés
 sont informés qu'ils sont libres de donner ou refuser leur consentement et qu'ils
 peuvent le révoquer à tout moment.
+
+836.111
+
+6
+
 3
 
 Les personnes participantes n'encourent aucun préjudice si elles ne
@@ -297,17 +315,14 @@ L'OEC est notamment habilité à *
 a
 b
 c*
+d*
 
 demander la présentation des livres,
 procéder à des inspections,
 …
-
-836.111
-
-6
-
-d * solliciter la collaboration de la police cantonale et de la police locale à des
+solliciter la collaboration de la police cantonale et de la police locale à des
 fins d'enquêtes et d'examens.
+
 Art. 19
 Caution
 1
@@ -332,6 +347,11 @@ Les dispositions fédérales régissant les coûts et la durée de mesures de ma
 
 Des exceptions sont admises dans la mesure où celles-ci sont nécessaires à
 la réinsertion professionnelle.
+
+7
+
+836.111
+
 Art. 21
 Subventions aux organisations et entreprises
 1
@@ -348,16 +368,13 @@ aux entreprises pour des mesures internes de reconversion professionnelle en vue
 2
 Nul ne peut prétendre à une subvention.
 3
-4
 
 Les subventions peuvent être assorties de charges et de conditions.
 
+4
+
 En principe, les subventions périodiques sont versées sur la base d'un contrat
 de prestations.
-
-7
-
-836.111
 
 4 Oppositions, contrats de collaboration, mention du compte
 Art. 22 *
@@ -368,7 +385,7 @@ Art. 23
 Conclusion de contrats de collaboration
 1
 La Direction de l’économie, de l’énergie et de l’environnement est habilitée à
-conclure des contrats de collaboration au sens de l'article 32, alinéa 1 LMT 1) et
+conclure des contrats de collaboration au sens de l'article 32, alinéa 1 LMT 6) et
 à prendre les engagements de contributions correspondants. *
 Art. 24 *
 
@@ -387,8 +404,19 @@ ordonnance tombent sous le coup du nouveau droit.
 3
 
 La délégation de compétences selon l'article 5 de l'ordonnance du 3 mars
-1982 sur l'admission de travailleurs étrangers 2) aux communes de Berne,
+1982 sur l'admission de travailleurs étrangers7) aux communes de Berne,
 Bienne et Thoune reste effective au plus tard jusqu'au 31 décembre 2004.
+
+6)
+7)
+
+RSB 836.11
+RSB 122.27
+
+836.111
+
+8
+
 Art. 26
 Abrogation d'actes législatifs
 1
@@ -408,20 +436,11 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 A1 *
 Berne, le 29 octobre 2003
 
-1)
-2)
-
-RSB 836.11
-RSB 122.27
-
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 
-836.111
 Approuvée par le Département fédéral de l'économie le 1er décembre 2003
-
-8
 
 9
 
@@ -664,6 +683,25 @@ Décision
 17.11.2021
 17.11.2021
 17.11.2021
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 10
 Entrée en vigueur
@@ -683,6 +721,25 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -706,6 +763,25 @@ Titre 2.1b
 Art. 17e
 Art. 17f
 Art. 17g
+Art. 17a
+Art. 17a al. 1
+Art. 17a al. 1, a
+Art. 17a al. 1, b
+Art. 17a al. 1, c
+Art. 17a al. 1, d
+Art. 17a al. 1, e
+Art. 17a al. 1, f
+Art. 17a al. 1, g
+Art. 17a al. 1, h
+Art. 17a al. 1a
+Art. 17a al. 2
+Art. 17a al. 3
+Art. 17a1
+Art. 17b al. 1
+Art. 17b al. 2
+Art. 17b al. 3
+Art. 17d
+Art. 17d al. 1
 
 modifié
 modifié
@@ -723,6 +799,25 @@ introduit
 introduit
 introduit
 introduit
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
 
 21-016
 21-016
@@ -740,6 +835,25 @@ introduit
 21-105
 21-105
 21-105
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
 
 11
 
@@ -777,20 +891,20 @@ Art. 16
 Art. 17
 Titre 2.1a
 Art. 17a
+Art. 17a
+Art. 17a al. 1
+Art. 17a al. 1, a
+Art. 17a al. 1, b
+Art. 17a al. 1, c
+Art. 17a al. 1, d
+Art. 17a al. 1, e
+Art. 17a al. 1, f
+Art. 17a al. 1, g
+Art. 17a al. 1, h
+Art. 17a al. 1a
+Art. 17a al. 2
+Art. 17a al. 3
 Art. 17a al. 3, a
-Art. 17a al. 3, b
-Art. 17a al. 3, b
-Art. 17a al. 3, c
-Art. 17a al. 3, c
-Art. 17a al. 3, e
-Art. 17a al. 3, f
-Art. 17a al. 3, g
-Art. 17a al. 3, g
-Art. 17b
-Art. 17b al. 3
-Art. 17c
-Art. 17c
-Art. 17d
 
 29.10.2003
 26.10.2016
@@ -819,20 +933,20 @@ Art. 17d
 12.09.2012
 19.09.2007
 19.09.2007
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 17.02.2021
-26.10.2016
-17.02.2021
-26.10.2016
-17.02.2021
-17.02.2021
-26.10.2016
-26.10.2016
-17.02.2021
-19.09.2007
-17.02.2021
-19.09.2007
-26.10.2016
-26.10.2016
 
 Entrée en vigueur
 01.01.2004
@@ -862,20 +976,20 @@ Entrée en vigueur
 01.01.2013
 01.01.2008
 01.01.2008
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.04.2021
-01.01.2017
-01.04.2021
-01.01.2017
-01.04.2021
-01.04.2021
-01.01.2017
-01.01.2017
-01.04.2021
-01.01.2008
-01.04.2021
-01.01.2008
-01.01.2017
-01.01.2017
 
 Modification
 
@@ -908,20 +1022,20 @@ abrogé
 abrogé
 introduit
 introduit
+titre modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
+abrogé
+abrogé
+abrogé
+abrogé
 abrogé
 introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+modifié
 
 03-99
 16-069
@@ -950,20 +1064,20 @@ introduit
 12-69
 07-100
 07-100
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
 21-016
-16-069
-21-016
-16-069
-21-016
-21-016
-16-069
-16-069
-21-016
-07-100
-21-016
-07-100
-16-069
-16-069
 
 836.111
 
@@ -973,6 +1087,25 @@ Elément
 
 Décision
 
+Art. 17a al. 3, b
+Art. 17a al. 3, b
+Art. 17a al. 3, c
+Art. 17a al. 3, c
+Art. 17a al. 3, e
+Art. 17a al. 3, f
+Art. 17a al. 3, g
+Art. 17a al. 3, g
+Art. 17a1
+Art. 17b
+Art. 17b al. 1
+Art. 17b al. 2
+Art. 17b al. 3
+Art. 17b al. 3
+Art. 17c
+Art. 17c
+Art. 17d
+Art. 17d
+Art. 17d al. 1
 Titre 2.1b
 Art. 17e
 Art. 17f
@@ -990,6 +1123,25 @@ Art. 24
 Art. 25 al. 2
 Titre A1
 
+26.10.2016
+17.02.2021
+26.10.2016
+17.02.2021
+17.02.2021
+26.10.2016
+26.10.2016
+17.02.2021
+15.11.2023
+19.09.2007
+15.11.2023
+15.11.2023
+17.02.2021
+15.11.2023
+19.09.2007
+26.10.2016
+26.10.2016
+15.11.2023
+15.11.2023
 17.11.2021
 17.11.2021
 17.11.2021
@@ -1008,6 +1160,25 @@ Titre A1
 12.09.2012
 
 Entrée en vigueur
+01.01.2017
+01.04.2021
+01.01.2017
+01.04.2021
+01.04.2021
+01.01.2017
+01.01.2017
+01.04.2021
+01.01.2024
+01.01.2008
+01.01.2024
+01.01.2024
+01.04.2021
+01.01.2024
+01.01.2008
+01.01.2017
+01.01.2017
+01.01.2024
+01.01.2024
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1029,6 +1200,25 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -1046,6 +1236,25 @@ abrogé
 abrogé
 abrogé
 
+16-069
+21-016
+16-069
+21-016
+21-016
+16-069
+16-069
+21-016
+23-076
+07-100
+23-076
+23-076
+21-016
+23-076
+07-100
+16-069
+16-069
+23-076
+23-076
 21-105
 21-105
 21-105
