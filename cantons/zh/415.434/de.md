@@ -3,306 +3,243 @@ jurisdiction: "ZH"
 number: "415.434"
 title: "Verordnung über die Titularprofessur an der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207513/de"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/415.434-124.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33514"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Titularprofessur (TPV MeF)
+Verordnung über die Titularprofessur an der Medizinischen Fakultät der Universität Zürich (TPV MeF)
 
-415.434
+(vom 10. März 2021)[^1]
 
-Verordnung
-über die Titularprofessur an der Medizinischen
-Fakultät der Universität Zürich (TPV MeF)
-(vom 10. März 2021)1
 Die Fakultätsversammlung,
-gestützt auf § 34 Abs. 3 Ziff. 2 des Universitätsgesetzes vom 15. März
-1998 (UniG)3 und § 22 Abs. 1 der Rahmenverordnung über die Titularprofessur an der Universität Zürich vom 16. Dezember 2019 (RVO TP)5,
+
+gestützt auf § 34 Abs. 3 Ziff. 2 des Universitätsgesetzes vom 15. März 1998 (UniG)[^2] und § 22 Abs. 1 der Rahmenverordnung über die Titularprofessur an der Universität Zürich vom 16. Dezember 2019 (RVO TP)[^3],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. 1 Diese Verordnung setzt die RVO TP für die Medizinische Regelungsbereich
-Fakultät um.
-2 Sie regelt die spezifischen Voraussetzungen für die Ernennung zur
-Titularprofessorin oder zum Titularprofessor, die Verlängerung und
-den Entzug der Titularprofessur sowie die Führung dieses Titels.
-3 Soweit diese Verordnung keine Regelung enthält, gilt unmittelbar
-die RVO TP.
-§ 2. Die Verleihung des Titels Titularprofessorin oder Titularpro- Zweck
-fessor soll dazu dienen, besondere Leistungen in der medizinischen Forschung und Lehre anzuerkennen und die Bindung der Titularprofessorin
-oder des Titularprofessors an die Medizinische Fakultät der Universität
-Zürich zu stärken.
-§ 3. 1 Gemäss §§ 2 und 3 RVO TP kann die Erweiterte Universi- Grundlagen
-tätsleitung wissenschaftlich ausgewiesene Personen auf Antrag der Fakultät zu Titularprofessorinnen oder Titularprofessoren ernennen. Die
-Ernennung erfolgt für die Dauer von höchstens sechs Jahren.
-2 Die Medizinische Fakultät prüft auf Antrag eines Fakultätsmitglieds, ob die Voraussetzungen für die Ernennung gegeben sind.
-3 Die Medizinische Fakultät legt besonderen Wert auf die Chancengleichheit, insbesondere auf die Förderung des weiblichen wissenschaftlichen Nachwuchses, und bekennt sich zur Gleichstellungspolitik der
-Universität Zürich.
+# A. Allgemeine Bestimmungen
 
-1. 7. 21 - 113
+###### § 1 Regelungsbereich
 
-1
+<sup>1</sup> Diese Verordnung setzt die RVO TP für die Medizinische Fakultät um.
 
-415.434
+<sup>2</sup> Sie regelt die spezifischen Voraussetzungen für die Ernennung zur Titularprofessorin oder zum Titularprofessor, die Verlängerung und den Entzug der Titularprofessur sowie die Führung dieses Titels.
 
-Verordnung über die Titularprofessur (TPV MeF)
+<sup>3</sup> Soweit diese Verordnung keine Regelung enthält, gilt unmittelbar die RVO TP.
 
-4 Die Rechtsstellung der Titularprofessorinnen und Titularprofessoren richtet sich nach § 3 RVO TP und §§ 14–16 dieser Verordnung.
+###### § 2[^4] Zweck
 
-B. Verfahren zur Verleihung und Verlängerung der Titularprofessur
-Verfahrensleitung
+Die Verleihung des Titels Titularprofessorin oder Titularprofessor und deren Verlängerung sollen dazu dienen, besondere Leistungen in der medizinischen Forschung und Lehre anzuerkennen und die Bindung der Titularprofessorin oder des Titularprofessors an die Medizinische Fakultät der Universität Zürich (UZH) sowie das Netzwerk Universitäre Medizin Zürich (UMZH) zu stärken.
 
-§ 4. 1 Die Verfahrensleitung obliegt der stellvertretenden Dekanin oder dem stellvertretenden Dekan.
-2 Sie oder er wird dabei durch die Beförderungskommission unterstützt.
+###### § 3 Grundlagen
 
-Eröffnung
-des Verfahrens
+<sup>1</sup> Gemäss §§ 2 und 3 RVO TP kann die Erweiterte Universitätsleitung wissenschaftlich ausgewiesene Personen auf Antrag der Fakultät zu Titularprofessorinnen oder Titularprofessoren ernennen. Die Ernennung erfolgt für die Dauer von höchstens sechs Jahren.
 
-§ 5. 1 Jedes Fakultätsmitglied kann mit Zustimmung der zu ernennenden Person der stellvertretenden Dekanin oder dem stellvertretenden Dekan Antrag auf Eröffnung eines Verfahrens auf Verleihung einer
-Titularprofessur stellen.
-2 Die stellvertretende Dekanin oder der stellvertretende Dekan prüft
-die formalen Voraussetzungen gemäss § 9.
-3 Sind die Voraussetzungen erfüllt, leitet die stellvertretende Dekanin oder der stellvertretende Dekan den Antrag an die Präsidentin oder
-den Präsidenten der Beförderungskommission zur Eröffnung des Verfahrens sowie an den zuständigen Fachbereich zur Stellungnahme weiter.
+<sup>2</sup> Die Medizinische Fakultät prüft auf Antrag eines Fakultätsmitglieds, ob die Voraussetzungen für die Ernennung gegeben sind.
 
-Voraussetzungen
+<sup>3</sup> Die Medizinische Fakultät legt besonderen Wert auf die Chancengleichheit, insbesondere auf die Förderung des weiblichen wissenschaftlichen Nachwuchses, und bekennt sich zur Gleichstellungspolitik der Universität Zürich.
 
-§ 6. 1 Die allgemeinen Voraussetzungen für die Eröffnung eines
-Verfahrens richten sich nach § 5 Abs. 1 RVO TP.
-2 Spezifische Voraussetzungen sind:
-a. eine mindestens fünfjährige eigenständige und erfolgreiche Tätigkeit in der medizinischen Forschung und Lehre sowie
-b. die eigenständige Einwerbung von kompetitiven, extern begutachteten Drittmitteln als Hauptgesuchstellerin oder Hauptgesuchsteller.
-3 Die Beförderungskommission kann in begründeten Ausnahmefällen über eine angemessene Verkürzung der Dauer der erforderlichen
-Tätigkeit in Forschung und Lehre entscheiden.
-4 Kandidierende, die ärztlich in der Gesundheits- und Patientenversorgung tätig sind, müssen eine ausgewiesene klinische Kompetenz im
-Fachgebiet aufweisen.
+<sup>4</sup> Die Rechtsstellung der Titularprofessorinnen und Titularprofessoren richtet sich nach § 3 RVO TP und §§ 14–16 dieser Verordnung.
 
-Leistung in
-der Forschung
+# B. Verfahren zur Verleihung und Verlängerung der Titularprofessur
 
-§ 7. 1 Die Kandidatin oder der Kandidat muss eine fortlaufende
-eigenständige wissenschaftliche Leistung nachweisen.
+###### § 4 Verfahrensleitung
 
-2
+<sup>1</sup> Die Verfahrensleitung obliegt der stellvertretenden Dekanin oder dem stellvertretenden Dekan.
 
-Verordnung über die Titularprofessur (TPV MeF)
+<sup>2</sup> Sie oder er wird dabei durch die Beförderungskommission unterstützt.
 
-415.434
+###### § 5 Eröffnung des Verfahrens
 
-2 Eigenständige Forschung bedeutet die Führung einer eigenen Forschungsgruppe, eigene als Hauptgesuchstellerin oder Hauptgesuchsteller eingeworbene, kompetitiv und extern vergebene Drittmittel während
-des Evaluationszeitraums sowie entsprechende Publikationstätigkeit.
-3 Eigenständige Einwerbung von Drittmitteln bedeutet wiederholte
-dokumentierte Einwerbung von Drittmitteln während der letzten fünf
-Jahre, insbesondere vom Schweizerischen Nationalfonds, von der Europäischen Union oder von Stiftungen.
-4 Mindestens zwölf Originalpublikationen, die im Rahmen selbstständig eingeworbener Forschungsprojekte erstellt worden sind, müssen
-während der vorangegangenen fünf Jahre in international anerkannten peer-reviewed Fachzeitschriften erschienen oder zur Publikation
-angenommen worden sein.
-5 Die Beförderungskommission kann in begründeten Fällen, insbesondere bei Publikationen in herausragenden, fachübergreifenden
-Zeitschriften, angemessene Abweichungen von den Anforderungen gemäss Abs. 4 beschliessen.
-6 Case reports, Letters to the editor und narrative Übersichtsarbeiten werden nicht als Originalpublikationen angerechnet.
-7 Bei mindestens sechs Originalpublikationen muss die Kandidatin
-oder der Kandidat eine führende Rolle gespielt haben, die sich in der
-Regel in einer Letztautorschaft widerspiegelt. Bei besonders gehaltvollen Publikationen darf auch eine Co-Letztautorschaft vorliegen.
-8 Die Kandidierenden haben die Betreuung von mindestens drei
-abgeschlossenen Masterarbeiten oder Promotionsarbeiten während der
-letzten fünf Jahre nachzuweisen.
+<sup>1</sup> Jedes Fakultätsmitglied kann mit Zustimmung der zu ernennenden Person der stellvertretenden Dekanin oder dem stellvertretenden Dekan Antrag auf Eröffnung eines Verfahrens auf Verleihung einer Titularprofessur stellen.
 
-§ 8. 1 Die Kandidierenden haben eine erfolgreiche Lehrtätigkeit Leistung in
-während der letzten fünf Jahre im Rahmen der human-, zahn-, bio- der Lehre
-medizinischen oder chiropraktischen Grundausbildung im Umfang von
-mindestens 14 Stunden pro Jahr nachzuweisen.
-2 Sollte es nicht möglich sein, ausreichend Lehrtätigkeit gemäss
-Abs. 1 nachzuweisen, kann die Vizedekanin oder der Vizedekan Lehre
-Klinik Lehrverpflichtungen im gleichen Umfang in der ärztlichen Weiter- und Fortbildung, an anderen Fakultäten oder an anderen Universitäten auf Antrag anerkennen.
-3 Das Studiendekanat der Medizinischen Fakultät legt fest, welche
-Lehrveranstaltungen und Lehrtätigkeiten im Sinne von Abs. 1 anrechenbar sind.
-4 Die stellvertretende Dekanin oder der stellvertretende Dekan kann
-die Kandidierenden vom Nachweis der Lehrtätigkeit auf begründetes
-Gesuch hin ganz oder teilweise entbinden.
+<sup>2</sup> Die stellvertretende Dekanin oder der stellvertretende Dekan prüft die formalen Voraussetzungen gemäss § 9.
 
-1. 7. 21 - 113
+<sup>3</sup> Sind die Voraussetzungen erfüllt, leitet die stellvertretende Dekanin oder der stellvertretende Dekan den Antrag an die Präsidentin oder den Präsidenten der Beförderungskommission zur Eröffnung des Verfahrens sowie an den zuständigen Fachbereich zur Stellungnahme weiter.
 
-3
+###### § 6 Voraussetzungen
 
-415.434
+<sup>1</sup> Die allgemeinen Voraussetzungen für die Eröffnung eines Verfahrens richten sich nach § 5 Abs. 1 RVO TP.
 
-Verordnung über die Titularprofessur (TPV MeF)
+<sup>2</sup> Spezifische Voraussetzungen sind:
 
-Unterlagen
+- a. eine mindestens fünfjährige eigenständige und erfolgreiche Tätigkeit in der medizinischen Forschung und Lehre sowie
+- b. die eigenständige Einwerbung von kompetitiven, extern begutachteten Drittmitteln als Hauptgesuchstellerin oder Hauptgesuchsteller.
 
-§ 9. 1 Die Kandidierenden haben folgende Unterlagen einzureichen:
-a. Darstellung des bisherigen und geplanten zukünftigen Beitrags in
-Forschung und Lehre im eigenen Fachgebiet (4500–5000 Wörter)
-mit Angabe der entsprechenden Referenzen,
-b. Curriculum vitae, mit Angaben zu allfälligen Preisen und Auszeichnungen,
-c. Publikationsliste,
-d. Aufstellung der eingeworbenen Drittmittel (aufgeschlüsselt nach
-Haupt- und Mitgesuchstellung),
-e. Nachweis über die Lehrtätigkeit der letzten fünf Jahre, die pädagogisch-didaktischen Fähigkeiten sowie Angaben zu betreuten Bachelor- oder Masterarbeiten und Dissertationen,
-f. Doktoratsurkunde, bei klinisch tätigen Personen zusätzlich Facharzttitel,
-g. Erklärung, ob bereits ein anderes Ernennungs- oder Berufungsverfahren an der Universität Zürich oder einer anderen Hochschule
-eröffnet wurde,
-h. Nachweis und Erläuterung der Verbindung zur Universität Zürich,
-zu einem der universitären Spitäler oder der Lehr- und Partnerspitäler der Medizinischen Fakultät,
-i. das Gutachten der Fachvertreterin oder des Fachvertreters.
-2 Zu beachten sind auch weitere Informationen, die auf der Webseite der Medizinischen Fakultät publiziert sind.
-3 Formal ungenügende Gesuche werden zurückgewiesen.
+<sup>3</sup> Die Beförderungskommission kann in begründeten Ausnahmefällen über eine angemessene Verkürzung der Dauer der erforderlichen Tätigkeit in Forschung und Lehre entscheiden.
 
-Begutachtung
-durch die
-Beförderungskommission
+<sup>4</sup> Kandidierende, die ärztlich in der Gesundheits- und Patientenversorgung tätig sind, müssen eine ausgewiesene klinische Kompetenz im Fachgebiet aufweisen.
 
-§ 10. 1 Die Beförderungskommission prüft den wissenschaftlichen
-Leistungsausweis und die Befähigung der Kandidierenden, an der Universität Zürich in einem Fachgebiet Forschung und Lehre, gegebenenfalls neben der klinischen Dienstleistung, zu betreiben.
-2 Die Beförderungskommission überprüft insbesondere die Erfüllung der in §§ 6–8 genannten Voraussetzungen und gibt nach Einholung der Gutachten eine Stellungnahme zuhanden der Fakultätsversammlung ab. Besonderes Gewicht wird auf die schlüssige Darstellung
-des eigenen Beitrags in der Forschung, die eingeworbenen Drittmittel
-sowie die Qualität der Publikationsleistung gelegt.
+###### § 7 Leistung in der Forschung
 
-4
+<sup>1</sup> Die Kandidatin oder der Kandidat muss eine fortlaufende eigenständige wissenschaftliche Leistung nachweisen.
 
-Verordnung über die Titularprofessur (TPV MeF)
+<sup>2</sup> Eigenständige Forschung bedeutet die Führung einer eigenen Forschungsgruppe, eigene als Hauptgesuchstellerin oder Hauptgesuchsteller eingeworbene, kompetitiv und extern vergebene Drittmittel während des Evaluationszeitraums sowie entsprechende Publikationstätigkeit.
 
-415.434
+<sup>3</sup> Eigenständige Einwerbung von Drittmitteln bedeutet wiederholte dokumentierte Einwerbung von Drittmitteln während der letzten fünf Jahre, insbesondere vom Schweizerischen Nationalfonds, von der Europäischen Union oder von Stiftungen.
 
-3
+<sup>4</sup> Mindestens zwölf Originalpublikationen, die im Rahmen selbstständig eingeworbener Forschungsprojekte erstellt worden sind, müssen während der vorangegangenen fünf Jahre in international anerkannten peer-reviewed Fachzeitschriften erschienen oder zur Publikation angenommen worden sein.
 
-Gutachten werden eingeholt:
-a. über die Leistungen in Lehre und Forschung: bei der internen Fachvertreterin oder dem internen Fachvertreter,
-b. über die Leistungen in der Forschung betreffend wissenschaftliche
-Sorgfalt, Forschungsleistung und Qualität der Forschung: bei mindestens einer auswärtigen Fachvertreterin oder einem auswärtigen
-Fachvertreter,
-c. über die Leistungen in der Lehre: bei der Vizedekanin oder dem
-Vizedekan Lehre Klinik unter allfälligem Beizug von Lehrbescheinigungen einer anderen in- oder ausländischen Hochschule.
-4 Sofern nicht bereits eine mündliche Prüfung im Rahmen eines
-Habilitationsverfahrens stattgefunden hat, muss die Kandidatin oder
-der Kandidat eine mündliche Leistung gemäss § 9 Habilitationsordnung der Medizinischen Fakultät vom 13. Mai 20206 erbringen.
-5 Bei allen Begutachtenden muss ein Interessenkonflikt ausgeschlossen sein.
-§ 11. 1 Bei positiver Stellungnahme der Beförderungskommission Antragstellung
-stellt die stellvertretende Dekanin oder der stellvertretende Dekan der an die FakultätsFakultätsversammlung den Antrag auf Zustimmung zur Ernennung. versammlung
-Die Fakultätsversammlung stellt danach Antrag zuhanden der Erweiterten Universitätsleitung.
-2 Bei ablehnender Stellungnahme der Beförderungskommission wird
-die Kandidatin oder der Kandidat von der stellvertretenden Dekanin
-oder dem stellvertretenden Dekan schriftlich informiert und zum Gespräch eingeladen. Falls die Kandidatin oder der Kandidat die Kandidatur nicht zurückzieht, wird der Antrag der Fakultätsversammlung zur
-Abstimmung vorgelegt. Über die Ablehnung entscheidet die Fakultätsversammlung abschliessend.
-§ 12. 1 Personen, die bereits an einer anderen Hochschule im Rah- Umschreibung
-men eines gleichwertigen Verfahrens eine Titularprofessur erhalten einer Titularprofessur
-haben, können diese umschreiben lassen.
-einer anderen
-2 Die stellvertretende Dekanin oder der stellvertretende Dekan prüft Universität
-das Gesuch auf Umschreibung der Titularprofessur auf Vollständigkeit
-der Unterlagen gemäss § 9 und leitet es an den zuständigen Fachbereich
-sowie die Beförderungskommission mit einer Empfehlung über das Eintreten weiter.
-3 Der Fachbereich prüft das Gesuch unter Rücksprache mit der
-Fachvertreterin oder dem Fachvertreter und gibt eine Empfehlung zuhanden der Beförderungskommission ab.
+<sup>5</sup> Die Beförderungskommission kann in begründeten Fällen, insbesondere bei Publikationen in herausragenden, fachübergreifenden Zeitschriften, angemessene Abweichungen von den Anforderungen gemäss Abs. 4 beschliessen.
 
-1. 7. 21 - 113
+<sup>6</sup> Case reports, Letters to the editor und narrative Übersichtsarbeiten werden nicht als Originalpublikationen angerechnet.
 
-5
+<sup>7</sup> Bei mindestens sechs Originalpublikationen muss die Kandidatin oder der Kandidat eine führende Rolle gespielt haben, die sich in der Regel in einer Letztautorschaft widerspiegelt. Bei besonders gehaltvollen Publikationen darf auch eine Co-Letztautorschaft vorliegen.
 
-415.434
+<sup>8</sup> Die Kandidierenden haben die Betreuung von mindestens drei abgeschlossenen Masterarbeiten oder Promotionsarbeiten während der letzten fünf Jahre nachzuweisen.
 
-Verordnung über die Titularprofessur (TPV MeF)
+###### § 8 Leistung in der Lehre
 
-4 Die Beförderungskommission stellt gestützt auf das Ergebnis der
-Begutachtung gemäss § 11 Antrag an die Fakultätsversammlung.
-5 Die mündliche Prüfung kann erlassen werden.
-6 Die Fakultätsversammlung beschliesst auf Antrag der Beförderungskommission über die Ernennung zur Titularprofessorin oder zum
-Titularprofessor zuhanden der Erweiterten Universitätsleitung.
-7 Über die Nichternennung entscheidet die Fakultätsversammlung
-abschliessend.
+<sup>1</sup> Die Kandidierenden haben eine erfolgreiche Lehrtätigkeit während der letzten fünf Jahre im Rahmen der human-, zahn-, biomedizinischen oder chiropraktischen Grundausbildung im Umfang von mindestens 14 Stunden pro Jahr nachzuweisen.
 
-Verlängerung
-der Titularprofessur
+<sup>2</sup> Sollte es nicht möglich sein, ausreichend Lehrtätigkeit gemäss Abs. 1 nachzuweisen, kann die Vizedekanin oder der Vizedekan Lehre Klinik Lehrverpflichtungen im gleichen Umfang in der ärztlichen Weiter- und Fortbildung, an anderen Fakultäten oder an anderen Universitäten auf Antrag anerkennen.
 
-§ 13. 1 Spätestens zu Beginn des fünften Jahres der Titularprofessur kann die Titularprofessorin oder der Titularprofessor einen Antrag
-auf Verlängerung um höchstens sechs Jahre bei der stellvertretenden
-Dekanin oder dem stellvertretenden Dekan einreichen.
-2 Das Prüfungsverfahren richtet sich nach § 5 Abs. 2 und 3 sowie
-§§ 6–10. Auf die Einholung von externen Gutachten kann verzichtet
-werden. In begründeten Fällen kann auch auf die Erfüllung einzelner
-Voraussetzungen gemäss §§ 6–8 verzichtet werden. Die Verlängerung
-muss im Interesse der Universität Zürich liegen (§ 14 RVO TP).
-3 Ab dem Jahr der Vollendung des 60. Altersjahres müssen Titularprofessorinnen und Titularprofessoren mindestens die Hälfte der in § 7
-und sämtliche in § 8 genannten Leistungen erbringen.
-4 Wenn die ausgewiesenen Leistungen in Lehre und Forschung nicht
-genügen, informiert die Beförderungskommission, nach Rücksprache
-mit der Titularprofessorin oder dem Titularprofessor, die stellvertretende Dekanin oder den stellvertretenden Dekan. Sie oder er räumt
-der Titularprofessorin oder dem Titularprofessor zur Verbesserung der
-Leistungen eine Frist von einem Jahr ab Mitteilung des Entscheids ein.
-5 Bei erneut negativ ausfallender Überprüfung wird die oder der
-Betroffene schriftlich von der stellvertretenden Dekanin oder dem stellvertretenden Dekan über diesen Entscheid informiert und die Titularprofessur wird nicht weitergeführt.
+<sup>3</sup> Das Studiendekanat der Medizinischen Fakultät legt fest, welche Lehrveranstaltungen und Lehrtätigkeiten im Sinne von Abs. 1 anrechenbar sind.
 
-C. Rechtsstellung der Titularprofessorinnen und Titularprofessoren
-Führung
-des Titels
+<sup>4</sup> Die stellvertretende Dekanin oder der stellvertretende Dekan kann die Kandidierenden vom Nachweis der Lehrtätigkeit auf begründetes Gesuch hin ganz oder teilweise entbinden.
 
-§ 14. 1 Der Titel wird für die Dauer der Forschungs- und Lehrtätigkeit an der Universität Zürich, höchstens für sechs Jahre, verliehen.
-2 Die Titularprofessorinnen und Titularprofessoren haben bei Erreichen des gesetzlichen AHV-Rücktrittsalters das Recht, ihren Titel
-weiterzuführen (§ 3 Abs. 2 RVO TP).
+###### § 9 Unterlagen
 
-6
+<sup>1</sup> Die Kandidierenden haben folgende Unterlagen einzureichen:
 
-Verordnung über die Titularprofessur (TPV MeF)
+- a. Darstellung des bisherigen und geplanten zukünftigen Beitrags in Forschung und Lehre im eigenen Fachgebiet (4500–5000 Wörter) mit Angabe der entsprechenden Referenzen,
+- b. Curriculum vitae, mit Angaben zu allfälligen Preisen und Auszeichnungen,
+- c. Publikationsliste,
+- d. Aufstellung der eingeworbenen Drittmittel (aufgeschlüsselt nach Haupt- und Mitgesuchstellung),
+- e. Nachweis über die Lehrtätigkeit der letzten fünf Jahre, die pädagogisch-didaktischen Fähigkeiten sowie Angaben zu betreuten Bachelor- oder Masterarbeiten und Dissertationen,
+- f. Doktoratsurkunde, bei klinisch tätigen Personen zusätzlich Facharzttitel,
+- g. Erklärung, ob bereits ein anderes Ernennungs- oder Berufungsverfahren an der Universität Zürich oder einer anderen Hochschule eröffnet wurde,
+- h. Nachweis und Erläuterung der Verbindung zur Universität Zürich, zu einem der universitären Spitäler oder der Lehr- und Partnerspitäler der Medizinischen Fakultät,
+- i. das Gutachten der Fachvertreterin oder des Fachvertreters.
 
-415.434
+<sup>2</sup> Zu beachten sind auch weitere Informationen, die auf der Webseite der Medizinischen Fakultät publiziert sind.
 
-3 Beim Weggang von der Universität Zürich oder einem universitären Spital muss die Titularprofessorin oder der Titularprofessor mittels
-eines Antrags an die stellvertretende Dekanin oder den stellvertretenden Dekan auf Beibehaltung des Titels nachweisen, dass weiterhin Forschung und Lehre gemäss den Anforderungen von §§ 6–8 erbracht werden kann und wird. Wird dieser Nachweis nicht erbracht, erlischt das
-Recht zur Führung des Titels (§ 15 Abs. 3 RVO TP).
+<sup>3</sup> Formal ungenügende Gesuche werden zurückgewiesen.
 
-§ 15. Das Promotionsrecht für die Titularprofessorinnen und Titu- Promotionslarprofessoren richtet sich nach den entsprechenden Promotionsverord- recht
-nungen.
-§ 16. 1 Titularprofessorinnen und Titularprofessoren sind verpflich- Lehrtet, jährlich Lehrveranstaltungen im Umfang von mindestens 14 Stun- verpflichtung
-den im Rahmen der human-, zahn-, biomedizinischen oder chiropraktischen Grundausbildung durchzuführen.
-2 § 8 gilt sinngemäss.
+###### § 10 Begutachtung durch die Beförderungskommission
 
-D. Entzug der Titularprofessur
-§ 17. 1 Die Erweiterte Universitätsleitung kann auf Antrag der Wichtige
-Fakultät die Titularprofessur vor Ablauf der Geltungsdauer aus wichti- Gründe
-gen Gründen entziehen,
-2 Wichtige Gründe sind wissenschaftliches Fehlverhalten oder andere Gründe, welche die Interessen der Universität oder der Fakultät
-ernsthaft verletzen.
-§ 18. Das Verfahren richtet sich nach §§ 17 und 18 RVO TP.
+<sup>1</sup> Die Beförderungskommission prüft den wissenschaftlichen Leistungsausweis und die Befähigung der Kandidierenden, an der Universität Zürich in einem Fachgebiet Forschung und Lehre, gegebenenfalls neben der klinischen Dienstleistung, zu betreiben.
 
-Verfahren
+<sup>2</sup> Die Beförderungskommission überprüft insbesondere die Erfüllung der in §§ 6–8 genannten Voraussetzungen und gibt nach Einholung der Gutachten eine Stellungnahme zuhanden der Fakultätsversammlung ab. Besonderes Gewicht wird auf die schlüssige Darstellung des eigenen Beitrags in der Forschung, die eingeworbenen Drittmittel sowie die Qualität der Publikationsleistung gelegt.
 
-E. Schluss- und Übergangsbestimmungen
-§ 19. Für das Verfahren und den Rechtsschutz gelten §§ 19–21 Weitere
-Bestimmungen
-RVO TP.
-§ 20. 1 Diese Verordnung tritt nach der Genehmigung2 durch die Inkrafttreten
-Erweiterte Universitätsleitung am 1. Juli 2021 in Kraft.
-2 Das Reglement über die Ernennung zur Titularprofessorin oder
-zum Titularprofessor und die Führung dieses Titels an der Medizinischen Fakultät der Universität Zürich vom 3. Oktober 2006 wird auf
-das Datum des Inkrafttretens dieser Verordnung aufgehoben.
+<sup>3</sup> Gutachten werden eingeholt:
 
-1. 7. 21 - 113
+- a. über die Leistungen in Lehre und Forschung: bei der internen Fachvertreterin oder dem internen Fachvertreter,
+- b. über die Leistungen in der Forschung betreffend wissenschaftliche Sorgfalt, Forschungsleistung und Qualität der Forschung: bei mindestens einer auswärtigen Fachvertreterin oder einem auswärtigen Fachvertreter,
+- c. über die Leistungen in der Lehre: bei der Vizedekanin oder dem Vizedekan Lehre Klinik unter allfälligem Beizug von Lehrbescheinigungen einer anderen in- oder ausländischen Hochschule.
 
-7
+<sup>4</sup> Sofern nicht bereits eine mündliche Prüfung im Rahmen eines Habilitationsverfahrens stattgefunden hat, muss die Kandidatin oder der Kandidat eine mündliche Leistung gemäss § 9 Habilitationsordnung der Medizinischen Fakultät vom 13. Mai 2020[^5] erbringen.
 
-415.434
-Übergangsbestimmungen
+<sup>5</sup> Bei allen Begutachtenden muss ein Interessenkonflikt ausgeschlossen sein.
 
-Verordnung über die Titularprofessur (TPV MeF)
+###### § 11 Antragstellung an die Fakultätsversammlung
 
-§ 21. 1 Die bis zwölf Monate nach Inkrafttreten dieser Verordnung
-eröffneten Ernennungsverfahren richten sich nach dem bisherigen Reglement. Vorbehalten bleibt die RVO TP.
-2 Ernennungen zur Titularprofessorin oder zum Titularprofessor
-unterliegen seit dem 1. August 2017 einer Befristung auf höchstens sechs
-Jahre.
-3 Titularprofessuren, die vor dem 1. August 2017 verliehen wurden,
-sind bis 31. Juli 2023 befristet (§ 84 a Abs. 3 UniO4).
+<sup>1</sup> Bei positiver Stellungnahme der Beförderungskommission stellt die stellvertretende Dekanin oder der stellvertretende Dekan der Fakultätsversammlung den Antrag auf Zustimmung zur Ernennung. Die Fakultätsversammlung stellt danach Antrag zuhanden der Erweiterten Universitätsleitung.
 
-1
+<sup>2</sup> Bei ablehnender Stellungnahme der Beförderungskommission wird die Kandidatin oder der Kandidat von der stellvertretenden Dekanin oder dem stellvertretenden Dekan schriftlich informiert und zum Gespräch eingeladen. Falls die Kandidatin oder der Kandidat die Kandidatur nicht zurückzieht, wird der Antrag der Fakultätsversammlung zur Abstimmung vorgelegt. Über die Ablehnung entscheidet die Fakultätsversammlung abschliessend.
 
-OS 76, 217; Begründung siehe ABl 2021-05-21.
-Von der Erweiterten Universitätsleitung genehmigt am 11. Mai 2021.
-3 LS 415.11.
-4 LS 415.111.
-5 LS 415.24.
-6 LS 415.438.
-2
+###### § 12 Umschreibung einer Titularprofessur einer anderen Universität
 
-8
+<sup>1</sup> Personen, die bereits an einer anderen Hochschule im Rahmen eines gleichwertigen Verfahrens eine Titularprofessur erhalten haben, können diese umschreiben lassen.
+
+<sup>2</sup> Die stellvertretende Dekanin oder der stellvertretende Dekan prüft das Gesuch auf Umschreibung der Titularprofessur auf Vollständigkeit der Unterlagen gemäss § 9 und leitet es an den zuständigen Fachbereich sowie die Beförderungskommission mit einer Empfehlung über das Eintreten weiter.
+
+<sup>3</sup> Der Fachbereich prüft das Gesuch unter Rücksprache mit der Fachvertreterin oder dem Fachvertreter und gibt eine Empfehlung zuhanden der Beförderungskommission ab.
+
+<sup>4</sup> Die Beförderungskommission stellt gestützt auf das Ergebnis der Begutachtung gemäss § 11 Antrag an die Fakultätsversammlung.
+
+<sup>5</sup> Die mündliche Prüfung kann erlassen werden.
+
+<sup>6</sup> Die Fakultätsversammlung beschliesst auf Antrag der Beförderungskommission über die Ernennung zur Titularprofessorin oder zum Titularprofessor zuhanden der Erweiterten Universitätsleitung.
+
+<sup>7</sup> Über die Nichternennung entscheidet die Fakultätsversammlung abschliessend.
+
+###### § 13[^4] Verlängerung der Titularprofessur
+
+<sup>1</sup> Frühestens ein Jahr und spätestens ein halbes Jahr vor Ablauf der Titularprofessur kann die Titularprofessorin oder der Titularprofessor einen Antrag auf Verlängerung um höchstens sechs Jahre bei der stellvertretenden Dekanin oder dem stellvertretenden Dekan einreichen.
+
+<sup>2</sup> Voraussetzungen für die Verlängerung der Titularprofessur sind besondere Leistungen in der medizinischen Forschung oder Lehre zum Nutzen der Medizinischen Fakultät der UZH und des Netzwerks UMZH.
+
+<sup>3</sup> Das Prüfungsverfahren richtet sich sinngemäss nach § 5 Abs. 2 und 3. Die Beförderungskommission prüft, ob die Titularprofessorin oder der Titularprofessor weiterhin besondere Leistungen in der medizinischen Forschung oder Lehre zum Nutzen der Medizinischen Fakultät der UZH und des Netzwerks UMZH erbringt. In der Regel werden keine externen Gutachten eingeholt.
+
+###### § 13a[^6] Nichtverlängerung der Titularprofessur
+
+<sup>1</sup> Wenn die Voraussetzungen gemäss § 13 Abs. 2 nicht erfüllt sind, informiert die Beförderungskommission, nach Rücksprache mit der Titularprofessorin oder dem Titularprofessor, die stellvertretende Dekanin oder den stellvertretenden Dekan.
+
+<sup>2</sup> Diese oder dieser räumt der Titularprofessorin oder dem Titularprofessor zur Verbesserung der Leistungen eine Frist von einem Jahr ab Mitteilung des Entscheids ein.
+
+<sup>3</sup> Bei erneut negativ ausfallender Überprüfung wird die Gesuchstellerin oder der Gesuchsteller auf die Möglichkeit des Rückzugs des Gesuchs hingewiesen.
+
+<sup>4</sup> Zieht sie oder er das Gesuch nicht zurück, beschliesst die Fakultätsversammlung die Nichtverlängerung der Titularprofessur. Der Entscheid wird der oder dem Betroffenen mit Rechtsmittelbelehrung durch die stellvertretende Dekanin oder den stellvertretenden Dekan eröffnet.
+
+<sup>5</sup> Mit dem Eintritt der Rechtskraft des Entscheids erlischt das Recht zur Führung des Professorentitels.
+
+# C. Rechtsstellung der Titularprofessorinnen und Titularprofessoren
+
+###### § 14 Führung des Titels
+
+<sup>1</sup> Der Titel wird für die Dauer der Forschungs- und Lehrtätigkeit an der Universität Zürich, höchstens für sechs Jahre, verliehen.
+
+<sup>2</sup> Die Titularprofessorinnen und Titularprofessoren haben bei Erreichen des gesetzlichen AHV-Rücktrittsalters das Recht, ihren Titel weiterzuführen (§ 3 Abs. 2 RVO TP).
+
+<sup>3</sup> Beim Weggang von der Universität Zürich oder einem universitären Spital muss die Titularprofessorin oder der Titularprofessor mittels eines Antrags an die stellvertretende Dekanin oder den stellvertretenden Dekan auf Beibehaltung des Titels nachweisen, dass weiterhin Forschung und Lehre gemäss den Anforderungen von §§ 6–8 erbracht werden kann und wird. Wird dieser Nachweis nicht erbracht, erlischt das Recht zur Führung des Titels (§ 15 Abs. 3 RVO TP).
+
+###### § 15 Promotionsrecht
+
+Das Promotionsrecht für die Titularprofessorinnen und Titularprofessoren richtet sich nach den entsprechenden Promotionsverordnungen.
+
+###### § 16 Lehrverpflichtung
+
+<sup>1</sup> Titularprofessorinnen und Titularprofessoren sind verpflichtet, jährlich Lehrveranstaltungen im Umfang von mindestens 14 Stunden im Rahmen der human-, zahn-, biomedizinischen oder chiropraktischen Grundausbildung durchzuführen.
+
+<sup>2</sup> § 8 gilt sinngemäss.
+
+# D. Entzug der Titularprofessur
+
+###### § 17 Wichtige Gründe
+
+<sup>1</sup> Die Erweiterte Universitätsleitung kann auf Antrag der Fakultät die Titularprofessur vor Ablauf der Geltungsdauer aus wichtigen Gründen entziehen,
+
+<sup>2</sup> Wichtige Gründe sind wissenschaftliches Fehlverhalten oder andere Gründe, welche die Interessen der Universität oder der Fakultät ernsthaft verletzen.
+
+###### § 18 Verfahren
+
+Das Verfahren richtet sich nach §§ 17 und 18 RVO TP.
+
+# E. Schluss- und Übergangsbestimmungen
+
+###### § 19 Weitere Bestimmungen
+
+Für das Verfahren und den Rechtsschutz gelten §§ 19–21 RVO TP.
+
+###### § 20 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung[^7] durch die Erweiterte Universitätsleitung am 1. Juli 2021 in Kraft.
+
+<sup>2</sup> Das Reglement über die Ernennung zur Titularprofessorin oder zum Titularprofessor und die Führung dieses Titels an der Medizinischen Fakultät der Universität Zürich vom 3. Oktober 2006 wird auf das Datum des Inkrafttretens dieser Verordnung aufgehoben.
+
+###### § 21 Übergangsbestimmungen
+
+<sup>1</sup> Die bis zwölf Monate nach Inkrafttreten dieser Verordnung eröffneten Ernennungsverfahren richten sich nach dem bisherigen Reglement. Vorbehalten bleibt die RVO TP.
+
+<sup>2</sup> Ernennungen zur Titularprofessorin oder zum Titularprofessor unterliegen seit dem 1. August 2017 einer Befristung auf höchstens sechs Jahre.
+
+<sup>3</sup> Titularprofessuren, die vor dem 1. August 2017 verliehen wurden, sind bis 31. Juli 2023 befristet (§ 84 a Abs. 3 UniO[^8]).
+
+###### § 22[^6] Änderungen vom – 13. Dezember 2023
+
+<sup>1</sup> Die Änderungen vom 13. Dezember 2023 treten nach der Genehmigung durch die Erweiterte Universitätsleitung rückwirkend am 1. Januar 2024 in Kraft.
+
+<sup>2</sup> Über Gesuche um Verlängerung der Titularprofessur, die im Zeitpunkt des Inkrafttretens dieser Änderungen noch nicht erledigt sind, wird nach den revidierten Bestimmungen entschieden.
+
+[^1]: OS 76, 217; Begründung siehe ABl 2021-05-21.
+[^2]: LS 415.11.
+[^3]: LS 415.24.
+[^4]: Fassung gemäss B vom 13. Dezember 2023 (OS 79, 62; ABl 2024-02-09). In Kraft seit 1. Januar 2024.
+[^5]: LS 415.438.
+[^6]: Eingefügt durch B vom 13. Dezember 2023 (OS 79, 62; ABl 2024-02-09). In Kraft seit 1. Januar 2024.
+[^7]: Von der Erweiterten Universitätsleitung genehmigt am 11. Mai 2021.
+[^8]: LS 415.111.
