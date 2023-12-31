@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.212"
 title: "Ausführungsbestimmungen über die Berufsmaturitätsschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.212/versions/1522/show_as_json"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.212/versions/1840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13321"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Berufsmaturitätsschule
 
-vom 01.07.2021 (Stand 01.08.2021)
+vom 01.07.2021 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -104,31 +104,23 @@ beschliesst:
 <sup>1</sup> In die Berufsmaturitätsschule wird aufgenommen, wer:
 
 - a. über eine abgeschlossene, mindestens dreijährige Grundbildung mit Eidgenössischem Fähigkeitszeugnis (EFZ) verfügt und
-- b. die Aufnahmeprüfung bestanden hat oder von der Aufnahmeprüfung dispensiert worden ist.
+- b. \* die Aufnahmeprüfung bestanden hat oder prüfungsfrei aufgenommen wird.
 
 ###### Art. 10 Anmeldeverfahren (Art. 14 BMV)
 
 <sup>1</sup> Mit der Anmeldung beim Berufs- und Weiterbildungszentrum sind einzureichen:
 
 - a. eine Kopie des Eidgenössischen Fähigkeitszeugnisses (EFZ);
-- b. allenfalls das begründete Gesuch um Befreiung von der Aufnahmeprüfung mit den nötigen Unterlagen;
+- b. \* allenfalls das begründete Gesuch um prüfungsfreie Aufnahme mit den nötigen Unterlagen;
 - c. der Nachweis der Kostengutsprache bei ausserkantonalem Wohnsitz.
 
-###### Art. 11 Prüfungsfreie Aufnahme
+###### Art. 11 Aufnahmeverfahren \*
 
-<sup>1</sup> Über eine prüfungsfreie Aufnahme entscheidet das Amt für Berufsbildung bzw. die Dienststelle des Wohnsitzkantons.[^7]
+<sup>1</sup> Das Aufnahmeverfahren richtet sich für Personen mit Wohnsitz im Kanton nach den Ausführungsbestimmungen über die Aufnahme in Berufsmaturitätsschulen[^7]. \*
 
-###### Art. 12 Aufnahmeprüfung
+<sup>2</sup> Über die Aufnahme entscheidet das Amt für Berufsbildung bzw. die Dienststelle des Wohnsitzkantons. \*
 
-<sup>1</sup> Die Aufnahmeprüfung findet in der Regel im Frühling statt und wird zentralschweizerisch koordiniert.
-
-<sup>2</sup> Die Aufnahmeprüfung wird durch Lehrpersonen des Berufs- und Weiterbildungszentrums durchgeführt und beurteilt.
-
-<sup>3</sup> Der Prüfungsstoff entspricht dem geforderten Wissen am Schluss der Sekundarstufe I und umfasst, je nach Berufsmaturitäts-Ausrichtung, die Fächer Deutsch, Französisch, Englisch, Geometrie, Algebra und Arithmetik.
-
-<sup>4</sup> Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Noten mindestens 4,0 beträgt und nicht mehr als eine Fachnote unter 4,0 liegt.
-
-<sup>5</sup> Die Aufnahmeprüfung bleibt gültig für einen Ausbildungsbeginn in den zwei folgenden Schuljahren.
+###### Art. 12 \* …
 
 # 4. Unterricht
 
@@ -199,6 +191,12 @@ beschliesst:
 
 Ursprüngliche Fundstelle: OGS 2021, 25
 
+Ursprüngliches Inkrafttreten: 1. August 2021
+
+Geändert durch:
+
+- Nachtrag vom 5. Dezember 2023, in Kraft seit 1. Januar 2024 (OGS 2023, 39)
+
 OGS 2021, 25
 
 # Änderungstabelle - Nach Beschluss
@@ -206,12 +204,24 @@ OGS 2021, 25
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 01.07.2021 | 01.08.2021 | Erlass | Erstfassung | OGS 2021, 25 |
+| 05.12.2023 | 01.01.2024 | Art. 9 Abs. 1, b. | geändert | OGS 2023, 39 |
+| 05.12.2023 | 01.01.2024 | Art. 10 Abs. 1, b. | geändert | OGS 2023, 39 |
+| 05.12.2023 | 01.01.2024 | Art. 11 | Titel geändert | OGS 2023, 39 |
+| 05.12.2023 | 01.01.2024 | Art. 11 Abs. 1 | geändert | OGS 2023, 39 |
+| 05.12.2023 | 01.01.2024 | Art. 11 Abs. 2 | eingefügt | OGS 2023, 39 |
+| 05.12.2023 | 01.01.2024 | Art. 12 | aufgehoben | OGS 2023, 39 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.2021 | 01.08.2021 | Erstfassung | OGS 2021, 25 |
+| Art. 9 Abs. 1, b. | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 39 |
+| Art. 10 Abs. 1, b. | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 39 |
+| Art. 11 | 05.12.2023 | 01.01.2024 | Titel geändert | OGS 2023, 39 |
+| Art. 11 Abs. 1 | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 39 |
+| Art. 11 Abs. 2 | 05.12.2023 | 01.01.2024 | eingefügt | OGS 2023, 39 |
+| Art. 12 | 05.12.2023 | 01.01.2024 | aufgehoben | OGS 2023, 39 |
 
 [^1]: SR 412.10
 [^2]: SR 412.103.1
@@ -219,6 +229,6 @@ OGS 2021, 25
 [^4]: SR 412.103.1
 [^5]: SR 412.103.1
 [^6]: GDB 141.114
-[^7]: Ausführungsbestimmungen über die Aufnahme in Berufsmaturitätsschulen und Fachmittelschulen, GDB 416.213
+[^7]: Ausführungsbestimmungen über die Aufnahme in Berufsmaturitätsschulen, GDB 416.214
 [^8]: SR 412.103.1
 [^9]: SR 412.103.1
