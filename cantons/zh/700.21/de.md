@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/220794/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ wenn dies ausdrücklich bestimmt wird.
 4 Abweichungen von beachtlich erklärten Richtlinien und Normalien werden im baurechtlichen Entscheid kurz begründet; sieht der
 Anhang eine Orientierungspflicht vor, wird der bezeichneten Amtsstelle eine Kopie der Bewilligung zugestellt.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 1
 
@@ -136,7 +136,7 @@ a. Kochgelegenheiten mit Wasseranschluss, sofern keine Gemeinschaftsverpflegung 
 b. nach Geschlechtern getrennte Waschgelegenheiten und Abortanlagen,
 c. Aufenthaltsräume.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 3
 
@@ -219,7 +219,7 @@ gelten für
 A. Allgemein
 a. Bauten und Anlagen, die beheizt oder gekühlt werden,
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 5
 
@@ -294,8 +294,8 @@ von der Gemeinde behandelt.
 § 19 e.74 1 Das AWEL ist die kantonale Fachstelle für Radon. Es Radon
 a. sorgt für die Durchführung von Radonmessungen nach Art. 164 A. ZuständigAbs. 1–3 Strahlenschutzverordnung vom 26. April 2017 (StSV)15, keiten
 b. ordnet Radonsanierungen nach Art. 166 Abs. 2 und 3 StSV15 an.
-2 Das Amt für Wirtschaft und Arbeit (AWA) ist zuständig bei Industrie- und Gewerbebetrieben, die dem Arbeitsgesetz vom 13. März 196423
-unterstehen. Das AWEL unterstützt das AWA beim Vollzug.
+2 Das Amt für Wirtschaft (AWI)85 ist zuständig bei Industrie- und
+Gewerbebetrieben, die dem Arbeitsgesetz vom 13. März 196423 unterstehen. Das AWEL unterstützt das AWI85 beim Vollzug.
 § 19 f.74 Die Gebäudeeigentümer tragen die Kosten der Radon- B. Kosten
 messungen und der Sanierungsmassnahmen.
 
@@ -305,7 +305,7 @@ Laubengänge, brüstungslose Fenster, Treppen, Stützmauern, Schächte
 und Zugänge oder Zufahrten zu Hofunterkellerungen, sind so zu
 sichern, dass keine Absturzgefahr, insbesondere für Kinder, besteht.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 7
 
@@ -394,7 +394,7 @@ die einen getrennten Betrieb ermöglichen.59
 Anlage zur Nutzung der Abluftwärme auszurüsten, sofern der Abluftvolumenstrom mehr als 1000 m3/h und die Betriebsdauer mehr als
 500 Stunden pro Jahr beträgt. Dabei gelten mehrere getrennte einfache Abluftanlagen im gleichen Gebäude als eine Anlage.59
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 9
 
@@ -484,7 +484,7 @@ Betrieb zu untersagen.
 Hauskontrollheft eingetragen, in das die Behörden jederzeit Einblick
 nehmen können.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 11
 
@@ -581,7 +581,7 @@ zähler.
 A. Installations2 Alterssiedlungen mit einem überwiegenden Anteil an Gemeinpflicht79
 schaftsräumen gelten als eine Nutzeinheit.
 § 42 a.80
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 13
 
@@ -669,7 +669,7 @@ Energien bewilligt werden, wenn
 a. die Sicherheit von Personen, Tieren und Sachen oder der Schutz
 von technischen Einrichtungen den Betrieb einer Heizung im
 Freien mit nicht erneuerbaren Energien erfordert,
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 15
 
@@ -774,7 +774,7 @@ b. Für die Kosten der elektrischen Energie gilt der von der Eidgenössischen El
 für den Kanton Zürich für das Standardprodukt des zutreffenden
 Verbraucherprofils.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 17
 
@@ -863,7 +863,7 @@ c. bestätigt der Gemeinde und der Baudirektion jährlich für jeden
 Energielieferanten die Erfüllung der Vorgaben unter Angabe der
 gelieferten Mengen der zulässigen Brennstoffe pro Gemeinde,
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 19
 
@@ -960,7 +960,7 @@ Maschinen mit Verbrennungsmotoren sowie über die Lagerung der
 für sie bestimmten Treibstoffe (Garagenverordnung) vom 20. März
 1969.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 21
 
@@ -1024,7 +1024,7 @@ a. Die Anforderung gilt ebenfalls als erfüllt, wenn mit dem
 Hilfsprogramm Beleuchtung der Konferenz Kantonaler
 Energiefachstellen nachgewiesen wird, dass die Vorgabe
 an die spezifische Leistung pL eingehalten wird.
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 23
 
@@ -1121,7 +1121,7 @@ von Neubauten (§ 47 a sowie § 10 a EnerG und die entsprechenden Bestimmungen d
 sofern die Zielerreichung ausschliesslich mittels heizungstechnischer Massnahmen erfolgt; sind zur Zielerreichung
 auch andere Massnahmen erforderlich, gilt die Bestätigung nur in Kombination mit der Bestätigung der entsprechenden Fachbereiche,
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 25
 
@@ -1219,7 +1219,7 @@ Bauten und Anlagen auf belasteten Standorten (Art. 3, 5
 und 24 Altlasten-Verordnung vom 26. August 199818, § 236
 Abs. 1 PBG3 sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 19976).
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 27
 
@@ -1320,7 +1320,7 @@ Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). Bisherige §§ 42–
 48 Fassung gemäss RRB vom 3. Februar 1999 (OS 55, 108). In Kraft seit 1. April
 1999.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 29
 
@@ -1409,7 +1409,9 @@ seit 1. September 2022.
 seit 1. September 2022.
 84 Aufgehoben durch RRB vom 8. Juni 2022 (OS 77, 378; ABl 2022-06-10). In
 Kraft seit 1. September 2022.
+85 Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 550; ABl 2023-12-15).
+In Kraft seit 1. Januar 2024.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 31
