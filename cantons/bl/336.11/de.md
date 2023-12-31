@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "336.11"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2012-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/336.11/versions/230/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/336.11/versions/3709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2739"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die Wehrpflichtersatzabgabe
 
-Vom 27.09.2005 (Stand 01.01.2012)
+Vom 27.09.2005 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf Artikel 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:
 
 ###### § 1 Wehrpflichtersatzverwaltung
 
-<sup>1</sup> Die kantonale Behörde für die Wehrpflichtersatzabgabe ist das Amt für Militär und Bevölkerungsschutz (AMB), Bereich Zentrale Dienste (im Folgenden: Wehrpflichtersatzverwaltung).
+<sup>1</sup> Die für die Wehrpflichtersatzabgabe zuständige kantonale Behörde ist das Amt für Militär und Bevölkerungsschutz (AMB) (im Folgenden: Wehrpflichtersatzverwaltung). \*
 
 <sup>2</sup> Sie ist zuständig für:
 
@@ -30,25 +30,25 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf Artikel 74 Absatz 
 - e. den Erlass von Strafverfügungen;
 - f. sämtliche Massnahmen und Verfügungen, die das Bundesrecht dem Kanton überträgt und für die nachfolgend keine andere Behörde als zuständig erklärt wird.
 
-###### § 2 Zuständigkeit des Kreiskommandanten
+###### § 2 Zuständigkeit der Kreiskommandantin resp. des Kreiskommandanten \*
 
-<sup>1</sup> Der Kreiskommandant
+<sup>1</sup> Die Kreiskommandantin bzw. der Kreiskommandant: \*
 
-- a. meldet der Wehrpflichtersatzverwaltung alle relevanten Änderungen der Kontrolldaten von Ersatzpflichtigen;
-- b. wirkt mit bei der Behandlung von Erlassgesuchen betreffend Ersatzabgabe sowie bei Nachforschungen durch die Wehrpflichtersatzverwaltung.
+- a. \* meldet der Wehrpflichtersatzverwaltung alle relevanten Änderungen der Kontrolldaten von Ersatzpflichtigen.
+- b. \* …
 
-<sup>2</sup> Die Wehrpflichtersatzverwaltung stellt dem Kreiskommandanten die notwendigen Daten zur Verfügung.
+<sup>2</sup> Die Wehrpflichtersatzverwaltung stellt der Kreiskommandantin resp. dem Kreiskommandanten die notwendigen Daten zur Verfügung. \*
 
 ###### § 3 Zuständigkeit der kantonalen Steuerverwaltung
 
 <sup>1</sup> Die kantonale Steuerverwaltung meldet der Wehrpflichtersatzverwaltung von jedem im Kanton wohnhaften Ersatzpflichtigen:
 
-- a. die für die Veranlagung der Ersatzabgabe massgebenden Einkommensbestandteile aufgrund der Einschätzung zur direkten Bundessteuer oder, wenn keine solche vorliegt, aufgrund der Einschätzung zur Staatssteuer;
-- b. das Ergebnis von Revisionen für die direkte Bundessteuer oder für die Staatssteuer;
-- c. die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte Bundessteuer oder für die Staatssteuer;
+- a. \* die für die Veranlagung der Ersatzabgabe massgebenden Einkommensbestandteile aufgrund der Einschätzung zur direkten Bundessteuer;
+- b. \* das Ergebnis von Revisionen für die direkte Bundessteuer;
+- c. \* die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte Bundessteuer;
 - d. eingetretene Kapitalgewinne und Wertvermehrungen, die der direkten Bundessteuer unterliegen.
 
-<sup>2</sup> Die kantonale Steuerverwaltung gewährt der Wehrpflichtersatzverwaltung Einsicht in die Akten der direkten Bundessteuer und der Staatssteuer von Ersatzpflichtigen und ermöglicht den Zugriff auf alle für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe erforderlichen Daten.
+<sup>2</sup> Die kantonale Steuerverwaltung gewährt der Wehrpflichtersatzverwaltung Einsicht in die Akten der direkten Bundessteuer von Ersatzpflichtigen und ermöglicht den Zugriff auf alle für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe erforderlichen Daten. \*
 
 <sup>3</sup> Sofern das Steuererklärungsformular geändert wird, nimmt die kantonale Steuerverwaltung Rücksprache mit der Wehrpflichtersatzverwaltung.
 
@@ -68,7 +68,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf Artikel 74 Absatz 
 
 ###### § 7 Rechnungswesen
 
-<sup>1</sup> Die Wehrpflichtersatzverwaltung führt eine Buchhaltung über die eingegangenen Ersatzbeiträge, Gebühren und Bussen sowie über die rückerstatteten Beträge.
+<sup>1</sup> Die Wehrpflichtersatzverwaltung führt eine Buchhaltung über die eingegangenen Ersatzabgabebeträge, Gebühren und Bussen sowie über die rückerstatteten Beträge. \*
 
 <sup>2</sup> Die eingegangenen Beträge sind periodisch der Staatskasse zu überweisen.
 
@@ -82,9 +82,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf Artikel 74 Absatz 
 
 <sup>1</sup> Die Verordnung vom 3. September 1996[^6] über die Wehrpflichtersatzabgabe wird aufgehoben.
 
-###### § 11 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt am 1. Oktober 2005 in Kraft.
+###### § 11 \* …
 
 GS 35.0672
 
@@ -95,14 +93,38 @@ GS 35.0672
 | 27.09.2005 | 01.10.2005 | Erlass | Erstfassung | GS 35.0672 |
 | 22.02.2011 | 01.04.2011 | § 8 | aufgehoben | GS 37.401 |
 | 08.11.2011 | 01.01.2012 | § 6 | totalrevidiert | mit GS 37.681 |
+| 29.08.2023 | 01.01.2024 | § 1 Abs. 1 | geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 2 | Titel geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 2 Abs. 1 | geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 2 Abs. 1, Bst. a. | geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 2 Abs. 1, Bst. b. | aufgehoben | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 2 Abs. 2 | geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 1, Bst. a. | geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 1, Bst. b. | geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 1, Bst. c. | geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 2 | geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 1 | geändert | GS 2023.062 |
+| 29.08.2023 | 01.01.2024 | § 11 | aufgehoben | GS 2023.062 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 27.09.2005 | 01.10.2005 | Erstfassung | GS 35.0672 |
+| § 1 Abs. 1 | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
+| § 2 | 29.08.2023 | 01.01.2024 | Titel geändert | GS 2023.062 |
+| § 2 Abs. 1 | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
+| § 2 Abs. 1, Bst. a. | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
+| § 2 Abs. 1, Bst. b. | 29.08.2023 | 01.01.2024 | aufgehoben | GS 2023.062 |
+| § 2 Abs. 2 | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
+| § 3 Abs. 1, Bst. a. | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
+| § 3 Abs. 1, Bst. b. | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
+| § 3 Abs. 1, Bst. c. | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
+| § 3 Abs. 2 | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
 | § 6 | 08.11.2011 | 01.01.2012 | totalrevidiert | mit GS 37.681 |
+| § 7 Abs. 1 | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
 | § 8 | 22.02.2011 | 01.04.2011 | aufgehoben | GS 37.401 |
+| § 11 | 29.08.2023 | 01.01.2024 | aufgehoben | GS 2023.062 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 25.427, SGS 331
