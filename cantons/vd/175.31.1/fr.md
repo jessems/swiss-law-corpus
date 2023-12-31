@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "175.31.1"
 title: "RÈGLEMENT sur la comptabilité des communes"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/233041/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19683"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2006 jusqu'au 31.12.2023 (Actuelle)
-Document généré le : 11.12.2023
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 01.01.2024
 
 RÈGLEMENT
 sur la comptabilité des communes
@@ -30,7 +30,7 @@ Chapitre I
 Art. 1
 
 Champ d'application
-5
+5, 7
 
 1 Les dispositions du présent règlement fixent les règles relatives à l'établissement du budget et du
 
@@ -38,6 +38,11 @@ plan des dépenses d'investissements et à la tenue des comptes des communes, de
 communes, des confréries, des associations de communes, des fédérations de communes et des
 agglomérations.
 2 Les ententes intercommunales sont également soumises au présent règlement.
+
+3 En dérogation au présent règlement, les collectivités publiques mentionnées aux alinéas précédents
+
+peuvent établir leurs budgets et tenir leurs comptes selon les dispositions du manuel MCH2 édité par
+la Direction générale des affaires institutionnelles et des communes.
 
 Art. 2
 
@@ -58,6 +63,12 @@ et des dettes communales.
 2 Les règles suivantes sont, en outre, applicables:
 
 5
+7
+
+Modifié par le règlement du 22.02.2006 entré en vigueur le 01.03.2006
+Modifié par le règlement du 29.11.2023 entré en vigueur le 01.01.2024
+
+1
 
 a.
 
@@ -67,10 +78,6 @@ ainsi que le bilan sont établis pour l'année civile;
 b.
 
 la comptabilité est tenue en partie double;
-
-Modifié par le règlement du 22.02.2006 entré en vigueur le 01.03.2006
-
-1
 
 c.
 
@@ -136,15 +143,16 @@ Art. 10
 Dépassement de crédit
 
 1 La municipalité veille à ce que les crédits accordés ne soient pas dépassés.
-2 Lorsqu'un crédit est épuisé, il ne peut être engagé de dépenses supplémentaires sans l'autorisation
-
-préalable du conseil général ou communal, sous réserve des dispositions de l'article 11.
 
 5
 
 Modifié par le règlement du 22.02.2006 entré en vigueur le 01.03.2006
 
 2
+
+2 Lorsqu'un crédit est épuisé, il ne peut être engagé de dépenses supplémentaires sans l'autorisation
+
+préalable du conseil général ou communal, sous réserve des dispositions de l'article 11.
 
 Art. 11
 
@@ -215,20 +223,37 @@ Modifié par le règlement du 08.10.1982 entré en vigueur le 08.10.1982
 
 Art. 17
 
-3
+3, 7
 
-1 Les investissements obligatoirement amortissables portés à l'actif du bilan doivent être amortis dans
+1 Les durées d'amortissement des investissements obligatoirement amortissables portés à l'actif du
 
-les délais suivants:
+bilan (y compris stations d'épuration, réseaux d'eau et chauffages à distance) sont fixées en fonction
+de la catégorie d'immobilisations dans l'annexe 1.
 a.
 
-dix ans au plus pour le mobilier, l'équipement et les installations techniques, les machines, les
-véhicules, les subventions, les participations et les indemnités d'expropriation;
+...
 
 b.
 
-trente ans au plus pour les ouvrages de génie civil et d'assainissement, les bâtiments et
-constructions. Ce délai peut être prolongé très exceptionnellement par le Conseil d'Etat.
+...
+
+2 Le département peut exceptionnellement autoriser des durées d'amortissement spécifiques pour des
+
+immobilisations n'ayant pas de catégorie correspondante ou assimilable dans l'annexe 1.
+
+3 Les investissements dans les infrastructures gazières sont amortis conformément au document de
+
+base Standard de la branche régissant le calcul de la rétribution pour l'utilisation des réseaux de gaz
+locaux, édité par l'Association suisse de l'industrie gazière, dans sa teneur au 1er novembre 2018.
+
+4 Les investissements dans les infrastructures électriques sont amortis conformément au schéma de
+
+calcul des coûts pour les gestionnaires de réseau de distribution CH, édité par l'Association des
+entreprises électriques suisses, édition 2023.
+
+5 Les durées d'amortissement prévues par les préavis adoptés par le conseil général ou communal
+
+avant le 1er janvier 2024 continuent à s'appliquer et ne peuvent pas être modifiées.
 
 Chapitre IV
 Art. 18
@@ -264,6 +289,14 @@ Art. 20
 
 plus tard le 31 décembre. Ce dernier les adresse immédiatement au département.
 
+3
+7
+
+Modifié par le règlement du 12.06.1987 entré en vigueur le 12.06.1987
+Modifié par le règlement du 29.11.2023 entré en vigueur le 01.01.2024
+
+4
+
 Chapitre V
 Art. 21
 
@@ -281,15 +314,7 @@ Structure 5
 
 a.
 
-3
-5
-
 du compte de fonctionnement;
-
-Modifié par le règlement du 12.06.1987 entré en vigueur le 12.06.1987
-Modifié par le règlement du 22.02.2006 entré en vigueur le 01.03.2006
-
-4
 
 b.
 
@@ -351,6 +376,14 @@ vérification aisée de la comptabilité.
 
 2 Tous ces documents sont soigneusement conservés et classés dans les archives communales.
 
+5
+6
+
+Modifié par le règlement du 22.02.2006 entré en vigueur le 01.03.2006
+Modifié par le règlement du 07.06.2006 entré en vigueur le 01.07.2006
+
+5
+
 Art. 24
 
 Compte du fonctionnement
@@ -375,12 +408,6 @@ Art. 25
 Bilan
 
 1 Le bilan est établi au 31 décembre de chaque année.
-
-6
-
-Modifié par le règlement du 07.06.2006 entré en vigueur le 01.07.2006
-
-5
 
 Art. 26
 
@@ -452,6 +479,8 @@ h.
 
 les subventions et autres participations à amortir;
 
+6
+
 i.
 
 les avances temporaires de trésorerie destinées à financer des tâches publiques légalement
@@ -478,8 +507,6 @@ les comptes bancaires;
 c.
 
 les emprunts consolidés;
-
-6
 
 d.
 
@@ -526,6 +553,9 @@ Débit 1
 1 Le tableau des investissements comprend, au débit, les dépenses pour l'achat, la création ou
 
 l'amélioration des biens du patrimoine administratif, comptabilisées à l'actif du bilan, soit:
+
+1
+
 a.
 
 les ouvrages de génie civil et d'assainissement, y compris les terrains;
@@ -549,6 +579,10 @@ le mobilier, les machines et les véhicules;
 f.
 
 les marchandises et approvisionnements;
+
+Modifié par le règlement du 08.10.1982 entré en vigueur le 08.10.1982
+
+7
 
 g.
 
@@ -575,13 +609,7 @@ Crédit
 
 a.
 
-1
-
 la valeur comptable des actifs du patrimoine administratif transféré au patrimoine financier;
-
-Modifié par le règlement du 08.10.1982 entré en vigueur le 08.10.1982
-
-7
 
 b.
 
@@ -655,6 +683,8 @@ i.
 
 tous autres inventaires.
 
+8
+
 Art. 34
 
 2, 4
@@ -671,14 +701,6 @@ Examen des comptes 2
 1 La commission de gestion procède à un examen approfondi des comptes. Cet examen peut être
 
 confié, le cas échéant, à la commission des finances.
-
-2
-4
-
-Modifié par le règlement du 16.11.1984 entré en vigueur le 16.11.1984
-Modifié par le règlement du 29.10.2003 entré en vigueur le 01.01.2004
-
-8
 
 Art. 35a
 
@@ -727,6 +749,14 @@ en copie à chaque conseiller dix jours au moins avant la délibération ou tenu
 disposition des membres du conseil.
 2 La municipalité a le droit d'être entendue sur la gestion et les comptes.
 
+2
+4
+
+Modifié par le règlement du 16.11.1984 entré en vigueur le 16.11.1984
+Modifié par le règlement du 29.10.2003 entré en vigueur le 01.01.2004
+
+9
+
 Art. 37
 
 5
@@ -741,17 +771,6 @@ Contrôle par le préfet 4
 
 sont soumis à l'examen et au visa du préfet au plus tard le 15 juillet de chaque année, accompagnés, le
 cas échéant, du rapport de révision.
-
-2
-4
-5
-
-Modifié par le règlement du 16.11.1984 entré en vigueur le 16.11.1984
-Modifié par le règlement du 29.10.2003 entré en vigueur le 01.01.2004
-Modifié par le règlement du 22.02.2006 entré en vigueur le 01.03.2006
-
-9
-
 2 Dans le même délai, la municipalité lui remet les résumés des comptes communaux sur les formules
 
 officielles fournies par le département.
@@ -803,6 +822,14 @@ après en avoir pris connaissance.
 
 4 Les frais d'expertise sont à la charge de la commune.
 
+5
+4
+
+Modifié par le règlement du 22.02.2006 entré en vigueur le 01.03.2006
+Modifié par le règlement du 29.10.2003 entré en vigueur le 01.01.2004
+
+10
+
 Art. 43
 
 Boursier 5
@@ -811,12 +838,6 @@ Boursier 5
 
 Art. 44
 1 Le boursier ne peut être une personne morale.
-
-5
-
-Modifié par le règlement du 22.02.2006 entré en vigueur le 01.03.2006
-
-10
 
 Art. 45
 
@@ -873,10 +894,189 @@ Art. 50
 
 pauvres, fondations et fonds spéciaux gérés par les communes ou municipalités est abrogé.
 
+5
+
+Modifié par le règlement du 22.02.2006 entré en vigueur le 01.03.2006
+
+11
+
 Art. 51
 1 La bourse des pauvres devra être intégrée au bilan de la commune au plus tard le 1er janvier 1981.
 
 Art. 52
 1 Le Département de l'intérieur et de la santé publique[C] est chargé de l'exécution du présent règlement.
 
-11
+Annexes 7
+1. Annexe 1
+
+7
+
+Modifié par le règlement du 29.11.2023 entré en vigueur le 01.01.2024
+
+12
+
+Annexe 1
+
+Durées d’amortissement générales par catégorie d’immobilisations
+Catégorie d'immobilisations
+Terrains
+
+Durée d'amortissement
+(en années)
+Aucun amortissement
+
+Bâtimentsa, terrains bâtis
+
+Travaux de génie civil
+
+30
+
+Routesb
+
+20-40 (l'application d'une durée
+différente de 40 ans doit pouvoir
+être justifiée)
+
+Canaux
+
+40
+
+Ponts
+
+40
+
+Travaux de menue importance
+
+10
+
+Biens meubles, machines, véhicules
+
+Immobilisations incorporelles
+
+4-10 (au cas par cas)
+
+Plan d'aménagement local
+et régional, autres plans
+
+10
+
+Autres : Droit de brevet, de
+raison de commerce,
+d'édition, de concession, de
+licence et autres droits
+d'utilisation, goodwill, etc.
+
+5
+
+Logiciels et matériel informatique
+
+5
+
+Installations traitement des déchets
+
+30
+
+a : y compris panneaux photovoltaïques. b : y compris éclairages routiers.
+
+Durées d’amortissement spécifiques pour les chauffages à distance (CAD)
+Catégorie d’immobilisations
+
+Durée d'amortissement
+(en années)
+
+Bâtiments de production
+
+50
+
+Installations techniques
+
+30
+
+Chaufferie < à 24 MWh
+
+25
+
+Chaufferie > à 24 MWh
+
+40
+
+Calculateurs et sondes
+
+15
+
+Réseau CAD – 175°
+
+50
+
+Réseau CAD – 130° sous caniveau
+
+50
+
+Réseau CAD – 130° pré isolé
+
+35
+
+Réseau CAD – 90° pré isolé
+
+35
+
+Installations liées à la production
+
+25
+
+Chaudières à bois
+
+15
+
+Chaudière à gaz
+
+30
+
+Pompes à chaleur
+
+20
+
+Durées d’amortissement spécifiques pour STEP et réseaux d’eau
+Durée d'amortissement
+(en années)
+
+Catégorie d’immobilisations
+Bâtiments administratifs
+
+30
+
+Ouvrages d'exploitation (gros œuvre)
+
+40
+
+Ouvrages sous-lacustre, captages, puits
+
+40
+
+Partie mécanique et électromécanique
+
+20
+
+Partie électromécanique en milieu agressif
+
+20
+
+Conduites d'eau potable ou d'évacuation, hydrantes
+
+60
+
+Réservoirs partie génie civil
+
+Structure
+
+60
+
+Réservoirs partie appareillage
+
+Machinerie
+
+30
+
+Organes de mesures, commandes et de régulation (MCR)
+
+15
