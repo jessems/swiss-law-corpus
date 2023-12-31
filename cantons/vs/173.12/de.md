@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.12"
 title: "Gesetz betreffend die Gehälter der Gerichtsbehörden und der Vertreter der Staatsanwaltschaft"
 lang: "de"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.12/versions/1657/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.12/versions/3264/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18916"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>betreffend die Gehälter der Gerichtsbehörden und der Vertreter der Staatsanwaltschaft
 
-vom 10.09.2010 (Stand 01.01.2013)
+vom 10.09.2010 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -99,6 +99,8 @@ verordnet:[^1]
 
 <sup>5</sup> Das Jahresgehalt der Substituten I und II wird gemäss Artikel 5 festgelegt.
 
+<sup>6</sup> Das Jahresgehalt der Gerichtsschreiber I und II wird gemäss Artikel 6 festgelegt. \*
+
 ###### Art. 8 Ersatzrichter am Kantonsgericht
 
 <sup>1</sup> Ersatzrichter am Kantonsgericht beziehen nebst Spesenentschädigung folgende Entschädigungen:
@@ -113,9 +115,9 @@ verordnet:[^1]
 
 <sup>4</sup> Das Kantonsgericht legt die Entschädigungen für die Ersatzrichter fest. In besonderen Fällen kann es die Entschädigungen erhöhen oder eine jährliche Pauschalentschädigung festlegen, wobei diese das Gehalt eines Kantonsrichters einschliesslich die Grundbesoldung nicht übersteigen dürfen.
 
-###### Art. 9 Ersatzrichter an erstinstanzlichen Gerichten und ausserordentliche Staatsanwälte
+###### Art. 9 Ersatzrichter an erstinstanzlichen Gerichten, ausserordentliche Staatsanwälte und Beisitzer \*
 
-<sup>1</sup> Ersatzrichter sowie Beisitzer an erstinstanzlichen Gerichten und ausserordentliche Staatsanwälte beziehen nebst Spesenentschädigung folgende Entschädigungen:
+<sup>1</sup> Ersatzrichter an erstinstanzlichen Gerichten sowie ausserordentliche Staatsanwälte und Beisitzer beziehen nebst Spesenentschädigung folgende Entschädigungen: \*
 
 - a) 500 Franken pro Tag;
 - b) 300 Franken pro Halbtag;
@@ -239,7 +241,9 @@ verordnet:[^1]
 | Staatsanwalt | Fr. 135'344.40 | Fr. 189'481.90 |
 | Substitut I (Klasse 2) | Fr. 123'483.10 | Fr. 172'876.35 |
 | Substitut II (Klasse 3) | Fr. 119'423.85 | Fr. 167'193.40 |
-| \*\*Zusätzliche Pauschale | Der Inhaber dieses Amtes bezieht eine zusätzliche jährliche Pauschalentschädigung von Fr. 5'000.-, die indexiert wird | Der Inhaber dieses Amtes bezieht eine zusätzliche jährliche Pauschalentschädigung von Fr. 5'000.-, die indexiert wird |
+| Gerichtsschreiber I (Klasse 4) \* | Fr. 115'499.15 \* | Fr. 161'698.80 \* |
+| Gerichtsschreiber II (Klasse 5) \* | Fr. 111'699.90 | Fr. 156'379.85 |
+| \*\*Zusätzliche Pauschale \* | Der Inhaber dieses Amtes bezieht eine zusätzliche jährliche Pauschalentschädigung von Fr. 5'000.-, die indexiert wird. | Der Inhaber dieses Amtes bezieht eine zusätzliche jährliche Pauschalentschädigung von Fr. 5'000.-, die indexiert wird. |
 
 CSW BO/Abl. 38/2010, 52/2010
 
@@ -249,6 +253,14 @@ CSW BO/Abl. 38/2010, 52/2010
 |---|---|---|---|---|
 | 10.09.2010 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 38/2010, 52/2010 |
 | 13.09.2012 | 01.01.2013 | Art. 1 Abs. 4 | geändert | BO/Abl. 39/2012, 52/2012 |
+| 11.03.2022 | 01.01.2024 | Art. 9 | Titel geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 9 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 07.09.2023 | 01.01.2024 | Art. 7 Abs. 6 | eingefügt | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 Abs. 1, Tabelle, "Gerichtsschreiber I (Klasse 4)" | umbenannt | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 Abs. 1, Tabelle, "Gerichtsschreiber I (Klasse 4)" / "Minimum Jahresgehalt (inklusive 13. Monatslohn)" | geändert | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 Abs. 1, Tabelle, "Gerichtsschreiber I (Klasse 4)" / "Maximum Jahresgehalt (inklusive 13. Monatslohn)" | geändert | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 Abs. 1, Tabelle, "Gerichtsschreiber II (Klasse 5)" | eingefügt | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 Abs. 1, Tabelle, "\*\*Zusätzliche Pauschale" | eingefügt | RO/AGS 2023-130 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -256,5 +268,13 @@ CSW BO/Abl. 38/2010, 52/2010
 |---|---|---|---|---|
 | Erlass | 10.09.2010 | 01.01.2011 | Erstfassung | BO/Abl. 38/2010, 52/2010 |
 | Art. 1 Abs. 4 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
+| Art. 7 Abs. 6 | 07.09.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-130 |
+| Art. 9 | 11.03.2022 | 01.01.2024 | Titel geändert | RO/AGS 2022-102 |
+| Art. 9 Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
+| Art. A2-1 Abs. 1, Tabelle, "Gerichtsschreiber I (Klasse 4)" | 07.09.2023 | 01.01.2024 | umbenannt | RO/AGS 2023-130 |
+| Art. A2-1 Abs. 1, Tabelle, "Gerichtsschreiber I (Klasse 4)" / "Minimum Jahresgehalt (inklusive 13. Monatslohn)" | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
+| Art. A2-1 Abs. 1, Tabelle, "Gerichtsschreiber I (Klasse 4)" / "Maximum Jahresgehalt (inklusive 13. Monatslohn)" | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
+| Art. A2-1 Abs. 1, Tabelle, "Gerichtsschreiber II (Klasse 5)" | 07.09.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-130 |
+| Art. A2-1 Abs. 1, Tabelle, "\*\*Zusätzliche Pauschale" | 07.09.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-130 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
