@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.01"
 title: "LOI sur l'exécution des condamnations pénales"
 lang: "fr"
-version: "2023-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bfebb3b2-8ac0-4a71-a1a8-d79212386339/html"
+version: "2024-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.01?id=29de99b6-f6aa-48a2-86df-9b223eb3a7c9"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18439"
 format: "portal-html"
 ---
@@ -676,7 +676,7 @@ décrète
 
 ###### Art. 37 …[^62]
 
-## Chapitre III Auprès de la Chambre des recours pénale[^63]
+## Chapitre III Auprès du Tribunal cantonal[^63]
 
 ###### Art. 38 Des décisions susceptibles de recours[^64]
 
@@ -684,22 +684,28 @@ décrète
 
 - les décisions rendues par l'Office d'exécution des peines ;
 - les décisions rendues sur recours par le Service pénitentiaire ;
-- les décisions rendues par le juge d'application des peines et par le collège des juges d'application des peines ;
-- les décisions judiciaires indépendantes rendues postérieurement au jugement par le tribunal d'arrondissement et le président du tribunal d'arrondissement.
+- les décisions rendues par le juge d'application des peines et par le collège des juges d'application des peines qui ne peuvent pas faire l'objet d'un appel;
+- ...
 
 <sup>2</sup> La procédure est régie par les dispositions du CPP[^12] relatives au recours.
 
-<sup>3</sup> En matière de sanctions disciplinaires, les motifs de recours sont limités à ceux fixés aux articles 95 et 97 de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF)[^65] .
+<sup>3</sup> ...
 
 <sup>4</sup> Lorsque le recours porte sur la réintégration d'une personne condamnée en régime ordinaire d'exécution de peine ou de mesure, les décisions sur effet suspensif sont prises à trois juges.
+
+###### Art. 38a Des décisions susceptibles d'appel[^65]
+
+<sup>1</sup> Peuvent faire l'objet d'un appel au Tribunal cantonal, conformément au CPP, les décisions judiciaires indépendantes rendues postérieurement au jugement.
+
+<sup>2</sup> La procédure est régie par les dispositions du CPP relatives à l'appel.
 
 ###### Art. 39 …[^66]
 
 ###### Art. 39a Participation du Ministère public[^67]
 
-<sup>1</sup> Si le recours n'est pas manifestement irrecevable ou mal fondé, le Tribunal cantonal communique les recours au Ministère public et lui fixe un délai pour se déterminer.
+<sup>1</sup> Si le recours ou l'appel n'est pas manifestement irrecevable ou mal fondé, le Tribunal cantonal le communique au Ministère public et lui fixe un délai pour se déterminer.
 
-<sup>2</sup> Les arrêts sur recours sont notifiés au Ministère public.
+<sup>2</sup> Les arrêts sur recours ou appel sont notifiés au Ministère public.
 
 # Titre V Dispositions finales
 
@@ -851,10 +857,11 @@ décrète
 [^61]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Art. 36; entrée en vigueur au 01.09.2015)
 [^62]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009) / Modif. 2 du 19.05.2009 (Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Art. 37; entrée en vigueur au 01.09.2015)
 [^63]: Historique: Modif. 2 du 19.05.2009 (Modification ; entrée en vigueur au 01.01.2011) / Modif. 8 du 05.11.2024 (Modification ; entrée en vigueur au 01.01.2024)
-[^64]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Introduction Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1,2; entrée en vigueur au 01.09.2015; Introduction Al. 4; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Modification Al. 4; entrée en vigueur au 01.07.2023) / Modif. 8 du 05.11.2024 (Modification Al. 1, Tiret 3; entrée en vigueur au 01.01.2024; Abrogation Al. 1, Tiret 4; entrée en vigueur au 01.01.2024; Abrogation Al. 3; entrée en vigueur au 01.01.2024; Introduction Art. 38a; entrée en vigueur au 01.01.2024)
-[^65]: Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
+[^64]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Introduction Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1,2; entrée en vigueur au 01.09.2015; Introduction Al. 4; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Modification Al. 4; entrée en vigueur au 01.07.2023) / Modif. 8 du 05.11.2024 (Modification Al. 1, Tiret 3; entrée en vigueur au 01.01.2024; Abrogation Al. 1, Tiret 4; entrée en vigueur au 01.01.2024; Abrogation Al. 3; entrée en vigueur au 01.01.2024)
+[^65]: Historique: Modif. 8 du 05.11.2024 (Introduction tArt; entrée en vigueur au 01.01.2024; Introduction Al. 1-2; entrée en vigueur au 01.01.2024; Introduction Art. 38a; entrée en vigueur au 01.01.2024)
 [^66]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 39; entrée en vigueur au 01.01.2011)
-[^67]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 39a; entrée en vigueur au 01.09.2015) / Modif. 8 du 05.11.2024 (Introduction Art. 38a; entrée en vigueur au 01.01.2024; Modification Al. 1-2; entrée en vigueur au 01.01.2024)
+[^67]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 39a; entrée en vigueur au 01.09.2015) / Modif. 8 du 05.11.2024 (Modification Al. 1-2; entrée en vigueur au 01.01.2024)
 [^68]: Historique: Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
 [^69]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
 [^70]: Voir aussi BLV 340.100 sur les établissements pénitentiaires
+[^71]: Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
