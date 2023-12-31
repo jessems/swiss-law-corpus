@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.1"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/237325/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18285"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Staats- und Gemeindesteuern
 (Steuergesetz; StG)
-vom 14. September 1992 (Stand 1. Januar 2023)
+vom 14. September 1992 (Stand 1. Januar 2024)
 
 1. Teil: Staatssteuern
 1.1. Allgemeine Bestimmungen
@@ -798,17 +798,17 @@ oder aus dem Vermögen bestritten wurde.
 
 1.2.2.4. Sozialabzüge
 § 36
-Sozialabzüge1)
+Sozialabzüge1) *
 1 … *
 2 Vom Reineinkommen werden abgezogen: *
 1. * für nicht selbständig besteuerte, für in Ausbildung stehende oder erwerbsunfähige Kinder, für deren Unterhalt der Steuerpflichtige aufkommt,
-a.
+a. *
 je Kind
 Fr. 7'300
-b.
+b. *
 der Abzug erhöht sich für jedes in Ausbildung stehende Kind nach Vollendung des 16. Altersjahres auf
 Fr. 8'300
-c.
+c. *
 und nach Vollendung des 20. Altersjahres bis höchstens zum vollendeten 26. Altersjahr auf
 Fr. 10'400
 2. * für erwerbsunfähige und unterstützungsbedürftige Personen,
@@ -816,8 +816,7 @@ für deren Unterhalt der Steuerpflichtige zur Hauptsache aufkommt; der Abzug kan
 Ehegatten und für Kinder, für die ein Abzug nach
 Abs. 2 Ziff. 1 gewährt wird,
 Fr. 2'700
-3.
-von im AHV-Alter stehenden, erwerbsunfähigen oder verwitweten Steuerpflichtigen Fr. 4'200; beträgt das Reineinkommen mehr als Fr. 16'700, bei
+3. * von im AHV-Alter stehenden, erwerbsunfähigen oder verwitweten Steuerpflichtigen Fr. 4'200; beträgt das Reineinkommen mehr als Fr. 16'700, bei
 Steuerpflichtigen in ungetrennter Ehe mehr als Fr. 24'000, ermässigt sich der
 Abzug je Fr. 1'000 Mehreinkommen um Fr. 200
 4.–5. *…
@@ -846,24 +845,16 @@ Abs. 2 Ziff. 1 ihm zu. Bei getrennt besteuerten Pflichtigen mit gemeinsamer elte
 
 1.2.2.5. Steuerberechnung
 § 37 *
-Tarif 1)
+Tarif 1) *
 1 Die einfache Steuer vom Einkommen beträgt: *
-1.
-Fr. 0 bis Fr. 12'100 und 2 % für den Mehrbetrag
-2.
-Fr. 48 bis Fr. 14'500 und 3 % für den Mehrbetrag
-3.
-Fr. 111 bis Fr. 16'600 und 4 % für den Mehrbetrag
-4.
-Fr. 195 bis Fr. 18'700 und 5 % für den Mehrbetrag
-5.
-Fr. 300 bis Fr. 20'800 und 6 % für den Mehrbetrag
-6.
-Fr. 1'236 bis Fr. 36'400 und 7 % für den Mehrbetrag
-7.
-Fr. 4'519 bis Fr. 83'300 und 7.5 % für den Mehrbetrag
-8.
-Fr. 10'001.50 bis Fr. 156'400 und 8 % für den Mehrbetrag
+1. * Fr. 0 bis Fr. 12'100 und 2 % für den Mehrbetrag
+2. * Fr. 48 bis Fr. 14'500 und 3 % für den Mehrbetrag
+3. * Fr. 111 bis Fr. 16'600 und 4 % für den Mehrbetrag
+4. * Fr. 195 bis Fr. 18'700 und 5 % für den Mehrbetrag
+5. * Fr. 300 bis Fr. 20'800 und 6 % für den Mehrbetrag
+6. * Fr. 1'236 bis Fr. 36'400 und 7 % für den Mehrbetrag
+7. * Fr. 4'519 bis Fr. 83'300 und 7.5 % für den Mehrbetrag
+8. * Fr. 10'001.50 bis Fr. 156'400 und 8 % für den Mehrbetrag
 2 Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für
 verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige
 Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, wird
@@ -4167,6 +4158,7 @@ d.
 § 34 Abs. 1, 15.
 § 34 Abs. 1, 16.
 § 34 Abs. 2
+§ 36
 § 36 Abs. 1
 § 36 Abs. 1
 § 36 Abs. 1, 2.
@@ -4175,25 +4167,24 @@ d.
 § 36 Abs. 2, 1.
 § 36 Abs. 2, 1.
 § 36 Abs. 2, 1.
+§ 36 Abs. 2, 1.,
+a.
+§ 36 Abs. 2, 1.,
+a.
+§ 36 Abs. 2, 1.,
+b.
+§ 36 Abs. 2, 1.,
+b.
+§ 36 Abs. 2, 1.,
+c.
+§ 36 Abs. 2, 1.,
+c.
 § 36 Abs. 2, 2.
 § 36 Abs. 2, 2.
 § 36 Abs. 2, 2.
-§ 36 Abs. 2, 4.
-§ 36 Abs. 2, 5.
-§ 36 Abs. 2, 5.
-§ 36 Abs. 3
-§ 36 Abs. 4
-§ 36 Abs. 4
-§ 36 Abs. 7
-§ 37
-§ 37
-§ 37
-§ 37
-§ 37 Abs. 1
-§ 38a
-§ 38b
-§ 38b Abs. 1
-§ 39
+§ 36 Abs. 2, 2.
+§ 36 Abs. 2, 3.
+§ 36 Abs. 2, 3.
 
 90
 
@@ -4262,6 +4253,7 @@ ABl. 38/2019
 26.08.2020
 22.04.2015
 30.06.2004
+22.11.2022
 06.05.1998
 30.06.2004
 12.09.2001
@@ -4270,25 +4262,7 @@ ABl. 38/2019
 24.05.2000
 12.09.2001
 30.06.2004
-12.09.2001
-30.06.2004
-14.08.2013
-09.06.2010
-30.06.2004
-09.06.2010
-06.05.1998
-06.05.1998
-12.09.2001
-30.06.2004
-06.05.1998
-30.06.2004
-14.09.2005
-09.06.2010
-15.08.2007
-15.08.2007
-15.08.2007
-09.06.2010
-06.05.1998
+22.11.2022
 
 01.01.2020
 01.01.2011
@@ -4297,6 +4271,7 @@ ABl. 38/2019
 01.01.2021
 01.01.2016
 01.01.2005
+01.01.2023
 01.01.2001
 01.01.2005
 01.01.2002
@@ -4305,25 +4280,7 @@ ABl. 38/2019
 01.01.2001
 01.01.2002
 01.01.2005
-01.01.2002
-01.01.2005
-01.01.2014
-01.01.2011
-01.01.2005
-01.01.2011
-01.01.1999
-01.01.1999
-01.01.2002
-01.01.2005
-01.01.2001
-01.01.2005
-01.01.2007
-01.01.2011
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.1999
+01.01.2023
 
 aufgehoben
 eingefügt
@@ -4332,6 +4289,7 @@ geändert
 geändert
 eingefügt
 aufgehoben
+Titel geändert
 geändert
 aufgehoben
 geändert
@@ -4339,24 +4297,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 
@@ -4367,6 +4307,7 @@ ABl. 18/2015
 ABl. 36/2020
 ABl. 18/2015
 ABl. 26/2004
+ABl. 47/2022
 ABl. 19/1998
 ABl. 26/2004
 ABl. 38/2001
@@ -4375,31 +4316,114 @@ ABl. 26/2004
 ABl. 22/2000
 ABl. 38/2001
 ABl. 26/2004
+ABl. 47/2022
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+ABl. 46/2023
+
+22.11.2022
+
+01.01.2023
+
+geändert
+
+ABl. 47/2022
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+ABl. 46/2023
+
+22.11.2022
+
+01.01.2023
+
+geändert
+
+ABl. 47/2022
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+ABl. 46/2023
+
+12.09.2001
+30.06.2004
+14.08.2013
+22.11.2022
+22.11.2022
+14.11.2023
+
+01.01.2002
+01.01.2005
+01.01.2014
+01.01.2023
+01.01.2023
+01.01.2024
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
 ABl. 38/2001
 ABl. 26/2004
 ABl. 34/2013
-ABl. 24/2010
-ABl. 26/2004
-ABl. 24/2010
-ABl. 19/1998
-ABl. 19/1998
-ABl. 38/2001
-ABl. 26/2004
-ABl. 19/1998
-ABl. 26/2004
-ABl. 38/2005
-ABl. 24/2010
-ABl. 34/2007
-ABl. 34/2007
-ABl. 34/2007
-ABl. 24/2010
-ABl. 19/1998
+ABl. 47/2022
+ABl. 47/2022
+ABl. 46/2023
 
 640.1
 
 StG
 
 Element
+§ 36 Abs. 2, 4.
+§ 36 Abs. 2, 5.
+§ 36 Abs. 2, 5.
+§ 36 Abs. 3
+§ 36 Abs. 4
+§ 36 Abs. 4
+§ 36 Abs. 7
+§ 37
+§ 37
+§ 37
+§ 37
+§ 37
+§ 37 Abs. 1
+§ 37 Abs. 1, 1.
+§ 37 Abs. 1, 1.
+§ 37 Abs. 1, 2.
+§ 37 Abs. 1, 2.
+§ 37 Abs. 1, 3.
+§ 37 Abs. 1, 3.
+§ 37 Abs. 1, 4.
+§ 37 Abs. 1, 4.
+§ 37 Abs. 1, 5.
+§ 37 Abs. 1, 5.
+§ 37 Abs. 1, 6.
+§ 37 Abs. 1, 6.
+§ 37 Abs. 1, 7.
+§ 37 Abs. 1, 7.
+§ 37 Abs. 1, 8.
+§ 37 Abs. 1, 8.
+§ 38a
+§ 38b
+§ 38b Abs. 1
+§ 39
 § 39 Abs. 2
 § 39 Abs. 2
 § 39 Abs. 4
@@ -4413,6 +4437,203 @@ Element
 § 48
 § 48
 § 48 Abs. 1
+
+Beschluss
+09.06.2010
+30.06.2004
+09.06.2010
+06.05.1998
+06.05.1998
+12.09.2001
+30.06.2004
+06.05.1998
+30.06.2004
+14.09.2005
+09.06.2010
+22.11.2022
+15.08.2007
+22.11.2022
+14.11.2023
+22.11.2022
+14.11.2023
+22.11.2022
+14.11.2023
+22.11.2022
+14.11.2023
+22.11.2022
+14.11.2023
+22.11.2022
+14.11.2023
+22.11.2022
+14.11.2023
+22.11.2022
+14.11.2023
+15.08.2007
+15.08.2007
+09.06.2010
+06.05.1998
+30.06.2004
+15.08.2007
+30.06.2004
+09.05.2012
+06.05.1998
+24.05.2000
+21.12.2011
+15.08.2007
+09.06.2010
+15.08.2007
+24.05.2000
+09.06.2010
+11.12.2018
+
+Inkrafttreten
+01.01.2011
+01.01.2005
+01.01.2011
+01.01.1999
+01.01.1999
+01.01.2002
+01.01.2005
+01.01.2001
+01.01.2005
+01.01.2007
+01.01.2011
+01.01.2023
+01.01.2008
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.1999
+01.01.2005
+01.01.2008
+01.01.2005
+01.01.2013
+01.01.1999
+01.01.2001
+01.01.2013
+01.01.2008
+01.01.2011
+01.01.2008
+01.01.2001
+01.01.2011
+01.01.2019
+
+Änderung
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Amtsblatt
+ABl. 24/2010
+ABl. 26/2004
+ABl. 24/2010
+ABl. 19/1998
+ABl. 19/1998
+ABl. 38/2001
+ABl. 26/2004
+ABl. 19/1998
+ABl. 26/2004
+ABl. 38/2005
+ABl. 24/2010
+ABl. 47/2022
+ABl. 34/2007
+ABl. 47/2022
+ABl. 46/2023
+ABl. 47/2022
+ABl. 46/2023
+ABl. 47/2022
+ABl. 46/2023
+ABl. 47/2022
+ABl. 46/2023
+ABl. 47/2022
+ABl. 46/2023
+ABl. 47/2022
+ABl. 46/2023
+ABl. 47/2022
+ABl. 46/2023
+ABl. 47/2022
+ABl. 46/2023
+ABl. 34/2007
+ABl. 34/2007
+ABl. 24/2010
+ABl. 19/1998
+ABl. 26/2004
+ABl. 34/2007
+ABl. 26/2004
+ABl. 20/2012
+ABl. 19/1998
+ABl. 22/2000
+ABl. 1/2012
+ABl. 34/2007
+ABl. 24/2010
+ABl. 34/2007
+ABl. 22/2000
+ABl. 24/2010
+ABl. 8/2018
+
+91
+
+640.1
+Element
 § 50
 § 50 Abs. 1
 § 50 Abs. 2
@@ -4446,203 +4667,6 @@ Titel 1.2.4.2.
 Titel 1.2.4.3.
 § 62
 § 63
-
-Beschluss
-30.06.2004
-15.08.2007
-30.06.2004
-09.05.2012
-06.05.1998
-24.05.2000
-21.12.2011
-15.08.2007
-09.06.2010
-15.08.2007
-24.05.2000
-09.06.2010
-11.12.2018
-14.08.2013
-21.12.2011
-21.12.2011
-06.05.1998
-21.12.2011
-14.08.2013
-14.08.2013
-12.09.2001
-15.08.2007
-06.05.1998
-06.05.1998
-06.05.1998
-30.06.2004
-24.05.2000
-12.09.2001
-15.08.2007
-14.08.2013
-06.05.1998
-06.05.1998
-30.06.2004
-06.05.1998
-06.05.1998
-06.05.1998
-06.05.1998
-06.05.1998
-29.02.2012
-30.06.2004
-29.02.2012
-06.05.1998
-06.05.1998
-06.05.1998
-06.05.1998
-06.05.1998
-
-Inkrafttreten
-01.01.2005
-01.01.2008
-01.01.2005
-01.01.2013
-01.01.1999
-01.01.2001
-01.01.2013
-01.01.2008
-01.01.2011
-01.01.2008
-01.01.2001
-01.01.2011
-01.01.2019
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.1999
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2008
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.2005
-01.01.2001
-01.01.2002
-01.01.2008
-01.01.2014
-01.01.1999
-01.01.1999
-01.01.2005
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.2013
-01.01.2005
-01.01.2013
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-
-Änderung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-Amtsblatt
-ABl. 26/2004
-ABl. 34/2007
-ABl. 26/2004
-ABl. 20/2012
-ABl. 19/1998
-ABl. 22/2000
-ABl. 1/2012
-ABl. 34/2007
-ABl. 24/2010
-ABl. 34/2007
-ABl. 22/2000
-ABl. 24/2010
-ABl. 8/2018
-ABl. 34/2013
-ABl. 1/2012
-ABl. 1/2012
-ABl. 19/1998
-ABl. 1/2012
-ABl. 34/2013
-ABl. 34/2013
-ABl. 38/2001
-ABl. 34/2007
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 26/2004
-ABl. 22/2000
-ABl. 38/2001
-ABl. 34/2007
-ABl. 34/2013
-ABl. 19/1998
-ABl. 19/1998
-ABl. 26/2004
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 10/2012
-ABl. 26/2004
-ABl. 10/2012
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-
-91
-
-640.1
-Element
 § 64
 Titel 1.2.4.4.
 § 65
@@ -4656,6 +4680,208 @@ Titel 1.2.4.4.
 § 73 Abs. 2
 § 75 Abs. 1, 4.
 § 75 Abs. 1, 8.
+
+92
+
+StG
+
+Beschluss
+14.08.2013
+21.12.2011
+21.12.2011
+06.05.1998
+21.12.2011
+14.08.2013
+14.08.2013
+12.09.2001
+15.08.2007
+06.05.1998
+06.05.1998
+06.05.1998
+30.06.2004
+24.05.2000
+12.09.2001
+15.08.2007
+14.08.2013
+06.05.1998
+06.05.1998
+30.06.2004
+06.05.1998
+06.05.1998
+06.05.1998
+06.05.1998
+06.05.1998
+29.02.2012
+30.06.2004
+29.02.2012
+06.05.1998
+06.05.1998
+06.05.1998
+06.05.1998
+06.05.1998
+06.05.1998
+06.05.1998
+06.05.1998
+06.05.1998
+09.06.2010
+09.06.2010
+06.05.1998
+06.05.1998
+06.05.1998
+30.06.2004
+06.05.1998
+09.06.2010
+09.06.2010
+
+Inkrafttreten
+01.01.2014
+01.01.2013
+01.01.2013
+01.01.1999
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2002
+01.01.2008
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.2005
+01.01.2001
+01.01.2002
+01.01.2008
+01.01.2014
+01.01.1999
+01.01.1999
+01.01.2005
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.2013
+01.01.2005
+01.01.2013
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.2011
+01.01.2011
+01.01.1999
+01.01.1999
+01.01.2001
+01.01.2005
+01.01.1999
+01.01.2011
+01.01.2011
+
+Änderung
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+
+Amtsblatt
+ABl. 34/2013
+ABl. 1/2012
+ABl. 1/2012
+ABl. 19/1998
+ABl. 1/2012
+ABl. 34/2013
+ABl. 34/2013
+ABl. 38/2001
+ABl. 34/2007
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 26/2004
+ABl. 22/2000
+ABl. 38/2001
+ABl. 34/2007
+ABl. 34/2013
+ABl. 19/1998
+ABl. 19/1998
+ABl. 26/2004
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 10/2012
+ABl. 26/2004
+ABl. 10/2012
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 24/2010
+ABl. 24/2010
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 26/2004
+ABl. 19/1998
+ABl. 24/2010
+ABl. 24/2010
+
+640.1
+
+StG
+
+Element
 § 75 Abs. 2
 § 75 Abs. 2
 Titel 1.3.2.
@@ -4689,25 +4915,21 @@ d.
 § 77a
 § 78 Abs. 1
 § 78 Abs. 1, 3.
-
-92
-
-StG
+§ 79
+§ 79 Abs. 3
+§ 79 Abs. 3, 1.
+§ 79 Abs. 3, 2.
+§ 80 Abs. 2
+§ 80 Abs. 2
+§ 81 Abs. 1
+§ 81 Abs. 3
+§ 82
+§ 84
+§ 85
+§ 85
+§ 85 Abs. 1
 
 Beschluss
-06.05.1998
-06.05.1998
-06.05.1998
-06.05.1998
-09.06.2010
-09.06.2010
-06.05.1998
-06.05.1998
-06.05.1998
-30.06.2004
-06.05.1998
-09.06.2010
-09.06.2010
 06.05.1998
 09.06.2010
 06.05.1998
@@ -4716,38 +4938,12 @@ Beschluss
 
 Inkrafttreten
 01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.2011
-01.01.2011
-01.01.1999
-01.01.1999
-01.01.2001
-01.01.2005
-01.01.1999
-01.01.2011
-01.01.2011
-01.01.1999
 01.01.2011
 01.01.1999
 01.01.1999
 01.01.1999
 
 Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -4755,19 +4951,6 @@ geändert
 geändert
 
 Amtsblatt
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 24/2010
-ABl. 24/2010
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 26/2004
-ABl. 19/1998
-ABl. 24/2010
-ABl. 24/2010
 ABl. 19/1998
 ABl. 24/2010
 ABl. 19/1998
@@ -4801,6 +4984,19 @@ ABl. 19/1998
 11.09.2019
 06.05.1998
 06.05.1998
+30.06.2004
+11.09.2019
+11.09.2019
+11.09.2019
+30.06.2004
+09.06.2010
+06.05.1998
+09.06.2010
+06.05.1998
+09.06.2010
+06.05.1998
+14.09.2005
+11.09.2019
 
 01.01.2001
 01.01.2020
@@ -4829,6 +5025,19 @@ ABl. 19/1998
 01.01.2020
 01.01.1999
 01.01.2001
+01.01.2005
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2005
+01.01.2011
+01.01.1999
+01.01.2011
+01.01.1999
+01.01.2011
+01.01.1998
+01.01.2006
+01.01.2020
 
 geändert
 geändert
@@ -4857,6 +5066,19 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 
 ABl. 19/1998
 ABl. 38/2019
@@ -4885,25 +5107,24 @@ ABl. 20/2012
 ABl. 38/2019
 ABl. 19/1998
 ABl. 19/1998
+ABl. 26/2004
+ABl. 38/2019
+ABl. 38/2019
+ABl. 38/2019
+ABl. 26/2004
+ABl. 24/2010
+ABl. 19/1998
+ABl. 24/2010
+ABl. 19/1998
+ABl. 24/2010
+ABl. 19/1998
+ABl. 38/2005
+ABl. 38/2019
+
+93
 
 640.1
-
-StG
-
 Element
-§ 79
-§ 79 Abs. 3
-§ 79 Abs. 3, 1.
-§ 79 Abs. 3, 2.
-§ 80 Abs. 2
-§ 80 Abs. 2
-§ 81 Abs. 1
-§ 81 Abs. 3
-§ 82
-§ 84
-§ 85
-§ 85
-§ 85 Abs. 1
 § 86
 § 86 Abs. 1
 § 86 Abs. 5
@@ -4937,21 +5158,25 @@ Element
 § 98
 § 98 Abs. 1
 § 98 Abs. 1
+§ 99
+§ 99
+§ 99
+§ 100 Abs. 1
+§ 100 Abs. 1
+§ 100 Abs. 1
+§ 100a
+§ 101
+§ 102 Abs. 1, 2.
+§ 104 Abs. 2
+§ 104 Abs. 3
+§ 105
+§ 105 Abs. 4
+
+94
+
+StG
 
 Beschluss
-30.06.2004
-11.09.2019
-11.09.2019
-11.09.2019
-30.06.2004
-09.06.2010
-06.05.1998
-09.06.2010
-06.05.1998
-09.06.2010
-06.05.1998
-14.09.2005
-11.09.2019
 06.05.1998
 09.06.2010
 09.06.2010
@@ -4985,21 +5210,21 @@ Beschluss
 14.09.2005
 11.09.2002
 11.09.2019
+06.05.1998
+14.09.2005
+11.09.2019
+11.09.2002
+14.09.2005
+11.09.2019
+15.08.2007
+09.06.2010
+15.08.2007
+06.05.1998
+06.05.1998
+06.05.1998
+27.10.2021
 
 Inkrafttreten
-01.01.2005
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2005
-01.01.2011
-01.01.1999
-01.01.2011
-01.01.1999
-01.01.2011
-01.01.1998
-01.01.2006
-01.01.2020
 01.01.1999
 01.01.2011
 01.01.2011
@@ -5033,21 +5258,21 @@ Inkrafttreten
 01.01.2006
 01.01.2003
 01.01.2020
+01.01.1999
+01.01.2006
+01.01.2020
+01.01.2003
+01.01.2006
+01.01.2020
+01.01.2008
+01.01.2011
+01.01.2008
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.2023
 
 Änderung
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -5081,21 +5306,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 Amtsblatt
-ABl. 26/2004
-ABl. 38/2019
-ABl. 38/2019
-ABl. 38/2019
-ABl. 26/2004
-ABl. 24/2010
-ABl. 19/1998
-ABl. 24/2010
-ABl. 19/1998
-ABl. 24/2010
-ABl. 19/1998
-ABl. 38/2005
-ABl. 38/2019
 ABl. 19/1998
 ABl. 24/2010
 ABl. 24/2010
@@ -5129,24 +5354,25 @@ ABl. 19/1998
 ABl. 38/2005
 ABl. 37/2002
 ABl. 38/2019
-
-93
+ABl. 19/1998
+ABl. 38/2005
+ABl. 38/2019
+ABl. 37/2002
+ABl. 38/2005
+ABl. 38/2019
+ABl. 34/2007
+ABl. 24/2010
+ABl. 34/2007
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 44/2021
 
 640.1
+
+StG
+
 Element
-§ 99
-§ 99
-§ 99
-§ 100 Abs. 1
-§ 100 Abs. 1
-§ 100 Abs. 1
-§ 100a
-§ 101
-§ 102 Abs. 1, 2.
-§ 104 Abs. 2
-§ 104 Abs. 3
-§ 105
-§ 105 Abs. 4
 § 106
 § 106 Abs. 3
 § 107
@@ -5180,25 +5406,21 @@ Element
 § 115 Abs. 3, 1.
 § 115 Abs. 3, 2.
 § 115 Abs. 4
-
-94
-
-StG
+§ 115 Abs. 4
+§ 116 Abs. 1
+§ 116 Abs. 1
+§ 116 Abs. 2
+§ 116 Abs. 3
+§ 117 Abs. 2
+§ 118 Abs. 2
+§ 119 Abs. 2
+§ 120
+§ 120a
+§ 120a Abs. 2
+§ 120b
+§ 120c
 
 Beschluss
-06.05.1998
-14.09.2005
-11.09.2019
-11.09.2002
-14.09.2005
-11.09.2019
-15.08.2007
-09.06.2010
-15.08.2007
-06.05.1998
-06.05.1998
-06.05.1998
-27.10.2021
 06.05.1998
 27.10.2021
 06.05.1998
@@ -5232,21 +5454,21 @@ Beschluss
 11.12.2018
 11.12.2018
 06.05.1998
+11.12.2018
+09.05.2012
+11.12.2018
+09.05.2012
+09.06.2010
+09.06.2010
+09.06.2010
+15.08.2007
+11.12.2018
+09.05.2012
+14.08.2013
+11.12.2018
+11.12.2018
 
 Inkrafttreten
-01.01.1999
-01.01.2006
-01.01.2020
-01.01.2003
-01.01.2006
-01.01.2020
-01.01.2008
-01.01.2011
-01.01.2008
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.2023
 01.01.1999
 01.01.2023
 01.01.1999
@@ -5280,21 +5502,21 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.1999
+01.01.2021
+01.01.2013
+01.01.2021
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2021
+01.01.2013
+01.01.2014
+01.01.2021
+01.01.2021
 
 Änderung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 geändert
 eingefügt
 geändert
@@ -5328,21 +5550,21 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 Amtsblatt
-ABl. 19/1998
-ABl. 38/2005
-ABl. 38/2019
-ABl. 37/2002
-ABl. 38/2005
-ABl. 38/2019
-ABl. 34/2007
-ABl. 24/2010
-ABl. 34/2007
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 44/2021
 ABl. 19/1998
 ABl. 44/2021
 ABl. 19/1998
@@ -5376,25 +5598,24 @@ ABl. 8/2018
 ABl. 8/2018
 ABl. 8/2018
 ABl. 19/1998
+ABl. 8/2018
+ABl. 20/2012
+ABl. 8/2018
+ABl. 20/2012
+ABl. 24/2010
+ABl. 24/2010
+ABl. 24/2010
+ABl. 34/2007
+ABl. 8/2018
+ABl. 20/2012
+ABl. 34/2013
+ABl. 8/2018
+ABl. 8/2018
+
+95
 
 640.1
-
-StG
-
 Element
-§ 115 Abs. 4
-§ 116 Abs. 1
-§ 116 Abs. 1
-§ 116 Abs. 2
-§ 116 Abs. 3
-§ 117 Abs. 2
-§ 118 Abs. 2
-§ 119 Abs. 2
-§ 120
-§ 120a
-§ 120a Abs. 2
-§ 120b
-§ 120c
 § 121 Abs. 1
 § 121 Abs. 1
 § 122 Abs. 1, 4.
@@ -5428,203 +5649,6 @@ Titel 1.4.4.
 § 129 Abs. 1, 9.
 § 129 Abs. 1, 10.
 § 129 Abs. 2
-
-Beschluss
-11.12.2018
-09.05.2012
-11.12.2018
-09.05.2012
-09.06.2010
-09.06.2010
-09.06.2010
-15.08.2007
-11.12.2018
-09.05.2012
-14.08.2013
-11.12.2018
-11.12.2018
-14.08.2013
-11.12.2018
-09.05.2012
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-09.05.2012
-09.05.2012
-09.06.2010
-09.05.2012
-14.08.2013
-06.05.1998
-14.08.2013
-06.05.1998
-06.05.1998
-09.06.2010
-06.05.1998
-14.08.2013
-14.08.2013
-06.05.1998
-30.06.2004
-14.08.2013
-30.06.2004
-30.06.2004
-06.05.1998
-06.05.1998
-14.08.2013
-06.05.1998
-06.05.1998
-06.05.1998
-30.06.2004
-
-Inkrafttreten
-01.01.2021
-01.01.2013
-01.01.2021
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2008
-01.01.2021
-01.01.2013
-01.01.2014
-01.01.2021
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2013
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2014
-01.01.1999
-01.01.2014
-01.01.1999
-01.01.1999
-01.01.2011
-01.01.1999
-01.01.2014
-01.01.2014
-01.01.1999
-01.01.2005
-01.01.2014
-01.01.2005
-01.01.2005
-01.01.1999
-01.01.2001
-01.01.2014
-01.01.2001
-01.01.2001
-01.01.1999
-01.01.2005
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-
-Amtsblatt
-ABl. 8/2018
-ABl. 20/2012
-ABl. 8/2018
-ABl. 20/2012
-ABl. 24/2010
-ABl. 24/2010
-ABl. 24/2010
-ABl. 34/2007
-ABl. 8/2018
-ABl. 20/2012
-ABl. 34/2013
-ABl. 8/2018
-ABl. 8/2018
-ABl. 34/2013
-ABl. 8/2018
-ABl. 20/2012
-ABl. 8/2018
-ABl. 8/2018
-ABl. 8/2018
-ABl. 8/2018
-ABl. 8/2018
-ABl. 20/2012
-ABl. 20/2012
-ABl. 24/2010
-ABl. 20/2012
-ABl. 34/2013
-ABl. 19/1998
-ABl. 34/2013
-ABl. 19/1998
-ABl. 19/1998
-ABl. 24/2010
-ABl. 19/1998
-ABl. 34/2013
-ABl. 34/2013
-ABl. 19/1998
-ABl. 26/2004
-ABl. 34/2013
-ABl. 26/2004
-ABl. 26/2004
-ABl. 19/1998
-ABl. 19/1998
-ABl. 34/2013
-ABl. 19/1998
-ABl. 19/1998
-ABl. 19/1998
-ABl. 26/2004
-
-95
-
-640.1
-Element
 § 129 Abs. 2
 § 129 Abs. 3
 § 129 Abs. 3
@@ -5638,6 +5662,208 @@ Element
 § 133 Abs. 4
 § 133 Abs. 4
 § 133 Abs. 4
+
+96
+
+StG
+
+Beschluss
+14.08.2013
+11.12.2018
+09.05.2012
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+09.05.2012
+09.05.2012
+09.06.2010
+09.05.2012
+14.08.2013
+06.05.1998
+14.08.2013
+06.05.1998
+06.05.1998
+09.06.2010
+06.05.1998
+14.08.2013
+14.08.2013
+06.05.1998
+30.06.2004
+14.08.2013
+30.06.2004
+30.06.2004
+06.05.1998
+06.05.1998
+14.08.2013
+06.05.1998
+06.05.1998
+06.05.1998
+30.06.2004
+14.08.2013
+30.06.2004
+14.08.2013
+30.06.2004
+14.08.2013
+27.10.2021
+30.06.2004
+14.08.2013
+21.12.2011
+06.05.1998
+06.05.1998
+30.06.2004
+14.08.2013
+
+Inkrafttreten
+01.01.2014
+01.01.2021
+01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2014
+01.01.1999
+01.01.2014
+01.01.1999
+01.01.1999
+01.01.2011
+01.01.1999
+01.01.2014
+01.01.2014
+01.01.1999
+01.01.2005
+01.01.2014
+01.01.2005
+01.01.2005
+01.01.1999
+01.01.2001
+01.01.2014
+01.01.2001
+01.01.2001
+01.01.1999
+01.01.2005
+01.01.2014
+01.01.2005
+01.01.2014
+01.01.2005
+01.01.2014
+01.01.2022
+01.01.2005
+01.01.2014
+01.01.2013
+01.01.1999
+01.01.1999
+01.01.2005
+01.01.2014
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+Amtsblatt
+ABl. 34/2013
+ABl. 8/2018
+ABl. 20/2012
+ABl. 8/2018
+ABl. 8/2018
+ABl. 8/2018
+ABl. 8/2018
+ABl. 8/2018
+ABl. 20/2012
+ABl. 20/2012
+ABl. 24/2010
+ABl. 20/2012
+ABl. 34/2013
+ABl. 19/1998
+ABl. 34/2013
+ABl. 19/1998
+ABl. 19/1998
+ABl. 24/2010
+ABl. 19/1998
+ABl. 34/2013
+ABl. 34/2013
+ABl. 19/1998
+ABl. 26/2004
+ABl. 34/2013
+ABl. 26/2004
+ABl. 26/2004
+ABl. 19/1998
+ABl. 19/1998
+ABl. 34/2013
+ABl. 19/1998
+ABl. 19/1998
+ABl. 19/1998
+ABl. 26/2004
+ABl. 34/2013
+ABl. 26/2004
+ABl. 34/2013
+ABl. 26/2004
+ABl. 34/2013
+ABl. 44/2021
+ABl. 26/2004
+ABl. 34/2013
+ABl. 1/2012
+ABl. 19/1998
+ABl. 19/1998
+ABl. 26/2004
+ABl. 34/2013
+
+640.1
+
+StG
+
+Element
 § 133 Abs. 5
 § 133 Abs. 6
 § 135 Abs. 2
@@ -5671,25 +5897,21 @@ Element
 § 153a Abs. 4
 § 153a Abs. 5
 § 153b
-
-96
-
-StG
+§ 153c
+§ 153d
+§ 153e
+§ 155 Abs. 4
+§ 156 Abs. 1
+§ 156 Abs. 2
+§ 156 Abs. 2, 1.
+§ 156 Abs. 2, 2.
+§ 157 Abs. 2
+§ 160 Abs. 1, 5.
+§ 160 Abs. 3
+§ 163 Abs. 1
+§ 164 Abs. 2
 
 Beschluss
-14.08.2013
-30.06.2004
-14.08.2013
-30.06.2004
-14.08.2013
-27.10.2021
-30.06.2004
-14.08.2013
-21.12.2011
-06.05.1998
-06.05.1998
-30.06.2004
-14.08.2013
 06.05.1998
 06.05.1998
 06.05.1998
@@ -5723,21 +5945,21 @@ Beschluss
 27.10.2021
 27.10.2021
 09.05.2012
+09.05.2012
+09.05.2012
+09.05.2012
+09.05.2012
+27.10.2021
+27.10.2021
+27.10.2021
+27.10.2021
+30.06.2004
+09.05.2012
+09.06.2010
+24.05.2000
+06.05.1998
 
 Inkrafttreten
-01.01.2014
-01.01.2005
-01.01.2014
-01.01.2005
-01.01.2014
-01.01.2022
-01.01.2005
-01.01.2014
-01.01.2013
-01.01.1999
-01.01.1999
-01.01.2005
-01.01.2014
 01.01.1999
 01.01.1999
 01.01.1999
@@ -5771,21 +5993,21 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2005
+01.01.2013
+01.01.2011
+01.01.2001
+01.01.1999
 
 Änderung
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -5819,21 +6041,21 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 Amtsblatt
-ABl. 34/2013
-ABl. 26/2004
-ABl. 34/2013
-ABl. 26/2004
-ABl. 34/2013
-ABl. 44/2021
-ABl. 26/2004
-ABl. 34/2013
-ABl. 1/2012
-ABl. 19/1998
-ABl. 19/1998
-ABl. 26/2004
-ABl. 34/2013
 ABl. 19/1998
 ABl. 19/1998
 ABl. 19/1998
@@ -5867,25 +6089,24 @@ ABl. 44/2021
 ABl. 44/2021
 ABl. 44/2021
 ABl. 20/2012
+ABl. 20/2012
+ABl. 20/2012
+ABl. 20/2012
+ABl. 20/2012
+ABl. 44/2021
+ABl. 44/2021
+ABl. 44/2021
+ABl. 44/2021
+ABl. 26/2004
+ABl. 20/2012
+ABl. 24/2010
+ABl. 22/2000
+ABl. 19/1998
+
+97
 
 640.1
-
-StG
-
 Element
-§ 153c
-§ 153d
-§ 153e
-§ 155 Abs. 4
-§ 156 Abs. 1
-§ 156 Abs. 2
-§ 156 Abs. 2, 1.
-§ 156 Abs. 2, 2.
-§ 157 Abs. 2
-§ 160 Abs. 1, 5.
-§ 160 Abs. 3
-§ 163 Abs. 1
-§ 164 Abs. 2
 § 164 Abs. 3
 § 168 Abs. 2
 § 168 Abs. 2
@@ -5919,21 +6140,25 @@ Titel 1.8.3.
 § 189
 § 189 Abs. 2
 § 189 Abs. 2
+§ 190 Abs. 2
+§ 190a
+§ 190b
+§ 190c
+§ 191
+§ 191a
+§ 191a Abs. 2
+§ 192 Abs. 4
+§ 192 Abs. 4
+§ 193 Abs. 1
+§ 193 Abs. 3
+§ 194 Abs. 3, 1.
+§ 194 Abs. 3, 2.
+
+98
+
+StG
 
 Beschluss
-09.05.2012
-09.05.2012
-09.05.2012
-09.05.2012
-27.10.2021
-27.10.2021
-27.10.2021
-27.10.2021
-30.06.2004
-09.05.2012
-09.06.2010
-24.05.2000
-06.05.1998
 15.08.2007
 06.05.1998
 14.08.2013
@@ -5967,21 +6192,21 @@ Beschluss
 24.05.2000
 30.06.2004
 14.08.2013
+06.05.1998
+24.05.2000
+24.05.2000
+24.05.2000
+24.05.2000
+24.05.2000
+15.08.2007
+06.05.1998
+24.05.2000
+15.08.2007
+15.08.2007
+30.06.2004
+30.06.2004
 
 Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2005
-01.01.2013
-01.01.2011
-01.01.2001
-01.01.1999
 01.01.2008
 01.01.1999
 01.01.2014
@@ -6015,21 +6240,21 @@ Inkrafttreten
 01.01.2001
 01.01.2005
 01.01.2014
+01.01.1999
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.1999
+01.01.2001
+01.01.2008
+01.01.2008
+01.01.2005
+01.01.2005
 
 Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
 eingefügt
 geändert
 aufgehoben
@@ -6063,21 +6288,21 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Amtsblatt
-ABl. 20/2012
-ABl. 20/2012
-ABl. 20/2012
-ABl. 20/2012
-ABl. 44/2021
-ABl. 44/2021
-ABl. 44/2021
-ABl. 44/2021
-ABl. 26/2004
-ABl. 20/2012
-ABl. 24/2010
-ABl. 22/2000
-ABl. 19/1998
 ABl. 34/2007
 ABl. 19/1998
 ABl. 34/2013
@@ -6111,24 +6336,25 @@ ABl. 19/1998
 ABl. 22/2000
 ABl. 26/2004
 ABl. 34/2013
-
-97
+ABl. 19/1998
+ABl. 22/2000
+ABl. 22/2000
+ABl. 22/2000
+ABl. 22/2000
+ABl. 22/2000
+ABl. 34/2007
+ABl. 19/1998
+ABl. 22/2000
+ABl. 34/2007
+ABl. 34/2007
+ABl. 26/2004
+ABl. 26/2004
 
 640.1
+
+StG
+
 Element
-§ 190 Abs. 2
-§ 190a
-§ 190b
-§ 190c
-§ 191
-§ 191a
-§ 191a Abs. 2
-§ 192 Abs. 4
-§ 192 Abs. 4
-§ 193 Abs. 1
-§ 193 Abs. 3
-§ 194 Abs. 3, 1.
-§ 194 Abs. 3, 2.
 § 194 Abs. 4
 § 194 Abs. 5
 § 195
@@ -6162,25 +6388,21 @@ Element
 § 214
 § 214a
 § 214b
-
-98
-
-StG
+§ 215 Abs. 1
+§ 215 Abs. 1
+§ 215 Abs. 3
+§ 216
+§ 216 Abs. 1
+§ 217
+§ 217
+§ 217 Abs. 1
+§ 217 Abs. 2
+§ 217 Abs. 3
+§ 217a
+§ 217a Abs. 3
+§ 219
 
 Beschluss
-06.05.1998
-24.05.2000
-24.05.2000
-24.05.2000
-24.05.2000
-24.05.2000
-15.08.2007
-06.05.1998
-24.05.2000
-15.08.2007
-15.08.2007
-30.06.2004
-30.06.2004
 15.08.2007
 15.08.2007
 09.05.2012
@@ -6214,21 +6436,21 @@ Beschluss
 09.06.2010
 09.06.2010
 09.05.2012
+09.06.2010
+11.12.2018
+09.06.2010
+09.06.2010
+11.12.2018
+09.06.2010
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+09.06.2010
+11.12.2018
+11.12.2018
 
 Inkrafttreten
-01.01.1999
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2008
-01.01.1999
-01.01.2001
-01.01.2008
-01.01.2008
-01.01.2005
-01.01.2005
 01.01.2008
 01.01.2008
 01.01.2013
@@ -6262,21 +6484,21 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2013
+01.01.2011
+01.01.2019
+01.01.2011
+01.01.2011
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
 
 Änderung
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -6310,21 +6532,21 @@ aufgehoben
 Titel geändert
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 
 Amtsblatt
-ABl. 19/1998
-ABl. 22/2000
-ABl. 22/2000
-ABl. 22/2000
-ABl. 22/2000
-ABl. 22/2000
-ABl. 34/2007
-ABl. 19/1998
-ABl. 22/2000
-ABl. 34/2007
-ABl. 34/2007
-ABl. 26/2004
-ABl. 26/2004
 ABl. 34/2007
 ABl. 34/2007
 ABl. 20/2012
@@ -6357,25 +6579,24 @@ ABl. 34/2007
 ABl. 24/2010
 ABl. 24/2010
 ABl. 20/2012
+ABl. 24/2010
+ABl. 8/2018
+ABl. 24/2010
+ABl. 24/2010
+ABl. 8/2018
+ABl. 24/2010
+ABl. 8/2018
+ABl. 8/2018
+ABl. 8/2018
+ABl. 8/2018
+ABl. 24/2010
+ABl. 8/2018
+ABl. 8/2018
+
+99
 
 640.1
-
-StG
-
 Element
-§ 215 Abs. 1
-§ 215 Abs. 1
-§ 215 Abs. 3
-§ 216
-§ 216 Abs. 1
-§ 217
-§ 217
-§ 217 Abs. 1
-§ 217 Abs. 2
-§ 217 Abs. 3
-§ 217a
-§ 217a Abs. 3
-§ 219
 § 219 Abs. 1, 1.
 § 219 Abs. 1, 2.
 § 219 Abs. 1, 2.,
@@ -6409,39 +6630,22 @@ b.
 § 239
 § 240
 § 241
+§ 242
+§ 243
+§ 244
+§ 245
+§ 246
+
+100
+
+StG
 
 Beschluss
-09.06.2010
-11.12.2018
-09.06.2010
-09.06.2010
-11.12.2018
-09.06.2010
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-09.06.2010
-11.12.2018
-11.12.2018
 11.12.2018
 11.12.2018
 11.12.2018
 
 Inkrafttreten
-01.01.2011
-01.01.2019
-01.01.2011
-01.01.2011
-01.01.2019
-01.01.2011
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2011
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -6450,34 +6654,8 @@ Inkrafttreten
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
 
 Amtsblatt
-ABl. 24/2010
-ABl. 8/2018
-ABl. 24/2010
-ABl. 24/2010
-ABl. 8/2018
-ABl. 24/2010
-ABl. 8/2018
-ABl. 8/2018
-ABl. 8/2018
-ABl. 8/2018
-ABl. 24/2010
-ABl. 8/2018
-ABl. 8/2018
 ABl. 8/2018
 ABl. 8/2018
 ABl. 8/2018
@@ -6517,6 +6695,11 @@ ABl. 8/2018
 09.06.2010
 09.06.2010
 15.05.2011
+21.12.2011
+14.08.2013
+14.08.2013
+11.12.2018
+11.09.2019
 
 01.01.1999
 01.01.2022
@@ -6545,6 +6728,11 @@ ABl. 8/2018
 01.01.2011
 01.01.2011
 01.01.2012
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2019
+01.01.2020
 
 geändert
 aufgehoben
@@ -6571,6 +6759,11 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -6601,43 +6794,6 @@ ABl. 26/2004
 ABl. 24/2010
 ABl. 24/2010
 ABl. 47/2011
-
-99
-
-640.1
-Element
-§ 242
-§ 243
-§ 244
-§ 245
-§ 246
-
-100
-
-StG
-
-Beschluss
-21.12.2011
-14.08.2013
-14.08.2013
-11.12.2018
-11.09.2019
-
-Inkrafttreten
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2019
-01.01.2020
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Amtsblatt
 ABl. 1/2012
 ABl. 34/2013
 ABl. 34/2013
