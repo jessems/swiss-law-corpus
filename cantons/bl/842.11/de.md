@@ -1,163 +1,539 @@
 ---
 jurisdiction: "BL"
 number: "842.11"
-title: "Verordnung über die Wohnbau- und Eigentumsförderung"
+title: "Verordnung über die Wohnbauförderung"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/842.11/versions/141/show_as_json"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237628/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3453"
-format: "lexwork"
+format: "pdf"
 ---
+
+1
 
 842.11
 
-Verordnung<br>über die Wohnbau- und Eigentumsförderung
+Verordnung
+über die Wohnbauförderung
+(Wohnbauförderungsverordnung, WBFV)
+Vom 19. Dezember 2023 (Stand 1. Januar 2024)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Gesetz über die Wohnbauförderung (WBFG) vom
+30. März 20232),
+beschliesst:
 
-Vom 30.10.1990 (Stand 01.01.2007)
+1 Förderung des selbst genutzten Wohneigentums
+1.1 Bausparprämie
+§ 1
+Höhe der Bausparprämie
+1
+Die Bausparprämie beträgt 20 % der geäufneten Sparrücklagen bzw. maximal CHF 25'000.–.
+2
+Massgebend für die Berechnung der Bausparprämie ist die Höhe der Sparrücklagen zum Zeitpunkt der notariellen Beglaubigung des Kaufvertrags.
+3
+Liegen 2 Sparverträge vor, sind für die Berechnung der Bausparprämie die
+höheren Sparrücklagen massgebend.
+§ 2
+Einkommens- und Vermögenslimiten
+1
+Eine Bausparprämie wird gewährt, wenn gemäss definitiver Steuerveranlagung des Abschlussjahres des Sparvertrags im gemeinsamen Haushalt das
+gesamte Zwischentotal der Einkünfte CHF 150'000.– und das gesamte Total
+der Vermögenswerte CHF 150'000.– nicht übersteigen.
+2
+Die Einkünfte von im gemeinsamen Haushalt lebenden minderjährigen Kindern und von Kindern in Ausbildung bis zum vollendeten 25. Altersjahr werden
+nicht angerechnet.
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 14 des Gesetzes vom 29. Januar 1990[^1] über die Wohnbau- und Eigentumsförderung (kurz: Gesetz), beschliesst:
+1) SGS 100
+2) SGS 842
 
-###### § 1 Gesuch
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>1</sup> Wer Beiträge nach den Bestimmungen des Gesetzes beansprucht, hat das entsprechende Gesuch gleichzeitig mit dem Gesuch um Bundesleistungen gemäss dem eidgenössischen Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974[^2] (kurz: WEG) beim Kantonalen Amt für Industrie, Gewerbe und Arbeit (kurz: KIGA) einzureichen. Dieses überweist das Gesuch dem Bundesamt für Wohnungswesen zum Entscheid über die Bundesleistungen und klärt mit der Gemeinde die Bedürfnisfrage ab.
+GS 2023.110
 
-<sup>2</sup> Nach Vorliegen des Entscheides des Bundesamtes für Wohnungswesen erlässt das KIGA im Einvernehmen mit der Gemeinde eine Verfügung über eventuelle Beiträge.
+2
 
-<sup>3</sup> Bewohner und Bewohnerinnen, die eine kantonale Zusatzverbilligung beanspruchen, müssen ein besonderes Gesuch zusammen mit den für die Beurteilung der Bezugsberechtigung massgebenden Unterlagen wie Lohnausweis, Rentenauszahlungsbelege, Zusammenstellung über das Vermögen, Mietvertrag bzw. Lastendeckungsplan einreichen.
+842.11
 
-<sup>4</sup> Für Bausparprämien sind Belege der Finanzinstitute einzureichen, welche die Laufzeit des Bausparmodells und den Zinsbonus bescheinigen.
+§ 3
+Meldung von Sparverträgen
+1
+Der Abschluss eines Sparvertrags bei einem anerkannten Finanzinstitut zum
+erstmaligen Bau oder Erwerb von selbst genutztem Wohneigentum ist innert
+Monatsfrist dem Kantonalen Amt für Industrie, Gewerbe und Arbeit (KIGA
+Baselland) zu melden.
+§ 4
+Gesuch und Auszahlung
+1
+Nach Einzug in das selbst genutzte Wohneigentum ist beim KIGA Baselland
+ein Gesuch um Auszahlung der Bausparprämie zusammen mit den notwendigen Unterlagen einzureichen.
+2
+Die Gewährung oder Ablehnung der Bausparprämie erfolgt in Form einer Verfügung.
+1.2 Energieprämie
+§ 5
+Höhe der Energieprämie
+1
+Die Energieprämie beträgt 20 % der massnahmenspezifisch eingesetzten
+Mittel bzw. maximal CHF 25'000.–.
+2
+Die Energieprämie wird mit einem Förderbeitrag nach kantonalem Energierecht kumuliert und darf mit diesem zusammen 50 % der massnahmenspezifisch eingesetzten Mittel nicht übersteigen.
+§ 6
+Einkommens- und Vermögenslimiten
+1
+Eine Energieprämie wird gewährt, wenn gemäss definitiver Steuerveranlagung des Vor-Vorjahres im gemeinsamen Haushalt das gesamte Zwischentotal
+der Einkünfte CHF 150'000.– und das gesamte Total der Vermögenswerte
+CHF 350'000.– nicht übersteigen.
+2
+Die Einkünfte von im gemeinsamen Haushalt lebenden minderjährigen Kindern und von Kindern in Ausbildung bis zum vollendeten 25. Altersjahr werden
+nicht angerechnet.
+§ 7
+Fördergegenstände
+1
+Die Energieprämie wird für Fördergegenstände gemäss Energieförderverordnung (EnFV BL) vom 15. Dezember 20093) ausgerichtet.
+2
+Die Bedingungen und Auflagen für Fördergegenstände gemäss EnFV BL sind
+einzuhalten.
 
-<sup>5</sup> Die gesuchstellende Person hat innerhalb von 30 Tagen seit Erhalt der Beitragszusicherung dem KIGA schriftlich mitzuteilen, ob sie die an die Zusicherung geknüpften Verpflichtungen übernimmt. Die Annahme hat vorbehaltlos zu erfolgen.
+3) SGS 490.10
 
-<sup>6</sup> Übernimmt die gesuchstellende Person die an die Beitragszusicherung geknüpften Verpflichtungen nicht fristgerecht, so fällt die getroffene Verfügung dahin. Das KIGA kann die Frist gemäss Absatz 5 erstrecken.
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>7</sup> Verfügungen des KIGA werden der gesuchstellenden Person schriftlich und begründet eröffnet.
+GS 2023.110
 
-###### § 2 \* Anrechenbares Einkommen
+3
 
-<sup>1</sup> Zur grundsätzlichen Feststellung der finanziellen Lage eines Gesuchstellers oder einer Gesuchstellerin wird die Steuerveranlagung aller im gemeinsamen Haushalt lebenden Steuerpflichtigen herangezogen.
+842.11
 
-<sup>2</sup> Das tatsächliche Einkommen muss mit einem Lohnausweis belegt werden. Bei Arbeitslosigkeit bildet der versicherte Verdienst die Einkommensgrundlage.
+§ 8
+Gesuch um Zusicherung
+1
+Ein Gesuch um Zusicherung einer Energieprämie ist rechtzeitig vor Inangriffnahme des Vorhabens und zusammen mit allen notwendigen Unterlagen beim
+Amt für Umweltschutz und Energie (AUE) einzureichen.
+2
+Unvollständige Gesuche werden zurückgewiesen.
+3
+Die Zusicherung oder Ablehnung der Energieprämie erfolgt in Form einer
+Verfügung.
+§ 9
+Gesuch um Auszahlung
+1
+Das AUE verfügt auf Gesuch hin die Auszahlung der Energieprämie, wenn
+die Arbeiten abgeschlossen sind und die für die Auszahlung notwendigen Unterlagen vollständig vorliegen.
+2
+Auf Gesuch hin kann das AUE Akontozahlungen, entsprechend dem Projektfortschritt, leisten.
+§ 10
+Verfall
+1
+Zugesicherte Energieprämien verfallen automatisch, wenn das Gesuch für die
+Auszahlung nicht innert 3 Jahren ab Zusicherung beim AUE eingetroffen ist.
+2
+In begründeten Fällen kann das AUE auf schriftlichen Antrag die Frist verlängern.
 
-<sup>3</sup> Das anrechenbare Einkommen setzt sich bei Unselbständigerwerbenden analog der Steuertaxation zusammen, und zwar aus sämtlichen Einkünften wie Erwerbseinkommen, Ersatzeinkommen, Renten, Wertschriftenertrag usw. Es reduziert sich um die von der Steuerverwaltung anerkannten Erwerbsunkosten, wie Fahrt zur Arbeitsstätte, Verpflegungsmehraufwand und übrige berufsbedingte Auslagen.
+2 Förderung des gemeinnützigen Wohnungsbaus
+2.1 Beratung
+§ 11
+Beratung
+1
+Das Hochbauamt (HBA) ist für die beauftragte Institution die zuständige
+Dienststelle.
+2
+Die Zusammenarbeit zwischen dem HBA und der beauftragten Institution wird
+schriftlich vereinbart.
+2.2 Verbürgte Darlehen für Projektentwicklungen
+§ 12
+Verbürgte Darlehen für Projektentwicklungen
+1
+Die beauftragte Institution kann einmalig oder in Teilbeträgen ein Darlehen
+von maximal CHF 2,5 Mio. inkl. Darlehenszinsen aufnehmen.
+2
+Die Bürgschaft des Kantons wird in Form einer Solidarbürgschaft gewährt.
+3
+Die beauftragte Institution vergibt Darlehen an Organisationen des gemeinnützigen Wohnungsbaus und regelt die Modalitäten in Darlehensverträgen.
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>4</sup> Bei selbständiger beruflicher Tätigkeit setzt sich das Einkommen aus dem in der laufenden, definitiven Steuertaxation ausgewiesenen Einkommen, allfälligen Ersatzeinkommen, Renten, Wertschriftenertrag usw. zusammen. Liegt im Zeitpunkt der Zusicherung für die laufende Steuerperiode noch keine definitive Steuerveranlagung vor, so wird auf diejenige der Vorperiode abgestellt. Allfällige Korrekturen sind in der nächstfolgenden Zusicherung vorzunehmen.
+GS 2023.110
 
-<sup>5</sup> Selbständigerwerbende, welche keine Beiträge an die 2. Säule jedoch solche an die gebundene 3. Säule entrichten, können diese bis zur Höhe des für ihre Altersklasse geltenden Obligatoriums der 2. Säule vom Brutto-Einkommen abziehen.
+4
 
-###### § 3 Einkommen von verheirateten sowie in eingetragener Partnerschaft sich befindenden Personen \*
+842.11
 
-<sup>1</sup> Sind beide Ehegatten oder beide Partner oder beide Partnerinnen in eingetragener Partnerschaft erwerbstätig, so ermässigt sich das anrechenbare Einkommen um die Hälfte des Erwerbseinkommens der weniger verdienenden Person. \*
+Das HBA ist für die beauftragte Institution die zuständige Dienststelle, dies in
+Koordination und mit fachlicher Unterstützung der Finanz- und Kirchendirektion.
+5
+Die Zusammenarbeit zwischen dem HBA und der beauftragten Institution wird
+schriftlich vereinbart.
+4
 
-<sup>2</sup> Sind im gleichen Haushalt lebende Kinder erwerbstätig, so gilt ein Drittel ihres Einkommens als anrechenbar.
+§ 13
 
-###### § 4 Vermögensgrenze
+Zielsetzungen bei verbürgten Darlehen für Projektentwicklungen
+1
+Verbürgte Darlehen werden mit der Zielsetzung verbunden, die Projekte nach
+wirtschaftlichen Grundsätzen, in Ausschöpfung des vorhandenen Nutzungspotenzials, in architektonisch guter Qualität und in einem energetisch zeitgemässen Standard zu realisieren.
+2
+Für Projekte, deren Realisierung auf kantonseigenen Grundstücken geplant
+ist, werden die verbürgten Darlehen mit weiteren Zielsetzungen zu Kostenlimiten und wohnpolitischen Zielsetzungen verbunden.
+2.3 Erwerb und Abgabe von Grundstücken im Baurecht
+§ 14
+Erwerb und Abgabe von Grundstücken im Baurecht
+1
+Die Festlegung des massgeblichen Baurechtszinssatzes berücksichtigt die
+Grundsätze der Finanzhaushaltsverordnung (Vo FHG) vom 14. November
+20174) und sieht einen zusätzlichen Abschlag vor.
+2
+Zur Ausgestaltung des Baurechtsvertrags besteht ein Reglement, das vom
+Regierungsrat genehmigt wird.
+3
+Das Reglement gibt unter anderem Aufschluss über:
+a.
+die Berechnung des Baurechtszinses zum Zeitpunkt des Vertragsschlusses;
+b.
+die Berechnung des Baurechtszinses über die Vertragslaufzeit;
+c.
+die massgebenden Parameter des Abschlags auf den Baurechtszinssatz;
+d.
+die Berechnung der Kostenmiete.
+4
+Das HBA ist zuständig für den Erwerb und die Abgabe von Grundstücken im
+Baurecht.
+5
+Die Zusammenarbeit zwischen dem HBA und der beauftragten Institution wird
+schriftlich vereinbart.
+§ 15
+Auflagen bei der Abgabe von Grundstücken im Baurecht
+1
+Der Wohnraum muss nach wirtschaftlichen Grundsätzen, in Ausschöpfung
+des vorhandenen Nutzungspotenzials, in architektonisch guter Qualität und in
+einem energetisch zeitgemässen Standard realisiert werden.
+2
+Der Mietzins ist nach dem Grundsatz der Kostenmiete zu bemessen.
+4) SGS 310.11
 
-<sup>1</sup> Eine kantonale Zusatzverbilligung wird für Wohnungen gewährt, deren Bewohner beziehungsweise Bewohnerinnen insgesamt ein Vermögen haben, das 55'000 Fr. nicht übersteigt.
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>2</sup> Für jedes minderjährige oder sich noch in Ausbildung befindende Kind, für dessen Unterhalt die Familie aufkommt, erhöht sich die Grenze um 13'000 Fr. Diesen Kindern gleichgestellt ist, mit Ausnahme der Ehegatten und der Personen in eingetragener Partnerschaft, jede andere Person, für deren Unterhalt die Familie aufkommt. \*
+GS 2023.110
 
-<sup>3</sup> Betagten, Invaliden und Pflegebedürftigen wird 1/20 des 55'000 Fr. übersteigenden Vermögens als Einkommen angerechnet.
+5
 
-###### § 5 Betagte und Invalide
+842.11
 
-<sup>1</sup> Als Betagte gelten Personen, die nach dem Bundesgesetz vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung einen Anspruch auf eine Altersrente haben.
+Die Leistungsempfängerinnen und -empfänger haben ein Reglement für die
+Vermietung zu erstellen und zwecks Aufnahme in den Baurechtsvertrag einzureichen.
+4
+Das Reglement enthält Grundsätze für die Vermietung und hat insbesondere
+sicherzustellen, dass:
+a.
+die Vermietung des geförderten Wohnraums im Hinblick auf eine gute
+soziale Durchmischung erfolgt, wobei Mietende mit geringen Einkommen
+und Vermögen angemessen zu berücksichtigen sind;
+b.
+die Vermietung des geförderten Wohnraums diskriminierungsfrei erfolgt,
+d. h., unabhängig von Alter, Geschlecht, Nationalität, Behinderung sowie
+ethnischer oder religiöser Zugehörigkeit;
+c.
+die Wohnungen höchstens 1 Zimmer mehr als Bewohnerinnen und Bewohner aufweisen und von dieser Belegungsvorschrift nur in begründeten
+Ausnahmefällen abgewichen werden darf.
+3
 
-<sup>2</sup> Als Invalide gelten Personen, die nach dem Bundesgesetz vom 19. Juni 1959[^4] über die Invalidenversicherung, dem Bundesgesetz vom 20. März 1981[^5] über die Unfallversicherung oder dem Bundesgesetz vom 20. September 1949[^6] über die Militärversicherung Anspruch auf eine Invalidenrente von mindestens 25% haben.
+3 Förderung des altersgerechten Wohnens
+3.1 Information und Beratung
+§ 16
+Information und Beratung
+1
+Die Information zum altersgerechten Wohnen kann insbesondere durch Veranstaltungen oder durch Publikationen erfolgen.
+2
+Die Beratung umfasst eine Beurteilung der bestehenden Wohnsituation zur
+Analyse und Verbesserung von Funktionalität und Sicherheit für ältere Bewohnerinnen und Bewohner sowie zur Projektierung von altersgerechten Umbauten.
+3
+Das Amt für Gesundheit (AfG) ist zuständig für die Information und Beratung
+zum altersgerechten Wohnen.
+3.2 Prämie für altersgerechte Umbauten
+§ 17
+Höhe der Prämie für altersgerechte Umbauten
+1
+Für Leistungsempfängerinnen und -empfänger gemäss § 14 Abs. 1 Bst. a
+WBFG beträgt die Prämie für altersgerechte Umbauten pro Haushalt:
+a.
+20 % der altersbedingten Umbaukosten bzw. maximal CHF 10'000.–;
+b.
+80 % der altersbedingten Umbaukosten bzw. maximal CHF 40'000.–,
+wenn Ergänzungsleistungen gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+(ELG) vom 6. Oktober 20065) bezogen werden.
+5) SR 831.30
 
-<sup>3</sup> In besonderen Härtefällen kann das KIGA geringere Invaliditätsstufen für die Bezugsberechtigung der Zusatzverbilligung anerkennen.
+* Änderungstabellen am Schluss des Erlasses
 
-###### § 6 Mietpreis und Lasten, die aus dem Eigentum erwachsen
+GS 2023.110
 
-<sup>1</sup> Der Mietpreis errechnet sich aus:
+6
 
-- a. den Zinsen für Fremd- und Eigenkapital,
-- b. den Amortisationskosten,
-- c. den Unterhalts- und Verwaltungskosten,
-- d. den Grundverbilligungsvorschüssen respektive den Rückerstattungskosten aus der Grundverbilligung,
-- e. der Zusatzverbilligung des Bundes.
+842.11
 
-<sup>2</sup> Die Lasten, die aus dem Eigentum erwachsen, werden gleich wie die Mietpreise berechnet, jedoch unter Abzug der Zinsen für das Eigenkapital.
+Für Leistungsempfängerinnen und -empfänger gemäss § 14 Abs. 1 Bst. b
+und c WBFG beträgt die Prämie für altersgerechte Umbauten 20 % der altersbedingten Umbaukosten bzw. maximal CHF 10'000.– pro Wohneinheit.
+3
+Die bei einer Erneuerung ohnehin anfallenden Kosten werden nicht eingerechnet.
+2
 
-<sup>3</sup> Bei Selbständigerwerbenden reduziert sich die grundverbilligte Miete um den in der Buchhaltung ausgewiesenen Anteil für das Arbeitszimmer. \*
+§ 18
+Einkommens- und Vermögenslimiten
+1
+Für Bewohnerinnen und Bewohner von selbst genutztem Wohneigentum wird
+eine Prämie für altersgerechte Umbauten gewährt, wenn gemäss definitiver
+Steuerveranlagung des Vor-Vorjahres im gemeinsamen Haushalt das gesamte
+Zwischentotal der Einkünfte CHF 90'000.– und das gesamte Total der Vermögenswerte CHF 350'000.– nicht übersteigen.
+2
+Die Einkünfte von im gemeinsamen Haushalt lebenden minderjährigen Kindern und von Kindern in Ausbildung bis zum vollendeten 25. Altersjahr werden
+nicht angerechnet.
+§ 19
+Fördergegenstände
+1
+Die Prämie für altersgerechte Umbauten wird für Fördergegenstände in den
+folgenden Bereichen ausgerichtet:
+a.
+Gebäudeerschliessung Aussenraum;
+b.
+Vertikale Erschliessung des Wohnraums;
+c.
+Türen;
+d.
+Toilette;
+e.
+Badewanne;
+f.
+Dusche.
+2
+Die Fördergegenstände gemäss Anhang 1 bilden einen integralen Bestandteil
+dieser Verordnung.
+§ 20
+Gesuch um Zusicherung
+1
+Ein Gesuch um Zusicherung einer Prämie für altersgerechte Umbauten ist
+rechtzeitig vor Inangriffnahme des Vorhabens und zusammen mit allen notwendigen Unterlagen beim AfG einzureichen.
+2
+Unvollständige Gesuche werden zurückgewiesen.
+3
+Die Zusicherung oder Ablehnung der Prämie für altersgerechte Umbauten erfolgt in Form einer Verfügung.
+§ 21
+Gesuch um Auszahlung
+1
+Das AfG verfügt auf Gesuch hin die Auszahlung der Prämie für altersgerechte
+Umbauten, wenn die Arbeiten abgeschlossen sind und die für die Auszahlung
+notwendigen Unterlagen vollständig vorliegen.
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>4</sup> Die so errechnete Belastung bildet Grundlage für die Ausrichtung einer kantonalen Zusatzverbilligung. \*
+GS 2023.110
 
-<sup>5</sup> Nicht berücksichtigt werden Nebenkosten. Darunter fallen insbesondere: \*
+7
 
-- a. Heizungs- und Warmwasserkosten;
-- b. Stromverbrauch;
-- c. Hauswartskosten und Gartenunterhalt;
-- d. Anschlüsse von Radio und Fernsehen;
-- e. Gemeinschaftsanlagen und Aufzüge;
-- f. Objektabgaben wie Objektsteuern, Strassenbeleuchtungsprämien, Kehrichtabfuhrgebühren, Wasserzins, Abwasserreinigung.
+842.11
 
-###### § 7 Abrechnungskontrolle
+Auf Gesuch hin kann das AfG Akontozahlungen, entsprechend dem Projektfortschritt, leisten.
+2
 
-<sup>1</sup> Das KIGA kontrolliert bei der Ausrichtung einer kantonalen Grundverbilligung gemäss § 2 Absatz 1 Buchstabe b des Gesetzes die Bauausführung, prüft die Bauabrechnung gestützt auf die Richtlinien des Bundes auf ihre Richtigkeit, ermittelt auf ihrer Grundlage den Umfang der Beiträge und veranlasst deren Auszahlung.
+§ 22
+Verfall
+1
+Zugesicherte Prämien für altersgerechte Umbauten verfallen automatisch,
+wenn das Gesuch für die Auszahlung nicht innert 1 Jahr ab Zusicherung beim
+AfG eingetroffen ist.
+2
+In begründeten Fällen kann das AfG auf schriftlichen Antrag die Frist verlängern.
 
-###### § 8 Rückerstattungspflicht
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>1</sup> Das KIGA führt Kontrolle über die mit einer Rückerstattungspflicht belasteten Grundstücke.
+GS 2023.110
 
-<sup>2</sup> Auf die Rückerstattung von Bausparprämien wird insbesondere verzichtet, wenn der Verkauf infolge Tod, Scheidung, gerichtlicher Auflösung der eingetragenen Partnerschaft, Invalidität, beruflich bedingtem Wohnortswechsel erfolgen muss und der Verkaufspreis die um die Bausparprämien erhöhten Anlagekosten nicht erreicht. \*
+842.11
 
-###### § 9 Meldepflicht bei Handänderungen
+8
 
-<sup>1</sup> Die Bezirksschreibereien werden angewiesen, Handänderungen von Objekten, für welche das Gesetz gilt, dem KIGA anzuzeigen.
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-###### § 10 Berichterstattung
+Inkraft seit
 
-<sup>1</sup> Das KIGA erstattet der Volkswirtschafts- und Sanitätsdirektion zuhanden des Regierungsrates und des Landrates jährlich Bericht über den Vollzug, insbesondere die Höhe der ausbezahlten Beiträge, die Art der berücksichtigten Bauvorhaben und die soziale Gliederung der nutzniessenden Personen.
+Element
 
-###### § 11 Aufhebung des bisherigen Rechts
+Wirkung
 
-<sup>1</sup> Es werden aufgehoben:
+Publiziert mit
 
-- a. Die Regierungsratsverordnung vom 16. Oktober 1953[^7] über Beiträge an einfache Wohnbauten und Alterswohnungen,
-- b. die Richtlinien vom 28. Dezember 1971[^8] für die Erstellung einfacher Wohnungen im Sinne des Gesetzes über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen Verhältnissen und an Alterswohnungen vom 21. Mai 1953/22. Juni 1959 und der landrätlichen Vollziehungsverordnung vom 21. Mai 1953/22. Juni 1959.
+19.12.2023
 
-<sup>2</sup> Leistungsverhältnisse, die gestützt auf die in Absatz 1 genannten Erlasse begründet wurden, behalten ihre Gültigkeit.
+01.01.2024
 
-###### § 12 Inkrafttreten
+Erlass
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1991 in Kraft.
+Erstfassung
 
-GS 30.402
+GS 2023.110
 
-# Änderungstabelle - Nach Beschlussdatum
+* Änderungstabellen am Schluss des Erlasses
 
-| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| 30.10.1990 | 01.01.1991 | Erlass | Erstfassung | GS 30.402 |
-| 23.12.1997 | 01.01.1998 | § 2 | totalrevidiert | GS 32.1095 |
-| 23.12.1997 | 01.01.1998 | § 6 Abs. 3 | geändert | GS 32.1095 |
-| 23.12.1997 | 01.01.1998 | § 6 Abs. 4 | geändert | GS 32.1095 |
-| 23.12.1997 | 01.01.1998 | § 6 Abs. 5 | eingefügt | GS 32.1095 |
-| 19.12.2006 | 01.01.2007 | § 3 | Titel geändert | GS 35.1105 |
-| 19.12.2006 | 01.01.2007 | § 3 Abs. 1 | geändert | GS 35.1105 |
-| 19.12.2006 | 01.01.2007 | § 4 Abs. 2 | geändert | GS 35.1105 |
-| 19.12.2006 | 01.01.2007 | § 8 Abs. 2 | geändert | GS 35.1105 |
+GS 2023.110
 
-# Änderungstabelle - Nach Paragraf
+842.11
 
-| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| Erlass | 30.10.1990 | 01.01.1991 | Erstfassung | GS 30.402 |
-| § 2 | 23.12.1997 | 01.01.1998 | totalrevidiert | GS 32.1095 |
-| § 3 | 19.12.2006 | 01.01.2007 | Titel geändert | GS 35.1105 |
-| § 3 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
-| § 4 Abs. 2 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
-| § 6 Abs. 3 | 23.12.1997 | 01.01.1998 | geändert | GS 32.1095 |
-| § 6 Abs. 4 | 23.12.1997 | 01.01.1998 | geändert | GS 32.1095 |
-| § 6 Abs. 5 | 23.12.1997 | 01.01.1998 | eingefügt | GS 32.1095 |
-| § 8 Abs. 2 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
+9
 
-[^1]: GS 30.393
-[^2]: SR 843
-[^3]: SR 831.10
-[^4]: SR 831.20
-[^5]: 832.20
-[^6]: SR 833.1
-[^7]: GS 20.665
-[^8]: GS 24.636
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+19.12.2023
+
+01.01.2024
+
+Erstfassung
+
+GS 2023.110
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2023.110
+
+842.11 – Anhang 1
+
+Anhang 1: Prämie für altersgerechte Umbauten – Fördergegenstände
+
+Bereich
+
+Element
+
+Ziel
+
+Massnahme
+
+Gebäudeerschliessung
+Aussenraum
+
+Treppen / Stufen zwischen Trottoir und
+Hauseingang
+
+Sicherer
+und
+selbstständiger
+Zugang
+
+Handlauf beidseitig entlang der Stufen gemäss Norm SIA 500
+
+Hindernisfreier
+Zugang
+
+Weg mit Hartbelag mit max. 4 % Steigung
+
+Sichere
+und
+selbstständige
+Nutzung
+
+Handlauf beidseitig entlang der Stufen gemäss Norm SIA 500
+
+Hindernisfreie Erschliessung
+
+Treppenlift (EG bis max. 3. OG)
+
+Zimmertüren
+
+Sturzprävention
+
+Entfernen von Schwellen inkl. Bodenreparatur und Absenkdichtung
+
+Balkontür
+
+Sturzprävention
+
+Haltegriff in Türleibung
+
+Vertikale Erschliessung
+des Wohnraums
+
+Türen
+
+Treppenhaus
+
+Hebebühne oder einfacher Senkrechtaufzug
+
+Einfacher Senkrechtaufzug
+
+1/2
+
+842.11 – Anhang 1
+
+Niveauerhöhung Balkonfläche inkl. Anpassung Geländerhöhe
+Toilette
+
+Badewanne
+
+Dusche
+
+Sitzhöhe
+
+Selbständigkeit,
+Sicherheit
+
+WC-Montage
+Höhe
+
+auf individuell optimaler
+
+Intimpflege
+
+Selbständigkeit
+
+Installation Dusch-WC-Aufsatz auf bestehende Toilette
+
+Halt
+
+Selbständigkeit,
+Sicherheit
+
+L-förmiger Haltegriff oder Klappgriff
+
+Wanne
+
+Selbständigkeit,
+Sicherheit
+
+Ersatz durch flache Duschwanne oder bodenebene Dusche
+
+Halt
+
+Selbständigkeit,
+Sicherheit
+
+L-förmiger Haltegriff
+
+Hohe Duschwanne
+
+Selbständigkeit,
+Sicherheit
+
+Ersatz durch flache Duschwanne oder bodenebene Dusche
+
+Duschzone
+
+Selbständigkeit,
+Sicherheit
+
+Duschklappsitz
+
+Halt
+
+Selbständigkeit,
+Sicherheit
+
+Haltegriff für Einstieg in Duschwanne und
+L-förmiger Haltegriff in der Dusche
+
+2/2
