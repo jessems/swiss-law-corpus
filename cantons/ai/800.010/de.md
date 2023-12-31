@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "800.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2018-06-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/800.010/versions/1564/show_as_json"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/800.010/versions/2251/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/804"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesundheitsgesetz \*
 
 (V GesG)
 
-vom 27.03.2000 (Stand 01.06.2018)
+vom 27.03.2000 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -61,9 +61,7 @@ beschliesst:
 
 <sup>3</sup> In Notfällen ordnet das Departement die vorsorglichen Massnahmen an.
 
-###### Art. 8 Bäderkontrolle
-
-<sup>1</sup> Die Standeskommission erlässt Bestimmungen über die Kontrolle der öffentlichen Bäder, Bäder mit beschränktem öffentlichem Zutritt und öffentlichen Naturbäder.
+###### Art. 8 \* …
 
 ###### Art. 8a \* Passivraucherschutz
 
@@ -224,6 +222,7 @@ cGS -
 | 05.02.2018 | 01.06.2018 | Art. 12d | geändert | - |
 | 05.02.2018 | 01.06.2018 | Art. 12e | geändert | - |
 | 05.02.2018 | 01.06.2018 | Art. 12f | geändert | - |
+| 04.12.2023 | 01.01.2024 | Art. 8 | aufgehoben | 2023-21 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -242,6 +241,7 @@ cGS -
 | Art. 4 Abs. 1 | 05.02.2018 | 01.06.2018 | aufgehoben | - |
 | Art. 5 Abs. 2 | 14.06.2010 | 01.01.2011 | eingefügt | - |
 | Art. 7 | 25.10.2004 | 25.10.2004 | Titel geändert | - |
+| Art. 8 | 04.12.2023 | 01.01.2024 | aufgehoben | 2023-21 |
 | Art. 8a | 14.06.2010 | 14.06.2010 | eingefügt | - |
 | Art. 8b | 14.06.2010 | 14.06.2010 | eingefügt | - |
 | Art. 10 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
