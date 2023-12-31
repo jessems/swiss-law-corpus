@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/165"
 title: "Ordonnance du 23 février 2022 sur la coopération et la mobilité internationales en matière de formation (OCMIF)"
 short: "OCMIF"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-165-20220401-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-165-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la coopération et la mobilité internationales <br>en matiè
 
 (OCMIF)
 
-du 23 février 2022 (Etat le 1<sup>er</sup> avril 2022)
+du 23 février 2022 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -267,6 +267,46 @@ Toute personne qui remplit les conditions ci-après peut prétendre à une bours
 
 Les candidats doivent déposer leur demande de bourse directement auprès des instituts universitaires en tenant compte de leurs directives en la matière.
 
+###### Art. 19a[^2] Traitement des données
+
+<sup>1</sup> Dans le cadre de l’octroi des bourses, le SEFRI peut accéder électroniquement aux dossiers de candidature concernés.
+
+<sup>2</sup>
+
+Il traite à cet effet les données personnelles suivantes concernant chaque candidat:
+
+- a. nom et prénom;
+- b. lieu d’origine;
+- c. adresse;
+- d. numéro de téléphone et adresse électronique;
+- e. genre;
+- f. date de naissance;
+- g. nationalité;
+- h. langue de correspondance;
+- i. numéro de passeport;
+- j. coordonnées bancaires pour le versement de la bourse;
+- k. parcours scolaire et professionnel;
+- l. titres de formation et titre académique;
+- m. séjours de recherche et séjours à l’étranger;
+- n. lettres de motivation et de recommandation;
+- o. institut universitaire, domaine d’études et année académique.
+
+<sup>3</sup>
+
+En ce qui concerne les lettres de recommandation, il traite les données personnelles ci-après relatives aux personnes de référence:
+
+- a. nom et prénom;
+- b. titre académique;
+- c. adresse électronique;
+- d. employeur;
+- e. lien de la personne de référence avec le candidat.
+
+###### Art. 19b[^3] Conservation et effacement des données
+
+<sup>1</sup> Les données sont anonymisées ou effacées cinq ans après la décision d’octroi d’une bourse au Collège d’Europe et dix ans après la décision d’octroi d’une bourse à l’IUE.
+
+<sup>2</sup> Le nom et le prénom, la langue de correspondance, l’adresse électronique ainsi que l’institut universitaire, le domaine d’études et l’année académique peuvent être conservés jusqu’à 20 ans au maximum à des fins d’évaluation de l’efficacité de la mesure.
+
 ###### Art. 20 Octroi d’une bourse
 
 <sup>1</sup> Des bourses complètes sont accordées pour la durée d’une année académique.
@@ -294,7 +334,7 @@ Le SEFRI fixe le montant des bourses sur la base des coûts forfaitaires suivant
 
 <sup>5</sup> Si le SEFRI refuse le recours à des sources de financements supplémentaires, il met fin au versement de la bourse d’excellence ou exige son remboursement au *prorata*.
 
-###### Art. 22 Contributions aux instituts
+###### Art. 22 Contributions aux instituts et taxes d’études[^4]
 
 <sup>1</sup> Le SEFRI fixe par voie de décision et octroie chaque année, à leur demande, des contributions au Collège d’Europe et à l’IUE.
 
@@ -302,7 +342,7 @@ Le SEFRI fixe le montant des bourses sur la base des coûts forfaitaires suivant
 
 <sup>3</sup> Il tient également compte du budget adopté par le Conseil d’administration du Collège d’Europe pour les quatre années d’encouragement précédentes.
 
-<sup>4</sup> La contribution à l’IUE est calculée sur la base du nombre de bourses approuvées par cohorte et par année. Elle comprend les taxes d’études, qui s’élèvent à 12 000 euros par bourse.
+<sup>4</sup> La contribution à l’IUE est calculée sur la base du nombre de bourses approuvées par cohorte et par année. Le calcul se fonde sur une taxe d’études forfaitaire de 12 000 euros par personne bénéficiant d’une bourse. Le montant des taxes d’études peut être adapté annuellement au renchérissement en Italie.[^5]
 
 ###### Art. 23 Versement des bourses
 
@@ -423,7 +463,7 @@ Elle est composée des membres suivants:
 
 ###### Art. 34
 
-<sup>1</sup> Le DEFR est autorisé à conclure, dans le cadre de la coopération internationale en matière de formation, des traités internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2].
+<sup>1</sup> Le DEFR est autorisé à conclure, dans le cadre de la coopération internationale en matière de formation, des traités internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^6].
 
 <sup>2</sup> Il peut déléguer cette compétence au SEFRI.
 
@@ -431,11 +471,11 @@ Elle est composée des membres suivants:
 
 ###### Art. 35 Abrogation d’un autre acte
 
-L’ordonnance du 18 septembre 2015 relative à la coopération internationale en matière d’éducation, de formation professionnelle, de jeunesse et de mobilité[^3] est abrogée.
+L’ordonnance du 18 septembre 2015 relative à la coopération internationale en matière d’éducation, de formation professionnelle, de jeunesse et de mobilité[^7] est abrogée.
 
 ###### Art. 36 Modification d’un autre acte
 
-...*[^4]*
+…[^8]
 
 ###### Art. 37 Entrée en vigueur
 
@@ -543,6 +583,10 @@ Annexe
 | Par activité de mobilité pour les particuliers ayant des besoins particuliers (coûts effectifs, au maximum) | 12 000 |
 
 [^1]: RS 414.51
-[^2]: RS 172.010
-[^3]: [RO 2015 3923]
-[^4]: La mod. peut être consultée au RO 2022 165.
+[^2]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
+[^3]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
+[^6]: RS 172.010
+[^7]: [RO 2015 3923]
+[^8]: La mod. peut être consultée au RO 2022 165.
