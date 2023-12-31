@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/36"
 title: "Ordonnance du 15 novembre 2017 sur le système de traitement pour la surveillance de la correspondance par poste et télécommunication (OST-SCPT)"
 short: "OST-SCPT"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-36-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-36-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système de traitement pour la surveillance<br>de la corres
 
 (OST-SCPT)
 
-du 15 novembre 2017 (État le 1<sup>er</sup> septembre 2023)
+du 15 novembre 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -58,9 +58,9 @@ Le système de traitement contient les données suivantes:
 
 Peuvent être traitées dans le système:
 
-- a. des données concernant des renseignements (chap. 3, sections 4 à 6, de l’ordonnance du 15 novembre 2017 sur la surveillance de la correspondance par poste et télécommunication [OSCPT][^2]);
-- b. des données de surveillances en temps réel (chap. 3, sections 8, 9 et 11, OSCPT);
-- c. des données de surveillances rétroactives (chap. 3, sections 10 et 11, OSCPT);
+- a.[^2] des données concernant des renseignements (chap. 3, sections 1 et 4 à 6, de l’ordonnance du 15 novembre 2017 sur la surveillance de la correspondance par poste et télécommunication [OSCPT][^3]);
+- b.[^4] des données de surveillances en temps réel (chap. 3, sections 1, 8, 9 et 11 OSCPT);
+- c.[^5] des données de surveillances rétroactives (chap. 3, sections 1, 10 et 11 OSCPT);
 - d. des données sur l’exécution et le suivi des affaires du Service SCPT (art. 6).
 
 ###### Art. 4 Origine des données
@@ -106,7 +106,7 @@ Le Service SCPT traite les données suivantes pour l’exécution et le suivi de
 - b. pour autant que ces informations soient connues: les nom, prénom, date de naissance, adresse et profession de la personne à surveiller et de son conseil juridique;
 - c. le motif de la demande de renseignements ou de la surveillance, en particulier l’indication des articles réprimant les infractions que la mesure doit permettre d’élucider;
 - d. les types de renseignements demandés et de surveillances ordonnées;
-- e. des communications écrites ou orales ainsi que les conversations téléphoniques enregistrées selon l’art. 8 OSCPT[^3];
+- e. des communications écrites ou orales ainsi que les conversations téléphoniques enregistrées selon l’art. 8 OSCPT[^6];
 - f. des décisions des autorités, telles qu’ordres de surveillance, autorisations et prolongations, des décisions relatives à des sanctions administratives ou pénales, ainsi que des décisions sur recours;
 - g. les données mentionnées aux art. 15, let. h à k, et 49, al. 1, let. h à l, et 2, OSCPT;
 - h. le numéro de référence et le nom de l’affaire à laquelle se rapportent les renseignements et les surveillances;
@@ -131,17 +131,29 @@ Le Service SCPT crée, sur demande transmise au moyen du formulaire à cet effet
 
 <sup>3</sup> Le Service SCPT vérifie périodiquement que les conditions d’octroi des droits d’accès sont toujours remplies.
 
-<sup>4</sup> Les droits d’accès au système de traitement sont réglés dans l’annexe. Le Service SCPT les précise dans un règlement de traitement (art. 6 de l’ordonnance du 31 août 2022 sur la protection des données[^4]).[^5]
+<sup>4</sup> Les droits d’accès au système de traitement sont réglés dans l’annexe. Le Service SCPT les précise dans un règlement de traitement (art. 6 de l’ordonnance du 31 août 2022 sur la protection des données[^7]).[^8]
 
 ###### Art. 8 Droit d’accès aux données des surveillances
 
 <sup>1</sup> L’ordre de surveillance indique au Service SCPT quels collaborateurs des autorités mentionnées à l’art. 9, al. 1 à 3, LSCPT ont accès aux données de quelles surveillances. Après l’authentification, une procédure d’appel leur permet d’accéder aux données issues des surveillances prévues dans l’ordre.
 
-<sup>2</sup> Les personnes concernées par l’art. 279 du code de procédure pénale[^6], ou l’art. 70*j* de la procédure pénale militaire du 23 mars 1979[^7], par l’art. 33 de la loi fédérale du 25 septembre 2015 sur le renseignement[^8], par les art. 35 et 36 LSCPT et par la loi fédérale du 25 septembre 2020 sur la protection des données[^9], ainsi que leurs conseils juridiques peuvent déposer auprès de l’autorité compétente en vertu de l’art. 10, al. 1 à 3, LSCPT une demande d’accès aux données issues des surveillances.[^10] Elles obtiennent via les autorités compétentes et en vertu des dispositions qui s’appliquent à ces autorités un accès aux données dont elles ont besoin pour exercer leur droit de consulter le dossier et leur droit d’accès aux données.
+<sup>2</sup> Les personnes concernées par l’art. 279 du code de procédure pénale[^9], ou l’art. 70*j* de la procédure pénale militaire du 23 mars 1979[^10], par l’art. 33 de la loi fédérale du 25 septembre 2015 sur le renseignement[^11], par les art. 35 et 36 LSCPT et par la loi fédérale du 25 septembre 2020 sur la protection des données[^12], ainsi que leurs conseils juridiques peuvent déposer auprès de l’autorité compétente en vertu de l’art. 10, al. 1 à 3, LSCPT une demande d’accès aux données issues des surveillances.[^13] Elles obtiennent via les autorités compétentes et en vertu des dispositions qui s’appliquent à ces autorités un accès aux données dont elles ont besoin pour exercer leur droit de consulter le dossier et leur droit d’accès aux données.
 
-<sup>3</sup> Le Service SCPT autorise certains collaborateurs des autorités mentionnées à l’art. 7, al. 2, à octroyer des accès au sein de leur autorité ainsi qu’à des personnes autorisées selon l’al. 2, pour autant que ces accès soient nécessaires à l’exécution des tâches ou pour permettre à des tiers d’exercer leurs droits.
+<sup>3</sup> Le Service SCPT autorise certains des collaborateurs visés à l’art. 7, al. 2, à octroyer des accès au sein de leur autorité, à des autorités autorisant des mesures ainsi qu’à des personnes autorisées visées à l’al. 2, pour autant que ces accès soient nécessaires à l’exécution des tâches ou pour permettre à des tiers d’exercer leurs droits.[^14]
 
-<sup>4</sup> Le Service SCPT concrétise l’al. 3 dans un règlement de traitement.
+<sup>4</sup> Le Service SCPT peut, avec le consentement de l’autorité chargée de la procédure, permettre à ses collaborateurs ou à d’autres auxiliaires de prendre connaissance du contenu des données de surveillances, lorsque cela est nécessaire pour conseiller l’autorité concernée ou la personne obligée de collaborer concernée, à des fins d’assurance de la qualité ou pour assurer le bon fonctionnement du système de traitement.[^15]
+
+<sup>5</sup>
+
+Le consentement n’est pas requis:
+
+- a.
+  pour assurer le bon fonctionnement du système:
+  - 1. en cas de graves dysfonctionnements ou de risque de graves dysfonctionnements,
+  - 2. lorsqu’il est impossible ou qu’il serait disproportionné de retrouver la surveillance concernée ou de contacter l’autorité compétente pour cette surveillance, ou
+- b. lorsqu’il serait disproportionné de contacter toutes les autorités compétentes en raison du grand nombre de surveillances concernées.[^16]
+
+<sup>6</sup> Le Service SCPT prend les mesures contractuelles, organisationnelles et techniques appropriées afin que les données ne soient pas accessibles à des tiers.[^17]
 
 ###### Art. 9 Interfaces
 
@@ -167,11 +179,11 @@ Le Service SCPT s’assure en particulier des points suivants par des mesures te
 
 <sup>3</sup> Il édicte, à l’attention des utilisateurs du système, les instructions nécessaires à la mise en œuvre des mesures.
 
-<sup>4</sup> Il conserve les fichiers de journalisation pendant toute la durée de conservation des renseignements et des données issues des surveillances.
+<sup>4</sup> Il conserve les fichiers de journalisation pendant toute la durée de conservation applicable aux données issues de renseignements ou de surveillances. Les fichiers de journalisation de la destruction des données sont conservés durant deux années supplémentaires.[^18]
 
-###### Art. 11 Mesures pour la sécurité du système
+###### Art. 11[^19] Mesures pour la sécurité du système
 
-Le Service SCPT décide des mesures à prendre en cas de dérangement ou de risque de dérangement dans l’exploitation ordinaire du système de traitement. Dans la mesure du possible, il entend préalablement les autorités ayant ordonné la surveillance ou celles chargées d’analyser les données recueillies.
+Le Service SCPT décide des mesures à prendre en cas de dérangement ou de risque de dérangement du bon fonctionnement du système de traitement. S’il peut attribuer le dérangement à une ou plusieurs procédures, il entend préalablement, lorsque cela est possible, les autorités compétentes pour ces procédures.
 
 ###### Art. 12 Anonymisation
 
@@ -189,7 +201,7 @@ Les données des surveillances sont à la disposition des autorités par une pro
 - b. jusqu’à six mois après la fin de l’opération du Service de renseignement de la Confédération (SRC);
 - c. jusqu’à six mois après la fin de la recherche en cas d’urgence;
 - d. jusqu’à six mois après la fin de la recherche d’une personne condamnée;
-- d<sup>bis</sup>[^11] cent jours après la fin de la localisation par téléphonie mobile de terroristes potentiels en vertu de l’art. 23*q*, al. 3, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^12]; s’il existe, en vertu de l’art. 11, al. 4<sup>ter</sup>, LSCPT, une raison concrète de penser que les données serviront dans une procédure pénale, la let. a est applicable, ou
+- d<sup>bis</sup>[^20] cent jours après la fin de la localisation par téléphonie mobile de terroristes potentiels en vertu de l’art. 23*q*, al. 3, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^21]; s’il existe, en vertu de l’art. 11, al. 4<sup>ter</sup>, LSCPT, une raison concrète de penser que les données serviront dans une procédure pénale, la let. a est applicable, ou
 - e. jusqu’à l’envoi des supports de données ou documents aux autorités pour transmission à une autorité étrangère dans le cadre d’une procédure d’entraide judiciaire internationale.
 
 <sup>2</sup> Les données restent ensuite disponibles dans le système de traitement pendant une période prolongée, mais avec des fonctions de traitement réduites, jusqu’à la fin de la durée de conservation selon l’art. 11 LSCPT. L’autorité compétente peut demander plus tôt déjà que les données soient conservées de cette façon.
@@ -207,13 +219,13 @@ La dernière autorité à avoir été en charge de la procédure communique au S
 
 <sup>2</sup> Si l’autorité compétente n’est plus identifiable à l’expiration du délai de conservation ou ne donne aucune instruction après avoir été invitée à le faire, le Service SCPT prépare un support de données. Il adresse celui-ci à la plus haute instance judiciaire cantonale ou au Tribunal pénal fédéral. Après que l’instance en question a confirmé la réception et la lisibilité du support, le Service SCPT détruit les données dans le système. Il consigne la procédure dans un fichier de journalisation.
 
-<sup>3</sup> Les données issues de renseignements sont sauvegardées pendant douze mois, puis conservées avec des fonctions de traitement réduites pendant le délai de conservation de l’art. 11 LSCPT, et sont ensuite détruites.[^13]
+<sup>3</sup> Les données issues de renseignements sont sauvegardées pendant douze mois, puis conservées avec des fonctions de traitement réduites pendant le délai de conservation de l’art. 11 LSCPT, et sont ensuite détruites.[^22]
 
 ###### Art. 15 Archivage
 
 <sup>1</sup> Les données de la Confédération à valeur archivistique destinées à être détruites sont proposées pour archivage aux Archives fédérales. Les archives sans valeur archivistique sont détruites.
 
-<sup>2</sup> Les données des cantons destinées à être détruites sont proposées à l’autorité cantonale compétente lorsque le droit du canton en question le prévoit. Conformément à l’art. 4, al. 2, de la loi fédérale du 26 juin 1998 sur l’archivage[^14], l’archivage de données des cantons est de la compétence de ceux-ci.
+<sup>2</sup> Les données des cantons destinées à être détruites sont proposées à l’autorité cantonale compétente lorsque le droit du canton en question le prévoit. Conformément à l’art. 4, al. 2, de la loi fédérale du 26 juin 1998 sur l’archivage[^23], l’archivage de données des cantons est de la compétence de ceux-ci.
 
 # Section 5 Dispositions finales
 
@@ -248,7 +260,7 @@ Annexe
 | j. Ordre/fin de la surveillance | D*** | G | G | G |  |  | G |
 | k. Autorisation de la surveillance | D*** | G | G |  |  |  |  |
 | l. Prolongation de la surveillance | D*** | G | G |  |  |  |  |
-| m. Traitement des données issues de surveillances |  | D*** |  | D*** |  |  | D*** |
+| m. Traitement des données issues de surveillances | [tab] | [tab]D**** | [tab] | [tab]D**** | [tab] | [tab] | [tab]D**** |
 | n. Examen matériel limité de l’ordre de surveillance | D | D | G |  |  |  |  |
 | o. Examen formel de l’ordre de surveillance | D |  | G |  |  |  |  |
 | p. Contrôle des délais | D |  | G |  |  |  |  |
@@ -267,13 +279,14 @@ Annexe
 | ac. Transmission de données dans une procédure d’appel vers les systèmes d’information de police de la Confédération et vers les systèmes d’information du SRC | (G) | (G) | (G) | (G) |  |  | P |
 | ad. Archivage des données aux Archives fédérales avant leur destruction | P | P | G | P |  |  | P |
 | ae. Destruction des données dans le système de traitement |  | D*** | (G) | D*** | (G) |  | D*** |
+| af. Affichage du statut des parties du système de traitement auxquelles la personne a accès | [tab]M | [tab]M | [tab]G | [tab]D | [tab]G | [tab]G | [tab]M |
 
 | Groupes de personnes autorisées | 2. Autorités habilitées |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 | Fonction | 2.1 Administrateur de l’organisation (OrgAdmin), superutilisateur | 2.2 Autorités qui ordonnent la surveillance | 2.3 Personne chargée du dossier pour les renseignements | 2.4 Personne chargée du dossier pour les surveillances | 2.5 Traducteur | 2.6 Formation | 2.7 Autorités qui donnent l’autorisation | 2.8 Autorité judiciaire qui dirige la procédure |
 | a. Gestion des utilisateurs | D* | D* |  |  |  |  |  |  |
 | b. Maintenance, réparation, test et exploitation du système |  |  |  |  |  |  |  |  |
-| c. Facturation |  |  |  |  |  |  |  |  |
+| c. Facturation | [tab]G** | [tab]G** | [tab]G** | [tab]G** | [tab] | [tab] | [tab] | [tab]G** |
 | d. Contrôle des opérations |  |  |  |  |  |  |  |  |
 | e. Préparation, anonymisation et publication des données statistiques |  |  |  |  |  |  |  |  |
 | f. Demandes de renseignements | D* | D* | D* | D* |  |  |  |  |
@@ -302,6 +315,7 @@ Annexe
 | ac. Transmission de données dans une procédure d’appel vers les systèmes d’information de police de la Confédération et vers les systèmes d’information du SRC | D** |  | D** | D** |  |  |  |  |
 | ad. Archivage des données aux Archives fédérales avant leur destruction |  |  |  |  |  |  |  |  |
 | ae. Destruction des données dans le système de traitement |  | Q** |  |  |  |  |  | Q** |
+| af. Affichage du statut des parties du système de traitement auxquelles la personne a accès | [tab]G | [tab]G | [tab]G | [tab]G | [tab]G | [tab]G | [tab]G | [tab]G |
 
 | Groupes de personnes autorisées Fonction | 3. Personne concernée et conseil juridique | 4. Personne obligée de collaborer |
 |---|---|---|
@@ -336,19 +350,29 @@ Annexe
 | ac. Transmission de données dans une procédure d’appel en ligne vers les systèmes d’information de police de la Confédération et vers les systèmes d’information du SRC |  |  |
 | ad. Archivage des données aux Archives fédérales avant leur destruction |  |  |
 | ae. Destruction des données dans le système de traitement | G** |  |
-| Légende:G (*get*) = lectureA (*add*) = lecture, saisieM (*mutate*) = lecture, saisie, mutationD (*delete*) = lecture, saisie, mutation, effacementP (*produce*) = productionQ (*request*) = demande/instruction* = uniquement au sein de la même unité organisationnelle** = uniquement des données des affaires de surveillance ou des demandes de renseignements attribuées*** = seulement après instruction de l’autorité qui a ordonné la mesure, de celle qui l’autorisée, ou de l’autorité judiciaire qui dirige la procédure ou de la personne désignée par elle( ) = accès limité uniquement aux métadonnées, par ex. quel type et quelle quantité de données ont été copiées, à quel moment, d’où et vers où |  |  |
+| af. Affichage du statut des parties du système de traitement auxquelles la personne a accès |  |  |
+| Légende:G (get) = lectureA (add) = lecture, saisieM (mutate) = lecture, saisie, mutationD (delete) = lecture, saisie, mutation, effacementP (produce) = productionQ (request) = demande/instruction* = uniquement au sein de la même unité organisationnelle** = uniquement des données des affaires de surveillance ou des demandes de renseignements attribuées*** = seulement après consentement de l’autorité qui a ordonné la mesure, de celle qui l’a autorisée, ou de l’autorité judiciaire qui dirige la procédure ou de la personne désignée par elle**** = en règle générale seulement après consentement de l’autorité qui a ordonné la mesure, de celle qui l’a autorisée, ou de l’autorité judiciaire qui dirige la procé-dure ou de la personne désignée par elle; en cas de dysfonctionnement, lorsque c’est impossible ou disproportionné, sans consentement (cf. art. 8, al. 5)( ) = accès limité uniquement aux métadonnées, par ex. quel type et quelle quantité de données ont été copiées, à quel moment, d’où et vers où |  |  |
 
 [^1]: RS 780.1
-[^2]: RS 780.11
+[^2]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 687).
 [^3]: RS 780.11
-[^4]: RS 235.11
-[^5]: Nouvelle teneur selon l’annexe 2 ch. II 86 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^6]: RS 312.0
-[^7]: RS 322.1
-[^8]: RS 121
-[^9]: RS 235.1
-[^10]: Nouvelle teneur selon l’annexe 2 ch. II 86 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^11]: Introduite par le ch. I 14 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
-[^12]: RS 120
-[^13]: Erratum du 27 fév. 2018 (RO 2018 937).
-[^14]: RS 152.1
+[^4]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 687).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 687).
+[^6]: RS 780.11
+[^7]: RS 235.11
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 86 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^9]: RS 312.0
+[^10]: RS 322.1
+[^11]: RS 121
+[^12]: RS 235.1
+[^13]: Nouvelle teneur selon l’annexe 2 ch. II 86 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 687).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 687).
+[^16]: Introduit par le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 687).
+[^17]: Introduit par le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 687).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 687).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 687).
+[^20]: Introduite par le ch. I 14 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^21]: RS 120
+[^22]: Erratum du 27 fév. 2018 (RO 2018 937).
+[^23]: RS 152.1
