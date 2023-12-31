@@ -1,26 +1,27 @@
 ---
 jurisdiction: "NW"
 number: "521.11"
-title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
+title: "Verordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/229374/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/241412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
 
 521.11
-Vollzugsverordnung
+Verordnung
 zum Gesetz über die Steuern des Kantons und der
 Gemeinden *
 (Steuerverordnung, StV)
-vom 19. Dezember 2000 (Stand 1. Januar 2023)
+vom 19. Dezember 2000 (Stand 1. Januar 2024)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 281
-des Gesetzes vom 22. März 2000 über die Steuern des Kantons und
-der Gemeinden (Steuergesetz)1),
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
+von Art. 281 des Gesetzes vom 22. März 2000 über die Steuern des
+Kantons und der Gemeinden (Steuergesetz, StG)1), *
 beschliesst:
+
 1 Einkommens- und Vermögenssteuern
 1.1 Steuerpflicht
 § 1
@@ -542,7 +543,7 @@ Zu den abziehbaren Versicherungsprämien gehören die Prämien für
 die Sach- und Haftpflichtversicherung von Liegenschaften.
 2
 
-Als Verwaltungskosten abziehbar sind auch die notwendigen tatsächlichen Auslagen der steuerpflichtigen Person, soweit sie nicht eine Entschädigung für eigene Arbeit darstellen oder als wertvermehrende Aufwendungen im Sinne von Art. 148 des Steuergesetzes 14) geltend gemacht wurden.
+Als Verwaltungskosten abziehbar sind auch die notwendigen tatsächlichen Auslagen der steuerpflichtigen Person, soweit sie nicht eine Entschädigung für eigene Arbeit darstellen oder als wertvermehrende Aufwendungen im Sinne von Art. 148 des Steuergesetzes14) geltend gemacht wurden.
 3
 
 § 30
@@ -1199,7 +1200,7 @@ die Erhebung der Quellensteuer massgebend sind. Die Arbeitgeberinnen und Arbeitg
 …
 
 3.4 Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des
-Steuergesetzes,30) *
+Steuergesetzes30) *
 § 67a *
 
 Anwendbares Recht
@@ -2086,15 +2087,15 @@ A1.8 Zinssätze
 
 Zinssätze
 
-Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4 Prozent.
+Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4.75 Prozent. *
 1
 
 Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte
-Steuern gemäss § 83 beträgt 0.1 Prozent. *
+Steuern gemäss § 83 beträgt 1.00 Prozent. *
 2
 
 Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern,
-Gebühren und Bussen gemäss § 84 beträgt 0.1 Prozent. Der gleiche
+Gebühren und Bussen gemäss § 84 beträgt 1.00 Prozent. Der gleiche
 Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind. *
 3
 
@@ -2242,6 +2243,7 @@ www.steuern-nw.ch/natuerlichepersonen/quellensteuer
 39
 
 521.11
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -3692,9 +3694,70 @@ geändert
 
 2022-037
 
+14.11.2023
+
+01.01.2024
+
+Erlasstitel
+
+geändert
+
+2023-042
+
+14.11.2023
+
+01.01.2024
+
+Ingress
+
+geändert
+
+2023-042
+
+14.11.2023
+
+01.01.2024
+
+Titel 3.4
+
+geändert
+
+2023-042
+
+14.11.2023
+
+01.01.2024
+
+§ A1-18 Abs. 1
+
+geändert
+
+2023-042
+
+14.11.2023
+
+01.01.2024
+
+§ A1-18 Abs. 2
+
+geändert
+
+2023-042
+
+14.11.2023
+
+01.01.2024
+
+§ A1-18 Abs. 3
+
+geändert
+
+2023-042
+
 43
 
 521.11
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -3725,6 +3788,26 @@ Erlasstitel
 geändert
 
 A 2014, 18
+
+Erlasstitel
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+2023-042
+
+Ingress
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+2023-042
 
 § 2 Abs. 2
 
@@ -4036,6 +4119,19 @@ aufgehoben
 
 A 2020, 2392
 
+44
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 53a
 
 01.12.2020
@@ -4055,19 +4151,6 @@ A 2020, 2392
 aufgehoben
 
 A 2019, 1884
-
-44
-
-521.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 57
 
@@ -4259,6 +4342,16 @@ geändert
 
 A 2008, 7
 
+Titel 3.4
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+2023-042
+
 § 67a
 
 17.12.2007
@@ -4419,6 +4512,19 @@ aufgehoben
 
 2022-037
 
+45
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 75 Abs. 2, 5.
 
 13.12.2022
@@ -4448,19 +4554,6 @@ eingefügt
 eingefügt
 
 2022-037
-
-45
-
-521.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 76 Abs. 1, 4.
 
@@ -4812,6 +4905,19 @@ eingefügt
 
 A 2020, 2392
 
+46
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § A1-16
 
 06.12.2005
@@ -4841,19 +4947,6 @@ A 2005, 1909
 totalrevidiert
 
 A 2006, 1894
-
-46
-
-521.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § A1-18
 
@@ -4895,6 +4988,16 @@ totalrevidiert
 
 A 2020, 2392
 
+§ A1-18 Abs. 1
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+2023-042
+
 § A1-18 Abs. 2
 
 30.11.2021
@@ -4915,6 +5018,16 @@ geändert
 
 2022-037
 
+§ A1-18 Abs. 2
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+2023-042
+
 § A1-18 Abs. 3
 
 30.11.2021
@@ -4934,6 +5047,16 @@ A 2021, 2212
 geändert
 
 2022-037
+
+§ A1-18 Abs. 3
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+2023-042
 
 § A1-19
 
