@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/2344/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/3275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la procédure et la juridiction administratives
 
 (LPJA)
 
-du 06.10.1976 (état 01.01.2018)
+du 06.10.1976 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -42,7 +42,7 @@ arrête:
 <sup>1</sup> La présente loi n'est pas applicable:
 
 - a) aux décisions administratives de première instance dont la nature exige qu'elles soient tranchées sur-le-champ et deviennent immédiatement exécutoires. Demeurent réservés les articles 62 et 63;
-- b) à la procédure par-devant les autorités fiscales et à la procédure par-devant la commission cantonale de recours en matière d'impôt;
+- b) \* à la procédure par-devant les autorités fiscales;
 - c) \* lorsqu'il existe une voie de recours auprès du Grand Conseil, ou encore lorsqu'il existe une autre voie de droit.
 
 ## 1.2 Définitions
@@ -690,26 +690,33 @@ arrête:
 
 ## 5.1 Organisation du Tribunal cantonal \*
 
-###### Art. 65 \* Juridiction de droit administratif et de droit des assurances sociales
+###### Art. 65 \* Juridiction de droit administratif, de droit fiscal et de droit des assurances sociales \*
 
 <sup>1</sup> Le Tribunal administratif cantonal constitue une cour du Tribunal cantonal: la Cour de droit public.
 
+<sup>1<sup>bis</sup></sup> Le Tribunal fiscal cantonal constitue une cour du Tribunal cantonal: la Cour de droit fiscal. Elle est composée de juges, de juges suppléants et de juges assesseurs. \*
+
 <sup>2</sup> Le Tribunal cantonal des assurances constitue une cour du Tribunal cantonal: la Cour des assurances sociales.
 
-<sup>3</sup> La Cour de droit public et la Cour des assurances sociales peuvent connaître par un juge unique:
+<sup>3</sup> Un juge unique de la Cour de droit public et de la Cour des assurances sociales peut statuer seul dans les cas suivants: \*
 
 - a) des recours contre une décision d'un département;
 - b) des recours portant sur un point de procédure;
 - c) des recours contre les décisions provisionnelles, incidentes et préjudicielles susceptibles d'un recours séparé.
 
+<sup>3<sup>bis</sup></sup> Un juge unique de la Cour de droit fiscal peut statuer seul dans les cas suivants: \*
+
+- a) des recours portant sur un point de procédure;
+- b) des recours contre les décisions provisionnelles, incidentes et préjudicielles susceptibles d'un recours séparé.
+
 <sup>4</sup> …
 
 ###### Art. 66 \* Organisation judiciaire
 
-<sup>1</sup> Les dispositions de la loi d'organisation judiciaire et de son règlement d'exécution sont applicables en ce qui concerne:
+<sup>1</sup> Les dispositions de la loi d'organisation judiciaire et de son règlement d'exécution sont applicables en ce qui concerne: \*
 
 - a) les juges, les greffiers, les huissiers et le personnel de chancellerie;
-- b) \* le fonctionnement de la Cour de droit public et de la Cour des assurances sociales;
+- b) \* le fonctionnement de la Cour de droit public, de la Cour de droit fiscal et de la Cour des assurances sociales;
 - c) la haute surveillance exercée par le Grand Conseil;
 - d) l'autonomie financière.
 
@@ -804,6 +811,7 @@ arrête:
   -  de décisions sur la protection des mineurs,
   -  de décisions sur l'internement administratif,
   -  de décisions susceptibles d'être attaquées auprès d'une instance fédérale avec examen illimité,
+  -  de décisions des autorités fiscales,
   -  lorsque la loi le prévoit.
 
 ###### Art. 79 b) Pouvoir de décision
@@ -841,15 +849,15 @@ arrête:
 
 <sup>1</sup> Pour le surplus, les dispositions du Code de procédure civile sont applicables subsidiairement.
 
-### 5.2.2 Juridiction de droit des assurances sociales \*
+### 5.2.2 Juridiction de droit fiscal et des assurances sociales \*
 
 ###### Art. 81a \* Compétence
 
-<sup>1</sup> Le Tribunal cantonal connaît, en instance unique, des recours dans le domaine des assurances sociales.
+<sup>1</sup> Le Tribunal cantonal connaît, en instance unique, des recours dans le domaine fiscal et des assurances sociales. \*
 
 <sup>2</sup> Sous réserve des dispositions spéciales de la législation fédérale et cantonale, la procédure devant la juridiction de droit administratif s'applique par analogie.
 
-<sup>3</sup> Toutefois, la Cour des assurances sociales n'est pas liée par les conclusions des parties. Elle peut réformer la décision au détriment du recourant ou lui accorder plus que requis; elle doit cependant donner aux parties l'occasion de se prononcer ou de retirer le recours.
+<sup>3</sup> Toutefois, la Cour de droit fiscal et la Cour des assurances sociales ne sont pas liées par les conclusions des parties. Elles peuvent réformer la décision au détriment du recourant ou lui accorder plus que requis; elles doivent cependant donner aux parties l'occasion de se prononcer ou de retirer le recours. \*
 
 ## 5.3 Le Tribunal cantonal comme juridiction unique \*
 
@@ -1220,6 +1228,17 @@ RCV RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | 11.02.2009 | 01.01.2011 | Art. 34n | introduit | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | 12.11.2015 | 01.04.2016 | Art. 25 al. 3 | introduit | BO/Abl. 49/2015, 13/2016 |
 | 12.05.2016 | 01.01.2018 | Art. 34h al. 2, b) | abrogé | BO/Abl. 24/2016, 40/2017 |
+| 11.03.2022 | 01.01.2024 | Art. 2 al. 1, b) | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 65 | titre modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 65 al. 1<sup>bis</sup> | introduit | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 65 al. 3 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 65 al. 3<sup>bis</sup> | introduit | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 66 al. 1 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 66 al. 1, b) | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 78 al. 1, b), 4.<sup>bis</sup> | introduit | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Titre 5.2.2 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 81a al. 1 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 81a al. 3 | modifié | RO/AGS 2022-102 |
 
 # Tableau des modifications par disposition
 
@@ -1228,6 +1247,7 @@ RCV RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Acte législatif | 06.10.1976 | 02.01.1978 | première version | RO/AGS 1976 f 285 \| d 291, 1977 f 175 \| d 138 |
 | Art. 1 al. 2 | 09.11.2006 | 01.07.2007 | introduit | BO/Abl. 48/2006, 22/2007 |
 | Art. 1 al. 3 | 09.11.2006 | 01.07.2007 | introduit | BO/Abl. 48/2006, 22/2007 |
+| Art. 2 al. 1, b) | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 2 al. 1, c) | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Art. 2 al. 1, c) | 09.11.2006 | 01.07.2007 | modifié | BO/Abl. 48/2006, 22/2007 |
 | Art. 4 al. 1 | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
@@ -1359,8 +1379,14 @@ RCV RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Titre 5.1 | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Art. 65 | 16.05.1991 | 01.01.1993 | révisé totalement | RO/AGS 1992 f 17 \| d 17 |
 | Art. 65 | 09.11.2006 | 01.07.2007 | révisé totalement | BO/Abl. 48/2006, 22/2007 |
+| Art. 65 | 11.03.2022 | 01.01.2024 | titre modifié | RO/AGS 2022-102 |
+| Art. 65 al. 1<sup>bis</sup> | 11.03.2022 | 01.01.2024 | introduit | RO/AGS 2022-102 |
+| Art. 65 al. 3 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 65 al. 3<sup>bis</sup> | 11.03.2022 | 01.01.2024 | introduit | RO/AGS 2022-102 |
 | Art. 66 | 16.05.1991 | 01.01.1993 | révisé totalement | RO/AGS 1992 f 17 \| d 17 |
+| Art. 66 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 66 al. 1, b) | 09.11.2006 | 01.07.2007 | modifié | BO/Abl. 48/2006, 22/2007 |
+| Art. 66 al. 1, b) | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 67 | 16.05.1991 | 01.01.1993 | abrogé | RO/AGS 1992 f 17 \| d 17 |
 | Art. 68 | 16.05.1991 | 01.01.1993 | abrogé | RO/AGS 1992 f 17 \| d 17 |
 | Art. 69 | 16.05.1991 | 01.01.1993 | abrogé | RO/AGS 1992 f 17 \| d 17 |
@@ -1402,6 +1428,7 @@ RCV RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Art. 76 al. 1, m) | 16.05.1991 | 01.01.1993 | introduit | RO/AGS 1992 f 17 \| d 17 |
 | Art. 76 al. 1, m) | 09.11.2006 | 01.07.2007 | abrogé | BO/Abl. 48/2006, 22/2007 |
 | Art. 77a | 09.11.2006 | 01.07.2007 | introduit | BO/Abl. 48/2006, 22/2007 |
+| Art. 78 al. 1, b), 4.<sup>bis</sup> | 11.03.2022 | 01.01.2024 | introduit | RO/AGS 2022-102 |
 | Art. 79 al. 1 | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Art. 79 al. 2 | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Art. 79 al. 3 | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
@@ -1414,7 +1441,10 @@ RCV RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Art. 80 al. 1, e) | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Art. 80 al. 1, f) | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Titre 5.2.2 | 09.11.2006 | 01.07.2007 | introduit | BO/Abl. 48/2006, 22/2007 |
+| Titre 5.2.2 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 81a | 09.11.2006 | 01.07.2007 | introduit | BO/Abl. 48/2006, 22/2007 |
+| Art. 81a al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 81a al. 3 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Titre 5.3 | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Titre 5.3.1 | 09.11.2006 | 01.07.2007 | introduit | BO/Abl. 48/2006, 22/2007 |
 | Art. 82 al. 1 | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
