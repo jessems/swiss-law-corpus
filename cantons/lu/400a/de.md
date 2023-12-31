@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219776/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 400a
 Gesetz
 über die Volksschulbildung
 (VBG)
-vom 22. März 1999 (Stand 1. August 2022)
+vom 22. März 1999 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 19971,
 beschliesst:
 
 1 Allgemeines
@@ -28,9 +28,15 @@ Volksschule, die Sonderschule, die Förderangebote und die schulischen Dienste s
 die Zusatzangebote zur Volksschule in diesem Bereich.
 1
 
+§ 2
+1
+
 1
 
 *
+
+Einbettung der Volksschulbildung
+Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet: *
 
 GR 1997 1383
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
@@ -40,12 +46,6 @@ K 1999 745 | G 1999 429
 2
 
 Nr. 400a
-
-§ 2
-1
-
-Einbettung der Volksschulbildung
-Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet: *
 
 § 3
 1
@@ -72,10 +72,6 @@ Sie befähigt Menschen, Leistungen zu erbringen, Eigenverantwortung zu übernehm
 das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin
 zu bewähren. *
 
-Nr. 400a
-
-3
-
 § 5
 
 Ziele der Volksschule
@@ -83,7 +79,10 @@ Die Volksschule vermittelt den Lernenden Grundwissen, Grundfertigkeiten und
 Grundhaltungen und fördert die Entwicklung vielseitiger Interessen.
 1
 
+Nr. 400a
 2
+
+3
 
 Die Volksschule
 a.
@@ -109,16 +108,16 @@ dem Gemeinwohl dienenden Staates zu beteiligen.
 Die Volksschule nimmt ergänzend zu Familie und Erziehungsberechtigten auf partnerschaftliche Weise den gemeinsamen Erziehungsauftrag wahr und berücksichtigt dabei
 die gesellschaftlichen Einflüsse.
 
-4
-
-Nr. 400a
-
 3 Gliederung der Volksschule
 § 6*
 1
 
 Übersicht
 Die Volksschule gliedert sich wie folgt:
+
+4
+
+Nr. 400a
 
 2
 
@@ -152,17 +151,16 @@ die privaten Sonderschulen und Sonderschulheime.
 3
 Die Sonderschulung gewährleistet die individuelle Bildung, Förderung, Erziehung und
 Pflege von Kindern und Jugendlichen mit Behinderung.
-
-Nr. 400a
-
-5
-
 3bis
 
 Sie umfasst auch die heilpädagogische Frühförderung sowie die Betreuung und Förderung von Kindern mit Behinderung in familienergänzenden Betreuungsangeboten. *
 4
 
 Der Regierungsrat regelt die Sonderschulung in einer Verordnung.
+
+Nr. 400a
+
+5
 
 § 8
 
@@ -209,14 +207,6 @@ Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestim
 des Gesundheitsgesetzes vom 13. September 20052. Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von
 Untersuchungen, Behandlungen und vorbeugenden Massnahmen. *
 
-2
-
-SRL Nr. 800
-
-6
-
-Nr. 400a
-
 4 Lernende
 § 10 *
 
@@ -229,6 +219,14 @@ b.
 nach Bedarf eine Sonderschulung, ein Förderangebot, einen schulischen Dienst
 oder schul- und familienergänzende Tagesstrukturen besuchen.
 1
+
+2
+
+SRL Nr. 800
+
+6
+
+Nr. 400a
 
 § 11
 
@@ -284,10 +282,6 @@ verlängert werden. *
 
 Ausländische Abschlüsse der Volksschule werden anerkannt.
 
-Nr. 400a
-
-7
-
 § 14
 
 Schulaustritt
@@ -302,6 +296,10 @@ auf Gesuch hin bewilligen oder
 b.
 ihn verfügen, insbesondere nach dem Besuch von neun Schuljahren an der Primar- und der Sekundarstufe I.
 1
+
+Nr. 400a
+
+7
 
 § 15
 
@@ -344,18 +342,15 @@ die Beratungsangebote in Reglementen.
 § 17
 1
 2
-3
 
 Information und Mitwirkung
 Die Lernenden sind über schulische Fragen angemessen zu informieren.
 Sie wirken im Rahmen der Rechtsordnung bei der Gestaltung der Schule mit.
 
+3
+
 Der Regierungsrat regelt die Mitwirkung der Lernenden, insbesondere beim Übertritt
 in eine andere Schulstufe, in Reglementen.
-
-8
-
-Nr. 400a
 
 5 Erziehungsberechtigte
 § 18
@@ -370,6 +365,14 @@ Schweizerischen Zivilgesetzbuchs3 berechtigt sind, Kinder bei Entscheiden in sch
 Mitwirkung
 Die Erziehungsberechtigten entscheiden darüber, ob die von ihnen Vertretenen die öffentliche Volksschule, eine private Volksschule oder Privatunterricht besuchen.
 1
+
+3
+
+SR 210
+
+8
+
+Nr. 400a
 
 2
 
@@ -409,15 +412,6 @@ ausgeruht besuchen. *
 2
 
 Sie sind berechtigt, für ihre Kinder Urlaub vom Unterricht und von Schulveranstaltungen zu beantragen.
-
-3
-
-SR 210
-
-Nr. 400a
-
-9
-
 3
 
 Der Regierungsrat regelt die Einzelheiten über den Besuch des Unterrichts und der
@@ -438,6 +432,11 @@ gemäss mit den Lehrpersonen und der Schulleitung zusammen.
 
 Sie nehmen an Gesprächen teil, die ihr Kind betreffen und von einer Lehrperson oder
 der Schulleitung angeordnet werden. *
+
+Nr. 400a
+
+9
+
 4
 
 Erziehungsberechtigte, die ihren Pflichten im Sinn dieses Gesetzes nicht oder ungenügend nachkommen, können von der Schulleitung zum Besuch eines Elternbildungskurses, einer Erziehungs- oder einer Familienberatung verpflichtet werden. Vorbehalten
@@ -475,11 +474,6 @@ Sie gestalten einen fachlich, methodisch und didaktisch guten Unterricht, der de
 3
 
 Unterrichten umfasst das Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts.
-
-10
-
-Nr. 400a
-
 4
 
 Die Lehrpersonen beraten die Lernenden bei schulischen und persönlichen Fragen, stehen den Erziehungsberechtigten für Auskünfte und Beratung zur Verfügung und informieren diese bei Problemen frühzeitig.
@@ -495,6 +489,10 @@ Sie sind befugt, gegenüber Lernenden disziplinarische Massnahmen zu ergreifen.
 
 Sie geniessen bei der Ausübung ihrer Tätigkeit Lehrfreiheit im Rahmen des Leitbilds
 und des Leistungsauftrags der Schule sowie des zugewiesenen Tätigkeitsgebiets.
+
+10
+
+Nr. 400a
 
 § 25
 
@@ -551,10 +549,6 @@ Amtsstellen zusammen.
 Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und
 Pflichten der Zusammenarbeit wie die Lehrpersonen.
 
-Nr. 400a
-
-11
-
 § 28a *
 
 Verbot der Unterrichtstätigkeit
@@ -566,6 +560,10 @@ Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags der Volksschul
 
 Das Bildungs- und Kulturdepartement entscheidet auf Antrag der zuständigen Organe
 der Gemeinden oder von Amtes wegen.
+
+Nr. 400a
+
+11
 
 7 Organisation
 § 29
@@ -610,10 +608,6 @@ oder durch den Zusammenschluss mehrerer Gemeinden; sie können es an öffentlich
 
 Der Kantonsrat kann durch Dekret neue Sonderschulen errichten und bestehende aufheben. *
 
-12
-
-Nr. 400a
-
 § 31
 
 Kommunales Volksschulangebot der Gemeinde
@@ -627,6 +621,10 @@ Leistungsaufträge
 Die Leistungsaufträge umschreiben für alle kantonalen und kommunalen Volksschulangebote die zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel
 sowie die Verantwortlichkeiten, die Mitwirkungs- und die Kontrollrechte der Trägerschaft.
 1
+
+12
+
+Nr. 400a
 
 2
 
@@ -682,10 +680,6 @@ Im Kindergarten werden Mundart und Hochdeutsch gleichwertig gefördert. *
 Schulkreise und Schulorte
 Jede Gemeinde bildet in der Regel einen Primarschulkreis.
 
-Nr. 400a
-
-13
-
 2
 
 Mehrere Gemeinden können einen Primarschulkreis bilden, eine einzelne Gemeinde
@@ -701,6 +695,11 @@ Die Lernenden besuchen den öffentlichen Kindergarten und die öffentliche Prima
 
 Der Regierungsrat legt die Schulkreise für die Sonderschulen fest und bestimmt nach
 Anhörung des Gemeinderates die Schulkreise für die Sekundarschulen, die Förderangebote und die schulischen Dienste. *
+
+Nr. 400a
+
+13
+
 6
 
 Wird der Besuch des Unterrichts ausserhalb des ordentlichen Schulkreises beabsichtigt,
@@ -743,14 +742,7 @@ Regierungsrat
 Der Regierungsrat
 a.
 erlässt die zum Vollzug dieses Gesetzes erforderlichen Regelungen,
-1
-
-14
-
-Nr. 400a
-
 b.
-
 erlässt die Leitideen und Lehrpläne für die einzelnen Stufen, Unterrichtsbereiche
 und Fächer mit den obligatorischen und den fakultativen Unterrichtszielen, den
 Unterrichtsinhalten und -pensen sowie den Ausführungsbestimmungen zur Durchführung des Unterrichts,
@@ -764,7 +756,14 @@ f.
 legt für die Klassenorganisation Mindest- und Höchstzahlen fest,
 g.
 legt Grundsätze für den Schulbetrieb fest,
+1
+
+14
+
+Nr. 400a
+
 h.
+
 bewilligt zeitlich und örtlich beschränkte Schulversuche und legt allenfalls notwendige Abweichungen von diesem Gesetz und seinen Folgeerlassen in Versuchsanordnungen fest,
 hbis. * bezeichnet die Spezialangebote und die ausserkantonalen Angebote im Volksschulbereich,
 i.
@@ -773,8 +772,9 @@ Konferenzen zusammen,
 k.
 kann eine Gemeinde unter Wahrung ihrer Mitwirkungsrechte dazu verpflichten,
 das kommunale Volksschulangebot für eine oder mehrere andere Gemeinden gegen Entschädigung der vollen Kosten zu erbringen,
-l.
-bezeichnet die für die Volksschulbildung zuständigen Dienststellen.
+l. * bezeichnet die für die Volksschulbildung zuständigen Dienststellen,
+m. * legt unter aktiver Mitwirkung der Volksschuldelegation die Standardkosten für
+das kommunale Volksschulangebot fest.
 2
 Der Regierungsrat kann Gemeinden die Organisationsautonomie entziehen, wenn sie
 kantonale Vorgaben nicht erfüllen.
@@ -810,10 +810,6 @@ alle Vollzugsmassnahmen, die durch Gesetz und Verordnung nicht andern Organen
 übertragen sind.
 1
 
-Nr. 400a
-
-15
-
 2
 
 Sie nimmt insbesondere folgende Aufgaben wahr:
@@ -828,6 +824,11 @@ Schulevaluation: Durchführung der externen Evaluation der einzelnen Schulen
 und der Evaluation des gesamten Volksschulsystems,
 d.
 Schulberatung: Beratung der Lehrpersonen und Schulleitungen,
+
+Nr. 400a
+
+15
+
 e. * Sonderschulung: Erbringung des kantonalen Sonderschulangebots,
 f. * Spezialangebote: Abschluss von Leistungsvereinbarungen.
 3
@@ -870,18 +871,14 @@ b. * eine Schulleitung.
 3
 …*
 4
-5
 
 …*
+
+5
 
 Die Stimmberechtigten der Einwohnergemeinden können in ihrer Gemeindeordnung
 anstelle einer Bildungskommission mit Entscheidungskompetenz eine Bildungskommission mit beratender Funktion vorsehen. In Gemeinden mit einem Parlament kann auch
 eine parlamentarische Bildungskommission mit beratender Funktion vorgesehen werden. *
-
-16
-
-Nr. 400a
-
 6
 
 Wird eine beratende Bildungskommission eingesetzt, fallen die Aufgaben und Kompetenzen der Bildungskommission mit Entscheidungskompetenz gemäss § 47 dem
@@ -892,6 +889,10 @@ Gemeinderat zu. *
 Zusammenarbeit
 Der Gemeinderat, die Bildungskommission und die Schulleitung arbeiten eng zusammen. *
 1
+
+16
+
+Nr. 400a
 
 § 46
 
@@ -936,10 +937,6 @@ l. * …
 3
 …*
 
-Nr. 400a
-
-17
-
 § 48 *
 
 Schulleitung
@@ -953,7 +950,14 @@ a.
 plant und gestaltet die Angebote der Schule und fördert deren Entwicklung,
 b. * wirkt bei der Erstellung des Leistungsauftrags mit,
 c. * wählt die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen und trifft die übrigen personalrechtlichen Entscheide,
-d. * ist verantwortlich für die Beurteilung der Lehrpersonen und der Fachpersonen der
+
+Nr. 400a
+
+17
+
+d. *
+
+ist verantwortlich für die Beurteilung der Lehrpersonen und der Fachpersonen der
 schulischen Dienste und der Tagesstrukturen,
 e. * verfügt über die zugeteilten Betriebsmittel,
 f. * sorgt für die Sicherung und Weiterentwicklung der Schul- und Unterrichtsqualität,
@@ -992,10 +996,6 @@ Der Kanton sorgt für die kostengünstige Beschaffung und Abgabe der Lehrmittel 
 der Schulmaterialien.
 1
 
-18
-
-Nr. 400a
-
 2
 
 Der Regierungsrat kann zu diesem Zweck ein Unternehmen gründen, sich an einem bestehenden Unternehmen finanziell beteiligen oder Verträge abschliessen.
@@ -1003,6 +1003,10 @@ Der Regierungsrat kann zu diesem Zweck ein Unternehmen gründen, sich an einem b
 
 Er wird ermächtigt, die für die Verselbständigung des Lehrmittelverlages, für den Zusammenschluss mit anderen Lehrmittelverlagen, für die Beteiligung an einem neuen
 Lehrmittel-Unternehmen oder für andere Verträge erforderlichen Mittel in eigener Kompetenz zu sprechen.
+
+18
+
+Nr. 400a
 
 § 49b * Schuladministration
 1
@@ -1056,10 +1060,6 @@ sich an privaten Trägerschaften beteiligen oder privaten Anbieterinnen Aufgaben
 
 Der Kanton kann Abschlüsse an privaten Schulen anerkennen.
 
-Nr. 400a
-
-19
-
 § 53
 
 Pflichten
@@ -1071,7 +1071,12 @@ Private Anbieterinnen haben für die Errichtung und den Betrieb von Schulen, Fö
 Der Kanton kann bei finanzieller Unterstützung oder staatlicher Beteiligung
 a.
 eine angemessene Vertretung in den Trägerschaftsorganen beanspruchen,
+
+Nr. 400a
 b.
+
+19
+
 die Trägerschaft zur Beteiligung an der staatlichen Planung und Weiterentwicklung der Volksschulbildung verpflichten.
 
 § 54
@@ -1119,13 +1124,14 @@ Musikschulen
 Die Gemeinden bieten den Lernenden der Volksschule, der Kantons- und der Fachmittelschulen Zugang zu einer Musikschule. *
 1
 
+2
+
+Die Gemeinden führen die Musikschulen selber oder zusammen mit anderen Gemeinden. Sie können das Angebot öffentlich-rechtlichen Dritten oder privatrechtlichen Leistungserbringern übertragen.
+
 20
 
 Nr. 400a
 
-2
-
-Die Gemeinden führen die Musikschulen selber oder zusammen mit anderen Gemeinden. Sie können das Angebot öffentlich-rechtlichen Dritten oder privatrechtlichen Leistungserbringern übertragen.
 3
 
 Der Kanton entrichtet jenen Musikschulen, welche seine Qualitätsvorgaben einhalten,
@@ -1146,7 +1152,7 @@ Der Regierungsrat regelt das Nähere durch Verordnung.
 
 Freiwilliger Schulsport
 Der freiwillige Schulsport richtet sich nach dem Gesetz über die Förderung von Sport
-und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013 4.
+und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 20134.
 1
 
 § 58
@@ -1176,6 +1182,7 @@ getragen, soweit nicht andere Kostenträger Beiträge entrichten.
 2
 
 Die Betriebskosten der Volksschule werden unter Einbezug der Investitionen nach einer vom Regierungsrat festgelegten, einheitlichen Betriebsrechnung ermittelt.
+
 4
 
 SRL Nr. 804a
@@ -1259,27 +1266,36 @@ Die Beiträge gemäss den Absätzen 1 und 2 werden von der Gesamtheit der Gemein
 nach Massgabe der Einwohnerzahl getragen.
 4
 
-Die Gemeinden leisten dem Kanton für Klassen des Kindergartens, der Basisstufe und
-der Primarschule sowie der Sekundarstufe I, deren Grösse die kantonalen Vorgaben unterschreitet, eine Ausgleichszahlung pro Klasse und Schuljahr von maximal 20 000
-Franken. Der Regierungsrat bestimmt die Höhe.
+…*
 
 § 62 *
 
 Kantonsbeiträge
-Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss
-§ 59 Abs. 2) für das kommunale Volksschulangebot. Bei den Betriebskosten der schulund familienergänzenden Tagesstrukturen sind die Elternbeiträge in Abzug zu bringen.
-Die Staatsbeiträge decken 50 Prozent der gesamten im Kanton entstehenden Betriebskosten. *
+Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten für das
+kommunale Volksschulangebot auf der Grundlage von Standardkosten. *
 1
 
+1bis
+
+Die Standardkosten decken bei der erstmaligen Festlegung 50 Prozent der gemäss
+§ 59 Absatz 2 im gesamten Kanton ermittelten kommunalen Betriebskosten. Die Standardkosten werden angepasst, wenn sich kantonale und weitere übergeordnete Vorgaben
+auf die kommunalen Betriebskosten auswirken. Die Mehr- und Minderkosten werden zu
+50 Prozent an die Standardkosten angerechnet. *
 2
 
 Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen ProKopf-Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule
-und der Sekundarschule sowie für Lernende fremder Sprache und Lernende in schulund familienergänzenden Tagesstrukturen. *
+und der Sekundarschule sowie für Lernende fremder Sprache. *
 2bis
 
 Für die Abgeltung der Kosten von Schulen mit einem hohen Anteil fremdsprachiger
 Lernender entrichtet der Kanton den Gemeinden einen zusätzlichen Beitrag. Dieser wird
 nach Schulgrösse abgestuft. *
+2ter
+
+An die Kosten der schul- und familienergänzenden Tagesstrukturen entrichtet der
+Kanton jeder Gemeinde einen Beitrag im Umfang von 50 Prozent an die anerkannten
+Nettobetriebskosten. Dabei sollen auch zusätzliche Ressourcen für die Betreuung von
+Kindern mit einer Sonderschulmassnahme angemessen berücksichtigt werden. *
 3
 
 An die Kosten der Sonderschulung gemäss § 7 entrichtet der Kanton Staatsbeiträge im
@@ -1323,7 +1339,7 @@ Bildungskommission und der zuständigen Dienststelle kann innert 20 Tagen Verwal
 
 2
 
-Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege 5 nicht ausschliesst.
+Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege5 nicht ausschliesst.
 3
 
 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
@@ -1336,7 +1352,7 @@ Aufhebung des Erziehungsgesetzes
 
 Das Erziehungsgesetz vom 28. Oktober 19536 wird aufgehoben.
 
-Der Regierungsrat bestimmt, welche Teile des Erziehungsgesetzes 7 weiter gelten, falls
+Der Regierungsrat bestimmt, welche Teile des Erziehungsgesetzes7 weiter gelten, falls
 dieses Gesetz nicht zusammen mit den übrigen Bereichsgesetzen in Kraft tritt.
 2
 
@@ -1414,11 +1430,11 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 9
+Der Regierungsrat bestimmt das Inkrafttreten.9
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 10
+Das Gesetz unterliegt dem fakultativen Referendum.10
 
 9
 
@@ -1479,6 +1495,8 @@ Erlass
 § 36
 § 36a
 § 37 Abs. 1, hbis.
+§ 37 Abs. 1, l.
+§ 37 Abs. 1, m.
 § 38 Abs. 2
 § 39
 § 39 Abs. 2, e.
@@ -1493,8 +1511,6 @@ Erlass
 § 44 Abs. 2, b.
 § 44 Abs. 3
 § 44 Abs. 4
-§ 44 Abs. 5
-§ 44 Abs. 5
 
 Beschlussdatum
 22.03.1999
@@ -1541,6 +1557,8 @@ Beschlussdatum
 08.09.2008
 08.09.2008
 14.03.2016
+10.05.2021
+10.05.2021
 14.03.2016
 08.09.2008
 14.03.2016
@@ -1555,8 +1573,6 @@ Beschlussdatum
 14.03.2016
 04.05.2004
 04.05.2004
-04.05.2004
-14.03.2016
 
 Inkrafttreten
 01.01.2000
@@ -1603,6 +1619,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.08.2016
+01.01.2024
+01.01.2024
 01.08.2016
 01.01.2009
 01.08.2016
@@ -1617,8 +1635,6 @@ Inkrafttreten
 01.08.2016
 01.08.2008
 01.08.2008
-01.08.2008
-01.08.2016
 
 Änderung
 Erstfassung
@@ -1666,6 +1682,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -1679,8 +1697,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
 
 Fundstelle G
 K 1999 745 | G 1999 429
@@ -1727,6 +1743,8 @@ G 2016 73
 G 2008 381
 G 2008 381
 G 2016 73
+G 2022-002
+G 2022-002
 G 2016 73
 G 2008 381
 G 2016 73
@@ -1741,11 +1759,11 @@ G 2016 73
 G 2016 73
 G 2004 381
 G 2004 381
-G 2004 381
-G 2016 73
 
 26
 Element
+§ 44 Abs. 5
+§ 44 Abs. 5
 § 44 Abs. 6
 § 45 Abs. 1
 § 46 Abs. 1
@@ -1801,19 +1819,19 @@ Element
 § 61 Abs. 4
 § 61 Abs. 4
 § 61a
+§ 61a Abs. 4
 § 62
 § 62
 § 62 Abs. 1
 § 62 Abs. 1
+§ 62 Abs. 1
+§ 62 Abs. 1bis
 § 62 Abs. 2
-§ 62 Abs. 2bis
-§ 62 Abs. 3
-§ 62 Abs. 3
-§ 64 Abs. 1
-§ 64 Abs. 1
 
 Nr. 400a
 Beschlussdatum
+04.05.2004
+14.03.2016
 14.03.2016
 14.03.2016
 14.03.2016
@@ -1869,18 +1887,18 @@ Beschlussdatum
 24.01.2011
 18.02.2019
 18.02.2019
+10.05.2021
 05.03.2002
 10.09.2007
 24.01.2011
 18.02.2019
+10.05.2021
+10.05.2021
 24.01.2011
-14.03.2016
-24.01.2011
-14.03.2016
-08.09.2008
-14.03.2016
 
 Inkrafttreten
+01.08.2008
+01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
@@ -1936,18 +1954,18 @@ Inkrafttreten
 01.08.2011
 01.01.2020
 01.01.2020
+01.01.2024
 01.01.2003
 01.01.2008
 01.08.2011
 01.01.2020
+01.01.2024
+01.01.2024
 01.08.2011
-01.08.2016
-01.08.2011
-01.08.2016
-01.01.2009
-01.08.2016
 
 Änderung
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2003,6 +2021,7 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -2010,11 +2029,10 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
 
 Fundstelle G
+G 2004 381
+G 2016 73
 G 2016 73
 G 2016 73
 G 2016 73
@@ -2070,19 +2088,24 @@ G 2007 342
 G 2011 153
 G 2019-017
 G 2019-017
+G 2022-002
 G 2002 257
 G 2007 342
 G 2011 153
 G 2019-017
+G 2022-002
+G 2022-002
 G 2011 153
-G 2016 73
-G 2011 153
-G 2016 73
-G 2008 381
-G 2016 73
 
 Nr. 400a
 Element
+§ 62 Abs. 2
+§ 62 Abs. 2bis
+§ 62 Abs. 2ter
+§ 62 Abs. 3
+§ 62 Abs. 3
+§ 64 Abs. 1
+§ 64 Abs. 1
 § 67 Abs. 2
 § 67 Abs. 3
 § 67 Abs. 4
@@ -2096,6 +2119,13 @@ Anhang 2
 
 27
 Beschlussdatum
+10.05.2021
+14.03.2016
+10.05.2021
+24.01.2011
+14.03.2016
+08.09.2008
+14.03.2016
 24.01.2011
 24.01.2011
 08.09.2008
@@ -2108,6 +2138,13 @@ Beschlussdatum
 14.03.2016
 
 Inkrafttreten
+01.01.2024
+01.08.2016
+01.01.2024
+01.08.2011
+01.08.2016
+01.01.2009
+01.08.2016
 01.08.2011
 01.08.2011
 01.01.2009
@@ -2120,6 +2157,13 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -2132,6 +2176,13 @@ Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2022-002
+G 2016 73
+G 2022-002
+G 2011 153
+G 2016 73
+G 2008 381
+G 2016 73
 G 2011 153
 G 2011 153
 G 2008 381
@@ -2807,6 +2858,13 @@ Beschlussdatum
 10.05.2021
 10.05.2021
 10.05.2021
+10.05.2021
+10.05.2021
+10.05.2021
+10.05.2021
+10.05.2021
+10.05.2021
+10.05.2021
 
 Nr. 400a
 Inkrafttreten
@@ -2817,8 +2875,15 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.01.2024
+01.01.2024
 01.08.2022
 01.08.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.08.2022
 
 Element
@@ -2829,8 +2894,15 @@ Element
 § 9 Abs. 1, d.
 § 9 Abs. 1, e.
 § 9 Abs. 1bis
+§ 37 Abs. 1, l.
+§ 37 Abs. 1, m.
 § 48 Abs. 2, hbis.
 § 55a Abs. 3
+§ 61a Abs. 4
+§ 62 Abs. 1
+§ 62 Abs. 1bis
+§ 62 Abs. 2
+§ 62 Abs. 2ter
 § 67c
 
 Änderung
@@ -2841,14 +2913,28 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
+geändert
+eingefügt
 eingefügt
 geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 
 Fundstelle G
 G 2019-017
 G 2019-017
 G 2019-017
+G 2022-002
+G 2022-002
+G 2022-002
+G 2022-002
+G 2022-002
+G 2022-002
+G 2022-002
 G 2022-002
 G 2022-002
 G 2022-002
