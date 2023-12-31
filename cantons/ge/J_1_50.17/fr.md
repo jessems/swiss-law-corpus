@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.17"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur du commerce de détail"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225234/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31920"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 1er janvier 2024
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -90,35 +90,38 @@ fr./h.
 
 Personnel qualifié porteur
 d'un CFC ou d'un titre
-équivalent
+équivalent (durée de
+formation équivalente)
 
-4 468,00
+4 528,16
 
-4 124,31
+4 179,84
 
-24,55
+24,88
 
 Personnel qualifié porteur
 d'une AFP, d'un titre
-équivalent ou avec 4 ans
-d'expérience professionnelle
+équivalent (durée de
+formation équivalente) ou
+avec 4 ans d'expérience
+professionnelle
 
-4 418,00
+4 477,20
 
-4 078,15
+4 132,80
 
-24,27
+24,60
 
 Personnel sans qualification
 ou avec une expérience
 professionnelle inférieure à
 4 ans
 
-4 368,00
+4 426,24
 
-4 032,00
+4 085,76
 
-24,00
+24,32
 
 Apprenti 1re année CFC/AFP
 
@@ -136,13 +139,13 @@ Apprenti 3e année CFC
 
 1 282,45
 
-1 183,80(4)
+1 183,80(5)
 
 2 Les salaires minimaux mensualisés sont calculés pour une durée hebdomadaire de travail de 42 heures; ils
 
-comprennent les gratifications, primes et commissions prévues contractuellement.(4)
-3 Les salaires minimaux bruts ont un caractère impératif au sens de l’article 360a du code des obligations pour
-une durée prorogée de 3 ans, soit jusqu’au 31 décembre 2023.(2)
+comprennent les gratifications, primes et commissions prévues contractuellement. (4)
+3 Les salaires minimaux bruts ont un caractère impératif au sens de l'article 360a du code des obligations pour
+une durée prorogée de 3 ans, soit jusqu'au 31 décembre 2026.(5)
 Art. 3(1)
 Durée du travail
 La durée hebdomadaire de travail est répartie sur 5 jours au maximum. Sont réservées les exceptions prévues
@@ -176,12 +179,11 @@ Art. 6
 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er juillet 2017.
 Certifié conforme
-Le président de la Chambre :
-Laurent MOUTINOT
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le secteur du ...
+Le président de la Chambre :
+Laurent MOUTINOT
 
 RSG
 
@@ -200,6 +202,7 @@ salaires, entrée en vigueur le 1er janvier
 2. n.t. : 1/2 4e tiret, 1/4, 1/5, 2/1, 2/3, 4
 3. n.t. : 2/1, 2/2
 4. n.t. : 2/1, 2/2
+5. n.t. : 2/1, 2/3
 
 Date
 d'adoption
@@ -220,9 +223,11 @@ vigueur
 15.12.2020
 17.12.2021
 15.12.2022
+14.11.2023
 
 01.01.2021
 01.01.2022
 01.01.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 3
