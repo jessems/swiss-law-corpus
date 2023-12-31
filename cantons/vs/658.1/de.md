@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "658.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2012-10-12"
-source: "https://lex.vs.ch/api/fr/texts_of_law/658.1/versions/2648/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/658.1/versions/3158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19241"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über die direkte Bundessteuer
 
 (AGDBG)
 
-vom 24.09.1997 (Stand 12.10.2012)
+vom 24.09.1997 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -84,11 +84,11 @@ verordnet:
 
 ###### Art. 8 Steuerrekurskommission
 
-<sup>1</sup> Die kantonale Steuerrekurskommission für die Kantons- und Gemeindesteuern im Sinne von Artikel 219a des kantonalen Steuergesetzes vom 10. März 1976 amtet auch als Steuerrekurskommission für die direkte Bundessteuer.
+<sup>1</sup> Die steuerrechtliche Abteilung des Kantonsgerichts ist zuständig für Verwaltungsgerichtsbeschwerden betreffend die direkte Bundessteuer. \*
 
-<sup>2</sup> Ihre Organisation und Tätigkeit sowie das Verfahren und die Kosten sind innerhalb der bundesrechtlichen Schranken in den Artikeln 150 bis 153 des kantonalen Steuergesetzes vom 10. März 1976 geregelt.
+<sup>2</sup> Ihre Organisation und Tätigkeit sowie das Verfahren und die Kosten sind innerhalb der bundesrechtlichen Schranken im Steuergesetz, im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege, im Gesetz über die Rechtspflege und im Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden geregelt. \*
 
-<sup>3</sup> Die kantonale Steuerrekurskommission entscheidet als unmittelbar dem Bundesgericht vorangehende Instanz. \*
+<sup>3</sup> Die steuerrechtliche Abteilung des Kantonsgerichts entscheidet als dem Bundesgericht vorangehende Instanz. \*
 
 ###### Art. 9 Verfahren
 
@@ -123,6 +123,9 @@ CSW RO/AGS 1997 f 68 | d 72
 | 24.09.1997 | 24.09.1997 | Erlass | Erstfassung | RO/AGS 1997 f 68 \| d 72 |
 | 09.11.2006 | 01.07.2007 | Art. 8 Abs. 3 | geändert | BO/Abl. 48/2006 |
 | 14.09.2012 | 12.10.1012 | Art. 3 | totalrevidiert | BO/Abl. 41/2012 |
+| 11.03.2022 | 01.01.2024 | Art. 8 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 8 Abs. 2 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 8 Abs. 3 | geändert | RO/AGS 2022-102 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -130,4 +133,7 @@ CSW RO/AGS 1997 f 68 | d 72
 |---|---|---|---|---|
 | Erlass | 24.09.1997 | 24.09.1997 | Erstfassung | RO/AGS 1997 f 68 \| d 72 |
 | Art. 3 | 14.09.2012 | 12.10.1012 | totalrevidiert | BO/Abl. 41/2012 |
+| Art. 8 Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
+| Art. 8 Abs. 2 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 8 Abs. 3 | 09.11.2006 | 01.07.2007 | geändert | BO/Abl. 48/2006 |
+| Art. 8 Abs. 3 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
