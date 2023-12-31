@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.212"
 title: "Reglement zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/722.212/versions/2400/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/722.212/versions/2513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34135"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Reglement<br>zum Gesetz über den Feuerschutz
 
 (Feuerschutzreglement, FSR)
 
-Vom 24. November 2022 (Stand 1. Januar 2023)
+Vom 24. November 2022 (Stand 1. Januar 2024)
 
 Der Verwaltungsrat der Gebäudeversicherung Zug,
 
-gestützt auf die §§ 19 Abs. 1, 31a, 37 Abs. 2, 2a und 2b, 49 Abs. 1, 51 Abs. 1, 51a Abs. 2 und 56 Abs. 3 des Gesetzes über den Feuerschutz vom 15. Dezember 1994 (Feuerschutzgesetz, FSG)[^1] sowie auf § 4 Abs. 1 Ziff. 38 und § 13 des Kantonsratsbeschlusses über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 1974 (Verwaltungsgebührentarif)[^2],
+gestützt auf die § 19 Abs. 1, § 31a, § 37 Abs. 2, 2a und 2b, § 49 Abs. 1, § 51 Abs. 1, § 51a Abs. 2 und § 56 Abs. 3 des Gesetzes über den Feuerschutz (Feuerschutzgesetz, FSG) vom 15. Dezember 1994[^1] sowie auf § 4 Abs. 1 Ziff. 38 und § 13 des Kantonsratsbeschlusses über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März 1974[^2], \*
 
 beschliesst:
 
@@ -423,55 +423,75 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden haben aufgrund ihrer Einteilung in die entsprechende Grössenklasse und bei ausgewiesenem Bedarf Anspruch auf die Anzahl der in Ziff. 56 nachfolgend aufgeführten Fahrzeuge.
 
-<sup>2</sup> An deren Anschaffung richtet die Gebäudeversicherung Zug Beiträge von 40 % des Beschaffungspreises, höchstens aber den in Ziff. 56 nachfolgend definierten Höchstbetrag aus.
+<sup>2</sup> An deren Anschaffung richtet die Gebäudeversicherung Zug pauschale und vom tatsächlichen Kaufpreis unabhängige Beiträge aus. \*
 
-<sup>3</sup> Die Gebäudeversicherung Zug kann Beiträge ausserhalb der Rahmenbedingungen von Ziff. 56 leisten, wenn sie einen Mehrwert für die Intervention in der gesuchstellenden Gemeinde erkennt.
+<sup>2a</sup> Pro Fahrzeugkategorie werden folgende Beiträge ausgerichtet (Stand: 1. Januar 2024): \*
+
+- a) Tanklöschfahrzeug, Fr. 223'000.–
+- b) Atemschutzfahrzeug, Fr. 111'000.–
+- c) Pionierfahrzeug, Fr. 200'000.–
+- d) Transportfahrzeug, Fr. 45'000.–
+- e) Ersteinsatzlöschfahrzeug, Fr. 134'000.–
+
+<sup>2b</sup> Diese Beiträge sind an die Indexierung der Versicherungswerte der Gebäudeversicherung Zug gebunden. \*
+
+<sup>2c</sup> Die Gebäudeversicherung Zug teilt den Gemeinden und Feuerwehren Ende November die jeweils aktuellen Beitragswerte für das folgende Jahr mit. \*
+
+<sup>3</sup> Die Gebäudeversicherung Zug kann Beiträge ausserhalb der Rahmenbedingungen von Ziff. 55 Abs. 2a und Ziff. 56 leisten, wenn sie einen Mehrwert für die Intervention in der gesuchstellenden Gemeinde erkennt. \*
 
 <sup>4</sup> Fahrzeuge, an welche die Gebäudeversicherung Zug Beiträge geleistet hat, müssen bei Bedarf an kantonalen Kursen, Übungen etc. unentgeltlich zur Verfügung gestellt werden.
 
-###### Ziff. 56 Grössenklassen, Fahrzeugart, Fahrzeuganzahl (in Klammern) und Höchstbeträge
+###### Ziff. 56 Grössenklassen, Fahrzeugart und Fahrzeuganzahl (in Klammern) \*
 
 <sup>1</sup> Grössenklasse 1: Stadt Zug:
 
-- a) Tanklöschfahrzeug, (2), Fr. 650'000.–
-- b) Offiziersfahrzeug, (1), Fr. 80'000.–
-- c) Dienstfahrzeug, (1), Fr. 80'000.–
-- d) Zusatzfahrzeuge für Transporte, (6), Fr. 110'000.– bis 3.5t bzw. Fr. 140'000.– schwerer als 3.5t
-- e) Atemschutzfahrzeug, (1), Fr. 400'000.–
+- a) \* Tanklöschfahrzeug (2)
+- b) \* …
+- c) \* …
+- d) \* Transportfahrzeug (8)
+- e) \* …
 
 <sup>2</sup> Grössenklasse 2: Gemeinden Baar und Cham:
 
-- a) Tanklöschfahrzeug, (1), Fr. 650'000.–
-- b) Pikettfahrzeug, (1), Fr. 550'000.–
-- c) Pionierfahrzeug, (1), Fr. 600'000.–
-- d) Atemschutzfahrzeug, (1), Fr. 280'000.–
-- e) Verkehrsdienstfahrzeug, (1), Fr. 140'000.–
-- f) Vorausfahrzeug, (1), Fr. 80'000.–
-- g) Einsatzleitfahrzeug, (1), Fr. 200'000.–
-- h) Zusatzfahrzeug für Transporte, (5), Fr. 110'000.– bis 3.5t bzw. Fr. 140'000.– schwerer als 3.5t
-- i) Ersteinsatz-/Löschfahrzeug Allenwinden, (1, nur Baar), Fr. 300'000.–
+- a) \* Tanklöschfahrzeug (1)
+- b) \* …
+- c) \* Pionierfahrzeug (1)
+- d) \* Atemschutzfahrzeug (1)
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* Transportfahrzeug (7)
+- i) \* Ersteinsatzlöschfahrzeug Allenwinden (1, nur Baar)
 
 <sup>3</sup> Grössenklasse 3: Hünenberg, Menzingen, Neuheim, Oberägeri, Risch, Steinhausen, Unterägeri, Walchwil:
 
-- a) Tanklöschfahrzeug, (1), Fr. 650'000.–
-- b) Pikett-/Pionierfahrzeug, (1), Fr. 550'000.–
-- c) Atemschutzfahrzeug, (1), Fr. 280'000.–
-- d) Vorausfahrzeug, (1), Fr. 80'000.–
-- e) Zusatzfahrzeug für Transporte, (5), Fr. 110'000.– bis 3.5t bzw. Fr. 140'000.– schwerer als 3.5t
+- a) \* Tanklöschfahrzeug (1)
+- b) \* Pionierfahrzeug (1)
+- c) \* Atemschutzfahrzeug (1)
+- d) \* …
+- e) \* Transportfahrzeug (6)
 
 ###### Ziff. 57 Ersatzbeschaffungen
 
 <sup>1</sup> Bei Ersatzbeschaffungen für Feuerwehrfahrzeuge kann ein Beitrag frühestens geltend gemacht werden nach:
 
-- a) 20 Jahren für Fahrzeuge mit einem Gesamtgewicht über 7.5t (Kategorie C);
-- b) 15 Jahren für Fahrzeuge mit einem Gesamtgewicht bis 7.5t;
-- c) 10 Jahren für Occasionsfahrzeuge und Personenwagen bis 3.5t (Kategorie B)
+- a) \* 20 Jahren für ein Tanklöschfahrzeug
+- b) \* 15 Jahren für ein Atemschutzfahrzeug
+- c) \* 20 Jahren für ein Pionierfahrzeug
+- d) \* 12 Jahren für ein Transportfahrzeug
+- e) \* 15 Jahren für ein Ersteinsatzlöschfahrzeug
 
-<sup>2</sup> Allfällige Erträge, beispielsweise durch den Eintausch eines Fahrzeugs, werden vom Beschaffungspreis (maximal bis zum Höchstbetrag) in Abzug gebracht.
+<sup>1a</sup> Wird die Dauer für die frühestmögliche Geltendmachung überschritten, so wird der Beitrag der Gebäudeversicherung Zug bei der anschliessenden Ersatzbeschaffung um den der Überschreitung entsprechenden Anteil erhöht, jedoch maximal bis um die Hälfte des Betrags gemäss Ziff. 55 Abs. 2a. Bei der Berechnung der Erhöhung werden allfällige Indexanpassungen im Sinne von Ziff. 55 Abs. 2b mitberücksichtigt. \*
+
+<sup>2</sup> … \*
 
 <sup>3</sup> Wird ein Fahrzeug vor Ablauf der Fristen gemäss Abs. 1 aus dem Verkehr gezogen, ist der Beitrag für die nicht genutzten Jahre der Gebäudeversicherung Zug zurückzuerstatten.
 
-<sup>4</sup> Der Beitrag an die Feuerwehrfahrzeuge wird ohne Kürzung ausgerichtet, wenn sie im Einsatz oder während der Ausbildung derart beschädigt wurden, dass eine Reparatur nicht mehr in Frage kommt oder dies unwirtschaftlich wäre. Allfällige Versicherungsbeiträge werden vom Beschaffungspreis (maximal bis zum Höchstbetrag) in Abzug gebracht.
+<sup>4</sup> Der Beitrag an die Feuerwehrfahrzeuge wird ohne Kürzung ausgerichtet, wenn sie im Einsatz oder während der Ausbildung derart beschädigt wurden, dass eine Reparatur nicht mehr in Frage kommt oder dies unwirtschaftlich wäre. Allfällige Versicherungsbeiträge werden anteilsmässig vom neuen Beitrag in Abzug gebracht. \*
+
+<sup>5</sup> Dieser Abzug berechnet sich nach der folgenden Formel: \*
+
+[Bild]
 
 #### 4.2.3.2. Beiträge an die Fahrzeuge von weiteren Feuerwehren
 
@@ -549,7 +569,7 @@ beschliesst:
 
 <sup>3</sup> Danach ist der Gebäudeversicherung Zug ein schriftlicher und durch den Gemeinderat und das Feuerwehrkommando unterzeichneter Antrag für die Beitragszusicherung einzureichen. Der Antrag beinhaltet mindestens das Bedarfskonzept, das Pflichtenheft, die Offertunterlagen und die Kopie des Gemeinderatsbeschlusses.
 
-<sup>4</sup> In der Folge prüft die Gebäudeversicherung Zug den eingereichten Antrag. Sind alle Voraussetzungen für eine Beitragsleistung erfüllt, erfolgt die Beitragszusicherung durch den Verwaltungsrat der Gebäudeversicherung Zug.
+<sup>4</sup> In der Folge prüft die Gebäudeversicherung Zug den eingereichten Antrag. Sind alle Voraussetzungen für eine Beitragsleistung erfüllt, erfolgt die Beitragszusicherung durch die Gebäudeversicherung Zug. \*
 
 <sup>5</sup> Anschaffungen, für die eine Beitragszusicherung vorliegt, können nach der Lieferung bzw. Inbetriebnahme abgerechnet werden.
 
@@ -630,12 +650,84 @@ GS 2022/070
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 24.11.2022 | 01.01.2023 | Erlass | Erstfassung | GS 2022/070 |
+| 23.11.2023 | 01.01.2024 | Ingress | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 55 Abs. 2 | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 55 Abs. 2a | eingefügt | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 55 Abs. 2b | eingefügt | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 55 Abs. 2c | eingefügt | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 55 Abs. 3 | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 | Titel geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 1, a) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 1, b) | aufgehoben | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 1, c) | aufgehoben | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 1, d) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 1, e) | aufgehoben | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 2, a) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 2, b) | aufgehoben | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 2, c) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 2, d) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 2, e) | aufgehoben | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 2, f) | aufgehoben | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 2, g) | aufgehoben | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 2, h) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 2, i) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 3, a) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 3, b) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 3, c) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 3, d) | aufgehoben | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 56 Abs. 3, e) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 1, a) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 1, b) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 1, c) | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 1, d) | eingefügt | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 1, e) | eingefügt | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 1a | eingefügt | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 2 | aufgehoben | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 4 | geändert | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 5 | eingefügt | GS 2023/079 |
+| 23.11.2023 | 01.01.2024 | Ziff. 69 Abs. 4 | geändert | GS 2023/079 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.11.2022 | 01.01.2023 | Erstfassung | GS 2022/070 |
+| Ingress | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 55 Abs. 2 | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 55 Abs. 2a | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
+| Ziff. 55 Abs. 2b | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
+| Ziff. 55 Abs. 2c | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
+| Ziff. 55 Abs. 3 | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 | 23.11.2023 | 01.01.2024 | Titel geändert | GS 2023/079 |
+| Ziff. 56 Abs. 1, a) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 1, b) | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
+| Ziff. 56 Abs. 1, c) | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
+| Ziff. 56 Abs. 1, d) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 1, e) | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
+| Ziff. 56 Abs. 2, a) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 2, b) | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
+| Ziff. 56 Abs. 2, c) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 2, d) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 2, e) | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
+| Ziff. 56 Abs. 2, f) | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
+| Ziff. 56 Abs. 2, g) | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
+| Ziff. 56 Abs. 2, h) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 2, i) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 3, a) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 3, b) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 3, c) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 56 Abs. 3, d) | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
+| Ziff. 56 Abs. 3, e) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 57 Abs. 1, a) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 57 Abs. 1, b) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 57 Abs. 1, c) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 57 Abs. 1, d) | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
+| Ziff. 57 Abs. 1, e) | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
+| Ziff. 57 Abs. 1a | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
+| Ziff. 57 Abs. 2 | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
+| Ziff. 57 Abs. 4 | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 57 Abs. 5 | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
+| Ziff. 69 Abs. 4 | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
 
 [^1]: BGS 722.21
 [^2]: BGS 641.1
