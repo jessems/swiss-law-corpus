@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20230101-de-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20240101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Lenkungsabgabe auf flüchtigen <br>organischen Verbindun
 
 (VOCV)
 
-vom 12. November 1997 (Stand am 1. Januar 2023)
+vom 12. November 1997 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -451,41 +451,41 @@ Anhang 1
 |---|---|---|
 | 2914.1100 | Aceton | 67-64-1 |
 | 2707.1090 + 2902.2090 | Benzol | 71-43-2 |
-| ex[^73] 2915.3980 | Benzylacetat | 140-11-4 |
+| ex[^73] 2915.3900 | Benzylacetat | 140-11-4 |
 | 2906.2100 | Benzylalkohol (Phenylmethanol) | 100-51-6 |
-| ex 2909.1999 | **Bis(2-ethoxyethyl)ether**(Diethylenglykoldiethylether, Diethyldiglykol) | 112-36-7 |
-| ex 2909.1999 | **Bis(2-methoxyethyl)ether** (Diethylenglykoldimethylether, Dimethyldiglykol) | 111-96-6 |
+| ex 2909.1990 | **Bis(2-ethoxyethyl)ether**(Diethylenglykoldiethylether, Diethyldiglykol) | 112-36-7 |
+| ex 2909.1990 | **Bis(2-methoxyethyl)ether** (Diethylenglykoldimethylether, Dimethyldiglykol) | 111-96-6 |
 | ex 2711.1390 + ex 2901.1019 | n-Butan | 106-97-8 |
 | 2905.1300 | **Butan-1-ol** (n-Butylalkohol) | 71-36-3 |
 | ex 2905.1490 | **Butan-2-ol** (sec-Butylalkohol) | 78-92-2 |
 | ex 2909.4390 | **2-n-Butoxyethanol** (Ethylenglykolmonobutylether, Butylglykol) | 111-76-2 |
 | ex 2909.4390 | **2-(2-n-Butoxyethoxy)ethanol** (Diethylenglykolmonobutylether, Butyldiglykol) | 112-34-5 |
-| ex 2915. 3980 | **2-n-Butoxyethylacetat** (Ethylenglykolmono-butyletheracetat, Butylglykolacetat) | 112-07-2 |
-| ex 2909.4999 | 1-n-Butoxypropan-2-ol | 5131-66-8 |
-| ex 2909.4999 | 1-tert-Butoxypropan-2-ol | 57018-52-7 |
+| ex 2915.3900 | **2-n-Butoxyethylacetat** (Ethylenglykolmono-butyletheracetat, Butylglykolacetat) | 112-07-2 |
+| ex 2909.4990 | 1-n-Butoxypropan-2-ol | 5131-66-8 |
+| ex 2909.4990 | 1-tert-Butoxypropan-2-ol | 57018-52-7 |
 | 2915.3300 | n-Butylacetat | 123-86-4 |
 | ex 2932.2000 | **4-Butyrolacton**(Tetrahydro-2-furanon) | 96-48-0 |
 | 2902.7090 | **Cumol**(Isopropylbenzol) | 98-82-8 |
 | 2902.1190 | Cyclohexan | 110-82-7 |
 | ex 2914.2200 | Cyclohexanon | 108-94-1 |
-| ex 2902.1999 | Cyclopentan | 287-92-3 |
-| ex 2902.9099 + ex 3805.9000 | p-Cymol | 99-87-6 |
+| ex 2902.1990 | Cyclopentan | 287-92-3 |
+| ex 2902.9090 + ex 3805.9000 | p-Cymol | 99-87-6 |
 | 2903.1200 | **Dichlormethan**(Methylenchlorid) | 75-09-2 |
-| ex 2909.1999 | **1,2-Diethoxyethan** (Ethylenglykoldiethylether, Diethylglykol) | 629-14-1 |
+| ex 2909.1990 | **1,2-Diethoxyethan** (Ethylenglykoldiethylether, Diethylglykol) | 629-14-1 |
 | 2909.1100 | Diethylether | 60-29-7 |
-| ex 2909.1999 | **Diisopropylether** (2-Isopropoxypropan) | 108-20-3 |
+| ex 2909.1990 | **Diisopropylether** (2-Isopropoxypropan) | 108-20-3 |
 
 | Zolltarif-Nr. | Stoff(e) | CAS-Nummer |
 |---|---|---|
-| ex 2909.1999 | **1,2-Dimethoxyethan** (Ethylenglykoldimethylether, Dimethylglykol) | 110-71-4 |
-| ex 2909.1999 | Dimethylether | 115-10-6 |
-| ex 2932.9980 | **1,4-Dioxan** (Diethylendioxid) | 123-91-1 |
-| ex 2909.1999 | **Di-n-Propylether**(Propylether) | 111-43-3 |
+| ex 2909.1990 | **1,2-Dimethoxyethan** (Ethylenglykoldimethylether, Dimethylglykol) | 110-71-4 |
+| ex 2909.1990 | Dimethylether | 115-10-6 |
+| ex 2932.9900 | **1,4-Dioxan** (Diethylendioxid) | 123-91-1 |
+| ex 2909.1990 | **Di-n-Propylether**(Propylether) | 111-43-3 |
 | 2915.2100 | Essigsäure | 64-19-7 |
 | 2915.2400 | Essigsäureanhydrid | 108-24-7 |
 |  | **Ethanol,** soweit es sich um gebrannte Wasser handelt, die nicht zu Trink- und Genusszwecken dienen können (Art. 31 Alkoholgesetz) | 64-17-5 |
-| ex 2909. 4480 | **2-Ethoxyethanol** (Ethylenglykolmonoethylether, Ethylglykol) | 110-80-5 |
-| ex 2909.4999 | **1-Ethoxypropan-2-ol** (Propylenglykolmonoethylether) | 1569-02-4 |
+| ex 2909.4480 | **2-Ethoxyethanol** (Ethylenglykolmonoethylether, Ethylglykol) | 110-80-5 |
+| ex 2909.4990 | **1-Ethoxypropan-2-ol** (Propylenglykolmonoethylether) | 1569-02-4 |
 | 2915.3100 | Ethylacetat | 141-78-6 |
 | 2902.6090 | Ethylbenzol | 100-41-4 |
 | ex 2915.1300 | Ethylformiat | 109-94-4 |
@@ -493,20 +493,20 @@ Anhang 1
 | ex 2901.1099 | Heptan | 142-82-5 |
 | ex 2901.1099 | Hexan | 110-54-3 |
 | ex 2905.1980 | Hexan-1-ol | 111-27-3 |
-| ex 2914.4090 | **4-Hydroxy-4-methylpentan-2-on**(Diacetonalkohol) | 123-42-2 |
-| ex 2915.3980 | Isobutylacetat | 110-19-0 |
-| ex 2915.3980 | Isopropylacetat | 108-21-4 |
-| ex 2902.1999 | **D-Limonen** ((R)-p-Mentha-1,8-dien) | 5989-27-5 |
-| ex 2902.1999 + ex 3805.9000 | **DL-Limonen** ((RS)-p-Mentha-1,8-dien, Dipenten) | 138-86-3 |
-| ex 2902.1999 | **L-Limonen** ((S)-p-Mentha-1,8-dien) D‑, DL‑ und L-Limonen aus terpenhaltigen Ölen (z.B. Orangenterpen, Dipenten) | 5989-54-8 |
+| ex 2914.4000 | **4-Hydroxy-4-methylpentan-2-on**(Diacetonalkohol) | 123-42-2 |
+| ex 2915.3900 | Isobutylacetat | 110-19-0 |
+| ex 2915.3900 | Isopropylacetat | 108-21-4 |
+| ex 2902.1990 | **D-Limonen** ((R)-p-Mentha-1,8-dien) | 5989-27-5 |
+| ex 2902.1990 + ex 3805.9000 | **DL-Limonen** ((RS)-p-Mentha-1,8-dien, Dipenten) | 138-86-3 |
+| ex 2902.1990 | **L-Limonen** ((S)-p-Mentha-1,8-dien) D‑, DL‑ und L-Limonen aus terpenhaltigen Ölen (z.B. Orangenterpen, Dipenten) | 5989-54-8 |
 | 2905.1190 | Methanol | 67-56-1 |
-| ex 2915.3980 | **1-Methoxy-2-propylacetat** (Propylenglykolmonomethyletheracetat) | 108-65-6 |
-| ex 2909. 4480 | **2-Methoxyethanol** (Ethylenglykolmonomethylether, Methylglykol) | 109-86-4 |
-| ex 2915. 3980 | **2-Methoxyethylacetat** (Methylglykolacetat) | 110-49-6 |
-| ex 2909.4999 | **1-Methoxypropan-2-ol** (Propylenglykolmonomethylether) | 107-98-2 |
-| ex 2915.3980 | Methylacetat | 79-20-9 |
+| ex 2915.3900 | **1-Methoxy-2-propylacetat** (Propylenglykolmonomethyletheracetat) | 108-65-6 |
+| ex 2909.4480 | **2-Methoxyethanol** (Ethylenglykolmonomethylether, Methylglykol) | 109-86-4 |
+| ex 2915.3900 | **2-Methoxyethylacetat** (Methylglykolacetat) | 110-49-6 |
+| ex 2909.4990 | **1-Methoxypropan-2-ol** (Propylenglykolmonomethylether) | 107-98-2 |
+| ex 2915.3900 | Methylacetat | 79-20-9 |
 | ex 2901.1099 | **2-Methylbutan** (i-Pentan) | 78-78-4 |
-| ex 2902.1999 | Methylcyclohexan | 108-87-2 |
+| ex 2902.1990 | Methylcyclohexan | 108-87-2 |
 | 2914.1200 | **Methylethylketon**(2-Butanon, MEK) | 78-93-3 |
 | ex 2915.1300 | Methylformiat | 107-31-3 |
 | ex 2901.1099 | **2-Methylpentan** (i-Hexan) | 107-83-5 |
@@ -521,12 +521,12 @@ Anhang 1
 | ex 2905.1290 | Propan-1-ol | 71-23-8 |
 | ex 2905.1290 | **Propan-2-ol** (Isopropylalkohol, Isopropanol) | 67-63-0 |
 | ex 2909.4480 | **2-Propoxyethanol** (Ethylenglykolmonopropylether, Propylglykol) | 2807-30-9 |
-| ex 2915.3980 | n-Propylacetat | 109-60-4 |
+| ex 2915.3900 | n-Propylacetat | 109-60-4 |
 | 2903.2300 | **Tetrachlorethen** (Perchlorethylen, PER) | 127-18-4 |
 | 2932.1100 | **Tetrahydrofuran**(Oxolan) | 109-99-9 |
 | 2707.2090 + 2902.3090 | Toluol | 108-88-3 |
 | 2903.2200 | Trichlorethen | 79-01-6 |
-| ex 2902.9099 | **Trimethylbenzole** (1,2,3‑, 1,2,4‑ und 1,3,5‑Trimethylbenzol) | 526-73-8 95-63-6 108-67-8 |
+| ex 2902.9090 | **Trimethylbenzole** (1,2,3‑, 1,2,4‑ und 1,3,5‑Trimethylbenzol) | 526-73-8 95-63-6 108-67-8 |
 | 2902.4190 | o-Xylol | 95-47-6 |
 | 2902.4290 | m-Xylol | 108-38-3 |
 | 2902.4390 | p-Xylol | 106-42-3 |
@@ -536,8 +536,8 @@ Anhang 1
 | Zolltarif-Nr.<sup>[^74]</sup> | Stoffgruppe(n) | CAS-Nummer |
 |---|---|---|
 | 2707.5090 | **Aromatische KW-Gemische**(u.a. Solvent Naphtha)* | diverse |
-| ex 2909.4999 | Butoxypropanole (Isomerengemische) | diverse |
-| ex 2909.4999 | **Dipropylenglykol(mono)methylether**(DPM; Einzelisomere und Isomerengemische) | diverse |
+| ex 2909.4990 | Butoxypropanole (Isomerengemische) | diverse |
+| ex 2909.4990 | **Dipropylenglykol(mono)methylether**(DPM; Einzelisomere und Isomerengemische) | diverse |
 | 2710.1299 | **Leichtöle und Zubereitungen*** | diverse |
 | ex 2905.1980 | **Pentanole**(Isomerengemische) | diverse |
 | 2710.1291 | **Petrolether+Benzine** (hauptsächlich nichtaromatische KW-Gemische) | diverse |
@@ -572,50 +572,39 @@ Anhang 2
 |  |  | – – andere |
 |  | 1990 | – – – andere |
 |  | 2715.0000 | Bituminöse Mischungen auf der Grundlage von Naturasphalt oder Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z.B. Asphaltmix, Verschnittbitumen) |
-|  | 3201. | Gerbstoffauszüge pflanzlichen Ursprungs; Tannine und ihre Salze, Ether, Ester und andere Derivate: |
+
 | Zolltarif-Nr. |  | Produkt(e)/Produktegruppe(n) |
+|---|---|---|
+|  | 3201. | Gerbstoffauszüge pflanzlichen Ursprungs; Tannine und ihre Salze, Ether, Ester und andere Derivate: |
 |  | 1000 | – Quebrachoauszug |
 |  | 2000 | – Mimosaauszug |
 |  | 9000 | – andere |
 |  | 3202. | Synthetische organische Gerbstoffe; anorganische Gerbstoffe; <br>Gerbstoffzubereitungen, auch natürliche Gerbstoffe enthaltend; Enzymzubereitungen zum Vorgerben: |
 |  | 1000 | – synthetische organische Gerbstoffe |
 |  | 9000 | – andere |
-|  | 3203. | Farbstoffe pflanzlichen oder tierischen Ursprungs (einschliesslich Farbstoffauszüge, ausgenommen tierische Schwärzen), auch chemisch einheitlich; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage pflanzlicher oder tierischer Farbstoffe: |
-|  | 0010 | – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 0090 | – andere |
+|  | 3203.0000 | Farbstoffe pflanzlichen oder tierischen Ursprungs (einschliesslich Farbstoffauszüge, ausgenommen tierische Schwärzen), auch chemisch einheitlich; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage pflanzlicher oder tierischer Farbstoffe |
 |  | 3204. | Synthetische organische Farbstoffe, auch chemisch einheitlich; <br>in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage synthetischer organischer Farbstoffe; synthetische organische Erzeugnisse der als fluoreszierende Aufheller oder als Luminophore verwendeten Art, auch chemisch einheitlich: |
 |  |  | [tab]– synthetische organische Farbstoffe und in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage dieser Farbstoffe: |
 |  | 1100 | [tab]– – Dispersionsfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe |
-|  |  | [tab]– – Säurefarbstoffe, auch metallisiert, und Zubereitungen auf der Grundlage dieser Farbstoffe; Beizenfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe: |
-|  | 1210 | – – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 1290 | – – – andere |
-|  |  | [tab]– – basische Farbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe: |
-|  | 1310 | – – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 1390 | – – – andere |
+|  | 1200 | [tab]– – Säurefarbstoffe, auch metallisiert, und Zubereitungen auf der Grundlage dieser Farbstoffe; Beizenfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe |
+|  | 1300 | [tab]– – basische Farbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe |
 |  | 1400 | – – Direktfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe |
 |  | 1500 | [tab]– – Küpenfarbstoffe (einschliesslich der in diesem Zustand als Pigmentfarben verwendbaren) und Zubereitungen auf der Grundlage dieser Farbstoffe |
 |  | 1600 | – – Reaktivfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe |
 |  | 1700 | – – Pigmentfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe |
-|  | 1800 | [tab]– Carotinoidfarbstoffe und Zubereitungen auf Grundlage dieser Farbstoffe |
-|  |  | [tab]– – andere, einschliesslich der Mischungen von mindestens zwei Farb-stoffen der Nrn. 3204.11 bis 3204.19: |
-|  | 1910 | – – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 1990 | – – – andere |
+|  | 1800 | [tab]– – Carotinoidfarbstoffe und Zubereitungen auf Grundlage dieser Farbstoffe |
+|  | 1900 | [tab]– – andere, einschliesslich der Mischungen von mindestens zwei Farbstoffen der Nrn. 3204.11 bis 3204.19 |
 |  | 2000 | [tab]– synthetische organische Erzeugnisse der als fluoreszierende Aufheller verwendeten Art |
-|  |  | – andere: |
-|  | 9010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 9090 | – – andere |
+|  | 9000 | – andere |
 |  | 3205.0000 | Farblacke; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage dieser Farblacke |
-|  | 3206. | Andere Farbstoffe; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen, ausgenommen solche der Nrn. 3203, 3204 oder 3205; anorganische Erzeugnisse der als Luminophore verwendeten Art, auch chemisch einheitlich: |
+|  | 3206. | Andere Farbstoffe; in Anmerkung 3 zu diesem Kapitel genannte<br>Zubereitungen, ausgenommen solche der Nrn. 3203, 3204 oder 3205;<br>anorganische Erzeugnisse der als Luminophore verwendeten Art, auch chemisch einheitlich: |
 |  |  | – Pigmente und Zubereitungen auf der Grundlage von Titandioxid: |
+|  | 1100 | – – 80 % oder mehr Titandioxid enthaltend, auf die Trockensubstanz <br> berechnet |
 |  | 1900 | – – andere |
-
-| Zolltarif-Nr. |  | Produkt(e)/Produktegruppe(n) |
-|---|---|---|
-|  | 1100 | [tab]– – 80 % oder mehr Titandioxid enthaltend, auf die Trockensubstanz berechnet |
-|  | 2000 | – Pigmente und Zubereitungen auf der Grundlage von Chromverbindungen |
+|  | 2000 | – Pigmente und Zubereitungen auf der Grundlage von <br> Chromverbindungen |
 |  |  | – andere Farbstoffe und andere Zubereitungen: |
 |  | 4100 | – – Ultramarin und seine Zubereitungen |
-|  | 4200 | [tab]– – Lithopone, andere Pigmente und Zubereitungen auf der Grundlage von Zinksulfid |
+|  | 4200 | – – Lithopone, andere Pigmente und Zubereitungen auf der Grundlage<br> von Zinksulfid |
 |  | 4900 | – – andere |
 |  | 5000 | – anorganische Erzeugnisse der als Luminophore verwendeten Art |
 |  | 3207. | Zubereitete Pigmente, zubereitete Trübungsmittel und zubereitete Farben, Schmelzglasuren und andere verglasbare Massen, Engoben, flüssige Glanzmittel und ähnliche Zubereitungen, der in der Keramik-, Emaillier- oder Glasindustrie verwendeten Art; Glasfritte und anderes Glas in Form von Pulver, Körnern, Schuppen oder Flocken: |
@@ -645,10 +634,8 @@ Anhang 2
 |  |  | – Druckfarben: |
 |  | 1100 | – – schwarze |
 |  | 1900 | – – andere |
-|  |  | – andere: |
-|  | 9010 | [tab]– – Tintenpatronen (mit oder ohne integrierten Druckkopf), zum Einsetzen in Apparate der Nrn. 8443.31, 8443.32 oder 8443.39 bestimmt und mechanische oder elektrische Bauelemente aufweisend; feste Tinte in bearbeiteten Blöcken zum Einsetzen in Apparate der Nrn. 8443.31, 8443.32 oder 8443.39 |
-|  | 9090 | [tab]– – andere |
-|  | 3301. | Etherische Öle (auch terpenfrei gemacht), einschliesslich fester (konkreter) oder absoluter; Resinoide; Extraktions-Oleoresine; Konzentrate etherischer Öle in Fetten, nichtflüchtigen Ölen, Wachsen oder ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen; terpenhaltige Nebenerzeugnisse aus der Herstellung terpenfreier etherischer Öle; destillierte aromatische Wässer und wässerige Lösungen etherischer Öle: |
+|  | 9000 | – andere |
+| ex | 3301. | Etherische Öle (auch terpenfrei gemacht), einschliesslich fester (konkreter) oder absoluter; Resinoide; Extraktions-Oleoresine; Konzentrate etherischer Öle in Fetten, nichtflüchtigen Ölen, Wachsen oder ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen; terpenhaltige Nebenerzeugnisse aus der Herstellung terpenfreier etherischer Öle; destillierte aromatische Wässer und wässerige Lösungen etherischer Öle: |
 |  |  | – etherische Öle von Zitrusfrüchten: |
 |  | 1200 | – – Orangenöl |
 |  | 1300 | – – Zitronenöl |
@@ -656,12 +643,8 @@ Anhang 2
 |  |  | – etherische Öle, ausgenommen von Zitrusfrüchten: |
 |  | 2400 | – – Pfefferminzöl (*Mentha piperita*) |
 |  | 2500 | – – andere Minzenöle |
-|  |  | – – andere: |
-|  | 2910 | – – – Eucalyptus- und Sandelholzöle |
-|  | 2930 | [tab]– – – Anis-, Bay-, Campher-, Cananga-, Carvi-, Fichtennadel-, Geranium-, Guajakholz-, Gurjunbalsam-, Kabriuvaholz-, Lavendel- und Lavandin-, Lemongrass-, Litsea Cubeba-, Nelken-, Palmarosa-, Petitgrain-, Patchouli-, Rauten-, Rosenholz- (einschliesslich mexikanisches Linaloeöl), Rosmarin-, Sassafras-, Shiu-(Ho-), Spik-, Sternanis-, Thymian-, Vetiver-, Wacholder-, Wermut-, Zedernholz-, Zimt-, Zitronellaöle |
-|  | 2980 | – – – andere |
-|  |  | – – andere: |
-|  | 9090 | – – – andere |
+|  | 2900 | – – andere |
+|  | 9000 | – andere (als Konzentrate etherischer Öle) |
 |  | 3302. | Mischungen von Riechstoffen und Mischungen (einschliesslich alkoholischer Lösungen) auf der Grundlage eines oder mehrerer dieser Stoffe, der als Industrierohstoffe verwendeten Art; andere Zubereitungen auf der Grundlage von Riechstoffen, der zum Herstellen von Getränken verwendeten Art: |
 |  | 9000 | – andere |
 |  | 3303.0000 | Parfüm und Toilettenwasser |
@@ -680,9 +663,7 @@ Anhang 2
 |  | 3306. | Zubereitungen für die Mund- oder Zahnhygiene, einschliesslich Haftpuder und -cremen für künstliche Gebisse; Garne zur Reinigung der Zahnzwischenräume (Zahnseide), für den Einzelverkauf aufgemacht: |
 |  | 1000 | – Zahnpflegemittel |
 |  | 2000 | – Garne zur Reinigung der Zahnzwischenräume (Zahnseide) |
-|  |  | [tab]– andere: |
-|  | 9010 | – – Haftmittel für Zahnprothesen |
-|  | 9090 | – – andere |
+|  | 9000 | [tab]– andere |
 |  | 3307. | Zubereitungen zur Verwendung vor, beim oder nach dem Rasieren, Körperdesodorierungsmittel, zubereitete Badezusätze, Enthaarungsmittel, andere zubereitete Riechstoffe oder Körperpflegemittel und andere kosmetische Zubereitungen, anderweit weder genannt noch inbegriffen; zubereitete Raumdesodorierungsmittel, auch nicht parfümiert, auch mit desinfizierenden Eigenschaften: |
 |  | 1000 | – Zubereitungen zur Verwendung vor, beim oder nach dem Rasieren |
 |  | 2000 | – Körperdesodorierungsmittel und Antitranspirationsmittel |
@@ -690,24 +671,18 @@ Anhang 2
 |  |  | [tab]– Zubereitungen zum Parfümieren oder Desodorieren von Räumen, einschliesslich der Riechstoffe für religiöse Zeremonien: |
 |  | 4100 | – – «Agarbatti» (Räucherstäbchen) und andere Riechstoffe zum Abbrennen |
 |  | 4900 | – – andere |
-|  |  | – andere: |
-|  | 9010 | – – Lösungen für Kontaktlinsen oder künstliche Augen |
-|  | 9090 | – – andere |
+|  | 9000 | – andere |
 | ex | 3401. | Seifen; als Seife verwendbare organische grenzflächenaktive Erzeugnisse und Zubereitungen, in Stangen, Blöcken, geformten Stücken oder Figuren, auch Seife enthaltend; organisch grenzflächenaktive Erzeugnisse und Zubereitungen zum Waschen der Haut, in flüssiger oder dickflüssiger Form, in Aufmachung für den Einzelverkauf, auch Seife enthaltend; Papier, Watte, Filze und Vliesstoffe, mit Seife oder Reinigungsmitteln imprägniert, bestrichen oder überzogen:[tab]– Seifen, organische grenzflächenaktive Erzeugnisse und Zubereitungen <br>in Stangen, Blöcken, geformten Stücken oder Figuren; Papier, Watte, Filze und Vliesstoffe, mit Seife oder Reinigungsmitteln imprägniert, bestrichen oder überzogen: |
-|  | 1100 | – – zur Körperpflege (einschliesslich derjenigen zu medizinischen Zwecken) – – andere: |
-|  | 1990 | – – – andere (als gewöhnliche Seifen) |
+|  | 1100 | – – zur Körperpflege (einschliesslich derjenigen zu medizinischen Zwecken) |
+|  | 1900 | – – andere (als gewöhnliche Seifen) |
 |  | 3000 | – organisch grenzflächenaktive Erzeugnisse und Zubereitungen zum Waschen der Haut, in flüssiger oder dickflüssiger Form, in Aufmachung für den Einzelverkauf, auch Seife enthaltend |
-| ex | 3402. | Organische grenzflächenaktive Stoffe (ausgenommen Seifen); grenzflächenaktive Zubereitungen, zubereitete Waschmittel (einschliesslich Waschhilfsmittel) und zubereitete Reinigungsmittel, auch Seife enthaltend, ausgenommen solche der Nr. 3401; ausgenommen gebrauchsfertiger Textilwaschmittel der Tarifnummer 3402.5000/9000. |
+| ex | 3402. | Organische grenzflächenaktive Stoffe (ausgenommen Seifen); grenzflächenaktive Zubereitungen, zubereitete Waschmittel (einschliesslich Waschhilfsmittel) und zubereitete Reinigungsmittel, auch Seife enthaltend, ausgenommen solche der Nr. 3401; ausgenommen gebrauchsfertiger Textilwaschmittel der Tarifnummer 3402.5000/9000: |
 |  |  | [tab]– anionaktive organische grenzflächenaktive Stoffe, auch in Aufmachungen für den Einzelverkauf: |
 |  | 3100 | [tab]– – Lineare Alkylbenzol-sulfonsäuren und ihre Salze |
 |  | 3900 | [tab]– – andere |
 |  |  | [tab]– andere grenzflächenaktive Stoffe, auch in Aufmachungen für den Einzelverkauf: |
-|  |  | [tab]– – kationaktiv: |
-|  | 4110 | [tab]– – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 4190 | [tab]– – – andere |
-|  |  | [tab]– – nicht ionogen: |
-|  | 4210 | [tab]– – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 4290 | [tab]– – – andere |
+|  | 4100 | [tab]– – kationaktiv |
+|  | 4200 | [tab]– – nicht ionogen |
 |  | 4900 | [tab]– – andere |
 |  | 5000 | [tab]– Zubereitungen in Aufmachungen für den Einzelverkauf |
 |  | 9000 | [tab]– andere |
@@ -727,9 +702,8 @@ Anhang 2
 |  | 3506. | Zubereitete Klebstoffe, anderweit weder genannt noch inbegriffen; <br>Erzeugnisse aller Art zur Verwendung als Klebstoff, in Einzelverkaufspackungen mit einem Nettogewicht von nicht mehr als 1 kg, als Klebstoff aufgemacht: |
 |  | 1000 | [tab]– Erzeugnisse aller Art zur Verwendung als Klebstoff, in Einzelverkaufspackungen mit einem Nettogewicht von nicht mehr als 1 kg, als Klebstoff aufgemacht |
 |  |  | – andere: |
-|  |  | [tab]– – Klebstoffe auf der Grundlage von Kautschuk oder Kunststoffen (einschliesslich Kunstharzen): |
-|  | 9130 | [tab]– – – durchsichtige Klebefolien und härtbare durchsichtige Flüssigklebstoffe der ausschliesslich oder hauptsächlich zur Herstellung von Flachbildschirmen oder berührungsempfindlichen Bildschirmen verwendeten Art |
-|  | 9180 | [tab]– – – andere |
+|  | 9100 | [tab]– – Klebstoffe auf der Grundlage von Polymeren der Nrn. 3901 bis 3913 oder von Kautschuk |
+|  |  | [tab]– – andere: |
 |  | 9910 | [tab]– – – zu Futterzwecken |
 |  | 9990 | [tab]– – – andere |
 |  | 3707. | Chemische Zubereitungen für photographische Zwecke, ausgenommen Lacke, Klebstoffe und ähnliche Zubereitungen; unvermischte Erzeugnisse, entweder für photographische Zwecke dosiert oder gebrauchsfertig in Aufmachungen für den Einzelverkauf: |
@@ -738,7 +712,7 @@ Anhang 2
 |  | 3805. | Balsamterpentinöl, Kienöl, Wurzelterpentinöl oder Sulfatterpentinöl und andere terpenhaltige Öle aus der Destillation oder einer anderen <br>Behandlung der Nadelhölzer; Dipenten, roh; Sulfitterpentinöl und anderes P-Cymol, roh; Pine-Öl, als Hauptbestandteil alpha-Terpineol enthaltend: |
 |  | 1000 | – Balsamterpentinöl, Kienöl, Wurzelterpentinöl oder Sulfatterpentinöl |
 |  | 9000 | – andere |
-|  | 3808. | Insekticide, Rodenticide, Fungicide, Herbicide, Keimhemmungsmittel und Pflanzenwuchsregulatoren, Desinfektionsmittel und ähnliche Erzeugnisse, in Formen oder Aufmachungen für den Einzelverkauf oder in Form von Zubereitungen oder Waren, wie Schwefelbänder, Schwefelfäden, <br>Schwefelkerzen und Fliegenfänger: |
+|  | 3808. | Insektizide, Rodentizide, Fungizide, Herbizide, Keimhemmungsmittel und Pflanzenwuchsregulatoren, Desinfektionsmittel und ähnliche Erzeugnisse, in Formen oder Aufmachungen für den Einzelverkauf oder in Form von Zubereitungen oder Waren, wie Schwefelbänder, Schwefelfäden, <br>Schwefelkerzen und Fliegenfänger: |
 |  |  | – in Unternummern-Anmerkung 1 zu diesem Kapitel genannte Waren: |
 |  | 5200 | [tab]– – DDT (ISO) (Clofenotan (INN)), in Aufmachungen mit einem <br>Nettogewicht von nicht mehr als 300 g |
 |  | 5900 | – – andere |
@@ -747,18 +721,10 @@ Anhang 2
 |  | 6200 | [tab]– – in Aufmachungen mit einem Nettogewicht von mehr als 300 g, jedoch nicht mehr als 7,5 kg |
 |  | 6900 | – – andere |
 |  |  | – andere: |
-|  |  | – – Insektizide: |
-|  | 9120 | – – – auf der Grundlage von Schwefel oder Kupferverbindungen |
-|  | 9180 | – – – andere |
-|  |  | – – Fungizide: |
-|  | 9220 | – – – auf der Grundlage von Schwefel oder Kupferverbindungen |
-|  | 9280 | – – – andere |
-|  |  | – – Herbizide, Keimhemmungsmittel und Pflanzenwuchsregulatoren: |
-|  | 9320 | – – – auf der Grundlage von Schwefel oder Kupferverbindungen |
-|  | 9380 | – – – andere |
-|  |  | – – Desinfektionsmittel: |
-|  | 9410 | – – – Erzeugnisse gemäss Listen im Teil 1 b |
-|  | 9480 | – – – andere |
+|  | 9100 | – – Insektizide |
+|  | 9200 | – – Fungizide |
+|  | 9300 | – – Herbizide, Keimhemmungsmittel und Pflanzenwuchsregulatoren |
+|  | 9400 | – – Desinfektionsmittel |
 |  | 9900 | – – andere |
 |  | 3809. | Appretur- oder Ausrüstungsmittel, Beschleuniger zum Färben oder Fixieren von Farbstoffen und andere Erzeugnisse und Zubereitungen (z. B. zubereitete Schlichtemittel und zubereitete Beizmittel), der in der Textilindustrie, Papierindustrie, Lederindustrie oder in ähnlichen Industrien verwendeten Art, anderweit weder genannt noch inbegriffen: |
 |  |  | – auf der Grundlage von Stärke oder Stärkederivaten: |
@@ -802,10 +768,6 @@ Anhang 2
 |  |  | – andere: |
 |  | 9100 | – – Mischungen und Zubereitungen hauptsächlich aus (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl-methylmethylphosphonat und Bis [(5-ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl] methylphosphonat bestehend |
 |  | 9200 | [tab]– – Polyglycolester der Methylphosphonsäure |
-|  |  | – – andere: |
-|  |  | – – – Zubereitungen für pharmazeutischen Gebrauch, Zubereitungen für Lebensmittel: |
-|  | 9911 | – – – – Erzeugnisse gemäss Listen im Teil 1 b |
-|  | 9919 | – – – – andere |
 |  |  | – – – andere: |
 |  | 9991 | – – – – zu Futterzwecken |
 |  | 9999 | – – – – andere |
@@ -854,16 +816,12 @@ Anhang 2
 |  | 2000 | – Polyethylen mit einer Dichte von 0,94 oder mehr |
 |  | 3000 | – Ethylen -Vinylacetat-Copolymere |
 |  | 4000 | – Ethylen-alpha-Olefin-Copolymere mit einer Dichte von weniger als 0,94 |
-|  |  | – andere: |
-|  | 9010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 9080 | – – andere |
+|  | 9000 | – andere |
 |  | 3902. | Polymere des Propylens oder anderer Olefine, in Primärformen: |
 |  | 1000 | – Polypropylen |
 |  | 2000 | – Polyisobutylen |
 |  | 3000 | – Propylen-Copolymere |
-|  |  | – andere: |
-|  | 9010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 9090 | – – andere |
+|  | 9000 | – andere |
 |  | 3903. | Polymere des Styrols, in Primärformen: |
 |  |  | – Polystyrol: |
 |  | 1100 | – – expandierbar |
@@ -893,26 +851,16 @@ Anhang 2
 |  | 3000 | – Poly(vinylalkohol), auch nicht hydrolisierte Acetatgruppen enthaltend |
 |  |  | – andere: |
 |  | 9100 | – – Copolymere |
-|  |  | – – andere: |
-|  | 9910 | – – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 9990 | – – – andere |
+|  | 9900 | – – andere |
 |  | 3906. | Acrylpolymere in Primärformen: |
-|  | 1000 | – Poly(methyl-metacrylat) |
-|  |  | – andere: |
-|  | 9010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 9090 | – – andere |
+|  | 1000 | – Poly(methyl-methacrylat) |
+|  | 9000 | – andere |
 |  | 3907. | Polyacetale, andere Polyether und Epoxidharze, in Primärformen; Polycarbonate, Alkydharze, Allylpolyester und andere Polyester, in Primärformen: |
-|  |  | – Polyacetale: |
-|  | 1010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 1090 | – – andere |
+|  | 1000 | – Polyacetale |
 |  |  | – andere Polyether: |
 |  | 2100 | – – Bis(polyoxyethylen) Methylphosphonat |
-|  |  | – – andere |
-|  | 2910 | [tab]– – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 2990 | [tab]– – – andere |
-|  |  | – Epoxidharze: |
-|  | 3010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 3090 | – – andere |
+|  | 2900 | – – andere |
+|  | 3000 | – Epoxidharze |
 |  | 4000 | – Polycarbonate |
 |  | 5000 | – Alkydharze |
 |  |  | – Poly(ethylenterephthalat) |
@@ -921,56 +869,36 @@ Anhang 2
 |  | 7000 | – Poly(milchsäure) |
 |  |  | – andere Polyester: |
 |  | 9100 | – – ungesättigt |
-|  |  | – – andere: |
-|  | 9910 | [tab]– – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 9920 | [tab]– – – thermoplastische Copolymere auf der Grundlage von aromatischenFlüssigkristall-Polyestern |
-|  | 9970 | [tab]– – – andere |
+|  | 9900 | – – andere |
 |  | 3908. | Polyamide in Primärformen |
 |  | 1000 | – Polyamid -6, -11, -12, -6,6, -6,9, -6,10 oder -6,12 |
 |  | 9000 | – andere |
 |  | 3909. | Aminoharze, Phenolharze und Polyurethane, in Primärformen: |
-|  |  | – Harnstoffharze; Thioharnstoffharze: |
-|  | 1010 | – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 1090 | – – andere |
+|  | 1000 | – Harnstoffharze; Thioharnstoffharze |
 |  | 2000 | – Melaminharze |
-|  |  | – andere Aminoharze |
+|  |  | – andere Aminoharze: |
 |  | 3100 | – – Poly(methylenphenyl isocyanat) (roh MDI, polymeres MDI) |
 |  | 3900 | – – andere |
-|  | 4010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 4090 | – – andere |
+|  | 4000 | – Phenolharze |
 |  | 5000 | – Polyurethane |
 |  | 3910.0000 | Silicone, in Primärformen |
 |  | 3911. | Petroleumharze, Cumaron-Inden-Harze, Polyterpene, Polysulfide, Polysulfone und andere in Anmerkung 3 zu diesem Kapitel genannte Erzeugnisse, anderweit weder genannt noch inbegriffen, in Primärformen: |
-|  |  | [tab]– Petroleumharze, Cumaronharze, Indenharze, Cumaron-Inden-Harze und Polyterpene: |
-|  | 1010 | – – in nicht wässerigen Medien dispergiert oder gelöst |
-|  | 1090 | – – andere |
+|  | 1000 | [tab]– Petroleumharze, Cumaronharze, Indenharze, Cumaron-Inden-Harze und Polyterpene |
 |  | 2000 | [tab]– Poly(1,3-phenylenmethyl phosphonat) |
-|  |  | – andere: |
-|  | 9010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 9090 | – – andere |
+|  | 9000 | – andere |
 |  | 3912. | Cellulose und ihre chemischen Derivate, anderweit weder genannt noch inbegriffen, in Primärformen: |
 |  |  | – Celluloseacetate: |
 |  | 1100 | – – nicht weich gemacht |
 |  | 1200 | – – weich gemacht |
 |  | 2000 | – Cellulosenitrate (einschliesslich Collodium) |
 |  |  | – Celluloseether: |
-|  |  | – – Carboxymethylcellulose und ihre Salze: |
-|  | 3110 | – – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 3190 | – – – andere |
-|  |  | – – andere: |
-|  | 3910 | – – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 3990 | – – andere |
-|  |  | – andere: |
-|  | 9010 | – – Erzeugnisse gemäss Listen im Teil 1 b |
-|  | 9090 | – – andere |
-|  | 3913. | Natürliche Polymere (z.B. Alginsäure) und modifizierte natürliche Polymere (z. B gehärtete Eiweissstoffe, chemische Derivate von Naturkautschuk), anderweit weder genannt noch inbegriffen, in Primärformen: |
+|  | 3100 | – – Carboxymethylcellulose und ihre Salze |
+|  | 3900 | – – andere |
+|  | 9000 | – andere |
+|  | 3913. | Natürliche Polymere (z.B. Alginsäure) und modifizierte natürliche Polymere (z. B. gehärtete Eiweissstoffe, chemische Derivate von Naturkautschuk), anderweit weder genannt noch inbegriffen, in Primärformen: |
 |  | 1000 | – Alginsäure, ihre Salze und Ester |
-|  |  | – andere: |
-|  | 9010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 9090 | – – andere |
-|  | 3914. | Ionenaustauscher auf der Grundlage von Polymeren der Nrn. 3901 bis 3913, in Primärformen: |
-|  | 0010 | – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 0090 | – andere |
+|  | 9000 | – andere |
+|  | 3914.0000 | Ionenaustauscher auf der Grundlage von Polymeren der Nrn. 3901 bis 3913, in Primärformen |
 
 Anhang 3
 
