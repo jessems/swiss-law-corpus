@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.3"
 title: "Gesetz über die Videoüberwachung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/7469/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/7937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la vidéosurveillance
 
 (LVid)
 
-du 07.12.2010 (version entrée en vigueur le 01.01.2022)
+du 07.12.2010 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -53,7 +53,7 @@ Décrète:
 
 <sup>1</sup> Des systèmes de vidéosurveillance peuvent être installés et exploités dans les lieux publics afin de prévenir les atteintes aux personnes et aux biens et de contribuer à la poursuite et à la répression des infractions.
 
-<sup>2</sup> Les systèmes de vidéosurveillance sans enregistrement doivent, avant leur mise en service, être annoncés au préfet ainsi qu'au ou à la préposé-e à la protection des données.
+<sup>2</sup> Les systèmes de vidéosurveillance sans enregistrement doivent, avant leur mise en service, être annoncés au préfet ou à la préfète ainsi qu'au ou à la préposé-e à la transparence et à la protection des données (ci-après: le ou la préposé-e).
 
 <sup>3</sup> Les systèmes de vidéosurveillance avec enregistrement sont soumis à des exigences particulières, conformément aux dispositions qui suivent.
 
@@ -69,14 +69,17 @@ Décrète:
 
 <sup>2</sup> Le système de vidéosurveillance doit être documenté dans un règlement d'utilisation qui expose les éléments techniques de l'installation et détaille les mesures prises afin de répondre aux exigences générales.
 
+<sup>3</sup> Une analyse d'impact au sens de l'article 41 de la loi du 12 octobre 2023 sur la protection des données doit être réalisée avant toute installation d'un nouveau système de surveillance systématique de grandes parties du domaine public.
+
 ###### Art. 5 Vidéosurveillance avec enregistrement – Autorisation
 
 <sup>1</sup> L'installation d'un système de vidéosurveillance avec enregistrement doit en outre faire l'objet d'une autorisation dont l'octroi est subordonné aux conditions suivantes:
 
 - a) le respect des exigences de proportionnalité fixées à l'article 4 al. 1 let. a paraît établi;
-- b) les mesures énoncées dans le règlement d'utilisation paraissent suffisantes pour assurer le respect des exigences générales et la protection des données.
+- b) les mesures énoncées dans le règlement d'utilisation paraissent suffisantes pour assurer le respect des exigences générales et la protection des données;
+- c) dans les cas visés à l'article 4 al. 3, l'analyse d'impact a été réalisée et ses conclusions sont connues.
 
-<sup>2</sup> Le préfet est l'autorité compétente pour délivrer l'autorisation; il statue après avoir pris le préavis de l'Autorité cantonale de la transparence, de la protection des données et de la médiation et, le cas échéant, de la commune sur le territoire de laquelle l'installation est envisagée. Les organes de préavis reçoivent une copie de la décision.
+<sup>2</sup> Le préfet ou la préfète est l'autorité compétente pour délivrer l'autorisation; il ou elle statue après avoir pris le préavis de l'Autorité cantonale de la transparence, de la protection des données et de la médiation et, le cas échéant, de la commune sur le territoire de laquelle l'installation est envisagée. Les organes de préavis reçoivent une copie de la décision.
 
 <sup>3</sup> Lorsque la demande d'autorisation émane d'un organe public, elle doit, le cas échéant, avoir été préalablement approuvée par la Direction du Conseil d'Etat dont dépend ou à laquelle est rattaché cet organe ou dont relève l'activité exercée dans les lieux placés sous vidéosurveillance. La Direction concernée reçoit une copie de la décision.
 
@@ -84,7 +87,7 @@ Décrète:
 
 ###### Art. 6 Vidéosurveillance avec enregistrement – Contrôle
 
-<sup>1</sup> Le préfet exerce un contrôle général sur les systèmes de vidéosurveillance soumis à autorisation.
+<sup>1</sup> Le préfet ou la préfète exerce un contrôle général sur les systèmes de vidéosurveillance soumis à autorisation.
 
 <sup>2</sup> Il doit être informé de toute modification de ces systèmes et vérifie, à cette occasion, si un réexamen de l'autorisation est nécessaire.
 
@@ -94,7 +97,7 @@ Décrète:
 
 ###### Art. 7 Vidéosurveillance sans enregistrement
 
-<sup>1</sup> Les organes publics et les personnes privées qui veulent mettre en place une vidéosurveillance d'observation sans enregistrement doivent en informer au préalable le préfet et le ou la préposé-e à la protection des données. Les organes publics informent simultanément la Direction du Conseil d'Etat dont ils dépendent ou à laquelle ils sont rattachés ou dont relève l'activité exercée dans les lieux placés sous vidéosurveillance.
+<sup>1</sup> Les organes publics et les personnes privées qui veulent mettre en place une vidéosurveillance d'observation sans enregistrement doivent en informer au préalable le préfet ou la préfète et le ou la préposé-e. Les organes publics informent simultanément la Direction du Conseil d'Etat dont ils dépendent ou à laquelle ils sont rattachés ou dont relève l'activité exercée dans les lieux placés sous vidéosurveillance.
 
 <sup>2</sup> L'article 4 al. 1 let. b s'applique également à la vidéosurveillance sans enregistrement.
 
@@ -140,12 +143,26 @@ Décrète:
 |---|---|---|---|---|
 | 07.12.2010 | Acte | acte de base | 01.01.2012 | 2010_149 |
 | 07.10.2021 | Art. 5 al. 2 | modifié | 01.01.2022 | 2021_121 |
+| 12.10.2023 | Art. 3 al. 2 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 4 al. 3 | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 5 al. 1, b) | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 5 al. 1, c) | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 5 al. 2 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 6 al. 1 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 7 al. 1 | modifié | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 07.12.2010 | 01.01.2012 | 2010_149 |
+| Art. 3 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 4 al. 3 | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 5 al. 1, b) | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 5 al. 1, c) | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 5 al. 2 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 5 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 6 al. 1 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 7 al. 1 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 
 [^1]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2012 (ACE 08.02.2011).
