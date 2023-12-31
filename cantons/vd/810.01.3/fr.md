@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "810.01.3"
 title: "RÈGLEMENT précisant les conditions à remplir par les établissements sanitaires privés pour être reconnus d'intérêt public au sens de la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/192325/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24228"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 (Actuelle)
-Document généré le : 17.12.2020
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 12.03.2024
 
 RÈGLEMENT
 810.01.3
@@ -479,6 +479,16 @@ Modifié par le règlement du 11.11.2009 entré en vigueur le 01.01.2010
 
 7
 
+Art. 16a
+
+Dispositions transitoires de la modification du règlement du 6 mars 2024 6
+
+1 Le maximum de la nouvelle catégorie (D4) du barème de rémunération des directeurs d'hôpitaux
+
+reconnus d'intérêt public ne peut être atteint au plus tôt que trois ans après son introduction. Au cas où
+une telle augmentation est accordée, elle est répartie progressivement et de manière égale chaque
+année.
+
 Art. 17
 
 b) distribution du bénéfice 1
@@ -496,16 +506,18 @@ Entrée en vigueur 1
 
 janvier 2010.
 
-Annexes 2, 3
+Annexes 2, 3, 6
 1. Annexe I
 2. Annexe II
-3. Annexe III Révision réglement_v2
+3. Annexe III
 4. Annexe IV
 
+6
 1
 2
 3
 
+Modifié par le règlement du 06.03.2024 entré en vigueur le 01.01.2024
 Modifié par le règlement du 11.11.2009 entré en vigueur le 01.01.2010
 Modifié par le règlement du 06.03.2013 entré en vigueur le 01.01.2013
 Modifié par le règlement du 08.07.2015 entré en vigueur le 01.01.2016
@@ -518,9 +530,7 @@ RCLPFES : PSAC immobilières et salaires des directeurs
 
 Annexe I
 Barème de rémunération des EMS privés reconnus d'intérêt public
-er
-
-(valeur au 1 janvier 2015)
+(valeur au 1er janvier 2024)
 CATÉGORIE D’EMS
 
 Salaire minimum en CHF
@@ -531,95 +541,105 @@ PETIT
 
 Jusqu’à 25 lits
 
-113’452
+117'227
 
-138’780
+143'397
 
 MOYEN
 
 26 à 65 lits
 
-124’937
+129'095
 
-168’732
+174’346
 
 66 lits
 
-124’937
+129'095
 
-173’049
+178’806
 
 67 lits
 
-124’937
+129'095
 
-177’365
+183’267
 
 68 lits
 
-124’937
+129'095
 
-181’682
+187’727
 
 69 lits
 
-124’937
+129'095
 
-185’999
+192’187
 
 70 lits
 
-124’937
+129'095
 
-190’315
+196’647
 
 71 à 120 lits
 
-148’428
+153’366
 
-203’265
+210’028
 
 121 lits
 
-148’428
+153’366
 
-205’806
+212’654
 
 122 lits
 
-148’428
+153’366
 
-208’347
+215’279
 
 123 lits
 
-148’428
+153’366
 
-210’887
+217’903
 
 124 lits
 
-148’428
+153’366
 
-213’428
+220’528
 
 125 lits
 
-148’428
+153’366
 
-215’969
+223’154
 
 126 lits et plus
 
-163’271
+168’703
 
-223’592
+231’031
 
 GRAND
 
 TRÈS GRAND
 
 Annexe II
+
+Chiffre d’affaires
+
+< 70
+
+Nombre collaborateurs
+
+< 150
+
+Nombre lits
 
 Intercantonalité
 
@@ -647,67 +667,56 @@ AB ou BC ou AC
 
 Intercantonalité
 
-1 site
+Directeur/Directeur
+général 1
 
-< 20 mios
+Directeur/Directeur
+général 1
 
-Nombre lits
+Directeur général 2
 
-< 70
+Directeur général 2
+
+Directeur/Directeur
+général 1
+
+Directeur général 2
+
+Directeur général 2
+
+Directeur général 3
+
+Directeur général 2
+
+Directeur général 2
+
+Directeur général 3
+
+Directeur général 3
+
+Directeur général 2
+
+Directeur général 3
+
+Directeur général 3
+
+Directeur général 4
+
+Directeur général 3
+
+Directeur général 3
+
+Directeur général 4
+
+Directeur général 4
+
+21-40 mios
+71 - 100
 
 Nombre collaborateurs
 
-< 150
+151 – 300
 
-Chiffre d’affaires
-
-A ou B ou C
-
-1 activité
-Chiffre d’affaires
-
-Directeur/Directeur
-général 1
-
-Directeur/Directeur
-général 1
-
-Directeur général 2
-
-Directeur général 2
-
-Directeur/Directeur
-général 1
-
-Directeur général 2
-
-Directeur général 2
-
-Directeur général 3
-
-Directeur général 2
-
-Directeur général 2
-
-Directeur général 3
-
-Directeur général 3
-
-Directeur général 2
-
-Directeur général 3
-
-Directeur général 3
-
-Directeur général 3
-
-21-40 mios
-
-Nombre lits
-
-71 - 100
-
-Nombre collaborateurs 151 – 300
 Chiffre d’affaires
 
 41-80 mios
@@ -732,46 +741,69 @@ Nombre collaborateurs
 
 > 501
 
-Grille de classification des directeurs d’hôpitaux privés reconnus
-d’intérêt public
+Chiffre d’affaires
 
+1 site
+
+< 20 mios
+
+Nombre lits
+
+Chiffre d’affaires
+
+A ou B ou C
+
+1 activité
 Taille
 
-Annexe II
+> 101 mios
+
+Nombre lits
+
+> 300
+
+Nombre collaborateurs
+
+> 1001
+
+Annexe II Grille de classification des directeurs d’ hôpitaux privés reconnus d’ intérêt public
 
 Activité
 
-Annexe III Révision
-réglement_v2
-
 Annexe III
-Barème de rémunération des directeurs d’hôpitaux privés reconnus d’intérêt public
-(valeur au 1er janvier 2008)
 
+Annexe III Barème de rémunération des directeurs d'hôpitaux privés reconnus
+d'intérêt public (valeur au XXX)
 Catégorie de directeur selon
 annexe II
 
-Salaire minimum indicatif
+Salaire minimum
 
 Salaire maximum
 
-Directeur / Directeur général 1 D1
+Directeur/ Directeur général 1 D1
 
-160'000.-
+169'960.-
 
-190'000.-
+201'828.-
 
 Directeur général 2 D2
 
-190'000.-
+201'828.-
 
-220'000.-
+233'695.-
 
 Directeur général 3 D3
 
-220'000.-
+233'695.-
 
-250'000.-
+265'563.-
+
+Directeur général 4 D4
+
+265'563.-
+
+300'000.-
 
 Annexe IV
 
