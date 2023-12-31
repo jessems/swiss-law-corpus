@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.611"
 title: "Beschluss des Regierungsrates über die Festsetzung und Berechnung der Zinsen für die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2020-05-01"
-source: "https://zh.odat.ch/cc/631.611-108.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/631.611-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23490"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -27,15 +27,13 @@ beschliesst:
 
 | Verzinsungszeitraum |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
-|  | 1.1. 2008– 31.12.2011 | 1.1. 2012– 31.12.2015 | 1.1. 2016– 31.12.2019 | 1.1. 2020– 30. 4. 2020 | 1.5. 2020– 31.12. 2020 | Ab 1.1. 2021 |
-|  | Vergütungszins (Zins zugunsten der Steuerpflichtigen) Ausgleichszins (Zins zulasten der Steuerpflichtigen) Zins auf Nachsteuern Verzugszins für periodische und nicht periodische Steuern 2,0% | 1,5% | 0,5% | 0,25% | 0,25% | 0,25% |
-| der Steuerpflichtigen) |  |  |  |  |  |  |
-|  | 2,0% | 1,5% | 0,5% | 0,25% | 0,25% | 0,25% |
-| der Steuerpflichtigen) |  |  |  |  |  |  |
-| Nachsteuern | 2,0% | 1,5% | 0,5% | 0,25% | 0,25% | 0,25% |
-|  | 4,5% | 4,5% | 4,5% | 4,5% | 0,25% | 4,5% |
+| 1.1. 2008– 31.12. 2011 | 1.1.2012– 31.12. 2015 | 1.1. 2016– 31.12. 2019 | 1.1. 2020– 30. 4. 2020 | 1.5.2020– 31.12. 2020 | 1.1. 2021 31.12. 2023 | Ab 1.1.2024 |
+| Vergütungszins (Zins zugunsten der Steuerpflichtigen) Ausgleichszins (Zins zulasten der Steuerpflichtigen) Zins auf Nachsteuern Verzugszins für periodische und nicht periodische Steuern 2,0% | 1,5% | 0,5% | 0,25% | 0,25% | 0,25% | 1% |
+| 2,0% | 1,5% | 0,5% | 0,25% | 0,25% | 0,25% | 1% |
+| Nachsteuern 2,0% | 1,5% | 0,5% | 0,25% | 0,25% | 0,25% | 1% |
+| 4,5% | 4,5% | 4,5% | 4,5% | 0,25% | 4,5% | 4,5% |
 
 [^1]: Fassung gemäss RRB vom 24. Juni 2015 (OS 70, 316; ABl 2015-07-03). In Kraft seit 1. Januar 2016.
 [^2]: OS 62, 404.
 [^3]: LS 631.1.
-[^4]: Fassung gemäss RRB vom 1. April 2020 (OS 75, 243; ABl 2020-04-03). In Kraft seit 1. Mai 2020. periodische
+[^4]: Fassung gemäss RRB vom 10. Mai 2023 (OS 78, 312; ABl 2023-05-19). In Kraft seit 1. Januar 2024. periodische Steuern
