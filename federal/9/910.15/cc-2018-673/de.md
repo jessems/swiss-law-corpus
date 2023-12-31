@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/673"
 title: "Verordnung vom 31. Oktober 2018 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL)"
 short: "VKKL"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/673/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-673-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/673/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-673-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Koordination der Kontrollen <br>auf Landwirtschaftsbetri
 
 (VKKL)
 
-vom 31. Oktober 2018 (Stand am 1. Januar 2023)
+vom 31. Oktober 2018 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -36,6 +36,7 @@ Sie gilt für Kontrollen nach den folgenden Verordnungen:
 - b. Direktzahlungsverordnung vom 23. Oktober 2013[^4] (DZV);
 - c. Einzelkulturbeitragsverordnung vom 23. Oktober 2013[^5];
 - d.[^6] …
+- e.[^7] Luftreinhalte-Verordnung vom 16. Dezember 1985[^8], Anhang 2 Ziffer 55.
 
 <sup>3</sup> Ausgenommen von Absatz 2 ist die Kontrolle der Dichtheit der Lagereinrichtungen für Hofdünger und flüssiges Gärgut.
 
@@ -51,7 +52,7 @@ Sie gilt für Kontrollen nach den folgenden Verordnungen:
 
 ###### Art. 3 Mindesthäufigkeit und Koordination der Grundkontrollen
 
-<sup>1</sup> Die Anforderungen der Verordnungen nach Artikel 1 Absatz 2 Buchstaben b–d müssen mindestens innerhalb von acht Jahren kontrolliert werden.
+<sup>1</sup> Die Anforderungen der Verordnungen nach Artikel 1 Absatz 2 Buchstaben b, c und e müssen mindestens einmal innerhalb von acht Jahren kontrolliert werden.[^9]
 
 <sup>2</sup> Die Anforderungen der Verordnung nach Artikel 1 Absatz 2 Buchstabe a müssen auf Ganzjahresbetrieben mindestens innerhalb von vier und auf Sömmerungsbetrieben innerhalb von acht Jahren kontrolliert werden.
 
@@ -59,7 +60,7 @@ Sie gilt für Kontrollen nach den folgenden Verordnungen:
 
 <sup>4</sup> Ein Ganzjahresbetrieb muss innerhalb von acht Jahren mindestens zweimal vor Ort kontrolliert werden.
 
-<sup>5</sup> Mindestens 40 Prozent aller jährlichen Grundkontrollen für die Tierwohlbeiträge sind in jedem einzelnen Kanton unangemeldet durchzuführen.[^7]
+<sup>5</sup> Mindestens 40 Prozent aller jährlichen Grundkontrollen für die Tierwohlbeiträge sind in jedem einzelnen Kanton unangemeldet durchzuführen.[^10]
 
 <sup>6</sup>
 
@@ -87,19 +88,19 @@ Zusätzlich zu den Grundkontrollen werden risikobasierte Kontrollen durchgeführ
 
 <sup>2</sup> Sömmerungsbetriebe mit Mängeln in einer Grundkontrolle oder einer risikobasierten Kontrolle müssen innerhalb der folgenden drei Kalenderjahre nach der Kontrolle erneut kontrolliert werden. Im Falle von Verbuschung oder Vergandung und sofern ein entsprechender Sanierungsplan vorliegt, gilt eine Frist von fünf Kalenderjahren.
 
-<sup>3</sup> Jedes Jahr müssen mindestens 5 Prozent der Ganzjahres-, Sömmerungs- und Gemeinschaftsweidebetriebe aufgrund der Kriterien nach Artikel 4 Absatz 1 Buchstaben b und d vor Ort kontrolliert werden.[^8]
+<sup>3</sup> Jedes Jahr müssen mindestens 5 Prozent der Ganzjahres-, Sömmerungs- und Gemeinschaftsweidebetriebe aufgrund der Kriterien nach Artikel 4 Absatz 1 Buchstaben b und d vor Ort kontrolliert werden.[^11]
 
 <sup>4</sup>
 
 Bei einer Neuanmeldung für eine bestimmte Direktzahlungsart oder bei einer Wiederanmeldung nach einem Unterbruch ist eine risikobasierte Kontrolle im ersten Beitragsjahr durchzuführen. Für folgende Direktzahlungsarten gelten abweichende Regelungen:
 
 - a. Beitrag für graslandbasierte Milch- und Fleischproduktion: erste risikobasierte Kontrolle im zweiten Beitragsjahr nach der Neu- oder Wiederanmeldung;
-- b.[^9] Biodiversitätsbeitrag der Qualitätsstufe I, ohne Rotationsbrachen: erste risikobasierte Kontrolle innerhalb der ersten zwei Beitragsjahre;
+- b.[^12] Biodiversitätsbeitrag der Qualitätsstufe I, ohne Rotationsbrachen: erste risikobasierte Kontrolle innerhalb der ersten zwei Beitragsjahre;
 - c. Vernetzungsbeitrag: erste risikobasierte Kontrolle innerhalb der ersten acht Beitragsjahre.
 
 <sup>5</sup> Eine erneute Kontrolle nach Absatz 1 ist nicht vorzunehmen bei Ganzjahres-, Sömmerungs- und Gemeinschaftsweidebetrieben, die eine Kürzung der Direktzahlungen oder Einzelkulturbeiträge von 200 Franken oder weniger zur Folge hatten.
 
-<sup>6</sup> Mindestens 40 Prozent aller jährlichen risikobasierten Kontrollen für die Tierwohlbeiträge sind in jedem einzelnen Kanton unangemeldet durchzuführen.[^10]
+<sup>6</sup> Mindestens 40 Prozent aller jährlichen risikobasierten Kontrollen für die Tierwohlbeiträge sind in jedem einzelnen Kanton unangemeldet durchzuführen.[^13]
 
 <sup>7</sup> Ausgenommen von den Absätzen 1–6 sind Kontrollen nach der Gewässerschutzgesetzgebung.
 
@@ -113,16 +114,16 @@ Für Ganzjahresbetriebe mit weniger als 0,2 Standardarbeitskräften gelten die B
 
 <sup>2</sup>
 
-Privatrechtliche Stellen müssen gestützt auf die Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^11] nach der Norm «SN EN ISO/IEC 17020 Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»[^12] akkreditiert sein. Dies gilt nicht für die Kontrolle der Flächendaten, der Einzelkulturbeiträge sowie der folgenden Direktzahlungsarten:
+Privatrechtliche Stellen müssen gestützt auf die Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^14] nach der Norm «SN EN ISO/IEC 17020 Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»[^15] akkreditiert sein. Dies gilt nicht für die Kontrolle der Flächendaten, der Einzelkulturbeiträge sowie der folgenden Direktzahlungsarten:
 
-- a.[^13] Beiträge für den Verzicht auf Pflanzenschutzmittel, für die funktionale Biodiversität, für die Verbesserung der Bodenfruchtbarkeit, für den effizienten Stickstoffeinsatz im Ackerbau und für die längere Nutzungsdauer von Kühen;
+- a.[^16] Beiträge für den Verzicht auf Pflanzenschutzmittel, für die funktionale Biodiversität, für die Verbesserung der Bodenfruchtbarkeit, für den effizienten Stickstoffeinsatz im Ackerbau und für die längere Nutzungsdauer von Kühen;
 - b. Biodiversitätsbeiträge der Qualitätsstufe II und für die Vernetzung;
 - c. Landschaftsqualitätsbeitrag;
 - d. Ressourceneffizienzbeiträge.
 
 <sup>3</sup> Massgebend sind zudem allfällige weitere Bestimmungen zur Akkreditierung in den für den jeweiligen Bereich relevanten rechtlichen Grundlagen.
 
-<sup>4</sup> Stellt eine Kontrollperson einen offensichtlichen Verstoss gegen eine Bestimmung einer Verordnung nach Artikel 1 Absatz 2 dieser Verordnung oder nach Artikel 10 Absatz 1 der Verordnung vom 27. Mai 2020<sup>[^14]</sup> über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV) fest, so ist der Verstoss den dafür zuständigen Vollzugsbehörden zu melden, selbst wenn die Kontrollperson nicht den Auftrag hatte, die Einhaltung der betreffenden Bestimmungen zu kontrollieren.[^15]
+<sup>4</sup> Stellt eine Kontrollperson einen offensichtlichen Verstoss gegen eine Bestimmung einer Verordnung nach Artikel 1 Absatz 2 dieser Verordnung oder nach Artikel 10 Absatz 1 der Verordnung vom 27. Mai 2020<sup>[^17]</sup> über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV) fest, so ist der Verstoss den dafür zuständigen Vollzugsbehörden zu melden, selbst wenn die Kontrollperson nicht den Auftrag hatte, die Einhaltung der betreffenden Bestimmungen zu kontrollieren.[^18]
 
 ###### Art. 8 Aufgaben der Kantone und der Kontrollkoordinationsstellen
 
@@ -131,9 +132,9 @@ Privatrechtliche Stellen müssen gestützt auf die Akkreditierungs- und Bezeichn
 Jeder Kanton bezeichnet eine Kontrollkoordinationsstelle, welche die Grundkontrollen basierend auf folgenden Verordnungen koordiniert:
 
 - a. Verordnungen nach Artikel 1 Absatz 2;
-- b.[^16] Verordnungen nach Artikel 10 Absatz 1 der MNKPV[^17].
+- b.[^19] Verordnungen nach Artikel 10 Absatz 1 der MNKPV[^20].
 
-<sup>2</sup> Die Vollzugsbehörden der Verordnungen nach Absatz 1 informieren die Kontrollkoordinationsstelle über die von ihnen geplanten risikobasierten Kontrollen nach Artikel 4 dieser Verordnung und zusätzlichen Kontrollen nach Artikel 8 MNKPV.[^18]
+<sup>2</sup> Die Vollzugsbehörden der Verordnungen nach Absatz 1 informieren die Kontrollkoordinationsstelle über die von ihnen geplanten risikobasierten Kontrollen nach Artikel 4 dieser Verordnung und zusätzlichen Kontrollen nach Artikel 8 MNKPV.[^21]
 
 <sup>3</sup>
 
@@ -156,13 +157,13 @@ Das BLW und das BAFU können in ihren jeweiligen Zuständigkeitsbereichen nach R
 - a. Listen erstellen mit Punkten, die es bei Grundkontrollen und risikobasierten Kontrollen zu überprüfen gilt, und mit Beurteilungskriterien für diese Punkte;
 - b. Weisungen erlassen über die Durchführung der Grundkontrollen und der risikobasierten Kontrollen.
 
-###### Art. 9a[^19] Übergangsbestimmung zur Änderung vom 13. April 2022
+###### Art. 9a[^22] Übergangsbestimmung zur Änderung vom 13. April 2022
 
-Bei einer Anmeldung für Beiträge nach den Artikeln 55 Absatz 1 Buchstabe q, 70, 71, 71*a*–71*e,* 75*a,*82*b*und 82*c* DZV[^20] in den Jahren 2023–2025 ist die erste risikobasierte Kontrolle nach Artikel 5 Absatz 4 bis Ende 2026 durchzuführen.
+Bei einer Anmeldung für Beiträge nach den Artikeln 55 Absatz 1 Buchstabe q, 70, 71, 71*a*–71*e,* 75*a,*82*b*und 82*c* DZV[^23] in den Jahren 2023–2025 ist die erste risikobasierte Kontrolle nach Artikel 5 Absatz 4 bis Ende 2026 durchzuführen.
 
 ###### Art. 10 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Verordnung vom 23. Oktober 2013[^21] über die Koordination der Kontrollen auf Landwirtschaftsbetrieben wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 23. Oktober 2013[^24] über die Koordination der Kontrollen auf Landwirtschaftsbetrieben wird aufgehoben.
 
 <sup>2</sup> Die Änderung anderer Erlasse wird in Anhang 2 geregelt.
 
@@ -185,8 +186,8 @@ Anhang 1
 
 ## 3. Grundkontrollen der Biodiversitätsförderflächen (BFF)
 
-- 3.1 *BFF mit Beitrag der Qualitätsstufe I:*Die Einhaltung der Bedingungen und Bewirtschaftungsauflagen ist vor Ort zu überprüfen. Die Überprüfung erfolgt auf einer Auswahl von Flächen und Bäumen für jeden BFF-Typ nach Artikel 55 DZV[^22].
-- 3.2 *BFF mit Beitrag der Qualitätsstufe II:*Auf Flachmooren, Trockenwiesen und -weiden sowie Amphibienlaichgebieten, die als Biotope von nationaler Bedeutung nach Artikel 18*a* des Bundesgesetzes vom 1. Juli 1966[^23] über den Natur- und Heimatschutz und als Biodiversitätsförderflächen der Qualitätsstufe II angemeldet sind, müssen keine Grundkontrollen der Anforderungen an die Qualitätsstufe II durchgeführt werden. Eine Auswahl der restlichen angemeldeten Flächen und Bäume (Parzellen) muss vor Ort kontrolliert werden, wobei jeder BFF-Typ nach Artikel 55 DZV und alle in den vergangenen Jahren neu angesäten Flächen zwingend berücksichtigt werden müssen.
+- 3.1 *BFF mit Beitrag der Qualitätsstufe I:*Die Einhaltung der Bedingungen und Bewirtschaftungsauflagen ist vor Ort zu überprüfen. Die Überprüfung erfolgt auf einer Auswahl von Flächen und Bäumen für jeden BFF-Typ nach Artikel 55 DZV[^25].
+- 3.2 *BFF mit Beitrag der Qualitätsstufe II:*Auf Flachmooren, Trockenwiesen und -weiden sowie Amphibienlaichgebieten, die als Biotope von nationaler Bedeutung nach Artikel 18*a* des Bundesgesetzes vom 1. Juli 1966[^26] über den Natur- und Heimatschutz und als Biodiversitätsförderflächen der Qualitätsstufe II angemeldet sind, müssen keine Grundkontrollen der Anforderungen an die Qualitätsstufe II durchgeführt werden. Eine Auswahl der restlichen angemeldeten Flächen und Bäume (Parzellen) muss vor Ort kontrolliert werden, wobei jeder BFF-Typ nach Artikel 55 DZV und alle in den vergangenen Jahren neu angesäten Flächen zwingend berücksichtigt werden müssen.
 - 3.3 *BFF mit Vernetzungsbeitrag:*Die Einhaltung der Bedingungen und Bewirtschaftungsauflagen ist vor Ort zu überprüfen. Die Überprüfung erfolgt auf einer Auswahl von Flächen für jede angemeldete Massnahme.
 
 Anhang 2
@@ -197,7 +198,7 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^24]
+…[^27]
 
 [^1]: SR 910.1
 [^2]: SR 916.020
@@ -205,21 +206,24 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^4]: SR 910.13
 [^5]: SR 910.17
 [^6]: Aufgehoben durch Ziff. I der V vom 2. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 751).
-[^7]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 751).
-[^8]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 751).
-[^9]: Fassung gemäss Anhang Ziff. 1 der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^7]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2024 (AS 2022 751).
+[^8]: SR 814.318.142.1
+[^9]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2024 (AS 2022 751).
 [^10]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 751).
-[^11]: SR 946.512
-[^12]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^11]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 751).
+[^12]: Fassung gemäss Anhang Ziff. 1 der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
 [^13]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 751).
-[^14]: SR 817.032
-[^15]: Fassung gemäss Anhang 4 Ziff. 4 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^16]: Fassung gemäss Anhang 4 Ziff. 4 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^14]: SR 946.512
+[^15]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^16]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 751).
 [^17]: SR 817.032
 [^18]: Fassung gemäss Anhang 4 Ziff. 4 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^19]: Eingefügt durch Anhang Ziff. 1 der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
-[^20]: SR 910.13
-[^21]: [AS 2013 3867; 2015 4517; 2016 3315 Ziff. III; 2017 339 Anhang 3 Ziff. 4]
-[^22]: SR 910.13
-[^23]: SR 451
-[^24]: Die Änderungen können unter AS 2018 4171 konsultiert werden.
+[^19]: Fassung gemäss Anhang 4 Ziff. 4 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^20]: SR 817.032
+[^21]: Fassung gemäss Anhang 4 Ziff. 4 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^22]: Eingefügt durch Anhang Ziff. 1 der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^23]: SR 910.13
+[^24]: [AS 2013 3867; 2015 4517; 2016 3315 Ziff. III; 2017 339 Anhang 3 Ziff. 4]
+[^25]: SR 910.13
+[^26]: SR 451
+[^27]: Die Änderungen können unter AS 2018 4171 konsultiert werden.
