@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "832.1"
-title: "Gesetz über die Krankenversicherung"
+title: "Krankenversicherungsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.1/versions/2279/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.1/versions/2751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18155"
 format: "lexwork"
 ---
 
 832.1
 
-Gesetz über die Krankenversicherung
+Krankenversicherungsgesetz \*
 
 (TG KVG)
 
-vom 25.10.1995 (Stand 01.01.2020)
+vom 25.10.1995 (Stand 01.01.2024)
 
 # 1. Allgemeine Bestimmungen
 
@@ -25,10 +25,10 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>2</sup> Es ordnet insbesondere: \*
 
-- 1. die Versicherungspflicht und die Prämienverbilligung;
-- 2. die Pflegeversorgung im Pflegeheim und im ambulanten Bereich;
-- 3. die Hilfe und Betreuung zu Hause;
-- 4. die Spitalplanung und -finanzierung.
+- 1. die Versicherungspflicht und die Prämienverbilligung
+- 2. die Pflegeversorgung im Pflegeheim und im ambulanten Bereich
+- 3. die Hilfe und Betreuung zu Hause
+- 4. die Spitalplanung und -finanzierung
 
 <sup>3</sup> Der Regierungsrat kann ergänzende Vorschriften zur Bundesgesetzgebung, zur Pflegeversorgung sowie zur Hilfe und Betreuung zu Hause erlassen.
 
@@ -59,11 +59,23 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>1</sup> Die Gemeinde sorgt für die Einhaltung der Versicherungspflicht.
 
-<sup>2</sup> Die gesetzlichen Vertreter von Neugeborenen sowie jede Person, die neu in der Schweiz Wohnsitz nimmt, haben der Gemeinde innert drei Monaten einen Versicherungsnachweis einzureichen. Der Regierungsrat kann die Meldepflicht im Rahmen von Art. 3 Abs. 2 und Abs. 3 des Bundesgesetzes[^2] einschränken oder ausdehnen.
+<sup>2</sup> Die gesetzlichen Vertreter von Neugeborenen sowie jede Person, die neu in der Schweiz Wohnsitz nimmt, haben der Gemeinde innert drei Monaten einen Versicherungsnachweis einzureichen. Der Regierungsrat kann die Meldepflicht im Rahmen von Art. 3 Abs. 2 und Abs. 3 KVG einschränken oder ausdehnen.
 
 <sup>3</sup> Die Gemeinde kann von jeder versicherungspflichtigen Person den Versicherungsnachweis verlangen.
 
 <sup>4</sup> Die Gemeinde weist Personen, die ihrer Versicherungspflicht nicht nachkommen, einem Versicherer zu.
+
+###### § 3a \* Liste säumiger Prämienzahlerinnen und Prämienzahler und Case Management
+
+<sup>1</sup> Der Kanton führt eine Liste volljähriger Personen, die ihrer Prämienpflicht nicht nachkommen.
+
+<sup>2</sup> Der Listeneintrag hat einen Leistungsaufschub zur Folge.
+
+<sup>3</sup> Die Gemeinden betreiben ein Case Management mit dem Ziel, den Versicherungsschutz vollumfänglich wiederherzustellen und die Entstehung von Verlustscheinen zu vermeiden.
+
+<sup>4</sup> Versicherte mit Leistungsaufschub sind zur Mitwirkung im Case Management verpflichtet.
+
+<sup>5</sup> Die Gemeinden tragen die Kosten nach Art. 64a Abs. 4 KVG unter Anrechnung der Rückerstattungen nach Art. 64a Abs. 5 KVG.
 
 ## 2.2. Prämienverbilligung \*
 
@@ -83,9 +95,9 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>1</sup> Die Prämienverbilligung wird für versicherte Personen in bescheidenen wirtschaftlichen Verhältnissen, die das 18. Altersjahr vollendet haben, nach Massgabe der einfachen Steuer zu 100 % zu folgenden Bruchteilen ausgerichtet: \*
 
-- 1. \* bis zum Steuerbetrag von Fr. 400 vier Viertel;
-- 2. \* bis zum Steuerbetrag von Fr. 600 drei Viertel;
-- 3. \* bis zum Steuerbetrag von Fr. 800 zwei Viertel.
+- 1. \* bis zum Steuerbetrag von Fr. 400 vier Viertel
+- 2. \* bis zum Steuerbetrag von Fr. 600 drei Viertel
+- 3. \* bis zum Steuerbetrag von Fr. 800 zwei Viertel
 
 <sup>1<sup>bis</sup></sup> Personen, die ein steuerbares Vermögen ausweisen, wird keine Prämienverbilligung entrichtet. \*
 
@@ -95,7 +107,7 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>4</sup> Die Prämienverbilligung wird für versicherte Kinder nach Massgabe der einfachen Steuer zu 100 % der Eltern zu folgendem Prozentsatz der jährlich vom Eidgenössischen Departement des Innern (EDI) festgelegten Durchschnittsprämie für Kinder ausgerichtet: \*
 
-- 1. \* bis zum Steuerbetrag von Fr. 1'600 80 %.
+- 1. \* bis zum Steuerbetrag von Fr. 1'600 80 %
 - 2. \* …
 
 <sup>5</sup> Für Kinder, deren Eltern ein steuerbares Vermögen ausweisen, wird keine Prämienverbilligung entrichtet. \*
@@ -108,7 +120,7 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>2</sup> Versicherten Kindern bis zum vollendeten 18. Altersjahr, die Sozialhilfe erhalten, werden 80 % der Thurgauer Durchschnittsprämie für Kinder gemäss Verordnung des EDI entrichtet. \*
 
-<sup>3</sup> Personen, die Ergänzungsleistungen zur AHV/IV erhalten, werden die tiefsten Ansätze gemäss Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^3] sowie deren Ausführungsbestimmungen ausgerichtet. \*
+<sup>3</sup> Personen, die Ergänzungsleistungen zur AHV/IV erhalten, werden die tiefsten Ansätze gemäss Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^2] sowie deren Ausführungsbestimmungen ausgerichtet. \*
 
 ###### § 7 Ansätze
 
@@ -142,15 +154,13 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>2</sup> Die Rückforderung verjährt innert zwei Jahren vom Zeitpunkt an gerechnet, in dem die zuständige Stelle vom Sachverhalt Kenntnis erhalten hat, spätestens nach fünf Jahren.
 
-## 2.3. Rechtspflege \*
+## 2.3. … \*
 
 ###### § 13 Einsprache
 
 <sup>1</sup> Gegen die Mitteilung der Prämienverbilligung kann bei der Gemeinde innert 30 Tagen Einsprache erhoben werden. Erfolgt keine Mitteilung, können Berechtigte einen Entscheid verlangen. Das Recht erlischt am Ende des Jahres, für welches die Prämienverbilligung geltend gemacht wird.
 
-###### § 14 Rekurs
-
-<sup>1</sup> Entscheide der Gemeinde über die Versicherungspflicht und die Prämienverbilligung können beim Departement mit Rekurs angefochten werden.
+###### § 14 \* …
 
 # 3. Pflegeversorgung im Pflegeheim und im ambulanten Bereich sowie Hilfe und Betreuung \*
 
@@ -160,15 +170,15 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>1</sup> Das Versorgungsangebot im Pflegeheim umfasst die Pflegeleistungen der Sozialversicherungsgesetzgebung im stationären Bereich einschliesslich der Leistungen der stationären Akut- und Übergangspflege sowie der notwendigen Leistungen für Unterkunft, Verpflegung und Betreuung. Ausgeschlossen sind die Pflegeleistungen in den Spitälern.
 
-<sup>2</sup> Die Aufsicht über die Einrichtungen sowie deren Bewilligung, Organisation und Qualitätssicherung richten sich nach der Verordnung über die Heimaufsicht[^4].
+<sup>2</sup> Die Aufsicht über die Einrichtungen sowie deren Bewilligung, Organisation und Qualitätssicherung richten sich nach der Heimaufsichtsverordnung (HAV)[^3].
 
 ###### § 15a \* Nicht universitäre Aus- und Weiterbildung
 
-<sup>1</sup> Ein Heim der Pflegeheimliste hat eine im Verhältnis zur Betriebsgrösse und zum kantonalen Bedarf angemessene Zahl von Fachleuten in den Berufen des Gesundheitswesens auszubilden.
+<sup>1</sup> Ein Heim der Pflegeheimliste hat eine im Verhältnis zur Betriebsgrösse und zum kantonalen Bedarf angemessene Zahl von Fachpersonen in den Berufen des Gesundheitswesens auszubilden. \*
 
-<sup>2</sup> Kommt ein Heim der Pflegeheimliste seinen Verpflichtungen nicht nach, kann eine Ersatzabgabe von maximal 150 % der durchschnittlichen Kosten von Aus- und Weiterbildungsstellen erhoben werden.
+<sup>2</sup> Kommt ein Heim der Pflegeheimliste seinen Verpflichtungen nicht nach, wird eine Ersatzabgabe von maximal 150 % der durchschnittlichen Kosten von Aus- und Weiterbildungsstellen erhoben. \*
 
-<sup>3</sup> Die Ersatzabgaben werden für die Förderung der Aus- und Weiterbildung von Fachleuten in den Berufen des Gesundheitswesens verwendet.
+<sup>3</sup> Die Ersatzabgaben werden für die Förderung der Aus- und Weiterbildung von Fachpersonen in den Berufen des Gesundheitswesens verwendet. \*
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
@@ -176,12 +186,12 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>1</sup> Die Kosten für die von einem Pflegeheim erbrachten Leistungen gliedern sich in:
 
-- 1. Kosten für Leistungen der Akut- und Übergangspflege;
-- 2. Kosten für Pflegeleistungen;
-- 3. Kosten für weitere Pflichtleistungen der Sozialversicherer wie ärztliche Behandlung, Arznei, Therapien, Therapie- und Pflegematerial;
-- 4. Kosten für Unterkunft und Verpflegung (Hotellerie);
-- 5. Kosten für Betreuung;
-- 6. Kosten für weitere Leistungen.
+- 1. Kosten für Leistungen der Akut- und Übergangspflege
+- 2. Kosten für Pflegeleistungen
+- 3. Kosten für weitere Pflichtleistungen der Sozialversicherer wie ärztliche Behandlung, Arznei, Therapien, Therapie- und Pflegematerial
+- 4. Kosten für Unterkunft und Verpflegung (Hotellerie)
+- 5. Kosten für Betreuung
+- 6. Kosten für weitere Leistungen
 
 <sup>2</sup> Das zuständige Departement regelt die einheitliche, transparente Rechnungslegung und Rechnungsstellung sowie die Datenerhebung und Datenveröffentlichung. Betriebsbezogene Daten dürfen in nicht anonymisierter Form veröffentlicht werden.
 
@@ -207,7 +217,7 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 ###### § 20 \* Eigenanteil der Leistungsbezügerinnen und -bezüger
 
-<sup>1</sup> Der Beitrag der Leistungsbezügerinnen und Leistungsbezüger an den Kosten der Pflegeleistungen entspricht dem höchsten Anteil gemäss Art. 25a Abs. 5 KVG[^5], höchstens aber den nach Abzug des Beitrages der Krankenversicherung verbleibenden Kosten.
+<sup>1</sup> Der Beitrag der Leistungsbezügerinnen und Leistungsbezüger an den Kosten der Pflegeleistungen entspricht dem höchsten Anteil gemäss Art. 25a Abs. 5 KVG, höchstens aber den nach Abzug des Beitrages der Krankenversicherung verbleibenden Kosten.
 
 ###### § 21 \* Kosten für Hotellerie, Betreuung und weitere Leistungen
 
@@ -223,15 +233,25 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>3</sup> Die ambulante Pflege sowie die Betreuung kann auch in Tagesheimen sowie in Tages- oder Nachtstrukturen von Pflegeheimen erbracht werden.
 
+###### § 22a \* Nicht universitäre Aus- und Weiterbildung
+
+<sup>1</sup> Eine Organisation der ambulanten Pflege (Spitex) mit Zulassung zur Obligatorischen Krankenpflegeversicherung (OKP) hat eine im Verhältnis zur Betriebsgrösse und zum kantonalen Bedarf angemessene Zahl von Fachpersonen in den Berufen des Gesundheitswesens auszubilden.
+
+<sup>2</sup> Kommt eine zugelassene Organisation der ambulanten Pflege ihren Verpflichtungen nicht nach, wird eine Ersatzabgabe von maximal 150 % der durchschnittlichen Kosten von Aus- und Weiterbildungsstellen erhoben.
+
+<sup>3</sup> Die Ersatzabgaben werden für die Förderung der Aus- und Weiterbildung von Fachpersonen in den Berufen des Gesundheitswesens verwendet.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
+
 ###### § 23 \* Kosten- und Leistungsausweis der ambulanten Leistungserbringer, Fakturierung
 
 <sup>1</sup> Die Kosten für ambulante Leistungen gliedern sich in:
 
-- 1. Kosten für Leistungen der Akut- und Übergangspflege;
-- 2. Kosten für Pflegeleistungen;
-- 3. Kosten für weitere Pflichtleistungen der Sozialversicherer wie ärztliche Behandlung, Arznei, Therapien, Therapie- und Pflegematerial;
-- 4. Kosten für Hilfe und Betreuung;
-- 5. Kosten für weitere Leistungen.
+- 1. Kosten für Leistungen der Akut- und Übergangspflege
+- 2. Kosten für Pflegeleistungen
+- 3. Kosten für weitere Pflichtleistungen der Sozialversicherer wie ärztliche Behandlung, Arznei, Therapien, Therapie- und Pflegematerial
+- 4. Kosten für Hilfe und Betreuung
+- 5. Kosten für weitere Leistungen
 
 <sup>2</sup> Das zuständige Departement regelt die einheitliche, transparente Rechnungslegung und Rechnungsstellung sowie die Datenerhebung und Datenveröffentlichung. Betriebsbezogene Daten dürfen in nicht anonymisierter Form veröffentlicht werden. Das Departement legt die anrechenbaren Kosten gemäss § 25 Abs. 3 und § 27 Abs. 2 fest.
 
@@ -243,7 +263,7 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 ###### § 25 \* Restfinanzierung der ambulanten Pflege
 
-<sup>1</sup> Die Wohngemeinde vereinbart mit den von ihr beauftragten Leistungserbringern separate Tarife für die Restfinanzierung gemäss Art. 25a Abs. 5 KVG[^6] der ambulanten Pflege einschliesslich der ambulanten Pflege in Tagesheimen sowie in Tages- oder Nachtstrukturen von Pflegeheimen. Für gemeinwirtschaftliche Leistungen sind separate Leistungsvereinbarungen zu treffen. Die daraus folgenden Kosten sind zu übernehmen.
+<sup>1</sup> Die Wohngemeinde vereinbart mit den von ihr beauftragten Leistungserbringern separate Tarife für die Restfinanzierung gemäss Art. 25a Abs. 5 KVG der ambulanten Pflege einschliesslich der ambulanten Pflege in Tagesheimen sowie in Tages- oder Nachtstrukturen von Pflegeheimen. Für gemeinwirtschaftliche Leistungen sind separate Leistungsvereinbarungen zu treffen. Die daraus folgenden Kosten sind zu übernehmen.
 
 <sup>2</sup> Der Beitrag der Wohngemeinde an Leistungserbringer ohne kommunalen Leistungsauftrag entspricht den effektiven Restkosten der Pflegeleistungen gemäss Art. 25a Abs. 5 KVG, höchstens jedoch den mit Leistungserbringern in ihrer Gemeinde vereinbarten Pflegetarifen.
 
@@ -269,6 +289,14 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>2</sup> Das zuständige Departement regelt in Absprache mit dem Verband Thurgauer Gemeinden die Einzelheiten sowie die Abrechnung und Abwicklung der leistungsbezogenen Beiträge gegenüber den Gemeinden.
 
+###### § 27b \* Finanzieller Ausgleich für ungleich anfallende Kosten
+
+<sup>1</sup> Fallen Leistungen der ambulanten Pflege für Kinder und Jugendliche bis zum Erreichen des 18. Altersjahres in erheblichem Masse in den Gemeinden ungleich an, kann der Verband Thurgauer Gemeinden mit spezialisierten Leistungserbringern Vereinbarungen abschliessen.
+
+<sup>2</sup> Die Leistungsvereinbarungen sind für alle Gemeinden verbindlich, sofern ihnen drei Viertel der Gemeinden zustimmen.
+
+<sup>3</sup> Die Aufteilung der Finanzierungsanteile aus den Leistungsvereinbarungen nach Abs. 1 unter den Gemeinden erfolgt aufgrund der Einwohnerzahl am 31. Dezember des Vorjahres.
+
 # 4. Spitalplanung und -finanzierung \*
 
 ## 4.1. Spitalplanung \*
@@ -285,7 +313,7 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 <sup>2</sup> Er überprüft die Spitalliste periodisch und passt sie bei Bedarf nach Anhörung der Betroffenen an.
 
-<sup>3</sup> Die Aufnahme eines Spitals auf die Spitalliste wird von der Erfüllung von Auflagen betreffend Qualität und Wirtschaftlichkeit im Sinne von Art. 39 Abs. 2<sup>ter</sup> KVG[^7] abhängig gemacht.
+<sup>3</sup> Die Aufnahme eines Spitals auf die Spitalliste wird von der Erfüllung von Auflagen betreffend Qualität und Wirtschaftlichkeit im Sinne von Art. 39 Abs. 2<sup>ter</sup> KVG abhängig gemacht.
 
 <sup>4</sup> Ein Spital kann auch für einzelne Leistungsgruppen oder einzelne Leistungen seines stationären Angebotes auf die Spitalliste aufgenommen werden.
 
@@ -299,7 +327,7 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 ###### § 31 \* Aufnahmepflicht
 
-<sup>1</sup> Das zuständige Departement prüft die Einhaltung der Aufnahmepflicht im Sinne von Art. 41a KVG. Vorbehalten bleiben die Bestimmungen betreffend Notfallbehandlungen bei Leistungsaufschub des Versicherers gemäss der Verordnung zum Gesetz über die Krankenversicherung[^8].
+<sup>1</sup> Das zuständige Departement prüft die Einhaltung der Aufnahmepflicht im Sinne von Art. 41a KVG. Vorbehalten bleiben die Bestimmungen betreffend Notfallbehandlungen bei Leistungsaufschub des Versicherers gemäss der Krankenversicherungsverordnung (TG KVV)[^4].
 
 <sup>2</sup> Der Regierungsrat kann für Leistungen der Listenspitäler an ausschliesslich grundversicherten Thurgauer Patientinnen und Patienten einen durchschnittlichen Mindestanteil pro Jahr festlegen.
 
@@ -317,7 +345,7 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 ###### § 34 \* Daten
 
-<sup>1</sup> Die Spitäler und Versicherer sind verpflichtet, den zuständigen kantonalen Stellen die Daten gemäss Art. 22a Abs. 1 KVG[^9] [^10]unentgeltlich zur Verfügung zu stellen.
+<sup>1</sup> Die Spitäler und Versicherer sind verpflichtet, den zuständigen kantonalen Stellen die Daten gemäss Art. 22a Abs. 1 KVG[^5] unentgeltlich zur Verfügung zu stellen.
 
 <sup>2</sup> Der Regierungsrat kann die Listenspitäler im Leistungsauftrag sowie die Versicherer zur unentgeltlichen Lieferung weiterer Daten verpflichten.
 
@@ -343,9 +371,13 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 ###### § 38 \* Nicht universitäre Aus- und Weiterbildung
 
-<sup>1</sup> Ein Listenspital hat eine im Verhältnis zur Betriebsgrösse und zum kantonalen Bedarf angemessene Zahl von Fachleuten in den Berufen des Gesundheitswesens auszubilden.
+<sup>1</sup> Ein Listenspital hat eine im Verhältnis zur Betriebsgrösse und zum kantonalen Bedarf angemessene Zahl von Fachpersonen in den Berufen des Gesundheitswesens auszubilden. \*
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+<sup>2</sup> Kommt ein Listenspital seinen Verpflichtungen nicht nach, wird eine Ersatzabgabe von maximal 150 % der durchschnittlichen Kosten von Aus- und Weiterbildungsstellen erhoben. \*
+
+<sup>3</sup> Die Ersatzabgaben werden für die Förderung der Aus- und Weiterbildung von Fachpersonen in den Berufen des Gesundheitswesens verwendet. \*
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten. \*
 
 ###### § 39 \* Weitere gemeinwirtschaftliche Leistungen
 
@@ -355,25 +387,11 @@ vom 25.10.1995 (Stand 01.01.2020)
 
 ###### § 40 \* Aufsicht
 
-<sup>1</sup> Die Listenspitäler gewähren den zuständigen kantonalen Stellen zur Überprüfung der finanziellen Abgeltungen des Kantons Einsicht in ihre Bücher nach Massgabe des KVG[^11].
+<sup>1</sup> Die Listenspitäler gewähren den zuständigen kantonalen Stellen zur Überprüfung der finanziellen Abgeltungen des Kantons Einsicht in ihre Bücher nach Massgabe des KVG.
 
-# 5. Übergangs- und Schlussbestimmungen \*
+# 5. … \*
 
-###### § 41 \* ...[^12]
-
-###### § 42 \* Übergangsbestimmung
-
-<sup>1</sup> Solange nicht alle Leistungserbringer über die zur Festlegung der anrechenbaren Kosten und der Normkostenbeiträge notwendigen Kostenrechnungen verfügen, längstens aber bis zur Festlegung für das Jahr 2013, kann das zuständige Departement auf nachvollziehbare Kostenrechnungsdaten einer eingeschränkten Zahl von Pflegeheimen und ambulanten Leistungserbringern abstellen.
-
-###### § 43 \* Aufhebung bisherigen Rechtes
-
-<sup>1</sup> § 30 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz)[^13] vom 5. Juni 1985 wird mit der Festlegung des Anteils der öffentlichen Hand an den Leistungen der Spitäler durch den Regierungsrat gemäss § 1a aufgehoben.
-
-<sup>2</sup> Das Gesetz über den Verbund der kantonalen Krankenanstalten vom 10. Februar 1999 wird aufgehoben.
-
-###### § 44 \* Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^14].
+###### § 41–44 \* …
 
 44/1995 6/1996
 
@@ -382,12 +400,14 @@ vom 25.10.1995 (Stand 01.01.2020)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.10.1995 | 01.01.1996 | Erstfassung | 44/1995 6/1996 |
+| Erlasstitel | 16.08.2023 | 01.01.2024 | geändert | 34/2023 |
 | § 1 | 15.09.2010 | 01.01.2011 | geändert | 38/2010 |
 | § 1 Abs. 2 | 29.06.2011 | 01.01.2012 | geändert | 27/2011 |
 | § 1a | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | Titel 2. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | § 2a | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
 | Titel 2.1. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
+| § 3a | 16.08.2023 | 01.01.2024 | eingefügt | 34/2023 |
 | Titel 2.2. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | § 4 Abs. 5 | 05.12.2018 | 01.04.2019 | geändert | 50/2018 |
 | § 5 Abs. 1 | 30.06.2004 | 01.01.2005 | geändert | 26/2004 |
@@ -419,10 +439,15 @@ vom 25.10.1995 (Stand 01.01.2020)
 | § 11 Abs. 2 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
 | § 12 | 17.12.1997 | 01.01.1998 | Titel geändert | 51/1997 |
 | Titel 2.3. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
+| Titel 2.3. | 16.08.2023 | 01.01.2024 | aufgehoben | 34/2023 |
+| § 14 | 16.08.2023 | 01.01.2024 | aufgehoben | 34/2023 |
 | Titel 3. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | Titel 3.1. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | § 15 | 15.09.2010 | 01.01.2011 | geändert | 38/2010 |
 | § 15a | 05.12.2018 | 01.01.2020 | eingefügt | 50/2018 |
+| § 15a Abs. 1 | 16.08.2023 | 01.01.2024 | geändert | 34/2023 |
+| § 15a Abs. 2 | 16.08.2023 | 01.01.2024 | geändert | 34/2023 |
+| § 15a Abs. 3 | 16.08.2023 | 01.01.2024 | geändert | 34/2023 |
 | § 16 | 15.09.2010 | 01.01.2011 | geändert | 38/2010 |
 | § 17 | 15.09.2010 | 01.01.2011 | geändert | 38/2010 |
 | § 18 | 15.09.2010 | 01.01.2011 | geändert | 38/2010 |
@@ -432,6 +457,7 @@ vom 25.10.1995 (Stand 01.01.2020)
 | § 21 | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | Titel 3.2. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | § 22 | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
+| § 22a | 16.08.2023 | 01.01.2024 | eingefügt | 34/2023 |
 | § 23 | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | § 24 | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | § 25 | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
@@ -440,6 +466,7 @@ vom 25.10.1995 (Stand 01.01.2020)
 | § 27 Abs. 3 | 05.12.2018 | 01.01.2020 | geändert | 50/2018 |
 | § 27 Abs. 4 | 05.12.2018 | 01.01.2020 | eingefügt | 50/2018 |
 | § 27a | 05.12.2018 | 01.01.2020 | eingefügt | 50/2018 |
+| § 27b | 16.08.2023 | 01.01.2024 | eingefügt | 34/2023 |
 | Titel 4. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | Titel 4. | 29.06.2011 | 01.01.2012 | geändert | 27/2011 |
 | Titel 4.1. | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
@@ -458,25 +485,25 @@ vom 25.10.1995 (Stand 01.01.2020)
 | § 36 | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
 | § 37 | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
 | § 38 | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
+| § 38 Abs. 1 | 16.08.2023 | 01.01.2024 | geändert | 34/2023 |
+| § 38 Abs. 2 | 16.08.2023 | 01.01.2024 | geändert | 34/2023 |
+| § 38 Abs. 3 | 16.08.2023 | 01.01.2024 | eingefügt | 34/2023 |
+| § 38 Abs. 4 | 16.08.2023 | 01.01.2024 | eingefügt | 34/2023 |
 | § 39 | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
 | § 40 | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
 | Titel 5. | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
+| Titel 5. | 16.08.2023 | 01.01.2024 | aufgehoben | 34/2023 |
 | § 41 | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
+| § 41 | 16.08.2023 | 01.01.2024 | aufgehoben | 34/2023 |
 | § 42 | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
+| § 42 | 16.08.2023 | 01.01.2024 | aufgehoben | 34/2023 |
 | § 43 | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
+| § 43 | 16.08.2023 | 01.01.2024 | aufgehoben | 34/2023 |
 | § 44 | 29.06.2011 | 01.01.2012 | eingefügt | 27/2011 |
+| § 44 | 16.08.2023 | 01.01.2024 | aufgehoben | 34/2023 |
 
 [^1]: SR 832.10
-[^2]: SR 832.10
-[^3]: SR 831.30
-[^4]: RB 850.71
-[^5]: SR 832.10
-[^6]: SR 832.10
-[^7]: SR 832.10
-[^8]: RB 832.10
-[^9]: SR 832.10
-[^10]: aufgehoben; jetzt Art. 59a KVG.
-[^11]: SR 832.10
-[^12]: Änderung bisherigen Rechtes, vgl. ABl. 27/2011 S. 1557.
-[^13]: RB 810.1
-[^14]: In Kraft gesetzt auf den 1. Januar 1996.
+[^2]: SR 831.30
+[^3]: RB 850.71
+[^4]: RB 832.10
+[^5]: Heute: Art. 59a KVG
