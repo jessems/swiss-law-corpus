@@ -3,1422 +3,431 @@ jurisdiction: "BE"
 number: "152.221.121.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225126/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253750/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Direktionsverordnung über die Delegation von Befugnissen der Gesundheits-, Sozial- und Integrationsdirektion \* (DelDV GSI)
 
-152.221.121.2
-
-Direktionsverordnung
-über die Delegation von Befugnissen der Gesundheits-, Sozial- und
-Integrationsdirektion * (DelDV GSI)
-vom 17.01.2001 (Stand 01.01.2023)
+vom 17.01.2001 (Stand 01.01.2024)
 
 Die Gesundheits-, Sozial- und Integrationsdirektion des Kantons Bern,
-gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation
-des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG 1)), Artikel
-5 Absatz 2 der Verordnung vom 29. November 2000 über die Organisation und
-die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI, OrV GSI2)), Artikel 19 Absatz 2 des Personalgesetzes vom
-16. September 2004 (PG3)), Artikel 2 Absatz 2, 8 Absatz 2, 12 Absatz 1, 84f
-Absatz 1, 99 Absatz 1, 113 Absatz 1, 132, 156, 157 Absatz 1, 175 Absatz 2
-Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV 4)), sowie Artikel
-153 Absatz 1 der Verordnung vom 3. Dezember 2003 über die Steuerung von
-Finanzen und Leistungen (FLV5)), *
+
+gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)[^1], Artikel 5 Absatz 2 der Verordnung vom 30. Juni 2021 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)[^2], Artikel 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG)[^3], Artikel 2 Absatz 2, 8 Absatz 2, 12 Absatz 1, 84f Absatz 1, 99 Absatz 1, 113 Absatz 1, 156, 157 Absatz 1, 175 Absatz 2 Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV)[^4], sowie Artikel 37 Absatz 1 der Finanzhaushaltsverordnung vom 16. November 2022 (FHaV)[^5], \*
+
 beschliesst:
 
-1 Geltungsbereich
-Art. 1
-1
-Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Gesundheits-, Sozial- und Integrationsdirektion an die ihr unterstellten Organisationseinheiten gemäss Artikel 2 und 3 OrV GSI. *
-1a
+# 1 Geltungsbereich
 
-Im Weiteren regelt sie die Delegation von Unterschriftenberechtigungen des
-Generalsekretariats und der Ämter im Verwaltungsverfahren an die ihnen unterstellten Organisationseinheiten. *
-Vorbehalten bleiben Kompetenzregelungen aufgrund übergeordneten Rechts
-sowie in Spezialerlassen vorgesehene Mitwirkungs- und Zustimmungsrechte
-anderer Direktionen.
-2
+###### Art. 1
 
-BSG 152.01
-BSG 152.221.121
-3)
-BSG 153.01
-4)
-BSG 153.011.1
-5)
-BSG 621.1
-* Änderungstabellen am Schluss des Erlasses
-01-14
-1)
-2)
+<sup>1</sup> Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Gesundheits-, Sozial- und Integrationsdirektion an die ihr unterstellten Organisationseinheiten gemäss Artikel 2 und 3 OrV GSI. \*
 
-152.221.121.2
+<sup>1a</sup> Im Weiteren regelt sie die Delegation von Unterschriftenberechtigungen des Generalsekretariats und der Ämter im Verwaltungsverfahren an die ihnen unterstellten Organisationseinheiten. \*
 
-2
+<sup>2</sup> Vorbehalten bleiben Kompetenzregelungen aufgrund übergeordneten Rechts sowie in Spezialerlassen vorgesehene Mitwirkungs- und Zustimmungsrechte anderer Direktionen.
 
-2 Befugnisse im Personalbereich
-2.1 … *
-Art. 2
+# 2 Befugnisse im Personalbereich
 
-Begründung und Beendigung von Anstellungsverhältnissen
-1. Regierungsrat *
-1
-Der Regierungsrat ist zuständig für die Begründung und Beendigung des Anstellungsverhältnisses der Inhaberinnen und Inhaber der Direktionskaderstellen
-gemäss Artikel 13 OrV GSI1) *
-Art. 3
+## 2.1 … \*
 
-2. Gesundheits-, Sozial- und Integrationsdirektorin, Gesundheits-,
-Sozial- und Integrationsdirektor *
-1
-Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-,
-Sozial- und Integrationsdirektor ist zuständig für die Begründung und die Beendigung der übrigen Anstellungsverhältnisse der Mitarbeiterinnen und Mitarbeiter, soweit diese Kompetenzen nicht in dieser Direktionsverordnung delegiert
-sind. *
-Art. 4
-Organisationseinheiten *
-1
-Die Begründung und Beendigung der unbefristeten Anstellungsverhältnisse
-von Mitarbeiterinnen und Mitarbeitern, deren Funktionen bis und mit Gehaltsklasse 23 eingereiht sind, erfolgt im Generalsekretariat durch die Generalsekretärin oder den Generalsekretär, in den Ämtern durch die Amtsvorsteherin
-oder den Amtsvorsteher und in der gleichgestellten Organisationseinheit durch
-die Amtsvorsteherin oder den Amtsvorsteher des Amts, dem sie administrativ
-angegliedert ist. *
-2
+###### Art. 2 Begründung und Beendigung von Anstellungsverhältnissen 1. Regierungsrat \*
 
-Die Begründung und Beendigung befristeter Anstellungsverhältnisse von Mitarbeiterinnen und Mitarbeitern erfolgt im Generalsekretariat durch die Generalsekretärin oder den Generalsekretär, in den Ämtern durch die Amtsvorsteherin
-oder den Amtsvorsteher und in der gleichgestellten Organisationseinheit durch
-die Amtsvorsteherin oder den Amtsvorsteher des Amts, dem sie administrativ
-angegliedert ist. *
-3
+<sup>1</sup> Der Regierungsrat ist zuständig für die Begründung und Beendigung des Anstellungsverhältnisses der Inhaberinnen und Inhaber der Direktionskaderstellen gemäss Artikel 13 OrV GSI[^6] \*
 
-…*
+###### Art. 3 2. Gesundheits-, Sozial- und Integrationsdirektorin, Gesundheits-, Sozial- und Integrationsdirektor \*
 
-Art. 5 *
+<sup>1</sup> Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-, Sozial- und Integrationsdirektor ist zuständig für die Begründung und die Beendigung der übrigen Anstellungsverhältnisse der Mitarbeiterinnen und Mitarbeiter, soweit diese Kompetenzen nicht in dieser Direktionsverordnung delegiert sind. \*
 
-1)
+###### Art. 4 Organisationseinheiten \*
 
-…
+<sup>1</sup> Die Begründung und Beendigung der unbefristeten Anstellungsverhältnisse von Mitarbeiterinnen und Mitarbeitern, deren Funktionen bis und mit Gehaltsklasse 23 eingereiht sind, erfolgt im Generalsekretariat durch die Generalsekretärin oder den Generalsekretär, in den Ämtern durch die Amtsvorsteherin oder den Amtsvorsteher und in der gleichgestellten Organisationseinheit durch die Amtsvorsteherin oder den Amtsvorsteher des Amts, dem sie administrativ angegliedert ist. \*
 
-BSG 152.221.121
+<sup>2</sup> Die Begründung und Beendigung befristeter Anstellungsverhältnisse von Mitarbeiterinnen und Mitarbeitern erfolgt im Generalsekretariat durch die Generalsekretärin oder den Generalsekretär, in den Ämtern durch die Amtsvorsteherin oder den Amtsvorsteher und in der gleichgestellten Organisationseinheit durch die Amtsvorsteherin oder den Amtsvorsteher des Amts, dem sie administrativ angegliedert ist. \*
 
-3
+<sup>3</sup> … \*
 
-152.221.121.2
+###### Art. 5 \*…
 
-Art. 6 *
-Mitwirkung der Abteilung Personal und Organisation *
-1
-Die Abteilung Personal und Organisation des Generalsekretariats holt bei der
-Begründung des Anstellungsverhältnisses die Zustimmung des Personalamts
-ein, wenn von den in Anhang II zur Personalverordnung festgelegten Werten
-für das Anfangsgehalt abgewichen wird. *
+###### Art. 6 \* Mitwirkung der Abteilung Personal und Organisation \*
 
-2.2 … *
-Art. 7 *
-Führung des Stellenplans
-1
-Die Führung des Stellenplans und die Freigabe von Stellenmutationen zuhanden der Finanzdirektion obliegen der Abteilung Personal und Organisation des
-Generalsekretariats. *
-Art. 8 *
-Personalrechtliche Bewilligungen
-1
-Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen
-wird für das Personal des Generalsekretariats an die Generalsekretärin oder
-den Generalsekretär, für das Personal der Ämter an die Amtsvorsteherinnen
-und Amtsvorsteher sowie für das Personal der gleichgestellten Organisationseinheit an die Amtsvorsteherin oder den Amtsvorsteher des Amts, dem sie
-administrativ angegliedert ist, delegiert: *
-a
+<sup>1</sup> Die Abteilung Personal und Organisation des Generalsekretariats holt bei der Begründung des Anstellungsverhältnisses die Zustimmung des Personalamts ein, wenn von den in Anhang II zur Personalverordnung festgelegten Werten für das Anfangsgehalt abgewichen wird. \*
 
-die Bewilligung der Arbeitsleistung ausserhalb des Arbeitsortes (Art. 8
-Abs. 2 PV),
-b* …
-c
-die Bewilligung der Umwandlung der Treueprämie in Entgelt (Art. 99 Abs.
-1 PV),
-d
-die Bewilligung der dienstlichen Benützung von Motorfahrzeugen (Art. 113
-Abs. 1 PV),
-e * die Anordnung von Pikettdienst (Art. 84f Abs. 1 PV),
-f* …
-g
-die Bewilligung von bezahltem Kurzurlaub (Art. 156 PV),
-h * die Bewilligung von unbezahltem Urlaub bis zu einem Monat (Art. 157
-Abs. 1 PV),
-i * die Bewilligung von Urlaub für den Besuch externer Weiterbildungsveranstaltungen bis zu zehn Arbeitstagen pro Anlass (Art. 175 Abs. 2 Bst. a
-PV).
+## 2.2 … \*
 
-152.221.121.2
+###### Art. 7 \* Führung des Stellenplans
 
-4
+<sup>1</sup> Die Führung des Stellenplans und die Freigabe von Stellenmutationen zuhanden der Finanzdirektion obliegen der Abteilung Personal und Organisation des Generalsekretariats. \*
 
-Für die Bewilligung von Urlaub für den Besuch externer Weiterbildungsveranstaltungen bei mehr als zehn Arbeitstagen pro Anlass (Art. 175 Abs. 2 Bst. b
-PV) ist die Generalsekretärin oder der Generalsekretär zuständig. *
-2
+###### Art. 8 \* Personalrechtliche Bewilligungen
 
-3 Ausgabenbefugnisse
-Art. 9 *
+<sup>1</sup> Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen wird für das Personal des Generalsekretariats an die Generalsekretärin oder den Generalsekretär, für das Personal der Ämter an die Amtsvorsteherinnen und Amtsvorsteher sowie für das Personal der gleichgestellten Organisationseinheit an die Amtsvorsteherin oder den Amtsvorsteher des Amts, dem sie administrativ angegliedert ist, delegiert: \*
 
-Gesundheits-, Sozial- und Integrationsdirektorin, Gesundheits-,
-Sozial- und Integrationsdirektor *
-1
-Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-,
-Sozial- und Integrationsdirektor bewilligt alle Ausgaben, für deren Bewilligung
-die Direktion gemäss Artikel 152 Absatz 1 FLV 1) oder gemäss spezialgesetzlicher Regelung zuständig ist, soweit die Ausgabenbefugnis nicht gemäss Artikel
-10 delegiert worden ist. *
-Art. 10 *
-Generalsekretariat, Ämter
-1
-Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher bewilligen, unter Vorbehalt von Absatz 5, in ihrem Zuständigkeitsbereich Verpflichtungskredite als *
-a * neue einmalige Ausgaben bis 200'000 Franken,
-b * neue wiederkehrende Ausgaben bis 50'000 Franken,
-c * gebundene einmalige Ausgaben bis 500'000 Franken,
-d * gebundene wiederkehrende Ausgaben bis 100'000 Franken.
-2
-Sie können ihre Ausgabenbefugnisse im Organisationsreglement ihrer Organisationseinheit ganz oder teilweise an ihre Stellvertreterinnen und Stellvertreter sowie an die Leiterinnen und Leiter der ihnen unterstellten Abteilungen und
-Dienste delegieren. *
-Unter Vorbehalt von Absatz 4 sind die Amtsvorsteherinnen und Amtsvorsteher in ihrem Zuständigkeitsbereich zuständig für die konkrete Verwendung der
-Rahmenkredite gemäss Artikel 129 Absatz 1 und 2 des Gesetzes vom 9. März
-2021 über die sozialen Leistungsangebote (SLG)2). *
-3
+- a die Bewilligung der Arbeitsleistung ausserhalb des Arbeitsortes (Art. 8 Abs. 2 PV),
+- b \*…
+- c die Bewilligung der Umwandlung der Treueprämie in Entgelt (Art. 99 Abs. 1 PV),
+- d die Bewilligung der dienstlichen Benützung von Motorfahrzeugen (Art. 113 Abs. 1 PV),
+- e \* die Anordnung von Pikettdienst (Art. 84f Abs. 1 PV),
+- f \*…
+- g die Bewilligung von bezahltem Kurzurlaub (Art. 156 PV),
+- h \* die Bewilligung von unbezahltem Urlaub bis zu einem Monat (Art. 157 Abs. 1 PV),
+- i \* die Bewilligung von Urlaub für den Besuch externer Weiterbildungsveranstaltungen bis zu zehn Arbeitstagen pro Anlass (Art. 175 Abs. 2 Bst. a PV).
 
-3a
+<sup>2</sup> Für die Bewilligung von Urlaub für den Besuch externer Weiterbildungsveranstaltungen bei mehr als zehn Arbeitstagen pro Anlass (Art. 175 Abs. 2 Bst. b PV) ist die Generalsekretärin oder der Generalsekretär zuständig. \*
 
-Sie bewilligen in ihrem Zuständigkeitsbereich alle Verpflichtungskredite für
-Betriebsbeiträge an Trägerschaften von Leistungsangeboten für erwachsene
-Menschen mit Behinderung, soweit ihnen die Kompetenz zum Abschluss von
-Leistungsverträgen oder Leistungsaufträgen mit diesen Trägerschaften übertragen worden ist. Die Bewilligung erfolgt unter Vorbehalt von Absatz 4. *
-1)
-2)
+# 3 Ausgabenbefugnisse
 
-BSG 621.1
-BSG 860.2
+###### Art. 9 \* Gesundheits-, Sozial- und Integrationsdirektorin, Gesundheits-, Sozial- und Integrationsdirektor \*
 
-5
+<sup>1</sup> Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-, Sozial- und Integrationsdirektor bewilligt alle Ausgaben, für deren Bewilligung die Direktion gemäss Artikel 36 Absatz 1 FHaV oder gemäss spezialgesetzlicher Regelung zuständig ist, soweit die Ausgabenbefugnis nicht gemäss Artikel 10 delegiert worden ist. \*
 
-152.221.121.2
+###### Art. 10 \* Generalsekretariat, Ämter
 
-Sie unterbreiten der Gesundheits-, Sozial- und Integrationsdirektorin oder
-dem Gesundheits-, Sozial- und Integrationsdirektor periodisch eine Liste mit
-den vorgesehenen konkreten Verwendungen der Rahmenkredite gemäss Artikel 129 Absatz 1 und 2 SLG sowie eine Liste mit den vorgesehenen Verpflichtungskrediten gemäss Absatz 3a. Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-, Sozial- und Integrationsdirektor kann einzelne
-Verwendungen oder einzelne Verpflichtungskredite innerhalb der mit den
-Amtsvorsteherinnen und Amtsvorstehern vereinbarten Frist ablehnen. *
-4
+<sup>1</sup> Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher bewilligen, unter Vorbehalt von Absatz 5, in ihrem Zuständigkeitsbereich Verpflichtungskredite als \*
 
-5
+- a \* neue einmalige Ausgaben bis 200'000 Franken,
+- b \* neue wiederkehrende Ausgaben bis 50'000 Franken,
+- c \* gebundene einmalige Ausgaben bis 500'000 Franken,
+- d \* gebundene wiederkehrende Ausgaben bis 100'000 Franken.
 
-Die Amtsvorsteherinnen und Amtsvorsteher bewilligen in ihrem Zuständigkeitsbereich die Ausgaben gemäss Artikel 130 Absatz 1 SLG. *
-Art. 11–13 *
+<sup>2</sup> Sie können ihre Ausgabenbefugnisse im Organisationsreglement ihrer Organisationseinheit ganz oder teilweise an ihre Stellvertreterinnen und Stellvertreter, an die Leiterinnen und Leiter der ihnen unterstellten Abteilungen, Dienste und Fachbereiche sowie an bestimmte Personen mit Sonderfunktion delegieren. \*
 
-…*
+<sup>3</sup> Unter Vorbehalt von Absatz 4 sind die Amtsvorsteherinnen und Amtsvorsteher in ihrem Zuständigkeitsbereich zuständig für die konkrete Verwendung der Rahmenkredite gemäss Artikel 129 Absatz 1 und 2 des Gesetzes vom 9. März 2021 über die sozialen Leistungsangebote (SLG)[^7]. \*
 
-4 Unterschriftenberechtigung *
-Art. 14
-Unterschriftenberechtigung im Personal- und Ausgabenbereich *
-1
-Die Unterschriftenberechtigung richtet sich nach den Befugnissen im Personalbereich und den Ausgabenbefugnissen. *
-2
+<sup>3a</sup> Sie bewilligen in ihrem Zuständigkeitsbereich alle Verpflichtungskredite für Betriebsbeiträge an Trägerschaften von Leistungsangeboten für erwachsene Menschen mit Behinderung, soweit ihnen die Kompetenz zum Abschluss von Leistungsverträgen oder Leistungsaufträgen mit diesen Trägerschaften übertragen worden ist. Die Bewilligung erfolgt unter Vorbehalt von Absatz 4. \*
 
-Im Verhinderungsfall kommt die Unterschriftsberechtigung den Stellvertreterinnen und Stellvertretern zu. *
-Art. 14a *
+<sup>4</sup> Die Amtsvorsteherinnen und Amtsvorsteher unterbreiten der Gesundheits-, Sozial- und Integrationsdirektorin oder dem Gesundheits-, Sozial- und Integrationsdirektor periodisch eine Liste mit den vorgesehenen konkreten Verwendungen der Rahmenkredite gemäss Artikel 129 Absatz 1 und 2 SLG sowie eine Liste mit den vorgesehenen Verpflichtungskrediten gemäss Absatz 3a. Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-, Sozial- und Integrationsdirektor kann einzelne Verwendungen oder einzelne Verpflichtungskredite innerhalb der mit den Amtsvorsteherinnen und Amtsvorstehern vereinbarten Frist ablehnen. \*
 
-Unterschriftenberechtigung im Verwaltungsverfahren
-1 Generalsekretariat
-1
-Im Bereich Verwaltungsjustiz und in Staatshaftungssachen wird die Unterschriftenberechtigung für Vernehmlassungen, Abschreibungsverfügungen und
-selbstständig anfechtbare Zwischenverfügungen und -entscheide sowie für
-Entscheide betreffend unentgeltliche Rechtspflege, soweit nicht im Hauptentscheid darüber befunden wird, an die Leiterin oder den Leiter der Rechtsabteilung sowie deren Stellvertreterin oder Stellvertreter delegiert.
-Für die übrigen prozessleitenden Verfügungen sind die juristischen Mitarbeiterinnen und Mitarbeiter unterschriftsberechtigt.
-2
+<sup>5</sup> Die Amtsvorsteherinnen und Amtsvorsteher bewilligen in ihrem Zuständigkeitsbereich die Ausgaben gemäss Artikel 130 Absatz 1 SLG. \*
 
-Art. 14b * 2 Gesundheitsamt
-1
-Sofern in der Spezialgesetzgebung das Gesundheitsamt als zuständiges Amt
-bezeichnet wird, ist die Vorsteherin oder der Vorsteher des Amts unterschriftenberechtigt, im Verhinderungsfall deren Stellvertreterin oder Stellvertreter.
+###### Art. 11–13 \*… \*
 
-152.221.121.2
+# 4 Unterschriftenberechtigung \*
 
-6
+###### Art. 14 Unterschriftenberechtigung im Personal- und Ausgabenbereich \*
 
-Diese Unterschriftenberechtigung kann in den nachfolgenden Bereichen an
-die betroffenen unterstellten Organisationseinheiten delegiert werden:
-2
+<sup>1</sup> Die Unterschriftenberechtigung richtet sich nach den Befugnissen im Personalbereich und den Ausgabenbefugnissen. \*
 
-a
+<sup>2</sup> Im Verhinderungsfall kommt die Unterschriftenberechtigung den Stellvertreterinnen und Stellvertretern zu. \*
 
-Erteilung und Entzug von Berufsausübungsbewilligungen und Betriebsbewilligungen im Rahmen der Gesundheitsgesetzgebung,
-b
-Anordnung aufsichtsrechtlicher Massnahmen im Rahmen der Aufsicht
-über die Gesundheitsberufe und Betriebe.
-3
-Das Amt regelt die Delegation der Unterschriftsberechtigung in seinem Organisations- und Geschäftsreglement.
-Art. 14c * 3 Amt für Integration und Soziales
-1
-Sofern in der Spezialgesetzgebung das Amt für Integration und Soziales als
-zuständiges Amt bezeichnet wird, ist die Vorsteherin oder der Vorsteher des
-Amts unterschriftenberechtigt, im Verhinderungsfall deren Stellvertreterin oder
-Stellvertreter.
-Diese Unterschriftenberechtigung kann im Bereich der Erteilung und des Entzugs von Bewilligungen für Kindertagesstätten sowie der Anordnung von Massnahmen gegen Inhaberinnen und Inhaber einer Bewilligung an die betroffenen
-unterstellten Organisationseinheiten delegiert werden.
-2
+###### Art. 14a \* Unterschriftenberechtigung im Verwaltungsverfahren 1 Generalsekretariat
 
-3
+<sup>1</sup> Im Bereich Verwaltungsjustiz und in Staatshaftungssachen wird die Unterschriftenberechtigung für Vernehmlassungen, Abschreibungsverfügungen und selbstständig anfechtbare Zwischenverfügungen und -entscheide sowie für Entscheide betreffend unentgeltliche Rechtspflege, soweit nicht im Hauptentscheid darüber befunden wird, an die Leiterin oder den Leiter der Rechtsabteilung sowie deren Stellvertreterin oder Stellvertreter delegiert. \*
 
-Das Amt regelt die Delegation der Unterschriftsberechtigung in seinem Organisations- und Geschäftsreglement.
+<sup>2</sup> Für die übrigen prozessleitenden Verfügungen sind die juristischen Mitarbeiterinnen und Mitarbeiter unterschriftsberechtigt. \*
 
-5 Übergangs- und Schlussbestimmungen
-Art. 15
-Übergangsbestimmung
-1
-Diese Verordnung gilt für alle im Zeitpunkt des Inkrafttretens bestehenden Anstellungsverhältnisse und hängigen Anstellungsverfahren.
-Art. 16
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Februar 2001 in Kraft.
-Sie ist in Anwendung von Artikel 7 und 8 des Publikationsgesetzes vom 18.
-Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
-2
+###### Art. 14b \* 2 Gesundheitsamt
 
-T-1 Übergangsbestimmung der Änderung vom 02.07.2021 *
-Art. T1-1 *
-1
-Artikel 14c Absatz 2 ist erst ab 1. Januar 2022 anwendbar.
-1)
+<sup>1</sup> Sofern in der Spezialgesetzgebung das Gesundheitsamt als zuständiges Amt bezeichnet wird, ist die Vorsteherin oder der Vorsteher des Amts unterschriftsberechtigt, im Verhinderungsfall deren Stellvertreterin oder Stellvertreter. \*
 
-BSG 103.1
+<sup>2</sup> Diese Unterschriftenberechtigung kann an die betroffenen unterstellten Organisationseinheiten delegiert werden, insbesondere in den nachfolgenden Bereichen: \*
 
-7
-Bern, 17. Januar 2001
+- a Erteilung und Entzug von Berufsausübungsbewilligungen und Betriebsbewilligungen im Rahmen der Gesundheitsgesetzgebung,
+- b Anordnung aufsichtsrechtlicher Massnahmen im Rahmen der Aufsicht über die Gesundheitsberufe und Betriebe.
 
-152.221.121.2
-Der Gesundheits- und Fürsorgedirektor:
-Bhend
+<sup>3</sup> Das Amt regelt die Delegation der Unterschriftenberechtigung in seinem Organisations- und Geschäftsreglement. \*
 
-152.221.121.2
+###### Art. 14c \* 3 Amt für Integration und Soziales
 
-8
+<sup>1</sup> Sofern in der Spezialgesetzgebung das Amt für Integration und Soziales als zuständiges Amt bezeichnet wird, ist die Vorsteherin oder der Vorsteher des Amts unterschriftsberechtigt, im Verhinderungsfall deren Stellvertreterin oder Stellvertreter. \*
+
+<sup>2</sup> Diese Unterschriftenberechtigung kann an die unterstellten Organisationseinheiten delegiert werden, insbesondere im Bereich der Erteilung und des Entzugs von Bewilligungen für Kindertagesstätten sowie der Anordnung von Massnahmen gegen Inhaberinnen und Inhaber einer Bewilligung. \*
+
+<sup>3</sup> Das Amt regelt die Delegation der Unterschriftenberechtigung in seinem Organisations- und Geschäftsreglement. \*
+
+# 5 Übergangs- und Schlussbestimmungen
+
+###### Art. 15 Übergangsbestimmung
+
+<sup>1</sup> Diese Verordnung gilt für alle im Zeitpunkt des Inkrafttretens bestehenden Anstellungsverhältnisse und hängigen Anstellungsverfahren.
+
+###### Art. 16 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Februar 2001 in Kraft.
+
+<sup>2</sup> Sie ist in Anwendung von Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG)[^8] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+# T-1 Übergangsbestimmung der Änderung vom 02.07.2021 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Artikel 14c Absatz 2 ist erst ab 1. Januar 2022 anwendbar.
+
+Bern, 17. Januar 2001 Der Gesundheits- und Fürsorgedirektor: Bhend
 
 Änderungstabelle - nach Beschluss
-Beschluss
-17.01.2001
-23.06.2003
-23.06.2003
-23.06.2003
-14.02.2005
-14.02.2005
-14.02.2005
-14.02.2005
-14.02.2005
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-03.05.2006
-08.02.2008
-08.02.2008
-18.09.2015
-18.09.2015
-18.09.2015
-18.09.2015
-18.09.2015
-18.09.2015
-18.09.2015
-18.09.2015
-18.09.2015
-18.09.2015
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
 
-Inkrafttreten
-01.02.2001
-01.09.2003
-01.09.2003
-01.09.2003
-01.01.2005
-01.02.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.03.2001
-01.03.2001
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Element
-Erlass
-Art. 6 Abs. 1
-Art. 7 Abs. 1, c
-Art. 8
-Art. 6
-Art. 6
-Art. 9 Abs. 1
-Art. 12
-Art. 13
-Ingress
-Titel 2.1
-Art. 2
-Art. 3
-Art. 4
-Art. 4 Abs. 2
-Art. 5
-Art. 6
-Titel 2.2
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 10 Abs. 1
-Art. 10 Abs. 3
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 5 Abs. 1, a
-Art. 7 Abs. 1, b
-Art. 7 Abs. 1, c
-Art. 10 Abs. 1
-Art. 10 Abs. 1, a
-Art. 11 Abs. 1
-Art. 11 Abs. 1, a
-Art. 5 Abs. 1
-Art. 5 Abs. 1, a
-Art. 5 Abs. 1, b
-Art. 7 Abs. 1
-Art. 7 Abs. 1, b
-Art. 7 Abs. 1, c
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-geändert
-aufgehoben
-Titel geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-01-14
-03-67
-03-67
-03-67
-05-19
-05-19
-05-19
-05-19
-05-19
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-06-60
-08-21
-08-21
-15-80
-15-80
-15-80
-15-80
-15-80
-15-80
-15-80
-15-80
-15-80
-15-80
-16-072
-16-072
-16-072
-16-072
-16-072
-16-072
-
-9
-Beschluss
-26.10.2016
-17.09.2018
-17.09.2018
-17.09.2018
-17.09.2018
-26.11.2019
-26.11.2019
-26.11.2019
-26.11.2019
-26.11.2019
-26.11.2019
-26.11.2019
-26.11.2019
-26.11.2019
-26.11.2019
-26.11.2019
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-
-152.221.121.2
-Inkrafttreten
-01.01.2017
-01.11.2018
-01.11.2018
-01.11.2018
-01.11.2018
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
-Element
-Art. 11 Abs. 1
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 10 Abs. 4
-Erlasstitel
-Ingress
-Art. 1 Abs. 1
-Art. 2 Abs. 1
-Art. 3
-Art. 3 Abs. 1
-Art. 8 Abs. 1, b
-Art. 8 Abs. 1, e
-Art. 9
-Art. 9 Abs. 1
-Art. 10 Abs. 4
-Art. 1 Abs. 1a
-Art. 2 Abs. 1
-Art. 7 Abs. 1, c
-Art. 8 Abs. 1
-Titel 4
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 14a
-Art. 14b
-Art. 14c
-Titel T-1
-Art. T1-1
-Erlasstitel
-Art. 1 Abs. 1
-Art. 3
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 5
-Art. 6
-Art. 6 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 1, a
-Art. 7 Abs. 1, c
-Art. 8 Abs. 1
-Art. 8 Abs. 1, f
-Art. 8 Abs. 1, h
-Art. 8 Abs. 1, i
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-
-BAG-Fundstelle
-16-072
-18-069
-18-069
-18-069
-18-069
-19-083
-19-083
-19-083
-19-083
-19-083
-19-083
-19-083
-19-083
-19-083
-19-083
-19-083
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-
-152.221.121.2
-Beschluss
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-16.01.2023
-16.01.2023
-
-10
-Inkrafttreten
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
-Element
-Art. 8 Abs. 2
-Art. 8 Abs. 2, a
-Art. 8 Abs. 2, b
-Art. 8 Abs. 2, c
-Art. 9
-Art. 9 Abs. 1
-Art. 10 Abs. 1
-Art. 10 Abs. 1, a
-Art. 10 Abs. 1, b
-Art. 10 Abs. 1, c
-Art. 10 Abs. 1, d
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 10 Abs. 4
-Art. 10 Abs. 5
-Art. 11
-Art. 10 Abs. 3a
-Art. 10 Abs. 4
-
-Änderung
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-
-BAG-Fundstelle
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-23-003
-23-003
-
-11
-
-152.221.121.2
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 17.01.2001 |  | 01.02.2001 |  | Erlass |  | Erstfassung |  | 01-14 |  |
+| 23.06.2003 |  | 01.09.2003 |  | Art. 6 Abs. 1 |  | geändert |  | 03-67 |  |
+| 23.06.2003 |  | 01.09.2003 |  | Art. 7 Abs. 1, c |  | geändert |  | 03-67 |  |
+| 23.06.2003 |  | 01.09.2003 |  | Art. 8 |  | geändert |  | 03-67 |  |
+| 14.02.2005 |  | 01.02.2005 |  | Art. 6 |  | geändert |  | 05-19 |  |
+| 14.02.2005 |  | 01.01.2005 |  | Art. 6 |  | geändert |  | 05-19 |  |
+| 14.02.2005 |  | 01.01.2005 |  | Art. 9 Abs. 1 |  | geändert |  | 05-19 |  |
+| 14.02.2005 |  | 01.01.2005 |  | Art. 12 |  | Titel geändert |  | 05-19 |  |
+| 14.02.2005 |  | 01.01.2005 |  | Art. 13 |  | aufgehoben |  | 05-19 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Ingress |  | geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Titel 2.1 |  | aufgehoben |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 2 |  | Titel geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 3 |  | Titel geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 4 |  | Titel geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 4 Abs. 2 |  | geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 5 |  | geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 6 |  | geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Titel 2.2 |  | aufgehoben |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 7 |  | geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 8 |  | geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 9 |  | geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 10 |  | geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 11 |  | geändert |  | 06-60 |  |
+| 03.05.2006 |  | 01.05.2006 |  | Art. 12 |  | aufgehoben |  | 06-60 |  |
+| 08.02.2008 |  | 01.03.2001 |  | Art. 10 Abs. 1 |  | geändert |  | 08-21 |  |
+| 08.02.2008 |  | 01.03.2001 |  | Art. 10 Abs. 3 |  | eingefügt |  | 08-21 |  |
+| 18.09.2015 |  | 01.12.2015 |  | Art. 4 Abs. 1 |  | geändert |  | 15-80 |  |
+| 18.09.2015 |  | 01.12.2015 |  | Art. 4 Abs. 2 |  | geändert |  | 15-80 |  |
+| 18.09.2015 |  | 01.12.2015 |  | Art. 4 Abs. 3 |  | aufgehoben |  | 15-80 |  |
+| 18.09.2015 |  | 01.12.2015 |  | Art. 5 Abs. 1, a |  | geändert |  | 15-80 |  |
+| 18.09.2015 |  | 01.12.2015 |  | Art. 7 Abs. 1, b |  | geändert |  | 15-80 |  |
+| 18.09.2015 |  | 01.12.2015 |  | Art. 7 Abs. 1, c |  | geändert |  | 15-80 |  |
+| 18.09.2015 |  | 01.01.2015 |  | Art. 10 Abs. 1 |  | geändert |  | 15-80 |  |
+| 18.09.2015 |  | 01.01.2015 |  | Art. 10 Abs. 1, a |  | geändert |  | 15-80 |  |
+| 18.09.2015 |  | 01.01.2015 |  | Art. 11 Abs. 1 |  | geändert |  | 15-80 |  |
+| 18.09.2015 |  | 01.01.2015 |  | Art. 11 Abs. 1, a |  | geändert |  | 15-80 |  |
+| 26.10.2016 |  | 01.01.2017 |  | Art. 5 Abs. 1 |  | geändert |  | 16-072 |  |
+| 26.10.2016 |  | 01.01.2017 |  | Art. 5 Abs. 1, a |  | geändert |  | 16-072 |  |
+| 26.10.2016 |  | 01.01.2017 |  | Art. 5 Abs. 1, b |  | aufgehoben |  | 16-072 |  |
+| 26.10.2016 |  | 01.01.2017 |  | Art. 7 Abs. 1 |  | geändert |  | 16-072 |  |
+| 26.10.2016 |  | 01.01.2017 |  | Art. 7 Abs. 1, b |  | aufgehoben |  | 16-072 |  |
+| 26.10.2016 |  | 01.01.2017 |  | Art. 7 Abs. 1, c |  | geändert |  | 16-072 |  |
+| 26.10.2016 |  | 01.01.2017 |  | Art. 11 Abs. 1 |  | geändert |  | 16-072 |  |
+| 17.09.2018 |  | 01.11.2018 |  | Art. 10 Abs. 1 |  | geändert |  | 18-069 |  |
+| 17.09.2018 |  | 01.11.2018 |  | Art. 10 Abs. 2 |  | geändert |  | 18-069 |  |
+| 17.09.2018 |  | 01.11.2018 |  | Art. 10 Abs. 3 |  | geändert |  | 18-069 |  |
+| 17.09.2018 |  | 01.11.2018 |  | Art. 10 Abs. 4 |  | eingefügt |  | 18-069 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Erlasstitel |  | geändert |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Ingress |  | geändert |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Art. 1 Abs. 1 |  | geändert |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Art. 2 Abs. 1 |  | geändert |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Art. 3 |  | Titel geändert |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Art. 3 Abs. 1 |  | geändert |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Art. 8 Abs. 1, b |  | aufgehoben |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Art. 8 Abs. 1, e |  | geändert |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Art. 9 |  | Titel geändert |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Art. 9 Abs. 1 |  | geändert |  | 19-083 |  |
+| 26.11.2019 |  | 01.01.2020 |  | Art. 10 Abs. 4 |  | geändert |  | 19-083 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 1 Abs. 1a |  | eingefügt |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 2 Abs. 1 |  | geändert |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 7 Abs. 1, c |  | geändert |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 8 Abs. 1 |  | geändert |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Titel 4 |  | geändert |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 14 |  | Titel geändert |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 14 Abs. 1 |  | geändert |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 14 Abs. 2 |  | geändert |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 14a |  | eingefügt |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 14b |  | eingefügt |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. 14c |  | eingefügt |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Titel T-1 |  | eingefügt |  | 21-058 |  |
+| 02.07.2021 |  | 01.08.2021 |  | Art. T1-1 |  | eingefügt |  | 21-058 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Erlasstitel |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 1 Abs. 1 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 3 |  | Titel geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 4 |  | Titel geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 4 Abs. 1 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 4 Abs. 2 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 5 |  | aufgehoben |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 6 |  | Titel geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 6 Abs. 1 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 7 Abs. 1 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 7 Abs. 1, a |  | aufgehoben |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 7 Abs. 1, c |  | aufgehoben |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 8 Abs. 1 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 8 Abs. 1, f |  | aufgehoben |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 8 Abs. 1, h |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 8 Abs. 1, i |  | eingefügt |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 8 Abs. 2 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 8 Abs. 2, a |  | aufgehoben |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 8 Abs. 2, b |  | aufgehoben |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 8 Abs. 2, c |  | aufgehoben |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 9 |  | Titel geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 9 Abs. 1 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 10 Abs. 1 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 10 Abs. 1, a |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 10 Abs. 1, b |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 10 Abs. 1, c |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 10 Abs. 1, d |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 10 Abs. 2 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 10 Abs. 3 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 10 Abs. 4 |  | geändert |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 10 Abs. 5 |  | eingefügt |  | 22-114 |  |
+| 29.11.2022 |  | 01.01.2023 |  | Art. 11 |  | aufgehoben |  | 22-114 |  |
+| 16.01.2023 |  | 01.01.2023 |  | Art. 10 Abs. 3a |  | eingefügt |  | 23-003 |  |
+| 16.01.2023 |  | 01.01.2023 |  | Art. 10 Abs. 4 |  | geändert |  | 23-003 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Ingress |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 3 |  | Titel geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 3 Abs. 1 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 4 Abs. 1 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 4 Abs. 2 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 8 Abs. 1 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 8 Abs. 2 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 9 |  | Titel geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 9 Abs. 1 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 10 Abs. 1 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 10 Abs. 2 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 10 Abs. 3 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 10 Abs. 4 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 10 Abs. 5 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 14 Abs. 2 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 14a Abs. 1 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 14a Abs. 2 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 14b Abs. 1 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 14b Abs. 2 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 14b Abs. 3 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 14c Abs. 1 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 14c Abs. 2 |  | geändert |  | 23-091 |  |
+| 30.11.2023 |  | 01.01.2024 |  | Art. 14c Abs. 3 |  | geändert |  | 23-091 |  |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Erlasstitel
-Erlasstitel
-Ingress
-Ingress
-Art. 1 Abs. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 1a
-Titel 2.1
-Art. 2
-Art. 2 Abs. 1
-Art. 2 Abs. 1
-Art. 3
-Art. 3
-Art. 3
-Art. 3 Abs. 1
-Art. 4
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 2
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 5
-Art. 5
-Art. 5 Abs. 1
-Art. 5 Abs. 1, a
-Art. 5 Abs. 1, a
-Art. 5 Abs. 1, b
-Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Titel 2.2
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 1, a
-Art. 7 Abs. 1, b
 
-Beschluss
-17.01.2001
-26.11.2019
-29.11.2022
-03.05.2006
-26.11.2019
-26.11.2019
-29.11.2022
-02.07.2021
-03.05.2006
-03.05.2006
-26.11.2019
-02.07.2021
-03.05.2006
-26.11.2019
-29.11.2022
-26.11.2019
-03.05.2006
-29.11.2022
-18.09.2015
-29.11.2022
-03.05.2006
-18.09.2015
-29.11.2022
-18.09.2015
-03.05.2006
-29.11.2022
-26.10.2016
-18.09.2015
-26.10.2016
-26.10.2016
-14.02.2005
-14.02.2005
-03.05.2006
-29.11.2022
-23.06.2003
-29.11.2022
-03.05.2006
-03.05.2006
-26.10.2016
-29.11.2022
-29.11.2022
-18.09.2015
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 17.01.2001 |  | 01.02.2001 |  | Erstfassung |  | 01-14 |  |
+| Erlasstitel |  | 26.11.2019 |  | 01.01.2020 |  | geändert |  | 19-083 |  |
+| Erlasstitel |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Ingress |  | 03.05.2006 |  | 01.05.2006 |  | geändert |  | 06-60 |  |
+| Ingress |  | 26.11.2019 |  | 01.01.2020 |  | geändert |  | 19-083 |  |
+| Ingress |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 1 Abs. 1 |  | 26.11.2019 |  | 01.01.2020 |  | geändert |  | 19-083 |  |
+| Art. 1 Abs. 1 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 1 Abs. 1a |  | 02.07.2021 |  | 01.08.2021 |  | eingefügt |  | 21-058 |  |
+| Titel 2.1 |  | 03.05.2006 |  | 01.05.2006 |  | aufgehoben |  | 06-60 |  |
+| Art. 2 |  | 03.05.2006 |  | 01.05.2006 |  | Titel geändert |  | 06-60 |  |
+| Art. 2 Abs. 1 |  | 26.11.2019 |  | 01.01.2020 |  | geändert |  | 19-083 |  |
+| Art. 2 Abs. 1 |  | 02.07.2021 |  | 01.08.2021 |  | geändert |  | 21-058 |  |
+| Art. 3 |  | 03.05.2006 |  | 01.05.2006 |  | Titel geändert |  | 06-60 |  |
+| Art. 3 |  | 26.11.2019 |  | 01.01.2020 |  | Titel geändert |  | 19-083 |  |
+| Art. 3 |  | 29.11.2022 |  | 01.01.2023 |  | Titel geändert |  | 22-114 |  |
+| Art. 3 |  | 30.11.2023 |  | 01.01.2024 |  | Titel geändert |  | 23-091 |  |
+| Art. 3 Abs. 1 |  | 26.11.2019 |  | 01.01.2020 |  | geändert |  | 19-083 |  |
+| Art. 3 Abs. 1 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 4 |  | 03.05.2006 |  | 01.05.2006 |  | Titel geändert |  | 06-60 |  |
+| Art. 4 |  | 29.11.2022 |  | 01.01.2023 |  | Titel geändert |  | 22-114 |  |
+| Art. 4 Abs. 1 |  | 18.09.2015 |  | 01.12.2015 |  | geändert |  | 15-80 |  |
+| Art. 4 Abs. 1 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 4 Abs. 1 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 4 Abs. 2 |  | 03.05.2006 |  | 01.05.2006 |  | geändert |  | 06-60 |  |
+| Art. 4 Abs. 2 |  | 18.09.2015 |  | 01.12.2015 |  | geändert |  | 15-80 |  |
+| Art. 4 Abs. 2 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 4 Abs. 2 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 4 Abs. 3 |  | 18.09.2015 |  | 01.12.2015 |  | aufgehoben |  | 15-80 |  |
+| Art. 5 |  | 03.05.2006 |  | 01.05.2006 |  | geändert |  | 06-60 |  |
+| Art. 5 |  | 29.11.2022 |  | 01.01.2023 |  | aufgehoben |  | 22-114 |  |
+| Art. 5 Abs. 1 |  | 26.10.2016 |  | 01.01.2017 |  | geändert |  | 16-072 |  |
+| Art. 5 Abs. 1, a |  | 18.09.2015 |  | 01.12.2015 |  | geändert |  | 15-80 |  |
+| Art. 5 Abs. 1, a |  | 26.10.2016 |  | 01.01.2017 |  | geändert |  | 16-072 |  |
+| Art. 5 Abs. 1, b |  | 26.10.2016 |  | 01.01.2017 |  | aufgehoben |  | 16-072 |  |
+| Art. 6 |  | 14.02.2005 |  | 01.01.2005 |  | geändert |  | 05-19 |  |
+| Art. 6 |  | 14.02.2005 |  | 01.02.2005 |  | geändert |  | 05-19 |  |
+| Art. 6 |  | 03.05.2006 |  | 01.05.2006 |  | geändert |  | 06-60 |  |
+| Art. 6 |  | 29.11.2022 |  | 01.01.2023 |  | Titel geändert |  | 22-114 |  |
+| Art. 6 Abs. 1 |  | 23.06.2003 |  | 01.09.2003 |  | geändert |  | 03-67 |  |
+| Art. 6 Abs. 1 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Titel 2.2 |  | 03.05.2006 |  | 01.05.2006 |  | aufgehoben |  | 06-60 |  |
+| Art. 7 |  | 03.05.2006 |  | 01.05.2006 |  | geändert |  | 06-60 |  |
+| Art. 7 Abs. 1 |  | 26.10.2016 |  | 01.01.2017 |  | geändert |  | 16-072 |  |
+| Art. 7 Abs. 1 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 7 Abs. 1, a |  | 29.11.2022 |  | 01.01.2023 |  | aufgehoben |  | 22-114 |  |
+| Art. 7 Abs. 1, b |  | 18.09.2015 |  | 01.12.2015 |  | geändert |  | 15-80 |  |
+| Art. 7 Abs. 1, b |  | 26.10.2016 |  | 01.01.2017 |  | aufgehoben |  | 16-072 |  |
+| Art. 7 Abs. 1, c |  | 23.06.2003 |  | 01.09.2003 |  | geändert |  | 03-67 |  |
+| Art. 7 Abs. 1, c |  | 18.09.2015 |  | 01.12.2015 |  | geändert |  | 15-80 |  |
+| Art. 7 Abs. 1, c |  | 26.10.2016 |  | 01.01.2017 |  | geändert |  | 16-072 |  |
+| Art. 7 Abs. 1, c |  | 02.07.2021 |  | 01.08.2021 |  | geändert |  | 21-058 |  |
+| Art. 7 Abs. 1, c |  | 29.11.2022 |  | 01.01.2023 |  | aufgehoben |  | 22-114 |  |
+| Art. 8 |  | 23.06.2003 |  | 01.09.2003 |  | geändert |  | 03-67 |  |
+| Art. 8 |  | 03.05.2006 |  | 01.05.2006 |  | geändert |  | 06-60 |  |
+| Art. 8 Abs. 1 |  | 02.07.2021 |  | 01.08.2021 |  | geändert |  | 21-058 |  |
+| Art. 8 Abs. 1 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 8 Abs. 1 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 8 Abs. 1, b |  | 26.11.2019 |  | 01.01.2020 |  | aufgehoben |  | 19-083 |  |
+| Art. 8 Abs. 1, e |  | 26.11.2019 |  | 01.01.2020 |  | geändert |  | 19-083 |  |
+| Art. 8 Abs. 1, f |  | 29.11.2022 |  | 01.01.2023 |  | aufgehoben |  | 22-114 |  |
+| Art. 8 Abs. 1, h |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 8 Abs. 1, i |  | 29.11.2022 |  | 01.01.2023 |  | eingefügt |  | 22-114 |  |
+| Art. 8 Abs. 2 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 8 Abs. 2 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 8 Abs. 2, a |  | 29.11.2022 |  | 01.01.2023 |  | aufgehoben |  | 22-114 |  |
+| Art. 8 Abs. 2, b |  | 29.11.2022 |  | 01.01.2023 |  | aufgehoben |  | 22-114 |  |
+| Art. 8 Abs. 2, c |  | 29.11.2022 |  | 01.01.2023 |  | aufgehoben |  | 22-114 |  |
+| Art. 9 |  | 03.05.2006 |  | 01.05.2006 |  | geändert |  | 06-60 |  |
+| Art. 9 |  | 26.11.2019 |  | 01.01.2020 |  | Titel geändert |  | 19-083 |  |
+| Art. 9 |  | 29.11.2022 |  | 01.01.2023 |  | Titel geändert |  | 22-114 |  |
+| Art. 9 |  | 30.11.2023 |  | 01.01.2024 |  | Titel geändert |  | 23-091 |  |
+| Art. 9 Abs. 1 |  | 14.02.2005 |  | 01.01.2005 |  | geändert |  | 05-19 |  |
+| Art. 9 Abs. 1 |  | 26.11.2019 |  | 01.01.2020 |  | geändert |  | 19-083 |  |
+| Art. 9 Abs. 1 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 9 Abs. 1 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 10 |  | 03.05.2006 |  | 01.05.2006 |  | geändert |  | 06-60 |  |
+| Art. 10 Abs. 1 |  | 08.02.2008 |  | 01.03.2001 |  | geändert |  | 08-21 |  |
+| Art. 10 Abs. 1 |  | 18.09.2015 |  | 01.01.2015 |  | geändert |  | 15-80 |  |
+| Art. 10 Abs. 1 |  | 17.09.2018 |  | 01.11.2018 |  | geändert |  | 18-069 |  |
+| Art. 10 Abs. 1 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 10 Abs. 1 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 10 Abs. 1, a |  | 18.09.2015 |  | 01.01.2015 |  | geändert |  | 15-80 |  |
+| Art. 10 Abs. 1, a |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 10 Abs. 1, b |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 10 Abs. 1, c |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 10 Abs. 1, d |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 10 Abs. 2 |  | 17.09.2018 |  | 01.11.2018 |  | geändert |  | 18-069 |  |
+| Art. 10 Abs. 2 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 10 Abs. 2 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 10 Abs. 3 |  | 08.02.2008 |  | 01.03.2001 |  | eingefügt |  | 08-21 |  |
+| Art. 10 Abs. 3 |  | 17.09.2018 |  | 01.11.2018 |  | geändert |  | 18-069 |  |
+| Art. 10 Abs. 3 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 10 Abs. 3 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 10 Abs. 3a |  | 16.01.2023 |  | 01.01.2023 |  | eingefügt |  | 23-003 |  |
+| Art. 10 Abs. 4 |  | 17.09.2018 |  | 01.11.2018 |  | eingefügt |  | 18-069 |  |
+| Art. 10 Abs. 4 |  | 26.11.2019 |  | 01.01.2020 |  | geändert |  | 19-083 |  |
+| Art. 10 Abs. 4 |  | 29.11.2022 |  | 01.01.2023 |  | geändert |  | 22-114 |  |
+| Art. 10 Abs. 4 |  | 16.01.2023 |  | 01.01.2023 |  | geändert |  | 23-003 |  |
+| Art. 10 Abs. 4 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 10 Abs. 5 |  | 29.11.2022 |  | 01.01.2023 |  | eingefügt |  | 22-114 |  |
+| Art. 10 Abs. 5 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 11 |  | 03.05.2006 |  | 01.05.2006 |  | geändert |  | 06-60 |  |
+| Art. 11 |  | 29.11.2022 |  | 01.01.2023 |  | aufgehoben |  | 22-114 |  |
+| Art. 11 Abs. 1 |  | 18.09.2015 |  | 01.01.2015 |  | geändert |  | 15-80 |  |
+| Art. 11 Abs. 1 |  | 26.10.2016 |  | 01.01.2017 |  | geändert |  | 16-072 |  |
+| Art. 11 Abs. 1, a |  | 18.09.2015 |  | 01.01.2015 |  | geändert |  | 15-80 |  |
+| Art. 12 |  | 14.02.2005 |  | 01.01.2005 |  | Titel geändert |  | 05-19 |  |
+| Art. 12 |  | 03.05.2006 |  | 01.05.2006 |  | aufgehoben |  | 06-60 |  |
+| Art. 13 |  | 14.02.2005 |  | 01.01.2005 |  | aufgehoben |  | 05-19 |  |
+| Titel 4 |  | 02.07.2021 |  | 01.08.2021 |  | geändert |  | 21-058 |  |
+| Art. 14 |  | 02.07.2021 |  | 01.08.2021 |  | Titel geändert |  | 21-058 |  |
+| Art. 14 Abs. 1 |  | 02.07.2021 |  | 01.08.2021 |  | geändert |  | 21-058 |  |
+| Art. 14 Abs. 2 |  | 02.07.2021 |  | 01.08.2021 |  | geändert |  | 21-058 |  |
+| Art. 14 Abs. 2 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 14a |  | 02.07.2021 |  | 01.08.2021 |  | eingefügt |  | 21-058 |  |
+| Art. 14a Abs. 1 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 14a Abs. 2 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 14b |  | 02.07.2021 |  | 01.08.2021 |  | eingefügt |  | 21-058 |  |
+| Art. 14b Abs. 1 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 14b Abs. 2 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 14b Abs. 3 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 14c |  | 02.07.2021 |  | 01.08.2021 |  | eingefügt |  | 21-058 |  |
+| Art. 14c Abs. 1 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 14c Abs. 2 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Art. 14c Abs. 3 |  | 30.11.2023 |  | 01.01.2024 |  | geändert |  | 23-091 |  |
+| Titel T-1 |  | 02.07.2021 |  | 01.08.2021 |  | eingefügt |  | 21-058 |  |
+| Art. T1-1 |  | 02.07.2021 |  | 01.08.2021 |  | eingefügt |  | 21-058 |  |
 
-Inkrafttreten
-01.02.2001
-01.01.2020
-01.01.2023
-01.05.2006
-01.01.2020
-01.01.2020
-01.01.2023
-01.08.2021
-01.05.2006
-01.05.2006
-01.01.2020
-01.08.2021
-01.05.2006
-01.01.2020
-01.01.2023
-01.01.2020
-01.05.2006
-01.01.2023
-01.12.2015
-01.01.2023
-01.05.2006
-01.12.2015
-01.01.2023
-01.12.2015
-01.05.2006
-01.01.2023
-01.01.2017
-01.12.2015
-01.01.2017
-01.01.2017
-01.01.2005
-01.02.2005
-01.05.2006
-01.01.2023
-01.09.2003
-01.01.2023
-01.05.2006
-01.05.2006
-01.01.2017
-01.01.2023
-01.01.2023
-01.12.2015
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-Titel geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-01-14
-19-083
-22-114
-06-60
-19-083
-19-083
-22-114
-21-058
-06-60
-06-60
-19-083
-21-058
-06-60
-19-083
-22-114
-19-083
-06-60
-22-114
-15-80
-22-114
-06-60
-15-80
-22-114
-15-80
-06-60
-22-114
-16-072
-15-80
-16-072
-16-072
-05-19
-05-19
-06-60
-22-114
-03-67
-22-114
-06-60
-06-60
-16-072
-22-114
-22-114
-15-80
-
-152.221.121.2
-Element
-Art. 7 Abs. 1, b
-Art. 7 Abs. 1, c
-Art. 7 Abs. 1, c
-Art. 7 Abs. 1, c
-Art. 7 Abs. 1, c
-Art. 7 Abs. 1, c
-Art. 8
-Art. 8
-Art. 8 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 1, b
-Art. 8 Abs. 1, e
-Art. 8 Abs. 1, f
-Art. 8 Abs. 1, h
-Art. 8 Abs. 1, i
-Art. 8 Abs. 2
-Art. 8 Abs. 2, a
-Art. 8 Abs. 2, b
-Art. 8 Abs. 2, c
-Art. 9
-Art. 9
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 1
-Art. 9 Abs. 1
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 1
-Art. 10 Abs. 1
-Art. 10 Abs. 1
-Art. 10 Abs. 1, a
-Art. 10 Abs. 1, a
-Art. 10 Abs. 1, b
-Art. 10 Abs. 1, c
-Art. 10 Abs. 1, d
-Art. 10 Abs. 2
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 10 Abs. 3
-Art. 10 Abs. 3
-Art. 10 Abs. 3a
-Art. 10 Abs. 4
-Art. 10 Abs. 4
-Art. 10 Abs. 4
-Art. 10 Abs. 4
-
-12
-Beschluss
-26.10.2016
-23.06.2003
-18.09.2015
-26.10.2016
-02.07.2021
-29.11.2022
-23.06.2003
-03.05.2006
-02.07.2021
-29.11.2022
-26.11.2019
-26.11.2019
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-03.05.2006
-26.11.2019
-29.11.2022
-14.02.2005
-26.11.2019
-29.11.2022
-03.05.2006
-08.02.2008
-18.09.2015
-17.09.2018
-29.11.2022
-18.09.2015
-29.11.2022
-29.11.2022
-29.11.2022
-29.11.2022
-17.09.2018
-29.11.2022
-08.02.2008
-17.09.2018
-29.11.2022
-16.01.2023
-17.09.2018
-26.11.2019
-29.11.2022
-16.01.2023
-
-Inkrafttreten
-01.01.2017
-01.09.2003
-01.12.2015
-01.01.2017
-01.08.2021
-01.01.2023
-01.09.2003
-01.05.2006
-01.08.2021
-01.01.2023
-01.01.2020
-01.01.2020
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.05.2006
-01.01.2020
-01.01.2023
-01.01.2005
-01.01.2020
-01.01.2023
-01.05.2006
-01.03.2001
-01.01.2015
-01.11.2018
-01.01.2023
-01.01.2015
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.11.2018
-01.01.2023
-01.03.2001
-01.11.2018
-01.01.2023
-01.01.2023
-01.11.2018
-01.01.2020
-01.01.2023
-01.01.2023
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-16-072
-03-67
-15-80
-16-072
-21-058
-22-114
-03-67
-06-60
-21-058
-22-114
-19-083
-19-083
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-22-114
-06-60
-19-083
-22-114
-05-19
-19-083
-22-114
-06-60
-08-21
-15-80
-18-069
-22-114
-15-80
-22-114
-22-114
-22-114
-22-114
-18-069
-22-114
-08-21
-18-069
-22-114
-23-003
-18-069
-19-083
-22-114
-23-003
-
-13
-Element
-Art. 10 Abs. 5
-Art. 11
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 1, a
-Art. 12
-Art. 12
-Art. 13
-Titel 4
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 14a
-Art. 14b
-Art. 14c
-Titel T-1
-Art. T1-1
-
-152.221.121.2
-Beschluss
-29.11.2022
-03.05.2006
-29.11.2022
-18.09.2015
-26.10.2016
-18.09.2015
-14.02.2005
-03.05.2006
-14.02.2005
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-02.07.2021
-
-Inkrafttreten
-01.01.2023
-01.05.2006
-01.01.2023
-01.01.2015
-01.01.2017
-01.01.2015
-01.01.2005
-01.05.2006
-01.01.2005
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-
-Änderung
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-22-114
-06-60
-22-114
-15-80
-16-072
-15-80
-05-19
-06-60
-05-19
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
-21-058
+[^1]: BSG 152.01
+[^2]: BSG 152.221.121
+[^3]: BSG 153.01
+[^4]: BSG 153.011.1
+[^5]: BSG 621.1
+[^6]: BSG 152.221.121
+[^7]: BSG 860.2
+[^8]: BSG 103.1
