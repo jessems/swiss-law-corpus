@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/227419/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244970/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinanza relativa alla legge sanitaria (OLSan)
-del 20 giugno 2017 (stato 1 febbraio 2023)
+del 20 giugno 2017 (stato 1 gennaio 2024)
 
 emanata dal Governo il 20 giugno 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -37,8 +37,7 @@ nelle scuole professionali all'Ufficio della formazione professionale.
 La prevenzione secondaria e terziaria delle dipendenze compete all'Ufficio del servizio sociale.
 4
 La protezione della salute ai sensi della legislazione sul lavoro e della legislazione
-in materia di assicurazione contro gli infortuni compete all'Ufficio per l'industria,
-arti e mestieri e lavoro, nella misura in cui concerne il Cantone.
+in materia di assicurazione contro gli infortuni compete all'Ufficio per l'industria, arti e mestieri e lavoro, nella misura in cui concerne il Cantone.
 
 1)
 2)
@@ -82,8 +81,7 @@ I professionisti della salute privi dell'autorizzazione all'esercizio della prof
 possono esercitare attività soggette all'obbligo di autorizzazione se la responsabilità
 per l'attività da loro svolta viene assunta da un terzo:
 a) * presso centri di perfezionamento professionale medico riconosciuti, da una
-persona in possesso di un titolo di medico specialista nella disciplina in cui
-essa si assume la responsabilità per l'attività di un medico. La supervisione dei
+persona in possesso di un titolo di medico specialista nella disciplina in cui essa si assume la responsabilità per l'attività di un medico. La supervisione dei
 medici in perfezionamento deve essere garantita da parte del corrispondente
 medico specialista. I medici con studi privati possono assumere al massimo un
 medico che svolge l'assistenza in studio medico per ciascuna sede. Inoltre il
@@ -96,9 +94,9 @@ professione.
 2
 
 500.010
-La persona che si assume la responsabilità deve inoltre disporre di un'autorizzazione all'esercizio della professione nel Cantone.
 2
 
+La persona che si assume la responsabilità deve inoltre disporre di un'autorizzazione all'esercizio della professione nel Cantone.
 Art. 5
 Cura di familiari
 1
@@ -123,7 +121,7 @@ comune europeo di riferimento per le lingue in una lingua cantonale ufficiale.
 Art. 9
 Farmacisti
 1
-I farmacisti possono procedere a vaccinazioni in assenza di una prescrizione medi ca, se:
+I farmacisti possono procedere a vaccinazioni in assenza di una prescrizione medica, se:
 a)
 dispongono di un'autorizzazione all'esercizio della professione;
 b)
@@ -140,7 +138,9 @@ vaccinazione contro l'influenza;
 b)
 vaccinazione contro la meningoencefalite verno-estiva (MEVE);
 c) * tutti i richiami dei vaccini conformemente al calendario vaccinale svizzero;
-d) * vaccinazione contro la COVID-19.
+d) * vaccinazione contro la COVID-19;
+e) * vaccinazione contro l'herpes zoster nel caso di persone immunocompetenti, se
+non vengono utilizzati vaccini vivi.
 3
 I farmacisti che desiderano effettuare vaccinazioni devono previamente annunciarsi
 al farmacista cantonale utilizzando il modulo previsto a tale scopo.
@@ -340,8 +340,7 @@ formare apprendisti del ciclo di formazione per operatori sociosanitari (OSS)
 in misura di un ventesimo del loro effettivo di personale di cura e assistenza;
 b)
 formare studenti della scuola specializzata superiore in cure infermieristiche
-(SSS cure) nei primi due anni di tirocinio in misura di un sessantesimo del
-loro effettivo di personale di cura e assistenza.
+(SSS cure) nei primi due anni di tirocinio in misura di un sessantesimo del loro effettivo di personale di cura e assistenza.
 2
 In singoli casi, l'Ufficio dell'igiene pubblica può autorizzare eccezioni. *
 
@@ -360,7 +359,7 @@ Il trasporto di persone malate o infortunate è considerato a scopo professional
 viene svolto per professione e dietro compenso.
 3
 La libera scelta del medico e dell'ospedale è considerata osservata, se la persona
-malata o infortunata viene affidata a un'altra organizzazione, la quale procede al tra sporto dal medico o all'ospedale desiderati.
+malata o infortunata viene affidata a un'altra organizzazione, la quale procede al trasporto dal medico o all'ospedale desiderati.
 Art. 24
 Condizioni d'autorizzazione
 1
@@ -411,7 +410,7 @@ Art. 28
 Durata ed entità dell'aggiornamento nelle professioni assoggettate ad
 autorizzazione *
 1
-La durata minima e l'entità minima dell'aggiornamento nelle professioni assoggettate all'obbligo di autorizzazione secondo la legge sanitaria si conformano alle regolamentazioni in materia della corrispondente organizzazione di categoria o della cor rispondente associazione professionale, nella misura in cui queste mirino a garantire
+La durata minima e l'entità minima dell'aggiornamento nelle professioni assoggettate all'obbligo di autorizzazione secondo la legge sanitaria si conformano alle regolamentazioni in materia della corrispondente organizzazione di categoria o della corrispondente associazione professionale, nella misura in cui queste mirino a garantire
 un'assistenza di elevata qualità e affidabile alla popolazione. *
 2
 L'Ufficio dell'igiene pubblica può incaricare le organizzazioni di categoria e le associazioni professionali di controllare che i requisiti relativi all'aggiornamento specifici per la professione siano rispettati per quanto riguarda durata ed entità.
@@ -436,11 +435,13 @@ malattie e infortuni. Il trattamento deve limitarsi alle urgenze. *
 9
 
 500.010
-Durante il servizio di picchetto medico regionale, il medico in servizio deve sce gliere il luogo in cui si trattiene in modo tale che la reperibilità telefonica sia costantemente garantita e che l'intervento d'urgenza possa essere prestato in tempi brevi. *
+3
+
+Durante il servizio di picchetto medico regionale, il medico in servizio deve scegliere il luogo in cui si trattiene in modo tale che la reperibilità telefonica sia costantemente garantita e che l'intervento d'urgenza possa essere prestato in tempi brevi. *
 4
 Il medico in servizio deve definire le tempistiche del trattamento in funzione delle
 condizioni cliniche della persona che si rivolge al servizio di picchetto medico. Se la
-persona che si rivolge al servizio di picchetto medico non può recarsi presso lo stu dio medico, il trattamento medico d'urgenza deve essere fornito mediante una visita
+persona che si rivolge al servizio di picchetto medico non può recarsi presso lo studio medico, il trattamento medico d'urgenza deve essere fornito mediante una visita
 a domicilio nel luogo in cui si trova la persona in questione. *
 5
 Il medico in servizio deve informare il medico curante del paziente per iscritto in
@@ -455,8 +456,6 @@ al di fuori della propria regione di picchetto. *
 8
 I medici attivi anche in altri Cantoni sono tenuti a prestare servizio di picchetto nel
 Cantone in funzione del loro volume di lavoro. *
-3
-
 Art. 30a *
 2. Servizio di picchetto dentistico
 1
@@ -476,24 +475,25 @@ Il dentista in servizio deve informare il dentista curante del paziente per iscr
 merito alla diagnosi e al trattamento.
 6
 I dentisti che soddisfano le condizioni per l'esercizio della professione e che sono
-attivi nel Cantone dei Grigioni sono tenuti a partecipare al servizio di picchetto re gionale dell'organizzazione di categoria cantonale in conformità alle regolamentazioni di quest'ultima, se sono stati attivi per tre anni presso un dentista in possesso
+attivi nel Cantone dei Grigioni sono tenuti a partecipare al servizio di picchetto regionale dell'organizzazione di categoria cantonale in conformità alle regolamentazioni di quest'ultima, se sono stati attivi per tre anni presso un dentista in possesso
 dell'autorizzazione all'esercizio della professione e se per tre anni hanno esercitato
 sotto la propria responsabilità professionale.
 7
 I dentisti attivi in diverse regioni del Cantone sono tenuti a prestare servizio di picchetto in ciascuna regione in funzione del loro volume di lavoro presso il rispettivo
 luogo di lavoro.
+
 10
 
 500.010
+8
+
 In accordo con l'Ufficio dell'igiene pubblica, al fine di garantire la sicurezza
 dell'assistenza l'obbligo di prestare servizio di picchetto può essere adempiuto anche
 al di fuori della propria regione di picchetto.
 9
 In linea di principio, i dentisti attivi anche in altri Cantoni sono pienamente soggetti all'obbligo di prestare servizio di picchetto nel Cantone.
 10
-Nei casi di cui al capoverso 9, in accordo con l'organizzazione di categoria cantonale l'Ufficio dell'igiene pubblica può autorizzare una riduzione dell'obbligo di prestare servizio di picchetto.
-8
-
+Nei casi di cui al capoverso 9, in accordo con l'organizzazione di categoria cantonale l'Ufficio dell'igiene pubblica può autorizzare una riduzione dell'obbligo di pre stare servizio di picchetto.
 Art. 30b *
 Accordo di prestazioni con l'Ordine dei medici grigioni
 1
@@ -534,10 +534,10 @@ L'adeguata assistenza spirituale si conforma alle esigenze dei pazienti rispetti
 11
 
 500.010
-Al fine di garantire l'assistenza spirituale, gli ospedali e le case di cura devono sti pulare un accordo con le Chiese riconosciute dallo Stato o con i comuni parrocchiali
-locali.
 2
 
+Al fine di garantire l'assistenza spirituale, gli ospedali e le case di cura devono sti pulare un accordo con le Chiese riconosciute dallo Stato o con i comuni parrocchiali
+locali.
 Art. 34
 Cure palliative
 1
@@ -594,6 +594,8 @@ Decisione
 24.01.2023
 24.01.2023
 24.01.2023
+19.12.2023
+19.12.2023
 
 Entrata in vigore
 01.01.2018
@@ -626,6 +628,8 @@ Entrata in vigore
 01.02.2023
 01.02.2023
 01.02.2023
+01.01.2024
+01.01.2024
 
 Elemento
 atto normativo
@@ -658,6 +662,8 @@ Art. 30b
 Art. 4 cpv. 1, a)
 Titolo 8.
 Art. 36
+Art. 9 cpv. 2, d)
+Art. 9 cpv. 2, e)
 
 Cambiamento
 prima versione
@@ -689,6 +695,8 @@ introduzione
 introduzione
 modifica
 introduzione
+introduzione
+modifica
 introduzione
 
 Rimando AGS
@@ -722,6 +730,8 @@ Rimando AGS
 2023-001
 2023-001
 2023-001
+2023-039
+2023-039
 
 13
 
@@ -736,6 +746,8 @@ Art. 4 cpv. 1, abis)
 Art. 9 cpv. 2, c)
 Art. 9 cpv. 2, c)
 Art. 9 cpv. 2, d)
+Art. 9 cpv. 2, d)
+Art. 9 cpv. 2, e)
 Art. 17 cpv. 2
 Art. 18 cpv. 3
 Art. 20 cpv. 1, c)
@@ -770,6 +782,8 @@ Decisione
 10.02.2020
 26.01.2021
 26.01.2021
+19.12.2023
+19.12.2023
 10.02.2020
 10.02.2020
 10.02.2020
@@ -802,6 +816,8 @@ Entrata in vigore
 01.02.2020
 01.02.2021
 01.02.2021
+01.01.2024
+01.01.2024
 01.02.2020
 01.02.2020
 01.02.2020
@@ -832,6 +848,8 @@ introduzione
 modifica
 introduzione
 modifica
+modifica
+introduzione
 modifica
 introduzione
 introduzione
@@ -866,6 +884,8 @@ Rimando AGS
 2020-002
 2021-003
 2021-003
+2023-039
+2023-039
 2020-002
 2020-002
 2020-002

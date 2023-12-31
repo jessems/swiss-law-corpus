@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/227419/rm"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244970/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinaziun tar la lescha da sanadad (OtLSan)
-dals 20-06-2017 (versiun dals 01-02-2023)
+dals 20-06-2017 (versiun dals 01-01-2024)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 20 da zercladur 2017
@@ -162,14 +162,18 @@ vaccinaziun cunter la grippa;
 b)
 vaccinaziun cunter encefalitis da zeccas (FSME);
 c) * tut las vaccinaziuns consecutivas tenor il Plan da vaccinaziun svizzer;
-d) * vaccinaziun cunter COVID-19.
-3
-Apotecras ed apotechers che vulessan vaccinar, ston s'annunziar ordavant tar
-l'apotecra chantunala u l'apotecher chantunal cun il formular previs per quest intent.
+d) * vaccinaziun cunter COVID-19;
+e) * vaccinaziun cunter herpes zoster tar persunas immunocumpetentas, premess
+ch'i na vegnan betg utilisads vaccins vivs.
 
 3
 
 500.010
+3
+
+Apotecras ed apotechers che vulessan vaccinar, ston s'annunziar ordavant tar
+l'apotecra chantunala u l'apotecher chantunal cun il formular previs per quest intent.
+
 4. Manaschis dal sectur da sanadad
 4.1. PREMISSAS GENERALAS
 Art. 10
@@ -210,14 +214,15 @@ Pretensiuns qualitativas
 Persunas che remplazzan ina persuna che porta la responsabladad professiunala per
 la medischina, per la tgira u assistenza al part, ston posseder la permissiun
 correspundenta per pratitgar la professiun en il chantun.
-2
-Il perfecziunament da las medias spezialistas e dals medis spezialists che lavuran
-en l'ospital sto correspunder a l'urden da perfecziunament da l'institut svizzer per la
-furmaziun supplementara medicala.
 
 4
 
 500.010
+2
+
+Il perfecziunament da las medias spezialistas e dals medis spezialists che lavuran
+en l'ospital sto correspunder a l'urden da perfecziunament da l'institut svizzer per la
+furmaziun supplementara medicala.
 Art. 13
 Pretensiuns manaschialas
 1
@@ -252,6 +257,9 @@ Sistem per annunziar anonimamain sbagls
 Ils ospitals e las clinicas ston far part dal sistem per annunziar sbagls Critical
 Incident Reporting & Reacting Network (CIRRNET).
 
+5
+
+500.010
 4.3. CHASAS DA TGIRA, GRUPPAS DA TGIRA, ABITAZIUNS
 DA TGIRA, OSPIZIS PER PERSUNAS MURIBUNDAS ED
 ULTERIURAS PURSCHIDAS DA TGIRA STAZIUNARAS SCO
@@ -268,10 +276,6 @@ envers las localitads ed ils implants al liber sco er envers las staziuns per pe
 cun demenza en chasas da tgira.
 2
 L'uffizi da sanadad po permetter excepziuns da cas a cas.
-
-5
-
-500.010
 Art. 17
 Pretensiuns manaschialas
 1
@@ -314,7 +318,11 @@ da la gestiun ed en gerontologia;
 c)
 la quota dal persunal spezialisà per la tgira importa 40 pertschient dal persunal
 ch'è minimalmain necessari per il sectur da la tgira ed assistenza;
+6
+
+500.010
 d)
+
 15 pertschient dal persunal dal sectur da la tgira ed assistenza ch'è
 minimalmain necessari possedan in diplom sco tgirunza u tgirunz SAS ubain
 sco tgirunza u tgirunz SSS.
@@ -336,11 +344,7 @@ b)
 studentas e students da la scola spezialisada superiura da tgira (SSS-tgira) en
 la dimensiun d'in 60avel dal dumber da persunal ch'è necessari per ina tgira ed
 assistenza adequata.
-6
-
-500.010
 2
-
 L'uffizi da sanadad po prevair excepziuns da cas a cas.
 
 4.4. SERVETSCHS DA LA TGIRA ED ASSISTENZA A CHASA
@@ -371,7 +375,11 @@ areguard il persunal, sche:
 a) * la manadra u il manader dal sectur da la tgira ed assistenza posseda ina
 furmaziun supplementara ch'è renconuschida da l'Uffizi da sanadad.
 b) * …
+7
+
+500.010
 2
+
 Per las pretensiuns envers la furmaziun supplementara po l'uffizi da sanadad
 conceder excepziuns per in temp limità.
 Art. 22
@@ -390,9 +398,6 @@ dumber da persunal effectiv da la tgira ed assistenza.
 2
 L'Uffizi da sanadad po permetter excepziuns da cas a cas. *
 
-7
-
-500.010
 4.5. TRANSPORT COMMERZIAL DA PERSUNAS
 MALSAUNAS E DISGRAZIADAS
 Art. 23
@@ -427,7 +432,12 @@ Permissiun
 1
 En la permissiun vegnan fixads en spezial la zona d'acziun ed ils tips d'acziun
 admess.
+
+8
+
+500.010
 2
+
 Ils servetschs da salvament che possedan ina permissiun equivalenta da la
 confederaziun u d'in auter chantun, na basegnan nagina permissiun chantunala.
 
@@ -439,10 +449,6 @@ Interess da las pazientas e dals pazients
 1
 L'obligaziun da defender ils interess da las pazientas e dals pazients sa referescha a
 l'aspect da la sanadad.
-
-8
-
-500.010
 Art. 27
 Obligaziun d'annunziar cas da mort
 1
@@ -475,6 +481,10 @@ L'uffizi da sanadad po incumbensar las organisaziuns professiunalas
 respectivamain las federaziuns professiunalas da controllar, sche la durada e la
 dimensiun da las pretensiuns specificas per la professiun envers il perfecziunament
 vegnan observadas.
+
+9
+
+500.010
 Art. 29
 Assicuranza da responsabladad professiunala
 1
@@ -498,9 +508,7 @@ L'incumbensa dal servetsch medical regiunal d'urgenza è quella da garantir il
 provediment medicinal da la populaziun en cas da malsognas e d'accidents ordaifer
 las uras d'avertura da la pratica. Il tractament sto vegnir restrenschì al cas
 d'urgenza. *
-9
-
-500.010
+3
 Durant il servetsch regiunal d'urgenza sto la media u il medi en servetsch tscherner
 ses lieu da dimora uschia, che la cuntanschibladad per telefon è garantida da tut
 temp e ch'il servetsch d'urgenza po vegnir ademplì a curta vista. *
@@ -524,8 +532,6 @@ l'Uffizi da sanadad è perencletg cun quai. *
 8
 Medias e medis che lavuran er en auters chantuns, ston prestar servetsch d'urgenza
 en il chantun confurm a lur pensum da lavur. *
-3
-
 Art. 30a *
 2. servetsch dentistic d'urgenza
 1
@@ -536,7 +542,11 @@ agens pazients.
 L'incumbensa dal servetsch dentistic d'urgenza è quella da garantir il provediment
 dentistic da la populaziun en cas da problems da la medischina dals dents ordaifer
 las uras d'avertura da la pratica. Il tractament sto vegnir restrenschì al cas d'urgenza.
+10
+
+500.010
 3
+
 Durant il servetsch dentistic d'urgenza sto la dentista u il dentist en servetsch
 tscherner ses lieu da dimora uschia, che la cuntanschibladad per telefon è garantida
 da tut temp e ch'il servetsch d'urgenza po vegnir ademplì a curta vista.
@@ -555,10 +565,7 @@ regiunal d'urgenza da l'organisaziun professiunala chantunala tenor sia regulazi
 sch'ellas ed els han lavurà durant 3 onns tar ina dentista u in dentist che ha la
 permissiun per pratitgar la professiun ed han pratitgà la professiun durant 3 onns en
 atgna responsabladad professiunala.
-
-10
-
-500.010
+7
 Dentistas e dentists che lavuran en differentas regiuns dal chantun, ston prestar
 servetsch d'urgenza en mintga regiun confurm a lur pensum da lavur al lieu da lavur
 respectiv.
@@ -573,8 +580,6 @@ servetsch d'urgenza cumplain en il chantun.
 En cas tenor l'alinea 9 po l'Uffizi da sanadad – suenter avair consultà
 l'organisaziun professiunala chantunala – permetter ina reducziun da l'obligaziun da
 prestar servetsch d'urgenza.
-7
-
 Art. 30b *
 Cunvegna da prestaziun cun l'Uniun grischuna da medis
 1
@@ -596,6 +601,9 @@ e)
 garantir contribuziuns als custs per acquistar e per mantegnair l'equipament
 per cas d'urgenza da las medias e dals medis che prestan servetsch d'urgenza.
 
+11
+
+500.010
 5.3. MANASCHIS DAL SECTUR DA SANADAD
 Art. 31
 Ospitals publics
@@ -609,9 +617,6 @@ Las obligaziuns da quità e da protecziun obligheschan ils manaschis dal sectur 
 sanadad da preservar las pazientas ed ils pazients da donns, e quai cun mesiras
 adattadas che tegnan quint dal potenzial da periclitaziun individual.
 
-11
-
-500.010
 6. Dretgs da las pazientas e dals pazients
 Art. 33
 Assistenza spirituala
@@ -637,6 +642,9 @@ Autoritad executiva
 L'uffizi da sanadad exequescha las incumbensas che la legislaziun federala davart il
 cumbat cunter malsognas transmissiblas attribuescha al chantun.
 
+12
+
+500.010
 8. Protecziun cunter radiaziuns nunionisantas en solariums ed en
 la cosmetica *
 Art. 36 *
@@ -647,7 +655,7 @@ exequescha l'Uffizi da sanadad las incumbensas ch'èn vegnidas attribuidas al
 chantun tras la legislaziun federala davart la protecziun cunter ils privels da las
 radiaziuns nunionisantas e dal sun.
 
-12
+13
 
 500.010
 
@@ -683,6 +691,10 @@ Conclus
 24-01-2023
 24-01-2023
 24-01-2023
+19-12-2023
+19-12-2023
+
+14
 
 Entrada en vigur
 01-01-2018
@@ -715,6 +727,8 @@ Entrada en vigur
 01-02-2023
 01-02-2023
 01-02-2023
+01-01-2024
+01-01-2024
 
 Element
 relasch
@@ -747,6 +761,8 @@ Art. 30b
 Art. 4 al. 1, a)
 Titel 8.
 Art. 36
+Art. 9 al. 2, d)
+Art. 9 al. 2, e)
 
 Modificaziun
 emprima versiun
@@ -778,6 +794,8 @@ integraziun
 integraziun
 midada
 integraziun
+integraziun
+midada
 integraziun
 
 Publicaziun en la CUL
@@ -811,8 +829,8 @@ Publicaziun en la CUL
 2023-001
 2023-001
 2023-001
-
-13
+2023-039
+2023-039
 
 500.010
 
@@ -825,6 +843,8 @@ Art. 4 al. 1, abis)
 Art. 9 al. 2, c)
 Art. 9 al. 2, c)
 Art. 9 al. 2, d)
+Art. 9 al. 2, d)
+Art. 9 al. 2, e)
 Art. 17 al. 2
 Art. 18 al. 3
 Art. 20 al. 1, c)
@@ -849,8 +869,6 @@ Art. 30b
 Titel 8.
 Art. 36
 
-14
-
 Conclus
 20-06-2017
 10-02-2020
@@ -859,6 +877,8 @@ Conclus
 10-02-2020
 26-01-2021
 26-01-2021
+19-12-2023
+19-12-2023
 10-02-2020
 10-02-2020
 10-02-2020
@@ -891,6 +911,8 @@ Entrada en vigur
 01-02-2020
 01-02-2021
 01-02-2021
+01-01-2024
+01-01-2024
 01-02-2020
 01-02-2020
 01-02-2020
@@ -921,6 +943,8 @@ integraziun
 midada
 integraziun
 midada
+midada
+integraziun
 midada
 integraziun
 integraziun
@@ -955,6 +979,8 @@ Publicaziun en la CUL
 2020-002
 2021-003
 2021-003
+2023-039
+2023-039
 2020-002
 2020-002
 2020-002
@@ -978,3 +1004,5 @@ Publicaziun en la CUL
 2021-016
 2023-001
 2023-001
+
+15
