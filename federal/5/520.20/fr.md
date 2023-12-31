@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/165"
 title: "Ordonnance du 11 mars 2016 sur la réquisition de constructions protégées et de lits pour la maîtrise de situations d'urgence en matière d'asile (ORCPL)"
 short: "ORCPL"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/165/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-165-20190401-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/165/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-165-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,17 @@ Ordonnance <br>sur la réquisition de constructions protégées et de lits pour 
 
 (ORCPL)
 
-du 11 mars 2016 (Etat le 1<sup>er</sup> avril 2019)
+du 11 mars 2016 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi)[^1],
+vu la loi fédérale du 20 décembre 2019 sur la protection de la population et sur la protection civile (LPPCi)[^1],[^2]
 
 arrête:
 
-###### Art. 1 Objet
+###### Art. 1[^3] Objet
 
-La présente ordonnance régit la réquisition par la Confédérations et les cantons de constructions protégées selon l’art. 50 LPPCi et de lits dans les abris publics selon l’art. 46, al. 3, LPPCi pour la maîtrise de situations d’urgence en matière d’asile.
+La présente ordonnance régit la réquisition par la Confédération et les cantons de constructions protégées au sens de l’art. 67 LPPCi et de lits dans les abris publics au sens de l’art. 61, al. 3, LPPCi pour la maîtrise de situations d’urgence en matière d’asile.
 
 ###### Art. 2 Réquisition
 
@@ -47,7 +47,7 @@ Les constructions protégées et les lits peuvent être réquisitionnés:
 
 - a. en cas de situation d’urgence en matière d’asile;
 - b. si aucune autre possibilité d’hébergement dans des conditions acceptables n’est disponible ou ne peut être mise à disposition à temps;
-- c. si des personnes astreintes au service de protection civile sont engagées selon l’art. 27, al. 1, let. a, ou al. 2, let. a, LPPCi pour la maîtrise de situations d’urgence en matière d’asile, et
+- c.[^4] si des personnes astreintes au service de protection civile sont engagées au sens de l’art. 46, al. 1, let. a, ou 2, LPPCi pour la maîtrise de situations d’urgence en matière d’asile, et
 - d. si les constructions protégées et les lits ne sont pas absolument nécessaires à la protection civile.
 
 <sup>2</sup> Les constructions protégées et les lits dont l’armée a besoin pour accomplir ses tâches ne peuvent pas faire l’objet d’une réquisition.
@@ -126,13 +126,20 @@ Les recours contre les décisions que l’OFPP prend en lien avec la réquisitio
 
 <sup>1</sup> L’OFPP ou l’autorité compétente en matière de protection civile du canton concerné statue sur les demandes en dommages-intérêts en cas de dommage ou de perte de la construction protégée et des lits.
 
-<sup>2</sup> Le droit d’ouvrir une action en dommages-intérêts se prescrit selon les règles fixées à l’art. 65, al. 1 et 4, LPPCi.
+<sup>2</sup> Le droit d’ouvrir une action en dommages-intérêts se prescrit selon les règles fixées à l’art. 83, al. 1 et 4, LPPCi.[^5]
 
 ###### Art. 13 Entrée en vigueur et durée de validité
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2016 et a effet jusqu’au 31 mars 2019.
 
-<sup>2</sup> Sa durée de validité est prolongée jusqu’au 31 décembre 2023.[^2]
+<sup>2</sup> Sa durée de validité est prolongée jusqu’au 31 décembre 2023.[^6]
+
+<sup>3</sup> Sa durée de validité est prolongée jusqu’au 31 décembre 2025.[^7]
 
 [^1]: RS 520.1
-[^2]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 887).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 22 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 541).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 22 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 541).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 22 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 541).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 22 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 541).
+[^6]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 887).
+[^7]: Introduit par le ch. I de l’O du 22 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 541).
