@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2023-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/3593/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/3781/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden \*
 
 (Gemeindegesetz, GemG)
 
-Vom 28.05.1970 (Stand 01.07.2023)
+Vom 28.05.1970 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -325,7 +325,7 @@ beschliesst:[^2]
 - b. das Personalrecht inklusive des Disziplinarrechts;
 - c. die eigene Rechnungs- und Geschäftsprüfung;
 - d. die Bereitstellung der berufsmässigen Führung von Mandaten;
-- e. die Kontrolle der Buchhaltung der Berufsbeistandschaft;
+- e. \* …
 - f. die Kostenverteilung unter den Gemeinden insbesondere für:
   -  die Kindes- und Erwachsenenschutzbehörde sowie von betroffenen Personen nicht bezahlbarer Entschädigungen und Spesenersatz für die Mandatsführung;
   -  Rückgriffsforderungen in Haftungsfällen;
@@ -2202,7 +2202,7 @@ GS 24.293
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16029)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18836)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -2795,6 +2795,8 @@ GS 24.293
 | 09.02.2023 | 01.07.2023 | § 103 Abs. 1<sup>bis</sup> | eingefügt | GS 2023.032 |
 | 09.02.2023 | 01.07.2023 | § 148 Abs. 3 | geändert | GS 2023.032 |
 | 09.02.2023 | 01.07.2023 | Anhang 1 | Inhalt geändert | GS 2023.032 |
+| 14.09.2023 | 01.01.2024 | § 34b<sup>bis</sup> Abs. 2, Bst. e. | aufgehoben | GS 2023.082 |
+| 14.09.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.082 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -2871,6 +2873,7 @@ GS 24.293
 | § 34b Abs. 1 | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
 | § 34b Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 34b<sup>bis</sup> | 08.03.2012 | 01.01.2013 | eingefügt | wg. GS 37.893 |
+| § 34b<sup>bis</sup> Abs. 2, Bst. e. | 14.09.2023 | 01.01.2024 | aufgehoben | GS 2023.082 |
 | § 34b<sup>bis</sup> Abs. 4, Bst. c. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | Titel 2.4.2 | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 34c | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
@@ -3387,6 +3390,7 @@ GS 24.293
 | Anhang 1 | 30.06.2022 | 01.01.2023 | Inhalt geändert | GS 2022.088 |
 | Anhang 1 | 15.09.2022 | 01.04.2023 | Inhalt geändert | GS 2023.018 |
 | Anhang 1 | 09.02.2023 | 01.07.2023 | Inhalt geändert | GS 2023.032 |
+| Anhang 1 | 14.09.2023 | 01.01.2024 | Inhalt geändert | GS 2023.082 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 27. September 1970 angenommen.
