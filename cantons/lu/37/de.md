@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2023-11-01"
-source: "https://www.lexfind.ch/tolv/232679/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen
-vom 6. Mai 2003 (Stand 1. November 2023)
+vom 6. Mai 2003 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -208,7 +208,7 @@ g. *
 h.
 i.
 j. *
-k.
+k. *
 l.
 m.
 n.
@@ -227,7 +227,7 @@ Gemeindeförderung,
 Organisation und Durchführung von Wahlen und Abstimmungen,
 Bürgerrechts- und Zivilstandswesen,
 Zivilsachen,
-Handelsregisterwesen,
+Handelsregisterwesen und Legalisationen,
 Archivwesen,
 Schutz und Sicherheit der Bevölkerung und ihrer Güter sowie Gewährleistung von
 Ruhe und Ordnung,
@@ -265,8 +265,7 @@ Herausgabe der amtlichen Publikationen,
 g.
 Organisation der offiziellen Anlässe des Regierungsrates und des Kantonsrates
 (Protokolldienst),
-h.
-Rechtskraftbescheinigungen und Legalisationen,
+h. * Rechtskraftbescheinigungen,
 i.
 zentrale Dienste (Postdienst, Telefonzentrale).
 1
@@ -401,8 +400,10 @@ Erlass
 § 6 Abs. 1, e.
 § 6 Abs. 1, g.
 § 6 Abs. 1, j.
+§ 6 Abs. 1, k.
 § 7 Abs. 1, bbis.
 § 7 Abs. 1, bbis.
+§ 7 Abs. 1, h.
 § 8 Abs. 1, a.
 § 8 Abs. 1, a., 3.
 § 8 Abs. 1, a., 6.
@@ -455,8 +456,10 @@ Beschlussdatum
 24.11.2015
 16.03.2007
 29.11.2005
+14.11.2023
 01.09.2015
 19.11.2019
+14.11.2023
 13.02.2004
 29.10.2013
 05.06.2007
@@ -509,8 +512,10 @@ Inkrafttreten
 01.01.2016
 01.07.2007
 01.01.2006
+01.01.2024
 01.10.2015
 01.01.2020
+01.01.2024
 01.04.2004
 01.01.2014
 01.01.2008
@@ -563,8 +568,10 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -617,8 +624,10 @@ G 2011 380
 G 2015 341
 G 2007 33
 G 2005 404
+G 2023-089
 G 2015 224
 G 2019-057
+G 2023-089
 G 2004 76
 G 2013 567
 G 2007 177
@@ -709,6 +718,8 @@ Beschlussdatum
 19.11.2019
 23.08.2021
 15.11.2022
+14.11.2023
+14.11.2023
 
 Inkrafttreten
 01.07.2003
@@ -763,6 +774,8 @@ Inkrafttreten
 01.01.2020
 01.09.2021
 01.11.2023
+01.01.2024
+01.01.2024
 
 Element
 Erlass
@@ -817,6 +830,8 @@ Erlass
 § 7 Abs. 1, bbis.
 § 8 Abs. 1, f., 1.
 § 8 Abs. 1, b., 5.
+§ 6 Abs. 1, k.
+§ 7 Abs. 1, h.
 
 Änderung
 Erstfassung
@@ -869,6 +884,8 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 
@@ -925,3 +942,5 @@ G 2019-057
 G 2019-057
 G 2021-055
 G 2022-067
+G 2023-089
+G 2023-089
