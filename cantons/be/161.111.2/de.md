@@ -3,185 +3,126 @@ jurisdiction: "BE"
 number: "161.111.2"
 title: "Reglement über Steuerung von Finanzen und Leistungen der Justiz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132711/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23642"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Reglement über Steuerung von Finanzen und Leistungen der Justiz (JFinR)
 
-161.111.2
-
-Reglement
-über Steuerung von Finanzen und Leistungen der Justiz (JFinR)
-vom 27.04.2010 (Stand 01.01.2011)
+vom 27.04.2010 (Stand 01.01.2024)
 
 Die Justizleitung des Kantons Bern,
-gestützt auf Artikel 18 Absatz 1 Buchstaben d, i und k des Gesetzes vom 11.
-Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG)1) sowie Artikel 36a Absatz 2 des Gesetzes vom 26. März 2002
-über die Steuerung von Finanzen und Leistungen (FLG) 2),
+
+gestützt auf Artikel 18 Absatz 1 Buchstaben d, k und m des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG)[^1], \*
+
 beschliesst:
 
-1 Allgemeines
-Art. 1
-Geltungsbereich und Gegenstand
-1
-Dieses Reglement gilt für die Gerichtsbehörden und die Staatsanwaltschaft.
-2
+# 1 Allgemeines
 
-a
-b
-c
+###### Art. 1 Geltungsbereich und Gegenstand
 
-Es regelt
-die Rechnungsführung,
-die Ausgabenbefugnisse,
-das Controlling.
+<sup>1</sup> Dieses Reglement gilt für die Gerichtsbehörden und die Staatsanwaltschaft.
 
-Art. 2
-Ergänzendes Recht
-1
-Soweit dieses Reglement nichts anderes bestimmt, gilt die Verordnung vom
-3. Dezember 2003 über die Steuerung von Finanzen und Leistungen 3) sinngemäss.
+<sup>2</sup> Es regelt
 
-2 Ausgabenbefugnisse
-Art. 3
-Obergericht, Verwaltungsgericht, Generalstaatsanwaltschaft
-1
-Das Obergericht, das Verwaltungsgericht und die Generalstaatsanwaltschaft
-bewilligen Ausgaben wie folgt:
-a
-b
-1)
+- a die Rechnungsführung,
+- b die Ausgabenbefugnisse,
+- c das Controlling.
 
-neue einmalige Ausgaben bis 250 000 Franken,
-neue wiederkehrende Ausgaben bis 50 000 Franken,
+###### Art. 2 Ergänzendes Recht
 
-BSG 161.1
-BSG 620.0
-3)
-BSG 621.1
-* Änderungstabellen am Schluss des Erlasses
-10-87
-2)
+<sup>1</sup> Soweit dieses Reglement nichts anderes bestimmt, gilt die Finanzhaushaltsverordnung vom 16. November 2022 (FHaV)[^2] sinngemäss. \*
 
-161.111.2
-c
-d
+# 2 Ausgabenbefugnisse
 
-2
+###### Art. 3 Obergericht, Verwaltungsgericht, Generalstaatsanwaltschaft
 
-gebundene einmalige Ausgaben bis 500 000 Franken,
-gebundene wiederkehrende Ausgaben bis 100 000 Franken.
+<sup>1</sup> Das Obergericht, das Verwaltungsgericht und die Generalstaatsanwaltschaft bewilligen Ausgaben wie folgt:
 
-Art. 4
+- a neue einmalige Ausgaben bis 250 000 Franken,
+- b neue wiederkehrende Ausgaben bis 50 000 Franken,
+- c gebundene einmalige Ausgaben bis 500 000 Franken,
+- d gebundene wiederkehrende Ausgaben bis 100 000 Franken.
 
-Vorsitzende der Justizleitung, Leiterin oder Leiter der Stabsstelle
-für Ressourcen
-1
-Die oder der Vorsitzende der Justizleitung sowie die Leiterin oder der Leiter
-der Stabsstelle für Ressourcen haben folgende Ausgabenbefugnisse:
-a
-b
-c
-d
+###### Art. 4 Vorsitzende der Justizverwaltungsleitung, Leiterin oder Leiter der Stabsstelle für Ressourcen \*
 
-neue einmalige Ausgaben bis 50 000 Franken,
-neue wiederkehrende Ausgaben bis 10 000 Franken,
-gebundene einmalige Ausgaben bis 100 000 Franken,
-gebundene wiederkehrende Ausgaben bis 20 000 Franken.
+<sup>1</sup> Die oder der Vorsitzende der Justizverwaltungsleitung sowie die Leiterin oder der Leiter der Stabsstelle für Ressourcen haben folgende Ausgabenbefugnisse: \*
 
-Art. 5
-Mehrjährige Verpflichtungskredite
-1
-Die Bewilligung von mehrjährigen Verpflichtungskrediten erfolgt durch die
-Justizleitung, sofern die Ausgabe gesamthaft 100 000 Franken übersteigt und
-nicht der Grosse Rat oder das Volk zuständig ist.
-Art. 6
-Ausgabenbewilligungen gemäss Artikel 48 Absatz 3 FLG
-1
-Ausgabenbewilligungen der Justizleitung für gebundene Ausgaben im Sinne
-von Artikel 48 Absatz 3 FLG werden von der Stabsstelle für Ressourcen der Finanzkommission des Grossen Rates, der Finanzkontrolle und der Finanzdirektion zur Kenntnis gebracht.
-Art. 7
-Übertragung von Ausgabenbefugnissen
-1
-Das Obergericht, das Verwaltungsgericht und die Generalstaatsanwaltschaft
-können ihre Ausgabenbefugnisse gemäss Artikel 4 ganz oder teilweise an Organisationseinheiten, die in ihren Geschäftsreglementen aufgeführt sind, oder
-an ihrer Aufsicht unterstellte Gerichts- bzw. Strafverfolgungsbehörden übertragen.
-2
+- a neue einmalige Ausgaben bis 50 000 Franken,
+- b neue wiederkehrende Ausgaben bis 10 000 Franken,
+- c gebundene einmalige Ausgaben bis 100 000 Franken,
+- d gebundene wiederkehrende Ausgaben bis 20 000 Franken.
 
-Übertragene Ausgabenbefugnisse sind umgehend der Finanzkontrolle zu
-melden.
-3
+###### Art. 5 Mehrjährige Verpflichtungskredite
 
-Die Justizleitung, das Obergericht, das Verwaltungsgericht und die Generalstaatsanwaltschaft können einem ihnen unterstellten Organ oder einer ihrer
-Aufsicht unterstellten Gerichts- oder Strafverfolgungsbehörde die Ausgabenbefugnisse beschränken oder entziehen.
+<sup>1</sup> Die Bewilligung von mehrjährigen Verpflichtungskrediten erfolgt durch die Justizverwaltungsleitung, sofern die Ausgabe gesamthaft 100 000 Franken übersteigt und nicht der Grosse Rat oder das Volk zuständig ist. \*
 
-3
+###### Art. 6 Ausgabenbewilligungen gemäss Artikel 30 Absatz 3 FHG[^3] \*
 
-161.111.2
+<sup>1</sup> Ausgabenbewilligungen der Justizverwaltungsleitung für gebundene Ausgaben im Sinne von Artikel 30 Absatz 3 FHG werden von der Stabsstelle für Ressourcen der Justizkommission des Grossen Rates, der Finanzkontrolle und der Finanzdirektion zur Kenntnis gebracht. \*
 
-3 Controlling
-Art. 8
-Steuerungsmassnahmen
-1
-Die Justizleitung beschliesst über die erforderlichen Steuerungsmassnahmen
-sowohl bezüglich der Leistungen als auch der verfügbaren Mittel.
-Art. 9
-Controlling der Einheiten
-1
-Das Obergericht, das Verwaltungsgericht, die Generalstaatsanwaltschaft und
-die rechnungsführenden Organisationseinheiten richten ihr Controlling auf dasjenige der Justizleitung bzw. des Regierungsrates aus.
+###### Art. 7 Übertragung von Ausgabenbefugnissen
 
-4 Inkrafttreten
-Art. 10
-1
-Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+<sup>1</sup> Das Obergericht, das Verwaltungsgericht und die Generalstaatsanwaltschaft können ihre Ausgabenbefugnisse gemäss Artikel 3 ganz oder teilweise an Organisationseinheiten, die in ihren Geschäftsreglementen aufgeführt sind, oder an ihrer Aufsicht unterstellte Gerichts- bzw. Strafverfolgungsbehörden übertragen. \*
 
-Bern, 27. April 2010
+<sup>2</sup> Übertragene Ausgabenbefugnisse sind umgehend der Finanzkontrolle zu melden.
 
-Im Namen der Justizleitung
-Der Vorsitzende: Trenkel
-Der Leiter der Stabsstelle für Ressourcen:
-Cappis
+<sup>3</sup> Die Justizverwaltungsleitung, das Obergericht, das Verwaltungsgericht und die Generalstaatsanwaltschaft können einem ihnen unterstellten Organ oder einer ihrer Aufsicht unterstellten Gerichts- oder Strafverfolgungsbehörde die Ausgabenbefugnisse beschränken oder entziehen. \*
 
-161.111.2
+# 3 Controlling
 
-4
+###### Art. 8 Steuerungsmassnahmen
+
+<sup>1</sup> Die Justizverwaltungsleitung beschliesst über die erforderlichen Steuerungsmassnahmen sowohl bezüglich der Leistungen als auch der verfügbaren Mittel. \*
+
+###### Art. 9 Controlling der Einheiten
+
+<sup>1</sup> Das Obergericht, das Verwaltungsgericht, die Generalstaatsanwaltschaft und die rechnungsführenden Organisationseinheiten richten ihr Controlling auf dasjenige der Justizverwaltungsleitung bzw. des Regierungsrates aus. \*
+
+# 4 Inkrafttreten
+
+###### Art. 10
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+
+Bern, 27. April 2010 Im Namen der Justizleitung Der Vorsitzende: Trenkel Der Leiter der Stabsstelle für Ressourcen: Cappis
 
 Änderungstabelle - nach Beschluss
-Beschluss
-27.04.2010
 
-Inkrafttreten
-01.01.2011
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-10-87
-
-5
-
-161.111.2
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 27.04.2010 | 01.01.2011 | Erlass | Erstfassung | 10-87 |
+| 09.11.2023 | 01.01.2024 | Ingress | geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 2 Abs. 1 | geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 4 | Titel geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 4 Abs. 1 | geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 5 Abs. 1 | geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 6 | Titel geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 6 Abs. 1 | geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 7 Abs. 1 | geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 7 Abs. 3 | geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 8 Abs. 1 | geändert | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 9 Abs. 1 | geändert | 23-096 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-27.04.2010
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.04.2010 | 01.01.2011 | Erstfassung | 10-87 |
+| Ingress | 09.11.2023 | 01.01.2024 | geändert | 23-096 |
+| Art. 2 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-096 |
+| Art. 4 | 09.11.2023 | 01.01.2024 | Titel geändert | 23-096 |
+| Art. 4 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-096 |
+| Art. 5 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-096 |
+| Art. 6 | 09.11.2023 | 01.01.2024 | Titel geändert | 23-096 |
+| Art. 6 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-096 |
+| Art. 7 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-096 |
+| Art. 7 Abs. 3 | 09.11.2023 | 01.01.2024 | geändert | 23-096 |
+| Art. 8 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-096 |
+| Art. 9 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-096 |
 
-Inkrafttreten
-01.01.2011
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-10-87
+[^1]: BSG 161.1
+[^2]: BSG 621.1
+[^3]: BSG 620.0
