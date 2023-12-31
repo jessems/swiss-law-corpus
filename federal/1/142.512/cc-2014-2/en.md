@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinance of 18 December 2013 on the Central Visa Information System and the National Visa System (Visa Information System-Ordinance, VISO)"
 short: "VISO"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2014-2-20230901-en-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Central Visa Information System and the National Visa System
 
 (Visa Information System Ordinance, VISO)
 
-of 18 December 2013 (Status as of 1 September 2023)
+of 18 December 2013 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -461,7 +461,7 @@ Liability for loss or damage in connection with the operation of ORBIS is govern
 Data security is governed by:
 
 - a. [^68] the DPO[^69];
-- b.[^70] the Cyber Risks Ordinance of 27 May 2020[^71];
+- b.[^70] the Information Security Ordinance of 8 November 2023[^71];
 - c.[^72] ...
 
 ###### Art. 35 Statistics
@@ -571,7 +571,8 @@ Organisational units
 - – I: Information Technology Section and Statistics Service, Admission and Residence Section and Entry Section
 - – II: Registrar's Office, Asylum Division, Employment Market Admission Section
 - CRO: Civil register offices, their supervisory authorities and the Federal Civil Status Office
-- CCO: Central Compensation Office
+
+## CCO: Central Compensation Office
 
 | Type of data field | SEM I | SEM II | MIGRA | BORPO | CAPO | CRO | Fedpol | NDB | FAC | RA Per St | RA Loc St | FDFA | CCO | FOJ | FTA | FOCBS |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -854,8 +855,8 @@ Annex 4
 [^67]: SR 170.32
 [^68]: Amended by Annex 2 No II 7 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
 [^69]: SR 235.11
-[^70]: Amended by Annex No 3 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
-[^71]: SR 120.73
+[^70]: Amended by Annex 2 No II 5 of the Information Security Ordinance of 8 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 735).
+[^71]: SR 128.1
 [^72]: Repealed by Annex No 4 of the O of 24 Feb. 2021, with effect from 1 April 2021 (AS 2021 132).
 [^73]: Amended by No II of the O of 2 Sept. 2015, in force since 1 Oct. 2015 (AS 2015 3047).
 [^74]: See footnote to Art. 2 let. a.
