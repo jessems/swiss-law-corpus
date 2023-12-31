@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "811.15"
-title: "Regierungsbeschluss über Tarife der Quellensteuer für das Jahr 2023"
+title: "Regierungsbeschluss über Tarife der Quellensteuer für das Jahr 2024"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.15/versions/3428/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.15/versions/3567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15707"
 format: "lexwork"
 ---
 
 811.15
 
-Regierungsbeschluss<br>über Tarife der Quellensteuer für das Jahr 2023
+Regierungsbeschluss<br>über Tarife der Quellensteuer für das Jahr 2024
 
-vom 06.12.2022 (Stand 01.01.2023)
+vom 05.12.2023 (Stand 01.01.2024)
 
 Die Regierung des Kantons St.Gallen
 
@@ -27,35 +27,35 @@ als Beschluss:[^3]
 
 <sup>1</sup> Die Quellensteuer auf Einkünften von natürlichen Personen wird erhoben:
 
-- a) für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben, nach dem Tarifcode A[^4] 2023;
-- b) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist, nach dem Tarifcode B[^5] 2023;
-- c) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen beide Ehegatten erwerbstätig sind, nach dem Tarifcode C[^6] 2023;
-- d) für Personen, die im vereinfachten Abrechnungsverfahren nach Art. 122<sup>bis</sup> bis 122<sup>quater</sup> des Steuergesetzes[^7] besteuert werden, nach dem Tarifcode E[^8] 2023;
-- e) für Ersatzeinkünfte, die nicht über die Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt werden, nach dem Tarifcode G[^9] 2023;
-- f) für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, nach dem Tarifcode H[^10] 2023;
-- g) für Grenzgänger aus Deutschland[^11], welche die Voraussetzungen für den Tarifcode A erfüllen, nach dem Tarifcode L[^12] 2023;
-- h) für Grenzgänger aus Deutschland[^13], welche die Voraussetzungen für den Tarifcode B erfüllen, nach dem Tarifcode M[^14] 2023;
-- i) für Grenzgänger aus Deutschland[^15], welche die Voraussetzungen für den Tarifcode C erfüllen, nach dem Tarifcode N[^16] 2023;
-- j) für Grenzgänger aus Deutschland[^17], welche die Voraussetzungen für den Tarifcode H erfüllen, nach dem Tarifcode P[^18] 2023;
-- k) für Grenzgänger aus Deutschland[^19], welche die Voraussetzungen für den Tarifcode G erfüllen, nach dem Tarifcode Q[^20] 2023.
+- a) für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben, nach dem Tarifcode A[^4] 2024;
+- b) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist, nach dem Tarifcode B[^5] 2024;
+- c) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen beide Ehegatten erwerbstätig sind, nach dem Tarifcode C[^6] 2024;
+- d) für Personen, die im vereinfachten Abrechnungsverfahren nach Art. 122<sup>bis</sup> bis 122<sup>quater</sup> des Steuergesetzes[^7] besteuert werden, nach dem Tarifcode E[^8] 2024;
+- e) für Ersatzeinkünfte, die nicht über die Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt werden, nach dem Tarifcode G[^9] 2024;
+- f) für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, nach dem Tarifcode H[^10] 2024;
+- g) für Grenzgänger aus Deutschland[^11], welche die Voraussetzungen für den Tarifcode A erfüllen, nach dem Tarifcode L[^12] 2024;
+- h) für Grenzgänger aus Deutschland[^13], welche die Voraussetzungen für den Tarifcode B erfüllen, nach dem Tarifcode M[^14] 2024;
+- i) für Grenzgänger aus Deutschland[^15], welche die Voraussetzungen für den Tarifcode C erfüllen, nach dem Tarifcode N[^16] 2024;
+- j) für Grenzgänger aus Deutschland[^17], welche die Voraussetzungen für den Tarifcode H erfüllen, nach dem Tarifcode P[^18] 2024;
+- k) für Grenzgänger aus Deutschland[^19], welche die Voraussetzungen für den Tarifcode G erfüllen, nach dem Tarifcode Q[^20] 2024.
 
-nGS 2022-070
+nGS 2023-081
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2022-070 | 06.12.2022 | 01.01.2023 |
+| Erlass | Grunderlass | 2023-081 | 05.12.2023 | 01.01.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 06.12.2022 | 01.01.2023 | Erlass | Grunderlass | 2022-070 |
+| 05.12.2023 | 01.01.2024 | Erlass | Grunderlass | 2023-081 |
 
 [^1]: sGS 811.1.
 [^2]: sGS 811.11.
-[^3]: In Vollzug ab 1. Januar 2023.
+[^3]: In Vollzug ab 1. Januar 2024.
 [^4]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
 [^5]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
 [^6]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
@@ -63,13 +63,13 @@ nGS 2022-070
 [^8]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
 [^9]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
 [^10]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
-[^11]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
+[^11]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
 [^12]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
-[^13]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
+[^13]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
 [^14]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
-[^15]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
+[^15]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
 [^16]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
-[^17]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
+[^17]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
 [^18]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
-[^19]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
+[^19]: Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), SR 0.672.913.62.
 [^20]: In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
