@@ -4,8 +4,8 @@ sr: "531.215.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/311"
 title: "Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Dünger (Düngerpflichtlagerverordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-311-20220101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-311-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Pflichtlagerhaltung von Dünger
 
 (Düngerpflichtlagerverordnung)
 
-vom 10. Mai 2017 (Stand am 1. Januar 2022)
+vom 10. Mai 2017 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -111,7 +111,7 @@ Anhang
 | ex 2827.1000 | Ammoniumchlorid zu Düngzwecken |
 | ex 2834.2100 | Kaliumnitrat zu Düngzwecken |
 | ex 2834.2900 | Magnesiumnitrat und Calciumnitrat zu Düngzwecken |
-| 3102.1000/9090 | Stickstoffdüngemittel |
+| 3102.1000/9000 | Stickstoffdüngemittel |
 | ex 3105.2000/5900, 9000 | Stickstoff-, phosphat- und kalihaltige Produkte |
 
 ## 2 Grenzmenge für den Abschluss eines Pflichtlagervertrags
