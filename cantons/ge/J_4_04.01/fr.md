@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224712/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide soci
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 1er janvier 2024
 
 Règlement d'exécution de la loi
 sur l'insertion et l'aide sociale
@@ -58,7 +58,7 @@ Montants destinés à la couverture des besoins de base
 
 Art. 2
 Forfait mensuel pour l’entretien
-1 La prestation mensuelle de base s'élève, pour une personne, à 1 006 francs.(33) Ce montant est multiplié par :
+1 La prestation mensuelle de base s'élève, pour une personne, à 1 031 francs.(34) Ce montant est multiplié par :
 a) 1,53 s’il s’agit de 2 personnes;
 b) 1,86 s’il s’agit de 3 personnes;
 c) 2,14 s’il s’agit de 4 personnes;
@@ -80,31 +80,20 @@ l) divers.
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
-Art. 3
-Loyers et charges
+Art. 3(34) Loyers et charges
 1 Le loyer et les charges locatives ainsi que les éventuels frais de téléréseau sont pris en compte intégralement,
 conformément au bail et à la convention de chauffage, jusqu'à concurrence des montants maximaux suivants :
-a) jusqu'à 1 100 francs pour un groupe familial composé d'une personne sans enfants à charge;
-b) jusqu'à 1 300 francs pour un groupe familial composé de deux personnes sans enfants à charge ou pour
-un groupe familial composé d'une personne, sans droit de garde suite à une séparation ou à un divorce
-mais accueillant régulièrement son ou ses enfants pendant une partie de la semaine ou des congés
-scolaires;
-c) jusqu'à 1 500 francs pour un groupe familial composé d'une ou de deux personnes et d'un enfant à charge;
-d) jusqu'à 1 650 francs pour un groupe familial composé d'une ou de deux personnes et de deux enfants à
-charge;
-e) jusqu'à 1 800 francs pour un groupe familial composé d'une ou de deux personnes et de trois enfants à
-charge;
-f) pour un groupe familial comprenant plus de trois enfants à charge, un montant de 150 francs par enfant
-supplémentaire pourra être pris en compte.(7)
-2 Lorsque le loyer effectif est supérieur aux montants maximaux admis, il sera pris en charge, à concurrence
-d’un montant ne dépassant pas le 120% des montants maximaux admis, jusqu’à l’échéance contractuelle la
-plus proche, pour autant que le bénéficiaire mette tout en œuvre pour trouver rapidement une solution de
-relogement dont le coût se situe dans les montants maximaux admis. A défaut de telles démarches avérées, le
-loyer pris en compte sera ramené aux montants maximaux admis.
-3 Au-delà de l’échéance contractuelle, les montants maximaux admis s’appliquent.
-4 L’allocation de logement est déduite du loyer réel, et non des montants maximaux admis.
-5 Le paiement du loyer fait l'objet d'un contrôle mensuel systématique. Sans preuve du paiement, les loyers
-suivants ne sont plus pris en compte.(28)
+a) jusqu'à 1 465 francs pour un groupe familial composé d'une personne sans enfants à charge;
+b) jusqu'à 1 735 francs pour un groupe familial composé de 2 personnes sans enfants à charge ou pour un
+groupe familial composé d'une personne, sans droit de garde suite à une séparation ou à un divorce mais
+accueillant régulièrement son ou ses enfants pendant une partie de la semaine ou des congés scolaires;
+c) jusqu'à 1 925 francs pour un groupe familial composé d'une ou de 2 personnes et d'un enfant à charge;
+d) jusqu'à 2 100 francs pour un groupe familial composé d'une ou de 2 personnes et de 2 enfants à charge;
+e) jusqu'à 2 250 francs pour un groupe familial composé d'une ou de 2 personnes et de 3 enfants à charge;
+f) pour un groupe familial comprenant plus de 3 enfants à charge, un montant de 150 francs par enfant
+supplémentaire peut être pris en compte.
+2 L’allocation de logement est déduite du loyer réel, et non des montants maximaux admis.
+3 Le paiement du loyer fait l'objet d'un contrôle mensuel systématique.
 Art. 4(22)
 
 Prime d’assurance-maladie obligatoire des soins
@@ -141,18 +130,20 @@ LAMal à titre d'avance. Ce montant est remboursé par le bénéficiaire au serv
 L'Hospice général est chargé de son encaissement, pour le compte du service de l'assurance-maladie. Lorsque
 le bénéficiaire refuse de rembourser le montant de cette avance, le complément d'aide sociale n'est pas octroyé
 et il est mis fin à l'avance.
-Source SILGENEVE PUBLIC, 2
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
 Art. 4A(7) Pensions alimentaires et contributions d'entretien
 1 En application de l'article 22, alinéa 3, de la loi, les pensions alimentaires ainsi que les contributions d'entretien
 fixées par le juge ou une autorité compétente sont prises en compte contre remise des justificatifs de versement
 et à concurrence des montants fixés par la loi sur l'avance et le recouvrement des pensions alimentaires, du 22
 avril 1977, et son règlement d'application, du 30 mars 2022, pour autant qu'elles aient été régulièrement versées
-par le débiteur avant l'ouverture de son droit à l'aide sociale. (32)
+par le débiteur avant l'ouverture de son droit à l'aide sociale.(32)
 2 Ne sont pas pris en compte les montants versés en remboursement d'arriérés de pensions alimentaires et de
 contributions d'entretien, que celles-ci fassent ou non l'objet de poursuites.
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
 3 Le paiement des pensions alimentaires et des contributions d'entretien fait l'objet d'un contrôle systématique.
+
 Sans preuve du paiement, ces montants ne sont pas pris en compte dans les charges du mois suivant et les
 montants indûment perçus doivent être restitués.(28)
 4 Dans les situations où un dossier est déjà ouvert auprès du service cantonal d'avance et de recouvrement des
@@ -205,16 +196,16 @@ mensuelles);
 d) 175 francs par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures de travail
 mensuelles);
 e) 200 francs par mois pour une activité égale ou supérieure à 90% (157 heures de travail et plus par mois).(28)
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
 Frais liés à une activité non rémunérée
-bénéficiaire qui fournit une activité non rémunérée, telle que travail bénévole ou participation à des
+6 Le bénéficiaire qui fournit une activité non rémunérée, telle que travail bénévole ou participation à des
 programmes d'intégration ou de qualification, est mis au bénéfice d'une indemnité forfaitaire mensuelle,
 destinée à couvrir les frais supplémentaires liés à l'exercice d'une telle activité. Cette indemnité est fixée selon
 l'échelle suivante :
 a) 50 francs par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures d'activité
 mensuelles);
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
 b) 100 francs par mois pour une activité égale ou supérieure à 60% (de 104 heures à 138 heures d'activité
 mensuelles);
 c) 150 francs par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).(28)
@@ -227,7 +218,6 @@ lucrative salariée ou pour des raisons sociales. Il en va de même pendant le s
 mesures professionnelles, telles que les stages en entreprise ou les périodes de formation. Exceptionnellement,
 pour des motifs professionnels ou d'insertion professionnelle, les frais de garde concernant des enfants
 scolarisés de moins de 13 ans sont pris en charge.(28)
-6 Le
 
 Section 3
 
@@ -273,17 +263,16 @@ Franchise sur le revenu provenant d’une activité lucrative
 1 En application de l'article 22, alinéa 2, lettre f, de la loi, une franchise mensuelle sur le revenu provenant d’une
 activité lucrative, à l'exception du revenu provenant d’un apprentissage ou d’un stage de formation rémunéré,
 est accordée aux personnes qui ont 18 ans et plus.
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
 2 Cette franchise s’élève à :
-
 a) 300 francs par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures d'activité
 mensuelles);
 b) 350 francs par mois pour une activité égale ou supérieure à 60% (de 104 heures à 121 heures d'activité
 mensuelles);
 c) 400 francs par mois pour une activité égale ou supérieure à 70% (de 122 heures à 138 heures d'activité
 mensuelles);
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
 d) 450 francs par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures d'activité
 mensuelles);
 e) 500 francs par mois pour une activité égale ou supérieure à 90% (157 heures d'activité et plus par mois).
@@ -307,9 +296,12 @@ et 21B de la loi, sont prises en charge sur présentation du décompte établi p
 suivantes.(22)
 Frais dentaires
 4 Les soins dentaires de base ou effectués en urgence sont pris en charge sans devis, à concurrence de
-500 francs par année civile et par personne, sur présentation des factures. Dans les autres cas, un devis
-préalable au traitement doit être soumis au dentiste-conseil de l’Hospice général pour accord avant toute prise
-en charge.(28)
+750 francs par année civile et par personne, sur présentation des factures. Dans les autres cas, un devis
+préalable au traitement doit être soumis au dentiste-conseil de l'Hospice général pour accord avant toute prise
+en charge.(35)
+4bis Les soins dentaires sont pris en charge par l'Hospice général dans la mesure où il s’agit d’un traitement
+simple, économique et adéquat. Ils sont pris en charge sur la base du catalogue de prestations reconnu par les
+assurances AA/AM/AI et à une valeur du point fixée à 1 franc.(35)
 Frais de lunettes ou de lentilles
 5 Une participation de 400 francs au maximum est accordée tous les deux ans pour les frais de lunettes ou de
 lentilles de contact, frais de réparation inclus, attestés par ordonnance médicale.
@@ -339,11 +331,11 @@ a) 400 francs au maximum, par année civile et par enfant, pour des camps de vac
 d'une éventuelle réduction ou participation qui doit obligatoirement être demandée;
 b) les frais effectifs pour camps scolaires, après participation demandée à l'école;
 c) les frais effectifs pour centres aérés ou journées Croix-Rouge;
+d) les frais de repas ou de restaurant scolaire, à hauteur de 50% maximum du coût facturé, si les deux parents
+sont dans l’incapacité, pour des raisons professionnelles ou sociales, de s’occuper de l’enfant;(28)
 Source SILGENEVE PUBLIC, 5
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
-d) les frais de repas ou de restaurant scolaire, à hauteur de 50% maximum du coût facturé, si les deux parents
-sont dans l’incapacité, pour des raisons professionnelles ou sociales, de s’occuper de l’enfant; (28)
 e) les frais effectifs d’accueil parascolaire, après réception de la décision de réduction accordée par
 l’organisme chargé du parascolaire, si les deux parents sont dans l’incapacité, pour des raisons
 professionnelles ou sociales, de s’occuper de l’enfant;(28)
@@ -402,15 +394,14 @@ b) le loyer correspond au montant du loyer réel, à concurrence du montant maxi
 présent règlement pour le nombre de personnes de la communauté, multiplié par le nombre de personnes
 assistées et divisé par le nombre de personnes de la communauté.
 3 La présente disposition s'applique au concubin exclu du groupe familial en application de l'article 14 du
-règlement relatif aux prestations complémentaires familiales, du 27 juin 2012. (11)
+règlement relatif aux prestations complémentaires familiales, du 27 juin 2012.(11)
 Art. 11
-
 Cohabitation
+En application de l'article 26, alinéa 2, de la loi, le forfait mensuel pour l’entretien et la participation au loyer du
+bénéficiaire qui habite avec une autre personne, sans constituer un couple de concubins, sans être lié par un
 Source SILGENEVE PUBLIC, 6
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
-En application de l'article 26, alinéa 2, de la loi, le forfait mensuel pour l’entretien et la participation au loyer du
-bénéficiaire qui habite avec une autre personne, sans constituer un couple de concubins, sans être lié par un
 partenariat enregistré ou sans former ménage commun au sens de l’article 10 du présent règlement, sont
 calculés selon les modalités suivantes :
 a) le forfait pour l’entretien correspond au montant du forfait mensuel de base prévu pour le nombre de
@@ -450,7 +441,7 @@ bénéfice des suppléments d’intégration prévus par l'article 7A.(28)
 4 L’étudiant de moins de 25 ans ou la personne en formation qui fait ménage commun avec son père et/ou sa
 mère est intégré au groupe familial de celui-ci.
 5 Sont au bénéfice de l'aide ordinaire :
-a) les personnes en formation dans une filière professionnelle du degré secondaire II (23) (attestation fédérale
+a) les personnes en formation dans une filière professionnelle du degré secondaire II(23) (attestation fédérale
 ou certificat fédéral de capacité) ou tertiaire B(23) (écoles professionnelles supérieures);
 b) les étudiants ou personnes en formation dont le groupe familial compte un ou plusieurs enfants mineurs à
 charge.(3)
@@ -477,12 +468,14 @@ Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les 
 qui a le droit d’y rester après la fin d’un emploi d’une durée inférieure à une année, en vertu de l’Accord entre
 la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la
 libre circulation des personnes ainsi que de la convention instituant l’Association européenne de libre échange.
+Art. 16
+
+Personnes exerçant une activité lucrative indépendante
 Source SILGENEVE PUBLIC, 7
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
-Art. 16
-Personnes exerçant une activité lucrative indépendante
 1 Peut être mise au bénéfice de prestations d’aide financière ordinaire, à l’exception des prestations à caractère
+
 incitatif, la personne qui exerce une activité lucrative indépendante.
 2 L’aide financière est accordée pendant une durée maximale de 6 mois. En cas d’incapacité de travail du
 bénéficiaire, les prestations peuvent être accordées pendant une durée maximale de 9 mois. Il n'est pas tenu
@@ -494,7 +487,7 @@ Personnes étrangères sans autorisation de séjour
 1 Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19
 du présent règlement, la personne étrangère non titulaire d’une autorisation de séjour qui remplit les conditions
 cumulatives suivantes :
-a) s’annoncer à l’office cantonal de la population et des migrations (17) (ci-après : l’office);
+a) s’annoncer à l’office cantonal de la population et des migrations(17) (ci-après : l’office);
 b) obtenir de l’office une attestation l’autorisant à séjourner pendant le temps nécessaire à l’examen de sa
 demande.
 2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès du Tribunal administratif
@@ -532,17 +525,18 @@ Aide financière(10)
 loi, dont il fait partie.
 2 Elle comprend les prestations mensuelles suivantes :(3)
 a) le forfait d'entretien, soit :
-– 331 francs s'il s'agit de 1 personne,
-– 575 francs s'il s'agit de 2 personnes,
-– 769 francs s'il s'agit de 3 personnes,
-– 891 francs s'il s'agit de 4 personnes,
-– 102 francs supplémentaires par enfant dès 5 personnes;(6)
+– 350 francs s'il s'agit de 1 personne,
+– 607 francs s'il s'agit de 2 personnes,
+– 812 francs s'il s'agit de 3 personnes,
+– 940 francs s'il s'agit de 4 personnes,
+– 108 francs supplémentaires par enfant dès 5 personnes;(34)
 b) l'argent de poche, soit :
-– 90 francs par personne âgée de 17 ans et plus,
-– 36 francs par enfant âgé de 11 à 16 ans;
-c) les frais de vêtements de 36 francs par personne, enfant ou adulte;
+– 95 francs par personne âgée de 17 ans et plus,
+– 38 francs par enfant âgé de 11 à 16 ans;(34)
+c) les frais de vêtements de 38 francs par personne, enfant ou adulte;(34)
 d) pour les frais de transport, un abonnement mensuel des transports publics genevois selon classe d’âge
 est remis en nature;
+
 Source SILGENEVE PUBLIC, 8
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
@@ -558,7 +552,7 @@ h) l'allocation de régime au sens de l'article 5, alinéa 2.(7)
 3 Les personnes qui perçoivent une aide financière exceptionnelle en application de l'alinéa 2 ont droit à la prise
 en charge :
 a) des franchises et quote-part, au sens de l'article 9, alinéa 2, sur présentation du décompte de prestations;
-b) des frais dentaires au sens de l'article 9, alinéa 4;
+b) des frais dentaires au sens de l'article 9, alinéas 4 et 4bis;(35)
 c) des frais de lunettes ou de lentilles au sens de l'article 9, alinéa 5;
 d) des frais spéciaux dus à la maladie ou au handicap au sens de l'article 9, alinéa 6;
 e) de la prime d'assurance responsabilité civile et inventaire du ménage et de la franchise pour les sinistres
@@ -645,7 +639,7 @@ Autres prestations
 
 Art. 22
 Prestations servies par le service des prestations complémentaires(2)
-1 Le service des prestations complémentaires (2) reçoit et instruit les demandes de prestations visées par l'article
+1 Le service des prestations complémentaires(2) reçoit et instruit les demandes de prestations visées par l'article
 3, alinéa 2, de la loi, procède aux calculs, rend les décisions et verse les prestations. Le versement de ces
 prestations émarge à son propre budget.
 2 Les prestations d'aide financière versées aux personnes qui séjournent durablement dans un établissement
@@ -902,17 +896,17 @@ Prestations en fonction de la situation personnelle
 les personnes malades au bénéfice d'un certificat médical établi par le Centre de santé migrants des Hôpitaux
 universitaires de Genève, les mineurs non accompagnés ou les personnes âgées sont logées dans des foyers
 pour requérants d'asile adaptés à leur situation.
-2 En dérogation à l'article 24, lettre b, elles peuvent toucher des prestations financières de 10 francs par jour
+2 En dérogation à l'article 24, lettre b, elles peuvent toucher des prestations financières de 11 francs par jour
 destinées à couvrir les frais de nourriture. Les prestations financières sont adaptées en fonction de la
 composition du groupe familial, jusqu'à concurrence de :
-a) 17,50 francs pour 2 personnes;
-b) 23,00 francs pour 3 personnes;
-c) 27,00 francs pour 4 personnes;
-d) 30,00 francs pour 5 personnes.
-Au-delà de 5 personnes, les prestations sont fixées sur la base de l'ensemble des éléments de la situation. (1)
-Art. 26(1) Prestations en fonction de la durée
+a) 20 francs pour 2 personnes;
+b) 26 francs pour 3 personnes;
+c) 30 francs pour 4 personnes;
+d) 33 francs pour 5 personnes.
+Au-delà de 5 personnes, les prestations sont fixées sur la base de l'ensemble des éléments de la situation. (34)
+Art. 26(34) Prestations en fonction de la durée
 Les personnes au bénéfice de l'aide d'urgence depuis plus de 12 mois peuvent recevoir, en dérogation à l'article
-24, lettre b, des prestations financières de 10 francs par jour destinées à couvrir les frais de nourriture, sous
+24, lettre b, des prestations financières de 11 francs par jour destinées à couvrir les frais de nourriture, sous
 réserve de l'article 27, alinéa 1. Les prestations financières sont adaptées en fonction de la composition du
 groupe familial, en application de l'article 25, alinéa 2.
 Art. 27
@@ -953,8 +947,8 @@ vue du retour.
 la couverture d'une assurance obligatoire des soins, en application de l’article 92d de l’ordonnance fédérale sur
 l’assurance-maladie, du 27 juin 1995, avec prise en charge de la prime, franchise et quote-part, moyennant
 affiliation auprès d’un assureur faisant partie du réseau de soins asile.
-Art. 29B(1) Prestations d'aide financière
-Un montant de 10 francs par jour est versé, destiné à couvrir les frais de nourriture. Ces prestations sont
+Art. 29B(34) Prestations d'aide financière
+Un montant de 11 francs par jour est versé, destiné à couvrir les frais de nourriture. Ces prestations sont
 adaptées en fonction de la composition du groupe familial, en application de l'article 25, alinéa 2.
 Art. 29C(1) Prestations en fonction du comportement
 1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne
@@ -1004,7 +998,7 @@ donnant droit à l'aide d'urgence.(28)
 Source SILGENEVE PUBLIC, 15
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
-4 La durée de l'aide correspond à la durée de la validité du document de contrôle établi par l'office.(28)
+4 La durée de l'aide correspond à la durée de la validité du document de contrôle établi par l'office. (28)
 
 Art. 32
 Information
@@ -1036,11 +1030,11 @@ Taux de réduction applicables
 durée maximale de 12 mois.
 2 En cas de manquement aux devoirs imposés par la loi, le forfait pour l’entretien de la personne fautive est
 réduit de 15% et toutes ses prestations circonstancielles sont supprimées, à l'exception de la participation aux
-frais médicaux et aux frais dentaires, au sens de l'article 9, alinéas 2 à 4, du présent règlement.
+frais médicaux et aux frais dentaires, au sens de l'article 9, alinéas 2 à 4bis, du présent règlement.(35)
 3 En cas de manquement grave, le forfait pour l'entretien de la personne fautive est réduit aux montants définis
 par l’article 19 du présent règlement et toutes ses prestations circonstancielles sont supprimées, à l'exception
-de la participation aux frais médicaux et aux frais dentaires, au sens de l'article 9, alinéas 2 à 4, du présent
-règlement.
+de la participation aux frais médicaux et aux frais dentaires, au sens de l'article 9, alinéas 2 à 4 bis, du présent
+règlement.(35)
 4 Le degré de réduction est fixé en tenant compte des circonstances du cas d’espèce.
 
 Chapitre VIII
@@ -1300,6 +1294,9 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 31. n.t. : 16/2, 16/3
 32. n.t. : 4A/1
 33. n.t. : 2/1 phr. 1
+34. n.t. : 2/1 phr. 1, 3, 19/2a, 19/2b, 19/2c,
+25/2, 26, 29B
+35. n. : 9/4bis; n.t. : 9/4, 19/3b, 35/2, 35/3
 
 12.03.2014
 15.05.2014
@@ -1350,9 +1347,15 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 26.01.2022
 30.03.2022
 09.11.2022
+18.10.2023
 
 01.01.2022
 06.04.2022
 01.01.2023
+01.01.2024
+
+01.11.2023
+
+01.01.2024
 
 Source SILGENEVE PUBLIC, 19
