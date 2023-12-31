@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2021-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2974/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/3541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Kantonspolizei
 
 (PolG)
 
-vom 11.11.2016 (Stand 01.10.2021)
+vom 11.11.2016 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -544,6 +544,8 @@ verordnet:[^1]
 
 <sup>3</sup> Die Datenbearbeitung, die zum Erfüllen der Aufgaben der gerichtlichen Polizei dient oder gedient hat, wird in der StPO, im EGStPO, im Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz und im Gesetz über die Akten der gerichtlichen Polizei geregelt.
 
+<sup>4</sup> Die Bearbeitung von Personendaten durch die Polizei zum Zweck der Verhütung, Aufklärung et Verfolgung von Straftaten oder der Strafvollstreckung, einschliesslich des Schutzes vor und der Abwehr von Gefahren für die öffentliche Sicherheit und die Verhütung solcher Bedrohungen im Rahmen des Schengen-Besitzstands oder in Anwendung von mit der Europäischen Union oder den Schengen-Staaten abgeschlossenen Abkommen, die sich bezüglich Datenschutz auf die Richtlinie (EU) 2016/680 beziehen, richtet sich nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA). \*
+
 ###### Art. 51 Polizeidaten
 
 <sup>1</sup> Unter dem Begriff Polizeidaten sind die persönlichen und empfindlichen Daten zu verstehen, die für die Polizei bei der Erfüllung der ihr durch dieses Gesetz übertragenen Aufgaben notwendig sind.
@@ -952,6 +954,7 @@ CSW BO/Abl. 49/2016, 49/2017
 | 10.06.2021 | 01.10.2021 | Art. 59 Abs. 4, b) | eingefügt | RO/AGS 2021-141, 2021-142 |
 | 10.06.2021 | 01.10.2021 | Art. 59 Abs. 5 | eingefügt | RO/AGS 2021-141, 2021-142 |
 | 10.06.2021 | 01.10.2021 | Art. 59a | eingefügt | RO/AGS 2021-141, 2021-142 |
+| 16.03.2023 | 01.01.2024 | Art. 50 Abs. 4 | eingefügt | RO/AGS 2023-089 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -959,6 +962,7 @@ CSW BO/Abl. 49/2016, 49/2017
 |---|---|---|---|---|
 | Erlass | 11.11.2016 | 01.01.2018 | Erstfassung | BO/Abl. 49/2016, 49/2017 |
 | Art. 31 Abs. 1 | 08.06.2021 | 01.09.2021 | geändert | RO/AGS 2021-101, 2021-102 |
+| Art. 50 Abs. 4 | 16.03.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-089 |
 | Art. 59 | 10.06.2021 | 01.10.2021 | Titel geändert | RO/AGS 2021-141, 2021-142 |
 | Art. 59 Abs. 1 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
 | Art. 59 Abs. 2 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
