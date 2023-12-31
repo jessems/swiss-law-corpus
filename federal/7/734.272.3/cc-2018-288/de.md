@@ -4,8 +4,8 @@ sr: "734.272.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/288"
 title: "Verordnung des UVEK vom 30. April 2018 über elektrische Niederspannungsinstallationen"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-288-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-288-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des UVEK <br>über elektrische Niederspannungsinstallationen
 
-vom 30. April 2018 (Stand am 1. Januar 2023)
+vom 30. April 2018 (Stand am 1. Januar 2024)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK),
 
@@ -87,7 +87,7 @@ Die Prüfungskommission setzt sich zusammen aus:
 
 - a. dem Geschäftsführer oder der Geschäftsführerin des Eidgenössischen Starkstrominspektorats (Inspektorat);
 - b. zwei vom Geschäftsführer oder der Geschäftsführerin bestimmten fachkundigen oder kontrollberechtigten Mitarbeitern oder Mitarbeiterinnen des Inspektorats;
-- c. zwei fachkundigen oder kontrollberechtigten Vertretern oder Vertreterinnen der branchenüblichen Organisationen der Arbeitswelt (OdA).
+- c.[^3] zwei sachverständigen Vertretern oder Vertreterinnen der branchenüblichen Organisationen der Arbeitswelt (OdA).
 
 <sup>2</sup> Den Vorsitz der Prüfungskommission hat der Geschäftsführer oder die Geschäftsführerin des Inspektorats.
 
@@ -118,15 +118,15 @@ Die Prüfung umfasst:
 - b. den sicheren Umgang mit Elektrizität;
 - c. die Installationsvorschriften und -normen;
 - d. die Installationskontrolle und Messkunde;
-- e. die Anschlusstechnik und Materialkunde.[^3]
+- e. die Anschlusstechnik und Materialkunde.[^4]
 
-<sup>3</sup> Die Prüfungskommission legt die Dauer der einzelnen Prüfungsteile fest.[^4]
+<sup>3</sup> Die Prüfungskommission legt die Dauer der einzelnen Prüfungsteile fest.[^5]
 
 ###### Art. 8 Prüfung für das Erstellen besonderer elektrischer Installationen und für das Anschliessen von elektrischen Erzeugnissen
 
 <sup>1</sup> Bei der Prüfung für das Erstellen besonderer elektrischer Installationen und für das Anschliessen von elektrischen Erzeugnissen wird geprüft, ob die betreffende Person über die dafür notwendigen Fähigkeiten und Kenntnisse verfügt.
 
-<sup>2</sup> Bezüglich der Fächerstruktur und der Dauer der einzelnen Prüfungsteile gilt Artikel 7 Absatz 2 und 3 sinngemäss.[^5]
+<sup>2</sup> Bezüglich der Fächerstruktur und der Dauer der einzelnen Prüfungsteile gilt Artikel 7 Absatz 2 und 3 sinngemäss.[^6]
 
 <sup>3</sup> Die Anforderungen und der Prüfungsstoff werden jeweils nach Art der Installation, für welche die Prüfung abgelegt werden soll, von der Prüfungskommission bestimmt.
 
@@ -134,9 +134,9 @@ Die Prüfung umfasst:
 
 <sup>1</sup> Die Prüfungskommission organisiert die Prüfungen mindestens einmal jährlich.
 
-<sup>2</sup> Die Anmeldung zur Prüfung kann schriftlich oder elektronisch erfolgen. Ihr sind die Unterlagen beizufügen, die belegen, dass die Zulassungsvoraussetzungen erfüllt sind, insbesondere Fähigkeitszeugnisse, Diplome, Arbeitszeugnisse zum Praxisnachweis.[^6]
+<sup>2</sup> Die Anmeldung zur Prüfung kann schriftlich oder elektronisch erfolgen. Ihr sind die Unterlagen beizufügen, die belegen, dass die Zulassungsvoraussetzungen erfüllt sind, insbesondere Fähigkeitszeugnisse, Diplome, Arbeitszeugnisse zum Praxisnachweis.[^7]
 
-<sup>3</sup> Die Prüfungskommission entscheidet über die Zulassung der Kandidaten und Kandidatinnen zur Prüfung und teilt ihnen den Entscheid spätestens vier Wochen vor der Prüfung schriftlich mit. Hat der Kandidat oder die Kandidatin einer elektronischen Übermittlung zugestimmt, so kann die Mitteilung auf diesem Weg erfolgen.[^7]
+<sup>3</sup> Die Prüfungskommission entscheidet über die Zulassung der Kandidaten und Kandidatinnen zur Prüfung und teilt ihnen den Entscheid spätestens vier Wochen vor der Prüfung schriftlich mit. Hat der Kandidat oder die Kandidatin einer elektronischen Übermittlung zugestimmt, so kann die Mitteilung auf diesem Weg erfolgen.[^8]
 
 <sup>4</sup> Die Prüfungen werden in Deutsch, Französisch oder Italienisch durchgeführt.
 
@@ -212,9 +212,9 @@ Es ist für folgende Kontrollen zu erstellen:
 
 # 5. Abschnitt: Gebühren
 
-###### Art. 15[^8]
+###### Art. 15[^9]
 
-<sup>1</sup> Das Inspektorat erhebt für die Durchführung der Prüfungen Gebühren nach den Artikeln 9 und 10 der Verordnung vom 7. Dezember 1992[^9] über das Eidgenössische Starkstrominspektorat. Es verlangt bei der Anmeldung die Vorauszahlung der Prüfungsgebühr.
+<sup>1</sup> Das Inspektorat erhebt für die Durchführung der Prüfungen Gebühren nach den Artikeln 9 und 10 der Verordnung vom 7. Dezember 1992[^10] über das Eidgenössische Starkstrominspektorat. Es verlangt bei der Anmeldung die Vorauszahlung der Prüfungsgebühr.
 
 <sup>2</sup> Die Gebühr wird ermässigt, wenn der Kandidat oder die Kandidatin aus triftigen Gründen, die nach der Anmeldung eingetreten sind, nicht an der Prüfung teilnehmen kann. In diesem Fall wird der entsprechende Teil der Vorauszahlung zurückerstattet.
 
@@ -222,7 +222,7 @@ Es ist für folgende Kontrollen zu erstellen:
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-Die Verordnung des UVEK vom 15. Mai 2002[^10] über elektrische Niederspannungsinstallationen wird aufgehoben.
+Die Verordnung des UVEK vom 15. Mai 2002[^11] über elektrische Niederspannungsinstallationen wird aufgehoben.
 
 ###### Art. 17 Inkrafttreten
 
@@ -230,11 +230,12 @@ Diese Verordnung tritt am 1. Juni 2018 in Kraft.
 
 [^1]: SR 734.27
 [^2]: SR 412.101
-[^3]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
-[^4]: Eingefügt durch Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
-[^5]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
+[^3]: Fassung gemäss Ziff. I der V des UVEK vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 767).
+[^4]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
+[^5]: Eingefügt durch Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
 [^6]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
 [^7]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
 [^8]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
-[^9]: SR 734.24
-[^10]: [AS 2002 1367; 2004 2147]
+[^9]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
+[^10]: SR 734.24
+[^11]: [AS 2002 1367; 2004 2147]
