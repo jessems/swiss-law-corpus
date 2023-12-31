@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/860"
 title: "Ordinanza del 25 marzo 2015 sulla responsabilità civile in materia nucleare (ORCN)"
 short: "ORCN"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/860/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2021-860-20230101-it-xml-13.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/860/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-860-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza <br>sulla responsabilità civile in materia nucleare
 
 (ORCN)
 
-del 25 marzo 2015 (Stato 1° gennaio 2023)
+del 25 marzo 2015 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 31 capoverso 1 della legge federale del 13 giugno 2008[^1] <br>sulla responsabilità civile in materia nucleare (LRCN),
+visti gli articoli 3 capoverso 3, 8 capoverso 3, 9 capoversi 2 e 4, 12 capoverso 2 e 31 capoverso 1 della legge del 13 giugno 2008[^1] sulla responsabilità civile in materia nucleare (LRCN),[^2]
 
 ordina:
 
@@ -40,13 +40,15 @@ L’ammontare totale della copertura è di 1200 milioni di euro, più il dieci p
 
 <sup>1</sup>
 
-L’ammontare totale della copertura è di 70 milioni di euro, più il dieci per cento per gli interessi e per le spese riconosciute in giudizio:
+L’ammontare totale della copertura è di 70 milioni di euro, più il dieci per cento dell’ammontare totale per gli interessi e per le spese riconosciute in giudizio:[^3]
 
 - a. per gli impianti di ricerca nucleare;
 - b. per il deposito federale intermedio (DFS);
-- c.[^2] per gli impianti in cui vengono depositate scorie radioattive per il decadimento (deposito di decadimento).
+- c.[^4] per gli impianti in cui vengono depositate scorie radioattive per il decadimento (deposito di decadimento).
 
-<sup>2</sup> Tale ammontare della copertura vale anche se due o più dei succitati impianti sono considerati alla stregua di un unico impianto nucleare conformemente all’articolo 2 lettera a LRCN.
+<sup>1bis</sup> L’esercente di un impianto nucleare in fase di disattivazione può chiedere all’Ufficio federale dell’energia (UFE) che a tale impianto sia applicato l’importo di copertura di cui al capoverso 1 se non vi si trovano più elementi di combustibile. L’UFE statuisce mediante decisione e determina la data di riferimento a partire dalla quale si applica l’importo ridotto.[^5]
+
+<sup>2</sup> L’importo di copertura ridotto di cui ai capoversi 1 e 1<sup>bis</sup> si applica anche quando due o più impianti di questo genere sono considerati alla stregua di un unico impianto in virtù dell’articolo 2 lettera a LRCN.[^6]
 
 <sup>3</sup> L’ammontare totale della copertura è di 80 milioni di euro, più il dieci per cento per gli interessi e per le spese riconosciute in giudizio, per ciascun trasporto di sostanze nucleari che non rientra nei criteri di cui all’articolo 1 lettera c numeri 1 e 2.
 
@@ -60,7 +62,7 @@ La somma di copertura prevista nel contratto concluso conformemente all’artico
 
 <sup>1</sup>
 
-L’importo di base ammonta a 1200 milioni di euro:[^3]
+L’importo di base ammonta a 1200 milioni di euro:[^7]
 
 - a. per le centrali nucleari;
 - b. per lo ZWILAG;
@@ -69,7 +71,7 @@ L’importo di base ammonta a 1200 milioni di euro:[^3]
   - 1. combustibili nucleari irradiati, con un peso complessivo delle sostanze nucleari superiore a 100 kg
   - 2. prodotti di fissione vetrificati risultanti dal ritrattamento di elementi di combustibile esausti, con un peso complessivo delle sostanze nucleari superiore a 100 kg.
 
-<sup>2</sup> ...[^4]
+<sup>2</sup> ...[^8]
 
 <sup>3</sup> L’importo di base ammonta a 80 milioni di euro per ciascun trasporto di sostanze nucleari che non rientrano nei criteri di cui all’articolo 1 lettera c numeri 1 e 2.
 
@@ -79,7 +81,8 @@ L’importo di base ammonta a 70 milioni di euro:
 
 - a. per gli impianti di ricerca nucleare;
 - b. per il DFS;
-- c.[^5] per i depositi di decadimento.
+- c.[^9] per i depositi di decadimento;
+- d.[^10] per gli impianti nucleari in fase di disattivazione ai quali si applica l’importo di copertura ridotto di cui all’articolo 2 capoverso 1<sup>bis</sup>.
 
 ###### Art. 5 Importo per gli interessi e per le spese riconosciute in giudizio
 
@@ -87,7 +90,7 @@ L’importo per gli interessi e per le spese riconosciute in giudizio ammonta al
 
 ###### Art. 6 Costi coperti
 
-<sup>1</sup> Oltre ai danni nucleari, l’importo di base comprende i costi delle perizie extragiudiziarie, le spese ripetibili del danneggiato e le spese di salvataggio secondo l’articolo 70 della legge federale del 2 aprile 1908[^6] sul contratto di assicurazione.
+<sup>1</sup> Oltre ai danni nucleari, l’importo di base comprende i costi delle perizie extragiudiziarie, le spese ripetibili del danneggiato e le spese di salvataggio secondo l’articolo 70 della legge federale del 2 aprile 1908[^11] sul contratto di assicurazione.
 
 <sup>2</sup>
 
@@ -112,35 +115,41 @@ Il fornitore della copertura privata può escludere dalla copertura nei confront
 
 <sup>2</sup>
 
-Può escludere dalla copertura nei confronti del danneggiato conformemente agli articoli 4 e 5 i danni e le spese menzionati qui di seguito se, complessivamente, superano il 50 per cento delle somme di copertura di cui all’articolo 4 capoversi 1 e 2 e all’articolo 5:[^7]
+Può escludere dalla copertura nei confronti del danneggiato conformemente agli articoli 4 e 5 i danni e le spese menzionati qui di seguito se, complessivamente, superano il 50 per cento delle somme di copertura di cui all’articolo 4 capoversi 1 e 2 e all’articolo 5:[^12]
 
-- a. il costo delle misure di reintegro di un ambiente degradato ai sensi dell’articolo 1 paragrafo (a) capoverso (vii) numero 4 della Convenzione di Parigi[^8];
+- a. il costo delle misure di reintegro di un ambiente degradato ai sensi dell’articolo 1 paragrafo (a) capoverso (vii) numero 4 della Convenzione di Parigi[^13];
 - b. il mancato guadagno collegato con un interesse economico diretto in qualsiasi uso o godimento dell’ambiente ai sensi dell’articolo 1 paragrafo (a) capoverso (vii) numero 5 della Convenzione di Parigi;
 - c. il costo delle misure preventive ai sensi dell’articolo 1 paragrafo (a) capoverso (vii) numero 6 della Convenzione di Parigi nella misura in cui riguardino le lettere a e b.
 
-<sup>3</sup> Può adeguare l’estensione delle sue esclusioni per l’anno civile seguente, a condizione di non scendere sotto la copertura minima.[^9]
+<sup>3</sup> Può adeguare l’estensione delle sue esclusioni per l’anno civile seguente, a condizione di non scendere sotto la copertura minima.[^14]
 
 # Sezione 3: Copertura della Confederazione
 
-###### Art. 8 Contributi per gli impianti nucleari (art. 12 LRCN)
+###### Art. 8[^15] Contributi per gli impianti nucleari (art. 12 LRCN)
 
-<sup>1</sup> Il calcolo dei contributi che gli esercenti di impianti nucleari devono versare ogni anno alla Confederazione per la copertura dei danni nucleari causati dall’impianto è disciplinato negli allegati 1 e 3.
+<sup>1</sup> Il calcolo dei contributi che gli esercenti di impianti nucleari devono versare ogni anno alla Confederazione per la copertura dei danni nucleari causati dal loro impianto è disciplinato negli allegati 1 e 3.
 
-<sup>2</sup> I contributi da versare per l’anno successivo sono fissati al più tardi entro il 15 dicembre. Se il fornitore della copertura privata adegua la propria copertura ai sensi dell’articolo 7 capoverso 3, tale termine è prorogato al più tardi fino al 15 febbraio dell’anno successivo.[^10]
+<sup>2</sup> I contributi da versare per l’anno successivo sono fissati al più tardi entro il 15 dicembre. Se il fornitore della copertura privata adegua la propria copertura secondo l’articolo 7 capoverso 3, tale termine è prorogato al più tardi fino al 15 febbraio dell’anno successivo.
+
+<sup>3</sup> I contributi che gli esercenti di impianti nucleari ai quali si applica l’importo di copertura ridotto di cui all’articolo 2 capoverso 1<sup>bis</sup> devono versare ogni anno alla Confederazione per la copertura dei danni nucleari causati dal loro impianto corrispondono alla somma del premio della Confederazione di cui all’allegato 1, calcolato pro rata dall’inizio dell’anno fino alla data di riferimento per la riduzione dell’importo di copertura, e del premio della Confederazione di cui all’allegato 3, calcolato pro rata per il resto dell’anno.
+
+<sup>4</sup> L’UFE determina i contributi di cui al capoverso 3 prima della rispettiva data di riferimento.
 
 ###### Art. 9 Contributi per i trasporti di sostanze nucleari (art. 12 LRCN)
 
 <sup>1</sup> Il calcolo dei contributi per la copertura dei danni nucleari che sono tenuti a versare alla Confederazione coloro che rispondono del trasporto di sostanze nucleari è disciplinato negli allegati 2 e 3.
 
-<sup>2</sup> L’Ufficio federale dell’energia (UFE) stima e riscuote in anticipo i contributi per ciascun esercizio annuale, ma al più tardi entro il 15 dicembre dell’anno precedente.[^11]
+<sup>2</sup> L’UFE stima e riscuote in anticipo i contributi per ciascun esercizio annuale, ma al più tardi entro il 15 dicembre dell’anno precedente. Se il fornitore della copertura privata adegua la propria copertura secondo l’articolo 7 capoverso 3, tale termine è prorogato al più tardi fino al 15 febbraio dell’anno successivo.[^16]
 
 <sup>3</sup> Nella stima provvisoria dei contributi, l’UFE distingue fra sostanze nucleari ai sensi dell’articolo 1 lettera c e sostanze nucleari ai sensi dell’articolo 2 capoverso 3.
 
-<sup>4</sup> L’UFE calcola i contributi definitivi al termine dell’esercizio annuale e li fissa entro il 28 febbraio. Eventuali differenze rispetto ai contributi stimati e versati ai sensi dei capoversi 2 e 3 sono rimborsate o riscosse successivamente.[^12]
+<sup>4</sup> L’UFE calcola i contributi definitivi al termine dell’esercizio annuale e li fissa entro il 28 febbraio. Eventuali differenze rispetto ai contributi stimati e versati ai sensi dei capoversi 2 e 3 sono rimborsate o riscosse successivamente.[^17]
 
 ###### Art. 10 Obbligo di notifica
 
 <sup>1</sup> Per gli impianti nucleari, i fornitori della copertura privata notificano all’UFE al più tardi entro il 15 novembre di ogni anno i premi per l’anno successivo per la copertura privata secondo la legge.
+
+<sup>1bis</sup> Se l’importo di copertura per un impianto nucleare di cui all’articolo 2 capoverso 1<sup>bis</sup> è ridotto nel corso dell’anno, i fornitori della copertura privata comunicano all’UFE il premio per il resto dell’anno al più tardi 30 giorni prima della data di riferimento per la riduzione.[^18]
 
 <sup>2</sup>
 
@@ -157,7 +166,7 @@ Per i trasporti di sostanze nucleari, i fornitori della copertura privata notifi
 
 <sup>3</sup> Nella notifica di cui al capoverso 2 sono indicate separatamente le sostanze nucleari ai sensi dell’articolo 1 lettera c e le sostanze nucleari ai sensi dell’articolo 2 capoverso 3.
 
-<sup>4</sup> Se il fornitore della copertura privata adegua la propria copertura per i rischi esclusi ai sensi dell’articolo 7 capoverso 3, il termine di notifica di cui ai capoversi 1 e 2 lettera b sono prorogati al 15 dicembre.[^13]
+<sup>4</sup> Se il fornitore della copertura privata adegua la propria copertura per i rischi esclusi ai sensi dell’articolo 7 capoverso 3, il termine di notifica di cui ai capoversi 1 e 2 lettera b sono prorogati al 15 dicembre.[^19]
 
 ###### Art. 11 Valuta e scadenza
 
@@ -185,7 +194,7 @@ L’esercente di un impianto nucleare svizzero risponde per i danni nucleari der
 
 ###### Art. 15 Trasporti esclusivamente all’interno del territorio svizzero
 
-Se il trasporto di sostanze nucleari avviene esclusivamente all’interno del territorio svizzero, il certificato secondo l’articolo 4 lettera d della Convenzione di Parigi[^14] non è necessario.
+Se il trasporto di sostanze nucleari avviene esclusivamente all’interno del territorio svizzero, il certificato secondo l’articolo 4 lettera d della Convenzione di Parigi[^20] non è necessario.
 
 # Sezione 5: Fondo per danni nucleari
 
@@ -223,11 +232,11 @@ Vengono addebitati al Fondo:
 
 <sup>1</sup> L’UFE amministra il Fondo. Ne pubblica il conto annuale, il bilancio e lo stato patrimoniale.
 
-<sup>2</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni incarica un servizio di controllo indipendente di verificare il conto annuale del Fondo. Il rapporto di tale servizio è trasmesso alle persone assoggettate al pagamento di contributi.
+<sup>2</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni incarica un servizio di controllo indipendente di verificare il conto annuale del Fondo.[^21]
 
-<sup>3</sup> Possono fungere da servizio di controllo solamente le persone e le imprese di revisione abilitate quali periti revisori dall’Autorità federale di sorveglianza dei revisori ai sensi della legge del 16 dicembre 2005[^15] sui revisori.
+<sup>3</sup> Possono fungere da servizio di controllo solamente le persone e le imprese di revisione abilitate quali periti revisori dall’Autorità federale di sorveglianza dei revisori ai sensi della legge del 16 dicembre 2005[^22] sui revisori.
 
-<sup>4</sup> È fatta salva la vigilanza finanziaria esercitata dal Controllo federale delle finanze conformemente alla legge del 28 giugno 1967[^16] sul Controllo delle finanze.
+<sup>4</sup> È fatta salva la vigilanza finanziaria esercitata dal Controllo federale delle finanze conformemente alla legge del 28 giugno 1967[^23] sul Controllo delle finanze.
 
 # Sezione 6: Disposizioni finali
 
@@ -237,9 +246,9 @@ L’UFE è il servizio competente secondo l’articolo 31 capoverso 2 LRCN.
 
 ###### Art. 21 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 5 dicembre 1983[^17] sulla responsabilità civile in materia nucleare è abrogata.
+<sup>1</sup> L’ordinanza del 5 dicembre 1983[^24] sulla responsabilità civile in materia nucleare è abrogata.
 
-<sup>2</sup> ...[^18]
+<sup>2</sup> ...[^25]
 
 ###### Art. 22 Disposizione transitoria
 
@@ -276,7 +285,7 @@ dove:
 | p<sup>Parte2</sup> | = | probabilità di accadimento di un danno nucleare escluso completa-mente dalla copertura privata; |
 | p<sup>Parte3</sup> | = | probabilità di accadimento di un danno nucleare che, secondo l’articolo 7 capoverso 1 lettera b numero 1, è coperto dal fornitore della copertura privata almeno fino al 50 per cento della somma di copertura di cui all’articolo 4 capoversi 1 e 2 e all’articolo 5; |
 | p<sup>Parte4</sup> | = | probabilità di accadimento di un danno nucleare che, secondo l’articolo 7 capoverso 1 lettera b numero 2, è coperto dal fornitore della copertura privata almeno fino al 50 per cento della somma di copertura di cui all’articolo 4 capoversi 1 e 2 e all’articolo 5; |
-| P<sub>A</sub> | = | premio per la copertura del danno nucleare secondo l’articolo 1 paragrafo (a) capoverso (vii) numeri 4−6 della Convenzione del 29 luglio 1960[^19] sulla responsabilità civile nel campo dell’energia nucleare, garantita complessivamente dal fornitore della copertura privata almeno fino al 50 per cento della somma di copertura di cui all’articolo 4 capoversi 1 e 2 e all’articolo 5 (art. 7 cpv. 2 lett. a–c). |
+| P<sub>A</sub> | = | premio per la copertura del danno nucleare secondo l’articolo 1 paragrafo (a) capoverso (vii) numeri 4−6 della Convenzione del 29 luglio 1960[^26] sulla responsabilità civile nel campo dell’energia nucleare, garantita complessivamente dal fornitore della copertura privata almeno fino al 50 per cento della somma di copertura di cui all’articolo 4 capoversi 1 e 2 e all’articolo 5 (art. 7 cpv. 2 lett. a–c). |
 
 Ai succitati importi di copertura va aggiunto il 10 per cento per gli interessi e per le spese riconosciute in giudizio.
 
@@ -290,6 +299,8 @@ I contributi per la copertura dei danni nucleari cagionati da trasporti di combu
 
 | Contributo alla Confederazione = | [Bild] |
 |---|---|
+|  | [Bild] |
+|  | [Bild] |
 
 dove:
 
@@ -304,7 +315,7 @@ dove:
 | [Bild]<br> | = | probabilità di accadimento di un danno nucleare cagionato da una centrale nucleare svizzera in seguito ad atti terroristici; |
 | [Bild] | = | probabilità di accadimento di un danno nucleare cagionato da una centrale nucleare svizzera e che si verifica sebbene i valori limite di radioattività di volta in volta vigenti siano stati rispettati; |
 | q<sup>Parte1</sup> | = | probabilità di accadimento, nell’ambito del trasporto di combustibili nucleari irradiati e di prodotti di fissione vetrificati risultanti dal ritrattamento di elementi di combustibile esausti, con un peso complessivo delle sostanze nucleari superiore a 100 kg, di un danno nucleare coperto dal fornitore della copertura privata fino a concorrenza dell’importo di cui all’articolo 4 capoversi 1 e 2 e all’articolo 5; |
-| P<sub>C</sub> | = | premio per la copertura di danni nucleari ai sensi dell’articolo 1 paragrafo (a) capoverso (vii) numeri 4–6 della Convenzione del 29 luglio 1960[^20] sulla responsabilità civile nel campo dell’energia nucleare, garantita dai fornitori della copertura privata almeno fino a concorrenza del 50 per cento dell’importo di cui all’articolo 4 capoversi 1 e 2 e all’articolo 5 (art. 7 cpv. 2 lett. a–c). |
+| P<sub>C</sub> | = | premio per la copertura di danni nucleari ai sensi dell’articolo 1 paragrafo (a) capoverso (vii) numeri 4–6 della Convenzione del 29 luglio 1960[^27] sulla responsabilità civile nel campo dell’energia nucleare, garantita dai fornitori della copertura privata almeno fino a concorrenza del 50 per cento dell’importo di cui all’articolo 4 capoversi 1 e 2 e all’articolo 5 (art. 7 cpv. 2 lett. a–c). |
 
 Ai succitati importi di copertura va aggiunto il 10 per cento per gli interessi e per le spese riconosciute in giudizio.
 
@@ -318,6 +329,7 @@ I contributi per la copertura dei danni nucleari cagionati dagli impianti di ric
 
 | Contributo alla <br>Confederazione = |  | [Bild] |
 |---|---|---|
+|  |  | [Bild] |
 
 dove:
 
@@ -331,23 +343,30 @@ dove:
 
 Ai succitati importi di copertura va aggiunto il 10 per cento per gli interessi e per le spese riconosciute in giudizio.
 
-[^1]: RU 2021 860 RS 732.44
-[^2]: Introdotta dal n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2022 (RU 2021 861).
-[^3]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
-[^4]: Abrogato dal n. I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 812).
-[^5]: Introdotta dal n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2022 (RU 2021 861).
-[^6]: RS 221.229.1
+[^1]: RS 732.44
+[^2]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 769).
+[^3]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 769).
+[^4]: Introdotta dal n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2022 (RU 2021 861).
+[^5]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 769).
+[^6]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 769).
 [^7]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
-[^8]: Conv. del 29 lugl. 1960 sulla responsabilità civile nel campo dell’energia nucleare, emendata dal Prot. addizionale del 28 gen. 1964, dal Prot. del 16 nov. 1982 e dal Prot. del 12 feb. 2004 (FF 2007 5027).
-[^9]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
-[^10]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
-[^11]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
+[^8]: Abrogato dal n. I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 812).
+[^9]: Introdotta dal n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2022 (RU 2021 861).
+[^10]: Introdotta dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 769).
+[^11]: RS 221.229.1
 [^12]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
-[^13]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
-[^14]: FF 2007 5027
-[^15]: RS 221.302
-[^16]: RS 614.0
-[^17]: [RU 1983 1898; 1985 1981; 1987 1484 n. III; 1997 2497; 2001 322; 2003 2478; 2007 4477 n. IV 21; 2015 315]
-[^18]: La mod. può esere consultata alla RU 2021 860.
-[^19]: RS 0.732.44
-[^20]: RS 0.732.44
+[^13]: Conv. del 29 lugl. 1960 sulla responsabilità civile nel campo dell’energia nucleare, emendata dal Prot. addizionale del 28 gen. 1964, dal Prot. del 16 nov. 1982 e dal Prot. del 12 feb. 2004 (FF 2007 5027).
+[^14]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
+[^15]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 769).
+[^16]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 769).
+[^17]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
+[^18]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 769).
+[^19]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 812).
+[^20]: FF 2007 5027
+[^21]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 769).
+[^22]: RS 221.302
+[^23]: RS 614.0
+[^24]: [RU 1983 1898; 1985 1981; 1987 1484 n. III; 1997 2497; 2001 322; 2003 2478; 2007 4477 n. IV 21; 2015 315]
+[^25]: La mod. può esere consultata alla RU 2021 860.
+[^26]: RS 0.732.44
+[^27]: RS 0.732.44
