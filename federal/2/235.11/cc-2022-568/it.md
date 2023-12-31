@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Ordinanza del 31 agosto 2022 sulla protezione dei dati (OPDa)"
 short: "OPDa"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2022-568-20230901-it-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione dei dati
 
 (OPDa)
 
-del 31 agosto 2022 (Stato 1° settembre 2023)
+del 31 agosto 2022 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -486,11 +486,11 @@ L’IFPT può trattare dati personali compresi i dati particolarmente degni di p
 
 L’IFPDT elabora un regolamento sul trattamento per tutti i trattamenti automatizzati; l’articolo 6 capoverso 1 non è applicabile.
 
-###### Art. 41 Cooperazione con il NCSC
+###### Art. 41[^3] Cooperazione con l’Ufficio federale della cibersicurezza
 
-<sup>1</sup> Con il consenso del titolare del trattamento soggetto all’obbligo di notifica, l’IFPDT può inoltrare la notifica di una violazione della sicurezza dei dati per un esame dell’evento al Centro nazionale per la cibersicurezza (NCSC). La comunicazione può contenere dati personali.
+<sup>1</sup> Con il consenso del titolare del trattamento soggetto all’obbligo di notifica, l’IFPDT può inoltrare la notifica di una violazione della sicurezza dei dati per un esame dell’evento all’Ufficio federale della cibersicurezza (UFCS). La comunicazione può contenere dati personali.
 
-<sup>2</sup> L’IFPDT invita il NCSC a prendere posizione prima di ordinare a un organo federale di adottare i provvedimenti di cui all’articolo 8 LPD.
+<sup>2</sup> L’IFPDT invita l’UFCS a prendere posizione prima di ordinare a un organo federale di adottare i provvedimenti di cui all’articolo 8 LPD.
 
 ###### Art. 42 Registro delle attività di trattamento degli organi federali
 
@@ -512,7 +512,7 @@ Se gli è presentato un codice di condotta, l’IFPDT comunica nel suo parere se
 
 <sup>4</sup> Se la persona soggetta a emolumento può utilizzare la prestazione dell’IFPDT a scopi commerciali, possono essere riscossi supplementi fino al 100 per cento dell’emolumento di cui al capoverso 2.
 
-<sup>5</sup> Per il resto si applica l’ordinanza generale dell’8 settembre 2004[^3] sugli emolumenti.
+<sup>5</sup> Per il resto si applica l’ordinanza generale dell’8 settembre 2004[^4] sugli emolumenti.
 
 # Capitolo 7: Disposizioni finali
 
@@ -522,7 +522,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinati nell’a
 
 ###### Art. 46 Disposizioni transitorie
 
-<sup>1</sup> Ai trattamenti di dati che non rientrano nel campo d’applicazione della direttiva (UE) 2016/680[^4], l’articolo 4 capoverso 2 si applica entro tre anni dall’entrata in vigore della presente ordinanza o al più tardi alla fine del ciclo di vita del sistema. Fino ad allora tali trattamenti sottostanno all’articolo 4 capoverso 1.
+<sup>1</sup> Ai trattamenti di dati che non rientrano nel campo d’applicazione della direttiva (UE) 2016/680[^5], l’articolo 4 capoverso 2 si applica entro tre anni dall’entrata in vigore della presente ordinanza o al più tardi alla fine del ciclo di vita del sistema. Fino ad allora tali trattamenti sottostanno all’articolo 4 capoverso 1.
 
 <sup>2</sup> L’articolo 8 capoverso 5 non si applica alle valutazioni eseguite prima dell’entrata in vigore della presente ordinanza.
 
@@ -545,7 +545,7 @@ Allegato 1
 | 4 | Austria* |  |
 | 5 | Belgio* |  |
 | 6 | Bulgaria*** |  |
-| 7 | Canada*** | Un adeguato livello di protezione dei dati è garantito se si applica la legge federale canadese «Loi sur la protection des renseignements personnels et les documents électroniques», del 13 aprile 2000[^5] nella sfera privata o una legge sostanzialmente simile di una provincia canadese. La legge federale si applica ai dati personali raccolti, trattati o comunicati nell’ambito di attività commerciali, a prescindere dal fatto che si tratti di organizzazioni quali associazioni, società di persone, singole persone o organizzazioni sindacali oppure di imprese disciplinate dal diritto federale quali installazioni, opere, imprese o attività imprenditoriali che ricadono sotto la competenza legislativa del Parlamento canadese. Le province Québec, British Columbia e Alberta hanno emanato una legge sostanzialmente simile alla legge federale; le province Ontario, New Brunswick, Terranova, Labrador e Nuova Scozia hanno emanato una legge sostanzialmente simile alla legge federale nell’ambito dei dati sanitari. In tutte le province canadesi la legge federale si applica ai dati personali ottenuti, trattati o comunicati alle imprese disciplinate dal diritto federale, compresi i dati sugli impiegati di queste imprese. La legge federale si applica anche ai dati personali trasmessi in un’altra provincia o in un altro Paese nell’ambito di attività commerciali. |
+| 7 | Canada*** | Un adeguato livello di protezione dei dati è garantito se si applica la legge federale canadese «Loi sur la protection des renseignements personnels et les documents électroniques», del 13 aprile 2000[^6] nella sfera privata o una legge sostanzialmente simile di una provincia canadese. La legge federale si applica ai dati personali raccolti, trattati o comunicati nell’ambito di attività commerciali, a prescindere dal fatto che si tratti di organizzazioni quali associazioni, società di persone, singole persone o organizzazioni sindacali oppure di imprese disciplinate dal diritto federale quali installazioni, opere, imprese o attività imprenditoriali che ricadono sotto la competenza legislativa del Parlamento canadese. Le province Québec, British Columbia e Alberta hanno emanato una legge sostanzialmente simile alla legge federale; le province Ontario, New Brunswick, Terranova, Labrador e Nuova Scozia hanno emanato una legge sostanzialmente simile alla legge federale nell’ambito dei dati sanitari. In tutte le province canadesi la legge federale si applica ai dati personali ottenuti, trattati o comunicati alle imprese disciplinate dal diritto federale, compresi i dati sugli impiegati di queste imprese. La legge federale si applica anche ai dati personali trasmessi in un’altra provincia o in un altro Paese nell’ambito di attività commerciali. |
 | 8 | Cipro*** |  |
 | 9 | Croazia*** |  |
 | 10 | Danimarca* |  |
@@ -583,7 +583,7 @@ Allegato 1
 | 42 | Svezia* |  |
 | 43 | Uruguay*** |  |
 
-- * La valutazione dell’adeguatezza della protezione dei dati include la comunicazione di dati personali secondo la direttiva (UE) 2016/680[^6].
+- * La valutazione dell’adeguatezza della protezione dei dati include la comunicazione di dati personali secondo la direttiva (UE) 2016/680[^7].
 - ** La valutazione dell’adeguatezza della protezione dei dati include la comunicazione di dati personali in base a una decisione di esecuzione della Commissione europea che constata l’adeguatezza della protezione dei dati secondo la direttiva (UE) 2016/680.
 - *** La valutazione dell’adeguatezza della protezione dei dati non include la comunicazione di dati personali nel quadro della cooperazione prevista dalla direttiva (UE) 2016/680.
 
@@ -595,19 +595,20 @@ Allegato 2
 
 I
 
-L’ordinanza del 14 giugno 1993[^7] relativa alla legge federale sulla protezione dei dati (OLPD) è abrogata.
+L’ordinanza del 14 giugno 1993[^8] relativa alla legge federale sulla protezione dei dati (OLPD) è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^8]
+...[^9]
 
 [^1]: RS 235.1
 [^2]: RS 152.3
-[^3]: RS 172.041.1
-[^4]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
-[^5]: Il testo della legge federale canadese è reperibile al seguente indirizzo: https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html
-[^6]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
-[^7]: [RU 1993 1962; 2000 1227 all. n. II 7; 2006 2331 all. 2 n. 3, 4705 n. II 24, 2007 4993, 2008 189, 2010 3399; 2012 5521]
-[^8]: Le mod. possono essere consultate alla RU 2022 568.
+[^3]: Nuovo testo giusta il n. II 7 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^4]: RS 172.041.1
+[^5]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
+[^6]: Il testo della legge federale canadese è reperibile al seguente indirizzo: https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html
+[^7]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
+[^8]: [RU 1993 1962; 2000 1227 all. n. II 7; 2006 2331 all. 2 n. 3, 4705 n. II 24, 2007 4993, 2008 189, 2010 3399; 2012 5521]
+[^9]: Le mod. possono essere consultate alla RU 2022 568.
