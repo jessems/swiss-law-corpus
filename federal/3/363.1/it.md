@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Ordinanza del 3 dicembre 2004 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Ordinanza sui profili del DNA)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2004-812-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’utilizzo di profili del DNA nel procedimento penale e per l�
 
 (Ordinanza sui profili del DNA)
 
-del 3 dicembre 2004 (Stato 1° settembre 2023)
+del 3 dicembre 2004 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -322,7 +322,7 @@ Con l’istituzione responsabile concorda per iscritto:
 La sicurezza dei dati è disciplinata:
 
 - a.[^51] dagli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^52] sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^53] sui ciber-rischi.[^54]
+- b.[^53] dall’ordinanza dell’8 novembre 2023[^54] sulla sicurezza delle informazioni.[^55]
 
 <sup>2</sup> I Cantoni garantiscono la sicurezza dei dati nel loro settore conformemente alle disposizioni di cui al capoverso 1. Sono fatte salve disposizioni cantonali più restrittive in materia di protezione dei dati.
 
@@ -336,17 +336,17 @@ Il DFGP e i Cantoni eseguono la presente ordinanza nei loro rispettivi settori.
 
 ###### Art. 21 Modifica del diritto vigente
 
-...[^55]
+...[^56]
 
 ###### Art. 22 Disposizioni transitorie
 
-<sup>1</sup> Entro il 31 dicembre 2009 i Cantoni comunicano al fedpol la data di cancellazione per ogni profilo del DNA registrato nel sistema d’informazione e allestito in base all’ordinanza SIDNA del 31 maggio 2000[^56].
+<sup>1</sup> Entro il 31 dicembre 2009 i Cantoni comunicano al fedpol la data di cancellazione per ogni profilo del DNA registrato nel sistema d’informazione e allestito in base all’ordinanza SIDNA del 31 maggio 2000[^57].
 
 <sup>2</sup> In casi motivati, il DFGP può concedere una proroga.
 
-###### Art. 22a[^57] Valutazione delle modifiche del 17 dicembre 2021[^58] della legge sui profili del DNA
+###### Art. 22a[^58] Valutazione delle modifiche del 17 dicembre 2021[^59] della legge sui profili del DNA
 
-<sup>1</sup> I pubblici ministeri dei Cantoni, il Ministero pubblico della Confederazione e l’Uditore in capo della giustizia militare comunicano a fedpol, in vista della valutazione secondo l’articolo 20*a* della legge sui profili del DNA, le decisioni pronunciate in virtù degli articoli 255 capoverso 3, 256, 258*a* o 258*b* CPP[^59] o degli articoli 73*s* capoverso 2, 73*t*, 73*w* o 73*x* della Procedura penale militare del 23 marzo 1979[^60]. Le comunicazioni avvengono sotto forma anonimizzata con indicazione del numero del caso.
+<sup>1</sup> I pubblici ministeri dei Cantoni, il Ministero pubblico della Confederazione e l’Uditore in capo della giustizia militare comunicano a fedpol, in vista della valutazione secondo l’articolo 20*a* della legge sui profili del DNA, le decisioni pronunciate in virtù degli articoli 255 capoverso 3, 256, 258*a* o 258*b* CPP[^60] o degli articoli 73*s* capoverso 2, 73*t*, 73*w* o 73*x* della Procedura penale militare del 23 marzo 1979[^61]. Le comunicazioni avvengono sotto forma anonimizzata con indicazione del numero del caso.
 
 <sup>2</sup> Fedpol può chiedere informazioni supplementari ai servizi di polizia scientifica dei Cantoni, all’Ufficio di coordinamento e ai laboratori che trattano mandati di analisi per conto delle autorità di cui al capoverso 1.
 
@@ -408,11 +408,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 [^50]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
 [^51]: Nuovo testo giusta l’all. 2 n. II 47 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^52]: RS 235.11
-[^53]: RS 120.73
-[^54]: Nuovo testo giusta l’all. n. 23 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^55]: Le mod. possono essere consultate alla RU 2004 5279.
-[^56]: [RU 2000 1715, 2002 111 art. 19 n. 1]
-[^57]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
-[^58]: RU 2023 309
-[^59]: RS 312.0
-[^60]: RS 322.1
+[^53]: Nuovo testo giusta l’all. 2 n. II 23 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^54]: RS 128.1
+[^55]: Nuovo testo giusta l’all. n. 23 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^56]: Le mod. possono essere consultate alla RU 2004 5279.
+[^57]: [RU 2000 1715, 2002 111 art. 19 n. 1]
+[^58]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
+[^59]: RU 2023 309
+[^60]: RS 312.0
+[^61]: RS 322.1
