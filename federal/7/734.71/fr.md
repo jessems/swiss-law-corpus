@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-226-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-226-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’approvisionnement en électricité
 
 (OApEl)
 
-du 14 mars 2008 (État le 1<sup>er</sup> septembre 2023)
+du 14 mars 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -726,9 +726,9 @@ L’utilisation des recettes provenant de procédures d’attribution axées sur
 Pendant le délai transitoire visé à l’al. 1, le gestionnaire de réseau détermine la date à laquelle il souhaite équiper les consommateurs finaux ou les producteurs d’un système de mesure intelligent visé aux art. 8*a* et 8*b*. Doivent dans tous les cas être équipés d’un système de mesure de ce type les acteurs suivants:
 
 - a. les consommateurs finaux qui font usage de leur droit d’accès au réseau;
-- b. les producteurs qui raccordent une nouvelle installation de production au réseau électrique.
+- b.[^113] …
 
-<sup>3</sup> et <sup>4</sup> …[^113]
+<sup>3</sup> et <sup>4</sup> …[^114]
 
 <sup>5</sup> Les amortissements exceptionnels nécessaires dus au démontage d’installations de mesure du gestionnaire de réseau non encore entièrement amorties sont également considérés comme des coûts imputables.
 
@@ -742,9 +742,9 @@ Les tarifs d’utilisation du réseau 2018 sont régis par l’ancien droit.
 
 ###### Art. 31h Reprise et rétribution d’électricité produite par des installations qui injectent au prix de référence
 
-Le groupe-bilan pour les énergies renouvelables, les autres groupes-bilan et les gestionnaires de réseau doivent reprendre et rétribuer conformément à l’ancien droit et jusqu’au 31 décembre 2018 l’électricité provenant d’installations qui injectent au prix de marché de référence visé aux art. 14, al. 1, ou 105, al. 1, OEneR[^114].
+Le groupe-bilan pour les énergies renouvelables, les autres groupes-bilan et les gestionnaires de réseau doivent reprendre et rétribuer conformément à l’ancien droit et jusqu’au 31 décembre 2018 l’électricité provenant d’installations qui injectent au prix de marché de référence visé aux art. 14, al. 1, ou 105, al. 1, OEneR[^115].
 
-## Section 4b[^115] Dispositions transitoires relatives à la modification du 3 avril 2019
+## Section 4b[^116] Dispositions transitoires relatives à la modification du 3 avril 2019
 
 ###### Art. 31i Transfert des départs
 
@@ -752,13 +752,13 @@ Le groupe-bilan pour les énergies renouvelables, les autres groupes-bilan et le
 
 <sup>2</sup> En cas d’arrêt définitif du fonctionnement de puissance d’une centrale nucléaire pendant le délai transitoire visé à l’al. 1, le départ assurant la liaison avec cette centrale ne doit plus être transféré.
 
-###### Art. 31j[^116]
+###### Art. 31j[^117]
 
-###### Art. 31k[^117] Fourniture d’électricité conformément à l’art. 6, al. 5<sup>bis</sup>, LApEl
+###### Art. 31k[^118] Fourniture d’électricité conformément à l’art. 6, al. 5<sup>bis</sup>, LApEl
 
 Les gestionnaires du réseau de distribution peuvent se prévaloir du droit de fournir de l’électricité aux consommateurs finaux avec approvisionnement de base selon les conditions prévues à l’art. 6, al. 5<sup>bis</sup>, LApEl la première fois pour l’année tarifaire 2019 et la dernière fois pour l’année tarifaire 2030.
 
-## Section 4c[^118] Dispositions transitoires relatives à la modification du 25 novembre 2020
+## Section 4c[^119] Dispositions transitoires relatives à la modification du 25 novembre 2020
 
 ###### Art. 31l
 
@@ -779,15 +779,21 @@ Le gestionnaire de réseau peut utiliser et comptabiliser dans les 80 % visés �
 
 <sup>6</sup> Les systèmes de mesure intelligents qui ne permettent pas au consommateur final, au producteur ou à l’exploitant de stockage de consulter et de télécharger ses données de mesure comme prescrit à l’art. 8*a*, al. 1, let. a, ch. 3, et al. 2, let. c, doivent être mis à niveau dans les meilleurs délais, mais au plus tard le 30 juin 2021. Les exceptions prévues aux al. 1 et 2 demeurent réservées.
 
-## Section 4d[^119] <br>Disposition transitoire relative à la modification du 23 novembre 2022
+## Section 4d[^120] <br>Disposition transitoire relative à la modification du 23 novembre 2022
 
 ###### Art. 31m
 
 Les nouvelles dispositions relatives aux différences de couverture s’appliquent pour la première fois aux différences de couverture de l’exercice suivant l’entrée en vigueur.
 
-## Section 5 Entrée en vigueur[^120]
+## Section 4e[^121] Disposition transitoire relative à la modification du 29 novembre 2023
 
-###### Art. 32 …[^121]
+###### Art. 31n
+
+Pendant le délai transitoire visé à l’art. 31*e*, al. 1, le gestionnaire de réseau détermine la date à laquelle il souhaite équiper les consommateurs finaux ou les producteurs d’un système de mesure intelligent visé aux art. 8*a* et 8*b*. Les producteurs doivent dans tous les cas être équipés d’un système de mesure de ce type lorsqu’ils raccordent au réseau d’électricité une nouvelle installation produisant de l’électricité et dont les travaux d’installation sont soumis au régime de l’autorisation prévu à l’art. 6 de l’ordonnance du 7 novembre 2001 sur les installations à basse tension[^122].
+
+## Section 5 Entrée en vigueur[^123]
+
+###### Art. 32 …[^124]
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2008, sous réserve des al. 2 à 4 ci-après.
 
@@ -795,7 +801,7 @@ Les nouvelles dispositions relatives aux différences de couverture s’applique
 
 <sup>3</sup> L’art. 2, al. 2, let. d, entre en vigueur le 1<sup>er</sup> janvier 2010.
 
-<sup>4</sup> …[^122]
+<sup>4</sup> …[^125]
 
 Annexe 1
 
@@ -903,7 +909,7 @@ Annexe 2
 
 # Modification du droit actuel
 
-…[^123]
+…[^126]
 
 [^1]: RS 734.7
 [^2]: Nouvelle teneur selon le ch. I de l’O du 30 janv. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 559).
@@ -1017,14 +1023,17 @@ Annexe 2
 [^110]: Introduite par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6467).
 [^111]: Abrogé par le ch. I de l’O du 30 janv. 2013, avec effet au 1er mars 2013 (RO 2013 559).
 [^112]: Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7109).
-[^113]: Abrogés par le ch. I de l’O du 3 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1381).
-[^114]: RS 730.03
-[^115]: Introduite par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1381).
-[^116]: Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6141).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 772).
-[^118]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6141).
-[^119]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 772).
-[^120]: Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6467).
-[^121]: Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6467).
-[^122]: Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7109).
-[^123]: Les mod. peuvent être consultées au RO 2008 1223.
+[^113]: Abrogée par le ch. II de l’O du 29 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 762).
+[^114]: Abrogés par le ch. I de l’O du 3 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1381).
+[^115]: RS 730.03
+[^116]: Introduite par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1381).
+[^117]: Abrogé par le ch. I de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6141).
+[^118]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 772).
+[^119]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6141).
+[^120]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 772).
+[^121]: Introduite par le ch. II de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 762).
+[^122]: RS 734.27
+[^123]: Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6467).
+[^124]: Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6467).
+[^125]: Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7109).
+[^126]: Les mod. peuvent être consultées au RO 2008 1223.
