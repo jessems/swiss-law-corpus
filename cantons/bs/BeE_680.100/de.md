@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 680.100"
 title: "Benützungs- und Gebührenreglement Baslerhofscheune Bettingen"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/215527/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/241029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5222"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ BeE 680.100
 
 Benützungs- und Gebührenreglement Baslerhofscheune Bettingen
 (Benützungs- und Gebührenreglement Baslerhofscheune)
-Vom 14. Dezember 2015 (Stand 1. Juli 2020)
+Vom 14. Dezember 2015 (Stand 1. Januar 2024)
 Der Gemeinderat Bettingen,
-gestützt auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016 1), 2)
+gestützt auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016 1), *
 beschliesst:
 § 1
 
@@ -71,25 +71,23 @@ Veranstaltungen und Sitzungen der Einwohnergemeinde bedürfen keiner Bewilligung
 Externe Buchungen der Räume sind frühestens 18 Monate vor dem Anlass bewilligungsfähig.
 1
 
-1)
-2)
+§ 5
+1
 
+1)
+
+Benützungsgebühren
+
+Ein Tarif im Anhang regelt die Benützungsgebühren für die Benutzerinnen und Benutzer.
 BeE 111.100
-Fassung vom 23. Juli 2018, in Kraft seit 27. August 2018 (KB 22.08.2018)
 
 1
 
 Benützungs- und Gebührenreglement Baslerhofscheune
 
-§ 5
-
 BeE 680.100
 
-Benützungsgebühren
-
-Ein Tarif im Anhang regelt die Benützungsgebühren für die Benutzerinnen und Benutzer.
 Die Benützungsgebühren werden im Reservationsvertrag festgehalten.
-3
 In den Benützungsgebühren sind die Kosten für Heizung, Wasser- und Abwassergebühr, elektrischer
 Strom und die Benützung der Kücheneinrichtung enthalten. Für eine ausserordentlich starke Nutzung
 wird ein Zusatzbetrag verrechnet. Dieser ist im Voraus festzulegen.
@@ -105,9 +103,9 @@ Bei Annullierung einer Reservation bis 30 Tage vor dem Anlass ist eine Bearbeitu
 50.00 zu entrichten. Bei Annullierung innerhalb eines Monats vor dem Reservationstermin sind die
 ganzen Benützungsgebühren (ohne Reinigungspauschale) zur Zahlung fällig. Bei unentgeltlicher Nutzung wird in jedem Fall ein Betrag von Fr. 50.00 erhoben.
 8
-Die Fälligkeit der Mietgebühr ist 30 Tage nach Rechnungsstellung durch die Gemeindeverwaltung.
-1
+Die Benützungsgebühr ist vor der Nutzung fällig. *
 2
+3
 
 § 6
 
@@ -132,7 +130,7 @@ Das Aufstellen und Betreiben von eigenen Grills und Feuerstellen, insbesondere F
 In sämtlichen Räumen und im Innenhof ist Pyrotechnik verboten.
 9
 Es ist verboten, Hunde oder andere Tiere in die Innenräume mitzunehmen (ausgenommen sind
-Assistenzhunde). Im Innenhof ist ein genereller Leinenzwang für Hunde 3).
+Assistenzhunde). Im Innenhof ist ein genereller Leinenzwang für Hunde 2).
 10
 Die Benutzerinnen und Benutzer haben die polizeilichen Vorschriften für die Sicherheit (Brand schutz, Notfallwege etc.) einzuhalten.
 1
@@ -145,38 +143,32 @@ Die Anzahl der Personen beschränkt sich auf 80 (Scheune) und 40 (Neubau).
 Es gelten folgende Öffnungszeiten für die Scheune wie für den Neubau:
 Montag bis Donnerstag 07:00 - 01:00 Uhr
 Freitag und Samstag 07:00 - 02:00 Uhr
-Sonntag / Feiertage 07:00 - 23:00 Uhr 4)
+Sonntag / Feiertage 07:00 - 22:00 Uhr *
 3
-Für den Innenhof gelten folgende Nutzungszeiten: 07:00 - 23:00 Uhr 5)
+Für den Innenhof gelten folgende Nutzungszeiten: 07:00 - 22:00 Uhr *
 4
-Ein dauernder Aufenthalt im Innenhof ist aufgrund der Nachtruhe ab 23:00 Uhr zu vermeiden. 6)
+Ein dauernder Aufenthalt im Innenhof ist ab 22:00 Uhr zu vermeiden. *
+5
+Die Küche dient lediglich zur Warmhaltung angelieferter Speisen.
+6
+Der maximale Innenraumpegel darf einen Wert LAeq (10s) von: *
+a) *
+82 dB(A) in der Scheune;
 1
 2
 
-3)
-4)
-5)
-6)
+2)
 
 SG 365.110 § 5 Abs. 2
-Fassung vom 13. Januar 2020, in Kraft seit 23. Januar 2020 (KB 18.01.2020)
-Fassung vom 13. Januar 2020, in Kraft seit 1. Juli 2020 (KB 18.01.2020)
-Fassung vom 13. Januar 2020, in Kraft seit 1. Juli 2020 (KB 18.01.2020)
 
 2
 
 Benützungs- und Gebührenreglement Baslerhofscheune
-5
-6
+
+b) *
 
 BeE 680.100
 
-Die Küche dient lediglich zur Warmhaltung angelieferter Speisen.
-Der maximale Innenraumpegel darf einen Wert LAeq (10s) von: 7)
-a) 8)
-82 dB(A) in der Scheune;
-9)
-b)
 86 dB(A) im Neubau
 
 nicht überschreiten. Veranstaltungen mit verstärkter Musik sind in beiden Veranstaltungsräumen auf
@@ -193,9 +185,9 @@ Zufahrt und Parkierung
 Vor dem Gebäude stehen keine Parkplätze zur Verfügung. Das Parkieren von Motorfahrzeugen auf
 dem Areal der Baslerhofscheune und dem Restaurant ist untersagt. Parkflächen befinden sich beim
 Badi-Parkplatz und in der weiteren Umgebung auf der Allmend. Foodtrucks bis 3.5 Tonnen werden
-für die Zeit der Verpflegung im Innenhof geduldet. 10)
+für die Zeit der Verpflegung im Innenhof geduldet. *
 2
-Die Anlieferung zur Küche kann über den Innenhof (Fahrzeuge bis 3.5 Tonnen) oder über die Zufahrt zum Restaurant Baslerhof erfolgen. 11)
+Die Anlieferung zur Küche kann über den Innenhof (Fahrzeuge bis 3.5 Tonnen) oder über die Zufahrt zum Restaurant Baslerhof erfolgen. *
 1
 
 § 9
@@ -233,34 +225,23 @@ Gelegenheits- und Festwirtschaftsbewilligung
 
 Wer bei Festen und anderen vorübergehenden Veranstaltungen wirten möchte, d.h. gegen Entgelt Getränke und/oder Esswaren zum Konsum an Ort und Stelle anbieten will, benötigt hierfür eine Gelegenheits- und Festwirtschaftsbewilligung.
 2
-Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat BS 12).
+Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat BS 3).
+3
+Bei gemeindeeigenen Veranstaltungen wird in Anwendung des Gastgewerbegesetzes keine Bewilligung benötigt, auch dann nicht, wenn die Gemeinde Bettingen selber Getränke / Speisen zum Konsum
+an Ort und Stelle gegen Entgelt abgibt.
 1
 
-7)
-8)
-9)
-10)
-11)
-12)
+3)
 
-Fassung vom 13. Januar 2020, in Kraft seit 23. Januar 2020 (KB 18.01.2020)
-Eingefügt am 13. Januar 2020, in Kraft seit 23. Januar 2020 (KB 18.01.2020)
-Eingefügt am 13. Januar 2020, in Kraft seit 23. Januar 2020 (KB 18.01.2020)
-Fassung vom 13. Januar 2020, in Kraft seit 23. Januar 2020 (KB 18.01.2020)
-Fassung vom 13. Januar 2020, in Kraft seit 23. Januar 2020 (KB 18.01.2020)
 http://www.bi-bs.ch
 
 3
 
 Benützungs- und Gebührenreglement Baslerhofscheune
 
-BeE 680.100
-
-Bei gemeindeeigenen Veranstaltungen wird in Anwendung des Gastgewerbegesetzes keine Bewilligung benötigt, auch dann nicht, wenn die Gemeinde Bettingen selber Getränke / Speisen zum Konsum
-an Ort und Stelle gegen Entgelt abgibt.
-3
-
 § 12
+
+BeE 680.100
 
 Sanktionen
 
@@ -275,6 +256,320 @@ Schlussbestimmung
 Dieses Reglement ist zu publizieren; es wird am 1. Januar 2016 wirksam.
 
 4
+
+BeE 680.100
+
+Benützungs- und Gebührenreglement Baslerhofscheune
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.12.2015
+
+01.01.2016
+
+Erlass
+
+Erstfassung
+
+KB 30.12.2015
+
+23.07.2018
+
+27.08.2018
+
+Ingress
+
+geändert
+
+KB 22.08.2018
+
+13.01.2020
+
+23.01.2020
+
+§ 7 Abs. 2
+
+geändert
+
+KB 18.01.2020
+
+13.01.2020
+
+01.07.2020
+
+§ 7 Abs. 3
+
+geändert
+
+KB 18.01.2020
+
+13.01.2020
+
+01.07.2020
+
+§ 7 Abs. 4
+
+geändert
+
+KB 18.01.2020
+
+13.01.2020
+
+23.01.2020
+
+§ 7 Abs. 6
+
+geändert
+
+KB 18.01.2020
+
+13.01.2020
+
+23.01.2020
+
+§ 7 Abs. 6, lit. a)
+
+eingefügt
+
+KB 18.01.2020
+
+13.01.2020
+
+23.01.2020
+
+§ 7 Abs. 6, lit. b)
+
+eingefügt
+
+KB 18.01.2020
+
+13.01.2020
+
+23.01.2020
+
+§ 8 Abs. 1
+
+geändert
+
+KB 18.01.2020
+
+13.01.2020
+
+23.01.2020
+
+§ 8 Abs. 2
+
+geändert
+
+KB 18.01.2020
+
+18.12.2023
+
+01.01.2024
+
+§ 5 Abs. 8
+
+geändert
+
+KB 27.12.2023
+
+18.12.2023
+
+01.01.2024
+
+§ 7 Abs. 2
+
+geändert
+
+KB 27.12.2023
+
+18.12.2023
+
+01.01.2024
+
+§ 7 Abs. 3
+
+geändert
+
+KB 27.12.2023
+
+18.12.2023
+
+01.01.2024
+
+§ 7 Abs. 4
+
+geändert
+
+KB 27.12.2023
+
+5
+
+BeE 680.100
+
+Benützungs- und Gebührenreglement Baslerhofscheune
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+14.12.2015
+
+01.01.2016
+
+Erstfassung
+
+KB 30.12.2015
+
+Ingress
+
+23.07.2018
+
+27.08.2018
+
+geändert
+
+KB 22.08.2018
+
+§ 5 Abs. 8
+
+18.12.2023
+
+01.01.2024
+
+geändert
+
+KB 27.12.2023
+
+§ 7 Abs. 2
+
+13.01.2020
+
+23.01.2020
+
+geändert
+
+KB 18.01.2020
+
+§ 7 Abs. 2
+
+18.12.2023
+
+01.01.2024
+
+geändert
+
+KB 27.12.2023
+
+§ 7 Abs. 3
+
+13.01.2020
+
+01.07.2020
+
+geändert
+
+KB 18.01.2020
+
+§ 7 Abs. 3
+
+18.12.2023
+
+01.01.2024
+
+geändert
+
+KB 27.12.2023
+
+§ 7 Abs. 4
+
+13.01.2020
+
+01.07.2020
+
+geändert
+
+KB 18.01.2020
+
+§ 7 Abs. 4
+
+18.12.2023
+
+01.01.2024
+
+geändert
+
+KB 27.12.2023
+
+§ 7 Abs. 6
+
+13.01.2020
+
+23.01.2020
+
+geändert
+
+KB 18.01.2020
+
+§ 7 Abs. 6, lit. a)
+
+13.01.2020
+
+23.01.2020
+
+eingefügt
+
+KB 18.01.2020
+
+§ 7 Abs. 6, lit. b)
+
+13.01.2020
+
+23.01.2020
+
+eingefügt
+
+KB 18.01.2020
+
+§ 8 Abs. 1
+
+13.01.2020
+
+23.01.2020
+
+geändert
+
+KB 18.01.2020
+
+§ 8 Abs. 2
+
+13.01.2020
+
+23.01.2020
+
+geändert
+
+KB 18.01.2020
+
+6
 
 Anhang BeE 680.100
 
