@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordonnance du 30 juin 1993 concernant l'organisation de la statistique fédérale"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20230901-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant l’organisation de la statistique fédérale
 
-du 30 juin 1993 (État le 1<sup>er</sup> septembre 2023)
+du 30 juin 1993 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -136,7 +136,7 @@ La Commission de la statistique fédérale (commission) conseille le Conseil fé
 
 <sup>1</sup> La protection des données est assurée par les dispositions spécifiques de la loi et de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^7], ainsi que par celles de la loi fédérale du 25 septembre 2020 sur la protection des données[^8] et de l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^9].
 
-<sup>2</sup> La sécurité des données personnelles et des données des personnes morales est assurée par les dispositions spécifiques de la loi, ainsi que par celles de l’ordonnance du 27 mai 2020 sur les cyberrisques[^10] et de l’OPDo. L’OPDo s’applique par analogie pour les personnes morales.
+<sup>2</sup> La sécurité des données personnelles et des données des personnes morales est assurée par les dispositions spécifiques de la loi, ainsi que par celles de l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^10] et de l’OPDo. L’OPDo s’applique par analogie pour les personnes morales.[^11]
 
 ###### Art. 11 Diffusion
 
@@ -147,11 +147,11 @@ La Commission de la statistique fédérale (commission) conseille le Conseil fé
 L’office gère:
 
 - a. une banque intégrée et structurée de données statistiques et géographiques (datawarehouse);
-- b. un système centralisé de diffusion en ligne, qui rend accessible à des groupes cibles spécifiques des résultats statistiques et des métadonnées stockées dans des banques de données.[^11]
+- b. un système centralisé de diffusion en ligne, qui rend accessible à des groupes cibles spécifiques des résultats statistiques et des métadonnées stockées dans des banques de données.[^12]
 
-<sup>3</sup> Il met ces systèmes à la disposition des producteurs statistiques de la Confédération et d’autres fournisseurs de données pour leurs activités de diffusion.[^12]
+<sup>3</sup> Il met ces systèmes à la disposition des producteurs statistiques de la Confédération et d’autres fournisseurs de données pour leurs activités de diffusion.[^13]
 
-<sup>4</sup> Il peut établir des recommandations et des directives pour la livraison des données qui alimentent ces systèmes.[^13]
+<sup>4</sup> Il peut établir des recommandations et des directives pour la livraison des données qui alimentent ces systèmes.[^14]
 
 ###### Art. 12 Entrée en vigueur
 
@@ -189,7 +189,8 @@ Institution commune LAMal
 [^7]: RS 431.012.1
 [^8]: RS 235.1
 [^9]: RS 235.11
-[^10]: RS 120.73
-[^11]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
+[^10]: RS 128.1
+[^11]: Nouvelle teneur selon l’annexe 2 ch. II 25 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
-[^13]: Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
+[^14]: Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).

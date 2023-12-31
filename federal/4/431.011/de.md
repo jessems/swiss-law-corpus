@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Verordnung vom 30. Juni 1993 über die Organisation der Bundesstatistik"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Organisation der Bundesstatistik
 
-vom 30. Juni 1993 (Stand am 1. September 2023)
+vom 30. Juni 1993 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -136,7 +136,7 @@ Die Kommission für die Bundesstatistik (Kommission) berät den Bundesrat und di
 
 <sup>1</sup> Für die Gewährleistung des Datenschutzes von Personendaten gelten neben den Bestimmungen des Gesetzes und der Verordnung vom 30. Juni 1993[^8] über die Durchführung von statistischen Erhebungen des Bundes auch die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^9] und der Datenschutzverordnung vom 31. August 2022[^10] (DSV).
 
-<sup>2</sup> Für die Gewährleistung der Datensicherheit von Personendaten sowie von Daten juristischer Personen gelten neben den Bestimmungen des Gesetzes auch diejenigen der Cyberrisikenverordnung vom 27. Mai 2020[^11] und der DSV. Für Daten juristischer Personen gilt die DSV sinngemäss.
+<sup>2</sup> Für die Gewährleistung der Datensicherheit von Personendaten sowie von Daten juristischer Personen gelten neben den Bestimmungen des Gesetzes auch diejenigen der der Informationssicherheitsverordnung vom 8. November 2023[^11] und der DSV. Für Daten juristischer Personen gilt die DSV sinngemäss.[^12]
 
 ###### Art. 11 Diffusion
 
@@ -147,11 +147,11 @@ Die Kommission für die Bundesstatistik (Kommission) berät den Bundesrat und di
 Das Bundesamt führt:
 
 - a. eine integrierte und strukturierte Sammlung statistischer und geographischer Daten (Datawarehouse);
-- b. ein zentrales Online-Diffusionssystem, das statistische Ergebnisse und Metadaten aus den damit verbundenen Datenbanken in Ausprägungen für verschiedene Zielgruppen zugänglich macht.[^12]
+- b. ein zentrales Online-Diffusionssystem, das statistische Ergebnisse und Metadaten aus den damit verbundenen Datenbanken in Ausprägungen für verschiedene Zielgruppen zugänglich macht.[^13]
 
-<sup>3</sup> Es stellt diese Einrichtungen den Statistikproduzenten des Bundes und weiteren Datenlieferanten für die Diffusion zur Verfügung.[^13]
+<sup>3</sup> Es stellt diese Einrichtungen den Statistikproduzenten des Bundes und weiteren Datenlieferanten für die Diffusion zur Verfügung.[^14]
 
-<sup>4</sup> Es kann Empfehlungen und Richtlinien für die Lieferung von Daten in diese Einrichtungen erlassen.[^14]
+<sup>4</sup> Es kann Empfehlungen und Richtlinien für die Lieferung von Daten in diese Einrichtungen erlassen.[^15]
 
 ###### Art. 12 Inkrafttreten
 
@@ -190,7 +190,8 @@ Stiftung Gemeinsame Einrichtung KVG
 [^8]: SR 431.012.1
 [^9]: SR 235.1
 [^10]: SR 235.11
-[^11]: SR 120.73
-[^12]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
+[^11]: SR 128.1
+[^12]: Fassung gemäss Anhang 2 Ziff. II 25 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
 [^13]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
-[^14]: Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
+[^14]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
+[^15]: Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).

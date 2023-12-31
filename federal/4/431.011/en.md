@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordinance of 30 June 1993 on the Organisation of Federal Statistics"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20230901-en-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20240101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on the Organisation of Federal Statistics
 
-of 30 June 1993 (Status as on 1 September 2023)
+of 30 June 1993 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -138,7 +138,7 @@ The Federal Statistics Committee (the Committee) advises the Federal Council and
 
 <sup>1</sup> In order to guarantee the protection of personal data, in addition to the provisions of the Act and the Ordinance of 30 June 1993[^8] on the Conduct of Federal Statistical Surveys, the provisions of the Data Protection Act of 25 September 2020[^9] and the Data Protection Ordinance of 31 August 2022[^10] (DPO) apply.
 
-<sup>2</sup> In order to guarantee security of personal data and data relating to legal entities, in addition to the provisions of the Act, the provisions of the Cyber Risks Ordinance of 27 May 2020[^11] and the DPO apply. For data relating to legal entities, the DPO applies *mutatis mutandis*.
+<sup>2</sup> In order to guarantee security of personal data and data relating to legal entities, in addition to the provisions of the Act, the provisions of the Information Security Ordinance of 8 November 2023[^11] and the DPO apply. For data relating to legal entities, the DPO applies *mutatis mutandis*.[^12]
 
 ###### Art. 11 Statistical information
 
@@ -149,11 +149,11 @@ The Federal Statistics Committee (the Committee) advises the Federal Council and
 The Federal Office maintains:
 
 - a. an integrated and structured collection of statistical and geographical data (data warehouse);
-- b. a central online statistical information system that provides access to statistical results and metadata from affiliated databases for various target groups.[^12]
+- b. a central online statistical information system that provides access to statistical results and metadata from affiliated databases for various target groups.[^13]
 
-<sup>3</sup> It provides these facilities to the federal statistics generators and other data providers for the provision of statistical information.[^13]
+<sup>3</sup> It provides these facilities to the federal statistics generators and other data providers for the provision of statistical information.[^14]
 
-<sup>4</sup> It may issue recommendations and guidelines for the provision of data by these facilities.[^14]
+<sup>4</sup> It may issue recommendations and guidelines for the provision of data by these facilities.[^15]
 
 ###### Art. 12 Commencement
 
@@ -192,7 +192,8 @@ HIA Collective Institution (Gemeinsame Einrichtung KVG)
 [^8]: SR 431.012.1
 [^9]: SR 235.1
 [^10]: SR 235.11
-[^11]: SR 120.73
-[^12]: Amended by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
+[^11]: SR 128.1
+[^12]: Amended by Annex 2 No II 25 of the Information Security Ordinance of 8 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 735).
 [^13]: Amended by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
-[^14]: Inserted by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
+[^14]: Amended by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
+[^15]: Inserted by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
