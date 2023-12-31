@@ -1,753 +1,429 @@
 ---
 jurisdiction: "UR"
 number: "60.2111"
-title: "VETERINÄRVERORDNUNG"
+title: "Veterinärverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/87832/de"
+version: "2024-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/60.2111/versions/1076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17808"
-format: "pdf"
+format: "lexwork"
 ---
 
 60.2111
-VETERINÄRVERORDNUNG
-(vom 21. Mai 20121; Stand am 1. Januar 2017)
+
+Veterinärverordnung
+
+Vom 21.05.2012 (Stand 01.01.2024)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 54 des Tierseuchengesetzes vom 1. Juli 1966 (TSG)2,
-auf Artikel 42 des Tierschutzgesetzes vom 16. Dezember 2005 (TSchG)3
-und auf Artikel 90 Absatz 2 der Verfassung des Kantons Uri vom
-28. Oktober 19844,
+
+gestützt auf Artikel 54 des Tierseuchengesetzes vom 1. Juli 1966 (TSG, SR 916.40), auf Artikel 42 des Tierschutzgesetzes vom 16. Dezember 2005 (TSchG, SR 455) und auf Artikel 90 Absatz 2 der Verfassung des Kantons Uri (RB 1.1101),
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Veterinärgesetzgebung.
 
-1 Diese Verordnung regelt den Vollzug der Veterinärgesetzgebung.
-2 Vorbehalten bleiben die besonderen Vorschriften eidgenössischer, inter-
+<sup>2</sup> Vorbehalten bleiben die besonderen Vorschriften eidgenössischer, interkantonaler und kantonaler Erlasse.
 
-kantonaler und kantonaler Erlasse.
-2. Kapitel:
+# 2 Organisation und Zuständigkeiten
 
-ORGANISATION UND ZUSTÄNDIGKEITEN
+## 2.1 Organe des Kantons
 
-1. Abschnitt:
+###### Artikel 2 Regierungsrat
 
-Organe des Kantons
+<sup>1</sup> Der Regierungsrat ist Aufsichtsbehörde über den Vollzug der eidgenössischen und kantonalen Veterinärgesetzgebung.
 
-Artikel 2
+<sup>2</sup> Um die Aufgaben nach dieser Verordnung zu erfüllen, kann er mit anderen Kantonen, den Gemeinden sowie Dritten Vereinbarungen treffen und die damit verbundenen Ausgaben beschliessen.
 
-Regierungsrat
+<sup>3</sup> Der Regierungsrat bezeichnet die Meldestelle für Findeltiere[^1]. Er erfüllt weitere Aufgaben, die ihm diese Verordnung oder die darauf gestützten Erlasse übertragen.
 
-1 Der Regierungsrat ist Aufsichtsbehörde über den Vollzug der eidgenössi-
+###### Artikel 3 Zuständiges Amt[^2]
 
-schen und kantonalen Veterinärgesetzgebung.
+<sup>1</sup> Das zuständige Amt erfüllt die Aufgaben, die von Bundesrechts wegen zu erfüllen sind und die weder das übergeordnete Recht noch diese Verordnung oder die darauf gestützten Erlasse einem anderen Organ übertragen.
 
-2 Um die Aufgaben nach dieser Verordnung zu erfüllen, kann er mit anderen
+<sup>2</sup> Es:
 
-Kantonen, den Gemeinden sowie Dritten Vereinbarungen treffen und die
-damit verbundenen Ausgaben beschliessen.
+- a) ist die Registrierungsstelle für Betriebe und Tierhaltungen, für die nach dem Bundesrecht eine Registrierungspflicht besteht. Vorbehalten bleiben abweichende Bestimmungen dieser Verordnung und der darauf gestützten Erlasse
+- b) koordiniert die Inspektionen auf Landwirtschaftsbetrieben
+- c) erfüllt weitere Aufgaben, die ihm diese Verordnung oder darauf gestützte Erlasse übertragen
 
-AB vom 1. Juni 2012
-SR 916.40
-SR 916.40455
-4
-RB 1.1101
-1
-2
-3
+###### Artikel 4 Kantonstierärztin oder Kantonstierarzt
 
-1
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt vollzieht die eidgenössische und kantonale Veterinärgesetzgebung entsprechend dem Konkordat betreffend das Laboratorium der Urkantone (RB 30.2315).
 
-60.2111
-3 Der Regierungsrat bezeichnet die Meldestelle für Findeltiere 5. Er erfüllt
+<sup>2</sup> Sie oder er hat zudem:
 
-weitere Aufgaben, die ihm diese Verordnung oder die darauf gestützten
-Erlasse übertragen.
-Artikel 3
+- a) die Personen zur Ermittlung des Schlachtgewichts zu bestimmen
+- b) die fachgerechte Betreuung von Findeltieren sicherzustellen
+- c) die Bewilligung zur Haltung von geschützten Tieren zu erteilen, soweit nicht die Jagdbehörde zuständig ist
+- d) Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten anzuordnen
+- e) fischereipolizeiliche Massnahmen bei Krebspest anzuordnen
+- f) Massnahmen zur Verminderung des Fuchsbestands zu treffen und Impfaktionen bei Füchsen bei Tollwut anzuordnen
+- g) Massnahmen zur Verminderung der Wildkaninchenbestände bei Myxomatose anzuordnen
+- h) Meldungen über den Ausbruch von Seuchen und seuchenverdächtige Erscheinungen nach Artikel 11 TSG entgegenzunehmen und zu bearbeiten
+- i) als Meldestelle zu dienen, bei der Vorfälle mit gefährlichen Hunden zu melden sind
+- j) weitere Aufgaben zu erfüllen, die diese Verordnung oder darauf gestützte Erlasse ihr oder ihm übertragen
 
-Zuständiges Amt6
+###### Artikel 5 Amtliche Tierärztinnen und Tierärzte
 
-1 Das zuständige Amt erfüllt die Aufgaben, die von Bundesrechts wegen zu
+<sup>1</sup> Die amtlichen Tierärztinnen und Tierärzte erfüllen die Aufgaben, die ihnen das Bundesrecht, das kantonale Recht, die Kantonstierärztin oder der Kantonstierarzt übertragen.
 
-erfüllen sind und die weder das übergeordnete Recht noch diese Verordnung oder die darauf gestützten Erlasse einem anderen Organ übertragen.
-2 Es:
+<sup>2</sup> Sie unterstützen die Kantonstierärztin oder den Kantonstierarzt bei deren Tätigkeit.
 
-a) ist die Registrierungsstelle für Betriebe und Tierhaltungen, für die nach
-dem Bundesrecht eine Registrierungspflicht besteht. Vorbehalten
-bleiben abweichende Bestimmungen dieser Verordnung und der darauf
-gestützten Erlasse;
-b) koordiniert die Inspektionen auf Landwirtschaftsbetrieben;
-c) erfüllt weitere Aufgaben, die ihm diese Verordnung oder darauf gestützte
-Erlasse übertragen.
-Artikel 4
+###### Artikel 6 Amtliche Fachassistentinnen und Fachassistenten
 
-Kantonstierärztin oder Kantonstierarzt
+<sup>1</sup> Die amtlichen Fachassistentinnen und Fachassistenten erfüllen die Aufgaben, die ihnen das Bundesrecht, das kantonale Recht, die Kantonstierärztin oder der Kantonstierarzt übertragen.
 
-1 Die Kantonstierärztin oder der Kantonstierarzt vollzieht die eidgenössische
+###### Artikel 7 Nichtamtliche Tierärztinnen und Tierärzte
 
-und kantonale Veterinärgesetzgebung entsprechend dem Konkordat betreffend das Laboratorium der Urkantone7.
-2 Sie oder er hat zudem:
+<sup>1</sup> Die nichtamtlichen Tierärztinnen und Tierärzte mit Berufsausübungsbewilligung im Kanton Uri erfüllen die Aufgaben, die die Kantonstierärztin oder der Kantonstierarzt ihnen im Rahmen ihrer oder seiner Zuständigkeit überträgt, namentlich:
 
-a) die Personen zur Ermittlung des Schlachtgewichts zu bestimmen;
-b) die fachgerechte Betreuung von Findeltieren sicherzustellen;
-c) die Bewilligung zur Haltung von geschützten Tieren zu erteilen, soweit
-nicht die Jagdbehörde zuständig ist;
-d) Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten
-anzuordnen;
-e) fischereipolizeiliche Massnahmen bei Krebspest anzuordnen;
-f) Massnahmen zur Verminderung des Fuchsbestands zu treffen und
-Impfaktionen bei Füchsen bei Tollwut anzuordnen;
-g) Massnahmen zur Verminderung der Wildkaninchenbestände bei Myxomatose anzuordnen;
+- a) Impfungen
+- b) Probenahmen
+- c) Untersuchungen bei Schlachttieren
+- d) Fleischkontrollen
 
-Amt für Kantonspolizei; siehe Organisationsreglement (ORR; RB 2.3322).
-Amt für Landwirtschaft; siehe Organisationsreglement (ORR; RB 2.3322).
-7
-RB 30.2315
-5
-6
+<sup>2</sup> Bei Seuchengefahr oder beim Ausbruch von Tierseuchen sind sie verpflichtet, sich im ganzen Konkordatsgebiet auch ausserhalb der ordentlichen Bürozeiten zur Seuchenbekämpfung zur Verfügung zu halten.
 
-2
+###### Artikel 8 Bieneninspektorinnen und Bieneninspektoren
 
-60.2111
-h) Meldungen über den Ausbruch von Seuchen und seuchenverdächtige
-Erscheinungen nach Artikel 11 TSG entgegenzunehmen und zu bearbeiten;
-i) als Meldestelle zu dienen, bei der Vorfälle mit gefährlichen Hunden zu
-melden sind;
-j) weitere Aufgaben zu erfüllen, die diese Verordnung oder darauf
-gestützte Erlasse ihr oder ihm übertragen.
-Artikel 5
+<sup>1</sup> Die Bieneninspektorinnen und Bieneninspektoren erfüllen die Aufgaben, die ihnen das Bundesrecht, das kantonale Recht oder die Kantonstierärztin oder der Kantonstierarzt übertragen.
 
-Amtliche Tierärztinnen und Tierärzte
+###### Artikel 9 Schätzungs- und Fachexpertinnen sowie Schätzungs- und Fachexperten
 
-1 Die amtlichen Tierärztinnen und Tierärzte erfüllen die Aufgaben, die ihnen
+<sup>1</sup> Die Schätzungs- und Fachexpertinnen sowie Schätzungs- und Fachexperten erfüllen die Aufgaben, die ihnen das Bundesrecht, das kantonale Recht, die Kantonstierärztin oder der Kantonstierarzt übertragen.
 
-das Bundesrecht, das kantonale Recht, die Kantonstierärztin oder der
-Kantonstierarzt übertragen.
+###### Artikel 10 Kantonspolizei
 
-2 Sie unterstützen die Kantonstierärztin oder den Kantonstierarzt bei deren
+<sup>1</sup> Die Kantonspolizei unterstützt die Kantonstierärztin oder den Kantonstierarzt, wenn das notwendig ist, um das Veterinärrecht zu vollziehen.
 
-Tätigkeit.
-Artikel 6
+## 2.2 Organe der Gemeinden
 
-Amtliche Fachassistentinnen und Fachassistenten
+###### Artikel 11 Wasenmeister oder Wasenmeisterin
 
-Die amtlichen Fachassistentinnen und Fachassistenten erfüllen die
-Aufgaben, die ihnen das Bundesrecht, das kantonale Recht, die Kantonstierärztin oder der Kantonstierarzt übertragen.
-Artikel 7
+<sup>1</sup> Jede Gemeinde bestimmt für ihr Gebiet eine Wasenmeisterin oder einen Wasenmeister und die Stellvertretung. Mehrere Gemeinden können gemeinsam eine Wasenmeisterin oder einen Wasenmeister bezeichnen.
 
-Nichtamtliche Tierärztinnen und Tierärzte
+<sup>2</sup> Die Wasenmeisterin oder der Wasenmeister sorgt im Rahmen des Bundesrechts und dieser Verordnung für die unschädliche Beseitigung der Tierköper.
 
-1 Die nichtamtlichen Tierärztinnen und Tierärzte mit Berufsausübungsbewil-
+<sup>3</sup> Die Kantonstierärztin oder der Kantonstierarzt kann der Wasenmeisterin oder dem Wasenmeister weitere Aufgaben im Bereich der Seuchenüberwachung und ‑bekämpfung übertragen.
 
-ligung im Kanton Uri erfüllen die Aufgaben, die die Kantonstierärztin oder
-der Kantonstierarzt ihnen im Rahmen ihrer oder seiner Zuständigkeit überträgt, namentlich:
-a) Impfungen;
-b) Probenahmen;
-c) Untersuchungen bei Schlachttieren;
-d) Fleischkontrollen.
-2 Bei Seuchengefahr oder beim Ausbruch von Tierseuchen sind sie
+###### Artikel 12 Andere Gemeindeorgane
 
-verpflichtet, sich im ganzen Konkordatsgebiet auch ausserhalb der ordentlichen Bürozeiten zur Seuchenbekämpfung zur Verfügung zu halten.
-Artikel 8
+<sup>1</sup> Die Gemeinden unterstützen die Vollzugsorgane der Veterinärgesetzgebung bei der Erfüllung ihrer Aufgaben. Sie haben dazu eine geeignete Organisation einzurichten. Sie können diese Aufgabe gemeinsam erfüllen.
 
-Bieneninspektorinnen und Bieneninspektoren
+<sup>2</sup> Sie haben auf ihrem Gemeindegebiet auf Anordnung der Kantonstierärztin oder des Kantonstierarztes namentlich:
 
-Die Bieneninspektorinnen und Bieneninspektoren erfüllen die Aufgaben, die
-ihnen das Bundesrecht, das kantonale Recht oder die Kantonstierärztin
-oder der Kantonstierarzt übertragen.
-3
+- a) Weisungen und Anordnungen der Kantonstierärztin oder des Kantonstierarzts bekannt zu machen
+- b) die Einhaltung von Sperrmassnahmen zu überwachen
+- c) bei der Reinigung und Desinfektion mitzuwirken und im Rahmen ihrer Möglichkeiten das erforderliche Material und Hilfspersonal zur Verfügung zu stellen
 
-60.2111
-Artikel 9
+<sup>3</sup> Die Gemeinden haben für eine angemessene Aus- und Weiterbildung ihrer seuchenpolizeilichen Organe zu sorgen, wobei die Kantonstierärztin oder der Kantonstierarzt Aus- und Weiterbildungskurse für obligatorisch erklären kann.
 
-Schätzungs- und Fachexpertinnen sowie
-Schätzungs- und Fachexperten
+# 3 Tierseuchen
 
-Die Schätzungs- und Fachexpertinnen sowie Schätzungs- und Fachexperten erfüllen die Aufgaben, die ihnen das Bundesrecht, das kantonale
-Recht, die Kantonstierärztin oder der Kantonstierarzt übertragen.
-Artikel 10
+## 3.1 Entschädigung für Tierverluste
 
-Kantonspolizei
+###### Artikel 13 Grundsatz
 
-Die Kantonspolizei unterstützt die Kantonstierärztin oder den Kantonstierarzt, wenn das notwendig ist, um das Veterinärrecht zu vollziehen.
-2. Abschnitt:
+<sup>1</sup> Der Kanton leistet Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen nach der Bundesgesetzgebung und nach den Bestimmungen dieser Verordnung.
 
-Organe der Gemeinden
+###### Artikel 14 \* Schätzungsverfahren
 
-Artikel 11
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt schätzt die zu entschädigenden Tiere und legt den Schätzungswert sowie die Höhe der Entschädigung fest.
 
-Wasenmeister oder Wasenmeisterin
+<sup>2</sup> Zur Bestimmung des Schätzungswerts einigt sich die Kantonstierärztin oder der Kantonstierarzt mit der Tiereigentümerin oder dem Tiereigentümer. Kommt keine Einigung zustande, zieht sie oder er Schätzungs- oder Fachexpertinnen oder Schätzungs- oder Fachexperten bei.
 
-1 Jede Gemeinde bestimmt für ihr Gebiet eine Wasenmeisterin oder einen
+###### Artikel 15 \* Höhe der Entschädigung
 
-Wasenmeister und die Stellvertretung. Mehrere Gemeinden können
-gemeinsam eine Wasenmeisterin oder einen Wasenmeister bezeichnen.
-2 Die Wasenmeisterin oder der Wasenmeister sorgt im Rahmen des
+<sup>1</sup> Die Entschädigungen betragen bei auszurottenden Seuchen 90 Prozent und bei zu bekämpfenden Seuchen 80 Prozent des Schätzungswerts. Der Verwertungserlös ist an die Entschädigung anzurechnen.
 
-Bundesrechts und dieser Verordnung für die unschädliche Beseitigung der
-Tierköper.
-3 Die Kantonstierärztin oder der Kantonstierarzt kann der Wasenmeisterin
+###### Artikel 16 Ausschluss, Herabsetzung und Rückerstattung der Entschädigung
 
-oder dem Wasenmeister weitere Aufgaben im Bereich der Seuchenüberwachung und -bekämpfung übertragen.
-Artikel 12
+<sup>1</sup> Die Ausschluss- und Herabsetzungsgründe richten sich nach der Bundesgesetzgebung. Dies gilt sinngemäss auch für Entschädigungen, die sich ausschliesslich auf kantonales Recht stützen. \*
 
-Andere Gemeindeorgane
+<sup>2</sup> Zu Unrecht entrichtete Entschädigungen können auf dem Verfügungsweg zurückgefordert werden.
 
-1 Die Gemeinden unterstützen die Vollzugsorgane der Veterinärgesetzge-
+## 3.2 Tierverkehr
 
-bung bei der Erfüllung ihrer Aufgaben. Sie haben dazu eine geeignete Organisation einzurichten. Sie können diese Aufgabe gemeinsam erfüllen.
-2 Sie haben auf ihrem Gemeindegebiet auf Anordnung der Kantonstierärztin
+###### Artikel 17 Viehmärkte und Ausstellungen
 
-oder des Kantonstierarztes namentlich:
-a) Weisungen und Anordnungen der Kantonstierärztin oder des Kantonstierarzts bekannt zu machen;
-b) die Einhaltung von Sperrmassnahmen zu überwachen;
-c) bei der Reinigung und Desinfektion mitzuwirken und im Rahmen ihrer
-Möglichkeiten das erforderliche Material und Hilfspersonal zur Verfügung
-zu stellen.
-3 Die Gemeinden haben für eine angemessene Aus- und Weiterbildung
+<sup>1</sup> Viehmärkte, Viehausstellungen und ähnliche Veranstaltungen sind der Kantonstierärztin oder dem Kantonstierarzt im Voraus zu melden. Diese oder dieser erteilt die Bewilligung dazu, wenn das Bundesrecht die Bewilligungspflicht vorsieht.
 
-ihrer seuchenpolizeilichen Organe zu sorgen, wobei die Kantonstierärztin
+<sup>2</sup> Bei akuter Tierseuchengefahr oder bei Gefahr der Verschleppung ansteckender Krankheiten kann die Kantonstierärztin oder der Kantonstierarzt für die Durchführung von Viehmärkten, Viehausstellungen und ähnlichen Veranstaltungen im Rahmen des Bundesrechts besondere Massnahmen anordnen oder solche Veranstaltungen untersagen.
 
-4
+###### Artikel 18 Registrierung und Kennzeichnung von Hunden
 
-60.2111
-oder der Kantonstierarzt Aus- und Weiterbildungskurse für obligatorisch
-erklären kann.
-3. Kapitel:
+<sup>1</sup> Der Regierungsrat bezeichnet die Datenbank, in der Hunde registriert werden müssen.
 
-TIERSEUCHEN
+<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt vollzieht die Vorschriften über die Registrierung und Kennzeichnung der Hunde.
 
-1. Abschnitt:
+<sup>3</sup> Die Gemeinden und die Kantonspolizei erhalten Zugriff auf die Datenbank. Sie überprüfen, ob die auf dem Gemeindegebiet gehaltenen Hunde gekennzeichnet und registriert sind und melden nicht registrierte Hunde oder ausstehende Mutationen der Kantonstierärztin oder dem Kantonstierarzt.
 
-Entschädigung für Tierverluste
+###### Artikel 19 Hundeausweis
 
-Artikel 13
+<sup>1</sup> Die vom Regierungsrat bezeichnete Registrierstelle stellt den Hundeausweis aus.
 
-Grundsatz
+<sup>2</sup> Hundehalter haben den seuchenpolizeilichen Organen, der Polizei und den Gemeindebehörden den Hundeausweis auf Verlangen vorzulegen und die erforderlichen Auskünfte zu erteilen.
 
-Der Kanton leistet Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen nach der Bundesgesetzgebung und nach den Bestimmungen
-dieser Verordnung.
-Artikel 148
+## 3.3 Tiergesundheitsdienste
 
-Schätzungsverfahren
+###### Artikel 20 Förderung und Beiträge
 
-1 Die Kantonstierärztin oder der Kantonstierarzt schätzt die zu entschädi-
+<sup>1</sup> Der Kanton fördert Tiergesundheitsdienste im Rahmen des Leistungsauftrags an das Laboratorium der Urkantone.
 
-genden Tiere und legt den Schätzungswert sowie die Höhe der Entschädigung fest.
-2 Zur Bestimmung des Schätzungswerts einigt sich die Kantonstierärztin
+<sup>2</sup> Beiträge an Tiergesundheitsdienste werden im Rahmen des Globalbudgets des Laboratoriums der Urkantone ausgerichtet.
 
-oder der Kantonstierarzt mit der Tiereigentümerin oder dem Tiereigentümer.
-Kommt keine Einigung zustande, zieht sie oder er Schätzungs- oder Fachexpertinnen oder Schätzungs- oder Fachexperten bei.
-Artikel 159
+## 3.4 Entsorgung von tierischen Nebenprodukten
 
-Höhe der Entschädigung
+###### Artikel 21 Regionale Sammelstelle
 
-Die Entschädigungen betragen bei auszurottenden Seuchen 90 Prozent und
-bei zu bekämpfenden Seuchen 80 Prozent des Schätzungswerts. Der
-Verwertungserlös ist an die Entschädigung anzurechnen.
-Artikel 16
+<sup>1</sup> Die Gemeinden errichten und unterhalten eine regionale Sammelstelle, um dort tierische Nebenprodukte, für deren Entsorgung nicht die Inhaberin oder der Inhaber verantwortlich ist, bis zum Abtransport zur Entsorgungsanlage zu sammeln und zwischenzulagern.
 
-Ausschluss, Herabsetzung und Rückerstattung
-der Entschädigung
+<sup>2</sup> Sie können damit eine Dritte oder einen Dritten beauftragen.
 
-1 Die Ausschluss- und Herabsetzungsgründe richten sich nach der Bundes-
+<sup>3</sup> Tierische Nebenprodukte aus gewerbsmässig betriebenen Schlachtbetrieben können auf Gesuch hin mit Bewilligung der Kantonstierärztin oder des Kantonstierarzts in der regionalen Sammelstelle zwischengelagert werden, sofern genügend Kapazität vorhanden ist. Die Kantonstierärztin oder der Kantonstierarzt bestimmt die Gebühr, die dafür zu bezahlen ist.
 
-gesetzgebung. Dies gilt sinngemäss auch für Entschädigungen, die sich
-ausschliesslich auf kantonales Recht stützen.10
+<sup>4</sup> Wenn besondere Gründe vorliegen, kann der Regierungsrat für einzelne Gemeinden Ausnahmen von dieser Bestimmung bewilligen.
 
-2 Zu Unrecht entrichtete Entschädigungen können auf dem Verfügungsweg
+###### Artikel 22 Entsorgung
 
-zurückgefordert werden.
+<sup>1</sup> Der Kanton sorgt dafür, dass die tierischen Nebenprodukte, die nicht bei der gewerbsmässigen Schlachtung oder Fleischverarbeitung anfallen, in einer Anlage entsorgt werden können, die von der Kantonstierärztin oder vom Kantonstierarzt bewilligt ist.
 
-Fassung gemäss LRB vom 16. März 2016, in Kraft gesetzt auf den 1. Januar 2017 (AB
-vom 24. März 2016).
-9
-Fassung gemäss LRB vom 16. März 2016, in Kraft gesetzt auf den 1. Januar 2017 (AB
-vom 24. März 2016).
-10
-Fassung gemäss LRB vom 16. März 2016, in Kraft gesetzt auf den 1. Januar 2017 (AB
-vom 24. März 2016).
-8
+<sup>2</sup> Er sorgt für den Transport ab der regionalen Sammelstelle zur Entsorgungsanlage.
 
-5
+###### Artikel 23 Wasenplätze
 
-60.2111
-2. Abschnitt:
+<sup>1</sup> Jede Gemeinde sorgt für einen geeigneten Platz, um dort im Notfall Tierkörper zu vergraben (Wasenplatz). Die Gemeinden können gemeinsame Wasenplätze bezeichnen.
 
-Tierverkehr
+<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt koordiniert und genehmigt die Wasenplätze.
 
-Artikel 17
+<sup>3</sup> Sie oder er erteilt die Bewilligung, um tierische Nebenprodukte zu vergraben, soweit das Bundesrecht eine Bewilligung vorsieht.
 
-Viehmärkte und Ausstellungen
+## 3.5 Lebensmittelsicherheit
 
-1 Viehmärkte, Viehausstellungen und ähnliche Veranstaltungen sind der
+###### Artikel 24 Notschlachtungen
 
-Kantonstierärztin oder dem Kantonstierarzt im Voraus zu melden. Diese
-oder dieser erteilt die Bewilligung dazu, wenn das Bundesrecht die Bewilligungspflicht vorsieht.
-2 Bei akuter Tierseuchengefahr oder bei Gefahr der Verschleppung anste-
+<sup>1</sup> Die Tierhalterin oder der Tierhalter ist verpflichtet, kranke Nutztiere in einem Notschlachtlokal oder in einem Betrieb, der für Notschlachtungen zugelassen ist, schlachten zu lassen.
 
-ckender Krankheiten kann die Kantonstierärztin oder der Kantonstierarzt für
-die Durchführung von Viehmärkten, Viehausstellungen und ähnlichen
-Veranstaltungen im Rahmen des Bundesrechts besondere Massnahmen
-anordnen oder solche Veranstaltungen untersagen.
-Artikel 18
+<sup>2</sup> Der Regierungsrat bestimmt die Notschlachtlokale und Betriebe, in denen Notschlachtungen durchzuführen sind.
 
-Registrierung und Kennzeichnung von Hunden
+<sup>3</sup> Die Betreiber der Notschlachtlokale regeln die Benützung und setzen die Gebühren fest.
 
-1 Der Regierungsrat bezeichnet die Datenbank, in der Hunde registriert
+# 4 Tierschutz
 
-werden müssen.
+## 4.1 Allgemeine Bestimmungen
 
-2 Die Kantonstierärztin oder der Kantonstierarzt vollzieht die Vorschriften
+###### Artikel 25 Meldepflicht
 
-über die Registrierung und Kennzeichnung der Hunde.
+<sup>1</sup> Polizeiorgane, Vollzugsorgane nach dieser Verordnung und Tierärztinnen und Tierärzte haben der Kantonstierärztin oder dem Kantonstierarzt Widerhandlungen gegen die Tierschutzgesetzgebung, die ihnen in ihrer amtlichen Tätigkeit bekannt werden, unverzüglich zu melden.
 
-3 Die Gemeinden und die Kantonspolizei erhalten Zugriff auf die Datenbank.
+<sup>2</sup> Der Regierungsrat kann die Meldepflicht auf weitere Personen und Personengruppen ausdehnen.
 
-Sie überprüfen, ob die auf dem Gemeindegebiet gehaltenen Hunde gekennzeichnet und registriert sind und melden nicht registrierte Hunde oder
-ausstehende Mutationen der Kantonstierärztin oder dem Kantonstierarzt.
-Artikel 19
+###### Artikel 26 \* Massnahmen bei verhaltensauffälligen Hunden
 
-Hundeausweis
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ordnet die erforderlichen Massnahmen an, wenn:
 
-1 Die vom Regierungsrat bezeichnete Registrierstelle stellt den Hundeaus-
+- a) eine Hundehalterin oder ein Hundehalter ihren oder seinen Pflichten nicht nachkommt
+- b) eine Bissverletzung gemeldet wird
+- c) ein schwerwiegender Verdacht einer Bedrohung besteht oder
+- d) eine Verhaltensauffälligkeit festgestellt wird
 
-weis aus.
+<sup>2</sup> Sie oder er kann insbesondere:
 
-2 Hundehalter haben den seuchenpolizeilichen Organen, der Polizei und
+- a) Weisungen über Erziehung, Pflege oder Unterbringung des Hunds erlassen
+- b) Weisungen über Beaufsichtigung einschliesslich Leinen- und Maulkorbzwang erlassen
+- c) einen Hund zulasten der Halterin oder des Halters unter Beobachtung stellen
+- d) einen Wesenstest des Hunds anordnen
+- e) den Besuch eines Erziehungskurses für Hunde anordnen
+- f) in schwerwiegenden Fällen die Hundehaltung verbieten, den Erwerb eines Hunds untersagen sowie die Beschlagnahmung oder Beseitigung des Hunds anordnen
 
-den Gemeindebehörden den Hundeausweis auf Verlangen vorzulegen und
-die erforderlichen Auskünfte zu erteilen.
-3. Abschnitt:
+<sup>3</sup> In anderen Kantonen rechtskräftig verfügte Massnahmen im Einzelfall gelten auch im Kanton Uri.
 
-Tiergesundheitsdienste
+###### Artikel 27 Fachstelle
 
-Artikel 20
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ist die kantonale Fachstelle nach Artikel 33 TSchG.
 
-Förderung und Beiträge
+<sup>2</sup> Die Fachstelle stellt den Vollzug der Tierschutzgesetzgebung und der gestützt darauf erlassenen Vorschriften sicher.
 
-1 Der Kanton fördert Tiergesundheitsdienste im Rahmen des Leistungsauf-
+## 4.2 Tiergesundheitsberufe und Tierarzneimittel
 
-trags an das Laboratorium der Urkantone.
+###### Artikel 28 Hinweis auf das Gesundheitsgesetz
 
-2 Beiträge an Tiergesundheitsdienste werden im Rahmen des Globalbud-
+<sup>1</sup> Für die Tiergesundheitsberufe und die Tierarzneimittel gelten die Bestimmungen des Gesundheitsgesetzes (GG, RB 30.2111).
 
-gets des Laboratoriums der Urkantone ausgerichtet.
-6
+# 5 Finanzielle Bestimmungen
 
-60.2111
-4. Abschnitt:
+## 5.1 Allgemeine Kostenpflicht und Gebühren
 
-Entsorgung von tierischen Nebenprodukten
+###### Artikel 29 Grundsatz
 
-Artikel 21
+<sup>1</sup> Das Gemeinwesen, dem das Bundesrecht, diese Verordnung oder darauf gestützte Erlasse Aufgaben überbindet, trägt die damit verbundenen Kosten.
 
-Regionale Sammelstelle
+<sup>2</sup> Vorbehalten bleiben abweichende Bestimmungen.
 
-1 Die Gemeinden errichten und unterhalten eine regionale Sammelstelle,
+###### Artikel 30 Kanton: Tierseuchenbekämpfung
 
-um dort tierische Nebenprodukte, für deren Entsorgung nicht die Inhaberin
-oder der Inhaber verantwortlich ist, bis zum Abtransport zur Entsorgungsanlage zu sammeln und zwischenzulagern.
-2 Sie können damit eine Dritte oder einen Dritten beauftragen.
-3 Tierische Nebenprodukte aus gewerbsmässig betriebenen Schlachtbe-
+<sup>1</sup> Soweit die Bundesgesetzgebung und die nachfolgenden Bestimmungen nichts anderes vorsehen, trägt der Kanton die Kosten der Tierseuchenbekämpfung.
 
-trieben können auf Gesuch hin mit Bewilligung der Kantonstierärztin oder
-des Kantonstierarzts in der regionalen Sammelstelle zwischengelagert
-werden, sofern genügend Kapazität vorhanden ist. Die Kantonstierärztin
-oder der Kantonstierarzt bestimmt die Gebühr, die dafür zu bezahlen ist.
-4 Wenn besondere Gründe vorliegen, kann der Regierungsrat für einzelne
+<sup>2</sup> Er:
 
-Gemeinden Ausnahmen von dieser Bestimmung bewilligen.
-Artikel 22
+- a) leistet die Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen, wie sie im Bundesrecht und in dieser Verordnung vorgesehen sind
+- b) übernimmt die Transportkosten von der regionalen Sammelstelle zur Entsorgungsanlage
 
-Entsorgung
+<sup>3</sup> Der Regierungsrat bestimmt, in welchen Fällen und zu welchem Anteil die Kosten der Tierseuchenbekämpfung der Tierhalterin oder dem Tierhalter übertragen werden.
 
-1 Der Kanton sorgt dafür, dass die tierischen Nebenprodukte, die nicht bei
+<sup>4</sup> Der Kanton leistet keine Entschädigungen für Produktionsausfall sowie für Material- und Futterverluste infolge seuchenpolizeilicher Massnahmen.
 
-der gewerbsmässigen Schlachtung oder Fleischverarbeitung anfallen, in
-einer Anlage entsorgt werden können, die von der Kantonstierärztin oder
-vom Kantonstierarzt bewilligt ist.
-2 Er sorgt für den Transport ab der regionalen Sammelstelle zur Entsor-
+###### Artikel 31 Kanton: Weitere Beiträge
 
-gungsanlage.
-Artikel 23
+<sup>1</sup> Im Rahmen des Voranschlags kann der Regierungsrat weitere Beiträge ausrichten, die der Prävention und der Bekämpfung von Krankheiten von Nutztieren dienen.
 
-Wasenplätze
+<sup>2</sup> Dazu gehören insbesondere:
 
-1 Jede Gemeinde sorgt für einen geeigneten Platz, um dort im Notfall Tier-
+- a) Beiträge an Tiergesundheitsdienste
+- b) Beiträge an den Bau und den Unterhalt von Notschlachtanlagen
+- b<sup>bis</sup>) \* Beiträge zur Sicherstellung eines Pikettdiensts für Notschlachtungen
+- c) Beiträge an den Bau der regionalen Sammelstelle
+- d) Beiträge in Härtefällen
+- e) Prämien für die Beseitigung von Wildtieren
 
-körper zu vergraben (Wasenplatz). Die Gemeinden können gemeinsame
-Wasenplätze bezeichnen.
+###### Artikel 32 Gemeinden: Tierseuchenbekämpfung
 
-2 Die Kantonstierärztin oder der Kantonstierarzt koordiniert und genehmigt
+<sup>1</sup> Die Gemeinden:
 
-die Wasenplätze.
+- a) entschädigen die Wasenmeisterin oder den Wasenmeister
+- b) entschädigen ihre seuchenpolizeilichen Organe für den Besuch von obligatorischen Ausbildungs- und Weiterbildungskursen
 
-3 Sie oder er erteilt die Bewilligung, um tierische Nebenprodukte zu
+###### Artikel 33 Gemeinden: Entsorgung der tierischen Nebenprodukte
 
-vergraben, soweit das Bundesrecht eine Bewilligung vorsieht.
+<sup>1</sup> Jede Gemeinde beteiligt sich entsprechend ihrer Wohnbevölkerung und dem Nutztierbestand an den Kosten für den Bau, den Betrieb und den Unterhalt der regionalen Sammelstelle, soweit diese Kosten nicht durch Benützungsgebühren gedeckt werden. Ausnahmen nach Artikel 21 Absatz 4 bleiben vorbehalten.
 
-7
+<sup>2</sup> Der Gemeinderat oder die mit dem Betrieb beauftragte Organisation regelt die Gebühren.
 
-60.2111
-5. Abschnitt:
+<sup>3</sup> Der Kanton beteiligt sich an den anfallenden Kosten.
 
-Lebensmittelsicherheit
+###### Artikel 34 Findeltiere
 
-Artikel 24
+<sup>1</sup> Der Kanton trägt die Kosten zur Unterbringung von Findeltieren im Rahmen des Konkordats betreffend das Laboratorium der Urkantone (RB 30.2315), sofern die Findeltiere einem Tierheim im Sinne von Artikel 722 Absatz 1<sup>ter</sup> ZGB (SR 210) anvertraut werden.
 
-Notschlachtungen
+###### Artikel 35 Gebühren für die Schlachttier- und Fleischuntersuchung
 
-1 Die Tierhalterin oder der Tierhalter ist verpflichtet, kranke Nutztiere in
+<sup>1</sup> Für die Schlachttier- und Fleischuntersuchung werden Gebühren nach der Gebührenordnung des Laboratoriums der Urkantone erhoben.
 
-einem Notschlachtlokal oder in einem Betrieb, der für Notschlachtungen
-zugelassen ist, schlachten zu lassen.
-2 Der Regierungsrat bestimmt die Notschlachtlokale und Betriebe, in denen
+<sup>2</sup> Die Gebühren werden den Schlachtbetrieben in Rechnung gestellt.
 
-Notschlachtungen durchzuführen sind.
+## 5.2 Tierseuchenfonds
 
-3 Die Betreiber der Notschlachtlokale regeln die Benützung und setzen die
+###### Artikel 36 \* Grundsatz
 
-Gebühren fest.
-4. Kapitel:
+<sup>1</sup> Der Kanton unterhält einen Tierseuchenfonds zur Vorbeugung und Bekämpfung von Krankheiten und Seuchen und zur Entschädigung von nicht versicherbaren Tierverlusten.
 
-TIERSCHUTZ
+###### Artikel 37 \* Äufnung des Fonds
 
-1. Abschnitt:
+<sup>1</sup> Dem Tierseuchenfonds werden folgende Einnahmen zugeführt:
 
-Allgemeine Bestimmungen
+- a) der Zinsertrag des Fondsvermögens
+- b) die Bussen bei Widerhandlungen gegen die Tierseuchengesetzgebung
 
-Artikel 25
+<sup>2</sup> Über weitere Zuwendungen an den Tierseuchenfonds bestimmt der Landrat im Rahmen des Budgets.
 
-Meldepflicht
+###### Artikel 38 \* Fondsentnahmen
 
-1 Polizeiorgane, Vollzugsorgane nach dieser Verordnung und Tierärztinnen
+<sup>1</sup> Der Regierungsrat kann in Ausnahmefällen und ergänzend zu den Beiträgen nach Artikel 31 aus dem Fonds Massnahmen zur Vorbeugung und Bekämpfung von Krankheiten und Seuchen finanzieren sowie weitere Entschädigungen für Tierverluste leisten.
 
-und Tierärzte haben der Kantonstierärztin oder dem Kantonstierarzt Widerhandlungen gegen die Tierschutzgesetzgebung, die ihnen in ihrer amtlichen
-Tätigkeit bekannt werden, unverzüglich zu melden.
-2 Der Regierungsrat kann die Meldepflicht auf weitere Personen und Perso-
+<sup>2</sup> Beiträge aus dem Tierseuchenfonds können insbesondere geleistet werden an:
 
-nengruppen ausdehnen.
-Artikel 26
+- a) die Errichtung und den Betrieb von Anlagen, die der Vorbeugung und Bekämpfung von Krankheiten und Seuchen oder der Gesunderhaltung von Tierbeständen dienen
+- b) Massnahmen, die wegen der besonderen Seuchenlage im Kanton nötig sind, für die jedoch der Kanton nach Bundesrecht nicht aufkommen muss
+- c) die Entschädigung für nicht versicherbare Tierverluste
 
-Massnahmen bei Hunden
+<sup>3</sup> Der Regierungsrat erlässt dazu Ausführungsbestimmungen im Reglement. Er kann die zuständige Direktion[^3] ermächtigen, kleinere Fondsentnahmen selbstständig zu verfügen.
 
-1 Der Regierungsrat bestimmt die Massnahmen, die bei verhaltensauffäl-
+# 6 Rechtspflege, Gebühren und Strafbestimmungen
 
-ligen Hunden zu ergreifen sind.11
+###### Artikel 39 Rechtspflege
 
-2 In anderen Kantonen rechtskräftig verfügte Massnahmen im Einzelfall
+<sup>1</sup> Die Rechtspflege richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345), soweit das übergeordnete Recht, namentlich das Konkordat betreffend das Laboratorium der Urkantone (RB 30.2315), nichts anderes bestimmt.
 
-gelten auch im Kanton Uri.
-Artikel 27
+###### Artikel 40 Gebühren
 
-Fachstelle
+<sup>1</sup> Für die Vollzugstätigkeiten werden Gebühren nach der Gebührenordnung des Laboratoriums der Urkantone erhoben, soweit diese nicht gebührenfrei sind.
 
-1 Die Kantonstierärztin oder der Kantonstierarzt ist die kantonale Fachstelle
+<sup>2</sup> Im Übrigen gilt das kantonale Recht, namentlich die Gebührenordnungen nach dieser Verordnung und, soweit keine besonderen Bestimmungen bestehen, die Gebührenverordnung (RB 3.2512) und das Gebührenreglement (RB 3.2521).
 
-nach Artikel 33 TSchG.
+###### Artikel 41 Strafbestimmungen
 
-2 Die Fachstelle stellt den Vollzug der Tierschutzgesetzgebung und der
+<sup>1</sup> Wer vorsätzlich oder fahrlässig:
 
-gestützt darauf erlassenen Vorschriften sicher.
+- a) ohne Bewilligung eine nach dieser Verordnung oder darauf gestützter Erlasse bewilligungspflichtige Tätigkeit ausübt
+- b) eine nach dieser Verordnung oder darauf gestützter Erlasse erteilte Bewilligung überschreitet oder missachtet
+- c) als Inhaberin oder Inhaber einer Berufsausübungsbewilligung ihren oder seinen Pflichten nach dieser Verordnung nicht nachkommt
+- d) gesetzlich abgestützte Anordnungen von Veterinärorganen missachtet, wird mit einer Busse bis 20'000 Franken bestraft
 
-Fassung gemäss LRB vom 16. März 2016, in Kraft gesetzt auf den 1. Januar 2017 (AB
-vom 24. März 2016).
-11
+<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-8
+<sup>3</sup> Einrichtungen, Geräte und Stoffe, die einer verbotenen Berufsausübung dienen, werden eingezogen.
 
-60.2111
-2. Abschnitt:
+###### Artikel 42 Mitteilung von Strafentscheiden
 
-Tiergesundheitsberufe und Tierarzneimittel
+<sup>1</sup> Strafentscheide, die Widerhandlungen gegen die Veterinärgesetzgebung betreffen, sind der Kantonstierärztin oder dem Kantonstierarzt zuzustellen.
 
-Artikel 28
+# 7 Schlussbestimmungen
 
-Hinweis auf das Gesundheitsgesetz
+###### Artikel 43 Vollzug
 
-Für die Tiergesundheitsberufe und die Tierarzneimittel gelten die Bestimmungen des Gesundheitsgesetzes (GG)12.
-5. Kapitel:
+<sup>1</sup> Der Regierungsrat vollzieht diese Verordnung. Er erlässt dazu ausführende Bestimmungen.
 
-FINANZIELLE BESTIMMUNGEN
+###### Artikel 44 Aufhebung bisherigen Rechts
 
-1. Abschnitt:
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Allgemeine Kostenpflicht und Gebühren
+- a) Kantonale Tierseuchenverordnung vom 17. Dezember 1997
+- b) Verordnung vom 15. Juni 1983 über den Tierschutz
 
-Artikel 29
+###### Artikel 45 Inkrafttreten und Kenntnisgabe
 
-Grundsatz
+<sup>1</sup> Diese Verordnung unterliegt dem fakultativen Referendum.
 
-1 Das Gemeinwesen, dem das Bundesrecht, diese Verordnung oder darauf
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^4].
 
-gestützte Erlasse Aufgaben überbindet, trägt die damit verbundenen
-Kosten.
-2 Vorbehalten bleiben abweichende Bestimmungen.
+<sup>3</sup> Diese Verordnung ist dem Eidgenössischen Volkswirtschaftsdepartement, dem Bundesamt für Veterinärwesen und dem Vorort des Viehhandelskonkordats zur Kenntnis zu bringen.
 
-Artikel 30
+AB 01.06.2012
 
-Kanton
-a) Tierseuchenbekämpfung
+# Änderungstabelle - Nach Beschluss
 
-1 Soweit die Bundesgesetzgebung und die nachfolgenden Bestimmungen
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 21.05.2012 | 01.11.2012 | Erlass | Erstfassung | AB 01.06.2012 |
+| 16.03.2016 | 01.01.2017 | Artikel 14 | totalrevidiert | AB 24.03.2016 |
+| 16.03.2016 | 01.01.2017 | Artikel 15 | totalrevidiert | AB 24.03.2016 |
+| 16.03.2016 | 01.01.2017 | Artikel 16 Abs. 1 | geändert | AB 24.03.2016 |
+| 16.03.2016 | 01.01.2017 | Artikel 31 Abs. 2, b<sup>bis</sup>) | eingefügt | AB 24.03.2016 |
+| 16.03.2016 | 01.01.2017 | Artikel 36 | totalrevidiert | AB 24.03.2016 |
+| 16.03.2016 | 01.01.2017 | Artikel 37 | totalrevidiert | AB 24.03.2016 |
+| 16.03.2016 | 01.01.2017 | Artikel 38 | totalrevidiert | AB 24.03.2016 |
+| 15.11.2023 | 01.01.2024 | Artikel 26 | totalrevidiert | AB 24.11.2023 |
 
-nichts anderes vorsehen, trägt der Kanton die Kosten der Tierseuchenbekämpfung.
-2 Er:
+# Änderungstabelle - Nach Artikel
 
-a) leistet die Entschädigungen für Tierverluste aus seuchenpolizeilichen
-Gründen, wie sie im Bundesrecht und in dieser Verordnung vorgesehen
-sind;
-b) übernimmt die Transportkosten von der regionalen Sammelstelle zur
-Entsorgungsanlage.
-3 Der Regierungsrat bestimmt, in welchen Fällen und zu welchem Anteil die
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.05.2012 | 01.11.2012 | Erstfassung | AB 01.06.2012 |
+| Artikel 14 | 16.03.2016 | 01.01.2017 | totalrevidiert | AB 24.03.2016 |
+| Artikel 15 | 16.03.2016 | 01.01.2017 | totalrevidiert | AB 24.03.2016 |
+| Artikel 16 Abs. 1 | 16.03.2016 | 01.01.2017 | geändert | AB 24.03.2016 |
+| Artikel 26 | 15.11.2023 | 01.01.2024 | totalrevidiert | AB 24.11.2023 |
+| Artikel 31 Abs. 2, b<sup>bis</sup>) | 16.03.2016 | 01.01.2017 | eingefügt | AB 24.03.2016 |
+| Artikel 36 | 16.03.2016 | 01.01.2017 | totalrevidiert | AB 24.03.2016 |
+| Artikel 37 | 16.03.2016 | 01.01.2017 | totalrevidiert | AB 24.03.2016 |
+| Artikel 38 | 16.03.2016 | 01.01.2017 | totalrevidiert | AB 24.03.2016 |
 
-Kosten der Tierseuchenbekämpfung der Tierhalterin oder dem Tierhalter
-übertragen werden.
-
-4 Der Kanton leistet keine Entschädigungen für Produktionsausfall sowie für
-
-Material- und Futterverluste infolge seuchenpolizeilicher Massnahmen.
-
-12
-
-RB 30.2111
-
-9
-
-60.2111
-Artikel 31
-
-b) Weitere Beiträge
-
-1 Im Rahmen des Voranschlags kann der Regierungsrat weitere Beiträge
-
-ausrichten, die der Prävention und der Bekämpfung von Krankheiten von
-Nutztieren dienen.
-2 Dazu gehören insbesondere:
-
-a) Beiträge an Tiergesundheitsdienste;
-b) Beiträge an den Bau und den Unterhalt von Notschlachtanlagen;
-bbis) Beiträge zur Sicherstellung eines Pikettdiensts für Notschlachtungen; 13
-c) Beiträge an den Bau der regionalen Sammelstelle;
-d) Beiträge in Härtefällen;
-e) Prämien für die Beseitigung von Wildtieren.
-Artikel 32
-
-Gemeinden
-a) Tierseuchenbekämpfung
-
-Die Gemeinden:
-a) entschädigen die Wasenmeisterin oder den Wasenmeister;
-b) entschädigen ihre seuchenpolizeilichen Organe für den Besuch von obligatorischen Ausbildungs- und Weiterbildungskursen.
-Artikel 33
-
-b) Entsorgung der tierischen Nebenprodukte
-
-1 Jede Gemeinde beteiligt sich entsprechend ihrer Wohnbevölkerung und
-
-dem Nutztierbestand an den Kosten für den Bau, den Betrieb und den
-Unterhalt der regionalen Sammelstelle, soweit diese Kosten nicht durch
-Benützungsgebühren gedeckt werden. Ausnahmen nach Artikel 21 Absatz 4
-bleiben vorbehalten.
-2 Der Gemeinderat oder die mit dem Betrieb beauftragte Organisation regelt
-
-die Gebühren.
-
-3 Der Kanton beteiligt sich an den anfallenden Kosten.
-
-Artikel 34
-
-Findeltiere
-
-Der Kanton trägt die Kosten zur Unterbringung von Findeltieren im Rahmen
-des Konkordats betreffend das Laboratorium der Urkantone 14, sofern die
-
-Fassung gemäss LRB vom 16. März 2016, in Kraft gesetzt auf den 1. Januar 2017 (AB
-vom 24. März 2016).
-14
-RB 30.2315
-13
-
-10
-
-60.2111
-Findeltiere einem Tierheim im Sinne von Artikel 722 Absatz 1ter ZGB15
-anvertraut werden.
-Artikel 35
-
-Gebühren für die Schlachttier- und Fleischuntersuchung
-
-1 Für die Schlachttier- und Fleischuntersuchung werden Gebühren nach der
-
-Gebührenordnung des Laboratoriums der Urkantone erhoben.
-
-2 Die Gebühren werden den Schlachtbetrieben in Rechnung gestellt.
-
-2. Abschnitt:
-
-Tierseuchenfonds
-
-Artikel 3616
-
-Grundsatz
-
-Der Kanton unterhält einen Tierseuchenfonds zur Vorbeugung und Bekämpfung von Krankheiten und Seuchen und zur Entschädigung von nicht
-versicherbaren Tierverlusten.
-Artikel 3717
-
-Äufnung des Fonds
-
-1 Dem Tierseuchenfonds werden folgende Einnahmen zugeführt:
-
-a) der Zinsertrag des Fondsvermögens;
-b) die Bussen bei Widerhandlungen gegen die Tierseuchengesetzgebung.
-2 Über weitere Zuwendungen an den Tierseuchenfonds bestimmt der
-
-Landrat im Rahmen des Budgets.
-Artikel 3818
-
-Fondsentnahmen
-
-1 Der Regierungsrat kann in Ausnahmefällen und ergänzend zu den
-
-Beiträgen nach Artikel 31 aus dem Fonds Massnahmen zur Vorbeugung
-und Bekämpfung von Krankheiten und Seuchen finanzieren sowie weitere
-Entschädigungen für Tierverluste leisten.
-
-SR 210
-Fassung gemäss LRB vom 16. März 2016, in Kraft gesetzt auf den 1. Januar 2017 (AB
-vom 24. März 2016).
-17
-Fassung gemäss LRB vom 16. März 2016, in Kraft gesetzt auf den 1. Januar 2017 (AB
-vom 24. März 2016).
-18
-Fassung gemäss LRB vom 16. März 2016, in Kraft gesetzt auf den 1. Januar 2017 (AB
-vom 24. März 2016).
-15
-16
-
-11
-
-60.2111
-2 Beiträge aus dem Tierseuchenfonds können insbesondere geleistet
-
-werden an:
-a) die Errichtung und den Betrieb von Anlagen, die der Vorbeugung und
-Bekämpfung von Krankheiten und Seuchen oder der Gesunderhaltung
-von Tierbeständen dienen;
-b) Massnahmen, die wegen der besonderen Seuchenlage im Kanton nötig
-sind, für die jedoch der Kanton nach Bundesrecht nicht aufkommen
-muss;
-c) die Entschädigung für nicht versicherbare Tierverluste.
-3 Der Regierungsrat erlässt dazu Ausführungsbestimmungen im Reglement.
-
-Er kann die zuständige Direktion2 ermächtigen, kleinere Fondsentnahmen
-selbstständig zu verfügen.
-6. Kapitel:
-
-RECHTSPFLEGE, GEBÜHREN
-UND STRAFBESTIMMUNGEN
-
-Artikel 39
-
-Rechtspflege
-
-Die Rechtspflege richtet sich nach der Verordnung über die Verwaltungsrechtspflege19, soweit das übergeordnete Recht, namentlich das Konkordat
-betreffend das Laboratorium der Urkantone20, nichts anderes bestimmt.
-Artikel 40
-
-Gebühren
-
-1 Für die Vollzugstätigkeiten werden Gebühren nach der Gebührenordnung
-
-des Laboratoriums der Urkantone erhoben, soweit diese nicht gebührenfrei
-sind.
-2 Im Übrigen gilt das kantonale Recht, namentlich die Gebührenordnungen
-
-nach dieser Verordnung und, soweit keine besonderen Bestimmungen
-bestehen, die Gebührenverordnung21 und das Gebührenreglement22.
-Artikel 41
-
-Strafbestimmungen
-
-1 Wer vorsätzlich oder fahrlässig:
-
-a) ohne Bewilligung eine nach dieser Verordnung oder darauf gestützter
-Erlasse bewilligungspflichtige Tätigkeit ausübt;
-
-RB 2.2345
-RB 30.2315
-RB 3.2512
-22
-RB 3.2521
-19
-20
-21
-
-12
-
-60.2111
-b) eine nach dieser Verordnung oder darauf gestützter Erlasse erteilte
-Bewilligung überschreitet oder missachtet;
-c) als Inhaberin oder Inhaber einer Berufsausübungsbewilligung ihren oder
-seinen Pflichten nach dieser Verordnung nicht nachkommt;
-d) gesetzlich abgestützte Anordnungen von Veterinärorganen missachtet,
-wird mit einer Busse bis 20 000 Franken bestraft.
-2 Versuch und Gehilfenschaft sind strafbar.
-3 Einrichtungen, Geräte und Stoffe, die einer verbotenen Berufsausübung
-
-dienen, werden eingezogen.
-Artikel 42
-
-Mitteilung von Strafentscheiden
-
-Strafentscheide, die Widerhandlungen gegen die Veterinärgesetzgebung
-betreffen, sind der Kantonstierärztin oder dem Kantonstierarzt zuzustellen.
-7. Kapitel:
-
-SCHLUSSBESTIMMUNGEN
-
-Artikel 43
-
-Vollzug
-
-Der Regierungsrat vollzieht diese Verordnung. Er erlässt dazu ausführende
-Bestimmungen.
-Artikel 44
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1. Kantonale Tierseuchenverordnung vom 17. Dezember 199723;
-2. Verordnung vom 15. Juni 1983 über den Tierschutz24.
-Artikel 45
-
-Inkrafttreten und Kenntnisgabe
-
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt. 25
-3 Diese Verordnung ist dem Eidgenössischen Volkswirtschaftsdepartement,
-
-dem Bundesamt für Veterinärwesen und dem Vorort des Viehhandelskonkordats zur Kenntnis zu bringen.
-
-RB 60.2111
-RB 60.2121
-Vom Regierungsrat in Kraft gesetzt auf den 1. November 2012 (AB vom 2. November 2012).
-23
-24
-25
-
-13
-
-60.2111
-Im Namen des Landrats
-Der Präsident: Josef Schuler
-Die Ratssekretärin: Kristin Arnold Thalmann
-
-14
+[^1]: Amt für Kantonspolizei; siehe Organisationsreglement (RB 2.3322).
+[^2]: Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+[^3]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Vom Regierungsrat in Kraft gesetzt auf den 1. November 2012 (AB vom 2. November 2012).
