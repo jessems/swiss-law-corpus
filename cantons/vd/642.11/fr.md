@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2023-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2827cd14-a7f7-4400-8ea2-0e8db6975f03/html"
+version: "2024-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ac26ec4d-a217-4331-b7ea-ec9f741f79f0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "portal-html"
 ---
@@ -575,7 +575,7 @@ décrète
   - 1. être inscrit au registre des partis conformément à l'article 76a de la loi fédérale du 17 décembre 1976 sur les droits politiques,
   - 2. être représenté dans un parlement cantonal,
   - 3. avoir obtenu au moins 3% des voix lors des dernières élections au parlement d'un canton ;
-- k. un montant de 10'100 francs au maximum pour chaque enfant dont la garde est assurée par un tiers, si l'enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable.
+- k. un montant de 15'000 francs au maximum pour chaque enfant dont la garde est assurée par un tiers, si l'enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable.
 - l. les frais de formation et de formation continue à des fins professionnelles, frais de reconversion compris, jusqu'à concurrence de 12 000 francs pour autant que le contribuable remplisse l'une des conditions suivantes :
   - 1. il est titulaire d'un diplôme du degré secondaire II ,
   - 2. il a atteint l'âge de 20 ans et suit une formation visant à l'obtention d'un diplôme autre qu'un premier diplôme du degré secondaire II.
@@ -1944,7 +1944,11 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ###### Art. 163 Notification[^166]
 
-<sup>1</sup> Les décisions sont notifiées selon les dispositions de la loi sur la procédure administrative[^14] .
+<sup>1</sup> Les décisions et les prononcés sont notifiés au contribuable par écrit et doivent indiquer les voies de droit.
+
+<sup>1bis</sup> Les décisions et les prononcés sont notifiés en règle générale par voie postale.
+
+<sup>1ter</sup> L'autorité fiscale peut notifier ses décisions de taxation de l'impôt sur le revenu et la fortune (art. 181) par voie électronique au contribuable avec l'accord de ce dernier. Le Conseil d'Etat édicte les dispositions d'application réglant les conditions de la notification par voie électronique, notamment le format de la décision, les modalités de la transmission et le moment auquel la décision est réputée notifiée.
 
 <sup>2</sup> Lorsque le contribuable n'a ni domicile connu, ni représentant en Suisse, les décisions et prononcés peuvent lui être notifiés valablement par publication dans la « Feuille des avis officiels ».
 
@@ -1962,7 +1966,9 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ###### Art. 166 Principes[^169]
 
-<sup>1</sup> Les principes relatifs aux délais, à leur computation et à leur prolongation sont régis par la loi sur la procédure administrative[^14] .
+<sup>1</sup> Exception faite de l'article 20, alinéa 1bis de la loi sur la procédure administrative, les principes relatifs aux délais, à leur computation et à leur prolongation sont régis par la loi sur la procédure administrative.
+
+<sup>1bis</sup> En cas de communication par voie électronique, le moment déterminant pour l'observation du délai résulte de l'article 163, alinéa 1ter de la présente loi.
 
 <sup>2</sup> …
 
@@ -2122,7 +2128,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ###### Art. 181 Notification[^181]
 
-<sup>1</sup> Les décisions de taxation sont notifiées par écrit au contribuable. Elles indiquent les éléments imposables (revenu et fortune imposables, bénéfice net et capital propre imposables), le taux et le montant de l'impôt.
+<sup>1</sup> Les décisions de taxation sont notifiées par écrit au contribuable ; l'article 163 est réservé. Elles indiquent les éléments imposables (revenu et fortune imposables, bénéfice net et capital propre imposables), le taux et le montant de l'impôt.
 
 <sup>2</sup> Lorsque la taxation s'écarte de la déclaration, la décision en indique brièvement les motifs.
 
@@ -2178,7 +2184,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> …
 
-<sup>6</sup> Pour le surplus, la loi sur la procédure administrative[^14] est applicable.
+<sup>6</sup> Pour le surplus, la loi sur la procédure administrative est applicable à l'exception des articles 17, 27a et 44a.
 
 ### Chapitre VI Demandes d'exonération de l'impôt
 
@@ -2239,9 +2245,9 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ###### Art. 195 Voies de droit[^193]
 
-<sup>1</sup> Les décisions concernant l'existence et l'étendue de l'assujettissement (art. 191) sont assimilées à des décisions de taxation.
+<sup>1</sup> Les décisions concernant l'existence et l'étendue de l'assujettissement (art. 191) et les décisions de perception peuvent faire l'objet d'une réclamation. Les articles 185 à 188 sont applicables.
 
-<sup>2</sup> Ces décisions et les décisions de perception peuvent faire l'objet d'une réclamation. Les articles 185 à 188 sont applicables.
+<sup>2</sup> ...
 
 ###### Art. 196 …[^194]
 
@@ -3055,9 +3061,13 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 
 ###### Art. 277k Imposition distincte[^269]
 
-<sup>1</sup> Les réserves latentes existant à la fin de l'imposition selon les articles 108 et 109, y compris la plus-value créée par le contribuable lui-même, sont imposées séparément lors de leur réalisation, dans les 5 ans qui suivent, au taux de 2%.
+<sup>1</sup> Les personnes morales, imposées sur la base des articles 108 et 109 de la présente loi, dans sa teneur jusqu'au 31 décembre 2019 (aLI), qui ont déclaré les réserves latentes existant à la fin de cette imposition, y compris la plus-value créée par le contribuable lui-même, peuvent, soit être imposées séparément au taux de 2% lors de la réalisation de ces réserves latentes dans les cinq ans qui suivent, mais au plus tard jusqu'à la période fiscale 2024 comprise, soit amortir ces réserves latentes.
 
-<sup>2</sup> Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-value qu'il a créée lui-même, est fixé par une décision de l'Office d'impôt des personnes morales.
+<sup>2</sup> Le montant des réserves latentes à la fin de l'imposition fondée sur les articles 108 et 109 aLI que le contribuable fait valoir, y compris la plus-value qu'il a créée lui-même, est fixé par une décision de l'Office d'impôt des personnes morales. Le montant total des réserves latentes qui peut être amorti selon l'alinéa 1 correspond au montant des réserves latentes constatées par la décision de l'Office d'impôt des personnes morales après déduction des réserves latentes réalisées depuis la période fiscale 2020.
+
+<sup>3</sup> Les réserves latentes telles que déterminées selon l'alinéa 2 peuvent être amorties jusqu'à la période fiscale 2029 comprise. Dans la mesure où de telles réserves latentes existent encore à la date de clôture de la période fiscale 2029, elles ne sont fiscalement plus prises en compte à partir de la période fiscale 2030.
+
+<sup>4</sup> Si des réserves latentes, y compris la plus-value créée par la personne morale elle-même, qui ont été déclarées à la fin de l'imposition fondée sur les articles 108 et 109 aLI, existent et sont amorties selon alinéa 1, l'article 95b est applicable. Dans ce cas, le plafond des abattements de l'article 95b alinéa 1 est porté à 30%.
 
 ###### Art. 277l Déduction pour frais de garde[^270]
 
@@ -3116,7 +3126,7 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^39]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003; Introduction Al. 3,4; entrée en vigueur au 01.01.2003)
 [^40]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1b; entrée en vigueur au 01.01.2010) / Modif. 36 du 12.12.2018 (Modification Al. 1, b; entrée en vigueur au 01.01.2020; Introduction Al. 1bis; entrée en vigueur au 01.01.2020; Modification Al. 3; entrée en vigueur au 01.01.2019)
 [^41]: Voir loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11) et son règlement d’application du 22.03.1989 (BLV 450.11.1)
-[^42]: Historique: Modif. 4 du 21.12.2004 (Modification Al. 1 h; entrée en vigueur au 01.01.2005; Introduction Al. 1 hbis; entrée en vigueur au 01.01.2005) / Modif. 8 du 14.12.2005 (Modification Al. 1, i; entrée en vigueur au 01.01.2006) / Modif. 15 du 09.09.2008 (Modification Al. 1 a; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Modification Al. 1 h,i; entrée en vigueur au 01.01.2011; Introduction Al. 1 j,k; entrée en vigueur au 01.01.2011) / Modif. 29 du 08.10.2013 (Introduction Al. 3; entrée en vigueur au 01.01.2014) / Modif. 30 du 07.10.2014 (Introduction Al. 1, l; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 1, l; entrée en vigueur au 01.01.2017; Modification Al. 1, l, 1-2; entrée en vigueur au 01.01.2017) / Modif. 36 du 12.12.2018 (Modification Al. 1, k; entrée en vigueur au 01.01.2020; Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 37 du 05.03.2019 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Modification Al. 1, g; entrée en vigueur au 01.01.2020) / Modif. 41 du 14.12.2021 (Modification Al. 1, k; entrée en vigueur au 01.01.2022) / Modif. 42 du 20.12.2022 (Modification Al. 1, g; entrée en vigueur au 01.01.2023) / Modif. 42 du 20.12.2022 (Modification Al. 1, k; entrée en vigueur au 01.01.2024) / Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, b; entrée en vigueur au 01.01.2025)
+[^42]: Historique: Modif. 4 du 21.12.2004 (Modification Al. 1 h; entrée en vigueur au 01.01.2005; Introduction Al. 1 hbis; entrée en vigueur au 01.01.2005) / Modif. 8 du 14.12.2005 (Modification Al. 1, i; entrée en vigueur au 01.01.2006) / Modif. 15 du 09.09.2008 (Modification Al. 1 a; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Modification Al. 1 h,i; entrée en vigueur au 01.01.2011; Introduction Al. 1 j,k; entrée en vigueur au 01.01.2011) / Modif. 29 du 08.10.2013 (Introduction Al. 3; entrée en vigueur au 01.01.2014) / Modif. 30 du 07.10.2014 (Introduction Al. 1, l; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 1, l; entrée en vigueur au 01.01.2017; Modification Al. 1, l, 1-2; entrée en vigueur au 01.01.2017) / Modif. 36 du 12.12.2018 (Modification Al. 1, k; entrée en vigueur au 01.01.2020; Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 37 du 05.03.2019 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Modification Al. 1, g; entrée en vigueur au 01.01.2020) / Modif. 41 du 14.12.2021 (Modification Al. 1, k; entrée en vigueur au 01.01.2022) / Modif. 42 du 20.12.2022 (Modification Al. 1, g; entrée en vigueur au 01.01.2023; Modification Al. 1, k; entrée en vigueur au 01.01.2024) / Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, b; entrée en vigueur au 01.01.2025)
 [^43]: Règlement du 24.11.2004 sur les allocations pour perte de gain (RS 834.11)
 [^44]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
 [^45]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
@@ -3183,7 +3193,7 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^106]: Historique: Modif. 12 du 12.12.2007 (Modification Al. t, 3; entrée en vigueur au 01.01.2008)
 [^107]: Historique: Modif. 32 du 08.12.2015 (Introduction Art. 103a; entrée en vigueur au 01.01.2018)
 [^108]: Historique: Modif. 1 du 04.12.2001 (Introduction Al. 3; entrée en vigueur au 01.01.2003)
-[^109]: Historique: Modif. 28 du 30.04.2013 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 43 du 03.10.2023 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 277k, Al. 3-4; entrée en vigueur au 01.07.2023)
+[^109]: Historique: Modif. 28 du 30.04.2013 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 43 du 03.10.2023 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025)
 [^110]: Historique: Modif. 15 du 09.09.2008 (Modification Art. 106; entrée en vigueur au 01.01.2009)
 [^111]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 4 b; entrée en vigueur au 01.01.2009) / Modif. 38 du 11.12.2019 (Introduction Al. 6; entrée en vigueur au 01.01.2020) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Modification Al. 6; entrée en vigueur au 01.01.2026; Abrogation Al. 6, a-b; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
 [^112]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
@@ -3191,8 +3201,8 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^114]: Historique: Modif. 31 du 29.09.2015 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1-2; entrée en vigueur au 01.01.2020)
 [^115]: Historique: Modif. 38 du 11.12.2019 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
 [^116]: Historique: Modif. 12 du 12.12.2007 (Modification ; entrée en vigueur au 01.01.2008)
-[^117]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 32 du 08.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2018) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis; entrée en vigueur au 01.01.2021) / Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 277k, Al. 3-4; entrée en vigueur au 01.07.2023)
-[^118]: Historique: Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 277k, Al. 3-4; entrée en vigueur au 01.07.2023)
+[^117]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 32 du 08.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2018) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis; entrée en vigueur au 01.01.2021) / Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025)
+[^118]: Historique: Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025)
 [^119]: Historique: Modif. 12 du 12.12.2007 (Modification ; entrée en vigueur au 01.01.2008)
 [^120]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 28 du 30.04.2013 (Modification Al. 1; entrée en vigueur au 01.01.2013)
 [^121]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
@@ -3240,10 +3250,10 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^163]: Loi du 24.09.2002 sur l'information (BLV 170.21)
 [^164]: Code pénal suisse du 21.12.1937, RS 311.0
 [^165]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 159a; entrée en vigueur au 01.01.2003)
-[^166]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.01.2024; Introduction Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024)
+[^166]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.01.2024; Introduction Al. 1bis,1ter; entrée en vigueur au 01.01.2024)
 [^167]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
 [^168]: Historique: Modif. 39 du 08.12.2020 (Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021)
-[^169]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024; Introduction Al. 1bis; entrée en vigueur au 01.01.2024)
+[^169]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.01.2024; Introduction Al. 1bis; entrée en vigueur au 01.01.2024)
 [^170]: Historique: Modif. 16 du 28.10.2008 (Abrogation Art. 167; entrée en vigueur au 01.01.2009)
 [^171]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
 [^172]: Historique: Modif. 1 du 04.12.2001 (Abrogation Art. 169; entrée en vigueur au 01.01.2003)
@@ -3255,19 +3265,19 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^178]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 176a; entrée en vigueur au 01.01.2021)
 [^179]: Historique: Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, c; entrée en vigueur au 01.01.2025) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
 [^180]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 24 du 08.11.2011 (Modification Al. 1b; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 26 du 02.10.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013; Introduction Al. 1 e; entrée en vigueur au 01.01.2013) / Modif. 40 du 14.12.2021 (Introduction Al. 1, f; entrée en vigueur au 01.01.2022; Modification Al. 1bis, Tiret 2; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Al. 1, g; entrée en vigueur au 01.01.2026; Modification Al. 1bis; entrée en vigueur au 01.01.2026; Modification Al. 1bis, Tiret 1-2; entrée en vigueur au 01.01.2026; Modification Al. 2; entrée en vigueur au 01.01.2026)
-[^181]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024)
+[^181]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 44 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.01.2024)
 [^182]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 2; entrée en vigueur au 01.01.2004)
 [^183]: Historique: Modif. 26 du 02.10.2012 (Modification ; entrée en vigueur au 01.01.2013)
 [^184]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
 [^185]: Voir arrêté du 16.12.2002 relatif à la consultation du résultat de la taxation des contribuables assujettis aux impôts directs cantonaux (BLV 642.11.9.4)
 [^186]: Historique: Modif. 16 du 28.10.2008 (Modification Art. 185; entrée en vigueur au 01.01.2009)
 [^187]: Historique: Modif. 11 du 12.06.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 14 du 06.05.2008 (Modification Art. 186; entrée en vigueur au 01.01.2009)
-[^188]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003) / Modif. 16 du 28.10.2008 (Abrogation Al. 5; entrée en vigueur au 01.01.2009; Introduction Al. 6; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 6; entrée en vigueur au 01.01.2024)
+[^188]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003) / Modif. 16 du 28.10.2008 (Abrogation Al. 5; entrée en vigueur au 01.01.2009; Introduction Al. 6; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Modification Al. 6; entrée en vigueur au 01.01.2024)
 [^189]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-b; entrée en vigueur au 01.01.2021; Introduction Al. 1bis; entrée en vigueur au 01.01.2021)
 [^190]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
 [^191]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021)
 [^192]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-c; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 3-4; entrée en vigueur au 01.01.2021)
-[^193]: Historique: Modif. 13 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024; Abrogation Al. 2; entrée en vigueur au 01.01.2024)
+[^193]: Historique: Modif. 13 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.01.2024; Abrogation Al. 2; entrée en vigueur au 01.01.2024)
 [^194]: Historique: Modif. 13 du 06.05.2008 (Abrogation Art. 196; entrée en vigueur au 01.01.2009)
 [^195]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014)
 [^196]: Historique: Modif. 3 du 17.12.2003 (Introduction Art. 198a; entrée en vigueur au 01.01.2004) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019)
@@ -3343,7 +3353,7 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^266]: Historique: Modif. 31 du 29.09.2015 (Introduction tArt; entrée en vigueur au 01.01.2019; Introduction Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 277g; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019)
 [^267]: Historique: Modif. 33 du 14.12.2016 (Introduction Art. 277h; entrée en vigueur au 01.01.2017)
 [^268]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277i; entrée en vigueur au 01.01.2019)
-[^269]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1-2; entrée en vigueur au 01.07.2023; Introduction Al. 3-4; entrée en vigueur au 01.07.2023)
+[^269]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 43 du 03.10.2023 (Modification Al. 1-2; entrée en vigueur au 01.07.2023; Introduction Al. 3-4; entrée en vigueur au 01.07.2023) / Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025)
 [^270]: Historique: Modif. 42 du 20.12.2022 (Introduction Art. 277l; entrée en vigueur au 01.01.2023)
 [^271]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 278; entrée en vigueur au 01.01.2003)
 [^272]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 279; entrée en vigueur au 01.01.2003)
