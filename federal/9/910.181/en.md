@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "EAER Ordinance of 22 September 1997 on Organic Farming"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20230101-en-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20240101-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-EAER Ordinance<br>on Organic Farming
+EAER Ordinance <br>on Organic Farming
 
-of 22 September 1997 (Status as of 1 January 2023)
+of 22 September 1997 (Status as of 1 January 2024)
 
 The Federal Department of Economic Affairs, Education and Research (EAER)[^1],
 
@@ -114,36 +114,24 @@ Ion exchange und adsorption resin processes are only permitted for the preparati
 Only the following shall be used in the processing of organic animal feedingstuffs and in the feeding of animals which are kept in accordance with the requirements of this Ordinance:
 
 - a. organic animal feed materials;
-- b. animal feed materials and animal feed additives in accordance with Annex 7 Section A 1 and Section B;
-- c. non-organic animal feed materials in accordance with Annex 7 Section A 2, provided they were not manufactured or prepared with chemical sol-vents;
-- d.
-  non-organic spices, herbs and molasses provided that:
-  - 1. they are not available in organic form,
-  - 2. they were produced or prepared without chemical solvents, and
-  - 3. their use is limited to 1 per cent of the feed ration of a particular species, calculated annually as a percentage of the dry matter of the feedingstuff of agricultural origin;
-- e. organic animal feed materials of animal origin;
-- f.
-  sustainable fishery products, provided that:
-  - 1. they were produced or prepared without chemical solvents,
-  - 2. their use is restricted to non-plant-eaters, and
-  - 3. the use of fish protein hydrolysate is restricted to young animals;
-- g. salt in the form of sea salt or raw rock salt.
+- b. animal feed materials and animal feed additives in accordance with Annex 7;
+- c. salt in the form of sea salt or raw rock salt.[^29]
 
-<sup>2</sup> This applies without prejudice to the provisions of the Ordinance on Animal Feeding stuffs of 26 October 2011[^29].
+<sup>2</sup> This applies without prejudice to the provisions of the Ordinance on Animal Feeding stuffs of 26 October 2011[^30].
 
-###### Art. 4c[^30] Cleaning agents and disinfectants
+###### Art. 4c[^31] Cleaning agents and disinfectants
 
 The cleaning agents and disinfectants in accordance with Annex 8 shall be authorised for use in organic stockfarming.
 
-###### Art. 4d[^31]
+###### Art. 4d[^32]
 
-###### Art. 4e[^32] Transmission of data by the certification bodies
+###### Art. 4e[^33] Transmission of data by the certification bodies
 
 <sup>1</sup> Data concerning the previous year shall be transmitted to the Federal Office for Agriculture (FOAG) by 31 January each year.
 
 <sup>2</sup> The certification bodies must use the standard forms in accordance with Annex 12 of this Ordinance for transmission of the annual report data referred to in Article 30*d* paragraph 3 of the Organic Farming Ordinance. The competent cantonal food inspection agency may ask the certification bodies for the annual report on the operators in its canton.
 
-# Section 2[^33] Provisions relating to Beekeeping and Beekeeping Products
+# Section 2[^34] Provisions relating to Beekeeping and Beekeeping Products
 
 ###### Art. 5 Agricultural land
 
@@ -167,21 +155,21 @@ Beekeeping holdings may label their products as organic products even if they ha
 
 <sup>2</sup> For the renovation of the apiaries 10 per cent per year of the queen bees and swarms not complying with this Ordinance can be incorporated into the organic-production unit provided that the queen bees and swarms are placed in hives with combs or comb foundations coming from organic-production units. In this case, the conversion period does not apply.
 
-<sup>2bis</sup> For performance testing under Article 4 of the Animal Husbandry Ordinance of 14 November 2007[^34], bees which do not originate from organic holdings may be kept on an organic holding provided they are placed in hives with combs or comb foundations coming from organic production units. In this case, the conversion period does not apply.[^35]
+<sup>2bis</sup> For performance testing under Article 4 of the Animal Husbandry Ordinance of 14 November 2007[^35], bees which do not originate from organic holdings may be kept on an organic holding provided they are placed in hives with combs or comb foundations coming from organic production units. In this case, the conversion period does not apply.[^36]
 
-<sup>3</sup> In case of high mortality of animals caused by health or catastrophic circumstances, with the prior written agreement of the certification body, an apiary may be reconstituted by the acquisition of conventional colonies, when colonies which comply with the provisions of this Ordinance are not available; in this case the conversion period of one year applies.[^36]
+<sup>3</sup> In case of high mortality of animals caused by health or catastrophic circumstances, with the prior written agreement of the certification body, an apiary may be reconstituted by the acquisition of conventional colonies, when colonies which comply with the provisions of this Ordinance are not available; in this case the conversion period of one year applies.[^37]
 
 ###### Art. 9 Siting of the apiaries
 
 The siting of the apiaries must:
 
 - a. be such that, within a radius of 3 km from the apiary site, nectar and pollen sources consist essentially of organically produced crops and/or spontaneous vegetation according to Chapter 2 of the Organic Farming Ordinance, and crops not subject to the provisions of this Ordinance, but treated with agricultural production methods complying with the ecological requirements of the Confederation and which cannot significantly affect the qualification of beekeeping production as being organic;
-- b.[^37] maintain enough distance from any non-agricultural production sources possibly leading to contamination, for example urban centres, motorways, industrial areas, waste dumps, waste incinerators etc. The certification body shall establish measures to ensure this requirement. The requirements of this letter do not apply to areas where flowering is not taking place or when the hives are dormant;
+- b.[^38] maintain enough distance from any non-agricultural production sources possibly leading to contamination, for example urban centres, motorways, industrial areas, waste dumps, waste incinerators etc. The certification body shall establish measures to ensure this requirement. The requirements of this letter do not apply to areas where flowering is not taking place or when the hives are dormant;
 - c. ensure enough natural nectar, honeydew and pollen sources for bees and access to water.
 
 ###### Art. 10 Site register
 
-<sup>1</sup> The operator must provide the certification body with a map on an appropriate scale on which are entered the location of hives with details of the site (field, plot of land), swarming time, number in colony, storage for products, and if necessary the locations where certain processing and/or packaging processes take place. Where the Department does not identify any areas or regions under Article 16*h* paragraph 3 of the Organic Farming Ordinance, the operator must provide the certification body with appropriate documentation and evidence, including suitable analyses if necessary, that the areas accessible to his colonies meet the conditions required in this Ordinance.[^38]
+<sup>1</sup> The operator must provide the certification body with a map on an appropriate scale on which are entered the location of hives with details of the site (field, plot of land), swarming time, number in colony, storage for products, and if necessary the locations where certain processing and/or packaging processes take place. Where the Department does not identify any areas or regions under Article 16*h* paragraph 3 of the Organic Farming Ordinance, the operator must provide the certification body with appropriate documentation and evidence, including suitable analyses if necessary, that the areas accessible to his colonies meet the conditions required in this Ordinance.[^39]
 
 <sup>2</sup> The certification body must be informed of the relocation of hives (e.g. register of movements) within an agreed period.
 
@@ -190,7 +178,7 @@ The siting of the apiaries must:
 The operator must keep a colony register for each colony. In it the following must be recorded:
 
 - a. location of the hives;
-- b. information for identification of the colonies (in accordance with the O of 27 June 1995[^39] on Livestock Epidemics – stock control of the colonies);
+- b. information for identification of the colonies (in accordance with the O of 27 June 1995[^40] on Livestock Epidemics – stock control of the colonies);
 - c. information on artificial feeding;
 - d. removal of honey combs and measures for honey extraction.
 
@@ -200,7 +188,7 @@ The operator must keep a colony register for each colony. In it the following mu
 
 <sup>2</sup> Artificial feeding of colonies is authorised if reserves stored by the colony are insufficient. Organically-produced honey, preferably from the same organic beekeeping unit, shall be used for artificial feeding.
 
-<sup>3</sup> With the agreement of the certification body, organically-produced sugar syrup or organically-produced feeding paste can be used instead of organically-produced honey in artificial feeding, in particular when it is required by climatic conditions that provoke crystallisation of honey (e.g. due to formation of melicitose honey).[^40]
+<sup>3</sup> With the agreement of the certification body, organically-produced sugar syrup or organically-produced feeding paste can be used instead of organically-produced honey in artificial feeding, in particular when it is required by climatic conditions that provoke crystallisation of honey (e.g. due to formation of melicitose honey).[^41]
 
 <sup>4</sup> Artificial feeding may be carried out only between the last honey harvest and 15 days before the start of the next nectar or honeydew flow period.
 
@@ -219,7 +207,7 @@ Disease prevention in beekeeping shall be based on the following principles:
 
 ###### Art. 14 Veterinary treatment
 
-<sup>1</sup> Colonies which have become sick or infested shall be treated immediately in accordance with the Ordinance on Livestock Epidemics of 27 June 1995[^41]; if necessary they shall be placed in isolation apiaries.
+<sup>1</sup> Colonies which have become sick or infested shall be treated immediately in accordance with the Ordinance on Livestock Epidemics of 27 June 1995[^42]; if necessary they shall be placed in isolation apiaries.
 
 <sup>2</sup> Only veterinary medicinal products which are authorised by the «Interkantonale Kontrollstelle für Heilmittel» (IKS) (Intercantonal Control Agency for Medicines) shall be used. By way of derogation, formic acid, lactic acid, acetic acid and oxalic acid, and the substances menthol, thymol, eucalyptol and camphor may be used to control *Varroa jacobsoni*.
 
@@ -237,9 +225,9 @@ Disease prevention in beekeeping shall be based on the following principles:
 
 <sup>1</sup> The destruction of bees in the combs as a method of harvesting beekeeping products is prohibited.
 
-<sup>2</sup> Mutilation such as clipping the wings of queen bees is prohibited except for clipping the wings of queen bees for performance testing under Article 4 of the Ordinance of 14 November 2007[^42] on Animal Husbandry.[^43]
+<sup>2</sup> Mutilation such as clipping the wings of queen bees is prohibited except for clipping the wings of queen bees for performance testing under Article 4 of the Ordinance of 14 November 2007[^43] on Animal Husbandry.[^44]
 
-<sup>3</sup> The replacement of the queen bees involving the killing of the old queen is permitted. Preference shall be given to natural breeding and reproduction processes. Account shall be taken of the swarming instinct. The use of genetically modified bees is not permitted.[^44]
+<sup>3</sup> The replacement of the queen bees involving the killing of the old queen is permitted. Preference shall be given to natural breeding and reproduction processes. Account shall be taken of the swarming instinct. The use of genetically modified bees is not permitted.[^45]
 
 <sup>4</sup> The practice of destroying the drone brood is permitted only as a means of containing infestation with *Varroa jacobsoni*.
 
@@ -265,22 +253,22 @@ Disease prevention in beekeeping shall be based on the following principles:
 
 <sup>7</sup> Only the appropriate substances listed in Annex 8 are permitted for cleaning and disinfecting materials, buildings, equipment, utensils or products used in beekeeping.
 
-# Section 2a[^45] Certificate of Inspection for Imports
+# Section 2a[^46] Certificate of Inspection for Imports
 
-###### Art. 16a[^46] Administration of access rights to TRACES
+###### Art. 16a[^47] Administration of access rights to TRACES
 
 <sup>1</sup> The FOAG shall inform the competent authority of the European Commission of those persons to whom it has issued access rights to TRACES and shall co-ordinate with this authority co-operation and contacts in respect of TRACES.
 
 <sup>2</sup> It shall update access rights when changes occur.
 
-###### Art. 16b[^47] Issuing of the certificate of inspection
+###### Art. 16b[^48] Issuing of the certificate of inspection
 
 <sup>1</sup>
 
 Before the consignment is dispatched from the third exporting country or country of origin, the certificate of inspection shall be issued by:
 
 - a. the authority or certification body of the producer or processor;
-- b. where the last preparation stage is not carried out by the producer or processor themselves but by another operator: the authority or certification body of this operator.[^48]
+- b. where the last preparation stage is not carried out by the producer or processor themselves but by another operator: the authority or certification body of this operator.[^49]
 
 <sup>2</sup>
 
@@ -303,11 +291,11 @@ Before issuing the certificate of inspection, the authority or certification bod
   - 2. have made sure that the product has been checked by an accredited authority or certification body in accordance with Article 23 or 23*a* of the Organic Farming Ordinance, and
   - 3. if necessary, based on its risk assessment, have carried out a physical check of the goods.
 
-<sup>4</sup> Before the consignment is dispatched from the third exporting country or country of origin, the authority or certification body must complete the declaration in box 18 of the certificate of inspection certifying that the product concerned has been produced in accordance with the provisions of the Organic Farming Ordinance or of the EC Regulation No 834/2007[^49].[^50]
+<sup>4</sup> Before the consignment is dispatched from the third exporting country or country of origin, the authority or certification body must complete the declaration in box 18 of the certificate of inspection certifying that the product concerned has been produced in accordance with the provisions of the Organic Farming Ordinance or of the EC Regulation No 834/2007[^50].[^51]
 
 ###### Art. 16c Requirements for the certificate of inspection
 
-<sup>1</sup> The certificate of inspection must be drawn up in accordance with the provisions in accordance with Annex 9 Section A or with the model in Annex V of Commission Regulation (EC) No 1235/2008[^51]. It shall be drawn up in German, French, Italian or English.[^52]
+<sup>1</sup> The certificate of inspection must be drawn up in accordance with the provisions in accordance with Annex 9 Section A or with the model in Annex V of Commission Regulation (EC) No 1235/2008[^52]. It shall be drawn up in German, French, Italian or English.[^53]
 
 <sup>2</sup> Subsequent alterations must be certified by the issuing authority or certification body.
 
@@ -318,14 +306,14 @@ Before issuing the certificate of inspection, the authority or certification bod
 The following shall be considered to be the original of the certificate of inspection:
 
 - a. the printed copy signed by hand of the certificate completed in TRACES; or
-- b.[^53]
+- b.[^54]
   a certificate of inspection which bears:
-  - 1. an advanced electronic signature in accordance with Article 2 letter b of the Federal Act of 18 March 2016[^54] on Electronic Signature, or
-  - 2. a qualified electronic seal in accordance with Article 3 number 27 of Regulation (EU) 910/2014<sup>[^55]</sup>.[^56]
+  - 1. an advanced electronic signature in accordance with Article 2 letter b of the Federal Act of 18 March 2016[^55] on Electronic Signature, or
+  - 2. a qualified electronic seal in accordance with Article 3 number 27 of Regulation (EU) 910/2014<sup>[^56]</sup>.[^57]
 
-<sup>5</sup> If the original of the certificate of inspection is a printed copy signed by hand of the certificate completed in TRACES, the authority or certification body in the third country, the certification body which carries out the check in accordance with Article 16*d* and the first receiver in each phase of issuing and provision of the certificate of inspection shall check by means of a stamp and its presentation whether the signed copy matches the information in TRACES.[^57]
+<sup>5</sup> If the original of the certificate of inspection is a printed copy signed by hand of the certificate completed in TRACES, the authority or certification body in the third country, the certification body which carries out the check in accordance with Article 16*d* and the first receiver in each phase of issuing and provision of the certificate of inspection shall check by means of a stamp and its presentation whether the signed copy matches the information in TRACES.[^58]
 
-###### Art. 16d[^58] Verification of the certificate of inspection and the consignment
+###### Art. 16d[^59] Verification of the certificate of inspection and the consignment
 
 <sup>1</sup> For each consignment, the importer must submit the certificate of inspection to his certification body. He may only market or prepare the consignment if the certification body has verified the consignment and has completed box 20 of the certificate of inspection. Verification of the consignment by the certification body consists of a systematic documentary check, spot identity checks to establish whether the information in the accompanying documents matches the consignment, and physical checks of the goods based on a risk assessment.
 
@@ -333,7 +321,7 @@ The following shall be considered to be the original of the certificate of inspe
 
 <sup>3</sup> The first consignee shall, on receipt of the consignment, complete the declaration in box 21 of the certificate of inspection certifying that receipt of the consignment has been carried out in accordance with Annex 1 Number 8.5 of the Organic Farming Ordinance. The first consignee shall then send the original to the importer mentioned in box 11 of the certificate of inspection. The importer shall keep the certificate of inspection for not less than two years.
 
-###### Art. 16e[^59] Preparation of a consignment before customs clearance
+###### Art. 16e[^60] Preparation of a consignment before customs clearance
 
 Where a consignment is intended to be submitted before customs clearance to one or more forms of preparation as defined in Article 4 letter c of the Organic Farming Ordinance, the procedure in accordance with Article 16*d* paragraph1 must be completed before the first preparation is carried out.
 
@@ -343,19 +331,19 @@ The customs declaration reference number for customs warehousing or inward proce
 
 <sup>1</sup> Where is intended to split a consignment into different batches before customs clearance , the procedure in accordance with Article 16*d* paragraph 1 must be completed before the splitting is carried out.
 
-<sup>2</sup> For each of the batches which results from the splitting, the importer shall also provide the certification body with an extract of the certificate of inspection via TRACES.[^60]
+<sup>2</sup> For each of the batches which results from the splitting, the importer shall also provide the certification body with an extract of the certificate of inspection via TRACES.[^61]
 
-<sup>3</sup> The extract of the certificate of inspection must be drawn up in accordance with the provisions in accordance with Annex 9 Section B.[^61]
+<sup>3</sup> The extract of the certificate of inspection must be drawn up in accordance with the provisions in accordance with Annex 9 Section B.[^62]
 
-<sup>4</sup> The competent certification body of the importer shall complete the declaration in box 13 certifying that the extract of the certificate of inspection corresponds to the certificate of inspection mentioned in box 3.[^62]
+<sup>4</sup> The competent certification body of the importer shall complete the declaration in box 13 certifying that the extract of the certificate of inspection corresponds to the certificate of inspection mentioned in box 3.[^63]
 
 <sup>5</sup> A copy of each extract of the certificate of inspection shall be kept together with the original certificate of inspection by the importer. The copy shall carry the indication «COPY» or «DUPLICATE» printed on it.
 
-<sup>6</sup> ...[^63]
+<sup>6</sup> ...[^64]
 
-<sup>7</sup> On receipt of a batch, the consignee of the batch shall complete the declaration in box 14 of the extract of the certificate of inspection certifying that the receipt of the batch has been carried out in accordance with Annex 1 Number 8.5 of the Organic Farming Ordinance. The consignee shall keep the extract of the certificate of inspection for not less than two years.[^64]
+<sup>7</sup> On receipt of a batch, the consignee of the batch shall complete the declaration in box 14 of the extract of the certificate of inspection certifying that the receipt of the batch has been carried out in accordance with Annex 1 Number 8.5 of the Organic Farming Ordinance. The consignee shall keep the extract of the certificate of inspection for not less than two years.[^65]
 
-# Section 2b[^65] Information System for Organic Seeds and Plant Propagating Material
+# Section 2b[^66] Information System for Organic Seeds and Plant Propagating Material
 
 ###### Art. 16g Entry in the information system
 
@@ -404,21 +392,21 @@ For each species for which documentary evidence is requested under Article 16*k*
 - c. the total quantity of non-organic seeds or plant propagating material which has been used by those requesting documentary evidence;
 - d. the chemical treatment carried out for reasons of plant health in accordance with Article 13*a*paragraph 6 of the Organic Farming Ordinance.
 
-# Section 3[^66] Final Provisions
+# Section 3[^67] Final Provisions
 
-###### Art. 17[^67]
+###### Art. 17[^68]
 
-###### Art. 18[^68] Entry into force
+###### Art. 18[^69] Entry into force
 
 This Ordinance shall enter into force on 1 January 1998.
 
-# Transitional provisions to the Amendment of 2 November 2006[^69]
+# Transitional provisions to the Amendment of 2 November 2006[^70]
 
 Until 31 December 2007 organic produce may still be produced and supplied according to the present provisions of Annex 3 subparagraphs A and B. Stock existing on 31 December 2007 may still be supplied until depleted.
 
-# Transitional provisions to the Amendment of 1 December 2011[^70]
+# Transitional provisions to the Amendment of 1 December 2011[^71]
 
-# Transitional provisions to the Amendment of 31 October 2012[^71]
+# Transitional provisions to the Amendment of 31 October 2012[^72]
 
 <sup>1</sup> If feedingstuffs have to be purchased for non-ruminants to supplement the holding’s own feed stocks and if sufficient quantities of organic feedingstuffs are not available, non-organic protein feed may be purchased with the agreement of the certification body until 31 December 2015. The proportion of non-organically produced protein feed, as a ratio of dry matter, may total no more than 5 per cent per year of the total feed consumption for pigs and poultry. Animal feed materials in accordance with Annex 7 Section A 2 shall be deemed to be protein feed.
 
@@ -426,15 +414,15 @@ Until 31 December 2007 organic produce may still be produced and supplied accord
 
 <sup>3</sup> Existing stocks of animal feedingstuffs on 1 January 2015, which have been manufactured in accordance with existing legislation, may continue to be sold until stocks run out or may be fed to animals until the expiry date.
 
-<sup>4</sup> The time limit given in paragraph 1 shall be extended until 31 December 2018.[^72]
+<sup>4</sup> The time limit given in paragraph 1 shall be extended until 31 December 2018.[^73]
 
-<sup>5</sup> The time limit given in paragraph 4 shall be extended until 31 December 2020.[^73]
+<sup>5</sup> The time limit given in paragraph 4 shall be extended until 31 December 2020.[^74]
 
-<sup>6</sup> The time limit given in paragraph 5 shall be extended until 31 December 2022.[^74]
+<sup>6</sup> The time limit given in paragraph 5 shall be extended until 31 December 2022.[^75]
 
-<sup>7</sup> The time limit given in paragraph 6 shall be extended for piglets up to 35 kg and young poultry until 31 December 2025.[^75]
+<sup>7</sup> The time limit given in paragraph 6 shall be extended for piglets up to 35 kg and young poultry until 31 December 2025.[^76]
 
-# Transitional provisions of the Amendment of 1 September 2016[^76]
+# Transitional provisions of the Amendment of 1 September 2016[^77]
 
 <sup>1</sup>The following may be used for the production of processed foodstuffs until 31 December 2018:
 
@@ -445,9 +433,9 @@ Until 31 December 2007 organic produce may still be produced and supplied accord
 
 <sup>2</sup>Vegetable oils in accordance with Annex 3*a* not produced organically may be used for the production of yeast and yeast products until 31 December 2018.
 
-<sup>3</sup> The time limit given in paragraph 1 shall be extended until 31 December 2019 for the food additives and the technical aids in accordance with paragraph 1 letter b, c and d.[^77]
+<sup>3</sup> The time limit given in paragraph 1 shall be extended until 31 December 2019 for the food additives and the technical aids in accordance with paragraph 1 letter b, c and d.[^78]
 
-# Transitional provisions of the Amendment of 3 November 2021[^78]
+# Transitional provisions of the Amendment of 3 November 2021[^79]
 
 <sup>1</sup> The following may be used for the production of processed foodstuffs until 31 December 2022:
 
@@ -457,11 +445,17 @@ Until 31 December 2007 organic produce may still be produced and supplied accord
 
 <sup>2</sup> Organic products may be produced and supplied until 31 December 2023 in accordance with the current provisions of Annex 3 Part C. Stocks still existing on 31 December 2023 may continue to be sold until they run out.
 
-# Transitional provision to the Amendment of 2 November 2022[^79]
+# Transitional provision to the Amendment of 2 November 2022[^80]
 
 <sup>1</sup> Until 31 December 2023, the addition of up to 5 per cent of non-organic yeast extract or autolysed yeast, calculated as dry mass, shall be permitted for the production of organic yeast, if it can be proved that no organically produced yeast extract or autolysed yeast is available.
 
-<sup>2</sup> The preparation of processed organic foodstuffs for persons other than those with special dietary needs in accordance with Article 2 letters a–c SDRO[^80] shall be permitted until 31 December 2024. Stocks still existing on 31 December 2024 may continue to be sold until they run out.
+<sup>2</sup> The preparation of processed organic foodstuffs for persons other than those with special dietary needs in accordance with Article 2 letters a–c SDRO[^81] shall be permitted until 31 December 2024. Stocks still existing on 31 December 2024 may continue to be sold until they run out.
+
+# Transitional provision to the Amendment of 1 November 2023[^82]
+
+<sup>1</sup> Until 31 December 2024, up to 5 per cent non-organic yeast extract or autolysed yeast, calculated as dry mass, may be used to produce organic yeast if it can be proved that no organically produced yeast extract or autolysed yeast is available.
+
+<sup>2</sup> Until 31 December 2025, non-organically produced gellan gum (E 418) in accordance with Annex 3 part A may be used to produce processed foodstuffs.
 
 Annex 1
 
@@ -469,7 +463,7 @@ Annex 1
 
 # Authorised plant protection products and conditions for use
 
-All listed plant protection products shall be subject to the directions for use in accordance with the Ordinance of 12 May 2010<sup>[^81]</sup> on Plant Protection Products (PPPO). Stricter directions for use for organic production are given in the second column of each table.
+All listed plant protection products shall be subject to the directions for use in accordance with the Ordinance of 12 May 2010<sup>[^83]</sup> on Plant Protection Products (PPPO). Stricter directions for use for organic production are given in the second column of each table.
 
 ## 1. Substances of plant or animal origin
 
@@ -477,7 +471,7 @@ All listed plant protection products shall be subject to the directions for use 
 |---|---|
 | Azadirachtin extracted from *Azadirachta indica*(Neem tree)) |  |
 | Beeswax | Only as pruning agent/wound protectant. |
-| Raw materials which are listed in Annex 1 Section D of the PPPO and are deemed to be foodstuffs under the Foodstuffs Act of 20 June 2014[^82] (FSA) and are of animal or plant <br>origin | Substances not to be used as herbicides, but only for the control of pests and diseases. |
+| Raw materials which are listed in Annex 1 Section D of the PPPO and are deemed to be foodstuffs under the Foodstuffs Act of 20 June 2014[^84] (FSA) and are of animal or plant <br>origin | Substances not to be used as herbicides, but only for the control of pests and diseases. |
 | Hydrolysed protein, apart from gelatins | Only as attractant for permitted uses in conjunction with other suitable products contained in this Annex |
 | Laminarin | Only to stimulate immune defence in crops. The seaweed must be organically produced or sustainably harvested. |
 | Lecithins | No genetically modified organisms |
@@ -535,7 +529,7 @@ Annex 2
 
 Fertilisers and preparations may be identified as bio-dynamic if they have been produced according to the guidelines for bio-dynamic farming.
 
-The provisions of the Fertiliser Ordinance of 10 January 2001[^83] and of the EAER Fertiliser Book Ordinance of 16 November 2007[^84] are reserved.
+The provisions of the Fertiliser Ordinance of 1 November 2023[^85] are reserved.
 
 | Indication | Description; requirements concerning composition; directions for use |
 |---|---|
@@ -557,7 +551,8 @@ The provisions of the Fertiliser Ordinance of 10 January 2001[^83] and of the EA
 | Industrial limestone from sugar production (Ricokalk)* |  |
 | Magnesium sulphate (e.g. kieserite)* | Only of natural origin. |
 | Calcium chloride solution* | Leaf treatment in case of proven calcium deficiency. |
-| Calcium sulphate (gypsum) Elementary sulphur* | Only of natural origin. |
+| Calcium sulphate (gypsum) | Only of natural origin. |
+| Elementary sulphur* |  |
 | Sodium chloride* | Only rock salt. |
 | Prepared clay minerals (e.g. perlite, vermiculite etc.) |  |
 | Mineral powders (e.g. quartz powder, basalt powder, aluminium oxide powder etc.) |  |
@@ -588,6 +583,8 @@ The provisions of the Fertiliser Ordinance of 10 January 2001[^83] and of the EA
 | Wood ash | Of wood not treated chemically, as well as farm ash or with authorisation in accordance with the Ordinance on Fertilisers*** |
 | Vegetable carbon*** | Only natural wood is permitted as raw material for production |
 | Humic acid, fulvic acid | Exclusively with the aid of anorganic salts/solutions excepting ammonium salts or from drinking water treatment |
+| Recovered struvite and precipitated phosphate salts | Products must meet the requirements of the Fertiliser Ordinance. |
+| Potassium chloride | Only of natural origin |
 | 2.3 Trace elements |  |
 | Trace elements* |  |
 | 2.4. Cultures of micro-organisms for soil treatment |  |
@@ -623,7 +620,7 @@ Annex 3
 
 ## Section A Authorised food additives, including carriers
 
-All additives are subject to the application restrictions in accordance with the Ordinance on Additives of 25 November 2013[^85].
+All additives are subject to the application restrictions in accordance with the Ordinance on Additives of 25 November 2013[^86].
 
 | Code | Indication | Directions for use for the preparation of foodstuffs |  |
 |---|---|---|---|
@@ -674,7 +671,7 @@ All additives are subject to the application restrictions in accordance with the
 | E 551 | Silicon dioxide Gel or colloidal solution | for herbs and spices in dried powdered form and Flavourings | only permitted for flavourings |
 | E 553b | Talc | permitted | only permitted as coating for meat products |
 | E 901 | Beeswax | as a glazing agent for confectionary only. beeswax from organic beekeeping only | Not permitted |
-| E 903 | Carnauba wax | as a glazing agent for confectionary only; only permitted as a preservative coating on fruit that undergoes extreme cold treatment in the course of a quarantine measure to protect it against harmful organisms (pursuant to Annex 7 No 46 of the EAER and DETEC Ordinance of 14 Nov. 2019[^86] only from organic production | Not permitted |
+| E 903 | Carnauba wax | as a glazing agent for confectionary only; only permitted as a preservative coating on fruit that undergoes extreme cold treatment in the course of a quarantine measure to protect it against harmful organisms (pursuant to Annex 7 No 46 of the EAER and DETEC Ordinance of 14 Nov. 2019[^87] only from organic production | Not permitted |
 | E 938 | Argon | permitted | permitted |
 | E 939 | Helium | permitted | permitted |
 | E 941 | Nitrogen | permitted | permitted |
@@ -689,7 +686,7 @@ All additives are subject to the application restrictions in accordance with the
 | Indication | Directions for use for the preparation of foodstuffs |  |
 |---|---|---|
 |  | of plant origin | of animal origin |
-| Water | drinking water as defined in the FDHA Ordinance of 16 December 2016[^87] on Drinking Water and Water in Public Baths and Shower Facilities | drinking water as defined in the FDHA Ordinance of 16 December 2016 on Drinking Water and Water in Public Baths and Shower Facilities |
+| Water | drinking water as defined in the FDHA Ordinance of 16 December 2016[^88] on Drinking Water and Water in Public Baths and Shower Facilities | drinking water as defined in the FDHA Ordinance of 16 December 2016 on Drinking Water and Water in Public Baths and Shower Facilities |
 | Calcium chloride | only permitted as coagulant | Only permitted for the production of sausages based on meat |
 | Calcium carbonate | permitted | not permitted |
 | Calcium hydroxide | permitted | not permitted |
@@ -703,8 +700,8 @@ All additives are subject to the application restrictions in accordance with the
 | Sodium hydroxide | only permitted for <br>sugar(s) production, oil production (excluding olive oil) and the production of plant protein extracts | not permitted |
 | Natural gypsum | only permitted for sugar production | not permitted |
 | Sulphuric acid | only permitted for sugar production | only permitted for gelatine production |
-| Hops extract | only permitted for antimicrobial purposes in sugar production from organic production when available | not permitted |
-| Pine resin extract | only permitted for antimicrobial purposes in sugar production From organic production when available | not permitted |
+| Hops extract | only permitted for antimicrobial purposes from organic production when available | not permitted |
+| Pine resin extract | only permitted for antimicrobial purposes From organic production when available | not permitted |
 | Hydrochloric acid | not permitted | only permitted for gelatine production and for regulating the pH-value of the salt bath in the production of Gouda, Edam, Maasdammer, Boerenkaas, Friesian and Leidse Nagelkaas cheeses |
 | Ammonium hydroxide | not permitted | only permitted for gelatine production |
 | Hydrogen peroxide | not permitted | only permitted for gelatine production |
@@ -726,9 +723,9 @@ All additives are subject to the application restrictions in accordance with the
 | Perlite | permitted | only permitted for gelatine production |
 | Hazel-nut shells | permitted | not permitted |
 | Rice flour | permitted | not permitted |
-| Beeswax | only permitted as a releaseing agent only from organic beekeeping | not permitted |
+| Beeswax | only permitted as a releasing agent only from organic beekeeping | not permitted |
 | Carnauba wax | only permitted as a releasing agent. only from organic production | not permitted |
-| Acetic acid/vinegar | not permitted | only when derived from organic production for fish processing, only from biotechnological source, except if produced by or from GMO |
+| Acetic acid/vinegar | only permitted from organic production and from natural fermentation | only permitted for fish products only when derived from organic production and from natural fermentation |
 | Thiamin hydrochloride | only for use in processing of fruit wines, including cider and perry | only for use in processing of mead |
 | Diammonium phosphate | only for use in processing of fruit wines, including cider and perry | only for use in processing of mead |
 | Wood fibre | The source of timber should be restricted to certified, sustainably harvested wood. Wood used must not contain toxic components (post‑harvest treatment, naturally occurring toxins or toxins from micro-organisms) | The source of timber should be restricted to certified, sustainably harvested wood. Wood used must not contain toxic components (post-harvest treatment, naturally occurring toxins or toxins from micro-organisms) |
@@ -738,7 +735,7 @@ All additives are subject to the application restrictions in accordance with the
 | Wood, shavings and sawdust from untreated wood | Smoke production for smoking |
 |---|---|
 | Glues of natural origin | Sticking labels to cheese bodies |
-| Natural colourings under Article 95 <br>of the FDHA Ordinance of 16 December 2016<sup>[^88]</sup> on Foodstuffs of Animal Origin | Colouring egg shells |
+| Natural colourings under Article 95 <br>of the FDHA Ordinance of 16 December 2016<sup>[^89]</sup> on Foodstuffs of Animal Origin | Colouring egg shells |
 | Shellac | Coating for eggs |
 | Calcium and magnesium silicate | Coating for eggs |
 | Ash | Treating cheese rind |
@@ -751,6 +748,7 @@ All additives are subject to the application restrictions in accordance with the
 |---|---|
 | Alga Arame (Eisenia bicyclis), unprocessed as well as products of first-stage processing directly related to this alga |  |
 | Alga Hijiki (Hizikia fusiforme), unprocessed as well as products of first-stage processing directly related to this alga |  |
+| Algae, including seaweed, that may be used to manufacture conventional foodstuffs | only from organic aquaculture in accordance with recognised international standards |
 | Bark of the Pau d’arco tree <br>Handroanthus impetiginosus (‘lapacho’) \| | only for use in Kombucha and tea mixtures |
 | Casings | from natural raw materials of animal or from plant origin material |
 | Gelatin | from sources other than porcine |
@@ -783,13 +781,15 @@ Annex 3b
 
 # European Union legislation on organic agriculture
 
-Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on organic production and labelling of organic products and repealing Council Regulation (EC) No 834/2007, OJ L 150 of 14.6.2018, p. 1; last amended by Delegated Regulation (EU) 2022/474, OJ L 98 of 25.3.2022, p. 1.
+- 1. The following version of Regulation (EU) 2018/848 applies:
+- Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on organic production and labelling of organic products and repealing Council Regulation (EC) No 834/2007, OJ L 150 of 14.6.2018, p. 1; last amended by Delegated Regulation (EU) 2023/207, OJ L 29 of 1.2.2023, S. 6.
+- 2. The following version of Regulation (EU) 1308/2013, which is referred to in Regulation (EU) 2018/848, applies:
+- Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007 des Rates, OJ L 347 of 20.12.2013, p. 671; last amended by Regulation (EU)2021/2117, OJ L 435 of 6.12.2021, p. 262.
+- 3. The following regulations apply instead of Regulation (EC) 606/2009 and Regulation (EC) 1234/2007, which are referred to in Regulation (EU)2018/848:
 
-For Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007 referred to in Regulation (EU) 2018/848, the version in the OJ L 347 of 20.12.2013, p. 671 applies; last amended by Regulation (EU) 2022/2220, OJ L 437 of 28.12.2020, p 1.
-
-Instead of Commission Regulation (EC) No 606/2009 of 10 July 2009 with implementing provisions for Council Regulation (EC) No 479/2008 as regards the categories of grapevine products, oenological practices and the applicable restrictions referred to in Regulation (EU) 2018/848, Commission Delegated Regulation (EU) 2019/934 of 12 March 2019 supplementing Regulation (EU) No 1308/2013 of the European Parliament and of the Council as regards wine-growing areas where the alcoholic strength may be increased, authorised oenological practices and restrictions applicable to the production and conservation of grapevine products, the minimum percentage of alcohol for by-products and their disposal, and publication of OIV files applies, OJ L 149 of 7.6.2019, p. 1; last amended by Delegated Regulation (EU) 2022/68, OJ L 12 of 19.1.2022, p 1.
-
-Instead of Council Regulation (EC) No 1234/2007 of 22 October 2007 establishing a common organisation of agricultural markets and on specific provisions for certain agricultural products (Single CMO Regulation) referred to in Regulation (EU) 2018/848, Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007, OJ L 347 of 20.12.2013, p. 671; last amended by Regulation (EU) 2020/2220 applies, OJ L 437 of 28.12.2020, p. 1.
+| Regulation (EC) 606/2009 | Delegated Regulation (EU) 2019/934[^90] |
+|---|---|
+| Regulation (EC) 1234/2007 | Regulation (EU) 1308/2013[^91] |
 
 Annex 4
 
@@ -801,7 +801,7 @@ Annex 5
 
 # Species-specific requirements for livestock production
 
-The requirements of the RAUS-Programme of the Ordinance on Direct Payments of 23 October 2013[^89] (DZV) must be complied with. The requirements apply mutatis mutandis to animals of the goat and sheep species which do not fall under Article 73 letter c and d of the DZV.
+The requirements of the RAUS-Programme of the Ordinance on Direct Payments of 23 October 2013[^92] (DPO) must be complied with. The requirements apply mutatis mutandis to animals of the goat and sheep species which do not fall under Article 73 letter c and d of the DPO.
 
 ## 1 Free range areas and livestock housing
 
@@ -859,11 +859,11 @@ Annex 6
 
 ## 1. Outdoor runs for animals of the bovine species and water buffaloes, sheep and goats (milk and meat production)
 
-The requirements in accordance with Annex 6, letter E, paragraph 3, 4 and 5 of the DZV[^90] must be complied with. The requirements apply mutatis mutandis to animals of the goat and sheep species which do not fall under Article 73 letter c and d of the DZV.
+The requirements in accordance with Annex 6 letter B DPO[^93] must be complied with.
 
 ## 2. Total area for animals of the pig species
 
-The requirements for outdoor runs in accordance with Annex 6, letter E, paragraph 6 of the DZV must be complied with.
+The requirements for outdoor runs in accordance with Annex 6 letter B number 3 DPO must be complied with.
 
 | Animals | Total area (pen and outdoor run) at least ...m<sup>2</sup>/animal |
 |---|---|
@@ -875,134 +875,160 @@ The requirements for outdoor runs in accordance with Annex 6, letter E, paragrap
 
 ## 3. Outdoor climate areas for productive poultry
 
-The requirements in accordance with Annex 6, letter B of the DZV must be complied with.
+The requirements in accordance with Annex 6 letter B number 4 DPO must be complied with.
 
 Annex 7
 
-(Art. 4*b*para. 1 lett. b and c)
+(Art. 4*b*para. 1 let. b)
 
 # Animal feed materials and animal feed additives
 
-## Section A Animal feed materials
+# Animal feed materials and animal feed additives
+
+The provisions of the Feedstuffs Ordinance of 26 October 2011[^94] and the Feedstuffs Ordinance of 26 October 2011[^95] (FADO) remain reserved.
+
+## Part A Animal feed materials
+
+The numbers in the catalogue of straight feedstuffs are taken from Annex 1.4 number 3 FADO.
 
 ### 1. Animal feed materials of mineral origin
 
-- – Calcareous shelly sand
-- – Calcareous marine algae (Maerl-Kalk)
-- – Lithotamnium
-- – Calcium gluconate
-- – Calcium carbonate
-- – Magnesium oxide (anhydrous magnesia)
-- – Magnesium sulphate
-- – Magnesium chloride
-- – Magnesium carbonate
-- – Defluorinated monocalcium phosphate
-- – Defluorinated dicalcium phosphate
-- – Calcium magnesium phosphate
-- – Magnesium phosphate
-- – Monosodium phosphate
-- – Calcium sodium phosphate
-- – Sodium chloride
-- – Sodium bicarbonate
-- – Sodium carbonate
-- – Sodium sulphate
-- – Potassium chloride
+| Number in the catalogue of feed materials | Designation | Special conditions and restrictions |
+|---|---|---|
+| 11.1.1 | Calcium carbonate |  |
+| 11.1.2 | Calcareous shelly sand |  |
+| 11.1.4 | Calcareous marine algae (Maerl Kalk) |  |
+| 11.1.5 | Lithotamnium |  |
+| 11.1.13 | Calcium gluconate |  |
+| 11.2.1 | Magnesium oxide |  |
+| 11.2.4 | Magnesium sulphate, anhydrous |  |
+| 11.2.6 | Magnesium chloride |  |
+| 11.2.7 | Magnesium carbonate |  |
+| 11.3.1 | Dicalcium phosphate |  |
+| 11.3.3 | Monocalcium phosphate |  |
+| 11.3.5 | Calcium magnesium phosphate |  |
+| 11.3.8 | Magnesium phosphate |  |
+| 11.3.10 | Monosodium phosphate |  |
+| 11.3.16 | Calcium sodium phosphate |  |
+| 11.4.1 | Sodium chloride |  |
+| 11.4.2 | Sodium bicarbonate |  |
+| 11.4.4 | Sodium carbonate |  |
+| 11.4.6 | Sodium sulphate |  |
+| 11.5.1 | Potassium chloride |  |
 
 ### 2. Other animal feed materials
 
-Products and by-products of the fermentation of microorganisms whose cells have been deactivated or killed:
+| Number in the catalogue of feed materials | Designation | Special conditions and restrictions |
+|---|---|---|
+| 10 | Flour, oil and other feed materials derived from fish or other aquatic animals | Only products from sustainable fisheries that have been produced or prepared without chemical solvents are authorised. The following restrictions on use apply:1. the products may only be used for non-herbivores.2. fish protein hydrolysate may only be used for young animals. |
+| ex 12.1.5 | Yeasts | Yeasts from *Saccharomyces**cerevisiae* or *Saccharomyces carlsbergensis*, inactivated so that no living microorganisms are present if not available from organic production |
+| ex 12.1.12 | Yeast products | Fermentation product from Saccharomyces cerevisiae, *Saccharomyces**carlsbergensis*, inactivated so that no living microorganisms are present, contains yeast if not available from organic production |
+|  | Herbs Molasses Spices | May only be used if they:1. are not available from organic production, and2. were produced or prepared without chemical solvents. The following restriction on use applies: Use must be limited to 1 per cent of the feed ration of a given species, calculated annually as a percentage of the dry matter of feed of agricultural origin. |
 
-- – *Saccharomyces cerevisiae*
-- – *Saccharomyces carlsbergiensis*
+## Part B Feed additives
 
-## Section B Animal feed additives
+The identification numbers and function groups are taken from Annexes 2 and 6.1 FADO.
 
-All additives are subject to the requirements of the Ordinance on Animal Feedingstuffs of 26 October 2011[^91]. The categories and function groups are taken from Annexes 2 and 6.1 of the Feedingstuffs Book Ordinance of 26 October 2011[^92].
+### Category 1: Technological additives
 
-### Category 1Technological additives
+Function group a) Preservatives:
 
-Function group: a) Preservatives:
+| Identification number or function group | Designation | Special conditions and restrictions |
+|---|---|---|
+| 1a200 | Sorbic acid |  |
+| 1k236 | Formic acid |  |
+| 1k237i | Sodium formate |  |
+| 1a260 | Acetic acid |  |
+| 1a270 | Lactic acid |  |
+| 1k280 | Propionic acid |  |
+| 1a330 | Citric acid |  |
 
-| Code | Category/ function group | Substance | Description, conditions for use |
-|---|---|---|---|
-| E 200 | 1a | Sorbic acid |  |
-| E 236 | 1a | Formic acid |  |
-| E 237 | 1a | Sodium formate |  |
-| E 260 | 1a | Acetic acid |  |
-| E 270 | 1a | Lactic acid |  |
-| E 280 | 1a | Propionic acid |  |
-| E 330 | 1a | Citric acid |  |
+Function group b) Antioxidant:
 
-Function group: b) Antioxidant agents:
+| Identification number or function group | Designation | Special conditions and restrictions |
+|---|---|---|
+| 1b306(i) | Tocopherol extracts from vegetable oils |  |
+| 1b306(ii) | Tocopherol-rich extracts from vegetable oils (delta rich) |  |
 
-| Code | Category/ function group | Substance | Description, conditions for use |
-|---|---|---|---|
-| E 306(i) | 1b | Tocopherol extracts from vegetable oils |  |
-| E 306 (ii) | 1b | Tocopherol-rich extracts from vegetable oils (delta rich) |  |
+Function group c) Emulsifiers, stabilisers, thickeners and gelling agents
 
-Function group: g) Binders and i) Anti-caking agents:
+| Identification number or function group | Designation | Special conditions and restrictions |
+|---|---|---|
+| E415 | Xanthan gum |  |
+| E412 | Guar gum |  |
 
-| Code | Category/ function group | Substance | Description, conditions for use |
-|---|---|---|---|
-| E 412 | 1 | Guar gum |  |
-| E 535 | 1 | Sodium ferrocyanide | Maximum content: 20 mg/kg NaCl (calculated as ferrocyanide anion) |
-| E 551b | 1 | Colloidal silicon dioxide |  |
-| E 551c | 1 | Kieselgur (purified diatomaceous earth) |  |
-| 1m558 | 1 | Bentonite |  |
-| E 559 | 1 | Kaolinite clays, asbestos free |  |
-| E 560 | 1 | Natural mixtures of steatites and chlorite |  |
-| E 561 | 1 | Vermiculite |  |
-| E 562 | 1 | Sepiolite |  |
-| E 566 | 1 | Natrolite-phonolite |  |
-| 1g568 | 1 | Klinoptilith of sedimentary origin |  |
-| E 599 | 1 | Perlite |  |
+Function groups g) binders and i) release agents
 
-Function group k) Silage additives:
+| Identification number or function group | Designation | Special conditions and restrictions |
+|---|---|---|
+| E535 | Sodium ferrocyanide | Maximum dose: 20 mg/kg NaCl (calculated as ferrocyanide anion) |
+| E551b | Colloidal silicon dioxide |  |
+| E551c | Diatomaceous earth (diatomaceous earth, purified) |  |
+| 1m558i | Bentonite |  |
+| E559 | Kaolinite clays, asbestos-free |  |
+| E560 | Natural mixtures of steatite and chlorite |  |
+| E562 | Sepiolite |  |
+| E566 | Natrolite phonolite |  |
+| 1g568 | Clinoptilolite of sedimentary origin |  |
 
-| Code | Category/ function group | Substance | Description, conditions for use |
-|---|---|---|---|
-|  | 1k | Enzymes and micro-organisms | Use restricted to production of silage when weather conditions do not allow for adequate fermentation. |
-| E236 | 1k | Formic acid |  |
-| E237 | 1k | Sodium formate |  |
-| E280 | 1k | Propionic acid |  |
-| E281 | 1k | Sodium propionate |  |
+Function group k) Silage additives
 
-### Category 2Sensory additives
+| Identification number or function group | Designation | Special conditions and restrictions |
+|---|---|---|
+| 1k 1k236 1k237 1k280 1k281 | Enzymes, microorganisms Formic acid Sodium format Propionic acid Sodium propionate | Only authorised to ensure adequate fermentation |
 
-Function group: b) Flavourings
+### Category 2: Sensory additives
 
-| Code | Category/ function group | Substance | Description, conditions for use |
-|---|---|---|---|
-|  | 2b | Flavourings | Only extracts from agricultural products |
-|  | *2b* | *Castanea sativa Mill.: chestnut**<br>extract* |  |
+Function group b) Flavourings
 
-### Category 3Nutritional additives
+| Identification number or function group | Designation | Special conditions and restrictions |
+|---|---|---|
+| ex2b | Flavourings | Only extracts from agricultural products, including sweet chestnut extract*(Castanea**sativa* Mill.) |
+
+### Category 3: Nutritional and physiological additives
 
 Function group: a) Vitamins, pro-vitamins and chemically well-defined substances having similar effect
 
-| Code | Category/ function group | Substance | Description, conditions for use |
-|---|---|---|---|
-|  | 3a | Vitamins and provitamins | – obtained from agricultural products– if obtained synthetically, only those which are identical to vitamins obtained from agricultural products may be used for monogastric animals– if obtained synthetically, only vitamins A, D and E, which are identical to vitamins obtained from agricultural products may be used for ruminants |
-|  | 3a | Betaine anhydrous | only for monogastric animals from organic production; if not available, from natural origin |
+| Identification number or function group | Designation | Special conditions and restrictions |
+|---|---|---|
+| 3a | Vitamins and provitamins | Obtained from agricultural products If not available from agricultural products, synthetically obtained vitamins and provitamins are authorised, whereby the following applies:- only those which are identical to vitamins obtained from agricultural products may be used for monogastric animals.- only vitamins A, D and E, which are identical to vitamins obtained from agricultural products may be used for ruminants. |
+| 3a920 | Betaine anhydrate | For monogastrics only From organic production; if not available, of natural origin |
 
-Function group: b) Trace elements
+Function group b) Trace elements
 
-| Code | Category/ function group | Substance | Description, conditions for use |
-|---|---|---|---|
-| E1 Iron | 3b | – Ferric oxide– Ferrous carbonate– Ferrous sulphate, heptahydrate – Ferrous sulphate, monohydrate |  |
-| E2 Jodine | 3b | – Potassium iodide – Calcium iodate, anhydrous – Coated granulated calcium iodate anhydrous |  |
-| E3 Cobalt | 3b | – Cobalt(II) acetate tetrahydrate – Cobalt(II) carbonate – Cobalt(II) carbonate hydroxide (2:3) monohydrate – Coated granulated cobalt(II) carbonate – Cobalt(II) sulphate heptahydrate |  |
-| E4 Copper | 3b | – Basic cupric carbonate, monohydrate – Cupric oxide – Cupric sulphate, pentahydrate – Dicopper chloride trihydroxide (TBCC) |  |
-| E5 Manganese | 3b | – Mangan(II)-carbonat– Manganoxid– Mangan(II)-sulfat, Monohydrat |  |
-| E6 Zinc | 3b | – Zinc oxide – Zinc sulphate monohydrate – Zinc sulphate heptahydrate – Zinc chloride hydroxide monohydrate (TBZC) |  |
-| E7 Molybdenum | 3b | – Sodium Molybdate |  |
-| E8 Selenium | 3b | – Sodium selenite – Sodium selenate Selenimum in organic form from *Saccharomyces cerevisiae* (selenised yeast inactivated) | [tab] |
+| Identification number or function group | Designation | Special conditions and restrictions |
+|---|---|---|
+| 3b101 | Iron(II) carbonate (siderite) |  |
+| 3b103 | Iron(II) sulphate monohydrate |  |
+| 3b104 | Iron(II) sulphate heptahydrate |  |
+| 3b201 | Potassium iodide |  |
+| 3b202 | Calcium iodate, anhydrous |  |
+| 3b203 | Coated calcium iodate granules, anhydrous |  |
+| 3b304 | Coated cobalt(II) carbonate granules |  |
+| 3b402 | Copper(II) carbonate dihydroxy monohydrate |  |
+| 3b404 | Copper(II) oxide |  |
+| 3b405 | Copper(II) sulphate pentahydrate |  |
+| 3b409 | Dicopper chloride trihydroxide |  |
+| 3b502 | Manganese(II) oxide |  |
+| 3b503 | Manganese(II) sulphate, monohydrate |  |
+| 3b603 | Zinc oxide |  |
+| 3b604 | Zinc sulphate heptahydrate |  |
+| 3b605 | Zinc sulphate monohydrate |  |
+| 3b609 | Zinc chloride hydroxide monohydrate |  |
+| 3b701 | Sodium molybdate dihydrate |  |
+| 3b801 | Sodium selenite |  |
+| 3b802 | Coated sodium selenite granules |  |
+| 3b803 | Sodium selenate |  |
+| 3b810 | Selenium yeast, *Saccharomyces**cerevisiae* CNCM I-3060, inactivated |  |
+| 3b811 | Selenium yeast, *Saccharomyces**cerevisiae* NCYC R397, inactivated |  |
+| 3b812 | Selenium yeast, *Saccharomyces**cerevisiae* CNCM I-3399, inactivated |  |
+| 3b817 | Selenium yeast, *Saccharomyces**cerevisiae* NCYC R645, inactivated |  |
 
-### Category 4Zootechnical additives
+### Category 4: Zootechnical additives
 
-| Code | Category/ function group | Substance | Description, conditions for use |
-|---|---|---|---|
-|  | 4a, 4b, 4c, 4d | Enzymes and microorganism in the category of Zootechnical additives |  |
+| Identification number or function group | Designation | Special conditions and restrictions |
+|---|---|---|
+| 4a, 4b, 4c and 4d | Enzymes and microorganisms |  |
 
 Annex 8
 
@@ -1034,7 +1060,7 @@ Annex 8
 The following are also authorised:
 
 - – Iodine-based products as disinfection products for teats
-- – Products for cleaning and sterilization of dairy utensils, which are authorised in the list of biocidal products for cleaning and sterilization of milking machines[^93].
+- – Products for cleaning and sterilization of dairy utensils, which are authorised in the list of biocidal products for cleaning and sterilization of milking machines[^96].
 
 Annex 9
 
@@ -1054,7 +1080,7 @@ Swiss Confederation<br>Certificate of inspection for the import of products from
 | 13. Declared quantity in relevant units Tariff heading Trade name Number of packages Lot number Net weight |  |  |
 | 14. Container number | 15. Customs seal number | 16. Total gross weight |
 | 17. Means of transport before point entry into Switzerland Mode Identification International transport document |  |  |
-| 18. Declaration of control authority or control body issuing the certificate referred to in box 1 This is to certify that this certificate has been issued on the basis of inspections in accordance with Article 16*d* paragraph 1, and that the products have been produced in accordance with the provisions of the Organic Farming Ordinance or Regulation (EC) No 834/2007[^94]. Date: Name and signature of authorised person Stamp of issuing authority or body |  |  |
+| 18. Declaration of control authority or control body issuing the certificate referred to in box 1 This is to certify that this certificate has been issued on the basis of inspections in accordance with Article 16*d* paragraph 1, and that the products have been produced in accordance with the provisions of the Organic Farming Ordinance or Regulation (EC) No 834/2007[^97]. Date: Name and signature of authorised person Stamp of issuing authority or body |  |  |
 | 19. Customs warehousing □ Inward processing □ Name and address of operator Certification body or authority (name, address and code number) Customs Declaration Reference Number for customs warehousing or inward processing |  |  |
 | 20. Inspection of the consignment by the competent Swiss certification body Import registration (customs receipt number, date of import and customs office of customs declaration) Date: Name and signature of authorised person Stamp |  |  |
 | 21. Declaration of the first consignee This is to certify that the goods have been accepted in accordance with Annex 1 figure 8.5 of the Organic Farming Ordinance. |  |  |
@@ -1092,8 +1118,6 @@ Annex 12
 
 # Standard form for the certification bodies’ annual report on inspections in the organic production sector
 
-## 1. Information concerning operator inspections
-
 | Certification body | Number of listed operators per certification body | Number of listed operators |  |  |  |  | Number of regular inspections |  |  |  |  | Number of additional risk-based inspections |  |  |  |  | Total inspections |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** |
@@ -1102,17 +1126,17 @@ Annex 12
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** |
 
-| Certification body | Number of noted irregularities or infringements<sup>(1)</sup> |  |  |  |  | Number of measures in relation to the non-compliant party or product<sup>(2)</sup> |  |  |  |  | Number of measures against the operator<sup>(3)</sup> |  |  |  |  |
+| Certification body | Number of noted irregularities and infringements (TOTAL)<sup>(1)</sup> |  |  |  |  | Number of marketing conditions (relating to the organic status of products)<sup>(2)</sup> |  |  |  |  | Number of derecognitions or non-recognitions of farms <sup>(3)</sup> |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** |
+|  | Agricultural producers* | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** | Agricultural producers* | Processors** | Importers | Exporters | Other operators*** |  |  |  |  |
 
-| <sup>(1)</sup> Only irregularities and infringements which affect the organic status of products and/or have led to a measure being taken. |
-|---|
-| <sup>(2)</sup> When an irregularity concerning compliance with the provisions of this Ordinance is established, where the certification body ensures that no reference to organic production occurs in the labelling and advertising for the whole of the party or product affected by the irregularity. |
-| <sup>(3)</sup> When a serious infringement or an infringement with long-term effects is established, where the certification body prohibits the operator in question from marketing products with a reference to organic production in the labelling and advertising for a period agreed with the authority responsible for enforcement. |
-| * «Agricultural producers» include producers that are producers only, producers that are also processors, producers that are also importers and other mixed producers not elsewhere classified. |
-| ** «Processors» include processors that are processors only, processors that are also importers and other mixed processors not elsewhere classified. |
-| *** «Other operators» include traders (wholesalers, retailers) and other operators not elsewhere classified. |
+| Certification bodyNumber of noted irregularities and infringements – **GESAMT**Number of noted irregularities and infringements **A**<sup>(4)</sup>Number of noted irregularities and infringements **B**<sup>(4)</sup>Number of noted irregularities and infringements **C**<sup>(4)</sup>Number of noted irregularities and infringements **D**<sup>(4)</sup>Processors<br>**ImportersExportersOther operators<br>***Processors<br>**ImportersExportersOther operators<br>***Processors<br>**ImportersExportersOther operators<br>***Processors<br>**ImportersExportersOther operators<br>***Processors<br>**ImportersExportersOther operators<br>*** <sup>(1)</sup> All irregularities and infringements, including those that have not led to a measure being taken. <sup>(2)</sup> Only irregularities and infringements that have led to a marketing condition being imposed and a related measure being taken. <sup>(3)</sup> Only irregularities and infringements that have led to the derecognition or non-recognition of biological status. <sup>(4)</sup> In accordance with sanction levels A to D of the FOAG Directive to Certification Bodies on the Harmonisation of their Procedures in the event of Irregularities relating to Organic Processing and Trade. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Certification body | Number of noted irregularities and infringements – **GESAMT** |  |  |  | Number of noted irregularities and infringements **A**<sup>(4)</sup> |  |  |  | Number of noted irregularities and infringements **B**<sup>(4)</sup> |  |  |  | Number of noted irregularities and infringements **C**<sup>(4)</sup> |  |  |  | Number of noted irregularities and infringements **D**<sup>(4)</sup> |  |  |  |
+|  | Processors<br>** | Importers | Exporters | Other operators<br>*** | Processors<br>** | Importers | Exporters | Other operators<br>*** | Processors<br>** | Importers | Exporters | Other operators<br>*** | Processors<br>** | Importers | Exporters | Other operators<br>*** | Processors<br>** | Importers | Exporters | Other operators<br>*** |
+| * «Agricultural producers» include producers that are producers only, producers that are also processors, producers that are also importers and other mixed producers not elsewhere classified. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ** «Processors» include processors that are processors only, processors that are also importers and other mixed processors not elsewhere classified. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| *** «Other operators» include traders (wholesalers, retailers) and other operators not elsewhere classified. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 [^1]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publication Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. This amendment has been made throughout the text.
 [^2]: SR 910.18
@@ -1142,69 +1166,72 @@ Annex 12
 [^26]: Originally Art. 4a. Inserted by No I of the EAER O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2508).
 [^27]: Originally Art. 4abis. Inserted by No I of the EAER O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6357).
 [^28]: Inserted by No I of the EAER O of 23 Aug. 2000 (AS 2000 2508). Amended by No I of the EAER O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6357).
-[^29]: SR 916.307
-[^30]: Inserted by No I of the EAER O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2508).
-[^31]: Inserted by No I of the EAER O of 18 Nov. 2009 (AS 2009 6337). Repealed by No I of the EAER O of 27 Oct. 2010, with effect from 1 Jan. 2011 (AS 2010 5863).
-[^32]: Inserted by No I of the EAER O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3979).
-[^33]: Inserted by No I of the EAER O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2002 228).
-[^34]: [AS 2007 6411, 2008 2275 No II 1 5871, 2009 6365, 2010 2525 No II, 2011 5297 Annex 2 No 7. AS 2012 6407 Art. 38 para. 1]. See now: the Animal Husbandry Ordinance of 31 Oct. 2012 (SR 916.310).
-[^35]: Inserted by No I of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5863).
-[^36]: Inserted by No I of the EAER O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4895).
-[^37]: Amended by No I of the EAER O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3979).
-[^38]: Amended by No I of the EAER O of 10 Nov. 2004, in force since 1 Jan 2005 (AS 2004 4895).
-[^39]: SR 916.401
-[^40]: Amended by No I of the EAER O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4895).
-[^41]: SR 916.401
-[^42]: [AS 2007 6411, 2008 2275 No II 1 5871, 2009 6365, 2010 2525 No II, 2011 5297 Annex 2 No 7. AS 2012 6407 Art. 38 para. 1]. See now: the Animal Husbandry Ordinance of 31 Oct. 2012 (SR 916.310).
-[^43]: Amended by No I of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5863).
+[^29]: Amended by No I of the EAER O of 1 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 744).
+[^30]: SR 916.307
+[^31]: Inserted by No I of the EAER O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2508).
+[^32]: Inserted by No I of the EAER O of 18 Nov. 2009 (AS 2009 6337). Repealed by No I of the EAER O of 27 Oct. 2010, with effect from 1 Jan. 2011 (AS 2010 5863).
+[^33]: Inserted by No I of the EAER O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3979).
+[^34]: Inserted by No I of the EAER O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2002 228).
+[^35]: [AS 2007 6411, 2008 2275 No II 1 5871, 2009 6365, 2010 2525 No II, 2011 5297 Annex 2 No 7. AS 2012 6407 Art. 38 para. 1]. See now: the Animal Husbandry Ordinance of 31 Oct. 2012 (SR 916.310).
+[^36]: Inserted by No I of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5863).
+[^37]: Inserted by No I of the EAER O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4895).
+[^38]: Amended by No I of the EAER O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3979).
+[^39]: Amended by No I of the EAER O of 10 Nov. 2004, in force since 1 Jan 2005 (AS 2004 4895).
+[^40]: SR 916.401
+[^41]: Amended by No I of the EAER O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4895).
+[^42]: SR 916.401
+[^43]: [AS 2007 6411, 2008 2275 No II 1 5871, 2009 6365, 2010 2525 No II, 2011 5297 Annex 2 No 7. AS 2012 6407 Art. 38 para. 1]. See now: the Animal Husbandry Ordinance of 31 Oct. 2012 (SR 916.310).
 [^44]: Amended by No I of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5863).
-[^45]: Inserted by No I of the EAER O of 25 Nov. 2002, in force since 1 Jan. 2003 (AS 2002 4292).
-[^46]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
+[^45]: Amended by No I of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5863).
+[^46]: Inserted by No I of the EAER O of 25 Nov. 2002, in force since 1 Jan. 2003 (AS 2002 4292).
 [^47]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
-[^48]: Amended by No I of the EAER O of 11 Nov. 2020, in force since 1. Jan. 2021 (AS 2020 5461).
-[^49]: Council Regulation (EC) No 834/2007 of 28 June 2007 on organic production and labelling of organic products and repealing Regulation (EEC) No 2092/91, OJ. L 189 of 20.7.2007, p. 1; last amended by Regulation (EU) No 517/2013, OJ. L 158 of 10.6.2013, p. 1.
-[^50]: Amended by No I of the EAER O of 11 Nov. 2020, in force since 1. Jan. 2021 (AS 2020 5461).
-[^51]: Commission Regulation (EC) No 1235/2008 of 8 December 20081 laying down detailed rules for implementation of Council Regulation (EC) No 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of 12.12.2008, p. 25; last amended by Implementing Regulation (EU) 2017/1473, OJ. L 210 of 15.8.2017, p. 4.
-[^52]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
-[^53]: Amended by No I of the EAER O of 23 Oct. 2019, in force since 1 Jan. 2020 (AS 2019 3591).
-[^54]: SR 943.03
-[^55]: Regulation (EU) No 910/2014 of the European Parliament and of the Council of 23 July 2014 on electronic identification and trust services for electronic transactions in the internal market and repealing Directive 1999/93/EC, OJ. L 257 of 28.8.2014, p. 73.
-[^56]: Inserted by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
+[^48]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
+[^49]: Amended by No I of the EAER O of 11 Nov. 2020, in force since 1. Jan. 2021 (AS 2020 5461).
+[^50]: Council Regulation (EC) No 834/2007 of 28 June 2007 on organic production and labelling of organic products and repealing Regulation (EEC) No 2092/91, OJ. L 189 of 20.7.2007, p. 1; last amended by Regulation (EU) No 517/2013, OJ. L 158 of 10.6.2013, p. 1.
+[^51]: Amended by No I of the EAER O of 11 Nov. 2020, in force since 1. Jan. 2021 (AS 2020 5461).
+[^52]: Commission Regulation (EC) No 1235/2008 of 8 December 20081 laying down detailed rules for implementation of Council Regulation (EC) No 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of 12.12.2008, p. 25; last amended by Implementing Regulation (EU) 2017/1473, OJ. L 210 of 15.8.2017, p. 4.
+[^53]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
+[^54]: Amended by No I of the EAER O of 23 Oct. 2019, in force since 1 Jan. 2020 (AS 2019 3591).
+[^55]: SR 943.03
+[^56]: Regulation (EU) No 910/2014 of the European Parliament and of the Council of 23 July 2014 on electronic identification and trust services for electronic transactions in the internal market and repealing Directive 1999/93/EC, OJ. L 257 of 28.8.2014, p. 73.
 [^57]: Inserted by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
-[^58]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
+[^58]: Inserted by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
 [^59]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
 [^60]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
 [^61]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
 [^62]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
-[^63]: Repealed by No I of the EAER O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6349).
-[^64]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
-[^65]: Inserted by No I of the EAER O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5357).
-[^66]: Inserted by No I of the EAER O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2002 228).
-[^67]: Repealed by No V 16 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^68]: Formerly Art. 5.
-[^69]: AS 2006 5165
-[^70]: AS 2011 5975. Repealed by No I of the EAER O of 31 Oct. 2012, with effect from 1 Jan. 2013 (AS 2012 6357).
-[^71]: AS 2012 6357
-[^72]: Inserted by No I of the EAER O of 28 Oct. 2015, in force since 1 Jan. 2016 (AS 2015 4519).
-[^73]: Inserted by No I of the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
-[^74]: Inserted by No I of the EAER O of 23 Oct. 2019, in force since 1 Jan. 2020 (AS 2019 3591).
-[^75]: Inserted by No I of the EAER O of 3 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 683).
-[^76]: AS 2016 3183
-[^77]: Inserted by No I of the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
-[^78]: AS 2021 683
-[^79]: AS 2022 733
-[^80]: SR 817.022.104
-[^81]: SR 916.161
-[^82]: SR 817.0
-[^83]: SR 916.171
-[^84]: SR 916.171.1
-[^85]: SR 817.022.31
-[^86]: SR 916.201
-[^87]: SR 817.022.11
-[^88]: SR 817.022.108
-[^89]: SR 910.13
-[^90]: SR 910.13
-[^91]: SR 916.307
-[^92]: SR 916.307.1
-[^93]: The list of notified active ingredients can be obtained for a fee from the Anmeldestelle für Chemikalien, 3003 Bern, or downloaded free of charge from the Internet address www.cheminfo.ch.
-[^94]: Council Regulation (EC) No 834/2007 of 28 June 2007 on organic production and labelling of organic products and repealing Regulation (EEC) No 2092/91, OJ. L 189 of 20.7.2007, p. 1; last amended by Council Regulation (EC) No 967/2008 of 29 Sept. 2008, OJ. L 264 of 3.10.2008, p. 1.
+[^63]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
+[^64]: Repealed by No I of the EAER O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6349).
+[^65]: Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
+[^66]: Inserted by No I of the EAER O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5357).
+[^67]: Inserted by No I of the EAER O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2002 228).
+[^68]: Repealed by No V 16 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^69]: Formerly Art. 5.
+[^70]: AS 2006 5165
+[^71]: AS 2011 5975. Repealed by No I of the EAER O of 31 Oct. 2012, with effect from 1 Jan. 2013 (AS 2012 6357).
+[^72]: AS 2012 6357
+[^73]: Inserted by No I of the EAER O of 28 Oct. 2015, in force since 1 Jan. 2016 (AS 2015 4519).
+[^74]: Inserted by No I of the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
+[^75]: Inserted by No I of the EAER O of 23 Oct. 2019, in force since 1 Jan. 2020 (AS 2019 3591).
+[^76]: Inserted by No I of the EAER O of 3 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 683).
+[^77]: AS 2016 3183
+[^78]: Inserted by No I of the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
+[^79]: AS 2021 683
+[^80]: AS 2022 733
+[^81]: SR 817.022.104
+[^82]: AS 2023 744
+[^83]: SR 916.161
+[^84]: SR 817.0
+[^85]: SR 916.171
+[^86]: SR 817.022.31
+[^87]: SR 916.201
+[^88]: SR 817.022.11
+[^89]: SR 817.022.108
+[^90]: Commission Delegated Regulation (EU) 2019/934 of 12 March 2019 supplementing Regulation (EU) No 1308/2013 of the European Parliament and of the Council as regards wine-growing areas where the alcoholic strength may be increased, authorised oenological practices and restrictions applicable to the production and conservation of grapevine products, the minimum percentage of alcohol for by-products and their disposal, and publication of OIV files, OJ L 149 of 7.6.2019, p. 1; last amended by Delegated Regulation (EU) 2022/68, OJ L 12 of 19.1.2022, p. 1.
+[^91]: Regulation (EU) No 1308/2013 of the European Parliament and of the Council of 17 December 2013 establishing a common organisation of the markets in agricultural products and repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007, OJ L 347 of 20.12.2013, p. 671; last amended by Regulation (EU) 2021/2117, OJ L 435 of 6.12.2021, p 262.
+[^92]: SR 910.13
+[^93]: SR 910.13
+[^94]: SR 916.307
+[^95]: SR 916.307.1
+[^96]: The list of notified active ingredients can be obtained for a fee from the Anmeldestelle für Chemikalien, 3003 Bern, or downloaded free of charge from the Internet address www.cheminfo.ch.
+[^97]: Council Regulation (EC) No 834/2007 of 28 June 2007 on organic production and labelling of organic products and repealing Regulation (EEC) No 2092/91, OJ. L 189 of 20.7.2007, p. 1; last amended by Council Regulation (EC) No 967/2008 of 29 Sept. 2008, OJ. L 264 of 3.10.2008, p. 1.
