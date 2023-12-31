@@ -3,18 +3,17 @@ jurisdiction: "TI"
 number: "704.110"
 title: "Regolamento della legge cantonale sulla geoinformazione"
 lang: "it"
-version: "2021-10-15"
-source: "https://www.lexfind.ch/tolv/209623/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233604/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23325"
 format: "pdf"
 ---
 
 704.110
-
 Regolamento
 della legge cantonale sulla geoinformazione
 (RLCGI)
-(dell’11 dicembre 2013)
+dell’11 dicembre 2013 (stato 1° gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge cantonale sulla geoinformazione del 28 gennaio 2013 (LCGI),
@@ -60,8 +59,9 @@ g) promuove la formazione.
 Centro di competenza per la geoinformazione
 Art. 5
 L’Ufficio della geomatica, tramite il centro di competenza per la geoinformazione (in
-seguito: CCgeo),
+seguito: CCgeo):
 a) è responsabile dell’infrastruttura cantonale dei geodati (art. 9 cpv. 2);
+
 1
 2
 
@@ -85,7 +85,7 @@ geodati;3
 g) certifica i modelli dei geodati cantonali;
 h) elabora direttive e raccomandazioni in materia di geoinformazione garantendone la
 compatibilità con le norme tecniche di rango superiore e le vigenti norme e direttive
-dell’Amministrazione cantonale in materia di informatica e di protezione, sicurezza, trasparenza
+dell’amministrazione cantonale in materia di informatica e di protezione, sicurezza, trasparenza
 e archiviazione dei dati;
 i)
 raccoglie le esigenze dei servizi competenti in tema di distribuzione;4
@@ -307,8 +307,8 @@ Geoservizi
 Art. 19
 a) servizi di rappresentazione: tutti i geodati di base che presentano il livello di autorizzazione
 all’accesso A;
-b) servizi di telecaricamento: i geodati di base designati in modo corrispondente negli allegato 1
-e 2.
+b) servizi di telecaricamento: i geodati di base designati in modo corrispondente negli allegati 1 e
+2.
 2In funzione di un’interconnessione ottimale, il CCgeo può emanare per questi geoservizi
 prescrizioni in materia di requisiti qualitativi e tecnici. A tale scopo, considera lo stato della tecnica,
 le normative federali e quelle di livello internazionale.
@@ -478,8 +478,8 @@ X
 26CH
 
 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
-Allegato modificato dal R 13.10.2021; in vigore dal 15.10.2021 - BU 2021, 290; precedenti modifiche:
-BU 2014, 476; BU 2019, 14.
+Allegato modificato dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 382; precedenti modifiche: BU
+2014, 476; BU 2019, 14; BU 2021, 290.
 
 24
 25
@@ -1509,8 +1509,7 @@ freatiche e degli
 art. 58
 impianti adibiti
 all’approvvigionamento idrico
-(parte
-falda)
+(parte falda)
 Inventario delle falde RS 814.20
 freatiche e degli
 art. 58
@@ -1595,6 +1594,10 @@ art. 34
 segg.
 RL
 722.300
+RL
+722.100
+art. 2 lett.
+b, art. 5
 
 [UFAM]
 
@@ -1606,11 +1609,6 @@ X
 
 139
 ACH
-
-RL
-722.100
-art. 2 lett.
-b, art. 5
 
 [UFAM]
 
@@ -1911,7 +1909,8 @@ A
 RL
 480.100
 art. 11
-RL RLCN
+RL
+480.110
 art. 12
 RL
 701.100
@@ -1987,17 +1986,8 @@ art. 20
 RL
 921.110
 art. 41
-RL
-701.500
 
 [UFAM]
-
-RL
-701.500
-RL
-921.100
-RL
-921.110
 
 Carte dei pericoli
 
@@ -2070,6 +2060,13 @@ acque
 art. 36a
 RS 814.201
 art. 41a, 41b
+
+RL
+701.500
+RL
+921.100
+RL
+921.110
 
 RL
 742.100
@@ -2171,6 +2168,9 @@ protezione contro gli art. 13
 incidenti rilevanti
 (rilevamenti dei
 Cantoni)
+Infrastrutture
+RS 913.1 art. 59
+agricole
 
 Comune
 
@@ -2226,6 +2226,12 @@ UGRAS
 
 A
 
+[UFAG]
+
+UMSP
+
+A
+
 Abbreviazioni
 Servizi cantonali
 EMma
@@ -2252,13 +2258,15 @@ Ufficio della gestione dei manufatti
 UGRAS Ufficio della gestione dei rischi ambientali e del suolo
 UMLS
 Ufficio della mobilità lenta e del supporto
+UMSP
+Ufficio dei miglioramenti strutturali e della pianificazione
 UNP
 Ufficio della natura e del paesaggio
 UPAAI
 Ufficio della protezione delle acque e dell'approvvigionamento idrico
 UPC
 Ufficio della pianificazione e della conservazione
-UPD-DFE Uffico dei pagamenti diretti
+UPD-DFE Ufficio dei pagamenti diretti
 UPD-DT Ufficio del piano direttore
 UPIP
 Ufficio dei pericoli naturali, degli incendi e dei progetti
@@ -2270,9 +2278,6 @@ URF
 Uffici del registro fondiario
 URSI
 Ufficio dei rifiuti e dei siti inquinati
-US
-Ufficio di sanità
-Servizi federali
 12
 
 Identificatore
@@ -2311,8 +2316,16 @@ X
 
 210CH
 
-704.110
+X
 
+227CH
+
+704.110
+US
+
+Ufficio di sanità
+
+Servizi federali
 ARE
 D+M
 ElCom
@@ -2338,11 +2351,14 @@ Ufficio federale dei trasporti
 Ufficio federale delle strade
 
 Cantone
-Sistema
+Inventario dei beni
+culturali
+
 RL 445.100
-d'informazione dei
 art. 42
-beni culturali
+
+UBC
+
 Decreti di protezione RL 480.100
 art. 14
 RL 480.110
@@ -2388,17 +2404,6 @@ Cantonale
 art. 20
 RL 921.110
 art. 41
-Catasto delle strade RL 725.100
-cantonali
-art. 5a
-
-UBC
-
-Rete dei trasporti
-pubblici
-
-RL. 752.100
-art. 9
 
 UNP
 
@@ -2487,11 +2492,60 @@ A
 
 10TI
 
-UGeo
+Allegato modificato dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 382; precedenti modifiche: BU
+2019, 14; BU 2021, 290.
+
+26
+
+13
+
+Cantone
+
+Identificatore
+
+Servizio competente (RS 510.62 art. 8 cpv. 1)
+[servizio specialistico del Cantone]
+
+Servizio di telecaricamento
+
+Base giuridica
+
+Geodati di
+riferimento
+
+Denominazione
+
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso (art.
+15)
+
+704.110
+
+Comune
+
+Tracciato delle
+strade cantonali
+
+RL 725.100
+art. 5a
+
+Ugeo
+[UTrac]
 
 A
 
 11TI
+
+Rete dei trasporti
+pubblici
+
+RL. 752.100
+art. 9
 
 UTP
 
@@ -2499,13 +2553,6 @@ A
 
 12TI
 
-Allegato modificato dal R 13.10.2021; in vigore dal 15.10.2021 – BU 2021, 290; precedente modfiica:
-BU 2019, 14.
-26
-
-13
-
-Cantone
 Inventario cantonale RL 701.100
 dei paesaggi di
 art. 95
@@ -2590,40 +2637,6 @@ RL 480.110
 nazionale e
 art. 17
 cantonale
-Accordi di gestione RL 480.100
-dei biotopi
-art. 17
-d’importanza locale RL 480.110
-art. 17
-
-14
-
-Identificatore
-
-Servizio competente (RS 510.62 art. 8 cpv. 1)
-[servizio specialistico del Cantone]
-
-Servizio di telecaricamento
-
-Base giuridica
-
-Geodati di
-riferimento
-
-Denominazione
-
-Catasto delle
-restrizioni di diritto
-pubblico della
-proprietà
-Livello di
-autorizzazione
-all’accesso (art.
-15)
-
-704.110
-
-Comune
 
 UNP
 
@@ -2656,6 +2669,8 @@ A
 X
 
 16TI
+
+14
 
 [UNP]
 
@@ -2753,41 +2768,76 @@ X
 
 26TI
 
-A
-
-X
-
-27TI
-
 UNP
+
+Accordi di gestione
+dei biotopi
+d’importanza locale
+
+RL 480.100
+art. 17
+RL 480.110
+art. 17
+Piani di utilizzazione RL 701.100
+art. 44
+cantonali
+RL 701.110
+art. 63
+Piani regolatori
+RL 701.100
+art. 18
+RL 701.110
+art. 25
+Bosco con funzione RL 921.100
+di svago
+art. 20
+RL 921.110
+art. 41
+Accertamento
+RL 921.100
+art. 4
+forestale
+RL 921.110
+art. 4, 5 e 6
+Catasto delle
+RL 833.120
+art. 4
+canalizzazioni
+private
+Aree pianificate dai RL 725.100
+art. 10
+progetti stradali
+cantonali
+RL 725.110
+art. 8 e 9
+Piani cantonali con RL 701.100
+art. 55a
+autorizzazione a
+costruire
+RL 701.110
+art. 79a
+Carte cantonali dei RL 701.500
+art. 4
+pericoli
+RL 701.510
+art. 3, 4 e 5
+Settori di pesca
+RL 923.110
+art. 8
+
+Cantone
+
+Comune
 
 [UNP]
 
 Comuni
 
-Cantone
-Piani di utilizzazione RL 701.100
-RL 701.110
-cantonali
+A
 
-UPL
+X
 
-Piani regolatori
-
-RL 701.100
-RL 701.110
-
-[UPL]
-
-Bosco con funzione
-di svago
-
-RL 921.100
-art. 20
-RL 921.110
-art. 41
-
-UPC
+27TI
 
 X
 
@@ -2805,27 +2855,91 @@ X
 
 28BTI
 
+UPC
+
 A
 
 X
 
 29TI
 
-Comune
+UPC
+
+A
+
+X
+
+30TI
+
+UPL
+
+[UPL]
+
+[UPAA]
 
 Comuni*
 
-* Riservato l’art. 12 del regolamento della legge sullo sviluppo territoriale del 20 dicembre 2011 (RLst; RL 701.110)
+Comuni
+
+B
+
+31TI
+
+UPL
+[DC]
+
+X
+
+A
+
+X
+
+32TI
+
+UPL
+
+X
+
+A
+
+X
+
+33TI
+
+UCA
+UPIP
+
+A
+
+X
+
+34TI
+
+UCP
+
+A
+
+X
+
+35TI
+
+* Riservato l’articolo 12 del regolamento della legge sullo sviluppo territoriale del 20 dicembre 2011 (RLst; RL 701.110)
 
 Abbreviazioni
 Servizi cantonali
+DC
 UBC
+UCA
+UCP
 UGeo
 UNP
+UPAAI
 UPC
 UPIP
 UPL
+USIP
 UTP
+UTrac
 
 Identificatore
 
@@ -2852,12 +2966,18 @@ all’accesso (art.
 
 704.110
 
+Divisione delle costruzioni
 Ufficio dei beni culturali
+Ufficio dei corsi d’acqua
+Ufficio della caccia e della pesca
 Ufficio della geomatica
 Ufficio della natura e del paesaggio
+Ufficio della protezione delle acque e dell’approvvigionamento idrico
 Ufficio della pianificazione e della conservazione
 Ufficio dei pericoli naturali, degli incendi e dei progetti
 Ufficio della pianificazione locale
+Ufficio della segnaletica e degli impianti pubblicitari
 Ufficio dei trasporti pubblici
+Ufficio del tracciato
 
 15
