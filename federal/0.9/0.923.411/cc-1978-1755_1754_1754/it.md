@@ -5,28 +5,28 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1755_1754_1754"
 title: "Accordo del 2 novembre 1977 tra la Confederazione Svizzera e il Paese del Baden-Württemberg sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre (Ordinamento della pesca nel Lago Inferiore) (con All. e Protocollo)"
 short: "OPLi"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1755_1754_1754/20180101/it/xml/fedlex-data-admin-ch-eli-cc-1978-1755_1754_1754-20180101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1755_1754_1754/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1978-1755_1754_1754-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
 0.923.411
 
-[^1]ru Traduzione
+<sup></sup>RU **1978** 1754
 
-Accordo<br>tra la Confederazione svizzera e il Paese del Baden-Württemberg<br>sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre
+Traduzione
+
+Accordo<br>tra la Confederazione svizzera e il Paese del Baden-Württemberg sulla pesca nel Lago Inferiore di Costanza e nel Reno lacustre
 
 (Ordinamento della pesca nel Lago Inferiore)
 
-Concluso il 2 novembre 1977
+Concluso il 2 novembre 1977<br>Entrato in vigore il 1° gennaio 1979
 
-Entrato in vigore il 1° gennaio 1979
-
-(Stato 1° gennaio 2018)
+(Stato 1° gennaio 2024)
 
 La Confederazione Svizzera<br>e<br>il Paese del Baden-Württemberg,
 
-desiderosi di adeguare i regolamenti della pesca nel Lago Inferiore alle condizioni modificate e di sostituire all’uopo la Convenzione del 3 luglio 1897[^2] concernente l’emanazione di un nuovo ordinamento della pesca nel Lago Inferiore e nel Reno,
+desiderosi di adeguare i regolamenti della pesca nel Lago Inferiore alle condizioni modificate e di sostituire all’uopo la Convenzione del 3 luglio 1897[^1] concernente l’emanazione di un nuovo ordinamento della pesca nel Lago Inferiore e nel Reno,
 
 hanno convenuto:
 
@@ -68,11 +68,11 @@ Sezione 3: Esercizio della pesca
 
 § 15 Pesca con le reti
 
-§ 15*a*[^3] Pesca con le reti: reti basse
+§ 15*a*[^2] Pesca con le reti: reti basse
 
-§ 15*b*[^4] Pesca con le reti: reti alte
+§ 15*b*[^3] Pesca con le reti: reti alte
 
-§ 15*c*[^5] Posa e ritiro delle reti
+§ 15*c*[^4] Posa e ritiro delle reti
 
 § 16 Pesca con i bertovelli
 
@@ -94,17 +94,17 @@ Sezione 4: Protezione del patrimonio ittico, economia ittica, sorveglianza della
 
 § 24 Attrezzi e metodi di cattura vietati
 
-§ 25[^6] Periodi protettivi, lunghezze minime e altre restrizioni
+§ 25[^5] Periodi protettivi, lunghezze minime e altre restrizioni
 
 § 26 Economia ittica
 
-§ 27[^7] Cattura di riproduttori e di microfauna predata dai pesci e catture speciali
+§ 27[^6] Cattura di riproduttori e di microfauna predata dai pesci e catture speciali
 
 § 28 Tassa di pesca
 
 § 29 Sorveglianza della pesca
 
-§ 30[^8] Controllo e contrassegno degli attrezzi di cattura
+§ 30[^7] Controllo e contrassegno degli attrezzi di cattura
 
 § 31 Porto di attrezzi e di altri mezzi di cattura
 
@@ -163,7 +163,7 @@ Sezione 7: Disposizioni transitorie e finali
 <sup>(2)</sup> La tessera di pescatore non occorre per
 
 - 1. chi, in presenza del titolare di una tessera, lo aiuta nella pesca;
-- 2.[^9] chi esercita la pesca con la lenza munita di gavitello fisso (galleggiante) e di amo semplice dalla riva svizzera.
+- 2.[^8] chi esercita la pesca con la lenza munita di gavitello fisso (galleggiante) e di amo semplice dalla riva svizzera.
 
 ###### § 4 Diritto nell’ambito dei diritti di pesca privati
 
@@ -209,7 +209,7 @@ la presentazione delle tessere di pescatore e dei formulari per le domande viene
 Al titolare di un diritto di pesca privato, non abitante in uno dei Comuni elencati al capoverso 2, viene rilasciata dietro domanda:
 
 - 1. La tessera annuale di pescatore sportivo (§ 10) per l’ambito del suo diritto di pesca;
-- 2. la tessera A di pescatore professionista (§ 8) per l’ambito del suo diritto di pesca, in quanto possa pescare con reti, bertovelli e lenze da fondo in base al suo titolo di diritto privato, anche se non riempie tutte le condizioni poste al § 8 capoverso 1. Il primo periodo del n. 2 si applica per analogia anche al titolare di un diritto di pesca privato che abita uno dei comuni menzionati nel capoverso 2 e che non adempie le condizioni previste dal § 8 cpv. 1.[^10]
+- 2. la tessera A di pescatore professionista (§ 8) per l’ambito del suo diritto di pesca, in quanto possa pescare con reti, bertovelli e lenze da fondo in base al suo titolo di diritto privato, anche se non riempie tutte le condizioni poste al § 8 capoverso 1. Il primo periodo del n. 2 si applica per analogia anche al titolare di un diritto di pesca privato che abita uno dei comuni menzionati nel capoverso 2 e che non adempie le condizioni previste dal § 8 cpv. 1.[^9]
 
 <sup>(4)</sup> Durante la pesca, il pescatore deve sempre avere seco la tessera e, se richiesto, esibirla agli organi di sorveglianza.
 
@@ -240,22 +240,22 @@ Al titolare di un diritto di pesca privato, non abitante in uno dei Comuni elenc
 <sup>(1)</sup> La tessera di pescatore professionista per l’esercizio indipendente della pesca (tessera A di pescatore professionista) viene rilasciata a chi
 
 - 1. lasci intendere che vuole esercitare la pesca a titolo di professione, nella misura in cui la pesca professionale viene abitualmente esercitata nel Lago Inferiore;
-- 2.[^11] abbia superato un esame finale dopo un apprendistato di almeno due anni nel settore della pesca.
-- 3.[^12] non disponga di una patente di pescatore professionista che autorizza la pesca in un altro lago o corso d’acqua.
-- 4.[^13] provi di possedere un’esperienza di almeno un anno nel campo della pesca fluviale o lacustre.
+- 2.[^10] abbia superato un esame finale dopo un apprendistato di almeno due anni nel settore della pesca.
+- 3.[^11] non disponga di una patente di pescatore professionista che autorizza la pesca in un altro lago o corso d’acqua.
+- 4.[^12] provi di possedere un’esperienza di almeno un anno nel campo della pesca fluviale o lacustre.
 
 <sup>(2)</sup> La tessera di pescatore professionista per l’esercizio non indipendente della pesca (tessera B di pescatore professionista) viene rilasciata a chi
 
-- 1.[^14] riempia le condizioni ai sensi del capoverso 1 n. 2 e 3 e
+- 1.[^13] riempia le condizioni ai sensi del capoverso 1 n. 2 e 3 e
 - 2. lavori in un’azienda, il proprietario della quale è titolare di una tessera A di pescatore professionista.
 
 <sup>(3)</sup> La tessera di pescatore professionista viene rilasciata al massimo per tre anni civili consecutivi. Il rilascio della prima tessera richiede il parere della commissione della pesca (§ 33.)
 
 <sup>(4)</sup> Per la formazione professionale secondo il capoverso 1 n. 2, gli Stati contraenti possono prendere disposizioni complementari o deroganti, aventi pari valore.
 
-<sup>(5)</sup> I plenipotenziari possono convenire, per una durata di cinque anni al massimo, disciplinamenti che prevedono il rilascio di un numero limitato di tessere di pescatore professionista, se un provvedimento siffatto si rivela necessario per garantire una gestione piscicola appropriata, in particolare per il mantenimento del patrimonio ittico. [^15]
+<sup>(5)</sup> I plenipotenziari possono convenire, per una durata di cinque anni al massimo, disciplinamenti che prevedono il rilascio di un numero limitato di tessere di pescatore professionista, se un provvedimento siffatto si rivela necessario per garantire una gestione piscicola appropriata, in particolare per il mantenimento del patrimonio ittico. [^14]
 
-<sup>(6)</sup> Nel caso di un disciplinamento giusta il capoverso 5, occorre tenere in considerazione della presente disposizione: in base alla limitazione, la tessera di pescatore professionista non può essere rifiutata ai pescatori professionisti ai quali la tessera era stata rilasciata prima dell’entrata in vigore del disciplinamento; per pescatori professionisti che pescano anche nel Lago superiore di Costanza può essere adottato un disciplinamento derogatorio. [^16]
+<sup>(6)</sup> Nel caso di un disciplinamento giusta il capoverso 5, occorre tenere in considerazione della presente disposizione: in base alla limitazione, la tessera di pescatore professionista non può essere rifiutata ai pescatori professionisti ai quali la tessera era stata rilasciata prima dell’entrata in vigore del disciplinamento; per pescatori professionisti che pescano anche nel Lago superiore di Costanza può essere adottato un disciplinamento derogatorio. [^15]
 
 I pescatori professionisti che adempiono le condizioni per il rilascio della tessera di pescatore professionista, ma che non l’ottengono in virtù dei provvedimenti relativi alla limitazione del numero di tessere rilasciate, sono iscritti in una lista d’attesa secondo l’ordine della loro prima candidatura. Quando il numero delle tessere in circolazione è di nuovo inferiore al massimo fissato, vengono rilasciate nuove tessere secondo l’ordine stabilito mediante la lista d’attesa. Se una tessera di pescatore professionista diventa libera nel quadro della consegna di un’azienda piscicola a un parente o affine in linea diretta discendente o in linea collaterale fino al terzo grado, il successore dell’azienda riceve una tessera indipendentemente dalla lista d’attesa.
 
@@ -272,7 +272,7 @@ I pescatori professionisti che adempiono le condizioni per il rilascio della tes
 
 ###### § 10 Tessera annuale di pescatore sportivo
 
-<sup>(1)</sup> La tessera annuale di pescatore sportivo viene rilasciata a chi intenda pescare con attrezzi giusta il § 14 cpv. 2 primo periodo e non professionalmente.[^17]
+<sup>(1)</sup> La tessera annuale di pescatore sportivo viene rilasciata a chi intenda pescare con attrezzi giusta il § 14 cpv. 2 primo periodo e non professionalmente.[^16]
 
 <sup>(2)</sup> La tessera annuale di pescatore sportivo viene ogniqualvolta rilasciata per la durata di un anno civile.
 
@@ -280,11 +280,11 @@ I pescatori professionisti che adempiono le condizioni per il rilascio della tes
 
 ###### § 11 Tessera mensile di pescatore sportivo
 
-<sup>(1)</sup> La tessera mensile di pescatore sportivo viene rilasciata a chi intenda pescare con attrezzi giusta il § 14 cpv. 2 primo periodo e non professionalmente, anche se non abita in uno dei Comuni elencati al § 6 cpv. 2.[^18]
+<sup>(1)</sup> La tessera mensile di pescatore sportivo viene rilasciata a chi intenda pescare con attrezzi giusta il § 14 cpv. 2 primo periodo e non professionalmente, anche se non abita in uno dei Comuni elencati al § 6 cpv. 2.[^17]
 
-<sup>(2)</sup> La tessera mensile di pescatore sportivo viene rilasciata di volta in volta per la durata di un mese a decorrere dalla data del rilascio…[^19] Nel corso di un anno civile, la medesima persona può beneficiare al massimo di tre tessere mensili di pescatore sportivo. La prefettura di Costanza può, d’intesa con i plenipotenziari, limitare di volta in volta per la durata di un anno civile, a due o a uno il numero massimo delle tessere mensili ai sensi della frase 2, se ciò è richiesto da motivi di conservazione del patrimonio ittico o della pesca professionale.
+<sup>(2)</sup> La tessera mensile di pescatore sportivo viene rilasciata di volta in volta per la durata di un mese a decorrere dalla data del rilascio…[^18] Nel corso di un anno civile, la medesima persona può beneficiare al massimo di tre tessere mensili di pescatore sportivo. La prefettura di Costanza può, d’intesa con i plenipotenziari, limitare di volta in volta per la durata di un anno civile, a due o a uno il numero massimo delle tessere mensili ai sensi della frase 2, se ciò è richiesto da motivi di conservazione del patrimonio ittico o della pesca professionale.
 
-<sup>(3)</sup> …[^20]
+<sup>(3)</sup> …[^19]
 
 ###### § 12 Competenze per il rilascio e il ritiro della tessera di pescatore
 
@@ -305,13 +305,13 @@ I diritti di pesca privati nel campo d’applicazione del presente contratto son
 
 ###### § 14 Principio
 
-<sup>(1)</sup> I titolari della tessera di pescatore professionista e della tessera di pescatore ausiliario (pescatore professionista) possono esercitare la pesca soltanto con le reti, i bertovelli e le lenze da fondo, elencati nelle disposizioni in appresso, nonché con tutti gli attrezzi permessi ai pescatori sportivi. Sono tenuti a partecipare alla cattura di riproduttori nonché ai provvedimenti speciali intesi a conservare i popolamenti.[^21]
+<sup>(1)</sup> I titolari della tessera di pescatore professionista e della tessera di pescatore ausiliario (pescatore professionista) possono esercitare la pesca soltanto con le reti, i bertovelli e le lenze da fondo, elencati nelle disposizioni in appresso, nonché con tutti gli attrezzi permessi ai pescatori sportivi. Sono tenuti a partecipare alla cattura di riproduttori nonché ai provvedimenti speciali intesi a conservare i popolamenti.[^20]
 
 <sup>(2)</sup> I titolari della tessera annuale o mensile di pescatore sportivo (pescatore sportivo) possono esercitare la pesca soltanto con la lenza, il vangaiolo, nonché con la rete e la bottiglia per i pesci da esca. Non è permesso pescare dalle imbarcazioni a motore in movimento.
 
-<sup>(3)</sup> Ai pescatori professionisti e a quelli sportivi può essere richiesto di annunciare le catture effettuate.[^22]
+<sup>(3)</sup> Ai pescatori professionisti e a quelli sportivi può essere richiesto di annunciare le catture effettuate.[^21]
 
-###### § 15[^23] Pesca con le reti
+###### § 15[^22] Pesca con le reti
 
 <sup>(1)</sup>
 
@@ -322,19 +322,19 @@ Possono essere usati per la pesca con le reti:
 
 Le reti basse possono essere utilizzate soltanto come reti da fondo, le reti alte soltanto come reti da fondo o reti flottanti ancorate.
 
-Per il calcolo dell’altezza delle reti vale la tabella di calcolo dell’altezza delle reti in rapporto al numero delle maglie che costituisce l’allegato 2 del presente accordo.[^24]
+Per il calcolo dell’altezza delle reti vale la tabella di calcolo dell’altezza delle reti in rapporto al numero delle maglie che costituisce l’allegato 2 del presente accordo.[^23]
 
 <sup>(2)</sup> Nel posare le reti bisogna mantenere una distanza dalle altre reti: se si tratta di reti basse, 50 m, di reti alte 100 m e di reti flottanti, 200 m. Le reti che vengono posate in modo che partano dalla stessa riva per ritornarvi («Ufer – zu Ufer-Sätze») possono essere fissate una all’altra, senza spazio.
 
 <sup>(3)</sup> Le formazioni litoranee, ai sensi delle disposizioni menzionate qui appresso, sono la zona che va dalla riva fino al declivio. Laddove il declivio non è pronunciato si considera la zona in cui l’acqua può raggiungere sino a 5 m di profondità.
 
-###### § 15a[^25] Pesca con le reti: reti basse
+###### § 15a[^24] Pesca con le reti: reti basse
 
 <sup>(1)</sup>
 
 Per le reti basse si applicano le seguenti misure:
 
-- 1. Magliatura: 32 a 34 mm[^26] (reti per catturare il pesce persico), 38 a 39 mm, almeno 50 mm;
+- 1. Magliatura: 32 a 34 mm[^25] (reti per catturare il pesce persico), 38 a 39 mm, almeno 50 mm;
 - 2. Lunghezza della rete: 100 m al massimo;
 - 3. Altezza della rete: 2 m al massimo;
 - 4. Diametro del filo: almeno 0,12 mm.
@@ -343,7 +343,7 @@ Per le reti basse si applicano le seguenti misure:
 
 In un’azienda piscicola possono essere utilizzate simultaneamente:
 
-- 1. al massimo sei reti basse con una magliatura di 32 fino a 34 mm;
+- 1.[^26] dal 18 dicembre al 25 aprile al massimo sei reti basse con una magliatura di 32 fino a 34 mm e dal 15 maggio al 31 ottobre al massimo otto reti basse con una magliatura di 32 fino a 34 mm; e
 - 2. al massimo sei reti basse con una magliatura minima di 50 mm;
 - 3. un tramaglio basso con una magliatura minima della rete interna di 32 mm.[^27]
 
@@ -425,22 +425,22 @@ Le reti devono formare un angolo retto con il declivio quando sono tese la notte
 
 <sup>(4)</sup> Pescando con la lenza da lancio, bisogna mantenere una distanza di almeno 50 m dalle reti o dai pali di un «reis».
 
-###### § 19 Cattura dei pesci da esca
+###### § 19[^44] Cattura dei pesci da esca
 
-<sup>(1)</sup> La cattura dei bianchetti come pesci da esca per il proprio fabbisogno è permessa
+<sup>(1)</sup>
 
-- 1. ai pescatori professionisti, con reti da posta lunghe fino a 15 m, alte fino a 1,5 m e presentanti una magliatura inferiore a 34 mm;
-- 2.[^44] ai pescatori sportivi, con reti da posta controllate in permanenza, lunghe fino a 10 m, alte fino a 1 m e presentanti una magliatura di 14 mm al massimo.
+Secondo le prescrizioni del § 24 capoverso 1 secondo periodo e del § 25 capoverso 8, la cattura dei bianchetti come pesci da esca per il proprio fabbisogno è permessa:
 
-Invece delle reti da posta si può utilizzare un vangaiolo con una larghezza laterale fino a 1 m.
+- 1. tutto l’anno, ai pescatori professionisti e ai pescatori sportivi, utilizzando un vangaiolo con una larghezza laterale fino a 1 m;
+- 2. tutto l’anno, ai pescatori professionisti e ai pescatori sportivi, utilizzando bottiglie per i pesci da esca, munite del nome di chi le ha posate;
+- 3. dal 1° novembre al 31 marzo, ai pescatori professionisti, utilizzando reti per i pesci da esca lunghe fino a 15 m, alte fino a 1,5 m e presentanti una magliatura inferiore a 34 mm; e
+- 4. dal 1° novembre al 31 marzo, ai pescatori sportivi, utilizzando reti per i pesci da esca controllate in permanenza lunghe fino a 10 m, alte fino a 1 m e presentanti una magliatura di 14 mm al massimo.
 
-<sup>(2)</sup> Oltre gli attrezzi menzionati al capoverso 1, è autorizzato l’uso simultaneo di bottiglie per i pesci da esca, munite del nome di chi le ha posate.
-
-<sup>(3)</sup> Il § 16 capoverso 5 è applicabile per analogia.[^45]
+<sup>(2)</sup> Il § 16 capoverso 5 è applicabile per analogia.
 
 ###### § 20 Pesca in comune
 
-<sup>(1)</sup> La priorità della pesca spetta al pescatore professionista che nel periodo autorizzato della pesca si presenta per primo sul posto di cattura e comincia immediatamente a pescare. I pescatori professionisti che si presentano dopo devono osservare le distanze prescritte ai § 15 capoverso 2 e § 16 capoverso 2 secondo periodo a meno che i pescatori professionisti presenti non esercitino la pesca in comune.[^46]
+<sup>(1)</sup> La priorità della pesca spetta al pescatore professionista che nel periodo autorizzato della pesca si presenta per primo sul posto di cattura e comincia immediatamente a pescare. I pescatori professionisti che si presentano dopo devono osservare le distanze prescritte ai § 15 capoverso 2 e § 16 capoverso 2 secondo periodo a meno che i pescatori professionisti presenti non esercitino la pesca in comune.[^45]
 
 <sup>(2)</sup> Se più pescatori professionisti compaiono sul posto nel periodo della cattura dei riproduttori, essi possono esigere che questa venga praticata in comune.
 
@@ -454,11 +454,11 @@ Invece delle reti da posta si può utilizzare un vangaiolo con una larghezza lat
 
 <sup>(4)</sup> Per costruire un nuovo «reis» ci vuole il permesso dell’autorità designata al capoverso 3. Una volta ottenuto il permesso, il numero dei «reiser» esistenti non può essere aumentato in nessuno degli Stati contraenti.
 
-<sup>(5)</sup> Il «reis», o parte di esso, può essere trasmesso mediante negozio giuridico solo indiviso. La pesca nell’ambito della superficie debitamente marcata da pali di cinla è permessa soltanto al proprietario del «reis» o alle persone cui il proprietario ha rilasciato un’autorizzazione scritta.[^47]
+<sup>(5)</sup> Il «reis», o parte di esso, può essere trasmesso mediante negozio giuridico solo indiviso. La pesca nell’ambito della superficie debitamente marcata da pali di cinla è permessa soltanto al proprietario del «reis» o alle persone cui il proprietario ha rilasciato un’autorizzazione scritta.[^46]
 
 <sup>(6)</sup> Se il «reis» appartiene a più proprietari, l’autorizzazione scritta può essere rilasciata unicamente da un rappresentante comunitario. I proprietari devono comunicare alle autorità competenti ai sensi del capoverso 3 il nome e l’indirizzo del rappresentante che verranno riportati sull’elenco.
 
-###### § 22[^48] Indicazione dei termini è periodi
+###### § 22[^47] Indicazione dei termini è periodi
 
 <sup>(1)</sup> Ai sensi del presente ordinamento sulla pesca l’ora del calare e del sorgere del sole viene stabilito dalla tabella seguente:
 
@@ -480,23 +480,23 @@ Invece delle reti da posta si può utilizzare un vangaiolo con una larghezza lat
 | Novembre | ore 18.00 | ore 7.00 |
 | Dicembre | ore 17.00 | ore 7.30 |
 
-Per notte s’intende il periodo tra il calare e il sorgere del sole.[^49]
+Per notte s’intende il periodo tra il calare e il sorgere del sole.[^48]
 
 <sup>(2)</sup> Se la pesca dev’essere terminata per una certa ora, bisogna che i preparativi si svolgano in modo da poter sospendere il lavoro per l’ora in questione.
 
 ###### § 23 Giorni festivi per l’esercizio della pesca
 
-<sup>(1)</sup> Come giorni festivi per l’esercizio della pesca contano, a parte le domeniche, il Capodanno, il Venerdì Santo, il Lunedì di Pasqua,[^50] l’Ascensione, il Lunedì di Pentecoste, il Corpus Domini, gli Ognissanti, nonché i due Giorni di Natale.
+<sup>(1)</sup> Come giorni festivi per l’esercizio della pesca contano, a parte le domeniche, il Capodanno, il Venerdì Santo, il Lunedì di Pasqua,[^49] l’Ascensione, il Lunedì di Pentecoste, il Corpus Domini, gli Ognissanti, nonché i due Giorni di Natale.
 
-<sup>(2)</sup> Nei giorni festivi, eccettuati quelli che cadono nel periodo della cattura dei coregoni riproduttori, è vietato posare o ritirare le reti, i bertovelli e le reti da fondo, tranne le reti per la cattura dei pesci da esca, a meno che si vogliano prevenire danni agli attrezzi da pesca. È fatto salvo il paragrafo 16 capoverso 2 quarto periodo. Il giorno dell’Ascensione e il giorno del Corpus Domini è autorizzata la posa dell’«Ueberabendsatz». Dal 1° novembre al 20 aprile, la pesca sportiva può essere praticata soltanto dalla riva.[^51]
+<sup>(2)</sup> Nei giorni festivi, eccettuati quelli che cadono nel periodo della cattura dei coregoni riproduttori, è vietato posare o ritirare le reti, i bertovelli e le reti da fondo, tranne le reti per la cattura dei pesci da esca, a meno che si vogliano prevenire danni agli attrezzi da pesca. È fatto salvo il paragrafo 16 capoverso 2 quarto periodo. Il giorno dell’Ascensione e il giorno del Corpus Domini è autorizzata la posa dell’«Ueberabendsatz». Dal 1° novembre al 20 aprile, la pesca sportiva può essere praticata soltanto dalla riva.[^50]
 
-<sup>(3)</sup> Il giorno dell’Epifania (6 gennaio), il 1° maggio, il 1° agosto, il 3 ottobre e il mercoledì che precede l’ultima domenica dell’anno liturgico (Digiuno) è vietato posare le reti per cacciare i pesci (Treibsatz).[^52]
+<sup>(3)</sup> Il giorno dell’Epifania (6 gennaio), il 1° maggio, il 1° agosto, il 3 ottobre e il mercoledì che precede l’ultima domenica dell’anno liturgico (Digiuno) è vietato posare le reti per cacciare i pesci (Treibsatz).[^51]
 
 # Sezione 4 Protezione del patrimonio ittico, economia ittica, sorveglianza della pesca
 
 ###### § 24 Attrezzi e metodi di cattura vietati
 
-<sup>(1)</sup> Per la cattura dei pesci è vietato utilizzare sostanze esplosive, narcotiche e velenose, lacci, bertovelli di fili metallici, armi da tiro, arpioni ed altri attrezzi lesivi (ad eccezione degli ami delle lenze), come pure forare il ghiaccio. I pesci da esca vivi vanno infilzati soltanto alla bocca.
+<sup>(1)</sup> Per la cattura dei pesci è vietato utilizzare sostanze esplosive, narcotiche e velenose, lacci, bertovelli di fili metallici, armi da tiro, arpioni ed altri attrezzi lesivi (ad eccezione degli ami delle lenze), come pure forare il ghiaccio. È vietato l’utilizzo di pesci da esca vivi.[^52]
 
 <sup>(2)</sup> L’uso della corrente elettrica a scopi di cattura richiede un permesso dell’autorità competente dello Stato contraente interessato.
 
@@ -509,12 +509,12 @@ Per notte s’intende il periodo tra il calare e il sorgere del sole.[^49]
 | Anguilla | nessuno | 50 cm |
 | Temolo | 1° febbraio–30 aprile | 30 cm |
 | Pesce persico | 25 aprile–15 maggio | – |
-| Coregone (compreso il «Gangfisch») | 15 ottobre–18 dicembre | 30 cm |
+| Coregone (compreso il «Gangfisch») | 15 ottobre–18 dicembre | – [^54] |
 | Trote | 1° ottobre–31 dicembre | 35 cm |
 | Luccio | 1°–30 aprile | 40 cm |
 | Luccioperca | nessuno | 35 cm |
 | Gambero fluviale | 1° ottobre–31 luglio | 12 cm |
-| Astaco | tutto l’anno | – . [^54] |
+| Astaco | tutto l’anno | – . [^55] |
 
 <sup>(2)</sup> I periodi protettivi iniziano e finiscono sempre alle ore 12.00 dei giorni indicati. La misura minima è data dall’estremità della testa a quella della pinna caudale normalmente spiegata.
 
@@ -522,11 +522,24 @@ Per notte s’intende il periodo tra il calare e il sorgere del sole.[^49]
 
 <sup>(4)</sup> Le misure minime devono essere incise durevolmente in ogni imbarcazione da pesca o constatate per il tramite di altri mezzi ausiliari.
 
-<sup>(5)</sup> Il numero dei pesci catturati è limitato per un pescatore sportivo a 10 coregoni e a 50 pesci persici al giorno. Nel battello non devono trovarsi più di 10 coregoni e 50 pesci persici per ogni pescatore sportivo.[^55] I pesci persici pescati con la canna devono essere trascinati a riva.[^56] [^57]
+<sup>(5)</sup> Si applicano le seguenti restrizioni alla cattura dei pesci:
 
-<sup>(6)</sup> La pesca del temolo è vietata nel tratto di Reno lacustre e di Lago Inferiore compreso tra il vecchio ponte sul Reno di Costanza e la linea Ermatingen-Stad – Bruckgraben (Reichenau) come pure nel Reno lacustre a sud-ovest della linea compresa tra il porto di Hemmenhofen e il porto di Steckborn fino al confine nazionale sul Reno tra Öhningen-Stiegen e Stein am Rhein.[^58]
+|  | Al giorno | Al mese | All’anno |
+|---|---|---|---|
+| Tessera mensile | 10 coregoni | 50 coregoni |  |
+| di pescatore | 5 lucci | 15 lucci |  |
+| sportivo | 50 pesci persici |  |  |
+| Tessera annuale | 10 coregoni |  | 200 coregoni |
+| di pescatore sportivo | 5 lucci |  | 70 lucci |
+|  | 50 pesci persici |  |  |
 
-<sup>(7)</sup> Dal 1° aprile al 30 giugno è vietata la cattura con la canna di coregoni nel comprensorio delimitato a est dal limite del territorio della pesca generale secondo il paragrafo 5 capoverso 1 numero 1 e a ovest dalla linea di collegamento tra la sala pompe sull’isola di Reichenau a ovest del Fehrenhorn (edificio con tavola di divieto di ancoraggio) e la sala pompe di Ermatingen situata nella baia di Ermatingen.[^59]
+Per ogni pescatore sportivo presente sul battello non devono trovarsi più di dieci coregoni, cinque lucci e 50 pesci persici. I coregoni e i pesci persici pescati con la canna devono essere trascinati a riva.[^56]
+
+<sup>(6)</sup> La pesca del temolo è vietata nel tratto di Reno lacustre e di Lago Inferiore compreso tra il vecchio ponte sul Reno di Costanza e la linea Ermatingen-Stad – Bruckgraben (Reichenau) come pure nel Reno lacustre a sud-ovest della linea compresa tra il porto di Hemmenhofen e il porto di Steckborn fino al confine nazionale sul Reno tra Öhningen-Stiegen e Stein am Rhein.[^57]
+
+<sup>(7)</sup> Dal 1° aprile al 30 giugno è vietata la cattura con la canna di coregoni nel comprensorio delimitato a est dal limite del territorio della pesca generale secondo il paragrafo 5 capoverso 1 numero 1 e a ovest dalla linea di collegamento tra la sala pompe sull’isola di Reichenau a ovest del Fehrenhorn (edificio con tavola di divieto di ancoraggio) e la sala pompe di Ermatingen situata nella baia di Ermatingen.[^58]
+
+<sup>(8)</sup> Fatto salvo il § 26 capoverso 5, possono essere usati come pesci da esca soltanto gardon, scardole, abramidi comuni, leucischi, alburni e cavedani.[^59]
 
 ###### § 26 Economia ittica
 
@@ -708,7 +721,7 @@ Gli Stati contraenti s’impegnano ad emanare prescrizioni, secondo le quali sia
 
 ###### § 39 Assistenza amministrativa
 
-Le autorità competenti, degli Stati contraenti si accordano mutua assistenza nell’esecuzione del presente accordo. Applicano il loro diritto e possono comunicare direttamente tra di loro. Esse si tengono vicendevolmente al corrente delle decisioni e disposizioni prese per le infrazioni al presente accordo
+Le autorità competenti, degli Stati contraenti si accordano mutua assistenza nell’esecuzione del presente accordo. Applicano il loro diritto e possono comunicare direttamente tra di loro. Esse si tengono vicendevolmente al corrente delle decisioni e disposizioni prese per le infrazioni al presente accordo.
 
 ###### § 40[^80] Notificazione delle catture e delle immissioni di pesci
 
@@ -796,32 +809,32 @@ Fatto a Reichenau, il 2 novembre 1977, in due originali in lingua tedesca.
 | Per la<br>Confederazione svizzera: Diez Böckli | Per il Paese del Baden‑Württemberg Weiser |
 |---|---|
 
-[^1]: RU 1978 1754
-[^2]: [CS 14 219]
+[^1]: [CS 14 219]
+[^2]: Introdotto dal n. 1 dell’acc. del 19 novembre 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^3]: Introdotto dal n. 1 dell’acc. del 19 novembre 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^4]: Introdotto dal n. 1 dell’acc. del 19 novembre 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^5]: Introdotto dal n. 1 dell’acc. del 19 novembre 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^5]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^6]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^7]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^8]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^9]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^10]: Secondo per. introdotto dal n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718)
-[^11]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^9]: Secondo per. introdotto dal n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718)
+[^10]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^11]: Introdotto dal. n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^12]: Introdotto dal. n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^13]: Introdotto dal. n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^14]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^13]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^14]: Introdotto dal. n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^15]: Introdotto dal. n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^16]: Introdotto dal. n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^16]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^17]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^18]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^19]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^20]: Abrogato dal n. I dell’acc. del 19 nov. 1991, con effetto dal 1° luglio 1992 (RU 1992 1718).
-[^21]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^22]: Introdotto dal n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^23]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^24]: Per. introdotto dall’art. 1 n. 1 della Conv. del 24 nov. 1997, in vigore dal 1° gen. 1998 (RU 2000 2352).
-[^25]: Introdotto dal n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^26]: Nuovi numeri giusta l’art. 1 n. 1 della Conv. del 10 set. 2003, in vigore dal 1° gen. 2004 (RU 2007 5215).
+[^19]: Abrogato dal n. I dell’acc. del 19 nov. 1991, con effetto dal 1° luglio 1992 (RU 1992 1718).
+[^20]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^21]: Introdotto dal n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^22]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^23]: Per. introdotto dall’art. 1 n. 1 della Conv. del 24 nov. 1997, in vigore dal 1° gen. 1998 (RU 2000 2352).
+[^24]: Introdotto dal n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^25]: Nuovi numeri giusta l’art. 1 n. 1 della Conv. del 10 set. 2003, in vigore dal 1° gen. 2004 (RU 2007 5215).
+[^26]: Nuovo testo giusta l’art. 1 n. 1 della Conv. del 21 nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 41).
 [^27]: Nuovo testo giusta l’art. 1 n. 1 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
 [^28]: Abrogato dall’art. 1 n. 3 della Conv. del 10 set. 2003, con effetto dal 1° gen. 2004 (RU 2007 5215).
 [^29]: Introdotto dal n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
@@ -839,22 +852,22 @@ Fatto a Reichenau, il 2 novembre 1977, in due originali in lingua tedesca.
 [^41]: Introdotto dall’art. 1 n. 3 dell’acc. del 13 nov. 1986 (RU 1987 487). Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^42]: Nuovi termini giusta l’art. 1 n. 3 della Conv. del 24 nov. 1997, in vigore dal 1° gen. 1998 (RU 2000 2352).
 [^43]: Il tenore della seconda frase giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^44]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^45]: Introdotto dall’art. 1 n. 4 dell’acc. del 13 nov. 1986 (RU 1987 487). Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^46]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^47]: Il tenore del secondo periodo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^48]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^49]: Nuovo testo giusta l’art. 1 n. 4 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
-[^50]: Espressione cancellata dall’art. 1 n. 5 dell’acc. del 13 nov. 1986, con effetto dal 1° feb. 1987 (RU 1987 487).
-[^51]: Nuovo testo giusta l’art. 1 n. 5 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
-[^52]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^44]: Nuovo testo giusta l’art. 1 n. 2 della Conv. del 21 nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 41).
+[^45]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^46]: Il tenore del secondo periodo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^47]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^48]: Nuovo testo giusta l’art. 1 n. 4 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
+[^49]: Espressione cancellata dall’art. 1 n. 5 dell’acc. del 13 nov. 1986, con effetto dal 1° feb. 1987 (RU 1987 487).
+[^50]: Nuovo testo giusta l’art. 1 n. 5 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
+[^51]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^52]: Nuovo testo del per. giusta l’art. 1 n. 3 della Conv. del 21 nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 41).
 [^53]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
-[^54]: Nuovo testo giusta l’art. 1 n. 6 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
-[^55]: Introdotta dall’art. 1 n. 5a della Conv. del 24 nov. 1997, in vigore dal 1° gen. 1998 (RU 2000 2352).
-[^56]: Originario cpv. 2. Nuovo testo giusta l’art. 1 n. 6 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
-[^57]: Introdotto dal n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
+[^54]: Nuovo testo giusta l’art. 1 n. 4 lett. a della Conv. del 21 nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 41).
+[^55]: Nuovo testo giusta l’art. 1 n. 6 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
+[^56]: Introdotto dal n. I dell’acc. del 19 nov. 1991 (RU 1992 1718). Nuovo testo giusta l’art. 1 n. 4 lett. b della Conv. del 21 nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 41).
+[^57]: Introdotto dall’art. 1 n. 6 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
 [^58]: Introdotto dall’art. 1 n. 6 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
-[^59]: Introdotto dall’art. 1 n. 6 della Conv. del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7777).
+[^59]: Introdotto dall’art. 1 n. 4 lett. c della Conv. del 21 nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 41).
 [^60]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^61]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
 [^62]: Nuovo testo giusta il n. I dell’acc. del 19 nov. 1991, in vigore dal 1° luglio 1992 (RU 1992 1718).
