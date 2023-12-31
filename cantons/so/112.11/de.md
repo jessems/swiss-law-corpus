@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.11"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/112.11/versions/4758/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/112.11/versions/5311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15849"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Kantons- und Gemeindebürgerrecht
 
 (Bürgerrechtsgesetz)
 
-Vom 06.06.1993 (Stand 01.01.2018)
+Vom 06.06.1993 (Stand 01.01.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 3 Grundsatz
 
-<sup>1</sup> Erwerb und Verlust des Kantons- und des Gemeindebürgerrechtes von Gesetzes wegen richten sich nach dem eidgenössischen Bürgerrechtsgesetz vom 20. Juni 2014 (BüG)[^3], nach dem Schweizerischen Zivilgesetzbuch[^4] und nach diesem Gesetz.\*
+<sup>1</sup> Erwerb und Verlust des Kantons- und des Gemeindebürgerrechtes von Gesetzes wegen richten sich nach dem Bundesgesetz über das Schweizer Bürgerrecht vom 20. Juni 2014 (BüG)[^3], nach dem Schweizerischen Zivilgesetzbuch[^4] und nach diesem Gesetz.\*
 
 ###### § 4 Findelkind
 
@@ -89,9 +89,9 @@ beschliesst:
 
 ### 3.2.1. Schweizer Bürger und Bürgerinnen
 
-###### § 11 Aufnahmevoraussetzungen a) Wohnsitzerfordernis
+###### § 11 Aufnahmevoraussetzungen a) Niederlassungserfordernis\*
 
-<sup>1</sup> Schweizer Bürger und Bürgerinnen können ein Gesuch um Aufnahme in das Kantonsbürgerrecht stellen, wenn sie zwei Jahre im Kanton Wohnsitz hatten.
+<sup>1</sup> Schweizer Bürger und Bürgerinnen können ein Gesuch um Aufnahme in das Kantonsbürgerrecht stellen, wenn sie zwei Jahre im Kanton Niederlassung hatten.\*
 
 ###### § 12 b) weitere Voraussetzungen
 
@@ -107,20 +107,20 @@ beschliesst:
 
 ### 3.2.2. Ausländische Staatsangehörige
 
-###### § 14 Aufnahmevoraussetzungen a) Wohnsitzerfordernis
+###### § 14 Aufnahmevoraussetzungen a) Niederlassungserfordernis\*
 
-<sup>1</sup> Ausländische Staatsangehörige können ein Gesuch um Aufnahme in das Kantonsbürgerrecht stellen, wenn sie mindestens vier Jahre im Kanton Wohnsitz hatten, wovon zwei Jahre unmittelbar vor der Gesuchstellung.\*
+<sup>1</sup> Ausländische Staatsangehörige können ein Gesuch um Aufnahme in das Kantonsbürgerrecht stellen, wenn sie mindestens vier Jahre im Kanton Niederlassung (Hauptwohnsitz) hatten, wovon zwei Jahre unmittelbar vor der Gesuchstellung.\*
 
 <sup>2</sup> Für die Frist von vier Jahren wird die Zeit, während welcher der Bewerber oder die Bewerberin zwischen dem vollendeten 8. und 18. Altersjahr im Kanton gelebt hat, doppelt gerechnet.\*
 
 <sup>3</sup> Ist der Bewerber oder die Bewerberin eine eingetragene Partnerschaft mit einem Schweizer Bürger oder einer Schweizer Bürgerin eingegangen, so muss sie oder er bei der Gesuchstellung nachweisen, dass er oder sie:\*
 
-- a)\* insgesamt während zwei Jahren im Kanton Solothurn Wohnsitz hatte, wovon mindestens ein Jahr vor der Gesuchstellung; und
+- a)\* insgesamt während zwei Jahren im Kanton Solothurn Niederlassung hatte, wovon mindestens ein Jahr vor der Gesuchstellung; und
 - b)\* seit drei Jahren mit dieser Person in eingetragener Partnerschaft lebt.
 
 <sup>3<sup>bis</sup></sup> Die kürzere Frist nach Absatz 3 Buchstabe a gilt auch für den Fall, dass einer der beiden Partner oder eine der beiden Partnerinnen das Schweizer Bürgerrecht nach der Eintragung der Partnerschaft durch eine Wiedereinbürgerung oder durch eine erleichterte Einbürgerung aufgrund der Abstammung von einem schweizerischen Elternteil erwirbt.\*
 
-<sup>4</sup> Der Wohnsitz in der Schweiz gilt bei der Abreise ins Ausland als aufgegeben, wenn der Ausländer oder die Ausländerin sich bei der zuständigen Behörde abmeldet oder während mehr als sechs Monaten tatsächlich im Ausland lebt. Der Aufenthalt im Ausland oder in einem anderen Kanton für höchstens ein Jahr im Auftrag des Arbeitgebers oder zu Aus- oder Weiterbildungszwecken mit der Absicht auf Rückkehr unterbricht den Wohnsitz jedoch nicht.\*
+<sup>4</sup> Die Niederlassung in der Schweiz gilt bei der Abreise ins Ausland als aufgegeben, wenn der Ausländer oder die Ausländerin sich bei der zuständigen Behörde abmeldet oder während mehr als sechs Monaten tatsächlich im Ausland lebt. Der Aufenthalt im Ausland oder in einem anderen Kanton für höchstens ein Jahr im Auftrag des Arbeitgebers oder zu Aus- oder Weiterbildungszwecken mit der Absicht auf Rückkehr unterbricht die Niederlassung jedoch nicht.\*
 
 ###### § 15 b) weitere Voraussetzungen
 
@@ -163,9 +163,9 @@ beschliesst:
 
 ## 3.3. Gemeindebürgerrecht
 
-###### § 18 Wohnsitzerfordernis
+###### § 18 Niederlassungserfordernis\*
 
-<sup>1</sup> Wer zwei Jahre in der Gemeinde Wohnsitz hat, kann ein Gesuch um Einbürgerung stellen, sofern die eidgenössischen und kantonalen Einbürgerungsvoraussetzungen erfüllt sind.
+<sup>1</sup> Wer zwei Jahre in der Gemeinde Niederlassung hat, kann ein Gesuch um Einbürgerung stellen, sofern die eidgenössischen und kantonalen Einbürgerungsvoraussetzungen erfüllt sind.\*
 
 ###### § 19 Aufnahmepflicht
 
@@ -237,7 +237,7 @@ beschliesst:
 <sup>2</sup> Den Stimmberechtigten sind die folgenden Daten bekannt zu geben:
 
 - a) Staatsangehörigkeit;
-- b) Wohnsitzdauer;
+- b)\* Dauer der Niederlassung;
 - c) Angaben, die zur Beurteilung der Einbürgerungsvoraussetzungen, insbesondere der Integration in die schweizerischen Verhältnisse erforderlich sind.
 
 <sup>3</sup> Der Regierungsrat kann die Einzelheiten in der Verordnung regeln.
@@ -337,6 +337,16 @@ GS 92, 776
 | 10.05.2017 | 01.01.2018 | § 15 Abs. 2 | eingefügt | GS 2017, 24 |
 | 10.05.2017 | 01.01.2018 | § 28<sup>quinquies</sup> | eingefügt | GS 2017, 24 |
 | 10.05.2017 | 01.01.2018 | § 34 | eingefügt | GS 2017, 24 |
+| 07.09.2022 | 01.01.2024 | § 3 Abs. 1 | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 11 | Sachüberschrift geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 11 Abs. 1 | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 14 | Sachüberschrift geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 14 Abs. 1 | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 14 Abs. 3, a) | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 14 Abs. 4 | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 18 | Sachüberschrift geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 18 Abs. 1 | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 28<sup>ter</sup> Abs. 2, b) | geändert | GS 2022, 35 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -344,24 +354,33 @@ GS 92, 776
 |---|---|---|---|---|
 | Erlass | 06.06.1993 | 01.01.1994 | Erstfassung | GS 92, 776 |
 | § 3 Abs. 1 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
+| § 3 Abs. 1 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | Titel 3. | 24.09.2006 | 01.01.2006 | geändert | - |
 | § 7 | 28.06.2006 | 01.01.2006 | totalrevidiert | - |
 | § 8 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
 | § 8 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 8 Abs. 1 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
+| § 11 | 07.09.2022 | 01.01.2024 | Sachüberschrift geändert | GS 2022, 35 |
+| § 11 Abs. 1 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
+| § 14 | 07.09.2022 | 01.01.2024 | Sachüberschrift geändert | GS 2022, 35 |
 | § 14 Abs. 1 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
+| § 14 Abs. 1 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 14 Abs. 2 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
 | § 14 Abs. 3 | 28.06.2006 | 01.01.2006 | geändert | - |
 | § 14 Abs. 3 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
 | § 14 Abs. 3, a) | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
+| § 14 Abs. 3, a) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 14 Abs. 3, b) | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
 | § 14 Abs. 3<sup>bis</sup> | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
 | § 14 Abs. 4 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
+| § 14 Abs. 4 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 15 Abs. 1, f) | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
 | § 15 Abs. 1, g) | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
 | § 15 Abs. 1, h) | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
 | § 15 Abs. 2 | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
 | § 15<sup>bis</sup> | 03.09.2008 | 01.01.2009 | totalrevidiert | - |
+| § 18 | 07.09.2022 | 01.01.2024 | Sachüberschrift geändert | GS 2022, 35 |
+| § 18 Abs. 1 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 23 | 24.09.2006 | 01.01.2006 | aufgehoben | - |
 | § 26 | 28.06.2006 | 01.01.2006 | totalrevidiert | - |
 | § 27 | 04.11.2014 | 01.01.2015 | Sachüberschrift geändert | GS 2014, 55 |
@@ -371,6 +390,7 @@ GS 92, 776
 | Titel 6. | 04.11.2009 | 01.03.2010 | eingefügt | - |
 | § 28<sup>bis</sup> | 04.11.2009 | 01.03.2010 | eingefügt | - |
 | § 28<sup>ter</sup> | 04.11.2009 | 01.03.2010 | eingefügt | - |
+| § 28<sup>ter</sup> Abs. 2, b) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 28<sup>quater</sup> | 04.11.2009 | 01.03.2010 | eingefügt | - |
 | § 28<sup>quinquies</sup> | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
 | Titel 7. | 04.11.2009 | 01.03.2010 | geändert | - |
