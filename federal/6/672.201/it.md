@@ -4,16 +4,16 @@ sr: "672.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163"
 title: "Ordinanza del 22 agosto 1967 sul computo d'imposte alla fonte estere"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
 672.201
 
-Ordinanza <br>sul computo di imposte alla fonte estere**<sup>[^1]</sup>**
+Ordinanza <br>sul computo di imposte alla fonte estere<sup>[^1]</sup>
 
-del 22 agosto 1967 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 22 agosto 1967 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -102,7 +102,7 @@ Il computo di imposte alla fonte estere è concesso soltanto se le imposte alla 
 
 <sup>1</sup> Il computo di imposte alla fonte estere ha luogo con un’operazione unica per le imposte federali, cantonali, comunali ed ecclesiastiche ed è versato in un solo ammontare.
 
-<sup>2</sup> L’ammontare delle imposte alla fonte estere computabili corrisponde alla somma delle imposte alla fonte non recuperabili riscosse negli Stati contraenti, conformemente alle convenzioni applicabili, sui redditi maturati nel corso di un anno (anno di scadenza); tuttavia, esso non può eccedere la somma delle imposte svizzere attinenti a questi redditi (ammontare massimo).
+<sup>2</sup> L’ammontare delle imposte alla fonte estere computabili corrisponde alla somma delle imposte alla fonte non recuperabili riscosse negli Stati contraenti, conformemente alle convenzioni applicabili, sui redditi maturati nel corso di un anno (anno di scadenza); tuttavia, esso non può eccedere la somma delle imposte svizzere attinenti a questi redditi (ammontare massimo). Nel calcolo dell’ammontare massimo non si tiene conto di un’imposta integrativa secondo l’ordinanza del 22 dicembre 2023[^21] sull’imposizione minima.[^22]
 
 <sup>3</sup>
 
@@ -110,7 +110,7 @@ Esso è determinato separatamente sulla base dei seguenti redditi:
 
 - a. i dividendi;
 - b. gli interessi;
-- c. i diritti di licenza che sono tassati secondo l’articolo 8*a* o 24*b* LAID[^21];
+- c. i diritti di licenza che sono tassati secondo l’articolo 8*a* o 24*b* LAID[^23];
 - d. i diritti di licenza che non sono tassati secondo l’articolo 8*a*o 24*b* LAID;
 - e. i redditi provenienti da prestazioni di servizi;
 - f. le rendite.
@@ -119,21 +119,21 @@ Esso è determinato separatamente sulla base dei seguenti redditi:
 
 ## 2. Ammontare massimo
 
-### a.[^22] Calcolo per le persone fisiche
+### a.[^24] Calcolo per le persone fisiche
 
-###### Art. 9[^23]
+###### Art. 9[^25]
 
 <sup>1</sup> Per i redditi nella sostanza privata l’ammontare massimo è calcolato in base alle aliquote d’imposta applicate per il calcolo delle imposte sul reddito dovute per l’anno della scadenza. L’ammontare massimo per le imposte federali da una parte e per le imposte cantonali e comunali dall’altra è calcolato separatamente. Non devono essere presi in considerazione i supplementi per le imposte ecclesiastiche.
 
 <sup>2</sup> Per i redditi nella sostanza commerciale l’ammontare massimo è calcolato secondo l’articolo 10; le imposte ecclesiastiche non sono tuttavia prese in considerazione.
 
-<sup>3</sup> Per il calcolo dell’ammontare massimo i Cantoni possono prevedere proprie tariffe. A tal fine devono osservare l’articolo 11 capoverso 1 LAID[^24]. Le tariffe devono essere sottoposte per approvazione al DFF.
+<sup>3</sup> Per il calcolo dell’ammontare massimo i Cantoni possono prevedere proprie tariffe. A tal fine devono osservare l’articolo 11 capoverso 1 LAID[^26]. Le tariffe devono essere sottoposte per approvazione al DFF.
 
 <sup>4</sup> Se l’ammontare massimo è calcolato in base a una tariffa cantonale e il richiedente comprova che il calcolo secondo il capoverso 1 avrebbe condotto a un importo computabile più elevato, deve essergli rimborsata la differenza. La differenza deve essere comprovata e fatta valere per scritto presso l’autorità competente entro 30 giorni a decorrere dalla notifica della decisione sul computo di imposte alla fonte estere o, se la tassazione definitiva è effettuata più tardi, entro 30 giorni a decorrere dalla notifica della tassazione definitiva.
 
 <sup>5</sup> L’ammontare massimo non può eccedere la somma delle imposte svizzere sul reddito dell’anno della scadenza.
 
-### b.[^25] Calcolo per le persone giuridiche
+### b.[^27] Calcolo per le persone giuridiche
 
 ###### Art. 10
 
@@ -141,9 +141,9 @@ Esso è determinato separatamente sulla base dei seguenti redditi:
 
 <sup>2</sup> L’importo parziale dell’imposta sull’utile cui sono assoggettati i redditi provenienti dagli Stati contraenti è determinato ripartendo l’imposta conformemente al rapporto fra i redditi provenienti dagli Stati contraenti, dedotti gli interessi passivi e le spese secondo l’articolo 11, e l’utile netto complessivo che sottostà a questa imposta, relativo all’anno della scadenza. L’importo parziale non può essere maggiore dell’imposta effettivamente dovuta.
 
-<sup>3</sup> Se secondo l’articolo 30 capoverso 2 LAID[^26] l’imposta sull’utile è computata nell’imposta sul capitale, il computo di imposte alla fonte estere non può condurre a un importo dell’imposta cantonale, comunale ed ecclesiastica inferiore all’importo dell’imposta sul capitale prima del computo dell’imposta sull’utile.
+<sup>3</sup> Se secondo l’articolo 30 capoverso 2 LAID[^28] l’imposta sull’utile è computata nell’imposta sul capitale, il computo di imposte alla fonte estere non può condurre a un importo dell’imposta cantonale, comunale ed ecclesiastica inferiore all’importo dell’imposta sul capitale prima del computo dell’imposta sull’utile.
 
-### c.[^27] Considerazione degli interessi passivi, delle altre spese e delle deduzioni con incidenza fiscale
+### c.[^29] Considerazione degli interessi passivi, delle altre spese e delle deduzioni con incidenza fiscale
 
 ###### Art. 11
 
@@ -161,13 +161,13 @@ Per la riduzione si applicano le seguenti regole di ripartizione:
 
 <sup>4</sup> Per i dividendi e gli interessi ricevuti da società di capitali, cooperative e stabilimenti d’impresa secondo l’articolo 2*a* nonché da persone fisiche nella sostanza commerciale, la riduzione per le altre spese è stabilita al 5 per cento dei dividendi e degli interessi allibrati.
 
-<sup>5</sup> Per i diritti di licenza che non sono tassati secondo gli articoli 8*a*e 24*b* LAID[^28] e per i redditi provenienti da prestazioni di servizi, la riduzione per gli interessi passivi e le altre spese è stabilita alla metà dell’ammontare lordo di tali redditi.
+<sup>5</sup> Per i diritti di licenza che non sono tassati secondo gli articoli 8*a*e 24*b* LAID[^30] e per i redditi provenienti da prestazioni di servizi, la riduzione per gli interessi passivi e le altre spese è stabilita alla metà dell’ammontare lordo di tali redditi.
 
 <sup>6</sup> È fatta salva la possibilità di comprovare che le spese effettive secondo i capoversi 4 o 5 sono notevolmente superiori o inferiori.
 
 ## 3. …
 
-###### Art. 12[^29]
+###### Art. 12[^31]
 
 # III. Esercizio del diritto al computo di imposte alla fonte estere
 
@@ -177,15 +177,15 @@ Per la riduzione si applicano le seguenti regole di ripartizione:
 
 <sup>1</sup> Il computo di imposte alla fonte estere è concesso soltanto a istanza.
 
-<sup>2</sup> L’istanza deve essere presentata secondo le prescrizioni dell’autorità fiscale del Cantone in cui l’istante risiedeva alla fine del periodo fiscale in cui i redditi sono maturati.[^30]
+<sup>2</sup> L’istanza deve essere presentata secondo le prescrizioni dell’autorità fiscale del Cantone in cui l’istante risiedeva alla fine del periodo fiscale in cui i redditi sono maturati.[^32]
 
-<sup>2bis</sup> I redditi che sono tassati a un’aliquota ridotta nell’ambito dell’imposta sull’utile o sul reddito devono essere specialmente designati nell’istanza.[^31]
+<sup>2bis</sup> I redditi che sono tassati a un’aliquota ridotta nell’ambito dell’imposta sull’utile o sul reddito devono essere specialmente designati nell’istanza.[^33]
 
-<sup>3</sup> Per redditi del patrimonio aziendale occorre riunire in un’istanza i redditi maturati nello stesso anno commerciale.[^32]
+<sup>3</sup> Per redditi del patrimonio aziendale occorre riunire in un’istanza i redditi maturati nello stesso anno commerciale.[^34]
 
 ## 2. Termini
 
-###### Art. 14[^33]
+###### Art. 14[^35]
 
 <sup>1</sup> L’istanza di computo di imposte alla fonte estere può essere presentata al più presto dopo la scadenza del periodo fiscale in cui i redditi sono maturati.
 
@@ -195,7 +195,7 @@ Per la riduzione si applicano le seguenti regole di ripartizione:
 
 ## 1. Autorità
 
-###### Art. 15[^34]
+###### Art. 15[^36]
 
 L’esecuzione del computo di imposte alla fonte estere spetta ai Cantoni. Essi designano le autorità competenti per ricevere le istanze di computo di imposte alla fonte estere e per decidere in merito.
 
@@ -205,33 +205,33 @@ L’esecuzione del computo di imposte alla fonte estere spetta ai Cantoni. Essi 
 
 ###### Art. 16
 
-Chiunque chiede il computo di imposte alla fonte estere deve indicare coscienziosamente all’autorità fiscale[^35] tutti i fatti che possono essere di qualche momento nell’accertamento del diritto al computo di imposte alla fonte estere. L’articolo 48 della legge federale del 13 ottobre 1965[^36] su l’imposta preventiva (detta qui di seguito «legge su l’imposta preventiva») si applica per analogia.
+Chiunque chiede il computo di imposte alla fonte estere deve indicare coscienziosamente all’autorità fiscale[^37] tutti i fatti che possono essere di qualche momento nell’accertamento del diritto al computo di imposte alla fonte estere. L’articolo 48 della legge federale del 13 ottobre 1965[^38] su l’imposta preventiva (detta qui di seguito «legge su l’imposta preventiva») si applica per analogia.
 
 ### b. Decisione
 
 ###### Art. 17
 
-<sup>1</sup> L’autorità fiscale esamina le istanze che gli sono presentate. Esso dispone a tale scopo dei medesimi poteri che sono attribuiti per esame delle istanze di rimborso dell’imposta federale preventiva (art. 50 cpv. 1 e 3 della legge su l’imposta preventiva[^37]).
+<sup>1</sup> L’autorità fiscale esamina le istanze che gli sono presentate. Esso dispone a tale scopo dei medesimi poteri che sono attribuiti per esame delle istanze di rimborso dell’imposta federale preventiva (art. 50 cpv. 1 e 3 della legge su l’imposta preventiva[^39]).
 
 <sup>2</sup> Se l’istanza è respinta, in tutto o in parte, la decisione deve essere brevemente motivata.
 
-<sup>3</sup> L’importo delle imposte alla fonte estere computabili stabilito dall’autorità fiscale è sottoposto alla riserva di un riesame della pretesa da parte dell’Amministrazione federale delle contribuzioni (art. 20 cpv. 3).[^38]
+<sup>3</sup> L’importo delle imposte alla fonte estere computabili stabilito dall’autorità fiscale è sottoposto alla riserva di un riesame della pretesa da parte dell’Amministrazione federale delle contribuzioni (art. 20 cpv. 3).[^40]
 
 ### c. Reclamo e ricorso
 
 ###### Art. 18
 
-Le decisioni sul computo di imposte alla fonte estere possono essere impugnate con i medesimi rimedi giuridici dati contro le decisioni cantonali di rimborso dell’imposta federale preventiva (art. 53 a 56 della legge su l’imposta preventiva[^39]).
+Le decisioni sul computo di imposte alla fonte estere possono essere impugnate con i medesimi rimedi giuridici dati contro le decisioni cantonali di rimborso dell’imposta federale preventiva (art. 53 a 56 della legge su l’imposta preventiva[^41]).
 
-### d. Pagamento o compensazione dell’importo delle imposte alla fonte estere computabili[^40]
+### d. Pagamento o compensazione dell’importo delle imposte alla fonte estere computabili[^42]
 
 ###### Art. 19
 
-<sup>1</sup> L’importo delle imposte alla fonte estere computabili stabilito dall’autorità fiscale è versato in contanti o compensato con le imposte federali, cantonali, comunali o ecclesiastiche.[^41]
+<sup>1</sup> L’importo delle imposte alla fonte estere computabili stabilito dall’autorità fiscale è versato in contanti o compensato con le imposte federali, cantonali, comunali o ecclesiastiche.[^43]
 
 <sup>2</sup> I Cantoni tengono registri speciali quanto al computo di imposte alla fonte estere.
 
-## 3.[^42] Regolamento dei conti fra la Confederazione e i Cantoni
+## 3.[^44] Regolamento dei conti fra la Confederazione e i Cantoni
 
 ###### Art. 20
 
@@ -242,9 +242,9 @@ L’importo delle imposte alla fonte estere computabili è ripartito fra la Conf
 - a. per le persone fisiche, in base alle aliquote d’imposta di cui all’articolo 9 capoverso 1;
 - b. per le persone giuridiche, proporzionalmente all’importo delle imposte sull’utile di cui all’articolo 10 capoverso 1.
 
-<sup>2</sup> I Cantoni addebitano alla Confederazione la quota federale. Da tale quota è dedotta la rimanente quota cantonale sulle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^43]. Spetta ai Cantoni ripartire fra i Cantoni e i Comuni la parte degli importi del computo che non è a carico della Confederazione.
+<sup>2</sup> I Cantoni addebitano alla Confederazione la quota federale. Da tale quota è dedotta la rimanente quota cantonale sulle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^45]. Spetta ai Cantoni ripartire fra i Cantoni e i Comuni la parte degli importi del computo che non è a carico della Confederazione.
 
-<sup>3</sup> Gli articoli 57 e 58 della legge federale del 13 ottobre 1965[^44] sull’imposta preventiva si applicano al regolamento dei conti fra la Confederazione e i Cantoni, come anche all’obbligo di restituire i pagamenti o le compensazioni concessi a torto (art. 19); l’articolo 58 capoversi 1, 2 e 5 si applica tanto agli importi del computo concessi a carico della Confederazione quanto a quelli a carico di un Cantone.
+<sup>3</sup> Gli articoli 57 e 58 della legge federale del 13 ottobre 1965[^46] sull’imposta preventiva si applicano al regolamento dei conti fra la Confederazione e i Cantoni, come anche all’obbligo di restituire i pagamenti o le compensazioni concessi a torto (art. 19); l’articolo 58 capoversi 1, 2 e 5 si applica tanto agli importi del computo concessi a carico della Confederazione quanto a quelli a carico di un Cantone.
 
 ###### Art. 21
 
@@ -254,11 +254,11 @@ Abrogato
 
 ###### Art. 22
 
-La revisione e la rettificazione di decisioni sul computo di imposte alla fonte estere sono disciplinate negli articoli 59 e 60 della legge su l’imposta preventiva[^45].
+La revisione e la rettificazione di decisioni sul computo di imposte alla fonte estere sono disciplinate negli articoli 59 e 60 della legge su l’imposta preventiva[^47].
 
 # V. ...
 
-###### Art. 23[^46]
+###### Art. 23[^48]
 
 # VI. Disposizioni finali
 
@@ -266,9 +266,9 @@ La revisione e la rettificazione di decisioni sul computo di imposte alla fonte 
 
 ###### Art. 24
 
-<sup>1</sup> Il DFF[^47] emana le disposizioni d’esecuzione quanto al computo di imposte alla fonte estere.
+<sup>1</sup> Il DFF[^49] emana le disposizioni d’esecuzione quanto al computo di imposte alla fonte estere.
 
-<sup>2</sup> Esso approva segnatamente le tariffe cantonali applicabili alle persone fisiche (art. 9 cpv. 2) e pubblica un elenco delle aliquote delle imposte per le quali può essere chiesto il computo di imposte alla fonte estere, riscosse negli Stati contraenti in virtù di convenzioni.[^48]
+<sup>2</sup> Esso approva segnatamente le tariffe cantonali applicabili alle persone fisiche (art. 9 cpv. 2) e pubblica un elenco delle aliquote delle imposte per le quali può essere chiesto il computo di imposte alla fonte estere, riscosse negli Stati contraenti in virtù di convenzioni.[^50]
 
 ## 2. Entrata in vigore
 
@@ -278,11 +278,11 @@ La revisione e la rettificazione di decisioni sul computo di imposte alla fonte 
 
 <sup>2</sup> Essa si applica ai redditi maturati dopo il 31 dicembre 1966, in quanto una convenzione non preveda espressamente lo sgravio (art. 1) per i redditi maturati successivamente a tale data.
 
-<sup>3</sup> …[^49]
+<sup>3</sup> …[^51]
 
-# Disposizione finale della modifica del 7 dicembre 1981[^50]
+# Disposizione finale della modifica del 7 dicembre 1981[^52]
 
-# Disposizioni finali della modifica del 9 marzo 2001[^51]
+# Disposizioni finali della modifica del 9 marzo 2001[^53]
 
 II
 
@@ -294,11 +294,11 @@ III
 
 <sup>2</sup> Essa entra retroattivamente in vigore il 1° gennaio 2001.
 
-# Disposizione transitoria della modifica del 15 ottobre 2008[^52]
+# Disposizione transitoria della modifica del 15 ottobre 2008[^54]
 
 La presente modifica si applica ai redditi maturati dopo il 31 dicembre 2008.
 
-# Disposizione transitoria della modifica del 13 novembre 2019[^53]
+# Disposizione transitoria della modifica del 13 novembre 2019[^55]
 
 La presente modifica si applica ai redditi maturati dopo il 31 dicembre 2019.
 
@@ -322,36 +322,38 @@ La presente modifica si applica ai redditi maturati dopo il 31 dicembre 2019.
 [^18]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
 [^19]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
 [^20]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
-[^21]: RS 642.14
-[^22]: Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
-[^23]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
-[^24]: RS 642.14
+[^21]: RS 642.161
+[^22]: Nuovo testo giusta l’art. 41 dell’O del 22 dic. 2023 sull’imposizione minima, in vigore dal 1° gen. 2024 (RU 2023 841).
+[^23]: RS 642.14
+[^24]: Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
 [^25]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
 [^26]: RS 642.14
 [^27]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
 [^28]: RS 642.14
-[^29]: Abrogato dal n. I dell’O del 13 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3873).
-[^30]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
-[^31]: Introdotto dal n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
-[^32]: Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
-[^33]: Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
-[^34]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
-[^35]: Nuova espr. giusta il n. I spv. 3 dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873). Di detta mod. é tenuto conto in tutto il presente testo.
-[^36]: RS 642.21
-[^37]: RS 642.21
-[^38]: Introdotto giusta il n. I dell’O del 7 dic. 1981 (RU 1981 1996). Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^29]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^30]: RS 642.14
+[^31]: Abrogato dal n. I dell’O del 13 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3873).
+[^32]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^33]: Introdotto dal n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^34]: Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
+[^35]: Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
+[^36]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^37]: Nuova espr. giusta il n. I spv. 3 dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873). Di detta mod. é tenuto conto in tutto il presente testo.
+[^38]: RS 642.21
 [^39]: RS 642.21
-[^40]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
-[^41]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^40]: Introdotto giusta il n. I dell’O del 7 dic. 1981 (RU 1981 1996). Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^41]: RS 642.21
 [^42]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
-[^43]: RS 642.11
-[^44]: RS 642.21
-[^45]: RS 642.21
-[^46]: Abrogato dal n. II 1 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, con effetto dal 1° gen. 2022 (RU 2021 704).
-[^47]: Nuova espr. giusta il n. I cpv. 4 dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
-[^48]: Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
-[^49]: Abrogato dall’art. 12 dell’O del 7 feb. 1973 concernente la convenzione germano-svizzera di doppia imposizione, con effetto dal 1° marzo 1973 (RU 1973 294).
-[^50]: RU 1981 1996. Abrogata dal n. IV 16 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^51]: RU 2001 1060
-[^52]: RU 2008 5073
-[^53]: RU 2019 3873
+[^43]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^44]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^45]: RS 642.11
+[^46]: RS 642.21
+[^47]: RS 642.21
+[^48]: Abrogato dal n. II 1 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, con effetto dal 1° gen. 2022 (RU 2021 704).
+[^49]: Nuova espressione giusta il n. I cpv. 4 dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^50]: Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
+[^51]: Abrogato dall’art. 12 dell’O del 7 feb. 1973 concernente la convenzione germano-svizzera di doppia imposizione, con effetto dal 1° marzo 1973 (RU 1973 294).
+[^52]: RU 1981 1996. Abrogata dal n. IV 16 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^53]: RU 2001 1060
+[^54]: RU 2008 5073
+[^55]: RU 2019 3873
