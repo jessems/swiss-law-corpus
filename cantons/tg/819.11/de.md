@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "819.11"
 title: "Verordnung über das Veterinärwesen"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/215044/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33885"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 819.11
 
 Verordnung über das Veterinärwesen (VetV)
-vom 22. März 2022 (Stand 1. April 2022)
+vom 22. März 2022 (Stand 1. Januar 2024)
 
 1. Zuständigkeiten und Organisation
 § 1
@@ -78,28 +78,29 @@ nicht Tierhalter oder Tierhalterin ist, aber dennoch eine tatsächliche Einwirku
 § 6
 Kontrollen
 1 Die Vollzugsorgane werden mit Dienstausweisen ausgestattet und weisen sich bei
-Bedarf anlässlich von Kontrollen mit diesen aus.
+Bedarf mit diesen aus. *
 2 Wenn die Beteiligten nicht anwesend sind, ist mit der vorgesehenen Kontrolle fortzufahren, sofern die Umstände dies gebieten. Die Beteiligten sind in solchen Fällen
 so bald als möglich über das Kontrollergebnis zu informieren und ihnen ist die Möglichkeit einzuräumen, sich dazu zu äussern.
 3 Wird das gesetzliche Zutritts-, Durchsuchungs-, Untersuchungs- oder Editionsrecht
 verweigert, können die Vollzugsorgane das Zutritts-, Durchsuchungs-, Untersuchungs- und Editionsrecht unmittelbar vor Ort zwangsweise durchsetzen oder durchsetzen lassen.
+4 Die Vollzugsorgane sind berechtigt, zur Ermittlung des Sachverhalts und zur Erhebung von Beweisen Ton-, Bild- und Videoaufnahmen anzufertigen und ihre Feststellungen auf andere Weise geeignet zu dokumentieren. *
 § 7
 Aufgaben der beigezogenen Polizei
 1 Die von den Vollzugsorganen beigezogene Polizei hat insbesondere folgende Aufgaben:
 1.
 Schutz der Vollzugsorgane
-2.
-Sicherstellung und nötigenfalls zwangsweise Durchsetzung des Kontroll-, Zutritts-, Durchsuchungs-, Untersuchungs- und Editionsrechtes gemäss § 4 VetG
 
 2
 
 VetV
 
+2.
 3.
 4.
 5.
 
 819.11
+Sicherstellung und nötigenfalls zwangsweise Durchsetzung des Kontroll-, Zutritts-, Durchsuchungs-, Untersuchungs- und Editionsrechtes gemäss § 4 VetG
 Unterstützung der Vollzugsorgane bei der Durchsetzung von Massnahmen
 und Sanktionen gemäss § 11 und § 12 VetG
 Zu- oder Vorführung von Personen
@@ -128,15 +129,18 @@ Entschädigung der für amtliche Aufgaben beigezogenen Tierärzte und
 Tierärztinnen
 1 Die für amtliche Aufgaben beigezogenen Tierärzte und Tierärztinnen werden
 grundsätzlich nach Zeitaufwand entschädigt.
-2 Der pauschale Stundenansatz hierfür beträgt Fr. 150.
-3 Die Vollzugsbehörde kann abweichend Stundenansätze oder Entschädigungspauschalen vorsehen.
-4 Die Vollzugsbehörde entscheidet, ob zusätzliche Spesenentschädigungen ausgerichtet werden.
+2 Der pauschale Stundenansatz hierfür beträgt Fr. 170. Tätigkeiten ausserhalb der ordentlichen Arbeitszeiten (Montag bis Freitag, 06.00 Uhr bis 20.00 Uhr) und am Wochenende sowie an Feier- und Ruhetagen werden mit einem Zuschlag von Fr. 70 pro
+Stunde entschädigt. *
+3 Die Vollzugsbehörde kann abweichende Stundenansätze oder Entschädigungspauschalen vorsehen. *
 
 3
 
 819.11
 
 VetV
+
+Die Vollzugsbehörde entscheidet, ob zusätzliche Spesenentschädigungen ausgerichtet werden.
+4
 
 § 10
 
@@ -171,13 +175,6 @@ flankierenden Massnahmen an, um eine geeignete Unterbringung und Platzierung
 der versteigerten Tiere zu gewährleisten. Sie kann insbesondere:
 1.
 Personen von der Versteigerung ausschliessen oder Gebote für ungültig erklären
-2.
-die Zulassung zur Versteigerung von der Leistung von Sicherheiten abhängig
-machen
-3.
-Höchstgebote festlegen.
-5 Gehen für ein Tier mehrere Höchstgebote ein, erfolgt der Zuschlag unter den
-Höchstbietenden freihändig.
 
 4
 
@@ -185,22 +182,47 @@ VetV
 
 819.11
 
-Schlachtreife Nutztiere sind grundsätzlich der Schlachtung oder Tötung zuzuführen.
+2.
+
+die Zulassung zur Versteigerung von der Leistung von Sicherheiten abhängig
+machen
+3.
+Höchstgebote festlegen.
+5 Gehen für ein Tier mehrere Höchstgebote ein, erfolgt der Zuschlag unter den
+Höchstbietenden freihändig.
+6 Schlachtreife Nutztiere sind grundsätzlich der Schlachtung oder Tötung zuzuführen.
 7 Die Veräusserung von beschlagnahmten oder eingezogenen Tieren kommt nur in
 Betracht, wenn diese nicht aus Tierschutzgründen oder aus tierseuchenpolizeilichen
 Gründen zu schlachten oder zu töten sind.
-6
-
 § 13
 
 Direktes Tätigkeits-, Betriebs- oder Tierhalteverbot, direkter Bewilligungsentzug
 1 Die Vollzugsbehörde spricht direkt ein Tätigkeits-, Betriebs- oder Tierhalteverbot
-aus, wenn Schwere oder Ausmass der Verfehlung oder die persönlichen Verhältnisse
-der betroffenen Person eine zeitnahe nachhaltige Verbesserung unwahrscheinlich erscheinen lassen, es an grundlegenden Voraussetzungen für ein inskünftig gesetzeskonformes Verhalten fehlt oder wenn wichtige öffentliche Interessen oder Güter gefährdet sind. Zu berücksichtigen sind insbesondere auch die finanziellen Verhältnisse der betroffenen Person.
+oder einen Bewilligungsentzug aus, wenn Schwere oder Ausmass der Verfehlung
+oder die persönlichen Verhältnisse der betroffenen Person eine zeitnahe nachhaltige
+Verbesserung unwahrscheinlich erscheinen lassen, es an grundlegenden Voraussetzungen für ein inskünftig gesetzeskonformes Verhalten fehlt oder wenn wichtige öffentliche Interessen oder Güter gefährdet sind. Zu berücksichtigen sind insbesondere
+auch die finanziellen Verhältnisse der betroffenen Person. *
+§ 13a * Ausnahmebewilligungen
+1 Die Vollzugsbehörde kann ausnahmsweise erlauben, von den veterinärrechtlichen
+Vorgaben abzuweichen, wenn einer der folgenden Fälle vorliegt:
+1.
+Die Abweichungen sind geringfügig.
+2.
+Die öffentliche Sicherheit und Gesundheit werden nicht wesentlich gefährdet
+oder beeinträchtigt.
+3.
+Das Tierwohl wird nicht wesentlich gefährdet oder beeinträchtigt.
 § 14
-Öffentliches Interesse, Information und Datenbekanntgabe
+Öffentliches Interesse *
 1 Von einem öffentlichen Interesse im Sinne von § 13 VetG ist insbesondere auszugehen, wenn anzunehmen ist, dass die amtliche Tätigkeit in einer Sache von generellem Interesse für die Bevölkerung ist oder für einzelne oder mehrere Bevölkerungsgruppen Auswirkungen zeitigt.
 2 Ein solches öffentliches Interesse wird auch durch eine Medienanfrage begründet.
+
+5
+
+819.11
+
+VetV
+
 § 15
 Kaution
 1 Kautionen werden für private oder gewerbsmässige Bewilligungen einverlangt, die
@@ -214,12 +236,6 @@ Tiere für die Dauer von rund einem Monat (30 Tage) und der damit verbundenen be
 5 Rechtfertigen es die Umstände, so etwa bei grösseren oder spezialisierten Tierhaltungen oder bei grösseren Handelsvolumen, kann die Kautionshöhe als Pauschale
 festgelegt werden.
 
-5
-
-819.11
-
-VetV
-
 3. Besondere Bestimmungen zur Tierschutzgesetzgebung
 3.1. Organisation, spezielle Zuständigkeiten und Begriffe
 § 16
@@ -232,31 +248,31 @@ achten.
 § 17
 Fundstelle für herrenlose und entlaufene Tiere
 1 Fundstelle für herrenlose und entlaufene Tiere gemäss Art. 720a Abs. 2 des
-Schweizerischen Zivilgesetzbuches (ZGB) 1) ist die STMZ Schweizerische Tiermeldezentrale AG.
-2 Das Veterinäramt schliesst mit dieser Stelle eine entsprechende Leistungsvereinbarung ab.
+Schweizerischen Zivilgesetzbuches (ZGB)1) ist die STMZ Schweizerische Tiermeldezentrale AG.
+2 Die Vollzugsbehörde schliesst mit dieser Stelle eine entsprechende Leistungsvereinbarung ab. *
+1)
+
+6
+
+SR 210
+
+VetV
+
+819.11
+
 § 18
 Prüfung von Baugesuchen
-1 Das Veterinäramt prüft die ihm unterbreiteten Baugesuche hinsichtlich der baulichen Tierschutzvorschriften.
+1 Die Vollzugsbehörde prüft die ihr unterbreiteten Baugesuche hinsichtlich der baulichen Tierschutzvorschriften. *
 § 19
 Jagd- und Fischereiverwaltung
-1 Für den Vollzug von Art. 75 der Tierschutzverordnung (TSchV) 2) über die Ausbildung von Jagdhunden ist die Jagd- und Fischereiverwaltung zuständig.
+1 Für den Vollzug von Art. 75 der Tierschutzverordnung (TSchV)1) über die Ausbildung von Jagdhunden ist die Jagd- und Fischereiverwaltung zuständig.
+2 Vor der Bewilligung von Anlagen zur Ausbildung und Prüfung von Jagdhunden
+am lebenden Wildtier ist die Vollzugsbehörde anzuhören. *
 § 20
 Strassenverkehrsamt
 1 Das Strassenverkehrsamt überprüft Transportmittel und Transportbehälter, die für
 die Beförderung von Tieren verwendet werden, auf ihre Übereinstimmung mit den
 Vorschriften der Tierschutzgesetzgebung.
-
-1)
-2)
-
-6
-
-SR 210
-SR 455.1
-
-VetV
-
-819.11
 
 3.2. Tierversuche
 § 21
@@ -275,6 +291,17 @@ der Überprüfung zu orientieren.
 3 Die Vollzugsbehörde kann bei den Betrieben, Instituten und Laboratorien gemäss
 Abs. 1 unabhängig von den Überprüfungen durch die Kommission für Tierversuche
 eigene Kontrollen durchführen.
+
+1)
+
+SR 455.1
+
+7
+
+819.11
+
+VetV
+
 § 23
 Überprüfungskriterien
 1 Bei Überprüfungen durch die Kommission für Tierversuche gemäss § 22 Abs. 1 ist
@@ -296,12 +323,6 @@ des Überprüfungsprotokolls. Die Vollzugsbehörde unterrichtet die Kommission f
 Tierversuche ihrerseits über die Ergebnisse der gemäss § 22 Abs. 3 durchgeführten
 Kontrollen.
 
-7
-
-819.11
-
-VetV
-
 4. Besondere Bestimmungen zur Tierseuchengesetzgebung
 4.1. Aufsicht, Organisation und spezielle Zuständigkeiten
 § 25
@@ -312,9 +333,16 @@ Tierseuchenpolizeilicher Dienst, tierseuchenrechtliche Aufsicht
 Kantonspolizei
 1 Die Kontrollen über die Beförderung von Tieren und tierischen Stoffen obliegt der
 Kantonspolizei. Sie kann herfür die Vollzugsbehörde beiziehen.
+
+8
+
+VetV
+
+819.11
+
 § 27
 Strassenverkehrsamt
-1 Die gemäss Art. 74 der Verkehrsregelnverordnung (VRV) 1) vorgeschriebene Prüfung von Motorfahrzeugen und Anhängern für den regelmässigen Transport von
+1 Die gemäss Art. 74 der Verkehrsregelnverordnung (VRV)1) vorgeschriebene Prüfung von Motorfahrzeugen und Anhängern für den regelmässigen Transport von
 Klauentieren wird durch das kantonale Strassenverkehrsamt vorgenommen. Es kann
 hierfür die Vollzugsbehörde beiziehen.
 § 28
@@ -327,24 +355,12 @@ Bienengesundheit, bienenseuchenpolizeilicher Dienst
 Dienstes bezweckt die Erhaltung der kantonalen Bienengesundheit durch Prävention
 und Bekämpfung von Bienenkrankheiten.
 2 Der bienenseuchenpolizeiliche Dienst obliegt, unter der Leitung der Vollzugsbehörde, dem Kantonalen Bieneninspektor oder der Kantonalen Bieneninspektorin, bei
-Verhinderung deren Stellvertreter oder Stellvertreterin. Ihm gehören als weitere Organe die Bieneninspektoren und Bieneninspektorinnen sowie ihre Stellvertreter und
-Stellvertreterinnen an.
-
-1)
-
-8
-
-SR 741.11
-
-819.11
-
-VetV
-
+Verhinderung deren Stellvertreter oder Stellvertreterin. Ihm gehören als weitere
+Organe die Bieneninspektoren und Bieneninspektorinnen sowie ihre Stellvertreter
+und Stellvertreterinnen an.
 § 30
-
 Kantonaler Bieneninspektor, Kantonale Bieneninspektorin
-
-Die Vollzugsbehörde ernennt einen Kantonalen Bieneninspektor oder eine Kantonale Bieneninspektorin sowie deren Stellvertreter oder Stellvertreterin. Die Ernennung bedarf der Genehmigung durch das zuständige Departement.
+1 Die Vollzugsbehörde ernennt einen Kantonalen Bieneninspektor oder eine Kantonale Bieneninspektorin sowie deren Stellvertreter oder Stellvertreterin. Die Ernennung bedarf der Genehmigung durch das zuständige Departement.
 2 Der Kantonale Bieneninspektor oder die Kantonale Bieneninspektorin:
 1.
 erfüllt die ihm oder ihr von Gesetzes wegen zufallenden Aufgaben
@@ -358,7 +374,18 @@ oder einer Bieneninspektorin ausüben
 sorgt dafür, dass die Bieneninspektoren und Bieneninspektorinnen sowie deren Stellvertreter und Stellvertreterinnen die erforderlichen Aus- und Weiterbildungen absolvieren
 5.
 wirkt in geeigneter Weise im Bienengesundheitsdienst und bei Bedarf im koordinierten Veterinärdienst mit
+1)
+
+SR 741.11
+
+9
+
+819.11
+
+VetV
+
 6.
+
 erlässt in Rücksprache mit der Vollzugsbehörde die für die Bekämpfung und
 Prävention der Bienenkrankheiten notwendigen generellen Anordnungen und
 Weisungen und besorgt den administrativen Verkehr mit der Vollzugsbehörde
@@ -367,8 +394,6 @@ erstattet der Vollzugsbehörde jährlich Bericht über seine oder ihre Tätigkei
 sowie Bericht zur kantonalen Bienengesundheit
 3 Die Vollzugsbehörde regelt die weiteren Rechte und Pflichten des Kantonalen Bieneninspektors oder der Kantonalen Bieneninspektorin und deren Stellvertreter oder
 Stellvertreterin in einem Pflichtenheft.
-1
-
 § 31
 Bieneninspektoren und Bieneninspektorinnen
 1 Die Vollzugsbehörde ernennt auf Vorschlag des Kantonalen Bieneninspektors oder
@@ -386,18 +411,10 @@ sorgen für eine zweckmässige Organisation des bienenseuchenpolizeilichen
 Dienstes im ihnen zugeteilten Gebiet
 3.
 sorgen für einen zweckmässigen Einsatz ihrer Stellvertreter und Stellvertreterinnen im ihnen zugeteilten Gebiet
-
-9
-
-819.11
-
-VetV
-
-Der Kantonale Bieneninspektor oder die Kantonale Bieneninspektorin regelt die
+4 Der Kantonale Bieneninspektor oder die Kantonale Bieneninspektorin regelt die
 weiteren Rechte und Pflichten der Bieneninspektoren und Bieneninspektorinnen und
 deren Stellvertreter und Stellvertreterinnen in einem Pflichtenheft. Dieses bedarf der
 Genehmigung durch die Vollzugsbehörde.
-4
 
 4.2. Verhütung und Bekämpfung
 § 32
@@ -409,7 +426,15 @@ Vollzugsbehörde
 2.
 die Kosten der von der Vollzugsbehörde angeordneten Untersuchungen und
 Massnahmen zur Vorbeugung und Bekämpfung von Tierkrankheiten, einschliesslich Umgebungs- und Übersichtsuntersuchungen und -arbeiten
+
+10
+
+VetV
+
+819.11
+
 3.
+
 die Kosten für Materialien und Ausrüstungen, die bei den von der Vollzugsbehörde angeordneten Verhütungs- und Bekämpfungsmassnahmen notwendig
 sind
 4.
@@ -436,30 +461,25 @@ eingehalten wurden, oder sich im Ausland befinden
 § 33
 Leistungen der Politischen Gemeinden
 1 Die von den Politischen Gemeinden gemäss Art. 295 Abs. 4 der Tierseuchenverordnung (TSV)1) zu erbringenden Leistungen werden nicht entschädigt.
-
-1)
-
-10
-
-SR 916.401
-
-819.11
-
-VetV
-
 § 34
-
 Vorkehren der Tierärzte und Tierärztinnen
-
-Die in eigener fachlicher Verantwortung tätigen Tierärzte und Tierärztinnen sind
+1 Die in eigener fachlicher Verantwortung tätigen Tierärzte und Tierärztinnen sind
 verpflichtet, die Mittel zur persönlichen Desinfektion sowie eine zweckmässige
 Ausrüstung zur Seuchenbekämpfung unentgeltlich bereitzuhalten.
-1
-
 § 35
 Tierseuchenpolizeiliche Tötungen und Schlachtungen
 1 Die Vollzugsbehörde bestimmt, wo die aus tierseuchenpolizeilichen Gründen vorzunehmende Tötung oder Schlachtung zu erfolgen hat.
 2 Die bewilligten Schlachtbetriebe haben ihre Schlachtanlagen für die tierseuchenpolizeiliche Tötung oder Schlachtung zur Verfügung zu stellen.
+
+1)
+
+SR 916.401
+
+11
+
+819.11
+
+VetV
 
 4.3. Entschädigung von Tierverlusten
 § 36
@@ -487,24 +507,22 @@ wesentliche tierseuchenrechtliche Pflichten verletzt wurden,
 wesentliche Hygienegrundsätze verletzt wurden oder
 5.
 fällige Beiträge in den Tierseuchenfonds ausstehend sind.
-
-11
-
-819.11
 § 39
-
-VetV
-
 Schatzung
-
-Die Schatzung hat gemäss den Richtlinien des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen zu erfolgen. Sie wird grundsätzlich im Beisein des
-Tiereigentümers oder der Tiereigentümerin durch einen Schatzungsexperten oder
-eine Schatzungsexpertin vorgenommen. An deren Stelle kann ein anderes Vollzugsorgan treten.
+1 Die Schatzung hat gemäss den Richtlinien des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen zu erfolgen. Sie wird grundsätzlich im Beisein des
+Tiereigentümers oder der Tiereigentümerin durch einen Schatzungsexperten oder eine Schatzungsexpertin vorgenommen. An deren Stelle kann ein anderes Vollzugsorgan treten.
 2 Bienenvölker und Wabenmaterial werden durch ein Organ des bienenseuchenpolizeilichen Dienstes abgeschätzt.
 3 Ist eine Schatzung am lebenden Tier aus tierseuchenpolizeilichen oder anderen
 Gründen nicht mehr möglich, kann sie aufgrund der vorhandenen Unterlagen vorgenommen werden.
-4 Die Schatzung bei Bienenkrankheiten erfolgt in der Regel mittels pauschalen Ansätzen. Diese werden in Rücksprache mit der Vollzugsbehörde vom Kantonalen Bieneninspektor oder von der Kantonalen Bieneninspektorin festgelegt.
-1
+
+12
+
+VetV
+
+819.11
+
+Die Schatzung bei Bienenkrankheiten erfolgt in der Regel mittels pauschalen Ansätzen. Diese werden in Rücksprache mit der Vollzugsbehörde vom Kantonalen Bieneninspektor oder von der Kantonalen Bieneninspektorin festgelegt.
+4
 
 § 40
 Schatzungsexperten und Schatzungsexpertinnen
@@ -525,40 +543,42 @@ Vollzugsbehörde Einsprache erhoben werden. Die Schlachtung, Tötung oder Entsor
 1 Erscheint aufgrund der Umstände eine Schatzung als unzutreffend, hat die
 Vollzugsbehörde von sich aus deren Überprüfung anzuordnen und den Schatzungsentscheid gegebenenfalls zu korrigieren.
 
-12
-
-VetV
-
-819.11
-
 4.4. Beiträge in den Tierseuchenfonds
 § 44
 Beiträge der Tierhalter und Tierhalterinnen und Sonderbeiträge
 1 Die Beiträge für die einzelnen Kategorien betragen pro Tier:
 1.
 Jungvieh unter vier Monaten
-Fr. 0.50
 2.
 Jungvieh von vier bis zwölf Monaten
-Fr. 1
 3.
 Jungvieh ein- bis zweijährig
-Fr. 3
 4.
 Kälber von Mutter- oder Ammenkühen
-Fr. 1
 5.
 Rindvieh über zwei Jahre
-Fr. 6
 6.
 Mutterschweine und Eber
-Fr. 1.50
 7.
 übrige Schweine (ohne Saugferkel)
-Fr. 0.50
 8.
 Schafe und Ziegen
+
 Fr. 0.50
+Fr. 1
+Fr. 3
+Fr. 1
+Fr. 6
+Fr. 1.50
+Fr. 0.50
+Fr. 0.50
+
+13
+
+819.11
+
+VetV
+
 9.
 Geflügel (Bestände ab 100 Tiere)
 Fr. 0.03
@@ -579,21 +599,12 @@ Sonderbeiträge.
 Grundsatz der Entsorgung
 1 Tierische Nebenprodukte sind ohne Verzug in den hierfür bezeichneten Anlagen
 und Einrichtungen zu entsorgen.
-2 Vorbehalten bleiben die bundesrechtlichen und kantonalen Bestimmungen über
-eine anderweitige Verwertung oder Beseitigung.
+2 Vorbehalten bleiben die bundesrechtlichen und kantonalen Bestimmungen über eine anderweitige Verwertung oder Beseitigung.
 3 Tierische Nebenprodukte dürfen nicht an freilebende Wildtiere verfüttert werden.
 Zum Zweck der Bejagung von Raubwild ist das gelegentliche Beschicken von Luderplätzen mit tierischen Nebenprodukten der Risikokategorien 2 und 3 zulässig.
-
-13
-
-819.11
 § 47
-
-VetV
-
 Entsorgungsbeiträge
-
-Die Entsorgungsbeiträge gemäss § 30 Abs. 2 VetG werden je Schlachttier zu nachfolgenden Ansätzen erhoben:
+1 Die Entsorgungsbeiträge gemäss § 30 Abs. 2 VetG werden je Schlachttier zu nachfolgenden Ansätzen erhoben:
 1.
 Rindvieh älter als acht Monate
 Fr. 21
@@ -623,6 +634,13 @@ Strauss
 Fr. 6.20
 10. Hausgeflügel, Hauskaninchen
 Fr. 0.05
+
+14
+
+VetV
+
+819.11
+
 11. Gehegewild
 Fr. 1.50
 12. Federwild, Hasen
@@ -634,7 +652,6 @@ Fleischuntersuchung in Rechnung gestellt.
 3 Die Kosten für die direkte Abholung gemäss § 28 Abs. 2 VetG sind den Verursachern und Verursacherinnen zu überbinden, wenn diese für die entsprechende Tierart keine Beiträge in den Tierseuchenfonds geleistet haben.
 4 Die Meldung gemäss § 30 Abs. 3 VetG ist nur auf Verlangen der Vollzugsbehörde
 zu erstatten.
-1
 
 4.6. Aus-, Fort- und Weiterbildungskosten, Entschädigung der
 Organe des bienenseuchenpolizeilichen Dienstes sowie der
@@ -646,13 +663,6 @@ Bieneninspektoren und Bieneninspektorinnen sowie der Schatzungsexperten und
 Schatzungsexpertinnen und entschädigt diese hierfür.
 2 Die Teilnahme an Aus-, Fort- und Weiterbildungen wird pro Halbtag mit einer
 Pauschale von Fr. 150 entschädigt.
-
-14
-
-VetV
-
-819.11
-
 § 49
 
 Entschädigung der Organe des bienenseuchenpolizeilichen Dienstes sowie der Schatzungsexperten und Schatzungsexpertinnen
@@ -675,8 +685,16 @@ Fr. 500
 5.
 für die Schatzungsexperten und Schatzungsexpertinnen
 Fr. 500
-3 Die Aufwandentschädigung wird nach Zeitaufwand und gemäss den Vorgaben von
+
+15
+
+819.11
+
+VetV
+
+Die Aufwandentschädigung wird nach Zeitaufwand und gemäss den Vorgaben von
 § 8 Abs. 3 ausgerichtet.
+3
 
 5. Besondere Bestimmungen zur Heilmittelgesetzgebung im
 Bereich der Tierarzneimittel
@@ -695,21 +713,11 @@ tierärztliche Privatapotheke bezogen werden.
 Betrieb von tierärztlichen Privatapotheken
 1 Die Abgabe von Tierarzneimitteln hat durch den verantwortlichen Tierarzt oder die
 verantwortliche Tierärztin selbst oder unter seiner oder ihrer Aufsicht zu erfolgen.
-2 Es dürfen nur die von den Tierärzten und Tierärztinnen betreuten Tiere und Tierbe stände mit Tierarzneimitteln versorgt werden.
-
-15
-
-819.11
-
-VetV
-
-Die Herstellung von Arzneimitteln ist nicht gestattet.
-Die Tierarzneimittel dürfen nicht frei zugänglich sein und müssen abgeschlossen
+2 Es dürfen nur die von den Tierärzten und Tierärztinnen betreuten Tiere und Tierbestände mit Tierarzneimitteln versorgt werden.
+3 Die Herstellung von Arzneimitteln ist nicht gestattet.
+4 Die Tierarzneimittel dürfen nicht frei zugänglich sein und müssen abgeschlossen
 oder unter unmittelbarer Aufsicht aufbewahrt werden.
 5 Die Bestandes- und Verfalldatenkontrolle muss gewährleistet sein.
-3
-4
-
 § 52
 Detailhandel mit Tierarzneimitteln
 1 Die Abgabe der Tierarzneimittel hat ausschliesslich in den Geschäftsräumlichkeiten des Zoofach- oder Imkereigeschäftes zu erfolgen.
@@ -718,12 +726,22 @@ Detailhandel mit Tierarzneimitteln
 oder unter unmittelbarer Aufsicht aufbewahrt werden.
 4 Die Bestandes- und Verfalldatenkontrolle muss gewährleistet sein.
 
+16
+
+VetV
+
+819.11
+
 6. Besondere Bestimmungen zur Lebensmittelgesetzgebung im
 Bereich der tierischen Primärproduktion sowie der Schlachtung
 und Fleischkontrolle
 § 53
 Gebühren für die Schlachttier- und Fleischuntersuchung
-1 Die Gebühren für die Schlachttier- und Fleischuntersuchung betragen je Schlachttier:
+1 Die Gebühren für die Schlachttier- und Fleischuntersuchung setzen sich aus einer
+Grundgebühr gemäss Abs. 2 und einer Gebühr zusammen, die mit einem Beitrag pro
+Schlachttier, nach Zeitaufwand oder pro Kilogramm Fleisch nach Abschluss der
+Schlachtung abgerechnet wird. Die Vollzugsbehörde legt die Abrechnungsart fest.
+Die Gebühren für die Schlachttier- und Fleischuntersuchung betragen pro Schlachttier: *
 1.
 Tier der Rindergattung, das acht Monate alt oder älter ist
 Fr. 12
@@ -755,42 +773,35 @@ Fr. 8
 Fr. 0.20
 11. anderes Wild
 Fr. 8
-2 Zusätzlich zu den Gebühren gemäss Abs. 1 sind folgende Grundgebühren zu entrichten:
-1.
-für einen Besuch im Schlachtbetrieb
+2 Die Grundgebühr beträgt: *
+1. * pro Besuch im Schlacht- oder Wildbearbeitungsbetrieb
 Fr. 20
-2.
-für eine Schlachttieruntersuchung im Herkunftsbestand
-Fr. 50
+2. * pro Schlachttieruntersuchung im Herkunftsbestand
+Fr. 30
+3 Wird die Gebühr nach Zeitaufwand abgerechnet, beträgt sie, unter Vorbehalt einer
+abweichenden Regelung im Einzelfall, unabhängig von der Tierart: *
+1. * Fr. 160 pro Stunde für die Tätigkeiten der amtlichen Tierärzte und Tierärztinnen oder der beauftragten nichtamtlichen Tierärzte und Tierärztinnen
+2. * Fr. 100 pro Stunde für die Tätigkeiten der amtlichen Fachassistenten und
+Fachassistentinnen
+3bis Wird die Gebühr pro Kilogramm Fleisch nach Abschluss der Schlachtung abgerechnet, beträgt sie, unter Vorbehalt einer abweichenden Regelung im Einzelfall, unabhängig von der Tierart Fr. 0.10 pro Kilogramm. *
+4 Für die Überwachung einer Hof- oder Weidetötung zur Fleischgewinnung durch
+die amtlichen Tierärzte und Tierärztinnen oder die hiermit beauftragten nichtamtlichen Tierärzte und Tierärztinnen ist eine Gebühr zu entrichten, die unter Vorbehalt
+einer abweichenden Regelung im Einzelfall Fr. 160 pro Stunde beträgt. Eine Grundgebühr wird nicht erhoben. *
 
-16
-
-VetV
+17
 
 819.11
 
-Bei Grossbetrieben kann nach Zeitaufwand abgerechnet werden. Unter Vorbehalt
-einer abweichenden Regelung im Einzelfall beträgt dabei die Gebühr unabhängig
-von der Tierart:
-1.
-Fr. 150, maximal jedoch Fr. 160 pro Stunde für die Tätigkeiten der amtlichen
-Tierärzte und Tierärztinnen oder der hiermit beauftragten nichtamtlichen
-Tierärzte und Tierärztinnen;
-2.
-Fr. 90, maximal jedoch Fr. 100 pro Stunde für die Tätigkeiten der amtlichen
-Fachassistenten und Fachassistentinnen.
-4 Für die Überwachung einer Hof- oder Weidetötung zur Fleischgewinnung durch
-die amtlichen Tierärzte und Tierärztinnen oder die hiermit beauftragten nichtamtli chen Tierärzte und Tierärztinnen ist eine Gebühr zu entrichten, die unter Vorbehalt
-einer abweichenden Regelung im Einzelfall Fr. 150, maximal jedoch Fr. 160 pro
-Stunde beträgt.
-5 Für Tätigkeiten ausserhalb der üblichen Arbeitszeiten (Montag bis Freitag, 06.00
-bis 20.00 Uhr) kann auf den Gebühren nach Abs. 1 bis Abs. 4 ein Zuschlag von
-50 % erhoben werden.
-3
+VetV
+
+Für Tätigkeiten ausserhalb der üblichen Arbeitszeiten (Montag bis Freitag, 06.00
+Uhr bis 20.00 Uhr) kann auf den Gebühren nach Abs. 1 bis Abs. 4 ein Zuschlag von
+50 % erhoben werden. *
+5
 
 § 54
 Einsprache gegen Schlachttier- und Fleischuntersuchungsentscheide
-1 Gegen Entscheide im Zusammenhang mit der Schlachttier- und Fleischuntersuchung kann innert 5 Tagen ab Eröffnung bei der Vollzugsbehörde Einsprache erhoben werden.
+1 Gegen Entscheide im Zusammenhang mit der Schlachttier- und Fleischuntersuchung kann innert 10 Tagen ab Eröffnung bei der Vollzugsbehörde Einsprache erhoben werden. *
 2 Der Einsprache kommt keine aufschiebende Wirkung zu.
 
 7. Besondere Bestimmungen zur Aufsicht über die
@@ -813,21 +824,20 @@ Tierhomöopath oder Tierhomöopathin
 Tierakupunkteur oder Tierakupunkteurin sowie andere Anwendungen der traditionellen chinesischen Medizin (TCM)
 7.
 Tierphytotherapeut oder Tierphytotherapeutin
-
-17
-
-819.11
-
-VetV
-
-Für diese Tätigkeiten gelten die Bewilligungsvoraussetzungen von § 36 VetG sinngemäss.
-2
-
+8. * Tierdentalpraktiker oder Tierdentalpraktikerin
+2 Für diese Tätigkeiten gelten die Bewilligungsvoraussetzungen von § 36 VetG sinngemäss.
 § 56
 Bewilligungsvoraussetzungen
 1 Falls für die Ausübung einer bewilligungspflichtigen Tätigkeit spezialgesetzlich
 keine besonderen Kenntnisse im Sinne von § 36 Abs. 1 Ziff. 1 VetG verlangt werden, kann von ausreichenden Kenntnissen ausgegangen werden, wenn die gesuchstellende Person nachweist, dass sie über eine für die Ausübung der bewilligungspflichtigen Tätigkeit geeignete theoretische und praktische Ausbildung verfügt.
-2 Gewähr für eine einwandfreie Berufsausübung im Sinne von § 36 Abs. 1 Ziff. 2
+
+18
+
+VetV
+
+819.11
+
+Gewähr für eine einwandfreie Berufsausübung im Sinne von § 36 Abs. 1 Ziff. 2
 VetG bietet und vertrauenswürdig im Sinne von § 36 Abs. 1 Ziff. 3 VetG ist insbesondere:
 1.
 wer im Privatauszug aus dem Strafregister keine Einträge wegen Verbrechen
@@ -840,6 +850,8 @@ wer unter keinen psychischen oder physischen Einschränkungen leidet, die einer 
 4.
 wem nicht in einem anderen Kanton die Berufsausübungsbewilligung entzogen oder verweigert oder die fragliche Tätigkeit untersagt wurde
 3 Die gesuchstellende Person hat nachzuweisen, dass die Bewilligungsvoraussetzungen erfüllt sind.
+2
+
 § 57
 
 Bewilligungsvoraussetzungen für Praktikanten- oder Assistenzbewilligungen, Bewilligungsgebühren
@@ -850,29 +862,29 @@ Assistent oder die Assistentin in Ausbildung zu einer bewilligungspflichtigen T�
 § 58
 Bewilligungsgesuche
 1 Bewilligungsgesuche sind mittels dem dafür vorgesehenen Formular einzureichen.
-
-1)
-
-18
-
-SR 311.0
-
-VetV
-
-819.11
-
-Die Vollzugsbehörde stellt dieses Formular zur Verfügung und bezeichnet darin
+2 Die Vollzugsbehörde stellt dieses Formular zur Verfügung und bezeichnet darin
 die mit dem Gesuch einzureichenden Nachweise, Erklärungen und Unterlagen.
-2
-
 § 59
 Bewilligung für tierärztliche Privatapotheken
 1 Jede tierärztliche Einrichtung, die Tierarzneimittel lagert, abgibt oder sonst wie in
 Verkehr bringt, bedarf nur einer Bewilligung zum Führen einer tierärztlichen Privatapotheke.
 2 Diese Bewilligung wird einem Tierarzt oder einer Tierärztin erteilt, der oder die in
 der Einrichtung tätig und als fachlich verantwortliche Person bezeichnet ist.
-3 Die weiteren in derselben Einrichtung tätigen Tierärzte und Tierärztinnen sind von
+
+1)
+
+SR 311.0
+
+19
+
+819.11
+
+VetV
+
+Die weiteren in derselben Einrichtung tätigen Tierärzte und Tierärztinnen sind von
 dieser Bewilligung gemäss § 50 Abs. 3 erfasst.
+3
+
 § 60
 Bewilligungsvoraussetzungen für tierärztliche Privatapotheken
 1 Die Bewilligung zur Führung einer tierärztlichen Privatapotheke wird erteilt, wenn
@@ -898,22 +910,20 @@ verantwortliche Person bezeichnet ist.
 Abs. 3 eingehalten sind.
 4 Ein geeignetes Qualitätssicherungssystem ist vorhanden, wenn die Vorgaben von
 § 52 Abs. 4 eingehalten sind.
-
-19
-
-819.11
-
-VetV
-
-Die Vollzugsbehörde kann die Bewilligung mit Bedingungen und Auflagen versehen.
+5 Die Vollzugsbehörde kann die Bewilligung mit Bedingungen und Auflagen versehen.
 6 Für den Entzug und das Erlöschen der Bewilligung gelten die Bestimmungen von
 § 39 und § 40 VetG sinngemäss.
-5
-
 § 62
 Tierärztlicher Notfalldienst
 1 Mit der Organisation, Koordination und Kontrolle eines zweckmässigen tierärztlichen Notfalldienstes im Sinne von § 43 Abs. 1 VetG wird die Gesellschaft Thurgauer Tierärzte (GTT) beauftragt.
 2 Sie kann hierzu mit anderen Standesorganisationen zusammenarbeiten.
+
+20
+
+VetV
+
+819.11
+
 § 63
 Notfalldienstpflicht, Ausnahmen
 1 Nicht unter die Notfalldienstpflicht gemäss § 43 Abs. 2 VetG fallen Tierärzte und
@@ -934,25 +944,21 @@ Ausschluss aus dem Notfalldienst
 oder unbefristete Zeit vom Notfalldienst ausgeschlossen und zum Bezahlen der
 Ersatzabgabe verpflichtet werden.
 2 Die Bestimmungen von § 43 Abs. 3 VetG gelten sinngemäss.
-
-20
-
-819.11
-
-VetV
-
 § 65
-
 Notfalldienstreglement
-
-Das Notfalldienstreglement regelt die Organisation, Koordination und Kontrolle
+1 Das Notfalldienstreglement regelt die Organisation, Koordination und Kontrolle
 des tierärztlichen Notfalldienstes. Es ist auf eine möglichst zweckmässige, regional
 und fachlich gut abgestützte notfalldienstliche Abdeckung des Kantonsgebietes zu
 achten.
 2 Das Notfalldienstreglement regelt zudem die Höhe, den Bezug und die konkrete
 Verwendung der Ersatzabgaben sowie die weiteren Rechte und Pflichten der Notfalldienstleistenden.
 3 Es regelt auch, in welchen weiteren Fällen eine Befreiung vom Notfalldienst erfolgen kann.
-1
+
+21
+
+819.11
+
+VetV
 
 8. Besondere Bestimmungen zur Gesetzgebung über das Halten
 von Hunden
@@ -979,38 +985,36 @@ Hundeschulen, die Kurse und Veranstaltungen mit bewilligungspflichtigen
 Hunden anbieten oder durchführen
 2 Bei Kollektivbewilligungen gelten die Bewilligungsvoraussetzungen von § 3b
 Hundegesetz sinngemäss.
-
-1)
-
-RB 641.2
-
-21
-
-819.11
-
-VetV
-
-In Notfällen können Einrichtungen gemäss Abs. 1 Ziff. 1 bewilligungspflichtige
+3 In Notfällen können Einrichtungen gemäss Abs. 1 Ziff. 1 bewilligungspflichtige
 Hunde aufnehmen, auch wenn sie nicht über die hierfür erforderliche Kollektivbewilligung verfügen. Eine solche notfallmässige Unterbringung ist der Vollzugsbehörde innert 10 Tagen nach erfolgter Aufnahme zu melden. Sie darf höchstens
 30 Tage dauern.
 4 Notfallmässig untergebrachte bewilligungspflichtige Hunde dürfen im öffentlichen
 Raum nur ausgeführt werden, wenn sie an einer festen Leine von maximal 2.5 m
 Länge geführt werden und mit einem Maulkorb versehen sind.
-3
-
 § 69
 Besondere Fälle
 1 Personen, die einen bewilligungspflichtigen Hund halten und neu im Kanton
 Wohnsitz genommen haben, müssen innert 10 Tagen nach erfolgter Wohnsitznahme
 bei der Vollzugsbehörde ein entsprechendes Bewilligungsgesuch einreichen.
-2 Solange über ihr Bewilligungsgesuch nicht entschieden wurde, dürfen sie den
+1)
+
+22
+
+RB 641.2
+
+VetV
+
+819.11
+
+Solange über ihr Bewilligungsgesuch nicht entschieden wurde, dürfen sie den
 Hund im öffentlichen Raum nur ausführen, wenn er an einer festen Leine von maximal 2.5 m Länge geführt wird und mit einem Maulkorb versehen ist.
 3 Personen, die sich mit ihrem bewilligungspflichtigen Hund für maximal 30 Tage
 im Kanton aufhalten, benötigen hierfür keine Bewilligung. Sie dürfen den Hund im
 öffentlichen Raum jedoch nur ausführen, wenn er an einer festen Leine von maximal
 2.5 m Länge geführt wird und mit einem Maulkorb versehen ist.
+2
 
-22
+23
 
 819.11
 
@@ -1019,17 +1023,127 @@ VetV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 6 Abs. 1
+§ 6 Abs. 4
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 13 Abs. 1
+§ 13a
+§ 14
+§ 17 Abs. 2
+§ 18 Abs. 1
+§ 19 Abs. 2
+§ 53 Abs. 1
+§ 53 Abs. 2
+§ 53 Abs. 2, 1.
+§ 53 Abs. 2, 2.
+§ 53 Abs. 3
+§ 53 Abs. 3, 1.
+§ 53 Abs. 3, 2.
+§ 53 Abs. 3bis
+§ 53 Abs. 4
+§ 53 Abs. 5
+§ 54 Abs. 1
+§ 55 Abs. 1, 8.
+
+24
 
 Beschluss
 22.03.2022
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
+19.12.2023
 
 Inkrafttreten
 01.04.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 Amtsblatt
 12/2022
-
-23
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
+51/2023
