@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin)"
 short: "Limpmin"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20230901-fr-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’imposition des huiles minérales
 
 (Limpmin)
 
-du 21 juin 1996 (État le 1<sup>er</sup> septembre 2023)
+du 21 juin 1996 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -824,15 +824,15 @@ Annexe 2
 [^6]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O du 30 juin 2021 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2022 (RO 2021 445).
 [^7]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 [^8]: Introduite par l’annexe 3 ch. 1 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
-[^9]: Introduite par le ch. I de la loi du 23 mars 2007 (RO 2008 579; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^10]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^9]: Introduite par le ch. I de la loi du 23 mars 2007 (RO 2008 579; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongée jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451, 5575; 2021 2252, 2254).
+[^10]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
 [^11]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^12]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^13]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^14]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^15]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^12]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
+[^13]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
+[^14]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
+[^15]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
 [^16]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2028 (RO 2020 1269; FF 2019 5451 5575).
-[^17]: Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^17]: Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
 [^18]: Introduite par l’annexe ch. II 6 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 [^19]: RS 192.12
 [^20]: Introduite par l’annexe ch. II 6 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
@@ -841,8 +841,8 @@ Annexe 2
 [^23]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
 [^24]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
 [^25]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2693; FF 2006 2383 2403).
-[^26]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^27]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^26]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
+[^27]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
 [^28]: RS 235.1
 [^29]: Introduit par l’annexe 1 ch. II 52 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^30]: RS 281.1
