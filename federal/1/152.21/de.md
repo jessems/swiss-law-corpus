@@ -4,8 +4,8 @@ sr: "152.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/460"
 title: "Verordnung des Bundesgerichts vom 27. September 1999 zum Archivierungsgesetz"
 lang: "de"
-version: "1999-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/460/19991001/de/xml/fedlex-data-admin-ch-eli-cc-1999-460-19991001-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/460/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1999-460-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>des Bundesgerichts zum Archivierungsgesetz
 
-vom 27. September 1999 (Stand am 1. Oktober 1999)
+vom 27. September 1999 (Stand am 1. Januar 2024)
 
 Das Schweizerische Bundesgericht,
 
@@ -81,7 +81,7 @@ In Verfahren, in welchen das Bundesgericht als Rechtsmittelinstanz entscheidet, 
 
 <sup>2</sup> Prozessakten unterliegen der verlängerten Schutzfrist von 50 Jahren nach Artikel 11 des Archivierungsgesetzes, ausser am Verfahren seien ausschliesslich öffentlich-rechtliche Gemeinwesen oder Körperschaften beteiligt.
 
-<sup>3</sup> Für andere Unterlagen gilt die verlängerte Schutzfrist von 50 Jahren, soweit sie besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthalten.
+<sup>3</sup> Für andere Unterlagen gilt die verlängerte Schutzfrist von 50 Jahren, soweit sie besonders schützenswerte Personendaten enthalten.[^2]
 
 <sup>4</sup> Für die Verhandlungsprotokolle des Gesamtgerichts und der Leitungsorgane des Bundesgerichts gilt die verlängerte Schutzfrist von 50 Jahren.
 
@@ -93,7 +93,9 @@ In Verfahren, in welchen das Bundesgericht als Rechtsmittelinstanz entscheidet, 
 
 ###### Art. 8 Einsichtnahme während der Schutzfrist (Art. 13 BGA)
 
-<sup>1</sup> Einsicht während der Schutzfrist kann insbesondere gewährt werden, wenn
+<sup>1</sup>
+
+Einsicht während der Schutzfrist kann insbesondere gewährt werden, wenn:
 
 - a. die Einwilligung der betroffenen Personen vorliegt;
 - b. die betroffenen Personen seit mindestens drei Jahren tot sind;
@@ -166,7 +168,7 @@ Das Gesuch enthält:
 
 <sup>2</sup> Für zusätzliche Dienstleistungen sowie Reproduktionen werden die Kosten nach Aufwand in Rechnung gestellt.
 
-<sup>3</sup> Es gelten die Ansätze gemäss der Verordnung vom 24. August 1994[^2] des Bundesgerichts über die Verwaltungsgebühren.
+<sup>3</sup> Es gelten die Ansätze gemäss der Verordnung vom 24. August 1994[^3] des Bundesgerichts über die Verwaltungsgebühren.
 
 ## 3. Abschnitt: Rechtsschutz
 
@@ -174,19 +176,20 @@ Das Gesuch enthält:
 
 <sup>1</sup> Gegen die Verweigerung oder Einschränkung der Einsichtnahme kann Beschwerde bei der Rekurskommission des Bundesgerichts geführt werden; sie entscheidet endgültig.
 
-<sup>2</sup>  Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsverfahrensgesetzes[^3].
+<sup>2</sup>  Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsverfahrensgesetzes[^4].
 
 # 4. Kapitel: Schlussbestimmungen
 
 ###### Art. 17 Änderung bisherigen Rechts
 
-…[^4]
+…[^5]
 
 ###### Art. 18 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
 [^1]: SR 152.1
-[^2]: [AS 1994 2157, 1999 3009 Art. 17 Ziff. 2. AS 2006 5669 Art. 13 Ziff. 1]. Siehe heute: das R vom 31. März 2006 über die Verwaltungsgebühren des Bundesgerichts (SR 173.110.210.2]
-[^3]: SR 172.021
-[^4]: Die Änderungen können unter AS 1999 3009 konsultiert werden.
+[^2]: Fassung gemäss Ziff. I der V des BGer vom 9. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 758).
+[^3]: [AS 1994 2157, 1999 3009 Art. 17 Ziff. 2. AS 2006 5669 Art. 13 Ziff. 1]. Siehe heute: das R vom 31. März 2006 über die Verwaltungsgebühren des Bundesgerichts (SR 173.110.210.2]
+[^4]: SR 172.021
+[^5]: Die Änderungen können unter AS 1999 3009 konsultiert werden.

@@ -4,8 +4,8 @@ sr: "152.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/460"
 title: "Ordinanza del Tribunale federale del 27 settembre 1999 relativa all'applicazione della legge sull'archiviazione"
 lang: "it"
-version: "1999-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/460/19991001/it/xml/fedlex-data-admin-ch-eli-cc-1999-460-19991001-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/460/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1999-460-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del Tribunale federale relativa all’applicazione della legge sull’archiviazione
 
-del 27 settembre 1999 (Stato 1° ottobre 1999)
+del 27 settembre 1999 (Stato 1° gennaio 2024)
 
 Il Tribunale federale,
 
@@ -81,7 +81,7 @@ Nei procedimenti in cui il Tribunale federale decide quale istanza di ricorso, s
 
 <sup>2</sup> Gli atti di un processo soggiacciono al termine di protezione più lungo, di 50 anni, ai sensi dell’articolo 11 della legge sull’archiviazione, salvo che abbiano partecipato al procedimento esclusivamente enti o corporazioni di diritto pubblico.
 
-<sup>3</sup> Per gli altri documenti vige il termine di protezione di 50 anni, nella misura in cui contengano dati personali degni di particolare protezione o profili della personalità.
+<sup>3</sup> Per gli altri documenti vige il termine di protezione di 50 anni, nella misura in cui contengano dati personali degni di particolare protezione.[^2]
 
 <sup>4</sup> Per i verbali d’udienza della Corte plenaria o degli organi direttivi del Tribunale federale vige il termine di protezione di 50 anni.
 
@@ -168,7 +168,7 @@ La domanda deve contenere:
 
 <sup>2</sup> I costi di prestazioni ulteriori, come pure della riproduzione di documenti, sono fatturati in base al dispendio di tempo e di materiale.
 
-<sup>3</sup> Sono applicabili le tariffe determinate dall’ordinanza del 24 agosto 1994[^2] sulle tasse amministrative del Tribunale federale.
+<sup>3</sup> Sono applicabili le tariffe determinate dall’ordinanza del 24 agosto 1994[^3] sulle tasse amministrative del Tribunale federale.
 
 ## Sezione 3: Protezione giuridica
 
@@ -176,19 +176,20 @@ La domanda deve contenere:
 
 <sup>1</sup> Contro il diniego o la restrizione della consultazione può essere proposto ricorso dinanzi alla Commissione di ricorso del Tribunale federale; la decisione di quest’ultima è definitiva.
 
-<sup>2</sup> La procedura ha luogo secondo le disposizioni della legge federale sulla procedura amministrativa[^3].
+<sup>2</sup> La procedura ha luogo secondo le disposizioni della legge federale sulla procedura amministrativa[^4].
 
 # Capo quarto: Disposizioni finali
 
 ###### Art. 17 Modifiche del diritto previgente
 
-...[^4]
+...[^5]
 
 ###### Art. 18 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
 [^1]: RS 152.1
-[^2]: [RU 1994 2157, 1999 3009 art. 17 n. 2. RU 2006 5669 art. 13 n. 1]. Vedi ora: R del 31 mar. 2006 sulle tasse amministrative del Tribunale federale (RS 173.110.210.2).
-[^3]: RS 172.021
-[^4]: Le mod. possono essere consultate alla RU 1999 3009.
+[^2]: Nuovo testo giusta il n. I dell’O del TF del 9 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 758).
+[^3]: [RU 1994 2157, 1999 3009 art. 17 n. 2. RU 2006 5669 art. 13 n. 1]. Vedi ora: R del 31 mar. 2006 sulle tasse amministrative del Tribunale federale (RS 173.110.210.2).
+[^4]: RS 172.021
+[^5]: Le mod. possono essere consultate alla RU 1999 3009.

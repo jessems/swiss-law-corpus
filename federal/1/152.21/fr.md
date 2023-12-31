@@ -4,8 +4,8 @@ sr: "152.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/460"
 title: "Ordonnance du Tribunal fédéral du 27 septembre 1999 portant application de la loi fédérale sur l'archivage"
 lang: "fr"
-version: "1999-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/460/19991001/fr/xml/fedlex-data-admin-ch-eli-cc-1999-460-19991001-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/460/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-460-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du Tribunal fédéral <br>portant application de la loi fédérale sur l’archivage
 
-du 27 septembre 1999 (État le 1<sup>er</sup> octobre 1999)
+du 27 septembre 1999 (État le 1<sup>er</sup> janvier 2024)
 
 Le Tribunal fédéral suisse,
 
@@ -81,7 +81,7 @@ Pour les procédures dans lesquelles le Tribunal fédéral statue comme autorit�
 
 <sup>2</sup> Les actes des procédures sont soumis au délai de 50 ans au sens de l’art. 11 de la loi sur l’archivage, à l’exclusion des procédures dans lesquelles seules étaient parties des collectivités publiques ou des corporations de droit public.
 
-<sup>3</sup> Les autres documents sont soumis au délai de protection de 50 ans lorsqu’ils contiennent des données personnelles particulièrement sensibles ou des profils de personnalité.
+<sup>3</sup> Les autres documents sont soumis au délai de protection de 50 ans lorsqu’ils contiennent des données sensibles.[^2]
 
 <sup>4</sup> Les procès-verbaux des réunions plénières du Tribunal fédéral et de ses organes de direction sont soumis au délai de protection de 50 ans.
 
@@ -162,13 +162,13 @@ La demande contient:
 
 <sup>3</sup> Le requérant peut être invité à produire l’attestation écrite qu’il a pris connaissance des charges auxquelles la consultation a été subordonnée.
 
-###### Art. 15 Emoluments (art. 9 LAr)
+###### Art. 15 Émoluments (art. 9 LAr)
 
 <sup>1</sup> Les prestations de base du Tribunal fédéral pour la consultation de ses dossiers, la mise à disposition des archives et leur consultation dans les locaux du Tribunal fédéral, sont gratuits pour autant que cela soit compatible avec une conduite rationnelle de l’administration.
 
 <sup>2</sup> Les autres prestations, ainsi que les reproductions, sont facturées à raison des frais provoqués.
 
-<sup>3</sup> Les principes définis dans l’ordonnance du 24 août 1994 sur les émoluments administratifs du Tribunal fédéral[^2] s’appliquent.
+<sup>3</sup> Les principes définis dans l’ordonnance du 24 août 1994 sur les émoluments administratifs du Tribunal fédéral[^3] s’appliquent.
 
 ## Section 3 Protection juridique
 
@@ -176,19 +176,20 @@ La demande contient:
 
 <sup>1</sup> Le refus ou la limitation du droit de consulter les archives peut faire l’objet d’un recours auprès de la Commission de recours du Tribunal fédéral qui tranche définitivement.
 
-<sup>2</sup> La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^3].
+<sup>2</sup> La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^4].
 
 # Chapitre 4 Dispositions finales
 
 ###### Art. 17 Modification du droit en vigueur
 
-…[^4]
+…[^5]
 
 ###### Art. 18 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1999.
 
 [^1]: RS 152.1
-[^2]: RS 173.118.2
-[^3]: [RO 1994 2157, 1999 3009 art. 17 ch. 2. RO 2006 5669 art. 13 ch. 1]. Voir actuellement le R du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral (RS 173.110.210.2).
-[^4]: Les mod. peuvent être consultées au RO 1999 3009.
+[^2]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 758).
+[^3]: RS 173.118.2
+[^4]: [RO 1994 2157, 1999 3009 art. 17 ch. 2. RO 2006 5669 art. 13 ch. 1]. Voir actuellement le R du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral (RS 173.110.210.2).
+[^5]: Les mod. peuvent être consultées au RO 1999 3009.
