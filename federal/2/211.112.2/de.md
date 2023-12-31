@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Zivilstandsverordnung vom 28. April 2004 (ZStV)"
 short: "ZStV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2004-362-20230901-de-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2004-362-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Zivilstandsverordnung
 
 (ZStV)
 
-vom 28. April 2004 (Stand am 1. September 2023)
+vom 28. April 2004 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1403,7 +1403,7 @@ Die Daten werden nach dem hinterlegten Standardzeichensatz erfasst (ISO-Norm 885
 
 <sup>1</sup> Die Aufsichtsbehörden und das EAZW überwachen die Einhaltung des Datenschutzes und die Gewährleistung der Datensicherheit im Rahmen ihrer Aufsichts- und Inspektionstätigkeit (Art. 84 und 85). Sie sorgen dafür, dass Mängel beim Datenschutz und bei der Datensicherheit so rasch als möglich behoben werden.
 
-<sup>2</sup> Das EAZW lädt den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) zur Stellungnahme ein, bevor es eine Massnahme trifft, die Fragen des Datenschutzes und der Datensicherheit betrifft.[^257]
+<sup>2</sup> Das EAZW zieht den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten sowie das Bundesamt für Cybersicherheit bei.[^257]
 
 <sup>3</sup> Es zieht das Nationale Zentrum für Cybersicherheit bei.[^258]
 
@@ -2016,7 +2016,7 @@ Zugriffsrechte
 [^254]: Die Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. Sie ist auch im Internet auf der Homepage der Internationalen Organisation für Normung (www.iso.org) abrufbar.
 [^255]: SR 172.042.110
 [^256]: Fassung gemäss Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^257]: Fassung gemäss Anhang 2 Ziff. II 27 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^257]: Fassung gemäss Ziff. II 6 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^258]: Eingefügt durch Anhang 2 Ziff. II 27 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^259]: Eingefügt durch Anhang 2 Ziff. II 27 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^260]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
