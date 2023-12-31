@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Federal Act of 21 June 2019 on Public Procurement (PPA)"
 short: "PPA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2020-126-20220101-en-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2020-126-20240101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Public Procurement
 
 (PPA)
 
-of 21 June 2019 (Status as of 1 January 2022)
+of 21 June 2019 (Status as of 1 January 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -899,13 +899,13 @@ The repeal and amendment of other legislative instruments are covered in Annex 7
 
 ###### Art. 62 Transitional provision
 
-Award procedures initiated before the entry into force of this Act will be completed under existing law.
+Award procedures initiated before this Act comes into force shall be completed in accordance with the previous law.
 
 ###### Art. 63 Referendum and commencement
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
-<sup>2</sup> The Federal Council will determine the commencement date.
+<sup>2</sup> The Federal Council shall determine the commencement date.
 
 Commencement date: 1 January 2021[^19]
 
@@ -1182,7 +1182,7 @@ The legislative instruments below are amended as follows:
 [^19]: FCD of 12 Feb. 2020.
 [^20]: International Conv. of 14 June 1983 on the Harmonized Commodity Description and Coding System (SR 0.632.11).
 [^21]: Except arbitration and conciliation services.
-[^22]: The threshold values in Swiss francs apply for the years 2022 and 2023.
+[^22]: The threshold values in Swiss francs apply for the years 2024 and 2025.
 [^23]: SR 0.822.713.9
 [^24]: SR 0.822.719.7
 [^25]: SR 0.822.719.9

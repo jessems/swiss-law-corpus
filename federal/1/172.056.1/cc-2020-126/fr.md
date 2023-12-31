@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Loi fédérale du 21 juin 2019 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-126-20220101-fr-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-126-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les marchés publics
 
 (LMP)
 
-du 21 juin 2019 (État le 1<sup>er</sup> janvier 2022)
+du 21 juin 2019 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -149,7 +149,7 @@ La présente loi ne s’applique pas:
   - 2. passés conformément aux procédures ou conditions particulières fixées dans un accord international relatif au stationnement de troupes ou à la mise en œuvre conjointe d’un projet par les pays signataires,
   - 3. passés conformément aux procédures ou conditions particulières d’une organisation internationale ou cofinancés par des dons, des prêts ou d’autres aides au niveau international dans des cas où les procédures ou conditions applicables seraient incompatibles avec la présente loi,
   - 4. passés dans le cadre de la coopération internationale, si une procédure locale équivalente est appliquée dans l’État bénéficiaire;
-  - i. aux institutions de prévoyance de droit public de la Confédération.
+- i. aux institutions de prévoyance de droit public de la Confédération.
 
 <sup>2</sup> L’adjudicateur établit une documentation sur l’adjudication de chaque marché entrant dans l’une des catégories mentionnées à l’al. 1, let. h.
 
@@ -1155,7 +1155,7 @@ II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^32]
+…[^32]
 
 [^1]: RS 101
 [^2]: FF 2017 2013
@@ -1178,7 +1178,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^19]: ACF du 12 fév. 2020
 [^20]: Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (RS 0.632.11)
 [^21]: À l’exclusion des services d’arbitrage et de conciliation.
-[^22]: Les valeurs seuils en francs suisses sont valables pour les années 2022 et 2023.
+[^22]: Les valeurs seuils en francs suisses sont valables pour les années 2024 et 2025.
 [^23]: RS 0.822.713.9
 [^24]: RS 0.822.719.7
 [^25]: RS 0.822.719.9
