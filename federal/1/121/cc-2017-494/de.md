@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
 title: "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG)"
 short: "NDG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-494-20230901-de-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-494-20240101-de-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Nachrichtendienst
 
 (Nachrichtendienstgesetz, NDG)
 
-vom 25. September 2015 (Stand am 1. September 2023)
+vom 25. September 2015 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -99,7 +99,7 @@ Die Informationsbeschaffung und -bearbeitung des NDB dient:
   - 1. Terrorismus,
   - 2. verbotenem Nachrichtendienst,
   - 3. der Weiterverbreitung nuklearer, biologischer oder chemischer Waffen, einschliesslich ihrer Trägersysteme, sowie aller zur Herstellung dieser Waffen notwendigen zivil und militärisch verwendbaren Güter und Technologien (NBC-Proliferation) oder dem illegalen Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern,
-  - 4. Angriffen auf Informations-, Kommunikations-, Energie-, Transport- und weitere Infrastrukturen, die für das Funktionieren von Gesellschaft, Wirtschaft und Staat unerlässlich sind (kritische Infrastrukturen),
+  - 4.[^4] Angriffen auf die Trinkwasser- und Energieversorgung, Informations-, Kommunikations- und Transportinfrastrukturen sowie weitere Prozesse, Systeme und Einrichtungen, die essenziell für das Funktionieren der Wirtschaft beziehungsweise das Wohlergehen der Bevölkerung sind (kritische Infrastrukturen),
   - 5. gewalttätigem Extremismus;
 - b. zur Feststellung, Beobachtung und Beurteilung von sicherheitspolitisch bedeutsamen Vorgängen im Ausland;
 - c. zur Wahrung der Handlungsfähigkeit der Schweiz;
@@ -130,7 +130,7 @@ Der NDB trifft Massnahmen, um den Schutz und die Sicherheit seiner Mitarbeiterin
   - 3. Mitarbeiterinnen und Mitarbeitern von Unternehmen, die Dienstleistungen zugunsten des NDB in seinen Räumlichkeiten erbringen;
 - b. Raumkontrollen in den Einrichtungen des NDB durchführen, um zu überprüfen, ob die Vorschriften zum Schutz klassifizierter Informationen eingehalten werden;
 - c. Archiv-, Tresor- und Lagerräume sowie die Zutrittszonen zu den Räumlichkeiten des NDB mit Bildübertragungs- und Bildaufzeichnungsgeräten überwachen;
-- d. in Räumlichkeiten, die von ihm genutzt werden, störende Fernmeldeanlagen nach Artikel 34 Absatz 1<sup>ter</sup> des Fernmeldegesetzes vom 30. April 1997[^4] betreiben.
+- d. in Räumlichkeiten, die von ihm genutzt werden, störende Fernmeldeanlagen nach Artikel 34 Absatz 1<sup>ter</sup> des Fernmeldegesetzes vom 30. April 1997[^5] betreiben.
 
 <sup>2</sup> Der NDB betreibt ein gesichertes Computernetzwerk für seine Informationssysteme, die besonders gegen Zugriffe Unbefugter geschützt werden müssen.
 
@@ -197,7 +197,7 @@ Der NDB kann im Rahmen von Artikel 70 Absatz 1 Buchstabe f zum Vollzug dieses Ge
 
 - a. öffentlich zugängliche Medien;
 - b. öffentlich zugängliche Register von Behörden des Bundes und der Kantone;
-- c.[^5] von Privaten öffentlich zugänglich gemachte Personendaten;
+- c.[^6] von Privaten öffentlich zugänglich gemachte Personendaten;
 - d. in der Öffentlichkeit vorgetragene Äusserungen.
 
 ###### Art. 14 Beobachtungen an öffentlichen und allgemein zugänglichen Orten
@@ -216,7 +216,7 @@ Menschliche Quellen sind Personen, die:
 - b. für den NDB Dienstleistungen erbringen, die der Aufgabenerfüllung nach diesem Gesetz dienen;
 - c. den NDB bei der Beschaffung von Informationen unterstützen.
 
-<sup>2</sup> Der NDB kann menschliche Quellen für ihre Tätigkeit angemessen entschädigen. Sofern es für den Quellenschutz oder die weitere Informationsbeschaffung notwendig ist, gelten diese Entschädigungen weder als steuerbares Einkommen noch als Einkommen im Sinne des Bundesgesetzes vom 20. Dezember 1946[^6] über die Alters- und Hinterlassenenversicherung.
+<sup>2</sup> Der NDB kann menschliche Quellen für ihre Tätigkeit angemessen entschädigen. Sofern es für den Quellenschutz oder die weitere Informationsbeschaffung notwendig ist, gelten diese Entschädigungen weder als steuerbares Einkommen noch als Einkommen im Sinne des Bundesgesetzes vom 20. Dezember 1946[^7] über die Alters- und Hinterlassenenversicherung.
 
 <sup>3</sup> Der NDB trifft die notwendigen Massnahmen zum Schutz von Leib und Leben der menschlichen Quellen. Die Massnahmen können auch zugunsten von Personen getroffen werden, die den menschlichen Quellen nahestehen.
 
@@ -226,7 +226,7 @@ Menschliche Quellen sind Personen, die:
 
 ###### Art. 16 Personen- undSachfahndungsausschreibungen
 
-<sup>1</sup> Der NDB kann im automatisierten Polizeifahndungssystem nach Artikel 15 Absatz 1 des Bundesgesetzes vom 13. Juni 2008[^7] über die polizeilichen Informationssysteme des Bundes (BPI) sowie im nationalen Teil des Schengener Informationssystems nach Artikel 16 Absatz 2 BPI Personen und Fahrzeuge ausschreiben lassen.
+<sup>1</sup> Der NDB kann im automatisierten Polizeifahndungssystem nach Artikel 15 Absatz 1 des Bundesgesetzes vom 13. Juni 2008[^8] über die polizeilichen Informationssysteme des Bundes (BPI) sowie im nationalen Teil des Schengener Informationssystems nach Artikel 16 Absatz 2 BPI Personen und Fahrzeuge ausschreiben lassen.
 
 <sup>2</sup>
 
@@ -237,7 +237,7 @@ Die Ausschreibung einer Person oder eines Fahrzeugs ist nur zulässig, wenn begr
 - c. das Fahrzeug für eine anderweitige konkrete Bedrohung für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a benutzt wird;
 - d. das Feststellen des Aufenthalts einer Person oder eines Fahrzeugs notwendig ist, um weitere wichtige Landesinteressen nach Artikel 3 zu wahren.
 
-<sup>3</sup> Die Ausschreibung darf nicht vorgenommen werden, um das Fahrzeug einer Drittperson zu überwachen, die einer der in den Artikeln 171–173 der Strafprozessordnung (StPO)[^8] genannten Berufsgruppen angehört.
+<sup>3</sup> Die Ausschreibung darf nicht vorgenommen werden, um das Fahrzeug einer Drittperson zu überwachen, die einer der in den Artikeln 171–173 der Strafprozessordnung (StPO)[^9] genannten Berufsgruppen angehört.
 
 ## 2. Abschnitt: Legendierungen und Tarnidentitäten
 
@@ -292,7 +292,7 @@ Die Verwendung einer Tarnidentität zur Informationsbeschaffung ist nur gestatte
 Eine konkrete Bedrohung der inneren oder äusseren Sicherheit ist gegeben, wenn ein bedeutendes Rechtsgut wie Leib und Leben oder die Freiheit von Personen oder der Bestand und das Funktionieren des Staates betroffen ist und die Bedrohung ausgeht von:
 
 - a. terroristischen Aktivitäten im Sinne von Bestrebungen zur Beeinflussung oder Veränderung der staatlichen Ordnung, die durch Begehung oder Androhung von schweren Straftaten oder mit der Verbreitung von Furcht und Schrecken verwirklicht oder begünstigt werden sollen;
-- b. verbotenem Nachrichtendienst nach den Artikeln 272–274 und 301 des Strafgesetzbuchs (StGB)[^9] sowie den Artikeln 86 und 93 des Militärstrafgesetzes vom 13. Juni 1927[^10];
+- b. verbotenem Nachrichtendienst nach den Artikeln 272–274 und 301 des Strafgesetzbuchs (StGB)[^10] sowie den Artikeln 86 und 93 des Militärstrafgesetzes vom 13. Juni 1927[^11];
 - c. NBC-Proliferation oder illegalem Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern;
 - d. einem Angriff auf eine kritische Infrastruktur; oder
 - e. gewalttätig-extremistischen Aktivitäten im Sinne von Bestrebungen von Organisationen, welche die demokratischen und rechtsstaatlichen Grundlagen ablehnen und zum Erreichen ihrer Ziele Gewalttaten verüben, fördern oder befürworten.
@@ -301,7 +301,7 @@ Eine konkrete Bedrohung der inneren oder äusseren Sicherheit ist gegeben, wenn 
 
 <sup>4</sup> Sie können unaufgefordert Meldung erstatten, wenn sie eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Absatz 2 feststellen.
 
-<sup>5</sup> Der Bundesrat bestimmt in einer Verordnung die Organisationen, die zu Auskünften verpflichtet sind; darunter fallen namentlich Organisationen des öffentlichen und privaten Rechts, die nicht der Bundesverwaltung angehören, soweit sie Erlasse oder erstinstanzliche Verfügungen im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^11] erlassen oder soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen; ausgenommen sind Kantone.
+<sup>5</sup> Der Bundesrat bestimmt in einer Verordnung die Organisationen, die zu Auskünften verpflichtet sind; darunter fallen namentlich Organisationen des öffentlichen und privaten Rechts, die nicht der Bundesverwaltung angehören, soweit sie Erlasse oder erstinstanzliche Verfügungen im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^12] erlassen oder soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen; ausgenommen sind Kantone.
 
 ###### Art. 20 Besondere Auskunfts- und Meldepflicht
 
@@ -318,11 +318,11 @@ Die folgenden Behörden sind verpflichtet, dem NDB zur Erfüllung seiner Aufgabe
 - g. Behörden, die für den diplomatischen und konsularischen Verkehr zuständig sind;
 - h. Behörden, die für die Bewilligung des Verkehrs mit bestimmten Gütern zuständig sind;
 - i. Behörden, die für den Betrieb von Informatiksystemen zuständig sind;
-- j. Behörden, die zuständig sind für die Aufsicht über den Finanzmarkt und die Entgegennahme von Meldungen bei Verdacht auf Geldwäscherei in Fällen von Terrorfinanzierung und Finanzierung von NBC-Proliferationsaktivitäten nach Massgabe des Geldwäschereigesetzes vom 10. Oktober 1997[^12].
+- j. Behörden, die zuständig sind für die Aufsicht über den Finanzmarkt und die Entgegennahme von Meldungen bei Verdacht auf Geldwäscherei in Fällen von Terrorfinanzierung und Finanzierung von NBC-Proliferationsaktivitäten nach Massgabe des Geldwäschereigesetzes vom 10. Oktober 1997[^13].
 
 <sup>2</sup> Die Behörden nach Absatz 1 sind verpflichtet, gegenüber Dritten über das Ersuchen und die allfällige Auskunft Stillschweigen zu bewahren. Ausgenommen ist die Information von vorgesetzten Stellen und Aufsichtsorganen.
 
-<sup>3</sup> Die Behörden nach Absatz 1 erstatten unaufgefordert Meldung, wenn sie eine konkrete und schwere Bedrohung der inneren oder äusseren Sicherheit feststellen.[^13]
+<sup>3</sup> Die Behörden nach Absatz 1 erstatten unaufgefordert Meldung, wenn sie eine konkrete und schwere Bedrohung der inneren oder äusseren Sicherheit feststellen.[^14]
 
 <sup>4</sup> Der Bundesrat legt in einer nicht öffentlichen Liste fest, welche Vorgänge und Feststellungen dem NDB unaufgefordert zu melden sind. Er umschreibt den Umfang der Meldepflicht und das Verfahren der Auskunftserteilung.
 
@@ -334,7 +334,7 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>1</sup> Bei Meinungsverschiedenheiten zwischen dem NDB und einer anderen Einheit der Bundesverwaltung über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet die jeweils gemeinsame Aufsichtsbehörde endgültig.
 
-<sup>2</sup> Bei Meinungsverschiedenheiten zwischen dem NDB und einer Organisation, einem Organ oder einer Behörde, die oder das nicht der Bundesverwaltung angehört, über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet das Bundesverwaltungsgericht nach Artikel 36*a* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^14].
+<sup>2</sup> Bei Meinungsverschiedenheiten zwischen dem NDB und einer Organisation, einem Organ oder einer Behörde, die oder das nicht der Bundesverwaltung angehört, über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet das Bundesverwaltungsgericht nach Artikel 36*a* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^15].
 
 ###### Art. 23 Meldungen und Auskünfte von Dritten
 
@@ -361,7 +361,7 @@ Sofern es zum Erkennen, Verhindern oder Abwehren einer konkreten Bedrohung der i
 - a. von einer natürlichen oder juristischen Person, die gewerbsmässig Transporte durchführt oder Transportmittel zur Verfügung stellt oder vermittelt: Auskunft über eine von ihr erbrachte Leistung;
 - b. von privaten Betreiberinnen und Betreibern von Sicherheitsinfrastrukturen, insbesondere von Bildübertragungs- und Bildaufzeichnungsgeräten: die Herausgabe von Aufzeichnungen, einschliesslich Aufzeichnungen von Vorgängen auf öffentlichem Grund.
 
-<sup>2</sup> Der NDB kann ferner Auskünfte nach Artikel 15 des Bundesgesetzes vom 18. März 2016[^15] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) einholen.[^16]
+<sup>2</sup> Der NDB kann ferner Auskünfte nach Artikel 15 des Bundesgesetzes vom 18. März 2016[^16] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) einholen.[^17]
 
 ## 4. Abschnitt: Genehmigungspflichtige Beschaffungsmassnahmen
 
@@ -371,8 +371,8 @@ Sofern es zum Erkennen, Verhindern oder Abwehren einer konkreten Bedrohung der i
 
 Die folgenden Beschaffungsmassnahmen sind genehmigungspflichtig:
 
-- a.[^17] Überwachungen des Postverkehrs und des Fernmeldeverkehrs und Verlangen von Randdaten des Postverkehrs und des Fernmeldeverkehrs gemäss BÜPF[^18];
-- a<sup>bis</sup>.[^19] der Einsatz von besonderen technischen Geräten zur Überwachung des Fernmeldeverkehrs, um Übermittlungen zu erfassen oder eine Person oder Sache zu identifizieren oder deren Standort zu ermitteln, wenn Überwachungen nach Buchstabe a erfolglos geblieben sind, aussichtslos wären oder unverhältnismässig erschwert würden und die fernmelderechtlichen Bewilligungen für die besonderen technischen Geräte vorliegen;
+- a.[^18] Überwachungen des Postverkehrs und des Fernmeldeverkehrs und Verlangen von Randdaten des Postverkehrs und des Fernmeldeverkehrs gemäss BÜPF[^19];
+- a<sup>bis</sup>.[^20] der Einsatz von besonderen technischen Geräten zur Überwachung des Fernmeldeverkehrs, um Übermittlungen zu erfassen oder eine Person oder Sache zu identifizieren oder deren Standort zu ermitteln, wenn Überwachungen nach Buchstabe a erfolglos geblieben sind, aussichtslos wären oder unverhältnismässig erschwert würden und die fernmelderechtlichen Bewilligungen für die besonderen technischen Geräte vorliegen;
 - b. der Einsatz von Ortungsgeräten zur Feststellung des Standorts und der Bewegungen von Personen oder Sachen;
 - c. der Einsatz von Überwachungsgeräten, um das nicht öffentlich gesprochene Wort abzuhören oder aufzuzeichnen oder um Vorgänge an nicht öffentlichen oder nicht allgemein zugänglichen Orten zu beobachten oder aufzuzeichnen;
 - d.
@@ -401,7 +401,7 @@ Der NDB kann eine genehmigungspflichtige Beschaffungsmassnahme anordnen, wenn:
 
 <sup>1</sup> Der NDB kann auch gegenüber einer Drittperson eine genehmigungspflichtige Beschaffungsmassnahme anordnen, wenn begründete Anhaltspunkte vorliegen, dass die Person, über die Informationen beschafft werden sollen, Räumlichkeiten, Fahrzeuge oder Behältnisse der Drittperson oder deren Postadressen, Fernmeldeanschlüsse, Computersysteme oder Computernetzwerke benutzt, um Informationen zu übermitteln, zu empfangen oder aufzubewahren.
 
-<sup>2</sup> Die Massnahme darf nicht angeordnet werden, wenn die Drittperson einer der in den Artikeln 171–173 StPO[^20] genannten Berufsgruppen angehört.
+<sup>2</sup> Die Massnahme darf nicht angeordnet werden, wenn die Drittperson einer der in den Artikeln 171–173 StPO[^21] genannten Berufsgruppen angehört.
 
 ###### Art. 29 Genehmigungsverfahren
 
@@ -520,7 +520,7 @@ Beim Schutz der Quellen sind zu berücksichtigen:
 
 <sup>5</sup> Er kann Daten aus Beschaffungen im Ausland, die mit genehmigungspflichtigen Beschaffungsmassnahmen vergleichbar sind, gesondert abspeichern, wenn der Umfang der Daten, die Geheimhaltung oder die Sicherheit dies erfordert.
 
-<sup>6</sup> Die im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter des NDB sind während ihres Einsatzes nach dem Bundesgesetz vom 19. Juni 1992[^21] über die Militärversicherung gegen Krankheit und Unfall versichert.
+<sup>6</sup> Die im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter des NDB sind während ihres Einsatzes nach dem Bundesgesetz vom 19. Juni 1992[^22] über die Militärversicherung gegen Krankheit und Unfall versichert.
 
 <sup>7</sup> Der NDB sorgt für den Schutz seiner im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter.
 
@@ -624,7 +624,7 @@ Beabsichtigt der NDB, einen Auftrag zur Kabelaufklärung zu erteilen, so unterbr
 
 ###### Art. 44 Grundsätze
 
-<sup>1</sup> Der NDB und die kantonalen Vollzugsbehörden sind befugt, Personendaten, einschliesslich Personendaten, welche die Beurteilung des Gefährlichkeitsgrades einer Person erlauben, zu bearbeiten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht.[^22]
+<sup>1</sup> Der NDB und die kantonalen Vollzugsbehörden sind befugt, Personendaten, einschliesslich Personendaten, welche die Beurteilung des Gefährlichkeitsgrades einer Person erlauben, zu bearbeiten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht.[^23]
 
 <sup>2</sup> Der NDB kann Informationen, die sich als Desinformation oder Falschinformation herausstellen, weiter bearbeiten, wenn dies für die Beurteilung der Lage oder einer Quelle notwendig ist. Er kennzeichnet die betreffenden Daten als unrichtig.
 
@@ -654,7 +654,7 @@ Die interne Qualitätssicherungsstelle des NDB nimmt folgende Aufgaben wahr:
 
 ###### Art. 46 Datenbearbeitung in den Kantonen
 
-<sup>1</sup> Die kantonalen Vollzugsbehörden führen keine eigenen Datenbanken in Anwendung dieses Gesetzes.[^23]
+<sup>1</sup> Die kantonalen Vollzugsbehörden führen keine eigenen Datenbanken in Anwendung dieses Gesetzes.[^24]
 
 <sup>2</sup> Bearbeiten die Kantone Daten in eigener Zuständigkeit, so sorgen sie dafür, dass die kantonalen Daten keinen Hinweis auf Bestand und Inhalt der Bundesdaten enthalten.
 
@@ -745,7 +745,7 @@ Die folgenden Personen haben im Abrufverfahren Zugriff auf die nachstehenden Dat
 - a. die Mitarbeiterinnen und Mitarbeiter des NDB auf die Daten nach Absatz 3 Buchstaben a und b, sofern sie mit dem frühzeitigen Erkennen und Verhindern von Bedrohungen für die Schweiz und ihre Bevölkerung beauftragt sind;
 - b. die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden zur Erfüllung ihrer Aufgaben nach diesem Gesetz sowie zur Bearbeitung und Weitergabe ihrer Daten aus Vorabklärungen und ihrer Berichte an den NDB und an andere kantonale Vollzugsbehörden; Zugriff auf die Daten nach Absatz 3 Buchstabe c haben ausschliesslich die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörde, welche die Vorabklärungen durchgeführt hat, sowie die Mitarbeiterinnen und Mitarbeiter der Qualitätssicherungsstelle des NDB;
 - c. die Mitarbeiterinnen und Mitarbeiter des Bundesamtes für Polizei auf die Daten nach Absatz 3 Buchstabe a zur Durchführung sicherheits-, kriminal- und verwaltungspolizeilicher Aufgaben und zur Überprüfung von Verdachtsfällen von Geldwäscherei und Terrorfinanzierung bei Meldungen von schweizerischen Finanzinstituten;
-- d. die Mitarbeiterinnen und Mitarbeiter der für die Informations- und Objektsicherheit zuständigen Dienststelle des VBS auf die Daten nach Absatz 3 Buchstabe a zur Durchführung von Personensicherheitsprüfungen.
+- d.[^25] die Mitarbeiterinnen und Mitarbeiter der für die Durchführung der Personensicherheitsprüfungen zuständigen Fachstellen nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^26] auf die Daten nach Absatz 3 Buchstabe a zur Durchführung von Personensicherheitsprüfungen und von Prüfungen der Vertrauenswürdigkeit sowie zur Beurteilung des Gewaltpotenzials.
 
 ###### Art. 52 GEVER NDB
 
@@ -818,7 +818,7 @@ Es enthält:
 
 <sup>2</sup> Er sorgt dafür, dass aus genehmigungspflichtigen Beschaffungsmassnahmen stammende Personendaten, die keinen Bezug zur spezifischen Bedrohungslage aufweisen, nicht verwendet werden und spätestens 30 Tage nach Beendigung der Massnahme vernichtet werden.
 
-<sup>3</sup> Betrifft die genehmigungspflichtige Beschaffungsmassnahme eine Person, die einer der in den Artikeln 171–173 StPO[^24] genannten Berufsgruppen angehört, erfolgt die Aussonderung und Vernichtung der Daten, die keinen Bezug zur spezifischen Bedrohungslage aufweisen, unter der Leitung[^25] des Bundesverwaltungsgerichts. Betrifft die genehmigungspflichtige Beschaffungsmassnahme eine andere Person, sind Daten, zu denen einer Person gemäss den Artikeln 171–173 StPO ein Zeugnisverweigerungsrecht zusteht, ebenfalls zu vernichten.
+<sup>3</sup> Betrifft die genehmigungspflichtige Beschaffungsmassnahme eine Person, die einer der in den Artikeln 171–173 StPO[^27] genannten Berufsgruppen angehört, erfolgt die Aussonderung und Vernichtung der Daten, die keinen Bezug zur spezifischen Bedrohungslage aufweisen, unter der Leitung[^28] des Bundesverwaltungsgerichts. Betrifft die genehmigungspflichtige Beschaffungsmassnahme eine andere Person, sind Daten, zu denen einer Person gemäss den Artikeln 171–173 StPO ein Zeugnisverweigerungsrecht zusteht, ebenfalls zu vernichten.
 
 <sup>4</sup> Er kann im Einzelfall und unter Beachtung von Artikel 5 Absätze 5–8 Personendaten zusätzlich im dafür vorgesehenen Informationssystem nach Artikel 47 Absatz 1 ablegen, sofern sie Informationen enthalten, die für die Erfüllung der Aufgaben nach Artikel 6 Absatz 1 benötigt werden.
 
@@ -847,7 +847,7 @@ Der NDB stellt vor jeder Bekanntgabe von Personendaten oder Produkten sicher, da
 
 <sup>3</sup> Der NDB gibt Daten aus genehmigungspflichtigen Beschaffungsmassnahmen immer dann einer Strafverfolgungsbehörde bekannt, wenn sie konkrete Anhaltspunkte für eine Straftat enthalten, zu deren Verfolgung die Strafverfolgungsbehörde eine vergleichbare strafprozessuale Massnahme anordnen dürfte.
 
-<sup>4</sup> Der NDB weist die Strafverfolgungsbehörden auf die Herkunft der Daten hin. Das weitere Verfahren richtet sich nach der StPO[^26] oder dem Militärstrafprozess vom 23. März 1979[^27].
+<sup>4</sup> Der NDB weist die Strafverfolgungsbehörden auf die Herkunft der Daten hin. Das weitere Verfahren richtet sich nach der StPO[^29] oder dem Militärstrafprozess vom 23. März 1979[^30].
 
 ###### Art. 61 Bekanntgabe von Personendaten an ausländische Behörden
 
@@ -855,7 +855,7 @@ Der NDB stellt vor jeder Bekanntgabe von Personendaten oder Produkten sicher, da
 
 <sup>2</sup>
 
-Gewährleistet die Gesetzgebung des Empfängerstaates keinen angemessenen Datenschutz, so können Personendaten diesem Staat in Abweichung von Artikel 16 Absatz 1 des Datenschutzgesetzes vom 25. September 2020[^28] (DSG) nur bekannt gegeben werden, wenn die Schweiz mit ihm diplomatische Beziehungen pflegt und eine der folgenden Voraussetzungen erfüllt ist:[^29]
+Gewährleistet die Gesetzgebung des Empfängerstaates keinen angemessenen Datenschutz, so können Personendaten diesem Staat in Abweichung von Artikel 16 Absatz 1 des Datenschutzgesetzes vom 25. September 2020[^31] (DSG) nur bekannt gegeben werden, wenn die Schweiz mit ihm diplomatische Beziehungen pflegt und eine der folgenden Voraussetzungen erfüllt ist:[^32]
 
 - a. Die Schweiz ist aufgrund eines Gesetzes oder eines völkerrechtlichen Vertrags dazu verpflichtet, ihm die Personendaten bekannt zu geben.
 - b. Dies ist zur Wahrung eines überwiegenden öffentlichen Sicherheitsinteresses der Schweiz oder des Empfängerstaats wie der Verhinderung oder Aufklärung einer auch in der Schweiz strafbaren schweren Straftat notwendig.
@@ -867,7 +867,7 @@ Gewährleistet die Gesetzgebung des Empfängerstaates keinen angemessenen Datens
 
 <sup>4</sup> Er kann Personendaten im Abrufverfahren ausländischen Sicherheitsorganen bekannt geben, deren Staaten ein angemessenes Datenschutzniveau gewährleisten und mit denen die Schweiz einen Vertrag nach Artikel 70 Absatz 3 abgeschlossen hat.
 
-<sup>5</sup> Personendaten dürfen einem ausländischen Sicherheitsorgan nicht bekannt gegeben werden, wenn die betroffene Person dadurch der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Konvention vom 4. November 1950[^30] zum Schutze der Menschenrechte und Grundfreiheiten oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt wird.
+<sup>5</sup> Personendaten dürfen einem ausländischen Sicherheitsorgan nicht bekannt gegeben werden, wenn die betroffene Person dadurch der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Konvention vom 4. November 1950[^33] zum Schutze der Menschenrechte und Grundfreiheiten oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt wird.
 
 <sup>6</sup> Werden die Personendaten in einem rechtlichen Verfahren benötigt, so gelten die massgebenden Bestimmungen über die Rechtshilfe.
 
@@ -881,7 +881,7 @@ Die Bekanntgabe von Personendaten an Dritte ist nur zulässig, wenn:
 
 ###### Art. 63 Auskunftsrecht
 
-<sup>1</sup> Das Auskunftsrecht betreffend die Informationssysteme ELD, OSINT-Portal und Quattro P, betreffend die administrativen Daten in GEVER NDB sowie betreffend die Daten in den Speichersystemen nach den Artikeln 36 Absatz 5 und 58 richtet sich nach dem DSG[^31].
+<sup>1</sup> Das Auskunftsrecht betreffend die Informationssysteme ELD, OSINT-Portal und Quattro P, betreffend die administrativen Daten in GEVER NDB sowie betreffend die Daten in den Speichersystemen nach den Artikeln 36 Absatz 5 und 58 richtet sich nach dem DSG[^34].
 
 <sup>2</sup>
 
@@ -904,25 +904,25 @@ Verlangt eine Person Auskunft darüber, ob der NDB Daten über sie in den Inform
 
 <sup>1</sup> Der EDÖB führt auf Verlangen der gesuchstellenden Person die Prüfung nach Artikel 63 Absatz 3 durch.
 
-<sup>2</sup> Er teilt ihr mit, dass entweder in Bezug auf sie keine Daten unrechtmässig bearbeitet werden oder dass er bei der Datenbearbeitung oder betreffend den Aufschub der Auskunft Fehler festgestellt und eine Untersuchung nach Artikel 49 DSG[^32] eröffnet hat.[^33]
+<sup>2</sup> Er teilt ihr mit, dass entweder in Bezug auf sie keine Daten unrechtmässig bearbeitet werden oder dass er bei der Datenbearbeitung oder betreffend den Aufschub der Auskunft Fehler festgestellt und eine Untersuchung nach Artikel 49 DSG[^35] eröffnet hat.[^36]
 
-<sup>3</sup> …[^34]
+<sup>3</sup> …[^37]
 
-<sup>4</sup> Stellt er bei der Datenbearbeitung oder betreffend den Aufschub der Auskunft Fehler fest, so verfügt er, dass der NDB diese behebt.[^35]
+<sup>4</sup> Stellt er bei der Datenbearbeitung oder betreffend den Aufschub der Auskunft Fehler fest, so verfügt er, dass der NDB diese behebt.[^38]
 
-<sup>5</sup> Legt die gesuchstellende Person glaubhaft dar, dass ihr bei einem Aufschub der Auskunft ein erheblicher, nicht wiedergutzumachender Schaden erwächst, so kann der EDÖB verfügen, dass der NDB ausnahmsweise sofort Auskunft erteilt, sofern damit keine Gefährdung der inneren oder äusseren Sicherheit verbunden ist.[^36]
+<sup>5</sup> Legt die gesuchstellende Person glaubhaft dar, dass ihr bei einem Aufschub der Auskunft ein erheblicher, nicht wiedergutzumachender Schaden erwächst, so kann der EDÖB verfügen, dass der NDB ausnahmsweise sofort Auskunft erteilt, sofern damit keine Gefährdung der inneren oder äusseren Sicherheit verbunden ist.[^39]
 
-###### Art. 65[^37]
+###### Art. 65[^40]
 
 ###### Art. 66 Form der Mitteilung und Ausschluss von Rechtsmitteln
 
-<sup>1</sup> Die Mitteilungen nach den Artikeln 63 Absatz 3 und 64 Absatz 2 sind stets gleichlautend und werden nicht begründet.[^38]
+<sup>1</sup> Die Mitteilungen nach den Artikeln 63 Absatz 3 und 64 Absatz 2 sind stets gleichlautend und werden nicht begründet.[^41]
 
 <sup>2</sup> Sie können von den Betroffenen nicht mit einem Rechtsmittel angefochten werden.
 
 ###### Art. 67 Ausnahme vom Öffentlichkeitsprinzip
 
-Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^39] gilt nicht für den Zugang zu amtlichen Dokumenten betreffend die Informationsbeschaffung nach diesem Gesetz.
+Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^42] gilt nicht für den Zugang zu amtlichen Dokumenten betreffend die Informationsbeschaffung nach diesem Gesetz.
 
 ## 5. Abschnitt: Archivierung
 
@@ -930,7 +930,7 @@ Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^39] gilt nicht für den Zugang
 
 <sup>1</sup> Der NDB bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten und Akten dem Bundesarchiv zur Archivierung an. Daten und Akten des NDB archiviert das Bundesarchiv in besonders gesicherten Räumen. Sie unterliegen einer 50‑jährigen Schutzfrist.
 
-<sup>2</sup> Für Archivgut, das von ausländischen Sicherheitsdiensten stammt, kann der Bundesrat gemäss Artikel 12 des Archivierungsgesetzes vom 26. Juni 1998[^40] die Schutzfrist mehrmals befristet verlängern, wenn der betroffene ausländische Sicherheitsdienst Vorbehalte gegen eine allfällige Einsichtnahme geltend macht.
+<sup>2</sup> Für Archivgut, das von ausländischen Sicherheitsdiensten stammt, kann der Bundesrat gemäss Artikel 12 des Archivierungsgesetzes vom 26. Juni 1998[^43] die Schutzfrist mehrmals befristet verlängern, wenn der betroffene ausländische Sicherheitsdienst Vorbehalte gegen eine allfällige Einsichtnahme geltend macht.
 
 <sup>3</sup> Der NDB kann zur Einschätzung von konkreten Bedrohungen der inneren oder äusseren Sicherheit oder zur Wahrung eines anderen überwiegenden öffentlichen Interesses während der Schutzfrist im Einzelfall Personendaten einsehen, die er dem Bundesarchiv zur Archivierung übergeben hat.
 
@@ -1009,19 +1009,19 @@ Eine Organisation oder Gruppierung wird von der Beobachtungsliste gestrichen, we
 
 <sup>1</sup> Der Bundesrat kann eine Organisation oder Gruppierung verbieten, welche mittelbar oder unmittelbar terroristische oder gewalttätig-extremistische Aktivitäten propagiert, unterstützt oder in anderer Weise fördert und damit die innere oder äussere Sicherheit konkret bedroht.
 
-<sup>2</sup> Ein Verbot stützt sich auf einen die Organisation oder Gruppierung betreffenden Verbots- oder Sanktionsbeschluss der Vereinten Nationen; der Bundesrat konsultiert die für die Sicherheitspolitik zuständigen Kommissionen.[^41]
+<sup>2</sup> Ein Verbot stützt sich auf einen die Organisation oder Gruppierung betreffenden Verbots- oder Sanktionsbeschluss der Vereinten Nationen; der Bundesrat konsultiert die für die Sicherheitspolitik zuständigen Kommissionen.[^44]
 
 <sup>3</sup> Ein Verbot ist auf höchstens fünf Jahre zu befristen. Sind die Voraussetzungen nach Ablauf der Frist weiterhin erfüllt, so kann es jeweils um höchstens weitere fünf Jahre verlängert werden.
 
-<sup>4</sup> Wer sich auf dem Gebiet der Schweiz an einer nach Absatz 1 verbotenen Organisation oder Gruppierung beteiligt, sie personell oder materiell unterstützt, für sie oder ihre Ziele Propagandaaktionen organisiert, für sie anwirbt oder ihre Aktivitäten auf andere Weise fördert, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.[^42]
+<sup>4</sup> Wer sich auf dem Gebiet der Schweiz an einer nach Absatz 1 verbotenen Organisation oder Gruppierung beteiligt, sie personell oder materiell unterstützt, für sie oder ihre Ziele Propagandaaktionen organisiert, für sie anwirbt oder ihre Aktivitäten auf andere Weise fördert, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.[^45]
 
-<sup>4bis</sup> Das Gericht kann die Strafe nach Absatz 4 mildern (Art. 48*a*StGB[^43]), wenn die Täterin oder der Täter sich bemüht, die weitere Tätigkeit der Organisation oder Gruppierung zu verhindern.[^44]
+<sup>4bis</sup> Das Gericht kann die Strafe nach Absatz 4 mildern (Art. 48*a*StGB[^46]), wenn die Täterin oder der Täter sich bemüht, die weitere Tätigkeit der Organisation oder Gruppierung zu verhindern.[^47]
 
-<sup>5</sup> Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der Schweiz verhaftet und nicht ausgeliefert wird. Artikel 7 Absätze 4 und 5 StGB[^45] ist anwendbar.
+<sup>5</sup> Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der Schweiz verhaftet und nicht ausgeliefert wird. Artikel 7 Absätze 4 und 5 StGB[^48] ist anwendbar.
 
-<sup>6</sup> Die Verfolgung und die Beurteilung der Handlungen nach den Absätzen 4 und 5 unterstehen der Bundesgerichtsbarkeit.[^46]
+<sup>6</sup> Die Verfolgung und die Beurteilung der Handlungen nach den Absätzen 4 und 5 unterstehen der Bundesgerichtsbarkeit.[^49]
 
-<sup>7</sup> Die zuständigen Behörden teilen dem NDB sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich, unentgeltlich und in vollständiger Ausfertigung mit.[^47]
+<sup>7</sup> Die zuständigen Behörden teilen dem NDB sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich, unentgeltlich und in vollständiger Ausfertigung mit.[^50]
 
 ## 2. Abschnitt: Kontrolle und Aufsicht des NDB
 
@@ -1054,7 +1054,7 @@ Sie oder er kann vom Bundesrat vor Ablauf der Amtsdauer des Amtes enthoben werde
 
 <sup>3</sup> Sie konstituiert sich selbst. Sie regelt ihre Organisation und ihre Arbeitsmethoden in einer Geschäftsordnung.
 
-<sup>4</sup> Das Arbeitsverhältnis der Leiterin oder des Leiters sowie des Personals der unabhängigen Aufsichtsbehörde richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^48]. Die Leiterin oder der Leiter untersteht nicht dem Beurteilungssystem nach Artikel 4 Absatz 3 des Bundespersonalgesetzes.[^49]
+<sup>4</sup> Das Arbeitsverhältnis der Leiterin oder des Leiters sowie des Personals der unabhängigen Aufsichtsbehörde richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^51]. Die Leiterin oder der Leiter untersteht nicht dem Beurteilungssystem nach Artikel 4 Absatz 3 des Bundespersonalgesetzes.[^52]
 
 ###### Art. 78 Aufgaben, Informationsrechte und Empfehlungen der Aufsichtsbehörde
 
@@ -1066,7 +1066,7 @@ Sie oder er kann vom Bundesrat vor Ablauf der Amtsdauer des Amtes enthoben werde
 
 <sup>4</sup> Sie hat Zugang zu allen sachdienlichen Informationen und Unterlagen sowie Zutritt zu allen Räumlichkeiten der beaufsichtigten Stellen. Sie kann von den Unterlagen Kopien verlangen. Sie kann im Rahmen ihrer Aufsichtstätigkeit Auskünfte und Akteneinsicht bei anderen Stellen des Bundes und der Kantone verlangen, soweit diese Informationen einen Bezug zur Zusammenarbeit dieser Stellen mit den beaufsichtigten Stellen aufweisen.
 
-<sup>5</sup> Zur Erfüllung ihrer Aufsichtstätigkeit kann sie auf sämtliche Informationssysteme und Datenbanken der beaufsichtigten Stellen zugreifen; sie kann auch auf besonders schützenswerte Personendaten zugreifen. Sie darf die dabei erhobenen Daten nur bis zum Abschluss der Überprüfung speichern. Die Zugriffe auf die verschiedenen Informationssysteme und Datenbanken müssen vom Verantwortlichen protokolliert werden.[^50]
+<sup>5</sup> Zur Erfüllung ihrer Aufsichtstätigkeit kann sie auf sämtliche Informationssysteme und Datenbanken der beaufsichtigten Stellen zugreifen; sie kann auch auf besonders schützenswerte Personendaten zugreifen. Sie darf die dabei erhobenen Daten nur bis zum Abschluss der Überprüfung speichern. Die Zugriffe auf die verschiedenen Informationssysteme und Datenbanken müssen vom Verantwortlichen protokolliert werden.[^53]
 
 <sup>6</sup> Die unabhängige Aufsichtsbehörde teilt dem VBS das Resultat ihrer Überprüfungen schriftlich mit. Sie kann Empfehlungen aussprechen.
 
@@ -1101,7 +1101,7 @@ Der Bundesrat regelt:
 
 ###### Art. 81 Parlamentarische Oberaufsicht
 
-<sup>1</sup> Die parlamentarische Oberaufsicht über die Tätigkeit des NDB und der im Auftrag des Bundes handelnden kantonalen Vollzugsorgane zum Vollzug dieses Gesetzes obliegt in ihren jeweiligen Zuständigkeitsbereichen der GPDel und der Finanzdelegation nach Massgabe des Parlamentsgesetzes vom 13. Dezember 2002[^51].
+<sup>1</sup> Die parlamentarische Oberaufsicht über die Tätigkeit des NDB und der im Auftrag des Bundes handelnden kantonalen Vollzugsorgane zum Vollzug dieses Gesetzes obliegt in ihren jeweiligen Zuständigkeitsbereichen der GPDel und der Finanzdelegation nach Massgabe des Parlamentsgesetzes vom 13. Dezember 2002[^54].
 
 <sup>2</sup> Kantonale parlamentarische Aufsichtsorgane können den Vollzug nach Artikel 85 Absatz 1 überprüfen.
 
@@ -1115,7 +1115,7 @@ Der Bundesrat regelt:
 
 <sup>4</sup> Die kantonale Dienstaufsicht kann Einsicht nehmen in die Daten, die der Kanton im Auftrag des Bundes bearbeitet. Die Einsicht kann verweigert werden, wenn wesentliche Sicherheitsinteressen dies erfordern.
 
-<sup>5</sup> Der Bundesrat regelt das Einsichtsverfahren. Bei Streitigkeiten steht die Klage an das Bundesgericht nach Artikel 120 Absatz 1 Buchstabe b des Bundesgerichtsgesetzes vom 17. Juni 2005[^52] offen.
+<sup>5</sup> Der Bundesrat regelt das Einsichtsverfahren. Bei Streitigkeiten steht die Klage an das Bundesgericht nach Artikel 120 Absatz 1 Buchstabe b des Bundesgerichtsgesetzes vom 17. Juni 2005[^55] offen.
 
 <sup>6</sup> Der Bundesrat regelt die Unterstützung der kantonalen Dienstaufsicht durch Stellen des Bundes.
 
@@ -1129,7 +1129,7 @@ Der Bundesrat regelt:
 
 <sup>3</sup> Die Beschwerdefrist gegen die Anordnung einer genehmigungspflichtigen Beschaffungsmassnahme beginnt an dem Tag zu laufen, der auf den Erhalt der Mitteilung der Massnahme folgt.
 
-<sup>4</sup> Gegen Beschwerdeentscheide des Bundesverwaltungsgerichts ist die Beschwerde an das Bundesgericht zulässig. Das Verfahren richtet sich nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^53].
+<sup>4</sup> Gegen Beschwerdeentscheide des Bundesverwaltungsgerichts ist die Beschwerde an das Bundesgericht zulässig. Das Verfahren richtet sich nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^56].
 
 # 7. Kapitel: Schlussbestimmungen
 
@@ -1161,7 +1161,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 87 Koordination mit der Änderung vom 25. September 2015 des Zivildienstgesetzes
 
-…[^54]
+…[^57]
 
 ###### Art. 88 Referendum und Inkrafttreten
 
@@ -1169,7 +1169,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. September 2017[^55]
+Datum des Inkrafttretens: 1. September 2017[^58]
 
 Anhang
 
@@ -1179,68 +1179,71 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 3. Oktober 2008[^56] über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes wird aufgehoben.
+Das Bundesgesetz vom 3. Oktober 2008[^59] über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^57]
+…[^60]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
 [^3]: BBl 2014 2105
-[^4]: SR 784.10
-[^5]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^6]: SR 831.10
-[^7]: SR 361
-[^8]: SR 312.0
-[^9]: SR 311.0
-[^10]: SR 321.0
-[^11]: SR 172.021
-[^12]: SR 955.0
-[^13]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text (AS 2020 1057).
-[^14]: SR 173.32
-[^15]: SR 780.1
-[^16]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
+[^4]: Fassung gemäss Anhang 1 Ziff. 2 des Informationssicherheitsgesetz vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^5]: SR 784.10
+[^6]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^7]: SR 831.10
+[^8]: SR 361
+[^9]: SR 312.0
+[^10]: SR 311.0
+[^11]: SR 321.0
+[^12]: SR 172.021
+[^13]: SR 955.0
+[^14]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text (AS 2020 1057).
+[^15]: SR 173.32
+[^16]: SR 780.1
 [^17]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
-[^18]: SR 780.1
-[^19]: Eingefügt durch Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
-[^20]: SR 312.0
-[^21]: SR 833.1
-[^22]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^18]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
+[^19]: SR 780.1
+[^20]: Eingefügt durch Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
+[^21]: SR 312.0
+[^22]: SR 833.1
 [^23]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^24]: SR 312.0
-[^25]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-[^26]: SR 312.0
-[^27]: SR 322.1
-[^28]: SR 235.1
-[^29]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^30]: SR 0.101
+[^24]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^25]: Fassung gemäss Anhang 1 Ziff. 2 des Informationssicherheitsgesetz vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^26]: SR 128
+[^27]: SR 312.0
+[^28]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^29]: SR 312.0
+[^30]: SR 322.1
 [^31]: SR 235.1
-[^32]: SR 235.1
-[^33]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^34]: Aufgehoben durch Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^35]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^32]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^33]: SR 0.101
+[^34]: SR 235.1
+[^35]: SR 235.1
 [^36]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^37]: Aufgehoben durch Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^38]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^39]: SR 152.3
-[^40]: SR 152.1
-[^41]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^42]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^43]: SR 311.0
-[^44]: Eingefügt durch Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^45]: SR 311.0
-[^46]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^47]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^48]: SR 172.220.1
-[^49]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text (AS 2020 1057).
-[^50]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^51]: SR 171.10
-[^52]: SR 173.110
-[^53]: SR 173.110
-[^54]: Die Koordinationsbestimmung kann unter AS 2017 4095 konsultiert werden.
-[^55]: BRB vom 16. Aug. 2017
-[^56]: [AS 2009 6565; 2012 3745 Anhang Ziff. 1, 5525; 2014 3223]
-[^57]: Die Änderungen können unter AS 2017 4095 konsultiert werden.
+[^39]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^40]: Aufgehoben durch Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^41]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^42]: SR 152.3
+[^43]: SR 152.1
+[^44]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^45]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^46]: SR 311.0
+[^47]: Eingefügt durch Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^48]: SR 311.0
+[^49]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^50]: Fassung gemäss Anhang Ziff. II 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^51]: SR 172.220.1
+[^52]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text (AS 2020 1057).
+[^53]: Fassung gemäss Anhang 1 Ziff. II 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^54]: SR 171.10
+[^55]: SR 173.110
+[^56]: SR 173.110
+[^57]: Die Koordinationsbestimmung kann unter AS 2017 4095 konsultiert werden.
+[^58]: BRB vom 16. Aug. 2017
+[^59]: [AS 2009 6565; 2012 3745 Anhang Ziff. 1, 5525; 2014 3223]
+[^60]: Die Änderungen können unter AS 2017 4095 konsultiert werden.
