@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protocollo del 1996 del 7 novembre 1996 alla Convenzione del 1972 sulla prevenzione dell'inquinamento marino causato dallo scarico di rifiuti ed altre materie (con all.)"
 lang: "it"
-version: "2023-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20230115/it/xml/fedlex-data-admin-ch-eli-cc-2006-327-20230115-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-327-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Ratificato con strumenti depositati dalla Svizzera l’8 settembre 2000
 
 Entrato in vigore per la Svizzera il 24 marzo 2006
 
-(Stato 15 gennaio 2023)
+(Stato 1° gennaio 2024)
 
 Le Parti contraenti del presente Protocollo,
 
@@ -107,7 +107,16 @@ Le Parti contraenti vietano l’incenerimento in mare di rifiuti o altre materie
 
 ###### Art. 6 Esportazione di rifiuti o altre materie
 
-Le Parti contraenti non autorizzano l’esportazione di rifiuti o altre materie verso altri Paesi affinché vengano scaricati o inceneriti in mare.
+<sup>1.</sup> Le Parti contraenti non autorizzano l’esportazione di rifiuti o altre materie verso altri Paesi affinché vengano scaricati o inceneriti in mare.
+
+<sup>2.</sup>
+
+Nonostante le disposizioni del paragrafo 1, l’esportazione dei flussi di biossido di carbonio da eliminare conformemente all’Allegato 1 può essere effettuata, a condizione che sia stato concluso un accordo tra i Paesi interessati. Tale accordo prevede:
+
+- 2.1 la ripartizione delle responsabilità in materia di rilascio di permessi tra i Paesi che esportano i rifiuti e quelli che li ricevono, conformemente alle disposizioni del presente Protocollo e del diritto internazionale applicabile; e
+- 2.2 in caso di esportazione verso Parti non contraenti, disposizioni almeno equivalenti a quelle che figurano nel presente Protocollo, comprese quelle che vertono sul rilascio dei permessi e sulle relative condizioni volte ad assicurare il rispetto delle disposizioni dell’Allegato 2, al fine di garantire che l’accordo non deroghi agli obblighi di protezione e preservazione dell’ambiente marino cui sottostanno le Parti contraenti in virtù del presente Protocollo.
+
+La Parte contraente che conclude un tale accordo lo notifica all’Organizzazione.[^3]
 
 ###### Art. 7 Acque interne
 
@@ -373,7 +382,7 @@ Oltre alle funzioni già specificate negli articoli 10.5, 16.5, 21.4, 22.5 e 26.
   - 3. del deposito di ogni strumento di risoluzione, della data in cui questo strumento è stato ricevuto e della data in cui la risoluzione diventa effettiva;
 - 2. trasmette copie certificate conformi del presente Protocollo a tutti gli Stati che hanno firmato il presente Protocollo o che vi hanno aderito.
 
-<sup>3.</sup> Dall’entrata in vigore del presente Protocollo, il Segretario generale ne trasmette una copia certificata conforme al Segretariato dell’Organizzazione delle Nazioni Unite per la sua registrazione e pubblicazione conformemente all’articolo 102 dello Statuto delle Nazioni Unite[^3].
+<sup>3.</sup> Dall’entrata in vigore del presente Protocollo, il Segretario generale ne trasmette una copia certificata conforme al Segretariato dell’Organizzazione delle Nazioni Unite per la sua registrazione e pubblicazione conformemente all’articolo 102 dello Statuto delle Nazioni Unite[^4].
 
 ###### Art. 29 Testi autentici
 
@@ -401,7 +410,7 @@ Allegato 1
 
 2. Lo scarico di rifiuti o altre materie elencati nei paragrafi 1.3. e 1.6 può essere programmato a condizione che i materiali che rischiano di produrre rifiuti vaganti o di contribuire in altro modo all’inquinamento dell’ambiente marino vengano allontanati nella maggior misura possibile, e a condizione che i materiali scaricati in mare non costituiscano un ostacolo serio alla pesca o alla navigazione.
 
-3. Nonostante quanto precede, le materie enumerate nei paragrafi 1.1–1.7 i cui livelli di radioattività sono superiori alle concentrazioni minime (esenti da provvedimenti) definite dall’AIEA[^4] e adottate dalle Parti contraenti non devono essere considerate scaricabili in mare; si presuppone, inoltre, che dopo un termine di 25 anni a partire dal 20 febbraio 1994, poi ad intervalli regolari di 25 anni, le Parti contraenti effettuino uno studio scientifico di tutte le scorie radioattive e di tutte le altre materie radioattive eccetto le scorie e materie altamente radioattive, tenendo conto anche di altri fattori che ritengono utili, e che esse riesaminino il divieto di scarico di tali sostanze conformemente alle procedure enunciate nell’articolo 22.
+3. Nonostante quanto precede, le materie enumerate nei paragrafi 1.1–1.7 i cui livelli di radioattività sono superiori alle concentrazioni minime (esenti da provvedimenti) definite dall’AIEA[^5] e adottate dalle Parti contraenti non devono essere considerate scaricabili in mare; si presuppone, inoltre, che dopo un termine di 25 anni a partire dal 20 febbraio 1994, poi ad intervalli regolari di 25 anni, le Parti contraenti effettuino uno studio scientifico di tutte le scorie radioattive e di tutte le altre materie radioattive eccetto le scorie e materie altamente radioattive, tenendo conto anche di altri fattori che ritengono utili, e che esse riesaminino il divieto di scarico di tali sostanze conformemente alle procedure enunciate nell’articolo 22.
 
 4. Lo scarico dei flussi di biossido di carbonio di cui al paragrafo 1.7 può essere presa in considerazione solo se:
 
@@ -644,11 +653,10 @@ Campo d’applicazione il 21 marzo 2019
 | Uruguay | 17 dicembre | 2013 A | 16 gennaio | 2014 |
 | Vanuatu | 18 febbraio | 1999 A | 24 marzo | 2006 |
 | Yemen | 24 gennaio | 2011 A | 23 febbraio | 2011 |
-| * | Riserve e dichiarazioni. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Il Prot. non vale per la Regione amministrativa speciale (RAS) Macao. |  |  |  |
-| <sup>b</sup> | Il Prot. non vale per le Isole Färöer. |  |  |  |
+| * Riserve e dichiarazioni.<br>I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non vale per la Regione amministrativa speciale (RAS) Macao.<sup>b</sup> Il Prot. non vale per le Isole Färöer. |  |  |  |  |
 
 [^1]: RU 2006 2047
 [^2]: RS 0.814.287
-[^3]: RS 0.120
-[^4]: Agenzia Internazionale dell’Energia Atomica.
+[^3]: Introdotto dalla Ris. della 4a Riunione delle Parti contraenti del 30 ott. 2009, applicata provvisoriamente dalla Svizzera dal 1° gen. 2024 (RU 2024 57).
+[^4]: RS 0.120
+[^5]: Agenzia Internazionale dell’Energia Atomica.

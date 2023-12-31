@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protokoll von 1996 vom 7. November 1996 zum Übereinkommen von 1972 über die Verhütung der Meeresverschmutzung durch das Einbringen von Abfällen und anderen Stoffen (mit Anlagen)"
 lang: "de"
-version: "2023-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20230115/de/xml/fedlex-data-admin-ch-eli-cc-2006-327-20230115-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2006-327-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 8. September 2000
 
 In Kraft getreten für die Schweiz am 24. März 2006
 
-(Stand am 15. Januar 2023)
+(Stand am 1. Januar 2024)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -109,7 +109,16 @@ Die Vertragsparteien verbieten die Verbrennung von Abfällen oder sonstigen Stof
 
 ###### Art. 6 Ausfuhr von Abfällen oder sonstigen Stoffen
 
-Die Vertragsparteien erlauben nicht die Ausfuhr von Abfällen oder sonstigen Stoffen in andere Länder zum Zweck einer Einbringung oder Verbrennung auf See.
+<sup>1.</sup> Die Vertragsparteien erlauben nicht die Ausfuhr von Abfällen oder sonstigen Stoffen in andere Länder zum Zweck einer Einbringung oder Verbrennung auf See.
+
+<sup>2.</sup>
+
+Ungeachtet des Absatzes 1 kann die Ausfuhr von Kohlendioxidströmen zum Zweck der Beseitigung nach Anlage 1 erfolgen, sofern die betroffenen Länder eine Übereinkunft geschlossen oder eine Abmachung getroffen haben. Eine solche Übereinkunft oder Abmachung muss Folgendes beinhalten:
+
+- 2.1 die Bestätigung und Verteilung der Zuständigkeiten für die Erlaubniserteilung zwischen dem Ausfuhr- und dem Empfängerland im Einklang mit diesem Protokoll und anderen anwendbaren Regeln des Völkerrechts; sowie
+- 2.2 im Fall der Ausfuhr an Nichtvertragsparteien Bestimmungen, die den in diesem Protokoll enthaltenen mindestens gleichwertig sind, einschliesslich derer betreffend die Erteilung von Erlaubnissen und die hierfür geltenden Bedingungen zur Einhaltung der Bestimmungen der Anlage 2, um sicherzustellen, dass die Übereinkunft oder Abmachung nicht von den nach diesem Protokoll bestehenden Verpflichtungen der Vertragsparteien zum Schutz und zur Erhaltung der Meeresumwelt abweicht.
+
+Eine Vertragspartei, die eine solche Übereinkunft schliesst oder Abmachung trifft, notifiziert dies der Organisation.[^3]
 
 ###### Art. 7 Innere Gewässer
 
@@ -371,7 +380,7 @@ Zusätzlich zu den in den Artikeln 10 Absatz 5, 16 Absatz 5, 21 Absatz 4, 22 Abs
   - 3. die Hinterlegung von Urkunden zur Kündigung dieses Protokolls unter Angabe ihres Eingangsdatums sowie des Tages, an dem die Kündigung wirksam wird.
 - 2. Übermittlung beglaubigter Abschriften dieses Protokolls an alle Staaten, die dieses Protokoll unterzeichnet haben oder ihm beigetreten sind.
 
-<sup>3.</sup> Sobald dieses Protokoll in Kraft tritt, übermittelt der Generalsekretär dem Sekretariat der Vereinten Nationen eine beglaubigte gleichlautende Abschrift zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^3].
+<sup>3.</sup> Sobald dieses Protokoll in Kraft tritt, übermittelt der Generalsekretär dem Sekretariat der Vereinten Nationen eine beglaubigte gleichlautende Abschrift zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^4].
 
 ###### Art. 29 Verbindlicher Wortlaut
 
@@ -399,7 +408,7 @@ Anlage 1
 
 2. Für die in den Absätzen 1.3 und 1.6 aufgeführten Abfälle oder sonstigen Stoffe kann ein Einbringen erwogen werden, sofern die höchstmögliche Menge an Materialien, die zu schwimmendem Abfall (Treibsel) werden oder auf sonstige Weise zur Verschmutzung der Meeresumwelt beitragen können, entfernt worden ist und die eingebrachten Materialien keine ernsthafte Gefahr für die Fischerei oder die Schifffahrt darstellen.
 
-3. Unbeschadet der vorstehenden Bestimmungen kommen die in den Absätzen 1.1 bis 1.7 aufgeführten Materialien mit Radioaktivitätswerten oberhalb der deminimis‑Konzentration (Freigrenzen), wie sie von der IAEO[^4] festgelegt und von den Vertragsparteien angenommen wurden, nicht für eine Einbringung in Frage; des weiteren wird vorausgesetzt, dass die Vertragsparteien innerhalb von 25 Jahren ab dem 20. Februar 1994 und jeweils nach weiteren 25 Jahren eine wissenschaftliche Studie über alle radioaktiven Abfälle und sonstigen radioaktiven Stoffe mit Ausnahme hochgradig radioaktiver Abfälle oder Stoffe durchführen, wobei nach dem Ermessen der Vertragsparteien andere Faktoren zu berücksichtigen sind, und dass sie das Verbot des Einbringens solcher Stoffe nach den in Artikel 22 genannten Verfahren überprüfen.
+3. Unbeschadet der vorstehenden Bestimmungen kommen die in den Absätzen 1.1 bis 1.7 aufgeführten Materialien mit Radioaktivitätswerten oberhalb der deminimis‑Konzentration (Freigrenzen), wie sie von der IAEO[^5] festgelegt und von den Vertragsparteien angenommen wurden, nicht für eine Einbringung in Frage; des weiteren wird vorausgesetzt, dass die Vertragsparteien innerhalb von 25 Jahren ab dem 20. Februar 1994 und jeweils nach weiteren 25 Jahren eine wissenschaftliche Studie über alle radioaktiven Abfälle und sonstigen radioaktiven Stoffe mit Ausnahme hochgradig radioaktiver Abfälle oder Stoffe durchführen, wobei nach dem Ermessen der Vertragsparteien andere Faktoren zu berücksichtigen sind, und dass sie das Verbot des Einbringens solcher Stoffe nach den in Artikel 22 genannten Verfahren überprüfen.
 
 4. Für die in Absatz 1.7 genannten Kohlendioxidströme kann ein Einbringen nur dann erwogen werden, wenn folgende Voraussetzungen erfüllt sind:
 
@@ -641,12 +650,13 @@ Geltungsbereich am 21. März 2019
 | Jersey | 15. Dezember | 1998 | 24. März | 2006 |
 | Kaimaninseln | 15. Dezember | 1998 | 24. März | 2006 |
 | Montserrat | 15. Dezember | 1998 | 24. März | 2006 |
-| St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | 15. Dezember | 1998 | 24. März | 2006 |
+| St. Helena und Nebengebiete <br> Ascension und Tristan da <br> Cunha) | 15. Dezember | 1998 | 24. März | 2006 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Publications bezogen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, eingesehen werden. |  |  |  |  |
 | <sup>a</sup> Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Macao. |  |  |  |  |
 | <sup>b</sup> Das Protokoll gilt nicht für die Färöer. |  |  |  |  |
 
 [^1]: AS 2006 2047
 [^2]: SR 0.814.287; veröffentlicht unter dem Titel: Übereink. über die Verhütung der Meeresverschmutzung durch das Versenken von Abfällen und anderen Stoffen.
-[^3]: SR 0.120
-[^4]: Internationale Atomenergie Organisation
+[^3]: Eingefügt durch die Entschliessung der 4. Vertragsparteienkonferenz vom 30. Okt. 2009, vorläufig angewendet von der Schweiz ab 1. Jan. 2024 (AS 2024 57).
+[^4]: SR 0.120
+[^5]: Internationale Atomenergie Organisation
