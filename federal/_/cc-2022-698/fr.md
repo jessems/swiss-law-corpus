@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
 title: "Ordonnance du 19 octobre 2022 sur le casier judiciaire informatique VOSTRA (Ordonnance sur le casier judiciaire, OCJ)"
 short: "OCJ"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2022-698-20230123-fr-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-698-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur le casier judiciaire informatique VOSTRA
 
 (Ordonnance sur le casier judiciaire, OCJ)
 
-du 19 octobre 2022 (État le 23 janvier 2023)
+du 19 octobre 2022 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -162,7 +162,7 @@ L’application externe est reliée à une interface de VOSTRA si les conditions
 La sécurité des données est régie notamment par:
 
 - a. l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^5];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^6].
+- b.[^6] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^7].
 
 <sup>2</sup> Les autorités raccordées prennent dans leur domaine des mesures organisationnelles et techniques appropriées pour garantir la sécurité des données. Les autorités cantonales raccordées veillent notamment à la mise en œuvre, dans leur domaine de compétence, de prescriptions minimales en matière de sécurité informatique (protection informatique de base) équivalentes à celles de l’administration fédérale.
 
@@ -176,13 +176,13 @@ La sécurité des données est régie notamment par:
 
 ###### Art. 13 Journalisation
 
-<sup>1</sup> Tout traitement de données dans VOSTRA est journalisé conformément à l’art. 4 OPDo[^7].
+<sup>1</sup> Tout traitement de données dans VOSTRA est journalisé conformément à l’art. 4 OPDo[^8].
 
-<sup>2</sup> Les consultations sont journalisées conformément à l’art. 25 LCJ, en sus de la journalisation prévue à l’art. 4 OPDo[^8].
+<sup>2</sup> Les consultations sont journalisées conformément à l’art. 25 LCJ, en sus de la journalisation prévue à l’art. 4 OPDo[^9].
 
 ###### Art. 14 Communication de données anonymisées (art. 15 LCJ)
 
-<sup>1</sup> Le traitement de données personnelles anonymisées de VOSTRA à des fins de recherche, de planification et de statistique est régi par l’art. 39 de la loi fédérale du 25 septembre 2020 sur la protection des données[^9].
+<sup>1</sup> Le traitement de données personnelles anonymisées de VOSTRA à des fins de recherche, de planification et de statistique est régi par l’art. 39 de la loi fédérale du 25 septembre 2020 sur la protection des données[^10].
 
 <sup>2</sup> Le Service du casier judiciaire statue sur les demandes correspondantes.
 
@@ -198,7 +198,7 @@ Les catégories et champs de données d’identification sont énumérés à l�
 
 ###### Art. 16 Conditions applicables à la saisie des infractions en cas de verdict de culpabilité sans peine (art. 18, al. 1, let. c, ch. 1 et 3, 3<sup>e</sup> tiret, et al. 2, LCJ)
 
-<sup>1</sup> Si, en application de l’art. 52 CP[^10] ou d’une disposition analogue d’une loi spéciale, l’auteur d’un crime ou d’un délit est reconnu coupable, mais qu’aucune peine n’est prononcée parce que sa culpabilité et les conséquences de son acte sont peu importantes, ni l’infraction ni ses conséquences juridiques ne sont enregistrées dans VOSTRA.
+<sup>1</sup> Si, en application de l’art. 52 CP[^11] ou d’une disposition analogue d’une loi spéciale, l’auteur d’un crime ou d’un délit est reconnu coupable, mais qu’aucune peine n’est prononcée parce que sa culpabilité et les conséquences de son acte sont peu importantes, ni l’infraction ni ses conséquences juridiques ne sont enregistrées dans VOSTRA.
 
 <sup>2</sup> Si l’auteur d’une contravention est reconnu coupable, mais qu’aucune peine n’est prononcée parce que sa culpabilité et les conséquences de son acte sont peu importantes, ni la contravention ni ses conséquences juridiques ne sont enregistrées dans VOSTRA, même si le jugement porte aussi sur d’autres infractions donnant lieu à la saisie dans VOSTRA.
 
@@ -233,13 +233,13 @@ Si aucune des conditions de l’al. 1 n’est remplie, la mention de l’infract
 
 <sup>3</sup> La catégorie de référence désigne la classe d’infractions à laquelle appartient l’acte sanctionné dans le jugement étranger, à titre d’aide à l’interprétation des formulaires de communication, souvent remplis dans une langue étrangère.
 
-<sup>4</sup> Le Service du casier judiciaire définit les catégories de référence en se basant sur les titres du CP[^11] et du CPM[^12] et sur les autres domaines du droit.
+<sup>4</sup> Le Service du casier judiciaire définit les catégories de référence en se basant sur les titres du CP[^12] et du CPM[^13] et sur les autres domaines du droit.
 
 <sup>5</sup> Aucune catégorie de référence n’est enregistrée pour les jugements étrangers saisis dans VOSTRA avant l’entrée en vigueur de la LCJ.
 
 ###### Art. 20 Saisie des sanctions (art. 20, al. 1, let. f, LCJ)
 
-<sup>1</sup> Si un jugement doit être saisi, toutes les sanctions prévues par le CP[^13], le CPM[^14] ou le DPMin[^15] et toutes les peines accessoires prévues par d’autres lois fédérales qui y sont prononcées doivent être enregistrées, sous réserve de l’al. 2.
+<sup>1</sup> Si un jugement doit être saisi, toutes les sanctions prévues par le CP[^14], le CPM[^15] ou le DPMin[^16] et toutes les peines accessoires prévues par d’autres lois fédérales qui y sont prononcées doivent être enregistrées, sous réserve de l’al. 2.
 
 <sup>2</sup>
 
@@ -267,7 +267,7 @@ Les catégories et champs de données relatifs aux jugements qui doivent être s
 
 Les décisions ultérieures suivantes doivent être saisies dans VOSTRA:
 
-- a. la libération conditionnelle de l’exécution d’une peine privative de liberté ou d’une privation de liberté, y compris les peines de substitution (art. 86 CP[^16], art. 28, al. 1, DPMin[^17]);
+- a. la libération conditionnelle de l’exécution d’une peine privative de liberté ou d’une privation de liberté, y compris les peines de substitution (art. 86 CP[^17], art. 28, al. 1, DPMin[^18]);
 - b.
   les décisions relatives à la mise à l’épreuve dont est assortie la libération conditionnelle de l’exécution d’une peine au sens de la let. a, soit:
   - 1. la révocation de la libération conditionnelle (art. 89, al. 1, CP, art. 89, al. 2, 4<sup>e</sup> phrase, CP en relation avec l’art. 95, al. 5, CP, art. 89, al. 3, CP en relation avec l’art. 95, al. 5, CP, art. 95, al. 5, CP, art. 31, al. 1, DPMin),
@@ -301,7 +301,7 @@ Les décisions ultérieures suivantes doivent être saisies dans VOSTRA:
   - 13. la levée de la mesure avec ordre d’exécution de la peine privative de liberté (art. 62*a,* al. 1, let. c, CP);
 - e.
   la libération définitive:
-  - 1. d’une peine privative de liberté entièrement exécutée (art. 88 CP), si une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique au sens du CP ou du CPM[^18] est prononcée dans le jugement ou dans une décision ultérieure se rapportant à ce jugement et que le sursis ou le sursis partiel a été révoqué au cours de l’exécution du jugement,
+  - 1. d’une peine privative de liberté entièrement exécutée (art. 88 CP), si une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique au sens du CP ou du CPM[^19] est prononcée dans le jugement ou dans une décision ultérieure se rapportant à ce jugement et que le sursis ou le sursis partiel a été révoqué au cours de l’exécution du jugement,
   - 2. d’une mesure thérapeutique institutionnelle (art. 62*b,* al. 1, CP, art. 62*b,* al. 2, CP, art. 47, al. 1, CPM),
   - 3. d’un internement (art. 64*a,* al. 5, CP);
 - f.
@@ -349,12 +349,12 @@ Les décisions ultérieures suivantes doivent être saisies dans VOSTRA:
   - 12. la levée des règles de conduite (art. 67*c,* al. 8, CP en relation avec l’art. 95, al. 4, let. c, CP, art. 50*c,* al. 8, CPM en relation avec l’art. 95, al. 4, let. c, CP),
   - 13. la modification des règles de conduite (art. 67*c,* al. 8, CP en relation avec l’art. 95, al. 4, let. c, CP, art. 50*c,* al. 8, CPM en relation avec l’art. 95, al. 4, let. c, CP);
 - m. la grâce (art. 383 CP, art. 232*a* CPM) et l’amnistie (art. 384 CP, art. 232*e* CPM);
-- n. l’exequatur (art. 106 de la loi du 20 mars 1981 sur l’entraide pénale internationale[^19]);
+- n. l’exequatur (art. 106 de la loi du 20 mars 1981 sur l’entraide pénale internationale[^20]);
 - o.
   les décisions relatives à une expulsion, soit:
   - 1. le report de l’exécution de l’expulsion (art. 66*d* CP),
   - 2. la levée du report de l’exécution de l’expulsion (art. 66*d* CP);
-- p. l’infliction ultérieure d’une peine au sens de l’art. 100<sup>ter</sup>, ch. 4, CP dans la version du 18 mars 1971[^20].
+- p. l’infliction ultérieure d’une peine au sens de l’art. 100<sup>ter</sup>, ch. 4, CP dans la version du 18 mars 1971[^21].
 
 <sup>2</sup> Les catégories et champs de données relatifs aux décisions ultérieures qui doivent être saisies sont énumérés à l’annexe 3 avec les profils de consultation correspondants.
 
@@ -400,7 +400,7 @@ Les catégories et champs de données générées par le système qui sont enreg
 | c. toutes les semaines, <br>aux autorités d’exécution des mesures compétentes, <br>des avis au sens de l’art. 23, al. 1, let. c, LCJ, <br>lorsque la fin d’une mesure institutionnelle ou d’un traitement ambulatoire n’est pas encore enregistrée dans VOSTRA 5 ans après que la mesure ou le traitement a été ordonné, <br>puis, au besoin, le même avis à intervalles de 5 ans: | pour que ces autorités vérifient si la mesure est encore en cours d’exécution et saisissent a posteriori une décision relative à la fin de la mesure, si elle fait défaut (décision ultérieure), en vue du calcul des délais au terme desquels le jugement cesse de figurer sur l’extrait du casier judiciaire au sens de l’art. 30, al. 3, let. b, ou 38, al. 4, let. b, LCJ; |
 | d. tous les ans, <br>au Service du casier judiciaire, <br>des avis signalant qu’une personne inscrite dans VOSTRA a atteint l’âge de 80, 85, 90 ou 95 ans durant l’année concernée: | pour que ce service vérifie si la personne concernée est encore en vie conformément à l’art. 29, al. 3, LCJ et élimine au besoin son dossier conformément à l’art. 29, al. 1, LCJ; |
 | e. sans délai,<br>au Service du casier judiciaire,<br>des avis au sens de l’art. 23, al. 1, let. d, LCJ,<br>lorsque la Centrale de compensation (CdC) refuse l’attribution automatique d’un numéro AVS à une identité principale saisie dans VOSTRA ou refuse la modification d’attributs principaux: | pour que ce service corrige les données d’identification ou attribue les données pénales à une autre personne; |
-| f. toutes les semaines, <br>à toutes les autorités chargées de l’exécution de jugements ou de décisions ultérieures concernant une sanction privative de liberté saisis dans VOSTRA, <br>des avis au sens de l’art. 23, al. 1, let. e, LCJ, <br>lorsqu’est nouvellement saisie une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique prévue par le CP[^21] ou le CPM[^22] prononcée en Suisse à l’encontre de la personne concernée, à l’exception des interdictions au sens de l’art. 67, al. 3 ou 4, CP ou de l’art. 50, al. 3 ou 4, CPM prononcées à vie et sans possibilité d’en réduire la durée, ou<br>lorsqu’est nouvellement saisie une sanction privative de liberté ou la fin de l’exécution d’une sanction privative de liberté à l’encontre d’une personne déjà frappée d’une telle interdiction: | pour que ces autorités saisissent dans VOSTRA les dates de début et de fin d’exécution de toutes les sanctions privatives de liberté du dossier au sens de l’art. 20, al. 2, LCJ, afin que le système puisse calculer le temps pendant lequel l’interdiction ne court pas selon l’art. 67*c,* al. 2, CP ou l’art. 50*c,* al. 2, CPM; |
+| f. toutes les semaines, <br>à toutes les autorités chargées de l’exécution de jugements ou de décisions ultérieures concernant une sanction privative de liberté saisis dans VOSTRA, <br>des avis au sens de l’art. 23, al. 1, let. e, LCJ, <br>lorsqu’est nouvellement saisie une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique prévue par le CP[^22] ou le CPM[^23] prononcée en Suisse à l’encontre de la personne concernée, à l’exception des interdictions au sens de l’art. 67, al. 3 ou 4, CP ou de l’art. 50, al. 3 ou 4, CPM prononcées à vie et sans possibilité d’en réduire la durée, ou<br>lorsqu’est nouvellement saisie une sanction privative de liberté ou la fin de l’exécution d’une sanction privative de liberté à l’encontre d’une personne déjà frappée d’une telle interdiction: | pour que ces autorités saisissent dans VOSTRA les dates de début et de fin d’exécution de toutes les sanctions privatives de liberté du dossier au sens de l’art. 20, al. 2, LCJ, afin que le système puisse calculer le temps pendant lequel l’interdiction ne court pas selon l’art. 67*c,* al. 2, CP ou l’art. 50*c,* al. 2, CPM; |
 | g. toutes les semaines, <br>au Service du casier judiciaire, <br>les avis signalant l’élimination d’un dossier contenant l’indication visée à l’annexe 2, ch. 3.4.5.5: | pour que ce service détruise les documents qu’il conserve concernant l’approbation de la demande visant le calcul d’un délai pour l’élimination au sens de l’art. 30, al. 2, let. n, *in fine*, LCJ; |
 | h. au moins tous les ans, <br>aux autorités compétentes en matière d’exécution des expulsions, <br>les avis signalant tous les jugements suisses dans lesquels est prononcée une expulsion et pour lesquels aucune date de départ n’est enregistrée dans VOSTRA 5 ans après que l’expulsion a été ordonnée: | pour que ces autorités saisissent dans VOSTRA les données relatives à l’exécution concernant le début de la durée de l’expulsion (annexe 2, ch. 3.4.5.2 et 3.4.5.3); |
 | i. toutes les semaines, <br>au Service du casier judiciaire, <br>les avis signalant qu’une nouvelle confiscation a été enregistrée: | pour que ce service vérifie les conditions d’enregistrement au sens de l’art. 20, al. 2, let. b, et transmette les copies électroniques des jugements au sens de l’art. 61 LCJ et de l’art. 57 de la présente ordonnance; |
@@ -477,7 +477,7 @@ Les jugements, les décisions ultérieures et les données relatives à l’exé
 | d. la traduction, dans les autres langues utilisées dans VOSTRA, de la version originale déjà enregistrée des interdictions d’exercer une activité, des interdictions de contact et des interdictions géographiques: | dans les 10 jours ouvrables suivant la réception du jugement par les services de traduction compétents de la Confédération; |
 | e. les copies électroniques visées à l’art. 22 LCJ: | en même temps que les données structurées auxquelles elles se rapportent; |
 | f. les copies électroniques des prononcés motivés après leur entrée en force au sens de l’art. 23, al. 2: | dans les 10 jours ouvrables suivant la rédaction du prononcé; |
-| g. les données relatives au temps pendant lequel une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique au sens du CP[^23] ou du CPM[^24] ne court pas au sens de l’art. 20, al. 2, LCJ: | dans les 10 jours ouvrables suivant le début ou la fin de l’exécution de la sanction privative de liberté ou, si l’autorité compétente ignorait qu’une interdiction avait été prononcée, dans les 10 jours ouvrables suivant la réception de l’avis généré par VOSTRA; |
+| g. les données relatives au temps pendant lequel une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique au sens du CP[^24] ou du CPM[^25] ne court pas au sens de l’art. 20, al. 2, LCJ: | dans les 10 jours ouvrables suivant le début ou la fin de l’exécution de la sanction privative de liberté ou, si l’autorité compétente ignorait qu’une interdiction avait été prononcée, dans les 10 jours ouvrables suivant la réception de l’avis généré par VOSTRA; |
 | h. les données nécessaires pour calculer la durée d’une expulsion de Suisse et visées à l’art. 20, al. 3, let. a, LCJ: | dans les 10 jours ouvrables suivant le jour où l’autorité compétente a eu connaissance de la raison du départ; |
 | i. l’approbation d’une demande visant le calcul d’un délai pour l’éliminationau sens de l’art. 30, al. 2, let. n, *in fine*, LCJ: | immédiatement. |
 
@@ -658,7 +658,7 @@ Les données système visées à l’art. 24 qui peuvent être consultées sont 
 
 ###### Art. 48 Extraits destinés aux particuliers et extraits spéciaux munis d’une signature électronique
 
-Toute personne qui demande un extrait destiné aux particuliers ou un extrait spécial peut exiger, au lieu d’un extrait imprimé, un extrait muni d’une signature électronique règlementée ou d’un cachet électronique règlementé au sens de la loi du 18 mars 2016 sur la signature électronique[^25].
+Toute personne qui demande un extrait destiné aux particuliers ou un extrait spécial peut exiger, au lieu d’un extrait imprimé, un extrait muni d’une signature électronique règlementée ou d’un cachet électronique règlementé au sens de la loi du 18 mars 2016 sur la signature électronique[^26].
 
 ###### Art. 49 Validation des extraits destinés aux particuliers et des extraits spéciaux vierges
 
@@ -672,7 +672,7 @@ Toute personne qui demande un extrait destiné aux particuliers ou un extrait sp
 
 <sup>1</sup>
 
-Dans le cadre de la mise en œuvre de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^26] et en application de l’art. 46, let. f, ch. 2, et h, LCJ, les services cantonaux des migrations et le Secrétariat d’État aux migrations (SEM) peuvent utiliser les données du casier judiciaire dans les buts suivants:
+Dans le cadre de la mise en œuvre de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^27] et en application de l’art. 46, let. f, ch. 2, et h, LCJ, les services cantonaux des migrations et le Secrétariat d’État aux migrations (SEM) peuvent utiliser les données du casier judiciaire dans les buts suivants:
 
 - a. pour examiner les conditions d’entrée en Suisse et l’octroi de visas;
 - b. pour examiner l’octroi, la prolongation et la révocation des autorisations de séjour de courte durée, des autorisations de séjour, des autorisations d’établissement et des autorisations pour les frontaliers;
@@ -680,12 +680,12 @@ Dans le cadre de la mise en œuvre de la loi fédérale du 16 décembre 2005 sur
 - d. pour octroyer l’autorisation d’exercer une activité lucrative ou de participer à un programme d’occupation pour les requérants d’asile;
 - e. pour examiner le prononcé ou la suspension de l’interdiction d’entrée en Suisse;
 - f. pour examiner le prononcé ou la levée de l’admission provisoire;
-- g. pour exécuter les renvois et les expulsions au sens de l’art. 68 LEI ainsi que les expulsions au sens des art. 66*a* ou 66*a*<sup>bis</sup> CP[^27] ou 49*a* ou 49*a*<sup>bis</sup> CPM[^28], et notamment pour examiner les mesures de contrainte;
+- g. pour exécuter les renvois et les expulsions au sens de l’art. 68 LEI ainsi que les expulsions au sens des art. 66*a* ou 66*a*<sup>bis</sup> CP[^28] ou 49*a* ou 49*a*<sup>bis</sup> CPM[^29], et notamment pour examiner les mesures de contrainte;
 - h. pour examiner les demandes d’établissement de documents de voyage et d’octroi de visas de retour.
 
 <sup>2</sup>
 
-Dans le cadre de la mise en œuvre de la loi du 26 juin 1998 sur l’asile[^29] et en application de l’art. 46, let. f, ch. 3, LCJ, le SEM peut utiliser les données du casier judiciaire dans les buts suivants:
+Dans le cadre de la mise en œuvre de la loi du 26 juin 1998 sur l’asile[^30] et en application de l’art. 46, let. f, ch. 3, LCJ, le SEM peut utiliser les données du casier judiciaire dans les buts suivants:
 
 - a. pour examiner l’octroi, la révocation ou l’extinction de l’asile ou de la qualité de réfugié;
 - b. pour examiner l’octroi, la révocation ou l’extinction de la protection provisoire;
@@ -751,13 +751,13 @@ Les émoluments sont majorés:
 
 - a. en cas d’envoi recommandé: de 5 francs par envoi;
 - b. en cas d’envoi par un service d’expédition à l’étranger: de 40 francs par envoi;
-- c. en cas de légalisation de l’extrait par la Chancellerie fédérale: pour chaque extrait, des émoluments prévus à l’art. 18 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^30].
+- c. en cas de légalisation de l’extrait par la Chancellerie fédérale: pour chaque extrait, des émoluments prévus à l’art. 18 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^31].
 
 <sup>4</sup> Tous les autres débours sont inclus dans le montant des émoluments, notamment les frais afférents aux prestations de tiers, ceux liés au trafic des paiements et au recouvrement, les frais de transmission et de communication et le coût de l’exécution des demandes.
 
 <sup>5</sup> Les émoluments versés ne sont pas remboursés.
 
-<sup>6</sup> Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^31] s’appliquent au demeurant.
+<sup>6</sup> Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^32] s’appliquent au demeurant.
 
 ## Section 4 Communication automatique de données du casier judiciaire à des autorités
 
@@ -776,7 +776,7 @@ Sur la base de cette liste, VOSTRA signale chaque jour au SIPA via l’interface
 
 ###### Art. 56 Communication aux autorités compétentes en matière de circulation routière (art. 60 LCJ)
 
-<sup>1</sup> VOSTRA signale chaque jour au Service du casier judiciaire les jugements suisses dans lesquels est prononcée une interdiction de conduire au sens de l’art. 67*e*CP[^32] ou de l’art. 50*e*CPM[^33], lorsque cette interdiction est nouvellement saisie ou modifiée.
+<sup>1</sup> VOSTRA signale chaque jour au Service du casier judiciaire les jugements suisses dans lesquels est prononcée une interdiction de conduire au sens de l’art. 67*e*CP[^33] ou de l’art. 50*e*CPM[^34], lorsque cette interdiction est nouvellement saisie ou modifiée.
 
 <sup>2</sup> La communication apparaît dans VOSTRA au même endroit que les avis générés par le système visés à l’art. 25.
 
@@ -831,7 +831,7 @@ VOSTRA communique chaque jour au SYMIC, via une interface électronique, les don
 
 ###### Art. 60 Communication aux offices cantonaux des armes (art. 63 LCJ)
 
-<sup>1</sup> Le système d’information harmonisé relatif à l’acquisition et à la possession d’armes à feu visé à l’art. 32*a*, al. 3, de la loi du 20 juin 1997 sur les armes (LArm)[^34] communique chaque jour à VOSTRA, via une interface électronique, la liste actualisée des numéros AVS des personnes qui y sont enregistrées, avec pour chacune de ces personnes le canton dont les offices des armes traitent des données la concernant.
+<sup>1</sup> Le système d’information harmonisé relatif à l’acquisition et à la possession d’armes à feu visé à l’art. 32*a*, al. 3, de la loi du 20 juin 1997 sur les armes (LArm)[^35] communique chaque jour à VOSTRA, via une interface électronique, la liste actualisée des numéros AVS des personnes qui y sont enregistrées, avec pour chacune de ces personnes le canton dont les offices des armes traitent des données la concernant.
 
 <sup>2</sup>
 
@@ -1136,10 +1136,10 @@ Annexe 2
 | 3.3.4.2 Autres mesures accessoires au sursis<br>soit assistance de probation, personne d’accompagnement, règles de conduite ou traitement ambulatoire | — | Extraits 1 à 4 | Tous les extraits |
 | 3.3.5 En cas de sursis partiel:<br>quotité de la partie de la peine avec sursis (comme aux ch. 3.3.1 et 3.3.2) | — | Extraits 1 à 4 | Tous les extraits |
 | 3.3.6 En cas d’amende:<br>peine privative de liberté de substitution prononcée dans le jugement et sa durée totale au sens du ch. 3.3.1 | — | Extraits 1 à 4 | Tous les extraits |
-| 3.3.7 En cas de réprimande qualifiée au sens de l’art. 22, al. 1, DPMin[^35]:<br>données relatives au délai d’épreuve au sens du ch. 3.3.4.1 <br>et indication de la désignation d’une personne d’accompagnement ou de l’imposition de règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
-| 3.3.7 En cas d’interdiction d’exercer une profession ordonnée en application de l’art. 54, al. 1, CP dans la version du 5 octobre 1950[^36]:<br>données visées au ch. 3.4.4 | — | Extraits 1 à 4 | Tous les extraits |
+| 3.3.7 En cas de réprimande qualifiée au sens de l’art. 22, al. 1, DPMin[^36]:<br>données relatives au délai d’épreuve au sens du ch. 3.3.4.1 <br>et indication de la désignation d’une personne d’accompagnement ou de l’imposition de règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
+| 3.3.7 En cas d’interdiction d’exercer une profession ordonnée en application de l’art. 54, al. 1, CP dans la version du 5 octobre 1950[^37]:<br>données visées au ch. 3.4.4 | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4 Données complémentaires relatives à des mesures<br>(en plus des indications visées au ch. 3.1): |  |  |  |
-| 3.4.1 En cas de mesure thérapeutique ordonnée à l’encontre d’un adulte, d’internement au sens de l’art. 43, ch. 1, par. 2, CP dans la version du 18 mars 1971[^37] ou de mesure ordonnée en application des art. 12 à 15 DPMin:<br>indication selon laquelle l’exécution de la peine est ou non suspendue au profit de la mesure | — | Extraits 1 à 4 | Tous les extraits |
+| 3.4.1 En cas de mesure thérapeutique ordonnée à l’encontre d’un adulte, d’internement au sens de l’art. 43, ch. 1, par. 2, CP dans la version du 18 mars 1971[^38] ou de mesure ordonnée en application des art. 12 à 15 DPMin:<br>indication selon laquelle l’exécution de la peine est ou non suspendue au profit de la mesure | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4.2 En cas de traitement ambulatoire:<br>indication de l’imposition d’une assistance de probation, de l’assignation d’une personne d’accompagnement ou de l’imposition de règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4.3 En cas d’interdiction de conduire:<br>durée de l’interdiction (en jours, mois et années) | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4.4 En cas d’interdiction d’exercer une activité, d’interdiction de contact et d’interdiction géographique: |  |  |  |
@@ -1149,7 +1149,7 @@ Annexe 2
 | 3.4.4.2 Données relatives à la durée de l’interdiction: |  |  |  |
 | 3.4.4.2.1 Durée initiale selon le dispositif du jugement<br>soit le nombre d’années, de mois, de semaines, de jours et d’heures, ou «à vie», ou «durée indéterminée» | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4.4.2.2 Données relatives à la période de validité de l’interdiction<br>soit la date à laquelle l’interdiction entre en force<br>et la date jusqu’à laquelle elle aura effet selon le dispositif du jugement | — | Extraits 1 à 4 | Tous les extraits |
-| 3.4.4.2.3 Le cas échéant, données relatives au temps pendant lequel l’interdiction ne court pas selon l’art. 67*c,* al. 2, CP ou l’art. 50*c,* al. 2, CPM[^38]<br>soit la date de début de l’exécution, la date de fin de l’exécution et l’autorité qui saisit les données | — | Extrait 1<br>(les dates pertinentes peuvent aussi être consultées dans la rubrique «Informations complémentaires» de l’identité principale selon l’annexe 1, ch. 1.4.7.3.2) | Aucun extrait |
+| 3.4.4.2.3 Le cas échéant, données relatives au temps pendant lequel l’interdiction ne court pas selon l’art. 67*c,* al. 2, CP ou l’art. 50*c,* al. 2, CPM[^39]<br>soit la date de début de l’exécution, la date de fin de l’exécution et l’autorité qui saisit les données | — | Extrait 1<br>(les dates pertinentes peuvent aussi être consultées dans la rubrique «Informations complémentaires» de l’identité principale selon l’annexe 1, ch. 1.4.7.3.2) | Aucun extrait |
 | 3.4.4.2.4 Le cas échéant, nouvelle date fixée pour le début de l’interdiction selon l’art. 67*c*, al. 3, CP ou l’art. 50*c*, al. 3, CPM, si elle influe sur le calcul des délais | X | —<br>(peut être consultée dans la rubrique «Informations complémentaires» de l’identité principale selon l’annexe 1, ch. 1.4.7.3.1) | Aucun extrait |
 | 3.4.4.2.5 Date à laquelle l’interdiction devrait cesser d’avoir effet<br>soit la date à laquelle l’interdiction n’aura plus effet selon les indications disponibles <br>ou l’indication selon laquelle la date de fin de l’interdiction ne peut pas être calculée | X | —<br>(peut être consultée dans la rubrique «Informations complémentaires» de l’identité principale selon l’annexe 1, ch. 1.4.7.3.3) | Tous les extraits |
 | 3.4.4.3 Autres mesures ordonnées (pendant la durée de l’interdiction)<br>soit l’indication de l’imposition d’une assistance de probation, de l’assignation d’une personne d’accompagnement ou de l’imposition de règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
@@ -1233,7 +1233,7 @@ Annexe 3
 | 2.1 Si la décision ultérieure la mentionne:<br>durée du solde de la peine<br>en années, mois, semaines et jours | — | Extraits 1 à 4 | Tous les extraits |
 | 2.2 Si la décision ultérieure ne la mentionne pas:<br>indication selon laquelle la durée du solde de la peine est inconnue | — | Extraits 1 à 4 | Aucun extrait |
 | 3. Pour les décisions ultérieures «**Amnistie**»: |  |  |  |
-| 3.1 Indication selon laquelle l’amnistie entraîne ou non la libération immédiate<br>(en vue du calcul de la nouvelle date à laquelle commence à courir l’interdiction selon l’art. 67*c*, al. 3, CP[^39]) | — | Extraits 1 à 4 | Tous les extraits |
+| 3.1 Indication selon laquelle l’amnistie entraîne ou non la libération immédiate<br>(en vue du calcul de la nouvelle date à laquelle commence à courir l’interdiction selon l’art. 67*c*, al. 3, CP[^40]) | — | Extraits 1 à 4 | Tous les extraits |
 | 4. Pour les décisions ultérieures «**Modification de la mesure**»:<br>(nouvelle mesure prononcée en même temps que la levée de l’ancienne mesure; ne s’applique pas aux interdictions d’exercer une activité, interdictions de contact et interdictions géographiques) |  |  |  |
 | 4.1 Désignation de la mesure levée | — | Extraits 1 à 4 | Tous les extraits |
 | 4.2 Désignation de la nouvelle mesure | — | Extraits 1 à 4 | Tous les extraits |
@@ -1335,7 +1335,7 @@ Annexe 3
 | 27.1 Désignation de la mesure ordonnée a posteriori | — | Extraits 1 à 4 | Tous les extraits |
 | 27.2 Conséquences sur l’exécution du solde de la peine<br>soit la suspension de l’exécution du solde de la peine au profit de cette mesure ultérieure, l’exemption de l’exécution du solde de la peine, l’exécution du solde de la peine ou la mention de l’absence de toute donnée à ce sujet | — | Extraits 1 à 4 | Tous les extraits<br>(sauf si «pas de données») |
 | 27.3 Autres mesures accessoires à la mesure ultérieure<br>soit assistance de probation, personne d’accompagnement ou règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
-| 28. Pour les décisions ultérieures «**Infliction ultérieure d’une peine au sens de l’art. 100****<sup>ter</sup>****, ch. 4, CP dans la version du 18 mars 1971**[^40]»:<br>(décision ultérieure relevant de l’ancien droit) |  |  |  |
+| 28. Pour les décisions ultérieures «**Infliction ultérieure d’une peine au sens de l’art. 100****<sup>ter</sup>****, ch. 4, CP dans la version du 18 mars 1971**[^41]»:<br>(décision ultérieure relevant de l’ancien droit) |  |  |  |
 | 28.1 Durée de la peine privative de liberté ferme relevant de l’ancien droit<br>en années, mois, semaines et jours | — | Extraits 1 à 4 | Tous les extraits |
 | 29. Pour les décisions ultérieures «**Non-révocation**»:<br>(se réfère à la décision de ne pas révoquer le sursis ou le sursis partiel à l’exécution d’une peine ou d’une mesure malgré l’échec de la mise à l’épreuve) |  |  |  |
 | 29.1 Désignation de la sanction que l’on renonce à révoquer | — | Extraits 1 à 4 | Tous les extraits |
@@ -1744,53 +1744,54 @@ Annexe 10
 
 I
 
-L’ordonnance du 29 septembre 2006 sur le casier judiciaire[^41] est abrogée.
+L’ordonnance du 29 septembre 2006 sur le casier judiciaire[^42] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^42]
+…[^43]
 
 [^1]: RS 330
 [^2]: RS 311.0
 [^3]: RS 311.1
 [^4]: RS 321.0
 [^5]: RS 235.11. Le renvoi a été adapté au 1er sept. 2023 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^6]: RS 120.73
-[^7]: RS 235.11. Le renvoi a été adapté au 1er sept. 2023 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^8]: Le renvoi a été adapté au 1er sept. 2023 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^9]: RS 235.1. Le renvoi a été adapté au 1er sept. 2023 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^10]: RS 311.0
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 15 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^7]: RS 128.1
+[^8]: RS 235.11. Le renvoi a été adapté au 1er sept. 2023 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^9]: Le renvoi a été adapté au 1er sept. 2023 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^10]: RS 235.1. Le renvoi a été adapté au 1er sept. 2023 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^11]: RS 311.0
-[^12]: RS 321.0
-[^13]: RS 311.0
-[^14]: RS 321.0
-[^15]: RS 311.1
-[^16]: RS 311.0
-[^17]: RS 311.1
-[^18]: RS 321.0
-[^19]: RS 351.1
-[^20]: RO 1971 777
-[^21]: RS 311.0
-[^22]: RS 321.0
-[^23]: RS 311.0
-[^24]: RS 321.0
-[^25]: RS 943.03
-[^26]: RS 142.20
-[^27]: RS 311.0
-[^28]: RS 321.0
-[^29]: RS 142.31
-[^30]: RS 172.041.0
-[^31]: RS 172.041.1
-[^32]: RS 311.0
-[^33]: RS 321.0
-[^34]: RS 514.54
-[^35]: RS 311.1
-[^36]: RO 1951 1
-[^37]: RO 1971 777
-[^38]: RS 321.0
-[^39]: RS 311.0
-[^40]: RO 1971 777
-[^41]: [RO 2006 4503; 2008 51, 6305 annexe ch. 13; 2009 6937 annexe 4 ch. II 13; 2010 5971 ch. I 2; 2011 3637 annexe ch. II 2; 2012 6071 ch. II; 2014 4461; 2017 563 ch. I 10, 4151 annexe 4 ch. II 4; 2018 4779; 2020 2929 art. 55; 2021 132 annexe ch. 15]
-[^42]: Les mod. peuvent être consultées au RO 2022 698.
+[^12]: RS 311.0
+[^13]: RS 321.0
+[^14]: RS 311.0
+[^15]: RS 321.0
+[^16]: RS 311.1
+[^17]: RS 311.0
+[^18]: RS 311.1
+[^19]: RS 321.0
+[^20]: RS 351.1
+[^21]: RO 1971 777
+[^22]: RS 311.0
+[^23]: RS 321.0
+[^24]: RS 311.0
+[^25]: RS 321.0
+[^26]: RS 943.03
+[^27]: RS 142.20
+[^28]: RS 311.0
+[^29]: RS 321.0
+[^30]: RS 142.31
+[^31]: RS 172.041.0
+[^32]: RS 172.041.1
+[^33]: RS 311.0
+[^34]: RS 321.0
+[^35]: RS 514.54
+[^36]: RS 311.1
+[^37]: RO 1951 1
+[^38]: RO 1971 777
+[^39]: RS 321.0
+[^40]: RS 311.0
+[^41]: RO 1971 777
+[^42]: [RO 2006 4503; 2008 51, 6305 annexe ch. 13; 2009 6937 annexe 4 ch. II 13; 2010 5971 ch. I 2; 2011 3637 annexe ch. II 2; 2012 6071 ch. II; 2014 4461; 2017 563 ch. I 10, 4151 annexe 4 ch. II 4; 2018 4779; 2020 2929 art. 55; 2021 132 annexe ch. 15]
+[^43]: Les mod. peuvent être consultées au RO 2022 698.
