@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227601/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244749/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,14 +14,15 @@ format: "pdf"
 Règlement
 concernant la loi sur le notariat
 (RLN)
-du 07.09.2005 (état 01.01.2023)
+du 07.09.2005 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
-vu les articles 57 alinéa 1 de la Constitution cantonale et 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs;
-vu les articles 7 alinéa 4, 12 alinéa 7, 13 alinéas 4 et 5, 15 alinéa 2, 16 alinéas 2 et 3, 19 alinéa 2, 42 alinéa 4, 62 alinéa 4, 81 alinéa 7, 91 alinéa 3,
-98, 101 alinéa 5, 104 alinéas 2 et 3 et 117 alinéa 2 de la loi sur le notariat du
-15 décembre 2004;
-sur la proposition du Département des finances, des institutions et de la sécurité,
+vu l' article 57 alinéa 1 de la Constitution cantonale;
+vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre
+les pouvoirs du 28 mars 1996 (LOCRP);
+vu les articles 7 alinéa 4, 12 alinéa 7, 13 alinéas 4 et 5, 15 alinéa 2, 16 alinéas 2 et 3, 19 alinéa 2, 23a alinéa 2, 42 alinéas 4 et 5, 62 alinéa 4, 81 alinéa 7, 91 alinéa 3, 98, 101 alinéa 5, 104 alinéas 2 et 3 et 117 alinéa 2 de la
+loi sur le notariat du 15 décembre 2004 (LN);
+sur la proposition du département en charge de la sécurité, *
 arrête:
 
 1 Examens des candidats au notariat
@@ -506,12 +507,12 @@ Art. 25
 Sceau
 
 La chancellerie d'Etat fournit à tout notaire ayant qualité d'officier public,
-aux frais de ce dernier, un unique sceau officiel qui doit accompagner sa signature sur tous les actes en brevet, sur les expéditions des actes en minute
+aux frais de ce dernier, un unique sceau officiel qui doit accompagner sa si gnature sur tous les actes en brevet, sur les expéditions des actes en minute
 passés par lui, ainsi que sur les réquisitions qu'il est appelé à présenter en
 vertu de sa profession.
 1
 
-Le sceau porte l'écusson cantonal, le nom et le prénom du notaire, sa qualité et sa résidence.
+Le sceau porte l'écusson cantonal, le nom et le prénom du notaire, sa qualité et sa résidence notariale. *
 2
 
 Il est interdit au notaire d'employer le sceau à d'autres usages que ceux
@@ -539,9 +540,11 @@ Art. 27
 Sûretés
 
 Pour la réparation du préjudice non couvert par l'assurance responsabilité
-civile minimale, les sûretés, à concurrence de 200'000 francs au plus par sinistre, sont fournies par l'Association au nom de ses membres sous la forme
-d'une assurance cautionnement ou d'un cautionnement au sens des articles
-492 et suivants du code des obligations. A cet effet, l'Association perçoit auprès de chacun de ses membres une cotisation annuelle conforme aux principes de la couverture des frais et de l'équivalence des prestations.
+civile minimale, les sûretés, à concurrence de 500'000 francs au plus par sinistre et par notaire, sont fournies par l'Association au nom de ses membres
+sous la forme d'une assurance cautionnement ou d'un cautionnement au
+sens des articles 492 et suivants du code des obligations. A cet effet, l'Association perçoit auprès de chacun de ses membres une cotisation annuelle
+conforme aux principes de la couverture des frais et de l'équivalence des
+prestations. *
 1
 
 Par son adhésion à l'Association, le notaire satisfait à son obligation de
@@ -584,25 +587,37 @@ l'étude principale et selon les modalités prévues par la loi sur le notariat 
 présent règlement.
 7
 
-4 Comptabilité
+Art. 28a * Autres pièces et documents à fournir en cas d’exploitation d’une
+étude sous la forme d’une société de capitaux
+Sur demande du département, le notaire transmet notamment la convention d’actionnaires, le contrat d’associés et le contrat de cession de parts sociales.
+1
+
+10
+
+178.101
+4 Comptabilité et contrôle restreint *
 Art. 29
-La comptabilité doit être tenue à jour régulièrement. Elle doit permettre de
-déterminer en tout temps le montant exact des avoirs appartenant à autrui
-que détient le notaire, ainsi que ses engagements d'ordre professionnel à
-l'égard de clients ou de tiers.
+
+Comptabilité *
+
+La comptabilité en la forme commerciale doit être tenue à jour régulièrement. Elle doit permettre de déterminer en tout temps le montant exact des
+avoirs appartenant à autrui que détient le notaire, ainsi que ses engagements d'ordre professionnel à l'égard de clients ou de tiers. *
 1
 
 La comptabilité est conservée et tenue à jour à l'étude. Elle peut être tenue
 par système informatique.
 2
 
-10
-
-178.101
 Le notaire conservera, classés de manière appropriée et séparément, les
 pièces justificatives des comptes, les reçus concernant les papiers-valeurs,
 ainsi que les quittances ou récépissés séparés pour les montants en espèces versés.
 3
+
+Art. 29a * Contrôle restreint
+Le contrôle restreint doit être établi selon la norme suisse relative au
+contrôle restreint (NCR) conformément à l'article 42 alinéa 5 de la loi sur le
+notariat.
+1
 
 5 Surveillance administrative
 Art. 30
@@ -627,6 +642,9 @@ Inspection extraordinaire
 Les inspecteurs peuvent procéder en tout temps à des inspections supplémentaires conformément à l'article 63 alinéa 2 de la loi sur le notariat.
 1
 
+11
+
+178.101
 L'inspecteur adresse au département et au notaire concerné le rapport
 spécial d'inspection, 30 jours au plus après le contrôle.
 2
@@ -652,9 +670,6 @@ Le notaire attestera dans l'acte qu'il a rendu les parties attentives à l'exist
 instrumenté.
 1
 
-11
-
-178.101
 Art. 34
 
 Acte de vente lié portant sur un immeuble
@@ -683,20 +698,23 @@ La déclaration sous serment, prévue à l'article 91 de la loi sur le notariat,
 est rendue en la forme suivante:
 1
 
+12
+
+178.101
 Le notaire dit au déclarant: "Vous jurez (ou vous promettez) que la déclaration que vous avez signée est entièrement conforme à la vérité, et vous reconnaissez avoir été rendu attentif aux conséquences civiles et pénales
 d'une déclaration fausse dans un titre."
 Sur quoi, le déclarant répond en levant la main droite: "Je le jure" ou "je le
 promets".
 3
 
-Art. 37
+Art. 37 *
 
-Instrumentation à distance
+…
 
-L'instrumentation à distance est traitée dans un règlement spécial du
-Conseil d'Etat, soumis à l'approbation du Département fédéral de justice et
-police. Dans l'intervalle, le notaire ne peut procéder à une instrumentation à
-distance.
+Art. 37a * Procès-verbaux d'assemblée générale ou de conseil d'administration
+Les procès-verbaux d'assemblée générale ou de conseil d'administration
+peuvent être valablement instrumentés à distance selon le droit fédéral en la
+matière.
 1
 
 Art. 38
@@ -711,9 +729,6 @@ Chaque minute est paginée et indique le nombre de pages qu'elle contient.
 
 Il en va de même pour les copies des actes délivrés en brevet.
 
-12
-
-178.101
 7 Répertoires
 Art. 39
 
@@ -738,6 +753,9 @@ Le répertoire des actes pour cause de mort fait l'objet d'un classement
 chronologique continu, sans égard à l'année de réception.
 2
 
+13
+
+178.101
 Art. 41
 
 Tenue en la forme électronique
@@ -763,43 +781,43 @@ Modes de conservation des actes
 
 Sous réserve de l'alinéa 2, les minutes et les copies des actes délivrés en
 brevet ne doivent pas être reliés mais classés chronologiquement dans des
-boîtes d'archives.
+boîtes d'archives. *
 1
 
 Les testaments et les pactes successoraux font l'objet d'un classement
-chronologique à part dans une boîte d'archives.
+chronologique à part dans une boîte d'archives. *
 2
 
 Chaque boîte d'archives indique sur la tranche les numéros de répertoires
-des actes qu'elle contient.
+des actes qu'elle contient. *
 3
 
-13
-
-178.101
 Les minutes, testaments olographes ou autres documents confiés faisant
 l'objet d'un acte en dépôt, les copies d'actes en brevet, ainsi que toutes les
 pièces justificatives mentionnées dans ces actes, de même que les répertoires sont conservés par le notaire à l'abri de toute détérioration, du vol et
 de l'indiscrétion.
 4
 
-Lors de la cessation des fonctions, le notaire doit, dans les 60 jours, remettre à l'inspecteur les répertoires, les actes et les documents mentionnés
-à l'article 26 alinéa 2 de la loi sur le notariat.
+Lors de la cessation des fonctions, le notaire doit, dans les 60 jours, remettre aux Archives de l'Etat du Valais sous la supervision de l'inspecteur
+les répertoires, les actes et les documents mentionnés à l'article 26 alinéa 2
+de la loi sur le notariat. *
 5
 
 Art. 43
 
 Archives
 
-Lors de la cessation des fonctions du notaire, le conservateur du registre
-foncier est responsable de l'archivage des répertoires, minutes, testaments
-olographes ou autres documents confiés, copies d'actes en brevet, ainsi que
-toutes les pièces justificatives mentionnées dans ces actes.
+Lors de la cessation des fonctions du notaire, l'archiviste cantonal sous la
+supervision du conservateur du registre foncier sont responsables de l'archivage des répertoires, minutes, testaments olographes ou autres documents
+confiés, copies d'actes en brevet, ainsi que toutes les pièces justificatives
+mentionnées dans ces actes. *
 1
 
-2
+14
 
-Il établit les authentifications de copies.
+178.101
+Il établit, sous la supervision du conservateur du registre foncier, les authentifications de copies. *
+2
 
 Si une minute déposée aux archives doit être déposée en justice, ou si un
 testateur veut retirer un testament, il est procédé conformément à l'article
@@ -828,9 +846,6 @@ Dès qu'il a connaissance du décès du testateur ou d'une des parties à
 l'acte, le notaire en informe l'autorité compétente conformément aux exigences posées par le droit fédéral.
 3
 
-14
-
-178.101
 Art. 45
 
 Centrale valaisanne des testaments
@@ -851,6 +866,9 @@ donne lieu à la perception d'un émolument de 20 francs.
 Le service cantonal du registre foncier est responsable de la centrale valaisanne des testaments. Il peut émettre des directives en la matière.
 4
 
+15
+
+178.101
 Art. 46
 1
 
@@ -860,12 +878,12 @@ L'annonce faite par le notaire contient:
 
 a)
 b)
-c)
+c) *
 
 les nom, prénom, filiation, date de naissance, origine et domicile du
 testateur, et, si celui-ci est étranger, son lieu de naissance;
 la date de l'instrumentation ou du dépôt, ainsi que le numéro du répertoire;
-le nom du notaire et sa résidence.
+le nom du notaire et sa résidence notariale.
 
 Art. 47
 
@@ -891,9 +909,6 @@ Les juges de commune, les notaires et toute personne justifiant d'un intérêt
 légitime peuvent, en présentant un acte de décès, s'adresser à cette centrale pour savoir si un testament a été annoncé.
 1
 
-15
-
-178.101
 10 Dispositions finales et transitoires
 Art. 49
 
@@ -917,6 +932,9 @@ droit deviennent caduques, sauf décision contraire du département, rendue
 sur requête de l'intéressé.
 4
 
+16
+
+178.101
 Art. 50
 
 Abrogation et modification
@@ -947,9 +965,6 @@ Le présent acte législatif produit ses effets la première fois pour tous les
 candidats inscrits à la session d'examen du printemps 2020.
 1
 
-16
-
-178.101
 T2 Disposition transitoire de la modification du 1er décembre
 2021 *
 Art. T2-1 *
@@ -961,26 +976,21 @@ l'article 2 alinéa 1bis relative à la durée de pratique.
 17
 
 178.101
+T3 Disposition transitoire de la modification du 6 décembre
+2023 *
+Art. T3-1 *
+Les faits qui se sont produits avant l’entrée en vigueur de la modification du
+montant des sûretés mentionnées à l’article 27 alinéa 1 du règlement sont
+régis par l’ancien droit.
+1
+
+18
+
+178.101
 
 Tableau des modifications par date de décision
 Adoption
-
-Elément
-
-Modification
-
-Source publication
-
 07.09.2005
-
-Entrée en
-vigueur
-01.01.2006
-
-Acte législatif
-
-BO/Abl. 46/2005
-
 10.12.2007
 01.06.2011
 04.12.2013
@@ -1012,7 +1022,28 @@ BO/Abl. 46/2005
 21.12.2022
 21.12.2022
 21.12.2022
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
 
+Entrée en vigueur
+01.01.2006
 01.01.2008
 17.06.2011
 01.03.2014
@@ -1044,7 +1075,28 @@ BO/Abl. 46/2005
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
+Elément
+Acte législatif
 Art. 20 al. 2
 Art. 1 al. 5
 Art. 20 al. 1
@@ -1076,9 +1128,28 @@ Art. T2-1
 Art. 9 al. 1ter
 Art. 12 al. 1, a)
 Art. 12 al. 1, b)
+Préambule
+Art. 25 al. 2
+Art. 27 al. 1
+Art. 28a
+Titre 4
+Art. 29
+Art. 29 al. 1
+Art. 29a
+Art. 37
+Art. 37a
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 42 al. 3
+Art. 42 al. 5
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 46 al. 1, c)
+Titre T3
+Art. T3-1
 
-première
-version
+Modification
+première version
 abrogé
 introduit
 modifié
@@ -1110,9 +1181,28 @@ introduit
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 
-18
-
+Source publication
+BO/Abl. 46/2005
 BO/Abl. 50/2007
 BO/Abl. 24/2011
 BO/Abl. 9/2014
@@ -1144,22 +1234,34 @@ RO/AGS 2021-164
 RO/AGS 2022-106
 RO/AGS 2022-106
 RO/AGS 2022-106
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+
+19
 
 178.101
 
 Tableau des modifications par disposition
 Elément
-
-Adoption
-
 Acte législatif
-
-07.09.2005
-
-Entrée en
-vigueur
-01.01.2006
-
+Préambule
 Art. 1 al. 2, b)
 Art. 1 al. 5
 Art. 2 al. 1bis
@@ -1186,12 +1288,35 @@ Art. 20 al. 1
 Art. 20 al. 2
 Art. 21 al. 1
 Art. 21 al. 1
+Art. 25 al. 2
+Art. 27 al. 1
+Art. 28a
+Titre 4
+Art. 29
+Art. 29 al. 1
+Art. 29a
+Art. 37
+Art. 37a
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 42 al. 3
+Art. 42 al. 5
+Art. 43 al. 1
+Art. 43 al. 2
 Art. 43 al. 4
+Art. 46 al. 1, c)
 Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
+Titre T3
+Art. T3-1
 
+20
+
+Adoption
+07.09.2005
+06.12.2023
 01.12.2021
 01.06.2011
 01.12.2021
@@ -1218,12 +1343,33 @@ Art. T2-1
 10.12.2007
 18.06.2014
 01.12.2021
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
 06.07.2020
+06.12.2023
 16.10.2019
 16.10.2019
 01.12.2021
 01.12.2021
+06.12.2023
+06.12.2023
 
+Entrée en vigueur
+01.01.2006
+01.01.2024
 01.01.2022
 17.06.2011
 01.01.2022
@@ -1250,51 +1396,86 @@ Art. T2-1
 01.01.2008
 01.01.2015
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.07.2020
+01.01.2024
 01.12.2019
 01.12.2019
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
 
 Modification
+première version
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 Source publication
-
-première
-version
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
-
 BO/Abl. 46/2005
+RO/AGS 2023-120
 RO/AGS 2021-164
 BO/Abl. 24/2011
 RO/AGS 2021-164
@@ -1321,10 +1502,30 @@ BO/Abl. 9/2014
 BO/Abl. 50/2007
 BO/Abl. 26/2014
 RO/AGS 2021-164
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
 RO/AGS 2020-052
+RO/AGS 2023-120
 RO/AGS 2019-088
 RO/AGS 2019-088
 RO/AGS 2021-164
 RO/AGS 2021-164
+RO/AGS 2023-120
+RO/AGS 2023-120
 
-19
+178.101
+
+21

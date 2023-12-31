@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227601/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,14 +14,16 @@ format: "pdf"
 Reglement
 betreffend das Notariatsgesetz
 (RNG)
-vom 07.09.2005 (Stand 01.01.2023)
+vom 07.09.2005 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 57 Absatz 1 der Verfassung des Kantons Wallis und
-Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten;
-eingesehen die Artikel 7 Absatz 4, 12 Absatz 7, 13 Absätze 4 und 5, 15 Absatz 2, 16 Absätze 2 und 3, 19 Absatz 2, 42 Absatz 4, 62 Absatz 4, 81 Ab satz 7, 91 Absatz 3, 98, 101 Absatz 5, 104 Absätze 2 und 3 und 117 Absatz
-2 des Notariatsgesetzes vom 15. Dezember 2004;
-auf Antrag des Departements für Finanzen, Institutionen und Sicherheit,
+eingesehen den Artikel 57 Absatz 1 der Kantonsverfassung;
+eingesehen Artikel 88 des Gesetzes über die Organisation der Räte und die
+Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
+eingesehen die Artikel 7 Absatz 4, 12 Absatz 7, 13 Absätze 4 und 5, 15 Absatz 2, 16 Absätze 2 und 3, 19 Absatz 2, 23a Absatz 2, 42 Absätze 4 und 5,
+62 Absatz 4, 81 Absatz 7, 91 Absatz 3, 98, 101 Absatz 5, 104 Absätze 2 und
+3 und 117 Absatz 2 des Notariatsgesetzes vom 15. Dezember 2004 (NG);
+auf Antrag des für die Sicherheit zuständigen Departements, *
 beschliesst:
 
 1 Prüfungen der Notariatskandidaten
@@ -124,6 +126,7 @@ Der Praktikant hat während seines Praktikums:
 
 a)
 b)
+
 c)
 
 regelmässig in den Diensten des Praktikumsmeisters zu arbeiten;
@@ -497,7 +500,7 @@ Staatskanzlei auf seine Kosten ein Siegel, das auf allen Urschriften, die den
 Beteiligten ausgehändigt werden und auf allen Ausfertigungen von Urschriften, sowie auf allen Anmeldungen, die er auf Grund seines Berufes vornehmen muss neben seiner Unterschrift anzubringen ist.
 1
 
-Das Siegel trägt das Kantonswappen, den Namen und Vornamen des Notars, die Bezeichnung ''Notar'' und den Wohnort.
+Das Siegel trägt das Kantonswappen, den Namen und Vornamen des Notars, die Bezeichnung ''Notar'' und den Sitz der Notariatskanzlei. *
 2
 
 3
@@ -524,9 +527,11 @@ Art. 27
 Sicherheiten
 
 Für den durch die Berufshaftpflichtversicherung nicht gedeckten Schaden
-erbringt der Verband im Namen seiner Mitglieder bis zum Betrag von höchstens 200'000 Franken pro Schadenfall Sicherheiten in Form einer Kautionsversicherung oder einer Bürgschaft im Sinne vom Artikel 492 folgende des
-Schweizerischen Obligationenrechts. Zu diesem Zweck erhebt der Verband
-von seinen Mitgliedern einen jährlichen Beitrag gemäss dem Kostendeckungs- und Äquivalenzprinzip.
+erbringt der Verband im Namen seiner Mitglieder bis zum Betrag von höchstens 500'000 Franken pro Schadenfall und pro Notar Sicherheiten in Form
+einer Kautionsversicherung oder einer Bürgschaft im Sinne vom Artikel 492
+folgende des Schweizerischen Obligationenrechts. Zu diesem Zweck erhebt
+der Verband von seinen Mitgliedern einen jährlichen Beitrag gemäss dem
+Kostendeckungs- und Äquivalenzprinzip. *
 1
 
 Mit seinem Beitritt zum Verband erfüllt der Notar seine Pflicht eine Sicherheit im Sinne von Artikel 19 Absatz 1 Buchstabe b des Notariatsgesetz zu
@@ -574,10 +579,22 @@ gemäss den im Notariatsgesetz und vorliegenden Reglement vorgesehenen
 Modalitäten eingetragen werden.
 7
 
-4 Buchführung
+Art. 28a * Weitere zweckdienliche Unterlagen und Dokumente, wenn die
+Kanzlei in Form einer Kapitalgesellschaft betrieben ist
+Auf Verlangen des Departementes hat der Notar unter anderem den Aktionärsbindungsvertrag, den Gesellschaftervertrag und den Abtretungsvertrag
+über die Gesellschaftsanteile vorzulegen.
+1
+
+11
+
+178.101
+4 Buchführung und eingeschränkte Revision *
 Art. 29
-Die Buchhaltung muss laufend aktualisiert werden. Sie muss jederzeit Auskunft über den genauen Betrag der Guthaben Dritter, die im Besitz des Notars sind, sowie den beruflichen Verpflichtungen gegenüber seinen Klienten
-oder Dritten geben.
+
+Buchhaltung *
+
+Die Buchführung in kaufmännischer Form muss laufend aktualisiert werden. Sie muss jederzeit Auskunft über den genauen Betrag der Guthaben
+Dritter, die vom Notar verwahrt werden, sowie den beruflichen Verpflichtungen gegenüber seinen Klienten oder Dritten geben. *
 1
 
 Die Buchhaltung wird in der Kanzlei aufbewahrt und aktualisiert. Sie kann
@@ -588,9 +605,10 @@ Der Notar bewahrt die Buchhaltungsbelege, die Quittungen der Wertpapiere sowie d
 Beträge geeignet und getrennt klassiert auf.
 3
 
-11
+Art. 29a * Eingeschränkte Revision
+Die eingeschränkte Revision muss nach dem Schweizer Standard zur eingeschränkten Revision (SER) gemäss Artikel 42 Absatz 5 des Notariatsgesetzes durchgeführt werden.
+1
 
-178.101
 5 Verwaltungsaufsicht
 Art. 30
 
@@ -615,6 +633,9 @@ Die Inspektoren können jederzeit weitere Inspektionen gemäss Artikel 63
 Absatz 2 des Notariatsgesetzes durchführen.
 1
 
+12
+
+178.101
 Der Inspektor stellt dem Departement und dem betroffenen Notar spätestens 30 Tage nach erfolgter Kontrolle den ausserordentlichen Inspektionsbericht zu.
 2
 
@@ -639,9 +660,6 @@ Der Notar bestätigt in der Urkunde dass er die Parteien über das Bestehen
 und die Auswirkungen möglicher bestehender gesetzlicher Grundpfandrechte betreffend der verfassten Urkunde aufmerksam gemacht hat.
 1
 
-12
-
-178.101
 Art. 34
 
 Verkaufsurkunde in Zusammenhang mit einem Grundstück
@@ -672,6 +690,9 @@ Eidesstattliche Erklärung
 Die in Artikel 91 des Notariatsgesetzes vorgesehene eidesstattliche Erklärung wird in folgender Form abgegeben:
 1
 
+13
+
+178.101
 Der Notar sagt dem Erklärenden: "Schwören Sie (Versprechen Sie), dass
 die von ihnen unterzeichnete Erklärung vollumfänglich der Wahrheit entspricht, und bescheinigen sie hiermit, dass sie auf die zivil- und strafrechtlichen Folgen einer Falscherklärung in einer Urkunde aufmerksam gemacht
 worden sind."
@@ -679,11 +700,12 @@ Daraufhin antwortet der Erklärende mit erhobener rechter Hand: "Ich
 schwöre" oder "Ich verspreche".
 3
 
-Art. 37
+Art. 37 *
 
-Fernbeurkundung
+…
 
-Die Fernbeurkundung wird in einem besonderen Reglement des Staatsrates geregelt und zur Genehmigung dem eidgenössischen Justiz- und Polizeidepartement unterbreitet. In der Zwischenzeit kann der Notar keine Fernbeurkundungen vornehmen.
+Art. 37a * Protokolle einer Generalversammlung oder einer Verwaltungsratssitzung
+Nach dem einschlägigen Bundesrecht kann das Protokoll einer Generalversammlung oder einer Verwaltungsratssitzung gültig durch eine Fernbeurkundung rechtsgültig öffentlich errichtet werden.
 1
 
 Art. 38
@@ -697,9 +719,6 @@ Dies gilt auch für die Kopie der Urkunden, die im Original ausgehändigt
 wurden.
 2
 
-13
-
-178.101
 7 Verzeichnisse
 Art. 39
 
@@ -722,6 +741,9 @@ Urkunden werden jährlich chronologisch geordnet.
 Das Verzeichnis der letztwilligen Verfügungen wird unabhängig vom Empfangsjahr fortlaufend chronologisch geordnet.
 2
 
+14
+
+178.101
 Art. 41
 
 Führung in elektronischer Form
@@ -744,40 +766,40 @@ Art. 42
 Art der Aufbewahrung der Urkunden
 
 Unter Vorbehalt von Absatz 2 müssen die Urschriften und die Kopien der
-im Original ausgehändigten Urkunden nicht gebunden, aber in Archivkästen
-chronologisch klassiert werden.
+im Original ausgehändigten Urkunden nicht gebunden, aber in Archivschachteln chronologisch klassiert werden. *
 1
 
-Die Testamente und die Erbverträge sind gesondert in Archivkästen chronologisch zu klassieren.
+Die Testamente und die Erbverträge sind gesondert in Archivschachteln
+chronologisch zu klassieren. *
 2
 
-Auf jedem Archivkasten werden die darin enthaltenen Nummern der Verzeichnisse und der Urkunden angegeben.
+Auf jeder Archivschachtel werden die darin enthaltenen Nummern der Verzeichnisse und der Urkunden angegeben. *
 3
 
-14
-
-178.101
 Die Urkunden, handschriftlichen Testamente oder andere anvertrauten Dokumente müssen aufbewahrt werden. Die Kopien der im Original ausgehändigten Urkunden, alle in diesen Urkunden erwähnten Belege sowie die Verzeichnisse werden vom Notar gegen Beschädigungen, Diebstahl und Indiskretion geschützt.
 4
 
 Bei Beendigung der Berufsausübung muss der Notar innert 60 Tagen dem
-Inspektor die Verzeichnisse, die Urkunden und die in Artikel 26 Absatz 2 des
-Notariatsgesetz erwähnten Dokumente aushändigen.
+Staatsarchiv Wallis unter der Aufsicht des Inspektors die Verzeichnisse, die
+Urkunden und die in Artikel 26 Absatz 2 des Notariatsgesetzes erwähnten
+Dokumente aushändigen. *
 5
 
 Art. 43
 
 Archive
 
-Bei Beendigung der Berufsausübung des Notars ist der Grundbuchführer
-für die Archivierung der Verzeichnisse, der Urschriften, der handschriftlichen
-Testamente, der anderen anvertrauten Dokumente, der Kopien der im Original ausgehändigten Urkunden sowie allen in diesen Urkunden erwähnten
-Belegen verantwortlich.
+Bei Beendigung der Berufsausübung des Notars ist der Kantonsarchivar
+unter der Aufsicht des Grundbuchverwalters für die Archivierung der Verzeichnisse, der Urschriften, der handschriftlichen Testamente, der anderen
+anvertrauten Dokumente, der Kopien der im Original ausgehändigten Urkunden sowie allen in diesen Urkunden erwähnten Belegen verantwortlich. *
 1
 
+15
+
+178.101
 2
 
-Er beglaubigt die Kopien.
+Er beglaubigt die Kopien unter der Aufsicht des Grundbuchverwalters. *
 
 Wenn eine im Archiv hinterlegte Urschrift bei Gericht hinterlegt werden
 muss, oder wenn ein Testator sein Testament zurückverlangt, ist gemäss
@@ -806,9 +828,6 @@ Sobald er Kenntnis vom Tod des Testators oder einer Partei der Urkunde
 hat, informiert er diesbezüglich gemäss den Bestimmungen des Bundesrechts die zuständige Behörde.
 3
 
-15
-
-178.101
 Art. 45
 
 Walliser Testamentszentrale
@@ -821,13 +840,15 @@ Die Walliser Testamentszentrale teilt dem Notar und dem betroffenen
 Gemeinderichter mit, dass eine Verfügung von Todes wegen besteht.
 2
 
-Für jede Eintragung oder Auszug der Walliser Testamentszentrale wird
-eine Gebühr von 20 Franken erhoben.
+Für jede Eintragung oder Auszug der Walliser Testamentszentrale wird eine Gebühr von 20 Franken erhoben.
 3
 
 Die kantonale Dienststelle für die Grundbuchämter ist für die Walliser Testamentszentrale verantwortlich. Sie kann in diesem Bereich Weisungen erlassen.
 4
 
+16
+
+178.101
 Art. 46
 1
 
@@ -836,15 +857,16 @@ b) Anmeldung
 Die von Notar gemachte Anmeldung enthält:
 
 a)
+
 b)
-c)
+c) *
 
 den Namen, Vornamen, Abstammung, Geburtsdatum, Heimatort und
 Adresse des Testators, und wenn es sich um einen Ausländer handelt
 den Geburtsort;
 das Datum der Beurkundung oder der Hinterlegung sowie die Nummer
 des Verzeichnisses;
-der Namen und den Wohnsitz des Notars.
+den Namen und den Sitz der Notariatskanzlei.
 
 Art. 47
 
@@ -868,9 +890,6 @@ Die Gemeinderichter, die Notare und alle Personen, die ein berechtigtes Interess
 der Zentrale anfragen, ob ein Testament angemeldet wurde.
 1
 
-16
-
-178.101
 10 Übergangs- und Schlussbestimmungen
 Art. 49
 
@@ -886,6 +905,9 @@ Die Führung der Register und die Aufbewahrung der Urkunden, die vor Inkrafttret
 unterstellt.
 3
 
+17
+
+178.101
 In dem Jahr, in welchem das vorliegende Reglement in Kraft tritt, werden
 ohne anders lautenden, auf Gesuch des Interessierten erlassenen Departementsentscheid, alle unter altem Recht erteilten Bewilligungen zur Eröffnung
 eines Zweitsitzes hinfällig.
@@ -922,9 +944,6 @@ Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die
 Prüfungssession im Frühling 2020 eingeschrieben sind.
 1
 
-17
-
-178.101
 T2 Übergangsbestimmung der Änderung vom 1. Dezember
 2021 *
 Art. T2-1 *
@@ -934,6 +953,17 @@ deren Abschluss des Praktikums tun, auch wenn sie die in Artikel 2 Absatz
 1
 
 18
+
+178.101
+T3 Übergangsbestimmung der Änderung vom 6. Dezember
+2023 *
+Art. T3-1 *
+Für Sachverhalte, die sich vor Inkrafttreten der Änderung der Höhe der in
+Artikel 27 Absatz 1 des Reglements genannten Sicherheiten ereignet haben,
+gilt das alte Recht.
+1
+
+19
 
 178.101
 
@@ -971,6 +1001,27 @@ Beschluss
 21.12.2022
 21.12.2022
 21.12.2022
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+
+20
 
 Inkrafttreten
 01.01.2006
@@ -1005,6 +1056,25 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Erlass
@@ -1039,6 +1109,25 @@ Art. T2-1
 Art. 9 Abs. 1ter
 Art. 12 Abs. 1, a)
 Art. 12 Abs. 1, b)
+Ingress
+Art. 25 Abs. 2
+Art. 27 Abs. 1
+Art. 28a
+Titel 4
+Art. 29
+Art. 29 Abs. 1
+Art. 29a
+Art. 37
+Art. 37a
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 42 Abs. 5
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 46 Abs. 1, c)
+Titel T3
+Art. T3-1
 
 Änderung
 Erstfassung
@@ -1073,6 +1162,25 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 46/2005
@@ -1107,14 +1215,32 @@ RO/AGS 2021-164
 RO/AGS 2022-106
 RO/AGS 2022-106
 RO/AGS 2022-106
-
-19
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
 
 178.101
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Art. 1 Abs. 2, b)
 Art. 1 Abs. 5
 Art. 2 Abs. 1bis
@@ -1141,16 +1267,33 @@ Art. 20 Abs. 1
 Art. 20 Abs. 2
 Art. 21 Abs. 1
 Art. 21 Abs. 1
+Art. 25 Abs. 2
+Art. 27 Abs. 1
+Art. 28a
+Titel 4
+Art. 29
+Art. 29 Abs. 1
+Art. 29a
+Art. 37
+Art. 37a
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 42 Abs. 5
+Art. 43 Abs. 1
+Art. 43 Abs. 2
 Art. 43 Abs. 4
+Art. 46 Abs. 1, c)
 Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
-
-20
+Titel T3
+Art. T3-1
 
 Beschluss
 07.09.2005
+06.12.2023
 01.12.2021
 01.06.2011
 01.12.2021
@@ -1177,14 +1320,33 @@ Beschluss
 10.12.2007
 18.06.2014
 01.12.2021
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
 06.07.2020
+06.12.2023
 16.10.2019
 16.10.2019
 01.12.2021
 01.12.2021
+06.12.2023
+06.12.2023
 
 Inkrafttreten
 01.01.2006
+01.01.2024
 01.01.2022
 17.06.2011
 01.01.2022
@@ -1211,15 +1373,34 @@ Inkrafttreten
 01.01.2008
 01.01.2015
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.07.2020
+01.01.2024
 01.12.2019
 01.12.2019
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
 
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1245,7 +1426,25 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1253,6 +1452,7 @@ eingefügt
 
 Quelle Publikation
 BO/Abl. 46/2005
+RO/AGS 2023-120
 RO/AGS 2021-164
 BO/Abl. 24/2011
 RO/AGS 2021-164
@@ -1279,8 +1479,32 @@ BO/Abl. 9/2014
 BO/Abl. 50/2007
 BO/Abl. 26/2014
 RO/AGS 2021-164
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
+RO/AGS 2023-120
 RO/AGS 2020-052
+RO/AGS 2023-120
 RO/AGS 2019-088
 RO/AGS 2019-088
 RO/AGS 2021-164
 RO/AGS 2021-164
+RO/AGS 2023-120
+RO/AGS 2023-120
+
+21
+
+178.101
+
+22
