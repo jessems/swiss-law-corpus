@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.300"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211335/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1806"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 (EG ZGB)
-Vom 27. Juni 2017 (Stand 1. Januar 2022)
+Vom 27. Juni 2017 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuchs vom
@@ -53,7 +53,8 @@ gegen Gebühr zu.
 § 4
 Ausweisung
 1 Die Polizei ist für die sofortige Ausweisung aus der gemeinsamen Wohnung zuständig (Art. 28b Abs. 4 ZGB).
-2 Das Verfahren richtet sich nach den Bestimmungen des kantonalen Polizeirechts
+2
+Das Verfahren richtet sich nach den Bestimmungen des kantonalen Polizeirechts
 über die Wegweisung und Fernhaltung.
 § 4a * Elektronische Überwachung
 1 Das Amt für Justizvollzug ist für den Vollzug einer gerichtlich angeordneten elektronischen Überwachung zuständig (Art. 28c Abs. 1 ZGB).
@@ -140,7 +141,7 @@ oder der eingetragenen Partnerschaft gemeinsam oder einzeln an fachlich ausgewie
 Adoption
 1 Das zuständige Departement spricht die Adoption aus (Art. 268 ZGB), unterstützt
 beratend (Art. 268d Abs. 4 ZGB) und bewilligt die Aufnahme eines Pflegekindes zum
-Zweck der späteren Adoption (Art. 316 Abs. 1bis ZGB).
+Zweck der späteren Adoption (Art. 316 Abs. 1 bis ZGB).
 2 Der Regierungsrat regelt das Verfahren durch Verordnung.
 3 Entscheide des zuständigen Departements über die Adoption und über die Bewilligung der Aufnahme eines Pflegekindes zum Zweck der späteren Adoption können
 beim Obergericht (Zivilgericht) mit Beschwerde angefochten werden. Es sind die
@@ -161,8 +162,9 @@ SR 211.231
 210.300
 § 16
 Vollstreckung der Unterhaltspflicht
-1 Die Inkassohilfe gemäss den Art. 131, 131a und 290 ZGB richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention
-(Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 1).
+1 Die Inkassohilfe gemäss den Art. 131, 176a und 290 ZGB, Art. 34 Abs. 4 PartG
+sowie der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (Inkassohilfeverordnung, InkHV) vom 6. Dezember 2019 1) richtet sich nach den
+Bestimmungen des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 2). *
 § 17
 Zuständigkeit zur Anweisung und Sicherstellung
 1 Die Kindes- und Erwachsenenschutzbehörde, das Obergericht (Zivilgericht), soweit
@@ -173,7 +175,7 @@ Pflegekinderwesen und Dienstleistungsangebote in der Familienpflege
 1 Das zuständige Departement ist verantwortlich für
 a)
 die Bewilligung und die Aufsicht im Bereich der Heimpflege gemäss Art. 13
-Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 2) (Art. 2 Abs. 2 lit. a PAVO),
+Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 3) (Art. 2 Abs. 2 lit. a PAVO),
 b)
 die Entgegennahme von Meldungen und die Aufsicht im Bereich der Dienstleistungsangebote in der Familienpflege gemäss Art. 20a PAVO (Art. 2 Abs. 1
 lit. b PAVO).
@@ -190,24 +192,25 @@ die Entgegennahme von Meldungen und die Aufsicht im Bereich der Tagespflege gem�
 § 19
 Verantwortlichkeit für Hausgenossen
 1 Anzeigen zwecks Anordnung der erforderlichen Vorkehrungen sind bei der zuständigen Kindes- und Erwachsenenschutzbehörde einzureichen (Art. 333 Abs. 3 ZGB).
-§ 20
-
-Internationale Kindesentführung und internationaler Kindes- und Erwachsenenschutz
-1 Der Regierungsrat bezeichnet die Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen
-zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007 3)
-und die Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE durch Verordnung.
 
 1)
 2)
 3)
 
+SR 211.214.32
 SAR 851.200
 SR 211.222.338
-SR 211.222.32
 
 5
 
 210.300
+§ 20
+
+Internationale Kindesentführung und internationaler Kindes- und Erwachsenenschutz
+1 Der Regierungsrat bezeichnet die Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen
+zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007 1)
+und die Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE durch Verordnung.
+
 4. Kindes- und Erwachsenenschutz
 § 21
 
@@ -231,6 +234,14 @@ c) Hinterlegung von Vorsorgeaufträgen und Patientenverfügungen
 1 Vorsorgeaufträge und Patientenverfügungen können bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person gegen Gebühr hinterlegt werden.
 2 Die Kindes- und Erwachsenenschutzbehörde führt über hinterlegte Vorsorgeaufträge und Patientenverfügungen ein Verzeichnis und bewahrt sie an einem sicheren
 Ort auf.
+
+1)
+
+6
+
+SR 211.222.32
+
+210.300
 § 24
 
 Verfahren
@@ -245,12 +256,7 @@ Anordnung der Hinterlegung und der Sicherheitsleistung (Art. 324 Abs. 2
 ZGB),
 c)
 Feststellung der Beendigung einer Massnahme aus gesetzlichen Gründen,
-
-6
-
-210.300
 d)
-
 Ernennung der Beiständin oder des Beistands (Art. 400, 401, 402 und 403
 ZGB), Entscheid über einen Beistandswechsel aufgrund der Beendigung des
 Arbeitsverhältnisses als Berufsbeiständin oder Berufsbeistand (Art. 421 Ziff. 3
@@ -286,7 +292,17 @@ Vollstreckungen (Art. 450g ZGB),
 p)
 Antragstellung auf Anordnung eines Erbschaftsinventars (Art. 553 ZGB),
 q) * Erhebung des Strafantrags (Art. 30 Abs. 2 StGB).
-2 In die Einzelzuständigkeit der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten fallen zudem folgende Geschäfte des Kindesschutzes:
+
+1)
+
+SR 211.223.11
+
+7
+
+210.300
+2 In die Einzelzuständigkeit der Bezirksgerichtspräsidentin oder des Bezirksgerichts-
+
+präsidenten fallen zudem folgende Geschäfte des Kindesschutzes:
 a)
 Neuregelung der elterlichen Sorge und der Obhut bei Einigkeit der Eltern sowie
 Genehmigung von Unterhaltsverträgen (Art. 134 Abs. 3, Art. 179 Abs. 1,
@@ -304,17 +320,9 @@ Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 
 f)
 Entscheid über den Namen des Kindes bei Uneinigkeit der Eltern (Art. 270–
 270b ZGB),
-1)
-
-SR 211.223.11
-
-7
-
-210.300
 g)
-h)
-
 Ernennung des Vormunds (Art. 298 Abs. 3 ZGB),
+h)
 Entgegennahme der Erklärung der unverheirateten Eltern betreffend die gemeinsame elterliche Sorge (Art. 298a Abs. 4 ZGB),
 i)
 Anordnung einer Beistandschaft für das Kind (Art. 306 Abs. 2 ZGB),
@@ -338,7 +346,16 @@ b)
 Prüfung der Kündigung des Vorsorgeauftrags (Art. 367 ZGB),
 c)
 Zustimmung zu Rechtshandlungen des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB),
+
+1)
+
+8
+
+SR 831.101
+
+210.300
 d)
+
 Prüfung der Voraussetzungen zur Vertretungsbefugnis des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners und
 Ausstellung einer Urkunde über die Vertretungsbefugnis (Art. 376 Abs. 1
 ZGB),
@@ -352,21 +369,9 @@ Beistand beziehungsweise gegen eine von der Erwachsenenschutzbehörde beauftragt
 Gründe oder die Wichtigkeit beziehungsweise Komplexität der rechtlichen oder tatbeständlichen Verhältnisse dies verlangen.
 § 25
 b) Summarisches Verfahren, Fristenstillstand, Novenrecht
-1
-Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das
-summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008 2) anwendbar.
-
-1)
-2)
-
-8
-
-SR 831.101
-SR 272
-
-210.300
+1 Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das
+summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008 1) anwendbar.
 2 Der Fristenstillstand gemäss den Art. 145 und 146 ZPO gilt weder in erster noch in
-
 zweiter Instanz.
 3 Art. 446 Abs. 1 ZGB und Art. 229 Abs. 3 ZPO gelten vor den Beschwerdeinstanzen
 sinngemäss.
@@ -392,6 +397,13 @@ c)
 Dritte, die sich am Verfahren mit eigenen Anträgen beteiligen,
 d)
 wer beigeladen ist.
+1)
+
+SR 272
+
+9
+
+210.300
 § 28
 e) Vertretung
 1 In erstinstanzlichen Verfahren im Kindes- und Erwachsenenschutzrecht können sich
@@ -403,10 +415,6 @@ Art. 299 Abs. 1 ZPO) wird nach dem üblichen Berufsansatz oder, wenn es sich um
 eine ordentliche Beiständin oder einen ordentlichen Beistand handelt, nach den Regelungen über die Entschädigung der Beiständinnen und Beistände entschädigt.
 2 Handelt es sich bei der Verfahrensbeiständin oder dem Verfahrensbeistand um eine
 Rechtsanwältin oder einen Rechtsanwalt, kommen die Regelungen über die Entschädigung der Rechtsanwältinnen und Rechtsanwälte zur Anwendung.
-
-9
-
-210.300
 § 30
 g) Zusammenarbeit mit Behörden, Stellen und Drittpersonen
 1 Die Kindes- und Erwachsenenschutzbehörde arbeitet im Rahmen des Bundesrechts
@@ -440,19 +448,19 @@ informiert.
 § 31
 h) Vorabklärungen
 1 Nach Eingang einer Gefährdungsmeldung trifft die Kindes- und Erwachsenenschutzbehörde bei der Gemeinde in der Regel Vorabklärungen zum konkreten Handlungsbedarf.
-2 Entsprechende Vorabklärungen können auch bei anderen Behörden und Stellen getroffen werden, namentlich bei Lehrpersonen, Schulsozialarbeitenden, Beratungsstellen sowie Betreuungs- und Klinikeinrichtungen. Diese sind im Rahmen des Bundesrechts zur Mitwirkung verpflichtet.
+10
+
+210.300
+2 Entsprechende Vorabklärungen können auch bei anderen Behörden und Stellen ge-
+
+troffen werden, namentlich bei Lehrpersonen, Schulsozialarbeitenden, Beratungsstellen sowie Betreuungs- und Klinikeinrichtungen. Diese sind im Rahmen des Bundesrechts zur Mitwirkung verpflichtet.
 3 Wird das Verfahren nicht weitergeführt, sind die betroffene Person sowie alle in die
 Vorabklärungen einbezogenen Gemeinden, Behörden und weiteren Stellen davon in
 Kenntnis zu setzen, soweit nicht überwiegende Interessen entgegenstehen.
 § 32
 i) Sachverhaltsabklärungen
 1 Die Kindes- und Erwachsenenschutzbehörde ist in Bezug auf die Form der Sachverhaltsabklärungen frei. Sie kann sich jener Beweismittel bedienen, die sie nach pflichtgemässem Ermessen zur Ermittlung des Sachverhalts für erforderlich hält (Freibeweis).
-
-10
-
-210.300
 2 Die Gemeinden führen im Auftrag der Kindes- und Erwachsenenschutzbehörde
-
 Sachverhaltsabklärungen durch und tragen deren Kosten.
 3 Sie können diese Aufgabe an Dritte übertragen. Dabei stellen sie den Datenschutz
 sicher.
@@ -472,13 +480,20 @@ dadurch nicht zur Verfahrenspartei.
 Anhörungsrechts notwendig ist. Die Personen, denen Akteneinsicht gewährt wird, unterstehen der Verschwiegenheitspflicht.
 3 Bei Gefahr im Verzug ist der Gemeinde nachträglich Gelegenheit zur Stellungnahme
 zu geben.
-4 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+4
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 § 34
 k) Einbezug der betroffenen Person
 1 Die betroffene Person wird unter Vorbehalt von Art. 447 Abs. 2 ZGB durch die
 Kindes- und Erwachsenenschutzbehörde oder ein einzelnes Mitglied der Kindes- und
 Erwachsenenschutzbehörde angehört.
-2 Im Fall einer fürsorgerischen Unterbringung kann die Anhörung der betroffenen Person an ein einzelnes Mitglied der Kindes- und Erwachsenenschutzbehörde übertragen
+
+11
+
+210.300
+2 Im Fall einer fürsorgerischen Unterbringung kann die Anhörung der betroffenen Per-
+
+son an ein einzelnes Mitglied der Kindes- und Erwachsenenschutzbehörde übertragen
 werden, wenn besondere Gründe vorliegen. Solche bestehen namentlich, wenn eine
 Anhörung durch das Kollegium nicht dem gesundheitlichen Wohl der betroffenen
 Person entspricht. Die Einrichtungen können der Kindes- und Erwachsenenschutzbehörde einen entsprechenden Hinweis zukommen lassen.
@@ -488,12 +503,7 @@ Weise zu informieren.
 4 Stellt die Kindes- und Erwachsenenschutzbehörde nach erfolgter Anhörung neue
 entscheidrelevante Tatsachen fest, gibt sie der betroffenen Person vor dem Entscheid
 davon Kenntnis und Gelegenheit zur Stellungnahme.
-
-11
-
-210.300
 5 Wird ein Amts- oder Sozialbericht einer Gemeinde mündlich zu Protokoll gegeben,
-
 ist die betroffene Person berechtigt, dabei anwesend zu sein und der berichterstattenden Person Fragen zu stellen.
 § 35
 l) Vorgehen bei Kindesanhörung gemäss Art. 314a ZGB
@@ -509,8 +519,14 @@ n) Kosten im Erwachsenenschutzverfahren
 1 In Erwachsenenschutzverfahren werden die Gerichtskosten in erster Instanz der betroffenen Person auferlegt, es sei denn, besondere Umstände rechtfertigen eine andere
 Verteilung oder den Verzicht auf die Erhebung von Gerichtskosten.
 2 Besondere Umstände, die den Verzicht auf die Erhebung von Gerichtskosten rechtfertigen, liegen namentlich vor, wenn von der Anordnung einer Massnahme abgesehen wird.
+
+12
+
+210.300
 3 Keine Gerichtskosten werden erhoben in
+
 a)
+
 erster Instanz im Zusammenhang mit Art. 419 ZGB, es sei denn, das Verfahren
 ist mutwillig oder leichtfertig veranlasst oder dessen Durchführung in rechtlich
 vorwerfbarer Weise erschwert worden,
@@ -526,11 +542,7 @@ ihr eine Parteientschädigung aus der Staatskasse entrichtet werden.
 o) Kosten im Kindesschutzverfahren
 1 In Kindesschutzverfahren werden in erster Instanz in der Regel keine Gerichtskosten
 erhoben.
-12
-
-210.300
 2 Wird von der Anordnung einer Massnahme abgesehen und sind einer am Verfahren
-
 beteiligten Person notwendige Kosten insbesondere für eine berufsmässige Vertretung entstanden, kann ihr eine Parteientschädigung aus der Staatskasse entrichtet werden.
 3 Im Übrigen sind die Bestimmungen der Zivilprozessordnung zu den Kosten anwendbar, insbesondere bei der Kostenverteilung, im Beschwerdeverfahren, für die Parteientschädigung sowie die unentgeltliche Rechtspflege.
 § 39
@@ -542,10 +554,15 @@ in der Regel mit kurzer mündlicher Begründung eröffnet.
 läuft in diesem Fall ab Zustellung des Dispositivs.
 § 40
 q) Mitteilung an Gemeinde und andere Behörden
-1 Stehen keine überwiegenden Interessen entgegen, informiert die Kindes- und Erwachsenenschutzbehörde die Gemeinde über den Eingang einer Gefährdungsmeldung sowie über den Abschluss eines Verfahrens, namentlich über die Anordnung,
+1
+Stehen keine überwiegenden Interessen entgegen, informiert die Kindes- und Erwachsenenschutzbehörde die Gemeinde über den Eingang einer Gefährdungsmeldung sowie über den Abschluss eines Verfahrens, namentlich über die Anordnung,
 Änderung und Aufhebung von Massnahmen im Kindes- und Erwachsenenschutz.
 2 Sie informiert weitere Amtsstellen und Behörden gemäss Absatz 1, soweit dies zur
 Erfüllung deren gesetzlicher Aufgaben erforderlich ist.
+
+13
+
+210.300
 § 41
 r) Rechtsmittelinstanz
 1 Das Obergericht (Zivilgericht) beurteilt unter Vorbehalt von § 59 Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde.
@@ -562,11 +579,7 @@ b) Pflichten der Gemeinden
 2 Unterlassen es die Gemeinden, Berufsbeiständinnen und Berufsbeistände zu stellen,
 ernennt die Kindes- und Erwachsenenschutzbehörde die nötigen Fachleute auf deren
 Kosten.
-13
-
-210.300
 3 Der Regierungsrat regelt die fachlichen Anforderungen an die Beiständinnen und
-
 Beistände, deren Aktenführung sowie die Ablage und Prüfung der Rechnungen durch
 Verordnung.
 4 Er regelt die Entschädigung der Beiständinnen und Beistände durch Verordnung.
@@ -588,6 +601,9 @@ b) Vorsorglich angeordnete Unterbringung
 vorsorgliche Massnahme angeordnete fürsorgerische Unterbringung entscheidet die
 Behörde in ordentlicher Besetzung spätestens innert 96 Stunden seit dem Entzug der
 Bewegungsfreiheit.
+14
+
+210.300
 § 46
 c) Zuständigkeit bei ärztlicher Unterbringung
 1 Alle im Kanton zur Berufsausübung berechtigten Ärztinnen und Ärzte, die Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte der überweisenden
@@ -602,12 +618,7 @@ d) Verfahren bei ärztlicher Unterbringung
 1 Je ein Exemplar des ärztlichen Unterbringungsentscheids ist der betroffenen Person,
 der Einrichtung, der Kindes- und Erwachsenenschutzbehörde sowie gegebenenfalls
 einer der betroffenen Person nahestehenden Person und der Beiständin oder dem Beistand zukommen zu lassen.
-
-14
-
-210.300
 2 Im Fall einer aus ärztlicher Sicht notwendigen Verlängerung der Unterbringung hat
-
 die Einrichtung den entsprechenden Antrag zusammen mit den Akten der Kindes- und
 Erwachsenenschutzbehörde mindestens 10 Arbeitstage vor Ablauf der sechswöchigen Frist gemäss § 46 einzureichen.
 3 Wird innert der sechswöchigen Frist gemäss § 46 eine ärztliche Einweisung oder
@@ -624,6 +635,10 @@ e) Beizug einer Vertrauensperson und Einschreiten der Kindes- und Erwachsenensch
 1 Jede in eine Einrichtung eingewiesene Person hat das Recht, eine Vertrauensperson
 beizuziehen. Sie ist sofort nach dem Eintritt in geeigneter Form auf dieses Recht aufmerksam zu machen.
 2 Die Kindes- und Erwachsenenschutzbehörde entscheidet über Anträge der Einrichtung auf Ablehnung oder auf Widerruf einer Vertrauensperson sowie auf Beschränkung ihrer Funktionen, wenn sie die Interessen der eingewiesenen Person gefährdet.
+
+15
+
+210.300
 § 49
 f) Mitteilung von Entscheiden
 1 Je ein Exemplar des Entscheids betreffend Zurückbehaltung durch die Einrichtung,
@@ -635,14 +650,9 @@ g) Einschränkung der Bewegungsfreiheit im Rahmen einer fürsorgerischen
 Unterbringung
 1 Zuständig zur Anordnung von bewegungseinschränkenden Massnahmen gemäss
 Art. 438 ZGB sind in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte.
-2
-In Einrichtungen ohne ärztliche Leitung sind Massnahmen zur Einschränkung der
+2 In Einrichtungen ohne ärztliche Leitung sind Massnahmen zur Einschränkung der
 Bewegungsfreiheit von Kaderpersonen primär aus dem pflegerischen Bereich anzuordnen. Die Einrichtungen bezeichnen in einem Reglement die Funktionen der für die
 Anordnung zuständigen Kaderpersonen. Die behandelnde Ärztin oder der behandelnde Arzt ist bei der Anordnung bewegungseinschränkender Massnahmen zwingend miteinzubeziehen.
-
-15
-
-210.300
 § 51
 h) Verlegung in eine andere Einrichtung
 1 Bei Verlegung in eine andere Einrichtung ist ein neuer Unterbringungsentscheid zu
@@ -662,7 +672,13 @@ für die Unterbringung nicht mehr erfüllt sind.
 2 Entlassungsgesuche der betroffenen oder einer ihr nahe stehenden Person sind an
 die Einrichtung zu richten. Ist diese nicht selbst zuständig, leitet sie das Gesuch mit
 einem begründeten Antrag ohne Verzug an die Kindes- und Erwachsenenschutzbehörde weiter.
-3 Ist die Einrichtung für die Entlassung zuständig, hört sie die betroffene Person persönlich an, bevor sie einen Entscheid fällt. Der schriftliche Entlassungsentscheid ist
+
+16
+
+210.300
+3 Ist die Einrichtung für die Entlassung zuständig, hört sie die betroffene Person per-
+
+sönlich an, bevor sie einen Entscheid fällt. Der schriftliche Entlassungsentscheid ist
 mit einer Rechtsmittelbelehrung zu versehen.
 4 Die für die Entlassung zuständige Stelle hat die Beiständin oder den Beistand rechtzeitig über die bevorstehende Entlassung zu orientieren.
 § 53
@@ -680,13 +696,7 @@ und dies gegebenenfalls mittels entsprechender Untersuchungen nachzuweisen.
 2 Stimmt die betroffene Person der Nachbetreuung zu, trifft die Einrichtung mit ihr im
 Rahmen des Austrittsgesprächs eine schriftliche Vereinbarung über die Durchführung
 der Nachbetreuung. Ist diese Vereinbarung sachgerecht, wird sie im Entlassungsentscheid genehmigt.
-
-16
-
-210.300
-3 Fehlt die Zustimmung der betroffenen Person oder ist die Nachbetreuungsvereinba-
-
-rung gemäss Absatz 2 nicht sachgerecht, entscheidet die für die Entlassung zuständige
+3 Fehlt die Zustimmung der betroffenen Person oder ist die Nachbetreuungsvereinbarung gemäss Absatz 2 nicht sachgerecht, entscheidet die für die Entlassung zuständige
 Stelle über die Nachbetreuung.
 § 54
 k) Nachbetreuung bei Entlassung durch die Einrichtung
@@ -700,6 +710,10 @@ Erwachsenenschutzbehörde vorliegt.
 5 Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig.
 6 Erachtet eine Einrichtung mit ärztlicher Leitung die Nachbetreuung in der eigenen
 Einrichtung angezeigt, entscheidet die Kindes- und Erwachsenenschutzbehörde gestützt auf einen schriftlichen Antrag der Einrichtung.
+
+17
+
+210.300
 § 55
 
 l) Nachbetreuung bei Entlassung durch die Kindes- und Erwachsenenschutzbehörde
@@ -708,19 +722,15 @@ zukommen.
 2 Die Nachbetreuung ist auf höchstens zwölf Monate zu befristen. Sie fällt spätestens
 mit Ablauf der festgelegten Dauer dahin, wenn keine neue Anordnung der Kindesund Erwachsenenschutzbehörde vorliegt.
 3 Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde ihren begründeten Antrag bezüglich der Entlassung und der Nachbetreuung zukommen.
-4 Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig.
+4
+Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig.
 § 56
 m) Ambulante Massnahmen
 1 Um die Einweisung in eine Einrichtung zu vermeiden, kann die Kindes- und Erwachsenenschutzbehörde bei einer Person, die an einer psychischen Störung oder an
 geistiger Behinderung leidet oder schwer verwahrlost ist, ambulante Massnahmen gegen den Willen der betroffenen Person anordnen, wenn die nötige Behandlung oder
 Betreuung nicht anders erfolgen kann. § 53 Abs. 1 gilt sinngemäss. Sie lässt ihren
 Entscheid gegebenenfalls der Beiständin oder dem Beistand zukommen.
-
-17
-
-210.300
 2 Ambulante Massnahmen sind auf höchstens zwölf Monate zu befristen. Sie fallen
-
 spätestens mit Ablauf der festgelegten Dauer dahin, wenn keine neue Anordnung der
 Kindes- und Erwachsenenschutzbehörde vorliegt.
 3 Für eine vorzeitige Aufhebung oder eine Änderung der ambulanten Massnahme ist
@@ -733,9 +743,14 @@ sich die betroffene Person nicht an die Anordnungen hält oder die Nachbetreuung
 beziehungsweise die ambulanten Massnahmen die gewünschte Wirkung nicht erzielen.
 § 58
 o) Vollstreckung der Nachbetreuung und ambulanten Massnahmen
-1 Für das Vollstreckungsverfahren der angeordneten Nachbetreuung und ambulanten
+1
+Für das Vollstreckungsverfahren der angeordneten Nachbetreuung und ambulanten
 Massnahmen ist die Kindes- und Erwachsenenschutzbehörde zuständig.
 2 Die polizeiliche Zuführung ist möglich, falls sie verhältnismässig erscheint. Im Übrigen ist die Anwendung von körperlichem Zwang unzulässig.
+
+18
+
+210.300
 § 59
 
 p) Besondere Bestimmungen im Beschwerdeverfahren bei fürsorgerischer
@@ -767,12 +782,7 @@ die Vollstreckung dieser Massnahmen.
 Interessen nicht genügend zu wahren vermag oder andere Umstände dies erfordern.
 Die Entschädigung der Rechtsvertretung richtet sich nach dem massgebenden Tarif
 und kann von der kostenpflichtigen betroffenen Person zurückgefordert werden.
-
-18
-
-210.300
 4 Die schriftliche Eröffnung des Entscheids kann auf die Zustellung des Dispositivs
-
 beschränkt werden mit dem Hinweis, dass der Entscheid rechtskräftig wird, wenn innert 30 Tagen keine Partei eine schriftlich begründete Ausfertigung verlangt. Verzichten die Parteien auf eine vollständige Ausfertigung, ist eine kurze Begründung in die
 Akten aufzunehmen.
 § 60
@@ -785,6 +795,10 @@ getragen.
 Erfahrungsaustausch und Praxisentwicklung
 1 Die Kindes- und Erwachsenenschutzbehörde sorgt für eine effiziente und wirkungsvolle Zusammenarbeit zwischen ihr, den Gemeinden, den mit den Abklärungen betrauten Personen sowie den Beiständinnen und Beiständen.
 2 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+19
+
+210.300
 § 62
 Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen
 1 In Wohn- oder Pflegeeinrichtungen sind Massnahmen zur Einschränkung der Bewegungsfreiheit bei urteilsunfähigen volljährigen Personen von Kaderpersonen primär
@@ -800,10 +814,6 @@ höchstens 24 Stunden angeordnet werden.
 3 Arrest und Sicherungsmassnahme dürfen nur von der Leitung der stationären Einrichtung beziehungsweise deren Stellvertretung angeordnet werden. Die Anordnung
 anderer Disziplinarstrafen oder -massnahmen kann an andere Mitarbeitende delegiert
 werden.
-
-19
-
-210.300
 § 64
 Regress
 1 Hat der Kanton Schadenersatz oder Genugtuung gemäss Art. 454 ZGB geleistet,
@@ -817,8 +827,16 @@ auf die Person oder weitere Stelle richtet sich nach kantonalem Haftungsrecht.
 Rückgriffsansprüche beim Obergericht (Verwaltungsgericht) geltend zu machen.
 § 65
 Interkantonale Zuständigkeitskonflikte
-1 Die Aufsichtsbehörde vertritt den Kanton Aargau in interkantonalen Zuständigkeitskonflikten im Kindes- und Erwachsenenschutzrecht.
+1
+Die Aufsichtsbehörde vertritt den Kanton Aargau in interkantonalen Zuständigkeitskonflikten im Kindes- und Erwachsenenschutzrecht.
 
+1)
+
+20
+
+SAR 150.200
+
+210.300
 5. Erbrecht
 § 65a * Anfall der Erbschaft an das Gemeinwesen
 1 Hinterlässt die Erblasserin oder der Erblasser keine Erben, so fällt die Erbschaft zu
@@ -836,13 +854,6 @@ werden (Art. 506 und 507 ZGB).
 alle den Erbgang betreffenden Massnahmen unter Vorbehalt der nachfolgenden Bestimmungen.
 4 Anwendbar sind die Bestimmungen des summarischen Verfahrens gemäss den
 Art. 248 ff. ZPO.
-1)
-
-20
-
-SAR 150.200
-
-210.300
 § 67
 Zuständigkeit der Kindes- und Erwachsenenschutzbehörde
 1 Die Kindes- und Erwachsenenschutzbehörde ist zuständig für
@@ -858,8 +869,7 @@ das Gesuch um Durchführung der Verschollenerklärung, wenn die gesetzlichen
 Voraussetzungen erfüllt sind (Art. 550 ZGB).
 § 68
 Zuständigkeit des Gemeinderats
-1
-Der Gemeinderat am Wohnsitz der Erblasserin oder des Erblassers
+1 Der Gemeinderat am Wohnsitz der Erblasserin oder des Erblassers
 a)
 meldet der Bezirksgerichtspräsidentin oder dem Bezirksgerichtspräsidenten
 Erbschaftsfälle, in denen von Amtes wegen Massnahmen getroffen werden
@@ -867,6 +877,10 @@ müssen (Art. 553 Abs. 1 und 2, Art. 554 Abs. 1–3, Art. 555 und 592 ZGB),
 b)
 nimmt auf Anordnung der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten das erbrechtliche Inventar auf (Art. 490, 552, 553, 581 und 595
 ZGB).
+
+21
+
+210.300
 § 69
 Ausführungsbestimmungen
 1 Der Regierungsrat regelt durch Verordnung die Anordnung der Siegelung (Art. 552
@@ -883,10 +897,6 @@ des Kantons oder der Gemeinde.
 Herrenlose belastete Standorte
 1 Wird ein im Grundbuch aufgenommenes Grundstück, das im Kataster der belasteten
 Standorte eingetragen ist, nach Ausweis des Grundbuchs herrenlos, fällt es in das Eigentum des Kantons.
-
-21
-
-210.300
 § 72
 Grenzabstände von Grünhecken
 1 Gegenüber Grundstücken in der Bauzone haben Grünhecken einen Grenzabstand
@@ -914,7 +924,12 @@ b)
 3 Gegenüber Waldboden beträgt der Grenzabstand für alle Pflanzen 0,5 m.
 4 Gegenüber Rebland erhöhen sich die in Absatz 1 genannten Grenzabstände für alle
 Pflanzen um je 2 m.
-5 In Ergänzung zu den Absätzen 1 und 2 sind gegenüber Grundstücken in der Landwirtschaftszone sämtliche Pflanzen auf einen Abstand von 0,6 m von der Grenze zurückzuschneiden, soweit dies für die landwirtschaftliche Bewirtschaftung erforderlich
+22
+
+210.300
+5 In Ergänzung zu den Absätzen 1 und 2 sind gegenüber Grundstücken in der Land-
+
+wirtschaftszone sämtliche Pflanzen auf einen Abstand von 0,6 m von der Grenze zurückzuschneiden, soweit dies für die landwirtschaftliche Bewirtschaftung erforderlich
 ist.
 § 74
 
@@ -931,12 +946,7 @@ Nachbarliches Zutrittsrecht
 1 Die Grundeigentümerin oder der Grundeigentümer ist nach Vorankündigung berechtigt, Nachbargrundstücke zu betreten oder vorübergehend zu benützen, wenn dies
 erforderlich ist, um auf dem eigenen Grundstück Pflanzungen, Bauten oder Anlagen
 zu erstellen, zu unterhalten oder zu beseitigen.
-22
-
-210.300
-2 Für daraus entstehenden Schaden hat die Grundeigentümerin oder der Grundeigen-
-
-tümer Ersatz zu leisten.
+2 Für daraus entstehenden Schaden hat die Grundeigentümerin oder der Grundeigentümer Ersatz zu leisten.
 § 77
 Betreten von Wald und Weide
 1 Das zuständige Departement erlässt die im Interesse der Kulturen vorbehaltenen
@@ -954,7 +964,12 @@ Naturkörper und Altertümer
 1 Das zuständige Departement kann mit Zustimmung des Regierungsrats herrenlose
 Naturkörper und Altertümer von wissenschaftlichem Wert im Eigentum des Kantons
 ausnahmsweise veräussern (Art. 724 ZGB).
+
+23
+
+210.300
 2 Das zuständige Departement stellt Legalitätsbescheinigungen für Besitzerinnen und
+
 Besitzer von Sachen gemäss Absatz 1 aus.
 
 6.2. Beschränkte dingliche Rechte
@@ -972,10 +987,6 @@ Viehverpfändung
 1 Der Regierungsrat erteilt die Bewilligung an die Geldinstitute und Genossenschaften, die zu Pfandgaben auf Vieh berechtigt sind (Art. 885 Abs. 1 ZGB).
 2 Die Betreibungsbeamtin oder der Betreibungsbeamte führt die Protokolle für die
 Viehverpfändung (Art. 885 Abs. 3 ZGB).
-
-23
-
-210.300
 § 84
 Pfandleihgewerbe
 1 Der Regierungsrat erteilt die Bewilligung zur Ausübung des Pfandleihgewerbes,
@@ -989,6 +1000,10 @@ Grundbuchführung
 1 Der Regierungsrat regelt die Organisation und die technischen Einzelheiten der
 Grundbuchführung durch Verordnung.
 2 Das Grundbuch kann mittels Informatik geführt werden.
+
+24
+
+210.300
 § 86
 Leitung Grundbuchamt
 1 Die Leiterin oder der Leiter eines Grundbuchamts verfügt über
@@ -1014,9 +1029,7 @@ Aufnahme im Grundbuch
 Öffentliches Bereinigungsverfahren
 1 Der Regierungsrat kann das öffentliche Bereinigungsverfahren (Art. 976c ZGB) einführen und das Verfahren durch Verordnung regeln. Dabei kann er gemäss Art. 976c
 Abs. 3 ZGB weitere Erleichterungen und Abweichungen vom Bundesrecht vorsehen.
-24
 
-210.300
 7. Obligationenrecht
 § 90
 
@@ -1024,13 +1037,22 @@ Kauf und Tausch
 a) Mängelrüge beim Viehhandel
 1 Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ordnet auf Gesuch
 bei einer Mängelrüge im Viehhandel die Untersuchung des Tieres durch eine sachverständige Person an (Art. 202 OR 1)).
+
+1)
+
+SR 220 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911
+
+25
+
+210.300
 § 91
 b) Verfahren bei Übersendung
 1 Das Betreibungsamt wirkt beim Verkauf übersandter, schnell in Verderbnis geratender Sachen mit (Art. 204 Abs. 3 OR).
 § 92
 c) Freiwillige öffentliche Versteigerung
 1 Urkundspersonen gemäss Beurkundungs- und Beglaubigungsgesetz (BeurG) vom
-30. August 2011 2) protokollieren freiwillige öffentliche Versteigerungen von Liegenschaften (Art. 229 Abs. 2 OR).
+30. August 2011 1) protokollieren freiwillige öffentliche Versteigerungen von Liegenschaften (Art. 229 Abs. 2 OR).
 2 Die gesetzlichen Ausschliessungsgründe der Urkundsperson gemäss BeurG beziehen sich nur auf das Verhältnis zur veräussernden Person.
 3 Die Bezeichnung der Leitung (Art. 229 Abs. 3 OR) steht der veräussernden Person
 frei.
@@ -1048,18 +1070,6 @@ Ehe- und Partnerschaftsvermittlung
 1 Der Regierungsrat bestimmt die zum Vollzug der Aufsicht über die berufsmässige
 Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland
 notwendigen Behörden durch Verordnung (Art. 406c Abs. 1 OR).
-
-1)
-
-2)
-
-SR 220 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-(Fünfter Teil: Obligationenrecht) vom 30. März 1911
-SAR 295.200
-
-25
-
-210.300
 § 96
 
 Kommission
@@ -1068,12 +1078,19 @@ a) Versteigerung des Kommissionsguts
 § 97
 b) Bewilligung zur Versteigerung des Kommissionsguts
 1 Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident erteilt die Bewilligung zur Versteigerung des Kommissionsguts (Art. 435 OR).
+
+1)
+
+26
+
+SAR 295.200
+
+210.300
 § 98
 
 Frachtvertrag
 a) Zuständigkeit
-1
-Das Betreibungsamt wirkt beim Verkauf des Frachtguts mit (Art. 444 Abs. 2 OR).
+1 Das Betreibungsamt wirkt beim Verkauf des Frachtguts mit (Art. 444 Abs. 2 OR).
 § 99
 b) Amtliche Tatbestandsfeststellung von Frachtgütern
 1 Das Betreibungsamt stellt den Tatbestand bei Frachtgütern, die schnellem Verderben ausgesetzt sind oder die darauf haftenden Kosten nicht decken, fest (Art. 445 OR).
@@ -1091,7 +1108,7 @@ OR). *
 § 104 Wechselprotest
 1 Die Urkundspersonen gemäss BeurG sind zur Aufnahme eines Wechselprotests zuständig (Art. 1035 OR).
 
-26
+27
 
 210.300
 8. Übergangs- und Schlussbestimmungen
@@ -1126,9 +1143,9 @@ Lastenfertigung enthalten und infolge der Bereinigung nicht weggefallen sind.
 
 1)
 
-Bereinigte Sammlung, BS 2 737
+28
 
-27
+Bereinigte Sammlung, BS 2 737
 
 210.300
 2 Wenn sich in der letzten Fertigung noch Überbindungen laufender Ansprachen vor-
@@ -1162,15 +1179,14 @@ Präsident des Grossen Rats
 GIEZENDANNER
 Protokollführerin
 OMMERLI
-
-28
+29
 
 210.300
 Datum der Veröffentlichung: 1. September 2017
 Ablauf der Referendumsfrist: 30. November 2017
 Inktrafttreten: 1. Januar 2018
 
-29
+30
 
 210.300
 Änderungstabelle - Nach Beschluss
@@ -1181,8 +1197,7 @@ Beschluss
 23.03.2021
 23.03.2021
 23.03.2021
-
-30
+27.06.2023
 
 Inkrafttreten
 01.01.2020
@@ -1191,6 +1206,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2024
 
 Element
 § 65a
@@ -1199,6 +1215,7 @@ Element
 § 24 Abs. 1, lit. q)
 § 103 Abs. 1
 § 103 Abs. 2
+§ 16 Abs. 1
 
 Änderung
 eingefügt
@@ -1207,6 +1224,7 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
 
 AGS Fundstelle
 2019/7-18
@@ -1215,19 +1233,26 @@ AGS Fundstelle
 2021/12-12
 2021/12-11
 2021/12-11
+2023/10-03
+
+31
 
 210.300
 Änderungstabelle - Nach Paragraph
 Element
 § 4a
+§ 16 Abs. 1
 § 24 Abs. 1, lit. q)
 § 30 Abs. 1, lit. d)
 § 65a
 § 103 Abs. 1
 § 103 Abs. 2
 
+32
+
 Beschluss
 23.03.2021
+27.06.2023
 23.03.2021
 10.12.2019
 19.11.2019
@@ -1236,6 +1261,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2022
+01.01.2024
 01.01.2022
 01.01.2022
 01.01.2020
@@ -1246,16 +1272,16 @@ Inkrafttreten
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
 
 AGS Fundstelle
 2021/12-12
+2023/10-03
 2021/12-12
 2021/12-03
 2019/7-18
 2021/12-11
 2021/12-11
-
-31
