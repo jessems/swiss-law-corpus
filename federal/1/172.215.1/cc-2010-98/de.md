@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-98-20220101-de-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für das Eidgenössische Finanzdepartement
 
 (OV-EFD)
 
-vom 17. Februar 2010 (Stand am 1. Januar 2022)
+vom 17. Februar 2010 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -87,7 +87,7 @@ Das EFD beachtet die allgemeinen Grundsätzen der Verwaltungstätigkeit (Art. 11
 
 # 2. Kapitel: Verwaltungseinheiten der zentralen Bundesverwaltung
 
-## 1. Abschnitt: Generalsekretariat, Delegierte oder Delegierter für Mehrsprachigkeit, Delegierte oder Delegierter für Cybersicherheit und Beauftragte oder Beauftragter des Bundes und der Kantone für die digitale Verwaltung Schweiz[^7]
+## 1. Abschnitt: Generalsekretariat, Delegierte oder Delegierter für Mehrsprachigkeit, und Beauftragte oder Beauftragter des Bundes und der Kantone für die digitale Verwaltung Schweiz[^7]
 
 ###### Art. 5 Generalsekretariat[^8]
 
@@ -109,13 +109,9 @@ Das Generalsekretariat (GS) übt die Funktionen nach Artikel 42 RVOG aus und nim
 
 <sup>2</sup> Sie oder er nimmt die in der Sprachenverordnung vom 4. Juni 2010[^17] genannten Aufgaben wahr.
 
-###### Art. 6a[^18] Delegierte oder Delegierter des Bundes für Cybersicherheit
+###### Art. 6a[^18]
 
-<sup>1</sup> Die oder der Delegierte des Bundes für Cybersicherheit führt das Nationale Zentrum für Cybersicherheit (NCSC). Dieses ist administrativ dem Generalsekretariat zugeordnet.[^19]
-
-<sup>2</sup> Die oder der Delegierte untersteht direkt dem Weisungsrecht des Departementsvorstehers oder der Departementsvorsteherin.
-
-###### Art. 6b[^20] Beauftragte oder Beauftragter des Bundes und der Kantone für die digitale Verwaltung Schweiz
+###### Art. 6b[^19] Beauftragte oder Beauftragter des Bundes und der Kantone für die digitale Verwaltung Schweiz
 
 <sup>1</sup> Die oder der Beauftragte des Bundes und der Kantone für die digitale Verwaltung Schweiz leitet die Organisation «Digitale Verwaltung Schweiz» in operationeller Hinsicht. Die Organisation ist dem GS administrativ zugeordnet.
 
@@ -130,22 +126,22 @@ Das Generalsekretariat (GS) übt die Funktionen nach Artikel 42 RVOG aus und nim
 Das SIF verfolgt die folgenden Ziele:
 
 - a. Es wahrt in Zusammenarbeit insbesondere mit dem EDA, dem WBF (Aussenwirtschaft), der SNB und der FINMA die Interessen der Schweiz in internationalen Finanz-, Steuer- und Währungsangelegenheiten gegenüber dem Ausland.
-- b.[^21] Es fördert die internationale Wettbewerbsfähigkeit und die Integrität des Finanzplatzes Schweiz, den Zutritt zu ausländischen Finanzmärkten und die Stabilität des schweizerischen Finanzsektors.
-- c.[^22] Es trägt, unter Beachtung der internationalen Akzeptanz, zur Verbesserung der steuerlichen Standortfaktoren der Schweiz bei.
+- b.[^20] Es fördert die internationale Wettbewerbsfähigkeit und die Integrität des Finanzplatzes Schweiz, den Zutritt zu ausländischen Finanzmärkten und die Stabilität des schweizerischen Finanzsektors.
+- c.[^21] Es trägt, unter Beachtung der internationalen Akzeptanz, zur Verbesserung der steuerlichen Standortfaktoren der Schweiz bei.
 
 <sup>2</sup>
 
 Zur Verfolgung seiner Ziele nimmt das SIF die folgenden Funktionen wahr:
 
-- a.[^23] Es unterstützt das EFD und den Bundesrat bei der Koordination und der strategischen Führung in internationalen Finanz-, Steuer- und Währungsangelegenheiten sowie in internationalen Zollangelegenheiten, soweit nicht Zuständigkeiten anderer Verwaltungseinheiten betroffen sind.
-- b.[^24] Es erarbeitet die Grundlagen der internationalen Finanz-, Steuer- und Währungsangelegenheiten, der Finanzmarktpolitik und der Finanzmarktregulierung.
-- c.[^25] Es erarbeitet die Rechtserlasse im Bereich der internationalen Finanz-, Steuer- und Währungsangelegenheiten, der Finanzmarktregulierung und der Amtshilfe in Steuersachen.
+- a.[^22] Es unterstützt das EFD und den Bundesrat bei der Koordination und der strategischen Führung in internationalen Finanz-, Steuer- und Währungsangelegenheiten sowie in internationalen Zollangelegenheiten, soweit nicht Zuständigkeiten anderer Verwaltungseinheiten betroffen sind.
+- b.[^23] Es erarbeitet die Grundlagen der internationalen Finanz-, Steuer- und Währungsangelegenheiten, der Finanzmarktpolitik und der Finanzmarktregulierung.
+- c.[^24] Es erarbeitet die Rechtserlasse im Bereich der internationalen Finanz-, Steuer- und Währungsangelegenheiten, der Finanzmarktregulierung und der Amtshilfe in Steuersachen.
 - d. Es betreut die internationalen Finanz-, Steuer- und Währungsangelegenheiten federführend und führt die entsprechenden internationalen Verhandlungen.
-- e.[^26] Es erarbeitet für die Eidgenössische Steuerverwaltung (ESTV) und für das Bundesamt für Zoll und Grenzsicherheit (BAZG) und in Absprache mit diesen die Vorgaben in internationalen Finanz-, Steuer- und Währungsangelegenheiten.
+- e.[^25] Es erarbeitet für die Eidgenössische Steuerverwaltung (ESTV) und für das Bundesamt für Zoll und Grenzsicherheit (BAZG) und in Absprache mit diesen die Vorgaben in internationalen Finanz-, Steuer- und Währungsangelegenheiten.
 - f. Es vertritt die Schweiz in internationalen Organisationen und Fachgremien, die sich mit internationalen Finanz-, Steuer- und Währungsangelegenheiten befassen.
-- g.[^27] Es pflegt die Beziehungen des Bundes zur SNB im Bereich der internationalen Währungszusammenarbeit und der Finanzmarktstabilität sowie zur FINMA.
-- h.[^28] Es pflegt in seinem Zuständigkeitsbereich den Kontakt zu den Branchenverbänden und den ausländischen Behörden.
-- i.[^29] Es informiert über internationale Finanz-, Steuer- und Währungsangelegenheiten und die Finanzmarktregulierung.
+- g.[^26] Es pflegt die Beziehungen des Bundes zur SNB im Bereich der internationalen Währungszusammenarbeit und der Finanzmarktstabilität sowie zur FINMA.
+- h.[^27] Es pflegt in seinem Zuständigkeitsbereich den Kontakt zu den Branchenverbänden und den ausländischen Behörden.
+- i.[^28] Es informiert über internationale Finanz-, Steuer- und Währungsangelegenheiten und die Finanzmarktregulierung.
 
 ## 3. Abschnitt: Eidgenössische Finanzverwaltung
 
@@ -171,9 +167,9 @@ Zur Verfolgung ihrer Ziele nimmt die EFV insbesondere die folgenden Funktionen w
 - d.
   Sie erarbeitet die Rechtserlasse im Bereich des:
   - 1. Finanzhaushaltrechts;
-  - 2.[^30] Währungs- und Nationalbankrechts, soweit nicht die Finanzmarktstabilität betroffen ist.
+  - 2.[^29] Währungs- und Nationalbankrechts, soweit nicht die Finanzmarktstabilität betroffen ist.
 - e. Sie vertritt den Bund bei der Eintreibung bestrittener und der Abwehr unbegründeter vermögensrechtlicher Ansprüche.
-- f.[^31] Sie koordiniert das Risikomanagement und ist zuständig für die zentrale Versicherungsbewirtschaftung im Bund.
+- f.[^30] Sie koordiniert das Risikomanagement und ist zuständig für die zentrale Versicherungsbewirtschaftung im Bund.
 - g. Sie pflegt die Beziehungen des Bundes zur SNB, soweit nicht das SIF zuständig ist.
 
 ###### Art. 9 Besondere Bestimmungen
@@ -185,12 +181,12 @@ Die EFV hat die folgenden besonderen Aufgaben:
 - a. Sie besorgt die Geldbeschaffung und -anlage des Bundes.
 - b. Sie erarbeitet und vollzieht die Erlasse über den bundesstaatlichen Finanzausgleich.
 - c. Sie erstellt die Finanzstatistik der öffentlichen Verwaltungen.
-- d.[^32] Sie führt das «Dienstleistungszentrum Finanzen».
-- e.[^33] Sie erteilt die notwendige Zustimmung des EFD zum Abschluss von Versicherungsverträgen.
+- d.[^31] Sie führt das «Dienstleistungszentrum Finanzen».
+- e.[^32] Sie erteilt die notwendige Zustimmung des EFD zum Abschluss von Versicherungsverträgen.
 
 <sup>2</sup> Sie organisiert die Haushalt- und Rechnungsführung sowie die Zahlungsabwicklung in der Bundesverwaltung. Sie erlässt die dazu erforderlichen Weisungen.
 
-<sup>2bis</sup> Sie betreibt das System zur Stammdatenverwaltung (MDG[^34]) und erfüllt die übrigen Aufgaben der EFV nach dem 6. Kapitel der Verordnung vom 25. November 2020[^35] über die digitale Transformation und die Informatik.[^36]
+<sup>2bis</sup> Sie betreibt das System zur Stammdatenverwaltung (MDG[^33]) und erfüllt die übrigen Aufgaben der EFV nach dem 6. Kapitel der Verordnung vom 25. November 2020[^34] über die digitale Transformation und die Informatik.[^35]
 
 <sup>3</sup>
 
@@ -202,9 +198,9 @@ Der EFV unterstellt sind folgende Einheiten:
   - 2. Eidgenössische Ausgleichskasse mit Familienausgleichskasse,
   - 3. Schweizerische Ausgleichskasse,
   - 4. IV-Stelle für Versicherte im Ausland;
-- b. die Eidgenössische Münzstätte (Swissmint).[^37]
+- b. die Eidgenössische Münzstätte (Swissmint).[^36]
 
-<sup>4</sup> …[^38]
+<sup>4</sup> …[^37]
 
 ## 4. Abschnitt: Eidgenössisches Personalamt
 
@@ -216,9 +212,9 @@ Das Eidgenössische Personalamt (EPA) verfolgt die folgenden Ziele:
 
 - a. Es schafft die Voraussetzungen für eine vorausschauende Personal- und Vorsorgepolitik im Bund.
 - b. Es stellt eine sparsame und wirtschaftliche Verwendung der finanziellen und personellen Ressourcen sicher.
-- c.[^39] Es fördert innerhalb der Bundesverwaltung die Gleichstellung von Frau und Mann.
-- d.[^40] …
-- e.[^41] Es stellt eine bedarfsgerechte und praxisnahe Aus- und Weiterbildung des Personals sicher; ausgenommen ist die Fachausbildung.
+- c.[^38] Es fördert innerhalb der Bundesverwaltung die Gleichstellung von Frau und Mann.
+- d.[^39] …
+- e.[^40] Es stellt eine bedarfsgerechte und praxisnahe Aus- und Weiterbildung des Personals sicher; ausgenommen ist die Fachausbildung.
 
 <sup>2</sup>
 
@@ -241,7 +237,7 @@ Das EPA hat die folgenden besonderen Aufgaben:
 - a. Es führt eine Personal- und Sozialberatung.
 - b. Es führt das «Dienstleistungszentrum Personal» des EFD.
 - c. Es führt das Ausbildungszentrum der Bundesverwaltung.
-- d.[^42] Es führt die gemäss Artikel 53 Absatz 2 der Bundespersonalverordnung vom 3. Juli 2001[^43] delegierten Funktionsbewertungen der Klassen 1–31 für die Departemente durch.
+- d.[^41] Es führt die gemäss Artikel 53 Absatz 2 der Bundespersonalverordnung vom 3. Juli 2001[^42] delegierten Funktionsbewertungen der Klassen 1–31 für die Departemente durch.
 
 <sup>2</sup>
 
@@ -258,7 +254,7 @@ Dem EPA sind administrativ zugeordnet:
 
 Die ESTV verfolgt die folgenden Ziele:
 
-- a.[^44] Sie beschafft aus den in ihre Zuständigkeit fallenden Bundessteuern und Bundesabgaben dem Bund Einnahmen, die dieser zur Finanzierung seiner Aufgaben benötigt.
+- a.[^43] Sie beschafft aus den in ihre Zuständigkeit fallenden Bundessteuern und Bundesabgaben dem Bund Einnahmen, die dieser zur Finanzierung seiner Aufgaben benötigt.
 - b. Sie sorgt für die rechtsgleiche und effiziente Erhebung der in ihre Zuständigkeit fallenden Bundessteuern und Bundesabgaben.
 
 <sup>2</sup>
@@ -267,28 +263,28 @@ Zur Verfolgung ihrer Ziele nimmt die ESTV insbesondere die folgenden Funktionen 
 
 - a. Sie erarbeitet die Rechtserlasse im Bereich des Steuerrechts. Dabei trägt sie den Bedürfnissen der Wirtschafts- und der Finanzpolitik Rechnung.
 - b. Sie setzt in Zusammenarbeit mit den Kantonen die formelle Harmonisierung der direkten Steuern von Bund, Kantonen und Gemeinden um.
-- c.[^45] Sie informiert über nationale Steuerfragen und in Absprache mit dem SIF über Fragen der Umsetzung des internationalen Steuerrechts.
+- c.[^44] Sie informiert über nationale Steuerfragen und in Absprache mit dem SIF über Fragen der Umsetzung des internationalen Steuerrechts.
 - d. Sie leistet ihren Beitrag für ein gutes Steuerklima und für die Fortentwicklung des Steuerwesens.
 
-###### Art. 13[^46] Besondere Aufgaben
+###### Art. 13[^45] Besondere Aufgaben
 
 Die ESTV hat die folgenden besonderen Aufgaben:
 
 - a. Sie unterstützt das SIF bei der Aushandlung völkerrechtlicher Verträge in Steuerangelegenheiten und vollzieht diese Verträge. Die dazu notwendigen Kontakte koordiniert sie mit dem SIF.
-- b.[^47] Sie vertritt im Rahmen ihrer Zuständigkeiten und im Einvernehmen mit dem SIF die Schweiz in internationalen Organisationen und Fachgremien, die sich mit der Umsetzung des Steuerrechts befassen.
-- c.[^48] Sie setzt den internationalen Informationsaustausch gemäss Artikel 15 des Bundesgesetzes vom 18. Dezember 2015[^49] über den internationalen automatischen Informationsaustausch in Steuersachen um.
+- b.[^46] Sie vertritt im Rahmen ihrer Zuständigkeiten und im Einvernehmen mit dem SIF die Schweiz in internationalen Organisationen und Fachgremien, die sich mit der Umsetzung des Steuerrechts befassen.
+- c.[^47] Sie setzt den internationalen Informationsaustausch gemäss Artikel 15 des Bundesgesetzes vom 18. Dezember 2015[^48] über den internationalen automatischen Informationsaustausch in Steuersachen um.
 - d. Sie erstellt die schweizerische Steuerstatistik und führt eine Dokumentation über die inländischen und, in Zusammenarbeit mit dem SIF, über die ausländischen Steuerordnungen.
-- e.[^50] Sie erhebt die Unternehmensabgabe nach den Artikeln 70–70*d* des Bundesgesetzes vom 24. März 2006[^51] über Radio und Fernsehen.
+- e.[^49] Sie erhebt die Unternehmensabgabe nach den Artikeln 70–70*d* des Bundesgesetzes vom 24. März 2006[^50] über Radio und Fernsehen.
 
-## 6. Abschnitt: Bundesamt für Zoll und Grenzsicherheit[^52]
+## 6. Abschnitt: Bundesamt für Zoll und Grenzsicherheit[^51]
 
 ###### Art. 14 Ziele und Funktionen
 
 <sup>1</sup>
 
-Das BAZG[^53] verfolgt die folgenden Ziele:
+Das BAZG[^52] verfolgt die folgenden Ziele:
 
-- a.[^54] Es beschafft aus den in seine Zuständigkeit fallenden Bundessteuern und Bundesabgaben dem Bund Einnahmen, die dieser zur Finanzierung seiner Aufgaben benötigt.
+- a.[^53] Es beschafft aus den in seine Zuständigkeit fallenden Bundessteuern und Bundesabgaben dem Bund Einnahmen, die dieser zur Finanzierung seiner Aufgaben benötigt.
 - b. Es bewirtschaftet den Warenverkehr an der Grenze mit einfachen und kostengünstigen Verfahren und beachtet dabei von der Schweiz anerkannte internationale Standards zu den Warenflüssen.
 - c. Es verhütet und bekämpft illegale Handlungen im Grenzraum und trägt damit zur inneren Sicherheit des Landes und zum Schutz der Bevölkerung bei.
 
@@ -303,7 +299,7 @@ Zur Verfolgung seiner Ziele nimmt das BAZG insbesondere die folgenden Funktionen
 - e. Es arbeitet mit der Wirtschaft zusammen, insbesondere zur Vereinfachung und Beschleunigung der Zollveranlagungsverfahren.
 - f. Es arbeitet mit ausländischen Zollverwaltungen zusammen, insbesondere hinsichtlich der Koordination der Zollveranlagungsverfahren.
 
-###### Art. 15[^55] Besondere Aufgaben
+###### Art. 15[^54] Besondere Aufgaben
 
 Das BAZG hat die folgenden besonderen Aufgaben:
 
@@ -337,11 +333,11 @@ Das BIT hat die folgenden Aufgaben:
 
 ###### Art. 18 Besondere Bestimmungen
 
-<sup>1</sup> …[^56]
+<sup>1</sup> …[^55]
 
-<sup>2</sup> Das BIT verrechnet seinen Kunden die Leistungen und sorgt gegenüber dem EFD für Kostentransparenz.[^57]
+<sup>2</sup> Das BIT verrechnet seinen Kunden die Leistungen und sorgt gegenüber dem EFD für Kostentransparenz.[^56]
 
-<sup>3</sup> Es erbringt überdepartementale Leistungen nach der Verordnung vom 25. November 2020[^58] über die digitale Transformation und die Informatik.[^59]
+<sup>3</sup> Es erbringt überdepartementale Leistungen nach der Verordnung vom 25. November 2020[^57] über die digitale Transformation und die Informatik.[^58]
 
 <sup>4</sup> Es kann seine Leistungen auch anderen Bundesstellen und gemäss den Vorgaben der Finanzhaushaltgesetzgebung auch Dritten erbringen.
 
@@ -354,7 +350,7 @@ Das BIT hat die folgenden Aufgaben:
 Das Bundesamt für Bauten und Logistik (BBL) verfolgt die folgenden Ziele:
 
 - a.
-  Es sorgt nach Massgabe von Artikel 6 der Verordnung vom 5. Dezember 2008[^60] über das Immobilienmanagement und die Logistik des Bundes für die Unterbringung insbesondere:
+  Es sorgt nach Massgabe von Artikel 6 der Verordnung vom 5. Dezember 2008[^59] über das Immobilienmanagement und die Logistik des Bundes für die Unterbringung insbesondere:
   - 1. der Bundesverwaltung;
   - 2. der Bundesversammlung und der Parlamentsdienste;
   - 3. der eidgenössischen Gerichte;
@@ -382,20 +378,20 @@ Das BBL hat die folgenden besonderen Aufgaben:
 
 - a. Es leitet die Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauherren (KBOB) und führt deren Sekretariat.
 - b. Es leitet die Beschaffungskommission des Bundes (BKB) und führt deren Sekretariat.
-- c.[^61] Es leitet das Kompetenzzentrum Beschaffungswesen Bund (KBB).
-- d. Es ist die Vollzugsbehörde des Bundes gemäss der Bauprodukteverordnung vom 27. November 2000[^62] und führt das Sekretariat der Kommission für Bauprodukte.
+- c.[^60] Es leitet das Kompetenzzentrum Beschaffungswesen Bund (KBB).
+- d. Es ist die Vollzugsbehörde des Bundes gemäss der Bauprodukteverordnung vom 27. November 2000[^61] und führt das Sekretariat der Kommission für Bauprodukte.
 
 <sup>2</sup> Es kann seine Leistungen gemäss den Vorgaben der Finanzhaushaltgesetzgebung auch Dritten erbringen.
 
 ## 9. Abschnitt: …
 
-###### Art. 20a[^63]
+###### Art. 20a[^62]
 
 # 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
 
 ## 1. Abschnitt: …
 
-###### Art. 21 und 22[^64]
+###### Art. 21 und 22[^63]
 
 ## 2. Abschnitt: Eidgenössische Finanzmarktaufsicht
 
@@ -403,13 +399,13 @@ Das BBL hat die folgenden besonderen Aufgaben:
 
 <sup>1</sup> Die FINMA ist die Aufsichtsbehörde des Bundes über den Finanzmarkt.
 
-<sup>2</sup> Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten sich nach dem FINMAG[^65].
+<sup>2</sup> Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten sich nach dem FINMAG[^64].
 
 ## 3. Abschnitt: Pensionskasse des Bundes PUBLICA
 
 ###### Art. 24
 
-<sup>1</sup> Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4 des PUBLICA-Gesetzes vom 20. Dezember 2006[^66] die berufliche Vorsorge durch.
+<sup>1</sup> Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4 des PUBLICA-Gesetzes vom 20. Dezember 2006[^65] die berufliche Vorsorge durch.
 
 <sup>2</sup> Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten sich nach dem PUBLICA-Gesetz.
 
@@ -440,23 +436,23 @@ Das EFD erlässt nach Artikel 29 RVOV eine Geschäftsordnung.
 
 ###### Art. 28 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 11. Dezember 2000[^67] für das Eidgenössische Finanzdepartement wird aufgehoben.
+Die Organisationsverordnung vom 11. Dezember 2000[^66] für das Eidgenössische Finanzdepartement wird aufgehoben.
 
 ###### Art. 29 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-###### Art. 29a[^68] Übergangsbestimmungen zur Änderung vom 15. September 2017
+###### Art. 29a[^67] Übergangsbestimmungen zur Änderung vom 15. September 2017
 
-Bis zum Inkrafttreten der Artikel 27, 38, 52, 71 und 76*b* der Änderungen vom 30. September 2016[^69] des Alkoholgesetzes vom 2. Juni 1932[^70] (AlkG) erfüllt das BAZG alle Aufgaben des Alkoholrechts mit folgenden Ausnahmen:
+Bis zum Inkrafttreten der Artikel 27, 38, 52, 71 und 76*b* der Änderungen vom 30. September 2016[^68] des Alkoholgesetzes vom 2. Juni 1932[^69] (AlkG) erfüllt das BAZG alle Aufgaben des Alkoholrechts mit folgenden Ausnahmen:
 
-- a.[^71] Bewilligungen nach Artikel 27 Absatz 2 AlkG werden von der Eidgenössischen Alkoholverwaltung (EAV) erteilt.
+- a.[^70] Bewilligungen nach Artikel 27 Absatz 2 AlkG werden von der Eidgenössischen Alkoholverwaltung (EAV) erteilt.
 - b. Die EAV überwacht die Verwendung der von ihr mit Bewilligung abgegebenen gebrannten Wasser.
 - c. Die EAV führt den Betrieb in Schachen, Kanton Luzern, weiter und wickelt alle damit verbundenen Rechtsgeschäfte ab.
 
-###### Art. 29b[^72] Übergangsbestimmung zur Änderung vom 28. September 2018
+###### Art. 29b[^71] Übergangsbestimmung zur Änderung vom 28. September 2018
 
-Bis zum Inkrafttreten der Artikel 71 und 76*b* der Änderungen vom 30. September 2016[^73] des AlkG[^74]:
+Bis zum Inkrafttreten der Artikel 71 und 76*b* der Änderungen vom 30. September 2016[^72] des AlkG[^73]:
 
 - a. erfüllt das BAZG alle Aufgaben des Alkoholrechts;
 - b. schliesst die EAV alle Rechtsgeschäfte ab, die am 1. November 2018 hängig und mit ihrer bisherigen Geschäftstätigkeit verbunden waren.
@@ -473,7 +469,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^75]
+…[^74]
 
 [^1]: SR 172.010
 [^2]: SR 172.010.1
@@ -481,7 +477,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^4]: SR 956.1
 [^5]: SR 170.32
 [^6]: SR 172.021
-[^7]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
+[^7]: Fassung gemäss Ziff. II 5 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^8]: Fassung gemäss Ziff. II 2 der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
 [^9]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
 [^10]: Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 3787). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
@@ -492,61 +488,60 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^15]: SR 950.1
 [^16]: Fassung gemäss Ziff. II 2 der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
 [^17]: SR 441.11
-[^18]: Eingefügt durch Ziff. I der V vom 18. Febr. 2015 (AS 2015 615). Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
-[^19]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
-[^20]: Eingefügt durch Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
-[^21]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
-[^22]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
-[^23]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
+[^18]: Eingefügt durch Ziff. I der V vom 18. Feb. 2015 (AS 2015 615). Aufgehoben durch Ziff. II 5 der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 746).
+[^19]: Eingefügt durch Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
+[^20]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
+[^21]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
+[^22]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
+[^23]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
 [^24]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
-[^25]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
-[^26]: Fassung gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 2741).
-[^27]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
-[^28]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
-[^29]: Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 3787). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
-[^30]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
-[^31]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2241).
-[^32]: Fassung gemäss Anhang Ziff. 4 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
-[^33]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2241).
-[^34]: MDG = Master Data Governance
-[^35]: SR 172.010.58
-[^36]: Eingefügt durch Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
-[^37]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
-[^38]: Aufgehoben durch Anhang Ziff. 2 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
-[^39]: Fassung gemäss Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2653).
-[^40]: Aufgehoben durch Ziff. II 2 der V vom 27. Aug. 2014, mit Wirkung seit 1. Okt. 2014 (AS 2014 2987).
-[^41]: Eingefügt durch Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2653).
-[^42]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
-[^43]: SR 172.220.111.3
-[^44]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
+[^25]: Fassung gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 2741).
+[^26]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
+[^27]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
+[^28]: Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 3787). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
+[^29]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
+[^30]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2241).
+[^31]: Fassung gemäss Anhang Ziff. 4 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^32]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2241).
+[^33]: MDG = Master Data Governance
+[^34]: SR 172.010.58
+[^35]: Eingefügt durch Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
+[^36]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
+[^37]: Aufgehoben durch Anhang Ziff. 2 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
+[^38]: Fassung gemäss Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2653).
+[^39]: Aufgehoben durch Ziff. II 2 der V vom 27. Aug. 2014, mit Wirkung seit 1. Okt. 2014 (AS 2014 2987).
+[^40]: Eingefügt durch Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2653).
+[^41]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
+[^42]: SR 172.220.111.3
+[^43]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
+[^44]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
 [^45]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
-[^46]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
+[^46]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
 [^47]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
-[^48]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
-[^49]: SR 653.1
-[^50]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
-[^51]: SR 784.40
-[^52]: Fassung gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 2741).
-[^53]: Ausdruck gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 2741). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^48]: SR 653.1
+[^49]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
+[^50]: SR 784.40
+[^51]: Fassung gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 2741).
+[^52]: Ausdruck gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 2741). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^53]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
 [^54]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
-[^55]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4103).
-[^56]: Aufgehoben durch Anhang Ziff. 2 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
-[^57]: Fassung gemäss Anhang Ziff. 2 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^58]: SR 172.010.58
-[^59]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
-[^60]: SR 172.010.21
-[^61]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
-[^62]: [AS 2001 100, 2006 4291 Ziff. IV, 2010 2631 Anhang Ziff. 4. AS 2014 2887 Art. 46]. Siehe heute: die V vom 27. Aug. 2014 (SR 933.01).
-[^63]: Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 3787). Aufgehoben durch Anhang Ziff. 3 der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5893).
-[^64]: Aufgehoben durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5161).
-[^65]: SR 956.1
-[^66]: SR 172.222.1
-[^67]: [AS 2001 267; 2003 1801 Art. 19, 2122, 3687 Anhang Ziff. II 1; 2007 1409; 2008 2181 Ziff. II 1, 5363 Anhang Ziff. 2]
-[^68]: Eingefügt durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5161).
-[^69]: AS 2017 777
-[^70]: SR 680
-[^71]: Fassung gemäss Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018 (AS 2018 3503).
-[^72]: Eingefügt durch Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018 (AS 2018 3503).
-[^73]: AS 2017 777
-[^74]: SR 680
-[^75]: Die Änd. können unter AS 2010 635 konsultiert werden.
+[^55]: Aufgehoben durch Anhang Ziff. 2 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
+[^56]: Fassung gemäss Anhang Ziff. 2 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
+[^57]: SR 172.010.58
+[^58]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
+[^59]: SR 172.010.21
+[^60]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
+[^61]: [AS 2001 100, 2006 4291 Ziff. IV, 2010 2631 Anhang Ziff. 4. AS 2014 2887 Art. 46]. Siehe heute: die V vom 27. Aug. 2014 (SR 933.01).
+[^62]: Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 3787). Aufgehoben durch Anhang Ziff. 3 der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5893).
+[^63]: Aufgehoben durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5161).
+[^64]: SR 956.1
+[^65]: SR 172.222.1
+[^66]: [AS 2001 267; 2003 1801 Art. 19, 2122, 3687 Anhang Ziff. II 1; 2007 1409; 2008 2181 Ziff. II 1, 5363 Anhang Ziff. 2]
+[^67]: Eingefügt durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5161).
+[^68]: AS 2017 777
+[^69]: SR 680
+[^70]: Fassung gemäss Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018 (AS 2018 3503).
+[^71]: Eingefügt durch Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018 (AS 2018 3503).
+[^72]: AS 2017 777
+[^73]: SR 680
+[^74]: Die Änd. können unter AS 2010 635 konsultiert werden.
