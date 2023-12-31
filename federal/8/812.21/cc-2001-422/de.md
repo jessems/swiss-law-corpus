@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"
 short: "HMG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230901-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2001-422-20240101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Arzneimittel und Medizinprodukte
 
 (Heilmittelgesetz, HMG)
 
-vom 15. Dezember 2000 (Stand am 1. September 2023)
+vom 15. Dezember 2000 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -321,7 +321,7 @@ Das Institut sieht für ein Gesuch eines weiteren Inverkehrbringers für ein in 
 - a. das Arzneimittel den gleichen Anforderungen genügt wie das in der Schweiz bereits zugelassene Arzneimittel, insbesondere denjenigen an die Kennzeichnung und Arzneimittelinformation nach Artikel 11;
 - b. dieser weitere Inverkehrbringer fortwährend sicherstellen kann, dass er für alle von ihm vertriebenen zugelassenen Arzneimittel die gleichen Sicherheits- und Qualitätsanforderungen erfüllt wie der Erstanmelder.
 
-<sup>3</sup> …[^57]
+<sup>3</sup> Das Institut sieht im Rahmen des Zulassungsverfahrens für Arzneimittel, die im Rahmen von Parallelimporten eingeführt werden, Vereinfachungen in Bezug auf die Kennzeichnung und die Arzneimittelinformation vor.[^57]
 
 ###### Art. 14a[^58] Zulassungsgesuch im vereinfachten Zulassungsverfahren
 
@@ -1984,7 +1984,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^54]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^55]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^56]: Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010 (AS 2008 4873, 2010 4027; BBl 2007 2393).
-[^57]: Aufgehoben durch Ziff. II des BG vom 19. Dez. 2008, mit Wirkung seit 1. Juli 2009 (AS 2009 2615; BBl 2008 303).
+[^57]: Fassung gemäss Anhang Ziff. 1 des BG vom 30. Sept. 2022 (Massnahmen zur Kostendämpfung – Paket 1b), in Kraft seit 1. Jan. 2024 (AS 2023 630; BBl 2019 6071).
 [^58]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^59]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^60]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
