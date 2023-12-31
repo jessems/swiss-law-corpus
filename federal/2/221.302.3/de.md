@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-534-20230101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-534-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Zulassung und Beaufsichtigung <br>der Revisorinnen und R
 
 (Revisionsaufsichtsverordnung, RAV)
 
-vom 22. August 2007 (Stand am 1. Januar 2023)
+vom 22. August 2007 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -24,7 +24,9 @@ gestützt auf die Artikel 9*a* Absatz 4<sup>bis</sup>, 15 Absatz 2, 21 Absatz 3,
 
 verordnet:
 
-# 1. Abschnitt: Zulassung zur Erbringung von Revisionsdienstleistungen
+# 1. Kapitel: Zulassung zur Erbringung von Revisionsdienstleistungen[^5]
+
+## 1. Abschnitt: Allgemeine Bestimmungen[^6]
 
 ###### Art. 1 Gesuch um Zulassung
 
@@ -34,14 +36,16 @@ Ein Gesuch um Zulassung bei der Aufsichtsbehörde muss einreichen:
 
 - a. jede natürliche Person, die als Revisorin oder Revisor oder als Revisionsexpertin oder Revisionsexperte Revisionsdienstleistungen erbringen will;
 - b. jedes Revisionsunternehmen, das als Revisor, als Revisionsexperte oder als staatlich beaufsichtigtes Revisionsunternehmen Revisionsdienstleistungen erbringen will;
-- c.[^5] jede natürliche Person, die basierend auf einer Zulassung gemäss Buchstabe a als leitende Prüferin oder leitender Prüfer Prüfungen nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^6] (Finanzmarktgesetze) durchführen will (Art. 9*a* Abs. 2 RAG);
-- d.[^7] jedes Revisionsunternehmen, das basierend auf der Zulassung gemäss Buchstabe b als Prüfgesellschaft Prüfungen nach den Finanzmarktgesetzen durchführen will (Art. 9*a* Abs. 1 RAG).
+- c.[^7] jede natürliche Person, die basierend auf einer Zulassung gemäss Buchstabe a als leitende Prüferin oder leitender Prüfer Prüfungen nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^8] (Finanzmarktgesetze) durchführen will (Art. 9*a* Abs. 2 RAG);
+- d.[^9] jedes Revisionsunternehmen, das basierend auf der Zulassung gemäss Buchstabe b als Prüfgesellschaft Prüfungen nach den Finanzmarktgesetzen durchführen will (Art. 9*a* Abs. 1 RAG);
+- e.[^10] jede natürliche Person, die basierend auf einer Zulassung gemäss Buchstabe a als leitende Prüferin oder leitender Prüfer Prüfungen nach den Artikeln 68 und 68*a* des Bundesgesetzes vom 20. Dezember 1946[^11] über die Alters- und Hinterlassenenversicherung (AHVG) durchführen will;
+- f.[^12] jedes Revisionsunternehmen, das basierend auf der Zulassung gemäss Buchstabe b als Prüfgesellschaft Prüfungen nach den Artikeln 68 und 68*a* AHVG durchführen will.
 
 <sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller muss zusammen mit dem Gesuch den Nachweis über die Einzahlung der Gebühr nach Artikel 38 einreichen.
 
-###### Art. 2[^8] Form des Gesuchs
+###### Art. 2[^13] Form des Gesuchs
 
-<sup>1</sup> Das Gesuch um Zulassung ist in elektronischer Form einzureichen. Es muss unterzeichnet sein. Liegt keine qualifizierte elektronische Signatur im Sinne des Bundesgesetzes vom 18. März 2016[^9] über die elektronische Signatur vor, so muss eine Freigabequittung handschriftlich unterzeichnet und in Papierform eingereicht werden.
+<sup>1</sup> Das Gesuch um Zulassung ist in elektronischer Form einzureichen. Es muss unterzeichnet sein. Liegt keine qualifizierte elektronische Signatur im Sinne des Bundesgesetzes vom 18. März 2016[^14] über die elektronische Signatur vor, so muss eine Freigabequittung handschriftlich unterzeichnet und in Papierform eingereicht werden.
 
 <sup>2</sup> Ist die elektronische Gesuchseinreichung nicht möglich, so ist das Gesuch auf Papier einzureichen. Es muss handschriftlich unterzeichnet sein.
 
@@ -63,18 +67,18 @@ Ein Gesuch um Zulassung bei der Aufsichtsbehörde muss einreichen:
 
 Zu berücksichtigen sind insbesondere:
 
-- a.[^10] strafrechtliche Verurteilungen;
+- a.[^15] strafrechtliche Verurteilungen;
 - b. bestehende Verlustscheine.
 
-###### Art. 5[^11] Abschluss eines Universitäts- oder Fachhochschulstudiums
+###### Art. 5[^16] Abschluss eines Universitäts- oder Fachhochschulstudiums
 
 Als Abschlüsse eines Universitäts- oder Fachhochschulstudiums (Art. 4 Abs. 2 Bst. c RAG) gelten Abschlüsse der ersten Studienstufe (Bachelorstudium) mit 180 Kreditpunkten oder der zweiten Studienstufe (Masterstudium) mit zusätzlichen 90 bis 120 Kreditpunkten nach dem Europäischen Kredittransfersystem (ECTS).
 
-###### Art. 6[^12] Nachweis der notwendigen Kenntnisse des schweizerischen Rechts
+###### Art. 6[^17] Nachweis der notwendigen Kenntnisse des schweizerischen Rechts
 
 Der Nachweis der notwendigen Kenntnisse des schweizerischen Rechts ist erbracht, wenn die Gesuchstellerin oder der Gesuchsteller die Prüfung nach einem von der Aufsichtsbehörde anerkannten Reglement (Art. 34) erfolgreich bestanden hat.
 
-###### Art. 7[^13] Fachpraxis
+###### Art. 7[^18] Fachpraxis
 
 <sup>1</sup> Die Fachpraxis gilt als vorwiegend auf den Gebieten des Rechnungswesens und der Rechnungsrevision erworben (Art. 4 Abs. 4 und Art. 5 Abs. 2 RAG), wenn mindestens drei Viertel der Fachpraxis auf diesen beiden Fachgebieten erworben worden sind.
 
@@ -96,7 +100,7 @@ Die Fachpraxis gilt als unter Beaufsichtigung erworben (Art. 4 Abs. 4 und Art. 5
 Eine natürliche Person darf nur dann selbstständig gesetzlich vorgeschriebene Revisionsdienstleistungen erbringen, wenn:
 
 - a. sie als Einzelunternehmen im Handelsregister eingetragen ist; und
-- b. sie selbst wie auch ihr Einzelunternehmen von der Aufsichtsbehörde entsprechend zugelassen sind.[^14]
+- b. sie selbst wie auch ihr Einzelunternehmen von der Aufsichtsbehörde entsprechend zugelassen sind.[^19]
 
 <sup>2</sup> Revisionsunternehmen mit Sitz im Ausland dürfen nur dann Revisionsdienstleistungen nach schweizerischem Recht erbringen, wenn sie eine eingetragene Zweigniederlassung in der Schweiz haben.
 
@@ -109,9 +113,9 @@ Ein Revisionsunternehmen verfügt über eine genügende Führungsstruktur zur Ü
 - a. ein internes Qualitätssicherungssystem aufweist;
 - b. die Angemessenheit und die Wirksamkeit der Grundsätze und Massnahmen der Qualitätssicherung überwacht.
 
-<sup>2</sup> …[^15]
+<sup>2</sup> …[^20]
 
-###### Art. 9a[^16] Zulassung von Revisionsunternehmen mit Sitz im Ausland
+###### Art. 9a[^21] Zulassung von Revisionsunternehmen mit Sitz im Ausland
 
 <sup>1</sup>
 
@@ -122,11 +126,11 @@ Revisionsunternehmen mit Sitz im Ausland werden als staatlich beaufsichtigte Rev
 
 <sup>2</sup> Ausländische Revisionsunternehmen, die für schweizerische Gesellschaften des öffentlichen Interesses Revisionsdienstleistungen nach schweizerischem Recht erbringen, unterstehen der schweizerischen Aufsicht.
 
-<sup>3</sup> Ausländische Revisionsunternehmen, die in ihrem Sitzstaat einer vom Bundesrat anerkannten ausländischen Aufsichtsbehörde unterstellt sind oder sich freiwillig unterstellen können, werden in der Schweiz nicht als staatlich beaufsichtigte Revisionsunternehmen zugelassen.[^17]
+<sup>3</sup> Ausländische Revisionsunternehmen, die in ihrem Sitzstaat einer vom Bundesrat anerkannten ausländischen Aufsichtsbehörde unterstellt sind oder sich freiwillig unterstellen können, werden in der Schweiz nicht als staatlich beaufsichtigte Revisionsunternehmen zugelassen.[^22]
 
-<sup>4</sup> Wird die Unterstellung im Sitzstaat nach der Zulassung in der Schweiz möglich, so muss das Revisionsunternehmen dies der Schweizer Aufsichtsbehörde melden. Die Schweizer Aufsichtsbehörde setzt dem Revisionsunternehmen für die Zulassung im Sitzstaat eine angemessene Frist.[^18]
+<sup>4</sup> Wird die Unterstellung im Sitzstaat nach der Zulassung in der Schweiz möglich, so muss das Revisionsunternehmen dies der Schweizer Aufsichtsbehörde melden. Die Schweizer Aufsichtsbehörde setzt dem Revisionsunternehmen für die Zulassung im Sitzstaat eine angemessene Frist.[^23]
 
-###### Art. 10[^19] Anerkennung ausländischer Aufsichtsbehörden
+###### Art. 10[^24] Anerkennung ausländischer Aufsichtsbehörden
 
 <sup>1</sup> Bei der Anerkennung gleichwertiger ausländischer Aufsichtsbehörden kann auf die Anerkennung durch andere Staaten oder internationale Gremien und auf die Gewährung des Gegenrechts abgestellt werden.
 
@@ -134,9 +138,7 @@ Revisionsunternehmen mit Sitz im Ausland werden als staatlich beaufsichtigte Rev
 
 <sup>3</sup> Die Aufsichtsbehörde kann aus wichtigen Gründen mit der anerkannten ausländischen Aufsichtsbehörde zusammenarbeiten, auch wenn für das ausländische Revisionsunternehmen die Zulassungspflicht nach Artikel 8 Absatz 2 RAG entfällt.
 
-###### Art. 10a[^20]
-
-###### Art. 11 Ausreichende Versicherung der Haftungsrisiken
+###### Art. 10a[^25] Ausreichende Versicherung der Haftungsrisiken
 
 <sup>1</sup> Ein staatlich beaufsichtigtes Revisionsunternehmen ist für die Haftungsrisiken ausreichend versichert, wenn es zur Deckung seiner Haftpflicht aus der Prüfung von Gesellschaften des öffentlichen Interesses über eine Versicherung für Vermögensschäden oder über eine gleichwertige finanzielle Sicherheit verfügt.
 
@@ -158,21 +160,43 @@ Die Deckungssumme, die für alle Schadenfälle eines Jahres zur Verfügung steht
 
 <sup>7</sup> Das staatlich beaufsichtigte Revisionsunternehmen muss der Aufsichtsbehörde unverzüglich jede Änderung des Versicherungsvertrages mitteilen. Dies gilt sinngemäss auch für gleichwertige finanzielle Sicherheiten.
 
-###### Art. 11a[^21] Zulassung zur Prüfung nach den Finanzmarktgesetzen
+###### Art. 10b[^26] Wirkung der Zulassungsverfügung
+
+<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller darf Revisionsdienstleistungen erst erbringen, nachdem die Aufsichtsbehörde die Zulassung verfügt hat.
+
+<sup>2</sup> Die Zulassung als staatlich beaufsichtigtes Revisionsunternehmen und als Revisionsexpertin oder Revisionsexperte umfasst gleichzeitig die Zulassung für die Erbringung von Revisionsdienstleistungen, für die das Bundesrecht geringere fachliche Anforderungen vorschreibt.
+
+<sup>2bis</sup> Die Zulassung eines Revisionsunternehmens, einer leitenden Prüferin oder eines leitenden Prüfers, die in einem bestimmten Aufsichtsbereich erteilt wurde, ermächtigt nicht zur Durchführung einer Prüfung gemäss Artikel 24 Absatz 1 Buchstabe a des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^27] in einem anderen Aufsichtsbereich.[^28]
+
+<sup>2ter</sup> Die für die Prüfung in einem Aufsichtsbereich nach Artikel 11*a* Absatz 1 Buchstaben a–c erteilte Zulassung ermächtigt auch zur Prüfung der Einhaltung der Bestimmungen des Geldwäschereigesetzes vom 10. Oktober 1997[^29] und des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^30] im betroffenen Aufsichtsbereich.[^31]
+
+<sup>3</sup> Bevor die Zulassung verfügt wird, dürfen Bezeichnungen wie «zugelassene Revisorin», «zugelassener Revisor», «zugelassene Revisionsexpertin», «zugelassener Revisionsexperte», «zugelassene leitende Prüferin», «zugelassener leitender Prüfer», «zugelassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» nicht verwendet werden.[^32]
+
+###### Art. 10c[^33] Mitwirkungspflicht
+
+Die Aufsichtsbehörde kann von Personen und Unternehmen, die nach Handelsregistereintragung, Geschäftstätigkeit oder Geschäftswerbung dem RAG unterstehen könnten, alle Unterlagen und Aufschlüsse verlangen, die sie benötigt, um zu beurteilen, ob eine zulassungspflichtige Tätigkeit vorliegt.
+
+###### Art. 11[^34] Mitteilung des Entzugs der Zulassung
+
+Entzieht die Aufsichtsbehörde einer natürlichen Person oder einem Revisionsunternehmen die Zulassung befristet oder unbefristet, so informiert sie die zuständigen Handelsregisterämter, gegebenenfalls die Börse sowie diejenigen Aufsichtsbehörden, die gemäss Eintragung im Revisorenregister eine spezialgesetzliche Zulassung erteilt haben.
+
+## 2. Abschnitt: Zulassung zur Prüfung nach den Finanzmarktgesetzen[^35]
+
+###### Art. 11a[^36] Zulassung[^37]
 
 <sup>1</sup>
 
 Die Aufsichtsbehörde erteilt Zulassungen an staatlich beaufsichtigte Revisionsunternehmen sowie an leitende Prüferinnen und leitende Prüfer für die Prüfung nach den Finanzmarktgesetzen für folgende Aufsichtsbereiche:
 
-- a.[^22] Banken gemäss Bankengesetz vom 8. November 1934[^23] (BankG), Finanzmarktinfrastrukturen, Finanzgruppen und öffentliche Kaufangebote gemäss Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^24], Wertpapierhäuser gemäss Finanzinstitutsgesetz vom 15. Juni 2018[^25] (FINIG) und Pfandbriefzentralen gemäss Pfandbriefgesetz vom 25. Juni 1930[^26];
-- a<sup>bis</sup>.[^27] Personen nach Artikel 1*b* BankG;
-- b. Versicherungsunternehmen gemäss Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^28];
-- c.[^29] Fondsleitungen und Verwalter von Kollektivvermögen gemäss FINIG, Anlagefonds, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen, SICAF, Depotbanken sowie Vertreterinnen und Vertreter ausländischer kollektiver Kapitalanlagen gemäss Kollektivanlagengesetz vom 23. Juni 2006[^30];
-- d.[^31] …
+- a.[^38] Banken gemäss Bankengesetz vom 8. November 1934[^39] (BankG), Finanzmarktinfrastrukturen, Finanzgruppen und öffentliche Kaufangebote gemäss Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^40], Wertpapierhäuser gemäss Finanzinstitutsgesetz vom 15. Juni 2018[^41] (FINIG) und Pfandbriefzentralen gemäss Pfandbriefgesetz vom 25. Juni 1930[^42];
+- a<sup>bis</sup>.[^43] Personen nach Artikel 1*b* BankG;
+- b. Versicherungsunternehmen gemäss Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^44];
+- c.[^45] Fondsleitungen und Verwalter von Kollektivvermögen gemäss FINIG, Anlagefonds, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen, SICAF, Depotbanken sowie Vertreterinnen und Vertreter ausländischer kollektiver Kapitalanlagen gemäss Kollektivanlagengesetz vom 23. Juni 2006[^46];
+- d.[^47] …
 
-<sup>2</sup> …[^32]
+<sup>2</sup> …[^48]
 
-###### Art. 11b[^33] Ausreichende Organisation
+###### Art. 11b[^49] Ausreichende Organisation
 
 <sup>1</sup>
 
@@ -182,21 +206,21 @@ Ein Revisionsunternehmen ist zur Prüfung nach den Finanzmarktgesetzen ausreiche
 - b. spätestens drei Jahre nach Zulassungserteilung über mindestens zwei Prüfmandate in dem Aufsichtsbereich nach Artikel 11*a* verfügt, für den die Zulassung erteilt wird;
 - c. die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730*c* OR unabhängig von seiner Rechtsform einhält.
 
-<sup>2</sup> Die Prüfmandate in den Aufsichtsbereichen nach Artikel 11*a* Absatz 1 Buchstaben a und c werden im Aufsichtsbereich nach Artikel 11*a* Absatz 1 Buchstabe a<sup>bis</sup> angerechnet.[^34]
+<sup>2</sup> Die Prüfmandate in den Aufsichtsbereichen nach Artikel 11*a* Absatz 1 Buchstaben a und c werden im Aufsichtsbereich nach Artikel 11*a* Absatz 1 Buchstabe a<sup>bis</sup> angerechnet.[^50]
 
-###### Art. 11c[^35] Unvereinbarkeit mit der Ausübung einer nach den <br>Finanzmarktgesetzen bewilligungspflichtigen Tätigkeit
+###### Art. 11c[^51] Unvereinbarkeit mit der Ausübung einer nach den <br>Finanzmarktgesetzen bewilligungspflichtigen Tätigkeit
 
 Nicht vereinbar mit der Zulassung als Prüfgesellschaft für Prüfungen nach Artikel 2 Buchstabe a Ziffer 2 RAG ist die Ausübung einer nach den Finanzmarktgesetzen bewilligungspflichtigen Tätigkeit (Art. 9*a* Abs. 1 Bst. c RAG) durch folgende Personen:
 
 - a. Gesellschaften, die mit der Prüfgesellschaft unter einheitlicher Leitung stehen;
 - b. natürliche Personen, die direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen an einer Gesellschaft nach Buchstabe a beteiligt sind oder deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
-- c.[^36] die leitenden Prüferinnen oder Prüfer.
+- c.[^52] die leitenden Prüferinnen oder Prüfer.
 
-###### Art. 11d[^37] Fachwissen und Praxiserfahrung für die Prüfung von Banken, Finanzmarktinfrastrukturen, Finanzgruppen und öffentlichen Kaufangeboten, Wertpapierhäusern und Pfandbriefzentralen[^38]
+###### Art. 11d[^53] Fachwissen und Praxiserfahrung für die Prüfung von Banken, Finanzmarktinfrastrukturen, Finanzgruppen und öffentlichen Kaufangeboten, Wertpapierhäusern und Pfandbriefzentralen[^54]
 
 <sup>1</sup>
 
-Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung von Banken, Finanzmarktinfrastrukturen, Finanzgruppen und öffentlichen Kaufangeboten, Wertpapierhäusern und Pfandbriefzentralen (Art. 11*a* Abs. 1 Bst. a), wenn sie oder er folgende Nachweise erbringt:[^39]
+Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung von Banken, Finanzmarktinfrastrukturen, Finanzgruppen und öffentlichen Kaufangeboten, Wertpapierhäusern und Pfandbriefzentralen (Art. 11*a* Abs. 1 Bst. a), wenn sie oder er folgende Nachweise erbringt:[^55]
 
 - a. Berufserfahrung von acht Jahren in der Erbringung von Revisionsdienstleistungen (Art. 2 Bst. a RAG), die in der Schweiz oder in vergleichbarer Weise im Ausland erworben wurde;
 - b. 1500 Prüfstunden im Aufsichtsbereich dieses Artikels;
@@ -206,14 +230,14 @@ Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fach
 
 Die leitende Prüferin oder der leitende Prüfer verfügt nach der Zulassung weiterhin über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung nach diesem Artikel, wenn sie oder er folgende Nachweise erbringt:
 
-- a.[^40] 400 Prüfstunden im Aufsichtsbereich dieses Artikels in den jeweils letzten sechs Jahren;
+- a.[^56] 400 Prüfstunden im Aufsichtsbereich dieses Artikels in den jeweils letzten sechs Jahren;
 - b. 24 Stunden Weiterbildung pro Jahr im Aufsichtsbereich dieses Artikels.
 
-###### Art. 11d<sup>bis</sup>[^41] Fachwissen und Praxiserfahrung für die Prüfung von Personen nach Art. 1b BankG
+###### Art. 11d<sup>bis</sup>[^57] Fachwissen und Praxiserfahrung für die Prüfung von Personen nach Art. 1b BankG
 
 <sup>1</sup>
 
-Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung von Personen nach Artikel 1*b* BankG[^42], wenn sie oder er folgende Nachweise erbringt:
+Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung von Personen nach Artikel 1*b* BankG[^58], wenn sie oder er folgende Nachweise erbringt:
 
 - a. Berufserfahrung von acht Jahren in der Erbringung von Revisionsdienstleistungen (Art. 2 Bst. a RAG), die in der Schweiz oder in vergleichbarer Weise im Ausland erworben wurde;
 - b. 800 Prüfstunden im Aufsichtsbereich dieses Artikels;
@@ -223,14 +247,14 @@ Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fach
 
 Sie oder er verfügt nach der Zulassung weiterhin über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung nach diesem Artikel, wenn sie oder er folgende Nachweise erbringt:
 
-- a.[^43] 100 Prüfstunden im Aufsichtsbereich dieses Artikels in den jeweils letzten sechs Jahren;
+- a.[^59] 100 Prüfstunden im Aufsichtsbereich dieses Artikels in den jeweils letzten sechs Jahren;
 - b. 16 Stunden Weiterbildung pro Jahr im Aufsichtsbereich dieses Artikels.
 
-<sup>3</sup> Leitende Prüferinnen und Prüfer können für die Zulassung oder deren Beibehaltung nach Absatz 1 beziehungsweise 2 Berufserfahrung und Prüfstunden im Aufsichtsbereich nach Artikel 11*a* Absatz 1 Buchstaben a und c anrechnen.[^44]
+<sup>3</sup> Leitende Prüferinnen und Prüfer können für die Zulassung oder deren Beibehaltung nach Absatz 1 beziehungsweise 2 Berufserfahrung und Prüfstunden im Aufsichtsbereich nach Artikel 11*a* Absatz 1 Buchstaben a und c anrechnen.[^60]
 
-<sup>4</sup> Sie können höchstens acht Stunden Weiterbildung anrechnen, die sie in den Aufsichtsbereichen nach Artikel 11*a* Absatz 1 Buchstaben a und c absolviert haben.[^45]
+<sup>4</sup> Sie können höchstens acht Stunden Weiterbildung anrechnen, die sie in den Aufsichtsbereichen nach Artikel 11*a* Absatz 1 Buchstaben a und c absolviert haben.[^61]
 
-###### Art. 11e[^46] Fachwissen und Praxiserfahrung für die Prüfung <br>von Versicherungsunternehmen
+###### Art. 11e[^62] Fachwissen und Praxiserfahrung für die Prüfung <br>von Versicherungsunternehmen
 
 <sup>1</sup>
 
@@ -244,14 +268,14 @@ Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fach
 
 Die leitende Prüferin oder der leitende Prüfer verfügt nach der Zulassung weiterhin über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung nach diesem Artikel, wenn sie oder er folgende Nachweise erbringt:
 
-- a.[^47] 100 Prüfstunden im Aufsichtsbereich dieses Artikels in den jeweils letzten sechs Jahren;
+- a.[^63] 100 Prüfstunden im Aufsichtsbereich dieses Artikels in den jeweils letzten sechs Jahren;
 - b. 16 Stunden Weiterbildung pro Jahr im Aufsichtsbereich dieses Artikels.
 
-###### Art. 11f[^48] Fachwissen und Praxiserfahrung für die Prüfung von Fondsleitungen, Anlagefonds, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen, SICAF, Depotbanken, Verwaltern von Kollektivvermögen sowie Vertreterinnen und Vertretern ausländischer kollektiver Kapitalanlagen[^49]
+###### Art. 11f[^64] Fachwissen und Praxiserfahrung für die Prüfung von Fondsleitungen, Anlagefonds, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen, SICAF, Depotbanken, Verwaltern von Kollektivvermögen sowie Vertreterinnen und Vertretern ausländischer kollektiver Kapitalanlagen[^65]
 
 <sup>1</sup>
 
-Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung von Fondsleitungen, Anlagefonds, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen, SICAF, Depotbanken, Verwaltern von Kollektivvermögen sowie Vertreterinnen und Vertretern ausländischer kollektiver Kapitalanlagen (Art. 11*a* Abs. 1 Bst. c), wenn sie oder er folgende Nachweise erbringt:[^50]
+Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung von Fondsleitungen, Anlagefonds, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen, SICAF, Depotbanken, Verwaltern von Kollektivvermögen sowie Vertreterinnen und Vertretern ausländischer kollektiver Kapitalanlagen (Art. 11*a* Abs. 1 Bst. c), wenn sie oder er folgende Nachweise erbringt:[^66]
 
 - a. Berufserfahrung von acht Jahren in der Erbringung von Revisionsdienstleistungen (Art. 2 Bst. a RAG), die in der Schweiz oder in vergleichbarer Weise im Ausland erworben wurde;
 - b. 800 Prüfstunden im Aufsichtsbereich dieses Artikels;
@@ -261,62 +285,90 @@ Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fach
 
 Die leitende Prüferin oder der leitende Prüfer verfügt nach der Zulassung weiterhin über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung nach diesem Artikel, wenn sie oder er folgende Nachweise erbringt:
 
-- a.[^51] 100 Prüfstunden im Aufsichtsbereich dieses Artikels in den jeweils letzten sechs Jahren;
+- a.[^67] 100 Prüfstunden im Aufsichtsbereich dieses Artikels in den jeweils letzten sechs Jahren;
 - b. 16 Stunden Weiterbildung pro Jahr im Aufsichtsbereich dieses Artikels.
 
 <sup>3</sup> Prüfstunden bei Depotbanken gelten als Prüfstunden im Aufsichtsbereich dieses Artikels.
 
-###### Art. 11g[^52]
+###### Art. 11g[^68]
 
-###### Art. 11h[^53] Weiterbildung
+###### Art. 11h[^69] Weiterbildung
 
 <sup>1</sup>
 
-Weiterbildungen nach den Artikeln 11*d*–11*f*, einschliesslich solcher unter Nutzung neuer Informationstechnologien und Fernkurse, müssen mindestens folgende Kriterien erfüllen:[^54]
+Weiterbildungen nach den Artikeln 11*d*–11*f*, einschliesslich solcher unter Nutzung neuer Informationstechnologien und Fernkurse, müssen mindestens folgende Kriterien erfüllen:[^70]
 
-- a. Die Weiterbildung umfasst die nach Artikel 3 der Finanzmarktprüfverordnung vom 5. November 2014[^55] (FINMA-PV) pro Aufsichtsbereich definierten Prüfgebiete.
+- a. Die Weiterbildung umfasst die nach Artikel 3 der Finanzmarktprüfverordnung vom 5. November 2014[^71] (FINMA-PV) pro Aufsichtsbereich definierten Prüfgebiete.
 - b. Externe und interne Weiterbildungsveranstaltungen dauern mindestens eine Stunde.
 - c. An internen Weiterbildungsveranstaltungen nehmen mindestens drei Personen teil.
+- d.[^72] Bei asynchronen virtuell durchgeführten Veranstaltungen wird eine Lernkontrolle durchgeführt.
 
 <sup>2</sup> Es wird die effektive Dauer der Weiterbildungsveranstaltung angerechnet. Fachreferate und Fachunterricht werden mit der doppelten Referats- oder Unterrichtsdauer angerechnet.
 
 <sup>3</sup> Selbststudium gilt nicht als Weiterbildung.
 
-###### Art. 11i–11k[^56]
+###### Art. 11i–11k[^73]
 
-###### Art. 11l[^57] Unabhängigkeit bei der Prüfung nach den Finanzmarktgesetzen
+###### Art. 11l[^74] Unabhängigkeit bei der Prüfung nach den Finanzmarktgesetzen
 
 Die Vorschriften zur Unabhängigkeit (Art. 11 RAG und 728 OR) sind bei der Prüfung nach den Finanzmarktgesetzen unter Berücksichtigung des aufsichtsrechtlichen Prüfzwecks anzuwenden.
 
-###### Art. 12 Wirkung der Zulassungsverfügung
+## 3. Abschnitt:[^75] Zulassung zur Prüfung nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung
 
-<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller darf Revisionsdienstleistungen erst erbringen, nachdem die Aufsichtsbehörde die Zulassung verfügt hat.
+###### Art. 11m Zulassung
 
-<sup>2</sup> Die Zulassung als staatlich beaufsichtigtes Revisionsunternehmen und als Revisionsexpertin oder Revisionsexperte umfasst gleichzeitig die Zulassung für die Erbringung von Revisionsdienstleistungen, für die das Bundesrecht geringere fachliche Anforderungen vorschreibt.
+Die Aufsichtsbehörde erteilt Zulassungen an Revisionsunternehmen sowie an leitende Prüferinnen und leitende Prüfer für die Prüfung nach den Artikeln 68 und 68*a* AHVG[^76], sofern diese die Voraussetzungen nach den Artikeln 11*n*–11*p* erfüllen.
 
-<sup>2bis</sup> Die Zulassung eines Revisionsunternehmens, einer leitenden Prüferin oder eines leitenden Prüfers, die in einem bestimmten Aufsichtsbereich erteilt wurde, ermächtigt nicht zur Durchführung einer Prüfung gemäss Artikel 24 Absatz 1 Buchstabe a des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^58] in einem anderen Aufsichtsbereich.[^59]
+###### Art. 11n Ausreichende Organisation
 
-<sup>2ter</sup> Die für die Prüfung in einem Aufsichtsbereich nach Artikel 11*a* Absatz 1 Buchstaben a–c erteilte Zulassung ermächtigt auch zur Prüfung der Einhaltung der Bestimmungen des Geldwäschereigesetzes vom 10. Oktober 1997[^60] und des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^61] im betroffenen Aufsichtsbereich.[^62]
+Ein Revisionsunternehmen ist zur Prüfung nach dem AHVG[^77] ausreichend organisiert, wenn es:
 
-<sup>3</sup> Bevor die Zulassung verfügt wird, dürfen Bezeichnungen wie «zugelassene Revisorin», «zugelassener Revisor», «zugelassene Revisionsexpertin», «zugelassener Revisionsexperte», «zugelassene leitende Prüferin», «zugelassener leitender Prüfer», «zugelassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» nicht verwendet werden.[^63]
+- a. über mindestens zwei zugelassene leitende Prüferinnen oder leitende Prüfer mit einer Zulassung nach Artikel 11*m* verfügt;
+- b. spätestens drei Jahre nach Zulassungserteilung über mindestens zwei Prüfmandate von Ausgleichskassen oder Zweigstellen im Sinne von Artikel 161 Absätze 1 und 2 der Verordnung vom 31. Oktober 1947[^78] über die Alters- und Hinterlassenenversicherung verfügt;
+- c. die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730*c* OR unabhängig von seiner Rechtsform einhält.
+
+###### Art. 11o Fachwissen und Praxiserfahrung
+
+<sup>1</sup>
+
+Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung von AHV‑Ausgleichskassen und Zweigstellen, wenn sie oder er folgende Nachweise erbringt:
+
+- a. 250 Prüfstunden im Rahmen von Hauptrevisionen innerhalb der letzten sechs Jahre vor der Einreichung des Zulassungsgesuchs;
+- b. 200 Prüfstunden im Rahmen von Abschlussrevisionen innerhalb der letzten sechs Jahre vor der Einreichung des Zulassungsgesuchs; und
+- c. 12 Stunden Weiterbildung im Aufgabenbereich von Artikel 68*a* Absatz 2 Buchstaben a, b und e AHVG[^79] innerhalb der letzten drei Jahre vor der Einreichung des Zulassungsgesuchs.
+
+<sup>2</sup>
+
+Die leitende Prüferin oder der leitende Prüfer verfügt nach der Zulassung weiterhin über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung, wenn sie oder er für die jeweils letzten drei Jahre folgende Nachweise erbringt:
+
+- a. durchschnittlich 40 Prüfstunden im Rahmen von Hauptrevisionen und 30 Prüfstunden im Rahmen von Abschlussrevisionen; und
+- b. insgesamt 12 Stunden Weiterbildung im Aufgabenbereich von Artikel 68*a* Absatz 2 Buchstaben a, b und e AHVG.
+
+###### Art. 11p Weiterbildung
+
+Für die Weiterbildung betreffend die Aufgaben gemäss Artikel 68*a* Absatz 2 Buchstaben a, b und e AHVG gilt Artikel 11*h* Absätze 1 Buchstaben b–d sowie 2 und 3.
+
+###### Art. 11q Entzug der Zulassung
+
+<sup>1</sup> Erfüllt eine zugelassene natürliche Person oder ein zugelassenes Revisionsunternehmen die Zulassungsvoraussetzungen nach den Artikeln 11*n*–11*p* nicht mehr, so kann die Aufsichtsbehörde die Zulassung befristet oder unbefristet entziehen.
+
+<sup>2</sup> Sofern die Zulassungsvoraussetzungen wiederhergestellt werden können, ist der Entzug vorher anzudrohen.
+
+<sup>3</sup> Die Aufsichtsbehörde erteilt einen schriftlichen Verweis, wenn der Entzug der Zulassung unverhältnismässig wäre.
+
+###### Art. 12[^80]
 
 ###### Art. 13
 
-<sup>1</sup> …[^64]
+<sup>1</sup> …[^81]
 
-<sup>2</sup> …[^65]
+<sup>2</sup> …[^82]
 
-###### Art. 14 Mitwirkungspflicht
+###### Art. 14 und 15[^83]
 
-Die Aufsichtsbehörde kann von Personen und Unternehmen, die nach Handelsregistereintragung, Geschäftstätigkeit oder Geschäftswerbung dem RAG unterstehen könnten, alle Unterlagen und Aufschlüsse verlangen, die sie benötigt, um zu beurteilen, ob eine zulassungspflichtige Tätigkeit vorliegt.
+# 2. Kapitel[^84]: Revisorenregister
 
-###### Art. 15 Mitteilung des Entzugs der Zulassung
-
-Entzieht die Aufsichtsbehörde einer natürlichen Person oder einem Revisionsunternehmen die Zulassung befristet oder unbefristet, so informiert sie die zuständigen Handelsregisterämter, gegebenenfalls die Börse sowie diejenigen Aufsichtsbehörden, die gemäss Eintragung im Revisorenregister eine spezialgesetzliche Zulassung erteilt haben.
-
-# 2. Abschnitt: Revisorenregister
-
-###### Art. 16[^66]
+###### Art. 16[^85]
 
 ###### Art. 17 Anforderungen an das Register
 
@@ -346,7 +398,7 @@ Der Eintrag natürlicher Personen enthält folgende Angaben:
 - d. Datum der Zulassung;
 - e. Art der Zulassung;
 - f. gegebenenfalls einen Hinweis auf eine provisorische Zulassung;
-- g.[^67]
+- g.[^86]
   gegebenenfalls Funktionen der Person sowie Firma oder Name gemäss Handelsregister, Adresse und Unternehmens-Identifikationsnummer des Revisionsunternehmens:
   - 1. dessen Inhaber oder Gesellschafter die Person ist,
   - 2. in dessen oberstem Leitungs- oder Verwaltungsorgan oder in dessen Geschäftsführungsorgan die Person Einsitz nimmt,
@@ -354,29 +406,29 @@ Der Eintrag natürlicher Personen enthält folgende Angaben:
   - 4. mit dem die Person in ähnlicher Form wie in Ziffer 3 verbunden ist;
 - h. gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
 - i. gegebenenfalls spezialgesetzliche Zulassungen im Schweizer Prüfwesen, einschliesslich des Namens und der Adresse der Zulassungsbehörde;
-- j.[^68] gegebenenfalls einen Hinweis auf die Inaktivität der Person.
+- j.[^87] gegebenenfalls einen Hinweis auf die Inaktivität der Person.
 
-<sup>2</sup> Zugelassene natürliche Personen gelten als inaktiv, wenn sie gemäss dem Register keine Funktion nach Absatz 1 Buchstabe g ausüben.[^69]
+<sup>2</sup> Zugelassene natürliche Personen gelten als inaktiv, wenn sie gemäss dem Register keine Funktion nach Absatz 1 Buchstabe g ausüben.[^88]
 
 ###### Art. 20 Revisionsunternehmen
 
 Der Eintrag von Revisionsunternehmen enthält folgende Angaben:
 
-- a.[^70] Unternehmens-Identifikationsnummer;
+- a.[^89] Unternehmens-Identifikationsnummer;
 - b. Firma oder Name und Rechtsform gemäss Eintrag im Handelsregister;
-- c.[^71] Adresse und Sitz sowie bei Zweigniederlassungen von Revisionsunternehmen mit Sitz im Ausland einen Hinweis auf den Hauptsitz;
+- c.[^90] Adresse und Sitz sowie bei Zweigniederlassungen von Revisionsunternehmen mit Sitz im Ausland einen Hinweis auf den Hauptsitz;
 - d. Datum der Zulassung;
 - e. Art der Zulassung;
 - f. gegebenenfalls einen Hinweis auf eine provisorische Zulassung;
-- f<sup>bis</sup>.[^72] Regelwerk, nach dem das interne System zur Qualitätssicherung betrieben wird;
-- f<sup>ter</sup>.[^73] die Art der externen Qualitätssicherung oder, wenn keine solche betrieben wird, einen entsprechenden Hinweis;
-- g.[^74] Unternehmens-Identifikationsnummer, Adresse und Sitz sämtlicher im Handelsregister eingetragener Zweigniederlassungen in der Schweiz;
-- g<sup>bis</sup>.[^75] gegebenenfalls Hinweise zur Gewährleistung der Nachvollziehbarkeit der Einträge, insbesondere bei Umstrukturierungen;
+- f<sup>bis</sup>.[^91] Regelwerk, nach dem das interne System zur Qualitätssicherung betrieben wird;
+- f<sup>ter</sup>.[^92] die Art der externen Qualitätssicherung oder, wenn keine solche betrieben wird, einen entsprechenden Hinweis;
+- g.[^93] Unternehmens-Identifikationsnummer, Adresse und Sitz sämtlicher im Handelsregister eingetragener Zweigniederlassungen in der Schweiz;
+- g<sup>bis</sup>.[^94] gegebenenfalls Hinweise zur Gewährleistung der Nachvollziehbarkeit der Einträge, insbesondere bei Umstrukturierungen;
 - h. gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
 - i. gegebenenfalls spezialgesetzliche Zulassungen im Schweizer Prüfwesen, einschliesslich des Namens und der Adresse der Zulassungsbehörde;
-- j.[^76] …
+- j.[^95] …
 
-###### Art. 21[^77] Spezialgesetzliche Zulassungen
+###### Art. 21[^96] Spezialgesetzliche Zulassungen
 
 <sup>1</sup> Bei der Festlegung und Beurteilung der Voraussetzungen für spezialgesetzliche Zulassungen stellen die anderen schweizerischen Aufsichtsbehörden im Sinne von Artikel 22 RAG auf die Zulassungen der Aufsichtsbehörde ab. Entzieht die Aufsichtsbehörde eine Zulassung, so entziehen die anderen schweizerischen Aufsichtsbehörden die spezialgesetzliche Zulassung ebenfalls.
 
@@ -384,7 +436,7 @@ Der Eintrag von Revisionsunternehmen enthält folgende Angaben:
 
 <sup>3</sup> Die anderen schweizerischen Aufsichtsbehörden und die Aufsichtsbehörde teilen einander den befristeten oder unbefristeten Entzug und jede andere Änderung einer Zulassung mit.
 
-###### Art. 21a[^78] Übertragung der Zulassung
+###### Art. 21a[^97] Übertragung der Zulassung
 
 <sup>1</sup> Zwei Revisionsunternehmen können bei der Aufsichtsbehörde die Übertragung der Zulassung des einen Revisionsunternehmens auf das andere beantragen.
 
@@ -405,9 +457,9 @@ Der Eintrag einer Zulassung wird von der Aufsichtsbehörde aus dem Register gel�
 - b. das zugelassene Unternehmen aufgelöst und im Handelsregister gelöscht wurde;
 - c. einer Person oder einem Unternehmen die Zulassung befristet oder unbefristet entzogen wurde;
 - d. die zugelassene Person oder das zugelassene Unternehmen dies beantragt;
-- e.[^79] die Dauer der Zulassung des Revisionsunternehmens abgelaufen ist.
+- e.[^98] die Dauer der Zulassung des Revisionsunternehmens abgelaufen ist.
 
-###### Art. 22a[^80] Berichtigung des Registers
+###### Art. 22a[^99] Berichtigung des Registers
 
 <sup>1</sup> Die Aufsichtsbehörde leitet von Amtes wegen das Verfahren zur Berichtigung des Registereintrages ein, wenn dieser den Tatsachen oder der Rechtslage nicht oder nicht mehr entspricht und die zur Mitteilung verpflichteten Personen oder Revisionsunternehmen (Art. 15 Abs. 3 RAG) die Berichtigung nicht selbst vornehmen oder anmelden.
 
@@ -417,7 +469,7 @@ Der Eintrag einer Zulassung wird von der Aufsichtsbehörde aus dem Register gel�
 
 <sup>4</sup> Veranlassen die verpflichteten Personen oder verpflichteten Revisionsunternehmen die Berichtigung nicht selbst, so ordnet die Aufsichtsbehörde die Berichtigung in einer Verfügung an.
 
-###### Art. 23[^81] Aufbewahrung und Archivierung von Akten
+###### Art. 23[^100] Aufbewahrung und Archivierung von Akten
 
 <sup>1</sup> Die Aufsichtsbehörde bewahrt die Akten für jede Person und jedes Unternehmen gesondert und in chronologischer Reihenfolge auf.
 
@@ -455,7 +507,7 @@ Sie erlässt ein Betriebsreglement über:
 
 ###### Art. 26 Herausgabe von Akten
 
-<sup>1</sup> Die Aufsichtsbehörde und die anderen schweizerischen Aufsichtsbehörden können einander elektronischen Zugriff auf Zulassungsgesuche, die Unterlagen dazu und auf die übrigen Akten gewähren.[^82]
+<sup>1</sup> Die Aufsichtsbehörde und die anderen schweizerischen Aufsichtsbehörden können einander elektronischen Zugriff auf Zulassungsgesuche, die Unterlagen dazu und auf die übrigen Akten gewähren.[^101]
 
 <sup>2</sup>
 
@@ -469,9 +521,9 @@ Die Aufsichtsbehörde kann die Herausgabe von Akten verweigern, wenn:
 
 Die Aufsichtsbehörde kann zur Durchsetzung der Vorschriften des OR, des RAG und der jeweiligen Ausführungsbestimmungen mit den Handelsregisterbehörden zusammenarbeiten und mit diesen Daten austauschen.
 
-# 3. Abschnitt: Überprüfung staatlich beaufsichtigter Revisionsunternehmen
+# 3. Kapitel: Überprüfung staatlich beaufsichtigter Revisionsunternehmen
 
-###### Art. 28[^83]
+###### Art. 28[^102]
 
 ###### Art. 29 Leitende Revisorinnen und Revisoren
 
@@ -483,7 +535,7 @@ Die Aufsichtsbehörde kann zur Durchsetzung der Vorschriften des OR, des RAG und
 
 <sup>4</sup> Die Revisionsunternehmen melden der Aufsichtsbehörde unverzüglich alle Wechsel leitender Revisorinnen und Revisoren und geben die Gründe für den Wechsel an.
 
-###### Art. 30[^84] Berichterstattung
+###### Art. 30[^103] Berichterstattung
 
 <sup>1</sup> Staatlich beaufsichtigte Revisionsunternehmen müssen der Aufsichtsbehörde jährlich per 30. Juni über die Einhaltung der aufsichtsrechtlichen Bestimmungen Bericht erstatten (Aufsichtsbericht). Sie müssen den Bericht bis zum 30. September einreichen.
 
@@ -499,17 +551,17 @@ Das staatlich beaufsichtigte Revisionsunternehmen muss die aktualisierten Zulass
 
 <sup>2</sup> Sie legt die Form und den Gegenstand der Überprüfung fest und bestimmt die Vorgehensweise.
 
-<sup>3</sup> Sie kann die Überprüfung gemeinsam mit anderen schweizerischen Aufsichtsbehörden durchführen.[^85]
+<sup>3</sup> Sie kann die Überprüfung gemeinsam mit anderen schweizerischen Aufsichtsbehörden durchführen.[^104]
 
-###### Art. 33[^86] Überprüfung von freiwillig unterstellten Revisionsunternehmen
+###### Art. 33[^105] Überprüfung von freiwillig unterstellten Revisionsunternehmen
 
 <sup>1</sup> Bei Revisionsunternehmen, die sich freiwillig der Aufsicht unterstellt haben, überprüft die Aufsichtsbehörde Revisionsdienstleistungen für Unternehmen, die keine Gesellschaften des öffentlichen Interesses im Sinne von Artikel 2 Buchstabe c Ziffer 1 RAG sind.
 
 <sup>2</sup> Revisionsunternehmen, die Prüfungen nach den Finanzmarktgesetzen durchführen wollen, können sich nicht freiwillig der Aufsicht unterstellen, sobald sie die Anforderung nach Artikel 11*b* Buchstabe b erfüllen.
 
-# 4. Abschnitt: Aufsichtsbehörde
+# 4. Kapitel: Aufsichtsbehörde
 
-###### Art. 34[^87] Anerkennung von Prüfungsreglementen[^88]
+###### Art. 34[^106] Anerkennung von Prüfungsreglementen[^107]
 
 <sup>1</sup>
 
@@ -526,7 +578,7 @@ Die Aufsichtsbehörde anerkennt ein Prüfungsreglement, wenn:
 
 <sup>1</sup> Die Direktorin oder der Direktor sowie das Personal der Aufsichtsbehörde müssen von der Revisionsbranche unabhängig sein.
 
-<sup>2</sup> …[^89]
+<sup>2</sup> …[^108]
 
 ###### Art. 36 Paritätisches Organ des Vorsorgewerkes
 
@@ -536,15 +588,15 @@ Die Aufsichtsbehörde anerkennt ein Prüfungsreglement, wenn:
 
 <sup>3</sup> Die Entschädigungen an die Mitglieder des paritätischen Organs werden von der Kassenkommission von PUBLICA festgelegt.
 
-# 5. Abschnitt: Gebühren und Aufsichtsabgabe
+# 5. Kapitel: Gebühren und Aufsichtsabgabe
 
 ###### Art. 37 Grundsatz
 
 <sup>1</sup> Die Aufsichtsbehörde erhebt für Verfügungen, Überprüfungen und Dienstleistungen Gebühren.
 
-<sup>2</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^90].
+<sup>2</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^109].
 
-###### Art. 38[^91] Zulassung
+###### Art. 38[^110] Zulassung
 
 <sup>1</sup>
 
@@ -557,22 +609,22 @@ Die Aufsichtsbehörde erhebt von der Gesuchstellerin oder vom Gesuchsteller eine
 
 <sup>2</sup>
 
-Die Gebühr pro Zulassung beträgt für:[^92]
+Die Gebühr pro Zulassung beträgt für:[^111]
 
 - a. natürliche Personen: 800 Franken;
 - b. Revisionsunternehmen: 1500 Franken.
 
-<sup>3</sup> …[^93]
+<sup>3</sup> …[^112]
 
 <sup>4</sup> Bei aussergewöhnlichem Aufwand wird die doppelte Gebühr erhoben. Auslagen werden gesondert in Rechnung gestellt.
 
 <sup>5</sup> Von staatlich beaufsichtigten Revisionsunternehmen wird die Gebühr nach Zeitaufwand erhoben. Der Stundenansatz beträgt 250 Franken. Die Gebühr beträgt mindestens 5000 Franken. Gebührenpflichtig sind auch Unternehmen, die sich freiwillig der Aufsicht unterstellen.
 
-<sup>6</sup> Stellt ein staatlich beaufsichtigtes Revisionsunternehmen mehrere Zulassungsgesuche gleichzeitig, so werden die Zulassungsgebühren nach Aufwand erhoben.[^94]
+<sup>6</sup> Stellt ein staatlich beaufsichtigtes Revisionsunternehmen mehrere Zulassungsgesuche gleichzeitig, so werden die Zulassungsgebühren nach Aufwand erhoben.[^113]
 
-<sup>7</sup> …[^95]
+<sup>7</sup> …[^114]
 
-<sup>8</sup> Prüft ein staatlich beaufsichtigtes Revisionsunternehmen nur Personen nach Artikel 1*b* BankG[^96] (Art. 11*a* Abs. 1 Bst. a<sup>bis</sup>), so beträgt die Gebühr 1500 Franken.[^97]
+<sup>8</sup> Prüft ein staatlich beaufsichtigtes Revisionsunternehmen nur Personen nach Artikel 1*b* BankG[^115] (Art. 11*a* Abs. 1 Bst. a<sup>bis</sup>), so beträgt die Gebühr 1500 Franken.[^116]
 
 ###### Art. 39 Überprüfung staatlich beaufsichtigter Revisionsunternehmen
 
@@ -584,7 +636,7 @@ Die Gebühr pro Zulassung beträgt für:[^92]
 
 <sup>1</sup> Für übrige Verfügungen und Dienstleistungen wird eine Gebühr nach Zeitaufwand erhoben. Der Stundenansatz beträgt 250 Franken.
 
-<sup>2</sup> …[^98]
+<sup>2</sup> …[^117]
 
 ###### Art. 41 Anpassung an die Teuerung
 
@@ -596,9 +648,9 @@ Das Eidgenössische Justiz- und Polizeidepartement kann die Gebührenansätze an
 
 <sup>2</sup> Die Aufsichtsabgabe ergibt sich aus dem Verhältnis der Prüfhonorare des einzelnen Revisionsunternehmens zur Summe aller Prüfhonorare, welche die staatlich beaufsichtigten Revisionsunternehmen verbuchen. Sie beträgt mindestens 10 000 Franken.
 
-<sup>2bis</sup> …[^99]
+<sup>2bis</sup> …[^118]
 
-<sup>2ter</sup> Die Aufsichtsabgabe für staatlich beaufsichtigte Revisionsunternehmen, die nur Personen nach Artikel 1*b* BankG[^100] prüfen, beträgt mindestens 2500 Franken.[^101]
+<sup>2ter</sup> Die Aufsichtsabgabe für staatlich beaufsichtigte Revisionsunternehmen, die nur Personen nach Artikel 1*b* BankG[^119] prüfen, beträgt mindestens 2500 Franken.[^120]
 
 <sup>3</sup> Massgebend sind die Prüfhonorare nach Artikel 11 Absatz 3.
 
@@ -616,21 +668,21 @@ Die Aufsichtsabgabe ist während der Dauer der Zulassung zu entrichten.
 
 <sup>4</sup> Ist die Aufsichtsabgabe strittig, so kann das Revisionsunternehmen eine beschwerdefähige Verfügung verlangen.
 
-# 6. Abschnitt: Übertretungen
+# 6. Kapitel: Übertretungen
 
 ###### Art. 45
 
 <sup>1</sup>
 
-Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^102]
+Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^121]
 
 - a. im Gesuch um Zulassung falsche Angaben macht;
-- b.[^103] ohne Zulassung Bezeichnungen wie «zugelassene Revisorin», «zugelassener Revisor», «zugelassene Revisionsexpertin», «zugelassener Revisionsexperte», «zugelassene leitende Prüferin», «zugelassener leitender Prüfer», «zugelassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» verwendet (Art. 12 Abs. 3);
-- c.[^104] trotz vorgängiger Androhung gegen die Mitwirkungspflicht nach Artikel 14 verstösst.
+- b.[^122] ohne Zulassung Bezeichnungen wie «zugelassene Revisorin», «zugelassener Revisor», «zugelassene Revisionsexpertin», «zugelassener Revisionsexperte», «zugelassene leitende Prüferin», «zugelassener leitender Prüfer», «zugelassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» verwendet (Art. 12 Abs. 3);
+- c.[^123] trotz vorgängiger Androhung gegen die Mitwirkungspflicht nach Artikel 14 verstösst.
 
-<sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.[^105]
+<sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.[^124]
 
-# 7. Abschnitt: Schlussbestimmungen
+# 7. Kapitel: Schlussbestimmungen
 
 ###### Art. 46 Aufhebung und Änderung bisherigen Rechts
 
@@ -658,11 +710,11 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Waren Personen nach Absatz 1 während der drei Jahre vor der Gesuchstellung mehrheitlich für ein Revisionsunternehmen mit Sitz in der Schweiz tätig und haben sie vorwiegend Revisionsdienstleistungen nach schweizerischem Recht erbracht, so müssen sie weder einen Lehrgang noch eine Prüfung zum Nachweis der notwendigen Kenntnisse des schweizerischen Rechts absolvieren.
 
-###### Art. 49[^106] Qualitätssicherungssystem
+###### Art. 49[^125] Qualitätssicherungssystem
 
 <sup>1</sup> Revisionsunternehmen, die ordentliche Revisionen durchführen, müssen ab dem 15. Dezember 2013 über ein internes Qualitätssicherungssystem verfügen und dessen Angemessenheit und Wirksamkeit überwachen (Art. 9 Abs. 1).
 
-<sup>2</sup> Revisionsunternehmen, die eingeschränkte Revisionen durchführen, müssen ab dem 1. Oktober 2017 über ein internes Qualitätssicherungssystem verfügen und dessen Angemessenheit und Wirksamkeit überwachen (Art. 9 Abs. 1).[^107]
+<sup>2</sup> Revisionsunternehmen, die eingeschränkte Revisionen durchführen, müssen ab dem 1. Oktober 2017 über ein internes Qualitätssicherungssystem verfügen und dessen Angemessenheit und Wirksamkeit überwachen (Art. 9 Abs. 1).[^126]
 
 ###### Art. 50 Zulassung von natürlichen Personen nach altem Recht
 
@@ -670,42 +722,48 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 Natürliche Personen können in Anwendung von Artikel 43 Absatz 6 RAG als Revisionsexpertinnen oder Revisionsexperten oder als Revisorinnen oder Revisoren zugelassen werden, wenn sie nachweisen, dass sie:
 
-- a. am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 1992[^108] über die fachlichen Anforderungen an besonders befähigte Revisoren verfügt haben;
+- a. am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 1992[^127] über die fachlichen Anforderungen an besonders befähigte Revisoren verfügt haben;
 - b. seit dem 1. Juli 1992 mehrheitlich und ohne wesentliche Unterbrüche auf den Gebieten des Rechnungswesens und der Rechnungsrevision tätig gewesen sind.
 
 <sup>2</sup> Der Nachweis von beaufsichtigter Fachpraxis ist nicht notwendig.
 
 ###### Art. 51 Rotationspflicht
 
-Die Frist von sieben Jahren für die Rotation der leitenden Revisorin oder des leitenden Revisors (Art. 730*a* Abs. 2 OR) beginnt mit dem Inkrafttreten der Änderung des Obligationenrechts vom 16. Dezember 2005[^109] zu laufen. Die leitende Revisorin oder der leitende Revisor darf nach dem Inkrafttreten höchstens noch sieben Jahresrechnungen prüfen.
+Die Frist von sieben Jahren für die Rotation der leitenden Revisorin oder des leitenden Revisors (Art. 730*a* Abs. 2 OR) beginnt mit dem Inkrafttreten der Änderung des Obligationenrechts vom 16. Dezember 2005[^128] zu laufen. Die leitende Revisorin oder der leitende Revisor darf nach dem Inkrafttreten höchstens noch sieben Jahresrechnungen prüfen.
 
-###### Art. 51a[^110] Übergangsbestimmungen zur Änderung vom 5. November 2014
+###### Art. 51a[^129] Übergangsbestimmungen zur Änderung vom 5. November 2014
 
-<sup>1</sup> Prüfgesellschaften, die ausschliesslich einer Selbstregulierungsorganisation gemäss GwG[^111] angeschlossene Finanzintermediäre prüfen (Art. 11*a* Abs. 2), müssen die Zulassungsvoraussetzung nach Artikel 11*b* Buchstabe a zwei Jahre nach Inkrafttreten dieser Änderung erfüllen.
+<sup>1</sup> Prüfgesellschaften, die ausschliesslich einer Selbstregulierungsorganisation gemäss GwG[^130] angeschlossene Finanzintermediäre prüfen (Art. 11*a* Abs. 2), müssen die Zulassungsvoraussetzung nach Artikel 11*b* Buchstabe a zwei Jahre nach Inkrafttreten dieser Änderung erfüllen.
 
 <sup>2</sup> Leitende Prüferinnen und leitende Prüfer, die am Tag des Inkrafttretens dieser Änderung über eine Zulassung der FINMA verfügen oder gemäss GwG für eine Selbstregulierungsorganisation tätig sind, müssen die Anforderungen an die Prüfstunden nach den Artikeln 11*d*Absatz 2 Buchstabe a, 11*e*Absatz 2 Buchstabe a, 11*f*Absatz 2 Buchstabe a, 11*g*Absatz 2 Buchstabe a und 11*j*zwei Jahre nach Inkrafttreten dieser Änderung erfüllen.
 
 <sup>3</sup> Zulassungsgesuche von Prüfgesellschaften sowie von leitenden Prüferinnen und leitenden Prüfern, die beim Inkrafttreten dieser Änderung von der FINMA nicht entschieden sind, werden von der Aufsichtsbehörde nach neuem Recht beurteilt.
 
-###### Art. 51b[^112] Übergangsbestimmung zur Änderung vom 1. Juli 2015
+###### Art. 51b[^131] Übergangsbestimmung zur Änderung vom 1. Juli 2015
 
 Revisionsunternehmen, die Revisionsdienstleistungen für Gesellschaften nach Artikel 8 Absatz 1 Buchstabe a RAG erbringen, deren Beteiligungspapiere bei Inkrafttreten der Änderung vom 1. Juli 2015 an einer Schweizer Börse kotiert sind und für die die Zulassungspflicht entfällt, müssen sich spätestens drei Monate nach Inkrafttreten der Änderung vom 1. Juli 2015 bei der Aufsichtsbehörde anmelden.
 
-###### Art. 51c[^113] Übergangsbestimmung zur Änderung vom 30. November 2018
+###### Art. 51c[^132] Übergangsbestimmung zur Änderung vom 30. November 2018
 
 In den ersten beiden Jahren nach Inkrafttreten dieser Verordnung können sich leitende Prüferinnen und Prüfer, die Personen nach Artikel 1*b* BankG prüfen, in Abweichung von Artikel 11*d*<sup>bis</sup> Absatz 3 die Berufserfahrung und Prüfstunden in den Aufsichtsbereichen nach Artikel 11*a* Absatz 1 Buchstaben a und c voll an die Anforderungen nach Artikel 11*d*<sup>bis</sup> Absätze 1 und 2 anrechnen lassen.
 
-###### Art. 51d[^114] Übergangsbestimmungen zur Änderung vom 23. November 2022
+###### Art. 51d[^133] Übergangsbestimmungen zur Änderung vom 23. November 2022
 
 <sup>1</sup> Personen mit einer Ausbildung nach Artikel 4 Absatz 2 Buchstabe b RAG müssen die Anforderungen nach Artikel 7 Absatz 2 spätestens drei Jahre nach Inkrafttreten der Änderung vom 23. November 2022 und Personen mit einer Ausbildung nach Artikel 4 Absatz 2 Buchstabe c RAG spätestens fünf Jahre nach Inkrafttreten der Änderung vom 23. November 2022 erfüllen.
 
 <sup>2</sup> Die Anforderungen nach Artikel 7 Absätze 3 und 4 Buchstabe b müssen spätestens ein Jahr nach Inkrafttreten der Änderung vom 23. November 2022 erfüllt werden.
 
+###### Art. 51e[^134] Übergangsbestimmungen zur Änderung vom 22. November 2023
+
+<sup>1</sup> Die durch das Bundesamt für Sozialversicherungen nach altem Recht erteilten Zulassungen zur Prüfung nach dem AHVG bleiben gültig. Nach Ablauf von zwei Jahren werden sie automatisch aufgehoben, sofern nicht eine Zulassung nach neuem Recht gemäss den Anforderungen nach den Artikeln 11*n*–11*p* erteilt wird.
+
+<sup>2</sup> Zulassungsgesuche von Revisionsunternehmen sowie von leitenden Prüferinnen und Prüfern, die beim Inkrafttreten dieser Änderung vom Bundesamt für Sozialversicherungen nicht entschieden sind, werden von der Aufsichtsbehörde nach neuem Recht beurteilt.
+
 ###### Art. 52 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Absätze 2–4 am 1. September 2007 in Kraft.
 
-<sup>2</sup> Artikel 10 Absatz 1 tritt am 1. Oktober 2015 in Kraft. Die Artikel 13 Absatz 2 und 20 Buchstabe j der Fassung vom 22. August 2007[^115] treten nicht in Kraft.[^116]
+<sup>2</sup> Artikel 10 Absatz 1 tritt am 1. Oktober 2015 in Kraft. Die Artikel 13 Absatz 2 und 20 Buchstabe j der Fassung vom 22. August 2007[^135] treten nicht in Kraft.[^136]
 
 <sup>3</sup> Artikel 21 tritt am 1. September 2009 in Kraft.
 
@@ -719,13 +777,13 @@ Anhang 1
 
 I
 
-- [tab] Die Verordnung vom 15. Juni 1992[^117] über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
+- [tab] Die Verordnung vom 15. Juni 1992[^137] über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
 
 II
 
 Die nachfolgenden Verordnungen werden wie folgt geändert:
 
-…[^118]
+…[^138]
 
 Anhang 2
 
@@ -788,117 +846,137 @@ Anhang 2
 [^2]: SR 220. Dieser Art. hat eine neue Fassung. Siehe heute: Art. 943 OR.
 [^3]: SR 172.010
 [^4]: Fassung gemäss Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^5]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^6]: SR 956.1
+[^5]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^6]: Eingefügt durch Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
 [^7]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^8]: Fassung gemäss Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^9]: SR 943.03
-[^10]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^11]: Fassung gemäss Ziff. I der V vom 18. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1777).
-[^12]: Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5171).
-[^13]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 768).
-[^14]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^15]: Aufgehoben durch Ziff. I der V vom 23. Aug. 2017, mit Wirkung seit 1. Okt. 2017 (AS 2017 4863).
-[^16]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
-[^17]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
-[^18]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
-[^19]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
-[^20]: Eingefügt durch Ziff. I der V vom 1. Juli 2015 (AS 2015 2439). Aufgehoben durch Ziff. I der V vom 23. Aug. 2017, mit Wirkung seit 1. Okt. 2017 (AS 2017 4863).
-[^21]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^22]: Fassung gemäss Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^23]: SR 952.0
-[^24]: SR 958.1
-[^25]: SR 954.1
-[^26]: SR 211.423.4
-[^27]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^28]: SR 961.01
-[^29]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^30]: SR 951.31
-[^31]: Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^32]: Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^33]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^34]: Eingefügt durch Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^35]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^36]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^37]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^38]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^39]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^40]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^41]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^42]: SR 952.0
-[^43]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^44]: Fassung gemäss Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^45]: Fassung gemäss Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^46]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^47]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^48]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^49]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^50]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^51]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^52]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^8]: SR 956.1
+[^9]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^10]: Eingefügt durch Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^11]: SR 831.10
+[^12]: Eingefügt durch Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^13]: Fassung gemäss Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^14]: SR 943.03
+[^15]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^16]: Fassung gemäss Ziff. I der V vom 18. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1777).
+[^17]: Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5171).
+[^18]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 768).
+[^19]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^20]: Aufgehoben durch Ziff. I der V vom 23. Aug. 2017, mit Wirkung seit 1. Okt. 2017 (AS 2017 4863).
+[^21]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
+[^22]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
+[^23]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
+[^24]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
+[^25]: Ursprünglich: Art. 11.
+[^26]: Ursprünglich: Art. 12.
+[^27]: SR 956.1
+[^28]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^29]: SR 955.0
+[^30]: SR 950.1
+[^31]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^32]: Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^33]: Ursprünglich: Art. 14.
+[^34]: Ursprünglich: Art. 15.
+[^35]: Eingefügt durch Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^36]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^37]: Fassung gemäss Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^38]: Fassung gemäss Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^39]: SR 952.0
+[^40]: SR 958.1
+[^41]: SR 954.1
+[^42]: SR 211.423.4
+[^43]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^44]: SR 961.01
+[^45]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^46]: SR 951.31
+[^47]: Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^48]: Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^49]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^50]: Eingefügt durch Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^51]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^52]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
 [^53]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
 [^54]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^55]: SR 956.161
-[^56]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^57]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^58]: SR 956.1
-[^59]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^60]: SR 955.0
-[^61]: SR 950.1
-[^62]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^63]: Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^64]: Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4295).
-[^65]: Aufgehoben durch Ziff. I der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2015 (AS 2015 2439).
-[^66]: Aufgehoben durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^67]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^68]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
-[^69]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
-[^70]: Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-[^71]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^72]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012 (AS 2012 6071). Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
-[^73]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^74]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^75]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^76]: Aufgehoben durch Ziff. I der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2015 (AS 2015 2439).
-[^77]: Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^78]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^79]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^80]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^81]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^82]: Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^83]: Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4295).
-[^84]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^85]: Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^86]: Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^87]: Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5171).
-[^88]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^89]: Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4295).
-[^90]: SR 172.041.1
-[^91]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^92]: Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^93]: Aufgehoben durch Ziff. I der V vom 23. Aug. 2017, mit Wirkung seit 1. Okt. 2017 (AS 2017 4863).
-[^94]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^95]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^96]: SR 952.0
-[^97]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^98]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2012, mit Wirkung seit 1. Dez. 2012 (AS 2012 6071).
-[^99]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^100]: SR 952.0
-[^101]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^102]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^103]: Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^104]: Fassung gemäss Anhang 2 Ziff. II 1 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^105]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^106]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
-[^107]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
-[^108]: [AS 1992 1210]
-[^109]: AS 2007 4791
-[^110]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^111]: SR 955.0
-[^112]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
-[^113]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^114]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 768).
-[^115]: AS 2007 3989
-[^116]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
-[^117]: [AS 1992 1210]
-[^118]: Änderungen können unter AS 2007 3989 konsultiert werden.
+[^55]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^56]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^57]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^58]: SR 952.0
+[^59]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^60]: Fassung gemäss Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^61]: Fassung gemäss Ziff. I 2 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^62]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^63]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^64]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^65]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^66]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^67]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^68]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^69]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^70]: Fassung gemäss Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^71]: SR 956.161
+[^72]: Eingefügt durch Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^73]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^74]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^75]: Eingefügt durch Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^76]: SR 831.10
+[^77]: SR 831.10
+[^78]: SR 831.101
+[^79]: SR 831.10
+[^80]: Aufgehoben durch Anhang Ziff. 1 der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 750).
+[^81]: Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4295).
+[^82]: Aufgehoben durch Ziff. I der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2015 (AS 2015 2439).
+[^83]: Aufgehoben durch Anhang Ziff. 1 der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 750).
+[^84]: Ausdruck gemäss Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^85]: Aufgehoben durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^86]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^87]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
+[^88]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
+[^89]: Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+[^90]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^91]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012 (AS 2012 6071). Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
+[^92]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^93]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^94]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^95]: Aufgehoben durch Ziff. I der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2015 (AS 2015 2439).
+[^96]: Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+[^97]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^98]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^99]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^100]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^101]: Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+[^102]: Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4295).
+[^103]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^104]: Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+[^105]: Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^106]: Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5171).
+[^107]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^108]: Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4295).
+[^109]: SR 172.041.1
+[^110]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^111]: Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^112]: Aufgehoben durch Ziff. I der V vom 23. Aug. 2017, mit Wirkung seit 1. Okt. 2017 (AS 2017 4863).
+[^113]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^114]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^115]: SR 952.0
+[^116]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^117]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2012, mit Wirkung seit 1. Dez. 2012 (AS 2012 6071).
+[^118]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS 2014 4295). Aufgehoben durch Anhang 1 Ziff. II 1 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^119]: SR 952.0
+[^120]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^121]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^122]: Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^123]: Fassung gemäss Anhang 2 Ziff. II 1 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^124]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^125]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
+[^126]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4863).
+[^127]: [AS 1992 1210]
+[^128]: AS 2007 4791
+[^129]: Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^130]: SR 955.0
+[^131]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
+[^132]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^133]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 768).
+[^134]: Eingefügt durch Anhang Ziff. 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^135]: AS 2007 3989
+[^136]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
+[^137]: [AS 1992 1210]
+[^138]: Änderungen können unter AS 2007 3989 konsultiert werden.
