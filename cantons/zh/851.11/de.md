@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/851.11-119.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/851.11-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -283,7 +283,7 @@ Die Fürsorgebehörde überprüft periodisch, mindestens einmal jährlich, alle 
 
 <sup>2</sup> Es kann die Kosten von Hilfeleistungen direkt vergüten, wenn die Wohngemeinde des Hilfesuchenden nicht feststeht oder er über keinen Wohnsitz verfügt und die Hilfe ohne Mitwirkung der Aufenthaltsgemeinde geleistet worden ist.[^5]
 
-###### § 37[^18] Staatsbeiträge – a. Zuständigkeit
+###### § 37[^18] Staatsbeiträge für wirtschaftliche Hilfe – a. Zuständigkeit
 
 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Kantonale Sozialamt[^8] festgesetzt und ausgerichtet.
 
@@ -303,6 +303,10 @@ Beitragsgesuche sind dem Kantonalen Sozialamt[^8] innert sechs Monaten nach Abla
 
 bestimmt. Es kann Einblick in die Rechnungsführung der gesuchstellenden Fürsorgebehörde nehmen.
 
+###### § 40a[^20] Staatsbeiträge für Heime
+
+Die Ausrichtung von Staatsbeiträgen an Organisationen gemäss § 46 Abs. 2 SHG[^4] setzt voraus, dass diese kantonsweit tätig sind, ihre Dienstleistungen nach wirtschaftlichen Gesichtspunkten erbringen und an den Dienstleistungen ein öffentliches Interesse besteht.
+
 # E. Schlussbestimmungen
 
 ###### § 41 Betriebsbewilligungen für private Heime; Übergangsfrist
@@ -315,7 +319,7 @@ Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kostentragung für wirtscha
 
 ###### § 43 Bisherige Unterstützungen; anwendbares Recht
 
-<sup>1</sup> Die Rückerstattung von Unterstützungen, die aufgrund des Gesetzes über die Armenfürsorge[^20] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
+<sup>1</sup> Die Rückerstattung von Unterstützungen, die aufgrund des Gesetzes über die Armenfürsorge[^21] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
 
 <sup>2</sup> Dasselbe gilt im Rekursverfahren für die Beurteilung von Art und Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt worden sind.
 
@@ -413,8 +417,10 @@ Die Gemeinden wenden die Teuerungsanpassung spätestens nach drei Monaten nach I
 [^17]: SR 851.1.
 [^18]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
 [^19]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^20]: OS 33, 511; heute aufgehoben.
-[^21]: Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft seit 1. August 2011.
-[^22]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^23]: Fassung gemäss RRB vom 4. Dezember 2012 (OS 68, 96; ABl 2012-12-14). In Kraft seit 1. April 2013.
-[^24]: Fassung gemäss RRB vom 16. Dezember 2020 (OS 76, 60; ABl 2020-12-24). In Kraft seit 1. April 2021.
+[^20]: Eingefügt durch RRB vom 19. April 2023 (OS 78, 301; ABl 2023-05-05). In Kraft seit 1. Januar 2024.
+[^21]: OS 33, 511; heute aufgehoben.
+[^22]: Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft seit 1. August 2011.
+[^23]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^24]: Fassung gemäss RRB vom 4. Dezember 2012 (OS 68, 96; ABl 2012-12-14). In Kraft seit 1. April 2013.
+[^25]: Fassung gemäss RRB vom 16. Dezember 2020 (OS 76, 60; ABl 2020-12-24). In Kraft seit 1. April 2021.
+[^26]: Fassung gemäss RRB vom 19. April 2023 (OS 78, 301; ABl 2023-05-05). In Kraft seit 1. Januar 2024.
