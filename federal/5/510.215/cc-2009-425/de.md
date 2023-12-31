@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/425"
 title: "Verordnung vom 24. Juni 2009 über internationale militärische Kontakte (VIMK)"
 short: "VIMK"
 lang: "de"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/425/20090801/de/xml/fedlex-data-admin-ch-eli-cc-2009-425-20090801-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/425/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2009-425-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über internationale militärische Kontakte
 
 (VIMK)
 
-vom 24. Juni 2009 (Stand am 1. August 2009)
+vom 24. Juni 2009 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 50 Absatz 1 des Regierungs- und<br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^1]<br>sowie Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^2],
+gestützt auf Artikel 50 Absatz 1 des Regierungs- und <br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] <br>sowie Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^2],
 
 verordnet:
 
@@ -58,7 +58,7 @@ Die folgenden Stellen dürfen in ihrem Aufgabenbereich ohne Bewilligung des Mili
 
 - a. die Nachrichtendienste des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS);
 - b. die für Sicherheitspolitik zuständige Stelle des VBS;
-- c. die Informations- und Objektsicherheit des VBS;
+- c.[^3] die Fachstelle des Bundes für Informationssicherheit;
 - d. das Oberauditorat und die Militärjustiz;
 - e. die Gruppe armasuisse sowie die Rüstungsunternehmen des Bundes, sofern keine schweizerischen Militärpersonen, militärischen Stellen und Organisationen, militärischen Übungen, Veranstaltungen, Stäbe, Truppen, Schulen, Kurse oder Anlagen betroffen sind;
 - f. die für internationale Beziehungen zuständige Stelle der Gruppe Verteidigung;
@@ -68,12 +68,12 @@ Die folgenden Stellen dürfen in ihrem Aufgabenbereich ohne Bewilligung des Mili
 
 <sup>1</sup>
 
-Die Abgabe von klassifizierten Informationen an ausländische Personen und Stellen sowie der Zugang ausländischer Besucher und Besucherinnen zu klassifizierten militärischen Informationen, zu klassifiziertem Material oder zu militärischen Anlagen in der Schweiz richtet sich nach den entsprechenden Informationsschutzvorschriften, insbesondere:
+Die Abgabe von klassifizierten Informationen an ausländische Personen und Stellen sowie der Zugang ausländischer Besucher und Besucherinnen zu klassifizierten militärischen Informationen, zu klassifiziertem Material oder zu militärischen Anlagen in der Schweiz richten sich nach den entsprechenden Informationsschutzvorschriften, insbesondere:
 
-- a. dem im konkreten Fall anwendbaren internationalen Informationsschutzabkommen;
-- b. der Verordnung vom 19. Dezember 2001[^3] über die Personensicherheitsprüfungen;
-- c. der Informationsschutzverordnung vom 4. Juli 2007[^4];
-- d. der Geheimschutzverordnung vom 29. August 1990[^5].
+- a. dem im konkreten Fall anwendbaren völkerrechtlichen Vertrag nach Artikel 87 des Informationssicherheitsgesetzes von 18. Dezember 2020[^4];
+- b. der Verordnung vom 8. November 2023[^5] über die Personensicherheitsprüfungen;
+- c. der Informationssicherheitsverordnung vom 8. November 2023[^6];
+- d. der Verordnung vom 8. November 2023[^7] über das Betriebssicherheitsverfahren.[^8]
 
 <sup>2</sup> Das Militärprotokoll erteilt Bewilligungen nach Artikel 3 Absatz 1 nur, wenn die Person, die den internationalen militärischen Kontakt aufnehmen will, die aufgrund der Vorschriften nach Absatz 1 erforderlichen Bewilligungen oder Bescheinigungen vorlegt.
 
@@ -97,6 +97,9 @@ Diese Verordnung tritt am 1. August 2009 in Kraft.
 
 [^1]: SR 172.010
 [^2]: SR 510.10
-[^3]: SR 120.4
-[^4]: SR 510.411
-[^5]: SR 510.413
+[^3]: Fassung gemäss Anhang 2 Ziff. II 30 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^4]: SR 128
+[^5]: SR 128.31
+[^6]: SR 128.1
+[^7]: SR 128.41
+[^8]: Fassung gemäss Anhang 2 Ziff. II 30 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
