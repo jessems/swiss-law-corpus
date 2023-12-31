@@ -1,18 +1,18 @@
 ---
 jurisdiction: "NW"
 number: "742.111"
-title: "Verordnung zur Prämienverbilligung für das Jahr 2023"
+title: "Verordnung zur Prämienverbilligung für das Jahr 2024"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/229475/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32110"
 format: "pdf"
 ---
 
 742.111
 Verordnung
-zur Prämienverbilligung für das Jahr 2023
-vom 13. Dezember 2022 (Stand 1. Januar 2023)
+zur Prämienverbilligung für das Jahr 2024
+vom 12. Dezember 2023 (Stand 1. Januar 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 5,
@@ -24,7 +24,7 @@ beschliesst:
 
 Selbstbehalt, Anteil Reinvermögen
 
-Der Selbstbehalt für das Jahr 2023 beträgt 10 Prozent.
+Der Selbstbehalt für das Jahr 2024 beträgt 10 Prozent.
 
 Der für die Berechnung des Selbstbehalts massgebende Anteil des
 anrechenbaren Reinvermögens beträgt 20 Prozent.
@@ -34,21 +34,21 @@ anrechenbaren Reinvermögens beträgt 20 Prozent.
 
 Richtprämien
 
-Die Richtprämien für das Jahr 2023 betragen für Bezügerinnen und
-Bezüger von Ergänzungsleistungen bei Erwachsenen Fr. 5'112.–, für
-junge Erwachsene Fr. 3'792.– und für Kinder Fr. 1'200.–.
+Die Richtprämien für das Jahr 2024 betragen für Bezügerinnen und
+Bezüger von Ergänzungsleistungen bei Erwachsenen Fr. 5'544.–, für
+junge Erwachsene Fr. 4'116.– und für Kinder Fr. 1'296.–.
 1
 
 Die Richtprämien für die übrigen Personen betragen für Erwachsene
-Fr. 4'692.–, für junge Erwachsene Fr. 3'624.– und für Kinder Fr. 1'128.–.
+Fr. 5'028.–, für junge Erwachsene Fr. 3'876.– und für Kinder Fr. 1'212.–.
 2
 
 § 3
 
 Steuerperiode
 
-Für die Prämienverbilligung im Jahre 2023 ist die Steuerperiode 2021
-massgebend; ist diese nicht rechtskräftig veranlagt, ist die Steuerperiode 2020 massgebend.
+Für die Prämienverbilligung im Jahre 2024 ist die Steuerperiode 2022
+massgebend; ist diese nicht rechtskräftig veranlagt, ist die Steuerperiode 2021 massgebend.
 1
 
 1)
@@ -64,9 +64,9 @@ NG 742.1
 
 Prämienverbilligung bei Quellensteuer
 
-Für das Jahr 2023 gelten bei Personen, die an der Quelle besteuert
+Für das Jahr 2024 gelten bei Personen, die an der Quelle besteuert
 werden, 80 Prozent des der Quellensteuer zugrunde liegenden Einkommens als massgebender Steuerwert. Massgebende Steuerperiode ist
-das Jahr 2022.
+das Jahr 2023.
 1
 
 § 5
@@ -90,15 +90,15 @@ Element
 
 Fundstelle
 
-13.12.2022
+12.12.2023
 
-01.01.2023
+01.01.2024
 
 Erlass
 
 Erstfassung
 
-2022-034
+2023-049
 
 3
 
@@ -116,12 +116,12 @@ Fundstelle
 
 Erlass
 
-13.12.2022
+12.12.2023
 
-01.01.2023
+01.01.2024
 
 Erstfassung
 
-2022-034
+2023-049
 
 4
