@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/701"
 title: "Ordinanza del 5 novembre 2014 sui domini Internet (ODIn)"
 short: "ODIn"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2014-701-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2014-701-20240101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui domini Internet
 
 (ODIn)
 
-del 5 novembre 2014 (Stato 1° settembre 2023)
+del 5 novembre 2014 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -223,11 +223,11 @@ Devia il traffico verso uno strumento di analisi o verso una pagina informativa 
 
 <sup>1</sup> Il gestore del registro informa il titolare del nome di dominio immediatamente, per via elettronica, in merito al blocco o alla deviazione del traffico.
 
-<sup>2</sup> Gli chiede nel contempo di indicare, se necessario, un indirizzo postale valido in Svizzera e di identificarsi entro 30 giorni.
+<sup>2</sup> Chiede nel contempo al titolare di indicare, se necessario, un indirizzo postale valido in Svizzera e di identificarsi entro 10 giorni.[^14]
 
 <sup>3</sup> La comunicazione può essere data al titolare successivamente se ciò è indispensabile per tutelare interessi pubblici o privati preponderanti.
 
-###### Art. 15c[^14] Misure in caso di sospetto di abuso: decisione e revoca
+###### Art. 15c[^15] Misure in caso di sospetto di abuso: decisione e revoca
 
 <sup>1</sup>
 
@@ -239,14 +239,27 @@ L’UFCOM emana una decisione sul blocco o sulla deviazione del traffico se, nei
 
 <sup>2</sup> Se il titolare non si identifica correttamente o non indica un indirizzo postale valido entro il termine di cui all’articolo 15*b* capoverso 2, il gestore del registro revoca l’attribuzione del nome di dominio.
 
-###### Art. 15d[^15] Misure in caso di sospetto di abuso: nomi di dominio non attribuiti
+###### Art. 15d[^16] Misure in caso di sospetto di abuso: nomi di dominio non attribuiti
 
 Il gestore del registro può, di propria volontà, o deve, su richiesta di un servizio di cui all’articolo 15 capoverso 3, adottare le seguenti misure in relazione a un nome di dominio non ancora attribuito se ha motivi fondati di supporre che il nome di dominio potrebbe essere oggetto di una domanda di attribuzione e di un’utilizzazione a scopo illecito o in modo illecito:
 
 - a. attribuirsi il nome di dominio o attribuirlo a un soggetto terzo che contribuisce a lottare contro la cibercriminalità;
 - b. deviare a fini di analisi il traffico diretto a un nome di dominio o in transito su questo nome di dominio.
 
-###### Art. 15e[^16] Misure in caso di sospetto di abuso: documentazione e rapporti
+###### Art. 15d<sup>bis</sup>[^17] Misure in caso di sospetto di abuso: blocco di nomi di dominio di nuova attribuzione
+
+<sup>1</sup>
+
+Il gestore del registro può bloccare per 10 giorni un nome di dominio la cui attribuzione risale a meno di 90 giorni prima, se motivi fondati gli permettono di supporre che il titolare:
+
+- a. ricorra manifestamente a dati d’identificazione falsi o usurpi l’identità altrui; e
+- b. utilizzi il nome di dominio a scopo illecito o in modo illecito.
+
+<sup>2</sup> Chiede nel contempo al titolare di identificarsi entro 10 giorni.
+
+<sup>3</sup> Se il titolare non si identifica correttamente entro 10 giorni, il gestore del registro revoca l’attribuzione del nome di dominio.
+
+###### Art. 15e[^18] Misure in caso di sospetto di abuso: documentazione e rapporti
 
 <sup>1</sup> Il gestore del registro documenta i casi di blocco e di deviazione del traffico.
 
@@ -254,11 +267,11 @@ Il gestore del registro può, di propria volontà, o deve, su richiesta di un se
 
 ###### Art. 16 Assistenza amministrativa e cooperazione
 
-<sup>1</sup> Il gestore del registro può collaborare con qualsiasi soggetto terzo che contribuisce a identificare e a valutare minacce, abusi e pericoli che interessano o potrebbero interessare la gestione del dominio di sua competenza, l’infrastruttura predisposta a tale gestione o il DNS. Provvede affinché i soggetti terzi interessati possano volontariamente fornirgli in piena sicurezza informazioni e dati personali relativi a minacce, abusi e pericoli. Può comunicare loro tali informazioni o dati personali, se necessario all’insaputa delle persone interessate. Tale comunicazione può essere effettuata tramite procedura di richiamo.[^17]
+<sup>1</sup> Il gestore del registro può collaborare con qualsiasi soggetto terzo che contribuisce a identificare e a valutare minacce, abusi e pericoli che interessano o potrebbero interessare la gestione del dominio di sua competenza, l’infrastruttura predisposta a tale gestione o il DNS. Provvede affinché i soggetti terzi interessati possano volontariamente fornirgli in piena sicurezza informazioni e dati personali relativi a minacce, abusi e pericoli. Può comunicare loro tali informazioni o dati personali, se necessario all’insaputa delle persone interessate. Tale comunicazione può essere effettuata tramite procedura di richiamo.[^19]
 
-<sup>2</sup> Il gestore del registro segnala ai servizi specializzati della Confederazione gli incidenti riguardanti la sicurezza dell’informazione nel dominio di sua competenza o nel DNS. Può trattare i dati personali in relazione a questi incidenti e comunicarli ai servizi specializzati, se necessario all’insaputa delle persone interessate. Tale comunicazione può essere effettuata tramite procedura di richiamo o tramite trasmissione dei dati in blocco.[^18]
+<sup>2</sup> Il gestore del registro segnala ai servizi specializzati della Confederazione gli incidenti riguardanti la sicurezza dell’informazione nel dominio di sua competenza o nel DNS. Può trattare i dati personali in relazione a questi incidenti e comunicarli ai servizi specializzati, se necessario all’insaputa delle persone interessate. Tale comunicazione può essere effettuata tramite procedura di richiamo o tramite trasmissione dei dati in blocco.[^20]
 
-<sup>3</sup> Se un’autorità svizzera nell’ambito dell’esecuzione dei suoi compiti ne fa richiesta, il gestore del registro domanda al titolare che non è in possesso di un indirizzo postale valido in Svizzera di indicare suddetto indirizzo e di identificarsi entro 30 giorni. Il gestore del registro revoca il nome di dominio se il titolare non adempie tale obbligo entro il termine impartito e ne informa l’autorità svizzera che ha chiesto la revoca. [^19]
+<sup>3</sup> Se un’autorità svizzera nell’ambito dell’esecuzione dei suoi compiti ne fa richiesta, il gestore del registro domanda al titolare che non è in possesso di un indirizzo postale valido in Svizzera di indicare suddetto indirizzo e di identificarsi entro 30 giorni. Il gestore del registro revoca il nome di dominio se il titolare non adempie tale obbligo entro il termine impartito e ne informa l’autorità svizzera che ha chiesto la revoca. [^21]
 
 <sup>4</sup> Per il rimanente, l’articolo 13*b* LTC si applica per analogia all’assistenza amministrativa garantita dal gestore del registro.
 
@@ -282,7 +295,7 @@ Il gestore del registro ha l’obbligo di concludere un contratto di centro di r
 - c. padroneggia gli strumenti, i software e le regole tecniche che permettono di effettuare le registrazioni e le altre operazioni amministrative presso il gestore del registro;
 - d. ha messo in atto una procedura di verifica dei dati d’identificazione forniti dai richiedenti dei nomi di dominio;
 - e. dispone delle risorse umane e tecniche necessarie a garantire la gestione e l’aggiornamento dei dati amministrativi e tecnici forniti dai richiedenti o dai titolari dei nomi di dominio;
-- f.[^20] dispone degli strumenti e dei software informatici necessari a garantire la sicurezza dei dati personali forniti dai richiedenti dei nomi di dominio e li conserva nel rispetto delle disposizioni della legge federale del 25 settembre 2020[^21] sulla protezione dei dati;
+- f.[^22] dispone degli strumenti e dei software informatici necessari a garantire la sicurezza dei dati personali forniti dai richiedenti dei nomi di dominio e li conserva nel rispetto delle disposizioni della legge federale del 25 settembre 2020[^23] sulla protezione dei dati;
 - g. ha fornito garanzie esigibili in caso di solvibilità dubbia o di mancato pagamento; l’importo di queste garanzie, rimunerate al tasso d’interesse applicato ai conti di risparmio, non può eccedere quello necessario alla copertura del rischio presumibile del gestore del registro.
 
 <sup>3</sup> La domanda di concludere un contratto di centro di registrazione è presentata presso il gestore del registro. Essa contiene tutti i documenti, le indicazioni e le informazioni che consentono di valutare se il richiedente soddisfa le condizioni stabilite.
@@ -330,9 +343,9 @@ I centri di registrazione sono tenuti a:
 
 <sup>2</sup> I centri di registrazione comunicano immediatamente al gestore del registro qualsiasi disfunzione tecnica riscontrata nei propri sistemi, nei servizi di registrazione del gestore del registro o nell’utilizzo del DNS.
 
-<sup>3</sup> I centri di registrazione sono tenuti a trasmettere o a far trasmettere quanto prima ai titolari o ai richiedenti le informazioni del gestore del registro loro indirizzate. Provvedono affinché i propri clienti siano informati di qualsiasi rifiuto di attribuzione di nomi di dominio al massimo entro i tre giorni successivi alla comunicazione del rifiuto data loro dal gestore del registro.[^22]
+<sup>3</sup> I centri di registrazione sono tenuti a trasmettere o a far trasmettere quanto prima ai titolari o ai richiedenti le informazioni del gestore del registro loro indirizzate. Provvedono affinché i propri clienti siano informati di qualsiasi rifiuto di attribuzione di nomi di dominio al massimo entro i tre giorni successivi alla comunicazione del rifiuto data loro dal gestore del registro.[^24]
 
-<sup>4</sup> Non esaminano in modo generale e continuativo le attività dei titolari. Non sono tenuti a indagare attivamente in merito a fatti o circostanze inerenti ad attività illecite commesse tramite nomi di dominio.[^23]
+<sup>4</sup> Non esaminano in modo generale e continuativo le attività dei titolari. Non sono tenuti a indagare attivamente in merito a fatti o circostanze inerenti ad attività illecite commesse tramite nomi di dominio.[^25]
 
 ###### Art. 22 Relazioni giuridiche
 
@@ -348,7 +361,7 @@ I centri di registrazione sono tenuti a:
 
 <sup>2</sup> I centri di registrazione segnalano ai servizi specializzati della Confederazione gli incidenti legati alla sicurezza dell’informazione che interessano i sistemi e le infrastrutture di gestione o il DNS. Possono trattare e comunicare ai servizi coinvolti dati personali relativi a questi incidenti, se necessario all’insaputa delle persone interessate.
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> ...[^26]
 
 <sup>4</sup> Su richiesta, i centri di registrazione trasmettono al servizio per la composizione delle controversie adito tutti i dati personali in loro possesso che sono necessari alla composizione di una controversia.
 
@@ -371,14 +384,18 @@ Una domanda di registrazione è trattata se:
 
 <sup>3</sup>
 
-L’UFCOM stabilisce le informazioni, gli elementi e i documenti necessari che possono essere richiesti dal gestore del registro o dai centri di registrazione per verificare il nome, l’indirizzo e l’esistenza giuridica del richiedente o il rispetto delle condizioni di attribuzione di un nome di dominio, in particolare:
+L’UFCOM stabilisce le informazioni e i documenti che il richiedente deve fornire al centro di registrazione a destinazione del gestore del registro per la verifica della sua identità, del suo indirizzo e della sua esistenza giuridica nonché del rispetto delle condizioni di attribuzione, in particolare:[^27]
 
 - a. se il richiedente è una persona fisica, una copia di un documento d’identità nazionale o di un passaporto valido e un certificato di domicilio attuale;
 - b. se il richiedente è un’associazione o una fondazione con sede in Svizzera e non iscritta nel registro di commercio, una copia autenticata degli statuti dell’associazione o dell’atto costitutivo della fondazione;
 - c. se il richiedente è una persona giuridica o una società di persone con sede all’estero, un estratto autenticato aggiornato del registro di commercio estero o, qualora l’estratto non contenga le indicazioni necessarie o non esista un’istituzione corrispondente al registro di commercio, una prova ufficiale attestante che l’ente ha esistenza legale secondo le disposizioni del diritto straniero applicabile;
-- d. un numero d’identificazione delle imprese (IDI) secondo la legge federale del 18 giugno 2010[^25] sul numero d’identificazione delle imprese.
+- d.[^28] il numero d’identificazione delle imprese (IDI) secondo la legge federale del 18 giugno 2010[^29] sul numero di identificazione delle imprese per le persone giuridiche e il numero AVS per le persone fisiche.
 
 <sup>4</sup> All’occorrenza l’UFCOM disciplina le modalità di presentazione delle domande di registrazione. Ha la facoltà di imporre l’uso di moduli di registrazione e di mutazione prestabiliti.
+
+###### Art. 24a[^30] Acquisizione di dati personali per l’attribuzione di nomi di dominio
+
+Al fine di verificare i dati personali dei richiedenti e dei titolari in vista dell’attribuzione e della gestione dei nomi di dominio, il gestore del registro ha accesso ai dati personali del registro degli abitanti, del servizio nazionale degli indirizzi e del registro centrale degli assicurati. I dati sono messi a disposizione del gestore del registro tramite accesso online.
 
 ###### Art. 25 Condizioni generali di attribuzione
 
@@ -386,20 +403,20 @@ L’UFCOM stabilisce le informazioni, gli elementi e i documenti necessari che p
 
 Un nome di dominio è attribuito se:
 
-- a.[^26] la denominazione richiesta, ossia la corrispondente stringa ACE, comprende da 3 a 63 caratteri autorizzati; l’UFCOM stabilisce i caratteri autorizzati e può prevedere eccezioni per quel che concerne il numero minimo di caratteri se ciò è giustificato da un interesse pubblico preponderante; le abbreviazioni composte dai due caratteri che designano i Cantoni svizzeri e i nomi sia di Comuni politici sia di località svizzere composti da due caratteri riservati conformemente all’articolo 26 capoverso 1 lettera b possono essere attribuiti agli enti pubblici in questione;
+- a.[^31] la denominazione richiesta, ossia la corrispondente stringa ACE, comprende da 3 a 63 caratteri autorizzati; l’UFCOM stabilisce i caratteri autorizzati e può prevedere eccezioni per quel che concerne il numero minimo di caratteri se ciò è giustificato da un interesse pubblico preponderante; le abbreviazioni composte dai due caratteri che designano i Cantoni svizzeri e i nomi sia di Comuni politici sia di località svizzere composti da due caratteri riservati conformemente all’articolo 26 capoverso 1 lettera b possono essere attribuiti agli enti pubblici in questione;
 - b. la denominazione richiesta non è riservata ai sensi della presente ordinanza, a meno che la domanda sia presentata dalla persona alla quale è destinata la riserva;
 - c. le condizioni particolari poste per un’attribuzione nel dominio interessato sono soddisfatte.
 
-<sup>1bis</sup> Il gestore del registro attribuisce un nome di dominio impedendo qualsiasi configurazione, nel file di zona dei server di nomi che vi sono legati, che permetta l’attivazione del nome di dominio se un’autorità competente gli comunica che vi sono motivi fondati di supporre che il richiedente utilizzerà il nome di dominio richiesto a scopo illecito o in modo illecito.[^27]
+<sup>1bis</sup> Il gestore del registro attribuisce un nome di dominio impedendo qualsiasi configurazione, nel file di zona dei server di nomi che vi sono legati, che permetta l’attivazione del nome di dominio se un’autorità competente gli comunica che vi sono motivi fondati di supporre che il richiedente utilizzerà il nome di dominio richiesto a scopo illecito o in modo illecito.[^32]
 
 <sup>1ter</sup>
 
 Può attribuire un nome di dominio impedendo qualsiasi configurazione, nel file di zona dei server di nomi che vi sono legati, che permetta l’attivazione del nome di dominio se delle ragioni fondate gli permettono di supporre che il richiedente:
 
 - a. ricorra manifestamente a dati d’identificazione falsi o usurpi l’identità altrui; e
-- b. utilizzerà il nome di dominio richiesto a scopo illecito o in modo illecito.[^28]
+- b. utilizzerà il nome di dominio richiesto a scopo illecito o in modo illecito.[^33]
 
-<sup>1quater</sup> Se il titolare non si identifica correttamente entro 30 giorni nei casi di cui ai capoversi 1<sup>bis</sup> e 1<sup>ter</sup>, il gestore del registro revoca l’attribuzione del nome di dominio.[^29]
+<sup>1quater</sup> Se il titolare non si identifica correttamente entro 30 giorni nei casi di cui ai capoversi 1<sup>bis</sup> e 1<sup>ter</sup>, il gestore del registro revoca l’attribuzione del nome di dominio.[^34]
 
 <sup>2</sup>
 
@@ -407,8 +424,8 @@ Il gestore del registro rifiuta l’attribuzione di un nome di dominio:
 
 - a. se la denominazione scelta è contraria all’ordine pubblico, al buon costume o al diritto vigente;
 - b. se lo esigono ragioni tecniche;
-- c.[^30] se un’autorità competente gli comunica che vi sono motivi fondati di supporre che il richiedente utilizzerà il nome di dominio richiesto a scopo illecito o in modo illecito;
-- d.[^31] se il richiedente chiede l’attribuzione dello stesso nome di dominio già revocatogli in applicazione dell’articolo 15*c* capoverso 2 o dell’articolo 16 capoverso 3 senza indicare un indirizzo postale valido in Svizzera.
+- c.[^35] se un’autorità competente gli comunica che vi sono motivi fondati di supporre che il richiedente utilizzerà il nome di dominio richiesto a scopo illecito o in modo illecito;
+- d.[^36] se il richiedente chiede l’attribuzione dello stesso nome di dominio già revocatogli in applicazione dell’articolo 15*c* capoverso 2 o dell’articolo 16 capoverso 3 senza indicare un indirizzo postale valido in Svizzera.
 
 <sup>3</sup> Il gestore del registro può rifiutare di attribuire un nome di dominio se il richiedente è in fallimento, in liquidazione o in una procedura concordataria.
 
@@ -416,10 +433,10 @@ Il gestore del registro rifiuta l’attribuzione di un nome di dominio:
 
 <sup>1</sup>
 
-Le seguenti denominazioni o categorie di denominazioni sono riservate:[^32]
+Le seguenti denominazioni o categorie di denominazioni sono riservate:[^37]
 
 - a. le denominazioni delle istituzioni federali e di unità dell’Amministrazione federale, i nomi dei consiglieri federali nonché quelli dei cancellieri della Confederazione, le denominazioni degli edifici ufficiali e le altre denominazioni legate allo Stato che figurano nell’elenco centrale delle denominazioni degne di protezione in qualità di nomi di dominio, stilato dalla Cancelleria federale;
-- b.[^33] i nomi dei Cantoni, dei Comuni politici e delle località svizzeri ai sensi dell’articolo 3 dell’ordinanza del 21 maggio 2008[^34] sui nomi geografici, nonché le abbreviazioni composte da due caratteri che designano i Cantoni svizzeri;
+- b.[^38] i nomi dei Cantoni, dei Comuni politici e delle località svizzeri ai sensi dell’articolo 3 dell’ordinanza del 21 maggio 2008[^39] sui nomi geografici, nonché le abbreviazioni composte da due caratteri che designano i Cantoni svizzeri;
 - c. i nomi e le abbreviazioni delle organizzazioni internazionali protette dalla legislazione svizzera;
 - d. le denominazioni che devono essere riservate nei domini generici di primo livello conformemente alle regole che si applicano a livello internazionale;
 - e. le denominazioni necessarie all’attività del gestore del registro, in particolare alla comunicazione.
@@ -432,11 +449,11 @@ Le seguenti denominazioni o categorie di denominazioni sono riservate:[^32]
 
 <sup>2</sup> Il gestore del registro concede il diritto di utilizzare un nome di dominio. L’attribuzione ha effetto dal momento in cui il sistema di registrazione invia la conferma elettronica al centro di registrazione che opera per conto del richiedente.
 
-<sup>3</sup> Comunica al centro di registrazione che opera per conto del richiedente il rifiuto di attribuire un nome di dominio, facendo tale comunicazione per via elettronica tramite il sistema di registrazione o, se necessario, con altri mezzi. Se il rifiuto riguarda un nome di dominio che dev’essere attribuito tramite mandato di nominazione secondo l’articolo 56, il gestore del registro lo comunica direttamente al richiedente con un mezzo di comunicazione opportuno.[^35]
+<sup>3</sup> Comunica al centro di registrazione che opera per conto del richiedente il rifiuto di attribuire un nome di dominio, facendo tale comunicazione per via elettronica tramite il sistema di registrazione o, se necessario, con altri mezzi. Se il rifiuto riguarda un nome di dominio che dev’essere attribuito tramite mandato di nominazione secondo l’articolo 56, il gestore del registro lo comunica direttamente al richiedente con un mezzo di comunicazione opportuno.[^40]
 
 <sup>4</sup>
 
-L’UFCOM emana una decisione sul rifiuto di attribuire un nome di dominio se, nei 40 giorni successivi alla comunicazione di tale rifiuto conformemente al capoverso 3, il richiedente:[^36]
+L’UFCOM emana una decisione sul rifiuto di attribuire un nome di dominio se, nei 40 giorni successivi alla comunicazione di tale rifiuto conformemente al capoverso 3, il richiedente:[^41]
 
 - a. richiede tale decisione; e
 - b. indica un indirizzo postale valido in Svizzera se risiede o ha sede all’estero.
@@ -458,7 +475,7 @@ L’UFCOM emana una decisione sul rifiuto di attribuire un nome di dominio se, n
 Il diritto di utilizzare un nome di dominio passa per legge:
 
 - a. all’impresa nata da una fusione, che diventa titolare dei nomi di dominio attribuiti alle imprese preesistenti;
-- b. in caso di scissione o di trasferimento di patrimonio ai sensi della legge del 3 ottobre 2003[^37] sulla fusione, alla società assuntrice che diventa titolare dei nomi di dominio attribuiti alla società trasferente citata nell’inventario;
+- b. in caso di scissione o di trasferimento di patrimonio ai sensi della legge del 3 ottobre 2003[^42] sulla fusione, alla società assuntrice che diventa titolare dei nomi di dominio attribuiti alla società trasferente citata nell’inventario;
 - c. agli eredi del titolare defunto.
 
 <sup>6</sup> Entra a far parte della massa fallimentare del titolare fallito.
@@ -469,7 +486,7 @@ Il diritto di utilizzare un nome di dominio passa per legge:
 
 <sup>2</sup> È tenuto a partecipare a un eventuale procedimento per la composizione delle controversie relativo a diritti su segni distintivi.
 
-###### Art. 30 Misure[^38]
+###### Art. 30 Misure[^43]
 
 <sup>1</sup>
 
@@ -495,7 +512,7 @@ Il gestore del registro revoca l’attribuzione di un nome di dominio se:
 
 <sup>3</sup>
 
-Un esperto incaricato da un servizio per la composizione delle controversie, un tribunale, un tribunale arbitrale o un’autorità amministrativa o di perseguimento penale svizzera può, conformemente alle proprie competenze, ordinare al gestore del registro di adottare misure preliminari, quali segnatamente:[^39]
+Un esperto incaricato da un servizio per la composizione delle controversie, un tribunale, un tribunale arbitrale o un’autorità amministrativa o di perseguimento penale svizzera può, conformemente alle proprie competenze, ordinare al gestore del registro di adottare misure preliminari, quali segnatamente:[^44]
 
 - a. bloccare o modificare tecnicamente il funzionamento di un nome di dominio eliminando i server di nomi che vi sono legati nel file di zona, sostituendoli con nuovi server di nomi o astenendosi dal reintrodurli dopo la loro eliminazione;
 - b. bloccare amministrativamente un nome di dominio vietandone l’attribuzione o la riattribuzione a terzi, il trasferimento o qualsiasi cambiamento dei relativi parametri tecnici o amministrativi;
@@ -504,15 +521,14 @@ Un esperto incaricato da un servizio per la composizione delle controversie, un 
 - e. correggere, modificare, rendere anonima o eliminare qualsiasi informazione che figura nella banca dati RDDS (WHOIS);
 - f. attribuirsi un nome di dominio o attribuirlo a una determinata persona;
 - g. deviare a fini di analisi il traffico diretto a un nome di dominio o in transito su questo nome di dominio.
-- h.[^40] deviare verso una pagina informativa il traffico diretto a un nome di dominio o in transito su questo nome di dominio.[^41]
+- h.[^45] deviare verso una pagina informativa il traffico diretto a un nome di dominio o in transito su questo nome di dominio.[^46]
 
 <sup>4</sup>
 
 Il gestore del registro può adottare le misure preliminari di cui al capoverso 3:
 
 - a. se è necessario per salvaguardare l’integrità o la stabilità del DNS e se è urgente prevenire un pregiudizio imminente e difficilmente riparabile;
-
-b. per un massimo di cinque giorni lavorativi se vi sono motivi fondati di supporre che il titolare utilizzi il nome di dominio a scopo illecito o in modo illecito e se è urgente prevenire un pregiudizio imminente e difficilmente riparabile.[^42]
+- b. per un massimo di cinque giorni lavorativi se vi sono motivi fondati di supporre che il titolare utilizzi il nome di dominio a scopo illecito o in modo illecito e se è urgente prevenire un pregiudizio imminente e difficilmente riparabile.[^47]
 
 ###### Art. 31 Conseguenze della revoca
 
@@ -529,7 +545,7 @@ L’UFCOM emana una decisione sulla revoca di un nome di dominio se, nei 30 gior
 
 # Capitolo 3: Delega della funzione di gestore del registro
 
-###### Art. 32[^43] Procedura e condizioni di delega
+###### Art. 32[^48] Procedura e condizioni di delega
 
 <sup>1</sup>
 
@@ -579,7 +595,7 @@ Il delegato può affidare a terzi attività o prestazioni che costituiscono un e
 
 <sup>2</sup>
 
-Se la delega dei compiti risulta da una pubblica gara o da una procedura mediante invito conformemente all’articolo 32, si applicano le regole seguenti:[^44]
+Se la delega dei compiti risulta da una pubblica gara o da una procedura mediante invito conformemente all’articolo 32, si applicano le regole seguenti:[^49]
 
 - a. il prezzo corrisponde all’offerta;
 - b. il prezzo offerto può essere adattato nel corso della durata della delega se è cambiato il compito delegato; la differenza di prezzo è calcolata in base alle modifiche nei costi derivanti dall’adattamento delle prestazioni; il delegato sottopone un’offerta all’UFCOM e fornisce la prova delle modifiche nei costi; per esaminare l’offerta, l’UFCOM può ricorrere a valori di confronto ed esigere tutta la documentazione utile.
@@ -590,7 +606,7 @@ Se la delega dei compiti risulta da una pubblica gara o da una procedura mediant
 
 <sup>1</sup> I delegati sono tenuti a fornire all’UFCOM tutte le informazioni e i documenti necessari all’attuazione della presente ordinanza e delle relative disposizioni di esecuzione.
 
-<sup>2</sup> I delegati sono tenuti a trasmettere gratuitamente all’UFCOM le informazioni necessarie per allestire una statistica ufficiale. Per il rimanente, sono applicabili per analogia gli articoli 97–103 dell’ordinanza del 9 marzo 2007[^45] sui servizi di telecomunicazione.
+<sup>2</sup> I delegati sono tenuti a trasmettere gratuitamente all’UFCOM le informazioni necessarie per allestire una statistica ufficiale. Per il rimanente, sono applicabili per analogia gli articoli 97–103 dell’ordinanza del 9 marzo 2007[^50] sui servizi di telecomunicazione.
 
 ###### Art. 40 Vigilanza
 
@@ -627,7 +643,7 @@ Se un delegato non rispetta i suoi obblighi, l’UFCOM può:
 
 <sup>2</sup> L’UFCOM può disdire il contratto di delega versando un indennizzo appropriato al delegato se le condizioni di fatto o di diritto sono cambiate e se la disdetta è necessaria per tutelare interessi pubblici preponderanti. L’indennizzo non comprende la compensazione del mancato guadagno. Tiene conto dell’importo che il delegato ha ricevuto per l’assistenza fornita secondo il capoverso 5 lettera b.
 
-<sup>3</sup> L’UFCOM riprende la funzione o il compito delegato o incarica direttamente un altro delegato di riprendere tale funzione o compito.[^46]
+<sup>3</sup> L’UFCOM riprende la funzione o il compito delegato o incarica direttamente un altro delegato di riprendere tale funzione o compito.[^51]
 
 <sup>4</sup> I titolari mantengono nei confronti del nuovo gestore del registro le loro pretese sui nomi di dominio loro attribuiti.
 
@@ -655,9 +671,10 @@ Il dominio «ch.» presenta le caratteristiche seguenti:
 - a. è un dominio di primo livello con codice del Paese ed è gestito dalla Confederazione;
 - b. i nomi di dominio subordinati al dominio sono a disposizione di tutte le persone fisiche e giuridiche per quanto concerne la loro attribuzione e il loro utilizzo;
 - c. la funzione di centro di registrazione è garantita in condizioni di libera concorrenza da tutti gli enti che hanno concluso con il gestore del registro un contratto di centro di registrazione.
-- [tab] <sup>2</sup> Il gestore del registro istituisce un servizio per la composizione delle controversie conformemente all’articolo 14.
 
-###### Art. 46[^47] Messa a disposizione di dati
+<sup>2</sup> Il gestore del registro istituisce un servizio per la composizione delle controversie conformemente all’articolo 14.
+
+###### Art. 46[^52] Messa a disposizione di dati
 
 <sup>1</sup>
 
@@ -721,9 +738,9 @@ Nell’esercizio della sua funzione, il gestore del registro ha i seguenti compi
 
 - a. mettere a disposizione un dispositivo unico (single point of contact) che permetta a chiunque di segnalare al gestore del registro un nome di dominio la cui attribuzione o il cui utilizzo può presentare un carattere illecito o contrario all’ordine pubblico;
 - b. effettuare controlli a campione per verificare che i nomi di dominio attribuiti soddisfino effettivamente le condizioni di attribuzione e che il loro utilizzo non sia palesemente illecito o contrario all’ordine pubblico;
-- c.[^48] adottare misure di pubblicità e sponsorizzazione volte a promuovere il dominio «.swiss»; a tale scopo può collaborare con le autorità competenti, in particolare l’Istituto federale della proprietà intellettuale, l’Ufficio federale di statistica e i registri cantonali di commercio.
+- c.[^53] adottare misure di pubblicità e sponsorizzazione volte a promuovere il dominio «.swiss»; a tale scopo può collaborare con le autorità competenti, in particolare l’Istituto federale della proprietà intellettuale, l’Ufficio federale di statistica e i registri cantonali di commercio.
 
-###### Art. 52[^49] Messa a disposizione di dati
+###### Art. 52[^54] Messa a disposizione di dati
 
 <sup>1</sup> Il gestore del registro pubblica nella banca dati RDDS (WHOIS) i dati richiesti dalle regole applicabili a livello internazionale.
 
@@ -754,43 +771,57 @@ Un nome di dominio è attribuito se, oltre alle condizioni generali previste dal
 
 - a. il richiedente è in grado di dimostrare l’esistenza di un legame sufficiente con la Svizzera; in particolare, se la sede e un centro amministrativo effettivo o il domicilio del richiedente sono situati in Svizzera, o se quest’ultimo può comprovare la nazionalità svizzera;
 - b. il richiedente appartiene, al momento della presentazione della domanda di registrazione, a una categoria di persone abilitate a richiedere un’attribuzione (eleggibilità);
-- c. la denominazione richiesta appartiene, al momento della presentazione della domanda di registrazione, a una categoria di denominazioni che possono essere attribuite;
+- c.[^55] ...
 - d. l’uso previsto è conforme al diritto svizzero; se il nome di dominio è utilizzato per offrire prodotti o servizi oppure per fare della pubblicità per promuoverli, è indispensabile avere una sede e un centro amministrativo effettivo o un domicilio in Svizzera;
-- e.
-  si può legittimamente considerare che esiste un rapporto oggettivo tra la denominazione richiesta e il richiedente o l’uso previsto del nome di dominio; tale è in particolare il caso se il nome di dominio soddisfa una delle condizioni seguenti:
-  - 1. contiene una denominazione sulla quale il richiedente detiene un diritto su un segno distintivo,
-  - 2. si riferisce a una denominazione oggettivamente legata allo Stato o alle sue attività, che è necessaria all’ente pubblico o all’organizzazione di diritto pubblico interessata,
-  - 3.
-    contiene una denominazione geografica:
-    - – sulla quale il richiedente detiene un diritto o un interesse legittimo,
-    - – sulla quale il richiedente sembra detenere un diritto o un interesse legittimo agli occhi del pubblico,
-    - – al cui utilizzo il richiedente è autorizzato da parte dell’ente pubblico o degli enti pubblici o da altre organizzazioni di diritto pubblico interessati,
-  - 4. appartiene a una denominazione sulla quale il richiedente dispone di un interesse legittimo o che agli occhi del pubblico è associata a tale richiedente;
+- e.[^56] si può legittimamente considerare che esiste un rapporto oggettivo tra la denominazione richiesta e il richiedente o l’uso previsto del nome di dominio;
 - f. la denominazione richiesta non corrisponde o non è affine a una denominazione a carattere generico, fatte salve le disposizioni relative al mandato di nominazione (art. 56).
+
+<sup>1bis</sup>
+
+Se il richiedente è una persona fisica, esiste un rapporto oggettivo secondo il capoverso 1 lettera e quando il nome di dominio, oltre a una denominazione facoltativa scelta liberamente, contiene almeno una delle denominazioni seguenti:
+
+- a. uno dei cognomi ufficiali o un altro cognome iscritto nel registro dello stato civile;
+- b. un nome;
+- c. una denominazione sulla quale il richiedente detiene un diritto su un segno distintivo;
+- d. il cognome d’affinità, il cognome dell’unione domestica registrata, il nome ricevuto in seno a un ordine religioso o il nome d’arte con il quale la persona ha acquisito notorietà.[^57]
+
+<sup>1ter</sup>
+
+Se il richiedente non è una persona fisica, esiste un rapporto oggettivo secondo il capoverso 1 lettera e quando il nome di dominio soddisfa una delle condizioni seguenti:
+
+- a. contiene una denominazione sulla quale il richiedente detiene un diritto su un segno distintivo;
+- b. si riferisce a una denominazione oggettivamente legata allo Stato o alle sue attività, che è necessaria all’ente pubblico o all’organizzazione di diritto pubblico interessati;
+- c.
+  contiene una denominazione geografica:
+  - 1. sulla quale il richiedente detiene un diritto o un interesse legittimo,
+  - 2. sulla quale il richiedente sembra detenere un diritto o un interesse legittimo agli occhi del pubblico, o
+  - 3. al cui utilizzo il richiedente è autorizzato dall’ente o dall’organizzazione interessati;
+- d. appartiene a una denominazione sulla quale il richiedente detiene un interesse legittimo o che agli occhi del pubblico è associata a tale richiedente.[^58]
 
 <sup>2</sup>
 
 Il gestore del registro può rifiutare l’attribuzione di un nome di dominio se:
 
-- a.[^50] la denominazione scelta può essere facilmente confusa con un nome di dominio già attribuito o una denominazione riservata in virtù dell’articolo 26;
+- a.[^59] la denominazione scelta può essere facilmente confusa con un nome di dominio già attribuito o una denominazione riservata in virtù dell’articolo 26;
 - b. da un esame sommario appare evidente che la denominazione scelta viola i diritti su un segno distintivo di terzi; per il rimanente, non è verificata la fondatezza dei diritti di utilizzare le indicazioni alfanumeriche dei nomi di dominio; le controversie relative ai diritti su segni distintivi in relazione ai nomi di dominio sono disciplinate dal diritto civile;
 - c. le caratteristiche o i valori su cui si fonda il dominio si oppongono a questa attribuzione.
 
 <sup>3</sup> In via eccezionale, il gestore del registro può attribuire nomi di dominio che non soddisfano le condizioni particolari di attribuzione, se ciò è giustificato dall’interesse della comunità svizzera.
 
-###### Art. 54[^51]
+###### Art. 54[^60]
 
-###### Art. 55[^52] Eleggibilità
+###### Art. 55[^61] Eleggibilità
 
 Sono eleggibili all’attribuzione di un nome di dominio:
 
 - a. gli enti pubblici svizzeri o altre organizzazioni svizzere di diritto pubblico;
 - b. gli enti iscritti nel registro di commercio svizzero aventi la sede e un centro amministrativo effettivo in Svizzera;
-- c. le associazioni e le fondazioni non iscritte nel registro di commercio svizzero aventi la sede e un centro amministrativo effettivo in Svizzera.
+- c. le associazioni e le fondazioni non iscritte nel registro di commercio svizzero aventi la sede e un centro amministrativo effettivo in Svizzera;
+- d.[^62] le persone fisiche domiciliate in Svizzera o di nazionalità svizzera.
 
 ###### Art. 56 Mandato di nominazione
 
-<sup>1</sup> I nomi di dominio corrispondenti o affini a denominazioni a carattere generico che presentano un interesse particolare per una parte o la totalità della comunità svizzera devono essere attribuiti tramite mandato di nominazione. L’UFCOM può stilare e aggiornare una lista non esaustiva delle denominazioni o delle categorie di denominazioni interessate.
+<sup>1</sup> I nomi di dominio corrispondenti o affini a denominazioni a carattere generico che presentano un interesse particolare per una parte o la totalità della comunità svizzera devono essere attribuiti tramite mandato di nominazione. L’UFCOM può pubblicare una lista non esaustiva delle denominazioni o delle categorie di denominazioni interessate.[^63]
 
 <sup>2</sup>
 
@@ -804,10 +835,10 @@ Il gestore del registro può attribuire nomi di dominio tramite mandato di nomin
 Il candidato a un nome di dominio che deve essere attribuito tramite mandato di nominazione deve:
 
 - a. dimostrare che soddisfa le condizioni generali e particolari di attribuzione di un nome di dominio;
-- b.[^53] dimostrare che rappresenta la totalità o una parte importante della comunità interessata dalla denominazione richiesta o che la candidatura beneficia del sostegno della totalità o di una parte importante di questa comunità; garanzie di neutralità della concorrenza, di non discriminazione e di trasparenza possono sopperire alla rappresentazione o al sostegno della comunità se la denominazione richiesta non si riferisce ad alcuna comunità in particolare o se non è rappresentata da una comunità organizzata o costituita;
+- b.[^64] dimostrare che rappresenta la totalità o una parte importante della comunità interessata dalla denominazione richiesta o che la candidatura beneficia del sostegno della totalità o di una parte importante di questa comunità; garanzie di neutralità della concorrenza, di non discriminazione e di trasparenza possono sopperire alla rappresentazione o al sostegno della comunità se la denominazione richiesta non si riferisce ad alcuna comunità in particolare o se non è rappresentata da una comunità organizzata o costituita;
 - c. indicare gli eventuali nomi di dominio affini in tedesco, francese, italiano o inglese che egli desidera inserire nel mandato di nominazione;
 - d. dimostrare che l’utilizzo che prevede di fare del nome di dominio e le prestazioni o i servizi offerti in relazione con il nome vanno a beneficio della comunità interessata nel suo complesso;
-- e. mostrare come intende vigilare sul rispetto delle esigenze sancite dal titolo secondo della legge del 28 agosto 1992[^54] sulla protezione dei marchi per tutti i prodotti offerti tramite un nome di dominio la cui denominazione si riferisce a un prodotto, alle sue caratteristiche o a una categoria di prodotti;
+- e. mostrare come intende vigilare sul rispetto delle esigenze sancite dal titolo secondo della legge del 28 agosto 1992[^65] sulla protezione dei marchi per tutti i prodotti offerti tramite un nome di dominio la cui denominazione si riferisce a un prodotto, alle sue caratteristiche o a una categoria di prodotti;
 - f. dimostrare in che misura il proprio progetto apporta un valore aggiunto alla comunità interessata e alla comunità svizzera;
 - g. dimostrare che soddisfa le condizioni previste dall’UFCOM in relazione alle qualità fissate per il nome di dominio o il progetto desiderato;
 - h. proporre un progetto di mandato di nominazione.
@@ -822,6 +853,13 @@ Il candidato a un nome di dominio che deve essere attribuito tramite mandato di 
 
 <sup>8</sup> Per il rimanente, ai mandati di nominazione, e in particolare alla loro revoca, si applicano per analogia le regole concernenti la sorveglianza sui delegati della funzione di gestore del registro di un dominio gestito dalla Confederazione (art. 40–43).
 
+<sup>8bis</sup>
+
+La disdetta di un mandato di nominazione (art. 41) è autorizzata in particolare se:
+
+- a. il titolare non adempie più le condizioni di attribuzione o non rispetta le disposizioni del mandato; o
+- b. il titolare non ha pagato le tasse amministrative dovute.[^66]
+
 <sup>9</sup> Il gestore del registro fornisce i mandati di nominazione ai terzi che ne fanno richiesta; può anche metterli a disposizione nel quadro di una procedura di bando o pubblicarli in altro modo. Le clausole e gli allegati contenenti segreti commerciali non sono comunicati.
 
 ###### Art. 57 Processo di attribuzione
@@ -833,11 +871,12 @@ Il candidato a un nome di dominio che deve essere attribuito tramite mandato di 
 In caso di domanda plurima, il gestore del registro attribuisce il nome di dominio in questione nell’ordine di priorità seguente:
 
 - a. in linea di principio, all’ente pubblico o all’organizzazione di diritto pubblico richiedente, in caso di concorrenza con richiedenti privati e se la denominazione richiesta risponde di per sé all’interesse pubblico;
-- b. all’ente pubblico o all’organizzazione di diritto pubblico richiedente che prevede per il nome di dominio un utilizzo che, in confronto agli altri utilizzi previsti, apporta alla comunità svizzera un valore aggiunto chiaramente superiore; se nessun progetto soddisfa questo requisito e gli enti pubblici o le organizzazioni di diritto pubblico richiedenti non riescono ad accordarsi su una candidatura unica o comune, il gestore del registro rinuncia ad attribuire il nome di dominio;
+- b.[^67] all’ente pubblico o all’organizzazione di diritto pubblico richiedente che prevede per il nome di dominio un utilizzo che, rispetto a quello di altri enti o organizzazioni di questo tipo, apporta alla comunità svizzera un valore aggiunto chiaramente superiore; se nessun progetto soddisfa questo requisito e gli enti o le organizzazioni richiedenti non riescono ad accordarsi su una candidatura unica o comune, il gestore del registro rinuncia ad attribuire il nome di dominio*;*
 - c. in linea di principio, al richiedente che detiene un diritto su un segno distintivo corrispondente al nome di dominio interessato in caso di concorrenza con richiedenti che non beneficiano di un simile diritto;
 - d. al miglior offerente della vendita all’asta, se i richiedenti possiedono diritti su segni distintivi in concorrenza sul nome di dominio, a condizione che la tenuta dell’asta non appaia inappropriata alla luce delle circostanze o dei richiedenti interessati; il ricavato della vendita all’asta è versato alla Cassa federale;
-- e. a chi ha presentato per primo una domanda di registrazione, se tutti i richiedenti rappresentano enti senza scopo di lucro e perseguono effettivamente tali finalità;
-- f. al richiedente che prevede per il nome di dominio un utilizzo che, in confronto agli utilizzi previsti dagli altri richiedenti, apporta alla comunità svizzera un valore aggiunto chiaramente superiore; se nessun progetto soddisfa questo requisito e se i richiedenti non riescono ad accordarsi su una candidatura unica o comune, il gestore del registro subordina l’attribuzione a un’estrazione a sorte o a una vendita all’asta; il ricavato della vendita all’asta è versato alla Cassa federale.
+- d<sup>bis</sup>.[^68] alla persona giuridica, in caso di concorrenza con una persona fisica;
+- e.[^69] al richiedente che ha presentato per primo una domanda di registrazione, se tutti i richiedenti intendono utilizzare il nome di domino per scopi non commerciali;
+- f.[^70] al richiedente che prevede un utilizzo che, rispetto a quello degli altri richiedenti, apporta alla comunità svizzera un valore aggiunto chiaramente superiore; se nessun progetto soddisfa questo requisito e i richiedenti non riescono ad accordarsi su una candidatura unica o comune, il gestore del registro subordina l’attribuzione a un’estrazione a sorte o a una vendita all’asta; il ricavato della vendita all’asta è versato alla Cassa federale.
 
 <sup>3</sup> Fatto salvo l’esame preliminare di cui all’articolo 53 capoverso 2 lettera b, il gestore del registro non verifica la fondatezza dei diritti di utilizzare le indicazioni alfanumeriche dei nomi di dominio. Le controversie relative ai diritti su segni distintivi in relazione ai nomi di dominio sono disciplinate dal diritto civile.
 
@@ -852,7 +891,12 @@ Il gestore del registro può revocare, di propria volontà o su richiesta del ce
 - c. il nome di dominio contiene una denominazione geografica che presenta un interesse particolare per la totalità o una parte della comunità svizzera ed è richiesto da un ente pubblico o da un’altra organizzazione di diritto pubblico; il richiedente versa al precedente titolare un indennizzo che include la totalità delle spese di registrazione e di gestione del nome di dominio revocato;
 - d. ha ragionevolmente motivo di supporre che il titolare abbia richiesto l’attribuzione unicamente nell’intento di nuocere alla reputazione di chi possiede un interesse legittimo per questo nome o per un nome affine oppure alla reputazione di un prodotto o di un servizio affine a questo nome agli occhi del pubblico;
 - e. ha ragionevolmente motivo di supporre che il titolare abbia richiesto l’attribuzione nell’intento di trarre profitto dalla reputazione di chi possiede un interesse legittimo per questo nome o per un nome affine oppure dalla reputazione di un prodotto o di un servizio affine a questo nome agli occhi del pubblico;
-- f. lo esigono le caratteristiche o i valori sui cui si fonda il dominio.
+- f. lo esigono le caratteristiche o i valori sui cui si fonda il dominio;
+- g.[^71]
+  la persona fisica titolare non è di nazionalità svizzera e si reca all’estero; l’attribuzione di un nome di dominio può essere revocata alle seguenti condizioni:
+  - 1. il titolare non si identifica correttamente o non indica un indirizzo postale valido in Svizzera entro 30 giorni, nonostante ciò sia richiesto dal gestore del registro, dall’UFCOM o da un’altra autorità svizzera che interviene nell’ambito dell’esecuzione dei suoi compiti,
+  - 2. il titolare utilizza il nome di dominio per offrire prodotti o servizi oppure per fare della pubblicità per promuoverli,
+  - 3. vi sono motivi fondati di supporre che il titolare utilizzi il nome di dominio a scopo illecito o in modo illecito secondo il diritto svizzero.
 
 # Capitolo 6: Domini gestiti da altri enti pubblici svizzeri
 
@@ -882,9 +926,13 @@ Rispettano i principi seguenti:
 
 <sup>2</sup> È autorizzato a concludere accordi internazionali dal contenuto tecnico o amministrativo che rientrano nel campo d’applicazione della presente ordinanza.
 
-## Sezione 2: ...
+## Sezione 2: Disposizione transitoria relativa alla modifica del 28 giugno 2023[^72]
 
-###### Art. 61 a 64[^55]
+###### Art. 61[^73]
+
+Il gestore del registro fissa la data a partire dalla quale le persone fisiche possono richiedere e vedersi attribuito un nome di dominio «.swiss» conformemente all’articolo 53 capoverso 1<sup>bis</sup>. L’apertura operativa deve avvenire entro il 1° maggio 2024.
+
+###### Art. 62 a 64[^74]
 
 ## Sezione 3: Entrata in vigore
 
@@ -935,45 +983,64 @@ Ai sensi della presente ordinanza s’intende per:
 [^11]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
 [^12]: Introdotto dal n. I dell’O del 15 set. 2017 (RU 2017 5225). Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
 [^13]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
-[^14]: Introdotto dal n. I dell’O del 15 set. 2017 (RU 2017 5225). Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^15]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^14]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^15]: Introdotto dal n. I dell’O del 15 set. 2017 (RU 2017 5225). Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
 [^16]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
-[^17]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
-[^18]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^17]: Introdotto dal n. I dell’O dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^18]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
 [^19]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
-[^20]: Nuovo testo giusta l’all. 2 n. II 89 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^21]: RS 235.1
-[^22]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
-[^23]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^24]: Abrogato dal n. I dell’O del 15 set. 2017, con effetto dal 1° nov. 2017 (RU 2017 5225).
-[^25]: RS 431.03
-[^26]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^27]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^28]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^29]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^30]: Introdotta dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
-[^31]: Introdotta dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
-[^32]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^33]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^34]: RS 510.625
-[^35]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^36]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^37]: RS 221.301
+[^20]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^21]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^22]: Nuovo testo giusta l’all. 2 n. II 89 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^23]: RS 235.1
+[^24]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^25]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^26]: Abrogato dal n. I dell’O del 15 set. 2017, con effetto dal 1° nov. 2017 (RU 2017 5225).
+[^27]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^28]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^29]: RS 431.03
+[^30]: Introdotto dal n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^31]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^32]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^33]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^34]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^35]: Introdotta dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^36]: Introdotta dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^37]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
 [^38]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^39]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^40]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^41]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
-[^42]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^39]: RS 510.625
+[^40]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^41]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^42]: RS 221.301
 [^43]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
 [^44]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^45]: RS 784.101.1
-[^46]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^47]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^45]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^46]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^47]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
 [^48]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
 [^49]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^50]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^51]: Abrogato dal n. I dell’O del 15 set. 2017, con effetto dal 1° nov. 2017 (RU 2017 5225).
-[^52]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^50]: RS 784.101.1
+[^51]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^52]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
 [^53]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
-[^54]: RS 232.11
-[^55]: Abrogati dal n. I dell’O del 15 set. 2017, con effetto dal 1° nov. 2017 (RU 2017 5225).
+[^54]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^55]: Abrogata dal n. I dell’O del 28 giu. 2023, con effetto dal 1° gen. 2024 (RU 2023 365).
+[^56]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^57]: Introdotto dal n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^58]: Introdotto dal n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^59]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^60]: Abrogato dal n. I dell’O del 15 set. 2017, con effetto dal 1° nov. 2017 (RU 2017 5225).
+[^61]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5225).
+[^62]: Introdotta dal n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^63]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^64]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6251).
+[^65]: RS 232.11
+[^66]: Introdotto dal n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^67]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^68]: Introdotta dal n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^69]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^70]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^71]: Introdotta dal n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^72]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^73]: Nuovo testo giusta il n. I dell’O del 28 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 365).
+[^74]: Abrogati dal n. I dell’O del 15 set. 2017, con effetto dal 1° nov. 2017 (RU 2017 5225).
