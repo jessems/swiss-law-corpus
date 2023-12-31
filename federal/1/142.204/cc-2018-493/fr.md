@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordonnance du 15 août 2018 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20231015/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20231015-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’entrée et l’octroi de visas
 
 (OEV)
 
-du 15 août 2018 (État le 15 octobre 2023)
+du 15 août 2018 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -173,7 +173,7 @@ Sont libérées de l’obligation de visa de court séjour, en dérogation à l�
 - g.[^43] les titulaires d’un titre de voyage pour apatrides valable délivré par un État membre de l’UE ou de l’AELE ou par le Royaume-Uni, pour autant qu’ils séjournent dans cet État, conformément à la Convention du 28 septembre 1954 relative au statut des apatrides[^44];
 - h.[^45] les membres de forces armées qui voyagent dans le cadre de l’Organisation du Traité de l’Atlantique Nord (OTAN) ou du Partenariat pour la paix et qui sont titulaires de documents d’identité et d’ordres d’engagement prévus par le Statut des forces de l’OTAN du 19 juin 1951[^46].
 
-<sup>3</sup> Les ressortissants des États et des autres entités territoriales énumérés à l’annexe II du règlement (UE) 2018/1806 ne sont pas soumis à l’obligation de visa de court séjour. Les actes d’exécution et actes délégués de la Commission visant à suspendre temporairement l’obligation de visas de court séjour fondés sur le règlement (UE) 2010/1806 sont réservés. Ils sont mentionnés à l’annexe 5.[^47]
+<sup>3</sup> Les ressortissants des États et des autres entités territoriales énumérés à l’annexe II du règlement (UE) 2018/1806 ne sont pas soumis à l’obligation de visa de court séjour. Les actes d’exécution et actes délégués de la Commission visant à suspendre temporairement l’exemption de l’obligation de visa de court séjour fondés sur le règlement (UE) 2018/1806 sont réservés. Ils sont mentionnés à l’annexe 5.[^47]
 
 <sup>4</sup>
 
@@ -903,13 +903,15 @@ Annexe 2
 
 (art. 8, al. 4, let. a)
 
-# États et collectivités territoriales dont les ressortissants sont soumis à l’obligation de visa pour un court séjour dès le premier jour où ils exercent une activité lucrative
+# États dont les ressortissants sont soumis à l’obligation de visa dès le premier jour où ils exercent une activité lucrative
 
 Albanie
 
 Bosnie et Herzégovine
 
 Géorgie
+
+Kosovo
 
 Macédoine du Nord
 
@@ -1008,8 +1010,8 @@ Règlement délégué (UE) 2023/222 de la Commission du 1<sup>er</sup> décembre
 [^33]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 549).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er mai 2022 (RO 2021 733).
 [^35]: RS 0.748.0
-[^36]: Règlement (UE) 2018/1806 du Parlement européen et du Conseil du 14 novembre 2018 fixant la liste des pays tiers dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures des États membres et la liste de ceux dont les ressortissants sont exemptés de cette obligation, JO L 303 du 28.11.2018, p. 39; modifié en dernier lieu par le règlement (UE) 2019/592, JO L 1031 du 12.4.2019, p 1.
-[^37]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6415).
+[^36]: Règlement (UE) 2018/1806 du Parlement européen et du Conseil du 14 novembre 2018 fixant la liste des pays tiers dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures des États membres et la liste de ceux dont les ressortissants sont exemptés de cette obligation, JO L 303 du 28.11.2018, p. 39; modifié en dernier lieu par le règlement (UE) 2023/850, JO L 110 du 25.4.2023, p 1.
+[^37]: Nouvelle teneur selon le ch. I de l’O du 17 mai 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 262).
 [^38]: Cf. note de bas de page relative à l’art. 3, al. 1.
 [^39]: Décision du Conseil du 30 novembre 1994 relative à une action commune adoptée par le Conseil sur la base de l’article K.3 paragraphe 2 point b) du traité sur l’Union européenne en ce qui concerne les facilités de déplacement des écoliers ressortissants de pays tiers résidant dans un État membre (94/795/JAI), version du JO L 327 du 19.12.1994, p. 1.
 [^40]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6415).
@@ -1019,7 +1021,7 @@ Règlement délégué (UE) 2023/222 de la Commission du 1<sup>er</sup> décembre
 [^44]: RS 0.142.40
 [^45]: Introduite par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er mai 2022 (RO 2021 733).
 [^46]: RS 0.510.1, annexe
-[^47]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2022, en vigueur depuis le 10 juin 2022 à 18 h 00 (RO 2022 344).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 17 mai 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 262).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 16 janv. 2019, en vigueur depuis le 15 fév. 2019 (RO 2019 431).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er mai 2022 (RO 2021 733).
 [^50]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 602).
