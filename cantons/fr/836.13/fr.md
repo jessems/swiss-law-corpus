@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.13"
 title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.13/versions/6972/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.13/versions/7810/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant le taux des cotisations dues à la Caisse cantonale de compensation pour allocations familiales
 
-du 05.12.2016 (version entrée en vigueur le 01.01.2022)
+du 05.12.2016 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Le taux des cotisations dues par les personnes physiques ou morales affiliées à la Caisse cantonale de compensation pour allocations familiales est fixé à 0,65 % des salaires pour l'agriculture et à 2,65 % des salaires pour toutes les autres branches économiques.
+<sup>1</sup> Le taux des cotisations dues par les personnes physiques ou morales affiliées à la Caisse cantonale de compensation pour allocations familiales est fixé à 0,51 % des salaires pour l'agriculture et à 2,48 % des salaires pour toutes les autres branches économiques.
 
 ###### Art. 2
 
@@ -48,6 +48,7 @@ Arrête:
 | 24.09.2019 | Art. 1 al. 1 | modifié | 01.01.2020 | 2019_079 |
 | 12.10.2020 | Art. 1 al. 1 | modifié | 01.01.2021 | 2020_132 |
 | 09.11.2021 | Art. 1 al. 1 | modifié | 01.01.2022 | 2021_145 |
+| 22.08.2023 | Art. 1 al. 1 | modifié | 01.01.2024 | 2023_067 |
 
 # Tableau des modifications – Par article
 
@@ -58,3 +59,4 @@ Arrête:
 | Art. 1 al. 1 | modifié | 24.09.2019 | 01.01.2020 | 2019_079 |
 | Art. 1 al. 1 | modifié | 12.10.2020 | 01.01.2021 | 2020_132 |
 | Art. 1 al. 1 | modifié | 09.11.2021 | 01.01.2022 | 2021_145 |
+| Art. 1 al. 1 | modifié | 22.08.2023 | 01.01.2024 | 2023_067 |
