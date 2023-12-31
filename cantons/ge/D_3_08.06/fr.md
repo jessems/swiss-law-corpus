@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "D 3 08.06"
 title: "Règlement fixant le montant maximal de la déduction pour les frais de déplacement"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213050/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32058"
 format: "pdf"
 ---
 
-rsGE D 3 08.06: Règlement fixant le montant maximal de la déduction pour les frais ...
+rsGE D 3 08.06: Règlement fixant le montant maximal de la déduction pour les frais de déplacement ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2024
 
 Règlement fixant le montant
 maximal de la déduction pour les
@@ -48,17 +48,17 @@ au 1er janvier 2017, le montant maximal de la déduction pour les frais de dépl
 1, lettre a, de la loi s'élève à 500 francs.
 Art. 3
 
-Adaptation 2022(1)
+Adaptation 2024(2)
 Indice de renchérissement
-1 L'indice de renchérissement est, pour la période fiscale 2022 (année t), de 104,1. (1)
+1 L'indice de renchérissement est, pour la période fiscale 2024 (année t), de 108,7. (2)
 Coefficient d'indexation
 2 Le coefficient d'indexation équivaut au quotient de l'indice pour l'année t par l'indice pour l'année de référence.
 L'indice pour l'année de référence est celui pour l'année 2017 de 102,7.
 Arrondi
 3 Le montant adapté est arrondi au franc le plus proche.
 Montant maximal
-4 Dès la période fiscale 2022, le montant maximal de la déduction pour les frais de déplacement prévu à l'article
-29, alinéa 1, lettre a, de la loi s'élève à 507 francs.(1)
+4 Pour la période fiscale 2024, le montant maximal de la déduction pour les frais de déplacement prévu à l'article
+29, alinéa 1, lettre a, de la loi s'élève à 529 francs.(2)
 
 Chapitre II
 
@@ -88,12 +88,15 @@ vigueur
 
 Source SILGENEVE PUBLIC, 1
 
-rsGE D 3 08.06: Règlement fixant le montant maximal de la déduction pour les frais ...
+rsGE D 3 08.06: Règlement fixant le montant maximal de la déduction pour les frais de déplacement ...
 Modifications :
 1. n.t. : 3 (note), 3/1, 3/4
+2. n.t. : 3 (note), 3/1, 3/4
 
 13.10.2021
+18.10.2023
 
 01.01.2022
+01.01.2024
 
 Source SILGENEVE PUBLIC, 2
