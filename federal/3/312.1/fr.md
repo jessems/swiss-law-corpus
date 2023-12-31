@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/226"
 title: "Loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (Procédure pénale applicable aux mineurs, PPMin)"
 short: "PPMin"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/226/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-226-20150101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/226/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-226-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur la procédure pénale applicable aux mineurs
 
 (Procédure pénale applicable aux mineurs, PPMin)
 
-du 20 mars 2009 (Etat le 1<sup>er</sup> janvier 2015)
+du 20 mars 2009 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -128,16 +128,16 @@ Les autorités judiciaires suivantes ont des attributions judiciaires dans le ca
 
 ###### Art. 10 For
 
-<sup>1</sup> La poursuite des infractions ressortit à l’autorité du lieu où le prévenu mineur a sa résidence habituelle lors de l’ouverture de la procédure.
+<sup>1</sup> La poursuite des infractions ressortit à l’autorité du lieu où le prévenu mineur a sa résidence habituelle lors de l’ouverture de la procédure. La procédure relative aux amendes d’ordre ressortit à l’autorité du lieu où l’infraction a été commise.[^9]
 
 <sup>2</sup>
 
 Si le prévenu mineur n’a pas de résidence habituelle en Suisse, est compétente:
 
-- a. lorsque l’infraction a été commise en Suisse, l’autorité du lieu de commission de l’acte;
+- a.[^10] lorsque l’infraction a été commise en Suisse, l’autorité du lieu où elle a été commise;
 - b. lorsque l’infraction a été commise à l’étranger, l’autorité du lieu d’origine du prévenu mineur ou, s’il est étranger, l’autorité du lieu où il a été appréhendé pour la première fois en raison de l’infraction.
 
-<sup>3</sup> Les contraventions sont poursuivies au lieu où elles ont été commises. Si des indices laissent supposer qu’il convient d’ordonner ou de modifier des mesures de protection, l’action pénale est déléguée à l’autorité du lieu où le prévenu mineur a sa résidence habituelle.
+<sup>3</sup> L’autorité du lieu où l’infraction a été commise effectue les actes d’instruction urgents.[^11]
 
 <sup>4</sup>
 
@@ -145,7 +145,7 @@ L’autorité suisse compétente peut se charger de la poursuite pénale sur req
 
 - a. le prévenu mineur a sa résidence habituelle en Suisse ou il est de nationalité suisse;
 - b. il a commis à l’étranger une infraction réprimée également par le droit suisse;
-- c. les conditions d’une poursuite en vertu des art. 4 à 7 du code pénal (CP)[^9] ne sont pas remplies.
+- c. les conditions d’une poursuite en vertu des art. 4 à 7 du code pénal (CP)[^12] ne sont pas remplies.
 
 <sup>5</sup> L’autorité compétente applique exclusivement le droit suisse si le prévenu mineur est poursuivi en vertu de l’al. 4 ou des art. 4 à 7 CP.
 
@@ -198,7 +198,7 @@ Dans l’intérêt du prévenu mineur, le droit de consulter des informations su
 L’autorité d’instruction et le tribunal des mineurs peuvent tenter:
 
 - a. d’aboutir à une conciliation entre le lésé et le prévenu mineur lorsque la procédure porte sur une infraction poursuivie sur plainte;
-- b. d’obtenir une réparation lorsqu’une exemption de peine au titre de l’art. 21, al. 1, let. c, DPMin[^10] entre en ligne de compte.
+- b. d’obtenir une réparation lorsqu’une exemption de peine au titre de l’art. 21, al. 1, let. c, DPMin[^13] entre en ligne de compte.
 
 ###### Art. 17 Médiation
 
@@ -207,7 +207,7 @@ L’autorité d’instruction et le tribunal des mineurs peuvent tenter:
 L’autorité d’instruction et les tribunaux peuvent en tout temps suspendre la procédure et charger une organisation ou une personne compétente dans le domaine de la médiation d’engager une procédure de médiation dans les cas suivants:
 
 - a. il n’y a pas lieu de prendre de mesures de protection ou l’autorité civile a déjà ordonné les mesures appropriées;
-- b. les conditions fixées à l’art. 21, al. 1, DPMin[^11] ne sont pas remplies.
+- b. les conditions fixées à l’art. 21, al. 1, DPMin[^14] ne sont pas remplies.
 
 <sup>2</sup> Si la médiation aboutit à un accord, la procédure est classée.
 
@@ -250,7 +250,7 @@ Lorsque l’instruction est menée par un juge des mineurs, le droit cantonal pr
 
 ###### Art. 22 Premier procureur des mineurs ou procureur général des mineurs
 
-Si le droit cantonal prévoit un premier procureur des mineurs ou un procureur général des mineurs, les art. 322, al. 1, 354, al. 1, let. c, et 381, al. 2, CPP[^12] sont applicables par analogie.
+Si le droit cantonal prévoit un premier procureur des mineurs ou un procureur général des mineurs, les art. 322, al. 1, 354, al. 1, let. c, et 381, al. 2, CPP[^15] sont applicables par analogie.
 
 ## Section 2 Défense
 
@@ -278,7 +278,7 @@ L’autorité compétente désigne un défenseur d’office lorsque le prévenu 
 - b. le défenseur s’est vu retirer son mandat ou l’a abandonné et le prévenu mineur ou ses représentants légaux n’ont pas désigné un nouveau défenseur dans le délai imparti;
 - c. le prévenu mineur et ses représentants légaux ne disposent pas des ressources financières nécessaires.
 
-<sup>2</sup> L’indemnisation du défenseur d’office est régie par l’art. 135 CPP[^13]. Les parents peuvent être soumis à l’obligation de rembourser prévue à l’art 135, al. 4, CPP au titre de leur obligation d’entretien.
+<sup>2</sup> L’indemnisation du défenseur d’office est régie par l’art. 135 CPP[^16]. Les parents peuvent être soumis à l’obligation de rembourser prévue à l’art 135, al. 4, CPP au titre de leur obligation d’entretien.
 
 # Chapitre 5 Mesures de contraintes, mesures de protection et observation
 
@@ -288,9 +288,9 @@ L’autorité compétente désigne un défenseur d’office lorsque le prévenu 
 
 L’autorité d’instruction est compétente pour ordonner:
 
-- a. les mesures de contraintes qui peuvent être ordonnées par le ministère public aux termes du CPP[^14];
+- a. les mesures de contraintes qui peuvent être ordonnées par le ministère public aux termes du CPP[^17];
 - b. la détention provisoire;
-- c.[^15] à titre provisionnel, les mesures de protection prévues aux art. 12 à 15 et 16*a* DPMin[^16];
+- c.[^18] à titre provisionnel, les mesures de protection prévues aux art. 12 à 15 et 16*a* DPMin[^19];
 - d. l’observation au sens de l’art. 9 DPMin.
 
 <sup>2</sup> Le tribunal des mesures de contrainte est compétent pour ordonner ou autoriser les autres mesures de contrainte.
@@ -301,7 +301,7 @@ L’autorité d’instruction est compétente pour ordonner:
 
 <sup>1</sup> La détention provisoire et la détention pour des motifs de sûreté ne sont prononcées qu’à titre exceptionnel et seulement si aucune mesure de substitution n’est envisageable.
 
-<sup>2</sup> Si elle estime que la détention provisoire doit être prolongée au-delà de sept jours, l’autorité d’instruction adresse une demande au tribunal des mesures de contrainte avant l’expiration de ce délai. Celui-ci statue sans retard, au plus tard dans les 48 heures à compter de la réception de la demande. La procédure est régie par les art. 225 et 226 CPP[^17].
+<sup>2</sup> Si elle estime que la détention provisoire doit être prolongée au-delà de sept jours, l’autorité d’instruction adresse une demande au tribunal des mesures de contrainte avant l’expiration de ce délai. Celui-ci statue sans retard, au plus tard dans les 48 heures à compter de la réception de la demande. La procédure est régie par les art. 225 et 226 CPP[^20].
 
 <sup>3</sup> Le tribunal des mesures de contrainte peut prolonger la détention provisoire plusieurs fois, mais pour un mois au plus à chaque fois. La procédure est régie par l’art. 227 CPP.
 
@@ -321,7 +321,7 @@ L’autorité d’instruction est compétente pour ordonner:
 
 <sup>1</sup> Les mesures de protection à titre provisionnel et l’observation sont ordonnées par écrit et motivées.
 
-<sup>2</sup> L’observation institutionnelle est imputée sur la peine de manière appropriée. L’art. 16 DPMin[^18] est applicable par analogie.
+<sup>2</sup> L’observation institutionnelle est imputée sur la peine de manière appropriée. L’art. 16 DPMin[^21] est applicable par analogie.
 
 # Chapitre 6 Procédure
 
@@ -331,7 +331,7 @@ L’autorité d’instruction est compétente pour ordonner:
 
 <sup>1</sup> L’autorité d’instruction dirige la poursuite pénale et effectue tous les actes de procédure nécessaires à l’établissement de la vérité.
 
-<sup>2</sup> Lors de l’instruction, elle exerce les compétences et effectue les tâches que le CPP[^19] attribue au ministère public à ce stade de la procédure.
+<sup>2</sup> Lors de l’instruction, elle exerce les compétences et effectue les tâches que le CPP[^22] attribue au ministère public à ce stade de la procédure.
 
 ###### Art. 31 Collaboration
 
@@ -362,11 +362,13 @@ L’ordonnance pénale est notifiée:
 Peuvent faire opposition par écrit à l’ordonnance pénale, dans les dix jours:
 
 - a. le prévenu mineur capable de discernement et ses représentants légaux;
-- b. la partie plaignante, en ce qui concerne les aspects civils et les frais et indemnités;
+- b.[^23] la partie plaignante;
 - c. les autres participants à la procédure, s’ils sont touchés dans leurs intérêts;
 - d. le ministère public des mineurs, si le droit cantonal le prévoit.
 
-<sup>6</sup> Au surplus, la procédure est régie par les art. 352 à 356 CPP[^20].
+<sup>5bis</sup> La partie plaignante ne peut pas attaquer la sanction prononcée dans l’ordonnance pénale.[^24]
+
+<sup>6</sup> Au surplus, la procédure est régie par les art. 352 à 356 CPP[^25].
 
 ## Section 3 Mise en accusation
 
@@ -469,11 +471,11 @@ Ont qualité pour recourir:
 
 <sup>2</sup> L’autorité qui a soutenu l’accusation devant le tribunal des mineurs a qualité pour faire appel.
 
-<sup>3</sup> Au surplus, l’art. 382, CPP[^21] est applicable.
+<sup>3</sup> Au surplus, l’art. 382, CPP[^26] est applicable.
 
 ###### Art. 39 Recours
 
-<sup>1</sup> La recevabilité et les motifs du recours sont régis par l’art. 393 CPP[^22].
+<sup>1</sup> La recevabilité et les motifs du recours sont régis par l’art. 393 CPP[^27].
 
 <sup>2</sup>
 
@@ -485,7 +487,7 @@ De plus, le recours est recevable contre:
 - d. la détention provisoire et la détention pour des motifs de sûreté;
 - e. les autres prononcés rendus par la direction de la procédure, lorsqu’il en résulte un préjudice irréparable.
 
-<sup>3</sup> La compétence de statuer sur les recours appartient à l'autorité de recours; en cas de recours contre la détention provisoire ou la détention pour des motifs de sûreté, elle appartient au tribunal des mesures de contrainte.
+<sup>3</sup> La compétence de statuer sur les recours appartient à l’autorité de recours; en cas de recours contre la détention provisoire ou la détention pour des motifs de sûreté, elle appartient au tribunal des mesures de contrainte.
 
 ###### Art. 40 Appel
 
@@ -525,7 +527,7 @@ Peuvent faire l’objet d’un recours:
 
 <sup>1</sup> Les frais de procédure sont supportés en premier lieu par le canton dans lequel le jugement a été rendu.
 
-<sup>2</sup> Au surplus, les art. 422 à 428 CPP[^23] sont applicables par analogie.
+<sup>2</sup> Au surplus, les art. 422 à 428 CPP[^28] sont applicables par analogie.
 
 <sup>3</sup> Si les conditions sont réunies pour que les frais soient mis à la charge du prévenu mineur (art. 426 CPP), ses parents peuvent être déclarés solidairement responsables.
 
@@ -575,7 +577,7 @@ Le canton dans lequel le jugement a été rendu supporte:
 
 <sup>1</sup> Les procédures pendantes et les mesures d’exécution en cours à l’entrée en vigueur de la présente loi se poursuivent devant les autorités compétentes selon le nouveau droit à moins que les dispositions qui suivent en disposent autrement.
 
-<sup>2</sup> Les conflits de compétences entre autorités d’un même canton sont tranchés par l'autorité cantonale de recours des mineurs; ceux qui opposent des autorités de cantons différents sont tranchés par le Tribunal pénal fédéral. Ce prononcé n’est pas attaquable séparément par la voie du recours.
+<sup>2</sup> Les conflits de compétences entre autorités d’un même canton sont tranchés par l’autorité cantonale de recours des mineurs; ceux qui opposent des autorités de cantons différents sont tranchés par le Tribunal pénal fédéral. Ce prononcé n’est pas attaquable séparément par la voie du recours.
 
 ###### Art. 49 Procédure de première instance
 
@@ -595,7 +597,7 @@ Le canton dans lequel le jugement a été rendu supporte:
 
 <sup>2</sup> Si l’ancien droit ne prévoit pas de voie de recours, le prononcé peut faire l’objet d’un recours selon le nouveau droit.
 
-<sup>3</sup> Au surplus, l’art. 453, al. 2, CPP[^24] est applicable.
+<sup>3</sup> Au surplus, l’art. 453, al. 2, CPP[^29] est applicable.
 
 ###### Art. 52 Principes de procédure du nouveau droit réservés
 
@@ -622,7 +624,7 @@ Lorsque l’ancien droit s’applique après l’entrée en vigueur de la prése
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1<sup>er</sup> janvier 2011[^25]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^30]
 
 Annexe
 
@@ -632,7 +634,7 @@ Annexe
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^26]
+…[^31]
 
 [^1]: RS 101
 [^2]: FF 2006 1057
@@ -642,21 +644,26 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 [^6]: RS 311.1
 [^7]: RS 312.0
 [^8]: RS 312.0
-[^9]: RS 311.0
-[^10]: RS 311.1
-[^11]: RS 311.1
-[^12]: RS 312.0
-[^13]: RS 312.0
-[^14]: RS 312.0
-[^15]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
-[^16]: RS 311.1
+[^9]: Phrase introduite par l’annexe 1 ch. 6 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^10]: Nouvelle teneur selon l’annexe 1 ch. 6 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^11]: Nouvelle teneur selon l’annexe 1 ch. 6 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^12]: RS 311.0
+[^13]: RS 311.1
+[^14]: RS 311.1
+[^15]: RS 312.0
+[^16]: RS 312.0
 [^17]: RS 312.0
-[^18]: RS 311.1
-[^19]: RS 312.0
+[^18]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^19]: RS 311.1
 [^20]: RS 312.0
-[^21]: RS 312.0
+[^21]: RS 311.1
 [^22]: RS 312.0
-[^23]: RS 312.0
-[^24]: RS 312.0
-[^25]: ACF du 31 mars 2010
-[^26]: Les mod. peuvent être consultées au RO 2010 1573
+[^23]: Nouvelle teneur selon l’annexe 1 ch. 6 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^24]: Introduit par l’annexe 1 ch. 6 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^25]: RS 312.0
+[^26]: RS 312.0
+[^27]: RS 312.0
+[^28]: RS 312.0
+[^29]: RS 312.0
+[^30]: ACF du 31 mars 2010
+[^31]: Les mod. peuvent être consultées au RO 2010 1573
