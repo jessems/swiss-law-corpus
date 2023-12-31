@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/815"
 title: "Verordnung vom 7. November 2012 über den ausserprozessualen Zeugenschutz (ZeugSV)"
 short: "ZeugSV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-815-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2012-815-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den ausserprozessualen Zeugenschutz
 
 (ZeugSV)
 
-vom 7. November 2012 (Stand am 1. September 2023)
+vom 7. November 2012 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -69,11 +69,11 @@ Der Schriftverkehr mit der Zeugenschutzstelle erfolgt:
 - c. via zuständiges kantonales Polizeikorps;
 - d. elektronisch oder per Fax jeweils verschlüsselt oder auf geschütztem Übertragungsweg.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen der Informationsschutzverordnung vom 4. Juli 2007[^4].
+<sup>2</sup> Im Übrigen gelten die Bestimmungen der Informationssicherheitsverordnung vom 8. November 2023[^4].[^5]
 
 # 3. Abschnitt: Beendigung des Zeugenschutzprogramms
 
-###### Art. 5 Beendigung auf Begehren der zu schützenden Person[^5]
+###### Art. 5 Beendigung auf Begehren der zu schützenden Person[^6]
 
 <sup>1</sup> Will die zu schützende Person das Zeugenschutzprogramm beenden, so muss sie ein schriftliches und eigenhändig unterzeichnetes Begehren bei der Zeugenschutzstelle einreichen.
 
@@ -81,15 +81,15 @@ Der Schriftverkehr mit der Zeugenschutzstelle erfolgt:
 
 <sup>3</sup> Die zu schützende Person erhält eine Bedenkzeit von 30 Tagen. Sind die zu schützende Person und die Zeugenschutzstelle mit der Beendigung des Zeugenschutzprogramms einverstanden, so kann die Bedenkzeit frühestens nach 10 Tagen beendet werden.
 
-<sup>4</sup> Nach Ablauf der Bedenkfrist beendet die Direktorin oder der Direktor des Bundesamtes für Polizei das Zeugenschutzprogramm.[^6]
+<sup>4</sup> Nach Ablauf der Bedenkfrist beendet die Direktorin oder der Direktor des Bundesamtes für Polizei das Zeugenschutzprogramm.[^7]
 
-###### Art. 5a[^7] Beendigung auf Antrag der Zeugenschutzstelle
+###### Art. 5a[^8] Beendigung auf Antrag der Zeugenschutzstelle
 
 <sup>1</sup> Ist die betroffene Person nicht mehr gefährdet oder verletzt sie die vereinbarten Pflichten, so kann die Direktorin oder der Direktor des Bundesamtes für Polizei auf Antrag der Zeugenschutzstelle das Zeugenschutzprogramm beenden.
 
 <sup>2</sup> Bis zum rechtskräftigen Abschluss eines Strafverfahrens ist vor der Beendigung des Zeugenschutzprogramms Rücksprache mit der zuständigen Verfahrensleitung zu nehmen und, sofern sich dieses im Haupt- oder im Rechtsmittelverfahren befindet, zusätzlich mit der Staatsanwaltschaft.
 
-###### Art. 5b[^8] Mitteilung der Beendigung
+###### Art. 5b[^9] Mitteilung der Beendigung
 
 Die Zeugenschutzstelle eröffnet der betroffenen Person die Beendigung des Zeugenschutzprogramms mittels Verfügung. Die Eröffnung hat im Beisein der betroffenen Person zu erfolgen. Ist dies nicht möglich, so versucht die Zeugenschutzstelle auf anderem Weg sicherzustellen, dass die betroffene Person von der Beendigung erfährt.
 
@@ -129,7 +129,7 @@ Zugriff auf ZEUSS haben ausschliesslich:
 Zur Erfüllung der Aufgaben nach Artikel 26 ZeugSG werden in ZEUSS folgende Daten bearbeitet:
 
 - a. die vollständigen Personalien und die weiteren erforderlichen Daten der zu schützenden Person sowie der ihr nahestehenden Personen, die im Rahmen des Prüfverfahrens nach Artikel 7 ZeugSG erhoben werden müssen;
-- b. die vollständigen Personalien von Personen mit Zeugnisverweigerungsrecht gemäss Artikel 168 Absätze 1 und 3 StPO[^9];
+- b. die vollständigen Personalien von Personen mit Zeugnisverweigerungsrecht gemäss Artikel 168 Absätze 1 und 3 StPO[^10];
 - c. die vollständigen Personalien der gefährdenden Person und von deren nahem Umfeld sowie Angaben zu diese Personen betreffenden abgeschlossenen und laufenden Strafverfahren und polizeilichen Vorgängen;
 - d. die erforderlichen Angaben zu Schuldnerinnen, Schuldnern, Gläubigerinnen und Gläubigern der zu schützenden Person, insbesondere die vollständigen Personalien von natürlichen und die Namen von juristischen Personen;
 - e. die erforderlichen Angaben zu juristischen oder natürlichen Personen, mit denen die zu schützende Person in geschäftlichem oder engem sozialen Kontakt steht, insbesondere die vollständigen Personalien von natürlichen und die Namen von juristischen Personen sowie die dem Kontakt zu Grunde liegenden Sachverhalte und Verbindungen;
@@ -183,7 +183,7 @@ Die Zeugenschutzstelle informiert die Empfängerinnen und Empfänger bei jeder B
 - a. über die Art, die Bewertung und die Aktualität der Daten aus ZEUSS;
 - b. über die Beschränkung der Verwendung der Daten und darüber, dass die Zeugenschutzstelle sich vorbehält, Auskunft über die vorgenommene Verwendung zu verlangen.
 
-<sup>4</sup> Für die Bearbeitung der Daten durch die empfangende Stelle oder Person gelten die Bestimmungen der Informationsschutzverordnung vom 4. Juli 2007[^10].
+<sup>4</sup> Für die Bearbeitung der Daten durch die empfangende Stelle oder Person gelten die Bestimmungen der Informationssicherheitsverordnung vom 8. November 2023[^11].[^12]
 
 <sup>5</sup> Die Bekanntgabe von Daten, die empfangende Stelle oder Person und der Gegenstand und Grund des Auskunftsersuchens sind in ZEUSS zu registrieren.
 
@@ -191,7 +191,7 @@ Die Zeugenschutzstelle informiert die Empfängerinnen und Empfänger bei jeder B
 
 <sup>1</sup> Jede Bearbeitung von Daten in ZEUSS wird protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^11]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^13]
 
 <sup>3</sup> Sie sind ausschliesslich den für die Einhaltung der datenschutzrechtlichen Vorgaben zuständigen Organen zugänglich.
 
@@ -209,9 +209,9 @@ Die Zeugenschutzstelle informiert die Empfängerinnen und Empfänger bei jeder B
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a.[^12] die Datenschutzverordnung vom 31. August 2022[^13];
-- b.[^14] die Cyberrisikenverordnung vom 27. Mai 2020[^15];
-- c.[^16] …
+- a.[^14] die Datenschutzverordnung vom 31. August 2022[^15];
+- b.[^16] die Informationssicherheitsverordnung vom 8. November 2023[^17];
+- c.[^18] …
 
 <sup>2</sup> Die Zeugenschutzstelle trifft die weiteren erforderlichen organisatorischen und technischen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
@@ -233,9 +233,9 @@ Für die Gewährleistung der Datensicherheit gelten:
 
 <sup>3</sup> Sie informiert die antragstellende Behörde nach Absprache über die zu erwartenden fallabhängigen Kosten.
 
-###### Art. 18[^17]
+###### Art. 18[^19]
 
-###### Art. 19[^18] Kosten für den Betrieb der Zeugenschutzstelle
+###### Art. 19[^20] Kosten für den Betrieb der Zeugenschutzstelle
 
 <sup>1</sup> Das Eidgenössische Justiz- und Polizeidepartement vereinbart mit den Kantonen die Aufteilung der Betriebskosten der Zeugenschutzstelle.
 
@@ -252,7 +252,7 @@ Unter die Betriebskosten der Zeugenschutzstelle fallen:
 - e. die übrigen Betriebskosten;
 - f. die Abschreibungen auf Neu- und Ersatzbeschaffungen.
 
-###### Art. 20[^19] Umfangreiche Beratungs- und Unterstützungsleistungen
+###### Art. 20[^21] Umfangreiche Beratungs- und Unterstützungsleistungen
 
 <sup>1</sup> Als umfangreiche Beratungs- und Unterstützungsleistungen nach Artikel 35 Absatz 1 ZeugSG gelten Leistungen nach Artikel 23 Absatz 1 Buchstabe e ZeugSG, deren Umfang, Dauer, Art oder Komplexität weit über das übliche Mass der im Rahmen der allgemeinen polizeilichen Amtshilfe für kantonale Behörden erbrachten Leistungen hinausgeht.
 
@@ -263,17 +263,17 @@ Darunter können insbesondere folgende Leistungen fallen:
 - a. Einsätze von Mitarbeiterinnen und Mitarbeitern der Zeugenschutzstelle für Beratung und Unterstützung der ersuchenden Behörde;
 - b. Leistungen Dritter wie Fahrzeugmiete oder Unterbringung.
 
-###### Art. 21[^20] Vergütung der umfangreichen Beratungs- und Unterstützungsleistungen
+###### Art. 21[^22] Vergütung der umfangreichen Beratungs- und Unterstützungsleistungen
 
 <sup>1</sup> Aufwendungen der Zeugenschutzstelle nach Artikel 20 Absatz 2 Buchstabe a werden zu einem Ansatz von 150 Franken pro Person und Stunde vergütet; pro Person und Tag beträgt die Vergütung jedoch höchstens 1000 Franken.
 
 <sup>2</sup> Für Leistungen Dritter ist der von diesen in Rechnung gestellte Betrag zu vergüten.
 
-###### Art. 22[^21] Umfangreiche Beratungs- und Unterstützungsleistungen im Vorfeld von Zeugenschutzprogrammen
+###### Art. 22[^23] Umfangreiche Beratungs- und Unterstützungsleistungen im Vorfeld von Zeugenschutzprogrammen
 
 Wird eine zu schützende Person in ein Zeugenschutzprogramm aufgenommen, so werden die im Vorfeld durch die Zeugenschutzstelle geleisteten umfangreichen Beratungs- und Unterstützungsleistungen nicht in Rechnung gestellt. Vorbehalten sind Leistungen Dritter nach Artikel 20 Absatz 2 Buchstabe b.
 
-###### Art. 23[^22] Anrechnung der vergüteten Leistungen
+###### Art. 23[^24] Anrechnung der vergüteten Leistungen
 
 Die von den Kantonen vergüteten Beratungs- und Unterstützungsleistungen werden von den geschuldeten Betriebskosten des entsprechenden Kantons in Abzug gebracht.
 
@@ -284,7 +284,7 @@ Die von den Kantonen vergüteten Beratungs- und Unterstützungsleistungen werden
 Das Bundesamt für Polizei stellt die Rechnung:
 
 - a. für die im Zeugenschutzprogramm anfallenden Kosten (Art. 34 Abs. 1 ZeugSG): direkt der antragstellenden Behörde;
-- b.[^23] für die geschuldeten Betriebskosten (Art. 34 Abs. 3 ZeugSG): direkt den zuständigen kantonalen Behörden;
+- b.[^25] für die geschuldeten Betriebskosten (Art. 34 Abs. 3 ZeugSG): direkt den zuständigen kantonalen Behörden;
 - c. für die erbrachten umfangreichen Beratungs- und Unterstützungsleistungen (Art. 35 Abs. 1 ZeugSG): direkt der ersuchenden Behörde.
 
 <sup>2</sup>
@@ -292,7 +292,7 @@ Das Bundesamt für Polizei stellt die Rechnung:
 Die Zeugenschutzstelle erstellt als Beilagen zur Rechnung:
 
 - a. eine Zusammenstellung der angefallenen Fallkosten;
-- b.[^24] eine Abrechnung der geschuldeten Betriebskosten;
+- b.[^26] eine Abrechnung der geschuldeten Betriebskosten;
 - c. ein Verzeichnis der Leistungen nach Artikel 20 Absatz 2 unter Angabe der Einsatzdauer sowie der Anzahl der beigezogenen Personen.
 
 <sup>3</sup> Die Rechnungsstellung an die betreffenden Behörden erfolgt in demjenigen Kalenderjahr, in welchem die Kosten angefallen sind oder die Leistungen erbracht wurden.
@@ -315,30 +315,32 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^25]
+…[^27]
 
 [^1]: SR 312.2
 [^2]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^3]: SR 312.0
-[^4]: SR 510.411
-[^5]: Eingefügt durch Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^6]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^7]: Eingefügt durch Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^4]: SR 128.1
+[^5]: Fassung gemäss Anhang 2 Ziff. II 13 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^6]: Eingefügt durch Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^7]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^8]: Eingefügt durch Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^9]: SR 312.0
-[^10]: SR 510.411
-[^11]: Fassung gemäss Anhang 2 Ziff. II 36 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^12]: Fassung gemäss Anhang 2 Ziff. II 36 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^13]: SR 235.11
-[^14]: Fassung gemäss Anhang Ziff. 14 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^15]: SR 120.73
-[^16]: Aufgehoben durch Anhang Ziff. 14 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^17]: Aufgehoben durch Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
-[^18]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^19]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^9]: Eingefügt durch Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^10]: SR 312.0
+[^11]: SR 128.1
+[^12]: Fassung gemäss Anhang 2 Ziff. II 13 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^13]: Fassung gemäss Anhang 2 Ziff. II 36 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: Fassung gemäss Anhang 2 Ziff. II 36 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^15]: SR 235.11
+[^16]: Fassung gemäss Anhang 2 Ziff. II 13 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^17]: SR 128.1
+[^18]: Aufgehoben durch Anhang Ziff. 14 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^19]: Aufgehoben durch Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
 [^20]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^21]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^22]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^23]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^24]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^25]: Die Änderungen können unter AS 2012 6731 konsultiert werden.
+[^25]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^26]: Fassung gemäss Ziff. I 7 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^27]: Die Änderungen können unter AS 2012 6731 konsultiert werden.
