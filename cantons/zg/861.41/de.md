@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.41"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.41/versions/1512/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.41/versions/2505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20984"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Sozialhilfegesetz
 
 (Sozialhilfeverordnung)
 
-Vom 20. Dezember 1983 (Stand 1. Januar 2016)
+Vom 20. Dezember 1983 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -49,9 +49,9 @@ beschliesst:
 
 ###### § 6 Vermögensverzehr
 
-<sup>1</sup> Bei der Festsetzung des Vermögensverzehrs (§§ 19 Abs. 2, 29 SHG) können besondere Lebensumstände des Betroffenen berücksichtigt werden. \*
+<sup>1</sup> Bei der Festsetzung des Vermögensverzehrs (§§ 19 Abs. 2, 29 SHG) können besondere Lebensumstände der oder des Betroffenen berücksichtigt werden. \*
 
-<sup>2</sup> Vermögenswerte gelten als nicht realisierbar (§ 19 Abs. 2 SHG), wenn der Bedürftige auf sie angewiesen ist, eine Darlehensaufnahme nicht möglich oder aus Gründen der Zinslast nicht zumutbar ist, ferner wenn kein angemessener Preis erzielt werden kann oder andere wichtige Gründe eine Realisierung als unzumutbar erscheinen lassen.
+<sup>2</sup> Vermögenswerte gelten als nicht realisierbar (§ 19 Abs. 2 SHG), wenn die oder der Bedürftige auf sie angewiesen ist, eine Darlehensaufnahme nicht möglich oder aus Gründen der Zinslast nicht zumutbar ist, ferner wenn kein angemessener Preis erzielt werden kann oder andere wichtige Gründe eine Realisierung als unzumutbar erscheinen lassen. \*
 
 <sup>3</sup> Besteht der Vermögenswert in einem landwirtschaftlichen Gewerbe oder Grundstück, so sind die Weisungen der Direktion des Innern einzuholen, die ihrerseits die Volkswirtschaftsdirektion einbezieht. \*
 
@@ -163,6 +163,45 @@ beschliesst:
 
 <sup>3</sup> Bei stationärer Unterbringung sind subsidiäre oder definitive Gutsprachen zu erteilen, soweit die Kostendeckung nicht aus eigenen Mitteln (§ 19 SHG, § 5 SHV) gesichert ist. Zahlungen haben direkt an die betreffende Institution zu erfolgen.
 
+# 2a. Datenbeschaffung und Datenbekanntgabe \*
+
+###### § 11a \* Erforderliche Personendaten gemäss § 23a Abs. 1 SHG
+
+<sup>1</sup> Die Sozialdienste dürfen folgende Personendaten über einen elektronischen Zugriff aus den kantonalen Personenregistern abrufen:
+
+- a) Vornamen und Namen;
+- b) Geburtsdatum und Todesdatum;
+- c) Zivilstand und Datum von Änderungen des Zivilstands sowie des Ehe- und Partnerschaftsstatus;
+- d) Niederlassung, Aufenthalt, Wohnadresse und Zustelladresse einschliesslich Postleitzahl und Ort;
+- e) Wohnungsnummer, Haushaltszugehörigkeit, Haushaltsart und Beziehungen;
+- f) Zuzugsdatum und Herkunftsort einschliesslich Adresse, Wegzugsdatum und Zielort einschliesslich Adresse, Umzugsdatum und Umzugsadresse;
+- g) Staatsangehörigkeit einschliesslich Heimatort bei Schweizerinnen und Schweizern und Art des Aufenthaltsausweises bei Ausländerinnen und Ausländern;
+- h) AHV-Nummer.
+
+<sup>2</sup> Der Bezug von Daten erfolgt durch Einzelabfragen oder durch Dienste, die einen direkten Datenabgleich mit einer Fachanwendung ermöglichen. In letzterem Fall ist ausschliesslich die AHV-Nummer unter Einhaltung der Bestimmungen des Bundesgesetzes über die von Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG)[^5] als Personenidentifikator systematisch zu verwenden.
+
+# 2b. Observation \*
+
+###### § 11b \* Durchführung der Observation
+
+<sup>1</sup> Als allgemein zugänglicher Ort gilt öffentlicher oder privater Grund und Boden, bei dem in der Regel geduldet wird, dass die Allgemeinheit ihn betritt. Ein Ort gilt als nicht von einem allgemein zugänglichen Ort aus frei einsehbar, wenn er zur geschützten Privatsphäre der zu observierenden Person gehört, insbesondere das Innere eines Wohnhauses, einschliesslich die von aussen durch ein Fenster einsehbaren Räume und unmittelbar zu einem Haus gehörende umfriedete Plätze, Höfe und Gärten, die üblicherweise Blicken von aussen entzogen sind.
+
+<sup>2</sup> Für Bildaufzeichnungen dürfen keine Instrumente eingesetzt werden, die das natürliche menschliche Wahrnehmungsvermögen wesentlich erweitern, namentlich keine Nachtsichtgeräte oder Wärmebildkameras. Für Tonaufzeichnungen dürfen keine Instrumente eingesetzt werden, die das natürliche menschliche Hörvermögen erweitern, namentlich keine Wanzen, Richtmikrofone und Tonverstärkungsgeräte. Aufzeichnungen des nicht öffentlich gesprochenen Wortes dürfen nicht verwertet werden.
+
+###### § 11c \* Bearbeitung der Observationsakten
+
+<sup>1</sup> Die Observationsakten müssen systematisch und vollständig geführt werden. Sie müssen sicher, sachgemäss und vor schädlichen Einwirkungen geschützt aufbewahrt werden.
+
+<sup>2</sup> Kann der begründete Verdacht auf unrechtmässigen Leistungsbezug durch die verdeckte Observation nicht bestätigt werden, werden die Observationsakten innert 60 Tagen nach Rechtskraft der Verfügung vernichtet, sofern die oder der betroffene Hilfe Suchende nicht ausdrücklich verlangt, dass die Observationsakten im Dossier aufbewahrt werden sollen.
+
+<sup>3</sup> Solange die Observationsakten nicht vernichtet wurden, kann die oder der betroffene Hilfe Suchende unter Vorbehalt überwiegender privater oder öffentlicher Interessen diese auf Gesuch hin vor Ort einsehen oder sich kostenlos Kopien zustellen lassen. Vorbehalten bleiben die Bestimmungen des Archivgesetzes vom 29. Januar 2004[^6].
+
+###### § 11d \* Berichterstattungspflicht
+
+<sup>1</sup> Die Sozialdienste sind verpflichtet, dem kantonalen Sozialamt jedes Jahr einen Bericht über die durchgeführten Observationen zu übermitteln.
+
+<sup>2</sup> Der Bericht muss sich zusammenfassend zum Grund, der Art, der Dauer und der Ergebnisse der jedes Jahr durchgeführten Observationen äussern.
+
 # 3. Meldung von Unterstützungsfällen
 
 ###### § 12 \* Meldepflichten
@@ -173,15 +212,15 @@ beschliesst:
 
 # 4. Rückerstattung von Unterstützungsleistungen
 
-###### § 13 Kenntnisnahme durch den Empfänger
+###### § 13 Kenntnisnahme durch die Empfängerin oder den Empfänger \*
 
-<sup>1</sup> Der Empfänger von Unterstützung hat im Sinne von § 25 Abs. 4 SHG unterschriftlich zu bestätigen, dass er von den gesetzlichen Bestimmungen über die Rückerstattungspflicht und die Fristen Kenntnis genommen hat.
+<sup>1</sup> Die Empfängerin oder der Empfänger von Unterstützung hat im Sinne von § 25 Abs. 4 SHG unterschriftlich zu bestätigen, dass er von den gesetzlichen Bestimmungen über die Rückerstattungspflicht und die Fristen Kenntnis genommen hat. \*
 
 <sup>2</sup> … \*
 
 ###### § 14 Zuständigkeit
 
-<sup>1</sup> Wurden einem Bedürftigen nacheinander von mehreren Gemeinden Unterstützungen ausgerichtet, so hat in der Regel die letztunterstützende Gemeinde die Rückerstattungsforderungen geltend zu machen.
+<sup>1</sup> Wurden einer oder einem Bedürftigen nacheinander von mehreren Gemeinden Unterstützungen ausgerichtet, so hat in der Regel die letztunterstützende Gemeinde die Rückerstattungsforderungen geltend zu machen. \*
 
 <sup>2</sup> Ist in einem Fall auch der Kanton für Rückerstattungsforderungen zuständig (§ 30 Abs. 2 Bst. f SHG), so verständigt er sich mit der letztunterstützenden Gemeinde.
 
@@ -213,7 +252,7 @@ beschliesst:
 
 ###### § 25 Aufzuhebender Erlass
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung ist die Vollziehungsverordnung zum Gesetz über das Armenwesen vom 30. Mai 1947[^5] aufgehoben.
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung ist die Vollziehungsverordnung zum Gesetz über das Armenwesen vom 30. Mai 1947[^7] aufgehoben.
 
 ###### § 26 Inkrafttreten
 
@@ -277,6 +316,17 @@ GS 22, 437
 | 15.12.2015 | 01.01.2016 | § 9c Abs. 2, b) | geändert | GS 2015/066 |
 | 15.12.2015 | 01.01.2016 | § 9d | aufgehoben | GS 2015/066 |
 | 15.12.2015 | 01.01.2016 | § 9e | aufgehoben | GS 2015/066 |
+| 03.10.2023 | 01.01.2024 | § 6 Abs. 1 | geändert | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | § 6 Abs. 2 | geändert | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | Titel 2a. | eingefügt | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | § 11a | eingefügt | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | Titel 2b. | eingefügt | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | § 11b | eingefügt | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | § 11c | eingefügt | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | § 11d | eingefügt | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | § 13 | Titel geändert | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | § 13 Abs. 1 | geändert | GS 2023/071 |
+| 03.10.2023 | 01.01.2024 | § 14 Abs. 1 | geändert | GS 2023/071 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -294,6 +344,8 @@ GS 22, 437
 | § 4 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
 | § 5 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
 | § 6 Abs. 1 | 03.12.2002 | 01.01.2003 | geändert | GS 27, 585 |
+| § 6 Abs. 1 | 03.10.2023 | 01.01.2024 | geändert | GS 2023/071 |
+| § 6 Abs. 2 | 03.10.2023 | 01.01.2024 | geändert | GS 2023/071 |
 | § 6 Abs. 3 | 27.11.2007 | 01.01.2008 | geändert | GS 29, 475 |
 | § 6 Abs. 4 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
 | § 7 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
@@ -322,8 +374,17 @@ GS 22, 437
 | § 10 Abs. 1 | 27.11.2007 | 01.01.2008 | geändert | GS 29, 475 |
 | § 10 Abs. 5 | 27.01.2009 | 01.07.2009 | eingefügt | GS 30, 99 |
 | § 11 Abs. 1 | 27.11.2007 | 01.01.2008 | geändert | GS 29, 475 |
+| Titel 2a. | 03.10.2023 | 01.01.2024 | eingefügt | GS 2023/071 |
+| § 11a | 03.10.2023 | 01.01.2024 | eingefügt | GS 2023/071 |
+| Titel 2b. | 03.10.2023 | 01.01.2024 | eingefügt | GS 2023/071 |
+| § 11b | 03.10.2023 | 01.01.2024 | eingefügt | GS 2023/071 |
+| § 11c | 03.10.2023 | 01.01.2024 | eingefügt | GS 2023/071 |
+| § 11d | 03.10.2023 | 01.01.2024 | eingefügt | GS 2023/071 |
 | § 12 | 27.11.2007 | 01.01.2008 | totalrevidiert | GS 29, 475 |
+| § 13 | 03.10.2023 | 01.01.2024 | Titel geändert | GS 2023/071 |
+| § 13 Abs. 1 | 03.10.2023 | 01.01.2024 | geändert | GS 2023/071 |
 | § 13 Abs. 2 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
+| § 14 Abs. 1 | 03.10.2023 | 01.01.2024 | geändert | GS 2023/071 |
 | § 15 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
 | § 16 | 16.11.2010 | 01.01.2011 | aufgehoben | GS 30, 691 |
 | § 17 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
@@ -339,4 +400,6 @@ GS 22, 437
 [^2]: BGS 111.1
 [^3]: SR 851.1
 [^4]: BGS 861.42
-[^5]: GS 15, 545
+[^5]: SR 831.10
+[^6]: BGS 152.4
+[^7]: GS 15, 545
