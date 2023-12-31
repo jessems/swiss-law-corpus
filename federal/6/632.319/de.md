@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20220101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20240101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Zollansätze für Waren im Verkehr mit <br>Freihandelsp
 
 (Freihandelsverordnung 2)<sup>[^1]</sup>
 
-vom 27. Juni 1995 (Stand am 1. Januar 2022)
+vom 27. Juni 1995 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -95,7 +95,7 @@ Anhang 1
 - 5. Interimsabkommen vom 30. November 1998[^40] zwischen den EFTA-Staaten und der PLO, handelnd zu Gunsten der Palästinensischen Behörde (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 30. November 1998[^41] zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen Behörde über Abmachungen im Agrarbereich,
 - 6. Abkommen vom 19. Juni 2000[^42] zwischen den EFTA-Staaten und der Republik Mazedonien (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 19. Juni 2000[^43] zwischen der Schweizerischen Eidgenossenschaft und der Republik Mazedonien über Abmachungen im Agrarbereich,
 - 7. Freihandelsabkommen vom 27. November 2000[^44] zwischen den EFTA-Staaten und den Vereinigten Mexikanischen Staaten (Art. 3–7) sowie Landwirtschaftsabkommen vom 27. November 2000[^45] zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten,
-- 8. …
+- 8. ...
 - 9. Freihandelsabkommen vom 21. Juni 2001[^46] zwischen den EFTA-Staaten und dem Haschemitischen Königreich Jordanien (Art. 4–8) sowie Vereinbarung in Form eines Briefwechsels vom 21. Juni 2001[^47] zwischen der Schweizerischen Eidgenossenschaft und dem Haschemitischen Königreich Jordanien über den Handel mit Agrarprodukten,
 - 10. Freihandelsabkommen vom 26. Juni 2002[^48] zwischen den EFTA-Staaten und der Republik Singapur (Art. 3–11) sowie Landwirtschaftsabkommen vom 26. Juni 2002[^49] zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur,
 - 11. Freihandelsabkommen vom 26. Juni 2003[^50] zwischen den EFTA-Staaten und der Republik Chile (Art. 4–15) sowie Zusatzabkommen vom 26. Juni 2003[^51] über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile,
@@ -3041,11 +3041,11 @@ Anhang 2
 |  | 9190 | 7.30 |  | IL, JO, JP, MA, TN |  |
 |  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9200/9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2501. | 0010/ 2904.9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2501. | 0000/ 2904.9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2905. | 1110/4200 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 4300/4500 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 4910/5990 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2906. | 1110/ 3215.9090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4900/5900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2906. | 1100/ 3215.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3301. | 1200/ 3302.1000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3302. | 9000/ 3407.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3501. | 1010 | frei |  | GE, ID, JP, SACU |  |
@@ -3075,10 +3075,10 @@ Anhang 2
 | 3505. | 1010 | frei |  | ID |  |
 |  | 1090 | frei |  | CN, CO, EC, FO, GE, ID, JO, JP, LB, MA, MK, PE, SACU, TN |  |
 |  | 2090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3506. | 1000/9180 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3506. | 1000/9100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9910 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9990 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3507. | 1010/ 3808.9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3507. | 1000/ 3808.9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3809. | 1010 |  | 4.50 | FO, MA |  |
 |  | 1090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9100/9300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3100,16 +3100,16 @@ Anhang 2
 |  | 9010 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3826. | 0010/ 3827.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3901. | 1000/ 4017.0090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3901. | 1000/ 4017.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4101. | 2000/ 4103.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4104. | 1100/ 4206.0090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 4104. | 1100/ 4206.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4301. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4302. | 1100/ 4911.9990 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 4302. | 1100/ 4911.9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5001. | 0000/ 5003.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5004. | 0010/ 5007.9030 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5004. | 0000/ 5007.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5101. | 1100/ 5103.3000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5104. | 0000/ 5113.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5201. | 0010/ 5203.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5201. | 0000/ 5203.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5204. | 1100/ 5212.2500 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5301. | 1000/ 5302.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5303. | 1000/ 9706.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3223,7 +3223,7 @@ Anhang 4
 | 2309. | 90 81/ | frei |  |
 |  | 2404.99 00 |  |  |
 | 2905. | 43 00/44 00 | frei |  |
-| 3301. | 12 00/90 90 | frei |  |
+| 3301. | 12 00/90 00 | frei |  |
 | 3501. | 10 10/ | frei |  |
 |  | 3505.20 90 |  |  |
 | 3809. | 10 10/10 90 | frei |  |
@@ -3238,7 +3238,7 @@ Anhang 4
 |  | 5003.00 00 |  |  |
 | 5101. | 11 00/ | frei |  |
 |  | 5103.30 00 |  |  |
-| 5201. | 00 10/ | frei |  |
+| 5201. | 00 00/ | frei |  |
 |  | 5203.00 00 |  |  |
 | 5301. | 10 00/ | frei |  |
 |  | 5302.90 00 |  |  |
@@ -3351,7 +3351,7 @@ Anhang 6
 [^4]: SR 632.10
 [^5]: Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 605).
 [^6]: Fassung gemäss Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2669), seit 1. Okt. 2010 für Serbien (AS 2010 4095), seit 1. Nov. 2010 für Albanien (AS 2010 4609) und seit 1. Juli 2014 für die Mitgliedstaaten des GCC (AS 2014 1463).
-[^7]: Fassung gemäss Ziff. I der V vom 24. Sept. 2021, in Kraft seit 1. Nov. 2021, mit Ausnahme von Guatemala (AS 2021 596;2020 4191 ).
+[^7]: Fassung gemäss Ziff. I der V vom 24. Sept. 2021, in Kraft seit 1. Nov. 2021, mit Ausnahme von Guatemala (AS 2021 596;2020 4191).
 [^8]: Botsuana, Lesotho, Namibia, Südafrika, Swasiland.
 [^9]: Bahrain, Katar, Kuwait, Oman, Saudi-Arabien, Vereinigte Arabische Emirate.
 [^10]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020, mit Ausnahme von Guatemala (AS 2020 4191).
