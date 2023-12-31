@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/833/versions/2911/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/833/versions/3603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3496"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ergänzungsleistungsgesetz zur AHV und IV
 
-Vom 15.02.1973 (Stand 01.01.2021)
+Vom 15.02.1973 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -151,17 +151,27 @@ beschliesst:[^2]
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
+###### § 13a \* Betreutes Wohnen
+
+<sup>1</sup> Solange in der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung das betreute Wohnen nicht geregelt ist, kann die Gemeinde Beiträge an das betreute Wohnen leisten.
+
+<sup>2</sup> Anspruchsberechtigt sind Beziehende von Ergänzungsleistungen sowie Personen, welche bei einem Eintritt in ein Alters- und Pflegeheim Anspruch auf Ergänzungsleistungen oder Zusatzbeiträge hätten.
+
+<sup>3</sup> Die Gemeinde regelt die Voraussetzungen und den Umfang in einem Reglement. Sie orientiert sich dabei am Altersbetreuungs- und Pflegegesetz vom 16. November 2017[^6].
+
+<sup>4</sup> Zuständig für die Prüfung der Anspruchsvoraussetzung und die Vergütung ist die Gemeinde.
+
 # 5 Schlussbestimmungen
 
 ###### § 14 \* …
 
 ###### § 15 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden das Gesetz vom 7. März 1966[^6] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und der Landratsbeschluss vom 2. November 1972[^7] betreffend die Erhöhung der Einkommensgrenzen und der Einkommensabzüge für die Ausrichtung von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung aufgehoben.
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden das Gesetz vom 7. März 1966[^7] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und der Landratsbeschluss vom 2. November 1972[^8] betreffend die Erhöhung der Einkommensgrenzen und der Einkommensabzüge für die Ausrichtung von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung aufgehoben.
 
 ###### § 16 Inkrafttreten, Verordnung
 
-<sup>1</sup> Der Landrat bestimmt das Inkrafttreten dieses Gesetzes.[^8]
+<sup>1</sup> Der Landrat bestimmt das Inkrafttreten dieses Gesetzes.[^9]
 
 <sup>2</sup> Der Regierungsrat erlässt die Verordnung zu diesem Gesetz. \*
 
@@ -169,7 +179,7 @@ GS 25.130
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8864)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14701)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -223,6 +233,8 @@ GS 25.130
 | 03.12.2020 | 01.01.2021 | § 7 Abs. 4 | eingefügt | GS 2021.011 |
 | 03.12.2020 | 01.01.2021 | § 13 Abs. 1, Bst. a. | geändert | GS 2021.011 |
 | 03.12.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.011 |
+| 01.12.2022 | 01.01.2024 | § 13a | eingefügt | GS 2023.037 |
+| 01.12.2022 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.037 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -270,18 +282,21 @@ GS 25.130
 | § 13 | 25.06.2009 | 01.01.2010 | totalrevidiert | GS 36.1180 |
 | § 13 | 28.01.2016 | 01.01.2016 | totalrevidiert | GS 2016.003 |
 | § 13 Abs. 1, Bst. a. | 03.12.2020 | 01.01.2021 | geändert | GS 2021.011 |
+| § 13a | 01.12.2022 | 01.01.2024 | eingefügt | GS 2023.037 |
 | § 14 | 25.06.2009 | 01.01.2010 | aufgehoben | GS 36.1180 |
 | § 16 Abs. 2 | 11.02.1999 | 01.01.1999 | geändert | GS 34.305 |
 | Anhang 1 | 28.01.2016 | 01.01.2016 | Name und Inhalt geändert | GS 2016.003 |
 | Anhang 1 | 29.09.2016 | 01.01.2017 | Inhalt geändert | GS 2016.071 |
 | Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.046 |
 | Anhang 1 | 03.12.2020 | 01.01.2021 | Inhalt geändert | GS 2021.011 |
+| Anhang 1 | 01.12.2022 | 01.01.2024 | Inhalt geändert | GS 2023.037 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 20. Mai 1973 angenommen.
 [^3]: SR 831.301
 [^4]: SGS 853
 [^5]: SGS 853
-[^6]: GS 23.286
-[^7]: GS 24.835
-[^8]: Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 genehmigt.
+[^6]: SGS 941
+[^7]: GS 23.286
+[^8]: GS 24.835
+[^9]: Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 genehmigt.
