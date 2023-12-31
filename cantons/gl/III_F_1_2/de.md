@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1/2"
 title: "Verordnung zur Ordnungsbussengesetzgebung des Bundes"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/2/versions/2144/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/2/versions/2466/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32296"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zur Ordnungsbussengesetzgebung des Bundes
 
 (VOBG)
 
-Vom 18.02.2020 (Stand 01.01.2020)
+Vom 18.02.2020 (Stand 01.01.2024)
 
 Der Regierungsrat,
 
@@ -40,7 +40,7 @@ erlässt:
 - e. die Förster im Waldgesetz (Ziff. 11001 und 11002), im Bundesgesetz über den Natur- und Heimatschutz (Ziff. 4001) sowie im Jagdgesetz (Ziff. 12001–12011);
 - f. die kantonalen Fischereiaufseher im Jagdgesetz (Ziff. 12001–12011) und im Bundesgesetz über die Fischerei (Ziff. 13001–13003) sowie die freiwilligen Fischereiaufseher im Bundesgesetz über die Fischerei (Ziff. 13001–13003);
 
-<sup>3</sup> Die zuständigen Organe der vom Kanton zur Kontrolle des ruhenden Verkehrs berechtigten Gemeinden sind in diesem Bereich zur Bussenerhebung für Übertretungen des Stassenverkehrsgesetzes gemäss Bussenliste 1 der OBV ermächtigt (Ziff. 200–203).
+<sup>3</sup> Die zuständigen Organe der vom Kanton zur Kontrolle des ruhenden Verkehrs berechtigten Gemeinden sind in diesem Bereich zur Bussenerhebung für Übertretungen des Strassenverkehrsgesetzes gemäss Bussenliste 1 der OBV ermächtigt (Ziff. 200–259). Einschränkungen können vom zuständigen Departement verfügt werden. \*
 
 ###### Art. 3 Verfahren
 
@@ -59,12 +59,14 @@ SBE 2020 04
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 18.02.2020 | 01.01.2020 | Erlass | Erstfassung | SBE 2020 04 |
+| 19.12.2023 | 01.01.2024 | Art. 2 Abs. 3 | geändert | SBE 2023 49 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.02.2020 | 01.01.2020 | Erstfassung | SBE 2020 04 |
+| Art. 2 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | SBE 2023 49 |
 
 [^1]: GS I A/1/1
 [^2]: SR 314.1
