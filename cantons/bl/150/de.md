@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/221798/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Arbeitsverhältnisse der Mitarbeiterinnen und
 Mitarbeiter des Kantons (Personalgesetz)
-Vom 25. September 1997 (Stand 1. Juli 2022)
+Vom 25. September 1997 (Stand 1. Januar 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 81 Abs. 1 Bst. b der Verfassung des Kantons Basel-Landschaft
 vom 17. Mai 19841),
@@ -144,9 +144,8 @@ die Chancengleichheit für alle gewährleisten;
 i.
 das Angebot an Ausbildungsplätzen in den Arbeitsfeldern des Kantons
 und die aktive Zusammenarbeit mit Ausbildungsinstitutionen fördern;
-j.
-die Beschäftigung und Eingliederung von Erwerbslosen und Menschen
-mit einer Leistungsbeeinträchtigung ermöglichen.
+j. * die Beschäftigung und Eingliederung von Erwerbslosen und Menschen
+mit Behinderungen ermöglichen und fördern.
 2
 Der Regierungsrat und das Kantonsgericht wirken auf eine einheitliche Personalpolitik hin und unterstützen sich dabei gegenseitig.
 3
@@ -183,6 +182,24 @@ Die Mitarbeitenden sowie die Vorgesetzten fordern und fördern sich gegenseitig 
 Die Vorgesetzten streben die Delegation von Aufgaben, Kompetenzen und
 Verantwortung an. Sie informieren die Mitarbeitenden frühzeitig und vollständig
 über Tatsachen und Vorhaben, die für deren Tätigkeit von Bedeutung sind.
+§ 9a *
+
+Massnahmen zur Gleichstellung von Menschen mit einer Behinderung
+1
+Der Kanton ergreift angemessene Massnahmen zur Gleichstellung von Menschen mit Behinderungen und sorgt insbesondere dafür:
+a.
+den Anteil der Mitarbeitenden mit Behinderungen an der Gesamtzahl der
+Mitarbeitenden in der kantonalen Verwaltung zu erhöhen;
+b.
+die Beschäftigung von Menschen mit Behinderungen in der kantonalen
+Verwaltung durch geeignete Strategien und Massnahmen zu fördern;
+c.
+die notwendigen Anpassungen der Arbeitsplätze vorzunehmen;
+d.
+geeignete Personalentwicklungsmassnahmen anzubieten.
+2
+Der Regierungsrat legt periodisch Zielvorgaben zur Gleichstellung von Menschen mit Behinderungen fest, deren Einhaltung durch die Anlaufstelle für die
+Rechte von Menschen mit Behinderungen geprüft wird.
 1.4 Datenschutz
 § 10
 Erhebung, Aufbewahrung und Vernichtung von Daten
@@ -199,6 +216,15 @@ Personendaten
 1
 Besondere Personendaten von Mitarbeitenden wie Daten über Mitarbeitendengespräche, Daten über den Gesundheitszustand von Mitarbeitenden, oder
 Daten, die im Zusammenhang mit einem Case-Management verwendet werden, dürfen bearbeitet werden, sofern es für die Erfüllung der gesetzlichen Aufgaben notwendig ist.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+5
+
+150
+
 § 10b * Personalinformationssystem
 1
 Das Personalamt betreibt für den Arbeitgeber Basel-Landschaft ein Personalinformationssystem, das der Aufgabenerfüllung nach diesem Gesetz dient. Es
@@ -214,20 +240,11 @@ der Integration der Datenverwaltung in das System für das Finanz- und
 Rechnungswesen.
 2
 Im Personalinformationssystem können besonders schützenswerte Personendaten gemäss § 10a bearbeitet werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-5
-
-150
-
+3
 Die Personaldienste, das Personalamt, die verantwortlichen Vorgesetzten
 und die für den technischen Support verantwortlichen Dienststellen haben Zugriff auf das Personalinformationssystem, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.
 4
 Das Nähere regelt die Verordnung.
-3
 
 2 Das Arbeitsverhältnis
 2.1 Begründung
@@ -248,8 +265,17 @@ Entstehung des Arbeitsverhältnisses
 1
 Das Arbeitsverhältnis entsteht durch schriftlichen Vertrag, sofern Verfassung
 oder Gesetz nicht die Wahl durch das Volk, den Landrat oder den Regierungsrat vorsehen. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+6
 2
+
 Die Verordnung regelt das Verfahren der Anstellung.
+
 § 14
 Dauer
 1
@@ -259,15 +285,7 @@ Das Arbeitsverhältnis ist in der Regel unbefristet. Es kann beidseitig gekündi
 Probezeit
 1
 Die ersten 3 Monate des Arbeitsverhältnisses gelten als Probezeit; bei Lehrpersonen dauert die Probezeit 6 Monate. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-6
-
-150
-
+1 bis
 Bei einem Stellenwechsel innerhalb der kantonalen Verwaltung und bei einem befristeten Arbeitsverhältnis kann auf das Ansetzen einer Probezeit verzichtet werden. *
 2
 Die Probezeit kann in begründeten Fällen um höchstens 3 Monate, bei Lehrpersonen um 6 Monate verlängert werden. *
@@ -277,8 +295,6 @@ mit einer Kündigungsfrist von 7 Tagen gekündigt werden, danach mit einer
 Kündigungsfrist von 30 Tagen.
 4
 Für vom Volk, vom Landrat oder vom Regierungsrat gewählte Mitarbeiterinnen und Mitarbeiter gilt keine Probezeit. *
-1 bis
-
 2.3 Beendigung
 § 16
 Beendigungsarten
@@ -288,9 +304,7 @@ a.
 Kündigung;
 b.
 Ablauf einer befristeten Anstellung;
-*
-c.
-fristlose Kündigung;
+c. * fristlose Kündigung;
 d.
 Auflösung in gegenseitigem Einvernehmen;
 e.
@@ -307,6 +321,14 @@ Kündigungsfristen und -termine
 Die Fristen für die Kündigung des Arbeitsverhältnisses nach Ablauf der Probezeit betragen beidseitig:
 a.
 im 1. Anstellungsjahr 1 Monat;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+7
+
+150
+
 b.
 ab dem 2. Anstellungsjahr 3 Monate.
 2
@@ -323,14 +345,7 @@ Ordentliche Kündigung
 1
 Die Mitarbeiterinnen und Mitarbeiter können das Arbeitsverhältnis ohne
 Grundangabe kündigen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-7
-
-150
-
+2
 Die Anstellungsbehörde kann das Arbeitsverhältnis nach Ablauf der Probezeit
 kündigen, wenn wesentliche Gründe diese Massnahme rechtfertigen.
 3
@@ -354,26 +369,11 @@ mit der ordnungsgemässen Aufgabenerfüllung und Durchsetzung gesetzlicher oder 
 b.
 mit der Tätigkeit als Interessenvertreterin oder Interessenvertreter des
 Personals.
-2
-
 § 20
 Fristlose Kündigung *
 1
 Das Arbeitsverhältnis kann aus wichtigen Gründen beidseitig jederzeit ohne
 Einhaltung von Fristen gekündigt werden. *
-2
-Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu
-und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
-3
-... *
-§ 20a * Folgen einer unrechtmässigen Kündigung
-1
-Erweist sich eine ausgesprochene Kündigung als unrechtmässig, ist der
-betroffenen Person eine gleichwertige Arbeitsstelle anzubieten.
-2
-Besteht keine Möglichkeit einer gleichwertigen Arbeitsstelle oder lehnt die
-Mitarbeiterin oder der Mitarbeiter die angebotene gleichwertige Arbeitsstelle
-ab, wird das Arbeitsverhältnis auf den nächstmöglichen Kündigungstermin aufgelöst.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -383,11 +383,24 @@ GS 32.1008
 
 8
 
+Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu
+und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
+3
+... *
+2
+
+§ 20a * Folgen einer unrechtmässigen Kündigung
+1
+Erweist sich eine ausgesprochene Kündigung als unrechtmässig, ist der
+betroffenen Person eine gleichwertige Arbeitsstelle anzubieten.
+2
+Besteht keine Möglichkeit einer gleichwertigen Arbeitsstelle oder lehnt die
+Mitarbeiterin oder der Mitarbeiter die angebotene gleichwertige Arbeitsstelle
+ab, wird das Arbeitsverhältnis auf den nächstmöglichen Kündigungstermin aufgelöst.
+3
 Kann keine gleichwertige Arbeitsstelle durch den Arbeitgeber gefunden werden, kann eine Entschädigung in der Höhe von maximal 3 Monatslöhnen zugesprochen werden.
 4
 Die Verordnung regelt das Verfahren.
-3
-
 § 21
 Arbeitsunfähigkeit bei Invalidität *
 1
@@ -419,6 +432,15 @@ des Beschäftigungsgrads nicht höher als 100 % sein. *
 Beendigung im gegenseitigen Einvernehmen
 1
 Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen beendigt werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+9
+
 § 25 *
 Abgangsentschädigung
 1
@@ -441,14 +463,6 @@ Die Anstellungsbehörde kann eine Abgangsentschädigung von maximal
 § 25a *
 
 …
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-9
-
-150
 
 § 25b * Härtefallmassnahmen
 1
@@ -477,6 +491,26 @@ Gesundheitsschutz
 1
 Der Kanton trifft zum Schutze der Gesundheit seiner Mitarbeiterinnen und
 Mitarbeiter und zur Verhütung von Berufsunfällen und -krankheiten alle Massnahmen, die nach der Erfahrung notwendig, nach dem Stand der Technik möglich und den betrieblichen Verhältnissen angemessen sind.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+10
+
+150
+
+Er bietet Mitarbeiterinnen und Mitarbeitern, die ihre Arbeit aufgrund einer Behinderung nicht weiter ausüben können, eine ihren Fähigkeiten entsprechende
+Beschäftigung bei der gleichen Direktion an, soweit dies mit verhältnismässigen Massnahmen möglich ist. *
+3
+Die Begründung eines neuen Arbeitsverhältnisses gemäss Abs. 2 gilt als unverhältnismässig, wenn die Interessen an der Neuanstellung der Mitarbeiterinnen und Mitarbeiter mit Behinderungen in einem Missverhältnis stehen, insbesondere: *
+a.
+zum wirtschaftlichen Aufwand für die Direktion;
+b.
+zum Aufwand für zusätzliche betriebliche Abläufe.
+4
+Das Nähere regelt die Verordnung. *
+2
+
 § 29
 Lohngleichheit
 1
@@ -492,24 +526,13 @@ die Sozialleistungen;
 c.
 das Ausmass einer Anpassung von Löhnen, Zulagen und Renten an die
 Kosten der Lebenshaltung;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-10
-
-150
-
 d.
-
 die Lohnbestandteile, bei deren Festsetzung die Zahl der Dienstjahre zu
 berücksichtigen ist;
-die Einführung allfälliger Leistungskomponenten;
-die periodische Überprüfung des Lohnsystems.
-
 e.
+die Einführung allfälliger Leistungskomponenten;
 f.
-
+die periodische Überprüfung des Lohnsystems.
 § 31
 Auslagen, Schadenersatz
 1
@@ -525,7 +548,15 @@ Ferien, Urlaub, Schwangerschaft, Mutterschaft, Vaterschaft,
 Adoption, Öffentlichkeitsdienst, Krankheit, Unfall
 1
 Das Dekret regelt den Ferienanspruch.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+11
+
+150
+
 Die Verordnung regelt:
 a.
 den Anspruch auf Lohnzahlung bei Krankheit und Unfall, obligatorischem
@@ -537,6 +568,8 @@ c.
 den Anspruch auf bezahlten und unbezahlten Urlaub;
 d.
 die Anzahl der einzelnen freien Arbeitstage.
+2
+
 § 33
 Wohnsitzfreiheit
 1
@@ -557,14 +590,6 @@ Sie haben Anspruch auf ein Austrittzeugnis, das sich über die Art und Dauer
 des Arbeitsverhältnisses sowie über ihre Leistung und ihr Verhalten ausspricht.
 Auf Wunsch der Mitarbeiterin oder des Mitarbeiters hat sich das Zeugnis auf
 Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-11
-
-150
-
 § 35 *
 Schutz vor ungerechtfertigten Angriffen, Kostenersatz
 1
@@ -578,6 +603,15 @@ Rechtsschutzes.
 Der Regierungsrat bzw. die Geschäftsleitung des Kantonsgerichts kann von
 den betroffenen Mitarbeitenden je nach Ausgang des gerichtlichen Verfahrens
 voll oder teilweise Ersatz für seine Leistungen fordern bzw. die Kosten nachträglich voll, teilweise oder nicht übernehmen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+12
+
+150
+
 3.2 Pflichten
 § 36
 Grundsatz
@@ -606,14 +640,6 @@ Keine Geheimhaltungspflicht besteht in Fällen, in denen die Gesetzgebung
 die Aussage- oder Publikationspflicht vorsieht.
 4
 Die Verordnung kann Ausnahmen im Zusammenhang mit dem Informationsanspruch der Öffentlichkeit vorsehen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-12
-
-150
-
 § 38a * Meldung von Missständen
 1
 Mitarbeitende sind berechtigt, der kantonalen Ombudsperson Missstände zu
@@ -628,6 +654,15 @@ Strafgesetzbuch dar.
 Mitarbeitende dürfen aufgrund von zulässigen Meldungen im Anstellungsverhältnis weder direkt noch indirekt benachteiligt werden.
 5
 Das Nähere regelt der Regierungsrat.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+13
+
+150
+
 § 39
 Arbeitszeit
 1
@@ -659,14 +694,7 @@ Nebenbeschäftigungen dürfen die Aufgabenerfüllung nicht nachteilig beeinfluss
 2
 Die Ausübung einer entgeltlichen Nebenbeschäftigung bedarf einer Bewilligung. Die Inhaberinnen und Inhaber der kantonalen Nebenämter unterliegen
 dieser Bewilligungspflicht nicht.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-150
-
-13
-
+3
 Die Bewilligung darf nur verweigert werden:
 a.
 wenn Haupt- und Nebenbeschäftigung mehr als ein Vollpensum ergeben;
@@ -676,8 +704,6 @@ c.
 wenn die Nebenbeschäftigung den Arbeitgeber oder die Arbeitgeberin direkt konkurrenziert.
 4
 Das Nähere regelt die Verordnung.
-3
-
 § 42
 Öffentliche Ämter
 1
@@ -687,6 +713,14 @@ Amtes eine Bewilligung.
 Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit oder zur Abgabe von Nebeneinnahmen verbunden werden.
 3
 Das Nähere regelt die Verordnung.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+14
+
 § 43
 Vertrauensärztliche Untersuchung
 1
@@ -721,14 +755,6 @@ Der Kanton stellt Ausbildungsplätze zur Verfügung.
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-150
-
-14
-
 § 46a * Personalentwicklung
 1
 Der Kanton fördert im Rahmen seiner Bedürfnisse als Arbeitgeber mit geeigneten Massnahmen eine nachhaltige Personalentwicklung.
@@ -742,6 +768,14 @@ Das Nähere regelt der Regierungsrat.
 § 47 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+15
+
+150
 
 § 48
 Arbeitsverpflichtung und Kostentragung
@@ -772,18 +806,8 @@ Die Arbeitsgemeinschaft ist Bindeglied zwischen den Personalverbänden und
 dem Regierungsrat.
 3
 Die Arbeitsgemeinschaft hat das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-15
-
-150
-
-Die Arbeitsgemeinschaft hat das Recht, dem Regierungsrat Anträge über Erlass und Vollzug solcher Bestimmungen zu stellen.
 4
-
+Die Arbeitsgemeinschaft hat das Recht, dem Regierungsrat Anträge über Erlass und Vollzug solcher Bestimmungen zu stellen.
 § 51
 Betriebskommission
 1
@@ -794,9 +818,18 @@ Mitarbeit
 1
 Soweit es die betrieblichen Verhältnisse erlauben, können die Mitarbeiterinnen und Mitarbeiter während der Arbeitszeit in den Betriebskommissionen, in
 der Arbeitsgemeinschaft oder den Personalverbänden mitarbeiten.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+16
+
+150
+
 Einer Mitarbeiterin oder einem Mitarbeiter darf infolge einer Tätigkeit in einer
 Betriebskommission, in der Arbeitsgemeinschaft oder in einem Personalverband kein Nachteil erwachsen.
+2
 
 5 Versicherungswesen und Haftung
 § 53
@@ -823,20 +856,9 @@ Bestimmungen der Kantonsverfassung3) und des Haftungsgesetzes vom
 24. April 20084).
 2
 Der Kanton haftet den Mitarbeiterinnen und Mitarbeitern nach den Bestimmungen der Kantonsverfassung und des Haftungsgesetzes.
-3) SGS 100
-4) SGS 105
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-16
-
-150
-
+3
 Das Verfahren für die Geltendmachung von Forderungen gegen den Kanton
 richtet sich nach den §§ 71 und 72 dieses Gesetzes.
-3
 
 6 Bestimmungen für auf Amtsperiode Gewählte
 § 56
@@ -847,6 +869,17 @@ der jeweiligen Amtsperiode. *
 2
 Das Arbeitsverhältnis der auf Amtsperiode Gewählten endet mit dem Tage
 des Ablaufes der Amtsperiode.
+3) SGS 100
+4) SGS 105
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+17
+
+150
+
 § 57
 Auflösung des Arbeitsverhältnisses
 1
@@ -877,15 +910,7 @@ Für die Zuständigkeit zur Anordnung der Kündigung sowie für das Beschwerdere
 Disziplinarverfahren
 1
 Besteht gegenüber einer auf Amtsperiode gewählten Person oder der Inhaberin bzw. dem Inhaber eines Nebenamtes des Kantons der Verdacht eines Disziplinartatbestandes, so hat die Disziplinarbehörde von Amtes wegen ein Disziplinarverfahren zu eröffnen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-17
-
-150
-
+2
 Die Disziplinarbehörde kann ein Disziplinarverfahren auch auf Antrag der auf
 Amtsperiode gewählten Person bzw. der Inhaberin oder des Inhabers eines
 Nebenamtes eröffnen.
@@ -894,8 +919,6 @@ Sind seit dem Vorfall 5 Jahre verflossen, so kann kein Disziplinarverfahren
 mehr eingeleitet werden.
 4
 Das Nähere regelt das Dekret.
-2
-
 § 60
 Disziplinarbehörden
 1
@@ -903,7 +926,17 @@ Disziplinarbehörden sind: *
 a. * der Landrat gegenüber den Präsidentinnen und Präsidenten sowie Richterinnen und Richtern des Kantonsgerichts, den Mitgliedern der Fachkommission Aufsicht Staatsanwaltschaft und Jugendanwaltschaft, den
 Vorsteherinnen bzw. Vorstehern der Besonderen Behörden sowie den
 Leitenden Staatsanwältinnen und Staatsanwälten;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+18
+
+150
+
 b.
+
 die Geschäftsleitung des Kantonsgerichts gegenüber den Präsidentinnen
 und Präsidenten, Richterinnen und Richtern der erstinstanzlichen Gerichte und den Friedensrichterinnen und Friedensrichtern;
 c.
@@ -932,14 +965,6 @@ schriftlicher Verweis;
 b.
 Amtsenthebung.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-18
-
-150
-
 7 Bestimmungen über die kantonalen Nebenämter
 § 63
 Ausschreibung
@@ -956,6 +981,15 @@ Vergütung, Auslagen, Schadenersatz
 Das Dekret regelt die Vergütung.
 2
 Die Verordnung regelt den Auslagen- und den Schadenersatz.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+19
+
+150
+
 § 66 *
 Übrige Leistungen
 1
@@ -985,15 +1019,6 @@ wenn das Amt aufgehoben wird.
 2
 Organe der Gemeinden verlieren ihre kantonalen Funktionen nur bei Aufgabe
 oder Verlust des Gemeindeamtes.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-19
-
-150
-
 § 69
 Ansprüche bei Ausscheiden aus dem Amt
 1
@@ -1009,6 +1034,15 @@ Verfügung anzuhören.
 2
 Wenn ein sofortiger Entscheid im öffentlichen Interesse notwendig ist, kann er
 vorläufig gefällt werden. Die Anhörung ist sobald wie möglich nachzuholen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+20
+
 § 71 *
 Beschwerde gegen Verfügungen der Anstellungsbehörde
 1
@@ -1037,17 +1071,6 @@ b.
 Disziplinarentscheide der Geschäftsleitung Gerichte.
 3
 Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO)7) sinngemäss anwendbar. *
-5) SGS 271
-6) SGS 175
-7) SGS 271
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-20
-
-150
 
 9 Übergangsbestimmungen
 § 73
@@ -1058,6 +1081,24 @@ Die neue, vierjährige Amtsperiode beginnt am 1. April 1998.
 Disziplinarwesen
 1
 Laufende Disziplinarverfahren sind gemäss den Bestimmungen des Beamtengesetzes vom 5. Juni 19788) abzuschliessen.
+
+5)
+6)
+7)
+8)
+
+SGS 271
+SGS 175
+SGS 271
+GS 26.784
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+21
+
+150
 
 10 Änderungsbestimmungen
 § 75
@@ -1083,7 +1124,15 @@ Schulgesetz: Das Schulgesetz vom 26. April 1979 19) wird wie folgt geändert: ..
 g.
 Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985 21) über die
 Berufsbildung wird wie folgt geändert: ...22)
-8) GS 26.784
+h.
+Gesetz über die Kinder- und Erziehungsheime: Das Gesetz vom 24. September 195123) über die Kinder- und Erziehungsheime wird wie folgt geändert: ...24)
+i.
+Spitalgesetz vom 24. Juni 1976: Das Spitalgesetz vom 24. Juni 1976 25)
+wird wie folgt geändert: ...26)
+j.
+Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz): Das Gesetz vom 30. Oktober 1941 27) betreffend die
+Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz)
+wird wie folgt geändert: ...28)
 9) GS 16.104, SGS 211
 10) GS 32.1024
 11) GS 21.746, SGS 214
@@ -1098,30 +1147,25 @@ Berufsbildung wird wie folgt geändert: ...22)
 20) GS 32.1025
 21) GS 29.124, SGS 681
 22) GS 32.1028
+23) GS 20.352, SGS 855
+24) GS 32.1028
+25) GS 26.187, SGS 930
+26) GS 32.1029
+27) GS 18.672, SGS 170
+28) GS 32.1030
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
 
-21
+22
 
 150
 
-h.
+k.
 
-Gesetz über die Kinder- und Erziehungsheime: Das Gesetz vom 24. September 195123) über die Kinder- und Erziehungsheime wird wie folgt geändert: ...24)
-Spitalgesetz vom 24. Juni 1976: Das Spitalgesetz vom 24. Juni 1976 25)
-wird wie folgt geändert: ...26)
-Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz): Das Gesetz vom 30. Oktober 1941 27) betreffend die
-Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz)
-wird wie folgt geändert: ...28)
 Gesetz über den Schutz von Personendaten (Datenschutzgesetz): Das
 Gesetz vom 7. März 199129) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...30)
-
-i.
-j.
-
-k.
 
 11 Schlussbestimmungen
 § 76
@@ -1139,12 +1183,6 @@ Inkrafttreten
 Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des
 Regierungsrates in Kraft32).
 
-23) GS 20.352, SGS 855
-24) GS 32.1028
-25) GS 26.187, SGS 930
-26) GS 32.1029
-27) GS 18.672, SGS 170
-28) GS 32.1030
 29) GS 30.625, SGS 162
 30) GS 32.1031
 31) GS 26.784, SGS 150
@@ -1156,10 +1194,10 @@ GS 32.1008
 
 150
 
-22
+23
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1548,383 +1586,6 @@ GS 38.0273
 geändert
 
 GS 38.0273
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-150
-
-23
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-16.05.2013
-
-01.01.2015
-
-§ 23 Abs. 5
-
-eingefügt
-
-GS 38.0273
-
-16.05.2013
-
-01.01.2015
-
-§ 53 Abs. 1
-
-aufgehoben
-
-GS 38.0273
-
-16.05.2013
-
-01.01.2015
-
-§ 53 Abs. 2
-
-aufgehoben
-
-GS 38.0273
-
-16.05.2013
-
-01.01.2015
-
-Anhang 1
-
-Name und Inhalt geändert
-
-GS 38.0273
-
-16.05.2013
-
-01.07.2013
-
-§1
-
-totalrevidiert
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§6
-
-totalrevidiert
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§7
-
-totalrevidiert
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§8
-
-totalrevidiert
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§9
-
-totalrevidiert
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§ 10a
-
-eingefügt
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§ 10b
-
-eingefügt
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§ 11 Abs. 2
-
-geändert
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§ 35
-
-totalrevidiert
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§ 60 Abs. 1, lit. a.
-
-geändert
-
-GS 38.223
-
-16.05.2013
-
-01.07.2013
-
-§ 71 Abs. 1, lit. b.
-
-geändert
-
-GS 38.223
-
-09.02.2017
-
-01.01.2018
-
-§ 19 Abs. 3
-
-geändert
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 21
-
-Titel geändert
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 21 Abs. 1
-
-geändert
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 21 Abs. 2
-
-eingefügt
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 38a
-
-eingefügt
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 45 Abs. 2
-
-aufgehoben
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 46
-
-aufgehoben
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 46a
-
-eingefügt
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 47
-
-aufgehoben
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 48 Abs. 1
-
-geändert
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 71 Abs. 1
-
-geändert
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 71 Abs. 1, lit. a.bis
-
-eingefügt
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-§ 71 Abs. 1, lit. b.
-
-geändert
-
-GS 2017.075
-
-09.02.2017
-
-01.01.2018
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2017.075
-
-27.06.2019
-
-01.07.2022
-
-§ 8 Abs. 1bis
-
-eingefügt
-
-GS 2022.064
-
-27.06.2019
-
-01.07.2022
-
-§ 8 Abs. 3
-
-eingefügt
-
-GS 2022.064
-
-27.06.2019
-
-01.07.2022
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2022.064
-
-13.01.2022
-
-01.04.2022
-
-§ 38a Abs. 1
-
-geändert
-
-GS 2022.043
-
-13.01.2022
-
-01.04.2022
-
-§ 38a Abs. 2
-
-geändert
-
-GS 2022.043
-
-13.01.2022
-
-01.04.2022
-
-§ 71 Abs. 1, lit. b.
-
-geändert
-
-GS 2022.043
-
-13.01.2022
-
-01.04.2022
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2022.043
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1933,11 +1594,465 @@ GS 32.1008
 150
 
 24
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+16.05.2013
+
+01.01.2015
+
+§ 23 Abs. 5
+
+eingefügt
+
+GS 38.0273
+
+16.05.2013
+
+01.01.2015
+
+§ 53 Abs. 1
+
+aufgehoben
+
+GS 38.0273
+
+16.05.2013
+
+01.01.2015
+
+§ 53 Abs. 2
+
+aufgehoben
+
+GS 38.0273
+
+16.05.2013
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 38.0273
+
+16.05.2013
+
+01.07.2013
+
+§1
+
+totalrevidiert
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§6
+
+totalrevidiert
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§7
+
+totalrevidiert
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§8
+
+totalrevidiert
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§9
+
+totalrevidiert
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§ 10a
+
+eingefügt
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§ 10b
+
+eingefügt
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§ 11 Abs. 2
+
+geändert
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§ 35
+
+totalrevidiert
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§ 60 Abs. 1, lit. a.
+
+geändert
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§ 71 Abs. 1, lit. b.
+
+geändert
+
+GS 38.223
+
+09.02.2017
+
+01.01.2018
+
+§ 19 Abs. 3
+
+geändert
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 21
+
+Titel geändert
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 21 Abs. 1
+
+geändert
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 21 Abs. 2
+
+eingefügt
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 38a
+
+eingefügt
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 45 Abs. 2
+
+aufgehoben
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 46
+
+aufgehoben
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 46a
+
+eingefügt
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 47
+
+aufgehoben
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 48 Abs. 1
+
+geändert
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 71 Abs. 1
+
+geändert
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 71 Abs. 1, lit. a.bis
+
+eingefügt
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+§ 71 Abs. 1, lit. b.
+
+geändert
+
+GS 2017.075
+
+09.02.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.075
+
+27.06.2019
+
+01.07.2022
+
+§ 8 Abs. 1bis
+
+eingefügt
+
+GS 2022.064
+
+27.06.2019
+
+01.07.2022
+
+§ 8 Abs. 3
+
+eingefügt
+
+GS 2022.064
+
+27.06.2019
+
+01.07.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.064
+
+13.01.2022
+
+01.04.2022
+
+§ 38a Abs. 1
+
+geändert
+
+GS 2022.043
+
+13.01.2022
+
+01.04.2022
+
+§ 38a Abs. 2
+
+geändert
+
+GS 2022.043
+
+13.01.2022
+
+01.04.2022
+
+§ 71 Abs. 1, lit. b.
+
+geändert
+
+GS 2022.043
+
+13.01.2022
+
+01.04.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.043
+
+26.01.2023
+
+01.01.2024
+
+§ 7 Abs. 1, lit. j.
+
+geändert
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 9a
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 28 Abs. 2
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 28 Abs. 3
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 28 Abs. 4
+
+eingefügt
+
+GS 2023.088
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+25
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.01.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.088
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+26
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1995,6 +2110,16 @@ totalrevidiert
 
 GS 38.223
 
+§ 7 Abs. 1, lit. j.
+
+26.01.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.088
+
 §8
 
 16.05.2013
@@ -2034,6 +2159,16 @@ GS 2022.064
 totalrevidiert
 
 GS 38.223
+
+§ 9a
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
 
 § 10a
 
@@ -2305,6 +2440,23 @@ totalrevidiert
 
 GS 37.1140
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+27
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 25a
 
 09.02.2012
@@ -2325,22 +2477,35 @@ eingefügt
 
 GS 37.887
 
-* Änderungstabellen am Schluss des Erlasses
+§ 28 Abs. 2
 
-GS 32.1008
+26.01.2023
 
-150
+01.01.2024
 
-25
-Element
+eingefügt
 
-Beschlussdatum
+GS 2023.088
 
-Inkraft seit
+§ 28 Abs. 3
 
-Wirkung
+26.01.2023
 
-Publiziert mit
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
+§ 28 Abs. 4
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
 
 § 32
 
@@ -2701,6 +2866,33 @@ Anhang 1
 Inhalt geändert
 
 GS 2022.043
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+28
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Anhang 1
+
+26.01.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.088
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2728,26 +2920,51 @@ In Kraft seit
 
 01.04.1998
 
-> Übersicht Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2. Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+26.01.2023 2023.088
+
+01.01.2024 2022/461, Verfassungsinitiative «Für eine kantonale Behindertengleichstellung»; Gegenvorschlag für ein Gesetz des Kantons Basel-Landschaft über die Rechte von Menschen mit Behinderungen (Behindertenrechtegesetz BL,
+BRG BL)
+
+15.09.2022 2023.018
+
+01.08.2024 2021/568, Variable Führungsstrukturen für die
+kommunalen Schulen
+01.04.2023 §§ 111 Abs. 2/111b Abs. 1 SGS 640, § 185b
+SGS 180
+01.08.2024 2021/567, Klare Führungsstrukturen für die
+kantonalen Schulen, Stärkung von Qualität und
+Aufsicht im Bildungswesen BL
+
+15.09.2022 2023.016
 13.01.2022 2022.043
 10.09.2020
 
 $
 
-In Kraft seit Bemerkungen
 01.04.2022 2018/158, Einführung des Jobsharing-Modells
 Ombudsperson
 $
 
 2020/178, Erlass E-GovG
+
+1/2
+
+Vademecum SGS 150
 
 27.06.2019 2022.064
 
@@ -2804,10 +3021,6 @@ $
 36.1192
 
 24.09.2009 2009/080, Aufhebung Alterslimite Nebenämter
-
-1/2
-
-Vademecum SGS 150
 
 12.12.2007
 
