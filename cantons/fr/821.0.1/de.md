@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/7213/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/7915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 16.11.1999 (Fassung in Kraft getreten am 01.07.2020)
+vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -533,7 +533,7 @@ beschliesst:
 
 <sup>2</sup> Dieser Anspruch erstreckt sich weder auf die von der Gesundheitsfachperson zum persönlichen Gebrauch verfassten Notizen noch auf Daten, die Dritte betreffen und dem Berufsgeheimnis unterstehen.
 
-<sup>3</sup> Muss die Gesundheitsfachperson befürchten, dass die Einsichtnahme schwerwiegende Folgen für die Patientin oder den Patienten haben könnte, so kann sie verlangen, dass die Einsichtnahme nur in ihrer Gegenwart oder in Gegenwart einer anderen, von der Patientin oder dem Patienten bezeichneten Gesundheitsfachperson erfolgt.
+<sup>3</sup> Muss die Gesundheitsfachperson befürchten, dass die Einsichtnahme schwerwiegende Folgen für die Patientin oder den Patienten haben könnte, so kann sie vorschlagen, dass die Einsichtnahme nur in ihrer Gegenwart oder in Gegenwart einer anderen, von der Patientin oder vom Patienten bezeichneten Gesundheitsfachperson erfolgt.
 
 ## 4.4 Besondere medizinische Massnahmen
 
@@ -1457,6 +1457,7 @@ BL/AGS 1999 f 430 / d 439
 | 30.03.2018 | Art. 105 | geändert | 01.01.2018 | 2017_098a |
 | 16.10.2019 | Art. 90a | Titel geändert | 01.07.2020 | 2019_082 |
 | 16.10.2019 | Art. 90a Abs. 2, a1) | eingefügt | 01.07.2020 | 2019_082 |
+| 12.10.2023 | Art. 60 Abs. 3 | geändert | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1515,6 +1516,7 @@ BL/AGS 1999 f 430 / d 439
 | Art. 57 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 57 | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 59 | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
+| Art. 60 Abs. 3 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Abschnitt 4.4.1 | aufgehoben | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 61 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 62 | aufgehoben | 08.05.2009 | 01.04.2010 | 2009_051 |
