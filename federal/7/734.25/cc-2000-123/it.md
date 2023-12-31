@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti elettrici (OPIE)"
 short: "OPIE"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2000-123-20230101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2000-123-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla procedura d’approvazione dei piani<br>di impianti elettrici
 
 (OPIE)
 
-del 2 febbraio 2000 (Stato 1° gennaio 2023)
+del 2 febbraio 2000 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -320,7 +320,9 @@ Se l’esecuzione di un piano di costruzione iniziato entro i termini previsti �
 
 ###### Art. 12 Attivazione
 
-L’impresa deve notificare per scritto all’Ispettorato il completamento dell’impianto e allegare una conferma del costruttore dalla quale risulti che l’impianto soddisfa i requisiti legali e le norme tecniche riconosciute.
+<sup>1</sup> L’impresa deve notificare per scritto all’Ispettorato il completamento dell’impianto e allegare una conferma del costruttore dalla quale risulti che l’impianto soddisfa i requisiti legali e le norme tecniche riconosciute.
+
+<sup>2</sup> Deve informare il servizio cantonale di vigilanza sulle misurazioni in merito a modifiche di impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale. Conferma l’esecuzione di tale informazione con la notifica secondo il capoverso 1.[^49]
 
 ###### Art. 13 Controllo
 
@@ -342,17 +344,17 @@ Entro un anno dal completamento l’Ispettorato controlla se l’impianto è sta
 
 <sup>3</sup> Le misure prese o previste in seguito alla modifica delle condizioni e i relativi documenti devono essere sottoposti per approvazione all’Ispettorato.
 
-# Sezione 5: Spese di pubblicazione[^49]
+# Sezione 5: Spese di pubblicazione[^50]
 
-###### Art. 16[^50]
+###### Art. 16[^51]
 
-###### Art. 17 ...[^51]
+###### Art. 17 ...[^52]
 
 Le spese di pubblicazione della domanda sono a carico del richiedente. L’organo preposto alla pubblicazione le incassa direttamente dal richiedente.
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 17a[^52] Disposizioni transitorie della modifica del 9 ottobre 2013
+###### Art. 17a[^53] Disposizioni transitorie della modifica del 9 ottobre 2013
 
 <sup>1</sup> Gli articoli 1*b*–1*d* si applicano unicamente alle procedure settoriali i cui documenti di cui all’articolo 1*b* capoverso 3 della presente ordinanza sono inoltrati dopo l’entrata in vigore della presente modifica. Tutte le altre procedure settoriali sono condotte secondo il diritto previgente.
 
@@ -360,11 +362,11 @@ Le spese di pubblicazione della domanda sono a carico del richiedente. L’organ
 
 ###### Art. 18 Diritto previgente: abrogazione
 
-<sup>1</sup> L’ordinanza del 26 giugno 1991[^53] sulla procedura d’approvazione dei piani d’impianti a corrente forte è abrogata.
+<sup>1</sup> L’ordinanza del 26 giugno 1991[^54] sulla procedura d’approvazione dei piani d’impianti a corrente forte è abrogata.
 
 ###### Art. 19 Modifica del diritto vigente
 
-...[^54]
+...[^55]
 
 ###### Art. 20 Entrata in vigore
 
@@ -377,8 +379,8 @@ La presente ordinanza entra in vigore il 1° marzo 2000.
 [^5]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^6]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 371).
 [^7]: RS 734.27
-[^8]: [RU 1997 1016, 2000 734 art. 19 n. 2 762, 2007 4477 n. IV 23, 2009 6243 all. 3 n. II 4, 2010 2583 all. 4 n. II 12749, 2013 3509. RU 2016 105 art. 29]. Vedi ora l’O del 25 nov. 2015 (RS 734.26).
-[^9]: [RU 1998 963, 2007 4477 n. IV 26, 2010 2583 all. 4 n. II 2 2749 n. I 2, 2013 3509 all. n. 4. RU 2016 143 art. 23]. Vedi ora l’O del 25 nov. 2015 sugli apparecchi e i sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (RS 734.6).
+[^8]: [RU 1997 1016; 2000 734 art. 19 n. 2 762; 2007 4477 n. IV 23; 2009 6243 all. 3 n. II 4; 2010 2583 all. 4 n. II, 12749; 2013 3509. RU 2016 105 art. 29]. Vedi ora l’O del 25 nov. 2015 (RS 734.26).
+[^9]: [RU 1998 963; 2007 4477 n. IV 26; 2010 2583 all. 4 n. II 2, 2749 n. I 2; 2013 3509 all. n. 4. RU 2016 143 art. 23]. Vedi ora l’O del 25 nov. 2015 sugli apparecchi e i sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (RS 734.6).
 [^10]: RS 742.142.1
 [^11]: Introdotta dal n. I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
 [^12]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
@@ -418,9 +420,10 @@ La presente ordinanza entra in vigore il 1° marzo 2000.
 [^46]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^47]: RS 711
 [^48]: Introdotto dal n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^49]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007 (RU 2006 4889).
-[^50]: Abrogato dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
-[^51]: Abrogata dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
-[^52]: Introdotto dal n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^53]: [RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3, 1999 704 II 19 754 all. n. 2]
-[^54]: Le mod. possono essere consultate alla RU 2000 734.
+[^49]: Introdotto dall’all. n. 11 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^50]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007 (RU 2006 4889).
+[^51]: Abrogato dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
+[^52]: Abrogata dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
+[^53]: Introdotto dal n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^54]: [RU 1991 1476; 1992 2499 art. 15 n. 2; 1997 1016 all. n. 4; 1998 54 all. n. 3; 1999 704 II 19, 754 all. n. 2]
+[^55]: Le mod. possono essere consultate alla RU 2000 734.
