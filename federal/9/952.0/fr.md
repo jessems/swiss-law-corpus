@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Loi fédérale du 8 novembre 1934 sur les banques et les caisses d'épargne (Loi sur les banques, LB)"
 short: "LB"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20230101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les banques et les caisses d’épargne
 
 (Loi sur les banques, LB)[^1]
 
-du 8 novembre 1934 (État le 1<sup>er</sup> janvier 2023)
+du 8 novembre 1934 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -41,9 +41,9 @@ La présente loi ne s’applique notamment pas:
 
 <sup>4</sup> Seuls les établissements qui ont reçu une autorisation de l’Autorité fédérale de surveillance des marchés financiers (FINMA) en tant que banques peuvent faire figurer le terme de «banque» ou de «banquier» dans leur raison sociale ou dans la désignation de leur but social ou encore s’en servir à des fins de publicité. L’art. 2, al. 3, est réservé.[^7]
 
-<sup>5</sup> La Banque nationale suisse et les centrales d’émission de lettres de gage ne sont soumises à la présente loi qu’en tant que celle-ci le prescrit expressément.
+<sup>5</sup> La Banque nationale suisse (Banque nationale) et les centrales d’émission de lettres de gage ne sont soumises à la présente loi qu’en tant que celle-ci le prescrit expressément.
 
-###### Art. 1<sup>bis</sup>[^8]
+###### Art. 1<sup>bis</sup> [^8]
 
 ###### Art. 1a[^9] Banques
 
@@ -99,7 +99,7 @@ Les dispositions de la présente loi s’appliquent par analogie:
 
 <sup>3</sup> Le Conseil fédéral est autorisé à conclure des traités internationaux basés sur le principe de la reconnaissance mutuelle de réglementations équivalentes des activités bancaires et de mesures équivalentes prises dans le domaine de la surveillance des banques, qui prévoient que les banques des États parties au traité peuvent, sans requérir l’autorisation de la FINMA, ouvrir une succursale ou une représentation en Suisse.[^20]
 
-###### Art. 2<sup>bis</sup>[^21]
+###### Art. 2<sup>bis</sup> [^21]
 
 <sup>1</sup>
 
@@ -125,7 +125,7 @@ L’autorisation est accordée lorsque les conditions suivantes sont réunies:
 - a.[^25] les statuts, les contrats de société et les règlements de la banque en définissent exactement le champ d’activité et prévoient l’organisation correspondant à cette activité; lorsque son but social ou l’importance de ses affaires l’exige, la banque doit instituer d’une part des organes de gestion et, d’autre part, des organes chargés de la haute direction, de la surveillance et du contrôle, en délimitant les attributions de chacun d’entre eux de façon à garantir une surveillance appropriée de la gestion;
 - b.[^26] la banque fournit la preuve que le capital minimum fixé par le Conseil fédéral est entièrement libéré;
 - c. les personnes chargées d’administrer et de gérer la banque jouissent d’une bonne réputation et présentent toutes garanties d’une activité irréprochable;
-- c<sup>bis</sup>.<sup>[^27]</sup> les personnes physiques ou morales qui détiennent dans une banque, directement ou indirectement, au moins 10 pour cent du capital ou des droits de vote, ou qui de toute autre manière peuvent exercer une influence notable sur la gestion de la banque (participation qualifiée), donnent la garantie que leur influence n’est pas susceptible d’être exercée au détriment d’une gestion prudente et saine de la banque;
+- c.<sup>bis</sup> <sup>[^27]</sup> les personnes physiques ou morales qui détiennent dans une banque, directement ou indirectement, au moins 10 pour cent du capital ou des droits de vote, ou qui de toute autre manière peuvent exercer une influence notable sur la gestion de la banque (participation qualifiée), donnent la garantie que leur influence n’est pas susceptible d’être exercée au détriment d’une gestion prudente et saine de la banque;
 - d.[^28] les personnes chargées de la gestion de la banque ont leur domicile en un lieu qui leur permet d’exercer la gestion effective des affaires et d’en assumer la responsabilité.
 
 <sup>3</sup> La banque remettra à la FINMA ses statuts, ses contrats de société et ses règlements, et l’informera de toutes les modifications qui y seront apportées ultérieurement, en tant qu’elles ont trait au but social, à l’activité de l’établissement, au capital social ou à l’organisation interne. Les modifications ne pourront être inscrites au registre du commerce qu’après avoir été approuvées par la FINMA.
@@ -193,7 +193,7 @@ La FINMA peut soumettre un groupe financier ou un conglomérat financier dominé
 
 ###### Art. 3h[^44]
 
-###### Art. 3<sup>bis</sup>[^45]
+###### Art. 3<sup>bis</sup> [^45]
 
 <sup>1</sup>
 
@@ -214,7 +214,7 @@ Les dispositions de l’al. 1 s’appliquent à la banque organisée selon le dr
 - a. les personnes physiques qui n’ont pas la nationalité suisse ni ne sont au bénéfice du permis d’établissement;
 - b. les personnes morales et les sociétés de personnes qui ont leur siège à l’étranger ou qui, si elles ont leur siège en Suisse, sont dans les mains de personnes étrangères au sens défini sous let. a.
 
-###### Art 3<sup>ter</sup>[^51]
+###### Art 3<sup>ter</sup> [^51]
 
 <sup>1</sup> Les banques qui ont passé en mains étrangères doivent solliciter l’autorisation complémentaire prévue à l’art. 3<sup>bis</sup>.
 
@@ -222,7 +222,7 @@ Les dispositions de l’al. 1 s’appliquent à la banque organisée selon le dr
 
 <sup>3</sup> Les membres de l’administration et de l’organe de gestion de la banque sont tenus de communiquer à la FINMA tout fait permettant de conclure à une domination étrangère de l’établissement ou à une modification dans l’état des personnes détenant des participations qualifiées.[^53]
 
-###### Art. 3<sup>quater</sup>[^54]
+###### Art. 3<sup>quater</sup> [^54]
 
 <sup>1</sup> Le Conseil fédéral peut prévoir, dans des traités internationaux, que les conditions particulières d’autorisation conformément à l’art. 3<sup>bis</sup> et l’art. 3<sup>ter</sup> ne sont pas applicables, dans leur intégralité ou en partie, si des personnes physiques ressortissantes d’un État partie au traité ou des personnes morales ayant leur siège dans l’un de ces États fondent une banque organisée selon le droit suisse, en reprennent une ou acquièrent une participation qualifiée dans l’une d’elles. Il peut, sauf disposition internationale contraire, subordonner cette décision à l’octroi par l’État partie de la réciprocité.
 
@@ -240,7 +240,7 @@ Les dispositions de l’al. 1 s’appliquent à la banque organisée selon le dr
 
 <sup>4</sup> Une banque ne peut détenir une participation qualifiée dépassant 15 % de ses fonds propres dans une entreprise dont l’activité se situe hors du secteur financier ou des assurances. Le total de ces participations ne peut excéder 60 % des fonds propres. Le Conseil fédéral règle les exceptions.
 
-###### Art. 4<sup>bis</sup>[^58]
+###### Art. 4<sup>bis</sup> [^58]
 
 <sup>1</sup> Les prêts et avances qu’une banque accorde à un client de même que les participations qu’elle prend dans une entreprise doivent être proportionnés à l’ampleur de ses fonds propres.
 
@@ -248,17 +248,17 @@ Les dispositions de l’al. 1 s’appliquent à la banque organisée selon le dr
 
 <sup>3</sup> …[^59]
 
-###### Art. 4<sup>ter</sup>[^60]
+###### Art. 4<sup>ter</sup> [^60]
 
 <sup>1</sup> La banque ne peut accorder des crédits aux membres de ses organes, aux principaux actionnaires ainsi qu’aux personnes et sociétés qui leur sont proches qu’en vertu des principes généralement reconnus dans la branche.
 
 <sup>2</sup> …[^61]
 
-###### Art. 4<sup>quater</sup>[^62]
+###### Art. 4<sup>quater</sup> [^62]
 
 Tant dans le pays qu’à l’étranger, les banques s’abstiendront de toute publicité trompeuse et ne se prévaudront pas non plus de leur siège en Suisse ou d’institutions suisses pour faire une publicité intempestive.
 
-###### Art. 4<sup>quinquies</sup>[^63]
+###### Art. 4<sup>quinquies</sup> [^63]
 
 <sup>1</sup>
 
@@ -270,9 +270,9 @@ Les banques sont autorisées à communiquer à leurs sociétés mères, qui sont
 
 <sup>2</sup> Si la communication d’informations au sens de l’al. 1 soulève des doutes, les banques peuvent requérir de la FINMA une décision autorisant ou interdisant leur transmission.
 
-###### Art. 4<sup>sexies</sup>[^64]
+###### Art. 4<sup>sexies</sup> [^64]
 
-<sup>Pour les cryptoactifs que la banque détient en tant que valeurs déposées pour des clients déposants, la FINMA peut dans certains cas particuliers fixer un montant maximal si elle le juge nécessaire au vu des risques liés aux activités concernées. Elle tient en particulier compte de la fonction des cryptoactifs, des technologies sous-jacentes ainsi que des facteurs de réduction des risques.</sup>
+Pour les cryptoactifs que la banque détient en tant que valeurs déposées pour des clients déposants, la FINMA peut dans certains cas particuliers fixer un montant maximal si elle le juge nécessaire au vu des risques liés aux activités concernées. Elle tient en particulier compte de la fonction des cryptoactifs, des technologies sous-jacentes ainsi que des facteurs de réduction des risques.
 
 ###### Art. 5[^65]
 
@@ -333,7 +333,7 @@ L’importance systémique d’une banque est appréciée en fonction de sa tail
 - c. le rapport entre le total du bilan de la banque et le produit intérieur brut annuel de la Suisse;
 - d. le profil de risque de la banque, qui résulte du modèle d’affaires, de la structure du bilan, de la qualité des actifs, des liquidités et du taux d’endettement.
 
-<sup>3</sup> La Banque nationale suisse (Banque nationale), après avoir entendu la FINMA, détermine par voie de décision quelles sont les banques d’importance systémique et quelles sont les fonctions de ces banques qui ont une importance systémique.
+<sup>3</sup> La Banque nationale, après avoir entendu la FINMA, détermine par voie de décision quelles sont les banques d’importance systémique et quelles sont les fonctions de ces banques qui ont une importance systémique.
 
 ###### Art. 9 Exigences particulières
 
@@ -505,7 +505,7 @@ La banque coopérative peut acquérir ses propres bons de participation sociale 
 
 <sup>1</sup> Seules les banques qui publient des comptes annuels peuvent accepter des dépôts portant, sous quelque forme que ce soit, la dénomination d’«épargne». Les autres entreprises ne sont pas autorisées à accepter de tels dépôts et il leur est interdit, à propos des fonds déposés chez elles, de faire figurer le mot d’«épargne» dans leur raison sociale ou dans la désignation de leur but social, ou encore de s’en servir à des fins de publicité.[^83]
 
-<sup>2</sup> et <sup>3</sup> …[^84]
+<sup>2 et <sup>3</sup></sup> …[^84]
 
 ###### Art. 16[^85]
 
@@ -539,29 +539,29 @@ Sont réputées valeurs déposées selon l’art. 37*d*:[^86]
 
 La FINMA peut procéder elle-même à des contrôles directs auprès de banques, de groupes bancaires et de conglomérats financiers, lorsque de tels contrôles s’avèrent nécessaires en raison de leur importance économique, de la complexité des faits ou du contrôle de modèles internes.
 
-###### Art. 23<sup>bis</sup>[^97]
+###### Art. 23<sup>bis</sup> [^97]
 
 <sup>1</sup> Lorsqu’une banque sous-traite des fonctions importantes à d’autres personnes physiques ou morales, l’obligation de renseigner et d’annoncer prévues à l’art. 29 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^98] s’applique aussi à ces personnes.
 
 <sup>2</sup> La FINMA peut à tout moment effectuer des contrôles auprès de ces personnes.
 
-###### Art. 23<sup>ter</sup>[^99]
+###### Art. 23<sup>ter</sup> [^99]
 
 Afin d’assurer l’application de l’art. 3, al. 2, let. c<sup>bis</sup>, et 5, de la présente loi, la FINMA peut en particulier suspendre l’exercice des droits de vote attachés aux actions ou parts détenues par des actionnaires ou des associés ayant une participation qualifiée.
 
-###### Art. 23<sup>quater</sup>[^100]
+###### Art. 23<sup>quater</sup> [^100]
 
-###### Art. 23<sup>quinquies</sup>[^101]
+###### Art. 23<sup>quinquies</sup> [^101]
 
 <sup>1</sup> En cas de retrait de leur autorisation d’exercer par la FINMA, les personnes morales, les sociétés en nom collectif et les sociétés en commandite sont dissoutes et les raisons individuelles[^102], radiées du registre du commerce. La FINMA désigne le liquidateur et surveille son activité.
 
 <sup>2</sup> Les mesures désignées au chapitre XI sont réservées.
 
-###### Art. 23<sup>sexies</sup>[^103]
+###### Art. 23<sup>sexies</sup> [^103]
 
 ###### Art. 23<sup>septies</sup> [^104]
 
-###### Art. 23<sup>octies</sup>[^105]
+###### Art. 23<sup>octies</sup> [^105]
 
 ###### Art. 24[^106]
 
@@ -579,7 +579,7 @@ S’il existe des raisons sérieuses de craindre qu’une banque ne soit surende
 
 <sup>2</sup> Les mesures protectrices peuvent être ordonnées isolément ou conjointement à une procédure d’assainissement ou de faillite.
 
-<sup>3</sup> Les dispositions relatives à la procédure concordataire (art. 293 à 336 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite [LP][^109]), sur la menace d’insolvabilité (art. 725 CO[^110]), sur la perte de capital (art. 725*a* CO), sur le surendettement (art. 725*b* CO) et sur la réévaluation des immeubles et des participations (art. 725*c* CO) ainsi que sur l’obligation d’aviser le tribunal (art. 716*a*, al. 1, ch. 7, et 728*c* al. 3, CO) ne sont pas applicables aux banques.[^111]
+<sup>3</sup> Les dispositions relatives à la procédure concordataire (art. 293 à 336 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite [LP][^109]) et sur l’obligation d’aviser le juge (art. 716*a*, al. 1, ch. 7, 725*a*, al. 3, 725*b*, al. 3, et 728*c*, al. 3, CO[^110]) ne s’appliquent pas aux banques.[^111]
 
 <sup>4</sup> Les ordres de la FINMA concernent l’ensemble du patrimoine de la banque avec les actifs et les passifs ainsi que les contrats, qu’ils se trouvent en Suisse ou à l’étranger.[^112]
 
@@ -908,7 +908,7 @@ La FINMA peut remettre le patrimoine situé en Suisse à la masse en faillite é
 
 <sup>5</sup> Au surplus, les art. 166 à 175 LDIP sont applicables.[^171]
 
-# Chapitre XIIa[^172] Recours dans les procédures visées <br>aux chap. XI et XII
+# Chapitre XIIa[^172] <br>Recours dans les procédures visées aux chap. XI et XII
 
 ###### Art. 37g<sup>bis</sup> Recours contre l’homologation du plan d’assainissement
 
@@ -1259,7 +1259,7 @@ Les exigences auxquelles le système d’autorégulation doit satisfaire en vert
 [^41]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
 [^42]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
 [^43]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
-[^44]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances (RS 961.01). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^44]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances (RO 2005 5269; FF 2003 3353). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 [^45]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
 [^46]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 [^47]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995 (RO 1995 2109; FF 1994 IV 995)
@@ -1326,7 +1326,7 @@ Les exigences auxquelles le système d’autorégulation doit satisfaire en vert
 [^108]: Nouvelle expression selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645). Il a été tenu compte de cette mod. dans tout le texte.
 [^109]: RS 281.1
 [^110]: RS 220
-[^111]: Nouvelle teneur selon le ch. IV 1 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^111]: Nouvelle teneur selon le ch. III de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
 [^112]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
 [^113]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
 [^114]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
