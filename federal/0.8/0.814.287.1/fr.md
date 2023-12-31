@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protocole de 1996 du 7 novembre 1996 à la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets et d'autres matières (avec annexes)"
 lang: "fr"
-version: "2023-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20230115/fr/xml/fedlex-data-admin-ch-eli-cc-2006-327-20230115-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-327-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole de 1996<br>à la Convention de 1972 sur la prévention de <br>la pollu
 
 Conclu à Londres le 7 novembre 1996<br>Approuvé par l’Assemblée fédérale le 7 juin 2000[^1]<br>Instrument de ratification déposé par la Suisse le 8 septembre 2000<br>Entré en vigueur pour la Suisse le 24 mars 2006
 
-(État le 15 janvier 2023)
+(État le 1<sup>er</sup> janvier 2024)
 
 Les Parties contractantes au présent Protocole,
 
@@ -103,7 +103,16 @@ Les Parties contractantes interdisent l’incinération en mer de déchets ou au
 
 ###### Art. 6 Exportation de déchets ou autres matières
 
-Les Parties contractantes n’autorisent pas l’exportation de déchets ou autres matières vers d’autres pays aux fins d’immersion ou d’incinération en mer.
+<sup>1.</sup> Les Parties contractantes n’autorisent pas l’exportation de déchets ou autres matières vers d’autres pays aux fins d’immersion ou d’incinération en mer.
+
+<sup>2.</sup>
+
+Nonobstant les dispositions du par. 1, l’exportation des flux de dioxyde de carbone à évacuer conformément à l’annexe 1 peut être effectuée, à condition qu’un accord ou arrangement ait été conclu par les pays intéressés. Cet accord ou arrangement prévoit:
+
+- 2.1 la répartition des responsabilités en matière d’octroi de permis entre les pays qui exportent des déchets et ceux qui les reçoivent, conformément aux dispositions du présent Protocole et du droit international applicable, et
+- 2.2 dans le cas d’une exportation vers des parties non contractantes, des dispositions au moins équivalentes à celles qui figurent dans le présent Protocole, y compris celles qui portent sur la délivrance des permis et les conditions dont le permis est assorti, en vue du respect des dispositions de l’annexe 2, afin de garantir que l’accord ou arrangement ne déroge pas aux obligations de protéger et de préserver le milieu marin, lesquelles incombent aux Parties contractantes en vertu du présent Protocole.
+
+Une Partie contractante qui conclut un tel accord ou arrangement le notifie à l’Organisation.[^3]
 
 ###### Art. 7 Eaux intérieures
 
@@ -368,7 +377,7 @@ Outre les fonctions spécifiées aux art. 10.5, 16.5, 21.4, 22.5 et 26.5, le Sec
   - 3. du dépôt de tout instrument de retrait, de la date à laquelle cet instrument a été reçu et de la date à laquelle le retrait prend effet;
 - 2. transmet des copies certifiées conformes du présent Protocole à tous les États qui ont signé le présent Protocole ou qui y ont adhéré.
 
-<sup>3.</sup> Dès l’entrée en vigueur du présent Protocole, le Secrétaire général en transmet une copie certifiée conforme au Secrétariat de l’Organisation des Nations Unies en vue de son enregistrement et de sa publication conformément à l’art. 102 de la Charte des Nations Unies[^3].
+<sup>3.</sup> Dès l’entrée en vigueur du présent Protocole, le Secrétaire général en transmet une copie certifiée conforme au Secrétariat de l’Organisation des Nations Unies en vue de son enregistrement et de sa publication conformément à l’art. 102 de la Charte des Nations Unies[^4].
 
 ###### Art. 29 Textes authentiques
 
@@ -396,7 +405,7 @@ Annexe 1
 
 2. L’immersion des déchets ou autres matières énumérés aux par. 1.3 et 1.6 peut être envisagée à condition que les matériaux risquant de produire des débris flottants ou de contribuer d’une autre manière à la pollution du milieu marin aient été retirés dans toute la mesure du possible, et à condition que les matériaux immergés en mer ne constituent pas un sérieux obstacle à la pêche ou à la navigation.
 
-3. Nonobstant ce qui précède, les matières énumérées aux par. 1.1 à 1.7 dont les niveaux de radioactivité sont supérieurs aux concentrations minima (faisant l’objet d’exemptions) définies par l’AIEA[^4] et adoptées par les Parties contractantes ne doivent pas être considérées comme pouvant faire l’objet d’une immersion; étant entendu en outre que dans un délai de 25 ans à compter du 20 février 1994, puis à des intervalles réguliers de 25 ans, les Parties contractantes effectuent une étude scientifique ayant trait à tous les déchets radioactifs et à toutes les autres matières radioactives autres que les déchets et matières fortement radioactifs, en tenant compte des autres facteurs qu’elles jugent utiles, et qu’elles réexaminent l’interdiction d’immerger de telles substances conformément aux procédures énoncées à l’art. 22.
+3. Nonobstant ce qui précède, les matières énumérées aux par. 1.1 à 1.7 dont les niveaux de radioactivité sont supérieurs aux concentrations minima (faisant l’objet d’exemptions) définies par l’AIEA[^5] et adoptées par les Parties contractantes ne doivent pas être considérées comme pouvant faire l’objet d’une immersion; étant entendu en outre que dans un délai de 25 ans à compter du 20 février 1994, puis à des intervalles réguliers de 25 ans, les Parties contractantes effectuent une étude scientifique ayant trait à tous les déchets radioactifs et à toutes les autres matières radioactives autres que les déchets et matières fortement radioactifs, en tenant compte des autres facteurs qu’elles jugent utiles, et qu’elles réexaminent l’interdiction d’immerger de telles substances conformément aux procédures énoncées à l’art. 22.
 
 4. L’immersion des flux de dioxyde de carbone visés au par. 1.7 ne peut être envisagée que si:
 
@@ -573,7 +582,7 @@ Le tribunal rend sa sentence dans un délai de cinq mois à dater de sa constitu
 
 Champ d’application le 21 mars 2019
 
-| États parties | Ratification Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 23 décembre | 1998 A | 24 mars | 2006 |
 | Allemagne | 16 octobre | 1998 | 24 mars | 2006 |
@@ -639,9 +648,10 @@ Champ d’application le 21 mars 2019
 | Uruguay | 17 décembre | 2013 A | 16 janvier | 2014 |
 | Vanuatu | 18 février | 1999 A | 24 mars | 2006 |
 | Yémen | 24 janvier | 2011 A | 23 février | 2011 |
-| * Réserves et déclarations<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique pas à la Région administrative spéciale (RAS) Macao.<sup>b</sup> Le protocole ne s’applique pas aux Îles Féroé. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique pas à la Région administrative spéciale (RAS) Macao.<sup>b</sup> Le protocole ne s’applique pas aux Îles Féroé. |  |  |  |  |
 
 [^1]: RO 2006 2047
 [^2]: RS 0.814.287; publié sous le titre: Convention sur la prévention de la pollution des mers résultant de l’immersion de déchets.
-[^3]: RS 0.120
-[^4]: Agence Internationale de l’Energie Atomique.
+[^3]: Introduit par la résolution de la 4e Réunion des Parties contractantes du 30 oct. 2009, appliquée provisoirement par la Suisse depuis le 1er janv. 2024 (RO 2024 57).
+[^4]: RS 0.120
+[^5]: Agence Internationale de l’Energie Atomique.
