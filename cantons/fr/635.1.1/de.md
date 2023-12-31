@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/7275/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/7944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Handänderungs- und Grundpfandrechtssteuern
 
 (HGStG)
 
-vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2022)
+vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -186,6 +186,22 @@ beschliesst:
 ###### Art. 19 Grundstücksübertragungen – Besondere Fälle g) Erwerb einer Mehrheitsbeteiligung
 
 <sup>1</sup> Für den Erwerb oder die Vergrösserung einer Beteiligung an einer Immobiliengesellschaft gilt als Bemessungsgrundlage der Verkehrswert der Grundstücke im Verhältnis der erworbenen Aktien oder Gesellschaftsanteile.
+
+###### Art. 19a Grundstücksübertragungen – Besondere Fälle h) Ersterwerb von Wohneigentum
+
+<sup>1</sup> Beim erstmaligen rechtlichen Erwerb von Wohneigentum zur Eigennutzung als Hauptwohnsitz wird die Bemessungsgrundlage bei einem Gesamtpreis für das Land und das Bauwerk von bis zu 1'000'000 Franken um 500'000 Franken reduziert. Bei einem Gesamtpreis von 1'000'001–1'500'000 Franken wird die Bemessungsgrundlage um 250'000 Franken reduziert. Liegt der Gesamtpreis über 1'500'000 Franken oder gilt nur der Landwert als Bemessungsgrundlage, ohne Wert des Bauwerks, so wird kein Abzug gewährt.
+
+Das Wohneigentum muss im Wesentlichen der Eigennutzung des Erwerbers dienen, und zwar unmittelbar und mindestens zwei Jahre ohne Unterbruch ab dem Tag, an dem er dort Wohnsitz nimmt.
+
+<sup>2</sup> Bei mehreren Erwerbern, von denen nur einer die Voraussetzungen nach Absatz 1 erfüllt, wird der Freibetrag von 500'000 Franken beziehungsweise von 250'000 Franken für das ganze Wohneigentum im Verhältnis zum von dieser Person erworbenen Anteil reduziert. Dasselbe gilt auch, wenn beim erstmaligen Eigentumserwerb nur ein Anteil an gemeinschaftlichem Wohneigentum erworben wird und der Erwerber die Voraussetzungen nach Absatz 1 erfüllt.
+
+In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen gemeinschaftlichen Eigentum zulässig. Beim Erwerb weiterer Anteile, namentlich bei einer Teilung des erstmalig erworbenen Wohneigentums, wird kein Abzug gewährt.
+
+<sup>3</sup> Die notarielle Urkunde enthält die Bestätigung des Erwerbers, wonach die Bedingung des erstmaligen Wohneigentumserwerbs zur Eigennutzung erfüllt ist und das Wohneigentum von ihm unmittelbar und für mindestens zwei Jahre im Wesentlichen und persönlich als Hauptwohnsitz genutzt werden wird.
+
+<sup>4</sup> Ist eine der Bedingungen nach Absatz 1 nicht erfüllt oder fällt sie weg, so ist der Erwerber verpflichtet, dies innerhalb von 30 Tagen dem zuständigen Grundbuchamt zu melden, das ausser im Todesfall die Steuern und Zusatzabgaben nachfordert.
+
+<sup>5</sup> Die Anwendung der Strafbestimmungen bleibt vorbehalten.
 
 ###### Art. 20 Grundpfandrechte
 
@@ -434,7 +450,11 @@ beschliesst:
 
 ###### Art. 53 Übertretungen – Hinterziehung a) Vollendete Hinterziehung
 
-<sup>1</sup> Der Schuldner, der vorsätzlich oder fahrlässig bewirkt, dass eine Veranlagung zu Unrecht unterbleibt, insbesondere indem er ein Geschäft oder das Eintreten einer Bedingung, die die Steuererhebung begründet, nicht innert der gesetzlichen Frist meldet, dafür sorgt, dass eine rechtskräftige Veranlagung unvollständig ist, oder eine unrechtmässige Rückerstattung oder einen ungerechtfertigten Erlass erwirkt, wird mit einer Busse in der Höhe des ein- bis vierfachen Betrags der hinterzogenen Steuern bestraft.
+<sup>1</sup> Mit einer Busse in der Höhe des einfachen bis vierfachen Betrags der hinterzogenen Steuern bestraft wird, wer vorsätzlich oder fahrlässig:
+
+- a) bewirkt, dass eine Veranlagung zu Unrecht unterbleibt, insbesondere indem er ein Geschäft oder das Eintreten eine Bedingung, welche die Steuererhebung begründet, nicht innert der gesetzlichen Frist meldet;
+- b) bewirkt, dass eine rechtskräftige Veranlagung unvollständig ist;
+- c) eine unrechtmässige Rückerstattung (Art. 48), einen ungerechtfertigten Erlass (Art. 46) oder eine unzulässige Reduktion der Bemessungsgrundlage (Art. 19a) erwirkt.
 
 <sup>2</sup> Bei Selbstanzeige wird die Busse in der Regel bis zur Hälfte des hinterzogenen Steuerbetrags ermässigt.
 
@@ -527,6 +547,10 @@ beschliesst:
 ###### Art. 67a Übergangsrecht zur Änderung vom 16. Oktober 2020
 
 <sup>1</sup> Artikel 9 Abs. 1 Bst. a1 sowie die Artikel 16a, 30 Abs. 2a und 60 Abs. 3 gelten für die vor dem Inkrafttreten der Änderung vom 16. Oktober 2020 dieses Gesetzes abgeschlossenen und noch nicht rechtskräftig veranlagten Rechtsgeschäfte.
+
+###### Art. 67b Übergangsrecht zur Änderung vom 6. September 2023
+
+<sup>1</sup> Die mit dem Gesetz vom 6. September 2023 (ASF 2023_072) eingeführten Änderungen gelten für die ab 1. Januar 2024 abgeschlossenen Rechtsgeschäfte, welche die Übertragung begründen.
 
 ###### Art. 68 Änderungen – Gesetz betreffend die Einregistrierungsgebühren
 
@@ -669,6 +693,12 @@ BL/AGS 1996 f 185 / d 187
 | 16.10.2020 | Art. 67 | Titel geändert | 01.01.2021 | 2020_141 |
 | 16.10.2020 | Art. 67a | eingefügt | 01.01.2021 | 2020_141 |
 | 05.11.2021 | Art. 9 Abs. 1, l) | geändert | 01.01.2022 | 2021_144 |
+| 06.09.2023 | Art. 19a | eingefügt | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 53 Abs. 1 | geändert | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 53 Abs. 1, a) | eingefügt | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 53 Abs. 1, b) | eingefügt | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 53 Abs. 1, c) | eingefügt | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 67b | eingefügt | 01.01.2024 | 2023_072 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -697,6 +727,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 14 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 15 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 16a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 19a | eingefügt | 06.09.2023 | 01.01.2024 | 2023_072 |
 | Art. 24 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
@@ -731,6 +762,10 @@ BL/AGS 1996 f 185 / d 187
 | Art. 46 | geändert | 07.03.2008 | 01.01.2008 | 2007_090a |
 | Art. 46 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 50 | aufgehoben | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 53 Abs. 1 | geändert | 06.09.2023 | 01.01.2024 | 2023_072 |
+| Art. 53 Abs. 1, a) | eingefügt | 06.09.2023 | 01.01.2024 | 2023_072 |
+| Art. 53 Abs. 1, b) | eingefügt | 06.09.2023 | 01.01.2024 | 2023_072 |
+| Art. 53 Abs. 1, c) | eingefügt | 06.09.2023 | 01.01.2024 | 2023_072 |
 | Art. 58 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 59 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 60 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
@@ -739,6 +774,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 67 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 67 | Titel geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 67a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 67b | eingefügt | 06.09.2023 | 01.01.2024 | 2023_072 |
 
 [^1]: Heute: Grangeneuve oder Amt für Wald und Natur.
 [^2]: Heute: Finanzdirektion.

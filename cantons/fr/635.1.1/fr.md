@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/7275/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/7944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les droits de mutation et les droits sur les gages immobiliers
 
 (LDMG)
 
-du 01.05.1996 (version entrée en vigueur le 01.01.2022)
+du 01.05.1996 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -186,6 +186,22 @@ Décrète:
 ###### Art. 19 Transferts immobiliers – Cas particuliers g) Acquisition ou accroissement d'une participation
 
 <sup>1</sup> Pour l'acquisition ou l'accroissement d'une participation dans une société immobilière, la base de calcul est donnée par la valeur vénale attribuée à l'immeuble en proportion des actions ou des parts sociales acquises.
+
+###### Art. 19a Transferts immobiliers – Cas particuliers h) Acquisition d'un premier logement
+
+<sup>1</sup> En cas d'acquisition de la propriété juridique d'un premier logement destiné à l'habitation principale de l'acquéreur, la base de calcul est réduite de 500'000 francs lorsque le prix global du terrain et de l'ouvrage n'excède pas 1'000'000 francs et de 250'000 francs lorsque le prix global se situe entre 1'000'001 francs et 1'500'000 francs. Si le prix global est supérieur à 1'500'000 francs ou si la base de calcul est donnée par la valeur du terrain uniquement, sans la valeur de la construction, aucune déduction n'est accordée.
+
+L'habitation doit être affectée essentiellement à l'usage personnel de l'acquéreur, d'une manière immédiate et pendant au moins deux ans, sans interruption, à compter du jour où celui-ci y élit domicile.
+
+<sup>2</sup> S'il y a plusieurs acquéreurs et que seul l'un d'eux remplit les conditions prévues à l'alinéa 1, le montant exonéré de 500'000 francs respectivement de 250'000 francs valant pour le logement tout entier est réduit proportionnellement à la part acquise par celui-ci. Il en va de même si l'acquisition porte uniquement sur une part de propriété collective d'un premier logement et que l'acquéreur remplit les conditions énoncées à l'alinéa 1.
+
+Dans tous les cas, une déduction ne peut être admise que pour la première part de propriété collective acquise. Toute acquisition de part supplémentaire, notamment à l'occasion d'un partage du premier logement, ne donne lieu à aucune déduction.
+
+<sup>3</sup> L'acte notarié contient l'attestation de l'acquéreur selon laquelle la condition du premier logement est réalisée et selon laquelle le logement acquis sera utilisé essentiellement et personnellement par celui-ci à des fins d'habitation principale, d'une manière immédiate et pendant au moins deux ans.
+
+<sup>4</sup> Si l'une des conditions énoncées à l'alinéa 1 n'est pas réalisée ou cesse de l'être, l'acquéreur est tenu de l'annoncer dans les trente jours au registre foncier compétent, qui procède au rappel des droits et des centimes additionnels, sauf en cas de décès.
+
+<sup>5</sup> L'application des dispositions pénales est réservée.
 
 ###### Art. 20 Gages immobiliers
 
@@ -434,7 +450,11 @@ Décrète:
 
 ###### Art. 53 Contraventions – Soustraction a) Commission
 
-<sup>1</sup> Le débiteur qui, intentionnellement ou par négligence, aura fait en sorte qu'une taxation ne soit pas effectuée alors qu'elle aurait dû l'être, notamment en n'annonçant pas dans le délai légal une opération ou la réalisation d'une condition fondant un prélèvement, aura fait en sorte qu'une taxation définitive soit incomplète ou aura obtenu une restitution illégale ou une remise injustifiée est passible d'une amende allant d'une à quatre fois le montant des droits soustraits.
+<sup>1</sup> Est passible d'une amende allant d'une à quatre fois le montant des droits soustraits le débiteur qui, intentionnellement ou par négligence:
+
+- a) aura fait en sorte qu'une taxation ne soit pas effectuée alors qu'elle aurait dû l'être, notamment en n'annonçant pas dans le délai légal une opération ou la réalisation d'une condition fondant un prélèvement;
+- b) aura fait en sorte qu'une taxation définitive soit incomplète;
+- c) aura obtenu une restitution illégale (art. 48), une remise injustifiée (art. 46) ou une réduction indue de la base de calcul (art. 19a).
 
 <sup>2</sup> Lorsque le débiteur annonce spontanément la soustraction, l'amende est en règle générale réduite jusqu'à la moitié des droits soustraits.
 
@@ -527,6 +547,10 @@ Décrète:
 ###### Art. 67a Droit transitoire relatif à la modification du 16 octobre 2020
 
 <sup>1</sup> L'article 9 al. 1 let. a1, de même que les articles 16a, 30 al. 2a et 60 al. 3 s'appliquent aux opérations passées avant l'entrée en vigueur de la modification du 16 octobre 2020 de la présente loi et ne faisant pas l'objet d'une taxation entrée en force.
+
+###### Art. 67b Droit transitoire relatif à la modification du 6 septembre 2023
+
+<sup>1</sup> Les modifications introduites par la loi du 6 septembre 2023 (ROF 2023_072) s'appliquent aux actes donnant lieu au transfert conclus dès le 1<sup>er</sup> janvier 2024.
 
 ###### Art. 68 Modifications – Loi sur les droits d'enregistrement
 
@@ -669,6 +693,12 @@ BL/AGS 1996 f 185 / d 187
 | 16.10.2020 | Art. 67 | titre modifié | 01.01.2021 | 2020_141 |
 | 16.10.2020 | Art. 67a | introduit | 01.01.2021 | 2020_141 |
 | 05.11.2021 | Art. 9 al. 1, l) | modifié | 01.01.2022 | 2021_144 |
+| 06.09.2023 | Art. 19a | introduit | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 53 al. 1 | modifié | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 53 al. 1, a) | introduit | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 53 al. 1, b) | introduit | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 53 al. 1, c) | introduit | 01.01.2024 | 2023_072 |
+| 06.09.2023 | Art. 67b | introduit | 01.01.2024 | 2023_072 |
 
 # Tableau des modifications – Par article
 
@@ -697,6 +727,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 14 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 15 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 16a | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 19a | introduit | 06.09.2023 | 01.01.2024 | 2023_072 |
 | Art. 24 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 24 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
@@ -731,6 +762,10 @@ BL/AGS 1996 f 185 / d 187
 | Art. 46 | modifié | 07.03.2008 | 01.01.2008 | 2007_090a |
 | Art. 46 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 50 | abrogé | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 53 al. 1 | modifié | 06.09.2023 | 01.01.2024 | 2023_072 |
+| Art. 53 al. 1, a) | introduit | 06.09.2023 | 01.01.2024 | 2023_072 |
+| Art. 53 al. 1, b) | introduit | 06.09.2023 | 01.01.2024 | 2023_072 |
+| Art. 53 al. 1, c) | introduit | 06.09.2023 | 01.01.2024 | 2023_072 |
 | Art. 58 | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 59 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 60 al. 3 | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
@@ -739,6 +774,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 67 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 67 | titre modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 67a | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 67b | introduit | 06.09.2023 | 01.01.2024 | 2023_072 |
 
 [^1]: Actuellement: Grangeneuve ou Service des forêts et de la nature.
 [^2]: Actuellement: Direction des finances.
