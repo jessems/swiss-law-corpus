@@ -3,4089 +3,1275 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/244480/de"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/3443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
-format: "pdf"
+format: "lexwork"
 ---
 
 611.1
 
-Gesetz
-über die Geschäftsführung und den
-Finanzhaushalt des Kantons und deren
-Kontrolle
+Gesetz<br>über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle
+
 (FHG)
-vom 24.06.1980 (Stand 01.09.2023)
+
+vom 24.06.1980 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
-erwägend, dass es notwendig ist, die Grundsätze der Geschäftsführung und
-des Finanzhaushalts des Kantons in einem Gesetz festzuhalten;
+
+erwägend, dass es notwendig ist, die Grundsätze der Geschäftsführung und des Finanzhaushalts des Kantons in einem Gesetz festzuhalten;
+
 eingesehen die Artikel 25, 44, 53, 54 und 58 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1 Geschäftsführung, Finanzhaushalt und Leistungssteuerung *
-1.1 Geltungsbereich und Grundsätze der Geschäftsführung, des
-Finanzhaushalts sowie der Leistungssteuerung *
-Art. 1
+# 1 Geschäftsführung, Finanzhaushalt und Leistungssteuerung \*
 
-Geltungsbereich
+## 1.1 Geltungsbereich und Grundsätze der Geschäftsführung, des Finanzhaushalts sowie der Leistungssteuerung \*
 
-Das vorliegende Gesetz gilt für die Geschäftsführung, den Finanzhaushalt
-und die Leistungssteuerung des Kantons. *
-1
+###### Art. 1 Geltungsbereich
 
-Es ist ebenfalls anwendbar auf die rechtlich oder rechnungsmässig selbständigen Betriebe, Körperschaften, Anstalten und Fonds des Kantons; besondere gesetzliche Vorschriften bleiben vorbehalten.
-2
+<sup>1</sup> Das vorliegende Gesetz gilt für die Geschäftsführung, den Finanzhaushalt und die Leistungssteuerung des Kantons. \*
 
-Art. 2
+<sup>2</sup> Es ist ebenfalls anwendbar auf die rechtlich oder rechnungsmässig selbständigen Betriebe, Körperschaften, Anstalten und Fonds des Kantons; besondere gesetzliche Vorschriften bleiben vorbehalten.
 
-Grundsätze der Geschäftsführung *
+###### Art. 2 Grundsätze der Geschäftsführung \*
 
-Die Verwaltung muss nach den Erfordernissen der Gesetzmässigkeit, der
-Verhältnismässigkeit, der Leistungsfähigkeit und der Zweckmässigkeit handeln.
-1
+<sup>1</sup> Die Verwaltung muss nach den Erfordernissen der Gesetzmässigkeit, der Verhältnismässigkeit, der Leistungsfähigkeit und der Zweckmässigkeit handeln.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Jedes Verwaltungshandeln muss auf einer gesetzlichen Grundlage beruhen.
 
-1
+<sup>3</sup> Der Grundsatz der Verhältnismässigkeit verlangt, dass jeder Verwaltungsakt notwendig und dem angestrebten Zweck angepasst ist.
 
-611.1
-Jedes Verwaltungshandeln muss auf einer gesetzlichen Grundlage beruhen.
-2
+<sup>4</sup> Der Grundsatz der Leistungsfähigkeit und der Zweckmässigkeit verlangt eine entsprechende Wahl und Organisation der Verwaltungsmittel, die eine bestmögliche Geschäftsführung gewährleisten.
 
-Der Grundsatz der Verhältnismässigkeit verlangt, dass jeder Verwaltungsakt notwendig und dem angestrebten Zweck angepasst ist.
-3
+###### Art. 3 Grundsätze des Finanzhaushalts \*
 
-Der Grundsatz der Leistungsfähigkeit und der Zweckmässigkeit verlangt eine entsprechende Wahl und Organisation der Verwaltungsmittel, die eine
-bestmögliche Geschäftsführung gewährleisten.
-4
+<sup>1</sup> Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Dringlichkeit, der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, des Verbots der Zweckbindung von Hauptsteuern und der Wirkungsorientierung. Diese bedeuten: \*
 
-Art. 3
+- a) \* Gesetzmässigkeit: jede öffentliche Ausgabe bedarf einer Rechtsgrundlage. Als Rechtsgrundlagen gelten: eine verfassungsmässige oder gesetzliche Bestimmung, ein Gerichtsentscheid, ein Volksentscheid oder ein Beschluss des Parlaments, der dem Referendum untersteht;
+- b) \* Haushaltsgleichgewicht: die Budgets und die Jahresrechnungen sollen einen Ertragsüberschuss und einen Finanzierungsüberschuss ausweisen, entsprechend den gesetzlichen Bestimmungen von Artikel 25 der Kantonsverfassung und des entsprechenden Gesetzes;
+- c) \* Sparsamkeit: zu tätigende Ausgaben müssen notwendig und tragbar sein. Bei der Vorbereitung eines Erlasses hat die Behörde die finanziellen Auswirkungen und die Folgekosten zu beurteilen. In der Botschaft des Staatsrates an den Grossen Rat sind die entsprechenden Ausgaben zu begründen;
+- d) \* Dringlichkeit: die Ausgaben sind in der Reihenfolge ihrer Dringlichkeit zu tätigen;
+- e) \* Wirtschaftlichkeit: für jedes Vorhaben ist jene Variante zu wählen, die bei gegebener Zielsetzung die wirtschaftlich günstigste Lösung gewährleistet;
+- f) \* Verursacherprinzip: der Nutzniesser besonderer Leistungen und der Verursacher besonderer Kosten haben in der Regel die zumutbaren Kosten zu tragen. Bei der Kostenüberwälzung wird insbesondere auf die sozialen und wirtschaftlichen Verhältnisse der Betroffenen Rücksicht genommen. Art und Ausmass der Kostenbeteiligung sind in der Gesetzgebung festgelegt;
+- g) \* Vorteilsabgeltung: für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus dem Vorteil entsprechende Beträge einzufordern, deren Höhe die Kosten nicht übersteigen darf;
+- h) \* Verbot der Zweckbindung von Hauptsteuern: zur Deckung einzelner Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren Abschreibung bestimmter Ausgaben dürfen keine festen Anteile der Hauptsteuern verwendet werden;
+- i) \* Wirkungsorientierung: die finanziellen Entscheidungen sind auf ihre Wirkung hin auszurichten. Die Wirkung einer Ausgabe muss anhand von Indikatoren bezogen auf die Zielerreichung und das Kosten-Leistungs-Verhältnis gemessen werden können.
 
-Grundsätze des Finanzhaushalts *
+<sup>2</sup> … \*
 
-Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Dringlichkeit, der
-Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, des Verbots der Zweckbindung von Hauptsteuern und der Wirkungsorientierung.
-Diese bedeuten: *
-1
+<sup>3</sup> … \*
 
-a) * Gesetzmässigkeit: jede öffentliche Ausgabe bedarf einer Rechtsgrundlage. Als Rechtsgrundlagen gelten: eine verfassungsmässige oder gesetzliche Bestimmung, ein Gerichtsentscheid, ein Volksentscheid oder
-ein Beschluss des Parlaments, der dem Referendum untersteht;
-b) * Haushaltsgleichgewicht: die Budgets und die Jahresrechnungen sollen
-einen Ertragsüberschuss und einen Finanzierungsüberschuss ausweisen, entsprechend den gesetzlichen Bestimmungen von Artikel 25 der
-Kantonsverfassung und des entsprechenden Gesetzes;
-c) * Sparsamkeit: zu tätigende Ausgaben müssen notwendig und tragbar
-sein. Bei der Vorbereitung eines Erlasses hat die Behörde die finanziellen Auswirkungen und die Folgekosten zu beurteilen. In der Botschaft des Staatsrates an den Grossen Rat sind die entsprechenden
-Ausgaben zu begründen;
-d) * Dringlichkeit: die Ausgaben sind in der Reihenfolge ihrer Dringlichkeit
-zu tätigen;
-e) * Wirtschaftlichkeit: für jedes Vorhaben ist jene Variante zu wählen, die
-bei gegebener Zielsetzung die wirtschaftlich günstigste Lösung
-gewährleistet;
-f) * Verursacherprinzip: der Nutzniesser besonderer Leistungen und der
-Verursacher besonderer Kosten haben in der Regel die zumutbaren
-Kosten zu tragen. Bei der Kostenüberwälzung wird insbesondere auf
-die sozialen und wirtschaftlichen Verhältnisse der Betroffenen Rücksicht genommen. Art und Ausmass der Kostenbeteiligung sind in der
-Gesetzgebung festgelegt;
+<sup>4</sup> … \*
 
-2
+<sup>5</sup> … \*
 
-611.1
-g) * Vorteilsabgeltung: für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus dem Vorteil entsprechende Beträge einzufordern, deren Höhe
-die Kosten nicht übersteigen darf;
-h) * Verbot der Zweckbindung von Hauptsteuern: zur Deckung einzelner
-Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren
-Abschreibung bestimmter Ausgaben dürfen keine festen Anteile der
-Hauptsteuern verwendet werden;
-i) * Wirkungsorientierung: die finanziellen Entscheidungen sind auf ihre
-Wirkung hin auszurichten. Die Wirkung einer Ausgabe muss anhand
-von Indikatoren bezogen auf die Zielerreichung und das Kosten-Leistungs-Verhältnis gemessen werden können.
-2
+<sup>6</sup> … \*
 
-…*
+<sup>7</sup> … \*
 
-3
+###### Art. 3a \* Grundsätze der Leistungssteuerung
 
-…*
+<sup>1</sup> Alle von der Verwaltung erbrachten Leistungen müssen auf einer gesetzlichen Grundlage beruhen.
 
-4
+<sup>2</sup> Gemäss dem Grundsatz der Transparenz sind alle Leistungen der Verwaltung klar zu identifizieren und zu definieren. Zu diesem Zweck sind insbesondere die zu erwarteten Wirkungen und Resultate der Leistungen sowie der zu ihrer Realisierung notwendige Einsatz von Personal- und Finanzressourcen aufzuzeigen.
 
-…*
+<sup>3</sup> Der Grundsatz der Qualität verlangt, dass die Leistungen den rechtmässigen Bedürfnissen und Erwartungen der Leistungsbezüger entsprechen, dass die Leistungsumsetzung geplant, kontrolliert und beurteilt wird und dass bei Abweichungen Verbesserungsmassnahmen ergriffen werden.
 
-5
+<sup>4</sup> Der Grundsatz der Wirksamkeit besagt, dass die Leistungen einem tatsächlichen Bedarf entsprechen und dass mit dem Leistungseinsatz die erwarteten Wirkungen und Resultate erreicht werden.
 
-…*
+###### Art. 4 Zusammenarbeit
 
-6
+<sup>1</sup> Dem Staatsrat obliegt die finanzpolitische, finanzwirtschaftliche und finanztechnische Zusammenarbeit mit den Gemeinden und Gemeindeverbänden, den Kantonen und dem Bund.
 
-…*
+<sup>2</sup> Er fördert die Angleichung der Vorschriften über die öffentlichen Finanzhaushalte namentlich betreffend das Rechnungswesen und die Finanzplanung.
 
-7
+## 1.2 Grundsätze und Aufbau des Rechnungswesens
 
-…*
+###### Art. 5 Grundsätze für die Buchführung \*
 
-Art. 3a *
+<sup>1</sup> Die Buchführung erfasst chronologisch und systematisch die Geschäftsvorfälle gegen aussen sowie die internen Verrechnungen. \*
 
-Grundsätze der Leistungssteuerung
+<sup>2</sup> Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit. Diese bedeuten: \*
 
-Alle von der Verwaltung erbrachten Leistungen müssen auf einer gesetzlichen Grundlage beruhen.
-1
+- a) \* Vollständigkeit: alle Finanzvorfälle und Buchungstatbestände sind lückenlos und periodengerecht zu erfassen. Von einer direkten Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches ist abzusehen;
+- b) \* Richtigkeit: die Buchungen müssen den Tatsachen entsprechen und sind weisungsgemäss vorzunehmen;
+- c) \* Rechtzeitigkeit: die Buchhaltung ist aktuell zu halten und der Geldverkehr tagesaktuell zu erfassen. Die Vorgänge sind chronologisch festzuhalten;
+- d) \* Nachprüfbarkeit: die Vorgänge sind klar und verständlich zu erfassen. Korrekturen sind zu kennzeichnen und Buchungen durch Belege nachzuweisen.
 
-Gemäss dem Grundsatz der Transparenz sind alle Leistungen der Verwaltung klar zu identifizieren und zu definieren. Zu diesem Zweck sind insbesondere die zu erwarteten Wirkungen und Resultate der Leistungen sowie
-der zu ihrer Realisierung notwendige Einsatz von Personal- und Finanzressourcen aufzuzeigen.
-2
+###### Art. 5a \* Grundsätze für die Rechnungslegung
 
-Der Grundsatz der Qualität verlangt, dass die Leistungen den rechtmässigen Bedürfnissen und Erwartungen der Leistungsbezüger entsprechen,
-dass die Leistungsumsetzung geplant, kontrolliert und beurteilt wird und
-dass bei Abweichungen Verbesserungsmassnahmen ergriffen werden.
-3
+<sup>1</sup> Die Rechnungslegung soll ein Bild des Finanzhaushalts zeigen, das der tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht.
 
-Der Grundsatz der Wirksamkeit besagt, dass die Leistungen einem tatsächlichen Bedarf entsprechen und dass mit dem Leistungseinsatz die erwarteten Wirkungen und Resultate erreicht werden.
-4
+<sup>2</sup> Die Rechnungslegung richtet sich nach den Grundsätzen der Bruttodarstellung, der Periodenabgrenzung, der Fortführung, der Wesentlichkeit, der Verständlichkeit, der Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit. Diese bedeuten:
 
-3
+- a) Bruttodarstellung: Aufwände und Erträge, Aktiven und Passiven sowie Investitionsausgaben und Investitionseinnahmen sind im Budget getrennt voreinander, ohne gegenseitige Verrechnung, und in voller Höhe auszuweisen;
+- b) Periodenabgrenzung: die Aufwände und Erträge der Erfolgsrechnung sowie die Investitionsausgaben und -einnahmen sind in derjenigen Periode zu erfassen, in der sie generiert werden. Die Bilanz ist als Stichtagsrechnung zu führen;
+- c) Fortführung: bei der Rechnungslegung ist von einer Fortführung der Staatstätigkeit auszugehen;
+- d) Wesentlichkeit: Sämtliche Informationen, die für eine rasche und umfassende Beurteilung der Vermögens-, Finanz- und Ertragslage notwendig sind, werden offen gelegt;
+- e) Verständlichkeit: die Informationen müssen klar und verständlich sein;
+- f) Zuverlässigkeit: die Informationen sollen sachlich richtig und zuverlässig sein (Richtigkeit). Der wirtschaftliche Gehalt soll die Abbildung der Rechnungslegung bestimmen (wirtschaftliche Betrachtungsweise). Die Informationen sollen willkürfrei und wertfrei dargestellt werden (Neutralität). Die Darstellung soll nach dem Vorsichtsprinzip erfolgen (Vorsicht). Es sollen keine wichtigen Informationen ausser Acht gelassen werden (Vollständigkeit);
+- g) Vergleichbarkeit: die Rechnungen des Kantons und der Verwaltungseinheiten sollen sowohl untereinander als auch über die Zeit hinweg vergleichbar sein;
+- h) Stetigkeit: die Grundsätze der Rechnungslegung sollen soweit als möglich über einen längeren Zeitraum unverändert bleiben.
 
-611.1
-Art. 4
+<sup>3</sup> Belege werden zusammen mit der Buchhaltung während zehn Jahren aufbewahrt. Vorbehalten bleiben weitergehende Vorschriften in der Spezialgesetzgebung.
 
-Zusammenarbeit
+###### Art. 5b \* Grundsatz der Konsolidierung
 
-Dem Staatsrat obliegt die finanzpolitische, finanzwirtschaftliche und finanztechnische Zusammenarbeit mit den Gemeinden und Gemeindeverbänden,
-den Kantonen und dem Bund.
-1
+<sup>1</sup> Zum Konsolidierungskreis gehören die gesetzgebende Gewalt (Legislative), die ausführende Gewalt (Exekutive) und die rechtsprechende Gewalt (Judikative) sowie die Departemente und Dienststellen der Kantonsverwaltung.
 
-Er fördert die Angleichung der Vorschriften über die öffentlichen Finanzhaushalte namentlich betreffend das Rechnungswesen und die Finanzplanung.
-2
+<sup>2</sup> Sie werden alle nach der Methode der Vollkonsolidierung in die Jahresrechnung integriert.
 
-1.2 Grundsätze und Aufbau des Rechnungswesens
-Art. 5
+<sup>3</sup> Selbstständige Anstalten sowie weitere Behörden und Organisationen, die mindestens eines der folgenden Merkmale aufweisen, werden im Beteiligungs- und Gewährleistungsspiegel im Anhang der Jahresrechnung aufgeführt:
 
-Grundsätze für die Buchführung *
+- a) der Staat Wallis ist Träger dieser Organisationen;
+- b) der Staat Wallis ist in massgeblicher Weise an diesen Organisationen beteiligt.
 
-Die Buchführung erfasst chronologisch und systematisch die Geschäftsvorfälle gegen aussen sowie die internen Verrechnungen. *
-1
+###### Art. 6 Bilanz \*
 
-Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der
-Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit. Diese bedeuten: *
-2
+<sup>1</sup> In der Bilanz werden die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände einander gegenübergestellt. \*
 
-a) * Vollständigkeit: alle Finanzvorfälle und Buchungstatbestände sind
-lückenlos und periodengerecht zu erfassen. Von einer direkten Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches
-ist abzusehen;
-b) * Richtigkeit: die Buchungen müssen den Tatsachen entsprechen und
-sind weisungsgemäss vorzunehmen;
-c) * Rechtzeitigkeit: die Buchhaltung ist aktuell zu halten und der Geldverkehr tagesaktuell zu erfassen. Die Vorgänge sind chronologisch festzuhalten;
-d) * Nachprüfbarkeit: die Vorgänge sind klar und verständlich zu erfassen.
-Korrekturen sind zu kennzeichnen und Buchungen durch Belege nachzuweisen.
-Art. 5a *
+<sup>2</sup> Die Bilanz gliedert sich nach dem Kontenrahmen des Harmonisierten Rechnungslegungsmodells für die öffentlichen Institutionen. \*
 
-Grundsätze für die Rechnungslegung
+###### Art. 7 Aktiven
 
-Die Rechnungslegung soll ein Bild des Finanzhaushalts zeigen, das der
-tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht.
-1
+<sup>1</sup> Die Aktiven setzen sich aus dem Finanz- und dem Verwaltungsvermögen zusammen. \*
 
-4
+<sup>2</sup> … \*
 
-611.1
-Die Rechnungslegung richtet sich nach den Grundsätzen der Bruttodarstellung, der Periodenabgrenzung, der Fortführung, der Wesentlichkeit, der Verständlichkeit, der Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit.
-Diese bedeuten:
-2
+<sup>3</sup> Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
 
-a)
+<sup>4</sup> Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen. Es sind dies insbesondere die Investitionen und die Investitionsbeiträge.
 
-b)
+###### Art. 8 Passiven
 
-c)
-d)
+<sup>1</sup> Die Passiven werden in Fremdkapital und Eigenkapital gegliedert. \*
 
-e)
-f)
+<sup>2</sup> Rückstellungen, die in den Passiven bilanziert werden, werden für bestehende Verpflichtungen gebildet, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses ungewiss sind. \*
 
-g)
+###### Art. 9 Spezialfinanzierungen \*
 
-h)
+<sup>1</sup> Die Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe sowie weitere Fonds und Schenkungen, die dem Staat zur Erfüllung öffentlicher oder gemeinnütziger Aufgaben übertragen wurden. \*
 
-Bruttodarstellung: Aufwände und Erträge, Aktiven und Passiven sowie
-Investitionsausgaben und Investitionseinnahmen sind im Budget getrennt voreinander, ohne gegenseitige Verrechnung, und in voller Höhe auszuweisen;
-Periodenabgrenzung: die Aufwände und Erträge der Erfolgsrechnung
-sowie die Investitionsausgaben und -einnahmen sind in derjenigen Periode zu erfassen, in der sie generiert werden. Die Bilanz ist als Stichtagsrechnung zu führen;
-Fortführung: bei der Rechnungslegung ist von einer Fortführung der
-Staatstätigkeit auszugehen;
-Wesentlichkeit: Sämtliche Informationen, die für eine rasche und umfassende Beurteilung der Vermögens-, Finanz- und Ertragslage notwendig sind, werden offen gelegt;
-Verständlichkeit: die Informationen müssen klar und verständlich sein;
-Zuverlässigkeit: die Informationen sollen sachlich richtig und zuverlässig sein (Richtigkeit). Der wirtschaftliche Gehalt soll die Abbildung der
-Rechnungslegung bestimmen (wirtschaftliche Betrachtungsweise). Die
-Informationen sollen willkürfrei und wertfrei dargestellt werden (Neutralität). Die Darstellung soll nach dem Vorsichtsprinzip erfolgen (Vorsicht). Es sollen keine wichtigen Informationen ausser Acht gelassen
-werden (Vollständigkeit);
-Vergleichbarkeit: die Rechnungen des Kantons und der Verwaltungseinheiten sollen sowohl untereinander als auch über die Zeit hinweg
-vergleichbar sein;
-Stetigkeit: die Grundsätze der Rechnungslegung sollen soweit als
-möglich über einen längeren Zeitraum unverändert bleiben.
+<sup>2</sup> Aufwand und Ertrag der Spezialfinanzierungen werden in der Erfolgsrechnung, Investitionsausgaben und -einnahmen in der Investitionsrechnung verbucht. Saldi von Spezialfinanzierungen werden bilanziert. \*
 
-Belege werden zusammen mit der Buchhaltung während zehn Jahren aufbewahrt. Vorbehalten bleiben weitergehende Vorschriften in der Spezialgesetzgebung.
-3
+###### Art. 10 Gewährleistung \*
 
-Art. 5b *
+<sup>1</sup> Eventualverbindlichkeiten, bei denen der Kanton zugunsten Dritter eine Verpflichtung eingeht, insbesondere Bürgschaften und Garantieverpflichtungen, sind gemäss Artikel 15b im Gewährleistungsspiegel im Anhang aufzuführen. \*
 
-Grundsatz der Konsolidierung
+<sup>2</sup> Ebenso sind sonstige Sachverhalte mit Eventualcharakter aufzuführen, falls diese nicht als Rückstellungen verbucht wurden. \*
 
-Zum Konsolidierungskreis gehören die gesetzgebende Gewalt (Legislative), die ausführende Gewalt (Exekutive) und die rechtsprechende Gewalt
-(Judikative) sowie die Departemente und Dienststellen der Kantonsverwaltung.
-1
+###### Art. 11 Bewertungsgrundsätze der Bilanz \*
 
-5
+<sup>1</sup> Das Fremdkapital und das Finanzvermögen werden zum Nominalwert bewertet. \*
 
-611.1
-Sie werden alle nach der Methode der Vollkonsolidierung in die Jahresrechnung integriert.
-2
+<sup>2</sup> Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bilanziert. Entsteht kein Aufwand, wird der Verkehrswert zum Zeitpunkt des Zugangs bilanziert. \*
 
-Selbstständige Anstalten sowie weitere Behörden und Organisationen, die
-mindestens eines der folgenden Merkmale aufweisen, werden im Beteiligungs- und Gewährleistungsspiegel im Anhang der Jahresrechnung aufgeführt:
-3
+<sup>3</sup> Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt. \*
 
-a)
-b)
+<sup>4</sup> Anlagen im Verwaltungsvermögen werden zu Anschaffungs- beziehungsweise Herstellungskosten bilanziert. Entstehen keine Kosten beziehungsweise wurde kein Preis bezahlt, wird der Verkehrswert als Anschaffungskosten bilanziert. \*
 
-der Staat Wallis ist Träger dieser Organisationen;
-der Staat Wallis ist in massgeblicher Weise an diesen Organisationen
-beteiligt.
+<sup>5</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben. \*
 
-Art. 6
+###### Art. 12 Finanzierung \*
 
-Bilanz *
+<sup>1</sup> Die Finanzierung umfasst die Erfolgsrechnung, ohne die Abschreibungen des Verwaltungsvermögens, sowie die Investitionsrechnung. \*
 
-In der Bilanz werden die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände einander gegenübergestellt. *
-1
+<sup>2</sup> Der Finanzierungssaldo stellt den Finanzierungsüberschuss oder den Finanzierungsfehlbetrag dar. \*
 
-Die Bilanz gliedert sich nach dem Kontenrahmen des Harmonisierten
-Rechnungslegungsmodells für die öffentlichen Institutionen. *
-2
+<sup>3</sup> … \*
 
-Art. 7
+###### Art. 13 Erfolgsrechnung \*
 
-Aktiven
+<sup>1</sup> Die Erfolgsrechnung weist für die Rechnungsperiode die Erträge und Aufwände des Staates aus. \*
 
-Die Aktiven setzen sich aus dem Finanz- und dem Verwaltungsvermögen
-zusammen. *
-1
+<sup>2</sup> Sie gliedert sich nach dem Kontenrahmen des Harmonisierten Rechnungslegungsmodells für die öffentlichen Gemeinwesen. \*
 
-2
+<sup>3</sup> Die Erfolgsrechnung weist auf der ersten Stufe das operative und der zweite Stufe das ausserordentliche Ergebnis jeweils mit dem Aufwand- beziehungsweise dem Ertragsüberschuss aus, ferner das Gesamtergebnis, welches das Eigenkapital verändert. \*
 
-…*
+<sup>4</sup> Aufwand und Ertrag gelten als ausserordentlich: \*
 
-Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
-3
+- a) wenn mit ihnen in keiner Art und Weise gerechnet werden konnte, sie sich jeglicher Einflussnahme und Kontrolle entziehen und sie nicht zum operativen Bereich gehören;
+- b) wenn es sich um zusätzliche Abschreibungen, die Abtragung des Bilanzfehlbetrags sowie Einlagen in und Entnahmen aus dem Eigenkapital handelt.
 
-Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar
-der öffentlichen Aufgabenerfüllung dienen. Es sind dies insbesondere die Investitionen und die Investitionsbeiträge.
-4
+###### Art. 14 Abschreibung des Verwaltungsvermögens - Zusätzliche Abschreibungen auf dem Verwaltungsvermögen \*
 
-Art. 8
-1
+<sup>1</sup> Das Verwaltungsvermögen wird nach dem Grundsatz einer finanz- und volkswirtschaftlich angemessenen Selbstfinanzierung der Investitionsausgaben abgeschrieben. \*
 
-Passiven
+<sup>2</sup> Auf Darlehen und Beteiligungen sind nach kaufmännischen Grundsätzen Abschreibungen vorzunehmen.
 
-Die Passiven werden in Fremdkapital und Eigenkapital gegliedert. *
+<sup>3</sup> Für die Abschreibungen der Anstalten und Betriebe gelten die entsprechenden Sonderbestimmungen.
 
-Rückstellungen, die in den Passiven bilanziert werden, werden für bestehende Verpflichtungen gebildet, bei denen der Zeitpunkt der Erfüllung oder
-die Höhe des künftigen Mittelabflusses ungewiss sind. *
-2
+<sup>4</sup> Soweit es die Finanz- und Konjunkturlage erlauben, sind zusätzliche Abschreibungen vorzunehmen. Sie müssen als ausserordentlicher Aufwand verbucht werden. Die freigesetzten Mittel sind nach Möglichkeit für die Schuldenrückzahlung zu verwenden. \*
 
-6
+###### Art. 15 Investitionsrechnung
 
-611.1
-Art. 9
+<sup>1</sup> Die Investitionsrechnung enthält jene Finanzvorfälle, die bedeutende eigene oder subventionierte Vermögenswerte mit mehrjähriger Nutzungsdauer schaffen.
 
-Spezialfinanzierungen *
+<sup>2</sup> In der Investitionsrechnung werden die Investitionsausgaben und -einnahmen des Staates für die Rechnungsperiode ausgewiesen. \*
 
-Die Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe sowie weitere Fonds und Schenkungen,
-die dem Staat zur Erfüllung öffentlicher oder gemeinnütziger Aufgaben übertragen wurden. *
-1
+<sup>3</sup> Die Investitionsrechnung ist nach dem Kontenrahmen des Harmonisierten Rechnungslegungsmodells gegliedert. \*
 
-Aufwand und Ertrag der Spezialfinanzierungen werden in der Erfolgsrechnung, Investitionsausgaben und -einnahmen in der Investitionsrechnung verbucht. Saldi von Spezialfinanzierungen werden bilanziert. *
-2
+<sup>4</sup> Investitionsausgaben und Investitionseinnahmen gelten als ausserordentlich, wenn mit ihnen in keiner Art und Weise gerechnet werden konnte, sie sich der Einflussnahme und Kontrolle entziehen und sie nicht zum operativen Bereich gehören. \*
 
-Art. 10
+<sup>5</sup> Die Investitionen sind gemäss Artikel 15b Gegenstand des Anhanges zur Jahresrechnung. \*
 
-Gewährleistung *
+## 1.2a … \*
 
-Eventualverbindlichkeiten, bei denen der Kanton zugunsten Dritter eine
-Verpflichtung eingeht, insbesondere Bürgschaften und Garantieverpflichtungen, sind gemäss Artikel 15b im Gewährleistungsspiegel im Anhang aufzuführen. *
-1
+###### Art. 15a \* Geldflussrechnung \*
 
-Ebenso sind sonstige Sachverhalte mit Eventualcharakter aufzuführen,
-falls diese nicht als Rückstellungen verbucht wurden. *
-2
+<sup>1</sup> Die Geldflussrechnung gibt Auskunft über die Herkunft und die Verwendung der Liquidität. \*
 
-Art. 11
+<sup>2</sup> Die Geldflussrechnung ist in drei Stufen gegliedert. Die erste Stufe zeigt den Geldfluss aus operativer Tätigkeit auf. Die zweite Stufe zeigt den Geldfluss aus Investitions- und Anlagentätigkeit auf. Die dritte Stufe zeigt den Geldfluss aus Finanzierungstätigkeit auf. \*
 
-Bewertungsgrundsätze der Bilanz *
+<sup>3</sup> … \*
 
-Das Fremdkapital und das Finanzvermögen werden zum Nominalwert bewertet. *
-1
+###### Art. 15b \* Anhang der Jahresrechnung \*
 
-Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bilanziert. Entsteht kein Aufwand, wird der Verkehrswert
-zum Zeitpunkt des Zugangs bilanziert. *
-2
+<sup>1</sup> Der Anhang der Jahresrechnung: \*
 
-Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt. *
-3
+- a) \* nennt das auf die Rechnungslegung anzuwendende Regelwerk und begründet Abweichungen;
+- b) \* fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Grundsätze zur Bilanzierung und Bewertung (insbesondere Abschreibungsmethoden und -sätze) zusammen;
+- c) \* enthält den Eigenkapitalnachweis;
+- d) \* enthält den Rückstellungsspiegel;
+- e) \* enthält den Beteiligungs- und Gewährleistungsspiegel;
+- f) \* zeigt Einzelheiten über Kapitalanlagen in einem Anlagenspiegel auf;
+- g) \* enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung sind.
 
-Anlagen im Verwaltungsvermögen werden zu Anschaffungs- beziehungsweise Herstellungskosten bilanziert. Entstehen keine Kosten beziehungsweise wurde kein Preis bezahlt, wird der Verkehrswert als Anschaffungskosten
-bilanziert. *
-4
+<sup>2</sup> … \*
 
-Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben. *
-5
+<sup>3</sup> … \*
 
-Art. 12
+## 1.2b Grundsätze und Struktur der Führung über Leistungsaufträge
 
-Finanzierung *
+###### Art. 15c \* Grundsätze \*
 
-Die Finanzierung umfasst die Erfolgsrechnung, ohne die Abschreibungen
-des Verwaltungsvermögens, sowie die Investitionsrechnung. *
-1
+<sup>1</sup> Die politischen, strategischen und operativen Leistungsaufträge jeder Organisationseinheit werden im Rahmen der integrierten Mehrjahresplanung und des Budgets festgelegt. \*
 
-7
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-611.1
-Der Finanzierungssaldo stellt den Finanzierungsüberschuss oder den Finanzierungsfehlbetrag dar. *
-2
+<sup>2</sup> Die Controllingberichte werden zusammen mit der Rechnung erstellt und zeigen auf, wie die Leistungsaufträge auf den drei Ebenen umgesetzt wurden. \*
 
-3
+<sup>3</sup> Die integrierte Mehrjahresplanung sowie die politischen, strategischen und operativen Leistungsaufträge und die entsprechenden Controllingberichte sind die grundlegenden Instrumente der Staats- und Verwaltungsführung. \*
 
-…*
+###### Art. 15d \* Leistungsaufträge \*
 
-Art. 13
+<sup>1</sup> Die politischen Leistungsaufträge: \*
 
-Erfolgsrechnung *
+- a) \* werden zwischen dem Grossen Rat und dem Staatsrat festgelegt und sind Bestandteil der integrierten Mehrjahresplanung und des Budgets;
+- b) \* setzen sich aus den politischen Zielen, die von jeder Organisationseinheit zu erreichen sind, zusammen;
+- c) \* bestimmen, welche Wirkungen und Resultate der Staat und seine Verwaltung mittels der übertragenen Leistungen zu erzielen haben.
 
-Die Erfolgsrechnung weist für die Rechnungsperiode die Erträge und Aufwände des Staates aus. *
-1
+<sup>2</sup> Die strategischen Leistungsaufträge: \*
 
-Sie gliedert sich nach dem Kontenrahmen des Harmonisierten Rechnungslegungsmodells für die öffentlichen Gemeinwesen. *
-2
+- a) \* werden zwischen dem Staatsrat und den Departementen in Ableitung der politischen Leistungsaufträge festgelegt;
+- b) \* setzen sich aus den Produktegruppen zusammen;
+- c) \* präzisieren die Hauptachsen und Schwerpunkte der Umsetzung der politischen Ziele, die mit dem Grossrat vereinbart wurden.
 
-Die Erfolgsrechnung weist auf der ersten Stufe das operative und der zweite Stufe das ausserordentliche Ergebnis jeweils mit dem Aufwand- beziehungsweise dem Ertragsüberschuss aus, ferner das Gesamtergebnis, welches das Eigenkapital verändert. *
-3
+<sup>3</sup> Die operativen Leistungsaufträge: \*
 
-4
+- a) \* werden zwischen den Departementen, den Dienststellen und Institutionen in Ableitung der strategischen Leistungsaufträge festgelegt;
+- b) \* setzen sich aus den Produkten zusammen, die sich operativ aus den strategischen Vorgaben des Staatsrates auf der Ebene der Produktegruppen ableiten;
+- c) \* präzisieren die von den Dienststellen und Institutionen zu erbringenden Resultate.
 
-Aufwand und Ertrag gelten als ausserordentlich: *
+<sup>4</sup> … \*
 
-a)
+###### Art. 15e \* Struktur der Leistungsaufträge
 
-b)
+<sup>1</sup> Für jedes politische Ziel, jede Produktegruppe und jedes Produkt werden auf den drei Auftragsebenen folgende Elemente stufenspezifisch festgelegt:
 
-wenn mit ihnen in keiner Art und Weise gerechnet werden konnte, sie
-sich jeglicher Einflussnahme und Kontrolle entziehen und sie nicht
-zum operativen Bereich gehören;
-wenn es sich um zusätzliche Abschreibungen, die Abtragung des Bilanzfehlbetrags sowie Einlagen in und Entnahmen aus dem Eigenkapital handelt.
+- a) die zu erreichenden Ziele;
+- b) die prioritären Leistungen (Prioritäten);
+- c) die Kriterien (Indikatoren) zur Bestimmung der Leistungsqualität und des Leistungseinsatzes sowie zur Beurteilung der Zielerreichung;
+- d) die Finanz- und Personalressourcen, die zur Realisierung der festgelegten Ziele, Prioritäten und Indikatoren notwendig sind.
 
-Art. 14
+###### Art. 15f \* Controlling
 
-Abschreibung des Verwaltungsvermögens - Zusätzliche
-Abschreibungen auf dem Verwaltungsvermögen *
+<sup>1</sup> Das Controlling fasst alle Tätigkeiten, die sich mit der Definition, der Umsetzungskontrolle und der Verbesserung der Leistungsaufträge auf den drei Führungsebenen befassen, zusammen.
 
-Das Verwaltungsvermögen wird nach dem Grundsatz einer finanz- und
-volkswirtschaftlich angemessenen Selbstfinanzierung der Investitionsausgaben abgeschrieben. *
-1
+<sup>2</sup> Es befasst sich mit den Leistungen, den Prozessen und Finanz- und Personalressourcen.
 
-Auf Darlehen und Beteiligungen sind nach kaufmännischen Grundsätzen
-Abschreibungen vorzunehmen.
-2
+<sup>3</sup> Die Controllingorgane sind auf der Ebene des Staatsrates, der Departmente und der Dienststellen angesiedelt.
 
-Für die Abschreibungen der Anstalten und Betriebe gelten die entsprechenden Sonderbestimmungen.
-3
+<sup>4</sup> Die Tätigkeiten, die Verantwortung und die Organisation des Controllings werden in einer Verordnung genauer geregelt.
 
-Soweit es die Finanz- und Konjunkturlage erlauben, sind zusätzliche
-Abschreibungen vorzunehmen. Sie müssen als ausserordentlicher Aufwand
-verbucht werden. Die freigesetzten Mittel sind nach Möglichkeit für die
-Schuldenrückzahlung zu verwenden. *
-4
+## 1.3 Ausgaben- und Kreditarten \*
 
-8
+###### Art. 16 \* Gebundene Ausgaben
 
-611.1
-Art. 15
+<sup>1</sup> Eine Ausgabe gilt als gebunden:
 
-Investitionsrechnung
+- a) wenn der Grundsatz und der Betrag der Ausgabe durch eine gesetzliche Bestimmung oder ein Urteil vorgeschrieben sind;
+- b) wenn sie für die Erfüllung einer gesetzlich vorgeschriebenen Verwaltungsaufgabe absolut unentbehrlich ist;
+- c) wenn sie sich zwingend aus dem Vollzug eines Vertrages ergibt, der durch das zuständige Organ genehmigt wurde;
+- d) wenn sie zur Finanzierung der Arbeiten zur Werterhaltung bestehender Gebäude und zur Modernisierung der Ausstattung notwendig ist;
+- e) wenn sie zur Deckung der Mietkosten für bestehende Verwaltungseinheiten, die sich bereits in gemieteten Lokalitäten befinden, notwendig ist;
+- f) wenn sie für den Ersatz von bestehenden, technisch veralteten oder defekten Ausstattungen und Installationen notwendig ist.
 
-Die Investitionsrechnung enthält jene Finanzvorfälle, die bedeutende eigene oder subventionierte Vermögenswerte mit mehrjähriger Nutzungsdauer
-schaffen.
-1
+<sup>2</sup> …
 
-In der Investitionsrechnung werden die Investitionsausgaben und -einnahmen des Staates für die Rechnungsperiode ausgewiesen. *
-2
+<sup>3</sup> …
 
-Die Investitionsrechnung ist nach dem Kontenrahmen des Harmonisierten
-Rechnungslegungsmodells gegliedert. *
-3
+<sup>4</sup> …
 
-Investitionsausgaben und Investitionseinnahmen gelten als ausserordentlich, wenn mit ihnen in keiner Art und Weise gerechnet werden konnte, sie
-sich der Einflussnahme und Kontrolle entziehen und sie nicht zum operativen Bereich gehören. *
-4
+###### Art. 16a \* Neue Ausgaben
 
-Die Investitionen sind gemäss Artikel 15b Gegenstand des Anhanges zur
-Jahresrechnung. *
-5
+<sup>1</sup> Eine Ausgabe gilt als neue Ausgabe:
 
-1.2a … *
-Art. 15a * Geldflussrechnung *
-Die Geldflussrechnung gibt Auskunft über die Herkunft und die Verwendung der Liquidität. *
-1
+- a) wenn dem für die Gewährung der Ausgabenbewilligung zuständigen Organ in Bezug auf den Ausgabenbetrag, den Zeitpunkt der Zahlung oder andere wesentliche Vollzugsmodalitäten eine verhältnismässig grosse Handlungsfreiheit zusteht;
+- b) wenn ein Gesetz die Ausgabe als neue Ausgabe bezeichnet.
 
-Die Geldflussrechnung ist in drei Stufen gegliedert. Die erste Stufe zeigt
-den Geldfluss aus operativer Tätigkeit auf. Die zweite Stufe zeigt den Geldfluss aus Investitions- und Anlagentätigkeit auf. Die dritte Stufe zeigt den
-Geldfluss aus Finanzierungstätigkeit auf. *
-2
+###### Art. 17 \* Verpflichtungskredit
 
-3
+<sup>1</sup> Der Verpflichtungskredit ist eine Ermächtigung, bis zu einer bestimmten Summe für einen bestimmten Zweck finanzielle Verpflichtungen einzugehen. Er ist insbesondere für Ausgaben anzufordern, deren Abwicklung sich über mehrere Jahre erstreckt; dies gilt insbesondere für Investitionen, Betriebs- und Investitionsbeiträge sowie Eventualverpflichtungen.
 
-…*
+<sup>2</sup> Verpflichtungskredite werden als Rahmen- oder Objektkredite bewilligt.
 
-Art. 15b * Anhang der Jahresrechnung *
-1
+<sup>3</sup> Die jährlichen Fälligkeiten der Verpflichtungskredite sind im Budget aufzunehmen. \*
 
-Der Anhang der Jahresrechnung: *
+<sup>4</sup> Ein Verpflichtungskredit verfällt, sobald der Zweck erreicht oder das Vorhaben durch die zuständige Behörde aufgegeben wird. Sieht das finanzkompetente Organ bei der Festlegung eines Verpflichtungskredites keine andere Bestimmung vor, verfällt der Verpflichtungskredit, falls die Arbeiten nicht aufgenommen wurden, spätestens nach acht Jahren.
 
-a) * nennt das auf die Rechnungslegung anzuwendende Regelwerk und
-begründet Abweichungen;
-b) * fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Grundsätze zur Bilanzierung und Bewertung (insbesondere
-Abschreibungsmethoden und -sätze) zusammen;
-c) * enthält den Eigenkapitalnachweis;
-d) * enthält den Rückstellungsspiegel;
-9
+###### Art. 17a \* Objektkredit
 
-611.1
-e) * enthält den Beteiligungs- und Gewährleistungsspiegel;
-f) * zeigt Einzelheiten über Kapitalanlagen in einem Anlagenspiegel auf;
-g) * enthält zusätzliche Angaben, die für die Beurteilung der Vermögensund Ertragslage, der Verpflichtungen und der finanziellen Risiken von
-Bedeutung sind.
-2
+<sup>1</sup> Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
 
-…*
+###### Art. 18 Rahmenkredit
 
-3
+<sup>1</sup> Der Rahmenkredit ist ein Verpflichtungskredit für ein Programm.
 
-…*
+<sup>2</sup> Der Grosse Rat oder der Staatsrat entscheidet über die Aufteilung in einzelne Objektkredite. Diese dürfen nur beschlossen werden, wenn die Projekte ausführungsreif und die Folgekosten ermittelt sind.
 
-1.2b Grundsätze und Struktur der Führung über Leistungsaufträge
-Art. 15c * Grundsätze *
-Die politischen, strategischen und operativen Leistungsaufträge jeder Organisationseinheit werden im Rahmen der integrierten Mehrjahresplanung
-und des Budgets festgelegt. *
-1
+###### Art. 19 Zusatzkredit
 
-a) *
-b) *
-c) *
-d) *
+<sup>1</sup> Zeigt sich vor oder während der Ausführung eines Projektes, dass der bewilligte Verpflichtungskredit nicht ausreicht, ist bei der zuständigen Behörde ein Zusatzkredit vor dem Eingehen neuer Verpflichtungen einzuholen.
 
-…
-…
-…
-…
+<sup>2</sup> Enthält der Verpflichtungskredit eine Preisstandklausel, werden die teuerungsbedingten Mehrkosten mit dem Budget bewilligt. Bei einem Preisrückgang vermindert sich der Kredit entsprechend. \*
 
-Die Controllingberichte werden zusammen mit der Rechnung erstellt und
-zeigen auf, wie die Leistungsaufträge auf den drei Ebenen umgesetzt wurden. *
-2
+<sup>3</sup> Über die Teuerung hinaus ist der Staatsrat zuständig für den Beschluss von Zusatzkrediten im Zusammenhang mit den vom Grossen Rat beschlossenen Verpflichtungskrediten bis zu zehn Prozent des ursprünglichen Kredites und im Rahmen von Artikel 29 Absatz 2. Wurde der ursprüngliche Kredit vom Staatsrat beschlossen, so ist dieser auch für die Zusatzkredite zuständig, wenn der Gesamtkredit den Grenzbetrag gemäss Artikel 29 Absatz 2 nicht übersteigt. \*
 
-Die integrierte Mehrjahresplanung sowie die politischen, strategischen und
-operativen Leistungsaufträge und die entsprechenden Controllingberichte
-sind die grundlegenden Instrumente der Staats- und Verwaltungsführung. *
-3
+<sup>4</sup> Die Finanzkommission muss regelmässig über vom Staatsrat beschlossene Zusatzkredite, die den Betrag von 500'000 Franken übersteigen, informiert werden. \*
 
-Art. 15d * Leistungsaufträge *
-1
+###### Art. 20 Budgetkredit - Kredite ohne Rechtsgrundlagen \*
 
-Die politischen Leistungsaufträge: *
+<sup>1</sup> Mit dem Budgetkredit ermächtigt der Grosse Rat den Staatsrat in einem Jahr Ausgaben für einen bezeichneten Zweck bis zum festgelegten Betrag zu tätigen. \*
 
-a) * werden zwischen dem Grossen Rat und dem Staatsrat festgelegt und
-sind Bestandteil der integrierten Mehrjahresplanung und des Budgets;
-b) * setzen sich aus den politischen Zielen, die von jeder Organisationseinheit zu erreichen sind, zusammen;
-c) * bestimmen, welche Wirkungen und Resultate der Staat und seine Verwaltung mittels der übertragenen Leistungen zu erzielen haben.
+<sup>2</sup> Ausgaben, für die bei der Aufstellung oder Beschlussfassung des Budgets die Rechtsgrundlage noch fehlt, bleiben gesperrt, bis die Rechtsgrundlage in Kraft ist. \*
 
-10
+###### Art. 21 Nachtragskredit
 
-611.1
-2
+<sup>1</sup> Reicht ein Budgetkredit nicht aus, um die vorgesehene Aufgabe zu erfüllen, muss ein Nachtragskredit verlangt werden. Die Gewährung eines Nachtragskredits liegt in der Kompetenz des Staatsrates bis zu 500'000 Franken für Investitionsausgaben und bis zu 200'000 Franken für Aufwand der Erfolgsrechnung. Der Grosse Rat kann diese Beträge durch Beschluss ändern. Artikel 22 bleibt vorbehalten. \*
 
-Die strategischen Leistungsaufträge: *
+<sup>2</sup> Erträgt die Vornahme einer Ausgabe, für die im Budget kein oder kein ausreichender Kredit bewilligt worden ist, keinen Aufschub ohne nachteilige Folgen für das Gemeinwesen, kann der Staatsrat die vorzeitige Beanspruchung des Kredits beschliessen. Bei den Nachtragskreditbegehren sind die bereits verausgabten Beträge unter Angabe des Dringlichkeitsgrundes zu bezeichnen. \*
 
-a) * werden zwischen dem Staatsrat und den Departementen in Ableitung
-der politischen Leistungsaufträge festgelegt;
-b) * setzen sich aus den Produktegruppen zusammen;
-c) * präzisieren die Hauptachsen und Schwerpunkte der Umsetzung der
-politischen Ziele, die mit dem Grossrat vereinbart wurden.
-3
+<sup>3</sup> Die Finanzkommission ist regelmässig über die gewährten Nachtragskredite zu informieren. \*
 
-Die operativen Leistungsaufträge: *
+###### Art. 22 Kreditüberschreitung - Kredittransfer - Kreditübertragung und Spezialfinanzierungskonto \*
 
-a) * werden zwischen den Departementen, den Dienststellen und Institutionen in Ableitung der strategischen Leistungsaufträge festgelegt;
-b) * setzen sich aus den Produkten zusammen, die sich operativ aus den
-strategischen Vorgaben des Staatsrates auf der Ebene der Produktegruppen ableiten;
-c) * präzisieren die von den Dienststellen und Institutionen zu erbringenden Resultate.
-4
+<sup>1</sup> Überschreitungen von Budgetkrediten sind für die dringlichen oder gesetzlich zwingenden Ausgaben sowie für jene Ausgaben, denen im gleichen Rechnungsjahr entsprechende sachbezogene Einnahmen gegenüberstehen, zulässig. Sie werden dem Grossen Rat unterbreitet, sobald der Staatsrat davon Kenntnis hat, spätestens aber mit der Staatsrechnung. \*
 
-…*
+<sup>2</sup> Kredittransfers sind unter Vorbehalt der folgenden Ausnahmen nicht zulässig. Im Rahmen des Budgets für eigene Investitionen des Staates oder für Subventionen an Investitionen Dritter ist der Staatsrat zuständig, um den Kredittransfer innerhalb des gleichen Departements von einem Projekt auf das andere zu bewilligen, wenn ein ernsthafter Beweggrund, insbesondere rechtlicher oder natürlicher Art, die Realisierung eines im Budget vorgesehenen Projekts im betreffenden Rechnungsjahr verunmöglicht. Der Kredittransfer wird bewilligt, wenn er erlaubt, die Arbeiten eines Projekts oder die Zahlung einer Subvention an Investitionen Dritter, die durch die zuständige Behörde bewilligt wurden, vorzuziehen. \*
 
-Art. 15e * Struktur der Leistungsaufträge
-Für jedes politische Ziel, jede Produktegruppe und jedes Produkt werden
-auf den drei Auftragsebenen folgende Elemente stufenspezifisch festgelegt:
-1
+<sup>3</sup> Wurden die im Investitionsbudget vorgesehenen Geldmittel zur Beschaffung oder zur Realisierung der in den Leistungsaufträgen festgelegten Vorhaben auf Ende des Rechnungsjahres nicht voll ausgeschöpft, können sie im Sinne einer Vorfinanzierung einem Spezialfinanzierungskonto zugewiesen werden. Die Entnahme aus dem Spezialfinanzierungskonto erfolgt mit der tatsächlichen Beschaffung oder Verwirklichung der Leistung oder durch deren Verzicht im Leistungsauftrag. Die Spezialfinanzierungskonti sind in jedem Fall auf eine Ausgleichsperiode von drei Jahren pro Projekt beschränkt. \*
 
-a)
-b)
-c)
-d)
+<sup>4</sup> Wurden die im Budget der Erfolgsrechnung oder im Budget der Investitionsrechnung vorgesehenen Mittel zur Realisierung der in den Programmvereinbarungen mit dem Bund festgelegten Vorhaben bis Ende des Rechnungsjahres nicht voll ausgeschöpft, können sie im Sinne einer Vorfinanzierung des Aufwands einem Spezialfinanzierungskonto zugewiesen werden. Die Entnahme aus dem Spezialfinanzierungskonto erfolgt mit der Verwirklichung der Leistung oder dem Verzicht auf dieselbe. Die Spezialfinanzierungskonti sind in jedem Fall auf die Dauer der Umsetzung der Programmvereinbarung beschränkt. \*
 
-die zu erreichenden Ziele;
-die prioritären Leistungen (Prioritäten);
-die Kriterien (Indikatoren) zur Bestimmung der Leistungsqualität und
-des Leistungseinsatzes sowie zur Beurteilung der Zielerreichung;
-die Finanz- und Personalressourcen, die zur Realisierung der festgelegten Ziele, Prioritäten und Indikatoren notwendig sind.
+<sup>5</sup> Die Kredittransfers sowie die Einlagen in und Entnahmen aus Spezialfinanzierungen werden in der Botschaft des Staatsrates zur Rechnung speziell erwähnt. \*
 
-Art. 15f *
+###### Art. 22a \* Ausgleich
 
-Controlling
+<sup>1</sup> Überschreitungen von Budgetkrediten in der Erfolgsrechnung oder in der Investitionsrechnung, ausgenommen jene, die durch entsprechende Einnahmen gedeckt sind, sowie die vom Staatsrat aufgrund von Artikel 21 Absatz 1 beschlossenen Nachtragskredite, sind grundsätzlich durch entsprechende Beträge auszugleichen, die in anderen Budgetkrediten übrig bleiben. \*
 
-Das Controlling fasst alle Tätigkeiten, die sich mit der Definition, der Umsetzungskontrolle und der Verbesserung der Leistungsaufträge auf den drei
-Führungsebenen befassen, zusammen.
-1
+<sup>2</sup> Es darf kein Ausgleich von Überschreitungen von Budgetkrediten zwischen der Erfolgsrechnung und der Investitionsrechnung vorgenommen werden. \*
 
-Es befasst sich mit den Leistungen, den Prozessen und Finanz- und Personalressourcen.
-2
+<sup>3</sup> Ein Ausgleich darf nur innerhalb des gleichen Departements vorgenommen werden.
 
-Die Controllingorgane sind auf der Ebene des Staatsrates, der Departmente und der Dienststellen angesiedelt.
-3
+###### Art. 22b \* Kompensationsfonds für Ertragsschwankungen \*
 
-11
+<sup>1</sup> Spezialfinanzierungen werden im Sinne von Artikel 9 des vorliegenden Gesetzes für die Kompensation von Ertragsschwankungen gebildet, mit dem Zweck, zum Ausgleich der Erfolgsrechnung und der Finanzierung beizutragen. \*
 
-611.1
-Die Tätigkeiten, die Verantwortung und die Organisation des Controllings
-werden in einer Verordnung genauer geregelt.
-4
+<sup>2</sup> Der Fonds kann über Steuererträge oder nicht zweckgebundene Bundeserträge gespeist werden, insbesondere wenn sie höher als budgetiert sind, sowie über aperiodische Erträge, insbesondere jene aus dem Verkauf von Staatsvermögen und aus Erbfolgen. Die Speisung des Fonds kann entweder bei der Budgeterarbeitung oder beim Rechnungsabschluss erfolgen, insofern dies nicht zu einem Finanzierungsfehlbetrag oder zu einem Aufwandüberschuss führt.
 
-1.3 Ausgaben- und Kreditarten *
-Art. 16 *
-1
+<sup>3</sup> Die Entnahmen aus dem Fonds werden beim Rechnungsabschluss bis zur maximalen Höhe des Fehlbetrages von Steuererträgen und nicht zweckgebundenen Bundeserträgen im Vergleich zum Budget bewilligt. Die Entnahmen werden auch bei der Erarbeitung des Budgets bewilligt, wenn diese Erträge in einem markanten Rückgang im Vergleich zum letzten Budget und zur letzten Rechnung sind.
 
-Gebundene Ausgaben
+<sup>3<sup>bis</sup></sup> Die Entnahmen aus dem Fonds zum Ausgleich von Einnahmenschwankungen sind gemäss folgenden Modalitäten zulässig, um die Auswirkungen der Änderung des Steuergesetzes vom 12. September 2024 auf die Kantonsfinanzen auszugleichen: \*
 
-Eine Ausgabe gilt als gebunden:
+- a) die Entnahmen werden zum Zeitpunkt der Budgeterstellung bewilligt, maximal bis zur Höhe der Kosten der beschlossenen Steuermassnahmen und degressiv;
+- b) bei der Erstellung der Rechnung erfolgt die Entnahme höchstens in der Höhe des Aufwandüberschusses oder des Finanzierungsdefizits;
+- c) der Staatsrat ist befugt, die Anwendungsmodalitäten durch Beschluss festzulegen.
 
-a)
-b)
-c)
-d)
-e)
+<sup>4</sup> Das Fondsvermögen als zweckgebundenes Eigenkapital trägt keine Zinsen. Der Fonds darf nicht negativ sein. Sein Guthaben ist auf höchstens 10 Prozent der Steuererträge und der nicht zweckgebundenen Bundeserträge begrenzt.
 
-f)
-2
+###### Art. 22c \* Fonds PKWAL
 
-…
+<sup>1</sup> Ein Spezialfinanzierungsfonds im Sinne von Artikel 9 des vorliegenden Gesetzes, genannt "Fonds PKWAL", wird errichtet.
 
-3
+<sup>2</sup> Der Fonds dient der Äufnung der erforderlichen Rückstellung zur Finanzierung der Strukturreform in Anwendung des Gesetzes über die Pensionskasse das Kantons Wallis (PKWAL) sowie zur Deckung der Verpflichtungen bezüglich der durch den Staat der PKWAL gewährten Garantien. Die Rückstellung wird in der Bilanz des Staates ausgewiesen. Für ihre Verwendung ist der Staatsrat zuständig, der die Ausführungsbestimmungen auf dem Reglementsweg festlegt, sobald das Gesetz über die Pensionskasse das Kantons Wallis (PKWAL) in Kraft tritt.
 
-…
+<sup>3</sup> Der Fonds wird ganz oder teilweise durch die Überschüsse der Erfolgsrechnung des Staates Wallis geäufnet.
 
-4
+<sup>4</sup> Die Nachfinanzierung des Fonds ist zulässig.
 
-…
+###### Art. 22d \* Finanzpolitische Reserve
 
-wenn der Grundsatz und der Betrag der Ausgabe durch eine gesetzliche Bestimmung oder ein Urteil vorgeschrieben sind;
-wenn sie für die Erfüllung einer gesetzlich vorgeschriebenen Verwaltungsaufgabe absolut unentbehrlich ist;
-wenn sie sich zwingend aus dem Vollzug eines Vertrages ergibt, der
-durch das zuständige Organ genehmigt wurde;
-wenn sie zur Finanzierung der Arbeiten zur Werterhaltung bestehender Gebäude und zur Modernisierung der Ausstattung notwendig ist;
-wenn sie zur Deckung der Mietkosten für bestehende Verwaltungseinheiten, die sich bereits in gemieteten Lokalitäten befinden, notwendig
-ist;
-wenn sie für den Ersatz von bestehenden, technisch veralteten oder
-defekten Ausstattungen und Installationen notwendig ist.
+<sup>1</sup> Für die Verwaltung der kantonalen Finanzpolitik wird eine Reserve gebildet. Sie trägt zum Ausgleich der Erfolgsrechnung und der Finanzierung bei, wenn es zu neuen, unvorhergesehenen oder ausserordentlichen Aufwendungen oder Ausgaben kommt, die zu den üblichen Budgetkrediten hinzukommen oder wenn ein bestimmtes Ereignis die Finanzierung der Entwicklung der bisherigen öffentlichen Leistungen in Frage stellt. Sie unterstützt die nachhaltige Finanzierung der öffentlichen Leistungen.
 
-Art. 16a * Neue Ausgaben
-1
+<sup>2</sup> Die anfängliche Dotierung der Reserve erfolgt mittels Einlage aus dem Eigenkapital des Staates für einen Betrag von höchstens 100 Millionen Franken. Nachträgliche Dotierungen aus dem Eigenkapital des Staates können vom Grossen Rat genehmigt werden.
 
-Eine Ausgabe gilt als neue Ausgabe:
+<sup>3</sup> Die Reserve kann entweder über das Budget oder durch Zuweisung des realisierten Überschusses der Rechnung gespiesen werden, insofern dies nicht zu einem Aufwandüberschuss oder einem Finanzierungsfehlbetrag führt.
 
-a)
+<sup>4</sup> Die Entnahmen aus der Reserve werden beim Rechnungsabschluss bis zur maximalen Höhe der realisierten Fehlbeträge bewilligt. Sie können ebenfalls im Budget vorgesehen werden, wenn die finanzielle Lage des Kantons es nicht ermöglicht, die vollständige Finanzierung der öffentlichen Leistungen sicherzustellen. In jedem Fall werden die Entnahmen im Rahmen der in Absatz 1 dieses Artikels beschriebenen Situationen vorgenommen.
 
-b)
+<sup>5</sup> Die Reserve greift subsidiär, wenn das Budget oder andere Fonds es nicht erlauben, die öffentlichen Leistungen zu finanzieren und ersetzt nicht Beiträge Dritter.
 
-12
+<sup>6</sup> Die Einlagen oder Entnahmen werden spezifisch in den Botschaften des Staatsrates zum Budget und der Rechnung und im Bericht zur integrierten Mehrjahresplanung aufgelistet.
 
-wenn dem für die Gewährung der Ausgabenbewilligung zuständigen
-Organ in Bezug auf den Ausgabenbetrag, den Zeitpunkt der Zahlung
-oder andere wesentliche Vollzugsmodalitäten eine verhältnismässig
-grosse Handlungsfreiheit zusteht;
-wenn ein Gesetz die Ausgabe als neue Ausgabe bezeichnet.
+<sup>7</sup> Die Reserve kann nicht negativ sein und ihr Vermögen trägt keine Zinsen.
 
-611.1
-Art. 17 *
+## 1.4 Integrierte Mehrjahresplanung - Budget - Rechnung - Verwaltungsbericht \*
 
-Verpflichtungskredit
+###### Art. 23 \* Integrierte Mehrjahresplanung - Zuständigkeit
 
-Der Verpflichtungskredit ist eine Ermächtigung, bis zu einer bestimmten
-Summe für einen bestimmten Zweck finanzielle Verpflichtungen einzugehen.
-Er ist insbesondere für Ausgaben anzufordern, deren Abwicklung sich über
-mehrere Jahre erstreckt; dies gilt insbesondere für Investitionen, Betriebsund Investitionsbeiträge sowie Eventualverpflichtungen.
-1
+<sup>1</sup> Der Staatsrat erstellt jedes Jahr für die Dauer von mindestens vier Jahren eine integrierte Mehrjahresplanung und unterbreitet diese dem Grossen Rat zur Kenntnisnahme. Bei dieser Gelegenheit kann der Grosse Rat dem Staatrat sachliche und zeitliche Abänderungsanträge unterbreiten.
 
-2
+<sup>2</sup> Das erste Jahr der integrierten Mehrjahresplanung deckt sich mit dem Budget. \*
 
-Verpflichtungskredite werden als Rahmen- oder Objektkredite bewilligt.
+<sup>3</sup> …
 
-Die jährlichen Fälligkeiten der Verpflichtungskredite sind im Budget aufzunehmen. *
-3
+###### Art. 24 \* Inhalt und Gliederung
 
-Ein Verpflichtungskredit verfällt, sobald der Zweck erreicht oder das Vorhaben durch die zuständige Behörde aufgegeben wird. Sieht das finanzkompetente Organ bei der Festlegung eines Verpflichtungskredites keine andere
-Bestimmung vor, verfällt der Verpflichtungskredit, falls die Arbeiten nicht aufgenommen wurden, spätestens nach acht Jahren.
-4
+<sup>1</sup> Die integrierte Mehrjahresplanung muss ein Inventar der nach Prioritäten eingestuften Investitionen und Investitionsbeteiligungen enthalten sowie die vom Staat und von der Verwaltung zu erzielenden Wirkungen und Resultate aufzeigen. Die Gliederung der integrierten Mehrjahresplanung ist identisch mit jener der politischen Leistungsaufträge, die in Artikel 15e dargestellt wird. \*
 
-Art. 17a * Objektkredit
-1
+<sup>2</sup> Sie gibt einen Überblick über: \*
 
-Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
+- a) die vom Staat zu erlangenden politischen Ziele, die Prioritäten sowie die Qualitäts- und Leistungskriterien;
+- b) \* den Aufwand und Ertrag der Erfolgsrechnung, die zur Umsetzung der gesteckten Ziele, Prioritäten und Kriterien notwendig sind;
+- c) die Schätzung der Personalressourcen, des Finanzbedarfs und der Finanzierungsmöglichkeiten;
+- d) die Entwicklung des Vermögens und der Verschuldung.
 
-Art. 18
-1
+###### Art. 25 Budget - Zuständigkeit \*
 
-Rahmenkredit
+<sup>1</sup> Der Grosse Rat beschliesst jährlich das Budget. \*
 
-Der Rahmenkredit ist ein Verpflichtungskredit für ein Programm.
+<sup>2</sup> Der Staatsrat legt dem Grossen Rat den Entwurf samt Botschaft auf die Novembersession vor.
 
-Der Grosse Rat oder der Staatsrat entscheidet über die Aufteilung in einzelne Objektkredite. Diese dürfen nur beschlossen werden, wenn die
-Projekte ausführungsreif und die Folgekosten ermittelt sind.
-2
+###### Art. 26 Inhalt und Gliederung
 
-Art. 19
+<sup>1</sup> Der Budgetentwurf ist gemäss der Gliederung der Verwaltung und nach dem Kontenrahmen des Harmonisierten Rechnungslegungsmodells für die öffentlichen Institutionen auf der Grundlage der integrierten Mehrjahresplanung zu erstellen. \*
 
-Zusatzkredit
+<sup>2</sup> Er ist für jede Verwaltungseinheit in Form des politischen Leistungsauftrags gemäss Artikel 15e darzustellen. Die politischen Leistungsaufträge können mit statistischen Angaben und zusätzlichen Informationen betreffend die Produktegruppen und Produkte ergänzt werden. \*
 
-Zeigt sich vor oder während der Ausführung eines Projektes, dass der bewilligte Verpflichtungskredit nicht ausreicht, ist bei der zuständigen Behörde
-ein Zusatzkredit vor dem Eingehen neuer Verpflichtungen einzuholen.
-1
+<sup>3</sup> Gemäss den in Artikel 15d definierten Grundsätzen und Modalitäten leitet der Staatsrat aus den politischen Leistungsaufträgen der Verwaltungseinheiten die strategischen Leistungsaufträge und die Departemente die operativen Leistungsaufträge ab. \*
 
-Enthält der Verpflichtungskredit eine Preisstandklausel, werden die teuerungsbedingten Mehrkosten mit dem Budget bewilligt. Bei einem Preisrückgang vermindert sich der Kredit entsprechend. *
-2
+<sup>4</sup> Erfordert es die Wirtschaftslage, ist ein Entwurf eines Ergänzungsbudgets auszuarbeiten. Der Staatsrat kann dessen Genehmigung mit Vorbehalten vorschlagen. \*
 
-13
+<sup>5</sup> Bei einer Nichtgenehmigung des Budgets durch den Grossen Rat wird der Staatsrat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen. \*
 
-611.1
-Über die Teuerung hinaus ist der Staatsrat zuständig für den Beschluss
-von Zusatzkrediten im Zusammenhang mit den vom Grossen Rat beschlossenen Verpflichtungskrediten bis zu zehn Prozent des ursprünglichen Kredites und im Rahmen von Artikel 29 Absatz 2. Wurde der ursprüngliche Kredit
-vom Staatsrat beschlossen, so ist dieser auch für die Zusatzkredite zuständig, wenn der Gesamtkredit den Grenzbetrag gemäss Artikel 29 Absatz 2
-nicht übersteigt. *
-3
+###### Art. 27 Staatsrechnung und Geschäftsbericht - Zuständigkeit
 
-Die Finanzkommission muss regelmässig über vom Staatsrat beschlossene Zusatzkredite, die den Betrag von 500'000 Franken übersteigen, informiert werden. *
-4
+<sup>1</sup> Der Staatsrat legt dem Grossen Rat die Staatsrechnung samt Botschaft und Geschäftsbericht auf die Junisession des folgenden Jahres vor. \*
 
-Art. 20
+<sup>2</sup> Der Grosse Rat prüft die Staatsrechnung und den Geschäftsbericht und berät über deren Genehmigung.
 
-Budgetkredit - Kredite ohne Rechtsgrundlagen *
+###### Art. 28 Inhalt und Gliederung
 
-Mit dem Budgetkredit ermächtigt der Grosse Rat den Staatsrat in einem
-Jahr Ausgaben für einen bezeichneten Zweck bis zum festgelegten Betrag
-zu tätigen. *
-1
+<sup>1</sup> Die Staatsrechnung hat den gleichen Aufbau wie das Budget und ist nach den gleichen Grundsätzen zu führen. \*
 
-Ausgaben, für die bei der Aufstellung oder Beschlussfassung des Budgets
-die Rechtsgrundlage noch fehlt, bleiben gesperrt, bis die Rechtsgrundlage in
-Kraft ist. *
-2
+<sup>2</sup> Die Staatsrechnung besteht aus: \*
 
-Art. 21
+- a) \* der Jahresrechnung, welche die Bilanz, die Erfolgsrechnung, die Investitionsrechnung, die Finanzierung, die Geldflussrechnung und den Anhang umfasst;
+- b) \* der Finanzstatistik, die auf die eidgenössischen Vorgaben abgestimmt wird;
+- c) \* die Controllingberichte, die den Stand der Umsetzung der politischen Leistungsaufträge aufzeigen, indem die strategischen und operativen Controllingberichte konsolidiert werden.
+- d) \* …
+- e) \* …
+- f) \* …
+- g) \* …
 
-Nachtragskredit
+## 1.5 Organe und ihre Zuständigkeit
 
-Reicht ein Budgetkredit nicht aus, um die vorgesehene Aufgabe zu erfüllen, muss ein Nachtragskredit verlangt werden. Die Gewährung eines Nachtragskredits liegt in der Kompetenz des Staatsrates bis zu 500'000 Franken
-für Investitionsausgaben und bis zu 200'000 Franken für Aufwand der Erfolgsrechnung. Der Grosse Rat kann diese Beträge durch Beschluss ändern.
-Artikel 22 bleibt vorbehalten. *
-1
+###### Art. 29 Grosser Rat
 
-Erträgt die Vornahme einer Ausgabe, für die im Budget kein oder kein ausreichender Kredit bewilligt worden ist, keinen Aufschub ohne nachteilige Folgen für das Gemeinwesen, kann der Staatsrat die vorzeitige Beanspruchung
-des Kredits beschliessen. Bei den Nachtragskreditbegehren sind die bereits
-verausgabten Beträge unter Angabe des Dringlichkeitsgrundes zu bezeichnen. *
-2
+<sup>1</sup> Soweit neue Ausgaben gemäss Artikel 16a des vorliegenden Gesetzes nicht der Volksabstimmung unterliegen, werden sie, unter Vorbehalt der Spezialgesetzgebung, vom Grossen Rat beschlossen und mit dem Budget genehmigt. \*
 
-Die Finanzkommission ist regelmässig über die gewährten Nachtragskredite zu informieren. *
-3
+<sup>2</sup> Die aufgrund von Gesetzesbestimmungen an den Staatsrat delegierte Ausgabenkompetenz für einen Verpflichtungskredit für eine neue Ausgabe wird einheitlich auf einen Betrag von vier Millionen Franken festgelegt. Der Grosse Rat kann diesen Betrag durch Beschluss ändern. \*
 
-14
+###### Art. 30 Staatsrat
 
-611.1
-Art. 22
+<sup>1</sup> Unter Vorbehalt spezieller gesetzlicher Bestimmungen werden die gebundenen Ausgaben vom Staatsrat beschlossen und mit dem Budget genehmigt. \*
 
-Kreditüberschreitung - Kredittransfer - Kreditübertragung und
-Spezialfinanzierungskonto *
+###### Art. 30a \* Programmvereinbarungen mit dem Bund
 
-Überschreitungen von Budgetkrediten sind für die dringlichen oder gesetzlich zwingenden Ausgaben sowie für jene Ausgaben, denen im gleichen
-Rechnungsjahr entsprechende sachbezogene Einnahmen gegenüberstehen, zulässig. Sie werden dem Grossen Rat unterbreitet, sobald der Staatsrat davon Kenntnis hat, spätestens aber mit der Staatsrechnung. *
-1
+<sup>1</sup> Die Kompetenz zum Abschluss von Programmvereinbarungen mit dem Bund liegt beim Staatsrat, unter Vorbehalt der Genehmigung durch den Grossen Rat für jene Verträge, deren Bruttoausgaben zu Lasten des Kantons zehn Millionen Franken übersteigen.
 
-Kredittransfers sind unter Vorbehalt der folgenden Ausnahmen nicht zulässig. Im Rahmen des Budgets für eigene Investitionen des Staates oder für
-Subventionen an Investitionen Dritter ist der Staatsrat zuständig, um den
-Kredittransfer innerhalb des gleichen Departements von einem Projekt auf
-das andere zu bewilligen, wenn ein ernsthafter Beweggrund, insbesondere
-rechtlicher oder natürlicher Art, die Realisierung eines im Budget vorgesehenen Projekts im betreffenden Rechnungsjahr verunmöglicht. Der Kredittransfer wird bewilligt, wenn er erlaubt, die Arbeiten eines Projekts oder die Zahlung einer Subvention an Investitionen Dritter, die durch die zuständige Behörde bewilligt wurden, vorzuziehen. *
-2
+<sup>2</sup> Die vom Grossen Rat genehmigten Programmvereinbarungen können ohne dessen erneute Zustimmung nicht geändert werden, ausser wenn die mit den Änderungen verbundenen finanziellen Auswirkungen weder 10 Prozent der ursprünglichen finanziellen Auswirkungen noch den Grenzbetrag gemäss Artikel 29 Absatz 2 übersteigen.
 
-Wurden die im Investitionsbudget vorgesehenen Geldmittel zur Beschaffung oder zur Realisierung der in den Leistungsaufträgen festgelegten Vorhaben auf Ende des Rechnungsjahres nicht voll ausgeschöpft, können sie
-im Sinne einer Vorfinanzierung einem Spezialfinanzierungskonto zugewiesen werden. Die Entnahme aus dem Spezialfinanzierungskonto erfolgt mit
-der tatsächlichen Beschaffung oder Verwirklichung der Leistung oder durch
-deren Verzicht im Leistungsauftrag. Die Spezialfinanzierungskonti sind in jedem Fall auf eine Ausgleichsperiode von drei Jahren pro Projekt beschränkt. *
-3
+<sup>3</sup> Die dem Grossen Rat nicht unterbreiteten Programmvereinbarungen können vom Staatsrat geändert werden, unter Vorbehalt der Genehmigung durch den Grossen Rat, wenn der Gesamtbetrag des Bruttoaufwands des Kantons zehn Millionen Franken übersteigt.
 
-Wurden die im Budget der Erfolgsrechnung oder im Budget der Investitionsrechnung vorgesehenen Mittel zur Realisierung der in den Programmvereinbarungen mit dem Bund festgelegten Vorhaben bis Ende des Rechnungsjahres nicht voll ausgeschöpft, können sie im Sinne einer Vorfinanzierung des Aufwands einem Spezialfinanzierungskonto zugewiesen werden.
-Die Entnahme aus dem Spezialfinanzierungskonto erfolgt mit der Verwirklichung der Leistung oder dem Verzicht auf dieselbe. Die Spezialfinanzierungskonti sind in jedem Fall auf die Dauer der Umsetzung der Programmvereinbarung beschränkt. *
-4
+<sup>4</sup> Der Staatsrat kann seine Kompetenz weder an das Departement noch an die Dienststellen delegieren.
 
-Die Kredittransfers sowie die Einlagen in und Entnahmen aus Spezialfinanzierungen werden in der Botschaft des Staatsrates zur Rechnung speziell
-erwähnt. *
-5
+<sup>5</sup> Die Programmvereinbarungen müssen die integrierte Mehrjahresplanung einhalten.
 
-15
+###### Art. 31 Entscheide
 
-611.1
-Art. 22a * Ausgleich
-Überschreitungen von Budgetkrediten in der Erfolgsrechnung oder in der
-Investitionsrechnung, ausgenommen jene, die durch entsprechende Einnahmen gedeckt sind, sowie die vom Staatsrat aufgrund von Artikel 21 Absatz 1
-beschlossenen Nachtragskredite, sind grundsätzlich durch entsprechende
-Beträge auszugleichen, die in anderen Budgetkrediten übrig bleiben. *
-1
+<sup>1</sup> Der Staatsrat:
 
-Es darf kein Ausgleich von Überschreitungen von Budgetkrediten zwischen
-der Erfolgsrechnung und der Investitionsrechnung vorgenommen werden. *
-2
+- a) \* erarbeitet den Entwurf des Budgets, der Zusatzkredite, der Nachtragkredite, der Staatsrechnung sowie den Geschäftsbericht zuhanden des Grossen Rates;
+- b) \* bestimmt auf der Grundlage der jährlichen Budgets der Erfolgs- und der Investitionsrechnung für jede Dienststelle die Globalbudgets, geordnet nach politischen Zielen und Produktegruppen;
+- c) \* legt die integrierte Mehrjahresplanung fest und passt diese laufend an;
+- d) \* geht die im Budget vorgesehenen Ausgabenverbindlichkeiten ein, soweit hierfür nicht die einzelnen Departemente zuständig sind;
+- e) \* entscheidet über die vorzeitige Beanspruchung eines Kredites gemäss Artikel 21 Absatz 2 und Artikel 22;
+- f) \* entscheidet über die Zusatz- und Nachtragskredite und die Kreditüberschreitungen innerhalb der Grenzen gemäss den Artikeln 19, 21 und 22;
+- g) \* entscheidet über Immobilientransaktionen bis zur delegierten Ausgabenkompetenz für Objektkredite ohne Bewilligung des Grossen Rates;
+- h) \* entscheidet über die notwendigen Anleihen zur Deckung des vom Grossen Rat genehmigten Finanzierungsfehlbetrags sowie zur Refinanzierung der fällig gewordenen Anleihen.
 
-Ein Ausgleich darf nur innerhalb des gleichen Departements vorgenommen
-werden.
-3
+###### Art. 31a \* Massgebliche Zuständigkeitskriterien
 
-Art. 22b * Kompensationsfonds für Ertragsschwankungen *
-Spezialfinanzierungen werden im Sinne von Artikel 9 des vorliegenden Gesetzes für die Kompensation von Ertragsschwankungen gebildet, mit dem
-Zweck, zum Ausgleich der Erfolgsrechnung und der Finanzierung beizutragen. *
-1
+<sup>1</sup> Die finanziellen Zuständigkeiten werden aufgrund der Gesamtausgabe für den gleichen Gegenstand bestimmt.
 
-Der Fonds kann über Steuererträge oder nicht zweckgebundene Bundeserträge gespeist werden, insbesondere wenn sie höher als budgetiert
-sind, sowie über aperiodische Erträge, insbesondere jene aus dem Verkauf
-von Staatsvermögen und aus Erbfolgen. Die Speisung des Fonds kann entweder bei der Budgeterarbeitung oder beim Rechnungsabschluss erfolgen,
-insofern dies nicht zu einem Finanzierungsfehlbetrag oder zu einem Aufwandüberschuss führt.
-2
+<sup>2</sup> Jede Ausgabe wird global berechnet. Es ist nicht zulässig, die Kosten für den gleichen Gegenstand zur Erreichung einer Zuständigkeit aufzuteilen.
 
-Die Entnahmen aus dem Fonds werden beim Rechnungsabschluss bis zur
-maximalen Höhe des Fehlbetrages von Steuererträgen und nicht zweckgebundenen Bundeserträgen im Vergleich zum Budget bewilligt. Die Entnahmen werden auch bei der Erarbeitung des Budgets bewilligt, wenn diese Erträge in einem markanten Rückgang im Vergleich zum letzten Budget und
-zur letzten Rechnung sind.
-3
+<sup>3</sup> Zur Bestimmung der Finanzkompetenzen ist die Bruttoausgabe des Kantons massgebend. Die vom Kanton erhaltenen Subventionen sowie die an Zahlung gegebenen Werte und Gegenstände können von der Bruttoausgabe nicht in Abzug gebracht werden. \*
 
-Das Fondsvermögen als zweckgebundenes Eigenkapital trägt keine Zinsen. Der Fonds darf nicht negativ sein. Sein Guthaben ist auf höchstens 10
-Prozent der Steuererträge und der nicht zweckgebundenen Bundeserträge
-begrenzt.
-4
+###### Art. 32 Delegation
 
-Art. 22c * Fonds PKWAL
-Ein Spezialfinanzierungsfonds im Sinne von Artikel 9 des vorliegenden Gesetzes, genannt "Fonds PKWAL", wird errichtet.
-1
+<sup>1</sup> Der Staatsrat kann die ihm übertragenen Kompetenzen an seine Departemente, Dienststellen und Institutionen delegieren.
 
-16
+<sup>2</sup> Er umschreibt in einer Verordnung die delegierten Kompetenzen und setzt die Beträge fest, für welche die einzelnen Departemente, Dienststellen und Institutionen im Rahmen des Budgets selbstständig Verpflichtungen eingehen und Zahlungsanweisungen geben dürfen. \*
 
-611.1
-Der Fonds dient der Äufnung der erforderlichen Rückstellung zur Finanzierung der Strukturreform in Anwendung des Gesetzes über die Pensionskasse das Kantons Wallis (PKWAL) sowie zur Deckung der Verpflichtungen bezüglich der durch den Staat der PKWAL gewährten Garantien. Die Rückstellung wird in der Bilanz des Staates ausgewiesen. Für ihre Verwendung ist
-der Staatsrat zuständig, der die Ausführungsbestimmungen auf dem Reglementsweg festlegt, sobald das Gesetz über die Pensionskasse das Kantons
-Wallis (PKWAL) in Kraft tritt.
-2
+###### Art. 33 Departemente
 
-Der Fonds wird ganz oder teilweise durch die Überschüsse der Erfolgsrechnung des Staates Wallis geäufnet.
-3
+<sup>1</sup> Die Departemente sind verantwortlich für:
 
-4
+- a) die sparsame und wirtschaftliche Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte;
+- b) die Geltendmachung ihrer finanziellen Ansprüche gegenüber Dritten;
+- c) \* die vorschriftsgemässe Kontrolle der Kredite sowie die vorschriftsgemässe Führung der Bücher und Inventare;
+- d) die Bereitstellung der Unterlagen und Abrechnungen für die Haushaltsführung;
+- e) \* die Vorbereitung der politischen, strategischen und operativen Leistungsaufträge und der entsprechenden Controllingberichte.
 
-Die Nachfinanzierung des Fonds ist zulässig.
+<sup>2</sup> Die Departemente legen die Budgets je Produkt fest. \*
 
-Art. 22d * Finanzpolitische Reserve
-Für die Verwaltung der kantonalen Finanzpolitik wird eine Reserve gebildet. Sie trägt zum Ausgleich der Erfolgsrechnung und der Finanzierung bei,
-wenn es zu neuen, unvorhergesehenen oder ausserordentlichen Aufwendungen oder Ausgaben kommt, die zu den üblichen Budgetkrediten hinzukommen oder wenn ein bestimmtes Ereignis die Finanzierung der Entwicklung der bisherigen öffentlichen Leistungen in Frage stellt. Sie unterstützt die
-nachhaltige Finanzierung der öffentlichen Leistungen.
-1
+###### Art. 34 Zuständiges Departement
 
-Die anfängliche Dotierung der Reserve erfolgt mittels Einlage aus dem
-Eigenkapital des Staates für einen Betrag von höchstens 100 Millionen Franken. Nachträgliche Dotierungen aus dem Eigenkapital des Staates können
-vom Grossen Rat genehmigt werden.
-2
+<sup>1</sup> Das mit den Finanzen beauftragte Departement leitet die Kantonale Finanzverwaltung. \*
 
-Die Reserve kann entweder über das Budget oder durch Zuweisung des
-realisierten Überschusses der Rechnung gespiesen werden, insofern dies
-nicht zu einem Aufwandüberschuss oder einem Finanzierungsfehlbetrag
-führt.
-3
+<sup>2</sup> Es obliegen ihm namentlich folgende Pflichten:
 
-Die Entnahmen aus der Reserve werden beim Rechnungsabschluss bis
-zur maximalen Höhe der realisierten Fehlbeträge bewilligt. Sie können ebenfalls im Budget vorgesehen werden, wenn die finanzielle Lage des Kantons
-es nicht ermöglicht, die vollständige Finanzierung der öffentlichen Leistungen sicherzustellen. In jedem Fall werden die Entnahmen im Rahmen der in
-Absatz 1 dieses Artikels beschriebenen Situationen vorgenommen.
-4
+- a) die Organisation des gesamten Rechnungswesens und der Belegaufbewahrung;
+- b) \* die Antragsstellung für die integrierte Mehrjahresplanung, das Budget, die Nachtragskredite und die Staatsrechnung;
+- c) die Führung der Buchhaltung und der Kasse, soweit nicht andere Stellen damit beauftragt sind;
+- d) die Beschaffung kurzfristiger Mittel;
+- e) die Antragsstellung für die Aufnahme langfristiger Mittel;
+- f) die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens;
+- g) \* die Erstellung der Finanzstatistik und die Definition von Leistungskriterien (Indikatoren), welche es erlauben, die Entwicklung der Kantonsfinanzen zu bemessen und zu evaluieren;
+- h) die fachliche Beratung der übrigen Departemente in Finanzfragen.
 
-Die Reserve greift subsidiär, wenn das Budget oder andere Fonds es nicht
-erlauben, die öffentlichen Leistungen zu finanzieren und ersetzt nicht Beiträge Dritter.
-5
+<sup>3</sup> Es prüft zuhanden des Staatsrates alle Vorlagen mit finanziellen Auswirkungen auf ihre Wirtschaftlichkeit, Sparsamkeit und finanzielle Tragbarkeit.
 
-17
+<sup>4</sup> Es untersucht ebenfalls zuhanden des Staatsrates periodisch die Notwendigkeit und Zweckmässigkeit der Ausgaben der Erfolgsrechnung und der Investitionsrechnung. \*
 
-611.1
-Die Einlagen oder Entnahmen werden spezifisch in den Botschaften des
-Staatsrates zum Budget und der Rechnung und im Bericht zur integrierten
-Mehrjahresplanung aufgelistet.
-6
+<sup>5</sup> Es vertritt den Kanton bei der Eintreibung bestrittener oder zur Abwehr vermögensrechtlicher Ansprüche vor Gericht; anderslautende gesetzliche Bestimmungen bleiben vorbehalten.
 
-7
+###### Art. 34a \* Inkasso- und Eintreibungsverfahren
 
-Die Reserve kann nicht negativ sein und ihr Vermögen trägt keine Zinsen.
+<sup>1</sup> Im Falle des Bestreitens einer öffentlichrechtlichen Forderung des Staates erlässt das Departement, in dessen Tätigkeitsbereich die Angelegenheit fällt, unter Vorbehalt der Spezialgesetzgebung, einen beim Staatsrat anfechtbaren Entscheid.
 
-1.4 Integrierte Mehrjahresplanung - Budget - Rechnung Verwaltungsbericht *
-Art. 23 *
+<sup>2</sup> Für die Eintreibung von kantonalen öffentlichrechtlichen Forderungen können die mit Inkasso- und Eintreibungsaufgaben beauftragten Organe die Steuerdaten einsehen und verwenden, soweit diese zur Erfüllung der vorerwähnten Aufgaben notwendig sind. Die Steuerdaten, welche den mit Inkasso und der Eintreibung beauftragten Organen zur Kenntnis gebracht werden, unterliegen dem Amtsgeheimnis gemäss Artikel 21 des Gesetzes über das Personal des Staates Wallis. \*
 
-Integrierte Mehrjahresplanung - Zuständigkeit
+<sup>3</sup> Im Weiteren erlässt der Staatsrat auf dem Verordnungswege Regeln über das Inkasso- und Eintreibungsverfahren von Forderungen (Rechnungsstellung, Mahnung, Zahlungsaufforderung, Betreibung, Verrechnung, Zahlungserleichterungen, Schuldenerlass, Verzugszins, Gebühren, Weiterverfolgung der Verlustscheine usw.). Diese Regeln sollen in gerechter Weise einerseits der Situation und dem Verhalten der Schuldner, und andererseits dem öffentlichen Interesse an einer rationellen Bewirtschaftung der Forderungen des Staates Rechnung tragen.
 
-Der Staatsrat erstellt jedes Jahr für die Dauer von mindestens vier Jahren
-eine integrierte Mehrjahresplanung und unterbreitet diese dem Grossen Rat
-zur Kenntnisnahme. Bei dieser Gelegenheit kann der Grosse Rat dem Staatrat sachliche und zeitliche Abänderungsanträge unterbreiten.
-1
+# 2 Oberaufsicht auf Aufsicht über die Geschäftsfüh-rung und die Kontrolle des Finanzhaushalts
 
-Das erste Jahr der integrierten Mehrjahresplanung deckt sich mit dem Budget. *
-2
+## 2.1 Geltungsbereich, Zweck und Arten der Oberaufsicht und der Aufsicht der Geschäftsführung und der Kontrolle des Finanzhaushalts
 
-3
+###### Art. 35 Geltungsbereich
 
-…
+<sup>1</sup> Unter Vorbehalt anderslautender gesetzlicher Bestimmungen erstrecken sich die Oberaufsicht und Aufsicht der Geschäftsführung sowie die Finanzkontrolle auf die gesamte Geschäftsführung und den Finanzhaushalt des Kantons. Die Bestimmungen dieses Gesetzes und der entsprechenden Ausführungsreglemente sind anwendbar:
 
-Art. 24 *
+- a) auf die rechtlich oder rechnungsmässig selbständigen Betriebe, Körperschaften, Anstalten und Fonds des Kantons sowie seine privatrechtlichen Zweckvermögen und die von ihm verwalteten Vermögen von Stiftungen und Anstalten mit eigener Rechtspersönlichkeit;
+- b) auf Körperschaften, Anstalten und Organisationen, die nicht zur kantonalen Verwaltung gehören, denen aber der Staat eine öffentliche Aufgabe übertragen hat oder an denen er finanziell beteiligt ist (Subventionen, Darlehen, Vorschüsse). Vorbehalten bleiben die Bestimmungen betreffend die Gemeindeautonomie.
 
-Inhalt und Gliederung
+<sup>2</sup> Bei Fehlen entsprechender gesetzlicher Bestimmungen ordnet der Staatsrat die Kontrolle über die finanziellen Leistungen des Staates.
 
-Die integrierte Mehrjahresplanung muss ein Inventar der nach Prioritäten
-eingestuften Investitionen und Investitionsbeteiligungen enthalten sowie die
-vom Staat und von der Verwaltung zu erzielenden Wirkungen und Resultate
-aufzeigen. Die Gliederung der integrierten Mehrjahresplanung ist identisch
-mit jener der politischen Leistungsaufträge, die in Artikel 15e dargestellt
-wird. *
-1
+###### Art. 36 Zweck, Inhalt und Arten der Oberaufsicht und Aufsicht
 
-2
+<sup>1</sup> Die Oberaufsicht und Aufsicht über die Geschäftsführung besteht in der Überprüfung der richtigen Anwendung der Grundsätze der Geschäftsführung: der Gesetzmässigkeit, der Verhältnismässigkeit, der Leistungsfähigkeit und der Zweckmässigkeit.
 
-Sie gibt einen Überblick über: *
+<sup>2</sup> Sie umfassen insbesondere:
 
-a)
+- a) die Beurteilung der Verwaltungsorganisation und des Verwaltungsablaufs der Dienststellen insbesondere was den Personal- und Materialeinsatz sowie die Verwaltungsräumlichkeiten anbelangt; das Gleiche gilt für die vom Staat abhängigen oder subventionierten Institutionen;
+- b) die Überprüfung, wie das Staatsvermögen verwaltet wurde.
 
-die vom Staat zu erlangenden politischen Ziele, die Prioritäten sowie
-die Qualitäts- und Leistungskriterien;
-b) * den Aufwand und Ertrag der Erfolgsrechnung, die zur Umsetzung der
-gesteckten Ziele, Prioritäten und Kriterien notwendig sind;
-c)
-die Schätzung der Personalressourcen, des Finanzbedarfs und der Finanzierungsmöglichkeiten;
-d)
-die Entwicklung des Vermögens und der Verschuldung.
-Art. 25
-1
+###### Art. 37 Zweck, Inhalt und Arten der Finanzkontrolle
 
-18
+<sup>1</sup> Die vorausgehende, mitschreitende und nachträgliche Finanzkontrolle hat zum Zweck, die richtige Anwendung der im Artikel 3 vorgesehenen Grundsätze betreffend die Finanzhaushaltsführung zu prüfen.
 
-Budget - Zuständigkeit *
+<sup>2</sup> Sie umfasst insbesondere:
 
-Der Grosse Rat beschliesst jährlich das Budget. *
+- a) die Prüfung einzugehender Ausgabenverpflichtungen;
+- b) die Prüfung der finanziellen Auswirkungen von Entwürfen für Erlasse, Beschlüsse und Verträge;
+- c) die Prüfung des Voranschlages, der Staatsrechnung, der Verpflichtungskredite und der Buchhaltung;
+- d) die Prüfung bereffend die Verwendung der vom Grossen Rat beschlossenen Voranschlagskredite.
 
-611.1
-Der Staatsrat legt dem Grossen Rat den Entwurf samt Botschaft auf die
-Novembersession vor.
-2
+## 2.2 Kompetenz und Verfahren betreffend die Oberaufsicht und Aufsicht über die Geschäfts- führung und die Finanzkontrolle
 
-Art. 26
+###### Art. 38 Staatsrat
 
-Inhalt und Gliederung
+<sup>1</sup> Der Staatsrat überwacht im Rahmen seiner verfassungsmässigen Befugnisse die Geschäftsführung, für die er verantwortlich ist und führt den Finanzhaushalt.
 
-Der Budgetentwurf ist gemäss der Gliederung der Verwaltung und nach
-dem Kontenrahmen des Harmonisierten Rechnungslegungsmodells für die
-öffentlichen Institutionen auf der Grundlage der integrierten Mehrjahresplanung zu erstellen. *
-1
+<sup>2</sup> Er übt diese Aufgaben durch die zuständigen Departemente aus.
 
-Er ist für jede Verwaltungseinheit in Form des politischen Leistungsauftrags
-gemäss Artikel 15e darzustellen. Die politischen Leistungsaufträge können
-mit statistischen Angaben und zusätzlichen Informationen betreffend die
-Produktegruppen und Produkte ergänzt werden. *
-2
+###### Art. 39 Grosser Rat
 
-Gemäss den in Artikel 15d definierten Grundsätzen und Modalitäten leitet
-der Staatsrat aus den politischen Leistungsaufträgen der Verwaltungseinheiten die strategischen Leistungsaufträge und die Departemente die operativen Leistungsaufträge ab. *
-3
+<sup>1</sup> Dem Grossen Rat obliegt die Oberaufsicht über die Geschäftsführung und die Kontrolle des Finanzhaushalts.
 
-Erfordert es die Wirtschaftslage, ist ein Entwurf eines Ergänzungsbudgets
-auszuarbeiten. Der Staatsrat kann dessen Genehmigung mit Vorbehalten
-vorschlagen. *
-4
+<sup>2</sup> … \*
 
-Bei einer Nichtgenehmigung des Budgets durch den Grossen Rat wird der
-Staatsrat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen. *
-5
+###### Art. 40 \* …
 
-Art. 27
+###### Art. 41 \* …
 
-Staatsrechnung und Geschäftsbericht - Zuständigkeit
+###### Art. 42 \* …
 
-Der Staatsrat legt dem Grossen Rat die Staatsrechnung samt Botschaft
-und Geschäftsbericht auf die Junisession des folgenden Jahres vor. *
-1
+###### Art. 43 \* …
 
-Der Grosse Rat prüft die Staatsrechnung und den Geschäftsbericht und
-berät über deren Genehmigung.
-2
+## 2.3 Die Kontrolle durch das Finanzinspektorat
 
-Art. 28
+###### Art. 44 Finanzinspektorat
 
-Inhalt und Gliederung
+<sup>1</sup> Das Finanzinspektorat ist das oberste kantonale Verwaltungsorgan der Finanzaufsicht und der Kontrolle über die Verwirklichung der Leistungsaufträge. Es dient dem Staatsrat und den Departementen sowie dem Grossen Rat, der Finanzkommission und der Geschäftsprüfungskommission bei der Erfüllung ihrer Kontrollpflichten. \*
 
-Die Staatsrechnung hat den gleichen Aufbau wie das Budget und ist nach
-den gleichen Grundsätzen zu führen. *
-1
+<sup>2</sup> Das Finanzinspektorat ist fachlich selbständig und unabhängig. Administrativ ist es dem Präsidium des Staatsrates unterstellt. Sein Vorsteher und die Revisoren werden nach Rücksprache mit der Finanzkommission vom Staatsrat ernannt. Das Finanzinspektorat hat alle Kontrollbefugnisse und kann jederzeit und ohne Voranzeige von sich aus oder im Auftrag des Staatsrates oder der Finanzkommission und der Geschäftsprüfungskommission Kontrollen durchführen. \*
 
-2
+###### Art. 45 Kontrollaufgaben
 
-Die Staatsrechnung besteht aus: *
+<sup>1</sup> Das Finanzinspektorat hat namentlich folgende Aufgaben:
 
-a) * der Jahresrechnung, welche die Bilanz, die Erfolgsrechnung, die Investitionsrechnung, die Finanzierung, die Geldflussrechnung und den
-Anhang umfasst;
-19
+- a) die treuhänderische Überprüfung des gesamten kantonalen Finanzhaushaltes auf allen Stufen des Vollzugs des Voranschlags, einschliesslich der Erstellung der Staatsrechnung;
+- b) die technische Organisation und die Überprüfung der von den Dienst- und Amtsstellen über ihre Kredite zu führenden Kontrollen und der Verpflichtungskredite;
+- c) die Überprüfung der von der zuständigen Instanz festgelegten, zweckbestimmten Verwendung der Kredite;
+- d) die Überprüfung von Buchhaltung und Beständen;
+- e) \* die Kontrolle über die Verwirklichung der Leistungsaufträge.
 
-611.1
-b) * der Finanzstatistik, die auf die eidgenössischen Vorgaben abgestimmt
-wird;
-c) * die Controllingberichte, die den Stand der Umsetzung der politischen
-Leistungsaufträge aufzeigen, indem die strategischen und operativen
-Controllingberichte konsolidiert werden.
-d) * …
-e) * …
-f) * …
-g) * …
-1.5 Organe und ihre Zuständigkeit
-Art. 29
+###### Art. 45a \* Revision der Jahresrechnungen
 
-Grosser Rat
+<sup>1</sup> Das Finanzinspektorat führt die Revision der Jahresrechnungen des Staates Wallis und des Fonds zur Finanzierung der Investitionen und der Geschäftsführung staatlicher Immobilien durch.
 
-Soweit neue Ausgaben gemäss Artikel 16a des vorliegenden Gesetzes
-nicht der Volksabstimmung unterliegen, werden sie, unter Vorbehalt der
-Spezialgesetzgebung, vom Grossen Rat beschlossen und mit dem Budget
-genehmigt. *
-1
+<sup>2</sup> Die Revision der Jahresrechnungen beinhaltet die:
 
-Die aufgrund von Gesetzesbestimmungen an den Staatsrat delegierte Ausgabenkompetenz für einen Verpflichtungskredit für eine neue Ausgabe wird
-einheitlich auf einen Betrag von vier Millionen Franken festgelegt. Der
-Grosse Rat kann diesen Betrag durch Beschluss ändern. *
-2
+- a) Prüfung hinsichtlich der Übereinstimmung der Jahresrechnungen mit den gesetzlichen Bestimmungen;
+- b) Planung und Durchführung der Kontrollen, um eine ausreichende Zusicherung zu erhalten, dass die Jahresabschlüsse frei von wesentlichen falschen Angaben sind.
 
-Art. 30
+<sup>3</sup> Das Finanzinspektorat legt dem Staatsrat und den Präsidenten der Finanzkommision und der Geschäftsprüfungskommission des Grossen Rates einen ausführlichen Bericht mit den Feststellungen betreffend die Erstellung der Jahresrechnungen sowie die Durchführung und das Ergebnis der Revision vor.
 
-Staatsrat
+<sup>4</sup> Das Finanzinspektorat legt dem Grossen Rat, über die Finanzkommission, einen Kurzbericht vor, der eine Stellungnahme zu den Jahresrechnungen enthält.
 
-Unter Vorbehalt spezieller gesetzlicher Bestimmungen werden die gebundenen Ausgaben vom Staatsrat beschlossen und mit dem Budget genehmigt. *
-1
+###### Art. 46 Mitarbeit an Vorschriften, Begutachtung und Beratung
 
-Art. 30a * Programmvereinbarungen mit dem Bund
-Die Kompetenz zum Abschluss von Programmvereinbarungen mit dem
-Bund liegt beim Staatsrat, unter Vorbehalt der Genehmigung durch den
-Grossen Rat für jene Verträge, deren Bruttoausgaben zu Lasten des
-Kantons zehn Millionen Franken übersteigen.
-1
+<sup>1</sup> Dem Finanzinspektorat obliegt die Mitarbeit an Vorschriften über den Kontroll- und Revisionsdienst, das Buchhaltungswesen, den Zahlungsverkehr und die Führung von Inventaren.
 
-Die vom Grossen Rat genehmigten Programmvereinbarungen können ohne dessen erneute Zustimmung nicht geändert werden, ausser wenn die mit
-den Änderungen verbundenen finanziellen Auswirkungen weder 10 Prozent
-der ursprünglichen finanziellen Auswirkungen noch den Grenzbetrag gemäss Artikel 29 Absatz 2 übersteigen.
-2
+<sup>2</sup> Es begutachtet alle die Finanzkontrolle betreffenden Fragen.
 
-20
+###### Art. 47 Bereiche der Kontrolle
 
-611.1
-Die dem Grossen Rat nicht unterbreiteten Programmvereinbarungen können vom Staatsrat geändert werden, unter Vorbehalt der Genehmigung
-durch den Grossen Rat, wenn der Gesamtbetrag des Bruttoaufwands des
-Kantons zehn Millionen Franken übersteigt.
-3
+<sup>1</sup> Der Kontrolle des Finanzinspektorates unterliegen:
 
-Der Staatsrat kann seine Kompetenz weder an das Departement noch an
-die Dienststellen delegieren.
-4
+- a) die Departemente mit allen Dienststellen sowie die Staatskanzlei;
+- b) die diesem Gesetz unterstellten Amtsstellen, Betriebe, Körperschaften, Anstalten und Vermögen, sowie die finanziellen Leistungen des Staates an Dritte im Sinne des Artikels 35.
 
-Die Programmvereinbarungen müssen die integrierte Mehrjahresplanung
-einhalten.
-5
+<sup>2</sup> Der Finanzhaushalt der Gerichte, der Staatsanwaltschaft und des Justizrates ist ebenfalls der Kontrolle des Finanzinspektorates unterstellt. \*
 
-Art. 31
-1
+###### Art. 48 Zusammenarbeit mit besonderen Organen
 
-Entscheide
+<sup>1</sup> Die internen Kontrollorgane sind in ihrem Bereich verantwortlich.
 
-Der Staatsrat:
+<sup>2</sup> Sie bringen ihre Berichte dem Finanzinspektorat vor der Abgabe an die Aufsichtsbehörde zur Kenntnis und melden ihm alles, was ihm bei der Erfüllung seiner Aufgabe dienen kann.
 
-a) * erarbeitet den Entwurf des Budgets, der Zusatzkredite, der Nachtragkredite, der Staatsrechnung sowie den Geschäftsbericht zuhanden des
-Grossen Rates;
-b) * bestimmt auf der Grundlage der jährlichen Budgets der Erfolgs- und
-der Investitionsrechnung für jede Dienststelle die Globalbudgets, geordnet nach politischen Zielen und Produktegruppen;
-c) * legt die integrierte Mehrjahresplanung fest und passt diese laufend an;
-d) * geht die im Budget vorgesehenen Ausgabenverbindlichkeiten ein, soweit hierfür nicht die einzelnen Departemente zuständig sind;
-e) * entscheidet über die vorzeitige Beanspruchung eines Kredites gemäss
-Artikel 21 Absatz 2 und Artikel 22;
-f) * entscheidet über die Zusatz- und Nachtragskredite und die Kreditüberschreitungen innerhalb der Grenzen gemäss den Artikeln 19, 21 und
-22;
-g) * entscheidet über Immobilientransaktionen bis zur delegierten Ausgabenkompetenz für Objektkredite ohne Bewilligung des Grossen Rates;
-h) * entscheidet über die notwendigen Anleihen zur Deckung des vom
-Grossen Rat genehmigten Finanzierungsfehlbetrags sowie zur Refinanzierung der fällig gewordenen Anleihen.
-Art. 31a * Massgebliche Zuständigkeitskriterien
-Die finanziellen Zuständigkeiten werden aufgrund der Gesamtausgabe für
-den gleichen Gegenstand bestimmt.
-1
+<sup>3</sup> Das Finanzinspektorat leitet die Kontrolltätigkeit der internen Kontrollorgane.
 
-Jede Ausgabe wird global berechnet. Es ist nicht zulässig, die Kosten für
-den gleichen Gegenstand zur Erreichung einer Zuständigkeit aufzuteilen.
-2
+###### Art. 49 Dokumentation und Auskunft
 
-21
+<sup>1</sup> Die Staatskanzlei stellt dem Finanzinspektorat die Volksentscheide, die Beschlüsse des Grossen Rates und des Staatsrates zu, welche den Finanzhaushalt betreffen. Die Departemente und Gerichte bringen dem Finanzinspektorat die aufgrund der genannten Beschlüsse erlassenen Weisungen und Verfügungen zur Kenntnis.
 
-611.1
-Zur Bestimmung der Finanzkompetenzen ist die Bruttoausgabe des
-Kantons massgebend. Die vom Kanton erhaltenen Subventionen sowie die
-an Zahlung gegebenen Werte und Gegenstände können von der Bruttoausgabe nicht in Abzug gebracht werden. *
-3
+<sup>2</sup> Die der Kontrolle des Finanzinspektorates Unterstellten händigen ihm auf Verlangen alle Unterlagen aus und erteilen ihm alle Auskünfte.
 
-Art. 32
+<sup>3</sup> Sie leiten dem Finanzinspektorat jede Amtshilfe, die für die Erfüllung seiner Aufgabe erforderlich ist.
 
-Delegation
+<sup>4</sup> Erfordert ein Kontrollauftrag besondere Fachkenntnisse, kann das Finanzinspektorat Sachverständige beiziehen.
 
-Der Staatsrat kann die ihm übertragenen Kompetenzen an seine Departemente, Dienststellen und Institutionen delegieren.
-1
+###### Art. 50 Bericht
 
-Er umschreibt in einer Verordnung die delegierten Kompetenzen und setzt
-die Beträge fest, für welche die einzelnen Departemente, Dienststellen und
-Institutionen im Rahmen des Budgets selbstständig Verpflichtungen eingehen und Zahlungsanweisungen geben dürfen. *
-2
+<sup>1</sup> Das Finanzinspektorat hält das Ergebnis aller seiner Kontrollen in schriftlichen Berichten fest und leitet diese direkt an den Staatsrat sowie an die Präsidenten der Finanzkommission und der Geschäftsprüfungskommission des Grossen Rates weiter. \*
 
-Art. 33
-1
+<sup>2</sup> Hat es eine Beanstandung anzubringen, gibt es der geprüften Stelle davon Kenntnis. Es hat damit einen Antrag zu verbinden.
 
-Departemente
+<sup>3</sup> Wird eine Beanstandung oder ein Antrag nicht binnen der vom Finanzinspektorat anzusetzenden Frist erledigt, unterbreitet es den Fall der vorgesetzten Stelle mit dem Antrag zur Erteilung einer Weisung.
 
-Die Departemente sind verantwortlich für:
+<sup>4</sup> Der Staatsrat entscheidet endgültig und ordnet die gebotenen Massnahmen an.
 
-a)
+<sup>5</sup> Bis zum endgültigen Entscheid dürfen weder Verpflichtungen eingegangen noch Zahlungen geleistet werden, welche von de Beanstandung oder dem Antrag betroffen sind.
 
-die sparsame und wirtschaftliche Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte;
-b)
-die Geltendmachung ihrer finanziellen Ansprüche gegenüber Dritten;
-c) * die vorschriftsgemässe Kontrolle der Kredite sowie die vorschriftsgemässe Führung der Bücher und Inventare;
-d)
-die Bereitstellung der Unterlagen und Abrechnungen für die Haushaltsführung;
-e) * die Vorbereitung der politischen, strategischen und operativen Leistungsaufträge und der entsprechenden Controllingberichte.
-2
+<sup>6</sup> Stellt das Finanzinspektorat eine möglicherweise strafbare Handlung fest, die von Amtes wegen verfolgt wird, erstattet es sofort dem zuständigen Richter, dem Staatsrat und den Präsidenten der Geschäftsprüfungs- und Finanzkommission Meldung.
 
-Die Departemente legen die Budgets je Produkt fest. *
+###### Art. 51 Dienstverhältnis
 
-Art. 34
+<sup>1</sup> Das Finanzinspektorat verkehrt direkt mit der Finanzkommission und der Geschäftsprüfungskommission des Grossen Rates, dem Staatsrat, den Departementen, der Staatskanzlei, den Dienststellen und den anderen seiner Aufsicht unterstellten Instanzen. \*
 
-Zuständiges Departement
+<sup>2</sup> Es erstattet dem Grossen Rat und dem Staatsrat jährlich Bericht über seine Tätigkeit.
 
-Das mit den Finanzen beauftragte Departement leitet die Kantonale Finanzverwaltung. *
-1
+# 3 Schlussbestimmungen
 
-2
+###### Art. 52 Ausführungsbestimmungen
 
-Es obliegen ihm namentlich folgende Pflichten:
+<sup>1</sup> Der Staatsrat erlässt die Ausführungsbestimmungen dieses Gesetzes in Verordnungen und Reglementen. Das Reglement über das Finanzinspektorat bedarf der Genehmigung des Grossen Rates. \*
 
-a)
+###### Art. 53 Abänderung bestehender Bestimmungen
 
-die Organisation des gesamten Rechnungswesens und der Belegaufbewahrung;
-b) * die Antragsstellung für die integrierte Mehrjahresplanung, das Budget,
-die Nachtragskredite und die Staatsrechnung;
-c)
-die Führung der Buchhaltung und der Kasse, soweit nicht andere Stellen damit beauftragt sind;
-22
+<sup>1</sup> Wo das Finanzinspektorat aufgrund geltender Vorschriften mit Aufgaben betraut ist, die nicht in den Bereich der Finanzkontrolle fallen, hat es diese aufzugeben und es ist vom Staatsrat eine andere Amtsstelle dafür zu bezeichnen. Dies gilt insbesondere für:
 
-611.1
-d)
-e)
-f)
+- a) Artikel 197 und Artikel 219 Absatz 5 des Steuergesetzes vom 10. März 1976;
+- b) Artikel 1 und 2 des Reglementes vom 8. September 1976 betreffend den interkommunalen Finanzausgleich.
 
-die Beschaffung kurzfristiger Mittel;
-die Antragsstellung für die Aufnahme langfristiger Mittel;
-die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens;
-g) * die Erstellung der Finanzstatistik und die Definition von Leistungskriterien (Indikatoren), welche es erlauben, die Entwicklung der Kantonsfinanzen zu bemessen und zu evaluieren;
-h)
-die fachliche Beratung der übrigen Departemente in Finanzfragen.
-Es prüft zuhanden des Staatsrates alle Vorlagen mit finanziellen Auswirkungen auf ihre Wirtschaftlichkeit, Sparsamkeit und finanzielle Tragbarkeit.
-3
+<sup>2</sup> … \*
 
-Es untersucht ebenfalls zuhanden des Staatsrates periodisch die Notwendigkeit und Zweckmässigkeit der Ausgaben der Erfolgsrechnung und der Investitionsrechnung. *
-4
+###### Art. 54 Bestehende Reglemente
 
-Es vertritt den Kanton bei der Eintreibung bestrittener oder zur Abwehr vermögensrechtlicher Ansprüche vor Gericht; anderslautende gesetzliche Bestimmungen bleiben vorbehalten.
-5
+<sup>1</sup> Solange die neuen Reglemente nicht angenommen sind, bleiben die alten anwendbar, soweit sie mit den Bestimmungen dieses Gesetzes nicht im Widerspruch stehen.
 
-Art. 34a * Inkasso- und Eintreibungsverfahren
-Im Falle des Bestreitens einer öffentlichrechtlichen Forderung des Staates
-erlässt das Departement, in dessen Tätigkeitsbereich die Angelegenheit fällt,
-unter Vorbehalt der Spezialgesetzgebung, einen beim Staatsrat anfechtbaren Entscheid.
-1
+###### Art. 55 Inkraftsetzung und Übergangsbestimmungen
 
-Für die Eintreibung von kantonalen öffentlichrechtlichen Forderungen können die mit Inkasso- und Eintreibungsaufgaben beauftragten Organe die
-Steuerdaten einsehen und verwenden, soweit diese zur Erfüllung der vorerwähnten Aufgaben notwendig sind. Die Steuerdaten, welche den mit Inkasso und der Eintreibung beauftragten Organen zur Kenntnis gebracht werden,
-unterliegen dem Amtsgeheimnis gemäss Artikel 21 des Gesetzes über das
-Personal des Staates Wallis. *
-2
+<sup>1</sup> Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Gesetzes fest; er erlässt die Übergangsbestimmungen und erstellt in einem Zwischenabschluss die Eingangsbilanz nach den Vorschriften dieses Gesetzes.
 
-Im Weiteren erlässt der Staatsrat auf dem Verordnungswege Regeln über
-das Inkasso- und Eintreibungsverfahren von Forderungen (Rechnungsstellung, Mahnung, Zahlungsaufforderung, Betreibung, Verrechnung, Zahlungserleichterungen, Schuldenerlass, Verzugszins, Gebühren, Weiterverfolgung
-der Verlustscheine usw.). Diese Regeln sollen in gerechter Weise einerseits
-der Situation und dem Verhalten der Schuldner, und andererseits dem öffentlichen Interesse an einer rationellen Bewirtschaftung der Forderungen
-des Staates Rechnung tragen.
-3
+# T1 Übergangsbestimmung der Änderung vom 15.12.2004 \*
 
-23
+###### Art. T1-1 \*
 
-611.1
-2 Oberaufsicht auf Aufsicht über die Geschäftsfüh-rung und die
-Kontrolle des Finanzhaushalts
-2.1 Geltungsbereich, Zweck und Arten der Oberaufsicht und der
-Aufsicht der Geschäftsführung und der Kontrolle des Finanzhaushalts
-Art. 35
+<sup>1</sup> Die Bestimmungen betreffend die Verwaltungsführung über Leistungsaufträge finden ausschliesslich auf jene Verwaltungseinheiten Anwendung, deren Voranschlag in dieser Form angenommen wurde.
 
-Geltungsbereich
+<sup>2</sup> Der Staatsrat bestimmt spätestens am Ende des ersten Semesters jedes Kalenderjahres die neuen Verwaltungseinheiten, die im nachfolgenden Jahrüber Leistungsaufträge verwaltet werden. Er informiert darüber innert gleicher Frist den Grossen Rat. Die allgemeine Einführung der Verwaltungsführung über Leistungsaufträge wird grundsätzlich bis zum Voranschlag 2008 abgeschlossen sein.
 
-Unter Vorbehalt anderslautender gesetzlicher Bestimmungen erstrecken
-sich die Oberaufsicht und Aufsicht der Geschäftsführung sowie die Finanzkontrolle auf die gesamte Geschäftsführung und den Finanzhaushalt des
-Kantons. Die Bestimmungen dieses Gesetzes und der entsprechenden Ausführungsreglemente sind anwendbar:
-1
+# T2 Übergangsbestimmung der Änderung vom 11.11.2016 \*
 
-a)
+###### Art. T2-1 \*
 
-b)
+<sup>1</sup> Die Rechnung 2017 wird in Anwendung der bisherigen gesetzlichen Bestimmungen, die vor dem 1. September 2017 in Kraft waren, erstellt.
 
-auf die rechtlich oder rechnungsmässig selbständigen Betriebe, Körperschaften, Anstalten und Fonds des Kantons sowie seine privatrechtlichen Zweckvermögen und die von ihm verwalteten Vermögen
-von Stiftungen und Anstalten mit eigener Rechtspersönlichkeit;
-auf Körperschaften, Anstalten und Organisationen, die nicht zur kantonalen Verwaltung gehören, denen aber der Staat eine öffentliche Aufgabe übertragen hat oder an denen er finanziell beteiligt ist (Subventionen, Darlehen, Vorschüsse). Vorbehalten bleiben die Bestimmungen betreffend die Gemeindeautonomie.
+# T3 Übergangsbestimmung der Änderung vom 13.11.2020 \*
 
-Bei Fehlen entsprechender gesetzlicher Bestimmungen ordnet der Staatsrat die Kontrolle über die finanziellen Leistungen des Staates.
-2
+###### Art. T3-1 \* Massnahmen für kantonale Finanzhilfen zur Bewältigung der Folgen der Covid-19-Pandemie
 
-Art. 36
+<sup>1</sup> Entnahmen aus der finanzpolitischen Reserve gemäss Artikel 22d dieses Gesetzes sind zur Finanzierung der kantonalen Finanzhilfen zur Bewältigung der Folgen der Covid-19-Pandemie zulässig.
 
-Zweck, Inhalt und Arten der Oberaufsicht und Aufsicht
+<sup>2</sup> Der Kanton kann Unternehmen und Privatpersonen, die aufgrund der Art ihrer Tätigkeit von den Folgen der Covid-19-Pandemie besonders betroffen sind, finanziell unterstützen.
 
-Die Oberaufsicht und Aufsicht über die Geschäftsführung besteht in der
-Überprüfung der richtigen Anwendung der Grundsätze der Geschäftsführung: der Gesetzmässigkeit, der Verhältnismässigkeit, der Leistungsfähigkeit
-und der Zweckmässigkeit.
-1
+<sup>3</sup> Die kantonalen Finanzhilfen umfassen den Anteil der Bundesmittel, der im Bundesgesetz vom 25. September 2020 auf der gesetzlichen Grundlage der Verordnungen des Bundesrates zur Bewältigung der Covid-19-Pandemie vorgesehen ist.
 
-2
+<sup>4</sup> Der Staatsrat ist befugt, per Beschluss die unterstützungsbedürftigen Bereiche, die branchenspezifischen Bedingungen für die Gewährung und die Begünstigten der kantonalen Finanzhilfen festzulegen.
 
-Sie umfassen insbesondere:
+# T4 Übergangsbestimmung der Änderung vom 12.09.2024 \*
 
-a)
+###### Art. T4-1 \*
 
-b)
+<sup>1</sup> Artikel 22b Absatz 3<sup>bis</sup> ist für 3 Jahre ab seinem Inkrafttreten gültig.
 
-24
+CSW RO/AGS 1980 f 9, 22 | d 11, 24
 
-die Beurteilung der Verwaltungsorganisation und des Verwaltungsablaufs der Dienststellen insbesondere was den Personal- und Materialeinsatz sowie die Verwaltungsräumlichkeiten anbelangt; das Gleiche
-gilt für die vom Staat abhängigen oder subventionierten Institutionen;
-die Überprüfung, wie das Staatsvermögen verwaltet wurde.
+# Änderungstabelle - Nach Beschluss
 
-611.1
-Art. 37
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 24.06.1980 | 01.05.1981 | Erlass | Erstfassung | RO/AGS 1980 f 9, 22 \| d 11, 24 |
+| 02.10.1991 | 01.01.1993 | Art. 29 Abs. 2 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| 02.10.1991 | 01.01.1993 | Art. 53 Abs. 2 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| 28.03.1996 | 01.03.1997 | Art. 39 Abs. 2 | aufgehoben | RO/AGS 1997 f 7, 266 \| d 8, 275 |
+| 28.03.1996 | 01.03.1997 | Art. 41 | aufgehoben | RO/AGS 1997 f 7, 266 \| d 8, 275 |
+| 28.03.1996 | 01.03.1997 | Art. 42 | aufgehoben | RO/AGS 1997 f 7, 266 \| d 8, 275 |
+| 28.03.1996 | 01.03.1997 | Art. 43 | aufgehoben | RO/AGS 1997 f 7, 266 \| d 8, 275 |
+| 13.05.2004 | 01.12.2004 | Art. 19 Abs. 3 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 19 Abs. 4 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 21 Abs. 1 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 21 Abs. 3 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 22a | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 27 Abs. 1 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 29 Abs. 2 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 31 Abs. 1, a) | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 31 Abs. 1, e) | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 31 Abs. 1, f) | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 31 Abs. 1, g) | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 31a | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 32 Abs. 2 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 34 Abs. 1 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 34a | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 44 Abs. 1 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 44 Abs. 2 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 50 Abs. 1 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 51 Abs. 1 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 13.05.2004 | 01.12.2004 | Art. 52 Abs. 1 | geändert | BO/Abl. 30/2004, 49/2004 |
+| 15.12.2004 | 01.05.2005 | Titel 1 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Titel 1.1 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 1 Abs. 1 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 2 | Titel geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 3 | Titel geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 3 Abs. 3 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 3 Abs. 5 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 3a | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 5 Abs. 1 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Titel 1.2a | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 15a | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 15b | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 15c | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 15d | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 22 | Titel geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 22 Abs. 3 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 22 Abs. 4 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Titel 1.4 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 23 | totalrevidiert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 24 | totalrevidiert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 26 Abs. 1 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 26 Abs. 2 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 26 Abs. 3 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 26 Abs. 4 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 28 Abs. 2, g) | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 31 Abs. 1, a) | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 31 Abs. 1, b) | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 31 Abs. 1, c) | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 31 Abs. 1, d) | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 31 Abs. 1, e) | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 31 Abs. 1, f) | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 31 Abs. 1, g) | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 31 Abs. 1, h) | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 33 Abs. 1, e) | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 33 Abs. 2 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 34 Abs. 2, b) | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 34 Abs. 2, g) | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 40 | aufgehoben | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 44 Abs. 1 | geändert | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. 45 Abs. 1, e) | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Titel T1 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 15.12.2004 | 01.05.2005 | Art. T1-1 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| 10.05.2007 | 01.12.2007 | Art. 22 Abs. 2 | geändert | BO/Abl. 24/2007, 49/2007 |
+| 10.05.2007 | 01.12.2007 | Art. 22 Abs. 4 | geändert | BO/Abl. 24/2007, 49/2007 |
+| 13.09.2007 | 01.01.2010 | Titel 1.3 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 16 | totalrevidiert | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 16a | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 17 | totalrevidiert | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 17a | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 22 Abs. 4 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 22 Abs. 5 | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 29 Abs. 1 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 29 Abs. 2 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 30 Abs. 1 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 30a | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| 13.09.2007 | 01.01.2010 | Art. 31a Abs. 3 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 19.11.2010 | 01.07.2011 | Art. 34a Abs. 2 | geändert | BO/Abl. 48/2010, 26/2011 |
+| 16.12.2014 | 01.01.2015 | Art. 22b | eingefügt | BO/Abl. 4/2015 |
+| 11.11.2016 | 01.09.2017 | Art. 3 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1, a) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1, b) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1, c) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1, d) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1, e) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1, f) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1, g) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1, h) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 1, i) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 2 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 3 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 4 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 5 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 6 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 3 Abs. 7 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 5 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 5 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 5 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 5 Abs. 2, a) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 5 Abs. 2, b) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 5 Abs. 2, c) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 5 Abs. 2, d) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 5a | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 5b | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 6 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 6 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 6 Abs. 2 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 7 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 7 Abs. 2 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 8 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 8 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 9 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 9 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 9 Abs. 2 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 10 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 10 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 10 Abs. 2 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 11 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 11 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 11 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 11 Abs. 3 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 11 Abs. 4 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 11 Abs. 5 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 12 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 12 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 12 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 12 Abs. 3 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 13 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 13 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 13 Abs. 2 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 13 Abs. 3 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 13 Abs. 4 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 14 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 14 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 14 Abs. 4 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15 Abs. 2 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15 Abs. 3 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15 Abs. 4 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15 Abs. 5 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15a | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15a Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15a Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15a Abs. 3 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 1, a) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 1, b) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 1, c) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 1, d) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 1, e) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 1, f) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 1, g) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 2 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15b Abs. 3 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15c | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15c Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15c Abs. 1, a) | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15c Abs. 1, b) | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15c Abs. 1, c) | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15c Abs. 1, d) | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15c Abs. 2 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15c Abs. 3 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 1, a) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 1, b) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 1, c) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 2, a) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 2, b) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 2, c) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 3 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 3, a) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 3, b) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 3, c) | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15d Abs. 4 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15e | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 15f | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 17 Abs. 3 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 19 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 20 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 20 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 20 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 21 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 21 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 22 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 22 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 22 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 22 Abs. 3 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 22 Abs. 4 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 22a Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 22a Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 22b | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 22b Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Titel 1.4 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 23 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 24 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 24 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 24 Abs. 2, b) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 25 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 25 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 26 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 26 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 26 Abs. 3 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 26 Abs. 4 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 26 Abs. 5 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 28 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 28 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 28 Abs. 2, a) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 28 Abs. 2, b) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 28 Abs. 2, c) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 28 Abs. 2, d) | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 28 Abs. 2, e) | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 28 Abs. 2, f) | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 28 Abs. 2, g) | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 29 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 30 Abs. 1 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 31 Abs. 1, a) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 31 Abs. 1, b) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 31 Abs. 1, d) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 32 Abs. 2 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 33 Abs. 1, c) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 34 Abs. 2, b) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 34 Abs. 2, g) | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. 34 Abs. 4 | geändert | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Titel T2 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 11.11.2016 | 01.09.2017 | Art. T2-1 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| 14.12.2018 | 01.01.2020 | Art. 22c | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 13.11.2020 | 01.01.2021 | Art. 47 Abs. 2 | geändert | RO/AGS 2020-054 |
+| 13.11.2020 | 31.12.2020 | Art. 22d | eingefügt | RO/AGS 2021-022, 2021-023 |
+| 13.11.2020 | 31.12.2020 | Titel T3 | eingefügt | RO/AGS 2021-022, 2021-023 |
+| 13.11.2020 | 31.12.2020 | Art. T3-1 | eingefügt | RO/AGS 2021-022, 2021-023 |
+| 15.03.2023 | 01.09.2023 | Art. 45a | eingefügt | RO/AGS 2023-091 |
+| 12.09.2024 | 01.01.2024 | Art. 22b Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2024-152 |
+| 12.09.2024 | 01.01.2024 | Titel T4 | eingefügt | RO/AGS 2024-152 |
+| 12.09.2024 | 01.01.2024 | Art. T4-1 | eingefügt | RO/AGS 2024-152 |
 
-Zweck, Inhalt und Arten der Finanzkontrolle
+# Änderungstabelle - Nach Artikel
 
-Die vorausgehende, mitschreitende und nachträgliche Finanzkontrolle hat
-zum Zweck, die richtige Anwendung der im Artikel 3 vorgesehenen Grundsätze betreffend die Finanzhaushaltsführung zu prüfen.
-1
-
-2
-
-Sie umfasst insbesondere:
-
-a)
-b)
-c)
-d)
-
-die Prüfung einzugehender Ausgabenverpflichtungen;
-die Prüfung der finanziellen Auswirkungen von Entwürfen für Erlasse,
-Beschlüsse und Verträge;
-die Prüfung des Voranschlages, der Staatsrechnung, der Verpflichtungskredite und der Buchhaltung;
-die Prüfung bereffend die Verwendung der vom Grossen Rat beschlossenen Voranschlagskredite.
-
-2.2 Kompetenz und Verfahren betreffend die Oberaufsicht und Aufsicht
-über die Geschäfts- führung und die Finanzkontrolle
-Art. 38
-
-Staatsrat
-
-Der Staatsrat überwacht im Rahmen seiner verfassungsmässigen Befugnisse die Geschäftsführung, für die er verantwortlich ist und führt den Finanzhaushalt.
-1
-
-2
-
-Er übt diese Aufgaben durch die zuständigen Departemente aus.
-
-Art. 39
-
-Grosser Rat
-
-Dem Grossen Rat obliegt die Oberaufsicht über die Geschäftsführung und
-die Kontrolle des Finanzhaushalts.
-1
-
-2
-
-…*
-
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-25
-
-611.1
-2.3 Die Kontrolle durch das Finanzinspektorat
-Art. 44
-
-Finanzinspektorat
-
-Das Finanzinspektorat ist das oberste kantonale Verwaltungsorgan der Finanzaufsicht und der Kontrolle über die Verwirklichung der Leistungsaufträge. Es dient dem Staatsrat und den Departementen sowie dem Grossen
-Rat, der Finanzkommission und der Geschäftsprüfungskommission bei der
-Erfüllung ihrer Kontrollpflichten. *
-1
-
-Das Finanzinspektorat ist fachlich selbständig und unabhängig.
-Administrativ ist es dem Präsidium des Staatsrates unterstellt. Sein Vorsteher und die Revisoren werden nach Rücksprache mit der Finanzkommission
-vom Staatsrat ernannt. Das Finanzinspektorat hat alle Kontrollbefugnisse
-und kann jederzeit und ohne Voranzeige von sich aus oder im Auftrag des
-Staatsrates oder der Finanzkommission und der Geschäftsprüfungskommission Kontrollen durchführen. *
-2
-
-Art. 45
-1
-
-Kontrollaufgaben
-
-Das Finanzinspektorat hat namentlich folgende Aufgaben:
-
-a)
-
-die treuhänderische Überprüfung des gesamten kantonalen Finanzhaushaltes auf allen Stufen des Vollzugs des Voranschlags, einschliesslich der Erstellung der Staatsrechnung;
-b)
-die technische Organisation und die Überprüfung der von den Dienstund Amtsstellen über ihre Kredite zu führenden Kontrollen und der
-Verpflichtungskredite;
-c)
-die Überprüfung der von der zuständigen Instanz festgelegten, zweckbestimmten Verwendung der Kredite;
-d)
-die Überprüfung von Buchhaltung und Beständen;
-e) * die Kontrolle über die Verwirklichung der Leistungsaufträge.
-Art. 45a * Revision der Jahresrechnungen
-Das Finanzinspektorat führt die Revision der Jahresrechnungen des Staates Wallis und des Fonds zur Finanzierung der Investitionen und der Geschäftsführung staatlicher Immobilien durch.
-1
-
-2
-
-Die Revision der Jahresrechnungen beinhaltet die:
-
-a)
-
-26
-
-Prüfung hinsichtlich der Übereinstimmung der Jahresrechnungen mit
-den gesetzlichen Bestimmungen;
-
-611.1
-b)
-
-Planung und Durchführung der Kontrollen, um eine ausreichende Zusicherung zu erhalten, dass die Jahresabschlüsse frei von wesentlichen
-falschen Angaben sind.
-
-Das Finanzinspektorat legt dem Staatsrat und den Präsidenten der Finanzkommision und der Geschäftsprüfungskommission des Grossen Rates einen
-ausführlichen Bericht mit den Feststellungen betreffend die Erstellung der
-Jahresrechnungen sowie die Durchführung und das Ergebnis der Revision
-vor.
-3
-
-Das Finanzinspektorat legt dem Grossen Rat, über die Finanzkommission,
-einen Kurzbericht vor, der eine Stellungnahme zu den Jahresrechnungen
-enthält.
-4
-
-Art. 46
-
-Mitarbeit an Vorschriften, Begutachtung und Beratung
-
-Dem Finanzinspektorat obliegt die Mitarbeit an Vorschriften über den
-Kontroll- und Revisionsdienst, das Buchhaltungswesen, den Zahlungsverkehr und die Führung von Inventaren.
-1
-
-2
-
-Es begutachtet alle die Finanzkontrolle betreffenden Fragen.
-
-Art. 47
-1
-
-Bereiche der Kontrolle
-
-Der Kontrolle des Finanzinspektorates unterliegen:
-
-a)
-b)
-
-die Departemente mit allen Dienststellen sowie die Staatskanzlei;
-die diesem Gesetz unterstellten Amtsstellen, Betriebe, Körperschaften,
-Anstalten und Vermögen, sowie die finanziellen Leistungen des Staates an Dritte im Sinne des Artikels 35.
-
-Der Finanzhaushalt der Gerichte, der Staatsanwaltschaft und des Justizrates ist ebenfalls der Kontrolle des Finanzinspektorates unterstellt. *
-2
-
-Art. 48
-1
-
-Zusammenarbeit mit besonderen Organen
-
-Die internen Kontrollorgane sind in ihrem Bereich verantwortlich.
-
-Sie bringen ihre Berichte dem Finanzinspektorat vor der Abgabe an die
-Aufsichtsbehörde zur Kenntnis und melden ihm alles, was ihm bei der Erfüllung seiner Aufgabe dienen kann.
-2
-
-Das Finanzinspektorat leitet die Kontrolltätigkeit der internen Kontrollorgane.
-3
-
-27
-
-611.1
-Art. 49
-
-Dokumentation und Auskunft
-
-Die Staatskanzlei stellt dem Finanzinspektorat die Volksentscheide, die Beschlüsse des Grossen Rates und des Staatsrates zu, welche den Finanzhaushalt betreffen. Die Departemente und Gerichte bringen dem Finanzinspektorat die aufgrund der genannten Beschlüsse erlassenen Weisungen
-und Verfügungen zur Kenntnis.
-1
-
-Die der Kontrolle des Finanzinspektorates Unterstellten händigen ihm auf
-Verlangen alle Unterlagen aus und erteilen ihm alle Auskünfte.
-2
-
-Sie leiten dem Finanzinspektorat jede Amtshilfe, die für die Erfüllung seiner
-Aufgabe erforderlich ist.
-3
-
-Erfordert ein Kontrollauftrag besondere Fachkenntnisse, kann das Finanzinspektorat Sachverständige beiziehen.
-4
-
-Art. 50
-
-Bericht
-
-Das Finanzinspektorat hält das Ergebnis aller seiner Kontrollen in schriftlichen Berichten fest und leitet diese direkt an den Staatsrat sowie an die Prä sidenten der Finanzkommission und der Geschäftsprüfungskommission des
-Grossen Rates weiter. *
-1
-
-Hat es eine Beanstandung anzubringen, gibt es der geprüften Stelle davon
-Kenntnis. Es hat damit einen Antrag zu verbinden.
-2
-
-Wird eine Beanstandung oder ein Antrag nicht binnen der vom Finanzinspektorat anzusetzenden Frist erledigt, unterbreitet es den Fall der vorgesetzten Stelle mit dem Antrag zur Erteilung einer Weisung.
-3
-
-Der Staatsrat entscheidet endgültig und ordnet die gebotenen Massnahmen an.
-4
-
-Bis zum endgültigen Entscheid dürfen weder Verpflichtungen eingegangen
-noch Zahlungen geleistet werden, welche von de Beanstandung oder dem
-Antrag betroffen sind.
-5
-
-Stellt das Finanzinspektorat eine möglicherweise strafbare Handlung fest,
-die von Amtes wegen verfolgt wird, erstattet es sofort dem zuständigen
-Richter, dem Staatsrat und den Präsidenten der Geschäftsprüfungs- und Finanzkommission Meldung.
-6
-
-28
-
-611.1
-Art. 51
-
-Dienstverhältnis
-
-Das Finanzinspektorat verkehrt direkt mit der Finanzkommission und der
-Geschäftsprüfungskommission des Grossen Rates, dem Staatsrat, den Departementen, der Staatskanzlei, den Dienststellen und den anderen seiner
-Aufsicht unterstellten Instanzen. *
-1
-
-Es erstattet dem Grossen Rat und dem Staatsrat jährlich Bericht über seine Tätigkeit.
-2
-
-3 Schlussbestimmungen
-Art. 52
-
-Ausführungsbestimmungen
-
-Der Staatsrat erlässt die Ausführungsbestimmungen dieses Gesetzes in
-Verordnungen und Reglementen. Das Reglement über das Finanzinspektorat bedarf der Genehmigung des Grossen Rates. *
-1
-
-Art. 53
-
-Abänderung bestehender Bestimmungen
-
-Wo das Finanzinspektorat aufgrund geltender Vorschriften mit Aufgaben
-betraut ist, die nicht in den Bereich der Finanzkontrolle fallen, hat es diese
-aufzugeben und es ist vom Staatsrat eine andere Amtsstelle dafür zu bezeichnen. Dies gilt insbesondere für:
-1
-
-a)
-b)
-2
-
-Artikel 197 und Artikel 219 Absatz 5 des Steuergesetzes vom 10. März
-1976;
-Artikel 1 und 2 des Reglementes vom 8. September 1976 betreffend
-den interkommunalen Finanzausgleich.
-
-…*
-
-Art. 54
-
-Bestehende Reglemente
-
-Solange die neuen Reglemente nicht angenommen sind, bleiben die alten
-anwendbar, soweit sie mit den Bestimmungen dieses Gesetzes nicht im Widerspruch stehen.
-1
-
-Art. 55
-
-Inkraftsetzung und Übergangsbestimmungen
-
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Gesetzes fest;
-er erlässt die Übergangsbestimmungen und erstellt in einem Zwischenabschluss die Eingangsbilanz nach den Vorschriften dieses Gesetzes.
-1
-
-29
-
-611.1
-T1 Übergangsbestimmung der Änderung vom 15.12.2004 *
-Art. T1-1 *
-Die Bestimmungen betreffend die Verwaltungsführung über Leistungsaufträge finden ausschliesslich auf jene Verwaltungseinheiten Anwendung, deren Voranschlag in dieser Form angenommen wurde.
-1
-
-Der Staatsrat bestimmt spätestens am Ende des ersten Semesters jedes
-Kalenderjahres die neuen Verwaltungseinheiten, die im nachfolgenden Jahrüber Leistungsaufträge verwaltet werden. Er informiert darüber innert gleicher Frist den Grossen Rat. Die allgemeine Einführung der Verwaltungsführung über Leistungsaufträge wird grundsätzlich bis zum Voranschlag 2008
-abgeschlossen sein.
-2
-
-T2 Übergangsbestimmung der Änderung vom 11.11.2016 *
-Art. T2-1 *
-Die Rechnung 2017 wird in Anwendung der bisherigen gesetzlichen Bestimmungen, die vor dem 1. September 2017 in Kraft waren, erstellt.
-1
-
-T3 Übergangsbestimmung der Änderung vom 13.11.2020 *
-Art. T3-1 * Massnahmen für kantonale Finanzhilfen zur Bewältigung der
-Folgen der Covid-19-Pandemie
-Entnahmen aus der finanzpolitischen Reserve gemäss Artikel 22d dieses
-Gesetzes sind zur Finanzierung der kantonalen Finanzhilfen zur Bewältigung der Folgen der Covid-19-Pandemie zulässig.
-1
-
-Der Kanton kann Unternehmen und Privatpersonen, die aufgrund der Art
-ihrer Tätigkeit von den Folgen der Covid-19-Pandemie besonders betroffen
-sind, finanziell unterstützen.
-2
-
-Die kantonalen Finanzhilfen umfassen den Anteil der Bundesmittel, der im
-Bundesgesetz vom 25. September 2020 auf der gesetzlichen Grundlage der
-Verordnungen des Bundesrates zur Bewältigung der Covid-19-Pandemie
-vorgesehen ist.
-3
-
-30
-
-611.1
-Der Staatsrat ist befugt, per Beschluss die unterstützungsbedürftigen Bereiche, die branchenspezifischen Bedingungen für die Gewährung und die
-Begünstigten der kantonalen Finanzhilfen festzulegen.
-4
-
-31
-
-611.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element
-24.06.1980 01.05.1981
-Erlass
-02.10.1991 01.01.1993
-Art. 29 Abs. 2
-02.10.1991 01.01.1993
-
-Art. 53 Abs. 2
-
-28.03.1996 01.03.1997
-
-Art. 39 Abs. 2
-
-28.03.1996 01.03.1997
-
-Art. 41
-
-28.03.1996 01.03.1997
-
-Art. 42
-
-28.03.1996 01.03.1997
-
-Art. 43
-
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-13.05.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-
-Art. 19 Abs. 3
-Art. 19 Abs. 4
-Art. 21 Abs. 1
-Art. 21 Abs. 3
-Art. 22a
-Art. 27 Abs. 1
-Art. 29 Abs. 2
-Art. 31 Abs. 1, a)
-Art. 31 Abs. 1, e)
-Art. 31 Abs. 1, f)
-Art. 31 Abs. 1, g)
-Art. 31a
-Art. 32 Abs. 2
-Art. 34 Abs. 1
-Art. 34a
-Art. 44 Abs. 1
-Art. 44 Abs. 2
-Art. 50 Abs. 1
-Art. 51 Abs. 1
-Art. 52 Abs. 1
-Titel 1
-Titel 1.1
-Art. 1 Abs. 1
-Art. 2
-Art. 3
-Art. 3 Abs. 3
-Art. 3 Abs. 5
-Art. 3a
-Art. 5 Abs. 1
-Titel 1.2a
-Art. 15a
-Art. 15b
-Art. 15c
-Art. 15d
-Art. 22
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Titel 1.4
-
-32
-
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.12.2004
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-
-Änderung
-Erstfassung
-geändert
-
-Quelle Publikation
-RO/AGS 1980 f 9, 22 | d 11, 24
-RO/AGS 1992 f 41, 306 | d 43,
-320
-aufgehoben
-RO/AGS 1992 f 41, 306 | d 43,
-320
-aufgehoben
-RO/AGS 1997 f 7, 266 | d 8,
-275
-aufgehoben
-RO/AGS 1997 f 7, 266 | d 8,
-275
-aufgehoben
-RO/AGS 1997 f 7, 266 | d 8,
-275
-aufgehoben
-RO/AGS 1997 f 7, 266 | d 8,
-275
-eingefügt
-BO/Abl. 30/2004, 49/2004
-eingefügt
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-eingefügt
-BO/Abl. 30/2004, 49/2004
-eingefügt
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-eingefügt
-BO/Abl. 30/2004, 49/2004
-eingefügt
-BO/Abl. 30/2004, 49/2004
-eingefügt
-BO/Abl. 30/2004, 49/2004
-eingefügt
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-eingefügt
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 30/2004, 49/2004
-geändert
-BO/Abl. 2/2005, 17/2005
-geändert
-BO/Abl. 2/2005, 17/2005
-geändert
-BO/Abl. 2/2005, 17/2005
-Titel geändert BO/Abl. 2/2005, 17/2005
-Titel geändert BO/Abl. 2/2005, 17/2005
-geändert
-BO/Abl. 2/2005, 17/2005
-geändert
-BO/Abl. 2/2005, 17/2005
-eingefügt
-BO/Abl. 2/2005, 17/2005
-geändert
-BO/Abl. 2/2005, 17/2005
-eingefügt
-BO/Abl. 2/2005, 17/2005
-eingefügt
-BO/Abl. 2/2005, 17/2005
-eingefügt
-BO/Abl. 2/2005, 17/2005
-eingefügt
-BO/Abl. 2/2005, 17/2005
-eingefügt
-BO/Abl. 2/2005, 17/2005
-Titel geändert BO/Abl. 2/2005, 17/2005
-eingefügt
-BO/Abl. 2/2005, 17/2005
-eingefügt
-BO/Abl. 2/2005, 17/2005
-geändert
-BO/Abl. 2/2005, 17/2005
-
-611.1
-Beschluss
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-10.05.2007
-10.05.2007
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-19.11.2010
-16.12.2014
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-
-Inkrafttreten
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.12.2007
-01.12.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.07.2011
-01.01.2015
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-
-Element
-Art. 23
-Art. 24
-Art. 26 Abs. 1
-Art. 26 Abs. 2
-Art. 26 Abs. 3
-Art. 26 Abs. 4
-Art. 28 Abs. 2, g)
-Art. 31 Abs. 1, a)
-Art. 31 Abs. 1, b)
-Art. 31 Abs. 1, c)
-Art. 31 Abs. 1, d)
-Art. 31 Abs. 1, e)
-Art. 31 Abs. 1, f)
-Art. 31 Abs. 1, g)
-Art. 31 Abs. 1, h)
-Art. 33 Abs. 1, e)
-Art. 33 Abs. 2
-Art. 34 Abs. 2, b)
-Art. 34 Abs. 2, g)
-Art. 40
-Art. 44 Abs. 1
-Art. 45 Abs. 1, e)
-Titel T1
-Art. T1-1
-Art. 22 Abs. 2
-Art. 22 Abs. 4
-Titel 1.3
-Art. 16
-Art. 16a
-Art. 17
-Art. 17a
-Art. 22 Abs. 4
-Art. 22 Abs. 5
-Art. 29 Abs. 1
-Art. 29 Abs. 2
-Art. 30 Abs. 1
-Art. 30a
-Art. 31a Abs. 3
-Art. 34a Abs. 2
-Art. 22b
-Art. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 1, a)
-Art. 3 Abs. 1, b)
-Art. 3 Abs. 1, c)
-Art. 3 Abs. 1, d)
-Art. 3 Abs. 1, e)
-Art. 3 Abs. 1, f)
-Art. 3 Abs. 1, g)
-Art. 3 Abs. 1, h)
-Art. 3 Abs. 1, i)
-Art. 3 Abs. 2
-Art. 3 Abs. 3
-Art. 3 Abs. 4
-Art. 3 Abs. 5
-
-Änderung
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 24/2007, 49/2007
-BO/Abl. 24/2007, 49/2007
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 48/2010, 26/2011
-BO/Abl. 4/2015
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-
-33
-
-611.1
-Beschluss
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-
-34
-
-Inkrafttreten
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-
-Element
-Art. 3 Abs. 6
-Art. 3 Abs. 7
-Art. 5
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 2, a)
-Art. 5 Abs. 2, b)
-Art. 5 Abs. 2, c)
-Art. 5 Abs. 2, d)
-Art. 5a
-Art. 5b
-Art. 6
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 11 Abs. 5
-Art. 12
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 13
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 13 Abs. 3
-Art. 13 Abs. 4
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 4
-Art. 15 Abs. 2
-Art. 15 Abs. 3
-Art. 15 Abs. 4
-Art. 15 Abs. 5
-Art. 15a
-Art. 15a Abs. 1
-Art. 15a Abs. 2
-Art. 15a Abs. 3
-Art. 15b
-Art. 15b Abs. 1
-Art. 15b Abs. 1, a)
-Art. 15b Abs. 1, b)
-Art. 15b Abs. 1, c)
-
-Änderung
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-
-611.1
-Beschluss
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-
-Inkrafttreten
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-
-Element
-Art. 15b Abs. 1, d)
-Art. 15b Abs. 1, e)
-Art. 15b Abs. 1, f)
-Art. 15b Abs. 1, g)
-Art. 15b Abs. 2
-Art. 15b Abs. 3
-Art. 15c
-Art. 15c Abs. 1
-Art. 15c Abs. 1, a)
-Art. 15c Abs. 1, b)
-Art. 15c Abs. 1, c)
-Art. 15c Abs. 1, d)
-Art. 15c Abs. 2
-Art. 15c Abs. 3
-Art. 15d
-Art. 15d Abs. 1
-Art. 15d Abs. 1, a)
-Art. 15d Abs. 1, b)
-Art. 15d Abs. 1, c)
-Art. 15d Abs. 2
-Art. 15d Abs. 2, a)
-Art. 15d Abs. 2, b)
-Art. 15d Abs. 2, c)
-Art. 15d Abs. 3
-Art. 15d Abs. 3, a)
-Art. 15d Abs. 3, b)
-Art. 15d Abs. 3, c)
-Art. 15d Abs. 4
-Art. 15e
-Art. 15f
-Art. 17 Abs. 3
-Art. 19 Abs. 2
-Art. 20
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 22
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Art. 22a Abs. 1
-Art. 22a Abs. 2
-Art. 22b
-Art. 22b Abs. 1
-Titel 1.4
-Art. 23 Abs. 2
-Art. 24 Abs. 1
-Art. 24 Abs. 2
-Art. 24 Abs. 2, b)
-Art. 25
-Art. 25 Abs. 1
-Art. 26 Abs. 1
-Art. 26 Abs. 2
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-
-35
-
-611.1
-Beschluss
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-14.12.2018
-13.11.2020
-13.11.2020
-13.11.2020
-13.11.2020
-15.03.2023
-
-36
-
-Inkrafttreten
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.01.2020
-01.01.2021
-31.12.2020
-31.12.2020
-31.12.2020
-01.09.2023
-
-Element
-Art. 26 Abs. 3
-Art. 26 Abs. 4
-Art. 26 Abs. 5
-Art. 28 Abs. 1
-Art. 28 Abs. 2
-Art. 28 Abs. 2, a)
-Art. 28 Abs. 2, b)
-Art. 28 Abs. 2, c)
-Art. 28 Abs. 2, d)
-Art. 28 Abs. 2, e)
-Art. 28 Abs. 2, f)
-Art. 28 Abs. 2, g)
-Art. 29 Abs. 1
-Art. 30 Abs. 1
-Art. 31 Abs. 1, a)
-Art. 31 Abs. 1, b)
-Art. 31 Abs. 1, d)
-Art. 32 Abs. 2
-Art. 33 Abs. 1, c)
-Art. 34 Abs. 2, b)
-Art. 34 Abs. 2, g)
-Art. 34 Abs. 4
-Titel T2
-Art. T2-1
-Art. 22c
-Art. 47 Abs. 2
-Art. 22d
-Titel T3
-Art. T3-1
-Art. 45a
-
-Änderung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-RO/AGS 2019-105, 2019-106
-RO/AGS 2020-054
-RO/AGS 2021-022, 2021-023
-RO/AGS 2021-022, 2021-023
-RO/AGS 2021-022, 2021-023
-RO/AGS 2023-091
-
-611.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Titel 1
-Titel 1.1
-Art. 1 Abs. 1
-Art. 2
-Art. 3
-Art. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 1, a)
-Art. 3 Abs. 1, b)
-Art. 3 Abs. 1, c)
-Art. 3 Abs. 1, d)
-Art. 3 Abs. 1, e)
-Art. 3 Abs. 1, f)
-Art. 3 Abs. 1, g)
-Art. 3 Abs. 1, h)
-Art. 3 Abs. 1, i)
-Art. 3 Abs. 2
-Art. 3 Abs. 3
-Art. 3 Abs. 3
-Art. 3 Abs. 4
-Art. 3 Abs. 5
-Art. 3 Abs. 5
-Art. 3 Abs. 6
-Art. 3 Abs. 7
-Art. 3a
-Art. 5
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 2, a)
-Art. 5 Abs. 2, b)
-Art. 5 Abs. 2, c)
-Art. 5 Abs. 2, d)
-Art. 5a
-Art. 5b
-Art. 6
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Art. 11
-Art. 11 Abs. 1
-
-Beschluss
-24.06.1980
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-15.12.2004
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-15.12.2004
-11.11.2016
-11.11.2016
-15.12.2004
-11.11.2016
-11.11.2016
-11.11.2016
-15.12.2004
-11.11.2016
-15.12.2004
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-
-Inkrafttreten
-01.05.1981
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.05.2005
-01.09.2017
-01.09.2017
-01.05.2005
-01.09.2017
-01.09.2017
-01.09.2017
-01.05.2005
-01.09.2017
-01.05.2005
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-
-Quelle Publikation
-RO/AGS 1980 f 9, 22 | d 11, 24
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-
-37
-
-611.1
-Element
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 11 Abs. 5
-Art. 12
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 13
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 13 Abs. 3
-Art. 13 Abs. 4
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 4
-Art. 15 Abs. 2
-Art. 15 Abs. 3
-Art. 15 Abs. 4
-Art. 15 Abs. 5
-Titel 1.2a
-Art. 15a
-Art. 15a
-Art. 15a Abs. 1
-Art. 15a Abs. 2
-Art. 15a Abs. 3
-Art. 15b
-Art. 15b
-Art. 15b Abs. 1
-Art. 15b Abs. 1, a)
-Art. 15b Abs. 1, b)
-Art. 15b Abs. 1, c)
-Art. 15b Abs. 1, d)
-Art. 15b Abs. 1, e)
-Art. 15b Abs. 1, f)
-Art. 15b Abs. 1, g)
-Art. 15b Abs. 2
-Art. 15b Abs. 3
-Art. 15c
-Art. 15c
-Art. 15c Abs. 1
-Art. 15c Abs. 1, a)
-Art. 15c Abs. 1, b)
-Art. 15c Abs. 1, c)
-Art. 15c Abs. 1, d)
-Art. 15c Abs. 2
-Art. 15c Abs. 3
-Art. 15d
-Art. 15d
-Art. 15d Abs. 1
-Art. 15d Abs. 1, a)
-Art. 15d Abs. 1, b)
-Art. 15d Abs. 1, c)
-Art. 15d Abs. 2
-Art. 15d Abs. 2, a)
-
-38
-
-Beschluss
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-15.12.2004
-15.12.2004
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-15.12.2004
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-15.12.2004
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-15.12.2004
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-
-Inkrafttreten
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.05.2005
-01.05.2005
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.05.2005
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.05.2005
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.05.2005
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-
-611.1
-Element
-Art. 15d Abs. 2, b)
-Art. 15d Abs. 2, c)
-Art. 15d Abs. 3
-Art. 15d Abs. 3, a)
-Art. 15d Abs. 3, b)
-Art. 15d Abs. 3, c)
-Art. 15d Abs. 4
-Art. 15e
-Art. 15f
-Titel 1.3
-Art. 16
-Art. 16a
-Art. 17
-Art. 17 Abs. 3
-Art. 17a
-Art. 19 Abs. 2
-Art. 19 Abs. 3
-Art. 19 Abs. 4
-Art. 20
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 21 Abs. 1
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 22
-Art. 22
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Art. 22 Abs. 4
-Art. 22 Abs. 4
-Art. 22 Abs. 4
-Art. 22 Abs. 5
-Art. 22a
-Art. 22a Abs. 1
-Art. 22a Abs. 2
-Art. 22b
-Art. 22b
-Art. 22b Abs. 1
-Art. 22c
-Art. 22d
-Titel 1.4
-Titel 1.4
-Art. 23
-Art. 23 Abs. 2
-Art. 24
-Art. 24 Abs. 1
-Art. 24 Abs. 2
-Art. 24 Abs. 2, b)
-Art. 25
-Art. 25 Abs. 1
-
-Beschluss
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-13.09.2007
-13.09.2007
-13.09.2007
-13.09.2007
-11.11.2016
-13.09.2007
-11.11.2016
-13.05.2004
-13.05.2004
-11.11.2016
-11.11.2016
-11.11.2016
-13.05.2004
-11.11.2016
-11.11.2016
-13.05.2004
-15.12.2004
-11.11.2016
-11.11.2016
-10.05.2007
-11.11.2016
-15.12.2004
-11.11.2016
-15.12.2004
-10.05.2007
-13.09.2007
-11.11.2016
-13.09.2007
-13.05.2004
-11.11.2016
-11.11.2016
-16.12.2014
-11.11.2016
-11.11.2016
-14.12.2018
-13.11.2020
-15.12.2004
-11.11.2016
-15.12.2004
-11.11.2016
-15.12.2004
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-
-Inkrafttreten
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.09.2017
-01.01.2010
-01.09.2017
-01.12.2004
-01.12.2004
-01.09.2017
-01.09.2017
-01.09.2017
-01.12.2004
-01.09.2017
-01.09.2017
-01.12.2004
-01.05.2005
-01.09.2017
-01.09.2017
-01.12.2007
-01.09.2017
-01.05.2005
-01.09.2017
-01.05.2005
-01.12.2007
-01.01.2010
-01.09.2017
-01.01.2010
-01.12.2004
-01.09.2017
-01.09.2017
-01.01.2015
-01.09.2017
-01.09.2017
-01.01.2020
-31.12.2020
-01.05.2005
-01.09.2017
-01.05.2005
-01.09.2017
-01.05.2005
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-
-Änderung
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 24/2007, 49/2007
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 24/2007, 49/2007
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-RO/AGS 2019-105, 2019-106
-RO/AGS 2021-022, 2021-023
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-
-39
-
-611.1
-Element
-Art. 26 Abs. 1
-Art. 26 Abs. 1
-Art. 26 Abs. 2
-Art. 26 Abs. 2
-Art. 26 Abs. 3
-Art. 26 Abs. 3
-Art. 26 Abs. 4
-Art. 26 Abs. 4
-Art. 26 Abs. 5
-Art. 27 Abs. 1
-Art. 28 Abs. 1
-Art. 28 Abs. 2
-Art. 28 Abs. 2, a)
-Art. 28 Abs. 2, b)
-Art. 28 Abs. 2, c)
-Art. 28 Abs. 2, d)
-Art. 28 Abs. 2, e)
-Art. 28 Abs. 2, f)
-Art. 28 Abs. 2, g)
-Art. 28 Abs. 2, g)
-Art. 29 Abs. 1
-Art. 29 Abs. 1
-Art. 29 Abs. 2
-
-Beschluss
-15.12.2004
-11.11.2016
-15.12.2004
-11.11.2016
-15.12.2004
-11.11.2016
-15.12.2004
-11.11.2016
-11.11.2016
-13.05.2004
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-11.11.2016
-15.12.2004
-11.11.2016
-13.09.2007
-11.11.2016
-02.10.1991
-
-Inkrafttreten
-01.05.2005
-01.09.2017
-01.05.2005
-01.09.2017
-01.05.2005
-01.09.2017
-01.05.2005
-01.09.2017
-01.09.2017
-01.12.2004
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.05.2005
-01.09.2017
-01.01.2010
-01.09.2017
-01.01.1993
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-
-Art. 29 Abs. 2
-Art. 29 Abs. 2
-Art. 30 Abs. 1
-Art. 30 Abs. 1
-Art. 30a
-Art. 31 Abs. 1, a)
-Art. 31 Abs. 1, a)
-Art. 31 Abs. 1, a)
-Art. 31 Abs. 1, b)
-Art. 31 Abs. 1, b)
-Art. 31 Abs. 1, c)
-Art. 31 Abs. 1, d)
-Art. 31 Abs. 1, d)
-Art. 31 Abs. 1, e)
-Art. 31 Abs. 1, e)
-Art. 31 Abs. 1, f)
-Art. 31 Abs. 1, f)
-Art. 31 Abs. 1, g)
-Art. 31 Abs. 1, g)
-Art. 31 Abs. 1, h)
-Art. 31a
-Art. 31a Abs. 3
-Art. 32 Abs. 2
-Art. 32 Abs. 2
-Art. 33 Abs. 1, c)
-Art. 33 Abs. 1, e)
-Art. 33 Abs. 2
-Art. 34 Abs. 1
-Art. 34 Abs. 2, b)
-Art. 34 Abs. 2, b)
-Art. 34 Abs. 2, g)
-
-13.05.2004
-13.09.2007
-13.09.2007
-11.11.2016
-13.09.2007
-13.05.2004
-15.12.2004
-11.11.2016
-15.12.2004
-11.11.2016
-15.12.2004
-15.12.2004
-11.11.2016
-13.05.2004
-15.12.2004
-13.05.2004
-15.12.2004
-13.05.2004
-15.12.2004
-15.12.2004
-13.05.2004
-13.09.2007
-13.05.2004
-11.11.2016
-11.11.2016
-15.12.2004
-15.12.2004
-13.05.2004
-15.12.2004
-11.11.2016
-15.12.2004
-
-01.12.2004
-01.01.2010
-01.01.2010
-01.09.2017
-01.01.2010
-01.12.2004
-01.05.2005
-01.09.2017
-01.05.2005
-01.09.2017
-01.05.2005
-01.05.2005
-01.09.2017
-01.12.2004
-01.05.2005
-01.12.2004
-01.05.2005
-01.12.2004
-01.05.2005
-01.05.2005
-01.12.2004
-01.01.2010
-01.12.2004
-01.09.2017
-01.09.2017
-01.05.2005
-01.05.2005
-01.12.2004
-01.05.2005
-01.09.2017
-01.05.2005
-
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-40
-
-Quelle Publikation
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 49/2016, 26/2017
-RO/AGS 1992 f 41, 306 | d 43,
-320
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 2/2005, 17/2005
-
-611.1
-Element
-Art. 34 Abs. 2, g)
-Art. 34 Abs. 4
-Art. 34a
-Art. 34a Abs. 2
-Art. 39 Abs. 2
-
-Beschluss
-11.11.2016
-11.11.2016
-13.05.2004
-19.11.2010
-28.03.1996
-
-Inkrafttreten
-01.09.2017
-01.09.2017
-01.12.2004
-01.07.2011
-01.03.1997
-
-Änderung
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-
-Art. 40
-Art. 41
-
-15.12.2004 01.05.2005
-28.03.1996 01.03.1997
-
-aufgehoben
-aufgehoben
-
-Art. 42
-
-28.03.1996 01.03.1997
-
-aufgehoben
-
-Art. 43
-
-28.03.1996 01.03.1997
-
-aufgehoben
-
-Art. 44 Abs. 1
-Art. 44 Abs. 1
-Art. 44 Abs. 2
-Art. 45 Abs. 1, e)
-Art. 45a
-Art. 47 Abs. 2
-Art. 50 Abs. 1
-Art. 51 Abs. 1
-Art. 52 Abs. 1
-Art. 53 Abs. 2
-
-13.05.2004
-15.12.2004
-13.05.2004
-15.12.2004
-15.03.2023
-13.11.2020
-13.05.2004
-13.05.2004
-13.05.2004
-02.10.1991
-
-01.12.2004
-01.05.2005
-01.12.2004
-01.05.2005
-01.09.2023
-01.01.2021
-01.12.2004
-01.12.2004
-01.12.2004
-01.01.1993
-
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Titel T3
-Art. T3-1
-
-15.12.2004
-15.12.2004
-11.11.2016
-11.11.2016
-13.11.2020
-13.11.2020
-
-01.05.2005
-01.05.2005
-01.09.2017
-01.09.2017
-31.12.2020
-31.12.2020
-
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 48/2010, 26/2011
-RO/AGS 1997 f 7, 266 | d 8,
-275
-BO/Abl. 2/2005, 17/2005
-RO/AGS 1997 f 7, 266 | d 8,
-275
-RO/AGS 1997 f 7, 266 | d 8,
-275
-RO/AGS 1997 f 7, 266 | d 8,
-275
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 2/2005, 17/2005
-RO/AGS 2023-091
-RO/AGS 2020-054
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 30/2004, 49/2004
-BO/Abl. 30/2004, 49/2004
-RO/AGS 1992 f 41, 306 | d 43,
-320
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 2/2005, 17/2005
-BO/Abl. 49/2016, 26/2017
-BO/Abl. 49/2016, 26/2017
-RO/AGS 2021-022, 2021-023
-RO/AGS 2021-022, 2021-023
-
-41
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 24.06.1980 | 01.05.1981 | Erstfassung | RO/AGS 1980 f 9, 22 \| d 11, 24 |
+| Titel 1 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Titel 1.1 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 1 Abs. 1 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 2 | 15.12.2004 | 01.05.2005 | Titel geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 3 | 15.12.2004 | 01.05.2005 | Titel geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 3 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1, a) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1, b) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1, c) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1, d) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1, e) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1, f) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1, g) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1, h) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 1, i) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 2 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 3 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 3 Abs. 3 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 4 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 5 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 3 Abs. 5 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 6 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 3 Abs. 7 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 3a | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 5 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 5 Abs. 1 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 5 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 5 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 5 Abs. 2, a) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 5 Abs. 2, b) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 5 Abs. 2, c) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 5 Abs. 2, d) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 5a | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 5b | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 6 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 6 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 6 Abs. 2 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 7 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 7 Abs. 2 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 8 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 8 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 9 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 9 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 9 Abs. 2 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 10 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 10 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 10 Abs. 2 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 11 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 11 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 11 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 11 Abs. 3 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 11 Abs. 4 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 11 Abs. 5 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 12 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 12 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 12 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 12 Abs. 3 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 13 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 13 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 13 Abs. 2 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 13 Abs. 3 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 13 Abs. 4 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 14 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 14 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 14 Abs. 4 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15 Abs. 2 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15 Abs. 3 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15 Abs. 4 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15 Abs. 5 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Titel 1.2a | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 15a | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 15a | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15a Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15a Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15a Abs. 3 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 15b | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 1, a) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 1, b) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 1, c) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 1, d) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 1, e) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 1, f) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 1, g) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 2 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 15b Abs. 3 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 15c | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 15c | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15c Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15c Abs. 1, a) | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 15c Abs. 1, b) | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 15c Abs. 1, c) | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 15c Abs. 1, d) | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 15c Abs. 2 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15c Abs. 3 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 15d | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 1, a) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 1, b) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 1, c) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 2, a) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 2, b) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 2, c) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 3 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 3, a) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 3, b) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 3, c) | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15d Abs. 4 | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 15e | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 15f | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Titel 1.3 | 13.09.2007 | 01.01.2010 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 16 | 13.09.2007 | 01.01.2010 | totalrevidiert | BO/Abl. 28/2010, 51/2010 |
+| Art. 16a | 13.09.2007 | 01.01.2010 | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| Art. 17 | 13.09.2007 | 01.01.2010 | totalrevidiert | BO/Abl. 28/2010, 51/2010 |
+| Art. 17 Abs. 3 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 17a | 13.09.2007 | 01.01.2010 | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| Art. 19 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 19 Abs. 3 | 13.05.2004 | 01.12.2004 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| Art. 19 Abs. 4 | 13.05.2004 | 01.12.2004 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| Art. 20 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 20 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 20 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 21 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 21 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 21 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 21 Abs. 3 | 13.05.2004 | 01.12.2004 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| Art. 22 | 15.12.2004 | 01.05.2005 | Titel geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 22 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22 Abs. 2 | 10.05.2007 | 01.12.2007 | geändert | BO/Abl. 24/2007, 49/2007 |
+| Art. 22 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22 Abs. 3 | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 22 Abs. 3 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22 Abs. 4 | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 22 Abs. 4 | 10.05.2007 | 01.12.2007 | geändert | BO/Abl. 24/2007, 49/2007 |
+| Art. 22 Abs. 4 | 13.09.2007 | 01.01.2010 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 22 Abs. 4 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22 Abs. 5 | 13.09.2007 | 01.01.2010 | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| Art. 22a | 13.05.2004 | 01.12.2004 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| Art. 22a Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22a Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22b | 16.12.2014 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
+| Art. 22b | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22b Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22b Abs. 3<sup>bis</sup> | 12.09.2024 | 01.01.2024 | eingefügt | RO/AGS 2024-152 |
+| Art. 22c | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 22d | 13.11.2020 | 31.12.2020 | eingefügt | RO/AGS 2021-022, 2021-023 |
+| Titel 1.4 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Titel 1.4 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 23 | 15.12.2004 | 01.05.2005 | totalrevidiert | BO/Abl. 2/2005, 17/2005 |
+| Art. 23 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 24 | 15.12.2004 | 01.05.2005 | totalrevidiert | BO/Abl. 2/2005, 17/2005 |
+| Art. 24 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 24 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 24 Abs. 2, b) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 25 | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 25 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 26 Abs. 1 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 26 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 26 Abs. 2 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 26 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 26 Abs. 3 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 26 Abs. 3 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 26 Abs. 4 | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 26 Abs. 4 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 26 Abs. 5 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. 27 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 28 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 28 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 28 Abs. 2, a) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 28 Abs. 2, b) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 28 Abs. 2, c) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 28 Abs. 2, d) | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 28 Abs. 2, e) | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 28 Abs. 2, f) | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 28 Abs. 2, g) | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 28 Abs. 2, g) | 11.11.2016 | 01.09.2017 | aufgehoben | BO/Abl. 49/2016, 26/2017 |
+| Art. 29 Abs. 1 | 13.09.2007 | 01.01.2010 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 29 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 29 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 29 Abs. 2 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 29 Abs. 2 | 13.09.2007 | 01.01.2010 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 30 Abs. 1 | 13.09.2007 | 01.01.2010 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 30 Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 30a | 13.09.2007 | 01.01.2010 | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| Art. 31 Abs. 1, a) | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 31 Abs. 1, a) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 31 Abs. 1, a) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 31 Abs. 1, b) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 31 Abs. 1, b) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 31 Abs. 1, c) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 31 Abs. 1, d) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 31 Abs. 1, d) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 31 Abs. 1, e) | 13.05.2004 | 01.12.2004 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| Art. 31 Abs. 1, e) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 31 Abs. 1, f) | 13.05.2004 | 01.12.2004 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| Art. 31 Abs. 1, f) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 31 Abs. 1, g) | 13.05.2004 | 01.12.2004 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| Art. 31 Abs. 1, g) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 31 Abs. 1, h) | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 31a | 13.05.2004 | 01.12.2004 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| Art. 31a Abs. 3 | 13.09.2007 | 01.01.2010 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 32 Abs. 2 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 32 Abs. 2 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 33 Abs. 1, c) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 33 Abs. 1, e) | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 33 Abs. 2 | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 34 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 34 Abs. 2, b) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 34 Abs. 2, b) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 34 Abs. 2, g) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 34 Abs. 2, g) | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 34 Abs. 4 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 34a | 13.05.2004 | 01.12.2004 | eingefügt | BO/Abl. 30/2004, 49/2004 |
+| Art. 34a Abs. 2 | 19.11.2010 | 01.07.2011 | geändert | BO/Abl. 48/2010, 26/2011 |
+| Art. 39 Abs. 2 | 28.03.1996 | 01.03.1997 | aufgehoben | RO/AGS 1997 f 7, 266 \| d 8, 275 |
+| Art. 40 | 15.12.2004 | 01.05.2005 | aufgehoben | BO/Abl. 2/2005, 17/2005 |
+| Art. 41 | 28.03.1996 | 01.03.1997 | aufgehoben | RO/AGS 1997 f 7, 266 \| d 8, 275 |
+| Art. 42 | 28.03.1996 | 01.03.1997 | aufgehoben | RO/AGS 1997 f 7, 266 \| d 8, 275 |
+| Art. 43 | 28.03.1996 | 01.03.1997 | aufgehoben | RO/AGS 1997 f 7, 266 \| d 8, 275 |
+| Art. 44 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 44 Abs. 1 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
+| Art. 44 Abs. 2 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 45 Abs. 1, e) | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 45a | 15.03.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-091 |
+| Art. 47 Abs. 2 | 13.11.2020 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 50 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 51 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 52 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
+| Art. 53 Abs. 2 | 02.10.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Titel T1 | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. T1-1 | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Titel T2 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Art. T2-1 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Titel T3 | 13.11.2020 | 31.12.2020 | eingefügt | RO/AGS 2021-022, 2021-023 |
+| Art. T3-1 | 13.11.2020 | 31.12.2020 | eingefügt | RO/AGS 2021-022, 2021-023 |
+| Titel T4 | 12.09.2024 | 01.01.2024 | eingefügt | RO/AGS 2024-152 |
+| Art. T4-1 | 12.09.2024 | 01.01.2024 | eingefügt | RO/AGS 2024-152 |
