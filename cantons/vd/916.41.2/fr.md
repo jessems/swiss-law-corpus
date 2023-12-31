@@ -3,259 +3,142 @@ jurisdiction: "VD"
 number: "916.41.2"
 title: "RÈGLEMENT sur les équipes d'intervention en cas d'épizootie hautement contagieuse"
 lang: "fr"
-version: "2003-07-22"
-source: "https://www.lexfind.ch/tolv/209342/fr"
+version: "2024-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/916.41.2?id=440f7f5e-4353-42a4-8ff1-1a42ea58c426"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23178"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 22.07.2003 (Actuelle)
-Document généré le : 05.10.2021
-
 RÈGLEMENT
-916.41.2
-sur les équipes d'intervention en cas d'épizootie hautement
-contagieuse
+
+sur les équipes d'intervention en cas d'épizootie hautement contagieuse
+
 (RIEHC)
-du 30 juin 2003
+
+du 20 décembre 2023
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi fédérale du 1er juillet 1966 sur les épizooties [A]
-vu l'ordonnance fédérale du 27 juin 1995 sur les épizooties [B]
-vu la loi cantonale du 25 mai 1970 d'application de la législation fédérale sur les épizooties [C]
-vu le préavis du Département de l'économie
+
+vu la loi fédérale du 1<sup>er</sup> juillet 1966 sur les épizooties[^1]
+
+vu l'ordonnance fédérale du 27 juin 1995 sur les épizooties[^2]
+
+vu la loi cantonale du 25 mai 1970 d'application de la législation fédérale sur les épizooties[^3]
+
+vu le préavis du Département des finances et de l'agriculture
+
 arrête
-[A] Loi fédérale du 01.07.1966 sur les épizooties (RS 916.40)
-[B] Ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
-[C] Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
 
-Art. 1
+###### Art. 1 But
 
-But
+<sup>1</sup> Le présent règlement définit les modalités d'organisation, d'engagement et d'indemnisation des membres de l'équipe d'intervention mobilisée en cas d'épizootie hautement contagieuse (ci-après : l'équipe).
 
-1 Le présent règlement définit les modalités d'organisation, d'engagement et d'indemnisation des
+###### Art. 2 Autorités
 
-équipes d'intervention en cas d'épizootie hautement contagieuse.
+<sup>1</sup> Le Conseil d'État est l'autorité de surveillance de l'équipe.
 
-Section I
-Art. 2
+<sup>2</sup> L'équipe est placée sous la direction du vétérinaire cantonal.
 
-Organisation
-Autorités
+###### Art. 3 Equipe d'intervention
 
-1 Le Département de l'économie (ci-après : le département)[D] est l'autorité de surveillance des équipes
+<sup>1</sup> Une équipe est mise sur pied pour l'ensemble du canton.
 
-d'intervention (ci-après : équipes).
+<sup>2</sup> Elle peut être scindée en fractions si nécessaire.
 
-2 Le vétérinaire cantonal dirige les équipes.
+<sup>3</sup> Elle fait partie des organes de la police des épizooties au sens de la législation fédérale sur les épizooties[^1][^2].
 
-[D] Voir l'organigramme de l'Etat de Vaud
+###### Art. 4 Membres
 
-Art. 3
+<sup>1</sup> Les membres de l'équipe peuvent remplir leur fonction dès l'âge de 18 ans et jusqu'à l'âge de 65 ans révolus pour autant que leur forme physique et leur santé le leur permettent.
 
-Equipes d'intervention
+<sup>2</sup> Ils doivent disposer de compétences en matière de mise à mort d'animaux, de conduite du bétail et de désinfection des installations.
 
-1 Deux équipes au minimum sont mises sur pied pour l'ensemble du canton. Le département peut
+###### Art. 5 Composition
 
-décider la mise sur pied d'équipes supplémentaires. En cas de besoin, il peut être fait appel à des
-équipes d'autres cantons.
+<sup>1</sup> L'équipe se compose d'un minimum de vingt-deux membres.
 
-1
+<sup>2</sup> L'équipe ou chaque fraction d'équipe comprend un chef, désigné par le vétérinaire cantonal, et est accompagnée d'un vétérinaire officiel.
 
-2 Les équipes sont soutenues dans leurs tâches par les polices cantonale et municipales ainsi que par
+<sup>3</sup> En cas d'intervention, le vétérinaire cantonal peut en outre faire appel à du personnel auxiliaire. Ce personnel est mis à disposition en premier lieu par le détenteur des animaux.
 
-le corps du service de protection civile des communes concernées.
+###### Art. 6 Collaboration
 
-3 Dans l'exercice de leur fonctions, ils ont les compétences prévues à l'article 8 de la loi fédérale sur les
+<sup>1</sup> L'équipe est soutenue dans ses tâches par les polices cantonale et municipale ainsi que par le corps du service de protection civile des communes concernées.
 
-épizooties [A] .
+<sup>2</sup> En cas de besoin, il peut être fait appel à des équipes d'autres cantons ou à l'armée.
 
-[A] Loi fédérale du 01.07.1966 sur les épizooties (RS 916.40)
+###### Art. 7 Nomination
 
-Art. 4
+<sup>1</sup> Le vétérinaire cantonal nomme les membres de l'équipe (ci-après : les membres).
 
-Membres
+<sup>2</sup> Dans le but de maintenir un effectif minimal, le chef du département en charge des affaires vétérinaires[^4] (ci-après : le département) peut désigner d'office des membres au bénéfice des compétences adéquates tels des bouchers ou des ouvriers d'abattoirs.
 
-1 Les membres des équipes peuvent remplir leurs fonctions dès l'âge de 18 ans et jusqu'à l'âge de 65
+###### Art. 8 Fin de l'engagement
 
-ans révolus pour autant que leur forme physique et leur santé le permettent.
-2 Ils doivent en principe être domiciliés dans le canton.
-3 Les membres de ces équipes sont désignés par le chef du département.
+<sup>1</sup> Le vétérinaire cantonal peut libérer les membres de leurs fonctions, moyennant demande écrite, dûment motivée et adressée au moins trois mois à l'avance au service en charge des affaires vétérinaires[^4] (ci-après : le service).
 
-4 Dans le but de maintenir un effectif minimal, le chef du département peut désigner d'office des
+<sup>2</sup> Tout membre qui se rend fautif de manquements graves répétés ou qui, pour toute autre raison, n'est plus apte à accomplir ses tâches, peut être démis de ses fonctions, par le vétérinaire cantonal.
 
-membres parmi les catégories de métiers adéquates (bouchers, équarrisseurs, ouvriers d'abattoirs,
-etc.).
-5 Le département peut libérer les membres des équipes de leurs fonctions, moyennent demande écrite,
+###### Art. 9 Equipement
 
-dûment motivée et adressée au moins trois mois à l'avance au Service vétérinaire (ci-après : le
-service)[D].
+<sup>1</sup> Le service est chargé d'acquérir l'équipement d'intervention conformément aux directives de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).
 
-6 Tout membre d'équipe ne donnant pas satisfaction peut être démis de ses fonctions sans audition
+<sup>2</sup> Il peut collaborer avec d'autres cantons pour un achat groupé.
 
-préalable, par le chef du département.
+###### Art. 10 Formation
 
-[D] Voir l'organigramme de l'Etat de Vaud
+<sup>1</sup> Le service organise, en collaboration avec les chefs d'équipe, des cours d'instruction, des exercices pratiques et des cours théoriques destinés aux membres et aux vétérinaires officiels.
 
-Art. 5
+<sup>2</sup> Ils portent notamment sur le maniement et l'entretien de l'équipement et sur les mesures à prendre en cas d'intervention.
 
-Composition
+<sup>3</sup> Le service peut collaborer avec les services vétérinaires d'autres cantons.
 
-1 En général, chaque équipe comporte onze personnes, soit un chef d'équipe, quatre personnes
+<sup>4</sup> La participation aux cours et aux exercices est obligatoire.
 
-habituées à la mise à mort d'animaux, quatre aides habitués à la conduite du bétail et deux personnes
-spécialisées dans la désinfection des installations. Le vétérinaire cantonal peut augmenter le nombre
-de personnes par équipe.
-2 Chaque équipe est accompagnée d'un vétérinaire officiel.
-3 En cas d'intervention, le vétérinaire cantonal peut en outre faire appel à du personnel auxiliaire. Il est
+###### Art. 11 Mobilisation
 
-mis à disposition en premier lieu par le détenteur des animaux et, à défaut, par la collectivité publique
-compétente.
+<sup>1</sup> En cas d'épizootie hautement contagieuse, les membres doivent être immédiatement mobilisables, sur ordre du vétérinaire cantonal, et se tenir à la disposition de ce dernier, sauf en cas de maladie, accident ou autre empêchement majeur.
 
-Art. 6
+<sup>2</sup> Les employeurs des membres ne peuvent pas s'opposer à la mobilisation de ces derniers, sauf pour raison de force majeure.
 
-Equipement
+<sup>3</sup> Toute personne ayant participé à une intervention contre une épizootie hautement contagieuse ne doit avoir aucun contact avec des exploitations possédant des espèces réceptives pendant les trois jours qui suivent l'intervention.
 
-1 Le service est chargé d'acquérir l'équipement d'intervention, conformément aux directives de l'Office
+<sup>4</sup> Le service élabore une documentation relative aux interventions en cas d'épizootie hautement contagieuse.
 
-vétérinaire fédéral.
+###### Art. 12 Indemnisation
 
-2 Le service peut collaborer avec d'autres cantons pour un achat groupé de l'équipement
+<sup>1</sup> Les membres sont indemnisés selon le tarif suivant :
 
-susmentionné.
+- a. chef d'équipe Fr. 140.- / heure
+- b. autres membres de l'équipe Fr. 100.- / heure
+- c. auxiliaires Fr. 60.- / heure
 
-2
+<sup>2</sup> Le montant de l'indemnisation est versé directement à l'employeur du membre de l'équipe, à charge pour lui de le transmettre à son employé, à moins que le membre ne travaille à titre indépendant.
 
-Art. 7
+<sup>3</sup> Dans certains cas particuliers, les tarifs de l'indemnisation peuvent être adaptés à la hausse par le département si l'employeur démontre que le coût salarial à sa charge est supérieur au montant du dédommagement.
 
-Compétences
+<sup>4</sup> Le personnel de l'État n'est pas rémunéré spécialement pour ses prestations dans le cadre d'une intervention ou lors des cours de formation.
 
-1 En cas d'épizootie hautement contagieuse, les tâches et compétences du vétérinaire cantonal, des
+###### Art. 13 Indemnités de déplacement et de repas
 
-vétérinaires officiels, des chefs d'équipe, des autres membres de l'équipe et des auxiliaires sont
-réglées, d'une part par l'ordonnance du 27 juin 1995 sur les épizooties [B] et par les directives de l'Office
-vétérinaire fédéral et, d'autre part, par les instructions émises par le service.
-[B] Ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
+<sup>1</sup> Les membres et les auxiliaires sont personnellement indemnisés pour leurs frais de déplacement conformément au tarif applicable au personnel de l'Etat.
 
-Section II
-Art. 8
+<sup>2</sup> Ils sont indemnisés à hauteur de Fr. 20.- pour leurs repas lorsque ceux-ci ne sont pas prévus dans le cadre de l'organisation d'une formation.
 
-Formation
-Organisation
+###### Art. 14 Vétérinaire officiel
 
-1 Le service vétérinaire organise, en collaboration avec les chefs d'équipe, des cours d'instruction et des
+<sup>1</sup> Le vétérinaire officiel requis en cas d'épizootie hautement contagieuse est rémunéré conformément au règlement fixant le tarif des indemnités versées aux médecins-vétérinaires pour la lutte contre les épizooties et d'autres missions officielles[^5].
 
-exercices pratiques destinés aux membres des équipes et aux vétérinaires officiels.
-2 Il peut collaborer avec les services vétérinaires d'autres cantons.
-3 La participation aux cours et aux exercices est obligatoire.
+###### Art. 15 Abrogation
 
-Art. 9
+<sup>1</sup> Le règlement du 30 juin 2003 sur les équipes d'intervention en cas d'épizootie hautement contagieuse est abrogé.
 
-Cours et exercices
+###### Art. 16 Exécution et entrée en vigueur
 
-1 Des démonstrations et des entraînements au maniement des différents accessoires de l'équipe sont
+<sup>1</sup> Le Département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2024.
 
-mis sur pied.
-
-2 En outre, des instructions sont données sur l'entretien de l'équipement et sur les mesures à prendre
-
-en cas d'épizootie hautement contagieuse (intervention proprement dite dans l'exploitation
-contaminée).
-
-Section III
-Art. 10
-
-Mobilisation et intervention
-En cas d'épizootie et d'exercices pratiques
-
-1 En cas d'épizootie hautement contagieuse, les membres des équipes d'intervention doivent être
-
-immédiatement mobilisables, sur ordre du vétérinaire cantonal, et se tenir à la disposition de ce dernier,
-sauf en cas de maladie, accident ou autre empêchement majeur.
-2 La disposition ci-dessus s'applique également aux exercices pratiques lors de la formation selon la
-
-section 2.
-
-3 Les employeurs des membres des équipes d'intervention ne peuvent pas s'opposer à la mobilisation
-
-de ces derniers, sauf pour raison de force majeure.
-
-Art. 11
-
-Intervention
-
-1 Le service édicte des directives concernant l'intervention.
-2 Toute personne ayant participé à une intervention contre une épizootie hautement contagieuse ne
-
-doit avoir aucun contact avec des exploitations possédant des espèces réceptives pendant les trois
-jours qui suivent l'intervention.
-3
-
-Section IV
-Art. 12
-
-Indemnisation
-Principe
-
-1 Les membres de l'équipe d'intervention sont indemnisés selon le tarif horaire suivant :
-
--chef d'équipe
-
-Fr. 70.- / par heure
-
--autres membres de l'équipe Fr. 50.- / par heure
--auxiliaires
-
-Fr. 40.- / par heure
-
-2 Le montant de l'indemnisation est versé directement à l'employeur du membre de l'équipe, à charge
-
-pour lui de le transmettre à son employé, à moins que le membre de l'équipe d'intervention ne travaille à
-titre indépendant.
-3 Les modalités du versement de l'indemnisation sont fixées d'entente entre le service et l'employeur.
-4 Dans certains cas particuliers, les tarifs de l'indemnisation peuvent être adaptés à la hausse par le
-
-département si l'employeur démontre que le coût salarial à sa charge est supérieur au montant du
-dédommagement.
-
-Art. 13
-
-Indemnité de déplacement et de repas
-
-1 Les membres de l'équipe d'intervention et les auxiliaires sont personnellement indemnisés pour leurs
-
-frais de déplacement conformément au tarif applicable au personnel de l'Etat.
-
-Art. 14
-
-Vétérinaire officiel
-
-1 Le vétérinaire officiel requis en cas d'épizootie hautement contagieuse est rémunéré conformément
-
-au règlement fixant le tarif des indemnités versées aux médecins-vétérinaires pour la lutte contre les
-épizooties et d'autres missions officielles [E] .
-
-[E] Règlement du 22.10.2003 fixant le tarif des indemnités versées aux médecins-vétérinaires pour
-
-la lutte contre les épizooties et d’autres missions officielles (BLV 916.41.3)
-
-Art. 15
-
-Absence de rémunération
-
-1 Le détenteur des animaux sous séquestre, son personnel et le personnel mis à disposition par la
-
-collectivité publique concernée ne sont pas rémunérés pour leurs prestations d'assistance.
-
-2 Le personnel de l'Etat n'est pas rémunéré spécialement pour ses prestations dans le cadre d'une
-
-intervention ou lors des cours de formation.
-
-Section V
-Art. 16
-
-Exécution
-Entrée en vigueur
-
-1 Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 22 juillet 2003.
-
-4
+[^1]: Loi fédérale du 01.07.1966 sur les épizooties, RS 916.40
+[^2]: Ordonnance du 27.06.1995 sur les épizooties, RS 916.401
+[^3]: Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Règlement du 20.12.2023 fixant le tarif des indemnités versées aux médecins-vétérinaires pour la lutte contre les épizooties et d'autres missions officielles (BLV 916.41.3)
