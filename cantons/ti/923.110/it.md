@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "923.110"
 title: "Regolamento di applicazione della legge cantonale sulla pesca e sulla protezione dei pesci e dei gamberi indigeni"
 lang: "it"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223401/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233579/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19530"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regolamento
 di applicazione della legge cantonale sulla pesca e sulla protezione dei
 pesci e dei gamberi indigeni
 (RALCSP)1
-del 15 ottobre 1996 (stato 1° dicembre 2022)
+del 15 ottobre 1996 (stato 1° gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 viste la legge federale sulla pesca del 21 giugno 1991 (LFSP) e l’ordinanza concernente la legge
@@ -95,13 +95,20 @@ d) limitatamente al mese di novembre, l’entrata in acqua.
 Orari di pesca
 1La pesca è autorizzata durante gli orari seguenti:
 Art. 410
-– dalle ore 06.00 alle 19.00 nel mese di marzo;
-– dalle ore 05.00 alle 20.00 nel mese di aprile;
-– dalle ore 04.00 alle 21.00 nei mesi di maggio, giugno e luglio;
-– dalle ore 04.30 alle 20.30 nel mese di agosto;
-– dalle ore 05.30 alle 19.00 nel mese di settembre;
-– dalle ore 07.00 alle 17.30 nel mese di ottobre;
-– dalle ore 08.00 alle 17.00 nel mese di novembre.11
+–
+dalle ore 06.00 alle 19.00 nel mese di marzo;
+–
+dalle ore 05.00 alle 20.00 nel mese di aprile;
+–
+dalle ore 04.00 alle 21.00 nei mesi di maggio, giugno e luglio;
+–
+dalle ore 04.30 alle 20.30 nel mese di agosto;
+–
+dalle ore 05.30 alle 19.00 nel mese di settembre;
+–
+dalle ore 06.30 alle 18.30 nel mese di ottobre;
+–
+dalle ore 08.00 alle 17.00 nel mese di novembre.11
 2Durante il periodo in cui vige l'ora estiva i summenzionati orari, d'inizio e termine di pesca, sono
 posticipati di un'ora.
 3Nei laghi Verbano, Ceresio e nel fiume Tresa:
@@ -110,9 +117,9 @@ Attrezzi di cattura permessi
 1Nei laghi Verbano, Ceresio e nel fiume Tresa:
 Art. 5
 gli attrezzi di pesca sono regolati negli allegati 1, 2 e 3 al presente regolamento.
-2Le patenti di tipo P1 danno diritto all’uso di tutti gli attrezzi indicati agli allegati 1 e 2; mentre le
-patenti di tipo P2 danno diritto all’uso di tutti gli attrezzi indicati agli allegati 1 e 2, fatta eccezione per
-le reti volanti.12
+2Le patenti di tipo P1 danno diritto all’uso di tutti gli attrezzi indicati nelle tabelle 1 e 3 degli allegati
+1 e 2, nonché alla canna da barca o da riva come da tabelle 2 e 4. Le patenti di tipo P2 danno diritto
+all’uso degli stessi attrezzi concessi per le patenti di tipo P1, fatta eccezione per le reti volanti.12
 3La patente di categoria D1 dà diritto all’uso dei seguenti attrezzi:
 –
 canna con o senza mulinello munita di esche naturali e artificiali in tutte le acque;
@@ -130,10 +137,10 @@ Verbano e Ceresio.14
 495.
 10 Art. modificato dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732; precedente modifica: BU 1997,
 567.
-11 Cpv. modificato dal R 6.11.2019; in vigore dal 1.1.2020 - BU 2019, 372; precedenti modifiche: BU 2014,
-570; BU 2016, 428.
-12 Cpv. modificato dal R 19.10.2010; in vigore dal 1.1.2011 - BU 2010, 424; precedenti modifiche: BU
-2004, 354; BU 2005, 369; BU 2007, 732.
+11 Cpv. modificato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 361; precedenti modifiche: BU 2014,
+570; BU 2016, 428; BU 2019, 372.
+12 Cpv. modificato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 361; precedenti modifiche: BU 2004,
+354; BU 2005, 369; BU 2007, 732; BU 2010, 424.
 13 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
 14 Cpv. modificato dal R 5.11.2002; in vigore dal 1.1.2003 - BU 2004, 354; precedente modifica: BU 2001,
 405.
@@ -478,42 +485,67 @@ Lunghezza minima e numero di catture
 Art. 2254 1Nei corsi d’acqua, laghi alpini e bacini possono essere trattenuti solo i pesci che
 raggiungono le lunghezze minime seguenti:55
 trota fario
+cm 30
+fiume Ticino da Personico (confluenza canale di
+scarico centrale AET) alla foce, nonché nel fiume
+Moesa (asta principale settori BD2, BD3, BN1,
+BN2)
+trota fario
+cm 26
+fiume Maggia da Bignasco (misuratore portata)
+alla foce (asta principale settori M1, M2, M3)
+fiume Brenno (asta principale settori B1G, B1L,
+MB, BB)
+fiume Vedeggio da Camignolo (briglia presso
+campo di calcio) alla foce (asta principale settore
+VD2)
+fiume Cassarate dal Piano Stampa (pettine
+fluviale a monte del canile) alla foce (asta
+principale settore CA2)
+fiume Laveggio (asta principale settore ME1)
+fiume Breggia (asta principale settore ME2)
+fiume Magliasina (asta principale settore MT)
+trota fario
 cm 24
-ad eccezione del fiume Ticino dalla confluenza del
-canale di scarico della centrale AET di Personico alla
-foce, nonché del fiume Moesa, dove vige la misura
-minima di 30 cm
+in tutti i laghi alpini, bacini idroelettrici e corsi
+d’acqua, ad eccezione delle zone specificate
+altrimenti
 trota lacustre
 cm 40
-ad eccezione dei corsi d’acqua appartenenti al bacino
-imbrifero del lago Ceresio, dove vige la misura minima
-di 55 cm a partire dal 1° settembre
-trota marmorata
+ad eccezione dei corsi d’acqua appartenenti al
+bacino imbrifero del lago Ceresio, dove vige la
+misura minima di 55 cm a partire dal 1° settembre
+trota
 specie
+marmorata
 protetta nei
 corsi
 d’acqua
 trota iridea
 cm 22
-salmerino fontinalis
+salmerino
 cm 22
-salmerino alpino
+fontinalis
+salmerino
 cm 0
-ad eccezione dei laghi Cadagno, Gottardo, Gottardo
-Pompe, Naret Grande, Ritom, Rodont (San Carlo) e
-Tremorgio, dove vige la misura minima di cm 24
+ad eccezione dei laghi Cadagno, Gottardo,
+alpino
+Gottardo Pompe, Naret Grande, Ritom, Rodont
+(San Carlo) e Tremorgio, dove vige la misura
+minima di cm 24
 salmerino
 cm 28
 namaycush
-(trota canadese)
+(trota
+canadese)
 temolo
 cm 40
 coregone
 cm 30
 pesce persico
 cm 18
-ad eccezione del lago di Vogorno, dove vige la misura
-minima di cm 15
+ad eccezione del lago di Vogorno, dove vige la
+misura minima di cm 15
 anguilla
 specie
 protetta
@@ -524,6 +556,16 @@ previste per le relative specie nelle acque in cui si svolge la battuta di pesca
 uso quale esca.
 3Nei corsi d’acqua è consentita la cattura giornaliera massima complessiva di 10 esemplari tra trote
 e salmerini.
+Art. modificato dal R 4.11.2015; in vigore dal 1.1.2016 - BU 2015, 495; precedenti modifiche: BU 1997,
+567; BU 1999, 5; BU 2001, 405; BU 2002, 23; BU 2004, 352 e 376; BU 2005, 370; BU 2006, 457; BU
+2007, 732; BU 2011, 543; BU 2012, 497; BU 2014, 570.
+55 Cpv. modificato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 361; precedenti modifiche: BU 2018,
+393; BU 2019, 372; BU 2021, 282.
+54
+
+8
+
+923.110
 Nei bacini e laghi alpini vari, numerati sulla cartina allegata alla patente ed elencati nel libretto di
 statistica, è consentita la cattura giornaliera massima complessiva di 12 esemplari tra trote e
 salmerini. Nel calcolo non vengono computati i salmerini alpini di lunghezza inferiore ai 24 cm
@@ -543,21 +585,7 @@ altri.56
 6Per il temolo è consentita la cattura di un numero massimo di 2 esemplari per giornata, al massimo
 10 esemplari durante l’intero periodo di pesca. Alla cattura del secondo temolo giornaliero, il
 pescatore deve sospendere ogni attività di pesca.57
-
-Art. modificato dal R 4.11.2015; in vigore dal 1.1.2016 - BU 2015, 495; precedenti modifiche: BU 1997,
-567; BU 1999, 5; BU 2001, 405; BU 2002, 23; BU 2004, 352 e 376; BU 2005, 370; BU 2006, 457; BU
-2007, 732; BU 2011, 543; BU 2012, 497; BU 2014, 570.
-55 Cpv. modificato dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282; precedenti modifiche: BU 2018,
-393; BU 2019, 372.
-56 Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
-57 Cpv. modificato dal R 6.11.2019; in vigore dal 1.1.2020 - BU 2019, 372.
-54
-
-8
-
-923.110
 7Nei laghi Verbano e Ceresio e nel fiume Tresa valgono le disposizioni previste dagli allegati 1, 2 e
-
 3.58
 Uso e commercio di pesci da esca
 Art. 2359 1Su tutto il territorio cantonale è vietato commerciare, portare con sé e usare quale esca:
@@ -589,7 +617,22 @@ Interventi tecnici
 Art. 26
 gli interventi tecnici sui corpi d'acqua, ordina la sospensione delle attività illegali e il ripristino della
 situazione antecedente.
+Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
+Cpv. modificato dal R 6.11.2019; in vigore dal 1.1.2020 - BU 2019, 372.
+58 Cpv. introdotto dal R 6.11.2019; in vigore dal 1.1.2020 - BU 2019, 372.
+59 Art. modificato dal R 9.11.2011; in vigore dal 1.1.2012 - BU 2011, 543; precedenti modifiche: BU 2004,
+354; BU 2005, 370.
+60 Cpv. modificato dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282.
+61 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
+62 Cpv. modificato dal R 26.10.2004; in vigore dal 1.1.2005 - BU 2004, 380.
+56
+57
+
+9
+
+923.110
 2In particolare l'autorizzazione è negata quando i lavori causano danni a biotopi pregiati o alla
+
 riproduzione naturale delle specie principali o minacciate.
 TITOLO VI
 Associazioni e commissioni
@@ -605,21 +648,6 @@ Corso di introduzione alla pesca ed esame per l’ottenimento della certificazio
 Art. 2864 1La Federazione ticinese per l’acquicoltura e la pesca (FTAP) organizza almeno una
 volta all’anno il corso di introduzione alla pesca, nonché l’esame per l’ottenimento della
 certificazione SaNa, per coloro che hanno compiuto almeno il 13° anno di età.65
-Cpv. introdotto dal R 6.11.2019; in vigore dal 1.1.2020 - BU 2019, 372.
-Art. modificato dal R 9.11.2011; in vigore dal 1.1.2012 - BU 2011, 543; precedenti modifiche: BU 2004,
-354; BU 2005, 370.
-60 Cpv. modificato dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282.
-61 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
-62 Cpv. modificato dal R 26.10.2004; in vigore dal 1.1.2005 - BU 2004, 380.
-63 Nota marginale modificata dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-64 Art. modificato dal R 14.10.2008; in vigore dal 1.1.2009 - BU 2008, 685; precedente modifica: BU 1999,
-5.
-58
-59
-
-9
-
-923.110
 2La FTAP rende note per tempo attraverso i suoi canali e la stampa le date, le località nonché le
 modalità e le tasse.
 3La FTAP designa i responsabili organizzativi e didattici e ne comunica i nominativi all’Ufficio.
@@ -627,7 +655,6 @@ modalità e le tasse.
 dell’esame inviando suoi esperti.66
 5Coloro che frequentano il corso d’introduzione alla pesca sono tenuti a svolgere l’esame per
 l’ottenimento della certificazione SaNa.67
-
 Esame per nuovi titolari di patenti di tipo P
 Art. 28a68 1L’ASSORETI comunica per tempo la data e la località dell’esame, designa i responsabili
 organizzativi e gli esaminatori.
@@ -648,6 +675,26 @@ Art. 3070 I reati previsti all’art. 34 cpv. 2 della legge cantonale sulla pesc
 giudicati dalla Divisione dell’ambiente. La procedura è fissata dalla legge di procedura per le
 contravvenzioni del 20 aprile 2010.
 Multe disciplinari
+
+63
+64
+
+Nota marginale modificata dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+Art. modificato dal R 14.10.2008; in vigore dal 1.1.2009 - BU 2008, 685; precedente modifica: BU 1999,
+
+5.
+Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+67 Cpv. introdotto dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+68 Art. introdotto dal R 4.11.2003; in vigore dal 1.1.2004 - BU 2003, 292.
+69 Cpv. modificato dal R 26.10.2004; in vigore dal 1.1.2005 - BU 2004, 380.
+70 Art. modificato dal R 23.12.2014; in vigore dal 1.1.2015 - BU 2014, 597.
+65
+66
+
+10
+
+923.110
 Art. 30a71 Le contravvenzioni di diritto cantonale punite con multa disciplinare e i relativi importi
 sono elencati nell’allegato 4.
 Ricorsi
@@ -664,26 +711,6 @@ Art. 33
 Ottenuta l'approvazione del Dipartimento federale dell'Interno74, il presente regolamento
 viene pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
 vigore.75
-
-Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-67 Cpv. introdotto dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-68 Art. introdotto dal R 4.11.2003; in vigore dal 1.1.2004 - BU 2003, 292.
-69 Cpv. modificato dal R 26.10.2004; in vigore dal 1.1.2005 - BU 2004, 380.
-70 Art. modificato dal R 23.12.2014; in vigore dal 1.1.2015 - BU 2014, 597.
-71 Art. introdotto dal R 9.3.2022; in vigore dal 11.3.2022 - BU 2022, 58.
-72 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
-73 Art. abrogati dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2010, 126; precedenti modifiche: BU 1997,
-567; BU 1999, 5; BU 2004, 380; BU 2007, 732; BU 2009, 548.
-74 Approvazione federale: 6 gennaio 1997 - BU 1997, 37.
-75 Entrata in vigore: 13 dicembre 1996 - BU 1996, 426.
-65
-66
-
-10
-
-923.110
-
 Pubblicato nel BU 1996, 426 e BU 1997, 37.
 Allegato 176
 (art. 2, 4, 5, 6, 22)
@@ -695,7 +722,9 @@ Specie
 
 Periodo di divieto
 
-Trota
+Lunghezza minima
+
+Trota(2)
 Salmerino(2)
 Coregone lavarello(2)
 Coregone bondella(2)
@@ -713,9 +742,6 @@ Alborella
 Pigo
 Barbo
 Gambero indigeno
-(2)
-
-Lunghezza minima
 
 dal 26 settembre
 dal 15 novembre
@@ -767,6 +793,25 @@ al 15 giugno
 
 nessuna
 
+Art. introdotto dal R 9.3.2022; in vigore dal 11.3.2022 - BU 2022, 58.
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
+73 Art. abrogati dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2010, 126; precedenti modifiche: BU 1997,
+567; BU 1999, 5; BU 2004, 380; BU 2007, 732; BU 2009, 548.
+74 Approvazione federale: 6 gennaio 1997 - BU 1997, 37.
+75 Entrata in vigore: 13 dicembre 1996 - BU 1996, 426.
+76 Allegato modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548; precedenti modifiche: BU
+1999, 366; BU 2003, 292; BU 2004, 354 e 380; BU 2005, 371; BU 2006, 458; BU 2007, 732.
+77 Nota marginale introdotta dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+78 Art. modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548; precedente modifica: BU 2009,
+225.
+79 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393; precedenti modifiche: BU
+2011, 543; BU 2012, 497; BU 2013, 429; BU 2014, 570; BU 2017, 400.
+71
+72
+
+11
+
+923.110
 (1) La pesca con reti dell’agone è vietata. Gli agoni accidentalmente catturati da pescatori con reti
 
 devono essere consegnati al Centro di raccolta carcasse a Giubiasco, secondo le indicazioni del
@@ -794,20 +839,6 @@ Art. 280
 permessa durante gli orari seguenti:
 gennaio:
 dalle ore 7.00 alle ore 18.00
-Allegato modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548; precedenti modifiche: BU
-1999, 366; BU 2003, 292; BU 2004, 354 e 380; BU 2005, 371; BU 2006, 458; BU 2007, 732.
-77 Nota marginale introdotta dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-78 Art. modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548; precedente modifica: BU 2009,
-225.
-79 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393; precedenti modifiche: BU
-2011, 543; BU 2012, 497; BU 2013, 429; BU 2014, 570; BU 2017, 400.
-80 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU 2007,
-732; BU 2013, 429.
-76
-
-11
-
-923.110
 febbraio:
 dalle ore 6.00 alle ore 19.00
 marzo:
@@ -852,7 +883,16 @@ sabato. La posa non può comunque avvenire nello stesso luogo della levata che v
 quotidianamente.
 4I bertovelli possono essere lasciati in posa per tre notti consecutive, nel rispetto degli orari di posa
 e di levata previsti al cpv. 3.81
+Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU 2007,
+732; BU 2013, 429.
+81 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+80
+
+12
+
+923.110
 5Durante il periodo in cui vige l’ora estiva gli orari indicati sono posticipati di un’ora.82
+
 Attrezzi di pesca consentiti
 1Gli attrezzi di pesca consentiti sono elencati nelle tabelle 1 e 2.83
 Art. 3
@@ -867,21 +907,6 @@ fra undici nodi consecutivi.
 2Le reti e i bertovelli possono essere impiegati solo se conformi alle prescrizioni.86
 3Per tutte le reti descritte nella Tabella 1 è consentito l’uso esclusivamente quando:
 a) lo spessore del filato è superiore o uguale a 0,10 mm per il monofilo;
-
-Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-Cpv. introdotto dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-83 Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
-84 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedente modifica: BU 2013,
-429.
-85 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU 2007,
-732; BU 2010, 424; BU 2013, 429.
-86 Cpv. modificato dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732.
-81
-82
-
-12
-
-923.110
 b) lo spessore del filato è superiore o uguale a 0,06 mm per la tortiglia-multifilo.87
 4Ogni attrezzo del tipo rete deve essere segnalato con galleggianti di colore giallo, rispettivamente
 ogni attrezzo del tipo bertovello deve essere segnalato con galleggianti bicolori giallo-azzurro-giallo.
@@ -923,6 +948,25 @@ Porto Ronco (Crodolo);
 –
 avere con sé pesci sottomisura, fatta eccezione per quanto previsto dall’art. 21 cpv. 4. È pure
 vietato farne uso quale esca.
+Cpv. introdotto dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
+84 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedente modifica: BU 2013,
+429.
+85 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU 2007,
+732; BU 2010, 424; BU 2013, 429.
+86 Cpv. modificato dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732.
+87 Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
+88 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+89 Art. modificato dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 429.
+90 Art. modificato dal R 4.11.2015; in vigore dal 1.1.2016 - BU 2015, 495; precedenti modifiche: BU 2007,
+732; BU 2008, 685; BU 2012, 497; BU 2013, 429; BU 2014, 570.
+82
+83
+
+13
+
+923.110
+
 Tabella 1:91 Attrezzi professionali consentiti nelle acque del lago Maggiore (Verbano).
 Allegato 1: art. 3
 Attrezzo
@@ -986,20 +1030,6 @@ gennaio al 15 luglio per una
 lunghezza massima di 1000
 metri.
 
-Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
-Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-89 Art. modificato dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 429.
-90 Art. modificato dal R 4.11.2015; in vigore dal 1.1.2016 - BU 2015, 495; precedenti modifiche: BU 2007,
-732; BU 2008, 685; BU 2012, 497; BU 2013, 429; BU 2014, 570.
-91 Tabella modificata dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282; precedenti modifiche: BU
-2007, 732; BU 2008, 239; BU 2009, 186 e 548; BU 2010, 424; BU 2011, 543; BU 2012, 497; BU 2014,
-570; BU 2018, 393.
-87
-88
-
-13
-
-923.110
 1.3
 
 Reet de
@@ -1102,7 +1132,6 @@ metri
 3.2
 
 Reet de
-bundela
 
 Bondella
 
@@ -1113,6 +1142,15 @@ Bondella
 500 m
 
 Proibito durante il divieto
+
+Tabella modificata dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282; precedenti modifiche: BU
+2007, 732; BU 2008, 239; BU 2009, 186 e 548; BU 2010, 424; BU 2011, 543; BU 2012, 497; BU 2014,
+570; BU 2018, 393.
+91
+
+14
+
+923.110
 dei coregoni.
 La maglia 32-33 mm è
 ammessa soltanto dal 24
@@ -1123,10 +1161,9 @@ persico obbligo di posa su
 fondali di profondità
 superiore a 30 metri.
 
-3.3
+bundela
 
-Reet de pes Lucioperca
-bianc
+3.3
 
 ≥45 mm
 
@@ -1182,6 +1219,9 @@ pesce persico obbligo di
 posa a profondità superiori
 a 30 metri.
 
+Reet de pes Lucioperca
+bianc
+
 4. Tremagli
 4.1
 
@@ -1196,9 +1236,6 @@ per luccio
 5. Bertovelli(2)
 Bertovello
 
-14
-
-923.110
 (1) Nel rispetto del limite massimo di lunghezza di ciascun attrezzo, ciascun pescatore potrà posare
 
 in acqua non più di 1500 metri complessivi di reti della categoria «volante» e «da posta».
@@ -1266,6 +1303,9 @@ cavedanere (o cani).
 Proibito durante il divieto della trota.
 
 Cattura di pesci da esca(2)
+
+92
+
 Bilancino
 
 Pesce da esca
@@ -1280,16 +1320,19 @@ Nassetta
 Pesce da esca
 
 La maglia deve essere compresa tra i 6 e gli 8 mm,
-altezza massima 50 cm, diametro massimo 25 cm.
 
+Tabella modificata dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282.
+15
+
+923.110
+altezza massima 50 cm, diametro massimo 25 cm.
 Bottiglia
+(1)
+(2)
 
 Pesce da esca
 
 Nessuna specifica.
-
-(1)
-(2)
 
 Per quanto riguarda la pesca a traina è stabilito il limite massimo cumulativo di 25 esche per
 imbarcazione, nel rispetto delle eventuali limitazioni di ogni singolo attrezzo.
@@ -1306,32 +1349,9 @@ Protezione delle specie94
 Art. 195
 Specie
 
-Trota
-
 Periodo di divieto
-(1)
 
-dal 26 settembre
-
-Lunghezza minima
-
-al 20 dicembre
-
-40 cm
-
-Tabella modificata dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282.
-Allegato modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548; precedenti modifiche: BU
-1999, 366; BU 2003, 292; BU 2004, 354 e 380; BU 2005, 379; BU 2006, 459 e 478.
-94 Nota marginale introdotta dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-95 Art. modificato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497.
-96 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393; precedenti modifiche: BU
-2013, 429; BU 2014, 570; BU 2017, 400.
-92
-93
-
-15
-
-923.110
+Trota(1)
 Salmerino(1)
 Coregone(1)
 Luccio(1)
@@ -1347,6 +1367,7 @@ Pigo
 Barbo
 Gambero indigeno
 
+dal 26 settembre
 dal 15 novembre
 dal 15 novembre
 dal 15 marzo
@@ -1362,6 +1383,9 @@ specie protetta
 dal 15 maggio
 specie protetta
 
+Lunghezza minima
+
+al 20 dicembre
 al 24 gennaio
 al 24 gennaio
 al 30 aprile
@@ -1371,6 +1395,7 @@ al 30 giugno
 al 15 giugno
 al 30 giugno
 
+40 cm
 25 cm
 30 cm
 45 cm
@@ -1417,6 +1442,19 @@ dalle ore 4.00 alle ore 21.00
 giugno, luglio e agosto: dalle ore 4.00 alle ore 21.15
 settembre:
 dalle ore 5.00 alle ore 20.30
+Allegato modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548; precedenti modifiche: BU
+1999, 366; BU 2003, 292; BU 2004, 354 e 380; BU 2005, 379; BU 2006, 459 e 478.
+94 Nota marginale introdotta dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+95 Art. modificato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497.
+96 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393; precedenti modifiche: BU
+2013, 429; BU 2014, 570; BU 2017, 400.
+97 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU 2007,
+732; BU 2013, 429.
+93
+
+16
+
+923.110
 ottobre:
 dalle ore 6.00 alle ore 19.00
 novembre:
@@ -1444,13 +1482,6 @@ posa a partire dalle ore 16.30; levata entro le ore 08.30;
 nel mese di ottobre:
 posa a partire dalle ore 16.00; levata entro le ore 08.30;
 nei mesi di novembre e dicembre:
-Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU 2007,
-732; BU 2013, 429.
-97
-
-16
-
-923.110
 posa a partire dalle ore 15.30; levata entro le ore 09.30, fatta eccezione per le reti da fondo e i
 tramagli che possono essere posati e levati senza limitazione di orario nei giorni feriali, escluso il
 sabato. La posa non può comunque avvenire nello stesso luogo della levata che va effettuata
@@ -1476,9 +1507,27 @@ b) lo spessore del filato è superiore o uguale a 0,06 mm per la tortiglia-multi
 ogni attrezzo del tipo bertovello deve essere segnalato con galleggianti bicolori giallo-azzurro-giallo.
 Tutti i galleggianti devono avere una grandezza minima di cm 20x10x5 e recare il numero assegnato
 dall’Ufficio della dimensione minima di cm 5x5.104
+
+Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+Cpv. introdotto dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+100 Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
+101 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedente modifica: BU
+2013, 429.
+102 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
+2007, 732; BU 2010, 424.
+103 Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
+104 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+98
+99
+
+17
+
+923.110
 5Gli attrezzi con estensione orizzontale in posa superiore ai 20 m devono essere segnalati all’inizio
+
 e alla fine.
 6Il porto di attrezzi pronti all’impiego è ammesso qualora sia conforme alle prescrizioni circa il
+
 genere, la costruzione e il numero e qualora il detentore sia autorizzato ad utilizzarli.
 7Sono riservate le disposizioni sulla navigazione.
 Ausiliari
@@ -1495,25 +1544,6 @@ montata in coda di dimensioni non eccedenti i 10 mm dalle punte al gambo degli a
 – l’uso di apparecchi e sistemi per lo stordimento e l’uccisione in acqua di pesci o gamberi;
 – lasciare incustodita la canna da pesca con la lenza gettata nell’acqua;
 – tagliare la testa e la pinna caudale ai pesci catturati prima di giungere all’abitazione;
-
-Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-Cpv. introdotto dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-100 Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
-101 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedente modifica: BU
-2013, 429.
-102 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
-2007, 732; BU 2010, 424.
-103 Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
-104 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-105 Art. modificato dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 429.
-106 Art. modificato dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282; precedenti modifiche: BU 2007,
-732; BU 2008, 685; BU 2012, 497; BU 2013, 429; BU 2014, 570.
-98
-99
-
-17
-
-923.110
 – posare qualsiasi tipo di rete nelle acque interne ai porti, alle darsene e ai pontili d’attracco quando
 questi siano disposti in modo da racchiudere, anche solo superficialmente, uno specchio d’acqua
 con un unico lato libero a lago. Inoltre dai seguenti porti deve essere mantenuta una distanza minima
@@ -1575,16 +1605,6 @@ Ogni gavitello o
 «segno» non può avere
 più di 3 metri di corda.
 
-1. Reti volanti(1)
-
-Agone
-
-2. Reti da posta(1)
-2.1
-
-Riadaresc Coregone
-Lucioperca
-
 ≥40 mm
 
 150 maglie
@@ -1599,11 +1619,32 @@ utilizzarlo a partire dal
 ≥50 mm e ad una
 distanza di almeno 100
 m dalla riva.
+
+1. Reti volanti(1)
+
+Agone
+
+2. Reti da posta(1)
+2.1
+
+Riadaresc Coregone
+Lucioperca
+
+Art. modificato dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 429.
+Art. modificato dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282; precedenti modifiche: BU 2007,
+732; BU 2008, 685; BU 2012, 497; BU 2013, 429; BU 2014, 570.
+107 Tabella modificata dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393; precedente modifica: BU
+2016, 428.
+105
+106
+
+18
+
+923.110
 Obbligo di posa a non
 meno di 100 metri dalla
 riva durante il divieto
 del lucioperca.
-
 2.2
 
 Pantera
@@ -1660,29 +1701,18 @@ superiori a 10 metri.
 Antanella
 
 Luccio
+Lucioperca
+Carpa
+Tinca
 
 ≥45 mm
 
 70 maglie
 
 500 m
-
-Proibito durante il
-
-Tabella modificata dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393; precedente modifica: BU
-2016, 428.
-
-107
-
-18
-
-923.110
-Lucioperca
-Carpa
-Tinca
-
 300 m per la P2
 
+Proibito durante il
 divieto del luccio e del
 lucioperca.
 Durante il periodo di
@@ -1690,13 +1720,6 @@ divieto del coregone
 obbligo di posa a
 profondità superiori a
 10 metri.
-
-4. Tremagli
-4.1
-
-Tremagli
-Persico
-per persico Bottatrice
 
 28–40 mm
 
@@ -1744,6 +1767,12 @@ persico obbligo di posa
 a profondità superiori a
 30 metri.
 
+4. Tremagli
+4.1
+
+Tremagli
+Persico
+per persico Bottatrice
 Gardon
 
 4.2
@@ -1767,6 +1796,13 @@ Per quanto riguarda le reti volanti ciascun pescatore potrà posare in acqua non
 rispetto del limite massimo di lunghezza di ciascun attrezzo.
 (2) Ciascun pescatore potrà avere contemporaneamente in posa un massimo di 6 bertovelli.
 Tabella 4:108 Attrezzi dilettantistici consentiti nelle acque del Lago di Lugano (Ceresio).
+
+108
+
+Tabella modificata dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282.
+19
+
+923.110
 Allegato 2: art 3
 Attrezzo
 
@@ -1827,19 +1863,14 @@ Proibito durante il divieto della trota.
 
 Cattura di pesci da esca(2)
 Bilancino
-108
 
 Pesce da esca
 
 La maglia deve essere compresa tra i 6 e gli 8 mm, il lato della rete non deve
 superare la lunghezza di 1,5 metri.
-
-Tabella modificata dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282.
-19
-
-923.110
 Proibito l’uso radendo il fondo e a traino dell’imbarcazione.
 Proibito da un’ora dopo il tramonto a un’ora prima dello spuntar del sole.
+
 Nassetta
 
 Pesce da esca
@@ -1880,6 +1911,14 @@ Ponte Tresa fino a monte dello sbarramento di regolazione delle acque nella stes
 2Nel resto del corso d’acqua la pesca è consentita negli orari seguenti:
 –
 per i mesi da marzo a ottobre, quelli previsti dall’art. 4 cpv. 1 del regolamento;
+Allegato modificato dal R 15.11.2005; in vigore dal 1.1.2006 - BU 2005, 384; precedenti modifiche: BU
+1997, 567; BU 1999, 366; BU 2003, 292 e 329; BU 2004, 354.
+110 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
+109
+
+20
+
+923.110
 –
 per i mesi da novembre a febbraio, dalle ore 08.00 alle 17.00.111
 3Durante il periodo in cui vige l’ora estiva, gli orari indicati sono posticipati di un’ora.
@@ -1901,31 +1940,15 @@ c) usare lenze con più di 10 fili laterali;
 d) usare sistemi per lo stordimento e l’uccisione in acqua di pesci o gamberi;
 e) lasciare incustodita la canna da pesca con la lenza gettata in acqua;
 f) tagliare la testa e la pinna caudale ai pesci catturati prima di giungere all’abitazione;
-Allegato modificato dal R 15.11.2005; in vigore dal 1.1.2006 - BU 2005, 384; precedenti modifiche: BU
-1997, 567; BU 1999, 366; BU 2003, 292 e 329; BU 2004, 354.
-110 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
-111 Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
-112 Art. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428; precedenti modifiche: BU
-2009, 548; BU 2014, 570.
-113 Cpv. modificato dal R 26.10.2022; in vigore dal 1.12.2022 - BU 2022, 252.
-109
-
-20
-
-923.110
-g)
-h)
-i)
-l)
-
-l’uso di attrezzi o sistemi per infilzare il pesce, compresa la cosiddetta pesca a strappo. In
+g) l’uso di attrezzi o sistemi per infilzare il pesce, compresa la cosiddetta pesca a strappo. In
 particolare è vietato l’uso di esche del tipo «cosacco» o «ciuffo» se non con una sola ancoretta
 montata in coda di dimensioni non eccedenti i 10 mm dalle punte al gambo degli ami;114
-avere con sé pesci di lunghezze inferiori a quelle minime previste per le relative specie nelle
+h) avere con sé pesci di lunghezze inferiori a quelle minime previste per le relative specie nelle
 acque in cui si svolge la battuta di pesca. È pure vietato farne uso quale esca;115
+i)
 praticare la pesca subacquea;116
+l)
 usare ami muniti di ardiglione, fatta eccezione per l’attrezzo canna.117
-
 Lunghezza minima e numero di catture
 1Possono essere trattenuti solo esemplari delle specie sottoelencate che raggiungono le
 Art. 6
@@ -1962,11 +1985,34 @@ alborella
 specie protetta
 pigo
 specie protetta
+Cpv. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428.
+Art. modificato dal R 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 428; precedenti modifiche: BU
+2009, 548; BU 2014, 570.
+113 Cpv. modificato dal R 26.10.2022; in vigore dal 1.12.2022 - BU 2022, 252.
+114 Lett. modificata dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732.
+115 Lett. modificata dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497.
+116 Lett. modificata dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497; precedente modifica: BU
+2008, 685.
+117 Lett. introdotta dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497.
+118 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393; precedenti modifiche: BU
+2013, 429; BU 2014, 570.
+111
+112
+
+21
+
+923.110
 anguilla
+
 specie protetta
+
 2Per pescatore e per giornata di pesca è permessa:
-a) la cattura di un massimo di 12 capi di salmonidi;
-b) la cattura di un massimo di kg 5,0 per le altre specie, fatta eccezione per la specie Rutilus rutilus
+
+a)
+b)
+
+la cattura di un massimo di 12 capi di salmonidi;
+la cattura di un massimo di kg 5,0 per le altre specie, fatta eccezione per la specie Rutilus rutilus
 («gardon»). Il limite indicato può essere superato solo per l’apporto di peso dovuto alla cattura
 di un esemplare di dimensioni eccezionali.
 3Le trote marmorate di qualsiasi taglia catturate devono essere rilasciate con la massima cura. Le
@@ -1984,23 +2030,6 @@ Per quanto non esplicitamente indicato, valgono le norme contenute nella convenz
 per la pesca nelle acque italo-svizzere del 19 marzo 1986 e nel regolamento.
 Allegato 4121
 (art. 30a)
-Lett. modificata dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732.
-Lett. modificata dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497.
-116 Lett. modificata dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497; precedente modifica: BU
-2008, 685.
-117 Lett. introdotta dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497.
-118 Cpv. modificato dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393; precedenti modifiche: BU
-2013, 429; BU 2014, 570.
-119 Cpv. modificato dal R 15.11.2017; in vigore dal 1.1.2018 - BU 2017, 400.
-120 Cpv. introdotto dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
-121 Allegato introdotto dal R 9.3.2022; in vigore dal 11.3.2022 - BU 2022, 58.
-114
-115
-
-21
-
-923.110
-
 1
 1.1
 1.2
@@ -2025,9 +2054,6 @@ Lett. modificata dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497.
 2.2
 
 2.3
-2.4
-
-22
 
 Esercizio della pesca
 Inosservanza degli orari di inizio e fine pesca (fino a un’ora)
@@ -2067,8 +2093,14 @@ Inosservanza del limite di catture giornaliero, per pesce
 in sovrannumero
 (art. 22 cpv. 3, 6 e 7)
 Inosservanza delle disposizioni relative all’uso di pesci vivi quale esca
-(art. 23 cpv. 2)
-Inosservanza delle limitazioni concernenti la pesca di fondo (art. 3)
+
+Cpv. modificato dal R 15.11.2017; in vigore dal 1.1.2018 - BU 2017, 400.
+Cpv. introdotto dal R 24.10.2018; in vigore dal 1.1.2019 - BU 2018, 393.
+121 Allegato introdotto dal R 9.3.2022; in vigore dal 11.3.2022 - BU 2022, 58.
+119
+120
+
+22
 
 fr. 100.00
 fr. 150.00
@@ -2092,4 +2124,14 @@ fr. 50.00
 fr. 100.00
 
 fr. 50.00
+
+923.110
+
+2.4
+
+(art. 23 cpv. 2)
+Inosservanza delle limitazioni concernenti la pesca di fondo (art. 3)
+
 fr. 100.00
+
+23
