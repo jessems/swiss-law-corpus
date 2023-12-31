@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "J 4 20.04"
 title: "Règlement relatif au remboursement des frais de maladie et des frais résultant de l'invalidité en matière de prestations complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/218728/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234559/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31907"
 format: "pdf"
 ---
 
-rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais ...
+rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais résultant de ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 mars 2021
+Dernières modifications au 1er janvier 2024
 
 Règlement relatif au
 remboursement des frais de
@@ -59,7 +59,7 @@ Sont en outre considérés comme frais de maladie et d’invalidité :
 a) les frais de lunettes médicales, une fois par année, à concurrence de 150 francs pour la monture et du
 coût effectif des verres simples et adéquats;
 b) les frais de pédicure sur prescription médicale, une fois par mois au maximum, au tarif convenu entre le
-service et l’association cantonale genevoise des pédicures-podologues.
+service et la Société suisse des podologues.(6)
 Art. 3
 Période déterminante pour le remboursement
 1 Les frais de maladie, d’invalidité et de moyens auxiliaires, dûment établis, sont pris en compte pour l’année
@@ -68,10 +68,10 @@ civile au cours de laquelle le traitement ou l’achat a eu lieu.
 L’alinéa 3 est réservé.
 3 Lorsqu’une personne bénéficiaire ou des membres de sa famille cessent d’avoir droit à une prestation
 complémentaire annuelle, ou cessent d’y donner droit, les frais pouvant être payés sont déterminés
+conformément à l’alinéa 1. Il en est de même en cas de changement de domicile de l’ayant droit, lorsque l’ancien
 Source SILGENEVE PUBLIC, 1
 
-rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais ...
-conformément à l’alinéa 1. Il en est de même en cas de changement de domicile de l’ayant droit, lorsque l’ancien
+rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais résultant de ...
 et le nouveau canton de domicile appliquent, selon les alinéas 1 et 2, des critères différents pour le calcul des
 frais à rembourser pendant la période déterminante.
 Art. 4
@@ -127,19 +127,16 @@ Art. 9
 Assurance avec franchise à option
 Si une personne opte pour une assurance avec une franchise plus élevée au sens de l’article 93 de l’ordonnance
 sur l’assurance-maladie, la participation aux coûts remboursée s’élève à 1 000 francs par année au maximum.
-Art. 10(3) Frais de traitement dentaire
+Art. 10(3) Frais de traitement dentaire admis(6)
 1 Les frais de traitement dentaire sont remboursés par le service dans la mesure où il s’agit d’un traitement
 simple, économique et adéquat. Les alinéas 2 à 6 sont réservés.
-
+2 Les honoraires des prestations dentaires et des travaux de technique dentaire sont remboursés par le service
+sur la base du catalogue de prestations reconnu par les assurances AA/AM/AI et à une valeur du point fixée à
 Source SILGENEVE PUBLIC, 2
 
-rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais ...
-2 Les honoraires des prestations dentaires et des travaux de technique dentaire sont remboursés par le service
-
-sur la base du catalogue de prestations reconnu par les assurances AA/AM/AI et à une valeur fixe du point
-arrêtée à 85 centimes, soit 85% du tarif dentaire AA/AM/AI. Les frais de traitement dentaire qui ne sont pas pris
-en charge par le service ne peuvent être répercutés sur le bénéficiaire des prestations complémentaires à l’AVS
-et à l’AI.
+rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais résultant de ...
+1 franc. Les frais de traitement dentaire qui ne sont pas pris en charge par le service ne peuvent être répercutés
+sur le bénéficiaire des prestations complémentaires à l'AVS et à l'AI.(6)
 3 Si le coût d’un traitement dentaire (frais de laboratoire de technique dentaire inclus) dépasse 1 500 francs, un
 devis doit être adressé au service avant le début du traitement.
 4 Si le coût d’un traitement dentaire s’est élevé à plus de 1 500 francs sans approbation préalable du devis, le
@@ -194,15 +191,14 @@ Maintien à domicile
 pour impotent de degré moyen ou grave vivant à domicile que jusqu’à concurrence des frais pour des soins et
 des tâches d’assistance qui ne peuvent être assumés par une organisation reconnue au sens de l’article 51 de
 l’ordonnance sur l’assurance-maladie.
-
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais ...
 2 Les frais pour des soins et des tâches d’assistance dispensés par des membres de la famille aux bénéficiaires
-
 d’une allocation pour impotent de degré moyen ou grave vivant à domicile ne sont remboursés que si lesdits
 membres de la famille ne sont pas pris en compte dans le calcul de la prestation complémentaire.
 3 Les directives fixent les conditions du remboursement.
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais résultant de ...
+
 Art. 16
 Détermination du besoin en cas de maintien à domicile
 1 L'évaluation des besoins des personnes âgées est effectuée conformément à la législation sur le réseau de
@@ -215,6 +211,8 @@ b) le besoin de soins et de tâches d’assistance dispensés par des membres de
 3 Au besoin, la commission peut déléguer ces tâches à des experts.
 4 Si la commission n’est pas consultée ou si ses directives ne sont pas respectées, les frais ne sont pas
 remboursés.
+Art. 17
+
 Frais d’aide, de soins et de tâches d’assistance afférents à des séjours dans des structures
 de jour
 1 Les frais d’aide, de soins et de tâches d’assistance afférents à des séjours dans une structure de jour reconnue
@@ -222,12 +220,10 @@ au sens de la loi sur l'intégration des personnes handicapées, du 16 mai 2003,
 réseau de soins en vue du maintien à domicile, du 28 janvier 2021, sont remboursés :
 a) à la demi-journée, pour des séjours de 2 à 5 heures par jour;
 b) à la journée, pour des séjours de plus de 5 heures par jour.(5)
-2 Les tarifs sont fixés par le département.(2)
+2 Les tarifs sont fixés par le département. (2)
 3 La part de revenu en nature pour les repas servis dans la structure de jour est déduite des frais facturés.
 4 Aucun frais n’est remboursé en cas de séjour dans un home avec calcul de la prestation complémentaire au
 sens de l’article 10, alinéa 2, de la loi fédérale sur les prestations complémentaires.
-Art. 17
-
 Art. 18
 Frais de transport
 1 Les frais de transport dûment établis sont remboursés s’ils ont été occasionnés en Suisse et résultent d’une
@@ -260,30 +256,31 @@ lors d’une intervention chirurgicale.
 l’assurance-vieillesse et survivants, l’assurance-invalidité ou l’assurance-maladie.
 6 Les frais d’achat ou de location des moyens auxiliaires sont remboursés à condition qu’il s’agisse de modèles
 simples et adéquats.
-
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais ...
 7 Les dispositions de l’assurance-invalidité s’appliquent par analogie au remboursement des frais de réparation,
-
 d’adaptation et de renouvellement, ainsi qu’à celui des dépenses résultant d’un entraînement particulier à
 l’emploi de moyens auxiliaires ou d’appareils auxiliaires.
 Art. 20
+
 Attestation et expertise
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 4 20.04: Règlement relatif au remboursement des frais de maladie et des frais résultant de ...
 1 Lorsqu’il paraît douteux que le moyen auxiliaire ou l’appareil auxiliaire soit nécessaire ou qu’il s’agisse d’un
+
 modèle simple et adéquat, le bénéficiaire doit produire une attestation d’un médecin, d’un service social de
 l’aide aux invalides ou d’un service d’ergothérapie.
 2 Pour ce qui est des appareils acoustiques, un expert reconnu par l’assurance-invalidité attestera que le
 bénéficiaire en a besoin et qu’il s’agit d’un modèle simple et adéquat.
 3 Les frais de ces examens et expertises sont réputés frais au sens de l’article 14, alinéa 1, lettre f, de la loi
 fédérale sur les prestations complémentaires.
+Art. 21
+
 Remise et reprise d’appareils disponibles dans un dépôt de l’AI ou auprès d’un fournisseur
 conventionné
 1 Si le moyen auxiliaire ou l’appareil auxiliaire à remettre à titre de prêt est disponible dans un dépôt de l’AI ou
 auprès d'un fournisseur conventionné, le bénéficiaire ne peut prétendre à l’obtention d’un appareil neuf.
 2 La reprise, l’entreposage et la réutilisation des moyens et appareils auxiliaires remis en prêt sont régis par les
 prescriptions de l’assurance-invalidité ou par les conventions conclues entre le service et le fournisseur.
-Art. 21
 
 Chapitre IV
 
@@ -318,6 +315,7 @@ règlement (anc. J 7 10.05)
 3. n. : 23; n.t. : 10
 4. n.t. : rectification selon 7C/1, B 2 05 (1/3)
 5. n.t. : 12/3, 17/1
+6. n.t. : 2/b, 10 (note), 10/2
 
 Date
 d'adoption
@@ -339,10 +337,12 @@ vigueur
 13.12.2017
 04.09.2018
 10.03.2021
+01.11.2023
 
 02.07.2014
 01.01.2018
 04.09.2018
 27.03.2021
+01.01.2024
 
 Source SILGENEVE PUBLIC, 5
