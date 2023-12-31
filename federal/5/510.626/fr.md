@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/394"
 title: "Ordonnance du 21 mai 2008 sur la mensuration nationale (OMN)"
 short: "OMN"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-394-20210301-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-394-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la mensuration nationale
 
 (OMN)
 
-du 21 mai 2008 (Etat le 1<sup>er</sup> mars 2021)
+du 21 mai 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse
 
@@ -174,7 +174,7 @@ Les traités internationaux de droit public concernant la détermination de la f
 
 <sup>1</sup> L’Office fédéral de topographie notifie aux cantons concernés toute modification apportée au tracé de la frontière nationale.
 
-- [tab] <sup>2</sup> Le service du canton chargé de la surveillance de la mensuration officielle notifie à l’Office fédéral de topographie tout dommage constaté sur les signes de démarcation de la frontière nationale ou de toute mise en danger de ceux-ci.
+<sup>2</sup> Le service du canton chargé de la surveillance de la mensuration officielle notifie à l’Office fédéral de topographie tout dommage constaté sur les signes de démarcation de la frontière nationale ou de toute mise en danger de ceux-ci.
 
 ###### Art. 19 Coûts
 
@@ -254,11 +254,9 @@ Les tâches officielles suivantes incombent au service de vol:
 
 <sup>3</sup> L’ordonnance du 19 novembre 2003 sur le service de vol militaire[^6] s’applique au personnel du service de vol.
 
-###### Art. 27 Organe de coordination des prises de vues aériennes
+###### Art. 27[^7] Organe de coordination des prises de vues aériennes
 
-<sup>1</sup> L’Office fédéral de topographie coordonne les vols demandés par l’administration fédérale et les cantons servant à la saisie de géodonnées de base.
-
-<sup>2</sup> Les services compétents de la Confédération et des cantons informent l’Office fédéral de topographie des vols prévus.
+L’Office fédéral de topographie coordonne les vols demandés par l’administration fédérale, servant à la saisie de géodonnées de base.
 
 ###### Art. 28 Institut géographique militaire
 
@@ -266,11 +264,11 @@ L’Office fédéral de topographie gère l’Institut géographique militaire s
 
 # Section 7 Utilisation
 
-###### Art. 29[^7]
+###### Art. 29[^8]
 
 <sup>1</sup> L’Office fédéral de topographie spécifie les géodonnées de base et les géoservices de la mensuration nationale qui peuvent être utilisés sans autorisation.
 
-<sup>2</sup> Il définit en particulier les géodonnées de base de la mensuration nationale qui sont considérées comme des données publiques en libre accès au sens de l’art. 28*a* OGéo[^8] et qui sont donc librement utilisables.
+<sup>2</sup> Il définit en particulier les géodonnées de base de la mensuration nationale qui sont considérées comme des données publiques en libre accès au sens de l’art. 28*a* OGéo[^9] et qui sont donc librement utilisables.
 
 # Section 8 Dispositions finales
 
@@ -278,7 +276,7 @@ L’Office fédéral de topographie gère l’Institut géographique militaire s
 
 La modification du droit en vigueur est réglée en annexe.
 
-###### Art. 31[^9]
+###### Art. 31[^10]
 
 ###### Art. 32 Entrée en vigueur
 
@@ -292,15 +290,16 @@ Annexe
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-...[^10]
+…[^11]
 
 [^1]: RS 170.512
 [^2]: RS 172.010
 [^3]: RS 510.62
 [^4]: RS 510.620
 [^5]: RS 510.620
-[^6]: RS 512.271
-[^7]: Nouvelle teneur selon le ch. II 2 de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
-[^8]: RS 510.620
-[^9]: Abrogé par le ch. II 2 de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).
-[^10]: Les mod. peuvent être consultées au RO 2008 2871.
+[^6]: [RO 2003 4711;20045043;20062401;20111385.RO2022213art.21].Voiractuellementl’Odu18mars2022(RS512.271).
+[^7]: Nouvelle teneur selon l’annexe ch. 9 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^8]: Nouvelle teneur selon le ch. II 2 de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^9]: RS 510.620
+[^10]: Abrogé par le ch. II 2 de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).
+[^11]: Les mod. peuvent être consultées au RO 2008 2871.
