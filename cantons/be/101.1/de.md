@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "de"
-version: "2022-05-15"
-source: "https://www.lexfind.ch/tolv/219630/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 101.1
 
 Verfassung
-des Kantons Bern (KV1))
-vom 06.06.1993 (Stand 15.05.2022)
+des Kantons Bern * (KV)
+vom 06.06.1993 (Stand 01.01.2024)
 
 In der Absicht, Freiheit und Recht zu schützen und ein Gemeinwesen zu gestalten, in dem alle in Verantwortung gegenüber der Schöpfung zusammenleben,
 gibt sich das Volk des Kantons Bern folgende Verfassung:
@@ -33,11 +33,11 @@ Art. 2
 Verhältnis zum Bund und zu den anderen Kantonen
 1
 Der Kanton Bern ist ein Stand der Schweizerischen Eidgenossenschaft.
-2
-
 Er arbeitet mit dem Bund und den anderen Kantonen zusammen und versteht
 sich als Mittler zwischen der deutschsprachigen und der französischsprachigen
 Schweiz.
+2
+
 Art. 3
 Kantonsgebiet
 1
@@ -47,18 +47,15 @@ gewährleistet ist.
 
 Er ist in Verwaltungsregionen, Verwaltungskreise, Amtsbezirke sowie
 Gemeinden gegliedert. *
-3
-
 Zur Lösung besonderer Aufgaben können regionale Organisationen gebildet
 werden.
+3
+
 Art. 4
 Minderheiten
 1
 Den Bedürfnissen von sprachlichen, kulturellen und regionalen Minderheiten
 ist Rechnung zu tragen.
-1)
-
-Nicht offfizielle Legalabkürzung
 * Änderungstabellen am Schluss des Erlasses
 94-1
 
@@ -66,9 +63,9 @@ Nicht offfizielle Legalabkürzung
 
 2
 
+Zu diesem Zweck können diesen Minderheiten besondere Befugnisse zuerkannt werden.
 2
 
-Zu diesem Zweck können diesen Minderheiten besondere Befugnisse zuerkannt werden.
 Art. 5
 Berner Jura
 1
@@ -147,10 +144,9 @@ Pflichten
 1
 Jede Person hat die Pflichten zu erfüllen, die ihr durch die Verfassung und die
 auf ihr beruhende Gesetzgebung auferlegt werden.
-2
-
 Neben der Verantwortung für sich selbst trägt jede Person Verantwortung gegenüber den Mitmenschen sowie Mitverantwortung dafür, dass das Recht zur
 Selbstbestimmung auch künftigen Generationen gewahrt bleibt.
+2
 
 2 Grundrechte, Sozialrechte, Sozialziele
 2.1 Grundrechte
@@ -166,10 +162,10 @@ Die Rechtsgleichheit ist gewährleistet. Diskriminierungen, insbesondere aufgrun
 
 Mann und Frau sind gleichberechtigt. Sie haben ein Recht auf gleichen Zugang zu öffentlichen Bildungseinrichtungen und Ämtern, auf gleiche Ausbildung
 sowie auf gleichen Lohn für gleichwertige Arbeit.
-3
-
 Kanton und Gemeinden fördern die tatsächliche Gleichstellung von Mann und
 Frau.
+3
+
 Art. 11
 Schutz vor Willkür, Schutz von Treu und Glauben
 1
@@ -190,10 +186,10 @@ Die persönliche Freiheit ist gewährleistet, insbesondere das Recht auf körper
 
 Folter, unmenschliche und erniedrigende Strafen oder Behandlungen sind in
 keinem Fall zulässig.
-3
-
 Jede Person hat ein Recht auf Achtung ihrer Privatsphäre, ihrer Wohnung
 und ihres Brief- und Fernmeldeverkehrs.
+3
+
 Art. 13
 Ehe und gemeinschaftliches Zusammenleben
 1
@@ -206,10 +202,10 @@ Art. 14
 Glaubens- und Gewissensfreiheit
 1
 Die Glaubens- und Gewissensfreiheit und ihre Ausübung sind gewährleistet.
-2
-
 In keinem Fall ist es zulässig, jemanden zu einer religiösen Handlung oder zu
 einem Bekenntnis zu zwingen.
+2
+
 Art. 15
 Sprachenfreiheit
 1
@@ -227,9 +223,8 @@ Jede Person hat das Recht, ihre Meinung frei zu bilden, sie ungehindert zu
 
 Ausserhalb besonderer Rechtsverhältnisse ist die Vorzensur in keinem Fall
 zulässig.
-3
-
 Jede Person hat ein Recht auf Einsicht in amtliche Akten, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+3
 
 5
 
@@ -246,9 +241,9 @@ Daten vernichtet werden.
 Behörden dürfen Personendaten nur bearbeiten, wenn eine gesetzliche
 Grundlage besteht und die Daten für die Erfüllung ihrer Aufgaben geeignet und
 notwendig sind.
+Sie vergewissern sich, dass die bearbeiteten Daten richtig sind, und sie sichern sie vor missbräuchlicher Verwendung.
 3
 
-Sie vergewissern sich, dass die bearbeiteten Daten richtig sind, und sie sichern sie vor missbräuchlicher Verwendung.
 Art. 19
 Versammlungs- und Vereinsfreiheit
 1
@@ -261,9 +256,9 @@ Art. 20
 Petitionsrecht
 1
 Jede Person hat das Recht, Petitionen an Behörden zu richten und dafür Unterschriften zu sammeln, ohne Nachteile zu erleiden.
+Einschränkungen des Rechts, individuelle Petitionen einzureichen, sind in keinem Fall zulässig.
 2
 
-Einschränkungen des Rechts, individuelle Petitionen einzureichen, sind in keinem Fall zulässig.
 3
 
 Petitionen müssen von der zuständigen Behörde innerhalb eines Jahres geprüft und beantwortet werden.
@@ -272,11 +267,11 @@ Unterrichts- und Wissenschaftsfreiheit
 1
 Die Befugnis zu unterrichten sowie die Freiheit von Forschung und Lehre sind
 gewährleistet.
-2
-
 Die in Wissenschaft, Forschung und Lehre tätigen Personen nehmen ihre
 Verantwortung gegenüber der Integrität des Lebens von Menschen, Tieren,
 Pflanzen und deren Lebensgrundlagen wahr.
+2
+
 Art. 22
 Kunstfreiheit
 1
@@ -299,10 +294,10 @@ Art. 24
 Eigentumsgarantie
 1
 Das Eigentum ist gewährleistet und als Institut unantastbar.
-2
-
 Bei Enteignungen und Eigentumsbeschränkungen, die einer Enteignung
 gleichkommen, ist volle Entschädigung zu leisten.
+2
+
 3
 
 Kanton und Gemeinden schaffen günstige Voraussetzungen zur breiten
@@ -313,10 +308,10 @@ Garantien bei Freiheitsentzug
 1
 Die Freiheit darf einer Person nur in den vom Gesetz bestimmten Fällen und
 Formen entzogen werden.
-2
-
 Jede Person, der die Freiheit entzogen wird, muss unverzüglich in einer ihr
 verständlichen Sprache über die Gründe und die ihr zustehenden Rechte unterrichtet werden. Sie hat das Recht, ihre Angehörigen so bald als möglich benachrichtigen zu lassen.
+2
+
 3
 
 Jede einer Straftat verdächtigte, polizeilich festgenommene Person muss innert möglichst kurzer Frist von einer richterlichen Instanz angehört werden,
@@ -335,9 +330,8 @@ den Freiheitsentzug in einem einfachen und raschen gerichtlichen Verfahren über
 5
 Erweist sich der Freiheitsentzug als widerrechtlich oder ungerechtfertigt,
 schuldet das Gemeinwesen der betroffenen Person vollen Ersatz des Schadens und allenfalls Genugtuung.
-6
-
 Einschränkungen der Garantien der Absätze 1 bis 3 sind in keinem Fall zulässig.
+6
 
 7
 
@@ -360,10 +354,10 @@ Minderbemittelte haben ein Recht auf unentgeltlichen Rechtsschutz.
 
 Jede Person gilt als unschuldig, bis sie in einem gerichtlichen Verfahren
 rechtskräftig verurteilt ist. Im Zweifel ist zugunsten der Angeschuldigten zu entscheiden.
-5
-
 Die Verurteilung wegen einer Handlung oder Unterlassung, die zur Zeit ihrer
 Begehung nicht strafbar war, ist in keinem Fall zulässig.
+5
+
 Art. 27
 Geltung der Grundrechte
 1
@@ -372,10 +366,10 @@ Die Grundrechte müssen in der ganzen Rechtsordnung zur Geltung kommen.
 
 Wer öffentliche Aufgaben wahrnimmt, ist an die Grundrechte gebunden und
 trägt zu ihrer Verwirklichung bei.
-3
-
 Die Grundrechte gelten auch für Ausländerinnen und Ausländer, sofern das
 Bundesrecht nichts anderes vorsieht.
+3
+
 4
 
 Urteilsfähige Unmündige und Entmündigte können die ihnen um ihrer Persönlichkeit willen zustehenden Rechte selbständig geltend machen.
@@ -387,16 +381,16 @@ Inhalt, Zweck und Umfang sind hinreichend zu bestimmen. Vorbehalten bleiben
 Fälle ernster, unmittelbarer und offensichtlicher Gefahr, insbesondere wenn
 Leben und Gesundheit von Menschen, die Ausübung demokratischer Rechte
 oder nicht wiedergutzumachende Schäden an der Umwelt in Frage stehen.
-2
-
 Die Grundrechte können nur eingeschränkt werden, wenn der Schutz eines
 überwiegenden öffentlichen Interesses oder eines entgegenstehenden Grundrechts eines Privaten es rechtfertigt.
+2
+
 3
-4
 
 Die Einschränkungen müssen verhältnismässig sein.
 
 Der Kern der Grundrechte ist unantastbar. Zum Kerngehalt gehören insbesondere Gewährleistungen, welche diese Verfassung als unantastbar bezeichnet oder bei denen sie Einschränkungen in keinem Fall zulässt.
+4
 
 101.1
 
@@ -411,10 +405,9 @@ Versorgung.
 
 Jedes Kind hat Anspruch auf Schutz, Fürsorge und Betreuung sowie auf eine
 seinen Fähigkeiten entsprechende, unentgeltliche Schulbildung.
-3
-
 Opfer schwerer Straftaten haben Anspruch auf Hilfe zur Überwindung ihrer
 Schwierigkeiten.
+3
 
 2.3 Sozialziele
 Art. 30
@@ -452,36 +445,36 @@ wie möglich belastet werden.
 
 101.1
 
-2
-
 Die natürlichen Lebensgrundlagen dürfen nur soweit beansprucht werden, als
 ihre Erneuerungsfähigkeit und ihre Verfügbarkeit weiterhin gewährleistet bleiben.
+2
+
 3
 
 Kanton und Gemeinden sorgen für den Schutz des Menschen und der natürlichen Umwelt vor schädlichen und lästigen Einwirkungen. Der Kanton sorgt zudem für den Schutz vor möglichen Gefahren gentechnischer Verfahren oder
 Produkte.
-4
-
 Kanton und Gemeinden schützen die Tier- und Pflanzenwelt sowie deren
 Lebensräume.
+4
+
 5
 
 Kosten für Umweltschutzmassnahmen sind in der Regel nach dem Verursacherprinzip zu tragen.
 Art. 31a * Klimaschutz
 1
 Kanton und Gemeinden setzen sich aktiv für die Begrenzung der Klimaveränderung und deren nachteiliger Auswirkungen ein.
+Sie leisten im Rahmen ihrer Kompetenzen den erforderlichen Beitrag zur Erreichung der Klimaneutralität bis 2050 und stärken die Fähigkeit zur Anpassung an die nachteiligen Auswirkungen der Klimaveränderung.
 2
 
-Sie leisten im Rahmen ihrer Kompetenzen den erforderlichen Beitrag zur Erreichung der Klimaneutralität bis 2050 und stärken die Fähigkeit zur Anpassung an die nachteiligen Auswirkungen der Klimaveränderung.
 3
 
 Die Massnahmen zum Klimaschutz sind insgesamt auf eine Stärkung der
 Volkswirtschaft auszurichten sowie umwelt- und sozialverträglich auszugestalten. Sie beinhalten namentlich Instrumente der Innovations- und Technologieförderung.
-4
-
 Kanton und Gemeinden richten die öffentlichen Finanzflüsse insgesamt auf
 eine klimaneutrale und gegenüber der Klimaveränderung widerstandsfähige
 Entwicklung aus.
+4
+
 Art. 32
 Landschafts- und Heimatschutz
 1
@@ -498,10 +491,10 @@ sicher.
 
 10
 
-2
-
 Die Raum- und Bauordnung ist auf die erwünschte Entwicklung des Kantons
 auszurichten. Sie berücksichtigt die verschiedenartigen Bedürfnisse der Bevölkerung und der Wirtschaft sowie den Schutz der Umwelt.
+2
+
 3
 
 Der Kanton sorgt für die Erhaltung von genügend landwirtschaftlich nutzbarem Kulturland.
@@ -511,17 +504,17 @@ Art. 34
 Verkehrs- und Strassenwesen
 1
 Kanton und Gemeinden sorgen für eine sichere, wirtschaftliche, umweltgerechte und energiesparende Verkehrsordnung.
+Sie fördern den öffentlichen Verkehr und das Umsteigen auf umweltfreundliche Verkehrsmittel.
 2
 
-Sie fördern den öffentlichen Verkehr und das Umsteigen auf umweltfreundliche Verkehrsmittel.
 3
 
 Sie berücksichtigen beim Strassenbau die Bedürfnisse des nicht motorisierten
 Verkehrs.
-4
-
 Sie berücksichtigen bei der Erfüllung ihrer Aufgaben die Auswirkungen auf
 das Verkehrsaufkommen.
+4
+
 Art. 35
 Versorgung mit Wasser und Energie
 1
@@ -529,10 +522,10 @@ Kanton und Gemeinden sichern die Wasserversorgung.
 2
 
 Sie treffen Massnahmen für eine umweltgerechte, wirtschaftliche und ausreichende Energieversorgung. Sie fördern die Nutzung erneuerbarer Energien.
-3
-
 Sie setzen sich für eine sparsame und rationelle Verwendung von Wasser
 und Energie ein.
+3
+
 Art. 36
 Reinigung der Abwässer und Entsorgung der Abfälle
 1
@@ -573,9 +566,9 @@ und Wiedereingliederung.
 
 Der Kanton fördert die Arbeitssicherheit und die Arbeitsmedizin.
 
+Kanton und Gemeinden nehmen bei rechtmässigen Kampfmassnahmen zwischen Sozialpartnern nicht Partei.
 3
 
-Kanton und Gemeinden nehmen bei rechtmässigen Kampfmassnahmen zwischen Sozialpartnern nicht Partei.
 4
 
 Sie fördern die Vereinbarkeit von Erwerbstätigkeit und Betreuungsaufgaben.
@@ -594,10 +587,10 @@ Kanton und Gemeinden schützen und fördern die Gesundheit. Sie sorgen für
 eine ausreichende und wirtschaftlich tragbare medizinische und pflegerische
 Versorgung der Bevölkerung und stellen die dafür notwendigen Einrichtungen
 bereit.
-2
-
 Der Kanton sichert durch Planung und ein zweckmässiges Finanzierungssystem den wirksamen und wirtschaftlichen Einsatz der öffentlichen Mittel. Er stellt
 die Koordination mit privaten Einrichtungen sicher.
+2
+
 3
 
 Kanton und Gemeinden fördern die Hilfe und die Pflege zu Hause. Sie unterstützen wirksame Massnahmen im Bereich der Suchtprävention.
@@ -609,9 +602,8 @@ Der Kanton fördert natürliche Heilmethoden.
 
 12
 
-5
-
 Er beaufsichtigt die öffentlichen und privaten Einrichtungen, die Gesundheitsberufe und das Heilmittelwesen.
+5
 
 3.7 Bildung und Forschung
 Art. 42
@@ -625,9 +617,9 @@ Art. 43
 Schulen
 1
 Kanton und Gemeinden führen öffentliche Kindergärten und Schulen. Der Unterricht ist konfessionell und politisch neutral.
+Sie können an Privatschulen, die öffentliche Aufgaben erfüllen, Beiträge leisten.
 2
 
-Sie können an Privatschulen, die öffentliche Aufgaben erfüllen, Beiträge leisten.
 3
 
 Der Kanton ordnet die Aufsicht über die Privatschulen und den Privatunterricht.
@@ -636,10 +628,10 @@ Universität und Fachhochschulen
 1
 Der Kanton unterhält eine Universität und Fachhochschulen. Sie erfüllen ihre
 Aufgaben im Dienst der Allgemeinheit.
-2
-
 Sie fördern die wissenschaftliche Erkenntnis durch Lehre und Forschung und
 erbringen Dienstleistungen.
+2
+
 Art. 45
 Weitere Aufgaben
 1
@@ -648,9 +640,8 @@ Kanton und Gemeinden unterstützen die berufliche und die nichtberufliche Erwach
 
 Der Kanton erleichtert die Ausbildung durch finanzielle Beiträge oder andere
 Massnahmen zur Förderung der Chancengleichheit.
-3
-
 Der Kanton setzt sich für Zusammenarbeit und Koordination im Bildungswesen ein.
+3
 
 13
 
@@ -689,9 +680,9 @@ Allgemeines
 1
 Kanton und Gemeinden schaffen günstige Rahmenbedingungen für eine
 strukturell und regional ausgewogene, leistungsfähige Wirtschaft.
+Sie streben die Erhaltung existenzfähiger Klein- und Mittelbetriebe sowie eines breit gestreuten Detailhandels an.
 2
 
-Sie streben die Erhaltung existenzfähiger Klein- und Mittelbetriebe sowie eines breit gestreuten Detailhandels an.
 Art. 51
 Land- und Forstwirtschaft
 1
@@ -700,9 +691,8 @@ Land- und Forstwirtschaft.
 2
 
 Er unterstützt bäuerliche Familienbetriebe, begünstigt die Selbstbewirtschaftung und fördert naturnahe Bewirtschaftungsweisen.
-3
-
 Er sichert die Erhaltung der Wälder in ihrer Schutz-, Nutz- und Wohlfahrtsfunktion.
+3
 
 101.1
 
@@ -723,10 +713,10 @@ das Bergregal einschliesslich der Nutzung der Erdwärme,
 das Jagd- und Fischereiregal.
 2
 Die bestehenden Privatrechte bleiben vorbehalten.
-3
-
 Die Regalrechte geben dem Kanton das ausschliessliche Recht zur Nutzung.
 Er kann dieses Recht den Gemeinden oder Privaten übertragen.
+3
+
 Art. 53
 Kantonalbank
 1
@@ -746,10 +736,9 @@ Art. 55
 1
 Das Stimmrecht in kantonalen Angelegenheiten steht allen Schweizerbürgerinnen und Schweizerbürgern zu, die im Kanton wohnen und das 18. Altersjahr
 zurückgelegt haben.
-2
-
 Das Gesetz regelt das Stimmrecht der Auslandschweizerinnen und Auslandschweizer sowie den Ausschluss vom Stimmrecht wegen Unmündigkeit und
 Urteilsunfähigkeit.
+2
 
 15
 
@@ -776,10 +765,9 @@ Ausserordentliche Gesamterneuerung
 1
 30'000 Stimmberechtigte können jederzeit die Gesamterneuerung des
 Grossen Rates oder des Regierungsrates verlangen. Die neu gewählte Behörde beendet die Amtsdauer der abtretenden Behörde.
-2
-
 Das Begehren ist innert drei Monaten nach Einreichung der Volksabstimmung
 zu unterbreiten. Stimmt das Volk zu, so sind unverzüglich Neuwahlen anzuordnen.
+2
 
 4.3 Initiativen
 Art. 58
@@ -800,10 +788,9 @@ untersteht.
 2
 Eine Initiative ist zustande gekommen, wenn innert sechs Monaten 15 000
 Stimmberechtigte das Begehren unterzeichnen. Für das Begehren um Totalrevision der Verfassung sind 30 000 Unterschriften notwendig.
-3
-
 Eine Initiative kann die Form der einfachen Anregung oder, sofern sie nicht
 die Totalrevision der Verfassung oder die Ausarbeitung eines Grossratsbeschlusses verlangt, die Form des ausgearbeiteten Entwurfes aufweisen.
+3
 
 101.1
 
@@ -837,10 +824,9 @@ Gegenvorschlag
 Der Grosse Rat kann sowohl einer ausformulierten Initiative wie auch einer
 Vorlage, die er aufgrund einer Initiative in der Form der einfachen Anregung
 ausformuliert hat, einen Gegenvorschlag gegenüberstellen.
-2
-
 Die Abstimmung über die Initiative und den Gegenvorschlag findet gleichzeitig statt. Die Stimmberechtigten können gültig beiden Vorlagen zustimmen und
 darüber befinden, welcher sie im Falle der Annahme beider Vorlagen den Vorzug geben würden.
+2
 
 4.4 Volksabstimmungen
 Art. 61
@@ -892,20 +878,19 @@ Verfahren
 1
 Eine Abstimmungsvorlage ist angenommen, wenn sie die Mehrheit der im
 Kanton gültig abgegebenen Stimmen erhalten hat.
-2
-
 Der Grosse Rat kann in einer Vorlage, die der Volksabstimmung untersteht,
 einen Eventualantrag stellen. Findet die Volksabstimmung statt und wird kein
 Volksvorschlag nach Absatz 3 eingereicht, so ist neben der Hauptvorlage auch
 der Eventualantrag den Stimmberechtigten zu unterbreiten. Findet keine Volksabstimmung statt oder wird ein Volksvorschlag eingereicht, so fällt der Eventualantrag dahin. *
+2
+
 3
 
 10'000 Stimmberechtigte können innert drei Monaten seit Publikation eines
 Gesetzes oder eines Grundsatzbeschlusses einen Volksvorschlag einreichen.
 Dieser gilt als Referendum. *
-4
-
 Bei Eventualanträgen und Volksvorschlägen findet das gleiche Abstimmungsverfahren wie bei einem Gegenvorschlag zu einer Initiative Anwendung.
+4
 
 101.1
 
@@ -939,10 +924,10 @@ ausüben.
 2
 
 Wer öffentliche Aufgaben wahrnimmt, ist an die Verfassung und Gesetzgebung gebunden.
-3
-
 Kantonale Erlasse, die höherrangigem Recht widersprechen, dürfen von den
 Justizbehörden nicht angewandt werden.
+3
+
 Art. 67
 Wählbarkeit, Dienstverhältnis
 1
@@ -967,41 +952,45 @@ die Mitglieder des Regierungsrates,
 
 101.1
 
-b
-die Mitglieder der kantonalen richterlichen Behörden,
+b * die Mitglieder der kantonalen richterlichen Behörden und der Staatsanwaltschaft,
 c * das Personal der zentralen und der dezentralen kantonalen Verwaltung,
+c1 * das Personal der Gerichtsbehörden und der Staatsanwaltschaft,
 d
 weitere Personen, sofern das Gesetz es vorsieht.
+1a
+Das Gesetz kann in begründeten Fällen Ausnahmen von Absatz 1 Buchstabe c vorsehen. *
 2
-Wer Mitglied einer kantonalen richterlichen Behörde ist, darf nicht gleichzeitig
-dem Regierungsrat oder der kantonalen Verwaltung angehören.
-3
 
+Wer Mitglied einer kantonalen Gerichtsbehörde oder der Staatsanwaltschaft
+ist, darf nicht gleichzeitig dem Regierungsrat oder der zentralen oder dezentralen kantonalen Verwaltung angehören. *
 Die Mitglieder des Regierungsrates dürfen nicht der Bundesversammlung
 angehören.
+3
+
 4
 
-Mitglieder von Behörden sowie Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung haben sich bei Geschäften, die sie unmittelbar betreffen, in den
-Ausstand zu begeben.
+Mitglieder von Behörden sowie das Personal der kantonalen Verwaltung, der
+Gerichtsbehörden und der Staatsanwaltschaft haben bei Geschäften, die sie
+unmittelbar betreffen, in den Ausstand zu treten. *
 Art. 69
 Delegationen
 1
 Befugnisse des Volkes können an den Grossen Rat und an den Regierungsrat übertragen werden, falls die Delegation auf ein bestimmtes Gebiet beschränkt ist und das Gesetz den Rahmen der Delegation festlegt. Die direkte
 Delegation an andere Behörden ist ausgeschlossen.
-2
-
 Unter den gleichen Voraussetzungen können Befugnisse des Grossen Rates
 an den Regierungsrat übertragen werden.
+2
+
 3
 
 Der Regierungsrat darf seine Befugnisse auf andere Organe übertragen,
 wenn ihn das Gesetz dazu ermächtigt. Befugnisse der Direktionen darf er ohne
 Ermächtigung im Gesetz übertragen.
-4
-
 Alle grundlegenden und wichtigen Rechtssätze des kantonalen Rechts sind in
 der Form des Gesetzes zu erlassen. Dazu gehören Bestimmungen, für welche
 die Verfassung ausdrücklich das Gesetz vorsieht, sowie Bestimmungen über
+4
+
 a
 b
 c
@@ -1016,15 +1005,14 @@ Zweck, Art und Rahmen von bedeutenden kantonalen Leistungen,
 die Grundzüge der Organisation und der Aufgaben der Behörden,
 die Anhandnahme einer neuen dauernden Aufgabe.
 
-Art. 70
-Information
-1
-Die Behörden müssen über ihre Tätigkeit ausreichend informieren.
-
 101.1
 
 20
 
+Art. 70
+Information
+1
+Die Behörden müssen über ihre Tätigkeit ausreichend informieren.
 Art. 71
 Haftung
 1
@@ -1033,10 +1021,9 @@ Schaden, den ihre Organe bei der Ausübung ihrer hoheitlichen Tätigkeiten wider
 2
 
 Das Gesetz umschreibt die Haftung in weiteren Fällen. Es regelt die Verantwortlichkeit der Behörden und des Personals der kantonalen Verwaltung.
-3
-
 Das Gesetz bestimmt, unter welchen Voraussetzungen der Kanton auch für
 Schäden einzustehen hat, die seine Organe durch rechtmässiges Handeln verursachen.
+3
 
 5.2 Grosser Rat
 Art. 72 *
@@ -1051,10 +1038,10 @@ Der Grosse Rat wird im Verhältniswahlverfahren gewählt.
 
 Das Gesetz bezeichnet die Wahlkreise. *
 
-3
-
 Die Mandate werden entsprechend der Einwohnerzahl den Wahlkreisen zugeordnet. Dem Wahlkreis Berner Jura werden zwölf Mandate garantiert. Es ist
 eine angemessene Vertretung der französischsprachigen Minderheit des Wahlkreises Biel-Seeland sicherzustellen. *
+3
+
 4
 
 Die Sitzverteilung an die Listen richtet sich nach den in den Wahlkreisen erzielten Parteistimmen. *
@@ -1087,13 +1074,14 @@ a
 b*
 c
 d
-e
+e*
 
 den Voranschlag,
 den Geschäftsbericht,
 die Steueranlage,
 den Rahmen einer Neuverschuldung,
-Ausgaben, soweit sie nicht in die Zuständigkeit des Regierungsrates fallen.
+Ausgaben, soweit sie nicht in die Zuständigkeit des Regierungsrates oder
+der Justizverwaltungsleitung fallen.
 
 Art. 77
 Wahlen
@@ -1108,38 +1096,37 @@ die Grossratspräsidentin oder den Grossratspräsidenten,
 die Regierungspräsidentin oder den Regierungspräsidenten,
 die Staatsschreiberin oder den Staatsschreiber,
 die Präsidentin oder den Präsidenten von Obergericht und Verwaltungsgericht,
-e
-die übrigen Mitglieder der Gerichte, soweit diese Befugnis nicht dem Volk
-übertragen ist,
-f
-die Generalprokuratorin oder den Generalprokurator.
+e * die übrigen Mitglieder der Gerichte, soweit das Gesetz nichts anderes bestimmt,
+f * die Generalstaatsanwältin oder den Generalstaatsanwalt sowie die stellvertretenden Generalstaatsanwältinnen und Generalstaatsanwälte.
 2
 Das Gesetz kann ihm weitere Wahlen übertragen.
 Art. 78
 Aufsicht
 1
-Der Grosse Rat beaufsichtigt die Regierung und die Geschäftsführung der
-obersten Gerichte und führt die Oberaufsicht über die Verwaltung und die
-anderen Träger öffentlicher Aufgaben.
-Art. 79
-Weitere Befugnisse
-1
-Der Grosse Rat
-a
-b
-c
-
-berät und beschliesst über alle Gegenstände, die der Volksabstimmung
-unterliegen;
-übt die von der Bundesverfassung den Kantonen eingeräumten Mitwirkungsrechte aus;
-kann bei Vernehmlassungen an Bundesbehörden Stellung nehmen;
+Der Grosse Rat beaufsichtigt *
+a * die Regierung,
+b * die Geschäftsführung der Justizverwaltungsleitung, der obersten Gerichte
+und der Generalstaatsanwaltschaft.
+2
+Er übt die Oberaufsicht über die Verwaltung und die anderen Träger öffentlicher Aufgaben aus. *
 
 101.1
 
 22
 
-d
+Art. 79
+Weitere Befugnisse
+1
+Der Grosse Rat
+a
 
+berät und beschliesst über alle Gegenstände, die der Volksabstimmung
+unterliegen;
+b
+übt die von der Bundesverfassung den Kantonen eingeräumten Mitwirkungsrechte aus;
+c
+kann bei Vernehmlassungen an Bundesbehörden Stellung nehmen;
+d
 entscheidet Zuständigkeitskonflikte zwischen den obersten kantonalen
 Behörden;
 e
@@ -1155,9 +1142,9 @@ Art. 80
 Aufträge an den Regierungsrat, Grundsatzbeschlüsse
 1
 Der Grosse Rat kann dem Regierungsrat Aufträge erteilen. Soweit der Regierungsrat abschliessend zu entscheiden hat, kommt einem Auftrag der Charakter einer Richtlinie zu.
+Der Grosse Rat kann im Bereich seiner Zuständigkeiten Grundsatzbeschlüsse fassen.
 2
 
-Der Grosse Rat kann im Bereich seiner Zuständigkeiten Grundsatzbeschlüsse fassen.
 Art. 81
 Kommissionen und Fraktionen
 1
@@ -1167,12 +1154,16 @@ Der Grosse Rat kann zur Vorbereitung seiner Beratungen Kommissionen bilden.
 Er kann diesen einzelne seiner Entscheidungsbefugnisse übertragen. Dem
 Grossen Rat muss die Möglichkeit gewahrt bleiben, ein einzelnes Geschäft
 wieder an sich zu ziehen.
+Die Kommissionen verfügen zur Erfüllung ihrer Aufgaben über die vom Gesetz bezeichneten besonderen Auskunftsrechte, Einsichtsrechte und Untersuchungsbefugnisse.
 3
 
-Die Kommissionen verfügen zur Erfüllung ihrer Aufgaben über die vom Gesetz bezeichneten besonderen Auskunftsrechte, Einsichtsrechte und Untersuchungsbefugnisse.
 4
 
 Die Mitglieder des Grossen Rates können Fraktionen bilden.
+
+23
+
+101.1
 
 Art. 82
 Stellung der Ratsmitglieder
@@ -1184,14 +1175,9 @@ offenlegen.
 
 Sie sind in ihren parlamentarischen Äusserungen frei und können dafür nur in
 den gesetzlich vorgesehenen Fällen zur Verantwortung gezogen werden.
-3
-
 Sie sind zu den gesetzlich vorgesehenen parlamentarischen Vorstössen und
 zur parlamentarischen Initiative berechtigt.
-
-23
-
-101.1
+3
 
 4
 
@@ -1210,14 +1196,30 @@ Er nimmt an den Sitzungen des Grossen Rates mit beratender Stimme teil.
 
 Er kann sich durch seine Mitglieder vertreten lassen.
 
+Art. 83a * Stellung der Justizverwaltungsleitung im Grossen Rat
+1
+Die Justizverwaltungsleitung hat das Recht, dem Grossen Rat in den im Gesetz vorgesehenen Geschäften Anträge zu stellen.
+Sie nimmt bei diesen Geschäften an den Sitzungen des Grossen Rates mit
+beratender Stimme teil.
+2
+
+3
+
+Das Gesetz regelt die Mitwirkung des Regierungsrates bei der Vorbereitung
+der Geschäfte.
+
 5.3 Regierungsrat
 Art. 84
 Zusammensetzung
 1
 Der Regierungsrat besteht aus sieben Mitgliedern.
+Dem Berner Jura ist ein Sitz gewährleistet. Wählbar sind die französischsprachigen Stimmberechtigten, die in einem der drei Amtsbezirke Courtelary, Moutier oder La Neuveville wohnen.
 2
 
-Dem Berner Jura ist ein Sitz gewährleistet. Wählbar sind die französischsprachigen Stimmberechtigten, die in einem der drei Amtsbezirke Courtelary, Moutier oder La Neuveville wohnen.
+101.1
+
+24
+
 Art. 85
 Wahl und Amtsdauer
 1
@@ -1227,9 +1229,9 @@ Gesamterneuerung des Grossen Rates und für dieselbe Amtsdauer im Mehrheitswahlv
 
 Für die Wahl bildet das ganze Kantonsgebiet einen einzigen Wahlkreis.
 
+Unter Vorbehalt des dem Berner Jura garantierten Sitzes sind in den Regierungsrat gewählt:
 3
 
-Unter Vorbehalt des dem Berner Jura garantierten Sitzes sind in den Regierungsrat gewählt:
 a
 
 im ersten Wahlgang in der Reihenfolge der Stimmenzahl diejenigen, die
@@ -1240,11 +1242,6 @@ im zweiten Wahlgang diejenigen mit der höchsten Stimmenzahl.
 Die von den Kandidatinnen und Kandidaten des Berner Jura erzielten Stimmen werden für den Gesamtkanton und für den Berner Jura getrennt ermittelt.
 Massgebend für die Zuteilung des dem Berner Jura vorbehaltenen Sitzes ist
 das höchste geometrische Mittel der beiden Ergebnisse. Für die Wahl im ersten Wahlgang ist gleichzeitig die absolute Mehrheit der Stimmen des Gesamtkantons erforderlich.
-
-101.1
-
-24
-
 Art. 86
 Planung und Koordination
 1
@@ -1256,21 +1253,25 @@ Leitung der Verwaltung
 1
 Der Regierungsrat führt die Verwaltung. Er teilt die Direktionen unter seinen
 Mitgliedern auf. Jedes Mitglied der Regierung steht einer oder mehreren Direktionen vor.
+Er bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation und sorgt für eine rechtmässige, bürgernahe und wirkungsvolle Verwaltungstätigkeit.
 2
 
-Er bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation und sorgt für eine rechtmässige, bürgernahe und wirkungsvolle Verwaltungstätigkeit.
 3
 
 Er ernennt alle ihm untergeordneten Behörden und das kantonale Personal,
 soweit dafür nicht gemäss Verfassung oder Gesetz ein anderes Organ zuständig ist.
+Er legt dem Grossen Rat jährlich, oder so oft es dieser verlangt, über die Tätigkeit der Verwaltung Rechenschaft ab.
 4
 
-Er legt dem Grossen Rat jährlich, oder so oft es dieser verlangt, über die Tätigkeit der Verwaltung Rechenschaft ab.
 Art. 88
 Rechtsetzung
 1
 Der Regierungsrat leitet in der Regel das Vorverfahren der Rechtsetzung.
+
+25
 2
+
+101.1
 
 Er erlässt im Rahmen der Verfassung und der Gesetzgebung Verordnungen.
 
@@ -1278,10 +1279,10 @@ Er erlässt im Rahmen der Verfassung und der Gesetzgebung Verordnungen.
 
 Er kann in Fällen zeitlicher Dringlichkeit Bestimmungen, die zur Einführung
 übergeordneten Rechts nötig sind, in einer Verordnung regeln. Dringliche Einführungsbestimmungen sind ohne Verzug durch ordentliches Recht abzulösen.
-4
-
 Er kann unter Vorbehalt des Genehmigungsrechts des Grossen Rates interkantonale und internationale Verträge abschliessen. In die alleinige Zuständigkeit des Regierungsrates fallen kurzfristig kündbare interkantonale Verträge,
 die entweder im Bereich seiner Verordnungskompetenzen liegen oder von untergeordneter Bedeutung sind.
+4
+
 Art. 89
 Finanzbefugnisse
 1
@@ -1289,24 +1290,18 @@ Der Regierungsrat erstellt den Aufgaben- und Finanzplan und verabschiedet
 den Voranschlag und den Geschäftsbericht zuhanden des Grossen Rates. *
 2
 
+Er beschliesst über
+
 a
 b
-
-Er beschliesst über
-neue einmalige Ausgaben bis eine Million Franken,
-neue wiederkehrende Ausgaben bis 200'000 Franken,
-
-25
-
-101.1
-
 c
 
+neue einmalige Ausgaben bis eine Million Franken,
+neue wiederkehrende Ausgaben bis 200'000 Franken,
 gebundene Ausgaben.
+3
 Er beschliesst über Grundstücksverkäufe sowie über Grundstückskäufe zu
 Anlagezwecken.
-3
-
 4
 
 Er stellt die notwendigen Finanzierungsmittel bereit.
@@ -1336,6 +1331,10 @@ der Entscheid über Beschwerden, soweit das Gesetz es vorsieht;
 der Entscheid über Korrekturen von kantonalen und kommunalen Grenzen;
 die Erfüllung weiterer Aufgaben, die ihm durch Verfassung oder Gesetzgebung übertragen werden.
 
+101.1
+
+26
+
 Art. 91
 Ausserordentliche Lagen
 1
@@ -1357,10 +1356,6 @@ des Regierungsrates.
 
 Ein angemessener Anteil des Personals ist französischer Sprache.
 
-101.1
-
-26
-
 Art. 93 *
 Bezirksverwaltung
 1
@@ -1369,9 +1364,9 @@ bezeichnet.
 2
 
 Die Stimmberechtigten wählen für jeden Verwaltungskreis eine Regierungsstatthalterin oder einen Regierungsstatthalter.
+Das Gesetz legt die Aufgaben der Regierungsstatthalterinnen und Regierungsstatthalter fest.
 3
 
-Das Gesetz legt die Aufgaben der Regierungsstatthalterinnen und Regierungsstatthalter fest.
 4
 
 Das Gesetz bestimmt, welche weiteren Regional- oder Kreisbehörden durch
@@ -1389,12 +1384,18 @@ Andere Träger öffentlicher Aufgaben
 1
 Der Kanton kann
 a
+b
 
 Anstalten und andere Institutionen des öffentlichen und privaten Rechts
 errichten;
-b
 sich an Institutionen des öffentlichen und privaten Rechts beteiligen;
+
+27
+
+101.1
+
 c
+
 öffentliche Aufgaben an Private und Institutionen ausserhalb der Verwaltung übertragen.
 2
 Im Gesetz zu regeln sind namentlich
@@ -1416,62 +1417,82 @@ Ombudsstelle
 1
 Durch Gesetz kann eine kantonale Ombudsstelle geschaffen werden.
 
-27
-
-101.1
-
-5.5 Gerichte
+5.5 Gerichte und Staatsanwaltschaft *
 Art. 97
 Allgemeines
 1
-Die Unabhängigkeit der Gerichte ist gewährleistet.
+Die Gerichte und die Staatsanwaltschaft sind in der Rechtsprechung und der
+Strafverfolgung unabhängig und nur dem Recht verpflichtet. *
+1a
+
+Sie verwalten sich selbst, soweit das Gesetz nichts anderes bestimmt. *
+
 2
 
 Die Gerichtsverhandlungen sind öffentlich. Die Urteile sind schriftlich zu begründen. Das Gesetz bezeichnet die Ausnahmen.
+Das Gesetz regelt die Organisation und die Zuständigkeit der Gerichte und
+der Staatsanwaltschaft. *
 3
 
-Das Gesetz regelt die Zuständigkeit der Gerichte. *
+Art. 97a * Justizverwaltungsleitung
+1
+Die Justizverwaltungsleitung ist das gemeinsame Organ von Obergericht,
+Verwaltungsgericht und Generalstaatsanwaltschaft für die Selbstverwaltung
+der Justiz.
+2
+
+Das Gesetz regelt die Zusammensetzung und die Zuständigkeit der Justizverwaltungsleitung.
+3
+
+a
+b
+c
+
+Die Justizverwaltungsleitung beschliesst über
+neue einmalige Ausgaben bis eine Million Franken,
+neue wiederkehrende Ausgaben bis 200'000 Franken,
+gebundene Ausgaben.
+
+101.1
+
+28
 
 Art. 98
 Zivilgerichte
 1
 Die Zivilgerichtsbarkeit wird ausgeübt durch
-a
-b
-
-die Gerichtspräsidentinnen und Gerichtspräsidenten,
-das Obergericht.
+a * die Schlichtungsbehörden,
+b * die Regionalgerichte,
+c * das Obergericht.
 2
-Durch Gesetz können besondere richterliche Behörden eingesetzt werden,
-namentlich für die Beurteilung von arbeitsrechtlichen, mietrechtlichen oder handelsrechtlichen Streitigkeiten.
+Durch Gesetz können besondere richterliche Behörden eingesetzt werden. *
 Art. 99
 Strafgerichte
 1
 Die Strafgerichtsbarkeit wird ausgeübt durch
-a
-die Gerichtspräsidentinnen und Gerichtspräsidenten,
-b * die Kreisgerichte oder die regionalen Kollegialgerichte,
-c
-die Jugendgerichte,
-d
-das Wirtschaftsstrafgericht,
+a * die Regionalgerichte,
+b–d *
+…
 e
 das Obergericht.
+1a
+Durch Gesetz können besondere richterliche Behörden eingesetzt werden. *
 2
+
 Durch Gesetz können Verwaltungsstrafbefugnisse auch den Verwaltungsbehörden des Kantons und der Gemeinden übertragen werden. Die richterliche
-Überprüfung bleibt vorbehalten.
+Überprüfung bleibt vorbehalten. *
 Art. 100
 Verwaltungsgericht
 1
 Das Verwaltungsgericht beurteilt letztinstanzlich verwaltungsrechtliche Streitigkeiten, soweit das Gesetz sie nicht in die endgültige Zuständigkeit einer
 anderen Behörde legt.
+Durch Gesetz können für die Beurteilung von verwaltungsrechtlichen Streitigkeiten besondere richterliche Behörden eingesetzt werden.
 2
 
-Durch Gesetz können für die Beurteilung von verwaltungsrechtlichen Streitigkeiten besondere richterliche Behörden eingesetzt werden.
-
-101.1
-
-28
+Art. 100a * Staatsanwaltschaft
+1
+Die Staatsanwaltschaft nimmt die ihr im Gesetz zugewiesenen Aufgaben im
+Bereich der Strafverfolgung wahr.
 
 6 Finanzordnung
 Art. 101
@@ -1482,59 +1503,63 @@ Der Finanzhaushalt ist sparsam, wirtschaftlich sowie konjunktur- und verursacher
 
 Der Kanton betreibt eine umfassende Finanzplanung und stimmt sie, soweit
 möglich, auf die Finanzplanung des Bundes ab.
-3
-
 Vor der Übernahme einer neuen Aufgabe ist darzulegen, wie sie finanziert
 werden kann.
-4
-
-Alle Aufgaben sind periodisch auf ihre Notwendigkeit und Zweckmässigkeit
-sowie auf ihre finanziellen Auswirkungen und deren Tragbarkeit zu überprüfen.
-Art. 101a * Schuldenbremse für die Laufende Rechnung *
-1
-Der Voranschlag darf keinen Aufwandüberschuss ausweisen.
-2
-
-Ein Aufwandüberschuss des Geschäftsberichts wird dem Voranschlag des
-übernächsten Jahres belastet, soweit er nicht durch Eigenkapital gedeckt ist. *
 3
-
-Der Grosse Rat kann bei der Verabschiedung des Voranschlags von Absatz 1
-abweichen, wenn mindestens drei Fünftel seiner Mitglieder es beschliessen.
-Bei der Genehmigung des Geschäftsberichts ist Absatz 2 im Umfang des im
-Voranschlag beschlossenen Aufwandüberschusses nicht anwendbar. Der
-Fehlbetrag ist innert vier Jahren abzutragen. *
-4
-
-Der Grosse Rat kann bei der Genehmigung des Geschäftsberichts von Absatz 2 in einem festzulegenden Umfang abweichen, wenn mindestens drei
-Fünftel seiner Mitglieder es beschliessen. Ein Fehlbetrag ist innert vier Jahren
-abzutragen. *
-5
-
-Buchgewinne und Abschreibungen auf Anlagen des Finanzvermögens werden für die Anwendung der Absätze 1 und 2 nicht berücksichtigt. *
-Art. 101b * Schuldenbremse für die Investitionsrechnung
-1
-Der Selbstfinanzierungsgrad der Nettoinvestitionen hat mittelfristig mindestens 100 Prozent zu betragen.
-2
-
-Ein Selbstfinanzierungsgrad der Nettoinvestitionen unter 100 Prozent im Voranschlag ist im Aufgaben- und Finanzplan zu kompensieren.
-3
-
-Ein Finanzierungsfehlbetrag im Geschäftsbericht ist im Voranschlag des übernächsten Jahres und der drei daran anschliessenden Jahre zu kompensieren.
 
 29
 
 101.1
 
+Alle Aufgaben sind periodisch auf ihre Notwendigkeit und Zweckmässigkeit
+sowie auf ihre finanziellen Auswirkungen und deren Tragbarkeit zu überprüfen.
 4
 
-Der Grosse Rat kann die Frist für die Kompensation des Finanzierungsfehlbetrags auf acht Jahre verlängern oder auf die Kompensation ganz verzichten,
-wenn mindestens drei Fünftel seiner Mitglieder es beschliessen.
+Art. 101a * Schuldenbremse für die Erfolgsrechnung *
+1
+Das Budget darf nur einen Aufwandüberschuss aufweisen, wenn dieser durch
+einen Bilanzüberschuss gedeckt ist. *
+2
+
+Ein Aufwandüberschuss im Geschäftsbericht ist innert zwei Jahren abzutragen, wenn er nicht durch einen Bilanzüberschuss gedeckt ist. *
+Der Grosse Rat kann bei der Verabschiedung des Budgets mit Zustimmung
+von drei Fünfteln seiner Mitglieder von Absatz 1 abweichen. Bei der Genehmigung des Geschäftsberichts ist Absatz 2 im Umfang des im Budget beschlossenen Aufwandüberschusses nicht anwendbar. Ein Fehlbetrag ist innert fünf
+Jahren abzutragen. *
+3
+
+4
+
+Der Grosse Rat kann bei der Genehmigung des Geschäftsberichts mit Zustimmung von drei Fünfteln seiner Mitglieder in einem festzulegenden Umfang
+von Absatz 2 abweichen. Ein Fehlbetrag ist innert fünf Jahren abzutragen. *
+Buchgewinne und Wertberichtigungen auf Anlagen des Finanzvermögens
+werden für die Anwendung der Absätze 1 und 2 nicht berücksichtigt. *
 5
 
-Die Absätze 1 bis 4 gelangen zur Anwendung, wenn die Bruttoschuldenquote,
-definiert als Bruttoschuld relativ zum kantonalen Volkseinkommen, einen Wert
-von 12 Prozent übersteigt. Massgebend ist die Quote am Ende des vorausgegangenen Kalenderjahres.
+Art. 101b * Schuldenbremse für die Investitionsrechnung
+1
+Der Selbstfinanzierungsgrad der Nettoinvestitionen hat mittelfristig mindestens 100 Prozent zu betragen.
+2
+
+Ein Selbstfinanzierungsgrad der Nettoinvestitionen unter 100 Prozent im Budget ist im Aufgaben- und Finanzplan zu kompensieren, soweit er nicht durch Finanzierungsüberschüsse der fünf dem Budgetjahr vorausgegangenen Jahre
+gedeckt ist. *
+Ein Finanzierungsfehlbetrag im Geschäftsbericht ist innert fünf Jahren zu
+kompensieren, soweit er nicht durch Finanzierungsüberschüsse der fünf dem
+Rechnungsjahr vorausgegangenen Jahre gedeckt ist. *
+3
+
+4
+
+Der Grosse Rat kann die Frist für die Kompensation des Finanzierungsfehlbetrags mit Zustimmung von drei Fünfteln seiner Mitglieder auf neun Jahre verlängern oder ganz auf die Kompensation verzichten. *
+Die Absätze 1 bis 4 gelangen zur Anwendung, wenn die Nettoschuldenquote,
+definiert als Nettoschuld I relativ zum kantonalen Bruttoinlandprodukt, einen
+Wert von sechs Prozent übersteigt. Massgebend ist die Quote am Ende des
+vorausgegangenen Kalenderjahres. *
+5
+
+101.1
+
+30
+
 Art. 101c * Steuererhöhungsbremse
 1
 Jede Erhöhung der Steueranlage durch den Grossen Rat, die gesamthaft zu
@@ -1572,15 +1597,10 @@ Grundsätze der Besteuerung
 1
 Bei der Ausgestaltung der Steuern sind die Grundsätze der Allgemeinheit, der
 Rechtsgleichheit und der wirtschaftlichen Leistungsfähigkeit zu beachten.
-2
-
 Die Steuern der natürlichen Personen sind so zu bemessen, dass die
 wirtschaftlich Schwachen geschont werden, der Leistungswille der einzelnen
 erhalten bleibt und die Selbstvorsorge gefördert wird.
-
-101.1
-
-30
+2
 
 3
 
@@ -1594,6 +1614,11 @@ Ausgaben
 1
 Jede Ausgabe setzt eine Rechtsgrundlage, einen Voranschlagskredit sowie
 einen Ausgabenbeschluss des zuständigen Organs voraus.
+
+31
+
+101.1
+
 Art. 106
 Finanzaufsicht
 1
@@ -1624,36 +1649,35 @@ die Kirchgemeinden.
 3
 Die Unterabteilungen und die öffentlichrechtlichen Gemeindeverbände sind
 den Gemeinden grundsätzlich gleichgestellt. Das Gesetz kann weitere Körperschaften dem Gemeinderecht unterstellen.
-4
-
 Wo diese Verfassung den Gemeinden Aufgaben überträgt, obliegen diese
 den Einwohnergemeinden und den gemischten Gemeinden. Sie können auch
 durch andere Gemeinden wahrgenommen werden, falls dies das kantonale
 Recht zulässt.
+4
+
 Art. 108
 Bestand, Gebiet und Vermögen
 1
 Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
-
-31
-
-101.1
-
 2
 
 Der Regierungsrat genehmigt die Bildung, Aufhebung oder Veränderung des
 Gebiets sowie den Zusammenschluss von Gemeinden, wenn die betroffenen
 Gemeinden zugestimmt haben. Lehnt er die Genehmigung ab, entscheidet der
 Grosse Rat. *
-3
-
 Der Grosse Rat kann den Zusammenschluss von Gemeinden gegen ihren
 Willen anordnen, wenn es überwiegende kommunale, regionale oder kantonale
 Interessen erfordern. Die betroffenen Gemeinden sind vorher anzuhören. *
-4
+3
+
+101.1
+
+32
 
 Das Gesetz regelt das Nähere, insbesondere die Voraussetzungen und das
 Verfahren für die Anordnung eines Zusammenschlusses von Gemeinden gegen ihren Willen. *
+4
+
 5
 
 Der Kanton fördert den Zusammenschluss von Gemeinden. *
@@ -1663,9 +1687,9 @@ Gemeindeautonomie
 1
 Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird durch das
 kantonale und das eidgenössische Recht bestimmt.
+Das kantonale Recht gewährt den Gemeinden einen möglichst weiten Handlungsspielraum.
 2
 
-Das kantonale Recht gewährt den Gemeinden einen möglichst weiten Handlungsspielraum.
 Art. 110
 Zusammenarbeit der Gemeinden
 1
@@ -1675,42 +1699,41 @@ Der Kanton fördert die Zusammenarbeit der Gemeinden.
 Die Gemeinden können sich für die Erfüllung gemeinsamer Aufgaben zu
 Gemeindeverbänden oder zu anderen Organisationen zusammenschliessen.
 Das Gesetz kann sie dazu verpflichten.
-3
-
 Das Gesetz bestimmt, was zwingend in den Verbandsreglementen zu regeln
 ist.
+3
+
 4
 
 Die Mitwirkungsrechte der Stimmberechtigten und der Behörden der einzelnen Gemeinden sind zu wahren.
 Art. 110a * Regionale Zusammenarbeit
 1
 Der Kanton sieht besondere gemeinderechtliche Körperschaften für die verbindliche regionale Zusammenarbeit der Gemeinden vor.
-2
-
 Die Gesetzgebung legt die Aufgaben und das Gebiet der Körperschaften fest
 und regelt die Organisation und das Verfahren.
+2
+
 3
 
 Bildung und Auflösung einer Körperschaft bedürfen der Zustimmung der
 Mehrheit der Stimmenden und der Mehrheit der beteiligten Gemeinden.
-
-101.1
-
-32
-
-4
-
 Die Stimmberechtigten äussern ihren Willen in regionalen Abstimmungen.
 Stimmberechtigt sind die im Gebiet der Körperschaft wohnhaften, in kantonalen
 Angelegenheiten stimmberechtigten Personen.
+4
+
 Art. 111
 Organisation
 1
 Der Kanton regelt die Grundzüge der Gemeindeorganisation, die Finanzordnung sowie die kantonale Aufsicht.
-2
+
+33
+
+101.1
 
 Soweit das Gesetz nichts anderes vorsieht, unterliegen die Gemeinden den
 gleichen Haftungsbestimmungen wie der Kanton.
+2
 
 7.2 Besondere Bestimmungen
 7.2.1 Einwohnergemeinden
@@ -1747,26 +1770,26 @@ Art. 115
 Wahlen
 1
 Die Stimmberechtigten wählen den Gemeinderat und das Gemeindeparlament, falls das Organisationsreglement ein solches vorsieht.
-
-33
-
-101.1
-
-2
-
 Bei der Bestellung von Behörden ist auf die Vertretung der Minderheiten
 Rücksicht zu nehmen.
+2
+
 Art. 116
 Volksabstimmungen
 1
 Das Organisationsreglement unterliegt obligatorisch der Volksabstimmung.
 Das Gesetz bestimmt, welche Gegenstände zwingend im Organisationsreglement zu regeln sind.
-2
+
+101.1
+
+34
 
 Das Gesetz kann weitere grundlegende und wichtige Gegenstände bezeichnen, die den Stimmberechtigten obligatorisch zu unterbreiten sind. Gemeinden
 mit einem Gemeindeparlament können diese Gegenstände der fakultativen
 Volksabstimmung unterstellen. Die für das Referendum erforderliche Zahl der
 Unterschriften darf fünf Prozent der Stimmberechtigten nicht überschreiten.
+2
+
 Art. 117
 Initiativen
 1
@@ -1775,10 +1798,10 @@ die Änderung oder die Aufhebung von Reglementen oder Beschlüssen verlangen, di
 2
 
 Das Organisationsreglement kann weitere Gegenstände dem Initiativrecht unterstellen und die Zahl der erforderlichen Unterschriften herabsetzen.
-3
-
 Eine Initiative ist den Stimmberechtigten zu unterbreiten, wenn sie einen Gegenstand regelt, welcher der obligatorischen Volksabstimmung unterliegt, oder
 wenn ihr die zuständige Gemeindebehörde nicht zustimmt.
+3
+
 Art. 118
 Unterabteilungen
 1
@@ -1798,10 +1821,6 @@ Allgemeinheit ein.
 
 Sie nehmen ihre angestammten Aufgaben wahr.
 
-101.1
-
-34
-
 Art. 120
 Gemischte Gemeinden
 1
@@ -1810,9 +1829,12 @@ Eine gemischte Gemeinde entsteht durch die Vereinigung der Einwohnergemeinde mit
 
 Sie untersteht denselben Vorschriften wie die Einwohnergemeinde und erfüllt
 deren Aufgaben.
+Sie besorgt die bestimmungsgemässe Verwaltung des burgerlichen Vermögens.
 3
 
-Sie besorgt die bestimmungsgemässe Verwaltung des burgerlichen Vermögens.
+35
+
+101.1
 
 8 Landeskirchen und andere Religionsgemeinschaften
 8.1 Landeskirchen
@@ -1830,10 +1852,10 @@ Autonomie, Antragsrecht
 1
 Die Landeskirchen ordnen ihre inneren Angelegenheiten im Rahmen des
 kantonalen Rechts selbständig.
-2
-
 Sie ordnen das Stimmrecht ihrer Mitglieder in ihren eigenen sowie in den
 Angelegenheiten ihrer Kirchgemeinden.
+2
+
 3
 
 Sie haben ein Vorberatungs- und Antragsrecht in den sie betreffenden kantonalen und interkantonalen Angelegenheiten.
@@ -1858,10 +1880,6 @@ Ordnung.
 
 Der Austritt ist jederzeit durch schriftliche Erklärung möglich.
 
-35
-
-101.1
-
 Art. 125
 Kirchgemeinden
 1
@@ -1874,6 +1892,10 @@ Die Kirchgemeinden wählen ihre Geistlichen.
 3
 
 Sie sind zur Erhebung einer Kirchensteuer befugt.
+
+101.1
+
+36
 
 8.2 Israelitische Gemeinden und andere Religionsgemeinschaften
 Art. 126
@@ -1904,26 +1926,24 @@ Art. 129
 Totalrevision
 1
 Die Einleitung der Totalrevision wird durch das Volk beschlossen. Es entscheidet zudem, ob ein Verfassungsrat oder der Grosse Rat die Revision vorbereiten soll.
-2
-
 Soll die Totalrevision durch einen Verfassungsrat vorbereitet werden, so ist
 dieser nach den Vorschriften über die Wahl des Grossen Rates ohne Verzug
 zu wählen. Die Bestimmungen über die Unvereinbarkeiten und die Amtsdauer
 kommen nicht zur Anwendung. Der Verfassungsrat gibt sich eine Geschäftsordnung.
-
-101.1
-
-36
+2
 
 3
 
 Anstelle eines Eventualantrages gemäss Artikel 63 kann die Verfassungsvorlage auch Varianten enthalten, über die vorgängig oder gleichzeitig gesondert
 abzustimmen ist.
-4
-
 Lehnt das Volk die Vorlage ab, so erarbeitet der mit der Revision beauftragte
 Rat einen zweiten Entwurf. Wird auch dieser vom Volk abgelehnt, so fällt der
 Revisionsbeschluss dahin.
+4
+
+37
+
+101.1
 
 10 Übergangs- und Schlussbestimmungen
 Art. 130
@@ -1935,20 +1955,20 @@ Diese Verfassung tritt am 1. Januar 1995 in Kraft.
 Die neuen Ausgabenkompetenzen des Regierungsrates gemäss Artikel 89
 Absatz 2 gelten mit Annahme dieser Verfassung. Geschäfte, die der Regierungsrat bereits an den Grossen Rat überwiesen hat, werden nach bisherigem
 Recht behandelt.
-3
-
 Die Gesamterneuerungswahlen für den Regierungsrat finden im Jahr 1994
 gemäss den Vorschriften dieser Verfassung statt.
+3
+
 4
 
 Für Regierungsstatthalterinnen und Regierungsstatthalter, die zugleich als
 Gerichtspräsidentinnen oder Gerichtspräsidenten tätig sind, gilt Artikel 68 Absatz 2 erst mit Erlass der neuen Gesetzesbestimmungen über die Gerichtsorganisation, spätestens aber nach Ablauf der ordentlichen Amtsdauer am 31.
 Dezember 1998.
-5
-
 Artikel 117 über das Initiativrecht in den Gemeinden gilt erst nach Anpassung
 der entsprechenden Gemeindereglemente, spätestens aber am 1. Januar
 1997.
+5
+
 Art. 131
 Aufhebung bisherigen Rechts
 1
@@ -1958,28 +1978,28 @@ vom 1. März 1970 sowie die Verfassungsgrundlage für den Kanton Bern in seinen 
 2
 
 Bestimmungen des bisherigen Rechts, welche dieser Verfassung widersprechen, sind aufgehoben.
-
-37
-
-101.1
-
 Art. 132
 Beschränkte Weitergeltung von bisherigem Recht
 1
 Erlasse, die von einer nicht mehr zuständigen Behörde oder in einem nicht
 mehr zulässigen Verfahren geschaffen worden sind, bleiben vorläufig in Kraft.
 Änderungen richten sich nach dieser Verfassung.
+Wahl und Amtsdauer der Regierungspräsidentin oder des Regierungspräsidenten richten sich bis zum Erlass der gesetzlichen Bestimmungen nach Artikel 35 der bisherigen Verfassung.
 2
 
-Wahl und Amtsdauer der Regierungspräsidentin oder des Regierungspräsidenten richten sich bis zum Erlass der gesetzlichen Bestimmungen nach Artikel 35 der bisherigen Verfassung.
 3
 
 Artikel 49 bis 62 der bisherigen Verfassung über die Gerichtsbehörden gelten
 bis zur gesetzlichen Neuordnung, längstens aber bis 31. Dezember 1998.
-4
+
+101.1
+
+38
 
 Artikel 113 der bisherigen Verfassung über den Eid und das Gelübde gilt bis
 zum Erlass einer gesetzlichen Regelung weiter.
+4
+
 Art. 133
 Erlass neuen Rechts
 1
@@ -1994,11 +2014,11 @@ Volksrechte
 Das bisherige Recht ist massgebend für Initiativen, die vor dem 1. Januar
 1995 hinterlegt werden, sowie für Referenden, die sich gegen Vorlagen richten,
 welche vor diesem Datum verabschiedet werden.
-2
-
 Initiativen auf Teilrevision der bisherigen Verfassung, die bis zur Annahme
 der neuen Verfassung hinterlegt werden, wandelt der Grosse Rat in Vorlagen
 zur Teilrevision der neuen Verfassung um.
+2
+
 Art. 135
 Amtsbezirk Laufen
 1
@@ -2015,24 +2035,22 @@ Artikel 101a Absatz 2 findet auf die Staatsrechnung 2002 keine Anwendung.
 
 Diese Änderung gelangt erstmals für den Voranschlag 2003 zur Anwendung.
 
-101.1
-
-38
-
 T2 Übergangsbestimmung der Änderung vom 24.02.2008
 Art. T2-1
 1
 Diese Änderung gelangt erstmals für den Voranschlag 2009 und den Aufgaben- und Finanzplan 2010–2012 sowie den Geschäftsbericht 2009 zur Anwendung.
 
+39
 Bern, 10. November 1992
 
+101.1
 Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
 Der Staatsschreiber: Nuspliger
 
-39
-
 101.1
+
+40
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2077,6 +2095,7 @@ Beschluss
 26.09.2021
 15.05.2022
 15.05.2022
+12.03.2023
 
 Inkrafttreten
 01.01.1995
@@ -2120,6 +2139,7 @@ Inkrafttreten
 26.09.2021
 15.05.2022
 15.05.2022
+01.01.2024
 
 Element
 Erlass
@@ -2163,6 +2183,7 @@ Titel 3.1
 Art. 31a
 Art. 63 Abs. 2
 Art. 63 Abs. 3
+Erlasstitel
 
 Änderung
 Erstfassung
@@ -2204,6 +2225,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 
@@ -2249,14 +2271,223 @@ BAG-Fundstelle
 21-095
 22-049
 22-049
+23-059
+
+41
+Beschluss
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+
+101.1
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Element
+Art. 68 Abs. 1, b
+Art. 68 Abs. 1, c1
+Art. 68 Abs. 2
+Art. 68 Abs. 4
+Art. 76 Abs. 1, e
+Art. 77 Abs. 1, e
+Art. 77 Abs. 1, f
+Art. 78 Abs. 1
+Art. 78 Abs. 1, a
+Art. 78 Abs. 1, b
+Art. 78 Abs. 2
+Art. 83a
+Titel 5.5
+Art. 97 Abs. 1
+Art. 97 Abs. 1a
+Art. 97 Abs. 3
+Art. 97a
+Art. 98 Abs. 1, a
+Art. 98 Abs. 1, b
+Art. 98 Abs. 1, c
+Art. 98 Abs. 2
+Art. 99 Abs. 1, a
+Art. 99 Abs. 1, b
+Art. 99 Abs. 1, c
+Art. 99 Abs. 1, d
+Art. 99 Abs. 1a
+Art. 99 Abs. 2
+Art. 100a
+Art. 68 Abs. 1a
+Art. 101a
+Art. 101a Abs. 1
+Art. 101a Abs. 2
+Art. 101a Abs. 3
+Art. 101a Abs. 4
+Art. 101a Abs. 5
+Art. 101b Abs. 2
+Art. 101b Abs. 3
+Art. 101b Abs. 4
+Art. 101b Abs. 5
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-060
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
 
 101.1
 
-40
+42
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
 Art. 3 Abs. 2
 Art. 5 Abs. 1
 Art. 6 Abs. 2
@@ -2271,25 +2502,243 @@ Art. 62 Abs. 1, f
 Art. 62 Abs. 1, f
 Art. 63 Abs. 2
 Art. 63 Abs. 3
+Art. 68 Abs. 1, b
 Art. 68 Abs. 1, c
+Art. 68 Abs. 1, c1
+Art. 68 Abs. 1a
+Art. 68 Abs. 2
+Art. 68 Abs. 4
 Art. 72
 Art. 73 Abs. 2
 Art. 73 Abs. 3
 Art. 73 Abs. 4
 Art. 75 Abs. 1
 Art. 76 Abs. 1, b
+Art. 76 Abs. 1, e
+Art. 77 Abs. 1, e
+Art. 77 Abs. 1, f
+Art. 78 Abs. 1
+Art. 78 Abs. 1, a
+Art. 78 Abs. 1, b
+Art. 78 Abs. 2
 Art. 79 Abs. 1, f
+Art. 83a
 Art. 89 Abs. 1
 Art. 93
+Titel 5.5
+Art. 97 Abs. 1
+Art. 97 Abs. 1a
+
+Beschluss
+06.06.1993
+12.03.2023
+24.09.2006
+24.09.2006
+24.09.2006
+24.09.2006
+24.11.2013
+24.11.2013
+24.11.2013
+26.09.2021
+26.09.2021
+22.09.2002
+22.09.2002
+24.02.2008
+15.05.2022
+15.05.2022
+12.03.2023
+24.09.2006
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+22.09.2002
+22.09.2002
+22.09.2002
+30.11.2008
+24.02.2008
+24.02.2008
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+25.09.2005
+12.03.2023
+24.02.2008
+24.09.2006
+12.03.2023
+12.03.2023
+12.03.2023
+
+Inkrafttreten
+01.01.1995
+01.01.2024
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+11.12.2013
+11.12.2013
+11.12.2013
+26.09.2021
+26.09.2021
+01.06.2006
+01.06.2006
+01.01.2008
+15.05.2022
+15.05.2022
+01.01.2024
+01.01.2010
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2010
+01.01.2008
+01.01.2008
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2006
+01.01.2024
+01.01.2008
+01.01.2010
+01.01.2024
+01.01.2024
+01.01.2024
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+94-1
+23-059
+09-83
+09-83
+09-83
+09-83
+14-4 | 15-60
+14-4 | 15-60
+14-4 | 15-60
+21-095
+21-095
+04-9
+04-9
+08-58 | 09-14
+22-049
+22-049
+23-059
+09-83
+23-059
+23-060
+23-059
+23-059
+04-9
+04-9
+04-9
+09-84 | 10-14
+08-58 | 09-14
+08-58 | 09-14
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+05-115
+23-059
+08-58 | 09-14
+09-83
+23-059
+23-059
+23-059
+
+43
+Element
 Art. 97 Abs. 3
+Art. 97 Abs. 3
+Art. 97a
+Art. 98 Abs. 1, a
+Art. 98 Abs. 1, b
+Art. 98 Abs. 1, c
+Art. 98 Abs. 2
+Art. 99 Abs. 1, a
 Art. 99 Abs. 1, b
+Art. 99 Abs. 1, b
+Art. 99 Abs. 1, c
+Art. 99 Abs. 1, d
+Art. 99 Abs. 1a
+Art. 99 Abs. 2
+Art. 100a
 Art. 101a
 Art. 101a
+Art. 101a
+Art. 101a Abs. 1
+Art. 101a Abs. 2
 Art. 101a Abs. 2
 Art. 101a Abs. 3
+Art. 101a Abs. 3
+Art. 101a Abs. 4
 Art. 101a Abs. 4
 Art. 101a Abs. 5
+Art. 101a Abs. 5
 Art. 101b
+Art. 101b Abs. 2
+Art. 101b Abs. 3
+Art. 101b Abs. 4
+Art. 101b Abs. 5
 Art. 101c
 Art. 108 Abs. 2
 Art. 108 Abs. 3
@@ -2298,41 +2747,40 @@ Art. 108 Abs. 5
 Art. 110a
 Art. 113 Abs. 3
 
+101.1
 Beschluss
-06.06.1993
 24.09.2006
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
 24.09.2006
-24.09.2006
-24.09.2006
-24.11.2013
-24.11.2013
-24.11.2013
-26.09.2021
-26.09.2021
-22.09.2002
-22.09.2002
-24.02.2008
-15.05.2022
-15.05.2022
-24.09.2006
-22.09.2002
-22.09.2002
-22.09.2002
-30.11.2008
-24.02.2008
-24.02.2008
-25.09.2005
-24.02.2008
-24.09.2006
-24.09.2006
-24.09.2006
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
 03.03.2002
 24.02.2008
+18.06.2023
+18.06.2023
 24.02.2008
+18.06.2023
 24.02.2008
+18.06.2023
 24.02.2008
+18.06.2023
 24.02.2008
+18.06.2023
 24.02.2008
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
 24.02.2008
 23.09.2012
 23.09.2012
@@ -2342,40 +2790,38 @@ Beschluss
 23.09.2012
 
 Inkrafttreten
-01.01.1995
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-11.12.2013
-11.12.2013
-11.12.2013
-26.09.2021
-26.09.2021
-01.06.2006
-01.06.2006
-01.01.2008
-15.05.2022
-15.05.2022
-01.01.2010
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2010
-01.01.2008
-01.01.2008
-01.06.2006
-01.01.2008
-01.01.2010
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.05.2002
 01.01.2008
+01.01.2024
+01.01.2024
 01.01.2008
+01.01.2024
 01.01.2008
+01.01.2024
 01.01.2008
+01.01.2024
 01.01.2008
+01.01.2024
 01.01.2008
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2008
 01.01.2013
 01.01.2013
@@ -2385,39 +2831,37 @@ Inkrafttreten
 01.01.2013
 
 Änderung
-Erstfassung
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
+aufgehoben
+aufgehoben
+eingefügt
 geändert
 eingefügt
+eingefügt
+Titel geändert
 Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -2428,40 +2872,38 @@ eingefügt
 geändert
 
 BAG-Fundstelle
-94-1
-09-83
-09-83
-09-83
-09-83
-14-4 | 15-60
-14-4 | 15-60
-14-4 | 15-60
-21-095
-21-095
-04-9
-04-9
-08-58 | 09-14
-22-049
-22-049
-09-83
-04-9
-04-9
-04-9
-09-84 | 10-14
-08-58 | 09-14
-08-58 | 09-14
-05-115
-08-58 | 09-14
-09-83
 10-58
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
 10-58
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
 02-33 | 03-57
 08-58 | 09-14
+23-048
+23-048
 08-58 | 09-14
+23-048
 08-58 | 09-14
+23-048
 08-58 | 09-14
+23-048
 08-58 | 09-14
+23-048
 08-58 | 09-14
+23-048
+23-048
+23-048
+23-048
 08-58 | 09-14
 12-82 | 14-93
 12-82 | 14-93
@@ -2469,7 +2911,3 @@ BAG-Fundstelle
 12-82 | 14-93
 07-102 | 09-37
 12-82 | 14-93
-
-41
-
-101.1

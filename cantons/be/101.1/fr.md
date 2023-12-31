@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "fr"
-version: "2022-05-15"
-source: "https://www.lexfind.ch/tolv/219630/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 101.1
 
 Constitution
-du canton de Berne (ConstC1))
-du 06.06.1993 (état au 15.05.2022)
+du canton de Berne * (ConstC)
+du 06.06.1993 (état au 01.01.2024)
 
 Dans l'intention de protéger la liberté et le droit et d'aménager une collectivité
 dans laquelle tous vivent solidairement et sont conscients de leur responsabilité envers la création,
@@ -34,10 +34,10 @@ Art. 2
 Rapport avec la Confédération et les autres cantons
 1
 Le canton de Berne est l'un des Etats de la Confédération suisse.
-2
-
 Il coopère avec la Confédération et les autres cantons et se considère comme
 un lien entre la Suisse romande et la Suisse alémanique.
+2
+
 Art. 3
 Territoire cantonal
 1
@@ -46,10 +46,10 @@ Le canton de Berne comprend le territoire qui lui est garanti par la Confédéra
 
 Il est divisé en régions administratives, en arrondissements administratifs, en
 districts et en communes. *
-3
-
 Des organisations régionales peuvent être créées pour accomplir des tâches
 particulières.
+3
+
 Art. 4
 Minorités
 1
@@ -57,9 +57,6 @@ Il est tenu compte des besoins des minorités linguistiques, culturelles et rég
 2
 
 A cet effet, des compétences particulières peuvent être attribuées à ces minorités.
-1)
-
-Abréviation non officielle
 * Tableaux des modifications à la fin du document
 94-1
 
@@ -163,11 +160,11 @@ Egalité de droit
 L'égalité de droit est garantie. Toute discrimination, notamment en raison de
 la race, de la couleur, du sexe, de la langue, de l'origine, du mode de vie et des
 convictions politiques ou religieuses, est absolument interdite.
-2
-
 Hommes et femmes sont égaux en droit. Ils ont droit à la même formation, à
 un salaire égal pour un travail de valeur égale ainsi qu'au même accès à la
 fonction publique et aux établissements publics de formation.
+2
+
 3
 
 Le canton et les communes encouragent la réalisation de l'égalité de fait entre
@@ -193,10 +190,10 @@ et psychique ainsi que la liberté de mouvement.
 
 La torture ainsi que les peines et traitements inhumains ou dégradants sont
 absolument interdits.
-3
-
 Toute personne a droit au respect de sa vie privée, de son domicile, de sa
 correspondance et des relations qu'elle établit au moyen des télécommunications.
+3
+
 Art. 13
 Mariage et autres formes de vie en commun
 1
@@ -209,10 +206,10 @@ Art. 14
 Liberté de conscience et de croyance
 1
 La liberté de conscience et de croyance de même que son exercice sont garantis.
-2
-
 Il est absolument interdit de contraindre une personne à un acte religieux ou
 de l'obliger à professer sa foi ou ses convictions philosophiques.
+2
+
 Art. 15
 Liberté de la langue
 1
@@ -230,10 +227,10 @@ par la parole, l'écriture et l'image ou d'une autre manière.
 
 La censure préalable est absolument interdite sauf dans le cadre des rapports
 de droit spéciaux.
-3
-
 Toute personne a le droit de consulter les documents officiels, pour autant
 qu'aucun intérêt public ou privé prépondérant ne s'y oppose.
+3
+
 Art. 18
 Protection des données
 1
@@ -244,11 +241,11 @@ qui sont inadéquates ou inutiles.
 
 101.1
 
-2
-
 Les autorités ne peuvent traiter des données personnelles que s'il existe une
 base légale et pour autant que ces données sont nécessaires et adéquates à
 l'accomplissement de leurs tâches.
+2
+
 3
 
 Elles s'assurent que les données traitées sont exactes et elles les protègent
@@ -258,9 +255,9 @@ Liberté de réunion et d'association
 1
 Toute personne peut librement organiser une réunion ou y participer, créer
 une association ou en devenir membre; nul ne peut y être contraint.
+La loi ou un règlement communal peut soumettre à autorisation les manifestations sur le domaine public. Les manifestations seront autorisées si un déroulement ordonné paraît assuré et que l'atteinte portée aux intérêts des autres usagers semble supportable.
 2
 
-La loi ou un règlement communal peut soumettre à autorisation les manifestations sur le domaine public. Les manifestations seront autorisées si un déroulement ordonné paraît assuré et que l'atteinte portée aux intérêts des autres usagers semble supportable.
 Art. 20
 Droit de pétition
 1
@@ -307,10 +304,10 @@ La propriété est garantie et, en tant qu'institution, intangible.
 2
 
 Une indemnité pleine et entière est due en cas d'expropriation ou de restriction de la propriété équivalant à une expropriation.
-3
-
 Le canton et les communes créent des conditions propices à une large répartition de la propriété foncière privée, en particulier afin que celle-ci soit utilisée
 par la personne qui la détient.
+3
+
 Art. 25
 Garanties en cas de privation de liberté
 1
@@ -320,13 +317,13 @@ prévus par la loi.
 
 Toute personne privée de liberté sera aussitôt instruite, dans une langue
 qu'elle comprend, des raisons de cette privation et des droits qui lui appartiennent. Elle a le droit de faire informer ses proches dès que possible.
-3
-
 Toute personne qui, soupçonnée d'un délit, est appréhendée par la police
 sera traduite dans le plus bref délai devant une autorité judiciaire qui l'entendra
 et statuera sur la continuation de la privation de liberté. Si la personne est
 maintenue en détention, elle a le droit d'être jugée dans un délai raisonnable
 ou d'être libérée.
+3
+
 4
 
 Toute personne privée de liberté a le droit
@@ -351,27 +348,26 @@ Protection juridique
 1
 Toute personne a un droit intangible à ce que sa cause soit entendue par des
 juges indépendants, impartiaux et établis par la loi.
-2
-
 Les parties ont dans toute procédure le droit d'être entendues, de consulter le
 dossier de leur cause et d'obtenir dans un délai raisonnable une décision motivée avec indication des voies de recours.
+2
 
 7
 
 101.1
 
+Les personnes dépourvues des ressources nécessaires ont droit à l'assistance judiciaire gratuite.
 3
 
-Les personnes dépourvues des ressources nécessaires ont droit à l'assistance judiciaire gratuite.
 4
 
 Toute personne est présumée innocente tant qu'elle n'a pas été condamnée
 par un jugement entré en force de chose jugée. En cas de doute, la décision
 sera favorable à la personne prévenue.
-5
-
 Il est absolument interdit de condamner une personne pour une action ou une
 omission qui n'était pas punissable au moment où elle a été commise.
+5
+
 Art. 27
 Champ d'application des droits fondamentaux
 1
@@ -379,10 +375,10 @@ Les droits fondamentaux doivent être réalisés dans l'ensemble de l'ordre juri
 2
 
 Quiconque assume une tâche publique doit respecter les droits fondamentaux et contribuer à leur réalisation.
-3
-
 Les droits fondamentaux appartiennent également aux personnes étrangères
 à moins que le droit fédéral ne l'exclue.
+3
+
 4
 
 Les personnes mineures et celles qui sont interdites peuvent, lorsqu'elles sont
@@ -394,16 +390,16 @@ Restrictions et essence des droits fondamentaux
 Toute restriction d'un droit fondamental nécessite une base dans la loi. Le
 contenu, le but et l'étendue des restrictions seront déterminés avec suffisamment de précision. Est réservé le cas d'un danger grave, imminent et manifeste, en particulier lorsque sont en cause la vie et la santé d'êtres humains,
 l'exercice des droits démocratiques ou un dommage irréparable pour l'environnement.
+Un droit fondamental ne peut être restreint que si la protection d'un intérêt pu blic prépondérant ou d'un droit fondamental d'autrui le justifie.
 2
 
-Un droit fondamental ne peut être restreint que si la protection d'un intérêt pu blic prépondérant ou d'un droit fondamental d'autrui le justifie.
 3
-4
 
 Toute restriction doit être proportionnée au but poursuivi.
 
 L'essence des droits fondamentaux est intangible. Elle se compose notamment des garanties que la présente Constitution déclare intangibles ou dont
 elle interdit de manière absolue toute restriction.
+4
 
 101.1
 
@@ -419,9 +415,8 @@ qu'aux soins médicaux essentiels.
 
 Tout enfant a droit d'être protégé, assisté et encadré. Il a droit à une formation
 scolaire gratuite qui corresponde à ses aptitudes.
-3
-
 Les victimes d'infractions graves ont droit à une aide qui leur permette de sur monter leurs difficultés.
+3
 
 2.3 Buts sociaux
 Art. 30
@@ -461,35 +456,34 @@ Art. 31
 Protection de l'environnement
 1
 L'environnement naturel sera préservé et assaini pour les générations présentes et à venir. Les activités étatiques et privées lui nuiront le moins possible.
-2
-
 Les bases naturelles de la vie ne peuvent être mises à contribution que dans
 la mesure où leur durabilité reste garantie.
+2
+
 3
 
 Le canton et les communes protègent l'homme et l'environnement naturel
 contre les atteintes nuisibles ou incommodantes qui leur sont portées. Le canton les protège aussi contre les dangers potentiels du génie génétique et des
 produits qui en sont dérivés.
+Le canton et les communes protègent la faune et la flore ainsi que leurs biotopes.
 4
 
-Le canton et les communes protègent la faune et la flore ainsi que leurs biotopes.
 5
 
 Les coûts des mesures de protection de l'environnement sont en règle générale mis à la charge des personnes qui les ont rendues nécessaires.
 Art. 31a * Protection du climat
 1
 Le canton et les communes s'engagent activement à circonscrire le changement climatique et ses effets néfastes.
-2
-
 Ils font le nécessaire dans le cadre de leurs attributions pour atteindre la neutralité climatique d’ici à 2050 et renforcent la capacité d’adaptation aux effets
 néfastes du changement climatique.
+2
+
 3
 
 Les mesures de protection du climat visent dans l’ensemble un renforcement
 de l’économie et doivent être acceptables tant sous l’angle social que sous celui de l’environnement. Elles prévoient notamment des instruments de promotion de l’innovation et de la technologie.
-4
-
 Le canton et les communes orientent dans l’ensemble les flux financiers publics vers un développement neutre du point de vue climatique et résilient au changement climatique.
+4
 
 101.1
 
@@ -521,9 +515,9 @@ Le canton et les communes veillent à ce que les transports soient sûrs et éco
 
 Ils encouragent les transports publics et l'adoption de moyens de transport
 respectueux de l'environnement.
+Les besoins du trafic non motorisé sont pris en considération lors de l'aménagement de l'infrastructure routière.
 3
 
-Les besoins du trafic non motorisé sont pris en considération lors de l'aménagement de l'infrastructure routière.
 4
 
 Dans l'exercice des tâches qui leur incombent, le canton et les communes
@@ -532,9 +526,9 @@ Art. 35
 Approvisionnement en eau et en énergie
 1
 Le canton et les communes assurent l'approvisionnement en eau.
+Ils prennent des mesures afin que l'approvisionnement en énergie soit respectueux de l'environnement, économique et suffisant. Ils encouragent l'utilisation d'énergies renouvelables.
 2
 
-Ils prennent des mesures afin que l'approvisionnement en énergie soit respectueux de l'environnement, économique et suffisant. Ils encouragent l'utilisation d'énergies renouvelables.
 3
 
 Ils s'emploient à promouvoir une utilisation rationnelle et économe de l'eau et
@@ -564,9 +558,9 @@ Aide sociale
 1
 Le canton et les communes prennent soin des personnes dans le besoin en
 collaboration avec des organisations publiques et privées.
+Ils encouragent la prévoyance et l'entraide, combattent les causes de la pauvreté et préviennent les situations de détresse sociale.
 2
 
-Ils encouragent la prévoyance et l'entraide, combattent les causes de la pauvreté et préviennent les situations de détresse sociale.
 3
 
 Ils peuvent compléter les prestations sociales de la Confédération.
@@ -583,9 +577,9 @@ Le canton encourage la sécurité au travail et la médecine du travail.
 3
 
 Le canton et les communes ne prennent pas parti lorsque les partenaires sociaux recourent à des mesures de lutte qui sont licites.
+Ils encouragent les mesures qui permettent de concilier une activité professionnelle avec une tâche d'encadrement.
 4
 
-Ils encouragent les mesures qui permettent de concilier une activité professionnelle avec une tâche d'encadrement.
 Art. 40
 Logement
 1
@@ -604,16 +598,15 @@ Le canton et les communes protègent la santé de la population et encouragent l
 Le canton garantit l'emploi efficace et économique des ressources publiques
 grâce à la planification et à un système de financement judicieux. Il assure la
 coordination avec les institutions privées.
+Le canton et les communes encouragent l'aide et les soins à domicile. Ils soutiennent les mesures efficaces en matière de prévention de la toxicomanie.
 3
 
-Le canton et les communes encouragent l'aide et les soins à domicile. Ils soutiennent les mesures efficaces en matière de prévention de la toxicomanie.
 4
 
 Le canton encourage les médecines douces.
 
-5
-
 Il exerce la surveillance sur les institutions publiques et privées, les professions sanitaires et le secteur pharmaceutique.
+5
 
 3.7 Formation et recherche
 Art. 42
@@ -630,10 +623,10 @@ Ecoles
 1
 Le canton et les communes entretiennent des jardins d'enfants et des écoles.
 L'enseignement respecte la neutralité confessionnelle et politique.
-2
-
 Le canton et les communes peuvent allouer des subsides aux écoles privées
 qui assument des tâches publiques.
+2
+
 3
 
 Le canton règle la surveillance sur les écoles privées et sur l'enseignement
@@ -647,9 +640,9 @@ Une université et des hautes écoles spécialisées sont entretenues par le can
 
 101.1
 
+Elles contribuent au développement de la connaissance scientifique par l'enseignement et la recherche et fournissent des services.
 2
 
-Elles contribuent au développement de la connaissance scientifique par l'enseignement et la recherche et fournissent des services.
 Art. 45
 Autres tâches
 1
@@ -657,9 +650,8 @@ Le canton et les communes soutiennent la formation professionnelle et la formati
 2
 
 Le canton facilite la formation par des subsides ou par d'autres mesures visant à promouvoir l'égalité des chances.
-3
-
 Le canton favorise la collaboration et la coordination dans le système éducatif.
+3
 
 3.8 Médias
 Art. 46
@@ -697,9 +689,9 @@ performante et équilibrée du point de vue structurel et régional.
 
 14
 
+Ils visent à maintenir de petites et moyennes entreprises viables et à conserver un réseau finement ramifié de commerces de détail.
 2
 
-Ils visent à maintenir de petites et moyennes entreprises viables et à conserver un réseau finement ramifié de commerces de détail.
 Art. 51
 Agriculture et sylviculture
 1
@@ -709,9 +701,9 @@ performantes et respectueuses de l'environnement.
 
 Il soutient les entreprises agricoles familiales, favorise l'exploitation directe
 par le propriétaire et encourage les méthodes d'exploitation proches des processus naturels.
+Il assure la conservation des forêts dans leurs fonctions protectrice, économique et sociale.
 3
 
-Il assure la conservation des forêts dans leurs fonctions protectrice, économique et sociale.
 Art. 52
 Régales
 1
@@ -727,10 +719,10 @@ la régale des mines, y compris le droit d'exploiter l'énergie géothermique,
 les régales de la chasse et de la pêche.
 2
 Les droits privés existants sont réservés.
-3
-
 Les droits régaliens confèrent au canton un droit exclusif d'utilisation. Il peut
 concéder ce droit aux communes ou à des personnes privées.
+3
+
 Art. 53
 Banque cantonale
 1
@@ -907,21 +899,20 @@ Procédure
 1
 Un projet soumis au vote populaire est accepté lorsqu'il a recueilli la majorité
 des suffrages valablement exprimés dans le canton.
-2
-
 Le Grand Conseil peut joindre un projet alternatif à tout projet soumis à la votation facultative ou obligatoire. Si le vote populaire a lieu et si aucun projet populaire selon l'alinéa 3 n’est soumis, le corps électoral se prononce sur le projet
 principal et sur le projet alternatif. Si, en cas de votation facultative, le vote populaire n'est pas demandé ou si un projet populaire est soumis, le projet alternatif est caduc. *
+2
 
 101.1
 
 18
 
-3
-
 10'000 citoyens et citoyennes peuvent proposer un projet populaire dans les
 trois mois qui suivent la publication d'un projet de loi ou d'arrêté de principe. Le
 projet populaire a également la valeur d'une demande de vote populaire sur le
 projet du Grand Conseil. *
+3
+
 4
 
 Lorsqu'un projet alternatif ou un projet populaire est présenté, le vote a lieu
@@ -955,9 +946,9 @@ Séparation des pouvoirs
 Les autorités sont organisées selon le principe de la séparation des pouvoirs.
 Aucune autorité n'a le droit d'user de la puissance de l'Etat sans contrôle et de
 manière illimitée.
+Quiconque assume une tâche publique est soumis à la Constitution et à la législation.
 2
 
-Quiconque assume une tâche publique est soumis à la Constitution et à la législation.
 3
 
 Les autorités de justice n'appliquent pas les actes normatifs cantonaux qui
@@ -972,10 +963,10 @@ la Constitution ou la loi ne prévoit pas de conditions supplémentaires.
 
 101.1
 
-2
-
 La loi règle les conditions d'éligibilité des membres des autres autorités et les
 conditions de nomination du personnel de l'administration cantonale.
+2
+
 3
 
 Les rapports de service sont régis par la législation.
@@ -985,25 +976,28 @@ Incompatibilités, récusation
 1
 Ne peuvent être simultanément membres du Grand Conseil
 a
-b
-c*
-
 les membres du Conseil-exécutif,
-les membres des autorités judiciaires cantonales,
-le personnel de l’administration centrale et de l’administration décentralisée du canton,
+b * les membres des autorités judiciaires cantonales et du Ministère public,
+c * le personnel de l’administration centrale et de l’administration décentralisée du canton,
+c1 * le personnel des autorités judiciaires et du Ministère public,
 d
 les personnes assumant d'autres fonctions déclarées incompatibles par la
 loi.
+1a
+Dans des cas motivés, la loi peut prévoir des exceptions à l’alinéa 1, lettre
+c. *
 2
-Les membres d'une autorité judiciaire cantonale ne peuvent pas simultanément être membres du Conseil-exécutif, ni appartenir à l'administration cantonale.
+
+Les membres d'une autorité judiciaire cantonale ou du Ministère public ne
+peuvent pas simultanément être membres du Conseil-exécutif, ni appartenir à
+l'administration centrale ou décentralisée du canton. *
+Il est interdit aux membres du Conseil-exécutif de siéger à l'Assemblée fédérale.
 3
 
-Il est interdit aux membres du Conseil-exécutif de siéger à l'Assemblée fédérale.
 4
 
-Les membres des autorités ainsi que les agents et agentes de l'administration
-cantonale doivent se récuser lorsque sont traitées des affaires qui les
-concernent directement.
+Les membres des autorités ainsi que le personnel de l'administration cantonale, des autorités judiciaires et du Ministère public doivent se récuser lorsque
+sont traitées des affaires qui les concernent directement. *
 Art. 69
 Délégation
 1
@@ -1011,31 +1005,31 @@ Les compétences du corps électoral peuvent être déléguées au Grand
 Conseil et au Conseil-exécutif à condition que la délégation soit limitée à un
 domaine déterminé et soit prévue par une loi qui en fixe le cadre. Elles ne
 peuvent être déléguées directement à aucune autre autorité.
+Les compétences du Grand Conseil peuvent être déléguées au Conseil-exécutif aux mêmes conditions.
 2
 
-Les compétences du Grand Conseil peuvent être déléguées au Conseil-exécutif aux mêmes conditions.
 3
 
 Le Conseil-exécutif peut déléguer ses compétences à d'autres organes
 lorsque la loi l'y habilite. Il peut déléguer les compétences des Directions sans
 y être habilité par la loi.
-4
+
+101.1
+
+20
 
 Les normes fondamentales et importantes du droit cantonal sont édictées
 dans la forme de la loi. Il s'agit en particulier des normes pour lesquelles la
 Constitution exige expressément la forme de la loi ainsi que des normes
+4
+
 a
-
-qui fixent les grandes lignes du statut juridique des particuliers;
-
-101.1
 b
 c
 d
 e
 
-20
-
+qui fixent les grandes lignes du statut juridique des particuliers;
 qui fixent l'objet des contributions publiques, le principe de leur calcul et le
 cercle des personnes qui y sont assujetties, à l'exception des émoluments
 peu élevés;
@@ -1056,10 +1050,9 @@ l'exercice de la puissance publique.
 2
 
 Les autres cas de responsabilité sont régis par la loi. Celle-ci détermine également la responsabilité des autorités et du personnel cantonal.
-3
-
 La loi fixe les conditions auxquelles le canton répond aussi du dommage que
 ses organes ont causé de manière licite.
+3
 
 5.2 Grand Conseil
 Art. 72 *
@@ -1075,19 +1068,18 @@ Le Grand Conseil est élu selon le mode proportionnel.
 
 La loi fixe le découpage des cercles électoraux. *
 
-3
-
 Les mandats sont attribués aux cercles électoraux proportionnellement au
 nombre d'habitants. Douze mandats sont garantis au cercle électoral du Jura
 bernois. Une représentation équitable doit être garantie à la minorité de langue
 française du cercle électoral de Bienne-Seeland. *
-4
-
-Les sièges sont répartis entre les listes en fonction des suffrages de parti obtenus dans les cercles électoraux. *
+3
 
 21
 
 101.1
+
+Les sièges sont répartis entre les listes en fonction des suffrages de parti obtenus dans les cercles électoraux. *
+4
 
 Art. 74
 Compétences législatives
@@ -1119,13 +1111,14 @@ a
 b*
 c
 d
-e
+e*
 
 le budget,
 le rapport de gestion,
 la quotité de l'impôt,
 le cadre d'un nouvel endettement,
-les dépenses qui ne sont pas de la compétence du Conseil-exécutif.
+les dépenses qui ne sont pas de la compétence du Conseil-exécutif ou de
+la Direction administrative de la magistrature.
 
 Art. 77
 Compétences électorales
@@ -1140,23 +1133,26 @@ le président ou la présidente du Grand Conseil;
 le président ou la présidente du Conseil-exécutif;
 le chancelier ou la chancelière d'Etat;
 le président ou la présidente de la Cour suprême et celui ou celle du Tribunal administratif;
-e
-les autres membres des tribunaux, dans la mesure où cette compétence
-n'est pas attribuée au corps électoral;
-f
-le procureur général ou la procureure générale.
+e * les autres membres des tribunaux, dans la mesure où la loi n'en dispose
+pas autrement;
+f * le procureur général ou la procureure générale ainsi que les procureurs
+généraux suppléants ou les procureures générales suppléantes.
 2
 La loi peut le charger d'élire d'autres autorités.
-Art. 78
-Surveillance
-1
-Le Grand Conseil exerce la surveillance sur le Conseil-exécutif et sur la gestion des tribunaux suprêmes ainsi que la haute surveillance sur l'administration
-et sur les autres organisations chargées de tâches publiques.
 
 101.1
 
 22
 
+Art. 78
+Surveillance
+1
+Le Grand Conseil exerce la surveillance sur *
+a * le Conseil-exécutif,
+b * la gestion de la Direction administrative de la magistrature, des tribunaux
+suprêmes et du Parquet général.
+2
+Il exerce la haute surveillance sur l'administration et sur les autres organisations chargées de tâches publiques. *
 Art. 79
 Autres compétences
 1
@@ -1192,14 +1188,18 @@ Art. 81
 Commissions et groupes
 1
 Le Grand Conseil peut constituer des commissions afin de préparer ses délibérations.
+Il peut leur déléguer la compétence de prendre certaines décisions qui lui in combent. Il conserve cependant le pouvoir d'évoquer une affaire déterminée.
 2
 
-Il peut leur déléguer la compétence de prendre certaines décisions qui lui in combent. Il conserve cependant le pouvoir d'évoquer une affaire déterminée.
-3
+23
+
+101.1
 
 Afin que les commissions puissent accomplir leurs tâches, la loi leur attribue
 un droit particulier d'obtenir des renseignements, de consulter des documents
 et de mener des enquêtes.
+3
+
 4
 
 Les membres du Grand Conseil peuvent constituer des groupes.
@@ -1210,25 +1210,20 @@ Statut des membres du Grand Conseil
 Les membres du Grand Conseil délibèrent et votent sans instructions. Sous
 réserve du secret professionnel, ils rendent publics les liens particuliers qui les
 rattachent à des intérêts privés et publics.
-
-23
-
-101.1
-
-2
-
 Ils s'expriment librement au parlement. Ils ne peuvent être poursuivis que
 dans les cas prévus par la loi.
+2
+
 3
 
 Ils peuvent déposer une initiative et faire les interventions spécifiées dans la
 loi.
-4
-
 Ils disposent, vis-à-vis de l'administration et dans le cadre fixé par la loi, d'un
 droit particulier d'obtenir des renseignements et de consulter des documents.
 Le président ou la présidente du Grand Conseil peut en tout temps consulter
 les dossiers du Conseil-exécutif.
+4
+
 Art. 83
 Statut du Conseil-exécutif devant le Grand Conseil
 1
@@ -1242,14 +1237,34 @@ Il participe aux séances du Grand Conseil avec voix consultative.
 
 Il peut se faire représenter par ses membres.
 
+Art. 83a *
+
+Statut de la Direction administrative de la magistrature devant le
+Grand Conseil
+1
+La Direction administrative de la magistrature a le droit de soumettre au
+Grand Conseil des propositions concernant les affaires prévues par la loi.
+2
+
+Elle participe aux séances du Grand Conseil avec voix consultative lors du
+traitement de ces affaires.
+3
+
+La loi règle la participation du Conseil-exécutif à la préparation des affaires.
+
 5.3 Conseil-exécutif
 Art. 84
 Composition
 1
 Le Conseil-exécutif se compose de sept membres.
-2
+
+101.1
+
+24
 
 Un siège est garanti au Jura bernois. Est éligible tout citoyen et toute citoyenne de langue française qui réside dans le district de Courtelary, de Moutier ou de La Neuveville.
+2
+
 Art. 85
 Election et durée de fonction
 1
@@ -1265,19 +1280,13 @@ L'ensemble du territoire cantonal forme un seul cercle électoral.
 Sous réserve du siège garanti au Jura bernois, sont élus au Conseil-exécutif,
 
 a
-b
 
 au premier tour de scrutin, dans l'ordre du nombre de suffrages, les candidats et les candidates qui ont obtenu la majorité absolue des suffrages
 valablement exprimés;
+b
 au scrutin de ballottage, les candidats et les candidates qui ont obtenu le
 plus grand nombre de suffrages.
-
-101.1
-
-24
-
 4
-
 Les suffrages recueillis par les candidats et les candidates du Jura bernois
 sont comptés séparément à l'échelle du canton et à celle du Jura bernois. Le
 siège garanti au Jura bernois est attribué au candidat ou à la candidate qui obtient la moyenne géométrique la plus élevée. L'élection au premier tour exige
@@ -1291,18 +1300,22 @@ Direction de l'administration
 1
 Le Conseil-exécutif dirige l'administration. Il partage les Directions entre ses
 membres. Chaque membre du gouvernement est à la tête d'une ou de plusieurs Directions.
-2
-
 Il organise l'administration de manière appropriée dans le cadre de la Constitution et de la loi. Il veille à ce que l'administration agisse conformément au
 droit, soit efficace et réponde aux besoins de la population.
+2
+
 3
 
 Il nomme les autorités et le personnel cantonal, à moins que la Constitution
 ou la loi n'attribue cette compétence à un autre organe.
-4
-
 Il rend compte de l'activité de l'administration au Grand Conseil chaque année
 ou aussi souvent que celui-ci le lui demande.
+4
+
+25
+
+101.1
+
 Art. 88
 Compétences législatives
 1
@@ -1311,20 +1324,15 @@ Le Conseil-exécutif dirige en règle générale la procédure législative pré
 
 Il édicte les ordonnances dans le cadre de la Constitution et de la législation.
 
-3
-
 En cas d'urgence, il peut édicter par voie d'ordonnance les dispositions qui
 sont nécessaires à l'introduction du droit supérieur. Ces dispositions introductives urgentes seront remplacées sans retard en suivant la procédure ordinaire.
+3
+
 4
 
 Il peut conclure des traités intercantonaux et internationaux sous réserve du
 droit d'approbation du Grand Conseil. Les traités intercantonaux dénonçables à
 court terme ressortissent exclusivement au Conseil-exécutif s'ils sont d'une importance mineure ou s'ils se situent dans le cadre de ses compétences législatives.
-
-25
-
-101.1
-
 Art. 89
 Compétences financières
 1
@@ -1359,9 +1367,6 @@ b
 c
 d
 e
-f
-g
-h
 
 représente le canton à l'intérieur et à l'extérieur;
 répond de la sécurité et de l'ordre public;
@@ -1369,6 +1374,14 @@ prépare les affaires du Grand Conseil pour autant que celui-ci ne veuille
 pas les traiter seul;
 exécute la législation, les arrêtés du Grand Conseil et les jugements entrés en force de chose jugée;
 adopte les prises de position lors des consultations fédérales en respectant l'avis du Grand Conseil;
+
+101.1
+f
+g
+h
+
+26
+
 statue sur les recours qui lui sont déférés par la loi;
 décide des rectifications de frontières cantonales et communales;
 remplit les autres tâches qui lui incombent en vertu de la Constitution ou
@@ -1382,18 +1395,14 @@ ainsi qu'à des situations de crise sociale. Les ordonnances édictées dans ces
 circonstances sont immédiatement soumises à l'approbation du Grand Conseil;
 elles sont caduques au plus tard un an après leur entrée en vigueur.
 
-101.1
-
-26
-
 5.4 Administration cantonale
 Art. 92
 Administration centrale
 1
 L'administration centrale du canton est divisée en Directions.
+La Chancellerie d'Etat sert d'état-major au Grand Conseil et au Conseil-exécutif et assure les rapports entre ces deux autorités.
 2
 
-La Chancellerie d'Etat sert d'état-major au Grand Conseil et au Conseil-exécutif et assure les rapports entre ces deux autorités.
 3
 
 Une proportion équitable du personnel doit être de langue française.
@@ -1403,17 +1412,17 @@ Administration de district
 1
 Les régions administratives et les arrondissements administratifs sont les unités administratives décentralisées ordinaires du canton. Ils sont désignés par la
 loi.
-2
-
 Le corps électoral élit un préfet ou une préfète dans chaque arrondissement
 administratif.
+2
+
 3
 
 La loi fixe les tâches des préfets et des préfètes.
 
+La loi détermine quelles sont les autres autorités régionales ou d’arrondissement élues par le corps électoral.
 4
 
-La loi détermine quelles sont les autres autorités régionales ou d’arrondissement élues par le corps électoral.
 5
 
 La loi désigne les limites des districts.
@@ -1422,6 +1431,11 @@ Art. 94
 Exécution régionale de tâches cantonales
 1
 Des tâches cantonales déterminées peuvent être assumées à un niveau ré gional si la loi le prévoit.
+
+27
+
+101.1
+
 Art. 95
 Autres organisations chargées de tâches publiques
 1
@@ -1436,20 +1450,14 @@ attribuer des tâches publiques à des personnes privées ou à des institutions
 2
 La loi règle notamment
 a
-b
-c
 
 les grandes lignes de l'organisation et des tâches des établissements et
 institutions qui sont créés par le canton;
+b
 la nature et le cadre de la délégation de compétences législatives;
+c
 la nature et l'étendue des participations cantonales importantes;
-
-27
-
-101.1
-
 d
-
 la nature et l'étendue de l'attribution de tâches publiques, si celles-ci impliquent des prestations importantes, la restriction de droits fondamentaux
 ou la perception de contributions publiques.
 3
@@ -1460,62 +1468,90 @@ Service de médiation
 1
 La loi peut créer un service cantonal de médiation.
 
-5.5 Tribunaux
+5.5 Tribunaux et Ministère public *
 Art. 97
 Généralités
 1
-L'indépendance des tribunaux est garantie.
-2
+Les tribunaux et le Ministère public sont indépendants dans l’exercice de
+leurs compétences juridictionnelles et de la poursuite pénale, et ne sont soumis
+qu’au droit. *
+1a
 
+Ils s’administrent eux-mêmes, pour autant que la loi n’en dispose pas autrement. *
 Les débats devant les tribunaux sont publics. Les jugements des tribunaux
 sont motivés par écrit. La loi règle les exceptions.
+2
+
 3
 
-La loi règle la compétence des tribunaux. *
-
-Art. 98
-Juridiction civile
-1
-La juridiction civile est exercée par
-a
-b
-
-les présidents et présidentes des tribunaux,
-la Cour suprême.
-2
-La loi peut instituer des autorités judiciaires spéciales pour connaître de litiges
-de droit civil, notamment dans les domaines du droit du travail, du droit du bail
-ou du droit commercial.
-Art. 99
-Juridiction pénale
-1
-La juridiction pénale est exercée par
-a
-les présidents et présidentes des tribunaux,
-b * les tribunaux d'arrondissement ou les tribunaux collégiaux régionaux,
-c
-les tribunaux des mineurs,
-d
-le Tribunal pénal économique,
-e
-la Cour suprême.
-2
-La loi peut attribuer des compétences en matière de droit pénal administratif
-aux autorités administratives du canton et des communes. Le contrôle judiciaire est réservé.
+La loi règle l'organisation et la compétence des tribunaux et du Ministère public. *
 
 101.1
 
 28
 
+Art. 97a * Direction administrative de la magistrature
+1
+La Direction administrative de la magistrature est l'organe d'autoadministration de la justice commun à la Cour suprême, au Tribunal administratif et au
+Parquet général.
+2
+
+La loi règle la composition et les compétences de la Direction administrative
+de la magistrature.
+3
+
+a
+b
+c
+
+La Direction administrative de la magistrature arrête
+les dépenses nouvelles uniques jusqu'à concurrence d'un million de
+francs,
+les dépenses nouvelles périodiques jusqu'à concurrence de 200'000
+francs,
+les dépenses liées.
+
+Art. 98
+Juridiction civile
+1
+La juridiction civile est exercée par
+a * les autorités de conciliation,
+b * les tribunaux régionaux,
+c * la Cour suprême.
+2
+La loi peut instituer des autorités judiciaires spéciales. *
+Art. 99
+Juridiction pénale
+1
+La juridiction pénale est exercée par
+a * les tribunaux régionaux,
+b–d *
+…
+e
+la Cour suprême.
+1a
+La loi peut instituer des autorités judiciaires spéciales. *
+2
+
+Elle peut attribuer des compétences en matière de droit pénal administratif
+aux autorités administratives du canton et des communes. Le contrôle judiciaire est réservé. *
 Art. 100
 Juridiction administrative
 1
 Le Tribunal administratif connaît en dernière instance des contestations administratives qui, de par la loi, ne sont pas de la compétence définitive d'une
 autre autorité.
-2
-
 La loi peut instituer des autorités judiciaires spéciales pour connaître de
 contestations administratives.
+2
+
+29
+
+101.1
+
+Art. 100a * Ministère public
+1
+Le Ministère public accomplit les tâches que la loi lui attribue en matière de
+poursuite pénale.
 
 6 Régime des finances
 Art. 101
@@ -1527,64 +1563,63 @@ conforme au principe du paiement par l'utilisateur. Les finances doivent être
 2
 
 Le canton établit une planification financière globale qui concorde dans la mesure du possible avec celle de la Confédération.
+Avant d'assumer une nouvelle tâche, le canton examinera comment la financer.
 3
 
-Avant d'assumer une nouvelle tâche, le canton examinera comment la financer.
 4
 
 Chaque tâche sera périodiquement contrôlée afin de vérifier si elle est encore
 nécessaire et utile et si la charge financière qu'elle occasionne reste supportable.
-Art. 101a * Frein à l’endettement appliqué au compte de fonctionnement *
+Art. 101a * Frein à l’endettement appliqué au compte de résultats *
 1
-Le budget ne peut présenter d'excédent de charges.
+Le budget ne peut présenter d’excédent de charges que si celui-ci est couvert
+par un excédent du bilan. *
+Un excédent de charges dans le rapport de gestion doit être amorti dans un
+délai de deux ans, à moins qu'il ne soit couvert par un excédent du bilan. *
 2
 
-L'excédent de charges du rapport de gestion est reporté au budget du
-deuxième exercice suivant, dans la mesure où il ne peut pas être couvert par le
-capital propre. *
 3
 
-Lors de l'adoption du budget, le Grand Conseil peut déroger à l'alinéa 1, si
-trois cinquièmes au moins de ses membres le décident. Lors de l'approbation
-du rapport de gestion, l'alinéa 2 n'est pas applicable au montant de l'excédent
-de charges fixé dans le budget. Le découvert doit être amorti dans les quatre
-ans. *
-4
-
+Lors de l'adoption du budget, le Grand Conseil peut déroger à l'alinéa 1 avec
+l'approbation de trois cinquièmes de ses membres. Lors de l'approbation du
+rapport de gestion, l'alinéa 2 n'est pas applicable au montant de l'excédent de
+charges fixé dans le budget. Un découvert doit être amorti dans les cinq ans. *
 Lors de l'approbation du rapport de gestion, le Grand Conseil peut déroger à
-l'alinéa 2, dans une mesure à déterminer, si trois cinquièmes au moins de ses
-membres le décident. Le découvert doit être amorti dans les quatre ans. *
-
-29
-
-101.1
+l'alinéa 2 avec l'approbation de trois cinquièmes de ses membres, dans une
+mesure à déterminer. Le découvert doit être amorti dans les cinq ans. *
+4
 
 5
 
-Les gains comptables et les amortissements réalisés sur les placements du
-patrimoine financier ne sont pas pris en compte dans l’application des alinéas 1
-et 2. *
+Les gains comptables et les corrections de valeur réalisés sur les placements
+du patrimoine financier ne sont pas pris en compte dans l’application des alinéas 1 et 2. *
 Art. 101b * Frein à l’endettement appliqué au compte des investissements
 1
 Le degré d’autofinancement de l’investissement net doit être de 100 pour cent
 au moins à moyen terme.
+
+101.1
+
+30
+
+Si le degré d’autofinancement de l’investissement net inscrit au budget est inférieur à 100 pour cent, il doit être compensé dans le plan intégré mission-financement, dans la mesure où il n'est pas couvert par des excédents de financement des cinq années précédant l'exercice du budget. *
 2
 
-Si le degré d’autofinancement de l’investissement net inscrit dans le budget
-est inférieur à 100 pour cent, il doit être compensé dans le plan intégré «mission-financement».
 3
 
-Un découvert figurant dans le rapport de gestion doit être compensé dans le
-budget de la deuxième année qui suit ainsi que les trois années suivantes.
+Un découvert figurant dans le rapport de gestion doit être compensé dans un
+délai de cinq ans, dans la mesure où il n'est pas couvert par des excédents de
+financement des cinq années précédant l'exercice du rapport. *
+Avec l'approbation de trois cinquièmes de ses membres, le Grand Conseil
+peut décider de prolonger à neuf ans le délai de la compensation du découvert
+ou de renoncer entièrement à la compensation. *
 4
 
-Le Grand Conseil peut décider à la majorité de trois cinquièmes de ses
-membres de prolonger à huit ans le délai de la compensation du découvert ou
-de renoncer entièrement à la compensation.
 5
 
-Les alinéas 1 à 4 s’appliquent uniquement lorsque la quote-part de l’endettement brut, qui se définit comme le rapport entre l’endettement brut et le revenu
-cantonal, excède un taux de 12 pour cent. La valeur déterminante est la quotepart à la fin de l’année civile qui précède.
+Les alinéas 1 à 4 s’appliquent uniquement lorsque la quote-part de l’endettement net, qui se définit comme le rapport entre l’endettement net I et le produit
+intérieur brut cantonal, excède un taux de six pour cent. La valeur déterminante
+est la quote-part à la fin de l’année civile qui précède. *
 Art. 101c * Frein à l’augmentation des impôts
 1
 Toute augmentation de la quotité d’impôt par le Grand Conseil qui induit glo balement un accroissement des recettes fiscales du canton nécessite l’approbation de la majorité des membres du Grand Conseil.
@@ -1613,15 +1648,14 @@ c
 un impôt sur le revenu et la fortune des personnes physiques,
 un impôt sur le bénéfice et le capital des personnes morales,
 un impôt sur les gains de fortune.
+2
+En outre le canton prélève un impôt sur les successions et les donations, un
+impôt sur les véhicules automobiles et, dans la mesure où la législation le prévoit, d'autres impôts sur des dépenses ou des transactions.
+
+31
 
 101.1
 
-30
-
-2
-
-En outre le canton prélève un impôt sur les successions et les donations, un
-impôt sur les véhicules automobiles et, dans la mesure où la législation le prévoit, d'autres impôts sur des dépenses ou des transactions.
 Art. 104
 Principes de taxation
 1
@@ -1631,11 +1665,11 @@ l'égalité de droit et tient compte de la capacité économique des contribuabl
 
 Les impôts des personnes physiques sont calculés de manière à ménager les
 personnes économiquement faibles, à maintenir la volonté du particulier d'exercer une activité lucrative et à encourager la prévoyance individuelle.
-3
-
 Les impôts des personnes morales sont calculés de manière à préserver leur
 compétitivité et en prenant en considération les prestations sociales qu'elles
 versent et les efforts qu'elles entreprennent pour garantir le plein emploi.
+3
+
 4
 
 La soustraction d'impôt et l'escroquerie fiscale seront réprimées avec efficacité.
@@ -1648,9 +1682,8 @@ Art. 106
 Surveillance financière
 1
 La surveillance financière est assurée par des organes de contrôle dont l'indépendance est garantie.
-2
-
 La législation règle la surveillance financière sur les organisations et les personnes qui reçoivent des prestations cantonales.
+2
 
 7 Communes
 7.1 Dispositions générales
@@ -1666,25 +1699,25 @@ c
 d
 
 Le canton de Berne connaît les types de communes suivants:
+
 les communes municipales,
 les communes bourgeoises,
 les communes mixtes,
 les paroisses.
-
-31
-
-101.1
-
 3
-
 Les sections et les syndicats de communes de droit public sont en principe
 assimilés aux communes. La loi peut soumettre d'autres collectivités au droit
 communal.
-4
+
+101.1
+
+32
 
 Les tâches attribuées aux communes par la présente Constitution n'incombent qu'aux communes municipales et aux communes mixtes. Elles
 peuvent aussi être assumées par d'autres communes dans la mesure où le
 droit cantonal le permet.
+4
+
 Art. 108
 Existence, territoire et biens
 1
@@ -1694,11 +1727,11 @@ L'existence, le territoire et les biens des communes sont garantis.
 Le Conseil-exécutif approuve la création, la suppression ou la modification du
 territoire de communes, ainsi que les fusions adoptées par les communes
 concernées. S’il refuse de donner son approbation, le Grand Conseil tranche. *
-3
-
 Le Grand Conseil peut ordonner la fusion de communes contre leur volonté
 lorsque des intérêts communaux, régionaux ou cantonaux prépondérants
 l’exigent. Les communes concernées sont entendues au préalable. *
+3
+
 4
 
 La loi règle les détails, en particulier les conditions et la procédure à respecter
@@ -1720,39 +1753,39 @@ Art. 110
 Coopération intercommunale
 1
 Le canton encourage la coopération intercommunale.
-2
-
 Les communes peuvent participer à des syndicats de communes ou à
 d'autres organisations afin d'assumer ensemble certaines tâches. La loi peut
 les y obliger.
+2
+
 3
 
 La loi détermine le contenu nécessaire des statuts des organisations intercommunales.
-4
-
 Les droits de participation du corps électoral et des autorités des communes
 qui sont membres d'une organisation intercommunale seront sauvegardés.
-
-101.1
-
-32
+4
 
 Art. 110a * Coopération régionale
 1
 Le canton prévoit des collectivités de droit communal particulières en vue de
 la coopération régionale des communes sur une base contraignante.
-2
+
+33
+
+101.1
 
 La législation fixe les tâches et le périmètre des collectivités; elle règle les
 questions d’organisation et de procédure.
+2
+
 3
 
 La création et la dissolution d’une collectivité requièrent la majorité des votants et celle des communes concernées.
-4
-
 Le corps électoral exprime sa volonté lors de votations régionales. Le droit de
 vote appartient aux personnes domiciliées dans le périmètre de la collectivité
 qui ont le droit de vote en matière cantonale.
+4
+
 Art. 111
 Organisation
 1
@@ -1769,9 +1802,9 @@ Tâches
 1
 Les communes municipales remplissent les tâches que la Confédération et le
 canton leur attribuent.
+Elles peuvent assumer d'autres tâches, dans la mesure où celles-ci ne ressortissent pas exclusivement à la Confédération, au canton ou à d'autres organisations.
 2
 
-Elles peuvent assumer d'autres tâches, dans la mesure où celles-ci ne ressortissent pas exclusivement à la Confédération, au canton ou à d'autres organisations.
 Art. 113
 Impôts, péréquation financière
 1
@@ -1779,23 +1812,24 @@ Les communes municipales prélèvent des impôts sur le revenu et la fortune,
 sur le bénéfice et le capital ainsi que sur les gains de fortune, en se fondant sur
 l'assiette des impôts cantonaux. Elles fixent la quotité des impôts.
 2
-3
 
 Elles peuvent prélever d'autres impôts pour autant que la loi le prévoie.
 
 La péréquation financière atténue les inégalités résultant des différences de
 capacité contributive entre les communes municipales et tend à équilibrer la
 charge fiscale. Dans les cas prévus par la loi, les prestations liées à la péréquation financière peuvent être réduites ou refusées. *
-
-33
-
-101.1
+3
 
 Art. 114
 Droit de vote
 1
 Le droit de vote appartient à toute personne qui a le droit de vote en matière
 cantonale et qui réside dans la commune depuis trois mois au moins.
+
+101.1
+
+34
+
 Art. 115
 Elections
 1
@@ -1809,11 +1843,11 @@ Votations
 1
 Le règlement d'organisation est obligatoirement soumis au vote populaire. La
 loi détermine les objets qui sont nécessairement réglés dans le règlement d'organisation.
-2
-
 La loi peut énoncer d'autres objets qui, en raison de leur importance ou de
 leur caractère fondamental, sont soumis à la votation obligatoire. Les communes dotées d'un parlement peuvent soumettre ces objets à la votation facultative. Le nombre de signatures nécessaires à une demande de vote populaire
 ne dépassera pas cinq pour cent du corps électoral.
+2
+
 Art. 117
 Initiatives
 1
@@ -1824,10 +1858,10 @@ corps électoral ou au parlement communal.
 
 Le règlement d'organisation peut soumettre d'autres objets au droit d'initiative
 et réduire le nombre de signatures nécessaires.
-3
-
 L'initiative est présentée au corps électoral si elle règle un objet soumis à la
 votation obligatoire ou si l'autorité communale compétente la désapprouve.
+3
+
 Art. 118
 Sections de communes
 1
@@ -1836,10 +1870,6 @@ Les communes municipales peuvent constituer des sections avec l'approbation du C
 
 Les sections peuvent se charger d'autres tâches de la commune municipale
 pour autant que celle-ci ne les assume pas elle-même.
-
-101.1
-
-34
 
 7.2.2 Autres communes
 Art. 119
@@ -1850,6 +1880,10 @@ leurs moyens.
 2
 
 Elles s'acquittent des tâches qui leur incombent de par la tradition.
+
+35
+
+101.1
 
 Art. 120
 Communes mixtes
@@ -1878,9 +1912,9 @@ Art. 122
 Autonomie, droit de proposition
 1
 Les Eglises nationales règlent librement leurs affaires intérieures dans les limites du droit cantonal.
+Elles règlent le droit de vote de leurs membres en matière ecclésiale et paroissiale.
 2
 
-Elles règlent le droit de vote de leurs membres en matière ecclésiale et paroissiale.
 3
 
 Elles ont un droit de préavis et de proposition dans les affaires cantonales et
@@ -1890,17 +1924,13 @@ Organisation, finances
 1
 Les Eglises nationales désignent démocratiquement leurs autorités.
 2
-3
 
 Elles sont organisées en paroisses.
 
+3
+
 Elles financent leurs dépenses par les contributions de leurs paroisses et par
 les prestations cantonales fixées dans la loi.
-
-35
-
-101.1
-
 Art. 124
 Appartenance
 1
@@ -1908,6 +1938,10 @@ L'appartenance à une Eglise nationale est déterminée par les statuts de celle
 2
 
 La sortie de l'Eglise est possible en tout temps par une déclaration écrite.
+
+101.1
+
+36
 
 Art. 125
 Paroisses
@@ -1954,22 +1988,21 @@ Révision totale
 Le corps électoral décide de l'ouverture de la procédure de révision totale. Il
 décide en outre si la révision sera préparée par une assemblée constituante ou
 par le Grand Conseil.
-
-101.1
-
-36
-
-2
-
 Au cas où la préparation de la révision totale est attribuée à une assemblée
 constituante, celle-ci est élue sans délai. Les dispositions sur l'élection des
 membres du Grand Conseil sont applicables, à l'exception de celles sur les incompatibilités et la durée de fonction. L'assemblée constituante adopte son
 propre règlement.
-3
+2
+
+37
+
+101.1
 
 Au lieu d'un projet alternatif au sens de l'article 63, le projet de constitution
 peut comporter des variantes sur lesquelles le corps électoral se prononcera
 séparément, soit préalablement, soit simultanément.
+3
+
 4
 
 Si le corps électoral rejette le projet, l'organe chargé de la révision totale élabore un second projet. Si celui-ci est également rejeté par le corps électoral,
@@ -1980,20 +2013,20 @@ Art. 130
 Entrée en vigueur
 1
 La présente Constitution entre en vigueur le 1er janvier 1995.
-2
-
 Les nouvelles compétences financières du Conseil-exécutif selon l'article
 89, 2e alinéa s'appliquent dès l'acceptation de la présente Constitution. Les affaires que le Conseil-exécutif a déjà transmises au Grand Conseil sont traitées
 conformément à l'ancien droit.
+2
+
 3
 
 Le renouvellement général du Conseil-exécutif se déroulera en 1994 selon
 les dispositions de la présente Constitution.
-4
-
 L'article 68, 2e alinéa ne s'appliquera aux préfets et préfètes qui sont en
 même temps présidents ou présidentes de tribunal qu'à partir de l'entrée en vigueur des nouvelles dispositions légales sur l'organisation judiciaire, mais au
 plus tard à l'échéance de la durée ordinaire de fonction le 31 décembre 1998.
+4
+
 5
 
 L'article 117 sur le droit d'initiative en matière communale sera applicable dès
@@ -2003,30 +2036,30 @@ Art. 131
 Abrogation
 1
 La Constitution du canton de Berne du 4 juin 1893 ainsi que l'Additif constitutionnel relatif au Jura du 1er mars 1970 et la Base constitutionnelle pour le canton de Berne dans ses nouvelles frontières du 5 décembre 1976 sont abrogés.
-2
-
 Les dispositions du droit en vigueur qui sont contraires à la présente Constitution sont abrogées.
-
-37
-
-101.1
+2
 
 Art. 132
 Maintien provisoire en vigueur
 1
 Les actes normatifs édictés par une autorité qui n'est plus compétente ou se lon une procédure qui n'est plus autorisée restent provisoirement en vigueur.
 Ils ne pourront être modifiés que conformément à la présente Constitution.
-2
+
+101.1
+
+38
 
 L'élection et la durée de fonction du président ou de la présidente du Conseilexécutif sont régies par l'article 35 de l'ancienne Constitution jusqu'à l'entrée en
 vigueur des dispositions légales.
+2
+
 3
 
 Les articles 49 à 62 de l'ancienne Constitution sur les autorités judiciaires demeurent applicables jusqu'à l'entrée en vigueur d'une nouvelle réglementation
 légale, mais au plus tard jusqu'au 31 décembre 1998.
+Le serment et la promesse solennelle restent régis par l'article 113 de l'ancienne Constitution jusqu'à l'édiction d'une réglementation légale.
 4
 
-Le serment et la promesse solennelle restent régis par l'article 113 de l'ancienne Constitution jusqu'à l'édiction d'une réglementation légale.
 Art. 133
 Ediction du nouveau droit
 1
@@ -2041,11 +2074,11 @@ Droits politiques
 L'ancien droit demeure applicable aux initiatives déposées avant le 1er janvier
 1995 et aux demandes de vote populaire sur des projets adoptés avant cette
 date.
-2
-
 Toute initiative qui demande la révision partielle de l'ancienne Constitution et
 a été déposée avant l'adoption de la présente Constitution sera transformée
 par le Grand Conseil en projet de révision de cette dernière.
+2
+
 Art. 135
 District de Laufon
 1
@@ -2060,14 +2093,12 @@ Art. T1-1
 1
 L'article 101a, alinéa 2 n'est pas applicable au compte d'Etat de l'exercice
 2002.
-
-101.1
-
-38
-
+La présente modification s'applique pour la première fois au budget de l'exercice 2003.
 2
 
-La présente modification s'applique pour la première fois au budget de l'exercice 2003.
+39
+
+101.1
 
 T2 Disposition transitoire de la modification du 24.02.2008
 Art. T2-1
@@ -2080,9 +2111,9 @@ Au nom du Grand Conseil,
 la présidente: Zbinden
 le chancelier: Nuspliger
 
-39
-
 101.1
+
+40
 
 Tableau des modifications par date de décision
 Décision
@@ -2303,16 +2334,249 @@ modifié
 22-049
 22-049
 
+41
+Décision
+
 101.1
 
-40
+12.03.2023
+
+Entrée en vigueur
+01.01.2024
+
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Titre de l'acte législatif
+Art. 68 al. 1, b
+Art. 68 al. 1, c1
+Art. 68 al. 2
+Art. 68 al. 4
+Art. 76 al. 1, e
+Art. 77 al. 1, e
+Art. 77 al. 1, f
+Art. 78 al. 1
+Art. 78 al. 1, a
+Art. 78 al. 1, b
+Art. 78 al. 2
+Art. 83a
+Titre 5.5
+Art. 97 al. 1
+Art. 97 al. 1a
+Art. 97 al. 3
+Art. 97a
+Art. 98 al. 1, a
+Art. 98 al. 1, b
+Art. 98 al. 1, c
+Art. 98 al. 2
+Art. 99 al. 1, a
+Art. 99 al. 1, b
+Art. 99 al. 1, c
+Art. 99 al. 1, d
+Art. 99 al. 1a
+Art. 99 al. 2
+Art. 100a
+Art. 68 al. 1a
+Art. 101a
+Art. 101a al. 1
+Art. 101a al. 2
+Art. 101a al. 3
+Art. 101a al. 4
+Art. 101a al. 5
+Art. 101b al. 2
+Art. 101b al. 3
+Art. 101b al. 4
+Art. 101b al. 5
+
+modifié
+
+23-059
+
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-060
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
+23-048
+
+101.1
+
+42
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+06.06.1993
+12.03.2023
+
+Entrée en vigueur
+01.01.1995
+01.01.2024
+
 Texte législatif
+Titre de l'acte législatif
 Art. 3 al. 2
 Art. 5 al. 1
 Art. 6 al. 2
@@ -2327,25 +2591,235 @@ Art. 62 al. 1, f
 Art. 62 al. 1, f
 Art. 63 al. 2
 Art. 63 al. 3
+Art. 68 al. 1, b
 Art. 68 al. 1, c
+Art. 68 al. 1, c1
+Art. 68 al. 1a
+Art. 68 al. 2
+Art. 68 al. 4
 Art. 72
 Art. 73 al. 2
 Art. 73 al. 3
 Art. 73 al. 4
 Art. 75 al. 1
 Art. 76 al. 1, b
+Art. 76 al. 1, e
+Art. 77 al. 1, e
+Art. 77 al. 1, f
+Art. 78 al. 1
+Art. 78 al. 1, a
+Art. 78 al. 1, b
+Art. 78 al. 2
 Art. 79 al. 1, f
+Art. 83a
 Art. 89 al. 1
 Art. 93
+Titre 5.5
+
+première version
+modifié
+
+94-1
+23-059
+
+24.09.2006
+24.09.2006
+24.09.2006
+24.09.2006
+24.11.2013
+24.11.2013
+24.11.2013
+26.09.2021
+26.09.2021
+22.09.2002
+22.09.2002
+24.02.2008
+15.05.2022
+15.05.2022
+12.03.2023
+24.09.2006
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+22.09.2002
+22.09.2002
+22.09.2002
+30.11.2008
+24.02.2008
+24.02.2008
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+25.09.2005
+12.03.2023
+24.02.2008
+24.09.2006
+12.03.2023
+
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+11.12.2013
+11.12.2013
+11.12.2013
+26.09.2021
+26.09.2021
+01.06.2006
+01.06.2006
+01.01.2008
+15.05.2022
+15.05.2022
+01.01.2024
+01.01.2010
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2010
+01.01.2008
+01.01.2008
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2006
+01.01.2024
+01.01.2008
+01.01.2010
+01.01.2024
+
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+
+09-83
+09-83
+09-83
+09-83
+14-4 | 15-60
+14-4 | 15-60
+14-4 | 15-60
+21-095
+21-095
+04-9
+04-9
+08-58 | 09-14
+22-049
+22-049
+23-059
+09-83
+23-059
+23-060
+23-059
+23-059
+04-9
+04-9
+04-9
+09-84 | 10-14
+08-58 | 09-14
+08-58 | 09-14
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+05-115
+23-059
+08-58 | 09-14
+09-83
+23-059
+
+43
+
+101.1
+
+Elément
+
+Décision
+
+Art. 97 al. 1
+Art. 97 al. 1a
 Art. 97 al. 3
+Art. 97 al. 3
+Art. 97a
+Art. 98 al. 1, a
+Art. 98 al. 1, b
+Art. 98 al. 1, c
+Art. 98 al. 2
+Art. 99 al. 1, a
 Art. 99 al. 1, b
+Art. 99 al. 1, b
+Art. 99 al. 1, c
+Art. 99 al. 1, d
+Art. 99 al. 1a
+Art. 99 al. 2
+Art. 100a
 Art. 101a
 Art. 101a
+Art. 101a
+Art. 101a al. 1
+Art. 101a al. 2
 Art. 101a al. 2
 Art. 101a al. 3
+Art. 101a al. 3
+Art. 101a al. 4
 Art. 101a al. 4
 Art. 101a al. 5
+Art. 101a al. 5
 Art. 101b
+Art. 101b al. 2
+Art. 101b al. 3
+Art. 101b al. 4
+Art. 101b al. 5
 Art. 101c
 Art. 108 al. 2
 Art. 108 al. 3
@@ -2354,40 +2828,40 @@ Art. 108 al. 5
 Art. 110a
 Art. 113 al. 3
 
-06.06.1993
+12.03.2023
+12.03.2023
 24.09.2006
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
 24.09.2006
-24.09.2006
-24.09.2006
-24.11.2013
-24.11.2013
-24.11.2013
-26.09.2021
-26.09.2021
-22.09.2002
-22.09.2002
-24.02.2008
-15.05.2022
-15.05.2022
-24.09.2006
-22.09.2002
-22.09.2002
-22.09.2002
-30.11.2008
-24.02.2008
-24.02.2008
-25.09.2005
-24.02.2008
-24.09.2006
-24.09.2006
-24.09.2006
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
+12.03.2023
 03.03.2002
 24.02.2008
+18.06.2023
+18.06.2023
 24.02.2008
+18.06.2023
 24.02.2008
+18.06.2023
 24.02.2008
+18.06.2023
 24.02.2008
+18.06.2023
 24.02.2008
+18.06.2023
+18.06.2023
+18.06.2023
+18.06.2023
 24.02.2008
 23.09.2012
 23.09.2012
@@ -2397,40 +2871,40 @@ Art. 113 al. 3
 23.09.2012
 
 Entrée en vigueur
-01.01.1995
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-11.12.2013
-11.12.2013
-11.12.2013
-26.09.2021
-26.09.2021
-01.06.2006
-01.06.2006
-01.01.2008
-15.05.2022
-15.05.2022
-01.01.2010
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2010
-01.01.2008
-01.01.2008
-01.06.2006
-01.01.2008
-01.01.2010
+01.01.2024
+01.01.2024
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.05.2002
 01.01.2008
+01.01.2024
+01.01.2024
 01.01.2008
+01.01.2024
 01.01.2008
+01.01.2024
 01.01.2008
+01.01.2024
 01.01.2008
+01.01.2024
 01.01.2008
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2008
 01.01.2013
 01.01.2013
@@ -2443,39 +2917,39 @@ Modification
 
 Référence ROB
 
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
 modifié
 introduit
 modifié
 modifié
+introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-modifié
+abrogé
+abrogé
+introduit
 modifié
 introduit
+introduit
+titre modifié
 titre modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -2485,40 +2959,40 @@ introduit
 introduit
 modifié
 
-94-1
-09-83
-09-83
-09-83
-09-83
-14-4 | 15-60
-14-4 | 15-60
-14-4 | 15-60
-21-095
-21-095
-04-9
-04-9
-08-58 | 09-14
-22-049
-22-049
-09-83
-04-9
-04-9
-04-9
-09-84 | 10-14
-08-58 | 09-14
-08-58 | 09-14
-05-115
-08-58 | 09-14
-09-83
+23-059
+23-059
 10-58
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
 10-58
+23-059
+23-059
+23-059
+23-059
+23-059
+23-059
 02-33 | 03-57
 08-58 | 09-14
+23-048
+23-048
 08-58 | 09-14
+23-048
 08-58 | 09-14
+23-048
 08-58 | 09-14
+23-048
 08-58 | 09-14
+23-048
 08-58 | 09-14
+23-048
+23-048
+23-048
+23-048
 08-58 | 09-14
 12-82 | 14-93
 12-82 | 14-93
@@ -2526,7 +3000,3 @@ modifié
 12-82 | 14-93
 07-102 | 09-37
 12-82 | 14-93
-
-41
-
-101.1
