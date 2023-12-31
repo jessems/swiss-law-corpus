@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das informatisierte Personennachweis‑, <br>Aktennachweis-
 
 (IPAS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. September 2023)
+vom 15. Oktober 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -187,17 +187,17 @@ Das Recht auf Auskunft, Berichtigung oder Löschung von Daten richtet sich nach 
 Für die Gewährleistung der Datensicherheit gelten:
 
 - a.[^29] die Datenschutzverordnung vom 31. August 2022[^30];
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^31].
+- b.[^31] der Informationssicherheitsverordnung vom 8. November 2023[^32].
 
 ###### Art. 13 Protokollierung
 
-Jede Bearbeitung von Daten im IPAS ist in einem Protokoll festzuhalten. Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^32]
+Jede Bearbeitung von Daten im IPAS ist in einem Protokoll festzuhalten. Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^33]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 14 Aufhebung bisherigen Rechts
 
-Die IPAS-Verordnung vom 21. November 2001[^33] wird aufgehoben.
+Die IPAS-Verordnung vom 21. November 2001[^34] wird aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
@@ -295,8 +295,8 @@ Geschäftsinhalt der natürlichen und juristischen Personen und der Objekte
 - 3. Angaben über vorhandene Fotos, Fingerabdrücke und DNA-Profile
 - 4. Anmerkungen (Fragen und Antworten in Bezug auf das Geschäft)
 - 5. «Hits» (Vergleiche, Ergebnisse)
-- 6. Massnahmen[^34]
-- 7. Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen.)[^35]
+- 6. Massnahmen[^35]
+- 7. Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen.)[^36]
 - 8. Besondere Bemerkungen
 
 Geschäfts- und Aktenverwaltungssystem von fedpol
@@ -444,8 +444,9 @@ Legende
 [^28]: Fassung gemäss Anhang Ziff. 19 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^29]: Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^30]: SR 235.11
-[^31]: SR 120.73
-[^32]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^33]: [AS 2002 111; 2004 4813 Anhang Ziff. 10; 2006 945]
-[^34]: Die unter Punkte 1–6 aufgeführten Datenfelder werden nur für die Kategorie AFIS-DNA verwendet.
-[^35]: Das unter Punkt 7 aufgeführte Datenfeld wird nur für die Kategorien Interpol, Nachforschung nach vermissten Personen und Identitätsausweise verwendet.
+[^31]: Fassung gemäss Anhang 2 Ziff. II 19 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^32]: SR 128.1
+[^33]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^34]: [AS 2002 111; 2004 4813 Anhang Ziff. 10; 2006 945]
+[^35]: Die unter Punkte 1–6 aufgeführten Datenfelder werden nur für die Kategorie AFIS-DNA verwendet.
+[^36]: Das unter Punkt 7 aufgeführte Datenfeld wird nur für die Kategorien Interpol, Nachforschung nach vermissten Personen und Identitätsausweise verwendet.
