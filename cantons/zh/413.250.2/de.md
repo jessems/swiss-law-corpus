@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.2"
 title: "Verordnung über die Aufnahme in die Maturitätsschulen im Anschluss an die Sekundarstufe und nach Abschluss der beruflichen Grundbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219807/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23324"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ ZAP3: zentrale Aufnahmeprüfung in die IMS, die FMS und die BMS.
 den Schülerinnen und Schüler zugelassen, die das 17. Altersjahr vor dem
 1. August des Eintrittsjahres nicht vollendet haben.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 1
 
@@ -137,7 +137,7 @@ zur Aufnahmeprüfung.
 2 Sie kann die Zulassung zur Aufnahmeprüfung bei Unredlichkeiten
 im Zusammenhang mit der Anmeldung zur Prüfung verweigern.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 3
 
@@ -237,7 +237,7 @@ Prüfung
 auf die Prüfungsanforderungen unter Einbezug von Lehrpersonen der
 Sekundarstufe I.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 5
 
@@ -316,9 +316,12 @@ die Prüfung ganz oder teilweise abgelegt wurde.
 § 29. Die Schulleitung erklärt die Prüfung als nicht bestanden, wenn c. Unredlicheine Schülerin oder ein Schüler anlässlich der Prüfung unerlaubte Hilfs- keiten
 mittel verwendet, zu verwenden versucht oder sonstige Unredlichkeiten
 begeht.
-§ 30. 1 Die Leitungen der Prüfungskommissionen legen mit den Prüfungsergebnis
-Leitungen der Fachkommissionen die Bewertungsskala fest.
-2 Die Lehrpersonen der verschiedenen Maturitätsschulen bewerten a. Allgemeines
+§ 30.9 1 Die Leitungen der Prüfungskommissionen legen mit den Prüfungsergebnis
+Leitungen der Fachkommissionen die Bewertungsskalen fest.
+2 Für die Aufnahmeprüfungen gemäss § 14 Abs. 1 lit. a gilt eine ein- a. Allgemeines
+heitliche Bewertungsskala.
+3 Für die Aufnahmeprüfungen gemäss § 14 Abs. 1 lit. b werden separate Bewertungsskalen erstellt.
+4 Die Lehrpersonen der verschiedenen Maturitätsschulen bewerten
 die Prüfungsleistungen. Sekundarlehrpersonen wirken nach Vorgaben
 des Mittelschul- und Berufsbildungsamtes als Expertinnen und Experten mit.
 § 31. 1 Die Noten der einzelnen Prüfungsteile werden in Viertel- b. Prüfungsnoten
@@ -337,11 +340,8 @@ a. im Zeitpunkt der Anmeldung die 2. oder 3. Klasse einer öffentlichen
 zürcherischen Sekundarstufe in der Abteilung A besuchen und
 b. die für die Berechnung der Vorleistungsnote massgebenden Fachbereiche gemäss § 33 in der Anforderungsstufe I besuchen, sofern
 Anforderungsstufen geführt werden.
-§ 33. 1 Die Vorleistungsnote wird zu je einem Fünftel aus den d. Berechnung
-Noten der Fachbereiche Deutsch, Mathematik, Französisch, Englisch der Vorleissowie «Natur und Technik» berechnet. Massgebend ist das Zeugnis des tungsnote
-ersten Semesters des Schuljahres, in dem die Anmeldung erfolgt.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 7
 
@@ -349,6 +349,13 @@ ersten Semesters des Schuljahres, in dem die Anmeldung erfolgt.
 
 V über die Aufnahme in die Maturitätsschulen (VAM)
 
+d. Berechnung
+der Vorleistungsnote
+
+§ 33. 1 Die Vorleistungsnote wird zu je einem Fünftel aus den
+Noten der Fachbereiche Deutsch, Mathematik, Französisch, Englisch
+sowie «Natur und Technik» berechnet. Massgebend ist das Zeugnis des
+ersten Semesters des Schuljahres, in dem die Anmeldung erfolgt.
 2 Die Vorleistungsnote für die Aufnahmeprüfung in die IMS wird
 berechnet aus den Noten des Zeugnisses des zweiten Semesters des
 Schuljahres, das der Aufnahmeprüfung vorangeht.
@@ -389,23 +396,20 @@ im musikalischen, tänzerischen oder sportlichen Bereich und nach Massgabe der v
 2 Es besteht kein Anspruch auf Aufnahme in eine K+S-Klasse. Schülerinnen und Schüler, welche die Aufnahmeprüfung bestanden haben,
 aber nicht aufgenommen werden, sind berechtigt, in eine andere kantonale gymnasiale Maturitätsschule einzutreten.
 
-c. zweisprachiger Maturitätsgang
-
-§ 38. 1 Die Schulleitungen der Maturitätsschulen entscheiden über
-die Aufnahme gestützt auf den Durchschnitt der Noten in den Fachbereichen Deutsch und Mathematik. Massgebend sind
-a. bei Schülerinnen und Schülern aus der Sekundarstufe: die Noten der
-Aufnahmeprüfung,
-b. bei Schülerinnen und Schülern aus der Unterstufe des Langgymnasiums: die Noten des Februarzeugnisses der 2. Klasse der Unterstufe.
 8
 
 V über die Aufnahme in die Maturitätsschulen (VAM)
 
 413.250.2
 
+§ 38. 1 Die Schulleitungen der Maturitätsschulen entscheiden über c. zweisprachidie Aufnahme gestützt auf den Durchschnitt der Noten in den Fachberei- ger Maturitätsgang
+chen Deutsch und Mathematik. Massgebend sind
+a. bei Schülerinnen und Schülern aus der Sekundarstufe: die Noten der
+Aufnahmeprüfung,
+b. bei Schülerinnen und Schülern aus der Unterstufe des Langgymnasiums: die Noten des Februarzeugnisses der 2. Klasse der Unterstufe.
 2 Es besteht kein Anspruch auf Aufnahme in einen zweisprachigen
 Maturitätsgang. Können nicht sämtliche Schülerinnen und Schüler aufgenommen werden, werden Schülerinnen und Schüler der Unterstufe
 des Langgymnasiums und der Sekundarstufe im Verhältnis der Schülerinnen und Schüler der beiden Stufen, die diesen Maturitätsgang besuchen wollen, berücksichtigt.
-
 § 39. 1 Die Schulleitung teilt den Schülerinnen und Schülern das Mitteilung des
 Prüfungsergebnis und den Entscheid über die Aufnahme mit. Zusätz- Aufnahmelich teilt sie den Entscheid über die Aufnahme in einen Maturitätsgang entscheides
 gemäss §§ 37 und 38 mit.
@@ -424,22 +428,25 @@ Eintrittstermin
 a. bei Kurzgymnasien, HMS, IMS und FMS im anschliessenden Schuljahr,
 b. bei den BMS im anschliessenden oder dem darauf folgenden Schuljahr.
 
-C. Aufnahme ohne Aufnahmeprüfung
-§ 43. 1 Schülerinnen und Schüler der 2. Klasse (10. Schuljahr) einer Kurzgymnasien
-öffentlichen gymnasialen Maturitätsschule mit Anschluss an die 6. Klasse a. nach der
-der Primarschule können prüfungsfrei in ein Kurzgymnasium übertre- 2. Klasse
-ten, wenn sie an ihrer angestammten Schulabteilung in die 3. Klasse
-(11. Schuljahr) eintreten könnten.
-2 Ihr Promotionsstand wird übernommen, und eine Repetition wird
-berücksichtigt.
-
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 9
 
 413.250.2
 
 V über die Aufnahme in die Maturitätsschulen (VAM)
+
+C. Aufnahme ohne Aufnahmeprüfung
+Kurzgymnasien
+a. nach der
+2. Klasse
+
+§ 43. 1 Schülerinnen und Schüler der 2. Klasse (10. Schuljahr) einer
+öffentlichen gymnasialen Maturitätsschule mit Anschluss an die 6. Klasse
+der Primarschule können prüfungsfrei in ein Kurzgymnasium übertreten, wenn sie an ihrer angestammten Schulabteilung in die 3. Klasse
+(11. Schuljahr) eintreten könnten.
+2 Ihr Promotionsstand wird übernommen, und eine Repetition wird
+berücksichtigt.
 
 b. nach der
 3. Klasse
@@ -468,11 +475,11 @@ prüfungsfrei aufgenommen.
 
 HMS
 
-§ 47. 1 Schülerinnen und Schüler ab der 3. Klasse (11. Schuljahr)
+§ 47. 1 Schülerinnen und Schüler ab der 2. Klasse (10. Schuljahr)
 einer öffentlichen gymnasialen Maturitätsschule mit Anschluss an die
 6. Klasse der Primarschule sowie Schülerinnen und Schüler einer öffentlichen gymnasialen Maturitätsschule im Anschluss an die Sekundarstufe
 werden prüfungsfrei in die HMS aufgenommen, sofern sie am Ende des
-Schuljahres vor dem Übertritt promoviert worden sind.
+Schuljahres vor dem Übertritt promoviert worden sind.9
 2 Schülerinnen und Schüler, die in einem anderen Kanton das Zulassungsverfahren für eine öffentliche HMS erfolgreich durchlaufen haben,
 werden prüfungsfrei aufgenommen.
 
@@ -484,6 +491,12 @@ a. einer öffentlichen gymnasialen Maturitätsschule mit Anschluss an die
 6. Klasse der Primarschule ab der 3. Klasse (11. Schuljahr),
 b. einer öffentlichen gymnasialen Maturitätsschule im Anschluss an
 die Sekundarstufe,
+10
+
+V über die Aufnahme in die Maturitätsschulen (VAM)
+
+413.250.2
+
 c. einer öffentlichen HMS,
 d. einer öffentlichen BMS oder einer eidgenössisch anerkannten BMS
 mit Leistungsvereinbarung zum Erwerb der BM 1.
@@ -492,17 +505,9 @@ worden sein.
 3 Schülerinnen und Schüler einer öffentlichen IMS bzw. FMS werden
 prüfungsfrei in eine öffentliche FMS bzw. IMS aufgenommen, sofern sie
 am Ende des Schuljahres vor dem Übertritt promoviert worden sind.
-
-10
-
-V über die Aufnahme in die Maturitätsschulen (VAM)
-
-413.250.2
-
 4 Schülerinnen und Schüler, die in einem anderen Kanton das Zulassungsverfahren für eine öffentliche IMS oder eine öffentliche FMS
 erfolgreich durchlaufen haben, werden prüfungsfrei in die entsprechende
 Schule aufgenommen.
-
 § 49. 1 In die BMS zum Erwerb der BM 1 werden prüfungsfrei auf- BMS für die
 BM 18
 genommen Schülerinnen und Schüler
@@ -524,22 +529,27 @@ b. das EFZ mit einer Gesamtnote von mindestens 5,0 erlangt haben.
 des ersten Semesters des letzten Schuljahres vorliegenden Noten der
 beruflichen Grundbildung gemäss Art. 16 Abs. 1 Bst. b des Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG5) abgestellt. Die Berechnung der Noten erfolgt in Übereinstimmung mit der Berechnung der Noten im Qualifikationsverfahren nach Massgabe der jeweiligen Bildungsverordnung gemäss Art. 19
 BBG.
-§ 50 a.7 1 Schülerinnen und Schüler werden prüfungsfrei in die BMS b. Ausrichtung
-zum Erwerb der BM 2 mit Ausrichtung Wirtschaft und Dienstleistun- Wirtschaft und
-gen, Typ Wirtschaft, aufgenommen, wenn sie innerhalb der letzten zwei Dienstleistungen, Typ WirtKalenderjahre die berufliche Grundbildung Kauffrau/Kaufmann EFZ, schaft
-E-Profil, mit einem Durchschnitt von mindestens 4,5 der Fachnoten
-Standardsprache, erste Fremdsprache, zweite Fremdsprache sowie Wirtschaft und Gesellschaft I und II abgeschlossen haben.
-2 Liegen im Zeitpunkt des Entscheides über die prüfungsfreie Zulassung die entsprechenden EFZ-Fachnoten noch nicht vor, wird auf die
-letzte Semesterzeugnisnote des jeweiligen Faches abgestellt. Das Fach
-Wirtschaft und Gesellschaft zählt doppelt.
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 11
 
 413.250.2
 
 V über die Aufnahme in die Maturitätsschulen (VAM)
+
+b. Ausrichtung
+Wirtschaft und
+Dienstleistungen, Typ Wirtschaft
+
+§ 50 a.7 1 Schülerinnen und Schüler werden prüfungsfrei in die BMS
+zum Erwerb der BM 2 mit Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, aufgenommen, wenn sie innerhalb der letzten zwei
+Kalenderjahre die berufliche Grundbildung Kauffrau/Kaufmann EFZ,
+E-Profil, mit einem Durchschnitt von mindestens 4,5 der Fachnoten
+Standardsprache, erste Fremdsprache, zweite Fremdsprache sowie Wirtschaft und Gesellschaft I und II abgeschlossen haben.
+2 Liegen im Zeitpunkt des Entscheides über die prüfungsfreie Zulassung die entsprechenden EFZ-Fachnoten noch nicht vor, wird auf die
+letzte Semesterzeugnisnote des jeweiligen Faches abgestellt. Das Fach
+Wirtschaft und Gesellschaft zählt doppelt.
 
 Ausserkantonales Zulassungsverfahren für
 die BMS8
@@ -575,28 +585,22 @@ nötig erscheint.
 2 Sie kann von Schülerinnen und Schülern aus italienischen Schulen
 den Nachweis über genügende Kenntnisse der deutschen Sprache verlangen.
 
-c. K+S-Klassen
-
-§ 54. Die Schulleitung des Mathematisch-Naturwissenschaftlichen
-Gymnasiums Rämibühl Zürich entscheidet über die prüfungsfreie Aufnahme in eine K+S-Klasse aufgrund einer Eignungsabklärung und nach
-Massgabe der verfügbaren Plätze.
-
-d. Aufnahme
-nach disziplinarischem
-Ausschluss
-
-§ 55. 1 Schülerinnen und Schüler, die ihre bisherige Schule aus disziplinarischen Gründen verlassen mussten, haben keinen Anspruch auf
-Aufnahme.
-2 Die Präsidentin oder der Präsident der Schulkommission der Schule,
-in welche die Schülerin oder der Schüler eintreten will, entscheidet über
-die Aufnahme auf Antrag der Schulleitung.
-
 12
 
 V über die Aufnahme in die Maturitätsschulen (VAM)
 
 413.250.2
 
+§ 54. Die Schulleitung des Mathematisch-Naturwissenschaftlichen c. K+S-Klassen
+Gymnasiums Rämibühl Zürich entscheidet über die prüfungsfreie Aufnahme in eine K+S-Klasse aufgrund einer Eignungsabklärung und nach
+Massgabe der verfügbaren Plätze.
+§ 55. 1 Schülerinnen und Schüler, die ihre bisherige Schule aus dis- d. Aufnahme
+ziplinarischen Gründen verlassen mussten, haben keinen Anspruch auf nach disziplinarischem
+Aufnahme.
+Ausschluss
+2 Die Präsidentin oder der Präsident der Schulkommission der Schule,
+in welche die Schülerin oder der Schüler eintreten will, entscheidet über
+die Aufnahme auf Antrag der Schulleitung.
 § 56. 1 Schülerinnen und Schüler treten mit dem Promotionsstand Anrechnung
 an ihrer bisherigen Schule in die Maturitätsschule ein. Repetitionen und von RepetitioProvisorien
 Provisorien in den vor dem Übertritt besuchten Klassenstufen, die den nen,
@@ -620,26 +624,28 @@ zwei Jahre vor der Abschlussprüfung erfolgen.
 Wohnsitz
 sind und eine Kostenübernahme sichergestellt ist.
 2 Aufnahmen, die gestützt auf ein Abkommen erfolgen, bleiben vorbehalten.
-§ 61. Schülerinnen und Schüler, die freiwillig aus der Maturitäts- Wiedereintritt
-schule ausgetreten sind, legen bei einem Wiedereintritt in der Regel eine
-ausserordentliche Aufnahmeprüfung nach Anordnung der Schulleitung
-ab. Eine Repetition und Provisorien werden angerechnet.
 
-4. Abschnitt: Besondere Bestimmungen
-§ 62. 1 Schülerinnen und Schüler aus ausländischen Bildungssyste- Aufnahmen aus
-ausländischen
-men müssen ihre Vorbildung belegen.
-Bildungs2 Die Schulleitung beurteilt die Gleichwertigkeit der Vorbildung. Sie
-systemen
-kann verlangen, dass die Schülerinnen oder Schüler eine Aufnahmeprüfung ablegen, oder diese als Hospitantinnen oder Hospitanten aufnehmen.
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 13
 
 413.250.2
+Wiedereintritt
 
 V über die Aufnahme in die Maturitätsschulen (VAM)
 
+§ 61. Schülerinnen und Schüler, die freiwillig aus der Maturitätsschule ausgetreten sind, legen bei einem Wiedereintritt in der Regel eine
+ausserordentliche Aufnahmeprüfung nach Anordnung der Schulleitung
+ab. Eine Repetition und Provisorien werden angerechnet.
+
+4. Abschnitt: Besondere Bestimmungen
+Aufnahmen aus
+ausländischen
+Bildungssystemen
+
+§ 62. 1 Schülerinnen und Schüler aus ausländischen Bildungssystemen müssen ihre Vorbildung belegen.
+2 Die Schulleitung beurteilt die Gleichwertigkeit der Vorbildung. Sie
+kann verlangen, dass die Schülerinnen oder Schüler eine Aufnahmeprüfung ablegen, oder diese als Hospitantinnen oder Hospitanten aufnehmen.
 3 Für die Aufnahme von Schülerinnen und Schülern aus dem italienischen Schulsystem ins Liceo artistico gelten §§ 25 und 53.
 
 Hospitantinnen
@@ -668,20 +674,23 @@ Gebühr erhoben.
 der Bildungsdirektion angefochten werden.
 2 Bei Anordnungen über die Vorleistungen oder die Verweigerung
 der schriftlichen Empfehlung der Klassenlehrpersonen kann ein Entscheid der Schulpflege verlangt werden.
+
+14
+
+V über die Aufnahme in die Maturitätsschulen (VAM)
+
+413.250.2
+
 3 Werden die Vorleistungen zusammen mit dem Entscheid über die
 Aufnahme angefochten, sistiert die Bildungsdirektion das Rekursverfahren in der Regel bis zum Vorliegen des Entscheides der Schulpflege.
 
 6. Abschnitt: Schluss- und Übergangsbestimmungen
-Stichtage für die
-Altersgrenze
-
 a.
 b.
 c.
 d.
 e.
 f.
-14
 
 § 66. Als Stichtage für die Altersgrenze gemäss § 3 gelten:
 bis zum Eintrittsjahr 2023 der 1. Mai,
@@ -691,9 +700,8 @@ im Eintrittsjahr 2026 der 16. Juni,
 im Eintrittsjahr 2027 der 1. Juli,
 im Eintrittsjahr 2028 der 16. Juli.
 
-V über die Aufnahme in die Maturitätsschulen (VAM)
-
-413.250.2
+Stichtage für die
+Altersgrenze
 
 § 67.6 Für Schülerinnen und Schüler, die im Schuljahr 2021/2022 ZAP im Schuldie zentrale Aufnahmeprüfung absolvieren, gilt das bisherige Recht. jahr 2021/2022
 
@@ -710,8 +718,10 @@ seit 1. August 2022.
 seit 1. August 2022.
 8 Fassung gemäss RRB vom 4. Mai 2022 (OS 77, 341; ABl 2022-05-13). In Kraft
 seit 1. August 2022.
+9 Fassung gemäss RRB vom 4. Oktober 2023 (OS 78, 466; ABl 2023-10-20). In
+Kraft seit 1. Januar 2024.
 2
 
-1. 10. 22 - 118
+1. 1. 24 - 123
 
 15
