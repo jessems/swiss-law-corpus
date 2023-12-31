@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Verordnung vom 25. November 2015 über Fernmeldeanlagen (FAV)"
 short: "FAV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-24-20220101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Fernmeldeanlagen
 
 (FAV)
 
-vom 25. November 2015 (Stand am 1. Januar 2022)
+vom 25. November 2015 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -111,22 +111,27 @@ Eine Importeurin oder eine Händlerin ist einer Herstellerin gleichzusetzen, wen
 
 <sup>2</sup> In Abweichung von Absatz 1 untersteht die Bereitstellung auf dem Markt von Funkanlagen, die dazu bestimmt sind, von Behörden zur Wahrung der öffentlichen Sicherheit betrieben zu werden, den Artikeln 26 und 27, sofern keine Anlage, welche die anderen Vorschriften dieser Verordnung und denselben Zweck erfüllt, auf dem Markt verfügbar ist.
 
+<sup>3</sup> In Abweichung von Absatz 1 untersteht die Bereitstellung auf dem Markt von Funkanlagen, die durch die Armee oder den Zivilschutz in Frequenzbereichen betrieben werden, die sowohl für militärische als auch zivile Nutzungen vorgesehen sind, Artikel 29*a*, sofern keine Anlage, welche die anderen Vorschriften dieser Verordnung und denselben Zweck erfüllt, auf dem Markt verfügbar ist.[^11]
+
 ###### Art. 7 Grundlegende Anforderungen
 
 <sup>1</sup>
 
 Die Funkanlagen müssen so hergestellt sein, damit sie Folgendes gewährleisten:
 
-- a. den Schutz der Gesundheit und der Sicherheit von Menschen und Haus- und Nutztieren sowie den Schutz von Gütern einschliesslich der in der Verordnung vom 25. November 2015[^11] über elektrische Niederspannungserzeugnisse (NEV) enthaltenen Ziele in Bezug auf die Sicherheitsanforderungen, aber ohne Spannungsgrenze;
-- b. ein angemessenes Niveau an elektromagnetischer Verträglichkeit nach der Verordnung vom 25. November 2015[^12] über die elektromagnetische Verträglichkeit (VEMV).
+- a. den Schutz der Gesundheit und der Sicherheit von Menschen und Haus- und Nutztieren sowie den Schutz von Gütern einschliesslich der in der Verordnung vom 25. November 2015[^12] über elektrische Niederspannungserzeugnisse (NEV) enthaltenen Ziele in Bezug auf die Sicherheitsanforderungen, aber ohne Spannungsgrenze;
+- b. ein angemessenes Niveau an elektromagnetischer Verträglichkeit nach der Verordnung vom 25. November 2015[^13] über die elektromagnetische Verträglichkeit (VEMV).
 
 <sup>2</sup> Funkanlagen müssen so hergestellt sein, dass sie das Spektrum der Frequenzen effizient nutzen und zur verbesserten Nutzung beitragen, um Störungen zu verhindern.
 
+<sup>2bis</sup> Mit Kabel aufladbare Funkanlagen, die im Markt verbreitet sind, müssen über einen USB-C-Anschluss aufgeladen werden können. Das BAKOM legt die Anlagekategorien und die Spezifikationen für Ladeleistungen und -protokolle dieser Funkanlagen fest. Es erlässt die dafür notwendigen administrativen Vorschriften unter Berücksichtigung der entsprechenden delegierten Rechtsakte der Europäischen Kommission.[^14]
+
 <sup>3</sup>
 
-Das BAKOM bezeichnet, welche zusätzlichen grundlegenden Anforderungen anwendbar sind, sowie die betroffenen Funkanlagen oder Anlagenklassen unter Berücksichtigung der entsprechenden delegierten Rechtsakte der Europäischen Kommission. Die zusätzlichen Anforderungen sind die folgenden:
+Das BAKOM bezeichnet, welche zusätzlichen grundlegenden Anforderungen anwendbar sind, sowie die betroffenen Funkanlagen oder Anlageklassen unter Berücksichtigung der entsprechenden delegierten Rechtsakte der Europäischen Kommission. Die zusätzlichen grundlegenden Anforderungen sind die folgenden:[^15]
 
-- a. die Anlagen müssen mit bestimmtem Zubehör, insbesondere mit einheitlichen Ladegeräten, kompatibel sein;
+- a.[^16] die Anlagen müssen neben den Ladenetzteilen nach Absatz 2<sup>bis</sup> mit weiterem Zubehör kompatibel sein;
+- a<sup>bis</sup>.[^17] ohne Kabel aufladbare Funkanlagen, die im Markt verbreitet sind, müssen mit einem Ladegerät über Induktion oder Magnetresonanz aufgeladen werden können;
 - b. die Anlagen müssen über Netze mit anderen Funkanlagen zusammenwirken;
 - c. die Anlagen können in der Schweiz an Schnittstellen des geeigneten Typs angeschlossen werden;
 - d. die Anlagen dürfen weder schädliche Wirkungen für das Netz oder seinen Betrieb haben noch Netzressourcen missbrauchen, wodurch eine unannehmbare Beeinträchtigung des Dienstes verursacht würde;
@@ -140,7 +145,7 @@ Das BAKOM bezeichnet, welche zusätzlichen grundlegenden Anforderungen anwendbar
 
 <sup>1</sup> Es wird davon ausgegangen, dass die nach den technischen Normen von Artikel 31 Absatz 2 Buchstabe a FMG hergestellten Funkanlagen die grundlegenden Anforderungen an die Aspekte erfüllen, die unter die besagte Bestimmung fallen.
 
-<sup>2</sup> Wird eine bezeichnete technische Norm geändert, so veröffentlicht das BAKOM im Bundesblatt, ab welchem Zeitpunkt die Vermutung der Konformität für konforme Funkanlagen nach der vorangehenden Fassung dahinfällt.[^13]
+<sup>2</sup> Wird eine bezeichnete technische Norm geändert, so veröffentlicht das BAKOM im Bundesblatt, ab welchem Zeitpunkt die Vermutung der Konformität für konforme Funkanlagen nach der vorangehenden Fassung dahinfällt.[^18]
 
 ###### Art. 9 Erfüllung der Anforderungen der Frequenzspektrumsnutzung
 
@@ -154,7 +159,7 @@ Eine Funkanlage kann nur auf dem Markt bereitgestellt werden, wenn sie die Anfor
 
 <sup>3</sup> Das BAKOM bestimmt unter Berücksichtigung der internationalen Praxis die Kategorien oder Klassen von Funkanlagen, die den Anforderungen nach Absatz 1 unterliegen, und erlässt die notwendigen administrativen Vorschriften.
 
-###### Art. 11[^14] Registrierung von Funkanlagen
+###### Art. 11[^19] Registrierung von Funkanlagen
 
 <sup>1</sup> Das BAKOM bestimmt unter Berücksichtigung der internationalen Praxis die Kategorien von Funkanlagen, die ein geringes Mass an Konformität mit den grundlegenden Anforderungen dieser Verordnung aufweisen.
 
@@ -176,7 +181,7 @@ Eine Funkanlage kann nur auf dem Markt bereitgestellt werden, wenn sie die Anfor
 
 <sup>1</sup>
 
-Die Herstellerin muss die Konformität der Funkanlagen mit den in Artikel 7 Absatz 1 aufgeführten grundlegenden Anforderungen wahlweise mit einem der folgenden Konformitätsbewertungsverfahren nachweisen:
+Die Herstellerin muss die Konformität der Funkanlagen mit den in Artikel 7 Absätze 1 und 2<sup>bis</sup> aufgeführten grundlegenden Anforderungen mit einem der folgenden Konformitätsbewertungsverfahren nachweisen:[^20]
 
 - a. die interne Fertigungskontrolle (Anhang 2);
 - b. die Baumusterprüfung mit anschliessender Prüfung der Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle (Anhang 3);
@@ -197,7 +202,7 @@ Die Herstellerin erstellt die technischen Unterlagen vor dem Inverkehrbringen de
 
 <sup>2</sup> Sie führen die anwendbaren Anforderungen auf und erfassen den Entwurf, die Herstellung und den Betrieb der Funkanlage, soweit sie für die Bewertung von Belang sind.
 
-<sup>3</sup> Die technischen Unterlagen müssen eine geeignete Risikoanalyse und -bewertung enthalten.[^15]
+<sup>3</sup> Die technischen Unterlagen müssen eine geeignete Risikoanalyse und -bewertung enthalten.[^21]
 
 <sup>4</sup>
 
@@ -240,7 +245,7 @@ Die technischen Unterlagen müssen gegebenenfalls mindestens folgende Elemente e
 Die Fulfilment-Dienstleisterin untersteht der Pflicht nach Absatz 1, wenn:
 
 - a. die Herstellerin und die von ihr bevollmächtigte Person nicht in der Schweiz niedergelassen sind; und
-- b. die Importeurin die Anlage für den Eigengebrauch importiert.[^16]
+- b. die Importeurin die Anlage für den Eigengebrauch importiert.[^22]
 
 ###### Art. 17 Prüf- und Konformitätsbewertungsstellen
 
@@ -248,7 +253,7 @@ Die Fulfilment-Dienstleisterin untersteht der Pflicht nach Absatz 1, wenn:
 
 Die Prüf- und Konformitätsbewertungsstellen, die Berichte ausarbeiten oder Bescheinigungen ausstellen, müssen:
 
-- a. entsprechend der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^17] (AkkBV) akkreditiert sein;
+- a. entsprechend der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^23] (AkkBV) akkreditiert sein;
 - b. in der Schweiz aufgrund internationaler Abkommen anerkannt sein; oder
 - c. nach schweizerischem Recht auf andere Weise ermächtigt sein.
 
@@ -279,7 +284,7 @@ Zusätzlich zu den in der AkkBV vorgesehenen Pflichten müssen die Konformitäts
 
 <sup>6</sup> Wenn die Herstellerin nicht in der Schweiz ansässig ist, muss jede Funkanlage zusätzlich den Namen, die Firma oder die eingetragene Handelsmarke der Importeurin und die Postadresse, unter der sie erreicht werden kann, enthalten. Ist dies nicht möglich, müssen diese Informationen auf der Verpackung der Anlage oder in einem Begleitdokument angebracht werden. Die Kontaktdaten sind in einer Sprache anzugeben, die für die Endnutzerinnen und Endnutzer leicht verständlich ist.
 
-<sup>6bis</sup> Wenn die Herstellerin und die von ihr bevollmächtigte Person nicht in der Schweiz ansässig sind und die Importeurin die Funkanlage für den Eigengebrauch importiert, müssen auf jeder Anlage zusätzlich der Name, die Firma oder die eingetragene Handelsmarke der Fulfilment-Dienstleisterin sowie die Postadresse, unter der sie erreicht werden kann, angebracht werden. Ist dies nicht möglich, so müssen diese Informationen auf der Verpackung der Anlage oder in einem Begleitdokument angegeben werden. Die Kontaktdaten sind in einer Sprache anzugeben, die für die Endnutzerinnen und Endnutzer leicht verständlich ist.[^18]
+<sup>6bis</sup> Wenn die Herstellerin und die von ihr bevollmächtigte Person nicht in der Schweiz ansässig sind und die Importeurin die Funkanlage für den Eigengebrauch importiert, müssen auf jeder Anlage zusätzlich der Name, die Firma oder die eingetragene Handelsmarke der Fulfilment-Dienstleisterin sowie die Postadresse, unter der sie erreicht werden kann, angebracht werden. Ist dies nicht möglich, so müssen diese Informationen auf der Verpackung der Anlage oder in einem Begleitdokument angegeben werden. Die Kontaktdaten sind in einer Sprache anzugeben, die für die Endnutzerinnen und Endnutzer leicht verständlich ist.[^24]
 
 <sup>7</sup> Das BAKOM erlässt die notwendigen administrativen Vorschriften.
 
@@ -293,19 +298,20 @@ Jeder Sendeanlage müssen ausserdem folgende Informationen beigefügt werden:
 
 - a. die Frequenzbänder, in denen die Funkanlage betrieben wird;
 - b. die in den Frequenzbändern, in denen die Funkanlage betrieben wird, abgestrahlte maximale Sendeleistung;
-- c. gegebenenfalls die Betriebsbeschränkungen, insbesondere die Pflicht, eine Konzession für den Betrieb zu erlangen.
+- c. gegebenenfalls die Betriebsbeschränkungen, insbesondere die Pflicht, eine Konzession für den Betrieb zu erlangen;
+- d.[^25] bei Funkanlagen nach Artikel 7 Absatz 2<sup>bis</sup> die Angaben zur Ladefunktion, zu den kompatiblen Ladenetzteilen sowie zum allenfalls beiliegenden Ladenetzteil.
 
-<sup>3</sup> Die Angabe nach Absatz 2 Buchstabe c ist auch auf der Verpackung anzubringen.
+<sup>3</sup> Die Informationen nach Absatz 2 Buchstaben c und d sind auch auf der Verpackung anzubringen. Die Informationen nach Absatz 2 Buchstabe d sind im Fall von Fernabsatz bei der Preisangabe anzubringen. Ist keine Verpackung vorhanden, so sind die Informationen zur Ladefunktion und zu den kompatiblen Ladenetzteilen an der Funkanlage anzubringen. Ist dies wegen der Grösse oder Art der Funkanlage nicht möglich, so muss die Benutzerin oder der Benutzer die Informationen als gesondertes Begleitdokument ausdrucken können.[^26]
 
 <sup>4</sup> Jedes Angebot von Funkanlagen, bei dem kein physisches Muster vorhanden ist, insbesondere im Internet oder in Prospekten, und deren Betrieb Einschränkungen unterliegt, muss deutlich auf diese Einschränkungen hinweisen.
 
-<sup>5</sup> Die Informationen müssen für die Benutzerinnen und Benutzer leicht verständlich und in der Amtssprache des Verkaufsorts abgefasst sein. In zweisprachigen Orten müssen sie in beiden Amtssprachen abgefasst sein.
+<sup>5</sup> Die Informationen müssen für die Benutzerinnen und Benutzer gut sichtbar, leserlich und verständlich sowie in der Amtssprache des Verkaufsorts abgefasst sein. In zweisprachigen Orten müssen sie in beiden Amtssprachen abgefasst sein.[^27]
 
 <sup>6</sup> Das BAKOM erlässt die notwendigen administrativen Vorschriften unter Berücksichtigung der internationalen Praxis.
 
 ###### Art. 20 Einschränkungen
 
-Können mit einer Funkempfangsanlage sowohl öffentliche als auch nicht öffentliche Funksendungen im Sinne von Artikel 179<sup>bis</sup> des Strafgesetzbuches[^19] abgehört werden, darf beim Anbieten und in den mitgelieferten Informationen nur das Abhören der öffentlichen Funksendungen erwähnt werden.
+Können mit einer Funkempfangsanlage sowohl öffentliche als auch nicht öffentliche Funksendungen im Sinne von Artikel 179<sup>bis</sup> des Strafgesetzbuches[^28] abgehört werden, darf beim Anbieten und in den mitgelieferten Informationen nur das Abhören der öffentlichen Funksendungen erwähnt werden.
 
 ## 4. Abschnitt: Allgemeine Pflichten der Wirtschaftsakteurinnen
 
@@ -316,7 +322,7 @@ Können mit einer Funkempfangsanlage sowohl öffentliche als auch nicht öffentl
 Auf Verlangen des BAKOM nennen die Wirtschaftsakteurinnen:
 
 - a. alle Wirtschaftsakteurinnen, von denen sie eine Funkanlage bezogen haben;
-- b. alle Wirtschaftsakteurinnen, denen sie eine Funkanlage abgegeben haben.[^20]
+- b. alle Wirtschaftsakteurinnen, denen sie eine Funkanlage abgegeben haben.[^29]
 
 <sup>2</sup> Sie müssen die Informationen nach Absatz 1 zehn Jahre nach dem Bezug der Funkanlage sowie zehn Jahre nach der Abgabe der Funkanlage vorlegen können.
 
@@ -332,9 +338,9 @@ Solange sich eine Funkanlage in der Verantwortung der Importeurinnen und der Hä
 
 <sup>3</sup> Händlerinnen, die der Auffassung sind oder Grund zu der Annahme haben, dass eine von ihnen auf dem Markt bereitgestellte Funkanlage nicht dieser Verordnung entsprechen, müssen dafür sorgen, dass die erforderlichen Korrekturmassnahmen ergriffen werden, um die Konformität dieser Anlage herzustellen, oder, falls nötig, sie zurückzunehmen oder zurückzurufen.
 
-<sup>4</sup> Sind mit der Funkanlage Risiken verbunden, so müssen die Herstellerinnen, bevollmächtigten Personen, Importeurinnen und Händlerinnen unverzüglich das BAKOM darüber unterrichten und dabei ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.[^21]
+<sup>4</sup> Sind mit der Funkanlage Risiken verbunden, so müssen die Herstellerinnen, bevollmächtigten Personen, Importeurinnen und Händlerinnen unverzüglich das BAKOM darüber unterrichten und dabei ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.[^30]
 
-<sup>5</sup> Sind mit der Funkanlage Risiken verbunden, so müssen die Fulfilment-Dienstleisterinnen unverzüglich das BAKOM darüber unterrichten und dabei ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen, sofern weder die Herstellerin noch die von ihr bevollmächtigte Person in der Schweiz ansässig ist und die Importeurin die Anlage für den Eigengebrauch importiert hat.[^22]
+<sup>5</sup> Sind mit der Funkanlage Risiken verbunden, so müssen die Fulfilment-Dienstleisterinnen unverzüglich das BAKOM darüber unterrichten und dabei ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen, sofern weder die Herstellerin noch die von ihr bevollmächtigte Person in der Schweiz ansässig ist und die Importeurin die Anlage für den Eigengebrauch importiert hat.[^31]
 
 ###### Art. 24 Mitwirkungspflichten
 
@@ -342,7 +348,13 @@ Solange sich eine Funkanlage in der Verantwortung der Importeurinnen und der Hä
 
 <sup>2</sup> Die Informationen und Dokumente müssen schriftlich in Papierform oder auf elektronischem Wege in einer Sprache, die für das BAKOM leicht verständlich ist, übermittelt werden.
 
-<sup>3</sup> Auf Verlangen des BAKOM wirken die Wirtschaftsakteurinnen und Anbieterinnen von Diensten der Informationsgesellschaft bei der Umsetzung aller Massnahmen zur Abwendung von Risiken mit, die mit den von ihnen auf dem Markt bereitgestellten Funkanlagen verbunden sind. Diese Pflicht gilt auch für die bevollmächtige Person für die Funkanlagen, die von ihrer Vollmacht betroffen sind.[^23]
+<sup>3</sup> Auf Verlangen des BAKOM wirken die Wirtschaftsakteurinnen und Anbieterinnen von Diensten der Informationsgesellschaft bei der Umsetzung aller Massnahmen zur Abwendung von Risiken mit, die mit den von ihnen auf dem Markt bereitgestellten Funkanlagen verbunden sind. Diese Pflicht gilt auch für die bevollmächtige Person für die Funkanlagen, die von ihrer Vollmacht betroffen sind.[^32]
+
+## 5. Abschnitt:[^33] Kombiniertes Angebot von Funkanlagen und Ladenetzteilen
+
+###### Art 24a
+
+Die Wirtschaftsakteurinnen müssen Funkanlagen nach Artikel 7 Absatz 2<sup>bis</sup>, die sie zusammen mit einem Ladenetzteil anbieten, auch ohne dieses anbieten.
 
 # 3. Kapitel: Ausnahmen
 
@@ -352,23 +364,23 @@ Solange sich eine Funkanlage in der Verantwortung der Importeurinnen und der Hä
 
 Von den Bestimmungen in Kapitel 2 ausgenommen sind:
 
-- a.[^24] Funkanlagen, die für militärische Zwecke, für Zwecke des Zivilschutzes <br> oder für andere Ausnahmesituationszwecke ausschliesslich auf Frequenzen, die der Armee zugewiesen sind, erstellt und betrieben werden, sofern sie nicht in einem gemeinsamen Funknetz zusammen mit anderen Organisationen erstellt und betrieben werden;
+- a.[^34] Funkanlagen, die für militärische Zwecke, für Zwecke des Zivilschutzes <br> oder für andere Ausnahmesituationszwecke ausschliesslich auf Frequenzen, die der Armee zugewiesen sind, erstellt und betrieben werden, sofern sie nicht in einem gemeinsamen Funknetz zusammen mit anderen Organisationen erstellt und betrieben werden;
 - b. Funkanlagen, die ausschliesslich zu technischen Versuchszwecken aufgrund einer diesbezüglich erteilten Funkkonzession erstellt und betrieben werden;
 - c. Funkanlagen, die auf Frequenzen über 3000 GHz erstellt und betrieben werden;
 - d. Funkanlagen für die Teilnahme am Amateurfunk, die nicht auf dem Markt bereitgestellt werden;
 - e. Bausätze (Art. 2 Abs. 5) für die Teilnahme am Amateurfunk, und zwar unabhängig davon, ob sie auf dem Markt bereitgestellt sind oder nicht;
-- f.[^25] auf dem Markt bereitgestellte Funkanlagen für die Teilnahme am Amateurfunk, die von einer oder einem nach Artikel 44 Absatz 1 Buchstaben a und b der Verordnung vom 18. November 2020[^26] über die Nutzung des Funkfrequenzspektrums (VNF) ermächtigten Funkamateurin oder Funkamateur für den Eigengebrauch geändert wurden;
+- f.[^35] auf dem Markt bereitgestellte Funkanlagen für die Teilnahme am Amateurfunk, die von einer nach Artikel 44 Absatz 1 Buchstaben a und b der Verordnung vom 18. November 2020[^36] über die Nutzung des Funkfrequenzspektrums (VNF) ermächtigten Funkamateurin oder einem nach der genannten Bestimmung ermächtigten Funkamateur für den Eigengebrauch nach Artikel 47 Absatz 3 und 4 VNF geändert wurden;
 - g.
   Funkanlagen, die von Personen mit Wohnsitz oder Sitz im Ausland provisorisch erstellt und nicht länger als drei Monate betrieben werden, wenn:
   - 1. ihr Erstellen und Betreiben im betreffenden Staat erlaubt ist, und
   - 2. ihre Leistung und ihre Frequenzen den durch das BAKOM festgelegten technischen Vorschriften entsprechen;
-- h.[^27] Sprech- und Navigationsfunkanlagen, die ausschliesslich und fest installiert in bemannten Luftfahrzeugen erstellt und betrieben werden und der Koordinierung des Luftverkehrs sowie dem sicheren Führen von Luftfahrzeugen dienen, soweit sie vom Bundesamt für Zivilluftfahrt zu diesem Zweck anerkannt sind; dieses informiert das BAKOM über die anerkannten Anlagen;
-- h<sup>bis</sup>.[^28] in unbemannten Luftfahrzeugen installierte Funkanlagen, deren Konstruktion nach Artikel 56 Absatz 1 der Verordnung (EU) 2018/1139[^29] zertifiziert ist und die zum Betrieb ausschliesslich auf den durch das Radioreglement vom 17. November 1995[^30] zugeteilten Frequenzen für den geschützten Flugbetrieb bestimmt sind;
+- h.[^37] Funkanlagen, die ausschliesslich und fest installiert in bemannten Luftfahrzeugen erstellt und betrieben werden und der Koordinierung des Luftverkehrs sowie dem sicheren Führen von Luftfahrzeugen dienen, soweit sie vom Bundesamt für Zivilluftfahrt zu diesem Zweck anerkannt sind; dieses informiert das BAKOM über die anerkannten Anlagen;
+- h<sup>bis</sup>.[^38] in unbemannten Luftfahrzeugen installierte Funkanlagen, deren Konstruktion nach Artikel 56 Absatz 1 der Verordnung (EU) 2018/1139[^39] zertifiziert ist und die zum Betrieb ausschliesslich auf den durch das Radioreglement vom 17. November 1995[^40] zugeteilten Frequenzen für den geschützten Flugbetrieb bestimmt sind;
 - i. massgefertigte Erprobungsmodule, die von Fachleuten ausschliesslich in Forschungs- und Entwicklungseinrichtungen für solche Zwecke verwendet werden;
 - j. Sendeanlagen zum Messen oder Testen, die von im Fernmeldebereich spezialisierten Personen erstellt und betrieben werden, sei es zum Aufdecken und Diagnostizieren von Problemen anlässlich der Inbetriebnahme, des Erstellens oder des Betreibens von Fernmeldeanlagen oder sei es zum Erstellen ihrer Charakteristika und Überprüfen ihrer Funktionstüchtigkeit;
 - k. Funkempfangsanlagen zum Messen oder Testen, sei es zum Aufdecken und Diagnostizieren von Problemen anlässlich der Inbetriebnahme, des Erstellens oder des Betreibens von Fernmeldeanlagen oder sei es zum Erstellen ihrer Charakteristika und Überprüfen ihrer Funktionstüchtigkeit.
 
-<sup>2</sup> Funkanlagen, die in den Anwendungsbereich von Kapitel 3 dieser Verordnung fallen, unterliegen bezüglich der Voraussetzungen für die Bereitstellung auf dem Markt der NEV[^31] und der VEMV[^32]. Vorbehalten bleiben Artikel 36–40 dieser Verordnung.
+<sup>2</sup> Funkanlagen, die in den Anwendungsbereich von Kapitel 3 dieser Verordnung fallen, unterliegen bezüglich der Voraussetzungen für die Bereitstellung auf dem Markt der NEV[^41] und der VEMV[^42]. Vorbehalten bleiben Artikel 36–40 dieser Verordnung.
 
 <sup>3</sup> Die Funkanlagen nach Absatz 1 Buchstaben b und g dürfen nicht auf dem Markt bereitgestellt werden.
 
@@ -378,19 +390,26 @@ Von den Bestimmungen in Kapitel 2 ausgenommen sind:
 
 ###### Art. 26 Zulassung von Anlagen
 
-<sup>1</sup> Unter Vorbehalt von Artikel 6 Absatz 2 können Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von den Behörden betrieben zu werden, erst auf dem Markt bereitgestellt werden, nachdem sie vom BAKOM zugelassen wurden. Die Zulassung durch das BAKOM gilt für alle Anlagen desselben Typs.[^33]
+<sup>1</sup> Unter Vorbehalt von Artikel 6 Absatz 2 können Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von den Behörden betrieben zu werden, erst auf dem Markt bereitgestellt werden, nachdem sie vom BAKOM zugelassen wurden. Die Zulassung durch das BAKOM gilt für alle Anlagen desselben Typs.[^43]
 
 <sup>2</sup> Die Anlagen nach Absatz 1 müssen die grundlegenden Anforderungen nach Artikel 7 Absatz 1 Buchstabe a erfüllen.
 
-<sup>3</sup> Die Anlagen nach Absatz 1 müssen auch gewisse Anforderungen in Bezug auf die Frequenznutzung nach den Artikeln 7 Absatz 2 und 9 sowie auf die elektromagnetische Verträglichkeit nach Artikel 7 Absatz 1 Buchstabe b erfüllen.[^34]
+<sup>3</sup> Die Anlagen nach Absatz 1 müssen auch gewisse Anforderungen in Bezug auf die Frequenznutzung nach den Artikeln 7 Absatz 2 und 9 sowie auf die elektromagnetische Verträglichkeit nach Artikel 7 Absatz 1 Buchstabe b erfüllen.[^44]
 
 <sup>4</sup> Zugelassene Anlagen müssen nach Artikel 18 Absatz 4 gekennzeichnet werden und die vom BAKOM ausgestellte Zulassungsnummer tragen. Die zur vorgesehenen Verwendung erforderlichen Informationen müssen beigelegt werden.
 
 <sup>5</sup> Das BAKOM erlässt die notwendigen technischen und administrativen Vorschriften.
 
-###### Art. 27 Bewilligung der Bereitstellung auf dem Markt
+###### Art. 27 Bewilligung für Wirtschaftsakteurinnen[^45]
 
-<sup>1</sup> Wer Funkanlagen nach Artikel 26 Absatz 1 auf dem Markt bereitstellen will, muss vorgängig eine Bewilligung des BAKOM einholen. Dieses kann die Bewilligung mit Bedingungen und Auflagen ergänzen. Es erlässt die notwendigen administrativen Vorschriften.
+<sup>1</sup>
+
+Vorgängig eine Bewilligung des BAKOM einholen muss, wer:
+
+- a. Funkanlagen nach Artikel 6 Absatz 2 importieren oder nach Artikel 26 Absatz 1 auf dem Markt bereitstellen will;
+- b. störende Anlagen nach Artikel 32*b* FMG herstellen will.[^46]
+
+<sup>1bis</sup> Das BAKOM kann die Bewilligung mit Bedingungen und Auflagen ergänzen. Es erlässt die notwendigen administrativen Vorschriften.[^47]
 
 <sup>2</sup> Werden die Bedingungen und Auflagen der Bewilligung nicht eingehalten, so kann das BAKOM die Bewilligung entschädigungslos entziehen.
 
@@ -403,19 +422,20 @@ Die Funkanlagen nach Artikel 26 Absatz 1 dürfen nur angeboten oder auf dem Mark
 - a. Polizei-, Strafverfolgungs- oder Strafvollzugsbehörden;
 - b. den Nachrichtendienst des Bundes;
 - c. die Armee;
-- d. Behörden, die für die Durchführung von Notsuchen sowie Fahndungen nach verurteilten Personen zuständig sind.[^35]
+- d. Behörden, die für die Durchführung von Notsuchen sowie Fahndungen nach verurteilten Personen zuständig sind;
+- e.[^48] Personen mit einer Bewilligung nach Absatz 1.[^49]
 
-###### Art. 27a[^36] Vorführung
+###### Art. 27a[^50] Vorführung, Test und Reparatur
 
-<sup>1</sup> Wer eine vom BAKOM nicht zugelassene Funkanlage, die dazu bestimmt ist, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden, zu Vorführungszwecken erstellen und betreiben will, benötigt eine Bewilligung des BAKOM.
+Wer eine Funkanlage, die dazu bestimmt ist, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden, zu Vorführungs-, Test- und Reparaturzwecken erstellen und betreiben will, benötigt eine Bewilligung des BAKOM nach Artikel 59*a* VNF[^51].
 
-<sup>2</sup> Das BAKOM erteilt die Bewilligung, wenn die Vorführung den aktuellen oder zukünftigen Regelbetrieb im beanspruchten Frequenzbereich nicht übermässig beeinträchtigt.
+###### Art. 28[^52] Betriebsbeschränkung
 
-<sup>3</sup> Die Vorführung ist ausschliesslich in dem vom BAKOM bestimmten Rahmen zulässig. Dieses legt insbesondere die Dauer und den Ort der Vorführung sowie die für die Sendungen zulässigen Frequenzbänder fest. Sendungen ausserhalb dieser Bänder müssen so tief wie möglich sein.
+Funkanlagen nach Artikel 6 Absatz 2 dürfen nur unter den Bedingungen nach den Artikeln 53–59*a* VNF[^53] betrieben werden.
 
-###### Art. 28[^37] Betriebsbeschränkung
+###### Art 28a[^54] Korrespondenzadresse
 
-Funkanlagen nach Artikel 26 Absatz 1 dürfen nur von den Behörden nach Artikel 27 Absatz 4 und nach den Bedingungen nach den Artikeln 53–59 VNF[^38] betrieben werden.
+Gesuchstellerinnen mit Sitz im Ausland müssen eine Korrespondenzadresse in der Schweiz angeben, an welche insbesondere Mitteilungen und Verfügungen rechtsgültig zugestellt werden können.
 
 ## 2. Abschnitt: Messe und Vorführung
 
@@ -423,28 +443,34 @@ Funkanlagen nach Artikel 26 Absatz 1 dürfen nur von den Behörden nach Artikel 
 
 <sup>1</sup> Wer eine Funkanlage ausstellt, die den Voraussetzungen für ihre Bereitstellung auf dem Markt nicht entspricht, muss deutlich darauf hinweisen, dass die betreffende Anlage die Vorschriften nicht erfüllt und nicht auf dem Markt bereitgestellt oder in Betrieb genommen werden darf.
 
-<sup>2</sup> Wer eine Funkanlage, die den Voraussetzungen für ihre Bereitstellung auf dem Markt nicht entspricht, zu Vorführungszwecken erstellen und betreiben will, muss die erforderliche Konzession erlangen (Art. 30 VNF[^39]).[^40]
+<sup>2</sup> Wer eine Funkanlage, die den Voraussetzungen für ihre Bereitstellung auf dem Markt nicht entspricht, zu Vorführungszwecken erstellen und betreiben will, muss die erforderliche Konzession erlangen (Art. 30 VNF[^55]).[^56]
 
-<sup>3</sup> Die Artikel 22 NEV[^41] und 22 VEMV[^42] sind vorbehalten.
+<sup>3</sup> Die Artikel 22 NEV[^57] und 22 VEMV[^58] sind vorbehalten.
+
+## 3. Abschnitt:[^59] Funkanlagen, die durch die Armee oder den Zivilschutz in Frequenzbereichen betrieben werden, die sowohl für militärische als auch zivile Nutzungen vorgesehen sind
+
+###### Art 29a
+
+Funkanlagen nach Artikel 6 Absatz 3 dürfen nur unter Einhaltung der vom BAKOM nach Konsultation der zuständigen militärischen Stelle festgelegten technischen Parameter nach Artikel 8 Absatz 2 Buchstabe i VNF[^60] auf dem Markt bereitgestellt, erstellt und betrieben werden.
 
 # 5. Kapitel: Bereitstellung auf dem Markt und Vorführung von neuen leitungsgebundenen Fernmeldeanlagen
 
 ###### Art. 30 Bereitstellung auf dem Markt
 
-<sup>1</sup> Leitungsgebundene Fernmeldeanlagen dürfen nur auf dem Markt bereitgestellt werden, wenn sie bezüglich Bereitstellung auf dem Markt den anwendbaren Bestimmungen der NEV[^43] und der VEMV[^44] entsprechen.
+<sup>1</sup> Leitungsgebundene Fernmeldeanlagen dürfen nur auf dem Markt bereitgestellt werden, wenn sie bezüglich Bereitstellung auf dem Markt den anwendbaren Bestimmungen der NEV[^61] und der VEMV[^62] entsprechen.
 
 <sup>2</sup>
 
 Die folgenden leitungsgebundenen Fernmeldeendeinrichtungen sind von Absatz 1 ausgenommen, dürfen aber nur in Betrieb genommen und betrieben werden, wenn sie weder Personen noch Güter gefährden und den Fernmeldeverkehr und den Rundfunk nicht stören:
 
 - a. Anlagen, die ausschliesslich zu technischen Versuchszwecken während maximal 18 Monaten in Betrieb genommen und betrieben werden;
-- b. Anlagen, die ausschliesslich von institutionellen Begünstigten, die Vorrechte, Immunitäten und Erleichterungen nach Artikel 2 Absatz 1 Buchstaben a, b, d–f, i, k und l des Gaststaatgesetzes vom 22. Juni 2007[^45] geniessen, innerhalb ihrer Gebäude oder Gebäudeteile oder auf unmittelbar daran angrenzendem Gelände in Betrieb genommen und betrieben werden.
+- b. Anlagen, die ausschliesslich von institutionellen Begünstigten, die Vorrechte, Immunitäten und Erleichterungen nach Artikel 2 Absatz 1 Buchstaben a, b, d–f, i, k und l des Gaststaatgesetzes vom 22. Juni 2007[^63] geniessen, innerhalb ihrer Gebäude oder Gebäudeteile oder auf unmittelbar daran angrenzendem Gelände in Betrieb genommen und betrieben werden.
 
 ###### Art. 31 Vorführung
 
 <sup>1</sup> Wer eine leitungsgebundene Fernmeldeendeinrichtung, die den Voraussetzungen für ihre Bereitstellung auf dem Markt nicht entspricht, zu Vorführungszwecken durch Anschluss an ein Netz einer Fernmeldedienstanbieterin in Betrieb nehmen und betreiben will, muss die Einwilligung dieser Anbieterin erlangen.
 
-<sup>2</sup> Die Artikel 22 NEV[^46] und 22 VEMV[^47] sind vorbehalten.
+<sup>2</sup> Die Artikel 22 NEV[^64] und 22 VEMV[^65] sind vorbehalten.
 
 # 6. Kapitel: Inbetriebnahme, Erstellen und Betreiben von Fernmeldeanlagen
 
@@ -452,7 +478,7 @@ Die folgenden leitungsgebundenen Fernmeldeendeinrichtungen sind von Absatz 1 aus
 
 <sup>1</sup> Funkanlagen, die durch diese Verordnung abgedeckt sind und in Betrieb genommen werden, müssen dieser Verordnung entsprechen.
 
-<sup>2</sup> In Betrieb genommene leitungsgebundene Fernmeldeanlagen müssen den anwendbaren Bestimmungen der VEMV[^48] bezüglich der Bedingungen der Inbetriebnahme entsprechen.
+<sup>2</sup> In Betrieb genommene leitungsgebundene Fernmeldeanlagen müssen den anwendbaren Bestimmungen der VEMV[^66] bezüglich der Bedingungen der Inbetriebnahme entsprechen.
 
 <sup>3</sup> Fernmeldeanlagen müssen ordnungsgemäss installiert und gewartet sowie bestimmungsgemäss betrieben werden.
 
@@ -490,15 +516,15 @@ Werden die anwendbaren technischen Normen oder Vorschriften wesentlich geändert
 
 ###### Art. 36 Grundsätze
 
-<sup>1</sup> Das BAKOM kontrolliert, ob die auf dem Markt bereitgestellten, in Betrieb genommenen, erstellten oder betriebenen Fernmeldeanlagen den Bestimmungen dieser Verordnung und seinen eigenen Vorschriften (Art. 33 Abs. 1 FMG) entsprechen. Die Kontrolle der Aspekte betreffend den Schutz der Gesundheit und Sicherheit (Art. 7 Abs. 1 Bst. a) obliegt der Vollzugsbehörde der NEV[^49].
+<sup>1</sup> Das BAKOM kontrolliert, ob die auf dem Markt bereitgestellten, in Betrieb genommenen, erstellten oder betriebenen Fernmeldeanlagen den Bestimmungen dieser Verordnung und seinen eigenen Vorschriften (Art. 33 Abs. 1 FMG) entsprechen. Die Kontrolle der Aspekte betreffend den Schutz der Gesundheit und Sicherheit (Art. 7 Abs. 1 Bst. a) obliegt der Vollzugsbehörde der NEV[^67].
 
 <sup>2</sup> Es führt zu diesem Zweck Stichproben durch. Es führt auch eine Kontrolle durch, wenn es Grund zur Annahme hat, dass eine Fernmeldeanlage nicht den Bestimmungen dieser Verordnung und den Vorschriften des BAKOM entspricht. Es ist zudem ermächtigt, anlässlich eines Konzessionsgesuchs Kontrollen von Fernmeldeanlagen durchzuführen.
 
-<sup>3</sup> Es kann vom Bundesamt für Zoll und Grenzsicherheit (BAZG)[^50] verlangen, dass sie ihm Auskünfte über die Einfuhr von Fernmeldeanlagen für einen bestimmten Zeitraum erteilt.
+<sup>3</sup> Es kann vom Bundesamt für Zoll und Grenzsicherheit (BAZG)[^68] verlangen, dass sie ihm Auskünfte über die Einfuhr von Fernmeldeanlagen für einen bestimmten Zeitraum erteilt.
 
 <sup>4</sup> Stösst das BAZG im Rahmen seiner normalen Tätigkeiten auf Fernmeldeanlagen, bei denen es aufgrund einer vom BAKOM erstellten Kontrollliste den Verdacht hat, dass sie den Bestimmungen dieser Verordnung nicht entsprechen, erhebt es ein Muster und übermittelt es unverzüglich dem BAKOM.
 
-<sup>5</sup> Die Anlageschutzverordnung vom 2. Mai 1990[^51] bleibt für die militärischen Fernmeldeanlagen vorbehalten.
+<sup>5</sup> Die Anlageschutzverordnung vom 2. Mai 1990[^69] bleibt für die militärischen Fernmeldeanlagen vorbehalten.
 
 ###### Art. 37 Befugnisse
 
@@ -528,7 +554,7 @@ Das BAKOM lässt eine Fernmeldeanlage von einer Stelle nach Artikel 17 prüfen, 
 
 ###### Art. 39 Massnahmen
 
-<sup>1</sup> Belegt die Kontrolle, dass Bestimmungen dieser Verordnung oder die Vorschriften des BAKOM verletzt sind, so trifft dieses nach Anhörung der für die Bereitstellung auf dem Markt oder das Betreiben verantwortlichen Person die entsprechenden Massnahmen nach Artikel 33 Absatz 3 FMG. Es kann die getroffenen Massnahmen veröffentlichen oder im Abrufverfahren zugänglich machen.
+<sup>1</sup> Belegt die Kontrolle, dass Bestimmungen dieser Verordnung oder die Vorschriften des BAKOM verletzt sind, so kann dieses nach Anhörung der für die Bereitstellung auf dem Markt oder das Betreiben verantwortlichen Person die entsprechenden Massnahmen nach Artikel 33 Absatz 3 FMG treffen. Es kann die getroffenen Massnahmen veröffentlichen oder im Abrufverfahren zugänglich machen.[^70]
 
 <sup>2</sup> Liefern die technischen Unterlagen nicht genügend nützliche Informationen oder Hinweise zur Sicherstellung der Konformität der Fernmeldeanlagen mit den grundlegenden Anforderungen in dieser Verordnung und erfüllen somit die Anforderungen nach Artikel 14 nicht, kann das BAKOM die Herstellerin oder die Importeurin auffordern, dass sie innerhalb einer bestimmten Frist die Konformität mit den grundlegenden Anforderungen dieser Verordnung durch eine vom BAKOM akzeptierten Stelle auf eigene Kosten überprüfen lässt.
 
@@ -536,7 +562,7 @@ Das BAKOM lässt eine Fernmeldeanlage von einer Stelle nach Artikel 17 prüfen, 
 
 <sup>4</sup>
 
-Wenn das BAKOM die Bevölkerung in Anwendung von Artikel 33 Absatz 4 FMG informiert, veröffentlicht es insbesondere folgende Informationen oder macht diese im Abrufverfahren zugänglich:[^52]
+Wenn das BAKOM die Bevölkerung in Anwendung von Artikel 33 Absatz 4 FMG informiert, veröffentlicht es insbesondere folgende Informationen oder macht diese im Abrufverfahren zugänglich:[^71]
 
 - a. die getroffenen Massnahmen;
 - b. den bestimmungsgemässe Gebrauch der Fernmeldeanlage;
@@ -560,11 +586,11 @@ Wenn das BAKOM die Bevölkerung in Anwendung von Artikel 33 Absatz 4 FMG informi
 
 ###### Art. 42 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 14. Juni 2002[^53] über Fernmeldeanlagen wird aufgehoben.
+Die Verordnung vom 14. Juni 2002[^72] über Fernmeldeanlagen wird aufgehoben.
 
 ###### Art. 43 Änderung weiterer Rechtsakte
 
-<sup>1</sup> und <sup>2</sup> ...[^54]
+<sup>1</sup> und <sup>2</sup> …[^73]
 
 ###### Art. 44 Übergangsbestimmungen
 
@@ -574,11 +600,18 @@ Die Verordnung vom 14. Juni 2002[^53] über Fernmeldeanlagen wird aufgehoben.
 
 Bis zum 12. Juni 2017 dürfen Funkanlagen, die nicht der vorliegenden Verordnung entsprechen, weiterhin in Verkehr gebracht werden, wenn sie:
 
-- a. der Verordnung vom 14. Juni 2002[^55] über Fernmeldeanlagen entsprechen; oder
+- a. der Verordnung vom 14. Juni 2002[^74] über Fernmeldeanlagen entsprechen; oder
 - b.
   von einer Konformitätsbewertung gemäss Artikel 16 Buchstabe g<sup>bis</sup>–h<sup>bis</sup> der Verordnung vom 14. Juni 2002 über Fernmeldeanlagen ausgenommen waren und:
-  - 1. konform zu der Verordnung vom 9. April 1997[^56] über elektrische Niederspannungserzeugnisse und der Verordnung vom 18. November 2009[^57] über die elektromagnetische Verträglichkeit waren, oder
-  - 2. konform zu der Verordnung vom 25. November 2015[^58] über elektrische Niederspannungserzeugnisse und der Verordnung vom 25. November 2015[^59] über die elektromagnetische Verträglichkeit sind.
+  - 1. konform zu der Verordnung vom 9. April 1997[^75] über elektrische Niederspannungserzeugnisse und der Verordnung vom 18. November 2009[^76] über die elektromagnetische Verträglichkeit waren, oder
+  - 2. konform zu der Verordnung vom 25. November 2015[^77] über elektrische Niederspannungserzeugnisse und der Verordnung vom 25. November 2015[^78] über die elektromagnetische Verträglichkeit sind.
+
+###### Art. 44a[^79] Übergangsbestimmung zur Änderung vom 23. November 2023
+
+Funkanlagen, welche die Anforderungen nach den Artikeln 7 Absatz 2<sup>bis</sup>, 19 Absätze 2 Buchstabe d und 3 sowie 24*a* nicht erfüllen, dürfen auf dem Markt bis zum folgenden Zeitpunkt bereitgestellt werden:
+
+- a. Laptops: bis 26. April 2026;
+- b. übrige Funkanlagen: bis 28. Dezember 2024.
 
 ###### Art. 45 Inkrafttreten
 
@@ -600,7 +633,7 @@ Anhang 1
 
 - 1.2 Bei einer Verkleinerung oder Vergrösserung des Konformitätskennzeichens müssen seine Proportionen beibehalten werden.
 - **2.** **Ausländisches Konformitätskennzeichen**
-- 2.1 Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/2008<sup>[^60]</sup> festgelegt ist. Die Illustration dient Informationszwecken.
+- 2.1 Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/2008<sup>[^80]</sup> festgelegt ist. Die Illustration dient Informationszwecken.
 
 [Bild]
 
@@ -703,7 +736,7 @@ Anhang 4
   - f. die qualitätsbezogenen Unterlagen, wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation des Personals usw.;
   - g. Mittel, mit denen die Erreichung der geforderten Entwurfs- und Produktqualität sowie die konkrete Funktionsweise des Qualitätssicherungssystems überwacht werden können.
 - 3.3 Die Konformitätsbewertungsstelle bewertet das Qualitätssicherungssystem, um festzustellen, ob es die in Ziffer 3.2 genannten Anforderungen erfüllt.
-- Bei den Bestandteilen des Qualitätssicherungssystems, die die entsprechenden Spezifikationen der durch das SECO bezeichneten einschlägigen Norm (Anhang 2 AkkBV[^61]) erfüllen, geht sie von einer Konformität mit diesen Anforderungen aus.
+- Bei den Bestandteilen des Qualitätssicherungssystems, die die entsprechenden Spezifikationen der durch das SECO bezeichneten einschlägigen Norm (Anhang 2 AkkBV[^81]) erfüllen, geht sie von einer Konformität mit diesen Anforderungen aus.
 - Zusätzlich zur Erfahrung mit Qualitätsmanagementsystemen verfügt mindestens ein Mitglied des Auditteams über Erfahrung mit der Bewertung auf dem entsprechenden Gebiet im Bereich Funkanlagen und der betreffenden Funkanlagentechnologie sowie über Kenntnis der geltenden Anforderungen dieser Verordnung. Das Audit umfasst auch einen Kontrollbesuch in den Räumlichkeiten der Herstellerin. Das Auditteam überprüft die in Ziffer 3.1 Buchstabe b genannten technischen Unterlagen, um sich zu vergewissern, dass die Herstellerin in der Lage ist, die Anforderungen dieser Verordnung zu erkennen und die erforderlichen Prüfungen durchzuführen, damit die Konformität der Funkanlage mit diesen Anforderungen gewährleistet ist.
 - Die Herstellerin oder ihre bevollmächtigte Person wird von der Entscheidung in Kenntnis gesetzt.
 - Die Mitteilung enthält die Ergebnisse der Prüfung und die Entscheidung mit ihrer Begründung.
@@ -754,15 +787,15 @@ Anhang 5
   - [tab] Verordnung vom 25. November 2015 über Fernmeldeanlagen
   - [tab] gegebenenfalls weitere anwendbare Rechtsvorschriften
 - 6. Angabe der einschlägigen technischen Normen, die zugrunde gelegt wurden, oder Angabe der anderen technischen Spezifikationen, bezüglich derer die Konformität erklärt wird. Dabei müssen die jeweilige Identifikationsnummer, die angewandte Fassung und gegebenenfalls das Ausgabedatum angegeben werden:
-- 7. Gegebenenfalls: Die Konformitätsbewertungsstelle (Name, Identifikationsnummer) hat ... (Beschreibung ihrer Mitwirkung) und folgende Baumusterprüfbescheinigung ausgestellt: ...
-- 8. Gegebenenfalls: Beschreibung des Zubehörs und der Bestandteile einschliesslich Software, die den bestimmungsgemässen Betrieb der Funkanlage ermöglichen und von der Konformitätserklärung erfasst werden: ...
+- 7. Gegebenenfalls: Die Konformitätsbewertungsstelle (Name, Identifikationsnummer) hat … (Beschreibung ihrer Mitwirkung) und folgende Baumusterprüfbescheinigung ausgestellt: …
+- 8. Gegebenenfalls: Beschreibung des Zubehörs und der Bestandteile einschliesslich Software, die den bestimmungsgemässen Betrieb der Funkanlage ermöglichen und von der Konformitätserklärung erfasst werden: …
 - 9.
   Zusatzangaben:
   - [tab] Unterzeichnet für und im Namen von:
   - [tab] (Ort und Datum der Ausstellung):
   - [tab] (Name, Funktion) (Unterschrift):
 
-<sup>2</sup> Die Konformitätserklärung für eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang VI der Richtlinie 2014/53/EU[^62] ausgestellt werden.
+<sup>2</sup> Die Konformitätserklärung für eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang VI der Richtlinie 2014/53/EU[^82] ausgestellt werden.
 
 Anhang 6
 
@@ -772,10 +805,10 @@ Anhang 6
 
 <sup>1</sup> Die vereinfachte Konformitätserklärung für eine Funkanlage, die das schweizerische Konformitätskennzeichen gemäss Anhang 1 Ziffer 1 trägt, hat folgenden Wortlaut:
 
-- – Hiermit erklärt [Name der Herstellerin], dass der Funkanlagentyp [Bezeichnung] der Verordnung vom ... über Fernmeldeanlagen entspricht.
+- – Hiermit erklärt [Name der Herstellerin], dass der Funkanlagentyp [Bezeichnung] der Verordnung vom … über Fernmeldeanlagen entspricht.
 - – Der vollständige Text der Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [genaue Adresse]
 
-<sup>2</sup> Die vereinfachte Konformitätserklärung für eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang VII der Richtlinie 2014/53/EU[^63] ausgestellt werden.
+<sup>2</sup> Die vereinfachte Konformitätserklärung für eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang VII der Richtlinie 2014/53/EU[^83] ausgestellt werden.
 
 [^1]: SR 784.10
 [^2]: SR 946.51
@@ -787,56 +820,76 @@ Anhang 6
 [^8]: Diese Vorschriften können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel oder unter der Internetadresse www.bakom.ch eingesehen resp. gegen Entgelt bezogen werden.
 [^9]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch, oder beim Schweizerischen Verband der Telekommunikation ASUT, Klösterlistutz 8, 3013 Bern eingesehen oder gegen Entgelt bezogen werden.
 [^10]: Diese Liste kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel oder unter der Internetadresse www.bakom.ch eingesehen oder gegen Entgelt bezogen werden.
-[^11]: SR 734.26
-[^12]: SR 734.5
-[^13]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^14]: In Kraft seit 12. Juni 2018 (siehe Art. 45 Abs. 2).
-[^15]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^16]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6213).
-[^17]: SR 946.512
-[^18]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6213).
-[^19]: SR 311.0
-[^20]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^21]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6213).
+[^11]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^12]: SR 734.26
+[^13]: SR 734.5
+[^14]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^15]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^16]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^17]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^18]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^19]: In Kraft seit 12. Juni 2018 (siehe Art. 45 Abs. 2).
+[^20]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^21]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
 [^22]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6213).
-[^23]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6213).
-[^24]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^25]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^26]: SR 784.102.1
-[^27]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^28]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^29]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, Fassung gemäss ABl. L 212 vom 22.8.2018, S. 1.
-[^30]: SR 0.784.403.1
-[^31]: SR 734.26
-[^32]: SR 734.5
-[^33]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^23]: SR 946.512
+[^24]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6213).
+[^25]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^26]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^27]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^28]: SR 311.0
+[^29]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^30]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6213).
+[^31]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6213).
+[^32]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6213).
+[^33]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
 [^34]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^35]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^36]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^37]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^38]: SR 784.102.1
-[^39]: SR 784.102.1
-[^40]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^35]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^36]: SR 784.102.1
+[^37]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^38]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^39]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, Fassung gemäss ABl. L 212 vom 22.8.2018, S. 1.
+[^40]: SR 0.784.403.1
 [^41]: SR 734.26
 [^42]: SR 734.5
-[^43]: SR 734.26
-[^44]: SR 734.5
-[^45]: SR 192.12
-[^46]: SR 734.26
-[^47]: SR 734.5
-[^48]: SR 734.5
-[^49]: SR 734.26
-[^50]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^51]: SR 510.518.1
-[^52]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
-[^53]: [AS 2002 2086, 2003 4771, 2005 677, 2007 995 7085 Ziff. II, 2008 1903, 2009 5837 6243 Anhang 3 Ziff. II 7, 2012 6561, 2014 4169, 2016 119 Art. 30 Abs. 2 Bst. e]
-[^54]: Die Änderungen können unter AS 2016 179 konsultiert werden.
-[^55]: [AS 2002 2086, 2003 4771, 2005 677, 2007 995 7085 Ziff. II, 2008 1903, 2009 5837 6243 Anhang 3 Ziff. II 7, 2012 6561, 2014 4169, 2016 119 Art. 30 Abs. 2 Bst. e]
-[^56]: [AS 1997 1016, 2000 734 Art. 19 Ziff. 2762 Ziff. I 3, 2007 4477 Ziff. IV 23, 2009 6243 Anhang 3 Ziff. II 4, 2010 2583 Anhang 4 Ziff. II 12749 Ziff. I 1, 2013 3509 Anhang Ziff. 2. AS 2016 105 Art. 29]
-[^57]: [AS 2009 6243, 2014 4159. AS 2016 119 Art. 30 Abs. 1]
-[^58]: SR 734.26
-[^59]: SR 734.5
-[^60]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30
-[^61]: SR 946.512
-[^62]: Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG, Fassung gemäss ABl. L 153, vom 22. Mai 2014, S. 62
-[^63]: Siehe Fussnote zu Anhang 5 Abs. 2.
+[^43]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^44]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^45]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^46]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^47]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^48]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^49]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^50]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020 (AS 2020 6213). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^51]: SR 784.102.1
+[^52]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^53]: SR 784.102.1
+[^54]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^55]: SR 784.102.1
+[^56]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^57]: SR 734.26
+[^58]: SR 734.5
+[^59]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^60]: SR 784.102.1
+[^61]: SR 734.26
+[^62]: SR 734.5
+[^63]: SR 192.12
+[^64]: SR 734.26
+[^65]: SR 734.5
+[^66]: SR 734.5
+[^67]: SR 734.26
+[^68]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^69]: SR 510.518.1
+[^70]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^71]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6213).
+[^72]: [AS 2002 2086; 2003 4771; 2005 677; 2007 995, 7085 Ziff. II; 2008 1903; 2009 5837, 6243 Anhang 3 Ziff. II 7; 2012 6561; 2014 4169; 2016 119 Art. 30 Abs. 2 Bst. e]
+[^73]: Die Änderungen können unter AS 2016 179 konsultiert werden.
+[^74]: [AS 2002 2086; 2003 4771; 2005 677; 2007 995, 7085 Ziff. II; 2008 1903; 2009 5837, 6243 Anhang 3 Ziff. II 7; 2012 6561; 2014 4169; 2016 119 Art. 30 Abs. 2 Bst. e]
+[^75]: [AS 1997 1016; 2000 734 Art. 19 Ziff. 2,762 Ziff. I 3;2007 4477 Ziff. IV 23; 2009 6243 Anhang 3 Ziff. II 4; 2010 2583 Anhang 4 Ziff. II 1,2749 Ziff. I 1; 2013 3509 Anhang Ziff. 2. AS 2016 105 Art. 29]
+[^76]: [AS 2009 6243; 2014 4159. AS 2016 119 Art. 30 Abs. 1]
+[^77]: SR 734.26
+[^78]: SR 734.5
+[^79]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 720).
+[^80]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30
+[^81]: SR 946.512
+[^82]: Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG, Fassung gemäss ABl. L 153, vom 22. Mai 2014, S. 62
+[^83]: Siehe Fussnote zu Anhang 5 Abs. 2.
