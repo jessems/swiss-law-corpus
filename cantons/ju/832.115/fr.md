@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224666/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -110,12 +110,17 @@ moins de 18 ans révolus.
 
 832.115
 
-4 La prime est réduite, pour les enfants de moins de 18 ans révolus et les
+4 La prime est réduite, pour les enfants de moins de 18 ans révolus, de
 
-adultes en formation de moins de 25 ans révolus qui sont à la charge de
-leurs parents, d'au moins la moitié de la prime la plus avantageuse en
-modèle d'assurance du médecin de famille offerte par un assureur sur
-l'ensemble du territoire cantonal.14)
+80 % au moins de la prime la plus avantageuse, modèles d'assurance
+traditionnel et du médecin de famille confondus, offerte par un assureur
+sur l'ensemble du territoire cantonal.14)17)
+5 La prime est réduite, pour les adultes en formation de moins de 25 ans
+
+révolus qui sont à la charge de leurs parents, de 50 % au moins de la
+prime la plus avantageuse, modèles d'assurance traditionnel et du
+médecin de famille confondus, offerte par un assureur sur l'ensemble du
+territoire cantonal.18)
 Revenu
 déterminant
 
@@ -141,8 +146,7 @@ d) la déduction par contribuable avec enfant à charge est majorée d'un
 montant fixé chaque année;
 e) la déduction par enfant à charge est majorée d'un montant fixé
 chaque année;
-12)
-f) un pourcentage allant jusqu'à 5 % de la fortune imposable
+f)12) un pourcentage allant jusqu'à 5 % de la fortune imposable
 déterminante pour le taux (fortune mondiale) taxée définitivement est
 ajouté; il est arrêté chaque année.
 3 Pour les
@@ -156,13 +160,12 @@ d'assurance, pour autant que les membres de leur famille résident en
 Suisse au 1er janvier de l'année d'assurance considérée ou qu'ils y
 prennent domicile à la même date. Les requérants vivant seuls en Suisse
 sont considérés comme célibataires.
-4 Le revenu ainsi corrigé est le revenu déterminant en vue du calcul des
-
-réductions.
-
 3
 
 832.115
+4 Le revenu ainsi corrigé est le revenu déterminant en vue du calcul des
+
+réductions.
 5 Le revenu déterminant pour les parents est également valable pour les
 
 enfants dont ils assument la charge.
@@ -172,8 +175,14 @@ déterminants des
 concubins
 
 Art. 8a16) 1 Les revenus déterminants des concubins, calculés selon
-l'article 8, sont cumulés pour établir le droit à la réduction des primes des
-enfants et adultes de moins de 25 ans en formation qu’ils ont en commun.
+l'article 8, sous réserve de l'alinéa 1bis, sont cumulés pour établir :
+a) le droit à la réduction des primes des enfants et adultes de moins de
+25 ans en formation qu’ils ont en commun;
+b) la réduction de prime supplémentaire au sens de l'article 20, alinéa
+1bis, de la loi portant introduction de la loi fédérale sur l'assurancemaladie4).17)
+1bis Les déductions prévues à l'article 8, alinéa 2, lettre e, sont appliquées
+
+au concubin qui a le revenu imposable le plus élevé.18)
 2 La Caisse de compensation procède aux investigations nécessaires afin
 
 de déterminer si l'alinéa 1 s'applique. Les concubins sont tenus de
@@ -210,6 +219,9 @@ réduction de prime, jusqu'à concurrence de la prime de l'assureur qui
 offre, sur l'ensemble du territoire cantonal, la prime la plus
 avantageuse en tiers payant et en modèle d'assurance du médecin
 de famille.
+4
+
+832.115
 
 c) Couverture
 des primes,
@@ -224,11 +236,6 @@ irrécouvrables
 Art. 11 1 Une partie des subsides sert à financer les primes et les intérêts
 moratoires qui s'avèrent irrécouvrables conformément à l’article
 64a LAMal1).
-
-4
-
-832.115
-
 1bis Les primes et les intérêts moratoires irrécouvrables des bénéficiaires
 
 de prestations complémentaires à l'AVS/AI sont mis à la charge de ces
@@ -272,16 +279,15 @@ Art. 14 Tout assuré qui veut bénéficier d'une réduction de ses primes
 doit formuler une demande, à l'exception des bénéficiaires de prestations
 complémentaires à l'AVS/AI qui l'obtiennent d'office.
 
+5
+
+832.115
+
 b) Attestation
 
 Art. 15 1 La Caisse de compensation fournit une attestation à chaque
 assuré ou famille qui a droit aux réductions des primes (art. 4, al. 2) dans
 la mesure où il n'en bénéficiait pas l'année précédente.
-
-5
-
-832.115
-
 2 L'assuré présente l'attestation dûment remplie, signée et accompagnée
 
 de son certificat d'assurance-maladie à la Caisse de compensation à titre
@@ -337,15 +343,13 @@ financières
 Art. 18 1 Celui qui fournit des aides financières aux assurés démunis
 peut présenter la demande de réduction des primes à la place des
 assurés.
+6
+
+832.115
 2
 
 Sont considérés comme assurés démunis les bénéficiaires d'aide
 sociale.
-
-6
-
-832.115
-
 Décision d'office
 
 Art. 19 La Caisse de compensation rend d'office une décision d'octroi
@@ -534,6 +538,10 @@ depuis le 1er janvier 2020
 2022
 16) Introduit par le ch. I de l'ordonnance du 2 novembre 2022, en vigueur depuis le
 1er janvier 2023
+17) Nouvelle teneur selon le ch. I de l'ordonnance du 10 octobre 2023, en vigueur depuis
+le 1er janvier 2024
+18) Introduit par le ch. I de l'ordonnance du 10 octobre 2023, en vigueur depuis le
+1er janvier 2024
 7)
 
 10
