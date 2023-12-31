@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.1"
 title: "Gesetz über die Organisation des Staatsrates und der Verwaltung"
 lang: "fr"
-version: "2021-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.1/versions/6968/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.1/versions/8182/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5914"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'organisation du Conseil d'Etat et de l'administration
 
 (LOCEA)
 
-du 16.10.2001 (version entrée en vigueur le 01.12.2021)
+du 16.10.2001 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -47,7 +47,7 @@ Décrète:
 - b) il dirige l'administration cantonale;
 - c) il remplit des fonctions en matière législative;
 - d) il accomplit les actes d'exécution et de juridiction qui lui incombent;
-- e) il exerce les autres attributions qui lui sont confiées par la Constitution et la loi.
+- e) il exerce les autres attributions qui lui sont confiées par la Constitution[^1] et la loi.
 
 <sup>2</sup> Il rend compte de ses activités au Grand Conseil, assure l'information du public et pourvoit à la mise en œuvre du droit d'accès aux documents officiels.
 
@@ -141,7 +141,7 @@ Décrète:
 
 ###### Art. 11 Début et fin des fonctions
 
-<sup>1</sup> Les membres du Conseil d'Etat sont élus et assermentés conformément aux dispositions de la Constitution, de la loi sur l'exercice des droits politiques et de la loi sur le Grand Conseil.
+<sup>1</sup> Les membres du Conseil d'Etat sont élus et assermentés conformément aux dispositions de la Constitution[^2], de la loi sur l'exercice des droits politiques[^3] et de la loi sur le Grand Conseil[^4].
 
 <sup>2</sup> Ils entrent en fonction le premier jour du mois suivant leur assermentation.
 
@@ -171,7 +171,7 @@ Décrète:
 
 ###### Art. 15 Récusation
 
-<sup>1</sup> La récusation des membres du Conseil d'Etat est régie par les règles du code de procédure et de juridiction administrative, ainsi que par l'article 32 al. 2 de la présente loi.
+<sup>1</sup> La récusation des membres du Conseil d'Etat est régie par les règles du code de procédure et de juridiction administrative[^5], ainsi que par l'article 32 al. 2 de la présente loi.
 
 <sup>2</sup> Toutefois, pour les décisions qui n'entrent pas dans le champ d'application de ce code, les motifs de récusation sont limités aux cas dans lesquels les membres du Conseil d'Etat ainsi que leur conjoint ou conjointe, leur partenaire enregistré-e ou une autre personne avec laquelle ils se trouvent dans un rapport étroit de parenté, d'alliance, d'obligation ou de dépendance ont un intérêt personnel direct dans une affaire.
 
@@ -201,9 +201,9 @@ Décrète:
 
 ###### Art. 19 Responsabilité civile et responsabilité devant le Grand Conseil
 
-<sup>1</sup> La responsabilité civile des membres du Conseil d'Etat est régie par la loi sur la responsabilité civile des collectivités publiques et de leurs agents.
+<sup>1</sup> La responsabilité civile des membres du Conseil d'Etat est régie par la loi sur la responsabilité civile des collectivités publiques et de leurs agents[^6].
 
-<sup>2</sup> En outre, les membres du Conseil d'Etat répondent devant le Grand Conseil de leur gestion et des actes des personnes soumises à leur surveillance (art. 109 al. 2 de la Constitution).
+<sup>2</sup> En outre, les membres du Conseil d'Etat répondent devant le Grand Conseil de leur gestion et des actes des personnes soumises à leur surveillance (art. 109 al. 2 de la Constitution[^7]).
 
 ## 1.3 Présidence et secrétariat
 
@@ -217,7 +217,7 @@ Décrète:
 
 ###### Art. 21 Présidence – Election
 
-<sup>1</sup> Le président ou la présidente est élu-e chaque année par le Grand Conseil, conformément à la Constitution et à la législation sur le Grand Conseil.
+<sup>1</sup> Le président ou la présidente est élu-e chaque année par le Grand Conseil, conformément à la Constitution[^8] et à la législation sur le Grand Conseil.
 
 <sup>2</sup> En cas de vacance extraordinaire, l'élection ne vaut que pour la fin de l'année en cours; une présidence d'une durée inférieure à six mois n'empêche pas la réélection.
 
@@ -296,7 +296,7 @@ Décrète:
 
 <sup>1</sup> Le Conseil d'Etat prend ses décisions après en avoir délibéré en commun; il peut toutefois régler les affaires de moindre importance par une procédure simplifiée.
 
-<sup>2</sup> Si un membre est récusé, il n'assiste pas à la délibération sur l'objet en question, à moins que sa présence ne soit requise pour des explications; l'article 97 al. 2 du code de procédure et de juridiction administrative est en outre réservé.
+<sup>2</sup> Si un membre est récusé, il n'assiste pas à la délibération sur l'objet en question, à moins que sa présence ne soit requise pour des explications; l'article 97 al. 2 du code de procédure et de juridiction administrative[^9] est en outre réservé.
 
 ###### Art. 33 Délibérations – Séances
 
@@ -351,7 +351,7 @@ Décrète:
 
 ###### Art. 40 Prise des décisions – Rapport d'une décision
 
-<sup>1</sup> Une décision ne peut être rapportée que si elle n'a pas commencé à déployer d'effet; en particulier, les décisions au sens du code de procédure et de juridiction administrative ne peuvent être rapportées que dans la mesure où elles n'ont pas déjà été communiquées à leurs destinataires.
+<sup>1</sup> Une décision ne peut être rapportée que si elle n'a pas commencé à déployer d'effet; en particulier, les décisions au sens du code de procédure et de juridiction administrative[^10] ne peuvent être rapportées que dans la mesure où elles n'ont pas déjà été communiquées à leurs destinataires.
 
 <sup>2</sup> La proposition de rapporter une décision doit recueillir les voix de quatre membres au moins.
 
@@ -521,6 +521,19 @@ Décrète:
 
 <sup>1</sup> A l'égard de leur Direction, les membres du Conseil d'Etat exercent par analogie, avec le concours de leur secrétariat général, les tâches de conduite que les articles 56 et 57 attribuent aux chef-fe-s des unités administratives.
 
+###### Art. 58a Systèmes de gestion des affaires
+
+<sup>1</sup> Les Directions et les unités administratives peuvent gérer des systèmes d'information et de documentation permettant d'assurer le bon déroulement de leurs processus opérationnels ainsi que la gestion de la correspondance et d'autres documents.
+
+<sup>2</sup> Ces systèmes peuvent contenir des données personnelles, y compris des données personnelles sensibles, dans le but de:
+
+- a) traiter des affaires qui sont du ressort de l'organe concerné;
+- b) organiser le déroulement du travail;
+- c) constater si des données se rapportant à une personne déterminée sont traitées;
+- d) faciliter l'accès à la documentation.
+
+<sup>3</sup> Le Conseil d'Etat édicte des dispositions d'exécution concernant le fonctionnement du système de gestion des affaires centralisé de l'Etat.
+
 ###### Art. 59 Gestion par prestations
 
 <sup>1</sup> Le Conseil d'Etat peut autoriser ou, au besoin, forcer des unités administratives déterminées à se gérer par prestations, conformément aux dispositions de la présente loi et de la législation sur les finances de l'Etat. Il requiert au préalable l'avis de la Commission des finances et de gestion.
@@ -547,7 +560,7 @@ Décrète:
 
 ###### Art. 59b Mandat de prestations – Adoption
 
-<sup>1</sup> Le mandat de prestations est adopté par le Conseil d'Etat, sur la proposition de la Direction dont dépend l'unité administrative et sur le préavis de la Direction en charge des finances[^1].
+<sup>1</sup> Le mandat de prestations est adopté par le Conseil d'Etat, sur la proposition de la Direction dont dépend l'unité administrative et sur le préavis de la Direction en charge des finances[^11].
 
 ###### Art. 59c Mandat de prestations – Effets
 
@@ -623,7 +636,7 @@ Décrète:
 
 ###### Art. 69 Conflits de compétence
 
-<sup>1</sup> Les conflits de compétence au sein de l'administration cantonale sont tranchés dans tous les cas conformément aux règles du code de procédure et de juridiction administrative.
+<sup>1</sup> Les conflits de compétence au sein de l'administration cantonale sont tranchés dans tous les cas conformément aux règles du code de procédure et de juridiction administrative[^12].
 
 ## 2.3 Mesures d'exécution
 
@@ -686,7 +699,7 @@ Décrète:
 
 ###### Art. 79 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^2]
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^13]
 
 BL/AGS 2001 f 445 / d 451
 
@@ -739,6 +752,7 @@ BL/AGS 2001 f 445 / d 451
 | 07.09.2021 | Art. 11 al. 2 | modifié | 01.12.2021 | 2021_107 |
 | 07.09.2021 | Art. 47 | titre modifié | 01.12.2021 | 2021_107 |
 | 07.09.2021 | Art. 47a | introduit | 01.12.2021 | 2021_107 |
+| 12.10.2023 | Art. 58a | introduit | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -782,6 +796,7 @@ BL/AGS 2001 f 445 / d 451
 | Art. 48 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 54 | modifié | 04.10.2016 | 01.01.2017 | 2016_123 |
 | Art. 55a | introduit | 13.09.2007 | 01.01.2008 | 2007_088 |
+| Art. 58a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 59 | modifié | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 59a | introduit | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 59b | introduit | 13.09.2007 | 01.01.2008 | 2007_088 |
@@ -790,5 +805,16 @@ BL/AGS 2001 f 445 / d 451
 | Art. 66 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 71 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
 
-[^1]: Actuellement: Direction des finances.
-[^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2002 (ACE 11.12.2001)
+[^1]: RSF 10.1
+[^2]: RSF 10.1
+[^3]: RSF 115.1
+[^4]: RSF 121.1
+[^5]: RSF 150.1
+[^6]: RSF 16.1
+[^7]: RSF 10.1
+[^8]: RSF 10.1
+[^9]: RSF 150.1
+[^10]: RSF 150.1
+[^11]: Actuellement: Direction des finances.
+[^12]: RSF 150.1
+[^13]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2002 (ACE 11.12.2001)

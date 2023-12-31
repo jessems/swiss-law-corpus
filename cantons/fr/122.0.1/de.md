@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.1"
 title: "Gesetz über die Organisation des Staatsrates und der Verwaltung"
 lang: "de"
-version: "2021-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.1/versions/6968/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.1/versions/8182/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5914"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Organisation des Staatsrates und der Verwaltung
 
 (SVOG)
 
-vom 16.10.2001 (Fassung in Kraft getreten am 01.12.2021)
+vom 16.10.2001 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -47,7 +47,7 @@ beschliesst:
 - b) Er leitet die Kantonsverwaltung.
 - c) Er erfüllt Rechtsetzungsaufgaben.
 - d) Er verrichtet die Vollzugs- und Rechtspflegehandlungen, für die er zuständig ist.
-- e) Er nimmt die übrigen Befugnisse wahr, die ihm durch die Verfassung und das Gesetz übertragen werden.
+- e) Er nimmt die übrigen Befugnisse wahr, die ihm durch die Verfassung[^1] und das Gesetz übertragen werden.
 
 <sup>2</sup> Er erstattet dem Grossen Rat Bericht über seine Tätigkeit, stellt die Information der Öffentlichkeit sicher und sorgt für die Umsetzung des Rechts auf Zugang zu amtlichen Dokumenten.
 
@@ -141,7 +141,7 @@ beschliesst:
 
 ###### Art. 11 Beginn und Ende der Funktionen
 
-<sup>1</sup> Die Mitglieder des Staatsrates werden nach den Bestimmungen der Verfassung, des Gesetzes über die Ausübung der politischen Rechte und des Grossratsgesetzes gewählt und vereidigt.
+<sup>1</sup> Die Mitglieder des Staatsrates werden nach den Bestimmungen der Verfassung[^2], des Gesetzes über die Ausübung der politischen Rechte[^3] und des Grossratsgesetzes[^4] gewählt und vereidigt.
 
 <sup>2</sup> Sie treten ihr Amt am ersten Tag des Monats an, der auf ihre Vereidigung folgt.
 
@@ -171,7 +171,7 @@ beschliesst:
 
 ###### Art. 15 Ausstand
 
-<sup>1</sup> Der Ausstand der Mitglieder des Staatsrates bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege sowie nach Artikel 32 Abs. 2 dieses Gesetzes.
+<sup>1</sup> Der Ausstand der Mitglieder des Staatsrates bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege[^5] sowie nach Artikel 32 Abs. 2 dieses Gesetzes.
 
 <sup>2</sup> Bei Entscheiden, die nicht in den Geltungsbereich des Gesetzes über die Verwaltungsrechtspflege fallen, beschränken sich jedoch die Ausstandsgründe auf die Fälle, in denen die Mitglieder des Staatsrates, ihre Ehegattin oder ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner oder eine andere Person, mit der sie in einem engen Verwandtschafts-, Schwägerschafts-, Pflicht- oder Abhängigkeitsverhältnis stehen, an einem Geschäft ein unmittelbares persönliches Interesse haben.
 
@@ -201,9 +201,9 @@ beschliesst:
 
 ###### Art. 19 Zivilrechtliche Verantwortlichkeit und Verantwortlichkeit gegenüber dem Grossen Rat
 
-<sup>1</sup> Die zivilrechtliche Verantwortlichkeit der Mitglieder des Staatsrates bestimmt sich nach dem Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger.
+<sup>1</sup> Die zivilrechtliche Verantwortlichkeit der Mitglieder des Staatsrates bestimmt sich nach dem Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger[^6].
 
-<sup>2</sup> Zudem sind die Mitglieder des Staatsrats dem Grossen Rat gegenüber verantwortlich für ihre Geschäftsführung und für die Handlungen der ihrer Aufsicht unterstehenden Personen (Art. 109 Abs. 2 der Verfassung).
+<sup>2</sup> Zudem sind die Mitglieder des Staatsrats dem Grossen Rat gegenüber verantwortlich für ihre Geschäftsführung und für die Handlungen der ihrer Aufsicht unterstehenden Personen (Art. 109 Abs. 2 der Verfassung[^7]).
 
 ## 1.3 Vorsitz und Sekretariat
 
@@ -217,7 +217,7 @@ beschliesst:
 
 ###### Art. 21 Präsidentschaft – Wahl
 
-<sup>1</sup> Die Präsidentin oder der Präsident wird nach der Verfassung und der Gesetzgebung über den Grossen Rat alljährlich vom Grossen Rat gewählt.
+<sup>1</sup> Die Präsidentin oder der Präsident wird nach der Verfassung[^8] und der Gesetzgebung über den Grossen Rat alljährlich vom Grossen Rat gewählt.
 
 <sup>2</sup> Bei einer ausserordentlichen Vakanz gilt die Wahl nur bis zum Ende des laufenden Jahres; dauert die Präsidentschaft weniger als ein halbes Jahr, so ist die Wiederwahl nicht ausgeschlossen.
 
@@ -296,7 +296,7 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat fasst seine Beschlüsse nach gemeinsamer Beratung; weniger wichtige Geschäfte kann er jedoch in einem vereinfachten Verfahren erledigen.
 
-<sup>2</sup> Tritt ein Mitglied in den Ausstand, so nimmt es nicht an der Beratung über das betreffende Geschäft teil, es sei denn, seine Anwesenheit sei für Erklärungen erforderlich; Artikel 97 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege bleibt zudem vorbehalten.
+<sup>2</sup> Tritt ein Mitglied in den Ausstand, so nimmt es nicht an der Beratung über das betreffende Geschäft teil, es sei denn, seine Anwesenheit sei für Erklärungen erforderlich; Artikel 97 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege[^9] bleibt zudem vorbehalten.
 
 ###### Art. 33 Verhandlungen – Sitzungen
 
@@ -351,7 +351,7 @@ beschliesst:
 
 ###### Art. 40 Beschlussfassung – Zurücknahme eines Beschlusses
 
-<sup>1</sup> Ein Beschluss kann nur zurückgenommen werden, solange er noch nicht angefangen hat, Wirkungen zu entfalten; insbesondere können Entscheide im Sinne des Gesetzes über die Verwaltungsrechtspflege nur zurückgenommen werden, sofern sie den Empfängerinnen oder Empfängern noch nicht eröffnet worden sind.
+<sup>1</sup> Ein Beschluss kann nur zurückgenommen werden, solange er noch nicht angefangen hat, Wirkungen zu entfalten; insbesondere können Entscheide im Sinne des Gesetzes über die Verwaltungsrechtspflege[^10] nur zurückgenommen werden, sofern sie den Empfängerinnen oder Empfängern noch nicht eröffnet worden sind.
 
 <sup>2</sup> Der Antrag, einen Beschluss zurückzunehmen, muss die Stimmen von mindestens vier Mitgliedern auf sich vereinigen.
 
@@ -521,6 +521,19 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder des Staatsrates nehmen gegenüber ihrer Direktion mit der Unterstützung ihres Generalsekretariats sinngemäss die Führungsaufgaben wahr, die die Artikel 56 und 57 den Chefinnen und Chefs der Verwaltungseinheiten übertragen.
 
+###### Art. 58a Geschäftsverwaltungssysteme
+
+<sup>1</sup> Direktionen und Verwaltungseinheiten können Informations- und Dokumentationssysteme betreiben, die den reibungslosen Ablauf ihrer Geschäftsprozesse und die Verwaltung von Korrespondenz und anderen Dokumenten ermöglichen.
+
+<sup>2</sup> Diese Systeme können Personendaten, einschliesslich besonders schützenswerter Personendaten, enthalten, zwecks:
+
+- a) Behandlung von Angelegenheiten, die in den Zuständigkeitsbereich des betroffenen Organs fallen;
+- b) Organisation des Arbeitsablaufs;
+- c) Feststellung, ob Daten verarbeitet werden, die sich auf eine bestimmte Person beziehen;
+- d) Erleichterung des Zugangs zur Dokumentation.
+
+<sup>3</sup> Der Staatsrat erlässt Ausführungsbestimmungen über das Funktionieren des zentralen Geschäftsverwaltungssystems des Staates.
+
 ###### Art. 59 Leistungsorientierte Führung
 
 <sup>1</sup> Der Staatsrat kann einzelnen Verwaltungseinheiten die leistungsorientierte Führung nach den Bestimmungen dieses Gesetzes und der Gesetzgebung über den Finanzhaushalt des Staates bewilligen oder wenn nötig vorschreiben. Er holt dazu vorgängig die Stellungnahme der Finanz- und Geschäftsprüfungskommission ein.
@@ -547,7 +560,7 @@ beschliesst:
 
 ###### Art. 59b Leistungsauftrag – Beschluss
 
-<sup>1</sup> Der Leistungsauftrag wird vom Staatsrat auf Antrag der Direktion, der die betreffende Verwaltungseinheit untersteht, und gestützt auf die Stellungnahme der für die Finanzen zuständigen Direktion[^1] beschlossen.
+<sup>1</sup> Der Leistungsauftrag wird vom Staatsrat auf Antrag der Direktion, der die betreffende Verwaltungseinheit untersteht, und gestützt auf die Stellungnahme der für die Finanzen zuständigen Direktion[^11] beschlossen.
 
 ###### Art. 59c Leistungsauftrag – Rechtswirkungen
 
@@ -623,7 +636,7 @@ beschliesst:
 
 ###### Art. 69 Zuständigkeitskonflikte
 
-<sup>1</sup> Zuständigkeitskonflikte innerhalb der Kantonsverwaltung werden in jedem Fall nach den Regeln des Gesetzes über die Verwaltungsrechtspflege beigelegt.
+<sup>1</sup> Zuständigkeitskonflikte innerhalb der Kantonsverwaltung werden in jedem Fall nach den Regeln des Gesetzes über die Verwaltungsrechtspflege[^12] beigelegt.
 
 ## 2.3 Vollzugsmassnahmen
 
@@ -686,7 +699,7 @@ beschliesst:
 
 ###### Art. 79 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^2]
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^13]
 
 BL/AGS 2001 f 445 / d 451
 
@@ -739,6 +752,7 @@ BL/AGS 2001 f 445 / d 451
 | 07.09.2021 | Art. 11 Abs. 2 | geändert | 01.12.2021 | 2021_107 |
 | 07.09.2021 | Art. 47 | Titel geändert | 01.12.2021 | 2021_107 |
 | 07.09.2021 | Art. 47a | eingefügt | 01.12.2021 | 2021_107 |
+| 12.10.2023 | Art. 58a | eingefügt | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -782,6 +796,7 @@ BL/AGS 2001 f 445 / d 451
 | Art. 48 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 54 | geändert | 04.10.2016 | 01.01.2017 | 2016_123 |
 | Art. 55a | eingefügt | 13.09.2007 | 01.01.2008 | 2007_088 |
+| Art. 58a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 59 | geändert | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 59a | eingefügt | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 59b | eingefügt | 13.09.2007 | 01.01.2008 | 2007_088 |
@@ -790,5 +805,16 @@ BL/AGS 2001 f 445 / d 451
 | Art. 66 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 71 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
 
-[^1]: Heute: Finanzdirektion.
-[^2]: Datum des Inkrafttretens: 1. Januar 2002 (StRB 11.12.2001).
+[^1]: SGF 10.1
+[^2]: SGF 10.1
+[^3]: SGF 115.1.1
+[^4]: SGF 121.1
+[^5]: SGF 150.1
+[^6]: SGF 16.1
+[^7]: SGF 10.1
+[^8]: SGF 10.1
+[^9]: SGF 150.1
+[^10]: SGF 150.1
+[^11]: Heute: Finanzdirektion.
+[^12]: SGF 150.1
+[^13]: Datum des Inkrafttretens: 1. Januar 2002 (StRB 11.12.2001).
