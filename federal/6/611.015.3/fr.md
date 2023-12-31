@@ -4,20 +4,22 @@ sr: "611.015.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/4"
 title: "Ordonnance du DFF du 18 décembre 2015 sur la Caisse d'épargne du personnel fédéral (Ordonnance sur la CEPF)"
 lang: "fr"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/4/20160401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-4-20160401-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/4/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-4-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
 611.015.3
 
-Ordonnance du DFF<br>sur la Caisse d’épargne du personnel fédéral
+Ordonnance du DFF <br>sur la Caisse d’épargne du personnel fédéral
 
-du 18 décembre 2015 (Etat le 1<sup>er</sup> avril 2016)
+(Ordonnance sur la CEPF)[^1]
+
+du 18 décembre 2015 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral des finances (DFF),
 
-vu les art. 72, al. 1, et 72*a*, al. 3, de l’ordonnance du 5 avril 2006 sur les finances <br>de la Confédération (OFC)[^1],
+vu les art. 72, al. 1, et 72*a*, al. 3, de l’ordonnance du 5 avril 2006 sur les finances <br>de la Confédération (OFC)[^2],
 
 arrête:
 
@@ -39,13 +41,13 @@ La CEPF contribue à l’acquisition de fonds par la Confédération et encourag
 
 Est autorisé à entretenir une relation de compte avec la CEPF tout employé:
 
-- a. des unités de l’administration fédérale centrale selon l’annexe 1 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^2];
+- a. des unités de l’administration fédérale centrale selon l’annexe 1 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^3];
 - b. des unités de l’administration fédérale décentralisée selon l’annexe 1 de l’OLOGA;
-- c. des Services du Parlement selon la loi du 13 décembre 2002 sur le Parlement[^3];
-- d. du Tribunal administratif fédéral selon la loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)[^4];
-- e. du Tribunal pénal fédéral selon la loi du 19 mars 2010 sur l’organisation des autorités pénales (LOAP)[^5];
-- f. du Tribunal fédéral des brevets selon la loi du 20 mars 2009 sur le Tribunal fédéral des brevets (LTFB)[^6];
-- g. du Tribunal fédéral selon la loi du 17 juin 2005 sur le Tribunal fédéral (LTF)[^7];
+- c. des Services du Parlement selon la loi du 13 décembre 2002 sur le Parlement[^4];
+- d. du Tribunal administratif fédéral selon la loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)[^5];
+- e. du Tribunal pénal fédéral selon la loi du 19 mars 2010 sur l’organisation des autorités pénales (LOAP)[^6];
+- f. du Tribunal fédéral des brevets selon la loi du 20 mars 2009 sur le Tribunal fédéral des brevets (LTFB)[^7];
+- g. du Tribunal fédéral selon la loi du 17 juin 2005 sur le Tribunal fédéral (LTF)[^8];
 - h. du Ministère public de la Confédération selon l’art. 22 LOAP;
 - i. du Secrétariat de l’autorité de surveillance du Ministère public selon l’art. 27, al. 2, LOAP.
 
@@ -66,18 +68,18 @@ Ne sont pas autorisés à entretenir une relation de compte avec la CEPF, les pe
 
 Par ailleurs, les personnes suivantes ont droit à une relation de compte avec la CEPF:
 
-- a. les magistrats de la Confédération selon l’art. 1, al. 1, de la loi fédérale du 6 octobre 1989 concernant les traitements et la prévoyance professionnelle des magistrats[^8];
-- b. les juges ordinaires du Tribunal administratif fédéral (art. 5 LTAF[^9]), du Tribunal pénal fédéral (art. 41 LOAP[^10]) et du Tribunal fédéral des brevets (art. 8 LTFB[^11]);
+- a. les magistrats de la Confédération selon l’art. 1, al. 1, de la loi fédérale du 6 octobre 1989 concernant les traitements et la prévoyance professionnelle des magistrats[^9];
+- b. les juges ordinaires du Tribunal administratif fédéral (art. 5 LTAF[^10]), du Tribunal pénal fédéral (art. 41 LOAP[^11]) et du Tribunal fédéral des brevets (art. 8 LTFB[^12]);
 - c. le procureur général de la Confédération (art. 9 LOAP), les procureurs généraux suppléants (art. 10 LOAP) ainsi que les autres procureurs de la Confédération (art. 22, al. 2, LOAP);
-- d. les autres personnes soumises à la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^12] et élues pour une durée de fonction déterminée;
-- e. les membres de commissions extraparlementaires instituées par décision du Conseil fédéral, qui sont assurés conformément au Règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération (RPEC)[^13];
-- f. les membres du conseil d’administration de l’Autorité fédérale de surveillance des marchés financiers (FINMA) en vertu de l’art. 8, let. a, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^14] ainsi que les membres du conseil d’administration de l’Autorité fédérale de surveillance en matière de révision, en vertu de l’art. 29, let. a, de la loi du 16 décembre 2005 sur la surveillance de la révision[^15], aussi longtemps que, fondés sur leur mandat, ils peuvent faire valoir un droit à des honoraires ou à une indemnité selon l’art. 8*j*<sup>bis</sup>, al. 3, OLOGA[^16].
+- d. les autres personnes soumises à la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^13] et élues pour une durée de fonction déterminée;
+- e. les membres de commissions extraparlementaires instituées par décision du Conseil fédéral, qui sont assurés conformément au Règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération (RPEC)[^14];
+- f. les membres du conseil d’administration de l’Autorité fédérale de surveillance des marchés financiers (FINMA) en vertu de l’art. 8, let. a, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^15] ainsi que les membres du conseil d’administration de l’Autorité fédérale de surveillance en matière de révision, en vertu de l’art. 29, let. a, de la loi du 16 décembre 2005 sur la surveillance de la révision[^16], aussi longtemps que, fondés sur leur mandat, ils peuvent faire valoir un droit à des honoraires ou à une indemnité selon l’art. 8*j*<sup>bis</sup>, al. 3, OLOGA[^17].
 
 <sup>2</sup>
 
 Lorsqu’une personne selon l’al. 1, let a à e, détenant un compte auprès de la CEPF, décède, le survivant est autorisé à entretenir une relation de compte avec la CEPF si:
 
-- a. dans le cas des personnes visées à l’al. 1, let. a: il perçoit de PUBLICA une rente de viduité ou de partenaire selon l’ordonnance du 6 octobre 1989 concernant les traitements et la prévoyance professionnelle des magistrats[^17];
+- a. dans le cas des personnes visées à l’al. 1, let. a: il perçoit de PUBLICA une rente de viduité ou de partenaire selon l’ordonnance du 6 octobre 1989 concernant les traitements et la prévoyance professionnelle des magistrats[^18];
 - b. dans le cas des personnes visées à l’al. 1, let. b à e: il perçoit une rente de viduité ou de partenaire d’une caisse de prévoyance ouverte de PUBLICA.
 
 <sup>3</sup> La demande d’ouverture de compte doit être déposée par la personne qui perçoit une rente selon l’al. 2 dans le délai fixé dans les Conditions générales.
@@ -89,7 +91,7 @@ Lorsqu’une personne selon l’al. 1, let a à e, détenant un compte auprès d
 Les personnes suivantes sont autorisées à poursuivre leur relation de compte:
 
 - a. les personnes visées aux art. 3, al. 1, et 4, al. 1, let. b à e, qui perçoivent une rente de vieillesse ou d’invalidité d’une caisse de prévoyance ouverte ou fermée de PUBLICA;
-- b. les bénéficiaires d’une retraite selon l’ordonnance du 6 octobre 1989 concernant les traitements et la prévoyance professionnelle des magistrats[^18].
+- b. les bénéficiaires d’une retraite selon l’ordonnance du 6 octobre 1989 concernant les traitements et la prévoyance professionnelle des magistrats[^19].
 
 <sup>2</sup>
 
@@ -100,9 +102,11 @@ Lorsqu’une personne selon l’al. 1, détenant un compte auprès de la CEPF, d
 
 <sup>3</sup> La demande d’ouverture d’un compte doit être déposée par la personne qui perçoit une rente selon l’al. 2 dans le délai fixé dans les Conditions générales.
 
-###### Art. 6 Naissance de la relation de compte
+###### Art. 6[^20] Naissance de la relation de compte
 
-La relation de compte naît dès l’approbation par la CEPF d’une demande écrite d’ouverture d’un compte.
+<sup>1</sup> La relation de compte naît dès l’approbation par la CEPF d’une demande d’ouverture d’un compte.
+
+<sup>2</sup> La demande doit être soumise par voie électronique ou sur papier; il faut utiliser le formulaire de la CEPF. L’identification de l’expéditeur et l’intégrité de la transmission doivent être garanties.
 
 # Section 3 Prestations
 
@@ -139,7 +143,7 @@ Ne peuvent être déposés, outre les propres fonds du titulaire du compte, que 
 
 ###### Art. 11 Définitions et application du droit bancaire
 
-<sup>1</sup> L’art. 45, al. 1, de l’ordonnance du 30 avril 2014 sur les banques (OB)[^19] s’applique par analogie à l’expression «avoirs en déshérence».
+<sup>1</sup> L’art. 45, al. 1, de l’ordonnance du 30 avril 2014 sur les banques (OB)[^21] s’applique par analogie à l’expression «avoirs en déshérence».
 
 <sup>2</sup> L’art. 45, al. 2, OB s’applique par analogie à la détermination du dernier contact.
 
@@ -185,7 +189,7 @@ En présence d’avoirs en déshérence, la CEPF conserve au-delà du délai lé
 
 ###### Art. 18 Respect de la législation sur le blanchiment d’argent
 
-<sup>1</sup> Les dispositions applicables aux intermédiaires financiers en vertu de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^20] et de l’ordonnance de la FINMA du 3 juin 2015 sur le blanchiment d’argent (OBA-FINMA)[^21] s’appliquent par analogie à la CEPF.
+<sup>1</sup> Les dispositions applicables aux intermédiaires financiers en vertu de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^22], de l’ordonnance du 11 novembre 2015 sur le blanchiment d’argent[^23] et de l’ordonnance de la FINMA du 3 juin 2015 sur le blanchiment d’argent[^24] s’appliquent par analogie à la CEPF.[^25]
 
 <sup>2</sup>
 
@@ -194,13 +198,13 @@ La CEPF est tenue notamment:
 - a. de vérifier l’identité du cocontractant (art. 3 LBA);
 - b. d’identifier l’ayant droit économique (art. 4 LBA);
 - c. de procéder au renouvellement de la vérification de l’identité du cocontractant ou de l’identification de l’ayant droit économique (art. 5 LBA);
-- d. de procéder à des clarifications particulières (art. 6 LBA);
+- d.[^26] de remplir les obligations de diligence particulières (art. 6 LBA);
 - e. de documenter les transactions effectuées et les clarifications requises (art. 7 LBA);
 - f. de prendre des mesures organisationnelles (art. 8 LBA);
-- g. de faire les déclarations requises au Bureau de communication en matière de blanchiment d’argent (art. 9 et 9*a* LBA), et
-- h. de bloquer les avoirs si nécessaire (art. 10 et 10*a*LBA).
+- g.[^27] de remplir les obligations en cas de soupçon de blanchiment d’argent (art. 9 à 10*a* LBA);
+- h.[^28] …
 
-<sup>3</sup> Si la CEPF remplit les obligations de déclarer qui lui incombent au sens de l’al. 2, let. g, ou bloque les avoirs au sens de l’al. 2, let. h, l’exclusion de la responsabilité pénale et civile visée à l’art. 11 LBA s’applique à elle.
+<sup>3</sup> Si la CEPF remplit les obligations qui lui incombent en cas de soupçon de blanchiment d’argent en vertu de l’al. 2, let. g, l’exclusion de la responsabilité pénale et civile visée à l’art. 11 LBA s’applique à elle.[^29]
 
 <sup>4</sup> Le titulaire d’un compte est tenu de collaborer à l’accomplissement des obligations énoncées dans la loi sur le blanchiment d’argent.
 
@@ -210,7 +214,7 @@ La CEPF est tenue notamment:
 
 <sup>1</sup> Le personnel de la CEPF est soumis au secret de fonction.
 
-<sup>2</sup> La CEPF et les tiers mandatés par elle en vertu de l’art. 60*a*, al. 1, de la loi du 7 octobre 2005 sur les finances[^22] sont tenus de respecter la législation suisse sur la protection des données et de garder le secret sur toutes les données et informations dont ils ont connaissance.
+<sup>2</sup> La CEPF et les tiers mandatés par elle en vertu de l’art. 60*a*, al. 1, de la loi du 7 octobre 2005 sur les finances[^30] sont tenus de respecter la législation suisse sur la protection des données et de garder le secret sur toutes les données et informations dont ils ont connaissance.
 
 <sup>3</sup> La CEPF peut communiquer des données personnelles à des autorités suisses ou étrangères sous réserve qu’une base légale conforme à la loi suisse sur la protection des données ou un accord idoine l’y autorisent.
 
@@ -227,33 +231,40 @@ Les titulaires d’un compte suivants ont le droit de maintenir leur relation de
 - a. les conjoints ainsi que les partenaires enregistrés qui perçoivent une rente de viduité d’une caisse de prévoyance d’une unité affiliée ou d’une caisse de prévoyance fermée de PUBLICA;
 - b. les partenaires qui perçoivent une rente de partenaire d’une caisse de prévoyance d’une unité affiliée ou d’une caisse de prévoyance fermée de PUBLICA.
 
-<sup>3</sup> La CEPF résilie les comptes privés dans les douze mois qui suivent l’entrée en vigueur de la présente ordonnance ou les convertit en comptes d’épargne. Si elle ne peut résilier ou convertir un compte, elle ne fournit plus aucune prestation au plus tard un an après l’entrée en vigueur de la présente ordonnance. Elle peut convertir le compte en compte non rémunéré.
-
-<sup>4</sup> La CEPF résilie les comptes de personnes non autorisées à détenir une relation de compte en vertu de la section 2. Si elle ne peut résilier un compte, elle ne fournit plus aucune prestation à compter du 1<sup>er</sup> octobre 2016 au plus tard. Elle peut convertir le compte en compte non rémunéré.
+<sup>3</sup> et <sup>4</sup>…[^31]
 
 ###### Art. 21 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2016.
 
-[^1]: RS 611.01
-[^2]: RS 172.010.1
-[^3]: RS 171.10
-[^4]: RS 173.32
-[^5]: RS 173.71
-[^6]: RS 173.41
-[^7]: RS 173.110
-[^8]: RS 172.121
-[^9]: RS 173.32
-[^10]: RS 173.71
-[^11]: RS 173.41
-[^12]: RS 172.220.1
-[^13]: RS 172.220.141.1
-[^14]: RS 956.1
-[^15]: RS 221.302
-[^16]: RS 172.010.1
-[^17]: RS 172.121.1
+[^1]: Nouvelle teneur selon le ch. I de l’O du DFF du 9 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 664).
+[^2]: RS 611.01
+[^3]: RS 172.010.1
+[^4]: RS 171.10
+[^5]: RS 173.32
+[^6]: RS 173.71
+[^7]: RS 173.41
+[^8]: RS 173.110
+[^9]: RS 172.121
+[^10]: RS 173.32
+[^11]: RS 173.71
+[^12]: RS 173.41
+[^13]: RS 172.220.1
+[^14]: RS 172.220.141.1
+[^15]: RS 956.1
+[^16]: RS 221.302
+[^17]: RS 172.010.1
 [^18]: RS 172.121.1
-[^19]: RS 952.02
-[^20]: RS 955.0
-[^21]: RS 955.033.0
-[^22]: RS 611.0
+[^19]: RS 172.121.1
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFF du 9 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 664).
+[^21]: RS 952.02
+[^22]: RS 955.0
+[^23]: RS 955.01
+[^24]: RS 955.033.0
+[^25]: Nouvelle teneur selon le ch. I de l’O du DFF du 9 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 664).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DFF du 9 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 664).
+[^27]: Nouvelle teneur selon le ch. I de l’O du DFF du 9 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 664).
+[^28]: Abrogée par le ch. I de l’O du DFF du 9 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 664).
+[^29]: Nouvelle teneur selon le ch. I de l’O du DFF du 9 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 664).
+[^30]: RS 611.0
+[^31]: Abrogés par le ch. I de l’O du DFF du 9 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 664).
