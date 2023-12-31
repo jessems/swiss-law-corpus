@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "17.3"
 title: "Gesetz über die Videoüberwachung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220537/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6480"
 format: "pdf"
 ---
 
 17.3
 Gesetz über die Videoüberwachung (VidG)
-vom 07.12.2010 (Fassung in Kraft getreten am 01.01.2022)
+vom 07.12.2010 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 12, 24 und 38 der Verfassung des Kantons Freiburg
@@ -58,8 +58,7 @@ Videoüberwachungsanlagen können in der Öffentlichkeit auf öffentlichem
 Grund eingerichtet oder betrieben werden, um Übergriffen auf Personen und
 Sachen vorzubeugen und zur Verfolgung und zur Ahndung solcher Übergriffe beizutragen.
 2
-Videoüberwachungsanlagen ohne Datenaufzeichnung müssen vor der Inbetriebnahme der Oberamtsperson und der oder dem Datenschutzbeauftragten
-gemeldet werden.
+Videoüberwachungsanlagen ohne Datenaufzeichnung müssen vor der Inbetriebnahme der Oberamtsperson und der oder dem Öffentlichkeits- und Datenschutzbeauftragten (der oder dem Beauftragten) gemeldet werden.
 3
 Videoüberwachungsanlagen mit Datenaufzeichnung sind den folgenden besonderen Anforderungen unterstellt.
 Art. 4
@@ -79,12 +78,9 @@ e) Aufgezeichnete Daten, die nicht im Rahmen eines Verfahrens aufbewahrt werden,
 Jede Videoüberwachungsanlage muss in einem Benutzungsreglement dokumentiert werden, das die technischen Eigenschaften und die zur Einhaltung
 der allgemeinen Anforderungen des Datenschutzes getroffenen Massnahmen
 umschreibt.
-Art. 5
-Videoüberwachung mit Datenaufzeichnung – Bewilligung
-1
-Wer eine Videoüberwachungsanlage mit Datenaufzeichnung in Betrieb nehmen will, braucht eine Bewilligung. Die Bewilligung wird erteilt, wenn:
-a) der Grundsatz der Verhältnismässigkeit nach Artikel 4 Abs. 1 Bst. a
-eingehalten erscheint;
+3
+Vor jeder Installation einer neuen Anlage zur systematischen Videoüberwachung von grossen Teilen des öffentlichen Raums muss eine DatenschutzFolgenabschätzung im Sinne von Artikel 41 des Gesetzes vom 12. Oktober
+2023 über den Datenschutz durchgeführt werden.
 
 2
 
@@ -92,9 +88,14 @@ eingehalten erscheint;
 
 Videoüberwachung – G
 
-b)
-
-die im Benutzungsreglement aufgeführten Massnahmen ausreichend erscheinen, um die allgemeinen Anforderungen und den Datenschutz einzuhalten.
+Art. 5
+Videoüberwachung mit Datenaufzeichnung – Bewilligung
+1
+Wer eine Videoüberwachungsanlage mit Datenaufzeichnung in Betrieb nehmen will, braucht eine Bewilligung. Die Bewilligung wird erteilt, wenn:
+a) der Grundsatz der Verhältnismässigkeit nach Artikel 4 Abs. 1 Bst. a
+eingehalten erscheint;
+b) die im Benutzungsreglement aufgeführten Massnahmen ausreichend erscheinen, um die allgemeinen Anforderungen und den Datenschutz einzuhalten;
+c) in den Fällen nach Artikel 4 Abs. 3 eine Datenschutz-Folgenabschätzung durchgeführt wurde und deren Schlussfolgerungen bekannt sind.
 2
 Die Oberamtsperson ist für die Ausstellung der Bewilligung zuständig; sie
 entscheidet nach Einholen der Stellungnahme der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation und gegebenenfalls derjenigen
@@ -124,23 +125,21 @@ Die Behörden, die gemäss Artikel 5 Abs. 2 Stellung nehmen können sowie
 die Direktion des Staatsrates, deren Zustimmung gemäss Artikel 5 Abs. 3
 eingeholt werden muss, werden über die Kontrollen und die Überprüfungen
 sowie deren Ergebnisse informiert.
-Art. 7
-Videoüberwachung ohne Datenaufzeichnung
-1
-Die Verwaltungsorgane und Privatpersonen, die eine Videoüberwachungsanlage ohne Datenaufzeichnung aufstellen wollen, müssen vorgängig die
-Oberamtsperson und die Datenschutzbeauftragte oder den Datenschutzbeauftragten benachrichtigen. Die Verwaltungsorgane informieren gleichzeitig die
-Direktion des Staatsrates, welcher sie angehören oder zugeordnet sind oder in
-deren Zuständigkeitsbereich die Tätigkeit fällt, die im zu überwachenden
-Raum ausgeübt wird.
+
 3
 
 17.3
 
 Videoüberwachung – G
 
-Artikel 4 Abs. 1 Bst. b gilt auch für die Videoüberwachung ohne Datenaufzeichnung.
+Art. 7
+Videoüberwachung ohne Datenaufzeichnung
+1
+Die Verwaltungsorgane und Privatpersonen, die eine Videoüberwachungsanlage ohne Datenaufzeichnung aufstellen wollen, müssen vorgängig die
+Oberamtsperson und die Beauftragte oder den Beauftragten benachrichtigen.
+Die Verwaltungsorgane informieren gleichzeitig die Direktion des Staatsrates, der sie angehören oder zugeordnet sind oder in deren Zuständigkeitsbereich die Tätigkeit fällt, die im zu überwachenden Raum ausgeübt wird.
 2
-
+Artikel 4 Abs. 1 Bst. b gilt auch für die Videoüberwachung ohne Datenaufzeichnung.
 Art. 8
 Strafbestimmungen
 1
@@ -172,6 +171,13 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle Gemeindereglemente
 2
 Videoüberwachungsanlagen, die beim Inkrafttreten dieses Gesetzes bereits
 in Betrieb sind, müssen innert einem Jahr an die neuen Vorschriften angepasst werden; die Bestimmungen über die Aufbewahrungsdauer der aufgezeichneten Daten sind sofort anwendbar.
+
+4
+
+17.3
+
+Videoüberwachung – G
+
 Art. 12
 Inkrafttreten und Referendum
 1
@@ -184,7 +190,7 @@ Finanzreferendum.
 
 Datum des Inkrafttretens: 1. Januar 2012 (StRB 08.02.2011).
 
-4
+5
 
 17.3
 
@@ -193,38 +199,112 @@ Videoüberwachung – G
 Beschluss
 07.12.2010
 07.10.2021
+12.10.2023
+12.10.2023
+12.10.2023
+12.10.2023
+12.10.2023
+12.10.2023
+12.10.2023
 
 Berührtes Element
 Erlass
 Art. 5 Abs. 2
+Art. 3 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 2
+Art. 6 Abs. 1
+Art. 7 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2012
-2010_149
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Quelle (ASF seit 2002)
+2010_149
 2021_121
+2023_087
+2023_087
+2023_087
+2023_087
+2023_087
+2023_087
+2023_087
+
+Inkrafttreten
+01.01.2012
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+
+Quelle (ASF seit 2002)
+2010_149
+2023_087
+2023_087
+2023_087
+2023_087
+2021_121
+2023_087
+2023_087
+2023_087
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
 Art. 5 Abs. 2
+Art. 5 Abs. 2
+Art. 6 Abs. 1
+Art. 7 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 07.12.2010
+12.10.2023
+12.10.2023
+12.10.2023
+12.10.2023
 07.10.2021
+12.10.2023
+12.10.2023
+12.10.2023
 
-5
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2012
-2010_149
-01.01.2022
-2021_121
+6
