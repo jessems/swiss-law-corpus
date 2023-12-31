@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordinanza del 2 luglio 2008 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle armi, gli accessori di armi e le munizioni
 
 (Ordinanza sulle armi, OArm)
 
-del 2 luglio 2008 (Stato 1° settembre 2023)
+del 2 luglio 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -866,6 +866,8 @@ L’Ufficio centrale Armi rilascia la bolletta di scorta se:
 
 <sup>4</sup> Se gli oggetti sono esportati dal titolare di una patente di commercio di armi per essere recapitati a una persona autorizzata al commercio di armi nel luogo di destinazione, le indicazioni di cui al capoverso 2 lettere d ed e, nonché gli allegati di cui al capoverso 3 lettera c non sono necessari.[^105]
 
+<sup>5</sup> Se l’attestazione di cui al capoverso 4 lettera b non può essere presentata, l’Ufficio centrale Armi può rilasciarne una.
+
 ###### Art. 45[^106]
 
 ###### Art. 46 Carta europea d’arma da fuoco (art. 25b LArm)
@@ -1130,17 +1132,17 @@ L’offerta di dati personali della banca dati di cui all’articolo 59*a* all�
 La sicurezza dei dati è retta:
 
 - a.[^147] dall’OPDa[^148];
-- b. dall’ordinanza del 27 maggio 2020[^149] sui ciber-rischi.[^150]
+- b.[^149] dall’ordinanza dell’8 novembre 2023[^150] sulla sicurezza delle informazioni.[^151]
 
 <sup>2</sup> L’Ufficio centrale Armi adotta le misure organizzative necessarie per impedire l’accesso non autorizzato ai dati.
 
-###### Art. 66d[^151] Regolamento sul trattamento dei dati
+###### Art. 66d[^152] Regolamento sul trattamento dei dati
 
 Fedpol emana un regolamento sul trattamento dei dati nelle banche dati di cui all’articolo 32*a* capoverso 1 LArm e all’articolo 59*a* della presente ordinanza.
 
 # Capitolo 11: Disposizioni finali
 
-###### Art. 67 Esecuzione da parte dell’Ufficio federale della dogana e della sicurezza dei confini[^152] (art. 40 cpv. 4 LArm)
+###### Art. 67 Esecuzione da parte dell’Ufficio federale della dogana e della sicurezza dei confini[^153] (art. 40 cpv. 4 LArm)
 
 <sup>1</sup> L’imposizione doganale è retta dalle disposizioni della legislazione doganale.
 
@@ -1150,7 +1152,7 @@ Fedpol emana un regolamento sul trattamento dei dati nelle banche dati di cui al
 
 <sup>4</sup> Se l’intervento della polizia cantonale non è opportuno o possibile, l’UDSC, d’intesa con la polizia, stende il verbale di accertamento e lo trasmette, insieme agli oggetti sequestrati, al competente giudice istruttore per l’apertura di un procedimento penale.
 
-###### Art. 68[^153] Comunicazioni delle autorità cantonali all’Ufficio centrale Armi (art. 30a, 31 cpv. 4 e 32k LArm)[^154]
+###### Art. 68[^154] Comunicazioni delle autorità cantonali all’Ufficio centrale Armi (art. 30a, 31 cpv. 4 e 32k LArm)[^155]
 
 <sup>1</sup> Le disposizioni cantonali d’esecuzione devono essere comunicate all’Ufficio centrale Armi.
 
@@ -1158,28 +1160,28 @@ Fedpol emana un regolamento sul trattamento dei dati nelle banche dati di cui al
 
 L’autorità competente del Cantone di domicilio comunica all’Ufficio centrale Armi per mezzo di una procedura automatizzata i seguenti dati relativi alle persone cui è stata rifiutata o revocata l’autorizzazione oppure cui è stata confiscata l’arma:
 
-- a.[^155] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo, la cittadinanza e il numero AVS, nonché le circostanze che hanno portato al rifiuto o alla revoca dell’autorizzazione o alla confisca dell’arma;
+- a.[^156] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo, la cittadinanza e il numero AVS, nonché le circostanze che hanno portato al rifiuto o alla revoca dell’autorizzazione o alla confisca dell’arma;
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’acquisto;
-- c. la data della registrazione nella banca dati.[^156]
+- c. la data della registrazione nella banca dati.[^157]
 
 <sup>3</sup>
 
 Comunica inoltre all’Ufficio centrale Armi per mezzo di una procedura automatizzata i dati di cui al capoverso 2 lettere a–c relativi alle persone:
 
 - a. senza permesso di domicilio che hanno acquistato in Svizzera un’arma, una parte essenziale di arma o una parte di arma appositamente costruita;
-- b. con domicilio in un altro Stato Schengen che hanno acquistato in Svizzera un’arma da fuoco, una parte essenziale di arma o una parte di arma appositamente costruita.[^157]
+- b. con domicilio in un altro Stato Schengen che hanno acquistato in Svizzera un’arma da fuoco, una parte essenziale di arma o una parte di arma appositamente costruita.[^158]
 
-<sup>4</sup> Il rilascio e la revoca di una patente di commercio di armi vanno comunicati immediatamente all’Ufficio centrale Armi mediante procedura automatizzata. Quest’ultimo informa la Segreteria di Stato dell’economia.[^158]
+<sup>4</sup> Il rilascio e la revoca di una patente di commercio di armi vanno comunicati immediatamente all’Ufficio centrale Armi mediante procedura automatizzata. Quest’ultimo informa la Segreteria di Stato dell’economia.[^159]
 
 ###### Art. 69 Comunicazioni dell’amministrazione militare all’Ufficio centrale Armi (art. 32j cpv. 2 LArm)
 
-Al proscioglimento dell’obbligo militare, la Base logistica dell’esercito comunica all’Ufficio centrale Armi per mezzo di una procedura automatizzata i seguenti dati relativi alle persone che hanno ricevuto in proprietà un’arma, una parte essenziale di arma o una parte di arma appositamente costruita, cui l’arma personale o l’arma in prestito è stata ritirata a titolo cautelare o definitivo oppure cui non è stata consegnata alcuna arma personale o in prestito:[^159]
+Al proscioglimento dell’obbligo militare, la Base logistica dell’esercito comunica all’Ufficio centrale Armi per mezzo di una procedura automatizzata i seguenti dati relativi alle persone che hanno ricevuto in proprietà un’arma, una parte essenziale di arma o una parte di arma appositamente costruita, cui l’arma personale o l’arma in prestito è stata ritirata a titolo cautelare o definitivo oppure cui non è stata consegnata alcuna arma personale o in prestito:[^160]
 
-- a.[^160] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero AVS[^161], nonché le circostanze che hanno portato al ritiro cautelare, al ritiro definitivo o alla mancata consegna dell’arma;
+- a.[^161] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero AVS[^162], nonché le circostanze che hanno portato al ritiro cautelare, al ritiro definitivo o alla mancata consegna dell’arma;
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’alienazione;
 - c. la data della registrazione nella banca dati.
 
-###### Art. 70[^162] Comunicazioni dell’Ufficio centrale Armi (art. 32c cpv. 4 e 5 LArm)
+###### Art. 70[^163] Comunicazioni dell’Ufficio centrale Armi (art. 32c cpv. 4 e 5 LArm)
 
 <sup>1</sup>
 
@@ -1197,13 +1199,13 @@ Comunica all’autorità competente del Cantone di domicilio per mezzo di una pr
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’alienazione;
 - c. la data della registrazione nella banca dati.
 
-###### Art. 71[^163] Notifica del legittimo possesso di armi da fuoco e conferma (art. 42b cpv. 1 LArm)
+###### Art. 71[^164] Notifica del legittimo possesso di armi da fuoco e conferma (art. 42b cpv. 1 LArm)
 
 <sup>1</sup> La notifica ai sensi dell’articolo 42*b* LArm può essere presentata alla competente autorità cantonale mediante l’apposito modulo. I Cantoni devono inoltre offrire la possibilità di effettuare la notifica elettronicamente.
 
 <sup>2</sup> La competente autorità cantonale conferma il possesso di armi che sono state notificate in virtù dell’articolo 42*b* capoverso 1 LArm o che rientrano nell’eccezione di cui all’articolo 42*b* capoverso 2 LArm. Stabilisce se le conferme sono fornite d’ufficio o su richiesta.
 
-###### Art. 71a[^164] Disposizione transitoria della modifica del 14 giugno 2019
+###### Art. 71a[^165] Disposizione transitoria della modifica del 14 giugno 2019
 
 <sup>1</sup> I permessi d’acquisto di armi rilasciati prima dell’entrata in vigore della modifica del 14 giugno 2019, consentono tuttora di acquistare armi da fuoco d’ordinanza per il tiro a raffica modificate in armi da fuoco semiautomatiche e armi da fuoco di cui all’articolo 5 capoverso 1 lettere c e d LArm. Non possono tuttavia essere prorogati per queste armi.
 
@@ -1217,7 +1219,7 @@ I Cantoni definiscono le modalità della comunicazione elettronica di cui all’
 
 - a. gli annunci ai sensi degli articoli 9*c*, 11 capoverso 3 e 17 capoverso 7 LArm nonché dell’articolo 9*e* della presente ordinanza, entro un termine di 20 giorni invece di 30 giorni;
 - b. le comunicazioni sull’introduzione di armi da fuoco e parti essenziali di armi da fuoco nel territorio svizzero; tali comunicazioni devono contenere le indicazioni di cui all’articolo 30*a* capoverso 2 e vanno inviate entro 20 giorni tramite posta elettronica all’autorità competente del Cantone in cui ha sede il titolare della patente di commercio di armi;
-- c. le comunicazioni sulla sostituzione di parti essenziali di arma ai sensi degli articoli 9*d* e 20 capoverso 2; tali comunicazioni devono contenere le indicazioni di cui all’articolo 30*a* capoverso 2 e vanno inviate entro 20 giorni tramite posta elettronica all’autorità competente del Cantone in cui è domiciliato l’acquirente.[^165]
+- c. le comunicazioni sulla sostituzione di parti essenziali di arma ai sensi degli articoli 9*d* e 20 capoverso 2; tali comunicazioni devono contenere le indicazioni di cui all’articolo 30*a* capoverso 2 e vanno inviate entro 20 giorni tramite posta elettronica all’autorità competente del Cantone in cui è domiciliato l’acquirente.[^166]
 
 ###### Art. 72 Abrogazione e modifica del diritto vigente
 
@@ -1328,7 +1330,7 @@ vuoto = nessun accesso
 |---|---|---|---|---|---|---|---|
 | Consulente per la protezione dei dati | A | A | A | A | A | A | A |
 
-Sistemi di polizia e identificazione fedpol
+### Sistemi di polizia e identificazione fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
@@ -1387,14 +1389,14 @@ I
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 21 settembre 1998[^166] sulle armi, gli accessori di armi e le munizioni;
-- 2. ordinanza del DFGP del 1° febbraio 2002[^167] sulle munizioni vietate.
+- 1. ordinanza del 21 settembre 1998[^167] sulle armi, gli accessori di armi e le munizioni;
+- 2. ordinanza del DFGP del 1° febbraio 2002[^168] sulle munizioni vietate.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^168]
+...[^169]
 
 [^1]: RS 514.54
 [^2]: RS 510.10
@@ -1544,23 +1546,24 @@ Le ordinanze qui appresso sono modificate come segue:
 [^146]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
 [^147]: Nuovo testo giusta l’all. 2 n. II 65 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^148]: RS 235.11
-[^149]: RS 120.73
-[^150]: Nuovo testo giusta l’all. n. 11 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^151]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^152]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^153]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^154]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^155]: Nuovo testo giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^156]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^149]: Nuovo testo giusta l’all. 2 n. II 32 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^150]: RS 128.1
+[^151]: Nuovo testo giusta l’all. n. 11 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^152]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^153]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^154]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^155]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^156]: Nuovo testo giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^157]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^158]: Originario cpv. 3.
-[^159]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^158]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^159]: Originario cpv. 3.
 [^160]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^161]: Nuova espr. giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto in tutto il presente testo.
-[^162]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^163]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^164]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^165]: In vigore dal 14 dic. 2019 (RU 2019 2377).
-[^166]: [RU 1998 2549; 2001 1009; 2002 319 n. II, 2671; 2003 5143; 2005 2695 n. II 4; 2007 1469 all. 4 n. 11]
-[^167]: [RU 2002 258]
-[^168]: Le mod. possono essere consultate alla RU 2008 5525.
+[^161]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^162]: Nuova espr. giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto in tutto il presente testo.
+[^163]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^164]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^165]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^166]: In vigore dal 14 dic. 2019 (RU 2019 2377).
+[^167]: [RU 1998 2549; 2001 1009; 2002 319 n. II, 2671; 2003 5143; 2005 2695 n. II 4; 2007 1469 all. 4 n. 11]
+[^168]: [RU 2002 258]
+[^169]: Le mod. possono essere consultate alla RU 2008 5525.
