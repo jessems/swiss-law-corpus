@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Loi fédérale du 13 juin 2008 sur les systèmes d'information de police de la Confédération (LSIP)"
 short: "LSIP"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-698-20230901-fr-xml-12.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-698-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les systèmes d’information de police de la Confédéra
 
 (LSIP)
 
-du 13 juin 2008 (État le 1<sup>er</sup> septembre 2023)
+du 13 juin 2008 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -331,22 +331,22 @@ Dans l’accomplissement de leurs tâches, les autorités et les services suivan
 - c. les représentations suisses à l’étranger et le service de protection consulaire du Département fédéral des affaires étrangères (DFAE);
 - d. le Secrétariat général d’Interpol et les Bureaux centraux nationaux Interpol d’autres pays, en ce qui concerne la recherche de véhicules et d’objets, à l’exclusion des données se rapportant à des personnes;
 - e. les offices de la circulation routière et de la navigation, en ce qui concerne les véhicules et les embarcations ainsi que les documents et plaques d’immatriculation y afférents;
-- f. l’autorité chargée d’effectuer les contrôles de sécurité relatifs aux personnes visés à l’art. 21, al. 1, LMSI;
+- f.[^63] ...
 - g. le Secrétariat d’État à l’économie et les autorités cantonales et communales compétentes en matière de migrations et d’emploi, afin de vérifier si un étranger est inscrit dans le système d’information;
-- h. les autorités visées à l’art. 4 de la loi du 22 juin 2001 sur les documents d’identité[^63], afin de déterminer s’il existe des motifs empêchant l’établissement de documents d’identité;
-- i. le SRC, pour la recherche du lieu de séjour de personnes et la recherche concernant des véhicules conformément à la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^64];
+- h. les autorités visées à l’art. 4 de la loi du 22 juin 2001 sur les documents d’identité[^64], afin de déterminer s’il existe des motifs empêchant l’établissement de documents d’identité;
+- i. le SRC, pour la recherche du lieu de séjour de personnes et la recherche concernant des véhicules conformément à la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^65];
 - j. l’Office fédéral de l’aviation civile, en ce qui concerne les aéronefs, y compris les documents, moteurs et autres parties identifiables y afférents;
-- k.[^65] fedpol, pour traiter les demandes d’autorisation, vérifier les autorisations et traiter les signalements d’événements suspects conformément à la LPSE[^66];
-- k<sup>bis</sup>.[^67]
+- k.[^66] fedpol, pour traiter les demandes d’autorisation, vérifier les autorisations et traiter les signalements d’événements suspects conformément à la LPSE[^67];
+- k<sup>bis</sup>.[^68]
   le SEM, les autorités migratoires cantonales et communales aux fins suivantes:
   - 1. examen des conditions d’entrée et de séjour en Suisse,
-  - 2. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la loi du 20 juin 2014 sur la nationalité suisse (LN)[^68];
-- l.[^69] la police des transports;
-- m[^70]. les autres autorités judiciaires et administratives désignées par le Conseil fédéral par voie d’ordonnance.
+  - 2. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la loi du 20 juin 2014 sur la nationalité suisse (LN)[^69];
+- l.[^70] la police des transports;
+- m[^71]. les autres autorités judiciaires et administratives désignées par le Conseil fédéral par voie d’ordonnance.
 
 <sup>5</sup> Le système informatisé de recherche de personnes et d’objets et d’autres systèmes d’information peuvent être interconnectés de manière à donner aux utilisateurs mentionnés à l’al. 4 la possibilité de consulter les autres systèmes au moyen d’une seule interrogation, lorsqu’ils disposent des autorisations d’accès nécessaires.
 
-###### Art. 16[^71] Partie nationale du Système d’information Schengen
+###### Art. 16[^72] Partie nationale du Système d’information Schengen
 
 <sup>1</sup> Fedpol exploite le N-SIS en collaboration avec d’autres autorités fédérales et cantonales. Le N-SIS est un système automatisé de traitement des données dans lequel sont enregistrés les signalements internationaux.
 
@@ -356,22 +356,22 @@ Les services fédéraux et cantonaux utilisent le N-SIS dans l’accomplissement
 
 - a. arrestation de personnes ou, si une arrestation n’est pas possible, recherche de leur lieu de séjour aux fins d’une enquête pénale, de l’exécution d’une peine ou d’une mesure ou encore d’une extradition;
 - b. recherche de personnes suspectes dont l’identité est inconnue;
-- c. prononcé, exécution et contrôle des mesures d’éloignement prises en vertu des art. 121, al. 2, Cst., 66*a* ou 66*a*<sup>bis</sup> CP[^72] ou 49*a* ou 49*a*<sup>bis</sup> CPM[^73], de la LEI[^74] ou de la LAsi[^75] à l’encontre de personnes non ressortissantes d’un État lié par un des accords d’association à Schengen mentionnés à l’annexe 3;
+- c. prononcé, exécution et contrôle des mesures d’éloignement prises en vertu des art. 121, al. 2, Cst., 66*a* ou 66*a*<sup>bis</sup> CP[^73] ou 49*a* ou 49*a*<sup>bis</sup> CPM[^74], de la LEI[^75] ou de la LAsi[^76] à l’encontre de personnes non ressortissantes d’un État lié par un des accords d’association à Schengen mentionnés à l’annexe 3;
 - d. recherche du lieu de séjour de personnes disparues;
 - e. appréhension et mise en détention de personnes afin d’assurer leur propre protection, de faire appliquer des mesures de protection de l’enfant ou de l’adulte, d’exécuter un placement à des fins d’assistance ou de mettre en œuvre des mesures visant à prévenir un danger;
 - f. recherche du domicile ou du lieu de séjour de témoins, de prévenus, d’accusés ou de condamnés, dans le cadre ou au terme d’une procédure pénale;
 - g. recherche et échange d’informations au moyen de la surveillance discrète, du contrôle d’investigation ou du contrôle ciblé de personnes, de véhicules ou d’autres objets en vue de poursuivre une infraction pénale, d’exécuter une sanction pénale, de prévenir les risques pour la sécurité publique ou d’assurer le maintien de la sécurité intérieure et extérieure;
 - h. recherche de véhicules, d’aéronefs et d’embarcations, y compris les moteurs et autres parties identifiables, ainsi que de conteneurs, de documents officiels, de plaques d’immatriculation ou d’autres objets;
 - i. vérification en vue de déterminer si les véhicules, les aéronefs et les embarcations, moteurs compris, qui leur sont présentés ou qui sont soumis à enregistrement, peuvent être immatriculés;
-- j.[^76] prévention de l’usage abusif de substances pouvant servir à préparer des substances explosibles;
-- j<sup>bis</sup>[^77]. vérification, s’il existe des éléments d’information à prendre en compte, qui sont apparus dans le cadre de la délivrance des autorisations relatives aux armes à feu selon la loi du 20 juin 1997 sur les armes (LArm)[^78] et la loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG)[^79];
+- j.[^77] prévention de l’usage abusif de substances pouvant servir à préparer des substances explosibles;
+- j<sup>bis</sup>[^78]. vérification, s’il existe des éléments d’information à prendre en compte, qui sont apparus dans le cadre de la délivrance des autorisations relatives aux armes à feu selon la loi du 20 juin 1997 sur les armes (LArm)[^79] et la loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG)[^80];
 - k. comparaison systématique des données du système d’information sur les passagers avec le N-SIS conformément à l’art. 104*a*, al. 4, LEI;
 - l. examen des conditions d’entrée et de séjour des ressortissants d’États tiers en Suisse et prise des décisions y afférentes;
 - m. identification des ressortissants d’États tiers entrés sur le territoire ou séjournant en Suisse de manière illégale;
 - n. identification des requérants d’asile;
-- o. contrôle aux frontières, conformément au règlement (UE) 2016/399 (code frontières Schengen)[^80];
-- p. examen des demandes de visas et prise des décisions y afférentes, conformément au règlement (CE) n<sup>o</sup> 810/2009 (code des visas)[^81];
-- q. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la LN[^82];
+- o. contrôle aux frontières, conformément au règlement (UE) 2016/399 (code frontières Schengen)[^81];
+- p. examen des demandes de visas et prise des décisions y afférentes, conformément au règlement (CE) n<sup>o</sup> 810/2009 (code des visas)[^82];
+- q. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la LN[^83];
 - r. contrôle douanier sur le territoire suisse.
 
 <sup>3</sup> Le système contient les données visées à l’art. 15, al. 2. Il peut également contenir des profils d’ADN de personnes disparues, aux fins d’identification.
@@ -413,11 +413,11 @@ Les services suivants ont accès en ligne aux données figurant dans le N-SIS po
 - j. l’Office fédéral de l’aviation civile;
 - k. les offices de la circulation routière et de la navigation.
 
-<sup>6</sup> Dès lors que le SRC traite des données du N-SIS, la loi du 28 septembre 2018 sur la protection des données Schengen[^83] est applicable.
+<sup>6</sup> Dès lors que le SRC traite des données du N-SIS, la loi du 28 septembre 2018 sur la protection des données Schengen[^84] est applicable.
 
 <sup>7</sup> Pour autant qu’ils y soient dûment habilités, les utilisateurs peuvent consulter les données du N-SIS par le biais d’une interface commune à d’autres systèmes d’information.
 
-<sup>8</sup> Les données contenues dans le système de recherches informatisées de police, dans le système d’identification informatisé des empreintes digitale prévu à l’art. 354 CP et dans le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^84] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.
+<sup>8</sup> Les données contenues dans le système de recherches informatisées de police, dans le système d’identification informatisé des empreintes digitale prévu à l’art. 354 CP et dans le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^85] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.
 
 <sup>9</sup>
 
@@ -435,7 +435,7 @@ Le Conseil fédéral se fonde sur les accords d’association à Schengen pour r
   - 3. il n’en résulte pas un surcroît de travail disproportionné;
 - g. la responsabilité des organes fédéraux et cantonaux chargés de la protection des données.
 
-<sup>10</sup> S’agissant des droits visés à l’al. 9, let. e et f, l’art. 8 de la présente loi et les art. 63 à 66 LRens[^85] sont réservés.
+<sup>10</sup> S’agissant des droits visés à l’al. 9, let. e et f, l’art. 8 de la présente loi et les art. 63 à 66 LRens[^86] sont réservés.
 
 ###### Art. 17 Index national de police
 
@@ -462,7 +462,7 @@ L’index contient les informations suivantes:
 
 <sup>4</sup>
 
-Ont accès en ligne à ces données:
+Ont accès en ligne à ces données:[^87]
 
 - a. la PJF;
 - b. le Ministère public de la Confédération et les autorités cantonales de poursuite pénale;
@@ -471,13 +471,13 @@ Ont accès en ligne à ces données:
 - e. le Bureau de communication en matière de blanchiment d’argent;
 - f. les autorités cantonales de police;
 - g. le service chargé de l’exploitation du système de recherches informatisées de police;
-- h. l’OFJ, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^86];
+- h. l’OFJ, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^88];
 - i. le Corps des gardes-frontière et le service antifraude douanier;
 - j. la sécurité militaire;
 - k. les autorités de la justice militaire;
-- l. l’autorité chargée d’effectuer les contrôles de sécurité visés à l’art. 21, al. 1, LMSI[^87];
-- m.[^88] fedpol, pour traiter les demandes d’autorisation, vérifier les autorisations et traiter les signalements d’événements suspects conformément à la LPSE[^89].
-- n.[^90] le SEM, pour l’accomplissement des tâches qui lui incombent en vertu des art. 5, al. 1, let. c, 98*c* et 99 LEI[^91] et 5*a*, 26, al. 2, et 53, let. b, de la loi du 26 juin 1998 sur l’asile[^92].
+- l.[^89] les services spécialisés chargés des contrôles de sécurité relatifs à des personnes au sens de l’art. 31, al. 2, de la loi du 18 décembre 2020 sur la sécurité de l’information (LSI)[^90], afin d’évaluer le risque pour la sécurité dans le cadre d’un contrôle de sécurité relatif aux personnes, d’un contrôle de loyauté ou d’une évaluation du potentiel de violence[^91];
+- m.[^92] fedpol, pour traiter les demandes d’autorisation, vérifier les autorisations et traiter les signalements d’événements suspects conformément à la LPSE[^93].
+- n.[^94] le SEM, pour l’accomplissement des tâches qui lui incombent en vertu des art. 5, al. 1, let. c, 98*c* et 99 LEI[^95] et 5*a*, 26, al. 2, et 53, let. b, de la loi du 26 juin 1998 sur l’asile[^96].
 
 <sup>5</sup> Le Conseil fédéral est habilité à restreindre l’accès à l’index des utilisateurs mentionnés à l’al. 4. Ces restrictions peuvent porter tant sur les données énumérées à l’al. 3 que sur les systèmes visés à l’al. 1.
 
@@ -492,7 +492,7 @@ Les autorités cantonales décident librement du raccordement de leur système �
 - a. les critères édictés par la Confédération pour le type d’infractions à inclure dans l’index;
 - b. les normes informatiques arrêtées par la Confédération pour faciliter l’échange de données.
 
-###### Art. 17a[^93] Index des données sur le terrorisme
+###### Art. 17a[^97] Index des données sur le terrorisme
 
 <sup>1</sup>
 
@@ -501,16 +501,16 @@ Fedpol exploite l’index des données sur le terrorisme. Cet index contient des
 - a. elles concernent des personnes soupçonnées de participer à des activités criminelles liées au terrorisme;
 - b.
   elles sont transmises à fedpol sur la base:
-  - 1. de l’art. 351 du code pénal[^94],
-  - 2. du Traité du 25 mai 1973 entre la Confédération Suisse et les États-Unis d’Amérique sur l’entraide judiciaire en matière pénale[^95],
-  - 3. de la loi fédérale du 3 octobre 1975 relative au traité conclu avec les États-Unis d’Amérique sur l’entraide judiciaire en matière pénale[^96],
-  - 4. de l’art. 75*a*de la loi du 20 mars 1981 sur l’entraide pénale in-ternationale[^97].
+  - 1. de l’art. 351 du code pénal[^98],
+  - 2. du Traité du 25 mai 1973 entre la Confédération Suisse et les États-Unis d’Amérique sur l’entraide judiciaire en matière pénale[^99],
+  - 3. de la loi fédérale du 3 octobre 1975 relative au traité conclu avec les États-Unis d’Amérique sur l’entraide judiciaire en matière pénale[^100],
+  - 4. de l’art. 75*a*de la loi du 20 mars 1981 sur l’entraide pénale in-ternationale[^101].
 
 <sup>2</sup> Concernant une personne déterminée, fedpol peut comparer les données avec d’autres informations mises à disposition dans le cadre de la coopération policière nationale et internationale.
 
 <sup>3</sup> Il traite les informations recueillies sur la base d’une réponse positive dans l’index des données sur le terrorisme dans les systèmes d’information prévus à cet effet.
 
-###### Art. 17b[^98] Communication de données
+###### Art. 17b[^102] Communication de données
 
 <sup>1</sup> Fedpol peut, en tant que Bureau central national d’Interpol, communiquer à des autorités étrangères, dans le cas d’espèce, les données issues de la comparaison effectuée dans l’index des données sur le terrorisme.
 
@@ -518,16 +518,16 @@ Fedpol exploite l’index des données sur le terrorisme. Cet index contient des
 
 Il peut communiquer les informations aux autorités suisses suivantes, spontanément ou sur demande:
 
-- a. au Ministère public de la Confédération, pour l’accomplissement des tâches qui lui incombent en vertu du CPP[^99];
-- b. au SRC, à l’OFDF[^100], au SEM, aux autorités de contrôle visées à l’art. 21, al. 1, LMSI[^101] et aux autorités cantonales de police et de poursuite pénale, dans la mesure où ils en ont besoin pour accomplir leurs tâches légales.
+- a. au Ministère public de la Confédération, pour l’accomplissement des tâches qui lui incombent en vertu du CPP[^103];
+- b. au SRC, à l’OFDF[^104], au SEM, aux autorités de contrôle visées à l’art. 21, al. 1, LMSI[^105] et aux autorités cantonales de police et de poursuite pénale, dans la mesure où ils en ont besoin pour accomplir leurs tâches légales.
 
 <sup>3</sup> La communication de données est saisie dans le système de traitement des données relatives à la coopération policière internationale et intercantonale (art. 12).
 
-###### Art. 18[^102] Systèmes de gestion des affaires et des dossiers de fedpol
+###### Art. 18[^106] Systèmes de gestion des affaires et des dossiers de fedpol
 
-<sup>1</sup> Fedpol exploite le système informatisé de gestion interne des affaires et des dossiers, qui peut contenir des données sensibles.[^103]
+<sup>1</sup> Fedpol exploite le système informatisé de gestion interne des affaires et des dossiers, qui peut contenir des données sensibles.[^107]
 
-<sup>2</sup> Toutes les communications adressées à fedpol ou émanant de cet office peuvent être saisies, en particulier les retranscriptions et les enregistrements d’appels téléphoniques, les courriels, les lettres et les télécopies. Les systèmes peuvent contenir des données sensibles.[^104]
+<sup>2</sup> Toutes les communications adressées à fedpol ou émanant de cet office peuvent être saisies, en particulier les retranscriptions et les enregistrements d’appels téléphoniques, les courriels, les lettres et les télécopies. Les systèmes peuvent contenir des données sensibles.[^108]
 
 <sup>3</sup> Les informations peuvent être indexées par personne, par objet ou par événement et reliées à d’autres systèmes d’information de police ou d’autres systèmes d’information de fedpol. Les données reliées à un autre système d’information sont soumises aux mêmes règles de traitement et aux mêmes restrictions d’accès que le système d’information principal.
 
@@ -538,12 +538,12 @@ Il peut communiquer les informations aux autorités suisses suivantes, spontané
 Les systèmes contiennent en outre, séparément des autres données:
 
 - a. les données relatives aux affaires des services compétents pour les documents d’identité et la recherche de personnes disparues;
-- b. les informations nécessaires pour ordonner des mesures visant à empêcher des activités terroristes en vertu de la section 5 LMSI[^105];
-- c. les décisions rendues par fedpol en vertu des art. 67, al. 4, et 68 LEI[^106].
+- b. les informations nécessaires pour ordonner des mesures visant à empêcher des activités terroristes en vertu de la section 5 LMSI[^109];
+- c. les décisions rendues par fedpol en vertu des art. 67, al. 4, et 68 LEI[^110].
 
 <sup>6</sup> Les données visées à l’al. 5, let. b et c, sont conservées durant 15 ans au plus.
 
-<sup>7</sup> L’accès en ligne aux systèmes est réservé au personnel de fedpol et à l’OFJ, pour l’accomplissement de ses tâches en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^107]. Les collaborateurs de fedpol chargés du traitement des décisions concernées ont accès aux systèmes de traitement des données visés à l’al. 5, let. b et c.
+<sup>7</sup> L’accès en ligne aux systèmes est réservé au personnel de fedpol et à l’OFJ, pour l’accomplissement de ses tâches en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^111]. Les collaborateurs de fedpol chargés du traitement des décisions concernées ont accès aux systèmes de traitement des données visés à l’al. 5, let. b et c.
 
 # Section 4 Dispositions finales
 
@@ -573,7 +573,7 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 5 décembre 2008[^108]
+Date de l’entrée en vigueur: 5 décembre 2008[^112]
 
 Annexe 1
 
@@ -581,13 +581,13 @@ Annexe 1
 
 # Modification du droit en vigueur
 
-…[^109]
+…[^113]
 
 Annexe 2
 
 (art. 21)
 
-…[^110]
+…[^114]
 
 Annexe 3
 
@@ -597,12 +597,12 @@ Annexe 3
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^111];
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^112];
-- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^113];
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^114];
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^115];
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^116].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^115];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^116];
+- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^117];
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^118];
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^119];
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^120].
 
 [^1]: RS 101
 [^2]: FF 2006 4819
@@ -666,57 +666,61 @@ Les accords d’association à Schengen comprennent les accords suivants:
 [^60]: RS 351.1
 [^61]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
 [^62]: Anciennement let. l.
-[^63]: RS 143.1
-[^64]: RS 121
-[^65]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
-[^66]: RS 941.42
-[^67]: Anciennement let. k.
-[^68]: RS 141.0
-[^69]: Anciennement let. k. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^70]: Anciennement let. l.
-[^71]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), les al. 6 à 10 en vigueur depuis le 1er juil. 2021, les autres dispositions, en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 637; FF 2020 3361).
-[^72]: RS 311.0
-[^73]: RS 321.0
-[^74]: RS 142.20
-[^75]: RS 142.31
-[^76]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
-[^77]: Anciennement let. j.
-[^78]: RS 514.54
-[^79]: RS 514.51
-[^80]: Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 établissant un code communautaire relatif au régime de franchissement des frontières par les personnes (code frontières Schengen), JO L 77 du 23.3.2016, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1240, JO L 236 du 19.9.2018, p. 1.
-[^81]: Règlement (CE) no 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1155, JO L 77 du 12.7.2019, p. 25.
-[^82]: RS 141.0
-[^83]: [RO 2019 639. RO 2022 491 annexe 1 ch. I 2]. Cette loi a été abrogée par la LF du 25 sept. 2020 sur la protection des données (RS 235.1) avec effet au 1er sept. 2023.
-[^84]: RS 142.51
-[^85]: RS 121
-[^86]: RS 351.1
-[^87]: RS 120
-[^88]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
-[^89]: RS 941.42
-[^90]: Anciennement let. m. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^91]: RS 142.20
-[^92]: RS 142.31
-[^93]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^94]: RS 311.0
-[^95]: RS 0.351.933.6
-[^96]: RS 351.93
-[^97]: RS 351.1
-[^98]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^99]: RS 312.0
-[^100]: La dénomination de l’unité administrative a été adaptée en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^101]: RS 120
-[^102]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^103]: Nouvelle teneur selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^104]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er sept. 2023 (RO 2021 565; 2022 491; FF 2019 4541).
+[^63]: Abrogée par l’annexe 2 ch. 6 de la L du 18 déc. 2020 sur la sécurité de l’information, avec effet au 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
+[^64]: RS 143.1
+[^65]: RS 121
+[^66]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^67]: RS 941.42
+[^68]: Anciennement let. k.
+[^69]: RS 141.0
+[^70]: Anciennement let. k. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^71]: Anciennement let. l.
+[^72]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), les al. 6 à 10 en vigueur depuis le 1er juil. 2021, les autres dispositions, en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 637; FF 2020 3361).
+[^73]: RS 311.0
+[^74]: RS 321.0
+[^75]: RS 142.20
+[^76]: RS 142.31
+[^77]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^78]: Anciennement let. j.
+[^79]: RS 514.54
+[^80]: RS 514.51
+[^81]: Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 établissant un code communautaire relatif au régime de franchissement des frontières par les personnes (code frontières Schengen), JO L 77 du 23.3.2016, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1240, JO L 236 du 19.9.2018, p. 1.
+[^82]: Règlement (CE) no 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1155, JO L 77 du 12.7.2019, p. 25.
+[^83]: RS 141.0
+[^84]: [RO 2019 639. RO 2022 491 annexe 1 ch. I 2]. Cette loi a été abrogée par la LF du 25 sept. 2020 sur la protection des données (RS 235.1) avec effet au 1er sept. 2023.
+[^85]: RS 142.51
+[^86]: RS 121
+[^87]: Nouvelle teneur selon l’annexe 1 ch. 11 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
+[^88]: RS 351.1
+[^89]: Nouvelle teneur selon l’annexe 1 ch. 11 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
+[^90]: RS 128
+[^91]: RS 120
+[^92]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^93]: RS 941.42
+[^94]: Anciennement let. m. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^95]: RS 142.20
+[^96]: RS 142.31
+[^97]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^98]: RS 311.0
+[^99]: RS 0.351.933.6
+[^100]: RS 351.93
+[^101]: RS 351.1
+[^102]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^103]: RS 312.0
+[^104]: La dénomination de l’unité administrative a été adaptée en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
 [^105]: RS 120
-[^106]: RS 142.20
-[^107]: RS 351.1
-[^108]: ACF du 15 oct. 2008
-[^109]: Les mod. peuvent être consultées au RO 2008 4989.
-[^110]: Les disp. de coordination peuvent être consultées au RO 2008 4989.
-[^111]: RS 0.362.31
-[^112]: RS 0.362.1
-[^113]: RS 0.362.11
-[^114]: RS 0.362.32
-[^115]: RS 0.362.33
-[^116]: RS 0.362.311
+[^106]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^107]: Nouvelle teneur selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^108]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er sept. 2023 (RO 2021 565; 2022 491; FF 2019 4541).
+[^109]: RS 120
+[^110]: RS 142.20
+[^111]: RS 351.1
+[^112]: ACF du 15 oct. 2008
+[^113]: Les mod. peuvent être consultées au RO 2008 4989.
+[^114]: Les disp. de coordination peuvent être consultées au RO 2008 4989.
+[^115]: RS 0.362.31
+[^116]: RS 0.362.1
+[^117]: RS 0.362.11
+[^118]: RS 0.362.32
+[^119]: RS 0.362.33
+[^120]: RS 0.362.311
