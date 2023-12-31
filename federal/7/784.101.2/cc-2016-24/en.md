@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinance of 25 November 2015 on Telecommunications Installations (FAV)"
 short: "FAV"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2016-24-20220101-en-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2016-24-20240101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on Telecommunications Installations
 
-(FAV)
+(TIO)
 
-of 25 November 2015 (Status as of 1 January 2022)
+of 25 November 2015 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -60,8 +60,8 @@ In this Ordinance:
 - m. *authorised representative* means any natural person or legal entity established in Switzerland that has received a written mandate from a manufacturer to act on its behalf in relation to specified tasks;
 - n. *importer* means any natural person or legal entity established in Switzerland that places a telecommunications installation from a third country on the Swiss market;
 - o. *distributor* means any natural person or legal entity in the supply chain, other than the manufacturer or the importer, who makes a telecommunications installation available on the market;
-- [tab] o<sup>bis</sup>.[^4]*fulfilment-service provider* means any natural person or legal entity that, in the course of a business activity, offers any two of the following services: warehousing, packaging, addressing and shipping of products, without being the owner of such products; not included are postal services under Article 2 letter a of the Postal Services Act of 17 December 2010[^5] and any other services involving the movement of goods
-- p.[^6] *economic operator:* means any manufacturer, authorised representative, importer, distributor, fulfilment service provider or any other natural person or legal entity that is subject to obligations connected with manufacturing products, making products available on the market or putting products into service;
+- [tab] o<sup>bis</sup>.[^4] *fulfilment**-service provider* means any natural person or legal entity that, in the course of a business activity, offers any two of the following services: warehousing, packaging, addressing and shipping of products, without being the owner of such products; not included are postal services under Article 2 letter a of the Postal Services Act of 17 December 2010[^5] and any other services involving the movement of goods;
+- p.[^6] *economic operator* means any manufacturer, authorised representative, importer, distributor, fulfilment service provider or any other natural person or legal entity that is subject to obligations connected with manufacturing products, making products available on the market or putting products into service;
 - p<sup>bis</sup>.[^7] *information society service provider*means any natural person or legal entity that offers an information society service, i.e. any service normally provided for a consideration, at a distance, electronically and at the individual request of a recipient;
 - p. *economic operators* means the manufacturer, the authorised representative, the importer and the distributor;
 - q. *conformity marking* means a marking by which the manufacturer indicates that the telecommunications installation is in conformity with the essential requirements set out in Swiss legislation providing for its affixing.
@@ -114,22 +114,27 @@ An importer or a distributor is equivalent to a manufacturer if it:
 
 <sup>2</sup> In derogation from paragraph 1, making radio equipment that is intended to be operated by authorities to safeguard public security available on the market is governed by Articles 26 and 27, unless other equipment that complies with the other regulations of this Ordinance and fulfils the same purpose is available on the market.
 
+<sup>3</sup> In derogation from paragraph 1, making radio equipment available on the market that is intended to be operated by the Armed Forces or civil defence units in frequency bands that are provided both for military and civilian use is governed by Article 29*a*, unless other equipment that complies with the other provisions of this Ordinance and fulfils the same purpose is available on the market.[^11]
+
 ###### Art. 7 Essential requirements
 
 <sup>1</sup>
 
 Radio equipment must be constructed so as to ensure:
 
-- a. the protection of the health and safety of persons and domestic animals and the protection of property, including the objectives with respect to safety requirements set out in the Ordinance of 25 November 2015[^11] on Low Voltage Electrical Equipment (LVEO), but with no voltage limit applying;
-- b. an adequate level of electromagnetic compatibility as set out in the Ordinance of 25 November 2015[^12] on Electromagnetic Compatibility (OEMC).
+- a. the protection of the health and safety of persons and domestic animals and the protection of property, including the objectives with respect to safety requirements set out in the Ordinance of 25 November 2015[^12] on Low Voltage Electrical Equipment (LVEO), but with no voltage limit applying;
+- b. an adequate level of electromagnetic compatibility as set out in the Ordinance of 25 November 2015[^13] on Electromagnetic Compatibility (OEMC).
 
 <sup>2</sup> Radio equipment shall be constructed so that it both effectively uses and supports the efficient use of radio spectrum in order to avoid harmful interference.
 
+<sup>2bis</sup> Radio equipment which can be charged by cable and which is widely available on the market must be capable of being charged using a USB-C connection. OFCOM shall define the categories of equipment and the specifications for the charging power and protocols for this radio equipment. It shall issue the required administrative provisions, taking account of the relevant delegated acts of the European Commission.[^14]
+
 <sup>3</sup>
 
-OFCOM shall indicate the additional essential requirements that apply, and the relevant radio equipment or equipment classes taking account of the corresponding delegated legislation of the European Commission. The additional requirements are as follows:
+OFCOM shall indicate the additional essential requirements that apply, and the relevant radio equipment or equipment classes taking account of the corresponding delegated legislation of the European Commission. The additional essential requirements are as follows:[^15]
 
-- a. the equipment must interwork with certain accessories, in particular with common chargers;
+- a.[^16] the equipment must be compatible with other accessories in addition to charging adapters in accordance with paragraph 2<sup>bis</sup>;
+- a<sup>bis</sup>.[^17] radio equipment that can be charged without a cable and which is widely avialable on the market must be capable of being charged with a charger using induction or magnetic resonance;
 - b. the equipment must interwork via networks with other radio equipment;
 - c. the equipment can be connected to interfaces of the appropriate type throughout Switzerland;
 - d. the equipment must not harm the network or its functioning nor misuse network resources, thereby causing an unacceptable degradation of service;
@@ -143,7 +148,7 @@ OFCOM shall indicate the additional essential requirements that apply, and the r
 
 <sup>1</sup> Radio equipment manufactured in accordance with the technical standards referred to in Article 31 paragraph 2 letter a TCA is presumed to meet the essential requirements with regard to those aspects governed by that provision.
 
-<sup>2</sup> If a designated technical provision is modified, OFCOM shall give notice in the Federal Gazette of the point in time from which the presumption of the conformity of radio equipment with the previous version ceases to apply.[^13]
+<sup>2</sup> If a designated technical provision is modified, OFCOM shall give notice in the Federal Gazette of the point in time from which the presumption of the conformity of radio equipment with the previous version ceases to apply.[^18]
 
 ###### Art. 9 Meeting the requirements for use of the frequency spectrum
 
@@ -157,7 +162,7 @@ Radio equipment may only be made available on the market if it meets the require
 
 <sup>3</sup> OFCOM shall determine taking international practice into account the categories or classes of radio equipment that are subject to the requirements of paragraph 1, and shall issue the required administrative regulations.
 
-###### Art. 11[^14] Registration of radio equipment
+###### Art. 11[^19] Registration of radio equipment
 
 <sup>1</sup> OFCOM shall determine taking international practice into account the categories of radio equipment that display a low level of conformity with the basic requirements of this Ordinance.
 
@@ -179,7 +184,7 @@ Radio equipment may only be made available on the market if it meets the require
 
 <sup>1</sup>
 
-Manufacturers must demonstrate the compliance of radio equipment with the essential requirements set out in Article 7 paragraph 1 by using any of the following conformity assessment procedures:
+Manufacturers must demonstrate the compliance of radio equipment with the essential requirements set out in Article 7 paragraphs 1 and 2<sup>bis</sup>by using any of the following conformity assessment procedures:[^20]
 
 - a. an internal production control (Annex 2);
 - b. a type examination that is followed by the conformity to type based on internal production control (Annex 3);
@@ -200,7 +205,7 @@ The manufacturer shall establish the technical documentation before placing the 
 
 <sup>2</sup> The documentation shall list the applicable requirements and cover, as far as relevant for the assessment, the design, manufacture and the operation of the radio equipment.
 
-<sup>3</sup> The technical documentation must include an adequate analysis and assessment of the risks.[^15]
+<sup>3</sup> The technical documentation must include an adequate analysis and assessment of the risks.[^21]
 
 <sup>4</sup>
 
@@ -243,7 +248,7 @@ The technical documentation must, wherever applicable, contain at least the foll
 The fulfilment service provider is subject to the obligation in paragraph 1 if:
 
 - a. the manufacturer and its authorised representative is not established in Switzerland; and
-- b. the importer imports the equipment for its own personal use.[^16]
+- b. the importer imports the equipment for its own personal use.[^22]
 
 ###### Art. 17 Testing laboratories and conformity assessment bodies
 
@@ -251,7 +256,7 @@ The fulfilment service provider is subject to the obligation in paragraph 1 if:
 
 The testing laboratories and conformity assessment bodies that draw up reports or issue certificates must:
 
-- a. be accredited under the Accreditation and Designation Ordinance of 17 June 1996[^17] (AccDO);
+- a. be accredited under the Accreditation and Designation Ordinance of 17 June 1996[^23] (AccDO);
 - b. be recognised in Switzerland by virtue of an international agreement; or
 - c. be otherwise authorised under Swiss law.
 
@@ -282,7 +287,7 @@ In addition to their obligations set out in the AccDO, the conformity assessment
 
 <sup>6</sup> If the manufacturer is not based in Switzerland, the radio equipment must also bear the names, registered trade name or the registered trademark of the importer and the postal address at which it can be contacted. Where this is not possible, this information must be provided on its packaging, or in a document accompanying the radio equipment. The contact details must be in a language easily understood by end-users.
 
-<sup>6bis</sup> If the manufacturer and its authorised representative are not based in Switzerland and the importer imports the equipment for its own personal use, each item of equipment must also must indicate the name, registered trade name or registered trademark of the fulfilment service provider and the postal address at which it may be contacted. If this is impossible, this information must be provided on the packaging or in a document accompanying the equipment. The contact details must be in a language easily understood by end users.[^18]
+<sup>6bis</sup> If the manufacturer and its authorised representative are not based in Switzerland and the importer imports the equipment for its own personal use, each item of equipment must also must indicate the name, registered trade name or registered trademark of the fulfilment service provider and the postal address at which it may be contacted. If this is impossible, this information must be provided on the packaging or in a document accompanying the equipment. The contact details must be in a language easily understood by end users.[^24]
 
 <sup>7</sup> OFCOM shall issue the required administrative regulations.
 
@@ -296,19 +301,20 @@ The following information shall also be included in the case of radio transmitte
 
 - a. the frequency bands in which the radio equipment operates;
 - b. the maximum radio-frequency power transmitted in the frequency bands in which the radio equipment operates;
-- c. if applicable, the operational restrictions, and in particular any obligation to obtain an operating licence.
+- c. if applicable, the operational restrictions, and in particular any obligation to obtain an operating licence;
+- d.[^25] in the case of radio equipment in accordance with Article 7 paragraph 2<sup>bis</sup>, information on charging, the compatible charging adapters and on any charging adapter that may be included with the equipment.
 
-<sup>3</sup> The information referred to in paragraph 2 letter c must also be affixed to the packaging.
+<sup>3</sup> The information referred to in paragraph 2 letters c and d must also be indicated on the packaging. In the case of distance sales, the information referred to in paragraph 2 letter d shall be placed next to the price indication. If there is no packaging, the information on charging and the compatible charging adapters must be indicated on the radio equipment. If this is not possible because of the size or type of radio equipment, the user must be able to print out the information as a separate accompanying document.[^26]
 
 <sup>4</sup> Any offer of radio equipment for which no physical specimen is available, in particular offers on the internet or in brochures, must make clear reference to any restrictions on operation that apply to the equipment.
 
-<sup>5</sup> The information must be formulated in the official language of the point of sale in a manner that is easy for users to understand. In bilingual locations it must be formulated in both official languages.
+<sup>5</sup> The information must be clearly visible, easily legible and understandable, and formulated in the official language at the point of sale. In bilingual locations it must be formulated in both official languages.[^27]
 
 <sup>6</sup> OFCOM shall issue the required administrative regulations taking international practice into account.
 
 ###### Art. 20 Restrictions
 
-Where a radio receiver may be used to listen to both public and non-public radio broadcasts within the meaning of Article 179<sup>bis</sup> of the Criminal Code[^19], reference may only be made to listening to public radio broadcasts in the accompanying information.
+Where a radio receiver may be used to listen to both public and non-public radio broadcasts within the meaning of Article 179<sup>bis</sup> of the Criminal Code[^28], reference may only be made to listening to public radio broadcasts in the accompanying information.
 
 ## Section 4 General Obligations of Economic Operators
 
@@ -319,7 +325,7 @@ Where a radio receiver may be used to listen to both public and non-public radio
 Economic operators shall, on request, identify the following to OFCOM:
 
 - a. any economic operator which has supplied them with radio equipment;
-- b. any economic operator to which they have supplied radio equipment.[^20]
+- b. any economic operator to which they have supplied radio equipment.[^29]
 
 <sup>2</sup> Economic operators must be able to produce the information referred to in the first paragraph for 10 years from the time of being supplied with or supplying the radio equipment.
 
@@ -335,9 +341,9 @@ Importers and distributors shall ensure that, while radio equipment is under the
 
 <sup>3</sup> Distributors that consider or have reason to believe that radio equipment which they have made available on the market is not in conformity with this Ordinance shall make sure that the corrective measures necessary to bring that radio equipment into conformity, to withdraw it or recall it, if appropriate, are taken.
 
-<sup>4</sup> Furthermore, where the radio equipment presents a risk, the manufacturers, authorised representatives, importers and distributors shall immediately inform OFCOM, giving details, in particular, of the non-compliance, of any corrective measures taken.[^21]
+<sup>4</sup> Furthermore, where the radio equipment presents a risk, the manufacturers, authorised representatives, importers and distributors shall immediately inform OFCOM, giving details, in particular, of the non-compliance, of any corrective measures taken.[^30]
 
-<sup>5</sup> Where the radio equipment presents a risk, the fulfilment service providers must also immediately notify OFCOM to that effect, giving details, in particular, of the non-compliance and of any corrective measures taken, unless the manufacturer or its authorised representative is based in Switzerland and the importer has imported the equipment for its own personal use.[^22]
+<sup>5</sup> Where the radio equipment presents a risk, the fulfilment service providers must also immediately notify OFCOM to that effect, giving details, in particular, of the non-compliance and of any corrective measures taken, unless the manufacturer or its authorised representative is based in Switzerland and the importer has imported the equipment for its own personal use.[^31]
 
 ###### Art. 24 Obligations to cooperate
 
@@ -345,7 +351,13 @@ Importers and distributors shall ensure that, while radio equipment is under the
 
 <sup>2</sup> The information and documents must be provided in paper or electronic form and in a language that OFCOM can easily understand.
 
-<sup>3</sup> The economic operators and information society service providers shall cooperate with OFCOM, at its request, on any action taken to eliminate the risks posed by radio equipment which they have placed on the market. This obligation also applies to the authorised representative for the radio equipment covered by the mandate.[^23]
+<sup>3</sup> The economic operators and information society service providers shall cooperate with OFCOM, at its request, on any action taken to eliminate the risks posed by radio equipment which they have placed on the market. This obligation also applies to the authorised representative for the radio equipment covered by the mandate.[^32]
+
+## Section 5[^33] Combined Offer of Radio Equipment and Charging Adapters
+
+###### Art 24a
+
+Where economic operators offer radio equipment in accordance with Article 7 paragraph 2<sup>bis</sup> with a charging adapter, they must also offer the equipment without the adapter.
 
 # Chapter 3 Exemptions
 
@@ -355,23 +367,23 @@ Importers and distributors shall ensure that, while radio equipment is under the
 
 The following are exempted from the provisions in Chapter 2:
 
-- a.[^24] radio equipment that is installed and operated exclusively on frequencies allocated to the armed forces for military, civil defence or other purposes involving exceptional situations, unless it is installed and operated in a common radio network with other bodies;
+- a.[^34] radio equipment that is installed and operated exclusively on frequencies allocated to the armed forces for military, civil defence or other purposes involving exceptional situations, unless it is installed and operated in a common radio network with other bodies;
 - b. radio equipment that is installed and operated solely for technical tests by virtue of a radiocommunications licence granted for that purpose;
 - c. radio equipment that is installed and operated on frequencies of over 3000 GHz;
 - d. radio equipment for radio amateurs that is not made available on the market;
 - e. kits (Art. 2 para. 5) to be assembled by radio amateurs, regardless of whether they are made available on the market or not;
-- f.[^25] radio equipment made available on the market for radio amateurs which has been modified by an authorised radio amateur for his or her own use in accordance with Article 44 paragraph 1 letters a and b of the Ordinance of 18 November 2020[^26] on Using the Radio Frequency Spectrum (RFSO);
+- f.[^35] radio equipment made available on the market for radio amateurs which has been modified by a radio amateur authorised in accordance with Article 44 paragraph 1 letters a and b of the Ordinance of 18 November 2020[^36] on Using the Radio Frequency Spectrum (RFSO) for his or her own use in accordance with Article 47 paragraphs 3 and 4 RFSO;
 - g.
   radio equipment installed temporarily and operated by persons with foreign domicile or registered office for a period of no more than three months:
   - 1. when its installation and operation are authorised by the State in question, and
   - 2. when its power and frequencies comply with the technical standards fixed by OFCOM;
-- h.[^27] radio-telephony or radio-navigation equipment which is installed and operated solely and permanently in manned aircraft for the purpose of coordinating air traffic and for the safe navigation of aircraft and which is recognised for that purpose by the Federal Office of Civil Aviation; the latter shall inform OFCOM of the recognised equipment;
-- h<sup>bis</sup>.[^28] radio equipment installed in unmanned aircraft , the design of which is certified in accordance with Article 56 paragraph 1 of Regulation (EU) 2018/1139[^29] and which is intended to operate only on frequencies allocated by the Radio Regulations of 17 November 1995[^30]for protected aeronautical use;
+- h.[^37] radio equipment which is installed and operated solely and permanently in manned aircraft for the purpose of coordinating air traffic and for the safe navigation of aircraft and which is recognised for that purpose by the Federal Office of Civil Aviation; the latter shall inform OFCOM of the recognised equipment;
+- h<sup>bis</sup>.[^38] radio equipment installed in unmanned aircraft, the design of which is certified in accordance with Article 56 paragraph 1 of Regulation (EU) 2018/1139[^39] and which is intended to operate only on frequencies allocated by the Radio Regulations of 17 November 1995[^40]for protected aeronautical use;
 - i. custom-built evaluation kits destined for professionals to be used solely at research and development facilities for such purposes;
 - j. transmitters for measurement or testing, either intended to detect and diagnose problems on the putting into service, installation and operation of telecommunications installations or to establish their characteristics and verify their satisfactory operation, and installed and operated by persons specialised in telecommunications;
 - k. radio receivers for measurement or testing, either intended to detect and diagnose problems on the putting into service, installation and operation of telecommunications installations or to establish their characteristics and verify their satisfactory operation.
 
-<sup>2</sup> Radio equipment falling within the scope of Chapter 3 of this Ordinance is subject to the LVEO[^31] and the OEMC[^32] in relation to the requirements for making it available on the market. Articles 36–40 of this Ordinance are reserved.
+<sup>2</sup> Radio equipment falling within the scope of Chapter 3 of this Ordinance is subject to the LVEO[^41] and the OEMC[^42] in relation to the requirements for making it available on the market. Articles 36–40 of this Ordinance are reserved.
 
 <sup>3</sup> The radio equipment referred to in paragraph 1 letters b and g may not be made available on the market.
 
@@ -381,19 +393,25 @@ The following are exempted from the provisions in Chapter 2:
 
 ###### Art. 26 Authorisation of equipment
 
-<sup>1</sup> Subject to Article 6 paragraph 2, radio equipment that is intended to be operated by the authorities in order to safeguard public security may only be made available on the market if it has been authorised by OFCOM. The authorisation from OFCOM applies to any equipment of the same type.[^33]
+<sup>1</sup> Subject to Article 6 paragraph 2, radio equipment that is intended to be operated by the authorities in order to safeguard public security may only be made available on the market if it has been authorised by OFCOM. The authorisation from OFCOM applies to any equipment of the same type.[^43]
 
 <sup>2</sup> The equipment referred to in paragraph 1 must meet the essential requirements of Article 7 paragraph 1 letter a.
 
-<sup>3</sup> The equipment referred to in paragraph 1 must also meet certain requirements in relation to the use of frequencies in accordance with Article 7 paragraph 2 and Article 9 and electromagnetic compatibility in accordance with Article 7 paragraph 1 letter b.[^34]
+<sup>3</sup> The equipment referred to in paragraph 1 must also meet certain requirements in relation to the use of frequencies in accordance with Article 7 paragraph 2 and Article 9 and electromagnetic compatibility in accordance with Article 7 paragraph 1 letter b.[^44]
 
 <sup>4</sup> Authorised equipment must be marked in accordance with Article 18 paragraph 4 and bear the authorisation number issued by OFCOM. The required information on intended use must be enclosed.
 
 <sup>5</sup> OFCOM shall issue the required technical and administrative regulations.
 
-###### Art. 27 Authorisation for making available on the market
+###### Art. 27 Authorisation for economic operators[^45]
 
-<sup>1</sup> Any person wishing to make radio equipment in accordance with Article 26 paragraph available on the market must first obtain authorisation from OFCOM. OFCOM may make authorisation subject to terms and conditions. It shall issue the required administrative regulations.
+<sup>1</sup> Any person wishing to
+
+- a. import radio equipment in accordance with Article 6 paragraph 2 or make such equipment available on the market in accordance with Article 26 paragraph 1; or
+- b. manufacture devices causing interference in accordance with Article 32*b* FMG,
+- [tab] must first obtain authorisation from OFCOM.[^46]
+
+<sup>1bis</sup> OFCOM may make authorisation subject to terms and conditions. It shall issue the required administrative regulations.[^47]
 
 <sup>2</sup> In the event of any failure to comply with the terms and conditions of authorisation, OFCOM may revoke the authorisation without compensation.
 
@@ -406,19 +424,20 @@ The radio equipment referred to in Article 26 paragraph 1 may only be offered or
 - a. the police, the prosecution or prison and probation authorities;
 - b. the Federal Intelligence Service;
 - c. the Armed Forces;
-- d. authorities responsible for conducting searches for missing persons and for convicted persons.[^35]
+- d. authorities responsible for conducting searches for missing persons and for convicted persons;
+- e.[^48] persons with authorisation in accordance with paragraph 1.[^49]
 
-###### Art. 27a[^36] Demonstration
+###### Art. 27a[^50] Demonstration, testing and repairs
 
-<sup>1</sup> Any person wishing to install or operate for demonstration purposes radio equipment not authorised by OFCOM that is intended to be operated by authorities to safeguard public security requires authorisation from OFCOM.
+Any person wishing to install or operate for demonstration, testing and repair purposes radio equipment that is intended to be operated by authorities to safeguard public security requires authorisation from OFCOM in accordance with Article 59*a* RFSO[^51].
 
-<sup>2</sup> OFCOM shall grant authorisation provided the demonstration does not unduly disrupt current or future regular operations in the frequency range used.
+###### Art. 28[^52] Restriction on operations
 
-<sup>3</sup> The demonstration is only permitted within the framework specified by OFCOM. OFCOM shall in particular specify the duration and location of the demonstration and the frequency bands permitted for the broadcasts. Broadcasts made outside these bands must be as low as possible.
+The radio equipment referred to in Article 6 paragraph 2 may only be operated subject to the conditions set out in Articles 53–59*a* RFSO[^53].
 
-###### Art. 28[^37] Restriction on operations
+###### Art 28a[^54] Correspondence address
 
-The radio equipment referred to in Article 26 paragraph 1 may only be operated by the authorities referred to in Article 27 paragraph 4 and subject to the conditions set out in Articles 53–59 RFSO[^38].
+Applicants based abroad must provide a correspondence address in Switzerland, in particular for the due service of official communications and rulings.
 
 ## Section 2 Exhibition and Demonstration
 
@@ -426,28 +445,34 @@ The radio equipment referred to in Article 26 paragraph 1 may only be operated b
 
 <sup>1</sup> Any person exhibiting radio equipment that does not fulfil the conditions required for making it available on the market must clearly indicate that the equipment is not in conformity with the regulations and that it may not be made available on the market or put into service.
 
-<sup>2</sup> Any person who wishes to install and operate for demonstration purposes radio equipment that does not meet the requirements for being made available on the market must obtain the required licence (Art. 30 RFSO[^39]).[^40]
+<sup>2</sup> Any person who wishes to install and operate for demonstration purposes radio equipment that does not meet the requirements for being made available on the market must obtain the required licence (Art. 30 RFSO[^55]).[^56]
 
-<sup>3</sup> Articles 22 LVEO[^41] and 22 OEMC[^42] are reserved.
+<sup>3</sup> Articles 22 LVEO[^57] and 22 OEMC[^58] are reserved.
+
+## Section 3[^59] Radio Equipment operated by the Armed Forces and Civil Defence Units in Frequency Bands provide for both Military and Civilian Use
+
+###### Art 29a
+
+Radio equipment in accordance with Article 6 paragraph 3 may only be made available on the market, installed or operated in accordance with the technical parameters specified by OFCOM in accordance with Article 8 paragraph 2 letter i RFSO[^60] following consultation with the responsible military authority.
 
 # Chapter 5 Making available on the Market and Demonstrating New Line‑Connected Telecommunications Installations
 
 ###### Art. 30 Making available on the market
 
-<sup>1</sup> Line-connected telecommunications installations may only be made available on the market if they comply with the applicable provisions the LVEO[^43] and the OEMC[^44] in relation to being made available on the market.
+<sup>1</sup> Line-connected telecommunications installations may only be made available on the market if they comply with the applicable provisions the LVEO[^61] and the OEMC[^62] in relation to being made available on the market.
 
 <sup>2</sup>
 
 The following line-connected telecommunications terminal equipment is exempted from paragraph 1, but may only be put into service and operated if it does not present a risk to persons or property and does not cause harmful interference to telecommunications and radio broadcasting:
 
 - a. equipment that is put into service and operated for a maximum of 18 months exclusively for technical tests;
-- b. equipment that is put into service and operated exclusively by institutional beneficiaries who enjoy privileges, immunities and facilities under Article 2 paragraph 1 letters a, b, d–f, i, k and l of the Host State Act of 22 June 2007[^45] within their building or parts of their building or on directly adjacent land.
+- b. equipment that is put into service and operated exclusively by institutional beneficiaries who enjoy privileges, immunities and facilities under Article 2 paragraph 1 letters a, b, d–f, i, k and l of the Host State Act of 22 June 2007[^63] within their building or parts of their building or on directly adjacent land.
 
 ###### Art. 31 Demonstration
 
 <sup>1</sup> Any person wishing to install and operate, for demonstration purposes, line-connected telecommunications terminal equipment which does not fulfil the conditions required for making it available on the market by connecting it to a telecommunication services provider’s network must obtain the latter’s consent.
 
-<sup>2</sup> Articles 22 LVEO[^46] and 22 OEMC[^47] are reserved.
+<sup>2</sup> Articles 22 LVEO[^64] and 22 OEMC[^65] are reserved.
 
 # Chapter 6 Putting into Service, Installation and Operation of Telecommunications Installations
 
@@ -455,7 +480,7 @@ The following line-connected telecommunications terminal equipment is exempted f
 
 <sup>1</sup> Radio equipment that is covered by this Ordinance and put into service must comply with this Ordinance.
 
-<sup>2</sup> Line-connected telecommunications installations must comply with the applicable provisions of the OEMC[^48] in relation to the conditions for putting them into service.
+<sup>2</sup> Line-connected telecommunications installations must comply with the applicable provisions of the OEMC[^66] in relation to the conditions for putting them into service.
 
 <sup>3</sup> Telecommunications installations must be installed and maintained in the proper manner and operated as intended.
 
@@ -493,15 +518,15 @@ If the applicable technical standards or regulations are substantially amended, 
 
 ###### Art. 36 Principles
 
-<sup>1</sup> OFCOM shall check whether telecommunications installations that are made available on the market, put into service, installed or operated comply with the provisions of this Ordinance and with its own regulations (Art. 33 para. 1 TCA). The executive authority in terms of the LVEO[^49] is responsible for the inspection of health and safety aspects (Art. 7 para. 1 let. a).
+<sup>1</sup> OFCOM shall check whether telecommunications installations that are made available on the market, put into service, installed or operated comply with the provisions of this Ordinance and with its own regulations (Art. 33 para. 1 TCA). The executive authority in terms of the LVEO[^67] is responsible for the inspection of health and safety aspects (Art. 7 para. 1 let. a).
 
 <sup>2</sup> For this purpose, it shall carry out sample tests. It shall carry out an inspection if it has reason to believe that a telecommunications installation is not in conformity with the provisions of this Ordinance and the OFCOM regulations. It is also authorised to inspect telecommunications installations after a licence application has been filed
 
-<sup>3</sup> It may ask the Federal Office for Customs and Border Security (FOCBS)[^50] to provide information on imports of telecommunications installations over a specific period.
+<sup>3</sup> It may ask the Federal Office for Customs and Border Security (FOCBS)[^68] to provide information on imports of telecommunications installations over a specific period.
 
 <sup>4</sup> If the FOCBS encounters telecommunications installations in the course of its normal activities that it suspects, on the basis of a checklist from OFCOM, do not comply with this Ordinance, it shall obtain a sample and send it immediately to OFCOM.
 
-<sup>5</sup> The Ordinance of 2 May 1990[^51] on the Protection of Military Installations remains reserved as regards military telecommunications installations.
+<sup>5</sup> The Ordinance of 2 May 1990[^69] on the Protection of Military Installations remains reserved as regards military telecommunications installations.
 
 ###### Art. 37 Powers
 
@@ -531,7 +556,7 @@ OFCOM shall arrange for a body under Article 17 to test a telecommunications ins
 
 ###### Art. 39 Measures
 
-<sup>1</sup> If the inspection shows that regulations in this Ordinance or OFCOM’s regulations are being violated, after hearing the person responsible for placing the telecommunications installation on the market or for its operation, OFCOM shall order measures provided for in Article 33 paragraph 3 TCA. It may publish notice of the measures or make such notice accessible online.
+<sup>1</sup> If the inspection shows that regulations in this Ordinance or OFCOM’s regulations are being violated, after hearing the person responsible for placing the telecommunications installation on the market or for its operation, OFCOM may order measures provided for in Article 33 paragraph 3 TCA. It may publish notice of the measures or make such notice accessible online.[^70]
 
 <sup>2</sup> If the technical documentation does not present sufficient relevant information or references to ensure compliance of the telecommunications installations with the essential requirements set out in this Ordinance, and if the requirements of Article 14 are therefore not met, OFCOM may request the manufacturer or the importer to have a test performed by a body acceptable to OFCOM at the expense of the manufacturer or the importer within a specified period in order to verify compliance with the essential requirements set out in this Ordinance.
 
@@ -539,7 +564,7 @@ OFCOM shall arrange for a body under Article 17 to test a telecommunications ins
 
 <sup>4</sup>
 
-If OFCOM provides information to the public pursuant to Article 33 paragraph 4 TCA, it shall publish the following information in particular or make it available online:[^52]
+If OFCOM provides information to the public pursuant to Article 33 paragraph 4 TCA, it shall publish the following information in particular or make it available online:[^71]
 
 - a. the measures taken;
 - b. how to use the telecommunications installation as intended;
@@ -563,11 +588,11 @@ If OFCOM provides information to the public pursuant to Article 33 paragraph 4 T
 
 ###### Art. 42 Repeal of other legislation
 
-The Ordinance of 14 June 2002[^53] on Telecommunications Installations is repealed.
+The Ordinance of 14 June 2002[^72] on Telecommunications Installations is repealed.
 
 ###### Art. 43 Amendment of other legislation
 
-<sup>1</sup> and <sup>2</sup> ...[^54]
+<sup>1</sup> and <sup>2</sup> ...[^73]
 
 ###### Art. 44 Transitional provisions
 
@@ -577,11 +602,18 @@ The Ordinance of 14 June 2002[^53] on Telecommunications Installations is repeal
 
 Until 12 June 2017, radio equipment that does not comply with this Ordinance may still be placed on the market if:
 
-- a. it complies with the Ordinance of 14 June 2002[^55] on Telecommunications Installations; or
+- a. it complies with the Ordinance of 14 June 2002[^74] on Telecommunications Installations; or
 - b.
   it was exempted from a conformity assessment in accordance with Article 16 letter g<sup>bis</sup>–h<sup>bis</sup> of the Ordinance of 14 June 2002 on Telecommunications Installations and:
-  - 1. it complied with the Ordinance of 9 April 1997[^56] on Low Voltage Electrical Equipment and the Ordinance of 18 November 2009[^57] on Electromagnetic Compatibility, or
-  - 2. it complies with the Ordinance of 25 November 2015[^58] on Low Voltage Electrical Equipment and the Ordinance of 25 November 2015[^59] on Electromagnetic Compatibility.
+  - 1. it complied with the Ordinance of 9 April 1997[^75] on Low Voltage Electrical Equipment and the Ordinance of 18 November 2009[^76] on Electromagnetic Compatibility, or
+  - 2. it complies with the Ordinance of 25 November 2015[^77] on Low Voltage Electrical Equipment and the Ordinance of 25 November 2015[^78] on Electromagnetic Compatibility.
+
+###### Art. 44a[^79] Transitional provision to the Amendment of 23 November 2023
+
+Radio equipment that does not meet the requirements of Articles 7 paragraph 2<sup>bis</sup>, 19 paragraphs 2 letter d and 3 and 24*a* may be made available on the market until the following dates:
+
+- a. laptops: until 26 April 2026;
+- b. other radio equipment: until 28 December 2024.
 
 ###### Art. 45 Commencement
 
@@ -603,7 +635,7 @@ Annex 1
 
 - 1.2 In the case of any reduction in size or enlargement of the conformity marking, these proportions must be retained.
 - **2.** **Foreign conformity marking**
-- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^60] is permitted. The illustration below is for information purposes only.
+- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^80] is permitted. The illustration below is for information purposes only.
 
 [Bild]
 
@@ -706,7 +738,7 @@ Annex 4
   - f. the quality records, such as inspection reports and test data, calibration data, reports concerning the qualifications of the personnel, etc.;
   - g. the means of monitoring the achievement of the required design and product quality and the effective operation of the quality system.
 - 3.3 The conformity assessment body shall assess the quality system to determine whether it satisfies the requirements referred to in point 3.2.
-- It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant standard designated by SECO (Annex 2 AccDO[^61]).
+- It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant standard designated by SECO (Annex 2 AccDO[^81]).
 - In addition to experience in quality management systems, the auditing team shall have at least one member experienced as an assessor in the relevant radio equipment field and radio equipment technology concerned, and knowledge of the applicable requirements of this Ordinance. The audit shall include an assessment visit to the manufacturer's premises. The auditing team shall review the technical documentation referred to in point 3.1 letter b to verify the manufacturer's ability to identify the applicable requirements of this Ordinance and to carry out the necessary examinations with a view to ensuring compliance of the radio equipment with those requirements.
 - The manufacturer or its authorised representative shall be notified of the decision.
 - The notification shall contain the conclusions of the audit and the reasoned assessment decision.
@@ -765,7 +797,7 @@ Annex 5
   - [tab] (Place and date of signature):
   - [tab] (Name, function) (Signature):
 
-<sup>2</sup> The declaration of conformity for radio equipment that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex VI of Directive 2014/53/EU[^62].
+<sup>2</sup> The declaration of conformity for radio equipment that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex VI of Directive 2014/53/EU[^82].
 
 Annex 6
 
@@ -778,7 +810,7 @@ Annex 6
 - – Hereby, [Name of manufacturer] declares that the radio equipment type [designation of type of radio equipment] is in compliance with the Ordinance of 25 November 2015 on Telecommunications Installations.
 - – The full text of the declaration of conformity is available at the following internet address: [exact address]
 
-<sup>2</sup> The simplified declaration of conformity for radio equipment bearing the foreign conformity marking in accordance with Annex 1 point 2 must be issued in accordance with the template in Annex VII to Directive 2014/53/EU[^63].
+<sup>2</sup> The simplified declaration of conformity for radio equipment bearing the foreign conformity marking in accordance with Annex 1 point 2 must be issued in accordance with the template in Annex VII to Directive 2014/53/EU[^83].
 
 [^1]: SR 784.10
 [^2]: SR 946.51
@@ -790,56 +822,76 @@ Annex 6
 [^8]: These regulations may be inspected at or obtained for a fee from the Federal Office of Communication, Zukunftstrasse 44, PO Box, 2501 Biel or at the internet address www.bakom.ch.
 [^9]: The standards maybe inspected at or obtained for a fee from the Swiss Association for Standardization, Sulzerallee 70, 8400 Winterthur, www.snv.ch, or the Swiss Telecommunications Association, ASUT, Klösterlistutz 8, 3013 Bern.
 [^10]: This list may be inspected at or obtained for a fee from the Federal Office of Communication, Zukunftstrasse 44, PO Box, 2501 Biel or at the internet address www.bakom.ch.
-[^11]: SR 734.26
-[^12]: SR 734.5
-[^13]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^14]: In force since 12 June 2018 (see Art. 45 para. 2).
-[^15]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^16]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6213).
-[^17]: SR 946.512
-[^18]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6213).
-[^19]: SR 311.0
-[^20]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^21]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6213).
+[^11]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^12]: SR 734.26
+[^13]: SR 734.5
+[^14]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^15]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^16]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^17]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^18]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^19]: In force since 12 June 2018 (see Art. 45 para. 2).
+[^20]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^21]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
 [^22]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6213).
-[^23]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6213).
-[^24]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^25]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^26]: SR 784.102.1
-[^27]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^28]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^29]: Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and on establishing a European Union Aviation Safety Agency and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealed Regulations (EC) No 552/2004 und (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91, amended by OJ. L 212 of 22.8.2018, p. 1.
-[^30]: SR 0.784.403.1
-[^31]: SR 734.26
-[^32]: SR 734.5
-[^33]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^23]: SR 946.512
+[^24]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6213).
+[^25]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^26]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^27]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^28]: SR 311.0
+[^29]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^30]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6213).
+[^31]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6213).
+[^32]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6213).
+[^33]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
 [^34]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^35]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^36]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^37]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^38]: SR 784.102.1
-[^39]: SR 784.102.1
-[^40]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^35]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^36]: SR 784.102.1
+[^37]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^38]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^39]: Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and on establishing a European Union Aviation Safety Agency and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealed Regulations (EC) No 552/2004 und (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91, amended by OJ. L 212 of 228.2018, p. 1.
+[^40]: SR 0.784.403.1
 [^41]: SR 734.26
 [^42]: SR 734.5
-[^43]: SR 734.26
-[^44]: SR 734.5
-[^45]: SR 192.12
-[^46]: SR 734.26
-[^47]: SR 734.5
-[^48]: SR 734.5
-[^49]: SR 734.26
-[^50]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
-[^51]: SR 510.518.1
-[^52]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^53]: [AS 2002 2086; 2003 4771: 2005 677; 2007 995, 7085 No II; 2008 1903; 2009 5837, 6243 Annex 3 No II 7; 2012 6561; 2014 4169; 2016 119 Art. 30 para. 2 let. e]
-[^54]: The amendments may be consulted under AS 2016 179.
-[^55]: [AS 2002 2086; 2003 4771; 2005 677; 2007 995, 7085 No II; 2008 1903; 2009 5837, 6243 Annex 3 No II 7; 2012 6561; 2014 4169; 2016 119 Art. 30 para. 2 let. e]
-[^56]: [AS 1997 1016, 2000 734 Art. 19 No 2762 No I 3, 2007 4477 No IV 23, 2009 6243 Annex 3 No II 4, 2010 2583 Annex 4 No II 12749 No I 1, 2013 3509 Annex No 2. AS 2016 105 Art. 29]
-[^57]: [AS 2009 6243, 2014 4159. AS 2016 119 Art. 30 para. 1]
-[^58]: SR 734.26
-[^59]: SR 734.5
-[^60]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
-[^61]: SR 946.512
-[^62]: Directive 2014/53/EU of the European Parliaments and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC, amended by OJ L 153, of 22.5.2014, p. 62
-[^63]: See footnote to Annex 5 para. 2.
+[^43]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^44]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^45]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^46]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^47]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^48]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^49]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^50]: Inserted by No I of the O of 18 Nov. 2020 (As 2020 6213). Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^51]: SR 784.102.1
+[^52]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^53]: SR 784.102.1
+[^54]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^55]: SR 784.102.1
+[^56]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^57]: SR 734.26
+[^58]: SR 734.5
+[^59]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^60]: SR 784.102.1
+[^61]: SR 734.26
+[^62]: SR 734.5
+[^63]: SR 192.12
+[^64]: SR 734.26
+[^65]: SR 734.5
+[^66]: SR 734.5
+[^67]: SR 734.26
+[^68]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^69]: SR 510.518.1
+[^70]: Amended by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^71]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^72]: [AS 2002 2086; 2003 4771: 2005 677; 2007 995, 7085 No II; 2008 1903; 2009 5837, 6243 Annex 3 No II 7; 2012 6561; 2014 4169; 2016 119 Art. 30 para. 2 let. e]
+[^73]: The amendments may be consulted under AS 2016 179.
+[^74]: [AS 2002 2086; 2003 4771; 2005 677; 2007 995, 7085 No II; 2008 1903; 2009 5837, 6243 Annex 3 No II 7; 2012 6561; 2014 4169; 2016 119 Art. 30 para. 2 let. e]
+[^75]: [AS 1997 1016, 2000 734 Art. 19 No 2762 No I 3, 2007 4477 No IV 23, 2009 6243 Annex 3 No II 4, 2010 2583 Annex 4 No II 12749 No I 1, 2013 3509 Annex No 2. AS 2016 105 Art. 29]
+[^76]: [AS 2009 6243, 2014 4159. AS 2016 119 Art. 30 para. 1]
+[^77]: SR 734.26
+[^78]: SR 734.5
+[^79]: Inserted by No I of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 720).
+[^80]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
+[^81]: SR 946.512
+[^82]: Directive 2014/53/EU of the European Parliaments and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC, amended by OJ L 153, of 225.2014, p. 62
+[^83]: See footnote to Annex 5 para. 2.
