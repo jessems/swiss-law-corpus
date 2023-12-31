@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7581/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/8484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die obligatorische Schule
 
 (Schulgesetz, SchG)
 
-vom 09.09.2014 (Fassung in Kraft getreten am 01.01.2023)
+vom 09.09.2014 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -231,7 +231,7 @@ beschliesst:
 
 <sup>1</sup> Im wöchentlichen Stundenplan ist eine bestimmte Zeit für den konfessionellen Religionsunterricht der anerkannten Kirchen und Religionsgemeinschaften vorgesehen. Die anerkannten Kirchen und Religionsgemeinschaften haben das Recht, für diesen Unterricht die Schulräumlichkeiten unentgeltlich zu benutzen.
 
-<sup>2</sup> Der Staat kann sich an der Vergütung der Lehrpersonen für den konfessionellen Religionsunterricht beteiligen, wobei die Einzelheiten in einer Vereinbarung geregelt werden. In dieser Vereinbarung wird auch das Dienstverhältnis der betreffenden Lehrpersonen festgelegt, die bei ihrer Anstellung einen sie betreffenden Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument vorlegen müssen. Während einer Übergangsperiode bis 31. Dezember 2041 müssen die erfolgreichen Bewerberinnen und Bewerber zusätzlich einen ordentlichen Strafregisterauszug vorlegen.
+<sup>2</sup> Der Staat kann sich an der Vergütung der Lehrpersonen für den konfessionellen Religionsunterricht beteiligen, wobei die Einzelheiten in einer Vereinbarung geregelt werden. In dieser Vereinbarung wird auch das Dienstverhältnis der betreffenden Lehrpersonen festgelegt, die bei ihrer Anstellung einen sie betreffenden Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs[^2] oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument vorlegen müssen. Während einer Übergangsperiode bis 31. Dezember 2041 müssen die erfolgreichen Bewerberinnen und Bewerber zusätzlich einen ordentlichen Strafregisterauszug vorlegen.
 
 <sup>3</sup> Die Eltern können ohne Angabe von Gründen schriftlich erklären, dass ihr Kind den konfessionellen Religionsunterricht nicht besuchen wird. Schülerinnen und Schüler, die das 16. Altersjahr vollendet haben, können diese Erklärung auch selber abgeben.
 
@@ -383,9 +383,9 @@ beschliesst:
 
 ###### Art. 41 Gesundheit der Schülerinnen und Schüler
 
-<sup>1</sup> Die Eltern sorgen in Zusammenarbeit mit der Schule und den Partnern der Gesundheit in der Schule für die Gesundheit der Schülerinnen und Schüler. Wichtige Themen zur Prävention von Risikoverhalten und zur Gesundheitsförderung werden auf der Grundlage eines allgemeinen Konzepts behandelt, das die Direktion zusammen mit der Direktion, die für die Gesundheitsförderung und Prävention zuständig ist[^2], entwickelt.
+<sup>1</sup> Die Eltern sorgen in Zusammenarbeit mit der Schule und den Partnern der Gesundheit in der Schule für die Gesundheit der Schülerinnen und Schüler. Wichtige Themen zur Prävention von Risikoverhalten und zur Gesundheitsförderung werden auf der Grundlage eines allgemeinen Konzepts behandelt, das die Direktion zusammen mit der Direktion, die für die Gesundheitsförderung und Prävention zuständig ist[^3], entwickelt.
 
-<sup>2</sup> Die Schülerinnen und Schüler werden regelmässig ärztlich und zahnärztlich untersucht. Die Gemeinden sind entsprechend den Weisungen und unter der Aufsicht der für die Gesundheitsförderung und Prävention zuständigen Direktion für die Organisation und Durchführung dieser Kontrollen verantwortlich.
+<sup>2</sup> Die Schülerinnen und Schüler werden regelmässig ärztlich und zahnärztlich untersucht. Die Gemeinden sind entsprechend den Weisungen und unter der Aufsicht der für die Gesundheitsförderung und Prävention zuständigen Direktion[^4] für die Organisation und Durchführung dieser Kontrollen verantwortlich.
 
 <sup>3</sup> Die Gemeinden stellen ebenfalls sicher, dass die Schulräume und Schulanlagen instandgehalten werden, für die Schülerinnen und Schüler angemessen sind und den geltenden Sicherheits- und, Hygienevorschriften sowie ergonomischen Anforderungen entsprechen.
 
@@ -403,7 +403,9 @@ beschliesst:
 
 <sup>3</sup> Die AHV-Nummer (AHVN13) soll allein zur Personenidentifikation, insbesondere in Verbindung mit der Plattform Fri-Pers, und zur Übermittlung der Daten ans Bundesamt für Statistik verwendet werden.
 
-<sup>4</sup> Die Personendaten können über ein Abrufverfahren nach Artikel 10 Abs. 2 des Gesetzes vom 25. November 1994 über den Datenschutz zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
+<sup>3a</sup> Die AHVN13 kann zu Identifikationszwecken auch an die Föderation der Identitätsdienste im Bildungsraum Schweiz, die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) beauftragt wurde, übermittelt werden. Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
+
+<sup>4</sup> Die Personendaten können über ein Abrufverfahren nach Artikel 14 Abs. 4 des Gesetzes vom 12. Oktober 2023 über den Datenschutz[^5] zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
 
 # 5 Lehrerinnen und Lehrer
 
@@ -441,7 +443,7 @@ beschliesst:
 
 <sup>3</sup> Der Entzug der Unterrichtsberechtigung wird der EDK zur Aufnahme in die interkantonale Liste von Lehrpersonen, denen die Unterrichtsberechtigung entzogen wurde, gemeldet.
 
-<sup>4</sup> Das Eintragen und Löschen, die Rechtsmittel und der Zugang zur Liste werden in der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen geregelt.
+<sup>4</sup> Das Eintragen und Löschen, die Rechtsmittel und der Zugang zur Liste werden in der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^6] geregelt.
 
 ###### Art. 48 Anhörung
 
@@ -524,7 +526,7 @@ beschliesst:
 - g) Sie besorgen die Schülertransporte.
 - h) Sie bieten nach Massgabe der Spezialgesetzgebung eine ausserschulische Betreuung der Schülerinnen und Schüler an, wobei sie die Schülertransporte besonders berücksichtigen.
 
-<sup>2<sup>bis</sup></sup> In Anlehnung an Artikel 26 Abs. 3<sup>bis</sup>–3<sup>quater</sup> des Gesetzes vom 17. Oktober 2001 über das Staatspersonal können die Gemeinden als Anstellungsbehörde für jede Funktion oder Tätigkeit, die regelmässigen Kontakt mit Minderjährigen umfasst, einen Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument verlangen.
+<sup>2<sup>bis</sup></sup> In Anlehnung an Artikel 26 Abs. 3<sup>bis</sup>–3<sup>quater</sup> des Gesetzes vom 17. Oktober 2001 über das Staatspersonal[^7] können die Gemeinden als Anstellungsbehörde für jede Funktion oder Tätigkeit, die regelmässigen Kontakt mit Minderjährigen umfasst, einen Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs[^8] oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument verlangen.
 
 <sup>3</sup> Die Gemeinden arbeiten bei der Erfüllung ihrer Aufgaben eng mit den Schuldirektorinnen und Schuldirektoren zusammen.
 
@@ -570,7 +572,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden bieten gemäss den Weisungen und unter der Aufsicht der Direktion einen Dienst an, der den Schülerinnen und Schülern mit psychologischen Abklärungen, Beratungen und Stützmassnahmen sowie logopädischen und psychomotorischen Abklärungen und Behandlungen Unterstützung und Hilfe bietet.
 
-<sup>2</sup> Die Gemeinden können die Erfüllung dieser Aufgaben regionalen Zentren übertragen. Die Therapeutinnen und Therapeuten des Dienstes müssen bei ihrer Anstellung einen sie betreffenden Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument vorlegen. Während einer Übergangsperiode bis 31. Dezember 2041 müssen die erfolgreichen Bewerberinnen und Bewerber zusätzlich einen ordentlichen Strafregisterauszug vorlegen.
+<sup>2</sup> Die Gemeinden können die Erfüllung dieser Aufgaben regionalen Zentren übertragen. Die Therapeutinnen und Therapeuten des Dienstes müssen bei ihrer Anstellung einen sie betreffenden Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs[^9] oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument vorlegen. Während einer Übergangsperiode bis 31. Dezember 2041 müssen die erfolgreichen Bewerberinnen und Bewerber zusätzlich einen ordentlichen Strafregisterauszug vorlegen.
 
 <sup>3</sup> Der Dienst pflegt die Zusammenarbeit mit den Eltern, den Lehrkräften, dem schulärztlichen Dienst und allen übrigen Personen, die in ihrer Arbeit mit Schülerinnen und Schülern zu tun haben.
 
@@ -814,7 +816,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden und die Gemeindeverbände sind bei Entscheiden über die Organisation und den Betrieb der Schulkreise beschwerdeberechtigt.
 
-<sup>3</sup> Die vom Oberamtmann ausgesprochenen Bussen sind gemäss der Strafprozessordnung anfechtbar.
+<sup>3</sup> Die vom Oberamtmann ausgesprochenen Bussen sind gemäss dem Justizgesetz[^10] anfechtbar.
 
 ###### Art. 93 Personalentscheide
 
@@ -898,7 +900,7 @@ beschliesst:
 
 <sup>2</sup> Die Höhe des Subventionsbetrags wird vom Staatsrat auf Grundlage der von den Gemeinden übernommenen Beträge festgelegt. Die Direktion gewährt den Subventionsbetrag entsprechend den per Stichtag 15. Mai für jeden Schulkreis festgelegten Schülerbeständen.
 
-<sup>3</sup> Die Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66 Abs. 2 und 71 Abs. 2 treten am 1. Januar 2020 im Hinblick auf das Schuljahr 2020/21 in Kraft.[^3]
+<sup>3</sup> Die Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66 Abs. 2 und 71 Abs. 2 treten am 1. Januar 2020 im Hinblick auf das Schuljahr 2020/21 in Kraft.[^11]
 
 ###### Art. 105 Aufhebung bisherigen Rechts
 
@@ -910,7 +912,7 @@ beschliesst:
 
 ###### Art. 106 Inkrafttreten und Referendum
 
-<sup>1</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^4]
+<sup>1</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^12]
 
 <sup>2</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht zudem dem fakultativen Finanzreferendum.
 
@@ -970,6 +972,8 @@ beschliesst:
 | 05.11.2021 | Abschnitt 1a | eingefügt | 01.01.2023 | 2021_147 |
 | 05.11.2021 | Art. 17 Abs. 2a | eingefügt | 01.01.2023 | 2021_147 |
 | 05.11.2021 | Art. 17a | eingefügt | 01.01.2023 | 2021_147 |
+| 12.10.2023 | Art. 43 Abs. 3a | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 43 Abs. 4 | geändert | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -995,6 +999,8 @@ beschliesst:
 | Art. 39 Abs. 3 | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 41 Abs. 4 | eingefügt | 27.03.2019 | 01.08.2019 | 2019_020 |
 | Art. 42 Abs. 1 | geändert | 19.05.2021 | 01.08.2021 | 2021_051 |
+| Art. 43 Abs. 3a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 43 Abs. 4 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 48 Abs. 1 | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 50 Abs. 2 | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 50 Abs. 3 | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
@@ -1023,6 +1029,14 @@ beschliesst:
 | Anhang 1 | aufgehoben | 15.09.2020 | 01.01.2021 | 2020_118 |
 
 [^1]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
-[^2]: Heute: Direktion für Gesundheit und Soziales.
-[^3]: Der vorliegende Absatz bezieht sich auf den Inhalt der Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66 Abs. 2 und 71 Abs. 2 gemäß der Änderung vom 27.03.2019.
-[^4]: Datum des Inkrafttretens: 1. August 2015, mit Ausnahme des Artikels 18 Abs. 1, der am 1. August 2016 in Kraft tritt (StRB 13.01.2015.
+[^2]: RS 311.0
+[^3]: Heute: Direktion für Gesundheit und Soziales.
+[^4]: Heute: Direktion für Gesundheit und Soziales.
+[^5]: SGF 17.1
+[^6]: SGF 410.4
+[^7]: SGF 122.70.1
+[^8]: SR 311.0
+[^9]: SR 311.0
+[^10]: SGF 130.1
+[^11]: Der vorliegende Absatz bezieht sich auf den Inhalt der Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66 Abs. 2 und 71 Abs. 2 gemäß der Änderung vom 27.03.2019.
+[^12]: Datum des Inkrafttretens: 1. August 2015, mit Ausnahme des Artikels 18 Abs. 1, der am 1. August 2016 in Kraft tritt (StRB 13.01.2015.
