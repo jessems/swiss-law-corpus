@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "178.11.1"
 title: "RÈGLEMENT d'application de la loi du 29 juin 2004 sur le notariat"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/232493/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19355"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2019 jusqu'au 31.12.2023 (Actuelle)
-Document généré le : 03.10.2023
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 14.06.2024
 
 RÈGLEMENT
 d'application de la loi du 29 juin 2004 sur le notariat
@@ -49,7 +49,7 @@ d'une publication dans la Feuille des avis officiels.
 
 Art. 3
 
-Etude secondaire (art. 12 LNo)
+Etude secondaire (art. 12 LNo) 6
 
 1 Le département autorise sur requête du notaire l'ouverture d'une étude secondaire.
 2 L'exercice du notariat au lieu où l'un des associés a son étude principale n'est pas considéré comme
@@ -60,14 +60,21 @@ une étude secondaire.
 
 notaires en un ou plusieurs lieux, ce nombre est limité à trois.
 
+6
+
+Modifié par le règlement du 27.09.2023 entré en vigueur le 01.01.2024
+
+1
+
 4 Les locaux de l'étude secondaire sont exclusivement affectés à l'activité notariale. Ils ne doivent pas
 
 donner l'apparence d'une association prohibée par la loi [A] .
 
-1
-
 5 Le notaire peut disposer d'une infrastructure technique permanente.
-6 L'étude secondaire ne peut comporter qu'un seul poste de travail.
+6 L'étude secondaire peut comporter plusieurs postes de travail représentant au maximum deux
+
+équivalents temps plein.
+
 7 Le notaire doit exercer son activité de manière régulière à son étude secondaire.
 8 L'émolument perçu par le département pour l'ouverture d'une étude secondaire est fixé à 250 francs.
 9 Le préfet du lieu de l'étude secondaire contrôle le respect des conditions fixées pour l'ouverture d'une
@@ -79,7 +86,7 @@ Titre II
 Art. 4
 
 Du stage
-Procédure d'entrée (art. 21 LNo)
+Procédure d'entrée (art. 21 LNo) 6
 
 1 Le candidat à l'entrée en stage doit produire en personne auprès du département les documents
 
@@ -94,7 +101,8 @@ un extrait du casier judiciaire;
 
 -
 
-une attestation de la justice de paix selon laquelle il ne fait pas l'objet d'une mesure tutélaire;
+une attestation de l'autorité de protection de l'adulte selon laquelle il ne fait pas l'objet d'une mesure
+de protection de l'adulte;
 
 -
 
@@ -129,20 +137,17 @@ délivre un certificat d'entrée en stage.
 
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
+6
+
+Modifié par le règlement du 27.09.2023 entré en vigueur le 01.01.2024
+
+2
+
 Art. 5
 
 Activités juridiques agréées (art. 21 LNo) 1, 2
 
 1 Les activités juridiques qui figurent sur la liste tenue par le département permettent l'entrée en stage.
-
-1
-2
-
-Modifié par le règlement du 24.05.2006 entré en vigueur le 01.06.2006
-Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
-
-2
-
 2 Le département peut agréer une activité ne figurant pas sur la liste sur requête d'un candidat au
 
 moment du dépôt de la demande d'entrée en stage ou préalablement à celle-ci. Le département
@@ -210,6 +215,14 @@ l'ensemble de ces matières.
 Lausanne lorsque le candidat n'a pas subi des examens dans l'ensemble des disciplines incluses dans
 la maîtrise en droit avec mention droit privé et fiscal du patrimoine.
 
+1
+2
+
+Modifié par le règlement du 24.05.2006 entré en vigueur le 01.06.2006
+Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
+
+3
+
 Art. 7
 
 Programme complémentaire (art. 21, al. 3 LNo)
@@ -217,12 +230,6 @@ Programme complémentaire (art. 21, al. 3 LNo)
 1 Lorsque l'une des disciplines indiquées à l'article précédent fait défaut, l'entrée en stage est
 
 subordonnée à la réussite d'un examen complémentaire portant sur cette discipline.
-
-2
-
-Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
-
-3
 
 2 A la demande d'un candidat à l'entrée en stage, le département peut établir un programme de
 
@@ -233,9 +240,17 @@ Art. 8
 1 Le stage s'effectue à plein temps.
 
 Titre III
-Art. 9
+Art. 8a
 
 Des examens
+Commission d'examens (art. 19 LNo) 6
+
+1 Les notaires désignés par le Conseil d'Etat pour faire partie de la commission d'examens doivent être
+
+titulaires d'une patente depuis au moins cinq ans.
+
+Art. 9
+
 Programme des examens (art. 20 LNo)
 
 1 L'examen professionnel consécutif au stage porte sur les branches suivantes :
@@ -271,22 +286,38 @@ devoirs généraux du notaire.
 
 Art. 10
 
-Inscription 2, 5
+Inscription 2, 5, 6
 
 1 Le président de la commission fait connaître par un avis dans la Feuille des avis officiels, au moins
 
 trois mois à l'avance, le jour où les examens commenceront. Il fixe le délai d'inscription.
 
-2 Chaque candidat doit produire auprès du département les documents suivants dans le délai :
+6
+2
+5
 
+Modifié par le règlement du 27.09.2023 entré en vigueur le 01.01.2024
+Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.05.2019
+
+4
+
+1bis Le candidat dispose d'un délai de cinq ans dès la fin de son stage pour se présenter aux examens.
+
+Les éventuelles deuxièmes et troisièmes tentatives doivent être entreprises dans ce délai. Lorsque des
+circonstances particulières le justifient, et sur demande motivée, le département peut octroyer une
+prolongation de ce délai.
+2 Chaque candidat doit produire auprès du département les documents suivants avant l'échéance du
+
+délai d'inscription :
 -
 
 un certificat d'entrée en stage ;
 
 -
 
-une attestation sur la durée du stage satisfaisant aux exigences légales au jour de sa délivrance, par
-son ou ses patrons de stage ;
+une attestation de son ou ses maîtres de stage portant sur la durée du stage, dont la durée légale
+doit être atteinte au plus tard à la fin du mois durant lequel le délai d'inscription échoit;
 
 -
 
@@ -297,17 +328,9 @@ des notaires vaudois (art. 22, al.3 LNo [A] ).
 
 d'examen dans le délai imparti vaut retrait de l'inscription.
 
-2
-5
+4 Le département statue sur la validité des candidatures et transmet à la commission d'examens celles
 
-Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.05.2019
-
-4
-
-4 Le département transmet à la commission d'examens les candidatures remplissant les conditions
-
-fixées par la loi et le règlement.
+qui remplissent les conditions fixées par la loi et le règlement
 
 5 Sauf cas de force majeure, la taxe d'examen n'est pas remboursée en cas de retrait d'une candidature
 
@@ -316,11 +339,15 @@ acceptée, ni si le candidat ne se présente pas aux examens.
 
 Art. 11
 
-Procédure des examens
+Procédure des examens 6
 
 1 La commission d'examens arrête, préalablement à chaque session d'examens, la liste des candidats,
 
 la moyenne nécessaire pour la réussite des examens, ainsi que le matériel à disposition des candidats.
+1bis Le département attribue aux candidats une identification anonyme préalablement aux épreuves
+
+écrites, qui est seule utilisée jusqu'à la fin de ces dernières.
+
 2 Les épreuves écrites ont lieu à huis clos sous la surveillance d'un ou plusieurs membres de la
 
 commission. La commission arrête le temps accordé pour chaque épreuve.
@@ -342,6 +369,12 @@ l'issue des épreuves orales.
 
 atteinte.
 
+6
+
+Modifié par le règlement du 27.09.2023 entré en vigueur le 01.01.2024
+
+5
+
 Art. 13
 
 Notification
@@ -361,8 +394,6 @@ Rémunération des membres de la commission
 1 Les membres de la commission des examens sont rémunérés selon l'arrêté sur les commissions [B] .
 
 [B] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-
-5
 
 Titre IV
 Art. 15
@@ -409,6 +440,12 @@ l'émolument. Il transmet la demande au Conseil d'Etat avec son préavis.
 
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
+5
+
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.05.2019
+
+6
+
 Art. 17
 
 Sceau et signature électroniques (art. 26, al. 3 LNo)
@@ -429,12 +466,6 @@ seul, en sus de sa signature électronique.
 [C] Loi fédérale du 19.12.2003 sur les services de certification dans le domaine de la signature
 
 électronique (RS 943.03)
-
-5
-
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.05.2019
-
-6
 
 Art. 18
 
@@ -477,6 +508,8 @@ cause de mort.
 
 décision dans la Feuille des avis officiels.
 
+7
+
 Art. 20a
 
 Procédure 4
@@ -498,12 +531,6 @@ succédé qu'il lui remette des documents et informations relatifs à son activi
 alinéas 1 à 3 ci-dessus, le notaire successeur peut demander au département qu'il fasse intervenir le
 préfet. La procédure prévue à l'article 33, alinéas 1 et 2 de la loi[A] est alors applicable.
 5 En cas de décès du succédé, les alinéas 1 à 4 sont applicables à ses héritiers.
-
-4
-
-Modifié par le règlement du 27.04.2016 entré en vigueur le 01.05.2016
-
-7
 
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
@@ -547,6 +574,12 @@ prolongé par le département.
 
 mensuelles ou trimestrielles.
 
+4
+
+Modifié par le règlement du 27.04.2016 entré en vigueur le 01.05.2016
+
+8
+
 Art. 24
 
 Plan comptable
@@ -563,18 +596,16 @@ Titre VI
 Art. 26
 
 Des devoirs des notaires
-Formation continue (art. 46 LNo)
+Formation continue (art. 46 LNo) 6
 
-1 L'Association des notaires vaudois soumet au département les offres faites aux membres en matière
+1 L'Association des notaires vaudois informe le département des programmes de formation continue
 
-de formation professionnelle.
+qu'elle offre aux membres.
 
 2 Le département peut astreindre chaque notaire à suivre un minimum de formation continue dans le
 
 cadre mis en place par la profession. Les notaires ainsi astreints doivent justifier d'un tel suivi, le cas
 échéant aux conditions fixées par avance, sous peine de sanctions disciplinaires.
-8
-
 3 Après consultation de l'Association des notaires vaudois, le département peut autoriser qu'il soit fait
 
 état de spécialisations ayant fait l'objet d'une formation continue de longue durée. Le notaire doit avoir
@@ -611,16 +642,23 @@ Etablissement des minutes (art. 57 LNo)
 Elles peuvent être complétées et corrigées à la main par des renvois ou des apostilles.
 2 L'inaltérabilité du texte doit être garantie.
 
+6
+
+Modifié par le règlement du 27.09.2023 entré en vigueur le 01.01.2024
+
+9
+
 Art. 29a
 
-Pièces officielles pour la légalisation (art. 64 LNo) 1, 5
+Pièces officielles pour la légalisation (art. 64 LNo) 1, 5, 6
 
 1 Les autres pièces officielles permettant la légalisation par comparaison de signatures au sens de
 
 l'article 64 LNo [A] sont :
 a.
 
-le passeport ou la carte d'identité suisses ou étrangers;
+le passeport ou la carte d'identité suisses ou étrangers, ou le titre de séjour délivré par une autorité
+suisse;
 
 b.
 
@@ -643,13 +681,6 @@ Autorisations et documents non annexés à l'acte (art. 72 LNo)
 1 Il n'est pas nécessaire d'annexer à l'acte les autorisations et documents administratifs qui sont
 
 produits à l'appui de l'exécution de l'acte dans un registre public.
-1
-5
-
-Modifié par le règlement du 24.05.2006 entré en vigueur le 01.06.2006
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.05.2019
-
-9
 
 Art. 31
 
@@ -679,6 +710,16 @@ outre l'objet d'un autre procédé d'archivage aux conditions qu'il fixe. Cet ar
 manière à empêcher toute modification postérieure des documents archivés. Il peut être réalisé sous
 forme centralisée.
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
+
+1
+5
+6
+
+Modifié par le règlement du 24.05.2006 entré en vigueur le 01.06.2006
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.05.2019
+Modifié par le règlement du 27.09.2023 entré en vigueur le 01.01.2024
+
+10
 
 Art. 33
 
@@ -716,8 +757,6 @@ Inspection du Préfet
 notaire doit y assister personnellement. En cas de maladie ou d'empêchement majeur, le notaire peut
 demander le renvoi de l'inspection.
 
-10
-
 2 S'agissant des études secondaires, le préfet du district où est située l'étude secondaire peut procéder
 
 à des inspections portant uniquement sur les conditions posées pour l'exploitation d'une telle étude.
@@ -744,6 +783,8 @@ Modération
 d'au moins deux de ses membres. Elle peut mettre à la charge du notaire ou de son client un
 émolument de 50 à 500 francs ainsi que tout ou partie des frais entraînés par la modération.
 
+11
+
 Art. 38
 
 Rémunération des membres de la Chambre des notaires 1
@@ -762,11 +803,11 @@ Titre IX
 Art. 39
 
 De la responsabilité et des garanties
-Montant de la couverture d'assurance RC (art. 109 LNo)
+Montant de la couverture d'assurance RC (art. 109 LNo) 6
 
 1 Pour couvrir la responsabilité civile résultant de ses activités ministérielle et professionnelle, le
 
-notaire a l'obligation de contracter une assurance responsabilité civile de 1'500'000 francs au moins.
+notaire a l'obligation de contracter une assurance responsabilité civile de 5'000'000 francs au moins.
 
 Art. 40
 
@@ -778,17 +819,9 @@ générales d'assurance pour les dommages matériels (destruction, endommagement
 
 Art. 41
 
-Couverture d'assurance
+... 6
 
-1 L'assurance de la responsabilité civile peut consister en une assurance de cautionnement pour la
-
-couverture des sinistres causés par un dol du notaire. Le montant minimal de la couverture en cas de
-dol est de 100'000 francs.
-1
-
-Modifié par le règlement du 24.05.2006 entré en vigueur le 01.06.2006
-
-11
+1 ...
 
 Art. 42
 
@@ -800,16 +833,24 @@ retard au département.
 
 Art. 43
 
-Garantie en faveur de l'Etat (art. 109 LNo)
+Garantie en faveur de l'Etat (art. 109 LNo) 6
 
 1 Pour couvrir le dommage causé dans l'exercice de ses activités ministérielle et professionnelle, le
 
-notaire remet au département une garantie de 300'000 francs.
+notaire remet au département une garantie de 20'000 francs
 
 2 Le département apprécie la valeur de la garantie offerte par le notaire. Sa décision est sans recours.
 3 Lorsque la garantie est fournie sous forme de gage immobilier, la valeur du gage est soumise à
 
 l'appréciation d'un expert désigné par le département.
+
+1
+6
+
+Modifié par le règlement du 24.05.2006 entré en vigueur le 01.06.2006
+Modifié par le règlement du 27.09.2023 entré en vigueur le 01.01.2024
+
+12
 
 Art. 44
 
@@ -852,8 +893,6 @@ le délai légal, l'état de collocation est rectifié autant que possible, moye
 des frais frustraires. Les interventions sont irrecevables après l'échéance du délai légal.
 2 Avis public est donné du dépôt de l'état de collocation rectifié.
 
-12
-
 Art. 46
 
 Action en contestation de l'état de collocation
@@ -877,6 +916,8 @@ valeur litigieuse du lieu où le notaire avait son étude.
 2 Le procès est instruit selon la forme accélérée.
 
 3 La valeur litigieuse est déterminée selon le dividende probable afférent à la créance litigieuse.
+
+13
 
 Art. 48
 
@@ -908,13 +949,11 @@ Frais
 
 produit de la réalisation de la garantie avant toute distribution aux créanciers.
 
-13
-
 Titre X
 Art. 51
 
 Dispositions transitoires et finales
-Dispositions transitoires 2, 3
+Dispositions transitoires 2, 3, 6
 
 1 Les notaires qui sont au bénéfice d'une autorisation d'avoir un bureau de consultation au sens de
 
@@ -943,8 +982,21 @@ juillet 2013.
 
 utiliser le papier prévu par l'article 12 du règlement du 28 décembre 1979 d'application de la loi du 10
 décembre 1956 sur le notariat .
-[A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
+2
+3
+6
 
+Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
+Modifié par le règlement du 25.11.2009 entré en vigueur le 01.12.2009
+Modifié par le règlement du 27.09.2023 entré en vigueur le 01.01.2024
+
+14
+
+7 L'article 10 alinéa 1bis ne s'applique pas aux candidats ayant déjà débuté leur stage à la date de son
+
+entrée en vigueur.
+
+[A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 [E] Cet article dispose "Le notaire qui désire donner des consultations dans une localité autre que
 
 celle de son étude, sans y avoir de bureau ni d'employé permanents, en demande l'autorisation au
@@ -969,15 +1021,11 @@ règlement qui entre en vigueur le 1er janvier 2005.
 Annexes 4
 1. Plan comptable
 
-2
-3
 4
 
-Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
-Modifié par le règlement du 25.11.2009 entré en vigueur le 01.12.2009
 Modifié par le règlement du 27.04.2016 entré en vigueur le 01.05.2016
 
-14
+15
 
 Plan comptable
 
