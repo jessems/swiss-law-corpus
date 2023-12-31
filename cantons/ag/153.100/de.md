@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/215381/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der
 kantonalen Verwaltung (Organisationsgesetz)
-Vom 26. März 1985 (Stand 1. Januar 2016)
+Vom 26. März 1985 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -98,30 +98,23 @@ Er passt die Verwaltungsorganisation, namentlich die Gliederung der Departemente
 153.100
 § 5b * Organisation der beruflichen Vorsorge
 1
-Der Grosse Rat kann für die Pensionskassen des kantonalen Personals und der
-Lehrkräfte der Volksschulen selbstständige öffentliche Anstalten mit eigener
-Rechtspersönlichkeit schaffen.
+Der Grosse Rat kann für die Pensionskasse des kantonalen Personals und der Lehrkräfte der Volksschulen eine selbstständige öffentliche Anstalt mit eigener Rechtspersönlichkeit schaffen. *
 2
-Die Pensionskassen versichern im Sinne der beruflichen Vorsorge das Alter sowie
-die Risiken Invalidität und Tod der Mitarbeiterinnen und Mitarbeiter des Kantons
-und der Lehrkräfte an den Volksschulen. Die beiden Personalkategorien sind gleichwertig zu behandeln.
+Die Pensionskasse versichert im Sinne der beruflichen Vorsorge das Alter sowie
+die Risiken Invalidität und Tod der Mitarbeitenden des Kantons und der Lehrkräfte
+an den Volksschulen. Die beiden Personalkategorien sind gleichwertig zu behandeln. *
 3
-Der Grosse Rat regelt Organisation, Verwaltung und Kontrolle der Anstalten sowie
-die Leistungen, die Finanzierung, das Verhältnis zu den Versicherten und Anspruchsberechtigten sowie die Frage der Aufnahme weiterer Arbeitgeber. Er kann
-diese Regelung teilweise den Organen der Anstalten überlassen. Die Regelungen der
-Anstalten bedürfen zu ihrer Gültigkeit der Genehmigung durch den Grossen Rat.
+Der Grosse Rat regelt durch Dekret die Grundzüge der Organisation der Pensionskasse, die Massnahmen zur Behebung einer Unterdeckung sowie die Eckwerte des
+Kernplans für das kantonale Personal und die Lehrkräfte der Volksschulen. *
+4
+Der Grosse Rat kann zur Abfederung von Senkungen des Umwandlungssatzes Einmaleinlagen in die Pensionskasse des kantonalen Personals und der Lehrkräfte der
+Volksschulen und Kindergärten beschliessen. Der Anteil der Gemeinden bestimmt
+sich nach Dekret über die Beteiligung der Gemeinden am Personalaufwand der
+Volksschulen und Kindergärten (Gemeindebeteiligungsdekret, GbD) vom 22. Februar 2005 1). *
 § 5c *
 
-Umwandlung der Aargauischen Pensionskasse in eine selbstständige öffentliche Anstalt
-1
-Die Aargauische Pensionskasse (APK) wird mit ihren Aktiven und Passiven auf
-den Zeitpunkt des Inkrafttretens von Regelungen gemäss § 5b dieses Gesetzes in die
-dafür vorgesehene selbstständige öffentliche Anstalt des Kantons umgewandelt.
-2
-Bei einer Eingliederung der Personalvorsorgekasse für Lehrpersonen in die APK
-oder in die dafür vorgesehene selbstständige öffentliche Anstalt ist die Bestimmung
-von Absatz 1 sinngemäss auf die Aargauische Lehrerwitwen- und -waisenkasse
-(ALWWK) anwendbar.
+…
+
 § 5d * Organisation der kantonalen Unfallversicherung
 1
 Der Grosse Rat kann für die Unfallversicherung des kantonalen Personals, der vom
@@ -139,17 +132,22 @@ Verhältnis zum Grossen Rat und zu den Gerichten
 1
 Der Regierungsrat spricht die administrative Zusammenarbeit mit dem Büro des
 Grossen Rates und der Justizleitung ab. *
-
-3
-
-153.100
 § 8
 Selbstständige Staatsanstalten
 1
 Der Regierungsrat übt die Staatsaufsicht über die selbstständigen Staatsanstalten
 aus. Er sorgt für die notwendige Zusammenarbeit zwischen Verwaltung und selbstständigen Staatsanstalten.
+1)
+
+SAR 411.250
+
+3
+
+153.100
 2
+
 Die Oberaufsicht des Grossen Rates bleibt vorbehalten.
+
 § 9*
 Auslagerung von Vollzugsaufgaben
 1
@@ -179,19 +177,23 @@ Abschluss. Vorbehalten bleiben spezielle Bestimmungen in kantonalen Gesetzen
 oder in den Verträgen selbst. *
 § 11 *
 
-1)
-
-4
-
 …
 
-Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019 (SAR 150.960) sowie Dekret über das öffentliche Beschaffungswesen (DöB)
-vom 23. März 2021 (SAR 150.920)
-
-153.100
 § 12 * Information
 1
 Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 2) zu informieren.
+
+1)
+
+2)
+
+4
+
+Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019 (SAR 150.960) sowie Dekret über das öffentliche Beschaffungswesen (DöB)
+vom 23. März 2021 (SAR 150.920)
+SAR 150.700
+
+153.100
 § 13
 Vollzug und Rechtspflege
 1
@@ -230,14 +232,6 @@ auch dieser verhindert, so wird er durch das amtsälteste Mitglied vertreten.
 Protokoll
 1
 Über die Sitzungen des Regierungsrates wird ein Protokoll geführt.
-
-2)
-
-SAR 150.700
-
-5
-
-153.100
 § 18
 Abstimmungen
 1
@@ -249,8 +243,12 @@ Der Regierungsrat entscheidet mit Stimmenmehrheit.
 4
 Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.
 5
+
+153.100
 Für das Zurückkommen auf einen Beschluss ist die Zustimmung von mindestens
 drei Mitgliedern erforderlich.
+5
+
 § 19
 Ausstand
 1
@@ -281,14 +279,6 @@ die Bestimmungen über die Departemente sinngemäss. *
 Der Staatsschreiber bereitet die Sitzungen des Regierungsrates vor.
 3
 Die Staatskanzlei unterstützt den Parlamentsdienst bei der Erfüllung seiner Aufgaben. *
-
-1)
-
-6
-
-SAR 271.200
-
-153.100
 § 23
 Rechtsdienst
 1
@@ -298,6 +288,13 @@ administrativ der Staatskanzlei unterstellt.
 Der Rechtskonsulent ist der Berater des Regierungsrates in Rechtsfragen. Er bereitet für den Regierungsrat die Beschwerdenerledigung vor und prüft die Regierungsgeschäfte in rechtlicher Hinsicht.
 3
 Der Rechtsdienst instruiert Beschwerden gegen Entscheide der Departemente. *
+1)
+
+6
+
+SAR 271.200
+
+153.100
 § 24
 Weitere Stabsstellen
 1
@@ -330,10 +327,6 @@ Vermeidung von Interessenkollisionen anzustreben.
 Vorbereitung
 1
 Soweit der Regierungsrat als Gesamtbehörde entscheidet, haben ihm die Departemente über die in ihren Aufgabenkreis fallenden Angelegenheiten Bericht zu erstatten und Antrag zu stellen.
-
-7
-
-153.100
 § 29
 Departementsleitung
 1
@@ -343,8 +336,12 @@ seinem Departement.
 § 30 * Generalsekretariate
 1
 Die allgemeinen Geschäfte eines Departements werden durch dessen Generalsekretariat geführt.
-2
+7
+
+153.100
 Das Generalsekretariat steht unter der Leitung des Generalsekretärs oder der Generalsekretärin, der oder die als Stabschef oder Stabschefin bei der Führung mitwirkt.
+2
+
 § 31 * Vertretung und Kompetenzaufteilung
 1
 Der Vorsteher oder die Vorsteherin des Departements und der Generalsekretär oder
@@ -376,10 +373,6 @@ Der Regierungsrat ist befugt, für die Vorberatung wichtiger Vorlagen oder für 
 4
 Der Regierungsrat legt bei den auf Amtsdauer gewählten Kommissionen Beginn
 und Ende der jeweiligen Amtsperiode fest. *
-
-8
-
-153.100
 § 35
 Verwaltungsräte
 1
@@ -389,6 +382,9 @@ angehört haben. *
 2
 Diese Regelung gilt für Regierungsräte während ihrer Amtszeit nicht.
 
+8
+
+153.100
 4. Bezirksorganisation
 § 36
 Bezirke; Bestand, Änderungen und Bezirkshauptorte
@@ -451,15 +447,6 @@ Kreise
 2
 Die Zuteilung der Gemeinden zu Kreisen erfolgt nach Anhörung der betroffenen
 Gemeinden durch Dekret. *
-
-1)
-
-Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB
-2020-1646)
-
-9
-
-153.100
 § 38
 
 Grundbuchämter und Nachführungsgeometerinnen und Nachführungsgeometer *
@@ -469,8 +456,16 @@ Der Grosse Rat legt die Anzahl der Grundbuchämter fest. *
 …*
 § 39 *
 
+1)
+
 …
 
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB
+2020-1646)
+
+9
+
+153.100
 § 40 *
 
 …
@@ -502,20 +497,24 @@ zwischen den Departementen Koordinationsstellen wie Arbeitsgruppen und Projektle
 2
 In die Koordinationsstellen können auch Mitglieder berufen werden, die der Verwaltung nicht angehören.
 
+6. Übergangs- und Schlussbestimmungen
+§ 44
+Verwaltungsrechtspflegegesetz
+1
+Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 2) wird wie folgt ergänzt:
+Text im betreffenden Erlass eingefügt.
+
 1)
+
+2)
 
 10
 
 Materiell überholt aufgrund der mit § 102 der Verfassung des Kantons Aargau (Fassung
 vom 16. März 2010) aufgehobenen Bezirksämter.
+AGS Bd. 7 S. 199
 
 153.100
-6. Übergangs- und Schlussbestimmungen
-§ 44
-Verwaltungsrechtspflegegesetz
-1
-Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 1) wird wie folgt ergänzt:
-Text im betreffenden Erlass eingefügt.
 § 45
 Inkrafttreten, Vollzug
 1
@@ -525,15 +524,15 @@ Aufhebung bisherigen Rechts
 1
 …*
 2
-Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 2) ist aufgehoben.
+Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 1) ist aufgehoben.
 3
-Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969 3) ist aufgehoben.
+Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969 2) ist aufgehoben.
 4
 Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des
-Regierungsrates und seiner Departemente vom 17. März 1969 4) sind mit Ausnahme
-von § 23 5) aufgehoben.
+Regierungsrates und seiner Departemente vom 17. März 1969 3) sind mit Ausnahme
+von § 23 4) aufgehoben.
 5
-Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929 6) ist aufgehoben.
+Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929 5) ist aufgehoben.
 § 47 *
 
 …
@@ -545,32 +544,25 @@ RICKENBACH
 Staatsschreiber
 i.V. SALM
 
+Angenommen in der Volksabstimmung vom 22. September 1985.
+Inkrafttreten: 1. Januar 1986 6)
+
 1)
 2)
 3)
 4)
-5)
 
+5)
 6)
 
-AGS Bd. 7 S. 199
 AGS Bd. 1 S. 121
 AGS Bd. 7 S. 171
 AGS Bd. 7 S. 229, 795
 § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
 AGS Bd. 2 S. 407
+RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
 
 11
-
-153.100
-Angenommen in der Volksabstimmung vom 22. September 1985.
-Inkrafttreten: 1. Januar 1986 7)
-
-7)
-
-12
-
-RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
 
 153.100
 
@@ -649,6 +641,11 @@ Inkrafttreten
 05.06.2012
 26.08.2014
 30.06.2015
+29.08.2023
+29.08.2023
+29.08.2023
+29.08.2023
+29.08.2023
 
 01.07.2011
 01.07.2011
@@ -660,6 +657,13 @@ Inkrafttreten
 01.08.2013
 01.03.2015
 01.01.2016
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+12
 
 Element
 § 5b
@@ -703,6 +707,11 @@ Element
 § 9a
 § 10 Abs. 3
 § 35 Abs. 1
+§ 5b Abs. 1
+§ 5b Abs. 2
+§ 5b Abs. 3
+§ 5b Abs. 4
+§ 5c
 
 Änderung
 eingefügt
@@ -778,6 +787,11 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 2011/3-04
 2011/3-04
@@ -789,8 +803,11 @@ geändert
 2013/1-09
 2015/1-03
 2015/6-10
-
-13
+2023/10-24
+2023/10-24
+2023/10-24
+2023/10-24
+2023/10-24
 
 153.100
 
@@ -801,6 +818,11 @@ Element
 § 2a
 § 5a
 § 5b
+§ 5b Abs. 1
+§ 5b Abs. 2
+§ 5b Abs. 3
+§ 5b Abs. 4
+§ 5c
 § 5c
 § 5d
 §7
@@ -838,15 +860,18 @@ Element
 § 46 Abs. 1
 § 47
 
-14
-
 Beschluss
 02.07.2002
 09.03.1999
 07.06.2011
 11.01.2005
 16.09.1997
+29.08.2023
+29.08.2023
+29.08.2023
+29.08.2023
 26.02.2002
+29.08.2023
 19.09.2006
 11.01.2005
 06.12.2011
@@ -876,7 +901,12 @@ Inkrafttreten
 01.01.2012
 01.08.2005
 01.01.1998
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2003
+01.01.2024
 01.01.2008
 01.08.2005
 01.01.2013
@@ -906,7 +936,12 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+aufgehoben
 eingefügt
 totalrevidiert
 geändert
@@ -936,7 +971,12 @@ AGS Fundstelle
 2011/6-11
 2005 S. 226
 1997 S. 346
+2023/10-24
+2023/10-24
+2023/10-24
+2023/10-24
 2002 S. 351
+2023/10-24
 2007 S. 174
 2005 S. 226
 2012/5-02
@@ -1011,3 +1051,5 @@ aufgehoben
 2010/5-03
 2011/3-04
 2002 S. 351
+
+13
