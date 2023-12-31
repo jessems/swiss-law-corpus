@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/2359/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/2434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7568"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden \*
 
 (Finanzausgleichsgesetz, FAG)
 
-Vom 02.05.2010 (Stand 01.01.2023)
+Vom 02.05.2010 (Stand 01.01.2024)
 
 Die Landsgemeinde,
 
@@ -49,7 +49,7 @@ erlässt:
 
 <sup>1</sup> Der Ressourcenausgleich mildert die Unterschiede in der Steuerkraft und in der Steuerbelastung unter den Gemeinden. \*
 
-<sup>2</sup> Der Ressourcenausgleich wird aufgrund des Ressourcenpotenzials der Gemeinden bemessen. Er beträgt maximal 500 000 Franken. \*
+<sup>2</sup> Der Ressourcenausgleich wird aufgrund des Ressourcenpotenzials der Gemeinden bemessen. \*
 
 <sup>3</sup> Liegt das Ressourcenpotenzial pro Einwohner einer Gemeinde über dem kantonalen Durchschnitt, so ist sie ausgleichspflichtig. Liegt das Ressourcenpotenzial pro Einwohner einer Gemeinde unter dem kantonalen Durchschnitt, so ist sie ausgleichsberechtigt. \*
 
@@ -65,11 +65,11 @@ erlässt:
 
 ###### Art. 6 Berechnung des Ressourcenausgleichs
 
-<sup>1</sup> Der Ressourcenausgleich reduziert die Differenz des Ressourcenpotenzials pro Einwohner einer Gemeinde zum kantonalen Durchschnitt um 20 Prozent, jedoch höchstens um 500 000 Franken. \*
+<sup>1</sup> Der Ressourcenausgleich reduziert die Differenz des Ressourcenpotenzials pro Einwohner einer Gemeinde zum kantonalen Durchschnitt um 30 Prozent. \*
 
 <sup>2</sup> Der Ausgleichsbeitrag berechnet sich wie folgt: Der Ressourcenindex einer Gemeinde (Art. 4 Abs. 3) wird von 100 abgezählt; das Ergebnis wird multipliziert mit dem Disparitätenabbau in Prozent (Abs. 1), dem Ressourcenpotenzial pro Einwohner des Kantons, der Einwohnerzahl der Gemeinde und dem durchschnittlichen, gewichteten Gemeindesteuerfuss. Dieses Ergebnis wird durch 100 geteilt. \*
 
-<sup>3</sup> Liegt der Ausgleichsbeitrag über 500 000 Franken, wird er auf diesen Beitrag gekürzt. Die Kürzung der einzelnen Ausgleichsbeiträge erfolgt im Verhältnis der gemäss Absatz 2 berechneten Ausgleichsbeiträge. \*
+<sup>3</sup> … \*
 
 ###### Art. 7 \* …
 
@@ -91,7 +91,7 @@ erlässt:
 
 ###### Art. 10 Dotation, Anpassung und Finanzierung des Lastenausgleichs
 
-<sup>1</sup> Der Lastenausgleich wird mit 1 Million Franken pro Jahr ausgestattet.
+<sup>1</sup> Der Lastenausgleich wird mit 3 Millionen Franken pro Jahr ausgestattet. \*
 
 <sup>2</sup> Die Lastenausgleichsgefässe werden wie folgt dotiert: Bevölkerungsdichte 60 Prozent, Wald und Alpen je 20 Prozent der zur Verfügung stehenden Summe.
 
@@ -149,6 +149,15 @@ erlässt:
 
 <sup>3</sup> Der Regierungsrat erstattet dem Landrat bis spätestens Dezember 2022 Bericht über die Auswirkungen der Umsetzung des Bundesgesetzes über die Steuerreform und die AHV-Finanzierung (STAF) im Kanton Glarus. Er beantragt allenfalls unbefristete Ausgleichsmassnahmen.
 
+###### Art. 13b \* Übergangsbestimmung zur Änderung vom 7. Mai 2023
+
+<sup>1</sup> Der Kanton gewährt den Gemeinden Glarus Nord und Glarus Süd in Zusammenhang mit der kantonalen Umsetzung des Bundesgesetzes über die Steuerreform und die AHV-Finanzierung (STAF) in den Jahren 2024–2027 einen jährlichen Ausgleichsbeitrag von 1,5 Millionen Franken.
+
+<sup>2</sup> Der Ausgleichsbeitrag wird wie folgt aufgeteilt:
+
+- a. zugunsten der Gemeinde Glarus Nord:
+- b. zugunsten der Gemeinde Glarus Süd:
+
 ###### Art. 14 Anpassung des Verordnungsrechts
 
 <sup>1</sup> Der Landrat und der Regierungsrat nehmen die Anpassungen ihrer Erlasse an dieses Gesetz vor.
@@ -188,6 +197,11 @@ SBE XI/5 333
 | 06.05.2018 | 01.01.2019 | Art. 12 Abs. 3 | eingefügt | SBE 2018 24 |
 | 05.05.2019 | 01.01.2020 | Art. 13a | eingefügt | SBE 2019 23 |
 | 05.09.2021 | 01.01.2023 | Art. 1 Abs. 2 | geändert | SBE 2022 47 |
+| 07.05.2023 | 01.01.2024 | Art. 3 Abs. 2 | geändert | SBE 2023 25 |
+| 07.05.2023 | 01.01.2024 | Art. 6 Abs. 1 | geändert | SBE 2023 25 |
+| 07.05.2023 | 01.01.2024 | Art. 6 Abs. 3 | aufgehoben | SBE 2023 25 |
+| 07.05.2023 | 01.01.2024 | Art. 10 Abs. 1 | geändert | SBE 2023 25 |
+| 07.05.2023 | 01.01.2024 | Art. 13b | eingefügt | SBE 2023 25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -199,20 +213,25 @@ SBE XI/5 333
 | Art. 1 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 3 Abs. 1 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 3 Abs. 2 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 3 Abs. 2 | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 25 |
 | Art. 3 Abs. 3 | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
 | Art. 4 Abs. 2 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 5 | 06.05.2018 | 01.01.2019 | aufgehoben | SBE 2018 24 |
 | Art. 6 Abs. 1 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 6 Abs. 1 | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 25 |
 | Art. 6 Abs. 2 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 6 Abs. 3 | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
+| Art. 6 Abs. 3 | 07.05.2023 | 01.01.2024 | aufgehoben | SBE 2023 25 |
 | Art. 7 | 06.05.2018 | 01.01.2019 | aufgehoben | SBE 2018 24 |
 | Art. 9 Abs. 1, a. | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 9 Abs. 1, b. | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 9 Abs. 2 | 06.05.2018 | 01.01.2019 | aufgehoben | SBE 2018 24 |
+| Art. 10 Abs. 1 | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 25 |
 | Titel 3a. | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
 | Art. 10a | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
 | Art. 12 Abs. 1 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 12 Abs. 3 | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
 | Art. 13a | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 23 |
+| Art. 13b | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 25 |
 
 [^1]: GS I A/1/1
