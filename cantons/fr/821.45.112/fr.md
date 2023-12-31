@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.112"
 title: "Verordnung GSD über Impfungen durch Apothekerinnen und Apotheker"
 lang: "fr"
-version: "2018-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.112/versions/5768/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.112/versions/7958/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6574"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DSAS concernant les vaccinations par les pharmaciens et pharmaciennes
 
-du 26.06.2015 (version entrée en vigueur le 01.09.2018)
+du 26.06.2015 (version entrée en vigueur le 01.01.2024)
 
 La Direction de la santé et des affaires sociales
 
@@ -28,7 +28,8 @@ Adopte ce qui suit:
 - a) les vaccins contre la grippe;
 - b) les vaccins trivalents contre la rougeole, les oreillons et la rubéole (ROR);
 - c) les vaccins contre le tétanos;
-- d) les vaccins contre la méningoencéphalite verno-estivale (FSME).
+- d) les vaccins contre la méningoencéphalite verno-estivale (MEVE);
+- e) les vaccins contre le COVID-19.
 
 ###### Art. 2 Conditions
 
@@ -63,6 +64,8 @@ Adopte ce qui suit:
 | 22.08.2018 | Art. 1 al. 1, b) | introduit | 01.09.2018 | 2018_056 |
 | 22.08.2018 | Art. 1 al. 1, c) | introduit | 01.09.2018 | 2018_056 |
 | 22.08.2018 | Art. 1 al. 1, d) | introduit | 01.09.2018 | 2018_056 |
+| 19.01.2024 | Art. 1 al. 1, d) | modifié | 01.01.2024 | 2024_005 |
+| 19.01.2024 | Art. 1 al. 1, e) | introduit | 01.01.2024 | 2024_005 |
 
 # Tableau des modifications – Par article
 
@@ -74,3 +77,5 @@ Adopte ce qui suit:
 | Art. 1 al. 1, b) | introduit | 22.08.2018 | 01.09.2018 | 2018_056 |
 | Art. 1 al. 1, c) | introduit | 22.08.2018 | 01.09.2018 | 2018_056 |
 | Art. 1 al. 1, d) | introduit | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 al. 1, d) | modifié | 19.01.2024 | 01.01.2024 | 2024_005 |
+| Art. 1 al. 1, e) | introduit | 19.01.2024 | 01.01.2024 | 2024_005 |
