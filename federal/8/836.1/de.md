@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG)"
 short: "FLG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20230701-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Familienzulagen in der Landwirtschaft
 
 (FLG)[^1]
 
-vom 20. Juni 1952 (Stand am 1. Juli 2023)
+vom 20. Juni 1952 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -127,7 +127,7 @@ Die folgenden Bestimmungen des FamZG mit ihren Abweichungen vom ATSG[^31] gelten
 
 <sup>3</sup> Nebenberufliche selbstständigerwerbende Landwirte und Älpler haben nur für die Zeit der Tätigkeit im landwirtschaftlichen Betrieb oder auf der Alp Anspruch auf Familienzulagen.[^36]
 
-<sup>4</sup> Während des Mutterschaftsurlaubs nach Artikel 329*f*des Obligationenrechts (OR)[^37], des Vaterschaftsurlaubs nach Artikel 329*g* OR, des Betreuungsurlaubs nach Artikel 329*i* OR und des Adoptionsurlaubs nach Artikel 329*j*OR besteht weiterhin Anspruch auf die Familienzulagen.[^38]
+<sup>4</sup> Während des Mutterschaftsurlaubs nach Artikel 329*f* des Obligationenrechts (OR)[^37], des Urlaubs des andern Elternteils nach den Artikeln 329*g* und 329*g*<sup>bis</sup> OR, des Betreuungsurlaubs nach Artikel 329*i*OR und des Adoptionsurlaubs nach Artikel 329*j* OR besteht weiterhin Anspruch auf die Familienzulagen.[^38]
 
 ###### Art. 11 und 12[^39]
 
@@ -151,64 +151,68 @@ Die Festsetzung und die Ausrichtung der Familienzulagen sowie die Erhebung des A
 
 <sup>2</sup> Für den Zahlungs- und Abrechnungsverkehr sind die Bestimmungen des AHVG[^44] sinngemäss anwendbar.
 
-###### Art. 16 Kassenrevision und Arbeitgeberkontrolle
+###### Art. 16[^45] Kassenrevision und Arbeitgeberkontrolle
 
-Die Kassenrevisionen sowie allfällige Arbeitgeberkontrollen gemäss Artikel 68 AHVG[^45] haben sich auch auf die Durchführung dieses Gesetzes zu erstrecken.
+Die Kassenrevisionen nach den Artikeln 68 und 68*a*AHVG[^46] sowie allfällige Arbeitgeberkontrollen nach Artikel 68*b* AHVG haben sich auch auf die Durchführung dieses Gesetzes zu erstrecken.
 
-###### Art. 17[^46]
+###### Art. 17[^47]
 
 # III. Die Finanzierung
 
 ###### Art. 18 Familienzulagen für landwirtschaftliche Arbeitnehmer
 
-<sup>1</sup> Die Arbeitgeber in der Landwirtschaft haben einen Beitrag von 2 Prozent der im landwirtschaftlichen Betrieb ausgerichteten Bar- und Naturallöhne zu leisten, soweit diese der Beitragspflicht nach AHVG[^47] unterliegen.[^48]
+<sup>1</sup> Die Arbeitgeber in der Landwirtschaft haben einen Beitrag von 2 Prozent der im landwirtschaftlichen Betrieb ausgerichteten Bar- und Naturallöhne zu leisten, soweit diese der Beitragspflicht nach AHVG[^48] unterliegen.[^49]
 
 <sup>2</sup> Die Verwaltungskostenbeiträge gemäss Artikel 69 AHVG sind auch auf den Beiträgen der Arbeitgeber gemäss Absatz 1 zu erheben.
 
-<sup>3</sup> Auf die Nachzahlung geschuldeter Beiträge finden die Bestimmungen des AHVG mit ihren jeweiligen Abweichungen zum ATSG[^49] Anwendung.[^50]
+<sup>3</sup> Auf die Nachzahlung geschuldeter Beiträge finden die Bestimmungen des AHVG mit ihren jeweiligen Abweichungen zum ATSG[^50] Anwendung.[^51]
 
-<sup>4</sup> Die durch die Beiträge der Arbeitgeber nicht gedeckten Aufwendungen mit Einschluss der Verwaltungskosten, die den Ausgleichskassen aus der Ausrichtung der Familienzulagen entstehen, gehen zu zwei Dritteln zu Lasten des Bundes und zu einem Drittel zu Lasten der Kantone. Diese können die Gemeinden zur Beitragsleistung heranziehen.[^51]
+<sup>4</sup> Die durch die Beiträge der Arbeitgeber nicht gedeckten Aufwendungen mit Einschluss der Verwaltungskosten, die den Ausgleichskassen aus der Ausrichtung der Familienzulagen entstehen, gehen zu zwei Dritteln zu Lasten des Bundes und zu einem Drittel zu Lasten der Kantone. Diese können die Gemeinden zur Beitragsleistung heranziehen.[^52]
 
-###### Art. 19[^52] Familienzulagen für selbstständigerwerbende Landwirte
+###### Art. 19[^53] Familienzulagen für selbstständigerwerbende Landwirte
 
 Die Aufwendungen für die Ausrichtung von Familienzulagen an selbstständigerwerbende Landwirte mit Einschluss der Verwaltungskosten, die den Ausgleichskassen aus der Ausrichtung der Familienzulagen entstehen, gehen zu zwei Dritteln zu Lasten des Bundes und zu einem Drittel zu Lasten der Kantone. Diese können die Gemeinden zur Beitragsleistung heranziehen.
 
-###### Art. 20[^53]
+###### Art. 19a[^54] Kostenübernahme und Posttaxen
 
-###### Art. 21[^54] Beiträge der Kantone
+Die Kosten, die der Zentralen Ausgleichsstelle der Alters- und Hinterlassenenversicherung bei der Durchführung dieses Gesetzes erwachsen, sowie die Aufwendungen für die ausgewiesenen Posttaxen im Sinne von Artikel 95 Absatz 3 Buchstabe b AHVG[^55] werden nach Massgabe der Artikel 18 Absatz 4 und 19 gedeckt.
+
+###### Art. 20[^56]
+
+###### Art. 21[^57] Beiträge der Kantone
 
 <sup>1</sup> Die Beiträge der Kantone werden nach Massgabe der im Kanton ausbezahlten Familienzulagen berechnet.
 
-<sup>2</sup> …[^55]
+<sup>2</sup> …[^58]
 
 # IV. Rechtspflege und Strafbestimmungen
 
-###### Art. 22[^56] Besonderheiten der Rechtspflege
+###### Art. 22[^59] Besonderheiten der Rechtspflege
 
-<sup>1</sup> Über Beschwerden entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG[^57] das Versicherungsgericht am Ort der Ausgleichskasse.
+<sup>1</sup> Über Beschwerden entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG[^60] das Versicherungsgericht am Ort der Ausgleichskasse.
 
-<sup>2</sup> Über Beschwerden von Personen im Ausland entscheidet in Abweichung von Artikel 58 Absatz 2 ATSG das Bundesverwaltungsgericht. Der Bundesrat kann vorsehen, dass diese Zuständigkeit dem Versicherungsgericht des Kantons zugewiesen wird, in welchem der Arbeitgeber des Versicherten seinen Wohnsitz oder Sitz hat. Artikel 85<sup>bis</sup> Absätze 2 und 3 AHVG[^58] gilt sinngemäss.[^59]
+<sup>2</sup> Über Beschwerden von Personen im Ausland entscheidet in Abweichung von Artikel 58 Absatz 2 ATSG das Bundesverwaltungsgericht. Der Bundesrat kann vorsehen, dass diese Zuständigkeit dem Versicherungsgericht des Kantons zugewiesen wird, in welchem der Arbeitgeber des Versicherten seinen Wohnsitz oder Sitz hat. Artikel 85<sup>bis</sup> Absätze 2 und 3 AHVG[^61] gilt sinngemäss.[^62]
 
 ###### Art. 23 Strafbestimmungen
 
-Die Artikel 87–91 AHVG[^60] finden Anwendung auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften dieses Gesetzes verletzen.
+Die Artikel 87–91 AHVG[^63] finden Anwendung auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften dieses Gesetzes verletzen.
 
-# V.[^61] Verhältnis zum europäischen Recht
+# V.[^64] Verhältnis zum europäischen Recht
 
-###### Art. 23a[^62]
+###### Art. 23a[^65]
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^63] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^66] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^64];
-- b. Verordnung (EG) Nr. 987/2009[^65];
-- c. Verordnung (EWG) Nr. 1408/71[^66];
-- d. Verordnung (EWG) Nr. 574/72[^67].
+- a. Verordnung (EG) Nr. 883/2004[^67];
+- b. Verordnung (EG) Nr. 987/2009[^68];
+- c. Verordnung (EWG) Nr. 1408/71[^69];
+- d. Verordnung (EWG) Nr. 574/72[^70].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^68] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^71] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -219,23 +223,23 @@ In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit d
 
 <sup>4</sup> Die Ausdrücke «Mitgliedstaaten der Europäischen Union», «Mitgliedstaaten der Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten der Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die das Freizügigkeitsabkommen gilt.
 
-# VI.[^69] Ausführungs- und Schlussbestimmungen[^70]
+# VI.[^72] Ausführungs- und Schlussbestimmungen[^73]
 
-###### Art. 24[^71] Verhältnis zum kantonalen Recht
+###### Art. 24[^74] Verhältnis zum kantonalen Recht
 
 Die Kantone können in Ergänzung zu diesem Gesetz höhere und andere Zulagen festsetzen und zu deren Finanzierung besondere Beiträge erheben.
 
-###### Art. 25[^72] Anwendbarkeit des FamZG[^73] und des AHVG[^74] [^75]
+###### Art. 25[^75] Anwendbarkeit des FamZG[^76] und des AHVG[^77] [^78]
 
-<sup>1</sup> Soweit dieses Gesetz und das ATSG[^76] den Vollzug nicht abschliessend regeln, gelten die Bestimmungen des FamZG und des AHVG sinngemäss.[^77]
+<sup>1</sup> Soweit dieses Gesetz und das ATSG[^79] den Vollzug nicht abschliessend regeln, gelten die Bestimmungen des FamZG und des AHVG sinngemäss.[^80]
 
-<sup>2</sup> Für das Bearbeiten von Personendaten gilt sinngemäss Artikel 49*a* AHVG[^78], für die Datenbekanntgabe gilt Artikel 50*a* AHVG mit den Abweichungen vom ATSG.
+<sup>2</sup> Für das Bearbeiten von Personendaten gilt sinngemäss Artikel 49*f*AHVG, für die Datenbekanntgabe gilt sinngemäss Artikel 50*a* AHVG mit den Abweichungen vom ATSG.[^81]
 
 <sup>3</sup> Die Haftung für Schäden der AHV-Organe nach Artikel 49 AHVG richtet sich nach Artikel 78 ATSG und nach den Artikeln 52, 70 und 71*a* AHVG.
 
-###### Art. 25a[^79] Übergangsbestimmungen zur Änderung vom 30. September 2022
+###### Art. 25a[^82] Übergangsbestimmungen zur Änderung vom 30. September 2022
 
-<sup>1</sup> Die Rückstellung nach dem bisherigen Artikel 20 Absatz 1[^80] für die Familienzulagen an landwirtschaftliche Arbeitnehmer und selbstständigerwerbende Landwirte wird mit Inkrafttreten der Änderung vom 30. September 2022 aufgelöst.
+<sup>1</sup> Die Rückstellung nach dem bisherigen Artikel 20 Absatz 1[^83] für die Familienzulagen an landwirtschaftliche Arbeitnehmer und selbstständigerwerbende Landwirte wird mit Inkrafttreten der Änderung vom 30. September 2022 aufgelöst.
 
 <sup>2</sup> Die Mittel der Rückstellung werden ohne Verzinsung innert zwei Jahren nach Inkrafttreten dieser Änderung an die Kantone ausbezahlt.
 
@@ -284,46 +288,49 @@ Die Kantone können in Ergänzung zu diesem Gesetz höhere und andere Zulagen fe
 [^35]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 [^36]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 [^37]: SR 220
-[^38]: Eingefügt durch Anhang Ziff. 4 des BG vom 3. Okt. 2003 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923). Fassung gemäss Anhang Ziff. 4 des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 468; BBl 2019 7095, 7303).
+[^38]: Eingefügt durch Anhang Ziff. 4 des BG vom 3. Okt. 2003 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923). Fassung gemäss Anhang Ziff. 4 des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
 [^39]: Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^40]: SR 831.10
 [^41]: SR 830.1
 [^42]: Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^43]: Aufgehoben durch Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, mit Wirkung seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 [^44]: SR 831.10
-[^45]: SR 831.10
-[^46]: Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^47]: SR 831.10
-[^48]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980 (AS 1980 276 279; BBl 1979 II 769).
-[^49]: SR 830.1
-[^50]: Fassung gemäss Anhang Ziff. 4 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^51]: Fassung gemäss Ziff. I des BG vom 20. Dez. 1957, in Kraft seit 1. Jan. 1958 (AS 1958 183; BBl 1957 I 1019).
+[^45]: Fassung gemäss Anhang Ziff. 7 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^46]: SR 831.10
+[^47]: Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^48]: SR 831.10
+[^49]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980 (AS 1980 276 279; BBl 1979 II 769).
+[^50]: SR 830.1
+[^51]: Fassung gemäss Anhang Ziff. 4 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^52]: Fassung gemäss Ziff. I des BG vom 20. Dez. 1957, in Kraft seit 1. Jan. 1958 (AS 1958 183; BBl 1957 I 1019).
-[^53]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2022, mit Wirkung seit 1. Juli 2023 (AS 2023 192; BBl 2022 393).
-[^54]: Fassung gemäss Ziff. II 27 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-[^55]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2022, mit Wirkung seit 1. Juli 2023 (AS 2023 192; BBl 2022 393).
-[^56]: Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^57]: SR 830.1
-[^58]: SR 831.10
-[^59]: Fassung gemäss Anhang Ziff. 114 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^60]: SR 831.10
-[^61]: Eingefügt durch Ziff. I 11 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722; BBl 1999 6128).
-[^62]: Fassung gemäss Anhang Ziff. 9 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
-[^63]: SR 0.142.112.681
-[^64]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
-[^65]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
-[^66]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
-[^67]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
-[^68]: SR 0.632.31
-[^69]: Ursprünglich V. Abschn.
-[^70]: Fassung gemäss Ziff. I 10 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
-[^71]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
-[^72]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453 3471; BBl 2002 803).
-[^73]: SR 836.2
-[^74]: SR 831.10
-[^75]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
-[^76]: SR 830.1
-[^77]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
-[^78]: Siehe heute: Art. 49b.
-[^79]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022, in Kraft seit 1. Juli 2023 (AS 2023 192; BBl 2022 393).
-[^80]: AS 1952 823
+[^53]: Fassung gemäss Ziff. I des BG vom 20. Dez. 1957, in Kraft seit 1. Jan. 1958 (AS 1958 183; BBl 1957 I 1019).
+[^54]: Eingefügt durch Anhang Ziff. 7 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^55]: SR 831.10
+[^56]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2022, mit Wirkung seit 1. Juli 2023 (AS 2023 192; BBl 2022 393).
+[^57]: Fassung gemäss Ziff. II 27 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+[^58]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2022, mit Wirkung seit 1. Juli 2023 (AS 2023 192; BBl 2022 393).
+[^59]: Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^60]: SR 830.1
+[^61]: SR 831.10
+[^62]: Fassung gemäss Anhang Ziff. 114 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^63]: SR 831.10
+[^64]: Eingefügt durch Ziff. I 11 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722; BBl 1999 6128).
+[^65]: Fassung gemäss Anhang Ziff. 9 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
+[^66]: SR 0.142.112.681
+[^67]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
+[^68]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
+[^69]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
+[^70]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
+[^71]: SR 0.632.31
+[^72]: Ursprünglich V. Abschn.
+[^73]: Fassung gemäss Ziff. I 10 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
+[^74]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
+[^75]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453 3471; BBl 2002 803).
+[^76]: SR 836.2
+[^77]: SR 831.10
+[^78]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
+[^79]: SR 830.1
+[^80]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
+[^81]: Fassung gemäss Anhang Ziff. 7 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^82]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022, in Kraft seit 1. Juli 2023 (AS 2023 192; BBl 2022 393).
+[^83]: AS 1952 823

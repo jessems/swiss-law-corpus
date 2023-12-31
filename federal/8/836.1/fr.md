@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20230701-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les allocations familiales dans l’agriculture
 
 (LFA)[^1]
 
-du 20 juin 1952 (État le 1<sup>er</sup> juillet 2023)
+du 20 juin 1952 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -127,7 +127,7 @@ Les dispositions suivantes de la LAFam sont applicables par analogie, même si e
 
 <sup>3</sup> Les agriculteurs indépendants qui exercent leur activité à titre accessoire ainsi que les exploitants d’alpages n’ont droit aux allocations familiales que pour le temps qu’ils consacrent à l’exploitation de leur domaine agricole ou de l’alpage.[^36]
 
-<sup>4</sup> Le droit aux allocations familiales est maintenu durant le congé de maternité prévu à l’art. 329*f*du code des obligations (CO)[^37], de paternité au sens de l’art. 329*g* CO, de prise en charge prévu à l’art. 329*i* CO et durant le congé d’adoption prévu à l’art. 329*j*CO.[^38]
+<sup>4</sup> Le droit aux allocations familiales est maintenu durant le congé de maternité au sens de l’art. 329*f* du code des obligations (CO)[^37], le congé de l’autre parent au sens des art. 329*g* et 329*g*<sup>bis</sup> CO, le congé de prise en charge au sens de l’art. 329*i* CO et le congé d’adoption prévu à l’art. 329*j* CO.[^38]
 
 ###### Art. 11 et 12[^39]
 
@@ -151,64 +151,68 @@ Il incombe aux caisses de compensation cantonales prévues à l’art. 61 LAVS[^
 
 <sup>2</sup> Les dispositions de la LAVS[^44] relatives au règlement des comptes et des paiements sont applicables par analogie.
 
-###### Art. 16 Revision des caisses et contrôle des employeurs
+###### Art. 16[^45] Révision des caisses et contrôle des employeurs
 
-Les revisions des caisses et les éventuels contrôles des employeurs prévus à l’art. 68 LAVS[^45] porteront également sur l’exécution de la présente loi.
+Les révisions des caisses prévues aux art. 68 et 68*a* LAVS[^46] et les éventuels contrôles des employeurs prévus à l’art. 68*b* LAVS doivent également porter sur l’exécution de la présente loi.
 
-###### Art. 17[^46]
+###### Art. 17[^47]
 
 # III. Financement
 
 ###### Art. 18 Allocations familiales aux travailleurs agricoles
 
-<sup>1</sup> Les employeurs agricoles doivent payer une contribution égale à 2 % des salaires en nature et en espèces que reçoit leur personnel agricole lorsqu’une cotisation est due sur ces salaires conformément à la LAVS[^47].[^48]
+<sup>1</sup> Les employeurs agricoles doivent payer une contribution égale à 2 % des salaires en nature et en espèces que reçoit leur personnel agricole lorsqu’une cotisation est due sur ces salaires conformément à la LAVS[^48].[^49]
 
 <sup>2</sup> Les contributions aux frais d’administration prévues à l’art. 69 LAVS doivent aussi être prélevées sur les contributions des employeurs, au sens de l’al. 1.
 
-<sup>3</sup> Les dispositions de la LAVS, y compris les dérogations à la LPGA[^49], s’appliquent au recouvrement des contributions non payées.[^50]
+<sup>3</sup> Les dispositions de la LAVS, y compris les dérogations à la LPGA[^50], s’appliquent au recouvrement des contributions non payées.[^51]
 
-<sup>4</sup> La part des dépenses, y compris les frais d’administration occasionnés aux caisses de compensation par le versement des allocations familiales, qui n’est pas couverte par les contributions des employeurs est à raison de deux tiers à la charge de la Confédération et d’un tiers à celle des cantons. Les cantons peuvent faire participer les communes à leurs subventions.[^51]
+<sup>4</sup> La part des dépenses, y compris les frais d’administration occasionnés aux caisses de compensation par le versement des allocations familiales, qui n’est pas couverte par les contributions des employeurs est à raison de deux tiers à la charge de la Confédération et d’un tiers à celle des cantons. Les cantons peuvent faire participer les communes à leurs subventions.[^52]
 
-###### Art. 19[^52] Allocations familiales aux agriculteurs indépendants
+###### Art. 19[^53] Allocations familiales aux agriculteurs indépendants
 
 Les dépenses résultant du versement d’allocations familiales aux agriculteurs indépendants, y compris les frais d’administration occasionnés aux caisses de compensation par ce versement, sont à raison de deux tiers à la charge de la Confédération et d’un tiers à celle des cantons. Les cantons peuvent faire participer les communes à leurs subventions.
 
-###### Art. 20[^53]
+###### Art. 19a[^54] Prise en charge des frais et taxes postales
 
-###### Art. 21[^54] Contributions des cantons
+Les frais de la Centrale de compensation de l’assurance-vieillesse et survivants qui résultent de l’application de la présente loi et les dépenses pour les taxes postales comptabilisées au sens de l’art. 95, al. 3, let. b, LAVS[^55] sont couverts conformément aux art. 18, al. 4, et 19.
+
+###### Art. 20[^56]
+
+###### Art. 21[^57] Contributions des cantons
 
 <sup>1</sup> Les contributions de chaque canton se calculent d’après le montant des allocations familiales payées dans le canton.
 
-<sup>2</sup> ...[^55]
+<sup>2</sup> ...[^58]
 
 # IV. Contentieux et dispositions pénales
 
-###### Art. 22[^56] Particularités du contentieux
+###### Art. 22[^59] Particularités du contentieux
 
-<sup>1</sup> En dérogation à l’art. 58, al. 1, LPGA[^57], le tribunal des assurances compétent est celui du canton où la caisse de compensation a son siège.
+<sup>1</sup> En dérogation à l’art. 58, al. 1, LPGA[^60], le tribunal des assurances compétent est celui du canton où la caisse de compensation a son siège.
 
-<sup>2</sup> En dérogation à l’art. 58, al. 2, LPGA, le Tribunal administratif fédéral connaît des recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut prévoir que cette compétence est attribuée au tribunal des assurances du canton dans lequel l’employeur de l’assuré a son domicile ou son siège. L’art. 85<sup>bis</sup>, al. 2 et 3, LAVS[^58] est applicable par analogie.[^59]
+<sup>2</sup> En dérogation à l’art. 58, al. 2, LPGA, le Tribunal administratif fédéral connaît des recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut prévoir que cette compétence est attribuée au tribunal des assurances du canton dans lequel l’employeur de l’assuré a son domicile ou son siège. L’art. 85<sup>bis</sup>, al. 2 et 3, LAVS[^61] est applicable par analogie.[^62]
 
 ###### Art. 23 Dispositions pénales
 
-Les art. 87 à 91 LAVS[^60] sont applicables aux personnes qui violent les dispositions de la présente loi de l’une des manières qualifiées dans ces articles.
+Les art. 87 à 91 LAVS[^63] sont applicables aux personnes qui violent les dispositions de la présente loi de l’une des manières qualifiées dans ces articles.
 
-# V.[^61] Relation avec le droit européen
+# V.[^64] Relation avec le droit européen
 
-###### Art. 23a[^62]
+###### Art. 23a[^65]
 
 <sup>1</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes (accord sur la libre circulation des personnes)[^63] sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes (accord sur la libre circulation des personnes)[^66] sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
-- a. le règlement (CE) n<sup>o</sup> 883/2004[^64];
-- b. le règlement (CE) n<sup>o</sup> 987/2009[^65];
-- c. le règlement (CEE) n<sup>o</sup> 1408/71[^66];
-- d. le règlement (CEE) n<sup>o</sup> 574/72[^67].
+- a. le règlement (CE) n<sup>o</sup> 883/2004[^67];
+- b. le règlement (CE) n<sup>o</sup> 987/2009[^68];
+- c. le règlement (CEE) n<sup>o</sup> 1408/71[^69];
+- d. le règlement (CEE) n<sup>o</sup> 574/72[^70].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^68] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^71] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
 - a. le règlement (CE) n<sup>o</sup> 883/2004;
 - b. le règlement (CE) n<sup>o</sup> 987/2009;
@@ -219,23 +223,23 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 <sup>4</sup> Lorsque les expressions «États membres de l’Union européenne», «États membres de la Communauté européenne», «États de l’Union européenne» et «États de la Communauté européenne» figurent dans la présente loi, elles désignent les États auxquels s’applique l’accord sur la libre circulation des personnes.
 
-# VI.[^69] Dispositions d’exécution et dispositions finales
+# VI.[^72] Dispositions d’exécution et dispositions finales
 
-###### Art. 24[^70] Relation avec le droit cantonal
+###### Art. 24[^73] Relation avec le droit cantonal
 
 En complément de la présente loi, les cantons peuvent fixer des allocations plus élevées ainsi que d’autres genres d’allocations familiales; ils peuvent en outre percevoir des contributions spéciales en vue de leur financement.
 
-###### Art. 25[^71] Application de la LAFam[^72] et de la LAVS[^73] [^74]
+###### Art. 25[^74] Application de la LAFam[^75] et de la LAVS[^76] [^77]
 
-<sup>1</sup> Si la présente loi et la LPGA[^75] ne règlent pas l’exécution de manière exhaustive, les dispositions de la LAFam et de la LAVS sont applicables par analogie.[^76]
+<sup>1</sup> Si la présente loi et la LPGA[^78] ne règlent pas l’exécution de manière exhaustive, les dispositions de la LAFam et de la LAVS sont applicables par analogie.[^79]
 
-<sup>2</sup> L’art. 49*a* LAVS[^77] s’applique par analogie au traitement de données personnelles; l’art. 50*a*LAVS*,*y compris ses dérogations à la LPGA, s’applique par analogie à la communication de données.
+<sup>2</sup> L’art. 49*f* LAVS s’applique par analogie au traitement de données personnelles; l’art. 50*a* LAVS, y compris ses dérogations à la LPGA, s’applique par analogie à la communication de données.[^80]
 
 <sup>3</sup> La responsabilité pour les dommages causés par les organes de l’AVS définis à l’art. 49 LAVS est régie par l’art. 78 LPGA et par les art. 52, 70 et 71*a*LAVS.
 
-###### Art. 25a[^78] Dispositions transitoires relatives à la modification du 30 septembre 2022
+###### Art. 25a[^81] Dispositions transitoires relatives à la modification du 30 septembre 2022
 
-<sup>1</sup> La réserve pour le régime des allocations familiales aux travailleurs agricoles et aux agriculteurs indépendants visée à l’ancien art. 20, al. 1[^79], est dissoute à l’entrée en vigueur de la modification du 30 septembre 2022.
+<sup>1</sup> La réserve pour le régime des allocations familiales aux travailleurs agricoles et aux agriculteurs indépendants visée à l’ancien art. 20, al. 1[^82], est dissoute à l’entrée en vigueur de la modification du 30 septembre 2022.
 
 <sup>2</sup> Les fonds de la réserve sont versés aux cantons sans intérêt dans les deux ans qui suivent l’entrée en vigueur de cette modification.
 
@@ -284,45 +288,48 @@ En complément de la présente loi, les cantons peuvent fixer des allocations pl
 [^35]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^36]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^37]: RS 220
-[^38]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 (RO 2005 1429; FF 2002 6998, 2003 1032 2595). Nouvelle teneur selon l’annexe ch. 4 de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
+[^38]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 (RO 2005 1429; FF 2002 6998, 2003 1032 2595). Nouvelle teneur selon l’annexe ch. 4 de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
 [^39]: Abrogés par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^40]: RS 831.10
 [^41]: RS 830.1
 [^42]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^43]: Abrogé par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, avec effet au 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^44]: RS 831.10
-[^45]: RS 831.10
-[^46]: Abrogé par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^47]: RS 831.10
-[^48]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
-[^49]: RS 830.1
-[^50]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^51]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le 1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
+[^45]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^46]: RS 831.10
+[^47]: Abrogé par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^48]: RS 831.10
+[^49]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
+[^50]: RS 830.1
+[^51]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^52]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le 1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
-[^53]: Abrogé par le ch. I de la LF du 30 sept. 2022, avec effet au 1er juil. 2023 (RO 2023 192; FF 2022 393).
-[^54]: Nouvelle teneur selon le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-[^55]: Abrogé par le ch. I de la LF du 30 sept. 2022, avec effet au 1er juil. 2023 (RO 2023 192; FF 2022 393).
-[^56]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^57]: RS 830.1
-[^58]: RS 831.10
-[^59]: Nouvelle teneur selon l’annexe ch. 114 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^60]: RS 831.10
-[^61]: Introduit par le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-[^62]: Nouvelle teneur selon l’annexe ch. 9 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
-[^63]: RS 0.142.112.681
-[^64]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
-[^65]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
-[^66]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
-[^67]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
-[^68]: RS 0.632.31
-[^69]: Anciennement V.
-[^70]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^71]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-[^72]: RS 836.2
-[^73]: RS 831.10
-[^74]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^75]: RS 830.1
-[^76]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^77]: Voir actuellement l’art. 49b.
-[^78]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er juil. 2023 (RO 2023 192; FF 2022 393).
-[^79]: RO 1952 843
+[^53]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le 1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
+[^54]: Introduit par l’annexe ch. 7 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^55]: RS 831.10
+[^56]: Abrogé par le ch. I de la LF du 30 sept. 2022, avec effet au 1er juil. 2023 (RO 2023 192; FF 2022 393).
+[^57]: Nouvelle teneur selon le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+[^58]: Abrogé par le ch. I de la LF du 30 sept. 2022, avec effet au 1er juil. 2023 (RO 2023 192; FF 2022 393).
+[^59]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^60]: RS 830.1
+[^61]: RS 831.10
+[^62]: Nouvelle teneur selon l’annexe ch. 114 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^63]: RS 831.10
+[^64]: Introduit par le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+[^65]: Nouvelle teneur selon l’annexe ch. 9 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
+[^66]: RS 0.142.112.681
+[^67]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
+[^68]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
+[^69]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
+[^70]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
+[^71]: RS 0.632.31
+[^72]: Anciennement V.
+[^73]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^74]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+[^75]: RS 836.2
+[^76]: RS 831.10
+[^77]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^78]: RS 830.1
+[^79]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^80]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^81]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er juil. 2023 (RO 2023 192; FF 2022 393).
+[^82]: RO 1952 843
