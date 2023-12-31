@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.121"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/144.121/versions/2160/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.121/versions/4271/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4181"
 format: "lexwork"
 ---
@@ -13,41 +13,41 @@ format: "lexwork"
 
 Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bau- und Umweltschutzdirektion
 
-Vom 07.02.2018 (Stand 01.01.2018)
+Vom 07.02.2018 (Stand 01.01.2024)
 
-Die Vorsteherin der Bau- und Umweltschutzdirektion des Kantons Basel-Landschaft,
+Die Bau- und Umweltschutzdirektion des Kantons Basel-Landschaft,
 
-gestützt auf § 48 Absatz 1 der Finanzhaushaltsverordnung vom 14. November 2017[^1] (Vo FHG),
+gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung (Vo FHG) vom 14. November 2017[^1],
 
 beschliesst:
 
 ###### § 1 Allgemeine Zuständigkeiten[^2] (§ 38 Abs. 1 Vo FHG)
 
-<sup>1</sup> Die Vorsteherin oder der Vorsteher der Bau- und Umweltschutzdirektion («Direktion») ist zuständig für die Bewilligung:
+<sup>1</sup> Die Vorsteherin oder der Vorsteher der Bau- und Umweltschutzdirektion («Direktion») ist zuständig für die Bewilligung von:
 
-- a. von einmaligen Ausgaben von CHF 200'000 bis CHF 300‘000,
-- b. von wiederkehrenden Ausgaben von CHF 80'000 bis CHF 100‘000,
-- c. von einmaligen Ausgaben gemäss § 38 Absatz 1 Buchstabe b. Vo FHG von CHF 300'000 bis CHF 500‘000.
+- a. einmaligen Ausgaben von CHF 200'000.– bis CHF 300‘000.–;
+- b. wiederkehrenden Ausgaben von CHF 80'000.– bis CHF 100‘000.–;
+- c. einmaligen Ausgaben gemäss § 38 Abs. 1 Bst. b Vo FHG von CHF 300'000.– bis CHF 500‘000.–.
 
-<sup>2</sup> Die Bereichsleitenden der Direktion sind zuständig für die Bewilligung:
+<sup>2</sup> Die Bereichsleitenden der Direktion sind zuständig für die Bewilligung von:
 
-- a. von einmaligen Ausgaben von CHF 100'000 bis CHF 200'000,
-- b. von wiederkehrenden Ausgaben von CHF 50'000 bis CHF 80'000,
-- c. von einmaligen Ausgaben gemäss § 38 Absatz 1 Buchstabe b Vo FHG von CHF 100'000 bis CHF 300'000.
+- a. einmaligen Ausgaben von CHF 100'000.– bis CHF 200'000.–;
+- b. wiederkehrenden Ausgaben von CHF 50'000.– bis CHF 80'000.–;
+- c. einmaligen Ausgaben gemäss § 38 Abs. 1 Bst. b Vo FHG von CHF 100'000.– bis CHF 300'000.–.
 
-<sup>3</sup> Die Dienststellenleitenden der Direktion sind zuständig für die Bewilligung:
+<sup>3</sup> Die auf die Bereichsleitenden der Direktion nächstfolgende Hierarchiestufe ist zuständig für die Bewilligung von: \*
 
-- a. von einmaligen Ausgaben von CHF 50'000 bis CHF 100'000,
-- b. von wiederkehrenden Ausgaben von CHF 10'000 bis CHF 50'000.
+- a. einmaligen Ausgaben von CHF 50'000.– bis CHF 100'000.–;
+- b. wiederkehrenden Ausgaben von CHF 10'000.– bis CHF 50'000.–.
 
-<sup>4</sup> Die auf die Dienststellenleitenden nachfolgende Hierarchiestufe (in der Regel Abteilungsleitende) ist zuständig für die Bewilligung:
+<sup>4</sup> Die auf § 1 Abs. 3 nächstfolgende Hierarchiestufe ist zuständig für die Bewilligung von: \*
 
-- a. von einmaligen Ausgaben bis CHF 50'000,
-- b. von wiederkehrenden Ausgaben bis CHF 10'000.
+- a. einmaligen Ausgaben bis CHF 50'000.–;
+- b. wiederkehrenden Ausgaben bis CHF 10'000.–.
 
 ###### § 2 Besondere Zuständigkeiten (§ 39 Abs. 3 Vo FHG)
 
-<sup>1</sup> Der Vorsteher oder die Vorsteherin der Direktion ist zuständig für die Bewilligung der Ausgaben gemäss § 39 Absatz 3 Buchstaben b-d Vo FHG.
+<sup>1</sup> Der Vorsteher oder die Vorsteherin der Direktion ist zuständig für die Bewilligung der Ausgaben gemäss § 39 Abs. 3 Bst. b–d Vo FHG.
 
 ###### § 3 Unzulässige Weiterdelegation
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Sämtliche Ausgabenbewilligungen müssen nachvollziehbar dokumentiert werden. Das Generalsekretariat kann zur Dokumentation und Ablage Weisungen erlassen.
 
-###### § 5 Abrechnung (§ 48 Abs. 1 Bst. b Vo FHG)
+###### § 5 Abrechnung (§ 48 Abs. 2 Bst. b Vo FHG)
 
 <sup>1</sup> Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
 
@@ -72,12 +72,16 @@ GS 2018.016
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 07.02.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018.016 |
+| 07.11.2023 | 01.01.2024 | § 1 Abs. 3 | geändert | GS 2023.112 |
+| 07.11.2023 | 01.01.2024 | § 1 Abs. 4 | geändert | GS 2023.112 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 07.02.2018 | 01.01.2018 | Erstfassung | GS 2018.016 |
+| § 1 Abs. 3 | 07.11.2023 | 01.01.2024 | geändert | GS 2023.112 |
+| § 1 Abs. 4 | 07.11.2023 | 01.01.2024 | geändert | GS 2023.112 |
 
-[^1]: GS 2017.064, SGS 310.11
+[^1]: SGS 310.11
 [^2]: Alle Beträge unter § 1 verstehen sich inkl. Mehrwertsteuer (MWST) oder, falls die MWST effektiv abgerechnet wird, exkl. MWST.
