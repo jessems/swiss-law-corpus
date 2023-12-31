@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "631.33"
-title: "Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2022)"
+title: "Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung (ab Steuerperiode 2024)"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211898/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22069"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Pauschalierung von Berufsauslagen bei der Steuereinschätzung
 
 Verfügung der Finanzdirektion
 über die Pauschalierung von Berufsauslagen
-Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Ausund Weiterbildungsabzugs (ab Steuerperiode 2022)
-(vom 23. Juli 2021)1, 2
+Unselbstständigerwerbender bei der
+Steuereinschätzung (ab Steuerperiode 2024)
+(vom 3. Oktober 2023)1, 2
 Die Finanzdirektion verfügt:
-I. Unselbstständigerwerbende können als notwendige Berufsauslagen im Sinne von § 26 des Steuergesetzes vom 8. Juni 1997 (StG)3 ohne
-besonderen Nachweis geltend machen:
+I. Unselbstständigerwerbende können als notwendige Berufsauslagen im Sinne von § 26 StG3 ohne besonderen Nachweis geltend machen:
 1. Für Fahrten zwischen Wohn- und Arbeitsstätte:
 a. bei ständiger Benützung öffentlicher Verkehrsmittel (Bahn, Schiff, Strassenbahn,
 Autobus) . . . . . . . . . . . . . . . . . . . die notwendigen
@@ -31,14 +31,14 @@ oder Autos . . . . . . . . . . . . . . . . . . die Abonnementskosten des
 öffentlichen Verkehrsmittels
 Die Kosten für das private Motorfahrzeug können nur ausnahmsweise
 geltend gemacht werden:
-– wenn ein öffentliches Verkehrsmittel fehlt, d.h. wenn die Wohnoder Arbeitsstätte von der nächsten Haltestelle mindestens 1 km
+– wenn ein öffentliches Verkehrsmittel fehlt, d.h., wenn die Wohnoder Arbeitsstätte von der nächsten Haltestelle mindestens 1 km
 entfernt ist oder bei Arbeitsbeginn oder -ende kein öffentliches Verkehrsmittel fährt,
 – wenn sich mit dem privaten Motorfahrzeug eine Zeitersparnis von
 über einer Stunde (gemessen von der Haustüre zum Arbeitsplatz
 und zurück) ergibt,
 – soweit die steuerpflichtige Person auf Verlangen und gegen Entschädigung des Arbeitgebers das private Motorfahrzeug ständig während der Arbeitszeit benützt und für die Fahrten zwischen der Wohnund Arbeitsstätte keine Entschädigung erhält,
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 1
 
@@ -56,7 +56,7 @@ Für Hin- und Rückfahrt über Mittag sind in diesen Fällen höchstens
 Fr. 3200 im Jahr (Abzug für auswärtige Verpflegung gemäss Ziff. 2 unten) als Arbeitswegkosten abziehbar.
 Für Fahrten zwischen Wohn- und Arbeitsstätte, unter Einbezug der
 Fahrkosten bei auswärtigem Wochenaufenthalt, können höchstens
-Fr. 5000 im Jahr abgezogen werden.
+Fr. 5200 im Jahr abgezogen werden.
 Wird bei einer unentgeltlichen Nutzung eines Geschäftsfahrzeugs für
 Fahrten zwischen Wohn- und Arbeitsstätte sowie für weitere private
 Zwecke eine pauschale Fahrkostenberechnung (vgl. Zürcher Steuerbuch Nr. 17.1) vorgenommen, kann kein Abzug für Kosten für Fahrten
@@ -87,8 +87,7 @@ Der Schichtarbeit wird die gestaffelte (unregelmässige) Arbeitszeit gleichgeste
 Zeit zu Hause eingenommen werden können.
 Die vorstehenden Abzüge dürfen nicht kumuliert werden.
 3. Für weitere Berufsauslagen wie Berufskleider,
-Berufswerkzeuge (inkl. EDV-Hard- und -Software), Fachliteratur, privates Arbeitszimmer,
-Beiträge an Berufsverbände . . . . . . . . . . 3% des Nettolohns, mindestens
+Berufswerkzeuge (einschliesslich EDV-Hardund -Software), Fachliteratur, privates Arbeitszimmer, Beiträge an Berufsverbände . . . . . 3% des Nettolohns, mindestens
 jedoch Fr. 2000
 und höchstens
 Fr. 4000
@@ -107,9 +106,8 @@ berechnet.
 III. Soweit Berufsauslagen vom Arbeitgeber vergütet werden, steht
 der steuerpflichtigen Person kein Abzug zu.
 IV. Macht eine steuerpflichtige Person geltend, dass die tatsächlichen Auslagen die festgesetzten Pauschalen gemäss Ziff. I/3 und 4 übersteigen, sind die Berufsauslagen in vollem Umfang nachzuweisen.
-V. Steuerpflichtige haben der Steuererklärung ein vollständig und
-genau ausgefülltes Formular «Berufsauslagen» beizulegen.
-1. 1. 22 - 115
+
+1. 1. 24 - 123
 
 3
 
@@ -117,19 +115,13 @@ genau ausgefülltes Formular «Berufsauslagen» beizulegen.
 
 Pauschalierung von Berufsauslagen bei der Steuereinschätzung
 
-VI. Unselbstständigerwerbende können zudem im Formular «Berufsauslagen» für Kosten der berufsorientierten Aus- und Weiterbildung im Sinne von § 31 Abs. 1 lit. k StG ohne besonderen Nachweis
-Fr. 500 geltend machen. Die Summe aus diesem Betrag und den Berufsauslagen ist in Ziff. 11 der Steuererklärung geltend zu machen.
-Machen Unselbstständigerwerbende jedoch höhere Kosten der berufsorientierten Aus- und Weiterbildung als Fr. 500 geltend, sind diese
-in vollem Umfang nachzuweisen. In diesem Falle sind die Kosten im
-Formular «Aus- und Weiterbildung» auszuweisen und ist der Abzug in
-Ziff. 16.2 der Steuererklärung geltend zu machen; im Formular «Berufsauslagen» bzw. in Ziff. 11 der Steuererklärung kann diesfalls kein Abzug von Fr. 500 geltend gemacht werden.
-VII. Diese Verfügung gilt ab der Steuerperiode 2022. Sie ersetzt auf
-diesen Zeitpunkt die Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2018) vom 19. April 2018.
+V. Diese Verfügung gilt ab der Steuerperiode 2024. Sie ersetzt auf
+diesen Zeitpunkt die Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2022) vom 23. Juli 2021.
 
 1
 
-OS 76, 433; Begründung siehe ABl 2021-08-27.
-Inkrafttreten: 1. Januar 2022.
+OS 78, 487; Begründung siehe ABl 2023-10-13.
+Inkrafttreten: 1. Januar 2024.
 3 LS 631.1.
 2
 
