@@ -1,48 +1,50 @@
 ---
 jurisdiction: "ZG"
 number: "861.514"
-title: "Reglement über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung"
+title: "Reglement über die Eigenleistungen im Rahmen des Gesetzes über Leistungen für Menschen mit Behinderung und Betreuungsbedarf"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/2402/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/2515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21289"
 format: "lexwork"
 ---
 
 861.514
 
-Reglement<br>über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung
+Reglement<br>über die Eigenleistungen im Rahmen des Gesetzes über Leistungen für Menschen mit Behinderung und Betreuungsbedarf \*
 
-Vom 2. Februar 2011 (Stand 1. Januar 2023)
+(Reglement Eigenleistung, RegE)
+
+Vom 2. Februar 2011 (Stand 1. Januar 2024)
 
 Die Direktion des Innern des Kantons Zug,
 
-gestützt auf § 25 des Gesetzes über soziale Einrichtungen (SEG) vom 26. August 2010[^1] und § 30 der Verordnung zum Gesetz über soziale Einrichtungen (SEV) vom 16. November 2010[^2],
+gestützt auf § 4 Abs. 2 Bst. i und § 30 des Gesetzes über Leistungen für Menschen mit Behinderung und Betreuungsbedarf (LBBG) vom 6. Juli 2023[^1] und § 34 der Verordnung über Leistungen für Menschen mit Behinderung und Betreuungsdarf (LBBV) vom 28. November 2023[^2], \*
 
-verfügt:
+beschliesst:
 
 ###### § 1 Zweck
 
 <sup>1</sup> Dieses Reglement bestimmt die Eigenleistung und deren Herabsetzung bei Abwesenheit von:
 
-- a) Erwachsenen mit Aufenthalt in einer Tages- oder Beschäftigungsstätte;
+- a) \* …
 - b) \* Erwachsenen mit Anspruch auf Ergänzungsleistungen mit Aufenthalt in einer stationären Einrichtung;
 - c) \* Minderjährigen bis zum Ende der Schulberechtigung mit Aufenthalt in einer stationären Einrichtung;
-- d) \* Minderjährigen nach Abschluss der Schulberechtigung und Erwachsenen ohne Anspruch auf Ergänzungsleistungen mit Aufenthalt in einer stationären Einrichtung in Form von Pauschalbeträgen.
+- d) \* Minderjährigen nach Abschluss der Schulberechtigung und Erwachsenen ohne Anspruch auf Ergänzungsleistungen mit Aufenthalt in einer stationären Einrichtung.
 - e) \* …
 
-<sup>2</sup> Für die Arbeit in Werkstätten (sog. Tagesstruktur mit Lohn) sowie für den Besuch einer Tages- oder Beschäftigungsstätte (sog. Tagesstruktur ohne Lohn) durch Personen, die nicht in der gleichen Einrichtung wohnen, wird keine Eigenleistung erhoben. \*
+<sup>2</sup> Für die Arbeit in Tagesstrukturen mit Lohn sowie für den Besuch einer Tagesstruktur ohne Lohn durch Personen, die nicht in der gleichen Einrichtung wohnen, wird keine Eigenleistung erhoben. \*
 
 <sup>3</sup> Individuelle Nebenkosten, die im Rahmen eines Aufenthalts in einer stationären Einrichtung anfallen, werden der betreuten Person zusätzlich zur Eigenleistung in Rechnung gestellt.
 
-<sup>4</sup> Bei einem Aufenthalt in einer stationären Einrichtung mit gleichzeitiger Nutzung einer Tages- oder Beschäftigungsstätte (sog. Tagesstruktur ohne Lohn) der gleichen Einrichtung werden die jeweiligen Aufenthaltskosten zusammengezählt und die Eigenleistung wird von diesem Gesamtbetrag erhoben. \*
+<sup>4</sup> Bei einem Aufenthalt in einer stationären Wohneinrichtung mit gleichzeitiger Nutzung einer Tagesstruktur ohne Lohn der gleichen Einrichtung werden die jeweiligen Aufenthaltskosten zusammengezählt und die Eigenleistung wird von diesem Gesamtbetrag erhoben. \*
 
 ###### § 1a \* Geltungsbereich
 
-<sup>1</sup> Dieses Reglement gilt für Aufenthalte in einer:
+<sup>1</sup> Dieses Reglement gilt für Aufenthalte in stationären Einrichtungen, die nach dem LBBG[^3] finanziert werden. \*
 
-- a) Tages- oder Beschäftigungsstätte (von der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)[^3] anerkannte Tages- oder Beschäftigungsstätte sowie Tages- oder Beschäftigungsstätte gemäss § 28 der Verordnung zum Gesetz über soziale Einrichtungen[^4]);
-- b) stationären Einrichtung (von der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)[^5] anerkannte Einrichtung sowie Einrichtung gemäss § 28 der Verordnung zum Gesetz über soziale Einrichtungen[^6]).
+- a) \* …
+- b) \* …
 
 ###### § 2 Abwesenheit
 
@@ -80,7 +82,7 @@ verfügt:
 
 ###### § 9 \* Übergangsbestimmung
 
-<sup>1</sup> Für die vor dem 1. Januar 2023 verfügten individuellen Kostenübernahmegarantien (KÜG), gelangen ab 1. Januar 2023 die Eigenleistungen und deren Herabsetzungen bei Abwesenheiten gemäss dem vorliegenden Reglement zur Anwendung. \*
+<sup>1</sup> Für die vor dem 1. Januar 2024 verfügten individuellen Kostenübernahmegarantien (KÜG), gelangen ab 1. Januar 2024 die Eigenleistungen und deren Herabsetzungen bei Abwesenheiten gemäss dem vorliegenden Reglement zur Anwendung. \*
 
 GS 31, 49
 
@@ -125,24 +127,43 @@ GS 31, 49
 | 14.12.2022 | 01.01.2023 | § 4 Abs. 1a | geändert | GS 2022/072 |
 | 14.12.2022 | 01.01.2023 | § 8 | aufgehoben | GS 2022/072 |
 | 14.12.2022 | 01.01.2023 | § 9 Abs. 1 | geändert | GS 2022/072 |
+| 15.12.2023 | 01.01.2024 | Erlasstitel | geändert | GS 2023/080 |
+| 15.12.2023 | 01.01.2024 | Ingress | geändert | GS 2023/080 |
+| 15.12.2023 | 01.01.2024 | § 1 Abs. 1, a) | aufgehoben | GS 2023/080 |
+| 15.12.2023 | 01.01.2024 | § 1 Abs. 1, d) | geändert | GS 2023/080 |
+| 15.12.2023 | 01.01.2024 | § 1 Abs. 2 | geändert | GS 2023/080 |
+| 15.12.2023 | 01.01.2024 | § 1 Abs. 4 | geändert | GS 2023/080 |
+| 15.12.2023 | 01.01.2024 | § 1a Abs. 1 | geändert | GS 2023/080 |
+| 15.12.2023 | 01.01.2024 | § 1a Abs. 1, a) | aufgehoben | GS 2023/080 |
+| 15.12.2023 | 01.01.2024 | § 1a Abs. 1, b) | aufgehoben | GS 2023/080 |
+| 15.12.2023 | 01.01.2024 | § 9 Abs. 1 | geändert | GS 2023/080 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.02.2011 | 01.01.2011 | Erstfassung | GS 31, 49 |
+| Erlasstitel | 15.12.2023 | 01.01.2024 | geändert | GS 2023/080 |
+| Ingress | 15.12.2023 | 01.01.2024 | geändert | GS 2023/080 |
+| § 1 Abs. 1, a) | 15.12.2023 | 01.01.2024 | aufgehoben | GS 2023/080 |
 | § 1 Abs. 1, b) | 19.12.2018 | 01.01.2019 | geändert | GS 2019/008 |
 | § 1 Abs. 1, c) | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
 | § 1 Abs. 1, c) | 19.12.2018 | 01.01.2019 | geändert | GS 2019/008 |
 | § 1 Abs. 1, d) | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
 | § 1 Abs. 1, d) | 19.12.2018 | 01.01.2019 | geändert | GS 2019/008 |
+| § 1 Abs. 1, d) | 15.12.2023 | 01.01.2024 | geändert | GS 2023/080 |
 | § 1 Abs. 1, e) | 19.12.2012 | 01.01.2013 | aufgehoben | GS 2013/002 |
 | § 1 Abs. 2 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
 | § 1 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | GS 2015/001 |
 | § 1 Abs. 2 | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
+| § 1 Abs. 2 | 15.12.2023 | 01.01.2024 | geändert | GS 2023/080 |
 | § 1 Abs. 4 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
 | § 1 Abs. 4 | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
+| § 1 Abs. 4 | 15.12.2023 | 01.01.2024 | geändert | GS 2023/080 |
 | § 1a | 19.12.2018 | 01.01.2019 | eingefügt | GS 2019/008 |
+| § 1a Abs. 1 | 15.12.2023 | 01.01.2024 | geändert | GS 2023/080 |
+| § 1a Abs. 1, a) | 15.12.2023 | 01.01.2024 | aufgehoben | GS 2023/080 |
+| § 1a Abs. 1, b) | 15.12.2023 | 01.01.2024 | aufgehoben | GS 2023/080 |
 | § 2 Abs. 1 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
 | § 2 Abs. 3 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
 | § 3 | 14.12.2022 | 01.01.2023 | aufgehoben | GS 2022/072 |
@@ -167,10 +188,8 @@ GS 31, 49
 | § 9 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | GS 2019/008 |
 | § 9 Abs. 1 | 21.12.2020 | 01.01.2021 | geändert | GS 2020/097 |
 | § 9 Abs. 1 | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
+| § 9 Abs. 1 | 15.12.2023 | 01.01.2024 | geändert | GS 2023/080 |
 
 [^1]: BGS 861.5
 [^2]: BGS 861.512
-[^3]: BGS 861.52
-[^4]: BGS 861.512
-[^5]: BGS 861.52
-[^6]: BGS 861.512
+[^3]: BGS 861.5
