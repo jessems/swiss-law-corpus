@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.09"
 title: "Contrat-type de travail de l’agriculture"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225235/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234839/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31520"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 1er janvier 2024
 
 Contrat-type de travail de
 l’agriculture
@@ -132,45 +132,44 @@ fr./h.
 
 Personnel qualifié porteur
 d’un CFC ou d’un titre
-équivalent
+équivalent (durée de
+formation équivalente)
 
-3 997,50
+4 050,15
 
-3 690,00
+3 738,60
 
-20,50
+20,77
 
 Personnel qualifié porteur
 d’une AFP ou d'un titre
-équivalent
+équivalent (durée de
+formation équivalente)
 
-3 652,35
+3 701,10
 
-3 371,40
+3 416,40
 
-18,73
+18,98
 
 Personnel sans qualification
 
-3 439,80
-
-3 175,20
-
-17,64(5)
-
+3 484,65
+3 216,60
+17,87(6)
 2 La pause du matin est incluse dans le salaire mensuel; la pause de midi et la pause de l’après-midi ne sont
-
 pas payées. La pause du matin est payée à part au personnel engagé à l’heure.
 3 Le travailleur ne peut prétendre à sa collocation dans l’une des deux premières catégories (a et b) qu’à partir
 du jour où il a remis à l’employeur toutes les attestations nécessaires.
 4 Les montants ci-dessus comprennent le salaire en nature pour le logement et pour la nourriture. S’il est logé
 ou nourri par l’employeur, le travailleur reçoit en espèces la différence entre ces montants et la valeur du
 logement ou de la nourriture selon les normes AVS en vigueur, rappelées en annexe au présent contrat-type.
-5 En outre, l’employeur verse à ses travailleurs une augmentation s’élevant au minimum à :
-60 francs par mois après 1 année dans l’entreprise;
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
+5 En outre, l’employeur verse à ses travailleurs une augmentation s’élevant au minimum à :
+
+60 francs par mois après 1 année dans l’entreprise;
 100 francs par mois après 2 années dans l’entreprise;
 150 francs par mois après 3 années dans l’entreprise;
 180 francs par mois après 4 années dans l’entreprise;
@@ -222,21 +221,31 @@ En cas de service militaire, civil ou dans la protection civile en Suisse, l’e
 la différence entre les prestations d’assurance et les 4/5 du salaire, pendant 3 semaines au cours de la première
 année de service, 1 mois après 1 an de service, 2 mois après 2 ans de service, 3 mois après 5 ans de service
 et 4 mois après 10 ans de service.
-Art. 14
+Art. 14(6)
+
 Protection de la personnalité (art. 328 CO)
+Protection psychique
 1 L’employeur doit occuper le travailleur conformément à sa formation et à ses aptitudes.
 2 Il s’interdit tout acte de discrimination.
+Protection physique
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
+3 Pour protéger la santé physique du personnel, l'employeur est tenu de prendre toutes
+
+les mesures dont
+l'expérience a démontré la nécessité et que l'état de la technique permet d'appliquer.
+4 Lorsqu'un travail doit être exécuté sous une forte chaleur ou par grand froid, l'employeur doit prendre les
+mesures indispensables pour protéger le personnel contre les effets néfastes de ces conditions sur sa santé et
+sa sécurité. L'employeur tient compte des mesures publiées sur le site Internet de l'Etat de Genève, dont les
+directives établies par l'office cantonal de l'inspection et des relations du travail.
 Art. 15
 Repos hebdomadaire (art. 329 CO)
 1 Le travailleur est en congé hebdomadaire le samedi après-midi dès 12 h et le dimanche.
 2 S’il ne peut être régulièrement accordé le dimanche, le jour de congé doit coïncider avec un dimanche au
 moins 2 fois par mois. Une fois par mois, un samedi entier est accolé au dimanche.
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 3 Le repos hebdomadaire des bergers est d’un jour et demi par semaine, dont au moins 1 dimanche par mois.
 4 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en
-
 vigueur.
 Art. 16
 Jours fériés et chômé
@@ -262,13 +271,13 @@ Absences justifiées
 1 En plus des jours fériés, l’employeur accorde au personnel concerné, sans réduction du salaire :(5)
 a) 3 jours de congé en cas de mariage du travailleur ou d'enregistrement de partenariat;
 b) 3 jours de congé lors de la naissance ou de l'adoption d’un enfant, si les conditions d'un congé maternité,
-paternité ou adoption au sens de l'alinéa 4 ne sont pas réalisées;(5)
+paternité ou adoption au sens de l'alinéa 4 ne sont pas réalisées; (5)
 c) 3 jours de congé en cas de décès du conjoint, du partenaire enregistré, d’un père, d’une mère ou d’un
 enfant;
 d) 2 jours de congé en cas de décès d’un frère, d’une sœur ou de leur conjoint, des grands-parents, ainsi que
 des beaux-parents;
 e) 1 jour de congé en cas de décès d’un oncle ou d’une tante;
-i) 1 jour de congé par an en cas de déménagement.
+f) 1 jour de congé par an en cas de déménagement.
 2 Lorsque le mariage, l'enregistrement de partenariat, la naissance ou les obsèques ont lieu à l’étranger et que
 le voyage en train, simple course, dure plus de 8 heures, l’employeur accorde un jour de congé payé
 supplémentaire.
@@ -284,6 +293,9 @@ Vacances (art. 329a CO)
 1 La durée des vacances annuelles payées obligatoires est de :
 a) 5 semaines jusqu’à l’âge de 20 ans révolus;
 b) 4 semaines dès l’âge de 20 ans;
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 c) 5 semaines après 20 ans de service;
 d) 5 semaines après l’âge de 50 ans révolus.(1)
 2 Pendant les vacances, le travailleur a droit à son salaire en espèces et à une indemnité équitable en
@@ -298,13 +310,8 @@ Pendant le temps d’essai (art. 335b CO)
 Les deux premiers mois de service sont considérés comme temps d’essai, durant lequel chaque partie peut
 résilier le contrat moyennant un délai de congé de 5 jours civils nets.
 Art. 20
-
 Après le temps d’essai (art. 335c CO)
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 1 Après le temps d’essai, le contrat peut être dénoncé de part et d’autre moyennant un délai de congé d’un mois
-
 pour la fin d’un mois durant la première année de service; de deux mois pour la fin d’un mois de la deuxième à
 la neuvième année de service; de trois mois pour la fin d’un mois ultérieurement.
 2 Le congé doit être donné par écrit. Il est néanmoins valable si l’auteur prouve que le destinataire en a
@@ -340,7 +347,8 @@ Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe
-Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
+Les normes AVS sont tirées de l'article 11 RAVS
+(https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/fr#a11)
 Au 1er janvier 2013, les montants sont les suivants :
 Par jour
 
@@ -354,6 +362,20 @@ RSG
 
 Intitulé
 
+3,50 fr.
+10,00 fr.
+8,00 fr.
+11,50 fr.
+33,00 fr.
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 J 1 50.09 CTT de l’agriculture
 a. contrat-type édicté par la Chambre des
 relations collectives de travail
@@ -366,18 +388,9 @@ Modifications :
 1. n.t. : 5/1, 5/2, 18/1d
 2. n. : (d. : 8/9 >> 8/10) 8/9
 3. n.t. : 8/1c
-
-3,50 fr.
-10,00 fr.
-8,00 fr.
-11,50 fr.
-33,00 fr.
-
-Date
-d'adoption
-
-Entrée en
-vigueur
+4. n. : 1A, 17/5, 23/2; n.t. : 1, 5/1, 6, 8/1
+5. n.t. : 8/1, 17/1 phr. 1, 17/1b, 17/4, 17/5
+6. n.t. : 8/1, 14
 
 13.12.2011
 
@@ -386,20 +399,15 @@ vigueur
 18.12.2012
 13.05.2016
 15.12.2020
+17.12.2021
+15.12.2022
+14.12.2023
 
 01.01.2013
 01.06.2016
 01.01.2021
-Source SILGENEVE PUBLIC, 5
-
-rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
-4. n. : 1A, 17/5, 23/2; n.t. : 1, 5/1, 6, 8/1
-5. n.t. : 8/1, 17/1 phr. 1, 17/1b, 17/4, 17/5
-
-17.12.2021
-15.12.2022
-
 01.01.2022
 01.01.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 6
