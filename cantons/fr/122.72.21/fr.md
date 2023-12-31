@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231295/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Ordonnance relative à la classification des fonctions du
 personnel de l'Etat
-du 29.11.2022 (version entrée en vigueur le 01.08.2023)
+du 29.11.2022 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu le règlement du 17 décembre 2002 du personnel de l'Etat (RPers);
@@ -113,7 +113,7 @@ Formation)
 3 00 ENSEIGNEMENT
 3 10 Ecoles primaires
 3 20 Ecoles du cycle d'orientation (CO)
-3 30 Ecoles professionnelles initiales
+3 30 Ecoles professionnelles (EP)
 3 35 Ecoles supérieures (ES)
 3 40 Hautes écoles spécialisées (HEG-FR, HETS-FR, HEIA-FR,
 HEdS-FR)
@@ -172,7 +172,7 @@ CRS Croix-Rouge suisse
 DSS Ecoles du degré secondaire supérieur
 ECAS Etablissement cantonal des assurances sociales
 EDFR Etablissement de détention fribourgeois
-EP Ecole professionnelle
+EP Ecoles professionnelles
 EPD Etudes postdiplômes
 EPF/universitaire Ecole polytechnique fédérale/universitaire
 4
@@ -220,11 +220,11 @@ classification existant au moment de l'évaluation.
 
 5
 
+122.72.21
+
 Personnel de l'Etat, classification des fonctions – O
 
 A2
-
-122.72.21
 
 ANNEXE 2 – Classification des fonctions: tableau de classification
 (art. 2)
@@ -244,7 +244,9 @@ Codes
 
 Fonctions
 
-Classes Statut
+Classes
+
+Statut
 
 1 10 010 Aide de bureau
 
@@ -286,10 +288,8 @@ c
 
 m
 
-1 10 160 Collaborateur/trice administratif/ve du Registre foncier
-
-10–12
-
+1 10 160 Collaborateur/trice administratif/ve du Registre fon- 10–12
+cier
 1 10 170 Collaborateur/trice administratif/ive
 
 12–14
@@ -306,17 +306,23 @@ c
 
 18–20
 
-1 10 210 Chef/fe de bureau
+1 10 210 …
 
-13–15
+…
 
-1 10 230 Adjoint/e du/de la chef/fe de section
+…
 
-14–18
+1 10 230 …
 
-1 10 250 Adjoint/e du/de la chef/fe de secteur
+…
 
-14–18
+…
+
+1 10 250 …
+
+…
+
+…
 
 1 10 280 Officier/ière de l'état civil
 
@@ -324,23 +330,33 @@ c
 
 m
 
-1 10 290 Chef/fe d'office de l'état civil régional
+1 10 290 …
 
-16
+…
 
-c
+…
 
-1 10 330 Adjoint/e administratif/ive
+1 10 320 Chef/fe de groupe
 
-16–22
+12–20 (22*)
 
-1 10 350 Chef/fe de section
+1 10 330 …
 
-18–24
+…
 
-1 10 370 Chef/fe de secteur
+…
 
-18–24
+1 10 350 …
+
+…
+
+…
+
+1 10 370 …
+
+…
+
+…
 
 1 10 410 Collaborateur/trice scientifique
 
@@ -354,16 +370,6 @@ c
 
 c
 
-1 10 450 Economiste
-
-20–24
-
-c
-
-1 10 490 Adjoint/e du/de la chef/fe de service
-
-16–26
-
 6
 
 122.72.21
@@ -373,20 +379,43 @@ Codes
 
 Fonctions
 
-Classes Statut
+Classes
 
-1 10 510 Adjoint/e du/de la directeur/trice (pour les établissements 23–26
-selon l'article 2 RPers)
+Statut
+
+1 10 450 Economiste
+
+20–24
+
+c
+
+1 10 480 Adjoint/e de cadre
+
+12–26
+
+1 10 490 …
+
+…
+
+…
+
+1 10 510 Adjoint/e du/de la directeur/trice (pour les établisse- 23–26
+ments selon l'article 2 RPers)
+1 10 520 Cadre B
+
+20–26 (28*)
+
 1 10 570 Chef/fe de service adjoint/e
 
 25–32
 
 m
 
-1 10 590 Directeur/trice adjoint/e (pour les établissements selon
-l'article 2 RPers)
+1 10 590 Directeur/trice adjoint/e (pour les établissements se- 27–30
+lon l'article 2 RPers)
+1 10 620 Cadre A
 
-27–30
+26–28 (30*)
 
 1 10 630 Conservateur/trice du Registre foncier
 
@@ -408,13 +437,19 @@ l'article 2 RPers)
 
 24–36
 
-1 10 720 Directeur/trice d'une institution culturelle
+m
 
-28–30
+1 10 720 …
 
-1 10 725 Directeur/trice adjoint/e d'une institution culturelle
+…
 
-25–28
+…
+
+1 10 725 …
+
+…
+
+…
 
 1 10 730 Secrétaire général/e
 
@@ -422,26 +457,28 @@ l'article 2 RPers)
 
 m
 
-1 10 750 Directeur/trice (pour les établissements selon l'article 2
-RPers)
+1 10 750 Directeur/trice (pour les établissements selon l'article 2 RPers)
 
 28–36
 
 m
 
-1 10 770 Administrateur/trice (pour les établissements selon l'article 2 RPers)
+1 10 770 Administrateur/trice (pour les établissements selon
+l'article 2 RPers)
 
 30–34
 
 1 10 790 Lieutenant/e de préfet
 
-25–28
+28–30
 
 m
 
-m
+* Classe d'exception
+1 20
 
-1 20 Traduction
+Traduction
+
 Art. A2-2
 1
 La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Traduction»:
@@ -463,27 +500,32 @@ Traducteur/trice
 
 22
 
-1 20 050
-
-Chef/fe traducteur/trice
-
-26–28
-
-Statut
-
 m
 
-1 30 Comptabilité – Caisse – Contrôle financier
-Art. A2-3
-La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Comptabilité – Caisse –
-Contrôle financier»:
-1
+1 20 050
+
+…
+
+…
+
+…
 
 7
+
+Statut
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – O
+
+1 30
+
+Comptabilité – Caisse – Contrôle financier
+
+Art. A2-3
+1
+La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Comptabilité – Caisse –
+Contrôle financier»:
 Codes
 
 Fonctions
@@ -524,17 +566,24 @@ m
 
 1 30 130
 
-Chef/fe comptable
+…
 
-18–22
+…
+
+…
 
 1 30 150
 
-Chef/fe de la comptabilité générale de l'Etat
+…
 
-29–30
+…
 
-1 40 Taxation – Contrôle – Révision
+…
+
+1 40
+
+Taxation – Contrôle – Révision
+
 Art. A2-4
 1
 La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Taxation – Contrôle – Révision»:
@@ -574,27 +623,33 @@ Réviseur/e
 
 19–23
 
+c
+
 1 40 170
 
-Chef/fe de secteur adjoint/e SCC
+…
 
-20–25
+…
+
+…
 
 1 40 190
 
-Chef/fe de secteur SCC
+…
 
-24–27
+…
+
+…
 
 1 40 210
 
-Chef/fe de section SCC
+…
 
-28–29
+…
+
+…
 
 1 50
-
-c
 
 Archives – Bibliothèques – Médiathèques
 
@@ -602,6 +657,12 @@ Art. A2-5
 1
 La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Archives – Bibliothèques –
 Médiathèques»:
+
+8
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
 Codes
 
 Fonctions
@@ -644,17 +705,11 @@ c
 
 1 50 190
 
-Chef/fe de secteur/d'unité
+…
 
-22–24
+…
 
-c
-
-8
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
+…
 
 1 55
 
@@ -681,9 +736,11 @@ m
 
 1 55 050
 
-Chef/fe de groupe ORP
+…
 
-20–22
+…
+
+…
 
 1 60
 
@@ -726,50 +783,21 @@ Conseiller/ère en réadaptation professionnelle
 
 22
 
-m
+2 00
 
-2 00 SÉCURITÉ – JUSTICE
+SÉCURITÉ – JUSTICE
+
 2 10
 
 Justice
+
+m
 
 Art. A2-8
 1
 La classification des fonctions du personnel de l'Etat du domaine «Sécurité
 – Justice» est la suivante pour le sous-domaine «Justice»:
-Codes
-
-Fonctions
-
-Classes Statut
-
-2 10 010 Substitut/e à l'Office des poursuites
-
-16–20
-
-2 10 020 Huissier/ière à l'Office des poursuites
-
-14
-
-2 10 040 Huissier/ière-chef/fe de secteur à l'Office des poursuites
-
-15
-
-2 10 060 Huissier/ière à l'Office des faillites
-
-11
-
-2 10 070 Substitut/e à l'Office des faillites
-
-20
-
-2 10 090 Préposé/e à l'Office des poursuites
-
-22–26
-
 9
-
-m
 
 122.72.21
 
@@ -778,35 +806,87 @@ Codes
 
 Fonctions
 
-Classes Statut
+Classes
 
-2 10 110 Greffier/ière de 1 instance
+2 10 010
+
+Substitut/e à l'Office des poursuites
+
+16–20
+
+2 10 020
+
+Huissier/ière à l'Office des poursuites
+
+14
+
+2 10 040
+
+…
+
+…
+
+2 10 060
+
+Huissier/ière à l'Office des faillites
+
+11
+
+2 10 070
+
+Substitut/e à l'Office des faillites
+
+20
+
+2 10 090
+
+Préposé/e à l'Office des poursuites
+
+22–26
+
+m
+
+2 10 110
+
+re
+
+Greffier/ière de 1 instance
 
 21–24
 
-2 10 120 Greffier/ière-chef/fe de 1re instance
+m
+
+2 10 120
+
+Greffier/ière-chef/fe de 1re instance
 
 25–27
 
-2 10 130 Greffier/ière au Tribunal cantonal
+2 10 130
+
+Greffier/ière au Tribunal cantonal
 
 23–24
 
-2 10 220 Greffier/ière-rapporteur/e au Tribunal cantonal
+2 10 220
+
+Greffier/ière-rapporteur/e au Tribunal cantonal
 
 26–29
 
-2 10 320 Magistrat/e de 1 instance
-
-33
-
-re
-
-re
+2 10 320
 
 2 20
 
-m
+re
+
+Magistrat/e de 1 instance
+
+Statut
+
+…
+
+33
 
 Gendarmerie
 
@@ -922,6 +1002,21 @@ Chef/fe de région
 
 26–28
 
+10
+
+m
+
+m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Codes
+
+Fonctions
+
+Classes
+
 2 20 490
 
 Chef/fe de corps adjoint/e
@@ -934,17 +1029,9 @@ Chef/fe de corps
 
 30–32
 
-10
-
-m
-
-m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-
 2 30
+
+Statut
 
 Sûreté
 
@@ -1081,6 +1168,16 @@ Agent/e spécialisé/e
 Chef/fe de groupe
 
 18–20
+11
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Codes
+
+Fonctions
+
+Classes
 
 2 35 230
 
@@ -1105,17 +1202,6 @@ Chef/fe de section
 Officier/ière spécialisé/e
 
 24–26
-
-11
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Codes
-
-Fonctions
-
-Classes
 
 2 35 470
 
@@ -1185,11 +1271,10 @@ Chef/fe de division
 Sécurité civile et militaire (SCM)
 
 Art. A2-13
+1
 La classification des fonctions du personnel de l'Etat du domaine «Sécurité
 – Justice» est la suivante pour le sous-domaine «Sécurité civile et militaire
 (SCM)»:
-1
-
 Codes
 
 Fonctions
@@ -1198,7 +1283,7 @@ Classes
 
 Statut
 
-2 50 010
+2 50 020
 
 Instructeur/trice PC
 
@@ -1206,7 +1291,16 @@ Instructeur/trice PC
 
 c
 
-3 00 ENSEIGNEMENT
+12
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+
+3 00
+
+ENSEIGNEMENT
+
 3 10
 
 Ecoles primaires
@@ -1229,19 +1323,6 @@ Enseignant/e primaire 1H–2H
 18
 
 m
-
-12
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Codes
-
-Fonctions
-
-Classes
-
-Statut
 
 3 10 030
 
@@ -1325,41 +1406,48 @@ tation
 
 m
 
-Ecoles professionnelles initiales
+Ecoles professionnelles (EP)
 
 Art. A2-16
 1
-La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Ecoles professionnelles initiales»:
-Codes
-
-Fonctions
-
-Classes Statut
-
-3 30 030 Maître/sse professionnel/le
-
-22–25
-
-c
-
-3 30 070 Doyen/ne EP
-
-25–27
-
-m
-
-3 30 110 Directeur/trice d'une école de formation professionnelle
-initiale
-
-30
-
-m
-
+La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Ecoles professionnelles
+(EP)»:
 13
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – O
+Codes
+
+Fonctions
+
+Classes
+
+Statut
+
+3 30 030
+
+Maître/sse professionnel/le
+
+22–25
+
+c
+
+3 30 070
+
+Doyen/ne EP
+
+26–27
+
+m
+
+3 30 110
+
+Directeur/trice d'une école professionnelle
+
+30
+
+m
 
 3 35
 
@@ -1396,8 +1484,6 @@ Fonctions
 
 Classes
 
-Statut
-
 3 40 010 Collaborateur/trice technique HES
 
 17–20
@@ -1430,6 +1516,19 @@ Rémunération par indemnité
 
 28 + indemnité 1)
 
+1)
+
+Statut
+
+Voir le règlement de la HES-SO//FR sur l'accès à la fonction de professeur -e HES ordinaire
+pour le corps professoral de la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HESSO//FR).
+
+14
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+
 3 45
 
 Haute Ecole pédagogique Fribourg (HEP-PH FR)
@@ -1455,24 +1554,6 @@ Doyen/ne HEP
 Chargé/e de cours HEP
 
 23–25
-
-1)
-
-Statut
-
-Voir le règlement de la HES-SO//FR sur l'accès à la fonction de professeur -e HES ordinaire
-pour le corps professoral de la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HESSO//FR).
-
-14
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Codes
-
-Fonctions
-
-Classes
 
 3 45 130
 
@@ -1540,12 +1621,14 @@ Directeur/trice d'école du secondaire supérieur
 
 m
 
-3 60 Consultant-e-s – Inspectorat scolaire
+3 60
+
+Consultant-e-s – Inspectorat scolaire
+
 Art. A2-21
+1
 La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Consultant-e-s – Inspectorat
 scolaire»:
-1
-
 Codes
 
 Fonctions
@@ -1560,28 +1643,38 @@ Classes Statut
 
 22
 
-3 60 090 Administrateur/trice d'école
+3 60 090 …
 
-19–24
+…
+15
+
+m
+
+…
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Codes
+
+Fonctions
+
+Classes Statut
 
 3 60 110 Inspecteur/trice scolaire
+
+3 70
 
 26–29
 
 m
 
-m
+Conservatoire de Fribourg (COF)
 
-3 70 Conservatoire de Fribourg (COF)
 Art. A2-22
 1
 La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Conservatoire de Fribourg
 (COF)»:
-15
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
 Codes
 
 Fonctions
@@ -1671,6 +1764,14 @@ Professeur/e ordinaire
 
 36
 
+16
+
+Statut
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+
 4 00
 
 MANUEL ET EXPLOITATION
@@ -1678,8 +1779,6 @@ MANUEL ET EXPLOITATION
 4 10
 
 Manuel
-
-Statut
 
 Art. A2-24
 1
@@ -1711,21 +1810,19 @@ m
 
 4 10 070
 
-Contremaître/sse
+…
 
-13–15
+…
+
+…
 
 4 10 090
 
-Chef/fe d'atelier
+…
 
-13–15
+…
 
-16
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
+…
 
 4 15
 
@@ -1755,13 +1852,15 @@ Magasinier/ière
 
 4 15 050
 
-Chef/fe magasinier/ière
+…
 
-10–12
+…
 
 4 20
 
 Statut
+
+…
 
 Personnel d'intendance
 
@@ -1807,6 +1906,12 @@ Gouvernant/e
 
 08–12
 
+17
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+
 4 25
 
 Entretien des immeubles
@@ -1839,23 +1944,19 @@ Concierge
 
 11
 
-4 25 070
-
-Chef/fe concierge
-
-12–13
-
-17
-
-Statut
-
 m
 
-122.72.21
+4 25 070
 
-Personnel de l'Etat, classification des fonctions – O
+…
+
+…
+
+…
 
 4 30
+
+Statut
 
 Entretien des routes
 
@@ -1897,11 +1998,11 @@ m
 
 4 30 110
 
-Chef/fe d'équipe
+…
 
-12
+…
 
-m
+…
 
 4 40
 
@@ -1939,9 +2040,15 @@ Surveillant/e de musée
 
 08–10
 
-4 45
+18
 
 m
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+
+4 45
 
 Forêts
 
@@ -1995,12 +2102,6 @@ Contremaître/sse forestier/ière
 
 14
 
-18
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-
 4 50
 
 Personnel de cuisine
@@ -2049,7 +2150,10 @@ Chef/fe cuisinier/ière
 
 m
 
-5 00 TECHNIQUE ET SCIENTIFIQUE
+5 00
+
+TECHNIQUE ET SCIENTIFIQUE
+
 5 10
 
 Domaine général technique et scientifique
@@ -2062,79 +2166,29 @@ Codes
 
 Fonctions
 
-Classes Statut
+Classes
 
-5 10 010 Employé/e technique
+5 10 010
+
+Employé/e technique
 
 06–08
 
-5 10 030 Employé/e technique qualifié/e
+5 10 030
+
+Employé/e technique qualifié/e
 
 08–10
 
-5 10 050 Dessinateur/trice
+5 10 050
+
+Dessinateur/trice
 
 08–12
 
-5 10 070 Préparateur/trice en sciences
-
-10–11
-
-5 10 080 Préparateur/trice humain
-
-10–13
-
-5 10 090 Assistant/e technique
-
-12–14
-
-5 10 110 Collaborateur/trice technique
-
-12–14
-
-m
-
-5 10 130 Collaborateur/trice technique supérieur/e
-
-16–18
-
-c
-
-5 10 170 Chef/fe technique
-
-16–18
-
-5 10 190 Technicien/ne
-
-12–14
-
-5 10 220 Inspecteur/trice du travail
-
-17–21
-
-5 10 230 Collaborateur/trice technique diplômé/e B
-
-16–18
-
-m
-
-5 10 240 Collaborateur/trice technique diplômé/e A
-
-18–20
-
-m
-
-5 10 250 Adjoint/e du/de la chef/fe d'un service technique
-
-16–22
-
-5 10 270 Chef/fe d'un service technique
-
-18–24
-
 19
 
-m
+Statut
 
 122.72.21
 
@@ -2143,16 +2197,113 @@ Codes
 
 Fonctions
 
-Classes Statut
+Classes
 
-5 10 290 Chef/fe de section/secteur HES
+Statut
 
-20–24
+5 10 070
 
-5 10 330 Chef/fe de section EPF/universitaire – Chef/fe de secteur
-EPF/universitaire
+Préparateur/trice en sciences
 
-24–28
+10–11
+
+m
+
+5 10 080
+
+Préparateur/trice humain
+
+10–13
+
+5 10 090
+
+Assistant/e technique
+
+12–14
+
+5 10 110
+
+Collaborateur/trice technique
+
+12–14
+
+m
+
+5 10 130
+
+Collaborateur/trice technique supérieur/e
+
+16–18
+
+c
+
+5 10 170
+
+…
+
+…
+
+…
+
+5 10 190
+
+Technicien/ne
+
+12–14
+
+5 10 220
+
+Inspecteur/trice du travail
+
+17–21
+
+5 10 230
+
+Collaborateur/trice technique diplômé/e B
+
+16–18
+
+m
+
+5 10 240
+
+Collaborateur/trice technique diplômé/e A
+
+18–20
+
+m
+
+5 10 250
+
+…
+
+…
+
+…
+
+5 10 270
+
+…
+
+…
+
+…
+
+5 10 290
+
+…
+
+…
+
+…
+
+5 10 330
+
+…
+
+…
+
+…
 
 5 15
 
@@ -2204,11 +2355,26 @@ Fonctions
 
 Classes
 
+Statut
+
 5 20 030
 
-Rédacteur/trice responsable d'inventaire
+…
 
-22–24
+…
+
+…
+
+20
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Codes
+
+Fonctions
+
+Classes
 
 5 20 050
 
@@ -2244,22 +2410,19 @@ Assistant/e scientifique SAEF
 
 18–20
 
-5 25 050
-
-Chef/fe de secteur SAEF
-
-22–24
-20
-
-Statut
-
 m
 
-122.72.21
+5 25 050
 
-Personnel de l'Etat, classification des fonctions – O
+…
+
+…
+
+…
 
 5 30
+
+Statut
 
 Forêts
 
@@ -2284,11 +2447,16 @@ m
 
 5 30 030
 
-Ingénieur/e forestier/ière d'arrondissement
+…
 
-28
+…
 
-5 35 Laboratoire
+…
+
+5 35
+
+Laboratoire
+
 Art. A2-37
 1
 La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Laboratoire»:
@@ -2326,9 +2494,17 @@ m
 
 5 35 170
 
-Chef/fe de laboratoire EPF/universitaire
+…
 
-24–28
+…
+
+…
+
+21
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
 
 5 37
 
@@ -2373,19 +2549,15 @@ Vétérinaire officiel/le
 
 5 37 120
 
-Vétérinaire officiel/le chef/fe de site
+…
 
-26–27
+…
 
-21
+5 50
 
 Statut
 
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-
-5 50
+…
 
 Grangeneuve
 
@@ -2447,6 +2619,12 @@ Informatique
 Art. A2-40
 1
 La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Informatique»:
+
+22
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
 Codes
 
 Fonctions
@@ -2530,18 +2708,6 @@ Data scientist
 Chef/fe de projet TIC
 
 20–24
-22
-
-Statut
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Codes
-
-Fonctions
-
-Classes
 
 5 60 310
 
@@ -2563,21 +2729,27 @@ Architecte TIC
 
 5 60 440
 
-Chef/fe de secteur SITel
+…
 
-18–24
+…
+
+…
 
 5 60 490
 
-Adjoint/e du/de la chef/fe de section SITel
+…
 
-24–26
+…
+
+…
 
 5 60 510
 
-Chef/fe de section SITel
+…
 
-27–28
+…
+
+…
 
 6 00
 
@@ -2632,6 +2804,21 @@ Conseiller/ère en santé sexuelle et reproductive
 18
 
 m
+
+23
+
+Statut
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Codes
+
+Fonctions
+
+Classes
+
+Statut
 
 6 10 110
 
@@ -2698,14 +2885,6 @@ Médecin permanent/e
 Médecin-chef/fe adjoint/e
 
 30–33
-
-23
-
-Statut
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
 
 6 20
 
@@ -2787,9 +2966,15 @@ Médecin-sous-directeur/trice
 
 34–35
 
-6 32
+24
 
 Statut
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+
+6 32
 
 Pharmacien/ne/s – Chimistes
 
@@ -2816,15 +3001,9 @@ Pharmacien/ne-chef/fe
 
 30–33
 
-24
+6 33
 
 Statut
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-
-6 33
 
 Personnel soignant
 
@@ -2938,13 +3117,24 @@ m
 
 m
 
+25
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Codes
+
+Fonctions
+
+Classes Statut
+
 6 33 380 Infirmier/ière-chef/fe de site
+
+6 34
 
 25–29
 
 m
-
-6 34
 
 Personnel médico-technique et thérapeutique
 
@@ -2962,18 +3152,7 @@ Classes Statut
 
 05–06
 
-25
-
 m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Codes
-
-Fonctions
-
-Classes Statut
 
 6 34 050 Assistant/e en pharmacie
 
@@ -3058,11 +3237,10 @@ m
 Personnel d'exploitation et d'intendance
 
 Art. A2-47
+1
 La classification des fonctions du personnel de l'Etat du domaine «Médical
 – Paramédical – Social» est la suivante pour le sous-domaine «Personnel
 d'exploitation et d'intendance»:
-1
-
 Codes
 
 Fonctions
@@ -3074,6 +3252,18 @@ Classes
 Vendeur/euse
 
 06–08
+26
+
+Statut
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Codes
+
+Fonctions
+
+Classes
 
 6 35 090
 
@@ -3087,7 +3277,7 @@ Chef/fe d'exploitation
 
 16–20
 
-26
+27
 
 Statut
 
@@ -3106,8 +3296,58 @@ Acte
 Art. A2-10 al. 1, Tableau, "2 30 460"
 Art. A2-10 al. 1, Tableau, "2 30 470" /
 "Fonctions"
+Art. A1-1 al. 1, 3 00,
+3 30
+Art. A1-2 al. 1
+Art. A2-1 al. 1
+Art. A2-1 al. 1, Tableau, "1 10 210"
+Art. A2-1 al. 1, Tableau, "1 10 230"
+Art. A2-1 al. 1, Tableau, "1 10 250"
+Art. A2-1 al. 1, Tableau, "1 10 290"
+Art. A2-1 al. 1, Tableau, "1 10 320"
+Art. A2-1 al. 1, Tableau, "1 10 330"
+Art. A2-1 al. 1, Tableau, "1 10 350"
+Art. A2-1 al. 1, Tableau, "1 10 370"
+Art. A2-1 al. 1, Tableau, "1 10 480"
+Art. A2-1 al. 1, Tableau, "1 10 490"
+Art. A2-1 al. 1, Tableau, "1 10 520"
+Art. A2-1 al. 1, Tableau, "1 10 620"
+Art. A2-1 al. 1, Tableau, "1 10 720"
+Art. A2-1 al. 1, Tableau, "1 10 725"
+Art. A2-1 al. 1, Tableau, "1 10 790" /
+"Classes"
+Art. A2-2 al. 1, Tableau, "1 20 050"
+Art. A2-3 al. 1, Tableau, "1 30 130"
+Art. A2-3 al. 1, Tableau, "1 30 150"
+Art. A2-4 al. 1, Tableau, "1 40 170"
+Art. A2-4 al. 1, Tableau, "1 40 190"
+Art. A2-4 al. 1, Tableau, "1 40 210"
 
 06.07.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
 
 Type de
 modification
@@ -3127,33 +3367,700 @@ modifié
 
 2023_066
 
-Source (ROF depuis 2002)
+modifié
 
-2023_066
+01.01.2024
+
+2023_118
+
+modifié
+modifié
+abrogé
+
+01.01.2024
+01.01.2024
+01.01.2024
+
+2023_118
+2023_118
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+introduit
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+introduit
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+introduit
+
+01.01.2024
+
+2023_118
+
+introduit
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+modifié
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+28
 
 2022_122
 2023_066
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Adoption
+
+Elément touché
+
+12.12.2023
+
+Art. A2-5 al. 1, Tableau, "1 50 190"
+Art. A2-6 al. 1, Tableau, "1 55 050"
+Art. A2-8 al. 1, Tableau, "2 10 040"
+Art. A2-13 al. 1, Tableau, "2 50 020"
+Section 3 30
+Art. A2-16 al. 1
+Art. A2-16 al. 1, Tableau, "3 30 070" /
+"Fonctions"
+Art. A2-16 al. 1, Tableau, "3 30 070" /
+"Classes"
+Art. A2-16 al. 1, Tableau, "3 30 110" /
+"Fonctions"
+Art. A2-21 al. 1, Tableau, "3 60 090"
+Art. A2-24 al. 1, Tableau, "4 10 070"
+Art. A2-24 al. 1, Tableau, "4 10 090"
+Art. A2-25 al. 1, Tableau, "4 15 050"
+Art. A2-27 al. 1, Tableau, "4 25 070"
+Art. A2-28 al. 1, Tableau, "4 30 110"
+Art. A2-32 al. 1, Tableau, "5 10 170"
+Art. A2-32 al. 1, Tableau, "5 10 250"
+Art. A2-32 al. 1, Tableau, "5 10 270"
+Art. A2-32 al. 1, Tableau, "5 10 290"
+Art. A2-32 al. 1, Tableau, "5 10 330"
+Art. A2-34 al. 1, Tableau, "5 20 030"
+Art. A2-35 al. 1, Tableau, "5 25 050"
+Art. A2-36 al. 1, Tableau, "5 30 030"
+Art. A2-37 al. 1, Tableau, "5 35 170"
+Art. A2-38 al. 1, Tableau, "5 37 120"
+Art. A2-40 al. 1, Tableau, "5 60 440"
+Art. A2-40 al. 1, Tableau, "5 60 490"
+
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+
+Type de
+modification
+abrogé
+
+Entrée en
+vigueur
+01.01.2024
+
+Source (ROF depuis 2002)
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+renommé
+
+01.01.2024
+
+2023_118
+
+modifié
+modifié
+modifié
+
+01.01.2024
+01.01.2024
+01.01.2024
+
+2023_118
+2023_118
+2023_118
+
+modifié
+
+01.01.2024
+
+2023_118
+
+modifié
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+01.01.2024
+
+2023_118
+
+29
+
+2023_118
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Adoption
+
+Elément touché
+
+12.12.2023
+
+Art. A2-40 al. 1, Tableau, "5 60 510"
+
+Type de
+modification
+abrogé
+
+Entrée en
+vigueur
+01.01.2024
+
+Source (ROF depuis 2002)
+
+Source (ROF depuis 2002)
+
+2023_118
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. A2-10 al. 1, Tableau, "2 30 460"
-Art. A2-10 al. 1, Tableau, "2 30 470" /
-"Fonctions"
+Art. A1-1 al. 1, 3 00,
+3 30
+Art. A1-2 al. 1
+Art. A2-1 al. 1
+Art. A2-1 al. 1, Tableau, "1 10 210"
+Art. A2-1 al. 1, Tableau, "1 10 230"
+Art. A2-1 al. 1, Tableau, "1 10 250"
+Art. A2-1 al. 1, Tableau, "1 10 290"
+Art. A2-1 al. 1, Tableau, "1 10 320"
+Art. A2-1 al. 1, Tableau, "1 10 330"
+Art. A2-1 al. 1, Tableau, "1 10 350"
+Art. A2-1 al. 1, Tableau, "1 10 370"
+Art. A2-1 al. 1, Tableau, "1 10 480"
+Art. A2-1 al. 1, Tableau, "1 10 490"
+Art. A2-1 al. 1, Tableau, "1 10 520"
+Art. A2-1 al. 1, Tableau, "1 10 620"
+Art. A2-1 al. 1, Tableau, "1 10 720"
+Art. A2-1 al. 1, Tableau, "1 10 725"
+Art. A2-1 al. 1, Tableau, "1 10 790" /
+"Classes"
+Art. A2-2 al. 1, Tableau, "1 20 050"
+Art. A2-3 al. 1, Tableau, "1 30 130"
+Art. A2-3 al. 1, Tableau, "1 30 150"
+Art. A2-4 al. 1, Tableau, "1 40 170"
 
 Type de
 modification
 acte de base
-introduit
+modifié
 
 Adoption
 29.11.2022
-06.07.2023
+12.12.2023
 
 Entrée en
 vigueur
 01.01.2023
+01.01.2024
+
+modifié
+modifié
+abrogé
+
+12.12.2023
+12.12.2023
+12.12.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+
+2023_118
+2023_118
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+introduit
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+introduit
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+introduit
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+introduit
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+modifié
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+30
+
+2022_122
+2023_118
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Elément touché
+Art. A2-4 al. 1, Tableau, "1 40 190"
+Art. A2-4 al. 1, Tableau, "1 40 210"
+Art. A2-5 al. 1, Tableau, "1 50 190"
+Art. A2-6 al. 1, Tableau, "1 55 050"
+Art. A2-8 al. 1, Tableau, "2 10 040"
+Art. A2-10 al. 1, Tableau, "2 30 460"
+Art. A2-10 al. 1, Tableau, "2 30 470" /
+"Fonctions"
+Art. A2-13 al. 1, Tableau, "2 50 020"
+Section 3 30
+Art. A2-16 al. 1
+Art. A2-16 al. 1, Tableau, "3 30 070" /
+"Fonctions"
+Art. A2-16 al. 1, Tableau, "3 30 070" /
+"Classes"
+Art. A2-16 al. 1, Tableau, "3 30 110" /
+"Fonctions"
+Art. A2-21 al. 1, Tableau, "3 60 090"
+Art. A2-24 al. 1, Tableau, "4 10 070"
+Art. A2-24 al. 1, Tableau, "4 10 090"
+Art. A2-25 al. 1, Tableau, "4 15 050"
+Art. A2-27 al. 1, Tableau, "4 25 070"
+Art. A2-28 al. 1, Tableau, "4 30 110"
+Art. A2-32 al. 1, Tableau, "5 10 170"
+Art. A2-32 al. 1, Tableau, "5 10 250"
+Art. A2-32 al. 1, Tableau, "5 10 270"
+Art. A2-32 al. 1, Tableau, "5 10 290"
+Art. A2-32 al. 1, Tableau, "5 10 330"
+Art. A2-34 al. 1, Tableau, "5 20 030"
+Art. A2-35 al. 1, Tableau, "5 25 050"
+
+Type de
+modification
+abrogé
+
+Adoption
+
+Source (ROF depuis 2002)
+
+12.12.2023
+
+Entrée en
+vigueur
+01.01.2024
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+introduit
+
+06.07.2023
+
 01.08.2023
+
+2023_066
 
 modifié
 
@@ -3161,7 +4068,221 @@ modifié
 
 01.08.2023
 
-27
-
-2022_122
 2023_066
+
+renommé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+modifié
+modifié
+modifié
+
+12.12.2023
+12.12.2023
+12.12.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+
+2023_118
+2023_118
+2023_118
+
+modifié
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+modifié
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+31
+
+2023_118
+
+122.72.21
+
+Personnel de l'Etat, classification des fonctions – O
+Elément touché
+Art. A2-36 al. 1, Tableau, "5 30 030"
+Art. A2-37 al. 1, Tableau, "5 35 170"
+Art. A2-38 al. 1, Tableau, "5 37 120"
+Art. A2-40 al. 1, Tableau, "5 60 440"
+Art. A2-40 al. 1, Tableau, "5 60 490"
+Art. A2-40 al. 1, Tableau, "5 60 510"
+
+Type de
+modification
+abrogé
+
+Adoption
+
+Source (ROF depuis 2002)
+
+12.12.2023
+
+Entrée en
+vigueur
+01.01.2024
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+abrogé
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+32
+
+2023_118

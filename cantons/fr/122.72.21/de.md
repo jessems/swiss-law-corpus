@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231295/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Verordnung über die Einreihung der Funktionen des
 Staatspersonals
-vom 29.11.2022 (Fassung in Kraft getreten am 01.08.2023)
+vom 29.11.2022 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Reglement vom 17. Dezember 2002 über das Staatspersonal
@@ -45,9 +45,9 @@ Die im Einreihungsverzeichnis aufgeführten Funktionen sind Referenzfunktionen.
 
 1
 
-Personnel de l'Etat, classification des fonctions – O
-
 122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 
 Art. 4
 Zuweisung der Funktionsklassen
@@ -91,9 +91,9 @@ Gliederung des Funktionsverzeichnisses in Anhang 2:
 2 10 Justiz
 2
 
-Personnel de l'Etat, classification des fonctions – O
-
 122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 
 2 20 Gendarmerie
 2 30 Kriminalpolizei
@@ -103,7 +103,7 @@ Personnel de l'Etat, classification des fonctions – O
 3 00 UNTERRICHTSWESEN
 3 10 Primarschulen
 3 20 Orientierungsschulen (OS)
-3 30 Schulen für berufliche Grundbildung
+3 30 Berufsfachschulen
 3 35 Höhere Fachschulen (HF)
 3 40 Fachhochschulen (HSW-FR, HSA-FR, HTA-FR, HfG-FR)
 3 45 Pädagogische Hochschule Freiburg (HEP-PH FR)
@@ -129,9 +129,9 @@ Personnel de l'Etat, classification des fonctions – O
 
 3
 
-Personnel de l'Etat, classification des fonctions – O
-
 122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 
 5 35 Laboratorium
 5 37 Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW)
@@ -155,7 +155,7 @@ Art. A1-2
 In den Anhängen werden folgende Abkürzungen verwendet:
 AAFR Amt für Archäologie
 ASS Amt für Strassenverkehr und Schifffahrt
-BS Berufsfachschule
+BFS Berufsfachschulen
 ETH/HS Eidgenössische Technische Hochschule/Hochschule
 FA Fähigkeitsausweis
 FH Fachhochschulen
@@ -170,9 +170,9 @@ HSW-FR Hochschule für Wirtschaft Freiburg
 HTA-FR Hochschule für Technik und Architektur Freiburg
 4
 
-Personnel de l'Etat, classification des fonctions – O
-
 122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 
 ICT Informations- und Kommunikationstechnologien
 ITA Amt für Informatik und Telekommunikation
@@ -184,7 +184,7 @@ LSVW Amt für Lebensmittelsicherheit und Veterinärwesen
 NDS Nachdiplomstudium
 OS Orientierungsschule
 PH Pädagogische Hochschule
-Pol SiAss Polizeiliche/r Sicherheitsassistent/in
+Pol SiAss Polizeiliche Sicherheitsassistentin/Polizeilicher Sicherheitsassistent
 RAV Regionale Arbeitsvermittlungszentren
 SRK Schweizerisches Rotes Kreuz
 StPR Reglement über das Staatspersonal
@@ -210,7 +210,7 @@ Zeitpunkt der Bewertung bestehende Einreihung bestätigt.
 
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 
 A2
 
@@ -230,7 +230,7 @@ Art. A2-1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich «Allgemeine Verwaltung»:
 Kodierungen Funktionen
 
-Klassen Status
+Klassen
 
 1 10 010
 
@@ -304,7 +304,8 @@ a
 
 1 10 180
 
-Höhere Verwaltungssachbearbeiterin/ Höherer Verwaltungssachbearbeiter
+Höhere Verwaltungssachbearbeiterin/ Höherer
+Verwaltungssachbearbeiter
 
 16–18
 
@@ -318,21 +319,27 @@ Dipl. Verwaltungssachbearbeiter/in
 
 1 10 210
 
-Bürochef/in
+…
 
-13–15
+…
+
+…
 
 1 10 230
 
-Adjunkt/in der Sektionschefin/des Sektionschefs
+…
 
-14–18
+…
+
+…
 
 1 10 250
 
-Adjunkt/in der Sektorchefin/des Sektorchefs
+…
 
-14–18
+…
+
+…
 
 1 10 280
 
@@ -344,36 +351,46 @@ a
 
 1 10 290
 
-Leiter/in des regionalen Zivilstandsamts
+…
 
-16
+…
 
-b
+…
+
+1 10 320
+
+Gruppenleiter/in
+
+12–20 (22*)
 
 1 10 330
 
-Verwaltungsadjunkt/in
+…
 
-16–22
+…
+
+…
 
 1 10 350
 
-Sektionschef/in
+…
 
-18–24
+…
+
+…
 
 1 10 370
 
-Sektorchef/in
+…
 
-18–24
+…
+
+…
 
 1 10 410
 
-Wissenschaftliche Mitarbeiterin/Wissenschaftlicher
-Mitarbeiter
-
-20–24
+Wissenschaftliche Mitarbeiterin/Wissenschaftli- 20–24
+cher Mitarbeiter
 
 b
 
@@ -381,9 +398,21 @@ b
 
 Jurist/in
 
-20–24
-
 b
+
+20–24
+6
+
+Status
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Kodierungen Funktionen
+
+Klassen
+
+Status
 
 1 10 450
 
@@ -393,38 +422,46 @@ Wirtschaftswissenschaftler/in
 
 b
 
-6
+1 10 480
 
-122.72.21
+Adjunkt/in eines Kaders
 
-Personnel de l'Etat, classification des fonctions – O
-Kodierungen Funktionen
-
-Klassen Status
+12–26
 
 1 10 490
 
-Adjunkt/in der Amtsvorsteherin/des Amtsvorstehers
+…
 
-16–26
+…
 
 1 10 510
 
-Adjunkt/in der Direktorin/des Direktors (für die Anstalten gemäss Artikel 2 StPR)
+Adjunkt/in der Direktorin/des Direktors (für die
+Anstalten gemäss Artikel 2 StPR)
 
 23–26
 
+1 10 520
+
+Kader B
+
+20–26 (28*)
+
 1 10 570
 
-Stellvertretende Amtsvorsteherin/Stellvertretender
-Amtsvorsteher
-
-25–32
+Stellvertretende Amtsvorsteherin/Stellvertreten- 25–32
+der Amtsvorsteher
 
 1 10 590
 
-Stellvertretende Direktorin/Stellvertretender Direktor 27–30
-(für die Anstalten gemäss Artikel 2 StPR)
+Stellvertretende Direktorin/Stellvertretender Di- 27–30
+rektor (für die Anstalten gemäss Artikel 2 StPR)
+
+1 10 620
+
+Kader A
+
+26–28 (30*)
 
 1 10 630
 
@@ -434,7 +471,8 @@ Grundbuchverwalter/in
 
 1 10 650
 
-Wissenschaftliche Beraterin/Wissenschaftlicher Berater
+Wissenschaftliche Beraterin/Wissenschaftlicher
+Berater
 
 26–30
 
@@ -446,7 +484,8 @@ Juristische Beraterin/Juristischer Berater
 
 1 10 690
 
-Wirtschaftswissenschaftliche Beraterin/Wirtschaftswissenschaftlicher Berater
+Wirtschaftswissenschaftliche Beraterin/
+Wirtschaftswissenschaftlicher Berater
 
 26–30
 
@@ -456,16 +495,23 @@ Amtsvorsteher/in
 
 24–36
 
+a
+
 1 10 720
 
-Direktor/in einer kulturellen Institution
+…
 
-28–30
+…
+
+…
 
 1 10 725
 
-Stellvertretende Direktorin/Stellvertretender Direktor 25–28
-einer kulturellen Institution
+…
+
+…
+
+…
 
 1 10 730
 
@@ -477,7 +523,8 @@ a
 
 1 10 750
 
-Direktor/in (für die Anstalten nach Artikel 2 StPR)
+Direktor/in (für die Anstalten nach Artikel 2
+StPR)
 
 28–36
 
@@ -485,7 +532,8 @@ a
 
 1 10 770
 
-Verwalter/in (für die Anstalten nach Artikel 2 StPR)
+Verwalter/in (für die Anstalten nach Artikel 2
+StPR)
 
 30–34
 
@@ -493,15 +541,16 @@ Verwalter/in (für die Anstalten nach Artikel 2 StPR)
 
 Vizeoberamtfrau /Vizeoberamtmann
 
-25–28
+28–30
 
+…
+
+a
+
+a
+
+*Ausnahmeklasse
 1 20
-
-a
-
-a
-
-a
 
 Übersetzung
 
@@ -519,6 +568,20 @@ Klassen
 Dolmetscher/in
 
 18
+7
+
+Status
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Kodierungen
+
+Funktionen
+
+Klassen
+
+Status
 
 1 20 030
 
@@ -526,23 +589,17 @@ Dolmetscher/in
 
 22
 
-1 20 050
-
-Chefübersetzer/in
-
-26–28
-
-7
-
-Status
-
 a
 
-Personnel de l'Etat, classification des fonctions – O
+1 20 050
+
+…
+
+…
+
+…
 
 1 30
-
-122.72.21
 
 Buchhaltung – Kasse – Finanzkontrolle
 
@@ -589,23 +646,28 @@ a
 
 1 30 130
 
-Chefbuchhalter/in
+…
 
-18–22
+…
+
+…
 
 1 30 150
 
-Chef/in der Staatsbuchhaltung
+…
 
-29–30
+…
+
+…
 
 1 40
 
 Einschätzung – Kontrolle – Revision
 
 Art. A2-4
-1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich «Einschätzung – Kontrolle – Revision»:
+1
+
 Kodierungen
 
 Funktionen
@@ -642,27 +704,39 @@ Revisor/in
 
 19–23
 
+b
+
 1 40 170
 
-Sektorchef/in–Adjunkt/in KSTV
+…
 
-20–25
+…
+
+…
 
 1 40 190
 
-Sektorchef/in KSTV
+…
 
-24–27
+…
+
+…
 
 1 40 210
 
-Sektionschef/in KSTV
+…
 
-28–29
+…
+
+…
+
+8
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 
 1 50
-
-b
 
 Staatsarchiv – Bibliotheken - Mediatheken
 
@@ -687,15 +761,6 @@ Fachfrau/Fachmann Information und Dokumentation 08–10
 
 a
 
-8
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Kodierungen Funktionen
-
-Klassen Status
-
 1 50 110
 
 Bibliothekar/in-Mediathekar/in
@@ -715,11 +780,11 @@ b
 
 1 50 190
 
-Chef/in eines Sektors/einer Einheit
+…
 
-22–24
+…
 
-b
+…
 
 1 55
 
@@ -746,11 +811,16 @@ a
 
 1 55 050
 
-Gruppenleiter/in RAV
+…
 
-20–22
+…
 
-1 60 Kantonale Sozialversicherungsanstalt (KSVA)
+…
+
+1 60
+
+Kantonale Sozialversicherungsanstalt (KSVA)
+
 Art. A2-7
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Verwaltung» für den Unterbereich: «Kantonale Sozialversicherungsanstalt
@@ -789,9 +859,18 @@ Berufs- und Eingliederungsberater/in
 
 22
 
+9
+
 a
 
-2 00 SICHERHEIT – JUSTIZ
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+
+2 00
+
+SICHERHEIT – JUSTIZ
+
 2 10
 
 Justiz
@@ -800,12 +879,6 @@ Art. A2-8
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
 – Justiz» für den Unterbereich «Justiz»:
-
-9
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
 Kodierungen Funktionen
 
 Klassen Status
@@ -824,9 +897,9 @@ Weibel/in beim Betreibungsamt
 
 2 10 040
 
-Weibel/in-Sektorchef/in beim Betreibungsamt
+…
 
-15
+…
 
 2 10 060
 
@@ -882,6 +955,8 @@ Erstinstanzliche Richterin/Erstinstanzlicher Richter
 
 2 20
 
+…
+
 Gendarmerie
 
 Art. A2-9
@@ -931,16 +1006,24 @@ Spezialisierte Polizeibeamtin/Spezialisierter Polizeibeamter
 Postenchef/in
 
 16
+10
 
 a
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Kodierungen Funktionen
+
+Klassen Status
 
 2 20 210
 
 Gruppenchef/in
 
 18–20
-
-a
 
 2 20 230
 
@@ -961,19 +1044,6 @@ Sektionschef
 Sektionschef/in
 
 23–24
-
-10
-
-a
-
-a
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Kodierungen Funktionen
-
-Klassen Status
 
 2 20 430
 
@@ -1018,9 +1088,16 @@ Korps-Chef/in
 
 30–32
 
+2 30
+
 a
 
-2 30 Kriminalpolizei
+a
+
+a
+
+Kriminalpolizei
+
 Art. A2-10
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
@@ -1079,6 +1156,17 @@ Stellvertretende Kommissariatschefin/Stellvertretender Kommissariatschef
 
 24–25
 
+11
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Kodierungen Funktionen
+
+Klassen Status
+
 2 30 470
 
 Kommissariatschefin/Kommissariatschef
@@ -1097,14 +1185,6 @@ Korps-Chef
 Korps-Chef/in
 
 30–32
-
-11
-
-a
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
 
 2 35
 
@@ -1207,6 +1287,12 @@ Art. A2-12
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
 – Justiz» für den Unterbereich «Freiburger Strafanstalt (FRSA)»:
+
+12
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 Kodierungen
 
 Funktionen
@@ -1241,13 +1327,10 @@ Abteilungsleiter/in
 
 26
 
-12
+2 50
 
-122.72.21
+Zivile und militärische Sicherheit (ZMS)
 
-Personnel de l'Etat, classification des fonctions – O
-
-2 50 Zivile und militärische Sicherheit (ZMS)
 Art. A2-13
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Sicherheit
@@ -1260,7 +1343,7 @@ Klassen
 
 Status
 
-2 50 010
+2 50 020
 
 Instruktor/in ZS
 
@@ -1335,6 +1418,12 @@ Orientierungsschulen (OS)
 Art. A2-15
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Orientierungsschulen (OS)»:
+
+13
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 Kodierungen Funktionen
 
 Klassen Status
@@ -1367,17 +1456,6 @@ Lehrer/in OS
 
 b
 
-13
-
-a
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Kodierungen Funktionen
-
-Klassen Status
-
 3 20 150
 
 Stellvertretende Schuldirektorin der Orientierungsschule/ Stellvertretender Direktor der Orientierungsschule
@@ -1394,14 +1472,20 @@ Schuldirektor/in der Orientierungsschule
 
 a
 
-Schulen für berufliche Grundbildung
+a
+
+Berufsfachschulen (BFS)
 
 Art. A2-16
 1
-Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Schulen für berufliche Grundbildung»:
-Kodierungen Funktionen
+Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Berufsfachschulen (BFS)»:
+Kodierungen
 
-Klassen Status
+Funktionen
+
+Klassen
+
+Status
 
 3 30 030
 
@@ -1413,15 +1497,15 @@ b
 
 3 30 070
 
-Abteilungsvorsteher/in BS
+Abteilungsvorsteher/in BFS
 
-25–27
+26–27
 
 a
 
 3 30 110
 
-Direktor/in einer Schule der beruflichen Grundbildung
+Direktor/in einer Berufsfachschule
 
 30
 
@@ -1456,6 +1540,12 @@ Art. A2-18
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Fachhochschulen (HSW-FR, HSA-FR,
 HTA-FR, HfG-FR)»:
+
+14
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 Kodierungen Funktionen
 
 Klassen
@@ -1472,17 +1562,6 @@ Mitarbeiter FH
 Sektorchef/in FH
 
 22–24
-
-14
-
-Status
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Kodierungen Funktionen
-
-Klassen
 
 3 40 050
 
@@ -1580,6 +1659,17 @@ Mittelschulen
 Art. A2-20
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Mittelschulen»:
+1)
+
+Siehe Reglement der HES-SO//FR über den Zugang zur Funktion Ordentliche Professorin/
+Ordentlicher Professor FH für den Lehrkörper der Fachhochschule Westschweiz//Freiburg
+(HES-SO//FR).
+
+15
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
 Kodierungen
 
 Funktionen
@@ -1603,25 +1693,6 @@ Kollegiumsvorsteher/in
 27
 
 a
-
-1)
-
-Siehe Reglement der HES-SO//FR über den Zugang zur Funktion Ordentliche Professorin/
-Ordentlicher Professor FH für den Lehrkörper der Fachhochschule Westschweiz//Freiburg
-(HES-SO//FR).
-
-15
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Kodierungen
-
-Funktionen
-
-Klassen
-
-Status
 
 3 50 120
 
@@ -1655,9 +1726,11 @@ Berufs-, Studien- und Laufbahnberater/in
 
 3 60 090
 
-Schulverwalter/in
+…
 
-19–24
+…
+
+…
 
 3 60 110
 
@@ -1667,9 +1740,12 @@ Schulinspektor/in
 
 a
 
+3 70
+
 a
 
-3 70 Konservatorium Freiburg (KF)
+Konservatorium Freiburg (KF)
+
 Art. A2-22
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Konservatorium Freiburg (KF)»:
@@ -1719,20 +1795,20 @@ Uni
 
 28
 
+16
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Kodierungen Funktionen
+
+Klassen Status
+
 3 80 050
 
 Lektor/in
 
 23–27
-
-16
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – O
-Kodierungen Funktionen
-
-Klassen Status
 
 3 80 070
 
@@ -1804,17 +1880,24 @@ a
 
 4 10 070
 
-Vorarbeiter/in
+…
 
-13–15
+…
+
+…
 
 4 10 090
 
-Werkstattchef/in
+…
 
-13–15
+…
 
-4 15 Lagerpersonal
+…
+
+4 15
+
+Lagerpersonal
+
 Art. A2-25
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Lagerpersonal»:
@@ -1838,17 +1921,19 @@ Magaziner/in
 
 4 15 050
 
-Chefmagaziner/in
+…
 
-10–12
+…
 
 17
 
 Status
 
+…
+
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 
 4 20
 
@@ -1926,17 +2011,19 @@ Hauswart/in
 
 11
 
+a
+
 4 25 070
 
-Chefhauswart/in
+…
 
-12–13
+…
+
+…
 
 4 30
 
 Status
-
-a
 
 Strassenunterhalt
 
@@ -1977,17 +2064,17 @@ a
 
 4 30 110
 
-Equipenchef/in
+…
 
-12
+…
 
-a
+…
 
 18
 
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 
 4 40
 
@@ -2077,7 +2164,10 @@ Forstwart/in-Vorarbeiter/in
 
 14
 
-4 50 Küchenpersonal
+4 50
+
+Küchenpersonal
+
 Art. A2-31
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Handwerk und Betrieb» für den Unterbereich «Küchenpersonal»:
@@ -2125,9 +2215,12 @@ a
 
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 
-5 00 TECHNISCH–WISSENSCHAFTLICHER BEREICH
+5 00
+
+TECHNISCH–WISSENSCHAFTLICHER BEREICH
+
 5 10
 
 Allgemeiner technisch–wissenschaftlicher Bereich
@@ -2193,9 +2286,11 @@ b
 
 5 10 170
 
-Technische Chefin/Technischer Chef
+…
 
-16–18
+…
+
+…
 
 5 10 190
 
@@ -2227,26 +2322,35 @@ a
 
 5 10 250
 
-Adjunkt/in der Leiterin/des Leiters eines technischen 16–22
-Dienstes
+…
+
+…
+
+…
 
 5 10 270
 
-Leiter/in eines technischen Dienstes
+…
 
-18–24
+…
+
+…
 
 5 10 290
 
-Sektionschef/in FH – Sektorchef/in FH
+…
 
-20–24
+…
+
+…
 
 5 10 330
 
-Sektionschef/in ETH/HS – Sektorchef/in ETH/HS
+…
 
-24–28
+…
+
+…
 
 20
 
@@ -2254,7 +2358,7 @@ a
 
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 
 5 15
 
@@ -2306,11 +2410,15 @@ Funktionen
 
 Klassen
 
+Status
+
 5 20 030
 
-Inventarleiter/in – Redaktor/in
+…
 
-22–24
+…
+
+…
 
 5 20 050
 
@@ -2319,8 +2427,6 @@ Kunstrestaurator/in
 18–20
 
 5 25
-
-Status
 
 Archäologie (AAFR)
 
@@ -2344,19 +2450,21 @@ Assistent AAFR
 
 18–20
 
+a
+
 5 25 050
 
-Sektorchef/in AAFR
+…
 
-22–24
+…
+
+…
 
 21
 
-a
-
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 
 5 30
 
@@ -2383,11 +2491,16 @@ a
 
 5 30 030
 
-Kreisforstingenieur/in
+…
 
-28
+…
 
-5 35 Laboratorium
+…
+
+5 35
+
+Laboratorium
+
 Art. A2-37
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Laboratorium»:
@@ -2425,9 +2538,11 @@ a
 
 5 35 170
 
-Laborchef/in ETH/HS
+…
 
-24–28
+…
+
+…
 
 5 37
 
@@ -2472,15 +2587,17 @@ Amtliche Tierärztin/Amtlicher Tierarzt
 
 5 37 120
 
-Cheftierärztin/Cheftierarzt eines Standorts
+…
 
-26–27
+…
 
 22
 
+…
+
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 
 5 50
 
@@ -2564,9 +2681,11 @@ Informatik
 Art. A2-40
 1
 Die Einreihung der Funktionen des Staatspersonals des Bereichs «Technisch-wissenschaftlicher Bereich» für den Unterbereich «Informatik»:
-Kodierungen Funktionen
+Kodierungen
 
-Klassen Status
+Funktionen
+
+Klassen
 
 5 60 010
 
@@ -2618,12 +2737,16 @@ Wirtschaftsinformatiker/in
 
 23
 
+Status
+
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
-Kodierungen Funktionen
+Staatspersonal, Einreihung der Funktionen – V
+Kodierungen
 
-Klassen Status
+Funktionen
+
+Klassen
 
 5 60 130
 
@@ -2675,24 +2798,37 @@ ICT Architekt/in
 
 5 60 440
 
-Sektorchef/in ITA
+…
 
-18–24
+…
+
+…
 
 5 60 490
 
-Adjunkt/in der Sektionschefin/des Sektionschefs ITA 24–26
+…
+
+…
+
+…
 
 5 60 510
 
-Sektionschef/in ITA
+…
 
-27–28
+…
 
-6 00 SPITAL– UND SOZIALWESEN
+…
+
+6 00
+
+SPITAL– UND SOZIALWESEN
+
 6 10
 
 Spitalexternes Personal
+
+Status
 
 Art. A2-41
 1
@@ -2799,7 +2935,7 @@ a
 
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 Kodierungen Funktionen
 
 6 10 290
@@ -2920,7 +3056,7 @@ Status
 
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 
 6 33
 
@@ -3089,7 +3225,7 @@ Die Einreihung der Funktionen des Staatspersonals des Bereichs «Spitalund Sozia
 
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 Kodierungen Funktionen
 
 Klassen Status
@@ -3245,12 +3381,36 @@ Status
 
 122.72.21
 
-Personnel de l'Etat, classification des fonctions – O
+Staatspersonal, Einreihung der Funktionen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 29.11.2022
 06.07.2023
 06.07.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
 
 Berührtes Element
 Erlass
@@ -3259,6 +3419,32 @@ Tabelle, "2 30 460"
 Art. A2-10 Abs. 1,
 Tabelle, "2 30 470" /
 "Funktionen"
+Art. A1-1 Abs. 1, 3
+00, 3 30
+Art. A1-2 Abs. 1
+Art. A2-1 Abs. 1
+Art. A2-1 Abs. 1, Tabelle, "1 10 210"
+Art. A2-1 Abs. 1, Tabelle, "1 10 230"
+Art. A2-1 Abs. 1, Tabelle, "1 10 250"
+Art. A2-1 Abs. 1, Tabelle, "1 10 290"
+Art. A2-1 Abs. 1, Tabelle, "1 10 320"
+Art. A2-1 Abs. 1, Tabelle, "1 10 330"
+Art. A2-1 Abs. 1, Tabelle, "1 10 350"
+Art. A2-1 Abs. 1, Tabelle, "1 10 370"
+Art. A2-1 Abs. 1, Tabelle, "1 10 480"
+Art. A2-1 Abs. 1, Tabelle, "1 10 490"
+Art. A2-1 Abs. 1, Tabelle, "1 10 520"
+Art. A2-1 Abs. 1, Tabelle, "1 10 620"
+Art. A2-1 Abs. 1, Tabelle, "1 10 720"
+Art. A2-1 Abs. 1, Tabelle, "1 10 725"
+Art. A2-1 Abs. 1, Tabelle, "1 10 790" /
+"Klassen"
+Art. A2-2 Abs. 1, Tabelle, "1 20 050"
+Art. A2-3 Abs. 1, Tabelle, "1 30 130"
+Art. A2-3 Abs. 1, Tabelle, "1 30 150"
+Art. A2-4 Abs. 1, Tabelle, "1 40 170"
+Art. A2-4 Abs. 1, Tabelle, "1 40 190"
+Art. A2-4 Abs. 1, Tabelle, "1 40 210"
 
 Änderungstyp
 Grunderlass
@@ -3275,28 +3461,719 @@ geändert
 01.08.2023
 
 2023_066
+
+geändert
+
+01.01.2024
+
+2023_118
+
+geändert
+geändert
+aufgehoben
+
+01.01.2024
+01.01.2024
+01.01.2024
+
+2023_118
+2023_118
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+eingefügt
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+eingefügt
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+eingefügt
+
+01.01.2024
+
+2023_118
+
+eingefügt
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+geändert
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+28
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Beschluss
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+
+Berührtes Element
+Art. A2-5 Abs. 1, Tabelle, "1 50 190"
+Art. A2-6 Abs. 1, Tabelle, "1 55 050"
+Art. A2-8 Abs. 1, Tabelle, "2 10 040"
+Art. A2-13 Abs. 1,
+Tabelle, "2 50 020"
+Abschnitt 3 30
+Art. A2-16 Abs. 1
+Art. A2-16 Abs. 1,
+Tabelle, "3 30 070" /
+"Funktionen"
+Art. A2-16 Abs. 1,
+Tabelle, "3 30 070" /
+"Klassen"
+Art. A2-16 Abs. 1,
+Tabelle, "3 30 110" /
+"Funktionen"
+Art. A2-21 Abs. 1,
+Tabelle, "3 60 090"
+Art. A2-24 Abs. 1,
+Tabelle, "4 10 070"
+Art. A2-24 Abs. 1,
+Tabelle, "4 10 090"
+Art. A2-25 Abs. 1,
+Tabelle, "4 15 050"
+Art. A2-27 Abs. 1,
+Tabelle, "4 25 070"
+Art. A2-28 Abs. 1,
+Tabelle, "4 30 110"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 170"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 250"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 270"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 290"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 330"
+Art. A2-34 Abs. 1,
+Tabelle, "5 20 030"
+Art. A2-35 Abs. 1,
+Tabelle, "5 25 050"
+Art. A2-36 Abs. 1,
+Tabelle, "5 30 030"
+Art. A2-37 Abs. 1,
+Tabelle, "5 35 170"
+Art. A2-38 Abs. 1,
+Tabelle, "5 37 120"
+Art. A2-40 Abs. 1,
+Tabelle, "5 60 440"
+Art. A2-40 Abs. 1,
+Tabelle, "5 60 490"
+
+Änderungstyp
+aufgehoben
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2024
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+umbenannt
+
+01.01.2024
+
+2023_118
+
+geändert
+geändert
+geändert
+
+01.01.2024
+01.01.2024
+01.01.2024
+
+2023_118
+2023_118
+2023_118
+
+geändert
+
+01.01.2024
+
+2023_118
+
+geändert
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+01.01.2024
+
+2023_118
+
+29
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Beschluss
+12.12.2023
+
+Berührtes Element
+Art. A2-40 Abs. 1,
+Tabelle, "5 60 510"
+
+Änderungstyp
+aufgehoben
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2024
+2023_118
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. A1-1 Abs. 1, 3
+00, 3 30
+Art. A1-2 Abs. 1
+Art. A2-1 Abs. 1
+Art. A2-1 Abs. 1, Tabelle, "1 10 210"
+Art. A2-1 Abs. 1, Tabelle, "1 10 230"
+Art. A2-1 Abs. 1, Tabelle, "1 10 250"
+Art. A2-1 Abs. 1, Tabelle, "1 10 290"
+Art. A2-1 Abs. 1, Tabelle, "1 10 320"
+Art. A2-1 Abs. 1, Tabelle, "1 10 330"
+Art. A2-1 Abs. 1, Tabelle, "1 10 350"
+Art. A2-1 Abs. 1, Tabelle, "1 10 370"
+Art. A2-1 Abs. 1, Tabelle, "1 10 480"
+Art. A2-1 Abs. 1, Tabelle, "1 10 490"
+Art. A2-1 Abs. 1, Tabelle, "1 10 520"
+Art. A2-1 Abs. 1, Tabelle, "1 10 620"
+Art. A2-1 Abs. 1, Tabelle, "1 10 720"
+Art. A2-1 Abs. 1, Tabelle, "1 10 725"
+Art. A2-1 Abs. 1, Tabelle, "1 10 790" /
+"Klassen"
+Art. A2-2 Abs. 1, Tabelle, "1 20 050"
+Art. A2-3 Abs. 1, Tabelle, "1 30 130"
+Art. A2-3 Abs. 1, Tabelle, "1 30 150"
+Art. A2-4 Abs. 1, Tabelle, "1 40 170"
+Art. A2-4 Abs. 1, Tabelle, "1 40 190"
+
+Änderungstyp
+Grunderlass
+geändert
+
+Beschluss
+29.11.2022
+12.12.2023
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2023
+2022_122
+01.01.2024
+2023_118
+
+geändert
+geändert
+aufgehoben
+
+12.12.2023
+12.12.2023
+12.12.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+
+2023_118
+2023_118
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+eingefügt
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+eingefügt
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+eingefügt
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+eingefügt
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+geändert
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+30
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Berührtes Element
+Art. A2-4 Abs. 1, Tabelle, "1 40 210"
+Art. A2-5 Abs. 1, Tabelle, "1 50 190"
+Art. A2-6 Abs. 1, Tabelle, "1 55 050"
+Art. A2-8 Abs. 1, Tabelle, "2 10 040"
 Art. A2-10 Abs. 1,
 Tabelle, "2 30 460"
 Art. A2-10 Abs. 1,
 Tabelle, "2 30 470" /
 "Funktionen"
+Art. A2-13 Abs. 1,
+Tabelle, "2 50 020"
+Abschnitt 3 30
+Art. A2-16 Abs. 1
+Art. A2-16 Abs. 1,
+Tabelle, "3 30 070" /
+"Funktionen"
+Art. A2-16 Abs. 1,
+Tabelle, "3 30 070" /
+"Klassen"
+Art. A2-16 Abs. 1,
+Tabelle, "3 30 110" /
+"Funktionen"
+Art. A2-21 Abs. 1,
+Tabelle, "3 60 090"
+Art. A2-24 Abs. 1,
+Tabelle, "4 10 070"
+Art. A2-24 Abs. 1,
+Tabelle, "4 10 090"
+Art. A2-25 Abs. 1,
+Tabelle, "4 15 050"
+Art. A2-27 Abs. 1,
+Tabelle, "4 25 070"
+Art. A2-28 Abs. 1,
+Tabelle, "4 30 110"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 170"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 250"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 270"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 290"
+Art. A2-32 Abs. 1,
+Tabelle, "5 10 330"
+Art. A2-34 Abs. 1,
+Tabelle, "5 20 030"
+Art. A2-35 Abs. 1,
+Tabelle, "5 25 050"
+Art. A2-36 Abs. 1,
+Tabelle, "5 30 030"
+Art. A2-37 Abs. 1,
+Tabelle, "5 35 170"
 
 Änderungstyp
-Grunderlass
-eingefügt
+aufgehoben
 
 Beschluss
-29.11.2022
-06.07.2023
+12.12.2023
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.01.2023
-2022_122
+01.01.2024
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+eingefügt
+
+06.07.2023
+
 01.08.2023
+
 2023_066
 
 geändert
@@ -3305,6 +4182,215 @@ geändert
 
 01.08.2023
 
-28
-
 2023_066
+
+umbenannt
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+geändert
+geändert
+geändert
+
+12.12.2023
+12.12.2023
+12.12.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+
+2023_118
+2023_118
+2023_118
+
+geändert
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+geändert
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+31
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – V
+Berührtes Element
+Art. A2-38 Abs. 1,
+Tabelle, "5 37 120"
+Art. A2-40 Abs. 1,
+Tabelle, "5 60 440"
+Art. A2-40 Abs. 1,
+Tabelle, "5 60 490"
+Art. A2-40 Abs. 1,
+Tabelle, "5 60 510"
+
+Änderungstyp
+aufgehoben
+
+Beschluss
+12.12.2023
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2024
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+aufgehoben
+
+12.12.2023
+
+01.01.2024
+
+2023_118
+
+32
