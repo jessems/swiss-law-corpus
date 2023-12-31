@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/387"
 title: "Ordinanza del 21 maggio 2008 sugli ingegneri geometri (Ordinanza sui geometri, Ogeom)"
 short: "Ogeom"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2008-387-20230123-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-387-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli ingegneri geometri
 
 (Ordinanza sui geometri, Ogeom)
 
-del 21 maggio 2008 (Stato 23 gennaio 2023)
+del 21 maggio 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -328,6 +328,19 @@ Gli ingegneri geometri iscritti nel registro dei geometri sottostanno agli obbli
 
 <sup>3</sup> Il capoverso 1 lettere f e j non è applicabile alle persone di cui al capoverso 2 che esercitano funzioni di vigilanza sulle misurazioni.
 
+###### Art. 22a[^4] Ricusazione
+
+<sup>1</sup>
+
+Gli ingegneri geometri iscritti nel registro dei geometri si ricusano nel caso in cui gli affari da trattare presentano un interesse diretto:
+
+- a. per loro stessi;
+- b. per la moglie, il marito, il partner registrato o una persona con cui hanno una stretta relazione di parentela, affinità, dovere o dipendenza.
+
+<sup>2</sup> Sono riservate ulteriori disposizioni per le persone che eseguono lavori di misurazione ufficiale in qualità di dipendenti in servizio pubblico.
+
+<sup>3</sup> Se la competenza non è regolata diversamente, la Commissione dei geometri decide in merito a una ricusazione contestata.
+
 ###### Art. 23 Diritto d’ispezione
 
 La Commissione dei geometri può effettuare ispezioni in ogni momento. In singoli casi, può delegare tale compito all’autorità cantonale competente per la vigilanza sulle misurazioni.
@@ -391,13 +404,13 @@ In caso di violazione degli obblighi professionali o di rifiuto di permettere l�
 
 # Sezione 6: Commissione dei geometri
 
-###### Art. 29 ...[^4]
+###### Art. 29 ...[^5]
 
 <sup>1</sup> Per l’adempimento dei compiti secondo l’articolo 41 capoverso 2 LGI e conformemente alla presente ordinanza è istituita una Commissione federale degli ingegneri geometri (Commissione dei geometri).
 
-<sup>2</sup> Ha facoltà di deliberare se sono presenti almeno cinque membri.[^5]
+<sup>2</sup> Ha facoltà di deliberare se sono presenti almeno cinque membri.[^6]
 
-###### Art. 30 a 34[^6]
+###### Art. 30 a 34[^7]
 
 # Sezione 7: Emolumenti
 
@@ -428,7 +441,7 @@ Gli emolumenti devono essere pagati entro 30 giorni dalla fatturazione.
 
 ###### Art. 39 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non preveda disciplinamenti particolari, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^7] sugli emolumenti.
+Per quanto la presente ordinanza non preveda disciplinamenti particolari, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^8] sugli emolumenti.
 
 # Sezione 8: Disposizioni finali
 
@@ -436,8 +449,8 @@ Per quanto la presente ordinanza non preveda disciplinamenti particolari, si app
 
 Sono abrogate:
 
-- a. l’ordinanza del 16 novembre 1994[^8] concernente la patente federale d’ingegnere geometra;
-- b. l’ordinanza del 6 ottobre 1980[^9] concernente le tasse d’esame per tecnici catastali.
+- a. l’ordinanza del 16 novembre 1994[^9] concernente la patente federale d’ingegnere geometra;
+- b. l’ordinanza del 6 ottobre 1980[^10] concernente le tasse d’esame per tecnici catastali.
 
 ###### Art. 41 Disposizioni transitorie
 
@@ -458,9 +471,10 @@ La presente ordinanza entra in vigore il 1° luglio 2008.
 [^1]: RS 510.62
 [^2]: Nuovo testo giusta l’all. 10 n. II 10 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
 [^3]: Nuovo testo giusta l’all. 10 n. II 10 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^4]: Abrogato dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
-[^5]: Introdotto dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^6]: Abrogati dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
-[^7]: RS 172.041.1
-[^8]: [RU 1995 881, 1997 1678, 2005 1095, 2006 4705 n. II 20]
-[^9]: [RU 1980 1517]
+[^4]: Introdotto dall’all. n. 2 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^5]: Abrogato dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+[^6]: Introdotto dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^7]: Abrogati dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+[^8]: RS 172.041.1
+[^9]: [RU 1995 881, 1997 1678, 2005 1095, 2006 4705 n. II 20]
+[^10]: [RU 1980 1517]
