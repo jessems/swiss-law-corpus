@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20230101-de-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20240101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die gesetzlichen Grundlagen <br>für Verordnungen des Bund
 
 (Covid-19-Gesetz)
 
-vom 25. September 2020 (Stand am 1. Januar 2023)
+vom 25. September 2020 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -68,7 +68,7 @@ Er kann zur Gewährleistung einer ausreichenden Versorgung der Bevölkerung mit 
 
 <sup>4ter</sup> Der Bundesrat kann die Kantone verpflichten, ihre Kapazitäten in der Gesundheitsversorgung zu melden, namentlich die Gesamtzahl und die Auslastung der Spitalbetten, die für die Behandlung von Covid-19-Erkrankungen bestimmt sind.[^12]
 
-<sup>5</sup> und <sup>6</sup> …
+<sup>5 und <sup>6</sup></sup> …
 
 <sup>6bis</sup> …[^13]
 
@@ -161,13 +161,13 @@ Folgende Stellen und Personen sind verpflichtet, den zuständigen Amtsstellen de
 
 <sup>4</sup> Das Bankkunden-, Steuer-, Statistik-, Revisions- oder Amtsgeheimnis kann gegen die Bearbeitung und die Bekanntgabe der Personendaten und der Informationen nach diesem Artikel nicht geltend gemacht werden.
 
-###### Art. 12b[^41] Massnahmen im Sportbereich: A-Fonds-perdu-Beiträge für Klubs des professionellen und semiprofessionellen Mannschaftssports
+###### Art. 12b[^41]
 
 <sup>1–4</sup> …
 
 <sup>5</sup> …[^42]
 
-<sup>6</sup> und <sup>7</sup> …
+<sup>6 und <sup>7</sup></sup> …
 
 <sup>8</sup> Werden Bedingungen nach Absatz 6 Buchstabe a oder d oder die Pflicht nach Absatz 7 erster Satz nicht eingehalten, so richtet sich die Rückforderung der Beiträge nach dem Subventionsgesetz vom 5. Oktober 1990[^43]. Werden die Bedingungen nach Absatz 6 Buchstabe b oder c nicht eingehalten, so hat ein Klub diejenigen Beiträge zurückzuerstatten, die 50 Prozent der entgangenen Ticketeinnahmen nach Absatz 4 übersteigen.[^44]
 
@@ -187,39 +187,37 @@ Folgende Stellen und Personen sind verpflichtet, den zuständigen Amtsstellen de
 
 Der Bundesrat kann vom Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^50] (AVIG) abweichende Bestimmungen erlassen über:
 
-- a.[^51] den Anspruch und die Auszahlung der Kurzarbeitsentschädigung für Berufsbildnerinnen und Berufsbildner, die sich um Lernende kümmern;
-- b.[^52] die Nichtberücksichtigung der Abrechnungsperioden ab dem 1. März 2020, für die der Arbeitsausfall 85 Prozent der betrieblichen Arbeitszeit (Art. 35 Abs. 1<sup>bis</sup> AVIG) überschritten hat;
-- c.[^53] die Verlängerung der Rahmenfrist für den Leistungsbezug und für die Beitragszeit für Versicherte, die zwischen dem 1. März 2020 und dem 31. August 2020 Anspruch auf maximal 120 zusätzliche Taggelder gehabt haben;
+- a.[^51] …
+- b.[^52] …
+- c.[^53] …
 - d.[^54] …
 - e.[^55] …
 - f. und g.[^56] …
 - h.[^57] …
 
-<sup>2</sup> Alle anspruchsberechtigten Personen gemäss AVIG erhalten für die Kontrollperioden März, April und Mai 2021 zusätzlich höchstens 66 Taggelder. Der aktuelle Anspruch auf die Höchstzahl an Taggeldern nach Artikel 27 AVIG wird dadurch nicht belastet.[^58]
+<sup>2 und <sup>3</sup></sup> …[^58]
 
-<sup>3</sup> Für Versicherte, die Anspruch auf zusätzliche Taggelder nach Absatz 2 haben, wird die Rahmenfrist für den Leistungsbezug um die Dauer des zusätzlichen Taggeldbezuges verlängert. Die Rahmenfrist für die Beitragszeit wird bei Bedarf um dieselbe Dauer verlängert.[^59]
+###### Art. 17a[^59]
 
-###### Art. 17a[^60]
+###### Art. 17b[^60]
 
-###### Art. 17b[^61]
+###### Art. 17c[^61]
 
-###### Art. 17c[^62]
+###### Art. 17d[^62]
 
-###### Art. 17d[^63]
+###### Art. 18[^63]
 
-###### Art. 18[^64]
-
-###### Art. 19[^65] Vollzug
+###### Art. 19[^64] Vollzug
 
 <sup>1</sup> Der Bundesrat regelt den Vollzug der Massnahmen nach diesem Gesetz.
 
-<sup>2</sup> Der Bundesrat regelt die Abrechnung, die Bewirtschaftung und den Vollzug der kantonalen Ansprüche auf Bundesbeteiligung an Härtefallmassnahmen für die Jahre 2020, 2021 und 2022 nach Artikel 12.[^66]
+<sup>2</sup> Der Bundesrat regelt die Abrechnung, die Bewirtschaftung und den Vollzug der kantonalen Ansprüche auf Bundesbeteiligung an Härtefallmassnahmen für die Jahre 2020, 2021 und 2022 nach Artikel 12.[^65]
 
-###### Art. 19a[^67]
+###### Art. 19a[^66]
 
 ###### Art. 20 Änderung eines anderen Erlasses
 
-…[^68]
+…[^67]
 
 ###### Art. 21 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -233,17 +231,17 @@ Der Bundesrat kann vom Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^50] (A
 
 <sup>5</sup> Artikel 15 gilt bis zum 30. Juni 2021.
 
-<sup>6</sup> Die Geltungsdauer von Artikel 1 nach Absatz 4 wird bis zum 31. Dezember 2031 verlängert.[^69]
+<sup>6</sup> Die Geltungsdauer von Artikel 1 nach Absatz 4 wird bis zum 31. Dezember 2031 verlängert.[^68]
 
-<sup>7</sup> Die Geltungsdauer von Artikel 17 Buchstaben a und c nach Absatz 4 wird bis zum 31. Dezember 2023 verlängert.[^70]
+<sup>7</sup> Die Geltungsdauer von Artikel 17 Buchstaben a und c nach Absatz 4 wird bis zum 31. Dezember 2023 verlängert.[^69]
 
-<sup>8</sup> Die Geltungsdauer von Artikel 9 Buchstabe c wird bis zum 31. Dezember 2031 verlängert.[^71]
+<sup>8</sup> Die Geltungsdauer von Artikel 9 Buchstabe c wird bis zum 31. Dezember 2031 verlängert.[^70]
 
-<sup>9</sup> In Abweichung von Absatz 2 tritt Artikel 17 Buchstabe e rückwirkend auf den 1. September 2020 in Kraft und gilt bis zum 31. Dezember 2021.[^72]
+<sup>9</sup> In Abweichung von Absatz 2 tritt Artikel 17 Buchstabe e rückwirkend auf den 1. September 2020 in Kraft und gilt bis zum 31. Dezember 2021.[^71]
 
-<sup>10</sup> Die Geltungsdauer von Artikel 15 nach Absatz 5 wird bis zum 31. Dezember 2021 verlängert.[^73]
+<sup>10</sup> Die Geltungsdauer von Artikel 15 nach Absatz 5 wird bis zum 31. Dezember 2021 verlängert.[^72]
 
-<sup>11</sup> Die Geltungsdauer von Artikel 15 nach Absatz 10 wird bis zum 31. Dezember 2022 verlängert.[^74]
+<sup>11</sup> Die Geltungsdauer von Artikel 15 nach Absatz 10 wird bis zum 31. Dezember 2022 verlängert.[^73]
 
 [^1]: SR 101
 [^2]: BBl 2020 6563
@@ -303,19 +301,18 @@ Der Bundesrat kann vom Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^50] (A
 [^56]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021, verlängert bis zum 31. Dez. 2022 (AS 2020 5821; 2021 878 Ziff. II Abs. 2; BBl 2020 8819; 2021 2515).
 [^57]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
 [^58]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2023 (AS 2021 153; BBl 2021 285).
-[^59]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2023 (AS 2021 153; BBl 2021 285).
-[^60]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Dez. 2020 bis zum 31. Dez. 2021, verlängert bis zum 31. Dez. 2022 (AS 2020 5821; 2021 153, 354, 878 Ziff. II Abs. 2; BBl 2020 8819; 2021 285, 1093, 2515). Berichtigung der RedK der BVers vom 25. Aug. 2021, veröffentlicht am 2. Sept. 2021 (AS 2021 527).
-[^61]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen) (AS 2021 153; BBl 2021 285). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515).
-[^62]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
-[^63]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021, verlängert bis zum 31. Dez. 2022 (AS 2021 153, 878 Ziff. II Abs. 2; BBl 2021 285, 2515).
-[^64]: In Kraft bis 31. Dez. 2021 (Art. 21 Abs. 2).
-[^65]: In Kraft bis 31. Dez. 2031 (AS 2021 878 Ziff. II Abs. 3; BBl 2021 2515).
-[^66]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2031 (AS 2021 878; BBl 2021 2515).
-[^67]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515).
-[^68]: Die Änd. kann unter AS 2020 3835 konsultiert werden.
+[^59]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Dez. 2020 bis zum 31. Dez. 2021, verlängert bis zum 31. Dez. 2022 (AS 2020 5821; 2021 153, 354, 878 Ziff. II Abs. 2; BBl 2020 8819; 2021 285, 1093, 2515). Berichtigung der RedK der BVers vom 25. Aug. 2021, veröffentlicht am 2. Sept. 2021 (AS 2021 527).
+[^60]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen) (AS 2021 153; BBl 2021 285). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515).
+[^61]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
+[^62]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021, verlängert bis zum 31. Dez. 2022 (AS 2021 153, 878 Ziff. II Abs. 2; BBl 2021 285, 2515).
+[^63]: In Kraft bis 31. Dez. 2021 (Art. 21 Abs. 2).
+[^64]: In Kraft bis 31. Dez. 2031 (AS 2021 878 Ziff. II Abs. 3; BBl 2021 2515).
+[^65]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2031 (AS 2021 878; BBl 2021 2515).
+[^66]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515).
+[^67]: Die Änd. kann unter AS 2020 3835 konsultiert werden.
+[^68]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft seit 19. Dez. 2020 (AS 2020 5821; 2021 924; BBl 2020 8819).
 [^69]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft seit 19. Dez. 2020 (AS 2020 5821; 2021 924; BBl 2020 8819).
 [^70]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft seit 19. Dez. 2020 (AS 2020 5821; 2021 924; BBl 2020 8819).
-[^71]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft seit 19. Dez. 2020 (AS 2020 5821; 2021 924; BBl 2020 8819).
-[^72]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft seit 19. Dez. 2020 (AS 2020 5821; BBl 2020 8819).
-[^73]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Erwerbsausfallentschädigung, Sport und Kapazitätsbeschränkungen), in Kraft seit 19. Juni 2021 (AS 2021 354; BBl 2021 1093).
-[^74]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 18. Dez. 2021 (AS 2021 878; BBl 2021 2515).
+[^71]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft seit 19. Dez. 2020 (AS 2020 5821; BBl 2020 8819).
+[^72]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Erwerbsausfallentschädigung, Sport und Kapazitätsbeschränkungen), in Kraft seit 19. Juni 2021 (AS 2021 354; BBl 2021 1093).
+[^73]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 18. Dez. 2021 (AS 2021 878; BBl 2021 2515).

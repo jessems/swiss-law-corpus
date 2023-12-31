@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20230101-fr-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20240101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale <br>sur les bases légales des ordonnances du Conseil fédéral v
 
 (Loi COVID-19)
 
-du 25 septembre 2020 (État le 1<sup>er</sup> janvier 2023)
+du 25 septembre 2020 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -47,7 +47,9 @@ arrête:
 
 <sup>1</sup> Le Conseil fédéral peut obliger les fabricants, les distributeurs, les laboratoires, les établissements de santé et d’autres établissements des cantons à communiquer leurs stocks de produits thérapeutiques, d’équipements de protection et d’autres biens médicaux importants pour le maintien des capacités sanitaires (biens médicaux importants).
 
-<sup>2</sup> Il peut, pour garantir un approvisionnement suffisant de la population en biens médicaux importants:
+<sup>2</sup>
+
+Il peut, pour garantir un approvisionnement suffisant de la population en biens médicaux importants:
 
 - a. prévoir des dérogations aux dispositions sur l’importation de biens médicaux importants;
 - b. prévoir des dérogations au régime de l’autorisation pour des activités en relation avec des biens médicaux importants ou adapter les conditions d’autorisation;
@@ -56,27 +58,27 @@ arrête:
 - e.[^9] acquérir lui-même ou faire produire des biens médicaux importants; dans ce cas, il règle le financement de l’acquisition ou de la production et le remboursement des coûts par les cantons et les établissements auxquels les biens sont remis;
 - f. prévoir l’attribution, la livraison et la distribution de biens médicaux importants;
 - g. prévoir la vente directe de biens médicaux importants;
-- h. et i. ...
+- h. et i. …
 
 <sup>3</sup> Il ne prend les mesures visées à l’al. 2, let. e et f, que dans la mesure où l’approvisionnement ne peut être garanti par les cantons et les particuliers.[^10]
 
-<sup>4</sup> ...
+<sup>4</sup> …
 
 <sup>4bis</sup> Afin de renforcer les services de santé sollicités par la crise COVID-19, les cantons financent les réserves de capacités nécessaires pour affronter les pics d’activité. Ils définissent les capacités nécessaires après consultation auprès de la Confédération.[^11]
 
 <sup>4ter</sup> Le Conseil fédéral peut enjoindre aux cantons de communiquer leurs capacités sanitaires, notamment le nombre total et le taux d’occupation des lits d’hôpitaux réservés au traitement de maladies COVID-19.[^12]
 
-<sup>5</sup> et <sup>6</sup> ...
+<sup>5 et <sup>6</sup></sup> …
 
-<sup>6bis</sup> ...[^13]
+<sup>6bis</sup> …[^13]
 
 <sup>7</sup>
 
 La Confédération prend les mesures suivantes, en étroite collaboration avec les cantons:
 
-- a. à c. ...
-- d.[^14] ...
-- e. ...
+- a. à c. …
+- d.[^14] …
+- e. …
 
 ###### Art. 3a[^15]
 
@@ -86,7 +88,7 @@ La Confédération prend les mesures suivantes, en étroite collaboration avec l
 
 <sup>1</sup> Le Conseil fédéral peut ordonner des mesures visant à protéger les travailleurs vulnérables. Il peut en particulier imposer des obligations à cet effet aux employeurs, notamment l’obligation de permettre aux travailleurs vulnérables de remplir leurs obligations professionnelles depuis leur domicile ou d’effectuer des tâches de substitution équivalentes.[^18]
 
-<sup>2</sup> à <sup>4</sup> ...
+<sup>2 à <sup>4</sup></sup> …
 
 ###### Art. 4a[^19]
 
@@ -161,11 +163,11 @@ Les services et les personnes suivants sont tenus de fournir aux offices cantona
 
 ###### Art. 12b[^41] Mesures dans le domaine du sport: contributions à fonds perdu pour les clubs de sports d’équipe professionnels et semi-professionnels
 
-<sup>1</sup> à <sup>4</sup> …
+<sup>1 à <sup>4</sup></sup> …
 
 <sup>5</sup> …[^42]
 
-<sup>6</sup> et <sup>7</sup> …
+<sup>6 et <sup>7</sup></sup> …
 
 <sup>8</sup> Si les conditions mentionnées à l’al. 6, let. a ou d, ou l’obligation visée à l’al. 7, 1<sup>re</sup> phrase, ne sont pas respectées, la restitution des contributions est régie par la loi du 5 octobre 1990 sur les subventions[^43]. Si les conditions visées à l’al. 6, let. b ou c, ne sont pas respectées, le club doit rembourser les contributions qui dépassent 50 % du montant de la perte de recettes de billetterie au sens de l’al. 4.[^44]
 
@@ -185,39 +187,37 @@ Les services et les personnes suivants sont tenus de fournir aux offices cantona
 
 Le Conseil fédéral peut édicter des dispositions dérogeant à la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^50] sur:
 
-- a.[^51] le droit à l’indemnité et le versement de l’indemnité en cas de réduction de l’horaire de travail pour les formateurs qui s’occupent d’apprentis;
-- b.[^52] la non-prise en compte des périodes de décompte durant lesquelles la perte de travail a été supérieure à 85 % de l’horaire normal de l’entreprise (art. 35, al. 1<sup>bis</sup>, LACI), à partir du 1<sup>er</sup> mars 2020;
-- c.[^53] la prolongation des délais-cadres applicables à la période d’indemnisation et à la période de cotisation des assurés qui ont eu droit à 120 indemnités journalières au plus entre le 1<sup>er</sup> mars et le 31 août 2020;
-- d.[^54] ...
-- e.[^55] ...
-- f. et g.[^56] ...
-- h.[^57] ...
+- a.[^51] …
+- b.[^52] …
+- c.[^53] …
+- d.[^54] …
+- e.[^55] …
+- f. et g.[^56] …
+- h.[^57] …
 
-<sup>2</sup> Tous les ayants droit au sens de la LACI perçoivent au maximum 66 indemnités journalières supplémentaires pour les périodes de contrôle de mars, avril et mai 2021. Cela n’affecte pas le droit actuel au nombre maximum d’indemnités journalières fixé à l’art. 27 LACI.[^58]
+<sup>2 et <sup>3</sup></sup> …[^58]
 
-<sup>3</sup> Pour les assurés ayant droit aux indemnités journalières supplémentaires visées à l’al. 2, le délai-cadre d’indemnisation est prolongé de la durée des indemnités journalières supplémentaires. Le délai-cadre de cotisation est prolongé de la même durée si nécessaire.[^59]
+###### Art. 17a[^59]
 
-###### Art. 17a[^60]
+###### Art. 17b[^60]
 
-###### Art. 17b[^61]
+###### Art. 17c[^61]
 
-###### Art. 17c[^62]
+###### Art. 17d[^62]
 
-###### Art. 17d[^63]
+###### Art. 18[^63]
 
-###### Art. 18[^64]
-
-###### Art. 19[^65] Exécution
+###### Art. 19[^64] Exécution
 
 <sup>1</sup> Le Conseil fédéral règle l’exécution des mesures prévues par la présente loi.
 
-<sup>2</sup> Il règle le décompte, la gestion et l’exécution des prétentions cantonales concernant la participation de la Confédération aux mesures des cantons pour les cas de rigueur pour les années 2020, 2021 et 2022 conformément à l’art. 12.[^66]
+<sup>2</sup> Il règle le décompte, la gestion et l’exécution des prétentions cantonales concernant la participation de la Confédération aux mesures des cantons pour les cas de rigueur pour les années 2020, 2021 et 2022 conformément à l’art. 12.[^65]
 
-###### Art. 19a[^67]
+###### Art. 19a[^66]
 
 ###### Art. 20 Modification d’un autre acte
 
-…[^68]
+…[^67]
 
 ###### Art. 21 Référendum, entrée en vigueur et durée de validité
 
@@ -231,23 +231,23 @@ Le Conseil fédéral peut édicter des dispositions dérogeant à la loi du 25 j
 
 <sup>5</sup> L’art. 15 a effet jusqu’au 30 juin 2021.
 
-<sup>6</sup> La durée de validité de l’art. 1 mentionnée à l’al. 4 est prolongée jusqu’au 31 décembre 2031.[^69]
+<sup>6</sup> La durée de validité de l’art. 1 mentionnée à l’al. 4 est prolongée jusqu’au 31 décembre 2031.[^68]
 
-<sup>7</sup> La durée de validité de l’art. 17, let. a et c, mentionnée à l’al. 4 est prolongée jusqu’au 31 décembre 2023.[^70]
+<sup>7</sup> La durée de validité de l’art. 17, let. a et c, mentionnée à l’al. 4 est prolongée jusqu’au 31 décembre 2023.[^69]
 
-<sup>8</sup> La durée de validité de l’art. 9, let. c, est prolongée jusqu’au 31 décembre 2031.[^71]
+<sup>8</sup> La durée de validité de l’art. 9, let. c, est prolongée jusqu’au 31 décembre 2031.[^70]
 
-<sup>9</sup> En dérogation à l’al. 2, l’art. 17, let. e, entre en vigueur rétroactivement au 1<sup>er</sup> septembre 2020 et a effet jusqu’au 31 décembre 2021.[^72]
+<sup>9</sup> En dérogation à l’al. 2, l’art. 17, let. e, entre en vigueur rétroactivement au 1<sup>er</sup> septembre 2020 et a effet jusqu’au 31 décembre 2021.[^71]
 
-<sup>10</sup> La durée de validité de l’art. 15 mentionnée à l’al. 5 est prolongée jusqu’au 31 décembre 2021.[^73]
+<sup>10</sup> La durée de validité de l’art. 15 mentionnée à l’al. 5 est prolongée jusqu’au 31 décembre 2021.[^72]
 
-<sup>11</sup> La durée de validité de l’art. 15 mentionnée à l’al. 10 est prolongée jusqu’au 31 décembre 2022.[^74]
+<sup>11</sup> La durée de validité de l’art. 15 mentionnée à l’al. 10 est prolongée jusqu’au 31 décembre 2022.[^73]
 
 [^1]: RS 101
 [^2]: FF 2020 6363
 [^3]: En vigueur jusqu’au 31 déc. 2031 (art. 21, al. 6).
 [^4]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre) (RO 2020 5821; FF 2020 8505). Nouvelle teneur selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2021, prolongé jusqu’au 31 déc. 2031 (RO 2021 153, 878 ch. II al. 3; FF 2021 285, 2515).
-[^5]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2021, prolongé jusqu’au au 31 déc. 2031 (RO 2021 153, 878 ch. II al. 3; FF 2021 285,2515).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2021, prolongé jusqu’au 31 déc. 2031 (RO 2021 153, 878 ch. II al. 3; FF 2021 285,2515).
 [^6]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2021, prolongé jusqu’au 31 déc. 2022 (RO 2021 153, 878 ch. II al. 2; FF 2021 285, 2515).
 [^7]: En vigueur jusqu’au 31 déc. 2022 (RO 2021 878 ch. II al. 2; FF 2021 2515).
 [^8]: En vigueur jusqu’au 31 déc. 2022, sous réserve de l’al. 7, let. d, en vigueur jusqu’au 31 déc. 2021, et des al. 1 et 2, let. a à g, prolongés jusqu’au 30 juin 2024 (RO 2021 878 ch. II al. 2; 2022 817 ch. II; FF 2021 2515; 2022 1549).
@@ -300,20 +300,19 @@ Le Conseil fédéral peut édicter des dispositions dérogeant à la loi du 25 j
 [^55]: En vigueur jusqu’au 31 déc. 2022 (RO 2021 878 ch. II al. 2; FF 2021 2515).
 [^56]: Introduites par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er sept. 2020 au 31 déc. 2021, prolongé jusqu’au 31 déc. 2022 (RO 2020 5821; 2021 878 ch. II al. 2; FF 2020 8505; 2021 2515).
 [^57]: Introduite par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2022 (RO 2021 153; FF 2021 285).
-[^58]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2023 (RO 2021 153; FF 2021 285).
-[^59]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2023 (RO 2021 153; FF 2021 285).
-[^60]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er déc. 2020 au 31 déc. 2021, prolongé jusqu’au au 31 déc. 2022 (RO 2020 5821; 2021 153, 354, 878 ch. II al. 2; FF 2020 8505; 2021 285, 1093, 2515). Erratum de la CdR de l’Ass. féd. du 25 août 2021, publié le 2 sept. 2021 (RO 2021 527).
-[^61]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations) (RO 2021 153; FF 2021 285). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2022 (RO 2021 878; FF 2021 2515).
-[^62]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2022 (RO 2021 153; FF 2021 285).
-[^63]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2021, prolongé jusqu’au 31 déc. 2022 (RO 2021 153, 878 ch. II al. 2; FF 2021 285,2515).
-[^64]: En vigueur jusqu’au 31 déc. 2021 (art. 21, al. 2).
-[^65]: En vigueur jusqu’au 31 déc. 2031 (RO 2021 878 ch. II al. 3; FF 2021 2515).
-[^66]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2031 (RO 2021 878; FF 2021 2515).
-[^67]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2022 (RO 2021 878; FF 2021 2515).
-[^68]: La mod. peut-être consultée au RO 2020 3835.
+[^58]: Introduits par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2023 (RO 2021 153; FF 2021 285).
+[^59]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er déc. 2020 au 31 déc. 2021, prolongé jusqu’au au 31 déc. 2022 (RO 2020 5821; 2021 153, 354, 878 ch. II al. 2; FF 2020 8505; 2021 285, 1093, 2515). Erratum de la CdR de l’Ass. féd. du 25 août 2021, publié le 2 sept. 2021 (RO 2021 527).
+[^60]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations) (RO 2021 153; FF 2021 285). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2022 (RO 2021 878; FF 2021 2515).
+[^61]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2022 (RO 2021 153; FF 2021 285).
+[^62]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2021, prolongé jusqu’au 31 déc. 2022 (RO 2021 153, 878 ch. II al. 2; FF 2021 285,2515).
+[^63]: En vigueur jusqu’au 31 déc. 2021 (art. 21, al. 2).
+[^64]: En vigueur jusqu’au 31 déc. 2031 (RO 2021 878 ch. II al. 3; FF 2021 2515).
+[^65]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2031 (RO 2021 878; FF 2021 2515).
+[^66]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2022 (RO 2021 878; FF 2021 2515).
+[^67]: La mod. peut-être consultée au RO 2020 3835.
+[^68]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur depuis le 19 déc. 2020 (RO 2020 5821; 2021 924; FF 2020 8505).
 [^69]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur depuis le 19 déc. 2020 (RO 2020 5821; 2021 924; FF 2020 8505).
 [^70]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur depuis le 19 déc. 2020 (RO 2020 5821; 2021 924; FF 2020 8505).
-[^71]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur depuis le 19 déc. 2020 (RO 2020 5821; 2021 924; FF 2020 8505).
-[^72]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur depuis le 19 déc. 2020 (RO 2020 5821; FF 2020 8505).
-[^73]: Introduit par le ch. I de la LF du 18 juin 2021 (Allocations pour perte de gain, sport et restrictions de capacité), en vigueur depuis le 19 juin (RO 2021 354; FF 2021 1093).
-[^74]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 878; FF 2021 2515).
+[^71]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur depuis le 19 déc. 2020 (RO 2020 5821; FF 2020 8505).
+[^72]: Introduit par le ch. I de la LF du 18 juin 2021 (Allocations pour perte de gain, sport et restrictions de capacité), en vigueur depuis le 19 juin (RO 2021 354; FF 2021 1093).
+[^73]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 878; FF 2021 2515).
