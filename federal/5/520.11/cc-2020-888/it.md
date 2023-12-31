@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordinanza sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20230901-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla protezione civile
 
 (OPCi)
 
-dell’11 novembre 2020 (Stato 1° settembre 2023)
+dell’11 novembre 2020 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -134,7 +134,7 @@ Una domanda di nuovo apprezzamento medico dell’idoneità al servizio di protez
 
 <sup>3</sup> La notificata della decisione è disciplinata dall’articolo 7.
 
-## Sezione 3: Apprezzamento medico dell’idoneità a prestare servizio <br>di protezione civile
+## Sezione 3: Apprezzamento medico dell’idoneità a prestare servizio di protezione civile
 
 ###### Art. 10 Militi da sottoporre all’apprezzamento medico
 
@@ -338,7 +338,7 @@ Danno diritto al soldo:
 
 ###### Art. 27 Calcolo del soldo
 
-<sup>1</sup> L’ammontare del soldo si basa sui gradi nella protezione civile; è disciplinato nell’allegato 1.
+<sup>1</sup> L’ammontare del soldo si basa sul grado secondo l’articolo 31 capoverso 1 dell’ordinanza del 21 febbraio 2018[^6] concernente l’amministrazione dell’esercito.[^7]
 
 <sup>2</sup> Prestazioni di servizio corrispondenti a una funzione superiore a quella del proprio grado non danno diritto a un soldo più elevato.
 
@@ -412,12 +412,12 @@ La tenuta dei controlli da parte della protezione civile nel Sistema di gestione
 - d. l’allestimento di preavvisi di servizio e convocazioni;
 - e. l’amministrazione della corrispondenza;
 - f. la registrazione dei giorni di servizio prestati;
-- g.[^6] l’amministrazione dei volontari e di altre persone secondo l’articolo 4 capoverso 4 dell’ordinanza del 16 dicembre 2009[^7] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (OSIM);
+- g.[^8] l’amministrazione dei volontari e di altre persone secondo l’articolo 4 capoverso 4 dell’ordinanza del 16 dicembre 2009[^9] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (OSIM);
 - h. l’archiviazione dei documenti allestiti o ricevuti in relazione alle persone soggette all’obbligo di prestare servizio, dichiarate abili al servizio o che prestano servizio oppure a una prestazione di servizio.
 
 <sup>2</sup> La tenuta dei controlli è di competenza degli organi cantonali responsabili della protezione civile.
 
-<sup>3</sup> Titolare dei dati contenuti nel PISA è il comando Istruzione (art. 2*a* e allegato 1 OSIM). L’UFPP è titolare dei dati contenuti nel PISA per il settore protezione civile.[^8]
+<sup>3</sup> Titolare dei dati contenuti nel PISA è il comando Istruzione (art. 2*a* e allegato 1 OSIM). L’UFPP è titolare dei dati contenuti nel PISA per il settore protezione civile.[^10]
 
 ###### Art. 38 Correttezza dei dati nel PISA
 
@@ -471,7 +471,7 @@ Chi, per motivi di salute, non può entrare in servizio, deve informare senza in
 
 <sup>3</sup>
 
-Per «personale degli organi cantonali e comunali responsabili della protezione civile» secondo l’articolo 1*a* capoverso 3 della legge federale del 25 settembre 1952[^9] sulle indennità di perdita di guadagno s’intendono le seguenti persone impiegate a tempo pieno o parziale presso un organo statale:
+Per «personale degli organi cantonali e comunali responsabili della protezione civile» secondo l’articolo 1*a* capoverso 3 della legge federale del 25 settembre 1952[^11] sulle indennità di perdita di guadagno s’intendono le seguenti persone impiegate a tempo pieno o parziale presso un organo statale:
 
 - a. comandanti della protezione civile e loro sostituti;
 - b. istruttori della protezione civile.
@@ -524,7 +524,7 @@ Gli interventi di pubblica utilità possono essere prestati quando:
 
 ###### Art. 52 Versamento di una parte dell’introito al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno
 
-<sup>1</sup> Se l’evento gli permette di conseguire un cospicuo introito, il richiedente è tenuto a versare una parte adeguata dello stesso al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno. Su relativa richiesta presenta il conteggio finale dell’evento all’UFPP.[^10]
+<sup>1</sup> Se l’evento gli permette di conseguire un cospicuo introito, il richiedente è tenuto a versare una parte adeguata dello stesso al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno. Su relativa richiesta presenta il conteggio finale dell’evento all’UFPP.[^12]
 
 <sup>2</sup> L’importo da versare corrisponde al massimo alla somma delle indennità di perdita di guadagno versate ai militi della protezione civile impiegati conformemente all’ordinamento delle indennità di perdita di guadagno.
 
@@ -865,7 +865,7 @@ L’UFPP approva il progetto se le seguenti condizioni sono soddisfatte:
 
 <sup>3</sup> Nel caso di eventi più rari con un periodo di ritorno fino a 1000 anni, i danni devono essere limitati al minimo grazie a misure architettoniche e organizzative.
 
-<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^11].
+<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^13].
 
 <sup>5</sup> L’involucro protettivo deve essere concepito per una durata d’utilizzo di almeno 100 anni.
 
@@ -1155,9 +1155,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 
 Allegato 1
 
-(art. 27 cpv. 1 nonché 30 cpv. 2 e 3)
+(art. 30 cpv. 2 e 3)
 
-# Funzioni e gradi nella protezione civile, soldo
+# Funzioni e gradi nella protezione civile
 
 | Livello | Funzione | Grado |
 |---|---|---|
@@ -1170,21 +1170,6 @@ Allegato 1
 | Capo gruppo | Sottufficiale aiuto alla condotta Sottufficiale assistenza Sottufficiale Care Sottufficiale servizio sanitario Sottufficiale pionieri Sottufficiale NBC Sottufficiale cucina Sottufficiale materiale Sottufficiale infrastruttura Sottufficiale trasporti Sottufficiale protezione dei beni culturali | Sergente, caporale |
 | Specialista (livello truppa) | Specialista Care Specialista servizio sanitario Specialista NBC Ordinanza d’ufficio Conducente Specialista protezione dei beni culturali | Appuntato, soldato |
 | Funzioni di base (livello truppa) | Aiutante della condotta Addetto all’assistenza Pioniere Cuoco Sorvegliante dell’infrastruttura Sorvegliante del materiale | Appuntato, soldato, recluta |
-
-| Funzione / Grado | Soldo in fr. |
-|---|---|
-| Tenente colonnello | 20.– |
-| Maggiore | 18.– |
-| Capitano | 16.– |
-| Primo tenente | 14.– |
-| Tenente | 12.– |
-| Furiere | 10.– |
-| Sergente maggiore | 9.– |
-| Sergente | 8.– |
-| Caporale | 7.– |
-| Appuntato | 6.– |
-| Soldato | 5.– |
-| Recluta | 4.– |
 
 Allegato 2
 
@@ -1361,30 +1346,32 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 5 dicembre 2003[^12] sulla protezione civile;
-- 2. l’ordinanza del DDPS del 9 dicembre 2003[^13] sulle funzioni, i gradi e il soldo nella protezione civile;
-- 3. l’ordinanza del 6 giugno 2008[^14] sugli interventi di pubblica utilità della protezione civile;
-- 4. l’ordinanza del 5 dicembre 2003[^15] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
+- 1. l’ordinanza del 5 dicembre 2003[^14] sulla protezione civile;
+- 2. l’ordinanza del DDPS del 9 dicembre 2003[^15] sulle funzioni, i gradi e il soldo nella protezione civile;
+- 3. l’ordinanza del 6 giugno 2008[^16] sugli interventi di pubblica utilità della protezione civile;
+- 4. l’ordinanza del 5 dicembre 2003[^17] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^16]
+...[^18]
 
 [^1]: RS 520.1
 [^2]: RS 511.12
 [^3]: RS 833.1
 [^4]: RS 510.91
 [^5]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
-[^6]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
-[^7]: RS 510.911
-[^8]: Nuovo testo giusta l’all. 2 n. II 66 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^9]: RS 834.1
-[^10]: La correzione del 22 gen. 2021 concerne soltanto il testo francese (RU 2021 27).
-[^11]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
-[^12]: [RU 2003 5147, 2006 4705 n. II 41, 2008 2887 art. 15, 2009 6667 all. 36 n. 7, 2011 5903, 2012 6493 all. 2 n. 3, 2015 195, 2018 641 n. III]
-[^13]: [RU 2003 5161, 2012 449, 2015 3933]
-[^14]: [RU 2008 2887, 2015 195 all. n. 2]
-[^15]: [RU 2003 5179, 2005 2885 all. n. 6, 2012 6493 all. 2 n. 4]
-[^16]: Le mod. possono essere consultate alla RU 2020 5031.
+[^6]: RS 510.301
+[^7]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 647).
+[^8]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133)
+[^9]: RS 510.911
+[^10]: Nuovo testo giusta l’all. 2 n. II 66 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: RS 834.1
+[^12]: La correzione del 22 gen. 2021 concerne soltanto il testo francese (RU 2021 27).
+[^13]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
+[^14]: [RU 2003 5147, 2006 4705 n. II 41, 2008 2887 art. 15, 2009 6667 all. 36 n. 7, 2011 5903, 2012 6493 all. 2 n. 3, 2015 195, 2018 641 n. III]
+[^15]: [RU 2003 5161, 2012 449, 2015 3933]
+[^16]: [RU 2008 2887, 2015 195 all. n. 2]
+[^17]: [RU 2003 5179, 2005 2885 all. n. 6, 2012 6493 all. 2 n. 4]
+[^18]: Le mod. possono essere consultate alla RU 2020 5031.
