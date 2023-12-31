@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 short: "VVEA"
 lang: "de"
-version: "2023-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20230926/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20230926-de-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20240101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung über die Vermeidung und die Entsorgung von Abfällen
 
 (Abfallverordnung, VVEA)
 
-vom 4. Dezember 2015 (Stand am 26. September 2023)
+vom 4. Dezember 2015 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -197,7 +197,7 @@ Biogene Abfälle sind rein stofflich oder durch Vergären zu verwerten, sofern:
 
 <sup>2</sup> In Tier- und Knochenmehl enthaltener Phosphor ist stofflich zu verwerten, soweit das Tier- und Knochenmehl nicht als Futtermittel verwendet wird.
 
-<sup>3</sup> Bei der Rückgewinnung von Phosphor aus Abfällen nach Absatz 1 oder 2 sind die in diesen Abfällen enthaltenen Schadstoffe nach dem Stand der Technik zu entfernen. Wird der zurückgewonnene Phosphor für die Herstellung eines Düngers verwendet, so müssen zudem die Anforderungen Anhang 2.6 Ziffer 2.2.4 ChemRRV[^17] erfüllt sein.[^18]
+<sup>3</sup> Bei der Rückgewinnung von Phosphor aus Abfällen nach Absatz 1 oder 2 sind die in diesen Abfällen enthaltenen Schadstoffe nach dem Stand der Technik zu entfernen. Wird der zurückgewonnene Phosphor für die Herstellung eines Düngers verwendet, so müssen zudem die Anforderungen nach Anhang 2.6 Ziffer 2.2.2.2 ChemRRV erfüllt sein.[^17]
 
 ###### Art. 16 Angaben zur Entsorgung von Bauabfällen
 
@@ -223,7 +223,7 @@ Bei Bauarbeiten sind Sonderabfälle von den übrigen Abfällen zu trennen und se
 - e. brennbare Abfälle, die nicht stofflich verwertbar sind;
 - f. andere Abfälle.
 
-<sup>2</sup> Soweit die Trennung der übrigen Bauabfälle auf der Baustelle betrieblich nicht möglich ist, sind die Abfälle in geeigneten Anlagen zu trennen.[^19]
+<sup>2</sup> Soweit die Trennung der übrigen Bauabfälle auf der Baustelle betrieblich nicht möglich ist, sind die Abfälle in geeigneten Anlagen zu trennen.[^18]
 
 <sup>3</sup> Die Behörde kann eine weitergehende Trennung verlangen, wenn dadurch zusätzliche Anteile der Abfälle verwertet werden können.
 
@@ -234,7 +234,7 @@ Bei Bauarbeiten sind Sonderabfälle von den übrigen Abfällen zu trennen und se
 Abgetragener Ober- und Unterboden ist möglichst vollständig zu verwerten, wenn er:
 
 - a. sich aufgrund seiner Eigenschaften für die vorgesehene Verwertung eignet;
-- b. die Richtwerte nach den Anhängen 1 und 2 der Verordnung vom 1. Juli 1998[^20] über Belastungen des Bodens (VBBo) einhält; und
+- b. die Richtwerte nach den Anhängen 1 und 2 der Verordnung vom 1. Juli 1998[^19] über Belastungen des Bodens (VBBo) einhält; und
 - c. weder Fremdstoffe noch invasive gebietsfremde Organismen enthält.
 
 <sup>2</sup> Bei der Verwertung ist mit dem Ober- und Unterboden gemäss den Artikeln 6 und 7 VBBo umzugehen.
@@ -256,15 +256,15 @@ Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 erfü
 
 - a. als Rohstoff für die Herstellung von hydraulisch oder bituminös gebundenen Baustoffen;
 - b. als Baustoff auf Deponien der Typen B–E;
-- c.[^21] als Rohmaterial für die Herstellung von Zementklinker;
-- d.[^22] bei Tiefbauarbeiten am Ort, an dem das Material anfällt, sofern eine allenfalls notwendige Behandlung des Materials am oder direkt neben dem Ort erfolgt; vorbehalten bleibt Artikel 3 der Altlasten-Verordnung vom 26. August 1998[^23] (AltlV).
+- c.[^20] als Rohmaterial für die Herstellung von Zementklinker;
+- d.[^21] bei Tiefbauarbeiten am Ort, an dem das Material anfällt, sofern eine allenfalls notwendige Behandlung des Materials am oder direkt neben dem Ort erfolgt; vorbehalten bleibt Artikel 3 der Altlasten-Verordnung vom 26. August 1998[^22] (AltlV).
 
 <sup>3</sup>
 
-Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 nicht erfüllt, darf nicht verwertet werden. Ausgenommen sind die Verwertung im Zementwerk gemäss Anhang 4 Ziffer 1 und die Verwertung von Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 5 Ziffer 2.3 erfüllt:[^24]
+Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 nicht erfüllt, darf nicht verwertet werden. Ausgenommen sind die Verwertung im Zementwerk gemäss Anhang 4 Ziffer 1 und die Verwertung von Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 5 Ziffer 2.3 erfüllt:[^23]
 
 - a. als Baustoff auf Deponien der Typen C–E; oder
-- b.[^25] im Rahmen der Sanierung der Altlast, auf der das Material anfällt; eine dafür allenfalls notwendige Behandlung des Materials muss auf oder direkt neben der Altlast erfolgen.
+- b.[^24] im Rahmen der Sanierung der Altlast, auf der das Material anfällt; eine dafür allenfalls notwendige Behandlung des Materials muss auf oder direkt neben der Altlast erfolgen.
 
 ###### Art. 20 Mineralische Abfälle aus dem Abbruch von Bauwerken
 
@@ -284,9 +284,9 @@ Aus der leichtesten Fraktion, die bei der Zerkleinerung von metallhaltigen Abfä
 
 <sup>2</sup> Die restlichen Anteile von Strassenwischgut nach Absatz 1 sowie anderes Strassenwischgut, das Siedlungsabfälle oder Abfälle vergleichbarer Zusammensetzung oder einen hohen biogenen Anteil enthält, müssen in geeigneten Anlagen thermisch behandelt werden.
 
-###### Art. 23 Elektroofenschlacke[^26]
+###### Art. 23 Elektroofenschlacke[^25]
 
-Elektroofenschlacke darf mit Zustimmung der kantonalen Behörde nur verwertet werden, wenn:[^27]
+Elektroofenschlacke darf mit Zustimmung der kantonalen Behörde nur verwertet werden, wenn:[^26]
 
 - a. die Verwertung im Rahmen von Bauarbeiten in hydraulisch oder bituminös gebundener Form oder unter einer wasserundurchlässigen Oberfläche erfolgt; und
 - b. die Elektroofenschlacke aus der Herstellung von un- oder niedriglegierten Stählen nach 1989 stammt.
@@ -299,7 +299,7 @@ Elektroofenschlacke darf mit Zustimmung der kantonalen Behörde nur verwertet we
 
 ## 4. Abschnitt: Ablagerung von Abfällen
 
-###### Art. 25 Allgemeine Vorschriften[^28]
+###### Art. 25 Allgemeine Vorschriften[^27]
 
 <sup>1</sup> Abfälle dürfen auf Deponien nur abgelagert werden, wenn sie die Anforderungen nach Anhang 5 erfüllen. Die Errichtungs- und die Betriebsbewilligung können weitergehende Beschränkungen enthalten.
 
@@ -307,7 +307,7 @@ Elektroofenschlacke darf mit Zustimmung der kantonalen Behörde nur verwertet we
 
 <sup>3</sup> Flüssige, explosive, infektiöse und brennbare Abfälle dürfen nicht abgelagert werden.
 
-###### Art. 25a[^29] Quecksilberabfälle
+###### Art. 25a[^28] Quecksilberabfälle
 
 <sup>1</sup> Quecksilberabfälle nach Artikel 3 Buchstabe f<sup>bis</sup> Ziffern 1 und 2 sind umweltverträglich und nach dem Stand der Technik zu entsorgen.
 
@@ -329,11 +329,11 @@ Elektroofenschlacke darf mit Zustimmung der kantonalen Behörde nur verwertet we
 
 Inhaberinnen und Inhaber von Abfallanlagen müssen:
 
-- a.[^30] die Anlagen so betreiben, dass möglichst keine schädlichen oder lästigen Einwirkungen auf die Umwelt entstehen;
+- a.[^29] die Anlagen so betreiben, dass möglichst keine schädlichen oder lästigen Einwirkungen auf die Umwelt entstehen;
 - b. die Abfälle bei der Entgegennahme kontrollieren und sicherstellen, dass nur zugelassene Abfälle in den Anlagen entsorgt werden;
 - c. die in den Anlagen entstehenden Rückstände umweltverträglich entsorgen;
 - d. sicherstellen, dass der Energiegehalt der Abfälle bei deren Entsorgung so weit wie möglich genutzt wird;
-- e.[^31] ein Verzeichnis über die angenommenen Mengen der in Anhang 1 genannten Abfallkategorien mit Angabe der Herkunft sowie die in den Anlagen entstehenden Rückstände und Emissionen führen und das Verzeichnis der Behörde jährlich zustellen; davon ausgenommen sind Zwischenlager nach den Artikeln 29 und 30;
+- e.[^30] ein Verzeichnis über die angenommenen Mengen der in Anhang 1 genannten Abfallkategorien mit Angabe der Herkunft sowie die in den Anlagen entstehenden Rückstände und Emissionen führen und das Verzeichnis der Behörde jährlich zustellen; davon ausgenommen sind Zwischenlager nach den Artikeln 29 und 30;
 - f. sicherstellen, dass sie selber und das Personal über die erforderlichen Fachkenntnisse für den fachgerechten Betrieb der Anlagen verfügen und der Behörde auf deren Verlangen die entsprechenden Aus- und Weiterbildungszeugnisse vorweisen;
 - g. die Anlagen regelmässig kontrollieren und warten und insbesondere durch Emissionsmessungen prüfen, ob die Anforderungen der Umwelt- und Gewässerschutzgesetzgebung eingehalten werden;
 - h. bei mobilen Anlagen sicherstellen, dass nur die am jeweiligen Einsatzort anfallenden Abfälle behandelt werden.
@@ -348,7 +348,7 @@ Inhaberinnen und Inhaber von Abfallanlagen müssen:
 
 ## 2. Abschnitt: Zwischenlager
 
-###### Art. 29[^32] Errichtung
+###### Art. 29[^31] Errichtung
 
 <sup>1</sup> Zwischenlager dürfen nur errichtet werden, wenn die Anforderungen der Umwelt- und insbesondere der Gewässerschutzgesetzgebung eingehalten werden.
 
@@ -356,24 +356,24 @@ Inhaberinnen und Inhaber von Abfallanlagen müssen:
 
 <sup>3</sup> Die Zwischenlagerung von Abfällen muss getrennt von den abgelagerten Abfällen erfolgen.
 
-###### Art. 30 Betrieb und Sicherheitsleistung[^33]
+###### Art. 30 Betrieb und Sicherheitsleistung[^32]
 
 <sup>1</sup> Abfälle dürfen höchstens fünf Jahre zwischengelagert werden. Bei Ablauf der Lagerfrist kann die Behörde die Zwischenlagerung einmalig um höchstens fünf Jahre verlängern, wenn innert der vergangenen Lagerdauer nachweislich eine sinnvolle Entsorgung nicht möglich war.
 
-<sup>2</sup> Auf Deponien der Typen C-E und bei Anlagen zur thermischen Behandlung dürfen zu Ballen gepresste gär- und fäulnisfähige Abfälle zwischengelagert werden.[^34]
+<sup>2</sup> Auf Deponien der Typen C-E und bei Anlagen zur thermischen Behandlung dürfen zu Ballen gepresste gär- und fäulnisfähige Abfälle zwischengelagert werden.[^33]
 
-- [tab] <sup>3</sup> Die kantonale Behörde kann von den Inhaberinnen und Inhabern eines Zwischenlagers zum Zweck der Sicherstellung der Kosten im Schadensfall eine Sicherheitsleistung in Form einer Bankgarantie oder einer Versicherung einfordern.[^35]
-- [tab] <sup>4</sup> …[^36]
+- [tab] <sup>3</sup> Die kantonale Behörde kann von den Inhaberinnen und Inhabern eines Zwischenlagers zum Zweck der Sicherstellung der Kosten im Schadensfall eine Sicherheitsleistung in Form einer Bankgarantie oder einer Versicherung einfordern.[^34]
+- [tab] <sup>4</sup> …[^35]
 
 ## 3. Abschnitt: Anlagen zur thermischen Behandlung von Abfällen
 
 ###### Art. 31 Errichtung
 
-Anlagen zur thermischen Behandlung von Abfällen dürfen errichtet oder in ihrer Kapazität erweitert werden, wenn die baulichen Einrichtungen gewährleisten, dass:[^37]
+Anlagen zur thermischen Behandlung von Abfällen dürfen errichtet oder in ihrer Kapazität erweitert werden, wenn die baulichen Einrichtungen gewährleisten, dass:[^36]
 
 - a. keine diffusen Abgase austreten;
-- b.[^38] bei Anlagen, in denen flüssige Abfälle mit einem Flammpunkt unter 60 °C und infektiöse Sonderabfälle behandelt werden, solche Abfälle getrennt von den anderen Abfällen und möglichst direkt in den Raum, in dem die thermische Behandlung stattfindet, eingebracht werden können;
-- c.[^39] bei Anlagen, in denen Siedlungsabfälle oder Abfälle vergleichbarer Zusammensetzung verbrannt werden, mindestens 80 Prozent des Energiegehalts ausserhalb der Anlagen genutzt wird; die Nutzung von Energie zur Abscheidung von CO<sub>2</sub> aus dem Rauchgas gilt als Nutzung ausserhalb der Anlagen.
+- b.[^37] bei Anlagen, in denen flüssige Abfälle mit einem Flammpunkt unter 60 °C und infektiöse Sonderabfälle behandelt werden, solche Abfälle getrennt von den anderen Abfällen und möglichst direkt in den Raum, in dem die thermische Behandlung stattfindet, eingebracht werden können;
+- c.[^38] bei Anlagen, in denen Siedlungsabfälle oder Abfälle vergleichbarer Zusammensetzung verbrannt werden, mindestens 80 Prozent des Energiegehalts ausserhalb der Anlagen genutzt wird; die Nutzung von Energie zur Abscheidung von CO<sub>2</sub> aus dem Rauchgas gilt als Nutzung ausserhalb der Anlagen.
 
 ###### Art. 32 Betrieb
 
@@ -383,10 +383,10 @@ Anlagen zur thermischen Behandlung von Abfällen dürfen errichtet oder in ihrer
 
 Inhaberinnen und Inhaber von Anlagen müssen diese so betreiben, dass:
 
-- a.[^40] von Siedlungsabfällen und Abfällen vergleichbarer Zusammensetzung mindestens 55 Prozent des Energiegehalts ausserhalb der Anlagen genutzt wird; die Nutzung von Energie zur Abscheidung von CO<sub>2</sub> aus dem Rauchgas gilt als Nutzung ausserhalb der Anlagen;
+- a.[^39] von Siedlungsabfällen und Abfällen vergleichbarer Zusammensetzung mindestens 55 Prozent des Energiegehalts ausserhalb der Anlagen genutzt wird; die Nutzung von Energie zur Abscheidung von CO<sub>2</sub> aus dem Rauchgas gilt als Nutzung ausserhalb der Anlagen;
 - b. halogenierte organische Verbindungen bei der Behandlung möglichst vollständig zersetzt und nur minimal neu gebildet werden;
-- c.[^41] Sonderabfälle, die mehr als ein Gewichtsprozent organisch gebundene Halogene enthalten, bei einer Mindesttemperatur von 1100 °C während mindestens 2 Sekunden behandelt werden; die Behörde kann andere Mindesttemperaturen und Verweilzeiten zulassen, wenn nachgewiesen wird, dass dadurch nicht mehr Verbrennungsrückstände entstehen und diese keine höheren Gehalte an organischen Schadstoffen wie PAK, PCDD, PCDF, PCB enthalten;
-- d.[^42] flüssige Abfälle mit einem Flammpunkt unter 60 °C und infektiöse Sonderabfälle getrennt von den anderen Abfällen und möglichst direkt in den Raum, in dem die thermische Behandlung stattfindet, eingebracht werden;
+- c.[^40] Sonderabfälle, die mehr als ein Gewichtsprozent organisch gebundene Halogene enthalten, bei einer Mindesttemperatur von 1100 °C während mindestens 2 Sekunden behandelt werden; die Behörde kann andere Mindesttemperaturen und Verweilzeiten zulassen, wenn nachgewiesen wird, dass dadurch nicht mehr Verbrennungsrückstände entstehen und diese keine höheren Gehalte an organischen Schadstoffen wie PAK, PCDD, PCDF, PCB enthalten;
+- d.[^41] flüssige Abfälle mit einem Flammpunkt unter 60 °C und infektiöse Sonderabfälle getrennt von den anderen Abfällen und möglichst direkt in den Raum, in dem die thermische Behandlung stattfindet, eingebracht werden;
 - e. die Schlacke höchstens zwei Gewichtsprozent unverbrannte Anteile, gemessen als gesamter organischer Kohlenstoff (TOC), enthält;
 - f. im Falle einer Betriebsstörung alle Abfälle, die sich im Raum der thermischen Behandlung befinden, fertig behandelt werden;
 - g. bei Anlagen, in denen Siedlungsabfälle oder Abfälle vergleichbarer Zusammensetzung verbrannt werden, Metalle aus der Filterasche zurückgewonnen werden.
@@ -409,7 +409,7 @@ Die baulichen Einrichtungen müssen gewährleisten, dass:
 
 ###### Art. 34 Betrieb
 
-<sup>1</sup> In Kompostierungs- und Vergärungsanlagen, die jährlich mehr als 100 t Abfälle annehmen, dürfen nur biogene Abfälle verrottet oder vergärt werden, die sich aufgrund ihrer Eigenschaften, insbesondere ihrer Nähr- und Schadstoffgehalte, für das entsprechende Verfahren und für die Verwertung als Dünger im Sinne von Artikel 5 der Dünger-Verordnung vom 10. Januar 2001[^43] (DüV) eignen. Ausgenommen vom Erfordernis der Eignung als Dünger sind Abfälle, die in Anlagen zur Co-Vergärung in Abwasserreinigungsanlagen vergärt werden.
+<sup>1</sup> In Kompostierungs- und Vergärungsanlagen, die jährlich mehr als 100 t Abfälle annehmen, dürfen nur biogene Abfälle verrottet oder vergärt werden, die sich aufgrund ihrer Eigenschaften, insbesondere ihrer Nähr- und Schadstoffgehalte, für das entsprechende Verfahren und für die Verwertung als Dünger im Sinne von Artikel 5 der Dünger-Verordnung vom 10. Januar 2001[^42] (DüV) eignen. Ausgenommen vom Erfordernis der Eignung als Dünger sind Abfälle, die in Anlagen zur Co-Vergärung in Abwasserreinigungsanlagen vergärt werden.
 
 <sup>2</sup>
 
@@ -418,7 +418,7 @@ Verpackte biogene Abfälle dürfen in Kompostierungs- und Vergärungsanlagen nac
 - a. die Verpackung biologisch abbaubar ist und sich für das entsprechende Verfahren eignet; oder
 - b. die Verpackung vor oder während der Verrottung oder Vergärung möglichst vollständig entfernt wird.
 
-<sup>3</sup> Im Übrigen gelten die Vorschriften der DüV und der ChemRRV[^44] betreffend Kompost und Gärgut.
+<sup>3</sup> Im Übrigen gelten die Vorschriften der DüV und der ChemRRV[^43] betreffend Kompost und Gärgut.
 
 ## 5. Abschnitt: Deponien
 
@@ -574,7 +574,7 @@ Die Inhaberin oder der Inhaber einer Deponie oder eines Kompartiments muss währ
 
 ###### Art. 45 Geoinformation
 
-Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^45] als Fachstelle des Bundes bezeichnet ist.
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^44] als Fachstelle des Bundes bezeichnet ist.
 
 ###### Art. 46 Vollzugshilfe des BAFU
 
@@ -584,7 +584,7 @@ Das BAFU erarbeitet zur Anwendung dieser Verordnung, insbesondere zum Stand der 
 
 ###### Art. 47 Aufhebung eines anderen Erlasses
 
-Die Technische Verordnung vom 10. Dezember 1990[^46] über Abfälle wird aufgehoben.
+Die Technische Verordnung vom 10. Dezember 1990[^45] über Abfälle wird aufgehoben.
 
 ###### Art. 48 Änderung anderer Erlasse
 
@@ -598,7 +598,7 @@ Die Änderung anderer Erlasse wird in Anhang 6 geregelt.
 
 <sup>2</sup> Bis zum 31. Dezember 2018 gelten als Siedlungsabfälle die aus Haushalten stammenden Abfälle sowie andere Abfälle vergleichbarer Zusammensetzung.
 
-###### Art. 50[^47] Berichterstattung
+###### Art. 50[^46] Berichterstattung
 
 Die Pflicht zur Berichterstattung nach Artikel 6 gilt ab dem 1. Januar 2021.
 
@@ -615,15 +615,15 @@ Ausbauasphalt mit einem Gehalt von mehr als 250 mg PAK pro kg darf im Rahmen von
 - a. der Ausbauasphalt höchstens 1000 mg PAK pro kg enthält und in geeigneten Anlagen so mit anderem Material vermischt wird, dass er bei der Verwertung höchstens 250 mg PAK pro kg enthält; oder
 - b. der Ausbauasphalt mit Zustimmung der kantonalen Behörde so verwendet wird, dass keine Emissionen von PAK entstehen. Die kantonale Behörde erfasst den genauen Gehalt an PAK im Ausbauasphalt sowie den Standort der Verwertung und bewahrt die Informationen während mindestens 25 Jahren auf.
 
-<sup>2</sup> Ausbauasphalt mit einem Gehalt von mehr als 250 mg PAK pro kg darf bis zum 31. Dezember 2027 auf einer Deponie des Typs E abgelagert werden.[^48]
+<sup>2</sup> Ausbauasphalt mit einem Gehalt von mehr als 250 mg PAK pro kg darf bis zum 31. Dezember 2027 auf einer Deponie des Typs E abgelagert werden.[^47]
 
-<sup>3</sup> Ausbauasphalt mit einem Gehalt von bis zu 250 mg PAK pro kg darf bis zum 31. Dezember 2027 auf einer Deponie des Typs B abgelagert werden.[^49]
+<sup>3</sup> Ausbauasphalt mit einem Gehalt von bis zu 250 mg PAK pro kg darf bis zum 31. Dezember 2027 auf einer Deponie des Typs B abgelagert werden.[^48]
 
-###### Art. 52a[^50] Holzasche
+###### Art. 52a[^49] Holzasche
 
-Filteraschen und -stäube aus der thermischen Behandlung von Holz, welches gemäss Anhang 5 Ziffer 31 Absatz 2 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^51] (LRV) nicht als Holzbrennstoff gilt, dürfen bis 31. Dezember 2025auf Deponien der Typen D und E (Anhang 5 Ziffer 4.1 und 5.1) abgelagert werden.
+Filteraschen und -stäube aus der thermischen Behandlung von Holz, welches gemäss Anhang 5 Ziffer 31 Absatz 2 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^50] (LRV) nicht als Holzbrennstoff gilt, dürfen bis 31. Dezember 2025auf Deponien der Typen D und E (Anhang 5 Ziffer 4.1 und 5.1) abgelagert werden.
 
-###### Art. 52b[^52] Dioxine und Furane
+###### Art. 52b[^51] Dioxine und Furane
 
 Rückstände aus der thermischen Behandlung von Abfällen sollen so wenig an Dioxinen (PCDD) und Furanen (PCDF) enthalten, als nach dem Stand der Technik möglich ist (Anhang 5 Ziffern 3.3 und 4.2). Bis zum 31. Dezember 2026 dürfen sie höchstens 3 µg Toxizitätsäquivalente (TEQ) pro kg enthalten.
 
@@ -633,7 +633,7 @@ Rückstände aus der thermischen Behandlung von Abfällen sollen so wenig an Dio
 
 <sup>2</sup> Die kantonale Behörde beurteilt bis spätestens am 31. Dezember 2020, ob von den Deponien und Kompartimenten schädliche oder lästige Einwirkungen auf die Umwelt ausgehen können oder sie innerhalb von 50 Jahren nach ihrem Abschluss voraussichtlich zu schädlichen oder lästigen Einwirkungen führen können (Gefährdungsabschätzung). Die Inhaberinnen oder Inhaber der Deponien liefern der Behörde die dafür notwendigen Grundlagen.
 
-<sup>3</sup> Deponien und Kompartimente, bei denen die Gefährdungsabschätzung ergibt, dass von ihnen schädliche oder lästige Einwirkungen auf die Umwelt ausgehen oder dass eine konkrete Gefahr solcher Einwirkungen besteht, dürfen nicht weiterbetrieben werden, solange sie nicht nach den Vorgaben der AltlV[^53] saniert sind.
+<sup>3</sup> Deponien und Kompartimente, bei denen die Gefährdungsabschätzung ergibt, dass von ihnen schädliche oder lästige Einwirkungen auf die Umwelt ausgehen oder dass eine konkrete Gefahr solcher Einwirkungen besteht, dürfen nicht weiterbetrieben werden, solange sie nicht nach den Vorgaben der AltlV[^52] saniert sind.
 
 <sup>4</sup> Deponien und Kompartimente, bei denen die Gefährdungsabschätzung ergibt, dass sie innerhalb von 50 Jahren nach deren Abschluss voraussichtlich zu schädlichen oder lästigen Einwirkungen auf die Umwelt führen oder bei denen in diesem Zeitraum eine konkrete Gefahr solcher Einwirkungen besteht, dürfen weiterbetrieben werden, sofern die möglichen Einwirkungen mit geeigneten Massnahmen verhindert werden.
 
@@ -645,7 +645,7 @@ Rückstände aus der thermischen Behandlung von Abfällen sollen so wenig an Dio
 
 <sup>2</sup> Die Pflicht nach Artikel 32 Absatz 2 Buchstabe a zur Nutzung von mindestens 55 Prozent des Energiegehalts von Siedlungsabfällen und Abfällen vergleichbarer Zusammensetzung in Anlagen zur thermischen Behandlung von Abfällen gilt ab dem 1. Januar 2026.
 
-<sup>3</sup> Die Pflicht nach Artikel 32 Absatz 2 Buchstabe g zur Rückgewinnung von Metallen aus Filterasche, die bei der Behandlung von Siedlungsabfällen und Abfällen vergleichbarer Zusammensetzung anfällt, gilt ab dem 1. Januar 2026. Filterasche darf bis zu diesem Zeitpunkt ohne Rückgewinnung von Metallen in hydraulisch gebundener Form auf Deponien oder Kompartimenten des Typs C abgelagert werden, sofern die vorhandenen Behandlungskapazitäten für die Rückgewinnung ausgelastet sind.[^54]
+<sup>3</sup> Die Pflicht nach Artikel 32 Absatz 2 Buchstabe g zur Rückgewinnung von Metallen aus Filterasche, die bei der Behandlung von Siedlungsabfällen und Abfällen vergleichbarer Zusammensetzung anfällt, gilt ab dem 1. Januar 2026. Filterasche darf bis zu diesem Zeitpunkt ohne Rückgewinnung von Metallen in hydraulisch gebundener Form auf Deponien oder Kompartimenten des Typs C abgelagert werden, sofern die vorhandenen Behandlungskapazitäten für die Rückgewinnung ausgelastet sind.[^53]
 
 ## 4. Abschnitt: Inkrafttreten
 
@@ -705,11 +705,11 @@ Anhang 1
 | 4105 | Asbesthaltige Abfälle |
 | 4106 | Andere mineralische Sonderabfälle |
 | 4107 | Feuerfeste Materialien |
-| 4201 | Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält[^55] |
+| 4201 | Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält[^54] |
 | 4202 | Ausbauasphalt mit einem Gehalt von 250 bis 1000 mg PAK pro kg |
 | 4203 | Gemischte und verschmutzte Bauabfälle, die keine gefährlichen Stoffe enthalten |
-| 4301 | Unverschmutztes Aushubmaterial[^56] |
-| 4302 | Schwach verschmutztes Aushubmaterial[^57] |
+| 4301 | Unverschmutztes Aushubmaterial[^55] |
+| 4302 | Schwach verschmutztes Aushubmaterial[^56] |
 | 4303 | Betonabbruch |
 | 4304 | Mischabbruch |
 | 4305 | Ziegelbruch |
@@ -964,7 +964,7 @@ Anhang 4
 | **** Σ6BTEX: Benzol, Toluol, Ethylbenzol, *o*-Xylol, *m*-Xylol, *p*-Xylol |  |
 | ***** Σ16 EPA-PAK: Naphthalin, Acenaphthylen, 1,2-Dihydroacenaphthylen, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren, Benz[*a*]anthracen, Chrysen, <br>Benzo[*a*]pyren, Benzo[*b*]fluoranthen, Benzo[*k*]fluoranthen, Dibenz[*a,h*]anthracen, Benzo[*g,h,i*]perylen, Indeno[1,2,3-*c,d*]pyren |  |
 
-- 1.2 Die Behörde kann im Einzelfall höhere Gehalte an organischen Stoffen zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 1985[^58] (LRV) an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden.
+- 1.2 Die Behörde kann im Einzelfall höhere Gehalte an organischen Stoffen zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 1985[^57] (LRV) an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden.
 - 1.3
   Abfälle, die überwiegend aus Calcium, Aluminium, Eisen oder Silizium bestehen, dürfen als Rohmehlkorrekturstoffe verwendet werden, wenn sie:
   - a. höchstens 10 mg Cadmium pro kg enthalten;
@@ -1082,7 +1082,7 @@ Anhang 5
   Auf Deponien und Kompartimenten des Typs A dürfen folgende Abfälle abgelagert werden, soweit sie nicht durch andere Abfälle verschmutzt sind:
   - a. Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 1 erfüllt, sofern verwertbare Anteile vorgängig entfernt wurden;
   - b. Kieswaschschlamm aus der Behandlung von Aushub- und Ausbruchmaterial nach Buchstabe a;
-  - c. abgetragener Ober- und Unterboden, wenn er die Richtwerte nach den Anhängen 1 und 2 VBBo[^59] einhält;
+  - c. abgetragener Ober- und Unterboden, wenn er die Richtwerte nach den Anhängen 1 und 2 VBBo[^58] einhält;
   - d. Geschiebe aus Geschiebesammlern.
 
 ## 2 Auf Typ B zugelassene Abfälle
@@ -1235,7 +1235,7 @@ Test 2
   - c. verglaste Rückstände nach Ziffer 2.2;
   - d. Schlacke mit einem Gehalt von höchstens 20 000 mg TOC pro kg aus Anlagen, in denen Sonderabfälle thermisch behandelt werden;
   - e. sauer gewaschene Filterasche;
-  - f. Bett- und Rostaschen sowie Filteraschen und -stäube aus der thermischen Nutzung von Holzbrennstoff gemäss Anhang 5 Ziffer 31 Absatz 1 Luftreinhalte-Verordnung vom 16. Dezember 1985[^60] (LRV);
+  - f. Bett- und Rostaschen sowie Filteraschen und -stäube aus der thermischen Nutzung von Holzbrennstoff gemäss Anhang 5 Ziffer 31 Absatz 1 Luftreinhalte-Verordnung vom 16. Dezember 1985[^59] (LRV);
   - g. Bett- und Rostaschen aus der thermischen Behandlung von Holz, welches gemäss Anhang 5 Ziffer 31 Absatz 2 LRV nicht als Holzbrennstoff gilt, mit einem Gehalt von höchstens 20 000 mg TOC pro kg;
   - h. nicht brennbares, mineralisches Kugelfangmaterial.
 - 4.2 Rückstände aus der thermischen Behandlung von Abfällen sollen so wenig an Dioxinen (PCDD) und Furanen (PCDF) enthalten, als nach dem Stand der Technik möglich ist, höchstens aber 1µg Toxizitätsäquivalente (TEQ) pro kg. Die Berechnung des Gehalts erfolgt aufgrund von Toxizitätsäquivalenzfaktoren (TEF) nach dem Stand der Technik.
@@ -1329,7 +1329,7 @@ Anhang 6
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^61]
+…[^60]
 
 Anhang 7
 
@@ -1394,48 +1394,47 @@ Holzabfälle dürfen in Altholzfeuerungen thermisch verwertet werden, wenn sie d
 [^14]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
 [^15]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
 [^16]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 778).
-[^17]: SR 814.81
-[^18]: Fassung gemäss Anhang Ziff. 1 der V vom vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4205).
-[^19]: Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
-[^20]: SR 814.12
+[^17]: Fassung gemäss Anhang 5 Ziff. II 2 der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 711).
+[^18]: Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
+[^19]: SR 814.12
+[^20]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
 [^21]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
-[^22]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
-[^23]: SR 814.680
-[^24]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
-[^25]: Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
+[^22]: SR 814.680
+[^23]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
+[^24]: Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
+[^25]: Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
 [^26]: Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
-[^27]: Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
+[^27]: Eingefügt durch Ziff. II 1 der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5963).
 [^28]: Eingefügt durch Ziff. II 1 der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5963).
-[^29]: Eingefügt durch Ziff. II 1 der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5963).
-[^30]: Die Berichtigung vom 19. Juli 2016 betrifft nur den französischen Text (AS 2016 2629).
+[^29]: Die Berichtigung vom 19. Juli 2016 betrifft nur den französischen Text (AS 2016 2629).
+[^30]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
 [^31]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
 [^32]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
 [^33]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
 [^34]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
-[^35]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
-[^36]: Aufgehoben durch Ziff. I der V vom 12. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 801).
-[^37]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
-[^38]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
+[^35]: Aufgehoben durch Ziff. I der V vom 12. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 801).
+[^36]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
+[^37]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
+[^38]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
 [^39]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
-[^40]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
+[^40]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
 [^41]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
-[^42]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
-[^43]: SR 916.171
-[^44]: SR 814.81
-[^45]: SR 510.620
-[^46]: [AS 1991 169, 628; 1993 3022 Ziff. IV 4; 1996 905; 1998 2261 Art. 26; 2000 703 Ziff. II 15; 2004 3079 Art. 43 Abs. 2 Ziff. 2; 2005 2695 Ziff. II 11, 4199 Anhang 3 Ziff. II 6; 2007 2929, 4477 Ziff. IV 32; 2008 2809 Anhang 2 Ziff. 10, 4771 Anhang Ziff. II 1; 2009 6259 Ziff. II und III; 2011 2699 Anhang 8 Ziff. II 1]
-[^47]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3515).
-[^48]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
-[^49]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
-[^50]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018 (AS 2018 3515). Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
-[^51]: SR 814.318.142.1
-[^52]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
-[^53]: SR 814.680
-[^54]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6283).
-[^55]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 nicht einhält.
-[^56]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 1 einhält.
-[^57]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 einhält.
-[^58]: SR 814.318.142.1
-[^59]: SR 814.12
-[^60]: SR 814.318.142.1
-[^61]: Die Änderungen können unter AS 2015 5699 konsultiert werden.
+[^42]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903 Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2. As 2023 711 Anhang 5 Ziff. I]. siehe V vom 1. Nov. 2023 (SR 916.171).
+[^43]: SR 814.81
+[^44]: SR 510.620
+[^45]: [AS 1991 169, 628; 1993 3022 Ziff. IV 4; 1996 905; 1998 2261 Art. 26; 2000 703 Ziff. II 15; 2004 3079 Art. 43 Abs. 2 Ziff. 2; 2005 2695 Ziff. II 11, 4199 Anhang 3 Ziff. II 6; 2007 2929, 4477 Ziff. IV 32; 2008 2809 Anhang 2 Ziff. 10, 4771 Anhang Ziff. II 1; 2009 6259 Ziff. II und III; 2011 2699 Anhang 8 Ziff. II 1]
+[^46]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3515).
+[^47]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
+[^48]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
+[^49]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018 (AS 2018 3515). Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
+[^50]: SR 814.318.142.1
+[^51]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
+[^52]: SR 814.680
+[^53]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6283).
+[^54]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 nicht einhält.
+[^55]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 1 einhält.
+[^56]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 einhält.
+[^57]: SR 814.318.142.1
+[^58]: SR 814.12
+[^59]: SR 814.318.142.1
+[^60]: Die Änderungen können unter AS 2015 5699 konsultiert werden.
