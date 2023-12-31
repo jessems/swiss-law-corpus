@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Verordnung vom 10. Januar 2001 über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV)"
 short: "DüV"
 lang: "de"
-version: "2022-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20220716/de/xml/fedlex-data-admin-ch-eli-cc-2001-105-20220716-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2001-105-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über das Inverkehrbringen von Düngern
 
 (Dünger-Verordnung, DüV)
 
-vom 10. Januar 2001 (Stand am 16. Juli 2022)
+vom 10. Januar 2001 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 148*a* Absatz 3, 158 Absatz 2, 159*a*, 160 Absätze 1–5, 161, 164 und 177 des Landwirtschaftsgesetzes vom 29. April 1998[^1] (LwG), <br>auf Artikel 29 Absatz 1 des Umweltschutzgesetzes vom 7. Oktober 1983[^2] (USG), <br>auf Artikel 17 des Gentechnikgesetzes vom 21. März 2003[^3] (GTG) <br>auf Artikel 10 des Tierseuchengesetzes vom 1. Juli 1966[^4] (TSG), <br>und auf die Artikel 9 Absatz 2 Buchstabe c und 27 Absatz 2 des <br>Gewässerschutzgesetzes vom 24. Januar 1991[^5] (GSchG) <br>sowie in Ausführung des Bundesgesetzes vom 6. Oktober 1995[^6] über die <br>technischen Handelshemmnisse (THG),[^7]
+gestützt auf die Artikel 148*a* Absatz 3, 158 Absatz 2, 159*a*, 160 Absätze 1–5, 161, 164, 164*a* Absatz 2 und 177 des Landwirtschaftsgesetzes vom 29. April 1998[^1] (LwG),<br>auf Artikel 29 Absatz 1 des Umweltschutzgesetzes vom 7. Oktober 1983[^2] (USG),<br>auf Artikel 17 des Gentechnikgesetzes vom 21. März 2003[^3] (GTG)<br>auf Artikel 10 des Tierseuchengesetzes vom 1. Juli 1966[^4] (TSG),<br>und auf die Artikel 9 Absatz 2 Buchstabe c und 27 Absatz 2 des <br>Gewässerschutzgesetzes vom 24. Januar 1991[^5] (GSchG)<br>sowie in Ausführung des Bundesgesetzes vom 6. Oktober 1995[^6] über die <br>technischen Handelshemmnisse (THG),[^7]
 
 verordnet:
 
@@ -495,17 +495,15 @@ Die Gebrauchsanweisung darf keine Angaben oder Hinweise enthalten, die:
 
 <sup>5</sup> …[^86]
 
-###### Art. 24b[^87] Erfassung der Abgabe von Hof- und Recyclingdüngern
+###### Art. 24b[^87] Mitteilungspflicht für Düngerlieferungen
 
-<sup>1</sup> Wer Hofdünger abgibt, muss sämtliche Lieferungen im Informationssystem nach Artikel 165*f* LwG erfassen. Von der Erfassung ausgenommen ist Hofdünger, der in Säcken abgeben wird.
+<sup>1</sup> Wer stickstoff- und phosphorhaltigen Dünger an Unternehmen, an Bewirtschafterinnen und Bewirtschafter oder an andere Abnehmerinnen und Abnehmer ab- oder weitergibt, muss jede Ab- oder Weitergabe mit Menge und den darin enthaltenen Nährstoffmengen nach der Verordnung vom 23. Oktober 2013[^88] über Informationssysteme im Bereich der Landwirtschaft mitteilen.
 
-<sup>2</sup> Wer Recyclingdünger abgibt, muss sämtliche Lieferungen an Abnehmer, die jährlich Recyclingdünger mit einem Gehalt von insgesamt mehr als 105 kg Stickstoff oder 15 kg Phosphor beziehen, im Informationssystem erfassen.
+<sup>2</sup> Nicht mitgeteilt werden müssen Mengen bis höchstens 105 kg Stickstoff und 15 kg Phosphor pro Kalenderjahr, sofern der Bewirtschafter oder die Bewirtschafterin den ökologischen Leistungsnachweis nach Artikel 11 der Direktzahlungsverordnung vom 23. Oktober 2013[^89] nicht erbringen muss.
 
-<sup>3</sup> Die Inhaber von Anlagen nach Artikel 24 Absatz 1, die Hof- oder Recyclingdünger nach den Absätzen 1 und 2 abgeben, müssen zusätzlich die kompostier- oder vergärbaren Zufuhrmaterialien im Informationssystem erfassen. Bei Zufuhrmaterialien landwirtschaftlicher Herkunft ist jede Annahme zu erfassen; bei Zufuhrmaterialien nicht landwirtschaftlicher Herkunft ist einmal jährlich die Gesamtmenge zu erfassen.
+<sup>3</sup> Inhaber von Anlagen nach Artikel 24 Absatz 1, die Hof- oder Recyclingdünger nach den Absätzen 1 und 2 abgeben, müssen zusätzlich die kompostier- oder vergärbaren Zufuhrmaterialien im Informationssystem mitteilen.
 
-<sup>4</sup> Die zu erfassenden Daten richten sich nach Artikel 14 der Verordnung vom 23. Oktober 2013[^88] über Informationssysteme im Bereich der Landwirtschaft.
-
-###### Art. 24c[^89] Weitere Auflagen bei der Lagerung und Abgabe von Hof- und<br>Recyclingdüngern
+###### Art. 24c[^90] Weitere Auflagen bei der Lagerung und Abgabe von Hof- und<br>Recyclingdüngern
 
 <sup>1</sup> Die Inhaber von Anlagen nach Artikel 24 Absatz 1 dürfen Dünger an Abnehmer, welche diese nicht auf dem eigenen oder gepachteten Land verwenden, nur abgeben, wenn die Abnehmer nachweisen, dass sie über die für die Verwendung erforderlichen Fachkenntnisse verfügen.
 
@@ -513,11 +511,11 @@ Die Gebrauchsanweisung darf keine Angaben oder Hinweise enthalten, die:
 
 <sup>3</sup> Die Inhaber von Anlagen müssen nach den Weisungen des BLW die notwendigen Untersuchungen durchführen, um sicherzustellen, dass die Anforderungen nach Artikel 21*a* Absatz 1 erfüllt werden. Sie stellen die Ergebnisse der Untersuchungen unverzüglich dem BLW und der kantonalen Behörde zur Verfügung.
 
-###### Art. 25[^90] Deklaration gentechnisch veränderter Dünger
+###### Art. 25[^91] Deklaration gentechnisch veränderter Dünger
 
 <sup>1</sup> Dünger, die aus gentechnisch veränderten Organismen bestehen oder solche enthalten, müssen mit dem Hinweis «aus gentechnisch verändertem X» oder «aus genetisch verändertem X» gekennzeichnet sein.
 
-<sup>2</sup> Dünger, die unbeabsichtigte Spuren von bewilligten gentechnisch veränderten Organismen von weniger als 0,1 Masseprozent enthalten, kann das BLW im Einvernehmen mit den anderen am Zulassungsverfahren beteiligten Ämtern im Einzelfall von der Deklarationspflicht befreien.[^91]
+<sup>2</sup> Dünger, die unbeabsichtigte Spuren von bewilligten gentechnisch veränderten Organismen von weniger als 0,1 Masseprozent enthalten, kann das BLW im Einvernehmen mit den anderen am Zulassungsverfahren beteiligten Ämtern im Einzelfall von der Deklarationspflicht befreien.[^92]
 
 ###### Art. 26 Anpreisungen
 
@@ -528,17 +526,17 @@ Die Gebrauchsanweisung darf keine Angaben oder Hinweise enthalten, die:
 In sämtlichen Anpreisungen wie Prospekten oder Inseraten sind deutlich erkennbar anzugeben:
 
 - a. der Handelsname oder Name der Produktlinie;
-- b. der Hinweis, dass es sich um Dünger handelt.[^92]
+- b. der Hinweis, dass es sich um Dünger handelt.[^93]
 
 # 6. Kapitel: Information und Umsatzstatistik
 
-###### Art. 27[^93] Information der Öffentlichkeit
+###### Art. 27[^94] Information der Öffentlichkeit
 
 Das BLW kann ein Verzeichnis der angemeldeten und bewilligten Dünger herausgeben. Das Verzeichnis darf keine vertraulichen Angaben enthalten.
 
 ###### Art. 28 Umsatzstatistik
 
-Firmen und Personen, welche Dünger herstellen und/oder in Verkehr bringen, sind verpflichtet, auf Anfrage hin dem BLW Angaben über ihre umgesetzten Produkte und Mengen zu machen. Die Umsatzstatistik unterliegt den Bestimmungen der Verordnung vom 30. Juni 1993[^94] über die Durchführung von statistischen Erhebungen des Bundes.
+Firmen und Personen, welche Dünger herstellen und/oder in Verkehr bringen, sind verpflichtet, auf Anfrage hin dem BLW Angaben über ihre umgesetzten Produkte und Mengen zu machen. Die Umsatzstatistik unterliegt den Bestimmungen der Verordnung vom 30. Juni 1993[^95] über die Durchführung von statistischen Erhebungen des Bundes.
 
 # 7. Kapitel: Vollzug und Kontrolle
 
@@ -546,7 +544,7 @@ Firmen und Personen, welche Dünger herstellen und/oder in Verkehr bringen, sind
 
 <sup>1</sup> Soweit nicht anders geregelt, vollzieht das BLW diese Verordnung und die hierauf erlassenen Vorschriften; es bewilligt insbesondere die Dünger und kontrolliert die Erfüllung der Anmeldepflicht.
 
-<sup>2</sup> Die Kantone kontrollieren, ob in Verkehr gebrachte Dünger die Vorschriften dieser Verordnung erfüllen und ob die auf diese Verordnung gestützten Verwendungsverbote eingehalten werden. Das BLW nimmt diese Aufgaben subsidiär wahr und koordiniert die Vollzugsaufgaben der Kantone.[^95]
+<sup>2</sup> Die Kantone kontrollieren, ob in Verkehr gebrachte Dünger die Vorschriften dieser Verordnung erfüllen und ob die auf diese Verordnung gestützten Verwendungsverbote eingehalten werden. Das BLW nimmt diese Aufgaben subsidiär wahr und koordiniert die Vollzugsaufgaben der Kantone.[^96]
 
 <sup>3</sup> Die Vollzugsorgane können Proben nehmen, nehmen lassen oder einfordern und sie untersuchen oder untersuchen lassen.
 
@@ -556,13 +554,13 @@ Firmen und Personen, welche Dünger herstellen und/oder in Verkehr bringen, sind
 
 ###### Art. 30 Zusammenarbeit der Behörden
 
-<sup>1</sup> Das BLW holt vor der Zulassung die Stellungnahmen der betroffenen Bundesstellen ein. Deren Mitwirkung richtet sich nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^96].[^97]
+<sup>1</sup> Das BLW holt vor der Zulassung die Stellungnahmen der betroffenen Bundesstellen ein. Deren Mitwirkung richtet sich nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^97].[^98]
 
-<sup>2</sup> Bei der Zulassung von Düngern, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, leitet und koordiniert das BLW das Verfahren unter Berücksichtigung der Freisetzungsverordnung vom 10. September 2008[^98].[^99]
+<sup>2</sup> Bei der Zulassung von Düngern, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, leitet und koordiniert das BLW das Verfahren unter Berücksichtigung der Freisetzungsverordnung vom 10. September 2008[^99].[^100]
 
-<sup>3</sup> Das BLW und die Anmelde- sowie die Beurteilungsstellen nach der ChemV[^100] stellen einander, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, die Daten zur Verfügung, die sie im Rahmen dieser Verordnung, der ChemV oder anderer Erlasse, die den Schutz des Menschen oder der Umwelt vor Stoffen, Zubereitungen und Gegenständen regeln, erhoben haben. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten.[^101]
+<sup>3</sup> Das BLW und die Anmelde- sowie die Beurteilungsstellen nach der ChemV[^101] stellen einander, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, die Daten zur Verfügung, die sie im Rahmen dieser Verordnung, der ChemV oder anderer Erlasse, die den Schutz des Menschen oder der Umwelt vor Stoffen, Zubereitungen und Gegenständen regeln, erhoben haben. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten.[^102]
 
-###### Art. 30a[^102] Befugnisse des BLW
+###### Art. 30a[^103] Befugnisse des BLW
 
 <sup>1</sup>
 
@@ -571,16 +569,16 @@ Das BLW kann:
 - a. über die begriffliche Zuordnung von Düngern entscheiden;
 - b. Methoden für die Entnahme, Aufbereitung und Analyse von Proben sowie für die Berechnung und Auswertung der Ergebnisse erarbeiten und veröffentlichen;
 - c. die Stellen, welche Dünger untersuchen, anerkennen und beraten;
-- d. der Fachberatung nach Artikel 21 ChemRRV[^103] Unterlagen über die Verwendung von Düngern zur Verfügung stellen.
+- d. der Fachberatung nach Artikel 21 ChemRRV[^104] Unterlagen über die Verwendung von Düngern zur Verfügung stellen.
 
 <sup>2</sup>
 
-Es kann die Abgabe von Kompost oder Gärgut, welche die Grenzwerte nach Anhang 2.6 Ziffer 2.2.1 ChemRRV um höchstens 50 Prozent überschreiten, für eine beschränkte Dauer bewilligen, wenn:[^104]
+Es kann die Abgabe von Kompost oder Gärgut, welche die Grenzwerte nach Anhang 2.6 Ziffer 2.2.1 ChemRRV um höchstens 50 Prozent überschreiten, für eine beschränkte Dauer bewilligen, wenn:[^105]
 
 - a. die Überschreitung der Grenzwerte ausnahmsweise oder während längstens sechs Monaten erfolgt; oder
 - b. die kantonale Behörde einen entsprechenden Antrag stellt und im Einzugsgebiet der betreffenden Anlage für die erforderlichen Sanierungsmassnahmen sorgt.
 
-<sup>3</sup> Erteilt es eine Bewilligung nach Absatz 2, so schränkt es die Abgabemenge so <br>ein, dass die Schadstofffracht des Komposts oder Gärguts pro Hektare nicht grösser ist als bei Einhaltung der Grenzwerte nach Anhang 2.6 Ziffer 2.2.1 Absatz 1 ChemRRV.[^105]
+<sup>3</sup> Erteilt es eine Bewilligung nach Absatz 2, so schränkt es die Abgabemenge so <br>ein, dass die Schadstofffracht des Komposts oder Gärguts pro Hektare nicht grösser ist als bei Einhaltung der Grenzwerte nach Anhang 2.6 Ziffer 2.2.1 Absatz 1 ChemRRV.[^106]
 
 <sup>4</sup> Das BLW und die anerkannten Untersuchungsstellen nach Absatz 1 Buchstabe c können bei den Herstellern von Düngern, namentlich bei den Kompostierungs- und Vergärungsanlagen, sowie am Ort der Düngung jederzeit Proben nehmen.
 
@@ -598,23 +596,23 @@ Es kann die Abgabe von Kompost oder Gärgut, welche die Grenzwerte nach Anhang 2
 
 <sup>1</sup> Das WBF kann Probenahme- und Analysenvorschriften erlassen.
 
-<sup>2</sup> Es legt die erlaubten Abweichungen des gemessenen Wertes vom Gehalt an wertbestimmenden und wertvermindernden Stoffen (Toleranzen) fest. Davon ausgenommen sind die Grenz- und Richtwerte nach Anhang 2.6 Ziffer 2.2 sowie Ziffer 5.1 Absatz 1 Buchstabe a ChemRRV[^106].[^107]
+<sup>2</sup> Es legt die erlaubten Abweichungen des gemessenen Wertes vom Gehalt an wertbestimmenden und wertvermindernden Stoffen (Toleranzen) fest. Davon ausgenommen sind die Grenz- und Richtwerte nach Anhang 2.6 Ziffer 2.2 sowie Ziffer 5.1 Absatz 1 Buchstabe a ChemRRV[^107].[^108]
 
 # 8. Kapitel: Schlussbestimmungen
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
-Die Dünger-Verordnung vom 26. Januar 1994[^108] wird aufgehoben.
+Die Dünger-Verordnung vom 26. Januar 1994[^109] wird aufgehoben.
 
 ###### Art. 34 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-###### Art. 35[^109]
+###### Art. 35[^110]
 
-###### Art. 35a[^110] Übergangsbestimmungen zur Änderung <br>vom 18. November 2020
+###### Art. 35a[^111] Übergangsbestimmungen zur Änderung <br>vom 18. November 2020
 
-Der eindeutige Rezepturidentifikator (UFI) nach Artikel 15*a* ChemV[^111] muss im Gesuch nach Artikel 15, im Gesuch nach Artikel 16 und in der Anmeldung für das Inverkehrbringen nach Artikel 20 dem BLW mitgeteilt werden:
+Der eindeutige Rezepturidentifikator (UFI) nach Artikel 15*a* ChemV[^112] muss im Gesuch nach Artikel 15, im Gesuch nach Artikel 16 und in der Anmeldung für das Inverkehrbringen nach Artikel 20 dem BLW mitgeteilt werden:
 
 - a. bis zum 31. März 2022 für Dünger, die bereits vor dem 1. Januar 2022 über einen UFI verfügt haben;
 - b. bis zum 31. Dezember 2025 für Dünger, die für berufliche Verwenderinnen bestimmt sind und vor dem 1. Januar 2022 über keinen UFI verfügt haben;
@@ -630,7 +628,7 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-…[^112]
+…[^113]
 
 [^1]: SR 910.1
 [^2]: SR 814.01
@@ -638,7 +636,7 @@ Anhang
 [^4]: SR 916.40
 [^5]: SR 814.20
 [^6]: SR 946.51
-[^7]: Fassung gemäss Ziff. I 7 der V vom 19. Nov. 2003 über die Änderung von Verordnungen im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
+[^7]: Fassung gemäss Anhang Ziff. 2 der V vom 13. April 2022, in Kraft seit 1. Jan. 2024 (AS 2022 265).
 [^8]: Fassung gemäss Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 [^9]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
 [^10]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4205).
@@ -718,29 +716,30 @@ Anhang
 [^84]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695). Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
 [^85]: SR 814.81
 [^86]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3971).
-[^87]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6295). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3971).
+[^87]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6295). Fassung gemäss Anhang Ziff. 2 der V vom 13. April 2022, in Kraft seit 1. Jan. 2024 (AS 2022 265).
 [^88]: SR 919.117.71
-[^89]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3971).
-[^90]: Fassung gemäss Ziff. I 7 der V vom 19. Nov. 2003 über die Änderung von Verordnungen im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
-[^91]: Fassung gemäss Anhang 5 Ziff. 12 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
-[^92]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
+[^89]: SR 910.13
+[^90]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3971).
+[^91]: Fassung gemäss Ziff. I 7 der V vom 19. Nov. 2003 über die Änderung von Verordnungen im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
+[^92]: Fassung gemäss Anhang 5 Ziff. 12 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 [^93]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
-[^94]: SR 431.012.1
-[^95]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4923).
-[^96]: SR 172.010
-[^97]: Fassung gemäss Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-[^98]: SR 814.911
-[^99]: Fassung gemäss Anhang 5 Ziff. 12 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
-[^100]: SR 813.11
-[^101]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^94]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
+[^95]: SR 431.012.1
+[^96]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4923).
+[^97]: SR 172.010
+[^98]: Fassung gemäss Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^99]: SR 814.911
+[^100]: Fassung gemäss Anhang 5 Ziff. 12 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+[^101]: SR 813.11
 [^102]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-[^103]: SR 814.81
-[^104]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
+[^103]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^104]: SR 814.81
 [^105]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
-[^106]: SR 814.81
-[^107]: Fassung gemäss Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-[^108]: [AS 1994 700, 1999 303Ziff. I 142748 Anhang 5 Ziff. 5]
-[^109]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 16. Juli 2022 (AS 2021 686).
-[^110]: Eingefügt durch Anhang Ziff. 4 der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5125).
-[^111]: SR 813.11
-[^112]: Die Änd. können unter AS 2001 522 konsultiert werden.
+[^106]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
+[^107]: SR 814.81
+[^108]: Fassung gemäss Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^109]: [AS 1994 700, 1999 303Ziff. I 142748 Anhang 5 Ziff. 5]
+[^110]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 16. Juli 2022 (AS 2021 686).
+[^111]: Eingefügt durch Anhang Ziff. 4 der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5125).
+[^112]: SR 813.11
+[^113]: Die Änd. können unter AS 2001 522 konsultiert werden.
