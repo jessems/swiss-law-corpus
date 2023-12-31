@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "181.1"
 title: "Gesetz über die Mediation für Verwaltungsangelegenheiten"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/181.1/versions/7471/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/181.1/versions/8418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Mediation für Verwaltungsangelegenheiten
 
 (MedG)
 
-vom 25.06.2015 (Fassung in Kraft getreten am 01.01.2022)
+vom 25.06.2015 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### Art. 1 Form, Definition und Zweck
 
-<sup>1</sup> Als unabhängige Ombudsstelle für Verwaltungsangelegenheiten im Sinne von Artikel 119 KV wirkt eine kantonale Mediatorin oder ein kantonaler Mediator.
+<sup>1</sup> Als unabhängige Ombudsstelle für Verwaltungsangelegenheiten im Sinne von Artikel 119 KV[^1] wirkt eine kantonale Mediatorin oder ein kantonaler Mediator.
 
 <sup>2</sup> Die Mediation für Verwaltungsangelegenheiten ist ein Prozess, bei dem eine qualifizierte und unabhängige Person als Gesprächspartnerin zwischen den Bürgerinnen und Bürgern und den kantonalen Verwaltungsbehörden dient, um Konflikten vorzubeugen oder einvernehmliche Lösungen zu finden.
 
@@ -50,7 +50,7 @@ beschliesst:
 <sup>2</sup> Als Kantonsbehörden gelten:
 
 - a) die Oberamtspersonen, ausser wenn sie:
-  -  in ihrer Eigenschaft als Strafjustizbehörde im Sinne von Artikel 3 Abs. 2 Bst. a des Justizgesetzes vom 31. Mai 2010 (JG) handeln, oder
+  -  in ihrer Eigenschaft als Strafjustizbehörde im Sinne von Artikel 3 Abs. 2 Bst. a des Justizgesetzes vom 31. Mai 2010 (JG)[^2] handeln, oder
   -  in ihrer Eigenschaft als besondere Verwaltungsjustizbehörde handeln;
 - b) die Organe der Kantonsverwaltung;
 - c) die Organe der öffentlich-rechtlichen Anstalten des Kantons;
@@ -60,8 +60,8 @@ beschliesst:
 
 - a) dem Grossen Rat;
 - b) dem Staatsrat;
-- c) den Gerichtsbehörden im Sinne von Artikel 3 JG;
-- d) den Strafverfolgungsbehörden im Sinne von Artikel 63 JG;
+- c) den Gerichtsbehörden im Sinne von Artikel 3 JG[^3];
+- d) den Strafverfolgungsbehörden im Sinne von Artikel 63 JG[^4];
 - e) den anerkannten Kirchen und konfessionellen Gemeinschaften.
 
 ###### Art. 3 Materieller Anwendungsbereich
@@ -86,9 +86,9 @@ beschliesst:
 
 <sup>2</sup> Ausländerinnen und Ausländer müssen ausserdem seit mindestens fünf Jahren im Kanton Wohnsitz haben.
 
-###### Art. 5 Ernennung
+###### Art. 5 Ernennung und Stellung
 
-<sup>1</sup> Die kantonale Mediatorin oder der kantonale Mediator wird vom Staatsrat auf unbestimmte Zeit ernannt.
+<sup>1</sup> Die kantonale Mediatorin oder der kantonale Mediator wird für eine individuelle Amtszeit von fünf Jahren ernannt, die verlängert werden kann. Die Artikel 51‒53 des Gesetzes vom 12. Oktober 2023 über den Datenschutz[^5] gelten für sie oder ihn sinngemäss.
 
 ###### Art. 6 Kantonale Behörde
 
@@ -97,7 +97,7 @@ beschliesst:
 <sup>2</sup> Im Bereich der Mediation hat die kantonale Öffentlichkeits-, Datenschutz- und Mediationskommission (die Kommission) folgende Aufgaben:
 
 - a) Sie stellt die Koordination zwischen der Ausübung der Mediationstätigkeit durch die kantonale Mediatorin oder den kantonalen Mediator, der Ausübung des Rechts auf Zugang zu amtlichen Dokumenten und den Erfordernissen des Datenschutzes sicher.
-- b) Sie führt das Verfahren zur Ernennung der kantonalen Mediatorin oder des kantonalen Mediators für den Staatsrat durch und nimmt zuhanden des Staatsrats Stellung zu den von ihr bevorzugten Kandidatinnen und Kandidaten.
+- b) Sie führt in Zusammenarbeit mit der Direktion, der sie zugewiesen ist, für den Staatsrat das Verfahren zur Ernennung der kantonalen Mediatorin oder des kantonalen Mediators durch und nimmt zuhanden des Staatsrats Stellung zu den von ihr bevorzugten Kandidatinnen und Kandidaten.
 - c) Sie nimmt Stellung zu Erlassentwürfen, welche die Mediation betreffen.
 - d) Sie übt die Aufsicht über die Geschäftsführung der Mediationstätigkeit aus.
 - e) Sie sorgt dafür, dass die Unabhängigkeit der kantonalen Mediatorin oder des kantonalen Mediators gewährleistet ist.
@@ -108,30 +108,15 @@ beschliesst:
 
 <sup>1</sup> Die kantonale Mediatorin oder der kantonale Mediator ist bei der Erfüllung ihrer oder seiner Aufgaben unabhängig und nur dem Recht verpflichtet. Sie oder er ist nicht an Weisungen anderer Behörden gebunden.
 
-###### Art. 8 Verhinderung
+###### Art. 8 …
 
-<sup>1</sup> Bei dauerhafter Verhinderung der kantonalen Mediatorin oder des kantonalen Mediators bezeichnet der Staatsrat nach Stellungnahme der Kommission eine Person, die das Amt interimistisch ausübt.
-
-<sup>2</sup> Bei punktueller Verhinderung wird die kantonale Mediatorin oder der kantonale Mediator von einer von der Kommission dazu bestimmten Person vertreten.
-
-###### Art. 9 Abberufung
-
-<sup>1</sup> Die kantonale Mediatorin oder der kantonale Mediator kann vom Staatsrat abberufen werden:
-
-- a) wenn die Ernennungsvoraussetzungen nicht mehr erfüllt sind;
-- b) im Falle von Arbeitsunfähigkeit oder wenn ein anderer Grund, der die Belassung im Amt verunmöglicht, vorliegt.
-
-<sup>2</sup> Das Abberufungsverfahren wird vom Staatsrat auf Antrag der Kommission eröffnet.
-
-<sup>3</sup> Der Staatsrat kann die kantonale Mediatorin oder den kantonalen Mediator auf Antrag der Kommission gemäss den Bestimmungen des Gesetzes über das Staatspersonal, die sinngemäss gelten, vorläufig in ihrer oder seiner Tätigkeit suspendieren.
-
-<sup>4</sup> Die Bestimmungen der Gesetzgebung über das Staatspersonal über die Entlassung aus wichtigen Gründen bleiben vorbehalten.
+###### Art. 9 …
 
 ###### Art. 10 Organisation
 
 <sup>1</sup> Die kantonale Mediatorin oder der kantonale Mediator bestimmt die Organisation zur Erfüllung ihrer oder seiner Aufgabe selbst.
 
-<sup>2</sup> Ihr oder sein Budget wird in das Globalbudget nach Artikel 32 Abs. 3 des Gesetzes vom 25. November 1994 über den Datenschutz integriert.
+<sup>2</sup> Ihr oder sein Budget wird in das Globalbudget nach Artikel 32 Abs. 3 des Gesetzes vom 25. November 1994 über den Datenschutz[^6] integriert.
 
 <sup>3</sup> …
 
@@ -170,7 +155,7 @@ beschliesst:
 
 <sup>2</sup> Das Gesuch kann schriftlich oder mündlich formuliert werden. Die Identität des Gesuchstellers und der Gegenstand des Streitfalls sollen angegeben werden.
 
-<sup>3</sup> Das Gesuch ist an keine Frist gebunden. In Anwendung von Artikel 42 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG) kann jedoch die für das Dossier zuständige Kantonsbehörde das Verfahren einstellen, um eine Mediation zu ermöglichen. Gegebenenfalls kann sie unter Androhung einer Wiederaufnahme des ordentlichen Verfahrens eine Frist festsetzen, innerhalb derer die kantonale Mediatorin oder der kantonale Mediator angerufen werden muss.
+<sup>3</sup> Das Gesuch ist an keine Frist gebunden. In Anwendung von Artikel 42 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG)[^7] kann jedoch die für das Dossier zuständige Kantonsbehörde das Verfahren einstellen, um eine Mediation zu ermöglichen. Gegebenenfalls kann sie unter Androhung einer Wiederaufnahme des ordentlichen Verfahrens eine Frist festsetzen, innerhalb derer die kantonale Mediatorin oder der kantonale Mediator angerufen werden muss.
 
 ###### Art. 15 Verhältnis zu den Verwaltungsverfahren
 
@@ -182,7 +167,7 @@ beschliesst:
 
 ###### Art. 16 Ausstand
 
-<sup>1</sup> Für den Ausstand der kantonalen Mediatorin oder des kantonalen Mediators gelten die Artikel 21–25 VRG.
+<sup>1</sup> Für den Ausstand der kantonalen Mediatorin oder des kantonalen Mediators gelten die Artikel 21–25 VRG[^8].
 
 <sup>2</sup> Die Kommission ist die Behörde im Sinne dieser Bestimmungen.
 
@@ -214,7 +199,7 @@ beschliesst:
 
 ###### Art. 19 Amtshilfe
 
-<sup>1</sup> Alle Verwaltungsbehörden im Sinne von Artikel 2 VRG müssen bei der Feststellung des Sachverhalts mitwirken.
+<sup>1</sup> Alle Verwaltungsbehörden im Sinne von Artikel 2 VRG[^9] müssen bei der Feststellung des Sachverhalts mitwirken.
 
 <sup>2</sup> Sie sind gegenüber der kantonalen Mediatorin oder dem kantonalen Mediator von ihrer Geheimhaltungspflicht entbunden.
 
@@ -255,7 +240,7 @@ beschliesst:
 
 <sup>1</sup> Die Handlungen der kantonalen Mediatorin oder des kantonalen Mediators können nicht angefochten werden.
 
-<sup>2</sup> Ausgenommen sind Entscheide der kantonalen Mediatorin oder des kantonalen Mediators über die Verfahrenskosten (Art. 24). Gegen diese Entscheide kann in Anwendung der Artikel 114 Abs. 1 Bst. b oder 148 VRG Beschwerde oder Einsprache erhoben werden.
+<sup>2</sup> Ausgenommen sind Entscheide der kantonalen Mediatorin oder des kantonalen Mediators über die Verfahrenskosten (Art. 24). Gegen diese Entscheide kann in Anwendung der Artikel 114 Abs. 1 Bst. b oder 148 VRG[^10] Beschwerde oder Einsprache erhoben werden.
 
 # 4 Schlussbestimmung
 
@@ -263,7 +248,13 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
 
-<sup>2</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^1]
+<sup>2</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^11]
+
+###### Art. 27 Übergangsrecht zur Änderung vom 12. Oktober 2023 – Dienstverhältnis der kantonalen Mediatorin oder des kantonalen Mediators
+
+<sup>1</sup> Bei Inkrafttreten des Gesetzes passt die Anstellungsbehörde den Arbeitsvertrag der Stelleninhaberin oder des Stelleninhabers im Einklang mit der Personalgesetzgebung an die Anforderungen des neuen Gesetzes an.
+
+<sup>2</sup> Wird der Vorschlag zur Umwandlung des Arbeitsvertrags abgelehnt, so wird die Situation gemäss den Bestimmungen über die Abschaffung von Stellen im Sinne der Personalgesetzgebung geregelt.
 
 2015_066
 
@@ -297,6 +288,13 @@ beschliesst:
 | 07.10.2021 | Art. 18 Abs. 1 | geändert | 01.01.2022 | 2021_121 |
 | 07.10.2021 | Art. 18 Abs. 2 | geändert | 01.01.2022 | 2021_121 |
 | 07.10.2021 | Art. 18 Abs. 5 | eingefügt | 01.01.2022 | 2021_121 |
+| 12.10.2023 | Art. 5 | Titel geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 5 Abs. 1 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 6 Abs. 2 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 6 Abs. 2, b) | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 8 | aufgehoben | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 9 | aufgehoben | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 27 | eingefügt | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -304,12 +302,18 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 25.06.2015 | 01.01.2017 | 2015_066 |
 | Erlasstitel | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 5 | Titel geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 5 Abs. 1 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 6 | Titel geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 6 Abs. 1 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 6 Abs. 2 | eingefügt | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 6 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 6 Abs. 2, b) | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 6 Abs. 3 | eingefügt | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 8 | aufgehoben | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 8 Abs. 1 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 8 Abs. 2 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 9 | aufgehoben | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 9 Abs. 2 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 9 Abs. 3 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 10 Abs. 2 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
@@ -328,5 +332,16 @@ beschliesst:
 | Art. 18 Abs. 1 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 18 Abs. 2 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 18 Abs. 5 | eingefügt | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 27 | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 
-[^1]: Datum des Inkrafttretens: 1. Januar 2017 (StRB 25.08.2015).
+[^1]: SGF 10.1
+[^2]: SGF 130.1
+[^3]: SGF 130.1
+[^4]: SGF 130.1
+[^5]: SGF 17.1
+[^6]: SGF 17.1
+[^7]: SGF 150.1
+[^8]: SGF 150.1
+[^9]: SGF 150.1
+[^10]: SGF 150.1
+[^11]: Datum des Inkrafttretens: 1. Januar 2017 (StRB 25.08.2015).

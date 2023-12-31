@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "181.1"
 title: "Gesetz über die Mediation für Verwaltungsangelegenheiten"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/181.1/versions/7471/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/181.1/versions/8418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la médiation administrative
 
 (LMéd)
 
-du 25.06.2015 (version entrée en vigueur le 01.01.2022)
+du 25.06.2015 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -31,7 +31,7 @@ Décrète:
 
 ###### Art. 1 Forme, définition et but
 
-<sup>1</sup> L'organe de médiation administrative indépendant au sens de l'article 119 Cst. est institué en la forme d'un médiateur ou d'une médiatrice cantonal-e.
+<sup>1</sup> L'organe de médiation administrative indépendant au sens de l'article 119 Cst.[^1] est institué en la forme d'un médiateur ou d'une médiatrice cantonal-e.
 
 <sup>2</sup> La médiation administrative est le processus au cours duquel une personne qualifiée et indépendante sert d'interlocuteur entre les administré-e-s et les autorités administratives cantonales afin de prévenir ou de résoudre à l'amiable des conflits.
 
@@ -50,7 +50,7 @@ Décrète:
 <sup>2</sup> Sont considérés comme autorités cantonales:
 
 - a) les préfets, sauf lorsqu'ils agissent:
-  -  en qualité d'autorité de la juridiction pénale au sens de l'article 3 al. 2 let. a de la loi du 31 mai 2010 sur la justice (LJ), ou
+  -  en qualité d'autorité de la juridiction pénale au sens de l'article 3 al. 2 let. a de la loi du 31 mai 2010 sur la justice (LJ)[^2], ou
   -  en qualité d'autorité spéciale de la juridiction administrative;
 - b) les organes de l'administration cantonale;
 - c) les organes des établissements publics cantonaux;
@@ -60,8 +60,8 @@ Décrète:
 
 - a) le Grand Conseil;
 - b) le Conseil d'Etat;
-- c) les autorités judiciaires au sens de l'article 3 LJ;
-- d) les autorités de la poursuite pénale au sens de l'article 63 LJ;
+- c) les autorités judiciaires au sens de l'article 3 LJ[^3];
+- d) les autorités de la poursuite pénale au sens de l'article 63 LJ[^4];
 - e) les Eglises et les communautés confessionnelles reconnues.
 
 ###### Art. 3 Champ d'application matériel
@@ -86,18 +86,18 @@ Décrète:
 
 <sup>2</sup> En outre, les personnes de nationalité étrangère doivent être domiciliées dans le canton depuis cinq ans au moins.
 
-###### Art. 5 Nomination
+###### Art. 5 Nomination et statut
 
-<sup>1</sup> Le médiateur ou la médiatrice cantonal-e est nommé-e par le Conseil d'Etat pour une durée indéterminée.
+<sup>1</sup> Le médiateur ou la médiatrice cantonal-e est nommé-e pour une période individuelle de 5 ans, reconductible. Les articles 51 à 53 de la loi du 12 octobre 2023 sur la protection des données[^5] lui sont applicables par analogie.
 
 ###### Art. 6 Autorité cantonale
 
 <sup>1</sup> Le médiateur ou la médiatrice cantonal‑e est intégré‑e administrativement à l'Autorité cantonale de la transparence, de la protection des données et de la médiation (ci-après: l'Autorité).
 
-<sup>2</sup> Dans le domaine de la médiation, la Commission cantonale de la transparence, de la protection des données et de la médiation (ci-après la Commission) a pour tâches:
+<sup>2</sup> Dans le domaine de la médiation, la Commission cantonale de la transparence, de la protection des données et de la médiation (ci-après: la Commission) a pour tâches:
 
 - a) d'assurer la coordination entre l'exercice de l'activité de médiation par le médiateur ou la médiatrice cantonal‑e, l'exercice du droit d'accès aux documents officiels et les exigences de la protection des données;
-- b) de mener la procédure de nomination du médiateur ou de la médiatrice cantonal‑e pour le Conseil d'Etat et de préaviser à son intention la ou les candidatures qu'elle privilégie;
+- b) de mener en collaboration avec la Direction à laquelle elle est rattachée la procédure de nomination du médiateur ou de la médiatrice cantonal-e pour le Conseil d'Etat et de préaviser à son intention la ou les candidatures privilégiées;
 - c) de donner son avis sur les projets d'actes législatifs touchant à la médiation;
 - d) de surveiller la gestion de l'activité de médiation;
 - e) de veiller à ce que l'indépendance du médiateur ou de la médiatrice cantonal‑e soit garantie.
@@ -108,30 +108,15 @@ Décrète:
 
 <sup>1</sup> Dans l'exercice de ses attributions, le médiateur ou la médiatrice cantonal-e est indépendant-e et n'est soumis-e qu'à la loi. Il ou elle ne reçoit d'instruction d'aucune autorité.
 
-###### Art. 8 Empêchement
+###### Art. 8 …
 
-<sup>1</sup> En cas d'empêchement durable du médiateur ou de la médiatrice cantonal‑e, le Conseil d'Etat désigne, sur le préavis de la Commission, une personne pour occuper cette fonction par intérim.
-
-<sup>2</sup> En cas d'empêchement ponctuel, il ou elle est remplacé‑e par une personne désignée à cet effet par la Commission.
-
-###### Art. 9 Révocation
-
-<sup>1</sup> Le médiateur ou la médiatrice cantonal-e peut être révoqué-e par le Conseil d'Etat:
-
-- a) si une condition de nomination n'est plus remplie;
-- b) en cas d'incapacité ou pour tout autre motif ne permettant pas son maintien en fonction.
-
-<sup>2</sup> La procédure de révocation est ouverte par le Conseil d'Etat, sur la proposition de la Commission.
-
-<sup>3</sup> Le Conseil d'Etat, sur la proposition de la Commission, peut prononcer la suspension provisoire de l'activité du médiateur ou de la médiatrice cantonal‑e, conformément aux dispositions de la loi sur le personnel de l'Etat, applicables par analogie.
-
-<sup>4</sup> Les dispositions de la législation sur le personnel de l'Etat relatives au renvoi pour de justes motifs sont réservées.
+###### Art. 9 …
 
 ###### Art. 10 Organisation
 
 <sup>1</sup> Le médiateur ou la médiatrice cantonal-e s'organise librement pour mener à bien sa mission.
 
-<sup>2</sup> Son budget est intégré dans l'enveloppe prévue à l'article 32 al. 3 de la loi du 25 novembre 1994 sur la protection des données.
+<sup>2</sup> Son budget est intégré dans l'enveloppe prévue à l'article 32 al. 3 de la loi du 25 novembre 1994 sur la protection des données[^6].
 
 <sup>3</sup> …
 
@@ -170,7 +155,7 @@ Décrète:
 
 <sup>2</sup> La requête peut être formulée par écrit ou oralement. Elle expose l'identité de son auteur-e et l'objet du conflit.
 
-<sup>3</sup> La requête n'est soumise à aucun délai. Toutefois, en application de l'article 42 du code du 23 mai 1991 de procédure et de juridiction administrative (CPJA), l'autorité cantonale en charge du dossier peut suspendre la procédure afin de permettre une médiation. Le cas échéant, elle peut fixer un délai pour saisir le médiateur ou la médiatrice cantonal-e, sous peine de reprise de la procédure ordinaire.
+<sup>3</sup> La requête n'est soumise à aucun délai. Toutefois, en application de l'article 42 du code du 23 mai 1991 de procédure et de juridiction administrative (CPJA)[^7], l'autorité cantonale en charge du dossier peut suspendre la procédure afin de permettre une médiation. Le cas échéant, elle peut fixer un délai pour saisir le médiateur ou la médiatrice cantonal-e, sous peine de reprise de la procédure ordinaire.
 
 ###### Art. 15 Relation avec des procédures administratives
 
@@ -182,7 +167,7 @@ Décrète:
 
 ###### Art. 16 Récusation
 
-<sup>1</sup> Les articles 21 à 25 CPJA sont applicables à la récusation du médiateur ou de la médiatrice cantonal-e.
+<sup>1</sup> Les articles 21 à 25 CPJA[^8] sont applicables à la récusation du médiateur ou de la médiatrice cantonal-e.
 
 <sup>2</sup> La Commission est l'autorité au sens de ces dispositions.
 
@@ -214,7 +199,7 @@ Décrète:
 
 ###### Art. 19 Entraide administrative
 
-<sup>1</sup> Toute autorité administrative au sens de l'article 2 CPJA doit collaborer à l'établissement des faits.
+<sup>1</sup> Toute autorité administrative au sens de l'article 2 CPJA[^9] doit collaborer à l'établissement des faits.
 
 <sup>2</sup> Elle est déliée du secret de fonction à l'égard du médiateur ou de la médiatrice cantonal-e.
 
@@ -255,7 +240,7 @@ Décrète:
 
 <sup>1</sup> Les actes émanant du médiateur ou de la médiatrice cantonal-e ne peuvent faire l'objet d'aucun recours.
 
-<sup>2</sup> Sont exceptées les décisions du médiateur ou de la médiatrice cantonal-e au sujet des frais (art. 24). Ces décisions sont sujettes à recours ou à réclamation en application des articles 114 al. 1 let. b ou 148 CPJA.
+<sup>2</sup> Sont exceptées les décisions du médiateur ou de la médiatrice cantonal-e au sujet des frais (art. 24). Ces décisions sont sujettes à recours ou à réclamation en application des articles 114 al. 1 let. b ou 148 CPJA[^10].
 
 # 4 Disposition finale
 
@@ -263,7 +248,13 @@ Décrète:
 
 <sup>1</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
 
-<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^1]
+<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^11]
+
+###### Art. 27 Droit transitoire relatif à la modification du 12 octobre 2023 – Rapports de service du médiateur ou de la médiatrice cantonal-e
+
+<sup>1</sup> Au moment de l'entrée en vigueur de la loi, l'autorité d'engagement adapte le contrat de travail de la personne en poste aux exigences de la nouvelle loi conformément à la législation sur le personnel.
+
+<sup>2</sup> En cas de refus de la proposition visant à transformer le contrat de travail, la situation est réglée conformément aux dispositions en matière de suppression de poste au sens de la législation sur le personnel.
 
 2015_066
 
@@ -297,6 +288,13 @@ Décrète:
 | 07.10.2021 | Art. 18 al. 1 | modifié | 01.01.2022 | 2021_121 |
 | 07.10.2021 | Art. 18 al. 2 | modifié | 01.01.2022 | 2021_121 |
 | 07.10.2021 | Art. 18 al. 5 | introduit | 01.01.2022 | 2021_121 |
+| 12.10.2023 | Art. 5 | titre modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 5 al. 1 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 6 al. 2 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 6 al. 2, b) | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 8 | abrogé | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 9 | abrogé | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 27 | introduit | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -304,12 +302,18 @@ Décrète:
 |---|---|---|---|---|
 | Acte | acte de base | 25.06.2015 | 01.01.2017 | 2015_066 |
 | Titre de l'acte | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 5 | titre modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 5 al. 1 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 6 | titre modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 6 al. 1 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 6 al. 2 | introduit | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 6 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 6 al. 2, b) | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 6 al. 3 | introduit | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 8 | abrogé | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 8 al. 1 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 8 al. 2 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 9 | abrogé | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 9 al. 2 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 9 al. 3 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 10 al. 2 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
@@ -328,5 +332,16 @@ Décrète:
 | Art. 18 al. 1 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 18 al. 2 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 18 al. 5 | introduit | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 27 | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 
-[^1]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2017 (ACE 25.08.2015).
+[^1]: RSF 10.1
+[^2]: RSF 130.1
+[^3]: RSF 130.1
+[^4]: RSF 130.1
+[^5]: RSF 17.1
+[^6]: RSF 17.1
+[^7]: RSF 150.1
+[^8]: RSF 150.1
+[^9]: RSF 150.1
+[^10]: RSF 150.1
+[^11]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2017 (ACE 25.08.2015).
