@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.255"
 title: "Reglement über die Festsetzung der Kosten der Kindes- und Erwachsenenschutzbehörden"
 lang: "fr"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230134/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34130"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Règlement
 fixant les frais perçus par les autorités de
 protection de l'enfant et de l'adulte
 (ReFA)
-du 28.09.2022 (état 01.05.2023)
+du 28.09.2022 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 1 de la Constitution cantonale;
@@ -115,19 +115,20 @@ pour fixer l'indemnisation du mandataire (art. 366 al. 1 CC),
 
 211.255
 5.
+
 b)
 
 c)
 
 d)
 e)
-f)
+f) *
+
 g)
 
 h)
 i)
 j)
-k)
 
 pour prendre les mesures nécessaires ou donner des instructions au mandataire, si les intérêts du mandant sont en danger
 (art. 368 CC);
@@ -152,7 +153,8 @@ de 100 à 250 francs, en cas de représentation dans le domaine médical, pour l
 de 100 à 350 francs, pour la prise, la modification et la levée de mesures superprovisionnelles ou provisionnelles (art. 445 CC);
 de 100 à 500 francs, pour l'institution d'une tutelle ou d'une curatelle, y
 compris la nomination du tuteur ou du curateur, ainsi que pour la levée
-d'une telle mesure, avec les démarches y relatives;
+d'une telle mesure ou la non institution de mesure avec les démarches
+y relatives;
 de 100 à 300 francs, pour la nomination d'un tuteur ou d'un curateur
 reprenant l'exécution d'une mesure en cours; sauf contestation, aucun
 émolument n'est perçu en cas de reconduction dans ses fonctions de
@@ -162,61 +164,63 @@ un tiers ou désigner une personne ou un office qualifié (art. 392 CC);
 de 100 à 250 francs, pour le relevé des éléments d'un inventaire, par
 demi-journée;
 de 100 à 500 francs, pour la collaboration à l'établissement de l’inventaire d’entrée en fonction du curateur (art. 405 al. 2 CC);
-de 100 à 500 francs, pour l'inventaire de la fortune de l'enfant et l'autorisation de prélèvements sur les biens de l'enfant (art. 318 al. 2 et 320
-al. 2 CC);
+
 3
 
 211.255
+k)
+
+de 100 à 500 francs, pour l'inventaire de la fortune de l'enfant et l'autorisation de prélèvements sur les biens de l'enfant (art. 318 al. 2 et 320
+al. 2 CC);
 l)
-m)
-n)
-o)
-p)
-q)
-
-r)
-s)
-t)
-u)
-v)
-x)
-y)
-z)
-aa)
-bb)
-cc)
-4
-
 de 150 à 500 francs, pour l'examen des comptes et des rapports de tutelle ou de curatelle et leur approbation;
-de 100 à 250 francs, pour les consentements relatifs à des actes juridiques (notamment art. 416 et 417 CC);
+m) * de 100 à 500 francs, pour les consentements relatifs à des actes juridiques (notamment art. 416 et 417 CC);
+n)
 de 100 à 500 francs, pour autoriser le curateur à accomplir certains
 actes matériels (notamment art. 391 al. 3 CC);
+o)
 de 100 à 500 francs, pour l'examen et le jugement de recours contre
 des mesures limitant la liberté de mouvement (art. 385 CC);
+p)
 de 100 à 500 francs, pour l'examen et le jugement de recours formés
 contre le tuteur ou le curateur;
+q)
 de 100 à 250 francs, pour dispenser partiellement ou totalement les
 proches assumant une curatelle de l'obligation de remettre un inventaire, d'établir des rapports et des comptes périodiques et de requérir
 le consentement pour certains actes;
+r)
 de 100 à 250 francs, pour libérer le tuteur ou le curateur de ses fonctions, à l'exclusion d'une non-reconduction à la fin de la période de
 fonction;
-100 francs, pour informer les tiers sur l'existence d'une mesure de protection et sur ses effets (art. 451 al. 2 CC);
+s) * 50 francs, pour informer les tiers sur l'existence d'une mesure de protection et sur ses effets (art. 451 al. 2 CC);
+t)
 de 100 à 200 francs pour le consentement à l'adoption et la décision
 de renoncer au consentement des parents (art. 265 al. 2, 265a al. 2 et
 265d al. 1 CC);
+u)
 de 100 à 800 francs, pour les mesures prises et les ordonnances rendues en droit de la filiation (art. 270 à 327 CC);
+v)
 de 100 à 150 francs, pour la désignation d’un curateur pour représenter l’enfant en justice, sous réserve de dispositions légales spéciales;
+x)
 de 100 à 200 francs, pour l’établissement d’une déclaration sur l’autorité parentale conjointe ou d’une convention d’attribution des bonifications pour tâches éducatives;
+y)
 de 100 à 800 francs, pour la décision relative à l’approbation d’une
 convention sur les effets de la filiation;
+z)
 de 100 à 800 francs, pour une décision attribuant ou modifiant l’autorité parentale ou transférant l’autorité parentale;
-de 100 à 800 francs, pour la modification de jugements relevant du
+aa) de 100 à 800 francs, pour la modification de jugements relevant du
 droit du mariage (art. 134 CC);
+
+4
+
+211.255
+bb)
+
+cc)
+
 de 100 à 500 francs, pour les décisions relatives aux placements à des
 fins d’assistance, le suivi post-institutionnel et le traitement ambulatoire;
 de 100 à 500 francs, pour les décisions en matière de transfert de for.
 
-211.255
 Art. 5
 1
 
@@ -234,67 +238,78 @@ b)
 
 Tableau des modifications par date de décision
 Adoption
-
-Elément
-
-Modification
-
-Source publication
-
 28.09.2022
-
-Entrée en
-vigueur
-01.01.2023
-
-Acte législatif
-
-RO/AGS 2022-072
-
 26.04.2023
-
-01.05.2023
-
-Art. 5 al. 1, a)
-
-première
-version
-modifié
+04.10.2023
+04.10.2023
+04.10.2023
 
 6
 
+Entrée en vigueur
+01.01.2023
+01.05.2023
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+Acte législatif
+Art. 5 al. 1, a)
+Art. 4 al. 1, f)
+Art. 4 al. 1, m)
+Art. 4 al. 1, s)
+
+Modification
+première version
+modifié
+modifié
+modifié
+modifié
+
+Source publication
+RO/AGS 2022-072
 RO/AGS 2023-049
+RO/AGS 2023-098
+RO/AGS 2023-098
+RO/AGS 2023-098
 
 211.255
 
 Tableau des modifications par disposition
 Elément
-
-Adoption
-
 Acte législatif
-
-28.09.2022
-
-Entrée en
-vigueur
-01.01.2023
-
+Art. 4 al. 1, f)
+Art. 4 al. 1, m)
+Art. 4 al. 1, s)
 Art. 5 al. 1, a)
 
+Adoption
+28.09.2022
+04.10.2023
+04.10.2023
+04.10.2023
 26.04.2023
 
+Entrée en vigueur
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 01.05.2023
 
 Modification
-
-Source publication
-
-première
-version
+première version
+modifié
+modifié
+modifié
 modifié
 
+Source publication
 RO/AGS 2022-072
+RO/AGS 2023-098
+RO/AGS 2023-098
+RO/AGS 2023-098
 RO/AGS 2023-049
 
 7

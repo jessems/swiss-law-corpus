@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.255"
 title: "Reglement über die Festsetzung der Kosten der Kindes- und Erwachsenenschutzbehörden"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230134/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34130"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 über die Festsetzung der Kosten der Kindesund Erwachsenenschutzbehörden
 (ReKK)
-vom 28.09.2022 (Stand 01.05.2023)
+vom 28.09.2022 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 1 der Kantonsverfassung;
@@ -116,13 +116,14 @@ b)
 c)
 
 d)
+
 e)
-f)
+
+f) *
 
 g)
 
 h)
-i)
 
 für das Festlegen der Entschädigung der beauftragten Person
 (Art. 366 Abs. 1 ZGB),
@@ -153,70 +154,71 @@ Aufhebung von superprovisorischen oder vorsorglichen Massnahmen
 (Art. 445 ZGB);
 zwischen 100 und 500 Franken für die Einrichtung einer Beistandschaft oder einer Vormundschaft, einschliesslich der Bestellung des
 Beistands oder des Vormunds, sowie für die Aufhebung einer solchen
-Massnahme und die damit verbundenen Schritte;
+Massnahme oder dem Verzicht auf Errichtung einer Schutzmassnahme und die damit verbundenen Schritte;
 zwischen 100 und 300 Franken für die Bestellung eines Vormunds
 oder eines Beistands, der eine bereits bestehende Massnahme weiterführt; sofern nicht beanstandet, wird für die Wiederernennung derselben Person am Ende ihrer Amtszeit keine Gebühr erhoben;
 zwischen 100 und 500 Franken für das Vorkehren von erforderlichen
 Massnahmen, die Erteilung eines Auftrags an eine Drittperson oder die
 Bezeichnung einer geeigneten Person oder Stelle (Art. 392 ZGB);
-zwischen 100 und 250 Franken für die Verbuchung von Inventarobjekten, pro Halbtag;
+
 3
 
 211.255
+i)
+
+zwischen 100 und 250 Franken für die Verbuchung von Inventarobjekten, pro Halbtag;
 j)
-k)
-l)
-m)
-n)
-o)
-p)
-q)
-
-r)
-s)
-t)
-u)
-v)
-x)
-y)
-
-4
-
 zwischen 100 und 500 Franken für die Mitarbeit bei der Erstellung des
 Inventars zum Amtsantritt des Beistands (Art. 405 Abs. 2 ZGB);
+k)
 zwischen 100 bis 500 Franken, für die Inventarisierung des Kindesvermögens und die Genehmigung von Entnahmen aus dem Kindesvermögen (Art. 318 Abs. 2 ZGB und Art. 320 Abs. 2 ZGB);
+l)
 zwischen 150 und 500 Franken für das Prüfen von Vormundschaftsund Beistandsrechnungen und -berichten und deren Genehmigung;
-zwischen 100 und 250 Franken für die Zustimmung zu Rechtsgeschäften (insbesondere Art. 416 und 417 ZGB);
+m) * zwischen 100 und 500 Franken für die Zustimmung zu Rechtsgeschäften (insbesondere Art. 416 und 417 ZGB);
+n)
 zwischen 100 und 500 Franken für das Erteilen der Zustimmung zu
 gewissen Realakten (insbesondere Art. 391 Abs. 3 ZGB);
+o)
 zwischen 100 und 500 Franken für die Prüfung und den Entscheid
 über Beschwerden gegen Massnahmen, die die Bewegungsfreiheit
 einschränken (Art. 385 ZGB);
+p)
 zwischen 100 und 500 Franken für die Prüfung und den Entscheid
 über Beschwerden gegen den Vormund oder den Beistand;
+q)
 zwischen 100 und 250 Franken für die Befreiung von nahen Verwandten, die als Vormund oder Beistand handeln, von der Pflicht ein Inventar vorzulegen, regelmässig Berichte und Abrechnungen zu erstellen
 sowie die Zustimmung zu bestimmten Handlungen einzuholen;
+r)
 zwischen 100 und 250 Franken für die Entbindung des Vormunds oder
 des Beistands von seinen Aufgaben, mit Ausnahme der Nichtwiederernennung am Ende der Amtszeit;
-100 Franken, um eine Drittperson über das Bestehen einer Schutzmassnahme und deren Wirkung zu informieren (Art. 451 Abs. 2 ZGB);
+s) * 50 Franken, um eine Drittperson über das Bestehen einer Schutzmassnahme und deren Wirkung zu informieren (Art. 451 Abs. 2 ZGB);
+t)
 zwischen 100 und 200 Franken für die Zustimmung zu einer Adoption
 und den Entscheid, von der Zustimmung der Eltern abzusehen (Art.
 265 Abs. 2, 265a Abs. 2 und 265d Abs. 1 ZGB);
+u)
 zwischen 100 und 800 Franken für Massnahmen und Verfügungen im
 Rahmen des Kindesrechts (Art. 270 bis 327 ZGB);
+v)
 zwischen 100 und 150 Franken pro Stunde für die Bezeichnung eines
 Beistands des Kindes vor den Gerichtsbehörden, unter Vorbehalt von
 besonderen gesetzlichen Bestimmungen;
+x)
 zwischen 100 und 200 Franken für die Abfassung der Erklärung über
 die gemeinsame elterliche Sorge oder der Vereinbarung über die Anrechnung der Erziehungsgutschriften;
-zwischen 100 und 800 Franken für den Entscheid über die Genehmigung einer Vereinbarung über die Wirkungen des Kindesverhältnisses;
+
+4
 
 211.255
+y)
 z)
+
 aa)
 bb)
+
 cc)
 
+zwischen 100 und 800 Franken für den Entscheid über die Genehmigung einer Vereinbarung über die Wirkungen des Kindesverhältnisses;
 zwischen 100 und 800 Franken für den Entscheid, mit welchem die elterliche Sorge zugesprochen oder geändert wird oder die elterliche
 Sorge übertragen wird;
 zwischen 100 und 800 Franken für die Änderung der übrigen Elternrechte und -pflichten (Art. 134 ZGB);
@@ -243,46 +245,76 @@ b)
 Beschluss
 28.09.2022
 26.04.2023
+04.10.2023
+04.10.2023
+04.10.2023
 
 6
 
 Inkrafttreten
 01.01.2023
 01.05.2023
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Erlass
 Art. 5 Abs. 1, a)
+Art. 4 Abs. 1, f)
+Art. 4 Abs. 1, m)
+Art. 4 Abs. 1, s)
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 
 Quelle Publikation
 RO/AGS 2022-072
 RO/AGS 2023-049
+RO/AGS 2023-098
+RO/AGS 2023-098
+RO/AGS 2023-098
 
 211.255
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1, f)
+Art. 4 Abs. 1, m)
+Art. 4 Abs. 1, s)
 Art. 5 Abs. 1, a)
 
 Beschluss
 28.09.2022
+04.10.2023
+04.10.2023
+04.10.2023
 26.04.2023
 
 Inkrafttreten
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 01.05.2023
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 RO/AGS 2022-072
+RO/AGS 2023-098
+RO/AGS 2023-098
+RO/AGS 2023-098
 RO/AGS 2023-049
 
 7
