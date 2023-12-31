@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/208617/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238286/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 215.1
 
 Mittelschulgesetz
-vom 12. Juni 1980 (Stand 1. Juni 2020)
+vom 12. Juni 1980 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 11. September 19791 Kenntnis genommen und
@@ -240,9 +240,6 @@ führt zur Abschluss- und zur Fachmaturitätsprüfung nach den Vorschriften übe
 den Fachmittelschulabschluss und die Fachmaturität.
 2
 
-4
-
-215.1
 Art. 11bis*
 
 Freiwilliger Instrumental- und Vokalunterricht
@@ -254,6 +251,13 @@ Berufsfachschulen mit Wohnsitz im Kanton St.Gallen.
 Die Gebühr richtet sich nach Art. 12a des Bundesgesetzes über die Kulturförderung vom 11. Dezember 20094.
 2
 
+4
+
+4
+
+SR 442.1.
+
+215.1
 Art. 12*
 
 …
@@ -312,15 +316,8 @@ Art. 21*
 
 Art. 21bis*
 
-4
-
 …
 
-SR 442.1.
-
-5
-
-215.1
 Art. 21ter*
 
 …
@@ -337,6 +334,9 @@ a) Zuständigkeit
 Die Rektorin oder der Rektor leitet die Mittelschule, soweit nicht Gesetz, Verordnung oder Reglement etwas anderes bestimmen.
 1
 
+5
+
+215.1
 Leitungsaufgaben sind insbesondere:
 a) Sicherstellung der Schulentwicklung und der Schulqualität;
 b) Personalführung;
@@ -385,9 +385,6 @@ Die Wahl erfolgt auf eine Amtsdauer von vier Jahren. Die Amtsdauer beginnt am
 1. August des Jahres, in dem die Amtsdauer des Bildungsrates beginnt.*
 3
 
-6
-
-215.1
 Art. 26*
 
 Verwaltung
@@ -403,6 +400,9 @@ Rektorenkonferenz
 Die Rektorinnen und Rektoren der staatlichen Mittelschulen bilden die kantonale Rektorenkonferenz.
 1
 
+6
+
+215.1
 Die Rektorenkonferenz behandelt zuhanden der zuständigen Behörden unter
 Wahrung der Mitwirkungsrechte der Konvente Schulangelegenheiten, die mehrere Mittelschulen betreffen. Sie dient insbesondere der Koordination unter den
 Schulen sowie der Vorbereitung der Lehrpläne in Zusammenarbeit mit den Fachgruppen.
@@ -432,13 +432,17 @@ Art. 29*
 
 Schulferien
 
-Die Schulferien betragen gesamthaft 13 Wochen. Sie dürfen ununterbrochen
-nicht mehr als sechs Wochen dauern.
+Die Schulferien betragen gesamthaft höchstens 13 Wochen. Sie dürfen ununterbrochen nicht mehr als sechs Wochen dauern.*
 1
 
 2
 
 Sie werden vom Bildungsrat festgesetzt.*
+
+Die Rektorin oder der Rektor kann während der gesamten Ausbildungsdauer
+höchstens acht Wochen Schulferien zu zusätzlicher Schulzeit für obligatorische
+besondere Unterrichtsaktivität erklären.*
+3
 
 Art. 30
 
@@ -451,9 +455,6 @@ Die Lehrpläne bestimmen Unterrichtsfächer, Lehrziele, Lehrinhalte und Lektione
 Sie werden vom Bildungsrat erlassen und bedürfen der Genehmigung der Regierung.*
 2
 
-7
-
-215.1
 Art. 31
 
 b) Religionsunterricht
@@ -463,6 +464,9 @@ der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften
 bestimmt.*
 1
 
+7
+
+215.1
 Art. 32
 
 Lehrmittel
@@ -518,9 +522,6 @@ Sie wird von der Rektoratskommission erlassen und bedarf der Genehmigung
 des zuständigen Departementes.
 2
 
-8
-
-215.1
 4. Betreuung der Schülerinnen und Schüler*
 Art. 36bis*
 
@@ -532,10 +533,13 @@ Die Schule sorgt für eine angemessene Beratung und Betreuung der Schülerinnen
 und Schüler.
 1
 
+Vorbehalten bleibt die elterliche Sorge für nicht volljährige Schülerinnen und
+Schüler.*
 2
 
-Vorbehalten bleibt die elterliche Sorge für unmündige Schülerinnen und Schüler.
+8
 
+215.1
 Art. 37*
 
 …
@@ -581,17 +585,14 @@ Art. 43*
 Vorzeitiger Austritt
 
 Der vorzeitige Austritt aus der Mittelschule bedarf der schriftlichen Erklärung:
-a) der Person, der die elterliche Sorge über die unmündige Schülerin oder den
-unmündigen Schüler zukommt;
-b) der mündigen Schülerin oder des mündigen Schülers.
+a)* der Person, der die elterliche Sorge über die nicht volljährige Schülerin oder
+den nicht volljährigen Schüler zukommt;
+b)* der volljährigen Schülerin oder des volljährigen Schülers.
 1
 
 Bei vorzeitigem Austritt besteht Anspruch auf eine Bestätigung über den Schulbesuch.
 2
 
-9
-
-215.1
 2. Rechte und Pflichten
 Art. 44*
 
@@ -602,6 +603,9 @@ Grundsatz
 Die Schülerin oder der Schüler hat die Vorschriften der Schulordnung zu beachten und sich in Schule und Öffentlichkeit anständig und rücksichtsvoll zu verhalten.
 1
 
+9
+
+215.1
 Sie oder er ist berechtigt, ihre oder seine Glaubensansichten und politischen
 Auffassungen im Rahmen der verfassungsmässigen Freiheitsrechte zu vertreten.
 Sie oder er hat Lehrpersonen sowie Mitschülerinnen und -schüler als Persönlichkeiten zu achten und verletzende Äusserungen zu unterlassen.
@@ -838,21 +842,20 @@ zusammen, bei Bedarf auch innerhalb einzelner Schulen.
 Die Fachgruppen behandeln besondere Fragen ihres Fachs zuhanden der Rektorenkonferenz oder der Schulleitung. Sie organisieren sich selbst.
 2
 
-V. Eltern unmündiger Schülerinnen und Schüler*
+V. Eltern nicht volljähriger Schülerinnen und Schüler*
 Art. 64*
 
 (5.)
 
-Zusammenarbeit Schule und Eltern unmündiger Schülerinnen und
-Schüler
+Zusammenarbeit Schule und Eltern nicht volljähriger Schülerinnen
+und Schüler*
 
-Schule und Eltern unmündiger Schülerinnen und Schüler arbeiten in Erziehung
-und Ausbildung zusammen.
+Schule und Eltern nicht volljähriger Schülerinnen und Schüler arbeiten in Erziehung und Ausbildung zusammen.*
 1
 
 Die Schule informiert in geeigneter Weise über wichtige Schulangelegenheiten,
-über besondere Schulanlässe und über Fragen, die für die Eltern unmündiger
-Schülerinnen und Schüler von Interesse sind.
+über besondere Schulanlässe und über Fragen, die für die Eltern nicht volljähriger
+Schülerinnen und Schüler von Interesse sind.*
 2
 
 13
@@ -862,35 +865,36 @@ Art. 65*
 
 Auskunft über Leistung und Verhalten
 
-Schulleitung und Lehrpersonen informieren die Eltern unmündiger Schülerinnen und Schüler und geben ihnen Gelegenheit zur Aussprache, wenn Leistung
-oder Verhalten des Kindes zu Bemerkungen Anlass gibt.
+Schulleitung und Lehrpersonen informieren die Eltern nicht volljähriger Schülerinnen und Schüler und geben ihnen Gelegenheit zur Aussprache, wenn Leistung
+oder Verhalten des Kindes zu Bemerkungen Anlass gibt.*
 1
 
-Die Eltern unmündiger Schülerinnen und Schüler können Auskunft über Leistung und Verhalten des Kindes verlangen und in dessen Arbeiten Einsicht nehmen.
+Die Eltern nicht volljähriger Schülerinnen und Schüler können Auskunft über
+Leistung und Verhalten des Kindes verlangen und in dessen Arbeiten Einsicht
+nehmen.*
 2
 
 Art. 66*
 
 Besuchsrecht
 
-Die Eltern unmündiger Schülerinnen und Schüler können nach Absprache mit
-der Schulleitung Unterrichtsstunden des Kindes besuchen.
+Die Eltern nicht volljähriger Schülerinnen und Schüler können nach Absprache
+mit der Schulleitung Unterrichtsstunden des Kindes besuchen.*
 1
 
 Art. 66bis*
 
 Mitwirkungspflicht und Ordnungsbusse
 
-Die Eltern unmündiger Schülerinnen und Schüler stehen den Lehrpersonen und
-Schulleitungsmitgliedern für Gespräche und weitere Kontakte zur Verfügung. Sie
-informieren über die Schülerin oder den Schüler und die Familie, soweit es der
-Bildungsauftrag erfordert.
+Die Eltern nicht volljähriger Schülerinnen und Schüler stehen den Lehrpersonen
+und Schulleitungsmitgliedern für Gespräche und weitere Kontakte zur Verfügung.
+Sie informieren über die Schülerin oder den Schüler und die Familie, soweit es der
+Bildungsauftrag erfordert.*
 1
 
-Eltern unmündiger Schülerinnen und Schüler, welche die Schülerin oder den
-Schüler nicht zum Unterrichtsbesuch anhalten, können auf Antrag der Rektorin
-oder des Rektors vom zuständigen Departement verwarnt oder gebüsst werden.
-Die Ordnungsbusse beträgt je versäumter Schulhalbtag wenigstens Fr. 200.–, insgesamt höchstens Fr. 1000.–.
+Eltern nicht volljähriger Schülerinnen und Schüler, welche die Schülerin oder
+den Schüler nicht zum Unterrichtsbesuch anhalten, können auf Antrag der Rektorin oder des Rektors vom zuständigen Departement verwarnt oder gebüsst werden. Die Ordnungsbusse beträgt je versäumter Schulhalbtag wenigstens Fr. 200.–,
+insgesamt höchstens Fr. 1000.–.*
 2
 
 VI. Behörden
@@ -939,7 +943,7 @@ Der Bildungsrat leitet und beaufsichtigt die Mittelschulen.*
 …*
 
 Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt ihm
-die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung 6 und des Bildungsauftrags nach Art. 3 dieses Gesetzes.*
+die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung6 und des Bildungsauftrags nach Art. 3 dieses Gesetzes.*
 2bis
 
 Er arbeitet in Zusammenarbeit mit den zuständigen Stellen des Kantons Steuerungswissen in Monitoringberichten auf. Regierung und Kantonsrat nehmen von
@@ -1400,7 +1404,9 @@ Art. 27, Abs. 3
 Art. 28
 Art. 28, Abs. 2
 Art. 29
+Art. 29, Abs. 1
 Art. 29, Abs. 2
+Art. 29, Abs. 3
 Art. 30, Abs. 2
 Art. 30, Abs. 2
 Art. 31, Abs. 1
@@ -1413,6 +1419,7 @@ Art. 35, Abs. 1
 Art. 36
 Gliederungstitel 2.4.
 Art. 36bis
+Art. 36bis, Abs. 2
 Art. 37
 Art. 38
 Art. 39
@@ -1421,16 +1428,14 @@ Gliederungstitel 3.
 Art. 41
 Art. 42
 Art. 43
+Art. 43, Abs. 1, a)
+Art. 43, Abs. 1, b)
 Art. 44
 Art. 45
 Art. 46
 Art. 47
 Gliederungstitel 4.
 Gliederungstitel 4.1.
-Art. 48
-Art. 49
-Art. 50
-Art. 51
 
 20
 
@@ -1448,6 +1453,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1459,6 +1466,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1475,8 +1483,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-Artikeltitel geändert
 
 nGS-Fundstelle
 47–38
@@ -1490,7 +1496,9 @@ nGS-Fundstelle
 47–86
 2019-045
 47–86
+2023-057
 2019-045
+2023-057
 30–89
 2019-045
 2018-062
@@ -1512,7 +1520,9 @@ Erlassdatum
 07.08.2012
 14.08.2018
 07.08.2012
+08.08.2023
 14.08.2018
+08.08.2023
 06.04.1995
 14.08.2018
 14.08.2018
@@ -1534,7 +1544,9 @@ keine Angabe
 keine Angabe
 01.06.2020
 keine Angabe
+01.01.2024
 01.06.2020
+01.01.2024
 keine Angabe
 01.06.2020
 01.01.2019
@@ -1548,6 +1560,7 @@ keine Angabe
 47–38
 47-38
 47–38
+2023-057
 47–38
 47–38
 47–38
@@ -1556,21 +1569,20 @@ keine Angabe
 47–38
 47–38
 47–38
+2023-057
+2023-057
 47–38
 47–38
 47–38
 47–38
 47–38
 47-31
-47–38
-47–31
-47–38
-47–31
 
 14.08.2018
 29.11.2011
 29.11.2011
 29.11.2011
+08.08.2023
 29.11.2011
 29.11.2011
 29.11.2011
@@ -1579,14 +1591,12 @@ keine Angabe
 29.11.2011
 29.11.2011
 29.11.2011
+08.08.2023
+08.08.2023
 29.11.2011
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
-25.01.2011
-29.11.2011
-25.01.2011
 29.11.2011
 25.01.2011
 
@@ -1594,6 +1604,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2024
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1602,10 +1613,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2024
+01.01.2024
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1615,6 +1624,10 @@ keine Angabe
 
 215.1
 Bestimmung
+Art. 48
+Art. 49
+Art. 50
+Art. 51
 Art. 51
 Art. 52
 Art. 53
@@ -1633,33 +1646,31 @@ Art. 62
 Art. 62, Abs. 2
 Art. 63
 Gliederungstitel 5.
+Gliederungstitel 5.
 Art. 64
+Art. 64
+Art. 64, Abs. 1
+Art. 64, Abs. 2
 Art. 65
+Art. 65, Abs. 1
+Art. 65, Abs. 2
 Art. 66
+Art. 66, Abs. 1
 Art. 66bis
+Art. 66bis, Abs. 1
+Art. 66bis, Abs. 2
 Gliederungstitel 6.1.
 Art. 67, Abs. 1
 Art. 68, Abs. 1
 Art. 69
 Gliederungstitel 6.2.
 Art. 70
-Art. 70, Abs. 1
-Art. 70, Abs. 2
-Art. 70, Abs. 2bis
-Art. 70, Abs. 3
-Art. 71
-Art. 72, Abs. 1
-Art. 73
-Art. 74
-Art. 75, Abs. 1
-Art. 77
-Art. 77, Abs. 1
-Art. 78
-Art. 78, Abs. 1
-Art. 79
-Art. 80
 
 Änderungstyp
+geändert
+geändert
+geändert
+Artikeltitel geändert
 aufgehoben
 aufgehoben
 Artikeltitel geändert
@@ -1680,41 +1691,50 @@ geändert
 geändert
 geändert
 geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 
 nGS-Fundstelle
 47–38
+47–31
 47–38
-47–38
+47–31
 
 Erlassdatum
 29.11.2011
+25.01.2011
+29.11.2011
+25.01.2011
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+47–38
+47–38
+47–38
+
+29.11.2011
 29.11.2011
 29.11.2011
 
-Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1734,118 +1754,118 @@ keine Angabe
 2019-045
 47–38
 47-38
+2023-057
 47–38
+2023-057
+
+29.11.2011
+25.01.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+14.08.2018
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+14.08.2018
+29.11.2011
+29.11.2011
+08.08.2023
+29.11.2011
+08.08.2023
+
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+01.01.2024
+keine Angabe
+01.01.2024
+
+2023-057
+2023-057
 47–38
+2023-057
+2023-057
 47–38
+2023-057
 47–38
+2023-057
+2023-057
 30-89
 30–89
 30–89
 47–38
 2019-045
 47–38
-2019-045
-2019-045
-2019-045
-2019-045
-29–31
-2019-045
-47–38
-47–38
-30–89
-47–38
-2019-045
-47–38
-2019-045
-47–38
-47–31
 
+08.08.2023
+08.08.2023
 29.11.2011
-25.01.2011
+08.08.2023
+08.08.2023
 29.11.2011
+08.08.2023
 29.11.2011
-29.11.2011
-29.11.2011
-14.08.2018
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-14.08.2018
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
+08.08.2023
+08.08.2023
 06.04.1995
 06.04.1995
 06.04.1995
 29.11.2011
 14.08.2018
 29.11.2011
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-12.08.1993
-14.08.2018
-29.11.2011
-29.11.2011
-06.04.1995
-29.11.2011
-14.08.2018
-29.11.2011
-14.08.2018
-29.11.2011
-25.01.2011
 
+01.01.2024
+01.01.2024
 keine Angabe
+01.01.2024
+01.01.2024
 keine Angabe
+01.01.2024
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2020
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2020
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2024
+01.01.2024
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 01.06.2020
-keine Angabe
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-keine Angabe
-01.06.2020
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2020
-keine Angabe
-01.06.2020
-keine Angabe
 keine Angabe
 
 21
 
 215.1
 Bestimmung
+Art. 70, Abs. 1
+Art. 70, Abs. 2
+Art. 70, Abs. 2bis
+Art. 70, Abs. 3
+Art. 71
+Art. 72, Abs. 1
+Art. 73
+Art. 74
+Art. 75, Abs. 1
+Art. 77
+Art. 77, Abs. 1
+Art. 78
+Art. 78, Abs. 1
+Art. 79
+Art. 80
 Art. 80
 Art. 80
 Art. 80, Abs. 1
@@ -1863,6 +1883,21 @@ Art. 89, Abs. 1
 
 Änderungstyp
 geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -1878,13 +1913,60 @@ geändert
 geändert
 
 nGS-Fundstelle
+2019-045
+2019-045
+2019-045
+2019-045
+29–31
+2019-045
+47–38
+47–38
+30–89
+47–38
+2019-045
+47–38
+2019-045
+47–38
+47–31
 47–38
 2019-045
 
-Erlassdatum Vollzugsbeginn
-29.11.2011
-keine Angabe
+Erlassdatum
 14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+12.08.1993
+14.08.2018
+29.11.2011
+29.11.2011
+06.04.1995
+29.11.2011
+14.08.2018
+29.11.2011
+14.08.2018
+29.11.2011
+25.01.2011
+29.11.2011
+14.08.2018
+
+Vollzugsbeginn
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+keine Angabe
 01.06.2020
 
 2019-045
@@ -1936,20 +2018,6 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 16-17
@@ -1961,20 +2029,6 @@ nGS-Fundstelle
 30–89
 30-89
 30–89
-30–89
-30–89
-30–89
-30–89
-30–89
-34–61
-34–60
-34–61
-34-61
-34–61
-34–61
-34–61
-34–61
-34–61
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1987,39 +2041,11 @@ Erlassdatum
 06.04.1995
 06.04.1995
 06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
 
 22
 
 Vollzugsbeginn
 01.08.1981
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2039,6 +2065,43 @@ Art. 71
 Art. 30, Abs. 2
 Gliederungstitel 6.1.
 Art. 67, Abs. 1
+
+215.1
+Erlassdatum
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
 Art. 68, Abs. 1
 Art. 75, Abs. 1
 Art. 82, Abs. 2
@@ -2053,12 +2116,8 @@ Art. 14
 Art. 15
 Art. 16
 Art. 17
-
-215.1
-Erlassdatum Vollzugsbeginn Bestimmung
-17.06.1999
-keine Angabe
 Art. 18
+
 17.06.1999
 17.06.1999
 17.06.1999
@@ -2119,35 +2178,7 @@ Art. 51
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2173,22 +2204,22 @@ Art. 7
 Art. 11
 Art. 22
 Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 34
-Art. 35
-Art. 36
-Gliederungstitel 2.4.
-Art. 36bis
-Art. 37
-Art. 38
-Art. 39
-Gliederungstitel 3.
-Art. 41
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 Artikeltitel geändert
 aufgehoben
 aufgehoben
@@ -2215,24 +2246,24 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 geändert
 
 nGS-Fundstelle
+30–89
+30–89
+30–89
+30–89
+30–89
+34–61
+34–60
+34–61
+34-61
+34–61
+34–61
+34–61
+34–61
+34–61
 34–61
 34–61
 34-61
@@ -2261,25 +2292,25 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47-38
-47–38
-47–38
-47–38
-47–38
-47-38
-47–38
 
 23
 
 215.1
 Erlassdatum
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
 29.11.2011
 29.11.2011
 29.11.2011
@@ -2306,8 +2337,36 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Art. 34
+Art. 35
+Art. 36
+Gliederungstitel 2.4.
+Art. 36bis
+Art. 37
+Art. 38
+Art. 39
+Gliederungstitel 3.
+Art. 41
 Art. 42
 Art. 43
 Art. 44
@@ -2338,35 +2397,7 @@ Art. 53
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-07.08.2012
-07.08.2012
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2402,24 +2433,24 @@ Art. 65
 Art. 66
 Art. 66bis
 Art. 69
-Art. 70
-Art. 73
-Art. 74
-Art. 77
-Art. 78
-Art. 79
-Art. 80
-Art. 84
-Art. 84bis
-Art. 84quater
-Art. 85
-Art. 88
-Art. 28
-Art. 29
 
 24
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2449,22 +2480,22 @@ geändert
 geändert
 eingefügt
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47-38
+47–38
+47–38
+47–38
+47–38
+47-38
+47–38
 47–38
 47–38
 47–38
@@ -2494,23 +2525,23 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–86
-47–86
 
 215.1
 Erlassdatum
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+07.08.2012
+07.08.2012
 09.08.2016
 09.08.2016
 09.08.2016
@@ -2529,6 +2560,20 @@ Erlassdatum
 14.08.2018
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.08.2016
 01.08.2016
 01.08.2016
@@ -2547,6 +2592,20 @@ Vollzugsbeginn
 01.06.2020
 
 Bestimmung
+Art. 70
+Art. 73
+Art. 74
+Art. 77
+Art. 78
+Art. 79
+Art. 80
+Art. 84
+Art. 84bis
+Art. 84quater
+Art. 85
+Art. 88
+Art. 28
+Art. 29
 Art. 2, Abs. 1, bbis)
 Art. 7, Abs. 1, bbis)
 Art. 10bis
@@ -2603,16 +2662,21 @@ Art. 77, Abs. 1
 Art. 78, Abs. 1
 Art. 80
 
-14.08.2018
-14.08.2018
-
-01.06.2020
-01.06.2020
-
-Art. 80, Abs. 1
-Art. 81, Abs. 2
-
 Änderungstyp
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2641,10 +2705,22 @@ geändert
 geändert
 geändert
 Artikeltitel geändert
-geändert
-geändert
 
 nGS-Fundstelle
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–86
+47–86
 2016-069
 2016-069
 2016-069
@@ -2673,7 +2749,101 @@ nGS-Fundstelle
 2019-045
 2019-045
 2019-045
-2019-045
-2019-045
 
 25
+
+215.1
+Erlassdatum
+14.08.2018
+14.08.2018
+08.08.2023
+08.08.2023
+08.08.2023
+08.08.2023
+08.08.2023
+08.08.2023
+08.08.2023
+
+Vollzugsbeginn
+01.06.2020
+01.06.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Bestimmung
+Art. 80, Abs. 1
+Art. 81, Abs. 2
+Art. 29, Abs. 1
+Art. 29, Abs. 3
+Art. 36bis, Abs. 2
+Art. 43, Abs. 1, a)
+Art. 43, Abs. 1, b)
+Gliederungstitel 5.
+Art. 64
+
+08.08.2023
+08.08.2023
+08.08.2023
+08.08.2023
+08.08.2023
+08.08.2023
+08.08.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Art. 64, Abs. 1
+Art. 64, Abs. 2
+Art. 65, Abs. 1
+Art. 65, Abs. 2
+Art. 66, Abs. 1
+Art. 66bis, Abs. 1
+Art. 66bis, Abs. 2
+
+26
+
+Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2019-045
+2019-045
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
+2023-057
