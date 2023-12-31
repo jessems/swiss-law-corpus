@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Legge federale del 15 dicembre 2000 sulla protezione contro le sostanze e i preparati pericolosi (Legge sui prodotti chimici, LPChim)"
 short: "LPChim"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2004-724-20230701-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2004-724-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione contro le sostanze e i preparati pericolosi
 
 (Legge sui prodotti chimici, LPChim)
 
-del 15 dicembre 2000 (Stato 1° luglio 2023)
+del 15 dicembre 2000 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -149,6 +149,12 @@ Il prodotto biocida è omologato se per l’impiego previsto in particolare:
 <sup>3</sup> L’omologazione può essere negata o revocata se i rischi per la salute danno adito a preoccupazioni e se per lo stesso tipo di prodotti biocidi è omologata un’altra sostanza attiva che presenta un rischio nettamente inferiore per la salute e non comporta alcun importante svantaggio economico e pratico per l’utente.
 
 <sup>4</sup> Il Consiglio federale stabilisce i tipi e le procedure d’omologazione, nonché le eccezioni all’obbligo d’omologazione per i prodotti biocidi. Le omologazioni sono limitate nel tempo.
+
+###### Art. 10a[^3] Obbligo di comunicazione relativo ai prodotti biocidi
+
+<sup>1</sup> Chi immette sul mercato prodotti biocidi è tenuto a comunicare alla Confederazione i pertinenti dati.
+
+<sup>2</sup> Il Consiglio federale stabilisce in particolare i dati da rilevare e l’autorità cui vanno comunicati.
 
 ###### Art. 11 Omologazione di prodotti fitosanitari
 
@@ -289,9 +295,22 @@ Il Consiglio federale emana disposizioni concernenti le misure da adottare in ca
 
 ###### Art. 25 Misure nelle imprese e negli istituti di formazione
 
-<sup>1</sup> Chi utilizza a titolo professionale o commerciale sostanze o preparati deve, per proteggere la vita e la salute degli impiegati, prendere tutte le misure di cui l’esperienza ha mostrato la necessità, che lo stato della tecnica permette di applicare e che appaiono adeguate alla situazione dell’impresa. L’esecuzione di questa disposizione è retta, fatti salvi gli articoli 42 e 45, dalla legge sul lavoro del 13 marzo 1964[^3] e dalla legge federale del 20 marzo 1981[^4] sull’assicurazione contro gli infortuni.
+<sup>1</sup> Chi utilizza a titolo professionale o commerciale sostanze o preparati deve, per proteggere la vita e la salute degli impiegati, prendere tutte le misure di cui l’esperienza ha mostrato la necessità, che lo stato della tecnica permette di applicare e che appaiono adeguate alla situazione dell’impresa. L’esecuzione di questa disposizione è retta, fatti salvi gli articoli 42 e 45, dalla legge sul lavoro del 13 marzo 1964[^4] e dalla legge federale del 20 marzo 1981[^5] sull’assicurazione contro gli infortuni.
 
 <sup>2</sup> Nelle imprese e negli istituti di formazione nei quali sono utilizzate a titolo professionale o commerciale sostanze o preparati pericolosi si designa una persona responsabile per le questioni relative alla loro utilizzazione secondo le prescrizioni e che sia capace di fornire alle autorità d’esecuzione le informazioni necessarie (art. 42 cpv. 2). Detta persona deve disporre delle necessarie qualificazioni tecniche e competenze imprenditoriali. Il suo nome va comunicato all’autorità cantonale d’esecuzione.
+
+###### Art. 25a[^6] Riduzione dei rischi associati all’impiego di prodotti biocidi
+
+<sup>1</sup> I rischi per gli esseri umani, gli animali e l’ambiente associati all’impiego di prodotti biocidi vanno ridotti e la qualità dell’acqua potabile, delle acque superficiali e delle acque sotterranee va migliorata.
+
+<sup>2</sup>
+
+Il Consiglio federale stabilisce entro il 2023:
+
+- a. i settori a rischio determinanti;
+- b. gli obiettivi per la riduzione dei rischi inammissibili in questi settori;
+
+c. il metodo con cui è calcolato il raggiungimento di tali obiettivi.
 
 # Capitolo 4: Documentazione e informazione
 
@@ -361,7 +380,7 @@ Coordina le misure esecutive dei Cantoni, sempre che vi sia un interesse ad un�
 - a. obbligare i Cantoni ad informare la Confederazione su misure esecutive;
 - b. prescrivere ai Cantoni misure per garantire un’esecuzione uniforme;
 - c. in situazioni straordinarie ordinare ai Cantoni di adottare determinate misure esecutive;
-- d.[^5] promuovere la formazione e la formazione continua delle autorità d’esecuzione.
+- d.[^7] promuovere la formazione e la formazione continua delle autorità d’esecuzione.
 
 ###### Art. 34 Competenze esecutive della Confederazione
 
@@ -421,7 +440,7 @@ Il Consiglio federale emana le disposizioni esecutive. Le unisce possibilmente c
 
 ###### Art. 40 Collaborazione internazionale
 
-<sup>1</sup> A complemento dell’articolo 18 della legge federale del 6 ottobre 1995[^6] sugli ostacoli tecnici al commercio (LOTC), il Consiglio federale può prevedere il riconoscimento di esami, ispezioni o valutazioni effettuati all’estero nonché di rapporti e certificati rilasciati all’estero.
+<sup>1</sup> A complemento dell’articolo 18 della legge federale del 6 ottobre 1995[^8] sugli ostacoli tecnici al commercio (LOTC), il Consiglio federale può prevedere il riconoscimento di esami, ispezioni o valutazioni effettuati all’estero nonché di rapporti e certificati rilasciati all’estero.
 
 <sup>2</sup> Entro i limiti delle attribuzioni conferitegli dalla presente legge, può concludere accordi di diritto internazionale pubblico che esulano dall’articolo 14 capoverso 1 LOTC.
 
@@ -494,15 +513,15 @@ Il Consiglio federale stabilisce le tasse per l’esecuzione da parte delle auto
 
 # Capitolo 6:...
 
-###### Art. 48[^7]
+###### Art. 48[^9]
 
 # Capitolo 7: Disposizioni penali
 
-###### Art. 49 Crimini e delitti[^8]
+###### Art. 49 Crimini e delitti[^10]
 
 <sup>1</sup>
 
-È punito con una pena detentiva fino a tre anni o con una pena pecuniaria il fabbri-cante che intenzionalmente:[^9]
+È punito con una pena detentiva fino a tre anni o con una pena pecuniaria il fabbri-cante che intenzionalmente:[^11]
 
 - a. immette sul mercato sostanze o preparati per determinati impieghi di cui sa o deve sapere che mettono direttamente in pericolo la vita e la salute (art. 5 cpv. 1);
 - b. non classifica, imballa o caratterizza correttamente sostanze o preparati (art. 5 cpv. 1), oppure non redige alcuna scheda tecnica di sicurezza oppure vi iscrive dati falsi o incompleti (art. 7);
@@ -515,11 +534,11 @@ Il Consiglio federale stabilisce le tasse per l’esecuzione da parte delle auto
 - e. viola prescrizioni relative a sostanze (art. 19 cpv. 2 lett. a–c, e, g);
 - f. contravviene a misure ordinate in applicazione della clausola di salvaguardia (art. 41).
 
-<sup>2</sup> ...[^10]
+<sup>2</sup> ...[^12]
 
 <sup>3</sup>
 
-È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiunque intenzionalmente:[^11]
+È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiunque intenzionalmente:[^13]
 
 - a. immette sul mercato sostanze o preparati pericolosi senza informare conformemente alle prescrizioni l’acquirente in merito alle loro proprietà o alle misure preventive e di protezione oppure senza fornirgli una scheda tecnica di sicurezza (art. 7);
 - b. viola l’obbligo di diligenza nell’utilizzare sostanze o preparati pericolosi mettendo consapevolmente in pericolo la vita o la salute di altre persone (art. 8, 21, 23 e 25 cpv. 1);
@@ -531,15 +550,15 @@ Il Consiglio federale stabilisce le tasse per l’esecuzione da parte delle auto
 - h. viola l’obbligo del segreto (art. 30 cpv. 4, 43 e 44);
 - i. contravviene a misure ordinate in applicazione della clausola di salvaguardia (art. 41).
 
-<sup>4</sup> Qualora da reati di cui al capoverso 1 o 3 risulti un grave pericolo per esseri umani la pena è una pena detentiva fino a dieci anni o una pena pecuniaria.[^12]
+<sup>4</sup> Qualora da reati di cui al capoverso 1 o 3 risulti un grave pericolo per esseri umani la pena è una pena detentiva fino a dieci anni o una pena pecuniaria.[^14]
 
-<sup>5</sup> Se il colpevole ha agito per negligenza, la pena è una pena pecuniaria.[^13]
+<sup>5</sup> Se il colpevole ha agito per negligenza, la pena è una pena pecuniaria.[^15]
 
 ###### Art. 50 Contravvenzioni
 
 <sup>1</sup>
 
-È punito con la multa fino a 20 000 franchi chiunque intenzionalmente:[^14]
+È punito con la multa fino a 20 000 franchi chiunque intenzionalmente:[^16]
 
 - a. viola prescrizioni relative al controllo autonomo (art. 5);
 - b. viola l’obbligo di diligenza nell’utilizzare sostanze o preparati (art. 8, 21, 23 e 25 cpv. 1);
@@ -558,15 +577,15 @@ Il Consiglio federale stabilisce le tasse per l’esecuzione da parte delle auto
 Sempre che non sia stato commesso un reato di cui al capoverso 1 o all’articolo 49, per infrazioni di sue prescrizioni esecutive il Consiglio federale può comminare:
 
 - a. la multa fino a 20 000 franchi se il reato è intenzionale;
-- b. la multa se il colpevole ha agito per negligenza.[^15]
+- b. la multa se il colpevole ha agito per negligenza.[^17]
 
 <sup>4</sup> Il tentativo e la complicità sono punibili.
 
-<sup>5</sup> e <sup>6</sup> ...[^16]
+<sup>5</sup> e <sup>6</sup> ...[^18]
 
 ###### Art. 51 Infrazioni commesse nell’azienda
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^17] sul diritto penale amministrativo sono applicabili per i reati secondo la presente legge.
+Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^19] sul diritto penale amministrativo sono applicabili per i reati secondo la presente legge.
 
 ###### Art. 52 Perseguimento penale, denuncia
 
@@ -582,7 +601,7 @@ Il diritto vigente è modificato e abrogato conformemente all’allegato.
 
 ###### Art. 54 Disposizioni transitorie
 
-<sup>1</sup> I dati rilevati dal Centro di documentazione tossicologica secondo il diritto previgente (art. 18 della L del 21 mar. 1969[^18] sui veleni), in particolare quelli della lista dei veleni (art. 4 della legge sui veleni), possono essere recepiti e ulteriormente utilizzati nel registro dei prodotti (art. 27), sempre che abbiano rilevanza per l’esecuzione della presente legge.
+<sup>1</sup> I dati rilevati dal Centro di documentazione tossicologica secondo il diritto previgente (art. 18 della L del 21 mar. 1969[^20] sui veleni), in particolare quelli della lista dei veleni (art. 4 della legge sui veleni), possono essere recepiti e ulteriormente utilizzati nel registro dei prodotti (art. 27), sempre che abbiano rilevanza per l’esecuzione della presente legge.
 
 <sup>2</sup> Le sostanze e i preparati che sono imballati e caratterizzati conformemente alle disposizioni previgenti possono essere immessi dal fabbricante ancora per un anno sul mercato svizzero e consegnati al consumatore ancora per due anni dopo l’entrata in vigore della presente legge. Per tali sostanze e preparati l’elaborazione e la consegna di schede tecniche di sicurezza sono rette dal diritto previgente.
 
@@ -598,7 +617,7 @@ Il diritto vigente è modificato e abrogato conformemente all’allegato.
 
 <sup>2</sup> Il Consiglio federale ne stabilisce l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° agosto 2005[^19]<br>art. 19 cpv. 2 lett. a e d, 34 cpv. 1 lett. e, 38, 49 cpv. 3 lett. e, all. n° II 2 (art. 39 cpv. 1<sup>bis</sup> <br>della L sulla protezione dell’ambiente): 1° gennaio 2005[^20]
+Data dell’entrata in vigore: 1° agosto 2005[^21]<br>art. 19 cpv. 2 lett. a e d, 34 cpv. 1 lett. e, 38, 49 cpv. 3 lett. e, all. n° II 2 (art. 39 cpv. 1<sup>bis</sup> <br>della L sulla protezione dell’ambiente): 1° gennaio 2005[^22]
 
 Allegato
 
@@ -606,33 +625,35 @@ Allegato
 
 I
 
-La legge del 21 marzo 1969[^21] sui veleni è abrogata.
+La legge del 21 marzo 1969[^23] sui veleni è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^22]
+...[^24]
 
 [^1]: RS 101
 [^2]: FF 2000 590
-[^3]: RS 822.11
-[^4]: RS 832.20
-[^5]: Nuovo testo giusta l’all. n. 30 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^6]: RS 946.51
-[^7]: Abrogato dall’all. n. 90 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^8]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^9]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^10]: Abrogato dal n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^3]: Introdotto dal n. I n. 1 della LF del 21 mar. 2021 sulla riduzione dei rischi associati all’impiego di pesticidi, in vigore dal 1° gen. 2024 (RU 2022 263; 2023 708; FF 2020 5759, 5967).
+[^4]: RS 822.11
+[^5]: RS 832.20
+[^6]: Introdotto dal n. I n. 1 della LF del 21 mar. 2021 sulla riduzione dei rischi associati all’impiego di pesticidi, in vigore dal 1° gen. 2024 (RU 2022 263; 2023 708; FF 2020 5759, 5967).
+[^7]: Nuovo testo giusta l’all. n. 30 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^8]: RS 946.51
+[^9]: Abrogato dall’all. n. 90 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^10]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^11]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^12]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^12]: Abrogato dal n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^13]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^14]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^15]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^16]: Abrogati dal n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^17]: RS 313.0
-[^18]: [RU 1972 360; 1977 2249; 1982 1676 all. n. 10; 1984 1122 art. 66 n. 4; 1985 660; 1991 362 II, 403; 1997 1155 all. n. 4; 1998 3033 all. n. 7. RU 2004 4763 all. n. I]
-[^19]: O del 18 mag. 2005 (RU 2005 2293).
-[^20]: DCF del 10 nov. 2004.
-[^21]: [RU 1972 360; 1977 2249 n. I, 541; 1982 1676 all. n. 10; 1984 1122 art. 66 n. 4; 1985 660 n. I 41; 1991 362 n. II 403; 1997 1155 all. n. 4; 1998 3033 all. n. 7]
-[^22]: Le mod. possono essere consultate alla RU2004 4763.
+[^16]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^17]: Nuovo testo giusta il n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^18]: Abrogati dal n. I 31 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^19]: RS 313.0
+[^20]: [RU 1972 360; 1977 2249; 1982 1676 all. n. 10; 1984 1122 art. 66 n. 4; 1985 660; 1991 362 II, 403; 1997 1155 all. n. 4; 1998 3033 all. n. 7. RU 2004 4763 all. n. I]
+[^21]: O del 18 mag. 2005 (RU 2005 2293).
+[^22]: DCF del 10 nov. 2004.
+[^23]: [RU 1972 360; 1977 2249 n. I, 541; 1982 1676 all. n. 10; 1984 1122 art. 66 n. 4; 1985 660 n. I 41; 1991 362 n. II 403; 1997 1155 all. n. 4; 1998 3033 all. n. 7]
+[^24]: Le mod. possono essere consultate alla RU2004 4763.

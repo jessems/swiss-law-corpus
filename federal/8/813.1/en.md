@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Federal Act of 15 December 2000 on Protection against Dangerous Substances and Preparations (Chemicals Act, ChemA)"
 short: "ChemA"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2004-724-20230701-en-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2004-724-20240101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Protection against Dangerous Substances and Preparations
 
 (Chemicals Act, ChemA)
 
-of 15 December 2000 (Status as of 1 July 2023)
+of 15 December 2000 (Status as of 1 January 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -151,6 +151,12 @@ Authorisation shall be granted for a biocidal product in particular if, when use
 <sup>3</sup> Authorisation may be withheld or revoked if the health risks give rise to concern and if another active substance is available for which authorisation has been granted for biocidal products of the same type, which is associated with a considerably lower health risk and which does not entail any significant economic or practical disadvantages for users.
 
 <sup>4</sup> The Federal Council shall specify the types of authorisation and the authorisation procedures, as well as any exemptions from mandatory authorisation for biocidal products. Authorisation shall be granted for limited periods.
+
+###### Art. 10a[^3] Duty to notify for biocidal products
+
+<sup>1</sup> Any person who places biocidal products on the market is required to notify the Confederation of the data on their placing on the market.
+
+<sup>2</sup> The Federal Council shall regulate in particular the data that must be recorded and the office to which notice must be given.
 
 ###### Art. 11 Authorisation for plant protection products
 
@@ -291,9 +297,21 @@ The Federal Council shall issue regulations concerning the measures that are to 
 
 ###### Art. 25 Measures required in commercial and educational establishments
 
-<sup>1</sup> Any person who is involved in the handling of substances and preparations by way of profession or trade shall be obliged to take such measures to protect the life and health of employees as are necessary in the light of experience, practicable according to the state of technological development and appropriate to the circumstances of the establishment concerned. Subject to the provisions of Articles 42 and 45, the present provision shall be implemented in accordance with the Labour Law of 13 March 1964[^3] and the Federal Law of 20 March 1981[^4] on Accident Insurance.
+<sup>1</sup> Any person who is involved in the handling of substances and preparations by way of profession or trade shall be obliged to take such measures to protect the life and health of employees as are necessary in the light of experience, practicable according to the state of technological development and appropriate to the circumstances of the establishment concerned. Subject to the provisions of Articles 42 and 45, the present provision shall be implemented in accordance with the Labour Law of 13 March 1964[^4] and the Federal Law of 20 March 1981[^5] on Accident Insurance.
 
 <sup>2</sup> In commercial and educational establishments where dangerous substances or preparations are handled by way of profession or trade, a person is to be designated who is responsible for questions of appropriate handling and who can provide the enforcement authorities with the necessary information (Art. 42 Para. 2). This person shall be required to have the necessary technical qualifications and operational authority. The cantonal authority responsible for enforcement shall be notified of the name of the person designated.
+
+###### Art. 25a[^6] Reducing the risks of biocidal product use
+
+<sup>1</sup> The risks to human beings, animals and the environment of using biocidal products shall be reduced and the quality of drinking water, surface waters and the groundwater shall be improved.
+
+<sup>2</sup>
+
+The Federal Council shall by 2023 specify:
+
+- a. the relevant risk areas;
+- b. the targets for reducing unacceptable risks in these areas;
+- c. the methods to be used to measure whether the targets have been achieved.
 
 # Chapter 4 Documentation and Information
 
@@ -363,7 +381,7 @@ It shall coordinate cantonal enforcement measures in so far as uniform enforceme
 - a. impose a duty on the cantons to inform the federal government about enforcement measures;
 - b. prescribe measures to ensure uniform enforcement by the cantons;
 - c. in exceptional circumstances, order the cantons to take specific enforcement measures;
-- d.[^5] support continuing education and training for the enforcement authorities.
+- d.[^7] support continuing education and training for the enforcement authorities.
 
 ###### Art. 34 Enforcement powers of federal government
 
@@ -423,7 +441,7 @@ The Federal Council shall issue the implementing provisions. Where possible, it 
 
 ###### Art. 40 International cooperation
 
-<sup>1</sup> By way of amendment to the provisions of Article 18 of the Federal Act of 6 October 1995[^6] on Technical Barriers to Trade (TBA), the Federal Council may approve the recognition in particular of tests, inspections or assessments carried out abroad and of foreign reports or certificates.
+<sup>1</sup> By way of amendment to the provisions of Article 18 of the Federal Act of 6 October 1995[^8] on Technical Barriers to Trade (TBA), the Federal Council may approve the recognition in particular of tests, inspections or assessments carried out abroad and of foreign reports or certificates.
 
 <sup>2</sup> Within the scope of the authority granted by this Act, it may conclude international agreements over and above the provisions of Article 14 paragraph 1 TBA.
 
@@ -437,7 +455,7 @@ If the notification authority has good reason to believe that substances or prep
 
 ###### Art. 42 Powers of enforcement authorities
 
-<sup>1</sup> In order to monitor compliance with the provisions of this Act, the enforcement authorities shall be authorised to test substances, preparations and articles as specified in Article 19 Paragraph 1 letter b and to examine procedures for the handling thereof.
+<sup>1</sup> In order to monitor compliance with the provisions of this Act, the enforcement authorities shall be authorised to test substances, preparations and articles as specified in Article 19 paragraph 1 letter b and to examine procedures for the handling thereof.
 
 <sup>2</sup>
 
@@ -496,9 +514,9 @@ The Federal Council shall set the Fees to be levied for enforcement by the feder
 
 # Chapter 6 …
 
-###### Art. 48[^7]
+###### Art. 48[^9]
 
-# Chapter 7 Criminal Provisions[^8]
+# Chapter 7 Criminal Provisions[^10]
 
 ###### Art. 49 Felonies and misdemeanours
 
@@ -517,9 +535,9 @@ Manufacturers who wilfully:
 - e. infringe regulations concerning substances (Art. 19 para. 2 let. a–c, e and g);
 - f. contravene measures ordered pursuant to the safeguard clause (Art. 41)
 
-shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^9]
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^11]
 
-<sup>2</sup> …[^10]
+<sup>2</sup> …[^12]
 
 <sup>3</sup>
 
@@ -534,11 +552,11 @@ Any person who wilfully:
 - g. supplies dangerous substances or preparations to unauthorised parties (Art. 19 para. 2 let. a and Art. 24 para. 1);
 - h. breaches the duty of secrecy (Art. 30 para. 4, Art. 43 and Art. 44);
 - i. contravenes measures ordered pursuant to the safeguard clause (Art. 41),
-- [tab] shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^11]
+- [tab] shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^13]
 
-<sup>4</sup> If human life is severely endangered as a result of the offences specified in paragraph 3, the penalty shall be a custodial sentence not exceeding ten years or a monetary penalty.[^12]
+<sup>4</sup> If human life is severely endangered as a result of the offences specified in paragraph 3, the penalty shall be a custodial sentence not exceeding ten years or a monetary penalty.[^14]
 
-<sup>5</sup> Any person who commits the foregoing offence through negligence shall be liable to a monetary penalty.[^13]
+<sup>5</sup> Any person who commits the foregoing offence through negligence shall be liable to a monetary penalty.[^15]
 
 ###### Art. 50 Contraventions
 
@@ -556,7 +574,7 @@ Any person who wilfully:
 - h. breaches the duty to provide information or misinforms the enforcement authorities (Art. 42 para. 2);
 - i. contravenes an injunction issued with specific reference to the sanctions of the present article,
 
-shall be liable to a fine not exceeding 20,000 Swiss francs.[^14]
+shall be liable to a fine not exceeding 20,000 Swiss francs.[^16]
 
 <sup>2</sup> In cases of negligence, the penalty shall be a fine.
 
@@ -565,15 +583,15 @@ shall be liable to a fine not exceeding 20,000 Swiss francs.[^14]
 For an infringement of implementing regulations that does not constitute an offence under paragraph 1 or Article 49, the Federal Council may impose:
 
 - a. a fine of up to 20,000 Swiss francs for wilful acts, or
-- b. a fine in cases of negligence.[^15]
+- b. a fine in cases of negligence.[^17]
 
 <sup>4</sup> Attempts and aiding and abetting are also offences.
 
-<sup>5</sup> and <sup>6</sup> …[^16]
+<sup>5</sup> and <sup>6</sup> …[^18]
 
 ###### Art. 51 Offences in commercial establishments
 
-Articles 6 and 7 of the Federal Act of 22 March 1974[^17] on Administrative Criminal Law apply to offences under this Act.
+Articles 6 and 7 of the Federal Act of 22 March 1974[^19] on Administrative Criminal Law apply to offences under this Act.
 
 ###### Art. 52 Criminal prosecution and complaints
 
@@ -589,7 +607,7 @@ The repeal and amendment of existing legislation is regulated in the Annex.
 
 ###### Art. 54 Transitional provisions
 
-<sup>1</sup> Data collected under existing legislation by the Toxicology Documentation Office (Art. 18 of the Toxic Substances Act of 21 March 1969[^18]), in particular that included in the list of toxic substances (Art. 4 of the Toxic Substances Act), may be included in the product register (Art. 27) and continue to be used, in so far as it is relevant to the enforcement of this Act.
+<sup>1</sup> Data collected under existing legislation by the Toxicology Documentation Office (Art. 18 of the Toxic Substances Act of 21 March 1969[^20]), in particular that included in the list of toxic substances (Art. 4 of the Toxic Substances Act), may be included in the product register (Art. 27) and continue to be used, in so far as it is relevant to the enforcement of this Act.
 
 <sup>2</sup> After the commencement of this Act, substances and preparations that are packaged and labelled in accordance with existing legislation may still be placed on the domestic market by the manufacturer for one year and may be supplied to final users for two years. For these substances and preparations, the preparation and supply of safety data sheets shall be governed by existing law.
 
@@ -605,7 +623,7 @@ The repeal and amendment of existing legislation is regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall set the commencement date.
 
-Commencement date: 1 August 2005[^19]<br>Art. 19 para. 2 let. a and d, 34 para. 1 let. e, 38, 49 para. 3 let. e and Annex No II 2 <br>(Art. 39 para. 1<sup>bis</sup>of the Environmental Protection Act): 1 January 2005[^20]
+Commencement date: 1 August 2005[^21]<br>Art. 19 para. 2 let. a and d, 34 para. 1 let. e, 38, 49 para. 3 let. e and Annex No II 2 <br>(Art. 39 para. 1<sup>bis</sup>of the Environmental Protection Act): 1 January 2005[^22]
 
 Annex
 
@@ -613,33 +631,35 @@ Annex
 
 I
 
-The Toxic Substances Act of 21 March 1969[^21] is repealed.
+The Toxic Substances Act of 21 March 1969[^23] is repealed.
 
 II
 
 The Federal Acts listed below are amended as follows:
 
-...[^22]
+...[^24]
 
 [^1]: SR 101
 [^2]: BBl 2000 687
-[^3]: SR 822.11
-[^4]: SR 832.20
-[^5]: The amendment in accordance with the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 relates only to the French and Italian texts (AS 2016 689; BBl 2013 3729).
-[^6]: SR 946.51
-[^7]: Repealed by Annex No 90 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2004 4202).
-[^8]: From 1 Jan. 2007, the penalties and prescriptive periods below must be interpreted or recalculated in application of Art. 333 para. 2–6 of the Criminal Code (SR 311.0) in the version of the Federal Act of 13 Dec. 2002 (AS 2006 3459).
-[^9]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^10]: Repealed by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^3]: Inserted by No I 1 of the FA of 19 March 2021 on Reducing the Risks of Pesticide Use, in force since 1 Jan. 2024 (AS 2022 263; 2023 708; BBl 2020 6323, 6569).
+[^4]: SR 822.11
+[^5]: SR 832.20
+[^6]: Inserted by No I 1 of the FA of 19 March 2021 on Reducing the Risks of Pesticide Use, in force since 1 Jan. 2024 (AS 2022 263; 2023 708; BBl 2020 6323, 6569).
+[^7]: The amendment in accordance with the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 relates only to the French and Italian texts (AS 2016 689; BBl 2013 3729).
+[^8]: SR 946.51
+[^9]: Repealed by Annex No 90 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2004 4202).
+[^10]: From 1 Jan. 2007, the penalties and prescriptive periods below must be interpreted or recalculated in application of Art. 333 para. 2–6 of the Criminal Code (SR 311.0) in the version of the Federal Act of 13 Dec. 2002 (AS 2006 3459).
 [^11]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^12]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^12]: Repealed by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^13]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^14]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^15]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^16]: Repealed by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^17]: SR 313.0
-[^18]: [AS 1972 430, 1977 2249 No I 541; 1982 1676 Annex No 10; 1984 1122 Art. 66 No 4; 1985 660 No I 41; 1991 362 No II 403; 1997 1155 Annex No 4; 1998 3033 Annex No 7]
-[^19]: O of 18 May 2005 (AS 2005 2293).
-[^20]: FCD of 10 Nov. 2004.
-[^21]: [AS 1972 430, 1977 2249 No I 541, 1982 1676 Annex No 10, 1984 1122 Art. 66 No 4, 1985 660 No I 41, 1991 362 No II 403, 1997 1155 Annex No 4,1998 3033 Annex No 7]
-[^22]: The amendments may be consulted under AS 2004 4763.
+[^16]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^17]: Amended by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^18]: Repealed by No I 31 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^19]: SR 313.0
+[^20]: [AS 1972 430, 1977 2249 No I 541; 1982 1676 Annex No 10; 1984 1122 Art. 66 No 4; 1985 660 No I 41; 1991 362 No II 403; 1997 1155 Annex No 4; 1998 3033 Annex No 7]
+[^21]: O of 18 May 2005 (AS 2005 2293).
+[^22]: FCD of 10 Nov. 2004.
+[^23]: [AS 1972 430, 1977 2249 No I 541, 1982 1676 Annex No 10, 1984 1122 Art. 66 No 4, 1985 660 No I 41, 1991 362 No II 403, 1997 1155 Annex No 4,1998 3033 Annex No 7]
+[^24]: The amendments may be consulted under AS 2004 4763.
