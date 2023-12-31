@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.211"
 title: "Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206659/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16533"
 format: "pdf-layout"
 ---
@@ -57,7 +57,7 @@ Für die Berechnung der einzelnen Gemeindeanteile (§ 10 Abs. 2 des Gesetzes) is
 
 <sup>1</sup> Als Tagestaxe in heimähnlichen Einrichtungen werden bis zu 210% des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende angerechnet.
 
-1bis Die Tagestaxe beinhaltet die Aufwendungen für Kost, Logis, Pflege und Betreuung vor Ort sowie die Verwaltungs- und Betreuungskosten durch die vom Kanton anerkannte Vermittlungsstelle.
+<sup>1bis</sup> Die Tagestaxe beinhaltet die Aufwendungen für Kost, Logis, Pflege und Betreuung vor Ort sowie die Verwaltungs- und Betreuungskosten durch die vom Kanton anerkannte Vermittlungsstelle.
 
 <sup>2</sup> Der Betrag für persönliche Auslagen entspricht dem Ansatz gemäss § 6 Abs. 1 des Gesetzes.
 
@@ -73,9 +73,9 @@ Für die Berechnung der einzelnen Gemeindeanteile (§ 10 Abs. 2 des Gesetzes) is
 
 <sup>1</sup> Die anrechenbare Tagestaxe bei pflegebedürftigen Personen setzt sich aus der Pensionstaxe und der Kostenbeteiligung der versicherten Person an den Pflegekosten zusammen.
 
-<sup>2</sup> Die Pensionstaxe beträgt höchstens 300 Prozent des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende. Als Pensionstaxe werden Aufwendungen für Unterkunft (Logis), Verpflegung und Betreuung gemäss Taxordnung der Heiminstitution anerkannt. Zuschläge für Einzelzimmer oder für nicht Gemeinde- bzw. Kantonseinwohner werden berücksichtigt.
+<sup>2</sup> Die Pensionstaxe beträgt höchstens 345 Prozent des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende. Als Pensionstaxe werden Aufwendungen für Unterkunft (Logis), Verpflegung und Betreuung gemäss Taxordnung der Heiminstitution anerkannt. Zuschläge für Einzelzimmer oder für nicht Gemeinde- bzw. Kantonseinwohner werden berücksichtigt.[^7]
 
-<sup>3</sup> Bei der Kostenbeteiligung der versicherten Person an den Pflegekosten werden maximal 20 Prozent des höchsten, vom Bundesrat festgesetzten Pflegebeitrages anerkannt. Die Finanzierung der Pflegerestkosten richtet sich nach der Pflegefinanzierungsverordnung vom 3. November 2010[^7].
+<sup>3</sup> Bei der Kostenbeteiligung der versicherten Person an den Pflegekosten werden maximal 20 Prozent des höchsten, vom Bundesrat festgesetzten Pflegebeitrages anerkannt. Die Finanzierung der Pflegerestkosten richtet sich nach der Pflegefinanzierungsverordnung vom 3. November 2010[^8].
 
 # III. Krankheits- und Behinderungskosten
 
@@ -83,7 +83,7 @@ Für die Berechnung der einzelnen Gemeindeanteile (§ 10 Abs. 2 des Gesetzes) is
 
 ###### § 8 Zeitlich massgebende Kosten
 
-Ausgewiesene Krankheits- und Behinderungskosten werden vergütet, wenn die Vergütung innert 15 Monaten nach Rechnungsstellung geltend gemacht wird und die Kosten in einem Zeitabschnitt entstanden sind, während dem die Voraussetzungen nach den Artikeln 4 – 6 des Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^8] erfüllt sind.
+Ausgewiesene Krankheits- und Behinderungskosten werden vergütet, wenn die Vergütung innert 15 Monaten nach Rechnungsstellung geltend gemacht wird und die Kosten in einem Zeitabschnitt entstanden sind, während dem die Voraussetzungen nach den Artikeln 4 bis 6 des Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^9] erfüllt sind.
 
 ###### § 9 Verhältnis zu Leistungen anderer Versicherungen
 
@@ -93,9 +93,9 @@ Ausgewiesene Krankheits- und Behinderungskosten werden vergütet, wenn die Verg�
 
 <sup>3</sup> Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
 
-###### § 9a[^9] Koordination mit dem Assistenzbeitrag der IV
+###### § 9a[^10] Koordination mit dem Assistenzbeitrag der IV
 
-<sup>1</sup> Der Assistenzbeitrag gemäss Art. 42quater ff. des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^10] (IVG) ist bei der Vergütung von Kosten für Hilfe, Pflege und Betreuung zu Hause nach Art. 14 Abs. 1 Bst. b des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^11] (ELG) in Abzug zu bringen.
+<sup>1</sup> Der Assistenzbeitrag gemäss Art. 42<sup>quater</sup> ff. des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^11] (IVG) ist bei der Vergütung von Kosten für Hilfe, Pflege und Betreuung zu Hause nach Art. 14 Abs. 1 Bst. b des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^12] (ELG) in Abzug zu bringen.
 
 <sup>2</sup> Nicht in Abzug gebracht wird der Assistenzbeitrag, wenn die Hilfe, Pflege und Betreuung zu Hause durch Familienangehörige erbracht wird.
 
@@ -123,7 +123,7 @@ Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen 
 
 ## 3. Kosten für Hilfe, Pflege und Betreuung zu Hause sowie in Tagesstrukturen (Art. 14 Abs. 1 Bst. b ELG)
 
-###### § 13[^12] Haushalthilfe
+###### § 13[^13] Haushalthilfe
 
 <sup>1</sup> Die notwendige hauswirtschaftliche Hilfe im eigenen Haushalt wird vergütet, wenn die Hilfe durch eine anerkannte Spitexorganisation erbracht wird.
 
@@ -131,7 +131,7 @@ Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen 
 
 <sup>3</sup> Die Beiträge des Arbeitgebers an die obligatorischen Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
 
-###### § 14[^13] Kosten für Hilfe, Pflege und Betreuung zu Hause (Art. 14 Abs. 1 Bst. b ELG) – a) Öffentlicher oder gemeinnütziger Träger
+###### § 14[^14] Kosten für Hilfe, Pflege und Betreuung zu Hause (Art. 14 Abs. 1 Bst. b ELG) – a) Öffentlicher oder gemeinnütziger Träger
 
 <sup>1</sup> Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig und von öffentlichen oder gemeinnützigen Trägern erbracht wird, werden vergütet.
 
@@ -147,7 +147,7 @@ Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen 
 
 <sup>3</sup> Wird die von der Ausgleichskasse Schwyz bestimmte Fachperson nicht beigezogen oder werden deren Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet.
 
-###### § 16[^14] c) Kosten für Pflege und Betreuung durch Familienangehörige
+###### § 16[^15] c) Kosten für Pflege und Betreuung durch Familienangehörige
 
 <sup>1</sup> Die Kosten für die notwendige Pflege und Betreuung durch Familienangehörige, die nicht von einer bewilligten Spitexorganisation oder Pflegefachperson erbracht werden kann, werden nur vergütet, wenn die betreffenden Familienangehörigen:
 
@@ -188,7 +188,7 @@ Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen 
 
 ## 5. Diätkosten (Art. 14 Abs. 1 Bst. d ELG)
 
-###### § 20[^15] Diätkosten
+###### § 20[^16] Diätkosten
 
 <sup>1</sup> Ausgewiesene Mehrkosten für ärztlich verordnete, lebensnotwendige Diät von Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten.
 
@@ -208,7 +208,7 @@ Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen 
 
 ## 7. Hilfsmittel (Art. 14 Abs. 1 Bst. f ELG)
 
-###### § 22[^16] Anspruch
+###### § 22[^17] Anspruch
 
 <sup>1</sup> Bezüger von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 Bst. f ELG Anspruch auf die Vergütung der Anschaffungskosten oder auf die leihweise Abgabe der in § 25a aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte).
 
@@ -218,11 +218,11 @@ Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen 
 
 <sup>4</sup> Stehen Hilfsmittel leihweise zur Verfügung, besteht in der Regel kein Anspruch auf ein neues Gerät.
 
-###### § 23[^17] Besondere Bestimmungen
+###### § 23[^18] Besondere Bestimmungen
 
 <sup>1</sup> Bezüger von Ergänzungsleistungen haben Anspruch auf die Vergütung in der Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
 
-- a) die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung[^18] aufgeführt sind; und
+- a) die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung[^19] aufgeführt sind; und
 - b) an welche die AHV einen Kostenbeitrag geleistet hat.
 
 <sup>2</sup> Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
@@ -247,7 +247,7 @@ Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen 
 
 <sup>2</sup> Für die Rücknahme, Einlagerung und Weiterverwendung leihweise abgegebener Hilfsmittel oder Hilfsgeräte sind die Vorschriften der Invalidenversicherung massgebend.
 
-###### § 25a[^19] Liste der Hilfsmittel
+###### § 25a[^20] Liste der Hilfsmittel
 
 Im Sinne dieser Verordnung gelten als Hilfsmittel:
 
@@ -265,43 +265,44 @@ Im Sinne dieser Verordnung gelten als Hilfsmittel:
 
 ###### § 26 Franchise und Selbstbehalt
 
-Vergütet werden höchstens die minimalen Kostenbeteiligungen der Versicherten (Franchise und Selbstbehalt) nach Art. 64 des Bundesgesetzes über die Krankenversicherung.[^20]
+Vergütet werden höchstens die minimalen Kostenbeteiligungen der Versicherten (Franchise und Selbstbehalt) nach Art. 64 des Bundesgesetzes über die Krankenversicherung.[^21]
 
 # IV. Schlussbestimmungen
 
 ###### § 27 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 21. Dezember 1970[^21] wird aufgehoben.
+Die Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 21. Dezember 1970[^22] wird aufgehoben.
 
 ###### § 28 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^22] am 1. Januar 2008 in Kraft.[^23]
+<sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^23] am 1. Januar 2008 in Kraft.[^24]
 
-# Anhang[^24]
+# Anhang[^25]
 
-[^1]: GS 21-158 mit Änderung vom 3. November 2010 (PflegefinanzierungsV, GS 22-123a), vom 5. November 2013 (GS 23-92) und vom 15. September 2020 (PflegefinanzierungsV, GS 26-18a).
+[^1]: GS 21-158 mit Änderung vom 3. November 2010 (PflegefinanzierungsV, GS 22-123a), vom 5. November 2013 (GS 23-92), vom 15. September 2020 (PflegefinanzierungsV, GS 26-18a) und vom 22. August 2023 (GS 27-14).
 [^2]: GS 21-122.
 [^3]: SRSZ 362.100.
 [^4]: Abs. 1 in der Fassung vom und Abs. 1bis neu eingefügt am 5. November 2013.
 [^5]: Abs. 1 in der Fassung vom und Abs. 2 und 3 neu eingefügt am 5. November 2013; Abs. 2 in der Fassung vom 15. September 2020.
-[^6]: Überschrift und Abs. 2 in der Fassung vom 5. November 2013, Abs. 1 und 3 in der Fassung vom, Abs. 4 aufgehoben am 15. September 2020.
-[^7]: SRSZ 361.511.
-[^8]: BBl 2006, S. 8389 ff.
-[^9]: Neu eingefügt am 5. November 2013.
-[^10]: SR 831.20.
-[^11]: SR 831.30.
-[^12]: Abs. 3 neu eingefügt am 5. November 2013.
-[^13]: Abs. 1 und 3 neu eingefügt am 5. November 2013.
-[^14]: Abs. 1 und 2 in der Fassung vom 5. November 2013.
-[^15]: Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 5. November 2013.
-[^16]: Abs. 1 in der Fassung vom und Abs. 4 neu eingefügt am 3. November 2010.
-[^17]: Abs. 4 und 5 neu eingefügt am 3. November 2010.
-[^18]: Verordnung vom 28. August 1978, SR 831.135.1.
-[^19]: Neu eingefügt am 3. November 2010.
-[^20]: SR 832.10.
-[^21]: GS 15-827.
-[^22]: Vom Eidg. Departement des Innern genehmigt am 15. Januar 2008.
-[^23]: Abl 2008 26. Änderungen vom 3. November 2010 am 1. Januar 2011 (Abl 2010 2425), vom 5. November 2013 am 1. Januar 2014 (Abl 2013 2599) und vom 15. September 2020 am 1. Januar 2021 (Abl 2020 2372) in Kraft getreten.
-[^24]: Aufgehoben am 3. November 2010.
+[^6]: Überschrift in der Fassung vom 5. November 2013, Abs. 1 und 3 in der Fassung vom, Abs. 4 aufgehoben am 15. September 2020; Abs. 2 in der Fassung vom 22. August 2023.
+[^7]: Mit Verfügung vom 25. September 2023 durch das Eidgenössische Departement des Innern genehmigt.
+[^8]: SRSZ 361.511.
+[^9]: BBl 2006, S. 8389 ff.
+[^10]: Neu eingefügt am 5. November 2013.
+[^11]: SR 831.20.
+[^12]: SR 831.30.
+[^13]: Abs. 3 neu eingefügt am 5. November 2013.
+[^14]: Abs. 1 und 3 neu eingefügt am 5. November 2013.
+[^15]: Abs. 1 und 2 in der Fassung vom 5. November 2013.
+[^16]: Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 5. November 2013.
+[^17]: Abs. 1 in der Fassung vom und Abs. 4 neu eingefügt am 3. November 2010.
+[^18]: Abs. 4 und 5 neu eingefügt am 3. November 2010.
+[^19]: Verordnung vom 28. August 1978, SR 831.135.1.
+[^20]: Neu eingefügt am 3. November 2010.
+[^21]: SR 832.10.
+[^22]: GS 15-827.
+[^23]: Vom Eidg. Departement des Innern genehmigt am 15. Januar 2008.
+[^24]: Abl 2008 26. Änderungen vom 3. November 2010 am 1. Januar 2011 (Abl 2010 2425), vom 5. November 2013 am 1. Januar 2014 (Abl 2013 2599), vom 15. September 2020 am 1. Januar 2021 (Abl 2020 2372) und vom 22. August 2023 am 1. Januar 2024 (Abl 2023 1923) in Kraft getreten.
+[^25]: Aufgehoben am 3. November 2010.
