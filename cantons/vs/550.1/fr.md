@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/210074/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur la police cantonale
 (LPol)
-du 11.11.2016 (état 01.10.2021)
+du 11.11.2016 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 vu l'article 57 de la Constitution fédérale;
@@ -290,7 +290,7 @@ b)
 
 au ministère public ou au tribunal saisi de l'affaire en cas de poursuite
 dirigée contre une personne adulte;
-au tribunal des mineurs ou au tribunal saisi de l'affaire en cas de poursuite dirigée contre une personne mineure.
+au tribunal des mineurs ou au tribunal saisi de l'affaire en cas de pour suite dirigée contre une personne mineure.
 
 Si un membre de la police cantonale est impliqué dans une affaire pénale,
 le ministère public désigne les personnes chargées de l'enquête, en veillant
@@ -548,7 +548,7 @@ La décision du Département peut faire l’objet d’un recours auprès d’un 
 du Tribunal cantonal.
 2
 
-La procédure est régie par la loi sur la procédure et la juridiction administratives (LPJA).
+La procédure est régie par la loi sur la procédure et la juridiction adminis tratives (LPJA).
 3
 
 Demeure réservé le recours contre les décisions et les actes de procédure
@@ -748,7 +748,7 @@ détention doit mettre à disposition les locaux appropriés.
 
 La personne retenue est informée sans délai des motifs de sa privation de
 liberté. Elle doit pouvoir contacter au plus vite un proche ou une personne
-de confiance, à condition que le but de la mesure ne s’en trouve pas compromis.
+de confiance, à condition que le but de la mesure ne s’en trouve pas com promis.
 3
 
 Sauf en cas de soustraction à l’exécution d’une mesure privative de liberté
@@ -1160,6 +1160,15 @@ tâches de la police judiciaire est réglé dans le CPP, la loi d’application 
 CPP, le concordat réglant la coopération en matière de police en Suisse romande et dans la loi concernant les dossiers de police judiciaire.
 3
 
+Le traitement de données personnelles effectué par la police à des fins de
+prévention, d’élucidation et de poursuites d’infractions ou d’exécution de
+sanctions pénales, y compris à des fins de protection contre les menaces
+pour la sécurité publique et de prévention de telles menaces, dans le cadre
+de l’acquis de Schengen ou de l’application d’accords internationaux conclus
+avec l’Union européenne ou avec des Etats Schengen et qui renvoient à la
+directive (UE) 2016/680 pour ce qui est de la protection des données, est régi par la LIPDA.
+4
+
 Art. 51
 
 Données de police
@@ -1187,6 +1196,9 @@ La police cantonale exploite des systèmes d’information pour l’accomplissem
 Elle exploite en outre des systèmes d’information à des fins de gestion administrative.
 2
 
+19
+
+550.1
 Art. 54
 
 Obligation de renseigner
@@ -1199,9 +1211,6 @@ police municipale, tous les renseignements nécessaires à l’accomplissement
 de ses missions.
 2
 
-19
-
-550.1
 Art. 55
 
 Communication de données - Limites
@@ -1225,7 +1234,7 @@ Droit d’accès - Limites
 Le droit d’accès de la personne concernée à ses données de police, la procédure applicable et les voies de droit sont prévus par la LIPDA, sous réserve de l’alinéa 2.
 1
 
-Outre les motifs prévus par la LIPDA, l’accès aux données de police est refusé ou restreint à l’égard du particulier qui en fait la demande lorsque cela
+Outre les motifs prévus par la LIPDA, l’accès aux données de police est re fusé ou restreint à l’égard du particulier qui en fait la demande lorsque cela
 est nécessaire pour:
 2
 
@@ -1249,6 +1258,9 @@ Les données traitées dans les systèmes d’information de police sont
 conservées aussi longtemps que le but poursuivi l’exige.
 1
 
+20
+
+550.1
 Le Conseil d’Etat définit, dans une ordonnance, la durée de conservation
 des différentes données de police en tenant compte de leur nature et du but
 de la conservation. Cette durée ne peut toutefois excéder 50 ans.
@@ -1261,12 +1273,9 @@ A l’échéance du délai de conservation, les données de police sont:
 a)
 b)
 
-20
-
 versées aux archives de l’Etat selon les prescriptions de la LIPDA ou
 détruites.
 
-550.1
 Art. 58
 
 Vidéo et audio-surveillance
@@ -1316,6 +1325,9 @@ vidéo-surveillance des lieux et bâtiments publics.
 Les communes doivent mettre gratuitement à disposition de la police cantonale leurs enregistrements.
 5
 
+21
+
+550.1
 Art. 59
 
 Recherche automatisée de véhicules *
@@ -1333,9 +1345,6 @@ comparaison automatisée des données est admissible: *
 a)
 
 avec les systèmes de recherches informatisées de personnes et d’objets;
-21
-
-550.1
 b) * avec les avis de recherche de la police cantonale;
 c) * avec des informations sur les plaques d’immatriculation de véhicules
 dont le détenteur s'est vu retirer ou refuser son permis de conduire.
@@ -1365,6 +1374,9 @@ la sécurité des frontières (OFDF) et traiter les données ainsi collectées
 conformément à l'article 59 alinéa 3.
 1
 
+22
+
+550.1
 Aux fins prévues à l'article 59 alinéa 1, la police cantonale peut, par le biais
 d’une procédure d’appel en ligne, communiquer les données issues de la recherche automatisée de véhicules à d'autres autorités de police fédérales,
 cantonales et communales, à la police nationale du Liechtenstein et à
@@ -1376,9 +1388,6 @@ systèmes respectifs de ces autorités en matière de détection automatisée de
 véhicules.
 3
 
-22
-
-550.1
 6 Statut des membres de la police cantonale
 Art. 60
 
@@ -1409,7 +1418,7 @@ Les auxiliaires de police sont soumis à la législation sur le personnel de
 l’Etat.
 1
 
-Les policiers sont soumis à la législation sur le personnel de l’Etat, sous réserve des dispositions du présent chapitre (art. 62 à 71).
+Les policiers sont soumis à la législation sur le personnel de l’Etat, sous ré serve des dispositions du présent chapitre (art. 62 à 71).
 2
 
 Art. 62
@@ -1421,11 +1430,15 @@ Pour être admis en qualité de policier, il faut:
 
 a)
 b)
-c)
-d)
 
 être citoyen suisse;
 jouir d’une excellente réputation;
+23
+
+550.1
+c)
+d)
+
 avoir une bonne condition physique, et
 être au bénéfice d’une formation académique, professionnelle ou militaire reconnue.
 
@@ -1433,9 +1446,6 @@ Les autres conditions d’admission sont définies dans une ordonnance du
 Conseil d’Etat.
 2
 
-23
-
-550.1
 Art. 63
 
 Recrutement
@@ -1481,6 +1491,10 @@ par les lois et règlements relatifs à mon service, de garder les secrets qui
 me sont confiés, de faire preuve d’une intégrité absolue dans l’exercice de
 mes fonctions et de ne faire usage de la force qui m’est confiée que pour le
 maintien de l’ordre et l’exécution des lois."
+
+24
+
+550.1
 Les auxiliaires de police peuvent, selon leurs missions, être appelés à prêter serment.
 2
 
@@ -1493,9 +1507,6 @@ accompli cinq années de service est redevable à l’Etat d’une indemnité fi
 dans l’ordonnance à raison de la formation reçue.
 1
 
-24
-
-550.1
 Art. 67
 
 Secret de fonction
@@ -1545,6 +1556,9 @@ cantonal ou fédéral; si ses fonctions le permettent, il peut exercer une
 charge publique au niveau communal.
 1
 
+25
+
+550.1
 Les membres de la police cantonale ne peuvent exercer aucune activité
 accessoire incompatible avec leur fonction.
 2
@@ -1558,9 +1572,6 @@ temps pour la gestion d’événements graves mettant en cause la sécurité pub
 activités accessoires.
 4
 
-25
-
-550.1
 Art. 71
 1
 
@@ -1606,6 +1617,13 @@ Relèvent, notamment, de la police locale ou police de proximité:
 a)
 b)
 c)
+26
+
+les tâches de compétence communale se rapportant à l’ordre, la sécurité, la tranquillité, la moralité, la santé et la salubrité publics;
+la police des habitants;
+la police des animaux;
+
+550.1
 d)
 e)
 f)
@@ -1613,11 +1631,6 @@ g)
 h)
 i)
 
-26
-
-les tâches de compétence communale se rapportant à l’ordre, la sécurité, la tranquillité, la moralité, la santé et la salubrité publics;
-la police des habitants;
-la police des animaux;
 la police du commerce;
 la police du feu;
 la police rurale;
@@ -1625,7 +1638,6 @@ la police du domaine public;
 la police des cimetières;
 la police des spectacles et des manifestations.
 
-550.1
 Art. 74
 1
 
@@ -1674,6 +1686,9 @@ Pour le surplus, la collaboration fait l’objet d’une convention qui arrête,
 le financement.
 4
 
+27
+
+550.1
 Art. 76
 
 Prestations de la police cantonale pour les communes
@@ -1685,17 +1700,13 @@ communales, les prestations sécuritaires suivantes:
 
 a)
 b)
-
-veiller au respect des dispositions du règlement de police visant à garantir l’ordre et la sécurité publique;
-assurer un service d’ordre lors d’une manifestation autorisée par la
-commune, après préavis positif de la police cantonale;
-27
-
-550.1
 c)
 d)
 2
 
+veiller au respect des dispositions du règlement de police visant à garantir l’ordre et la sécurité publique;
+assurer un service d’ordre lors d’une manifestation autorisée par la
+commune, après préavis positif de la police cantonale;
 assurer un service d’intervention lors d’événements imprévisibles;
 assurer un service de prévention dans les zones à risque, ainsi qu’un
 service de prévention routière.
@@ -1733,6 +1744,9 @@ dans son rapport d’activité annuel.
 Demeurent réservées les dispositions constitutionnelles et législatives traitant des compétences pour l’adoption de concordats ou conventions renfermant des règles de droit.
 2
 
+28
+
+550.1
 Art. 79
 
 Entraide
@@ -1748,9 +1762,6 @@ En cas d’urgence, le commandant est compétent; il informe le Conseil
 d’Etat des décisions prises.
 3
 
-28
-
-550.1
 Le Conseil d’Etat informe le Grand Conseil des activités déployées par la
 police cantonale aux niveaux fédéral et intercantonal dans son rapport d’activité annuel.
 4
@@ -1793,9 +1804,13 @@ forfaitaire dû:
 1
 
 a)
-b)
 
 par l’organisateur de la manifestation non autorisée;
+29
+
+550.1
+b)
+
 par l’organisateur de la manifestation qui a contrevenu à ses obligations dans le domaine de la sécurité.
 
 Le service d’ordre de la police cantonale pour rétablir la sécurité publique
@@ -1804,9 +1819,6 @@ de la police cantonale donne lieu au paiement d’un émolument forfaitaire dû
 par la commune.
 2
 
-29
-
-550.1
 Le Conseil d’Etat arrête dans une ordonnance le montant de l’émolument
 forfaitaire conformément au principe de la couverture des frais et de l’équivalence des prestations.
 3
@@ -1840,9 +1852,12 @@ prestations, est arrêté dans une ordonnance du Conseil d’Etat:
 a)
 b)
 
+30
+
 le particulier qui, principalement en raison de son comportement, provoque une intervention de la police cantonale;
 les participants à une manifestation qui, en raison des actes de violence commis, provoquent une intervention de la police cantonale.
 
+550.1
 10 Dispositions diverses
 Art. 86
 
@@ -1857,9 +1872,6 @@ cantonale dans l’accomplissement de ses tâches a droit à la réparation du
 préjudice qu’il a subi de ce fait.
 2
 
-30
-
-550.1
 Le tiers qui a prêté assistance à la police cantonale est assuré en responsabilité civile par l’Etat.
 3
 
@@ -1875,7 +1887,7 @@ Le membre de la police cantonale qui a subi un dommage à du matériel
 privé dans l’accomplissement de sa mission a droit à la réparation du préjudice qu’il a subi.
 1
 
-Il en va de même pour un membre de la police municipale en cas de collaboration avec la police cantonale (art. 75).
+Il en va de même pour un membre de la police municipale en cas de colla boration avec la police cantonale (art. 75).
 2
 
 Art. 88
@@ -1901,6 +1913,9 @@ les entreprises de sécurité, il peut être fait appel à des entreprises de s�
 Toute délégation de tâches de droit public, notamment celles qui impliquent le pouvoir de sanctionner, est exclue.
 2
 
+31
+
+550.1
 Art. 90
 1
 
@@ -1913,20 +1928,17 @@ b)
 
 c)
 
+d)
+e)
+
+f)
+
 n’aura pas obtempéré à l’ordre ou à la sommation d’un agent de la police cantonale agissant dans les limites de ses compétences;
 requis par un agent de la police cantonale dans l’exercice de ses fonctions et agissant dans les limites de ses compétences, aura refusé de
 donner des indications sur son identité, son état civil ou d’autres qualités personnelles, ou aura donné des indications fausses;
 requis par un agent de la police cantonale de lui prêter assistance en
 cas d’urgence, aura refusé, sans motif valable, d’obtempérer à cette
 réquisition;
-31
-
-550.1
-d)
-e)
-
-f)
-
 aura empêché un tiers requis de prêter assistance, ou l’aura entravé
 dans l’accomplissement de ce devoir;
 aura contrevenu aux prescriptions et mesures prises par un agent de
@@ -1955,406 +1967,212 @@ Demeure réservé le concours avec des crimes ou délits.
 Art. 91
 1
 
+32
+
 Dispositions d'exécution
 
 Le Conseil d'Etat édicte les dispositions d'exécution de la présente loi.
 
+550.1
 T1 Disposition transitoire de la modification du 09.05.2019 *
 Art. T1-1 * Procédures pendantes
 Les procédures pendantes lors de l’entrée en vigueur de la modification de
 la présente loi sont poursuivies conformément à l’ancien droit.
 1
 
-32
+33
 
 550.1
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-11.11.2016
-
-Entrée en
-vigueur
-01.01.2018
-
+Adoption
+Entrée en vigueur Elément
+11.11.2016 01.01.2018
 Acte législatif
-
-09.05.2019
-
-01.01.2020
-
+09.05.2019 01.01.2020
 Art. 71 al. 1, f)
-
-première
-version
-modifié
-
-09.05.2019
-
-01.01.2020
+09.05.2019 01.01.2020
 
 Titre T1
 
-introduit
-
-09.05.2019
-
-01.01.2020
+09.05.2019 01.01.2020
 
 Art. T1-1
 
-introduit
-
-08.06.2021
-
-01.09.2021
+08.06.2021 01.09.2021
 
 Art. 31 al. 1
 
-modifié
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59
 
-titre modifié
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 1
 
-modifié
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 2
 
-modifié
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 2, b)
 
-modifié
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 2, c)
 
-introduit
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 3
 
-modifié
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 3, a)
 
-modifié
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 3, b)
 
-modifié
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 4
 
-modifié
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 4, a)
 
-introduit
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 4, b)
 
-introduit
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59 al. 5
 
-introduit
-
-10.06.2021
-
-01.10.2021
+10.06.2021 01.10.2021
 
 Art. 59a
 
+34
+
+Modification
+Source publication
+première version BO/Abl. 49/2016, 49/2017
+modifié
+RO/AGS 2020-007, 2020008
 introduit
-
-BO/Abl. 49/2016,
-49/2017
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-
-33
+RO/AGS 2020-007, 2020008
+introduit
+RO/AGS 2020-007, 2020008
+modifié
+RO/AGS 2021-101, 2021102
+titre modifié
+RO/AGS 2021-141, 2021142
+modifié
+RO/AGS 2021-141, 2021142
+modifié
+RO/AGS 2021-141, 2021142
+modifié
+RO/AGS 2021-141, 2021142
+introduit
+RO/AGS 2021-141, 2021142
+modifié
+RO/AGS 2021-141, 2021142
+modifié
+RO/AGS 2021-141, 2021142
+modifié
+RO/AGS 2021-141, 2021142
+modifié
+RO/AGS 2021-141, 2021142
+introduit
+RO/AGS 2021-141, 2021142
+introduit
+RO/AGS 2021-141, 2021142
+introduit
+RO/AGS 2021-141, 2021142
+introduit
+RO/AGS 2021-141, 2021142
 
 550.1
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-11.11.2016
-
-Entrée en
-vigueur
-01.01.2018
-
-Modification
-
-Source publication
-
-01.09.2021
-
-première
-version
-modifié
-
-10.06.2021
-
-01.10.2021
-
-titre modifié
-
+Art. 31 al. 1
+Art. 59
 Art. 59 al. 1
-
-10.06.2021
-
-01.10.2021
-
-modifié
-
 Art. 59 al. 2
-
-10.06.2021
-
-01.10.2021
-
-modifié
-
 Art. 59 al. 2, b)
-
-10.06.2021
-
-01.10.2021
-
-modifié
-
 Art. 59 al. 2, c)
-
-10.06.2021
-
-01.10.2021
-
-introduit
-
 Art. 59 al. 3
-
-10.06.2021
-
-01.10.2021
-
-modifié
-
 Art. 59 al. 3, a)
-
-10.06.2021
-
-01.10.2021
-
-modifié
-
 Art. 59 al. 3, b)
-
-10.06.2021
-
-01.10.2021
-
-modifié
-
 Art. 59 al. 4
-
-10.06.2021
-
-01.10.2021
-
-modifié
-
 Art. 59 al. 4, a)
-
-10.06.2021
-
-01.10.2021
-
-introduit
-
 Art. 59 al. 4, b)
-
-10.06.2021
-
-01.10.2021
-
-introduit
-
 Art. 59 al. 5
-
-10.06.2021
-
-01.10.2021
-
-introduit
-
 Art. 59a
-
-10.06.2021
-
-01.10.2021
-
-introduit
-
 Art. 71 al. 1, f)
-
-09.05.2019
-
-01.01.2020
-
-modifié
-
 Titre T1
-
-09.05.2019
-
-01.01.2020
-
-introduit
-
 Art. T1-1
 
-09.05.2019
-
-01.01.2020
-
+Adoption
+Entrée en vigueur Modification
+Source publication
+11.11.2016 01.01.2018
+première version BO/Abl. 49/2016, 49/2017
+08.06.2021 01.09.2021
+modifié
+RO/AGS 2021-101, 2021102
+10.06.2021 01.10.2021
+titre modifié
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+modifié
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+modifié
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+modifié
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
 introduit
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+modifié
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+modifié
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+modifié
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+modifié
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+introduit
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+introduit
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+introduit
+RO/AGS 2021-141, 2021142
+10.06.2021 01.10.2021
+introduit
+RO/AGS 2021-141, 2021142
+09.05.2019 01.01.2020
+modifié
+RO/AGS 2020-007, 2020008
+09.05.2019 01.01.2020
+introduit
+RO/AGS 2020-007, 2020008
+09.05.2019 01.01.2020
+introduit
+RO/AGS 2020-007, 2020008
 
-BO/Abl. 49/2016,
-49/2017
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-
-Art. 31 al. 1
-
-08.06.2021
-
-Art. 59
-
-34
+35

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/210074/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Kantonspolizei
 (PolG)
-vom 11.11.2016 (Stand 01.10.2021)
+vom 11.11.2016 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 57 der Bundesverfassung;
@@ -876,7 +876,7 @@ auf Wunsch eine Kopie.
 
 Entfallen die Voraussetzungen der vorläufigen Sicherstellung, werden die
 Gegenstände oder Tiere der Person zurückgegeben, der sie weggenommen
-wurden, es sei denn es bestehe ein Zweifel in Bezug auf den Anspruch dieser Person auf die besagten Gegenstände oder der Gegenstand oder das
+wurden, es sei denn es bestehe ein Zweifel in Bezug auf den Anspruch die ser Person auf die besagten Gegenstände oder der Gegenstand oder das
 Tier stelle eine Bedrohung für die Sicherheit der Personen dar (Abs. 7 und
 8).
 3
@@ -1153,6 +1153,14 @@ die polizeiliche Zusammenarbeit in der Westschweiz und im Gesetz über die
 Akten der gerichtlichen Polizei geregelt.
 3
 
+Die Bearbeitung von Personendaten durch die Polizei zum Zweck der Verhütung, Aufklärung et Verfolgung von Straftaten oder der Strafvollstreckung,
+einschliesslich des Schutzes vor und der Abwehr von Gefahren für die öffentliche Sicherheit und die Verhütung solcher Bedrohungen im Rahmen des
+Schengen-Besitzstands oder in Anwendung von mit der Europäischen Union
+oder den Schengen-Staaten abgeschlossenen Abkommen, die sich bezüglich Datenschutz auf die Richtlinie (EU) 2016/680 beziehen, richtet sich nach
+dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und die
+Archivierung (GIDA).
+4
+
 Art. 51
 
 Polizeidaten
@@ -1180,8 +1188,11 @@ der öffentlichen Sicherheit und der Verwaltungspolizei.
 
 2
 
+20
+
 Sie betreibt ebenfalls Datenbearbeitungssysteme zur Verwaltungsführung.
 
+550.1
 Art. 54
 
 Auskunftspflicht
@@ -1194,9 +1205,6 @@ Die Dienststellen der Kantonsverwaltung erteilen der Gemeindepolizei
 kostenlos sämtliche für die Erfüllung derer Aufgaben erforderlichen Auskünfte.
 2
 
-20
-
-550.1
 Art. 55
 
 Mitteilung von Daten - Einschränkungen
@@ -1248,6 +1256,9 @@ Aufbewahrung, Archivierung und Vernichtung
 Die im Informationssystem der Polizei bearbeiteten Daten werden nur solange gespeichert, als das verfolgte Ziel dies verlangt.
 1
 
+21
+
+550.1
 Der Staatsrat legt in einer Verordnung die Dauer der Aufbewahrung der
 verschiedenen Polizeidaten fest. Dazu trägt er deren Inhalt und dem Aufbewahrungszweck Rechnung. Die Dauer darf 50 Jahre nicht übersteigen.
 2
@@ -1262,9 +1273,7 @@ b)
 gemäss den Vorschriften des GIDA dem Staatsarchiv zu überlassen,
 oder
 zu vernichten.
-21
 
-550.1
 Art. 58
 
 Bild- und Tonüberwachung
@@ -1314,6 +1323,9 @@ Die Gemeinden stellen ihre Aufnahmen der Kantonspolizei kostenlos zur
 Verfügung.
 5
 
+22
+
+550.1
 Art. 59
 
 Automatisierte Fahrzeugfahndung *
@@ -1321,9 +1333,6 @@ Automatisierte Fahrzeugfahndung *
 Die Polizei kann zur Fahndung nach Personen oder Sachen sowie zur Verhinderung, Entdeckung und Verfolgung von Verbrechen und Vergehen Fahrzeuge sowie Kontrollschilder von Fahrzeugen automatisiert (optisch) erfassen. *
 1
 
-22
-
-550.1
 Sie kann die Daten mit Datenbanken automatisiert abgleichen, analysieren
 und zur Erstellung von Bewegungsprofilen nutzen. Der automatisierte Abgleich ist zulässig: *
 2
@@ -1363,12 +1372,12 @@ Landespolizei Liechtenstein sowie dem BAZG zu den in Artikel 59 Absatz 1
 genannten Zwecken im Abrufverfahren bekanntgeben.
 2
 
-Dazu kann sie Schnittstellen mit den Systemen zur automatisierten Fahrzeugerfassung dieser Behörden einrichten.
-3
-
 23
 
 550.1
+Dazu kann sie Schnittstellen mit den Systemen zur automatisierten Fahrzeugerfassung dieser Behörden einrichten.
+3
+
 6 Status der Mitglieder der Kantonspolizei
 Art. 60
 
@@ -1462,7 +1471,7 @@ Eid:
 1
 
 "Ich schwöre beim Namen Gottes, oder ich verspreche feierlich, der Verfassung treu zu bleiben, meinen Vorgesetzten in dienstlichen Belangen zu gehorchen, alle Aufgaben, die mir die Gesetze und Vorschriften in Bezug auf
-meinen Dienst auferlegen, getreu zu erbringen, die mir anvertrauten Geheimnisse zu wahren, beim Ausüben meines Amtes eine bedingungslose Integrität an den Tag zu legen und die mir übertragene Gewalt einzig zur Aufrechterhaltung der Ordnung und zum Vollzug der Gesetze einzusetzen."
+meinen Dienst auferlegen, getreu zu erbringen, die mir anvertrauten Geheimnisse zu wahren, beim Ausüben meines Amtes eine bedingungslose Integrität an den Tag zu legen und die mir übertragene Gewalt einzig zur Auf rechterhaltung der Ordnung und zum Vollzug der Gesetze einzusetzen."
 Die Polizeihilfskräfte können je nach ihrem Auftrag zur Vereidigung aufgerufen werden.
 2
 
@@ -1947,189 +1956,103 @@ zu Ende geführt.
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.11.2016
+09.05.2019
+09.05.2019
+09.05.2019
+08.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
 
 Inkrafttreten
 01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.09.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 
 Element
 Erlass
+Art. 71 Abs. 1, f)
+Titel T1
+Art. T1-1
+Art. 31 Abs. 1
+Art. 59
+Art. 59 Abs. 1
+Art. 59 Abs. 2
+Art. 59 Abs. 2, b)
+Art. 59 Abs. 2, c)
+Art. 59 Abs. 3
+Art. 59 Abs. 3, a)
+Art. 59 Abs. 3, b)
+Art. 59 Abs. 4
+Art. 59 Abs. 4, a)
+Art. 59 Abs. 4, b)
+Art. 59 Abs. 5
+Art. 59a
 
 Änderung
 Erstfassung
-
-09.05.2019
-
-01.01.2020
-
-Art. 71 Abs. 1, f)
-
 geändert
-
-09.05.2019
-
-01.01.2020
-
-Titel T1
-
 eingefügt
-
-09.05.2019
-
-01.01.2020
-
-Art. T1-1
-
 eingefügt
-
-08.06.2021
-
-01.09.2021
-
-Art. 31 Abs. 1
-
 geändert
-
-10.06.2021
-
-01.10.2021
-
-Art. 59
-
 Titel geändert
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 1
-
 geändert
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 2
-
 geändert
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 2, b)
-
 geändert
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 2, c)
-
 eingefügt
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 3
-
 geändert
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 3, a)
-
 geändert
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 3, b)
-
 geändert
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 4
-
 geändert
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 4, a)
-
 eingefügt
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 4, b)
-
 eingefügt
-
-10.06.2021
-
-01.10.2021
-
-Art. 59 Abs. 5
-
 eingefügt
-
-10.06.2021
-
-01.10.2021
-
-Art. 59a
-
 eingefügt
 
 Quelle Publikation
-BO/Abl. 49/2016,
-49/2017
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
+BO/Abl. 49/2016, 49/2017
+RO/AGS 2020-007, 2020-008
+RO/AGS 2020-007, 2020-008
+RO/AGS 2020-007, 2020-008
+RO/AGS 2021-101, 2021-102
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
 
 35
 
@@ -2138,188 +2061,102 @@ RO/AGS 2021-141,
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-Beschluss
-11.11.2016
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-Erstfassung
-
 Art. 31 Abs. 1
-
-08.06.2021
-
-01.09.2021
-
-geändert
-
 Art. 59
-
-10.06.2021
-
-01.10.2021
-
-Titel geändert
-
 Art. 59 Abs. 1
-
-10.06.2021
-
-01.10.2021
-
-geändert
-
 Art. 59 Abs. 2
-
-10.06.2021
-
-01.10.2021
-
-geändert
-
 Art. 59 Abs. 2, b)
-
-10.06.2021
-
-01.10.2021
-
-geändert
-
 Art. 59 Abs. 2, c)
-
-10.06.2021
-
-01.10.2021
-
-eingefügt
-
 Art. 59 Abs. 3
-
-10.06.2021
-
-01.10.2021
-
-geändert
-
 Art. 59 Abs. 3, a)
-
-10.06.2021
-
-01.10.2021
-
-geändert
-
 Art. 59 Abs. 3, b)
-
-10.06.2021
-
-01.10.2021
-
-geändert
-
 Art. 59 Abs. 4
-
-10.06.2021
-
-01.10.2021
-
-geändert
-
 Art. 59 Abs. 4, a)
-
-10.06.2021
-
-01.10.2021
-
-eingefügt
-
 Art. 59 Abs. 4, b)
-
-10.06.2021
-
-01.10.2021
-
-eingefügt
-
 Art. 59 Abs. 5
-
-10.06.2021
-
-01.10.2021
-
-eingefügt
-
 Art. 59a
-
-10.06.2021
-
-01.10.2021
-
-eingefügt
-
 Art. 71 Abs. 1, f)
-
-09.05.2019
-
-01.01.2020
-
-geändert
-
 Titel T1
-
-09.05.2019
-
-01.01.2020
-
-eingefügt
-
 Art. T1-1
-
-09.05.2019
-
-01.01.2020
-
-eingefügt
 
 36
 
+Beschluss
+11.11.2016
+08.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+09.05.2019
+09.05.2019
+09.05.2019
+
+Inkrafttreten
+01.01.2018
+01.09.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.01.2020
+01.01.2020
+01.01.2020
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
 Quelle Publikation
-BO/Abl. 49/2016,
-49/2017
-RO/AGS 2021-101,
-2021-102
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2021-141,
-2021-142
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
+BO/Abl. 49/2016, 49/2017
+RO/AGS 2021-101, 2021-102
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2021-141, 2021-142
+RO/AGS 2020-007, 2020-008
+RO/AGS 2020-007, 2020-008
+RO/AGS 2020-007, 2020-008
