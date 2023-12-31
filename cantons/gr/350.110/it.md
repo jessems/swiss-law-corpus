@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192724/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245137/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione del Codice di diritto
 processuale penale svizzero (OLACPP)
-del 21 dicembre 2010 (stato 1 gennaio 2021)
+del 21 dicembre 2010 (stato 1 gennaio 2024)
 
 emanata dal Governo il 21 dicembre 2010
-visti l'art. 45 cpv. 1 della Costituzione cantonale 1), nonché l'art. 7 cpv. 4,
+visti l'art. 45 cpv. 1 della Costituzione cantonale1), nonché l'art. 7 cpv. 4,
 l'art. 11 cpv. 2, l'art. 29 cpv. 2, l'art. 34 cpv. 1 lett. c e d, l'art. 34 cpv. 2,
 l'art. 37 cpv. 4 lett. a e l'art. 41 cpv. 2 della legge d'applicazione del Codice di diritto
 processuale penale svizzero2)
@@ -71,8 +71,7 @@ La direzione del personale, d'esercizio e specialistica della Procura pubblica i
 a)
 l'organizzazione efficiente della successione degli affari;
 b)
-la regolamentazione dell'organizzazione del picchetto e delle supplenze in
-seno alla procura pubblica;
+la regolamentazione dell'organizzazione del picchetto e delle supplenze in seno alla procura pubblica;
 c)
 la supervisione del lavoro e delle pendenze;
 d)
@@ -115,20 +114,29 @@ A norma del diritto federale, il servizio di coordinamento cantonale per il case
 giudiziale è gestito dalla Procura pubblica.
 2
 Le competono anche gli altri compiti secondo l'ordinanza del Consiglio federale sul
-casellario giudiziale1).
+casellario giudiziale3).
 
-1)
+3)
 
 2
 
 RS 331
 
 350.110
+Art. 5a *
+Sistema automatico d'identificazione delle impronte digitali
+1
+La Polizia cantonale (Polizia scientifica) in qualità di servizio centrale (servizio
+centrale di comunicazione) ai sensi dell'articolo 22 capoverso 3 dell'ordinanza sul
+trattamento dei dati segnaletici di natura biometrica 4) è competente per la comunicazione della cancellazione.
+2
+Le autorità soggette all'obbligo di comunicazione comunicano al servizio competente la cancellazione, al più tardi entro 20 giorni dal verificarsi della circostanza determinante per la cancellazione.
+
 2. Disposizioni complementari
 Art. 6
 Comunicazione di decisioni penali
 1
-Alla Procura pubblica vanno comunicate tutte le decisioni in cui hanno trovato applicazione le disposizioni del Codice di procedura penale 1).
+Alla Procura pubblica vanno comunicate tutte le decisioni in cui hanno trovato applicazione le disposizioni del Codice di procedura penale5).
 2
 All'Ufficio per l'esecuzione giudiziaria vanno comunicate le decisioni in cause penali di cui è competente per l'esecuzione.
 3
@@ -146,7 +154,7 @@ Art. 7
 Notifica di procedimento penale e di sentenze alle autorità
 1. In generale
 1
-Sono considerate misure estranee al diritto penale ai sensi della legge d'applicazione2) in particolare:
+Sono considerate misure estranee al diritto penale ai sensi della legge d'applicazione6) in particolare:
 a)
 la revoca o il rifiuto di un'autorizzazione all'esercizio della professione;
 b)
@@ -158,26 +166,28 @@ la conclusione di un rapporto di lavoro o di un'attività a titolo onorifico a c
 titolo onorifico;
 e)
 altre misure disciplinari o di vigilanza;
-f)
-la revoca di un'autorizzazione di diritto in materia di stranieri o altre misure di
-diritto in materia di stranieri.
-2
-L'obbligo di notifica presuppone una relazione oggettiva tra il comportamento punibile e la misura estranea al diritto penale. La Procura pubblica e l'autorità di vigi lanza interessata si informano reciprocamente sulle relative fattispecie, nonché sulla
-forma e l'entità della notifica.
-3
-La notifica avviene di regola a destinazione della corrispondente autorità di vigilanza.
-4
-Sono fatti salvi obblighi di notifica di leggi speciali.
+4)
+5)
+6)
 
-1)
-2)
-
+RS 361.3
 RS 312.0
 Art. 29 LACPP, CSC 350.100
 
 3
 
 350.110
+f)
+
+la revoca di un'autorizzazione di diritto in materia di stranieri o altre misure di
+diritto in materia di stranieri.
+2
+L'obbligo di notifica presuppone una relazione oggettiva tra il comportamento punibile e la misura estranea al diritto penale. La Procura pubblica e l'autorità di vigilanza interessata si informano reciprocamente sulle relative fattispecie, nonché sulla
+forma e l'entità della notifica.
+3
+La notifica avviene di regola a destinazione della corrispondente autorità di vigilanza.
+4
+Sono fatti salvi obblighi di notifica di leggi speciali.
 Art. 8
 2. Campi d'applicazione
 1
@@ -220,17 +230,12 @@ Periti ufficiali
 1. Istituzioni
 1
 Sono considerati periti ufficiali o incaricati permanentemente ai sensi del Codice di
-procedura penale1) e della legislazione d'applicazione cantonale 2):
+procedura penale7) e della legislazione d'applicazione cantonale8):
 a)
 quale istituto di medicina legale: la sezione di medicina legale dell'Ospedale
 cantonale dei Grigioni;
-b) * quale istituzione di psichiatria dei bambini e degli adolescenti: i Servizi psi chiatrici dei Grigioni, psichiatria dei bambini e degli adolescenti;
-c)
-quale istituzione per la protezione dell'infanzia: il Kindesschutzgruppe
-dell'Ospedale cantonale dei Grigioni.
-
-1)
-2)
+7)
+8)
 
 4
 
@@ -238,10 +243,14 @@ RS 312.0
 Art. 34 LACPP, CSC 350.100
 
 350.110
+b) * quale istituzione di psichiatria dei bambini e degli adolescenti: i Servizi psichiatrici dei Grigioni, psichiatria dei bambini e degli adolescenti;
+c)
+quale istituzione per la protezione dell'infanzia: il Kindesschutzgruppe
+dell'Ospedale cantonale dei Grigioni.
 Art. 10
 2. Settori specifici
 1
-Il riconoscimento quali periti ufficiali o incaricati permanentemente vale per i set tori seguenti:
+Il riconoscimento quali periti ufficiali o incaricati permanentemente vale per i settori seguenti:
 a) * medici delegati:
 1.
 semplice accertamento di decessi dovuti a cause sospette o ignote (ispezione del cadavere).
@@ -279,10 +288,13 @@ assistenza in caso di sospetto relativo a qualsiasi genere di maltrattamento su 
 Art. 10a *
 Programmi di apprendimento contro la violenza
 1
-L'Ufficio di consulenza per le persone che esercitano violenza organizza i program mi di apprendimento contro la violenza ordinati dalla Procura pubblica e dai tribunali.
+L'Ufficio di consulenza per le persone che esercitano violenza organizza i programmi di apprendimento contro la violenza ordinati dalla Procura pubblica e dai tribunali.
 2
 Per questa prestazione richiede una tassa da 50 a 500 franchi.
 
+5
+
+350.110
 3. Tariffe per procedure dinanzi ad autorità amministrative e
 alla Procura pubblica
 Art. 11
@@ -297,12 +309,7 @@ da fr. 50.– a fr. 500.–
 b)
 istruttoria e decisione nella procedura del decreto d'accusa in caso di contravvenzioni
 da fr. 100.– a fr. 1000.–
-
-5
-
-350.110
 c)
-
 istruttoria e decisione in altre procedure del decreto d'accusada fr. 100.– a
 fr. 2000.–
 d)
@@ -312,21 +319,20 @@ e)
 emanazione di decisioni successive e indipendenti
 da fr. 50.– a fr. 2000.–
 2
-In procedimenti penali secondo il diritto processuale penale minorile 1) la tariffa
-deve essere dimezzata.
+In procedimenti penali secondo il diritto processuale penale minorile 9) la tariffa deve essere dimezzata.
 3
 In caso di procedimenti penali straordinariamente estesi, di particolare difficoltà o
 con più imputati, le tariffe massime possono essere aumentate di conseguenza.
 4
 Al di fuori del procedimento penale le tariffe della Procura pubblica si conformano
-alle disposizioni vigenti per la procedura amministrativa 2).
+alle disposizioni vigenti per la procedura amministrativa10).
 Art. 12
 2. Autorità amministrative
 1
 La tariffa per la copertura delle spese di procedimenti penali dinanzi ad autorità
 amministrative è composta da una tassa di Stato e da tasse per compilazioni e comunicazioni.
 2
-Le tariffe si conformano alle disposizioni vigenti per la procedura amministrativa 3).
+Le tariffe si conformano alle disposizioni vigenti per la procedura amministrativa11).
 Art. 13
 Indennità per i testimoni
 1
@@ -336,8 +342,22 @@ compresa la trasferta.
 Se viene fatta valere una perdita di guadagno superiore, questa va dimostrata dal
 testimone. L'indennità ammonta ad al massimo 500 franchi al giorno.
 3
-Le spese secondo il diritto cantonale del personale 4) vengono rimborsate su richiesta.
+Le spese secondo il diritto cantonale del personale12) vengono rimborsate su richiesta.
+9)
 
+RS 312.1
+Art. 72 LGA. CSC 370.100 e ordinanza sulle spese nelle procedure amministrative (OSPA)
+CSC 370.120
+11)
+Ordinanza sulle spese nelle procedure amministrative (OSPA) 370.120 oppure norma di una
+legge speciale
+12)
+Art. 26 segg. OCPers, CSC 170.410
+10)
+
+6
+
+350.110
 4. Contabilità
 Art. 14
 Procura pubblica
@@ -345,28 +365,10 @@ Procura pubblica
 Le spese dell'istruttoria vengono anticipate dalla Procura pubblica.
 2
 Le prestazioni di garanzia e i sequestri a copertura delle spese vanno versati immediatamente all'Amministrazione delle finanze. Conclusa l'istruttoria, la Procura pubblica le comunica l'ulteriore utilizzazione.
-
-1)
-2)
-
-3)
-
-4)
-
-6
-
-RS 312.1
-Art. 72 LGA. CSC 370.100 e ordinanza sulle spese nelle procedure amministrative (OSPA)
-CSC 370.120
-Ordinanza sulle spese nelle procedure amministrative (OSPA) 370.120 oppure norma di una
-legge speciale
-Art. 26 segg. OCPers, CSC 170.410
-
-350.110
 Art. 15
 Tribunali regionali *
 1
-Il Tribunale regionale provvede a incassare le spese di procedura addebitate ai par tecipanti. Esso conteggia regolarmente con l'Amministrazione delle finanze le spese
+Il Tribunale regionale provvede a incassare le spese di procedura addebitate ai partecipanti. Esso conteggia regolarmente con l'Amministrazione delle finanze le spese
 di istruttoria e le inoltra immediatamente. *
 2
 Se nella sentenza le spese vengono solo parzialmente addebitate ai partecipanti o se
@@ -374,8 +376,7 @@ esse non possono essere incassate interamente, la somma incassata deve essere in
 primo luogo impiegata a saldo della multa.
 3
 In merito alla parte non recuperabile delle spese procedurali, il Tribunale regionale
-deve inviare all'Amministrazione delle finanze un avviso di perdita, allegando i documenti di riscossione o un'ordinanza di stralcio motivata. Lo stralcio è ammesso
-solo dopo che il debitore sia stato escusso inutilmente o se è evidente che con l'ese cuzione non si raggiungerebbe lo scopo. *
+deve inviare all'Amministrazione delle finanze un avviso di perdita, allegando i documenti di riscossione o un'ordinanza di stralcio motivata. Lo stralcio è ammesso solo dopo che il debitore sia stato escusso inutilmente o se è evidente che con l'esecuzione non si raggiungerebbe lo scopo. *
 4
 L'indennità per la difesa d'ufficio deve essere versata dalla cassa del Tribunale regionale. *
 
@@ -385,42 +386,37 @@ Abrogazione di atti normativi
 1
 Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti atti normativi:
 a)
-ordinanza sull'organizzazione e la gestione della Procura pubblica del 16 dicembre 19741);
+ordinanza sull'organizzazione e la gestione della Procura pubblica del 16 dicembre 197413);
 b)
 ordinanza concernente la riscossione di multe regolamentari sul posto
-dell'11 novembre 19742);
+dell'11 novembre 197414);
 c)
-ordinanza sulle tasse e indennità delle persone cooperanti alla procedura penale e la contabilità della procedura penale del 16 dicembre 19743);
+ordinanza sulle tasse e indennità delle persone cooperanti alla procedura penale e la contabilità della procedura penale del 16 dicembre 197415);
 d)
 ordinanza sulla comunicazione scritta delle decisioni penali del 24 febbraio
-19754).
-2
-Se atti normativi vigenti rinviano a disposizioni che vengono abrogate dalla presente ordinanza, vengono applicate le disposizioni corrispondenti del Codice di diritto
-processuale penale svizzero,5) rispettivamente della legge federale di diritto processuale penale minorile,6) e della relativa legislazione cantonale d'applicazione 7).
+197516).
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+13)
 
 AGS 1974, 682
 AGS 1974, 628
+15)
 AGS 1974, 687
+16)
 AGS 1975, 723
-RS 312.0
-RS 312.1
-RS 350.100
+14)
 
 7
 
 350.110
+2
+
+Se atti normativi vigenti rinviano a disposizioni che vengono abrogate dalla presente ordinanza, vengono applicate le disposizioni corrispondenti del Codice di diritto
+processuale penale svizzero,17) rispettivamente della legge federale di diritto processuale penale minorile,18) e della relativa legislazione cantonale d'applicazione19).
 Art. 17
 Modifica del diritto previgente
 1
-La modifica di ordinanze del Governo è disciplinata nell'appendice 8).
+La modifica di ordinanze del Governo è disciplinata nell'appendice20).
 Art. 18
 Competenza di autorità penali amministrative
 1
@@ -431,11 +427,17 @@ Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-8)
+17)
+
+RS 312.0
+RS 312.1
+19)
+RS 350.100
+20)
+L'appendice non è contenuta nella CSC, vedi FUC 2010, 4814 segg.
+18)
 
 8
-
-L'appendice non è contenuta nella CSC, vedi FUC 2010, 4814 segg.
 
 350.110
 
@@ -454,6 +456,7 @@ Decisione
 12.11.2019
 12.11.2019
 15.12.2020
+19.12.2023
 
 Entrata in vigore
 01.01.2011
@@ -469,6 +472,7 @@ Entrata in vigore
 01.01.2020
 01.01.2020
 01.01.2021
+01.01.2024
 
 Elemento
 atto normativo
@@ -484,6 +488,7 @@ Art. 1 cpv. 1, d)
 Art. 9 cpv. 1, b)
 Art. 10a
 Art. 6 cpv. 5
+Art. 5a
 
 Cambiamento
 prima versione
@@ -499,6 +504,7 @@ modifica
 modifica
 introduzione
 modifica
+introduzione
 
 Rimando AGS
 2015-019
@@ -512,6 +518,7 @@ Rimando AGS
 2019-025
 2019-025
 2020-063
+2023-040
 
 9
 
@@ -522,6 +529,7 @@ Elemento
 atto normativo
 Art. 1 cpv. 1, d)
 Art. 2 cpv. 2
+Art. 5a
 Art. 6 cpv. 5
 Art. 6 cpv. 5
 Art. 6 cpv. 6
@@ -539,6 +547,7 @@ Decisione
 21.12.2010
 12.11.2019
 26.11.2013
+19.12.2023
 20.09.2016
 15.12.2020
 18.12.2018
@@ -554,6 +563,7 @@ Entrata in vigore
 01.01.2011
 01.01.2020
 01.01.2014
+01.01.2024
 01.10.2016
 01.01.2021
 01.01.2019
@@ -570,6 +580,7 @@ prima versione
 modifica
 modifica
 introduzione
+introduzione
 modifica
 introduzione
 modifica
@@ -582,6 +593,7 @@ modifica
 
 Rimando AGS
 2019-025
+2023-040
 2016-021
 2020-063
 2018-024
