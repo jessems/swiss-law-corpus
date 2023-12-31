@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.300"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/3049/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/3356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1806"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EG ZGB)
 
-Vom 27.06.2017 (Stand 01.01.2022)
+Vom 27.06.2017 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -133,7 +133,7 @@ beschliesst:
 
 ###### § 16 Vollstreckung der Unterhaltspflicht
 
-<sup>1</sup> Die Inkassohilfe gemäss den Art. 131, 131a und 290 ZGB richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^6].
+<sup>1</sup> Die Inkassohilfe gemäss den Art. 131, 176a und 290 ZGB, Art. 34 Abs. 4 PartG sowie der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (Inkassohilfeverordnung, InkHV) vom 6. Dezember 2019[^6] richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^7]. \*
 
 ###### § 17 Zuständigkeit zur Anweisung und Sicherstellung
 
@@ -143,7 +143,7 @@ beschliesst:
 
 <sup>1</sup> Das zuständige Departement ist verantwortlich für
 
-- a) die Bewilligung und die Aufsicht im Bereich der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^7] (Art. 2 Abs. 2 lit. a PAVO),
+- a) die Bewilligung und die Aufsicht im Bereich der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^8] (Art. 2 Abs. 2 lit. a PAVO),
 - b) die Entgegennahme von Meldungen und die Aufsicht im Bereich der Dienstleistungsangebote in der Familienpflege gemäss Art. 20a PAVO (Art. 2 Abs. 1 lit. b PAVO).
 
 <sup>2</sup> Der Gemeinderat am Ort der Unterbringung des Kindes ist namentlich zuständig für (Art. 316 Abs. 1 ZGB und Art. 2 Abs. 2 PAVO)
@@ -158,7 +158,7 @@ beschliesst:
 
 ###### § 20 Internationale Kindesentführung und internationaler Kindes- und Erwachsenenschutz
 
-<sup>1</sup> Der Regierungsrat bezeichnet die Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^8] und die Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE durch Verordnung.
+<sup>1</sup> Der Regierungsrat bezeichnet die Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^9] und die Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE durch Verordnung.
 
 # 4. Kindes- und Erwachsenenschutz
 
@@ -192,7 +192,7 @@ beschliesst:
 - d) Ernennung der Beiständin oder des Beistands (Art. 400, 401, 402 und 403 ZGB), Entscheid über einen Beistandswechsel aufgrund der Beendigung des Arbeitsverhältnisses als Berufsbeiständin oder Berufsbeistand (Art. 421 Ziff. 3 ZGB) oder auf Begehren der Beiständin oder des Beistands (Art. 422 ZGB), sowie Entlassung aus dem Amt (Art. 422 und 423 ZGB),
 - e) direkte Regelung der Angelegenheit bei Verhinderung oder Interessenkonflikt der Beiständin oder des Beistands (Art. 403 ZGB),
 - f) Festsetzung der Entschädigung der beauftragten Person (Art. 366 Abs. 1 ZGB) und der Beiständin oder des Beistands (Art. 404 Abs. 2 ZGB),
-- g) Bewilligung und Entscheid über Anlage und Aufbewahrung des Vermögens (Art. 408 Abs. 3 ZGB sowie Art. 4 Abs. 2 und 3, Art. 6 Abs. 2, Art. 7 Abs. 2 und 3, Art. 8 Abs. 3 und Art. 9 Abs. 1 und 2 der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft [VBVV] vom 4. Juli 2012[^9]),
+- g) Bewilligung und Entscheid über Anlage und Aufbewahrung des Vermögens (Art. 408 Abs. 3 ZGB sowie Art. 4 Abs. 2 und 3, Art. 6 Abs. 2, Art. 7 Abs. 2 und 3, Art. 8 Abs. 3 und Art. 9 Abs. 1 und 2 der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft [VBVV] vom 4. Juli 2012[^10]),
 - h) Prüfung und Genehmigung der Rechnung und des Berichts (Art. 415 Abs. 1 und 2 sowie Art. 425 Abs. 2 ZGB),
 - i) Erteilung der Zustimmung (Art. 416 und 417 ZGB),
 - j) Übertragung der bestehenden Massnahme an die Behörden des neuen Wohnsitzes sowie Übernahme einer bestehenden Massnahme von der Behörde des bisherigen Wohnsitzes (Art. 442 Abs. 5 ZGB),
@@ -219,7 +219,7 @@ beschliesst:
 - k) Entgegennahme des Kindesvermögensinventars nach Tod eines Elternteils (Art. 318 Abs. 2 ZGB),
 - l) Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB),
 - m) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB),
-- n) Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52f<sup>bis</sup> der Verordnung über die Alters- und Hinterlassenenversicherung [AHVV] vom 31. Oktober 1947[^10]).
+- n) Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52f<sup>bis</sup> der Verordnung über die Alters- und Hinterlassenenversicherung [AHVV] vom 31. Oktober 1947[^11]).
 
 <sup>3</sup> In die Einzelzuständigkeit der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten fallen zudem folgende Geschäfte des Erwachsenenschutzes:
 
@@ -234,7 +234,7 @@ beschliesst:
 
 ###### § 25 b) Summarisches Verfahren, Fristenstillstand, Novenrecht
 
-<sup>1</sup> Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^11] anwendbar.
+<sup>1</sup> Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^12] anwendbar.
 
 <sup>2</sup> Der Fristenstillstand gemäss den Art. 145 und 146 ZPO gilt weder in erster noch in zweiter Instanz.
 
@@ -574,7 +574,7 @@ beschliesst:
 
 <sup>2</sup> Bei widerrechtlichen Handlungen einer von einer Gemeinde oder einem Gemeindeverband angestellten oder beauftragten Person oder weiteren Stelle kann der Kanton auch dann Rückgriff auf das betroffene Gemeinwesen nehmen, wenn die Person oder weitere Stelle kein Verschulden trifft. Der Rückgriff des betroffenen Gemeinwesens auf die Person oder weitere Stelle richtet sich nach kantonalem Haftungsrecht.
 
-<sup>3</sup> Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009[^12] sind Rückgriffsansprüche beim Obergericht (Verwaltungsgericht) geltend zu machen.
+<sup>3</sup> Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009[^13] sind Rückgriffsansprüche beim Obergericht (Verwaltungsgericht) geltend zu machen.
 
 ###### § 65 Interkantonale Zuständigkeitskonflikte
 
@@ -748,7 +748,7 @@ beschliesst:
 
 ###### § 90 Kauf und Tausch a) Mängelrüge beim Viehhandel
 
-<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ordnet auf Gesuch bei einer Mängelrüge im Viehhandel die Untersuchung des Tieres durch eine sachverständige Person an (Art. 202 OR[^13]).
+<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ordnet auf Gesuch bei einer Mängelrüge im Viehhandel die Untersuchung des Tieres durch eine sachverständige Person an (Art. 202 OR[^14]).
 
 ###### § 91 b) Verfahren bei Übersendung
 
@@ -756,7 +756,7 @@ beschliesst:
 
 ###### § 92 c) Freiwillige öffentliche Versteigerung
 
-<sup>1</sup> Urkundspersonen gemäss Beurkundungs- und Beglaubigungsgesetz (BeurG) vom 30. August 2011[^14] protokollieren freiwillige öffentliche Versteigerungen von Liegenschaften (Art. 229 Abs. 2 OR).
+<sup>1</sup> Urkundspersonen gemäss Beurkundungs- und Beglaubigungsgesetz (BeurG) vom 30. August 2011[^15] protokollieren freiwillige öffentliche Versteigerungen von Liegenschaften (Art. 229 Abs. 2 OR).
 
 <sup>2</sup> Die gesetzlichen Ausschliessungsgründe der Urkundsperson gemäss BeurG beziehen sich nur auf das Verhältnis zur veräussernden Person.
 
@@ -821,7 +821,7 @@ beschliesst:
 <sup>1</sup> Das Handelsregisteramt bewahrt die
 
 - a) auf den 31. Dezember 1987 abgeschlossenen Güterrechtsregister gemäss Art. 10e Schlusstitel ZGB und die Verzeichnisse gemäss den Art. 9e Abs. 1 und Art. 10b Abs. 1 Schlusstitel ZGB auf,
-- b) Erklärungen gemäss Art. 20 Abs. 1 des Bundesgesetzes vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter, Fassung gemäss Ziff. II/1 des Bundesgesetzes vom 5. Oktober 1984[^15] auf.
+- b) Erklärungen gemäss Art. 20 Abs. 1 des Bundesgesetzes vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter, Fassung gemäss Ziff. II/1 des Bundesgesetzes vom 5. Oktober 1984[^16] auf.
 
 ###### § 106 Pflanzen
 
@@ -904,6 +904,7 @@ Ommerli
 | 23.03.2021 | 01.01.2022 | § 24 Abs. 1, lit. q) | geändert | 2021/12-12 |
 | 23.03.2021 | 01.01.2022 | § 103 Abs. 1 | geändert | 2021/12-11 |
 | 23.03.2021 | 01.01.2022 | § 103 Abs. 2 | aufgehoben | 2021/12-11 |
+| 27.06.2023 | 01.01.2024 | § 16 Abs. 1 | geändert | 2023/10-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -911,6 +912,7 @@ Ommerli
 |---|---|---|---|---|
 | Erlass | 27.06.2017 | 01.01.2018 | Erstfassung | 2017/9-09 |
 | § 4a | 23.03.2021 | 01.01.2022 | eingefügt | 2021/12-12 |
+| § 16 Abs. 1 | 27.06.2023 | 01.01.2024 | geändert | 2023/10-03 |
 | § 24 Abs. 1, lit. q) | 23.03.2021 | 01.01.2022 | geändert | 2021/12-12 |
 | § 30 Abs. 1, lit. d) | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 65a | 19.11.2019 | 01.01.2020 | eingefügt | 2019/7-18 |
@@ -922,13 +924,14 @@ Ommerli
 [^3]: SAR 271.200
 [^4]: SAR 171.100
 [^5]: SR 211.231
-[^6]: SAR 851.200
-[^7]: SR 211.222.338
-[^8]: SR 211.222.32
-[^9]: SR 211.223.11
-[^10]: SR 831.101
-[^11]: SR 272
-[^12]: SAR 150.200
-[^13]: SR 220 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911
-[^14]: SAR 295.200
-[^15]: Bereinigte Sammlung, BS 2 737
+[^6]: SR 211.214.32
+[^7]: SAR 851.200
+[^8]: SR 211.222.338
+[^9]: SR 211.222.32
+[^10]: SR 211.223.11
+[^11]: SR 831.101
+[^12]: SR 272
+[^13]: SAR 150.200
+[^14]: SR 220 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911
+[^15]: SAR 295.200
+[^16]: Bereinigte Sammlung, BS 2 737
