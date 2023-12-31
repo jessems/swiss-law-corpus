@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "661.111"
 title: "Ausführungsbestimmungen zum Kantonalbankgesetz"
 lang: "de"
-version: "2007-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/661.111/versions/617/show_as_json"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/661.111/versions/1837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13639"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Kantonalbankgesetz
 
-vom 07.05.2007 (Stand 01.06.2007)
+vom 07.05.2007 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -25,11 +25,11 @@ beschliesst:
 
 ###### Art. 1 Wahl
 
-<sup>1</sup> Der Regierungsrat wählt die Mitglieder des Bankrats und bestimmt den Präsidenten bzw. die Präsidentin in der Regel an seiner ersten Sitzung zu Beginn der neuen Amtsdauer.
+<sup>1</sup> Der Regierungsrat wählt die Mitglieder des Bankrats und bestimmt den Präsidenten bzw. die Präsidentin in der Regel im Quartal vor Beginn der neuen Amtsdauer. \*
 
-<sup>2</sup> Die Wahlvorschläge des Bankrats sind spätestens sechs Wochen vor dem Wahltermin dem Finanzdepartement einzureichen.
+<sup>2</sup> Die Wahlvorschläge des Bankrats sind spätestens zwei Monate vor Beginn der neuen Amtsdauer dem Finanzdepartement einzureichen. Sie beinhalten insbesondere den Lebenslauf der vorgeschlagenen Person sowie die Bewilligung der Eidgenössischen Finanzmarktaufsicht (FINMA). \*
 
-<sup>3</sup> Das Finanzdepartement reicht der Eidgenössischen Bankenkommission einen unterzeichneten Lebenslauf der neu gewählten Personen ein.
+<sup>3</sup> Der Bankrat reicht der Eidgenössischen Finanzmarktaufsicht (FINMA) nach der Wahl die Wahlbestätigung der neu gewählten Mitglieder des Bankrats ein. \*
 
 ###### Art. 2 Rücktritt, Abberufung und Ersatzwahl
 
@@ -43,7 +43,9 @@ beschliesst:
 
 ###### Art. 3 Wahlvorschlag des Bankrats
 
-<sup>1</sup> Bei der Aufstellung seiner Wahlvorschläge beachtet der Bankrat Art. 11 Abs. 3 des Kantonalbankgesetzes.
+<sup>1</sup> Bei seinen Wahlvorschlägen beachtet der Bankrat Art. 11 Abs. 3 des Kantonalbankgesetzes sowie die in der Eigentümerstrategie für die Obwaldner Kantonalbank aufgeführten Erfordernisse und Fähigkeiten. \*
+
+<sup>1a</sup> Der Vorsteher oder die Vorsteherin des Finanzdepartements ist durch den Bankrat in den Prozess zur Evaluation der Wahlvorschläge miteinzubeziehen. \*
 
 <sup>2</sup> Der Regierungsrat berücksichtigt bei der Wahl eine ausgewogene Zusammensetzung des Bankrats.
 
@@ -90,6 +92,16 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juni 2007 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2007, 27
+
+Urspürüngliches Inkrafttreten: 1. Juni 2007
+
+Geändert durch:
+
+- Nachtrag vom 12. Dezember 2023, in Kraft seit 1. Januar 2024 (OGS 2023, 42)
+
 OGS 2007, 27
 
 # Änderungstabelle - Nach Beschluss
@@ -97,12 +109,22 @@ OGS 2007, 27
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 07.05.2007 | 01.06.2007 | Erlass | Erstfassung | OGS 2007, 27 |
+| 12.12.2023 | 01.01.2024 | Art. 1 Abs. 1 | geändert | OGS 2023, 42 |
+| 12.12.2023 | 01.01.2024 | Art. 1 Abs. 2 | geändert | OGS 2023, 42 |
+| 12.12.2023 | 01.01.2024 | Art. 1 Abs. 3 | geändert | OGS 2023, 42 |
+| 12.12.2023 | 01.01.2024 | Art. 3 Abs. 1 | geändert | OGS 2023, 42 |
+| 12.12.2023 | 01.01.2024 | Art. 3 Abs. 1a | eingefügt | OGS 2023, 42 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.2007 | 01.06.2007 | Erstfassung | OGS 2007, 27 |
+| Art. 1 Abs. 1 | 12.12.2023 | 01.01.2024 | geändert | OGS 2023, 42 |
+| Art. 1 Abs. 2 | 12.12.2023 | 01.01.2024 | geändert | OGS 2023, 42 |
+| Art. 1 Abs. 3 | 12.12.2023 | 01.01.2024 | geändert | OGS 2023, 42 |
+| Art. 3 Abs. 1 | 12.12.2023 | 01.01.2024 | geändert | OGS 2023, 42 |
+| Art. 3 Abs. 1a | 12.12.2023 | 01.01.2024 | eingefügt | OGS 2023, 42 |
 
 [^1]: GDB 661.1
 [^2]: GDB 661.1
