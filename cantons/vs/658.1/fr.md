@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "658.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die direkte Bundessteuer"
 lang: "fr"
-version: "2012-10-12"
-source: "https://lex.vs.ch/api/fr/texts_of_law/658.1/versions/2648/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/658.1/versions/3158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19241"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur l'impôt fédéral direct
 
 (LALIFD)
 
-du 24.09.1997 (état 12.10.2012)
+du 24.09.1997 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -84,11 +84,11 @@ ordonne:
 
 ###### Art. 8 Commission de recours en matière fiscale
 
-<sup>1</sup> La Commission cantonale de recours en matière d'impôts cantonaux et communaux au sens de l'article 219a de la loi fiscale du 10 mars 1976 fonctionne en qualité de Commission cantonale de recours en matière d'impôt fédéral direct.
+<sup>1</sup> La Cour de droit fiscal du Tribunal cantonal connaît des recours en matière d’impôt fédéral direct. \*
 
-<sup>2</sup> Dans les limites posées par le droit fédéral, son organisation et son fonctionnement, ainsi que la procédure et les frais, sont régis par les articles 150 à 153 de la loi fiscale du 10 mars 1976.
+<sup>2</sup> Dans les limites posées par le droit fédéral, son organisation et son fonctionnement, ainsi que la procédure et les frais, sont régis par la loi fiscale, la loi sur la procédure et la juridiction administratives, la loi sur l'organisation de la Justice et la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives. \*
 
-<sup>3</sup> La commission cantonale de recours en matière d'impôt statue comme autorité précédant immédiatement le Tribunal fédéral. \*
+<sup>3</sup> La Cour de droit fiscal du Tribunal cantonal statue comme autorité précédant le Tribunal fédéral. \*
 
 ###### Art. 9 Procédure
 
@@ -123,6 +123,9 @@ RCV RO/AGS 1997 f 68 | d 72
 | 24.09.1997 | 24.09.1997 | Acte législatif | première version | RO/AGS 1997 f 68 \| d 72 |
 | 09.11.2006 | 01.07.2007 | Art. 8 al. 3 | modifié | BO/Abl. 48/2006 |
 | 14.09.2012 | 12.10.1012 | Art. 3 | révisé totalement | BO/Abl. 41/2012 |
+| 11.03.2022 | 01.01.2024 | Art. 8 al. 1 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 8 al. 2 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 8 al. 3 | modifié | RO/AGS 2022-102 |
 
 # Tableau des modifications par disposition
 
@@ -130,4 +133,7 @@ RCV RO/AGS 1997 f 68 | d 72
 |---|---|---|---|---|
 | Acte législatif | 24.09.1997 | 24.09.1997 | première version | RO/AGS 1997 f 68 \| d 72 |
 | Art. 3 | 14.09.2012 | 12.10.1012 | révisé totalement | BO/Abl. 41/2012 |
+| Art. 8 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 8 al. 2 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 8 al. 3 | 09.11.2006 | 01.07.2007 | modifié | BO/Abl. 48/2006 |
+| Art. 8 al. 3 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
