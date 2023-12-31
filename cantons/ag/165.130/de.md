@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.130"
 title: "Dekret über die Löhne des kantonalen Personals"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211381/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/954"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Löhne des kantonalen Personals (Lohndekret)
-Vom 30. November 1999 (Stand 1. Januar 2022)
+Vom 30. November 1999 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung,
@@ -22,11 +22,13 @@ beschliesst:
 1. Geltungsbereich
 § 1
 Geltungsbereich
-1 Dieses Dekret gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons, soweit für
-sie nicht in einem Dekret besondere Bestimmungen vorgesehen sind.
+1
+Dieses Dekret gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons, soweit
+für sie nicht in einem Dekret besondere Bestimmungen vorgesehen sind.
 § 2
 Spezielle Lohnregelungen
-1 Ausserhalb dieses Dekrets regelt der Regierungsrat folgende Bereiche:
+1
+Ausserhalb dieses Dekrets regelt der Regierungsrat folgende Bereiche:
 a)
 den Lohn und allfällige Zulagen von Personen in Ausbildung, insbesondere in
 einem Lehr- und Praktikumsverhältnis unter Berücksichtigung des Ausbildungszwecks;
@@ -37,31 +39,35 @@ c) * den Ausgleich für ausserordentliche Inkonvenienzen, soweit sie nicht berei
 im Positionsanteil oder in Lohnzulagen enthalten sind;
 d) * den Lohn von Jugendlichen bis zum vollendeten 18. Altersjahr, in einem befristeten Anstellungsverhältnis ohne Ausbildungszweck;
 e) * die Ausrichtung von einmaligen Lohnnebenleistungen an das Personal.
-2 Die Kriterien für die generelle Lohnentwicklung (§ 10) gelten auch für diese Bereiche.
-3 Das oberste Organ einer selbstständigen Staatsanstalt kann in einem Reglement, das
-der Genehmigung durch den Regierungsrat unterliegt, vom Lohndekret abweichende
-Bestimmungen festlegen. Dabei sind die Gebote der Rechtsgleichheit zu beachten und
-die Rechtmässigkeit sicherzustellen.
+2
+Die Kriterien für die generelle Lohnentwicklung (§ 10) gelten auch für diese Bereiche.
 
 * Änderungstabellen am Schluss des Erlasses
-1999 S. 397
 
 1
 
 165.130
+3
+
+Das oberste Organ einer selbstständigen Staatsanstalt kann in einem Reglement,
+das der Genehmigung durch den Regierungsrat unterliegt, vom Lohndekret abweichende Bestimmungen festlegen. Dabei sind die Gebote der Rechtsgleichheit zu beachten und die Rechtmässigkeit sicherzustellen.
+
 2. Lohnstruktur und individuelle Löhne
 § 3
 Bemessungsbasis des Lohnes
-1 Der Lohn wird für alle Mitarbeiterinnen und Mitarbeiter als Monatslohn ausbezahlt.
-2 Der Monatslohn wird nach dem massgeblichen Jahreslohn und nach dem vereinbarten Beschäftigungsgrad festgelegt.
-3 Bei stundenweiser Beschäftigung ohne zum Voraus fest vereinbarten Beschäftigungsgrad kann gestützt auf eine entsprechende Vereinbarung der Monatslohn auf der
-Basis der effektiv geleisteten Stunden berechnet werden. In diesen Fällen wird der
-Ferienanspruch anteilmässig in Geldform ausbezahlt. Allfällige Lohnzahlungen unter
-besonderen Umständen gemäss §§ 17 ff. werden auf der Basis der durchschnittlichen
-Stundenzahl der letzten maximal 12 Vormonate berechnet.
+1
+Der Lohn wird für alle Mitarbeiterinnen und Mitarbeiter als Monatslohn ausbezahlt.
+2
+Der Monatslohn wird nach dem massgeblichen Jahreslohn und nach dem vereinbarten Beschäftigungsgrad festgelegt.
+3
+Bei stundenweiser Beschäftigung ohne zum Voraus fest vereinbarten Beschäftigungsgrad kann gestützt auf eine entsprechende Vereinbarung der Monatslohn auf
+der Basis der effektiv geleisteten Stunden berechnet werden. In diesen Fällen wird
+der Ferienanspruch anteilmässig in Geldform ausbezahlt. Allfällige Lohnzahlungen
+unter besonderen Umständen gemäss §§ 17 ff. werden auf der Basis der durchschnittlichen Stundenzahl der letzten maximal 12 Vormonate berechnet.
 § 4
 Lohnbestandteile
-1 Der Lohn setzt sich zusammen aus
+1
+Der Lohn setzt sich zusammen aus
 a)
 einem Positionsanteil (§ 5),
 b)
@@ -70,76 +76,95 @@ c)
 allfälligen Lohnzulagen (§§ 12 ff.).
 § 5
 Positionsanteil und Arbeitsplatzbewertung
-1 Der Regierungsrat ermittelt den Positionsanteil für alle Funktionen auf Grund einer
+1
+Der Regierungsrat ermittelt den Positionsanteil für alle Funktionen auf Grund einer
 nach einheitlichen Kriterien vorgenommenen Bewertung der Arbeitsplätze.
-2 Er berücksichtigt dabei die intellektuellen, psychosozialen und physischen Anforderungen und Belastungen sowie die Verantwortung für die Arbeitsergebnisse anderer
-Personen. *
+2
+Er berücksichtigt dabei die intellektuellen, psychosozialen und physischen Anforderungen und Belastungen sowie die Verantwortung für die Arbeitsergebnisse anderer Personen. *
 a) * …
 b) * …
 c) * …
 d) * …
-3 Die Grundlage zur Festlegung des Positionsanteils für alle Funktionen durch den
-Regierungsrat bildet der Bericht einer von diesem eingesetzten Bewertungskommission, in der das Personal und beide Geschlechter angemessen vertreten sind. In diesem
-Bericht ist die Bewertung der Arbeitsplätze als Gesamtgefüge darzustellen.
-4 Auf der Basis des Berichtes und unter Berücksichtigung der Arbeitsmarktsituation
-legt der Grosse Rat in Anhang I den Lohnstufenplan und der Regierungsrat den Einreihungsplan fest.
-5 Einzelüberprüfungen oder die Schaffung neuer Positionen richten sich im Rahmen
-des Gesamtgefüges nach den gleichen Kriterien und Zuständigkeiten. *
-6 Der Regierungsrat ordnet periodisch eine Überprüfung des Gesamtgefüges an. Ergeben sich daraus Änderungen des Lohnstufenplanes, ist dem Grossen Rat eine entsprechende Vorlage zu unterbreiten. *
+3
+Die Grundlage zur Festlegung des Positionsanteils für alle Funktionen durch den
+Regierungsrat bildet der Bericht einer von diesem eingesetzten Bewertungskommission, in der das Personal und beide Geschlechter angemessen vertreten sind. In diesem Bericht ist die Bewertung der Arbeitsplätze als Gesamtgefüge darzustellen.
 
 2
 
 165.130
+4
+
+Auf der Basis des Berichtes und unter Berücksichtigung der Arbeitsmarktsituation
+legt der Grosse Rat in Anhang I den Lohnstufenplan und der Regierungsrat den Ein reihungsplan fest.
+5
+Einzelüberprüfungen oder die Schaffung neuer Positionen richten sich im Rahmen
+des Gesamtgefüges nach den gleichen Kriterien und Zuständigkeiten. *
+6
+Der Regierungsrat ordnet periodisch eine Überprüfung des Gesamtgefüges an. Ergeben sich daraus Änderungen des Lohnstufenplanes, ist dem Grossen Rat eine entsprechende Vorlage zu unterbreiten. *
 § 5a * Besitzstand
-1 Lohnstufensenkungen und Lohnkürzungen aus betrieblichen Gründen können die
-Departemente, die Staatskanzlei und die Justizbehörden mit der Gewährung des Besitzstands während maximal drei Jahren respektive längstens bis zum Ende einer laufenden Amtsperiode abmildern.
-2 Massgebend für die Dauer des gewährten Besitzstands sind Dienst- und Lebensalter,
-Leistung, Verhalten und Arbeitsmarktfähigkeit der Betroffenen.
-3 Die Behörden holen vor ihrem Entscheid eine Stellungnahme des für das Personal
+1
+Lohnstufensenkungen und Lohnkürzungen aus betrieblichen Gründen können die
+Departemente, die Staatskanzlei und die Justizbehörden mit der Gewährung des
+Besitzstands während maximal drei Jahren respektive längstens bis zum Ende einer
+laufenden Amtsperiode abmildern.
+2
+Massgebend für die Dauer des gewährten Besitzstands sind Dienst- und Lebensalter, Leistung, Verhalten und Arbeitsmarktfähigkeit der Betroffenen.
+3
+Die Behörden holen vor ihrem Entscheid eine Stellungnahme des für das Personal
 zuständigen Departements ein.
 § 6
 Leistungsanteil und Beurteilung der Mitarbeiterinnen und Mitarbeiter
 1
 Der Regierungsrat beziehungsweise die Justizleitung oder die von diesen bezeichneten Stellen ermitteln jährlich auf Grund der Beurteilung und der bisherigen Lohnentwicklung der Mitarbeiterinnen und Mitarbeiter den Leistungsanteil von höchstens
 40 % des Positionsanteils. *
-2 Als Kriterien der Beurteilung gelten namentlich:
+2
+Als Kriterien der Beurteilung gelten namentlich:
 a)
 Ausführung der Arbeit (Fachkompetenz);
 b)
 Persönlichkeitsaspekte, welche für die Arbeit von Bedeutung sind (Selbstkompetenz);
 c)
-Umgang und Zusammenarbeit mit anderen Personen während der Arbeit (Soziale Kompetenz);
+Umgang und Zusammenarbeit mit anderen Personen während der Arbeit
+(Soziale Kompetenz);
 d) * Umsetzung der Erfahrung;
 e) * Grad der Zielerreichung.
-3 Das Beurteilungsgespräch bildet die Grundlage für die persönliche und berufliche
+3
+Das Beurteilungsgespräch bildet die Grundlage für die persönliche und berufliche
 Förderung der Mitarbeiterinnen und Mitarbeiter. *
-4…*
+4
+…*
 § 7
 Eröffnung
-1 Die Mitarbeiterinnen und Mitarbeiter werden jährlich über ihren persönlichen Lohn
+1
+Die Mitarbeiterinnen und Mitarbeiter werden jährlich über ihren persönlichen Lohn
 informiert. Sie können eine schriftliche Mitteilung sowie eine Begründung und eine
 beschwerdefähige Verfügung verlangen.
-§ 8
-Anfangslohn
-1 Bei der Festlegung des Anfangslohnes werden die für die vorgesehene Arbeit bedeutsamen Berufs- und Lebenserfahrungen im Leistungsanteil berücksichtigt.
-2
-Für Mitarbeiterinnen und Mitarbeiter, die bei ihrer Anstellung das für die Funktion
-massgebende Anforderungsprofil noch nicht voll erfüllen, kann der Anfangslohn ausnahmsweise für eine befristete Übergangszeit bis zu 15 % unter dem Positionslohn
-festgesetzt werden.
 
 3
 
 165.130
+§ 8
+Anfangslohn
+1
+Bei der Festlegung des Anfangslohnes werden die für die vorgesehene Arbeit bedeutsamen Berufs- und Lebenserfahrungen im Leistungsanteil berücksichtigt.
+2
+Für Mitarbeiterinnen und Mitarbeiter, die bei ihrer Anstellung das für die Funktion
+massgebende Anforderungsprofil noch nicht voll erfüllen, kann der Anfangslohn
+ausnahmsweise für eine befristete Übergangszeit bis zu 15 % unter dem Positionslohn festgesetzt werden.
 § 9
 Zuständigkeiten
-1 Der Regierungsrat erlässt die notwendigen Verfahrensvorschriften sowie die inhaltlichen Richtlinien für die Festlegung und Anpassung der Löhne.
-2 Er regelt die Verwendung von Titeln und Graden, insbesondere bei der Kantonspolizei.
-3 Der Regierungsrat beziehungsweise die Justizleitung legen die zuständigen Stellen
+1
+Der Regierungsrat erlässt die notwendigen Verfahrensvorschriften sowie die inhaltlichen Richtlinien für die Festlegung und Anpassung der Löhne.
+2
+Er regelt die Verwendung von Titeln und Graden, insbesondere bei der Kantonspolizei.
+3
+Der Regierungsrat beziehungsweise die Justizleitung legen die zuständigen Stellen
 für die Festlegung der individuellen Löhne fest. *
 
 3. Steuerung der Lohnentwicklung
 § 10 * Lohnentwicklung *
-1 Die Lohnentwicklung beim Kanton hält langfristig mit der allgemeinen Lohnentwicklung in der Volkswirtschaft Schritt. Beim Entscheid über die durchschnittliche
+1
+Die Lohnentwicklung beim Kanton hält langfristig mit der allgemeinen Lohnentwicklung in der Volkswirtschaft Schritt. Beim Entscheid über die durchschnittliche
 Lohnentwicklung sind namentlich folgende Gesichtspunkte zu berücksichtigen:
 a)
 die Finanzlage des Kantons;
@@ -152,19 +177,12 @@ die Lohnentwicklung im Lehrbereich und in der Wirtschaft;
 e)
 die Entwicklung des Indexes der Konsumentenpreise.
 § 11 * Veränderung der Löhne des kantonalen Personals *
-1 Die durch den Grossen Rat gemäss § 13 des Gesetzes über die wirkungsorientierte
+1
+Die durch den Grossen Rat gemäss § 13 des Gesetzes über die wirkungsorientierte
 Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005 1) beschlossene
-durchschnittliche prozentuale Veränderung der Löhne wird durch den Regierungsrat
-in einen generellen und individuellen Anteil aufgeteilt. Sie wird auf der Basis der
-Summe der Positions- und Grundlöhne sowie der Leistungs- und Erfahrungsanteile
-gerechnet. Dabei sind die Löhne gemäss §§ 5 ff. und diejenigen gemäss § 22 in der
-durchschnittlichen Lohnentwicklung auf die Dauer gleich zu behandeln. Die Verteilung der individuellen Anteile wird gemäss § 6 beziehungsweise § 22 Abs. 2 vorgenommen.
-2 Die Summe der veränderten Löhne sowie die Mittel für Zulagen und für neu zu
-schaffende Stellen bilden die Gesamtlohnsumme.
-3 Reduktionen der Minima der Lohnstufen gemäss Anhang I sind 4 Monate vor ihrem
-Inkrafttreten zu publizieren.
-4 Erhöhungen der Minima der Lohnstufen sind nachzuführen und mit periodischen
-Revisionen in Anhang I aufzunehmen.
+durchschnittliche prozentuale Veränderung der Löhne (inklusive Anteil für Systempflege) wird durch den Regierungsrat in einen generellen und individuellen Anteil aufgeteilt. Sie wird auf der Basis der Summe der Positions- und Grundlöhne sowie der Leistungs- und Erfahrungsanteile gerechnet. Dabei sind die Löhne gemäss
+den §§ 5 ff. und diejenigen gemäss § 22 in der durchschnittlichen Lohnentwicklung
+auf die Dauer gleich zu behandeln. Die Verteilung der individuellen Anteile wird gemäss § 6 beziehungsweise § 22 Abs. 2 vorgenommen. *
 
 1)
 
@@ -173,100 +191,138 @@ Revisionen in Anhang I aufzunehmen.
 SAR 612.100
 
 165.130
+2
+
+Die Summe der veränderten Löhne (inklusive zusätzliche Mittel für die Lohnsystempflege), die Mittel für neu zu schaffende Stellen sowie allfällige Veränderungen
+von Arbeitgeberbeiträgen oder Zulagen bilden die Gesamtlohnsumme. *
+3
+Reduktionen der Minima der Lohnstufen gemäss Anhang I sind 4 Monate vor ihrem Inkrafttreten zu publizieren.
+4
+Erhöhungen der Minima der Lohnstufen sind nachzuführen und mit periodischen
+Revisionen in Anhang I aufzunehmen.
+
 4. Lohnzulagen
 § 12
 Kinder- und Ausbildungszulagen *
-1 Den Mitarbeiterinnen und Mitarbeitern werden Kinder- und Ausbildungszulagen
+1
+Den Mitarbeiterinnen und Mitarbeitern werden Kinder- und Ausbildungszulagen
 nach Massgabe der kantonalen Ausführungsvorschriften zum Bundesgesetz über die
 Familienzulagen ausgerichtet. *
 § 13
 Dienstaltersgeschenke
-1 Mitarbeiterinnen und Mitarbeiter erhalten bei genügenden Leistungen nach 15 und
+1
+Mitarbeiterinnen und Mitarbeiter erhalten bei genügenden Leistungen nach 15 und
 jeweils 5 weiteren Dienstjahren ein Dienstaltersgeschenk. Dieses entspricht nach 15
 und 30 Dienstjahren 4 Wochen und in den übrigen Fällen 2 Wochen bezahlten Urlaub. *
-2…*
-2bis Bei Mitarbeiterinnen und Mitarbeitern, deren Lohn sich aufgrund stundenweiser
+2
+…*
+2bis
+Bei Mitarbeiterinnen und Mitarbeitern, deren Lohn sich aufgrund stundenweiser
 Beschäftigung auf der Basis der effektiv geleisteten Stunden berechnet (§ 3 Abs. 3),
-wird das Dienstaltersgeschenk ausbezahlt. Dabei entsprechen 4 Wochen bezahlter Urlaub einem Zwölftel des Lohns der letzten 12 Monate (ohne Kinder- und Ausbildungszulagen). *
+wird das Dienstaltersgeschenk ausbezahlt. Dabei entsprechen 4 Wochen bezahlter
+Urlaub einem Zwölftel des Lohns der letzten 12 Monate (ohne Kinder- und Ausbildungszulagen). *
 § 14
 Arbeitsmarktzulage
-1 Lassen sich Anstellungsverträge bei Angehörigen bestimmter Berufsgruppen auf
+1
+Lassen sich Anstellungsverträge bei Angehörigen bestimmter Berufsgruppen auf
 Grund der Arbeitsmarktlage nur durch entsprechende Erhöhung des Lohnes neu abschliessen oder weiterführen, so kann für diese Berufsgruppen oder für einzelne Mitarbeiterinnen und Mitarbeiter eine zeitlich befristete Zulage zum Positionsanteil ermöglicht werden. Es ist eine periodische Neubeurteilung vorzunehmen. *
-2 Der Regierungsrat legt die maximale Höhe und Zeitdauer fest und erlässt die Ausführungsbestimmungen.
+2
+Der Regierungsrat legt die maximale Höhe und Zeitdauer fest und erlässt die Ausführungsbestimmungen.
 § 15
 Funktionszulagen
-1 Für eine vorübergehende zusätzliche Funktionsbelastung, die mehrere Monate dauert, kann eine Zulage gewährt werden. Dauert sie mehr als ein Jahr, ist eine Neubeurteilung der Funktion vorzunehmen.
-2 Bei der dauernden Übertragung einer Stellvertretungsfunktion bei Führungskräften
-wird eine Zulage von maximal 5 % des eigenen Positionslohns gewährt. *
-§ 15a * …
-§ 16
-Einmalige Prämien
-1 Für ausserordentliche Leistungen oder spezielle Arbeiten können an einzelne Mitarbeiterinnen und Mitarbeiter sowie an Arbeitsteams einmalige Anerkennungsprämien
-ausgerichtet werden.
+1
+Für eine vorübergehende zusätzliche Funktionsbelastung, die mehrere Monate dauert, kann eine Zulage gewährt werden. Dauert sie mehr als ein Jahr, ist eine Neubeurteilung der Funktion vorzunehmen.
 
 5
 
 165.130
-2 Die Prämien können in Form von Geldzahlungen, Freizeit, Naturalien oder beson-
+2
 
-deren Personalentwicklungsmassnahmen gewährt werden.
-3 Der Regierungsrat legt die Voraussetzungen und Kriterien für die Ausrichtung der
+Bei der dauernden Übertragung einer Stellvertretungsfunktion bei Führungskräften
+wird eine Zulage von maximal 5 % des eigenen Positionslohns gewährt. *
+§ 15a * …
+§ 16
+Einmalige Prämien
+1
+Für ausserordentliche Leistungen oder spezielle Arbeiten können an einzelne Mitarbeiterinnen und Mitarbeiter sowie an Arbeitsteams einmalige Anerkennungsprämien ausgerichtet werden.
+2
+Die Prämien können in Form von Geldzahlungen, Freizeit, Naturalien oder besonderen Personalentwicklungsmassnahmen gewährt werden.
+3
+Der Regierungsrat legt die Voraussetzungen und Kriterien für die Ausrichtung der
 einmaligen Prämien fest.
 
 5. Lohnzahlung unter besonderen Umständen
 § 17
 Lohnzahlung bei Krankheit und Unfall *
-1 Bei nachgewiesener Arbeitsunfähigkeit zufolge Krankheit und Unfall wird der Lohn
-während 6 Monaten in vollem Umfang ausgerichtet. *
-2 Lohnersatzansprüche gegenüber Dritten, ausgenommen aus rein privaten Taggeldversicherungen, sind dem Kanton abzutreten.
-3 Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der Anspruch gekürzt werden.
+1
+Bei nachgewiesener Arbeitsunfähigkeit zufolge Krankheit und Unfall wird der
+Lohn während 6 Monaten in vollem Umfang ausgerichtet. *
+2
+Lohnersatzansprüche gegenüber Dritten, ausgenommen aus rein privaten Taggeldversicherungen, sind dem Kanton abzutreten.
+3
+Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der Anspruch gekürzt werden.
 § 17a * Kranken- und Unfalltaggeld
-1 Der Arbeitgeber stellt bei Krankheit und Unfall die Lohnersatzleistung für weitere
+1
+Der Arbeitgeber stellt bei Krankheit und Unfall die Lohnersatzleistung für weitere
 18 Monate im Umfang des durchschnittlichen Nettolohns der letzten 12 Monate bei
 voller Arbeitsleistung sicher.
-2 Die Lohnersatzleistung wird über eine obligatorische Taggeldversicherung ausgerichtet.
-3 Die Mitarbeitenden bezahlen die Hälfte der dafür erforderlichen Prämien.
+2
+Die Lohnersatzleistung wird über eine obligatorische Taggeldversicherung ausgerichtet.
+3
+Die Mitarbeitenden bezahlen die Hälfte der dafür erforderlichen Prämien.
 § 18
 
-Lohnzahlung bei Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdienst
-1 Während Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdienst, zu welchem die Mitarbeiterinnen und Mitarbeiter auf Grund ihrer Einteilung und ihres Grades verpflichtet sind, wird der Lohn ausbezahlt.
-2 Mitarbeiterinnen und Mitarbeiter, welche die Rekrutenschule oder einen vergleichbaren Dienst absolviert haben und aus beruflichen Gründen, für welche der Kanton
-einzustehen hat, anschliessend keinen Dienst mehr leisten können, haben Anspruch
-auf Rückerstattung des von ihnen bezahlten Wehrpflichtersatzes.
-3 Lohnausfallentschädigungen für Dienstleistungen, während denen der Lohn durch
-den Kanton bezahlt wurde, fallen an den Kanton.
-§ 19
-Lohnzahlung bei Schwangerschaft und Mutterschaft
-1 Den Mitarbeiterinnen wird während Schwangerschafts- und Mutterschaftsurlaub der
-bisherige Lohn während 16 Wochen bezahlt.
+Lohnzahlung bei Militär-, Zivilschutz-, Feuerwehrdienst und zivilem
+Ersatzdienst
+1
+Während Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdienst, zu welchem die Mitarbeiterinnen und Mitarbeiter auf Grund ihrer Einteilung und ihres Grades verpflichtet sind, wird der Lohn ausbezahlt.
 
 6
 
 165.130
-2 Erfolgt die Niederkunft in den ersten 6 Monaten nach Antritt des Anstellungsver-
+2
 
-hältnisses, erhält die Mitarbeiterin die Leistungen des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)
-vom 25. September 1952 1) ausbezahlt, im Minimum aber die Hälfte des Lohns. *
-3 Lohnausfallentschädigungen aus einer staatlichen Mutterschaftsversicherung für die
-Zeit, während welcher der Lohn durch den Kanton bezahlt wurde, fallen an den Kanton.
+Mitarbeiterinnen und Mitarbeiter, welche die Rekrutenschule oder einen vergleichbaren Dienst absolviert haben und aus beruflichen Gründen, für welche der Kanton
+einzustehen hat, anschliessend keinen Dienst mehr leisten können, haben Anspruch
+auf Rückerstattung des von ihnen bezahlten Wehrpflichtersatzes.
+3
+Lohnausfallentschädigungen für Dienstleistungen, während denen der Lohn durch
+den Kanton bezahlt wurde, fallen an den Kanton.
+§ 19
+Lohnzahlung bei Schwangerschaft und Mutterschaft
+1
+Den Mitarbeiterinnen wird während Schwangerschafts- und Mutterschaftsurlaub
+der bisherige Lohn während 16 Wochen bezahlt.
+2
+Erfolgt die Niederkunft in den ersten 6 Monaten nach Antritt des Anstellungsverhältnisses, erhält die Mitarbeiterin die Leistungen des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)
+vom 25. September 1952 2) ausbezahlt, im Minimum aber die Hälfte des Lohns. *
+3
+Lohnausfallentschädigungen aus einer staatlichen Mutterschaftsversicherung für
+die Zeit, während welcher der Lohn durch den Kanton bezahlt wurde, fallen an den
+Kanton.
 § 20
 Urlaub
-1 Der Regierungsrat regelt die Gewährung von bezahltem und unbezahltem Urlaub,
+1
+Der Regierungsrat regelt die Gewährung von bezahltem und unbezahltem Urlaub,
 insbesondere im Zusammenhang mit Personalentwicklungsmassnahmen, externer
 Aus- und Weiterbildung, Elternschaft, ausserschulischer Jugendarbeit oder freiwilligen Leistungen im öffentlichen Dienst.
-2 Er regelt Kurzurlaube wegen Sorge für Kinder, Familienfesten, Todesfällen, Wohnungswechseln, Betreuung kranker Familienangehöriger oder aus anderen wichtigen
+2
+Er regelt Kurzurlaube wegen Sorge für Kinder, Familienfesten, Todesfällen, Wohnungswechseln, Betreuung kranker Familienangehöriger oder aus anderen wichtigen
 persönlichen Gründen.
-3 Urlaub kann an Auflagen und Bedingungen geknüpft werden.
+3
+Urlaub kann an Auflagen und Bedingungen geknüpft werden.
 § 21
 Leistungen im Todesfall
-1 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird an Hinterbliebene, welche die verstorbene Person regelmässig unterstützte, der Lohn für einen weiteren Monat und nach fünf Dienstjahren für zwei weitere Monate, gerechnet vom Todestag an,
-entrichtet. *
-2 Anspruch auf Lohnfortzahlung hat in erster Linie die überlebende Ehepartnerin oder
-der überlebende Ehepartner bzw. die überlebende eingetragene Partnerin oder der
-überlebende eingetragene Partner, in zweiter Linie richtet sich die Anspruchsberechtigung der übrigen regelmässig unterstützten Hinterbliebenen nach den entsprechenden Bestimmungen der Personalvorsorgeeinrichtung, bei der die verstorbene Person
-vor ihrem Ableben versichert war. *
+1
+Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird an Hinterbliebene, welche die verstorbene Person regelmässig unterstützte, der Lohn für einen weiteren
+Monat und nach fünf Dienstjahren für zwei weitere Monate, gerechnet vom Todestag an, entrichtet. *
+2
+Anspruch auf Lohnfortzahlung hat in erster Linie die überlebende Ehepartnerin
+oder der überlebende Ehepartner bzw. die überlebende eingetragene Partnerin oder
+der überlebende eingetragene Partner, in zweiter Linie richtet sich die Anspruchsberechtigung der übrigen regelmässig unterstützten Hinterbliebenen nach den entsprechenden Bestimmungen der Personalvorsorgeeinrichtung, bei der die verstorbene
+Person vor ihrem Ableben versichert war. *
 
-1)
+2)
 
 SR 834.1
 
@@ -276,7 +332,8 @@ SR 834.1
 6. Besondere Personalgruppen
 § 22
 Personalgruppen mit Grundlohn *
-1 Für die folgenden Personalgruppen wird an Stelle des Positions- und Leistungsanteils ein Grundlohn und ein Erfahrungsanteil festgelegt: *
+1
+Für die folgenden Personalgruppen wird an Stelle des Positions- und Leistungsanteils ein Grundlohn und ein Erfahrungsanteil festgelegt: *
 a)
 die vom Volk oder vom Grossen Rat gewählten Richterinnen und Richter;
 b) * …
@@ -284,32 +341,40 @@ c) * …
 d) * …
 e)
 weitere in Anhang II aufgeführte Personalgruppen, bei denen auf Grund der
-besonderen Natur der Arbeitsverhältnisse oder der Tätigkeitsbereiche eine Leistungsbeurteilung nicht sinnvoll ist.
-2 Der Grundlohn wird durch den Grossen Rat in Anhang II festgelegt. Bei positiver
+besonderen Natur der Arbeitsverhältnisse oder der Tätigkeitsbereiche eine
+Leistungsbeurteilung nicht sinnvoll ist.
+2
+Der Grundlohn wird durch den Grossen Rat in Anhang II festgelegt. Bei positiver
 Gesamtbeurteilung kommt ein vom Regierungsrat beziehungsweise von der Justizleitung festgelegter Erfahrungsanteil dazu, welcher höchstens 20 % des Grundlohnes
 betragen kann. *
-3 Parallel zu den periodischen Überprüfungen des Gesamtgefüges nach § 5 Abs. 6 ist
+3
+Parallel zu den periodischen Überprüfungen des Gesamtgefüges nach § 5 Abs. 6 ist
 auch das Gefüge der Grundlöhne der besonderen Personalgruppen zu überprüfen.
 § 23
 Spezialfälle
-1 Für besondere Aufgaben oder wenn spezielle Qualifikationen notwendig sind, kann
+1
+Für besondere Aufgaben oder wenn spezielle Qualifikationen notwendig sind, kann
 der Regierungsrat ausnahmsweise durch öffentlich-rechtlichen Vertrag die Höhe des
 Lohnes in Abweichung vom vorliegenden Dekret festlegen.
-2 Diese Abweichungen sind der zuständigen Kommission des Grossen Rates zur
+2
+Diese Abweichungen sind der zuständigen Kommission des Grossen Rates zur
 Kenntnis zu bringen. Beträgt die Abweichung mehr als 10 % des nach dem Dekret
 möglichen Maximallohnes, so ist vorgängig ihre Stellungnahme einzuholen.
 
 7. Verweisungen aus anderen Erlassen
 § 24
 Verweisungen aus anderen Erlassen
-1 Soweit in anderen Erlassen Löhne mit Teuerungszulagen festgelegt sind, wird die
+1
+Soweit in anderen Erlassen Löhne mit Teuerungszulagen festgelegt sind, wird die
 Höhe der Teuerungszulage jährlich vom Regierungsrat festgelegt.
-2 Sie ist weder höher als die Entwicklung des Indexes der Konsumentenpreise noch
+2
+Sie ist weder höher als die Entwicklung des Indexes der Konsumentenpreise noch
 höher als die Entwicklung der Lohnsumme nach § 11.
-3 Soweit in anderen Erlassen Verweisungen auf das bisherige Dekret über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) 1) vorgesehen
-sind, gelten die Bestimmungen des vorliegenden Dekrets sinngemäss.
+3
+Soweit in anderen Erlassen Verweisungen auf das bisherige Dekret über das
+Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) 3) vorgesehen sind, gelten die Bestimmungen des vorliegenden Dekrets sinngemäss.
 
-1)
+3)
 
 8
 
@@ -319,22 +384,30 @@ AGS. Bd. 7 S. 728; aufgehoben (AGS 1999 S. 408)
 8. Lohnadministration
 § 25
 Auszahlung des Lohnes
-1 Der Lohn wird am Ende eines jeden Monats ausgerichtet.
-2 Der 13. Teil des Jahreslohnes wird Ende Jahr als 13. Monatslohn ausbezahlt. Bei
-Ein- oder Austritt im Laufe des Jahres oder bei unbezahltem Urlaub erfolgt die Auszahlung anteilmässig.
+1
+Der Lohn wird am Ende eines jeden Monats ausgerichtet.
+2
+Der 13. Teil des Jahreslohnes wird Ende Jahr als 13. Monatslohn ausbezahlt. Bei
+Ein- oder Austritt im Laufe des Jahres oder bei unbezahltem Urlaub erfolgt die Aus zahlung anteilmässig.
 § 26
 Abzüge; Lohnrückbehalt
-1 Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Sozial- und Vorsorgeeinrichtungen sowie diejenigen an die obligatorische Kranken- und Unfalltaggeldversicherung werden vom Lohn abgezogen. *
-2 Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für eine bestrittene Forderung aus dem Arbeitsverhältnis kann vom Monatslohn höchstens ein Zehntel, insgesamt jedoch nicht mehr als der Lohn für eine Arbeitswoche zurückbehalten
-werden.
+1
+Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Sozial- und Vorsorgeeinrichtungen sowie diejenigen an die obligatorische Kranken- und Unfalltaggeldversicherung werden vom Lohn abgezogen. *
+2
+Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für eine bestrittene Forderung aus dem Arbeitsverhältnis kann vom Monatslohn höchstens ein
+Zehntel, insgesamt jedoch nicht mehr als der Lohn für eine Arbeitswoche zurückbehalten werden.
 § 27
 Versicherungen
-1…*
-2 Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter gegen die Unfallfolgen.
-3 Die Prämien für die Nichtbetriebsunfallversicherung werden von den Mitarbeitenden getragen. Soweit die Versicherungsprämien von Mitarbeitenden, die anderweitig
+1
+…*
+2
+Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter gegen die Unfallfolgen.
+3
+Die Prämien für die Nichtbetriebsunfallversicherung werden von den Mitarbeitenden getragen. Soweit die Versicherungsprämien von Mitarbeitenden, die anderweitig
 versichert sind, die Prämiensätze des UVG-Versicherers des Kantons übersteigen,
 trägt der Kanton die Differenz. *
-4…*
+4
+…*
 
 9. … *
 § 28 *
@@ -359,21 +432,24 @@ trägt der Kanton die Differenz. *
 10. Änderung von Erlassen
 § 32
 Änderung des Lehrerbesoldungsdekrets I
-1 Das Dekret über das Dienstverhältnis und die Besoldung der Lehrer an öffentlichen
-Schulen (Lehrerbesoldungsdekret I) vom 24. November 1971 1) wird wie folgt geändert:
+1
+Das Dekret über das Dienstverhältnis und die Besoldung der Lehrer an öffentlichen
+Schulen (Lehrerbesoldungsdekret I) vom 24. November 1971 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
 11. Schluss- und Übergangsbestimmungen
 § 33
 Publikation und Inkrafttreten
-1 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar 2000
-in Kraft.
+1
+Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar
+2000 in Kraft.
 § 34
 Aufhebung und Weitergeltung bisherigen Rechts
-1 Auf den 1. Januar 2000 werden die §§ 20 und 40 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November
-1971 2) aufgehoben.
-2 Auf den 1. Mai 2000 werden § 30 des Dekrets über das Dienstverhältnis und die
-Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 3) sowie
+1
+Auf den 1. Januar 2000 werden die §§ 20 und 40 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 5) aufgehoben.
+2
+Auf den 1. Mai 2000 werden § 30 des Dekrets über das Dienstverhältnis und die
+Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 6) sowie
 sämtliche Bestimmungen in kantonalen Besoldungserlassen, welche die Ausrichtung
 einer ordentlichen Dienstalterszulage vorsehen, unter Vorbehalt von § 32 aufgehoben.
 3
@@ -381,22 +457,22 @@ Auf den 1. April 2001 werden aufgehoben:
 a)
 die §§ 18, 19, 21–26, 28, 29, 31–33, 35–39, 41 und 42 sowie die Anhänge 1–3
 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten
-(Besoldungsdekret) vom 24. November 1971 4);
+(Besoldungsdekret) vom 24. November 1971 7);
 b)
-das Dekret über Kinderzulagen an das Staatspersonal und die Lehrerschaft vom
-17. Januar 1989 5);
+das Dekret über Kinderzulagen an das Staatspersonal und die Lehrerschaft
+vom 17. Januar 1989 8);
 c)
-das Dekret über die Besoldung des Polizeikorps vom 24. November 1971 6).
-
-1)
-2)
-
-3)
+das Dekret über die Besoldung des Polizeikorps vom 24. November 1971 9).
 
 4)
-
 5)
+
 6)
+
+7)
+
+8)
+9)
 
 10
 
@@ -412,18 +488,20 @@ AGS Bd. 7 S. 759; Bd. 9 S. 651; Bd. 11 S. 179; Bd. 12 S. 133; Bd. 13 S. 365; Bd.
 459; 1995 S. 215
 
 165.130
-4 Auf den 1. Januar 2002 wird § 43 des Dekrets über das Dienstverhältnis und die
+4
 
-Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 1) aufgehoben.
-5 Auf den 1. Januar 2009 werden § 44 und Anhang 4 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November
-1971 2) aufgehoben.
+Auf den 1. Januar 2002 wird § 43 des Dekrets über das Dienstverhältnis und die
+Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 10) aufgehoben.
+5
+Auf den 1. Januar 2009 werden § 44 und Anhang 4 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 11) aufgehoben.
 § 35 *
 
 …
 
 § 36
 Vollzug
-1 Der Regierungsrat erlässt die Ausführungsbestimmungen.
+1
+Der Regierungsrat erlässt die Ausführungsbestimmungen.
 
 Aarau, 30. November 1999
 
@@ -432,20 +510,21 @@ GLOOR
 Staatsschreiber
 i.V. MEIER
 
-1)
-
-2)
+10)
 
 AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
 153, 459; 1995 S. 215; 1997 S. 71, 297
+11)
 AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
 153, 459; 1995 S. 215; 1997 S. 71, 297
 
 11
 
 165.130
+
 Änderungstabelle - Nach Beschluss
 Beschluss
+30.11.1999
 20.03.2001
 20.03.2001
 24.08.2004
@@ -503,10 +582,13 @@ Beschluss
 06.12.2016
 15.06.2021
 15.06.2021
+14.03.2023
+14.03.2023
 
 12
 
 Inkrafttreten
+01.01.2000
 01.04.2001
 01.04.2001
 01.01.2005
@@ -564,8 +646,11 @@ Inkrafttreten
 01.07.2017
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
 
 Element
+Erlass
 § 14 Abs. 1
 § 22 Abs. 1, lit. c)
 § 10
@@ -623,8 +708,11 @@ Anhang II
 § 21 Abs. 1
 § 27 Abs. 3
 § 27 Abs. 4
+§ 11 Abs. 1
+§ 11 Abs. 2
 
 Änderung
+Erstfassung
 geändert
 aufgehoben
 totalrevidiert
@@ -682,8 +770,11 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
+1999 S. 397
 2001 S. 77
 2001 S. 77
 2004 S. 209
@@ -741,10 +832,14 @@ AGS Fundstelle
 2017/5-14
 2021/18-05
 2021/18-05
+2023/09-03
+2023/09-03
 
 165.130
+
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 2 Abs. 1, lit. c)
 § 2 Abs. 1, lit. d)
 § 2 Abs. 1, lit. e)
@@ -767,6 +862,8 @@ Element
 § 10
 § 11
 § 11
+§ 11 Abs. 1
+§ 11 Abs. 2
 § 12
 § 12 Abs. 1
 § 13 Abs. 1
@@ -804,6 +901,7 @@ Anhang II
 Anhang II
 
 Beschluss
+30.11.1999
 01.06.2010
 01.06.2010
 01.06.2010
@@ -826,6 +924,8 @@ Beschluss
 01.06.2010
 11.01.2005
 01.06.2010
+14.03.2023
+14.03.2023
 23.09.2008
 23.09.2008
 01.06.2010
@@ -863,6 +963,7 @@ Beschluss
 05.06.2012
 
 Inkrafttreten
+01.01.2000
 01.01.2011
 01.01.2011
 01.01.2011
@@ -885,6 +986,8 @@ Inkrafttreten
 01.01.2011
 01.08.2005
 01.01.2011
+01.01.2024
+01.01.2024
 01.01.2009
 01.01.2009
 01.01.2011
@@ -922,6 +1025,7 @@ Inkrafttreten
 01.09.2012
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 eingefügt
@@ -944,6 +1048,8 @@ totalrevidiert
 Titel geändert
 totalrevidiert
 Titel geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -981,6 +1087,7 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+1999 S. 397
 2010/5-09
 2010/5-09
 2010/5-09
@@ -1003,6 +1110,8 @@ AGS Fundstelle
 2010/5-09
 2005 S. 244
 2010/5-09
+2023/09-03
+2023/09-03
 2008 S. 494
 2008 S. 494
 2010/5-09
@@ -1040,6 +1149,10 @@ AGS Fundstelle
 2012/5-05
 
 13
+
+165.130
+
+14
 
 165.130
 
