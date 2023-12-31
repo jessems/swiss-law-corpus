@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/222365/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4184"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Finanz- und
 Kirchendirektion
-Vom 1. Februar 2018 (Stand 1. Juli 2022)
+Vom 1. Februar 2018 (Stand 1. Januar 2024)
 Der Vorsteher der Finanz- und Kirchendirektion des Kantons Basel-Landschaft,
 gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung vom 14. November
 20171) (Vo FHG),
@@ -43,19 +43,16 @@ von wiederkehrenden Ausgaben bis CHF 50'000.– pro Jahr.
 Besondere Zuständigkeiten (§§ 39 Abs. 1 und 41 Abs. 1 Bst. a
 Vo FHG)
 1
-Der Direktionsvorsteher oder die Direktionsvorsteherin ist zuständig für die
-Bewilligung von Ausgaben für die ordentlichen Beiträge an die Landeskirchen
-gemäss § 8c des Kirchengesetzes2).
+Die gebundenen Ausgaben gemäss § 39 Abs. 1 Bst. a, b, c, e, f, k und l der
+Finanzhaushaltsverordnung2) gelten durch die Zahlungsanweisung der finanziellen Prüferin oder des finanziellen Prüfers als bewilligt. *
 2
-Folgende Ausgaben gelten durch die Zahlungsanweisung der finanziellen
-Prüferin oder des finanziellen Prüfers als bewilligt:
-a.
-Ausgaben an die Sozialversicherungsanstalt für den Vollzug von Sozialversicherungen;
-b.
-Ausgaben für die Übernahme der Verlustscheine für die obligatorische
-Krankenpflegeversicherung;
+Für alle anderen gebundenen Ausgaben gemäss § 39 Abs. 1 der Finanzhaushaltsverordnung3) gelten die Zuständigkeiten entsprechend § 1. *
+a. * …
+b. * …
+c. * …
 1) SGS 310.11
-2) SGS 191
+2) SGS 310.11
+3) SGS 310.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,16 +61,13 @@ GS 2018.014
 142.111
 
 2
-c.
-d.
+d. *
 e. *
 f. *
 
-Ausgaben für den eidgenössischen Finanzausgleich;
-Ausgaben für den Steueranteil der Landeskirchen;
-Ausgaben aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen;
-Ausgaben an die Gemeinden für die Vergütung der Kosten in den Bereichen der Unterstützung bedürftiger Personen, der Unterstützung Asylsuchender sowie der Eingliederung bedürftiger Personen entsprechend den
-§§ 31, 32 sowie 34 des Sozialhilfegesetzes (SHG) 3).
+…
+…
+…
 
 § 3
 Zuständigkeit innerhalb der Steuerverwaltung
@@ -105,8 +99,6 @@ Publikation (§ 48 Abs. 3 Vo FHG)
 1
 Dieses Reglement sowie dessen Änderungen sind in den Gesetzessammlungen zu publizieren.
 
-3) SGS 850
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.014
@@ -115,8 +107,8 @@ GS 2018.014
 
 3
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -190,7 +182,7 @@ GS 2019.010
 
 01.07.2022
 
-§ 2 Abs. 2, lit. e.
+§ 2 Abs. 2, Bst. e.
 
 geändert
 
@@ -200,11 +192,91 @@ GS 2022.071
 
 01.07.2022
 
-§ 2 Abs. 2, lit. f.
+§ 2 Abs. 2, Bst. f.
 
 eingefügt
 
 GS 2022.071
+
+11.01.2024
+
+01.01.2024
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2024.001
+
+11.01.2024
+
+01.01.2024
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2024.001
+
+11.01.2024
+
+01.01.2024
+
+§ 2 Abs. 2, Bst. a.
+
+aufgehoben
+
+GS 2024.001
+
+11.01.2024
+
+01.01.2024
+
+§ 2 Abs. 2, Bst. b.
+
+aufgehoben
+
+GS 2024.001
+
+11.01.2024
+
+01.01.2024
+
+§ 2 Abs. 2, Bst. c.
+
+aufgehoben
+
+GS 2024.001
+
+11.01.2024
+
+01.01.2024
+
+§ 2 Abs. 2, Bst. d.
+
+aufgehoben
+
+GS 2024.001
+
+11.01.2024
+
+01.01.2024
+
+§ 2 Abs. 2, Bst. e.
+
+aufgehoben
+
+GS 2024.001
+
+11.01.2024
+
+01.01.2024
+
+§ 2 Abs. 2, Bst. f.
+
+aufgehoben
+
+GS 2024.001
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -217,7 +289,7 @@ GS 2018.014
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -245,7 +317,67 @@ geändert
 
 GS 2018.071
 
-§ 2 Abs. 2, lit. e.
+§ 2 Abs. 1
+
+11.01.2024
+
+01.01.2024
+
+geändert
+
+GS 2024.001
+
+§ 2 Abs. 2
+
+11.01.2024
+
+01.01.2024
+
+geändert
+
+GS 2024.001
+
+§ 2 Abs. 2, Bst. a.
+
+11.01.2024
+
+01.01.2024
+
+aufgehoben
+
+GS 2024.001
+
+§ 2 Abs. 2, Bst. b.
+
+11.01.2024
+
+01.01.2024
+
+aufgehoben
+
+GS 2024.001
+
+§ 2 Abs. 2, Bst. c.
+
+11.01.2024
+
+01.01.2024
+
+aufgehoben
+
+GS 2024.001
+
+§ 2 Abs. 2, Bst. d.
+
+11.01.2024
+
+01.01.2024
+
+aufgehoben
+
+GS 2024.001
+
+§ 2 Abs. 2, Bst. e.
 
 01.07.2022
 
@@ -255,7 +387,17 @@ geändert
 
 GS 2022.071
 
-§ 2 Abs. 2, lit. f.
+§ 2 Abs. 2, Bst. e.
+
+11.01.2024
+
+01.01.2024
+
+aufgehoben
+
+GS 2024.001
+
+§ 2 Abs. 2, Bst. f.
 
 01.07.2022
 
@@ -264,6 +406,16 @@ GS 2022.071
 eingefügt
 
 GS 2022.071
+
+§ 2 Abs. 2, Bst. f.
+
+11.01.2024
+
+01.01.2024
+
+aufgehoben
+
+GS 2024.001
 
 §4
 
