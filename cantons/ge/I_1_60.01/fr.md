@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231811/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 1er janvier 2024
 
 Règlement d’application de la loi
 sur le tourisme
@@ -25,7 +25,7 @@ du 22 décembre 1993
 (Entrée en vigueur : 1er janvier 1994)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi sur le tourisme, du 24 juin 1993 (ci-après : la loi)
+vu la loi sur le tourisme, du 24 juin 1993 (ci-après : la loi),
 arrête :
 
 Titre I
@@ -70,7 +70,7 @@ promotion touristique. Les milieux du tourisme comprennent notamment les secteur
 restauration, du voyage, du commerce et des autres secteurs de l'économie genevoise concernés par la
 promotion touristique.(24)
 5 La notion d'experts de la promotion comprend les personnes ayant exercé des activités relatives à
-l'organisation d'événements, au développement de la notoriété et de l’image ou à la diffusion d'informations. (24)
+l'organisation d'événements, au développement de la notoriété et de l’image ou à la diffusion d'informations.(24)
 Art. 4(24)
 
 Rapport de gestion
@@ -155,7 +155,7 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 2 La taxe de promotion du tourisme fait l'objet de taxations différenciées selon le secteur géographique, à
 
 l'exception des activités économiques visées par l'article 26, alinéa 3 du présent règlement. (11)
-3 Le périmètre du secteur A figure sur les plans annexés au présent règlement et qui en font partie intégrante. (1)
+3 Le périmètre du secteur A figure sur les plans annexés au présent règlement et qui en font partie intégrante.(1)
 4 Le secteur B comprend le reste du canton de Genève (y compris Céligny).
 5 Lorsque la limite du secteur A se recoupe avec une voie publique, les deux côtés de celle-ci sont inclus dans
 ce secteur.
@@ -186,7 +186,7 @@ Taxe de promotion du tourisme
 
 Art. 24(1) Assujettissement
 1 Sont assujettis à la taxe de promotion du tourisme en fonction de leur localisation géographique ceux qui
-exercent une activité économique incluse dans la liste de l'article 26, alinéas 2 et 3. (11)
+exercent une activité économique incluse dans la liste de l'article 26, alinéas 2 et 3.(11)
 2 Les établissements principaux et les succursales sont assujettis et taxés séparément, chaque établissement
 ou succursale faisant l’objet d’une taxation selon les caractéristiques qui lui sont propres. (11)
 Art. 25(11)
@@ -362,9 +362,7 @@ a) Zone A
 750 fr.
 b) Zone B
 400 fr.
-Art. 27(11)
-
-Coefficients de pondération
+Art. 27(11) Coefficients de pondération
 Taille de l’entreprise ou de la succursale
 Le montant de la taxe de base est multiplié par les coefficients suivants, en fonction de l'effectif du personnel
 de l'entreprise ou de la succursale concernée :
@@ -447,11 +445,10 @@ Principes
 
 Art. 30(11) Rôle des débiteurs
 L'autorité de perception établit les rôles des débiteurs des différentes taxes perçues.
-Art. 31(11) Collaboration
-En vue de la perception de la taxe de promotion du tourisme, les autorités communales de taxation en matière
-de taxe professionnelle et toutes les autorités cantonales délivrant des autorisations d'exploiter ou gérant le
-registre des entreprises transmettent à l'autorité compétente la liste des débiteurs de taxes et l'effectif de leur
-personnel, avant le 30 novembre de chaque année, pour l'exercice suivant.
+Art. 31(33) Collaboration
+En vue de la perception de la taxe de promotion du tourisme, toutes les autorités cantonales délivrant des
+autorisations d'exploiter ou gérant le registre des entreprises transmettent à l'autorité compétente la liste des
+débiteurs de taxes et l'effectif de leur personnel, avant le 30 novembre de chaque année, pour l'exercice suivant.
 
 Chapitre II
 
@@ -491,12 +488,14 @@ Sommation
 La sommation prévue à l’article 29, alinéa 1, de la loi est adressée au débiteur qui n’a pas retourné les formules
 ou fourni les renseignements et pièces justificatives nécessaires dans les délais impartis, par pli recommandé
 et à ses frais.
+Art. 36
+
+Taxation d’office
 Source SILGENEVE PUBLIC, 6
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
-Art. 36
-Taxation d’office
 1 Si le débiteur n'a pas donné suite à la sommation dans le délai fixé ou s'il a refusé de fournir des indications
+
 ou justificatifs demandés, l'autorité de perception procède à la taxation d’office sur la base de tous les indices
 concluants dont il a connaissance.(11)
 2 Dans ce cas, la taxation est définitive pour une année et n’est susceptible d’aucun recours, à moins que le
@@ -515,16 +514,13 @@ Dispositions finales et transitoires
 Art. 37
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 1994.
-Art. 38(16)
-
-Dispositions transitoires
+Art. 38(16) Dispositions transitoires
 Modifications du 6 juin 1994
 1 Les nouveaux taux prévus à l’article 14 du présent règlement s’appliquent aux factures émises depuis l’entrée
 en vigueur de la modification.
 Modifications du 24 juillet 2013
 2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et
 dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand Conseil et du Conseil d’Etat.
-Annexes
 
 RSG
 
@@ -534,17 +530,18 @@ I 1 60.01 R d’application de la loi sur le
 tourisme
 Modifications :
 1. n. : 12/6, 36A;
-n.t. : 8, 12/2-3, 13/2-3, 14, 16/1 phr. 1,
-24,
-26-27, 38
+n.t. : 8, 12/2, 12/3, 13/2, 13/3, 14, 16/1
+phr. 1, 24, 26, 27, 38
 2. n.t. : 26/3 3°
 3. n.t. : 2/2; a. : 2/3
 4. n.t. : 28/1
 5. n.t. : 10
-6. n.t. : 14/2, section 1 du chap. III du titre
-IV, 16/1a-c, 17/3, 19/2, 20/3, 26/2-4
-7. n.t. : 14/1-2, 26/2-4; a. : 38/1
-8. n.t. : 14/1-2, 26/2-4
+6. n.t. : 14/2, section 1 du chap. III du
+titre IV, 16/1a, 16/1b, 16/1c, 17/3, 19/2,
+20/3, 26/2, 26/3, 26/4
+7. n.t. : 14/1, 14/2, 26/2, 26/3, 26/4; a. :
+38/1
+8. n.t. : 14/1, 14/2, 26/2, 26/3, 26/4
 9. n.t. : rectification selon 7C/1, B 2 05 (1,
 2, 31)
 10. n.t. : 7/b
@@ -555,6 +552,9 @@ n.t. : 1, 6, 9, 10, titre IV, 12 (note), 12/1,
 chap. II du titre V, 32/1, 33/1, 33/3, 34,
 36/1;
 a. : 2, chap. II du titre IV, chap. III du titre
+IV, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
+23, 24/2, 24/3 (d. : 24/4 >> 24/2), 25, 36A
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -583,10 +583,12 @@ vigueur
 01.07.2000
 
 22.11.2000
+
+01.01.2001
+
 21.11.2001
 30.05.2006
 
-01.01.2001
 01.01.2002
 30.05.2006
 
@@ -596,12 +598,12 @@ vigueur
 01.01.2007
 01.01.2007
 
+18.05.2010
+
+18.05.2010
 Source SILGENEVE PUBLIC, 7
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
-IV, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
-23, 24/2, 24/3 (d. : 24/4 >> 24/2), 25, 36A
-12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 13. n.t. : rectification selon 7C/1, B 2 05
 (6 (note), 6/1)
 14. n.t. : 10/1
@@ -634,11 +636,10 @@ a. : 9
 31. n.t. : 27/a, 27/b, 27/c, 27/d, 27/e, 27/f,
 27A/4
 32. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+33. n.t. : 31
 
-18.05.2010
 31.08.2010
 
-18.05.2010
 31.08.2010
 
 27.07.2011
@@ -694,7 +695,9 @@ a. : 9
 01.01.2023
 
 29.08.2023
+20.12.2023
 
 29.08.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 8
