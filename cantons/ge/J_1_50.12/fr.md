@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.12"
 title: "Contrat-type de travail des jeunes gens au pair majeurs"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225231/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31306"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 1er janvier 2024
 
 Contrat-type de travail des jeunes
 gens au pair majeurs
@@ -110,12 +110,12 @@ Salaire mensuel x
 Salaire mensuel x
 12
 13
-3 120,00 fr.
+3 161,60 fr.
 
-2 880,00 fr.
+2 918,40 fr.
 
 Salaire horaire
-24,00 fr.(5)
+24,32 fr.(6)
 
 2 Le salaire en espèces est versé pendant les heures de travail au plus tard le dernier jour du mois ou, si ce
 
@@ -266,7 +266,8 @@ Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe
-Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
+Les normes AVS sont tirées de l'article 11 RAVS
+(https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/fr#a11)
 Au 1er janvier 2013, les montants sont les suivants :
 Par jour
 
@@ -287,8 +288,6 @@ relations collectives de travail
 b. ad 17/2g : le Jeûne genevois est fixé au
 jeudi qui suit le premier dimanche du
 mois de septembre (loi additionnelle à la
-loi du 28.12.1821 sur les jours de fête
-légale et les jours fériés du 10.05.1844)
 
 3,50 fr.
 10,00 fr.
@@ -309,6 +308,8 @@ vigueur
 Source SILGENEVE PUBLIC, 4
 
 rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
+loi du 28.12.1821 sur les jours de fête
+légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 12/1
 2. n.t. : intitulé du CTT;
@@ -316,6 +317,7 @@ a. : 9/2, 9/3 (d. : 9/4-5 >> 9/2-3)
 3. n.t. : 5/1, 12/2, 16/1; a. : 10/3
 4. n. : 9/4, 18/5; n.t. : 9/1, 12
 5. n.t. : 9/1, 18/1 phr. 1, 18/1b, 18/4, 18/5
+6. n.t. : 9/1
 
 18.12.2012
 13.05.2016
@@ -326,9 +328,11 @@ a. : 9/2, 9/3 (d. : 9/4-5 >> 9/2-3)
 16.04.2018
 17.12.2021
 15.12.2022
+14.11.2023
 
 01.07.2018
 01.01.2022
 01.01.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 5
