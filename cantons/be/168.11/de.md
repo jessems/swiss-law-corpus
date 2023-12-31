@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.11"
 title: "Kantonales Anwaltsgesetz"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210621/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22190"
 format: "pdf"
 ---
@@ -14,16 +14,15 @@ format: "pdf"
 168.11
 
 Kantonales Anwaltsgesetz (KAG)
-vom 28.03.2006 (Stand 01.12.2021)
+vom 28.03.2006 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 14 und 34 des Bundesgesetzes vom 23. Juni 2000 über die
-Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA 1)),
+Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA1)),
 beschliesst:
 
 1 Anwaltspatent, Anwaltsprüfung und Prüfungsgespräch
-Art. 1
-Patenterteilung und Berufsbezeichnung
+Art. 1 Patenterteilung und Berufsbezeichnung
 1
 Wer die Anwaltsprüfung bestanden hat und die persönlichen Voraussetzungen nach Artikel 8 Absatz 1 Buchstaben a und b BGFA erfüllt, erhält vom Obergericht das Anwaltspatent.
 2
@@ -31,8 +30,7 @@ Wer die Anwaltsprüfung bestanden hat und die persönlichen Voraussetzungen nach
 Das Anwaltspatent berechtigt zur Führung der Berufsbezeichnungen «Anwältin» bzw. «Anwalt», «Rechtsanwältin» bzw. «Rechtsanwalt » und «avocate»
 bzw. «avocat». Zugelassen ist auch die Berufsbezeichnung «Fürsprecherin»
 bzw. «Fürsprecher».
-Art. 2
-Zulassung zur Anwaltsprüfung
+Art. 2 Zulassung zur Anwaltsprüfung
 1
 Zur Anwaltsprüfung wird zugelassen, wer
 a
@@ -44,8 +42,7 @@ die Schweiz die gegenseitige Anerkennung vereinbart hat, erworben hat
 und
 eine praktische Ausbildung absolviert hat.
 
-Art. 3
-Prüfungskommission
+Art. 3 Prüfungskommission
 1
 Die Anwaltsprüfung wird von einer Prüfungskommission durchgeführt, die
 auch über das Bestehen der Prüfung entscheidet. Die Präsidentin oder der
@@ -66,10 +63,8 @@ SR 935.61
 
 3
 
-Das Verfahren vor der Prüfungskommission richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG2)).
-Art. 4
-Verordnung über die Anwaltsprüfung
+Das Verfahren vor der Prüfungskommission richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG2)).
+Art. 4 Verordnung über die Anwaltsprüfung
 1
 Der Regierungsrat regelt durch Verordnung
 a
@@ -90,8 +85,7 @@ die Zusammensetzung der Prüfungskommission,
 die Wahl der Mitglieder der Prüfungskommission,
 weitere Befugnisse der Präsidentin oder des Präsidenten der Prüfungskommission.
 
-Art. 5
-Eignungsprüfung und Prüfungsgespräch
+Art. 5 Eignungsprüfung und Prüfungsgespräch
 1
 Die Prüfungskommission führt die Eignungsprüfung nach Artikel 31 BGFA
 und das Gespräch zur Prüfung der beruflichen Fähigkeiten nach Artikel 32
@@ -107,8 +101,7 @@ Gegenstand und Durchführung der Prüfung,
 die Prüfungsgebühren,
 die Entschädigung der Prüferinnen und Prüfer.
 
-Art. 6
-Rechtsmittel
+Art. 6 Rechtsmittel
 1
 Gegen Verfügungen der Prüfungskommission und gegen Verfügungen ihrer
 Präsidentin oder ihres Präsidenten kann beim Verwaltungsgericht Beschwerde
@@ -127,8 +120,7 @@ BSG 155.21
 168.11
 
 2 Parteivertretung
-Art. 7
-Anwaltsmonopol
+Art. 7 Anwaltsmonopol
 1
 Zur Parteivertretung vor Zivil- und Strafgerichten sowie vor Verwaltungsjustizbehörden ist berechtigt, wer im Anwaltsregister des Kantons Bern eingetragen
 ist oder Freizügigkeit nach dem BGFA geniesst.
@@ -136,8 +128,7 @@ ist oder Freizügigkeit nach dem BGFA geniesst.
 
 Vorbehalten bleiben besondere Vorschriften in Gesetzen und Dekreten, die
 eine Ausnahme vom Anwaltsmonopol vorsehen.
-Art. 8
-Praktikantinnen und Praktikanten
+Art. 8 Praktikantinnen und Praktikanten
 1
 Anwältinnen und Anwälte können die Praktikantinnen und Praktikanten, denen sie die für die Anwaltsprüfung verlangte praktische Ausbildung vermitteln,
 zur Parteivertretung ermächtigen.
@@ -159,13 +150,11 @@ Bei Pflichtverletzung kann die Anwaltsaufsichtsbehörde der Praktikantin oder
 dem Praktikanten das Recht zur Parteivertretung entziehen. *
 
 3 Berufsregeln
-Art. 9
-Berufsregeln, Berufsgeheimnis
+Art. 9 Berufsregeln, Berufsgeheimnis
 1
 Für die zur Parteivertretung berechtigten Anwältinnen und Anwälte gelten die
 Berufsregeln und das Berufsgeheimnis nach dem BGFA.
-Art. 10 *
-Berufshaftpflichtversicherung
+Art. 10 * Berufshaftpflichtversicherung
 1
 Die Berufshaftpflichtversicherung muss folgende Anforderungen erfüllen:
 a
@@ -185,14 +174,12 @@ ausgesetzt wird oder nicht mehr den gesetzlichen Anforderungen entspricht.
 Die Höhe der Versicherungssumme entspricht mindestens den Vorgaben
 von Artikel 12 Buchstabe f BGFA.
 
-Art. 11
-Aufbewahrung der Akten
+Art. 11 Aufbewahrung der Akten
 1
 Anwältinnen und Anwälte haben die Akten während zehn Jahren aufzubewahren.
 
 4 Anwaltsaufsichtsbehörde *
-Art. 12
-Zuständigkeit
+Art. 12 Zuständigkeit
 1
 Die Anwaltsaufsichtsbehörde ist zuständig für *
 a
@@ -203,8 +190,7 @@ die Führung des Anwaltsregisters und der EU/EFTA-Anwaltsliste,
 die Disziplinaraufsicht,
 den Entscheid über die Befreiung vom Berufsgeheimnis.
 
-Art. 13
-Zusammensetzung
+Art. 13 Zusammensetzung
 1
 Die Anwaltsaufsichtsbehörde besteht aus der oder dem Vorsitzenden sowie
 acht Mitgliedern und acht Ersatzmitgliedern. *
@@ -221,16 +207,14 @@ Ersatzmitglieder.
 
 Das Sekretariat wird vom Obergericht geführt.
 
-Art. 14
-Wahl
+Art. 14 Wahl
 1
 Wahlbehörde ist das Obergericht.
 2
 
 Die im Anwaltsregister eingetragenen Mitglieder und Ersatzmitglieder werden
 auf Vorschlag des Bernischen Anwaltsverbandes gewählt.
-Art. 15
-Amtsdauer
+Art. 15 Amtsdauer
 1
 Die Amtsdauer beträgt vier Jahre; zweimalige Wiederwahl ist möglich.
 2
@@ -241,8 +225,7 @@ Ersatzwahlen werden für den Rest der Amtsdauer vorgenommen.
 
 168.11
 
-Art. 16
-Besetzung
+Art. 16 Besetzung
 1
 Zur Behandlung einzelner Geschäfte setzt sich die Anwaltsaufsichtsbehörde
 jeweils aus der oder dem Vorsitzenden und der erforderlichen Anzahl Mitglieder zusammen, die in gleicher Zahl aus Richterinnen und Richtern und aus
@@ -262,32 +245,27 @@ c
 in Dreierbesetzung in den übrigen Fällen.
 3
 Die oder der Vorsitzende bestimmt die Besetzung des Spruchkörpers.
-Art. 17
-Beratung, Beschlussfassung
+Art. 17 Beratung, Beschlussfassung
 1
 Die Anwaltsaufsichtsbehörde entscheidet in geheimer Beratung. *
 2
 
 Sie kann Entscheide auf dem Zirkulationsweg fassen, sofern nicht ein Mitglied
 Beratung in einer Sitzung verlangt.
-Art. 18
-Schweigepflicht
+Art. 18 Schweigepflicht
 1
 Die Mitglieder der Anwaltsaufsichtsbehörde haben über das Verfahren Stillschweigen zu bewahren. *
-Art. 19
-Information der Öffentlichkeit
+Art. 19 Information der Öffentlichkeit
 1
 Die Anwaltsaufsichtsbehörde kann, sofern es das öffentliche Interesse gebietet, die Öffentlichkeit über ein Verfahren unterrichten. *
-Art. 20
-Gebühren, Parteikostenersatz
+Art. 20 Gebühren, Parteikostenersatz
 1
 Der Regierungsrat regelt durch Verordnung die Gebühren der Anwaltsaufsichtsbehörde. *
 2
 
 Es besteht im Rahmen von Artikel 36 Anspruch auf Parteikostenersatz. Die
 Bemessung richtet sich nach Artikel 41.
-Art. 21
-Verfahren
+Art. 21 Verfahren
 1
 Soweit dieses Gesetz keine Vorschrift enthält, richtet sich das Verfahren vor
 der Anwaltsaufsichtsbehörde nach den Bestimmungen des Gesetzes über die
@@ -297,15 +275,13 @@ Verwaltungsrechtspflege. *
 
 6
 
-Art. 22
-Rechtsmittel
+Art. 22 Rechtsmittel
 1
 Gegen Verfügungen der Anwaltsaufsichtsbehörde kann Beschwerde beim
 Verwaltungsgericht geführt werden. *
 
 5 Anwaltsregister
-Art. 23
-Gesuch um Eintragung
+Art. 23 Gesuch um Eintragung
 1
 Gesuche um Eintragung in das Anwaltsregister sind schriftlich an die Anwaltsaufsichtsbehörde zu richten.
 2
@@ -332,8 +308,7 @@ Anforderungen von Artikel 10 erfüllt.
 4
 Die Unterlagen gemäss Absatz 3 Buchstaben b bis d dürfen nicht älter als
 drei Monate sein.
-Art. 24
-Eintragung
+Art. 24 Eintragung
 1
 Die Anwaltsaufsichtsbehörde verfügt die Eintragung in das Anwaltsregister,
 wenn sie festgestellt hat, dass *
@@ -351,8 +326,7 @@ Kenntnisnahme zuzustellen.
 
 168.11
 
-Art. 25
-Hinweis im Geschäftsverkehr
+Art. 25 Hinweis im Geschäftsverkehr
 1
 Die im Anwaltsregister eingetragenen Anwältinnen und Anwälte verwenden
 im Geschäftsverkehr den Hinweis «Eingetragen im Anwaltsregister des
@@ -363,28 +337,24 @@ kantonalen oder schweizerischen Anwaltsverband.
 
 Während der Dauer eines Berufsausübungsverbotes darf der Hinweis auf den
 Registereintrag nicht verwendet werden.
-Art. 26
-Meldepflicht
+Art. 26 Meldepflicht
 1
 Die Anwältinnen und Anwälte melden ohne Verzug jede Änderung der registrierten Daten der Anwaltsaufsichtsbehörde. *
-Art. 27
-Löschung
+Art. 27 Löschung
 1
 Wenn eine Voraussetzung für den Registereintrag nicht mehr erfüllt ist, verfügt die Anwaltsaufsichtsbehörde die Löschung. *
 2
 
 Gerichte, Verwaltungs- und Strafverfolgungsbehörden melden Vorfälle der
 Anwaltsaufsichtsbehörde, wenn diese die Löschung der Anwältin oder des Anwalts aus dem Anwaltsregister zur Folge haben könnten. *
-Art. 28
-Veröffentlichung
+Art. 28 Veröffentlichung
 1
 Die Eintragung und die Löschung einer Anwältin oder eines Anwalts im Anwaltsregister werden im kantonalen Amtsblatt veröffentlicht. *
 2
 
 Die Namen und Geschäftsadressen der im Anwaltsregister eingetragenen Anwältinnen und Anwälte werden veröffentlicht. Für die Veröffentlichung im Internet trifft die Anwaltsaufsichtsbehörde die technischen und organisatorischen
 Massnahmen für den sicheren Betrieb. *
-Art. 29
-Kosten
+Art. 29 Kosten
 1
 Die Kosten für das Verfahren vor der Anwaltsaufsichtsbehörde trägt die Anwältin oder der Anwalt. *
 
@@ -406,8 +376,7 @@ die Anwältinnen und Anwälte ihre Berechtigung zur Ausübung des Anwaltsberufes
 Die Artikel 26 bis 29 gelten sinngemäss.
 
 7 Disziplinaraufsicht
-Art. 31
-Aufsicht
+Art. 31 Aufsicht
 1
 Der Aufsicht der Anwaltsaufsichtsbehörde unterstehen Anwältinnen und Anwälte für ihre Tätigkeit im Kanton Bern, wenn sie zur Parteivertretung gemäss
 Artikel 7 Absatz 1 berechtigt sind. *
@@ -416,8 +385,7 @@ Artikel 7 Absatz 1 berechtigt sind. *
 Der Aufsicht der Anwaltsaufsichtsbehörde unterstehen die im Anwaltsregister
 des Kantons Bern eingetragenen Anwältinnen und Anwälte für ihre Tätigkeit in
 einem anderen Kanton, sofern dessen Aufsichtsbehörde ihre Zuständigkeit ablehnt. *
-Art. 32
-Anzeige, Meldung und Einleitung von Amtes wegen
+Art. 32 Anzeige, Meldung und Einleitung von Amtes wegen
 1
 Vorfälle, die ein Einschreiten gegen eine Anwältin oder einen Anwalt als erforderlich erscheinen lassen, können der Anwaltsaufsichtsbehörde angezeigt werden. *
 2
@@ -430,8 +398,7 @@ Berufspflichten verletzen könnten, richtet sich nach Artikel 15 BGFA. *
 4
 
 Die Anwaltsaufsichtsbehörde kann das Verfahren auch von Amtes wegen einleiten. *
-Art. 33
-Eröffnung des Disziplinarverfahrens
+Art. 33 Eröffnung des Disziplinarverfahrens
 1
 Vor der Eröffnung eines Disziplinarverfahrens holt die oder der Vorsitzende
 der Anwaltsaufsichtsbehörde in der Regel eine Stellungnahme zu den Vorwürfen bei der Anwältin oder dem Anwalt ein. *
@@ -448,13 +415,11 @@ abgesehen werden. *
 
 Von der Eröffnung eines Disziplinarverfahrens kann die Anwaltsaufsichtsbehörde ebenfalls absehen, wenn aufgrund der Stellungnahme der Anwältin oder
 des Anwalts offensichtlich ist, dass keine Verletzung von Berufsregeln vorliegt. *
-Art. 34
-Feststellung des Sachverhalts
+Art. 34 Feststellung des Sachverhalts
 1
 Die Feststellung des Sachverhalts erfolgt nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege. Die oder der Vorsitzende kann die
 Beweisaufnahme Mitgliedern der Anwaltsaufsichtsbehörde übertragen. *
-Art. 35
-Verfahrenskosten
+Art. 35 Verfahrenskosten
 1
 Die Verfahrenskosten werden der Anwältin oder dem Anwalt auferlegt, soweit
 eine Verletzung der Berufsregeln festgestellt wird.
@@ -470,8 +435,7 @@ der Anwältin oder dem Anwalt, sofern sie oder er das Verfahren mutwillig
 oder grobfahrlässig veranlasst oder dessen Durchführung in rechtlich vorwerfbarer Weise erschwert hat,
 der anzeigenden Person, sofern sie mutwillig oder grobfahrlässig gehandelt hat.
 
-Art. 36
-Parteikostenersatz und Parteientschädigung
+Art. 36 Parteikostenersatz und Parteientschädigung
 1
 Wird eine Verletzung der Berufsregeln festgestellt, hat die Anwältin oder der
 Anwalt weder Anspruch auf Parteikostenersatz noch auf Parteientschädigung.
@@ -498,15 +462,13 @@ Die anzeigende Person kann zur Bezahlung des Parteikostenersatzes oder
 der Parteientschädigung verpflichtet werden, wenn sie mutwillig oder grobfahrlässig gehandelt hat.
 
 8 Befreiung vom Berufsgeheimnis
-Art. 37
-Gesuch
+Art. 37 Gesuch
 1
 Die Anwältin oder der Anwalt kann die Anwaltsaufsichtsbehörde schriftlich um
 Befreiung vom Berufsgeheimnis ersuchen, wenn die Auftraggeberin oder der
 Auftraggeber die Einwilligung nicht erteilt oder diese nicht eingeholt werden
 kann. *
-Art. 38
-Befreiung
+Art. 38 Befreiung
 1
 Die Anwaltsaufsichtsbehörde verfügt die Befreiung vom Berufsgeheimnis,
 wenn das Interesse der Anwältin oder des Anwalts an der Offenbarung wesentlich höher ist als das Interesse der Auftraggeberin oder des Auftraggebers an
@@ -519,15 +481,13 @@ einem gegen sie oder ihn geführten Straf- oder Disziplinarverfahren zu verteidi
 3
 
 Kann die Einwilligung nicht eingeholt werden, entscheidet die Anwaltsaufsichtsbehörde unter Berücksichtigung des mutmasslichen Willens der Auftraggeberin oder des Auftraggebers. *
-Art. 39
-Kosten
+Art. 39 Kosten
 1
 Die Verfahrenskosten werden der unterliegenden Partei auferlegt, es sei
 denn, die besonderen Umstände rechtfertigten eine andere Verlegung.
 
 9 Honorar und Parteikostenersatz
-Art. 40
-Honorar
+Art. 40 Honorar
 1
 Für das Honorar der Anwältin oder des Anwalts ist die Vereinbarung mit der
 Auftraggeberin oder dem Auftraggeber massgebend.
@@ -545,8 +505,7 @@ anwendbar. Die wirtschaftlichen Verhältnisse der Auftraggeberin oder des Auftra
 Die Pflicht der Anwältin oder des Anwalts, die Auftraggeberin oder den Auftraggeber über die Grundsätze der Rechnungsstellung aufzuklären und über
 die Höhe des geschuldeten Honorars zu informieren, richtet sich nach Artikel
 12 Buchstabe i BGFA.
-Art. 41
-Parteikostenersatz
+Art. 41 Parteikostenersatz
 1
 Der Regierungsrat regelt durch Verordnung die Tarifordnung für die Bemessung des Parteikostenersatzes durch die Gerichte und Verwaltungsjustizbehörden.
 2
@@ -570,23 +529,30 @@ sich der Parteikostenersatz ohne Rücksicht auf den Streitwert nach der Bedeutun
 Der Parteikostenersatz kann von der Höhe des Honorars abweichen.
 
 10 Amtlich bestellte Anwältinnen und Anwälte
-Art. 42 *
-Entschädigung
+Art. 42 * Entschädigung
 1
-Der Kanton bezahlt den amtlich bestellten Anwältinnen und Anwälten eine
-angemessene Entschädigung, die sich nach dem gebotenen Zeitaufwand bemisst und höchstens dem Honorar gemäss der Tarifordnung für den Parteikostenersatz (Art. 41) entspricht. Bei der Festsetzung des gebotenen Zeitaufwands sind die Bedeutung der Streitsache und die Schwierigkeit des Prozesses zu berücksichtigen. Auslagen und Mehrwertsteuer werden zusätzlich entschädigt.
+Der Kanton bezahlt den amtlich bestellten Anwältinnen und Anwälten sowie
+den Anwältinnen und Anwälten, die für die ersten Einvernahmen bestellt worden sind (Art. 159 der Schweizerischen Strafprozessordnung vom 5. Oktober
+2007 [Strafprozessordnung, StPO]3)), eine angemessene Entschädigung, die
+sich nach dem gebotenen Zeitaufwand bemisst und höchstens dem Honorar
+gemäss der Tarifordnung für den Parteikostenersatz (Art. 41) entspricht. Bei
+der Festsetzung des gebotenen Zeitaufwands sind die Bedeutung der Streitsache und die Schwierigkeit des Prozesses zu berücksichtigen. Auslagen und
+Mehrwertsteuer werden zusätzlich entschädigt. *
 2
 
 In Zivilrechtssachen und in verwaltungsrechtlichen Klageverfahren mit bestimmtem Streitwert sowie in Fällen, in denen bedeutende vermögensrechtliche Interessen zu wahren sind, kann die Entschädigung um höchstens einen
 Drittel erhöht werden.
-3
+3)
 
-Die Aufwendungen für die Erlangung des Rechts auf unentgeltliche Rechtspflege sind nach den gleichen Regeln zu entschädigen. *
+SR 312.0
 
 168.11
 
 12
 
+3
+
+Die Aufwendungen für die Erlangung des Rechts auf unentgeltliche Rechtspflege sind nach den gleichen Regeln zu entschädigen. *
 4
 
 Der Regierungsrat regelt den Stundenansatz durch Verordnung. Dieser beträgt mindestens 190 Franken und höchstens 260 Franken.
@@ -598,7 +564,8 @@ Die Entschädigung wird durch Urteil oder Verfügung festgesetzt.
 
 Die Gemeinden entschädigen die amtlich bestellten Anwältinnen und Anwälte
 in Verfahren vor den Gemeindebehörden nach den gleichen Grundsätzen.
-Art. 42a * Nachforderungsrecht
+Art. 42a *
+Nachforderungsrecht
 1
 Die Anwältin oder der Anwalt darf von der Klientschaft kein Honorar fordern.
 2
@@ -611,8 +578,7 @@ Tarifordnung für den Parteikostenersatz (Art. 41) ergibt. *
 
 Das Honorar gemäss Absatz 2 wird durch Urteil oder Verfügung festgesetzt.
 
-Art. 43 *
-Rechtsmittel
+Art. 43 * Rechtsmittel
 1
 Der Rechtsschutz gegen Entscheide über die Höhe der Entschädigung richtet
 sich nach dem jeweils anwendbaren Prozessrecht.
@@ -641,16 +607,13 @@ sich im Geschäftsverkehr fälschlicherweise als im Anwaltsregister eingetragen 
 168.11
 
 12 Übergangs- und Schlussbestimmungen
-Art. 45
-Führung der Berufsbezeichnung
+Art. 45 Führung der Berufsbezeichnung
 1
 Wer zum Zeitpunkt des Inkrafttretens dieses Gesetzes das bernische Fürsprecherpatent besitzt, ist auch zur Führung der Berufsbezeichnungen «Anwältin» bzw. «Anwalt» und «Rechtsanwältin» bzw. «Rechtsanwalt» berechtigt.
-Art. 46
-Zulassung zur Anwaltsprüfung für Notarinnen und Notare
+Art. 46 Zulassung zur Anwaltsprüfung für Notarinnen und Notare
 1
 Wer das bernische Notariatspatent nach den bis zum 31. Dezember 1994 geltenden Bestimmungen erworben hat, wird zur Anwaltsprüfung zugelassen.
-Art. 47
-Änderung von Erlassen
+Art. 47 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -662,59 +625,51 @@ Folgende Erlasse werden geändert:
 7.
 8.
 
-Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 1)):
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG4)):
 Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
-Zivil- und Strafsachen (GOG2)):
-Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG 3)):
-Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO 4) ):
-Gesetz vom 15. März 1995 über das Strafverfahren (StrV 5) ):
-Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG6) ):
-Staatsbeitragsgesetz vom 16. September 1992 (StBG 7)):
-Gesetz vom 3. Oktober 1965 über die Enteignung 8):
+Zivil- und Strafsachen (GOG5)):
+Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG6)):
+Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO7) ):
+Gesetz vom 15. März 1995 über das Strafverfahren (StrV8) ):
+Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG9) ):
+Staatsbeitragsgesetz vom 16. September 1992 (StBG10)):
+Gesetz vom 3. Oktober 1965 über die Enteignung11):
 
-Art. 48
-Aufhebung von Erlassen
+Art. 48 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
 2.
+4)
 
 Gesetz vom 6. Februar 1984 über die Fürsprecher (FG) (BSG 168.11),
 Dekret vom 6. November 1973 über die Anwaltsgebühren (BSG 168.81).
 
-1)
-
 BSG 155.21
 Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
 Staatsanwaltschaft; BSG 161.1
-Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
-BSG 641.1
-BSG 711.0
-
-2)
-
-3)
-4)
-
-5)
-
 6)
-
+Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
 7)
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
 8)
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+9)
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+10)
+BSG 641.1
+11)
+BSG 711.0
+5)
 
 168.11
 
 14
 
-Art. 49
-Inkrafttreten
+Art. 49 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 2007 in Kraft.
 
@@ -966,19 +921,23 @@ Beschluss
 20.11.2012
 20.11.2012
 08.03.2021
+14.06.2022
 
 16
 Inkrafttreten
 01.06.2013
 01.06.2013
 01.12.2021
+01.01.2024
 
 Element
 Art. 42 Abs. 3
 Art. 42a Abs. 2
 Art. 28 Abs. 1
+Art. 42 Abs. 1
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -987,6 +946,7 @@ BAG-Fundstelle
 13-23
 13-23
 21-094
+23-061
 
 17
 
@@ -1033,9 +993,9 @@ Art. 37 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 3
 Art. 42
+Art. 42 Abs. 1
 Art. 42 Abs. 3
 Art. 42a
-Art. 42a Abs. 2
 
 Beschluss
 28.03.2006
@@ -1077,9 +1037,9 @@ Beschluss
 09.06.2010
 09.06.2010
 09.06.2010
+14.06.2022
 20.11.2012
 09.06.2010
-20.11.2012
 
 Inkrafttreten
 01.01.2007
@@ -1121,9 +1081,9 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2024
 01.06.2013
 01.01.2011
-01.06.2013
 
 Änderung
 Erstfassung
@@ -1166,8 +1126,8 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
+eingefügt
 
 BAG-Fundstelle
 06-94
@@ -1209,33 +1169,38 @@ BAG-Fundstelle
 10-115
 10-115
 10-115
+23-061
 13-23
 10-115
-13-23
 
 168.11
 Element
+Art. 42a Abs. 2
 Art. 43
 Titel T1
 Art. T1-1
 
 18
 Beschluss
+20.11.2012
 09.06.2010
 09.06.2010
 09.06.2010
 
 Inkrafttreten
+01.06.2013
 01.01.2011
 01.01.2011
 01.01.2011
 
 Änderung
 geändert
+geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+13-23
 10-115
 10-115
 10-115
