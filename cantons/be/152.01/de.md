@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224147/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.01.2023)
+vom 20.06.1995 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -25,8 +25,7 @@ beschliesst:
 1 Regierung
 1.1 Regierungsrat
 1.1.1 Allgemeines
-Art. 1
-Auftrag
+Art. 1 Auftrag
 1
 Der Regierungsrat erfüllt die ihm durch Verfassung und Gesetz übertragenen
 Aufgaben. Er leitet, plant und koordiniert das dazu erforderliche staatliche Handeln und sorgt für den Vollzug.
@@ -34,8 +33,7 @@ Aufgaben. Er leitet, plant und koordiniert das dazu erforderliche staatliche Han
 
 Er besteht aus sieben Mitgliedern.
 
-Art. 2
-Regierungsobliegenheiten
+Art. 2 Regierungsobliegenheiten
 1
 Der Regierungsrat besorgt seine Obliegenheiten, indem er insbesondere
 a
@@ -63,8 +61,7 @@ eines Mitglieds des Regierungsrates.
 
 2
 
-Art. 2a *
-Richtlinien der Regierungspolitik
+Art. 2a * Richtlinien der Regierungspolitik
 1
 Der Regierungsrat hält die Zielsetzungen und Strategien seiner Politik jeweils
 zu Beginn einer Legislaturperiode in den Richtlinien der Regierungspolitik fest.
@@ -89,28 +86,25 @@ Die Richtlinien der Regierungspolitik werden mit dem Aufgaben- und Finanzplan, m
 abgestimmt.
 
 1.1.2 Organisation und Verfahren
-Art. 3
-Grundsatz
+Art. 3 Grundsatz
 1
 Der Regierungsrat trifft grundlegende und wichtige Entscheide im Kollegium.
-Art. 4
-Verhandlungen
+Art. 4 Verhandlungen
 1
 Der Regierungsrat versammelt sich, so oft die Geschäfte es erfordern.
-Er führt zu Fragen von weitreichender Bedeutung besondere Aussprachen
-und Klausurtagungen durch.
 2
 
+Er führt zu Fragen von weitreichender Bedeutung besondere Aussprachen
+und Klausurtagungen durch.
 3
 
 Jedes Mitglied des Regierungsrates kann jederzeit die Einberufung einer Sitzung verlangen.
+4
+
 Wenn die Umstände es erfordern, kann der Regierungsrat Geschäfte in Form
 von Telefon- oder Videokonferenzen oder mit anderen Mitteln wie schriftlich in
 Form eines Zirkulationsverfahrens verhandeln. *
-4
-
-Art. 5
-Beschlussfassung
+Art. 5 Beschlussfassung
 1
 Zur gültigen Verhandlung müssen wenigstens vier Mitglieder des Regierungsrates teilnehmen. *
 
@@ -118,10 +112,10 @@ Zur gültigen Verhandlung müssen wenigstens vier Mitglieder des Regierungsrates
 
 152.01
 
-Der Regierungsrat entscheidet mit Stimmenmehrheit. Ein Beschluss muss,
-um gültig zu sein, wenigstens die Stimmen von drei Mitgliedern auf sich vereinigen. Stimmenthaltung ist nicht zulässig. *
 2
 
+Der Regierungsrat entscheidet mit Stimmenmehrheit. Ein Beschluss muss,
+um gültig zu sein, wenigstens die Stimmen von drei Mitgliedern auf sich vereinigen. Stimmenthaltung ist nicht zulässig. *
 3
 
 Die Regierungspräsidentin oder der Regierungspräsident stimmt mit. Bei
@@ -130,8 +124,7 @@ Stimmengleichheit zählt ihre oder seine Stimme doppelt.
 
 …*
 
-Art. 6
-Ausstand
+Art. 6 Ausstand
 1
 Die Vorschriften des Personalgesetzes1) und des Gesetzes über die Verwaltungsrechtspflege2) über den Ausstand gelten sinngemäss auch für Mitglieder
 des Regierungsrates.
@@ -139,30 +132,25 @@ des Regierungsrates.
 
 Die Mitwirkung in einem Organ einer juristischen Person von Amtes wegen
 stellt keinen Ausstandsgrund dar.
-Art. 7
-Information
+Art. 7 Information
 1
-Der Regierungsrat informiert nach den Grundsätzen der Verfassung 3) und des
-Informationsgesetzes4).
+Der Regierungsrat informiert und kommuniziert nach den Grundsätzen der
+Kantonsverfassung3) sowie des Gesetzes vom 2. November 1993 über die Information und die Medienförderung (IMG)4). *
 2
 
 Die Verhandlungen des Regierungsrates sind nicht öffentlich.
 
-Art. 8
-Stellvertretung
+Art. 8 Stellvertretung
 1
 Die Mitglieder des Regierungsrates vertreten sich gegenseitig.
-Art. 9
-Regierungsausschüsse
+Art. 9 Regierungsausschüsse
 1
 Der Regierungsrat kann für bestimmte Aufgabenbereiche Ausschüsse aus
 seiner Mitte bilden. Diese bestehen in der Regel aus drei Mitgliedern.
-Art. 10
-Delegierte
+Art. 10 Delegierte
 1
 Der Regierungsrat kann für bestimmte, zeitlich begrenzte Aufgaben Delegierte einsetzen.
-Art. 11
-Repräsentationskredit
+Art. 11 Repräsentationskredit
 1
 Der Regierungsrat verfügt über einen Repräsentationskredit. Dessen Höhe
 wird jährlich im Voranschlag festgelegt.
@@ -181,14 +169,12 @@ BSG 107.1
 4
 
 1.1.3 Regierungspräsidentin oder Regierungspräsident
-Art. 12
-Amtsdauer
+Art. 12 Amtsdauer
 1
 Die Regierungspräsidentin oder der Regierungspräsident wird vom Grossen
 Rat für eine einjährige Amtsdauer gewählt. Eine sofortige Wiederwahl ist nicht
 zulässig.
-Art. 13
-Funktionen
+Art. 13 Funktionen
 1
 Die Regierungspräsidentin oder der Regierungspräsident
 a
@@ -200,29 +186,27 @@ c
 bereitet die Verhandlungen des Regierungsrates vor.
 2
 Sie oder er kann jederzeit Abklärungen über bestimmte Angelegenheiten anordnen und dem Regierungsrat geeignete Massnahmen vorschlagen.
-Art. 14
-Vertretung
+Art. 14 Vertretung
 1
 Die Vizepräsidentin oder der Vizepräsident unterstützt und entlastet die Regierungspräsidentin oder den Regierungspräsidenten in allen Funktionen und
 übernimmt im Verhinderungsfall die Stellvertretung.
-Die Wahl erfolgt nach den Vorschriften über die Wahl der Regierungspräsidentin oder des Regierungspräsidenten.
 2
 
+Die Wahl erfolgt nach den Vorschriften über die Wahl der Regierungspräsidentin oder des Regierungspräsidenten.
 3
 
 Die neue Regierungspräsidentin oder der neue Regierungspräsident kann im
 Einvernehmen mit der Gesamtbehörde die abtretende Präsidentin oder den abtretenden Präsidenten ermächtigen, ein in der abgelaufenen Amtsdauer begonnenes Geschäft weiterzuführen.
-Art. 15
-Präsidialentscheide
+Art. 15 Präsidialentscheide
 1
 In Fällen besonderer Dringlichkeit ordnet die Regierungspräsidentin oder der
 Regierungspräsident vorsorgliche Massnahmen an. Ist eine Verhandlung des
 Regierungsrates nicht möglich, so entscheidet sie oder er an dessen Stelle. *
+2
+
 Die Regierungspräsidentin oder der Regierungspräsident kann im weiteren
 ausnahmsweise für den Regierungsrat entscheiden, falls die Erledigungsweise
 nicht zweifelhaft sein kann.
-2
-
 3
 
 Präsidialentscheide gemäss den Absätzen 1 und 2 müssen dem Regierungsrat ohne Verzug nachträglich zur Kenntnisnahme unterbreitet werden. *
@@ -231,12 +215,12 @@ Präsidialentscheide gemäss den Absätzen 1 und 2 müssen dem Regierungsrat ohn
 
 152.01
 
-Der Regierungsrat kann Geschäfte förmlicher Natur abschliessend an die Regierungspräsidentin oder den Regierungspräsidenten delegieren.
 4
 
+Der Regierungsrat kann Geschäfte förmlicher Natur abschliessend an die Regierungspräsidentin oder den Regierungspräsidenten delegieren.
+
 1.1.4 Mitglieder des Regierungsrates
-Art. 16
-Eid oder Gelübde *
+Art. 16 Eid oder Gelübde *
 1
 Die Mitglieder des Regierungsrates haben nach der Neu- oder Wiederwahl
 den Eid oder das Gelübde vor dem Grossen Rat abzulegen. *
@@ -244,15 +228,14 @@ den Eid oder das Gelübde vor dem Grossen Rat abzulegen. *
 
 …*
 
-Art. 17 *
-Nebenbeschäftigung
+Art. 17 * Nebenbeschäftigung
 1
 Die Mitglieder des Regierungsrates dürfen unter Vorbehalt der folgenden Bestimmungen weder ein anderes Amt des Kantons oder einer Gemeinde bekleiden noch einen anderen Beruf oder ein Gewerbe ausüben.
+2
+
 Sie dürfen mit Genehmigung des Regierungsrates Verwaltungsorganen
 wirtschaftlicher oder gemeinnütziger Unternehmungen und Organisationen
 angehören, wenn es im Interesse des Kantons nötig ist. Der Regierungsrat informiert über die Tätigkeiten im Geschäftsbericht.
-2
-
 3
 
 In den letzten sechs Monaten vor dem Ausscheiden aus dem Amt dürfen Mitglieder des Regierungsrates mit Genehmigung des Regierungsrates eine
@@ -266,12 +249,12 @@ Sämtliche Entschädigungen aus solcher Tätigkeit stehen dem Kanton zu. *
 5
 
 Der Entscheid des Regierungsrates über die Genehmigung ist kantonal letztinstanzlich.
-Art. 17a * Wahl in die Bundesversammlung
+Art. 17a *
+Wahl in die Bundesversammlung
 1
 Mitglieder des Regierungsrates, die in die Bundesversammlung gewählt werden, scheiden spätestens sechs Monate nach Antritt ihres parlamentarischen
 Mandats aus dem Regierungsamt aus.
-Art. 18
-Verfolgungsprivileg
+Art. 18 Verfolgungsprivileg
 1
 Die strafrechtliche Verfolgung eines Mitglieds des Regierungsrates wegen
 Verbrechen oder Vergehen im Amt bedarf der Ermächtigung durch den
@@ -300,30 +283,28 @@ erfüllt Stabsaufgaben für den Grossen Rat nach Massgabe des Grossratsgesetzes.
 
 2 Verwaltung
 2.1 Allgemeines
-Art. 20
-Organisation
+Art. 20 Organisation
 1
 Die kantonale Verwaltung besteht aus der Zentralverwaltung und der dezentralen kantonalen Verwaltung. *
 2
 
 Zur kantonalen Verwaltung gehören ferner regionale Verwaltungseinheiten
 nach Massgabe des Gesetzes.
-Die Erfüllung kantonaler Aufgaben kann nach Massgabe der Verfassung Privaten und Institutionen ausserhalb der Verwaltung übertragen werden.
 3
 
+Die Erfüllung kantonaler Aufgaben kann nach Massgabe der Verfassung Privaten und Institutionen ausserhalb der Verwaltung übertragen werden.
 4
 
 Der Regierungsrat sorgt im Rahmen von Verfassung, Gesetz und Dekret für
 eine zweckmässige Verwaltungsorganisation. Er passt sie veränderten Voraussetzungen an. *
-Art. 21
-Aufgabenzuteilung
+Art. 21 Aufgabenzuteilung
 1
 Der Grosse Rat regelt in einem Dekret die Kernaufgaben der Direktionen und
 der Staatskanzlei und legt darin die Bezeichnungen der Direktionen fest. *
-Er beachtet bei der Zuteilung von Zuständigkeitsbereichen und Aufgaben an
-die Direktionen insbesondere folgende Kriterien: *
 1a
 
+Er beachtet bei der Zuteilung von Zuständigkeitsbereichen und Aufgaben an
+die Direktionen insbesondere folgende Kriterien: *
 a
 b
 c
@@ -336,24 +317,24 @@ sachliche und politische Ausgewogenheit unter den Direktionen.
 
 152.01
 
-Der Regierungsrat bestimmt im Rahmen des Dekrets nach Absatz 1 die Aufgaben der Staatskanzlei, der Direktionen sowie der Ämter und der ihnen
-gleichgestellten Organisationseinheiten. *
 1b
 
+Der Regierungsrat bestimmt im Rahmen des Dekrets nach Absatz 1 die Aufgaben der Staatskanzlei, der Direktionen sowie der Ämter und der ihnen
+gleichgestellten Organisationseinheiten. *
 2
 
 Er kann die Zuteilung der einzelnen Aufgaben innerhalb der Ämter und der ihnen gleichgestellten Organisationseinheiten an das zuständige Mitglied des
 Regierungsrates (Direktorin, Direktor) übertragen. *
-Art. 21a * Abschluss von Programmvereinbarungen mit dem Bund
+Art. 21a *
+Abschluss von Programmvereinbarungen mit dem Bund
 1
 Für den Abschluss von Programmvereinbarungen mit dem Bund ist der Regierungsrat zuständig.
+2
+
 Der Regierungsrat hört vor dem Abschluss einer Programmvereinbarung die
 Gemeinden oder deren Interessenverbände an, wenn kommunale Interessen
 berührt werden.
-2
-
-Art. 22 *
-Leistungsvereinbarungen
+Art. 22 * Leistungsvereinbarungen
 1
 Die Direktionen und die Staatskanzlei führen die ihnen unterstellten Ämter
 und gleichgestellte Organisationseinheiten grundsätzlich mit Leistungsvereinbarungen, welche insbesondere die Definition der Produkte und den Saldo der
@@ -362,21 +343,19 @@ Produkte festlegen.
 
 Der Regierungsrat regelt Inhalt und Periodizität der Leistungsvereinbarung
 durch Verordnung.
-Art. 23
-Führung
+Art. 23 Führung
 1
 Der Regierungsrat ist verantwortlich für die Führung der Verwaltung. Er sorgt
 für eine rechtmässige, bürgernahe und wirkungsvolle Verwaltungstätigkeit.
-Jedes Mitglied des Regierungsrates führt eine Direktion unter seiner politischen Verantwortung.
 2
 
+Jedes Mitglied des Regierungsrates führt eine Direktion unter seiner politischen Verantwortung.
 3
 
 Die Staatsschreiberin oder der Staatsschreiber führt die Staatskanzlei als
 Stabs- und Verbindungsstelle des Grossen Rates und des Regierungsrates.
 Sie oder er vertritt die Geschäfte der Staatskanzlei vor dem Grossen Rat.
-Art. 24 *
-Führungsgrundsätze und Führungsinstrumente
+Art. 24 * Führungsgrundsätze und Führungsinstrumente
 1
 Der Regierungsrat beachtet die Grundsätze der
 a
@@ -414,13 +393,12 @@ sorgen für die Vermeidung von unnötigem Verwaltungsaufwand.
 
 2.2 Zentralverwaltung
 2.2.1 Allgemeines
-Art. 25
-Gliederung und Bezeichnung *
+Art. 25 Gliederung und Bezeichnung *
 1
 Die Zentralverwaltung besteht aus sieben Direktionen und der Staatskanzlei.
-Die Direktionen und die Staatskanzlei gliedern sich in Ämter und ihnen gleichgestellte Organisationseinheiten. *
 2
 
+Die Direktionen und die Staatskanzlei gliedern sich in Ämter und ihnen gleichgestellte Organisationseinheiten. *
 2a
 
 Der Regierungsrat bezeichnet die Ämter und die ihnen gleichgestellten Organisationseinheiten durch Verordnung. *
@@ -428,18 +406,19 @@ Der Regierungsrat bezeichnet die Ämter und die ihnen gleichgestellten Organisat
 
 …*
 
-Art. 25a * Direktionen
+Art. 25a *
+Direktionen
 1
 Jede Direktion verfügt über ein Generalsekretariat.
 2
 
 Der Regierungsrat kann die nähere Organisation der Ämter und der ihnen
 gleichgestellten Organisationseinheiten an das zuständige Mitglied des Regierungsrates (Direktorin, Direktor) übertragen.
-Art. 25b * Staatskanzlei
+Art. 25b *
+Staatskanzlei
 1
 Innerhalb der kantonalen Verwaltung hat die Staatskanzlei die gleiche Stellung wie eine Direktion.
-Art. 26
-Generalsekretärin oder Generalsekretär
+Art. 26 Generalsekretärin oder Generalsekretär
 1
 Die Generalsekretärin oder der Generalsekretär wirkt als Stabschefin oder
 Stabschef bei der Führung der Direktion mit.
@@ -448,10 +427,11 @@ Stabschef bei der Führung der Direktion mit.
 
 152.01
 
+2
+
 Die Direktorin oder der Direktor kann sich in Kommissionen des Grossen Rats
 mit deren Einverständnis durch die Generalsekretärin, den Generalsekretär
 oder durch eine andere direktunterstellte Person vertreten lassen.
-2
 
 2.2.2 … *
 Art. 27–34 *
@@ -459,24 +439,22 @@ Art. 27–34 *
 …
 
 2.2.3 Planung, Koordination und externes Fachwissen
-Art. 35
-Grundsätze
+Art. 35 Grundsätze
 1
 Der Regierungsrat sorgt für eine frühzeitige und wirksame Abstimmung der
 Tätigkeiten unter den Direktionen und der Staatskanzlei.
+2
+
 Er kann für die Behandlung koordinationsbedürftiger Geschäfte besondere
 Koordinationsstellen, Konferenzen, Arbeitsgruppen und Projektorganisationen
 einsetzen.
-2
-
 3
 
 Die Staatskanzlei plant und koordiniert die direktionsübergreifenden Geschäfte, sofern dafür nicht eine Direktion zuständig ist.
-Im übrigen sorgen alle Beteiligten von sich aus für eine rechtzeitige gegenseitige Information und geeignete Koordination der Verwaltungstätigkeit.
 4
 
-Art. 36
-Mitberichte
+Im übrigen sorgen alle Beteiligten von sich aus für eine rechtzeitige gegenseitige Information und geeignete Koordination der Verwaltungstätigkeit.
+Art. 36 Mitberichte
 1
 Sind mehrere Direktionen oder Stabsstellen an einem Geschäft beteiligt oder
 interessiert, so führt die hauptverantwortliche Stelle ein Mitberichtsverfahren
@@ -485,13 +463,12 @@ durch.
 
 Die für die Finanzen zuständige Direktion nimmt nach Massgabe der Finanzhaushaltsgesetzgebung Stellung zu Geschäften, die den Finanzhaushalt
 betreffen. *
-Art. 37
-Externes Fachwissen
+Art. 37 Externes Fachwissen
 1
 Der Regierungsrat, die Direktionen und die Staatskanzlei können Sachverständige beiziehen, die nicht der kantonalen Verwaltung angehören.
-Sie können Kommissionen mit Sachverständigen oder Vertretungen bestimmter Bevölkerungsgruppen einsetzen. In jeder Kommission sind beide Geschlechter wenn möglich zu mindestens 30 Prozent vertreten.
 2
 
+Sie können Kommissionen mit Sachverständigen oder Vertretungen bestimmter Bevölkerungsgruppen einsetzen. In jeder Kommission sind beide Geschlechter wenn möglich zu mindestens 30 Prozent vertreten.
 3
 
 Die spezifischen Bedürfnisse der französischsprachigen Minderheit werden
@@ -508,10 +485,10 @@ Art. 38
 2
 
 Das Kantonsgebiet wird in folgende 26 Amtsbezirke eingeteilt: Aarberg, Aarwangen, Bern, Biel, Büren, Burgdorf, Courtelary, Erlach, Fraubrunnen, Frutigen, Interlaken, Konolfingen, Laupen, Moutier, La Neuveville, Nidau, Niedersimmental, Oberhasli, Obersimmental, Saanen, Schwarzenburg, Seftigen, Signau, Thun, Trachselwald, Wangen.
-Die Zugehörigkeit der Gemeinden zu einem Amtsbezirk und die offizielle
-Schreibweise ihrer Namen werden im Anhang 1 umschrieben. *
 3
 
+Die Zugehörigkeit der Gemeinden zu einem Amtsbezirk und die offizielle
+Schreibweise ihrer Namen werden im Anhang 1 umschrieben. *
 4
 
 Der Regierungsrat nimmt die infolge der Bildung, der Aufhebung oder des Zusammenschlusses von Gemeinden nötigen Anpassungen im Anhang vor. Er
@@ -520,19 +497,18 @@ passt den Anhang an, wenn er die Änderung eines Gemeindenamens genehmigt. *
 
 …*
 
-Art. 39 *
-
-…
+Art. 39 * …
 
 2.4 Dezentrale kantonale Verwaltung *
-Art. 39a * Verwaltungsregionen und Verwaltungskreise
+Art. 39a *
+Verwaltungsregionen und Verwaltungskreise
 1
 Die Verwaltungsregionen und die Verwaltungskreise sind die ordentlichen dezentralen Verwaltungseinheiten des Kantons.
+2
+
 Eine Verwaltungsregion umfasst einen oder mehrere Verwaltungskreise und
 legt die Zuständigkeitsgebiete für die Grundbuchführung und die Durchführung
 von Schuldbetreibungen und Konkursen fest. *
-2
-
 3
 
 Das Kantonsgebiet wird wie folgt in fünf Verwaltungsregionen und in die entsprechenden Verwaltungskreise eingeteilt:
@@ -553,10 +529,10 @@ Verwaltungsregion Oberland: Verwaltungskreise Thun, ObersimmentalSaanen, Frutige
 
 152.01
 
-Die Zugehörigkeit der Gemeinden zu einem Verwaltungskreis wird in Anhang
-2 umschrieben.
 4
 
+Die Zugehörigkeit der Gemeinden zu einem Verwaltungskreis wird in Anhang
+2 umschrieben.
 5
 
 Der Regierungsrat nimmt die infolge der Bildung, der Aufhebung oder des Zusammenschlusses von Gemeinden nötigen Anpassungen im Anhang vor. Er
@@ -565,12 +541,12 @@ passt den Anhang an, wenn er die Änderung eines Gemeindenamens genehmigt. *
 
 …*
 
-Art. 39b * Aufgaben der Verwaltungsregionen und -kreise
+Art. 39b *
+Aufgaben der Verwaltungsregionen und -kreise
 1
 Die Aufgaben der Behörden der Verwaltungsregionen und Verwaltungskreise
 werden durch die besondere Gesetzgebung bestimmt.
-Art. 40 *
-Amtssprache in der Verwaltungsregion Seeland
+Art. 40 * Amtssprache in der Verwaltungsregion Seeland
 1
 In der zweisprachigen Verwaltungsregion Seeland und im zweisprachigen
 Verwaltungskreis Biel/Bienne richtet sich die Sprache nach der am Verfahren
@@ -605,8 +581,7 @@ Gesetzgebung über die Finanzkontrolle. *
 
 3 Verschiedene Bestimmungen
 3.1 Vernehmlassungsverfahren und Rechtsetzung
-Art. 41
-Vernehmlassungsverfahren
+Art. 41 Vernehmlassungsverfahren
 1
 Der Regierungsrat beschliesst über die Einleitung eines Vernehmlassungsverfahrens. Die Durchführung ist Sache der zuständigen Direktion oder der
 Staatskanzlei.
@@ -614,21 +589,21 @@ Staatskanzlei.
 
 Der Regierungsrat bezeichnet die Behörden und Organisationen, die in jedem
 Vernehmlassungsverfahren anzuhören sind. Die Direktionen und die Staatskanzlei bestimmen, wer in ihrem Fachbereich zusätzlich anzuhören ist.
-Behörden, Organisationen und Einzelpersonen, die nicht zum Adressatenkreis gehören, werden auf Ersuchen mit den Vernehmlassungsunterlagen bedient.
 3
 
+Die Vernehmlassungsunterlagen und die Stellungnahmen werden im Internet
+veröffentlicht. Davon ausgenommen sind die Stellungnahmen der Direktionen
+und der Staatskanzlei. *
 4
 
-Die Eingaben können bei der zuständigen Stelle der Direktion oder der
-Staatskanzlei eingesehen werden.
-Art. 42
-Wahrung der Gemeindeautonomie
+…*
+
+Art. 42 Wahrung der Gemeindeautonomie
 1
 Der Regierungsrat prüft bei allen Rechtsetzungsgeschäften, die er dem
 Grossen Rat unterbreitet, und bei allen Verordnungen, die er erlässt, ob den
 Gemeinden ein möglichst weiter Handlungsspielraum gewährt wird.
-Art. 43
-Verordnungen der Direktionen
+Art. 43 Verordnungen der Direktionen
 1
 Die Direktionen können ausnahmsweise durch Gesetz zum Erlass von Verordnungen ermächtigt werden, sofern die Regelung
 a
@@ -640,26 +615,25 @@ rasch wechselnden Verhältnissen unterworfen ist oder
 von untergeordneter Bedeutung ist.
 2
 Ämter der kantonalen Verwaltung dürfen keine Verordnungen erlassen.
-Art. 44 *
-Versuchsverordnungen
+Art. 44 * Versuchsverordnungen
 1
 Der Regierungsrat kann Versuchsverordnungen erlassen, wenn
 a
 b
 c
+d
 
 die Regelungen zur Erprobung neuer oder veränderter Aufgaben oder
 neuer Formen, Abläufe und Organisationsformen des Verwaltungshandelns dienen;
 die Verordnung im Rahmen eines begleiteten Pilotprojekts oder Reformvorhabens erlassen wird,
 der Versuch einem Controlling und einer Evaluation unterliegt,
+die Verordnung für eine Dauer von höchstens fünf Jahren erlassen wird.
 
 13
-d
 2
 
 152.01
 
-die Verordnung für eine Dauer von höchstens fünf Jahren erlassen wird.
 Die Versuchsverordnungen enthalten Bestimmungen über
 
 a
@@ -677,27 +651,25 @@ die Geltungsdauer.
 Versuchsverordnungen können Bestimmungen enthalten, die im Rahmen des
 kantonalen Verfassungsrechts, interkantonaler Vereinbarungen und des Bundesrechts von kantonalen Gesetzen abweichen. Die für den Versuch ausser
 Kraft gesetzten Gesetzesbestimmungen sind in der Verordnung einzeln aufzuführen.
-Der Regierungsrat informiert und dokumentiert den Grossen Rat umgehend
-über den Erlass von Versuchsverordnungen.
 4
 
+Der Regierungsrat informiert und dokumentiert den Grossen Rat umgehend
+über den Erlass von Versuchsverordnungen.
 5
 
 Der Grosse Rat kann auf Antrag des Regierungsrates eine Versuchsverordnung einmal um höchstens drei Jahre verlängern.
 
 3.2 Unvereinbarkeiten, Verwandtschaft und Schwägerschaft
-Art. 45
-Unvereinbarkeiten
+Art. 45 Unvereinbarkeiten
 1
 Eine Person darf nicht gleichzeitig zwei Funktionen bekleiden, welche
+die Verfassung als unvereinbar bezeichnet (Art. 68 Abs. 1 und 2 KV5)),
+im Bereich der kantonalen Verwaltung zueinander im Verhältnis der unmittelbaren Über- und Unterordnung stehen.
+
 a
 b
 
-die Verfassung als unvereinbar bezeichnet (Art. 68 Abs. 1 und 2 KV 1)),
-im Bereich der kantonalen Verwaltung zueinander im Verhältnis der unmittelbaren Über- und Unterordnung stehen.
-
-Art. 46
-Verwandtschaft und Schwägerschaft
+Art. 46 Verwandtschaft und Schwägerschaft
 1
 Im Regierungsrat dürfen nicht gleichzeitig Einsitz nehmen
 a
@@ -712,7 +684,8 @@ eingetragener Partnerschaft.
 2
 Ebensowenig dürfen die in Absatz 1 genannten Personen gleichzeitig Stellen
 in der kantonalen Verwaltung bekleiden, die zueinander im Verhältnis der unmittelbaren Über- und Unterordnung stehen.
-1)
+
+5)
 
 BSG 101.1
 
@@ -721,8 +694,7 @@ BSG 101.1
 14
 
 3.3 Vertretungen
-Art. 47
-Vertretung vor Gerichten
+Art. 47 Vertretung vor Gerichten
 1
 Sofern der Regierungsrat im Einzelfall keine andere Regelung trifft, wird der
 Kanton vor kantonalen und eidgenössischen Gerichten und Rechtsmittelinstanzen durch Organe oder Bevollmächtigte der Staatskanzlei oder jener Direktion
@@ -732,31 +704,31 @@ vertreten, in deren Aufgabenbereich der Streitgegenstand fällt.
 Die Annahme eines Vergleichs oder die Erklärung des Abstandes bedürfen
 der Zustimmung der zuständigen Direktion oder der Staatskanzlei im Rahmen
 ihrer Ausgabenbefugnisse. Bei höheren Beträgen entscheidet der Regierungsrat endgültig.
-Art. 48
-Kantonsvertreterinnen und Kantonsvertreter
+Art. 48 Kantonsvertreterinnen und Kantonsvertreter
 1
 Die Interessen des Kantons in Organen von juristischen Personen und Aufsichtskommissionen werden von besonderen Vertreterinnen oder Vertretern
 wahrgenommen, soweit es die Gesetzgebung vorsieht oder der Regierungsrat
 es in begründeten Fällen beschliesst. Bei subventionierten Institutionen besteht
 in der Regel keine besondere Vertretung.
-Die Vertreterinnen oder Vertreter setzen sich für eine wirksame Aufgabenerfüllung, die Einhaltung der gesetzlichen Vorschriften sowie für eine sparsame
-und wirtschaftliche Betriebsführung ein.
 2
 
+Die Vertreterinnen oder Vertreter setzen sich für eine wirksame Aufgabenerfüllung, die Einhaltung der gesetzlichen Vorschriften sowie für eine sparsame
+und wirtschaftliche Betriebsführung ein.
 3
 
 Sie werden durch den Regierungsrat gewählt. Er kann diese Befugnis an die
 Direktionen oder die Staatskanzlei übertragen.
 
 3.4 Qualitätssicherung *
-Art. 48a * Grundsatz
+Art. 48a *
+Grundsatz
 1
 Die Direktionen stellen die Qualität der Verwaltungstätigkeit der ihnen unterstellten Organisationseinheiten sicher.
+2
+
 Sie können Qualitätssicherungssysteme einrichten und in begründeten Fällen
 einzelne Organisationseinheiten oder Abläufe durch anerkannte Institutionen
 zertifizieren lassen.
-2
-
 3
 
 Der Regierungsrat kann das Nähere durch Verordnung regeln.
@@ -765,18 +737,19 @@ Der Regierungsrat kann das Nähere durch Verordnung regeln.
 
 152.01
 
-Art. 48b * Befragungen
+Art. 48b *
+Befragungen
 1
 Die Direktionen und Ämter können zur Qualitätssicherung und zur Leistungsbeurteilung Befragungen der Bevölkerung, der Empfängerinnen und Empfänger staatlicher Leistungen sowie des Personals durchführen oder durch Dritte
 durchführen lassen.
-Art. 48c * Benchmarking
+Art. 48c *
+Benchmarking
 1
 Die Direktionen und Ämter können zur Beurteilung der Leistungen bzw. der
 Dienstleistungsqualität der Verwaltung Leistungsvergleiche innerhalb der
 Kantonsverwaltung und mit Amtsstellen anderer Verwaltungen durchführen
 oder sich an Leistungsvergleichen, die durch Dritte durchgeführt werden, beteiligen.
 Art. 48d *
-
 Bearbeitung von Personendaten bei der Nutzung der elektronischen Infrastruktur
 1
 Für die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur der kantonalen Verwaltung oder der im Auftrag des Kantons
@@ -784,12 +757,8 @@ betriebenen elektronischen Infrastruktur anfallen, gelten die Bestimmungen von
 Artikel 12a bis 12e des Personalgesetzes sinngemäss auch für Daten von Personen, die nicht Angestellte oder Behördenmitglieder des Kantons sind.
 
 4 Schlussbestimmungen
-Art. 49 *
-
-…
-
-Art. 50
-Verordnungen des Regierungsrates
+Art. 49 * …
+Art. 50 Verordnungen des Regierungsrates
 1
 Der Regierungsrat regelt durch Verordnung
 a
@@ -813,8 +782,7 @@ h * die Sicherung der Qualität der Verwaltungstätigkeit.
 
 16
 
-Art. 51
-Verhältnis zum bisherigen Recht
+Art. 51 Verhältnis zum bisherigen Recht
 1
 Aufgabenzuteilungen an die Direktionen, die Staatskanzlei, die Ämter und ihnen gleichgestellte Organisationseinheiten sowie Bezeichnungen dieser Organisationseinheiten nach diesem Gesetz und seinen Ausführungsbestimmungen
 gehen abweichenden Aufgabenzuteilungen und Bezeichnungen nach anderen
@@ -822,8 +790,7 @@ im Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Erlassen vor.
 2
 
 Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die Aufgabenzuteilungen und Bezeichnungen von Organisationseinheiten in Gesetzen, Dekreten, Verordnungen und anderen Erlassen mit diesem Gesetz und seinen Ausführungsbestimmungen in Übereinstimmung.
-Art. 52
-Änderung von Erlassen
+Art. 52 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -831,14 +798,13 @@ Folgende Erlasse werden geändert:
 3.
 4.
 
-Gesetz vom 5. November 1992 über das öffentliche Dienstrecht 1) (Personalgesetz)
+Gesetz vom 5. November 1992 über das öffentliche Dienstrecht6) (Personalgesetz)
 Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und
--bewirtschaftung2)
-Gesetz vom 10. November 1987 über den Finanzhaushalt 3) (Finanzhaushaltgesetz, FHG)
-Datenschutzgesetz vom 19. Februar 19864)
+-bewirtschaftung7)
+Gesetz vom 10. November 1987 über den Finanzhaushalt8) (Finanzhaushaltgesetz, FHG)
+Datenschutzgesetz vom 19. Februar 19869)
 
-Art. 53
-Aufhebung von Erlassen
+Art. 53 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -846,11 +812,11 @@ Folgende Erlasse werden aufgehoben:
 3.
 4.
 5.
-1)
-2)
-3)
+6)
+7)
+8)
 
-4)
+9)
 
 Gesetz vom 5. Dezember 1977 über die Mitwirkungsrechte des Laufentals
 Gesetz vom 19. November 1975 über die Einleitung und Durchführung
@@ -896,8 +862,7 @@ Biel
 14.
 15.
 
-Art. 54
-Inkrafttreten
+Art. 54 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 2
@@ -905,13 +870,15 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Die Inkraftsetzung kann zeitlich gestaffelt erfolgen.
 
 T1 Übergangsbestimmungen der Änderung vom 05.06.2019 *
-Art. T1-1 * Vorrang bei den Aufgabenzuteilungen und Bezeichnungen
+Art. T1-1 *
+Vorrang bei den Aufgabenzuteilungen und Bezeichnungen
 1
 Aufgabenzuteilungen an die Direktionen, die Staatskanzlei, die Ämter und die
 ihnen gleichgestellten Organisationseinheiten sowie Bezeichnungen dieser Organisationseinheiten nach den Ausführungsbestimmungen dieser Änderung
 gehen abweichenden Aufgabenzuteilungen und Bezeichnungen nach anderen
 zum Zeitpunkt des Inkrafttretens dieser Änderung geltenden Erlassen vor.
-Art. T1-2 * Gesetzestechnischer Nachvollzug
+Art. T1-2 *
+Gesetzestechnischer Nachvollzug
 1
 Der Regierungsrat wird ermächtigt, innert zwei Jahren seit Inkrafttreten dieser
 Änderung durch Verordnung die formalen und redaktionellen Anpassungen in
@@ -1165,20 +1132,19 @@ a) * Einwohnergemeinde Amsoldingen, Einwohnergemeinde Blumenstein, Einwohnergeme
 Eriz, Einwohnergemeinde Fahrni, Einwohnergemeinde Forst-Längenbühl, Einwohnergemeinde Heiligenschwendi, Einwohnergemeinde Heimberg, Einwohnergemeinde Hilterfingen, Einwohnergemeinde
 Homberg, Einwohnergemeinde Horrenbach-Buchen, Einwohnergemeinde Oberhofen am Thunersee, Einwohnergemeinde Oberlangenegg, Einwohnergemeinde Pohlern, Einwohnergemeinde Sigriswil,
 Einwohnergemeinde Steffisburg, Einwohnergemeinde StockenHöfen Einwohnergemeinde Teuffenthal (BE), Einwohnergemeinde
-Thierachern, Einwohnergemeinde Thun, Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf, Einwohnergemeinde Unterlangenegg, Einwohnergemeinde Wachseldorn, Einwohnergemeinde
-Zwieselberg.
+Thierachern, Einwohnergemeinde Thun, Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf, Einwohnergemeinde Unterlangenegg, Einwohnergemeinde Wachseldorn.
 b) Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der
 anliegenden Gemeinden.
-
-152.01
-
-24
-
 25. Deutschsprachiger Amtsbezirk Trachselwald mit Hauptort Trachselwald:
 a) Einwohnergemeinde Affoltern im Emmental, Einwohnergemeinde
 Dürrenroth, Einwohnergemeinde Eriswil, Einwohnergemeinde Huttwil, Einwohnergemeinde Lützelflüh, Einwohnergemeinde Rüegsau,
 Einwohnergemeinde Sumiswald, Einwohnergemeinde Trachselwald,
 Einwohnergemeinde Walterswil (BE), Einwohnergemeinde Wyssachen.
+
+152.01
+
+24
+
 26. Deutschsprachiger Amtsbezirk Wangen mit Hauptort Wangen:
 a) * Einwohnergemeinde
 Attiswil,
@@ -1191,12 +1157,7 @@ Einwohnergemeinde Niederbipp, Einwohnergemeinde Niederönz,
 Einwohnergemeinde Oberbipp, Einwohnergemeinde Ochlenberg,
 Einwohnergemeinde Rumisberg, Einwohnergemeinde Seeberg,
 Einwohnergemeinde Thörigen, Einwohnergemeinde Walliswil bei
-Niederbipp, Einwohnergemeinde Walliswil bei Wangen, Einwohnergemeinde Wangen an der Aare, Einwohnergemeinde Wangenried,
-Einwohnergemeinde Wiedlisbach
-
-25
-
-152.01
+Niederbipp, Einwohnergemeinde Walliswil bei Wangen, Einwohnergemeinde Wangen an der Aare, Einwohnergemeinde Wiedlisbach.
 
 A2 zu Artikel 39a *
 Art. A2-1 *
@@ -1218,10 +1179,11 @@ Sauge, Gemischte Gemeinde Saules (BE), Einwohnergemeinde
 Schelten, Einwohnergemeinde Seehof, Einwohnergemeinde Sonceboz-Sombeval, Einwohnergemeinde Sonvilier, Einwohnergemeinde
 Sorvilier, Einwohnergemeinde Tavannes, Einwohnergemeinde Tramelan, Gemischte Gemeinde Valbirse, Einwohnergemeinde Villeret.
 
-152.01
-2.
+25
 
-26
+152.01
+
+2.
 
 Zweisprachige Verwaltungsregion Seeland
 a) * Verwaltungskreis Biel/Bienne: Einwohnergemeinde Aegerten,
@@ -1256,11 +1218,10 @@ Einwohnergemeinde Jens, Einwohnergemeinde Ins, Einwohnergemeinde Kallnach, Einwo
 Lyss, Einwohnergemeinde Meienried, Einwohnergemeinde Merzligen, Einwohnergemeinde Müntschemier, Einwohnergemeinde Oberwil bei Büren, Einwohnergemeinde Radelfingen, Einwohnergemeinde Rapperswil (BE), Einwohnergemeinde Rüti bei Büren, Einwohnergemeinde Schüpfen, Einwohnergemeinde Seedorf (BE), Einwohnergemeinde Siselen, Einwohnergemeinde Studen, Einwohnergemeinde Täuffelen, Gemischte Gemeinde Treiten, Einwohnergemeinde
 Tschugg, Gemischte Gemeinde Vinelz, Einwohnergemeinde Walperswil, Einwohnergemeinde Wengi, Einwohnergemeinde Worben.
 
-27
-
 152.01
-
 3.
+
+26
 
 Deutschsprachige Verwaltungsregion Emmental-Oberaargau:
 a) * Verwaltungskreis Oberaargau: Einwohnergemeinde Aarwangen,
@@ -1285,13 +1246,12 @@ Einwohnergemeinde Thunstetten, Einwohnergemeinde Ursenbach,
 Einwohnergemeinde Walliswil bei Niederbipp, Einwohnergemeinde
 Walliswil bei Wangen, Einwohnergemeinde Walterswil (BE),
 Einwohnergemeinde Wangen an der Aare, Einwohnergemeinde
-Wangenried, Einwohnergemeinde Wiedlisbach, Einwohnergemeinde
-Wynau, Einwohnergemeinde Wyssachen.
+Wiedlisbach, Einwohnergemeinde Wynau, Einwohnergemeinde
+Wyssachen.
+
+27
 
 152.01
-
-28
-
 b) * Verwaltungskreis
 Emmental:
 Einwohnergemeinde
@@ -1306,16 +1266,16 @@ Rüti bei Lyssach, Einwohnergemeinde Schangnau, Einwohnergemeinde Signau, Einwoh
 Trubschachen, Einwohnergemeinde Utzenstorf, Einwohnergemeinde
 Wiler bei Utzenstorf, Einwohnergemeinde Willadingen, Einwohnergemeinde Wynigen, Einwohnergemeinde Zielebach.
 
-29
+152.01
 4.
 
-152.01
 Deutschsprachige Verwaltungsregion Bern-Mittelland:
 
+28
+
+29
+
 152.01
-
-30
-
 a) * Verwaltungskreis Bern-Mittelland: Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni, Einwohnergemeinde Bäriswil,
 Einwohnergemeinde Belp, Einwohnergemeinde Bern, Einwohnergemeinde Biglen, Einwohnergemeinde Bolligen, Einwohnergemeinde
 Bowil, Einwohnergemeinde Bremgarten bei Bern, Einwohnergemeinde Brenzikofen, Einwohnergemeinde Deisswil bei Münchenbuchsee,
@@ -1349,11 +1309,10 @@ Thurnen,
 Einwohnergemeinde Toffen, Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde Schwarzenburg, Einwohnergemeinde Wald (BE), Einwohnergemeinde Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde Wohlen bei Bern, Einwohnergemeinde Worb, Einwohnergemeinde Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil
 (BE).
 
-31
-
 152.01
-
 5.
+
+30
 
 Deutschsprachige Verwaltungsregion Oberland:
 a) * Verwaltungskreis
@@ -1369,11 +1328,10 @@ Horrenbach-Buchen,
 Einwohnergemeinde
 Oberhofen am Thunersee, Einwohnergemeinde Oberlangenegg,
 Einwohnergemeinde Pohlern, Einwohnergemeinde Reutigen,
-Einwohnergemeinde
-Seftigen, Einwohnergemeinde
-Sigriswil,
+Einwohnergemeinde Seftigen, Einwohnergemeinde Sigriswil,
 Einwohnergemeinde Steffisburg, Einwohnergemeinde StockenHöfen Einwohnergemeinde Teuffenthal (BE), Einwohnergemeinde
-Thierachern, Einwohnergemeinde Thun, Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf, Einwohnergemeinde Unterlangenegg, Einwohnergemeinde Uttigen, Einwohnergemeinde Wachseldorn, Einwohnergemeinde Wattenwil, Einwohnergemeinde Zwieselberg. Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der anliegenden Gemeinden.
+Thierachern, Einwohnergemeinde Thun, Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf, Einwohnergemeinde Unterlangenegg, Einwohnergemeinde Uttigen, Einwohnergemeinde Wachseldorn, Einwohnergemeinde Wattenwil. Dazu kommt das Gebiet des
+Thunersees zwischen den Grenzen der anliegenden Gemeinden.
 b) * Verwaltungskreis Obersimmental-Saanen: Einwohnergemeinde Boltigen, Einwohnergemeinde Gsteig, Einwohnergemeinde Lauenen,
 Einwohnergemeinde Lenk, Einwohnergemeinde Saanen, Einwohnergemeinde St. Stephan, Einwohnergemeinde Zweisimmen.
 c) * Verwaltungskreis Frutigen-Niedersimmental: Einwohnergemeinde
@@ -1381,10 +1339,9 @@ Adelboden, Gemischte Gemeinde Aeschi bei Spiez, Einwohnergemeinde Därstetten, G
 Einwohnergemeinde Kandergrund, Einwohnergemeinde Kandersteg,
 Einwohnergemeinde Krattigen, Einwohnergemeinde Oberwil im Simmental, Einwohnergemeinde Reichenbach im Kandertal, Einwohnergemeinde Spiez, Einwohnergemeinde Wimmis.
 
+31
+
 152.01
-
-32
-
 d) * Verwaltungskreis Interlaken-Oberhasli: Einwohnergemeinde Beatenberg, Einwohnergemeinde Bönigen, Einwohnergemeinde Brienz
 (BE), Gemischte Gemeinde Brienzwiler, Einwohnergemeinde Därligen, Einwohnergemeinde Grindelwald, Einwohnergemeinde Gsteigwiler, Einwohnergemeinde Gündlischwand, Einwohnergemeinde
 Guttannen, Einwohnergemeinde Habkern, Einwohnergemeinde Hasliberg, Einwohnergemeinde Hofstetten bei Brienz, Einwohnergemeinde Interlaken, Einwohnergemeinde Innertkirchen, Gemischte
@@ -1399,6 +1356,7 @@ Schattenhalb, Einwohnergemeinde Schwanden bei Brienz,
 Einwohnergemeinde Unterseen, Einwohnergemeinde Wilderswil.
 Dazu kommt das Gebiet des Brienzersees zwischen den Grenzen
 der anliegenden Gemeinden.
+
 Bern, 20. Juni 1995
 
 Im Namen des Grossen Rates
@@ -1409,9 +1367,9 @@ RRB Nr. 3233 vom 29. November 1995:
 Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf den
 1. Januar 1997 in Kraft.
 
-33
-
 152.01
+
+32
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1629,9 +1587,9 @@ geändert
 04-72
 04-100
 
-152.01
+33
 
-34
+152.01
 
 Beschluss
 25.11.2004
@@ -1869,9 +1827,9 @@ geändert
 
 08-105
 
-35
-
 152.01
+
+34
 
 Beschluss
 05.08.2008
@@ -2109,9 +2067,9 @@ geändert
 
 10-110
 
-152.01
+35
 
-36
+152.01
 
 Beschluss
 19.10.2010
@@ -2344,9 +2302,9 @@ geändert
 
 13-97
 
-37
-
 152.01
+
+36
 
 Beschluss
 06.11.2013
@@ -2579,9 +2537,9 @@ geändert
 16-048
 16-081
 
-152.01
+37
 
-38
+152.01
 
 Beschluss
 16.11.2016
@@ -2814,9 +2772,9 @@ geändert
 
 19-067
 
-39
-
 152.01
+
+38
 
 Beschluss
 06.11.2019
@@ -2883,9 +2841,15 @@ Inkrafttreten
 01.01.2022
 
 07.03.2022
+05.09.2022
+05.09.2022
+05.09.2022
 23.11.2022
 
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2023
 
 23.11.2022
@@ -2899,6 +2863,10 @@ Inkrafttreten
 23.11.2022
 
 01.01.2023
+
+08.11.2023
+
+01.01.2024
 
 Element
 Art. A1-1 Abs. 1,
@@ -2933,6 +2901,9 @@ Art. A1-1 Abs. 1,
 Art. A2-1 Abs. 1,
 4., a)
 Art. 40a Abs. 1
+Art. 7 Abs. 1
+Art. 41 Abs. 3
+Art. 41 Abs. 4
 Art. A1-1 Abs. 1,
 9., a)
 Art. A2-1 Abs. 1,
@@ -2941,6 +2912,8 @@ Art. A2-1 Abs. 1,
 3., b)
 Art. A2-1 Abs. 1,
 4., a)
+Art. A1-1 Abs. 1,
+24., a)
 
 Änderung
 geändert
@@ -3008,8 +2981,14 @@ geändert
 
 geändert
 geändert
+geändert
+aufgehoben
+geändert
 
 22-086
+23-073
+23-073
+23-073
 22-107
 
 geändert
@@ -3023,6 +3002,50 @@ geändert
 geändert
 
 22-107
+
+geändert
+
+23-070
+
+39
+
+152.01
+
+Beschluss
+08.11.2023
+
+Inkrafttreten
+01.01.2024
+
+08.11.2023
+
+01.01.2024
+
+08.11.2023
+
+01.01.2024
+
+Element
+Art. A1-1 Abs. 1,
+26., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+5., a)
+
+Änderung
+geändert
+
+BAG-Fundstelle
+23-070
+
+geändert
+
+23-070
+
+geändert
+
+23-070
 
 152.01
 
@@ -3037,6 +3060,7 @@ Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 4
 Art. 5 Abs. 4
+Art. 7 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 3
 Art. 16
@@ -3071,7 +3095,6 @@ Art. 28
 Art. 28
 Art. 28
 Art. 28
-Art. 28
 
 Beschluss
 20.06.1995
@@ -3081,6 +3104,7 @@ Beschluss
 08.06.2021
 24.06.2004
 08.06.2021
+05.09.2022
 08.06.2021
 08.06.2021
 18.01.2016
@@ -3115,7 +3139,6 @@ Beschluss
 26.06.2003
 05.06.2005
 02.09.2009
-25.03.2013
 
 Inkrafttreten
 01.01.1996
@@ -3125,6 +3148,7 @@ Inkrafttreten
 01.03.2021
 01.01.2005
 01.03.2021
+01.01.2024
 01.03.2021
 01.03.2021
 01.01.2017
@@ -3159,7 +3183,6 @@ Inkrafttreten
 01.01.2004
 01.01.2006
 01.01.2010
-01.01.2015
 
 Änderung
 Erstfassung
@@ -3171,6 +3194,7 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -3199,7 +3223,6 @@ aufgehoben
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -3213,6 +3236,7 @@ BAG-Fundstelle
 21-103
 04-100
 21-103
+23-073
 21-103
 21-103
 16-048
@@ -3247,10 +3271,10 @@ BAG-Fundstelle
 03-112
 05-106
 10-43
-14-80
 
 41
 Element
+Art. 28
 Art. 28
 Art. 29
 Art. 29
@@ -3287,18 +3311,18 @@ Art. 40 Abs. 1
 Titel 2a
 Art. 40a
 Art. 40a Abs. 1
+Art. 41 Abs. 3
+Art. 41 Abs. 4
 Art. 44
 Art. 46 Abs. 1, c
 Titel 3.4
 Art. 48a
 Art. 48b
 Art. 48c
-Art. 48d
-Art. 49
-Art. 50 Abs. 1, f
 
 152.01
 Beschluss
+25.03.2013
 05.06.2019
 31.03.2008
 01.02.2012
@@ -3335,17 +3359,17 @@ Beschluss
 01.12.1999
 01.12.1999
 07.03.2022
+05.09.2022
+05.09.2022
 26.03.2002
 08.09.2005
 26.03.2002
 26.03.2002
 26.03.2002
 26.03.2002
-07.03.2019
-07.09.2021
-11.06.2009
 
 Inkrafttreten
+01.01.2015
 01.01.2020
 01.12.2008
 01.01.2013
@@ -3382,31 +3406,16 @@ Inkrafttreten
 01.01.2001
 01.01.2001
 01.01.2023
+01.01.2024
+01.01.2024
 01.01.2005
 01.01.2007
 01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
-01.01.2020
-01.06.2022
-01.01.2011
 
 Änderung
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
 geändert
 aufgehoben
 geändert
@@ -3414,32 +3423,47 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
-geändert
 
 BAG-Fundstelle
+14-80
 19-071
 08-102
 12-47
@@ -3476,18 +3500,20 @@ BAG-Fundstelle
 00-29
 00-29
 22-086
+23-073
+23-073
 03-115
 06-39
 03-115
 03-115
 03-115
 03-115
-19-049
-22-019
-09-147 | 10-44
 
 152.01
 Element
+Art. 48d
+Art. 49
+Art. 50 Abs. 1, f
 Art. 50 Abs. 1, g
 Art. 50 Abs. 1, h
 Titel T1
@@ -3530,13 +3556,12 @@ Art. A1-1 Abs. 1,
 9., a)
 Art. A1-1 Abs. 1,
 9., a)
-Art. A1-1 Abs. 1,
-10., a)
-Art. A1-1 Abs. 1,
-11., a)
 
 42
 Beschluss
+07.03.2019
+07.09.2021
+11.06.2009
 26.03.2002
 26.03.2002
 05.06.2019
@@ -3548,6 +3573,9 @@ Beschluss
 07.11.2012
 
 Inkrafttreten
+01.01.2020
+01.06.2022
+01.01.2011
 01.01.2005
 01.01.2005
 01.01.2020
@@ -3560,6 +3588,9 @@ Inkrafttreten
 
 Änderung
 eingefügt
+aufgehoben
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3570,6 +3601,9 @@ geändert
 geändert
 
 BAG-Fundstelle
+19-049
+22-019
+09-147 | 10-44
 03-115
 03-115
 19-071
@@ -3708,24 +3742,12 @@ geändert
 
 22-107
 
-17.02.2003
-
-01.05.2003
-
-geändert
-
-03-32
-
-30.01.2001
-
-01.10.2001
-
-geändert
-
-01-54
-
 43
 Element
+Art. A1-1 Abs. 1,
+10., a)
+Art. A1-1 Abs. 1,
+11., a)
 Art. A1-1 Abs. 1,
 12.
 Art. A1-1 Abs. 1,
@@ -3768,22 +3790,34 @@ Art. A1-1 Abs. 1,
 21., a)
 Art. A1-1 Abs. 1,
 21., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-22., a)
 
 152.01
 Beschluss
-22.11.2017
+17.02.2003
 
 Inkrafttreten
-01.01.2018
+01.05.2003
 
 Änderung
 geändert
 
 BAG-Fundstelle
+03-32
+
+30.01.2001
+
+01.10.2001
+
+geändert
+
+01-54
+
+22.11.2017
+
+01.01.2018
+
+geändert
+
 17-062
 
 26.11.2003
@@ -3946,22 +3980,6 @@ geändert
 
 10-111
 
-30.01.2001
-
-01.10.2001
-
-geändert
-
-01-54
-
-26.11.2003
-
-01.01.2004
-
-geändert
-
-03-116
-
 152.01
 Element
 Art. A1-1 Abs. 1,
@@ -3977,11 +3995,19 @@ Art. A1-1 Abs. 1,
 Art. A1-1 Abs. 1,
 22., a)
 Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+24., a)
+Art. A1-1 Abs. 1,
 24., a)
 Art. A1-1 Abs. 1,
 24., a)
 Art. A1-1 Abs. 1,
 24., a)
+Art. A1-1 Abs. 1,
+26., a)
 Art. A1-1 Abs. 1,
 26., a)
 Art. A1-1 Abs. 1,
@@ -4003,26 +4029,34 @@ Art. A2-1 Abs. 1,
 1., a)
 Art. A2-1 Abs. 1,
 1., a)
-Art. A2-1 Abs. 1,
-2., a)
-Art. A2-1 Abs. 1,
-2., b)
-Art. A2-1 Abs. 1,
-2., b)
-Art. A2-1 Abs. 1,
-2., b)
 
 44
 Beschluss
-05.08.2008
+30.01.2001
 
 Inkrafttreten
-01.01.2009
+01.10.2001
 
 Änderung
 geändert
 
 BAG-Fundstelle
+01-54
+
+26.11.2003
+
+01.01.2004
+
+geändert
+
+03-116
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
 08-105
 
 14.12.2011
@@ -4089,6 +4123,14 @@ geändert
 
 19-067
 
+08.11.2023
+
+01.01.2024
+
+geändert
+
+23-070
+
 17.02.2003
 
 01.05.2003
@@ -4137,6 +4179,14 @@ geändert
 
 19-067
 
+08.11.2023
+
+01.01.2024
+
+geändert
+
+23-070
+
 28.03.2006
 12.11.2014
 12.11.2014
@@ -4173,12 +4223,66 @@ geändert
 
 22-107
 
+45
+Element
+Art. A2-1 Abs. 1,
+2., a)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+
+152.01
+Beschluss
 11.08.2009
 
+Inkrafttreten
 01.01.2010
 
+Änderung
 geändert
 
+BAG-Fundstelle
 09-79
 
 11.08.2009
@@ -4205,66 +4309,12 @@ geändert
 
 12-103
 
-45
-Element
-Art. A2-1 Abs. 1,
-2., b)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-
-152.01
-Beschluss
 28.10.2015
 
-Inkrafttreten
 01.01.2016
 
-Änderung
 geändert
 
-BAG-Fundstelle
 15-88
 
 16.10.2007
@@ -4339,6 +4389,14 @@ geändert
 
 20-103
 
+08.11.2023
+
+01.01.2024
+
+geändert
+
+23-070
+
 16.10.2007
 
 01.01.2009
@@ -4403,12 +4461,66 @@ geändert
 
 20-103
 
+152.01
+Element
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., b)
+Art. A2-1 Abs. 1,
+5., c)
+Art. A2-1 Abs. 1,
+5., d)
+
+46
+Beschluss
 23.11.2022
 
+Inkrafttreten
 01.01.2023
 
+Änderung
 geändert
 
+BAG-Fundstelle
 22-107
 
 05.08.2008
@@ -4443,56 +4555,12 @@ geändert
 
 10-111
 
-152.01
-Element
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-5., a)
-Art. A2-1 Abs. 1,
-5., a)
-Art. A2-1 Abs. 1,
-5., a)
-Art. A2-1 Abs. 1,
-5., b)
-Art. A2-1 Abs. 1,
-5., c)
-Art. A2-1 Abs. 1,
-5., d)
-Art. A2-1 Abs. 1,
-5., d)
-
-46
-Beschluss
 14.12.2011
 
-Inkrafttreten
 01.01.2012
 
-Änderung
 geändert
 
-BAG-Fundstelle
 12-7
 
 07.11.2012
@@ -4599,6 +4667,14 @@ geändert
 
 19-067
 
+08.11.2023
+
+01.01.2024
+
+geändert
+
+23-070
+
 05.08.2008
 
 01.01.2009
@@ -4623,10 +4699,20 @@ geändert
 
 08-105
 
+47
+Element
+Art. A2-1 Abs. 1,
+5., d)
+
+152.01
+Beschluss
 06.11.2013
 
+Inkrafttreten
 01.01.2014
 
+Änderung
 geändert
 
+BAG-Fundstelle
 13-97
