@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Legge federale del 6 ottobre 2000 sulla parte generale del diritto delle assicurazioni sociali (LPGA)"
 short: "LPGA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-510-20220101-it-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2002-510-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla parte generale del diritto delle assicurazioni sociali
 
 (LPGA)
 
-del 6 ottobre 2000 (Stato 1° gennaio 2022)
+del 6 ottobre 2000 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -772,7 +772,15 @@ Il Consiglio federale designa gli organi incaricati di svolgere i compiti previs
 
 <sup>1</sup> Il Consiglio federale sorveglia l’applicazione delle assicurazioni sociali e ne rende regolarmente conto.
 
-<sup>2</sup> In caso di violazione grave e ripetuta delle disposizioni legali da parte di un assicuratore, il Consiglio federale ordina le necessarie misure per ristabilire una gestione dell’assicurazione conforme alla legge.
+<sup>1bis</sup> Il relativo rapporto presenta i rischi sistemici delle diverse assicurazioni sociali e illustra la gestione strategica di queste ultime da parte del Consiglio federale.[^72]
+
+<sup>2</sup> In caso di violazione grave e ripetuta delle disposizioni legali da parte di un assicuratore, il Consiglio federale o l’autorità di vigilanza da esso designata ordina le necessarie misure per ristabilire una gestione dell’assicurazione conforme alla legge.[^73]
+
+###### Art. 76a[^74] Scambio elettronico di dati
+
+<sup>1</sup> Il Consiglio federale disciplina lo scambio elettronico di dati in materia di assicurazioni sociali tra gli assicuratori sociali svizzeri nonché tra questi e le autorità federali. Sono fatte salve le disposizioni delle singole leggi in materia di assicurazioni sociali concernenti la comunicazione di dati.
+
+<sup>2</sup> Il Consiglio federale può delegare il disciplinamento dello scambio elettronico di dati alle autorità di vigilanza.
 
 ###### Art. 77 Contenuto dei rapporti e statistiche
 
@@ -784,19 +792,19 @@ Le istituzioni di assicurazione sociale devono fornire alle autorità di vigilan
 
 <sup>2</sup> L’autorità competente emette una decisione sulle pretese di risarcimento.
 
-<sup>3</sup> La responsabilità sussidiaria della Confederazione per organizzazioni esterne all’amministrazione ordinaria della Confederazione è disciplinata conformemente all’articolo 19 della legge del 14 marzo 1958[^72] sulla responsabilità.
+<sup>3</sup> La responsabilità sussidiaria della Confederazione per organizzazioni esterne all’amministrazione ordinaria della Confederazione è disciplinata conformemente all’articolo 19 della legge del 14 marzo 1958[^75] sulla responsabilità.
 
 <sup>4</sup> Per le procedure di cui ai capoversi 1 e 3 si applicano le disposizioni della presente legge. Non è svolta alcuna procedura d’opposizione. Gli articoli 3–9, 11, 12, 20 capoverso 1, 21 e 23 della legge del 14 marzo 1958 sulla responsabilità sono applicabili per analogia.
 
-<sup>5</sup> Le persone che agiscono quali organi o funzionari di un’istituzione assicurativa, di un servizio di revisione o di controllo o alle quali sono affidati compiti nell’ambito delle singole leggi, sono sottoposte alla stessa responsabilità penale dei membri delle autorità e dei funzionari secondo le disposizioni del Codice penale[^73].
+<sup>5</sup> Le persone che agiscono quali organi o funzionari di un’istituzione assicurativa, di un servizio di revisione o di controllo o alle quali sono affidati compiti nell’ambito delle singole leggi, sono sottoposte alla stessa responsabilità penale dei membri delle autorità e dei funzionari secondo le disposizioni del Codice penale[^76].
 
 ###### Art. 79 Disposizioni penali
 
-<sup>1</sup> Sono applicabili la parte generale del Codice penale[^74], nonché l’articolo 6 della legge del 22 marzo 1974[^75] sul diritto penale amministrativo.[^76]
+<sup>1</sup> Sono applicabili la parte generale del Codice penale[^77], nonché l’articolo 6 della legge del 22 marzo 1974[^78] sul diritto penale amministrativo.[^79]
 
 <sup>2</sup> L’azione penale spetta ai Cantoni.
 
-<sup>3</sup> Nell’ambito di procedimenti penali per violazione dell’articolo 148*a* del Codice penale e dell’articolo 87 della legge federale del 20 dicembre 1946[^77] sull’assicurazione per la vecchiaia e per i superstiti, l’assicuratore può avvalersi nel procedimento dei diritti dell’accusatore privato.[^78]
+<sup>3</sup> Nell’ambito di procedimenti penali per violazione dell’articolo 148*a* del Codice penale e dell’articolo 87 della legge federale del 20 dicembre 1946[^80] sull’assicurazione per la vecchiaia e per i superstiti, l’assicuratore può avvalersi nel procedimento dei diritti dell’accusatore privato.[^81]
 
 ###### Art. 80 Esenzione fiscale degli assicuratori
 
@@ -814,9 +822,9 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge. Eman
 
 <sup>1</sup> Le disposizioni materiali della presente legge non sono applicabili alle prestazioni correnti e alle esigenze fissate prima della sua entrata in vigore. Su richiesta le rendita d’invalidità o per superstiti ridotte o rifiutate in seguito a colpa dell’assicurato saranno tuttavia riesaminate e, se necessario, fissate nuovamente secondo l’articolo 21 capoversi 1 e 2, al più presto a partire dall’entrata in vigore della presente legge.
 
-<sup>2</sup> …[^79]
+<sup>2</sup> …[^82]
 
-###### Art. 82a[^80] Disposizione transitoria della modifica del 21 giugno 2019
+###### Art. 82a[^83] Disposizione transitoria della modifica del 21 giugno 2019
 
 Ai ricorsi pendenti dinanzi al tribunale di primo grado al momento dell’entrata in vigore della modifica del 21 giugno 2019 si applica il diritto anteriore.
 
@@ -834,13 +842,13 @@ Ai ricorsi pendenti dinanzi al tribunale di primo grado al momento dell’entrat
 
 <sup>3</sup> L’articolo 83 capoverso 2 entra in vigore il primo giorno del secondo mese dopo la scadenza del termine inutilizzato di referendum o accettato che sia in votazione popolare.
 
-Data dell’entrata in vigore:[^81] 1° gennaio 2003 <br>art. 83 cpv. 2: 1° marzo 2001
+Data dell’entrata in vigore:[^84] 1° gennaio 2003 <br>art. 83 cpv. 2: 1° marzo 2001
 
 Allegato
 
 # Modifica del diritto vigente
 
-...[^82]
+...[^85]
 
 [^1]: RS 101
 [^2]: FF 1991 II 178
@@ -913,14 +921,17 @@ Allegato
 [^69]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^70]: RS 0.142.112.681
 [^71]: RS 172.010
-[^72]: RS 170.32
-[^73]: RS 311.0
-[^74]: RS 311.0
-[^75]: RS 313.0
-[^76]: Nuovo testo giusta l’all. n. II 28 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^77]: RS 831.10
-[^78]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
-[^79]: Abrogato dal n. II 38 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^80]: Introdotto dal il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303). Correzione della Commissione di redazione dell’AF del 19 mag. 2021 pubblicata il 18 giu. 2021 (RU 2021 358).
-[^81]: DCF dell’11 set. 2002.
-[^82]: Le mod. possono essere consultate alla RU 2002 3371.
+[^72]: Introdotto dall’all. n. 2 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^73]: Nuovo testo giusta l’all. n. 2 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^74]: Introdotto dall’all. n. 2 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^75]: RS 170.32
+[^76]: RS 311.0
+[^77]: RS 311.0
+[^78]: RS 313.0
+[^79]: Nuovo testo giusta l’all. n. II 28 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^80]: RS 831.10
+[^81]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
+[^82]: Abrogato dal n. II 38 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^83]: Introdotto dal il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303). Correzione della Commissione di redazione dell’AF del 19 mag. 2021 pubblicata il 18 giu. 2021 (RU 2021 358).
+[^84]: DCF dell’11 set. 2002.
+[^85]: Le mod. possono essere consultate alla RU 2002 3371.

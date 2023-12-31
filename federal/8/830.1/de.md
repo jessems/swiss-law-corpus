@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)"
 short: "ATSG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-510-20220101-de-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2002-510-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Allgemeinen Teil des Sozialversicherungsrechts
 
 (ATSG)
 
-vom 6. Oktober 2000 (Stand am 1. Januar 2022)
+vom 6. Oktober 2000 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -772,7 +772,15 @@ Der Bundesrat bestimmt die Stellen, die damit beauftragt sind, für die einzelne
 
 <sup>1</sup> Der Bundesrat überwacht die Durchführung der Sozialversicherungen und erstattet hierüber regelmässig Bericht.
 
-<sup>2</sup> In Fällen wiederholter schwerer Missachtung der gesetzlichen Vorschriften durch einen Versicherungsträger ordnet der Bundesrat die notwendigen Massnahmen zur Wiederherstellung der gesetzmässigen Verwaltung an.
+<sup>1bis</sup> Der Bericht enthält eine Darstellung der Systemrisiken der verschiedenen Sozialversicherungen und erläutert die strategische Steuerung der Sozialversicherungen durch den Bundesrat.[^63]
+
+<sup>2</sup> In Fällen wiederholter schwerer Missachtung der gesetzlichen Vorschriften durch einen Versicherungsträger ordnet der Bundesrat oder die von ihm bezeichnete Aufsichtsbehörde die notwendigen Massnahmen zur Wiederherstellung der gesetzmässigen Verwaltung der Versicherung an.[^64]
+
+###### Art.76a[^65] Elektronischer Datenaustausch
+
+<sup>1</sup> Der Bundesrat regelt den elektronischen Austausch von Sozialversicherungsdaten unter den schweizerischen Versicherungsträgern und zwischen diesen und den Bundesbehörden. Die Bestimmungen über die Datenbekanntgabe in den einzelnen Sozialversicherungsgesetzen bleiben vorbehalten.
+
+<sup>2</sup> Der Bundesrat kann die Regelung des elektronischen Austausches den Aufsichtsbehörden übertragen.
 
 ###### Art. 77 Berichterstattung und Statistik
 
@@ -784,19 +792,19 @@ Die Träger der Sozialversicherung haben den Aufsichtsbehörden alle Auskünfte 
 
 <sup>2</sup> Die zuständige Behörde entscheidet durch Verfügung über Ersatzforderungen.
 
-<sup>3</sup> Die subsidiäre Haftung des Bundes für ausserhalb der ordentlichen Bundesverwaltung stehende Organisationen richtet sich nach Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 1958[^63].
+<sup>3</sup> Die subsidiäre Haftung des Bundes für ausserhalb der ordentlichen Bundesverwaltung stehende Organisationen richtet sich nach Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 1958[^66].
 
 <sup>4</sup> Für die Verfahren nach den Absätzen 1 und 3 gelten die Bestimmungen dieses Gesetzes. Ein Einspracheverfahren wird nicht durchgeführt. Die Artikel 3–9, 11, 12, 20 Absatz 1, 21 und 23 des Verantwortlichkeitsgesetzes vom 14. März 1958 sind sinngemäss anwendbar.
 
-<sup>5</sup> Personen, die als Organe oder Funktionäre eines Versicherungsträgers, einer Revisions- oder Kontrollstelle handeln oder denen durch die Einzelgesetze bestimmte Aufgaben übertragen wurden, unterliegen der gleichen strafrechtlichen Verantwortlichkeit wie Behördemitglieder und Beamte nach dem Strafgesetzbuch[^64].
+<sup>5</sup> Personen, die als Organe oder Funktionäre eines Versicherungsträgers, einer Revisions- oder Kontrollstelle handeln oder denen durch die Einzelgesetze bestimmte Aufgaben übertragen wurden, unterliegen der gleichen strafrechtlichen Verantwortlichkeit wie Behördemitglieder und Beamte nach dem Strafgesetzbuch[^67].
 
 ###### Art. 79 Strafbestimmungen
 
-<sup>1</sup> Die Bestimmungen des Allgemeinen Teils des Strafgesetzbuches[^65] sowie Artikel 6 des Bundesgesetzes vom 22. März 1974[^66] über das Verwaltungsstrafrecht finden Anwendung.[^67]
+<sup>1</sup> Die Bestimmungen des Allgemeinen Teils des Strafgesetzbuches[^68] sowie Artikel 6 des Bundesgesetzes vom 22. März 1974[^69] über das Verwaltungsstrafrecht finden Anwendung.[^70]
 
 <sup>2</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>3</sup> Der Versicherungsträger kann in Strafverfahren wegen Verletzung von Artikel 148*a*des Strafgesetzbuches und Artikel 87 des Bundesgesetzes vom 20. Dezember 1946[^68] über die Alters- und Hinterlassenenversicherung die Rechte einer Privatklägerschaft wahrnehmen.[^69]
+<sup>3</sup> Der Versicherungsträger kann in Strafverfahren wegen Verletzung von Artikel 148*a*des Strafgesetzbuches und Artikel 87 des Bundesgesetzes vom 20. Dezember 1946[^71] über die Alters- und Hinterlassenenversicherung die Rechte einer Privatklägerschaft wahrnehmen.[^72]
 
 ###### Art. 80 Steuerfreiheit der Versicherungsträger
 
@@ -814,9 +822,9 @@ Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die Ausführungsbesti
 
 <sup>1</sup> Materielle Bestimmungen dieses Gesetzes sind auf die bei seinem Inkrafttreten laufenden Leistungen und festgesetzten Forderungen nicht anwendbar. Wegen Selbstverschulden gekürzte oder verweigerte Invaliden- oder Hinterlassenenrenten werden jedoch auf Antrag überprüft und gegebenenfalls frühestens vom Inkrafttreten dieses Gesetzes an auf Grund von Artikel 21 Absatz 1 und 2 neu festgesetzt.
 
-<sup>2</sup> …[^70]
+<sup>2</sup> …[^73]
 
-###### Art. 82a[^71] Übergangsbestimmung zur Änderung vom 21. Juni 2019
+###### Art. 82a[^74] Übergangsbestimmung zur Änderung vom 21. Juni 2019
 
 Für im Zeitpunkt des Inkrafttretens der Änderung vom 21. Juni 2019 beim erstinstanzlichen Gericht hängige Beschwerden gilt das bisherige Recht.
 
@@ -834,13 +842,13 @@ Für im Zeitpunkt des Inkrafttretens der Änderung vom 21. Juni 2019 beim erstin
 
 <sup>3</sup> Artikel 83 Absatz 2 tritt am ersten Tag des zweiten Monats nach dem unbenützten Ablauf der Referendumsfrist oder mit seiner Annahme in der Volksabstimmung in Kraft.
 
-Datum des Inkrafttretens:[^72] 1. Januar 2003 <br>Art. 83 Abs. 2: 1. März 2001
+Datum des Inkrafttretens:[^75] 1. Januar 2003 <br>Art. 83 Abs. 2: 1. März 2001
 
 Anhang
 
 # Änderung bisherigen Rechts
 
-…[^73]
+…[^76]
 
 [^1]: SR 101
 [^2]: BBl 1991 II 185
@@ -904,14 +912,17 @@ Anhang
 [^60]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
 [^61]: SR 0.142.112.681
 [^62]: SR 172.010
-[^63]: SR 170.32
-[^64]: SR 311.0
-[^65]: SR 311.0
-[^66]: SR 313.0
-[^67]: Fassung gemäss Anhang 1 Ziff. II 28 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^68]: SR 831.10
-[^69]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Gesetzliche Grundlage für die Überwachung von Versicherten), in Kraft seit 1. Okt. 2019 (AS 2019 2829; BBl 2017 7403 7421).
-[^70]: Aufgehoben durch Ziff. II 38 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^71]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607). Berichtigung der RedK der BVers vom 19. Mai 2021, publiziert am 18. Juni 2021 (AS 2021 358).
-[^72]: BRB vom 11. Sept. 2002
-[^73]: Die Änd. können unter AS 2002 3453 3472 3475 3371 konsultiert werden.
+[^63]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^64]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^65]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^66]: SR 170.32
+[^67]: SR 311.0
+[^68]: SR 311.0
+[^69]: SR 313.0
+[^70]: Fassung gemäss Anhang 1 Ziff. II 28 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^71]: SR 831.10
+[^72]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Gesetzliche Grundlage für die Überwachung von Versicherten), in Kraft seit 1. Okt. 2019 (AS 2019 2829; BBl 2017 7403 7421).
+[^73]: Aufgehoben durch Ziff. II 38 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^74]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607). Berichtigung der RedK der BVers vom 19. Mai 2021, publiziert am 18. Juni 2021 (AS 2021 358).
+[^75]: BRB vom 11. Sept. 2002
+[^76]: Die Änd. können unter AS 2002 3453 3472 3475 3371 konsultiert werden.
