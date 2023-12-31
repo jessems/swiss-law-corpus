@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/2/3"
 title: "Landratsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/2/3/versions/2260/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/2/3/versions/2456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7042"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landratsverordnung \*
 
 (LRV)
 
-Vom 13.04.1994 (Stand 01.01.2022)
+Vom 13.04.1994 (Stand 01.01.2024)
 
 Der Landrat des Kantons Glarus,
 
@@ -1316,6 +1316,13 @@ beschliesst:
 
 <sup>1</sup> Die Entschädigung der Ratsmitglieder richtet sich nach der Lohnverordnung.
 
+###### Art. 133a \* Fraktionen
+
+<sup>1</sup> Die Fraktionen erhalten:
+
+- a. einen Grundbeitrag von 500 Franken pro Jahr; und
+- b. einen Beitrag von 50 Franken pro Mitglied und Jahr.
+
 ###### Art. 134–137 \* …
 
 # 10. Schlussbestimmungen
@@ -1323,6 +1330,10 @@ beschliesst:
 ###### Art. 138 Notrecht
 
 <sup>1</sup> Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die Zwecke des Notrechtsgesetzes[^7] erfordern, an die Vorschriften der Artikel 7 (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
+
+###### Art. 138a \* Übergangsbestimmung zur Änderung vom 22. November 2023
+
+<sup>1</sup> Der Fraktionsbeitrag nach Artikel 133a wird erstmals für das Amtsjahr 2024/2025 ausgerichtet.
 
 ###### Art. 139 \* …
 
@@ -1552,6 +1563,8 @@ SBE V/7 367
 | 04.12.2019 | 01.09.2021 | Art. 127a | eingefügt | SBE 2021 19 |
 | 04.12.2019 | 01.09.2021 | Art. 128 | aufgehoben | SBE 2021 19 |
 | 04.12.2019 | 01.01.2022 | Art. 15a Abs. 3 | geändert | SBE 2021 34 |
+| 22.11.2023 | 01.01.2024 | Art. 133a | eingefügt | SBE 2023 41 |
+| 22.11.2023 | 01.01.2024 | Art. 138a | eingefügt | SBE 2023 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1763,11 +1776,13 @@ SBE V/7 367
 | Art. 133 | 29.06.2005 | 29.06.2005 | totalrevidiert | SBE IX/4 241 |
 | Art. 133 | 21.11.2007 | 01.01.2008 | aufgehoben | SBE X/6 388 |
 | Art. 133 | 05.05.2010 | 30.06.2010 | eingefügt | SBE XI/6 423 |
+| Art. 133a | 22.11.2023 | 01.01.2024 | eingefügt | SBE 2023 41 |
 | Art. 134 | 21.11.2007 | 01.01.2008 | aufgehoben | SBE X/6 388 |
 | Art. 134 Abs. 1 | 07.11.2001 | 01.01.2001 | geändert | SBE VIII/3 151 |
 | Art. 135 | 21.11.2007 | 01.01.2008 | aufgehoben | SBE X/6 388 |
 | Art. 136 | 21.11.2007 | 01.01.2008 | aufgehoben | SBE X/6 388 |
 | Art. 137 | 21.11.2007 | 01.01.2008 | aufgehoben | SBE X/6 388 |
+| Art. 138a | 22.11.2023 | 01.01.2024 | eingefügt | SBE 2023 41 |
 | Art. 139 | 05.05.2010 | 30.06.2010 | aufgehoben | SBE XI/6 423 |
 
 [^1]: GS I A/1,
