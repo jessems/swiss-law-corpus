@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG)"
 short: "BankG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20230101/de/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20230101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20240101/de/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20240101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Banken und Sparkassen
 
 (Bankengesetz, BankG)[^1]
 
-vom 8. November 1934 (Stand am 1. Januar 2023)
+vom 8. November 1934 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -41,7 +41,7 @@ Dem Gesetz unterstehen insbesondere nicht:
 
 <sup>4</sup> Der Ausdruck «Bank» oder «Bankier», allein oder in Wortverbindungen, darf in der Firma, in der Bezeichnung des Geschäftszweckes und in der Geschäftsreklame nur für Institute verwendet werden, die eine Bewilligung der Eidgenössischen Finanzmarktaufsicht (FINMA) als Bank erhalten haben. Vorbehalten bleibt Artikel 2 Absatz 3.[^7]
 
-<sup>5</sup> Die Schweizerische Nationalbank und die Pfandbriefzentralen fallen nur soweit unter das Gesetz, als dies ausdrücklich gesagt ist.
+<sup>5</sup> Die Schweizerische Nationalbank (Nationalbank) und die Pfandbriefzentralen fallen nur soweit unter das Gesetz, als dies ausdrücklich gesagt ist.
 
 ###### Art. 1a[^8] Banken
 
@@ -84,7 +84,7 @@ Vorbehalten bleiben die folgenden Bestimmungen:
 
 <sup>6</sup> Wird der Schwellenwert von 100 Millionen Franken überschritten, so muss dies innerhalb von 10 Tagen der FINMA gemeldet und ihr innerhalb von 90 Tagen ein Bewilligungsgesuch nach Artikel 1*a*eingereicht werden. Vorbehalten bleibt Absatz 5.
 
-###### Art. 1<sup>bis</sup>[^16]
+###### Art. 1<sup>bis</sup> [^16]
 
 ###### Art. 2[^17]
 
@@ -99,7 +99,7 @@ Die Bestimmungen dieses Gesetzes finden sinngemäss Anwendung auf die von auslä
 
 <sup>3</sup> Der Bundesrat ist befugt, auf der Grundlage gegenseitiger Anerkennung von gleichwertigen Regelungen der Banktätigkeiten und von gleichwertigen Massnahmen im Bereich der Bankenaufsicht Staatsverträge abzuschliessen, welche vorsehen, dass Banken aus den Vertragsstaaten ohne Bewilligung der FINMA eine Zweigniederlassung oder eine Vertretung eröffnen können.[^20]
 
-###### Art. 2<sup>bis</sup>[^21]
+###### Art. 2<sup>bis</sup> [^21]
 
 <sup>1</sup>
 
@@ -193,7 +193,7 @@ Die FINMA kann eine Finanzgruppe oder ein bank- oder effektenhandelsdominiertes 
 
 ###### Art. 3h[^43]
 
-###### Art. 3<sup>bis</sup>[^44]
+###### Art. 3<sup>bis</sup> [^44]
 
 <sup>1</sup>
 
@@ -205,7 +205,7 @@ Die FINMA kann die Bewilligung zur Errichtung einer Bank, die nach schweizerisch
 
 <sup>1bis</sup> Ist eine Bank Teil einer Finanzgruppe oder eines Finanzkonglomerates, so kann die FINMA die Bewilligung von der Zustimmung der massgeblichen ausländischen Aufsichtsbehörden abhängig machen.[^48]
 
-<sup>2</sup> Die Bank hat der Schweizerischen Nationalbank über ihren Geschäftskreis und ihre Beziehungen zum Ausland Auskunft zu erteilen.
+<sup>2</sup> Die Bank hat der Nationalbank über ihren Geschäftskreis und ihre Beziehungen zum Ausland Auskunft zu erteilen.
 
 <sup>3</sup> Eine nach schweizerischem Recht organisierte Bank fällt unter Absatz 1, wenn Ausländer mit qualifizierten Beteiligungen direkt oder indirekt mit mehr als der Hälfte der Stimmen an ihr beteiligt sind oder auf sie in anderer Weise einen beherrschenden Einfluss ausüben.[^49]
 
@@ -214,7 +214,7 @@ Als Ausländer gelten:
 - a. natürliche Personen, die weder das Schweizer Bürgerrecht noch eine Niederlassungsbewilligung in der Schweiz besitzen;
 - b. juristische Personen und Personengesellschaften, die ihren Sitz im Ausland haben oder, wenn sie ihren Sitz im Inland haben, von Personen gemäss Buchstabe *a* beherrscht sind.
 
-###### Art. 3<sup>ter</sup>[^50]
+###### Art. 3<sup>ter</sup> [^50]
 
 <sup>1</sup> Banken, die nach ihrer Gründung ausländisch beherrscht werden, bedürfen einer zusätzlichen Bewilligung gemäss Artikel 3<sup>bis</sup>.
 
@@ -222,7 +222,7 @@ Als Ausländer gelten:
 
 <sup>3</sup> Die Mitglieder der Verwaltung und Geschäftsführung der Bank haben der FINMA alle Tatsachen zu melden, die auf eine ausländische Beherrschung der Bank oder auf einen Wechsel von Ausländern mit qualifizierten Beteiligungen schliessen lassen.[^52]
 
-###### Art. 3<sup>quater</sup>[^53]
+###### Art. 3<sup>quater</sup> [^53]
 
 <sup>1</sup> Der Bundesrat ist befugt, in Staatsverträgen die besonderen Bewilligungsvoraussetzungen nach den Artikeln 3<sup>bis</sup> und 3<sup>ter</sup> ganz oder teilweise nicht anwendbar zu erklären, wenn Staatsangehörige aus einem Vertragsstaat sowie juristische Personen mit Sitz in einem Vertragsstaat eine Bank nach schweizerischem Recht errichten, übernehmen oder eine qualifizierte Beteiligung daran erwerben. Soweit keine anderslautenden internationalen Verpflichtungen entgegenstehen, kann er dies davon abhängig machen, dass der Vertragsstaat Gegenrecht gewährt.
 
@@ -270,7 +270,7 @@ Banken dürfen ihren Muttergesellschaften, welche ihrerseits von einer Bank- ode
 
 <sup>2</sup> Erscheinen die Voraussetzungen der Übermittlung nach Absatz 1 zweifelhaft, so können die Banken eine Verfügung der FINMA verlangen, welche die Übermittlung der Informationen erlaubt oder untersagt.
 
-###### Art. 4<sup>sexies</sup>[^62]
+###### Art. 4<sup>sexies</sup> [^62]
 
 Für kryptobasierte Vermögenswerte, die die Bank als Depotwerte für Depotkunden hält, kann die FINMA im Einzelfall einen Höchstbetrag festlegen, wenn dies aufgrund der mit dem Geschäft verbundenen Risiken als geboten erscheint. Sie berücksichtigt insbesondere die Funktion der kryptobasierten Vermögenswerte, die ihnen zugrunde liegenden Technologien sowie risikomindernde Faktoren.
 
@@ -333,7 +333,7 @@ Die Systemrelevanz einer Bank beurteilt sich nach deren Grösse, deren Vernetzun
 - c. das Verhältnis zwischen der Bilanzsumme der Bank und dem jährlichen Bruttoinlandprodukt der Schweiz;
 - d. das Risikoprofil der Bank, welches sich anhand des Geschäftsmodells, der Bilanzstruktur, der Qualität der Aktiven, der Liquidität und des Verschuldungsgrades bestimmt.
 
-<sup>3</sup> Die Schweizerische Nationalbank (Nationalbank) bezeichnet nach Anhörung der FINMA durch Verfügung die systemrelevanten Banken und deren systemrelevante Funktionen.
+<sup>3</sup> Die Nationalbank bezeichnet nach Anhörung der FINMA durch Verfügung die systemrelevanten Banken und deren systemrelevante Funktionen.
 
 ###### Art. 9 Besondere Anforderungen
 
@@ -505,7 +505,7 @@ Die Genossenschaftsbank kann unter folgenden Voraussetzungen eigene Beteiligungs
 
 <sup>1</sup> Einlagen, die in irgendeiner Wortverbindung durch den Ausdruck «Sparen» gekennzeichnet sind, dürfen nur von Banken entgegengenommen werden, die öffentlich Rechnung ablegen. Alle andern Unternehmen sind zur Entgegennahme von Spareinlagen nicht berechtigt und dürfen weder in der Firma noch in der Bezeichnung des Geschäftszweckes noch in Geschäftsreklamen den Ausdruck «Sparen» mit Bezug auf die bei ihnen gemachten Geldeinlagen verwenden.[^81]
 
-<sup>2</sup> <sup>–</sup><sup>3</sup> …[^82]
+<sup>2<sup>–</sup><sup>3</sup></sup> …[^82]
 
 ###### Art. 16[^83]
 
@@ -539,29 +539,29 @@ Als Depotwerte im Sinne von Artikel 37*d* des Gesetzes gelten:[^84]
 
 Die FINMA kann selbst direkte Prüfungen bei Banken, Bankgruppen und Finanzkonglomeraten durchführen, wenn dies angesichts von deren wirtschaftlichen Bedeutung, der Komplexität des abzuklärenden Sachverhalts oder zur Abnahme interner Modelle notwendig ist.
 
-###### Art. 23<sup>bis</sup>[^95]
+###### Art. 23<sup>bis</sup> [^95]
 
 <sup>1</sup> Gliedert eine Bank wesentliche Funktionen auf andere natürliche oder juristische Personen aus, so unterstehen diese der Auskunfts- und Meldepflicht nach Artikel 29 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^96].
 
 <sup>2</sup> Die FINMA kann bei diesen Personen jederzeit Prüfungen vornehmen.
 
-###### Art. 23<sup>ter</sup>[^97]
+###### Art. 23<sup>ter</sup> [^97]
 
 Zur Durchsetzung von Artikel 3 Absätze 2 Buchstabe c<sup>bis</sup> und 5 dieses Gesetzes kann die FINMA insbesondere das Stimmrecht suspendieren, das an Aktien oder Anteile gebunden ist, die von Aktionären oder Gesellschaftern mit einer qualifizierten Beteiligung gehalten werden.
 
-###### Art. 23<sup>quater</sup>[^98]
+###### Art. 23<sup>quater</sup> [^98]
 
-###### Art. 23<sup>quinquies</sup>[^99]
+###### Art. 23<sup>quinquies</sup> [^99]
 
 <sup>1</sup> Entzieht die FINMA einer Bank die Bewilligung zur Geschäftstätigkeit, so bewirkt dies bei juristischen Personen und Kollektiv- und Kommanditgesellschaften die Auflösung und bei Einzelfirmen[^100] die Löschung im Handelsregister. Die FINMA bezeichnet den Liquidator und überwacht seine Tätigkeit.
 
 <sup>2</sup> Vorbehalten bleiben Massnahmen nach dem elften Abschnitt.
 
-###### Art. 23<sup>sexies</sup>[^101]
+###### Art. 23<sup>sexies</sup> [^101]
 
-###### Art. 23<sup>septies</sup>[^102]
+###### Art. 23<sup>septies</sup> [^102]
 
-###### Art. 23<sup>octies</sup>[^103]
+###### Art. 23<sup>octies</sup> [^103]
 
 ###### Art. 24[^104]
 
@@ -579,7 +579,7 @@ Besteht begründete Besorgnis, dass eine Bank überschuldet ist oder ernsthafte 
 
 <sup>2</sup> Die Schutzmassnahmen können selbständig oder in Verbindung mit einer Sanierung oder Konkursliquidation angeordnet werden.
 
-<sup>3</sup> Die Bestimmungen über das Nachlassverfahren (Art. 293–336 des Bundesgesetzes vom 11. April 1889[^107] über Schuldbetreibung und Konkurs [SchKG]), über die drohende Zahlungsunfähigkeit (Art. 725 OR[^108]), über den Kapitalverlust (Art. 725*a* OR), über die Überschuldung (Art. 725*b* OR) und über die Aufwertung von Grundstücken und Beteiligungen (Art. 725*c* OR) sowie über die Benachrichtigung des Gerichts (Art. 716*a*Abs. 1 Ziff. 7 und 728*c*Abs. 3 OR) sind auf Banken nicht anwendbar.[^109]
+<sup>3</sup> Die Bestimmungen über das Nachlassverfahren (Art. 293–336 des Bundesgesetzes vom 11. April 1889[^107] über Schuldbetreibung und Konkurs [SchKG]), und über die Benachrichtigung des Gerichts (Art. 716*a* Abs. 1 Ziff. 7, 725*a* Abs. 3, 725*b*Abs. 3 und 728*c* Abs. 3 OR[^108]) sind auf Banken nicht anwendbar.[^109]
 
 <sup>4</sup> Die Anordnungen der FINMA umfassen sämtliches Vermögen der Bank mit Aktiven und Passiven und Vertragsverhältnisse, ob sie sich nun im In- oder im Ausland befinden.[^110]
 
@@ -1119,11 +1119,11 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 50[^200]
 
-###### Art. 50<sup>bis</sup>[^201]
+###### Art. 50<sup>bis</sup> [^201]
 
 ###### Art. 51[^202]
 
-###### Art. 51<sup>bis</sup>[^203]
+###### Art. 51<sup>bis</sup> [^203]
 
 # Fünfzehnter Abschnitt: Übergangs- und Schlussbestimmungen
 
@@ -1324,7 +1324,7 @@ Die Anforderungen an die Selbstregulierung nach Artikel 37*h* Absatz 3 Buchstabe
 [^106]: Ausdruck gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^107]: SR 281.1
 [^108]: SR 220
-[^109]: Fassung gemäss Ziff. IV 1 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^109]: Fassung gemäss Ziff. III des BG vom 18. März 2022, in Kraft seit 1. Jan. 2024 (AS 2023 355; BBl 2020 8967).
 [^110]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
 [^111]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 [^112]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
