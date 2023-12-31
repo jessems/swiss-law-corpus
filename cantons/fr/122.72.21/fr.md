@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2023-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/7805/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8015/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la classification des fonctions du personnel de l'Etat
 
-du 29.11.2022 (version entrée en vigueur le 01.08.2023)
+du 29.11.2022 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -89,7 +89,7 @@ Arrête:
 - 3 00 ENSEIGNEMENT
   -  Ecoles primaires
   -  Ecoles du cycle d'orientation (CO)
-  -  Ecoles professionnelles initiales
+  -  Ecoles professionnelles (EP)
   -  Ecoles supérieures (ES)
   -  Hautes écoles spécialisées (HEG-FR, HETS-FR, HEIA-FR, HEdS-FR)
   -  Haute Ecole pédagogique Fribourg (HEP-PH FR)
@@ -148,7 +148,7 @@ Arrête:
 
 **EDFR** Etablissement de détention fribourgeois
 
-**EP** Ecole professionnelle
+**EP** Ecoles professionnelles
 
 **EPD** Etudes postdiplômes
 
@@ -230,32 +230,38 @@ Arrête:
 | 1 10 170 | Collaborateur/trice administratif/ive | 12–14 | m |
 | 1 10 180 | Collaborateur/trice administratif/ive supérieur/e | 16–18 | c |
 | 1 10 190 | Collaborateur/trice administratif/ive diplômé/e | 18–20 |  |
-| 1 10 210 | Chef/fe de bureau | 13–15 |  |
-| 1 10 230 | Adjoint/e du/de la chef/fe de section | 14–18 |  |
-| 1 10 250 | Adjoint/e du/de la chef/fe de secteur | 14–18 |  |
+| 1 10 210 | … | … | … |
+| 1 10 230 | … | … | … |
+| 1 10 250 | … | … | … |
 | 1 10 280 | Officier/ière de l'état civil | 14 | m |
-| 1 10 290 | Chef/fe d'office de l'état civil régional | 16 | c |
-| 1 10 330 | Adjoint/e administratif/ive | 16–22 |  |
-| 1 10 350 | Chef/fe de section | 18–24 |  |
-| 1 10 370 | Chef/fe de secteur | 18–24 |  |
+| 1 10 290 | … | … | … |
+| 1 10 320 | Chef/fe de groupe | 12–20 (22\*) |  |
+| 1 10 330 | … | … | … |
+| 1 10 350 | … | … | … |
+| 1 10 370 | … | … | … |
 | 1 10 410 | Collaborateur/trice scientifique | 20–24 | c |
 | 1 10 430 | Juriste | 20–24 | c |
 | 1 10 450 | Economiste | 20–24 | c |
-| 1 10 490 | Adjoint/e du/de la chef/fe de service | 16–26 |  |
+| 1 10 480 | Adjoint/e de cadre | 12–26 |  |
+| 1 10 490 | … | … | … |
 | 1 10 510 | Adjoint/e du/de la directeur/trice (pour les établissements selon l'article 2 RPers) | 23–26 |  |
+| 1 10 520 | Cadre B | 20–26 (28\*) |  |
 | 1 10 570 | Chef/fe de service adjoint/e | 25–32 | m |
 | 1 10 590 | Directeur/trice adjoint/e (pour les établissements selon l'article 2 RPers) | 27–30 |  |
+| 1 10 620 | Cadre A | 26–28 (30\*) |  |
 | 1 10 630 | Conservateur/trice du Registre foncier | 24–30 |  |
 | 1 10 650 | Conseiller/ère scientifique | 26–30 |  |
 | 1 10 670 | Conseiller/ère juridique | 26–30 |  |
 | 1 10 690 | Conseiller/ère économique | 26–30 |  |
 | 1 10 710 | Chef/fe de service | 24–36 | m |
-| 1 10 720 | Directeur/trice d'une institution culturelle | 28–30 |  |
-| 1 10 725 | Directeur/trice adjoint/e d'une institution culturelle | 25–28 |  |
+| 1 10 720 | … | … | … |
+| 1 10 725 | … | … | … |
 | 1 10 730 | Secrétaire général/e | 34 | m |
 | 1 10 750 | Directeur/trice (pour les établissements selon l'article 2 RPers) | 28–36 | m |
 | 1 10 770 | Administrateur/trice (pour les établissements selon l'article 2 RPers) | 30–34 |  |
-| 1 10 790 | Lieutenant/e de préfet | 25–28 | m |
+| 1 10 790 | Lieutenant/e de préfet | 28–30 | m |
+
+*\* Classe d'exception*
 
 ### 1 20 Traduction
 
@@ -267,7 +273,7 @@ Arrête:
 |---|---|---|---|
 | 1 20 010 | Interprète | 18 |  |
 | 1 20 030 | Traducteur/trice | 22 | m |
-| 1 20 050 | Chef/fe traducteur/trice | 26–28 |  |
+| 1 20 050 | … | … | … |
 
 ### 1 30 Comptabilité – Caisse – Contrôle financier
 
@@ -281,8 +287,8 @@ Arrête:
 | 1 30 020 | Collaborateur/trice en gestion comptable | 12–14 |  |
 | 1 30 090 | Inspecteur/trice financier/ière | 18–22 | m |
 | 1 30 110 | Collaborateur/trice spécialisé/e en comptabilité | 16–18 | m |
-| 1 30 130 | Chef/fe comptable | 18–22 |  |
-| 1 30 150 | Chef/fe de la comptabilité générale de l'Etat | 29–30 |  |
+| 1 30 130 | … | … | … |
+| 1 30 150 | … | … | … |
 
 ### 1 40 Taxation – Contrôle – Révision
 
@@ -296,9 +302,9 @@ Arrête:
 | 1 40 030 | Taxateur/trice fiscal/e | 12–15 | m |
 | 1 40 070 | Taxateur/trice fiscal/e principal/e | 16–17 |  |
 | 1 40 130 | Réviseur/e | 19–23 | c |
-| 1 40 170 | Chef/fe de secteur adjoint/e SCC | 20–25 |  |
-| 1 40 190 | Chef/fe de secteur SCC | 24–27 |  |
-| 1 40 210 | Chef/fe de section SCC | 28–29 |  |
+| 1 40 170 | … | … | … |
+| 1 40 190 | … | … | … |
+| 1 40 210 | … | … | … |
 
 ### 1 50 Archives – Bibliothèques – Médiathèques
 
@@ -312,7 +318,7 @@ Arrête:
 | 1 50 070 | Agent/e en information documentaire | 08–10 | m |
 | 1 50 110 | Bibliothécaire-médiathécaire | 15–18 | m |
 | 1 50 150 | Bibliothécaire-médiathécaire scientifique | 18–20 | c |
-| 1 50 190 | Chef/fe de secteur/d'unité | 22–24 | c |
+| 1 50 190 | … | … | … |
 
 ### 1 55 Offices régionaux de placement (ORP)
 
@@ -323,7 +329,7 @@ Arrête:
 | Codes | Fonctions | Classes | Statut |
 |---|---|---|---|
 | 1 55 010 | Conseiller/ère en personnel ORP | 16–18 | m |
-| 1 55 050 | Chef/fe de groupe ORP | 20–22 |  |
+| 1 55 050 | … | … | … |
 
 ### 1 60 Etablissement cantonal des assurances sociales (ECAS)
 
@@ -350,7 +356,7 @@ Arrête:
 |---|---|---|---|
 | 2 10 010 | Substitut/e à l'Office des poursuites | 16–20 |  |
 | 2 10 020 | Huissier/ière à l'Office des poursuites | 14 |  |
-| 2 10 040 | Huissier/ière-chef/fe de secteur à l'Office des poursuites | 15 |  |
+| 2 10 040 | … | … | … |
 | 2 10 060 | Huissier/ière à l'Office des faillites | 11 |  |
 | 2 10 070 | Substitut/e à l'Office des faillites | 20 |  |
 | 2 10 090 | Préposé/e à l'Office des poursuites | 22–26 | m |
@@ -448,7 +454,7 @@ Arrête:
 
 | Codes | Fonctions | Classes | Statut |
 |---|---|---|---|
-| 2 50 010 | Instructeur/trice PC | 14–16 | c |
+| 2 50 020 | Instructeur/trice PC | 14–16 | c |
 
 ## 3 00 ENSEIGNEMENT
 
@@ -482,17 +488,17 @@ Arrête:
 | 3 20 150 | Adjoint/e du/de la directeur/trice d'école du cycle d'orientation | 24 |  |
 | 3 20 160 | Directeur/trice d'école du cycle d'orientation | 28 | m |
 
-### 3 30 Ecoles professionnelles initiales
+### 3 30 Ecoles professionnelles (EP)
 
 ###### Art. A2-16
 
-<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Ecoles professionnelles initiales»:
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Ecoles professionnelles (EP)»:
 
 | Codes | Fonctions | Classes | Statut |
 |---|---|---|---|
 | 3 30 030 | Maître/sse professionnel/le | 22–25 | c |
-| 3 30 070 | Doyen/ne EP | 25–27 | m |
-| 3 30 110 | Directeur/trice d'une école de formation professionnelle initiale | 30 | m |
+| 3 30 070 | Doyen/ne EP | 26–27 | m |
+| 3 30 110 | Directeur/trice d'une école professionnelle | 30 | m |
 
 ### 3 35 Ecoles supérieures (ES)
 
@@ -558,7 +564,7 @@ Arrête:
 |---|---|---|---|
 | 3 60 010 | Collaborateur/trice pédagogique | 19–25 | m |
 | 3 60 070 | Conseiller/ère en orientation professionnelle, universitaire et de carrière | 22 |  |
-| 3 60 090 | Administrateur/trice d'école | 19–24 |  |
+| 3 60 090 | … | … | … |
 | 3 60 110 | Inspecteur/trice scolaire | 26–29 | m |
 
 ### 3 70 Conservatoire de Fribourg (COF)
@@ -602,8 +608,8 @@ Arrête:
 |---|---|---|---|
 | 4 10 030 | Ouvrier/ière spécialisé/e | 04–06 | m |
 | 4 10 050 | Ouvrier/ière qualifié/e | 08–10 | m |
-| 4 10 070 | Contremaître/sse | 13–15 |  |
-| 4 10 090 | Chef/fe d'atelier | 13–15 |  |
+| 4 10 070 | … | … | … |
+| 4 10 090 | … | … | … |
 
 ### 4 15 Personnel de magasin
 
@@ -615,7 +621,7 @@ Arrête:
 |---|---|---|---|
 | 4 15 010 | Responsable de matériel | 07–09 |  |
 | 4 15 030 | Magasinier/ière | 07–09 |  |
-| 4 15 050 | Chef/fe magasinier/ière | 10–12 |  |
+| 4 15 050 | … | … | … |
 
 ### 4 20 Personnel d'intendance
 
@@ -641,7 +647,7 @@ Arrête:
 | 4 25 010 | Personnel de nettoyage | 03–05 |  |
 | 4 25 030 | Aide-concierge | 04–06 |  |
 | 4 25 050 | Concierge | 11 | m |
-| 4 25 070 | Chef/fe concierge | 12–13 |  |
+| 4 25 070 | … | … | … |
 
 ### 4 30 Entretien des routes
 
@@ -654,7 +660,7 @@ Arrête:
 | 4 30 010 | Cantonnier/ière | 06–08 | m |
 | 4 30 050 | Chauffeur/e cantonnier/ière | 09 | m |
 | 4 30 070 | Chauffeur/e machiniste | 09 | m |
-| 4 30 110 | Chef/fe d'équipe | 12 | m |
+| 4 30 110 | … | … | … |
 
 ### 4 40 Surveillance
 
@@ -713,15 +719,15 @@ Arrête:
 | 5 10 090 | Assistant/e technique | 12–14 |  |
 | 5 10 110 | Collaborateur/trice technique | 12–14 | m |
 | 5 10 130 | Collaborateur/trice technique supérieur/e | 16–18 | c |
-| 5 10 170 | Chef/fe technique | 16–18 |  |
+| 5 10 170 | … | … | … |
 | 5 10 190 | Technicien/ne | 12–14 |  |
 | 5 10 220 | Inspecteur/trice du travail | 17–21 |  |
 | 5 10 230 | Collaborateur/trice technique diplômé/e B | 16–18 | m |
 | 5 10 240 | Collaborateur/trice technique diplômé/e A | 18–20 | m |
-| 5 10 250 | Adjoint/e du/de la chef/fe d'un service technique | 16–22 |  |
-| 5 10 270 | Chef/fe d'un service technique | 18–24 |  |
-| 5 10 290 | Chef/fe de section/secteur HES | 20–24 |  |
-| 5 10 330 | Chef/fe de section EPF/universitaire – Chef/fe de secteur EPF/universitaire | 24–28 |  |
+| 5 10 250 | … | … | … |
+| 5 10 270 | … | … | … |
+| 5 10 290 | … | … | … |
+| 5 10 330 | … | … | … |
 
 ### 5 15 Office de la circulation et de la navigation (OCN)
 
@@ -743,7 +749,7 @@ Arrête:
 
 | Codes | Fonctions | Classes | Statut |
 |---|---|---|---|
-| 5 20 030 | Rédacteur/trice responsable d'inventaire | 22–24 |  |
+| 5 20 030 | … | … | … |
 | 5 20 050 | Restaurateur/trice d'art | 18–20 |  |
 
 ### 5 25 Archéologie (SAEF)
@@ -756,7 +762,7 @@ Arrête:
 |---|---|---|---|
 | 5 25 020 | Technicien/ne de fouille spécialisé/e | 16 |  |
 | 5 25 030 | Assistant/e scientifique SAEF | 18–20 | m |
-| 5 25 050 | Chef/fe de secteur SAEF | 22–24 |  |
+| 5 25 050 | … | … | … |
 
 ### 5 30 Forêts
 
@@ -767,7 +773,7 @@ Arrête:
 | Codes | Fonctions | Classes | Statut |
 |---|---|---|---|
 | 5 30 010 | Forestier/ière | 15–16 | m |
-| 5 30 030 | Ingénieur/e forestier/ière d'arrondissement | 28 |  |
+| 5 30 030 | … | … | … |
 
 ### 5 35 Laboratoire
 
@@ -780,7 +786,7 @@ Arrête:
 | 5 35 070 | Laborantin/e | 11–12 | m |
 | 5 35 090 | Laborantin/e spécialisé/e | 13–14 | m |
 | 5 35 110 | Laborantin/e-chef/fe | 15 | m |
-| 5 35 170 | Chef/fe de laboratoire EPF/universitaire | 24–28 |  |
+| 5 35 170 | … | … | … |
 
 ### 5 37 Service de la sécurité alimentaire et des affaires vétérinaires (SAAV)
 
@@ -794,7 +800,7 @@ Arrête:
 | 5 37 040 | Contrôleur/euse des denrées alimentaires | 16–18 | m |
 | 5 37 060 | Inspecteur/trice cantonal/e des denrées alimentaires | 18–20 | m |
 | 5 37 110 | Vétérinaire officiel/le | 22–24 |  |
-| 5 37 120 | Vétérinaire officiel/le chef/fe de site | 26–27 |  |
+| 5 37 120 | … | … | … |
 
 ### 5 50 Grangeneuve
 
@@ -838,9 +844,9 @@ Arrête:
 | 5 60 310 | Manager de la qualité TIC | 18–20 |  |
 | 5 60 320 | Responsable de la sécurité TIC | 21–25 |  |
 | 5 60 340 | Architecte TIC | 21–25 |  |
-| 5 60 440 | Chef/fe de secteur SITel | 18–24 |  |
-| 5 60 490 | Adjoint/e du/de la chef/fe de section SITel | 24–26 |  |
-| 5 60 510 | Chef/fe de section SITel | 27–28 |  |
+| 5 60 440 | … | … | … |
+| 5 60 490 | … | … | … |
+| 5 60 510 | … | … | … |
 
 ## 6 00 MÉDICAL – PARAMÉDICAL – SOCIAL
 
@@ -979,13 +985,117 @@ Arrête:
 | 29.11.2022 | Acte | acte de base | 01.01.2023 | 2022_122 |
 | 06.07.2023 | Art. A2-10 al. 1, Tableau, "2 30 460" | introduit | 01.08.2023 | 2023_066 |
 | 06.07.2023 | Art. A2-10 al. 1, Tableau, "2 30 470" / "Fonctions" | modifié | 01.08.2023 | 2023_066 |
+| 12.12.2023 | Art. A1-1 al. 1, 3 00, 3 30 | modifié | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A1-2 al. 1 | modifié | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1 | modifié | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 210" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 230" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 250" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 290" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 320" | introduit | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 330" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 350" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 370" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 480" | introduit | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 490" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 520" | introduit | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 620" | introduit | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 720" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 725" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 al. 1, Tableau, "1 10 790" / "Classes" | modifié | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-2 al. 1, Tableau, "1 20 050" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-3 al. 1, Tableau, "1 30 130" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-3 al. 1, Tableau, "1 30 150" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-4 al. 1, Tableau, "1 40 170" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-4 al. 1, Tableau, "1 40 190" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-4 al. 1, Tableau, "1 40 210" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-5 al. 1, Tableau, "1 50 190" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-6 al. 1, Tableau, "1 55 050" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-8 al. 1, Tableau, "2 10 040" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-13 al. 1, Tableau, "2 50 020" | renommé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Section 3 30 | modifié | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-16 al. 1 | modifié | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-16 al. 1, Tableau, "3 30 070" / "Fonctions" | modifié | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-16 al. 1, Tableau, "3 30 070" / "Classes" | modifié | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-16 al. 1, Tableau, "3 30 110" / "Fonctions" | modifié | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-21 al. 1, Tableau, "3 60 090" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-24 al. 1, Tableau, "4 10 070" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-24 al. 1, Tableau, "4 10 090" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-25 al. 1, Tableau, "4 15 050" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-27 al. 1, Tableau, "4 25 070" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-28 al. 1, Tableau, "4 30 110" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 al. 1, Tableau, "5 10 170" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 al. 1, Tableau, "5 10 250" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 al. 1, Tableau, "5 10 270" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 al. 1, Tableau, "5 10 290" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 al. 1, Tableau, "5 10 330" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-34 al. 1, Tableau, "5 20 030" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-35 al. 1, Tableau, "5 25 050" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-36 al. 1, Tableau, "5 30 030" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-37 al. 1, Tableau, "5 35 170" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-38 al. 1, Tableau, "5 37 120" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-40 al. 1, Tableau, "5 60 440" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-40 al. 1, Tableau, "5 60 490" | abrogé | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-40 al. 1, Tableau, "5 60 510" | abrogé | 01.01.2024 | 2023_118 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 29.11.2022 | 01.01.2023 | 2022_122 |
+| Art. A1-1 al. 1, 3 00, 3 30 | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A1-2 al. 1 | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1 | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 210" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 230" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 250" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 290" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 320" | introduit | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 330" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 350" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 370" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 480" | introduit | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 490" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 520" | introduit | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 620" | introduit | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 720" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 725" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 al. 1, Tableau, "1 10 790" / "Classes" | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-2 al. 1, Tableau, "1 20 050" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-3 al. 1, Tableau, "1 30 130" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-3 al. 1, Tableau, "1 30 150" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-4 al. 1, Tableau, "1 40 170" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-4 al. 1, Tableau, "1 40 190" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-4 al. 1, Tableau, "1 40 210" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-5 al. 1, Tableau, "1 50 190" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-6 al. 1, Tableau, "1 55 050" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-8 al. 1, Tableau, "2 10 040" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-10 al. 1, Tableau, "2 30 460" | introduit | 06.07.2023 | 01.08.2023 | 2023_066 |
 | Art. A2-10 al. 1, Tableau, "2 30 470" / "Fonctions" | modifié | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. A2-13 al. 1, Tableau, "2 50 020" | renommé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Section 3 30 | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-16 al. 1 | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-16 al. 1, Tableau, "3 30 070" / "Fonctions" | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-16 al. 1, Tableau, "3 30 070" / "Classes" | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-16 al. 1, Tableau, "3 30 110" / "Fonctions" | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-21 al. 1, Tableau, "3 60 090" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-24 al. 1, Tableau, "4 10 070" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-24 al. 1, Tableau, "4 10 090" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-25 al. 1, Tableau, "4 15 050" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-27 al. 1, Tableau, "4 25 070" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-28 al. 1, Tableau, "4 30 110" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 al. 1, Tableau, "5 10 170" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 al. 1, Tableau, "5 10 250" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 al. 1, Tableau, "5 10 270" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 al. 1, Tableau, "5 10 290" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 al. 1, Tableau, "5 10 330" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-34 al. 1, Tableau, "5 20 030" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-35 al. 1, Tableau, "5 25 050" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-36 al. 1, Tableau, "5 30 030" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-37 al. 1, Tableau, "5 35 170" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-38 al. 1, Tableau, "5 37 120" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-40 al. 1, Tableau, "5 60 440" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-40 al. 1, Tableau, "5 60 490" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-40 al. 1, Tableau, "5 60 510" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
 
 [^1]: Voir le règlement de la HES-SO//FR sur l'accès à la fonction de professeur‑e HES ordinaire pour le corps professoral de la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR).
