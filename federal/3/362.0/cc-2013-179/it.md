@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Ordinanza dell' 8 marzo 2013 sulla parte nazionale del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE (Ordinanza N-SIS)"
 lang: "it"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20231015/it/xml/fedlex-data-admin-ch-eli-cc-2013-179-20231015-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2013-179-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla parte nazionale del Sistema d’informazione <br>di Schengen
 
 (Ordinanza N-SIS)
 
-dell’8 marzo 2013 (Stato 15 ottobre 2023)
+dell’8 marzo 2013 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -1097,7 +1097,7 @@ La responsabilità per danni correlati alla gestione del SIS è retta dagli arti
 La sicurezza dei dati è retta da:
 
 - a.[^196] l’OPDa[^197];
-- b.[^198] l’ordinanza del 27 maggio 2020[^199] sui ciber-rischi;
+- b.[^198] l’ordinanza dell’8 novembre 2023[^199] sulla sicurezza delle informazioni;
 - c.[^200] ...
 
 <sup>2</sup> Fedpol statuisce nel regolamento sul trattamento dei dati di cui all’articolo 3 capoverso 2 le misure organizzative e tecniche da adottare per evitare il trattamento non autorizzato dei dati e disciplina la verbalizzazione automatica del trattamento e della consultazione dei dati.
@@ -2292,8 +2292,8 @@ Avvisi di pericolo (persona armata, violenta, in fuga, a rischio di suicidio, pe
 [^195]: RS 170.32
 [^196]: Nuovo testo giusta l’all. 2 n. II 46 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^197]: RS 235.11
-[^198]: Nuovo testo giusta l’all. n. 12 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^199]: RS 120.73
+[^198]: Nuovo testo giusta l’all. 2 n. II 22 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^199]: RS 128.1
 [^200]: Abrogata dall’all. n. 22 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
 [^201]: Introdotto dal n. I dell’O del 19 nov. 2022, in vigore dal 22 nov. 2022 (RU 2022 651).
 [^202]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 2
