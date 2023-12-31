@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)"
 short: "OIMes"
 lang: "fr"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20160420/fr/xml/fedlex-data-admin-ch-eli-cc-2006-245-20160420-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-245-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les instruments de mesure
 
 (OIMes[^1])
 
-du 15 février 2006 (État le 20 avril 2016)
+du 15 février 2006 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -55,7 +55,7 @@ Un instrument de mesure est soumis aux dispositions de la présente ordonnance:
   - 2. la santé de l’homme et des animaux,
   - 3. la protection de l’environnement,
   - 4. la sécurité publique,
-  - 5. la détermination officielle de faits matériels; et
+  - 5. la détermination officielle de faits matériels, et
 - b.[^7] si le Département fédéral de justice et police a édicté dans une ordonnance les prescriptions nécessaires spécifiques à l’instrument de mesure.
 - [tab] <sup>2</sup> …[^8]
 
@@ -112,7 +112,7 @@ Les instruments de mesure visés à l’art. 3 ne peuvent être mis sur le march
 
 ###### Art. 7 Normes techniques et documents normatifs
 
-<sup>1</sup> Après consultation des autorités fédérales concernées et en accord avec le Secrétariat d’Etat à l’économie, l’Institut fédéral de métrologie (METAS) désigne les normes techniques et les documents normatifs adéquats pour concrétiser les exigences afférentes à une catégorie déterminée d’instruments de mesure.[^18]
+<sup>1</sup> Après consultation des autorités fédérales concernées et en accord avec le Secrétariat d’État à l’économie, l’Institut fédéral de métrologie (METAS) désigne les normes techniques et les documents normatifs adéquats pour concrétiser les exigences afférentes à une catégorie déterminée d’instruments de mesure.[^18]
 
 <sup>2</sup> Le titre et la référence des normes techniques et des documents normatifs sont publiés dans la Feuille fédérale.
 
@@ -132,7 +132,7 @@ Les instruments de mesure visés à l’art. 3 ne peuvent être mis sur le march
 
 Les informations destinées à l’utilisateur qui sont visées à l’annexe 1, ch. 9.3, doivent être disponibles dans les langues officielles des régions de Suisse où les instruments de mesure seront probablement utilisés. Dans des cas particuliers, METAS[^19] peut accorder des exceptions lorsque cette exigence est disproportionnée et que l’utilisation correcte de l’instrument de mesure est évidente et peut être garantie sans traduction dans les langues officielles.
 
-## Section 3 Evaluation de la conformité
+## Section 3 Évaluation de la conformité
 
 ###### Art. 11 Procédures d’évaluation de la conformité
 
@@ -230,7 +230,7 @@ L’approbation d’un instrument de mesure s’effectue selon une des méthodes
 
 <sup>1</sup> L’approbation et la vérification initiale d’un instrument de mesure sont attestées par l’apposition des marques définies à l’annexe 6.
 
-<sup>2</sup> A la place des marques prévues à l’al. 1, on peut aussi apposer les marques d’approbation et de vérification étrangères reconnues en Suisse dans le cadre d’un accord international de reconnaissance mutuelle des évaluations de conformité.
+<sup>2</sup> À la place des marques prévues à l’al. 1, on peut aussi apposer les marques d’approbation et de vérification étrangères reconnues en Suisse dans le cadre d’un accord international de reconnaissance mutuelle des évaluations de conformité.
 
 ## Section 5 Reconnaissance d’évaluations de la conformité, d’approbations et de vérifications initiales étrangères
 
@@ -330,7 +330,7 @@ METAS recueille des informations sur les catégories et sur les types d’instru
 
 ###### Art. 33[^44] Département
 
-Le Département fédéral de justice et police fixe les exigences spécifiques afférentes à la mise sur le marché et à l’utilisation d’instruments de mesure. A cet effet, il peut s’écarter de la présente ordonnance lorsque cela est nécessaire pour se conformer aux obligations découlant d’accords internationaux sur la reconnaissance mutuelle d’évaluations de conformité.
+Le Département fédéral de justice et police fixe les exigences spécifiques afférentes à la mise sur le marché et à l’utilisation d’instruments de mesure. À cet effet, il peut s’écarter de la présente ordonnance lorsque cela est nécessaire pour se conformer aux obligations découlant d’accords internationaux sur la reconnaissance mutuelle d’évaluations de conformité.
 
 ###### Art. 34 et 35[^45]
 
@@ -345,6 +345,10 @@ Les approbations accordées selon l’ordonnance du 17 décembre 1984 sur les v�
 ###### Art. 37a[^48] Disposition transitoire relative à la modification du 25 novembre 2015
 
 Les attestations de conformité des organismes d’évaluation de la conformité tels que les certificats d’examen de type et les certificats d’examen de la conception établis avant l’entrée en vigueur de la modification du 25 novembre 2015 de la présente ordonnance, demeurent valables jusqu’à leur expiration.
+
+###### Art. 37b[^49] Disposition transitoire relative à la modification du 15 novembre 2023
+
+Les autorisations des particuliers de réparer et de sceller des instruments de mesure qui ont été délivrées avant l’entrée en vigueur de la modification du 15 novembre 2023 sont valables encore cinq ans après l’entrée en vigueur de la cette modification.
 
 ###### Art. 38 Entrée en vigueur
 
@@ -396,7 +400,7 @@ Transaction commerciale dans laquelle:
 
 Environnements climatiques
 
-Conditions dans lesquelles les instruments de mesure peuvent être utilisés. Une plage de limites de température a été définie afin qu’il soit possible de tenir compte des différences climatiques entre les différents Etats.
+Conditions dans lesquelles les instruments de mesure peuvent être utilisés. Une plage de limites de température a été définie afin qu’il soit possible de tenir compte des différences climatiques entre les différents États.
 
 Services d’utilité publique
 
@@ -528,7 +532,7 @@ Tableau 1
 - 9.4 Dans le cas de groupes d’instruments de mesure identiques utilisés dans un même lieu ou d’instruments de mesure utilisés pour les services d’utilité publique, des manuels d’utilisation individuels ne sont pas nécessairement requis.
 - 9.5 Sauf disposition contraire des ordonnances sur les instruments de mesure spécifiques, l’échelon d’indication d’une valeur mesurée doit avoir la forme 1×10<sup>n</sup>, 2×10<sup>n</sup> ou 5×10<sup>n</sup>, où n est un nombre entier ou zéro. L’unité de mesure ou son symbole doit être indiqué à proximité de la valeur numérique.
 - 9.6 Une mesure matérialisée doit porter une valeur nominale ou une échelle accompagnée d’une unité de mesure.
-- 9.7 Les unités de mesure utilisées et leurs symboles doivent être conformes aux dispositions de l’ordonnance du 23 novembre 1994 sur les unités[^49].
+- 9.7 Les unités de mesure utilisées et leurs symboles doivent être conformes aux dispositions de l’ordonnance du 23 novembre 1994 sur les unités[^50].
 - 9.8 Toutes les marques et inscriptions requises par toute exigence doivent être claires, ineffaçables, non ambiguës et non transférables.
 
 ### 10 Indication du résultat
@@ -540,7 +544,7 @@ Tableau 1
 - 10.5 Qu’il soit possible ou non de lire à distance un instrument de mesure destiné au mesurage dans le domaine des services d’utilité publique, celui-ci doit en tout état de cause être équipé d’un système d’affichage contrôlé métrologiquement accessible au consommateur sans outils. Les résultats délivrés par cet affichage servent de base pour la détermination du prix à payer.
 - 10.6
   Le Département fédéral de justice et police peut prévoir des exceptions à l’installation d’un système d’affichage selon le ch. 10.5 lorsque:
-  - a. la fonction de l’affichage est assurée d’une autre manière, notamment lorsque les résultats de mesure sont accessibles de manière équivalente aux consommateurs; et que
+  - a. la fonction de l’affichage est assurée d’une autre manière, notamment lorsque les résultats de mesure sont accessibles de manière équivalente aux consommateurs, et que
   - b. rien ne s’y oppose en droit international.
 
 ### 11 Traitement ultérieur de données en vue de la conclusion d’une transaction commerciale
@@ -551,7 +555,7 @@ Tableau 1
   - – lorsque l’instrument de mesure est normalement destiné à une utilisation en l’absence d’une des parties à la transaction.
 - 11.2 En outre, une preuve durable du résultat du mesurage et les informations permettant d’identifier la transaction doivent être disponibles sur demande au moment où le mesurage se termine.
 
-### 12 Evaluation de la conformité
+### 12 Évaluation de la conformité
 
 - L’instrument de mesure doit être conçu de telle manière qu’il permette une évaluation aisée de sa conformité avec les exigences de la présente ordonnance.
 
@@ -559,7 +563,7 @@ Annexe 2
 
 (art. 11, al. 1, 12*a*, al. 1, 14, al. 2, et 19, al. 2)
 
-# Evaluation de la conformité d’instruments de mesure
+# Évaluation de la conformité d’instruments de mesure
 
 ## I. Procédures d’évaluation de la conformité
 
@@ -674,13 +678,13 @@ En rapport avec le procédé de fabrication:
   - – le cas échéant, toutes les informations spécifiques nécessaires pour vérifier les caractéristiques des instruments de mesure fabriqués;
   - – dans le cas d’un sous-ensemble, toutes les informations nécessaires pour garantir la compatibilité avec d’autres sous-ensembles ou instruments de mesure.
 - Le certificat a une validité de dix ans à compter de la date de sa délivrance et peut être renouvelé pour de nouvelles périodes de dix ans.
-- 5.3 L’organisme d’évaluation de la conformité établit un rapport d’évaluation à cet égard et le tient à la disposition de l’Etat contractant qui l’a désigné.
+- 5.3 L’organisme d’évaluation de la conformité établit un rapport d’évaluation à cet égard et le tient à la disposition de l’État contractant qui l’a désigné.
 - 6 Le fabricant informe l’organisme d’évaluation de la conformité qui détient la documentation technique relative au certificat d’examen de type de toutes les modifications de l’instrument de mesure qui peuvent remettre en cause la conformité de l’instrument de mesure avec les exigences essentielles ou les conditions de validité du certificat. Ces modifications exigent une nouvelle approbation sous la forme d’un additif au certificat initial d’examen de type.
 - 7
-  Chaque organisme d’évaluation de la conformité informe immédiatement l’Etat contractant qui l’a désigné sur les éléments suivants:
+  Chaque organisme d’évaluation de la conformité informe immédiatement l’État contractant qui l’a désigné sur les éléments suivants:
   - – les certificats d’examen de type délivrés et leurs annexes;
   - – les additifs et modifications relatifs aux certificats déjà délivrés.
-- Chaque organisme d’évaluation de la conformité informe immédiatement l’Etat contractant qui l’a désigné en cas de révocation d’un certificat d’examen de type.
+- Chaque organisme d’évaluation de la conformité informe immédiatement l’État contractant qui l’a désigné en cas de révocation d’un certificat d’examen de type.
 - L’organisme d’évaluation de la conformité conserve la documentation technique, y compris la documentation fournie par le fabricant, pour une durée allant jusqu’à la fin de la validité du certificat.
 - 8 Le fabricant conserve avec la documentation technique une copie du certificat d’examen de type, de ses annexes, additifs et modifications pendant une durée de dix ans à partir de la fabrication du dernier instrument de mesure.
 
@@ -791,7 +795,7 @@ En rapport avec le procédé de fabrication:
   - – la documentation relative au système de gestion de la qualité;
   - – les procès-verbaux relatifs à la qualité tels que les rapports d’inspection, les données d’essais et d’étalonnage et les rapports sur la qualification du personnel concerné.
 - 4.3 L’organisme d’évaluation de la conformité effectue périodiquement des audits afin de s’assurer que le fabricant maintient et applique le système de gestion de la qualité et fournit un rapport d’audit au fabricant.
-- 4.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. A l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
+- 4.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. À l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
 
 #### Marques
 
@@ -806,7 +810,7 @@ En rapport avec le procédé de fabrication:
   - – la documentation visée au ch. 3.1, deuxième tiret;
   - – les modifications visées au ch. 3.5;
   - – les décisions et rapports de l’organisme d’évaluation de la conformité visés aux ch. 3.5, 4.3 et 4.4.
-- 8 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’Etat contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’Etat qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
+- 8 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’État contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’État qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
 
 #### Mandataire du fabricant
 
@@ -861,7 +865,7 @@ En rapport avec le procédé de fabrication:
   - – la documentation technique visée au ch. 2;
   - – les procès-verbaux relatifs à la qualité tels que les rapports d’inspection, les données d’essais et d’étalonnage et les rapports sur la qualification du personnel concerné.
 - 6.3 L’organisme d’évaluation de la conformité effectue périodiquement des audits afin de s’assurer que le fabricant maintient et applique le système de gestion de la qualité et fournit un rapport d’audit au fabricant.
-- 6.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. A l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
+- 6.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. À l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
 
 #### Marques
 
@@ -876,7 +880,7 @@ En rapport avec le procédé de fabrication:
   - – la documentation visée au ch. 5.1, deuxième tiret;
   - – les modifications visées au ch. 5.5;
   - – les décisions et rapports de l’organisme d’évaluation de la conformité visés aux ch. 5.5, 6.3 et 6.4.
-- 10 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’Etat contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’Etat qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
+- 10 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’État contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’État qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
 
 #### Mandataire du fabricant
 
@@ -924,7 +928,7 @@ En rapport avec le procédé de fabrication:
   - – la documentation relative au système de gestion de la qualité;
   - – les procès-verbaux relatifs à la qualité tels que les rapports d’inspection, les données d’essais et d’étalonnage et les rapports sur la qualification du personnel concerné.
 - 4.3 L’organisme d’évaluation de la conformité effectue périodiquement des audits afin de s’assurer que le fabricant maintient et applique le système de gestion de la qualité et fournit un rapport d’audit au fabricant.
-- 4.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. A l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
+- 4.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. À l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
 
 #### Marques
 
@@ -939,7 +943,7 @@ En rapport avec le procédé de fabrication:
   - – la documentation visée au ch. 3.1, deuxième tiret;
   - – les modifications visées au ch. 3.5, al. 2;
   - – les décisions et rapports de l’organisme d’évaluation de la conformité visés au ch. 3.5, dernier alinéa, et aux ch. 4.3 et 4.4.
-- 8 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’Etat contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’Etat qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
+- 8 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’État contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’État qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
 
 #### Mandataire du fabricant
 
@@ -993,7 +997,7 @@ En rapport avec le procédé de fabrication:
   - – la documentation technique visée au ch. 2;
   - – les procès-verbaux relatifs à la qualité tels que les rapports d’inspection, les données d’essais et d’étalonnage et les rapports sur la qualification du personnel concerné.
 - 6.3 L’organisme d’évaluation de la conformité effectue périodiquement des audits afin de s’assurer que le fabricant maintient et applique le système de gestion de la qualité et fournit un rapport d’audit au fabricant.
-- 6.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. A l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
+- 6.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. À l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
 
 #### Marques
 
@@ -1008,7 +1012,7 @@ En rapport avec le procédé de fabrication:
   - – la documentation visée au ch. 5.1, deuxième tiret;
   - – les modifications visées au ch. 5.5;
   - – les décisions et rapports de l’organisme d’évaluation de la conformité visés aux ch. 5.5, 6.3 et 6.4.
-- 10 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’Etat contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’Etat qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
+- 10 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’État contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’État qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
 
 #### Mandataire du fabricant
 
@@ -1189,7 +1193,7 @@ En rapport avec le procédé de fabrication:
   - – les procès-verbaux relatifs à la qualité, comme prévu par la partie «conception» du système de gestion de la qualité, tels que les résultats d’analyses, de calculs et d’essais;
   - – les procès-verbaux relatifs à la qualité, comme prévu par la partie «fabrication» du système de gestion de la qualité, tels que les rapports d’inspection, les données d’essais et d’étalonnage et les rapports sur la qualification du personnel concerné.
 - 4.3 L’organisme d’évaluation de la conformité effectue périodiquement des audits afin de s’assurer que le fabricant maintient et applique le système de gestion de la qualité et fournit un rapport d’audit au fabricant.
-- 4.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. A l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer, sous sa responsabilité, des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
+- 4.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. À l’occasion de ces visites, il peut, si nécessaire, effectuer ou faire effectuer, sous sa responsabilité, des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
 
 #### Marques
 
@@ -1204,7 +1208,7 @@ En rapport avec le procédé de fabrication:
   - – la documentation concernant le système de gestion de la qualité visé au ch. 3.1, deuxième tiret;
   - – les modifications visées au ch. 3.5;
   - – les décisions et rapports de l’organisme d’évaluation de la conformité visés aux ch. 3.5, 4.3 et 4.4.
-- 8 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’Etat contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’Etat qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
+- 8 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’État contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’État qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
 
 #### Mandataire du fabricant
 
@@ -1244,7 +1248,7 @@ En rapport avec le procédé de fabrication:
 - 3.5 Le fabricant informe l’organisme d’évaluation de la conformité ayant reconnu le système de gestion de la qualité de tout projet de modifications de celui-ci.
 - L’organisme d’évaluation de la conformité évalue les modifications proposées et décide si le système de gestion de la qualité modifié satisfera encore aux exigences visées au ch. 3.2 ou si une réévaluation est nécessaire.
 - Il notifie sa décision au fabricant. La notification contient les conclusions de l’examen et la décision d’évaluation motivée.
-- 3.6 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’Etat contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’Etat qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
+- 3.6 Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’État contractant qui l’a désigné la liste des reconnaissances de systèmes de gestion de la qualité délivrées ou refusées et informe immédiatement l’État qui l’a désigné en cas de révocation de la reconnaissance d’un système de gestion de la qualité.
 
 #### Contrôle de la conception
 
@@ -1264,15 +1268,15 @@ En rapport avec le procédé de fabrication:
   - – des informations concernant d’autres éléments nécessaires à l’identification de l’instrument de mesure et à la vérification de sa conformité visuelle externe avec la conception;
   - – le cas échéant, toutes les informations spécifiques nécessaires pour vérifier les caractéristiques des instruments de mesure fabriqués;
   - – dans le cas des sous-ensembles, toutes les informations nécessaires pour garantir la compatibilité avec les autres sous-ensembles ou instruments de mesure.
-- 4.3.3 L’organisme d’évaluation de la conformité établit un rapport d’évaluation à cet égard et le tient à la disposition de l’Etat contractant qui l’a désigné. Sans préjudice de l’annexe 3, ch. 8, l’organisme d’évaluation de la conformité ne doit divulguer le contenu de ce rapport en totalité ou en partie qu’avec l’accord du fabricant.
+- 4.3.3 L’organisme d’évaluation de la conformité établit un rapport d’évaluation à cet égard et le tient à la disposition de l’État contractant qui l’a désigné. Sans préjudice de l’annexe 3, ch. 8, l’organisme d’évaluation de la conformité ne doit divulguer le contenu de ce rapport en totalité ou en partie qu’avec l’accord du fabricant.
 - Le certificat a une validité de dix ans à compter de la date de sa délivrance et peut être renouvelé pour de nouvelles périodes de dix ans.
 - Si un certificat d’examen de la conception est refusé au fabricant, l’organisme d’évaluation de la conformité fournit les raisons détaillées de ce refus.
 - 4.4 Le fabricant informe l’organisme d’évaluation de la conformité qui a délivré le certificat d’examen de la conception de toutes les modifications fondamentales de la conception approuvée. Ces modifications doivent faire l’objet d’une approbation complémentaire par l’organisme d’évaluation de la conformité qui a délivré le certificat d’examen de la conception lorsque de telles modifications peuvent remettre en cause la conformité de l’instrument de mesure avec les exigences essentielles définies dans la présente ordonnance, les conditions de validité du certificat ou les conditions prescrites pour l’utilisation de l’instrument de mesure. L’approbation complémentaire est délivrée sous la forme d’un additif au certificat initial d’examen de la conception.
 - 4.5
-  Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’Etat contractant qui l’a désigné:
+  Chaque organisme d’évaluation de la conformité met périodiquement à la disposition de l’État contractant qui l’a désigné:
   - – les certificats d’examen de la conception délivrés et leurs annexes;
   - – des additifs et modifications relatifs aux certificats délivrés.
-- Chaque organisme d’évaluation de la conformité informe immédiatement l’Etat contractant qui l’a désigné de la révocation d’un certificat d’examen de la conception.
+- Chaque organisme d’évaluation de la conformité informe immédiatement l’État contractant qui l’a désigné de la révocation d’un certificat d’examen de la conception.
 - 4.6 Le fabricant, ou son mandataire établi en Suisse, conserve avec la documentation technique une copie du certificat d’examen de la conception, de ses annexes et de ses additifs pendant une durée de dix ans à partir de la fabrication du dernier instrument de mesure.
 - Lorsque ni le fabricant ni son mandataire ne sont établis en Suisse, l’obliga-tion de communiquer la documentation technique sur demande incombe à la personne désignée par le fabricant.
 
@@ -1285,7 +1289,7 @@ En rapport avec le procédé de fabrication:
   - – les procès-verbaux relatifs à la qualité, comme prévu par la partie «conception» du système de gestion de la qualité, tels que les résultats d’analyses, de calculs et d’essais;
   - – les procès-verbaux relatifs à la qualité, comme prévu par la partie «fabrication» du système de gestion de la qualité, tels que les rapports d’inspection, les données d’essais et d’étalonnage et les rapports sur la qualification du personnel concerné.
 - 5.3 L’organisme d’évaluation de la conformité effectue périodiquement des audits pour s’assurer que le fabricant maintient et applique le système de gestion de la qualité et fournit un rapport d’audit au fabricant.
-- 5.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. A l’occasion de telles visites, l’organisme d’évaluation de la conformité peut, si nécessaire, effectuer ou faire effectuer, sous sa responsabilité, des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
+- 5.4 En outre, l’organisme d’évaluation de la conformité peut effectuer des visites à l’improviste chez le fabricant. À l’occasion de telles visites, l’organisme d’évaluation de la conformité peut, si nécessaire, effectuer ou faire effectuer, sous sa responsabilité, des essais de produits destinés à vérifier le bon fonctionnement du système de gestion de la qualité. Il fournit au fabricant un rapport sur la visite et, si un essai est effectué, un rapport d’essai.
 
 #### Marques
 
@@ -1546,7 +1550,7 @@ Annexe 7
 - 5.1 La procédure détaillée est fixée dans l’ordonnance sur les instruments de mesure spécifiques ou, dans des cas particuliers, par l’organisme compétent.
 - 5.2 Si le contrôle montre que l’instrument de mesure ne respecte pas les erreurs maximales tolérées, l’instrument de mesure doit être si nécessaire remis en état et subir la procédure de maintien de la stabilité de mesure fixée dans l’ordonnance sur les instruments de mesure spécifiques.
 
-## 6 Etalonnage
+## 6 Étalonnage
 
 - L’utilisateur lui-même ou l’organisme habilité par l’autorité de surveillance compétente étalonne périodiquement l’instrument de mesure et contrôle le respect des erreurs maximales tolérées.
 - 6.1 La procédure détaillée est fixée dans l’ordonnance sur les instruments de mesure spécifiques ou, dans des cas particuliers, par l’organisme compétent, compte tenu des caractéristiques spécifiques et de l’utilisation prévue de l’instrument de mesure.
@@ -1561,16 +1565,18 @@ Annexe 7
 
 ## 8 Ajustage
 
-- Elimination d’écarts de mesure inadmissibles du mesurande par rapport à une référence adéquate et traçable pour permettre à l’instrument de mesure de respecter de nouveau les erreurs maximales tolérées prescrites.
+- Élimination d’écarts de mesure inadmissibles du mesurande par rapport à une référence adéquate et traçable pour permettre à l’instrument de mesure de respecter de nouveau les erreurs maximales tolérées prescrites.
 - 8.1 L’ajustage doit se faire conformément aux indications du fabricant de l’instrument de mesure. L’ordonnance sur les instruments de mesure spécifiques ou le fabricant fixe les délais d’exécution.
 - 8.2 L’ajustage peut être effectué par l’utilisateur lui-même ou par une personne possédant la compétence professionnelle requise. Dans certaines circonstances, il peut aussi être déclenché et réalisé automatiquement par l’instrument de mesure.
 
 ## 9 Réparation et scellage
 
-- Réparation d’un instrument de mesure qui présente un défaut de fonctionnement ou dont les caractéristiques métrologiques ne répondent plus aux prescriptions de la présente ordonnance, suivie du scellage de toutes les parties métrologiquement déterminantes de l’instrument de mesure par la personne compétente pour la réparation.
-- 9.1 Les particuliers autorisés par les offices de vérification cantonaux peuvent sceller un instrument de mesure au moyen de sceaux privés pour permettre son utilisation après réparation ou remise en état jusqu’au prochain contrôle périodique de la stabilité de mesure fixé à l’art. 24, al. 1.
-- 9.2 Les particuliers doivent prouver leur aptitude. En outre, chaque particulier doit suivre une instruction sur le scellage d’instruments de mesure auprès d’un office cantonal de vérification.
-- 9.3 Le responsable de la remise en état ou de l’ajustage d’un instrument de mesure, le cas échéant l’utilisateur, annonce l’instrument de mesure à l’organisme compétent pour la procédure de maintien de la stabilité de mesure.
+- 9.1 Les particuliers autorisés peuvent sceller un instrument de mesure pour permettre son utilisation après réparation ou remise en état jusqu’au prochain contrôle périodique de la stabilité de mesure fixé à l’art. 24, al. 1.
+- 9.2 L’autorisation est délivrée par METAS, sauf dispositions contraires des ordonnances sur les instruments de mesure spécifiques.
+- 9.3 Les particuliers doivent prouver leur aptitude. Ils doivent suivre les cours requis par METAS et se conformer aux directives et aux instructions de l’organisme compétent.
+- 9.4 L’autorisation est délivrée pour cinq ans au maximum. L’autorisation est retirée si le particulier autorisé ne se conforme pas aux directives et aux instructions ou s’il ne remplit plus les conditions.
+- 9.5 Le particulier autorisé doit notifier la réparation ou la remise en état à l’organisme compétent pour la procédure de maintien de la stabilité de mesure.
+- 9.6 Les ordonnances sur les instruments de mesure spécifiques peuvent prévoir si nécessaire des dispositions particulières applicables à la réparation et au scellage de la catégorie d’instruments de mesure concernée.
 
 [^1]: Introduite par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7207).
 [^2]: RS 941.20
@@ -1620,4 +1626,5 @@ Annexe 7
 [^46]: [RO 1985 56, 1996 987 art. 20 al. 2, 1997 2761 ch. II let. b, 1999 133 ch. III 1]
 [^47]: [RO 1985 56, 1996 987 art. 20 al. 2, 1997 2761 ch. II let. b, 1999 133 ch. III 1]
 [^48]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2015 5835).
-[^49]: RS 941.202
+[^49]: Introduit par le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 724).
+[^50]: RS 941.202

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM)"
 short: "OStrM"
 lang: "it"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20160420/it/xml/fedlex-data-admin-ch-eli-cc-2006-245-20160420-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-245-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli strumenti di misurazione
 
 (OStrM)[^1]
 
-del 15 febbraio 2006 (Stato 20 aprile 2016) (Stato 20 aprile 2016)
+del 15 febbraio 2006 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -347,6 +347,10 @@ Le ammissioni rilasciate in base all’ordinanza del 17 dicembre 1984[^45] sulle
 
 I certificati rilasciati dagli organismi di valutazione della conformità prima dell’entrata in vigore della modifica del 25 novembre 2015, come i certificati di esame del tipo e i certificati di esame del progetto, restano validi fino alla loro scadenza.
 
+###### Art. 37b[^47] Disposizione transitoria della modifica del 15 novembre 2023
+
+Le autorizzazioni di privati per la riparazione e la piombatura di strumenti di misurazione rilasciate prima dell’entrata in vigore della modifica del 15 novembre 2023, restano valide per cinque anni dopo l’entrata in vigore della presente modifica.
+
 ###### Art. 38 Entrata in vigore
 
 La presente ordinanza entra in vigore il 30 ottobre 2006.
@@ -529,7 +533,7 @@ Tabella 1
 - 9.4 Nel caso di strumenti di misurazione identici utilizzati nello stesso posto o utilizzati da servizi di pubblica utilità, non sono necessarie istruzioni per l’uso per ciascuno strumento.
 - 9.5 Salvo indicazione contraria riportata nell’ordinanza specifica concernente lo strumento in questione, l’intervallo compreso fra due segni di riferimento successivi di un valore misurato deve essere di 1×10<sup>n</sup>, 2×10<sup>n</sup> oppure 5×10<sup>n</sup>, dove n indica un numero intero (zero compreso). Unitamente al valore numerico deve figurare l’unità di misura o il simbolo ad essa relativo.
 - 9.6 Una misura materializzata deve essere contrassegnata dal valore nominale o da una scala, accompagnati dall’unità di misura.
-- 9.7 Le unità di misura impiegate e i rispettivi simboli devono essere conformi alle disposizioni dell’ordinanza del 23 novembre 1994[^47] sulle unità.
+- 9.7 Le unità di misura impiegate e i rispettivi simboli devono essere conformi alle disposizioni dell’ordinanza del 23 novembre 1994[^48] sulle unità.
 - 9.8 Tutte le marcature e le iscrizioni previste conformemente ai requisiti devono essere chiare, indelebili, inequivocabili e non trasferibili.
 
 ### 10 Indicazione del risultato
@@ -1423,6 +1427,7 @@ Allegato 4
 ## 2 Apposizione delle marcature
 
 - 2.1 La marcatura di conformità e la marcatura metrologica supplementare devono essere indelebili. Il numero d’identificazione del competente organismo di valutazione della conformità deve essere indelebile oppure apposto in modo tale che non sia possibile toglierlo senza danneggiarlo. Tutte le marcature devono essere chiaramente visibili e facilmente accessibili.
+
 - 2.2 Su uno strumento di misurazione è vietato apporre marcature che, per il loro significato o per la loro forma, possono essere confuse con le marcature di conformità prescritte o possono pregiudicarne la visibilità e la leggibilità, inducendo terzi in errore.
 
 Allegato 5
@@ -1570,10 +1575,12 @@ Allegato 7
 
 ## 9 Riparazione e piombatura
 
-- Riparazione di uno strumento di misurazione se il suo funzionamento è difettoso o se le sue caratteristiche metrologiche non sono più conformi alle prescrizioni della presente ordinanza, seguita dalla piombatura di tutte le parti metrologicamente rilevanti dello strumento da parte della persona competente per la riparazione.
-- 9.1 Dopo una riparazione o dopo l’esecuzione di lavori di manutenzione, i privati autorizzati dagli uffici cantonali di verificazione possono eseguire la piombatura di uno strumento di misurazione mediante sigilli privati, al fine di permettere l’utilizzazione dello strumento fino al successivo controllo periodico della stabilità di misurazione secondo l’articolo 24 capoverso 1.
-- 9.2 Detti privati devono dimostrare la loro attitudine. Ognuno di tali privati deve inoltre essere istruito dall’ufficio cantonale di verificazione sulla piombatura di strumenti di misurazione.
-- 9.3 La persona responsabile della manutenzione o della regolazione, o se del caso l’utilizzatore, è tenuta ad annunciare lo strumento di misurazione all’organismo competente per l’esame della stabilità di misurazione.
+- 9.1 Al fine di consentire l’utilizzo di uno strumento di misurazione dopo una riparazione o dopo l’esecuzione di lavori di rimessa in stato funzionale fino al successivo esame periodico della stabilità di misurazione ai sensi dell’articolo 24 capoverso 1, i privati autorizzati possono eseguire la piombatura dello strumento di misurazione.
+- 9.2 L’autorizzazione è rilasciata dal METAS, sempreché le ordinanze specifiche concernenti gli strumenti di misurazione non prevedano un altro organismo responsabile dell’autorizzazione.
+- 9.3 I privati devono dimostrare la loro idoneità. Essi devono frequentare i corsi ordinati dal METAS e seguire le direttive e le istruzioni dell’organismo responsabile dell’autorizzazione.
+- 9.4 L’autorizzazione è valida per un periodo massimo di cinque anni. Essa è revocata se il privato autorizzato non si attiene alle direttive e alle istruzioni o se i requisiti non sono più soddisfatti.
+- 9.5 Il privato autorizzato deve notificare la riparazione o la rimessa in stato funzionale all’organismo responsabile dell’esecuzione della procedura per il mantenimento della stabilità di misurazione.
+- 9.6 Le ordinanze specifiche concernenti gli strumenti di misurazione possono prevedere disposizioni speciali per la riparazione e la piombatura, nella misura in cui sia necessario per la rispettiva categoria di strumenti di misurazione.
 
 [^1]: Abbreviazione introdotta dal n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7207).
 [^2]: RS 941.20
@@ -1621,4 +1628,5 @@ Allegato 7
 [^44]: [RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1]
 [^45]: [RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1]
 [^46]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2015 5835).
-[^47]: RS 941.202
+[^47]: Introdotto dal n. I dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 724).
+[^48]: RS 941.202

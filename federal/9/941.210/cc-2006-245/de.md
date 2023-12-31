@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Messmittelverordnung vom 15. Februar 2006 (MessMV)"
 short: "MessMV"
 lang: "de"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20160420/de/xml/fedlex-data-admin-ch-eli-cc-2006-245-20160420-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2006-245-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Messmittelverordnung
 
 (MessMV)<sup>[^1]</sup>
 
-vom 15. Februar 2006 (Stand am 20. April 2016)
+vom 15. Februar 2006 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -347,6 +347,10 @@ Die auf Grund der Eichverordnung vom 17. Dezember 1984[^48] erteilten Zulassunge
 
 Bescheinigungen von Konformitätsbewertungsstellen, wie Bauartprüfzertifikate und Entwurfsprüfzertifikate, die vor Inkrafttreten der Änderung vom 25. November 2015 dieser Verordnung ausgestellt wurden, bleiben bis zu ihrem Ablauf gültig.
 
+###### Art. 37b[^50] Übergangsbestimmung zur Änderung vom 15. November 2023
+
+Ermächtigungen von Privatpersonen zur Reparatur und Sicherung von Messmitteln, die vor Inkrafttreten der Änderung vom 15. November 2023 ausgestellt wurden, gelten noch während fünf Jahren nach Inkrafttreten dieser Änderung.
+
 ###### Art. 38 Inkrafttreten
 
 Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
@@ -532,7 +536,7 @@ Tabelle 1
 - 9.4 Für Gruppen von identischen Messmitteln, die an ein und demselben Einsatzort verwendet werden, oder für Messmittel zur Messung von Versorgungsleistungen sind individuelle Bedienungsanleitungen nicht unbedingt erforderlich.
 - 9.5 Sofern in den messmittelspezifischen Verordnungen nichts anderes festgelegt ist, beträgt der Teilstrichabstand für einen Messwert 1×10<sup>n</sup>, 2×10<sup>n</sup> oder 5×10<sup>n</sup>, wobei n eine ganze Zahl oder Null ist. Die Masseinheit oder ihr Symbol wird in unmittelbarer Nähe des Zahlenwertes angezeigt.
 - 9.6 Eine Massverkörperung wird mit einem Nennwert oder einer Skala und einer Masseinheit markiert.
-- 9.7 Die verwendeten Masseinheiten und ihre Symbole müssen den Bestimmungen der Einheitenverordnung vom 23. November 1994[^50] genügen.
+- 9.7 Die verwendeten Masseinheiten und ihre Symbole müssen den Bestimmungen der Einheitenverordnung vom 23. November 1994[^51] genügen.
 - 9.8 Alle in den Anforderungen geforderten Markierungen und Aufschriften müssen klar, unauslöschlich, eindeutig und nicht übertragbar sein.
 
 ### 10 Anzeige des Ergebnisses
@@ -1573,10 +1577,13 @@ Anhang 7
 
 ## 9 Reparatur und Sicherung
 
-- Reparatur eines Messmittels, das Fehlfunktionen aufweist oder dessen messtechnische Eigenschaften nicht mehr den Vorschriften dieser Verordnung entsprechen, und anschliessende Sicherung aller für die Messung relevanten Teile des Messmittels durch die für die Reparatur zuständige Person.
-- 9.1 Um die Verwendung eines Messmittels nach einer Reparatur oder nach der Durchführung von Instandsetzungsarbeiten bis zur nächsten periodischen Prüfung der Messbeständigkeit nach Artikel 24 Absatz 1 zu ermöglichen, dürfen von den kantonalen Eichämtern ermächtigte Privatpersonen das Messmittel mit privaten Sicherungszeichen verschliessen.
-- 9.2 Diese Privatpersonen haben sich über ihre Eignung auszuweisen. Zudem muss jede Privatperson durch ein kantonales Eichamt über die Sicherung von Messmitteln instruiert werden.
-- 9.3 Die für die Instandsetzung bzw. Justierung eines Messmittels verantwortliche Person oder gegebenenfalls die Verwenderin muss das Messmittel bei der für die Durchführung des Verfahrens zur Erhaltung der Messbeständigkeit zuständigen Stelle anmelden.
+- 9.1 Um die Verwendung eines Messmittels nach einer Reparatur oder nach der Durchführung von Instandsetzungsarbeiten bis zur nächsten periodischen Prüfung der Messbeständigkeit nach Artikel 24 Absatz 1 zu ermöglichen, dürfen ermächtigte Privatpersonen das Messmittel sichern.
+- 9.2 Die Ermächtigung erfolgt durch das METAS, soweit die messmittelspezifischen Verordnungen keine andere Stelle für die Ermächtigung vorsehen.
+- 9.3 Die Privatpersonen haben sich über ihre Eignung auszuweisen. Sie müssen die vom METAS angeordneten Kurse besuchen und die Weisungen und Instruktionen der für die Ermächtigung zuständigen Stelle befolgen.
+- 9.4 Die Ermächtigung gilt für höchstens fünf Jahre. Sie wird entzogen, wenn die ermächtigte Privatperson sich nicht an Weisungen und Instruktionen hält oder die Voraussetzungen sonst nicht mehr erfüllt sind.
+- 9.5 Die ermächtigte Privatperson muss die Reparatur oder die Instandsetzung der für die Durchführung des Verfahrens zur Erhaltung der Messbeständigkeit zuständigen Stelle melden.
+- 9.6 Die messmittelspezifischen Verordnungen können für die Reparatur und Sicherung besondere Bestimmungen vorsehen, soweit dies für die jeweilige Messmittelkategorie erforderlich ist.
+- [tab]
 
 [^1]: Abkürzung eingefügt durch Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
 [^2]: SR 941.20
@@ -1627,4 +1634,5 @@ Anhang 7
 [^47]: [AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1]
 [^48]: [AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1]
 [^49]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016 (AS 2015 5835).
-[^50]: SR 941.202
+[^50]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 724).
+[^51]: SR 941.202
