@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.12"
 title: "Gebührentarif für die Berufsbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219882/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16771"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
 für die Berufsbildung
-vom 9. März 2010 (Stand 1. August 2022)
+vom 9. März 2010 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -110,16 +110,17 @@ Erlass
 Art. 2, Abs. 1, a)
 Art. 2, Abs. 1, a), 1bis.
 Art. 3a
+Anhang –
+Anhang –
+Anhang –
+Anhang –
+Anhang –
+Anhang –
+Anhang –
+Anhang –
+Anhang –
 Anhang 1
 Anhang 1
-Anhang –
-Anhang –
-Anhang –
-Anhang –
-Anhang –
-Anhang –
-Anhang –
-Anhang –
 
 Änderungstyp
 Grunderlass
@@ -127,7 +128,6 @@ geändert
 eingefügt
 eingefügt
 Inhalt geändert
-aufgehoben
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -136,6 +136,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+aufgehoben
 
 nGS-Fundstelle
 45–43
@@ -144,14 +146,15 @@ nGS-Fundstelle
 2022-025
 2015-010
 2015-010
-2015-010
-2015-010
 2015-060
 2015-082
 2015-082
 2020-027
 2022-025
 2022-025
+2023-070
+2015-010
+2015-010
 
 Erlassdatum
 09.03.2010
@@ -160,44 +163,47 @@ Erlassdatum
 20.04.2022
 14.10.2014
 14.10.2014
-14.10.2014
-14.10.2014
 17.03.2015
 22.09.2015
 22.09.2015
 28.04.2020
 20.04.2022
 20.04.2022
+21.11.2023
+14.10.2014
+14.10.2014
 
 Vollzugsbeginn
 01.08.2010
 01.08.2014
 01.08.2022
 01.08.2022
-01.08.2014
-01.01.2015
-01.01.2015
-01.08.2015
-01.08.2015
 01.08.2015
 01.01.2015
+01.08.2015
+01.01.2015
+01.08.2015
 01.06.2020
 01.05.2022
 01.08.2022
+01.01.2024
+01.08.2014
+01.01.2015
 
 Änderungstyp
 Grunderlass
 geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -216,6 +222,7 @@ nGS-Fundstelle
 2022-025
 2022-025
 2022-025
+2023-070
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -233,36 +240,39 @@ Erlassdatum
 20.04.2022
 20.04.2022
 20.04.2022
+21.11.2023
 
 Vollzugsbeginn
 01.08.2010
 01.08.2014
+01.08.2015
 01.01.2015
 01.08.2014
+01.01.2015
 01.08.2015
 01.01.2015
 01.08.2015
-01.08.2015
-01.01.2015
 01.06.2020
 01.08.2022
 01.08.2022
-01.05.2022
 01.08.2022
+01.05.2022
+01.01.2024
 
 Bestimmung
 Erlass
 Art. 2, Abs. 1, a)
-Anhang 1
-Anhang 1
 Anhang –
 Anhang –
+Anhang 1
+Anhang 1
 Anhang –
 Anhang –
 Anhang –
 Anhang –
 Art. 2, Abs. 1, a), 1bis.
 Art. 3a
+Anhang –
 Anhang –
 Anhang –
 
@@ -275,15 +285,19 @@ Brückenangebote
 Nr.
 
 1	Als Gebühr für das allgemeine Berufsvorbereitungsjahr bezahlen Lernende
-1.12 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
-1.22 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-1.33 für die Anmeldung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.12
+mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
+1.22
+ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
+1.33
+für die Anmeldung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2	Als Gebühr für den gestalterischen Vorkurs bezahlen Kursteilnehmende
 2.1
 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
 2.2
 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-2.33 für das Aufnahmeverfahren  . . . . . . . . . . . . . . . . . . . . . . . . .
+2.33
+für das Aufnahmeverfahren  . . . . . . . . . . . . . . . . . . . . . . . . .
 34
 44
 54
@@ -291,12 +305,12 @@ ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
 für Fremdsprachige bezahlen Lernende je Schuljahr
 6.1
 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
-6.1.13 bei Eintritt im zweiten Quartal  . . . . . . . . . . . . . . . . . . . . . .
-6.1.23 bei Eintritt im dritten Quartal  . . . . . . . . . . . . . . . . . . . . . .
+6.1.13 bei Eintritt im zweiten Quartal  . . . . . . . . . . . . . . . . . . . . . . .
+6.1.23 bei Eintritt im dritten Quartal  . . . . . . . . . . . . . . . . . . . . . . . .
 6.2
 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-6.2.13 bei Eintritt im zweiten Quartal  . . . . . . . . . . . . . . . . . . . . . .
-6.2.23 bei Eintritt im dritten Quartal . . . . . . . . . . . . . . . . . . . . . . .
+6.2.13 bei Eintritt im zweiten Quartal  . . . . . . . . . . . . . . . . . . . . . . .
+6.2.23 bei Eintritt im dritten Quartal . . . . . . . . . . . . . . . . . . . . . . . .
 74
 84
 
@@ -305,7 +319,6 @@ Fr.
 3 450.–
 16 100.–
 200.–
-
 4 200.–
 18 500.–
 200.–
@@ -335,11 +348,11 @@ Nr.
 Gestalter 1 des Gewerblichen Berufs- und Weiterbildungszentrums St.Gallen bezahlen Lernende je Lehrjahr
 9.1
 bei stipendienrechtlichem Wohnsitz im Kanton St.Gallen
-ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
 9.2
+ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
 10	Als Gebühr für die Lehrwerkstätte für Bekleidungsgestalterinnen und -gestalter des Gewerblichen Berufs- und Weiterbildungszentrums St.Gallen bezahlen Lernende ohne
 stipendienrechtlichen Wohnsitz im Kanton St.Gallen je
-Lehrjahr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Lehrjahr  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Fr.
 
@@ -350,60 +363,62 @@ Fr.
 
 Bildung in beruflicher Praxis
 11	Als Gebühr für eine Zwischenprüfung bezahlt, wer deren
-Durchführung verlangt hat  . . . . . . . . . . . . . . . . . . . . . . . . .  50.– bis   400.–
+Durchführung verlangt hat  . . . . . . . . . . . . . . . . . . . . . . . . . .  50.– bis   400.–
 Berufsfachschulen
-12	Als einmalige Einschreibgebühr für den Berufsmaturitätsunterricht bezahlen Kandidatinnen und Kandidaten  . . . .
+122	Als einmalige Einschreibgebühr für den Berufsmaturitätsunterricht und den Kurs Allgemeinbildung für Erwachsene bezahlen Kandidatinnen und Kandidaten  . . . . . . . . . . .
 13	Als Gebühr für den Berufsmaturitätsunterricht für gelernte
-Berufsleute bezahlen Teilnehmende ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen je Lehrgang  . . . . . .
+Berufsleute bezahlen Teilnehmende ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen je Lehrgang  . . . . . . .
+13bis3 Als Gebühr für den Jahreskurs Allgemeinbildung für Er	
+wachsene bezahlen Teilnehmende ohne stipendienrecht-
+lichen Wohnsitz im Kanton St.Gallen . . . . . . . . . . . . . . . . . .
 
 200.–
-
 16 100.–
+6 000.– bis
+10 000.–
 
 Qualifikationsverfahren
 14	Als Gebühr für die Raum- und Materialkosten der Abschlussprüfung bezahlen
-14.1 der Lehrbetrieb je Lernende und Lernenden  . . . . . . . . . . .  15.– bis 1 500.–
-14.2 Teilnehmende ohne Lehrvertrag  . . . . . . . . . . . . . . . . . . . . .  15.– bis 1 500.–
-15	Als Gebühr für die Teilnahme an einer Abschlussprüfung
-bezahlen Teilnehmende
-15.1	bei unbegründetem Fernbleiben oder Zurücktreten von
-der Abschlussprüfung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  50.– bis   500.–
-15.2 bei Wiederholung der Abschlussprüfung  . . . . . . . . . . . . . .  50.– bis   500.–
-Teilnehmende an anderen Qualifikationsverfahren bezahlen
-16 2	
-10 Prozent der Kosten, jedoch wenigstens oder höchstens 100.– bis 1 500.–
+14.1 der Lehrbetrieb je Lernende und Lernenden . . . . . . . . . . . .  15.– bis 1 500.–
+14.2 Teilnehmende ohne Lehrvertrag . . . . . . . . . . . . . . . . . . . . . .  15.– bis 1 500.–
 
 1
 Neue Berufsbezeichnung ab Lehrbeginn 2010 / 2011: Grafiker / Grafikerin.
-2	Geändert durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS 2020-027
-(sGS 231.11).
+2	Geändert durch VI. Nachtrag vom 21. November 2023, nGS 2023-070; in Vollzug ab 1. August
+2024.
+3	Eingefügt durch VI. Nachtrag vom 21. November 2023, nGS 2023-070; in Vollzug ab 1. August
+2024.
 
 231.12
-Private Anbieter der schulisch organisierten Grundbildung
 Nr.
 
 Fr.
 
-17	Private Anbieter der schulisch organisierten Grundbildung
-bezahlen für die Aufsichts- und Revisionstätigkeit je Lernende bzw. Lernenden und je Jahr . . . . . . . . . . . . . . . . . . . .
+15		Als Gebühr für die Teilnahme an einer Abschlussprüfung
+bezahlen Teilnehmende
+15.1	bei unbegründetem Fernbleiben oder Zurücktreten von
+der Abschlussprüfung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50.– bis   500.–
+15.2 bei Wiederholung der Abschlussprüfung  . . . . . . . . . . . . . . 50.– bis   500.–
+16 1	
+Teilnehmende an anderen Qualifikationsverfahren bezahlen
+10 Prozent der Kosten, jedoch wenigstens oder höchstens  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100.– bis 1 500.–
+Private Anbieter der schulisch organisierten Grundbildung
+17		Private Anbieter der schulisch organisierten Grundbildung
+bezahlen für die Aufsichts- und Revisionstätigkeit je Lernende bzw. Lernenden und je Jahr  . . . . . . . . . . . . . . . . . . . .
 
 40.–
 
-Bildung der Berufsbildnerinnen und Berufsbildner 1
+Bildung der Berufsbildnerinnen und Berufsbildner 2
 17 bis 	Als Gebühr für die Bildung der Berufsbildnerinnen und
 Berufsbildner bezahlen Teilnehmende
-17 bis.12	mit Wohnsitz oder Anstellung in einem Lehrbetrieb im
-Kanton St.Gallen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-17 bis.22 ohne Wohnsitz oder Anstellung im Kanton St.Gallen . . . .
-17 bis.33 bei Fernbleiben oder kurzfristiger Abmeldung  . . . . . . . . .
-
-510.–
-710.–
+17 bis.13	mit Wohnsitz oder Anstellung in einem Lehrbetrieb im
+Kanton St.Gallen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 500.– bis   600.–
+17 bis.23 ohne Wohnsitz oder Anstellung im Kanton St.Gallen  . . . . 700.– bis   800.–
+17 bis.3 bei Fernbleiben oder kurzfristiger Abmeldung  . . . . . . . . .
 50.–
-
-Duplikat oder Übersetzung eines Ausweises (Fähigkeitszeugnis,
-Berufsattest, Anlehreausweis) oder Notenauszugs 4
-17 ter.1 Duplikat Ausweis oder Notenauszug  . . . . . . . . . . . . . . . . .
+Duplikat oder Übersetzung eines Ausweises oder
+Notenauszugs der beruflichen Grundbildung 3,4
+17 ter.1 Duplikat Ausweis oder Notenauszug  . . . . . . . . . . . . . . . . . .
 17 ter.2 Duplikat Ausweis und Notenauszug kombiniert  . . . . . . . .
 17 ter.3 Übersetzung Ausweis oder Notenauszug auf Englisch  . . .
 
@@ -411,14 +426,13 @@ Berufsattest, Anlehreausweis) oder Notenauszugs 4
 60.–
 40.–
 
-1	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
-2
-Geändert durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug ab 1. August 2022.
-3	
-Eingefügt durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS
-2020-027 (sGS 231.11).
-4	Ganzer Abschnitt eingefügt durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug ab
-1. August 2022.
+1	Geändert durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS 2020-027
+(sGS 231.11).
+2	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
+3
+Geändert durch VI. Nachtrag vom 21. November 2023, nGS 2023-070.
+4	Ganzer Abschnitt eingefügt durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug
+ab 1. August 2022.
 
 231.12
 2. Höhere Berufsbildung
@@ -426,9 +440,9 @@ Nr.
 
 18	Studierende in der Höheren Berufsbildung bezahlen je
 Lektion
-18.1 in der Höheren Fachschule . . . . . . . . . . . . . . . . . . . . . . . . . .
+18.1 in der Höheren Fachschule . . . . . . . . . . . . . . . . . . . . . . . . . . .
 18.2 in einem Vorbereitungskurs auf eine Höhere Fachprüfung
-18.3 in einem Vorbereitungskurs auf eine Berufsprüfung  . . . .
+18.3 in einem Vorbereitungskurs auf eine Berufsprüfung  . . . . .
 191	Studierende ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen bezahlen zusätzlich zur Gebühr nach Nr. 18
 dieses Erlasses den geltenden Tarif je Jahreswochenlektion
 19.12	an höheren Fachschulen nach der Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren
@@ -450,8 +464,8 @@ Nr.
 20	In kantonalen Berufs-, Studien- und Laufbahnberatungsstellen bezahlen
 20.16
 20.2	Ratsuchende ohne ständigen Wohnsitz im Kanton St.Gallen
-je Beratungseinheit  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-20.3	Teilnehmende an Laufbahn- und Standortseminaren je Beratungsstunde  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+je Beratungseinheit  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.3	Teilnehmende an Laufbahn- und Standortseminaren je Beratungsstunde  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Fr.
 
@@ -460,8 +474,8 @@ Fr.
 
 1	
 Geändert durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. August 2015.
-2
-Eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. August 2015.
+2	Eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. August
+2015.
 3
 sGS 231.811.
 4
@@ -478,11 +492,11 @@ Nr.
 Vorkurses für Erwachsene (Propädeutikum) bezahlen Teilnehmende
 21.1	mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
 21.22 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-21.33 für das Aufnahmeverfahren . . . . . . . . . . . . . . . . . . . . . . . . .
+21.33 für das Aufnahmeverfahren . . . . . . . . . . . . . . . . . . . . . . . . . .
 22	Als Gebühr für den berufsbegleitenden Lehrgang des Gestalterischen Vorkurses für Erwachsene (Propädeutikum) bezahlen Teilnehmende
 22.1 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
 22.24	ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-22.33	für das Aufnahmeverfahren . . . . . . . . . . . . . . . . . . . . . . . . .
+22.33	für das Aufnahmeverfahren . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Fr.
 
