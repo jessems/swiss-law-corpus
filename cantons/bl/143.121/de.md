@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.121"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224356/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4180"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Volkswirtschafts- und
 Gesundheitsdirektion
-Vom 24. Januar 2018 (Stand 1. Januar 2023)
+Vom 24. Januar 2018 (Stand 1. Januar 2024)
 Der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 48 Abs. 1 und 2 der Finanzhaushaltsverordnung vom 14. November 20171) (Vo FHG),
 beschliesst:
@@ -97,7 +97,9 @@ a.
 Ausgaben an Alters- und Pflegeheime für Investitionsbeiträge;
 b.
 Ausgaben für stationäre Aufenthalte in Spitälern und Kliniken;
-c. * Ausgaben für den Kantonsbeitrag an das SECO für Arbeitsvermittlung
+*
+c.
+Ausgaben für den Kantonsbeitrag an das SECO für Arbeitsvermittlung
 und arbeitsmarktliche Massnahmen;
 *
 d.
@@ -106,16 +108,17 @@ die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung,
 e.
 Kantonsbeiträge, Investitionskredite und Betriebshilfedarlehen in Kompetenz der Investitionshilfekommission gemäss § 4 der Verordnung über die
 Investitionshilfen in der Landwirtschaft3).
+2
+Innerhalb der besonderen Zuständigkeit der Direktion gemäss § 39 Abs. 2
+Vo FHG erfolgt die Bewilligung der Ausgaben in Form der Verfügung für: *
+a.
+Ausgaben im Rahmen des Vollzugs des Gesetzes über die Erhebung einer Gasttaxe (Gasttaxengesetz) vom 29. November 20124).
 § 4*
 
 …
 
-§ 5
-Aufbewahrung und Nachweisbarkeit
-1
-Das Generalsekretariat und die Dienststellen sorgen für die zentrale Aufbewahrung der Ausgabenbewilligungen, die für ihre Bereiche ergehen.
-
 3) SGS 514.11
+4) SGS 548
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -125,6 +128,10 @@ GS 2018.015
 
 143.121
 
+§ 5
+Aufbewahrung und Nachweisbarkeit
+1
+Das Generalsekretariat und die Dienststellen sorgen für die zentrale Aufbewahrung der Ausgabenbewilligungen, die für ihre Bereiche ergehen.
 § 6
 Abrechnung
 1
@@ -138,8 +145,8 @@ GS 2018.015
 
 4
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -173,7 +180,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 geändert
 
@@ -193,7 +200,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 1 Abs. 2, lit. a.
+§ 1 Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -203,7 +210,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 1 Abs. 2, lit. b.
+§ 1 Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -213,7 +220,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 1 Abs. 2, lit. c.
+§ 1 Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -223,7 +230,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 1 Abs. 2, lit. d.
+§ 1 Abs. 2, Bst. d.
 
 aufgehoben
 
@@ -253,7 +260,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. c.
 
 geändert
 
@@ -263,7 +270,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 2 Abs. 1, lit. h.
+§ 2 Abs. 1, Bst. h.
 
 geändert
 
@@ -273,7 +280,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 2 Abs. 1, lit. i.
+§ 2 Abs. 1, Bst. i.
 
 eingefügt
 
@@ -283,7 +290,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 2 Abs. 1, lit. j.
+§ 2 Abs. 1, Bst. j.
 
 eingefügt
 
@@ -293,7 +300,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 2 Abs. 1, lit. k.
+§ 2 Abs. 1, Bst. k.
 
 eingefügt
 
@@ -313,7 +320,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 3 Abs. 1, lit. c.
+§ 3 Abs. 1, Bst. c.
 
 geändert
 
@@ -323,7 +330,7 @@ GS 2019.012
 
 01.03.2019
 
-§ 3 Abs. 1, lit. d.
+§ 3 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -353,7 +360,7 @@ GS 2019.012
 
 01.05.2020
 
-§ 3 Abs. 1, lit. d.
+§ 3 Abs. 1, Bst. d.
 
 geändert
 
@@ -363,7 +370,7 @@ GS 2020.041
 
 01.05.2020
 
-§ 3 Abs. 1, lit. e.
+§ 3 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -393,11 +400,21 @@ GS 2021.016
 
 01.01.2023
 
-§ 3 Abs. 1, lit. e.
+§ 3 Abs. 1, Bst. e.
 
 geändert
 
 GS 2022.110
+
+14.12.2023
+
+01.01.2024
+
+§ 3 Abs. 2
+
+eingefügt
+
+GS 2023.099
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -410,7 +427,7 @@ GS 2018.015
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -438,7 +455,7 @@ geändert
 
 GS 2019.012
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 01.03.2019
 
@@ -458,7 +475,7 @@ geändert
 
 GS 2019.012
 
-§ 1 Abs. 2, lit. a.
+§ 1 Abs. 2, Bst. a.
 
 01.03.2019
 
@@ -468,7 +485,7 @@ aufgehoben
 
 GS 2019.012
 
-§ 1 Abs. 2, lit. b.
+§ 1 Abs. 2, Bst. b.
 
 01.03.2019
 
@@ -478,7 +495,7 @@ aufgehoben
 
 GS 2019.012
 
-§ 1 Abs. 2, lit. c.
+§ 1 Abs. 2, Bst. c.
 
 01.03.2019
 
@@ -488,7 +505,7 @@ aufgehoben
 
 GS 2019.012
 
-§ 1 Abs. 2, lit. d.
+§ 1 Abs. 2, Bst. d.
 
 01.03.2019
 
@@ -518,7 +535,7 @@ Titel geändert
 
 GS 2019.012
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. c.
 
 01.03.2019
 
@@ -528,7 +545,7 @@ geändert
 
 GS 2019.012
 
-§ 2 Abs. 1, lit. h.
+§ 2 Abs. 1, Bst. h.
 
 01.03.2019
 
@@ -538,7 +555,7 @@ geändert
 
 GS 2019.012
 
-§ 2 Abs. 1, lit. i.
+§ 2 Abs. 1, Bst. i.
 
 01.03.2019
 
@@ -548,7 +565,7 @@ eingefügt
 
 GS 2019.012
 
-§ 2 Abs. 1, lit. j.
+§ 2 Abs. 1, Bst. j.
 
 01.03.2019
 
@@ -558,7 +575,7 @@ eingefügt
 
 GS 2019.012
 
-§ 2 Abs. 1, lit. k.
+§ 2 Abs. 1, Bst. k.
 
 01.03.2019
 
@@ -578,7 +595,7 @@ geändert
 
 GS 2019.012
 
-§ 3 Abs. 1, lit. c.
+§ 3 Abs. 1, Bst. c.
 
 01.03.2019
 
@@ -588,7 +605,7 @@ geändert
 
 GS 2019.012
 
-§ 3 Abs. 1, lit. d.
+§ 3 Abs. 1, Bst. d.
 
 01.03.2019
 
@@ -598,7 +615,7 @@ eingefügt
 
 GS 2019.012
 
-§ 3 Abs. 1, lit. d.
+§ 3 Abs. 1, Bst. d.
 
 29.04.2020
 
@@ -608,7 +625,7 @@ geändert
 
 GS 2020.041
 
-§ 3 Abs. 1, lit. e.
+§ 3 Abs. 1, Bst. e.
 
 29.04.2020
 
@@ -618,7 +635,7 @@ eingefügt
 
 GS 2020.041
 
-§ 3 Abs. 1, lit. e.
+§ 3 Abs. 1, Bst. e.
 
 20.12.2022
 
@@ -627,6 +644,16 @@ GS 2020.041
 geändert
 
 GS 2022.110
+
+§ 3 Abs. 2
+
+14.12.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.099
 
 §4
 
