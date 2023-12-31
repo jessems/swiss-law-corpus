@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20220101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle aliquote di dazio per le merci<br>nel traffico con partner di
 
 (Ordinanza sul libero scambio 2)<sup>[^1]</sup>
 
-del 27 giugno 1995 (Stato 1° gennaio 2022)
+del 27 giugno 1995 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -3042,11 +3042,11 @@ Allegato 2
 |  | 9190 | 7.30 |  | IL, JO, JP, MA, TN |  |
 |  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9200/9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2501. | 0010/ 2904.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2501. | 0000/ 2904.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2905. | 1110/4200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 4300/4500 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 4910/5990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2906. | 1110/ 3215.9090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4900/5900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2906. | 1110/ 3215.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3301. | 1200/ 3302.1000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3302. | 9000/ 3407.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3501. | 1010 | esente |  | GE, ID, JP, SACU |  |
@@ -3076,10 +3076,10 @@ Allegato 2
 | 3505. | 1010 | esente |  | ID |  |
 |  | 1090 | esente |  | CN, CO, EC, FO, GE, ID, JO, JP, LB, MA, MK, PE, SACU, TN |  |
 |  | 2090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3506. | 1000/9180 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3506. | 1000/9100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9910 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3507. | 1010/ 3808.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3507. | 1000/ 3808.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3809. | 1010 |  | 4.50 | FO, MA |  |
 |  | 1090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9100/9300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3101,16 +3101,16 @@ Allegato 2
 |  | 9010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3826. | 0010/ 3827.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3901. | 1000/ 4017.0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3901. | 1000/ 4017.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4101. | 2000/ 4103.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4104. | 1100/ 4206.0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 4104. | 1100/ 4206.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4301. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4302. | 1100/ 4911.9990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 4302. | 1100/ 4911.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5001. | 0000/ 5003.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5004. | 0010/ 5007.9030 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5004. | 0000/ 5007.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5101. | 1100/ 5103.3000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5104. | 0000/ 5113.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5201. | 0010/ 5203.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5201. | 0000/ 5203.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5204. | 1100/ 5212.2500 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5301. | 1000/ 5302.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5303. | 1000/ 9706.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3223,7 +3223,7 @@ Allegato 4
 | 2309. | 90 81/ | esente |  |
 |  | 2404.9900 |  |  |
 | 2905. | 43 00/44 00 | esente |  |
-| 3301. | 12 00/90 90 | esente |  |
+| 3301. | 12 00/90 00 | esente |  |
 | 3501. | 10 10/ | esente |  |
 |  | 3505.20 90 |  |  |
 | 3809. | 10 10/10 90 | esente |  |
@@ -3238,7 +3238,7 @@ Allegato 4
 |  | 5003.00 00 |  |  |
 | 5101. | 11 00/ | esente |  |
 |  | 5103.30 00 |  |  |
-| 5201. | 00 10/ | esente |  |
+| 5201. | 00 00/ | esente |  |
 |  | 5203.00 00 |  |  |
 | 5301. | 10 00/ | esente |  |
 |  | 5302.90 00 |  |  |
@@ -3368,7 +3368,7 @@ Allegato 6
 [^21]: Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007 (RU 2007 3483).
 [^22]: Introdotto dal n. III 1 dell’O del 18 ago. 2004 (RU 2004 4599). Nuovo testo giusta l’all. 4 n. 20 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^23]: RS 631.01
-[^24]: [RU 1992 823 1315 art. 5 n. 3, 1994 1430 art. 5]
+[^24]: [RU 1992 823, 1315 art. 5 n. 3; 1994 1430 art. 5]
 [^25]: [RU 1992 1315, 1994 1430 art. 7]
 [^26]: [RU 1993 18, 1994 1430 art. 6]
 [^27]: [RU 1993 1319, 1994 1430 art. 7, 1995 1466]
@@ -3380,7 +3380,7 @@ Allegato 6
 [^33]: RS 0.632.317.631
 [^34]: RS 0.632.317.631.1
 [^35]: RS 0.632.314.491
-[^36]: RS 0.632.314.491.1; RU 2021 435
+[^36]: RS 0.632.314.491.1
 [^37]: RS 0.946.293.142
 [^38]: RS 0.632.315.491
 [^39]: RS 0.632.315.491.1
@@ -3434,5 +3434,5 @@ Allegato 6
 [^87]: RS 0.632.316.451
 [^88]: RS 0.632.313.271
 [^89]: RS 0.946.293.671
-[^90]: RS 0.632.314.271; FF 2019 4409
+[^90]: RS 0.632.314.271
 [^91]: RS 632.421.0
