@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/2407/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/2459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz \*
 
 (Veterinärverordnung, VetV)
 
-Vom 17.09.2013 (Stand 01.01.2023)
+Vom 17.09.2013 (Stand 01.01.2024)
 
 Der Regierungsrat,
 
@@ -171,10 +171,10 @@ verordnet:
 - d. Staffordshire Bull Terrier;
 - e. Rottweiler;
 - f. Dobermann;
-- g. Hovawart;
+- g. \* …
 - h. Dogo Argentino;
 - i. Cane Corso;
-- j. Rhodesian Ridgeback;
+- j. \* …
 - k. Deutscher Schäferhund;
 - l. Belgischer Schäferhund;
 - m. Mischlinge dieser Rassen.
@@ -249,7 +249,7 @@ verordnet:
 <sup>1</sup> Die Leinen- und Maulkorbpflicht gemäss Artikel 31 Absatz 2 des Gesetzes entfällt, wenn die auswärtigen Halter oder Halterinnen:
 
 - a. von Hunden gemäss Artikel 19 Buchstaben a–f sowie Mischlingen mit Anteilen der betreffenden Rassen über eine Erlaubnis des kantonstierärztlichen Dienstes zum freien Ausführen verfügen; eine solche Erlaubnis wird Haltern und Halterinnen erteilt, welche die persönlichen Voraussetzungen gemäss Artikel 21 Absatz 2 erfüllen und eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung eines andern Kantons verfügen; zur Gesuchstellung sind die Unterlagen gemäss Artikel 23 einzureichen;
-- b. von Hunden gemäss Artikel 19 Buchstaben g–l und deren Mischlingen eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung eines anderen Kantons verfügen.
+- b. \* von Hunden gemäss Artikel 19 Buchstaben h–l und deren Mischlingen eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung eines anderen Kantons verfügen.
 
 <sup>2</sup> Die entsprechenden Nachweise sind stets mitzuführen und auf Verlangen den zur Kontrolle befugten Personen vorzuweisen.
 
@@ -289,12 +289,7 @@ verordnet:
 
 <sup>1</sup> Die von den Hundehaltern oder Hundehalterinnen jährlich zu entrichtende Taxe beträgt 55 Franken pro Hund ab dem sechsten Lebensmonat.
 
-<sup>2</sup> Personen, die Rennschlittenhunde zur eigenen Bestreitung von Rennen halten, und Züchter oder Züchterinnen von Rassehunden können anstelle der Einzeltaxe eine Gruppentaxe (Zwingerpauschale) entrichten.
-
-<sup>3</sup> Die Zwingerpauschale beträgt jährlich:
-
-- a. für sechs bis elf Hunde
-- b. ab zwölf Hunden
+<sup>2–3</sup> … \*
 
 <sup>4</sup> Die Einwohnerämter besorgen den Einzug.
 
@@ -310,16 +305,16 @@ verordnet:
 
 <sup>1</sup> Von Hundetaxe und Zuschlag befreit sind:
 
-- a. aktive Blindenführhunde;
+- a. \* sich in Ausbildung befindende sowie ausgebildete Blindenführhunde mit einer Bescheinigung einer anerkannten Blindenführerhundeausbildungsstätte;
 - b. Therapiehunde, die regelmässig im Einsatz sind und eine aktuelle Ausbildung des Vereins Therapiehunde Schweiz (VTHS) aufweisen;
-- c. Diensthunde der Polizei mit einer Bescheinigung des Polizeikommandos;
+- c. \* sich in Ausbildung befindende sowie ausgebildete Diensthunde der Polizei mit einer Bescheinigung des Polizeikommandos;
 - d. aktive Katastrophen- und Flächensuchhunde mit einem gültigen Ausweis des Schweizerischen Vereins für Katastrophenhunde (SVKA) über die Einsatzfähigkeit;
 - e. Lawinenhunde und Geländesuchhunde mit einer gültigen Bescheinigung der Alpinen Rettung Schweiz oder einem gültigen Nachweis über eine in der Stufe III mit Ausbildungskennzeichen absolvierten Prüfung in der Klasse der Lawinenhunde gemäss Leistungsheft der SKG, Leistungsklassen III gemäss Vielseitigkeitsprüfung für Gebrauchshunde (VPG) beziehungsweise der FCI (IPO);
-- f. Hunde der Wildhüter zur Ausübung ihres Berufes;
+- f. \* sich in Ausbildung befindende sowie ausgebildete Diensthunde der Wildhut mit einer Bescheinigung der Abteilung Jagd und Fischerei;
 - g. geprüfte Schweisshunde gemäss jährlicher Liste der Jagdverwaltung, die dem jagdlichen Pikettdienst zur Nachsuche zur Verfügung stehen;
 - h. nach SKG-Normen geprüfte Gebrauchshunde der Leistungsklassen III gemäss VPG beziehungsweise IPO, sofern sie jährlich die Prüfung bestehen und im Bedarfsfall dem Kanton zur Verfügung stehen;
 - i. Diensthunde der Armee mit einem Verbal für Militärhunde sowie einer Militärhundemarke;
-- j. ausgebildete Herdenschutzhunde.
+- j. \* sich in Ausbildung befindende sowie ausgebildete Herdenschutzhunde.
 
 <sup>2</sup> Der Kantonstierarzt oder die Kantonstierärztin entscheidet über entsprechende Gesuche.
 
@@ -455,6 +450,15 @@ SBE 2013 35
 | 26.06.2018 | 01.07.2018 | Art. A1-1 Abs. 1, 1. | geändert | SBE 2018 17 |
 | 24.01.2023 | 01.01.2023 | Art. 13 Abs. 1, a. | geändert | SBE 2023 06 |
 | 24.01.2023 | 01.01.2023 | Art. 13 Abs. 1, b. | aufgehoben | SBE 2023 06 |
+| 28.11.2023 | 01.01.2024 | Art. 19 Abs. 1, g. | aufgehoben | SBE 2023 43 |
+| 28.11.2023 | 01.01.2024 | Art. 19 Abs. 1, j. | aufgehoben | SBE 2023 43 |
+| 28.11.2023 | 01.01.2024 | Art. 25a Abs. 1, b. | geändert | SBE 2023 43 |
+| 28.11.2023 | 01.01.2024 | Art. 31 Abs. 2 | aufgehoben | SBE 2023 43 |
+| 28.11.2023 | 01.01.2024 | Art. 31 Abs. 3 | aufgehoben | SBE 2023 43 |
+| 28.11.2023 | 01.01.2024 | Art. 33 Abs. 1, a. | geändert | SBE 2023 43 |
+| 28.11.2023 | 01.01.2024 | Art. 33 Abs. 1, c. | geändert | SBE 2023 43 |
+| 28.11.2023 | 01.01.2024 | Art. 33 Abs. 1, f. | geändert | SBE 2023 43 |
+| 28.11.2023 | 01.01.2024 | Art. 33 Abs. 1, j. | geändert | SBE 2023 43 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -477,6 +481,8 @@ SBE 2013 35
 | Art. 13 Abs. 1, f. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 13 Abs. 3 | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 15 Abs. 2 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 19 Abs. 1, g. | 28.11.2023 | 01.01.2024 | aufgehoben | SBE 2023 43 |
+| Art. 19 Abs. 1, j. | 28.11.2023 | 01.01.2024 | aufgehoben | SBE 2023 43 |
 | Art. 20 | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 17 |
 | Art. 20 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 | Art. 20 Abs. 2 | 26.01.2016 | 01.03.2016 | eingefügt | SBE 2016 04 |
@@ -495,6 +501,7 @@ SBE 2013 35
 | Art. 24 Abs. 1 | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
 | Art. 24 Abs. 2 | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
 | Art. 25a | 11.02.2014 | 11.02.2014 | eingefügt | SBE 2014 04 |
+| Art. 25a Abs. 1, b. | 28.11.2023 | 01.01.2024 | geändert | SBE 2023 43 |
 | Art. 26 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 26 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 27 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
@@ -504,6 +511,12 @@ SBE 2013 35
 | Art. 28 Abs. 1 | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
 | Art. 29 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 30 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
+| Art. 31 Abs. 2 | 28.11.2023 | 01.01.2024 | aufgehoben | SBE 2023 43 |
+| Art. 31 Abs. 3 | 28.11.2023 | 01.01.2024 | aufgehoben | SBE 2023 43 |
+| Art. 33 Abs. 1, a. | 28.11.2023 | 01.01.2024 | geändert | SBE 2023 43 |
+| Art. 33 Abs. 1, c. | 28.11.2023 | 01.01.2024 | geändert | SBE 2023 43 |
+| Art. 33 Abs. 1, f. | 28.11.2023 | 01.01.2024 | geändert | SBE 2023 43 |
+| Art. 33 Abs. 1, j. | 28.11.2023 | 01.01.2024 | geändert | SBE 2023 43 |
 | Art. 35 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 | Art. 35 Abs. 2 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
 | Art. 35 Abs. 3 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
