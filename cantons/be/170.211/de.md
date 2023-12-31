@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224219/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,63 +15,59 @@ format: "pdf"
 
 Verordnung
 über die Regionalkonferenzen (RKV)
-vom 24.10.2007 (Stand 01.01.2023)
+vom 24.10.2007 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absatz 1 des Gemeindegesetzes vom 16. März 1998
 (GG1)),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Diese Verordnung regelt das Verfahren für die Bildung, die Gebiete und das
 Rechnungswesen der Regionalkonferenzen.
-Art. 2
-Bildung einer neuen Regionalkonferenz
+Art. 2 Bildung einer neuen Regionalkonferenz
 1
 Der Regierungsrat ordnet eine regionale Volksabstimmung über die Bildung
 einer Regionalkonferenz an, wenn mehrere Gemeinden es verlangen.
 2
 
 Er erlässt die nötigen Anordnungen für die Durchführung der regionalen Abstimmung und sorgt für die Erstellung und den Versand der Abstimmungsunterlagen.
-Der Regierungsrat verabschiedet die Abstimmungserläuterungen (Botschaft
-des Regierungsrates). Die Gemeinden können dem Regierungsrat einen Botschaftsentwurf unterbreiten.
 3
 
+Der Regierungsrat verabschiedet die Abstimmungserläuterungen (Botschaft
+des Regierungsrates). Die Gemeinden können dem Regierungsrat einen Botschaftsentwurf unterbreiten.
 4
 
 Die Kosten für die Anordnung und Durchführung einer regionalen Abstimmung über die Bildung einer Regionalkonferenz gehen zu Lasten des Kantons.
-Art. 3
-Konstituierende Sitzung
+Art. 3 Konstituierende Sitzung
 1
 Wird eine Regionalkonferenz neu gebildet, beruft die zuständige Regierungsstatthalterin oder der zuständige Regierungsstatthalter die Regionalversammlung zu einer konstituierenden Sitzung ein.
+
+1)
 
 BSG 170.11
 * Änderungstabellen am Schluss des Erlasses
 07-119
-1)
 
 170.211
 
 2
 
-Für die Einberufung und das Verfahren an der konstituierenden Sitzung gelten die Bestimmungen der Verordnung vom 24. Oktober 2007 über das Geschäftsreglement der Regionalkonferenzen (RKGV2)) sinngemäss.
 2
 
+Für die Einberufung und das Verfahren an der konstituierenden Sitzung gelten die Bestimmungen der Verordnung vom 24. Oktober 2007 über das Geschäftsreglement der Regionalkonferenzen (RKGV2)) sinngemäss.
 3
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter leitet die Verhandlungen bis zur Wahl der Präsidentin oder des Präsidenten.
-Art. 4
-Gebiete der Regionalkonferenzen
+Art. 4 Gebiete der Regionalkonferenzen
 1
 Die Gebiete der Regionalkonferenzen und die Zugehörigkeit der Gemeinden
 zu einer Regionalkonferenz ergeben sich aus Anhang 1.
-Alle Gemeinden in einem Gebiet gehören der betreffenden Regionalkonferenz an.
 2
 
-Art. 5
-Doppelmitgliedschaften
+Alle Gemeinden in einem Gebiet gehören der betreffenden Regionalkonferenz an.
+Art. 5 Doppelmitgliedschaften
 1
 Der Regierungsrat entscheidet endgültig, welche Gemeinden gleichzeitig zwei
 benachbarten Regionalkonferenzen als Mitglied angehören können (Doppelmitgliedschaft). Er hört die betroffenen Gemeinden und Regionalkonferenzen
@@ -84,8 +80,7 @@ den beiden Regionalkonferenzen die gleichen Rechte und Pflichten wie die übrige
 
 Die Doppelmitgliedschaften werden in Anhang 1 aufgeführt.
 
-Art. 6
-Grenzüberschreitende Zusammenarbeit
+Art. 6 Grenzüberschreitende Zusammenarbeit
 1
 Regionalkonferenzen, die ausserkantonale Gemeinden als Mitglieder aufnehmen wollen, und bernische Gemeinden, die Mitglied in einer entsprechenden
 ausserkantonalen Organisation werden wollen, stellen dem Regierungsrat das
@@ -95,8 +90,9 @@ Gesuch, mit den betreffenden Kantonen Vertragsverhandlungen aufzunehmen.
 Der Regierungsrat informiert die betroffenen Gemeinden und Regionalkonferenzen über die Vertragsverhandlungen. Er hört die betroffenen Gemeinden
 und Regionalkonferenzen an, bevor er einen Vertrag mit einem anderen
 Kanton abschliesst.
-In den Verträgen werden insbesondere die Aufgaben der grenzüberschreitenden Zusammenarbeit, die Wirkung der dabei gefällten Beschlüsse, die Beitragspflichten und das Stimmrecht der betroffenen Gemeinden geregelt.
 3
+
+In den Verträgen werden insbesondere die Aufgaben der grenzüberschreitenden Zusammenarbeit, die Wirkung der dabei gefällten Beschlüsse, die Beitragspflichten und das Stimmrecht der betroffenen Gemeinden geregelt.
 
 2)
 
@@ -106,8 +102,7 @@ BSG 170.212
 
 170.211
 
-Art. 7
-Teilkonferenzen
+Art. 7 Teilkonferenzen
 1
 Die Gebiete der Teilkonferenzen und die ihnen angehörenden Gemeinden ergeben sich, soweit nicht die gesamte Regionalkonferenz zuständig ist
 a
@@ -124,13 +119,12 @@ Gemeinden, die der betreffenden Aufgabenübertragung zugestimmt haben.
 Für die Umsetzung des Agglomerationsprogramms Siedlung und Verkehr bilden die Gemeinden, die das Agglomerationsprogramm erarbeitet haben, bis
 zum Vorliegen des Regionalen Gesamtverkehrs- und Siedlungskonzepts
 (RGSK) gemäss den Bestimmungen des Baugesetzes vom 9. Juni 1965
-(BauG1)) eine Teilkonferenz.
-Zur Vorbereitung von Geschäften, die in die Zuständigkeit der Regionalkonferenz fallen, können Teilkonferenzen gebildet werden. Das Geschäftsreglement
-der Regionalkonferenz regelt die Aufgaben und das Gebiet dieser Teilkonferenzen.
+(BauG3)) eine Teilkonferenz.
 3
 
-Art. 8
-Geschäftsreglement
+Zur Vorbereitung von Geschäften, die in die Zuständigkeit der Regionalkonferenz fallen, können Teilkonferenzen gebildet werden. Das Geschäftsreglement
+der Regionalkonferenz regelt die Aufgaben und das Gebiet dieser Teilkonferenzen.
+Art. 8 Geschäftsreglement
 1
 Das Geschäftsreglement gemäss RKGV regelt im Rahmen der gesetzlichen
 Bestimmungen die Aufgaben, die Organisation und das Verfahren, die Bildung
@@ -140,10 +134,11 @@ und Organisation von Teilkonferenzen, den Finanzhaushalt sowie die Auflösung de
 Die Regionalkonferenzen können unter dem Vorbehalt der fakultativen Volksabstimmung ein eigenes Geschäftsreglement erlassen. Sie können darin vom
 Geschäftsreglement gemäss RKGV abweichende Regelungen beschliessen
 oder ergänzende Regelungen treffen, soweit diese den für die Regionalkonferenzen geltenden Bestimmungen der Gemeindegesetzgebung nicht widersprechen.
-Eigene Geschäftsreglemente der Regionalkonferenzen unterliegen der Vorprüfung und Genehmigung durch das Amt für Gemeinden und Raumordnung.
 3
 
-1)
+Eigene Geschäftsreglemente der Regionalkonferenzen unterliegen der Vorprüfung und Genehmigung durch das Amt für Gemeinden und Raumordnung.
+
+3)
 
 BSG 721.0
 
@@ -151,8 +146,7 @@ BSG 721.0
 
 4
 
-Art. 9
-Rechnungswesen
+Art. 9 Rechnungswesen
 1
 Die Regionalkonferenzen führen ihren Finanzhaushalt nach den für die
 Gemeinden geltenden Bestimmungen.
@@ -160,40 +154,37 @@ Gemeinden geltenden Bestimmungen.
 
 Der Kontenplan richtet sich nach den Vorgaben der Verordnung der Direktion
 für Inneres und Justiz. *
-Art. 10
-Weitergeltung von Beschlüssen
+Art. 10 Weitergeltung von Beschlüssen
 1
 Rechtskräftige Beschlüsse von bestehenden regionalen Organisationen, insbesondere über Planungen, andere Grundlagen und Massnahmen, gelten weiter, bis sie durch entsprechende Beschlüsse der Regionalkonferenzen aufgehoben werden.
-Art. 11
-Ergänzendes Recht
+Art. 11 Ergänzendes Recht
 1
 Soweit das übergeordnete Recht oder diese Verordnung keine Regelung enthalten, finden die Bestimmungen der Gemeindeverordnung vom 16. Dezember
-1998 (GV1)) sinngemäss Anwendung. Nicht anwendbar sind die Artikel 1 bis 6
+1998 (GV4)) sinngemäss Anwendung. Nicht anwendbar sind die Artikel 1 bis 6
 sowie 16 bis 32 GV.
-Art. 12
-Änderung von Erlassen
+Art. 12 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
 2.
 
-Verordnung vom 10. Juni 1998 über Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung; PFV)2):
-Bauverordnung vom 6. März 1985 (BauV)3):
+Verordnung vom 10. Juni 1998 über Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung; PFV)5):
+Bauverordnung vom 6. März 1985 (BauV)6):
 
-Art. 13
-Inkrafttreten
+Art. 13 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 A1 Anhang 1: Gebiete der Regionalkonferenzen (zu Artikel 4 und 5)
-Art. A1-1 Regionalkonferenz Biel/Bienne-Seeland-Jura Bernois
+Art. A1-1
+Regionalkonferenz Biel/Bienne-Seeland-Jura Bernois
 1
 Perimeter: Die Regionalkonferenz Biel/Bienne-Seeland-Jura bernois umfasst
 das Gebiet der Verwaltungskreise Biel/Bienne, Seeland und Jura bernois (Verwaltungsregionen Seeland und Jura bernois) mit den nachfolgend aufgeführten
 Gemeinden.
-1)
-2)
-3)
+4)
+5)
+6)
 
 BSG 170.111
 BSG 706.111
@@ -202,6 +193,8 @@ BSG 721.1
 5
 
 170.211
+
+2
 
 Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Belprahon, Biel/Bienne,
 Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz, Corcelles (BE),
@@ -214,9 +207,8 @@ Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren, Safnern, Saicourt,
 Sauge, Saules (BE), Schelten, Scheuren, Schüpfen, Schwadernau, Seedorf
 (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan, Treiten, Tschugg,
 Twann-Tüscherz, Valbirse, Villeret, Vinelz, Walperswil, Wengi, Worben. *
-2
-
-Art. A1-2 Regionalkonferenz Oberaargau
+Art. A1-2
+Regionalkonferenz Oberaargau
 1
 Perimeter: Die Regionalkonferenz Oberaargau umfasst das Gebiet des Verwaltungskreises Oberaargau (als Teil der Verwaltungsregion EmmentalOberaargau) mit den nachfolgend aufgeführten Gemeinden.
 2
@@ -225,9 +217,9 @@ Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
 Busswil bei Melchnau, Eriswil, Farnern, Gondiswil, Graben, Heimenhausen,
 Herzogenbuchsee, Huttwil, Inkwil, Langenthal, Lotzwil, Madiswil, Melchnau,
 Niederbipp, Niederönz, Oberbipp, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp,
-Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried,
-Wiedlisbach, Wynau, Wyssachen. *
-Art. A1-3 Regionalkonferenz Emmental
+Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wiedlisbach, Wynau, Wyssachen. *
+Art. A1-3
+Regionalkonferenz Emmental
 1
 Perimeter: Die Regionalkonferenz Emmental umfasst das Gebiet des Verwaltungskreises Emmental (als Teil der Verwaltungsregion Emmental- Oberaargau) mit den nachfolgend aufgeführten Gemeinden.
 
@@ -235,14 +227,15 @@ Perimeter: Die Regionalkonferenz Emmental umfasst das Gebiet des Verwaltungskrei
 
 6
 
+2
+
 Aefligen, Affoltern im Emmental, Alchenstorf, Bätterkinden, Burgdorf, Dürrenroth, Eggiwil, Ersigen, Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank,
 Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Langnau im
 Emmental, Lauperswil, Lützelflüh, Lyssach, Oberburg, Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei
 Lyssach, Schangnau, Signau, Sumiswald, Trachselwald, Trub, Trubschachen,
 Utzenstorf, Wiler bei Utzenstorf, Willadingen, Wynigen, Zielebach. *
-2
-
-Art. A1-4 Regionalkonferenz Bern-Mittelland
+Art. A1-4
+Regionalkonferenz Bern-Mittelland
 1
 Perimeter: Die Regionalkonferenz Bern-Mittelland umfasst das Gebiet des
 Verwaltungskreises Bern-Mittelland (Verwaltungsregion Bern-Mittelland) mit
@@ -252,22 +245,25 @@ den nachfolgend aufgeführten Gemeinden.
 Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Deisswil bei Münchenbuchsee, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gerzensee, Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Mattstetten, Meikirch, Mirchel, Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern,
 Neuenegg, Niederhünigen, Niedermuhlern, Oberbalm, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen, Riggisberg, Rubigen, Rüeggisberg, Rüschegg, Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach, Wiggiswil, Wileroltigen,
 Wohlen bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil (BE). *
-Art. A1-5 Regionalkonferenz Thun Oberland-West
+Art. A1-5
+Regionalkonferenz Thun Oberland-West
 1
 Perimeter: Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet
 der Verwaltungskreise Thun, Frutigen-Niedersimmental sowie ObersimmentalSaanen (als Teile der Verwaltungsregion Oberland) mit den nachfolgend aufgeführten Gemeinden.
+2
+
 Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen, Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni, Forst-Längenbühl, Frutigen, Gsteig, Gurzelen, Heiligenschwendi, Heimberg,
 Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Oberhofen am Thunersee, Oberlangenegg, Oberwil im
 Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Seftigen,
 Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE),
-Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg. *
-2
+Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen. *
 
 7
 
 170.211
 
-Art. A1-6 Regionalkonferenz Oberland-Ost
+Art. A1-6
+Regionalkonferenz Oberland-Ost
 1
 Perimeter: Die Regionalkonferenz Oberland-Ost umfasst das Gebiet des Verwaltungskreises Interlaken-Oberhasli (als Teil der Verwaltungsregion Oberland) mit den nachfolgend aufgeführten Gemeinden.
 2
@@ -323,6 +319,8 @@ Beschluss
 16.12.2020
 20.10.2021
 23.11.2022
+08.11.2023
+08.11.2023
 
 Inkrafttreten
 01.01.2008
@@ -360,6 +358,8 @@ Inkrafttreten
 01.01.2021
 01.01.2022
 01.01.2023
+01.01.2024
+01.01.2024
 
 Element
 Erlass
@@ -397,9 +397,13 @@ Art. A1-3 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
+Art. A1-2 Abs. 2
+Art. A1-5 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -471,6 +475,8 @@ BAG-Fundstelle
 20-141
 21-089
 22-108
+23-071
+23-071
 
 9
 
@@ -493,6 +499,7 @@ Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
+Art. A1-2 Abs. 2
 Art. A1-3 Abs. 2
 Art. A1-3 Abs. 2
 Art. A1-4 Abs. 2
@@ -510,6 +517,7 @@ Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
+Art. A1-5 Abs. 2
 Art. A1-5 Abs. 2
 Art. A1-5 Abs. 2
 Art. A1-6 Abs. 2
@@ -530,6 +538,7 @@ Beschluss
 28.10.2015
 06.11.2019
 14.10.2020
+08.11.2023
 28.10.2015
 14.10.2020
 15.10.2008
@@ -549,6 +558,7 @@ Beschluss
 23.11.2022
 06.11.2013
 06.11.2019
+08.11.2023
 06.11.2013
 
 Inkrafttreten
@@ -567,6 +577,7 @@ Inkrafttreten
 01.01.2016
 01.01.2020
 01.01.2021
+01.01.2024
 01.01.2016
 01.01.2021
 01.01.2009
@@ -586,10 +597,13 @@ Inkrafttreten
 01.01.2023
 01.01.2014
 01.01.2020
+01.01.2024
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -641,6 +655,7 @@ BAG-Fundstelle
 15-89
 19-068
 20-104
+23-071
 15-89
 20-104
 08-115
@@ -660,4 +675,5 @@ BAG-Fundstelle
 22-108
 13-98
 19-068
+23-071
 13-98
