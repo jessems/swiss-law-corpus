@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Sprengstoffverordnung vom 27. November 2000 (SprstV)"
 short: "SprstV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2001-78-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2001-78-20240101-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Sprengstoffverordnung
 
 (SprstV)[^1]
 
-vom 27. November 2000 (Stand am 1. September 2023)
+vom 27. November 2000 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1382,13 +1382,13 @@ Das Anbieten der Daten an das Bundesarchiv richtet sich nach Artikel 38 des Date
 Für die Gewährleistung der Datensicherheit gelten:
 
 - a.[^170] Artikel 8 DSG[^171];
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^172].[^173]
+- b.[^172] die Informationssicherheitsverordnung vom 8. November 2023[^173].[^174]
 
 <sup>2</sup> Die ZSE trifft die erforderlichen organisatorischen Massnahmen, um den unbefugten Zugriff auf die Daten zu verhindern.
 
-###### Art. 117k[^174] Auskunftsrecht
+###### Art. 117k[^175] Auskunftsrecht
 
-Das Recht auf Auskunft, Berichtigung und Vernichtung von Daten richtet sich nach den Bestimmungen des DSG[^175].
+Das Recht auf Auskunft, Berichtigung und Vernichtung von Daten richtet sich nach den Bestimmungen des DSG[^176].
 
 ###### Art. 117l Bearbeitungsreglement
 
@@ -1396,19 +1396,19 @@ Fedpol erlässt ein Reglement für die Bearbeitung der Daten in Barbara.
 
 # 10. Titel: Schlussbestimmungen
 
-###### Art. 118[^176] Anhänge
+###### Art. 118[^177] Anhänge
 
 Das Eidgenössische Justiz- und Polizeidepartement kann die Anhänge 1–16 neuen Verhältnissen anpassen.
 
-###### Art. 119[^177]
+###### Art. 119[^178]
 
-###### Art. 119a[^178] Übergangsbestimmungen zur Änderung vom 12. Mai 2010
+###### Art. 119a[^179] Übergangsbestimmungen zur Änderung vom 12. Mai 2010
 
-<sup>1</sup> und <sup>2</sup> …[^179]
+<sup>1 und <sup>2</sup></sup> …[^180]
 
 <sup>3</sup> Beim Inkrafttreten der Änderung vom 12. Mai 2010 muss für pyrotechnische Gegenstände, deren Zulassung nach bisherigem Recht erteilt wurde und noch nicht abgelaufen ist, keine Konformitätserklärung vorgelegt werden. Die Befreiung von dieser Pflicht gilt bis zum Ablauf der Zulassung, längstens jedoch bis zum 3. Juli 2017.
 
-<sup>4</sup> …[^180]
+<sup>4</sup> …[^181]
 
 <sup>5</sup> Gibt es für einen pyrotechnischen Gegenstand die für das Konformitätsbewertungsverfahren nach Artikel 25 erforderlichen Normen noch nicht, so ist die ZSE für die Zulassung nach Anhang 16 zuständig*.*
 
@@ -1420,15 +1420,15 @@ Das Eidgenössische Justiz- und Polizeidepartement kann die Anhänge 1–16 neue
 
 <sup>9</sup> Ausweiseinträge A, die mit einem Prüfungsdatum vor dem 1. Januar 1991 ausgestellt worden sind, und der Eintrag für besondere Sprengarbeiten zum Auslösen von Lawinen, bei dem das Prüfungsdatum vor dem 1. Januar 1988 liegt, berechtigen ausschliesslich zur Verwendung der Sprengmittel im bisherigen Umfang.
 
-###### Art. 119b[^181] Übergangsbestimmung zur Kennzeichnung und <br>Rückverfolgbarkeit von Sprengstoffen
+###### Art. 119b[^182] Übergangsbestimmung zur Kennzeichnung und <br>Rückverfolgbarkeit von Sprengstoffen
 
-Die Anforderungen an die Kennzeichnung und die Rückverfolgbarkeit von Sprengstoffen nach den Artikeln 20, 21 und 23 und nach Anhang 14 müssen ab dem 5. April 2013 erfüllt sein. Die Anforderungen nach Anhang 14 Ziffer 2 Absatz 10 sowie Ziffern 12 und 13 müssen jedoch erst ab dem 5. April 2015 erfüllt sein.[^182]
+Die Anforderungen an die Kennzeichnung und die Rückverfolgbarkeit von Sprengstoffen nach den Artikeln 20, 21 und 23 und nach Anhang 14 müssen ab dem 5. April 2013 erfüllt sein. Die Anforderungen nach Anhang 14 Ziffer 2 Absatz 10 sowie Ziffern 12 und 13 müssen jedoch erst ab dem 5. April 2015 erfüllt sein.[^183]
 
-###### Art. 119c[^183] Übergangsbestimmung zu Etiketten pyrotechnischer Gegenstände
+###### Art. 119c[^184] Übergangsbestimmung zu Etiketten pyrotechnischer Gegenstände
 
 Etiketten pyrotechnischer Gegenstände, die die bisherige Bezeichnung der Kategorien (1–4) tragen, bleiben auf dem Markt bis spätestens 31. Januar 2026 zugelassen.
 
-###### Art. 119d[^184] Übergangsbestimmungen zur Änderung vom 12. April 2017
+###### Art. 119d[^185] Übergangsbestimmungen zur Änderung vom 12. April 2017
 
 <sup>1</sup>
 
@@ -1439,19 +1439,19 @@ Bewilligungen für die Herstellung und die Einfuhr von pyrotechnischen Gegenstä
 
 <sup>2</sup> Vor dem 3. Juli 2017 erteilte Herstellungs- und Einfuhrbewilligungen bleiben bis zum Ablauf ihrer Gültigkeit gültig.
 
-<sup>3</sup> …[^185]
+<sup>3</sup> …[^186]
 
-###### Art. 119e[^186] Übergangsbestimmung zur Änderung vom 18. November 2020
+###### Art. 119e[^187] Übergangsbestimmung zur Änderung vom 18. November 2020
 
 Pyrotechnische Gegenstände, für die eine Herstellungs- oder Einfuhrbewilligung nach Artikel 119*d* Absätze 1 und 2 erteilt wurde, dürfen bis zum 31. Januar 2023 auf dem Markt bereitgestellt werden.
 
-###### Art. 119f[^187] Übergangsbestimmung zur Änderung vom 25. Mai 2022
+###### Art. 119f[^188] Übergangsbestimmung zur Änderung vom 25. Mai 2022
 
-Die Daten nach den Artikeln 117*c* Buchtstabe c und 117*d* Absatz 2, die bei Inkrafttreten der Änderung vom 25. Mai 2022 in BARBARA enthalten sind, werden ins Informationssystem nach Artikel 21 des Vorläuferstoffgesetzes vom 25. September 2020[^188] (VSG) überführt (Art. 22 Bst. f VSG).
+Die Daten nach den Artikeln 117*c* Buchtstabe c und 117*d* Absatz 2, die bei Inkrafttreten der Änderung vom 25. Mai 2022 in BARBARA enthalten sind, werden ins Informationssystem nach Artikel 21 des Vorläuferstoffgesetzes vom 25. September 2020[^189] (VSG) überführt (Art. 22 Bst. f VSG).
 
 ###### Art. 120 Aufhebung bisherigen Rechts
 
-Die Sprengstoffverordnung vom 26. März 1980[^189] wird aufgehoben.
+Die Sprengstoffverordnung vom 26. März 1980[^190] wird aufgehoben.
 
 ###### Art. 121 Inkrafttreten
 
@@ -1593,9 +1593,9 @@ Anhang 5
 
 | Sprengstoffmenge in kg und pro Lager- oder Magazingebäude | Abstände (E) in Meter zu |  |  |
 |---|---|---|---|
-| Lagermenge (M) | A | B | C |
+|  | A | B | C |
 |  | Berechnungsformel |  |  |
-|  | E = 7·M<sup>(1/3)</sup> | E = 18·M<sup>(1/3)</sup> | E = 35·M<sup>(1/3)</sup> |
+| Lagermenge (M) | E = 7·M<sup>(1/3)</sup> | E = 18·M<sup>(1/3)</sup> | E = 35·M<sup>(1/3)</sup> |
 | 100 | 30 | 85 | 160 |
 | 200 | 40 | 105 | 205 |
 | 500 | 55 | 145 | 280 |
@@ -1609,12 +1609,17 @@ Anhang 5
 
 Legende:
 
-- A = öffentliche Verkehrswege (Bei hoher Verkehrsdichte sind die Distanzen zu verdoppeln.)
-- B = Gebäulichkeiten, welche bewohnt sind oder in welchen sich Personen aufhalten, sowie Einrichtungen, die der Allgemeinheit dienen
-- C = Gebäude mit hoher Belegungsdichte wie z.B. Spitäler, Heime, Schulen und<br> kulturhistorisch wertvolle Bauten
-- P = Fixpunkt 4,5 m über Verkehrsweg
-- S = Sprengmittellager oder -magazin
-- h = Wallhöhe, mindestens Höhe Sprengmittellager oder -magazin
+A = öffentliche Verkehrswege (Bei hoher Verkehrsdichte sind die Distanzen zu verdoppeln.)
+
+B = Gebäulichkeiten, welche bewohnt sind oder in welchen sich Personen aufhalten, sowie Einrichtungen, die der Allgemeinheit dienen
+
+C = Gebäude mit hoher Belegungsdichte wie z.B. Spitäler, Heime, Schulen und<br>kulturhistorisch wertvolle Bauten
+
+P = Fixpunkt 4,5 m über Verkehrsweg
+
+S = Sprengmittellager oder -magazin
+
+h = Wallhöhe, mindestens Höhe Sprengmittellager oder -magazin
 
 [Bild]
 
@@ -1730,6 +1735,7 @@ Anhang 10.2
 
 | [tab]a. Mit Erdmaterial überdeckt | [tab]b. In festem Fels |
 |---|---|
+| [Bild] | [Bild] |
 
 Decke und Aussenwände, Boden und Armierung
 
@@ -1906,7 +1912,7 @@ Anhang 15
 
 # Entsprechungen von Ausdrücken
 
-Für die korrekte Auslegung der Ausdrücke, die in den Richtlinien 2014/28/EU[^190], 2013/29/EU[^191] und 2008/43/EG[^192], auf die in dieser Verordnung verwiesen wird, genannt werden, gelten die folgenden Entsprechungen von Ausdrücken:
+Für die korrekte Auslegung der Ausdrücke, die in den Richtlinien 2014/28/EU[^191], 2013/29/EU[^192] und 2008/43/EG[^193], auf die in dieser Verordnung verwiesen wird, genannt werden, gelten die folgenden Entsprechungen von Ausdrücken:
 
 ## 1. Deutsche Ausdrücke
 
@@ -2202,24 +2208,25 @@ Bundeskriminalpolizei
 [^169]: SR 152.1
 [^170]: Fassung gemäss Anhang 2 Ziff. II 135 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^171]: SR 235.1
-[^172]: SR 120.73
-[^173]: Fassung gemäss Anhang Ziff. 37 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^174]: Fassung gemäss Anhang 2 Ziff. II 135 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^175]: SR 235.1
-[^176]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2229).
-[^177]: Aufgehoben durch Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2229).
-[^178]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2229).
-[^179]: Aufgehoben durch Ziff. I der V vom 12. April 2017, mit Wirkung seit 1. Mai 2017 (AS 2017 2627).
-[^180]: Aufgehoben durch Ziff. I der V vom 21. März 2012, mit Wirkung seit 4. April 2012 (AS 2012 1485).
-[^181]: Eingefügt durch Ziff. I der V vom 21. März 2012, in Kraft seit 4. April 2012 (AS 2012 1485).
-[^182]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 5315).
-[^183]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016 (AS 2016 247).
-[^184]: Eingefügt durch Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2627).
-[^185]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2020 5763).
-[^186]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Febr. 2021 (AS 2020 5763).
-[^187]: Eingefügt durch Anhang 2 Ziff. 10 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
-[^188]: SR 941.42
-[^189]: [AS 1980 536; 1990 1982; 1998 993; 2000 187 Art. 21 Ziff. 9, 291 Anhang Ziff. II 8]
-[^190]: Siehe Fussnote zu Art. 1a Abs. 2.
+[^172]: Fassung gemäss Anhang 2 Ziff. II 44 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^173]: SR 128.1
+[^174]: Fassung gemäss Anhang Ziff. 37 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^175]: Fassung gemäss Anhang 2 Ziff. II 135 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^176]: SR 235.1
+[^177]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2229).
+[^178]: Aufgehoben durch Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2229).
+[^179]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2229).
+[^180]: Aufgehoben durch Ziff. I der V vom 12. April 2017, mit Wirkung seit 1. Mai 2017 (AS 2017 2627).
+[^181]: Aufgehoben durch Ziff. I der V vom 21. März 2012, mit Wirkung seit 4. April 2012 (AS 2012 1485).
+[^182]: Eingefügt durch Ziff. I der V vom 21. März 2012, in Kraft seit 4. April 2012 (AS 2012 1485).
+[^183]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 5315).
+[^184]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016 (AS 2016 247).
+[^185]: Eingefügt durch Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2627).
+[^186]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2020 5763).
+[^187]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Febr. 2021 (AS 2020 5763).
+[^188]: Eingefügt durch Anhang 2 Ziff. 10 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^189]: SR 941.42
+[^190]: [AS 1980 536; 1990 1982; 1998 993; 2000 187 Art. 21 Ziff. 9, 291 Anhang Ziff. II 8]
 [^191]: Siehe Fussnote zu Art. 1a Abs. 2.
 [^192]: Siehe Fussnote zu Art. 1a Abs. 2.
+[^193]: Siehe Fussnote zu Art. 1a Abs. 2.
