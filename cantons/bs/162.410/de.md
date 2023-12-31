@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/5348/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/5963/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des
 
 (Ferien- und Urlaubsverordnung, FUV)
 
-Vom 6. Juli 2004 (Stand 1. Januar 2022)
+Vom 6. Juli 2004 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -105,9 +105,9 @@ beschliesst:
 
 <sup>2</sup> Ebenso begründet freiwillig nicht bezogener Urlaub keinen Anspruch auf Ersatz.
 
-###### § 15 \* Bezahlter Urlaub während der Erbringung von entschädigungspflichtigen Dienstleistungen gemäss dem Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz).
+###### § 15 \* Bezahlter Urlaub während der Erbringung von entschädigungspflichtigen Dienstleistungen \*
 
-<sup>1</sup> Für die Erbringung von entschädigungspflichtigen obligatorischen Dienstleistungen gemäss Art. 1a Abs. 1–3 des Erwerbsersatzgesetzes wird bezahlter Urlaub von längstens vier Monaten gewährt. Für obligatorische Feuerwehrdienstleistungen wird bezahlter Urlaub im Umfang des obligatorischen Feuerwehrdienstes des Kantons Basel-Stadt gewährt.
+<sup>1</sup> Für die Erbringung von entschädigungspflichtigen obligatorischen Dienstleistungen gemäss Art. 1a Abs. 1–3 des Bundesgesetzes über den Erwerbsersatz (Erwerbsersatzgesetz, EOG) vom 25. September 1952 wird bezahlter Urlaub von längstens vier Monaten gewährt. \*
 
 <sup>2</sup> Für diejenigen Dienstleistungen, die während eines Jahres den genannten Umfang übersteigen, sowie für freiwilligen Dienst und für aus dem Dienst resultierende selbstverschuldete Arbeitsverhinderung ist der Anspruch auf den Erwerbsersatz beschränkt.
 
@@ -136,6 +136,13 @@ beschliesst:
 <sup>3</sup> Der Bezug des Urlaubs ist von der oder dem Vorgesetzten unter besonderer Beachtung der Wünsche der Lernenden sowie unter Berücksichtigung der betrieblichen Bedürfnisse zu bewilligen.
 
 <sup>4</sup> Wird der Urlaub innert einem Lehrjahr nicht bezogen, verfällt der Anspruch auf dessen Ende.
+
+###### § 15d \* Bezahlter Urlaub für die Mitwirkung in einer Milizfeuerwehr
+
+<sup>1</sup> Für die auf die Arbeitszeit fallende Mitwirkung in einer Milizfeuerwehr besteht unter Berücksichtigung der betrieblichen Bedürfnisse pro Kalenderjahr Anspruch auf bezahlten Urlaub in folgendem Umfang:
+
+- a) für obligatorische Ausbildungen, Übungen und Einsätze in einer Milizfeuerwehr, maximal fünf Arbeitstage;
+- b) für die Schulung von Mitgliedern der Milizfeuerwehren als Schweizerische Feuerwehrinstruktorin oder Schweizerischer Feuerwehrinstruktor im Auftrag einer hoheitlichen Feuerwehrinstanz, maximal zehn Arbeitstage.
 
 ###### § 16 Bezahlter Urlaub für die Ausübung eines öffentlichen Amtes
 
@@ -173,6 +180,7 @@ beschliesst:
 - 2. \* Heirat oder Eintragung der Partnerschaft von nahen Angehörigen 1 Arbeitstag
 - 3. \* Geburt des Kindes der Partnerin zwanzig Arbeitstage. Davon sind mindestens zehn Tage innert sechs Monaten sowie die restlichen Tage innert zwölf Monaten ab Geburt zu beziehen. Innert dieser Rahmenfristen kann der Urlaub unter Berücksichtigung der betrieblichen Verhältnisse auch tageweise bezogen werden. Der Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
 - 4. \* Bei unvorhergesehenen Betreuungsengpässen von eigenen Kindern bzw. nahen Angehörigen können Mitarbeiterinnen und Mitarbeiter, sofern es an der notwendigen Betreuung fehlt, bezahlten Urlaub beanspruchen. Pro Jahr wird hierfür bezahlter Urlaub im Umfang von maximal zehn Arbeitstagen, davon maximal drei Tage pro Ereignis, gewährt.
+- 4.<sup>bis</sup> \* Nach Bezug der zehn Urlaubstage gemäss § 18 Abs. 1 Ziff. 4 wird Mitarbeiterinnen und Mitarbeitern für die notwendige Betreuung eigener Kinder mit gesundheitlicher Beeinträchtigung gegen Vorlage eines Arztzeugnisses bezahlter Urlaub im Umfang von maximal drei Tagen pro Ereignis gewährt.
 - 5. \* …
 - 6. Todesfall von nahen Angehörigen bis 5 Arbeitstage
 - 7. Bestattung von anderen Verwandten oder nahe stehenden Personen: Bestattung in Basel und Umgebung bis ½ Arbeitstag bei grösserer Entfernung bis 1 Arbeitstag
@@ -289,6 +297,10 @@ KB 10.07.2004
 | 22.06.2021 | 01.08.2021 | § 15c | eingefügt | KB 26.06.2021 |
 | 22.06.2021 | 01.07.2021 | § 18<sup>bis</sup> | eingefügt | KB 26.06.2021 |
 | 28.09.2021 | 01.01.2022 | § 18 Abs. 1, lit. 3. | geändert | KB 02.10.2021 |
+| 04.07.2023 | 01.01.2024 | § 15 | Titel geändert | KB 08.07.2023 |
+| 04.07.2023 | 01.01.2024 | § 15 Abs. 1 | geändert | KB 08.07.2023 |
+| 04.07.2023 | 01.01.2024 | § 15d | eingefügt | KB 08.07.2023 |
+| 04.07.2023 | 01.01.2024 | § 18 Abs. 1, lit. 4.<sup>bis</sup> | eingefügt | KB 08.07.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -298,14 +310,18 @@ KB 10.07.2004
 | Erlasstitel | 15.12.2020 | 01.01.2021 | geändert | KB 19.12.2020 |
 | § 2a | 24.06.2008 | 01.01.2012 | eingefügt | - |
 | § 15 | 11.12.2007 | 01.01.2008 | totalrevidiert | - |
+| § 15 | 04.07.2023 | 01.01.2024 | Titel geändert | KB 08.07.2023 |
+| § 15 Abs. 1 | 04.07.2023 | 01.01.2024 | geändert | KB 08.07.2023 |
 | § 15a | 02.09.2008 | 01.01.2008 | eingefügt | - |
 | § 15b | 26.01.2010 | 01.01.2010 | eingefügt | - |
 | § 15c | 22.06.2021 | 01.08.2021 | eingefügt | KB 26.06.2021 |
+| § 15d | 04.07.2023 | 01.01.2024 | eingefügt | KB 08.07.2023 |
 | § 18 Abs. 1, lit. 1. | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 18 Abs. 1, lit. 2. | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 18 Abs. 1, lit. 3. | 14.01.2014 | 01.01.2014 | geändert | - |
 | § 18 Abs. 1, lit. 3. | 28.09.2021 | 01.01.2022 | geändert | KB 02.10.2021 |
 | § 18 Abs. 1, lit. 4. | 15.12.2020 | 01.01.2021 | geändert | KB 19.12.2020 |
+| § 18 Abs. 1, lit. 4.<sup>bis</sup> | 04.07.2023 | 01.01.2024 | eingefügt | KB 08.07.2023 |
 | § 18 Abs. 1, lit. 5. | 05.07.2011 | 10.07.2011 | geändert | - |
 | § 18 Abs. 2 | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 18 Abs. 3 | 05.07.2011 | 10.07.2011 | eingefügt | - |
