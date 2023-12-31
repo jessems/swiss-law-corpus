@@ -3,18 +3,17 @@ jurisdiction: "TI"
 number: "831.100"
 title: "Legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/195125/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233581/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22129"
 format: "pdf"
 ---
 
 831.100
-
 Legge
 cantonale di applicazione della legge federale sulla protezione dell’ambiente
 (LALPAmb)
-(del 24 marzo 2004)
+del 24 marzo 2004 (stato 1° gennaio 2024)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
@@ -68,6 +67,7 @@ b) Delega consensuale
 Art. 5
 loro consenso, compiti di esecuzione, controllo e sorveglianza.
 2Esso può condizionare queste deleghe a requisiti minimi di formazione.
+
 1
 
 831.100
@@ -114,7 +114,7 @@ adozione, il Consiglio di Stato e il Gran Consiglio vegliano ad un opportuno coo
 altre politiche settoriali dello Stato.
 5Il regolamento definisce nel dettaglio i contenuti del Rapporto cantonale.
 Capitolo IV
-Misure cantonali di promozione
+Misure cantonali in materia di protezione dell’ambiente2
 Misure:
 Informazione e formazione:
 a) Informazione, sensibilizzazione e consulenza
@@ -130,10 +130,12 @@ Art. 9
 della protezione dell’ambiente, in particolare dei funzionari e degli impiegati degli enti pubblici attivi
 nel settore.
 1
+2
 
 2
 
 Art. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 574.
+Capitolo modificato dalla L 9.11.2020; in vigore dal 1.2.2021 - BU 2021, 40.
 
 831.100
 2Esso veglia a che nei programmi di insegnamento scolastico l’educazione ambientale venga
@@ -180,36 +182,44 @@ apprezzabile la situazione per quanto riguarda gli effetti considerati.
 nuovi che per il risanamento di impianti esistenti, pubblici e privati, fino ad un massimo del 20% dei
 costi d’investimento di tali provvedimenti.
 3Valgono per il resto le disposizioni di cui all’art. 23.
-Art. 13a2 1Il Cantone, in base agli obiettivi fissati nel Rapporto sulla protezione dell’ambiente,
+Art. 13a3 1Il Cantone, in base agli obiettivi fissati nel Rapporto sulla protezione dell’ambiente,
 promuove entro il 31 marzo 2018 il risanamento fonico delle strade cantonali e comunali.
 2I provvedimenti di prevenzione e di risanamento degli impianti stradali di proprietà del Cantone
 (strade cantonali) sono finanziati mediante un credito quadro quadriennale stanziato dal Gran
 Consiglio con decreto legislativo sottoposto a referendum facoltativo.
 3Il Consiglio di Stato, nei limiti del credito quadro stanziato dal Gran Consiglio, è competente per la
 concessione dei singoli contributi o sussidi e per stabilire eventuali ordini di priorità.
-Capitolo IV
-Misure cantonali in materia di protezione dell’ambiente3
 Gestione degli organismi alloctoni invasivi
 Art. 13b4 1Il Consiglio di Stato attua le misure di lotta agli organismi alloctoni invasivi
 conformemente a quanto previsto dal diritto federale.
-Art. introdotto dalla L 28.6.2012; in vigore dal 1.1.2013 - BU 2012, 417.
-Capitolo introdotto dalla L 9.11.2020; in vigore dal 1.2.2021 - BU 2021, 40.
-4 Art. introdotto dalla L 9.11.2020; in vigore dal 1.2.2021 - BU 2021, 40.
-2
+2Esso individua gli organismi alloctoni dannosi per l’ambiente di rilevanza cantonale, segnalandoli
+all’autorità federale. Per gli stessi sono fissati degli specifici obiettivi di gestione e la strategia per
+raggiungerli.
 3
+4
 
+Art. introdotto dalla L 28.6.2012; in vigore dal 1.1.2013 - BU 2012, 417.
+Art. introdotto dalla L 9.11.2020; in vigore dal 1.2.2021 - BU 2021, 40.
 3
 
 831.100
-2Esso individua gli organismi alloctoni dannosi per l’ambiente di rilevanza cantonale, segnalandoli
-
-all’autorità federale. Per gli stessi sono fissati degli specifici obiettivi di gestione e la strategia per
-raggiungerli.
 3Sui fondi del demanio pubblico e presso le infrastrutture e gli immobili cantonali esso non utilizza
+
 organismi alloctoni invasivi e attua le misure di lotta agli organismi alloctoni dannosi per l’ambiente
 di rilevanza cantonale.
 4I proprietari o i detentori di terreni contaminati sono informati sugli strumenti per prevenire la
 diffusione degli organismi di cui ai cpv. 1 e 2.
+Sistema informatico cantonale
+Art. 13c5 1I dati relativi agli impianti fissi ai sensi della LPAmb definiti dal Consiglio di Stato e gli
+interventi effettuati su di essi sono gestiti e archiviati mediante un sistema informatico cantonale,
+che svolge la funzione di piattaforma digitale.
+2Il Consiglio di Stato disciplina i dettagli relativi al sistema informatico cantonale, in particolare
+definisce:
+a) la tipologia degli impianti da gestire con il sistema informatico cantonale;
+b) l’organo responsabile per la gestione e il trattamento dei dati;
+c) le categorie di dati contenuti nel sistema informatico;
+d) le modalità e i diritti di accesso e di trasmissione dei dati, tenendo conto della cerchia dei
+destinatari.
 Capitolo V
 Smaltimento dei rifiuti
 Autorità competenti:
@@ -245,13 +255,27 @@ dell’importo del sussidio tiene conto della disponibilità finanziaria del Com
 f) può stabilire tasse per determinati tipi di rifiuti, in modo tale che queste consentano di finanziare
 pure la pianificazione e lo studio dei necessari interventi;
 g) sorveglia l’esecuzione dei compiti affidati agli altri enti pubblici e ai privati;
-h)5 verifica periodicamente e può adeguare d’ufficio le tariffe applicate nelle discariche per materiali
+h)6 verifica periodicamente e può adeguare d’ufficio le tariffe applicate nelle discariche per materiali
 inerti tenendo conto segnatamente dei seguenti criteri:
 - i principi di causalità, dell’equivalenza, della copertura dei costi e della trasparenza;
 - le prestazioni specifiche dell’esercente;
 - l’evoluzione dei costi;
-- la possibilità di realizzare equi benefici.
+Art. introdotto dalla L 14.12.2022; in vigore dal 1.1.2024 - BU 2023, 351.
+Integrazione del DL sul controllo delle tariffe di smaltimento nelle discariche d’inerti del 19 aprile 2004
+(BU 2004, 258).
+
+5
+6
+
+4
+
+831.100
+-
+
+la possibilità di realizzare equi benefici.
+
 3Il Consiglio di Stato eroga, a titolo di indennizzo, importi annui non vincolati inferiori o pari alle tasse
+
 di smaltimento dovute dai destinatari degli indennizzi, in particolare dai Comuni sede degli impianti
 di smaltimento per i RSU.
 III. Azienda cantonale dei rifiuti (ACR)
@@ -259,25 +283,15 @@ III. Azienda cantonale dei rifiuti (ACR)
 Art. 16
 con legge speciale un’azienda cantonale dei rifiuti (ACR), indipendente dall’amministrazione dello
 Stato, avente personalità giuridica propria di diritto pubblico.
-Integrazione del DL sul controllo delle tariffe di smaltimento nelle discariche d’inerti del 19 aprile 2004
-(BU 2004, 258).
-
-5
-
-4
-
-831.100
 2In seguito all’istituzione dell’azienda i Comuni del Cantone sono tenuti a consegnare all’ACR tutti i
-
 rifiuti urbani non riciclabili e di quelli ad essi assimilabili, raccolti sull’intero loro territorio.
 3Un analogo obbligo di consegna può essere imposto dal Consiglio di Stato anche ai privati o
-
 riguardare i rifiuti artigianali e industriali comparabili per genere ai rifiuti urbani e gli altri rifiuti il cui
 smaltimento è affidato all’ACR.
 4Per la raccolta dei rifiuti solidi urbani combustibili non riciclabili, i Comuni provvedono all’acquisto
-e alla distribuzione dei sacchi.6
+e alla distribuzione dei sacchi.7
 5Il compito specificato al paragrafo precedente può essere assunto in modo centralizzato dal
-Cantone tramite l’ACR.7
+Cantone tramite l’ACR.8
 IV. Comuni:
 1. Compiti
 1I Comuni provvedono in particolare a:
@@ -291,7 +305,7 @@ c) svolgere gli ulteriori compiti affidati loro dal Consiglio di Stato.
 l’esecuzione a terzi, anche privati.
 3Essi disciplinano i compiti di loro competenza mediante apposito regolamento.
 2. Finanziamento
-a) Principio8
+a) Principio
 Art. 189 1Le spese ed i ricavi generati dalla gestione dei rifiuti urbani sono registrati in un centro
 costo appositamente dedicato della contabilità comunale.
 2I comuni coprono le spese di tale gestione mediante il prelievo di:
@@ -314,6 +328,16 @@ d) di investimento;
 e) gli altri costi per i quali non è determinabile un nesso causale con i quantitativi di rifiuti prodotti.
 2Le persone fisiche e giuridiche residenti o aventi sede nel Comune sono assoggettate alla tassa
 indipendentemente dalla frequenza o dall’intensità con le quali esse fruiscono dei servizi comunali.
+Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+9 Art. modificato dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+10 Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+7
+8
+
+5
+
+831.100
 3Il Municipio stabilisce mediante ordinanza l’ammontare della tassa base distinguendo almeno le
 seguenti categorie di detentori:
 a) economie domestiche;
@@ -323,17 +347,6 @@ delle categorie di rifiuti prodotte.
 5Il Municipio può stabilire mediante ordinanza delle facilitazioni di carattere sociale, come ad
 esempio il diritto per alcune categorie di utenti di ottenere l’esenzione o la riduzione della tassa
 base.
-Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-8 Nota marginale modificata dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-9 Art. modificato dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-10 Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-6
-7
-
-5
-
-831.100
 6Le basi di calcolo sono a disposizione del pubblico.
 
 c) Tassa sul quantitativo
@@ -382,28 +395,28 @@ Art. 21
 cantonale nella misura massima del 50% dei costi d’investimento.
 2Il sussidio è riconosciuto agli enti di diritto pubblico. Per gli impianti privati vale il principio di cui
 all’art. 20 cpv. 1.
-3Le percentuali di sussidio sono stabilite dal regolamento tenendo conto principalmente
-dell’estensione del comprensorio servito dagli impianti, nonché della forza finanziaria del
-destinatario.
-d) Spese di esercizio
-Art. 22
-Per le spese di esercizio degli impianti, pubblici o privati, non è concesso alcun sussidio.
-e) Diritto applicabile13
-Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-13 Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
 11
 12
 
 6
 
+Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+
 831.100
+3Le percentuali di sussidio sono stabilite dal regolamento tenendo conto principalmente
+dell’estensione del comprensorio servito dagli impianti, nonché della forza finanziaria del
+destinatario.
+
+d) Spese di esercizio
+Art. 22
+Per le spese di esercizio degli impianti, pubblici o privati, non è concesso alcun sussidio.
+e) Diritto applicabile13
 1…14
 Art. 23
 2Ai sussidi concessi con la partecipazione della Confederazione è applicabile la legge federale sugli
 aiuti finanziari e le indennità del 5 ottobre 1990; a quelli concessi senza, la legge sui sussidi cantonali
 del 22 giugno 1994.
-
 Capitolo VI
 Disposizioni esecutive e procedurali
 Tasse
@@ -449,22 +462,22 @@ Procedura penale
 1I delitti puniti dalla legge federale (art. 60 LPAmb) sono perseguiti dall’autorità
 Art. 27
 giudiziaria.
-2Le contravvenzioni punite dalla legge federale (art. 61 LPAmb) sono perseguite dal Dipartimento,
-giusta la legge di procedura per le contravvenzioni del 20 aprile 2010.16
-Capitolo VII
-Disposizioni transitorie e finali
-Norme transitorie17
+Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
-16 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
-17 Nota marginale modificata dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+15 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
+13
 14
-15
 
 7
 
 831.100
-Art. 2818 1I Comuni provvedono ad adattare i regolamenti comunali alla presente legge entro il
+2Le contravvenzioni punite dalla legge federale (art. 61 LPAmb) sono perseguite dal Dipartimento,
+giusta la legge di procedura per le contravvenzioni del 20 aprile 2010.16
+
+Capitolo VII
+Disposizioni transitorie e finali
+Norme transitorie
+Art. 2817 1I Comuni provvedono ad adattare i regolamenti comunali alla presente legge entro il
 termine fissato dal Consiglio di Stato.
 2Fintanto che le spese derivanti dalla gestione dei rifiuti urbani non sono contabilizzate
 conformemente all’art. 18 cpv. 1, la copertura mediante i proventi delle tasse può scendere al disotto
@@ -472,15 +485,16 @@ del 100% sino ad un minimo del 70%.
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione della
 Art. 29
-Confederazione,19 la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino ufficiale
+Confederazione,18 la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino ufficiale
 delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data d’entrata in vigore.20
+2Il Consiglio di Stato ne fissa la data d’entrata in vigore.19
 Pubblicata nel BU 2005, 333.
 
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
 Art. modificato dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-Approvazione federale: 8 giugno 2004 - BU 2005, 341.
-20 Entrata in vigore: 1.1.2006 - BU 2005, 341.
-18
-19
+18 Approvazione federale: 8 giugno 2004 - BU 2005, 341.
+19 Entrata in vigore: 1.1.2006 - BU 2005, 341.
+16
+17
 
 8
