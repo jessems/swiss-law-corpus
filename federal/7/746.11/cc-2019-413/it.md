@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Ordinanza del 26 giugno 2019 sugli impianti di trasporto in condotta di combustibili o carburanti liquidi o gassosi (Ordinanza sugli impianti di trasporto in condotta, OITC)"
 short: "OITC"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2019-413-20230701-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2019-413-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti di trasporto in condotta di combustibili o carburant
 
 (Ordinanza sugli impianti di trasporto in condotta, OITC)
 
-del 26 giugno 2019 (Stato 1° luglio 2023)
+del 26 giugno 2019 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -197,6 +197,12 @@ Per la trattazione di una domanda di approvazione dei piani, l’UFE applica di 
 
 Se per completare la documentazione da allegare alla domanda, elaborare le varianti di progetto o concludere le trattative con le autorità e gli oppositori l’impresa necessita di un periodo superiore ai tre mesi, la procedura può essere sospesa finché è richiesta la riapertura.
 
+###### Art. 17a[^6] Notifiche al servizio cantonale di vigilanza sulle misurazioni
+
+<sup>1</sup> L’UFE informa il servizio cantonale di vigilanza sulle misurazioni in merito all’apertura di una procedura d’approvazione dei piani.
+
+<sup>2</sup> L’impresa è tenuta a informare tale servizio entro un termine di 20 giorni in merito alle modifiche di suoi impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale.
+
 # Sezione 3: Esame tecnico degli impianti di trasporto in condotta
 
 ###### Art. 18
@@ -214,7 +220,7 @@ Prima di eseguire i lavori, l’impresa sottopone per esame all’IFO la seguent
 
 <sup>2</sup> L’IFO, se necessario, può richiedere documentazione supplementare.
 
-<sup>3</sup> L’IFO esamina la documentazione per verificarne la conformità alle regole della tecnica secondo l’articolo 3 OSITC[^6], ai piani approvati e all’autorizzazione d’esercizio e comunica all’impresa l’esito del suo esame.
+<sup>3</sup> L’IFO esamina la documentazione per verificarne la conformità alle regole della tecnica secondo l’articolo 3 OSITC[^7], ai piani approvati e all’autorizzazione d’esercizio e comunica all’impresa l’esito del suo esame.
 
 # Sezione 4: Costruzione
 
@@ -279,7 +285,7 @@ La domanda è corredata dei documenti seguenti:
 
 <sup>1</sup> L’impresa presenta all’UFE la domanda per la messa in esercizio dell’impianto o di singole parti dell’impianto al termine della costruzione o dopo la modifica dell’impianto di trasporto in condotta.
 
-<sup>2</sup> La domanda di autorizzazione deve contenere la conferma secondo cui i servizi d’intervento interessati sono stati informati in merito alla costruzione o alla modifica dell’impianto di trasporto in condotta.[^7]
+<sup>2</sup> La domanda di autorizzazione deve contenere la conferma secondo cui i servizi d’intervento interessati sono stati informati in merito alla costruzione o alla modifica dell’impianto di trasporto in condotta.[^8]
 
 <sup>3</sup> L’UFE rilascia l’autorizzazione in presenza di un’autorizzazione d’esercizio generale, se sono soddisfatte le condizioni di cui all’articolo 30 capoverso 2 lettere a e b LITC e dopo il superamento del collaudo tecnico secondo l’articolo 22. Inoltre ordina i necessari adeguamenti del regolamento d’esercizio secondo l’articolo 26.
 
@@ -316,8 +322,8 @@ Comprende in particolare le seguenti indicazioni sull’esercizio dell’impiant
 - b. l’esercizio e la manutenzione delle stazioni e dei diversi segmenti della condotta;
 - c. gli elenchi degli obblighi per il controllo e la manutenzione di stazioni e condotte;
 - d. il concetto per l’informazione ai proprietari e ai Comuni interessati;
-- e.[^8] l’organizzazione delle riparazioni in caso di avarie;
-- f.[^9] ...
+- e.[^9] l’organizzazione delle riparazioni in caso di avarie;
+- f.[^10] ...
 - g. le procedure in caso di lavori edili eseguiti da terzi;
 - h. l’elenco dei materiali per le riparazioni.
 
@@ -432,7 +438,7 @@ Sono considerati lavori di costruzione ai sensi dell’articolo 28 LITC:
 
 ###### Art. 35 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 febbraio 2000[^10] sugli impianti di trasporto in condotta è abrogata.
+L’ordinanza del 2 febbraio 2000[^11] sugli impianti di trasporto in condotta è abrogata.
 
 ###### Art. 36 Modifica di altri atti normativi
 
@@ -460,16 +466,17 @@ Allegato
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^11]
+...[^12]
 
 [^1]: RS 746.1
 [^2]: Nuovo testo giusta il n. I dell’O del 24 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 276).
 [^3]: RS 746.12
 [^4]: RS 814.012
 [^5]: RS 746.12
-[^6]: RS 746.12
-[^7]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^6]: Introdotto dall’all. n. 14 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^7]: RS 746.12
 [^8]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
-[^9]: Abrogata dall’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
-[^10]: [RU 2000 746, 2006 4889 all. 2 n. 4, 2008 2745 all. n. 4, 2013 749 III, 2015 4791 all. n. 1]
-[^11]: Le mod. possono consultate alla RU 2019 2205.
+[^9]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^10]: Abrogata dall’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
+[^11]: [RU 2000 746, 2006 4889 all. 2 n. 4, 2008 2745 all. n. 4, 2013 749 III, 2015 4791 all. n. 1]
+[^12]: Le mod. possono consultate alla RU 2019 2205.
