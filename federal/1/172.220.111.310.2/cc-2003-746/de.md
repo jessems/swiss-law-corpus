@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Verordnung des VBS vom 9. Dezember 2003 über das militärische Personal (V Mil Pers)"
 short: "V Mil Pers"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2003-746-20210101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2003-746-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS<br>über das militärische Personal
 
 (V Mil Pers)
 
-vom 9. Dezember 2003 (Stand am 1. Januar 2021)
+vom 9. Dezember 2003 (Stand am 1. Januar 2024)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und <br>Sport (VBS),
 
@@ -563,22 +563,22 @@ Anhang 1
 |  |  | Fr. |
 |---|---|---|
 | 1 | Die Vergütungen bei Unterkunft am Arbeitsort betragen: |  |
-| 1.1 | – nach den Artikeln 22 Absatz 1 und 28 Absatz 1 monatlich <br>maximal (tatsächliche Auslagen gemäss Rechnungsbetrag oder Mietvertrag inklusive Parkplatz) | <br><br>1000.— |
-| 1.2 | – nach Artikel 22 Absatz 4 monatlich pauschal | 100.— |
-| 2 | Die Vergütung bei Unterkunft in Kasernen oder anderen Gebäuden des Bundes während Dienstreisen nach den Artikeln 23, 27 Absatz 2 und 28 Absatz 2 beträgt pro Übernachtung: | <br><br>15.50 |
+| 1.1 | – nach den Artikeln 22 Absatz 1 und 28 Absatz 1 monatlich maximal (tatsächliche Auslagen gemäss Rechnungsbetrag oder Mietvertrag inklusive Parkplatz) | <br><br>1100.— |
+| 1.2 | – nach Artikel 22 Absatz 4 monatlich pauschal | 110.— |
+| 2 | Die Vergütung bei Unterkunft in Kasernen oder anderen Gebäuden des Bundes während Dienstreisen nach den Artikeln 23, 27 Absatz 2 und 28 Absatz 2 beträgt pro Übernachtung | 17.— |
 | 3 | Die Vergütung von Mahlzeiten beträgt: |  |
-| 3.1 | – bei Nachtarbeit nach Artikel 24 | 15.50 |
+| 3.1 | – bei Nachtarbeit nach Artikel 24 | 17.— |
 | 3.2 | – bei Früh- und Abendarbeit am Arbeitsort nach den Artikeln 24*a*, 27 Absatz 2<sup>bis</sup> und 28 Absatz 3<sup>bis</sup>: |  |
 |  | – wenn die Möglichkeit der Verpflegung bei der Truppe besteht: |  |
 |  | – Frühstück | 7.— |
 |  | – Nachtessen | 10.— |
-|  | – wenn keine Möglichkeit der Verpflegung bei der Truppe <br>besteht: |  |
-|  | – Frühstück | 14.— |
-|  | – Nachtessen | 27.50 |
+|  | – wenn keine Möglichkeit der Verpflegung bei der Truppe besteht: |  |
+|  | – Frühstück | 15.— |
+|  | – Nachtessen | 30.— |
 | 3.3 | – bei dauernder Unterkunft in Kasernen oder anderen Gebäuden des Bundes nach Artikel 22*a* Absatz 2: |  |
-| [tab] | – Frühstück | [tab]14.— |
-| [tab] | – Nachtessen | [tab]27.50 |
-| 4 | Die Vergütung für die dienstliche Benützung privater Motorfahrzeuge nach Artikel 26 Absatz 1 beträgt pro Jahr pauschal: | <br>5040.— |
+|  | – Frühstück | 15.— |
+|  | – Nachtessen | 30.— |
+| 4 | Die Vergütung für die dienstliche Benützung privater Motorfahrzeuge nach Artikel 26 Absatz 1 beträgt pro Jahr pauschal | <br>5040.— |
 
 Anhang 2
 
@@ -606,7 +606,7 @@ Anhang 2
 [^8]: Fassung gemäss Ziff. I der V des VBS vom 7. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5027).
 [^9]: Fassung gemäss Ziff. I der V des VBS vom 7. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5027).
 [^10]: SR 412.10
-[^11]: SR 512.271
+[^11]: [AS 2003 4711;20045043;20062401;20111385.AS2022213Art.21].SieheVvom18.März2022(SR512.271)
 [^12]: Fassung gemäss Ziff. I der V des VBS vom 7. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5027).
 [^13]: SR 412.10
 [^14]: Fassung gemäss Ziff. I der V des VBS vom 7. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5027).
@@ -622,7 +622,7 @@ Anhang 2
 [^24]: SR 414.131.1
 [^25]: Fassung gemäss Ziff. I der V des VBS vom 24. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4167).
 [^26]: Eingefügt durch Ziff. I der V des VBS vom 24. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4167).
-[^27]: SR 512.271.1
+[^27]: [AS 2003 5103; 2004 5045; 2006 2667; 2015 5027 Anhang; 2016 2835. AS 2022 214 Art. 52]. Siehe V des VBS vom 21 März 2022 (RS 512.271.1).
 [^28]: SR 512.413
 [^29]: Fassung gemäss Ziff. I der V des VBS vom 7. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5027).
 [^30]: Fassung gemäss Ziff. I der V des VBS vom 30. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7269).

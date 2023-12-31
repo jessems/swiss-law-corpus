@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Ordinanza del DDPS del 9 dicembre 2003 concernente il personale militare (OPers mil)"
 short: "OPers mil"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2003-746-20210101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2003-746-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DDPS<br>concernente il personale militare
 
 (OPers mil)
 
-del 9 dicembre 2003 (Stato 1° gennaio 2021)
+del 9 dicembre 2003 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale della difesa, della protezione della popolazione <br>e dello sport (DDPS),
 
@@ -70,7 +70,7 @@ Essa non si applica:
 
 <sup>4</sup> Le disposizioni concernenti gli ufficiali e i sottufficiali di professione non si applicano agli ufficiali e ai sottufficiali di professione specialisti. Per quest’ultimi si applicano disposizioni particolari.
 
-## Art. Assunzione degli alti ufficiali superiori che esercitano la funzione a titolo accessorio
+###### Art. 4 Assunzione degli alti ufficiali superiori che esercitano la funzione a titolo accessorio
 
 Gli alti ufficiali superiori che esercitano la funzione a titolo accessorio sono assunti conformemente al diritto in materia di personale federale.
 
@@ -575,22 +575,22 @@ Allegato 1
 |  |  | Fr. |
 |---|---|---|
 | 1 | Le indennità per l’alloggio presso il luogo di lavoro ammontano: |  |
-| 1.1 | – secondo l’articolo 22 capoverso 1 e l’articolo 28 capoverso 1, mensilmente al massimo (spese effettive secondo fattura o contratto di locazione incluso il parcheggio) a | <br><br>1000.— |
-| 1.2 | – secondo l’articolo 22 capoverso 4, mensilmente a un importo forfetario di | 100.— |
-| 2 | L’indennità per l’alloggio in caserme o altri edifici della Confederazione durante i viaggi di servizio secondo gli articoli 23, 27 capoverso 2 e 28 capoverso 2 per pernottamento ammonta a: | <br><br>15.50 |
+| 1.1 | – secondo l’articolo 22 capoverso 1 e l’articolo 28 capoverso 1, mensilmente al massimo (spese effettive secondo fattura o contratto di locazione incluso il parcheggio) a | <br><br>1100.— |
+| 1.2 | – secondo l’articolo 22 capoverso 4, mensilmente a un importo forfetario di | 110.— |
+| 2 | L’indennità per l’alloggio in caserme o altri edifici della Confederazione durante i viaggi di servizio secondo gli articoli 23, 27 capoverso 2 e 28 capoverso 2, per pernottamento ammonta a: | 17.— |
 | 3 | L’indennità per pasti ammonta a: |  |
-| 3.1 | – in caso di lavoro notturno secondo l’articolo 24 | 15.50 |
+| 3.1 | – in caso di lavoro notturno secondo l’articolo 24 | 17.— |
 | 3.2 | – in caso di lavoro la mattina presto e di lavoro serale presso il luogo di lavoro secondo gli articoli 24*a*, 27 capoverso 2<sup>bis</sup> e 28 capoverso 3<sup>bis</sup>: |  |
 |  | – se vi è una possibilità di sussistenza presso la truppa: |  |
 |  | – colazione | 7.— |
 |  | – cena | 10.— |
 |  | – se non vi è alcuna possibilità di sussistenza presso la truppa: |  |
-|  | – colazione | 14.— |
-|  | – cena | 27.50 |
+|  | – colazione | 15.— |
+|  | – cena | 30.— |
 | 3.3 | – in caso di alloggio stabile in caserme o altri edifici della Confederazione secondo l’articolo 22*a* capoverso 2: |  |
-| [tab] | – colazione | [tab]14.— |
-| [tab] | – cena | [tab]27.50 |
-| 4 | L’indennità per l’utilizzazione, per ragioni di servizio, di veicoli a motore privati secondo l’articolo 26 capoverso 1 ammonta a un importo annuale forfetario di: | <br>5040.— |
+| [tab] | – colazione | 15.— |
+| [tab] | – cena | 30.— |
+| 4 | L’indennità per l’utilizzazione, per ragioni di servizio, di veicoli a motore privati secondo l’articolo 26 capoverso 1 ammonta a un importo annuale forfetario di: | 5040.— |
 
 Allegato 2
 
@@ -617,7 +617,7 @@ Allegato 2
 [^7]: RS 510.10
 [^8]: Nuovo testo giusta il n. I dell’O del DDPS del 7 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5027).
 [^9]: RS 412.10
-[^10]: RS 512.271
+[^10]: [RU 2003 4711; 2004 5043; 2006 2401; 2011 1385. RU 2022 213 art. 21]. Vedi ora l’O del 18 mar. 2022 (RS 512.271).
 [^11]: Nuovo testo giusta il n. I dell’O del DDPS del 7 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5027).
 [^12]: RS 412.10
 [^13]: Nuovo testo giusta il n. I dell’O del DDPS del 7 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5027).
@@ -629,12 +629,12 @@ Allegato 2
 [^19]: Nuovo testo giusta il n. I dell’O del DDPS del 7 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5027).
 [^20]: RS 412.10
 [^21]: Introdotta dal n. I dell’O del DDPS del 7 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5027).
-[^22]: Nuova espr. giusta il n. I dell’O del DDPS del 7 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5027). Di detta mod. è tenuto conto in tutto il presente testo.
+[^22]: Nuova espressione giusta il n. I dell’O del DDPS del 7 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5027). Di detta mod. è tenuto conto in tutto il presente testo.
 [^23]: Nuovo testo giusta il n. I dell’O del DDPS del 7 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5027).
 [^24]: RS 414.131.1
 [^25]: Nuovo testo giusta il n. I dell’O del DDPS del 24 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4167).
 [^26]: Introdotto dal n. I dell’O del DDPS del 24 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4167).
-[^27]: RS 512.271.1
+[^27]: [RU 2003 5103; 2004 5045; 2006 2667; 2015 5027 all.; 2016 2835. RU 2022 214 art. 52]. Vedi ora l’O del 21 mar. 2022 (RS 512.271.1).
 [^28]: RS 512.413
 [^29]: Nuovo testo giusta il n. I dell’O del DDPS del 7 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5027).
 [^30]: Nuovo testo giusta il n. I dell’O del DDPS del 30 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7269).
