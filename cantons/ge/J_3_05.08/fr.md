@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.08"
 title: "Règlement fixant la valeur du point TARMED pour les prestations médicales ambulatoires à charge de l'assurance obligatoire des soins"
 lang: "fr"
-version: "2005-07-02"
-source: "https://www.lexfind.ch/tolv/218688/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31739"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 3 05.08: Règlement fixant la valeur du point TARMED pour les prestations
 
 Source SILGENEVE PUBLIC
 
-Nouveau règlement
+Dernières modifications au 1er janvier 2024
 
 Règlement fixant la valeur du
 point TARMED pour les
@@ -64,12 +64,13 @@ Genève et santésuisse, la valeur du point est de :
 – 96 cts dès le 1er janvier 2006;
 b) pour les Hôpitaux universitaires de Genève et les médecins ayant adhéré à la convention citée à la lettre
 précédente, la valeur du point est de :
-– 96 cts dès le 1er juillet 2006.
+– 96 cts dès le 1er juillet 2006.(a)
+Art. 3
+
+Modification de la structure tarifaire
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 3 05.08: Règlement fixant la valeur du point TARMED pour les prestations médicales ...
-Art. 3
-Modification de la structure tarifaire
 Toute modification de la structure unifiée fédérale TARMED doit être communiquée impérativement par les
 partenaires au Conseil d'Etat.
 Art. 4
@@ -93,7 +94,6 @@ point taxe TARMED entre les Hôpitaux universitaires de Genève (HUG) et santés
 b) l'arrêté du Conseil d'Etat du 21 décembre 2005 relatif à la prorogation de la convention cantonale
 d'adhésion à la convention-cadre TARMED, signée le 17 décembre 2003 entre l'Association des médecins
 du canton de Genève (AMG) et santésuisse.
-
 RSG
 
 Intitulé
@@ -103,7 +103,10 @@ TARMED pour les prestations
 médicales ambulatoires à
 charge de l'assurance
 obligatoire des soins
-Modification : néant
+Modification et commentaire :
+a. ad 2 : suspension partielle et provisoire
+selon décision incidente du TAF (avis
+FAO du 20.02.2024)
 
 Date
 d'adoption
@@ -114,5 +117,9 @@ vigueur
 28.06.2006
 
 02.07.2005
+
+14.02.2024
+
+01.01.2024
 
 Source SILGENEVE PUBLIC, 2
