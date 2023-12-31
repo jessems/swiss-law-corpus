@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.11"
 title: "Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.11/versions/3413/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.11/versions/5386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16031"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen
 
-Vom 13.05.1986 (Stand 01.01.2011)
+Vom 13.05.1986 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Solothurn
 
-gestützt auf §§ 118 Absatz 2, 181, 182, 216 Absatz 2, 245 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^1]
+gestützt auf §§ 118 Absatz 2, 181, 182, 216 Absatz 2, 245, 256<sup>bis</sup> Absatz 2 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^1]\*
 
 beschliesst:
 
@@ -52,6 +52,8 @@ beschliesst:
 ###### § 5 1. Zuständigkeit
 
 <sup>1</sup> Erlass von rechtskräftigen direkten Staatssteuern sowie Nebensteuern, Zinsen und Bussen gewährt das Finanzdepartement (§§ 7-14).\*
+
+<sup>1<sup>bis</sup></sup> Im Rahmen des Einheitsbezugs gewährt das Finanzdepartement Erlass von rechtskräftigen Gemeindesteuern und der Feuerwehrersatzabgabe.\*
 
 <sup>2</sup> Die Veranlagungsbehörden für natürliche Personen entscheiden mit Zustimmung der Einwohnergemeinde im Veranlagungsverfahren über den vollständigen Erlass der direkten Staatssteuer mit Verbindlichkeit für die Gemeindesteuern (§§ 14<sup>bis</sup> und 14<sup>ter</sup>).\*
 
@@ -178,13 +180,17 @@ GS 90, 438
 | 28.09.2010 | 01.01.2011 | § 5 Abs. 2 | geändert | - |
 | 28.09.2010 | 01.01.2011 | § 14<sup>bis</sup> | eingefügt | - |
 | 28.09.2010 | 01.01.2011 | § 14<sup>ter</sup> | eingefügt | - |
+| 08.05.2023 | 01.01.2024 | Ingress | geändert | GS 2023, 13 |
+| 08.05.2023 | 01.01.2024 | § 5 Abs. 1<sup>bis</sup> | eingefügt | GS 2023, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.05.1986 | 01.01.1986 | Erstfassung | GS 90, 438 |
+| Ingress | 08.05.2023 | 01.01.2024 | geändert | GS 2023, 13 |
 | § 5 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | - |
+| § 5 Abs. 1<sup>bis</sup> | 08.05.2023 | 01.01.2024 | eingefügt | GS 2023, 13 |
 | § 5 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 8 Abs. 1 | 26.10.1999 | 01.01.2000 | geändert | - |
 | § 9 Abs. 1 | 26.10.1999 | 01.01.2000 | geändert | - |
