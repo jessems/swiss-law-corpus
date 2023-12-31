@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20230901-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geoinformazione
 
 (OGI)
 
-del 21 maggio 2008 (Stato 1° settembre 2023)
+del 21 maggio 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -63,7 +63,7 @@ Ai sensi della presente ordinanza si intende per:
 
 ###### Art. 3a[^5] Elenco delle attività di trattamento
 
-Se le raccolte di geodati di base secondo l’Allegato 1 costituiscono dati personali ai sensi della legislazione sulla protezione dei dati, il trattamento di tali dati non è assoggettato all’obbligo di tenere un elenco delle attività di trattamento.
+Se le raccolte di geodati di base secondo l’allegato 1 costituiscono dati personali ai sensi della legislazione sulla protezione dei dati, il trattamento di tali dati non è assoggettato all’obbligo di tenere un elenco delle attività di trattamento.
 
 # Sezione 2: Sistemi di riferimento geodetici e quadri di riferimento geodetici
 
@@ -645,20 +645,8 @@ Allegato 1
 | Carte geotecniche | RS *510.62* art. 22 segg., 27 seg. RS *510.626* art. 23 RS *510.624* art. 10 | swisstopo |  |  | A |  | 48 |
 | Carte storiche | RS *510.62* art. 22 segg. RS *510.626.1* art. 10 | swisstopo | X |  | A |  | 49 |
 | Geologia nazionale (dati di base) | RS *510.62* art. 27 seg. RS *510.624* art. 5 lett. a | swisstopo |  |  | A |  | 50 |
-| Piano per il registro fondiario (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 5 | Cantoni [D+M] | X |  | A | X | 51 |
-| Piano di base–MU–CH (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 5 | Cantoni [D+M] | X |  | A | X | 52 |
+| Piano per il registro fondiario <br>(estratto misurazione ufficiale) | RS *510.62* <br>art. 29 segg. RS *211.432.2* <br>art. 7 | Cantoni [UFRF e D+M] | X |  | A | X | 51 |
 | Punti fissi PFP1, PFA1 (misurazione nazionale) | RS *510.62* art. 22 segg. RS *510.626* art. 2 | swisstopo | X |  | A | X | 53 |
-| Punti fissi PFP2, PFA2, PFP3, PFA3 (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 54 |
-| Copertura del suolo (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 55 |
-| Oggetti singoli (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 56 |
-| Altimetria (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 57 |
-| Nomenclatura (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 58 |
-| Beni immobili (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 59 |
-| Indirizzi di edifici (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 60 |
-| Spostamenti di terreno permanenti (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 61 |
-| Confini giurisdizionali (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 62 |
-| Suddivisioni amministrative (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 | Cantoni [D+M] | X |  | A | X | 63 |
-| Condotte sotterranee (misurazione ufficiale) | RS *510.62* art. 29 segg. RS *211.432.2* art. 6 RS *746.1* art. 1 | Cantoni [D+M] | X |  | A | X | 64 |
 | Inventario della protezione dei beni culturali con oggetti d’importanza nazionale | RS *520.31* art. 2 | UFPP |  |  | A |  | 65 |
 | Inventario dell’approvvigionamento con acqua potabile in situazioni di emergenza | RS *531.32* art. 8 RS *814.20*art. 58 | Cantoni [UFAM] |  |  | B |  | 66 |
 | Rete delle piste ciclabili | RS *700* art. 3 cpv. 3 lett. c, art. 6 cpv. 3 RS *172.217.1* art. 10 cpv. 3 lett. a | Cantoni [USTRA] |  |  | A | X | 67 |
@@ -804,6 +792,8 @@ Allegato 1
 | Posizione e perimetri di protezione degli impianti di trasporto in condotta nel settore delle opere militari protette ai sensi della legge federale concernente la protezione delle opere militari | RS *510.518*art. 1 RS *746.12* art. 44, 45 | DDPS [UFE] |  |  | C |  | 225 |
 | Piano settoriale dei trasporti, parte Trasporto merci sotterraneo | RS *749.1* art. 7 RS *700.1* art. 14 segg. | UFT [ARE] |  |  | A | X | 226 |
 | Infrastrutture agricole | RS *913.1*art. 59 | Cantoni <br>[UFAG] |  |  | A | X | 227 |
+| Misurazione ufficiale | RS *211.432.2* <br>art. 6 | Cantoni [D+M] | X |  | A | X | 228 |
+| Progetti di grandi impianti fotovoltaici di cui all’articolo 71*a* LEne | RS *730.01* art. 9*h* | UFE |  |  | A | X | 229 |
 
 Allegato 2
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Geoinformation
 
 (Geoinformationsverordnung, GeoIV)
 
-vom 21. Mai 2008 (Stand am 1. September 2023)
+vom 21. Mai 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -644,20 +644,8 @@ Anhang 1
 | Geotechnisches <br>Kartenwerk | SR *510.62* <br>Art. 22 ff., 27 f. SR *510.626* <br>Art. 23 SR *510.624* <br>Art. 10 | swisstopo |  |  | A |  | 48 |
 | Historische Karten | SR *510.62* <br>Art. 22 ff. SR *510.626*.1 <br>Art. 10 | swisstopo | X |  | A |  | 49 |
 | Landesgeologie <br>(Grundlagendaten) | SR *510.62* <br>Art. 27 f. SR *510.624* <br>Art. 5 Bst. a | swisstopo |  |  | A |  | 50 |
-| Plan für das Grundbuch <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 5 | Kantone <br>[V+D] | X |  | A | X | 51 |
-| Basisplan-AV-CH <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 5 | Kantone <br>[V+D] | X |  | A | X | 52 |
+| Plan für das Grundbuch (Auszug amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 7 | Kantone [EGBA und V+D] | X |  | A | X | 51 |
 | Fixpunkte LFP1, HFP1 <br>(Landesvermessung) | SR *510.62* <br>Art. 22 ff. SR *510.626*<br>Art. 2 | swisstopo | X |  | A | X | 53 |
-| Fixpunkte LFP2, HFP2, LFP3, HFP3 <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 54 |
-| Bodenbedeckung <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 55 |
-| Einzelobjekte <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 56 |
-| Höhen <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 57 |
-| Nomenklatur <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 58 |
-| Liegenschaften <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 59 |
-| Gebäudeadressen <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 60 |
-| Dauernde Bodenverschiebungen <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 61 |
-| Hoheitsgrenzen <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 62 |
-| Administrative <br>Einteilungen <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 | Kantone <br>[V+D] | X |  | A | X | 63 |
-| Rohrleitungen <br>(amtliche Vermessung) | SR *510.62* <br>Art. 29 ff. SR *211.432.2* <br>Art. 6 SR *746.1* Art. 1 | Kantone <br>[V+D] | X |  | A | X | 64 |
 | Kulturgüterschutzinventar mit Objekten von nationaler Bedeutung | SR *520.31* Art. 2 | BABS |  |  | A |  | 65 |
 | Inventar Trinkwasserversorgung in Notlagen | SR *531.32*Art. 8 SR *814.20* Art. 58 | Kantone [BAFU] |  |  | B |  | 66 |
 | Velowegnetze | SR *700* Art. 3 Abs. 3 Bst. c, <br>Art. 6 Abs. 3 SR *172.217.1* <br>Art. 10 Abs. 3 Bst. a | Kantone <br>[ASTRA] |  |  | A | X | 67 |
@@ -803,6 +791,8 @@ Anhang 1
 | Lage und Schutzbereiche von Rohrleitungsanlagen im Bereich geschützte militärische Anlagen im Sinne des Bundesgesetzes über den Schutz militärischer Anlagen | SR *510.518*<br>Art. 1 SR *746.12* <br>Art. 44, 45 | VBS [BFE] |  |  | C |  | 225 |
 | Sachplan Verkehr Teil unterirdischer Gütertransport | SR *749.1* Art. 7 SR *700.1* Art. 14 ff. | BAV [ARE] |  |  | A | X | 226 |
 | Landwirtschaftliche Infrastrukturanlagen | SR *913.1* <br>Art. 59 | Kantone <br>[BLW] |  |  | A | X | 227 |
+| Amtliche Vermessung | SR *211.432.2* Art. 6 | Kantone [V+D] | X |  | A | X | 228 |
+| Projekte für Photovoltaik-Grossanlagen nach Art. 71*a* EnG | SR *730.01* Art. 9*h* | BFE |  |  | A | X | 229 |
 
 Anhang 2
 
