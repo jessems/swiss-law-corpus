@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.31"
 title: "Taxordnung des Kantonsspitals St.Gallen"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/220776/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17295"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Taxordnung
 des Kantonsspitals St.Gallen
-vom 15. Dezember 2016 (Stand 1. September 2022)
+vom 15. Dezember 2016 (Stand 1. Januar 2024)
 
 Der Verwaltungsrat der Spitalverbunde
 erlässt
@@ -39,12 +39,11 @@ Art. 2
 Taxtarif
 
 Der Verwaltungsrat der Spitalverbunde erlässt gestützt auf diesen Erlass je einen
-Taxtarif für das Kantonsspital St.Gallen, das Institut für Rechtsmedizin am Kantonsspital St.Gallen und die Rettung St.Gallen, welche die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthalten.*
+Taxtarif für das Kantonsspital St.Gallen, das Institut für Rechtsmedizin am Kantonsspital St.Gallen und die Rettung St.Gallen AG, welche die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthalten.*
 1
 
-Die Preise für Leistungen, für welche der Taxtarif Rettung St.Gallen keine Regelung trifft, werden durch die in der Rettung St.Gallen zusammenarbeitenden
-Spitalverbunde mit den Leistungsempfängern oder Garanten durch Vereinbarung
-geregelt (z.B. für Nonmedical-Einsätze, Seniorennotruf, Pistenrettung, Sonderfahrten, Rückholungen aus dem Ausland usw.).*
+Die Preise für Leistungen, für welche der Taxtarif Rettung St.Gallen AG keine
+Regelung trifft, werden durch die Rettung St.Gallen AG mit den Leistungsempfängern oder Garanten durch Vereinbarung geregelt.*
 2
 
 Für Leistungen eines Rettungsdienstes mit von einem Spitalverbund delegierten
@@ -53,8 +52,11 @@ St.Gallen wird der jeweilige Tarif des entsprechenden Rettungsdienstes, der die
 Leistung erbringt, angewendet.*
 3
 
+Art. 3*
 1
 2
+
+…
 
 sGS 320.2.
 Im Amtsblatt veröffentlicht am 9. Januar 2017, ABl 2017, 97 ff.; in Vollzug ab 1. Januar 2017.
@@ -62,10 +64,6 @@ Im Amtsblatt veröffentlicht am 9. Januar 2017, ABl 2017, 97 ff.; in Vollzug ab 
 nGS 2017-016
 
 320.31
-Art. 3*
-
-…
-
 Art. 3bis*
 
 Pauschalpreisreglement für Selbstzahlerinnen und Selbstzahler
@@ -104,6 +102,9 @@ d) im Geburtshaus bei Überweisung in ein Spital;
 e) bei Todesfällen.
 1
 
+Als ambulante Behandlung gelten alle Behandlungen, die nicht stationäre Behandlungen sind10.
+2
+
 3
 4
 5
@@ -125,9 +126,6 @@ Gilt nicht für Aufenthalte im Schlaflabor, Gebärsaal oder in der Zentralen Not
 Ausserhalb der Standorte des Kantonsspitals St.Gallen.
 
 320.31
-Als ambulante Behandlung gelten alle Behandlungen, die nicht stationäre Behandlungen sind10.
-2
-
 Art. 7
 
 Stationäre Halbprivat- und Privatpatientinnen und -patienten
@@ -167,6 +165,10 @@ d) Personen, die nicht unter Bst. a–c dieser Bestimmung fallen.
 
 Den Personen mit steuerrechtlichem Wohnsitz im Kanton St.Gallen gleichgestellt sind Personen:
 a) mit steuerrechtlichem Wohnsitz im Fürstentum Liechtenstein, die im Kantonsspital St.Gallen stationär behandelt werden;
+b) ohne steuerlichen Wohnsitz im Kanton St.Gallen, die einer unaufschiebbaren
+stationären oder ambulanten Behandlung bedürfen, für welche die Kosten
+von einer politischen Gemeinde des Kantons St.Gallen als Notfallgemeinde
+übernommen werden.
 2
 
 10
@@ -186,15 +188,11 @@ SR 831.20.
 3
 
 320.31
-b) ohne steuerlichen Wohnsitz im Kanton St.Gallen, die einer unaufschiebbaren
-stationären oder ambulanten Behandlung bedürfen, für welche die Kosten
-von einer politischen Gemeinde des Kantons St.Gallen als Notfallgemeinde
-übernommen werden.
 Art. 9
 
 Selbstkosten
 
-Selbstkosten zuzüglich eines angemessenen Zuschlags von höchstens zehn Prozent werden für Leistungen erhoben, die weder im Taxtarif noch in einem der ge nannten Tarifdokumente aufgeführt sind.
+Selbstkosten zuzüglich eines angemessenen Zuschlags von höchstens zehn Prozent werden für Leistungen erhoben, die weder im Taxtarif noch in einem der genannten Tarifdokumente aufgeführt sind.
 1
 
 2
@@ -236,6 +234,9 @@ aufkommt, bringen beim Eintritt, spätestens aber bis zum dritten Aufenthaltstag
 eine Kostengutsprache bei.
 2
 
+Wird die Kostengutsprache nicht rechtzeitig beigebracht oder lehnt der Kostenträger nachträglich eine Übernahme der Kosten ab, wird die Patientin oder der Patient als Selbstzahlerin bzw. Selbstzahler betrachtet.
+3
+
 15
 
 4
@@ -243,9 +244,6 @@ eine Kostengutsprache bei.
 SR 281.1.
 
 320.31
-Wird die Kostengutsprache nicht rechtzeitig beigebracht oder lehnt der Kostenträger nachträglich eine Übernahme der Kosten ab, wird die Patientin oder der Patient als Selbstzahlerin bzw. Selbstzahler betrachtet.
-3
-
 Art. 12
 
 Ambulante Patientinnen und Patienten
@@ -295,19 +293,21 @@ Verträgen mit den Zusatzversicherern und dem Taxtarif des Kantonsspitals
 St.Gallen.
 1
 
-16
-
-Vgl. Art. 49 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994, SR
-832.10.
-
-5
-
-320.31
 Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton
 St.Gallen werden der einweisenden Behörde diejenigen Kosten in Rechnung gestellt, die nach Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung
 vom 18. März 199417 nicht von einem Versicherer übernommen werden.
 2
 
+16
+17
+
+Vgl. Art. 49 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994, SR
+832.10.
+SR 832.10.
+
+5
+
+320.31
 Art. 15
 
 Allgemeine Abteilung
@@ -344,13 +344,6 @@ Patientinnen und Patienten, die von der allgemeinen Abteilung zu den Halbprivat-
 nur für die Zeit des Aufenthaltes als Halbprivat- und Privatpatientinnen und -patienten die Zuschläge nach Abs. 1 und 2 dieser Bestimmung verrechnet.
 3
 
-17
-
-6
-
-SR 832.10.
-
-320.31
 2. Ambulante Patientinnen und Patienten
 Art. 17
 
@@ -361,6 +354,9 @@ Grundsatz
 Für ambulante Patientinnen und Patienten gilt grundsätzlich die Einzelleistungsverrechnung nach dem Taxtarif und dem aktuell gültigen TARMED-Tarif.
 1
 
+6
+
+320.31
 Vertragliche Vereinbarungen zur Abgeltung von ambulanten Leistungen mittels
 Pauschalen sind möglich.
 2
@@ -387,9 +383,17 @@ durch besondere Wünsche der Patientin oder des Patienten bedingte Mehrleistunge
 h) Kosten für Einweisungs- und Entlassungstransporte, vorbehältlich medizinisch notwendiger Verlegungstransporte in andere Spitäler und Kliniken;
 i) Kosten für Transporte privater Natur und die Beförderung privater Begleitpersonen;
 j) Sachbeschädigungen;
-k) Mittel und Gegenstände der Mittel- und Gegenstände-Liste (MiGeL) 19 sowie
+k) Mittel und Gegenstände der Mittel- und Gegenstände-Liste (MiGeL)19 sowie
 andere Utensilien, die beim Austritt abgegeben werden;
 l) besondere Leistungen im Todesfall.
+1
+
+Art. 19
+
+Autopsien
+
+Autopsien bei in anderen Spitälern verstorbenen Patientinnen und Patienten
+werden dem Auftrag gebenden Spital in Rechnung gestellt.
 1
 
 18
@@ -401,14 +405,6 @@ Art. 20a der Verordnung des EDI über Leistungen in der obligatorischen Krankenv
 7
 
 320.31
-Art. 19
-
-Autopsien
-
-Autopsien bei in anderen Spitälern verstorbenen Patientinnen und Patienten
-werden dem Auftrag gebenden Spital in Rechnung gestellt.
-1
-
 IV. Schlussbestimmungen
 Art. 20
 
@@ -447,6 +443,8 @@ www.kssg.ch, www.rechtsmedizin.kssg.ch, www.retttung-sg.ch.
 Bestimmung
 Erlass
 Art. 2, Abs. 1
+Art. 2, Abs. 1
+Art. 2, Abs. 2
 Art. 2, Abs. 2
 Art. 2, Abs. 3
 Art. 3
@@ -464,7 +462,9 @@ Art. 20, Abs. 3
 Änderungstyp
 Grunderlass
 geändert
+geändert
 eingefügt
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -481,7 +481,9 @@ aufgehoben
 nGS-Fundstelle
 2017-016
 2020-047
-----2020-047
+2023-088
+--2023-088
+--2020-047
 2022-042
 2020-047
 2020-047
@@ -496,7 +498,9 @@ nGS-Fundstelle
 Erlassdatum
 15.12.2016
 15.05.2020
+14.12.2023
 01.07.2021
+14.12.2023
 01.07.2021
 15.05.2020
 06.07.2022
@@ -513,7 +517,9 @@ Erlassdatum
 Vollzugsbeginn
 01.01.2017
 01.07.2020
+01.01.2024
 01.09.2021
+01.01.2024
 01.09.2021
 01.07.2020
 01.09.2022
@@ -543,6 +549,8 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 
 nGS-Fundstelle
 2017-016
@@ -558,6 +566,8 @@ nGS-Fundstelle
 2020-047
 2020-047
 ----2022-042
+2023-088
+2023-088
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -576,6 +586,8 @@ Erlassdatum
 01.07.2021
 01.07.2021
 06.07.2022
+14.12.2023
+14.12.2023
 
 Vollzugsbeginn
 01.01.2017
@@ -593,6 +605,8 @@ Vollzugsbeginn
 01.09.2021
 01.09.2021
 01.09.2022
+01.01.2024
+01.01.2024
 
 Bestimmung
 Erlass
@@ -610,5 +624,7 @@ Art. 20, Abs. 3
 Art. 2, Abs. 2
 Art. 2, Abs. 3
 Art. 3bis
+Art. 2, Abs. 1
+Art. 2, Abs. 2
 
 9
