@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
 
-vom 29. April 2015 (Stand am 1. September 2023)
+vom 29. April 2015 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -88,6 +88,7 @@ Die Meldung von klinischen Befunden von Ärztinnen und Ärzten, Spitälern und a
 - k.
   zur betroffenen Person:
   - 1. Vorname, Name, Adresse und Telefonnummer, wenn dies für Massnahmen nach den Artikeln 15 sowie 33–38 EpG notwendig ist, sonst nur die Initialen des Vor- und Nachnamens und den Wohnort; falls die Person nicht in der Schweiz wohnhaft ist, den Aufenthaltsort,
+  - 1<sup>bis</sup>.[^2] AHV-Nummer, sofern die Meldung elektronisch übermittelt wird,
   - 2. Geburtsdatum,
   - 3. Geschlecht,
   - 4. Staatsangehörigkeit,
@@ -110,6 +111,7 @@ Sie beinhaltet je nach Krankheitserreger die folgenden Angaben:
 - e.
   zur betroffenen Person:
   - 1. Vorname, Name sowie Adresse und Telefonnummer, wenn dies für Massnahmen nach den Artikeln 15 sowie 33–38 EpG notwendig ist, sonst nur die Initialen des Vor- und Nachnamens und den Wohnort; falls die Person nicht in der Schweiz wohnhaft ist, den Aufenthaltsort,
+  - 1<sup>bis</sup>.[^3] AHV-Nummer, sofern die Meldung elektronisch übermittelt wird,
   - 2. das Geburtsdatum,
   - 3. das Geschlecht;
 - f. Kontaktdaten der Ärztin oder des Arztes, des Spitals, der Stelle des Spitals nach Artikel 12 Absatz 2 oder der öffentlichen oder privaten Institution des Gesundheitswesens.
@@ -127,6 +129,7 @@ Die Meldung von laboranalytischen Befunden von öffentlichen oder privaten Labor
 - e.
   zur betroffenen Person:
   - 1. Vorname, Name, Adresse und Telefonnummer, wenn dies für Massnahmen nach den Artikeln 15 sowie 33–38 EpG notwendig ist, sonst nur die Initialen des Vor- und Nachnamens und den Wohnort,
+  - 1<sup>bis</sup>.[^4] AHV-Nummer, sofern die Meldung elektronisch übermittelt wird,
   - 2. Geburtsdatum,
   - 3. Geschlecht;
 - f. Kontaktdaten der auftraggebenden Ärztin oder des auftraggebenden Arztes;
@@ -150,16 +153,19 @@ Die Meldung von epidemiologischen Befunden von Ärztinnen und Ärzten, Spitäler
   - 3. wahrscheinlicher Übertragungsweg sowie Angaben zum Übertragungsrisiko,
   - 4. Datum der einzelnen Diagnosen,
   - 5. getroffene Massnahmen,
-  - 6. Name und Adresse der betroffenen Einrichtung;
+  - 6. Name und Adresse der betroffenen Einrichtung,
+  - 7.[^5] Unternehmens-Identifikationsnummer (UID) und Betriebs-Identifikationsnummer (BUR-Nummer) der betroffenen Einrichtung, sofern die Meldung elektronisch übermittelt wird;
 - c. Kontaktdaten der Ärztin oder des Arztes, des Spitals, der Stelle des Spitals nach Artikel 12 Absatz 2 oder der öffentlichen oder privaten Institution des Gesundheitswesens.
 
 ## 4. Abschnitt: Bearbeitung der Meldungen
 
 ###### Art. 10 Entgegennahme und Kontrolle der Meldungen
 
-<sup>1</sup> Die Kantonsärztinnen und Kantonsärzte nehmen die Meldungen nach den Artikeln 6–8 entgegen. Sie kontrollieren, ob die Meldungen vollständig sind, und fordern bei Bedarf die nötigen Angaben ein. Für die Armee nimmt die Oberfeldärztin oder der Oberfeldarzt die Meldungen entgegen und kontrolliert sie.
+<sup>1</sup> Die Kantonsärztinnen und Kantonsärzte nehmen die Meldungen nach den Artikeln 6–9 entgegen. Sie kontrollieren, ob die Meldungen vollständig sind, und fordern bei Bedarf die nötigen Angaben ein. Für die Armee nimmt die Oberfeldärztin oder der Oberfeldarzt die Meldungen entgegen und kontrolliert sie.[^6]
 
 <sup>2</sup> Geht nach Eingang der Meldung zu einem laboranalytischen Befund (Art. 8) keine Meldung zu einem klinischen Befund (Art. 6) ein, so fordert die Kantonsärztin oder der Kantonsarzt beziehungsweise die Oberfeldärztin oder der Oberfeldarzt diese ein. Er oder sie fordert zusätzlich die Ergänzungsmeldung zu einem klinischen Befund (Art. 7) ein.
+
+<sup>3</sup> Werden die Meldungen nach den Artikeln 6−8 elektronisch übermittelt, so kontrolliert das BAG die Richtigkeit der AHV-Nummer.[^7]
 
 ###### Art. 11 Weiterleitung der Meldungen
 
@@ -176,6 +182,10 @@ Die Meldung von epidemiologischen Befunden von Ärztinnen und Ärzten, Spitäler
 <sup>3</sup> Das BAG und die Kantonsärztinnen und Kantonsärzte beziehungsweise die Oberfeldärztin oder der Oberfeldarzt stellen den gegenseitigen Informationsaustausch sicher.
 
 <sup>4</sup> Das BAG kann die Laboratorien beauftragen, den meldepflichtigen Personen und Institutionen zusammen mit dem Untersuchungsergebnis ein Meldeformular zum klinischen Befund zuzustellen.
+
+<sup>5</sup> Die Ärztinnen und Ärzte übermitteln den beauftragten Laboratorien die Informationen nach Artikel 8 Absatz 1 Buchstabe e.[^8]
+
+<sup>6</sup> Ärztinnen und Ärzte, Spitäler und andere öffentliche oder private Institutionen des Gesundheitswesens sowie öffentliche oder private Laboratorien müssen die für die Meldung elektronisch bearbeiteten Daten über die betroffene Person löschen, sobald sie die Meldepflicht erfüllt haben.[^9]
 
 ###### Art. 13 Information über Massnahmen nach den Artikeln 33–38 und 40 EpG
 
@@ -348,13 +358,13 @@ Die Institutionen des Freiheitsentzugs sorgen insbesondere dafür, dass die Pers
 - c. bedarfs- und situationsgerecht Zugang zu geeigneten Mitteln und Therapien zur Verhütung von sexuell oder durch Blut übertragbaren Krankheiten erhalten, insbesondere zu Präservativen, sterilem Injektionsmaterial und zu einer betäubungsmittelgestützten Behandlung;
 - d. Zugang zu einer geeigneten medizinischen Versorgung und zu Impfungen nach dem nationalen Impfplan erhalten.
 
-###### Art. 31 Verhütungsmassnahmen in Zentren des Bundes und kantonalen Kollektivunterkünften für Asylsuchende[^2]
+###### Art. 31 Verhütungsmassnahmen in Zentren des Bundes und kantonalen Kollektivunterkünften für Asylsuchende[^10]
 
-<sup>1</sup> Die Betreiber von Zentren des Bundes und von kantonalen Kollektivunterkünften für Asylsuchende müssen allen Personen in ihrer Obhut den Zugang zu geeigneten Verhütungsmassnahmen gewährleisten. Die Durchführung der Massnahmen richtet sich nach den bestehenden Infektions- und Übertragungsrisiken.[^3]
+<sup>1</sup> Die Betreiber von Zentren des Bundes und von kantonalen Kollektivunterkünften für Asylsuchende müssen allen Personen in ihrer Obhut den Zugang zu geeigneten Verhütungsmassnahmen gewährleisten. Die Durchführung der Massnahmen richtet sich nach den bestehenden Infektions- und Übertragungsrisiken.[^11]
 
 <sup>2</sup>
 
-Die Betreiber von Zentren des Bundes und kantonalen Kollektivunterkünften für Asylsuchende sorgen insbesondere dafür, dass die Personen in ihrer Obhut:[^4]
+Die Betreiber von Zentren des Bundes und kantonalen Kollektivunterkünften für Asylsuchende sorgen insbesondere dafür, dass die Personen in ihrer Obhut:[^12]
 
 - a. nach dem Eintritt in die Unterkunft innert nützlicher Frist in einer ihnen verständlichen Sprache über Infektionskrankheiten und ihre möglichen Symptome, insbesondere über HIV/Aids, über andere sexuell oder durch Blut übertragbaren Krankheiten und über Tuberkulose, sowie über den Zugang zur medizinischen Versorgung informiert werden;
 - b. die geeigneten Mittel zur Verhütung von sexuell oder durch Blut übertragbaren Krankheiten, insbesondere Präservative, erhalten;
@@ -362,7 +372,7 @@ Die Betreiber von Zentren des Bundes und kantonalen Kollektivunterkünften für 
 
 <sup>3</sup> Bund und Kantone koordinieren die Umsetzung der Massnahmen nach Absatz 2. Das BAG legt unter Einbezug des Staatssekretariats für Migration (SEM) und der zuständigen kantonalen Behörden die fachlichen und administrativen Abläufe fest und überprüft periodisch die Wirksamkeit der Verhütungsmassnahmen.
 
-<sup>4</sup> Das BAG erlässt nach Absprache mit dem SEM Empfehlungen zu den Verhütungsmassnahmen in den Zentren des Bundes sowie in den kantonalen Kollektivunterkünften für Asylsuchende. Es stellt das nötige Informationsmaterial bereit.[^5]
+<sup>4</sup> Das BAG erlässt nach Absprache mit dem SEM Empfehlungen zu den Verhütungsmassnahmen in den Zentren des Bundes sowie in den kantonalen Kollektivunterkünften für Asylsuchende. Es stellt das nötige Informationsmaterial bereit.[^13]
 
 ## 2. Abschnitt: Impfungen
 
@@ -467,7 +477,7 @@ Das BAG legt zur Feststellung des Anteils geimpfter Personen nach Absprache mit 
 
 Die Bewilligung erhält, wer:
 
-- a. über ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem Medizinalberufegesetz vom 23. Juni 2006[^6] (MedBG) verfügt; und
+- a. über ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem Medizinalberufegesetz vom 23. Juni 2006[^14] (MedBG) verfügt; und
 - b. über einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel in Tropen- und Reisemedizin nach dem MedBG verfügt.
 
 ###### Art. 43 Ausnahme
@@ -496,7 +506,7 @@ Das BAG kann zur Sicherstellung einer ausreichenden regionalen Verfügbarkeit de
 
 ###### Art. 46 Sachlicher Umfang der Bewilligung
 
-Die Inhaberin oder der Inhaber der Bewilligung ist berechtigt, Impfungen gegen Gelbfieber nach Anlage 7 der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^7] (IGV) durchzuführen.
+Die Inhaberin oder der Inhaber der Bewilligung ist berechtigt, Impfungen gegen Gelbfieber nach Anlage 7 der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^15] (IGV) durchzuführen.
 
 ###### Art. 47 Pflichten der Inhaberin oder des Inhabers der Bewilligung
 
@@ -504,7 +514,7 @@ Die Inhaberin oder der Inhaber der Bewilligung ist berechtigt, Impfungen gegen G
 
 Die Inhaberin oder der Inhaber der Bewilligung zur Durchführung einer Gelbfieberimpfung ist verpflichtet:
 
-- a. die internationale Impfbescheinigung nach dem Muster der Anlage 6 IGV[^8] auszustellen, zu unterschreiben und mit dem amtlichen Stempel zu versehen;
+- a. die internationale Impfbescheinigung nach dem Muster der Anlage 6 IGV[^16] auszustellen, zu unterschreiben und mit dem amtlichen Stempel zu versehen;
 - b. jede Adressänderung und jede Änderung der Tätigkeit dem BAG zu melden.
 
 <sup>2</sup> Das BAG informiert die zuständige Kantonsärztin oder den zuständigen Kantonsarzt über die Adressänderungen und die Änderungen der Tätigkeit.
@@ -529,7 +539,7 @@ Die Kontaktdaten und die Reiseroute, die bei der Einreise anzugeben sind, sind a
 
 ###### Art. 50 Impf- oder Prophylaxebescheinigung
 
-Für die Impf- oder Prophylaxebescheinigung ist das Muster nach Anlage 6 IGV[^9] zu verwenden.
+Für die Impf- oder Prophylaxebescheinigung ist das Muster nach Anlage 6 IGV[^17] zu verwenden.
 
 ###### Art. 51 Fragebogen zum Gesundheitszustand
 
@@ -578,7 +588,7 @@ Die Schweizerischen Rheinhäfen sind verpflichtet, die notwendigen betrieblichen
 
 <sup>1</sup> Die Halter von Flughäfen mit internationalem Linien- und Charterverkehr sind verpflichtet, die notwendigen betrieblichen und personellen Kapazitäten zur Durchführung der Massnahmen nach Artikel 41 EpG bereitzustellen. Die Vorbereitungsmassnahmen erfolgen im Rahmen der betrieblichen Möglichkeiten.
 
-<sup>2</sup> Die in Anlage 1 B IGV[^10] aufgeführten Kapazitäten sind von den Landesflughäfen Zürich und Genf bereitzustellen.
+<sup>2</sup> Die in Anlage 1 B IGV[^18] aufgeführten Kapazitäten sind von den Landesflughäfen Zürich und Genf bereitzustellen.
 
 ###### Art. 57 Flughafennetzwerk
 
@@ -665,62 +675,9 @@ Insbesondere folgende Personen können prioritär berücksichtigt werden:
 
 <sup>2</sup> Die Kantone tragen die Kosten für die Weiterverteilung innerhalb des Kantons.
 
-###### Art. 64a[^11] Übernahme der Kosten von Covid-19-Impfungen durch Apothekerinnen und Apotheker
+###### Art. 64a und 64b[^19]
 
-<sup>1</sup>
-
-Der Bund übernimmt die Kosten von Covid-19-Impfungen, die von Apothekerinnen und Apothekern bei folgenden Personen durchgeführt werden:
-
-- a. Personen, die nach Artikel 3 des Bundesgesetzes vom 18. März 1994[^12] über die Krankenversicherung (KVG) versichert sind;
-- b. Personen, die nach dem Militärversicherungsgesetz vom 19. Juni 1992[^13] (MVG) gegen Krankheit versichert sind;
-- c.
-  Personen, die weder nach Artikel 3 KVG noch nach dem MVG gegen Krankheit versichert sind, die aber einer der folgenden Personenkategorien angehören:
-  - 1. Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben,
-  - 2. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind.
-
-<sup>2</sup>
-
-Die Apothekerinnen und Apotheker müssen:
-
-- a. über einen Fähigkeitsausweis nach dem Fähigkeitsprogramm FPH Impfen und Blutentnahme vom 1. Dezember 2011[^14] verfügen;
-- b. vom Kanton mit der Durchführung von Covid-19-Impfungen beauftragt worden sein; und
-- c. die Vorgaben des Kantons hinsichtlich der Verwendung der vorgegebenen Software für die Terminvergabe, die Datenerfassung und die Dokumentation sowie des Reportings für das Impfmonitoring erfüllen.
-
-<sup>3</sup> Der Bund übernimmt für jede Impfung nach Absatz 1 eine Pauschale von 29 Franken.
-
-<sup>4</sup>
-
-Mit dem Betrag nach Absatz 3 sind sämtliche Leistungen im Zusammenhang mit der Impfung abgegolten, das heisst:
-
-- a. die Verabreichung der Impfung;
-- b. die Überprüfung des Impfstatus und die Impfanamnese;
-- c. die Überprüfung von Kontraindikationen;
-- d. die Dokumentation;
-- e. die Ausstellung der Impfbescheinigung und des Covid-19-Impfzertifikats.
-
-<sup>5</sup> Die Apothekerinnen und Apotheker dürfen den geimpften Personen im Rahmen der Impfung keine weiteren Kosten verrechnen.
-
-###### Art. 64b[^15] Verfahren zur Übernahme der Kosten von Covid-19-Impfungen durch Apothekerinnen und Apotheker
-
-<sup>1</sup>
-
-Die Apothekerinnen und Apotheker senden der zuständigen kantonalen Behörde jeweils per Ende März, Juni, September und Dezember eine Sammelrechnung für die von ihnen in den vergangenen zwei beziehungsweise drei Monaten durchgeführten Impfungen nach Artikel 64*a* Absatz 1. Die Rechnung muss enthalten:
-
-- a. die Anzahl der im Rechnungszeitraum durchgeführten Impfungen;
-- b. die Impfpauschale pro durchgeführte Impfung;
-- c. den Gesamtbetrag für alle durchgeführten Impfungen.
-
-<sup>2</sup> Die Rechnung darf nur Leistungen im Zusammenhang mit den Impfungen beinhalten. Die Übermittlung erfolgt elektronisch.
-
-<sup>3</sup> Die zuständige kantonale Behörde plausibilisiert die Rechnungen aufgrund der im Kanton verteilten Impfdosen, prüft sie auf ihre Vollständigkeit und sendet sie innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an die gemeinsame Einrichtung nach Artikel 18 KVG[^16] (gemeinsame Einrichtung).
-
-<sup>4</sup> Die gemeinsame Einrichtung stellt dem BAG für jede Abrechnungsperiode bis zum 20. Arbeitstag des der Abrechnungsperiode folgenden Monats eine Rechnung zu allen von den Kantonen eingegangenen Rechnungen für Impfungen nach Artikel 64*a* Absatz 1 zu. Das BAG bezahlt der gemeinsamen Einrichtung den Rechnungsbetrag innerhalb von 10 Arbeitstagen nach der Zustellung der Rechnung.
-
-<sup>5</sup> Die gemeinsame Einrichtung bezahlt den Apothekerinnen und Apothekern innerhalb von 5 Arbeitstagen nach Eingang der Zahlung des BAG pro durchgeführte Impfung die Pauschale nach Artikel 64*a* Absatz 3.
-
-<sup>6</sup> Sie stellt dem BAG quartalsweise ihre Verwaltungskosten nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken und umfasst Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
-
-###### Art. 64c[^17] Übernahme der Kosten von Covid-19-Impfungen bei Personen ohne Krankenversicherung nach dem KVG oder nach dem MVG
+###### Art. 64c[^20] Übernahme der Kosten von Covid-19-Impfungen bei Personen ohne Krankenversicherung nach dem KVG oder nach dem MVG
 
 <sup>1</sup>
 
@@ -729,7 +686,7 @@ Der Bund übernimmt die Kosten von Covid-19-Impfungen, die bei den folgenden Per
 - a. Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben;
 - b. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind.
 
-<sup>2</sup> Er übernimmt die Kosten nur, wenn die Personen nach Absatz 1 weder nach Artikel 3 KVG[^18] noch nach dem MVG[^19] gegen Krankheit versichert sind.
+<sup>2</sup> Er übernimmt die Kosten nur, wenn die Personen nach Absatz 1 weder nach Artikel 3 des Bundesgesetzes vom 18. März 1994[^21] über die Krankenversicherung (KVG) noch nach dem Militärversicherungsgesetz vom 19. Juni 1992[^22] (MVG) gegen Krankheit versichert sind.
 
 <sup>3</sup>
 
@@ -744,7 +701,7 @@ Er übernimmt für jede Impfung nach Absatz 1 eine der folgenden Pauschalen:
 
 - a. 20 Franken für Impfungen in Impfzentren, in Spitälern und durch mobile Equipen;
 - b. 29 Franken für Impfungen in Arztpraxen;
-- c. Fr. 40.45 für Impfungen in Arztpraxen bei Kindern bis zum vollendeten 11. Altersjahr.
+- c. Fr. 40.45 für Impfungen in Arztpraxen bei Kindern bis zum vollendeten 12. Altersjahr.
 
 <sup>5</sup>
 
@@ -758,31 +715,62 @@ Mit dem Betrag nach Absatz 4 sind sämtliche Leistungen im Zusammenhang mit der 
 
 <sup>6</sup> Die Leistungserbringer dürfen den geimpften Personen im Rahmen der Impfung keine weiteren Kosten verrechnen.
 
-<sup>7</sup> Für das Verfahren zur Übernahme der Kosten gilt Artikel 64*b* sinngemäss.
+###### Art. 64d[^23] Verfahren zur Übernahme der Kosten von Covid-19-Impfungen
 
-###### Art. 64d[^20] Übernahme der Kosten von Covid-19-Impfungen zum indirekten Schutz besonders gefährdeter Personen
+<sup>1</sup>
 
-<sup>1</sup> Der Bund übernimmt die Kosten von Covid-19-Impfungen, einschliesslich Auffrischimpfungen, von Personen, die selber nicht besonders gefährdet sind, deren Impfung aber dem indirekten Schutz besonders gefährdeter Personen dient.
+Die Leistungserbringer senden der zuständigen kantonalen Behörde Ende März 2024 eine Rechnung für die von ihnen in den Monaten Januar, Februar und März 2024 nach Artikel 64*c* Absätze 1–3 durchgeführten Impfungen sowie Ende Juni 2024 eine Rechnung für die von ihnen in den Monaten April, Mai und Juni 2024 durchgeführten Impfungen. Die Rechnung muss folgende Angaben enthalten:
 
-<sup>2</sup> Artikel 64*c* Absätze 3–7 ist anwendbar.
+- a. die Anzahl Impfungen;
+- b. die Impfpauschale pro Impfung;
+- c. den Gesamtbetrag.
 
-###### Art. 64d<sup>bis</sup>[^21] Selbstzahlersystem bei Covid-19-Impfungen
+<sup>2</sup> Die Rechnung darf nur Angaben zu Leistungen im Zusammenhang mit den durchgeführten Impfungen enthalten. Sie muss elektronisch übermittelt werden.
 
-<sup>1</sup> Der Bund kann die nach Artikel 44 Absatz 1 EpG beschafften Impfstoffe für Covid-19-Impfungen, einschliesslich Auffrischimpfungen, für die Impfung von Personen nach Artikel 64*a* Absatz 1 gegen Bezahlung zur Verfügung stellen, wenn die Abgabe ohne behördliche Empfehlung erfolgt und nicht der Bekämpfung übertragbarer Krankheiten dient. Ist eine ausreichende Verfügbarkeit für die Impfung der Personen nach Artikel 64*a* Absatz 1 sichergestellt, so kann der Bund die Impfstoffe gegen Bezahlung für die Impfung weiterer Personen zur Verfügung stellen.
+<sup>3</sup> Die zuständige kantonale Behörde plausibilisiert die Rechnungen aufgrund der im Kanton verteilten Impfdosen, prüft sie auf ihre Vollständigkeit und sendet sie innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an die gemeinsame Einrichtung nach Artikel 18 KVG[^24] (gemeinsame Einrichtung).
 
-<sup>2</sup> Die Impfstellen entrichten dem Bund eine Pauschale für Impfstoff, Logistik, Impfmaterial und zusätzliche administrative Kosten. Die Pauschale beträgt 30 Franken pro Impfung.
+<sup>4</sup> Die gemeinsame Einrichtung erfasst die eingegangenen Rechnungen und stellt dem BAG bis zum 20. Arbeitstag des der Abrechnungsperiode folgenden Monats eine Sammelrechnung zu. Das BAG bezahlt der gemeinsamen Einrichtung den Betrag der Sammelrechnung innerhalb von 10 Arbeitstagen nach dem Eingang der Rechnung.
 
-<sup>3</sup> Die Impfstellen senden der zuständigen kantonalen Behörde jeweils per Ende März, Juni, September und Dezember eine Aufstellung über die nach Absatz 1 durchgeführten Impfungen.
+<sup>5</sup> Die gemeinsame Einrichtung bezahlt den Leistungserbringern innerhalb von 5 Arbeitstagen nach Eingang der Zahlung des BAG pro durchgeführte Impfung die Pauschale nach Artikel 64*c* Absatz 4.
 
-<sup>4</sup> Die zuständige kantonale Behörde plausibilisiert die Aufstellung aufgrund der an die Impfstelle gelieferten Dosen, prüft sie auf ihre Vollständigkeit und sendet sie innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an die gemeinsame Einrichtung.
+<sup>6</sup> Sie stellt dem BAG quartalsweise ihre Verwaltungskosten nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken, einschliesslich Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
 
-<sup>5</sup> Die gemeinsame Einrichtung stellt den Impfstellen für jede Abrechnungsperiode bis zum 20. Arbeitstag des der Abrechnungsperiode folgenden Monats eine Rechnung für die Pauschale nach Absatz 2 zu.
+###### Art. 64d<sup>bis</sup>[^25] Selbstzahlersystem bei Covid-19-Impfungen
 
-<sup>6</sup> Sie überweist dem Bund nach Eingang der Zahlungen der Impfstellen quartalsweise den Gesamtbetrag.
+<sup>1</sup>
 
-<sup>7</sup> Das BAG vergütet der gemeinsamen Einrichtung deren Verwaltungskosten gemäss Artikel 64*b* Absatz 6.
+Der Bund kann die nach Artikel 44 Absatz 1 EpG beschafften Impfstoffe für Covid-19-Impfungen, einschliesslich Auffrischimpfungen, für die Impfung der nachfolgend aufgeführten Personen gegen Bezahlung zur Verfügung stellen, wenn die Abgabe ohne behördliche Empfehlung erfolgt und nicht der Bekämpfung übertragbarer Krankheiten dient:
 
-###### Art. 64e[^22] Übernahme der Kosten von Arzneimitteln zur ambulanten Behandlung von Covid-19
+- a. Personen, die nach Artikel 3 KVG[^26] versichert sind;
+- b. Personen, die nach dem MVG[^27] gegen Krankheit versichert sind;
+- c.
+  Personen, die weder nach Artikel 3 KVG noch nach dem MVG gegen Krankheit versichert sind und:
+  - 1. ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben, oder
+  - 2. in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind.
+
+<sup>2</sup> Sind für die Impfung von Personen nach Absatz 1 genügend Impfstoffe verfügbar, so können diese gegen Bezahlung zur Impfung weiterer Personen zur Verfügung gestellt werden.
+
+<sup>3</sup>
+
+Apothekerinnen und Apotheker, die Impfungen nach den Absätzen 1 und 2 durchführen, müssen:
+
+- a. über einen Fähigkeitsausweis nach dem Fähigkeitsprogramm «FPH Impfen und Blutentnahme» vom 1. Dezember 2011[^28] oder über eine gleichwertige Ausbildung im Bereich Impfung verfügen;
+- b. vom Kanton mit der Durchführung von Covid-19-Impfungen beauftragt worden sein; und
+- c. die Vorgaben des Kantons hinsichtlich der Verwendung der vorgegebenen Software für die Terminvergabe, die Datenerfassung und die Dokumentation sowie des Reportings für das Impfmonitoring erfüllen.
+
+<sup>4</sup> Die Impfstellen entrichten dem Bund für Impfstoff, Logistik, Impfmaterial und zusätzliche administrative Kosten eine Pauschale von 30 Franken pro Impfung.
+
+<sup>5</sup> Die Impfstellen senden der zuständigen kantonalen Behörde per Ende März 2024 und per Ende Juni 2024 eine Liste über die nach den Absätzen 1 und 2 durchgeführten Impfungen.
+
+<sup>6</sup> Die zuständige kantonale Behörde plausibilisiert die Aufstellung aufgrund der an die Impfstelle gelieferten Dosen, prüft sie auf ihre Vollständigkeit und sendet sie innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an die gemeinsame Einrichtung.
+
+<sup>7</sup> Die gemeinsame Einrichtung stellt den Impfstellen für jede Abrechnungsperiode bis zum 20. Arbeitstag des der Abrechnungsperiode folgenden Monats eine Rechnung für die Pauschale nach Absatz 4 zu.
+
+<sup>8</sup> Sie überweist dem Bund nach Eingang der Zahlungen der Impfstellen quartalsweise den Gesamtbetrag.
+
+<sup>9</sup> Das BAG vergütet der gemeinsamen Einrichtung die Verwaltungskosten nach Artikel 64*d* Absatz 6.
+
+###### Art. 64e[^29] Übernahme der Kosten von Arzneimitteln zur ambulanten Behandlung von Covid-19
 
 <sup>1</sup> Der Bund übernimmt die Kosten der im Anhang aufgeführten Arzneimittel unter den dort festgelegten Voraussetzungen.
 
@@ -791,26 +779,26 @@ Mit dem Betrag nach Absatz 4 sind sämtliche Leistungen im Zusammenhang mit der 
 Das EDI kann weitere Arzneimittel in den Anhang aufnehmen, sofern sie folgende Voraussetzungen erfüllen:
 
 - a. Sie werden zur ambulanten Behandlung von Covid-19 eingesetzt.
-- b. Sie sind nicht auf der Spezialitätenliste nach dem KVG[^23] aufgeführt.
+- b. Sie sind nicht auf der Spezialitätenliste nach dem KVG[^30] aufgeführt.
 - c. Der Bund hat zur Sicherstellung der Versorgung der Bevölkerung mit diesen Arzneimitteln mit der Zulassungsinhaberin einen Vertrag abgeschlossen.
 
 <sup>3</sup> Jedes Arzneimittel hat einen einheitlichen Buchwert von 150 Franken.
 
-<sup>4</sup> Bei der Abgabe eines Arzneimittels durch eine Apothekerin oder einen Apotheker, die oder der als Leistungserbringer nach dem KVG zugelassen ist, übernimmt der Bund zusätzlich 24 Franken für die mit der Abgabe verbundenen Aufwände.[^24]
+<sup>4</sup> Bei der Abgabe eines Arzneimittels durch eine Apothekerin oder einen Apotheker, die oder der als Leistungserbringer nach dem KVG zugelassen ist, übernimmt der Bund zusätzlich 24 Franken für die mit der Abgabe verbundenen Aufwände.[^31]
 
 <sup>5</sup>
 
-Die Vergütung des einheitlichen Buchwerts der Arzneimittel nach Absatz 3 und der mit der Abgabe verbundenen Aufwände nach Absatz 4 erfolgt nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG. Sie wird von folgenden Versicherern geschuldet:[^25]
+Die Vergütung des einheitlichen Buchwerts der Arzneimittel nach Absatz 3 und der mit der Abgabe verbundenen Aufwände nach Absatz 4 erfolgt nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG. Sie wird von folgenden Versicherern geschuldet:[^32]
 
-- a. bei Personen, die über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der Krankenkasse nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014<sup>[^26]</sup>, bei der die behandelte Person versichert ist;
+- a. bei Personen, die über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der Krankenkasse nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014<sup>[^33]</sup>, bei der die behandelte Person versichert ist;
 - b. bei Personen, die bei der Militärversicherung gegen Krankheit versichert sind, von der Militärversicherung;
 - c. bei Personen, die nicht über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der gemeinsamen Einrichtung nach Artikel 18 KVG.
 
-###### Art. 64f[^27] Verfahren zur Übernahme der Kosten von Arzneimitteln zur ambulanten Behandlung von Covid-19
+###### Art. 64f[^34] Verfahren zur Übernahme der Kosten von Arzneimitteln zur ambulanten Behandlung von Covid-19
 
 <sup>1</sup> Die Leistungserbringer senden die Rechnung für die Kosten nach Artikel 64*e* Absätze 3 und 4 pro behandelte Person einzelfallweise oder quartalsweise gesammelt spätestens neun Monate nach Erbringung der Leistungen dem zuständigen Versicherer. Die Rechnung darf nur die Kosten nach Artikel 64*e* Absätze 3 und 4 enthalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
 
-<sup>2</sup> Die Versicherer und die gemeinsame Einrichtung kontrollieren die Rechnungen und prüfen, ob der Leistungserbringer die Leistungen korrekt abgerechnet hat. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84*b* KVG[^28].
+<sup>2</sup> Die Versicherer und die gemeinsame Einrichtung kontrollieren die Rechnungen und prüfen, ob der Leistungserbringer die Leistungen korrekt abgerechnet hat. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84*b* KVG[^35].
 
 <sup>3</sup> Sie melden dem BAG die Anzahl Arzneimittelpackungen, die sie den Leistungserbringern vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang Januar, April, Juli und Oktober. Die externen Revisionsstellen der Versicherer prüfen jährlich die Meldungen und die Existenz geeigneter Kontrollen im Sinne von Absatz 2 und erstatten dem BAG Bericht. Das BAG kann von den Versicherern zusätzliche Informationen zu den vergüteten Beträgen je Leistungserbringer verlangen.
 
@@ -820,82 +808,7 @@ Die Vergütung des einheitlichen Buchwerts der Arzneimittel nach Absatz 3 und de
 
 <sup>6</sup> Die gemeinsame Einrichtung stellt dem BAG quartalsweise ihre Verwaltungskosten für ihre Tätigkeit als Versicherer nach Artikel 64*e* Absatz 5 Buchstabe c nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken und umfasst Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
 
-###### Art. 64g[^29] Übernahme der Kosten von Affenpockenimpfungen
-
-<sup>1</sup>
-
-Der Bund übernimmt die Kosten von Affenpockenimpfungen, die gemäss den Empfehlungen des BAG und der Eidgenössischen Kommission für Impffragen vom 1. September 2022[^30] bei folgenden Personen durchgeführt werden:
-
-- a. Personen, die nach Artikel 3 KVG[^31] versichert sind;
-- b. Personen, die nach dem MVG[^32] gegen Krankheit versichert sind;
-- c.
-  Personen, die weder nach Artikel 3 KVG noch nach dem MVG gegen Krankheit versichert sind, die aber einer der folgenden Personenkategorien angehören:
-  - 1. Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben,
-  - 2. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind.
-
-<sup>2</sup>
-
-Er übernimmt die Kosten nur, wenn die Leistungserbringer:
-
-- a. vom Kanton mit der Durchführung von Affenpockenimpfungen beauftragt worden sind; und
-- b. die Vorgaben des Kantons hinsichtlich der Verwendung der vorgegebenen Software für die Terminvergabe, die Datenerfassung und die Dokumentation sowie des Reportings für das Impfmonitoring erfüllen.
-
-<sup>3</sup> Er übernimmt für jede Impfung nach Absatz 1 eine Pauschale von 40 Franken.
-
-<sup>4</sup> Mit dem Betrag nach Absatz 3 sind sämtliche Leistungen im Zusammenhang mit der Impfung abgegolten.
-
-<sup>5</sup> Die Leistungserbringer dürfen den geimpften Personen im Rahmen der Impfung keine weiteren Kosten verrechnen.
-
-###### Art. 64h[^33] Verfahren zur Übernahme der Kosten von Affenpockenimpfungen
-
-<sup>1</sup>
-
-Die Leistungserbringer senden der zuständigen kantonalen Behörde jeweils per Ende März, Juni, September und Dezember eine Sammelrechnung für die von ihnen in den vergangenen drei Monaten durchgeführten Impfungen nach Artikel 64*g*Absatz 1. Die Rechnung muss enthalten:
-
-- a. die Anzahl der im Rechnungszeitraum durchgeführten Impfungen;
-- b. die Impfpauschale pro durchgeführte Impfung;
-- c. den Gesamtbetrag für alle durchgeführten Impfungen.
-
-<sup>2</sup> Die Rechnung darf nur Leistungen im Zusammenhang mit den Impfungen beinhalten. Die Übermittlung erfolgt elektronisch.
-
-<sup>3</sup> Die zuständige kantonale Behörde plausibilisiert die Rechnungen aufgrund der im Kanton verteilten Impfdosen, prüft sie auf ihre Vollständigkeit und sendet sie nach erfolgter Vergütung der Leistungserbringer innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an das BAG.
-
-<sup>4</sup> Der Bund bezahlt den Kantonen innerhalb von 20 Arbeitstagen nach Eingang der Rechnung pro durchgeführte Impfung die Pauschale nach Artikel 64*g* Absatz 3.
-
-###### Art. 64i[^34] Übernahme der Kosten von Arzneimitteln zur ambulanten oder stationären Behandlung von Affenpocken
-
-<sup>1</sup>
-
-Der Bund übernimmt die Kosten der in Anhang 2 Ziffer 1 aufgeführten Arzneimittel, wenn:
-
-- a. die Voraussetzungen nach Anhang 2 Ziffer 2 erfüllt sind; und
-- b. die Leistungserbringer vom Kanton mit der Durchführung der Behandlung und der Abgabe eines solchen Arzneimittels beauftragt worden sind.
-
-<sup>2</sup>
-
-Das EDI kann weitere Arzneimittel in Anhang 2 Ziffer 1 aufnehmen, sofern sie folgende Voraussetzungen erfüllen:
-
-- a. Sie werden zur ambulanten oder stationären Behandlung von Affenpocken eingesetzt.
-- b. Sie sind nicht auf der Spezialitätenliste nach dem KVG[^35] aufgeführt.
-- c. Der Bund hat zur Sicherstellung der Versorgung der Bevölkerung mit diesen Arzneimitteln mit der Zulassungsinhaberin einen Vertrag abgeschlossen.
-
-<sup>3</sup> Bei der Abgabe eines Arzneimittels durch eine Apothekerin oder einen Apotheker, die oder der als Leistungserbringer nach dem KVG zugelassen ist, übernimmt der Bund 24 Franken für die mit der Abgabe verbundenen Aufwände.
-
-###### Art. 64j[^36] Verfahren zur Übernahme der Kosten für die Abgabe von Arzneimitteln gegen Affenpocken durch Apothekerinnen und Apotheker
-
-<sup>1</sup>
-
-Die Apothekerinnen und Apotheker senden der zuständigen kantonalen Behörde jeweils per Ende März, Juni, September und Dezember eine Sammelrechnung für die von ihnen in den vergangenen drei Monaten erfolgten Abgaben nach Artikel 64*i*Absatz 3. Die Rechnung muss enthalten:
-
-- a. die Anzahl der im Rechnungszeitraum erfolgte Abgaben;
-- b. die Pauschale pro erfolgte Abgabe;
-- c. den Gesamtbetrag für alle erfolgten Abgaben.
-
-<sup>2</sup> Die Rechnung darf nur Leistungen im Zusammenhang mit den Abgaben beinhalten. Die Übermittlung erfolgt elektronisch.
-
-<sup>3</sup> Die zuständige kantonale Behörde plausibilisiert die Rechnungen aufgrund der im Kanton erfolgten Abgaben, prüft sie auf ihre Vollständigkeit und sendet sie nach erfolgter Vergütung der Apothekerinnen und Apotheker innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an das BAG.
-
-<sup>4</sup> Der Bund bezahlt den Kantonen den geschuldeten Betrag innerhalb von 20 Arbeitstagen nach Eingang der Rechnungen nach Absatz 3.
+###### Art. 64g–64j [^36]
 
 ## 3. Abschnitt: Warenverkehr
 
@@ -1140,7 +1053,7 @@ Das Informationssystem besteht aus:
 
 ###### Art. 91 Datenerfassung im System «Meldungen»
 
-<sup>1</sup> Das BAG erfasst im System «Meldungen» alle Daten, die nach den Artikeln 6–8 erhoben und dem BAG gemeldet werden.
+<sup>1</sup> Das BAG erfasst im System «Meldungen» alle Daten, die nach den Artikeln 6–9 erhoben und dem BAG gemeldet werden.[^43]
 
 <sup>2</sup> Es kann zusätzlich die Ergebnisse von epidemiologischen Abklärungen (Art. 17) sowie die Daten zur Referenzdiagnostik (Art. 23 und 24) erfassen.
 
@@ -1151,6 +1064,10 @@ Die Kantonsärztinnen und Kantonsärzte erfassen im System «Meldungen» folgend
 - a. die getroffenen Massnahmen zur Verhütung und Bekämpfung übertragbarer Krankheiten (Art. 13);
 - b. die Ergebnisse von epidemiologischen Abklärungen (Art. 15);
 - c. die Ergänzungen und Änderungen von Daten nach Artikel 12.
+
+<sup>4</sup> Das System «Meldungen» bezieht zur Identifikation von meldepflichtigen Ärztinnen und Ärzten, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens sowie von meldepflichtigen öffentlichen oder privaten Laboratorien die UID aus dem UID-Register und die BUR-Nummer aus dem Betriebs- und Unternehmensregister.[^44]
+
+<sup>5</sup> Das BAG stellt die UID und die BUR-Nummern den meldepflichtigen Personen zur Verfügung.[^45]
 
 ###### Art. 92 Datenerfassung im Modul «Kontaktmanagement»
 
@@ -1184,7 +1101,7 @@ Die Datenerfassung nach Absatz 1 erfolgt nur, wenn die folgenden Voraussetzungen
 Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG notwendig ist, Zugriff auf das System «Meldungen»:
 
 - a. die Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
-- a<sup>bis</sup>.[^43] …
+- a<sup>bis</sup>.[^46] …
 - b. im Abrufverfahren: die Kantonsärztinnen und Kantonsärzte sowie die Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im System «Meldungen» lesen, erfassen, mutieren und löschen.
@@ -1199,7 +1116,7 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 - a. Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
 - b. im Abrufverfahren: Kantonsärztinnen und Kantonsärzte sowie Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste;
-- c.[^44] im Abrufverfahren: die Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
+- c.[^47] im Abrufverfahren: die Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im Modul «Kontaktmanagement» lesen, erfassen, mutieren und löschen.
 
@@ -1211,13 +1128,13 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 <sup>2</sup> Die Zugriffsrechte sowie die zur Gewährleistung des Datenschutzes erforderlichen Massnahmen sind im Rahmen des Auftrags festzulegen.
 
-###### Art. 96[^45] Datensicherheit
+###### Art. 96[^48] Datensicherheit
 
-Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^46].
+Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^49].
 
 ###### Art. 97 Protokollierung
 
-Die Zugriffe auf das Informationssystem werden laufend protokolliert. Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^47]
+Die Zugriffe auf das Informationssystem werden laufend protokolliert. Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^50]
 
 ###### Art. 98 Aufbewahrung von Daten zur Identifizierung von Personen
 
@@ -1285,7 +1202,7 @@ Die Kantone überwachen die Einhaltung:
 
 <sup>1</sup> Die kantonalen und die eidgenössischen Vollzugsbehörden arbeiten im Rahmen ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung, der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
 
-<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^48] erfüllt werden.
+<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^51] erfüllt werden.
 
 ###### Art. 104 Berichterstattung
 
@@ -1324,15 +1241,15 @@ Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone zusam
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 20. November 2002[^49] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
-- 2. Influenza-Pandemieverordnung vom 27. April 2005[^50];
-- 3. Verordnung vom 17. Juni 1974[^51] über den Grenzsanitätsdienst;
-- 4. Verordnung des EDI vom 9. Dezember 2005[^52] über grenzsanitätsdienstliche Massnahmen;
-- 5. Verordnung des EDI vom 15. Dezember 2003[^53] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
-- 6. Verordnung vom 22. Dezember 1976[^54] über die kostenlosen Impfungen;
-- 7. Melde-Verordnung vom 13. Januar 1999[^55];
-- 8. Verordnung vom 2. Dezember 1985[^56] über Beiträge an die Bekämpfung von Krankheiten;
-- 9. Verordnung vom 17. Juni 1974[^57] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
+- 1. Verordnung vom 20. November 2002[^52] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+- 2. Influenza-Pandemieverordnung vom 27. April 2005[^53];
+- 3. Verordnung vom 17. Juni 1974[^54] über den Grenzsanitätsdienst;
+- 4. Verordnung des EDI vom 9. Dezember 2005[^55] über grenzsanitätsdienstliche Massnahmen;
+- 5. Verordnung des EDI vom 15. Dezember 2003[^56] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
+- 6. Verordnung vom 22. Dezember 1976[^57] über die kostenlosen Impfungen;
+- 7. Melde-Verordnung vom 13. Januar 1999[^58];
+- 8. Verordnung vom 2. Dezember 1985[^59] über Beiträge an die Bekämpfung von Krankheiten;
+- 9. Verordnung vom 17. Juni 1974[^60] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
 
 ###### Art. 108 Übergangsbestimmungen
 
@@ -1340,9 +1257,7 @@ Folgende Verordnungen werden aufgehoben:
 
 <sup>2</sup> Bisherige Bewilligungen zur Durchführung von Gelbfieberimpfungen bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber zwei Jahre nach Inkrafttreten dieser Verordnung gültig.
 
-###### Art. 108a[^58] Übergangsbestimmung zur Änderung vom 24. August 2022
-
-Die Sammelrechnungen nach den Artikeln 64*h* Absatz 1 und 64*j* Absatz 1 sind der zuständigen kantonalen Behörde erstmals per Ende Dezember 2022 zu senden.
+###### Art. 108a[^61]
 
 ###### Art. 109 Inkrafttreten
 
@@ -1368,7 +1283,7 @@ Anhang 1
     - 1. innerhalb der zugelassenen Indikation, oder
     - 2. vor der Zulassung des Arzneimittels, aber unter Anwendung der Empfehlungen der federführenden Fachgesellschaften und unter Berücksichtigung der epidemiologischen Daten zu den aktuellen besorgniserregenden Sars-CoV-2-Varianten («Variant of Concern», VOC).
 - 3.
-  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^59]:
+  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^62]:
   - a.
     verordnet werden:
     - 1. Ärztinnen und Ärzte,
@@ -1381,58 +1296,40 @@ Anhang 1
 
 Anhang 2
 
-(Art. 64*i* Abs. 1 und 2)
-
-# Arzneimittel zur ambulanten oder stationären Behandlung von Affenpocken
-
-- 1. Der Bund übernimmt die Kosten für folgende Arzneimittel, die zur ambulanten oder stationären Behandlung von Affenpocken eingesetzt werden:
-
-| Arzneimittel |
-|---|
-| Tecovirimat |
-
-- 2.
-  Er übernimmt die Kosten nur bei Personen, die:
-  - a. symptomatisch sind; und
-  - b.
-    wie folgt behandelt werden:
-    - 1. innerhalb der zugelassenen Indikation, oder
-    - 2. vor der Zulassung des Arzneimittels, aber unter Anwendung der Empfehlungen der federführenden Fachgesellschaften und unter Berücksichtigung der epidemiologischen Daten.
-
 [^1]: SR 818.101
-[^2]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^3]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^4]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^5]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^6]: SR 811.11
-[^7]: SR 0.818.103
-[^8]: SR 0.818.103
-[^9]: SR 0.818.103
-[^10]: SR 0.818.103
-[^11]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
-[^12]: SR 832.10
-[^13]: SR 833.1
-[^14]: Abrufbar unter: www.fphch.org/impfen-und-blutentnahme
-[^15]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
-[^16]: SR 832.10
-[^17]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021 (AS 2021 66). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
-[^18]: SR 832.10
-[^19]: SR 833.1
-[^20]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021 (AS 2021 648). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
-[^21]: Eingefügt durch Ziff. I der V vom 10. Juni 2022 (AS 2022 345). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
-[^22]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
-[^23]: SR 832.10
-[^24]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 20. Mai 2022 (AS 2022 345).
-[^25]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 20. Mai 2022 (AS 2022 345).
-[^26]: SR 832.12
-[^27]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
-[^28]: SR 832.10
-[^29]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
-[^30]: Die Empfehlungen sind abrufbar unter: www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Affenpocken.
-[^31]: SR 832.10
-[^32]: SR 833.1
-[^33]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
-[^34]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^2]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^3]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^4]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^5]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^6]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^7]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^8]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^9]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^10]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^11]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^12]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^13]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^14]: SR 811.11
+[^15]: SR 0.818.103
+[^16]: SR 0.818.103
+[^17]: SR 0.818.103
+[^18]: SR 0.818.103
+[^19]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
+[^20]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021 (AS 2021 66). Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft vom 1. Jan. 2024 bis zum 30. Juni 2024 (AS 2023 791).
+[^21]: SR 832.10
+[^22]: SR 833.1
+[^23]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021 (AS 2021 648). Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft vom 1. Jan. 2024 bis zum 30. Juni 2024 (AS 2023 791).
+[^24]: SR 832.10
+[^25]: Fassung gemäss Ziff. I der V vom 10. Juni 2022 (AS 2022 345). Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft vom 1. Jan. 2024 bis zum 30. Juni 2024 (AS 2023 791).
+[^26]: SR 832.10
+[^27]: SR 833.1
+[^28]: Abrufbar unter: www.fphch.org > Fähigkeitsprogramme > Impfen und Blutentnahme.
+[^29]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
+[^30]: SR 832.10
+[^31]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 20. Mai 2022 (AS 2022 345).
+[^32]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 20. Mai 2022 (AS 2022 345).
+[^33]: SR 832.12
+[^34]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
 [^35]: SR 832.10
 [^36]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
 [^37]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
@@ -1441,20 +1338,23 @@ Anhang 2
 [^40]: Fassung gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^41]: SR 510.911
 [^42]: Fassung gemäss Anhang Ziff. 9 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^43]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
-[^44]: Fassung gemäss Ziff. II 3 der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
-[^45]: Fassung gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^46]: SR 235.11
-[^47]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^48]: SR 0.818.103
-[^49]: [AS 2002 3902]
-[^50]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
-[^51]: [AS 1974 1102; 2003 4837]
-[^52]: [AS 2005 6643]
-[^53]: [AS 2003 4839; 2009 2805]
-[^54]: [AS 1976 2820]
-[^55]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
-[^56]: [AS 1985 1997; 2006 4705 Ziff. II 83]
-[^57]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
-[^58]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
-[^59]: SR 832.10
+[^43]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^44]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^45]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^46]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
+[^47]: Fassung gemäss Ziff. II 3 der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^48]: Fassung gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^49]: SR 235.11
+[^50]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^51]: SR 0.818.103
+[^52]: [AS 2002 3902]
+[^53]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
+[^54]: [AS 1974 1102; 2003 4837]
+[^55]: [AS 2005 6643]
+[^56]: [AS 2003 4839; 2009 2805]
+[^57]: [AS 1976 2820]
+[^58]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
+[^59]: [AS 1985 1997; 2006 4705 Ziff. II 83]
+[^60]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
+[^61]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^62]: SR 832.10

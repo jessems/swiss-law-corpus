@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la lotta contro le malattie trasmissibili <br>dell’es
 
 (Ordinanza sulle epidemie, OEp)
 
-del 29 aprile 2015 (Stato 1° settembre 2023)
+del 29 aprile 2015 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -88,6 +88,7 @@ La dichiarazione di referti clinici di medici, ospedali e altre istituzioni pubb
 - k.
   in merito alla persona in questione:
   - 1. nome, cognome, indirizzo e numero di telefono, se necessari ai fini dei provvedimenti di cui agli articoli 15 e 33–38 LEp, altrimenti solo le iniziali del nome e del cognome e il luogo di domicilio; se la persona non è domiciliata in Svizzera, il luogo di dimora,
+  - 1<sup>bis</sup>.[^2] numero AVS, se la dichiarazione è trasmessa per via elettronica,
   - 2. data di nascita,
   - 3. sesso,
   - 4. cittadinanza,
@@ -110,6 +111,7 @@ Contiene, a seconda dell’agente patogeno, le seguenti informazioni:
 - e.
   in merito alla persona in questione:
   - 1. nome, cognome, indirizzo e numero di telefono, se necessari ai fini dei provvedimenti di cui agli articoli 15 e 33–38 LEp, altrimenti solo le iniziali del nome e del cognome e il luogo di domicilio; se la persona non è domiciliata in Svizzera, il luogo di dimora,
+  - 1<sup>bis</sup>.[^3] numero AVS, se la dichiarazione è trasmessa per via elettronica,
   - 2. data di nascita,
   - 3. sesso;
 - f. i dati di contatto del medico, dell’ospedale, dell’organo dell’ospedale secondo l’articolo 12 capoverso 2 o dell’istituzione pubblica o privata del settore sanitario.
@@ -127,6 +129,7 @@ La dichiarazione di referti delle analisi condotte da laboratori pubblici o priv
 - e.
   in merito alla persona in questione:
   - 1. nome, cognome, indirizzo e numero di telefono, se necessari ai fini dei provvedimenti di cui agli articoli 15 e 33–38 LEp, altrimenti solo le iniziali del nome e del cognome e il luogo di domicilio,
+  - 1<sup>bis</sup>.[^4] numero AVS, se la dichiarazione è trasmessa per via elettronica,
   - 2. data di nascita,
   - 3. sesso;
 - f. i dati di contatto del medico committente;
@@ -150,16 +153,19 @@ La dichiarazione di referti epidemiologici di medici, ospedali e altre istituzio
   - 3. probabile via di trasmissione e indicazioni sul rischio di trasmissione,
   - 4. data delle singole diagnosi,
   - 5. provvedimenti adottati,
-  - 6. nome e indirizzo della struttura interessata;
+  - 6. nome e indirizzo della struttura interessata,
+  - 7.[^5] numero d’identificazione delle imprese (IDI) e numero d’identificazione del Registro delle imprese e degli stabilimenti (numero RIS) della struttura interessata, se la dichiarazione è trasmessa per via elettronica;
 - c. i dati di contatto del medico, dell’ospedale, dell’organo dell’ospedale secondo l’articolo 12 capoverso 2 o dell’istituzione pubblica o privata del settore sanitario.
 
 ## Sezione 4: Trattamento delle dichiarazioni
 
 ###### Art. 10 Accettazione e controllo delle dichiarazioni
 
-<sup>1</sup> I medici cantonali sono preposti all’accettazione delle dichiarazioni secondo gli articoli 6–8. Controllano che le dichiarazioni siano complete e, se necessario, richiedono i dati necessari. Per l’esercito, il medico in capo è preposto all’accettazione e al controllo delle dichiarazioni.
+<sup>1</sup> I medici cantonali sono preposti all’accettazione delle dichiarazioni secondo gli articoli 6–9. Controllano che le dichiarazioni siano complete e, se necessario, richiedono i dati necessari. Per l’esercito, il medico in capo è preposto all’accettazione e al controllo delle dichiarazioni.[^6]
 
 <sup>2</sup> Se dopo il ricevimento della dichiarazione di referti delle analisi di laboratorio (art. 8) non è pervenuta alcuna dichiarazione di referti clinici (art. 6) il medico cantonale o il medico in capo dell’esercito la richiede. Chiede inoltre le dichiarazioni complementari di referti clinici (art. 7).
+
+<sup>3</sup> Se le dichiarazioni di cui agli articoli 6–8 sono trasmesse per via elettronica, l’UFSP controlla la correttezza del numero AVS.[^7]
 
 ###### Art. 11 Inoltro delle dichiarazioni
 
@@ -176,6 +182,10 @@ La dichiarazione di referti epidemiologici di medici, ospedali e altre istituzio
 <sup>3</sup> L’UFSP e i medici cantonali o il medico in capo dell’esercito assicurano il reciproco scambio di informazioni.
 
 <sup>4</sup> L’UFSP può incaricare i laboratori di fornire alle persone e alle istituzioni soggette all’obbligo di dichiarazione uno speciale modulo relativo al referto clinico con il risultato dell’analisi.
+
+<sup>5</sup> I medici trasmettono ai laboratori incaricati le informazioni di cui all’articolo 8 capoverso 1 lettera e.[^8]
+
+<sup>6</sup> I medici, gli ospedali e le altre istituzioni pubbliche o private del settore sanitario nonché i laboratori pubblici o privati devono cancellare i dati sulla persona in questione trattati elettronicamente per la dichiarazione non appena hanno adempiuto l’obbligo di dichiarazione.[^9]
 
 ###### Art. 13 Informazione concernente i provvedimenti di cui agli articoli 33–38 e 40 LEp
 
@@ -348,13 +358,13 @@ Gli istituti di pena provvedono in particolare affinché le persone in loro cust
 - c. abbiano accesso a mezzi e terapie appropriati alle esigenze e alla situazione per prevenire malattie trasmissibili sessualmente o attraverso il sangue, in particolare a preservativi, materiale da iniezione sterile e cure basate sulla prescrizione di stupefacenti;
 - d. abbiano accesso a cure mediche appropriate e a vaccinazioni secondo il piano nazionale di vaccinazione.
 
-###### Art. 31 Provvedimenti di prevenzione nei centri della Confederazione e negli alloggi collettivi cantonali per richiedenti l’asilo[^2]
+###### Art. 31 Provvedimenti di prevenzione nei centri della Confederazione e negli alloggi collettivi cantonali per richiedenti l’asilo[^10]
 
-<sup>1</sup> I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per richiedenti l’asilo devono garantire a tutte le persone in loro custodia l’accesso a provvedimenti di prevenzione appropriati. L’attuazione dei provvedimenti è commisurata ai rischi esistenti di infezione e di trasmissione.[^3]
+<sup>1</sup> I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per richiedenti l’asilo devono garantire a tutte le persone in loro custodia l’accesso a provvedimenti di prevenzione appropriati. L’attuazione dei provvedimenti è commisurata ai rischi esistenti di infezione e di trasmissione.[^11]
 
 <sup>2</sup>
 
-I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per richiedenti l’asilo provvedono in particolare affinché le persone in loro custodia:[^4]
+I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per richiedenti l’asilo provvedono in particolare affinché le persone in loro custodia:[^12]
 
 - a. dopo l’entrata nell’alloggio collettivo siano informate in tempo utile, in una lingua che sia loro comprensibile, sulle malattie infettive e sui possibili sintomi, in particolare HIV/Aids, su altre malattie trasmissibili sessualmente o attraverso il sangue e sulla tubercolosi nonché sull’accesso all’assistenza sanitaria;
 - b. ricevano mezzi appropriati per prevenire le malattie trasmissibili sessualmente o attraverso il sangue, in particolare preservativi;
@@ -362,7 +372,7 @@ I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali p
 
 <sup>3</sup> La Confederazione e i Cantoni coordinano l’attuazione dei provvedimenti di cui al capoverso 2. Con il coinvolgimento della Segreteria di Stato della migrazione (SEM) e delle autorità cantonali competenti, l’UFSP definisce le procedure tecniche e amministrative e verifica periodicamente l’efficacia dei provvedimenti di prevenzione.
 
-<sup>4</sup> L’UFSP emana d’intesa con la SEM raccomandazioni concernenti i provvedimenti di prevenzione nei centri della Confederazione e negli alloggi collettivi cantonali per richiedenti l’asilo. Mette altresì a disposizione il materiale informativo necessario.[^5]
+<sup>4</sup> L’UFSP emana d’intesa con la SEM raccomandazioni concernenti i provvedimenti di prevenzione nei centri della Confederazione e negli alloggi collettivi cantonali per richiedenti l’asilo. Mette altresì a disposizione il materiale informativo necessario.[^13]
 
 ## Sezione 2: Vaccinazioni
 
@@ -467,7 +477,7 @@ I medici che praticano vaccinazioni contro la febbre gialla necessitano di un’
 
 L’autorizzazione è rilasciata a chi:
 
-- a. possiede un diploma federale o estero riconosciuto di medico secondo la legge del 23 giugno 2006[^6] sulle professioni mediche (LPMed); e
+- a. possiede un diploma federale o estero riconosciuto di medico secondo la legge del 23 giugno 2006[^14] sulle professioni mediche (LPMed); e
 - b. possiede un titolo federale o estero riconosciuto di perfezionamento in medicina tropicale e di viaggio secondo la LPMed.
 
 ###### Art. 43 Eccezione
@@ -496,7 +506,7 @@ Per garantire una sufficiente disponibilità a livello regionale della vaccinazi
 
 ###### Art. 46 Portata dell’autorizzazione
 
-Il titolare dell’autorizzazione è abilitato a eseguire vaccinazioni contro la febbre gialla secondo l’allegato 7 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^7] (RSI).
+Il titolare dell’autorizzazione è abilitato a eseguire vaccinazioni contro la febbre gialla secondo l’allegato 7 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^15] (RSI).
 
 ###### Art. 47 Doveri del titolare dell’autorizzazione
 
@@ -504,7 +514,7 @@ Il titolare dell’autorizzazione è abilitato a eseguire vaccinazioni contro la
 
 Il titolare dell’autorizzazione a eseguire vaccinazioni contro la febbre gialla è tenuto a:
 
-- a. rilasciare il certificato internazionale di vaccinazione conforme al modello di cui all’allegato 6 RSI[^8], firmato e provvisto del timbro ufficiale;
+- a. rilasciare il certificato internazionale di vaccinazione conforme al modello di cui all’allegato 6 RSI[^16], firmato e provvisto del timbro ufficiale;
 - b. notificare all’UFSP qualunque cambiamento d’indirizzo e dell’attività.
 
 <sup>2</sup> L’UFSP informa del cambiamento d’indirizzo e dell’attività il medico cantonale competente.
@@ -529,7 +539,7 @@ I dati di contatto e l’itinerario che devono essere dichiarati al momento dell
 
 ###### Art. 50 Certificato di vaccinazione o di profilassi
 
-Per il certificato di vaccinazione o di profilassi occorre seguire il modello dell’allegato 6 RSI[^9].
+Per il certificato di vaccinazione o di profilassi occorre seguire il modello dell’allegato 6 RSI[^17].
 
 ###### Art. 51 Questionario sullo stato di salute
 
@@ -578,7 +588,7 @@ I Porti Renani Svizzeri sono tenuti ad approntare le risorse aziendali e di pers
 
 <sup>1</sup> Gli esercenti di aeroporti con traffico internazionale di linea e charter sono tenuti ad approntare le risorse aziendali e di personale necessarie all’attuazione dei provvedimenti di cui all’articolo 41 LEp. I provvedimenti preparatori sono adottati nel quadro delle possibilità dell’azienda.
 
-<sup>2</sup> Le risorse riportate all’allegato 1 B RSI[^10] devono essere approntate dagli aeroporti nazionali di Zurigo e Ginevra.
+<sup>2</sup> Le risorse riportate all’allegato 1 B RSI[^18] devono essere approntate dagli aeroporti nazionali di Zurigo e Ginevra.
 
 ###### Art. 57 Rete di aeroporti
 
@@ -665,62 +675,9 @@ Possono essere considerati con priorità in particolare:
 
 <sup>2</sup> I Cantoni si assumono i costi della distribuzione al loro interno.
 
-###### Art. 64a[^11] Assunzione dei costi delle vaccinazioni anti-COVID-19 effettuate dai farmacisti
+###### Art. 64a e 64b[^19]
 
-<sup>1</sup>
-
-La Confederazione assume i costi delle vaccinazioni anti-COVID-19 effettuate dai farmacisti sulle seguenti persone:
-
-- a. persone assicurate secondo l’articolo 3 della legge federale del 18 marzo 1994[^12] sull’assicurazione malattie (LAMal);
-- b. persone assicurate contro le malattie secondo la legge federale del 19 giugno 1992[^13] sull’assicurazione militare (LAM);
-- c.
-  persone non assicurate secondo l’articolo 3 LAMal né assicurate contro le malattie secondo la LAM, che però appartengono a una delle seguenti categorie:
-  - 1. persone che hanno domicilio o dimora abituale in Svizzera,
-  - 2. persone che esercitano un’attività lucrativa in Svizzera come frontalieri.
-
-<sup>2</sup>
-
-I farmacisti devono:
-
-- a. aver conseguito un certificato nel quadro del programma di formazione complementare FPH Vaccinazione e prelievo di sangue del 1° dicembre 2011[^14];
-- b. essere stati incaricati dal Cantone di effettuare vaccinazioni anti-COVID-19; e
-- c. adempiere le prescrizioni del Cantone sull’impiego del software prescritto per la fissazione degli appuntamenti, la registrazione dei dati, la documentazione e la stesura dei rapporti per il monitoraggio della vaccinazione.
-
-<sup>3</sup> La Confederazione assume un importo forfettario di 29 franchi per ogni vaccinazione effettuata secondo il capoverso 1.
-
-<sup>4</sup>
-
-Con l’importo di cui al capoverso 3 sono indennizzate tutte le prestazioni fornite in relazione alla vaccinazione, ovvero:
-
-- a. la somministrazione del vaccino;
-- b. la verifica dello stato vaccinale e l’anamnesi vaccinale;
-- c. la verifica delle controindicazioni;
-- d. la documentazione;
-- e. il rilascio dell’attestato di vaccinazione e del certificato di vaccinazione COVID‑19.
-
-<sup>5</sup> I farmacisti non possono addebitare alle persone vaccinate ulteriori costi nell’ambito della vaccinazione.
-
-###### Art. 64b[^15] Procedura per l’assunzione dei costi delle vaccinazioni anti‑COVID‑19 effettuate dai farmacisti
-
-<sup>1</sup>
-
-Alla fine dei mesi di marzo, giugno, settembre e dicembre, i farmacisti inviano all’autorità cantonale competente una fattura collettiva per le vaccinazioni che hanno effettuato nei due o tre mesi precedenti secondo l’articolo 64*a* capoverso 1. Sulla fattura devono essere indicati:
-
-- a. il numero di vaccinazioni effettuate nel periodo di fatturazione;
-- b. l’importo forfettario per ogni vaccinazione effettuata;
-- c. l’importo complessivo di tutte le vaccinazioni effettuate.
-
-<sup>2</sup> La fattura può comprendere soltanto le prestazioni fornite in relazione alle vaccinazioni. Deve essere trasmessa per via elettronica.
-
-<sup>3</sup> L’autorità cantonale competente controlla la plausibilità delle fatture in base alle dosi di vaccino distribuite nel Cantone, ne verifica la completezza e le trasmette per via elettronica all’istituzione comune di cui all’articolo 18 LAMal[^16] (istituzione comune) entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
-
-<sup>4</sup> L’istituzione comune invia all’UFSP, entro il ventesimo giorno lavorativo del mese successivo al periodo di fatturazione, una fattura per tutte le fatture pervenute dai Cantoni per le vaccinazioni effettuate secondo l’articolo 64*a* capoverso 1. L’UFSP versa all’istituzione comune l’importo fatturato entro 10 giorni lavorativi dal ricevimento della fattura.
-
-<sup>5</sup> L’istituzione comune versa ai farmacisti, entro cinque giorni lavorativi dal ricevimento del pagamento dell’UFSP, l’importo forfettario di cui all’articolo 64*a* capoverso 3 per ogni vaccinazione effettuata.
-
-<sup>6</sup> L’istituzione comune fattura trimestralmente all’UFSP le spese amministrative in base all’onere effettivo. L’aliquota oraria è di 95 franchi e comprende le spese salariali, le prestazioni sociali e le spese infrastrutturali. Le spese per eventuali revisioni e adeguamenti del sistema e gli interessi negativi non compresi nelle spese amministrative vengono rimborsati in base ai costi effettivi.
-
-###### Art. 64c[^17] Assunzione dei costi delle vaccinazioni anti-COVID-19 effettuate su persone senza assicurazione malattie secondo la LAMal o la LAM
+###### Art. 64c[^20] Assunzione dei costi delle vaccinazioni anti-COVID-19 effettuate su persone senza assicurazione malattie secondo la LAMal o la LAM
 
 <sup>1</sup>
 
@@ -729,7 +686,7 @@ La Confederazione assume i costi delle vaccinazioni anti-COVID-19 effettuate sul
 - a. persone che hanno domicilio o dimora abituale in Svizzera;
 - b. persone che esercitano un’attività lucrativa in Svizzera come frontalieri.
 
-<sup>2</sup> Assume i costi soltanto se le persone di cui al capoverso 1 non sono assicurate contro le malattie né secondo l’articolo 3 LAMal[^18] né secondo la LAM[^19].
+<sup>2</sup> Assume i costi soltanto se le persone di cui al capoverso 1 non sono assicurate contro le malattie né secondo l’articolo 3 della legge federale del 18 marzo 1994[^21] sull’assicurazione malattie (LAMal) né secondo la legge federale del 19 giugno 1992[^22] sull’assicurazione militare (LAM).
 
 <sup>3</sup>
 
@@ -744,7 +701,7 @@ Assume i seguenti importi forfettari per ogni vaccinazione effettuata secondo il
 
 - a. 20 franchi per le vaccinazioni effettuate in centri di vaccinazione, in ospedali o da équipe mobili;
 - b. 29 franchi per le vaccinazioni effettuate in studi medici;
-- c. 40.45 franchi per le vaccinazioni effettuate in studi medici a bambini di età inferiore agli 11 anni compiuti.
+- c. 40.45 franchi per le vaccinazioni effettuate in studi medici a bambini di età inferiore ai 12 anni compiuti.
 
 <sup>5</sup>
 
@@ -758,31 +715,62 @@ Con l’importo di cui al capoverso 4 sono indennizzate tutte le prestazioni for
 
 <sup>6</sup> I fornitori di prestazioni non possono addebitare alle persone vaccinate ulteriori costi nell’ambito della vaccinazione.
 
-<sup>7</sup> Alla procedura per l’assunzione dei costi si applica per analogia l’articolo 64*b*.
+###### Art. 64d[^23] Procedura per l’assunzione dei costi delle vaccinazioni anti‑COVID‑19
 
-###### Art. 64d[^20] Assunzione dei costi delle vaccinazioni anti-COVID-19 per la protezione indiretta di persone particolarmente a rischio
+<sup>1</sup>
 
-<sup>1</sup> La Confederazione assume i costi delle vaccinazioni anti-COVID-19, compresi i richiami, di persone che non sono particolarmente a rischio, ma la cui vaccinazione serve a proteggere indirettamente le persone particolarmente a rischio.
+Alla fine del mese di marzo 2024, i fornitori di prestazioni inviano all’autorità cantonale competente una fattura per le vaccinazioni che hanno effettuato nei mesi di gennaio, febbraio e marzo 2024 secondo l’articolo 64*c* capoversi 1–3 e, alla fine del mese di giugno 2024, inviano una fattura per le vaccinazioni che hanno effettuato nei mesi di aprile, maggio e giugno 2024. La fattura deve contenere le seguenti indicazioni:
 
-<sup>2</sup> L’articolo 64*c* capoversi 3–7 è applicabile.
+- a. il numero di vaccinazioni;
+- b. l’importo forfettario per ogni vaccinazione;
+- c. l’importo complessivo.
 
-###### Art. 64d<sup>bis</sup>[^21] Sistema di paganti in proprio per le vaccinazioni anti-COVID-19
+<sup>2</sup> La fattura può contenere soltanto indicazioni sulle prestazioni in relazione alle vaccinazioni effettuate. Deve essere trasmessa per via elettronica.
 
-<sup>1</sup> La Confederazione può mettere a disposizione dietro pagamento i vaccini acquistati per le vaccinazioni anti-COVID-19 secondo l’articolo 44 capoverso 1 LEp, compresi i richiami, per la vaccinazione delle persone secondo l’articolo 64*a* capoverso 1, se la consegna dei vaccini non è raccomandata dalle autorità e non serve per lottare contro le malattie trasmissibili. Se è garantita una disponibilità sufficiente per la vaccinazione delle persone di cui all’articolo 64*a* capoverso 1, la Confederazione può mettere i vaccini a disposizione di altre persone dietro pagamento.
+<sup>3</sup> L’autorità cantonale competente controlla la plausibilità delle fatture in base alle dosi di vaccino distribuite nel Cantone, ne verifica la completezza e le trasmette per via elettronica all’istituzione comune di cui all’articolo 18 LAMal[^24] (istituzione comune) entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
 
-<sup>2</sup> Le strutture di vaccinazione versano alla Confederazione un importo forfettario per il vaccino, la logistica, il materiale di vaccinazione e le spese amministrative supplementari. L’importo forfettario ammonta a 30 franchi per vaccinazione.
+<sup>4</sup> L’istituzione comune registra le fatture ricevute e invia all’UFSP, entro il ventesimo giorno lavorativo del mese successivo al periodo di fatturazione, una fattura collettiva. L’UFSP versa all’istituzione comune l’importo della fattura collettiva entro 10 giorni lavorativi dal ricevimento della fattura.
 
-<sup>3</sup> Alla fine dei mesi di marzo, giugno, settembre e dicembre, le strutture di vaccinazione inviano all’autorità cantonale competente un elenco delle vaccinazioni effettuate secondo il capoverso 1.
+<sup>5</sup> L’istituzione comune versa ai fornitori di prestazioni, entro cinque giorni lavorativi dal ricevimento del pagamento dell’UFSP, l’importo forfettario di cui all’articolo 64*c* capoverso 4 per ogni vaccinazione effettuata.
 
-<sup>4</sup> L’autorità cantonale competente controlla la plausibilità dell’elenco in base alle dosi distribuite alla struttura di vaccinazione, ne verifica la completezza e lo trasmette per via elettronica all’istituzione comune entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
+<sup>6</sup> L’istituzione comune fattura trimestralmente all’UFSP le spese amministrative in base all’onere effettivo. L’aliquota oraria è di 95 franchi, comprese le spese salariali, le prestazioni sociali e le spese infrastrutturali. Le spese per eventuali revisioni e adeguamenti del sistema e gli interessi negativi non compresi nelle spese amministrative vengono rimborsati in base ai costi effettivi.
 
-<sup>5</sup> L’istituzione comune invia alle strutture di vaccinazione, entro il ventesimo giorno lavorativo del mese successivo al periodo di fatturazione, una fattura per l’importo forfettario di cui al capoverso 2.
+###### Art. 64d<sup>bis</sup>[^25] Sistema di paganti in proprio per le vaccinazioni anti-COVID-19
 
-<sup>6</sup> Una volta ricevuti i pagamenti delle strutture di vaccinazione, versa trimestralmente alla Confederazione l’importo complessivo.
+<sup>1</sup>
 
-<sup>7</sup> L’UFSP rimborsa all’istituzione comune le spese amministrative conformemente all’articolo 64*b* capoverso 6.
+Se la consegna dei vaccini non è raccomandata dalle autorità e non serve per lottare contro le malattie trasmissibili, la Confederazione può mettere a disposizione dietro pagamento i vaccini acquistati per le vaccinazioni anti-COVID-19 secondo l’articolo 44 capoverso 1 LEp, compresi i richiami, per la vaccinazione delle persone indicate qui di seguito:
 
-###### Art. 64e[^22] Assunzione dei costi dei medicamenti impiegati per il trattamento ambulatoriale di pazienti affetti da COVID-19
+- a. persone assicurate secondo l’articolo 3 LAMal[^26];
+- b. persone assicurate contro le malattie secondo la LAM[^27];
+- c.
+  persone non assicurate secondo l’articolo 3 LAMal né assicurate contro le malattie secondo la LAM che:
+  - 1. hanno domicilio o dimora abituale in Svizzera, o
+  - 2. esercitano un’attività lucrativa in Svizzera come frontalieri.
+
+<sup>2</sup> Se per la vaccinazione delle persone di cui al capoverso 1 sono disponibili sufficienti vaccini, questi possono essere messi a disposizione di altre persone dietro pagamento.
+
+<sup>3</sup>
+
+I farmacisti che effettuano vaccinazioni di cui ai capoversi 1 e 2 devono:
+
+- a. aver conseguito un certificato nel quadro del programma di formazione complementare FPH Vaccinazione e prelievo di sangue del 1° dicembre 2011[^28] o avere una formazione equivalente in materia di vaccinazioni;
+- b. essere stati incaricati dal Cantone di effettuare vaccinazioni anti-COVID-19; e
+- c. adempiere le prescrizioni del Cantone sull’impiego del software prescritto per la fissazione degli appuntamenti, la registrazione dei dati, la documentazione e la stesura dei rapporti per il monitoraggio della vaccinazione.
+
+<sup>4</sup> Le strutture di vaccinazione versano alla Confederazione un importo forfettario di 30 franchi per vaccinazione per il vaccino, la logistica, il materiale di vaccinazione e le spese amministrative supplementari.
+
+<sup>5</sup> Alla fine dei mesi di marzo 2024 e giugno 2024 le strutture di vaccinazione inviano all’autorità cantonale competente un elenco delle vaccinazioni effettuate secondo i capoversi 1 e 2.
+
+<sup>6</sup> L’autorità cantonale competente controlla la plausibilità dell’elenco in base alle dosi distribuite alla struttura di vaccinazione, ne verifica la completezza e lo trasmette per via elettronica all’istituzione comune entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
+
+<sup>7</sup> L’istituzione comune invia alle strutture di vaccinazione, entro il ventesimo giorno lavorativo del mese successivo al periodo di fatturazione, una fattura per l’importo forfettario di cui al capoverso 4.
+
+<sup>8</sup> Una volta ricevuti i pagamenti delle strutture di vaccinazione, versa trimestralmente alla Confederazione l’importo complessivo.
+
+<sup>9</sup> L’UFSP rimborsa all’istituzione comune le spese amministrative conformemente all’articolo 64*d* capoverso 6.
+
+###### Art. 64e[^29] Assunzione dei costi dei medicamenti impiegati per il trattamento ambulatoriale di pazienti affetti da COVID-19
 
 <sup>1</sup> La Confederazione assume i costi dei medicamenti indicati nell’allegato alle condizioni ivi definite.
 
@@ -791,26 +779,26 @@ Con l’importo di cui al capoverso 4 sono indennizzate tutte le prestazioni for
 Il DFI può inserire ulteriori medicamenti nell’allegato, purché siano adempiute le seguenti condizioni:
 
 - a. sono impiegati per il trattamento ambulatoriale di pazienti affetti da COVID-19;
-- b. non figurano nell’elenco delle specialità secondo la LAMal[^23];
+- b. non figurano nell’elenco delle specialità secondo la LAMal[^30];
 - c. al fine di garantire l’approvvigionamento della popolazione con questi medicamenti, la Confederazione ha stipulato un contratto con il titolare dell’omologazione.
 
 <sup>3</sup> Ogni medicamento ha un valore contabile uniforme di 150 franchi.
 
-<sup>4</sup> In caso di consegna di un medicamento da parte di un farmacista autorizzato quale fornitore di prestazioni secondo la LAMal, la Confederazione assume in aggiunta 24 franchi per gli oneri associati alla consegna.[^24]
+<sup>4</sup> In caso di consegna di un medicamento da parte di un farmacista autorizzato quale fornitore di prestazioni secondo la LAMal, la Confederazione assume in aggiunta 24 franchi per gli oneri associati alla consegna.[^31]
 
 <sup>5</sup>
 
-La rimunerazione del valore contabile uniforme del medicamento di cui al capoverso 3 e degli oneri associati alla consegna di cui al capoverso 4 avviene secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal. Sono debitori della rimunerazione i seguenti assicuratori:[^25]
+La rimunerazione del valore contabile uniforme del medicamento di cui al capoverso 3 e degli oneri associati alla consegna di cui al capoverso 4 avviene secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal. Sono debitori della rimunerazione i seguenti assicuratori:[^32]
 
-- a. per le persone che dispongono di un’assicurazione obbligatoria delle cure me-dico-sanitarie secondo la LAMal, la cassa malati secondo l’articolo 2 della legge del 26 settembre 2014<sup>[^26]</sup> sulla vigilanza sull’assicurazione malattie presso la quale è assicurata la persona trattata;
+- a. per le persone che dispongono di un’assicurazione obbligatoria delle cure me-dico-sanitarie secondo la LAMal, la cassa malati secondo l’articolo 2 della legge del 26 settembre 2014<sup>[^33]</sup> sulla vigilanza sull’assicurazione malattie presso la quale è assicurata la persona trattata;
 - b. per le persone coperte contro malattia dall’assicurazione militare, l’assicurazione militare;
 - c. per le persone che non dispongono di un’assicurazione obbligatoria delle cure medico-sanitarie secondo la LAMal, l’istituzione comune di cui all’articolo 18 LAMal.
 
-###### Art. 64f [^27] Procedura di assunzione dei costi dei medicamenti impiegati per il trattamento ambulatoriale di pazienti affetti da COVID-19
+###### Art. 64f [^34] Procedura di assunzione dei costi dei medicamenti impiegati per il trattamento ambulatoriale di pazienti affetti da COVID-19
 
 <sup>1</sup> I fornitori di prestazioni inviano all’assicuratore competente la fattura per i costi di cui all’articolo 64*e* capoversi 3 e 4 per persona trattata di volta in volta o cumulando le prestazioni trimestralmente, al più tardi nove mesi dopo la fornitura delle prestazioni. La fattura può comprendere soltanto i costi di cui all’articolo 64*e* capoversi 3 e 4. L’invio avviene preferibilmente per via elettronica.
 
-<sup>2</sup> Gli assicuratori e l’istituzione comune controllano le fatture e verificano se il fornitore di prestazioni ha fatturato correttamente le prestazioni. Nell’elaborazione dei dati osservano gli articoli 84–84*b* LAMal[^28].
+<sup>2</sup> Gli assicuratori e l’istituzione comune controllano le fatture e verificano se il fornitore di prestazioni ha fatturato correttamente le prestazioni. Nell’elaborazione dei dati osservano gli articoli 84–84*b* LAMal[^35].
 
 <sup>3</sup> All’inizio di gennaio, aprile, luglio e ottobre comunicano all’UFSP il numero di confezioni di medicamenti che hanno rimunerato ai fornitori di prestazioni e l’importo rimunerato. Gli uffici esterni di revisione degli assicuratori verificano annualmente le comunicazioni e l’esistenza di opportuni controlli ai sensi del capoverso 2 e fanno rapporto all’UFSP. L’UFSP può esigere dagli assicuratori informazioni supplementari sugli importi rimunerati per fornitore di prestazioni.
 
@@ -820,81 +808,7 @@ La rimunerazione del valore contabile uniforme del medicamento di cui al capover
 
 <sup>6</sup> L’istituzione comune fattura trimestralmente all’UFSP le spese amministrative per la sua attività di assicuratore secondo l’articolo 64*e* capoverso 5 lettera c secondo l’onere. La tariffa oraria ammonta a 95 franchi e comprende le spese salariali, i contributi sociali e le spese infrastrutturali. Per le spese non incluse nelle spese amministrative per eventuali revisioni, adattamenti dei sistemi e interessi negativi sono rimunerati i costi effettivi.
 
-###### Art. 64g[^29] Assunzione dei costi delle vaccinazioni contro il vaiolo delle scimmie
-
-<sup>1</sup>
-
-La Confederazione assume i costi delle vaccinazioni contro il vaiolo delle scimmie effettuate sulle seguenti persone conformemente alle raccomandazioni dell’UFSP e della Commissione federale per le vaccinazioni del 1° settembre 2022[^30]:
-
-- a. persone assicurate secondo l’articolo 3 LAMal[^31];
-- b. persone assicurate contro le malattie secondo la LAM[^32];
-- c.
-  persone non assicurate secondo l’articolo 3 LAMal né assicurate contro le malattie secondo la LAM, che però appartengono a una delle seguenti categorie:
-  - 1. persone che hanno domicilio o dimora abituale in Svizzera,
-  - 2. persone che esercitano un’attività lucrativa in Svizzera come frontalieri.
-
-<sup>2</sup>
-
-Assume i costi soltanto se i fornitori di prestazioni:
-
-- a. sono stati incaricati dal Cantone di effettuare vaccinazioni contro il vaiolo delle scimmie; e
-- b. adempiono le prescrizioni del Cantone sull’impiego del software prescritto per la fissazione degli appuntamenti, la registrazione dei dati, la documentazione e la stesura dei rapporti per il monitoraggio della vaccinazione.
-
-<sup>3</sup> Per ogni vaccinazione effettuata secondo il capoverso 1, la Confederazione assume un importo forfettario di 40 franchi.
-
-<sup>4</sup> Con l’importo di cui al capoverso 3 sono indennizzate tutte le prestazioni fornite in relazione alla vaccinazione.
-
-<sup>5</sup> I fornitori di prestazioni non possono addebitare alle persone vaccinate ulteriori costi nell’ambito della vaccinazione.
-
-###### Art. 64h[^33] Procedura per l’assunzione dei costi delle vaccinazioni contro il vaiolo delle scimmie
-
-<sup>1</sup>
-
-Alla fine dei mesi di marzo, giugno, settembre e dicembre, i fornitori di prestazioni inviano all’autorità cantonale competente una fattura collettiva per le vaccinazioni che hanno effettuato nei tre mesi precedenti secondo l’articolo 64*g* capoverso 1. Sulla fattura devono essere indicati:
-
-- a. il numero di vaccinazioni effettuate nel periodo di fatturazione;
-- b. l’importo forfettario per ogni vaccinazione effettuata;
-- c. l’importo complessivo di tutte le vaccinazioni effettuate.
-
-<sup>2</sup> La fattura può comprendere soltanto le prestazioni fornite in relazione alle vaccinazioni. Deve essere trasmessa per via elettronica.
-
-<sup>3</sup> L’autorità cantonale competente controlla la plausibilità delle fatture in base alle dosi di vaccino distribuite nel Cantone, ne verifica la completezza e, dopo averle saldate, le trasmette per via elettronica all’UFSP entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
-
-<sup>4</sup> La Confederazione versa ai Cantoni, entro 20 giorni lavorativi dal ricevimento della fattura, l’importo forfettario di cui all’articolo 64*g* capoverso 3 per ogni vaccinazione effettuata.
-
-###### Art. 64i[^34] Assunzione dei costi dei medicamenti impiegati per il trattamento ambulatoriale o ospedaliero di pazienti affetti da vaiolo delle scimmie
-
-<sup>1</sup> La Confederazione assume i costi dei medicamenti di cui all’allegato 2 numero 1 soltanto se:
-
-sono adempiute le condizioni di cui all’allegato 2 numero 1; e
-
-i fornitori di prestazioni sono stati incaricati dal Cantone di effettuare il trattamento e di consegnare il medicamento.
-
-<sup>2</sup>
-
-Il DFI può inserire ulteriori medicamenti nell’allegato 2 numero 1, purché siano adempiute le seguenti condizioni:
-
-- a. sono impiegati per il trattamento ambulatoriale o ospedaliero di pazienti affetti da vaiolo delle scimmie;
-- b. non figurano nell’elenco delle specialità secondo la LAMal[^35];
-- c. al fine di garantire l’approvvigionamento della popolazione con questi medicamenti, la Confederazione ha stipulato un contratto con il titolare dell’omologazione.
-
-<sup>3</sup> In caso di consegna di un medicamento da parte di un farmacista autorizzato quale fornitore di prestazioni secondo la LAMal, la Confederazione assume 24 franchi per gli oneri associati alla consegna.
-
-###### Art. 64j[^36] Procedura per l’assunzione dei costi per la consegna di un medicamento contro il vaiolo delle scimmie da parte dei farmacisti
-
-<sup>1</sup>
-
-Alla fine dei mesi di marzo, giugno, settembre e dicembre, i farmacisti inviano all’autorità cantonale competente una fattura collettiva per le consegne che hanno effettuato nei tre mesi precedenti secondo l’articolo 64*i*capoverso 3. Sulla fattura devono essere indicati:
-
-- a. il numero di consegne effettuate nel periodo di fatturazione;
-- b. l’importo forfettario per ogni consegna effettuata;
-- c. l’importo complessivo di tutte le consegne effettuate.
-
-<sup>2</sup> La fattura può comprendere soltanto le prestazioni fornite in relazione alle consegne. Deve essere trasmessa per via elettronica.
-
-<sup>3</sup> L’autorità cantonale competente controlla la plausibilità delle fatture in base alle consegne effettuate nel Cantone, ne verifica la completezza e, dopo averle saldate, le trasmette per via elettronica all’UFSP entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
-
-<sup>4</sup> La Confederazione versa ai Cantoni l’importo dovuto entro 20 giorni lavorativi dal ricevimento delle fatture di cui al capoverso 3.
+###### Art. 64g a 64j[^36]
 
 ## Sezione 3: Trasporto di merci
 
@@ -1139,7 +1053,7 @@ Il sistema d’informazione si compone:
 
 ###### Art. 91 Registrazione dei dati nel sistema «dichiarazioni»
 
-<sup>1</sup> Nel sistema «dichiarazioni» l’UFSP registra tutti i dati rilevati secondo gli articoli 6–8 e comunicati all’UFSP.
+<sup>1</sup> Nel sistema «dichiarazioni» l’UFSP registra tutti i dati rilevati secondo gli articoli 6–9 e comunicati all’UFSP.[^43]
 
 <sup>2</sup> Può registrare anche i risultati delle indagini epidemiologiche (art. 17) e i dati sulla diagnostica di riferimento (art. 23 e 24).
 
@@ -1150,6 +1064,10 @@ I medici cantonali registrano nel sistema «dichiarazioni» i seguenti dati sull
 - a. i provvedimenti adottati per la prevenzione delle malattie trasmissibili e la lotta contro di esse (art. 13);
 - b. i risultati delle indagini epidemiologiche (art. 15);
 - c. le aggiunte e le modifiche dei dati di cui all’articolo 12.
+
+<sup>4</sup> Per identificare medici, ospedali e altre istituzioni pubbliche o private del settore sanitario nonché laboratori pubblici o privati soggetti all’obbligo di dichiarazione, il sistema «dichiarazioni» utilizza l’IDI del registro IDI e il numero RIS del Registro delle imprese e degli stabilimenti.[^44]
+
+<sup>5</sup> L’UFSP mette l’IDI e il numero RIS a disposizione delle persone soggette all’obbligo di dichiarazione.[^45]
 
 ###### Art. 92 Registrazione dei dati nel modulo «gestione dei contatti»
 
@@ -1183,7 +1101,7 @@ La registrazione dei dati di cui al capoverso 1 si effettua solo se le seguenti 
 Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti persone hanno accesso al sistema «dichiarazioni»:
 
 - a. i collaboratori della divisione Malattie trasmissibili dell’UFSP;
-- a<sup>bis</sup>.[^43] ...
+- a<sup>bis</sup>.[^46] ...
 - b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali.
 
 <sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel sistema «dichiarazioni».
@@ -1198,7 +1116,7 @@ Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguen
 
 - a. i collaboratori della Divisione malattie trasmissibili dell’UFSP;
 - b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali;
-- c.[^44] mediante procedura di richiamo: i collaboratori del Servizio sanitario coordinato e del Servizio medico militare.
+- c.[^47] mediante procedura di richiamo: i collaboratori del Servizio sanitario coordinato e del Servizio medico militare.
 
 <sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel modulo «gestione dei contatti».
 
@@ -1210,13 +1128,13 @@ Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguen
 
 <sup>2</sup> I diritti di accesso e i provvedimenti necessari a garantire la protezione dei dati devono essere stabiliti nell’ambito del mandato.
 
-###### Art. 96[^45] Sicurezza dei dati
+###### Art. 96[^48] Sicurezza dei dati
 
-Per garantire la sicurezza dei dati si applicano gli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^46] sulla protezione dei dati.
+Per garantire la sicurezza dei dati si applicano gli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^49] sulla protezione dei dati.
 
 ###### Art. 97 Verbalizzazione
 
-Gli accessi al sistema d’informazione sono costantemente verbalizzati. Le verbalizzazioni sono conservate per un anno. Le verbalizzazioni sono conservate per un anno separatamente dal sistema in cui sono trattati i dati personali.[^47]
+Gli accessi al sistema d’informazione sono costantemente verbalizzati. Le verbalizzazioni sono conservate per un anno. Le verbalizzazioni sono conservate per un anno separatamente dal sistema in cui sono trattati i dati personali.[^50]
 
 ###### Art. 98 Conservazione dei dati per l’identificazione delle persone
 
@@ -1284,7 +1202,7 @@ I Cantoni sorvegliano l’osservanza:
 
 <sup>1</sup> Le autorità esecutive cantonali e federali collaborano tra loro nell’ambito delle loro competenze, in particolare negli ambiti della preparazione, dell’informazione, dell’individuazione e della sorveglianza di malattie, dei provvedimenti nel trasporto internazionale di viaggiatori e della collaborazione internazionale.
 
-<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^48].
+<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^51].
 
 ###### Art. 104 Rapporto
 
@@ -1323,15 +1241,15 @@ L’UFSP collabora con le competenti autorità della Confederazione e dei Canton
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 20 novembre 2002[^49] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
-- 2. ordinanza del 27 aprile 2005[^50] sulla pandemia d’influenza;
-- 3. ordinanza del 17 giugno 1974[^51] concernente il Servizio sanitario di confine;
-- 4. ordinanza del DFI del 9 dicembre 2005[^52] concernente i provvedimenti del Servizio sanitario di confine;
-- 5. ordinanza del DFI del 15 dicembre 2003[^53] per impedire l’introduzione di malattie infettive emergenti;
-- 6. ordinanza del 22 dicembre 1976[^54] sulle vaccinazioni gratuite;
-- 7. ordinanza del 13 gennaio 1999[^55] sulla dichiarazione;
-- 8. ordinanza del 2 dicembre 1985[^56] concernente l’assegnazione di sussidi per la lotta contro le malattie;
-- 9. ordinanza del 17 giugno 1974[^57] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
+- 1. ordinanza del 20 novembre 2002[^52] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
+- 2. ordinanza del 27 aprile 2005[^53] sulla pandemia d’influenza;
+- 3. ordinanza del 17 giugno 1974[^54] concernente il Servizio sanitario di confine;
+- 4. ordinanza del DFI del 9 dicembre 2005[^55] concernente i provvedimenti del Servizio sanitario di confine;
+- 5. ordinanza del DFI del 15 dicembre 2003[^56] per impedire l’introduzione di malattie infettive emergenti;
+- 6. ordinanza del 22 dicembre 1976[^57] sulle vaccinazioni gratuite;
+- 7. ordinanza del 13 gennaio 1999[^58] sulla dichiarazione;
+- 8. ordinanza del 2 dicembre 1985[^59] concernente l’assegnazione di sussidi per la lotta contro le malattie;
+- 9. ordinanza del 17 giugno 1974[^60] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
 
 ###### Art. 108 Disposizioni transitorie
 
@@ -1339,9 +1257,7 @@ Sono abrogate le seguenti ordinanze:
 
 <sup>2</sup> Le precedenti autorizzazioni a eseguire vaccinazioni contro la febbre gialla rimangono valide fino alla scadenza, tuttavia al massimo due anni dall’entrata in vigore della presente ordinanza.
 
-###### Art. 108a[^58] Disposizioni transitorie relative alla modifica del 24 agosto 2022
-
-Le fatture collettive di cui all’articolo 64*h* capoverso 1 e 64*j* capoverso 1 devono essere trasmesse per la prima volta alle autorità cantonali competenti entro la fine di dicembre 2022.
+###### Art. 108a[^61]
 
 ###### Art. 109 Entrata in vigore
 
@@ -1371,7 +1287,7 @@ Allegato 1
 - 3.
   Assume i costi soltanto se i medicamenti sono:
   - a.
-    prescritti dai seguenti fornitori di prestazioni secondo la LAMal[^59]:
+    prescritti dai seguenti fornitori di prestazioni secondo la LAMal[^62]:
     - 1. medici,
     - 2. ospedali;
   - b.
@@ -1382,80 +1298,65 @@ Allegato 1
 
 Allegato 2
 
-(art. 64*i* cpv. 1 e 2)
-
-# Medicamenti impiegati per il trattamento ambulatoriale o ospedaliero di pazienti affetti da vaiolo delle scimmie
-
-- 1. La Confederazione assume i costi per i seguenti medicamenti impiegati per il trattamento ambulatoriale o ospedaliero di pazienti affetti da vaiolo delle scimmie:
-
-| Medicamento |
-|---|
-| Tecovirimat |
-
-- 2.
-  Assume i costi dei medicamenti soltanto per le persone che:
-  - a. sono sintomatiche; e
-  - b.
-    sono trattate come segue:
-    - 1. nel quadro dell’indicazione omologata, o
-    - 2. prima dell’omologazione del medicamento, ma applicando le raccomandazioni delle società specializzate responsabili e tenendo conto dei dati epidemiologici.
-
 [^1]: RS 818.101
-[^2]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^3]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^4]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^5]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^6]: RS 811.11
-[^7]: RS 0.818.103
-[^8]: RS 0.818.103
-[^9]: RS 0.818.103
-[^10]: RS 0.818.103
-[^11]: Introdotto dal n. I dell’O del 27 gen. 2021 (RU 2021 53). Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 al 31 dic. 2023 (RU 2022 835).
-[^12]: RS 832.10
-[^13]: RS 833.1
-[^14]: Consultabile su www.fphch.org/impfen-und-blutentnahme
-[^15]: Introdotto dal n. I dell’O del 27 gen. 2021 (RU 2021 53). Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 al 31 dic. 2023 (RU 2022 835).
-[^16]: RS 832.10
-[^17]: Introdotto dal n. I dell’O del 3 feb. 2021 (RU 2021 66). Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 al 31 dic. 2023 (RU 2022 835).
-[^18]: RS 832.10
-[^19]: RS 833.1
-[^20]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 648). Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 al 31 dic. 2023 (RU 2022 835).
-[^21]: Introdotto dal n. I dell’O del 10 giu. 2022 (RU 2022 345). Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 al 31 dic. 2023 (RU 2022 835).
-[^22]: Introdotto dal n. I dell’O del 16 feb. 2022 (Assunzione dei costi dei medicamenti COVID-19), in vigore dal 17 feb. 2022 (RU 2022 95).
-[^23]: RS 832.10
-[^24]: Nuovo testo giusta il n. I dell’O del 10 giu. 2022, in vigore dal 20 mag. 2022 (RU 2022 345).
-[^25]: Nuovo testo giusta il n. I dell’O del 10 giu. 2022, in vigore dal 20 mag. 2022 (RU 2022 345).
-[^26]: RS 832.12
-[^27]: Introdotto dal n. I dell’O del 16 feb. 2022 (Assunzione dei costi dei medicamenti COVID-19), in vigore dal 17 feb. 2022 (RU 2022 95).
-[^28]: RS 832.10
-[^29]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
-[^30]: Le raccomandazioni sono disponibili alla pagina web seguente: www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e pandemie > Insorgenze e epidemie attuali > Vaiolo delle scimmie.
-[^31]: RS 832.10
-[^32]: RS 833.1
-[^33]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
-[^34]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
+[^2]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^3]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^4]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^5]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^6]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^7]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^8]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^9]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^10]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^11]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^12]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^13]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^14]: RS 811.11
+[^15]: RS 0.818.103
+[^16]: RS 0.818.103
+[^17]: RS 0.818.103
+[^18]: RS 0.818.103
+[^19]: Introdotti dal n. I dell’O del 27 gen. 2021 (RU 2021 53). Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 al 31 dic. 2023 (RU 2022 835).
+[^20]: Introdotto dal n. I dell’O del 27 gen. 2021 (RU 2021 53). Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 al 30 giu. 2024 (RU 2023 791).
+[^21]: RS 832.10
+[^22]: RS 833.1
+[^23]: Introdotto dal n. I dell’O del 27 gen. 2021 (RU 2021 53). Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 al 30 giu. 2024 (RU 2023 791).
+[^24]: RS 832.10
+[^25]: Introdotto dal n. I dell’O del 10 giu. 2022 (RU 2022 345). Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 al 30 giu. 2024 (RU 2023 791).
+[^26]: RS 832.10
+[^27]: RS 833.1
+[^28]: Consultabile su: www.fphch.org > Fähigkeitsprogramme > Impfen und Blutentnahme.
+[^29]: Introdotto dal n. I dell’O del 16 feb. 2022 (Assunzione dei costi dei medicamenti COVID-19), in vigore dal 17 feb. 2022 (RU 2022 95).
+[^30]: RS 832.10
+[^31]: Nuovo testo giusta il n. I dell’O del 10 giu. 2022, in vigore dal 20 mag. 2022 (RU 2022 345).
+[^32]: Nuovo testo giusta il n. I dell’O del 10 giu. 2022, in vigore dal 20 mag. 2022 (RU 2022 345).
+[^33]: RS 832.12
+[^34]: Introdotto dal n. I dell’O del 16 feb. 2022 (Assunzione dei costi dei medicamenti COVID-19), in vigore dal 17 feb. 2022 (RU 2022 95).
 [^35]: RS 832.10
-[^36]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
+[^36]: Introdotti dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
 [^37]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modifica è tenuto conto in tutto il presente testo.
 [^38]: RS 0.818.61
 [^39]: RS 811.11
 [^40]: Nuovo testo giusta l’all. 2 n. II 108 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^41]: RS 510.911
 [^42]: Nuovo testo giusta l’all. n. 9 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
-[^43]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore fino al 30 giu. 2022 (RU 2020 4733). Abrogata dall’art. 6 dell’O del 30 mar. 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione, con effetto dal 1° apr. 2022 (RU 2022 207).
-[^44]: Nuovo testo giusta il n. II 3 dell’O del 23 set.2022, in vigore dal 1° gen. 2023 (RU 2022 570).
-[^45]: Nuovo testo giusta l’all. 2 n. II 108 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^46]: RS 235.11
-[^47]: Nuovo testo del per. giusta l’all. 2 n. II 108 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^48]: RS 0.818.103
-[^49]: [RU 2002 3902]
-[^50]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
-[^51]: [RU 1974 1103, 2003 4837]
-[^52]: [RU 2005 6643]
-[^53]: [RU 2003 4839, 2009 2805]
-[^54]: [RU 1976 2820]
-[^55]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
-[^56]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
-[^57]: [RU 1974 1106, 1991 370 all. n. 12]
-[^58]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
-[^59]: RS 832.10
+[^43]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^44]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^45]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 790).
+[^46]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore fino al 30 giu. 2022 (RU 2020 4733). Abrogata dall’art. 6 dell’O del 30 mar. 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione, con effetto dal 1° apr. 2022 (RU 2022 207).
+[^47]: Nuovo testo giusta il n. II 3 dell’O del 23 set.2022, in vigore dal 1° gen. 2023 (RU 2022 570).
+[^48]: Nuovo testo giusta l’all. 2 n. II 108 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^49]: RS 235.11
+[^50]: Nuovo testo del per. giusta l’all. 2 n. II 108 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^51]: RS 0.818.103
+[^52]: [RU 2002 3902]
+[^53]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
+[^54]: [RU 1974 1103, 2003 4837]
+[^55]: [RU 2005 6643]
+[^56]: [RU 2003 4839, 2009 2805]
+[^57]: [RU 1976 2820]
+[^58]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
+[^59]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
+[^60]: [RU 1974 1106, 1991 370 all. n. 12]
+[^61]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
+[^62]: RS 832.10
