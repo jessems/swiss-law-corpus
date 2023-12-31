@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20230101-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1*<br>*sur l’asile relative à la procédure
 
 (Ordonnance 1 sur l’asile, OA 1)
 
-du 11 août 1999 (État le 1<sup>er</sup> janvier 2023)
+du 11 août 1999 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -339,7 +339,7 @@ Les cantons désignent l’autorité auprès de laquelle la personne attribuée 
 
 ###### Art. 27 Préparation des décisions en matière d’asile par les cantons (art. 31, LAsi)
 
-<sup>1</sup> Le DFJP arrête les principes régissant la préparation des décisions en matière d'asile quant au fond et à l'organisation et réglemente l'échange d'informations entre le SEM et les cantons.[^73]
+<sup>1</sup> Le DFJP arrête les principes régissant la préparation des décisions en matière d’asile quant au fond et à l’organisation et réglemente l’échange d’informations entre le SEM et les cantons.[^73]
 
 <sup>2</sup> Lorsqu’un recours est interjeté contre une décision préparée par un canton et que le Tribunal administratif fédéral ordonne un échange d’écritures, le SEM peut demander l’avis du canton.[^74]
 
@@ -463,7 +463,7 @@ La qualité de réfugié n’est étendue au conjoint, au partenaire enregistré
 
 <sup>1</sup> Les conditions de résidence d’une personne qui a obtenu l’asile en Suisse sont réglementées par le canton auquel cette personne a, une fois entrée en Suisse, été attribuée en tant que requérant d’asile. Si, au cours de la procédure d’asile, ladite personne a, conformément à l’art. 22, al. 2, été attribuée par le SEM à un autre canton, la compétence en la matière revient à ce dernier.
 
-<sup>2</sup> ...[^111]
+<sup>2</sup> …[^111]
 
 ###### Art. 42[^112]
 
@@ -761,12 +761,12 @@ Annexe 3
 | Appenzell Rhodes-Intérieures | 0,2 | Schaffhouse | 1,0 |
 | Bâle-Campagne | 3,4 | Schwyz | 1,9 |
 | Bâle-Ville | 2,2 | Soleure | 3,2 |
-| Berne | 12,0 | Saint-Gall | 5,9 |
+| Berne | 11,9 | Saint-Gall | 6,0 |
 | Fribourg | 3,8 | Tessin | 4,0 |
 | Genève | 5,8 | Thurgovie | 3,3 |
 | Glaris | 0,5 | Uri | 0,4 |
 | Grisons | 2,3 | Vaud | 9,4 |
-| Jura | 0,9 | Valais | 4,0 |
+| Jura | 0,8 | Valais | 4,1 |
 | Lucerne | 4,8 | Zoug | 1,5 |
 | Neuchâtel | 2,0 | Zurich | 17,9 |
 
