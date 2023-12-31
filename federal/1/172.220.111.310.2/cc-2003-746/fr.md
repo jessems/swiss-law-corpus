@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire (O pers mil)"
 short: "O pers mil"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-746-20210101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-746-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DDPS<br>sur le personnel militaire
 
 (O pers mil)
 
-du 9 décembre 2003 (État le 1<sup>er</sup> janvier 2021)
+du 9 décembre 2003 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),<br>en accord avec le Département fédéral des finances (DFF),
 
@@ -561,23 +561,23 @@ Appendice 1
 
 |  |  | Fr. |
 |---|---|---|
-| 1 | Les indemnités pour logement au lieu de travail versées |  |
-| 1.1 | – selon les art. 22, al. 1, et 28, al. 1, s’élèvent, pour les dépenses effectives (montant de la facture ou contrat de location, place de parc incluse), à un montant mensuel de: | <br><br>1000.— |
-| 1.2 | – selon l’art. 22, al. 4, s’élèvent à un forfait mensuel de: | 100.— |
-| 2 | Les indemnités versées selon les art. 23, 27, al. 2, et 28, al. 2, pour chaque nuitée en cas de logement en caserne ou dans d’autres bâtiments de la Confédération, s’élèvent à: | <br><br>15.50 |
+| 1 | Les indemnités pour logement au lieu du travail versées |  |
+| 1.1 | – selon les art. 22, al. 1, et 28, al. 1, s’élèvent, pour les dépenses effectives (montant de la facture ou contrat de location, place de parc incluse), à un montant mensuel de: | <br><br>1100.— |
+| 1.2 | – selon l’art. 22, al. 4, s’élèvent à un forfait mensuel de: | 110.— |
+| 2 | Les indemnités versées selon les art. 23, 27, al. 2, et 28, al. 2, pour chaque nuitée en cas de logement en caserne ou dans d’autres bâtiments de la Confédération, s’élèvent à: | 17.— |
 | 3 | Les indemnités pour les repas versées |  |
-| 3.1 | – selon l’art. 24, pour le travail de nuit, s’élèvent à: | 15.50 |
-| 3.2 | – selon les art. 24*a*, 27, al. 2<sup>bis</sup>, et 28, al. 3<sup>bis</sup>, pour le travail tôt le matin ou tard le soir sur le lieu de travail, s’élèvent, |  |
-|  | – si les repas peuvent être pris à la troupe, |  |
+| 3.1 | – selon l’art. 24, pour le travail de nuit, s’élèvent à: | 17.— |
+| 3.2 | – selon les art. 24*a*, 27, al. 2<sup>bis</sup>, et 28 al. 3<sup>bis</sup>, pour le travail tôt le matin ou tard le soir sur le lieu de travail, s’élèvent, |  |
+|  | – si les repas peuvent être pris à troupe, |  |
 |  | – pour le déjeuner, à: | 7.— |
 |  | – pour le souper, à: | 10.— |
 |  | – si les repas ne peuvent pas être pris à la troupe, |  |
-|  | – pour le déjeuner, à: | 14.— |
-|  | – pour le souper, à: | 27.50 |
+|  | – pour le déjeuner, à: | 15.— |
+|  | – pour le souper, à: | 30.— |
 | 3.3 | – selon l’art. 22*a*, al. 2, pour un hébergement à demeure en caserne ou dans d’autres bâtiments de la Confédération, s’élèvent, |  |
-| [tab] | – pour le déjeuner, à: | [tab]14.— |
-| [tab] | – pour le souper, à: | [tab]27.50 |
-| 4 | L’indemnité versée selon l’art. 26, al. 1, pour l’utilisation de véhicules privés à des fins de service, s’élève à un montant forfaitaire annuel de: | <br>5040.— |
+| [tab] | – pour le déjeuner, à: | 15.— |
+| [tab] | – pour le souper, à: | 30.— |
+| 4 | L’indemnité versée selon l’art. 26, al. 1, pour l’utilisation de véhicules privés à des fins de service, s’élève à un montant forfaitaire annuel de | 5040.— |
 
 Appendice 2
 
@@ -605,7 +605,7 @@ Appendice 2
 [^8]: Nouvelle teneur selon le ch. I de l’O du DDPS du 24 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4167).
 [^9]: Nouvelle teneur selon le ch. I de l’O du DDPS du 7 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5027).
 [^10]: RS 412.10
-[^11]: RS 512.271
+[^11]: [RO 2003 4711;20045043;20062401;20111385.RO2022213art.21].Voiractuellementl’Odu18mars2022(RS512.271).
 [^12]: Nouvelle teneur selon le ch. I de l’O du DDPS du 7 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5027).
 [^13]: RS 412.10
 [^14]: Nouvelle teneur selon le ch. I de l’O du DDPS du 7 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5027).
@@ -621,7 +621,7 @@ Appendice 2
 [^24]: RS 414.131.1
 [^25]: Nouvelle teneur selon le ch. I de l’O du DDPS du 24 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4167).
 [^26]: Introduit par le ch. I de l’O du DDPS du 24 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4167).
-[^27]: RS 512.271.1
+[^27]: [RO 2003 5103; 2004 5045; 2006 2667; 2015 5027 annexe; 2016 2835. RO 2022 214 art. 52]. Voir actuellement l’O du DDPS du 21 mars 2022 (RS 512.271.1).
 [^28]: RS 512.413
 [^29]: Nouvelle teneur selon le ch. I de l’O du DDPS du 7 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5027).
 [^30]: Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7269).
