@@ -3,919 +3,388 @@ jurisdiction: "AI"
 number: "173.810"
 title: "Verordnung über die Gebühren der Gerichte"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/232796/de"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/173.810/versions/2244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1373"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Appenzell Innerrhoden
 
 173.810
 
 Verordnung über die Gebühren der Gerichte
+
 (GGV)
-vom 1. Oktober 2001 (Stand 1. Dezember 2014)
+
+vom 01.10.2001 (Stand 01.01.2024)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 45 Abs. 4 des Gerichtsorganisationsgesetzes vom 25. April
-2010 (GOG), *
+
+gestützt auf Art. 45 Abs. 4 des Gerichtsorganisationsgesetzes vom 25. April 2010 (GOG), \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# I. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Dieser Tarif gilt für die amtlichen Kosten des Verfahrens vor Vermittler,
-Schlichtungsstellen und Gerichten. *
-1
+<sup>1</sup> Dieser Tarif gilt für die amtlichen Kosten des Verfahrens vor Vermittler, Schlichtungsstellen und Gerichten. \*
 
-2
+<sup>2</sup> Er regelt die Entschädigung an Dritte.
 
-Er regelt die Entschädigung an Dritte.
+<sup>3</sup> Durch die Bundesgesetzgebung festgesetzte Gebühren bleiben vorbehalten.
 
-Durch die Bundesgesetzgebung festgesetzte Gebühren bleiben vorbehalten.
-3
+<sup>4</sup> Die in diesem Tarif genannten Beträge lauten auf Schweizer Franken. \*
 
-Art. 2
+###### Art. 2 Bemessung
 
-Bemessung
+<sup>1</sup> Enthält dieser Tarif einen Mindest- und einen Höchstansatz, so werden bei der Bestimmung der Gebühr die Art des Falls, die finanziellen Interessen der Beteiligten, die Umtriebe, die Vermögensverhältnisse des Kostenpflichtigen und die Art der Prozessführung der Beteiligten berücksichtigt.
 
-Enthält dieser Tarif einen Mindest- und einen Höchstansatz, so werden bei
-der Bestimmung der Gebühr die Art des Falls, die finanziellen Interessen der
-Beteiligten, die Umtriebe, die Vermögensverhältnisse des Kostenpflichtigen
-und die Art der Prozessführung der Beteiligten berücksichtigt.
-1
+<sup>2</sup> Wenn der Aufwand mit der Bearbeitung oder die Schwierigkeiten des Falls aussergewöhnlich gross sind, kann die Gebühr innerhalb des Rahmens von Art. 45 des Gerichtsorganisationsgesetzes vom 25. April 2010 (GOG) bis auf das Vierfache erhöht werden. \*
 
-Art. 3
+###### Art. 3 Kostenvorschuss
 
-Kostenvorschuss
+<sup>1</sup> Die mutmasslichen amtlichen Kosten sind durch die Partei, welche eine Prozesshandlung anbegehrt, zu bevorschussen. Der Kostenvorschuss darf die Streitwertgrenze nicht überschreiten.
 
-Die mutmasslichen amtlichen Kosten sind durch die Partei, welche eine
-Prozesshandlung anbegehrt, zu bevorschussen. Der Kostenvorschuss darf
-die Streitwertgrenze nicht überschreiten.
-1
+<sup>2</sup> Die Kosten eines allfälligen Beweisverfahrens hat der Beweisführer vorzuschiessen.
 
-Die Kosten eines allfälligen Beweisverfahrens hat der Beweisführer vorzuschiessen.
-2
+<sup>3</sup> Im erstinstanzlichen Strafprozess finden Abs. 1 und 2 grundsätzlich keine Anwendung. \*
 
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 4 Kostenspruch
 
-1
+<sup>1</sup> Der Kostenspruch ist Bestandteil einer Verfügung oder eines Entscheids und umfasst die Entscheidgebühr und allfällige zusätzliche Gerichtskosten.
 
-173.810
+<sup>2</sup> Werden einem am Verfahren nicht beteiligten Dritten Kosten auferlegt oder eine beanspruchte Entschädigung verweigert, so ist ihm vor Erlass des Kostenspruchs Gelegenheit zur Stellungnahme zu geben.
 
-Kanton Appenzell Innerrhoden
+###### Art. 5 Fälligkeit
 
-Im erstinstanzlichen Strafprozess finden Abs. 1 und 2 grundsätzlich keine
-Anwendung. *
-3
+<sup>1</sup> Die Kosten werden mit Rechtskraft des zugrundeliegenden Entscheids fällig. \*
 
-Art. 4
+<sup>2</sup> Ein allfälliger Überschuss aus dem geleisteten Kostenvorschuss wird nach Rechtskraft des zugrundeliegenden Entscheides zurückerstattet.
 
-Kostenspruch
+###### Art. 6 Verzugszins
 
-Der Kostenspruch ist Bestandteil einer Verfügung oder eines Entscheids
-und umfasst die Entscheidgebühr und allfällige zusätzliche Gerichtskosten.
-1
+<sup>1</sup> Für amtliche Kosten nach diesem Tarif, die aufgrund eines rechtskräftigen Entscheids geschuldet werden, wird im Betreibungsfall zusätzlich ein Verzugszins von 5% ab Fälligkeit berechnet.
 
-Werden einem am Verfahren nicht beteiligten Dritten Kosten auferlegt oder
-eine beanspruchte Entschädigung verweigert, so ist ihm vor Erlass des
-Kostenspruchs Gelegenheit zur Stellungnahme zu geben.
-2
+# II. Schlichtungsbehörden \*
 
-Art. 5
+###### Art. 7 Vermittler und Schlichtungsstellen \*
 
-Fälligkeit
+<sup>1</sup>
 
-Die Kosten werden mit Rechnungsstellung bzw. mit Rechtskraft des zugrundeliegenden Entscheides fällig.
-1
+- a) \* …
+- b) \* Erteilung einer Klagebewilligung:
+- c) \* Urteilsvorschlag oder Entscheid:
+- d) \* Kosten bei Einigung, Rückzug oder Säumnis:
 
-Ein allfälliger Überschuss aus dem geleisteten Kostenvorschuss wird nach
-Rechtskraft des zugrundeliegenden Entscheides zurückerstattet.
-2
+###### Art. 8 \* … \*
 
-Art. 6
+# III. Entscheidgebühren der Gerichte
 
-Verzugszins
+###### Art. 9 Entscheidgebühr
 
-Für amtliche Kosten nach diesem Tarif, die aufgrund eines rechtskräftigen
-Entscheids geschuldet werden, wird im Betreibungsfall zusätzlich ein Verzugszins von 5% ab Fälligkeit berechnet.
-1
+<sup>1</sup> Die Entscheidgebühr wird für schriftlich eröffnete Entscheide erhoben.
 
-II. Schlichtungsbehörden *
-Art. 7
+###### Art. 10 Bezirksgerichtspräsident oder Einzelrichter \*
 
-Vermittler und Schlichtungsstellen *
+<sup>1</sup>
 
-1
+- a) \* Endentscheid und Zwischenentscheid:
+- b) \* Prozessleitende Verfügung und Summarentscheid:
 
-a)
-b)
-c)
-d)
-Art. 8
+###### Art. 11 \* Bezirksgericht als Kollegialgericht in Zivilsachen \*
 
-Vorstand:
-Erteilung einer Klagebewilligung:
-Urteilsvorschlag oder Entscheid:
-Kosten bei Einigung, Rückzug oder Säumnis:
+<sup>1</sup>
 
-50.-- bis 300.-20.-- bis 100.-50.-- bis 500.-50.-- bis 200.--
+- a) \* Endentscheid und Zwischenentscheid:
+- b) \* Prozessleitende Verfügung (Kollegialgericht):
+- c) \* Prozessleitende Verfügung, vorsorgliche Massnahmen (Verfahrensleitung):
 
-Schlichtungsstellen *
+###### Art. 11<sup>bis</sup> \* Bezirksgericht als Kollegialgericht in Strafsachen
 
-1
+<sup>1</sup>
 
-a)
-2
+- a) Urteil:
+- b) Beschluss:
+- c) Verfügung (Verfahrensleitung):
 
-Mutwillige Prozessführung:
+###### Art. 12 Kantonsgerichtspräsident oder Einzelrichter \*
 
-50.-- bis 500.--
+<sup>1</sup>
 
-Kanton Appenzell Innerrhoden
+- a) \* Endentscheid und Zwischenentscheid:
+- b) \* Prozessleitende Verfügung, vorsorgliche Massnahmen:
 
-173.810
+###### Art. 13 \* Kantonsgericht als Kollegialgericht in Zivilsachen \*
 
-III. Entscheidgebühren der Gerichte
-Art. 9
-1
+<sup>1</sup>
 
-Entscheidgebühr
+- a) \* Endentscheid und Zwischenentscheid:
+- b) \* Prozessleitende Verfügung (Kollegialgericht):
+- c) \* Prozessleitende Verfügung, vorsorgliche Massnahmen (Verfahrensleitung):
 
-Die Entscheidgebühr wird für schriftlich eröffnete Entscheide erhoben.
+###### Art. 13<sup>bis</sup> \* Kantonsgericht als Kollegialgericht in Strafsachen
 
-Art. 10
+<sup>1</sup>
 
-Bezirksgerichtspräsident
+- a) Urteil:
+- b) Beschluss:
+- c) Verfügung (Verfahrensleitung):
 
-1
+###### Art. 13<sup>ter</sup> \* Kantonsgericht als Kollegialgericht in Verwaltungssachen
 
-a)
-b) *
+<sup>1</sup>
 
-Zwischenentscheid:
-Endentscheid:
+- a) Endentscheid:
+- b) Zwischenentscheid, verfahrensleitende Verfügung:
+- c) Zwischenentscheid, verfahrensleitende Verfügung, Abschreibungsverfügung (Verfahrensleitung):
 
-Art. 11 *
+###### Art. 14 \* …
 
-50.-- bis 2'000.-50.-- bis 3'000.--
+###### Art. 15 \* Gebührenerhöhung
 
-Bezirksgericht, Abteilung, Kommission
+<sup>1</sup> Die Gebühren für Zwischen- und Endentscheide werden abhängig vom Streitwert innerhalb des Rahmens von Art. 45 GOG wie folgt erhöht: \*
 
-1
+- a) \* bei einem Streitwert über 50'000.-- bis 100'000.-- auf höchstens 200%
+- b) \* bei einem Streitwert über 100'000.-- bis 250'000.-- auf höchstens 300%
+- c) \* bei einem Streitwert von je weiteren 250'000.-- je weitere 100%
 
-a)
-b)
-c)
+<sup>2</sup> Eine weitere Erhöhung nach Art. 2 Abs. 2 bleibt vorbehalten. \*
 
-Zwischenentscheid:
-Präsidialentscheid:
-Endentscheid:
+###### Art. 16 \* Kostenermässigung
 
-Art. 12
+<sup>1</sup> Die amtlichen Kosten werden grundsätzlich um einen Drittel ermässigt, wenn bei Entscheiden keine Begründung erfolgt. In Ausnahmefällen, namentlich dann, wenn die Begründung einen ausserordentlich grossen Aufwand verursachen würde, kann die Kostenermässigung über den Drittel hinaus erhöht werden.
 
-50.-- bis 8'000.-100.-- bis 3'000.-200.-- bis 15'000.--
+<sup>2</sup> Wenn die Umstände es rechtfertigen, kann auf das Erheben von Kosten verzichtet werden. \*
 
-Kantonsgerichtspräsident *
+###### Art. 17 Ausnahmen bei kostenlosen Verfahren
 
-1
+<sup>1</sup>
 
-a)
-b)
+- a) Leichtsinnige oder mutwillige Prozessführung:
 
-Zwischenentscheid:
-Endentscheid:
+# IV. Zusätzliche Gerichtskosten
 
-Art. 13 *
+###### Art. 18 Beweiserhebung
 
-50.-- bis 3'000.-100.-- bis 5'000.--
+<sup>1</sup> Die Kosten für mitwirkende Dritte werden entsprechend den nachfolgenden Bestimmungen tatsächlich ausgerichteten Entschädigungen belastet.
 
-Kantonsgericht, Abteilung, Kommission
+###### Art. 19 a. Zeugen und Auskunftspersonen
 
-1
+<sup>1</sup> Zeitaufwand:
 
-a)
-b)
-c)
+- a) \* bis vier Stunden:
+- b) \* über vier Stunden:
 
-Zwischenentscheid:
-Präsidialentscheid
-Endentscheid
+<sup>2</sup> Die Entschädigung kann bis zur Höhe des Verdienstausfalls erhöht werden. \*
 
-Art. 14 *
+<sup>3</sup> Für ausgewiesene Spesen wird das Reglement über Spesen und weitere Vergütungen vom 21. November 2017 sachgemäss angewendet. \*
 
-100.-- bis 10'000.-200.-- bis 5'000.-300.-- bis 20'000.--
+###### Art. 20 b. Sachverständige sowie Übersetzer \*
 
-Schiedsgericht nach KVG
+<sup>1</sup> Sachverständige sowie Übersetzer werden grundsätzlich nach branchenüblichen Tarifen entschädigt. \*
 
-1
+<sup>2</sup> Die Spesen werden wie bei den Zeugen entschädigt. \*
 
-a)
-b)
-c)
+###### Art. 21 \* …
 
-Zwischenentscheid:
-Präsidialentscheid:
-Endentscheid:
+###### Art. 22 c. Übrige \*
 
-100.-- bis 3'000.-200.-- bis 4'000.-300.-- bis 15'000.-3
+<sup>1</sup> Dritte, die auf Anordnung des Richters am Verfahren mitwirken, erhalten die gleiche Entschädigung wie Zeugen. \*
 
-173.810
-Art. 15 *
+###### Art. 23 \* …
 
-Kanton Appenzell Innerrhoden
-Gebührenerhöhung
+###### Art. 24 Amtliche Veröffentlichung
 
-Die Gebühren können in besonders aufwendigen Verfahren oder bei Streitwerten über Fr. 1 Mio. bis höchstens zum Vierfachen der oberen Rahmenwerte dieser Verordnung erhöht werden, soweit dadurch nicht ein offensichtliches Missverhältnis zum tatsächlichen Aufwand des Gerichts entsteht.
-1
+<sup>1</sup> Die Kosten der amtlichen Veröffentlichung werden nach dem Insertionstarif des Publikationsorgans berechnet.
 
-Art. 16 *
+# V. Kanzleigebühren
 
-Kostenermässigung
+###### Art. 25 Grundsatz
 
-Die amtlichen Kosten werden grundsätzlich um einen Drittel ermässigt,
-wenn bei Entscheiden keine Begründung erfolgt. In Ausnahmefällen, namentlich dann, wenn die Begründung einen ausserordentlich grossen Aufwand verursachen würde, kann die Kostenermässigung über den Drittel hinaus erhöht werden.
-1
+<sup>1</sup> Kanzleigebühren werden für Leistungen erhoben, die nicht Bestandteil des ordentlichen Geschäftsganges eines Verfahrens sind.
 
-Art. 17
+###### Art. 26 \* Gebührenpflichtige Verrichtungen
 
-Ausnahmen bei kostenlosen Verfahren
+<sup>1</sup> Es werden folgende Gebühren erhoben:
 
-1
+- a) Vollstreckbarkeitsbescheinigung:
+- b) Weitere Bescheinigungen:
+- c) \* Ausfertigung, Abschrift oder Auszug von Schriftstücken pro Seite:
+- d) \* Kopien
+  -  Fotokopien bis 5 Kopien je Kopie
+  -  für jede weitere Kopie
+  -  Datenträger
+  -  Bereitstellung der Daten pro Stunde
+- e) \* Einsichtgabe in Akten an Gesuchsteller ohne Parteistellung:
 
-a)
+<sup>2</sup> … \*
 
-Leichtsinnige oder mutwillige Prozessführung:
+# VI. Schlussbestimmung
 
-100.-- bis 2'000.--
+###### Art. 27 \* …
 
-IV. Zusätzliche Gerichtskosten
-Art. 18
+###### Art. 27<sup>bis</sup> \* Übergangsbestimmungen
 
-Beweiserhebung
+<sup>1</sup> Auf Verfahren, die im Zeitpunkt des Inkrafttretens der Revision dieser Verordnung vom 23. Oktober 2023 vor einer Gerichtsinstanz hängig sind, wird vor dieser Gerichtsinstanz die vor dem Inkrafttreten der Änderung gültige Fassung dieser Verordnung angewendet.
 
-Die Kosten für mitwirkende Dritte werden entsprechend den nachfolgenden
-Bestimmungen tatsächlich ausgerichteten Entschädigungen belastet.
-1
-
-Art. 19
-1
-
-a. Zeugen und Auskunftspersonen
-
-Zeitaufwand:
-
-a) *
-b) *
-
-bis vier Stunden:
-über vier Stunden:
-
-bis 200.-bis 400.--
-
-In Zivilstreitigkeiten kann die Entschädigung bis zur Höhe des Verdienstausfalles erhöht werden.
-2
-
-Spesen: Angemessene Entschädigung für Reisekosten sowie notwendige
-auswärtige Verpflegung und Unterkunft. Der Nachweis weiterer notwendiger
-Auslagen bleibt vorbehalten.
-3
-
-4
-
-Kanton Appenzell Innerrhoden
-Art. 20
-
-173.810
-
-b. Sachverständige
-
-Die Entschädigung wird nach der geleisteten Arbeit und der Bedeutung der
-Streitsache durch das Gericht festgelegt.
-1
-
-Art. 21 *
-
-c. Übersetzer
-
-1
-
-a)
-
-Pro Stunde Zeitaufwand und Spesenentschädigung
-wie bei Zeugen:
-
-50.-- bis 100.--
-
-In Zivilstreitigkeiten kann die Entschädigung bis zur Höhe des Verdienstausfalls erhöht werden.
-2
-
-Art. 22
-
-d. Übrige
-
-Dritte, die auf Anordnung des Richters eine Urkunde herausgeben, einen
-Augenschein oder die Untersuchung Sachverständiger dulden usw., erhalten die gleiche Entschädigung wie Zeugen.
-1
-
-Art. 23
-1
-
-Fristverlängerung
-
-Die Kosten für die Verlängerung einer richterlichen Frist betragen Fr. 25.--.
-
-Art. 24
-
-Amtliche Veröffentlichung
-
-Die Kosten der amtlichen Veröffentlichung werden nach dem Insertionstarif
-des Publikationsorgans berechnet.
-1
-
-V. Kanzleigebühren
-Art. 25
-
-Grundsatz
-
-Kanzleigebühren werden für Leistungen erhoben, die nicht Bestandteil des
-ordentlichen Geschäftsganges eines Verfahrens sind.
-1
-
-Art. 26 *
-1
-
-Gebührenpflichtige Verrichtungen
-
-Es werden folgende Gebühren erhoben:
-
-a)
-
-Vollstreckbarkeitsbescheinigung:
-
-25.-5
-
-173.810
-b)
-c)
-
-Kanton Appenzell Innerrhoden
-
-Weitere Bescheinigungen:
-10.-- bis 100.-Ausfertigung, Abschrift oder Auszug von Schriftstücken
-pro Seite:
-4.--
-
-Im Übrigen gelten die allgemeinen Gebührenbestimmungen der Verordnung über die Gebühren der kantonalen Verwaltung sinngemäss.
-2
-
-VI. Schlussbestimmung
-Art. 27 *
-
-…
-
-Art. 28
-
-Inkrafttreten
-
-1
-
-6
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
-
-173.810
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-01.10.2001
-
-01.10.2001
-
-Erlass
-
-Erstfassung
-
--
-
-18.11.2002
-
-18.11.2002
-
-Art. 10 Abs. 1, b)
-
-geändert
-
--
-
-18.11.2002
-
-18.11.2002
-
-Art. 11
-
-geändert
-
--
-
-18.11.2002
-
-18.11.2002
-
-Art. 12
-
-Titel geändert
-
--
-
-18.11.2002
-
-18.11.2002
-
-Art. 13
-
-geändert
-
--
-
-18.11.2002
-
-18.11.2002
-
-Art. 14
-
-geändert
-
--
-
-18.11.2002
-
-18.11.2002
-
-Art. 16
-
-geändert
-
--
-
-23.06.2003
-
-23.06.2003
-
-Ingress
-
-geändert
-
--
-
-23.06.2003
-
-23.06.2003
-
-Art. 27
-
-aufgehoben
-
--
-
-28.03.2011
-
-28.03.2011
-
-Ingress
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 1 Abs. 1
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 3 Abs. 3
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Titel II.
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 7
-
-Titel geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 8
-
-Titel geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 11
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 13
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 14
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 15
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 16
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 19 Abs. 1, a)
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 19 Abs. 1, b)
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 21
-
-geändert
-
--
-
-28.03.2011
-
-28.03.2011
-
-Art. 26
-
-geändert
-
--
-
-01.12.2014
-
-01.12.2014
-
-Ingress
-
-geändert
-
--
-
-7
-
-173.810
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-01.10.2001
-
-01.10.2001
-
-Erstfassung
-
--
-
-Ingress
-
-23.06.2003
-
-23.06.2003
-
-geändert
-
--
-
-Ingress
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Ingress
-
-01.12.2014
-
-01.12.2014
-
-geändert
-
--
-
-Art. 1 Abs. 1
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 3 Abs. 3
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Titel II.
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 7
-
-28.03.2011
-
-28.03.2011
-
-Titel geändert
-
--
-
-Art. 8
-
-28.03.2011
-
-28.03.2011
-
-Titel geändert
-
--
-
-Art. 10 Abs. 1, b)
-
-18.11.2002
-
-18.11.2002
-
-geändert
-
--
-
-Art. 11
-
-18.11.2002
-
-18.11.2002
-
-geändert
-
--
-
-Art. 11
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 12
-
-18.11.2002
-
-18.11.2002
-
-Titel geändert
-
--
-
-Art. 13
-
-18.11.2002
-
-18.11.2002
-
-geändert
-
--
-
-Art. 13
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 14
-
-18.11.2002
-
-18.11.2002
-
-geändert
-
--
-
-Art. 14
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 15
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 16
-
-18.11.2002
-
-18.11.2002
-
-geändert
-
--
-
-Art. 16
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 19 Abs. 1, a)
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 19 Abs. 1, b)
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 21
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 26
-
-28.03.2011
-
-28.03.2011
-
-geändert
-
--
-
-Art. 27
-
-23.06.2003
-
-23.06.2003
-
-aufgehoben
-
--
-
-8
+###### Art. 28 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 01.10.2001 | 01.10.2001 | Erlass | Erstfassung | - |
+| 18.11.2002 | 18.11.2002 | Art. 10 Abs. 1, b) | geändert | - |
+| 18.11.2002 | 18.11.2002 | Art. 11 | geändert | - |
+| 18.11.2002 | 18.11.2002 | Art. 12 | Titel geändert | - |
+| 18.11.2002 | 18.11.2002 | Art. 13 | geändert | - |
+| 18.11.2002 | 18.11.2002 | Art. 14 | geändert | - |
+| 18.11.2002 | 18.11.2002 | Art. 16 | geändert | - |
+| 23.06.2003 | 23.06.2003 | Ingress | geändert | - |
+| 23.06.2003 | 23.06.2003 | Art. 27 | aufgehoben | - |
+| 28.03.2011 | 28.03.2011 | Ingress | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 1 Abs. 1 | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 3 Abs. 3 | geändert | - |
+| 28.03.2011 | 28.03.2011 | Titel II. | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 7 | Titel geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 8 | Titel geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 11 | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 13 | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 14 | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 15 | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 16 | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 19 Abs. 1, a) | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 19 Abs. 1, b) | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 21 | geändert | - |
+| 28.03.2011 | 28.03.2011 | Art. 26 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 23.10.2023 | 01.01.2024 | Art. 1 Abs. 4 | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 2 Abs. 2 | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 5 Abs. 1 | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 7 Abs. 1, a) | aufgehoben | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 7 Abs. 1, b) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 7 Abs. 1, c) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 7 Abs. 1, d) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 8 | aufgehoben | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 10 | Titel geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 10 Abs. 1, a) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 10 Abs. 1, b) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 11 | Titel geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 11 Abs. 1, a) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 11 Abs. 1, b) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 11 Abs. 1, c) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 11<sup>bis</sup> | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 12 | Titel geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 12 Abs. 1, a) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 12 Abs. 1, b) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 13 | Titel geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 13 Abs. 1, a) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 13 Abs. 1, b) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 13 Abs. 1, c) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 13<sup>bis</sup> | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 13<sup>ter</sup> | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 14 | aufgehoben | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 15 Abs. 1 | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 15 Abs. 1, a) | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 15 Abs. 1, b) | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 15 Abs. 1, c) | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 15 Abs. 2 | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 16 Abs. 2 | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 19 Abs. 1, a) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 19 Abs. 1, b) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 19 Abs. 2 | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 19 Abs. 3 | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 20 | Titel geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 20 Abs. 1 | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 20 Abs. 2 | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 21 | aufgehoben | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 22 | Titel geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 22 Abs. 1 | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 23 | aufgehoben | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 26 Abs. 1, c) | geändert | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 26 Abs. 1, d) | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 26 Abs. 1, e) | eingefügt | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 26 Abs. 2 | aufgehoben | 2023-16 |
+| 23.10.2023 | 01.01.2024 | Art. 27<sup>bis</sup> | eingefügt | 2023-16 |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 01.10.2001 | 01.10.2001 | Erstfassung | - |
+| Ingress | 23.06.2003 | 23.06.2003 | geändert | - |
+| Ingress | 28.03.2011 | 28.03.2011 | geändert | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 1 Abs. 1 | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 1 Abs. 4 | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 2 Abs. 2 | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 3 Abs. 3 | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 5 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Titel II. | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 7 | 28.03.2011 | 28.03.2011 | Titel geändert | - |
+| Art. 7 Abs. 1, a) | 23.10.2023 | 01.01.2024 | aufgehoben | 2023-16 |
+| Art. 7 Abs. 1, b) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 7 Abs. 1, c) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 7 Abs. 1, d) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 8 | 28.03.2011 | 28.03.2011 | Titel geändert | - |
+| Art. 8 | 23.10.2023 | 01.01.2024 | aufgehoben | 2023-16 |
+| Art. 10 | 23.10.2023 | 01.01.2024 | Titel geändert | 2023-16 |
+| Art. 10 Abs. 1, a) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 10 Abs. 1, b) | 18.11.2002 | 18.11.2002 | geändert | - |
+| Art. 10 Abs. 1, b) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 11 | 18.11.2002 | 18.11.2002 | geändert | - |
+| Art. 11 | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 11 | 23.10.2023 | 01.01.2024 | Titel geändert | 2023-16 |
+| Art. 11 Abs. 1, a) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 11 Abs. 1, b) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 11 Abs. 1, c) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 11<sup>bis</sup> | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 12 | 18.11.2002 | 18.11.2002 | Titel geändert | - |
+| Art. 12 | 23.10.2023 | 01.01.2024 | Titel geändert | 2023-16 |
+| Art. 12 Abs. 1, a) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 12 Abs. 1, b) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 13 | 18.11.2002 | 18.11.2002 | geändert | - |
+| Art. 13 | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 13 | 23.10.2023 | 01.01.2024 | Titel geändert | 2023-16 |
+| Art. 13 Abs. 1, a) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 13 Abs. 1, b) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 13 Abs. 1, c) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 13<sup>bis</sup> | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 13<sup>ter</sup> | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 14 | 18.11.2002 | 18.11.2002 | geändert | - |
+| Art. 14 | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 14 | 23.10.2023 | 01.01.2024 | aufgehoben | 2023-16 |
+| Art. 15 | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 15 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 15 Abs. 1, a) | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 15 Abs. 1, b) | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 15 Abs. 1, c) | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 15 Abs. 2 | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 16 | 18.11.2002 | 18.11.2002 | geändert | - |
+| Art. 16 | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 16 Abs. 2 | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 19 Abs. 1, a) | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 19 Abs. 1, a) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 19 Abs. 1, b) | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 19 Abs. 1, b) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 19 Abs. 2 | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 19 Abs. 3 | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 20 | 23.10.2023 | 01.01.2024 | Titel geändert | 2023-16 |
+| Art. 20 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 20 Abs. 2 | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 21 | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 21 | 23.10.2023 | 01.01.2024 | aufgehoben | 2023-16 |
+| Art. 22 | 23.10.2023 | 01.01.2024 | Titel geändert | 2023-16 |
+| Art. 22 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 23 | 23.10.2023 | 01.01.2024 | aufgehoben | 2023-16 |
+| Art. 26 | 28.03.2011 | 28.03.2011 | geändert | - |
+| Art. 26 Abs. 1, c) | 23.10.2023 | 01.01.2024 | geändert | 2023-16 |
+| Art. 26 Abs. 1, d) | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 26 Abs. 1, e) | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
+| Art. 26 Abs. 2 | 23.10.2023 | 01.01.2024 | aufgehoben | 2023-16 |
+| Art. 27 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
+| Art. 27<sup>bis</sup> | 23.10.2023 | 01.01.2024 | eingefügt | 2023-16 |
