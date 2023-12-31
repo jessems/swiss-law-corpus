@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "411.281"
 title: "Erlasse der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/219083/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16454"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Erlasse der Schweizerischen Konferenz
 der kantonalen Erziehungsdirektoren
 (EDK)
-Stand 1. Juni 2022
+Stand 1. Januar 2024
 
 Die nachfolgend aufgeführten Erlasstitel werden gemäss Artikel 9 Absatz 2
 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 19931) publiziert.
@@ -48,17 +48,27 @@ Berufsmaturitätszeugnisses oder eines gesamtschweizerisch
 anerkannten Fachmaturitätszeugnisses zu den universitären
 Hochschulen vom 17. März 2011
 
-4.2.1.6
+4.2.2
 
-COVID-19: Durchführung der gymnasialen Maturitätsprüfungen
-sowie der Ergänzungsprüfung Passerelle im Jahr 2022. Beschluss
-vom 2. Februar 2022
+Lehrdiplome
 
-4.2.1.7
+4.2.2.2
 
-COVID-19: Durchführung der Qualifikationsverfahren für die
-Abschlüsse von Fachmittelschulen im Jahr 2022. Beschluss vom
-2. Februar 2022
+Reglement über die Anerkennung von Hochschuldiplomen im
+Bereich der Sonderpädagogik (Vertiefungsrichtung
+Heilpädagogische Früherziehung und Vertiefungsrichtung
+Schulische Heilpädagogik) vom 22. Juni 2023
+
+4.2.2.6
+
+Reglement über die Benennung der Diplome der schulischen
+Berufe der Sonderpädagogik im Rahmen der Bologna-Reform
+und der Weiterbildungsabschlüsse im Bereich der Lehrerinnenund Lehrerbildung (Titelreglement) vom 28. Oktober 2005
+
+4.2.2.7
+
+Reglement über die Anerkennung der Abschlüsse von
+Zusatzausbildungen für den Lehrberuf vom 17. Juni 2004
 
 1)
 
@@ -67,43 +77,6 @@ BGS 411.251.
 1
 
 411.281
-4.2.2
-
-Lehrdiplome
-
-4.2.2.2
-
-Reglement über die Anerkennung der Diplome im Bereich der
-Sonderpädagogik (Vertiefungsrichtung Heilpädagogische
-Früherziehung und Vertiefungsrichtung Schulische
-Heilpädagogik) vom 12. Juni 2008
-
-4.2.2.2.1
-
-Richtlinien für den Vollzug des Reglements über die
-Anerkennung der Diplome im Bereich der Sonderpädagogik
-(Vertiefungsrichtung Heilpädagogische Früherziehung und
-Vertiefungsrichtung Schulische Heilpädagogik) vom
-11. September 2008
-
-4.2.2.5
-
-Reglement über die Anerkennung der Hochschuldiplome in
-Logopädie und der Hochschuldiplome in Psychomotoriktherapie
-vom 3. November 2000
-
-4.2.2.6
-
-Reglement über die Benennung der Diplome und der
-Weiterbildungsmaster im Bereich der Lehrerinnen- und
-Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement)
-vom 28. Oktober 2005
-
-4.2.2.7.
-
-Reglement über die Anerkennung der Abschlüsse von
-Zusatzausbildungen für den Lehrberuf vom 17. Juni 2004
-
 4.2.2.7.1
 
 Profil für die Zusatzausbildungen für Ausbildende im Bereich
@@ -135,6 +108,16 @@ für pädagogisch-therapeutische Lehrberufe vom 18. März 2014
 Reglement über die Anerkennung von Lehrdiplomen für den
 Unterricht auf der Primarstufe, der Sekundarstufe I und an
 Maturitätsschulen vom 28. März 2019
+
+4.2.2.11
+
+Reglement über die Anerkennung von Hochschuldiplomen in
+Logopädie vom 22. Juni 2023
+
+4.2.2.12
+
+Reglement über die Anerkennung von Hochschuldiplomen in
+Psychomotoriktherapie vom 22. Juni 2023
 
 4.2.3
 
