@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Ordinance of 31 August 2022 on Data Protection (Data Protection Ordinance, DPO)"
 short: "DPO"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2022-568-20230901-en-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240101-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Data Protection
 
 (Data Protection Ordinance, DPO)
 
-of 31 August 2022 (Status as of 1 September 2023)
+of 31 August 2022 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -188,7 +188,7 @@ The data protection clauses in an agreement under Article 16 paragraph 2 letter 
 - i. if the recipients are controllers: the requirement to inform the data subjects about the processing;
 - j.
   the rights of data subjects, and in particular:
-  - 1. the right to information and the right to the data portability,
+  - 1. the right of access and the right to the data portability,
   - 2. the right to object to the disclosure of personal data,
   - 3. the right to the correction, deletion or destruction of their data,
   - 4. the right to request an independent authority for judicial protection.
@@ -223,7 +223,7 @@ They shall include as a minimum the points mentioned in Article 9 paragraph 1 as
 
 ###### Art. 12 Code of conduct and certification
 
-<sup>1</sup> Personal data may be disclosed abroad if a code of conduct or certification guarantees an adequate level of data protection.
+<sup>1</sup> Personal data may be disclosed abroad if a code of conduct or certification guarantees an appropriate level of data protection.
 
 <sup>2</sup> The code of conduct must be submitted beforehand to the FDPIC for approval.
 
@@ -261,7 +261,7 @@ The report to the FDPIC of a breach of data security must include the following 
 
 # Chapter 3 Rights of the Data Subject
 
-## Section 1 Right to Information
+## Section 1 Right of Access
 
 ###### Art. 16 Modalities
 
@@ -277,7 +277,7 @@ The report to the FDPIC of a breach of data security must include the following 
 
 ###### Art. 17 Responsibility
 
-<sup>1</sup> Where two or more controllers are processing personal data jointly, the data subject may exercise his or her right to information in relation to any one of them.
+<sup>1</sup> Where two or more controllers are processing personal data jointly, the data subject may exercise his or her right of access in relation to any one of them.
 
 <sup>2</sup> If the request relates to data that is being processed by one processor, the processor shall assist the controller in providing the information where it does not answer the request on behalf of the controller.
 
@@ -287,7 +287,7 @@ The report to the FDPIC of a breach of data security must include the following 
 
 <sup>2</sup> If it is not possible to provide the information within 30 days, the controller must notify the data subject of this and of how long it will take to provide the information.
 
-<sup>3</sup> If the controller decides to refuse to provide the information, restrict the information provided or defer providing the information, it must notify the data subject of this within the same deadline.
+<sup>3</sup> If the controller decides to refuse, restrict or defer the right of access, it must notify the data subject of this within the same deadline.
 
 ###### Art. 19 Exception to the requirement not to charge fees
 
@@ -488,7 +488,7 @@ The FDPIC may process personal data, including sensitive personal data, for the 
 
 The FDPIC shall issue processing regulations for all automated processing; Article 6 paragraph 1 does not apply.
 
-###### Art. 41 Cooperation with the NCSC
+###### Art. 41[^3] Cooperation with the National Cybersecurity Centre
 
 <sup>1</sup> The FDPIC may, with the consent of the controller concerned, forward the report of a breach of data security to the National Cybersecurity Centre (NCSC) for the purpose of analysing the incident. The report may contain personal data.
 
@@ -514,7 +514,7 @@ If a code of conduct is submitted to the FDPIC, the FDPIC shall confirm in its o
 
 <sup>4</sup> If the service provided by the FDPIC can be commercially exploited by the person liable to pay the fee, a surcharge of up to 100 per cent of the fee under paragraph 2 may be added.
 
-<sup>5</sup> The General Fees Ordinance of 8 September 2004[^3] also applies.
+<sup>5</sup> The General Fees Ordinance of 8 September 2004[^4] also applies.
 
 # Chapter 7 Final Provisions
 
@@ -524,7 +524,7 @@ The repeal and the amendment of other legislation are regulated in Annex 2.
 
 ###### Art. 46 Transitional provisions
 
-<sup>1</sup> For data processing that does not fall within the scope of Directive (EU) 2016/680[^4], Article 4 paragraph 2 starts to apply at the latest three years after this Ordinance comes into force or at the latest at the end of the system’s lifecycle. In the intervening period, processing is governed by Article 4 paragraph 1.
+<sup>1</sup> For data processing that does not fall within the scope of Directive (EU) 2016/680[^5], Article 4 paragraph 2 starts to apply at the latest three years after this Ordinance comes into force or at the latest at the end of the system’s lifecycle. In the intervening period, processing is governed by Article 4 paragraph 1.
 
 <sup>2</sup> Article 8 paragraph 5 does not apply to assessments carried out before this Ordinance comes into force.
 
@@ -547,7 +547,7 @@ Annex 1
 | 4 | Austria* |  |
 | 5 | Belgium* |  |
 | 6 | Bulgaria*** |  |
-| 7 | Canada*** | An adequate level of data protection is guaranteed if the Canadian Federal Act on Personal Information Protection and Electronic Documents of 13 April 2000[^5] or the act of a Canadian province that largely corresponds to this Federal Act applies to the private sphere. The Federal Act applies to personal data that is collected, processed or disclosed in the course of commercial activities, irrespective of whether it relates to organisations such as associations, partnerships, individuals or trade unions or undertakings regulated by federal law such as facilities, works, undertakings or business activities that fall within the legislative authority of the Canadian Parliament. The provinces of Quebec, British Columbia and Alberta have issued an act that largely corresponds to the Federal Act; the provinces of Ontario, New Brunswick, Newfoundland and Labrador and Nova Scotia have issued an act that largely corresponds to this act in relation to health data. In all Canadian provinces, the Federal Act applies to all personal data that are collected, processed or disclosed by undertakings regulated by federal law, including data on employees of these undertakings. The Federal Act also applies to personal data transferred to another province or another country in the course of commercial activities. |
+| 7 | Canada*** | An adequate level of data protection is guaranteed if the Canadian Federal Act on Personal Information Protection and Electronic Documents of 13 April 2000[^6] or the act of a Canadian province that largely corresponds to this Federal Act applies to the private sphere. The Federal Act applies to personal data that is collected, processed or disclosed in the course of commercial activities, irrespective of whether it relates to organisations such as associations, partnerships, individuals or trade unions or undertakings regulated by federal law such as facilities, works, undertakings or business activities that fall within the legislative authority of the Canadian Parliament. The provinces of Quebec, British Columbia and Alberta have issued an act that largely corresponds to the Federal Act; the provinces of Ontario, New Brunswick, Newfoundland and Labrador and Nova Scotia have issued an act that largely corresponds to this act in relation to health data. In all Canadian provinces, the Federal Act applies to all personal data that are collected, processed or disclosed by undertakings regulated by federal law, including data on employees of these undertakings. The Federal Act also applies to personal data transferred to another province or another country in the course of commercial activities. |
 | 8 | Cyprus*** |  |
 | 9 | Croatia*** |  |
 | 10 | Denmark* |  |
@@ -585,7 +585,7 @@ Annex 1
 | 42 | Sweden* |  |
 | 43 | Uruguay*** |  |
 
-- * The assessment of the adequacy of data protection includes the disclosure of personal data in accordance with Directive (EU) 2016/680[^6].
+- * The assessment of the adequacy of data protection includes the disclosure of personal data in accordance with Directive (EU) 2016/680[^7].
 - ** The assessment of the adequacy of data protection includes the disclosure of personal data in accordance with an implementing decision of the European Commission in which the adequacy of data protection is established in accordance with Directive (EU) 2016/680.
 - *** The assessment of the adequacy of data protection does not include the disclosure of personal data in terms of the cooperation provided for under Directive (EU) 2016/680.
 
@@ -597,19 +597,20 @@ Annex 2
 
 I
 
-The Ordinance to the Federal Data Protection Act of 14 June 1993[^7] is repealed.
+The Ordinance to the Federal Data Protection Act of 14 June 1993[^8] is repealed.
 
 II
 
 The enactments below are amended as follows:
 
-…[^8]
+…[^9]
 
 [^1]: SR 235.1
 [^2]: SR 152.3
-[^3]: SR 172.041.1
-[^4]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ L 119 of 4.5.2016, p. 89.
-[^5]: The text of the Canadian Federal Act is available at https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html.
-[^6]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ. L 119 of 4.5.2016, p. 89.
-[^7]: [AS 1993 1962; 2000 1227 Annex No II 7; 2006 2331 Annex 2 No 3, 4705 No II 24; 2007 4993; 2008 189; 2010 3399]
-[^8]: The amendments may be consulted under AS 2022 568.
+[^3]: Amended by No II 7 of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 746).
+[^4]: SR 172.041.1
+[^5]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ L 119 of 4.5.2016, p. 89.
+[^6]: The text of the Canadian Federal Act is available at https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html.
+[^7]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ. L 119 of 4.5.2016, p. 89.
+[^8]: [AS 1993 1962; 2000 1227 Annex No II 7; 2006 2331 Annex 2 No 3, 4705 No II 24; 2007 4993; 2008 189; 2010 3399]
+[^9]: The amendments may be consulted under AS 2022 568..
