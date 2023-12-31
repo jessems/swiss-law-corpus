@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/230386/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf-layout"
 ---
@@ -110,7 +110,7 @@ In dieser Verordnung bedeuten:
 | b) gegen Aussenklima: 20°C |
 | c) gegen Erdreich oder unbeheizte Räume: 10°C |
 
-<sup>2</sup> Die Anforderungen gemäss Absatz 1 gelten nicht für Kühlräume mit weniger als 30 m<sup>3</sup> Nutzvolumen, deren umschliessende Bauteile einen mittleren U-Wert von höchstens 0.15 W/m<sup>2</sup>K einhalten.
+<sup>2</sup> Die Anforderungen gemäss Absatz 1 gelten nicht für Kühlräume mit weniger als 30 m<sup>3</sup> Nutzvolumen, deren umschliessende Bauteile einen mittleren U-Wert von höchstens 0,15 W/m<sup>2</sup>K einhalten.
 
 ###### § 13[^13] Gewächshäuser und beheizte Traglufthallen
 
@@ -409,7 +409,7 @@ Der Regierungsrat erlässt ein Leitbild zum nachhaltigen Bauen, welches die Anfo
 
 <sup>2</sup> Für Sanierungen mit Einzelmassnahmen (HFM 2015, M-02 bis M-08) stehen für ein einzelnes Modul jeweils höchstens 30% der jährlichen Mittel zur Verfügung. Der Regierungsrat kann diese Quote bei Bedarf jeweils im vierten Quartal anpassen.
 
-<sup>3</sup> Der maximale Beitrag für ein Fördergesuch beträgt Fr. 500 000.--.
+<sup>3</sup> Der maximale Beitrag für ein Fördergesuch beträgt Fr. 300 000.--.
 
 ###### § 33[^48] b) Energieberatung
 
@@ -451,13 +451,17 @@ Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und Anl
 
 Als massgebender Stand der Technik gelten:
 
-| SIA-Norm 180 Wärme-, Feuchteschutz und Raumklima Ausgabe 2014 in Gebäuden SIA-Norm 380 Grundlagen für die energetische Berech- Ausgabe 2015 nungen von Gebäuden SIA-Norm 380/1 Heizwärmebedarf Ausgabe 2016 SIA-Norm 382/1 Lüftungs- und Klimaanlagen – Allgemeine Ausgabe 2014 Grundlagen und Anforderungen SIA-Norm 384/1 Heizungsanlagen in Gebäuden – Ausgabe 2009 Grundlagen und Anforderungen SIA-Norm 384/2 Heizungsanlagen in Gebäuden – Ausgabe 2020 Leistungsbedarf SIA-Norm 387/4 Elektrizität in Gebäuden – Beleuchtung: Ausgabe 2017 Berechnung und Anforderungen SIA-Merkblatt 2024 Standard-Nutzungsbedingungen für Ausgabe 2015 Energie- und Gebäudetechnik |
-|---|
-
-SIA-Merkblatt 2028 Klimadaten für Bauphysik, Energie- und Ausgabe 2010 Gebäudetechnik
-
-| SIA-Merkblatt 2060 Infrastruktur für Elektrofahrzeuge in | Ausgabe 2020 |
+| SIA-Norm 180 Wärme-, Feuchteschutz und Raumklima in Gebäuden | Ausgabe 2014 |
 |---|---|
+| SIA-Norm 380 Grundlagen für die energetische Berechnungen von Gebäuden | Ausgabe 2015 |
+| SIA-Norm 380/1 Heizwärmebedarf | Ausgabe 2016 |
+| SIA-Norm 382/1 Lüftungs- und Klimaanlagen – Allgemeine | Ausgabe 2014 |
+| Grundlagen und Anforderungen SIA-Norm 384/1 Heizungsanlagen in Gebäuden – | Ausgabe 2009 |
+| Grundlagen und Anforderungen SIA-Norm 384/2 Heizungsanlagen in Gebäuden – | Ausgabe 2020 |
+| Leistungsbedarf SIA-Norm 387/4 Elektrizität in Gebäuden – Beleuchtung: | Ausgabe 2017 |
+| Berechnung und Anforderungen SIA-Merkblatt 2024 Standard-Nutzungsbedingungen für | Ausgabe 2015 |
+| Energie- und Gebäudetechnik SIA-Merkblatt 2028 Klimadaten für Bauphysik, Energie- und Gebäudetechnik | Ausgabe 2010 |
+| SIA-Merkblatt 2060 Infrastruktur für Elektrofahrzeuge in | Ausgabe 2020 |
 | Gebäuden Vollzugshilfen Vollzugshilfen der EnDK / EnFK | jeweils aktuelle Ausgabe |
 
 # Anhang 2[^55]
@@ -466,16 +470,15 @@ SIA-Merkblatt 2028 Klimadaten für Bauphysik, Energie- und Ausgabe 2010 Gebäude
 
 Grenzwerte Uli in W/(m<sup>2</sup>K) mit Wärmebrückennachweis
 
-| Bauteil gegen Bauteil Aussenklima oder | unbeheizte Räume |
+| Bauteil gegen Bauteil Aussenklima oder | unbeheizte Räume weniger als 2 m im oder mehr als 2 m im |
 |---|---|
-| weniger als 2 m im | oder mehr als 2 m |
-| Erdreich opake Bauteile | im Erdreich |
+| Erdreich opake Bauteile | Erdreich |
 | 0,17 | 0,25 |
 | Dach, Decke, Wand, Boden Fenster, Fenstertüren 1,00 | 1,30 |
 | Türen 1,20 | 1,50 |
 | Tore (gemäss SIA Norm 343) 1,70 | 2,00 |
 | Storenkasten 0,50 | 0,50 |
-| Längenbezogener Wärmedurchgangskoeffizient y | Grenzwerte W/(mK) |
+| Längenbezogener Wärmedurchgangskoeffizient y | Grenzwerte W/(m K) |
 | Typ 1: Auskragungen in Form von Platten oder Riegel | 0,30 |
 | Typ 2: Unterbrechung der Wärmedämmschicht durch | 0,20 |
 | Wände, Böden oder Decken Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen oder vertikalen Gebäudekanten | 0,20 |
@@ -531,11 +534,11 @@ Für die Gebäudekategorien I (Wohnen MFH) und II (Wohnen EFH) gilt die Anforder
 |---|---|---|---|---|---|---|---|---|
 |  | Anforderungen: | Elektr. Wärmepumpe Erdsonde oder Wasser | Automatische Holzfeuerung | Fernwärme aus KVA, ARA oder ern. Energien | Elektr. Wärmepumpe Aussenluft | Stückholzfeuerung | Gasbetriebene Wärmepumpe | Fossiler Wärmeerzeuger |
 | 1 | 0pake Bauteile gegen aussen 0,17 W/(m<sup>2</sup>·K) Fenster 1,00 W/(m<sup>2</sup>·K) Kontrollierte Wohnungslüftung (KWL) | □x | □x | □x | □x | – | – | – |
-| 2 | 0pake Bauteile gegen aussen 0,17 W/(m<sup>2</sup>·K) Fenster 1,00 W/(m<sup>2</sup>·K) Th. Solaranlage für WW mit mind. 2% der EBF | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | – | – |
-| 3 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>·K) Fenster 1,00 W/(m<sup>2</sup>·K) | □x | □x | □x | – | – | – | – |
-| 4 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>·K) Fenster 0,80 W/(m<sup>2</sup>·K) | (□x ) | (□x ) | (□x ) | □x | – | – | – |
-| 5 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>·K) Fenster 1,00 W/(m<sup>2</sup>·K) Kontrollierte Wohnungslüftung (KWL) Th. Solaranlage für WW mit mind. 2% der EBF | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | □x | – |
-| 6 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>·K) Fenster 0,80 W/(m<sup>2</sup>·K) Kontrollierte Wohnungslüftung (KWL) Th. Solaranlage für H+WW mit mind. 7% der EBF | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | □x |
+| 2 | 0pake Bauteile gegen aussen 0,17 W/(m<sup>2</sup>·K) Fenster 1,00 W/(m<sup>2</sup>·K) Th. Solaranlage für WW mit mind. 2% der EBF | (□x ) | (□x ) | (□x ) | (□x ) | □x | – | – |
+| 3 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 1,00 W/(m<sup>2</sup>,K) | □x | □x | □x | – | – | – | – |
+| 4 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 0,80 W/(m<sup>2</sup>,K) | (□x ) | (□x ) | (□x ) | □x | – | – | – |
+| 5 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 1,00 W/(m<sup>2</sup>-K) Kontrollierte Wohnungslüftung (KWL) Th. Solaranlage für WW mit mind. 2% der EBF | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | □x | – |
+| 6 | 0pake Bauteile gegen aussen 0,15 W/(m<sup>2</sup>,K) Fenster 0,80 W/(m<sup>2</sup>,K) Kontrollierte Wohnungslüftung (KWL) Th. Solaranlage für H+WW mit mind. 7% der EBF | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | (□x ) | □x |
 
 □x Standardlösungskombination ist möglich (Beispiel: «1A») (□x ) Standardlösungskombination ist möglich, aber bereits durch andere abgedeckt (Beispiel: «2A»)
 
@@ -567,16 +570,15 @@ In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, 
 
 Die angegebenen Werte gelten für Betriebstemperaturen bis 90°C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
 
-|  |  |  | Wärmedämmschicht |  |
-|---|---|---|---|---|
-| Rohrnennweite | Zoll |  | bei l > 0,03 W/mK | Wärmedämmschicht |
-| DN |  |  | bis l ≤ 0,05 W/mK | bei l ≤ 0,03 W/mK |
-| 10 – 15 | 3/8" – 1/2" |  | 40 mm | 30 mm |
-| 20 – 32 | 3/4" – 5/4" |  | 50 mm | 40 mm |
-| 40 – 50 | 1,5" – 2" |  | 60 mm | 50 mm |
-| 65 – 80 | 2,5" – 3" |  | 80 mm | 60 mm |
-| 100 – 150 | 4" – 6" |  | 100 mm | 80 mm |
-| 175 – 200 | 7" – 8" |  | 120 mm | 80 mm |
+| Rohrnennweite |  | Wärmedämmschicht Wärmedämmschicht |
+|---|---|---|
+| DN | Zoll | bei l > 0,03 W/mK bei l ≤ 0,03 W/mK bis l ≤ 0,05 W/mK |
+| 10 – 15 | 3/8" – 1/2" | 40 mm 30 mm |
+| 20 – 32 | 3/4" – 5/4" | 50 mm 40 mm |
+| 40 – 50 | 1,5" – 2" | 60 mm 50 mm |
+| 65 – 80 | 2,5" – 3" | 80 mm 60 mm |
+| 100 – 150 | 4" – 6" | 100 mm 80 mm |
+| 175 – 200 | 7" – 8" | 120 mm 80 mm |
 
 # Anhang 9
 
@@ -596,7 +598,7 @@ Für flexible Rohre sowie Doppelrohre [W/mK] 0,16 0,18 0,18 0,24 0,27 0,27 0,28 
 
 ## Förderbeiträge an Gebäude- und Gebäudetechniksanierungen mit Einzelmassnahmen sowie umfassende Gesamtsanierungen ohne Etappierung gemäss § 32
 
-M-01: Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich, Fr. 60.-- pro m<sup>2</sup> Dämmfläche + Bonus Fr. 20.-- pro m<sup>2</sup> Dämmfläche für Fassade, Steildächer, Wand und Boden gegen Erdreich
+M-01: Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich, Fr. 60.-- pro m<sup>2</sup> Dämmfläche
 
 M-02: Stückholzfeuerung, Pelletfeuerung mit Tagesbehälter Fr. 5000.-- pauschal
 
@@ -612,7 +614,7 @@ M-08: Solarkollektoranlage Fr. 3000.-- + Fr. 500.-- pro kW Leistung
 
 M-12: Umfassende Gesamtsanierung mit Minergie-Zertifikat (ohne Etappierung) Fr. 100.-- pro m<sup>2</sup> Energiebezugsfläche für EFH Fr. 60.-- pro m<sup>2</sup> Energiebezugsfläche für MFH Fr. 40.-- pro m<sup>2</sup> Energiebezugsfläche für nicht Wohnbauten
 
-Zusatzbeitrag Erstinstallation Wärmeverteilsystem für die Module M-02 bis M-07: Fr. 3000.—pauschal
+Zusatzbeitrag Erstinstallation Wärmeverteilsystem für die Module M-02 bis M-07: Fr. 3000.-- pauschal
 
 # Anhang 12[^63]
 
@@ -624,7 +626,7 @@ IM-17: Impulsberatung EFH oder kleines MFH bis 6 Wohneinheiten «erneuerbar heiz
 
 IM-18: Impulsberatung grosses MFH ab 7 Wohneinheiten «erneuerbar heizen» Fr. 800.--
 
-[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j), vom 22. Dezember 2020 (GS 26-36), vom 14. Dezember 2021 (GS 26-63) und vom 22. März 2022 (GS 26-73).
+[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j), vom 22. Dezember 2020 (GS 26-36), vom 14. Dezember 2021 (GS 26-63), vom 22. März 2022 (GS 26-73) und vom 28. November 2023 (GS 27-24).
 [^2]: SRSZ 420.100.
 [^3]: Abs. 1 in der Fassung vom 3. Juni 2020; Überschrift und Abs. 2 in der Fassung vom, Abs. 3 aufgehoben am 22. März 2022.
 [^4]: Neu eingefügt am 22. März 2022.
@@ -668,15 +670,15 @@ IM-18: Impulsberatung grosses MFH ab 7 Wohneinheiten «erneuerbar heizen» Fr. 8
 [^42]: Abs. 2 neu eingefügt am 22. März 2022.
 [^43]: Haupttitel in der Fassung vom 22. März 2022.
 [^44]: Neu eingefügt am 22. März 2022.
-[^45]: Abs. 3 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016; Abs. 2 in der Fasssung vom 22. Dezember 2020; Abs. 4 in der Fassung vom 22. März 2022.
-[^46]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bissheriger Abs. 3 wird zu Abs. 4.
-[^47]: Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 und 3 neu eingefügt am 22. Dezember 2020.
+[^45]: Abs. 3 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016; Abs. 2 in der Fassung vom 22. Dezember 2020; Abs. 4 in der Fassung vom 22. März 2022.
+[^46]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 3 wird zu Abs. 4.
+[^47]: Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 und 3 neu eingefügt am 22. Dezember 2020; Abs. 3 in der Fassung vom 28. November 2023.
 [^48]: Fassung vom 20. Dezember 2016.
 [^49]: Abs. 3 in der Fassung vom 20. Dezember 2016; Abs. 1 und 2 in der Fassung vom 22. Dezember 2020.
 [^50]: Haupttitel in der Fassung vom 22. März 2022.
 [^51]: Abs. 2 in der Fassung vom 3. Juni 2020.
 [^52]: SRSZ 420.111.
-[^53]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 4), vom 14. Dezember 2021 am 1. Januar 2022 (Abl 2021 3396) und vom 22. März 2022 am 1. Mai 2022 (Abl 2022 831) in Kraft getreten.
+[^53]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 4), vom 14. Dezember 2021 am 1. Januar 2022 (Abl 2021 3396), vom 22. März 2022 am 1. Mai 2022 (Abl 2022 831) und vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2840) in Kraft getreten.
 [^54]: Fassung vom 22. März 2022.
 [^55]: Fassung vom 22. März 2022.
 [^56]: Fassung vom 22. März 2022.
@@ -685,5 +687,5 @@ IM-18: Impulsberatung grosses MFH ab 7 Wohneinheiten «erneuerbar heizen» Fr. 8
 [^59]: Fassung vom 22. März 2022.
 [^60]: Aufgehoben am 22. März 2022.
 [^61]: Aufgehoben am 22. März 2022.
-[^62]: Fassung vom 22. Dezember 2020.
+[^62]: Fassung vom 28. November 2023.
 [^63]: Fassung vom 14. Dezember 2021.
