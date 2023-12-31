@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 750.100"
 title: "Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser"
 lang: "de"
-version: "2018-02-08"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20750.100/versions/4341/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20750.100/versions/5937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4963"
 format: "lexwork"
 ---
@@ -15,11 +15,13 @@ Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die
 
 (Strassen- und Kanalisationsordnung)
 
-Vom 30. Oktober 2008 (Stand 8. Februar 2018)
+Vom 30. Oktober 2008 (Stand 1. Januar 2024)
 
-Der Einwohnerrat Riehen
+Der Einwohnerrat Riehen,
 
-beschliesst auf Antrag des Gemeinderats und der Sachkommission für Siedlungsentwicklung, Verkehr, Versorgung und Umwelt sowie gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November 1999[^2], auf die kantonale Gewässerschutzverordnung vom 12. Dezember 2000[^3]), auf das Gesetz über die Verwaltungsgebühren vom 9. März 1972[^4] und auf die Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^5] folgende Ordnung:
+gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November 1999[^2], die kantonale Gewässerschutzverordnung vom 12. Dezember 2000[^3], das Gesetz über die Verwaltungsgebühren vom 9. März 1972[^4], § 44 der Finanzhaushaltordnung der Einwohnergemeinde Riehen vom 15. Dezember 2021[^5], die Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^6] sowie auf Antrag des Gemeinderats und der Sachkommission für Siedlungsentwicklung, Verkehr, Versorgung und Umwelt, \*
+
+beschliesst:
 
 # I. Allgemeine Bestimmungen
 
@@ -136,6 +138,22 @@ beschliesst auf Antrag des Gemeinderats und der Sachkommission für Siedlungsent
 
 <sup>1</sup> Der Gemeinderat kann Massnahmen der Grundeigentümerinnen und Grundeigentümer, die der Versickerung, der Retention oder Nutzung von Regenwasser dienen, durch Beiträge fördern.
 
+## D. Spezialfinanzierung Abwasserentsorgung \*
+
+###### § 12a \*
+
+<sup>1</sup> Die Gemeinde führt für die Abwasserentsorgung eine Spezialfinanzierung. Aus der Spezialfinanzierung werden finanziert:
+
+- a) Planung, Bau, Erneuerung, Unterhalt und Betrieb des Kanalisationsnetzes und der Spezialbauwerke inkl. Kosten für Abschreibungen und Wertberichtigungen;
+- b) kalkulatorische Zinskosten für das eingesetzte Kapital;
+- c) kalkulatorische Mieten und Verwaltungskosten.
+
+<sup>2</sup> Die Kanalisationsbeiträge und Abwasserableitungsgebühren werden als Einnahmen der Spezialfinanzierung verbucht.
+
+<sup>3</sup> Aufwand und Ertrag der Spezialfinanzierung werden in der Erfolgsrechnung verbucht und die Saldi beim Jahresabschluss bilanziert. Die bilanzierten Verpflichtungen oder Vorschüsse der Spezialfinanzierung sind zu verzinsen.
+
+<sup>4</sup> Für Ausgabenbewilligungen zu Lasten der Spezialfinanzierung gelten die ordentlichen Zuständigkeiten gemäss der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002.
+
 # III. Kanalisationsanschlussleitungen
 
 ###### § 13 Erstellung, Unterhalt, Erneuerung und Beseitigung der Kanalisationsanschlussleitungen
@@ -204,7 +222,7 @@ beschliesst auf Antrag des Gemeinderats und der Sachkommission für Siedlungsent
 
 <sup>1</sup> Diese Ordnung wird nach Genehmigung durch den Regierungsrat publiziert; sie unterliegt dem Referendum.
 
-<sup>2</sup> Nach Eintritt der Rechtskraft werden die §§ 10 und 11 am 1. Januar 2009 wirksam. Den Zeitpunkt der Wirksamkeit der übrigen Bestimmungen legt der Gemeinderat fest.[^6]
+<sup>2</sup> Nach Eintritt der Rechtskraft werden die §§ 10 und 11 am 1. Januar 2009 wirksam. Den Zeitpunkt der Wirksamkeit der übrigen Bestimmungen legt der Gemeinderat fest.[^7]
 
 KB 06.12.2008
 
@@ -215,18 +233,25 @@ KB 06.12.2008
 | 30.10.2008 | 01.01.2009 | Erlass | Erstfassung | KB 06.12.2008 |
 | 28.09.2017 | 08.02.2018 | § 6 Abs. 3 | geändert | KB 11.10.2017 |
 | 28.09.2017 | 08.02.2018 | § 6 Abs. 4 | geändert | KB 11.10.2017 |
+| 29.03.2023 | 01.01.2024 | Ingress | geändert | KB 01.04.2023 |
+| 29.03.2023 | 01.01.2024 | Titel D. | eingefügt | KB 01.04.2023 |
+| 29.03.2023 | 01.01.2024 | § 12a | eingefügt | KB 01.04.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.10.2008 | 01.01.2009 | Erstfassung | KB 06.12.2008 |
+| Ingress | 29.03.2023 | 01.01.2024 | geändert | KB 01.04.2023 |
 | § 6 Abs. 3 | 28.09.2017 | 08.02.2018 | geändert | KB 11.10.2017 |
 | § 6 Abs. 4 | 28.09.2017 | 08.02.2018 | geändert | KB 11.10.2017 |
+| Titel D. | 29.03.2023 | 01.01.2024 | eingefügt | KB 01.04.2023 |
+| § 12a | 29.03.2023 | 01.01.2024 | eingefügt | KB 01.04.2023 |
 
 [^1]: Vom Regierungsrat genehmigt am 25. 11. 2008.
 [^2]: SG 730.100.
 [^3]: SG 783.200
 [^4]: SG 153.800.
-[^5]: RiE 111.100.
-[^6]: Wirksam seit 1. 1. 2009.
+[^5]: RiE 610.100
+[^6]: RiE 111.100.
+[^7]: Wirksam seit 1. 1. 2009.
