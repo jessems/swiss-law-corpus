@@ -3,2330 +3,1205 @@ jurisdiction: "VD"
 number: "173.01"
 title: "LOI d'organisation judiciaire"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/235728/fr"
+version: "2024-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.01?id=7d019c5e-73a0-4d1f-aec6-f5ae04647e72"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19064"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2023 (Actuelle)
-Document généré le : 15.02.2024
-
 LOI
+
 d'organisation judiciaire
+
 (LOJV)
 
-173.01
-
 du 12 décembre 1979
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Titre I
+# Titre I Dispositions générales
 
-Dispositions générales
+## Chapitre I Ordre judiciaire
 
-Chapitre I
+###### Art. 1 Composition – a) Ordre judiciaire
 
-Ordre judiciaire
+<sup>1</sup> L'ordre judiciaire, au sens de la Constitution[^1] se compose des autorités et des offices judiciaires.
 
-Art. 1
+<sup>2</sup> La présente loi règle l'organisation et les attributions des autorités mentionnées à l'article 2.
 
-Composition
+<sup>3</sup> Sont réservées les dispositions des lois spéciales attribuant un pouvoir juridictionnel à d'autres autorités.
 
-a) Ordre judiciaire
+###### Art. 2 b) Autorités judiciaires[^2]
 
-1 L'ordre judiciaire, au sens de la Constitution [A] se compose des autorités et des offices judiciaires.
-2 La présente loi règle l'organisation et les attributions des autorités mentionnées à l'article 2.
-3 Sont réservées les dispositions des lois spéciales attribuant un pouvoir juridictionnel à d'autres
+<sup>1</sup> Les autorités judiciaires sont :
 
-autorités.
+| 1. | Pour le canton : |
+|---|---|
+|  | a. le Tribunal cantonal ; b. le Tribunal neutre ; c. ... d. le Tribunal des mineurs ; e. le Tribunal des baux ; f. le Tribunal de prud'hommes de l'Administration cantonale ; g. le juge d'application des peines ; h. le Tribunal des mesures de contrainte ; hbis. la Chambre patrimoniale cantonale. |
+| 2. | Par arrondissement ou district : |
+|  | i. les tribunaux d'arrondissement ; j. les justices de paix ; k. les tribunaux d'expropriation ; l. les tribunaux de prud'hommes. |
 
-[A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+###### Art. 3 c) Lois spéciales[^3]
 
-1
+<sup>1</sup> Le Tribunal des mineurs, les tribunaux d'expropriation, le Tribunal des baux, les tribunaux de prud'hommes, l'Office du juge d'application des peines et le Tribunal des mesures de contrainte sont organisés par des lois spéciales.
 
-Art. 2
+###### Art. 4 d) Offices judiciaires[^4]
 
-b) Autorités judiciaires 2, 12, 13, 18, 19, 22, 26, 28, 29
+<sup>1</sup> Les offices judiciaires sont :
 
-1 Les autorités judiciaires sont :
+- a. les greffes des autorités judiciaires ;
+- b. les offices des poursuites et faillites ;
+- c. ...
+- d. l'office du registre du commerce.
 
-1.Pour le canton :
-a.
+<sup>2</sup> Les offices des poursuites et faillites et du registre du commerce sont organisés par des lois spéciales[^5] .
 
-le Tribunal cantonal ;
+###### Art. 5 …[^6]
 
-b.
+###### Art. 6 f) Magistrats judiciaires
 
-le Tribunal neutre ;
+<sup>1</sup> Sont magistrats judiciaires les personnes constituant les autorités judiciaires et leurs suppléants.
 
-c.
+<sup>2</sup> La présente loi règle leur statut.
 
-...
+###### Art. 7 g) Collaborateurs judiciaires[^7]
 
-d.
+<sup>1</sup> Sont collaborateurs judiciaires :
 
-le Tribunal des mineurs ;
+- a. le secrétaire général de l'ordre judiciaire et ses collaborateurs ;
+- b. ...
+- c. les collaborateurs des greffes des autorités judiciaires ;
+- d. les préposés aux poursuites et faillites et les collaborateurs de leurs offices ;
+- e. ...
+- f. ...
+- g. ...
+- h. le préposé au registre du commerce et les collaborateurs de son office.
 
-e.
+<sup>2</sup> Sur proposition du Tribunal cantonal, le Conseil d'Etat peut créer d'autres fonctions judiciaires.
 
-le Tribunal des baux ;
+<sup>3</sup> Le Tribunal cantonal peut autoriser un magistrat judiciaire à engager un ou plusieurs greffiers ad hoc.
 
-f.
+###### Art. 8 Attributions[^8] – a) Tribunal cantonal
 
-le Tribunal de prud'hommes de l'Administration
-cantonale ;
+<sup>1</sup> Le Tribunal cantonal dirige l'ordre judiciaire avec l'assistance du secrétaire général.
 
-g.
+<sup>2</sup> Il nomme les magistrats et il est l'autorité d'engagement des collaborateurs de l'ordre judiciaire.
 
-le juge d'application des peines ;
+<sup>3</sup> Il fixe l'organisation des autorités et offices judiciaires, sous réserve des compétences du Conseil d'Etat.
 
-h.
+<sup>4</sup> Il édicte les tarifs des frais judiciaires[^9] , qui sont publiés sous la même forme que les arrêtés.
 
-le Tribunal des mesures de contrainte ;
+<sup>5</sup> Il adopte le projet de budget.
 
-hbis la Chambre patrimoniale cantonale.
-.
-2.Par arrondissement ou district :
-i. les tribunaux d'arrondissement ;
-j. les justices de paix ;
-k.les tribunaux d'expropriation ;
-l. les tribunaux de prud'hommes.
+###### Art. 9 b) Conseil d'Etat[^10]
 
-Modifié par la loi du 12.05.1982 entrée en vigueur le 01.01.1983
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-18 Modifié par la loi du 12.11.2001 entrée en vigueur le 01.01.2003
-19 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-22 Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
-26 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-29 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-2
+<sup>1</sup> Sur proposition du Tribunal cantonal, le Conseil d'Etat :
 
-12
+- a. fixe par catégories le nombre des magistrats et collaborateurs judiciaires et, sous réserve des compétences du Grand Conseil, leur rétribution. L'article 108b est réservé ;
+- b. arrête le budget et les comptes de l'ordre judiciaire, pour les soumettre au Grand Conseil ;
+- c. pourvoit aux locaux de l'ordre judiciaire, sous réserve des obligations des communes ;
+- d. assure l'économat de l'ordre judiciaire.
 
-2
+###### Art. 10 c) Grand Conseil[^11]
 
-Art. 3
+<sup>1</sup> Le Tribunal cantonal est placé sous la haute surveillance du Grand Conseil.
 
-c) Lois spéciales 2, 22, 26, 28
+<sup>2</sup> Celle-ci est réglée par une loi spéciale[^12] .
 
-1 Le Tribunal des mineurs, les tribunaux d'expropriation, le Tribunal des baux, les tribunaux de
+###### Art. 10a d) Conseil de la magistrature[^13]
 
-prud'hommes, l'Office du juge d'application des peines et le Tribunal des mesures de contrainte sont
-organisés par des lois spéciales.
+<sup>1</sup> Le Conseil de la magistrature exerce la surveillance sur les magistrats judiciaires ainsi que sur l'organisation et le fonctionnement des autorités judiciaires, à l'exclusion de l'activité juridictionnelle et de la gestion financière.
 
-Art. 4
+###### Art. 11 Siège des autorités et des offices judiciaires[^14] – a) Lieu
 
-d) Offices judiciaires 13, 14, 25
+<sup>1</sup> Les autorités judiciaires siègent en règle générale au chef-lieu de la circonscription sur laquelle s'exerce la juridiction.
 
-1 Les offices judiciaires sont :
+<sup>2</sup> L'autorité de nomination fixe le siège de chaque autorité judiciaire, qui est en règle générale au chef-lieu de la circonscription sur laquelle s'exerce sa juridiction.
 
-a.
+<sup>3</sup> L'autorité de nomination fixe également le siège des offices judiciaires qui est en règle générale le même que celui de l'autorité dont ils relèvent. Le Tribunal cantonal fixe le siège des offices desservant plusieurs districts.
 
-les greffes des autorités judiciaires ;
+###### Art. 12 b) Heures d'ouverture[^15]
 
-b.
+<sup>1</sup> Les heures d'ouverture des guichets au public sont fixées et publiées par le Tribunal cantonal.
 
-les offices des poursuites et faillites ;
+###### Art. 13 Groupements d'offices
 
-c.
+<sup>1</sup> Le Tribunal cantonal peut réunir en un seul plusieurs greffes, même s'il s'agit d'offices différents.
 
-...
+###### Art. 14 Direction des offices[^16]
 
-d.
+<sup>1</sup> Le Tribunal cantonal fixe par voie de règlement l'organisation et la direction des offices judiciaires.
 
-l'office du registre du commerce.
+###### Art. 15 Recettes, dépenses, comptabilité[^17]
 
-2 Les offices des poursuites et faillites et du registre du commerce sont organisés par des lois
+<sup>1</sup> Les recettes de l'ordre judiciaire appartiennent à l'Etat.
 
-spéciales [B] .
+<sup>2</sup> Les dépenses de l'ordre judiciaire incombent à l'Etat, compte tenu des obligations des communes.
 
-[B] Voir respectivement loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale
+<sup>3</sup> La comptabilité des offices judiciaires est contrôlée par les soins du Tribunal cantonal, sous réserve des compétences du Contrôle cantonal des finances.
 
-sur la poursuite pour dettes et la faillite (BLV 280.05) et loi du 15.06.1999 sur le registre du
-commerce (BLV 221.41)
+## Chapitre II Magistrats de l'ordre judiciaire
 
-Art. 5
+### Section I Elections et nominations
 
-… 28
+###### Art. 16 Conditions générales[^18]
 
-Art. 6
+<sup>1</sup> Les personnes majeures, de nationalité suisse, qui ont l'exercice des droits civils et qui n'ont pas subi de condamnation pour des actes contraires à la probité ou à l'honneur, peuvent être magistrats judiciaires.
 
-f) Magistrats judiciaires
+<sup>2</sup> Le magistrat qui n'est pas domicilié dans le canton lors de sa nomination doit y prendre domicile dans le délai fixé par l'autorité de nomination. Les juges cantonaux suppléants n'ont pas l'obligation d'être domiciliés dans le canton.
 
-1 Sont magistrats judiciaires les personnes constituant les autorités judiciaires et leurs suppléants.
-2 La présente loi règle leur statut.
+<sup>3</sup> Sous réserve de cas exceptionnels, les magistrats professionnels et les juges suppléants au Tribunal cantonal doivent disposer d'une formation juridique.
 
-Art. 7
+###### Art. 17 Les magistrats professionnels[^19]
 
-g) Collaborateurs judiciaires 8, 13, 14, 19, 21, 24, 25
+<sup>1</sup> Les juges cantonaux, les présidents des tribunaux d'arrondissement, les présidents du Tribunal des mineurs, les présidents du Tribunal des baux, les juges de paix, les juges d'application des peines et les juges du Tribunal des mesures de contrainte sont magistrats judiciaires professionnels.
 
-1 Sont collaborateurs judiciaires :
+<sup>2</sup> Le Tribunal cantonal désigne parmi les autres magistrats ceux qui sont également professionnels.
 
-a.
+###### Art. 18 Incompatibilités[^20] – a) Parenté et alliance
 
-le secrétaire général de l'ordre judiciaire et ses collaborateurs ;
+<sup>1</sup> Ne peuvent appartenir comme magistrats à la même autorité judiciaire ou comme magistrats du Tribunal cantonal et du Collège des procureurs :
 
-b.
+- a. les époux, les partenaires enregistrés, les personnes menant de fait une vie de couple ;
+- b. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle ;
+- c. les parents et alliés en ligne directe et, dans la ligne collatérale, les parents et alliés jusqu'au troisième degré inclusivement.
 
-...
+<sup>2</sup> Ne peuvent siéger en même temps l'un au Conseil d'Etat ou au Collège des procureurs, l'autre au Tribunal cantonal :
 
-c.
+- a. les époux, les partenaires enregistrés, les personnes menant de fait une vie de couple;
+- b. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle;
+- c. les parents et alliés en ligne directe et, dans la ligne collatérale, les parents et alliés jusqu'au troisième degré inclusivement.
 
-les collaborateurs des greffes des autorités judiciaires ;
+<sup>3</sup> Celui qui donne lieu à une alliance d'un degré prohibé est réputé démissionnaire.
 
-Modifié par la loi du 12.05.1982 entrée en vigueur le 01.01.1983
-Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
-26 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-14 Modifié par la loi du 15.06.1999 entrée en vigueur le 01.02.2000
-25 Modifié par la loi du 30.10.2007 entrée en vigueur le 01.01.2008
-8
-Modifié par la loi du 05.12.1990 entrée en vigueur le 01.03.1991
-19 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-21 Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-24 Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-2
+###### Art. 18a a bis) Fonctions[^21]
 
-22
+<sup>1</sup> Les collaborateurs de l'Etat ne peuvent pas être magistrats judiciaires, sous réserve d'exceptions prévues par la loi.
 
-3
+<sup>2</sup> Les greffiers, greffiers-substituts et greffiers ad hoc peuvent être magistrats judiciaires.
 
-d.
+<sup>3</sup> Les membres du corps enseignant de l'Université de Lausanne peuvent être magistrats judiciaires.
 
-les préposés aux poursuites et faillites et les collaborateurs de leurs offices ;
+<sup>4</sup> Les collaborateurs de l'Etat de Vaud peuvent être nommés assesseurs de la justice de paix, juges assesseurs dans les tribunaux de prud'hommes et au Tribunal des baux, ainsi que juges au Tribunal des mineurs.
 
-e.
+<sup>4bis</sup> …
 
-...
+<sup>5</sup> L'article 15 alinéa 2 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^22] est réservé.
 
-f.
+###### Art. 19 b) Activités diverses[^23]
 
-...
+<sup>1</sup> Les magistrats judiciaires ne peuvent participer à aucune activité ni exercer aucune profession qui soit de nature à nuire à l'exercice de leur charge, à compromettre leur situation officielle ou à gêner leur indépendance. Le Tribunal cantonal veille à l'application de cette disposition, limite et contrôle le nombre de mandats privés qui leur sont confiés.
 
-g.
+<sup>2</sup> Même en charge à temps partiel, les juges cantonaux, les présidents des tribunaux d'arrondissement, les présidents du Tribunal des mineurs, les présidents du Tribunal des baux, les juges de paix, les juges d'application des peines et les juges du Tribunal des mesures de contrainte ne peuvent exercer la profession d'avocat, d'avocat-conseil, de notaire et d'agent d'affaires breveté. S'agissant des autres postes de magistrats judiciaires, les avocats et agents d'affaires brevetés ne peuvent plaider devant la juridiction à laquelle ils sont rattachés.
 
-...
+<sup>3</sup> …
 
-h.
+###### Art. 20 c) Activités politiques[^24]
 
-le préposé au registre du commerce et les collaborateurs de son office.
+<sup>1</sup> Les magistrats judiciaires professionnels ne peuvent assumer aucun mandat politique. Les autres magistrats judiciaires ne peuvent siéger ni au Grand Conseil, ni au Conseil des Etats, à l'exception des jurés.
 
-2 Sur proposition du Tribunal cantonal, le Conseil d'Etat peut créer d'autres fonctions judiciaires.
-3 Le Tribunal cantonal peut autoriser un magistrat judiciaire à engager un ou plusieurs greffiers ad hoc.
+###### Art. 21 d) Récusation
 
-Art. 8
+<sup>1</sup> Tout magistrat est tenu de se récuser lorsqu'il a déjà été saisi du même litige à raison d'une autre qualité ou fonction.
 
-Attributions 21, 24, 38
+###### Art. 22 Cumul de fonctions judiciaires
 
-a) Tribunal cantonal
+<sup>1</sup> Le Tribunal cantonal peut confier plusieurs charges à un magistrat judiciaire, lorsque celles-ci sont compatibles entre elles.
 
-1 Le Tribunal cantonal dirige l'ordre judiciaire avec l'assistance du secrétaire général.
-2 Il nomme les magistrats et il est l'autorité d'engagement des collaborateurs de l'ordre judiciaire.
-3 Il fixe l'organisation des autorités et offices judiciaires, sous réserve des compétences du Conseil
+###### Art. 23 Autorités compétentes[^25] – a) Pour l'élection des juges du Tribunal cantonal
 
-d'Etat.
+<sup>1</sup> Les juges, les juges suppléants du Tribunal cantonal, les assesseurs de la Cour de droit administratif et public et les assesseurs de la Cour des assurances sociales sont élus pour une durée de cinq ans par le Grand Conseil, à compter du 1er janvier de la troisième année suivant celle du renouvellement du Grand Conseil ; ils sont rééligibles.
 
-4 Il édicte les tarifs des frais judiciaires [C] , qui sont publiés sous la même forme que les arrêtés.
-5 Il adopte le projet de budget.
+<sup>2</sup> Si une vacance se produit au cours d'une législature, le nouveau juge est élu pour la fin de la période dans la prochaine session du Grand Conseil.
 
-[C] Tarif du 28.09.2010 des frais judiciaires civils ( BLV 270.11.5) et tarif du 28.09.2010 des frais
+<sup>3</sup> Les assesseurs peuvent exercer leur fonction au maximum jusqu'à l'âge de 75 ans révolus, même s'ils atteignent cet âge avant la fin de la législature pour laquelle ils ont été élus.
 
-judiciaires pénaux ( BLV 312.03.1)
+###### Art. 23a b) Pour l'élection des assesseurs de la Cour de droit administratif et public[^26]
 
-Art. 9
+<sup>1</sup> Le nombre des assesseurs de la Cour de droit administratif et public est au maximum de quarante.
 
-b) Conseil d'Etat 19, 21, 24
+<sup>2</sup> Le nombre des assesseurs de la Cour des assurances sociales est au maximum de vingt.
 
-1 Sur proposition du Tribunal cantonal, le Conseil d'Etat :
+###### Art. 24 c) Pour la nomination des autres magistrats[^27] – ca) Principe
 
-a.
+<sup>1</sup> Les magistrats judiciaires sont nommés pour cinq ans par le Tribunal cantonal, dans le mois de janvier de la troisième année suivant celle du renouvellement du Grand Conseil ; en règle générale, ils entrent en charge le 1er février suivant ; ils sont rééligibles.
 
-fixe par catégories le nombre des magistrats et collaborateurs judiciaires et, sous réserve des
-compétences du Grand Conseil, leur rétribution. L'article 108b est réservé ;
+<sup>2</sup> Si une vacance se produit au cours d'une période de cinq ans, le nouveau magistrat est nommé pour la fin de cette période.
 
-b.
+###### Art. 25 bb) Procédure de nomination[^28]
 
-arrête le budget et les comptes de l'ordre judiciaire, pour les soumettre au Grand Conseil ;
+<sup>1</sup> Sauf pour les charges que le Tribunal cantonal désigne par voie de règlement, toute nomination doit être précédée d'une annonce publique indiquant la charge vacante, les conditions posées aux candidats, le délai d'inscription et, le cas échéant, la classe de salaire.
 
-c.
+<sup>2</sup> Si cette annonce ne donne pas de résultat satisfaisant, le Tribunal cantonal peut la renouveler ou procéder par voie d'appel.
 
-pourvoit aux locaux de l'ordre judiciaire, sous réserve des obligations des communes ;
+<sup>3</sup> Le Tribunal cantonal ne peut, sans nouvelle annonce publique, nommer un candidat qui ne remplit pas les conditions posées.
 
-d.
+###### Art. 26 Contrôle de l'éligibilité[^29]
 
-assure l'économat de l'ordre judiciaire.
+<sup>1</sup> Les conditions d'éligibilité sont vérifiées par le Conseil de la magistrature pour les juges et les juges suppléants du Tribunal cantonal, par le Tribunal cantonal pour les autres magistrats.
 
-Art. 10
+<sup>2</sup> Sitôt après son élection, le magistrat nouvellement élu produit une déclaration signée par lui constatant qu'il n'est dans aucun cas de parenté ou d'alliance prohibé.
 
-c) Grand Conseil 31
+<sup>3</sup> Les dispositions du présent article ne s'appliquent ni aux jurés, ni aux assesseurs des tribunaux d'expropriation.
 
-1 Le Tribunal cantonal est placé sous la haute surveillance du Grand Conseil.
-2 Celle-ci est réglée par une loi spéciale [D] .
+###### Art. 27 Promesse solennelle – a) Formule
 
-Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-38 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-19 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-31 Modifié par la loi du 08.03.2011 entrée en vigueur le 01.06.2011
-21
-24
+<sup>1</sup> Au moment d'entrer en charge et après chaque réélection, tout magistrat judiciaire fait la promesse solennelle, en séance publique, selon la formule suivante: «Vous promettez d'être fidèle à la Constitution fédérale[^30] et à la Constitution du canton de Vaud[^1] , de maintenir et de défendre, en toute occasion et de tout votre pouvoir, les droits, la liberté, l'indépendance et l'honneur de votre pays, de vous conformer aux lois, de ne pas divulguer les faits dont vous aurez connaissance dans l'exercice de vos fonctions et qui doivent rester secrets, de remplir les devoirs de votre charge avec probité, diligence et dignité.»
 
-4
+<sup>2</sup> Cette lecture terminée, le magistrat lève la main et prononce ces mots: «Je le promets.»
 
-[D] Loi du 08.03.2011 sur la haute surveillance du Tribunal cantonal (BLV 173.35)
+###### Art. 28 b) Autorités recevant la promesse[^31]
 
-Art. 10a
+<sup>1</sup> Les juges et les juges suppléants du Tribunal cantonal ainsi que les juges du Tribunal neutre font la promesse devant le Grand Conseil.
 
-d) Conseil de la magistrature 38
+<sup>2</sup> Les autres magistrats professionnels énumérés à l'article 17 font la promesse devant le Tribunal cantonal ou sa délégation.
 
-1 Le Conseil de la magistrature exerce la surveillance sur les magistrats judiciaires ainsi que sur
+<sup>3</sup> Les autres magistrats font la promesse devant le corps auquel ils appartiennent.
 
-l'organisation et le fonctionnement des autorités judiciaires, à l'exclusion de l'activité juridictionnelle et
-de la gestion financière.
+### Section II Rétribution
 
-Art. 11
+###### Art. 29 Fixation de salaire[^32]
 
-Siège des autorités et des offices judiciaires 13, 19
+<sup>1</sup> Le salaire et la prévoyance des juges cantonaux sont réglés par une loi spéciale[^33] .
 
-a) Lieu
+<sup>2</sup> Le Grand Conseil fixe par décret le salaire des magistrats judiciaires professionnels de première instance.
 
-1 Les autorités judiciaires siègent en règle générale au chef-lieu de la circonscription sur laquelle
+<sup>3</sup> Le Conseil d'Etat détermine parmi les autres magistrats ceux qui reçoivent des salaires dans le cadre des échelles prévues par la loi sur le personnel de l'Etat de Vaud[^22] et ceux qui sont rétribués par indemnités.
 
-s'exerce la juridiction.
+<sup>4</sup> ...
 
-2 L'autorité de nomination fixe le siège de chaque autorité judiciaire, qui est en règle générale au chef-
+<sup>5</sup> ...
 
-lieu de la circonscription sur laquelle s'exerce sa juridiction.
+###### Art. 30 Application par analogie de la loi sur le personnel de l'Etat de Vaud[^34]
 
-3 L'autorité de nomination fixe également le siège des offices judiciaires qui est en règle générale le
+<sup>1</sup> Les articles 23, 24 et 25, 28, 30 à 33, 42 et 62 de la loi sur le personnel de l'Etat de Vaud[^22] s'appliquent par analogie aux magistrats autres que les juges cantonaux.
 
-même que celui de l'autorité dont ils relèvent. Le Tribunal cantonal fixe le siège des offices desservant
-plusieurs districts.
+### Section III Surveillance[^35]
 
-Art. 12
+###### Art. 31 Surveillance[^36]
 
-b) Heures d'ouverture 19
+<sup>1</sup> Le Tribunal cantonal surveille les autres autorités judiciaires. Il peut en outre déléguer ses compétences à des collaborateurs dans la mesure où il s'agit de contrôles administratifs.
 
-1 Les heures d'ouverture des guichets au public sont fixées et publiées par le Tribunal cantonal.
+<sup>2</sup> Il donne aux magistrats judiciaires les instructions utiles. Il peut les rappeler à l'ordre.
 
-Art. 13
+###### Art. 31a ...[^37] – ...
 
-Groupements d'offices
+<sup>1</sup> ...
 
-1 Le Tribunal cantonal peut réunir en un seul plusieurs greffes, même s'il s'agit d'offices différents.
+###### Art. 31abis[^38]
 
-Art. 14
+<sup>1</sup> ...
 
-Direction des offices 12, 13, 19, 22, 24
+###### Art. 31b ...[^39] – ...
 
-1 Le Tribunal cantonal fixe par voie de règlement l'organisation et la direction des offices judiciaires.
+<sup>1</sup> ...
 
-Art. 15
+<sup>2</sup> …
 
-Recettes, dépenses, comptabilité 19
+###### Art. 31c ...[^40]
 
-1 Les recettes de l'ordre judiciaire appartiennent à l'Etat.
-2 Les dépenses de l'ordre judiciaire incombent à l'Etat, compte tenu des obligations des communes.
-3 La comptabilité des offices judiciaires est contrôlée par les soins du Tribunal cantonal, sous réserve
+<sup>1</sup> ...
 
-des compétences du Contrôle cantonal des finances.
+<sup>2</sup> ...
 
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-19 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-12 Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-22 Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
-24 Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-38
-13
+###### Art. 32 ...[^41]
 
-5
+<sup>1</sup> ...
 
-Chapitre II
+- 1. ...
+- 2. ...
+- 3. ...
 
-Magistrats de l'ordre judiciaire
+<sup>2</sup> ...
 
-Section I
+###### Art. 32a ...[^42]
 
-Elections et nominations
+<sup>1</sup> ...
 
-Art. 16
+###### Art. 33 ...[^43] – ...
 
-Conditions générales 17, 24, 36
+<sup>1</sup> ...
 
-1 Les personnes majeures, de nationalité suisse, qui ont l'exercice des droits civils et qui n'ont pas subi
+<sup>2</sup> ...
 
-de condamnation pour des actes contraires à la probité ou à l'honneur, peuvent être magistrats
-judiciaires.
+###### Art. 34 ...[^44] – ...
 
-2 Le magistrat qui n'est pas domicilié dans le canton lors de sa nomination doit y prendre domicile dans
+<sup>1</sup> ...
 
-le délai fixé par l'autorité de nomination. Les juges cantonaux suppléants n'ont pas l'obligation d'être
-domiciliés dans le canton.
+<sup>2</sup> ...
 
-3 Sous réserve de cas exceptionnels, les magistrats professionnels et les juges suppléants au Tribunal
+<sup>3</sup> ...
 
-cantonal doivent disposer d'une formation juridique.
+###### Art. 35 ...[^45]
 
-Art. 17
+<sup>1</sup> ...
 
-Les magistrats professionnels 2, 12, 13, 22, 26, 27, 28, 30
+<sup>2</sup> ...
 
-1 Les juges cantonaux, les présidents des tribunaux d'arrondissement, les présidents du Tribunal des
+###### Art. 36 ...[^46]
 
-mineurs, les présidents du Tribunal des baux, les juges de paix, les juges d'application des peines et les
-juges du Tribunal des mesures de contrainte sont magistrats judiciaires professionnels.
-2 Le Tribunal cantonal désigne parmi les autres magistrats ceux qui sont également professionnels.
+<sup>1</sup> ...
 
-Art. 18
+###### Art. 37 ...[^47]
 
-Incompatibilités 23, 27, 38
+<sup>1</sup> ...
 
-a) Parenté et alliance
+- a. ...
+- b. ...
 
-1 Ne peuvent appartenir comme magistrats à la même autorité judiciaire ou comme magistrats du
+###### Art. 38 ...[^48]
 
-Tribunal cantonal et du Collège des procureurs :
-a.
+<sup>1</sup> ...
 
-les époux, les partenaires enregistrés, les personnes menant de fait une vie de couple ;
+<sup>2</sup> ...
 
-b.
+<sup>3</sup> ...
 
-une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne
-menant de fait une vie de couple avec elle ;
+<sup>4</sup> ...
 
-c.
+###### Art. 39 ...[^49]
 
-les parents et alliés en ligne directe et, dans la ligne collatérale, les parents et alliés jusqu'au
-troisième degré inclusivement.
+<sup>1</sup> ...
 
-Modifié par la loi du 12.11.2001 entrée en vigueur le 18.01.2002
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-36 Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
-2
-Modifié par la loi du 12.05.1982 entrée en vigueur le 01.01.1983
-12 Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-22 Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
-26 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-27 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-30 Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2011
-23 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-38 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-17
-24
+###### Art. 40 ...[^50] – ...
 
-6
+<sup>1</sup> ...
 
-2 Ne peuvent siéger en même temps l'un au Conseil d'Etat ou au Collège des procureurs, l'autre au
+<sup>2</sup> ...
 
-Tribunal cantonal :
-a.
+<sup>3</sup> ...
 
-les époux, les partenaires enregistrés, les personnes menant de fait une vie de couple;
+###### Art. 41 ...[^51]
 
-b.
+<sup>1</sup> ...
 
-une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne
-menant de fait une vie de couple avec elle;
+<sup>2</sup> ...
 
-c.
+<sup>3</sup> ...
 
-les parents et alliés en ligne directe et, dans la ligne collatérale, les parents et alliés jusqu'au
-troisième degré inclusivement.
+###### Art. 42 ...[^52] – ...
 
-3 Celui qui donne lieu à une alliance d'un degré prohibé est réputé démissionnaire.
+<sup>1</sup> ...
 
-Art. 18a
+- a. ...
+- b. ...
+- c. ...
 
-a bis) Fonctions 20, 24, 30, 36
+###### Art. 43 ...[^53]
 
-1 Les collaborateurs de l'Etat ne peuvent pas être magistrats judiciaires, sous réserve d'exceptions
+<sup>1</sup> ...
 
-prévues par la loi.
+<sup>2</sup> ...
 
-2 Les greffiers, greffiers-substituts et greffiers ad hoc peuvent être magistrats judiciaires.
-3 Les membres du corps enseignant de l'Université de Lausanne peuvent être magistrats judiciaires.
-4 Les collaborateurs de l'Etat de Vaud peuvent être nommés assesseurs de la justice de paix, juges
+###### Art. 44 ...[^54]
 
-assesseurs dans les tribunaux de prud'hommes et au Tribunal des baux, ainsi que juges au Tribunal
-des mineurs.
-4bis …
-5 L'article 15 alinéa 2 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud [E] est réservé.
+<sup>1</sup> ...
 
-[E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+###### Art. 45 ...[^55]
 
-Art. 19
+<sup>1</sup> ...
 
-b) Activités diverses 2, 13, 24, 26, 28
+<sup>2</sup> ...
 
-1 Les magistrats judiciaires ne peuvent participer à aucune activité ni exercer aucune profession qui
+<sup>3</sup> ...
 
-soit de nature à nuire à l'exercice de leur charge, à compromettre leur situation officielle ou à gêner leur
-indépendance. Le Tribunal cantonal veille à l'application de cette disposition, limite et contrôle le
-nombre de mandats privés qui leur sont confiés.
-2 Même en charge à temps partiel, les juges cantonaux, les présidents des tribunaux d'arrondissement,
+###### Art. 46 e) Responsabilité civile[^56]
 
-les présidents du Tribunal des mineurs, les présidents du Tribunal des baux, les juges de paix, les juges
-d'application des peines et les juges du Tribunal des mesures de contrainte ne peuvent exercer la
-profession d'avocat, d'avocat-conseil, de notaire et d'agent d'affaires breveté. S'agissant des autres
-postes de magistrats judiciaires, les avocats et agents d'affaires brevetés ne peuvent plaider devant la
-juridiction à laquelle ils sont rattachés.
+<sup>1</sup> La responsabilité civile des magistrats judiciaires pour le dommage causé à un tiers dans l'exercice de leur charge est réglée par une loi spéciale[^57] .
 
-Modifié par la loi du 21.09.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-30 Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2011
-36 Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
-2
-Modifié par la loi du 12.05.1982 entrée en vigueur le 01.01.1983
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-26 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-20
-24
+<sup>2</sup> L'article 40 de la loi sur le personnel de l'Etat de Vaud[^22] s'applique par analogie aux magistrats judiciaires dans la mesure où leur responsabilité est engagée selon le droit fédéral.
 
-7
+### Section IV Cessation des fonctions
 
-3…
+###### Art. 47 Principe
 
-Art. 20
+<sup>1</sup> L'âge obligatoire de la retraite, la démission, la non-réélection, la destitution et le renvoi pour justes motifs, selon le cas, peuvent seuls mettre fin à la charge du magistrat judiciaire.
 
-c) Activités politiques 2, 13
+###### Art. 48 Limite d'âge et démission[^58]
 
-1 Les magistrats judiciaires professionnels ne peuvent assumer aucun mandat politique. Les autres
+<sup>1</sup> Les magistrats judiciaires sont assurés à la Caisse de pensions de l'Etat de Vaud pour autant qu'ils en remplissent les conditions d'affiliation.
 
-magistrats judiciaires ne peuvent siéger ni au Grand Conseil, ni au Conseil des Etats, à l'exception des
-jurés.
+<sup>2</sup> Les magistrats judiciaires non affiliés à la Caisse de pensions de l'Etat de Vaud peuvent exercer leurs fonctions au maximum jusqu'à l'âge de 75 ans révolus, même s'ils atteignent cet âge avant la fin de la législature pour laquelle ils ont été élus.
 
-Art. 21
+<sup>3</sup> …
 
-d) Récusation
+<sup>4</sup> L'article 59, alinéas 1 et 2 de la loi sur le personnel de l'Etat de Vaud[^22] est applicable par analogie en cas de démission.
 
-1 Tout magistrat est tenu de se récuser lorsqu'il a déjà été saisi du même litige à raison d'une autre
+###### Art. 49 …[^59]
 
-qualité ou fonction.
+## Chapitre III Collaborateurs de l'ordre judiciaire
 
-Art. 22
+###### Art. 50 Statut[^60]
 
-Cumul de fonctions judiciaires
+<sup>1</sup> Les collaborateurs judiciaires sont régis par la loi sur le personnel de l'Etat de Vaud[^22] , par les dispositions complémentaires contenues dans la présente loi et, le cas échéant, par les lois spéciales concernant leurs offices.
 
-1 Le Tribunal cantonal peut confier plusieurs charges à un magistrat judiciaire, lorsque celles-ci sont
+###### Art. 51 Surveillance[^61]
 
-compatibles entre elles.
+<sup>1</sup> Le Tribunal cantonal surveille les offices et les collaborateurs judiciaires.
 
-Art. 23
+<sup>2</sup> Il leur donne les directives nécessaires.
 
-Autorités compétentes 24, 26, 34, 36, 38
+###### Art. 52 Collaborateurs à temps partiel[^62]
 
-a) Pour l'élection des juges du Tribunal cantonal
+<sup>1</sup> Les collaborateurs judiciaires qui ne doivent qu'une partie de leur temps à leurs fonctions sont rétribués par des salaires partiels ou par des indemnités versées par l'Etat.
 
-1 Les juges, les juges suppléants du Tribunal cantonal, les assesseurs de la Cour de droit administratif
+<sup>2</sup> Le cas des collaborateurs judiciaires rémunérés par émoluments est réservé.
 
-et public et les assesseurs de la Cour des assurances sociales sont élus pour une durée de cinq ans
-par le Grand Conseil, à compter du 1er janvier de la troisième année suivant celle du renouvellement du
-Grand Conseil ; ils sont rééligibles.
-2 Si une vacance se produit au cours d'une législature, le nouveau juge est élu pour la fin de la période
+## Chapitre IV Formation professionnelle
 
-dans la prochaine session du Grand Conseil.
+###### Art. 53 Principe[^63]
 
-3 Les assesseurs peuvent exercer leur fonction au maximum jusqu'à l'âge de 75 ans révolus, même s'ils
+<sup>1</sup> Le Tribunal cantonal prend les mesures nécessaires à la formation et au perfectionnement des magistrats et collaborateurs de l'ordre judiciaire, notamment par des cours et séminaires. Il peut en rendre la fréquentation obligatoire.
 
-atteignent cet âge avant la fin de la législature pour laquelle ils ont été élus.
+###### Art. 54 Stagiaires[^64]
 
-Art. 23a
+<sup>1</sup> Le Tribunal cantonal peut engager, dans les limites des crédits disponibles, des stagiaires rémunérés. Il organise leur stage de façon à leur faire connaître le fonctionnement des diverses autorités judiciaires et, s'il y a lieu, d'autres services de l'administration; il en surveille le déroulement.
 
-b) Pour l'élection des assesseurs de la Cour de droit administratif et public 24, 26
+<sup>2</sup> Les stagiaires n'ont pas la qualité de magistrats ni de collaborateurs de l'Etat. Ils sont soumis au secret professionnel. Ils peuvent être autorisés à assister aux délibérations des tribunaux, sans y prendre part.
 
-1 Le nombre des assesseurs de la Cour de droit administratif et public est au maximum de quarante.
-2 Le nombre des assesseurs de la Cour des assurances sociales est au maximum de vingt.
+###### Art. 55 Formation complémentaire[^65]
 
-Modifié par la loi du 12.05.1982 entrée en vigueur le 01.01.1983
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-24 Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-26 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-34 Modifié par la loi du 12.11.2013 entrée en vigueur le 01.01.2014
-36 Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
-38 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-2
+<sup>1</sup> Le Tribunal cantonal peut faire suivre des stages à un magistrat après sa nomination ou à un collaborateur après son engagement, pour compléter sa formation avant son entrée en charge.
 
-13
+###### Art. 56 Congés prolongés[^66]
 
-8
+<sup>1</sup> Le Tribunal cantonal peut accorder des congés prolongés aux magistrats et collaborateurs qui désirent suspendre leur activité, soit pour accepter une mission dans l'intérêt général du pays, soit pour compléter et améliorer leur formation professionnelle, soit pour d'autres motifs sérieux, si la marche de l'office le permet.
 
-Art. 24
+<sup>2</sup> Il décide dans chaque cas, après avoir requis le préavis du Département des finances, si et dans quelle mesure le salaire continuera à être versé pendant le congé et si celui-ci comptera comme temps de service.
 
-c) Pour la nomination des autres magistrats 13, 24, 38
+## Chapitre V Dispositions diverses
 
-ca) Principe
+###### Art. 57 Police de l'audience – a) Force publique
 
-1 Les magistrats judiciaires sont nommés pour cinq ans par le Tribunal cantonal, dans le mois de
+<sup>1</sup> Les magistrats judiciaires exercent la police de leurs audiences. Pour assurer la sécurité des personnes qui y participent et pour faire respecter l'ordre, ils disposent au besoin de la force publique.
 
-janvier de la troisième année suivant celle du renouvellement du Grand Conseil ; en règle générale, ils
-entrent en charge le 1er février suivant ; ils sont rééligibles.
-2 Si une vacance se produit au cours d'une période de cinq ans, le nouveau magistrat est nommé pour
+###### Art. 58 b) Fauteur de trouble[^67]
 
-la fin de cette période.
+<sup>1</sup> Celui qui, à l'audience d'une autorité judiciaire, trouble l'ordre ou manque gravement aux convenances, est passible d'une amende de cinq mille francs au plus.
 
-Art. 25
+<sup>2</sup> L'autorité statue séance tenante; son prononcé, motivé, est inscrit au procès-verbal de l'audience.
 
-bb) Procédure de nomination 21
+<sup>3</sup> …
 
-1 Sauf pour les charges que le Tribunal cantonal désigne par voie de règlement, toute nomination doit
+<sup>4</sup> Le condamné a le droit de recourir selon l'article 64, alinéa 2 du Code de procédure pénale suisse (ci-après : CPP)[^68] .
 
-être précédée d'une annonce publique indiquant la charge vacante, les conditions posées aux
-candidats, le délai d'inscription et, le cas échéant, la classe de salaire.
+###### Art. 59 c) Infraction commise en audience[^69]
 
-2 Si cette annonce ne donne pas de résultat satisfaisant, le Tribunal cantonal peut la renouveler ou
+<sup>1</sup> Si un fait paraissant constituer une infraction pénale est commis en audience, il en est dressé procès-verbal ainsi que des plaintes éventuelles, et une copie de celui-ci est adressée sans délai au Ministère public.
 
-procéder par voie d'appel.
+<sup>2</sup> Les dispositions du Code de procédure civile (CPC)[^70] et du CPP[^68] relatives au faux témoignage sont réservées.
 
-3 Le Tribunal cantonal ne peut, sans nouvelle annonce publique, nommer un candidat qui ne remplit pas
+###### Art. 60 Préséances
 
-les conditions posées.
+<sup>1</sup> Les magistrats exerçant la même charge prennent rang, après le président et le vice-président, dans l'ordre de leur élection, subsidiairement dans l'ordre d'âge.
 
-Art. 26
+###### Art. 61 …[^71]
 
-Contrôle de l'éligibilité 13, 27, 38
+###### Art. 62 Suppléants extraordinaires
 
-1 Les conditions d'éligibilité sont vérifiées par le Conseil de la magistrature pour les juges et les juges
+<sup>1</sup> Lorsqu'un magistrat et son suppléant ou substitut sont empêchés de fonctionner, le Tribunal cantonal désigne un suppléant extraordinaire, dont la fonction cesse dès la fin de l'empêchement.
 
-suppléants du Tribunal cantonal, par le Tribunal cantonal pour les autres magistrats.
+<sup>2</sup> Le président d'un tribunal peut de même, en cas d'urgence, remplacer un juge par un suppléant extraordinaire, qui ne peut être ni le greffier ni l'huissier. Il en est fait mention au procès-verbal.
 
-2 Sitôt après son élection, le magistrat nouvellement élu produit une déclaration signée par lui
+<sup>3</sup> Les incompatibilités prévues aux articles 19 et 20 ne s'appliquent pas aux suppléants extraordinaires.
 
-constatant qu'il n'est dans aucun cas de parenté ou d'alliance prohibé.
+###### Art. 63 Magistrat ad hoc
 
-3 Les dispositions du présent article ne s'appliquent ni aux jurés, ni aux assesseurs des tribunaux
+<sup>1</sup> Lorsque les circonstances le justifient, le Tribunal cantonal peut nommer un magistrat ad hoc pour remplir une mission dont il détermine l'objet ou la durée.
 
-d'expropriation.
+###### Art. 64 Remise et conservation des archives[^72]
 
-Art. 27
+<sup>1</sup> Le Tribunal cantonal fixe par voie de règlement les modalités de la remise des archives, dossiers, registres et autres documents, valeurs, meubles et objets lorsqu'un magistrat ou collaborateur de l'Etat est remplacé[^73] .
 
-Promesse solennelle
+<sup>2</sup> Il réglemente la conservation des archives judiciaires.
 
-a) Formule
+<sup>3</sup> Celles-ci sont entreposées aux frais de l'Etat.
 
-1 Au moment d'entrer en charge et après chaque réélection, tout magistrat judiciaire fait la promesse
+###### Art. 65 …[^74]
 
-solennelle, en séance publique, selon la formule suivante: «Vous promettez d'être fidèle à la
-Constitution fédérale [F] et à la Constitution du canton de Vaud [A] , de maintenir et de défendre, en toute
-occasion et de tout votre pouvoir, les droits, la liberté, l'indépendance et l'honneur de votre pays, de
-vous conformer aux lois, de ne pas divulguer les faits dont vous aurez connaissance dans l'exercice de
-vos fonctions et qui doivent rester secrets, de remplir les devoirs de votre charge avec probité,
-diligence et dignité.»
-2 Cette lecture terminée, le magistrat lève la main et prononce ces mots: «Je le promets.»
+###### Art. 66 …[^75]
 
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-38 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-21 Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-27 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-13
-24
+# Titre II Partie spéciale
 
-9
+## Chapitre I Le Tribunal cantonal
 
-[A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[F] Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+###### Art. 67 Les cours du Tribunal cantonal[^76]
 
-Art. 28
+<sup>1</sup> Le Tribunal cantonal comprend, outre la Cour plénière, des cours qui siègent à trois ou cinq juges, savoir :
 
-b) Autorités recevant la promesse 2, 12, 13, 20, 22, 24
+- a. une cour administrative ;
+- b. une cour civile ;
+- c. une chambre des recours civile ;
+- d. une cour des poursuites et faillites ;
+- e. une chambre des curatelles ;
+- f. une cour constitutionnelle ;
+- g. ...
+- h. une cour d'appel pénale ;
+- i. une chambre des recours pénale ;
+- j. ...
+- k. une cour de droit administratif et public ;
+- l. une cour d'appel civile ;
+- m. une cour des assurances sociales.
 
-1 Les juges et les juges suppléants du Tribunal cantonal ainsi que les juges du Tribunal neutre font la
+<sup>2</sup> Une cour peut être subdivisée en sections.
 
-promesse devant le Grand Conseil.
+<sup>3</sup> …
 
-2 Les autres magistrats professionnels énumérés à l'article 17 font la promesse devant le Tribunal
+<sup>4</sup> Les articles 13, alinéa 2 et 14, alinéa 3 de la loi d'introduction du Code de procédure pénale suisse (ci-après : LVCPP)[^77] , ainsi que l'article 84 de la présente loi sont réservés.
 
-cantonal ou sa délégation.
+###### Art. 68 Juges du Tribunal cantonal[^78]
 
-3 Les autres magistrats font la promesse devant le corps auquel ils appartiennent.
+<sup>1</sup> Sur proposition du Conseil de la magistrature, après consultation du Conseil d'Etat, le Grand Conseil fixe par décret au début de chaque législature la dotation maximale du Tribunal cantonal en juges cantonaux et le nombre maximal de postes de juges cantonaux pour la durée de la législature. Selon la même procédure, il peut augmenter, ou en cas de vacance, diminuer par voie de décret le nombre de juges en cours de législature. L'effectif total des juges est d'au moins 25,5 postes équivalent temps plein.
 
-Section II
-Art. 29
+<sup>1bis</sup> Les juges cantonaux peuvent exercer leur fonction à plein temps ou à temps partiel.
 
-Rétribution
-Fixation de salaire 2, 13, 19, 21, 24, 26, 28, 30
+<sup>1ter</sup> La Cour plénière du Tribunal cantonal peut autoriser un juge à modifier son taux d'occupation pendant sa période de fonction, pour autant que les plafonds de dotation et de postes fixés conformément à l'alinéa 1soient respectés. Elle peut pour ce faire utiliser tout ou partie d'un poste devenu vacant. Dans ce cas, elle en informe la Commission de présentation.
 
-1 Le salaire et la prévoyance des juges cantonaux sont réglés par une loi spéciale [G] .
-2 Le Grand Conseil fixe par décret le salaire des magistrats judiciaires professionnels de première
+<sup>2</sup> Sur proposition du Tribunal cantonal et après consultation du Conseil d'Etat, le Grand Conseil fixe dans le même décret le nombre maximal de juges cantonaux suppléants.
 
-instance.
+<sup>2bis</sup> Les juges cantonaux suppléants ne siègent pas en Cour plénière ni en Cour administrative.
 
-3 Le Conseil d'Etat détermine parmi les autres magistrats ceux qui reçoivent des salaires dans le cadre
+<sup>3</sup> La Cour de droit administratif et public comprend des assesseurs qui sont au nombre maximum de quarante.
 
-des échelles prévues par la loi sur le personnel de l'Etat de Vaud [E] et ceux qui sont rétribués par
-indemnités.
-4 ...
-5 ...
+<sup>4</sup> La Cour des assurances sociales comprend des assesseurs qui sont au nombre maximum de vingt.
 
-[E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[G] Voir loi du 06.12.1967 sur la rémunération et les pensions des juges cantonaux (BLV 173.33)
+###### Art. 68a Assesseurs de la Cour de droit administratif et public et de la Cour des assurances sociales[^79]
 
-Art. 30
+<sup>1</sup> Les assesseurs de la Cour de droit administratif et public et ceux de la Cour des assurances sociales ne siègent pas en Cour plénière ni en Cour administrative.
 
-Application par analogie de la loi sur le personnel de l'Etat de Vaud 21
+###### Art. 69 Cour plénière[^80] – a) Attributions
 
-1 Les articles 23, 24 et 25, 28, 30 à 33, 42 et 62 de la loi sur le personnel de l'Etat de Vaud [E] s'appliquent
+<sup>1</sup> La Cour plénière :
 
-par analogie aux magistrats autres que les juges cantonaux.
+- a. élit le président et le vice-président du Tribunal cantonal ;
+- b. répartit les juges entre les cours du Tribunal ;
+- c. édicte les règlements du Tribunal cantonal ;
+- d. nomme les magistrats professionnels ;
+- e. nomme les autres magistrats judiciaires. Un règlement du Tribunal cantonal peut déléguer cette compétence à la Cour administrative.
 
-[E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+###### Art. 70 b) Président et vice-président[^81]
 
-Modifié par la loi du 12.05.1982 entrée en vigueur le 01.01.1983
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-20 Modifié par la loi du 21.09.2004 entrée en vigueur le 01.01.2005
-22 Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
-24 Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-19 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-21 Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-26 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-30 Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2011
-2
+<sup>1</sup> L'élection du président et du vice-président du Tribunal cantonal a lieu chaque année.
 
-12
+<sup>2</sup> Le président et le vice-président sont rééligibles, mais ne peuvent rester en fonction plus de cinq ans consécutifs.
 
-10
+###### Art. 71 Règlement du Tribunal cantonal[^82]
 
-Section III
-Art. 31
+<sup>1</sup> Le Tribunal cantonal fixe par voie de règlements[^83] , dans les limites de la présente loi, les règles relatives aux attributions des cours et des sections, du président, du secrétaire général de l'ordre judiciaire et du greffier.
 
-Surveillance 24, 38
-Surveillance 21, 24, 38
+###### Art. 72 Attribution des sections[^84] – a) La Cour administrative
 
-1 Le Tribunal cantonal surveille les autres autorités judiciaires. Il peut en outre déléguer ses
+<sup>1</sup> La Cour administrative règle les affaires administratives qui, selon la loi ou les règlements du Tribunal cantonal[^83] , ne relèvent pas de la Cour plénière et vont au-delà de l'administration courante confiée au secrétaire général.
 
-compétences à des collaborateurs dans la mesure où il s'agit de contrôles administratifs.
-2 Il donne aux magistrats judiciaires les instructions utiles. Il peut les rappeler à l'ordre.
+<sup>2</sup> …
 
-Art. 31a
+<sup>3</sup> …
 
-... 24, 38
+###### Art. 73 b) La Chambre des recours civile[^85]
 
-...
+<sup>1</sup> La Chambre des recours civile connaît de tous les recours contre les décisions d'autorités judiciaires qui ne sont pas attribués par la loi ou le règlement à une autre section du Tribunal cantonal ou à une autre autorité judiciaire.
 
-1 ...
+<sup>2</sup> Elle connaît également des recours qui peuvent être formés, aux termes de la loi sur la profession d'avocat[^86] , de la loi sur la profession d'agent d'affaires breveté[^87] et de la loi sur le notariat[^88] contre les décisions de modération des notes d'honoraires et débours des avocats, agents d'affaires brevetés et notaires.
 
-Art. 31abis
+###### Art. 74 c) La Cour civile[^89]
 
-36, 38
+<sup>1</sup> La Cour civile statue sur toute cause que la loi place dans sa compétence.
 
-1 ...
+<sup>2</sup> Elle connaît des actions directes prévues à l'article 8 du Code de procédure civile suisse (CPC)[^70] .
 
-Art. 31b
+<sup>3</sup> Elle statue dans les causes pour lesquelles le droit fédéral impose une instance cantonale unique (art. 5 CPC).
 
-... 24, 36, 38
+###### Art. 75 d) La Cour des poursuites et faillites[^90]
 
-...
+<sup>1</sup> La Cour des poursuites et faillites est l'autorité supérieure de surveillance, au sens de la loi fédérale, en matière de poursuites et de faillites[^91] ; elle prononce, en outre, sur les recours formés contre les prononcés rendus en procédure sommaire de poursuites et de faillites et dans la procédure de séquestre.
 
-1 ...
-2…
+<sup>2</sup> Elle statue également sur les appels et recours en matière d'exécution forcée et d'exequatur de créances pécunaires ou en constitution de sûretés.
 
-Art. 31c
+###### Art. 76 e) La Chambre des curatelles[^92]
 
-... 24, 28, 38
+<sup>1</sup> La Chambre des curatelles est l'autorité de surveillance en matière de protection de l'adulte et de l'enfant.
 
-1 ...
-2 ...
+<sup>2</sup> Elle connaît de tous les recours ou appels contre les décisions et jugements des justices de paix.
 
-Art. 32
+###### Art. 76a ebis) La Cour constitutionnelle[^93]
 
-... 38
+<sup>1</sup> La Cour constitutionnelle connaît des causes qui lui sont confiées par la loi sur la juridiction constitutionnelle[^94] .
 
-1 ...
+###### Art. 77 …[^95]
 
-1.
+###### Art. 78 …[^96]
 
-...
+###### Art. 79 h) La Cour d'appel pénale[^97]
 
-2.
+<sup>1</sup> La Cour d'appel pénale statue sur :
 
-...
+- a. les appels formés contre les jugements rendus par les tribunaux de première instance, contre les décisions judiciaires ultérieures indépendantes et contre les décisions de confiscation indépendantes.
+- b. les demandes de révision.
 
-3.
+<sup>2</sup> Les membres de l'autorité de recours ne peuvent pas statuer dans la même affaire comme membres de la juridiction d'appel.
 
-...
+<sup>3</sup> Les membres de la juridiction d'appel ne peuvent pas statuer en révision dans la même affaire.
 
-2 ...
+###### Art. 80 i) La Chambre des recours pénale[^98]
 
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-21 Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-36 Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-24
-38
+<sup>1</sup> La Chambre des recours pénale statue sur les recours dirigés contre les actes de procédure et contre les décisions non sujettes à appel rendues par:
 
-11
+- a. les tribunaux de première instance ;
+- b. la police, le Ministère public et les autorités pénales compétentes en matière de contravention ;
+- c. le Tribunal des mesures de contrainte dans les cas prévus par le CPP[^77] ;
+- d. le juge d'application des peines selon la loi sur l'exécution des peines.
 
-Art. 32a
+<sup>2</sup> En principe, les membres de la juridiction de recours ne peuvent pas statuer en révision dans la même affaire.
 
-... 24, 38
+###### Art. 81 …[^99]
 
-1 ...
+###### Art. 82 …[^100]
 
-Art. 33
+###### Art. 83 j) La Cour de droit administratif et public[^101] – ja) En général
 
-... 24, 38
+<sup>1</sup> La compétence de la Cour de droit administratif et public est définie par l'article 92 de la loi sur la procédure administrative[^102] .
 
-...
+###### Art. 83a jb) Composition[^103]
 
-1 ...
-2 ...
+<sup>1</sup> Lorsqu'elle statue, la Cour de droit administratif et public est composée de trois magistrats, dont au moins un juge du Tribunal cantonal.
 
-Art. 34
+<sup>2</sup> Le mode de composition de la cour est arrêté par un règlement.
 
-... 38
+###### Art. 83b k) La Cour des assurances sociales[^104] – ka) En général
 
-...
+<sup>1</sup> La compétence de la Cour des assurances sociales est définie par l'article 93 de la loi sur la procédure administrative[^102] .
 
-1 ...
-2 ...
-3 ...
+###### Art. 83c kb) Composition[^105]
 
-Art. 35
+<sup>1</sup> Lorsqu'elle statue, la Cour des assurances sociales est composée de trois magistrats, dont au moins un juge du Tribunal cantonal.
 
-... 38
+<sup>2</sup> L'article 94 de la loi sur la procédure administrative[^102] est réservé.
 
-1 ...
-2 ...
+<sup>3</sup> Le mode de composition de la cour est arrêté par un règlement[^106] .
 
-Art. 36
+###### Art. 84 l) La Cour d'appel civile[^107]
 
-... 38
+<sup>1</sup> La Cour d'appel civile connaît de tous les appels formés en application de l'article 308 CPC[^70] .
 
-1 ...
+<sup>2</sup> Un membre de la Cour d'appel civile statue comme juge unique sur les appels formés contre les décisions sur mesures provisionnelles et sur mesures protectrices de l'union conjugale.
 
-Art. 37
+###### Art. 85 m) Attributions spéciales[^108]
 
-... 24, 30, 38
+<sup>1</sup> Le Tribunal cantonal est l'autorité de surveillance en matière de registre du commerce dans la mesure prévue par la loi spéciale en la matière[^109] .
 
-1 ...
+<sup>2</sup> Il est également l'autorité cantonale de surveillance en matière de registre pour l'engagement du bétail[^110] .
 
-a.
+## Chapitre II Le Tribunal neutre
 
-...
+###### Art. 86 Organisation[^111]
 
-b.
+<sup>1</sup> Le Grand Conseil élit les cinq membres du Tribunal neutre et les deux suppléants pour une durée de cinq ans à compter du 1er janvier de la troisième année suivant celle du renouvellement du Grand Conseil. Ils sont rééligibles. La procédure d'élection des juges cantonaux et de leurs suppléants est applicable à l'exception de l'évaluation et du préavis par le Conseil de la magistrature.
 
-...
+<sup>2</sup> Les juges, juges suppléants, assesseurs et greffiers du Tribunal cantonal, ainsi que les membres du Conseil de la magistrature ne peuvent pas siéger au Tribunal neutre.
 
-Art. 38
+<sup>3</sup> Les juges du Tribunal neutre ne sont pas tenus d'avoir leur domicile dans le canton; ils peuvent siéger jusqu'à 75 ans révolus.
 
-... 5, 21, 24, 38
+<sup>4</sup> Le Tribunal neutre siège à cinq juges. Pour le surplus, il s'organise librement.
 
-1 ...
-2 ...
-3 ...
-4 ...
+<sup>5</sup> Lorsqu'il statue sur une demande de récusation, le Tribunal neutre peut percevoir un émolument. Il fixe le montant de celui-ci dans un tarif.
 
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-30 Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2011
-5
-Modifié par la loi du 18.06.1984 entrée en vigueur le 01.01.1985
-21 Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-24
-38
+<sup>6</sup> Les membres du Tribunal neutre sont rémunérés par indemnités dont le montant est équivalent à celui de l'indemnité d'office des avocats.
 
-12
+## Chapitre III Les tribunaux d'arrondissement
 
-Art. 39
+###### Art. 87 Arrondissement[^112]
 
-... 24, 30, 38
+<sup>1</sup> Le canton est divisé en quatre arrondissements.
 
-1 ...
+<sup>2</sup> Sur proposition du Tribunal cantonal, le Conseil d'Etat délimite les arrondissements[^113] .
 
-Art. 40
+###### Art. 88 Principe et siège[^114]
 
-... 24, 38
+<sup>1</sup> Il y a pour chaque arrondissement un tribunal avec son greffe.
 
-...
+<sup>2</sup> Sur proposition du Tribunal cantonal, le Conseil d'Etat fixe le siège des tribunaux d'arrondissement[^113] .
 
-1 ...
-2 ...
-3 ...
+<sup>3</sup> …
 
-Art. 41
+###### Art. 89 Président[^115] – a) Président d'arrondissement
 
-... 24, 38
+<sup>1</sup> Les présidents de tribunaux d'arrondissement exercent leur charge dans un arrondissement.
 
-1 ...
-2 ...
-3 ...
+<sup>2</sup> Le Tribunal cantonal fixe le nombre de présidents exerçant leur charge dans chaque arrondissement.
 
-Art. 42
+###### Art. 90 b) Président itinérant[^116]
 
-... 24, 30, 38
+<sup>1</sup> Le Tribunal cantonal peut nommer des présidents itinérants, habilités à exercer leur charge dans plusieurs arrondissements sans être titulaires d'aucun.
 
-...
+<sup>2</sup> …
 
-1 ...
+<sup>3</sup> …
 
-a.
+<sup>4</sup> …
 
-...
+###### Art. 91 c) Premier président[^117] – ca) Désignation
 
-b.
+<sup>1</sup> Le Tribunal cantonal nomme un premier président et son suppléant.
 
-...
+<sup>2</sup> …
 
-c.
+###### Art. 92 cb) Attributions[^118]
 
-...
+<sup>1</sup> Le premier président assume la direction générale du tribunal d'arrondissement et répond de son fonctionnement.
 
-Art. 43
+<sup>2</sup> …
 
-... 24, 27, 38
+<sup>3</sup> …
 
-1 ...
-2 ...
+###### Art. 93 Vice-président[^119]
 
-Art. 44
+<sup>1</sup> Après consultation des présidents de l'arrondissement, le Tribunal cantonal peut nommer un ou plusieurs vice-présidents.
 
-... 24, 38
+<sup>2</sup> Le vice-président remplace le président dans l'instruction et le jugement des causes.
 
-1 ...
+<sup>3</sup> …
 
-Art. 45
+###### Art. 94 Juges[^120]
 
-... 24, 38
+<sup>1</sup> Outre le président, le tribunal d'arrondissement est formé:
 
-1 ...
-2 ...
+- a. des juges civils de l'arrondissement pour les affaires patrimoniales;
+- b. des juges de l'arrondissement pour les autres affaires civiles et les affaires pénales;
+- c. des juges de l'arrondissement pour les conflits relevant du tribunal de prud'hommes.
 
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2011
-38 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-27 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-24
-30
+<sup>2</sup> Sur proposition des présidents du tribunal d'arrondissement, le Tribunal cantonal nomme les juges et fixe leur nombre par arrondissement.
 
-13
+<sup>3</sup> Les juges civils des affaires patrimoniales peuvent être appelés à siéger occasionnellement dans un autre arrondissement.
 
-3 ...
+###### Art. 95 Greffe[^121]
 
-Art. 46
+<sup>1</sup> Le premier président est assisté dans la gestion du tribunal par le greffier auquel il peut déléguer certaines compétences.
 
-e) Responsabilité civile 21
+<sup>2</sup> Le greffier veille à la bonne marche du greffe. Il rend compte de son activité au premier président.
 
-1 La responsabilité civile des magistrats judiciaires pour le dommage causé à un tiers dans l'exercice
+<sup>3</sup> Le greffier et les greffiers-substituts remplissent en outre les fonctions que la procédure attribue au greffier.
 
-de leur charge est réglée par une loi spéciale [H] .
+###### Art. 96 Chambres[^122]
 
-2 L'article 40 de la loi sur le personnel de l'Etat de Vaud [E] s'applique par analogie aux magistrats
+<sup>1</sup> Les tribunaux d'arrondissement sont divisés en chambres, notamment une chambre civile, une chambre pénale, une chambre des poursuites et faillites et un tribunal de prud'hommes.
 
-judiciaires dans la mesure où leur responsabilité est engagée selon le droit fédéral.
-[E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+<sup>2</sup> Les présidents d'un même arrondissement exercent leur charge dans une ou plusieurs chambres.
 
-[H] Voir loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV
+<sup>3</sup> A la fin de chaque année, les présidents de l'arrondissement constituent les chambres du tribunal pour l'année suivante.
 
-170.11)
+###### Art. 96a Attributions[^123] – a) Affaires pénales
 
-Section IV
-Art. 47
+<sup>1</sup> Pour les causes pénales, le tribunal d'arrondissement est formé, en tant que tribunal correctionnel, du président et de deux juges, et, en tant que tribunal criminel, du président et de quatre juges (art. 9 et 10 LVCPP[^77] ).
 
-Cessation des fonctions
-Principe
+###### Art. 96b b) Affaires civiles[^124]
 
-1 L'âge obligatoire de la retraite, la démission, la non-réélection, la destitution et le renvoi pour justes
+<sup>1</sup> Pour les causes civiles, le tribunal d'arrondissement est formé du président et de deux juges.
 
-motifs, selon le cas, peuvent seuls mettre fin à la charge du magistrat judiciaire.
+<sup>2</sup> Le tribunal d'arrondissement statue sur toute cause que la loi place dans sa compétence.
 
-Art. 48
+<sup>3</sup> Le tribunal d'arrondissement connaît de toutes les causes patrimoniales dont la valeur litigieuse est supérieure à 30'000 francs et inférieure ou égale à 100'000 francs et qui ne sont pas attribuées par la loi à une autre autorité.
 
-Limite d'âge et démission 21, 34, 35, 36
+###### Art. 96c Président[^125] – a) Affaires pénales
 
-1 Les magistrats judiciaires sont assurés à la Caisse de pensions de l'Etat de Vaud pour autant qu'ils en
+<sup>1</sup> Le président du tribunal d'arrondissement, siégeant comme juge unique, constitue le tribunal de police (art. 8 LVCPP[^77] ).
 
-remplissent les conditions d'affiliation.
+<sup>2</sup> Il exerce en outre les attributions qui lui sont conférées par les lois spéciales.
 
-2 Les magistrats judiciaires non affiliés à la Caisse de pensions de l'Etat de Vaud peuvent exercer leurs
+###### Art. 96d b) Affaires civiles[^126]
 
-fonctions au maximum jusqu'à l'âge de 75 ans révolus, même s'ils atteignent cet âge avant la fin de la
-législature pour laquelle ils ont été élus.
-3…
-4 L'article 59, alinéas 1 et 2 de la loi sur le personnel de l'Etat de Vaud [E] est applicable par analogie en
+<sup>1</sup> Le président du tribunal d'arrondissement statue sur toute cause que la loi place dans sa compétence.
 
-cas de démission.
+<sup>2</sup> Le président du tribunal d'arrondissement connaît de toutes les causes patrimoniales dont la valeur litigieuse est comprise entre 10'000 et 30'000 francs et qui ne sont pas attribuées par la loi à une autre autorité.
 
-[E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+###### Art. 96e c) Compétence générale[^127]
 
-Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-Modifié par la loi du 12.11.2013 entrée en vigueur le 01.01.2014
-35 Modifié par la loi du 10.05.2016 entrée en vigueur le 01.09.2016
-36 Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
-21
-34
+<sup>1</sup> Le président du tribunal d'arrondissement est compétent pour statuer sur toute action civile, pénale ou administrative qui peut en vertu de la loi être portée devant une autorité judiciaire, lorsqu'aucune autre autorité n'est désignée pour en connaître.
 
-14
+## Chapitre IIIbis La Chambre patrimoniale cantonale[^128]
 
-Art. 49
+###### Art. 96f[^129]
 
-… 21, 24
+<sup>1</sup> La Chambre patrimoniale cantonale est rattachée au tribunal d'arrondissement de Lausanne.
 
-Chapitre III
-Art. 50
+<sup>2</sup> Elle est composée de trois présidents de tribunal d'arrondissement.
 
-Collaborateurs de l'ordre judiciaire
+<sup>3</sup> Le Tribunal cantonal désigne, parmi l'ensemble des présidents des tribunaux d'arrondissement, les magistrats qui composent cette chambre.
 
-Statut 21
+###### Art. 96g[^130]
 
-1 Les collaborateurs judiciaires sont régis par la loi sur le personnel de l'Etat de Vaud [E] , par les
+<sup>1</sup> La Chambre patrimoniale cantonale connaît, pour l'ensemble du canton, de toutes les causes patrimoniales dont la valeur litigieuse est supérieure à 100'000 francs, ainsi que toutes les causes qui lui sont attribuées par la loi.
 
-dispositions complémentaires contenues dans la présente loi et, le cas échéant, par les lois spéciales
-concernant leurs offices.
-[E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+## Chapitre IV ...[^131]
 
-Art. 51
+###### Art. 97 …[^132]
 
-Surveillance 21
+###### Art. 98 …[^133]
 
-1 Le Tribunal cantonal surveille les offices et les collaborateurs judiciaires.
-2 Il leur donne les directives nécessaires.
+###### Art. 99 …[^134]
 
-Art. 52
+###### Art. 100 …[^135]
 
-Collaborateurs à temps partiel 19, 21
+###### Art. 101 …[^136]
 
-1 Les collaborateurs judiciaires qui ne doivent qu'une partie de leur temps à leurs fonctions sont
+###### Art. 102 …[^137]
 
-rétribués par des salaires partiels ou par des indemnités versées par l'Etat.
+## Chapitre V ...[^138]
 
-2 Le cas des collaborateurs judiciaires rémunérés par émoluments est réservé.
+###### Art. 103 …[^139]
 
-Chapitre IV
-Art. 53
+###### Art. 104 …[^140]
 
-Formation professionnelle
+## Chapitre VI ...[^141]
 
-Principe 21
+###### Art. 105 …[^142]
 
-1 Le Tribunal cantonal prend les mesures nécessaires à la formation et au perfectionnement des
+###### Art. 106 …[^143]
 
-magistrats et collaborateurs de l'ordre judiciaire, notamment par des cours et séminaires. Il peut en
-rendre la fréquentation obligatoire.
+## Chapitre VII Les justices de paix
 
-Art. 54
+###### Art. 107 Définition[^144]
 
-Stagiaires 21
+<sup>1</sup> La justice de paix est formée des juges de paix, des vice-juges de paix et des assesseurs.
 
-1 Le Tribunal cantonal peut engager, dans les limites des crédits disponibles, des stagiaires rémunérés.
+###### Art. 107a Principe[^145]
 
-Il organise leur stage de façon à leur faire connaître le fonctionnement des diverses autorités
-judiciaires et, s'il y a lieu, d'autres services de l'administration; il en surveille le déroulement.
+<sup>1</sup> Il y a une justice de paix par district.
 
-2 Les stagiaires n'ont pas la qualité de magistrats ni de collaborateurs de l'Etat. Ils sont soumis au
+<sup>2</sup> Le Tribunal cantonal peut, avec l'accord du Conseil d'Etat, diviser le district en plusieurs offices ou réunir plusieurs districts en ressort.
 
-secret professionnel. Ils peuvent être autorisés à assister aux délibérations des tribunaux, sans y
-prendre part.
+<sup>3</sup> La justice de paix siège dans son district.
 
-Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-19 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-21
-24
+###### Art. 108 Président[^146]
 
-15
+<sup>1</sup> Le juge de paix préside la justice de paix.
 
-Art. 55
+<sup>2</sup> Il exerce sa charge dans un ressort, constitué d'un ou de plusieurs districts.
 
-Formation complémentaire 21
+<sup>3</sup> Le Tribunal cantonal détermine et organise les suppléances.
 
-1 Le Tribunal cantonal peut faire suivre des stages à un magistrat après sa nomination ou à un
+<sup>4</sup> …
 
-collaborateur après son engagement, pour compléter sa formation avant son entrée en charge.
+###### Art. 108a Vice-président[^147]
 
-Art. 56
+<sup>1</sup> Après consultation des juges de paix du district, le Tribunal cantonal peut nommer un ou plusieurs vice-juges de paix.
 
-Congés prolongés 21
+<sup>2</sup> Le vice-juge de paix remplace le juge de paix dans l'instruction et le jugement des causes.
 
-1 Le Tribunal cantonal peut accorder des congés prolongés aux magistrats et collaborateurs qui
+###### Art. 108b Assesseurs[^148]
 
-désirent suspendre leur activité, soit pour accepter une mission dans l'intérêt général du pays, soit pour
-compléter et améliorer leur formation professionnelle, soit pour d'autres motifs sérieux, si la marche de
-l'office le permet.
-2 Il décide dans chaque cas, après avoir requis le préavis du Département des finances, si et dans
+<sup>1</sup> Le Tribunal cantonal nomme de 4 à 50 assesseurs par district.
 
-quelle mesure le salaire continuera à être versé pendant le congé et si celui-ci comptera comme temps
-de service.
+###### Art. 109 Premier juge de paix[^149]
 
-Chapitre V
-Art. 57
+<sup>1</sup> Le Tribunal cantonal nomme pour chaque ressort un premier juge de paix et son suppléant.
 
-Dispositions diverses
+<sup>2</sup> Le premier juge de paix assume la direction générale de la justice de paix et répond de son fonctionnement.
 
-Police de l'audience
+###### Art. 109a Greffe[^150]
 
-a) Force publique
+<sup>1</sup> Le premier juge de paix est assisté dans la gestion de la justice de paix par le greffier auquel il peut déléguer certaines compétences. Pour le surplus, l'article 95 s'applique par analogie.
 
-1 Les magistrats judiciaires exercent la police de leurs audiences. Pour assurer la sécurité des
+###### Art. 110 Attributions et composition de la justice de paix[^151]
 
-personnes qui y participent et pour faire respecter l'ordre, ils disposent au besoin de la force publique.
+<sup>1</sup> La justice de paix est l'autorité de protection de l'adulte et de l'enfant au sens du Code civil suisse[^152] . Elle fonctionne en outre comme autorité compétente, sous réserve de recours au Tribunal cantonal :
 
-Art. 58
+- 1. pour prononcer une curatelle de portée générale ou pour désigner un curateur, en vertu des articles 393 et suivants CC et pour ordonner la mainlevée de ces mesures ;
+- 2. ...
+- 3. pour statuer sur les demandes volontaires de mesures de protection, ainsi que sur les demandes de mainlevée de ces mesures ;
+- 4. pour prononcer les placements à des fins d'assistance et en ordonner la mainlevée (art. 426 CC).
 
-b) Fauteur de trouble 27, 28
+<sup>2</sup> Pour ces causes, la justice de paix est constituée du juge de paix ou du vice-juge de paix, qui la préside, et de deux assesseurs.
 
-1 Celui qui, à l'audience d'une autorité judiciaire, trouble l'ordre ou manque gravement aux convenances,
+<sup>3</sup> La possibilité de siéger à quatre assesseurs est réservée.
 
-est passible d'une amende de cinq mille francs au plus.
+## Chapitre VIII ...
 
-2 L'autorité statue séance tenante; son prononcé, motivé, est inscrit au procès-verbal de l'audience.
-3…
-4 Le condamné a le droit de recourir selon l'article 64, alinéa 2 du Code de procédure pénale suisse (ci-
+###### Art. 111 …[^153]
 
-après : CPP) [I] .
+###### Art. 112 …[^154]
 
-[I] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+###### Art. 113 Attributions du juge de paix[^155] – a) Principe
 
-Art. 59
+<sup>1</sup> Le juge de paix statue sur toute cause que la loi place dans sa compétence.
 
-c) Infraction commise en audience 28
+<sup>1bis</sup> Le juge de paix connaît de toutes les causes patrimoniales dont la valeur litigieuse est inférieure à 10'000 francs et qui ne sont pas attribuées par la loi à une autre autorité. Cette règle est impérative.
 
-1 Si un fait paraissant constituer une infraction pénale est commis en audience, il en est dressé procès-
+<sup>2</sup> …
 
-verbal ainsi que des plaintes éventuelles, et une copie de celui-ci est adressée sans délai au Ministère
-public.
-2 Les dispositions du Code de procédure civile (CPC)[J] et du CPP [I] relatives au faux témoignage sont
+###### Art. 114 …[^156]
 
-réservées.
+# Titre III Dispositions complémentaires sur la compétence et la procédure
 
-Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-21
-27
+###### Art. 115 …[^157]
 
-16
+###### Art. 116 …[^158]
 
-[I] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[J] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+###### Art. 117 …[^159]
 
-Art. 60
+###### Art. 117a …[^160]
 
-Préséances
+###### Art. 117b …[^161]
 
-1 Les magistrats exerçant la même charge prennent rang, après le président et le vice-président, dans
+###### Art. 118 …[^162]
 
-l'ordre de leur élection, subsidiairement dans l'ordre d'âge.
+###### Art. 119 Entraide judiciaire[^163] – a) En matière civile et de poursuite et faillite
 
-Art. 61
+<sup>1</sup> …
 
-… 2, 12, 13, 24
+<sup>2</sup> …
 
-Art. 62
+<sup>3</sup> …
 
-Suppléants extraordinaires
+<sup>4</sup> Dans les affaires non soumises aux procédures fédérales, les autorités cantonales prêtent leur concours aux requêtes émanant d'autorités d'autres cantons, aux conditions du droit fédéral, applicable à titre supplétif.
 
-1 Lorsqu'un magistrat et son suppléant ou substitut sont empêchés de fonctionner, le Tribunal cantonal
+###### Art. 120 …[^164]
 
-désigne un suppléant extraordinaire, dont la fonction cesse dès la fin de l'empêchement.
+###### Art. 121 …[^165]
 
-2 Le président d'un tribunal peut de même, en cas d'urgence, remplacer un juge par un suppléant
+###### Art. 122 Règlement d'application
 
-extraordinaire, qui ne peut être ni le greffier ni l'huissier. Il en est fait mention au procès-verbal.
+<sup>1</sup> Le Tribunal cantonal réglemente les modalités d'application de la présente loi, sous réserve des compétences du Conseil d'Etat.
 
-3 Les incompatibilités prévues aux articles 19 et 20 ne s'appliquent pas aux suppléants extraordinaires.
+# Titre IV Dispositions transitoires, abrogatoires et finales
 
-Art. 63
+###### Art. 123[^166]
 
-Magistrat ad hoc
+<sup>1</sup> Les causes pendantes lors de l'entrée en vigueur de la loi du 5 décembre 2001 modifiant la loi du 12 décembre 1979 d'organisation judiciaire[^167] restent soumises à l'autorité compétente en vertu des dispositions modifiées ou abrogées.
 
-1 Lorsque les circonstances le justifient, le Tribunal cantonal peut nommer un magistrat ad hoc pour
+###### Art. 123a Causes pendantes[^168]
 
-remplir une mission dont il détermine l'objet ou la durée.
+<sup>1</sup> Les causes pendantes lors de l'entrée en vigueur de la loi du 17 mai 1999 modifiant celle du 12 décembre 1979[^169] d'organisation judiciaire restent soumises à l'autorité compétente en vertu des dispositions modifiées ou abrogées.
 
-Art. 64
+###### Art. 124 Limite d'âge[^170]
 
-Remise et conservation des archives 21
+<sup>1</sup> …
 
-1 Le Tribunal cantonal fixe par voie de règlement les modalités de la remise des archives, dossiers,
+<sup>2</sup> Les magistrats judiciaires non affiliés à la Caisse de pensions de l'Etat de Vaud, âgés d'au moins 58 ans révolus au moment de l'entrée en vigueur de la présente loi, demeurent soumis aux dispositions qui régissaient antérieurement la durée de leurs fonctions.
 
-registres et autres documents, valeurs, meubles et objets lorsqu'un magistrat ou collaborateur de l'Etat
-est remplacé [K] .
-2 Il réglemente la conservation des archives judiciaires.
-3 Celles-ci sont entreposées aux frais de l'Etat.
+###### Art. 124a Cour civile[^171]
 
-[K] Voir art. 111 règlement d'administration de l'ordre judiciaire du 07.07.1992 (BLV 173.01.3)
+<sup>1</sup> Jusqu'à la révision des dispositions de la loi fédérale d'organisation judiciaire[^172] régissant les contestations civiles pécuniaires, les présidents de tribunaux d'arrondissement[^173] peuvent être appelés à siéger à la Cour civile du Tribunal cantonal, en dérogation aux articles 88 et 89 de la présente loi.
 
-Modifié par la loi du 12.05.1982 entrée en vigueur le 01.01.1983
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-24 Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-21 Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-2
+<sup>2</sup> Lorsqu'il est fait usage de cette faculté, la Cour civile doit dans tous les cas rester composée d'une majorité de juges cantonaux.
 
-12
+###### Art. 124b Présidents itinérants[^174]
 
-17
+<sup>1</sup> Durant cette même période, et en dérogation à l'article 89 de la présente loi, le Tribunal cantonal peut nommer deux présidents itinérants supplémentaires.
 
-Art. 65
+###### Art. 124c Incompatibilités[^175]
 
-… 4, 12, 13, 15
+<sup>1</sup> Les dispositions concernant les incompatibilités introduites par la loi du 19 décembre 2006 modifiant celle du 12 décembre 1979 d'organisation judiciaire ne seront applicables qu'à partir du premier renouvellement complet ou partiel des autorités judiciaires mentionnées à l'article 2, postérieur à l'entrée en vigueur de la loi.
 
-Art. 66
+###### Art. 125 Modification de la Constitution
 
-… 24
+<sup>1</sup> L'entrée en vigueur de la présente loi est subordonnée à la modification de l'article 74, alinéa 1, de la Constitution du canton de Vaud, du 1er mars 1885[^176] .
 
-Titre II
+###### Art. 125a Disposition transitoire de la loi du 12.11.2013[^177]
 
-Partie spéciale
+<sup>1</sup> L'article 23, alinéa 3 de la présente loi est applicable aux assesseurs de la Cour de droit administratif et public et de la Cour des assurances sociales ayant atteint l'âge de 65 ans dans les six mois qui précèdent l'entrée en vigueur de la présente loi.
 
-Chapitre I
+###### Art. 125b Disposition transitoire de la loi du 07.02.2017[^178]
 
-Le Tribunal cantonal
+<sup>1</sup> Les membres du Tribunal neutre et leurs suppléants élus pour la période du 1er juillet 2012 au 30 juin 2017 demeurent en fonction jusqu'au 31 décembre 2017.
 
-Art. 67
+###### Art. 125c Disposition transitoire de la loi du 24 mai 2022[^179]
 
-Les cours du Tribunal cantonal 18, 19, 24, 26, 28, 29, 32
+<sup>1</sup> La durée des fonctions des autres magistrats judiciaires au sens de l'article 24 est prolongée jusqu'au 31 janvier 2025.
 
-1 Le Tribunal cantonal comprend, outre la Cour plénière, des cours qui siègent à trois ou cinq juges,
+###### Art. 126 Disposition abrogatoire
 
-savoir :
-a.
+<sup>1</sup> Est abrogée, sous réserve des articles 123 et 124 ci-dessus, la loi d'organisation judiciaire du 16 décembre 1947[^180] .
 
-une cour administrative ;
+###### Art. 127 Disposition finale
 
-b.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-une cour civile ;
-
-c.
-
-une chambre des recours civile ;
-
-d.
-
-une cour des poursuites et faillites ;
-
-e.
-
-une chambre des curatelles ;
-
-f.
-
-une cour constitutionnelle ;
-
-g.
-
-...
-
-h.
-
-une cour d'appel pénale ;
-
-i.
-
-une chambre des recours pénale ;
-
-j.
-
-...
-
-k.
-
-une cour de droit administratif et public ;
-
-l.
-
-une cour d'appel civile ;
-
-m.
-
-une cour des assurances sociales.
-
-2 Une cour peut être subdivisée en sections.
-3…
-
-Modifié par la loi du 23.11.1982 entrée en vigueur le 01.01.1983
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-15 Modifié par la loi du 14.12.1999 entrée en vigueur le 01.01.2001
-24 Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-18 Modifié par la loi du 12.11.2001 entrée en vigueur le 01.01.2003
-19 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-26 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-29 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-32 Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-4
-
-12
-
-18
-
-4 Les articles 13, alinéa 2 et 14, alinéa 3 de la loi d'introduction du Code de procédure pénale suisse (ci-
-
-après : LVCPP) [L] , ainsi que l'article 84 de la présente loi sont réservés.
-
-[L] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-
-Art. 68
-
-Juges du Tribunal cantonal 24, 27, 33, 36, 38
-
-1 Sur proposition du Conseil de la magistrature, après consultation du Conseil d'Etat, le Grand Conseil
-
-fixe par décret au début de chaque législature la dotation maximale du Tribunal cantonal en juges
-cantonaux et le nombre maximal de postes de juges cantonaux pour la durée de la législature. Selon la
-même procédure, il peut augmenter, ou en cas de vacance, diminuer par voie de décret le nombre de
-juges en cours de législature. L'effectif total des juges est d'au moins 25,5 postes équivalent temps
-plein.
-1bis Les juges cantonaux peuvent exercer leur fonction à plein temps ou à temps partiel.
-1ter La Cour plénière du Tribunal cantonal peut autoriser un juge à modifier son taux d'occupation
-
-pendant sa période de fonction, pour autant que les plafonds de dotation et de postes fixés
-conformément à l'alinéa 1soient respectés. Elle peut pour ce faire utiliser tout ou partie d'un poste
-devenu vacant. Dans ce cas, elle en informe la Commission de présentation.
-2 Sur proposition du Tribunal cantonal et après consultation du Conseil d'Etat, le Grand Conseil fixe
-
-dans le même décret le nombre maximal de juges cantonaux suppléants.
-
-2bis Les juges cantonaux suppléants ne siègent pas en Cour plénière ni en Cour administrative.
-3 La Cour de droit administratif et public comprend des assesseurs qui sont au nombre maximum de
-
-quarante.
-
-4 La Cour des assurances sociales comprend des assesseurs qui sont au nombre maximum de vingt.
-
-Art. 68a
-
-Assesseurs de la Cour de droit administratif et public et de la Cour des assurances
-sociales 24, 27
-
-1 Les assesseurs de la Cour de droit administratif et public et ceux de la Cour des assurances sociales
-
-ne siègent pas en Cour plénière ni en Cour administrative.
-
-Art. 69
-
-Cour plénière 24
-
-a) Attributions
-
-1 La Cour plénière :
-
-a.
-
-élit le président et le vice-président du Tribunal cantonal ;
-
-b.
-
-répartit les juges entre les cours du Tribunal ;
-
-c.
-
-édicte les règlements du Tribunal cantonal ;
-
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-33 Modifié par la loi du 30.10.2012 entrée en vigueur le 01.01.2013
-36 Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
-38 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-24
-27
-
-19
-
-d.
-
-nomme les magistrats professionnels ;
-
-e.
-
-nomme les autres magistrats judiciaires. Un règlement du Tribunal cantonal peut déléguer cette
-compétence à la Cour administrative.
-
-Art. 70
-
-b) Président et vice-président 24
-
-1 L'élection du président et du vice-président du Tribunal cantonal a lieu chaque année.
-2 Le président et le vice-président sont rééligibles, mais ne peuvent rester en fonction plus de cinq ans
-
-consécutifs.
-
-Art. 71
-
-Règlement du Tribunal cantonal 24
-
-1 Le Tribunal cantonal fixe par voie de règlements [M] , dans les limites de la présente loi, les règles
-
-relatives aux attributions des cours et des sections, du président, du secrétaire général de l'ordre
-judiciaire et du greffier.
-[M] Règlement organique du Tribunal cantonal du 13.11.2007 ( BLV 173.31.1)
-
-Art. 72
-
-Attribution des sections 24
-
-a) La Cour administrative
-
-1 La Cour administrative règle les affaires administratives qui, selon la loi ou les règlements du Tribunal
-
-cantonal [M] , ne relèvent pas de la Cour plénière et vont au-delà de l'administration courante confiée au
-secrétaire général.
-2…
-3…
-
-[M] Règlement organique du Tribunal cantonal du 13.11.2007 ( BLV 173.31.1)
-
-Art. 73
-
-b) La Chambre des recours civile 24, 29
-
-1 La Chambre des recours civile connaît de tous les recours contre les décisions d'autorités judiciaires
-
-qui ne sont pas attribués par la loi ou le règlement à une autre section du Tribunal cantonal ou à une
-autre autorité judiciaire.
-2 Elle connaît également des recours qui peuvent être formés, aux termes de la loi sur la profession
-
-d'avocat [N] , de la loi sur la profession d'agent d'affaires breveté [O] et de la loi sur le notariat [P] contre les
-décisions de modération des notes d'honoraires et débours des avocats, agents d'affaires brevetés et
-notaires.
-[N] Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
-[O] Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
-[P] Loi du 29.06.2004 sur le notariat (BLV 178.11)
-
-24
-29
-
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-20
-
-Art. 74
-
-c) La Cour civile 7, 13, 29
-
-1 La Cour civile statue sur toute cause que la loi place dans sa compétence.
-2 Elle connaît des actions directes prévues à l'article 8 du Code de procédure civile suisse (CPC)[J] .
-3 Elle statue dans les causes pour lesquelles le droit fédéral impose une instance cantonale unique
-
-(art. 5 CPC).
-
-[J] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-Art. 75
-
-d) La Cour des poursuites et faillites 24, 29
-
-1 La Cour des poursuites et faillites est l'autorité supérieure de surveillance, au sens de la loi fédérale,
-
-en matière de poursuites et de faillites [Q] ; elle prononce, en outre, sur les recours formés contre les
-prononcés rendus en procédure sommaire de poursuites et de faillites et dans la procédure de
-séquestre.
-2 Elle statue également sur les appels et recours en matière d'exécution forcée et d'exequatur de
-
-créances pécunaires ou en constitution de sûretés.
-
-[Q] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-
-Art. 76
-
-e) La Chambre des curatelles 19, 32
-
-1 La Chambre des curatelles est l'autorité de surveillance en matière de protection de l'adulte et de
-
-l'enfant.
-
-2 Elle connaît de tous les recours ou appels contre les décisions et jugements des justices de paix.
-
-Art. 76a
-
-ebis) La Cour constitutionnelle 24
-
-1 La Cour constitutionnelle connaît des causes qui lui sont confiées par la loi sur la juridiction
-
-constitutionnelle [R] .
-
-[R] Loi du 09.10.2004 sur la juridiction constitutionnelle (BLV 173.32)
-
-Art. 77
-
-… 19
-
-Art. 78
-
-… 24
-
-Art. 79
-
-h) La Cour d'appel pénale 28
-
-1 La Cour d'appel pénale statue sur :
-
-Modifié par la loi du 27.02.1990 entrée en vigueur le 18.05.1990
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-29 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-24 Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-19 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-32 Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-7
-
-13
-
-21
-
-a.
-
-les appels formés contre les jugements rendus par les tribunaux de première instance ;
-
-b.
-
-les demandes de révision.
-
-2 Les membres de l'autorité de recours ne peuvent pas statuer dans la même affaire comme membres
-
-de la juridiction d'appel.
-
-3 Les membres de la juridiction d'appel ne peuvent pas statuer en révision dans la même affaire.
-
-Art. 80
-
-i) La Chambre des recours pénale 28
-
-1 La Chambre des recours pénale statue sur les recours dirigés contre les actes de procédure et contre
-
-les décisions non sujettes à appel rendues par:
-a.
-
-les tribunaux de première instance ;
-
-b.
-
-la police, le Ministère public et les autorités pénales compétentes en matière de contravention ;
-
-c.
-
-le Tribunal des mesures de contrainte dans les cas prévus par le CPP [L] ;
-
-d.
-
-le juge d'application des peines selon la loi sur l'exécution des peines.
-
-2 En principe, les membres de la juridiction de recours ne peuvent pas statuer en révision dans la
-
-même affaire.
-
-[L] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-
-Art. 81
-
-… 19, 28
-
-Art. 82
-
-… 10, 24
-
-Art. 83
-
-j) La Cour de droit administratif et public 18, 24, 27
-
-ja) En général
-
-1 La compétence de la Cour de droit administratif et public est définie par l'article 92 de la loi sur la
-
-procédure administrative [S] .
-
-[S] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 83a
-
-jb) Composition 24
-
-1 Lorsqu'elle statue, la Cour de droit administratif et public est composée de trois magistrats, dont au
-
-moins un juge du Tribunal cantonal.
-
-2 Le mode de composition de la cour est arrêté par un règlement.
-
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-10 Modifié par la loi du 27.02.1995 entrée en vigueur le 09.05.1995
-24 Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-18 Modifié par la loi du 12.11.2001 entrée en vigueur le 01.01.2003
-27 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-28
-19
-
-22
-
-Art. 83b
-
-k) La Cour des assurances sociales 27
-
-ka) En général
-
-1 La compétence de la Cour des assurances sociales est définie par l'article 93 de la loi sur la procédure
-
-administrative [S] .
-
-[S] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 83c
-
-kb) Composition 27
-
-1 Lorsqu'elle statue, la Cour des assurances sociales est composée de trois magistrats, dont au moins
-
-un juge du Tribunal cantonal.
-
-2 L'article 94 de la loi sur la procédure administrative [S] est réservé.
-3 Le mode de composition de la cour est arrêté par un règlement [T] .
-
-[S] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[T] Règlement du 24.09.1986 sur les offices judiciaires ( BLV 173.01.1)
-
-Art. 84
-
-l) La Cour d'appel civile 28, 29
-
-1 La Cour d'appel civile connaît de tous les appels formés en application de l'article 308 CPC[J] .
-2 Un membre de la Cour d'appel civile statue comme juge unique sur les appels formés contre les
-
-décisions sur mesures provisionnelles et sur mesures protectrices de l'union conjugale.
-
-[J] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-Art. 85
-
-m) Attributions spéciales 8
-
-1 Le Tribunal cantonal est l'autorité de surveillance en matière de registre du commerce dans la mesure
-
-prévue par la loi spéciale en la matière [U] .
-
-2 Il est également l'autorité cantonale de surveillance en matière de registre pour l'engagement du
-
-bétail [V] .
-
-[U] Loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
-[V] Règlement du 29.09.1961 concernant l'engagement du bétail et la tenue des registres (BLV
-
-211.45.1)
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-29 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-8
-Modifié par la loi du 05.12.1990 entrée en vigueur le 01.03.1991
-27
-28
-
-23
-
-Chapitre II
-Art. 86
-
-Le Tribunal neutre
-
-Organisation 20, 24, 27, 37, 38
-
-1 Le Grand Conseil élit les cinq membres du Tribunal neutre et les deux suppléants pour une durée de
-
-cinq ans à compter du 1er janvier de la troisième année suivant celle du renouvellement du Grand
-Conseil. Ils sont rééligibles. La procédure d'élection des juges cantonaux et de leurs suppléants est
-applicable à l'exception de l'évaluation et du préavis par le Conseil de la magistrature.
-
-2 Les juges, juges suppléants, assesseurs et greffiers du Tribunal cantonal, ainsi que les membres du
-
-Conseil de la magistrature ne peuvent pas siéger au Tribunal neutre.
-
-3 Les juges du Tribunal neutre ne sont pas tenus d'avoir leur domicile dans le canton; ils peuvent siéger
-
-jusqu'à 75 ans révolus.
-
-4 Le Tribunal neutre siège à cinq juges. Pour le surplus, il s'organise librement.
-5 Lorsqu'il statue sur une demande de récusation, le Tribunal neutre peut percevoir un émolument. Il
-
-fixe le montant de celui-ci dans un tarif.
-
-6 Les membres du Tribunal neutre sont rémunérés par indemnités dont le montant est équivalent à
-
-celui de l'indemnité d'office des avocats.
-
-Chapitre III
-Art. 87
-
-Les tribunaux d'arrondissement
-
-Arrondissement 13
-
-1 Le canton est divisé en quatre arrondissements.
-2 Sur proposition du Tribunal cantonal, le Conseil d'Etat délimite les arrondissements [W] .
-
-[W] Voir arrêté du 10.04.2000 sur les arrondissements judiciaires et le siège des tribunaux
-
-d’arrondissement (BLV 173.01.2)
-
-Art. 88
-
-Principe et siège 13
-
-1 Il y a pour chaque arrondissement un tribunal avec son greffe.
-2 Sur proposition du Tribunal cantonal, le Conseil d'Etat fixe le siège des tribunaux d'arrondissement [W] .
-3…
-
-[W] Voir arrêté du 10.04.2000 sur les arrondissements judiciaires et le siège des tribunaux
-
-d’arrondissement (BLV 173.01.2)
-
-Modifié par la loi du 21.09.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-27 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-37 Modifié par la loi du 07.02.2017 entrée en vigueur le 01.07.2017
-38 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-20
-24
-
-24
-
-Art. 89
-
-Président 13
-
-a) Président d'arrondissement
-
-1 Les présidents de tribunaux d'arrondissement exercent leur charge dans un arrondissement.
-2 Le Tribunal cantonal fixe le nombre de présidents exerçant leur charge dans chaque arrondissement.
-
-Art. 90
-
-b) Président itinérant 13
-
-1 Le Tribunal cantonal peut nommer des présidents itinérants, habilités à exercer leur charge dans
-
-plusieurs arrondissements sans être titulaires d'aucun.
-2…
-3…
-4…
-
-Art. 91
-
-c) Premier président 13, 24
-
-ca) Désignation
-
-1 Le Tribunal cantonal nomme un premier président et son suppléant.
-2…
-
-Art. 92
-
-cb) Attributions 13, 24
-
-1 Le premier président assume la direction générale du tribunal d'arrondissement et répond de son
-
-fonctionnement.
-2…
-3…
-
-Art. 93
-
-Vice-président 13
-
-1 Après consultation des présidents de l'arrondissement, le Tribunal cantonal peut nommer un ou
-
-plusieurs vice-présidents.
-
-2 Le vice-président remplace le président dans l'instruction et le jugement des causes.
-3…
-
-Art. 94
-
-Juges 13
-
-1 Outre le président, le tribunal d'arrondissement est formé:
-
-a.
-
-des juges civils de l'arrondissement pour les affaires patrimoniales;
-
-b.
-
-des juges de l'arrondissement pour les autres affaires civiles et les affaires pénales;
-
-13
-24
-
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-
-25
-
-c.
-
-des juges de l'arrondissement pour les conflits relevant du tribunal de prud'hommes.
-
-2 Sur proposition des présidents du tribunal d'arrondissement, le Tribunal cantonal nomme les juges et
-
-fixe leur nombre par arrondissement.
-
-3 Les juges civils des affaires patrimoniales peuvent être appelés à siéger occasionnellement dans un
-
-autre arrondissement.
-
-Art. 95
-
-Greffe 1, 13
-
-1 Le premier président est assisté dans la gestion du tribunal par le greffier auquel il peut déléguer
-
-certaines compétences.
-
-2 Le greffier veille à la bonne marche du greffe. Il rend compte de son activité au premier président.
-3 Le greffier et les greffiers-substituts remplissent en outre les fonctions que la procédure attribue au
-
-greffier.
-
-Art. 96
-
-Chambres 13
-
-1 Les tribunaux d'arrondissement sont divisés en chambres, notamment une chambre civile, une
-
-chambre pénale, une chambre des poursuites et faillites et un tribunal de prud'hommes.
-
-2 Les présidents d'un même arrondissement exercent leur charge dans une ou plusieurs chambres.
-3 A la fin de chaque année, les présidents de l'arrondissement constituent les chambres du tribunal
-
-pour l'année suivante.
-
-Art. 96a
-
-Attributions 13, 28
-
-a) Affaires pénales
-
-1 Pour les causes pénales, le tribunal d'arrondissement est formé, en tant que tribunal correctionnel, du
-
-président et de deux juges, et, en tant que tribunal criminel, du président et de quatre juges
-(art. 9 et 10 LVCPP [L] ).
-
-[L] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-
-Art. 96b
-
-b) Affaires civiles 13
-
-1 Pour les causes civiles, le tribunal d'arrondissement est formé du président et de deux juges.
-2 Le tribunal d'arrondissement statue sur toute cause que la loi place dans sa compétence.
-3 Le tribunal d'arrondissement connaît de toutes les causes patrimoniales dont la valeur litigieuse est
-
-supérieure à 30'000 francs et inférieure ou égale à 100'000 francs et qui ne sont pas attribuées par la
-loi à une autre autorité.
-
-Modifié par la loi du 17.09.1980 entrée en vigueur le 01.01.1981
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-1
-
-13
-
-26
-
-Art. 96c
-
-Président 13, 28
-
-a) Affaires pénales
-
-1 Le président du tribunal d'arrondissement, siégeant comme juge unique, constitue le tribunal de
-
-police (art. 8 LVCPP [L] ).
-
-2 Il exerce en outre les attributions qui lui sont conférées par les lois spéciales.
-
-[L] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-
-Art. 96d
-
-b) Affaires civiles 13, 29
-
-1 Le président du tribunal d'arrondissement statue sur toute cause que la loi place dans sa
-
-compétence.
-
-2 Le président du tribunal d'arrondissement connaît de toutes les causes patrimoniales dont la valeur
-
-litigieuse est comprise entre 10'000 et 30'000 francs et qui ne sont pas attribuées par la loi à une autre
-autorité.
-
-Art. 96e
-
-c) Compétence générale 13
-
-1 Le président du tribunal d'arrondissement est compétent pour statuer sur toute action civile, pénale
-
-ou administrative qui peut en vertu de la loi être portée devant une autorité judiciaire, lorsqu'aucune
-autre autorité n'est désignée pour en connaître.
-
-Chapitre IIIbis La Chambre patrimoniale cantonale 29
-Art. 96f
-
-29
-
-1 La Chambre patrimoniale cantonale est rattachée au tribunal d'arrondissement de Lausanne.
-2 Elle est composée de trois présidents de tribunal d'arrondissement.
-3 Le Tribunal cantonal désigne, parmi l'ensemble des présidents des tribunaux d'arrondissement, les
-
-magistrats qui composent cette chambre.
-
-Art. 96g
-
-29
-
-1 La Chambre patrimoniale cantonale connaît, pour l'ensemble du canton, de toutes les causes
-
-patrimoniales dont la valeur litigieuse est supérieure à 100'000 francs, ainsi que toutes les causes qui
-lui sont attribuées par la loi.
-
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-29 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-13
-28
-
-27
-
-Chapitre IV
-
-... 28
-
-Art. 97
-
-… 28
-
-Art. 98
-
-… 24, 28
-
-Art. 99
-
-… 1, 28
-
-Art. 100
-
-… 28
-
-Art. 101
-
-… 1, 20, 21, 26, 28
-
-Art. 102
-
-… 28
-
-Chapitre V
-Art. 103
-
-… 3, 28
-
-Art. 104
-
-… 28
-
-Chapitre VI
-Art. 105
-
-… 12, 28
-
-Art. 106
-
-… 12, 28
-
-Chapitre VII
-Art. 107
-
-... 28
-
-... 12, 28
-
-Les justices de paix
-
-Définition 19
-
-1 La justice de paix est formée des juges de paix, des vice-juges de paix et des assesseurs.
-
-Art. 107a
-
-Principe 19
-
-1 Il y a une justice de paix par district.
-2 Le Tribunal cantonal peut, avec l'accord du Conseil d'Etat, diviser le district en plusieurs offices ou
-
-réunir plusieurs districts en ressort.
-
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-1
-Modifié par la loi du 17.09.1980 entrée en vigueur le 01.01.1981
-20 Modifié par la loi du 21.09.2004 entrée en vigueur le 01.01.2005
-21 Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-26 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-3
-Modifié par la loi du 15.09.1982 entrée en vigueur le 01.01.1983
-12 Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-19 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-28
-24
-
-28
-
-3 La justice de paix siège dans son district.
-
-Art. 108
-
-Président 19, 24
-
-1 Le juge de paix préside la justice de paix.
-2 Il exerce sa charge dans un ressort, constitué d'un ou de plusieurs districts.
-3 Le Tribunal cantonal détermine et organise les suppléances.
-4…
-
-Art. 108a
-
-Vice-président 19
-
-1 Après consultation des juges de paix du district, le Tribunal cantonal peut nommer un ou plusieurs
-
-vice-juges de paix.
-
-2 Le vice-juge de paix remplace le juge de paix dans l'instruction et le jugement des causes.
-
-Art. 108b
-
-Assesseurs 19, 24
-
-1 Le Tribunal cantonal nomme de 4 à 50 assesseurs par district.
-
-Art. 109
-
-Premier juge de paix 19, 24
-
-1 Le Tribunal cantonal nomme pour chaque ressort un premier juge de paix et son suppléant.
-2 Le premier juge de paix assume la direction générale de la justice de paix et répond de son
-
-fonctionnement.
-
-Art. 109a
-
-Greffe 19, 27
-
-1 Le premier juge de paix est assisté dans la gestion de la justice de paix par le greffier auquel il peut
-
-déléguer certaines compétences. Pour le surplus, l'article 95 s'applique par analogie.
-
-Art. 110
-
-Attributions et composition de la justice de paix 19, 29, 32
-
-1 La justice de paix est l'autorité de protection de l'adulte et de l'enfant au sens du Code civil suisse [X] .
-
-Elle fonctionne en outre comme autorité compétente, sous réserve de recours au Tribunal cantonal :
-1.
-
-pour prononcer une curatelle de portée générale ou pour désigner un curateur, en vertu des
-articles 393 et suivants CC et pour ordonner la mainlevée de ces mesures ;
-
-2.
-
-...
-
-3.
-
-pour statuer sur les demandes volontaires de mesures de protection, ainsi que sur les demandes de
-mainlevée de ces mesures ;
-
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 12.06.2007 entrée en vigueur le 01.01.2008
-27 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-29 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-32 Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-19
-24
-
-29
-
-4.
-
-pour prononcer les placements à des fins d'assistance et en ordonner la mainlevée (art. 426 CC).
-
-2 Pour ces causes, la justice de paix est constituée du juge de paix ou du vice-juge de paix, qui la
-
-préside, et de deux assesseurs.
-
-3 La possibilité de siéger à quatre assesseurs est réservée.
-
-[X] Code civil suisse du 10 décembre 1907, RS 210
-
-Chapitre VIII
-
-...
-
-Art. 111
-
-… 19
-
-Art. 112
-
-… 19
-
-Art. 113
-
-Attributions du juge de paix 1, 13, 16, 19, 29
-
-a) Principe
-
-1 Le juge de paix statue sur toute cause que la loi place dans sa compétence.
-1bis Le juge de paix connaît de toutes les causes patrimoniales dont la valeur litigieuse est inférieure
-
-à 10'000 francs et qui ne sont pas attribuées par la loi à une autre autorité. Cette règle est impérative.
-2…
-
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 17.09.1980 entrée en vigueur le 01.01.1981
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-16 Modifié par la loi du 30.01.2001 entrée en vigueur le 17.04.2001
-29 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-19
-1
-
-30
-
-Art. 114
-
-… 19, 29
-
-Titre III
-
-Dispositions complémentaires sur la compétence et la
-procédure
-
-Art. 115
-
-… 29
-
-Art. 116
-
-… 13, 29
-
-Art. 117
-
-… 29
-
-Art. 117a
-
-… 9, 29
-
-Art. 117b
-
-… 9, 11, 29
-
-Art. 118
-
-… 28, 29
-
-Art. 119
-
-Entraide judiciaire 2, 13, 29
-
-a) En matière civile et de poursuite et faillite
-
-1…
-2…
-3…
-4 Dans les affaires non soumises aux procédures fédérales, les autorités cantonales prêtent leur
-
-concours aux requêtes émanant d'autorités d'autres cantons, aux conditions du droit fédéral,
-applicable à titre supplétif.
-
-Art. 120
-
-… 12, 28
-
-Art. 121
-
-… 28
-
-Art. 122
-
-Règlement d'application
-
-1 Le Tribunal cantonal réglemente les modalités d'application de la présente loi, sous réserve des
-
-compétences du Conseil d'Etat.
-
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-13 Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-9
-Modifié par la loi du 21.06.1993 entrée en vigueur le 01.09.1993
-11 Modifié par la loi du 27.02.1995 entrée en vigueur le 09.05.1995
-28 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-2
-Modifié par la loi du 12.05.1982 entrée en vigueur le 01.01.1983
-12 Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-19
-29
-
-31
-
-Titre IV
-Art. 123
-
-Dispositions transitoires, abrogatoires et finales
-19
-
-1 Les causes pendantes lors de l'entrée en vigueur de la loi du 5 décembre 2001 modifiant la loi du 12
-
-décembre 1979 d'organisation judiciaire [Y] restent soumises à l'autorité compétente en vertu des
-dispositions modifiées ou abrogées.
-[Y] La loi du 05.12.2001 est entrée en vigueur le 01.10.2004 (FAO 20.08.2004)
-
-Art. 123a
-
-Causes pendantes 13
-
-1 Les causes pendantes lors de l'entrée en vigueur de la loi du 17 mai 1999 modifiant celle du 12
-
-décembre 1979 [Z] d'organisation judiciaire restent soumises à l'autorité compétente en vertu des
-dispositions modifiées ou abrogées.
-[Z] La loi du 17.05.1999 est entrée en vigueur le 01.10.2000 (R 1999 152)
-
-Art. 124
-
-Limite d'âge 5
-
-1…
-2 Les magistrats judiciaires non affiliés à la Caisse de pensions de l'Etat de Vaud, âgés d'au moins 58
-
-ans révolus au moment de l'entrée en vigueur de la présente loi, demeurent soumis aux dispositions qui
-régissaient antérieurement la durée de leurs fonctions.
-
-Art. 124a
-
-Cour civile 6
-
-1 Jusqu'à la révision des dispositions de la loi fédérale d'organisation judiciaire [AA] régissant les
-
-contestations civiles pécuniaires, les présidents de tribunaux d'arrondissement [AB] peuvent être
-appelés à siéger à la Cour civile du Tribunal cantonal, en dérogation aux articles 88 et 89 de la présente
-loi.
-2 Lorsqu'il est fait usage de cette faculté, la Cour civile doit dans tous les cas rester composée d'une
-
-majorité de juges cantonaux.
-
-[AA] Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
-[AB] Mise à jour par la loi du 17.05.1999 sur l’adaptation terminologique de la législation vaudoise
-
-ensuite de la réforme de l’organisation judiciaire (RA 1999 159)
-
-Art. 124b
-
-Présidents itinérants 6
-
-1 Durant cette même période, et en dérogation à l'article 89 de la présente loi, le Tribunal cantonal peut
-
-nommer deux présidents itinérants supplémentaires.
-
-19
-13
-5
-6
-
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.10.2004
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-Modifié par la loi du 18.06.1984 entrée en vigueur le 01.01.1985
-Modifié par la loi du 01.03.1989 entrée en vigueur le 02.05.1989
-
-32
-
-Art. 124c
-
-Incompatibilités 23
-
-1 Les dispositions concernant les incompatibilités introduites par la loi du 19 décembre 2006 modifiant
-
-celle du 12 décembre 1979 d'organisation judiciaire ne seront applicables qu'à partir du premier
-renouvellement complet ou partiel des autorités judiciaires mentionnées à l'article 2, postérieur à
-l'entrée en vigueur de la loi.
-
-Art. 125
-
-Modification de la Constitution
-
-1 L'entrée en vigueur de la présente loi est subordonnée à la modification de l'article 74, alinéa 1, de la
-
-Constitution du canton de Vaud, du 1er mars 1885 [AC] .
-
-[AC] Votation populaire des 1/2.03.1980 (RA 1980 33)
-
-Art. 125a
-
-Disposition transitoire de la loi du 12.11.2013[AD]
-
-1 L'article 23, alinéa 3 de la présente loi est applicable aux assesseurs de la Cour de droit administratif
-
-et public et de la Cour des assurances sociales ayant atteint l'âge de 65 ans dans les six mois qui
-précèdent l'entrée en vigueur de la présente loi.
-[AD] Correspond à l'article 2 de la loi modifiante du 12.11.2013
-
-Art. 125b
-
-Disposition transitoire de la loi du 07.02.2017[AE]
-
-1 Les membres du Tribunal neutre et leurs suppléants élus pour la période du 1er
-
-juillet 2012 au 30 juin 2017 demeurent en fonction jusqu'au 31 décembre 2017.
-[AE] Correspond à l'article 2 de la loi modifiante du 07.02.2017
-
-Art. 125c
-
-Disposition transitoire de la loi du 24 mai 2022 38
-
-1 La durée des fonctions des autres magistrats judiciaires au sens de l'article 24 est prolongée jusqu'au
-
-31 janvier 2025.
-
-Art. 126
-
-Disposition abrogatoire
-
-1 Est abrogée, sous réserve des articles 123 et 124 ci-dessus, la loi d'organisation judiciaire du 16
-
-décembre 1947 [AF] .
-
-[AF] RA 1947 461
-
-Art. 127
-
-Disposition finale
-
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
-vigueur.
-
-23
-38
-
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-
-33
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Historique: Modif. 2 du 12.05.1982 (Modification Al. 1 ch.1; entrée en vigueur au 01.01.1983) / Modif. 12 du 19.06.1995 (Modification Al. 1 ch.2 g; entrée en vigueur au 29.08.1995) / Modif. 13 du 17.05.1999 (Modification Al. 1 ch.2 f; entrée en vigueur au 01.10.2000) / Modif. 18 du 12.11.2001 (Introduction Al. 1 ch.1 f; entrée en vigueur au 01.01.2003) / Modif. 19 du 05.12.2001 (Abrogation Al. 1 ch.2 h; entrée en vigueur au 01.10.2004) / Modif. 22 du 04.07.2006 (Modification Al. 1 g-i; entrée en vigueur au 01.01.2007) / Modif. 26 du 06.05.2008 (Modification Al. 1 ch.1; entrée en vigueur au 01.01.2009) / Modif. 28 du 19.05.2009 (Modification Al. 1 ch.2 i; entrée en vigueur au 01.01.2011; Introduction Al. 1 ch.1 h; entrée en vigueur au 01.01.2011; Abrogation Al. 1 ch.1 c; entrée en vigueur au 01.01.2011) / Modif. 29 du 16.12.2009 (Introduction Al. 1 ch.1 hbis; entrée en vigueur au 01.01.2011)
+[^3]: Historique: Modif. 2 du 12.05.1982 (Modification Art. 3; entrée en vigueur au 01.01.1983) / Modif. 22 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 26 du 06.05.2008 (Modification Art. 3; entrée en vigueur au 01.01.2009) / Modif. 28 du 19.05.2009 (Modification Art. 3; entrée en vigueur au 01.01.2011)
+[^4]: Historique: Modif. 13 du 17.05.1999 (Modification Al. 1 d,2; entrée en vigueur au 01.10.2000) / Modif. 14 du 15.06.1999 (Modification Al. 1 d; entrée en vigueur au 01.02.2000) / Modif. 25 du 30.10.2007 (Abrogation Al. 1 c; entrée en vigueur au 01.01.2008)
+[^5]: Voir respectivement loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite (BLV 280.05) et loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
+[^6]: Historique: Modif. 28 du 19.05.2009 (Abrogation Art. 5; entrée en vigueur au 01.01.2011)
+[^7]: Historique: Modif. 8 du 05.12.1990 (Modification Al. 1 h; entrée en vigueur au 01.03.1991) / Modif. 13 du 17.05.1999 (Modification Al. 1 f; entrée en vigueur au 01.10.2000) / Modif. 14 du 15.06.1999 (Modification Al. 1 h; entrée en vigueur au 01.02.2000; Abrogation Al. 1 f; entrée en vigueur au 01.02.2000) / Modif. 19 du 05.12.2001 (Abrogation Al. 1 g; entrée en vigueur au 01.10.2004) / Modif. 21 du 18.01.2005 (Modification Al. 1 c-f,h; entrée en vigueur au 01.05.2005) / Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 25 du 30.10.2007 (Abrogation Al. 1 e; entrée en vigueur au 01.01.2008)
+[^8]: Historique: Modif. 21 du 18.01.2005 (Modification Al. 2; entrée en vigueur au 01.05.2005) / Modif. 24 du 12.06.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Modification Al. 2; entrée en vigueur au 01.01.2023)
+[^9]: Tarif du 28.09.2010 des frais judiciaires civils ( BLV 270.11.5) et tarif du 28.09.2010 des frais judiciaires pénaux ( BLV 312.03.1)
+[^10]: Historique: Modif. 19 du 05.12.2001 (Modification Al. 1 a; entrée en vigueur au 01.10.2004) / Modif. 21 du 18.01.2005 (Modification Al. 1 a; entrée en vigueur au 01.05.2005) / Modif. 24 du 12.06.2007 (Modification Al. 1 a; entrée en vigueur au 01.01.2008)
+[^11]: Historique: Modif. 31 du 08.03.2011 (Modification Art. 10; entrée en vigueur au 01.06.2011)
+[^12]: Loi du 08.03.2011 sur la haute surveillance du Tribunal cantonal (BLV 173.35)
+[^13]: Historique: Modif. 38 du 24.05.2022 (Introduction Art. 10a; entrée en vigueur au 01.01.2023)
+[^14]: Historique: Modif. 13 du 17.05.1999 (Modification Al. 3; entrée en vigueur au 01.10.2000) / Modif. 19 du 05.12.2001 (Modification Al. 3; entrée en vigueur au 01.10.2004)
+[^15]: Historique: Modif. 19 du 05.12.2001 (Modification Art. 12; entrée en vigueur au 01.10.2004)
+[^16]: Historique: Modif. 12 du 19.06.1995 (Modification Art. 14; entrée en vigueur au 29.08.1995) / Modif. 13 du 17.05.1999 (Modification Art. 14; entrée en vigueur au 01.10.2000) / Modif. 19 du 05.12.2001 (Modification Art. 14; entrée en vigueur au 01.10.2004) / Modif. 22 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^17]: Historique: Modif. 19 du 05.12.2001 (Modification Al. 1,3; entrée en vigueur au 01.10.2004)
+[^18]: Historique: Modif. 17 du 12.11.2001 (Introduction Al. 3; entrée en vigueur au 18.01.2002) / Modif. 24 du 12.06.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 36 du 17.01.2017 (Modification Al. 2; entrée en vigueur au 01.05.2017)
+[^19]: Historique: Modif. 2 du 12.05.1982 (Modification Art. 17; entrée en vigueur au 01.01.1983) / Modif. 12 du 19.06.1995 (Modification Al. 1; entrée en vigueur au 29.08.1995) / Modif. 13 du 17.05.1999 (Modification Art. 17; entrée en vigueur au 01.10.2000) / Modif. 22 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 26 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 27 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 28 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 30 du 09.11.2010 (Modification Art. 17; entrée en vigueur au 01.01.2011)
+[^20]: Historique: Modif. 23 du 19.12.2006 (Modification Al. 1,2; entrée en vigueur au 01.01.2007) / Modif. 27 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 38 du 24.05.2022 (Modification Al. 1-2; entrée en vigueur au 01.01.2023)
+[^21]: Historique: Modif. 20 du 21.09.2004 (Introduction Art. 18a; entrée en vigueur au 01.01.2005) / Modif. 24 du 12.06.2007 (Modification Al. 4-4bis; entrée en vigueur au 01.01.2008) / Modif. 30 du 09.11.2010 (Abrogation Al. 4bis; entrée en vigueur au 01.01.2011) / Modif. 36 du 17.01.2017 (Modification Al. 4; entrée en vigueur au 01.05.2017)
+[^22]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^23]: Historique: Modif. 2 du 12.05.1982 (Modification Art. 19; entrée en vigueur au 01.01.1983) / Modif. 13 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000; Abrogation Al. 2,3; entrée en vigueur au 01.10.2000) / Modif. 24 du 12.06.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008) / Modif. 26 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 28 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^24]: Historique: Modif. 2 du 12.05.1982 (Modification Art. 20; entrée en vigueur au 01.01.1983) / Modif. 13 du 17.05.1999 (Modification Art. 20; entrée en vigueur au 01.10.2000)
+[^25]: Historique: Modif. 24 du 12.06.2007 (Modification Al. t,1; entrée en vigueur au 01.01.2008) / Modif. 26 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 34 du 12.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Al. 3; entrée en vigueur au 01.01.2014) / Modif. 36 du 17.01.2017 (Modification Al. 3; entrée en vigueur au 01.05.2017) / Modif. 38 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^26]: Historique: Modif. 24 du 12.06.2007 (Introduction Art. 23a; entrée en vigueur au 01.01.2008) / Modif. 26 du 06.05.2008 (Introduction Al. 2; entrée en vigueur au 01.01.2009)
+[^27]: Historique: Modif. 13 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000) / Modif. 24 du 12.06.2007 (Modification Art. 24; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^28]: Historique: Modif. 21 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005)
+[^29]: Historique: Modif. 13 du 17.05.1999 (Modification Al. 3; entrée en vigueur au 01.10.2000) / Modif. 27 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 38 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^30]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^31]: Historique: Modif. 2 du 12.05.1982 (Modification Art. 28; entrée en vigueur au 01.01.1983) / Modif. 12 du 19.06.1995 (Modification Al. 1; entrée en vigueur au 29.08.1995) / Modif. 13 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000) / Modif. 20 du 21.09.2004 (Modification Al. 1; entrée en vigueur au 01.01.2005) / Modif. 22 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 24 du 12.06.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008)
+[^32]: Historique: Modif. 2 du 12.05.1982 (Modification Art. 29; entrée en vigueur au 01.01.1983) / Modif. 13 du 17.05.1999 (Modification Al. 2,3; entrée en vigueur au 01.10.2000; Abrogation Al. 4; entrée en vigueur au 01.10.2000) / Modif. 19 du 05.12.2001 (Modification Al. 2; entrée en vigueur au 01.10.2004; Abrogation Al. 5; entrée en vigueur au 01.10.2004) / Modif. 21 du 18.01.2005 (Modification Al. 1-3; entrée en vigueur au 01.05.2005) / Modif. 24 du 12.06.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008) / Modif. 26 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 28 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 30 du 09.11.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^33]: Voir loi du 06.12.1967 sur la rémunération et les pensions des juges cantonaux (BLV 173.33)
+[^34]: Historique: Modif. 21 du 18.01.2005 (Modification Art. 30; entrée en vigueur au 01.05.2005)
+[^35]: Historique: Modif. 24 du 12.06.2007 (Modification ; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Modification ; entrée en vigueur au 01.01.2023)
+[^36]: Historique: Modif. 21 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005) / Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^37]: Historique: Modif. 24 du 12.06.2007 (Introduction Art. 31a; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1; entrée en vigueur au 01.01.2023)
+[^38]: Historique: Modif. 36 du 17.01.2017 (Introduction Art. 31abis; entrée en vigueur au 01.05.2017) / Modif. 38 du 24.05.2022 (Abrogation Al. 1; entrée en vigueur au 01.01.2023)
+[^39]: Historique: Modif. 24 du 12.06.2007 (Introduction Art. 31b; entrée en vigueur au 01.01.2008) / Modif. 36 du 17.01.2017 (Abrogation Al. 2; entrée en vigueur au 01.05.2017) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1; entrée en vigueur au 01.01.2023)
+[^40]: Historique: Modif. 24 du 12.06.2007 (Introduction Art. 31c; entrée en vigueur au 01.01.2008) / Modif. 28 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-2; entrée en vigueur au 01.01.2023)
+[^41]: Historique: Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-2; entrée en vigueur au 01.01.2023)
+[^42]: Historique: Modif. 24 du 12.06.2007 (Introduction Art. 32a; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1; entrée en vigueur au 01.01.2023)
+[^43]: Historique: Modif. 24 du 12.06.2007 (Modification Art. 33; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-2; entrée en vigueur au 01.01.2023)
+[^44]: Historique: Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-3; entrée en vigueur au 01.01.2023)
+[^45]: Historique: Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-2; entrée en vigueur au 01.01.2023)
+[^46]: Historique: Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1; entrée en vigueur au 01.01.2023)
+[^47]: Historique: Modif. 24 du 12.06.2007 (Modification Art. 37; entrée en vigueur au 01.01.2008) / Modif. 30 du 09.11.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1; entrée en vigueur au 01.01.2023)
+[^48]: Historique: Modif. 5 du 18.06.1984 (Abrogation Al. 4; entrée en vigueur au 01.01.1985) / Modif. 21 du 18.01.2005 (Modification Al. 2,3; entrée en vigueur au 01.05.2005) / Modif. 24 du 12.06.2007 (Modification Al. 2,4; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-4; entrée en vigueur au 01.01.2023)
+[^49]: Historique: Modif. 24 du 12.06.2007 (Modification Art. 39; entrée en vigueur au 01.01.2008) / Modif. 30 du 09.11.2010 (Modification Art. 39; entrée en vigueur au 01.01.2011) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1; entrée en vigueur au 01.01.2023)
+[^50]: Historique: Modif. 24 du 12.06.2007 (Modification Al. t; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-3; entrée en vigueur au 01.01.2023)
+[^51]: Historique: Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-3; entrée en vigueur au 01.01.2023)
+[^52]: Historique: Modif. 24 du 12.06.2007 (Modification Art. 42; entrée en vigueur au 01.01.2008) / Modif. 30 du 09.11.2010 (Modification Art. 42; entrée en vigueur au 01.01.2011) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1; entrée en vigueur au 01.01.2023)
+[^53]: Historique: Modif. 24 du 12.06.2007 (Modification Art. 43; entrée en vigueur au 01.01.2008) / Modif. 27 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-2; entrée en vigueur au 01.01.2023)
+[^54]: Historique: Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1; entrée en vigueur au 01.01.2023)
+[^55]: Historique: Modif. 24 du 12.06.2007 (Modification Art. 45; entrée en vigueur au 01.01.2008) / Modif. 38 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-3; entrée en vigueur au 01.01.2023)
+[^56]: Historique: Modif. 21 du 18.01.2005 (Modification Al. 2; entrée en vigueur au 01.05.2005)
+[^57]: Voir loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
+[^58]: Historique: Modif. 21 du 18.01.2005 (Modification Al. 4; entrée en vigueur au 01.05.2005) / Modif. 34 du 12.11.2013 (Modification Al. 2; entrée en vigueur au 01.01.2014) / Modif. 35 du 10.05.2016 (Modification Al. 1; entrée en vigueur au 01.09.2016) / Modif. 36 du 17.01.2017 (Modification Al. 2; entrée en vigueur au 01.05.2017; Abrogation Al. 3; entrée en vigueur au 01.05.2017)
+[^59]: Historique: Modif. 21 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005) / Modif. 24 du 12.06.2007 (Abrogation Art. 49; entrée en vigueur au 01.01.2008)
+[^60]: Historique: Modif. 21 du 18.01.2005 (Modification Art. 50; entrée en vigueur au 01.05.2005)
+[^61]: Historique: Modif. 21 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005)
+[^62]: Historique: Modif. 19 du 05.12.2001 (Abrogation Al. 2; entrée en vigueur au 01.10.2004) / Modif. 21 du 18.01.2005 (Modification Art. 52; entrée en vigueur au 01.05.2005)
+[^63]: Historique: Modif. 21 du 18.01.2005 (Modification Art. 53; entrée en vigueur au 01.05.2005)
+[^64]: Historique: Modif. 21 du 18.01.2005 (Modification Al. 2; entrée en vigueur au 01.05.2005)
+[^65]: Historique: Modif. 21 du 18.01.2005 (Modification Art. 55; entrée en vigueur au 01.05.2005)
+[^66]: Historique: Modif. 21 du 18.01.2005 (Modification Art. 56; entrée en vigueur au 01.05.2005)
+[^67]: Historique: Modif. 27 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 3; entrée en vigueur au 01.01.2009) / Modif. 28 du 19.05.2009 (Modification Al. 4; entrée en vigueur au 01.01.2011)
+[^68]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^69]: Historique: Modif. 28 du 19.05.2009 (Modification Art. 59; entrée en vigueur au 01.01.2011)
+[^70]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^71]: Historique: Modif. 2 du 12.05.1982 (Modification Art. 61; entrée en vigueur au 01.01.1983) / Modif. 12 du 19.06.1995 (Modification Art. 61; entrée en vigueur au 29.08.1995) / Modif. 13 du 17.05.1999 (Modification Art. 61; entrée en vigueur au 01.10.2000) / Modif. 24 du 12.06.2007 (Abrogation Art. 61; entrée en vigueur au 01.01.2008)
+[^72]: Historique: Modif. 21 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005)
+[^73]: Voir art. 111 règlement d'administration de l'ordre judiciaire du 07.07.1992 (BLV 173.01.3)
+[^74]: Historique: Modif. 4 du 23.11.1982 (Modification Art. 65; entrée en vigueur au 01.01.1983) / Modif. 12 du 19.06.1995 (Modification Art. 65; entrée en vigueur au 29.08.1995) / Modif. 13 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000) / Modif. 15 du 14.12.1999 (Abrogation Art. 65; entrée en vigueur au 01.01.2001)
+[^75]: Historique: Modif. 24 du 12.06.2007 (Abrogation Art. 66; entrée en vigueur au 01.01.2008)
+[^76]: Historique: Modif. 18 du 12.11.2001 (Abrogation Al. 1 k; entrée en vigueur au 01.01.2003) / Modif. 19 du 05.12.2001 (Abrogation Al. 1 f; entrée en vigueur au 01.10.2004) / Modif. 24 du 12.06.2007 (Modification Al. 1 f,k, 2; entrée en vigueur au 01.01.2008; Abrogation Al. 1 g,j; entrée en vigueur au 01.01.2008) / Modif. 26 du 06.05.2008 (Modification Al. 1 m; entrée en vigueur au 01.01.2009; Abrogation Al. 3; entrée en vigueur au 01.01.2009) / Modif. 28 du 19.05.2009 (Introduction Al. 4; entrée en vigueur au 01.01.2011) / Modif. 29 du 16.12.2009 (Modification Al. 1 c,l, 4; entrée en vigueur au 01.01.2011) / Modif. 32 du 29.05.2012 (Modification Al. 1 e; entrée en vigueur au 01.01.2013)
+[^77]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^78]: Historique: Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007; Modification Al. t,2; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008) / Modif. 27 du 28.10.2008 (Modification Al. 1,3; entrée en vigueur au 01.01.2009; Introduction Al. 4; entrée en vigueur au 01.01.2009) / Modif. 33 du 30.10.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013; Introduction Al. 2bis; entrée en vigueur au 01.01.2013) / Modif. 36 du 17.01.2017 (Modification Al. 1,2; entrée en vigueur au 01.05.2017; Introduction Al. 1bis, 1ter; entrée en vigueur au 01.05.2017) / Modif. 38 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^79]: Historique: Modif. 24 du 12.06.2007 (Introduction Art. 68a; entrée en vigueur au 01.01.2008) / Modif. 27 du 28.10.2008 (Modification Art. 68a; entrée en vigueur au 01.01.2009)
+[^80]: Historique: Modif. 24 du 12.06.2007 (Modification Al. 1 b-d; entrée en vigueur au 01.01.2008; Introduction Al. 1 e; entrée en vigueur au 01.01.2008)
+[^81]: Historique: Modif. 24 du 12.06.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008)
+[^82]: Historique: Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^83]: Règlement organique du Tribunal cantonal du 13.11.2007 ( BLV 173.31.1)
+[^84]: Historique: Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 2-3; entrée en vigueur au 01.01.2008)
+[^85]: Historique: Modif. 24 du 12.06.2007 (Introduction Al. 2; entrée en vigueur au 01.01.2008) / Modif. 29 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^86]: Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
+[^87]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
+[^88]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
+[^89]: Historique: Modif. 7 du 27.02.1990 (Modification Art. 74; entrée en vigueur au 18.05.1990) / Modif. 13 du 17.05.1999 (Modification Art. 74; entrée en vigueur au 01.10.2000) / Modif. 29 du 16.12.2009 (Modification Al. 2-3; entrée en vigueur au 01.01.2011)
+[^90]: Historique: Modif. 24 du 12.06.2007 (Introduction Al. 2; entrée en vigueur au 01.01.2008) / Modif. 29 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^91]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^92]: Historique: Modif. 19 du 05.12.2001 (Modification Al. 2; entrée en vigueur au 01.10.2004) / Modif. 32 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^93]: Historique: Modif. 24 du 12.06.2007 (Introduction Art. 76a; entrée en vigueur au 01.01.2008)
+[^94]: Loi du 09.10.2004 sur la juridiction constitutionnelle (BLV 173.32)
+[^95]: Historique: Modif. 19 du 05.12.2001 (Abrogation Art. 77; entrée en vigueur au 01.10.2004)
+[^96]: Historique: Modif. 24 du 12.06.2007 (Abrogation Art. 78; entrée en vigueur au 01.01.2008)
+[^97]: Historique: Modif. 28 du 19.05.2009 (Introduction Al. 2-3; entrée en vigueur au 01.01.2011) / Modif. 39 du 05.11.2024 (Modification Al. 1, a; entrée en vigueur au 01.01.2024)
+[^98]: Historique: Modif. 28 du 19.05.2009 (Modification Art. 80; entrée en vigueur au 01.01.2011)
+[^99]: Historique: Modif. 19 du 05.12.2001 (Modification Art. 81; entrée en vigueur au 01.10.2004) / Modif. 28 du 19.05.2009 (Abrogation Art. 81; entrée en vigueur au 01.01.2011)
+[^100]: Historique: Modif. 10 du 27.02.1995 (Modification Art. 82; entrée en vigueur au 09.05.1995) / Modif. 24 du 12.06.2007 (Abrogation Art. 82; entrée en vigueur au 01.01.2008)
+[^101]: Historique: Modif. 18 du 12.11.2001 (Abrogation Art. 83; entrée en vigueur au 01.01.2003) / Modif. 24 du 12.06.2007 (Modification Art. 83; entrée en vigueur au 01.01.2008) / Modif. 27 du 28.10.2008 (Modification Art. 83; entrée en vigueur au 01.01.2009)
+[^102]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^103]: Historique: Modif. 24 du 12.06.2007 (Introduction Art. 83a; entrée en vigueur au 01.01.2008)
+[^104]: Historique: Modif. 27 du 28.10.2008 (Introduction Art. 83b; entrée en vigueur au 01.01.2009)
+[^105]: Historique: Modif. 27 du 28.10.2008 (Introduction Art. 83c; entrée en vigueur au 01.01.2009)
+[^106]: Règlement du 24.09.1986 sur les offices judiciaires ( BLV 173.01.1)
+[^107]: Historique: Modif. 28 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 29 du 16.12.2009 (Modification Art. 84; entrée en vigueur au 01.01.2011)
+[^108]: Historique: Modif. 8 du 05.12.1990 (Modification Al. 1; entrée en vigueur au 01.03.1991)
+[^109]: Loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
+[^110]: Règlement du 29.09.1961 concernant l'engagement du bétail et la tenue des registres (BLV 211.45.1)
+[^111]: Historique: Modif. 20 du 21.09.2004 (Modification Art. 86; entrée en vigueur au 01.01.2005) / Modif. 24 du 12.06.2007 (Introduction Al. 5-6; entrée en vigueur au 01.01.2008) / Modif. 27 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 37 du 07.02.2017 (Modification Al. 1; entrée en vigueur au 01.07.2017) / Modif. 38 du 24.05.2022 (Modification Al. 1-2; entrée en vigueur au 01.01.2023)
+[^112]: Historique: Modif. 13 du 17.05.1999 (Modification Art. 87; entrée en vigueur au 01.10.2000)
+[^113]: Voir arrêté du 10.04.2000 sur les arrondissements judiciaires et le siège des tribunaux d’arrondissement (BLV 173.01.2)
+[^114]: Historique: Modif. 13 du 17.05.1999 (Modification Al. 1-2; entrée en vigueur au 01.10.2000; Abrogation Al. 3; entrée en vigueur au 01.10.2000)
+[^115]: Historique: Modif. 13 du 17.05.1999 (Modification Art. 89; entrée en vigueur au 01.10.2000)
+[^116]: Historique: Modif. 13 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000; Abrogation Al. 2-4; entrée en vigueur au 01.10.2000)
+[^117]: Historique: Modif. 13 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000; Abrogation Al. 2; entrée en vigueur au 01.10.2000) / Modif. 24 du 12.06.2007 (Modification Art. 91; entrée en vigueur au 01.01.2008)
+[^118]: Historique: Modif. 13 du 17.05.1999 (Modification Al. 2,3; entrée en vigueur au 01.10.2000; Abrogation Al. 1 a,b; entrée en vigueur au 01.10.2000) / Modif. 24 du 12.06.2007 (Modification Al. t,1; entrée en vigueur au 01.01.2008; Abrogation Al. 2-3; entrée en vigueur au 01.01.2008)
+[^119]: Historique: Modif. 13 du 17.05.1999 (Modification Al. 1,2; entrée en vigueur au 01.10.2000; Abrogation Al. 3; entrée en vigueur au 01.10.2000)
+[^120]: Historique: Modif. 13 du 17.05.1999 (Modification Art. 94; entrée en vigueur au 01.10.2000)
+[^121]: Historique: Modif. 1 du 17.09.1980 (Modification Art. 95; entrée en vigueur au 01.01.1981) / Modif. 13 du 17.05.1999 (Modification Art. 95; entrée en vigueur au 01.10.2000)
+[^122]: Historique: Modif. 13 du 17.05.1999 (Modification Art. 96; entrée en vigueur au 01.10.2000)
+[^123]: Historique: Modif. 13 du 17.05.1999 (Introduction Art. 96a; entrée en vigueur au 01.10.2000) / Modif. 28 du 19.05.2009 (Modification Art. 96a; entrée en vigueur au 01.01.2011)
+[^124]: Historique: Modif. 13 du 17.05.1999 (Introduction Art. 96b; entrée en vigueur au 01.10.2000)
+[^125]: Historique: Modif. 13 du 17.05.1999 (Introduction Art. 96c; entrée en vigueur au 01.10.2000) / Modif. 28 du 19.05.2009 (Modification Art. 96c; entrée en vigueur au 01.01.2011)
+[^126]: Historique: Modif. 13 du 17.05.1999 (Introduction Art. 96d; entrée en vigueur au 01.10.2000) / Modif. 29 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^127]: Historique: Modif. 13 du 17.05.1999 (Introduction Art. 96e; entrée en vigueur au 01.10.2000)
+[^128]: Historique: Modif. 29 du 16.12.2009 (Introduction ; entrée en vigueur au 01.01.2011)
+[^129]: Historique: Modif. 29 du 16.12.2009 (Introduction Art. 96f; entrée en vigueur au 01.01.2011)
+[^130]: Historique: Modif. 29 du 16.12.2009 (Introduction Art. 96g; entrée en vigueur au 01.01.2011)
+[^131]: Historique: Modif. 28 du 19.05.2009 (Abrogation ; entrée en vigueur au 01.01.2011)
+[^132]: Historique: Modif. 28 du 19.05.2009 (Abrogation Art. 97; entrée en vigueur au 01.01.2011)
+[^133]: Historique: Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 28 du 19.05.2009 (Abrogation Art. 98; entrée en vigueur au 01.01.2011)
+[^134]: Historique: Modif. 1 du 17.09.1980 (Modification Art. 99; entrée en vigueur au 01.01.1981) / Modif. 28 du 19.05.2009 (Abrogation Art. 99; entrée en vigueur au 01.01.2011)
+[^135]: Historique: Modif. 28 du 19.05.2009 (Abrogation Art. 100; entrée en vigueur au 01.01.2011)
+[^136]: Historique: Modif. 1 du 17.09.1980 (Modification Al. 3; entrée en vigueur au 01.01.1981) / Modif. 20 du 21.09.2004 (Modification Al. 1; entrée en vigueur au 01.01.2005) / Modif. 21 du 18.01.2005 (Modification Al. 2 b,c,g; entrée en vigueur au 01.05.2005) / Modif. 26 du 06.05.2008 (Abrogation Al. 2 e; entrée en vigueur au 01.01.2009; Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 28 du 19.05.2009 (Abrogation Art. 101; entrée en vigueur au 01.01.2011)
+[^137]: Historique: Modif. 28 du 19.05.2009 (Abrogation Art. 102; entrée en vigueur au 01.01.2011)
+[^138]: Historique: Modif. 28 du 19.05.2009 (Abrogation ; entrée en vigueur au 01.01.2011)
+[^139]: Historique: Modif. 3 du 15.09.1982 (Modification Al. 6,7; entrée en vigueur au 01.01.1983) / Modif. 28 du 19.05.2009 (Abrogation Art. 103; entrée en vigueur au 01.01.2011)
+[^140]: Historique: Modif. 28 du 19.05.2009 (Abrogation Art. 104; entrée en vigueur au 01.01.2011)
+[^141]: Historique: Modif. 12 du 19.06.1995 (Modification ; entrée en vigueur au 29.08.1995) / Modif. 28 du 19.05.2009 (Abrogation ; entrée en vigueur au 01.01.2011)
+[^142]: Historique: Modif. 12 du 19.06.1995 (Modification Al. 1; entrée en vigueur au 29.08.1995) / Modif. 28 du 19.05.2009 (Abrogation Art. 105; entrée en vigueur au 01.01.2011)
+[^143]: Historique: Modif. 12 du 19.06.1995 (Modification Al. 1; entrée en vigueur au 29.08.1995) / Modif. 28 du 19.05.2009 (Abrogation Art. 106; entrée en vigueur au 01.01.2011)
+[^144]: Historique: Modif. 19 du 05.12.2001 (Modification Art. 107; entrée en vigueur au 01.10.2004)
+[^145]: Historique: Modif. 19 du 05.12.2001 (Introduction Art. 107a; entrée en vigueur au 01.10.2004)
+[^146]: Historique: Modif. 19 du 05.12.2001 (Modification Art. 108; entrée en vigueur au 01.10.2004) / Modif. 24 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008; Abrogation Al. 4; entrée en vigueur au 01.01.2008)
+[^147]: Historique: Modif. 19 du 05.12.2001 (Introduction Art. 108a; entrée en vigueur au 01.10.2004)
+[^148]: Historique: Modif. 19 du 05.12.2001 (Introduction Art. 108b; entrée en vigueur au 01.10.2004) / Modif. 24 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^149]: Historique: Modif. 19 du 05.12.2001 (Modification Art. 109; entrée en vigueur au 01.10.2004) / Modif. 24 du 12.06.2007 (Modification Art. 109; entrée en vigueur au 01.01.2008)
+[^150]: Historique: Modif. 19 du 05.12.2001 (Introduction Art. 109a; entrée en vigueur au 01.10.2004) / Modif. 27 du 28.10.2008 (Modification Art. 109a; entrée en vigueur au 01.01.2009)
+[^151]: Historique: Modif. 19 du 05.12.2001 (Introduction Al. 2,3; entrée en vigueur au 01.10.2004) / Modif. 29 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 32 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^152]: Code civil suisse du 10 décembre 1907, RS 210
+[^153]: Historique: Modif. 19 du 05.12.2001 (Abrogation Art. 111; entrée en vigueur au 01.10.2004)
+[^154]: Historique: Modif. 19 du 05.12.2001 (Abrogation Art. 112; entrée en vigueur au 01.10.2004)
+[^155]: Historique: Modif. 1 du 17.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981) / Modif. 13 du 17.05.1999 (Modification Art. 113; entrée en vigueur au 01.10.2000) / Modif. 16 du 30.01.2001 (Modification Al. 1; entrée en vigueur au 17.04.2001) / Modif. 19 du 05.12.2001 (Modification Al. 1,2; entrée en vigueur au 01.10.2004; Introduction Al. 3; entrée en vigueur au 01.10.2004) / Modif. 29 du 16.12.2009 (Modification Al. 1bis; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^156]: Historique: Modif. 19 du 05.12.2001 (Modification Al. t; entrée en vigueur au 01.10.2004) / Modif. 29 du 16.12.2009 (Abrogation Art. 114; entrée en vigueur au 01.01.2011)
+[^157]: Historique: Modif. 29 du 16.12.2009 (Abrogation Art. 115; entrée en vigueur au 01.01.2011)
+[^158]: Historique: Modif. 13 du 17.05.1999 (Modification Art. 116; entrée en vigueur au 01.10.2000) / Modif. 29 du 16.12.2009 (Abrogation Art. 116; entrée en vigueur au 01.01.2011)
+[^159]: Historique: Modif. 29 du 16.12.2009 (Abrogation Art. 117; entrée en vigueur au 01.01.2011)
+[^160]: Historique: Modif. 9 du 21.06.1993 (Introduction Art. 117a; entrée en vigueur au 01.09.1993) / Modif. 29 du 16.12.2009 (Abrogation Art. 117a; entrée en vigueur au 01.01.2011)
+[^161]: Historique: Modif. 9 du 21.06.1993 (Introduction Art. 117b; entrée en vigueur au 01.09.1993) / Modif. 11 du 27.02.1995 (Modification Al. 1 a; entrée en vigueur au 09.05.1995) / Modif. 29 du 16.12.2009 (Abrogation Art. 117b; entrée en vigueur au 01.01.2011)
+[^162]: Historique: Modif. 28 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 29 du 16.12.2009 (Abrogation Art. 118; entrée en vigueur au 01.01.2011)
+[^163]: Historique: Modif. 2 du 12.05.1982 (Modification Art. 119; entrée en vigueur au 01.01.1983) / Modif. 13 du 17.05.1999 (Modification Al. 2; entrée en vigueur au 01.10.2000) / Modif. 29 du 16.12.2009 (Abrogation Al. 1-3; entrée en vigueur au 01.01.2011; Introduction Al. 4; entrée en vigueur au 01.01.2011)
+[^164]: Historique: Modif. 12 du 19.06.1995 (Modification Al. 1; entrée en vigueur au 29.08.1995) / Modif. 28 du 19.05.2009 (Abrogation Art. 120; entrée en vigueur au 01.01.2011)
+[^165]: Historique: Modif. 28 du 19.05.2009 (Abrogation Art. 121; entrée en vigueur au 01.01.2011)
+[^166]: Historique: Modif. 19 du 05.12.2001 (Modification Art. 123; entrée en vigueur au 01.10.2004)
+[^167]: La loi du 05.12.2001 est entrée en vigueur le 01.10.2004 (FAO 20.08.2004)
+[^168]: Historique: Modif. 13 du 17.05.1999 (Introduction Art. 123a; entrée en vigueur au 01.10.2000)
+[^169]: La loi du 17.05.1999 est entrée en vigueur le 01.10.2000 (R 1999 152)
+[^170]: Historique: Modif. 5 du 18.06.1984 (Abrogation Al. 1; entrée en vigueur au 01.01.1985)
+[^171]: Historique: Modif. 6 du 01.03.1989 (Introduction Art. 124a; entrée en vigueur au 02.05.1989)
+[^172]: Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
+[^173]: Mise à jour par la loi du 17.05.1999 sur l’adaptation terminologique de la législation vaudoise ensuite de la réforme de l’organisation judiciaire (RA 1999 159)
+[^174]: Historique: Modif. 6 du 01.03.1989 (Introduction Art. 124b; entrée en vigueur au 02.05.1989)
+[^175]: Historique: Modif. 23 du 19.12.2006 (Introduction Art. 124c; entrée en vigueur au 01.01.2007)
+[^176]: Votation populaire des 1/2.03.1980 (RA 1980 33)
+[^177]: Correspond à l'article 2 de la loi modifiante du 12.11.2013
+[^178]: Correspond à l'article 2 de la loi modifiante du 07.02.2017
+[^179]: Historique: Modif. 38 du 24.05.2022 (Introduction tArt; entrée en vigueur au 01.01.2023; Introduction Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 125c; entrée en vigueur au 01.01.2023)
+[^180]: RA 1947 461
+[^181]: Voir décret du 24.09.2002 fixant les traitements de certains magistrats de l'ordre judiciaire (BLV 173.071)
+[^182]: Cette loi a été abrogée par décret du 25.07.2006 (FAO 25.07.2006), entré en vigueur le 01.01.2007 (FAO 10.10.2006)
+[^183]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^184]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^185]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite (BLV 280.05)
