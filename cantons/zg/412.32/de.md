@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.32"
 title: "Kantonsratsbeschluss betreffend Beschulung schulpflichtiger Kinder und Jugendlicher aus der Ukraine"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/223467/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/243799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34086"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Kanton Zug
 
 Kantonsratsbeschluss betreffend Beschulung
 schulpflichtiger Kinder und Jugendlicher aus der Ukraine
-Vom 29. September 2022 (Stand 1. April 2022)
+Vom 29. September 2022 (Stand 1. Januar 2024)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1),
+gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 18941), *
 beschliesst:
 § 1
 Grundsatz
@@ -34,30 +34,10 @@ zu koordinieren.
 3
 Die gemäss Kantonsratsbeschluss betreffend Integrationsklassen auf der
 Primarstufe für Kinder aus dem Asyl- und Flüchtlingsbereich vom 24. November 2016 geführten Integrationsklassen werden nicht eingesetzt.
-§ 2
-Einschulungspauschale
-1
-Für Schülerinnen und Schüler aus der Ukraine vergütet der Kanton den
-Gemeinden einmalig eine Einschulungspauschale in der Höhe von zwei vollen Normpauschalen gemäss § 1 Abs. 1 der Schulsubventions-Verordnung2).
-2
-Der Stichtag für die Erhebung und Meldung der beitragsberechtigten
-Schülerinnen und Schüler durch die Gemeinde, in welcher sie zur Schule
-gehen, an den Kanton ist der 15. November 2022.
-3
-Die Meldung erfolgt innert Wochenfrist mittels vorgegebener Liste.
-4
-Die Abrechnung erfolgt im Dezember 2022.
-1)
-2)
+§ 2*
 
-BGS 111.1
-BGS 412.312
+…
 
-GS 2022/062
-
-1
-
-412.32
 § 3
 Solidarische Kostenverteilung gemeindliche Schulen
 1
@@ -68,7 +48,17 @@ zur Wohnbevölkerung unter den Gemeinden aufgeteilt.
 Beginnend mit dem 30. Juni 2022 und endend mit dem 31. Dezember
 2023 melden die Gemeinden per Quartal mittels der vorgegebenen Liste die
 Anzahl Schülerinnen und Schüler an den Kanton.
+1)
+
+BGS 111.1
+
+GS 2022/062
+
+1
+
+412.32
 3
+
 Der Gesamtbetrag ergibt sich aus der Anzahl der gemeldeten Schülerinnen
 und Schüler, multipliziert mit 4000 Franken.
 4
@@ -85,9 +75,9 @@ Stichtag.
 Solidarische Kostenverteilung Sonderschulung
 1
 Der Gemeindeanteil an den Kosten der Sonderschulung von Schülerinnen
-und Schülern aus der Ukraine gemäss § 34bis, § 35 und § 36 des Schulgesetzes1) wird solidarisch gemäss ständiger Wohnbevölkerung von den Gemeinden getragen.
+und Schülern aus der Ukraine gemäss § 34bis, § 35 und § 36 des Schulgesetzes2) wird solidarisch gemäss ständiger Wohnbevölkerung von den Gemeinden getragen.
 
-1)
+2)
 
 2
 
@@ -95,21 +85,31 @@ BGS 412.11
 
 412.32
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 29.09.2022
+30.11.2023
+30.11.2023
 
 Inkrafttreten
 01.04.2022
+01.01.2024
+01.01.2024
 
 Element
 Erlass
+Ingress
+§2
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 2022/062
+GS 2024/014
+GS 2024/014
 
 3
 
@@ -118,17 +118,27 @@ GS 2022/062
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+§2
 
 4
 
-Beschlussdatum
+Beschluss
 29.09.2022
+30.11.2023
+30.11.2023
 
 Inkrafttreten
 01.04.2022
+01.01.2024
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 2022/062
+GS 2024/014
+GS 2024/014
