@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "412.211"
-title: "Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens"
+title: "Verordnung über die Organisation des Berufsbildungswesens"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/2113/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/2728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "lexwork"
 ---
 
 412.211
 
-Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens
+Verordnung über die Organisation des Berufsbildungswesens \*
 
 (BbO)
 
-vom 25.11.2014 (Stand 01.01.2022)
+vom 25.11.2014 (Stand 01.01.2024)
 
 # 1. Kantonale Organisation
 
@@ -23,14 +23,14 @@ vom 25.11.2014 (Stand 01.01.2022)
 
 <sup>1</sup> Das Departement für Erziehung und Kultur (Departement) nimmt folgende Aufgaben wahr:
 
-- 1. Aufsicht über das Berufsbildungswesen;
-- 2. Bildungssteuerung in Ergänzung zur Arbeit des Bundes;
-- 3. Regelung kantonaler Bildungsangebote;
-- 4. Entscheid über die Beteiligung des Kantons an Projekten der Berufsbildungsforschung und -planung;
-- 5. Entscheide über die Mitgliedschaft bei Institutionen der Weiterbildung;
-- 6. Anerkennung privater Bildungsanbieter;
-- 7. Unterstützung der Weiterbildung;
-- 8. Einsetzung von Prüfungs- und Promotionskommissionen.
+- 1. Aufsicht über das Berufsbildungswesen
+- 2. Bildungssteuerung in Ergänzung zur Arbeit des Bundes
+- 3. Regelung kantonaler Bildungsangebote
+- 4. Entscheid über die Beteiligung des Kantons an Projekten der Berufsbildungsforschung und -planung
+- 5. Entscheide über die Mitgliedschaft bei Institutionen der Weiterbildung
+- 6. Anerkennung privater Bildungsanbieter
+- 7. Unterstützung der Weiterbildung
+- 8. Einsetzung von Prüfungs- und Promotionskommissionen
 
 ###### § 2 Berufsbildungskommission
 
@@ -42,9 +42,9 @@ vom 25.11.2014 (Stand 01.01.2022)
 
 <sup>4</sup> Sie nimmt insbesondere folgende Aufgaben wahr:
 
-- 1. Erfahrungsaustausch zwischen Ausbildungs- und Schulbetrieben;
-- 2. Beobachtung von Bedürfnissen und Entwicklungen bezüglich Berufsberatung und dualer Berufsbildung;
-- 3. Beratung des Departementes betreffend Verbesserungs- und Innovationspotential sowie erkannten Herausforderungen.
+- 1. Erfahrungsaustausch zwischen Ausbildungs- und Schulbetrieben
+- 2. Beobachtung von Bedürfnissen und Entwicklungen bezüglich Berufsberatung und dualer Berufsbildung
+- 3. Beratung des Departementes betreffend Verbesserungs- und Innovationspotential sowie erkannten Herausforderungen
 
 ###### § 3 Amt für Berufsbildung und Berufsberatung
 
@@ -55,20 +55,20 @@ vom 25.11.2014 (Stand 01.01.2022)
 <sup>3</sup> Es nimmt insbesondere folgende Aufgaben wahr:
 
 - 1. Berufs-, Studien- und Laufbahnberatung:
-  -  Beratung Jugendlicher und Erwachsener in Fragen der Berufs- und Studienwahl;
-  -  Dokumentation über die Berufs- und Studienwelt in Informationszentren;
+  -  Beratung Jugendlicher und Erwachsener in Fragen der Berufs- und Studienwahl
+  -  Dokumentation über die Berufs- und Studienwelt in Informationszentren
 - 2. Lehraufsicht:
-  -  Überwachung der Ausbildungsverhältnisse, insbesondere der Einhaltung der Jugendschutzvorschriften;
-  -  Beratung und Unterstützung der an der beruflichen Bildung Beteiligten;
-  -  Sicherstellung der Qualifikationsverfahren in Zusammenarbeit mit den Prüfungskommissionen und den Berufsverbänden;
-  -  Überwachung der Qualitätssicherungsmassnahmen in den Betrieben und überbetrieblichen Kursen;
+  -  Überwachung der Ausbildungsverhältnisse, insbesondere der Einhaltung der Jugendschutzvorschriften
+  -  Beratung und Unterstützung der an der beruflichen Bildung Beteiligten
+  -  Sicherstellung der Qualifikationsverfahren in Zusammenarbeit mit den Prüfungskommissionen und den Berufsverbänden
+  -  Überwachung der Qualitätssicherungsmassnahmen in den Betrieben und überbetrieblichen Kursen
 - 3. Gesamtführung der Bildungszentren:
-  -  finanzielle, personelle und administrative Gesamtführung der Bildungszentren;
-  -  Leitung der Rektorenkonferenz;
-  -  Koordination der Planungen und strategischen Arbeiten im Berufsbildungsbereich;
-  -  Koordination der Qualitätsentwicklung und -sicherung in den Bildungszentren;
-  -  Zusammenarbeit mit dem Amt für Mittel- und Hochschulen und dem Bildungs- und Beratungszentrum Arenenberg in Bildungsgängen, die dem Berufsbildungsgesetz unterstellt sind;
-  -  Zusammenarbeit mit ausserkantonalen und privaten Anbietern.
+  -  finanzielle, personelle und administrative Gesamtführung der Bildungszentren
+  -  Leitung der Rektorenkonferenz
+  -  Koordination der Planungen und strategischen Arbeiten im Berufsbildungsbereich
+  -  Koordination der Qualitätsentwicklung und -sicherung in den Bildungszentren
+  -  Zusammenarbeit mit dem Amt für Mittel- und Hochschulen und dem Bildungs- und Beratungszentrum Arenenberg in Bildungsgängen, die dem Berufsbildungsgesetz unterstellt sind
+  -  Zusammenarbeit mit ausserkantonalen und privaten Anbietern
 
 <sup>4</sup> Für kantonale Angebote der Berufsbildung und Berufsberatung kann das Amt mit Angebotsträgern Vereinbarungen abschliessen. \*
 
@@ -82,13 +82,13 @@ vom 25.11.2014 (Stand 01.01.2022)
 
 <sup>1</sup> Die Bildungszentren führen Bildungsangebote gemäss Art. 15 und Art. 16 Abs. 2 lit. b des Bundesgesetzes über die Berufsbildung[^1] und stellen Angebote für die berufliche Weiterbildung bereit.
 
-<sup>2</sup> Das Bildungszentrum für Wirtschaft Weinfelden und das Bildungszentrum für Gesundheit und Soziales Weinfelden führen höhere Fachschulen.
+<sup>2</sup> Das Bildungszentrum für Wirtschaft Weinfelden, das Bildungszentrum für Gesundheit und Soziales Weinfelden und das Bildungszentrum für Technik Frauenfeld führen höhere Fachschulen. \*
 
 <sup>3</sup> Das Gewerbliche Bildungszentrum Weinfelden und das Bildungszentrum für Technik Frauenfeld führen Brückenangebote. \*
 
-<sup>4</sup> Das Bildungszentrum für Bau und Mode Kreuzlingen führt das niederschwellige Ausbildungsangebot. \*
+<sup>4</sup> Das Bildungszentrum für Bau und Mode Kreuzlingen führt das niederschwellige Ausbildungsangebot und die niederschwellige Integrationsausbildung. \*
 
-<sup>5</sup> Das Gewerbliche Bildungszentrum Weinfelden führt den kantonalen Integrationskurs 1b und das Bildungszentrum für Technik Frauenfeld sowie das Bildungszentrum Arbon führen die kantonalen Integrationskurse 2. \*
+<sup>5</sup> Das Gewerbliche Bildungszentrum Weinfelden, das Bildungszentrum für Technik Frauenfeld, das Bildungszentrum Arbon und das Bildungszentrum für Bau und Mode Kreuzlingen können die kantonalen Integrationskurse 1b und 2 führen. \*
 
 ###### § 6 Berufsfachschulkommissionen \*
 
@@ -96,15 +96,15 @@ vom 25.11.2014 (Stand 01.01.2022)
 
 <sup>2</sup> Sie erfüllen namentlich folgende Aufgaben:
 
-- 1. \* Kontrolle über die Umsetzung der eidgenössischen und kantonalen Erlasse, insbesondere durch Unterrichtsbesuche und Überprüfung der Bildungsangebote;
-- 2. \* Überprüfung der Umsetzung von Qualitätsvorgaben und Beratung über die Qualitätsentwicklung und -sicherung;
-- 3. \* Überprüfung des Schulklimas durch Teilnahme an Schulanlässen, insbesondere Konventen oder Fachausschüssen;
+- 1. \* Kontrolle über die Umsetzung der eidgenössischen und kantonalen Erlasse, insbesondere durch Unterrichtsbesuche und Überprüfung der Bildungsangebote
+- 2. \* Überprüfung der Umsetzung von Qualitätsvorgaben und Beratung über die Qualitätsentwicklung und -sicherung
+- 3. \* Überprüfung des Schulklimas durch Teilnahme an Schulanlässen, insbesondere Konventen oder Fachausschüssen
 - 4. \* …
 - 5. \* Beratung und Unterstützung des Rektors oder der Rektorin und des Chefs oder der Chefin des Amtes in schulorganisatorischen, strategischen und fachbezogenen Belangen, wie:
-  -  Erarbeitung strategischer Ziele im Zusammenhang mit den Bildungsangeboten;
-  -  Anstellung oder Entlassung von Hauptlehrpersonen sowie Rektoren und Rektorinnen, Prorektoren und Prorektorinnen;
-  -  Standortbestimmung der Lehrpersonen (lohnwirksame Qualifikation);
-  -  Vermittlung bei Konflikten.
+  -  Erarbeitung strategischer Ziele im Zusammenhang mit den Bildungsangeboten
+  -  Anstellung oder Entlassung von Hauptlehrpersonen sowie Rektoren und Rektorinnen, Prorektoren und Prorektorinnen
+  -  Standortbestimmung der Lehrpersonen (lohnwirksame Qualifikation)
+  -  Vermittlung bei Konflikten
 - 6.–10. \* …
 
 <sup>3</sup> Das Departement kann den Berufsfachschulkommissionen weitere Aufgaben zuteilen. \*
@@ -123,16 +123,16 @@ vom 25.11.2014 (Stand 01.01.2022)
 
 <sup>2</sup> Die Leitungsfunktion umfasst namentlich folgende Aufgaben:
 
-- 1. \* Erlass eines Führungskonzeptes unter Anhörung der Berufsfachschulkommission, das vom Departement zu genehmigen ist;
-- 2. Anstellung und Entlassung von Lehr- und Verwaltungspersonal;
-- 3. Fachlich-pädagogische Führung des Lehrbereichs;
-- 4. Qualitätsentwicklung und -sicherung;
-- 5. Organisation des Unterrichts;
-- 6. Regelung des Absenzenwesens;
-- 7. Leitung der Lehrerkonvente mit Stimmrecht;
-- 8. Leitung der Administration;
-- 9. Aufsicht über die Führung der Mensa und weiterer Nebenbetriebe;
-- 10. Förderung des Informationsflusses und des Netzwerkes insbesondere zu den Ausbildungsbetrieben und den Organisationen der Arbeitswelt.
+- 1. \* Erlass eines Führungskonzeptes unter Anhörung der Berufsfachschulkommission, das vom Departement zu genehmigen ist
+- 2. Anstellung und Entlassung von Lehr- und Verwaltungspersonal
+- 3. Fachlich-pädagogische Führung des Lehrbereichs
+- 4. Qualitätsentwicklung und -sicherung
+- 5. Organisation des Unterrichts
+- 6. Regelung des Absenzenwesens
+- 7. Leitung der Lehrerkonvente mit Stimmrecht
+- 8. Leitung der Administration
+- 9. Aufsicht über die Führung der Mensa und weiterer Nebenbetriebe
+- 10. Förderung des Informationsflusses und des Netzwerkes insbesondere zu den Ausbildungsbetrieben und den Organisationen der Arbeitswelt
 
 <sup>3</sup> In Schulen ohne Prorektoren und Prorektorinnen kann der Rektor oder die Rektorin die Leitungsfunktion unter Zuzug von Lehrpersonen mit Führungsfunktionen wahrnehmen.
 
@@ -142,10 +142,10 @@ vom 25.11.2014 (Stand 01.01.2022)
 
 <sup>2</sup> Dem Konvent obliegen folgende Aufgaben:
 
-- 1. Austausch über Schulfragen von grundsätzlicher Bedeutung;
-- 2. Wahl der Lehrervertretung in Kommissionen und Konferenzen;
-- 3. \* Vernehmlassung zu Fragen von grundsätzlicher Bedeutung zu Handen der Berufsfachschulkommission, soweit sie die gesamte Schule betreffen;
-- 4. Vorschläge für Schulanlässe.
+- 1. Austausch über Schulfragen von grundsätzlicher Bedeutung
+- 2. Wahl der Lehrervertretung in Kommissionen und Konferenzen
+- 3. \* Vernehmlassung zu Fragen von grundsätzlicher Bedeutung zu Handen der Berufsfachschulkommission, soweit sie die gesamte Schule betreffen
+- 4. Vorschläge für Schulanlässe
 
 ###### § 10 Lernende
 
@@ -179,10 +179,10 @@ vom 25.11.2014 (Stand 01.01.2022)
 
 <sup>1</sup> Die Berufs-, Studien- und Laufbahnberatung umfasst:
 
-- 1. Beratung und Unterstützung von Einzelpersonen (Jugendliche und Erwachsene) und Institutionen in Fragen der Bildung, der Berufs- und Studienwahl, der Weiterbildung und der Laufbahnplanung sowie der Validierung von Lernleistungen;
-- 2. Informationen über das Bildungssystem und alle Bildungsbereiche sowie die Bereitstellung von Informationsmitteln und Medien;
-- 3. Dienstleistungen im Rahmen des Case Management Berufsbildung;
-- 4. Führen des kantonalen Lehrstellennachweises.
+- 1. Beratung und Unterstützung von Einzelpersonen (Jugendliche und Erwachsene) und Institutionen in Fragen der Bildung, der Berufs- und Studienwahl, der Weiterbildung und der Laufbahnplanung sowie der Validierung von Lernleistungen
+- 2. Informationen über das Bildungssystem und alle Bildungsbereiche sowie die Bereitstellung von Informationsmitteln und Medien
+- 3. Dienstleistungen im Rahmen des Case Management Berufsbildung
+- 4. Führen des kantonalen Lehrstellennachweises
 
 ###### § 15 Freiwilligkeit
 
@@ -201,10 +201,14 @@ vom 25.11.2014 (Stand 01.01.2022)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
+| Erlasstitel | 05.12.2023 | 01.01.2024 | geändert | 49/2023 |
 | § 3 Abs. 4 | 21.12.2021 | 01.01.2022 | eingefügt | 51/2021 |
+| § 5 Abs. 2 | 05.12.2023 | 01.01.2024 | geändert | 49/2023 |
 | § 5 Abs. 3 | 08.08.2016 | 01.08.2016 | geändert | 32/2016 |
 | § 5 Abs. 4 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 5 Abs. 4 | 05.12.2023 | 01.01.2024 | geändert | 49/2023 |
 | § 5 Abs. 5 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 5 Abs. 5 | 05.12.2023 | 01.01.2024 | geändert | 49/2023 |
 | § 6 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
 | § 6 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 6 Abs. 2, 1. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
