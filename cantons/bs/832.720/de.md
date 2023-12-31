@@ -3,13 +3,13 @@ jurisdiction: "BS"
 number: "832.720"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/223090/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/240632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4658"
 format: "pdf"
 ---
 
-Krankheits- und Behindertenkosten: Verordnung
+Krankheits- und Behinderungskosten: Verordnung
 
 832.720
 
@@ -18,7 +18,7 @@ bei den Ergänzungsleistungen
 (KBV)
 1)
 
-Vom 18. Dezember 2007 (Stand 1. Januar 2021)
+Vom 18. Dezember 2007 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 6 des Gesetzes über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 2),
 beschliesst:
@@ -45,7 +45,7 @@ Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 ELG oder Art. 1
 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) vom 15.
 Januar 1971, so werden die Hilflosenentschädigung der IV und der Unfallversicherung und der
 Assistenzbeitrag der AHV oder der IV von den ausgewiesenen Pflege- und Betreuungskosten nach
-den §§ 13–16 dieser Verordnung abgezogen. Der Höchstbetrag nach Art. 14 Abs. 3 lit. a ELG darf jedoch nicht unterschritten werden. 3)
+den §§ 13–16 dieser Verordnung abgezogen. Der Höchstbetrag nach Art. 14 Abs. 3 lit. a ELG darf jedoch nicht unterschritten werden. *
 3
 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die
 Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
@@ -53,7 +53,7 @@ Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird 
 Bei Anwendung von Art. 14 Abs. 5 ELG gelten die Abs. 2 und 3 sinngemäss.
 1
 
-§ 3 4)
+§ 3*
 
 …
 
@@ -64,30 +64,26 @@ Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 In der Schweiz entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten werden vergütet.
 Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland
 durchgeführt werden können.
+3
+Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
 1
 2
 
 1)
 2)
-3)
-4)
 
 Vom Eidgenössischen Departement des Innern genehmigt am 4. 2. 2008.
 SG 832.700.
-§ 2 Abs. 2 Satz 1 in der Fassung des RRB vom 25. 10. 2011 (wirksam seit 1. 1. 2012). Satz 2 in der Fassung des RRB vom 22. 12. 2009 (wirksam seit 1. 1. 2010).
-Aufgehoben am 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
 
 1
 
-Krankheits- und Behindertenkosten: Verordnung
+Krankheits- und Behinderungskosten: Verordnung
 
 832.720
 
-Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
-4
 Wird ein Hilfsmittel im Ausland angeschafft, so ist der in der Schweiz hiefür vorgesehene Preis
 massgebend, sofern er niedriger ist.
-3
+4
 
 § 5
 
@@ -114,7 +110,7 @@ März 1994 an Kosten für Leistungen, welche die obligatorische Krankenpflegever
 
 Versicherung mit wählbaren Franchisen
 
-Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die Krankenversi cherung (KVV) vom 27. Juni 1995 gewählt, so wird eine Kostenbeteiligung (Franchise und Selbstbehalt) von höchstens 1000 Franken pro Jahr vergütet.
+Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995 gewählt, so wird eine Kostenbeteiligung (Franchise und Selbstbehalt) von höchstens 1000 Franken pro Jahr vergütet.
 1
 
 § 8
@@ -127,7 +123,7 @@ Ob eine einfache, wirtschaftliche und zweckmässige Behandlung und Ausführung v
 sich nach den Behandlungsempfehlungen der Vereinigung der Kantonszahnärzte und Kantonszahnärztinnen der Schweiz im Bereich Ergänzungsleistungen.
 3
 Für die Vergütung sind der Unfall-, Militär- und Invalidenversiche-rungs-Tarif (UV/MV/IV-Tarif)
-über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbei ten massgebend. Bei von Schweizer Zahnärztinnen oder Zahnärzten im Ausland eingekauften zahntechnischen Arbeiten ist der ausländische Zahntechnikertarif massgebend, sofern er niedriger ist.
+über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend. Bei von Schweizer Zahnärztinnen oder Zahnärzten im Ausland eingekauften zahntechnischen Arbeiten ist der ausländische Zahntechnikertarif massgebend, sofern er niedriger ist.
 4
 Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 3000 Franken, so ist
 dem Amt für Sozialbeiträge vor der Behandlung ein Kostenvoranschlag einzureichen.
@@ -143,13 +139,7 @@ Ausgewiesene Mehrkosten für von der Ärztin oder vom Arzt verordnete lebensnotw
 Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten. Es ist ein jährli cher Pauschalbetrag von 2100 Franken zu vergüten.
 1
 
-2
-
-Krankheits- und Behindertenkosten: Verordnung
-
 § 10
-
-832.720
 
 Kosten bei vorübergehendem Aufenthalt in einem Spital
 
@@ -158,7 +148,13 @@ Abs. 2 der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) vo
 1947 abgezogen.
 1
 
-§ 10a 5)
+2
+
+Krankheits- und Behinderungskosten: Verordnung
+
+§ 10a *
+
+832.720
 
 Kosten bei einem vorübergehenden Aufenthalt in einem Heim oder in einem Spital mit
 Langzeitpflege
@@ -186,7 +182,7 @@ Aufenthalt in einem Heim oder Spital gemäss Pflegeheimliste bzw. Spitalliste de
 Die Vergütung der Heim- oder Spitaltaxen richtet sich nach den §§ 4 bis 6 der Verordnung betreffend
 Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung
 (VELG) vom 12. Dezember 1989. Die versicherte Person hat einen angemessenen Selbstbehalt in
-Form des Betrages für volle Verpflegung nach Art. 11 Abs. 2 AHVV selber zu tragen. 6)
+Form des Betrages für volle Verpflegung nach Art. 11 Abs. 2 AHVV selber zu tragen. *
 1
 
 § 12
@@ -195,56 +191,34 @@ Kosten bei Aufenthalt in einem Heilbad
 
 Kosten für ärztlich verordnete Badekuren, die unter ärztlicher Aufsicht erfolgen und an welche die
 Krankenversicherung den Beitrag nach Art. 25 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995 übernimmt, werden für maximal 21 Tage pro Kalenderjahr und zu maximal 170 Franken pro
-Tag vergütet. 7)
+Tag vergütet. *
 2
 Die versicherte Person hat einen angemessenen Selbstbehalt in Form des Betrages für volle Verpflegung nach Art. 11 Abs. 2 AHVV selber zu tragen.
 1
 
 § 13
 
-Kosten für Hilfe und Betreuung zu Hause 8)
+Kosten für Hilfe und Betreuung zu Hause *
 
-Als Hilfe und Betreuung zu Hause gelten die im Anhang 1 erwähnten Tätigkeiten des Grundbedarfs. 9)
+Als Hilfe und Betreuung zu Hause gelten die im Anhang 1 erwähnten Tätigkeiten des Grundbedarfs. *
 2
 Organisationen oder Einzelpersonen mit einer kantonalen Spitex-Bewilligung sind verpflichtet, die
-Tätigkeiten des Grundbedarfs nach den im Anhang 2 genannten Grundsätzen zu leisten. 10)
-1
-
-5)
-6)
-7)
-8)
-9)
-10)
-
-Eingefügt am 7. April 2020, in Kraft seit 1. Januar 2021 (KB 11.04.2020). Vom Eidgenössischen Departement des Innern genehmigt am: 1. Dezember 2020 (KB 19.12.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-
+Tätigkeiten des Grundbedarfs nach den im Anhang 2 genannten Grundsätzen zu leisten. *
 3
-
-Krankheits- und Behindertenkosten: Verordnung
-
-832.720
-
 Kosten für Hilfe und Betreuung im Haushalt werden vergütet, wenn die Hilfe und Betreuung infolge
 Alter, Invalidität, Unfall oder Krankheit notwendig ist, die Kosten nicht in den Geltungsbereich der
-Behindertenhilfe fallen und die Hilfe und Betreuung erbracht wird: 11)
-a) 12)
+Behindertenhilfe fallen und die Hilfe und Betreuung erbracht wird: *
+a) *
 von einer Organisation oder einer Einzelperson mit einer kantonalen Spitex-Bewilligung;
-b) 13)
+b) *
 von einer juristischen Person;
-14)
-c)
+c) *
 von einer natürlichen Person, die nicht im selben Haushalt lebt.
-3
+1
 
 4
 
-Die Vergütungen betragen pro Haushalt: 15)
+Die Vergütungen betragen pro Haushalt: *
 a)
 im Fall von Abs. 3 lit. a höchstens 50 Franken pro Stunde, höchstens 800 Franken pro
 Monat und höchstens 9‘600 Franken pro Kalenderjahr; oder
@@ -254,79 +228,67 @@ Monat und höchstens 7‘296 Franken pro Kalenderjahr; oder
 c)
 im Fall von Abs. 3 lit. c höchstens 30 Franken pro Stunde, höchstens 480 Franken pro
 Monat und höchstens 5‘760 Franken pro Kalenderjahr.
+3
+
+Krankheits- und Behinderungskosten: Verordnung
 
 § 13a
 
+832.720
+
 Kosten für Hilfe und Betreuung zu Hause durch Institutionen der Behindertenhilfe und
-Institutionen für Wohnungen mit Serviceangebot für Betagte 16)
+Institutionen für Wohnungen mit Serviceangebot für Betagte *
 
 Beim Bezug von notwendigen Leistungen durch eine anerkannte Institution gemäss § 27 des Gesetzes über die Behindertenhilfe (BHG) vom 14. September 2016 werden bei Personen mit Behinderung
 im Sinne von § 4 BHG die Kosten für die nicht personalen Leistungen vergütet, bei allen übrigen Personen die Kosten für die personalen und die nicht personalen Leistungen. Die Höchstbeträge gemäss
-Art. 14 Abs. 3 lit. a. ELG werden in diesen Fällen auf 60’000 Franken für Einzelpersonen und Voll waisen bzw. 120’000 Franken für Ehepaare erhöht. 17)
+Art. 14 Abs. 3 lit. a. ELG werden in diesen Fällen auf 60’000 Franken für Einzelpersonen und Voll waisen bzw. 120’000 Franken für Ehepaare erhöht. *
 2
 Bei Personen, die notwendige Leistungen durch eine anerkannte Einrichtung gemäss kantonaler Liste
-der anerkannten Institutionen für Wohnungen mit Serviceangebot für Betagte beziehen, werden höchstens die in der Leistungsvereinbarung festgelegten Tarife vergütet. 18)
+der anerkannten Institutionen für Wohnungen mit Serviceangebot für Betagte beziehen, werden höchstens die in der Leistungsvereinbarung festgelegten Tarife vergütet. *
+1
+
+§ 13b *
+
+Kosten für Hilfe und Betreuung zu Hause aufgrund eines Individuellen Hilfeplans
+(IHP) der Behindertenhilfe
+
+Bei Personen mit Behinderung gemäss § 4 BHG und einem Anspruch auf einen Assistenzbeitrag der
+Invalidenversicherung sowie bei Personen mit einem Besitzstand des Assistenzbeitrages nach Art. 43ter
+des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 können Kosten für Hilfe und Betreuung vergütet werden.
+2
+Grundlage der Vergütung bildet der mittels des Instruments des Individuellen Hilfeplans (IHP) ge mäss § 5 der Verordnung über die Behindertenhilfe (BHV) vom 29. November 2016 festgestellte behinderungsbedingte Bedarf.
+3
+Es werden nur Kosten vergütet für Leistungen an notwendiger Hilfe und Betreuung, die durch natürliche Personen erbracht werden.
+4
+Leistungen gemäss Abs. 1 bis 3 können auch durch Familienangehörige erbracht werden. Die fachlichen Anforderungen legt das Amt für Sozialbeiträge fest.
+5
+Die Vergütungen für Betreuungsleistungen gemäss Abs. 1 bis 4 betragen:
+a)
+am Tag höchstens 37 Franken pro Stunde und
+b)
+in der Nacht höchstens 50 Franken pro Stunde.
 1
 
 § 14
 1
 
-Kosten für die ambulante Pflege zu Hause 19)
+Kosten für die ambulante Pflege zu Hause *
 
-Als Pflege gelten alle Leistungen gemäss Art. 7 Abs. 2 KLV. 20)
-a) 21)
+Als Pflege gelten alle Leistungen gemäss Art. 7 Abs. 2 KLV. *
+a) *
 …
-22)
-b)
+b) *
 …
-c) 23)
+c) *
 …
 
 Vergütet an die Kosten für Leistungen gemäss Abs. 1 wird nur der Eigenbeitrag nach Art. 25a Abs. 5
-KVG, soweit dieser von der versicherten Person zu tragen ist. 24)
+KVG, soweit dieser von der versicherten Person zu tragen ist. *
 3
-… 25)
+…*
 2
 
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-20)
-21)
-22)
-23)
-24)
-25)
-
-Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-Eingefügt am 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Aufgehoben am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Aufgehoben am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Aufgehoben am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Aufgehoben am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-
-4
-
-Krankheits- und Behindertenkosten: Verordnung
-
-§ 14a 26)
-
-832.720
+§ 14a *
 
 Kosten für Pflege in einem Heim gemäss IFEG
 
@@ -339,7 +301,13 @@ Vergütet wird nur der Eigenbeitrag nach Art. 25a Abs. 5 KVG, soweit dieser von 
 Person zu tragen ist.
 1
 
+4
+
+Krankheits- und Behinderungskosten: Verordnung
+
 § 15
+
+832.720
 
 Kosten für direkt angestelltes Pflegepersonal
 
@@ -364,7 +332,7 @@ wenn die betreffenden Familienangehörigen:
 a)
 nicht in der Ergänzungsleistungsberechnung eingeschlossen sind; und
 b)
-durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erlei den.
+durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 1
 
 Die Pflegebedürftigkeit muss durch Arztzeugnis ausgewiesen sein. Die Vergütung kann von der Zustimmung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig gemacht werden.
@@ -379,34 +347,25 @@ Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet.
 
 Kosten für Hilfe, Pflege und Betreuung in Tages- und Nachtstrukturen
 
-Bei zu Hause lebenden Personen werden Kosten für Hilfe, Pflege und Betreuung, die in einem Tagesheim, einem Tagesspital, einem Ambulatorium, einer Beschäftigungsstätte oder einer ähnlichen Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger erbracht wird, vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. Von diesem Betrag ist der Natural lohnansatz für die Essen (Art. 11 Abs. 2 AHVV), welche die Person in der Tagesstruktur erhält, abzu ziehen. 27)
+Bei zu Hause lebenden Personen werden Kosten für Hilfe, Pflege und Betreuung, die in einem Tagesheim, einem Tagesspital, einem Ambulatorium, einer Beschäftigungsstätte oder einer ähnlichen Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger erbracht wird, vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. Von diesem Betrag ist der Natural lohnansatz für die Essen (Art. 11 Abs. 2 AHVV), welche die Person in der Tagesstruktur erhält, abzu ziehen. *
 2
 Abs. 1 gilt sinngemäss auch für die Vergütung der Kosten für Hilfe, Pflege und Betreuung in Nachtstrukturen.
 3
-… 28)
+…*
+4
+Bei in anerkannten Wohnheimen gemäss § 27 BHG lebenden Personen werden Kosten für Hilfe,
+Pflege und Betreuung, die in einer Tagesstruktur für Personen im AHV-Alter erbracht wird, vergütet,
+wenn dies zur Deckung der Kosten des mittels des Instrumentes Individueller Hilfeplan (IHP) festgestellten behinderungsbedingten Bedarfs notwendig ist. Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. b
+ELG wird in diesen Fällen auf 12'000 Franken erhöht. *
 1
 
-26)
-27)
-28)
-
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Fassung vom 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
-Aufgehoben am 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
-
-5
-
-Krankheits- und Behindertenkosten: Verordnung
-
 § 18
-
-832.720
 
 Transportkosten
 
 Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz durch einen Notfalltransport oder durch eine notwendige Verlegung entstanden sind.
 2
-Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Be handlungsort. Vergütet werden die Kosten, die den Preisen der öffentlichen Transportmittel (2. Klasse) für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung
+Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der öffentlichen Transportmittel (2. Klasse) für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung
 auf die Benützung eines andern Transportmittels angewiesen, so werden die Kosten wie folgt vergütet:
 a)
 Personenwagen (Abgabe oder Amortisation durch IV): 25 Rappen pro km;
@@ -416,14 +375,16 @@ c)
 Taxi: Tatsächliche Auslagen.
 1
 
-Tages- und Nachtstrukturen nach § 17 sind den medizinischen Behandlungsorten im Sinne von Abs.
-2 gleichgestellt. Bei Personen mit Behinderung in anerkannten Heimen, die für den Transport zu und
-von Werkstätten und Tagesstätten auf private Anbieter für Behindertentransporte angewiesen sind,
-werden diese Kosten vergütet, sofern eine Bewilligung des Leistungsbezugs gemäss § 14 BHG für den
-Aufenthalt in der Werk- oder Tagesstätte vorliegt. Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. b ELG
-wird in diesen Fällen auf 25'000 Franken erhöht. 29)
+5
+
+Krankheits- und Behinderungskosten: Verordnung
+
+832.720
+
+Tages- und Nachtstrukturen nach § 17 sind den medizinischen Behandlungsorten im Sinne von
+Abs. 2 gleichgestellt. *
 4
-Kosten für Fahrbegleitungen werden nicht vergütet. 30)
+Kosten für Fahrbegleitungen werden nicht vergütet. *
 3
 
 III. Hilfsmittel und Hilfsgeräte
@@ -433,7 +394,7 @@ Anspruch
 
 Bezügerinnen und Bezüger von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 lit. f
 ELG Anspruch auf die Vergütung der Anschaffungskosten oder der Mietkosten der in der Liste des
-Departements für Wirtschaft, Soziales und Umwelt aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die Hilfsmittel und Hilfsgeräte, für die nur die Mietkosten vergütet werden, sind in der Liste zu bezeichnen. 31)
+Departements für Wirtschaft, Soziales und Umwelt aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die Hilfsmittel und Hilfsgeräte, für die nur die Mietkosten vergütet werden, sind in der Liste zu bezeichnen. *
 2
 Bezügerinnen und Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in
 Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
@@ -464,28 +425,12 @@ Abklärung
 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder dessen Ausführung
 einfach und zweckmässig ist, hat die Bezügerin oder der Bezüger die Bescheinigung einer Ärztin oder
 eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-1
-
-29)
-30)
-31)
-
-Fassung vom 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
-§ 18 Abs. 4 eingefügt durch RRB vom 22. 12. 2009 (wirksam seit 1. 1. 2010).
-§ 19 Abs. 1 geändert durch § 3 Ziff. 110 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
-153.110).
-
-6
-
-Krankheits- und Behindertenkosten: Verordnung
-
-832.720
-
+2
 Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes von einer oder einem
 von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannten Expertin oder Experten bescheinigt sein.
 3
 Die Kosten für die Abklärungen gelten als Kosten im Sinne von Art. 14 Abs. 1 lit. f ELG.
-2
+1
 
 IV. Schlussbestimmungen
 § 21
@@ -493,15 +438,729 @@ IV. Schlussbestimmungen
 Wirksamkeit
 
 Diese Verordnung ist zu publizieren. Sie wird gleichzeitig mit der Änderung des Gesetzes über die
-Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Inva lidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 7. November
-2007 wirksam. 32)
+Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 7. November
+2007 wirksam. 3)
 1
 
-32)
+3)
 
 Wirksam seit 1. 1. 2008.
 
+6
+
+832.720
+
+Krankheits- und Behinderungskosten: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.12.2007
+
+01.01.2008
+
+Erlass
+
+Erstfassung
+
+KB 22.12.2007
+
+09.12.2008
+
+01.01.2009
+
+§ 19 Abs. 1
+
+geändert
+
+-
+
+22.12.2009
+
+01.01.2010
+
+§ 18 Abs. 4
+
+geändert
+
+-
+
+25.10.2011
+
+01.01.2012
+
+§ 2 Abs. 2
+
+geändert
+
+-
+
+29.11.2016
+
+01.01.2017
+
+§3
+
+aufgehoben
+
+KB 29.12.2016
+
+29.11.2016
+
+01.01.2017
+
+§ 17 Abs. 1
+
+geändert
+
+KB 29.12.2016
+
+29.11.2016
+
+01.01.2017
+
+§ 17 Abs. 3
+
+aufgehoben
+
+KB 29.12.2016
+
+07.04.2020
+
+01.01.2021
+
+§ 10a
+
+eingefügt
+
+KB 11.04.2021
+
+23.06.2020
+
+01.01.2021
+
+§ 11 Abs. 2
+
+geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 12 Abs. 1
+
+geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 13
+
+Titel geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 13 Abs. 1
+
+geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 13 Abs. 2
+
+geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 13a
+
+Titel geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 13a Abs. 1
+
+geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 13a Abs. 2
+
+geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 14
+
+Titel geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 14 Abs. 1
+
+geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 14 Abs. 1, lit. a)
+
+aufgehoben
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 14 Abs. 1, lit. b)
+
+aufgehoben
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 14 Abs. 1, lit. c)
+
+aufgehoben
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 14 Abs. 2
+
+geändert
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 14 Abs. 3
+
+aufgehoben
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 14a
+
+eingefügt
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+Anhang 01
+
+eingefügt
+
+KB 27.06.2020
+
+15.12.2020
+
+01.01.2021
+
+§ 13 Abs. 3
+
+geändert
+
+KB 19.12.2020
+
+15.12.2020
+
+01.01.2021
+
+§ 13 Abs. 3, lit. a)
+
+geändert
+
+KB 19.12.2020
+
+15.12.2020
+
+01.01.2021
+
+§ 13 Abs. 3, lit. b)
+
+geändert
+
+KB 19.12.2020
+
+15.12.2020
+
+01.01.2021
+
+§ 13 Abs. 3, lit. c)
+
+geändert
+
+KB 19.12.2020
+
+15.12.2020
+
+01.01.2021
+
+§ 13 Abs. 4
+
+eingefügt
+
+KB 19.12.2020
+
+15.12.2020
+
+01.01.2021
+
+Anhang 02
+
+Inhalt geändert
+
+KB 19.12.2020
+
+12.12.2023
+
+01.01.2024
+
+§ 13b
+
+eingefügt
+
+KB 01.06.2024
+
+12.12.2023
+
+01.01.2024
+
+§ 17 Abs. 4
+
+eingefügt
+
+KB 01.06.2024
+
+12.12.2023
+
+01.01.2024
+
+§ 18 Abs. 3
+
+geändert
+
+KB 01.06.2024
+
 7
+
+832.720
+
+Krankheits- und Behinderungskosten: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+18.12.2007
+
+01.01.2008
+
+Erstfassung
+
+KB 22.12.2007
+
+§ 2 Abs. 2
+
+25.10.2011
+
+01.01.2012
+
+geändert
+
+-
+
+§3
+
+29.11.2016
+
+01.01.2017
+
+aufgehoben
+
+KB 29.12.2016
+
+§ 10a
+
+07.04.2020
+
+01.01.2021
+
+eingefügt
+
+KB 11.04.2021
+
+§ 11 Abs. 2
+
+23.06.2020
+
+01.01.2021
+
+geändert
+
+KB 27.06.2020
+
+§ 12 Abs. 1
+
+23.06.2020
+
+01.01.2021
+
+geändert
+
+KB 27.06.2020
+
+§ 13
+
+23.06.2020
+
+01.01.2021
+
+Titel geändert
+
+KB 27.06.2020
+
+§ 13 Abs. 1
+
+23.06.2020
+
+01.01.2021
+
+geändert
+
+KB 27.06.2020
+
+§ 13 Abs. 2
+
+23.06.2020
+
+01.01.2021
+
+geändert
+
+KB 27.06.2020
+
+§ 13 Abs. 3
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+KB 19.12.2020
+
+§ 13 Abs. 3, lit. a)
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+KB 19.12.2020
+
+§ 13 Abs. 3, lit. b)
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+KB 19.12.2020
+
+§ 13 Abs. 3, lit. c)
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+KB 19.12.2020
+
+§ 13 Abs. 4
+
+15.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 19.12.2020
+
+§ 13a
+
+23.06.2020
+
+01.01.2021
+
+Titel geändert
+
+KB 27.06.2020
+
+§ 13a Abs. 1
+
+23.06.2020
+
+01.01.2021
+
+geändert
+
+KB 27.06.2020
+
+§ 13a Abs. 2
+
+23.06.2020
+
+01.01.2021
+
+geändert
+
+KB 27.06.2020
+
+§ 13b
+
+12.12.2023
+
+01.01.2024
+
+eingefügt
+
+KB 01.06.2024
+
+§ 14
+
+23.06.2020
+
+01.01.2021
+
+Titel geändert
+
+KB 27.06.2020
+
+§ 14 Abs. 1
+
+23.06.2020
+
+01.01.2021
+
+geändert
+
+KB 27.06.2020
+
+§ 14 Abs. 1, lit. a)
+
+23.06.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 27.06.2020
+
+§ 14 Abs. 1, lit. b)
+
+23.06.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 27.06.2020
+
+§ 14 Abs. 1, lit. c)
+
+23.06.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 27.06.2020
+
+§ 14 Abs. 2
+
+23.06.2020
+
+01.01.2021
+
+geändert
+
+KB 27.06.2020
+
+§ 14 Abs. 3
+
+23.06.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 27.06.2020
+
+§ 14a
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+§ 17 Abs. 1
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+KB 29.12.2016
+
+§ 17 Abs. 3
+
+29.11.2016
+
+01.01.2017
+
+aufgehoben
+
+KB 29.12.2016
+
+§ 17 Abs. 4
+
+12.12.2023
+
+01.01.2024
+
+eingefügt
+
+KB 01.06.2024
+
+§ 18 Abs. 3
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+KB 01.06.2024
+
+§ 18 Abs. 4
+
+22.12.2009
+
+01.01.2010
+
+geändert
+
+-
+
+§ 19 Abs. 1
+
+09.12.2008
+
+01.01.2009
+
+geändert
+
+-
+
+Anhang 01
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+Anhang 02
+
+15.12.2020
+
+01.01.2021
+
+Inhalt geändert
+
+KB 19.12.2020
+
+8
 
 Krankheits- und Behindertenkosten: Verordnung
 
