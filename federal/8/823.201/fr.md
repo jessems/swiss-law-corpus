@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-232-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-232-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les travailleurs détachés en Suisse
 
 (Odét)
 
-du 21 mai 2003 (État le 1<sup>er</sup> janvier 2023)
+du 21 mai 2003 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -271,6 +271,20 @@ La commission tripartite peut faire appel à des experts. Elle peut créer des g
 
 <sup>4</sup> Au besoin, la commission tripartite fédérale peut créer un groupe de coordination Confédération-cantons ad hoc ou permanent.
 
+###### Art. 13a[^30] Plateforme de communication électronique
+
+<sup>1</sup> Le SECO est responsable de la sécurité des données sur la plateforme de communication électronique visée à l’art. 8*a* de la loi.
+
+<sup>2</sup> Il attribue aux collaborateurs des organes de contrôle visés à l’art. 7, al. 1, de la loi et des associations de contrôle mandatées par ces derniers les droits d’accès individuels dont ils ont besoin.
+
+<sup>3</sup> Les collaborateurs des organes de contrôle et des associations de contrôle mandatées par ces derniers accèdent à la plateforme de communication électronique au moyen d’une authentification à deux facteurs.
+
+<sup>4</sup> Ils déposent sur la plateforme de communication électronique les documents et renseignements nécessaires à l’accomplissement de leurs tâches conformément à l’art. 8, al. 1 et 2, de la loi, afin que d’autres collaborateurs puissent les consulter et les télécharger.
+
+<sup>5</sup> Les données transmises via la plateforme sont chiffrées et protégées contre tout accès non autorisé.
+
+<sup>6</sup> Les données d’après l’art. 8*a*, al. 2, de la loi sont conservées pendant 12 mois sur la plateforme de communication électronique. Elles sont ensuite automatiquement détruites.
+
 ## Section 2 Financement des commissions tripartites
 
 ###### Art. 14 Commissions tripartites cantonales
@@ -291,13 +305,13 @@ La commission tripartite peut faire appel à des experts. Elle peut créer des g
 
 <sup>1</sup> Le Conseil fédéral nomme au début de chaque période législative les membres de la commission tripartite fédérale.
 
-<sup>2</sup> La commission tripartite fédérale se compose de 18 membres, à savoir de six représentants des associations de travailleurs, de six représentants des associations d’employeurs ainsi que de trois représentants de la Confédération et de trois représentants des cantons.[^30]
+<sup>2</sup> La commission tripartite fédérale se compose de 18 membres, à savoir de six représentants des associations de travailleurs, de six représentants des associations d’employeurs ainsi que de trois représentants de la Confédération et de trois représentants des cantons.[^31]
 
-<sup>3</sup> La représentation de la Confédération est composée d’une personne du Secrétariat d’État aux migrations[^31] et de deux personnes de la Direction du travail du SECO.[^32]
+<sup>3</sup> La représentation de la Confédération est composée d’une personne du Secrétariat d’État aux migrations[^32] et de deux personnes de la Direction du travail du SECO.[^33]
 
-<sup>4</sup> La commission tripartite fédérale est placée sous la présidence d’un membre de la Direction du travail du SECO La Direction en assure aussi le secrétariat. La commission se constitue elle-même. Elle édicte un règlement qui fixe les modalités de son organisation et notamment ses compétences, celles des sous-commissions, des membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^33].[^34]
+<sup>4</sup> La commission tripartite fédérale est placée sous la présidence d’un membre de la Direction du travail du SECO La Direction en assure aussi le secrétariat. La commission se constitue elle-même. Elle édicte un règlement qui fixe les modalités de son organisation et notamment ses compétences, celles des sous-commissions, des membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^34].[^35]
 
-## Section 4[^35] Inspecteurs
+## Section 4[^36] Inspecteurs
 
 ###### Art. 16a Volume de l’activité d’inspection
 
@@ -308,7 +322,7 @@ Le volume de l’activité d’inspection visé à l’art. 7*a* de la loi est d
 - c. branches qui constituent le marché cantonal du travail et leur soumission éventuelle à une CCT déclarée de force obligatoire;
 - d. dispersion géographique des entreprises;
 - e. relations transfrontalières;
-- f. collaboration mise en place entre le canton et les partenaires sociaux dans le but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360*b*, al. 3, CO[^36];
+- f. collaboration mise en place entre le canton et les partenaires sociaux dans le but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360*b*, al. 3, CO[^37];
 - g. collaboration mise en place au sein du canton entre différentes autorités.
 
 ###### Art. 16b Accord de prestations
@@ -350,9 +364,9 @@ Les activités de l’inspection portent sur les tâches suivantes:
 
 <sup>2</sup> L’al. 1 s’applique également lorsqu’une collaboration entre les autorités cantonales et les partenaires sociaux a été fixée.
 
-## Section 5[^37] Nombre de contrôles
+## Section 5[^38] Nombre de contrôles
 
-###### Art. 16e[^38]
+###### Art. 16e[^39]
 
 Les organes paritaires chargés de l’exécution d’une convention collective de travail et les commissions tripartites chargées des tâches d’inspection prévues à l’art. 7*a* de la loi doivent effectuer au total 35 000 contrôles par an. Le nombre des contrôles à indemniser est fixé dans les accords de prestations conclus conformément à l’art. 9, al. 3, de la présente ordonnance et à l’art. 7*a*, al. 3, de la loi.
 
@@ -362,9 +376,9 @@ Les organes paritaires chargés de l’exécution d’une convention collective 
 
 <sup>1</sup> L’autorité fédérale compétente au sens des art. 9, al. 3, et 14 de la loi est la Direction du travail du Secrétariat d’État à l’économie.
 
-<sup>2</sup> L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution de contrôles par la commission tripartite au sens de l’art. 360*b*, al. 5, CO[^39] est le DEFR.[^40]
+<sup>2</sup> L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution de contrôles par la commission tripartite au sens de l’art. 360*b*, al. 5, CO[^40] est le DEFR.[^41]
 
-###### Art. 17a[^41] Liste des employeurs sanctionnés
+###### Art. 17a[^42] Liste des employeurs sanctionnés
 
 <sup>1</sup>
 
@@ -379,7 +393,7 @@ Le Secrétariat d’État à l’économie tient à jour une liste, accessible p
 
 ## Section 1 Modification du droit en vigueur
 
-###### Art. 18[^42]
+###### Art. 18[^43]
 
 ## Section 2 Entrée en vigueur
 
@@ -420,16 +434,17 @@ Annexe
 [^27]: RS 220
 [^28]: RS 220
 [^29]: RS 221.215.311
-[^30]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^31]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^33]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^34]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^35]: Introduite par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
-[^36]: RS 220
-[^37]: Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 5015).
-[^39]: RS 220
-[^40]: Nouvelle teneur selon le ch. II 86 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^41]: Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
-[^42]: Les mod. peuvent être consultées au RO 2003 1380.
+[^30]: Introduit par le ch. I de l’O du 8 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 671).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^32]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^34]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^35]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^36]: Introduite par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
+[^37]: RS 220
+[^38]: Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 5015).
+[^40]: RS 220
+[^41]: Nouvelle teneur selon le ch. II 86 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^42]: Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
+[^43]: Les mod. peuvent être consultées au RO 2003 1380.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2003-232-20230101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2003-232-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui lavoratori distaccati in Svizzera
 
 (ODist)
 
-del 21 maggio 2003 (Stato 1° gennaio 2023)
+del 21 maggio 2003 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -271,6 +271,20 @@ La commissione tripartita può valersi dei servizi di periti. Può creare gruppi
 
 <sup>4</sup> La commissione tripartita della Confederazione può, se del caso, creare un gruppo di coordinamento Confederazione-Cantoni ad hoc o permanente.
 
+###### Art. 13a[^30] Piattaforma per la comunicazione elettronica
+
+<sup>1</sup> La SECO è responsabile della sicurezza dei dati sulla piattaforma per la comunicazione elettronica di cui all’articolo 8*a* della legge.
+
+<sup>2</sup> Attribuisce ai collaboratori degli organi di controllo di cui all’articolo 7 capoverso 1 della legge e delle associazioni di controllo incaricate da questi ultimi i diritti di accesso individuali di cui hanno bisogno.
+
+<sup>3</sup> I collaboratori degli organi di controllo e delle associazioni di controllo incaricate da questi ultimi accedono alla piattaforma per la comunicazione elettronica tramite un’autenticazione a due fattori.
+
+<sup>4</sup> Inseriscono nella piattaforma per la comunicazione elettronica le informazioni e i documenti necessari all’adempimento dei loro compiti conformemente all’articolo 8 capoversi 1 e 2 della legge affinché altri collaboratori possano consultarli e scaricarli.
+
+<sup>5</sup> I dati trasmessi mediante la piattaforma sono criptati e protetti dagli accessi non autorizzati.
+
+<sup>6</sup> I dati di cui all’articolo 8*a* capoverso 2 della legge sono conservati per 12 mesi sulla piattaforma per la comunicazione elettronica. In seguito vengono automaticamente distrutti.
+
 ## Sezione 2: Finanziamento delle commissioni tripartite
 
 ###### Art. 14 Commissioni tripartite dei Cantoni
@@ -291,13 +305,13 @@ La commissione tripartita può valersi dei servizi di periti. Può creare gruppi
 
 <sup>1</sup> All’inizio di ogni legislatura il Consiglio federale nomina i membri della commissione tripartita della Confederazione.
 
-<sup>2</sup> La commissione tripartita della Confederazione si compone di 18 membri, ossia di sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.[^30]
+<sup>2</sup> La commissione tripartita della Confederazione si compone di 18 membri, ossia di sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.[^31]
 
-<sup>3</sup> La rappresentanza della Confederazione è composta da un collaboratore della Segreteria di Stato della migrazione[^31] e da due collaboratori della Direzione del lavoro della SECO.[^32]
+<sup>3</sup> La rappresentanza della Confederazione è composta da un collaboratore della Segreteria di Stato della migrazione[^32] e da due collaboratori della Direzione del lavoro della SECO.[^33]
 
-<sup>4</sup> La commissione tripartita della Confederazione è presieduta da un membro della Direzione del lavoro della SECO. Alla Direzione del lavoro incombe pure il segretariato della commissione. Per il resto la commissione si costituisce autonomamente. Essa emana un regolamento che fissa i dettagli della sua organizzazione, in particolare delle proprie competenze, di quelle delle sottocommissioni, dei membri e della presidenza. Il suo regolamento è sottoposto all’approvazione del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^33].[^34]
+<sup>4</sup> La commissione tripartita della Confederazione è presieduta da un membro della Direzione del lavoro della SECO. Alla Direzione del lavoro incombe pure il segretariato della commissione. Per il resto la commissione si costituisce autonomamente. Essa emana un regolamento che fissa i dettagli della sua organizzazione, in particolare delle proprie competenze, di quelle delle sottocommissioni, dei membri e della presidenza. Il suo regolamento è sottoposto all’approvazione del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^34].[^35]
 
-## Sezione 4:[^35] Ispettori
+## Sezione 4:[^36] Ispettori
 
 ###### Art. 16a Entità dell’attività d’ispezione
 
@@ -308,7 +322,7 @@ L’entità dell’attività d’ispezione secondo l’articolo 7*a* della legge
 - c. settori rappresentati sul mercato cantonale del lavoro ed eventuale assoggettamento di tali settori a un CCL di obbligatorietà generale;
 - d. distribuzione geografica delle imprese;
 - e. relazioni transfrontaliere;
-- f. collaborazione esistente tra il Cantone e gli interlocutori sociali ai fini di un’esecuzione comune della legge e dell’osservazione della situazione sul mercato del lavoro secondo l’articolo 360*b* capoverso 3 CO[^36];
+- f. collaborazione esistente tra il Cantone e gli interlocutori sociali ai fini di un’esecuzione comune della legge e dell’osservazione della situazione sul mercato del lavoro secondo l’articolo 360*b* capoverso 3 CO[^37];
 - g. collaborazione esistente in seno al Cantone tra varie autorità.
 
 ###### Art. 16b Convenzione sulle prestazioni
@@ -350,9 +364,9 @@ L’attività d’ispezione comprende i seguenti compiti:
 
 <sup>2</sup> Il capoverso 1 si applica anche nel caso in cui sia stata stabilita una collaborazione tra le autorità cantonali e gli interlocutori sociali.
 
-## Sezione 5:[^37] Numero di controlli
+## Sezione 5:[^38] Numero di controlli
 
-###### Art. 16e[^38]
+###### Art. 16e[^39]
 
 Gli organi paritetici incaricati dell’esecuzione di contratti collettivi di lavoro e le commissioni tripartite incaricate dell’attività di ispezione conformemente all’articolo 7*a* della legge devono eseguire in totale 35 000 controlli all’anno. Il numero di controlli indennizzabili è stabilito nelle convenzioni sulle prestazioni previste nell’articolo 9 capoverso 3 della presente ordinanza e nell’articolo 7*a* capoverso 3 della legge.
 
@@ -362,9 +376,9 @@ Gli organi paritetici incaricati dell’esecuzione di contratti collettivi di la
 
 <sup>1</sup> L’autorità federale competente ai sensi degli articoli 9 capoverso 3 e 14 della legge è la Direzione del lavoro della SECO.
 
-<sup>2</sup> Il DEFR è l’autorità federale competente per trattare i litigi che sorgono dall’esecuzione di controlli da parte della commissione tripartita ai sensi dell’articolo 360*b* capoverso 5 CO[^39].[^40]
+<sup>2</sup> Il DEFR è l’autorità federale competente per trattare i litigi che sorgono dall’esecuzione di controlli da parte della commissione tripartita ai sensi dell’articolo 360*b* capoverso 5 CO[^40].[^41]
 
-###### Art. 17a[^41] Elenco dei datori di lavoro sanzionati
+###### Art. 17a[^42] Elenco dei datori di lavoro sanzionati
 
 <sup>1</sup>
 
@@ -381,7 +395,7 @@ Il Segretariato di Stato dell’economia rende accessibile, mediante procedura d
 
 ###### Art. 18
 
-...[^42]
+...[^43]
 
 ## Sezione 2: Entrata in vigore
 
@@ -422,16 +436,17 @@ Allegato
 [^27]: RS 220
 [^28]: RS 220
 [^29]: RS 221.215.311
-[^30]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^31]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
-[^32]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^33]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^34]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^35]: Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[^36]: RS 220
-[^37]: Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^38]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 5015).
-[^39]: RS 220
-[^40]: Nuovo testo giusta il n. II 86 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^41]: Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[^42]: Le mod. possono essere consultate alla RU 2003 1380.
+[^30]: Introdotto dal n. I dell’O dell’8 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 671).
+[^31]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^32]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
+[^33]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^34]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^35]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^36]: Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^37]: RS 220
+[^38]: Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^39]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 5015).
+[^40]: RS 220
+[^41]: Nuovo testo giusta il n. II 86 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^42]: Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^43]: Le mod. possono essere consultate alla RU 2003 1380.
