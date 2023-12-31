@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230125/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "pdf"
 ---
 
 131.1
 Gemeindegesetz (GG)
-Vom 16. Februar 1992 (Stand 1. Mai 2023)
+Vom 16. Februar 1992 (Stand 1. Januar 2024)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 24, 25, 27 Ziffer 4, 45-57 und 145 der Verfassung
@@ -51,25 +51,29 @@ Gemeindeorganisation einführen oder wieder zur ordentlichen Gemeindeorganisatio
 I. Einwohnerkontrolle
 1. Melde- und Hinterlegungspflicht
 1
-Wer in einer Einwohnergemeinde Wohnsitz oder Aufenthalt begründet,
-hat sich innert 14 Tagen anzumelden und seine Ausweispapiere zu hinterlegen.
+Wer in einer Einwohnergemeinde Niederlassung (Hauptwohnsitz) oder
+Aufenthalt (Nebenwohnsitz) begründet, hat sich innert 14 Tagen anzumelden und die erforderlichen Dokumente zu hinterlegen.*
 2
-Wer seinen Wohnsitz oder Aufenthalt aufgibt, hat sich innert 14 Tagen
-abzumelden.
+Wer seine Niederlassung oder seinen Aufenthalt aufgibt, hat sich innert
+14 Tagen abzumelden.*
 GS 92, 325
 
 1
 
 131.1
+Die Meldepflicht besteht auch bei Umzügen innerhalb der Gemeinde
+oder eines Gebäudes.*
+3
+
 § 4*
 II. Strafbestimmung
 1
-Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wer die Ausweispapiere nicht hinterlegt oder bei der An- oder Abmeldung die Auskunft verweigert oder unwahre Angaben macht, wird vom Friedensrichter
-mit Busse bestraft.
+Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wer die erforderlichen Dokumente nicht hinterlegt oder bei der An-, Um- oder Abmeldung die Auskunft verweigert oder unwahre Angaben macht, wird vom
+Friedensrichter mit Busse bestraft.*
 § 5
-III. Wohnsitz und Aufenthalt, besondere Domizile
+III. Niederlassung und Aufenthalt, besondere Domizile*
 1
-Wohnsitz und Aufenthalt einer Person richten sich nach dem Zivilrecht.
+Niederlassung und Aufenthalt einer Person richten sich nach der Registerharmonisierungsgesetzgebung.*
 2
 Vorbehalten sind gesetzliche Bestimmungen über das politische Domizil,
 das Steuerdomizil und andere besondere Domizilarten.
@@ -116,10 +120,8 @@ Erwerb und Verlust des Gemeindebürgerrechts richten sich nach der eidgenössisc
 
 2
 
-3. Organisation der Gemeinden
-
 131.1
-
+3. Organisation der Gemeinden
 3.1. Allgemeine Organisation
 3.1.1. Organe, Einberufung, Sitzungsleitung, Protokoll,
 Öffentlichkeit der Verhandlungen
@@ -196,8 +198,7 @@ A. Einberufungsgründe
 Die Behörden werden von ihren Vorsitzenden einberufen:
 a)
 so oft es die Geschäfte erfordern;
-b)*
-wenn es 1/5 der Mitglieder, aber wenigstens 2, begehren, die gleichzeitig die zu behandelnden Geschäfte bekanntzugeben haben.
+b)* wenn es 1/5 der Mitglieder, aber wenigstens 2, begehren, die gleichzeitig die zu behandelnden Geschäfte bekanntzugeben haben.
 2
 Das Gemeindeparlament ist auch einzuberufen, wenn es der Gemeinderat verlangt.
 § 24
@@ -365,7 +366,7 @@ Stichentscheid zu.
 § 40
 IV. Ergänzendes Recht
 1
-Das Gesetz über die politischen Rechte 1) findet auf Wahlen und Abstimmungen in der Gemeindeversammlung und in den Gemeindebehörden
+Das Gesetz über die politischen Rechte1) findet auf Wahlen und Abstimmungen in der Gemeindeversammlung und in den Gemeindebehörden
 sinngemäss ergänzende Anwendung.
 1)
 
@@ -483,8 +484,7 @@ Die Traktanden sind nach § 45 zu behandeln.
 V. Abstimmungen
 1. Obligatorische Urnenabstimmung
 1
-Über eine von der Gemeindeversammlung beratene Vorlage ist an der
-Urne abzustimmen, wenn:
+Über eine von der Gemeindeversammlung beratene Vorlage ist an der Urne abzustimmen, wenn:
 a)
 der Gemeindebestand oder das Gemeindegebiet wesentlich verändert werden soll;
 b)
@@ -842,6 +842,7 @@ Das Gemeindeparlament kann der Initiative einen Gegenvorschlag gegenüberstellen
 Über Initiative und Gegenvorschlag ist gleichzeitig abzustimmen.
 3
 Die Stimmberechtigten können beide Vorlagen annehmen oder ablehnen.
+
 14
 
 131.1
@@ -947,8 +948,7 @@ b)
 die Mitglieder des Gemeinderates;
 c)
 die Mitglieder der Rechnungsprüfungskommission;
-d)*
-den Gemeindepräsidenten oder die Gemeindepräsidentin;
+d)* den Gemeindepräsidenten oder die Gemeindepräsidentin;
 e)*
 Behördemitglieder sowie Beamte und Beamtinnen, für welche die
 Gemeindeordnung Urnenwahl vorsieht.
@@ -1093,10 +1093,8 @@ In der Gemeindeordnung ist zu regeln, ob das Gemeindeparlament oder
 der Gemeinderat die Ressorts den einzelnen Mitgliedern des Gemeinderates zuweist.
 18
 
-4. Kommissionen
-
 131.1
-
+4. Kommissionen
 4.1. Allgemeines
 § 99
 I. Zusammensetzung
@@ -1243,6 +1241,7 @@ a)*
 wenn sie selbst, ihre Ehegatten, eingetragenen Partner oder Partnerinnen, durch faktische Lebensgemeinschaft verbundenen Personen,
 Eltern, Kinder und Geschwister oder ihre unmittelbaren Vorgesetzten an der zu behandelnden Angelegenheit ein persönliches oder
 materielles Interesse besitzen;
+
 21
 
 131.1
@@ -1259,7 +1258,7 @@ besteht keine Abtretungspflicht.*
 An der Gemeindeversammlung besteht keine Abtretungspflicht.*
 § 118 V. Disziplinarrecht
 1
-Das Disziplinarrecht richtet sich nach dem Verantwortlichkeitsgesetz 1).
+Das Disziplinarrecht richtet sich nach dem Verantwortlichkeitsgesetz1).
 
 5.2. Behördemitglieder, Mandatsentzug
 § 119*
@@ -1464,7 +1463,7 @@ Zwecke zu verwenden.*
 Das Gemeindevermögen, sowie das Vermögen der Unternehmen und Anstalten der Gemeinde ist, soweit es nicht für den laufenden Betrieb verwendet wird, ertragbringend anzulegen.
 2
 Das Anlagerisiko ist angemessen und zweckmässig zu verteilen.
-§ 135bis* 3. Internes Kontrollsystem
+§ 135bis*3. Internes Kontrollsystem
 1
 Das interne Kontrollsystem umfasst regulatorische, organisatorische und
 technische Massnahmen.
@@ -1500,8 +1499,7 @@ Die Rechnungslegung vermittelt eine klare, vollständige und wahrheitsgetreue Ü
 Zu diesem Zweck erstellen die Gemeinden:
 a)
 einen Finanzplan;
-b)*
-das Budget und die Jahresrechnung nach dem vom Departement
+b)* das Budget und die Jahresrechnung nach dem vom Departement
 festgelegten Rechnungslegungsmodell.
 3
 Sie gewährleisten die Rechnungsprüfung und Finanzkontrolle.
@@ -1559,7 +1557,7 @@ Mit dem Budget ist festzulegen, wie die Ausgaben finanziert werden.*
 Im Budget ist der Steuerfuss für das nächste Jahr festzusetzen.*
 2
 Der Steuerfuss ist so zu bemessen, dass der voraussichtliche Steuerertrag
-mit dem übrigen Ertrag mittelfristig den Aufwand der laufenden Jahres rechnung einschliesslich der notwendigen Abschreibungen finanziert.*
+mit dem übrigen Ertrag mittelfristig den Aufwand der laufenden Jahresrechnung einschliesslich der notwendigen Abschreibungen finanziert.*
 § 145 III. Budgetkredit: Verbindlichkeit*
 1
 Die im Budget festgesetzten Ausgabenkredite sind in ihrer Höhe und in
@@ -1763,7 +1761,7 @@ Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder Verlu
 30
 
 131.1
-§ 153bis* 2. Neubewertungsreserve
+§ 153bis*2. Neubewertungsreserve
 1
 Die Neubewertungsreserve bezweckt, Wertverminderungen aus der periodischen Neubewertung von Finanzvermögen oder dauerhaft eingetretenen Wertverminderungen und Verluste des Finanzvermögens aufzufangen, damit diese nicht zu übermässigen Schwankungen in der Erfolgsrechnung führen.
 2
@@ -1781,7 +1779,7 @@ Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder Verlu
 Darlehen und Beteiligungen werden nur abgeschrieben, wenn dauerhafte Wertverminderungen oder Verluste eingetreten sind.*
 4
 …*
-§ 154bis* 4. Zusätzliche Abschreibungen
+§ 154bis*4. Zusätzliche Abschreibungen
 1
 Zusätzliche Abschreibungen können vorgenommen werden, wenn im
 entsprechenden Rechnungsjahr:
@@ -2149,8 +2147,7 @@ durch Bürger- und Kirchgemeinden
 I. Ordentliche Gemeindeorganisation
 1. Bürgergemeinden
 1
-Die Bürgergemeindeversammlung kann auf Beginn einer Amtsperiode
-alle oder einzelne Behörden der Einwohnergemeinde desselben Gemeindegebietes als Behörden der Bürgergemeinde anerkennen.
+Die Bürgergemeindeversammlung kann auf Beginn einer Amtsperiode alle oder einzelne Behörden der Einwohnergemeinde desselben Gemeindegebietes als Behörden der Bürgergemeinde anerkennen.
 2
 Sie kann allen oder einzelnen Beamten, Beamtinnen und Angestellten
 der Einwohnergemeinde die ihren Funktionen entsprechenden Aufgaben
@@ -2184,8 +2181,7 @@ der Kanton pro beteiligte Einwohnergemeinde folgende Beiträge:*
 a)*
 für die ersten 10'000 Einwohner und Einwohnerinnen 100 Franken
 pro Kopf;
-b)*
-für weitere Einwohner und Einwohnerinnen 50 Franken pro Kopf;
+b)* für weitere Einwohner und Einwohnerinnen 50 Franken pro Kopf;
 c)*
 mindestens jedoch 100'000 Franken.
 
@@ -2197,7 +2193,7 @@ Mal fusioniert, so kann für dieses der in Absatz 1 genannte Beitrag gekürzt
 werden.*
 3
 Strukturell schwache Einwohnergemeinden, im Sinne der Gesetzgebung
-über den Finanz- und Lastenausgleich der Einwohnergemeinden 1), erhalten
+über den Finanz- und Lastenausgleich der Einwohnergemeinden1), erhalten
 bei Gemeindezusammenschlüssen mit Einwohnergemeinden einen zusätzlichen Förderbeitrag. Der Förderbeitrag setzt sich aus zusätzlichen 100
 Franken pro Einwohner multipliziert mit dem Betrag des negativen Strukturstärkeindexes zusammen.*
 2
@@ -2281,8 +2277,7 @@ Das Departement beurteilt Beschwerden gegen Beschlüsse, welche:*
 a)*
 von den Stimmberechtigten an der Gemeindeversammlung oder an
 der Urne gefasst wurden;
-b)*
-letztinstanzlich von Gemeindebehörden gefasst wurden;
+b)* letztinstanzlich von Gemeindebehörden gefasst wurden;
 c)*
 die politischen Rechte der Stimmberechtigten verletzen können.
 2
@@ -2296,7 +2291,7 @@ Der Gemeinderat kann Beschlüsse der Gesamtheit der Stimmberechtigten
 anfechten. In diesem Falle vertritt ein Stimmberechtigter oder eine Stimmberechtigte die Gemeinde.
 3
 
-§ 199bis* II. Ausnahmen
+§ 199bis*II. Ausnahmen
 1
 Die Beschwerde ist unzulässig:
 a)
@@ -2411,7 +2406,7 @@ b)
 bei der Ausbildung der Behörden, Beamten, Beamtinnen und Angestellten der Gemeinde mitzuwirken;
 c)
 bei Missständen die Untersuchung zu führen.
-§ 208bis* Leistungsvereinbarungen und Controlling
+§ 208bis*Leistungsvereinbarungen und Controlling
 1
 Der Regierungsrat kann Leistungsvereinbarungen mit Dritten abschliessen, wenn sie die geforderten Leistungen nach diesem Gesetz besser erfüllen können als die Verwaltung.
 § 209* III. Reglementsgenehmigung
@@ -2490,10 +2485,8 @@ Gemeinden der Staatsaufsicht.
 
 44
 
-12. Schlussbestimmungen
-
 131.1
-
+12. Schlussbestimmungen
 12.1. Änderung und Aufhebung bisherigen Rechts*
 § 216 I. Änderung bisherigen Rechts
 1
@@ -2505,7 +2498,7 @@ März 19491) aufgehoben.
 
 12.2. Übergangsbestimmung zur Teilrevision vom 28.
 Juni 2006*
-§ 217bis* Übergangsbestimmung zur Teilrevision vom 28. Juni 2006*
+§ 217bis*Übergangsbestimmung zur Teilrevision vom 28. Juni 2006*
 1
 Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der Teilrevision vom 28. Juni 2006 an.
 
@@ -3694,21 +3687,23 @@ Inkrafttreten
 
 28.06.2022
 28.06.2022
-12.03.2023
-12.03.2023
+07.09.2022
+07.09.2022
+07.09.2022
+07.09.2022
+07.09.2022
 
 01.01.2023
 01.01.2023
-01.05.2023
-01.05.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
-12.03.2023
+07.09.2022
 
-01.05.2023
-
-12.03.2023
-
-01.05.2023
+01.01.2024
 
 52
 
@@ -3796,15 +3791,19 @@ Titel 12.3.bis
 eingefügt
 § 217octies
 eingefügt
-bis
-§ 190 Abs. 1
+§ 3 Abs. 1
 geändert
-§ 190bis Abs. 1, eingefügt
-a)
-§ 190bis Abs. 1, eingefügt
-b)
-§ 190bis Abs. 1, eingefügt
-c)
+§ 3 Abs. 2
+geändert
+§ 3 Abs. 3
+eingefügt
+§ 4 Abs. 1
+geändert
+§5
+Sachüberschrift
+geändert
+§ 5 Abs. 1
+geändert
 
 GS Fundstelle
 GS 2014, 61
@@ -3845,25 +3844,62 @@ GS 2022, 22
 GS 2022, 22
 GS 2022, 22
 GS 2022, 22
-GS 2023, 8
-GS 2023, 8
-GS 2023, 8
-GS 2023, 8
+GS 2022, 35
+GS 2022, 35
+GS 2022, 35
+GS 2022, 35
+GS 2022, 35
+GS 2022, 35
 
 131.1
 Beschluss
 12.03.2023
+12.03.2023
 
 Inkrafttreten
 01.05.2023
+01.05.2023
+
+12.03.2023
+
+01.05.2023
+
+12.03.2023
+
+01.05.2023
+
+12.03.2023
+
+01.05.2023
 
 Element
+§ 190bis Abs. 1
+§ 190bis Abs. 1,
+a)
+§ 190bis Abs. 1,
+b)
+§ 190bis Abs. 1,
+c)
 § 190bis Abs. 2
 
 Änderung
 geändert
+eingefügt
 
 GS Fundstelle
+GS 2023, 8
+GS 2023, 8
+
+eingefügt
+
+GS 2023, 8
+
+eingefügt
+
+GS 2023, 8
+
+geändert
+
 GS 2023, 8
 
 53
@@ -3872,7 +3908,32 @@ GS 2023, 8
 * Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 1, e)
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
 §4
+§ 4 Abs. 1
+§5
+
+Beschluss
+28.06.2022
+07.09.2022
+07.09.2022
+07.09.2022
+26.01.2005
+07.09.2022
+07.09.2022
+
+Inkrafttreten
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2005
+01.01.2024
+01.01.2024
+
+§ 5 Abs. 1
 §6
 §7
 §8
@@ -3904,9 +3965,7 @@ Element
 § 58 Abs. 4
 § 71
 
-Beschluss
-28.06.2022
-26.01.2005
+07.09.2022
 21.02.2001
 21.02.2001
 06.07.1993
@@ -3931,9 +3990,27 @@ Beschluss
 26.01.2005
 05.11.2014
 
-Inkrafttreten
-01.01.2023
-01.06.2005
+§ 71 Abs. 1
+§ 72
+§ 83 Abs. 1
+§ 87 Abs. 2
+§ 89 Abs. 1, d)
+§ 89 Abs. 1, e)
+§ 89 Abs. 1, f)
+§ 90 Abs. 2
+§ 93bis
+
+54
+
+GS Fundstelle
+GS 2022, 22
+GS 2022, 35
+GS 2022, 35
+GS 2022, 35
+GS 2022, 35
+GS 2022, 35
+
+01.01.2024
 01.01.2003
 01.01.2003
 01.01.1994
@@ -3960,7 +4037,14 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
 totalrevidiert
+geändert
+Sachüberschrift
+geändert
+geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -3984,13 +4068,6 @@ geändert
 geändert
 aufgehoben
 geändert
-
-GS Fundstelle
-GS 2022, 22
-GS 2014, 61
-GS 2014, 61
-GS 2016, 17
-GS 2014, 61
 
 05.11.2014
 
@@ -4012,23 +4089,6 @@ GS 2014, 61
 
 -
 
-§ 71 Abs. 1
-§ 72
-§ 83 Abs. 1
-§ 87 Abs. 2
-§ 89 Abs. 1, d)
-§ 89 Abs. 1, e)
-§ 89 Abs. 1, f)
-§ 90 Abs. 2
-§ 93bis
-§ 103
-§ 103 Abs. 2
-§ 103 Abs. 3
-§ 104
-§ 105
-§ 106
-§ 107
-
 26.01.2005
 26.01.2005
 26.01.2005
@@ -4038,13 +4098,6 @@ GS 2014, 61
 26.01.2005
 27.09.2020
 27.09.2020
-26.01.2005
-05.11.2014
-05.11.2014
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
 
 01.06.2005
 01.06.2005
@@ -4055,13 +4108,6 @@ GS 2014, 61
 01.06.2005
 01.01.2021
 01.01.2021
-01.06.2005
-01.01.2016
-01.01.2016
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
 
 eingefügt
 geändert
@@ -4077,25 +4123,26 @@ geändert
 aufgehoben
 geändert
 eingefügt
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
 
-54
+GS 2022, 35
+GS 2014, 61
+GS 2014, 61
+GS 2016, 17
+GS 2014, 61
 
 GS 2014, 61
 GS 2020, 57
 GS 2020, 57
-GS 2014, 61
-GS 2014, 61
--
 
 131.1
 Element
+§ 103
+§ 103 Abs. 2
+§ 103 Abs. 3
+§ 104
+§ 105
+§ 106
+§ 107
 § 112 Abs. 1, b)
 § 113 Abs. 1, a)
 § 114
@@ -4110,6 +4157,13 @@ b), 2.
 § 134
 
 Beschluss
+26.01.2005
+05.11.2014
+05.11.2014
+26.01.2005
+26.01.2005
+26.01.2005
+26.01.2005
 28.06.2006
 28.06.2006
 28.06.2006
@@ -4121,6 +4175,13 @@ Beschluss
 05.11.2014
 
 Inkrafttreten
+01.06.2005
+01.01.2016
+01.01.2016
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
 01.01.2007
 01.01.2007
 01.01.2007
@@ -4132,6 +4193,13 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 totalrevidiert
@@ -4143,6 +4211,8 @@ totalrevidiert
 geändert
 
 GS Fundstelle
+GS 2014, 61
+GS 2014, 61
 GS 2014, 61
 
 08.11.2000
@@ -4255,30 +4325,6 @@ Titel 6.3.
 01.01.2016
 01.01.2016
 
-§ 145 Abs. 1
-§ 145 Abs. 3
-§ 146 Abs. 1
-§ 146bis
-§ 146bis Abs. 2
-§ 147 Abs. 1
-§ 147 Abs. 3
-
-05.11.2014
-05.11.2014
-05.11.2014
-26.01.2005
-05.11.2014
-05.11.2014
-05.11.2014
-
-01.01.2016
-01.01.2016
-01.01.2016
-01.06.2005
-01.01.2016
-01.01.2016
-01.01.2016
-
 totalrevidiert
 Sachüberschrift
 geändert
@@ -4316,20 +4362,7 @@ geändert
 geändert
 Sachüberschrift
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
 
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
@@ -4366,6 +4399,13 @@ GS 2014, 61
 
 131.1
 Element
+§ 145 Abs. 1
+§ 145 Abs. 3
+§ 146 Abs. 1
+§ 146bis
+§ 146bis Abs. 2
+§ 147 Abs. 1
+§ 147 Abs. 3
 § 147 Abs. 4
 § 148 Abs. 1
 § 148 Abs. 1, a)
@@ -4381,6 +4421,13 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+26.01.2005
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
 05.11.2014
 05.11.2014
 05.11.2014
@@ -4390,6 +4437,13 @@ Beschluss
 05.11.2014
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2005
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4500,27 +4554,6 @@ m)
 § 153 Abs. 1
 § 153 Abs. 2
 § 153 Abs. 3
-§ 153 Abs. 4
-§ 153bis
-§ 154
-
-05.11.2014
-05.11.2014
-05.11.2014
-05.11.2014
-05.11.2014
-05.11.2014
-
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-§ 154 Abs. 1
-§ 154 Abs. 2
-§ 154 Abs. 3
 
 05.11.2014
 05.11.2014
@@ -4533,6 +4566,13 @@ m)
 56
 
 Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -4574,6 +4614,12 @@ GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
 GS 2020, 41
 GS 2014, 61
 
@@ -4591,6 +4637,81 @@ geändert
 geändert
 eingefügt
 eingefügt
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+131.1
+Element
+§ 153 Abs. 4
+§ 153bis
+§ 154
+
+Beschluss
+05.11.2014
+05.11.2014
+05.11.2014
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+
+GS Fundstelle
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.01.2016
+
+Änderung
 eingefügt
 eingefügt
 Sachüberschrift
@@ -4598,49 +4719,24 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+totalrevidiert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-
-131.1
-Element
+§ 154 Abs. 1
+§ 154 Abs. 2
+§ 154 Abs. 3
 § 154 Abs. 4
 § 154bis
 § 156
@@ -4686,9 +4782,11 @@ Titel 10.1.
 § 198
 § 198
 
-Beschluss
 05.11.2014
 05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
 26.01.2005
 26.01.2005
 26.01.2005
@@ -4701,44 +4799,6 @@ Beschluss
 26.01.2005
 26.01.2005
 05.11.2014
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.01.2016
-
-Änderung
-aufgehoben
-eingefügt
-totalrevidiert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-
 26.01.2005
 12.09.2018
 26.01.2005
@@ -4835,63 +4895,38 @@ GS 2022, 22
 GS 2022, 22
 GS 2022, 22
 
+28.06.2022
+28.06.2022
+
+01.01.2023
+01.01.2023
+
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+
 § 198 Abs. 1
 Titel 10.2.
-§ 199
-§ 199
 
-28.06.2022
-28.06.2022
-26.01.2005
-28.06.2022
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
 
-01.01.2023
-01.01.2023
-01.06.2005
-01.01.2023
-
-§ 199 Abs. 1
-§ 199 Abs. 1
-§ 199 Abs. 1, a)
-§ 199 Abs. 1, b)
-
-29.10.2008
-28.06.2022
-28.06.2022
-28.06.2022
-
-01.01.2009
-01.01.2023
-01.01.2023
-01.01.2023
-
-geändert
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-GS 2022, 22
-GS 2022, 22
-GS 2022, 22
-GS 2022, 22
 GS 2022, 22
 GS 2022, 22
 
@@ -4899,6 +4934,21 @@ GS 2022, 22
 
 131.1
 Element
+§ 199
+§ 199
+
+Beschluss
+26.01.2005
+28.06.2022
+
+Inkrafttreten
+01.06.2005
+01.01.2023
+
+§ 199 Abs. 1
+§ 199 Abs. 1
+§ 199 Abs. 1, a)
+§ 199 Abs. 1, b)
 § 199 Abs. 1, c)
 § 199 Abs. 2
 § 199 Abs. 2
@@ -4906,7 +4956,10 @@ Element
 § 199ter
 § 200
 
-Beschluss
+29.10.2008
+28.06.2022
+28.06.2022
+28.06.2022
 28.06.2022
 29.10.2008
 28.06.2022
@@ -4914,7 +4967,10 @@ Beschluss
 28.06.2022
 04.05.1997
 
-Inkrafttreten
+01.01.2009
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2023
 01.01.2009
 01.01.2023
@@ -5027,19 +5083,11 @@ Titel 12.3.
 § 217quinquies
 § 217sexies
 § 217septies
-Titel 12.3.bis
-§ 217octies
-Titel 12.4.
-§ 218
 
 05.11.2014
 05.11.2014
 05.11.2014
 05.11.2014
-05.11.2014
-05.11.2014
-28.06.2022
-28.06.2022
 05.11.2014
 05.11.2014
 
@@ -5048,21 +5096,18 @@ Titel 12.4.
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2023
-01.01.2023
-01.01.2016
-01.01.2016
-
-Titel 12.5.
-
-05.11.2014
-
 01.01.2016
 
 58
 
 Änderung
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -5109,12 +5154,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-eingefügt
 
 GS Fundstelle
 GS 2022, 22
@@ -5134,34 +5173,64 @@ GS 2022, 22
 GS 2022, 22
 GS 2022, 22
 GS 2022, 22
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
 GS 2022, 22
 GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 
 131.1
 Element
-§ 219
+Titel 12.3.bis
+§ 217octies
+Titel 12.4.
+§ 218
 
 Beschluss
+28.06.2022
+28.06.2022
+05.11.2014
 05.11.2014
 
 Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2016
+01.01.2016
+
+Titel 12.5.
+§ 219
+
+05.11.2014
+05.11.2014
+
+01.01.2016
 01.01.2016
 
 Änderung
-GS Fundstelle
-Sachüberschrift GS 2014, 61
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
 geändert
+eingefügt
+Sachüberschrift
+geändert
+
+GS Fundstelle
+GS 2022, 22
+GS 2022, 22
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
 
 59
