@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger)"
 short: "PVBger"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2001-487-20220101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2001-487-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Personalverordnung des Bundesgerichts
 
 (PVBger)
 
-vom 27. August 2001 (Stand am 1. Januar 2022)
+vom 27. August 2001 (Stand am 1. Januar 2024)
 
 Das Schweizerische Bundesgericht,
 
@@ -987,20 +987,15 @@ Für die Bearbeitung der Personendaten von Bewerbern, Angestellten und ehemalige
 
 Für die Benutzung der elektronischen Infrastruktur sind die Bestimmungen der Verordnung vom 22. Februar 2012[^131] über die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen, sinngemäss anwendbar.
 
-###### Art. 80e Datenschutzbeauftragter (Art. 11a DSG und Art. 23 VDSG)
+###### Art. 80e[^132] Datenschutzbeauftragter oder -beauftragte (Art. 10 DSG)
 
-<sup>1</sup>
+<sup>1</sup> Der oder die Datenschutzbeauftragte ist Datenschutzberater oder Datenschutzberaterin im Sinne von Artikel 10 des Datenschutzgesetzes vom 25. September 2020[^133] (DSG) und Artikel 26 der Datenschutzverordnung vom 31. August 2022[^134].
 
-Der Datenschutzbeauftragte des Bundesgerichts ist:
+<sup>2</sup> Er oder sie übt seine oder ihre Funktion fachlich unabhängig und weisungsungebunden aus.
 
-- a. Datenschutzverantwortlicher im Sinne von Artikel 11*a* Absatz 5 Buchstabe e des Bundesgesetzes vom 19. Juni 1992[^132] über den Datenschutz (DSG) sowie Artikel 12*a* und 12*b* der Verordnung vom 14. Juni 1993[^133] zum Bundesgesetz über den Datenschutz (VDSG);
-- b. Datenschutzberater im Sinne von Artikel 23 VDSG.
+<sup>3</sup> Die Angestellten des Bundesgerichts können den Datenschutzberater oder die Datenschutzberaterin des Bundesgerichts jederzeit um Beratung ersuchen.
 
-<sup>2</sup> Er übt seine Funktion fachlich unabhängig aus.
-
-<sup>3</sup> Die Angestellten des Bundesgerichts können den Datenschutzbeauftragten des Bundesgerichts jederzeit um Beratung ersuchen.
-
-###### Art. 80f[^134] Bulletin des Generalsekretariats
+###### Art. 80f[^135] Bulletin des Generalsekretariats
 
 <sup>1</sup> Das Bulletin des Generalsekretariats ist ein Mitteilungsblatt des Bundesgerichts.
 
@@ -1057,21 +1052,21 @@ Die Publikation der folgenden Personendaten im Bulletin des Generalsekretariats 
 
 # 16. Abschnitt: …
 
-###### Art. 81[^135]
+###### Art. 81[^136]
 
 # 17. Abschnitt: Kompetenzordnung
 
-###### Art. 82[^136] Gesamtgericht
+###### Art. 82[^137] Gesamtgericht
 
 Das Gesamtgericht ist zuständig für die Begründung, Änderung und Beendigung des Arbeitsverhältnisses des Generalsekretärs und seines Stellvertreters.
 
-###### Art. 83[^137]
+###### Art. 83[^138]
 
 ###### Art. 84 Verwaltungskommission
 
 <sup>1</sup>
 
-Die Verwaltungskommission ist zuständig zur Behandlung der Personalangelegenheiten der Gerichtsschreiber und der dem Generalsekretär direkt unterstellten wissenschaftlichen Mitarbeiter.[^138] Sie entscheidet insbesondere über:
+Die Verwaltungskommission ist zuständig zur Behandlung der Personalangelegenheiten der Gerichtsschreiber und der dem Generalsekretär direkt unterstellten wissenschaftlichen Mitarbeiter.[^139] Sie entscheidet insbesondere über:
 
 - a. die Anstellung (Art. 13);
 - b. die Änderung oder Auflösung des Arbeitsverhältnisses (Art. 17 und 18);
@@ -1098,17 +1093,17 @@ Der Generalsekretär ist zuständig für die Entscheidungen in Personalangelegen
 In Personalangelegenheiten steht ein Antragsrecht zu:
 
 - a. der Verwaltungskommission für die Wahl des Generalsekretärs und seines Stellvertreters;
-- b.[^139] …
-- c.[^140] jeder Abteilung für die Anstellung und die Zuteilung ihrer Gerichtsschreiber;
+- b.[^140] …
+- c.[^141] jeder Abteilung für die Anstellung und die Zuteilung ihrer Gerichtsschreiber;
 - d. den Abteilungspräsidenten für ihre Mitarbeiter;
-- e.[^141] …
+- e.[^142] …
 - f. den Leitern der Dienste für ihre Mitarbeiter.
 
-<sup>2</sup> …[^142]
+<sup>2</sup> …[^143]
 
 ###### Art. 87 Ausführungsvorschriften
 
-<sup>1</sup> Die Verwaltungskommission erlässt die Richtlinien betreffend Anstellungsvoraussetzungen, Anfangslohn und Laufbahn der Gerichtsschreiber (Art. 21 und 23).[^143]
+<sup>1</sup> Die Verwaltungskommission erlässt die Richtlinien betreffend Anstellungsvoraussetzungen, Anfangslohn und Laufbahn der Gerichtsschreiber (Art. 21 und 23).[^144]
 
 <sup>2</sup>
 
@@ -1129,11 +1124,11 @@ Verwaltungskommission und Generalsekretär erlassen je die Weisungen und Richtli
 
 ###### Art. 88 Änderung bisherigen Rechts
 
-…[^144]
+…[^145]
 
 ###### Art. 89 Überführungs- und Übergangsbestimmungen
 
-<sup>1</sup> Die bisherigen Dienstverhältnisse werden sinngemäss nach der Überführungsverordnung BtG-BPG vom 3. Juli 2001[^145] mit Wirkung auf den 1. Januar 2002 in ein Arbeitsverhältnis nach neuem Recht überführt.
+<sup>1</sup> Die bisherigen Dienstverhältnisse werden sinngemäss nach der Überführungsverordnung BtG-BPG vom 3. Juli 2001[^146] mit Wirkung auf den 1. Januar 2002 in ein Arbeitsverhältnis nach neuem Recht überführt.
 
 <sup>2</sup> Vorbehalten bleibt die Amtsdauer der auf Amtsdauer gewählten Gerichtsschreiber und des Generalsekretärs. Für diese Personen bleiben die altrechtlichen Bestimmungen über die Auflösung des Dienstverhältnisses bis Ende 2002 anwendbar. Die Überführung dieser Dienstverhältnisse wird im Sinne von Artikel 2 Absatz 2 und 3 der Überführungsverordnung BtG-BPG auf den 1. Januar 2003 vorgenommen.
 
@@ -1141,7 +1136,7 @@ Verwaltungskommission und Generalsekretär erlassen je die Weisungen und Richtli
 
 <sup>4</sup> Ändert sich die Lohnklasse einzig durch den Wechsel vom alten zum neuen Lohnsystem, so besteht eine Lohngarantie auf der Höhe des aktuellen Lohnes zuzüglich Teuerungsausgleich.
 
-###### Art. 89a[^146] Übergangsbestimmungen zur Änderung vom 24. Juni 2013
+###### Art. 89a[^147] Übergangsbestimmungen zur Änderung vom 24. Juni 2013
 
 <sup>1</sup> Die gemäss Artikel 15 Absatz 2 auf fünf Jahre geschlossenen Arbeitsverträge der Gerichtsschreiber dauern ab Inkrafttreten der Änderung vom 24. Juni 2013 höchstens noch ein Jahr. Gerichtsschreiber, die keinen unbefristeten Vertrag erhalten, können verlangen, dass der bisherige fünfjährige Arbeitsvertrag vollständig zu Ende geführt wird.
 
@@ -1153,7 +1148,7 @@ Verwaltungskommission und Generalsekretär erlassen je die Weisungen und Richtli
 
 <sup>5</sup> Erreicht die angestellte Person die Dreimonatsfrist der mindestens hälftigen Wiederaufnahme der Arbeit nach Artikel 67 Absatz 5 des bisherigen Rechts erst nach Inkrafttreten der Änderung vom 24. Juni 2013, so wird die Arbeitsverhinderung nicht unterbrochen.
 
-###### Art. 89b[^147] Übergangsbestimmung zur Änderung vom 29. Juni 2015
+###### Art. 89b[^148] Übergangsbestimmung zur Änderung vom 29. Juni 2015
 
 Die Beteiligung des Arbeitgebers an der Finanzierung der Überbrückungsrente von Angestellten, die beim Inkrafttreten der Änderung vom 29. Juni 2015 das 59. Altersjahr vollendet haben und bis spätestens am 31. Juli 2017 vorzeitig pensioniert werden, richtet sich nach bisherigem Recht.
 
@@ -1292,19 +1287,20 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 [^129]: SR 152.21
 [^130]: Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110)
 [^131]: SR 172.010.442
-[^132]: SR 235.1
-[^133]: SR 235.11
-[^134]: Eingefügt durch Ziff. I der V des BGer vom 30. Aug. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 798).
-[^135]: Aufgehoben durch Ziff. I der V des BGer vom 24. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 2453).
-[^136]: Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5627).
-[^137]: Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5627).
-[^138]: Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5627).
-[^139]: Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5627).
-[^140]: Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5627).
-[^141]: Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5627).
+[^132]: Fassung gemäss Ziff. I der V des BGer vom 9. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 759).
+[^133]: SR 235.1
+[^134]: SR 235.11
+[^135]: Eingefügt durch Ziff. I der V des BGer vom 30. Aug. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 798).
+[^136]: Aufgehoben durch Ziff. I der V des BGer vom 24. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 2453).
+[^137]: Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5627).
+[^138]: Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5627).
+[^139]: Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5627).
+[^140]: Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5627).
+[^141]: Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5627).
 [^142]: Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5627).
-[^143]: Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5627).
-[^144]: Die Änd. können unter AS 2001 3258 konsultiert werden.
-[^145]: [AS 2001 1846. AS 2007 4477 Ziff. I 7]
-[^146]: Eingefügt durch Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2453).
-[^147]: Eingefügt durch Ziff. I der V des BGer vom 29. Juni 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2339).
+[^143]: Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5627).
+[^144]: Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5627).
+[^145]: Die Änd. können unter AS 2001 3258 konsultiert werden.
+[^146]: [AS 2001 1846. AS 2007 4477 Ziff. I 7]
+[^147]: Eingefügt durch Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2453).
+[^148]: Eingefügt durch Ziff. I der V des BGer vom 29. Juni 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2339).
