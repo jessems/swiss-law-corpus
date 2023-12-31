@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NW"
 number: "521.11"
-title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
+title: "Verordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1085/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "lexwork"
 ---
 
 521.11
 
-Vollzugsverordnung<br>zum Gesetz über die Steuern des Kantons und der Gemeinden \*
+Verordnung<br>zum Gesetz über die Steuern des Kantons und der Gemeinden \*
 
 (Steuerverordnung, StV)
 
-vom 19.12.2000 (Stand 01.01.2023)
+vom 19.12.2000 (Stand 01.01.2024)
 
 Der Regierungsrat von Nidwalden,
 
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 281 des Gesetzes vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz)[^1],
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 281 des Gesetzes vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz, StG)[^1], \*
 
 beschliesst:
 
@@ -528,7 +528,7 @@ beschliesst:
 
 ###### § 66–67 \* …
 
-## 3.4 Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des Steuergesetzes,[^30] \*
+## 3.4 Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des Steuergesetzes[^30] \*
 
 ###### § 67a \* Anwendbares Recht
 
@@ -946,11 +946,11 @@ beschliesst:
 
 ###### § A1-18 \* Zinssätze
 
-<sup>1</sup> Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4 Prozent.
+<sup>1</sup> Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4.75 Prozent. \*
 
-<sup>2</sup> Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte Steuern gemäss § 83 beträgt 0.1 Prozent. \*
+<sup>2</sup> Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte Steuern gemäss § 83 beträgt 1.00 Prozent. \*
 
-<sup>3</sup> Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern, Gebühren und Bussen gemäss § 84 beträgt 0.1 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind. \*
+<sup>3</sup> Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern, Gebühren und Bussen gemäss § 84 beträgt 1.00 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind. \*
 
 ## A1.9 Quellensteuern
 
@@ -1153,6 +1153,12 @@ A 2000, 1807
 | 13.12.2022 | 01.01.2023 | § A1-20 Abs. 1, 5., b) | geändert | 2022-037 |
 | 13.12.2022 | 01.01.2023 | § A1-21 Abs. 1 | geändert | 2022-037 |
 | 13.12.2022 | 01.01.2023 | § A1-23 Abs. 1 | geändert | 2022-037 |
+| 14.11.2023 | 01.01.2024 | Erlasstitel | geändert | 2023-042 |
+| 14.11.2023 | 01.01.2024 | Ingress | geändert | 2023-042 |
+| 14.11.2023 | 01.01.2024 | Titel 3.4 | geändert | 2023-042 |
+| 14.11.2023 | 01.01.2024 | § A1-18 Abs. 1 | geändert | 2023-042 |
+| 14.11.2023 | 01.01.2024 | § A1-18 Abs. 2 | geändert | 2023-042 |
+| 14.11.2023 | 01.01.2024 | § A1-18 Abs. 3 | geändert | 2023-042 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1160,6 +1166,8 @@ A 2000, 1807
 |---|---|---|---|---|
 | Erlass | 19.12.2000 | 01.01.2001 | Erstfassung | A 2000, 1807 |
 | Erlasstitel | 17.12.2013 | 01.01.2014 | geändert | A 2014, 18 |
+| Erlasstitel | 14.11.2023 | 01.01.2024 | geändert | 2023-042 |
+| Ingress | 14.11.2023 | 01.01.2024 | geändert | 2023-042 |
 | § 2 Abs. 2 | 22.12.2009 | 01.01.2010 | geändert | A 2010, 8 |
 | § 2 Abs. 3 | 22.12.2009 | 01.01.2010 | geändert | A 2010, 8 |
 | § 5 | 17.12.2013 | 01.01.2014 | totalrevidiert | A 2014, 18 |
@@ -1212,6 +1220,7 @@ A 2000, 1807
 | § 66 | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
 | § 67 | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
 | Titel 3.4 | 17.12.2007 | 01.01.2008 | geändert | A 2008, 7 |
+| Titel 3.4 | 14.11.2023 | 01.01.2024 | geändert | 2023-042 |
 | § 67a | 17.12.2007 | 01.01.2008 | eingefügt | A 2008, 7 |
 | § 67a Abs. 2 | 01.12.2020 | 01.01.2021 | geändert | A 2020, 2392 |
 | § 68 | 21.08.2001 | 21.08.2001 | totalrevidiert | A 2001, 1161 |
@@ -1273,10 +1282,13 @@ A 2000, 1807
 | § A1-18 | 01.12.2015 | 01.01.2016 | totalrevidiert | A 2015, 1981 |
 | § A1-18 | 05.12.2017 | 01.01.2018 | totalrevidiert | A 2017,2140 |
 | § A1-18 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § A1-18 Abs. 1 | 14.11.2023 | 01.01.2024 | geändert | 2023-042 |
 | § A1-18 Abs. 2 | 30.11.2021 | 01.01.2022 | geändert | A 2021, 2212 |
 | § A1-18 Abs. 2 | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
+| § A1-18 Abs. 2 | 14.11.2023 | 01.01.2024 | geändert | 2023-042 |
 | § A1-18 Abs. 3 | 30.11.2021 | 01.01.2022 | geändert | A 2021, 2212 |
 | § A1-18 Abs. 3 | 13.12.2022 | 01.01.2023 | geändert | 2022-037 |
+| § A1-18 Abs. 3 | 14.11.2023 | 01.01.2024 | geändert | 2023-042 |
 | § A1-19 | 16.11.2010 | 01.01.2011 | totalrevidiert | A 2010, 2003 |
 | § A1-20 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
 | § A1-20 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
