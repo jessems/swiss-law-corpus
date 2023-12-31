@@ -4,18 +4,18 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20230901-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20240101-de-xml-8.xml"
 format: "akn"
 ---
 
 910.12
 
-Verordnung<br>über den Schutz von Ursprungsbezeichnungen <br>und geografischen Angaben für landwirtschaftliche Erzeugnisse,<br>verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse[^1]
+Verordnung<br>über den Schutz von Ursprungsbezeichnungen <br>und geografischen Angaben für landwirtschaftliche Erzeugnisse, <br>verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse[^1]
 
 (GUB/GGA-Verordnung)
 
-vom 28. Mai 1997 (Stand am 1. September 2023)
+vom 28. Mai 1997 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -166,13 +166,14 @@ Es kann auch folgende Angaben enthalten:
 
 - a. die spezifischen Elemente der Kennzeichnung;
 - b. die Beschreibung einer allfälligen besonderen Form des Erzeugnisses;
-- c. die Elemente der Aufmachung, wenn die gesuchstellende Gruppierung begründen kann, dass die Aufmachung zur Wahrung der Produktequalität sowie zur Gewährleistung der Rückverfolgbarkeit oder der Kontrolle im abgegrenzten geografischen Gebiet erfolgen muss.[^28]
+- c. die Elemente der Aufmachung, wenn die gesuchstellende Gruppierung begründen kann, dass die Aufmachung zur Wahrung der Produktequalität sowie zur Gewährleistung der Rückverfolgbarkeit oder der Kontrolle im abgegrenzten geografischen Gebiet erfolgen muss;
+- d.[^28] die Verpflichtung, die Aufbereitung, Vorverpackung und Etikettierung durch eine oder mehrere Zertifizierungsstellen nach Absatz 1 Buchstabe e kontrollieren zu lassen.[^29]
 
-###### Art. 8[^29] Stellungnahmen
+###### Art. 8[^30] Stellungnahmen
 
 Das BLW fordert die betreffenden kantonalen Behörden und Bundesbehörden zur Stellungnahme auf.
 
-###### Art. 8a[^30] Verfahren zur Eintragung ausländischer Bezeichnungen
+###### Art. 8a[^31] Verfahren zur Eintragung ausländischer Bezeichnungen
 
 <sup>1</sup> Wird das Eintragungsgesuch von einer Gruppierung eines Drittlandes gestellt, so hat es den Anforderungen nach den Artikeln 5 bis 7 zu entsprechen und den Nachweis zu enthalten, dass die betreffende Bezeichnung in ihrem Ursprungsland geschützt ist.
 
@@ -182,11 +183,11 @@ Das BLW fordert die betreffenden kantonalen Behörden und Bundesbehörden zur St
 
 <sup>4</sup> Besteht die Originalschrift der Bezeichnung nicht aus lateinischen Buchstaben, so muss die Bezeichnung zusätzlich in einer Transkription in lateinischen Buchstaben wiedergegeben werden.
 
-<sup>5</sup> Das BLW holt die Stellungnahme der betroffenen Bundesbehörden ein.[^31]
+<sup>5</sup> Das BLW holt die Stellungnahme der betroffenen Bundesbehörden ein.[^32]
 
 ###### Art. 9 Entscheid und Veröffentlichung
 
-<sup>1</sup> Das BLW entscheidet darüber, ob das Gesuch den Anforderungen der Artikel 2–7 entspricht.[^32]
+<sup>1</sup> Das BLW entscheidet darüber, ob das Gesuch den Anforderungen der Artikel 2–7 entspricht.[^33]
 
 <sup>2</sup> Heisst das BLW das Gesuch gut, so veröffentlicht es dieses zusammen mit den wichtigsten Elementen des Pflichtenheftes im Schweizerischen Handelsamtsblatt.
 
@@ -197,7 +198,7 @@ Das BLW fordert die betreffenden kantonalen Behörden und Bundesbehörden zur St
 Gegen die Eintragung können Einsprache erheben:
 
 - a. Personen, die ein schutzwürdiges Interesse geltend machen können;
-- b.[^33] die Kantone, sofern es sich um eine schweizerische Bezeichnung, eine grenzübergreifende Bezeichnung im Sinne von Artikel 8*a* Absatz 2 oder eine ausländische Bezeichnung, die vollständig oder teilweise gleich lautet wie eine kantonale geografische Einheit, handelt.
+- b.[^34] die Kantone, sofern es sich um eine schweizerische Bezeichnung, eine grenzübergreifende Bezeichnung im Sinne von Artikel 8*a* Absatz 2 oder eine ausländische Bezeichnung, die vollständig oder teilweise gleich lautet wie eine kantonale geografische Einheit, handelt.
 
 <sup>2</sup> Die Einsprache ist innerhalb von drei Monaten nach der Veröffentlichung des Eintragungsgesuchs schriftlich beim BLW einzureichen.
 
@@ -208,9 +209,9 @@ Es können insbesondere folgende Einsprachegründe geltend gemacht werden:
 - a. Die Bezeichnung erfüllt die Voraussetzungen nach Artikel 2 oder 3 nicht.
 - b. Die Bezeichnung ist eine Gattungsbezeichnung.
 - c. Die Gruppierung ist nicht repräsentativ.
-- d.[^34] Die beabsichtigte Eintragung wirkt sich nachteilig auf eine Marke oder eine ganz oder teilweise gleich lautende und schon lange gebrauchte Bezeichnung aus.
+- d.[^35] Die beabsichtigte Eintragung wirkt sich nachteilig auf eine Marke oder eine ganz oder teilweise gleich lautende und schon lange gebrauchte Bezeichnung aus.
 
-###### Art. 11[^35] Entscheid über die Einsprache
+###### Art. 11[^36] Entscheid über die Einsprache
 
 Das BLW entscheidet über die Einsprache nach Anhörung der betreffenden kantonalen Behörden und Bundesbehörden.
 
@@ -221,7 +222,7 @@ Das BLW entscheidet über die Einsprache nach Anhörung der betreffenden kantona
 Die Bezeichnung wird im Register der Ursprungsbezeichnungen und geographischen Angaben eingetragen, wenn:
 
 - a. keine Einsprache fristgerecht erfolgt ist;
-- b.[^36] allfällige Einsprachen und Beschwerden abgelehnt worden sind.
+- b.[^37] allfällige Einsprachen und Beschwerden abgelehnt worden sind.
 
 <sup>2</sup> Die Eintragung wird im Schweizerischen Handelsamtsblatt veröffentlicht.
 
@@ -251,13 +252,34 @@ Folgende Änderungen des Pflichtenheftes werden im vereinfachten Verfahren entsc
 
 - a. Aufnahme neuer oder Streichung bisheriger Zertifizierungsstellen;
 - b. Änderung spezifischer Elemente der Etikettierung;
-- c. Änderung der Beschreibung des geografischen Gebiets aufgrund von Namensänderungen der geografischen Einheiten, namentlich im Falle von Gemeindefusionen.[^37]
+- c. Änderung der Beschreibung des geografischen Gebiets aufgrund von Namensänderungen der geografischen Einheiten, namentlich im Falle von Gemeindefusionen.[^38]
 
-<sup>3</sup> Im vereinfachten Verfahren wird auf das Einholen der Stellungnahmen nach Artikel 8 und die Veröffentlichung des Entscheides nach Artikel 9 verzichtet und das Einspracheverfahren nach den Artikeln 10 und 11 findet keine Anwendung.[^38]
+<sup>3</sup> Im vereinfachten Verfahren wird auf das Einholen der Stellungnahmen nach Artikel 8 und die Veröffentlichung des Entscheides nach Artikel 9 verzichtet und das Einspracheverfahren nach den Artikeln 10 und 11 findet keine Anwendung.[^39]
 
-# Abschnitt 2a: Löschungsverfahren[^39]
+# 2a. Abschnitt:[^40] Vorübergehende Aussetzung einzelner Bestimmungen des Pflichtenhefts
 
-###### Art. 15[^40]
+###### Art. 14a
+
+<sup>1</sup>
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) kann in folgenden Fällen auf dem Verordnungsweg eine vorübergehende Aussetzung einzelner Bestimmungen des Pflichtenhefts, die in Artikel 7 Absatz 1 Buchstaben c und d aufgeführt sind, bewilligen:
+
+- a. bei aussergewöhnlichen Naturereignissen, welche die Erfüllung bestimmter Punkte des Pflichtenhefts während eines bestimmten Zeitraums verhindern;
+- b. bei Behördenentscheiden, die sich auf eidgenössisches oder kantonales Recht stützen, namentlich im Bereich Gesundheit oder Pflanzengesundheit, welche die Einhaltung der Bestimmungen des Pflichtenhefts während eines bestimmten Zeitraums verhindern.
+
+<sup>2</sup> Die Gruppierung reicht beim BLW das Gesuch um vorübergehende Aussetzung ein. Dem Gesuch ist der Nachweis, dass das Gesuch von der Vertreterversammlung der Gruppierung angenommen wurde, beizulegen.
+
+<sup>3</sup> Die Gruppierung muss nachweisen, dass die vorübergehende Aussetzung keine direkten Auswirkungen auf die physischen, chemischen, mikrobiologischen oder organoleptischen Haupteigenschaften des Produkts oder auf seine besondere Form hat.
+
+<sup>4</sup> Sie muss nachweisen, dass geeignete Massnahmen getroffen werden, um die Öffentlichkeit oder die Endkonsumentinnen und -konsumenten über die vorübergehend ausgesetzten Bestimmungen zu informieren.
+
+<sup>5</sup> Das WBF kann weitere Bedingungen und Auflagen für die vorübergehende Aussetzung von Bestimmungen festlegen. Es kann namentlich die Aussetzung auf einen Teil des geografischen Gebiets beschränken.
+
+<sup>6</sup> Die vorübergehende Aussetzung darf nicht mehr als ein Jahr dauern; sie kann aus demselben Grund nur einmal in Folge verlängert werden*.*
+
+# 2b. Abschnitt: Löschungsverfahren[^41]
+
+###### Art. 15[^42]
 
 <sup>1</sup>
 
@@ -265,25 +287,25 @@ Das BLW löscht die Eintragung einer geschützten Bezeichnung:
 
 - a. auf Antrag, wenn die geschützte Bezeichnung nicht mehr verwendet wird oder sämtliche Verwender sowie die betreffenden Kantone an einer Beibehaltung der Eintragung nicht mehr interessiert sind;
 - b. wenn festgestellt wird, dass die Einhaltung des Pflichtenhefts der geschützten Bezeichnung aus triftigen Gründen nicht mehr gewährleistet ist;
-- c.[^41] wenn sie in ihrem Ursprungsland nach Artikel 8*a* nicht mehr geschützt ist.
+- c.[^43] wenn sie in ihrem Ursprungsland nach Artikel 8*a* nicht mehr geschützt ist.
 
-<sup>2</sup> Handelt es sich um eine schweizerische Bezeichnung oder eine grenzübergreifende Bezeichnung im Sinne von Artikel 8*a* Absatz 2, so konsultiert das BLW vorgängig die betroffenen Behörden von Bund und Kantonen. Es hört die Parteien nach Artikel 30*a* des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^42] an.[^43]
+<sup>2</sup> Handelt es sich um eine schweizerische Bezeichnung oder eine grenzübergreifende Bezeichnung im Sinne von Artikel 8*a* Absatz 2, so konsultiert das BLW vorgängig die betroffenen Behörden von Bund und Kantonen. Es hört die Parteien nach Artikel 30*a* des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^44] an.[^45]
 
 <sup>3</sup> Die Löschung der Eintragung wird im schweizerischen Handelsamtsblatt veröffentlicht.
 
 # 3. Abschnitt: Schutz
 
-###### Art. 16[^44] Unzulässige Verwendung der Vermerke KUB, GUB bzw. GGA <br>oder ähnlicher Vermerke
+###### Art. 16[^46] Unzulässige Verwendung der Vermerke KUB, GUB bzw. GGA <br>oder ähnlicher Vermerke
 
-<sup>1</sup> Die Vermerke «kontrollierte Ursprungsbezeichnung», «geschützte Ursprungsbezeichnung» und «geschützte geografische Angabe» sowie die entsprechenden Abkürzungen (KUB, GUB, GGA) dürfen nicht für Erzeugnisse verwendet werden, deren Bezeichnung nicht nach der vorliegenden Verordnung eingetragen wurde.[^45]
+<sup>1</sup> Die Vermerke «kontrollierte Ursprungsbezeichnung», «geschützte Ursprungsbezeichnung» und «geschützte geografische Angabe» sowie die entsprechenden Abkürzungen (KUB, GUB, GGA) dürfen nicht für Erzeugnisse verwendet werden, deren Bezeichnung nicht nach der vorliegenden Verordnung eingetragen wurde.[^47]
 
 <sup>2</sup> Die Verwendung von Vermerken, die denjenigen nach Absatz 1 ähnlich oder irreführend sind, ist ebenfalls verboten.
 
-<sup>3</sup> Die Absätze 1 und 2 gelten auch für Erzeugnisse, deren Bezeichnung zwar eingetragen, aber nicht nach Artikel 18 zertifiziert wurde.[^46]
+<sup>3</sup> Die Absätze 1 und 2 gelten auch für Erzeugnisse, deren Bezeichnung zwar eingetragen, aber nicht nach Artikel 18 zertifiziert wurde.[^48]
 
 <sup>4</sup> Vorbehalten bleiben ausländische Bezeichnungen, die in ihrem Ursprungsland eingetragen sind.
 
-###### Art. 16a[^47] Vermerke KUB, GUB bzw. GGA
+###### Art. 16a[^49] Vermerke KUB, GUB bzw. GGA
 
 <sup>1</sup> Die Vermerke «kontrollierte Ursprungsbezeichnung», «geschützte Ursprungsbezeichnung» und «geschützte geografische Angabe» oder die entsprechenden Abkürzungen (KUB, GUB, GGA) müssen auf der Etikettierung der Erzeugnisse, deren Bezeichnung nach dieser Verordnung eingetragen wurde, in einer Amtssprache aufgeführt sein.
 
@@ -306,7 +328,7 @@ Absatz 1 gilt insbesondere:
 - b. wenn sie übersetzt wird;
 - c. wenn sie zusammen mit Ausdrücken wie «Art», «Typ», «Verfahren», «Fasson», «Nachahmung», «nach Rezept» oder dergleichen verwendet wird;
 - d. wenn die Herkunft des Erzeugnisses angegeben wird;
-- e.[^48] …
+- e.[^50] …
 
 <sup>3</sup>
 
@@ -314,34 +336,34 @@ Verboten ist ausserdem:
 
 - a. jede falsche oder irreführende Angabe in der Aufmachung, auf der Verpackung, in der Werbung oder in den Unterlagen des Erzeugnisses über den wirklichen Ursprung, die Herkunft, das Herstellungsverfahren, die Natur oder die wesentlichen Eigenschaften.
 - b. jede Verwendung eines Behältnisses oder einer Verpackung, die einen irreführenden Eindruck über den Ursprung des Erzeugnisses machen kann;
-- c.[^49] jeder Rückgriff auf die besondere Form des Erzeugnisses nach Artikel 7 Absatz 2 Buchstabe b.
+- c.[^51] jeder Rückgriff auf die besondere Form des Erzeugnisses nach Artikel 7 Absatz 2 Buchstabe b.
 
 <sup>4</sup>
 
 In der Sachbezeichnung eines verarbeiteten Erzeugnisses oder in deren Nähe darf nicht auf die Verwendung eines Erzeugnisses mit geschützter Bezeichnung als Zutat oder Bestandteil hingewiesen werden, wenn:
 
 - a. das verarbeitete Erzeugnis andere Zutaten oder Bestandteile enthält, die mit denjenigen mit geschützter Bezeichnung vergleichbar sind; oder
-- b. die Zutat oder der Bestandteil dem verarbeiteten Erzeugnis keine wesentliche Eigenschaft verleiht.[^50]
+- b. die Zutat oder der Bestandteil dem verarbeiteten Erzeugnis keine wesentliche Eigenschaft verleiht.[^52]
 
-<sup>5</sup> Wird in Fällen, die nach Absatz 4 nicht unzulässig sind, auf die Verwendung eines Erzeugnisses mit geschützter Bezeichnung hingewiesen, so darf die graphische Darstellung eines Vermerks nach Artikel 16*a* nicht fälschlicherweise den Eindruck erwecken, dass das verarbeitete Erzeugnis selbst und nicht bloss eine Zutat oder ein Bestandteil davon die geschützte Bezeichnung trägt.[^51]
+<sup>5</sup> Wird in Fällen, die nach Absatz 4 nicht unzulässig sind, auf die Verwendung eines Erzeugnisses mit geschützter Bezeichnung hingewiesen, so darf die graphische Darstellung eines Vermerks nach Artikel 16*a* nicht fälschlicherweise den Eindruck erwecken, dass das verarbeitete Erzeugnis selbst und nicht bloss eine Zutat oder ein Bestandteil davon die geschützte Bezeichnung trägt.[^53]
 
-###### Art. 17a[^52] Mit dem Pflichtenheft nicht konforme Erzeugnisse
+###### Art. 17a[^54] Mit dem Pflichtenheft nicht konforme Erzeugnisse
 
 <sup>1</sup> Erzeugnisse, für welche die Voraussetzungen zur Verwendung einer eingetragenen Ursprungsbezeichnung oder geografischen Angabe nicht erfüllt sind, die jedoch vor der Veröffentlichung des Eintragungsgesuches während mindestens fünf Jahren rechtmässig unter dieser Bezeichnung in Verkehr gebracht worden sind, dürfen noch bis zu zwei Jahre nach der Veröffentlichung der Eintragung nach bisherigem Recht produziert, verpackt und etikettiert werden. Sie können noch bis zu drei Jahre nach der genannten Veröffentlichung in Verkehr gebracht werden.
 
 <sup>2</sup> Wird das Pflichtenheft gemäss Artikel 14 Absatz 1 geändert, so können die betreffenden Erzeugnisse noch bis zu zwei Jahre nach der Veröffentlichung der Änderungen nach bisherigem Recht produziert, verpackt, etikettiert und in Verkehr gebracht werden.
 
-# 4. Abschnitt: Kontrolle und Vollzug[^53]
+# 4. Abschnitt: Kontrolle und Vollzug[^55]
 
 ###### Art. 18 Bezeichnung der Zertifizierungsstelle
 
-<sup>1</sup> Wer eine eingetragene Ursprungsbezeichnung oder geografische Angabe verwendet, muss die im Pflichtenheft aufgeführten Zertifizierungsstellen mit der Kontrolle der Erzeugung, Verarbeitung oder Veredelung des entsprechenden Erzeugnisses betrauen.[^54]
+<sup>1</sup> Wer eine eingetragene Ursprungsbezeichnung oder geografische Angabe verwendet, muss die im Pflichtenheft aufgeführten Zertifizierungsstellen mit der Kontrolle der Erzeugung, Verarbeitung oder Veredelung des entsprechenden Erzeugnisses betrauen.[^56]
 
-<sup>1bis</sup> …[^55]
+<sup>1bis</sup> …[^57]
 
-<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^56] legt die Mindestanforderungen an die Kontrolle fest.[^57]
+<sup>2</sup> Das WBF legt die Mindestanforderungen an die Kontrolle fest.[^58]
 
-###### Art. 19[^58] Anforderungen an die Zertifizierungsstellen und Auflagen
+###### Art. 19[^59] Anforderungen an die Zertifizierungsstellen und Auflagen
 
 <sup>1</sup> Zertifizierungsstellen, die eine Tätigkeit nach dieser Verordnung ausüben wollen, benötigen eine Zulassung des BLW.
 
@@ -349,7 +371,7 @@ In der Sachbezeichnung eines verarbeiteten Erzeugnisses oder in deren Nähe darf
 
 Das BLW erteilt die Zulassung auf Gesuch hin, wenn die Zertifizierungsstelle:
 
-- a. für ihre Tätigkeit nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^59] akkreditiert ist; ihr Akkreditierungsbereich muss für jede Bezeichnung, für welche sie die Kontrolle durchführt, auf das betreffende Erzeugnis ausgedehnt sein;
+- a. für ihre Tätigkeit nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^60] akkreditiert ist; ihr Akkreditierungsbereich muss für jede Bezeichnung, für welche sie die Kontrolle durchführt, auf das betreffende Erzeugnis ausgedehnt sein;
 - b. über eine Organisationsstruktur und ein Zertifizierungs- und Überwachungsverfahren (Standardkontrollverfahren) verfügt, in denen insbesondere die Kriterien, die den von ihnen kontrollierten Unternehmen zur Auflage gemacht werden, sowie ein geeignetes Massnahmenkonzept bei festgestellten Unregelmässigkeiten festgelegt sind;
 - c. angemessene Garantien für Objektivität und Unparteilichkeit bietet und über qualifiziertes Personal und die erforderlichen Ressourcen für die Wahrnehmung ihrer Aufgaben verfügt; und
 - d.
@@ -357,15 +379,15 @@ Das BLW erteilt die Zulassung auf Gesuch hin, wenn die Zertifizierungsstelle:
   - 1. Aufstellung einer risikobasierten Strategie für die Kontrolle der Unternehmen;
   - 2. Informationsaustausch mit anderen Zertifizierungsstellen oder von diesen beauftragten Dritten und mit den Vollzugsbehörden;
   - 3. Befolgung der vom BLW gestützt auf Artikel 21*a* Absatz 5 erlassenen Weisungen im Falle von Unregelmässigkeiten;
-  - 4.[^60] Einhaltung der Vorschriften des Datenschutzgesetzes vom 25. September 2020[^61].
+  - 4.[^61] Einhaltung der Vorschriften des Datenschutzgesetzes vom 25. September 2020[^62].
 
-<sup>3</sup> Die Zertifizierungsstellen müssen zudem die vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung gestützt auf Artikel 18 Absatz 2 festgelegten Anforderungen erfüllen.
+<sup>3</sup> Die Zertifizierungsstellen müssen zudem die vom WBF nach Artikel 18 Absatz 2 festgelegten Anforderungen erfüllen.[^63]
 
 <sup>4</sup> Das BLW kann die Zulassung sistieren oder entziehen, wenn die Zertifizierungsstelle die Anforderungen und die Auflagen nicht erfüllt. Es informiert die Schweizerische Akkreditierungsstelle umgehend über den Entscheid.
 
-###### Art. 19a[^62] Ausländische Zertifizierungsstellen
+###### Art. 19a[^64] Ausländische Zertifizierungsstellen
 
-<sup>1</sup> Das BLW anerkennt nach Rücksprache mit der Schweizerischen Akkreditierungsstelle ausländische Zertifizierungsstellen zur Tätigkeit auf schweizerischem Territorium, wenn diese eine gleichwertige Qualifikation wie die in der Schweiz geforderte nachweisen können.[^63]
+<sup>1</sup> Das BLW anerkennt nach Rücksprache mit der Schweizerischen Akkreditierungsstelle ausländische Zertifizierungsstellen zur Tätigkeit auf schweizerischem Territorium, wenn diese eine gleichwertige Qualifikation wie die in der Schweiz geforderte nachweisen können.[^65]
 
 <sup>2</sup>
 
@@ -377,7 +399,7 @@ Die ausländischen Zertifizierungsstellen haben insbesondere:
 
 <sup>3</sup> Mit dem Anerkennungsgesuch ist darzulegen, dass die Anforderungen nach den Absätzen 1 und 2 erfüllt werden.
 
-<sup>4</sup> Vorbehalten bleibt Artikel 18 Absatz 3 des Bundesgesetzes vom 6. Oktober 1995[^64] über die technischen Handelshemmnisse.
+<sup>4</sup> Vorbehalten bleibt Artikel 18 Absatz 3 des Bundesgesetzes vom 6. Oktober 1995[^66] über die technischen Handelshemmnisse.
 
 <sup>5</sup>
 
@@ -391,11 +413,11 @@ Das BLW kann die Anerkennung befristen und sie mit Auflagen verbinden. Insbesond
 
 <sup>6</sup> Es kann die Anerkennung aufheben, wenn die Anforderungen, Pflichten und Auflagen nicht erfüllt werden.
 
-###### Art. 20[^65] Meldung von Unregelmässigkeiten
+###### Art. 20[^67] Meldung von Unregelmässigkeiten
 
 Die Zertifizierungsstellen melden dem BLW, den zuständigen Kantonschemikern und den Gruppierungen die bei Kontrollen festgestellten Unregelmässigkeiten.
 
-###### Art. 21[^66] Vollzug durch das BLW
+###### Art. 21[^68] Vollzug durch das BLW
 
 <sup>1</sup> Das BLW vollzieht diese Verordnung gemäss der Landwirtschaftsgesetzgebung, sofern es sich nicht um Lebensmittel handelt.
 
@@ -409,7 +431,7 @@ Es wird zudem beauftragt:
 
 <sup>3</sup> Es kann Sachverständige beiziehen.
 
-###### Art. 21a[^67] Überwachung der Zertifizierungsstellen
+###### Art. 21a[^69] Überwachung der Zertifizierungsstellen
 
 <sup>1</sup>
 
@@ -422,11 +444,11 @@ Die Überwachungstätigkeit des BLW umfasst insbesondere:
 
 <sup>3</sup> Das BLW stellt im Rahmen seiner Überwachungstätigkeit sicher, dass die Anforderungen nach den Artikeln 19 und 19*a* Absatz 2 erfüllt sind.
 
-<sup>4</sup> …[^68]
+<sup>4</sup> …[^70]
 
 <sup>5</sup> Es kann Weisungen an die Zertifizierungsstellen erlassen. Die Weisungen umfassen auch einen Katalog zur Harmonisierung des Vorgehens der Zertifizierungsstellen bei Unregelmässigkeiten.
 
-###### Art. 21b[^69] Jährliche Inspektion der Zertifizierungsstellen
+###### Art. 21b[^71] Jährliche Inspektion der Zertifizierungsstellen
 
 <sup>1</sup> Das BLW führt jährlich eine Inspektion der nach den Artikeln 19 und 19*a* in der Schweiz zugelassenen Zertifizierungsstellen durch, soweit dies nicht im Rahmen der Akkreditierung gewährleistet ist.
 
@@ -437,9 +459,9 @@ Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schri
 - a. Aufstellung einer risikobasierten Strategie für die Kontrolle der Unternehmen;
 - b. Informationsaustausch mit anderen Zertifizierungsstellen oder von diesen beauftragten Dritten und mit den mit Vollzugaufgaben beauftragten Behörden;
 - c. Anwendung und Weiterverfolgung der getroffenen Massnahmen nach Artikel 21*a* Absatz 5 im Falle von Unregelmässigkeiten oder Verstössen;
-- d.[^70] Einhaltung der Vorschriften des Datenschutzgesetzes vom 25. September 2020[^71].
+- d.[^72] Einhaltung der Vorschriften des Datenschutzgesetzes vom 25. September 2020[^73].
 
-###### Art. 21c[^72] Vollzug durch die Kantone
+###### Art. 21c[^74] Vollzug durch die Kantone
 
 <sup>1</sup> Die Organe der kantonalen Lebensmittelkontrolle vollziehen Abschnitt 3 gemäss der Lebensmittelgesetzgebung, unter Vorbehalt von Artikel 21.
 
@@ -447,9 +469,9 @@ Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schri
 
 # 5. Abschnitt: Schlussbestimmungen
 
-###### Art. 22[^73]
+###### Art. 22[^75]
 
-###### Art. 23[^74] Übergangsbestimmungen zur Änderung vom 14. November 2007
+###### Art. 23[^76] Übergangsbestimmungen zur Änderung vom 14. November 2007
 
 <sup>1</sup> Eintragungsgesuche, die zum Zeitpunkt des Inkrafttretens der Änderung vom 14. November 2007 hängig sind, werden nach dem neuen Recht behandelt.
 
@@ -457,7 +479,7 @@ Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schri
 
 <sup>3</sup> Der bisherige Artikel 17*a* gilt für alle eingetragenen Bezeichnungen, für welche die Übergangsfrist nicht abgelaufen ist.
 
-###### Art. 23a[^75] Übergangsbestimmungen zur Änderung vom 11. November 2020
+###### Art. 23a[^77] Übergangsbestimmungen zur Änderung vom 11. November 2020
 
 <sup>1</sup> Artikel 5 Absatz 3 gilt nicht für Bezeichnungen, die bereits vor Inkrafttreten der Änderung vom 11. November 2020 eingetragen worden sind.
 
@@ -465,17 +487,17 @@ Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schri
 
 <sup>3</sup> Schweizerische Zertifizierungsstellen, die nach Artikel 19 Absatz 2 Buchstabe a akkreditiert sind und bereits vor Inkrafttreten der Änderung vom 11. November 2020 Tätigkeiten nach dieser Verordnung ausgeübt haben, gelten als zugelassene Zertifizierungsstellen nach Artikel 19 Absatz 1.
 
-###### Art. 23b[^76] Übergangsbestimmung zur Änderung vom 3. November 2021
+###### Art. 23b[^78] Übergangsbestimmung zur Änderung vom 3. November 2021
 
 Erzeugnisse mit einer eingetragenen Bezeichnung können nach bisherigem Recht (Art. 18 Abs. 1<sup>bis</sup>) etikettiert werden, bis die Etiketten- oder Verpackungsbestände aufgebraucht sind.
 
 ###### Art. 24 Änderung bisherigen Rechts
 
-…[^77]
+…[^79]
 
-###### Art. 25[^78]
+###### Art. 25[^80]
 
-###### Art. 26[^79] Inkrafttreten
+###### Art. 26[^81] Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
@@ -508,55 +530,57 @@ Anhang
 [^25]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
 [^26]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
 [^27]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6109).
-[^28]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4867). Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
-[^29]: Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^30]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
-[^31]: Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^28]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 697).
+[^29]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4867). Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
+[^30]: Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^31]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
 [^32]: Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^33]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
-[^34]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4867).
-[^35]: Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^36]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
-[^37]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
-[^38]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
-[^39]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4867).
-[^40]: Aufgehoben durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303). Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4867).
-[^41]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
-[^42]: SR 172.021
-[^43]: Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
-[^44]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
-[^45]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^46]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^47]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6109). Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^48]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3903). Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5445).
-[^49]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
-[^50]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
-[^51]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
-[^52]: Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379). Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^53]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^54]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^55]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020 (AS 2020 5445). Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 681).
-[^56]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^57]: Eingefügt durch Ziff. I 10 der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 303).
-[^58]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
-[^59]: SR 946.512
-[^60]: Fassung gemäss Anhang 2 Ziff. II 125 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^61]: SR 235.1
-[^62]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^63]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
-[^64]: SR 946.51
-[^65]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
-[^66]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^67]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^68]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5445).
+[^33]: Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^34]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
+[^35]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4867).
+[^36]: Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^37]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
+[^38]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
+[^39]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
+[^40]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 697).
+[^41]: Ursrpünglich: Abschnitt 2a. Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2015 (AS 2003 4867).
+[^42]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4867).
+[^43]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
+[^44]: SR 172.021
+[^45]: Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
+[^46]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
+[^47]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^48]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^49]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6109). Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^50]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3903). Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5445).
+[^51]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
+[^52]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
+[^53]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
+[^54]: Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379). Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^55]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^56]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^57]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020 (AS 2020 5445). Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 681).
+[^58]: Eingefügt durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303). Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 697).
+[^59]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
+[^60]: SR 946.512
+[^61]: Fassung gemäss Anhang 2 Ziff. II 125 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^62]: SR 235.1
+[^63]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 697).
+[^64]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^65]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
+[^66]: SR 946.51
+[^67]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
+[^68]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
 [^69]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^70]: Fassung gemäss Anhang 2 Ziff. II 125 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^71]: SR 235.1
-[^72]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^73]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
-[^74]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
-[^75]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
-[^76]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 681).
-[^77]: Die Änderung kann unter AS 1997 1198 konsultiert werden.
-[^78]: Aufgehoben durch Ziff. I der V vom 12. Jan. 2000, mit Wirkung seit 1. Jan. 2000 (AS 2000 379).
-[^79]: Fassung gemäss Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 573).
+[^70]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5445).
+[^71]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^72]: Fassung gemäss Anhang 2 Ziff. II 125 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^73]: SR 235.1
+[^74]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^75]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
+[^76]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
+[^77]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
+[^78]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 681).
+[^79]: Die Änderung kann unter AS 1997 1198 konsultiert werden.
+[^80]: Aufgehoben durch Ziff. I der V vom 12. Jan. 2000, mit Wirkung seit 1. Jan. 2000 (AS 2000 379).
+[^81]: Fassung gemäss Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 573).

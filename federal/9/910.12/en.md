@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinance of 28 May 1997 on the Protection of Designations of Origin and Geographical Indications for Agricultural Products and Processed Agricultural Products (PDO/PGI Ordinance)"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20230901-en-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20240101-en-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on the Protection of Designations of Origin and Geographical Indica
 
 (PDO/PGI Ordinance)
 
-of 28 May 1997 (Status as of 1 September 2023)
+of 28 May 1997 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -172,13 +172,14 @@ It may also contain the following information:
 
 - a. specific elements of the labelling;
 - b. a description of any specific shape of the product;
-- c. elements of the packaging, where the applicant group is able to justify that the packaging is necessary in order to ensure product quality, as well as to guarantee traceability or control in the defined geographical area.[^28]
+- c. elements of the packaging, where the applicant group is able to justify that the packaging is necessary in order to ensure product quality, as well as to guarantee traceability or control in the defined geographical area;
+- d.[^28] the requirement that the processing, pre-packaging and labelling be checked by one or more certification bodies in accordance with paragraph 1 letter e.[^29]
 
-###### Art. 8[^29] Opinions
+###### Art. 8[^30] Opinions
 
 FOAG shall call upon the relevant cantonal and federal authorities for their opinions.
 
-###### Art. 8a[^30] Procedure for the registration of names from other countries
+###### Art. 8a[^31] Procedure for the registration of names from other countries
 
 <sup>1</sup> Where the registration application is submitted by a group from a third country, it must meet the requirements laid down in Articles 5 to 7 and contain proof that the name in question is protected in its country of origin.
 
@@ -188,11 +189,11 @@ FOAG shall call upon the relevant cantonal and federal authorities for their opi
 
 <sup>4</sup> Where the original name is not written in letters of the Latin alphabet, it must also be transcribed into such letters.
 
-<sup>5</sup> FOAG shall obtain the opinion of the relevant federal authorities.[^31]
+<sup>5</sup> FOAG shall obtain the opinion of the relevant federal authorities.[^32]
 
 ###### Art. 9 Decision and publication
 
-<sup>1</sup> FOAG shall decide whether the application meets the requirements of Articles 2–7.[^32]
+<sup>1</sup> FOAG shall decide whether the application meets the requirements of Articles 2–7.[^33]
 
 <sup>2</sup> If FOAG approves the application, it shall publish its decision together with the most important elements of the product specification in the Swiss Official Gazette of Commerce.
 
@@ -203,7 +204,7 @@ FOAG shall call upon the relevant cantonal and federal authorities for their opi
 The following may object to the registration:
 
 - a. persons asserting a legitimate interest;
-- b.[^33] the cantons, provided the case relates to a Swiss name, a trans-border name in terms of Article 8*a* paragraph 2 or a foreign name that is the same as or similar to that of a cantonal geographical unit.
+- b.[^34] the cantons, provided the case relates to a Swiss name, a trans-border name in terms of Article 8*a* paragraph 2 or a foreign name that is the same as or similar to that of a cantonal geographical unit.
 
 <sup>2</sup> An objection must be submitted in writing to FOAG within three months of publication of the registration application.
 
@@ -214,9 +215,9 @@ In particular, the following grounds for objection may be asserted:
 - a. the name does not meet the requirements of Article 2 or 3;
 - b. the name is a generic name;
 - c. the group is not representative;
-- d.[^34] the proposed registration would be disadvantageous to a trademark or to an entirely or partly homonymous name in longstanding use.
+- d.[^35] the proposed registration would be disadvantageous to a trademark or to an entirely or partly homonymous name in longstanding use.
 
-###### Art. 11[^35] Decision regarding an objection
+###### Art. 11[^36] Decision regarding an objection
 
 FOAG shall take a decision regarding an objection after hearing the relevant cantonal and federal authorities.
 
@@ -227,7 +228,7 @@ FOAG shall take a decision regarding an objection after hearing the relevant can
 The name shall be entered in the Register of Designations of Origin and Geographical Indications where:
 
 - a. there has been no objection within the time limit provided;
-- b.[^36] any objections and appeals have been rejected.
+- b.[^37] any objections and appeals have been rejected.
 
 <sup>2</sup> Registration shall be published in the Swiss Official Gazette of Commerce.
 
@@ -257,13 +258,34 @@ The following amendments to the product specification shall be decided under the
 
 - a. inclusion of new certification bodies or deletion of existing bodies;
 - b. amendment of specific elements of the labelling;
-- c. amendment of the description of the geographical area due to changes in the names of the geographical units, in particular in the case of commune mergers.[^37]
+- c. amendment of the description of the geographical area due to changes in the names of the geographical units, in particular in the case of commune mergers.[^38]
 
-<sup>3</sup> In the simplified procedure, opinions need not be obtained in accordance with Article 8, the decision need not be published in accordance with Article 9, and the objection procedure under Articles 10 and 11 does not apply.[^38]
+<sup>3</sup> In the simplified procedure, opinions need not be obtained in accordance with Article 8, the decision need not be published in accordance with Article 9, and the objection procedure under Articles 10 and 11 does not apply.[^39]
 
-# Section 2a Cancellation Procedure[^39]
+# Section 2a:[^40] Temporary Suspension of Individual Provisions of the Product Specification
 
-###### Art. 15[^40]
+###### Art. 14a
+
+<sup>1</sup>
+
+The Federal Department of Economic Affairs, Education and Research (EAER) may in the following cases authorise by means of an ordinance a temporary suspension of individual provisions of the product specification that are set out in Article 7 paragraph 1 letters c and d:
+
+- a. in the case of extraordinary natural events that prevent compliance with specific points of the product specification for a specific period;
+- b. in response to official decisions based on federal or canton law, in particular relating to public or plant health, that prevent compliance with specific points of the product specification for a specific period.
+
+<sup>2</sup> The group shall apply to FOAG for a temporary suspension. The application must be accompanied by proof that the application has been approved by the representatives’ meeting of the group.
+
+<sup>3</sup> The group must prove that temporary suspension will have no direct effects on the principal physical, chemical, microbiological and organoleptic properties of the products or on its specific shape.
+
+<sup>4</sup> It must prove that appropriate measures are being taken to inform the public or the end consumers of the temporary suspension of the provisions.
+
+<sup>5</sup> The EAER may stipulate additional terms and conditions for the temporary suspension of provisions. In particular, it may restrict the suspension to part of the geographical area.
+
+<sup>6</sup> The temporary suspension may not last for more than one year; it may only be extended on the same grounds on one occasion*.*
+
+# Section 2b Cancellation Procedure[^41]
+
+###### Art. 15[^42]
 
 <sup>1</sup>
 
@@ -271,25 +293,25 @@ FOAG shall cancel the registration of a protected name:
 
 - a. on request, where the protected name is no longer used or where all users and the relevant cantons are no longer interested in maintaining the registration;
 - b. if it is established that compliance with the product specification of the protected name is no longer ensured for good reason;
-- c.[^41] i fit is no longer protected in its country of origin in accordance with Article 8*a*.
+- c.[^43] i fit is no longer protected in its country of origin in accordance with Article 8*a*.
 
-<sup>2</sup> In the case of a Swiss name or a trans-border name in terms of Article 8*a* paragraph 2, FOAG shall consult the relevant cantonal and federal authorities in advance. It shall hear the parties pursuant to Article 30*a* of the Federal Act of 20 December 1968[^42] on Administrative Procedure.[^43]
+<sup>2</sup> In the case of a Swiss name or a trans-border name in terms of Article 8*a* paragraph 2, FOAG shall consult the relevant cantonal and federal authorities in advance. It shall hear the parties pursuant to Article 30*a* of the Federal Act of 20 December 1968[^44] on Administrative Procedure.[^45]
 
 <sup>3</sup> Cancellation of the registration shall be published in the Swiss Official Gazette of Commerce.
 
 # Section 3 Protection
 
-###### Art. 16[^44] Unlawful use of the designations «AOC», «PDO» or «PGI» or similar designations
+###### Art. 16[^46] Unlawful use of the designations «AOC», «PDO» or «PGI» or similar designations
 
-<sup>1</sup> The designations «Registered Designation of Origin», «Protected Designation of Origin» and «Protected Geographical Indication» and their corresponding abbreviations (AOC, PDO, PGI) may not be used for products whose name has not been registered in accordance with this Ordinance.[^45]
+<sup>1</sup> The designations «Registered Designation of Origin», «Protected Designation of Origin» and «Protected Geographical Indication» and their corresponding abbreviations (AOC, PDO, PGI) may not be used for products whose name has not been registered in accordance with this Ordinance.[^47]
 
 <sup>2</sup> The use of designations which are similar to those under paragraph 1 or misleading is also prohibited.
 
-<sup>3</sup> Paragraphs 1 and 2 also apply to products whose names, although registered, have not been certified in accordance with Article 18.[^46]
+<sup>3</sup> Paragraphs 1 and 2 also apply to products whose names, although registered, have not been certified in accordance with Article 18.[^48]
 
 <sup>4</sup> Foreign names which are registered in their country of origin are reserved.
 
-###### Art. 16a[^47] Designations «AOC», «PDO» and «PGI»
+###### Art. 16a[^49] Designations «AOC», «PDO» and «PGI»
 
 <sup>1</sup> The designations «Registered Designation of Origin», «Protected Designation of Origin» and «Protected Geographical Indication» or their corresponding abbreviations (AOC, PDO, PGI) must be written in one of the official languages on the labelling of products whose name has been registered in accordance with this Ordinance.
 
@@ -312,7 +334,7 @@ Paragraph 1 applies in particular where:
 - b. the protected name is translated;
 - c. the protected name is accompanied by an expression such as «style», «type», «method», «as produced in», «imitation», «using the recipe» or similar;
 - d. the origin of the product is indicated;
-- e.[^48] ...
+- e.[^50] ...
 
 <sup>3</sup>
 
@@ -320,33 +342,34 @@ The following are also prohibited:
 
 - a. any false or misleading indication as to its true origin, provenance, manufacturing process, nature or essential characteristics on the inner or outer packaging, advertising material or accompanying documentation of the product;
 - b. any use of a container or packaging which could give rise to a false impression as to the origin of the product;
-- c.[^49] any use of the specific shape of the product referred to in Article 7 (2) (b).
+- c.[^51] any use of the specific shape of the product referred to in Article 7 (2) (b).
 
 <sup>4</sup>
 
 No reference may be made to the use of a product with a protected name as an ingredient or component in or close to the specific name of a processed product if:
 
 - a. the processed product contains other ingredients or components that are comparable with those with protected names; or
-- b. the ingredient or component does not add any essential characteristic to the processed product.[^50]
-- [tab] <sup>5</sup> In cases that are not prohibited by paragraph 4, if reference is made to the use of a product with a protected name, the graphical representation of a designation under Article 16*a* must not give the erroneous impression that the protected name is that of the processed product itself and not simply that of an ingredient or component.[^51]
+- b. the ingredient or component does not add any essential characteristic to the processed product.[^52]
 
-###### Art. 17a[^52] Products which do not conform to the product specification
+<sup>5</sup> In cases that are not prohibited by paragraph 4, if reference is made to the use of a product with a protected name, the graphical representation of a designation under Article 16*a* must not give the erroneous impression that the protected name is that of the processed product itself and not simply that of an ingredient or component.[^53]
+
+###### Art. 17a[^54] Products which do not conform to the product specification
 
 <sup>1</sup> Products which fail to meet the requirements for the use of a registered designation of origin or geographical indication, but which have been legally marketed under such indications for at least five years prior to publication of the application for registration, may continue to be produced, packaged and labelled under this indication in accordance with previous legislation for a period of up to two years following publication of the registration. They may continue to be marketed for a period of up to three years following the aforesaid publication.
 
 <sup>2</sup> If the product specification referred to in Article 14 (1) is amended, the products in question may continue to be produced, packaged, labelled and marketed under previous legislation for a period of up to two years following publication of the amendment.
 
-# Section 4 Control Procedures and Enforcement[^53]
+# Section 4 Control Procedures and Enforcement[^55]
 
 ###### Art. 18 Designation of certification body
 
-<sup>1</sup> Any person who uses a designation of origin or geographical indication must entrust the certification bodies listed in the product specification with control of the production, processing or refining of the product in question.[^54]
+<sup>1</sup> Any person who uses a designation of origin or geographical indication must entrust the certification bodies listed in the product specification with control of the production, processing or refining of the product in question.[^56]
 
-<sup>1bis</sup> …[^55]
+<sup>1bis</sup> …[^57]
 
-<sup>2</sup> The Federal Department of Economic Affairs, Education and Research[^56] shall lay down the minimum requirements for control procedures.[^57]
+<sup>2</sup> The EAER shall lay down the minimum requirements for control procedures.[^58]
 
-###### Art. 19[^58] Requirements and conditions for certification bodies
+###### Art. 19[^59] Requirements and conditions for certification bodies
 
 <sup>1</sup> Certification bodies that wish to carry out an activity pursuant to this Ordinance require authorisation from FOAG.
 
@@ -354,7 +377,7 @@ No reference may be made to the use of a product with a protected name as an ing
 
 FOAG shall grant authorisation in response to a request, provided the certification body:
 
-- a. is accredited for its activities in accordance with the Accreditation and Designation Ordinance of 17 June 1996[^59] (AccDO). The scope of accreditation in respect of each name for which the certification body carries out control procedures must be extended to include the product in question;
+- a. is accredited for its activities in accordance with the Accreditation and Designation Ordinance of 17 June 1996[^60] (AccDO). The scope of accreditation in respect of each name for which the certification body carries out control procedures must be extended to include the product in question;
 - b. has an organisational structure and a certification and monitoring procedure (standard control procedure) that sets out in particular the criteria to which the businesses that it controls are subject and a suitable plan for the measures to be taken in the event that irregularities are identified;
 - c. offers appropriate guarantees of objectivity and impartiality and has the qualified personnel and resources required to carry out its duties; and
 - d.
@@ -362,15 +385,15 @@ FOAG shall grant authorisation in response to a request, provided the certificat
   - 1. establishing a risk-based strategy for controlling the company,
   - 2. exchanging information with other certification bodies or third parties acting on their behalf and with the enforcement authorities,
   - 3. complying with the directives issued by FOAG on the basis of Article 21*a* paragraph 5 in the event of irregularities,
-  - 4.[^60] complying with the provisions of the Data Protection Act of 25 September 2020[^61].
+  - 4.[^61] complying with the provisions of the Data Protection Act of 25 September 2020[^62].
 
-<sup>3</sup> The certification bodies must also meet the requirements stipulated by the Federal Department of Economic Affairs, Education and Research on the basis of Article 18 paragraph 2.
+<sup>3</sup> The certification bodies must also meet the requirements stipulated by the EAER on the basis of Article 18 paragraph 2.[^63]
 
-- [tab] <sup>4</sup> FOAG may suspend or withdraw authorisation if the certification body fails to meet the requirements and conditions. It shall inform the Swiss Accreditation Service about the decision without delay.
+<sup>4</sup> FOAG may suspend or withdraw authorisation if the certification body fails to meet the requirements and conditions. It shall inform the Swiss Accreditation Service about the decision without delay.
 
-###### Art. 19a[^62] Foreign certification bodies
+###### Art. 19a[^64] Foreign certification bodies
 
-<sup>1</sup> Following consultation with the Swiss Accreditation Service, FOAG shall recognise foreign certification bodies as practising in Switzerland if the latter are able to show that they hold qualifications equivalent to those required in Switzerland.[^63]
+<sup>1</sup> Following consultation with the Swiss Accreditation Service, FOAG shall recognise foreign certification bodies as practising in Switzerland if the latter are able to show that they hold qualifications equivalent to those required in Switzerland.[^65]
 
 <sup>2</sup>
 
@@ -382,7 +405,7 @@ The foreign certification bodies must in particular:
 
 <sup>3</sup> The request for recognition must demonstrate that the requirements set out in paragraphs 1 and 2 are met.
 
-<sup>4</sup> Article 18 (3) of the Federal Act of 6 October 1995[^64] on Technical Barriers to Trade is reserved.
+<sup>4</sup> Article 18 (3) of the Federal Act of 6 October 1995[^66] on Technical Barriers to Trade is reserved.
 
 <sup>5</sup>
 
@@ -396,11 +419,11 @@ FOAG may make recognition subject to a time limit and conditions. In particular,
 
 <sup>6</sup> It may revoke recognition if the requirements, obligations and conditions are not met.
 
-###### Art. 20[^65] Notification of irregularities
+###### Art. 20[^67] Notification of irregularities
 
 The certification bodies shall notify FOAG, the cantonal chemist and the groups of any irregularities they find when carrying out control procedures.
 
-###### Art. 21[^66] Implementation by FOAG
+###### Art. 21[^68] Implementation by FOAG
 
 <sup>1</sup> FOAG shall implement this Ordinance in accordance with the legislation on agriculture, unless foodstuffs are concerned.
 
@@ -414,7 +437,7 @@ It is further required:
 
 <sup>3</sup> It may consult specialists.
 
-###### Art. 21a[^67] Monitoring the certification bodies
+###### Art. 21a[^69] Monitoring the certification bodies
 
 <sup>1</sup>
 
@@ -427,11 +450,11 @@ FOAG’s monitoring activities include in particular:
 
 <sup>3</sup> FOAG shall ensure as part of its monitoring activities that the requirements of Articles 19 and 19*a* paragraph 2 are met.
 
-<sup>4</sup> ...[^68]
+<sup>4</sup> ...[^70]
 
 <sup>5</sup> It may issue directives to the certification bodies. The directives shall also include a catalogue on the harmonisation of procedures of certification bodies in the event of irregularities.
 
-###### Art. 21b[^69] Annual inspection of the certification bodies
+###### Art. 21b[^71] Annual inspection of the certification bodies
 
 <sup>1</sup> FOAG shall conduct an annual inspection of certification bodies accredited in Switzerland under Articles 19 and 19*a* unless this is guaranteed as part of accreditation.
 
@@ -440,11 +463,11 @@ FOAG’s monitoring activities include in particular:
 In doing so, FOAG shall verify in particular whether the certification body has and applies written procedures and templates for the following duties:
 
 - a. devising a risk-based strategy for the control of businesses;
-- b. exchanging information with other certification bodies or their third party agents and with the authorities entrusted with enforcement;
+- b. exchanging information with other certification bodies or their third-party agents and with the authorities entrusted with enforcement;
 - c. applying and following up the measures taken under Article 21*a* paragraph 5 in the event of irregularities or infringements;
-- d.[^70] complying with the provisions of the Data Protection Act of 25 September 2020[^71].
+- d.[^72] complying with the provisions of the Data Protection Act of 25 September 2020[^73].
 
-###### Art. 21c[^72] Enforcement by the cantons
+###### Art. 21c[^74] Enforcement by the cantons
 
 <sup>1</sup> The cantonal food inspection agencies shall enforce Section 3 in accordance with the legislation on foodstuffs, subject to Article 21.
 
@@ -452,9 +475,9 @@ In doing so, FOAG shall verify in particular whether the certification body has 
 
 # Section 5 Final Provisions
 
-###### Art. 22[^73]
+###### Art. 22[^75]
 
-###### Art. 23[^74] Transitional provisions relating to the amendment of 14 November 2007
+###### Art. 23[^76] Transitional provisions relating to the amendment of 14 November 2007
 
 <sup>1</sup> Applications for registration which were pending when the amendment of 14 November 2007 comes into force shall be processed in accordance with the new legislation.
 
@@ -462,7 +485,7 @@ In doing so, FOAG shall verify in particular whether the certification body has 
 
 <sup>3</sup> The previous Article 17*a* applies to all registered names for which the transitional period has not yet expired.
 
-###### Art. 23a[^75] Transitional provisions to the Amendment of 11 November 2020
+###### Art. 23a[^77] Transitional provisions to the Amendment of 11 November 2020
 
 <sup>1</sup> Article 5 paragraph 3 does not apply to names registered before the Amendment of 11 November 2020 comes into force.
 
@@ -470,17 +493,17 @@ In doing so, FOAG shall verify in particular whether the certification body has 
 
 <sup>3</sup> Swiss certification bodies that are accredited under Article 19 paragraph 2 letter a and were already carrying out activities pursuant to this Ordinance before the Amendment of 11 November 2020 came into force are deemed to be authorised certification bodies under Article 19 paragraph 1.
 
-###### Art. 23b[^76] Transitional provision to the Amendment of 3 November 2021
+###### Art. 23b[^78] Transitional provision to the Amendment of 3 November 2021
 
 Products with a registered name may be labelled according to the previous law (Art. 18 para. 1<sup>bis</sup>) until the stocks of labels or packaging are used up.
 
 ###### Art. 24 Amendment of current legislation
 
-...[^77]
+...[^79]
 
-###### Art. 25[^78]
+###### Art. 25[^80]
 
-###### Art. 26[^79] Commencement
+###### Art. 26[^81] Commencement
 
 This Ordinance comes into force on 1 July 1997.
 
@@ -513,55 +536,57 @@ Annex
 [^25]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
 [^26]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
 [^27]: Repealed by No I of the O of 14 Nov. 2007, with effect from 1 Jan. 2008 (AS 2007 6109).
-[^28]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 4867). Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-[^29]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
-[^30]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-[^31]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^28]: Inserted by No I of the O of 1 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 697).
+[^29]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 4867). Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^30]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^31]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
 [^32]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
-[^33]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-[^34]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
-[^35]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
-[^36]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-[^37]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-[^38]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-[^39]: Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
-[^40]: Repealed by No I 10 of the O of 7 Dec. 1998 (AS 1999 303). Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
-[^41]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-[^42]: SR 172.021
-[^43]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
-[^44]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-[^45]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^46]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^47]: Inserted by No I of the O of 14 Nov. 2007 (AS 2007 6109). Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^48]: Inserted by No I of the O of 29 Oct. 2014 (AS 2014 3903). Repealed by No I of the O of 11 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5445).
-[^49]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-[^50]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
-[^51]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
-[^52]: Inserted by No I of the O of 12 Jan. 2000 (AS 2000 379). Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^53]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^54]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^55]: Inserted by No I of the O of 11 Nov. 2020 (AS 2020 5445). Repealed by No I of the O of 3 Nov. 2021, with effect from 1 Jan. 2022 (AS 2021 681).
-[^56]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
-[^57]: Inserted by No I 10 of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 303).
-[^58]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
-[^59]: SR 946.512
-[^60]: Amended by Annex 2 No II 125 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^61]: SR 235.1
-[^62]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^63]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
-[^64]: SR 946.51
-[^65]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-[^66]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^67]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^68]: Repealed by No I of the O of 11 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5445).
+[^33]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^34]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^35]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
+[^36]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^37]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^38]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^39]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^40]: Inserted by No I of the O of 1 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 697).
+[^41]: Originally section a. Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
+[^42]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
+[^43]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^44]: SR 172.021
+[^45]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^46]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^47]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^48]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^49]: Inserted by No I of the O of 14 Nov. 2007 (AS 2007 6109). Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^50]: Inserted by No I of the O of 29 Oct. 2014 (AS 2014 3903). Repealed by No I of the O of 11 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5445).
+[^51]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^52]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^53]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^54]: Inserted by No I of the O of 12 Jan. 2000 (AS 2000 379). Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^55]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^56]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^57]: Inserted by No I of the O of 11 Nov. 2020 (AS 2020 5445). Repealed by No I of the O of 3 Nov. 2021, with effect from 1 Jan. 2022 (AS 2021 681).
+[^58]: Inserted by No I 10 of the O of 7 Dec. 1998 (AS 1999 303). Amended by No I of the O of 1 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 697)
+[^59]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^60]: SR 946.512
+[^61]: Amended by Annex 2 No II 125 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^62]: SR 235.1
+[^63]: Amended by No I of the O of 1 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 697).
+[^64]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^65]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^66]: SR 946.51
+[^67]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^68]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
 [^69]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^70]: Amended by Annex 2 No II 125 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^71]: SR 235.1
-[^72]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^73]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
-[^74]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-[^75]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
-[^76]: Inserted by No I of the O of 3 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 681).
-[^77]: The amendment may be consulted under AS 1997 1198.
-[^78]: Repealed by No I of the O of 12 Jan. 2000, with effect from 1 Jan. 2000 (AS 2000 379).
-[^79]: Amended by No III para. 2 No 2 of the O of 27 March 2002, in force since 1 May 2002 (AS 2002 573).
+[^70]: Repealed by No I of the O of 11 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5445).
+[^71]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^72]: Amended by Annex 2 No II 125 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^73]: SR 235.1
+[^74]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^75]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
+[^76]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^77]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^78]: Inserted by No I of the O of 3 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 681).
+[^79]: The amendment may be consulted under AS 1997 1198.
+[^80]: Repealed by No I of the O of 12 Jan. 2000, with effect from 1 Jan. 2000 (AS 2000 379).
+[^81]: Amended by No III para. 2 No 2 of the O of 27 March 2002, in force since 1 May 2002 (AS 2002 573).

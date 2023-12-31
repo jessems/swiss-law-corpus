@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20230901-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20240101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla protezione delle denominazioni di origine e delle indicazioni
 
 (Ordinanza DOP/IGP)
 
-del 28 maggio 1997 (Stato 1° settembre 2023)
+del 28 maggio 1997 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -166,13 +166,14 @@ Esso può pure comprendere le indicazioni seguenti:
 
 - a. gli elementi specifici dell’etichettatura;
 - b. la descrizione di un’eventuale forma particolare del prodotto;
-- c. gli elementi relativi al confezionamento se il raggruppamento richiedente può giustificare che questo, al fine di salvaguardare la qualità del prodotto nonché di garantirne la tracciabilità o il controllo, deve essere effettuato nell’area geografica determinata.[^27]
+- c. gli elementi relativi al confezionamento se il raggruppamento richiedente può giustificare che questo, al fine di salvaguardare la qualità del prodotto nonché di garantirne la tracciabilità o il controllo, deve essere effettuato nell’area geografica determinata;
+- d.[^27] l’obbligo di fare controllare la fabbricazione, il preconfezionamento e l’etichettatura da uno o più organismi di certificazione di cui al capoverso 1 lettera e.[^28]
 
-###### Art. 8[^28] Pareri
+###### Art. 8[^29] Pareri
 
 L’UFAG invita le autorità cantonali e federali interessate a esprimere il loro parere.
 
-###### Art. 8a[^29] Procedura di registrazione delle denominazioni estere
+###### Art. 8a[^30] Procedura di registrazione delle denominazioni estere
 
 <sup>1</sup> Le domande presentate da un raggruppamento di un Paese terzo devono soddisfare le esigenze degli articoli 5–7 e contenere gli elementi che comprovano che la denominazione è protetta nel suo Paese di origine.
 
@@ -182,11 +183,11 @@ L’UFAG invita le autorità cantonali e federali interessate a esprimere il lor
 
 <sup>4</sup> Se il testo originale della denominazione non è scritto in caratteri latini, deve inoltre esserne fornita una trascrizione in tali caratteri.
 
-<sup>5</sup> L’UFAG chiede il parere delle autorità federali interessate.[^30]
+<sup>5</sup> L’UFAG chiede il parere delle autorità federali interessate.[^31]
 
 ###### Art. 9 Decisione e pubblicazione
 
-<sup>1</sup> L’UFAG decide sulla conformità della domanda alle esigenze degli articoli 2–7.[^31]
+<sup>1</sup> L’UFAG decide sulla conformità della domanda alle esigenze degli articoli 2–7.[^32]
 
 <sup>2</sup> Se accetta la domanda, questa viene pubblicata, con gli elementi principali dell’elenco degli obblighi, nel Foglio ufficiale svizzero di commercio.
 
@@ -197,7 +198,7 @@ L’UFAG invita le autorità cantonali e federali interessate a esprimere il lor
 Possono opporsi alla registrazione:
 
 - a. le persone in grado di far valere un interesse degno di protezione;
-- b.[^32] i Cantoni, qualora si tratti di una denominazione svizzera, di una denominazione transfrontaliera ai sensi dell’articolo 8*a* capoverso 2 o di una denominazione estera totalmente o parzialmente omonima a un’entità geografica cantonale.
+- b.[^33] i Cantoni, qualora si tratti di una denominazione svizzera, di una denominazione transfrontaliera ai sensi dell’articolo 8*a* capoverso 2 o di una denominazione estera totalmente o parzialmente omonima a un’entità geografica cantonale.
 
 <sup>2</sup> L’opposizione deve essere inoltrata per scritto all’UFAG entro tre mesi dalla data di pubblicazione della domanda di registrazione.
 
@@ -208,9 +209,9 @@ Possono essere addotti in particolare i seguenti motivi di opposizione:
 - a. la denominazione non soddisfa le condizioni di cui all’articolo 2 o 3;
 - b. la denominazione è considerata generica;
 - c. il raggruppamento non è rappresentativo;
-- d.[^33] la registrazione prevista rischia di arrecare pregiudizio a un marchio o a una denominazione completamente o parzialmente omonima utilizzata da parecchio tempo.
+- d.[^34] la registrazione prevista rischia di arrecare pregiudizio a un marchio o a una denominazione completamente o parzialmente omonima utilizzata da parecchio tempo.
 
-###### Art. 11[^34] Decisione sull’opposizione
+###### Art. 11[^35] Decisione sull’opposizione
 
 L’UFAG decide sull’opposizione dopo aver sentito le autorità federali e cantonali interessate.
 
@@ -221,7 +222,7 @@ L’UFAG decide sull’opposizione dopo aver sentito le autorità federali e can
 La denominazione viene iscritta nel registro delle denominazioni di origine e delle indicazioni geografiche:
 
 - a. se non sono state presentate opposizioni entro i termini prescritti;
-- b.[^35] se eventuali opposizioni o ricorsi sono stati respinti.
+- b.[^36] se eventuali opposizioni o ricorsi sono stati respinti.
 
 <sup>2</sup> La registrazione viene pubblicata nel Foglio ufficiale svizzero di commercio.
 
@@ -251,13 +252,34 @@ Le seguenti modifiche dell’elenco degli obblighi sono oggetto di una procedura
 
 - a. designazione di un nuovo organismo di certificazione o eliminazione di uno esistente;
 - b. modifica degli elementi specifici dell’etichettatura;
-- c. modifica della descrizione dell’area geografica se le entità geografiche sono rinominate, segnatamente in caso di aggregazioni comunali.[^36]
+- c. modifica della descrizione dell’area geografica se le entità geografiche sono rinominate, segnatamente in caso di aggregazioni comunali.[^37]
 
-<sup>3</sup> Nella procedura semplificata si rinuncia a chiedere il parere di cui all’articolo 8 e alla pubblicazione della decisione di cui all’articolo 9, inoltre non si applica la procedura d’opposizione di cui agli articoli 10 e 11[^37]
+<sup>3</sup> Nella procedura semplificata si rinuncia a chiedere il parere di cui all’articolo 8 e alla pubblicazione della decisione di cui all’articolo 9, inoltre non si applica la procedura d’opposizione di cui agli articoli 10 e 11[^38]
 
-# Sezione 2a: Procedura di cancellazione[^38]
+# Sezione 2a:[^39] Sospensione temporanea di determinate disposizioni dell’elenco degli obblighi
 
-###### Art. 15[^39]
+###### Art. 14a
+
+<sup>1</sup>
+
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) può autorizzare, con un’ordinanza, una sospensione temporanea di determinate disposizioni dell’elenco degli obblighi elencate all’articolo 7 capoverso 1 lettere c e d nei casi seguenti:
+
+- a. eventi naturali eccezionali a causa dei quali è impossibile adempiere determinati punti dell’elenco degli obblighi per un determinato periodo;
+- b. decisioni delle autorità fondate sul diritto federale o cantonale, segnatamente in ambito sanitario o fitosanitario, a causa delle quali è impossibile rispettare delle disposizioni dell’elenco degli obblighi per un determinato periodo.
+
+<sup>2</sup> Il raggruppamento presenta all’UFAG la domanda di sospensione temporanea. Questa deve essere corredata della prova che è stata accolta dall’assemblea dei rappresentanti del raggruppamento.
+
+<sup>3</sup> Deve dimostrare che la sospensione temporanea non ha alcun effetto diretto sulle principali caratteristiche fisiche, chimiche, microbiologiche od organolettiche del prodotto né sulla sua forma distintiva.
+
+<sup>4</sup> Deve dimostrare che saranno prese misure adeguate per informare il pubblico o il consumatore finale sulle disposizioni sospese temporaneamente.
+
+<sup>5</sup> Il DEFR può fissare ulteriori condizioni e oneri in relazione alla sospensione temporanea delle disposizioni. In particolare può limitare la sospensione a una parte dell’area geografica.
+
+<sup>6</sup> La sospensione temporanea non può avere una durata superiore a un anno e può essere rinnovata soltanto una volta consecutivamente per lo stesso motivo.
+
+# Sezione 2b: Procedura di cancellazione[^40]
+
+###### Art. 15[^41]
 
 <sup>1</sup>
 
@@ -265,25 +287,25 @@ L’UFAG cancella la registrazione di una denominazione protetta:
 
 - a. su richiesta, se la denominazione protetta non è più utilizzata o se l’insieme degli utenti e i Cantoni in questione non sono più interessati al suo mantenimento,
 - b. se è accertato che il rispetto dell’elenco degli obblighi della denominazione protetta non è più garantito per motivi fondati;
-- c.[^40] se non è più protetta nel suo Paese d’origine secondo l’articolo 8*a*.
+- c.[^42] se non è più protetta nel suo Paese d’origine secondo l’articolo 8*a*.
 
-<sup>2</sup> L’UFAG consulta previamente le autorità cantonali e federali interessate qualora si tratti di una denominazione svizzera o di una denominazione transfrontaliera ai sensi dell’articolo 8*a* capoverso 2. Sente le parti conformemente all’articolo 30*a* della legge federale del 20 dicembre 1968[^41] sulla procedura amministrativa.[^42]
+<sup>2</sup> L’UFAG consulta previamente le autorità cantonali e federali interessate qualora si tratti di una denominazione svizzera o di una denominazione transfrontaliera ai sensi dell’articolo 8*a* capoverso 2. Sente le parti conformemente all’articolo 30*a* della legge federale del 20 dicembre 1968[^43] sulla procedura amministrativa.[^44]
 
 <sup>3</sup> La cancellazione è pubblicata sul Foglio ufficiale svizzero di commercio.
 
 # Sezione 3: Protezione
 
-###### Art. 16[^43] Divieto di impiego delle menzioni DOC, DOP o IGP e di menzioni simili[^44]
+###### Art. 16[^45] Divieto di impiego delle menzioni DOC, DOP o IGP e di menzioni simili[^46]
 
-<sup>1</sup> Le menzioni «denominazione di origine controllata», «denominazione di origine protetta» e «indicazione geografica protetta» nonché le rispettive abbreviazioni (DOC, DOP, IGP) non possono essere impiegate per prodotti la cui denominazione non è stata registrata conformemente alla presente ordinanza.[^45]
+<sup>1</sup> Le menzioni «denominazione di origine controllata», «denominazione di origine protetta» e «indicazione geografica protetta» nonché le rispettive abbreviazioni (DOC, DOP, IGP) non possono essere impiegate per prodotti la cui denominazione non è stata registrata conformemente alla presente ordinanza.[^47]
 
 <sup>2</sup> È parimenti vietato l’impiego di menzioni simili a quelle di cui al capoverso 1 o di menzioni che possono indurre in errore.
 
-<sup>3</sup> I capoversi 1 e 2 si applicano anche ai prodotti la cui denominazione, benché registrata, non è stata certificata conformemente all’articolo 18.[^46]
+<sup>3</sup> I capoversi 1 e 2 si applicano anche ai prodotti la cui denominazione, benché registrata, non è stata certificata conformemente all’articolo 18.[^48]
 
 <sup>4</sup> Sono fatte salve le denominazioni estere registrate nel loro Paese di origine.
 
-###### Art. 16a[^47] Menzioni DOC, DOP e IGP
+###### Art. 16a[^49] Menzioni DOC, DOP e IGP
 
 <sup>1</sup> Le menzioni «denominazione di origine controllata», «denominazione di origine protetta» e «indicazione geografica protetta» oppure le rispettive abbreviazioni (DOC, DOP, IGP) devono figurare in una delle lingue ufficiali sull’etichetta dei prodotti la cui denominazione è stata registrata conformemente alla presente ordinanza.
 
@@ -306,7 +328,7 @@ Il capoverso 1 è applicabile segnatamente:
 - b. se è tradotta;
 - c. se è accompagnata da espressioni quali «genere», «tipo», «metodo», «modo», «imitazione», «secondo la ricetta» o simili;
 - d. se la provenienza del prodotto è indicata;
-- e.[^48] ...
+- e.[^50] ...
 
 <sup>3</sup>
 
@@ -314,34 +336,34 @@ Sono parimenti vietati:
 
 - a. qualsiasi indicazione falsa o ingannevole relativa alla vera origine del prodotto, alla sua provenienza, al suo metodo di produzione, alla sua natura, alle sue qualità essenziali usate sulla confezione, sull’imballaggio, nella pubblicità o sui documenti concernenti il prodotto;
 - b. qualsiasi impiego di un recipiente o di un imballaggio che può indurre in errore sull’origine del prodotto;
-- c.[^49] qualsiasi ricorso alla forma particolare del prodotto ai sensi dell’articolo 7 capoverso 2 lettera b.
+- c.[^51] qualsiasi ricorso alla forma particolare del prodotto ai sensi dell’articolo 7 capoverso 2 lettera b.
 
 <sup>4</sup>
 
 È vietato qualsiasi riferimento all’incorporazione di un prodotto che beneficia di una denominazione protetta come ingrediente o componente all’interno o in prossimità della denominazione specifica di un prodotto trasformato:
 
 - a. se il prodotto trasformato contiene altri ingredienti o componenti comparabili a quelli che beneficiano della denominazione protetta; oppure
-- b. se l’ingrediente o il componente non attribuisce al prodotto trasformato una caratteristica sostanziale.[^50]
+- b. se l’ingrediente o il componente non attribuisce al prodotto trasformato una caratteristica sostanziale.[^52]
 
-<sup>5</sup> Se, nei casi a cui non si applica il divieto dell’articolo 4, si fa riferimento all’incorporazione di un prodotto che beneficia di una denominazione protetta, l’applicazione grafica di una menzione in virtù dell’articolo 16a non deve indurre a pensare, erroneamente, che sia il prodotto trasformato, e non il suo ingrediente o il suo componente, a beneficiare della denominazione protetta.[^51]
+<sup>5</sup> Se, nei casi a cui non si applica il divieto dell’articolo 4, si fa riferimento all’incorporazione di un prodotto che beneficia di una denominazione protetta, l’applicazione grafica di una menzione in virtù dell’articolo 16a non deve indurre a pensare, erroneamente, che sia il prodotto trasformato, e non il suo ingrediente o il suo componente, a beneficiare della denominazione protetta.[^53]
 
-###### Art. 17a[^52] Prodotti non conformi all’elenco degli obblighi
+###### Art. 17a[^54] Prodotti non conformi all’elenco degli obblighi
 
 <sup>1</sup> I prodotti che non adempiono le condizioni per l’impiego di una denominazione d’origine o di un’indicazione geografica registrata, ma che prima della pubblicazione della domanda di registrazione sono stati legalmente commercializzati sotto questa denominazione per almeno cinque anni, possono ancora essere fabbricati, confezionati ed etichettati secondo il diritto anteriore per due anni dopo la pubblicazione della registrazione. Possono essere commercializzati in tale forma per tre anni dopo la pubblicazione della registrazione.
 
 <sup>2</sup> Se l’elenco degli obblighi è modificato conformemente all’articolo 14 capoverso 1, i prodotti possono ancora essere fabbricati, confezionati, etichettati e commercializzati secondo il diritto anteriore per due anni dopo la pubblicazione della modifica.
 
-# Sezione 4: Controllo ed esecuzione[^53]
+# Sezione 4: Controllo ed esecuzione[^55]
 
 ###### Art. 18 Denominazione dell’organismo di certificazione
 
 <sup>1</sup> Chiunque utilizzi una denominazione di origine registrata o un’indicazione geografica deve affidare a un organismo di certificazione definito nell’elenco degli obblighi il controllo della produzione, della trasformazione o dell’elaborazione del prodotto.
 
-<sup>1bis</sup> ... [^54]
+<sup>1bis</sup> ... [^56]
 
-<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^55] stabilisce le esigenze minime relative al controllo.[^56]
+<sup>2</sup> Il DEFR stabilisce le esigenze minime relative al controllo.[^57]
 
-###### Art. 19[^57] Esigenze e oneri posti agli organismi di certificazione
+###### Art. 19[^58] Esigenze e oneri posti agli organismi di certificazione
 
 <sup>1</sup> Gli organismi di certificazione che intendono esercitare la loro attività conformemente alla presente ordinanza devono essere autorizzati dall’UFAG.
 
@@ -349,7 +371,7 @@ Sono parimenti vietati:
 
 L’UFAG rilascia loro su richiesta l’autorizzazione se:
 
-- a. sono accreditati per la loro attività conformemente all’ordinanza del 17 giugno 1996[^58] sull’accreditamento e sulla designazione; per ogni denominazione per la quale svolgono i controlli, dispongono dell’estensione del settore di accreditamento al relativo prodotto;
+- a. sono accreditati per la loro attività conformemente all’ordinanza del 17 giugno 1996[^59] sull’accreditamento e sulla designazione; per ogni denominazione per la quale svolgono i controlli, dispongono dell’estensione del settore di accreditamento al relativo prodotto;
 - b. dispongono di una struttura organizzativa e di una procedura di certificazione e di controllo in cui sono segnatamente fissati i criteri che le aziende sottoposte al controllo di un organismo di certificazione sono tenute a osservare come oneri nonché di un piano di provvedimenti adeguati applicabili in caso di irregolarità;
 - c. offrono garanzie di obiettività e imparzialità adeguate e dispongono di personale qualificato nonché delle risorse necessarie per assolvere i loro compiti;
 - d.
@@ -357,15 +379,15 @@ L’UFAG rilascia loro su richiesta l’autorizzazione se:
   - 1. elaborazione di una strategia basata sulla valutazione dei rischi per il controllo delle aziende,
   - 2. scambio di informazioni con altri organismi di certificazione o con terzi incaricati da questi ultimi e con le autorità esecutive,
   - 3. osservanza delle misure adottate dall’UFAG in virtù dell’articolo 21*a* capoverso 5 nel caso di irregolarità,
-  - 4.[^59] rispetto delle disposizioni della legge federale del 25 settembre 2020[^60] sulla protezione dei dati.
+  - 4.[^60] rispetto delle disposizioni della legge federale del 25 settembre 2020[^61] sulla protezione dei dati.
 
-<sup>3</sup> Gli organismi di certificazione devono inoltre adempiere le esigenze stabilite in virtù dell’articolo 18 capoverso 2 dal Dipartimento federale dell’economia, della formazione e della ricerca.
+<sup>3</sup> Gli organismi di certificazione devono inoltre adempiere le esigenze stabilite in virtù dell’articolo 18 capoverso 2 dal DEFR.[^62]
 
 <sup>4</sup> L’UFAG può sospendere o revocare l’autorizzazione di un organismo di certificazione se questo non soddisfa le esigenze e gli oneri. Informa immediatamente della sua decisione il Servizio d’accreditamento svizzero.
 
-###### Art. 19a[^61] Organismi di certificazione esteri
+###### Art. 19a[^63] Organismi di certificazione esteri
 
-<sup>1</sup> L’UFAG, d’intesa con il Servizio di accreditamento svizzero, riconosce gli organismi di certificazione esteri che intendono esercitare attività sul territorio svizzero se tali organismi possono comprovare di disporre di qualifiche equivalenti a quelle richieste in Svizzera.[^62]
+<sup>1</sup> L’UFAG, d’intesa con il Servizio di accreditamento svizzero, riconosce gli organismi di certificazione esteri che intendono esercitare attività sul territorio svizzero se tali organismi possono comprovare di disporre di qualifiche equivalenti a quelle richieste in Svizzera.[^64]
 
 <sup>2</sup>
 
@@ -377,7 +399,7 @@ Gli organismi di certificazione esteri devono segnatamente:
 
 <sup>3</sup> All’atto della presentazione di una domanda di riconoscimento occorre dichiarare che le esigenze di cui ai capoversi 1 e 2 sono adempiute.
 
-<sup>4</sup> È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 1995[^63] sugli ostacoli tecnici al commercio.
+<sup>4</sup> È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 1995[^65] sugli ostacoli tecnici al commercio.
 
 <sup>5</sup>
 
@@ -391,11 +413,11 @@ L’UFAG può accordare riconoscimenti limitati nel tempo e subordinarli a oneri
 
 <sup>6</sup> L’UFAG può annullare il riconoscimento se le esigenze, gli obblighi e gli oneri non sono adempiuti.
 
-###### Art. 20[^64] Denuncia di irregolarità
+###### Art. 20[^66] Denuncia di irregolarità
 
 Gli organismi di certificazione notificano all’UFAG, ai chimici cantonali competenti e ai raggruppamenti le irregolarità constatate in occasione dei loro controlli.
 
-###### Art. 21[^65] Esecuzione da parte dell’UFAG
+###### Art. 21[^67] Esecuzione da parte dell’UFAG
 
 <sup>1</sup> L’UFAG esegue la presente ordinanza conformemente alla legislazione sull’agricoltura, purché non si tratti di derrate alimentari.
 
@@ -409,7 +431,7 @@ Gli organismi di certificazione notificano all’UFAG, ai chimici cantonali comp
 
 <sup>3</sup> Può ricorrere a esperti.
 
-###### Art. 21a[^66] Sorveglianza degli organismi di certificazione
+###### Art. 21a[^68] Sorveglianza degli organismi di certificazione
 
 <sup>1</sup>
 
@@ -422,11 +444,11 @@ L’attività di sorveglianza dell’UFAG comprende in particolare:
 
 <sup>3</sup> Nel quadro della sua attività di sorveglianza assicura il rispetto delle esigenze di cui agli articoli 19 e 19*a* capoverso 2.
 
-<sup>4</sup> ...[^67]
+<sup>4</sup> ...[^69]
 
 <sup>5</sup> Può emanare istruzioni all’attenzione degli organismi di certificazione. Queste comprendono altresì un elenco di misure per l’armonizzazione delle procedure degli organismi di certificazione in caso di irregolarità.
 
-###### Art. 21b[^68] Ispezione annuale degli organismi di certificazione
+###### Art. 21b[^70] Ispezione annuale degli organismi di certificazione
 
 <sup>1</sup> L’UFAG procede a un’ispezione annuale presso gli organismi di certificazione ammessi in Svizzera conformemente agli articoli 19 e 19*a*, se ciò non è garantito nel quadro dell’accreditamento.
 
@@ -437,9 +459,9 @@ Verifica in particolare se l’organismo di certificazione dispone di procedure 
 - a. elaborazione di una strategia basata sui rischi per il controllo delle aziende,
 - b. scambio di informazioni con altri organismi di certificazione o con terzi incaricati da questi ultimi e con le autorità esecutive,
 - c. applicazione e monitoraggio delle misure adottate in virtù dell’articolo 21*a* capoverso 5 nel caso di irregolarità o infrazioni,
-- d.[^69] rispetto delle disposizioni della legge federale del 25 settembre 2020<sup>[^70]</sup> sulla protezione dei dati.
+- d.[^71] rispetto delle disposizioni della legge federale del 25 settembre 2020<sup>[^72]</sup> sulla protezione dei dati.
 
-###### Art. 21c[^71] Esecuzione da parte dei Cantoni
+###### Art. 21c[^73] Esecuzione da parte dei Cantoni
 
 <sup>1</sup> Gli organi cantonali di controllo delle derrate alimentari eseguono la sezione 3 conformemente alla legislazione sulle derrate alimentari, fatto salvo l’articolo 21.
 
@@ -447,9 +469,9 @@ Verifica in particolare se l’organismo di certificazione dispone di procedure 
 
 # Sezione 5: Disposizioni finali
 
-###### Art. 22[^72]
+###### Art. 22[^74]
 
-###### Art. 23[^73] Disposizioni transitorie della modifica del 14 novembre 2007
+###### Art. 23[^75] Disposizioni transitorie della modifica del 14 novembre 2007
 
 <sup>1</sup> Le domande di registrazione pendenti all’entrata in vigore della modifica del 14 novembre 2007 sono esaminate secondo il nuovo diritto.
 
@@ -457,7 +479,7 @@ Verifica in particolare se l’organismo di certificazione dispone di procedure 
 
 <sup>3</sup> Il previgente articolo 17*a* si applica a tutte le denominazioni registrate per le quali il termine transitorio ivi previsto non è ancora scaduto.
 
-###### Art. 23a[^74] Disposizioni transitorie della modifica dell’11 novembre 2020
+###### Art. 23a[^76] Disposizioni transitorie della modifica dell’11 novembre 2020
 
 <sup>1</sup> L’articolo 5 capoverso 3 della presente ordinanza non si applica alle denominazioni già registrate prima dell’entrata in vigore della modifica dell’11 novembre 2020.
 
@@ -465,17 +487,17 @@ Verifica in particolare se l’organismo di certificazione dispone di procedure 
 
 <sup>3</sup> Gli organismi di certificazione svizzeri che, prima dell’entrata in vigore della modifica dell’11 novembre 2020, esercitavano già attività nel quadro della presente ordinanza e che sono accreditati conformemente all’articolo 19 capoverso 2 lettera a, sono considerati organismi di certificazione autorizzati conformemente all’articolo 19 capoverso 1.
 
-###### Art. 23b[^75] Disposizione transitoria della modifica del 3 novembre 2021
+###### Art. 23b[^77] Disposizione transitoria della modifica del 3 novembre 2021
 
 I prodotti che recano una denominazione registrata possono essere etichettati secondo il diritto anteriore (art. 18 cpv. 1<sup>bis</sup>) fino all’esaurimento delle scorte delle etichette o degli imballaggi.
 
 ###### Art. 24 Modifica del diritto previgente
 
-...[^76]
+...[^78]
 
-###### Art. 25[^77]
+###### Art. 25[^79]
 
-###### Art. 26[^78] Entrata in vigore
+###### Art. 26[^80] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
@@ -507,55 +529,57 @@ Allegato
 [^24]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
 [^25]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
 [^26]: Abrogata dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
-[^27]: Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4867). Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-[^28]: Nuovo testo giusta l’all. n. 5 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^29]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-[^30]: Nuovo testo giusta l’all. n. 5 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
+[^27]: Introdotta dal n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 697).
+[^28]: Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4867). Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+[^29]: Nuovo testo giusta l’all. n. 5 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
+[^30]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
 [^31]: Nuovo testo giusta l’all. n. 5 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^32]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
-[^33]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
-[^34]: Nuovo testo giusta l’all. n. 5 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^35]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
+[^32]: Nuovo testo giusta l’all. n. 5 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
+[^33]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
+[^34]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
+[^35]: Nuovo testo giusta l’all. n. 5 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
 [^36]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
-[^37]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
-[^38]: Introdotto dal n. I dell’O del 26 nov. 2007, in vigore dal 1° gen. 2004 (RU 2003 4867).
-[^39]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
-[^40]: Introdotta dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
-[^41]: RS 172.021
-[^42]: Nuovo testo giusta l’all. n. 5 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^43]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-[^44]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
-[^45]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^46]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^47]: Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6109). Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^48]: Introdotta dal n. I dell’O del 29 ott. 2014 (RU 2014 3903). Abrogata dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5445).
-[^49]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-[^50]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
-[^51]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
-[^52]: Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^53]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^54]: Introdotto dal n. I dell’O dell’11 nov. 2020 (RU 2020 5445). Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 681).
-[^55]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^56]: Introdotto dal n. I 10 dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 303).
-[^57]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
-[^58]: RS 946.512
-[^59]: Nuovo testo giusta l’all. 2 n. II 125 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^60]: RS 235.1
-[^61]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^62]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
-[^63]: RS 946.51
-[^64]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-[^65]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^66]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^67]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5445).
+[^37]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
+[^38]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
+[^39]: Introdotto dal n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 697).
+[^40]: Originaria Sez. 2a. Introdotto dal n. I dell’O del 26 nov. 2007, in vigore dal 1° gen. 2004 (RU 2003 4867).
+[^41]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
+[^42]: Introdotta dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
+[^43]: RS 172.021
+[^44]: Nuovo testo giusta l’all. n. 5 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
+[^45]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+[^46]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
+[^47]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^48]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^49]: Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6109). Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^50]: Introdotta dal n. I dell’O del 29 ott. 2014 (RU 2014 3903). Abrogata dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5445).
+[^51]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+[^52]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
+[^53]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
+[^54]: Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^55]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^56]: Introdotto dal n. I dell’O dell’11 nov. 2020 (RU 2020 5445). Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 681).
+[^57]: Introdotto dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303). Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 697).
+[^58]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
+[^59]: RS 946.512
+[^60]: Nuovo testo giusta l’all. 2 n. II 125 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^61]: RS 235.1
+[^62]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 697).
+[^63]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^64]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
+[^65]: RS 946.51
+[^66]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+[^67]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
 [^68]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^69]: Nuovo testo giusta l’all. 2 n. II 125 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^70]: RS 235.1
-[^71]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^72]: Abrogato dall’all. n. 5 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
-[^73]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-[^74]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
-[^75]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 681).
-[^76]: La mod. può essere consultata alla RU 1997 1198.
-[^77]: Abrogato dal n. I dell’O del 12 gen. 2000, con effetto dal 1° gen. 2000 (RU 2000 379).
-[^78]: Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+[^69]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5445).
+[^70]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^71]: Nuovo testo giusta l’all. 2 n. II 125 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^72]: RS 235.1
+[^73]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^74]: Abrogato dall’all. n. 5 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
+[^75]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+[^76]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
+[^77]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 681).
+[^78]: La mod. può essere consultata alla RU 1997 1198.
+[^79]: Abrogato dal n. I dell’O del 12 gen. 2000, con effetto dal 1° gen. 2000 (RU 2000 379).
+[^80]: Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).

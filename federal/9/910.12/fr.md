@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordonnance du 28 mai 1997 concernant la protection des appellations d'origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés (Ordonnance sur les AOP et les IGP)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20230901-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20240101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant la protection des appellations d’origine et des indic
 
 (Ordonnance sur les AOP et les IGP)
 
-du 28 mai 1997 (État le 1<sup>er</sup> septembre 2023)
+du 28 mai 1997 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -166,13 +166,14 @@ Il peut également comprendre:
 
 - a. les éléments spécifiques de l’étiquetage;
 - b. la description de la forme distinctive du produit si elle existe;
-- c. les éléments relatifs au conditionnement, lorsque le groupement demandeur peut justifier que le conditionnement doit avoir lieu dans l’aire géographique délimitée afin de sauvegarder la qualité du produit et d’assurer la traçabilité ou le contrôle.[^27]
+- c. les éléments relatifs au conditionnement, lorsque le groupement demandeur peut justifier que le conditionnement doit avoir lieu dans l’aire géographique délimitée afin de sauvegarder la qualité du produit et d’assurer la traçabilité ou le contrôle;
+- d.[^27] l’obligation de faire contrôler la préparation, le préemballage et l’étiquetage par un ou plusieurs organismes de certification visés à l’al. 1, let. e.[^28]
 
-###### Art. 8[^28] Consultation
+###### Art. 8[^29] Consultation
 
-L’OFAG invite également les autorités cantonales et fédérales concernées à donner leur avis.
+L’OFAG invite les autorités cantonales et fédérales concernées à donner leur avis.
 
-###### Art. 8a[^29] Procédure d’enregistrement des dénominations étrangères
+###### Art. 8a[^30] Procédure d’enregistrement des dénominations étrangères
 
 <sup>1</sup> Lorsque la demande d’enregistrement émane d’un groupement d’un pays tiers, elle doit répondre aux conditions requises aux art. 5 à 7 et comprendre les éléments prouvant que la dénomination en question est protégée dans son pays d’origine.
 
@@ -182,11 +183,11 @@ L’OFAG invite également les autorités cantonales et fédérales concernées 
 
 <sup>4</sup> Lorsque l’orthographe originale de la dénomination n’utilise pas de caractères latins, cette dernière doit être accompagnée d’une transcription en caractères latins.
 
-<sup>5</sup> L’OFAG prend l’avis des autorités fédérales concernées.[^30]
+<sup>5</sup> L’OFAG prend l’avis des autorités fédérales concernées.[^31]
 
 ###### Art. 9 Décision et publication
 
-<sup>1</sup> L’OFAG statue sur la conformité de la demande aux exigences des art. 2 à 7.[^31]
+<sup>1</sup> L’OFAG statue sur la conformité de la demande aux exigences des art. 2 à 7.[^32]
 
 <sup>2</sup> S’il admet la demande, celle-ci est publiée, avec les éléments principaux du cahier des charges, dans la Feuille officielle suisse du commerce.
 
@@ -197,7 +198,7 @@ L’OFAG invite également les autorités cantonales et fédérales concernées 
 Peuvent faire opposition contre l’enregistrement:
 
 - a. toute personne justifiant d’un intérêt digne de protection;
-- b.[^32] les cantons, s’il s’agit d’une dénomination suisse, d’une dénomination transfrontalière au sens de l’art. 8*a*, al. 2, ou d’une dénomination étrangère totalement ou partiellement homonyme d’une entité géographique cantonale.
+- b.[^33] les cantons, s’il s’agit d’une dénomination suisse, d’une dénomination transfrontalière au sens de l’art. 8*a*, al. 2, ou d’une dénomination étrangère totalement ou partiellement homonyme d’une entité géographique cantonale.
 
 <sup>2</sup> L’opposition est adressée par écrit à l’OFAG dans les trois mois suivant la date de la publication de la demande d’enregistrement.
 
@@ -208,9 +209,9 @@ Peuvent être invoqués notamment les motifs d’opposition suivants:
 - a. la dénomination ne remplit pas les conditions fixées à l’art. 2 ou 3;
 - b. la dénomination est un nom générique;
 - c. le groupement n’est pas représentatif;
-- d.[^33] l’enregistrement envisagé risque de porter préjudice à une marque ou à une dénomination totalement ou partiellement homonyme utilisée depuis longtemps.
+- d.[^34] l’enregistrement envisagé risque de porter préjudice à une marque ou à une dénomination totalement ou partiellement homonyme utilisée depuis longtemps.
 
-###### Art. 11[^34] Décision sur opposition
+###### Art. 11[^35] Décision sur opposition
 
 L’OFAG statue sur l’opposition, après avoir consulté les autorités fédérales et cantonales concernées.
 
@@ -221,7 +222,7 @@ L’OFAG statue sur l’opposition, après avoir consulté les autorités fédé
 La dénomination est inscrite au registre des appellations d’origine et des indications géographiques:
 
 - a. si aucune opposition n’a été déposée dans les délais;
-- b.[^35] si les éventuelles oppositions ou recours ont été rejetés.
+- b.[^36] si les éventuelles oppositions ou recours ont été rejetés.
 
 <sup>2</sup> L’enregistrement est publié dans la Feuille officielle suisse du commerce.
 
@@ -251,13 +252,34 @@ Les modifications suivantes du cahier des charges font l’objet d’une procéd
 
 - a. désignation d’un nouvel organisme de certification ou suppression d’un tel organisme;
 - b. modification des éléments spécifiques de l’étiquetage;
-- c. modification de la description de l’aire géographique si les entités géographiques sont renommées, notamment en cas de fusion de communes.[^36]
+- c. modification de la description de l’aire géographique si les entités géographiques sont renommées, notamment en cas de fusion de communes.[^37]
 
-<sup>3</sup> En procédure simplifiée, il est renoncé à la prise d’avis prévue à l’art. 8 et à la publication de la décision prévue à l’art. 9; la procédure d’opposition prévue aux art. 10 et 11 ne s’applique pas.[^37]
+<sup>3</sup> En procédure simplifiée, il est renoncé à la prise d’avis prévue à l’art. 8 et à la publication de la décision prévue à l’art. 9; la procédure d’opposition prévue aux art. 10 et 11 ne s’applique pas.[^38]
 
-# Section 2a Procédure de radiation[^38]
+# Section 2a[^39] <br>Suspension temporaire de certaines dispositions du cahier des charges
 
-###### Art. 15[^39]
+###### Art. 14a
+
+<sup>1</sup>
+
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR) peut autoriser par voie d’ordonnance une suspension temporaire de certaines dispositions du cahier des charges énumérées à l’art. 7, al. 1, let. c et d, dans les cas suivants:
+
+- a. événements naturels exceptionnels empêchant de remplir certains points du cahier des charges pendant une période déterminée;
+- b. décisions des autorités fondées sur le droit fédéral ou cantonal, notamment dans le domaine sanitaire ou phytosanitaire, qui empêchent le respect des dispositions du cahier des charges pendant une période déterminée.
+
+<sup>2</sup> Le groupement dépose auprès de l’OFAG la demande de suspension temporaire. Cette dernière est assortie de la preuve qu’elle a été acceptée par l’assemblée des représentants du groupement.
+
+<sup>3</sup> Le groupement doit démontrer que la suspension temporaire n’a pas d’effet direct sur les principales caractéristiques physiques, chimiques, microbiologiques ou organoleptiques du produit ni sur sa forme distinctive.
+
+<sup>4</sup> Il doit démontrer que des mesures appropriées seront mises en place pour informer le public ou le consommateur final sur les dispositions suspendues temporairement.
+
+<sup>5</sup> Le DEFR peut fixer d’autres conditions et charges relatives à la suspension temporaire des dispositions. Il peut notamment limiter la suspension à une partie de l’aire géographique.
+
+<sup>6</sup> La durée de la suspension temporaire ne peut pas excéder un an et ne peut être renouvelée qu’une fois consécutivement pour la même raison.
+
+# Section 2b Procédure de radiation[^40]
+
+###### Art. 15[^41]
 
 <sup>1</sup>
 
@@ -265,25 +287,25 @@ L’OFAG radie l’enregistrement d’une dénomination protégée:
 
 - a. sur demande, si la dénomination protégée n’est plus utilisée ou si l’ensemble des utilisateurs et les cantons concernés n’ont plus d’intérêt au maintien de l’enregistrement de la dénomination;
 - b. s’il est constaté que le respect du cahier des charges de la dénomination protégée n’est plus assuré pour des raisons justifiées;
-- c.[^40] si elle n’est plus protégée dans son pays d’origine conformément à l’art. 8*a*.
+- c.[^42] si elle n’est plus protégée dans son pays d’origine conformément à l’art. 8*a*.
 
-<sup>2</sup> Au préalable, l’OFAG consulte les autorités cantonales et fédérales concernées, pour autant qu’il s’agisse d’une dénomination suisse ou d’une dénomination transfrontalière au sens de l’art. 8*a*, al. 2. Il entend les parties en vertu de l’art. 30*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^41].[^42]
+<sup>2</sup> Au préalable, l’OFAG consulte les autorités cantonales et fédérales concernées, pour autant qu’il s’agisse d’une dénomination suisse ou d’une dénomination transfrontalière au sens de l’art. 8*a*, al. 2. Il entend les parties en vertu de l’art. 30*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^43].[^44]
 
 <sup>3</sup> La radiation est publiée dans la Feuille officielle suisse du commerce.
 
 # Section 3 Protection
 
-###### Art. 16[^43] Interdiction d’utiliser les mentions AOC, AOP ou IGP ou des mentions similaires
+###### Art. 16[^45] Interdiction d’utiliser les mentions AOC, AOP ou IGP ou des mentions similaires
 
-<sup>1</sup> Les mentions «appellation d’origine contrôlée», «appellation d’origine protégée» et «indication géographique protégée» ainsi que leur abréviation respective (AOC, AOP, IGP) ne peuvent être utilisées pour les produits dont la dénomination n’a pas été enregistrée conformément à la présente ordonnance.[^44]
+<sup>1</sup> Les mentions «appellation d’origine contrôlée», «appellation d’origine protégée» et «indication géographique protégée» ainsi que leur abréviation respective (AOC, AOP, IGP) ne peuvent être utilisées pour les produits dont la dénomination n’a pas été enregistrée conformément à la présente ordonnance.[^46]
 
 <sup>2</sup> Est également interdite l’utilisation de mentions similaires à celles citées à l’al. 1 ou portant à confusion.
 
-<sup>3</sup> Les al. 1 et 2 s’appliquent également aux produits dont la dénomination a été enregistrée, mais pas certifiée conformément à l’art. 18.[^45]
+<sup>3</sup> Les al. 1 et 2 s’appliquent également aux produits dont la dénomination a été enregistrée, mais pas certifiée conformément à l’art. 18.[^47]
 
 <sup>4</sup> Sont réservées les dénominations étrangères enregistrées dans leur pays d’origine.
 
-###### Art. 16a[^46] Mention AOC, AOP ou IGP
+###### Art. 16a[^48] Mention AOC, AOP ou IGP
 
 <sup>1</sup> Les mentions «appellation d’origine contrôlée», «appellation d’origine protégée» et «indication géographique protégée» ou leur abréviation respective (AOC, AOP, IGP) doivent figurer dans une langue officielle sur l’étiquetage des produits dont la dénomination a été enregistrée conformément à la présente ordonnance.
 
@@ -306,7 +328,7 @@ L’al. 1 vaut notamment:
 - b. si elle est traduite;
 - c. si elle est accompagnée d’une formule telle que «genre», «type», «méthode», «façon», «imitation», «selon la recette» ou d’une expression similaire;
 - d. si la provenance du produit est indiquée;
-- e.[^47] ...
+- e.[^49] …
 
 <sup>3</sup>
 
@@ -314,34 +336,34 @@ Sont également interdits:
 
 - a. toute indication fausse ou fallacieuse quant à la véritable origine du produit, sa provenance, sa méthode de production, sa nature ou ses qualités substantielles figurant sur le conditionnement, l’emballage, la publicité ou les documents se rapportant au produit;
 - b. toute utilisation d’un récipient ou d’un emballage de nature à créer une impression erronée sur l’origine du produit;
-- c.[^48] tout recours à la forme distinctive du produit selon l’art. 7, al. 2, let. b.
+- c.[^50] tout recours à la forme distinctive du produit selon l’art. 7, al. 2, let. b.
 
 <sup>4</sup>
 
 Toute référence à l’utilisation d’un produit bénéficiant d’une dénomination protégée comme ingrédient ou composant au sein ou à proximité de la dénomination spécifique d’un produit transformé est interdite:
 
 - a. si le produit transformé contient d’autres ingrédients ou composants comparables à ceux bénéficiant de la dénomination protégée, ou
-- b. si l’ingrédient ou le composant ne confère pas de caractéristique substantielle au produit transformé.[^49]
+- b. si l’ingrédient ou le composant ne confère pas de caractéristique substantielle au produit transformé.[^51]
 
-<sup>5</sup> Si, dans les cas qui ne sont pas interdits en vertu de l’al. 4, il est fait référence à l’utilisation d’un produit bénéficiant d’une dénomination protégée, l’apposition graphique d’une mention en vertu de l’art. 16*a* ne doit pas donner à penser à tort que c’est le produit transformé, et non son ingrédient ou son composant, qui bénéficie de la dénomination protégée*.*[^50]
+<sup>5</sup> Si, dans les cas qui ne sont pas interdits en vertu de l’al. 4, il est fait référence à l’utilisation d’un produit bénéficiant d’une dénomination protégée, l’apposition graphique d’une mention en vertu de l’art. 16*a* ne doit pas donner à penser à tort que c’est le produit transformé, et non son ingrédient ou son composant, qui bénéficie de la dénomination protégée*.*[^52]
 
-###### Art. 17a[^51] Produits non conformes au cahier des charges
+###### Art. 17a[^53] Produits non conformes au cahier des charges
 
 <sup>1</sup> Les produits qui ne remplissent pas les conditions liées à l’utilisation d’une appellation d’origine ou d’une indication géographique enregistrée, mais qui étaient commercialisés légalement sous cette dénomination au moins cinq ans avant la publication de la demande d’enregistrement, peuvent encore être fabriqués, conditionnés et étiquetés selon l’ancien droit pendant deux ans à compter de la date de la publication de l’enregistrement. Ils peuvent encore être commercialisés pendant trois ans à partir de cette date.
 
 <sup>2</sup> Lorsque le cahier des charges est modifié selon l’art. 14, al. 1, les produits peuvent encore être fabriqués, conditionnés, étiquetés et commercialisés selon l’ancien droit pendant deux ans à compter de la date de la publication des modifications.
 
-# Section 4 Contrôle et exécution[^52]
+# Section 4 Contrôle et exécution[^54]
 
 ###### Art. 18 Désignation de l’organisme de certification
 
 <sup>1</sup> Celui qui utilise une appellation d’origine ou une indication géographique doit confier à un organisme de certification défini dans le cahier des charges le contrôle de la production, de la transformation ou de l’élaboration du produit.
 
-<sup>1bis</sup> …[^53]
+<sup>1bis</sup> …[^55]
 
-<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche[^54] fixe les exigences minimales relatives au contrôle.[^55]
+<sup>2</sup> Le DEFR fixe les exigences minimales relatives au contrôle.[^56]
 
-###### Art. 19[^56] Exigences et charges auxquelles doivent satisfaire les organismes de certification
+###### Art. 19[^57] Exigences et charges auxquelles doivent satisfaire les organismes de certification
 
 <sup>1</sup> Les organismes de certification qui souhaitent exercer une activité conformément à la présente ordonnance doivent obtenir l’autorisation de l’OFAG.
 
@@ -349,7 +371,7 @@ Toute référence à l’utilisation d’un produit bénéficiant d’une dénom
 
 L’OFAG octroie l’autorisation sur demande, si les organismes de certification remplissent les conditions suivantes:
 
-- a. ils sont accrédités pour leur activité conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^57]; pour chaque dénomination pour laquelle ils exercent le contrôle, les organismes de certification doivent être au bénéfice de l’extension du champ d’accréditation;
+- a. ils sont accrédités pour leur activité conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^58]; pour chaque dénomination pour laquelle ils exercent le contrôle, les organismes de certification doivent être au bénéfice de l’extension du champ d’accréditation;
 - b. ils disposent d’une structure organisationnelle et d’une procédure de certification et de contrôle permettant de fixer notamment les critères que les exploitations soumises au contrôle d’un organisme de certification doivent observer comme charges, ainsi qu’un plan de mesures applicable si des irrégularités sont constatées;
 - c. ils offrent des garanties d’objectivité et d’impartialité adéquates, et disposent de personnel qualifié ainsi que des ressources nécessaires pour s’acquitter de leurs tâches;
 - d.
@@ -357,15 +379,15 @@ L’OFAG octroie l’autorisation sur demande, si les organismes de certificatio
   - 1. mise sur pied d’une stratégie fondée sur l’évaluation des risques pour le contrôle des entreprises,
   - 2. échange d’informations avec d’autres organismes de certification ou des tiers mandatés par ces derniers et avec les autorités d’exécution,
   - 3. observation des directives édictées par l’OFAG en vertu de l’art. 21*a*, al. 5, en cas d’irrégularités,
-  - 4.[^58] respect des dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^59].
+  - 4.[^59] respect des dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^60].
 
-<sup>3</sup> Les organismes de certification doivent en outre satisfaire aux exigences fixées par le Département fédéral de l’économie, de la formation et de la recherche en vertu de l’art. 18, al. 2.
+<sup>3</sup> Les organismes de certification doivent en outre satisfaire aux exigences fixées par le DEFR en vertu de l’art. 18, al. 2.[^61]
 
 <sup>4</sup> L’OFAG peut suspendre ou retirer l’autorisation d’un organisme de certification si celui-ci ne satisfait pas aux exigences et charges. Il informe immédiatement le Service d’accréditation Suisse de sa décision.
 
-###### Art. 19a[^60] Organismes de certification étrangers
+###### Art. 19a[^62] Organismes de certification étrangers
 
-<sup>1</sup> Après avoir consulté le Service d’accréditation Suisse, l’OFAG reconnaît les organismes de certification étrangers qui veulent exercer des activités sur le territoire suisse, si ces organismes prouvent qu’ils ont une qualification équivalente à celle exigée en Suisse.[^61]
+<sup>1</sup> Après avoir consulté le Service d’accréditation Suisse, l’OFAG reconnaît les organismes de certification étrangers qui veulent exercer des activités sur le territoire suisse, si ces organismes prouvent qu’ils ont une qualification équivalente à celle exigée en Suisse.[^63]
 
 <sup>2</sup>
 
@@ -377,7 +399,7 @@ Les organismes de certification étrangers doivent notamment:
 
 <sup>3</sup> Lors du dépôt d’une demande de reconnaissance, ils doivent attester que les exigences des al. 1 et 2 sont remplies.
 
-<sup>4</sup> L’art. 18, al. 3, de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^62] est réservé.
+<sup>4</sup> L’art. 18, al. 3, de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^64] est réservé.
 
 <sup>5</sup>
 
@@ -391,11 +413,11 @@ L’OFAG peut accorder la reconnaissance pour une durée limitée et la subordon
 
 <sup>6</sup> Il peut annuler la reconnaissance si les exigences, les obligations et les charges ne sont pas remplies.
 
-###### Art. 20[^63] Dénonciation des irrégularités
+###### Art. 20[^65] Dénonciation des irrégularités
 
 Les organismes de certification signalent à l’OFAG, aux chimistes cantonaux compétents et aux groupements les irrégularités constatées lors des contrôles.
 
-###### Art. 21[^64] Exécution par l’OFAG
+###### Art. 21[^66] Exécution par l’OFAG
 
 <sup>1</sup> L’OFAG exécute la présente ordonnance conformément à la législation sur l’agriculture lorsqu’il ne s’agit pas de denrées alimentaires.
 
@@ -409,7 +431,7 @@ Il est en outre chargé:
 
 <sup>3</sup> Il peut faire appel à des experts.
 
-###### Art. 21a[^65] Surveillance des organismes de certification
+###### Art. 21a[^67] Surveillance des organismes de certification
 
 <sup>1</sup>
 
@@ -422,11 +444,11 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 <sup>3</sup> Dans le cadre de son activité de surveillance, il veille à ce que les exigences des art. 19 et 19*a*, al. 2, soient respectées.
 
-<sup>4</sup> ...[^66]
+<sup>4</sup> …[^68]
 
 <sup>5</sup> Il peut édicter des instructions à l’intention des organismes de certification. Les instructions comprennent également un catalogue destiné à l’harmonisation des procédures des organismes de certification en cas d’irrégularités.
 
-###### Art. 21b[^67] Inspection annuelle des organismes de certification
+###### Art. 21b[^69] Inspection annuelle des organismes de certification
 
 <sup>1</sup> L’OFAG procède à une inspection annuelle auprès des organismes de certification autorisés en Suisse conformément aux art. 19 et 19*a*, dans la mesure où cela n’est pas garanti dans le cadre de l’accréditation.
 
@@ -437,9 +459,9 @@ L’activité de surveillance de l’OFAG comprend notamment:
 - a. mise sur pied d’une stratégie basée sur les risques pour le contrôle des entreprises;
 - b. échange d’informations avec d’autres organismes de certification ou des tiers mandatés par ces derniers et avec les autorités chargées des tâches d’exécution;
 - c. application et suivi des mesures prises en vertu de l’art. 21*a*, al. 5, dans le cas d’irrégularités ou d’infractions;
-- d.[^68] respect des dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^69].
+- d.[^70] respect des dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^71].
 
-###### Art. 21c[^70] Exécution par les cantons
+###### Art. 21c[^72] Exécution par les cantons
 
 <sup>1</sup> Les organes cantonaux de contrôle des denrées alimentaires exécutent la section 3 conformément à la législation sur les denrées alimentaires, sous réserve de l’art. 21.
 
@@ -447,9 +469,9 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 # Section 5 Dispositions finales
 
-###### Art. 22[^71]
+###### Art. 22[^73]
 
-###### Art. 23[^72] Dispositions transitoires de la modification du 14 novembre 2007
+###### Art. 23[^74] Dispositions transitoires de la modification du 14 novembre 2007
 
 <sup>1</sup> Les demandes d’enregistrement pendantes au moment de l’entrée en vigueur de la modification du 14 novembre 2007 sont examinées selon le nouveau droit.
 
@@ -457,7 +479,7 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 <sup>3</sup> L’ancien art. 17*a* est applicable à toutes les dénominations enregistrées, pour lesquelles le délai transitoire n’est pas échu.
 
-###### Art. 23a[^73] Dispositions transitoires relatives à la modification du 11 novembre 2020
+###### Art. 23a[^75] Dispositions transitoires relatives à la modification du 11 novembre 2020
 
 <sup>1</sup> L’art. 5, al. 3, n’est pas applicable aux dénominations déjà enregistrées, avant l’entrée en vigueur de la modification du 11 novembre 2020.
 
@@ -465,17 +487,17 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 <sup>3</sup> Les organismes suisses de certification qui sont accrédités conformément à l’art. 19, al. 2, let. a, et qui exerçaient déjà, avant l’entrée en vigueur de la modification du 11 novembre 2020, des activités dans le cadre de la présente ordonnance sont considérés comme des organismes de certification autorisés conformément à l’art. 19, al. 1.
 
-###### Art. 23b[^74] Disposition transitoire relative à la modification du 3 novembre 2021
+###### Art. 23b[^76] Disposition transitoire relative à la modification du 3 novembre 2021
 
 Les produits des dénominations enregistrées peuvent être étiquetés selon l’ancien droit (art. 18, al. 1<sup>bis</sup>) jusqu’à épuisement des stocks d’étiquettes ou d’emballages.
 
 ###### Art. 24 Modification du droit en vigueur
 
-…[^75]
+...[^77]
 
-###### Art. 25[^76]
+###### Art. 25[^78]
 
-###### Art. 26[^77] Entrée en vigueur
+###### Art. 26[^79] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1997.
 
@@ -507,54 +529,56 @@ Annexe
 [^24]: Nouvelle teneur selon le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3903).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
 [^26]: Abrogée par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6109).
-[^27]: Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 4867). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-[^28]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
-[^29]: Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-[^30]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
+[^27]: Introduite par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 697).
+[^28]: Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 4867). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 697).
+[^30]: Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
 [^31]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
-[^32]: Nouvelle teneur selon le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3903).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4867).
-[^34]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-[^36]: Nouvelle teneur selon le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3903).
-[^37]: Introduit par le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3903).
-[^38]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4867).
-[^39]: Abrogé par le ch. I 10 de l’O du 10 déc. 1998 (RO 1999 303). Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4867).
-[^40]: Introduite par le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3903).
-[^41]: RS 172.021
-[^42]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^46]: Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6109). Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^47]: Introduite par le ch. I de lֹ’O du 29 oct. 2014 (RO 2014 3903). Abrogée par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5445).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-[^49]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
-[^50]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
-[^51]: Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 379). Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^53]: Introduit par le ch. I de l’O du 11 nov. 2020 (RO 2020 5445). Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 681).
-[^54]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^55]: Introduit par le ch. I 10 de l’O du 10 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 303).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
-[^57]: RS 946.512
-[^58]: Nouvelle teneur selon l’annexe 2 ch. II 125 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^59]: RS 235.1
-[^60]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
-[^62]: RS 946.51
-[^63]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^65]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^66]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5445).
+[^32]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
+[^33]: Nouvelle teneur selon le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3903).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4867).
+[^35]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+[^37]: Nouvelle teneur selon le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3903).
+[^38]: Introduit par le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3903).
+[^39]: Introduite par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 697).
+[^40]: Anciennement sec. 2a. Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4867).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4867).
+[^42]: Introduite par le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3903).
+[^43]: RS 172.021
+[^44]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^48]: Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6109). Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^49]: Introduite par le ch. I de lֹ’O du 29 oct. 2014 (RO 2014 3903). Abrogée par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5445).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+[^51]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
+[^52]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
+[^53]: Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 379). Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^55]: Introduit par le ch. I de l’O du 11 nov. 2020 (RO 2020 5445). Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 681).
+[^56]: Introduit par le ch. I 10 de l’O du 10 déc. 1998 (RO 1999 303). Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 697).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
+[^58]: RS 946.512
+[^59]: Nouvelle teneur selon l’annexe 2 ch. II 125 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^60]: RS 235.1
+[^61]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 697).
+[^62]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
+[^64]: RS 946.51
+[^65]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
 [^67]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^68]: Nouvelle teneur selon l’annexe 2 ch. II 125 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^69]: RS 235.1
-[^70]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^71]: Abrogé par l’annexe ch. 5 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
-[^72]: Abrogé par le ch. III al. 2 ch. 2 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-[^73]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
-[^74]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 681).
-[^75]: La mod. peut être consultée au RO 1997 1198.
-[^76]: Abrogé par le ch. I de l’O du 12 janv. 2000, avec effet au 1er janv. 2000 (RO 2000 379).
-[^77]: Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
+[^68]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5445).
+[^69]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^70]: Nouvelle teneur selon l’annexe 2 ch. II 125 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^71]: RS 235.1
+[^72]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^73]: Abrogé par l’annexe ch. 5 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+[^75]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
+[^76]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 681).
+[^77]: La mod. peut être consultée au RO 1997 1198.
+[^78]: Abrogé par le ch. I de l’O du 12 janv. 2000, avec effet au 1er janv. 2000 (RO 2000 379).
+[^79]: Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
