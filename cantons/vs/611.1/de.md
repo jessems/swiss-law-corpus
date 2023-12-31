@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "de"
-version: "2023-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/3233/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/3443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Geschäftsführung und den Finanzhaushalt des Kantons und de
 
 (FHG)
 
-vom 24.06.1980 (Stand 01.09.2023)
+vom 24.06.1980 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -399,6 +399,12 @@ verordnet:
 
 <sup>3</sup> Die Entnahmen aus dem Fonds werden beim Rechnungsabschluss bis zur maximalen Höhe des Fehlbetrages von Steuererträgen und nicht zweckgebundenen Bundeserträgen im Vergleich zum Budget bewilligt. Die Entnahmen werden auch bei der Erarbeitung des Budgets bewilligt, wenn diese Erträge in einem markanten Rückgang im Vergleich zum letzten Budget und zur letzten Rechnung sind.
 
+<sup>3<sup>bis</sup></sup> Die Entnahmen aus dem Fonds zum Ausgleich von Einnahmenschwankungen sind gemäss folgenden Modalitäten zulässig, um die Auswirkungen der Änderung des Steuergesetzes vom 12. September 2024 auf die Kantonsfinanzen auszugleichen: \*
+
+- a) die Entnahmen werden zum Zeitpunkt der Budgeterstellung bewilligt, maximal bis zur Höhe der Kosten der beschlossenen Steuermassnahmen und degressiv;
+- b) bei der Erstellung der Rechnung erfolgt die Entnahme höchstens in der Höhe des Aufwandüberschusses oder des Finanzierungsdefizits;
+- c) der Staatsrat ist befugt, die Anwendungsmodalitäten durch Beschluss festzulegen.
+
 <sup>4</sup> Das Fondsvermögen als zweckgebundenes Eigenkapital trägt keine Zinsen. Der Fonds darf nicht negativ sein. Sein Guthaben ist auf höchstens 10 Prozent der Steuererträge und der nicht zweckgebundenen Bundeserträge begrenzt.
 
 ###### Art. 22c \* Fonds PKWAL
@@ -766,6 +772,12 @@ verordnet:
 
 <sup>4</sup> Der Staatsrat ist befugt, per Beschluss die unterstützungsbedürftigen Bereiche, die branchenspezifischen Bedingungen für die Gewährung und die Begünstigten der kantonalen Finanzhilfen festzulegen.
 
+# T4 Übergangsbestimmung der Änderung vom 12.09.2024 \*
+
+###### Art. T4-1 \*
+
+<sup>1</sup> Artikel 22b Absatz 3<sup>bis</sup> ist für 3 Jahre ab seinem Inkrafttreten gültig.
+
 CSW RO/AGS 1980 f 9, 22 | d 11, 24
 
 # Änderungstabelle - Nach Beschluss
@@ -1012,6 +1024,9 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | 13.11.2020 | 31.12.2020 | Titel T3 | eingefügt | RO/AGS 2021-022, 2021-023 |
 | 13.11.2020 | 31.12.2020 | Art. T3-1 | eingefügt | RO/AGS 2021-022, 2021-023 |
 | 15.03.2023 | 01.09.2023 | Art. 45a | eingefügt | RO/AGS 2023-091 |
+| 12.09.2024 | 01.01.2024 | Art. 22b Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2024-152 |
+| 12.09.2024 | 01.01.2024 | Titel T4 | eingefügt | RO/AGS 2024-152 |
+| 12.09.2024 | 01.01.2024 | Art. T4-1 | eingefügt | RO/AGS 2024-152 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1166,6 +1181,7 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 22b | 16.12.2014 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
 | Art. 22b | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
 | Art. 22b Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
+| Art. 22b Abs. 3<sup>bis</sup> | 12.09.2024 | 01.01.2024 | eingefügt | RO/AGS 2024-152 |
 | Art. 22c | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
 | Art. 22d | 13.11.2020 | 31.12.2020 | eingefügt | RO/AGS 2021-022, 2021-023 |
 | Titel 1.4 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
@@ -1257,3 +1273,5 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. T2-1 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
 | Titel T3 | 13.11.2020 | 31.12.2020 | eingefügt | RO/AGS 2021-022, 2021-023 |
 | Art. T3-1 | 13.11.2020 | 31.12.2020 | eingefügt | RO/AGS 2021-022, 2021-023 |
+| Titel T4 | 12.09.2024 | 01.01.2024 | eingefügt | RO/AGS 2024-152 |
+| Art. T4-1 | 12.09.2024 | 01.01.2024 | eingefügt | RO/AGS 2024-152 |

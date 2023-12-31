@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "fr"
-version: "2023-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/3233/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/3443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la gestion et le contrôle administratifs et financiers du canton
 
 (LGCAF)
 
-du 24.06.1980 (état 01.09.2023)
+du 24.06.1980 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -399,6 +399,12 @@ arrête:
 
 <sup>3</sup> Les prélèvements sur le fonds sont autorisés au moment de l'établissement du compte à hauteur maximale du manque de recettes fiscales et de recettes fédérales non affectées par rapport au budget. Les prélèvements sont également autorisés au moment de l'élaboration du budget lorsque ces recettes sont en diminution marquée par rapport au budget et au compte précédents.
 
+<sup>3<sup>bis</sup></sup> Les prélèvements sur le fonds de compensation des fluctuations de recettes sont autorisés selon les modalités suivantes pour compenser les effets de la modification du 12 septembre 2024 de la loi fiscale sur les finances cantonales: \*
+
+- a) les prélèvements sont autorisés au moment de l’élaboration du budget, à hauteur maximale du coût des mesures fiscales décidées et de manière dégressive;
+- b) au moment de l’établissement du compte, le prélèvement intervient à hauteur maximale de l’excédent de charges ou de l’insuffisance de financement;
+- c) le Conseil d'Etat est compétent pour fixer par arrêté les modalités d’application.
+
 <sup>4</sup> La fortune du fonds, en tant que fortune affectée, ne porte pas d'intérêts. Le fonds ne peut pas être négatif et son avoir est limité au maximum à 10 pour cent des recettes fiscales et des recettes fédérales non affectées.
 
 ###### Art. 22c \* Fonds CPVAL
@@ -766,6 +772,12 @@ arrête:
 
 <sup>4</sup> Le Conseil d'Etat est compétent pour fixer par décision les secteurs soutenus, les conditions d'octroi spécifiques au secteur et les bénéficiaires des aides financières cantonales.
 
+# T4 Disposition transitoire de la modification du 12.09.2024 \*
+
+###### Art. T4-1 \*
+
+<sup>1</sup> L'article 22b alinéa 3bis est applicable pendant 3 ans à compter de son entrée en vigueur.
+
 RCV RO/AGS 1980 f 9, 22 | d 11, 24
 
 # Tableau des modifications par date de décision
@@ -1012,6 +1024,9 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | 13.11.2020 | 31.12.2020 | Titre T3 | introduit | RO/AGS 2021-022, 2021-023 |
 | 13.11.2020 | 31.12.2020 | Art. T3-1 | introduit | RO/AGS 2021-022, 2021-023 |
 | 15.03.2023 | 01.09.2023 | Art. 45a | introduit | RO/AGS 2023-091 |
+| 12.09.2024 | 01.01.2024 | Art. 22b al. 3<sup>bis</sup> | introduit | RO/AGS 2024-152 |
+| 12.09.2024 | 01.01.2024 | Titre T4 | introduit | RO/AGS 2024-152 |
+| 12.09.2024 | 01.01.2024 | Art. T4-1 | introduit | RO/AGS 2024-152 |
 
 # Tableau des modifications par disposition
 
@@ -1166,6 +1181,7 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 22b | 16.12.2014 | 01.01.2015 | introduit | BO/Abl. 4/2015 |
 | Art. 22b | 11.11.2016 | 01.09.2017 | titre modifié | BO/Abl. 49/2016, 26/2017 |
 | Art. 22b al. 1 | 11.11.2016 | 01.09.2017 | modifié | BO/Abl. 49/2016, 26/2017 |
+| Art. 22b al. 3<sup>bis</sup> | 12.09.2024 | 01.01.2024 | introduit | RO/AGS 2024-152 |
 | Art. 22c | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
 | Art. 22d | 13.11.2020 | 31.12.2020 | introduit | RO/AGS 2021-022, 2021-023 |
 | Titre 1.4 | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
@@ -1257,3 +1273,5 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. T2-1 | 11.11.2016 | 01.09.2017 | introduit | BO/Abl. 49/2016, 26/2017 |
 | Titre T3 | 13.11.2020 | 31.12.2020 | introduit | RO/AGS 2021-022, 2021-023 |
 | Art. T3-1 | 13.11.2020 | 31.12.2020 | introduit | RO/AGS 2021-022, 2021-023 |
+| Titre T4 | 12.09.2024 | 01.01.2024 | introduit | RO/AGS 2024-152 |
+| Art. T4-1 | 12.09.2024 | 01.01.2024 | introduit | RO/AGS 2024-152 |
