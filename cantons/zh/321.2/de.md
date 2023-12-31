@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/321.2-119.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/321.2-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -149,17 +149,44 @@ Verursachen von störendem Lärm durch Bauarbeiten zwischen 19.00 und 7.00 Uhr (
 - c. Verstoss gegen das Fütterungsverbot von § 18 des Kantonalen Jagdgesetzes vom 1. Februar 2021[^19] Fr. 200
 - d. Verstoss gegen die kantonalrechtlichen Bestimmungen über die Verwendung von Waffen und Munition Fr. 100
 
-# Anhang 2[^20] Weitere Organe (§ 5)
+# 10.[^20] Gesetz über den Personentransport mit Taxis und Limousinen vom 25. März 2019[^21]:
 
-|  | Bundesgesetz vom 1. Juli 1966<br>über den Natur- und Heimatschutz | Bundesgesetz vom 4. Oktober 1991<br>über den Wald | Bundesgesetz vom 20. Juni 1986<br>über die Jagd und den Schutz wild-<br>lebender Säugetiere und Vögel | Bundesgesetz vom 21. Juni 1991<br>über die Fischerei | Gesetz über die Fischerei<br>vom 5. Dezember 1976 | Gesetz über das Meldewesen und<br>die Einwohnerregister vom 11. Mai 2015 | Hundegesetz vom 14. April 2008,<br>§ 11 Abs. 1 lit. e | Verordnung zum Gastgewerbegesetz<br>vom 16. Juli 1997 | Kantonale Jagdverordnung<br>vom 5. Oktober 2022 |
-|---|---|---|---|---|---|---|---|---|---|
-| Jagdliche Revieraufsicht | X | X | X |  |  |  | X |  | X |
-| Naturschutz- und Reservats-<br>aufsicht (Rangerinnen und<br>Ranger) | X | X | X | X | X |  | X |  | X |
-| Staats- und Revierförsterin-<br>nen und -förster |  | X |  |  |  |  |  |  |  |
-| Wildhüterinnen und -hüter | X | X | X | X | X |  | X |  | X |
-| Fischereiaufseherinnen und<br>-aufseher | X | X | X | X | X |  | X |  | X |
-| Mit der Führung des<br>Einwohner registers betraute<br>Personen der Gemeinden |  |  |  |  |  | X |  |  |  |
-| Polizeistundenkontrolleurin-<br>nen und -kontrolleure der<br>Gemeinden |  |  |  |  |  |  |  | X |  |
+- a. Ausführen von Taxidiensten ohne, mit einem defekten oder mit einem vorschriftswidrigen Taxameter (§ 4 Abs. 1 lit. b) Fr. 100
+- b. Unterlassen der rechtzeitigen Überprüfung des Taxameters bei einer offiziellen Montagestelle (§ 6 Abs. 2) Fr. 80
+- c. Nichtmitführen des Taxameter-Prüfberichts (§ 6 Abs. 2) Fr. 40
+- d. Verwenden einer vorschriftswidrigen Taxilampe (§ 7) Fr. 80
+- e. Nichtanbringen oder ungenügende Sicht- und Lesbarkeit des Taxiausweises (§ 8 Abs. 2) Fr. 40
+- f. Unerlaubtes Verweigern einer Taxifahrt (§ 9 Abs. 1) Fr. 100
+- g. Missachten der freien Taxiwahl (§ 10) Fr. 100
+- h. Nichtmitführen oder Nichtvorweisen einer Bestellbestätigung oder einer Quittungskopie mit Zeitangabe beim Ausführen von Taxidiensten (§ 12) Fr. 150
+- i. Verletzung der Meldepflichten bei Limousinen-diensten (§ 15) Fr. 80
+- j. Nichtmitführen oder Nichtvorweisen der zur Berufsausübung notwendigen Bewilligungen (Taxiausweis, Taxifahrzeugbewilligung und Zusatzbewilligung) (§ 17) Fr. 40
+
+# 11.[^20] Verordnung über den Personentransport mit Taxis und Limousinen vom 24. Mai 2023[^22]:
+
+- a. Unterlassenes oder unvollständiges Angeben von Verfehlungen im Zusammenhang mit der Berufsausübung im Taxigewerbe (§ 4 Abs. 1 lit. f) Fr. 100
+- b. Verletzung der Meldepflichten (§ 11) Fr. 40
+- c. Missachten der Vorschriften zur Struktur und Bekanntgabe des Tarifs (§§ 12 und 13) Fr. 80
+- d. Ausführen von Taxidiensten zu einem anderen als dem vereinbarten oder am oder im Fahrzeug angeschriebenen Tarif (§ 13 Abs. 1 und 2 sowie § 14 Abs. 1) Fr. 100
+- e. Ungenügende Sicht- und Lesbarkeit des Taxameters (§ 14 Abs. 3) Fr. 100
+- f. Ausführen von Taxidiensten ohne Taxilampe (§ 16 Abs. 1) Fr. 80
+- g. [^23] Nichtausschalten der Taxilampe bei Privatfahrten oder beim Parkieren auf einem öffentlichen Parkplatz in Sichtweite eines Taxistandplatzes (§ 16 Abs. 2) Fr. 100
+- h. Anwerben von Fahrgästen für Taxi- oder Limousinendienste durch Zurufe, Winken oder auf ähnliche Weise (§ 17 Abs. 1 und § 20) Fr. 80
+- i. [^23] Abstellen von Taxis oder Limousinen auf öffentlichen Parkplätzen in Sichtweite von Taxistandplätzen, um auf Fahrgäste oder Fahrgastaufträge zu warten (§ 17 Abs. 2 und § 20) Fr. 80
+- j. Nichtanbringen oder vorschriftswidriges Anbringen der Plakette (§ 19 Abs. 2) Fr. 80
+
+# Anhang 2[^24] Weitere Organe (§ 5)
+
+|  | Bundesgesetz vom 1. Juli 1966<br>über den Natur- und Heimatschutz | Bundesgesetz vom 4. Oktober 1991<br>über den Wald | Bundesgesetz vom 20. Juni 1986<br>über die Jagd und den Schutz wild lebender<br>Säugetiere und Vögel | Bundesgesetz vom 21. Juni 1991<br>über die Fischerei | Gesetz über die Fischerei<br>vom 5. Dezember 1976 | Gesetz über das Meldewesen und<br>die Einwohnerregister vom 11. Mai 2015 | Hundegesetz vom 14. April 2008,<br>§ 11 Abs. 1 lit. e | Verordnung zum Gastgewerbegesetz<br>vom 16. Juli 1997 | Kantonale Jagdverordnung<br>vom 5. Oktober 2022 | Gesetz über den Personentransport mit<br>Taxis und Limousinen vom 25. März 2019 | Verordnung über den Personentransport<br>mit Taxis und Limousinen vom 24. Mai 2023 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Jagdliche Revieraufsicht | X | X | X |  |  |  | X |  | X |  |  |
+| Naturschutz- und Reservats-<br>aufsicht (Rangerinnen und<br>Ranger) | X | X | X | X | X |  | X |  | X |  |  |
+| Staats- und Revierförsterin-<br>nen und -förster |  | X |  |  |  |  |  |  |  |  |  |
+| Wildhüterinnen und -hüter | X | X | X | X | X |  | X |  | X |  |  |
+| Fischereiaufseherinnen und<br>-aufseher | X | X | X | X | X |  | X |  | X |  |  |
+| Mit der Führung des Einwohner registers betraute<br>Personen der Gemeinden |  |  |  |  |  | X |  |  |  |  |  |
+| Polizeistundenkontrolleurin-<br>nen und -kontrolleure der<br>Gemeinden |  |  |  |  |  |  |  | X |  |  |  |
+| Mit dem Vollzug des Taxi- und Limousinenwesens betraute Personen des Amtes<br>für Mobilität |  |  |  |  |  |  |  |  |  | X | X |
 
 [^1]: OS 74, 596; Begründung siehe ABl 2019-12-13.
 [^2]: Inkrafttreten: 1. Januar 2020.
@@ -180,4 +207,9 @@ Verursachen von störendem Lärm durch Bauarbeiten zwischen 19.00 und 7.00 Uhr (
 [^17]: LS 935.12.
 [^18]: LS 922.11.
 [^19]: LS 922.1.
-[^20]: Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 633; ABl 2022-11-04). In Kraft seit 1. Januar 2023.
+[^20]: Eingefügt durch RRB vom 24. Mai 2023 (OS 78, 528; ABl 2023-06-09). In Kraft seit 1. Januar 2024 (ABl 2023-09-29).
+[^21]: LS 935.51.
+[^22]: LS 935.511.
+[^23]: Noch nicht in Kraft.
+[^24]: Fassung gemäss RRB vom 24. Mai 2023 (OS 78, 528; ABl 2023-06-09). In Kraft seit 1. Januar 2024 (ABl 2023-09-29).
+[^25]: Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 633; ABl 2022-11-04). In Kraft seit 1. Januar 2023.
