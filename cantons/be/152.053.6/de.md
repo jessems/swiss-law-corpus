@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.6"
 title: "Reglement über die Berechtigungen der Gerichtsbehörden und der Staatsanwaltschaft für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2023-01-23"
-source: "https://www.lexfind.ch/tolv/225255/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33868"
 format: "pdf"
 ---
@@ -17,15 +17,14 @@ Reglement
 über die Berechtigungen der Gerichtsbehörden und der
 Staatsanwaltschaft für die zentralen Personendatensammlungen * (PDS
 R JUS)
-vom 24.02.2022 (Stand 23.01.2023)
+vom 24.02.2022 (Stand 01.01.2024)
 
 Die Justizleitung des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
 18 Absatz 1 der Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V)2) und Artikel 11 Absatz 1 der Verordnung vom
 20. Januar 2021 über die Zentrale Personenverwaltung (ZPV V)3),
 beschliesst:
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Dieses Reglement regelt die Antrags- und Zugriffsrechte sowie den Zugriff
 über Systeme auf zentrale Personendatensammlungen nach Artikel 4 Absatz 1
@@ -34,12 +33,13 @@ Buchstabe b PDSG.
 
 Es beinhaltet die Berechtigungsregeln der Gerichtsbehörden und der Staatsanwaltschaft für die Gemeinderegistersysteme-Plattform (GERES-Plattform)
 und die Zentrale Personenverwaltung (ZPV) nach Artikel 18 GERES V und Artikel 11 ZPV V.
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Dieses Reglement gilt für die Gerichtsbehörden und die Staatsanwaltschaft
 sowie für Beauftragte, die im Auftrag der Behörde Personendaten bearbeiten
-(Art. 16 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] 4)).
+(Art. 16 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG]4)).
+
+1)
 
 BSG 152.05
 BSG 152.051
@@ -49,18 +49,17 @@ BSG 152.052
 BSG 152.04
 * Änderungstabellen am Schluss des Erlasses
 22-023
-1)
 2)
 
 152.053.6
 
 2
 
+2
+
 Die berechtigten Organisationseinheiten, Funktionen und Systeme sowie die
 Funktionen, welche einen Antrag zur Errichtung eines Benutzerkontos stellen
 dürfen, werden pro zentrale Personendatensammlung in den nachfolgend genannten Anhängen aufgeführt:
-2
-
 a
 b
 
@@ -69,8 +68,7 @@ ZPV im Anhang 2.
 3
 Die Benutzerkonten der berechtigten Organisationseinheiten, Funktionen und
 Systeme werden anhand der Anhänge 1 und 2 erstellt.
-Art. 3
-Inkrafttreten
+Art. 3 Inkrafttreten
 1
 Dieses Reglement tritt am 1. März 2022 in Kraft.
 
@@ -100,9 +98,21 @@ Erlass
 Erlasstitel
 Anhang 1
 
+09.11.2023
+09.11.2023
+
+01.01.2024
+01.01.2024
+
+Anhang 1
+Anhang 2
+
 Änderung
 Erstfassung
 geändert
+Name und Inhalt
+geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 
@@ -110,6 +120,8 @@ BAG-Fundstelle
 22-023
 22-103
 22-103
+23-093
+23-093
 
 152.053.6
 
@@ -131,9 +143,21 @@ Inkrafttreten
 23.01.2023
 23.01.2023
 
+Anhang 1
+Anhang 2
+
+09.11.2023
+09.11.2023
+
+01.01.2024
+01.01.2024
+
 Änderung
 Erstfassung
 geändert
+Name und Inhalt
+geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 
@@ -141,6 +165,8 @@ BAG-Fundstelle
 22-023
 22-103
 22-103
+23-093
+23-093
 
 1
 
@@ -190,7 +216,7 @@ Basisprofil
 
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 
-(Stand 23.01.2023)
+(Stand 01.01.2024)
 
 Berechtigungsregeln der JUS für die GERES-Plattform
 
@@ -323,13 +349,15 @@ Alle
 -
 
 Staatsanwältinnen und Staatsanwälte
-Jugendanwältinnen und Jugendanwälte
-Assistentinnen und Assistenten aller Abteilungen
-Juristische Sekretärinnen und juristische Sekretäre
-Mitarbeiterinnen und Mitarbeiter der Kanzleien aller
+Assistenzstaatsanwältinnen und Assistenzstaatsanwälte
+- Jugendanwältinnen und Jugendanwälte
+- Assistenzjugendanwältinnen und Assistenzjugendanwälte
+- Assistentinnen und Assistenten aller Abteilungen
+- Juristische Sekretärinnen und juristische Sekretäre
+- Mitarbeiterinnen und Mitarbeiter der Kanzleien aller
+X
 Abteilungen
-- Mitarbeiterinnen und Mitarbeiter Registratur und Straf- X
-befehl (Junior, Master, Senior)
+- Mitarbeiterinnen und Mitarbeiter Registratur und Strafbefehl (Junior, Master, Senior)
 - Kaufmännische Auszubildende (Lernende, WMSPraktikantinnen und -praktikanten)
 Zweck: Abklärung und Kontrolle von Personalien im Vorverfahren, Hauptverfahren und Vollzug gemäss StPO1
 und JStPO2
@@ -362,8 +390,9 @@ Datum Stellungnahme
 23.01.2023
 20.10.2022
 
-Standardprofil 5: Ausländerrecht
-Standardprofil 6: ZEMIS-Nummer
+01.01.2024
+10.10.2023
+
 Standardprofil 7: ES-Massnahmen
 Standardprofil 8: KS-Massnahmen
 Standardprofil 9: Eltern- / Kindbeziehungen
@@ -386,14 +415,20 @@ Zweck: Eintragung von Urteilen und Strafbefehlen im
 X
 X
 X
+X
+X
 Strafregister
 Antragsrecht Koordinationsstelle Strafregister und DNA:
-- Leiterin oder Leiter der Stabsstelle für Ressourcen der Justizleitung
+- Leiterin oder Leiter der Stabsstelle für Ressourcen der Justizverwaltungsleitung
 - Leiterin oder Leiter der Koordinationsstelle Strafregister und DNA
 
-Standardprofil 4: Bevölkerungsbewegung
+Standardprofil 6: ZEMIS-Nummer
 
 3 Koordinationsstelle Strafregister und DNA
+
+Standardprofil 5: Ausländerrecht
+
+Standardprofil 4: Bevölkerungsbewegung
 
 Standardprofil 3: Zivilstandsangaben
 
@@ -406,8 +441,6 @@ Basisprofil
 5
 152.053.6-A1
 
-X
-X
 X
 ---X
 ----5J.
@@ -424,7 +457,7 @@ Alle
 152.053.6-A2
 
 Anhang 2 zu Artikel 2 Absatz 2 Buchstabe b
-(Stand 01.03.2022)
+(Stand 01.01.2024)
 
 Berechtigungsregeln der JUS für das Zentrale Personenverzeichnis ZPV
 ZPV-Profile nach Anhang 1 ZPV V1
@@ -461,7 +494,13 @@ ZPV-Profile nach Anhang 1 ZPV V1
 
 --
 
---
+Alle Mitarbeiterinnen und Mitarbeiter
+Zweck: Eintreibung finanzieller Leistungen
+X
+---X
+---Antragsrecht:
+- Leiterin oder Leiter der Stabsstelle für Ressourcen der Justizverwaltungsleitung
+- Leiterin oder Leiter des Busseninkassos
 
 --
 
@@ -471,40 +510,30 @@ ZPV-Profile nach Anhang 1 ZPV V1
 - Richterinnen und Richter
 - Gerichtsschreiberinnen und Gerichtsschreiber
 - Generalsekretärin oder Generalsekretär
-- Sekretariatsmitarbeiterinnen und mitarbeiter
+- Sekretariatsmitarbeiterinnen und -mitarbeiter
 Zweck: Abrufen von aktuellen und vollständigen Personendaten für die Arbeit
+des Gerichts
 X
 ---X
---des Gerichts
-Antragsrecht:
+--Antragsrecht:
 - Mitglieder der Geschäftsleitung des Verwaltungsgerichts
 - Informatikbeauftragte oder Informatikbeauftragter des Verwaltungsgerichts
 2 Steuerrekurskommission
 - Richterinnen und Richter
 - Gerichtsschreiberinnen und Gerichtsschreiber
-- Sekretariatsmitarbeiterinnen und mitarbeiter
+- Sekretariatsmitarbeiterinnen und -mitarbeiter
 Zweck: Abrufen von aktuellen und vollständigen Personendaten für die Arbeit
+der Steuerrekurskommission
 X
 ---X
---der Steuerrekurskommission
-Antragsrecht:
+--Antragsrecht:
 - Mitglieder der Geschäftsleitung des Verwaltungsgerichts
 - Informatikbeauftragte oder Informatikbeauftragter des Verwaltungsgerichts
 3 Busseninkasso
-Alle Mitarbeiterinnen und Mitarbeiter
-Zweck: Eintreibung finanzieller LeistunX
----X
-gen
-Antragsrecht:
-- Leiterin oder Leiter der Stabsstelle für Ressourcen der Justizleitung
-- Leiterin oder Leiter des Busseninkassos
+
 1
 
 BSG 152.052
-
---
-
---
 
 2
 
@@ -518,3 +547,7 @@ Datum Stellungnahme
 01.03.2022
 
 17.02.2022
+
+01.01.2024
+
+10.10.2023
