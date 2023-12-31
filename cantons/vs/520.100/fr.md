@@ -1,59 +1,55 @@
 ---
 jurisdiction: "VS"
 number: "520.100"
-title: "Ausführungsverordnung zum Gesetz über den Zivilschutz"
+title: "Verordnung zum Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/520.100/versions/2424/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.100/versions/3299/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19131"
 format: "lexwork"
 ---
 
 520.100
 
-Ordonnance<br>d'exécution de la loi sur la protection civile
+Ordonnance<br>de la loi d'application de la législation fédérale sur la protection civile \*
 
-(OPCi)
+(OLALPCi)
 
-du 26.01.2011 (état 01.01.2012)
+du 26.01.2011 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l’article 57 alinéa 1 de la Constitution cantonale;
 
-vu l’article 89 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
+vu l’article 89 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
 
-vu l'article 54 de la loi cantonale sur la protection civile du 10 septembre 2010 (LPCi);
+vu l'article 54 de la loi d'application de la législation fédérale sur la protection civile du 10 septembre 2010 (LALPCi);
 
-vu l'ordonnance fédérale sur la protection civile du 5 décembre 2003;
-
-vu l'ordonnance fédérale sur les interventions de la protection civile en faveur de la collectivité du 6 juin 2008;
-
-vu l'ordonnance fédérale concernant les fonctions, les grades et la solde dans la protection civile du 9 décembre 2003;
+vu l'ordonnance fédérale sur la protection civile du 11 novembre 2020 (OPCi);
 
 vu les instructions émises par la Confédération dans le domaine de la protection civile;
 
-vu la loi sur les communes du 5 février 2004;
+vu la loi sur les communes du 5 février 2004 (LCo);
 
-sur la proposition du Département de la sécurité, des affaires sociales et de l'intégration,
+sur la proposition du département en charge de la sécurité, \*
 
-arrête:
+ordonne:
 
 # 1 Dispositions générales et autorités compétentes
 
 ###### Art. 1 But
 
-<sup>1</sup> La présente ordonnance a pour but de préciser et compléter les dispositions de la loi cantonale sur la protection civile du 10 septembre 2010 (ci-après: la loi).
+<sup>1</sup> La présente ordonnance a pour but de préciser et compléter les dispositions de la loi d'application de la législation fédérale sur la protection civile (ci-après: la loi). \*
 
-###### Art. 2 Exécution des tâches (art. 5, 6 LPCi)
+###### Art. 2 Exécution des tâches (art. 5 und 6 LALPCi) \*
 
 <sup>1</sup> Le département en charge de la sécurité exerce ses tâches de conduite, de coordination et de surveillance de la protection civile par l'intermédiaire du service dont dépend la protection civile (ci-après: le service).
 
 <sup>2</sup> Le service exerce notamment ses tâches par l'intermédiaire de l'office cantonal de la protection civile (ci-après: l'office).
 
-<sup>3</sup> La compétence de conclure des mandats de prestations avec les communes sièges des OPC appartient au département. Le service participe, conformément aux indications du département et aux directives du Conseil d'Etat, à la préparation des mandats de prestations et des plans de réalisation.
+<sup>3</sup> … \*
 
-<sup>4</sup> La compétence de conclure les avenants aux mandats de prestations conclus avec les communes sièges des OPC peut être déléguée au service.
+<sup>4</sup> … \*
 
 <sup>5</sup> Le département en charge de la santé, par l'intermédiaire du service de la santé publique, d'entente avec le service, est compétent pour prendre les mesures incombant à l'Etat en matière de constructions du service sanitaire.
 
@@ -61,141 +57,137 @@ arrête:
 
 <sup>1</sup> Dans les cas courants et par délégation de compétence, l'information publique en cas d'intervention de la protection civile relève du service.
 
-<sup>2</sup> L'information en situation particulière et extraordinaire est réglée par la législation sur l'organisation en cas de catastrophes et de situations extraordinaires.
+<sup>2</sup> L'information en situation particulière et extraordinaire est réglée par la législation sur la protection de la population et la gestion des situations particulières et extraordinaires. \*
 
-# 2 Organisations de protection civile
+# 2 Organisation de la protection civile \*
 
-###### Art. 4 Zones d'intervention (art. 8 LPCi)
+###### Art. 3a \* Bases des arrondissements (art. 8 LALPCi)
 
-<sup>1</sup> En vue de garantir des engagements de proximité et une coordination des moyens à l'échelon local, chaque organisation de protection civile (ci-après: OPC) est divisée en zones d'intervention.
+<sup>1</sup> Les bases des arrondissements sont à:
+
+- a) Brigue et Viège, pour le Haut-Valais;
+- b) Sierre, pour le Valais central;
+- c) Martigny et Monthey pour le Bas-Valais.
+
+###### Art. 4 Zones d'intervention (art. 8 LALPCi) \*
+
+<sup>1</sup> En vue de garantir des engagements de proximité et une coordination des moyens à l'échelon local, chaque arrondissement est divisé en zones d'intervention. \*
 
 <sup>2</sup> Les critères suivants sont notamment pris en considération dans la délimitation des zones d'intervention:
 
 - a) un organe de conduite communal ou intercommunal constitué ou en cours de constitution;
 - b) le résultat de l'analyse des risques et des dangers dans la région considérée;
-- c) l'existence d'un centre de secours incendie de type B;
+- c) \* …
 - d) l'existence de postes de commandement régionaux;
 - e) la population résidente permanente, le nombre de lits touristiques et les axes de circulation.
 
-###### Art. 5 Structure et effectifs réglementaires (art. 8 LPCi)
+###### Art. 5 Structure et effectifs réglementaires (art. 8 LALPCi) \*
 
-<sup>1</sup> Les deux types d'OPC ci-après sont constitués:
+<sup>1</sup> Chaque arrondissement est doté de maximum 900 personnes astreintes à servir dans la protection civile. \*
 
-- a) l'OPC de type A, dotée de maximum 600 personnes astreintes à servir dans la protection civile;
-- b) l'OPC de type B, dotée de maximum 450 personnes astreintes à servir dans la protection civile.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Les OPC de Viège, de Sion et de Martigny constituent des organisations de type A.
+<sup>2</sup> … \*
 
-<sup>3</sup> Les OPC de Brigue-Glis, de Sierre et de Monthey constituent des organisations de type B.
+<sup>3</sup> … \*
 
-<sup>4</sup> Chaque OPC comprend au moins un groupe d'intervention rapide (ci-après: GIR), prêt à appuyer les autres partenaires de la protection de la population en l'espace d'une à quatre heures.
+<sup>4</sup> Chaque arrondissement comprend au moins un groupe d'intervention rapide (GIR), prêt à appuyer les autres partenaires de la protection de la population en l'espace d'une à 4 heures. \*
 
 <sup>5</sup> Le service précise, par voie de directives, les effectifs réglementaires nécessaires à chaque organisation ainsi que leur structure organisationnelle.
 
-###### Art. 6 Mission (art. 3 LPCi)
+###### Art. 6 Mission (art. 3 LALPCi) \*
 
-<sup>1</sup> Chaque OPC est chargée de planifier, gérer et diriger l'engagement des formations de protection civile en cas de situation ordinaire, particulière et extraordinaire, conformément aux principes arrêtés dans le mandat de prestations.
+<sup>1</sup> Chaque arrondissement est chargé de planifier, gérer et diriger l'engagement des formations de protection civile en cas de situation ordinaire, particulière et extraordinaire. \*
 
-<sup>2</sup> Chaque OPC est tenue d'appuyer les autres organisations partenaires mentionnées à l'article 3 de la loi fédérale sur la protection de la population et sur la protection civile.
+<sup>2</sup> Chaque arrondissement est tenu d'appuyer les autres organisations partenaires mentionnées à l'article 3 de la loi fédérale sur la protection de la population et sur la protection civile. \*
 
-# 3 Commission de l'OPC
+# 3 Commission cantonale \*
 
-###### Art. 7 Composition de la commission de l'OPC (art. 10 LPCi)
+###### Art. 7 Composition de la commission cantonale (art. 10 LALPCi) \*
 
-<sup>1</sup> Le Conseil d'Etat nomme au début de chaque période administrative communale une commission par OPC.
+<sup>1</sup> Le Conseil d'Etat nomme au début de chaque période administrative une commission cantonale. \*
 
-<sup>2</sup> Le chef de service ou le chef de l'office siègent au sein des commissions.
+<sup>2</sup> Le chef de service et le chef de l'office siègent au sein de la commission. \*
 
-<sup>3</sup> Peuvent être invités à assister aux séances de la commission de l'OPC, avec voix consultative, le commandant de la protection civile ou son suppléant, des représentants des administrations cantonale et communales ou des experts.
+<sup>3</sup> Peuvent être invités à assister aux séances de la commission, avec voix consultative, les commandants de la protection civile ou leurs suppléants, des représentants des administrations cantonale et communales ou des experts. \*
 
-<sup>4</sup> La commission de l'OPC désigne en son sein un président et un secrétaire.
+<sup>4</sup> La commission désigne en son sein un président et un secrétaire. \*
 
 <sup>5</sup> Le soutien juridique et administratif est assuré par le service.
 
-###### Art. 8 Attributions (art. 10 LPCi)
+###### Art. 8 Attributions (art. 10 LALPCi) \*
 
-<sup>1</sup> Chaque commission donne son préavis au service, lorsqu'elle en est requise, en particulier sur:
+<sup>1</sup> La commission donne son préavis au service, lorsqu'elle en est requise, en particulier sur: \*
 
-- a) la nomination du personnel professionnel de l'OPC;
-- b) le budget de l'OPC;
-- c) les options importantes en matière de politique de sécurité au sein de l'OPC;
+- a) \* …
+- b) \* …
+- c) \* les options importantes en matière de politique de sécurité au sein des arrondissements;
 - d) toute autre question technique ou d'intérêt général.
 
-<sup>2</sup> Chaque commission peut formuler à la direction de l'OPC des demandes d'interventions de la protection civile en faveur de la collectivité.
+<sup>2</sup> … \*
 
-<sup>3</sup> Chaque commission est régulièrement tenue informée par le commandant des activités de l'OPC.
+<sup>3</sup> La commission est annuellement informée par les commandants des activités des arrondissements. \*
 
-<sup>4</sup> Chaque commission peut demander à être entendue sur les points énoncés à l'alinéa 1 ou formuler toute proposition qui lui paraît pertinente.
+<sup>4</sup> La commission peut demander à être entendue sur les points énoncés à l'alinéa 1 ou formuler toute proposition qui lui paraît pertinente. \*
 
-###### Art. 9 Fonctionnement (art. 10 LPCi)
+###### Art. 9 Fonctionnement (art. 10 LALPCi) \*
 
-<sup>1</sup> Les décisions, préavis et propositions des commissions sont adoptés à la majorité des membres présents.
+<sup>1</sup> Les préavis et propositions de la commission sont adoptés à la majorité des membres présents. \*
 
-<sup>2</sup> Si les circonstances l'exigent, les commissions peuvent être consultées par voie de correspondance postale ou électronique.
+<sup>2</sup> Si les circonstances l'exigent, la commission peut être consultée par voie de correspondance postale ou électronique. \*
 
-<sup>3</sup> Chaque commission se réunit au moins une fois l'an. Celle-ci tient lieu de rapport.
+<sup>3</sup> La commission se réunit au moins une fois l'an. Celle-ci tient lieu de rapport. \*
 
-<sup>4</sup> Les frais afférents au fonctionnement des commissions sont couverts par le budget ordinaire des OPC concernées.
+<sup>4</sup> Les membres externes à l'administration cantonale sont indemnisés pour leur présence et leurs frais de déplacements conformément à l'arrêté sur les indemnités de commissions. \*
 
-<sup>5</sup> Pour le surplus, le département édicte les directives nécessaires à l'organisation et au fonctionnement des commissions.
+<sup>5</sup> Pour le surplus, le département édicte les directives nécessaires à l'organisation et au fonctionnement de la commission. \*
 
 # 4 Personnel de la protection civile
 
-###### Art. 10 Annonce aux centres de recrutement (art. 11 LPCi)
+###### Art. 10 Annonce aux centres de recrutement (art. 11 LALPCi) \*
 
 <sup>1</sup> L'office annonce annuellement aux commandants des centres de recrutement le nombre de personnes astreintes nécessaires par fonction de base ainsi que la période et le lieu de l'instruction de base.
 
-###### Art. 11 Incorporation des personnes astreintes (art. 11 LPCi)
+###### Art. 11 Incorporation des personnes astreintes (art. 11 LALPCi) \*
 
 <sup>1</sup> A l'issue de l'instruction de base, l'office procède à l'incorporation de la personne astreinte.
 
-<sup>2</sup> L'OPC procède à l'incorporation dans les différentes sections.
+<sup>2</sup> L'arrondissement procède à l'incorporation dans les différentes sections. \*
 
 <sup>3</sup> Pour le surplus, l'article 11 alinéa 3 de la loi demeure réservé.
 
-###### Art. 12 Personnel de réserve, conditions et compétence (art. 11 LPCi)
+###### Art. 12 \* …
 
-<sup>1</sup> En principe, les personnes astreintes sont incorporées dans le personnel de réserve lorsque l'effectif réglementaire est atteint.
-
-<sup>2</sup> La personne astreinte qui n'a pas suivi d'instruction de base lorsqu'elle a atteint l'âge de 26 ans révolus est incorporée dans le personnel de réserve.
-
-<sup>3</sup> La personne qui n'obtient pas les qualifications requises à la fin de son instruction de base ou dont le comportement aura perturbé le bon déroulement des services de protection civile peut aussi être incorporée dans le personnel de réserve.
-
-<sup>4</sup> Le personnel de réserve non instruit ne peut pas être convoqué à des interventions et à des cours de répétition.
-
-<sup>5</sup> Le personnel de réserve instruit peut être convoqué à des interventions en situation particulière et extraordinaire.
-
-<sup>6</sup> L'office est compétent pour incorporer des personnes astreintes dans le personnel de réserve.
-
-###### Art. 13 Volontariat - Procédure (art. 12 LPCi)
+###### Art. 13 Volontariat a) Procédure (art. 12 LALPCi) \*
 
 <sup>1</sup> La personne qui désire s'engager à titre volontaire dans la protection civile fait parvenir une demande écrite au commandant de la protection civile de son lieu de domicile, au moyen du formulaire prévu à cet effet.
 
 <sup>2</sup> Le commandant transmet la requête à l'office, accompagnée de son préavis.
 
-<sup>3</sup> L'office décide de l'admission du volontaire, sous réserve de la décision d'aptitude rendue en vertu de l'ordonnance fédérale sur le recrutement.
+<sup>3</sup> L'office décide de l'admission du volontaire, sous réserve de la décision d'aptitude rendue en vertu de l'ordonnance fédérale sur les obligations militaires. \*
 
 <sup>4</sup> Le volontaire, dont la demande d'admission est acceptée et s'il est soumis au recrutement, reçoit les informations nécessaires en matière de recrutement par l'office en charge des affaires militaires.
 
-###### Art. 14 Volontariat - Durée (art. 12 LPCi)
+###### Art. 14 b) Durée (art. 12 LALPCi) \*
 
-<sup>1</sup> La durée minimale du volontariat est de trois ans.
+<sup>1</sup> La durée minimale du volontariat est de 3 ans. \*
 
 <sup>2</sup> A l'issue de ce délai, le volontariat est renouvelé tacitement d'année en année jusqu'à ce que la personne atteint l'âge de 50 ans révolus et pour autant qu'aucune demande écrite de libération n'ait été formulée.
 
-<sup>3</sup> La demande de libération doit parvenir à l'office au plus tard trois mois avant la fin de l'engagement convenu.
+<sup>3</sup> La demande de libération doit parvenir à l'office au plus tard 3 mois avant la fin de l'engagement convenu. \*
 
-###### Art. 15 Libération anticipée (art. 13 LPCi)
+###### Art. 15 Libération anticipée (art. 13 LALPCi) \*
 
-<sup>1</sup> L'office décide de la libération anticipée et de la réintégration dans la protection civile, conformément aux directives fédérales en la matière.
+<sup>1</sup> L'office décide de la libération anticipée et de la réintégration dans la protection civile, conformément à la législation fédérale en la matière. \*
 
 <sup>2</sup> La demande de libération anticipée est adressée par le requérant à l'office au moyen du formulaire prévu à cet effet, accompagné du livret de service de la personne astreinte.
 
-<sup>3</sup> Pour la libération anticipée des sapeurs-pompiers, le préavis de l'office cantonal du feu est requis.
+<sup>3</sup> … \*
 
-<sup>4</sup> Lorsque le motif de libération anticipée a pris fin, le requérant est tenu de l'annoncer à l'office dans les trois mois à compter de la fin du motif de libération.
+<sup>4</sup> Lorsque le motif de libération anticipée a pris fin, le requérant est tenu de l'annoncer à l'office dans les 3 mois à compter de la fin du motif de libération. \*
 
-###### Art. 16 Exemption - Exclusion (art. 14 LPCi)
+###### Art. 16 Exemption - Exclusion (art. 14 LALPCi) \*
 
 <sup>1</sup> L'exemption de la protection civile est prononcée d'office par l'office lorsque les conditions prévues par le droit fédéral sont remplies.
 
@@ -203,19 +195,19 @@ arrête:
 
 <sup>3</sup> Le service décide de l'exclusion ou de la réintégration dans la protection civile, le commandant compétent entendu.
 
-###### Art. 17 Ajournement de service et congés - Compétence (art. 15 LPCi)
+###### Art. 17 Ajournement de service et congés - Compétence (art. 15 LALPCi) \*
 
 <sup>1</sup> L'autorité chargés de convoquer décide des ajournements de service et des congés requis avant le début du service.
 
 <sup>2</sup> Durant le service, la compétence pour accorder les congés et les licenciements administratifs appartient au directeur de cours, respectivement au commandant de la formation engagée.
 
-<sup>3</sup> L'ajournement de service et le congé ne peuvent être octroyés que pour des motifs impérieux. Les dispositions de l'ordonnance fédérale concernant les obligations militaires sont applicables par analogie.
+<sup>3</sup> L'ajournement de service et le congé ne peuvent être octroyés que pour des motifs impérieux. Les dispositions de l'ordonnance fédérale sur les obligations militaires sont applicables par analogie. \*
 
 <sup>4</sup> En cas d'ajournement d'un service d'instruction, l'office fixe le cours de rattrapage à accomplir en principe la même année.
 
 <sup>5</sup> En cas d'ajournement d'un cours de répétition, le commandant fixe le cours de rattrapage à accomplir en principe la même année.
 
-###### Art. 18 Ajournement de service et congés pour des raisons de santé (art. 15 LPCi)
+###### Art. 18 Ajournement de service et congés pour des raisons de santé (art. 15 LALPCi) \*
 
 <sup>1</sup> L'appréciation médicale de l'aptitude à faire service des personnes astreintes est de la compétence:
 
@@ -224,47 +216,41 @@ arrête:
 
 <sup>2</sup> La personne malade ou accidentée qui peut se déplacer doit se présenter à l'entrée en service.
 
-<sup>3</sup> L'ordonnance fédérale concernant l'appréciation médicale des personnes astreintes à servir dans la protection civile est applicable pour le surplus.
+<sup>3</sup> L'ordonnance fédérale sur la protection civile est applicable pour le surplus. \*
 
-###### Art. 19 Grades et conditions de nomination des commandants de la protection civile et personnel professionnel (art. 45 LPCi)
+###### Art. 19 Grades et fonctions \*
 
-<sup>1</sup> La nomination des commandants des OPC est subordonnée aux conditions suivantes:
+<sup>1</sup> … \*
 
-- a) être chef de section dans la protection civile depuis au moins trois ans;
-- b) avoir suivi ou s'engager à suivre la formation fédérale requise au cours de l'année suivant la nomination;
-- c) avoir suivi ou s'engager à suivre la formation fédérale destinée au personnel enseignant à temps partiel de la protection civile au cours de l'année suivant la nomination.
+<sup>2</sup> Le département fixe par voie de décision les grades attribués aux professionnels de la protection civile. \*
 
-<sup>2</sup> Le département fixe par voie de décision les grades attribués aux commandants des OPC.
+<sup>3</sup> … \*
 
-<sup>3</sup> L’échelon de conduite des OPC est constitué d’un maximum de 400 pour cent d’emplois professionnels plein temps.
-
-<sup>4</sup> Le service procède à l'incorporation des personnes astreintes aux diverses fonctions et leur attribue un grade, le commandant entendu. Ceux-ci sont attribués conformément à l'ordonnance fédérale sur les fonctions, les grades et la solde dans la protection civile.
+<sup>4</sup> L'office procède à l'incorporation des personnes astreintes aux diverses fonctions et leur attribue un grade. Ceux-ci sont attribués conformément à l'ordonnance fédérale sur la protection civile. \*
 
 <sup>5</sup> Les cadres ne peuvent être promus qu'après avoir accompli l'instruction nécessaire à l'exercice de leur nouvelle fonction.
 
-<sup>6</sup> Après que l'intéressé ait accompli au moins deux cours de répétition, le service est compétent pour promouvoir les officiers, sous-officiers et soldats de la protection civile au grade supérieur prévu, le commandant entendu.
+<sup>6</sup> Le service est compétent pour promouvoir les officiers, sous-officiers et soldats de la protection civile au grade supérieur prévu, le commandant entendu. \*
 
 # 5 Convocation et tenue des contrôles
 
-###### Art. 20 Convocation en vue d'intervention en situation ordinaire (art. 16, 18 LPCi)
+###### Art. 20 Convocation en vue d'intervention en situation ordinaire (art. 16 et 18 LALPCi) \*
 
-<sup>1</sup> En situation ordinaire, la convocation en la forme écrite doit parvenir aux personnes astreintes au moins six semaines avant le début de l'intervention.
+<sup>1</sup> En situation ordinaire, la convocation en la forme écrite doit parvenir aux personnes astreintes au moins 6 semaines avant le début de l'intervention. \*
 
-<sup>2</sup> La planification annuelle des services d'entretien adressée au personnel affecté à la maintenance des constructions protégées et du matériel vaut convocation. La solde due pour des périodes répétées de service d'au moins deux heures consécutives est versée lors du dernier service effectué dans l'année civile, huit heures ou un reste d'au moins deux heures donnent droit à une solde journalière.
+<sup>2</sup> La planification annuelle des services d'entretien adressée au personnel affecté à la maintenance des constructions protégées et du matériel vaut convocation. La solde due pour des périodes répétées de service d'au moins 2 heures consécutives est versée lors du dernier service effectué dans l'année civile, 8 heures ou un reste d'au moins 2 heures donnent droit à une solde journalière. \*
 
 <sup>3</sup> La convocation des personnes astreintes en vue d'interventions en faveur de la collectivité à l'échelon cantonal, national ou international ordonnée par le canton est adressée par l'office.
 
-<sup>4</sup> La convocation des personnes astreintes en vue d'intervention en faveur de la collectivité à l'échelon régional est adressée par l'OPC concernée.
+<sup>4</sup> La convocation des personnes astreintes en vue d'intervention en faveur de la collectivité à l'échelon régional est adressée par l'arrondissement concerné. \*
 
-<sup>5</sup> La convocation des groupes d'intervention rapide (GIR) peut être ordonnée sans délai par l'office ou par le commandant de l'OPC et est transmise selon les modalités prévues à l'article 22 alinéa 2 de la présente ordonnance.
+<sup>5</sup> La convocation des groupes d'intervention rapide (GIR) peut être ordonnée sans délai par l'office ou par le commandant de l'arrondissement et est transmise selon les modalités prévues à l'article 22 alinéa 2 de la présente ordonnance. \*
 
-###### Art. 21 Interventions en faveur de la collectivité, limitation du nombre de jours de service (art. 18 LPCi)
+###### Art. 21 \* …
 
-<sup>1</sup> Le nombre de jours de service consacrés aux interventions en faveur de la collectivité au niveau cantonal est limité à 14 jours par personne astreinte et par année civile.
+###### Art. 22 Convocation en vue d'intervention en situation particulière et extraordinaire (art. 17 LALPCi) \*
 
-###### Art. 22 Convocation en vue d'intervention en situation particulière et extraordinaire (art. 17 LPCi)
-
-<sup>1</sup> En situation particulière et extraordinaire, l'office ou le commandant de l'OPC concernée peut convoquer les personnes astreintes sans délai.
+<sup>1</sup> En situation particulière et extraordinaire, l'office ou le commandant de l'arrondissement concerné, avec l'accord du chef de l'office, peut convoquer les personnes astreintes sans délai. \*
 
 <sup>2</sup> Sur requête de l'organe compétent chargé de la conduite ou du commandant de la protection civile, la centrale d'alarme des sapeurs-pompiers transmet l'ordre d'intervention à la protection civile du lieu concerné par l'événement.
 
@@ -272,17 +258,19 @@ arrête:
 
 <sup>4</sup> La personne astreinte est tenue d'entrer en service, conformément à l'ordre reçu.
 
-###### Art. 23 Tenue des contrôles (art. 20 LPCi)
+<sup>5</sup> Lorsqu'en raison de la gravité de la situation, il n'est pas possible de convoquer les personnes astreintes par les canaux ordinaires, celles-ci sont tenues de se présenter spontanément auprès de leur arrondissement. \*
 
-<sup>1</sup> Le fichier de contrôle des personnes astreintes comprend les nom, prénom, adresse, lieu d'origine et de domicile, date de naissance, langue maternelle, numéro AVS, profession, fonction, grade, affectation, jours et services accomplis, motifs de libération anticipée, d'exemption ou d'exclusion.
+###### Art. 23 Tenue des contrôles (art. 20 LALPCi) \*
 
-<sup>2</sup> Les données visées à l'alinéa 1 sont détruites un an au plus tard après la libération de l'obligation de servir ou à la fin de la période de volontariat.
+<sup>1</sup> … \*
+
+<sup>2</sup> … \*
 
 <sup>3</sup> Le service dispose des données du système de gestion de personnel de l'armée, conformément aux dispositions fédérales y relatives.
 
 <sup>4</sup> Le service dispose d'un accès à la plate-forme informatique cantonale du registre des habitants en ce qui a trait aux données nécessaires au contrôle du domicile des personnes astreintes à servir dans la protection civile.
 
-<sup>5</sup> La loi sur l'harmonisation des registres des habitants et d'autres registres de personnes est applicable pour le surplus.
+<sup>5</sup> … \*
 
 ###### Art. 24 Taxe d'exemption de l'obligation de servir
 
@@ -290,57 +278,59 @@ arrête:
 
 # 6 Instruction
 
-###### Art. 25 Instruction (art. 21 LPCi)
+###### Art. 25 Instruction (art. 21 LALPCi) \*
 
 <sup>1</sup> Sous réserve de la compétence expressément réservée à la Confédération par le droit fédéral, l'office assure l'instruction des personnes astreintes à servir dans la protection civile.
 
-<sup>2</sup> Il dispose à cet effet du personnel instructeur professionnel nécessaire, du personnel professionnel des OPC et d'un centre cantonal d'instruction.
+<sup>2</sup> Il dispose à cet effet du personnel instructeur professionnel nécessaire, du personnel professionnel des arrondissements et d'un centre cantonal d'instruction. \*
 
-<sup>3</sup> Il édicte les instructions nécessaires sur la formation des personnes astreintes, en particulier sur la formation des cadres et des spécialistes des OPC.
+<sup>3</sup> Il édicte les instructions nécessaires sur la formation des personnes astreintes, en particulier sur la formation des cadres et des spécialistes des arrondissements. \*
 
 <sup>4</sup> L'instruction des cadres et des spécialistes est organisée en collaboration avec la Confédération et les autres cantons.
 
 <sup>5</sup> Le service règle la collaboration intercantonale en matière d'instruction.
 
-###### Art. 26 Durée de l'instruction (art. 21 LPCi)
+###### Art. 26 Durée de l'instruction (art. 21 LALPCi) \*
 
 <sup>1</sup> Le service d'instruction dure:
 
-- a) deux semaines pour l'instruction de base;
-- b) une semaine pour chaque nouvelle fonction de cadre;
-- c) cinq jours au maximum pour le perfectionnement, selon la fonction exercée.
+- a) \* 2 semaines pour l'instruction de base;
+- b) \* 1 semaine au maximum pour les spécialistes;
+- c) \* 2 semaines pour les sous-officiers et les sous-officiers supérieurs;
+- d) \* 3 semaines pour les officiers;
+- e) \* 5 jours au maximum pour le perfectionnement, selon la fonction exercée.
 
-###### Art. 27 Planification générale annuelle (art. 22 LPCi)
+###### Art. 27 Planification générale annuelle (art. 22 LALPCi) \*
 
 <sup>1</sup> Le service élabore chaque année une planification générale des services d'instruction et des cours de répétition qui ont lieu dans le canton.
 
 <sup>2</sup> Ce plan indique, notamment, le genre, le lieu et la date de ces services.
 
-<sup>3</sup> La planification des dates des cours de répétition est établie par l'office, d'entente avec les commandants des OPC et doit en principe assurer un engagement de la protection civile tout au long de l'année.
+<sup>3</sup> La planification des dates des cours de répétition est établie par l'office, d'entente avec les commandants des arrondissements et doit en principe assurer un engagement de la protection civile tout au long de l'année. \*
 
 <sup>4</sup> Le service arrête annuellement les objectifs des cours de répétition et en supervise la préparation et l'exécution.
 
-###### Art. 28 Durée des cours de répétition - Inspection des OPC (art. 21 LPCi)
+###### Art. 28 Durée des cours de répétition (art. 21 LALPCi) \*
 
-<sup>1</sup> La durée des cours préparatoires est fixée à trois jours au maximum par année.
+<sup>1</sup> La durée des cours de répétition est fixée par le droit fédéral. \*
 
-<sup>2</sup> La durée des cours de répétition des membres de l'échelon du personnel, des cadres et des spécialistes est fixée par le droit fédéral.
+<sup>2</sup> … \*
 
-<sup>3</sup> Les OPC sont inspectées au minimum chaque deux ans par un instructeur professionnel de l'office.
+<sup>3</sup> … \*
 
 <sup>4</sup> L'office peut ordonner que les cours de répétition se déroulent au centre cantonal d'instruction.
 
-###### Art. 29 Programme annuel et préavis de service (art. 22 LPCi)
+###### Art. 29 Programme annuel et préavis de service (art. 22 LALPCi) \*
 
-<sup>1</sup> L'office publie annuellement le programme des cours de répétition et les objectifs à atteindre, défini par le service en conformité avec le mandat de prestations conclu entre le canton et les communes sièges.
+<sup>1</sup> L'office publie annuellement le programme des cours de répétition. \*
 
-<sup>2</sup> Un préavis de service est adressé à chaque astreint concerné à la fin de chaque année civile par l'autorité chargée de convoquer.
+<sup>2</sup> Un préavis de service est adressé à chaque personne astreinte concernée à la fin de chaque année civile par l'autorité chargée de convoquer. \*
 
 # 7 Régime d'autorisation
 
 ###### Art. 30 Cours de répétition - Procédure
 
-<sup>1</sup> Au moins huit semaines avant le début du cours de répétition, le commandant de la protection civile adresse à l'office une demande écrite, au moyen du formulaire prévu à cet effet, accompagné des documents suivants:
+<sup>1</sup> Au moins 8 semaines avant le début du cours de répétition, le commandant de la protection civile adresse à l'office une demande écrite, au moyen du formulaire prévu à cet effet, accompagné des documents suivants: \*
 
 - a) un programme détaillé du service;
 - b) le budget du cours;
@@ -351,13 +341,13 @@ arrête:
 - a) un rapport de cours;
 - b) les propositions pour les services d'avancement.
 
-###### Art. 31 Interventions en faveur de la collectivité - Requête des communes
+###### Art. 31 Interventions en faveur de la collectivité a) Requête des communes \*
 
-<sup>1</sup> Les communes qui requièrent l'intervention de la protection civile à leur profit adressent une requête écrite au service en principe jusqu'au 30 septembre de l'année précédant les travaux envisagés.
+<sup>1</sup> Les communes qui requièrent l'intervention de la protection civile à leur profit adressent une requête écrite au service en principe jusqu'au 31 août de l'année précédant les travaux envisagés. \*
 
-###### Art. 32 Interventions en faveur de la collectivité - Requêtes émanant d'organismes publics ou privées
+###### Art. 32 b) Requêtes émanant d'organismes publics ou privées \*
 
-<sup>1</sup> Les demandes d'engagement de la protection civile formulées par des organisations, des associations ou des exposants doivent être déposées par écrit auprès du service, jusqu'au 30 septembre de l'année précédant l'engagement envisagé.
+<sup>1</sup> Les demandes d'engagement de la protection civile formulées par des organisations, des associations ou des exposants doivent être déposées par écrit auprès du service, jusqu'au 31 août de l'année précédant l'engagement envisagé. \*
 
 <sup>2</sup> Les requérants doivent exposer leurs besoins ainsi que la nature et la durée de l'engagement.
 
@@ -369,13 +359,13 @@ arrête:
 
 ###### Art. 33 Autorité compétente et décision
 
-<sup>1</sup> Les demandes parvenant au service dans les délais prescrits sont transmises au commandant de l'OPC concernée pour détermination.
+<sup>1</sup> Les demandes parvenant au service dans les délais prescrits sont transmises au commandant de l'arrondissement concerné pour détermination. \*
 
-<sup>2</sup> La direction de l'OPC concernée retourne les dossiers à l'office, accompagnés de leur préavis.
+<sup>2</sup> La direction de l'arrondissement concerné retourne les dossiers à l'office, accompagnés de leur préavis. \*
 
 <sup>3</sup> L'office se détermine sur les demandes et annonce à l'office fédéral compétent toutes les interventions approuvées, avant qu'elles ne débutent.
 
-<sup>4</sup> Lorsque l'engagement concerne plusieurs OPC, l'office désigne l'OPC chargée de la coordination et de la conduite.
+<sup>4</sup> Lorsque l'engagement concerne plusieurs arrondissements, l'office désigne l'arrondissement chargé de la coordination et de la conduite. \*
 
 <sup>5</sup> Sont notamment fixés dans la décision la durée de l'intervention, le nombre maximal de jours de service consacrés à l'événement et l'enveloppe financière.
 
@@ -383,45 +373,23 @@ arrête:
 
 ###### Art. 34 Interventions en faveur de la collectivité sur le plan national
 
-<sup>1</sup> Toute demande d'interventions de la protection civile en faveur de la collectivité sur le plan national est déposée auprès de l'office, au moyen du formulaire officiel prévu à cet effet, au plus tard deux ans et trois mois avant le début de l'intervention, conformément à l'ordonnance fédérale sur les interventions de la protection civile en faveur de la collectivité.
+<sup>1</sup> Toute demande d'interventions de la protection civile en faveur de la collectivité sur le plan national est déposée auprès de l'office, au moyen du formulaire officiel prévu à cet effet, au plus tard 1 an avant le début de l'intervention, conformément à l'ordonnance fédérale sur la protection civile. \*
 
 <sup>2</sup> Celui-ci la complète par une prise de position concernant les possibilités d'intervention et la disponibilité des ressources en personnel et en matériel puis la transmet à l'office fédéral chargé de statuer.
 
-# 8 Matériel et systèmes télématiques
+# 8 … \*
 
-###### Art. 35 Maintenance et contrôle périodique du matériel et dispositions de procédure (art. 24 LPCi)
+###### Art. 35 \* …
 
-<sup>1</sup> L'office inspecte au moins chaque cinq à sept ans, l'emmagasinage, l'administration et l'entretien du matériel des OPC, conformément aux directives y relatives de la Confédération.
+###### Art. 36 \* …
 
-<sup>2</sup> L'entretien du matériel comprend toute mesure propre à conserver le matériel et à rétablir son parfait état de fonctionnement après une intervention ou un service d'instruction.
-
-<sup>3</sup> Si des carences sont constatées, l'office somme l'OPC et lui impartit les délais suivants en vue de combler les lacunes constatées:
-
-- a) si une carence est susceptible de mettre en danger des personnes: l'utilisation du matériel concerné en est interdite immédiatement;
-- b) si une carence est susceptible d'aggraver une carence existante: deux semaines;
-- c) dans tous les autres cas: trois mois.
-
-<sup>4</sup> Si, au-delà du délai imparti, l'OPC refuse d'exécuter les mesures prescrites, l'office rend une décision et fait procéder à leur exécution aux frais du défaillant.
-
-###### Art. 36 Réparations (art. 24 LPCi)
-
-<sup>1</sup> L'OPC peut confier les réparations au centre de réparation cantonal ou à une entreprise privée.
-
-<sup>2</sup> Le centre de réparation cantonal facture les prestations au tarif usuel arrêté périodiquement par le Conseil d'Etat.
-
-<sup>3</sup> Le centre de réparation cantonal assure, dans la mesure du possible, l'approvisionnement des OPC en pièces de rechange.
-
-###### Art. 37 Gestion du matériel excédentaire (art. 22 LPCi)
-
-<sup>1</sup> Dans le cadre de l'entraide régionale, le service constitue un stock avec le matériel excédentaire.
-
-<sup>2</sup> L'entreposage et l'entretien du matériel excédentaire incombent à l'office.
+###### Art. 37 \* …
 
 # 9 Ouvrages de protection
 
 ## 9.1 Abris - En général
 
-###### Art. 38 Obligation de la commune (art. 26 LPCi)
+###### Art. 38 Obligation de la commune (art. 26 LALPCi) \*
 
 <sup>1</sup> Chaque commune est tenue de réaliser les abris nécessaires à la protection de sa population résidente.
 
@@ -429,66 +397,53 @@ arrête:
 
 <sup>3</sup> Dans tous les cas, les communes, dont le taux de couverture est inférieur à 50 pour cent, sont tenues de réaliser les abris manquants dans les délais fixés par le service.
 
-###### Art. 39 Obligation des propriétaires (art. 26 LPCi)
+###### Art. 39 Obligation des propriétaires (art. 26 LALPCi) \*
 
 <sup>1</sup> Les propriétaires sont tenus d'entretenir leurs ouvrages de protection et leur équipement, conformément aux prescriptions fédérales et cantonales y relatives.
 
-###### Art. 40 Dispense (art. 26 LPCi)
+###### Art. 40 Dispense (art. 26 LALPCi) \*
 
 <sup>1</sup> Une dispense au sens de l'article 26 alinéa 3 de la loi peut être accordée conformément aux dispositions y relatives de l'ordonnance fédérale sur la protection civile et des instructions émises par la Confédération.
 
-###### Art. 41 Gestion des places protégées - Inventaire
+###### Art. 41 Gestion des places protégées \*
 
-<sup>1</sup> En étroite collaboration avec les communes, l'OPC, sous la surveillance de l'office, apprécie la couverture des besoins en places protégées de pleine valeur par rapport à leur population résidente et détermine les éventuels déficits.
+<sup>1</sup> En étroite collaboration avec les communes, l'office apprécie la couverture des besoins en places protégées de pleine valeur par rapport à leur population résidente et détermine les éventuels déficits. \*
 
-<sup>2</sup> En collaboration avec les communes et les commissions des OPC, l'office définit les zones d'appréciation pour l'attribution des places protégées.
+<sup>2</sup> En collaboration avec les communes, l'office définit les zones d'appréciation pour l'attribution des places protégées. \*
 
-<sup>3</sup> Au 31 mars de chaque année civile:
+<sup>2<sup>bis</sup></sup> Les communes tiennent à jour périodiquement un plan d'attribution des places protégées pour leur population résidente qui doit être remis à l'office sur demande de celui-ci. \*
 
-- a) chaque commune communique à l'OPC et à l'office le nombre d'habitants résidant de manière permanente sur le territoire communal et les places protégées nouvelles et actuelles;
-- b) l'OPC met à jour la gestion des places protégées et la communique à l'office.
+<sup>3</sup> … \*
 
 <sup>4</sup> Il est admis qu'une commune ou une zone d'appréciation dispose d'une couverture suffisante lorsqu'elle est à même d'offrir à chaque résident permanent une place protégée de pleine valeur dans un abri situé à proximité de son lieu d'habitation.
 
-###### Art. 42 Affectation des contributions de remplacement encaissées par les communes (art. 32, 33, 57 LPCi)
+###### Art. 42 \* …
 
-<sup>1</sup> Les contributions de remplacement encaissées par les communes avant l’entrée en vigueur de la loi sur la protection civile du 10 septembre 2010, servent en premier lieu à financer la réalisation, l'équipement, l'exploitation, l'entretien, la transformation, le maintien de la valeur et la rénovation des abris publics et des ouvrages de protection, les frais relatifs au maintien de la valeur des abris privés, ainsi que l’ensemble des mesures prévues par la législation fédérale sur les abris.
-
-<sup>2</sup> Les communes qui ont réalisé, modernisé et équipé l'essentiel de leurs abris peuvent, avec l'autorisation du service, affecter une partie des contributions de remplacement qu'elles ont encaissé à d'autres mesures de protection civile, notamment:
-
-- a) aux frais d'exploitation et d'entretien des réseaux d'alarme et de leurs installations de transmission;
-- b) aux frais d'équipements télématiques nécessaires au suivi de la situation des collaborateurs d'états-majors, dans les constructions protégées aménagées en poste de commandement des organes communaux ou intercommunaux de conduite;
-- c) de modernisation des équipements des postes de commandement et des abris publics retenus dans la planification des constructions actives en cas de conflit armé (acquisition de moyens de réception radio, informatiques et audiovisuels, amélioration du confort intérieur de la construction).
-
-<sup>3</sup> Le service est compétent pour décider de l'utilisation des contributions de remplacement des communes.
-
-<sup>4</sup> Par voie de directives, le service précise, notamment, la procédure administrative et le catalogue exhaustif des mesures de protection civiles pour lesquelles les contributions de remplacement des communes peuvent être utilisées.
-
-###### Art. 43 Affectation des contributions de remplacement encaissées par l'Etat (art. 33, 57 LPCi)
+###### Art. 43 Affectation des contributions de remplacement encaissées par l'Etat (art. 33 LALPCi) \*
 
 <sup>1</sup> Le département est compétent pour décider de l'utilisation des contributions de remplacement encaissées par l'Etat, notamment:
 
-- a) pour la couverture des frais supplémentaires reconnus pour la réalisation, l'équipement, l'exploitation, l'entretien, la transformation, le maintien de la valeur et la rénovation des abris publics;
+- a) \* pour la couverture des frais supplémentaires reconnus pour la réalisation, l'équipement, l'entretien, la transformation, le maintien de la valeur et la rénovation des abris publics;
 - b) à la couverture des frais reconnus pour le maintien de la valeur des abris privés;
 - c) pour la couverture des frais d'équipement des abris obligatoires de pleine valeur existants dans des bâtiments publics;
-- d) à la couverture des coûts d'exploitation et d'entretien des constructions protégées, pour autant qu'ils dépassent le montant annuel forfaitaire alloué par la Confédération;
+- d) \* à la couverture des coûts d'entretien des équipements techniques des constructions protégées, pour autant qu'ils dépassent le montant annuel forfaitaire alloué par la Confédération;
 - e) à la couverture des frais afférents aux contrôles périodiques des constructions (CPC) et des abris (CPA);
-- f) à la couverture des frais relatifs à la classification qualitative des abris;
-- g) à la couverture des frais relatifs à la désaffectation d'abris;
-- h) dès la mise en oeuvre de la réforme de la péréquation financière et de la péréquation des tâches entre le canton et les communes, au financement de tout ou partie des frais retenus au budget des OPC;
-- i) à l'acquisition et à l'entretien de logiciels et d'équipements informatiques de la protection civile;
-- j) à l'exploitation et à l'entretien du réseau d'alarme cantonal;
+- f) \* …
+- g) \* à la couverture des frais relatifs au changement d'affectation des constructions protégées;
+- h) \* …
+- i) \* …
+- j) \* …
 - k) à l'acquisition de l'équipement personnel complémentaire des personnes astreintes;
 - l) à l'acquisition de matériel d'intervention;
 - m) à l'acquisition de moyens de transport pour le personnel et le matériel;
-- n) au paiement des salaires du personnel professionnel de la protection civile;
+- n) \* …
 - o) à l'instruction des personnes astreintes.
 
 <sup>2</sup> Par voie d'arrêté, le Conseil d'Etat peut prévoir d'autres cas d'affectation, dans les limites du droit fédéral.
 
 ## 9.2 Abris - Dispositions de procédure
 
-###### Art. 44 Autorisation de construire (art. 27 LPCi)
+###### Art. 44 Autorisation de construire (art. 27 LALPCi) \*
 
 <sup>1</sup> Avant de statuer, l'autorité compétente pour délivrer l'autorisation de construire soumet à l'office, pour décision en matière de protection civile, tout projet de construction de maisons et de foyers destinés à l'habitation, d'hôpitaux, de homes et d'établissements médico-sociaux.
 
@@ -496,14 +451,14 @@ arrête:
 
 <sup>3</sup> Pour le surplus, l'office procède selon les dispositions de la loi et de la présente ordonnance.
 
-###### Art. 45 Documents à présenter (art. 27 LPCi)
+###### Art. 45 Documents à présenter (art. 27 LALPCi) \*
 
 <sup>1</sup> Les documents ci-après sont à produire:
 
 - a) ceux prescrits par la législation cantonale sur le droit des constructions pour l'ouvrage considéré;
-- b) ceux prescrits par une directive de l'office pour la construction de l'abri (carte de l'abri, notes de calculs, plan d'aménagement intérieur, ventilation, canalisations, plans et coupes d'architectes, plans d'ingénieurs).
+- b) \* ceux prescrits par une directive de l'office pour la construction de l'abri (carte de l'abri, notes de calculs, plan d'aménagement intérieur, ventilation, canalisations, plans et coupes d'architectes, plans d'ingénieurs, schéma électrique).
 
-###### Art. 46 Décision (art. 27 LPCi)
+###### Art. 46 Décision (art. 27 LALPCi) \*
 
 <sup>1</sup> L'office statue sur l'obligation de réaliser un abri.
 
@@ -516,71 +471,49 @@ arrête:
 
 <sup>4</sup> Il peut renoncer à l'encaissement de contributions de remplacement dans les cas prévus par le droit fédéral.
 
-###### Art. 47 Modification du projet (art. 27 LPCi)
+###### Art. 47 Modification du projet (art. 27 LALPCi) \*
 
 <sup>1</sup> Des plans approuvés et l'abri réalisé ne peuvent être modifiés qu'avec l'autorisation de l'office qui statue selon la procédure applicable pour l'approbation.
 
-###### Art. 48 Désaffectation
+###### Art. 48 Désaffectation \*
 
-<sup>1</sup> Les demandes de désaffectation d'abris sont adressées à l'office par le conseil municipal.
+<sup>1</sup> Les demandes de désaffectation d'abris sont adressées à l'office par le conseil municipal. \*
 
-<sup>2</sup> L'Office statue sur les demandes de désaffectation d'abris privés et publics, conformément aux prescriptions édictées par la Confédération et le service.
+<sup>2</sup> L'office statue sur les demandes de désaffectation d'abris privés et publics, conformément aux prescriptions édictées par la Confédération et le service. \*
 
-<sup>3</sup> Il prend toute mesure utile en cas de désaffectation effectuée sans autorisation préalable.
+<sup>3</sup> Il prend toute mesure utile en cas de désaffectation effectuée sans autorisation préalable. \*
 
-###### Art. 49 Désaffectation - Conditions
+###### Art. 49 Désaffectation - Conditions \*
 
-<sup>1</sup> Les abris peuvent être désaffectés si:
+<sup>1</sup> Les abris peuvent être désaffectés aux conditions fixées par l'ordonnance fédérale sur la protection civile. \*
 
-- a) ils entravent démesurément ou empêchent une transformation dans des bâtiments existants;
-- b) ils se situent dans des zones très menacées;
-- c) ils ne répondent plus aux exigences minimales de protection et ne sont pas modernisables;
-- d) ils se situent dans des zones suffisamment couvertes en abris de pleine valeur.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-<sup>2</sup> Si des abris publics répondant aux exigences minimales sont désaffectés, les contributions fédérales et cantonales perçues pour leur réalisation doivent être restituées à la Confédération, respectivement à l'Etat.
+<sup>2</sup> Si des abris publics répondant aux exigences minimales sont désaffectés, les contributions fédérales et cantonales perçues pour leur réalisation doivent être restituées à la Confédération, respectivement à l'Etat. \*
 
-<sup>3</sup> Si un abri est désaffecté, son propriétaire est tenu de verser à l'Etat une indemnité financière équivalant aux frais supplémentaires moyens nécessaires à la construction d'un abri de même valeur.
+<sup>3</sup> … \*
 
-## 9.3 Abris, réception, contrôle et entretien
+## 9.3 Abris - réception, contrôle et entretien \*
 
 ###### Art. 50 Réception et contrôle des abris publics
 
 <sup>1</sup> A la fin des travaux de construction ou de modernisation au sens du droit fédéral, l'office procède à la réception et au contrôle des abris publics.
 
-<sup>2</sup> L'office contrôle périodiquement, conformément aux prescriptions de la Confédération, l'entretien et l'équipement des abris publics, en collaboration avec l'OPC et les communes.
+<sup>2</sup> L'office contrôle périodiquement, conformément aux prescriptions de la Confédération, l'entretien et l'équipement des abris publics, en collaboration avec les communes. \*
 
-###### Art. 51 Réception et contrôle des abris privés (art. 34 LPCi)
+###### Art. 51 \* …
 
-<sup>1</sup> Le conseil municipal et l'OPC désignent leurs responsables des constructions et en informent l'office.
+###### Art. 52 Carence (art. 36 LALPCi) \*
 
-<sup>2</sup> Le responsable communal des constructions doit:
+<sup>1</sup> En cas de manquement dans la réalisation, l'équipement et l'entretien des abris, l'office, prescrit au propriétaire ou au responsable de procéder aux mesures correctrices nécessaires dans un délai de 3 mois, à l'expiration duquel l'office entreprend un nouveau contrôle. \*
 
-- a) suivre les cours de formation dispensés par l'office;
-- b) veiller à ce qu'aucun abri ne soit réalisé, transformé ou désaffecté sans autorisation spéciale en matière de protection civile;
-- c) contrôler, en cours d'exécution, la réalisation de l'abri, conformément aux plans arrêtés;
-- d) réceptionner l'abri à la fin des travaux, sur la base d'un procès-verbal de réception adressé à l'office, au service des constructions de la commune, au propriétaire et à l'OPC;
-- e) signaler les carences au conseil municipal et à l'office;
-- f) collaborer à l'organisation et participer à l'exécution des contrôles périodiques effectués par le responsable des constructions de l'OPC.
-
-<sup>3</sup> Le responsable des constructions de l'OPC doit:
-
-- a) suivre les cours de formation dispensés par l'office;
-- b) contrôler périodiquement, conformément aux prescriptions de la Confédération, l'entretien et l'équipement des abris, en collaboration avec les communes;
-- c) signaler toute carence au conseil municipal concerné et à l'office.
-
-<sup>4</sup> L'office:
-
-- a) approuve les rapports de réception et les adresse à la commune concernée et à l'OPC, accompagnés de la carte abri;
-- b) signale, cas échéant, les carences constatées au conseil municipal et à l'OPC.
-
-###### Art. 52 Carence (art. 36 LPCi)
-
-<sup>1</sup> En cas de manquement dans la réalisation, l'équipement et l'entretien des abris, l'OPC, respectivement le conseil municipal ou l'office, prescrit au propriétaire ou au responsable de procéder aux mesures correctrices nécessaires dans un délai de trois mois, à l'expiration duquel le responsable des constructions entreprend un nouveau contrôle.
-
-<sup>2</sup> Si, à l'échéance du délai, le manquement subsiste, totalement ou partiellement, le propriétaire est dénoncé à l'office qui ordonne les mesures suivantes:
+<sup>2</sup> Si, à l'échéance du délai, le manquement subsiste, totalement ou partiellement, l'office ordonne les mesures suivantes: \*
 
 - a) l'exécution aux frais du défaillant;
-- b) le versement rétroactif d'une contribution de remplacement pour chaque place non réalisée ou non conforme.
+- b) \* le versement d'une contribution de remplacement pour chaque place non réalisée ou non conforme.
 
 <sup>3</sup> En cas de carence des communes, le Conseil d'Etat prend les mesures nécessaires ou charge un tiers de l'exécution de cette tâche, à la place et aux frais de la commune concernée.
 
@@ -598,7 +531,7 @@ arrête:
 
 ## 9.4 Constructions protégées
 
-###### Art. 54 Nouvelles constructions protégées (art. 35 LPCi)
+###### Art. 54 Nouvelles constructions protégées (art. 35 LALPCi) \*
 
 <sup>1</sup> Les constructions protégées nécessaires à l'organisation de la protection civile (postes de commandement, postes d'attente) et au service de la santé publique (centres sanitaires protégés et unités d'hôpital protégées) sont soumises à une procédure administrative spécifique arrêtée par l'office fédéral compétent.
 
@@ -606,7 +539,7 @@ arrête:
 
 <sup>3</sup> Les dispositions applicables au plan sanitaire cantonal ainsi que la législation ordinaire du droit des constructions sont réservées.
 
-###### Art. 55 Constructions du service sanitaire (art. 35 LPCi)
+###### Art. 55 Constructions du service sanitaire (art. 35 LALPCi) \*
 
 <sup>1</sup> Le Conseil d'Etat arrête le plan cantonal des constructions du service sanitaire (centres sanitaires protégés et unités d'hôpital protégées), comprenant notamment l'implantation, la réalisation, l'équipement et la gestion de ces constructions.
 
@@ -618,9 +551,9 @@ arrête:
 
 ###### Art. 56 Contrôle et carence
 
-<sup>1</sup> L'office contrôle périodiquement avec l'appui des préposés aux constructions des OPC, l'état de préparation des constructions protégées du canton.
+<sup>1</sup> L'office contrôle périodiquement l'état de préparation des constructions protégées du canton. \*
 
-<sup>2</sup> D'entente avec le service de la santé publique et le Réseau Santé Valais, l'office contrôle périodiquement l'état de préparation des unités d'hôpital protégées; il peut déléguer cette tâche aux OPC.
+<sup>2</sup> D'entente avec le service de la santé publique et l'Hôpital du Valais, l'office contrôle périodiquement l'état de préparation des unités d'hôpital protégées. \*
 
 <sup>3</sup> En cas de carence, l'office prescrit les mesures correctrices nécessaires et fixe un délai pour leur exécution.
 
@@ -648,38 +581,28 @@ arrête:
 
 # 10 Dispositions financières
 
-###### Art. 60 Budgets et comptes des OPC (art. 40, 45 LPCi)
-
-<sup>1</sup> Le budget des OPC est remis par les communes sièges au service au plus tard à la fin février de chaque année.
-
-<sup>2</sup> La commune siège veille à ce que le coût salarial du personnel professionnel ne dépasse pas le montant maximum fixé dans le mandat de prestations.
-
-<sup>3</sup> Les comptes de l'OPC font partie du budget de la commune siège qui est responsable de la tenue de la comptabilité.
+###### Art. 60 \* …
 
 ###### Art. 61 Frais afférents aux engagements de la protection civile
 
-<sup>1</sup> Les frais afférents aux engagements de la protection civile réalisés en faveur des communes sont en principe à la charge de l'OPC concernée.
+<sup>1</sup> Les frais afférents aux engagements de la protection civile en cas de situation particulière et extraordinaire ainsi que les frais pour les travaux de remise en état à la charge de la commune requérante comprennent les frais de subsistance et d’hébergement ainsi que les frais d’acquisition de moyens spécifiques liés à l’événement. \*
 
-<sup>2</sup> Les frais afférents aux engagements de la protection civile réalisés en faveur des organisations, des associations ou des exposants sont à la charge du requérant.
+<sup>2</sup> Les frais afférents aux engagements de la protection civile réalisés en faveur de la collectivité sont à la charge du requérant. \*
 
 <sup>3</sup> Ces frais sont encaissés par l'Etat au profit de la protection civile et comprennent notamment:
 
 - a) un émolument administratif;
-- b) la solde des personnes astreintes à servir dans la protection civile;
+- b) \* les frais relatifs aux participants à l'engagement;
 - c) les frais de subsistance, de transport et de logement;
 - d) les frais d'utilisation et de remise en état de l'équipement personnel, du matériel et des véhicules.
 
-# 11 Personnel professionnel des OPC
+# 11 … \*
 
-###### Art. 62 Classification des fonctions (art. 45 LPCi)
-
-<sup>1</sup> La classification de chaque fonction est arrêtée par le Conseil d'Etat, les communes siège entendues, dans le cadre des mandats de prestations.
-
-<sup>2</sup> Elle est calquée sur l'échelle des traitements du personnel de l'Etat du Valais.
+###### Art. 62 \* …
 
 # 12 Dispositions juridiques
 
-###### Art. 63 Avertissements et condamnations pénales (art. 50 LPCi)
+###### Art. 63 Avertissements et condamnations pénales (art. 50 LALPCi) \*
 
 <sup>1</sup> L'office est compétent pour prononcer les avertissements dans les cas de peu de gravité.
 
@@ -689,7 +612,7 @@ arrête:
 
 <sup>4</sup> L'autorité pénale compétente transmet à l'office les condamnations pénales prononcées.
 
-###### Art. 64 Amendes disciplinaires (art. 51 LPCi)
+###### Art. 64 Amendes disciplinaires (art. 51 LALPCi) \*
 
 <sup>1</sup> L'amende disciplinaire prononcée pendant le service est transmise à l'office qui se charge de son encaissement.
 
@@ -734,6 +657,22 @@ arrête:
 
 <sup>1</sup> La présente ordonnance est publiée au Bulletin officiel pour entrer en vigueur à la même date que la loi sur la protection civile du 10 septembre 2010.
 
+# T1 Disposition transitoire de la modification du 20 mars 2024 \*
+
+###### Art. T1-1 \* Affectation des contributions de remplacement encaissées par les communes
+
+<sup>1</sup> Jusqu'au versement total sur le fonds cantonal des contributions de remplacement dans le délai fixé par la loi, les contributions de remplacement encaissées par les communes jusqu'au 31 décembre 2011 servent en premier lieu à financer la réalisation, l'équipement, l'exploitation, l'entretien, la transformation, le maintien de la valeur et la rénovation des abris publics et des ouvrages de protection, les frais relatifs au maintien de la valeur des abris privés, ainsi que l’ensemble des mesures prévues par la législation fédérale.
+
+<sup>2</sup> Les communes qui ont réalisé, modernisé et équipé l'essentiel de leurs abris peuvent, avec l'autorisation du service, affecter une partie des contributions de remplacement qu'elles ont encaissé à d'autres mesures de protection civile, notamment:
+
+- a) aux frais d'équipements télématiques nécessaires au suivi de la situation des collaborateurs d'états-majors, dans les constructions protégées aménagées en poste de commandement des organes communaux ou intercommunaux de conduite;
+- b) de modernisation des équipements techniques des postes de commandement et des abris publics retenus dans la planification des constructions actives en cas de conflit armé;
+- c) de modernisation des équipements des postes de commandement et des abris publics retenus dans la planification des constructions actives en cas de conflit armé (acquisition de moyens de réception radio, informatiques et audiovisuels, amélioration du confort intérieur de la construction).
+
+<sup>3</sup> Le service est compétent pour décider de l'utilisation des contributions de remplacement des communes.
+
+<sup>4</sup> Par voie de directives, le service précise, notamment, la procédure administrative et le catalogue exhaustif des mesures de protection civiles pour lesquelles les contributions de remplacement des communes peuvent être utilisées.
+
 RCV BO/Abl. 12/2011
 
 # Tableau des modifications par date de décision
@@ -741,9 +680,341 @@ RCV BO/Abl. 12/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 26.01.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 12/2011 |
+| 20.03.2024 | 01.01.2024 | Titre de l'acte législatif | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Préambule | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 1 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 2 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 2 al. 3 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 2 al. 4 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 3 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Titre 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 3a | introduit | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 4 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 4 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 4 al. 2, c) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 5 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 5 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 5 al. 1, a) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 5 al. 1, b) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 5 al. 2 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 5 al. 3 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 5 al. 4 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 6 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 6 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 6 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Titre 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 7 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 7 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 7 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 7 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 7 al. 4 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 8 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 8 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 8 al. 1, a) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 8 al. 1, b) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 8 al. 1, c) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 8 al. 2 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 8 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 8 al. 4 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 9 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 9 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 9 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 9 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 9 al. 4 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 9 al. 5 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 10 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 11 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 11 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 12 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 13 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 13 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 14 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 14 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 14 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 15 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 15 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 15 al. 3 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 15 al. 4 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 16 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 17 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 17 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 18 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 18 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 19 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 19 al. 1 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 19 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 19 al. 3 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 19 al. 4 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 19 al. 6 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 20 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 20 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 20 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 20 al. 4 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 20 al. 5 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 21 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 22 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 22 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 22 al. 5 | introduit | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 23 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 23 al. 1 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 23 al. 2 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 23 al. 5 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 25 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 25 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 25 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 26 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 26 al. 1, a) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 26 al. 1, b) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 26 al. 1, c) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 26 al. 1, d) | introduit | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 26 al. 1, e) | introduit | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 27 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 27 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 28 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 28 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 28 al. 2 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 28 al. 3 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 29 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 29 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 29 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 30 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 31 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 31 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 32 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 32 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 33 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 33 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 33 al. 4 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 34 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Titre 8 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 35 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 36 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 37 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 38 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 39 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 40 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 41 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 41 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 41 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 41 al. 2<sup>bis</sup> | introduit | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 41 al. 3 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 42 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 43 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 43 al. 1, a) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 43 al. 1, d) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 43 al. 1, f) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 43 al. 1, g) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 43 al. 1, h) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 43 al. 1, i) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 43 al. 1, j) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 43 al. 1, n) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 44 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 45 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 45 al. 1, b) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 46 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 47 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 48 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 48 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 48 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 48 al. 3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 49 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 49 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 49 al. 1, a) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 49 al. 1, b) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 49 al. 1, c) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 49 al. 1, d) | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 49 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 49 al. 3 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Titre 9.3 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 50 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 51 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 52 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 52 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 52 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 52 al. 2, b) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 54 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 55 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 56 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 56 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 60 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 61 al. 1 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 61 al. 2 | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 61 al. 3, b) | modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Titre 11 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 62 | abrogé | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 63 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. 64 | titre modifié | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Titre T1 | introduit | RO/AGS 2024-032 |
+| 20.03.2024 | 01.01.2024 | Art. T1-1 | introduit | RO/AGS 2024-032 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 26.01.2011 | 01.01.2012 | première version | BO/Abl. 12/2011 |
+| Titre de l'acte législatif | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Préambule | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 1 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 2 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 2 al. 3 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 2 al. 4 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 3 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Titre 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 3a | 20.03.2024 | 01.01.2024 | introduit | RO/AGS 2024-032 |
+| Art. 4 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 4 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 4 al. 2, c) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 5 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 5 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 5 al. 1, a) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 5 al. 1, b) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 5 al. 2 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 5 al. 3 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 5 al. 4 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 6 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 6 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 6 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Titre 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 7 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 7 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 7 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 7 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 7 al. 4 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 8 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 8 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 8 al. 1, a) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 8 al. 1, b) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 8 al. 1, c) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 8 al. 2 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 8 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 8 al. 4 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 9 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 9 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 9 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 9 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 9 al. 4 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 9 al. 5 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 10 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 11 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 11 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 12 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 13 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 13 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 14 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 14 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 14 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 15 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 15 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 15 al. 3 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 15 al. 4 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 16 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 17 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 17 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 18 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 18 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 19 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 19 al. 1 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 19 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 19 al. 3 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 19 al. 4 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 19 al. 6 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 20 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 20 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 20 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 20 al. 4 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 20 al. 5 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 21 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 22 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 22 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 22 al. 5 | 20.03.2024 | 01.01.2024 | introduit | RO/AGS 2024-032 |
+| Art. 23 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 23 al. 1 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 23 al. 2 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 23 al. 5 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 25 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 25 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 25 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 26 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 26 al. 1, a) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 26 al. 1, b) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 26 al. 1, c) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 26 al. 1, d) | 20.03.2024 | 01.01.2024 | introduit | RO/AGS 2024-032 |
+| Art. 26 al. 1, e) | 20.03.2024 | 01.01.2024 | introduit | RO/AGS 2024-032 |
+| Art. 27 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 27 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 28 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 28 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 28 al. 2 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 28 al. 3 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 29 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 29 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 29 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 30 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 31 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 31 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 32 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 32 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 33 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 33 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 33 al. 4 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 34 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Titre 8 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 35 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 36 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 37 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 38 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 39 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 40 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 41 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 41 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 41 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 41 al. 2<sup>bis</sup> | 20.03.2024 | 01.01.2024 | introduit | RO/AGS 2024-032 |
+| Art. 41 al. 3 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 42 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 43 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 43 al. 1, a) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 43 al. 1, d) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 43 al. 1, f) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 43 al. 1, g) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 43 al. 1, h) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 43 al. 1, i) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 43 al. 1, j) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 43 al. 1, n) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 44 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 45 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 45 al. 1, b) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 46 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 47 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 48 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 48 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 48 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 48 al. 3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 49 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 49 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 49 al. 1, a) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 49 al. 1, b) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 49 al. 1, c) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 49 al. 1, d) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 49 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 49 al. 3 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Titre 9.3 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 50 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 51 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 52 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 52 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 52 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 52 al. 2, b) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 54 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 55 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 56 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 56 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 60 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 61 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 61 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Art. 61 al. 3, b) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-032 |
+| Titre 11 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 62 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-032 |
+| Art. 63 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Art. 64 | 20.03.2024 | 01.01.2024 | titre modifié | RO/AGS 2024-032 |
+| Titre T1 | 20.03.2024 | 01.01.2024 | introduit | RO/AGS 2024-032 |
+| Art. T1-1 | 20.03.2024 | 01.01.2024 | introduit | RO/AGS 2024-032 |
