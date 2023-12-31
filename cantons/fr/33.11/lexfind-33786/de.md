@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.11"
 title: "Verordnung über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220592/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33786"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 33.11
 Verordnung über kantons- und bundesrechtliche
 Ordnungsbussen (KOBV)
-vom 23.11.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 23.11.2021 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 6. Oktober 2021 über kantons- und bundesrechtliche Ordnungsbussen (KOBG);
@@ -184,19 +184,18 @@ Anhang 1 – Verzeichnis der kantonsrechtlichen Ordnungsbussen
 Art. A1-1 Gesetzgebung über die Hundehaltung
 1
 Gesetz vom 2. November 2006 über die Hundehaltung (HHG; SGF 725.3)
-und Reglement vom 11. März 2008 über die Hundehaltung (HHR; SGF
+und Reglement vom 13. Juni 2023 über die Hundehaltung (HHR; SGF
 725.31):
 Ordnungsbussennummer Widerhandlungen (Art. 20 Abs. 2, 35 Abs. 2, Pauschalbetrag
 36 Abs. 1 und 38 Abs. 1 und 2 HHG und
-Art. 49 Abs. 1 HHR)
+Art. 26 Abs. 1 HHR)
 
 FR 101
 
 Verbringen von verbotenen, gesetzeswid- Fr. 300.–
 rig gehaltenen Hunden (ohne Leine und/
 oder Maulkorb) in das Kantonsgebiet für
-einen längeren als den gesetzlich erlaubten Zeitraum (Art. 19 Abs. 1 / Art. 20
-Abs. 2 HHG)
+einen längeren als den gesetzlich erlaubten Zeitraum (Art. 20 Abs. 2 HHG)
 
 4
 
@@ -206,23 +205,21 @@ Ordnungsbussen – V
 
 Ordnungsbussennummer Widerhandlungen (Art. 20 Abs. 2, 35 Abs. 2, Pauschalbetrag
 36 Abs. 1 und 38 Abs. 1 und 2 HHG und
-Art. 49 Abs. 1 HHR)
+Art. 26 Abs. 1 HHR)
 
 FR 102
 
 Verbringen von verbotenen, gesetzeswid- Fr. 250.–
 rig gehaltenen Hunden (ohne Leine und/
 oder Maulkorb) in das Kantonsgebiet bis
-zum Ablauf des gesetzlich erlaubten Zeitraums (Art. 19 Abs. 1 / Art. 20 Abs. 2
-HHG)
+zum Ablauf des gesetzlich erlaubten Zeitraums (Art. 20 Abs. 2 HHG)
 
 FR 103
 
 Verbringen von verbotenen, gesetzeskon- Fr. 200.–
 form gehaltenen Hunden (mit Leine und/
 oder Maulkorb) in das Kantonsgebiet für
-einen längeren als den gesetzlich erlaubten Zeitraum (Art. 19 Abs. 1 / Art. 20
-Abs. 2 HHG)
+einen längeren als den gesetzlich erlaubten Zeitraum (Art. 20 Abs. 2 HHG)
 
 FR 104
 
@@ -245,9 +242,9 @@ FR 107
 
 Verstoss gegen die Vorschriften über den
 eingeschränkten Zutritt (Art. 38 Abs. 2
-HHG / Art. 49 Abs. 1 HHR)
+HHG / Art. 26 Abs. 1 HHR)
 
-Fr. 100
+Fr. 100.–
 
 Fr. 150.–
 
@@ -273,6 +270,7 @@ Wegwerfen einer Ansammlung von klei- Fr. 150.–
 nen Abfällen bis zu einem Volumen von
 17 Litern (Bsp. Zigarettenstummel, Kaugummis, Speisereste, Papier, Verpackung,
 Getränkedosen, Flaschen)
+
 5
 
 33.11
@@ -566,29 +564,211 @@ Ordnungsbussen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 23.11.2021
+13.06.2023
+13.06.2023
+
+13.06.2023
+
+13.06.2023
+
+13.06.2023
+
+13.06.2023
+13.06.2023
 
 Berührtes Element
 Erlass
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1, Tabelle, "FR 101" /
+"Widerhandlungen
+(Art. 20 Abs. 2, 35
+Abs. 2, 36 Abs. 1 und
+38 Abs. 1 und 2 HHG
+und Art. 26 Abs. 1
+HHR)"
+Art. A1-1 Abs. 1, Tabelle, "Widerhandlungen (Art. 20 Abs. 2,
+35 Abs. 2, 36 Abs. 1
+und 38 Abs. 1 und 2
+HHG und
+Art. 26 Abs. 1 HHR)"
+Art. A1-1 Abs. 1, Tabelle, "FR 102" /
+"Widerhandlungen
+(Art. 20 Abs. 2, 35
+Abs. 2, 36 Abs. 1 und
+38 Abs. 1 und 2 HHG
+und Art. 26 Abs. 1
+HHR)"
+Art. A1-1 Abs. 1, Tabelle, "FR 103" /
+"Widerhandlungen
+(Art. 20 Abs. 2, 35
+Abs. 2, 36 Abs. 1 und
+38 Abs. 1 und 2 HHG
+und Art. 26 Abs. 1
+HHR)"
+Art. A1-1 Abs. 1, Tabelle, "FR 104" /
+"Pauschalbetrag"
+Art. A1-1 Abs. 1, Tabelle, "FR 107" /
+"Widerhandlungen
+(Art. 20 Abs. 2, 35
+Abs. 2, 36 Abs. 1 und
+38 Abs. 1 und 2 HHG
+und Art. 26 Abs. 1
+HHR)"
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2022
+01.01.2024
+01.01.2024
+
+Quelle (ASF seit 2002)
 2021_148
+2023_051
+2023_051
+
+umbenannt
+
+01.01.2024
+
+2023_051
+
+geändert
+
+01.01.2024
+
+2023_051
+
+geändert
+
+01.01.2024
+
+2023_051
+
+geändert
+
+01.01.2024
+
+2023_051
+
+geändert
+
+01.01.2024
+
+2023_051
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. A1-1 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 23.11.2021
+13.06.2023
 
 9
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2022
 2021_148
+01.01.2024
+2023_051
+
+33.11
+
+Ordnungsbussen – V
+Berührtes Element
+Art. A1-1 Abs. 1, Tabelle, "FR 101" /
+"Widerhandlungen
+(Art. 20 Abs. 2, 35
+Abs. 2, 36 Abs. 1 und
+38 Abs. 1 und 2 HHG
+und Art. 26 Abs. 1
+HHR)"
+Art. A1-1 Abs. 1, Tabelle, "Widerhandlungen (Art. 20 Abs. 2,
+35 Abs. 2, 36 Abs. 1
+und 38 Abs. 1 und 2
+HHG und
+Art. 26 Abs. 1 HHR)"
+Art. A1-1 Abs. 1, Tabelle, "FR 102" /
+"Widerhandlungen
+(Art. 20 Abs. 2, 35
+Abs. 2, 36 Abs. 1 und
+38 Abs. 1 und 2 HHG
+und Art. 26 Abs. 1
+HHR)"
+Art. A1-1 Abs. 1, Tabelle, "FR 103" /
+"Widerhandlungen
+(Art. 20 Abs. 2, 35
+Abs. 2, 36 Abs. 1 und
+38 Abs. 1 und 2 HHG
+und Art. 26 Abs. 1
+HHR)"
+Art. A1-1 Abs. 1, Tabelle, "FR 104" /
+"Pauschalbetrag"
+Art. A1-1 Abs. 1, Tabelle, "FR 107" /
+"Widerhandlungen
+(Art. 20 Abs. 2, 35
+Abs. 2, 36 Abs. 1 und
+38 Abs. 1 und 2 HHG
+und Art. 26 Abs. 1
+HHR)"
+
+Änderungstyp
+geändert
+
+Beschluss
+13.06.2023
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2024
+2023_051
+
+umbenannt
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+geändert
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+geändert
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+geändert
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+geändert
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+10

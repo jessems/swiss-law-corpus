@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.11"
 title: "Verordnung über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220592/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33786"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 33.11
 Ordonnance sur les amendes d'ordre de droit cantonal et de
 droit fédéral (OCAO)
-du 23.11.2021 (version entrée en vigueur le 01.01.2022)
+du 23.11.2021 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 6 octobre 2021 sur les amendes d'ordre de droit cantonal et de
@@ -191,21 +191,28 @@ Annexe 1 – Liste des amendes d'ordre cantonales
 Art. A1-1 Législation sur la détention des chiens
 1
 Loi du 2 novembre 2006 sur la détention des chiens (LDCh) et règlement du
-11 mars 2008 sur la détention des chiens (RDCh):
+13 juin 2023 sur la détention des chiens (RDCh):
 Numéro d'amende d'ordre Infractions (art. 20 al. 2, 35 al. 2,
 36 al. 1 et 38 al. 1 et 2 LDCh et
-art. 49 al. 1 RDCh)
-
-FR 101
+art. 26 al. 1 RDCh)
 
 Montant forfaitaire
+
+FR 101
 
 Introduction d'un chien interdit dans Fr. 300.–
 le canton pour une durée supérieure
 à la limite légale et détenu de manière non conforme à la législation
 (sans port de la laisse et/ou sans port
-de la muselière) (art. 19 al. 1 /
-20 al. 2 LDCh)
+de la muselière) (art. 20 al. 2 LDCh)
+
+FR 102
+
+Introduction d'un chien interdit dans Fr. 250.–
+le canton pour une durée respectant
+la limite légale mais détenu de manière non conforme à la législation
+(sans port de la laisse et/ou sans port
+de la muselière) (art. 20 al. 2 LDCh)
 
 4
 
@@ -214,18 +221,9 @@ de la muselière) (art. 19 al. 1 /
 Amendes d'ordre – O
 Numéro d'amende d'ordre Infractions (art. 20 al. 2, 35 al. 2,
 36 al. 1 et 38 al. 1 et 2 LDCh et
-art. 49 al. 1 RDCh)
+art. 26 al. 1 RDCh)
 
 Montant forfaitaire
-
-FR 102
-
-Introduction d'un chien interdit dans Fr. 250.–
-le canton pour une durée respectant
-la limite légale mais détenu de manière non conforme à la législation
-(sans port de la laisse et/ou sans port
-de la muselière) (art. 19 al. 1 /
-20 al. 2 LDCh)
 
 FR 103
 
@@ -233,7 +231,7 @@ Introduction d'un chien interdit dans Fr. 200.–
 le canton pour une durée supérieure
 à la limite légale mais détenu de manière conforme à la législation (avec
 port de la laisse et de la muselière)
-(art. 19 al. 1 / 20 al. 2 LDCh)
+(art. 20 al. 2 LDCh)
 
 FR 104
 
@@ -259,8 +257,8 @@ FR 107
 
 Infraction aux prescriptions sur les
 accès autorisés sous conditions
-(art. 38 al. 2 LDCh / art. 49 al. 1
-RDCh)
+(art. 38 al. 2 LDCh /
+art. 26 al. 1 RDCh)
 
 Fr. 150.–
 
@@ -282,16 +280,16 @@ FR 502
 Abandon d'un ensemble de petits dé- Fr. 150.–
 chets jusqu'à 17 litres (ex. mégots,
 chewing-gums, restes de repas, papiers, emballages, canettes, bouteilles)
-5
-
-33.11
-
-Amendes d'ordre – O
 
 Art. A1-3 Législation sur les forêts et la protection contre les catastrophes
 naturelles
 1
 Loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles (LFCN) et règlement du 11 décembre 2001 sur les forêts et la protection contre les catastrophes naturelles (RFCN):
+5
+
+33.11
+
+Amendes d'ordre – O
 Numéro d'amende d'ordre Infractions (art. 30, 32 al. 1, 33 al. 1,
 44 al. 2 LFCN et art. 33 al. 2 RFCN)
 
@@ -370,17 +368,6 @@ FR 205
 Cartouches et tirs (art. 24 et 29 LCha Fr. 250.–
 / art. 35 OCha)
 
-6
-
-33.11
-
-Amendes d'ordre – O
-Numéro d'amende d'ordre Infractions (art. 10 al. 1, 24, 29,
-30 LCha et 26, 31, 35, 38 à 40, 70 à 74
-OCha)
-
-Montant forfaitaire
-
 FR 206
 
 Sécurité (art. 24 et 29 LCha /
@@ -394,6 +381,17 @@ Recherche des animaux blessés
 (art. 29 LCha / art. 70 OCha)
 
 Fr. 200.–
+
+6
+
+33.11
+
+Amendes d'ordre – O
+Numéro d'amende d'ordre Infractions (art. 10 al. 1, 24, 29,
+30 LCha et 26, 31, 35, 38 à 40, 70 à 74
+OCha)
+
+Montant forfaitaire
 
 FR 209
 
@@ -468,6 +466,12 @@ Pêche en dehors des heures admises
 
 Fr. 200.–
 
+FR 306
+
+Dépassement du nombre de captures Fr. 200.–
+et interdiction de capture
+(art. 23 RPêche)
+
 7
 
 33.11
@@ -478,12 +482,6 @@ Numéro d'amende d'ordre Infractions (art. 15 al. 2, 24, 27 al. 2, 34 Montant fo
 et 35 LPêche, art. 10 al. 1 à 4, 16 à 19,
 21, 23 à 34 RPêche, art. 9 al. 4, 15 al. 2,
 16 et 18 à 22 OAff)
-
-FR 306
-
-Dépassement du nombre de captures Fr. 200.–
-et interdiction de capture
-(art. 23 RPêche)
 
 FR 307
 
@@ -573,38 +571,196 @@ Adoption
 Elément touché
 
 23.11.2021
+13.06.2023
+13.06.2023
 
 Acte
+Art. A1-1 al. 1
+Art. A1-1 al. 1, Tableau, "FR 101" / "Infractions (art. 20 al. 2,
+35 al. 2, 36 al. 1 et 38
+al. 1 et 2 LDCh et
+art. 26 al. 1 RDCh)"
+Art. A1-1 al. 1, Tableau, "Infractions
+(art. 20 al. 2, 35 al. 2,
+36 al. 1 et 38 al. 1 et 2
+LDCh et art. 26 al. 1
+RDCh)"
+Art. A1-1 al. 1, Tableau, "FR 102" / "Infractions (art. 20 al. 2,
+35 al. 2, 36 al. 1 et 38
+al. 1 et 2 LDCh et
+art. 26 al. 1 RDCh)"
+Art. A1-1 al. 1, Tableau, "FR 103" / "Infractions (art. 20 al. 2,
+35 al. 2, 36 al. 1 et 38
+al. 1 et 2 LDCh et
+art. 26 al. 1 RDCh)"
+Art. A1-1 al. 1, Tableau, "FR 104" /
+"Montant forfaitaire"
+Art. A1-1 al. 1, Tableau, "FR 107" / "Infractions (art. 20 al. 2,
+35 al. 2, 36 al. 1 et 38
+al. 1 et 2 LDCh et
+art. 26 al. 1 RDCh)"
+
+13.06.2023
+
+13.06.2023
+
+13.06.2023
+
+13.06.2023
+13.06.2023
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Entrée en
 vigueur
 01.01.2022
+01.01.2024
+01.01.2024
 
 Source (ROF depuis 2002)
 
+renommé
+
+01.01.2024
+
+2023_051
+
+modifié
+
+01.01.2024
+
+2023_051
+
+modifié
+
+01.01.2024
+
+2023_051
+
+modifié
+
+01.01.2024
+
+2023_051
+
+modifié
+
+01.01.2024
+
+2023_051
+
 Entrée en
 vigueur
 01.01.2022
+01.01.2024
+01.01.2024
 
 Source (ROF depuis 2002)
 
 2021_148
+2023_051
+2023_051
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. A1-1 al. 1
+Art. A1-1 al. 1, Tableau, "FR 101" / "Infractions (art. 20 al. 2,
+35 al. 2, 36 al. 1 et 38
+al. 1 et 2 LDCh et
+art. 26 al. 1 RDCh)"
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Adoption
 23.11.2021
+13.06.2023
+13.06.2023
 
 9
 
 2021_148
+2023_051
+2023_051
+
+33.11
+
+Amendes d'ordre – O
+Elément touché
+Art. A1-1 al. 1, Tableau, "Infractions
+(art. 20 al. 2, 35 al. 2,
+36 al. 1 et 38 al. 1 et 2
+LDCh et art. 26 al. 1
+RDCh)"
+Art. A1-1 al. 1, Tableau, "FR 102" / "Infractions (art. 20 al. 2,
+35 al. 2, 36 al. 1 et 38
+al. 1 et 2 LDCh et
+art. 26 al. 1 RDCh)"
+Art. A1-1 al. 1, Tableau, "FR 103" / "Infractions (art. 20 al. 2,
+35 al. 2, 36 al. 1 et 38
+al. 1 et 2 LDCh et
+art. 26 al. 1 RDCh)"
+Art. A1-1 al. 1, Tableau, "FR 104" /
+"Montant forfaitaire"
+Art. A1-1 al. 1, Tableau, "FR 107" / "Infractions (art. 20 al. 2,
+35 al. 2, 36 al. 1 et 38
+al. 1 et 2 LDCh et
+art. 26 al. 1 RDCh)"
+
+Type de
+modification
+renommé
+
+Adoption
+
+Source (ROF depuis 2002)
+
+13.06.2023
+
+Entrée en
+vigueur
+01.01.2024
+
+modifié
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+modifié
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+modifié
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+modifié
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+10
+
+2023_051
