@@ -1,417 +1,160 @@
 ---
 jurisdiction: "VS"
 number: "417.403"
-title: "Reglement über die institutionelle Anerkennung und die Validierung erworbener Fähigkeiten"
+title: "Reglement über die institutionelle Anerkennung von informell erworbenen Fähigkeiten"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/98950/de"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/417.403/versions/3282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19367"
-format: "pdf"
+format: "lexwork"
 ---
 
 417.403
 
-Reglement
-über die institutionelle Anerkennung und die
-Validierung erworbener Fähigkeiten
-vom 20.02.2008 (Stand 01.01.2007)
+Reglement<br>über die institutionelle Anerkennung von informell erworbenen Fähigkeiten
+
+(RIA)
+
+vom 10.01.2024 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember
-2002 und die Berufsbildungsverordnung;
+
+eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (BBG) und die Berufsbildungsverordnung vom 19. November 2003 (BBV);
+
 eingesehen Artikel 57 Absatz 1 der Kantonsverfassung;
-eingesehen das Weiterbildungsgesetz vom 2. Februar 2001;
-eingesehen das Gesetz über die Beschäftigung und die Massnahmen zugunsten von Arbeitslosen vom 23. November 1995;
-auf Antrag des Departements für Erziehung, Kultur und Sport,
-beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
 
-Anwendungsbereich
+eingesehen die Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung vom 9. Februar 2011 (VOEGBBG);
 
-Dieses Reglement definiert die Bedingungen und den Prozess der zuständigen kantonalen Behörden für die offizielle Bestätigung der nicht formell
-erworbenen Fähigkeiten und Geschicklichkeiten einer Person.
-1
+eingesehen das kantonale Weiterbildungsgesetz vom 13. März 2020 (WBG);
 
-Es bestimmt die mit der Führung und Betreuung des Verfahrens beauftragten Behörden:
-2
+eingesehen das kantonale Gesetz über die Beschäftigung und die Massnahmen zugunsten von Arbeitslosen vom 13. Dezember 2012 (BMAG);
 
-a)
-b)
+auf Antrag des für die Bildung zuständigen Departements,
 
-für die institutionelle Anerkennung der Fähigkeiten (AF);
-für die Validierung erworbener Fähigkeiten (VF), und die Aushändigung der entsprechenden Bestätigungen.
+verordnet: [^1]
 
-Alle Personen-, Status- oder Funktionsbezeichnungen dieses Reglements
-gelten für beide Geschlechter.
-3
+# 1 Allgemeine Bestimmungen
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Dieses Reglement definiert die Bedingungen und das Verfahren der zuständigen kantonalen Behörden für die offizielle Bestätigung der informell erworbenen Fähigkeiten und Fertigkeiten einer Person.
 
-417.403
-Art. 2
+<sup>2</sup> Es bestimmt die mit der Führung und Betreuung des Verfahrens der institutionellen Anerkennung von informell erworbenen Fähigkeiten (nachfolgend: AF) beauftragten Behörden.
 
-Ziele
+###### Art. 2 AF - Definition
 
-Die institutionelle Anerkennung und die Validierung der nicht formell erworbenen Fähigkeiten fördern insbesondere:
-1
+<sup>1</sup> Die AF bezeichnet das Verfahren, nach dessen Abschluss die zuständige Behörde bescheinigt, dass sich eine Person in einer beruflichen Tätigkeit, die von der zuständigen eidgenössischen Behörde registriert ist oder nicht, durch Berufspraxis relevante Fähigkeiten angeeignet hat.
 
-a)
-b)
-c)
+<sup>2</sup> Die beruflichen Qualifikationsverfahren für Erwachsene, die zu einem Abschluss der beruflichen Grundbildung führen, werden in der entsprechenden Verordnung definiert.
 
-die berufliche Mobilität und Flexibilität;
-die berufliche Wiedereingliederung;
-die Förderung einer bestätigten Ausbildung von unvollständig qualifizierten Personen.
+###### Art. 3 Ziele
 
-Art. 3
+<sup>1</sup> Die AF fördert insbesondere:
 
-Institutionelle Anerkennung (AF) - Definition
+- a) die berufliche Mobilität und Flexibilität;
+- b) die berufliche Wiedereingliederung;
+- c) die Förderung einer bestätigten Ausbildung von unvollständig oder nicht qualifizierten Personen.
 
-Die institutionelle Anerkennung bezeichnet das Verfahren, nach dessen
-Abschluss die zuständige Behörde bestätigt, dass sich eine Person in einer
-beruflichen Tätigkeit, die von der zuständigen eidgenössischen Behörde
-(BBT) registriert ist oder nicht, berufliche Fähigkeiten angeeignet hat.
-1
+###### Art. 4 Zielpublikum
 
-Art. 4
+<sup>1</sup> Die AF richtet sich hauptsächlich an Personen, die nicht im Besitz eines Berufstitels sind, der ihrem Tätigkeitssektor entspricht oder die in einem Berufsbereich arbeiten, der nicht durch ein durch die entsprechende Gesetzgebung vorgesehenes Zertifikationssystem abgedeckt ist.
 
-Validierung erworbener Fähigkeiten (VF) - Definition
+###### Art. 5 Grundlage
 
-Die Validierung erworbener Fähigkeiten bezeichnet das Verfahren, nach
-dessen Abschluss die zuständige Behörde das Bestehen einer beruflichen
-Grundausbildung durch das Aushändigen eines offiziellen, durch die eidgenössische oder kantonale Gesetzgebung vorgesehenen Titels, bestätigt.
-1
+<sup>1</sup> Die AF stützt sich auf eine Bilanz der Kompetenzen und eine Bewertung am Arbeitsplatz im Rahmen eines Praktikums auf dem ersten Arbeitsmarkt.
 
-Art. 5
+<sup>2</sup> Die Bewertung der Kompetenzen wird von Fachleuten aus dem jeweiligen Tätigkeitsgebiet vorgenommen, die vom entsprechenden Berufsverband anerkannt sind.
 
-Zielpublikum
+###### Art. 6 Bedingungen der AF
 
-Die institutionelle Anerkennung der nicht formell erworbenen Tätigkeiten
-richtet sich an Personen, die nicht im Besitz eines Berufstitels sind, der ihrem Tätigkeitssektor entspricht oder die in einem Berufsbereich arbeiten,
-der nicht durch ein durch die entsprechende Gesetzgebung vorgesehenes
-Zertifikationssystem abgedeckt ist.
-1
+<sup>1</sup> An einem AF-Verfahren kann jede Person teilnehmen, die die folgenden kumulativen Bedingungen erfüllt:
 
-Die Validierung nicht formell erworbener Tätigkeiten richtet sich hauptsächlich an Personen, die in einem offiziell registrierten Beruf eine berufliche Tätigkeit ausüben, ohne das entsprechende Diplom zu besitzen; sie
-können darauf aber Anspruch erheben, sei es durch die Berufserfahrung,
-die sie sich angeeignet haben, oder durch Ausbildungszusätze, die sie besucht haben.
-2
+- a) im Wallis wohnhaft sein;
+- b) relevante Berufserfahrung im entsprechenden Tätigkeitsgebiet haben;
+- c) in der Lage sein, ihre praktischen Fähigkeiten im entsprechenden Tätigkeitsbereich nachzuweisen.
 
-2
+<sup>2</sup> Personen, deren Antrag von der Arbeitslosenversicherung oder anderen institutionellen Partnern, welche die Kosten übernehmen, eingereicht wird, können das AF-Verfahren ebenfalls in Anspruch nehmen.
 
-417.403
-Art. 6
+<sup>3</sup> Ausserhalb des Kantons wohnhafte Personen senden ihren Antrag dem zuständigen Amt ihres Wohnkantons. Dieses Amt behandelt den Fall nach Absprache mit der zuständigen Dienststelle des Kantons Wallis.
 
-Grundlage
+###### Art. 7 Dauer des AF-Verfahrens
 
-Die institutionelle Anerkennung und die Validierung nicht formell erworbener Fähigkeiten stützen sich auf eine Bilanz der Kompetenzen und auf deren Bewertung.
-1
+<sup>1</sup> Die Dauer des AF-Verfahrens umfasst die Zeit für die Bilanz der Kompetenzen und die Zeit für das vierwöchige Praktikum, das zur Bewertung der Kompetenzen organisiert wird.
 
-Die Bewertung der Kompetenzen wird durch eine Vorrichtung/ein System
-vorgenommen, die/das durch die zuständige kantonale Behörde zugelassen ist.
-2
+# 2 Zuständige Behörden
 
-Art. 7
+###### Art. 8 Führung des Verfahrens
 
-Bedingungen
+<sup>1</sup> Das in diesem Reglement vorgesehene AF-Verfahren fällt in den Zuständigkeitsbereich des für die Bildung zuständigen Departements (nachfolgend: Departement) und wird unter der operativen Leitung des Amts für Berufs-, Studien- und Laufbahnberatung (nachfolgend: Amt) durchgeführt.
 
-Sämtliche Personen, die nachstehende Grundbedingungen erfüllen, können im Kanton die Anwendung des einen oder anderen Vorgehens beanspruchen:
-1
+<sup>2</sup> Darin eingeschlossen sind, je nach anzuwendendem Verfahren, folgende Partner:
 
-a)
-b)
+- a) die Arbeitgeberverbände;
+- b) die Arbeitnehmervertretungen;
+- c) zugelassene Experten der betroffenen Branche;
+- d) betroffene Unternehmen und Institutionen.
 
-im Wallis wohnhaft sein;
-während mindestens fünf Jahren eine berufliche Tätigkeit nachweisen
-können.
+###### Art. 9 Aufgaben des Amts
 
-Personen, deren Antrag von der Arbeitslosenversicherung oder anderen
-institutionellen Partnern, welche die Kosten übernehmen, eingereicht wird,
-können das AF- oder VF-Verfahren ebenfalls in Anspruch nehmen.
-2
+<sup>1</sup> Die operative Führung, die Begleitung der Personen, die Betreuung der Dossiers und die Verwaltung der Bescheinigungen werden dem Amt übertragen, welches verantwortlich für die Organisation und die Betreuung der verschiedenen Etappen der AF ist; dies in Zusammenarbeit mit den für die Expertise verantwortlichen Partnern und den betroffenen Wirtschaftskreisen.
 
-Ausserhalb des Kantons wohnhafte Personen senden ihren Antrag dem
-zuständigen Amt ihres Wohnkantons. Dieses Amt behandelt den Fall nach
-Absprache mit der zuständigen Dienststelle des Kantons Wallis (DB).
-3
+# 3 Ablauf
 
-4
+###### Art. 10 Durchführungsantrag
 
-Interkantonale Bestimmungen bleiben vorbehalten.
+<sup>1</sup> Die AF wird insbesondere auf Antrag der betroffenen Person, eines Unternehmens oder einer beruflichen Wiedereingliederungsorganisation durchgeführt.
 
-Art. 8
+###### Art. 11 Etappen des AF-Verfahrens
 
-Dauer des VF-Verfahrens
+<sup>1</sup> Das AF-Verfahren beinhaltet folgende Etappen:
 
-Die Dauer des VF-Verfahrens wird von der zuständigen Behörde festgelegt und zwar je nach Berufssektor und dem Niveau der Fähigkeiten zum
-Zeitpunkt der Bewertung.
-1
+- a) die Bilanz der Kompetenzen, die insbesondere dazu beiträgt, die im Rahmen der beruflichen und/oder persönlichen Tätigkeit erworbenen Fähigkeiten zu identifizieren und diese dann aufzulisten;
+- b) die Bewertung der genannten Kompetenzen durch vom jeweiligen Berufsverband anerkannte Fachleute aus dem betreffenden Tätigkeitsgebiet im Rahmen eines Praktikums in einem Unternehmen.
 
-2 Zuständige Behörden
-Art. 9
+<sup>2</sup> Nach Abschluss dieser Etappen wird die kantonale Bestätigung der AF ausgehändigt.
 
-Führung des Verfahrens
+# 4 Bestätigungen und Zertifikationen
 
-Die in diesem Reglement vorgesehenen AF- und VF-Verfahren, fallen in
-den Kompetenzbereich des Departements für Erziehung, Kultur und Sport
-(DEKS), insbesondere der Dienststelle für Berufsbildung und auf operativem Niveau den Studien- und Berufsberatungsstellen.
-1
+###### Art. 12 Kantonale Bestätigung der AF
 
-3
+<sup>1</sup> Das AF-Verfahren gibt Anrecht auf eine kantonale Bestätigung, die die anerkannten Fähigkeiten in den beruflich ausgeführten Tätigkeiten/Bereichen mit einer Gewichtung ihres Beherrschungsgrads aufführt.
 
-417.403
-Darin eingeschlossen sind, je nach dem zu führenden Verfahren, folgende
-Partner:
-2
+<sup>2</sup> Die kantonale Bestätigung der AF ist formell nicht gleichwertig zu einem Teil oder der Gesamtheit eines offiziellen Titels, der durch die eidgenössische oder kantonale Gesetzgebung vorgesehen ist.
 
-a)
-b)
-c)
-d)
-e)
+# 5 Finanzierung
 
-die Arbeitgeberverbände;
-die Arbeitnehmervertreter;
-zugelassene Experten der betroffenen Branche;
-betroffene Berufsbildungszentren;
-betroffene Unternehmen und Institutionen.
+###### Art. 13 Finanzierung - Prinzipien
 
-Art. 10
+<sup>1</sup> Die Leistungen müssen bezahlt werden.
 
-Aufgaben der Studien- und Berufsberatungsstellen
+<sup>2</sup> Die Kosten gehen zu Lasten der Person und/oder der Organisation, die das Verfahren in Auftrag gegeben hat. Der Staat kann es teilweise oder ganz subventionieren.
 
-Die operative Führung und die Betreuung der Dossiers wird den Studienund Berufsberatungsstellen übertragen, welche verantwortlich sind für die
-Organisation und die Betreuung der verschiedenen Etappen der AF- und
-VF-Verfahren; dies in Zusammenarbeit mit den für die Expertise und die
-Berufsbildung verantwortlichen Partnern.
-1
+<sup>3</sup> Die Beteiligung der Partner des Arbeitsmarktes wird gefördert.
 
-Art. 11
+<sup>4</sup> Das Departement bestimmt die finanziellen Beteiligungen der Interessierten.
 
-Berufliche Validierungskommission
+# 6 Rechtsmittel
 
-Für jeden Beruf, für welchen ein VF-Verfahren eingeleitet wird, ernennt
-der Staatsrat eine berufliche Validierungskommission.
-1
+###### Art. 14 Beschwerde
 
-2
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dem vorliegenden Reglement kann innert 30 Tagen seit deren Eröffnung beim Departement Beschwerde eingereicht werden. Die Beschwerde an das Kantonsgericht bleibt vorbehalten.
 
-Diese Kommission setzt sich zusammen aus:
+<sup>2</sup> Auf das Beschwerdeverfahren findet das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege Anwendung (VVRG).
 
-a)
+CSW RO/AGS 2024-008
 
-b)
-c)
-d)
+# Änderungstabelle - Nach Beschluss
 
-zwei Vertretern der Organisationen der Arbeitswelt, die den betroffenen Ausbildungsbereich vertreten: ein Arbeitgebervertreter und ein
-Arbeitnehmervertreter;
-dem durch das DEKS ernannten Chefexperten des betroffenen Bereichs;
-einem Vertreter der Studien- und Berufsberatungsstelle, welcher das
-Präsidium der Kommission leitet;
-einem Vertreter der Ausbildungsinstitution des betroffenen Bereichs.
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.01.2024 | 01.01.2024 | Erlass | Erstfassung | RO/AGS 2024-008 |
 
-Art. 12
-1
+# Änderungstabelle - Nach Artikel
 
-Die Aufgaben der beruflichen Validierungskommission sind:
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.01.2024 | 01.01.2024 | Erstfassung | RO/AGS 2024-008 |
 
-a)
-b)
-c)
-d)
-
-4
-
-Aufgaben der beruflichen Validierungskommission
-
-festlegen der Evaluationsmodalitäten;
-beauftragen der durch das DEKS ernannten Experten;
-durchführen der Qualitätskontrolle über den Verlauf des Verfahrens;
-bei Bedarf Anhören jeder Person, die eine Anerkennung oder Validierung ihrer Fähigkeiten verlangt.
-
-417.403
-Je nach dem zu behandelnden Fall kann die Kommission eine entsprechende Unterkommission oder Experten zuziehen oder beauftragen.
-2
-
-3 Die Modalitäten
-Art. 13
-
-Antrag für Durchführung
-
-Die institutionelle Anerkennung und die Validierung erworbener Fähigkeiten werden auf Antrag der betroffenen Person, eines Unternehmens oder
-insbesondere einer beruflichen Wiedereingliederungsorganisation beantragt.
-1
-
-Im Zweifelsfall über die Zweckmässigkeit, die Durchführung eines vom
-Reglement vorgesehenen Antrages vorzunehmen, konsultiert die Studienund Berufsberatungsstelle die betroffenen Berufspartner.
-2
-
-Art. 14
-
-Anträge
-
-Der Kandidat hinterlegt ein Dossier, welches die Belege enthält, die den
-Aufnahmebedingungen entsprechen, sowie eine solide Begründung.
-1
-
-Eine Ausnahme der Aufnahmebedingungen kann von der beruflichen Validierungskommission gewährt werden, gemäss den Richtlinien des Bundesamtes für Berufsbildung und Technologie.
-2
-
-Art. 15
-
-Etappen der AF- und VF-Verfahren
-
-Die AF- und VF-Verfahren beinhalten im Prinzip folgende gemeinsame
-Etappen:
-1
-
-a)
-
-b)
-
-die Bilanz der Kompetenzen, welche dazu beiträgt, die erworbenen
-Fähigkeiten, die im Rahmen der beruflichen und/oder persönlichen
-Tätigkeit erworben wurden, zu identifizieren;
-die Evaluation dieser Kompetenzen durch die zugelassene Vorrichtung oder das zugelassene System.
-
-Für das VF-Verfahren muss die betroffene Person Ausbildungszusätze
-besuchen gemäss den durch die zuständigen Behörden erlassenen Bestimmungen. Die Aneignung dieser Ausbildungszusätze wird regelmässig
-und entsprechend der Voranschreitung evaluiert.
-2
-
-Nach Abschluss dieser Etappen wird der entsprechende Titel ausgehändigt.
-3
-
-5
-
-417.403
-Art. 16
-
-Zusatzausbildung hinsichtlich der Validierung erworbener Fähig-keiten
-
-Die Zusatzausbildung ist obligatorisch für Branchen, welche nach der Evaluation nicht anerkannt sind.
-1
-
-Sie kann in verschiedenen Formen durchgeführt werden (insbesondere
-durch Module) und wird in Zusammenarbeit mit dem Kandidaten und in Koordination mit den Ausbildungsinstitutionen organisiert.
-2
-
-Jedes Ausbildungsmodul muss evaluiert werden. Diese Evaluation ist Gegenstand einer entsprechenden Bestätigung.
-3
-
-4 Bestätigungen und Zertifikationen
-Art. 17
-
-Kantonale Bestätigung der AF
-
-Das AF-Verfahren gibt Anrecht auf eine kantonale Bestätigung, welche die
-anerkannten Fähigkeiten in den beruflich ausgeführten Tätigkeiten / Bereichen detailliert aufführt.
-1
-
-Die Bestätigung der AF stellt keinen gleichwertigen formellen Teil oder
-einen offiziellen Titel dar, der durch die Eidgenössische oder Kantonale Gesetzgebung vorgesehen ist.
-2
-
-Art. 18
-
-Schlusszertifikat der VF
-
-Die Validierung kann zum Erlangen des Eidgenössischen Fähigkeitsausweises (nachstehend: EFA) oder des Eidgenössischen Berufsattests (nachstehend: EBA) führen.
-1
-
-Der Vermerk über den Erfolg jeder Branche steht auf einem offiziellen Dokument, das alle für den Erhalt des offiziellen Titels zu erlangenden Branchen aufzeigt.
-2
-
-Die erfolgreiche Evaluation aller erforderlichen Branchen im angestrebten
-Beruf gibt Anspruch auf den durch die Eidgenössische oder Kantonale Ge setzgebung vorgesehenen Titel.
-3
-
-6
-
-417.403
-5 Schlussbestimmungen
-Art. 19
-1
-
-Finanzierung - Prinzipien
-
-Die Leistungen müssen bezahlt werden.
-
-Die Kosten gehen zu Lasten der Person und/oder der Organisation, die
-das Verfahren in Auftrag gegeben hat. Der Staat kann es teilweise oder
-ganz subventionieren.
-2
-
-3
-
-Die Beteiligung der Partner des Arbeitsmarktes wird gefördert.
-
-4
-
-Das DEKS bestimmt die finanziellen Beteiligungen der Interessierten.
-
-Art. 20
-
-Beschwerde
-
-Gegen Entscheide kann beim Departement für Erziehung, Kultur und
-Sport (DEKS) Beschwerde eingelegt werden.
-1
-
-Das Beschwerdeverfahren wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-2
-
-Art. 21
-
-Inkrafttreten
-
-Dieses Reglement wird im Amtsblatt veröffentlicht und tritt rückwirkend auf
-den 1. Januar 2007 in Kraft.
-1
-
-7
-
-417.403
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-20.02.2008
-
-8
-
-Inkrafttreten
-01.01.2007
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 10/2008
-
-417.403
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-20.02.2008
-
-Inkrafttreten
-01.01.2007
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 10/2008
-
-9
+[^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
