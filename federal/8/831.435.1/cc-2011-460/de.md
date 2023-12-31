@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Verordnung vom 22. Juni 2011 über die Aufsicht in der beruflichen Vorsorge (BVV 1)"
 short: "BVV 1"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2011-460-20230123-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2011-460-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Aufsicht in der beruflichen Vorsorge
 
 (BVV 1)
 
-vom 10. und 22. Juni 2011 (Stand am 23. Januar 2023)
+vom 10. und 22. Juni 2011 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -49,7 +49,7 @@ Das Verzeichnis enthält:
 - a. das Register für die berufliche Vorsorge nach Artikel 48 BVG;
 - b. die Liste der nicht registrierten Vorsorgeeinrichtungen sowie der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen.
 
-<sup>3</sup> Jede Eintragung im Verzeichnis muss die Bezeichnung und die Adresse der Einrichtung sowie das Datum der Aufsichtsübernahmeverfügung enthalten. Jede Eintragung in der Liste muss zudem die Angabe enthalten, ob es sich bei der Einrichtung um eine nur in der überobligatorischen Vorsorge tätige Vorsorgeeinrichtung, eine Freizügigkeitseinrichtung oder eine Einrichtung der Säule 3a handelt.
+<sup>3</sup> Jede Eintragung im Verzeichnis muss die Unternehmens-Identifikationsnummer, die Bezeichnung und die Adresse der Einrichtung sowie das Datum der Aufsichtsübernahmeverfügung enthalten. Jede Eintragung in der Liste muss zudem die Angabe enthalten, ob es sich bei der Einrichtung um eine nur in der überobligatorischen Vorsorge tätige Vorsorgeeinrichtung, eine Freizügigkeitseinrichtung oder eine Einrichtung der Säule 3a handelt.[^2]
 
 <sup>4</sup> Das Verzeichnis ist öffentlich und wird im Internet publiziert.
 
@@ -87,32 +87,23 @@ Die Kosten der Oberaufsichtskommission und ihres Sekretariats setzen sich zusamm
 - b. der Aufsicht über die Anlagestiftungen, den Sicherheitsfonds und die Auffangeinrichtung;
 - c. der Leistungen des Bundesamts für Sozialversicherungen (BSV) für die Oberaufsichtskommission und das Sekretariat.
 
-<sup>2</sup> Die Kosten werden vollständig durch Abgaben und Gebühren gedeckt.[^2]
+<sup>2</sup> Die Kosten werden vollständig durch Abgaben und Gebühren gedeckt.[^3]
 
-<sup>3</sup> Die Oberaufsichtskommission setzt die jährlichen Aufsichtsabgaben nach Artikel 7 Absatz 1 Buchstabe b und Artikel 8 Absatz 1 auf der Basis der Kosten fest, die ihr und ihrem Sekretariat im Geschäftsjahr entstanden sind. [^3]
+<sup>3</sup> Die Oberaufsichtskommission ermittelt die Kosten, die ihr und ihrem Sekretariat im Geschäftsjahr entstanden sind und ordnet sie den jährlichen Aufsichtsabgaben nach den Artikeln 7 Absatz 1 und 8 Absatz 1 zu.[^4]
 
-###### Art. 7[^4] Aufsichtsabgabe der Aufsichtsbehörden
+###### Art. 7[^5] Aufsichtsabgabe für die System- und Oberaufsicht
 
-<sup>1</sup>
+<sup>1</sup> Die Aufsichtsabgabe für die System- und Oberaufsicht über die Aufsichtsbehörden deckt die Kosten der Oberaufsichtskommission und ihres Sekretariats, soweit diese nicht aus dem Ertrag der Gebühren für Verfügungen und Dienstleistungen gedeckt sind, sowie die Kosten des Sicherheitsfonds für die Abgabenerhebung bei den Vorsorgeeinrichtungen gemäss Artikel 56 Absatz 1 Buchstabe i BVG.
 
-Die Aufsichtsabgabe der Aufsichtsbehörden für das Geschäftsjahr setzt sich zusammen aus:
+<sup>2</sup> Sie beträgt höchstens 6 Franken pro Million Franken der Summe der reglementarischen Austrittsleistungen aller Versicherten und des mit zehn multiplizierten Betrags sämtlicher Renten der dem Freizügigkeitsgesetz vom 17. Dezember 1993[^6] unterstellten Vorsorgeeinrichtungen, wie sie aus der Betriebsrechnung des Geschäftsjahrs hervorgehen, für das die Aufsichtsabgabe geschuldet ist.
 
-- a. einer Grundabgabe von 300 Franken für jede beaufsichtigte Vorsorgeeinrichtung, die dem Freizügigkeitsgesetz vom 17. Dezember 1993[^5] unterstellt ist;
-- b. einer Zusatzabgabe.
+<sup>3</sup> Die Oberaufsichtskommission stellt dem Sicherheitsfonds die zu entrichtenden Aufsichtsabgaben spätestens neun Monate nach Abschluss ihres Geschäftsjahres in Rechnung.
 
-<sup>2</sup> Die Zusatzabgabe deckt die Kosten der Oberaufsichtskommission und ihres Sekretariats für die Tätigkeit als Oberaufsicht, soweit diese nicht aus dem Ertrag der Grundabgabe und der Gebühren gedeckt sind. Sie beträgt höchstens 80 Rappen für jede bei der beaufsichtigten Vorsorgeeinrichtung aktiv versicherte Person und für jede von der Vorsorgeeinrichtung ausbezahlte Rente.
-
-<sup>3</sup> Die Oberaufsichtskommission stellt die Aufsichtsabgabe den Aufsichtsbehörden neun Monate nach Abschluss des Geschäftsjahres der Oberaufsichtskommission in Rechnung.
-
-<sup>4</sup> Stichtag für die Erhebung der Zahl der Vorsorgeeinrichtungen, der aktiv Versicherten und der ausbezahlten Renten ist der 31. Dezember des dem Geschäftsjahr der Oberaufsichtskommission vorangehenden Jahres.
-
-<sup>5</sup> Für Vorsorgeeinrichtungen in Liquidation wird die Abgabe letztmals für das Geschäftsjahr erhoben, in welches die Liquidationsverfügung fällt.
-
-###### Art. 8[^6] Aufsichtsabgabe des Sicherheitsfonds, der Auffangeinrichtung<br>und der Anlagestiftungen
+###### Art. 8[^7] Aufsichtsabgabe des Sicherheitsfonds, der Auffangeinrichtung<br>und der Anlagestiftungen
 
 <sup>1</sup>
 
-Die Aufsichtsabgabe des Sicherheitsfonds, der Auffangeinrichtung und der Anlagestiftungen deckt die Kosten der Oberaufsichtskommission und ihres Sekretariats für die Tätigkeit als Direktaufsicht im Geschäftsjahr, soweit diese Kosten nicht durch die Gebühren der beaufsichtigten Einrichtungen und die Abgaben der Anlagestiftungen auf den Sondervermögen gedeckt sind. Sie berechnet sich nach den Vermögen der Einrichtungen aufgrund folgender Ansätze:
+Die Aufsichtsabgabe des Sicherheitsfonds, der Auffangeinrichtung und der Anlagestiftungen deckt die Kosten der Oberaufsichtskommission und ihres Sekretariats für die Tätigkeit als Direktaufsicht im Geschäftsjahr, soweit diese Kosten nicht durch die Gebühren der beaufsichtigten Einrichtungen und die Abgaben der Anlagestiftungen <br><br><br>auf den Sondervermögen gedeckt sind. Sie berechnet sich nach den Vermögen der Einrichtungen aufgrund folgender Ansätze:
 
 - a. bis 100 Millionen Franken: höchstens 0,030 Promille;
 - b. über 100 Millionen bis 1 Milliarde Franken: höchstens 0,025 Promille;
@@ -140,8 +131,8 @@ Die Aufsichtsabgabe des Sicherheitsfonds, der Auffangeinrichtung und der Anlages
 |  | e. Aufhebung einer Anlagestiftung |  | 1 500–20 000 |
 |  | f. Fusion von Anlagestiftungen |  | 1 000–30 000 |
 |  | g. Aufsichtsmassnahmen |  | 200–50 000 |
-|  | h.[^7] Zulassung des Experten oder der Expertin für berufliche Vorsorge |  | 500–5 000 |
-|  | i.[^8] Befähigungserklärung für Personen und Institutionen nach Artikel 48*f* Absatz 5 der Verordnung vom 18. April 1984[^9] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge |  | 500– 5 000 |
+|  | h.[^8] Zulassung des Experten oder der Expertin für berufliche Vorsorge |  | 500– 5 000 |
+|  | i.[^9] Befähigungserklärung für Personen und Institutionen nach Artikel 48*f* Absatz 5 der Verordnung vom 18. April 1984[^10] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge |  | 500– 5 000 |
 
 <sup>2</sup> Für die Berechnung nach Zeitaufwand gilt ein Ansatz von 250 Franken pro Stunde.
 
@@ -153,7 +144,7 @@ Die Aufsichtsabgabe des Sicherheitsfonds, der Auffangeinrichtung und der Anlages
 
 ###### Art. 11 Allgemeine Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^10].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^11].
 
 # 4. Abschnitt: Bestimmungen über die Gründung von Einrichtungen<br>der beruflichen Vorsorge
 
@@ -176,12 +167,12 @@ Sie müssen insbesondere folgende Unterlagen einreichen:
 
 Für die Prüfung der Integrität und der Loyalität der Verantwortlichen müssen sie der Aufsichtsbehörde zudem folgende Unterlagen einreichen:
 
-- a.[^11] bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, einen unterzeichneten Lebenslauf, Referenzen und einen Privatauszug aus dem Strafregister-Informationssystem VOSTRA;
+- a.[^12] bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, einen unterzeichneten Lebenslauf, Referenzen und einen Privatauszug aus dem Strafregister-Informationssystem VOSTRA;
 - b. bei Gesellschaften: die Statuten, einen Auszug aus dem Handelsregister oder eine entsprechende Bestätigung, einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und gegebenenfalls der Gruppenstruktur sowie Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren.
 
 ###### Art. 13 Prüfung durch die Aufsichtsbehörde
 
-<sup>1</sup> Die Aufsichtsbehörde prüft, ob die geplante Organisation, die Geschäftsführung, die Vermögensverwaltung sowie die Vermögensanlage den gesetzlichen und reglementarischen Bestimmungen entsprechen, insbesondere ob der organisatorische Aufbau, die Abläufe und Aufgaben klar und hinreichend geregelt sind und ob die Artikel 51*b* Absatz 2 BVG und 48*h* der Verordnung vom 18. April 1984[^12] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge eingehalten werden.
+<sup>1</sup> Die Aufsichtsbehörde prüft, ob die geplante Organisation, die Geschäftsführung, die Vermögensverwaltung sowie die Vermögensanlage den gesetzlichen und reglementarischen Bestimmungen entsprechen, insbesondere ob der organisatorische Aufbau, die Abläufe und Aufgaben klar und hinreichend geregelt sind und ob die Artikel 51*b* Absatz 2 BVG und 48*h* der Verordnung vom 18. April 1984[^13] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge eingehalten werden.
 
 <sup>2</sup> Bei der Prüfung der Vorsorgereglemente achtet sie insbesondere darauf, dass die reglementarischen Leistungen und deren Finanzierung sich auf eine Bestätigung des Experten oder der Expertin für berufliche Vorsorge stützen, woraus hervorgeht, dass das finanzielle Gleichgewicht gewährleistet ist.
 
@@ -189,7 +180,7 @@ Für die Prüfung der Integrität und der Loyalität der Verantwortlichen müsse
 
 Bei der Prüfung der Integrität und Loyalität der Verantwortlichen berücksichtigt sie insbesondere:
 
-- a.[^13] strafrechtliche Verurteilungen, die im Privatauszug des Strafregister-Informationssystems VOSTRA erscheinen;
+- a.[^14] strafrechtliche Verurteilungen, die im Privatauszug des Strafregister-Informationssystems VOSTRA erscheinen;
 - b. bestehende Verlustscheine;
 - c. hängige Gerichts- und Verwaltungsverfahren.
 
@@ -255,20 +246,20 @@ Das bei der Gründung gewidmete Vermögen der Anlagestiftung muss mindestens 100
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 29. Juni 1983[^14] über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen;
-- 2. Verordnung vom 17. Oktober 1984[^15] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, mit Wirkung am 31. Dezember 2014.
+- 1. Verordnung vom 29. Juni 1983[^15] über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen;
+- 2. Verordnung vom 17. Oktober 1984[^16] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, mit Wirkung am 31. Dezember 2014.
 
 ###### Art. 24 Änderung bisherigen Rechts
 
-Die Handelsregisterverordnung vom 17. Oktober 2007[^16] wird wie folgt geändert:
+Die Handelsregisterverordnung vom 17. Oktober 2007[^17] wird wie folgt geändert:
 
-…[^17]
+…[^18]
 
 ###### Art. 25 Übergangsbestimmungen
 
 <sup>1</sup> Die kantonale Aufsichtsbehörde informiert die Oberaufsichtskommission über ihre Errichtung als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit nach Artikel 61 BVG.
 
-<sup>2</sup> Für die Gebühren zulasten der Einrichtungen unter der direkten Aufsicht des BSV gilt die Verordnung vom 17. Oktober 1984[^18] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, solange die Aufsicht über diese Einrichtungen nicht den kantonalen Aufsichtsbehörden übergeben worden ist.
+<sup>2</sup> Für die Gebühren zulasten der Einrichtungen unter der direkten Aufsicht des BSV gilt die Verordnung vom 17. Oktober 1984[^19] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, solange die Aufsicht über diese Einrichtungen nicht den kantonalen Aufsichtsbehörden übergeben worden ist.
 
 <sup>3</sup> Im Jahr der Aufsichtsübergabe ist die jährliche Aufsichtsgebühr nach altem Recht *pro rata temporis* bis zum Datum der Übergabe geschuldet. Das BSV legt die Gebühr, gestützt auf den letzten ihm verfügbaren Jahresbericht der Einrichtung, in der Verfügung zur Übertragung der Aufsicht fest und stellt sie der Einrichtung in Rechnung.
 
@@ -276,30 +267,38 @@ Die Handelsregisterverordnung vom 17. Oktober 2007[^16] wird wie folgt geändert
 
 <sup>5</sup> Das BSV übergibt die Aufsicht über die Vorsorgeeinrichtung bis am 31. Dezember 2014 der zuständigen kantonalen Aufsichtsbehörde; innerhalb dieser Frist legt es den Zeitpunkt der Übergabe fest. Zuständig ist die kantonale Aufsichtsbehörde am Sitz der Einrichtung im Zeitpunkt der Übergabe. Sobald die Verfügung zur Übertragung der Aufsicht rechtskräftig ist, wird sie dem Handelsregisteramt zwecks Änderung des Eintrags übermittelt.
 
-###### Art. 25a[^19] Übergangsbestimmung zur Änderung vom 2. Juli 2014
+###### Art. 25a[^20] Übergangsbestimmung zur Änderung vom 2. Juli 2014
 
 Artikel 6 Absätze 2 und 3 sowie die Artikel 7 und 8 der Änderung vom 2. Juli 2014 sind erstmals für das Geschäftsjahr 2014 anwendbar.
+
+###### Art. 25b[^21] Übergangsbestimmungen zur Änderung vom 22. November 2023
+
+<sup>1</sup> Die Verzeichnisse der beaufsichtigten Einrichtungen werden bis 31. Dezember 2025 mit der Unternehmens-Identifikationsnummer ergänzt.
+
+<sup>2</sup> Der Sicherheitsfonds zieht die Aufsichtsabgabe nach Artikel 64*c* Absatz 1 Buchstabe a BVG erstmals für das Geschäftsjahr 2024 der Oberaufsichtskommission nach der neuen Berechnungsgrundlage ein.
 
 ###### Art. 26 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 [^1]: SR 831.40
-[^2]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
-[^3]: Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
-[^4]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
-[^5]: SR 831.42
-[^6]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^2]: Fassung gemäss Anhang Ziff. 5 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^3]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^4]: Eingefügt durch Ziff. I der V vom 2. Juli 2014 (AS 2014 2317). Fassung gemäss Anhang Ziff. 5 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^5]: Fassung gemäss Anhang Ziff. 5 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^6]: SR 831.42
 [^7]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
-[^8]: Eingefügt durch den Anhang der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1349).
-[^9]: SR 831.441.1
-[^10]: SR 172.041.1
-[^11]: Fassung gemäss Anhang 10 Ziff. II 26 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^12]: SR 831.441.1
-[^13]: Fassung gemäss Anhang 10 Ziff. II 26 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^14]: [AS 1983 829; 1996 146 Ziff. I 10; 1998 1662 Art. 28, 1840; 2004 4279 Anhang Ziff. 3, 4653; 2006 4705 Ziff. II 94]
-[^15]: [AS 1984 1224; 2004 4279 Anhang Ziff. 4, 4653]
-[^16]: SR 221.411
-[^17]: Die Änderung kann unter AS 2011 3425 konsultiert werden.
-[^18]: AS 1984 1224; 2004 4279, 4653
-[^19]: Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^8]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^9]: Eingefügt durch den Anhang der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1349).
+[^10]: SR 831.441.1
+[^11]: SR 172.041.1
+[^12]: Fassung gemäss Anhang 10 Ziff. II 26 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^13]: SR 831.441.1
+[^14]: Fassung gemäss Anhang 10 Ziff. II 26 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^15]: [AS 1983 829; 1996 146 Ziff. I 10; 1998 1662 Art. 28, 1840; 2004 4279 Anhang Ziff. 3, 4653; 2006 4705 Ziff. II 94]
+[^16]: [AS 1984 1224; 2004 4279 Anhang Ziff. 4, 4653]
+[^17]: SR 221.411
+[^18]: Die Änderung kann unter AS 2011 3425 konsultiert werden.
+[^19]: AS 1984 1224; 2004 4279, 4653
+[^20]: Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^21]: Eingefügt durch Anhang Ziff. 5 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
