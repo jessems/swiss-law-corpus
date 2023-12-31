@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2012-629-20230101-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2012-629-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui fondi propri e sulla ripartizione dei rischi delle banche<br>e 
 
 (Ordinanza sui fondi propri, OFoP)
 
-del 1° giugno 2012 (Stato 1° gennaio 2023)
+del 1° giugno 2012 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -1970,7 +1970,7 @@ L’esigenza di cui all’articolo 132 capoverso 2 lettera b ammonta:
 
 <sup>1</sup> Fino al 31 dicembre 2021 le banche delle categorie 4 e 5 di cui all’allegato 3 OBCR[^128] possono effettuare la conversione dei derivati nel loro equivalente di credito nell’ambito dei titoli terzo e quarto anche secondo il metodo del valore di mercato conformemente all’articolo 57 nel tenore del 1° luglio 2016[^129].
 
-<sup>1bis</sup> Il termine transitorio secondo il capoverso 1 è prolungato fino al 31 dicembre 2023.[^130]
+<sup>1bis</sup> Il termine transitorio secondo il capoverso 1 è prolungato fino al 31 dicembre 2024.[^130]
 
 <sup>2</sup> Ciò si applica anche alle banche della categoria 3 di cui all’allegato 3 OBCR che hanno posizioni in derivati non rilevanti. La FINMA emana disposizioni di esecuzione tecniche.
 
@@ -2355,7 +2355,7 @@ Per ogni maggiorazione di 215 miliardi di franchi per l’esposizione totale, l�
 [^127]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
 [^128]: RS 952.02
 [^129]: RU 2012 5441
-[^130]: Introdotto dal n. I 6 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^130]: Introdotto dal n. I 6 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito (RU 2021 400). Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 725).
 [^131]: [RU 2006 4307, 2007 1073, 2008 5363 all. n. 8, 2009 6101, 2010 5429, 2012 3539]
 [^132]: Approvata dall’AF il 18 set. 2012 (FF 2012 7425).
 [^133]: RS 952.02

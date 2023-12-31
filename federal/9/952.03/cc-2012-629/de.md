@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV)"
 short: "ERV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-629-20230101-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2012-629-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Eigenmittel und Risikoverteilung der Banken <br>und Wer
 
 (Eigenmittelverordnung, ERV)
 
-vom 1. Juni 2012 (Stand am 1. Januar 2023)
+vom 1. Juni 2012 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 3*g*, 4 Absätze 2 und 4, <br>Artikel 4<sup>bis</sup> Absatz 2, 10 Absatz 4 Buchstabe a und 56 des Bankengesetzes <br>vom 8. November 1934[^2] (BankG) <br>und auf die Artikel 46 Absatz 3 und 72 des Finanzinstitutsgesetzes<br>vom 15. Juni 2018[^3] (FINIG),[^4]
+gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 3*g*, 4 Absätze 2 und 4, <br>Artikel 4<sup>bis</sup> Absatz 2, 10 Absatz 4 Buchstabe a und 56 des Bankengesetzes <br>vom 8. November 1934[^2] (BankG) <br>und auf die Artikel 46 Absatz 3 und 72 des Finanzinstitutsgesetzes <br>vom 15. Juni 2018[^3] (FINIG),[^4]
 
 verordnet:
 
@@ -1972,7 +1972,7 @@ Die Anforderung gemäss Artikel 132 Absatz 2 Buchstabe b beträgt:
 
 <sup>1</sup> Bis zum 31. Dezember 2021 können Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^127] die Umrechnung von Derivaten in ihre Kreditäquivalente im Rahmen des 3. und 4. Titels auch nach der Marktwertmethode nach Artikel 57 in der Fassung vom 1. Juli 2016[^128] vornehmen.
 
-<sup>1bis</sup> Die Übergangsfrist nach Absatz 1 wird bis zum 31. Dezember 2023 verlängert.[^129]
+<sup>1bis</sup> Die Übergangsfrist nach Absatz 1 wird bis zum 31. Dezember 2024 verlängert.[^129]
 
 <sup>2</sup> Dies gilt ebenfalls für Banken der Kategorie 3 nach Anhang 3 BankV, die unwesentliche Derivatpositionen haben. Die FINMA erlässt technische Ausführungsbestimmungen.
 
@@ -2355,7 +2355,7 @@ Je weitere 215 Milliarden Franken Gesamtengagement erhöht sich die Anforderung 
 [^126]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
 [^127]: SR 952.02
 [^128]: AS 2012 5441
-[^129]: Eingefügt durch Ziff. I 6 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^129]: Eingefügt durch Ziff. I 6 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register (AS 2021 400). Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 725).
 [^130]: [AS 2006 4307; 2008 5363 Anhang Ziff. 8; 2009 6101; 2010 5429; 2012 3539]
 [^131]: Von der Bundesversammlung genehmigt am 18. Sept. 2012 (BBl 2012 8395).
 [^132]: SR 952.02
