@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.11"
 title: "Vollzugsverordnung über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/821.11-069.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/821.11-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23263"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -33,11 +33,11 @@ verordnet:
 - e. der Entscheid über den räumlichen, beruflichen, betrieblichen und zeitlichen Geltungsbereich bei Änderungen der Voraussetzungen der Allgemeinverbindlicherklärung und die Schlichtung von Streitigkeiten über den Geltungsbereich der Allgemeinverbindlicherklärung,
 - f. die Wahrung der Interessen der Arbeitgeber und der Arbeitnehmer, die nicht den vertragschliessenden Verbänden angehören,
 - g. der endgültige Entscheid über Beschwerden der Nichtmitglieder der vertragschliessenden Verbände wegen Massnahmen der Vertragsparteien oder der im Gesamtarbeitsvertrag vorgesehenen Organe,
-- h. die Aufsicht über Ausgleichskassen und über andere das Arbeitsverhältnis betreffende Einrichtungen im Sinne von Art. 357b Abs. 1 lit. b OR[^4], sofern die entsprechenden Bestimmungen des Gesamtarbeitsvertrages allgemeinverbindlich erklärt worden sind.
+- h. die Aufsicht über Ausgleichskassen und über andere das Arbeitsverhältnis betreffende Einrichtungen im Sinne von Art. 357 b Abs. 1 lit. b OR[^4], sofern die entsprechenden Bestimmungen des Gesamtarbeitsvertrages allgemeinverbindlich erklärt worden sind.
 
 ###### § 2[^1]
 
-<sup>1</sup> Das Amt für Wirtschaft und Arbeit leitet das vorbereitende Verfahren und stellt Antrag bei Begehren um Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
+<sup>1</sup> Das Amt für Wirtschaft[^5] leitet das vorbereitende Verfahren und stellt Antrag bei Begehren um Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
 
 <sup>2</sup> Es ist insbesondere zuständig:
 
@@ -50,15 +50,15 @@ verordnet:
 
 ###### § 3
 
-<sup>1</sup> Das Amt für Wirtschaft und Arbeit[^1] leitet die Gesuche um Allgemeinverbindlicherklärung zur Begutachtung an das kantonale Einigungsamt weiter, sofern eine solche sich nicht von vornherein als überflüssig erweist.
+<sup>1</sup> Das Amt für Wirtschaft[^5] leitet die Gesuche um Allgemeinverbindlicherklärung zur Begutachtung an das kantonale Einigungsamt weiter, sofern eine solche sich nicht von vornherein als überflüssig erweist.
 
-<sup>2</sup> Zu Beratungen des Einigungsamtes kann der Vorsteher des Amtes für Wirtschaft und Arbeit mit beratender Stimme zugezogen werden.[^5]
+<sup>2</sup> Zu Beratungen des Einigungsamtes kann der Vorsteher des Amtes für Wirtschaft[^5] mit beratender Stimme zugezogen werden.[^6]
 
 ###### § 4
 
-<sup>1</sup> Erscheint eine Begutachtung durch unabhängige Sachverständige als notwendig, so stellt das Einigungsamt darüber dem Amt für Wirtschaft und Arbeit[^1] Antrag unter gleichzeitiger Formulierung der noch abzuklärenden Fragen.
+<sup>1</sup> Erscheint eine Begutachtung durch unabhängige Sachverständige als notwendig, so stellt das Einigungsamt darüber dem Amt für Wirtschaft[^5] Antrag unter gleichzeitiger Formulierung der noch abzuklärenden Fragen.
 
-<sup>2</sup> Das Amt für Wirtschaft und Arbeit[^1] erteilt den Sachverständigen die erforderlichen Instruktionen.
+<sup>2</sup> Das Amt für Wirtschaft[^5] erteilt den Sachverständigen die erforderlichen Instruktionen.
 
 ###### § 5
 
@@ -78,4 +78,5 @@ Für das Verfahren finden, soweit nicht in dieser Verordnung besondere Vorschrif
 [^2]: OS 40, 255 und GS VI, 267.
 [^3]: SR 221.215.311.
 [^4]: SR 220.
-[^5]: Fassung gemäss RRB vom 11. Juni 2003 (OS 58, 138). In Kraft seit 1. August 2003.
+[^5]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 554; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
+[^6]: Fassung gemäss RRB vom 11. Juni 2003 (OS 58, 138). In Kraft seit 1. August 2003.
