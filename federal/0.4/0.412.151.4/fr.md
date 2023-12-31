@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accord du 30 octobre 2014 entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale (avec annexe)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduction
 
 Accord<br>entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale
 
-Conclu le 30 octobre 2014
+Conclu le 30 octobre 2014<br>Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2015
 
-Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2015
-
-(État le 1<sup>er</sup> janvier 2023)
+(État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse<br>et<br>le gouvernement de la Principauté du Liechtenstein,
 
@@ -130,7 +128,11 @@ Annexe
 | 15011 | Agropraticien AFP/<br>Agropraticien AP | Agropraticienne AFP/<br>Agropraticienne AP | Vinification |
 | 51104 | Aide-carreleur AFP/<br>Aide-carreleur AP | Aide-carreleuse AFP/<br>Aide-carreleur AP |  |
 | 44506 | Aide-constructeur métallique AFP/Aide-constructeur <br>métallique AP | Aide-constructrice métallique AFP/Aide-constructrice <br>métallique AP |  |
+| 47606 | Aide en chauffage AFP/Aide en chauffage AP (champ professionnel technique du bâtiment) | Aide en chauffage AFP/Aide en chauffage AP (champ professionnel technique du bâtiment) |  |
+| 47609 | Aide en ferblanterie AFP/<br>Aide en ferblanterie AP (champ professionnel technique du bâtiment) | Aide en ferblanterie AFP/<br>Aide en ferblanterie AP (champ professionnel technique du bâtiment) |  |
 | 47116 | Aide en informatique AFP/<br>Aide en informatique AP | Aide en informatique AFP/<br>Aide en informatique AP |  |
+| 47607 | Aide en installations de ventilation AFP/Aide en installations de ventilation AP (champ professionnel technique du bâtiment) | Aide en installations de ventilation AFP/Aide en installations de ventilation AP (champ professionnel technique du bâtiment) |  |
+| 47608 | Aide en sanitaire AFP/Aide en sanitaire AP (champ professionnel technique du bâtiment) | Aide en sanitaire AFP/Aide en sanitaire AP (champ professionnel technique du bâtiment) |  |
 | 51007 | Aide-maçon AFP/<br>Aide-maçon AP | Aide-maçonne AFP/<br>Aide-maçonne AP |  |
 | 30506 | Aide-menuisier AFP/<br>Aide-menuisier AP | Aide-menuisière AFP/<br>Aide-menuisière AP |  |
 | 53003 | Aide-peintre AFP Aide-peintre AP | Aide-peintre AFP Aide-peintre AP |  |
@@ -261,6 +263,7 @@ Annexe
 | 64012 | Dessinateur CFC/<br>Dessinateur CC | Dessinatrice CFC/<br>Dessinatrice CC | orientation Planification <br>du territoire |
 | 64208 | Dessinateur-constructeur <br>industriel CFC/Dessinateur-constructeur industriel CC | Dessinatrice-constructrice <br>industrielle CFC/Dessinatrice-constructrice industrielle CC |  |
 | 64404 | Dessinateur-constructeur<br>sur métal CFC/Dessinateur-constructeur sur métal CC | Dessinatrice-constructrice <br>sur métal CFC/Dessinatrice-constructrice sur métal CC |  |
+| 69201 | Développeur de business numérique CFC/Développeur de business numérique CC | Développeuse de business numérique CFC/Développeuse de business numérique CC |  |
 | 70604 | Droguiste CFC/Droguiste CC | Droguiste CFC/Droguiste CC |  |
 | 30513 | Ébéniste CFC/Menuisier CFC/<br>Ébéniste CC/Menuisier CC | Ébéniste CFC/Menuisière CFC/<br>Ébéniste CC/Menuisière CC |  |
 | 30514 | Ébéniste CFC/Menuisier CFC/<br>Ébéniste CC/Menuisier CC | Ébéniste CFC/Menuisière CFC/<br>Ébéniste CC/Menuisière CC | Ébénisterie |
@@ -273,6 +276,7 @@ Annexe
 | 47417 | Électricien de réseau CFC/<br>Électricien de réseau CC | Électricienne de réseau CFC/<br>Électricienne de réseau CC |  |
 | 46505 | Électronicien CFC/<br>Électronicien CC | Électronicienne CFC/<br>Électronicienne CC |  |
 | 47006 | Électronicien en <br>multimédia CFC/Électronicien <br>en multimédia CC | Électronicienne en <br>multimédia CFC/Électronicienne en multimédia CC |  |
+| 68104 | Employé de commerce AFP/<br>Employé de commerce AP | Employée de commerce AFP/<br>Employée de commerce AP |  |
 | 68500 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Formation initiale de base |
 | 68501 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Formation initiale de base/<br>branche: Automobile |
 | 68502 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Formation initiale de base/<br>branche: Banque |
@@ -317,14 +321,35 @@ Annexe
 | 68619 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Formation initiale élargie/<br>branche: Hôpitaux et cliniques |
 | 68620 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Formation initiale élargie/<br>branche: Transport |
 | 68621 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Formation initiale élargie/<br>branche: Fiduciaire/immobilière |
-| 79022 | Employé en cuisine AFP/<br>Employé en cuisine AP | Employée en cuisine AFP/<br>Employée en cuisine AP |  |
+| 68800 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC |  |
+| 68801 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Automobile |
+| 68802 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Banques |
+| 68803 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Construire et habiter |
+| 68805 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Services et administration (SA) |
+| 68806 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Santé-Social |
+| 68807 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Commerce |
+| 68808 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Hôtellerie-Gastronomie-Tourisme |
+| 68809 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Logistique ettransports internationaux (LTI) |
+| 68810 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Assurance-maladie et assurances sociales |
+| 68811 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Communication & Marketing |
+| 68812 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Industrie des machines, des équipements électriques et des métaux (MEM) |
+| 68813 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Industrie alimentaire |
+| 68815 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Administration publique |
+| 68816 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Assurance privée |
+| 68817 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Voyages |
+| 68818 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Transport |
+| 68819 | Employé de commerce CFC/<br>Employé de commerce CC | Employée de commerce CFC/<br>Employée de commerce CC | Branche: Fiduciaire/<br>immobilière |
+| 56503 | Employé de remontées mécaniques AFP/<br>Employé de remontées mécaniques AP | Employée de remontées mécaniques AFP/<br>Employée de remontées mécaniques AP |  |
+| 56505 | Employé de remontées mécaniques AFP / Employé de remontées mécaniques AP | Employée de remontées mécaniques AFP / Employée de remontées mécaniques AP |  |
 | 80201 | Employé d’exploitation AFP Employé d’exploitation AP | Employée d’exploitation AFP Employée d’exploitation AP |  |
+| 80203 | Employé d’exploitation AFP / Employé d’exploitation AP | Employée d’exploitation AFP / Employée d’exploitation AP |  |
+| 79022 | Employé en cuisine AFP/<br>Employé en cuisine AP | Employée en cuisine AFP/<br>Employée en cuisine AP |  |
 | 78420 | Employé en hôtellerie AFP/<br>Employé en hôtellerie AP | Employée en hôtellerie AFP/<br>Employée en hôtellerie AP |  |
 | 21604 | Employé en industrie <br>laitière AFP/Employé <br>en industrie laitière AP | Employée en industrie <br>laitière AFP/Employée <br>en industrie laitière AP |  |
 | 21607 | Employé en industrie laitière AFP / Employé en industrie laitière AP | Employée en industrie laitière AFP / Employée en industrie laitière AP |  |
 | 79614 | Employé en intendance AFP/<br>Employé en intendance AP | Employée en intendance AFP/<br>Employée en intendance AP |  |
 | 79616 | Employé en intendance AFP/ Employé en intendance AP | Employée en intendance AFP/ Employée en intendance AP |  |
-| 56503 | Employé de remontées mécaniques AFP/ Employé de remontées mécaniques AP | Employée de remontées mécaniques AFP/ Employée de remontées mécaniques AP |  |
+| 56503 | Employé de remontées mécaniques AFP/<br>Employé de remontées mécaniques AP | Employée de remontées mécaniques AFP/<br>Employée de remontées mécaniques AP |  |
 | 56505 | Employé de remontées mécaniques AFP / Employé de remontées mécaniques AP | Employée de remontées mécaniques AFP / Employée de remontées mécaniques AP |  |
 | 79023 | Employé en restauration AFP/<br>Employé en restauration AP | Employée en restauration AFP/<br>Employée en restauration AP |  |
 | 79024 | Employé en restauration AFP/ Employé en restauration AP | Employée en restauration AFP/ Employée en restauration AP |  |
@@ -409,6 +434,7 @@ Annexe
 | 79613 | Gestionnaire en intendance CFC/<br>Gestionnaire en intendance CC | Gestionnaire en intendance CFC/<br>Gestionnaire en intendance CC |  |
 | 79615 | Gestionnaire en intendance CFC/ Gestionnaire en intendance CC | Gestionnaire en intendance CFC/ Gestionnaire en intendance CC |  |
 | 90305 | Graphiste CFC/Graphiste CC | Graphiste CFC/Graphiste CC |  |
+| 90306 | Graphiste CFC/Graphiste CC | Graphiste CFC/Graphiste CC |  |
 | 17016 | Horticulteur AFP/<br>Horticulteur AP | Horticultrice AFP/<br>Horticultrice AP | Paysagisme |
 | 17017 | Horticulteur AFP/<br>Horticulteur AP | Horticultrice AFP/<br>Horticultrice AP | Production de plantes |
 | 17012 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC | Paysagisme |
@@ -444,6 +470,11 @@ Annexe
 | 65326 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Textile |
 | 65327 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Peinture et vernis |
 | 65328 | Laborantin en physique CFC Laborantin en physique CC | Laborantine en physique CFC Laborantine en physique CC |  |
+| 65400 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC |  |
+| 65401 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Biologie |
+| 65402 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Chimie |
+| 65403 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Textile |
+| 65404 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Peinture et vernis |
 | 70512 | Libraire CFC/Libraire CC | Libraire CFC/Libraire CC |  |
 | 95505 | Logisticien AFP/<br>Logisticien AP | Logisticienne AFP/<br>Logisticienne AP |  |
 | 95511 | Logisticien AFP/ Logisticien AP | Logisticienne AFP/ Logisticienne AP |  |
@@ -479,6 +510,7 @@ Annexe
 | 47121 | Médiamaticien CFC/ Médiamaticien CC | Médiamaticienne CFC/ Médiamaticienne CC |  |
 | 88606 | Médiamaticien CFC/ Médiamaticien CC | Médiamaticienne CFC/ Médiamaticienne CC |  |
 | 46426 | Monteur automaticien CFC/<br>Monteur automaticien CC | Monteuse automaticienne CFC/<br>Monteuse automaticienne CC |  |
+| 47806 | Monteuse frigoriste CFC/<br>Monteuse frigoriste CC | Monteuse frigoriste CFC/<br>Monteuse frigoriste CC |  |
 | 80606 | Nettoyeur de textiles CFC/<br>Nettoyeur de textiles CC | Nettoyeuse de textiles CFC/<br>Nettoyeuse de textiles CC |  |
 | 44726 | Opérateur de machines automatisées CFC/Opérateur de <br>machines automatisées CC | Opératrice de machines automatisées CFC/Opératrice de <br>machines automatisées CC |  |
 | 44702 | Opérateur de machines automatisées CFC/ Opérateur de machines automatisées CC | Opératrice de machines automatisées CFC/ Opératrice de machines automatisées CC |  |
@@ -542,6 +574,7 @@ Annexe
 | 64617 | Projeteur en technique <br>du bâtiment ventilation CFC/<br>Projeteur en technique <br>du bâtiment ventilation CC | Projeteuse en technique <br>du bâtiment ventilation CFC/<br>Projeteuse en technique <br>du bâtiment ventilation CC |  |
 | 64618 | Projeteur en technique <br>du bâtiment sanitaire CFC/<br>Projeteur en technique <br>du bâtiment sanitaire CC | Projeteuse en technique <br>du bâtiment sanitaire CFC/<br>Projeteuse en technique <br>du bâtiment sanitaire CC |  |
 | 80003 | Ramoneur CFC/Ramoneur CC | Ramoneuse CFC/Ramoneuse CC |  |
+| 80004 | Ramoneuse CFC/Ramoneuse CC | Ramoneuse CFC/Ramoneuse CC |  |
 | 53106 | Réalisateur publicitaire CFC/<br>Réalisateur publicitaire CC | Réalisatrice publicitaire CFC/<br>Réalisatrice publicitaire CC |  |
 | 53108 | Réalisateur publicitaire CFC/ Réalisateur publicitaire CC | Réalisatrice publicitaire CFC/ Réalisatrice publicitaire CC |  |
 | 53109 | Réalisateur publicitaire CFC/ <br>Réalisateur publicitaire CC | Réalisatrice publicitaire CFC/ <br>Réalisatrice publicitaire CC |  |
@@ -572,6 +605,7 @@ Annexe
 | 54104 | Technicien-dentiste CFC/ Technicien-dentiste CC | Technicienne-dentiste CFC/ Technicienne-dentiste CC |  |
 | 66500 | Techniscéniste CFC/<br>Techniscéniste CC | Techniscéniste CFC/<br>Techniscéniste CC |  |
 | 21416 | Technologue en denrées<br> alimentaires CFC/Technologue en denrées alimentaires CC | Technologue en denrées <br>alimentaires CFC/Technologue <br>en denrées alimentaires CC |  |
+| 87101 | Technologue en dispositifs médicaux CFC/Technologue en dispositifs médicaux CC | Technologue en dispositifs médicaux CFC/Technologue en dispositifs médicaux CC |  |
 | 34126 | Technologue en impression CFC/<br>Technologue en impression CC | Technologue en impression CFC/<br>Technologue en impression CC | Sérigraphie |
 | 34127 | Technologue en impression CFC/<br>Technologue en impression CC | Technologue en impression CFC/<br>Technologue en impression CC | Reprographie |
 | 34128 | Technologue en impression CFC/<br>Technologue en impression CC | Technologue en impression CFC/<br>Technologue en impression CC | Impression feuilles |

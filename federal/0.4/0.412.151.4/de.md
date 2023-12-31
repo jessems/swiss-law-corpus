@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Abkommen vom 30. Oktober 2014 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die gegenseitige Anerkennung von Fähigkeitszeugnissen und Berufsattesten der beruflichen Grundbildung (mit Anhang)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20240101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 30. Oktober 2014
 
 In Kraft getreten durch Notenaustausch am 1. Januar 2015
 
-(Stand am 1. Januar 2023)
+(Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein
 
@@ -146,12 +146,9 @@ Anhang
 | 46313 | Automobil-Mechatroniker EFZ / <br>Automobil-Mechatroniker FZ | Automobil-Mechatronikerin EFZ / <br>Automobil-Mechatronikerin FZ | Nutzfahrzeuge |
 | 46323 | Automobil-Mechatroniker EFZ / Automobil-Mechatroniker FZ | Automobil-Mechatronikerin EFZ / Automobil-Mechatronikerin FZ | Nutzfahrzeuge |
 | 21107 | Bäcker-Konditor-Confiseur EBA / Bäcker-Konditor-<br>Confiseur BA | Bäckerin-Konditorin-<br>Confiseurin EBA / Bäckerin-Konditorin-Confiseurin BA |  |
-| 21104 | Bäcker-Konditor-Confiseur EFZ / Bäcker-Konditor-<br>Confiseur FZ | Bäckerin-Konditorin-<br>Confiseurin EFZ / Bäckerin-Konditorin-Confiseurin FZ |  |
-| 21104 | Bäcker-Konditor-Confiseur EFZ / Bäcker-Konditor-Confiseur FZ | Bäckerin-Konditorin-Confiseurin EFZ / Bäckerin-Konditorin-Confiseurin FZ |  |
-| 21105 | Bäcker-Konditor-Confiseur EFZ / Bäcker-Konditor-<br>Confiseur FZ | Bäckerin-Konditorin-<br>Confiseurin EFZ / Bäckerin-Konditorin-Confiseurin FZ | Bäckerei-Konditorei |
-| 21105 | Bäcker-Konditor-Confiseur EFZ / Bäcker-Konditor-Confiseur FZ | Bäckerin-Konditorin-Confiseurin EFZ / Bäckerin-Konditorin-Confiseurin FZ | Bäckerei-Konditorei |
-| 21106 | Bäcker-Konditor-Confiseur EFZ / Bäcker-Konditor-<br>Confiseur FZ | Bäckerin-Konditorin-<br>Confiseurin EFZ / Bäckerin-Konditorin-Confiseurin FZ | Konditorei-Confiserie |
-| 21106 | Bäcker-Konditor-Confiseur EFZ / Bäcker-Konditor-Confiseur FZ | Bäckerin-Konditorin-Confiseurin EFZ / Bäckerin-Konditorin-Confiseurin FZ | Konditorei-Confiserie |
+| 21104 | Bäcker-Konditor-Confiseur EFZ/ Bäcker-Konditor-Confiseur FZ | Bäckerin-Konditorin-Confiseurin EFZ/ Bäckerin-Konditorin-Confiseurin FZ |  |
+| 21105 | Bäcker-Konditor-Confiseur EFZ/ Bäcker-Konditor-Confiseur FZ | Bäckerin-Konditorin-Confiseurin EFZ/ Bäckerin-Konditorin-Confiseurin FZ | Bäckerei-Konditorei |
+| 21106 | Bäcker-Konditor-Confiseur EFZ/ Bäcker-Konditor-Confiseur FZ | Bäckerin-Konditorin-Confiseurin EFZ/ Bäckerin-Konditorin-Confiseurin FZ | Konditorei-Confiserie |
 | 43906 | Baumaschinenmechaniker EFZ / <br>Baumaschinenmechaniker FZ | Baumaschinenmechanikerin EFZ / <br>Baumaschinenmechanikerin FZ |  |
 | 51007 | Baupraktiker EBA / <br>Baupraktiker BA | Baupraktikerin EBA / <br>Baupraktikerin BA |  |
 | 51005 | Bauwerktrenner EFZ / <br>Bauwerktrenner FZ | Bauwerktrennerin EFZ / <br>Bauwerktrennerin FZ |  |
@@ -267,7 +264,7 @@ Anhang
 | 71321 | Detailhandelsfachmann EFZ / <br>Detailhandelsfachmann FZ | Detailhandelsfachfrau EFZ / <br>Detailhandelsfachfrau FZ | Bewirtschaftung/ Branche: <br>Zoofachhandel |
 | 79004 | Diätkoch EFZ / Diätkoch FZ | Diätköchin EFZ / Diätköchin FZ |  |
 | 70604 | Drogist EFZ / Drogist FZ | Drogistin EFZ / Drogistin FZ |  |
-| 35318 | Druckausrüster EFZ / <br>Druckausrüster FZ | Druckausrüsterin EFZ / <br>Druckausrüster FZ |  |
+| 35318 | Druckausrüster EFZ / <br>Druckausrüster FZ | Druckausrüsterin EFZ / <br>Druckausrüsterin FZ |  |
 | 34126 | Drucktechnologe EFZ / <br>Drucktechnologe FZ | Drucktechnologin EFZ / <br>Drucktechnologin FZ | Siebdruck |
 | 34127 | Drucktechnologe EFZ / <br>Drucktechnologe FZ | Drucktechnologin EFZ / <br>Drucktechnologin FZ | Reprografie |
 | 34128 | Drucktechnologe EFZ / <br>Drucktechnologe FZ | Drucktechnologin EFZ / <br>Drucktechnologin FZ | Bogendruck |
@@ -277,7 +274,8 @@ Anhang
 | 46505 | Elektroniker EFZ / <br>Elektroniker FZ | Elektronikerin EFZ / <br>Elektronikerin FZ |  |
 | 64504 | Elektroplaner EFZ / <br>Elektroplaner FZ | Elektroplanerin EFZ / <br>Elektroplanerin FZ |  |
 | 64505 | Elektroplaner EFZ / Elektroplaner FZ | Elektroplanerin EFZ / Elektroplanerin FZ |  |
-| 70611 | Fachmann Apotheke EFZ / <br>Fachmann Apotheke FZ | Fachfrau Apotheke EFZ / <br>Fachmann Apotheke FZ |  |
+| 69201 | Entwickler digitales Business EFZ / Entwickler digitales Business FZ | Entwicklerin digitales Business EFZ / Entwicklerin digitales Business FZ |  |
+| 70611 | Fachmann Apotheke EFZ / <br>Fachmann Apotheke FZ | Fachfrau Apotheke EFZ / <br>Fachfrau Apotheke FZ |  |
 | 94303 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ |  |
 | 94304 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Behindertenbetreuung |
 | 94305 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Betagtenbetreuung |
@@ -295,7 +293,7 @@ Anhang
 | 79613 | Fachmann Hauswirtschaft EFZ / <br>Fachmann Hauswirtschaft FZ | Fachfrau Hauswirtschaft EFZ / <br>Fachfrau Hauswirtschaft FZ |  |
 | 79615 | Fachmann Hauswirtschaft EFZ / Fachmann Hauswirtschaft FZ | Fachfrau Hauswirtschaft EFZ / Fachfrau Hauswirtschaft FZ |  |
 | 70507 | Fachmann Information und Dokumentation EFZ / <br>Fachmann Information und Dokumentation FZ | Fachfrau Information und <br>Dokumentation EFZ / <br>Fachfrau Information und <br>Dokumentation FZ |  |
-| 70508 | Fachmann Information und Dokumentation EFZ / <br>Fachmann Information und Dokumentation FZ | Fachfrau Information und Dokumentation EFZ / <br>Fachmann Information und Dokumentation FZ |  |
+| 70508 | Fachmann Information und Dokumentation EFZ / <br>Fachmann Information und Dokumentation FZ | Fachfrau Information und Dokumentation EFZ / <br>Fachfrau Information und Dokumentation FZ |  |
 | 80607 | Fachmann Textilpflege EFZ / Fachmann Textilpflege FZ | Fachfrau Textilpflege EFZ / Fachfrau Textilpflege FZ |  |
 | 46105 | Fahrradmechaniker EFZ / <br>Fahrradmechaniker FZ | Fahrradmechanikerin EFZ / <br>Fahrradmechanikerin FZ |  |
 | 44903 | Fahrzeugschlosser EFZ / <br>Fahrzeugschlosser FZ | Fahrzeugschlosserin EFZ / <br>Fahrzeugschlosserin FZ |  |
@@ -347,6 +345,7 @@ Anhang
 | 51416 | Gleisbauer EFZ (Berufsfeld Verkehrswegbau)/Gleisbauer FZ (Berufsfeld Verkehrswegbau) | Gleisbauerin EFZ (Berufsfeld Verkehrsbau)/Gleisbauerin FZ (Berufsfeld Verkehrsbau) |  |
 | 51422 | Gleisbaupraktiker EBA <br>(Berufsfeld Verkehrsbau) / <br>Gleisbaupraktiker BA <br>(Berufsfeld Verkehrsbau) | Gleisbaupraktikerin EBA <br>(Berufsfeld Verkehrsbau) / <br>Gleisbaupraktikerin BA <br>(Berufsfeld Verkehrsbau) |  |
 | 90305 | Grafiker EFZ / Grafiker FZ | Grafikerin EFZ / Grafikerin FZ |  |
+| 90306 | Grafiker EFZ / Grafiker FZ | Grafikerin EFZ / Grafikerin FZ |  |
 | 51408 | Grundbauer EFZ <br>(Berufsfeld Verkehrswegbau) / <br>Grundbauer FZ <br>(Berufsfeld Verkehrswegbau) | Grundbauerin EFZ <br>(Berufsfeld Verkehrswegbau) / <br>Grundbauerin FZ <br>(Berufsfeld Verkehrswegbau) |  |
 | 51417 | Grundbauer EFZ <br>(Berufsfeld Verkehrswegbau) / <br>Grundbauer FZ <br>(Berufsfeld Verkehrswegbau) | Grundbauerin EFZ <br>(Berufsfeld Verkehrswegbau) / <br>Grundbauerin FZ <br>(Berufsfeld Verkehrswegbau) |  |
 | 51412 | Grundbaupraktiker EBA <br>(Berufsfeld Verkehrswegbau) / <br>Grundbaupraktiker BA <br>(Berufsfeld Verkehrswegbau) | Grundbaupraktikerin EBA<br>(Berufsfeld Verkehrswegbau) / <br>Grundbaupraktikerin BA <br>(Berufsfeld Verkehrswegbau) |  |
@@ -356,6 +355,7 @@ Anhang
 | 79616 | Hauswirtschaftspraktiker EBA / Hauswirtschaftspraktiker BA | Hauswirtschaftspraktikerin EBA / Hauswirtschaftspraktikerin BA |  |
 | 47604 | Heizungsinstallateur EFZ / <br>Heizungsinstallateur FZ | Heizungsinstallateurin EFZ / <br>Heizungsinstallateurin FZ |  |
 | 47605 | Heizungsinstallateur EFZ / <br>Heizungsinstallateur FZ | Heizungsinstallateurin EFZ / <br>Heizungsinstallateurin FZ |  |
+| 47606 | Heizungspraktiker EBA / Heizungspraktiker BA (Berufsfeld Gebäudetechnik) | Heizungspraktikerin EBA / Heizungspraktikerin BA (Berufsfeld Gebäudetechnik) |  |
 | 30206 | Holzbearbeiter EBA / <br>Holzbearbeiter BA | Holzbearbeiterin EBA / <br>Holzbearbeiterin BA |  |
 | 78403 | Hotelfachmann EFZ / <br>Hotelfachmann FZ | Hotelfachfrau EFZ / <br>Hotelfachfrau FZ |  |
 | 79200 | Hotel-Kommunikationsfachmann EFZ / Hotel-Kommunikationsfachmann FZ | Hotel-Kommunikationsfachfrau EFZ / Hotel-Kommunikationsfachfrau FZ |  |
@@ -382,7 +382,9 @@ Anhang
 | 88613 | Informatiker EFZ / <br>Informatiker FZ | Informatikerin EFZ / <br>Informatikerin FZ | Applikationsentwicklung |
 | 47116 | Informatikpraktiker EBA / <br>Informatikpraktiker BA | Informatikpraktikerin EBA / <br>Informatikpraktikerin BA |  |
 | 47117 | Interactive Media Designer EFZ / Interactive Media Designer FZ | Interactive Media Designer EFZ / Interactive Media Designer FZ |  |
+| 47806 | Kältesystem-Monteur EFZ / Kältesystem-Monteur FZ | Kältesystem-Monteurin EFZ / Kältesystem-Monteurin FZ |  |
 | 80003 | Kaminfeger EFZ / <br>Kaminfeger FZ | Kaminfegerin EFZ / <br>Kaminfegerin FZ |  |
+| 80004 | Kaminfeger EFZ / Kaminfeger FZ | Kaminfegerin EFZ / Kaminfegerin FZ |  |
 | 68500 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Basis-Grundbildung |
 | 68501 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Basis-Grundbildung: Automobil-Gewerbe |
 | 68502 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Basis-Grundbildung: Bank |
@@ -427,6 +429,25 @@ Anhang
 | 68619 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Erweiterte Grundbildung: Spitäler / <br>Kliniken/Heime |
 | 68620 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Erweiterte Grundbildung: Transport |
 | 68621 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Erweiterte Grundbildung: Treuhand / <br>Immobilien |
+| 68104 | Kaufmann EBA / Kaufmann BA | Kauffrau EBA / Kauffrau BA |  |
+| 68800 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ |  |
+| 68801 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Automobil-Gewerbe |
+| 68802 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Bank |
+| 68803 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Bauen und Wohnen |
+| 68805 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Dienstleistung und Administration (DA) |
+| 68806 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Gesundheit |
+| 68807 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Handel |
+| 68808 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Hotel‑Gastro-Tourismus |
+| 68809 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Internationale Speditionslogistik (ISL) |
+| 68810 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Kranken- und Sozialversicherungen |
+| 68811 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Marketing & Kommunikation |
+| 68812 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Maschinen-, Elektro- und Metall-Industrie (MEM) |
+| 68813 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Nahrungsmittel-Industrie |
+| 68815 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Öffentliche Verwaltung |
+| 68816 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Privatversicherung |
+| 68817 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Reisen |
+| 68818 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Transport |
+| 68819 | Kaufmann EFZ / Kaufmann FZ | Kauffrau EFZ / Kauffrau FZ | Branche: Treuhand/Immobilien |
 | 39506 | Keramiker EFZ / Keramiker FZ | Keramikerin EFZ / Keramikerin FZ |  |
 | 46106 | Kleinmotorrad- und Fahrradmechaniker EFZ / Kleinmotorrad‑ <br>und Fahrradmechaniker FZ | Kleinmotorrad- und Fahrradmechanikerin EFZ / Kleinmotorrad- und Fahrradmechanikerin FZ |  |
 | 79007 | Koch EFZ / Koch FZ | Köchin EFZ / Köchin FZ |  |
@@ -437,6 +458,11 @@ Anhang
 | 65325 | Laborant EFZ / Laborant FZ | Laborantin EFZ / Laborantin FZ | Chemie |
 | 65326 | Laborant EFZ / Laborant FZ | Laborantin EFZ / Laborantin FZ | Textil |
 | 65327 | Laborant EFZ / Laborant FZ | Laborantin EFZ / Laborantin FZ | Farbe und Lack |
+| 65400 | Laborant EFZ / Laborant FZ | Laborantin EFZ / Laborantin FZ |  |
+| 65401 | Laborant EFZ / Laborant FZ | Laborantin EFZ / Laborantin FZ | Biologie |
+| 65402 | Laborant EFZ / Laborant FZ | Laborantin EFZ / Laborantin FZ | Chemie |
+| 65403 | Laborant EFZ / Laborant FZ | Laborantin EFZ / Laborantin FZ | Textil |
+| 65404 | Laborant EFZ / Laborant FZ | Laborantin EFZ / Laborantin FZ | Farbe und Lack |
 | 45305 | Lackierassistent EBA / <br>Lackierassistent BA | Lackierassistentin EBA / <br>Lackierassistentin BA |  |
 | 43905 | Landmaschinenmechaniker EFZ / <br>Landmaschinenmechaniker FZ | Landmaschinenmechanikerin EFZ / Landmaschinenmechanikerin FZ |  |
 | 15005 | Landwirt EFZ (Berufsfeld <br>Landwirtschaft)/Landwirt FZ <br>(Berufsfeld Landwirtschaft) | Landwirtin EFZ (Berufsfeld Landwirtschaft)/Landwirtin FZ <br>(Berufsfeld Landwirtschaft) |  |
@@ -449,6 +475,7 @@ Anhang
 | 95507 | Logistiker EFZ / Logistiker FZ | Logistikerin EFZ / Logistikerin FZ | Distribution |
 | 95508 | Logistiker EFZ / Logistiker FZ | Logistikerin EFZ / Logistikerin FZ | Lager |
 | 95509 | Logistiker EFZ / Logistiker FZ | Logistikerin EFZ / Logistikerin FZ | Verkehr |
+| 47607 | Lüftungsanlagenpraktiker EBA / Lüftungsanlagenpraktiker BA (Berufsfeld Gebäudetechnik) | Lüftungsanlagenpraktikerin EBA / Lüftungsanlagenpraktikerin BA (Berufsfeld Gebäudetechnik) |  |
 | 47906 | Lüftungsanlagenbauer EFZ / <br>Lüftungsanlagenbauer FZ | Lüftungsanlagenbauerin EFZ / <br>Lüftungsanlagenbauerin FZ |  |
 | 47908 | Lüftungsanlagenbauer EFZ / Lüftungsanlagenbauer FZ | Lüftungsanlagenbauerin EFZ / Lüftungsanlagenbauerin FZ | Produktion |
 | 47909 | Lüftungsanlagenbauer EFZ / Lüftungsanlagenbauer FZ | Lüftungsanlagenbauerin EFZ / Lüftungsanlagenbauerin FZ | Montage |
@@ -463,6 +490,7 @@ Anhang
 | 34203 | Medientechnologe EFZ / Medientechnologe FZ | Medientechnologin EFZ / Medientechnologin FZ | Siebdruck |
 | 86910 | Medizinischer <br>Praxisassistent EFZ / <br>Medizinischer Praxisassistent FZ | Medizinische <br>Praxisassistentin EFZ / <br>Medizinische Praxisassistentin FZ |  |
 | 86915 | Medizinischer Praxisassistent EFZ / Medizinischer Praxisassistent FZ | Medizinische Praxisassistentin EFZ / Medizinische Praxisassistentin FZ |  |
+| 87101 | Medizinproduktetechnologe EFZ / Medizinproduktetechnologe FZ | Medizinproduktetechnologin EFZ / Medizinproduktetechnologin FZ |  |
 | 44504 | Metallbauer EFZ / <br>Metallbauer FZ | Metallbauerin EFZ / <br>Metallbauerin FZ | Metallbau |
 | 44505 | Metallbauer EFZ / <br>Metallbauer FZ | Metallbauerin EFZ / <br>Metallbauerin FZ | Schmiedearbeiten |
 | 44507 | Metallbauer EFZ / <br>Metallbauer FZ | Metallbauerin EFZ / <br>Metallbauerin FZ | Stahlbau |
@@ -536,6 +564,7 @@ Anhang
 | 30003 | Säger Holzindustrie EFZ / Säger Holzindustrie FZ | Sägerin Holzindustrie EFZ / Sägerin Holzindustrie FZ |  |
 | 47704 | Sanitärinstallateur EFZ / <br>Sanitärinstallateur FZ | Sanitärinstallateurin EFZ / <br>Sanitärinstallateurin FZ |  |
 | 47706 | Sanitärinstallateur EFZ / <br>Sanitärinstallateur FZ | Sanitärinstallateurin EFZ / <br>Sanitärinstallateurin FZ |  |
+| 47608 | Sanitärpraktiker EBA / Sanitärpraktiker BA (Berufsfeld Gebäudetechnik) | Sanitärpraktikerin EBA / Sanitärpraktikerin BA (Berufsfeld Gebäudetechnik) |  |
 | 30513 | Schreiner EFZ / Schreiner FZ | Schreinerin EFZ / Schreinerin FZ |  |
 | 30514 | Schreiner EFZ / Schreiner FZ | Schreinerin EFZ / Schreinerin FZ | Möbel/ <br>Innenausbau |
 | 30515 | Schreiner EFZ / Schreiner FZ | Schreinerin EFZ / Schreinerin FZ | Bau/Fenster |
@@ -550,6 +579,7 @@ Anhang
 | 56504 | Seilbahn-Mechatroniker EFZ / Seilbahn-Mechatroniker FZ | Seilbahn-Mechatronikerin EFZ / Seilbahn-Mechatronikerin FZ |  |
 | 45404 | Spengler EFZ / Spengler FZ | Spenglerin EFZ / Spenglerin FZ |  |
 | 45405 | Spengler EFZ / Spengler FZ | Spenglerin EFZ / Spenglerin FZ |  |
+| 47609 | Spenglerpraktiker EBA / Spenglerpraktiker BA (Berufsfeld Gebäudetechnik) | Spenglerpraktikerin EBA / Spenglerpraktikerin BA (Berufsfeld Gebäudetechnik) |  |
 | 39203 | Steinbildhauer EFZ (Berufsfeld Steinbearbeitung)/Steinbildhauer FZ (Berufsfeld Steinbearbeitung) | Steinbildhauerin EFZ (Berufsfeld Steinbearbeitung)/Steinbildhauerin FZ (Berufsfeld Steinbearbeitung) |  |
 | 39204 | Steinmetz EFZ (Berufsfeld <br>Steinbearbeitung) / Steinmetz FZ (Berufsfeld Steinbearbeitung) | Steinmetzin EFZ (Berufsfeld Steinbearbeitung) / Steinmetzin FZ (Berufsfeld Steinbearbeitung) |  |
 | 39207 | Steinmetz EFZ / Steinmetz FZ | Steinmetzin EFZ / Steinmetzin FZ |  |
@@ -570,13 +600,14 @@ Anhang
 | 73305 | Strassentransportpraktiker EBA / Strassentransportpraktiker BA | Strassentransportpraktikerin EBA / Strassentransportpraktikerin BA |  |
 | 79008 | Systemgastronomiefachmann EFZ/FZ | Systemgastronomiefachfrau <br>EFZ/FZ |  |
 | 47415 | Telematiker EFZ / <br>Telematiker FZ | Telematikerin EFZ / <br>Telematikerin FZ |  |
-| 47420 | Telematiker EFZ / Telematiker FZ | Telematikerin EFZ / Telematikerin FZ |  |
+| 47420 | Telematiker EFZ / <br>Telematiker FZ | Telematikerin EFZ / <br>Telematikerin FZ |  |
 | 80606 | Textilpfleger EFZ / <br>Textilpfleger FZ | Textilpflegerin EFZ / <br>Textilpflegerin FZ |  |
 | 18110 | Tierpfleger EFZ / <br>Tierpfleger FZ | Tierpflegerin EFZ / <br>Tierpflegerin FZ |  |
 | 18111 | Tierpfleger EFZ / <br>Tierpfleger FZ | Tierpflegerin EFZ / <br>Tierpflegerin FZ | Heimtiere |
 | 18112 | Tierpfleger EFZ / <br>Tierpfleger FZ | Tierpflegerin EFZ / <br>Tierpflegerin FZ | Versuchstiere |
 | 18113 | Tierpfleger EFZ / <br>Tierpfleger FZ | Tierpflegerin EFZ / <br>Tierpflegerin FZ | Wildtiere |
-| 80201 | Unterhaltspraktiker EBA / Unterhaltspraktiker BA | Unterhaltspraktikerin EBA / Unterhaltspraktikerin BA |  |
+| 80201 | Unterhaltspraktiker EBA / <br>Unterhaltspraktiker BA | Unterhaltspraktikerin EBA / <br>Unterhaltspraktikerin BA |  |
+| 80203 | Unterhaltspraktiker EBA / Unterhaltspraktiker BA | Unterhaltspraktikerin EBA / Unterhaltspraktikerin BA |  |
 | 66500 | Veranstaltungsfachmann EFZ/FZ | Veranstaltungsfachfrau EFZ / FZ |  |
 | 22603 | Weintechnologe EFZ (Berufsfeld Landwirtschaft) / Weintechnologin FZ (Berufsfeld Landwirtschaft) | Weintechnologin EFZ (Berufsfeld Landwirtschaft) / Weintechnologin FZ (Berufsfeld Landwirtschaft) |  |
 | 16103 | Winzer EFZ (Berufsfeld Landwirtschaft) / Winzer FZ (Berufsfeld Landwirtschaft) | Winzerin EFZ (Berufsfeld Landwirtschaft) / Winzerin (Berufsfeld Landwirtschaft) |  |
