@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Verordnung vom 21. Dezember 2006 über Seilbahnen zur Personenbeförderung (Seilbahnverordnung, SebV)"
 short: "SebV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2007-14-20200701-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-14-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Seilbahnen zur Personenbeförderung
 
 (Seilbahnverordnung, SebV)
 
-vom 21. Dezember 2006 (Stand am 1. Juli 2020)
+vom 21. Dezember 2006 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -820,7 +820,13 @@ Es hat der Aufsichtsbehörde unverzüglich zu melden:
 
 <sup>5</sup> Bei Ereignissen gilt für Seilbahnen mit Bundeskonzession die Verordnung vom 17. Dezember 2014[^115] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen.[^116]
 
-###### Art. 57[^117] Aufbewahrungspflicht
+###### Art. 56a[^117] Meldungen an die kantonale Vermessungsaufsicht
+
+<sup>1</sup> Das BAV informiert die kantonale Vermessungsaufsicht über die Eröffnung eines Plangenehmigungsverfahrens.
+
+<sup>2</sup> Das Seilbahnunternehmen hat diese Stelle innert 20 Tagen über Änderungen seiner Bauten und Anlagen zu informieren, die eine Nachführung der amtlichen Vermessung notwendig machen.
+
+###### Art. 57[^118] Aufbewahrungspflicht
 
 <sup>1</sup>
 
@@ -839,14 +845,14 @@ Das Seilbahnunternehmen hat während der Lebensdauer der Seilbahn folgende Unter
 
 Der Hersteller hat während mindestens 30 Jahren aufzubewahren:
 
-- a. die Unterlagen gemäss den Anhängen III–VIII der EU-Seilbahnverordnung[^118];
+- a. die Unterlagen gemäss den Anhängen III–VIII der EU-Seilbahnverordnung[^119];
 - b. die Werkstoffatteste und die Prüfprotokolle aus der Produktion der sicherheitsrelevanten Bauteile.
 
 <sup>4</sup> Ist der Hersteller nicht in der Schweiz ansässig, so trifft die Pflicht nach Absatz 3 den Importeur.
 
 <sup>5</sup> Die Unterlagen müssen so gestaltet sein, dass die eindeutige Zuordnung zum betreffenden Bauteil gewährleistet ist.
 
-###### Art. 58[^119] Rechnungswesen
+###### Art. 58[^120] Rechnungswesen
 
 <sup>1</sup>
 
@@ -861,12 +867,12 @@ Das Seilbahnunternehmen muss der Aufsichtsbehörde auf Verlangen einreichen:
 
 <sup>3</sup>
 
-Seilbahnunternehmen, die Abgeltungen nach Artikel 49 EBG[^120] oder Beiträge nach Artikel 56 EBG erhalten, haben die Geschäftsbücher zu führen:
+Seilbahnunternehmen, die Abgeltungen nach Artikel 49 EBG[^121] oder Beiträge nach Artikel 56 EBG erhalten, haben die Geschäftsbücher zu führen:
 
 - a. nach den Bestimmungen des 7. Abschnitts des PBG; und
 - b. nach den Bestimmungen, die das UVEK gestützt auf Artikel 35 Absätze 1 und 2 PBG erlässt.
 
-###### Art. 59[^121] Aufsicht über Bau, Betrieb und Instandhaltung
+###### Art. 59[^122] Aufsicht über Bau, Betrieb und Instandhaltung
 
 <sup>1</sup>
 
@@ -874,27 +880,27 @@ Die Aufsichtsbehörde überwacht die Einhaltung der Sicherheits- und der Umwelta
 
 - a. die Auswertung der Meldungen nach Artikel 56 und anderen sicherheitsrelevanten Informationen;
 - b. Bau-, Betriebs- und Umweltkontrollen;
-- c. Audits.[^122]
+- c. Audits.[^123]
 
-<sup>2</sup> Sie kann in begründeten Fällen Nachweise und Gutachten verlangen und selbst stichprobenartig Prüfungen vornehmen.[^123]
+<sup>2</sup> Sie kann in begründeten Fällen Nachweise und Gutachten verlangen und selbst stichprobenartig Prüfungen vornehmen.[^124]
 
 <sup>3</sup> Sie kann die Einhaltung der Sicherheitsanforderungen an sicherheitsrelevante Bauteile und an Teilsysteme bei konkreten Anhaltspunkten jederzeit überprüfen.
 
 <sup>4</sup> Sie überwacht die Umweltanforderungen unter Einbezug der Fachbehörden.
 
-###### Art. 60[^124] Massnahmen
+###### Art. 60[^125] Massnahmen
 
-<sup>1</sup> Stellt die Aufsichtsbehörde fest, dass eine Seilbahn die Sicherheit von Personen oder Gütern gefährden kann oder gegen Vorschriften verstösst, oder liegen hierfür konkrete Anhaltspunkte vor, so verlangt sie vom Seilbahnunternehmen, dass dieses die zur Wiederherstellung der Sicherheit und der Vorschriftskonformität geeigneten Massnahmen vorschlägt oder ergreift. Sie kann die Weiterführung des Betriebs mit sofortiger Wirkung untersagen, sofern die Sicherheit dies gebietet.[^125]
+<sup>1</sup> Stellt die Aufsichtsbehörde fest, dass eine Seilbahn die Sicherheit von Personen oder Gütern gefährden kann oder gegen Vorschriften verstösst, oder liegen hierfür konkrete Anhaltspunkte vor, so verlangt sie vom Seilbahnunternehmen, dass dieses die zur Wiederherstellung der Sicherheit und der Vorschriftskonformität geeigneten Massnahmen vorschlägt oder ergreift. Sie kann die Weiterführung des Betriebs mit sofortiger Wirkung untersagen, sofern die Sicherheit dies gebietet.[^126]
 
 <sup>2</sup> Genügen die vom Seilbahnunternehmen vorgeschlagenen Massnahmen nicht, um die Sicherheit und die Vorschriftskonformität wiederherzustellen, so kann die Behörde verlangen, dass das Seilbahnunternehmen weitergehende Massnahmen vorschlägt, oder selbst die geeigneten Massnahmen treffen.
 
-<sup>3</sup> Lassen sich die Sicherheit und die Vorschriftskonformität nicht wiederherstellen, so entzieht die Behörde die Betriebsbewilligung.[^126]
+<sup>3</sup> Lassen sich die Sicherheit und die Vorschriftskonformität nicht wiederherstellen, so entzieht die Behörde die Betriebsbewilligung.[^127]
 
-<sup>4</sup> Stellt die Aufsichtsbehörde fest, dass ein sicherheitsrelevantes Bauteil der Infrastruktur, das bestimmungsgemäss verwendet wird, die Sicherheit der Seilbahn gefährden kann, so unterrichtet sie unverzüglich die anderen Aufsichtsbehörden über die getroffenen Massnahmen.[^127]
+<sup>4</sup> Stellt die Aufsichtsbehörde fest, dass ein sicherheitsrelevantes Bauteil der Infrastruktur, das bestimmungsgemäss verwendet wird, die Sicherheit der Seilbahn gefährden kann, so unterrichtet sie unverzüglich die anderen Aufsichtsbehörden über die getroffenen Massnahmen.[^128]
 
 <sup>5</sup> Die Aufsichtsbehörden können eine Datenbank über die getroffenen Massnahmen und deren Gründe führen und die Öffentlichkeit informieren.
 
-###### Art. 61[^128] Marktüberwachung
+###### Art. 61[^129] Marktüberwachung
 
 <sup>1</sup> Die Aufsichtsbehörden können Sicherheitsbauteile und Teilsysteme, die in Verkehr gebracht werden, kontrollieren und nötigenfalls Muster erheben.
 
@@ -904,7 +910,7 @@ Die Aufsichtsbehörde überwacht die Einhaltung der Sicherheits- und der Umwelta
 
 <sup>4</sup> Genügen die vorgeschlagenen Massnahmen nicht, um die Sicherheit und die Vorschriftskonformität wiederherzustellen, so kann die Aufsichtsbehörde verlangen, dass der Hersteller, der Importeur oder der Händler weitergehende Massnahmen vorschlägt, oder selbst die geeigneten Massnahmen treffen.
 
-<sup>5</sup> Darüber hinaus richten sich die Befugnisse der Aufsichtsbehörden nach Artikel 10 Absätze 2–6 und den Artikeln 12–14 des Bundesgesetzes vom 12. Juni 2009[^129] über die Produktesicherheit (PrSG).
+<sup>5</sup> Darüber hinaus richten sich die Befugnisse der Aufsichtsbehörden nach Artikel 10 Absätze 2–6 und den Artikeln 12–14 des Bundesgesetzes vom 12. Juni 2009[^130] über die Produktesicherheit (PrSG).
 
 <sup>6</sup> Die Aufsichtsbehörden unterrichten unverzüglich sich gegenseitig, die betroffene Konformitätsbewertungsstelle sowie das Staatssekretariat für Wirtschaft (SECO).
 
@@ -914,7 +920,7 @@ Die Aufsichtsbehörde überwacht die Einhaltung der Sicherheits- und der Umwelta
 
 ###### Art. 62
 
-Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November 1998[^130] beziehungsweise den entsprechenden kantonalen Bestimmungen.
+Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November 1998[^131] beziehungsweise den entsprechenden kantonalen Bestimmungen.
 
 # 5. Kapitel: Konformitätsbewertungsstellen, Konformitätsbewertungsverfahren und Sachverständige
 
@@ -926,24 +932,24 @@ Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November 199
 
 Konformitätsbewertungsstellen müssen für den betreffenden Fachbereich:
 
-- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^131] akkreditiert sein und gegen die Folgen der Haftpflicht eine genügende Versicherung, mindestens in der Höhe von fünf Millionen Franken, nachweisen; oder
+- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^132] akkreditiert sein und gegen die Folgen der Haftpflicht eine genügende Versicherung, mindestens in der Höhe von fünf Millionen Franken, nachweisen; oder
 - b. von der Schweiz im Rahmen eines internationalen Abkommens anerkannt sein und eine auch in der Schweiz gültige Versicherung gegen die Folgen der Haftpflicht nachweisen.
 
 <sup>2</sup> Wer sich auf die Unterlagen einer anderen als der in Absatz 1 erwähnten Stellen beruft, muss glaubhaft darlegen, dass die angewandten Verfahren und die Qualifikation dieser Stelle den schweizerischen Anforderungen genügen (Art. 18 Abs. 2 des BG vom 6. Okt. 1995 über die technischen Handelshemmnisse).
 
-###### Art. 64[^132] Rechte und Pflichten
+###### Art. 64[^133] Rechte und Pflichten
 
-Die Konformitätsbewertungsstellen haben sinngemäss die in den Anhängen III–VII der EU-Seilbahnverordnung[^133] vorgesehenen Rechte und Pflichten.
+Die Konformitätsbewertungsstellen haben sinngemäss die in den Anhängen III–VII der EU-Seilbahnverordnung[^134] vorgesehenen Rechte und Pflichten.
 
 ## 2. Abschnitt: Konformitätsbewertungsverfahren
 
-###### Art. 65[^134] Teilsysteme und Sicherheitsbauteile
+###### Art. 65[^135] Teilsysteme und Sicherheitsbauteile
 
 <sup>1</sup> Teilsysteme und Sicherheitsbauteile dürfen nur in Verkehr gebracht werden, nachdem ihre Konformität bewertet und bescheinigt wurde.
 
 <sup>2</sup>
 
-Die Konformitätsbewertung von Teilsystemen und Sicherheitsbauteilen ist nach Wahl des Herstellers nach einem der folgenden Verfahren gemäss Artikel 18 Absatz 2 der EU-Seilbahnverordnung[^135] durchzuführen:
+Die Konformitätsbewertung von Teilsystemen und Sicherheitsbauteilen ist nach Wahl des Herstellers nach einem der folgenden Verfahren gemäss Artikel 18 Absatz 2 der EU-Seilbahnverordnung[^136] durchzuführen:
 
 - a.
   nach dem Verfahren der EG-Baumusterprüfung (Modul B) gemäss Anhang III der EU-Seilbahnverordnung in Verbindung mit:
@@ -952,11 +958,11 @@ Die Konformitätsbewertung von Teilsystemen und Sicherheitsbauteilen ist nach Wa
 - b. nach dem Verfahren der Einzelprüfung (Modul G) gemäss Anhang VI der EU-Seilbahnverordnung;
 - c. nach dem Verfahren der umfassenden Qualitätssicherung mit Entwurfsprüfung (Modul H I) gemäss Anhang VII der EU-Seilbahnverordnung.
 
-###### Art. 66[^136] Sprache der Konformitätsbewertungsstelle
+###### Art. 66[^137] Sprache der Konformitätsbewertungsstelle
 
 Aufzeichnungen und Schriftwechsel im Zusammenhang mit den Konformitätsbewertungsverfahren werden in einer Amtssprache des Landes abgefasst, in dem die Konformitätsbewertungsstelle, die die in Artikel 65 genannten Verfahren durchführt, ihren Sitz hat, oder in einer anderen von dieser Stelle verwendeten Sprache.
 
-## 3. Abschnitt:[^137] Sachverständige
+## 3. Abschnitt:[^138] Sachverständige
 
 ###### Art. 67 Fachliche Anforderungen
 
@@ -979,7 +985,7 @@ Juristische Personen können als Sachverständige tätig sein, sofern sie Person
 
 Das BAV erlässt so weit als möglich im Einvernehmen mit der technischen Kontrollstelle des IKSS Richtlinien über den Beizug von Sachverständigen und die Anforderungen an diese sowie an ihre Berichte.
 
-###### Art. 68c[^138] Haftung und Versicherung
+###### Art. 68c[^139] Haftung und Versicherung
 
 <sup>1</sup> Die Sachverständigen dürfen die Haftung für ihre Berichte nicht unverhältnismässig einschränken.
 
@@ -987,7 +993,7 @@ Das BAV erlässt so weit als möglich im Einvernehmen mit der technischen Kontro
 
 # 6. Kapitel: Strafbestimmungen
 
-###### Art. 69[^139]
+###### Art. 69[^140]
 
 Auf Antrag wird nach Artikel 25*a* Absatz 2 SebG bestraft, wer vorsätzlich oder fahrlässig verstösst gegen:
 
@@ -1005,21 +1011,21 @@ Auf Antrag wird nach Artikel 25*a* Absatz 2 SebG bestraft, wer vorsätzlich oder
 
 Folgende Verordnungen werden aufgehoben:
 
-- a. Verordnung vom 10. März 1986[^140] über den Bau und Betrieb der eidgenössisch konzessionierten Seilbahnen;
-- b. Verordnung vom 8. November 1978[^141] über die Konzessionierung von Luftseilbahnen;
-- c. Verordnung vom 22. März 1972[^142] über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte;
-- d. Verordnung vom 24. Oktober 1961[^143] über subventionierte Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession;
-- e. Verordnung vom 15. Februar 1957[^144] über die Unfallverhütung beim Erstellen und Betrieb von Luft- und Standseilbahnen mit Personenbeförderung auf Baustellen und in gewerblichen sowie industriellen Betrieben.
+- a. Verordnung vom 10. März 1986[^141] über den Bau und Betrieb der eidgenössisch konzessionierten Seilbahnen;
+- b. Verordnung vom 8. November 1978[^142] über die Konzessionierung von Luftseilbahnen;
+- c. Verordnung vom 22. März 1972[^143] über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte;
+- d. Verordnung vom 24. Oktober 1961[^144] über subventionierte Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession;
+- e. Verordnung vom 15. Februar 1957[^145] über die Unfallverhütung beim Erstellen und Betrieb von Luft- und Standseilbahnen mit Personenbeförderung auf Baustellen und in gewerblichen sowie industriellen Betrieben.
 
 ###### Art. 71 Änderung anderer Verordnungen
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^145]
+...[^146]
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
-###### Art. 72[^146] Bestehende Anlagen
+###### Art. 72[^147] Bestehende Anlagen
 
 <sup>1</sup> Nach bisherigem Recht erteilte Konzessionen und Betriebsbewilligungen sowie kantonale Betriebsbewilligungen bleiben gültig.
 
@@ -1029,20 +1035,20 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 <sup>1</sup>
 
-Für Anlagen und Anlagenteile, die vor dem 1. Januar 2007 errichtet wurden, bleiben für die periodischen Prüfungen die Bestimmungen anwendbar, die jeweils in den Ziffern 94 und 104 sowie in Anhang 2 der folgenden Verordnungen enthalten sind:[^147]
+Für Anlagen und Anlagenteile, die vor dem 1. Januar 2007 errichtet wurden, bleiben für die periodischen Prüfungen die Bestimmungen anwendbar, die jeweils in den Ziffern 94 und 104 sowie in Anhang 2 der folgenden Verordnungen enthalten sind:[^148]
 
-- a. Umlaufbahnverordnung vom 11. April 1986[^148];
-- b. Sesselbahnverordnung vom 12. Januar 1987[^149];
-- c. Pendelbahnverordnung vom 18. Februar 1988[^150];
-- d. Standseilbahnverordnung vom 17. Juni 1991[^151].
+- a. Umlaufbahnverordnung vom 11. April 1986[^149];
+- b. Sesselbahnverordnung vom 12. Januar 1987[^150];
+- c. Pendelbahnverordnung vom 18. Februar 1988[^151];
+- d. Standseilbahnverordnung vom 17. Juni 1991[^152].
 
 <sup>2</sup> Für kantonal bewilligte Anlagen gelten die kantonalen Vorgaben.
 
-###### Art. 74[^152] Übergangsbestimmungen zur Änderung vom 11. Oktober 2017
+###### Art. 74[^153] Übergangsbestimmungen zur Änderung vom 11. Oktober 2017
 
 <sup>1</sup> Vollständige Plangenehmigungsgesuche können bis zum 20. April 2018 nach den Bestimmungen eingereicht werden, die bis zum Inkrafttreten der Änderung vom 11. Oktober 2017 galten. Sie werden im Rahmen des Plangenehmigungs- und des Betriebsbewilligungsverfahrens nach bisherigem Recht beurteilt.
 
-<sup>2</sup> Konformitätsbescheinigungen für Sicherheitsbauteile, die bis zum 20. April 2018 gemäss der Richtlinie 2000/9/EG[^153] ausgestellt werden, behalten ihre Gültigkeit.
+<sup>2</sup> Konformitätsbescheinigungen für Sicherheitsbauteile, die bis zum 20. April 2018 gemäss der Richtlinie 2000/9/EG[^154] ausgestellt werden, behalten ihre Gültigkeit.
 
 <sup>3</sup> Betriebsbewilligungen, die nicht bis zum Ablauf der Konzession erteilt oder erneuert wurden, werden auf Gesuch hin unbefristet erneuert. Massnahmen nach Artikel 60 bleiben vorbehalten.
 
@@ -1255,40 +1261,41 @@ Für die Betriebsbewilligung hat das Seilbahnunternehmen der Bewilligungsbehörd
 [^114]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
 [^115]: SR 742.161
 [^116]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
-[^117]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^118]: Siehe Fussnote zu Art. 3 Abs. 4.
-[^119]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
-[^120]: SR 742.101
-[^121]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
-[^122]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^117]: Eingefügt durch Anhang Ziff. 13 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^118]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^119]: Siehe Fussnote zu Art. 3 Abs. 4.
+[^120]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
+[^121]: SR 742.101
+[^122]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
 [^123]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^124]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
-[^125]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^126]: Fassung gemäss Ziff. I 7 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^127]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^124]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^125]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
+[^126]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^127]: Fassung gemäss Ziff. I 7 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
 [^128]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^129]: SR 930.11
-[^130]: SR 742.102
-[^131]: SR 946.512
-[^132]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^133]: siehe Fussnote zu Art. 3 Abs. 4.
-[^134]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^135]: Siehe Fussnote zu Art. 3 Abs. 4.
-[^136]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^137]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
-[^138]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^129]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^130]: SR 930.11
+[^131]: SR 742.102
+[^132]: SR 946.512
+[^133]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^134]: siehe Fussnote zu Art. 3 Abs. 4.
+[^135]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^136]: Siehe Fussnote zu Art. 3 Abs. 4.
+[^137]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^138]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3167).
 [^139]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^140]: [AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1994 1233 Art. 145, 1997 1008 Anhang Ziff. 6, 1999 754 Anhang Ziff. 5, 2000 2103 Anhang Ziff. II 3 2538, 2005 4957]
-[^141]: [AS 1978 1806, 1987 1052 Art. 52 Bst. e, 1989 342, 1996 146 Ziff. I 7, 1997 2779 Ziff. II 50, 1999 704 Ziff. II 25 754 Anhang Ziff. 4]
-[^142]: [AS 1972 664, 1974 1973, 1991 370 Anhang Ziff. 5, 1998 54 Anhang Ziff. 7, 1999 704 Ziff. II 27]
-[^143]: [AS 1961 921, 1972 2655]
-[^144]: [AS 1957 143, 2002 3933]
-[^145]: Die Änderungen können unter AS 2007 39 konsultiert werden.
-[^146]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^140]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^141]: [AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1994 1233 Art. 145, 1997 1008 Anhang Ziff. 6, 1999 754 Anhang Ziff. 5, 2000 2103 Anhang Ziff. II 3 2538, 2005 4957]
+[^142]: [AS 1978 1806, 1987 1052 Art. 52 Bst. e, 1989 342, 1996 146 Ziff. I 7, 1997 2779 Ziff. II 50, 1999 704 Ziff. II 25 754 Anhang Ziff. 4]
+[^143]: [AS 1972 664, 1974 1973, 1991 370 Anhang Ziff. 5, 1998 54 Anhang Ziff. 7, 1999 704 Ziff. II 27]
+[^144]: [AS 1961 921, 1972 2655]
+[^145]: [AS 1957 143, 2002 3933]
+[^146]: Die Änderungen können unter AS 2007 39 konsultiert werden.
 [^147]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^148]: SR 743.121.1
-[^149]: SR 743.121.2
-[^150]: SR 743.121.3
-[^151]: SR 743.121.6
-[^152]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
-[^153]: Richtlinie 2000/9/EG des Europäischen Parlaments und des Rates vom 20. März 2000 über Seilbahnen für den Personenverkehr; ABl. L 106 vom 3.5.2000, S. 21.
+[^148]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^149]: SR 743.121.1
+[^150]: SR 743.121.2
+[^151]: SR 743.121.3
+[^152]: SR 743.121.6
+[^153]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5831).
+[^154]: Richtlinie 2000/9/EG des Europäischen Parlaments und des Rates vom 20. März 2000 über Seilbahnen für den Personenverkehr; ABl. L 106 vom 3.5.2000, S. 21.
