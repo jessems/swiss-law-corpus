@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordinanza dell'UFCOM del 18 novembre 2020 sull'utilizzazione dello spettro delle radiofrequenze (OUUS)"
 short: "OUUS"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20230101-it-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sull’utilizzazione dello spettro delle radiofrequenz
 
 (OUUS)
 
-del 18 novembre 2020 (Stato 1° gennaio 2023)
+del 18 novembre 2020 (Stato 1° gennaio 2024)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -142,7 +142,7 @@ Allegato 1
 
 # Utilizzazioni di frequenze che non richiedono né una concessione, né una notifica preliminare, né un certificato di capacità conformemente all’articolo 8 capoverso 2 lettere a, b e d OUS<sup>[^6]</sup>
 
-Versione 5 dell’8 novembre 2022
+Versione 6 del 6 novembre 2023
 
 Allegato 2
 
@@ -273,5 +273,5 @@ Allegato 5
 [^3]: RS 784.10
 [^4]: RS 784.104
 [^5]: [RU 2007 1023 7087, 2009 1089 4231, 2011 5267, 2012 6573, 2015 2775 4979, 2016 1685, 2017 3203 7145, 2018 2689, 2019 989 2573 4247, 2020 1223 3565]
-[^6]: Il contenuto del presente allegato è pubblicato nella RU e nella RS unicamente sotto forma di rinvio. È possibile consultarlo su: https://fedlex.data.admin.ch/eli/oc/2022/671 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di un testo sotto forma di rinvio. Una copia stampata è ottenibile a pagamento presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (www.pubblicazionifederali.admin.ch).
-[^7]: Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne, oppure all’indirizzo www.ufcom.admin.ch > Frequenze e antenne > Esami di radiocomunicazione.
+[^6]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. È possibile consultarlo su https://fedlex.data.admin.ch/eli/oc/2023/666 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Una copia stampata è ottenibile a pagamento presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (www.pubblicazionifederali.admin.ch).
+[^7]: Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne, oppure all’indirizzo: www.ufcom.admin.ch > Frequenze e antenne > Esami di radiocomunicazione.
