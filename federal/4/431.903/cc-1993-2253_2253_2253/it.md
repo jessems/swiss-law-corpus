@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20230901-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20240101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro delle imprese e degli stabilimenti
 
 (ORIS)[^1]
 
-del 30 giugno 1993 (Stato 1° settembre 2023)
+del 30 giugno 1993 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -87,26 +87,26 @@ Il RIS può contenere i seguenti dati:[^21]
 
 - a. il numero telefonico;
 - b.[^22] l’indirizzo elettronico;
-- c.[^23] le coordinate degli edifici
-- d.[^24] l’appartenenza a zone del catasto della produzione agricola e zone di pianificazione;
-- e.[^25] il numero di apprendisti;
-- f.[^26] il settore istituzionale;
-- g.[^27] la struttura dell’impresa (sede principale, filiale, gruppo di imprese);
-- h.[^28] connessioni internazionali;
-- i.[^29] la cifra d’affari;
-- j.[^30] codici per rilevazioni statistiche;
-- k.[^31] partecipazioni finanziarie di maggioranza ad altre imprese in percentuale (gruppo di imprese);
-- l.[^32] l’indicazione che precisa se l’unità è «importatrice»;
-- m.[^33] l’indicazione che precisa se l’unità è «esportatrice».
+- c. le coordinate degli edifici
+- d.[^23] l’appartenenza a zone del catasto della produzione agricola e zone di pianificazione;
+- e. il numero di apprendisti;
+- f. il settore istituzionale;
+- g.[^24] la struttura dell’impresa (sede principale, filiale, gruppo di imprese);
+- h. connessioni internazionali;
+- i. la cifra d’affari;
+- j.[^25] codici per rilevazioni statistiche;
+- k.[^26] partecipazioni finanziarie di maggioranza ad altre imprese in percentuale (gruppo di imprese);
+- l.[^27] l’indicazione che precisa se l’unità è «importatrice»;
+- m.[^28] l’indicazione che precisa se l’unità è «esportatrice».[^29]
 
 <sup>4</sup>
 
 Sono considerati dati di base delle imprese:
 
 - a. i dati del RIS conformemente ai capoversi 2 lettere a, c, e–f, h e o–q nonché 3 lettere b, c, f–h e k–m;
-- b. la classe di grandezza in funzione delle persone occupate calcolata sulla base dell’articolo 3 capoverso 2 lettera d.[^34]
+- b. la classe di grandezza in funzione delle persone occupate calcolata sulla base dell’articolo 3 capoverso 2 lettera d.[^30]
 
-###### Art. 3a[^35] Dati per la tenuta del registro
+###### Art. 3a[^31] Dati per la tenuta del registro
 
 <sup>1</sup>
 
@@ -114,46 +114,46 @@ Sempre che ciò sia necessario per la tenuta del registro, il RIS può utilizzar
 
 - a. gli identificatori delle fonti di cui all’articolo 4;
 - b. le indicazioni su mutazioni nelle fonti di cui all’articolo 4;
-- c. le indicazioni sul capo azienda, in particolare il nome, l’anno di nascita, il sesso e il numero AVS[^36];
+- c. le indicazioni sul capo azienda, in particolare il nome, l’anno di nascita, il sesso e il numero AVS[^32];
 - d. le indicazioni su collegamenti giuridici ed economici tra imprese e stabilimenti;
 - e. le indicazioni sulle persone occupate nell’impresa o nello stabilimento, in particolare l’anno di nascita, il sesso, la nazionalità, il numero AVS, l’attività accessoria, il salario o reddito e la durata dell’attività.
 
 <sup>2</sup> Tali dati supplementari possono essere scambiati solo con la rispettiva fonte di cui all’articolo 4.
 
-<sup>3</sup> I dati del registro IVA sono accessibili mediante una procedura di richiamo.[^37]
+<sup>3</sup> I dati del registro IVA sono accessibili mediante una procedura di richiamo.[^33]
 
 ###### Art. 4 Fonti
 
 I dati registrati nel RIS provengono dalle seguenti fonti:
 
-- a.[^38] rilevazioni per l’aggiornamento del RIS giusta l’ordinanza del 30 giugno 1993[^39] sull’esecuzione di rilevazioni statistiche federali;
+- a.[^34] rilevazioni per l’aggiornamento del RIS giusta l’ordinanza del 30 giugno 1993[^35] sull’esecuzione di rilevazioni statistiche federali;
 - b. ulteriori rilevazioni statistiche presso le imprese e gli stabilimenti;
 - c. Registro di commercio;
 - d. Registri della Confederazione, dei Cantoni e dei Comuni (RCCC);
-- e.[^40] comunicazioni del personale di distribuzione della Posta Svizzera;
-- f.[^41] elenchi ufficiali di indirizzi;
-- g.[^42] comunicazioni di imprese, di stabilimenti e di associazioni;
-- h.[^43] comunicazioni di utenti di dati del registro;
-- i.[^44] Registri delle casse di compensazione cantonali (CCC);
-- j.[^45] Registri delle casse di compensazione professionali (CCP):
-- k.[^46] Banche dati d’imprese private;
-- l.[^47] sistemi d’informazione dell’Amministrazione federale delle contribuzioni (AFC) per l’imposta sul valore aggiunto;
-- [tab] m.[^48] sistemi d’informazione dell’AFC per i dati concernenti l’imposta preventiva e le tasse di bollo;
-- n.[^49] Sistema d’informazione per i dati su aziende, strutture e contributi (AGIS) dell’Ufficio federale dell’agricoltura (UFAG);
-- [tab] o.[^50] registro IDI dell’UST;
-- p.[^51] sistema dell’Amministrazione federale delle finanze per la gestione dei dati di base per i processi di supporto *Master Data Governance*.
+- e.[^36] comunicazioni del personale di distribuzione della Posta Svizzera;
+- f.[^37] elenchi ufficiali di indirizzi;
+- g.[^38] comunicazioni di imprese, di stabilimenti e di associazioni;
+- h.[^39] comunicazioni di utenti di dati del registro;
+- i.[^40] Registri delle casse di compensazione cantonali (CCC);
+- j.[^41] Registri delle casse di compensazione professionali (CCP):
+- k.[^42] Banche dati d’imprese private;
+- l.[^43] sistemi d’informazione dell’Amministrazione federale delle contribuzioni (AFC) per l’imposta sul valore aggiunto;
+- m.[^44] sistemi d’informazione dell’AFC per i dati concernenti l’imposta preventiva e le tasse di bollo;
+- n.[^45] Sistema d’informazione per i dati su aziende, strutture e contributi (AGIS) dell’Ufficio federale dell’agricoltura (UFAG);
+- o.[^46] registro IDI dell’UST;
+- p.[^47] sistema dell’Amministrazione federale delle finanze per la gestione dei dati di base per i processi di supporto *Master Data Governance*.
 
-###### Art. 5[^52] Accesso alle fonti dei dati da parte dell’UST
+###### Art. 5[^48] Accesso alle fonti dei dati da parte dell’UST
 
 L’accesso dell’UST alle fonti dei dati di cui all’articolo 4 avviene attraverso un’interfaccia tra il RIS e il sistema di fonti interessato.
 
 ###### Art. 6 Registrazione e modificazione dei dati
 
-<sup>1</sup> I dati sono ripresi dall’UST[^53], registrati nel RIS e modificati previa la necessaria verifica.[^54]
+<sup>1</sup> I dati sono ripresi dall’UST[^49], registrati nel RIS e modificati previa la necessaria verifica.[^50]
 
-<sup>2</sup> …[^55]
+<sup>2</sup> …[^51]
 
-###### Art. 7[^56] Conservazione, archiviazione e distruzione dei dati
+###### Art. 7[^52] Conservazione, archiviazione e distruzione dei dati
 
 <sup>1</sup> I dati sono conservati per trent’anni dall’ufficio incaricato della loro elaborazione tecnica e successivamente distrutti.
 
@@ -173,31 +173,31 @@ L’accesso dell’UST alle fonti dei dati di cui all’articolo 4 avviene attra
 
 <sup>4</sup> Per poter svolgere le sue attività statistiche, per un periodo di tempo limitato, l’UST può completare informazioni statistiche con i dati contenuti nel RIS, conformemente all’articolo 4 della legge.
 
-###### Art. 9[^57] Comunicazione dei dati a scopi statistici
+###### Art. 9[^53] Comunicazione dei dati a scopi statistici
 
-<sup>1</sup> Per consentire ai servizi definiti nell’articolo 2 capoverso 2 lettera a come pure a Cantoni, Comuni e privati l’esecuzione di lavori statistici, conformemente all’articolo 19 capoverso 2 della legge sulla statistica federale l’UST può rendere noti i dati contenuti nel RIS, ad eccezione della cifra d’affari.[^58]
+<sup>1</sup> Per consentire ai servizi definiti nell’articolo 2 capoverso 2 lettera a come pure a Cantoni, Comuni e privati l’esecuzione di lavori statistici, conformemente all’articolo 19 capoverso 2 della legge sulla statistica federale l’UST può rendere noti i dati contenuti nel RIS, ad eccezione della cifra d’affari.[^54]
 
-<sup>2</sup> Per la statistica dei gruppi di imprese multinazionali e delle loro unità, l’UST comunica a Eurostat i dati obbligatori secondo gli articoli 5 capoverso 1 e 11 capoverso 1 del regolamento (CE) n. 177/2008[^59].
+<sup>2</sup> Per la statistica dei gruppi di imprese multinazionali e delle loro unità, l’UST comunica a Eurostat i dati obbligatori secondo gli articoli 5 capoverso 1 e 11 capoverso 1 del regolamento (CE) n. 177/2008[^55].
 
-<sup>3</sup> Per quanto concerne il formato, la riservatezza, la sicurezza e la trasmissione dei dati che l’UST comunica a Eurostat si applicano gli articoli 11 capoverso 3, 12 e 13 del regolamento (CE) n. 177/2008 nonché i regolamenti (CE) n. 192/2009[^60] e (UE) n. 1097/2010[^61].
+<sup>3</sup> Per quanto concerne il formato, la riservatezza, la sicurezza e la trasmissione dei dati che l’UST comunica a Eurostat si applicano gli articoli 11 capoverso 3, 12 e 13 del regolamento (CE) n. 177/2008 nonché i regolamenti (CE) n. 192/2009[^56] e (UE) n. 1097/2010[^57].
 
-<sup>4</sup> e <sup>5</sup> ...[^62]
+<sup>4</sup> e <sup>5</sup> ...[^58]
 
-###### Art. 9a[^63] Comunicazione dei dati di base delle imprese <br>a scopi amministrativi
+###### Art. 9a[^59] Comunicazione dei dati di base delle imprese <br>a scopi amministrativi
 
 <sup>1</sup> I dati di base delle imprese possono essere resi noti a tutte le unità amministrative della Confederazione, dei Cantoni e dei Comuni nonché a privati, sempre che i dati siano necessari per l’adempimento dei rispettivi compiti legali.
 
-<sup>2</sup> L’elaborazione dei dati è disciplinata dalle disposizioni della legge federale del 25 settembre 2020<sup>[^64]</sup> sulla protezione dei dati (LPD).[^65]
+<sup>2</sup> L’elaborazione dei dati è disciplinata dalle disposizioni della legge federale del 25 settembre 2020<sup>[^60]</sup> sulla protezione dei dati (LPD).[^61]
 
-###### Art. 10[^66] Comunicazione dei dati ad altri scopi
+###### Art. 10[^62] Comunicazione dei dati ad altri scopi
 
 <sup>1</sup> L’UST può rendere noti in generale i numeri d’identificazione, il genere dell’attività economica nonché la struttura dell’impresa, a meno che gli interessati lo vietino espressamente.
 
 <sup>2</sup> I dati sono resi noti su richiesta, attraverso un’interfaccia.
 
-<sup>3</sup> L’elaborazione dei dati è disciplinata dalle disposizioni della LPD<sup>[^67]</sup>.[^68]
+<sup>3</sup> L’elaborazione dei dati è disciplinata dalle disposizioni della LPD<sup>[^63]</sup>.[^64]
 
-###### Art. 11[^69] Servizi autorizzati ad accedere ai dati
+###### Art. 11[^65] Servizi autorizzati ad accedere ai dati
 
 <sup>1</sup> I servizi statistici cantonali e comunali, per scopi statistici, sono collegati al sistema attraverso un’interfaccia.
 
@@ -205,7 +205,7 @@ L’accesso dell’UST alle fonti dei dati di cui all’articolo 4 avviene attra
 
 <sup>3</sup> L’UST tiene un elenco dei servizi aventi diritto d’accesso.
 
-###### Art. 12[^70] Pubblicazione dei dati
+###### Art. 12[^66] Pubblicazione dei dati
 
 I dati del RIS che consentono di trarre conclusioni sulla situazione di determinate imprese o stabilimenti non possono essere pubblicati, ad eccezione del codice dell’attività economica.
 
@@ -215,26 +215,26 @@ I dati del RIS che consentono di trarre conclusioni sulla situazione di determin
 
 <sup>2</sup> La comunicazione di dati contenuti nel RIS ai servizi della Confederazione e ai servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svolgono compiti della Confederazione è gratuita.
 
-<sup>3</sup> Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 1993[^71] sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>3</sup> Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 1993[^67] sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 # Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 
 ###### Art. 14 Diritti delle persone interessate
 
-<sup>1</sup> I diritti degli interessati, segnatamente il diritto di accesso, rettifica e distruzione, sono retti dalle disposizioni della LPD[^72].[^73]
+<sup>1</sup> I diritti degli interessati, segnatamente il diritto di accesso, rettifica e distruzione, sono retti dalle disposizioni della LPD[^68].[^69]
 
 <sup>2</sup> I dati inesatti devono essere rettificati.
 
-###### Art. 15[^74] Sicurezza dei dati
+###### Art. 15[^70] Sicurezza dei dati
 
 <sup>1</sup>
 
-La sicurezza dei dati è disciplinata:[^75]
+La sicurezza dei dati è disciplinata:[^71]
 
-- a.[^76] dall’ordinanza del 31 agosto 2022<sup>[^77]</sup> sulla protezione dei dati (OPDa);
-- b. dall’ordinanza del 27 maggio 2020[^78] sui ciber-rischi.
+- a.[^72] dall’ordinanza del 31 agosto 2022<sup>[^73]</sup> sulla protezione dei dati (OPDa);
+- b.[^74] dall’ordinanza dell’8 novembre 2023[^75] sulla sicurezza delle informazioni.
 
-<sup>2</sup> La sicurezza dei dati di persone giuridiche è disciplinata per analogia dall’OPDa.[^79]
+<sup>2</sup> La sicurezza dei dati di persone giuridiche è disciplinata per analogia dall’OPDa.[^76]
 
 ###### Art. 16 Disposizioni penali
 
@@ -244,7 +244,7 @@ La violazione dell’obbligo d’informare, della protezione dei dati e il perse
 
 ###### Art. 17 Abrogazione del diritto vigente
 
-L’ordinanza del 12 dicembre 1988[^80] sulla tenuta di un registro delle imprese e degli stabilimenti è abrogata.
+L’ordinanza del 12 dicembre 1988[^77] sulla tenuta di un registro delle imprese e degli stabilimenti è abrogata.
 
 ###### Art. 18 Entrata in vigore
 
@@ -268,67 +268,64 @@ Allegato
 [^14]: RS 916.40
 [^15]: RS 455
 [^16]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014 (RS 817.0).
-[^17]: Introdotta dal n. I dell’O del 18 ago. 2010 (RU 2010 3945). Nuovo testo giusta il n. I dell’O del 7 nov. 2018, in vigore dal 1° dic. 2018 (RU 2018 4137).
+[^17]: Nuovo testo giusta il n. I dell’O del 7 nov. 2018, in vigore dal 1° dic. 2018 (RU 2018 4137).
 [^18]: Abrogata dal n. I dell’O del 7 nov. 2018, con effetto dal 1° dic. 2018 (RU 2018 4137).
 [^19]: Introdotta dall’all. n. 5 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 [^20]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
 [^21]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
 [^22]: Nuovo testo giusta il n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
-[^23]: Originaria lett. b
-[^24]: Originaria lett. c. Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^25]: Introdotta dal n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
-[^26]: Introdotta dal n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
-[^27]: Introdotta dal n. I dell’O del 15 giu. 2001 (RU 2001 1703). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^28]: Introdotta dal n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
-[^29]: Originaria lett. d.
-[^30]: Originaria lett. e. Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^31]: Originaria lett. f. Introdotta dal n. I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^32]: Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
-[^33]: Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
-[^34]: Introdotto dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^35]: Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^36]: Nuova espr. giusta l’all. n. II 16 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^37]: Introdotto dal n. II 2 dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
-[^38]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
-[^39]: RS 431.012.1
-[^40]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^41]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^42]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^43]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^44]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^45]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^46]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^47]: Introdotta dal n. I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^48]: Introdotta dal n. I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^49]: Introdotta dal n. I dell’O del 23 giu. 2004 (RU 2004 3373). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
-[^50]: Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^51]: Introdotta dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^52]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^53]: Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945). Di detta mod. è tenuto conto in tutto il presente testo.
-[^54]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
-[^55]: Abrogato dal n. I dell’O del 29 giu. 1994, con effetto dal 1° ago. 1994 (RU 1994 1585).
-[^56]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^57]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^58]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^59]: Regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio, del 20 febbraio 2008, che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici e abroga il regolamento (CEE) n. 2186/93 del Consiglio, versione della GU L 61 del 5.3.2008, pag. 6.
-[^60]: Regolamento (CE) n. 192/2009 della Commissione, dell’11 marzo 2009, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e gli Stati membri, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 67 del 12.3.2009, pag. 14.
-[^61]: Regolamento (UE) n. 1097/2010 della Commissione, del 26 novembre 2010, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e le banche centrali, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 312 del 27.11.2010, pag. 1.
-[^62]: Abrogati dal n. I dell’O del 4 mar. 2022, con effetto dal 1° apr. 2022 (RU 2022 176).
-[^63]: Introdotto dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^64]: RS 235.1
-[^65]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^66]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^67]: RS 235.1
-[^68]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^69]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^70]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^71]: [RU 1993 2243; 1995 153 all. 1 n. 3; 2000 667, 1555 art. 18. RU 2003 2197 art. 23]. Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione (RS 431.09).
-[^72]: RS 235.1
-[^73]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^74]: Nuovo testo giusta l’all. n. 26 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^75]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^76]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^77]: RS 235.11
-[^78]: RS 120.73
-[^79]: Introdotto dall’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^80]: [RU 1988 2187, 1990 521]
+[^23]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^24]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^25]: Originaria lett. e. Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^26]: Introdotta dal n. I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^27]: Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+[^28]: Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+[^29]: Nuovo testo giusta il n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
+[^30]: Introdotto dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^31]: Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^32]: Nuova espr. giusta l’all. n. II 16 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^33]: Introdotto dal n. II 2 dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
+[^34]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
+[^35]: RS 431.012.1
+[^36]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^37]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^38]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^39]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^40]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^41]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^42]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^43]: Introdotta dal n. I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^44]: Introdotta dal n. I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^45]: Introdotta dal n. I dell’O del 23 giu. 2004 (RU 2004 3373). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
+[^46]: Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^47]: Introdotta dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^48]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^49]: Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945). Di detta mod. è tenuto conto in tutto il presente testo.
+[^50]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+[^51]: Abrogato dal n. I dell’O del 29 giu. 1994, con effetto dal 1° ago. 1994 (RU 1994 1585).
+[^52]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^53]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^54]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^55]: Regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio, del 20 febbraio 2008, che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici e abroga il regolamento (CEE) n. 2186/93 del Consiglio, versione della GU L 61 del 5.3.2008, pag. 6.
+[^56]: Regolamento (CE) n. 192/2009 della Commissione, dell’11 marzo 2009, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e gli Stati membri, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 67 del 12.3.2009, pag. 14.
+[^57]: Regolamento (UE) n. 1097/2010 della Commissione, del 26 novembre 2010, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e le banche centrali, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 312 del 27.11.2010, pag. 1.
+[^58]: Abrogati dal n. I dell’O del 4 mar. 2022, con effetto dal 1° apr. 2022 (RU 2022 176).
+[^59]: Introdotto dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^60]: RS 235.1
+[^61]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^62]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^63]: RS 235.1
+[^64]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^65]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^66]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^67]: [RU 1993 2243; 1995 153 all. 1 n. 3; 2000 667, 1555 art. 18. RU 2003 2197 art. 23]. Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione (RS 431.09).
+[^68]: RS 235.1
+[^69]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^70]: Nuovo testo giusta l’all. n. 26 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^71]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^72]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^73]: RS 235.11
+[^74]: Nuovo testo giusta l’all. 2 n. II 27 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^75]: RS 128.1
+[^76]: Introdotto dall’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^77]: [RU 1988 2187, 1990 521]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20230901-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20240101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Betriebs- und Unternehmensregister
 
 (BURV)<sup>[^1]</sup>
 
-vom 30. Juni 1993 (Stand am 1. September 2023)
+vom 30. Juni 1993 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -232,9 +232,9 @@ Aus dem BUR dürfen keine Daten veröffentlicht werden, die Rückschlüsse auf d
 Für die Datensicherheit gelten:
 
 - a.[^65] die Datenschutzverordnung vom 31. August 2022[^66] (DSV);
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^67].
+- b.[^67] die Informationssicherheitsverordnung vom 8. November 2023[^68].
 
-<sup>2</sup> Für die Sicherheit von Daten juristischer Personen gilt die DSV sinngemäss.[^68]
+<sup>2</sup> Für die Sicherheit von Daten juristischer Personen gilt die DSV sinngemäss.[^69]
 
 ###### Art. 16 Strafbestimmungen
 
@@ -244,7 +244,7 @@ Die Verletzung der Auskunftspflicht, des Datenschutzes und die Strafverfolgung s
 
 ###### Art. 17 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. Dezember 1988[^69] über die Führung eines Betriebs- und Unternehmensregisters wird aufgehoben.
+Die Verordnung vom 12. Dezember 1988[^70] über die Führung eines Betriebs- und Unternehmensregisters wird aufgehoben.
 
 ###### Art. 18 Inkrafttreten
 
@@ -318,6 +318,7 @@ Anhang
 [^64]: Fassung gemäss Anhang Ziff. 26 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^65]: Fassung gemäss Anhang 2 Ziff. II 56 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^66]: SR 235.11
-[^67]: SR 120.73
-[^68]: Eingefügt durch Anhang 2 Ziff. II 56 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^69]: [AS 1988 2187; 1990 521]
+[^67]: Fassung gemäss Anhang 2 Ziff. II 27 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^68]: SR 128.1
+[^69]: Eingefügt durch Anhang 2 Ziff. II 56 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^70]: [AS 1988 2187; 1990 521]

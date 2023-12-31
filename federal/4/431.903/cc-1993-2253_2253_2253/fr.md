@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20230901-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20240101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Registre des entreprises et des établissements
 
 (OREE[^1])
 
-du 30 juin 1993 (État le 1<sup>er</sup> septembre 2023)
+du 30 juin 1993 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -232,9 +232,9 @@ Les données contenues dans le REE qui permettent de déduire des faits relatifs
 La sécurité des données est régie par:
 
 - a.[^66] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^67];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^68].
+- b.[^68] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^69].
 
-<sup>2</sup> L’OPDo s’applique par analogie à la sécurité des données des personnes morales.[^69]
+<sup>2</sup> L’OPDo s’applique par analogie à la sécurité des données des personnes morales.[^70]
 
 ###### Art. 16 Dispositions pénales
 
@@ -244,7 +244,7 @@ Les dispositions de la loi concernant la violation de l’obligation de renseign
 
 ###### Art. 17 Abrogation du droit en vigueur
 
-L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements[^70] est abrogée.
+L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements[^71] est abrogée.
 
 ###### Art. 18 Entrée en vigueur
 
@@ -319,6 +319,7 @@ Annexe
 [^65]: Nouvelle teneur selon l’annexe ch. 26 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^66]: Nouvelle teneur selon l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^67]: RS 235.11
-[^68]: RS 120.73
-[^69]: Introduit par l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^70]: [RO 1988 2187; 1990 521]
+[^68]: Nouvelle teneur selon l’annexe 2 ch. II 27 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^69]: RS 128.1
+[^70]: Introduit par l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^71]: [RO 1988 2187; 1990 521]
