@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.16"
 title: "Loi sur la péréquation financière intercommunale"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/248211/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/250227/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11855"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la péréquation financière intercommunale (LPFI)
 
 Etat au
-1er janvier 2022
+1er janvier 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 janvier 2000,
@@ -63,8 +63,8 @@ Art. 43) La péréquation horizontale des ressources vise à réduire les dispar
 de ressources fiscales entre les communes.
 
 FO 2000 No 12
-1) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
-2) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+1) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+2) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
 3) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
 
 1
@@ -152,13 +152,13 @@ But
 
 2
 
+Teneur selon L du 3 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
 Teneur selon L du 3 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
 Teneur selon L du 3 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
-Teneur selon L du 3 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006, L
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006, L
 du 3 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015 et L du 27 mars 2019 (FO
 2019 N° 15) avec effet au 1er janvier 2020
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
 
 171.16
 Art. 9a9) 1La péréquation verticale des ressources vise à permettre à toutes les
@@ -224,9 +224,9 @@ Ville de La Chaux-de-Fonds pour les exercices 2020 à 2023.
 Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006,
 modifié par L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014 et L du 3
 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
-10) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+10) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
 11) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-12) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
+12) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
 13) Abrogé par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
 14) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
 
@@ -266,21 +266,48 @@ Art. 13 à 2017)
 Section 3: Ecart de charges structurelles et dotation annuelle de base
 Art. 21 et 2218)
 
+CHAPITRE 3A19)
+Dotation destinée aux communes d’altitude
+Art. 22a20) 1Une dotation annuelle équivalant à 50% de la contribution perçue
+de la Confédération par le canton au titre du critère de l’altitude des charges
+géotopographiques est accordée aux communes au prorata de leur population
+et pondérée selon l’altitude à laquelle cette dernière réside.
+2
+
+La pondération est de 0.1 pour la population résidant en dessous de
+700 mètres, de 1 pour la population résidant entre 700 mètres et 900 mètres et
+de 2 pour la population résidant au-dessus de 900 mètres.
+
 CHAPITRE 4
 Décompte et versements
 Décompte annuel
 
-Art. 2319) 1Le décompte de la péréquation des ressources et de la
-compensation des charges structurelles effectuée domaine par domaine dans
-les domaines des charges scolaires et de l’accueil extrafamilial est effectué
-chaque année.
+15)
+
+Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+Abrogé par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
+17) Abrogés par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+18) Abrogés par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+19) Introduit par D du 31 octobre 2023 (FO 2023 N° 46); contre-projet publié dans la FO 2024 N°
+43 et promulgué dans la FO 2024 N° 48 avec effet rétroactif au 1er janvier 2024
+20) Introduit par D du 31 octobre 2023 (FO 2023 N° 46); contre-projet publié dans la FO 2024
+N°43 et promulgué dans la FO 2024 N° 48 avec effet rétroactif au 1er janvier 2024
+16)
+
+4
+
+171.16
+Art. 2321) 1Le décompte de la péréquation des ressources, de la compensation
+des charges structurelles effectuée domaine par domaine dans les domaines
+des charges scolaires et de l’accueil extrafamilial et de la dotation destinée aux
+communes d’altitude est effectué chaque année.
 2
 
 Les ressources du fonds de péréquation sont redistribuées dans leur totalité
 aux communes bénéficiaires.
 Bases de calcul
 
-Art. 2420) 1L'indice des ressources fiscales harmonisées est déterminé en
+Art. 2422) 1L'indice des ressources fiscales harmonisées est déterminé en
 prenant en considération la moyenne des indices de chaque commune calculée
 sur la base des trois derniers exercices dont les comptes sont bouclés au début
 de l'année du décompte, soit les années n-4, n-3 et n-2 pour le décompte de
@@ -289,20 +316,6 @@ l'année n.
 
 Abrogé.
 
-15)
-
-Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
-Abrogé par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-17) Abrogés par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-18) Abrogés par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-19) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-20) Teneur selon L du 3 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015 et L du 27
-mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
-16)
-
-4
-
-171.16
 Versements
 
 Art. 25 1Les versements des communes au fonds de péréquation et la
@@ -324,7 +337,7 @@ d'application
 
 Art. 27 Le Conseil d'Etat édicte la réglementation nécessaire à l'application de
 la présente loi.
-Art. 2821)
+Art. 2823)
 
 Evaluation du
 système
@@ -343,12 +356,23 @@ de charge fiscale
 
 Art. 30 Pour les années 1999 et 2000, l'indice de charge fiscale est calculé en
 prenant en considération, outre le produit des impôts communaux perçus en
-application de la loi sur les contributions directes, du 9 juin 196422), et de la loi
+application de la loi sur les contributions directes, du 9 juin 196424), et de la loi
 sur les contributions directes dues par les personnes morales et instituant un
-impôt à la source, du 3 octobre 199423), les éventuelles taxes hospitalières et
+21)
+
+Teneur selon D du 31 octobre 2023 (FO 2023 N° 46); contre-projet publié dans la FO 2024 N°
+43 et promulgué dans la FO 2024 N° 48) avec effet rétroactif au 1er janvier 2024
+22) Teneur selon L du 3 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015 et L du 27
+mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
+23) Abrogé par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+24) RSN 631.0
+
+5
+
+171.16
+impôt à la source, du 3 octobre 199425), les éventuelles taxes hospitalières et
 d'épuration, émoluments de ramassage et de traitement des déchets solides ou
 autres taxes analogues.
-
 Rapports avec
 l'ancien droit
 
@@ -374,20 +398,9 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi acceptée en votation populaire des 20 et 21 mai 2000 par 34.944 oui contre
 17.406 non.
-
-21)
-
-Abrogé par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
-RSN 631.0
-23) RSN 631.3
-22)
-
-5
-
-171.16
 Loi promulguée par le Conseil d'Etat le 7 juin 2000. L'entrée en vigueur est fixée
 avec effet au 1er janvier 2001.
-Disposition transitoire à la modification du 24 novembre 200424)
+Disposition transitoire à la modification du 24 novembre 200426)
 En dérogation à l'article 4 du règlement d'application de la loi sur la péréquation
 financière intercommunale (RALPFI), du 13 décembre 2000, l'acompte pour
 l'année 2005 correspondra à 50% du montant indiqué dans l'annexe 8 du rapport
@@ -397,12 +410,12 @@ neuf projets de lois et six projets de décrets portant modification de la répa
 des tâches et des charges entre l'Etat et les communes, et notamment ses
 points 2.3, 5.6 et 5.6.1.
 
-Disposition transitoire à la modification du 2 décembre 201325)
+Disposition transitoire à la modification du 2 décembre 201327)
 En 2014, la dotation du fonds d'aide aux communes visée à l'article premier,
 lettre b, est diminuée du montant du solde du fonds destiné aux réformes de
 structures des communes, valeur au 31 décembre 2013, qui est transféré au
 fonds d'aide aux communes.
-Dispositions transitoires à la modification du 3 décembre 201426)
+Dispositions transitoires à la modification du 3 décembre 201428)
 Article premier 1Pour les années antérieures à 2014 servant de référence
 pour l'établissement du décompte, le produit de l'impôt des personnes physiques
 harmonisé et de l'impôt à la source harmonisé s'obtient en divisant le produit de
@@ -410,6 +423,18 @@ l'impôt des personnes physiques et le produit de l'impôt à la source perçus 
 la commune par le coefficient de l'impôt communal sur les personnes physiques
 multiplié par le coefficient de l'impôt communal sur le bénéfice et le capital des
 personnes morales, diminué de 30 points, soit 70 points.
+
+25)
+
+RSN 631.3
+FO 2004 N° 93
+27) FO 2013 N° 51
+28) FO 2014 N° 51
+26)
+
+6
+
+171.16
 Art. 2 Pour les décomptes des années 2015 à 2018, l'indice des ressources
 fiscales harmonisées et l'indice de charge fiscale sont déterminés en prenant en
 considération la moyenne des indices de chaque commune calculée sur la base
@@ -418,30 +443,22 @@ des exercices suivants:
 2016: exercices 2014 et 2015
 2017: exercices 2015 et 2016
 2018: exercices 2015 et 2016
-Disposition transitoire à la modification du 27 mars 201927)
+Disposition transitoire à la modification du 27 mars 201929)
 1
 
 Pour les années 2020 à 2023, une allocation temporaire de 1,5 million de
 francs, financée par le fonds d’aide aux communes, est répartie entre les
 communes au prorata de la population de chacune d’elles et en fonction de
 l’altitude à laquelle cette dernière réside.
-
-24)
-
-FO 2004 N° 93
-FO 2013 N° 51
-26) FO 2014 N° 51
-27) FO 2019 N° 15 et modifié par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier
-2022
-25)
-
-6
-
-171.16
 La pondération est d’un facteur 1 pour la population résidant entre 600 m et
 800 m, d’un facteur 2 pour celle résidant au-dessus de 800 m et d’un facteur 0
 pour celle résidant au-dessus de 600 m.
 2
+
+29)
+
+FO 2019 N° 15 et modifié par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier
+2022
 
 7
 
@@ -450,7 +467,7 @@ pour celle résidant au-dessus de 600 m.
 Annexe
 de la loi sur la péréquation financière intercommunale
 
-Annexe 128)
+Annexe 130)
 Péréquation des ressources / Méthode et formule (art. 5)
 Financement
 Le fonds de péréquation est alimenté par les communes financièrement fortes,
@@ -475,7 +492,7 @@ de réduction des écarts défini.
 Dans un premier temps, il convient de déterminer les écarts relatifs (ERK) et
 absolus (ETK) de ressources fiscales harmonisées de la commune k de la sorte:
 
-28)
+30)
 
 8
 
@@ -519,7 +536,7 @@ relatif des ressources fiscales pour chaque commune. Il est alors possible de
 donner le montant du transfert de fond (T*k) lié à ce taux de redistribution pour
 chaque commune. En sommant les transferts de fonds, on obtient le montant
 total transféré par les communes avec un excès de ressources (T*+) et le
-montant total transféré aux communes avec un déficit de ressources (T*-). Les
+montant total transféré aux communes avec un déficit de ressources (T* -). Les
 montants T*+ et T*- ne sont pas égaux et ne correspondent pas non plus au
 montant à redistribuer (M). La seconde étape permet de rééquilibrer la situation.
 La Table 1 définit le taux de redistribution, le transfert de fonds et le montant
