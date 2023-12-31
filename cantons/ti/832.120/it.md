@@ -3,32 +3,31 @@ jurisdiction: "TI"
 number: "832.120"
 title: "Regolamento di applicazione dell’ordinanza sul traffico di rifiuti"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/126944/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233615/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22682"
 format: "pdf"
 ---
 
 832.120
-
 Regolamento
 di applicazione dell’ordinanza sul traffico di rifiuti
 (ROTRif)
-(del 10 luglio 2007)
+del 10 luglio 2007 (stato 1° gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
 la legge federale sulla protezione dell’ambiente del 7 ottobre 1983 (LPAmb);
 l’ordinanza sul traffico di rifiuti del 22 giugno 2005 (OTRif);
-la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb)
-del 24 marzo 2004, in particolare l’art. 4, ed il relativo regolamento di applicazione (RLaLPAmb)
-del 17 maggio 2005,
+la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente del 24
+marzo 2004 (LaLPAmb), in particolare l’art. 4, ed il relativo regolamento di applicazione del 17
+maggio 2005 (RLaLPAmb),
 decreta:
 Capitolo primo
 Generalità
 Campo di applicazione
 Art. 1
-Il presente regolamento disciplina l’applicazione delle norme della Legge federale sulla
+Il presente regolamento disciplina l’applicazione delle norme della legge federale sulla
 protezione dell’ambiente del 7 ottobre 1983 (LPAmb) e della relativa ordinanza federale del 22 giugno
 2005 (OTRif) nel settore del traffico e della consegna dei rifiuti alle imprese di smaltimento, nella
 misura in cui essa compete ad autorità o altri enti del Cantone.
@@ -38,15 +37,14 @@ Dipartimento
 Art. 2
 Il Dipartimento del territorio (in seguito Dipartimento):
 a) coordina i rapporti con l’Autorità federale (art. 10 cpv. 4, 19 cpv. 3, 25 cpv. 2 OTRif);
-b) emette i pareri richiesti dall’UFAM in merito alla compatibilità ambientale dello smaltimento di
-rifiuti edili esportati verso paesi limitrofi (art. 17 cpv. 3 OTRif) e in merito all’importazione di rifiuti
-(art. 23 cpv. 2 OTRif).
+b) emette i pareri richiesti dall’Ufficio federale dell’ambiente (UFAM) in merito alla compatibilità
+ambientale dello smaltimento di rifiuti edili esportati verso paesi limitrofi (art. 17 cpv. 3 OTRif) e
+in merito all’importazione di rifiuti (art. 23 cpv. 2 OTRif).1
 Divisione dell’ambiente
 Art. 3
 La Divisione dell’ambiente (in seguito Divisione) rilascia le autorizzazioni alle imprese di
 smaltimento che ricevono rifiuti speciali o altri rifiuti soggetti a controllo (art. 8 OTRif).
-Sezione della protezione dell’aria,
-dell’acqua e del suolo
+Sezione della protezione dell’aria, dell’acqua e del suolo
 Art. 4
 La Sezione della protezione dell’aria, dell’acqua e del suolo (in seguito SPAAS):
 a) esamina la domanda di rilascio di autorizzazione per lo smaltimento di rifiuti speciali e di altri rifiuti
@@ -54,27 +52,36 @@ soggetti a controllo, cura la relativa procedura istruttoria e formula all’ind
 relativa proposta di decisione;
 b) attribuisce il numero di esercizio alle aziende fornitrici di rifiuti speciali e alle imprese che
 smaltiscono rifiuti speciali o altri rifiuti soggetti a controllo (art. 40 cpv. 1 OTRif);
-c) comunica agli utenti della banca dati veva-online le relative informazioni di accesso (nome utente
-e password);
+c) abilita gli utenti della banca dati elettronica messa a disposizione dalla Confederazione a
+seguito della registrazione personale;2
 d) esegue, direttamente oppure tramite incarichi a terzi, i controlli, le indagini e le verifiche presso le
 aziende che chiedono il rilascio di un’autorizzazione o che ne sono già in possesso, come pure
 presso le aziende fornitrici;
-e) riceve, tramite iscrizione nell’apposita banca dati elettronica veva-online, le notifiche dei rifiuti
-speciali e dei rifiuti soggetti a controllo, nonché le altre informazioni di cui all’art. 12 OTRif, le
-controlla, sollecita quelle eventualmente mancanti e provvede affinché esse vengano trasmesse
-all’UFAM (art. 40 cpv. 3 OTRif);
-f) verifica l’adempimento dell’obbligo di notifica delle imprese di smaltimento che gestiscono unità
-locali nel Cantone (art. 40 cpv. 2 OTRif);
-g) riceve copia dei moduli di notifica dei rifiuti notificati al fine dell’esportazione (art. 16 cpv. 2 OTRif);
+e) riceve, tramite iscrizione nell’apposita banca dati elettronica della Confederazione, le notifiche
+dei rifiuti speciali e dei rifiuti soggetti a controllo, nonché le altre informazioni di cui all’art. 12
+OTRif, le controlla, sollecita quelle eventualmente mancanti e provvede affinché esse vengano
+trasmesse all’UFAM (art. 40 cpv. 2 OTRif);3
+
+Lett. modificata dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+Lett. modificata dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+3 Lett. modificata dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+1
+2
+
 1
 
 832.120
+f)
+g)
 h)
 i)
 j)
 
 k)
 
+verifica l’adempimento dell’obbligo di notifica delle imprese di smaltimento che gestiscono unità
+locali nel Cantone (art. 40 cpv. 2 OTRif);
+riceve copia dei moduli di notifica dei rifiuti notificati al fine dell’esportazione (art. 16 cpv. 2 OTRif);
 assicura il sostegno agli uffici doganali per il prelievo e l’analisi di campioni di rifiuti (art. 40 cpv. 4
 OTRif);
 autorizza le aziende fornitrici a miscelare o diluire rifiuti speciali (art. 5 cpv. 2 OTRif);
@@ -92,11 +99,11 @@ sullo smaltimento dei rifiuti e segnalano alla stessa gli eventuali abusi.
 Capitolo terzo
 Autorizzazioni per la gestione di impianti di smaltimento
 Principio
-Art. 6
+Art. 64
 Possono ricevere rifiuti speciali o altri rifiuti soggetti a controllo soltanto le imprese che
 beneficiano di un’autorizzazione cantonale ai sensi dell’art. 8 OTRif e rilasciata conformemente agli
-art. 7 e seguenti del presente regolamento. A tal fine fa stato l’elenco pubblicato dall’UFAM sul sito
-internet www.veva-online.ch.
+art. 7 e seguenti del presente regolamento. A tal fine fa stato l’elenco pubblicato dalla
+Confederazione sul proprio portale online.
 Domanda di autorizzazione
 1La domanda di autorizzazione per la gestione di un impianto di smaltimento di rifiuti
 Art. 7
@@ -120,31 +127,38 @@ a) una copia delle licenze edilizie rilasciate per tutte le costruzioni e gli im
 oppure
 b) un’attestazione municipale sulla conformità delle costruzioni e degli impianti alle prescrizioni del
 diritto edilizio e pianificatorio.
-3Negli altri casi, la domanda di autorizzazione deve essere inoltrata unitamente alla domanda di
-costruzione.
+3Negli altri casi, la domanda di autorizzazione deve essere inoltrata quando la licenza edilizia è
+cresciuta in giudicato.5
 4La SPAAS può in ogni tempo richiedere informazioni supplementari.
 Contenuto e durata dell’autorizzazione
 1L’autorizzazione definisce in particolare:
 Art. 8
-a) i rifiuti che possono essere ricevuti con i relativi codici ai sensi dell’Ordinanza del DATEC sulle
+a) i rifiuti che possono essere ricevuti con i relativi codici ai sensi dell’ordinanza del DATEC sulle
 liste per il traffico dei rifiuti (OLTRif);
 b) la quantità massima, per ogni categoria di rifiuti, autorizzata in deposito;
 c) le modalità di smaltimento di ogni categoria di rifiuti;
-d) le condizioni da osservare per smaltire i rifiuti in modo rispettoso dell’ambiente, in particolare per
+4
+5
+
+2
+
+Art. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+Cpv. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+
+832.120
+d)
+
+le condizioni da osservare per smaltire i rifiuti in modo rispettoso dell’ambiente, in particolare per
 quanto riguarda le limitazioni delle quantità, l’impiego di determinati impianti e infrastrutture
 nonché il ricorso a personale specializzato;
 e) l’importo della garanzia prevista dall’art. 11;
 f) ogni altra condizione o onere necessari per garantire uno smaltimento conforme alle esigenze
 ecologiche.
 2L’autorizzazione ha una durata massima di cinque anni.
-2
-
-832.120
 3Essa è personale e non trasferibile.
-
 Art. 9
 
-…1
+…6
 
 Obblighi del beneficiario dell’autorizzazione
 1Il beneficiario dell’autorizzazione è tenuto in particolare:
@@ -160,20 +174,20 @@ informazioni previste dall’art. 12 OTRif;
 e) a sostenere i costi d’esecuzione dei controlli dell’autorità o dei suoi ausiliari;
 f) a prestare la massima diligenza imposta dalle circostanze nelle attività di ricezione, stoccaggio e
 trattamento dei rifiuti, tenendo conto, in particolare, della compatibilità chimica degli stessi.
-2Il beneficiario è inoltre soggetto alle prescrizioni dell’Ordinanza sulla protezione contro gli incidenti
+2Il beneficiario è inoltre soggetto alle prescrizioni dell’ordinanza sulla protezione contro gli incidenti
 rilevanti (OPIR) nella misura in cui siano superati i quantitativi soglia di rifiuti speciali previsti
 dall’allegato 1.1. OPIR oppure se, in base al suo potenziale di pericoli, esso può danneggiare
 seriamente la popolazione o l’ambiente.
 3Restano in ogni caso riservate le disposizioni federali e cantonali in materia di protezione
-dell’ambiente e segnatamente quelle previste dalla Legge sulla protezione dell’ambiente (LPAmb),
-dall’Ordinanza concernente l’esame dell’impatto sull’ambiente (OEIA), dall’Ordinanza sul traffico dei
-rifiuti (OTRif), come pure quelle della Legge edilizia cantonale del 13 marzo 1991 e del relativo
+dell’ambiente e segnatamente quelle previste dalla legge sulla protezione dell’ambiente (LPAmb),
+dall’ordinanza concernente l’esame dell’impatto sull’ambiente (OEIA), dall’ordinanza sul traffico dei
+rifiuti (OTRif), come pure quelle della legge edilizia cantonale del 13 marzo 1991 e del relativo
 regolamento di applicazione.
 Garanzia
 1A garanzia della copertura dei costi di smaltimento dei rifiuti in caso di cessazione
 Art. 11
 dell’attività o di estinzione dell’autorizzazione, l’impresa di smaltimento è tenuta a costituire a favore
-dello Stato delle adeguate garanzie sotto forma di fideiussione solidale o garanzia bancaria.
+dello Stato delle adeguate garanzie sotto forma di garanzia bancaria a prima richiesta.7
 2L’importo della somma garantita è fissato nell’atto di autorizzazione tenuto conto del tipo e della
 quantità dei rifiuti smaltiti e stoccati.
 Responsabilità
@@ -186,31 +200,30 @@ Notifiche di ricezione e di consegna a terzi
 Art. 13
 di ogni trimestre le notifiche di ricezione dei rifiuti speciali ed entro trenta giorni lavorativi dalla fine di
 un anno di esercizio le notifiche di ricezione e di consegna a terzi degli altri rifiuti soggetti a controllo.
-2Le notifiche devono essere inoltrate tramite iscrizione diretta nell’apposita banca dati elettronica vevaonline.
+2Le notifiche devono essere inoltrate tramite iscrizione diretta nell’apposita banca dati elettronica
+della Confederazione.8
 Rinnovo dell’autorizzazione
 1La domanda di rinnovo dell’autorizzazione va inoltrata alla SPAAS almeno tre mesi prima
 Art. 14
 della scadenza.
-2La domanda deve essere corredata da una relazione tecnica aggiornata e stilata conformemente
-all’art. 7 cpv. 1 nonché da un’attestazione municipale sulla conformità delle costruzioni e degli impianti
-alle prescrizioni del diritto edilizio e pianificatorio.
-Conseguenze in caso di
-mancato rispetto dell’autorizzazione
-1L’autorizzazione di gestione di un impianto di smaltimento di rifiuti speciali o soggetti a
-Art. 15
-controllo può essere revocata in qualsiasi momento, qualora:
-
 Art. abrogato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 453; precedente modifica: BU 2014,
 120.
-
-1
+7 Cpv. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+8 Cpv. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+6
 
 3
 
 832.120
-a)
+2La domanda deve essere corredata da una relazione tecnica aggiornata e stilata conformemente
+all’art. 7 cpv. 1 nonché da un’attestazione municipale sulla conformità delle costruzioni e degli impianti
+alle prescrizioni del diritto edilizio e pianificatorio.
 
-il beneficiario ha commesso delle gravi infrazioni alla legislazione ambientale o ha violato una o
+Conseguenze in caso di mancato rispetto dell’autorizzazione
+1L’autorizzazione di gestione di un impianto di smaltimento di rifiuti speciali o soggetti a
+Art. 15
+controllo può essere revocata in qualsiasi momento, qualora:
+a) il beneficiario ha commesso delle gravi infrazioni alla legislazione ambientale o ha violato una o
 più condizioni dell’atto di autorizzazione;
 b) i rifiuti speciali o soggetti a controllo sono stati trattati o eliminati in modo non conforme ai metodi
 stabiliti o consegnati a imprese di smaltimento non autorizzate;
@@ -231,24 +244,21 @@ La domanda di autorizzazione a miscelare o diluire rifiuti speciali deve essere
 accompagnata da:
 a) una descrizione dei vantaggi derivanti dalla miscelazione o diluizione;
 b) il consenso scritto dell’impresa che smaltirà i rifiuti speciali miscelati o diluiti.
-Norma transitoria
 Art. 17
-Le imprese che ricevono ai fini dello smaltimento rifiuti speciali o altri rifiuti soggetti a
-controllo e che al momento dell’entrata in vigore del presente regolamento sono sprovviste della
-necessaria autorizzazione ai sensi dell’OTRif, devono inoltrare una domanda ai sensi dell’art. 7 entro
-il 31 dicembre 2007. Scaduto infruttuoso quest’ultimo termine, tali imprese non saranno più ammesse
-all’esercizio di attività di smaltimento di rifiuti.
+
+…9
+
 Entrata in vigore
 Art. 18
-Ottenuta l’approvazione federale2, il presente regolamento è pubblicato nel Bollettino
-ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.3
-
+Ottenuta l’approvazione federale10, il presente regolamento è pubblicato nel Bollettino
+ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.11
 Pubblicato nel BU 2007, 591.
 
-2
-3
+Art. abrogato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+Approvazione federale: 20 agosto 2007 - BU 2007, 595.
+11 Entrata in vigore: 28 agosto 2007 - BU 2007, 595.
+9
+
+10
 
 4
-
-Approvazione federale: 20 agosto 2007 - BU 2007, 595.
-Entrata in vigore: 28 agosto 2007 - BU 2007, 595.
