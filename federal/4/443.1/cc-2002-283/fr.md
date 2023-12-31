@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Loi fédérale du 14 décembre 2001 sur la culture et la production cinématographiques (Loi sur le cinéma, LCin)"
 short: "LCin"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-283-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-283-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur la culture et la production cinématographiques
 
 (Loi sur le cinéma, LCin)
 
-du 14 décembre 2001 (Etat le 1<sup>er</sup> janvier 2022)
+du 14 décembre 2001 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -78,9 +78,16 @@ La Confédération peut allouer des aides financières ou fournir d’autres for
 
 La Confédération peut récompenser des contributions remarquables dans le domaine de la production et de la culture cinématographiques en décernant des prix ou d’autres distinctions.
 
-###### Art. 8[^4] Aide sélective, aide liée au succès et aide liée au site
+###### Art. 8[^4] Encouragement du cinéma[^5]
 
-<sup>1</sup> Les critères sur la base desquels les aides financières sont allouées relèvent de la qualité (aide sélective), du succès (aide liée au succès) ou du site (aide liée au site).
+<sup>1</sup>
+
+Les aides financières sont allouées:
+
+- a. sur la base de critères de qualité (aide sélective);
+- b. sur la base de critères liés au succès (aide liée au succès);
+- c. sur la base de critères liés au site (aide liée au site);
+- d. en fonction de la contribution apportée à la diversité et à la qualité de l’offre cinématographique dans toutes les régions du pays (promotion de la diversité).[^6]
 
 <sup>2</sup> Le Département fédéral de l’intérieur (DFI) définit les conditions à remplir, notamment quant à l’obligation de réinvestissement, et la procédure.
 
@@ -88,13 +95,15 @@ La Confédération peut récompenser des contributions remarquables dans le doma
 
 <sup>1</sup> La Confédération peut déléguer à une organisation de droit privé un domaine de l’encouragement du cinéma si des tiers apportent à cet encouragement une contribution importante.
 
-<sup>2</sup> Le Conseil fédéral statue cas par cas sur le principe de la délégation. Le DFI[^5] définit les conditions générales et désigne les représentants de la Confédération.
+<sup>2</sup> Le Conseil fédéral statue cas par cas sur le principe de la délégation. Le DFI[^7] définit les conditions générales et désigne les représentants de la Confédération.
 
 <sup>3</sup> La Confédération conclut avec l’organisation un contrat de prestations régissant les obligations des deux parties. Ce contrat doit prévoir une juridiction d’arbitrage, qui statue en dernier ressort sur les litiges opposant l’organisation et les ayants droit.
 
 ###### Art. 10 Conventions de prestations
 
-La Confédération peut conclure des conventions de prestations avec les personnes morales recevant régulièrement des aides financières.
+<sup>1</sup> La Confédération peut conclure des conventions de prestations avec les personnes morales recevant régulièrement des aides financières.
+
+<sup>2</sup> Est exclu l’octroi périodique de subventions d’exploitation à des entreprises à but lucratif.[^8]
 
 ## Section 3 Régimes d’encouragement et évaluation
 
@@ -116,27 +125,33 @@ La Confédération peut conclure des conventions de prestations avec les personn
 
 ## Section 4 Aides financières et autres formes de soutien
 
-###### Art. 13[^6] Formes des aides financières
+###### Art. 13[^9] Formes des aides financières
 
-<sup>1</sup> Dans le cadre des crédits alloués, les aides financières sont versées sous la forme de contributions à fonds perdu, de garanties de déficit, de bonifications d’intérêts, de prestations en nature ou de prêts remboursables sous condition.[^7]
+<sup>1</sup> Dans le cadre des crédits alloués, les aides financières sont versées sous la forme de contributions à fonds perdu, de garanties de déficit, de bonifications d’intérêts, de prestations en nature ou de prêts remboursables sous condition.[^10]
 
 <sup>2</sup> Un soutien peut aussi être accordé sous la forme de conseils, de recommandations, de patronages ou d’autres prestations non monétaires.
 
 ###### Art. 14 Décisions portant sur les aides financières ou d’autres formes de soutien
 
-<sup>1</sup> Les décisions portant sur les aides financières ou d’autres formes de soutien sont prises par l’office compétent[^8].
+<sup>1</sup> Les décisions portant sur les aides financières ou d’autres formes de soutien sont prises par l’Office fédéral de la culture (OFC)[^11].
 
-<sup>2</sup> L’office compétent fait examiner par des commissions d’experts ou des experts mandatés les demandes ayant trait aux domaines dans lesquels il ne dispose pas des connaissances nécessaires.
+<sup>2</sup> L’OFC fait examiner par des commissions d’experts ou des experts mandatés les demandes ayant trait aux domaines dans lesquels il ne dispose pas des connaissances nécessaires.
 
-<sup>3</sup> …[^9]
+<sup>3</sup> …[^12]
 
 ###### Art. 15 Octroi et répartition des moyens
 
-<sup>1</sup> Le financement de l’encouragement du cinéma se fonde sur l’art. 27 de la loi du 11 décembre 2009 sur l’encouragement de la culture[^10].[^11]
+<sup>1</sup> Le financement de l’encouragement du cinéma se fonde sur l’art. 27 de la loi du 11 décembre 2009 sur l’encouragement de la culture[^13].[^14]
 
-<sup>2</sup> Le produit de la taxe visant à promouvoir la diversité de l’offre, les contributions d’organismes de diffusion télévisuelle ainsi que les éventuelles contributions et dons de tiers sont enregistrés dans le compte financier pour être réaffectés à l’encouragement du cinéma.
+<sup>2</sup>
 
-<sup>3</sup> L’office compétent répartit tous les ans les moyens à disposition entre les domaines d’encouragement visés aux art. 3 à 6. Pour ce faire, il tient compte des régimes d’encouragement et fixe pour chaque domaine les montants maximums pouvant être alloués à chaque projet.
+Le produit de la taxe visant à promouvoir la diversité de l’offre, les contributions de diffuseurs de programmes de télévision et de fournisseurs de films en ligne ainsi que les éventuelles contributions et dons de tiers sont portés au compte financier. Ils sont affectés:
+
+- a. aux tâches définies aux art. 3 à 6;
+- b. aux tâches liées à la perception de la taxe;
+- c. aux tâches liées à l’exécution du chapitre 3*a*.[^15]
+
+<sup>3</sup> L’OFC répartit tous les ans les moyens à disposition entre les domaines d’encouragement visés aux art. 3 à 6. Pour ce faire, il tient compte des régimes d’encouragement et fixe pour chaque domaine les montants maximums pouvant être alloués à chaque projet.
 
 ## Section 5 Films ne pouvant bénéficier des mesures d’encouragement
 
@@ -184,13 +199,19 @@ La diversité de l’offre est assurée dans une région donnée si, compte tenu
 
 <sup>1</sup> Les films soutenus par la Confédération doivent être disponibles dans plus d’une langue nationale.
 
-<sup>2</sup> Une entreprise ne peut exploiter un film en première projection publique dans les salles de cinéma ou à d’autres fins que si elle possède pour l’ensemble du territoire de la Suisse les droits pour toutes les versions linguistiques qui y sont exploitées.[^12]
+<sup>2</sup> Une entreprise ne peut exploiter un film en première projection publique dans les salles de cinéma ou à d’autres fins que si elle possède pour l’ensemble du territoire de la Suisse les droits pour toutes les versions linguistiques qui y sont exploitées.[^16]
 
-<sup>3</sup> L’exploitation par des diffuseurs de programmes de télévision dans des programmes au sens de l’art. 2, let. a, de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^13] fait exception.[^14]
+<sup>3</sup> L’exploitation par des diffuseurs de programmes de télévision dans des programmes au sens de l’art. 2, let. a, de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^17] fait exception.[^18]
+
+###### Art. 19a[^19] Accès au patrimoine cinématographique
+
+<sup>1</sup> Les films soutenus par la Confédération sont déposés auprès de la fondation «Cinémathèque suisse».
+
+<sup>2</sup> Ils peuvent être rendus accessibles au public cinq ans après la date de leur sortie.
 
 ###### Art. 20 Évaluation et mesures correctives
 
-<sup>1</sup> L’office compétent évalue périodiquement, sur la base des données visées à l’art. 24, l’impact des activités et des mesures visées à l’art. 17. Il publie les résultats de l’évaluation et donne à la branche, en particulier aux organisations ayant passé des accords au sens de l’art. 17, al. 3, la possibilité de se prononcer.
+<sup>1</sup> L’OFC évalue périodiquement, sur la base des données visées à l’art. 24, l’impact des activités et des mesures visées à l’art. 17. Il publie les résultats de l’évaluation et donne à la branche, en particulier aux organisations ayant passé des accords au sens de l’art. 17, al. 3, la possibilité de se prononcer.
 
 <sup>2</sup> S’il constate lors d’une évaluation que l’offre n’est pas diversifiée dans une région, il invite les entreprises de distribution et de projection concernées à prendre dans un délai raisonnable des mesures correctives.
 
@@ -222,21 +243,116 @@ La diversité de l’offre est assurée dans une région donnée si, compte tenu
 
 <sup>2</sup> Pour pouvoir s’inscrire dans le registre, le requérant doit être domicilié en Suisse ou y avoir le siège de son entreprise.
 
-<sup>3</sup> Pour qu’une personne morale puisse s’inscrire dans le registre, les membres de sa direction doivent être domiciliés en Suisse. Tout changement intervenant dans la composition de la direction doit être communiqué à l’office compétent.
+<sup>3</sup> Pour qu’une personne morale puisse s’inscrire dans le registre, les membres de sa direction doivent être domiciliés en Suisse. Tout changement intervenant dans la composition de la direction doit être communiqué à l’OFC.
 
 ###### Art. 24 Obligations de communiquer
 
-<sup>1</sup> Les entreprises de production soutenues communiquent tous les ans les titres et les données techniques des films qu’elles ont produits ainsi que les résultats de leur exploitation en Suisse et à l’étranger.
+<sup>1</sup> …[^20]
 
 <sup>2</sup> Les entreprises de distribution communiquent tous les mois les titres des films distribués, les lieux de projection, les salles dans lesquelles ils ont été projetés et, pour chaque titre et chaque salle, le nombre d’entrées enregistrées.
 
 <sup>3</sup> Les entreprises de projection des villes clés communiquent toutes les semaines – les autres, tous les mois – les titres des films projetés, les salles dans lesquelles ils ont été projetés et, pour chaque titre et chaque salle, le nombre d’entrées enregistrées.
 
-<sup>3bis</sup> Les entreprises qui exploitent des films en dehors des salles de cinéma communiquent tous les ans les résultats de l’exploitation des films par version linguistique.[^15]
+<sup>3bis</sup> …[^21]
 
 <sup>4</sup> Les données sont communiquées à la Confédération ou à une organisation reconnue par cette dernière.
 
-<sup>5</sup> Les données visées aux al. 2 à 3<sup>bis</sup> sont publiées périodiquement.[^16]
+<sup>5</sup> Les données visées aux al. 2 et 3 sont publiées périodiquement.[^22]
+
+# Chapitre 3a[^23] Prescriptions régissant l’encouragement de la diversité de l’offre cinématographique hors des cinémas
+
+## Section 1 Diversité de l’offre cinématographique
+
+###### Art. 24a
+
+<sup>1</sup> Les entreprises qui proposent en Suisse des films par le biais de services électroniques à la demande ou par abonnement doivent, en vue de la promotion d’une offre diversifiée, garantir qu’au moins 30 % des films proposés sont des films européens et que ces films sont désignés comme tels et faciles à trouver.
+
+<sup>2</sup> L’obligation visée à l’al. 1 est aussi applicable aux entreprises qui ont leur siège à l’étranger et ciblent le public suisse.
+
+<sup>3</sup>
+
+Le Conseil fédéral exempte les entreprises de l’obligation visée à l’al. 1 si l’une des conditions suivantes est remplie:
+
+- a. elles n’atteignent pas un chiffre d’affaires minimal donné;
+- b. elles ne proposent qu’occasionnellement des films;
+- c. l’obligation semble disproportionnée ou son observation impossible, notamment en raison de la nature des films proposés ou de l’orientation thématique de l’offre ou parce que l’offre d’un tiers est proposée sans être modifiée.
+
+## Section 2 Prise en compte de la création cinématographique suisse indépendante
+
+###### Art. 24b Principe
+
+<sup>1</sup> Les entreprises qui, en Suisse, proposent des films dans leur programmation ou par le biais de services électroniques à la demande ou par abonnement doivent affecter annuellement 4 % au moins de leurs recettes brutes à la création cinématographique suisse indépendante ou payer une taxe de remplacement correspondante. Une taxe de remplacement est exigible si la part des recettes devant être investie annuellement n’est pas atteinte en moyenne sur une période de quatreans.
+
+<sup>2</sup> L’obligation visée à l’al. 1 est également applicable aux entreprises qui ont leur siège à l’étranger et ciblent le public suisse.
+
+<sup>3</sup> La présente section ne s’applique pas à la Société suisse de radiodiffusion et télévision (SSR).
+
+<sup>4</sup> Quatre ans après l’entrée en vigueur de la présente disposition, le Conseil fédéral établit un rapport sur l’étendue de l’obligation d’investir ou de payer la taxe de remplacement visée aux al. 1 et 2 et sur les effets de ces investissements et taxes sur la création cinématographique suisse et sur les entreprises assujetties à l’obligation d’investir ou de payer la taxe.
+
+###### Art. 24c Dépenses imputables
+
+<sup>1</sup> Sont imputables les dépenses consenties pour l’acquisition, la production ou la coproduction de films suisses et de coproductions reconnues entre la Suisse et l’étranger qui sont destinées à des tiers indépendants du mandant. La notion de film s’entend au sens de l’art. 2.
+
+<sup>2</sup>
+
+Sont imputables les dépenses affectées à:
+
+- a. l’acquisition des droits d’exploitation de l’offre propre des ayants droits et le versement des rémunérations dues aux sociétés de gestion agréées pour l’utilisation des films selon la loi du 9 octobre 1992 sur le droit d’auteur[^24];
+- b. la production de films de commande;
+- c. la production et la coproduction de films suisses ainsi que des coproductions dans le cadre d’un accord international;
+- d. la promotion et la médiation de films d’origine suisse ou le renforcement de la place cinématographique suisse, jusqu’à concurrence d’un montant total de 500 000 francs par an et par programme de télévision;
+- e. aux institutions d’encouragement du cinéma reconnues par l’OFC.
+
+<sup>3</sup> Sont à déduire des dépenses les éventuelles subventions à la culture et au cinéma allouées par la Confédération, les cantons ou les communes ainsi que par des institutions dépendant essentiellement de ceux-ci ou financées par des redevances publiques.
+
+###### Art. 24d Recettes brutes
+
+<sup>1</sup> Pour les entreprises ayant leur siège à l’étranger, seules les recettes brutes réalisées en Suisse sont déterminantes.
+
+<sup>2</sup> Pour les entreprises qui exploitent des réseaux, seules les recettes brutes issues de leur offre de films sont déterminantes.
+
+###### Art. 24e Procédure
+
+<sup>1</sup> Le Conseil fédéral règle la procédure de fixation et de perception de la taxe de remplacement ainsi que la collaboration avec les autorités suisses et étrangères. Il tient compte de l’intérêt légitime des entreprises à ce que leurs secrets d’affaires ne soient pas divulgués.
+
+<sup>2</sup>
+
+Les entreprises sont exemptées de l’obligation de prendre en compte la création cinématographique suisse indépendante si l’une des conditions suivantes est remplie:
+
+- a. elles n’atteignent pas un chiffre d’affaires minimal donné;
+- b. elles ne proposent qu’occasionnellement des films;
+- c. l’obligation semble disproportionnée ou son observation impossible, notamment en raison de la nature des films proposés, de l’orientation thématique de l’offre ou de la faible portée du programme de télévision ou parce que le programme ou l’offre d’un tiers est proposé sans être modifiée.
+
+###### Art. 24f Entraide administrative
+
+Les autorités suisses mettent gratuitement à la disposition de l’OFC les données qui peuvent être utiles à l’exécution du présent chapitre. Les données sont communiquées séparément, sous forme de listes ou sur des supports de données électroniques.
+
+## Section 3 Enregistrement obligatoire et obligations de faire rapport et d’annoncer
+
+###### Art. 24g Enregistrement obligatoire
+
+<sup>1</sup> Les entreprises qui, en Suisse, proposent des films dans leur programmation ou par le biais de services électroniques à la demande ou par abonnement doivent être inscrites dans un registre public de la Confédération.
+
+<sup>2</sup> Si l’entreprise n’est pas inscrite au registre du commerce suisse, elle doit indiquer dans le registre mentionné à l’al. 1 un domicile de notification en Suisse et le nom des personnes responsables.
+
+<sup>3</sup> Les modifications doivent être signalées sans délai à l’OFC.
+
+###### Art. 24h Obligation de faire rapport
+
+<sup>1</sup>
+
+Les entreprises visées à l’art. 24*g*, al. 1, doivent chaque année:
+
+- a. remettre à l’OFC un rapport qui indique si les obligations définies à l’art. 24*a*, al. 1, sont remplies et, si oui, comment;
+- b. communiquer à l’OFC les données nécessaires au contrôle de l’exécution des obligations définies à l’art. 24*b*, notamment le montant de leurs recettes brutes ainsi que les dépenses qu’elles font valoir pour l’acquisition, la production ou la coproduction de films suisses et de coproductions reconnues entre la Suisse et l’étranger.
+
+<sup>2</sup> Les entreprises exemptées en vertu de l’art. 24*a,* al. 3, ou 24*e*, al. 2, indiquent si les conditions justifiant l’exemption sont toujours réunies.
+
+###### Art. 24i Obligation d’annoncer
+
+<sup>1</sup> Les entreprises qui proposent en Suisse des films payants par le biais de services électroniques à la demande ou par abonnement sont tenues d’annoncer à la Confédération le nombre de visionnements par titre de film.
+
+<sup>2</sup> Les données sont publiées périodiquement.
 
 # Chapitre 4 Commissions
 
@@ -256,7 +372,7 @@ La Commission du cinéma doit en particulier être consultée:
 
 <sup>4</sup> Le DFI règle l’organisation et la procédure. Il peut instituer des comités composés de membres de la Commission du cinéma pour leur confier des tâches particulières.
 
-###### Art. 26[^17] Commissions d’experts
+###### Art. 26[^25] Commissions d’experts
 
 <sup>1</sup> Des commissions d’experts chargées d’examiner les demandes de soutien sont instituées.
 
@@ -266,13 +382,13 @@ La Commission du cinéma doit en particulier être consultée:
 
 ###### Art. 27 Infractions aux dispositions concernant l’enregistrement obligatoire
 
-<sup>1</sup> Quiconque, intentionnellement, ne se conforme pas à l’enregistrement obligatoire visé à l’art. 23 est puni de l’amende.
+<sup>1</sup> Est puni de l’amende quiconque, intentionnellement, ne se conforme pas à l’enregistrement obligatoire visé à l’art. 23, al. 2 et 3, ou 24*g*, al. 1 et 2.[^26]
 
 <sup>2</sup> En cas de récidive, l’auteur de l’infraction est puni d’une amende de 20 000 francs au plus.
 
 ###### Art. 28 Infractions aux dispositions concernant les obligations de communiquer
 
-<sup>1</sup> Est puni de l’amende quiconque, en sa qualité de membre de la direction d’une entreprise soumise à ces obligations, soit omet, malgré un avertissement, de communiquer les données visées à l’art. 24, soit donne intentionnellement de fausses indications.
+<sup>1</sup> Est puni de l’amende quiconque, en sa qualité de membre de la direction d’une entreprise, omet, malgré un avertissement, de communiquer les données visées à l’art. 24, al. 2 et 3, 24*h* ou 24*i*, al. 1, ou donne intentionnellement de fausses indications.[^27]
 
 <sup>2</sup> En cas de récidive, l’auteur de l’infraction est puni d’une amende de 20 000 francs au plus.
 
@@ -294,17 +410,17 @@ La Commission du cinéma doit en particulier être consultée:
 
 ###### Art. 31 Poursuite pénale
 
-<sup>1</sup> La poursuite pénale et le jugement des infractions sont régis par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^18].
+<sup>1</sup> La poursuite pénale et le jugement des infractions sont régis par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^28].
 
 <sup>2</sup> L’autorité de poursuite et de jugement de la Confédération au sens de la loi fédérale sur le droit pénal administratif est le DFI.
 
 # Chapitre 6 Procédure et coopération internationale
 
-###### Art. 32[^19] Procédure et voies de droit
+###### Art. 32[^29] Procédure et voies de droit
 
 <sup>1</sup> La procédure et les voies de droit sont régies par les dispositions générales de la procédure fédérale.
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^30]
 
 <sup>3</sup> Dans les procédures de recours contre des décisions concernant des aides financières, le grief de l’inopportunité ne peut pas être invoqué.
 
@@ -316,7 +432,8 @@ Afin de promouvoir les relations internationales dans le domaine cinématographi
 - b. la participation financière à des productions internationales;
 - c. la promotion de films;
 - d. les initiatives culturelles dans le domaine cinématographique;
-- e. la participation financière à des mesures d’encouragement prises sur le plan international.
+- e. la participation financière à des mesures d’encouragement prises sur le plan international;
+- f.[^31] la coopération entre les autorités, la protection des données et l’imputation des contributions financières et des taxes liées aux activités transfrontalières.
 
 # Chapitre 7 Dispositions finales
 
@@ -328,11 +445,11 @@ Afin de promouvoir les relations internationales dans le domaine cinématographi
 
 ###### Art. 35 Abrogation du droit en vigueur
 
-La loi fédérale du 28 septembre 1962 sur le cinéma[^21] est abrogée.
+La loi fédérale du 28 septembre 1962 sur le cinéma[^32] est abrogée.
 
 ###### Art. 36 Modification du droit en vigueur
 
-…[^22]
+…[^33]
 
 ###### Art. 37 Référendum et entrée en vigueur
 
@@ -340,28 +457,39 @@ La loi fédérale du 28 septembre 1962 sur le cinéma[^21] est abrogée.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> août 2002[^23]
+Date de l’entrée en vigueur: 1<sup>er</sup> août 2002[^34]
 
 [^1]: RS 101
 [^2]: FF 2000 5019
 [^3]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^4]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 5637).
-[^5]: Nouvelle expression selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: Nouvelle teneur selonl’annexe ch. II 3 de la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^7]: Nouvelle teneur selon le ch. I 2 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
-[^8]: Office fédéral de la culture
-[^9]: Abrogé par l’annexe ch. 41 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
-[^10]: RS 442.1
-[^11]: Nouvelle teneur selonl’annexe ch. II 3 de la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^12]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
-[^13]: RS 784.40
-[^14]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
-[^15]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^6]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^7]: Nouvelle expression selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^9]: Nouvelle teneur selon l’annexe ch. II 3 de la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^10]: Nouvelle teneur selon le ch. I 2 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^11]: Nouvelle expression selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^12]: Abrogé par l’annexe ch. 41 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
+[^13]: RS 442.1
+[^14]: Nouvelle teneur selon l’annexe ch. II 3 de la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
 [^16]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
-[^17]: Nouvelle teneur selon le ch. I 2.3 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^18]: RS 313.0
-[^19]: Nouvelle teneur selon l’annexe ch. 41 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
-[^20]: Abrogé parl’annexe ch. II 3 de la L du 11 déc. 2009 sur l’encouragement de la culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^21]: [RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,1975 1801, 1987 1579, 1991 857 app. ch. 7, 1992 288 annexe ch. 18]
-[^22]: Les mod. peuvent être consultées au RO 2002 1904.
-[^23]: ACF du 3 juil. 2002
+[^17]: RS 784.40
+[^18]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
+[^19]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^20]: Abrogé par le ch. I de la LF du 1er oct. 2021, avec effet au 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^21]: Introduit par le ch. I de la LF du 19 juin 2015 (RO 2015 5637). Abrogé par le ch. I de la LF du 1er oct. 2021, avec effet au 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^23]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^24]: RS 231.1
+[^25]: Nouvelle teneur selon le ch. I 2.3 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^27]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^28]: RS 313.0
+[^29]: Nouvelle teneur selon l’annexe ch. 41 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
+[^30]: Abrogé par l’annexe ch. II 3 de la L du 11 déc. 2009 sur l’encouragement de la culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^31]: Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
+[^32]: [RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,1975 1801, 1987 1579, 1991 857 app. ch. 7, 1992 288 annexe ch. 18]
+[^33]: Les mod. peuvent être consultées au RO 2002 1904.
+[^34]: ACF du 3 juil. 2002
