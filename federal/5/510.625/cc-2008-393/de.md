@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/393"
 title: "Verordnung vom 21. Mai 2008 über die geografischen Namen (GeoNV)"
 short: "GeoNV"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20170701/de/xml/fedlex-data-admin-ch-eli-cc-2008-393-20170701-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-393-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die geografischen Namen
 
 (GeoNV)
 
-vom 21. Mai 2008 (Stand am 1. Juli 2017)
+vom 21. Mai 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -39,12 +39,12 @@ Diese Verordnung regelt die Zuständigkeit, das Verfahren und die Kostentragung 
 In dieser Verordnung bedeuten:
 
 - a.[^4] *geografische Namen:* Namen von Gemeinden, Ortschaften, Strassen, Gebäuden, Stationen und topografischen Objekten;
-- b. *geografische Namen der amtlichen Vermessung:*Namen der topografischen Objekte, die in den Informationsebenen Nomenklatur (Flurnamen, Ortsnamen und Geländenamen), Bodenbedeckung und Einzelobjekte verwendet werden;
+- b.[^5] *geografische Namen der amtlichen Vermessung:* Namen der topografischen Objekte gemäss den Daten der amtlichen Vermessung;
 - c. *geografische Namen der Landesvermessung:*Namen der topografischen Objekte gemäss topografischem Landschaftsmodell der Landesvermessung;
 - d. *Gemeinden*: die kleinsten politischen Einheiten, die nach der kantonalen Gesetzgebung die Aufgaben der politischen Gemeinde wahrnehmen und durch ein Hoheitsgebiet und einen Namen eindeutig bestimmt sind;
 - e. *Ortschaften:* bewohnte geografisch abgrenzbare Siedlungsgebiete mit eigenem Namen und eigener Postleitzahl;
 - f. *Strassen:* Strassen, Wege, Gassen, Plätze und benannte Gebiete, die als Strassenbezeichnungen für Adressen dienen;
-- g. *Stationen:* Bahnhöfe, Stationen, einschliesslich Tal-, Berg- und Zwischenstationen, sowie Haltestellen aller regelmässigen, der Personenbeförderung dienenden Fahrten nach Artikel 1 Absatz 2 der Fahrplanverordnung vom 25. November 1998[^5];
+- g. *Stationen:* Bahnhöfe, Stationen, einschliesslich Tal-, Berg- und Zwischenstationen, sowie Haltestellen aller regelmässigen, der Personenbeförderung dienenden Fahrten nach Artikel 1 Absatz 2 der Fahrplanverordnung vom 25. November 1998[^6];
 - h. *topografische Objekte:* Gewässer (z.B. Flüsse, Bäche, Seen, Weiher, Wasserfälle, Quellen), Gletscher, Siedlungen (z.B. Stadt, Dorf, Quartier, Weiler, Einzelhöfe), Gelände (z.B. Berge und Hügel), Landschaften (z.B. Gebiete, Täler, Alpen, Fluren, Wälder), kulturelle Objekte (z.B. Burgen, Schlösser, Klöster, Kirchen, Kapellen), öffentliche Bauten (z.B. Schulhäuser, Spitäler, Berghütten) sowie besondere Objekte von Verkehrsverbindungen (z.B. Brücken, Pässe, Tunnels, Flugplätze).
 
 ###### Art. 4 Grundsätze
@@ -147,7 +147,7 @@ Die nach kantonalem Recht zuständige Behörde unterbreitet dem Bundesamt für L
 
 <sup>3</sup> Dem Vorprüfungsgesuch werden die Vorakten beigelegt. Sie enthalten alle für die Beurteilung nach Artikel 12 notwendigen Angaben und Unterlagen.
 
-<sup>4</sup> Das Verfahren richtet sich nach den Artikeln 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^6] über das konzentrierte Entscheidverfahren. Die Frist für die Stellungnahme der Bundesstellen beträgt 30 Tage.
+<sup>4</sup> Das Verfahren richtet sich nach den Artikeln 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^7] über das konzentrierte Entscheidverfahren. Die Frist für die Stellungnahme der Bundesstellen beträgt 30 Tage.
 
 ###### Art. 14 Vorprüfungsentscheid
 
@@ -175,7 +175,7 @@ Die nach kantonalem Recht zuständige Stelle reicht dem Bundesamt für Landestop
 
 <sup>4</sup> Entspricht der Gemeindename dem Vorprüfungsentscheid, so erteilt das Bundesamt für Landestopografie ohne weiteres die Genehmigung. Andernfalls wird ein vollständiges Genehmigungsverfahren durchgeführt.
 
-<sup>5</sup> Das Verfahren richtet sich nach den Artikeln 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^7] über das konzentrierte Entscheidverfahren.
+<sup>5</sup> Das Verfahren richtet sich nach den Artikeln 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^8] über das konzentrierte Entscheidverfahren.
 
 ###### Art. 16 Genehmigungsentscheid
 
@@ -237,7 +237,7 @@ Für die Festlegung und Änderung eines Ortschaftsnamens gelten die Vorschriften
 
 <sup>1</sup> Wer ein Gesuch um Festlegung oder Änderung eines Ortschaftsnamens stellt, trägt die Kosten.
 
-<sup>2</sup> Keine Kosten werden auferlegt, wenn die Festlegung oder Änderung eine Folge der Siedlungsentwicklung oder betrieblicher Bedürfnisse im Rahmen des Universaldienstes nach den Artikeln 2–4 des Postgesetzes vom 30. April 1997[^8] ist.
+<sup>2</sup> Keine Kosten werden auferlegt, wenn die Festlegung oder Änderung eine Folge der Siedlungsentwicklung oder betrieblicher Bedürfnisse im Rahmen des Universaldienstes nach den Artikeln 2–4 des Postgesetzes vom 30. April 1997[^9] ist.
 
 <sup>3</sup> Das Bundesamt für Landestopografie erstellt zusammen mit den betroffenen Stellen des Bundes und der Post im Rahmen der Vorprüfung einen konsolidierten Voranschlag und eröffnet diesen mit dem Vorprüfungsentscheid.
 
@@ -249,7 +249,7 @@ Das Bundesamt für Landestopografie erstellt, verwaltet und veröffentlicht das 
 
 # 6. Abschnitt: Strassen
 
-###### Art. 25[^9] Grundsätze
+###### Art. 25[^10] Grundsätze
 
 <sup>1</sup> Alle Strassen in Ortschaften und anderen bewohnten Siedlungen werden benannt.
 
@@ -263,9 +263,9 @@ Das Bundesamt für Landestopografie erstellt, verwaltet und veröffentlicht das 
 
 <sup>2</sup> Sie regeln die Zuständigkeit und das Verfahren für die Festlegung und Harmonisierung der Strassennamen.
 
-<sup>3</sup> Die festgelegten Strassennamen werden der kantonalen Vermessungsaufsicht, dem Bundesamt für Statistik sowie den Anbieterinnen von Universaldiensten nach den Artikeln 2–4 des Postgesetzes vom 30. April 1997[^10] mitgeteilt.
+<sup>3</sup> Die festgelegten Strassennamen werden der kantonalen Vermessungsaufsicht, dem Bundesamt für Statistik sowie den Anbieterinnen von Universaldiensten nach den Artikeln 2–4 des Postgesetzes vom 30. April 1997[^11] mitgeteilt.
 
-###### Art. 26a[^11] Amtliches Verzeichnis
+###### Art. 26a[^12] Amtliches Verzeichnis
 
 <sup>1</sup> Das Bundesamt für Landestopografie führt das amtliche Verzeichnis der Strassen.
 
@@ -285,7 +285,7 @@ Dieses enthält für alle Strassen im Sinne von Artikel 3 Buchstabe f die folgen
 
 <sup>4</sup> Das amtliche Verzeichnis der Strassen ist behördenverbindlich, ausgenommen sind die Daten nach Absatz 2 Buchstabe e.
 
-# 6a. Abschnitt:[^12] Gebäudeadressen
+# 6a. Abschnitt:[^13] Gebäudeadressen
 
 ###### Art. 26b Grundsätze
 
@@ -359,7 +359,7 @@ Gegenstand der Festlegung sind:
 
 <sup>1</sup> Dem Gesuch um Festlegung oder Änderung eines Stationsnamens werden die Vorakten beigelegt. Sie enthalten alle für die Beurteilung nach Artikel 29 notwendigen Angaben und Unterlagen.
 
-<sup>2</sup> Das Verfahren richtet sich nach den Artikeln 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^13] über das konzentrierte Entscheidverfahren.
+<sup>2</sup> Das Verfahren richtet sich nach den Artikeln 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^14] über das konzentrierte Entscheidverfahren.
 
 ###### Art. 31 Festlegungsentscheid
 
@@ -387,9 +387,9 @@ Keine Kosten werden auferlegt, wenn die Festlegung oder Änderung die Folge ist:
 
 <sup>4</sup> Es legt die Kosten im Entscheid fest.
 
-###### Art. 34[^14] Verzeichnis
+###### Art. 34[^15] Verzeichnis
 
-Das Verzeichnis der Stationsnamen wird in der offiziellen Publikation der Fahrpläne nach den Artikeln 9 und 10 der Fahrplanverordnung vom 4. November 2009[^15] veröffentlicht.
+Das Verzeichnis der Stationsnamen wird in der offiziellen Publikation der Fahrpläne nach den Artikeln 9 und 10 der Fahrplanverordnung vom 4. November 2009[^16] veröffentlicht.
 
 # 8. Abschnitt: Koordination und Mitwirkung
 
@@ -409,7 +409,7 @@ Bei der Erarbeitung von Vollzugsregelungen stellt das zuständige Bundesamt die 
 
 # 9. Abschnitt: Schlussbestimmungen
 
-###### Art. 37a[^16] Übergangsbestimmungen zur Änderung vom 9. Juni 2017
+###### Art. 37a[^17] Übergangsbestimmungen zur Änderung vom 9. Juni 2017
 
 <sup>1</sup> Das amtliche Verzeichnis der Strassen (Art. 26*a*) und das amtliche Verzeichnis der Gebäudeadressen (Art. 26*c*) werden innert vier Jahren nach dem Inkrafttreten der Änderung vom 9. Juni 2017 aufgebaut und in Betrieb genommen.
 
@@ -421,7 +421,7 @@ Bei der Erarbeitung von Vollzugsregelungen stellt das zuständige Bundesamt die 
 
 ###### Art. 38 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Dezember 1970[^17] über Orts-, Gemeinde- und Stationsnamen wird aufgehoben.
+Die Verordnung vom 30. Dezember 1970[^18] über Orts-, Gemeinde- und Stationsnamen wird aufgehoben.
 
 ###### Art. 39 Inkrafttreten
 
@@ -431,16 +431,17 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^2]: SR 510.62
 [^3]: [AS 1986 1974, 1994 2290 Ziff. V, 1995 3517 Ziff. I 10 4093 Anhang Ziff. 13, 1998 2856. AS 2009 5597 Ziff. III]. Siehe heute: das Personenbeförderungsgesetz vom 20. März 2009 (SR 745.1).
 [^4]: Fassung gemäss Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
-[^5]: [AS 1999 698. AS 2009 6055 Art. 15]. Siehe heute: Art. 1 Abs. 1 der Fahrplanverord-nung vom 11. Nov. 2009 (SR 745.13).
-[^6]: SR 172.010
+[^5]: Fassung gemäss Anhang Ziff. 8 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^6]: [AS 1999 698. AS 2009 6055 Art. 15]. Siehe heute: Art. 1 Abs. 1 der Fahrplanverord-nung vom 11. Nov. 2009 (SR 745.13).
 [^7]: SR 172.010
-[^8]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645. AS 2012 4993 Anhang Ziff. I]. Heute: im Rahmen der Grundversorgung nach Art. 14 des Postgesetzes vom 17. Dez. 2010 (SR 783.0).
-[^9]: Fassung gemäss Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
-[^10]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645. AS 2012 4993 Anhang Ziff. I]. Heute: den registrierten Anbietern von Postdiensten im Sinne von Art. 4 des Postgesetzes vom 17. Dez. 2010 (SR 783.0).
-[^11]: Eingefügt durch Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^8]: SR 172.010
+[^9]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645. AS 2012 4993 Anhang Ziff. I]. Heute: im Rahmen der Grundversorgung nach Art. 14 des Postgesetzes vom 17. Dez. 2010 (SR 783.0).
+[^10]: Fassung gemäss Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^11]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645. AS 2012 4993 Anhang Ziff. I]. Heute: den registrierten Anbietern von Postdiensten im Sinne von Art. 4 des Postgesetzes vom 17. Dez. 2010 (SR 783.0).
 [^12]: Eingefügt durch Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
-[^13]: SR 172.010
-[^14]: Fassung gemäss Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
-[^15]: SR 745.13
-[^16]: Eingefügt durch Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
-[^17]: [AS 1970 1651, 1991 370 Anhang Ziff. 3, 1997 2779 Ziff. II 28, 1999 704 Ziff. II 14]
+[^13]: Eingefügt durch Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^14]: SR 172.010
+[^15]: Fassung gemäss Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^16]: SR 745.13
+[^17]: Eingefügt durch Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^18]: [AS 1970 1651, 1991 370 Anhang Ziff. 3, 1997 2779 Ziff. II 28, 1999 704 Ziff. II 14]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/393"
 title: "Ordonnance du 21 mai 2008 sur les noms géographiques (ONGéo)"
 short: "ONGéo"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20170701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-393-20170701-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-393-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les noms géographiques
 
 (ONGéo)
 
-du 21 mai 2008 (Etat le 1<sup>er</sup> juillet 2017)
+du 21 mai 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -43,12 +43,12 @@ La présente ordonnance fixe la compétence, la procédure et la prise en charge
 Dans la présente ordonnance, on entend par:
 
 - a.[^4] *noms géographiques:* noms des communes, des localités, des rues, des bâtiments, des stations et des objets topographiques;
-- b. *noms géographiques de la mensuration officielle:*noms des objets topographiques utilisés dans les couches d’information de la nomenclature (noms locaux, noms de lieux et lieux-dits), de la couverture du sol et des objets divers;
+- b.[^5] *noms géographiques de la mensuration officielle*: noms des objets topographiques conformément aux données de la mensuration officielle;
 - c. *noms géographiques de la mensuration nationale:*noms des objets topographiques, conformément au modèle topographique du paysage de la mensuration nationale;
 - d. *communes:* entités politiques les plus petites assumant les tâches dévolues à la commune politique par la législation cantonale et définies sans équivoque par un territoire et un nom;
 - e. *localités:* zones urbanisées, habitées et géographiquement délimitables, pourvues d’un nom et d’un code postal qui leur sont propres;
 - f. *rues:* rues, routes, chemins, ruelles, places et lieux dénommés servant de désignations de rues pour des adresses;
-- g. *stations:* gares, stations, y compris les stations amont, aval et intermédiaires, de même que les arrêts de toutes les courses régulières servant au transport des voyageurs visées à l’art. 1, al. 2, de l’ordonnance du 25 novembre 1998 sur les horaires[^5];
+- g. *stations:* gares, stations, y compris les stations amont, aval et intermédiaires, de même que les arrêts de toutes les courses régulières servant au transport des voyageurs visées à l’art. 1, al. 2, de l’ordonnance du 25 novembre 1998 sur les horaires[^6];
 - h. *objets topographiques:* cours d’eau et plans d’eau (par ex.: fleuves et rivières, ruisseaux, lacs, étangs, cascades, sources), glaciers, agglomérations (par ex.: villes, villages, quartiers, hameaux, fermes isolées), terrain (par ex.: montagnes et collines), paysages (par ex.: sites, vallées, alpages, champs, forêts), objets culturels (par ex.: châteaux forts, châteaux, couvents et monastères, églises, chapelles), constructions publiques (par ex.: écoles, hôpitaux, cabanes de montagne) et objets particuliers des voies de communication (par ex.: ponts, cols, tunnels, aérodromes).
 
 ###### Art. 4 Principes
@@ -151,7 +151,7 @@ L’autorité compétente selon le droit cantonal soumet à l’Office fédéral
 
 <sup>3</sup> Les pièces préliminaires sont jointes à la demande d’examen préalable. Elles contiennent toutes les indications et tous les documents nécessaires à l’appréciation prévue à l’art. 12.
 
-<sup>4</sup> La procédure se déroule conformément aux art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^6] (concentration des procédures d’élaboration des décisions). Le délai imparti aux services fédéraux pour prendre position est de 30 jours.
+<sup>4</sup> La procédure se déroule conformément aux art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^7] (concentration des procédures d’élaboration des décisions). Le délai imparti aux services fédéraux pour prendre position est de 30 jours.
 
 ###### Art. 14 Décision au terme de l’examen préalable
 
@@ -179,7 +179,7 @@ Le service compétent selon le droit cantonal dépose la demande d’approbation
 
 <sup>4</sup> Si le nom de la commune est conforme à la décision arrêtée au terme de l’examen préalable, l’Office fédéral de topographie donne son approbation d’emblée. Dans tout autre cas, il mène une procédure d’approbation complète.
 
-<sup>5</sup> La procédure se déroule conformément aux art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^7] (concentration des procédures d’élaboration des décisions).
+<sup>5</sup> La procédure se déroule conformément aux art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^8] (concentration des procédures d’élaboration des décisions).
 
 ###### Art. 16 Décision d’approbation
 
@@ -241,7 +241,7 @@ Les prescriptions relatives à l’examen préalable et à l’approbation de no
 
 <sup>1</sup> Les frais occasionnés par la détermination ou la modification d’un nom de localité sont à la charge du requérant.
 
-<sup>2</sup> Aucun frais n’est facturé si la détermination ou la modification est la conséquence du développement de l’agglomération ou de contraintes organisationnelles dans le cadre du service universel au sens des art. 2 à 4 de la loi fédérale du 30 avril 1997 sur la poste[^8].
+<sup>2</sup> Aucun frais n’est facturé si la détermination ou la modification est la conséquence du développement de l’agglomération ou de contraintes organisationnelles dans le cadre du service universel au sens des art. 2 à 4 de la loi fédérale du 30 avril 1997 sur la poste[^9].
 
 <sup>3</sup> L’Office fédéral de topographie établit un devis consolidé dans le cadre de l’examen préalable, en collaboration avec les services de la Confédération concernés et la Poste, et le communique avec la décision prise au terme de l’examen préalable.
 
@@ -253,7 +253,7 @@ L’Office fédéral de topographie établit, gère et publie le répertoire off
 
 # Section 6 Rues
 
-###### Art. 25[^9] Principes
+###### Art. 25[^10] Principes
 
 <sup>1</sup> Toutes les rues des localités et autres agglomérations habitées sont pourvues d’un nom.
 
@@ -267,9 +267,9 @@ L’Office fédéral de topographie établit, gère et publie le répertoire off
 
 <sup>2</sup> Ils règlent la compétence et la procédure en matière de détermination et d’harmonisation de noms de rues.
 
-<sup>3</sup> Les noms de rues fixés sont communiqués au service cantonal du cadastre et à l’Office fédéral de la statistique, ainsi qu’aux fournisseurs de services universels au sens des art. 2 à 4 de la loi fédérale du 30 avril 1997 sur la poste[^10].
+<sup>3</sup> Les noms de rues fixés sont communiqués au service cantonal du cadastre et à l’Office fédéral de la statistique, ainsi qu’aux fournisseurs de services universels au sens des art. 2 à 4 de la loi fédérale du 30 avril 1997 sur la poste[^11].
 
-###### Art. 26a[^11] Répertoire officiel
+###### Art. 26a[^12] Répertoire officiel
 
 <sup>1</sup> L’Office fédéral de topographie tient le répertoire officiel des rues.
 
@@ -289,7 +289,7 @@ Ce répertoire comprend les données suivantes pour toutes les rues au sens de l
 
 <sup>4</sup> Le répertoire officiel des rues a force obligatoire pour les autorités, à l’exception des données selon l’al. 2, let. e.
 
-# Section 6a[^12] Adresses de bâtiments
+# Section 6a[^13] Adresses de bâtiments
 
 ###### Art. 26b Principes
 
@@ -334,7 +334,7 @@ Chacun des bâtiments suivants au sens du RegBL se voit attribuer une ou plusieu
 
 <sup>2</sup> La station se voit attribuer le nom de la localité qu’elle dessert.
 
-3 Si une station dessert plusieurs localités ou n’en dessert aucune, le nom le plus pertinent pour le ou les réseaux de transport considérés lui est associé. En règle générale, elle ne porte qu’un seul nom.
+<sup>3</sup> Si une station dessert plusieurs localités ou n’en dessert aucune, le nom le plus pertinent pour le ou les réseaux de transport considérés lui est associé. En règle générale, elle ne porte qu’un seul nom.
 
 <sup>4</sup> Si plusieurs stations desservent une même localité, elles sont distinguées les unes des autres par des compléments au nom de la localité. Le complément ne doit pas reprendre le nom d’une entreprise, sauf si ce dernier est identique à un nom géographique.
 
@@ -363,7 +363,7 @@ La détermination vise à vérifier:
 
 <sup>1</sup> Les pièces préliminaires sont jointes à la demande de détermination ou de modification d’un nom de station. Elles contiennent toutes les indications et tous les documents nécessaires à l’appréciation visée à l’art. 29.
 
-<sup>2</sup> La procédure se déroule conformément aux art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^13] (concentration des procédures d’élaboration des décisions).
+<sup>2</sup> La procédure se déroule conformément aux art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^14] (concentration des procédures d’élaboration des décisions).
 
 ###### Art. 31 Décision de détermination
 
@@ -391,9 +391,9 @@ Aucun frais n’est facturé si la détermination ou la modification est la cons
 
 <sup>4</sup> Il fixe les frais dans la décision.
 
-###### Art. 34[^14] Répertoire
+###### Art. 34[^15] Répertoire
 
-Le répertoire des noms de stations est publié dans le cadre de la parution officielle des horaires au sens des art. 9 et 10 de l’ordonnance du 4 novembre 2009 sur les horaires[^15].
+Le répertoire des noms de stations est publié dans le cadre de la parution officielle des horaires au sens des art. 9 et 10 de l’ordonnance du 4 novembre 2009 sur les horaires[^16].
 
 # Section 8 Coordination et participation
 
@@ -413,7 +413,7 @@ L’office fédéral compétent assure une participation adaptée des cantons et
 
 # Section 9 Dispositions finales
 
-###### Art. 37a[^16] Dispositions transitoires concernant la modification du 9 juin 2017
+###### Art. 37a[^17] Dispositions transitoires concernant la modification du 9 juin 2017
 
 <sup>1</sup> Le répertoire officiel des rues (art. 26*a*) et le répertoire officiel des adresses de bâtiments (art. 26*c*) sont mis en place et entrent en service dans un délai de quatre ans à compter de l’entrée en vigueur de la modification du 9 juin 2017.
 
@@ -425,7 +425,7 @@ L’office fédéral compétent assure une participation adaptée des cantons et
 
 ###### Art. 38 Abrogation du droit en vigueur
 
-L’ordonnance du 30 décembre 1970 concernant les noms des lieux, des communes et des gares[^17] est abrogée.
+L’ordonnance du 30 décembre 1970 concernant les noms des lieux, des communes et des gares[^18] est abrogée.
 
 ###### Art. 39 Entrée en vigueur
 
@@ -433,18 +433,19 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2008.
 
 [^1]: RS 431.02
 [^2]: RS 510.62
-[^3]: [RO 1986 1974, 1994 2290 ch. V, 1995 3517 ch. I 10 4093 annexe ch. 13, 1998 2856. RO 2009 5597 ch. III]. Voir actuellement la LF du 20 mars 2009 sur le transport de voyageurs (RS 745.1)
-[^4]: Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
-[^5]: [RO 1999 698. RO 2009 6055 art. 15]. Voir actuellement l’art. 1 al. 1de l’O du 11 nov. 2009 sur les horaires (RS 745.13).
-[^6]: RS 172.010
+[^3]: [RO 1986 1974; 1994 2290 ch. V; 1995 3517 ch. I 10, 4093 annexe ch. 13; 1998 2856. RO 2009 5597 ch. III]. Voir actuellement la LF du 20 mars 2009 sur le transport de voyageurs (RS 745.1)
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^5]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^6]: [RO 1999 698. RO 2009 6055 art. 15]. Voir actuellement l’art. 1 al. 1de l’O du 11 nov. 2009 sur les horaires (RS 745.13).
 [^7]: RS 172.010
-[^8]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645. RO 2012 4993 annexe ch. I]. Actuellement: au sens de l’art. 14 de la L du 17 déc. 2010 sur la poste (SR 783.0).
-[^9]: Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
-[^10]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645. RO 2012 4993 annexe ch. I]. Actuellement: les prestataires de services postaux enregistrés au sens de l’art. 4 de la L du 17 déc. 2010 sur la poste (RS 783.0).
-[^11]: Introduit par le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
-[^12]: Introduite par le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
-[^13]: RS 172.010
-[^14]: Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
-[^15]: RS 745.13
-[^16]: Introduit par le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
-[^17]: [RO 1970 1651, 1991 370 annexe ch. 3, 1997 2779 ch. II 28, 1999 704 ch. II 14]
+[^8]: RS 172.010
+[^9]: [RO 1997 2452; 2000 2355 annexe ch. 23; 2003 4297; 2006 2197 annexe ch. 85; 2007 5645. RO 2012 4993 annexe ch. I]. Actuellement: au sens de l’art. 14 de la L du 17 déc. 2010 sur la poste (SR 783.0).
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^11]: [RO 1997 2452; 2000 2355 annexe ch. 23; 2003 4297; 2006 2197 annexe ch. 85; 2007 5645. RO 2012 4993 annexe ch. I]. Actuellement: les prestataires de services postaux enregistrés au sens de l’art. 4 de la L du 17 déc. 2010 sur la poste (RS 783.0).
+[^12]: Introduit par l’annexe 2 ch. II 3 de l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^13]: Introduite par l’annexe 2 ch. II 3 de l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^14]: RS 172.010
+[^15]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^16]: RS 745.13
+[^17]: Introduit par l’annexe 2 ch. II 3 de l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^18]: [RO 1970 1651; 1991 370 annexe ch. 3; 1997 2779 ch. II 28; 1999 704 ch. II 14]
