@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1024"
 title: "Ordinanza del 18 novembre 2020 sull'utilizzazione dello spettro delle radiofrequenze (OUS)"
 short: "OUS"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1024/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-1024-20210101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1024/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2020-1024-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’utilizzazione dello spettro delle radiofrequenze
 
 (OUS)
 
-del 18 novembre 2020 (Stato 1° gennaio 2021)
+del 18 novembre 2020 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -63,7 +63,7 @@ Nella presente ordinanza si intende per interferenza l’effetto di un’energia
 
 <sup>2</sup> Nell’ambito delle frequenze soggette all’obbligo di concessione, l’autorità concedente di cui all’articolo 22 capoverso 2 lettera a LTC assegna agli utenti le singole frequenze sulla base del PNAF per l’utilizzazione di un impianto di radiocomunicazione a determinate condizioni; fanno eccezione le frequenze situate nelle gamme di frequenze a uso militare.
 
-<sup>3</sup> Per quanto riguarda le gamme di frequenze attribuite in comune all’esercito e al settore civile, l’UFCOM assegna le singole frequenze agli utenti civili sulla base del PNAF, previa consultazione dell’organo militare competente.
+<sup>3</sup> Nelle gamme di frequenze previste per usi sia militari sia civili, l’UFCOM assegna le singole frequenze agli utenti civili sulla base del PNAF, previa consultazione dell’organo militare competente.[^4]
 
 ###### Art. 6 Classi di frequenze
 
@@ -92,14 +92,16 @@ Una concessione, una notifica preliminare o un certificato di capacità non sono
 - d. con impianti di radiocomunicazione utilizzati esclusivamente per le chiamate d’emergenza sulle frequenze previste;
 - e. con impianti riceventi di radiocomunicazione fissi e mobili che non necessitano di un coordinamento internazionale delle frequenze;
 - f. con impianti terminali di telecomunicazione utilizzati nell’ambito dei servizi di telecomunicazione;
-- g. con impianti di radiocomunicazione che, sotto il controllo di una rete, trasmettono su frequenze soggette a concessione; fanno eccezione le frequenze esercitate in *direct mode*;
-- h. per la cui assegnazione è responsabile, secondo il PNAF, l’esercito o la protezione civile.
+- g.[^5] con impianti di radiocomunicazione che, sotto il controllo di una rete, trasmettono sulle sue frequenze soggette a concessione;
+- h.[^6] nelle gamme di frequenze previste esclusivamente per usi militari da parte dell’esercito o della protezione civile;
+- i.[^7] da parte dell’esercito o della protezione civile in gamme di frequenze previste per usi sia militari sia civili, a condizione che l’UFCOM acconsenta a tale uso previa consultazione dell’organo militare competente;
+- j.[^8] per prove di radiocomunicazione in camere anecoiche schermate, a condizione che siano escluse interferenze al di fuori della camera.
 
 <sup>3</sup> L’UFCOM emana le prescrizioni tecniche e amministrative. Definisce in particolare le frequenze di cui al capoverso 2 lettere a, b e d.
 
 ###### Art. 9 Condizioni per l’installazione e l’esercizio di impianti di radiocomunicazione
 
-<sup>1</sup> Gli impianti di radiocomunicazione possono essere installati ed esercitati unicamente se rispettano le prescrizioni tecniche applicabili alle interfacce secondo l’articolo 3 capoverso 1 dell’ordinanza del 25 novembre 2015[^4] sugli impianti di telecomunicazione (OIT).
+<sup>1</sup> Gli impianti di radiocomunicazione possono essere installati ed esercitati unicamente se rispettano le prescrizioni tecniche applicabili alle interfacce secondo l’articolo 3 capoverso 1 dell’ordinanza del 25 novembre 2015[^9] sugli impianti di telecomunicazione (OIT).
 
 <sup>2</sup> Gli impianti di radiocomunicazione programmabili possono essere programmati soltanto con le frequenze prescritte dalla concessione o con quelle il cui utilizzo non soggiace all’obbligo di concessione. Tutte le frequenze programmate sono considerate utilizzate.
 
@@ -108,7 +110,7 @@ Una concessione, una notifica preliminare o un certificato di capacità non sono
 Gli impianti di radiocomunicazione possono essere utilizzati a bordo di aeromobili unicamente se:
 
 - a. sono destinati alla partecipazione alla radiocomunicazione aeronautica;
-- b. sono destinati al sistema di corrispondenza pubblica mobile da o verso aeromobili ai sensi del Regolamento delle radiocomunicazioni del 17 novembre 1995[^5];
+- b. sono destinati al sistema di corrispondenza pubblica mobile da o verso aeromobili ai sensi del Regolamento delle radiocomunicazioni del 17 novembre 1995[^10];
 - c. le frequenze utilizzate non sono soggette ad alcuna restrizione ai sensi dell’articolo 22 capoverso 2 LTC e il comandante dà il suo consenso conformemente alle disposizioni applicabili del diritto aeronautico.
 
 ###### Art. 11 Utenti autorizzati all’utilizzo di impianti per le radiocomunicazioni marittime, renane e aeronautiche
@@ -149,7 +151,7 @@ Le seguenti persone sono autorizzate a utilizzare determinate frequenze sulla ba
 
 <sup>3</sup>
 
-Riscuote una tassa presso il gestore dell’impianto che genera l’interferenza o ne è disturbato per le spese dovute alla localizzazione di un’interferenza (art. 6 dell’ordinanza del 18 novembre 2020[^6] sulle tasse nel settore delle telecomunicazioni, OTST), se la causa dell’interferenza risiede nel fatto che l’impianto:
+Riscuote una tassa presso il gestore dell’impianto che genera l’interferenza o ne è disturbato per le spese dovute alla localizzazione di un’interferenza (art. 6 dell’ordinanza del 18 novembre 2020[^11] sulle tasse nel settore delle telecomunicazioni, OTST), se la causa dell’interferenza risiede nel fatto che l’impianto:
 
 - a. non corrisponde allo stato della tecnica;
 - b. non è stato messo in servizio conformemente alle istruzioni del fabbricante e alle regole tecniche riconosciute; o
@@ -255,10 +257,10 @@ Le disposizioni della presente sezione si applicano soltanto alle concessioni di
 
 Una concessione di radiocomunicazione viene rilasciata senza pubblica gara, se:
 
-- a. conformemente all’articolo 47 dell’ordinanza del 9 marzo 2007[^7] sulla radiotelevisione la capacità trasmissiva disponibile prevista è di almeno il 75 per cento per la diffusione di programmi con o senza diritto d’accesso; e
+- a. conformemente all’articolo 47 dell’ordinanza del 9 marzo 2007[^12] sulla radiotelevisione la capacità trasmissiva disponibile prevista è di almeno il 75 per cento per la diffusione di programmi con o senza diritto d’accesso; e
 - b.
   il richiedente:
-  - 1. soddisfa le condizioni del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni secondo l’articolo 3 capoverso 2 delle direttive del 22 dicembre 2010[^8] sulle frequenze per la radiodiffusione,
+  - 1. soddisfa le condizioni del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni secondo l’articolo 3 capoverso 2 delle direttive del 22 dicembre 2010[^13] sulle frequenze per la radiodiffusione,
   - 2. dimostra in modo verosimile di poter finanziare gli investimenti necessari e l’esercizio, e
   - 3. garantisce di adempiere le disposizioni di cui agli articoli 23 capoverso 1 LTC e 51 capoverso 2 LRTV.
 
@@ -306,7 +308,7 @@ La concessione per prove di radiocomunicazione è rilasciata soltanto se:
 Sono riconosciuti come dirigenti tecnici:
 
 - a. gli ingegneri SPF, SUP o STS diplomati in elettrotecnica;
-- b. gli ingegneri elettrotecnici iscritti nei registri A o B della Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici[^9];
+- b. gli ingegneri elettrotecnici iscritti nei registri A o B della Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici[^14];
 - c. i fisici diplomati di un’università o di un politecnico svizzeri.
 
 <sup>3</sup> In casi particolari, l’UFCOM può riconoscere come dirigente tecnico una persona con una formazione equivalente o che disponga delle qualifiche necessarie. Sono fatti salvi gli accordi internazionali sul riconoscimento delle qualifiche professionali.
@@ -319,24 +321,24 @@ Sono riconosciuti come dirigenti tecnici:
 
 <sup>1</sup>
 
-Chi intende utilizzare lo spettro delle radiofrequenze di cui alle lettere a–f, deve notificarlo previamente all’UFCOM. Questa disposizione si applica a:
+Chi intende utilizzare lo spettro delle radiofrequenze per uno degli usi seguenti deve notificarlo previamente all’UFCOM:[^15]
 
 - a. determinate gamme di frequenze della navigazione marittima e renana o per un impianto di radiocomunicazione marittima portatile con chiamata selettiva digitale (*Digital Selective Calling*; DSC);
 - b. determinate gamme di frequenze delle radiocomunicazioni aeronautiche, della navigazione aeronautica o della sorveglianza aeronautica;
 - c. impianti di radiocomunicazione per radioamatori incustoditi o telecomandati;
 - d. determinate gamme di frequenze per radioamatori;
-- e. ripetitori GPS;
+- e.[^16] ripetitori per sistemi globali di navigazione satellitare;
 - f. georadar (*Ground Probing Radar*; GPR).
 
 <sup>2</sup> La notifica autorizza a utilizzare le gamme di frequenze che sono definite nelle prescrizioni tecniche di utilizzo del PNAF.
 
-<sup>3</sup> Lo spettro delle radiofrequenze in una gamma di cui al capoverso 1 lettere a*–*d può essere utilizzato soltanto da chi ha ottenuto un indicativo di chiamata secondo gli articoli 47*d–*47*f*dell’ordinanza del 6 ottobre 1997[^10] concernente gli elementi d’indirizzo nel settore delle telecomunicazioni (ORAT).
+<sup>3</sup> Lo spettro delle radiofrequenze in una gamma di cui al capoverso 1 lettere a*–*d può essere utilizzato soltanto da chi ha ottenuto un indicativo di chiamata secondo gli articoli 47*d–*47*f*dell’ordinanza del 6 ottobre 1997[^17] concernente gli elementi d’indirizzo nel settore delle telecomunicazioni (ORAT).
 
 ###### Art. 34 Tipologia di notifica e attestazione
 
 <sup>1</sup> La notifica deve essere effettuata tramite il modulo messo a disposizione dall’UFCOM o trasmesso per via elettronica nel sistema indicato dall’UFCOM.
 
-<sup>2</sup> L’UFCOM rilascia un’attestazione secondo il Regolamento delle radiocomunicazioni del 17 novembre 1995[^11] per le utilizzazioni delle frequenze previste nell’articolo 33 capoverso 1 lettere a e b.
+<sup>2</sup> L’UFCOM rilascia un’attestazione secondo il Regolamento delle radiocomunicazioni del 17 novembre 1995[^18] per le utilizzazioni delle frequenze previste nell’articolo 33 capoverso 1 lettere a e b.
 
 ###### Art. 35 Divieto di utilizzare le frequenze nel quadro dell’obbligo di notifica
 
@@ -348,21 +350,21 @@ Chi intende utilizzare lo spettro delle radiofrequenze di cui alle lettere a–f
 
 ###### Art. 36 Principi per l’utilizzazione di impianti per le radiocomunicazioni aeronautiche, marittime e renane
 
-<sup>1</sup> L’utilizzazione di impianti di radiocomunicazione a bordo di navi è disciplinata dal Regolamento delle radiocomunicazioni del 17 novembre 1995[^12].
+<sup>1</sup> L’utilizzazione di impianti di radiocomunicazione a bordo di navi è disciplinata dal Regolamento delle radiocomunicazioni del 17 novembre 1995[^19].
 
-<sup>2</sup> L’utilizzazione di impianti di radiocomunicazione a bordo di battelli sul Reno è disciplinata dal Regolamento delle radiocomunicazioni, dalla Convenzione regionale del 18 aprile 2012[^13] sulle radiocomunicazioni della navigazione interna e dal Manuale sulle radiocomunicazioni della navigazione interna[^14].
+<sup>2</sup> L’utilizzazione di impianti di radiocomunicazione a bordo di battelli sul Reno è disciplinata dal Regolamento delle radiocomunicazioni, dalla Convenzione regionale del 18 aprile 2012[^20] sulle radiocomunicazioni della navigazione interna e dal Manuale sulle radiocomunicazioni della navigazione interna[^21].
 
 <sup>3</sup>
 
 L’utilizzazione di impianti per partecipare alla radiocomunicazione aeronautica è disciplinata da:
 
 - a. il Regolamento delle radiocomunicazioni;
-- b. l’articolo 30 della Convenzione del 7 dicembre 1944[^15] relativa all’aviazione civile internazionale;
-- c. l’allegato 10 volume II della Convenzione del 7 dicembre 1944[^16] relativa all’aviazione civile internazionale; sono fatte salve le deroghe notificate dalla Svizzera ai sensi dell’articolo 38 della Convenzione.
+- b. l’articolo 30 della Convenzione del 7 dicembre 1944[^22] relativa all’aviazione civile internazionale;
+- c. l’allegato 10 volume II della Convenzione del 7 dicembre 1944[^23] relativa all’aviazione civile internazionale; sono fatte salve le deroghe notificate dalla Svizzera ai sensi dell’articolo 38 della Convenzione.
 
 ###### Art. 37 Utilizzazione di impianti di radiocomunicazione a bordo di una nave
 
-Chi vuole utilizzare un impianto di radiocomunicazione a bordo di una nave che sottostà alle disposizioni della Convenzione internazionale del 1° novembre 1974[^17] per la salvaguardia della vita umana in mare (*Safety of Life at Sea*; SOLAS) deve essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento delle radiocomunicazioni del 17 novembre 1995[^18]:
+Chi vuole utilizzare un impianto di radiocomunicazione a bordo di una nave che sottostà alle disposizioni della Convenzione internazionale del 1° novembre 1974[^24] per la salvaguardia della vita umana in mare (*Safety of Life at Sea*; SOLAS) deve essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento delle radiocomunicazioni del 17 novembre 1995[^25]:
 
 - a. il certificato di 1a classe per elettronici delle radiocomunicazioni;
 - b. il certificato di 2a classe per elettronici delle radiocomunicazioni;
@@ -371,7 +373,7 @@ Chi vuole utilizzare un impianto di radiocomunicazione a bordo di una nave che s
 
 ###### Art. 38 Navigazione da diporto con impianti GMDSS
 
-Chi vuole utilizzare un impianto di radiocomunicazione nell’ambito del sistema mondiale di soccorso e sicurezza in mare (*Global Maritime Distress and Safety System*; GMDSS) a bordo di un’imbarcazione per la navigazione da diporto deve essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento delle radiocomunicazioni del 17 novembre 1995[^19]:
+Chi vuole utilizzare un impianto di radiocomunicazione nell’ambito del sistema mondiale di soccorso e sicurezza in mare (*Global Maritime Distress and Safety System*; GMDSS) a bordo di un’imbarcazione per la navigazione da diporto deve essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento delle radiocomunicazioni del 17 novembre 1995[^26]:
 
 - a. uno dei certificati di cui all’articolo 37;
 - b. il certificato generale per la navigazione da diporto (*Long Range Certificate*);
@@ -379,7 +381,7 @@ Chi vuole utilizzare un impianto di radiocomunicazione nell’ambito del sistema
 
 ###### Art. 39 Navigazione da diporto senza impianti GMDSS
 
-Chi vuole utilizzare a bordo di un’imbarcazione per la navigazione da diporto un impianto di radiocomunicazione non equipaggiato del sistema mondiale di soccorso e sicurezza in mare deve essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento delle radiocomunicazioni del 17 novembre 1995[^20]:
+Chi vuole utilizzare a bordo di un’imbarcazione per la navigazione da diporto un impianto di radiocomunicazione non equipaggiato del sistema mondiale di soccorso e sicurezza in mare deve essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento delle radiocomunicazioni del 17 novembre 1995[^27]:
 
 - a. uno dei certificati di cui agli articoli 37 o 38;
 - b. il certificato generale di operatore delle radiocomunicazioni del servizio mobile marittimo;
@@ -395,7 +397,7 @@ Chi vuole utilizzare un impianto di radiocomunicazione marittima portatile con D
 Chi vuole utilizzare un impianto radiotelefonico a bordo di un battello sul Reno deve essere titolare di uno dei seguenti certificati di capacità:
 
 - a. uno dei certificati di cui agli articoli 37, 38 o 39;
-- b. il certificato di radiotelefonista OUC rilasciato secondo la Convenzione regionale del 18 aprile 2012[^21] sulle radiocomunicazioni della navigazione interna.
+- b. il certificato di radiotelefonista OUC rilasciato secondo la Convenzione regionale del 18 aprile 2012[^28] sulle radiocomunicazioni della navigazione interna.
 
 ###### Art. 42 Certificati di capacità per la partecipazione alla radiocomunicazione aeronautica
 
@@ -428,7 +430,7 @@ Chi utilizza impianti di radiocomunicazione aeronautica a bordo di un aeromobile
 
 Il certificato di capacità per la partecipazione alla radiocomunicazione aeronautica a bordo di un aeromobile nel volo a vista presuppone:
 
-- a. la frequentazione di un corso teorico nella materia «comunicazione» per piloti per aeromobili leggeri o per piloti privati presso una scuola di volo autorizzata secondo l’appendice VII o VIII del regolamento (UE) n. 1178/<br> 2011[^22];
+- a. la frequentazione di un corso teorico nella materia «comunicazione» per piloti per aeromobili leggeri o per piloti privati presso una scuola di volo autorizzata secondo l’appendice VII o VIII del regolamento (UE) n. 1178/<br> 2011[^29];
 - b. il superamento dell’esame teorico nella materia «comunicazione» per piloti di aeromobili leggeri o per piloti privati; e
 - c. il superamento dell’esame al tavolo nel volo a vista.
 
@@ -440,7 +442,7 @@ Il certificato di capacità per la partecipazione alla radiocomunicazione aerona
 - b. il superamento dell’esame teorico nella materia «comunicazione» per ottenere l’abilitazione al volo strumentale; e
 - c. il superamento dell’esame al tavolo nel volo strumentale.
 
-<sup>3</sup> Per l’esame teorico «comunicazione» nel volo a vista si applicano le norme sancite nel documento dell’Agenzia europea per la sicurezza aerea (AESA) «Acceptable Means of Compliance and Guidance Material to Part-FCL (AMC and GM)»[^23] relativo all’appendice I del regolamento n. 1178/2011; AMC 1 FCL.210, numero I.4; FCL.215 e AMC 1 FCL.115; FCL.120, numero I.4.
+<sup>3</sup> Per l’esame teorico «comunicazione» nel volo a vista si applicano le norme sancite nel documento dell’Agenzia europea per la sicurezza aerea (AESA) «Acceptable Means of Compliance and Guidance Material to Part-FCL (AMC and GM)»[^30] relativo all’appendice I del regolamento n. 1178/2011; AMC 1 FCL.210, numero I.4; FCL.215 e AMC 1 FCL.115; FCL.120, numero I.4.
 
 <sup>4</sup> Per l’esame teorico «comunicazione» nel volo strumentale si applicano le norme sancite nel documento dell’Agenzia europea per la sicurezza aerea (AESA) «Acceptable Means of Compliance and Guidance Material to Part-FCL (AMC and GM)» relativo all’appendice I del regolamento n. 1178/2011; AMC 1 FCL.310; FCL.515(b); FCL.615(b), numero I.4.
 
@@ -458,7 +460,7 @@ Per partecipare al servizio di radiocomunicazione amatoriale occorre essere tito
   - 2. certificato di radiotelegrafista,
   - 3. certificato di radiotelefonista per la radiocomunicazione amatoriale,
   - 4. certificato per radioamatori principianti;
-- b. di un indicativo di chiamata attribuito dall’UFCOM secondo l’articolo 47*f* ORAT[^24].
+- b. di un indicativo di chiamata attribuito dall’UFCOM secondo l’articolo 47*f* ORAT[^31].
 
 <sup>2</sup> Gli impianti di radiocomunicazione amatoriale incustoditi possono essere messi in servizio soltanto dalle associazioni di radioamatori.
 
@@ -492,7 +494,7 @@ Non sono ammessi in particolare:
 
 ###### Art. 48 Documentazione relativa all’impianto di radiocomunicazione
 
-<sup>l</sup> Il titolare di un certificato di capacità di cui all’articolo 44 capoverso 1 lettera a deve tenere una documentazione relativa al suo impianto di radiocomunicazione e, su richiesta, metterla a disposizione dell’UFCOM.
+<sup>1</sup> Il titolare di un certificato di capacità di cui all’articolo 44 capoverso 1 lettera a deve tenere una documentazione relativa al suo impianto di radiocomunicazione e, su richiesta, metterla a disposizione dell’UFCOM.
 
 <sup>2</sup>
 
@@ -533,7 +535,9 @@ L’UFCOM può riconoscere certificati di capacità esteri. Sono fatti salvi gli
 
 ###### Art. 53 Obbligo e revoca dell’autorizzazione
 
-<sup>1</sup> Gli impianti di telecomunicazione di cui all’articolo 6 capoverso 2 OIT[^25] possono essere messi in servizio, installati ed esercitati solo con l’autorizzazione dell’UFCOM.
+<sup>1</sup> Gli impianti di telecomunicazione di cui all’articolo 6 capoverso 2 OIT[^32] possono essere messi in servizio, installati ed esercitati solo con l’autorizzazione dell’UFCOM.
+
+<sup>1bis</sup> Possono chiedere un’autorizzazione le autorità di cui all’articolo 27 capoverso 4 lettere a–d OIT[^33].[^34]
 
 <sup>2</sup> In caso di violazione dell’autorizzazione, l’UFCOM può revocarla senza indennizzo.
 
@@ -547,7 +551,7 @@ L’UFCOM può riconoscere certificati di capacità esteri. Sono fatti salvi gli
 
 ###### Art. 55 Condizioni per il rilascio dell’autorizzazione
 
-<sup>1</sup> L’UFCOM autorizza l’esercizio di impianti che provocano interferenze e di sistemi di localizzazione e di sorveglianza che non soddisfano le condizioni di cui all’articolo 6 capoverso 1 OIT[^26] soltanto se il richiedente può provare che l’esercizio dell’impianto non lede eccessivamente altri interessi pubblici o interessi di terzi.
+<sup>1</sup> L’UFCOM autorizza l’esercizio di impianti che provocano interferenze e di impianti di cui all’articolo 6 capoverso 2 OIT[^35] soltanto se il richiedente può provare che l’esercizio dell’impianto non lede eccessivamente altri interessi pubblici o interessi di terzi.[^36]
 
 <sup>2</sup> Autorizza l’esercizio di impianti di telecomunicazione fissi che provocano interferenze se non provocano interferenze con il traffico delle telecomunicazioni all’esterno dei luoghi di cui all’articolo 56 capoverso 1.
 
@@ -557,7 +561,7 @@ L’UFCOM può riconoscere certificati di capacità esteri. Sono fatti salvi gli
 
 <sup>2</sup> Gli impianti di telecomunicazione mobili che provocano interferenze possono essere esercitati dalle autorità di polizia, dalle autorità preposte all’esecuzione delle pene e dal SIC soltanto se, grazie a essi, è possibile evitare un pericolo grave e incombente per l’integrità fisica o la vita. Previa informazione dell’UFCOM, essi possono essere esercitati per una durata limitata e a bassa potenza anche per neutralizzare sistemi di localizzazione e di sorveglianza.
 
-<sup>3</sup> Gli impianti di telecomunicazione mobili che provocano interferenze possono essere esercitati dall’esercito per gli impieghi previsti nell’articolo 65 della legge militare del 3 febbraio 1995[^27] e per la propria protezione soltanto se in questo modo è possibile evitare un pericolo grave e incombente per l’integrità fisica o la vita oppure una seria minaccia per beni militari speciali. Previa informazione dell’UFCOM, l’esercito è autorizzato a esercitare tali impianti di telecomunicazione mobili che provocano interferenze per una durata limitata e a bassa potenza anche per neutralizzare sistemi di localizzazione e di sorveglianza.
+<sup>3</sup> Gli impianti di telecomunicazione mobili che provocano interferenze possono essere esercitati dall’esercito per gli impieghi previsti nell’articolo 65 della legge militare del 3 febbraio 1995[^37] e per la propria protezione soltanto se in questo modo è possibile evitare un pericolo grave e incombente per l’integrità fisica o la vita oppure una seria minaccia per beni militari speciali. Previa informazione dell’UFCOM, l’esercito è autorizzato a esercitare tali impianti di telecomunicazione mobili che provocano interferenze per una durata limitata e a bassa potenza anche per neutralizzare sistemi di localizzazione e di sorveglianza.
 
 <sup>4</sup> Gli impianti di telecomunicazione mobili che provocano interferenze possono essere esercitati dall’Ufficio federale dell’armamento e dall’esercito per una durata limitata e a breve distanza per provare impianti di telecomunicazione destinati all’esercito, a condizione che l’UFCOM rilasci un’autorizzazione speciale a tal fine.
 
@@ -581,6 +585,22 @@ La domanda di modifiche a impianti di telecomunicazione fissi che provocano inte
 
 <sup>3</sup> L’UFCOM deve essere informato sulla causa dell’interferenza e sulle misure adottate per eliminarla.
 
+# Capitolo 6a:[^38] Impianti di radiocomunicazione per garantire la sicurezza pubblica esercitati da operatori economici per dimostrazione, test o riparazione
+
+###### Art. 59a
+
+<sup>1</sup> Chi intende fabbricare ed esercitare un impianto di radiocomunicazione di cui all’articolo 6 capoverso 2 OIT[^39] per dimostrazione, test o riparazione necessita di un’autorizzazione dell’UFCOM.
+
+<sup>2</sup> La domanda è retta dall’articolo 54.
+
+<sup>3</sup> L’UFCOM rilascia l’autorizzazione se l’esercizio regolare attuale o futuro delle frequenze nelle bande in questione non è eccessivamente ostacolato.
+
+<sup>4</sup> L’Ufficio stabilisce il quadro di esercizio della dimostrazione, in particolare la durata e il luogo della dimostrazione nonché le gamme di frequenze in cui le emissioni sono autorizzate. Le emissioni al di fuori di queste gamme devono essere il più basse possibile.
+
+<sup>5</sup> Le autorità e persone di cui all’articolo 27 capoverso 4 OIT possono partecipare alle dimostrazioni.
+
+<sup>6</sup> In caso di mancato rispetto dell’autorizzazione l’UFCOM può ritirare quest’ultima senza indennizzo.
+
 # Capitolo 7: Disposizioni finali
 
 ###### Art. 60 Esecuzione
@@ -597,7 +617,7 @@ La domanda di modifiche a impianti di telecomunicazione fissi che provocano inte
 
 ###### Art. 62 Abrogazione di un altro atto normativo
 
-L’ordinanza del 9 marzo 2007[^28] sulla gestione delle frequenze e sulle concessioni di radiocomunicazione è abrogata.
+L’ordinanza del 9 marzo 2007[^40] sulla gestione delle frequenze e sulle concessioni di radiocomunicazione è abrogata.
 
 ###### Art. 63 Disposizioni transitorie
 
@@ -606,14 +626,14 @@ L’ordinanza del 9 marzo 2007[^28] sulla gestione delle frequenze e sulle conce
 Con l’entrata in vigore della presente ordinanza:
 
 - a. le concessioni per partecipare al servizio di radiocomunicazione amatoriale e alla radiocomunicazione aeronautica nonché le concessioni per l’utilizzo di impianti di radiocomunicazione su imbarcazioni marittime e renane perdono la loro validità;
-- b. gli indicativi di chiamata e gli identificatori accordati con le concessioni di cui alla lettera a sono considerati attribuiti ai sensi degli articoli 47*d*–47*f* ORAT[^29];
+- b. gli indicativi di chiamata e gli identificatori accordati con le concessioni di cui alla lettera a sono considerati attribuiti ai sensi degli articoli 47*d*–47*f* ORAT[^41];
 - c. i documenti «Ship Station Licence» e «Aircraft Station Licence» rilasciati con le concessioni di cui alla lettera a e le carte d’identità con fotografia per i radioamatori possono continuare a essere utilizzati fino alla rinuncia al relativo indicativo di chiamata e all’identificatore o fino alla loro revoca;
 - d. i titolari delle concessioni accordate secondo la lettera a sono considerati notificati ai sensi dell’articolo 33;
 - e. i certificati di capacità ottenuti sulla base del diritto anteriore mantengono la loro validità;
-- f. i certificati di radiotelefonista ottenuti sulla base dell’Accordo regionale del 1° ottobre 1976[^30] sul servizio radiotelefonico renano sono considerati come certificati di radiotelefonista OUC ai sensi dell’articolo 41 lettera b;
+- f. i certificati di radiotelefonista ottenuti sulla base dell’Accordo regionale del 1° ottobre 1976[^42] sul servizio radiotelefonico renano sono considerati come certificati di radiotelefonista OUC ai sensi dell’articolo 41 lettera b;
 - g. i certificati di radiotelefonista di volo mantengono la loro validità e sono considerati certificati di capacità per la partecipazione alla radiocomunicazione aeronautica nel volo a vista secondo l’articolo 42 capoverso 2 lettera a.
 
-<sup>2</sup> Le concessioni di radiocomunicazione per la diffusione analogica di programmi radiofonici possono essere prorogate dall’UFCOM, su richiesta, fino al 31 dicembre 2024, per quanto ciò sia necessario per l’attuazione ordinata del passaggio dalla diffusione analogica a quella digitale. L’UFCOM può revocare le concessioni prorogate per quanto ciò sia necessario per l’attuazione ordinata del passaggio dalla diffusione analogica a quella digitale. La revoca è ordinata con sei mesi di anticipo.
+<sup>2</sup> Le concessioni di radiocomunicazione per la diffusione analogica di programmi radiofonici mantengono la loro validità oltre la loro data di scadenza attuale e fino al 31 dicembre 2026.[^43]
 
 ###### Art. 64 Entrata in vigore
 
@@ -622,30 +642,43 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 [^1]: RS 784.10
 [^2]: RS 784.40
 [^3]: RS 0.784.403.1
-[^4]: RS 784.101.2
-[^5]: RS 0.784.403.1
-[^6]: RS 784.106
-[^7]: RS 784.401
-[^8]: FF 2011 491
-[^9]: Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici, Weinbergstrasse 47, 8006 Zurigo.
-[^10]: RS 784.104
-[^11]: RS 0.784.403.1
-[^12]: RS 0.784.403.1
-[^13]: Il testo della Convenzione può essere ottenuto a pagamento presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo Internet www.rainwat.bipt.be > Arrangement.
-[^14]: Il testo del Manuale può essere ottenuto a pagamento presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo Internet www.ccr-zkr.org > Documents > Règlements de la CCNR.
-[^15]: RS 0.748.0
-[^16]: Il testo di questo allegato non è pubblicato nella RU. Può essere ottenuto gratuitamente presso l’Ufficio federale dell’aviazione civile all’indirizzo www.bazl.admin.ch > Spazio professionale > Organizzazione e informazioni di base, o a pagamento presso l’Organizzazione internazionale dell’aviazione civile internazionale (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int).
-[^17]: RS 0.747.363.33
+[^4]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^5]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^6]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^7]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^8]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^9]: RS 784.101.2
+[^10]: RS 0.784.403.1
+[^11]: RS 784.106
+[^12]: RS 784.401
+[^13]: FF 2011 491
+[^14]: Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici, Weinbergstrasse 47, 8006 Zurigo.
+[^15]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^16]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^17]: RS 784.104
 [^18]: RS 0.784.403.1
 [^19]: RS 0.784.403.1
-[^20]: RS 0.784.403.1
-[^21]: Il testo della Convenzione può essere ottenuto a pagamento presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo Internet www.rainwat.bipt.be > Arrangement.
-[^22]: Regolamento (UE) n. 1178/2011 della Commissione, del 3 novembre 2011, che stabilisce i requisiti tecnici e le procedure amministrative relativamente agli equipaggi dell’aviazione civile ai sensi del regolamento (CE) n. 216/2008 del Parlamento europeo e del Consiglio, nella versione vincolante per la Svizzera conformemente al numero 3 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
-[^23]: «Acceptable Means of Compliance»: Mezzi accettabili di conformità stabiliti dall’AESA e modificati da ultimo dalla decisione del 18 marzo 2020, adottata conformemente alle disposizioni di cui al numero 3 dell’allegato all’Accordo del 21 giugno 1999 (RS 0.748.127.192.68) tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo.
-[^24]: RS 784.104
-[^25]: RS 784.101.2
-[^26]: RS 784.101.2
-[^27]: RS 510.10
-[^28]: [RU 2007 1005 7085, 2008 1913, 2009 5841, 2012 6569, 2014 4171, 2015 4425, 2016 119 art. 30 cpv. 3 179 art. 43 cpv. 2, 2017 4151 all. 4 n. II 13 5931 all. n. 1]
-[^29]: RS 784.104
-[^30]: RS 0.747.224.178
+[^20]: Il testo della Convenzione può essere ottenuto a pagamento presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo: www.bipt.be > Arrangement.
+[^21]: Il testo del Manuale può essere ottenuto a pagamento presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo: www.ccr-zkr.org > Documents > Règlements de la CCNR.
+[^22]: RS 0.748.0
+[^23]: Il testo di questo allegato non è pubblicato nella RU. Può essere ottenuto gratuitamente presso l’Ufficio federale dell’aviazione civile all’indirizzo: www.bazl.admin.ch > Spazio professionale > Organizzazione e informazioni di base, o a pagamento presso l’Organizzazione internazionale dell’aviazione civile internazionale (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int).
+[^24]: RS 0.747.363.33
+[^25]: RS 0.784.403.1
+[^26]: RS 0.784.403.1
+[^27]: RS 0.784.403.1
+[^28]: Il testo della Convenzione può essere ottenuto a pagamento presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo: www.bipt.be > Arrangement.
+[^29]: Regolamento (UE) n. 1178/2011 della Commissione, del 3 novembre 2011, che stabilisce i requisiti tecnici e le procedure amministrative relativamente agli equipaggi dell’aviazione civile ai sensi del regolamento (CE) n. 216/2008 del Parlamento europeo e del Consiglio, nella versione vincolante per la Svizzera conformemente al numero 3 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
+[^30]: «Acceptable Means of Compliance»: Mezzi accettabili di conformità stabiliti dall’AESA e modificati da ultimo dalla decisione del 18 marzo 2020, adottata conformemente alle disposizioni di cui al numero 3 dell’allegato all’Accordo del 21 giugno 1999 (RS 0.748.127.192.68) tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo.
+[^31]: RS 784.104
+[^32]: RS 784.101.2
+[^33]: RS 784.101.2
+[^34]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^35]: RS 784.101.2
+[^36]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^37]: RS 510.10
+[^38]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 722).
+[^39]: RS 784.101.2
+[^40]: [RU 2007 1005, 7085; 2008 1913; 2009 5841; 2012 656; 2014 4171; 2015 4425; 2016 119 art. 30 cpv. 3, 179 art. 43 cpv. 2; 2017 4151 all. 4 n. II 13, 5931 all. n. 1]
+[^41]: RS 784.104
+[^42]: RS 0.747.224.178
+[^43]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 613).
