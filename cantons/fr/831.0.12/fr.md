@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.12"
 title: "Verordnung über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.12/versions/7639/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.12/versions/7872/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4398"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les normes de calcul de l'aide matérielle de la loi sur l'aide sociale
 
-du 02.05.2006 (version entrée en vigueur le 01.01.2023)
+du 02.05.2006 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -51,12 +51,12 @@ Arrête:
 
 | Nombre de personnes dans le ménage | Forfait par mois | Echelle d'équivalence: coefficient | Forfait par mois par personne (arrondi) |
 |---|---|---|---|
-| 1 personne | Fr. 997 | 1,00 | Fr. 997 |
-| 2 personnes | Fr. 1'525 | 1,53 | Fr. 763 |
-| 3 personnes | Fr. 1'854 | 1,86 | Fr. 618 |
-| 4 personnes | Fr. 2'134 | 2,14 | Fr. 533 |
-| 5 personnes | Fr. 2'413 | 2,42 | Fr. 483 |
-| par personne supplémentaire | + Fr. 202 |  |  |
+| 1 personne | Fr. 1'015 | 1,00 | Fr. 1'015 |
+| 2 personnes | Fr. 1'554 | 1,53 | Fr. 777 |
+| 3 personnes | Fr. 1'887 | 1,86 | Fr. 629 |
+| 4 personnes | Fr. 2'172 | 2,14 | Fr. 543 |
+| 5 personnes | Fr. 2'455 | 2,42 | Fr. 491 |
+| par personne supplémentaire | + Fr. 206 |  |  |
 
 ###### Art. 3
 
@@ -196,6 +196,17 @@ Arrête:
 | 14.11.2022 | Art. 2 al. 1, Tableau, "5 personnes" / "Forfait par mois" | modifié | 01.01.2023 | 2022_114 |
 | 14.11.2022 | Art. 2 al. 1, Tableau, "5 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 01.01.2023 | 2022_114 |
 | 14.11.2022 | Art. 2 al. 1, Tableau, "par personne supplémentaire" / "Forfait par mois" | modifié | 01.01.2023 | 2022_114 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "1 personne" / "Forfait par mois" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "1 personne" / "Forfait par mois par personne (arrondi)" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "2 personnes" / "Forfait par mois" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "2 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "3 personnes" / "Forfait par mois" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "3 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "4 personnes" / "Forfait par mois" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "4 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "5 personnes" / "Forfait par mois" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "5 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 01.01.2024 | 2023_101 |
+| 20.11.2023 | Art. 2 al. 1, Tableau, "par personne supplémentaire" / "Forfait par mois" | modifié | 01.01.2024 | 2023_101 |
 
 # Tableau des modifications – Par article
 
@@ -205,16 +216,27 @@ Arrête:
 | Art. 2 | modifié | 16.08.2011 | 01.01.2012 | 2011_068 |
 | Art. 2 | modifié | 04.07.2016 | 01.01.2017 | 2016_098 |
 | Art. 2 al. 1, Tableau, "1 personne" / "Forfait par mois" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "1 personne" / "Forfait par mois" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "1 personne" / "Forfait par mois par personne (arrondi)" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "1 personne" / "Forfait par mois par personne (arrondi)" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "2 personnes" / "Forfait par mois" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "2 personnes" / "Forfait par mois" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "2 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "2 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "3 personnes" / "Forfait par mois" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "3 personnes" / "Forfait par mois" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "3 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "3 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "4 personnes" / "Forfait par mois" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "4 personnes" / "Forfait par mois" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "4 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "4 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "5 personnes" / "Forfait par mois" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "5 personnes" / "Forfait par mois" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "5 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "5 personnes" / "Forfait par mois par personne (arrondi)" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 2 al. 1, Tableau, "par personne supplémentaire" / "Forfait par mois" | modifié | 14.11.2022 | 01.01.2023 | 2022_114 |
+| Art. 2 al. 1, Tableau, "par personne supplémentaire" / "Forfait par mois" | modifié | 20.11.2023 | 01.01.2024 | 2023_101 |
 | Art. 3 | modifié | 04.07.2016 | 01.01.2017 | 2016_098 |
 | Art. 4 | modifié | 04.07.2016 | 01.01.2017 | 2016_098 |
 | Art. 6 | abrogé | 23.08.2016 | 01.01.2017 | 2016_104 |
