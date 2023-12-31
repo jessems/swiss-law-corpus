@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222678/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -839,9 +839,9 @@ validées a posteriori par le supérieur hiérarchique.
 Compte des
 heures variables
 
-Art. 61 1 Le solde positif des heures variables ne peut excéder quatre
-semaines de travail au 31 juillet. En cas de dépassement des limites précitées
-à cette date, l'excédent est perdu pour l'intéressé.
+Art. 61 1 Le solde positif des heures variables ne peut excéder deux
+semaines de travail au 30 septembre. En cas de dépassement des limites
+précitées à cette date, l'excédent est perdu pour l'intéressé. 33)
 
 15
 
@@ -849,8 +849,8 @@ semaines de travail au 31 juillet. En cas de dépassement des limites précitée
 
 2 Le solde négatif des heures variables ne peut excéder deux semaines de
 
-travail au 31 juillet. En cas de dépassement des limites précitées à cette date,
-l'excédent est compensé sur les vacances de l'intéressé.
+travail au 30 septembre. En cas de dépassement des limites précitées à cette
+date, l'excédent est compensé sur les vacances de l'intéressé.33)
 3
 
 Pour des raisons particulières, le Service des ressources humaines peut
@@ -868,7 +868,9 @@ congés.
 
 Le solde positif des heures variables peut être utilisé pour des
 
-2 L'employé qui entend obtenir des congés d'un jour ou plus en informe à
+2 L'employé qui entend obtenir des congés d'un jour ou plus en
+
+informe à
 
 l'avance son supérieur hiérarchique.
 3 La période du congé est décidée d'entente entre l'employé et le supérieur
@@ -2819,6 +2821,19 @@ obligatoire au sens de l'article 149a avant l'entrée en vigueur de cette
 disposition peuvent prétendre au remboursement de leurs dépenses à
 compter du 1er août 2022.
 
+Réduction du
+solde des heures
+variables
+
+Art. 177f34) 1 Le solde positif maximal des heures variables au sens de
+l'article 61, alinéa 1, est réduit à trois semaines au 30 septembre 2024, puis à
+deux semaines au 30 septembre 2025. En cas de dépassement des limites
+précitées à ces dates, l'excédent est perdu pour l'intéressé.
+2 L'employé planifie, d'entente avec son supérieur hiérarchique, les modalités
+
+de compensation des heures variables. A défaut de planification, l'employé
+peut être astreint par son supérieur hiérarchique à compenser les heures
+variables, aux conditions fixées par ce dernier.
 Modification de
 l’ordonnance
 scolaire
@@ -2833,17 +2848,17 @@ Article 199
 Abrogé
 Article 204
 Abrogé
+
+50
+
+173.111
+
 Article 206
 Abrogé
 Articles 210 à 212
 Abrogés
 CHAPITRE VI du Titre cinquième (art. 213)
 Abrogés
-
-50
-
-173.111
-
 Modification de
 l’ordonnance sur
 les conditions
@@ -2875,17 +2890,17 @@ Articles 23 à 25
 Abrogés
 Article 26
 …11)
+
+51
+
+173.111
+
 Article 28
 …11)
 Article 29
 …11)
 Article 30
 …11)
-
-51
-
-173.111
-
 Article 32
 Abrogé
 Article 34
@@ -2902,20 +2917,33 @@ Clause
 abrogatoire
 
 Art. 180 Sont abrogés :
+1.
+2.
+3.
+4.
+
+5.
+
+6.
+
 l’ordonnance du 5 juillet 2011 relative à l’autorité de conciliation en
 matière de personnel de l’Etat;
-2. l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
+l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
 naissance ou d'adoption d'un enfant;
-3. l'ordonnance du 18 août 1981 concernant les traitements, les vacances et
+l'ordonnance du 18 août 1981 concernant les traitements, les vacances et
 les fonctions accessoires autorisées du personnel de l'Etat;
-4. la directive du 9 février 1999 relative aux congés payés octroyés aux
+la directive du 9 février 1999 relative aux congés payés octroyés aux
 magistrats, fonctionnaires et employés assumant une charge publique
 autre que celle de parlementaire fédéral ou cantonal;
-5. l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
+l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
 travail de nuit et le travail accompli hors des jours ouvrables par le
 personnel de l’Etat;
-6. l'ordonnance du 1er février 1994 sur les mutations d’agents de
+l'ordonnance du 1er février 1994 sur les mutations d’agents de
 l’administration jurassienne;
+
+52
+
+173.111
 7. les directives du 26 août 2008 concernant l'octroi de congés
 extraordinaires pour l'exercice d'une activité sportive ou pour un congé
 jeunesse;
@@ -2925,11 +2953,6 @@ et de perfectionnement professionnels du personnel de l'Etat;
 création de postes dans l'administration cantonale;
 10. l’ordonnance du 13 septembre 2011 concernant la contribution facultative
 à la coordination des syndicats de la fonction publique;
-1.
-
-52
-
-173.111
 11. l'ordonnance du 1er septembre 1981 portant délégation des compétences
 gouvernementales en matière de démission au chef du Service du
 personnel;
@@ -2953,16 +2976,29 @@ Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
 
 1)
+2)
+3)
+4)
+5)
+6)
+7)
 
 RSJU 173.11
 RSJU 172.111
-3) RSJU 173.51
-4) RSJU 410.252.5
-5) RSJU 555.1
-6) RSJU 173.461.111
-7) RSJU 186.1
-8) RSJU 175.1
-9) RSJU 410.111
+RSJU 173.51
+RSJU 410.252.5
+RSJU 555.1
+RSJU 173.461.111
+RSJU 186.1
+
+53
+
+173.111
+
+8)
+
+RSJU 175.1
+RSJU 410.111
 10) RSJU 413.254
 11) Texte inséré dans ladite ordonnance
 12) Nouvelle teneur selon le ch. I de l'ordonnance du 27 novembre 2012, en vigueur depuis le
@@ -2971,18 +3007,11 @@ vigueur depuis le 1er janvier 2014. Nouvelle teneur selon le ch. I de l'ordonnan
 11 novembre 2014, en vigueur depuis le 1er janvier 2015
 13) Introduit par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
-2)
-
-53
-
-173.111
-14)
-
-Nouvelle teneur selon l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements
+14) Nouvelle teneur selon l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements
 du personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 15) Abrogé par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
-16) Nouvelle teneur selon le ch. I de l'ordonnance du 1 er décembre 2015, en vigueur depuis le
+16) Nouvelle teneur selon le ch. I de l'ordonnance du 1er décembre 2015, en vigueur depuis le
 1er janvier 2016
 17) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le
 1er août 2016
@@ -2997,7 +3026,7 @@ le 15 juillet 2019
 15 juillet 2019
 24) Introduit par le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le 15 juillet 2019
 25) Introduit par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1er août 2019
-26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1er juin
+26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin
 2021
 27) Abrogé par le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin 2021
 28) Nouvelle teneur selon le ch. I de l'ordonnance du 10 mai 2022, en vigueur depuis le
@@ -3009,5 +3038,9 @@ le 15 juillet 2019
 2022
 32) Introduit par le ch. I de l'ordonnance du 15 mars 2022, en vigueur depuis le 1er novembre
 2022
+33) Nouvelle teneur selon le ch. I de l'ordonnance du 29 août 2023, en vigueur depuis le
+1er janvier 2024
+34) Introduit par le ch. I de l'ordonnance du 29 août 2023, en vigueur depuis le 1er janvier 2024
+9)
 
 54
