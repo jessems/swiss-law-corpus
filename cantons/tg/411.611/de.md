@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/2617/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/2731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über Beitragsleistungen an die Schulgemeinden \*
 
 (Beitragsverordnung)
 
-vom 28.09.2010 (Stand 01.01.2023)
+vom 28.09.2010 (Stand 01.01.2024)
 
 # 1. Beiträge an den Besoldungsaufwand
 
@@ -27,7 +27,7 @@ vom 28.09.2010 (Stand 01.01.2023)
 
 <sup>2</sup> Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich fest.
 
-<sup>3</sup> Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19.8 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. \*
+<sup>3</sup> Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19.6 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. \*
 
 ###### § 2 Lektionenfaktor
 
@@ -173,11 +173,13 @@ ABl. 39/2010
 | § 1 Abs. 3 | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 1 Abs. 3 | 15.12.2020 | 01.01.2021 | geändert | 51/2020 |
 | § 1 Abs. 3 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 1 Abs. 3 | 12.12.2023 | 01.01.2024 | geändert | 50/2023 |
 | § 2 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 2 Abs. 2 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
 | § 2 Abs. 2, 2. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 2 Abs. 2, 2. | 11.12.2018 | 01.01.2019 | geändert | 50/2018 |
 | § 2 Abs. 2, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
+| § 2 Abs. 2, 3. | 12.12.2023 | 01.01.2024 | geändert | 50/2023 |
 | § 3 Abs. 1 | 17.12.2019 | 01.01.2020 | geändert | 51/2019 |
 | § 3 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
 | § 4 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | 50/2017 |
