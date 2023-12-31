@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.151"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211424/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2704"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Pflegefinanzierung
 (PFV)
-vom 20. Dezember 2016 (Stand 1. Januar 2022)
+vom 20. Dezember 2016 (Stand 1. Januar 2024)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Gesetz über die Pflegefinanzierung vom 13. Juni 2016 1) und
@@ -78,73 +78,73 @@ Franken je Tag
 
 bis 20
 
-13.60 *
+13.70 *
 
 2
 
 21 - 40
 
-37.80 *
+39.70 *
 
 3
 
 41 - 60
 
-62.70 *
+65.70 *
 
 4
 
 61 - 80
 
-87.50 *
+91.70 *
 
 5
 
 81 - 100
 
-112.30 *
+117.70 *
 
 6
 
 101 - 120
 
-137.10 *
+143.70 *
 
 7
 
 121 - 140
 
-161.90 *
+169.70 *
 
 8
 
 141 - 160
 
-186.80 *
+195.70 *
 
 9
 
 161 - 180
 
-211.60 *
+221.70 *
 
 10
 
 181 - 200
 
-236.40 *
+247.70 *
 
 11
 
 201 - 220
 
-261.20 *
+273.70 *
 
 12
 
 mehr als 220
 
-286.00 *
+299.70 *
 
 Art. 4
 
@@ -165,31 +165,31 @@ Franken je Tag
 
 bis 20
 
-14.30 *
+14.40 *
 
 2
 
 21 - 40
 
-39.70 *
+41.70 *
 
 3
 
 41 - 60
 
-65.80 *
+69.00 *
 
 4
 
 61 - 80
 
-91.90 *
+96.30 *
 
 5
 
 81 - 100
 
-117.90 *
+123.60 *
 
 2
 
@@ -207,43 +207,43 @@ Franken je Tag
 
 101 - 120
 
-144.00 *
+150.90 *
 
 7
 
 121 - 140
 
-170.00 *
+178.20 *
 
 8
 
 141 - 160
 
-196.10 *
+205.50 *
 
 9
 
 161 - 180
 
-222.20 *
+232.80 *
 
 10
 
 181 - 200
 
-248.20 *
+260.10 *
 
 11
 
 201 - 220
 
-274.30 *
+287.40 *
 
 12
 
 mehr als 220
 
-300.30 *
+314.70 *
 
 Art. 5
 
@@ -277,10 +277,10 @@ Die Rechnungen sind wie folgt zu gliedern:
 
 a)
 
-1)
+3)
 
 Beitrag des Krankenversicherers nach der Verordnung des EDI über
-Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung)1);
+Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung)3);
 
 KLV (SR 832.112.31)
 
@@ -371,7 +371,7 @@ Art. 7 Abs. 2 lit. b KLV
 Grundpflege nach Art. 7 Abs. 2 lit. c
 KLV
 
-97.00 *
+100.40 *
 
 2
 
@@ -387,7 +387,7 @@ Art. 7 Abs. 2 lit. b KLV
 Grundpflege nach Art. 7 Abs. 2 lit. c
 KLV
 
-115.90 *
+120.00 *
 
 3
 
@@ -403,20 +403,16 @@ Art. 7 Abs. 2 lit. b KLV
 Grundpflege nach Art. 7 Abs. 2 lit. c
 KLV
 
-77.60 *
+80.30 *
+
+Art. 12a * …
 
 5
 
 833.151
+Art. 13
 
 Ausserrhodische Gesetzessammlung
-
-Art. 12a * Mittel und Gegenstände
-1
-
-Ungedeckte Kosten für Mittel und Gegenstände, die Teil der Pflegeleistung
-bilden, gehen zu Lasten der Gemeinde. Das Amt für Soziales kann Weisungen für eine einheitliche Vergütung erlassen.
-Art. 13
 
 Ermittlung des Pflegebedarfs
 
@@ -460,24 +456,17 @@ a)
 
 b)
 
-1)
+c)
+
+4)
 
 6
 
 Beitrag des Krankenversicherers nach der Verordnung des EDI über
-Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung)1);
+Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung)4);
 Beitrag der versicherten Person:
 1.
 Eigenanteil Pflegekosten;
-
-KLV (SR 832.112.31)
-
-Ausserrhodische Gesetzessammlung
-
-c)
-
-833.151
-
 2.
 Kosten der Hilfe zu Hause;
 3.
@@ -487,6 +476,12 @@ Beitrag der Gemeinde:
 ungedeckte Pflegekosten;
 2.
 allfälliger Beitrag an die Hilfe zu Hause.
+
+KLV (SR 832.112.31)
+
+Ausserrhodische Gesetzessammlung
+
+833.151
 
 3
 
@@ -498,8 +493,7 @@ Kostenrechnung
 
 1
 
-Die Leistungserbringer weisen jährlich die individuellen Kosten für die Pflege zu Hause und für die Hilfe zu Hause aus. Sie führen zu diesem Zweck
-eine standardisierte Kostenrechnung nach den Richtlinien des Spitex Verbands Schweiz («Spitex-Finanzmanual, Handbuch zum standardisierten
+Die Leistungserbringer weisen jährlich die individuellen Kosten für die Pflege zu Hause und für die Hilfe zu Hause aus. Sie führen zu diesem Zweck eine standardisierte Kostenrechnung nach den Richtlinien des Spitex Verbands Schweiz («Spitex-Finanzmanual, Handbuch zum standardisierten
 Rechnungswesen für Spitex-Organisationen»). Diese Pflicht entfällt bei der
 Anwendung von Normansätzen.
 2
@@ -529,19 +523,18 @@ Vollkosten der Pflegeleistungen eines Betriebsjahres, sind die Tarife für Pfleg
 
 Überschreitet die Unterdeckung des Schwankungsfonds den Wert von 10
 Prozent der gesamten Vollkosten für die Pflegeleistungen eines Betriebsjahres, wird der darüber liegende Teil des Defizits aus frei erwirtschafteten Mitteln ausgeglichen.
-
-7
-
-833.151
-
-Ausserrhodische Gesetzessammlung
-
 5
 
 Für die Hilfe zu Hause gilt ein Höchstansatz von Fr. 77.50 je Stunde. Die
 Gemeinde übernimmt im Rahmen dieses Höchstansatzes mindestens 45
 Prozent des in Rechnung gestellten Tarifs.
+
+7
+
+833.151
 Art. 19
+
+Ausserrhodische Gesetzessammlung
 
 Ausbildungsförderung
 
@@ -589,27 +582,28 @@ einzureichen.
 
 V. Kantonale Aufsicht
 Art. 21
-1
 
 (V.)
 
 Amt für Soziales
 
+1
+
 Das Amt für Soziales beaufsichtigt die Pflegefinanzierung und sorgt für ein
 angemessenes Controlling. Es erstattet regelmässig Bericht zuhanden des
 Regierungsrates und der Gemeinden.
+2
+
+Die Leistungserbringer sind verpflichtet, dem Amt für Soziales unentgeltlich
+die notwendigen Daten zur Verfügung zu stellen und alle erforderlichen Auskünfte zu erteilen.
 
 8
 
 Ausserrhodische Gesetzessammlung
 
-833.151
-
-2
-
-Die Leistungserbringer sind verpflichtet, dem Amt für Soziales unentgeltlich
-die notwendigen Daten zur Verfügung zu stellen und alle erforderlichen Auskünfte zu erteilen.
 Art. 22
+
+833.151
 
 Datenveröffentlichung
 
@@ -1413,15 +1407,169 @@ Beschluss
 Inkrafttreten
 01.01.2022
 
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
 Element
 Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "1" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
+
+833.151
 
 Änderung
 geändert
 
-833.151
 Lf. Nr. / Abl.
 1437 / 17.09.2021
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
 
 15
 
@@ -1429,26 +1577,141 @@ Lf. Nr. / Abl.
 
 Ausserrhodische Gesetzessammlung
 
+Beschluss
+26.09.2023
+
+Inkrafttreten
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+26.09.2023
+
+01.01.2024
+
+16
+
+Element
+Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 12 Abs. 1, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 2, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 3, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12a
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+geändert
+
+1492 / 29.09.2023
+
+aufgehoben
+
+1492 / 29.09.2023
+
+Ausserrhodische Gesetzessammlung
+
+833.151
+
 Änderungstabelle - Nach Artikel
 Element
+Art. 3 Abs. 1, Tabelle, "1" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "1" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag"
-
-16
 
 Beschluss
 09.01.2018
@@ -1462,53 +1725,13 @@ geändert
 Lf. Nr. / Abl.
 1351 / 2018, S. 40
 
-09.01.2018
+26.09.2023
 
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
+01.01.2024
 
 geändert
 
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
+1492 / 29.09.2023
 
 09.01.2018
 
@@ -1534,105 +1757,13 @@ geändert
 
 1437 / 17.09.2021
 
-09.01.2018
+26.09.2023
 
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
+01.01.2024
 
 geändert
 
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
-
-Ausserrhodische Gesetzessammlung
-
-Element
-Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag"
-Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag"
-
-833.151
-
-Beschluss
-09.01.2018
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-geändert
-
-Lf. Nr. / Abl.
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
+1492 / 29.09.2023
 
 09.01.2018
 
@@ -1658,53 +1789,13 @@ geändert
 
 1437 / 17.09.2021
 
-09.01.2018
+26.09.2023
 
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
+01.01.2024
 
 geändert
 
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
+1492 / 29.09.2023
 
 09.01.2018
 
@@ -1730,6 +1821,14 @@ geändert
 
 1437 / 17.09.2021
 
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
 09.01.2018
 
 01.01.2018
@@ -1745,61 +1844,53 @@ geändert
 geändert
 
 1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
 
 17
 
 833.151
 Element
-Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
 
 18
 
 Ausserrhodische Gesetzessammlung
 
 Beschluss
-09.01.2018
+14.09.2021
 
 Inkrafttreten
-01.01.2018
+01.01.2022
 
 Änderung
 geändert
 
 Lf. Nr. / Abl.
-1351 / 2018, S. 40
+1437 / 17.09.2021
 
-18.09.2018
+26.09.2023
 
-01.01.2019
+01.01.2024
 
 geändert
 
-1365 / 2018, S. 1292
+1492 / 29.09.2023
 
 09.01.2018
 
@@ -1825,53 +1916,13 @@ geändert
 
 1437 / 17.09.2021
 
-09.01.2018
+26.09.2023
 
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
+01.01.2024
 
 geändert
 
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
+1492 / 29.09.2023
 
 09.01.2018
 
@@ -1897,6 +1948,14 @@ geändert
 
 1437 / 17.09.2021
 
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
 09.01.2018
 
 01.01.2018
@@ -1921,6 +1980,14 @@ geändert
 
 1437 / 17.09.2021
 
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
 09.01.2018
 
 01.01.2018
@@ -1928,40 +1995,73 @@ geändert
 geändert
 
 1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
 
 Ausserrhodische Gesetzessammlung
 
 Element
-Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag"
 
 833.151
 
 Beschluss
-18.09.2018
+09.01.2018
 
 Inkrafttreten
-01.01.2019
+01.01.2018
 
 Änderung
 geändert
 
 Lf. Nr. / Abl.
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
 1365 / 2018, S. 1292
 
 14.09.2021
@@ -1971,6 +2071,14 @@ Lf. Nr. / Abl.
 geändert
 
 1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
 
 09.01.2018
 
@@ -1996,6 +2104,14 @@ geändert
 
 1437 / 17.09.2021
 
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
 09.01.2018
 
 01.01.2018
@@ -2020,6 +2136,14 @@ geändert
 
 1437 / 17.09.2021
 
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
 09.01.2018
 
 01.01.2018
@@ -2036,37 +2160,13 @@ geändert
 
 1365 / 2018, S. 1292
 
-14.09.2021
+26.09.2023
 
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
-
-09.01.2018
-
-01.01.2018
+01.01.2024
 
 geändert
 
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-14.09.2021
-
-01.01.2022
-
-geändert
-
-1437 / 17.09.2021
+1492 / 29.09.2023
 
 09.01.2018
 
@@ -2096,6 +2196,358 @@ geändert
 
 833.151
 Element
+Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
+
+20
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+26.09.2023
+
+Inkrafttreten
+01.01.2024
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
+
+833.151
+
+Beschluss
+18.09.2018
+
+Inkrafttreten
+01.01.2019
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+21
+
+833.151
+Element
+Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
 Art. 12 Abs. 1, Tabelle, "Abklärung,
 Beratung und Koordination nach
 Art. 7 Abs. 2 lit. a
@@ -2107,6 +2559,9 @@ Art. 12 Abs. 1, Tabelle, "Untersuchung und Behandlung nach Art.
 Art. 12 Abs. 1, Tabelle, "Grundpflege
 nach Art. 7 Abs. 2
 lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 1, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
 Art. 12 Abs. 2, Tabelle, "Abklärung,
 Beratung und Koordination nach
 Art. 7 Abs. 2 lit. a
@@ -2115,33 +2570,54 @@ Stunde"
 Art. 12 Abs. 2, Tabelle, "Untersuchung und Behandlung nach Art.
 7 Abs. 2 lit. b KLV"
 / "Franken je Stunde"
-Art. 12 Abs. 2, Tabelle, "Grundpflege
-nach Art. 7 Abs. 2
-lit. c KLV" / "Franken je Stunde"
-Art. 12 Abs. 3, Tabelle, "Abklärung,
-Beratung und Koordination nach
-Art. 7 Abs. 2 lit. a
-KLV" / "Franken je
-Stunde"
-Art. 12 Abs. 3, Tabelle, "Untersuchung und Behandlung nach Art.
-7 Abs. 2 lit. b KLV"
-/ "Franken je Stunde"
 
-20
+22
 
 Ausserrhodische Gesetzessammlung
 
 Beschluss
-22.09.2020
+26.09.2023
 
 Inkrafttreten
-01.01.2021
+01.01.2024
 
 Änderung
 geändert
 
 Lf. Nr. / Abl.
-1421 / 29.01.2021
+1492 / 29.09.2023
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+1437 / 17.09.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
 
 22.09.2020
 
@@ -2167,21 +2643,13 @@ geändert
 
 1421 / 29.01.2021
 
-22.09.2020
+26.09.2023
 
-01.01.2021
-
-geändert
-
-1421 / 29.01.2021
-
-22.09.2020
-
-01.01.2021
+01.01.2024
 
 geändert
 
-1421 / 29.01.2021
+1492 / 29.09.2023
 
 22.09.2020
 
@@ -2202,15 +2670,33 @@ geändert
 Ausserrhodische Gesetzessammlung
 
 Element
-Beschluss
-Art. 12 Abs. 3, Ta- 22.09.2020
-belle, "Grundpflege
+Art. 12 Abs. 2, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 2, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 3, Tabelle, "Abklärung,
+Beratung und Koordination nach
+Art. 7 Abs. 2 lit. a
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 3, Tabelle, "Untersuchung und Behandlung nach Art.
+7 Abs. 2 lit. b KLV"
+/ "Franken je Stunde"
+Art. 12 Abs. 3, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 3, Tabelle, "Grundpflege
 nach Art. 7 Abs. 2
 lit. c KLV" / "Franken je Stunde"
 Art. 12a
-27.11.2018
+Art. 12a
 
 833.151
+
+Beschluss
+22.09.2020
 
 Inkrafttreten
 01.01.2021
@@ -2221,10 +2707,56 @@ geändert
 Lf. Nr. / Abl.
 1421 / 29.01.2021
 
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+26.09.2023
+
+01.01.2024
+
+geändert
+
+1492 / 29.09.2023
+
+27.11.2018
+26.09.2023
+
 01.01.2019
+01.01.2024
 
 eingefügt
+aufgehoben
 
 1370 / 2018, S. 1623
+1492 / 29.09.2023
 
-21
+23
