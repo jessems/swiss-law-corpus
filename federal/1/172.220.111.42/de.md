@@ -4,8 +4,8 @@ sr: "172.220.111.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/655"
 title: "Verordnung vom 5. November 2014 über die Bearbeitung von Personendaten im Intranet und im Extranet des EDA (Web-EDA-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-655-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2014-655-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Bearbeitung von Personendaten im Intranet und im Extrane
 
 (Web-EDA-Verordnung)
 
-vom 5. November 2014 (Stand am 1. September 2023)
+vom 5. November 2014 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -103,7 +103,7 @@ Folgende Personen haben Zugriff auf das Extranet EDA:
 
 <sup>2</sup> Die oder der Anwendungsverantwortliche bildet die Schnittstelle zwischen der Systemadministratorin oder dem Systemadministrator und den Benutzerinnen und Benutzern. Sie oder er ist beim EDA angestellt.
 
-# 3. Abschnitt: Datenschutz und Informatiksicherheit
+# 3. Abschnitt: Datenschutz und Informationssicherheit[^5]
 
 ###### Art. 10 Auskunfts- und Berichtigungsrecht
 
@@ -121,10 +121,10 @@ Folgende Personen haben Zugriff auf das Extranet EDA:
 
 <sup>1</sup>
 
-Die Daten- und die Informatiksicherheit richten sich nach:
+Die Daten- und die Informationssicherheit richten sich nach:[^6]
 
-- a.[^5] der Datenschutzverordnung vom 31. August 2022[^6];
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^7].[^8]
+- a.[^7] der Datenschutzverordnung vom 31. August 2022[^8];
+- b.[^9] der Informationssicherheitsverordnung vom 8. November 2023[^10].[^11]
 
 <sup>2</sup> Das GS EDA erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -132,7 +132,7 @@ Die Daten- und die Informatiksicherheit richten sich nach:
 
 <sup>1</sup> Die Zugriffe auf das Web EDA und die Änderungen im Web EDA werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^9]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^12]
 
 # 4. Abschnitt: Aufbewahrung, Archivierung und Vernichtung der Daten
 
@@ -259,8 +259,11 @@ Zeichenerklärung
 [^2]: SR 172.220.1
 [^3]: Fassung gemäss Anhang 2 Ziff. II 26 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^4]: SR 172.010.59
-[^5]: Fassung gemäss Anhang 2 Ziff. II 26 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^6]: SR 235.11
-[^7]: SR 120.73
-[^8]: Fassung gemäss Anhang Ziff. 8 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^9]: Fassung gemäss Anhang 2 Ziff. II 26 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^5]: Fassung gemäss Anhang 2 Ziff. II 11 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^6]: Fassung gemäss Anhang 2 Ziff. II 11 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^7]: Fassung gemäss Anhang 2 Ziff. II 26 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: SR 235.11
+[^9]: Fassung gemäss Anhang 2 Ziff. II 11 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^10]: SR 128.1
+[^11]: Fassung gemäss Anhang Ziff. 8 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^12]: Fassung gemäss Anhang 2 Ziff. II 26 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).

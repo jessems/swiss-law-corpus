@@ -4,8 +4,8 @@ sr: "172.220.111.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/655"
 title: "Ordinanza del 5 novembre 2014 sull'elaborazione di dati personali nell'Intranet e nell'Extranet del DFAE (Ordinanza Web DFAE)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2014-655-20230901-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2014-655-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’elaborazione di dati personali nell’Intranet e nell’Extr
 
 (Ordinanza Web DFAE)
 
-del 5 novembre 2014 (Stato 1° settembre 2023)
+del 5 novembre 2014 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -105,7 +105,7 @@ Le seguenti persone hanno accesso all’Extranet DFAE:
 
 <sup>2</sup> Il responsabile delle applicazioni funge da interfaccia tra l’amministratore del sistema e gli utenti. Egli è impiegato presso il DFAE.
 
-# Sezione 3: Protezione dei dati e sicurezza informatica
+# Sezione 3: Protezione dei dati e sicurezza delle informazioni[^5]
 
 ###### Art. 10 Diritto d’accesso e diritto di rettifica
 
@@ -123,10 +123,10 @@ Le seguenti persone hanno accesso all’Extranet DFAE:
 
 <sup>1</sup>
 
-La sicurezza dei dati e la sicurezza informatica sono disciplinate:
+La sicurezza dei dati e la sicurezza delle informazioni sono disciplinate:[^6]
 
-- a.[^5] dall’ordinanza del 31 agosto 2022[^6] sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^7] sui ciber-rischi.[^8]
+- a.[^7] dall’ordinanza del 31 agosto 2022[^8] sulla protezione dei dati;
+- b.[^9] dall’ordinanza dell’8 novembre 2023[^10] sulla sicurezza delle informazioni.[^11]
 
 <sup>2</sup> La SG DFAE emana un regolamento per il trattamento dei dati. Quest’ultimo disciplina le misure organizzative e tecniche atte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -134,7 +134,7 @@ La sicurezza dei dati e la sicurezza informatica sono disciplinate:
 
 <sup>1</sup> Gli accessi al Web DFAE e le modifiche nel Web DFAE sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^9]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^12]
 
 # Sezione 4: Conservazione, archiviazione e distruzione dei dati
 
@@ -256,8 +256,11 @@ LegendaA Servizi di elenchi UFIT (ripresa automatica)B Attribuzione automatica d
 [^2]: RS 172.220.1
 [^3]: Nuovo testo giusta l’all. 2 n. II 26 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^4]: RS 172.010.59
-[^5]: Nuovo testo giusta l’all. 2 n. II 26 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^6]: RS 235.11
-[^7]: RS 120.73
-[^8]: Nuovo testo giusta l’all. n. 8 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^9]: Nuovo testo giusta l’all. 2 n. II 26 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: Nuovo testo giusta l’all. 2 n. II 11 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^6]: Nuovo testo giusta l’all. 2 n. II 11 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^7]: Nuovo testo giusta l’all. 2 n. II 26 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^8]: RS 235.11
+[^9]: Nuovo testo giusta l’all. 2 n. II 11 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^10]: RS 128.1
+[^11]: Nuovo testo giusta l’all. n. 8 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^12]: Nuovo testo giusta l’all. 2 n. II 26 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).

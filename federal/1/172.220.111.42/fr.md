@@ -4,8 +4,8 @@ sr: "172.220.111.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/655"
 title: "Ordonnance du 5 novembre 2014 sur le traitement des données personnelles sur l'Intranet et l'Extranet du DFAE (Ordonnance Web-DFAE)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2014-655-20230901-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-655-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le traitement des données personnelles sur l’Intranet et l�
 
 (Ordonnance Web-DFAE)
 
-du 5 novembre 2014 (État le 1<sup>er</sup> septembre 2023)
+du 5 novembre 2014 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -103,7 +103,7 @@ Les personnes suivantes ont accès à l’Extranet du DFAE:
 
 <sup>2</sup> Le responsable des applications joue le rôle d’interface entre l’administrateur système et l’utilisateur. Il est employé du DFAE.
 
-# Section 3 Protection des données et sécurité informatique
+# Section 3 Protection des données et sécurité de l’information[^5]
 
 ###### Art. 10 Droit d’accès et droit de rectification
 
@@ -121,10 +121,10 @@ Les personnes suivantes ont accès à l’Extranet du DFAE:
 
 <sup>1</sup>
 
-La sécurité des données et la sécurité informatique sont régies par:
+La sécurité des données et la sécurité de l’information sont régies par:[^6]
 
-- a.[^5] l’ordonnance du 31 août 2022 sur la protection des données[^6];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^7].[^8]
+- a.[^7] l’ordonnance du 31 août 2022 sur la protection des données[^8];
+- b.[^9] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^10].
 
 <sup>2</sup> Le SG-DFAE édicte un règlement relatif au traitement des données qui définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -132,7 +132,7 @@ La sécurité des données et la sécurité informatique sont régies par:
 
 <sup>1</sup> Les accès au Web-DFAE et les modifications apportées sont journalisés en continu.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^9]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^11]
 
 # Section 4 Conservation, archivage et destruction des données
 
@@ -262,8 +262,10 @@ D Saisie manuelle des données personnelles (obligatoire)
 [^2]: RS 172.220.1
 [^3]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^4]: RS 172.010.59
-[^5]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^6]: RS 235.11
-[^7]: RS 120.73
-[^8]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^9]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 11 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 11 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^8]: RS 235.11
+[^9]: Nouvelle teneur selon l’annexe 2 ch. II 11 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^10]: RS 128.1
+[^11]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
