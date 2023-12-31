@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2023-11-22"
-source: "https://www.lexfind.ch/tolv/232920/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 novembre 2023
+Dernières modifications au 1er janvier 2024
 
 Règlement sur les commissions
 officielles
@@ -40,17 +40,15 @@ c) la commission consultative en matière de protection des données, de transpa
 publiques.(53)
 Art. 2(44) Département des finances, des ressources humaines et des affaires extérieures (70)
 Dépendent du département des finances, des ressources humaines et des affaires extérieures :(70)
-a) la commission permanente chargée de proposer les coefficients applicables aux chiffres d'affaires des
-différents groupes professionnels;
-b) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs;
-c) la commission consultative en matière d'impôt à la source;
-d) le conseil de la statistique cantonale;
-e) la commission consultative de l'égalité entre femmes et hommes;
-f) la commission consultative sur les violences domestiques;
-g) la commission consultative sur les thématiques liées à l'orientation sexuelle, l'identité de genre, l'expression
-de genre et les caractéristiques sexuelles;(54)
-h) la commission consultative de la solidarité internationale;(53)
-i) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire. (70)
+a) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs; (73)
+b) la commission consultative en matière d'impôt à la source;(73)
+c) le conseil de la statistique cantonale;(73)
+d) la commission consultative de l'égalité entre femmes et hommes; (73)
+e) la commission consultative sur les violences domestiques;(73)
+f) la commission consultative sur les thématiques liées à l'orientation sexuelle, l'identité de genre, l'expression
+de genre et les caractéristiques sexuelles;(73)
+g) la commission consultative de la solidarité internationale;(73)
+h) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire. (73)
 Art. 3(44) Département de l’instruction publique, de la formation et de la jeunesse
 Dépendent du département de l’instruction publique, de la formation et de la jeunesse :
 a) la commission consultative de l'école et de la formation;(71)
@@ -68,11 +66,11 @@ l) la commission de formation professionnelle technique;
 m) la commission d'examen pour l'obtention du brevet professionnel de clerc;
 n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité; (59)
 o) la commission pluridisciplinaire de recommandation sur les mesures de pédagogie spécialisée. (60)
+Art. 4(70) Département des institutions et du numérique
+Dépendent du département des institutions et du numérique :
 Source SILGENEVE PUBLIC, 1
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-Art. 4(70) Département des institutions et du numérique
-Dépendent du département des institutions et du numérique :
 a) l’instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
 b) la commission consultative de sécurité municipale;
 c) la commission d'évaluation de la dangerosité;
@@ -129,15 +127,13 @@ cc) la commission technique des arbres;
 dd) la commission consultative de la diversité biologique;
 ee) la commission consultative instituée par l’article 37 de la loi sur la faune;
 ff) la commission consultative instituée par le règlement sur la passation des marchés publics. (70)
-Art. 6(70)
-
-Département de la santé et des mobilités
-Source SILGENEVE PUBLIC, 2
-
-rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+Art. 6(70) Département de la santé et des mobilités
 Dépendent du département de la santé et des mobilités :
 a) la commission consultative en matière de planification hospitalière;
 b) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;
+Source SILGENEVE PUBLIC, 2
+
+rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 c) la commission de coordination du réseau de soins;
 d) la commission consultative en matière d'addictions;
 e) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
@@ -197,13 +193,14 @@ Procédure en général
 informations requises par la loi. Un curriculum vitae doit permettre à l’autorité d’apprécier les compétences de
 la personne candidate. Sauf si elle est membre du personnel de l’administration cantonale, la personne
 candidate adresse également un extrait de casier judiciaire à l’autorité compétente. (70)
+3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
+défaut, la candidature est radiée.
+
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
-
-défaut, la candidature est radiée.
 4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
+
 issues des milieux professionnels ou associatifs, l’entité concernée propose son ou ses représentants au sein
 de la commission.
 5 Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes,
@@ -262,11 +259,12 @@ suivante.
 fixée.
 3 La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des
 pièces nécessaires.
+Art. 18A(52) Recours à la vidéoconférence
 Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-Art. 18A(52) Recours à la vidéoconférence
 1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres de la commission y
+
 consentent ou que de justes motifs le commandent, notamment en cas d’urgence ou d’épidémie.
 2 Le président apprécie l’existence de justes motifs.
 Art. 19
@@ -353,8 +351,13 @@ mesures de pédagogie spécialisée représentant une organisation se vouant sta
 droits des personnes à besoin éducatif particulier ou handicapées, en application de l'article 22, alinéa 4, lettre
 f, du règlement sur la pédagogie spécialisée, du 23 juin 2021, est rémunéré à raison de 80 francs pour chaque
 heure d'étude de dossiers et de séance.(67)
-13 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée. (67)
+13 En dérogation à l'alinéa 2, les membres de la commission cantonale d'indication sont rémunérés à raison de
+125 francs par heure. La présidence peut être rémunérée sur la base d'un mandat. Si la présidence est confiée
+à une personne membre du personnel de l'administration cantonale, le département compétent indemnise le
+département auquel la personne est rattachée par voie de convention pro rata temporis sur la base de son
+traitement.(72)
+14 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
+commission au secrétariat général du département auquel la commission est rattachée.(72)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -364,7 +367,7 @@ base d’un décompte détaillé dûment établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect
 du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 13. (67)
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 14.(72)
 Art. 26
 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont
@@ -381,18 +384,19 @@ personnel de l'administration cantonale, du 21 février 2007, s’applique par a
 remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à
-l’article 24, alinéa 13.(67)
+l’article 24, alinéa 14.(72)
 Art. 29
+
 Membres de la fonction publique
+Source SILGENEVE PUBLIC, 6
+
+rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité
 accessoire sont applicables.
 Art. 30
 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui
 perçoit une aide financière ou une indemnité au sens de la loi sur les indemnités et les aides financières, du
-Source SILGENEVE PUBLIC, 6
-
-rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus
 de l’institution ou dépasse 100 000 francs.
 
@@ -452,12 +456,6 @@ a. : 6/k (d. : 6/l-w >> 6/k-v)
 4. n. : 3/y
 5. a. : 4/j, 4/k
 6. n. : 8/t; n.t. : 8/s
-7. a. : 4/v
-8. a. : 4/w
-9. n. : (d. : 24/6 >> 24/7) 24/6
-10. n. : 3/z
-11. n. : 6/w, 6/x, 6/y, 6/z;
-n.t. : 4 (note), 4 phr. 1, 5 (note), 5 phr. 1,
 
 Date
 d'adoption
@@ -480,23 +478,19 @@ vigueur
 12.01.2011
 06.04.2011
 15.06.2011
-21.09.2011
-22.02.2012
-28.03.2012
-09.05.2012
-29.06.2012
 
 20.01.2011
 14.04.2011
 23.06.2011
-29.09.2011
-29.02.2012
-04.04.2012
-15.05.2012
-07.07.2012
 Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+7. a. : 4/v
+8. a. : 4/w
+9. n. : (d. : 24/6 >> 24/7) 24/6
+10. n. : 3/z
+11. n. : 6/w, 6/x, 6/y, 6/z;
+n.t. : 4 (note), 4 phr. 1, 5 (note), 5 phr. 1,
 6 (note), 6 phr. 1;
 a. : 4/x, 4/y, 4/z, 4/aa
 12. n. : 4/ff, 4/gg, 4/hh, 4/ii, 4/jj;
@@ -546,12 +540,18 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 49. n.t. : 4, 7
 50. n. : 2/g
 51. n. : 4/rr
-52. n. : 18A, 22A
-53. n. : 1/c, 2/h; a. : 1 (d. : 8A >> 1)
-54. n.t. : 2/g
-55. n.t. : 8/k
-56. n.t. : 4/ee
-57. n.t. : 4/ff
+
+21.09.2011
+22.02.2012
+28.03.2012
+09.05.2012
+29.06.2012
+
+29.09.2011
+29.02.2012
+04.04.2012
+15.05.2012
+07.07.2012
 
 21.08.2012
 
@@ -644,25 +644,19 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 08.05.2019
 21.08.2019
 15.01.2020
-30.09.2020
-14.10.2020
-25.11.2020
-03.03.2021
-10.03.2021
-10.03.2021
 
 11.05.2019
 28.08.2019
 18.01.2020
-06.10.2020
-17.10.2020
-02.12.2020
-10.03.2021
-17.03.2021
-27.03.2021
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+52. n. : 18A, 22A
+53. n. : 1/c, 2/h; a. : 1 (d. : 8A >> 1)
+54. n.t. : 2/g
+55. n.t. : 8/k
+56. n.t. : 4/ee
+57. n.t. : 4/ff
 58. n. : 7/c, 7/d, 7/e, 7/f, 7/g, 7/h, 7/i, 7/j, 7/k;
 n.t. : 4 (note), 4 phr. 1, 7 (note), 7 phr. 1;
 a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
@@ -683,9 +677,24 @@ n.t. : 25/4, 28/3
 n.t. : 2 (note), 2 phr. 1, 4, 6, 9/2, 33;
 a. : 8/d (d. : 8/e-k >> 8/d-j), 31/2
 71. n.t. : 3/a
+72. n. : (d. : 24/13 >> 24/14) 24/13;
+n.t. : 25/4, 28/3
+73. a. : 2/a (d. : 2/b-i >> 2/a-h)
 
+30.09.2020
+14.10.2020
+25.11.2020
+03.03.2021
+10.03.2021
+10.03.2021
 30.04.2021
 
+06.10.2020
+17.10.2020
+02.12.2020
+10.03.2021
+17.03.2021
+27.03.2021
 30.04.2021
 
 09.06.2021
@@ -717,7 +726,13 @@ a. : 8/d (d. : 8/e-k >> 8/d-j), 31/2
 05.07.2023
 
 15.11.2023
+22.11.2023
 
 22.11.2023
+01.01.2024
+
+20.12.2023
+
+01.01.2024
 
 Source SILGENEVE PUBLIC, 9
