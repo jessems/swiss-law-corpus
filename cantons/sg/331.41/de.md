@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/230012/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 20. Juni 2017 (Stand 1. März 2023)
+vom 20. Juni 2017 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
-in Ausführung von Art. 39 Abs. 1 Bst. d und e des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 1 und von Art. 4 Bst. b und c sowie Art. 6 bis
-20 des Gesetzes über die Spitalplanung und -finanzierung vom 31. Januar 2012 2
+in Ausführung von Art. 39 Abs. 1 Bst. d und e des Bundesgesetzes über die Krankenversicherung vom 18. März 19941 und von Art. 4 Bst. b und c sowie Art. 6 bis
+20 des Gesetzes über die Spitalplanung und -finanzierung vom 31. Januar 20122
 als Beschluss:3
 Art. 1
 
@@ -65,9 +65,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -103,6 +105,7 @@ Vollzugsbeginn
 2022-027
 2022-058
 2023-018
+2023-059
 2019-023
 2021-023
 
@@ -114,6 +117,7 @@ Vollzugsbeginn
 22.03.2022
 15.11.2022
 28.02.2023
+29.08.2023
 18.12.2018
 15.12.2020
 
@@ -125,6 +129,7 @@ Vollzugsbeginn
 01.04.2022
 01.01.2023
 01.03.2023
+01.01.2024
 01.01.2019
 01.01.2021
 
@@ -176,15 +181,18 @@ Anhang 2
 22.03.2022
 15.11.2022
 28.02.2023
+29.08.2023
 
 01.01.2022
 01.01.2022
 01.04.2022
 01.01.2023
 01.03.2023
+01.01.2024
 
 Anhang 1
 Anhang 2
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -206,6 +214,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-008
@@ -222,10 +231,11 @@ nGS-Fundstelle
 2022-027
 2022-058
 2023-018
+2023-059
 
 1
 
-Geändert durch X. Nachtrag vom 28. Februar 2023, nGS 2023-018.
+Geändert durch XI. Nachtrag vom 29. August 2023, nGS 2023-059.
 
 Hals-NasenOhren
 
@@ -1524,7 +1534,7 @@ sind auf der Homepage der Schweizerischen Konferenz der kantonalen Gesundheitsdi
 
 Legende zur Tabelle
 Leistungsauftrag gültig bis Ende 2018
-Leistungsauftrag gültig bis 31. Dezember 2023
+Leistungsauftrag gültig bis 31. März 2024
 a)	Leistungsauftrag beschränkt auf Fälle, die keine Intensivpflegestation benötigen. Eine temporäre Beatmung durch die
 Überwachungsstation muss gewährleistet werden können.
 b)
