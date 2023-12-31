@@ -3,106 +3,87 @@ jurisdiction: "SH"
 number: "641.110"
 title: "Dekret betreffend die Organisation des Steuerwesens"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/73074/de"
+version: "2024-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.110/versions/1449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14456"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.110
 
-Dekret
-betreffend
-die Organisation des Steuerwesens
-vom 27. November 2000
+Dekret betreffend die Organisation des Steuerwesens
+
+Vom 27.11.2000 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Schaffhausen,
+
 gestützt auf Art. 122 Abs. 2, 140 und 172 Abs. 2 des Gesetzes über die direkten Steuern vom 20. März 2000 (StG),
+
 beschliesst:
-§ 1
-Die kantonale Steuerverwaltung vollzieht das Gesetz über die di- Kantonale
-rekten Steuern, soweit in den nachfolgenden Bestimmungen keine Steuerverwaltung
-besonderen Zuständigkeiten festgelegt werden.
-§ 2
-1
-Aufgaben der
-Der Gemeinde kommen folgende Aufgaben zu:
-Gemeinde
-a) Führung des Steuerkatasters;
-b) Vorbereitung der Steuerveranlagung;
-c) Erstattung der vorgeschriebenen Meldungen;
-d) Bezug der Gemeindesteuern für die natürlichen Personen;
-e) Bezug der Kantonssteuern für die natürlichen Personen;
-f) Bezug der Personalsteuer durch die Wohnortsgemeinde der
-steuerpflichtigen Person.
-2 Die Gemeinde erfüllt ihre Aufgaben durch die Gemeindesteuerverwaltung.
-3
-Eine Zusammenarbeit zwischen den Gemeinden oder mit dem
-Kanton gemäss den Bestimmungen des Gemeindegesetzes bleibt
-vorbehalten.
 
-Amtsblatt 2000, S. 1731.
-Schaffhauser Rechtsbuch 1997
+###### § 1 Kantonale Steuerverwaltung
 
-1/2011
+<sup>1</sup> Die kantonale Steuerverwaltung vollzieht das Gesetz über die direkten Steuern, soweit in den nachfolgenden Bestimmungen keine besonderen Zuständigkeiten festgelegt werden.
 
-1
+###### § 2 Aufgaben der Gemeinde
 
-641.110
+<sup>1</sup> Der Gemeinde kommen folgende Aufgaben zu:
 
-D betreffend Organisation des Steuerwesens
+- a) Führung des Steuerkatasters
+- b) Vorbereitung der Steuerveranlagung
+- c) Erstattung der vorgeschriebenen Meldungen
+- d) Bezug der Gemeindesteuern für die natürlichen Personen
+- e) Bezug der Kantonssteuern für die natürlichen Personen
+- f) Bezug der Personalsteuer durch die Wohnortsgemeinde der steuerpflichtigen Person
 
-Leitung der
-Gemeindesteuerverwaltung
+<sup>2</sup> Die Gemeinde erfüllt ihre Aufgaben durch die Gemeindesteuerverwaltung.
 
-Die Leitung der Gemeindesteuerverwaltung wird durch den Gemeinderat gewählt.
-2 Wählbar ist jede Person, die aufgrund ihrer Ausbildung oder ihrer
-bisherigen beruflichen Tätigkeit als fachlich geeignet erscheint und
-zu deren Wahl das zuständige Departement seine Zustimmung gegeben hat.
-3 Das zuständige Departement kann die Abberufung beantragen,
-wenn sich die Leitung der Gemeindesteuerverwaltung als unfähig
-erweist oder sie trotz Mahnung ihre Pflichten vernachlässigt.
+<sup>3</sup> Eine Zusammenarbeit zwischen den Gemeinden oder mit dem Kanton gemäss den Bestimmungen des Gemeindegesetzes bleibt vorbehalten.
 
-§ 3
-1
+###### § 3 Leitung der Gemeindesteuerverwaltung
 
-§ 4
-Elektronische
-Datenverarbeitung
+<sup>1</sup> Die Leitung der Gemeindesteuerverwaltung wird durch den Gemeinderat gewählt.
 
-1 Die Gemeindesteuerverwaltung bedient sich zur Erfüllung ihrer
-Aufgaben der elektronischen Datenverarbeitung.
-2 Sie ist verpflichtet, die von der kantonalen Steuerverwaltung festgelegten Anwenderprogramme gegen entsprechende Kostenbeteiligung zu verwenden.
+<sup>2</sup> Wählbar ist jede Person, die aufgrund ihrer Ausbildung oder ihrer bisherigen beruflichen Tätigkeit als fachlich geeignet erscheint und zu deren Wahl das zuständige Departement seine Zustimmung gegeben hat.
 
-§ 5
-Übergangsbestimmung
+<sup>3</sup> Das zuständige Departement kann die Abberufung beantragen, wenn sich die Leitung der Gemeindesteuerverwaltung als unfähig erweist oder sie trotz Mahnung ihre Pflichten vernachlässigt.
 
-Steuerkatasterführerinnen und -führer, die beim Inkrafttreten dieses Dekretes im Amt sind, gelten als in ihrem Amt bestätigt und mit
-der Leitung der Gemeindesteuerverwaltung im Sinne von § 3 betraut.
-2
-Die Übernahme der Anwenderprogramme hat bis spätestens 1.
-Januar 2002 zu erfolgen.
-1
+###### § 4 Elektronische Datenverarbeitung
 
-§ 6
-Aufhebung
-bisherigen
-Rechts
+<sup>1</sup> Die Gemeindesteuerverwaltung bedient sich zur Erfüllung ihrer Aufgaben der elektronischen Datenverarbeitung.
 
-Das Dekret betreffend den Bezug der Steuern der juristischen Personen vom 19. Dezember 1994 wird aufgehoben.
-§ 7
+<sup>2</sup> Sie ist verpflichtet, die von der kantonalen Steuerverwaltung festgelegten Anwenderprogramme zu verwenden. \*
 
-Inkrafttreten
+###### § 5 Übergangsbestimmung
 
-Dieses Dekret tritt auf den 1. Januar 2001 in Kraft.
-1)
-Es ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-1
-2
+<sup>1</sup> Steuerkatasterführerinnen und ‑führer, die beim Inkrafttreten dieses Dekretes im Amt sind, gelten als in ihrem Amt bestätigt und mit der Leitung der Gemeindesteuerverwaltung im Sinne von § 3 betraut.
 
-Fussnoten:
-1) Amtsblatt 2000, S. 1731.
+<sup>2</sup> Die Übernahme der Anwenderprogramme hat bis spätestens 1. Januar 2002 zu erfolgen.
 
-2
+###### § 6 Aufhebung bisherigen Rechts
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Das Dekret betreffend den Bezug der Steuern der juristischen Personen vom 19. Dezember 1994 wird aufgehoben.
+
+###### § 7 Inkrafttreten
+
+<sup>1</sup> Dieses Dekret tritt auf den 1. Januar 2001 in Kraft.
+
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2000, S. 1731
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.11.2000 | 01.01.2001 | Erlass | Erstfassung | Abl. 2000, S. 1731 |
+| 25.09.2023 | 01.01.2024 | § 4 Abs. 2 | geändert | Abl. 2023, S. 1681, 12.01.2024, S. 12 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.11.2000 | 01.01.2001 | Erstfassung | Abl. 2000, S. 1731 |
+| § 4 Abs. 2 | 25.09.2023 | 01.01.2024 | geändert | Abl. 2023, S. 1681, 12.01.2024, S. 12 |
+
+[^1]: Amtsblatt 2000, S. 1731.
