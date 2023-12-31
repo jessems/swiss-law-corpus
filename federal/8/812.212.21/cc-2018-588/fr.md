@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordonnance du 21 septembre 2018 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230901-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les médicaments
 
 (OMéd)
 
-du 21 septembre 2018 (État le 1<sup>er</sup> septembre 2023)
+du 21 septembre 2018 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -755,7 +755,7 @@ Les effets indésirables ci-après doivent être déclarés dans les délais sui
   15 jours:
   - 1. tout effet indésirable grave,
   - 2. tout effet indésirable connu ou jusque-là inconnu devenant fréquent;
-- b. 60 jours : tout effet indésirable mineur, jusque-là inconnu.
+- b. 60 jours: tout effet indésirable mineur, jusque-là inconnu.
 
 <sup>2</sup>
 
@@ -959,9 +959,16 @@ Swissmedic peut préciser les exigences techniques et les modalités nécessaire
 
 <sup>3</sup> Pour l’exécution des dispositions concernant des médicaments contenant des OGM, la collaboration est régie par l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^42].
 
-###### Art. 82 Communication de données
+###### Art. 82[^43] Communication de données
 
-Swissmedic communique sur demande à l’OFSP des données sur les risques liés aux vaccins. Lesdites données ne doivent pas contenir de données sensibles.
+<sup>1</sup>
+
+Swissmedic communique sur demande à l’OFSP:
+
+- a. les données sur les risques liés aux vaccins;
+- b. les données relatives aux médicaments, dans la mesure où elles sont nécessaires à l’exécution de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^44] et de ses dispositions d’exécution.
+
+<sup>2</sup> Les données visées à l’al. 1 ne doivent pas contenir de données sensibles.
 
 ## Section 2 Abrogation et modification d’autres actes, dispositions transitoires
 
@@ -997,7 +1004,7 @@ L’exclusivité des données prévue à l’art. 11*b* LPTh est octroyée uniqu
 
 ###### Art. 89 Droguistes sans diplôme fédéral
 
-Les droguistes non titulaires d’un diplôme fédéral qui, au 1<sup>er</sup> janvier 2019, étaient habilités à remettre des médicaments de la catégorie de remise D en vertu de l’art. 44*c* de l’ordonnance du 17 octobre 2001 sur les médicaments[^43] peuvent remettre ces médicaments jusqu’au 1<sup>er</sup> janvier 2024.
+Les droguistes non titulaires d’un diplôme fédéral qui, au 1<sup>er</sup> janvier 2019, étaient habilités à remettre des médicaments de la catégorie de remise D en vertu de l’art. 44*c* de l’ordonnance du 17 octobre 2001 sur les médicaments[^45] peuvent remettre ces médicaments jusqu’au 1<sup>er</sup> janvier 2024.
 
 ## Section 3 Entrée en vigueur
 
@@ -1055,7 +1062,7 @@ Annexe 2
 
 (art. 45, al. 2)
 
-# Indications et médicaments visés à l’art. 45, al. 1, let. a<sup>[^44]</sup>
+# Indications et médicaments visés à l’art. 45, al. 1, let. a<sup>[^46]</sup>
 
 Annexe 3
 
@@ -1065,16 +1072,16 @@ Annexe 3
 
 - 1.
   Les directives suivantes s’appliquent en tant que règles de bonnes pratiques de vigilance dans le domaine des médicaments à usage humain:
-  - a. pour le plan de gestion des risques : ligne directrice E2E de la Conférence internationale sur l’harmonisation (ICH) dans sa version du 18 novembre 2004[^45], directive de l’EMA du 31 mars 2017 (*Guideline on good pharmacovigilance practices* [GVP] – Module V.A und V.B, EMA/838713/2011 Rev 2)[^46];
-  - b. pour le rapport périodique sur la sécurité du médicament et le rapport bénéfice-risque: ligne directrice E2C (R2) de l’ICH dans sa version du 17 décembre 2012[^47];
-  - c. pour les déclarations d’effets indésirables présumés d’un médicament: ligne directrice E2B (R2) de l’ICH dans sa version du 5 février 2001[^48], ligne directrice E2B (R3) de l’ICH dans sa version du 10 novembre 2016[^49], ligne directrice E2D de l’ICH dans sa version du 1<sup>er</sup> novembre 2003[^50];
-  - d. pour le système de déclaration: la directive de l’EMA du 2 juillet 2012[^51] (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
-  - e. pour la pharmacovigilance: directive de la Food and Drug Administration (FDA) de mars 2005 (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment)[^52].
+  - a. pour le plan de gestion des risques: ligne directrice E2E de la Conférence internationale sur l’harmonisation (ICH) dans sa version du 18 novembre 2004[^47], directive de l’EMA du 31 mars 2017 (*Guideline on good pharmacovigilance practices* [GVP] – Module V.A und V.B, EMA/838713/2011 Rev 2)[^48];
+  - b. pour le rapport périodique sur la sécurité du médicament et le rapport bénéfice-risque: ligne directrice E2C (R2) de l’ICH dans sa version du 17 décembre 2012[^49];
+  - c. pour les déclarations d’effets indésirables présumés d’un médicament: ligne directrice E2B (R2) de l’ICH dans sa version du 5 février 2001[^50], ligne directrice E2B (R3) de l’ICH dans sa version du 10 novembre 2016[^51], ligne directrice E2D de l’ICH dans sa version du 1<sup>er</sup> novembre 2003[^52];
+  - d. pour le système de déclaration: la directive de l’EMA du 2 juillet 2012[^53] (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
+  - e. pour la pharmacovigilance: directive de la Food and Drug Administration (FDA) de mars 2005 (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment)[^54].
 - 2.
   Les directives suivantes s’appliquent en tant que règles de bonnes pratiques de vigilance dans le domaine des médicaments vétérinaires:
-  - a. pour le rapport périodique sur la sécurité du médicament: ligne directrice VICH GL29 (Pharmacovigilance) de la Conférence internationale sur l’harmonisation dans le domaine des médicaments vétérinaires (VICH) dans sa version de juin 2006[^53];
-  - a<sup>bis</sup>. pour le rapport périodique sur la sécurité des médicaments vétérinaires sous forme d’un rapport annuel: règlement d’exécution (UE) 2021/1281[^54];
-  - b. pour la pharmacovigilance: ligne directrice VICH GL 24 (Pharmocovigilance) de la VICH dans sa version d’octobre 2007[^55].
+  - a. pour le rapport périodique sur la sécurité du médicament: ligne directrice VICH GL29 (Pharmacovigilance) de la Conférence internationale sur l’harmonisation dans le domaine des médicaments vétérinaires (VICH) dans sa version de juin 2006[^55];
+  - a<sup>bis</sup>. pour le rapport périodique sur la sécurité des médicaments vétérinaires sous forme d’un rapport annuel: règlement d’exécution (UE) 2021/1281[^56];
+  - b. pour la pharmacovigilance: ligne directrice VICH GL 24 (Pharmocovigilance) de la VICH dans sa version d’octobre 2007[^57].
 
 Annexe 4
 
@@ -1137,15 +1144,15 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 17 octobre 2001 sur les médicaments[^56];
-- 2. l’ordonnance du 28 septembre 2001 sur le personnel de l’Institut suisse des produits thérapeutiques[^57];
-- 3. l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques[^58].
+- 1. l’ordonnance du 17 octobre 2001 sur les médicaments[^58];
+- 2. l’ordonnance du 28 septembre 2001 sur le personnel de l’Institut suisse des produits thérapeutiques[^59];
+- 3. l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques[^60].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^59]
+…[^61]
 
 [^1]: RS 812.21
 [^2]: RS 814.01
@@ -1189,20 +1196,22 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^40]: Abrogé par l’annexe ch. 2 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
 [^41]: EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de l’EMA à l’adresse: www.ema.europa.eu.
 [^42]: RS 814.911
-[^43]: Dans la teneur du RO 2004 4037.
-[^44]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/230 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^45]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^46]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^43]: Nouvelle teneur selon le ch. III de l’O du 22 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 570).
+[^44]: RS 832.10
+[^45]: Dans la teneur du RO 2004 4037.
+[^46]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/230 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^47]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^48]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^49]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^50]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^51]: Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^52]: Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^53]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^54]: Règlement d’exécution (UE) 2021/1281 de la Commission du 2 août 2021 portant modalités d’application du règlement (UE) 2019/6 du Parlement européen et du Conseil en ce qui concerne les bonnes pratiques de pharmacovigilance et le format, le contenu et le résumé du dossier permanent du système de pharmacovigilance pour les médicaments vétérinaires; version du JO L 279 du 3.8.2021, p. 15.
+[^51]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^52]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^53]: Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^54]: Le texte de la directive peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^55]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
-[^56]: [RO 2001 3420; 2004 4037 I 3, 4057; 2005 2695 II 6; 2007 1961; 2008 4377; 2009 2643; 2010 1295 I 3439, 3863, 4039 I; 2016 277, 1171 I 4; 2017 2787 I II]
-[^57]: [RO 2001 3010; 2006 4705 II 79; 2007 2235; 2008 1919 I; 2015 5019 I 3]
-[^58]: [RO 2001 3025]
-[^59]: Les mod. peuvent être consultées au RO 2018 3577.
+[^56]: Règlement d’exécution (UE) 2021/1281 de la Commission du 2 août 2021 portant modalités d’application du règlement (UE) 2019/6 du Parlement européen et du Conseil en ce qui concerne les bonnes pratiques de pharmacovigilance et le format, le contenu et le résumé du dossier permanent du système de pharmacovigilance pour les médicaments vétérinaires; version du JO L 279 du 3.8.2021, p. 15.
+[^57]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
+[^58]: [RO 2001 3420; 2004 4037 I 3, 4057; 2005 2695 II 6; 2007 1961; 2008 4377; 2009 2643; 2010 1295 I 3439, 3863, 4039 I; 2016 277, 1171 I 4; 2017 2787 I II]
+[^59]: [RO 2001 3010; 2006 4705 II 79; 2007 2235; 2008 1919 I; 2015 5019 I 3]
+[^60]: [RO 2001 3025]
+[^61]: Les mod. peuvent être consultées au RO 2018 3577.
