@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "110.1"
 title: "Gesetz über die kantonale Statistik"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/213861/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5981"
 format: "pdf"
 ---
 
 110.1
 Loi sur la statistique cantonale (LStat)
-du 07.02.2006 (version entrée en vigueur le 01.01.2011)
+du 07.02.2006 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 12 et 88 al. 1 de la Constitution du canton de Fribourg du 16
@@ -110,8 +110,7 @@ Art. 5
 Principes de collecte des données
 1
 La collecte des données respecte les principes généraux de proportionnalité
-et de nécessité; elle est conforme à l'article 14 de la loi du 25 novembre 1994
-sur la protection des données.
+et de nécessité; elle est conforme à la législation sur la protection des données.
 2
 L'autorité compétente renonce à organiser des relevés pour la statistique publique (relevés directs, indirects ou fondés sur des observations ou des mesures) si elle dispose des données requises ou qu'un organisme soumis à la
 présente loi les obtienne en application du droit cantonal (données administratives de l'administration cantonale).
@@ -315,10 +314,9 @@ Les données recueillies ou communiquées à des fins statistiques ne peuvent
 être utilisées à d'autres fins, à moins qu'une loi ne l'autorise expressément ou
 que la personne concernée n'y ait consenti par écrit.
 2
-L'accès à des données personnelles ou des résultats qui permettent l'identification ou la déduction d'informations sur la situation individuelle des personnes physiques ou morales concernées est interdit, conformément à l'article
-16 de la loi du 25 novembre 1994 sur la protection des données.
+La publication de données personnelles ou de résultats qui permettent l'identification ou la déduction d'informations sur la situation individuelle des personnes physiques ou morales concernées est interdite conformément à l'article 26 al. 1 let. d de la loi du 12 octobre 2023 sur la protection des données.
 3
-Les données recueillies à des fins statistiques sont traitées confidentiellement et conformément à l'article 16 de la loi du 25 novembre 1994 sur la protection des données.
+Les données recueillies à des fins statistiques sont traitées confidentiellement et conformément à la législation sur la protection des données.
 4
 Les personnes chargées des travaux statistiques doivent garder le secret sur
 les données et les faits se rapportant à des personnes physiques ou morales et
@@ -332,22 +330,21 @@ Collecte, traitement et communication des données
 1
 Toute instance, entité ou personne effectuant une activité statistique est tenue d'observer les dispositions cantonales concernant la protection des données; lorsqu'elle exécute ou participe à un relevé statistique fédéral, elle respecte les dispositions de la législation fédérale sur la statistique traitant de la
 protection et de la sécurité des données.
-
+2
+Le matériel de relevé qui contient des noms ou des numéros personnels
+d'identification, en plus des données faisant l'objet du relevé, ne doit être traité que par les instances ou personnes dûment autorisées.
 7
 
 110.1
 
 Statistique cantonale – L
 
-Le matériel de relevé qui contient des noms ou des numéros personnels
-d'identification, en plus des données faisant l'objet du relevé, ne doit être traité que par les instances ou personnes dûment autorisées.
-3
 Des données individuelles anonymes se rapportant à des personnes peuvent
 être communiquées à des services officiels de statistique ou des organismes
 de recherche à des fins exclusivement statistiques.
 4
 Ces derniers doivent s'engager par écrit à respecter les dispositions cantonales en matière de secret statistique et de protection des données.
-2
+3
 
 Art. 18
 Sécurité et conservation des données
@@ -469,47 +466,77 @@ Elément touché
 
 07.02.2006
 31.05.2010
+12.10.2023
+12.10.2023
+12.10.2023
 
 Acte
 Art. 26
+Art. 5 al. 1
+Art. 16 al. 2
+Art. 16 al. 3
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
 modifié
 
 Entrée en
 vigueur
 01.05.2006
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.05.2006
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2011
 
 Source (ROF depuis 2002)
 
 2006_010
 2010_066
+2023_087
+2023_087
+2023_087
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 1
+Art. 16 al. 2
+Art. 16 al. 3
 Art. 26
 
 Type de
 modification
 acte de base
 modifié
+modifié
+modifié
+modifié
 
 Adoption
 07.02.2006
+12.10.2023
+12.10.2023
+12.10.2023
 31.05.2010
 
 11
 
 2006_010
+2023_087
+2023_087
+2023_087
 2010_066

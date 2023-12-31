@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "110.1"
 title: "Gesetz über die kantonale Statistik"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/213861/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5981"
 format: "pdf"
 ---
 
 110.1
 Gesetz über die kantonale Statistik (StatG)
-vom 07.02.2006 (Fassung in Kraft getreten am 01.01.2011)
+vom 07.02.2006 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 12 und 88 Abs. 1 der Verfassung des Kantons Freiburg vom 16. Mai 2004;
@@ -104,8 +104,9 @@ Die Erhebungsresultate werden wenn immer möglich in verwendbare Aussagen übert
 Art. 5
 Grundsätze der Datenbeschaffung
 1
-Die Daten werden nach den Grundprinzipien der Verhältnismässigkeit und
-der Notwendigkeit sowie in Beachtung von Artikel 14 des Datenschutzgesetzes vom 25. November 1994 erhoben.
+Die Daten werden nach den Grundsätzen der Verhältnismässigkeit und der
+Notwendigkeit beschafft; dabei wird die Gesetzgebung über den Datenschutz
+eingehalten.
 2
 Verfügt die zuständige Behörde über die notwendigen Daten oder fallen
 diese bei einer anderen diesem Gesetz unterstellten Organisation durch den
@@ -302,11 +303,11 @@ Statistikgeheimnis
 Zu statistischen Zwecken erhobene oder weitergegebene Daten dürfen nicht
 zu anderen Zwecken verwendet werden, es sei denn, ein anderes Gesetz ordne eine andere Verwendung ausdrücklich an oder die betroffene Person stimme ihr schriftlich zu.
 2
-Personenbezogene Daten oder Resultate, die eine Identifikation oder einen
-Rückschluss auf die persönliche Situation einzelner natürlicher oder juristischer Personen erlauben, dürfen gemäss Artikel 16 des Datenschutzgesetzes
-vom 25. November 1994 niemandem zugänglich gemacht werden.
+Personendaten oder Resultate, die eine Identifikation oder einen Rückschluss auf die persönliche Situation einzelner natürlicher oder juristischer
+Personen erlauben, dürfen gemäss Artikel 26 Abs. 1 Bst. d des Gesetzes vom
+12. Oktober 2023 über den Datenschutz nicht veröffentlicht werden.
 3
-Zu statistischen Zwecken erhobene Daten sind gemäss Artikel 16 des Datenschutzgesetzes vom 25. November 1994 vertraulich zu behandeln.
+Daten, die zu Statistikzwecken erhoben wurden, werden vertraulich und gemäss der Gesetzgebung über den Datenschutz bearbeitet.
 4
 Die mit statistischen Aufgaben betrauten Personen müssen über die Daten
 und alle mit natürlichen und juristischen Personen zusammenhängenden Tatbestände, von denen sie im Rahmen dieser Tätigkeit Kenntnis erlangt haben,
@@ -453,38 +454,72 @@ Kantonale Statistik – G
 Beschluss
 07.02.2006
 31.05.2010
+12.10.2023
+12.10.2023
+12.10.2023
 
 Berührtes Element
 Erlass
 Art. 26
+Art. 5 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.05.2006
-2006_010
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+
+Quelle (ASF seit 2002)
+2006_010
+2010_066
+2023_087
+2023_087
+2023_087
+
+Inkrafttreten
+01.05.2006
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2011
+
+Quelle (ASF seit 2002)
+2006_010
+2023_087
+2023_087
+2023_087
 2010_066
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
 Art. 26
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
 
 Beschluss
 07.02.2006
+12.10.2023
+12.10.2023
+12.10.2023
 31.05.2010
 
 11
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.05.2006
-2006_010
-01.01.2011
-2010_066
