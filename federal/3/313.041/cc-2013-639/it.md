@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/639"
 title: "Ordinanza del 20 settembre 2013 sul sistema d’informazione in materia penale dell’Ufficio federale della dogana e della sicurezza dei confini (OSIP-UDSC)"
 short: "OSIP-UDSC"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-639-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2013-639-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul sistema d’informazione in materia penale<br>dell’Ufficio fe
 
 (OSIP-UDSC)[^1]
 
-del 20 settembre 2013 (Stato 1° settembre 2023)
+del 20 settembre 2013 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -187,7 +187,7 @@ I dati sono conservati:
 
 ###### Art. 18 Sicurezza dei dati
 
-<sup>1</sup> Per garantire la sicurezza dei dati sono applicabili gli articoli 1–4 e 6 OPDa[^17] e le disposizioni dell’ordinanza del 27 maggio 2020[^18] sui ciber-rischi.[^19]
+<sup>1</sup> Per garantire la sicurezza dei dati sono applicabili gli articoli 1–4 e 6 OPDa[^17] e le disposizioni dell’ordinanza dell’8 novembre 2023[^18] sulla sicurezza delle informazioni.[^19]
 
 <sup>2</sup> I dati, i programmi e la relativa documentazione devono essere protetti dal trattamento non autorizzato nonché dalla distruzione e dal furto. Essi devono poter essere ripristinati.
 
@@ -232,6 +232,6 @@ La presente ordinanza entra in vigore il 1° novembre 2013.
 [^15]: RS 172.021
 [^16]: RS 152.1
 [^17]: RS 235.11
-[^18]: RS 120.73
-[^19]: Nuovo testo giusta l’all. 2 n. II 37 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^18]: RS 128.1
+[^19]: Nuovo testo giusta l’all. 2 n. II 14 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
 [^20]: [RU 2000 1127, 2004 4559, 2007 1469 all. 4 n. 5]
