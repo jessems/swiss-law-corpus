@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Ordonnance de l'OFT du 14 mai 2012 sur l'accès au réseau ferroviaire (OARF-OFT)"
 short: "OARF-OFT"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-371-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-371-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFT<br>sur l’accès au réseau ferroviaire[^1]
 
 (OARF-OFT)
 
-du 14 mai 2012 (État le 1<sup>er</sup> janvier 2023)
+du 14 mai 2012 (État le 1<sup>er</sup> janvier 2024)
 
 L’Office fédéral des transports (OFT),
 
@@ -243,9 +243,11 @@ Le supplément selon l’art. 20*a*, al. 3, OARF n’est pas perçu jusqu’au 3
 
 ###### Art. 12b[^27] Disposition transitoire de la modification du 15 décembre 2022
 
-Pour les trains du transport régional de voyageurs indemnisé conformément à l’art. 28 de la loi du 20 mars 2009 sur le transport de voyageurs[^28] et pour ceux du chargement des automobiles et du transport de marchandises, y compris les courses à vide et trains de locomotives correspondants, le prix de l’électricité conformément à l’art. 3, al. 1, est fixé à 12 ct./kWh jusqu’au 31 décembre 2023.
+<sup>1</sup> Pour les trains du transport régional de voyageurs indemnisé conformément à l’art. 28 de la loi du 20 mars 2009 sur le transport de voyageurs[^28] et pour ceux du chargement des automobiles et du transport de marchandises, y compris les courses à vide et trains de locomotives correspondants, le prix de l’électricité conformément à l’art. 3, al. 1, est fixé à 12 ct./kWh jusqu’au 31 décembre 2023.
 
-###### Art. 13[^29] Entrée en vigueur
+<sup>2</sup> La durée de validité visée à l’al. 1 est prolongée jusqu’au 31 décembre 2024.[^29]
+
+###### Art. 13[^30] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2013.
 
@@ -498,7 +500,7 @@ Annexe 1a
 
 # Prix de base lié à l’usure: formule
 
-Le prix de base lié à l’usure correspond aux coûts calculés selon la formule suivante[^30]:
+Le prix de base lié à l’usure correspond aux coûts calculés selon la formule suivante[^31]:
 
 C(V,R)<sub>i</sub> = [k<sub>1</sub>xF<sub>RQ</sub>xQ<sub>f</sub><sup>3</sup>+k<sub>2</sub>xQ<sub>f</sub><sup>1.2</sup>+ α(k<sub>3</sub>xT<sub>pv</sub>)+k4xF<sub>RWb</sub>xW<sub>bf</sub>+k<sub>5</sub>x√(f5<sub>1</sub>xQ<sub>W185</sub><sup>2</sup>+f5<sub>2</sub>xY<sub>W185</sub><sup>2</sup>)]xS
 
@@ -548,13 +550,13 @@ Annexe 1c
 
 (art. 1, al. 4, let. b)
 
-# Prix de base lié à l’usure: prix des types de véhicule par catégorie de vitesse et de rayon conformément à l’annexe 1b[^31]
+# Prix de base lié à l’usure: prix des types de véhicule par catégorie de vitesse et de rayon conformément à l’annexe 1b[^32]
 
 Annexe 1d
 
 (art. 1, al. 4, let. c)
 
-# Prix de base lié à l’usure: véhicules historiques[^32]
+# Prix de base lié à l’usure: véhicules historiques[^33]
 
 Annexe 2
 
@@ -784,7 +786,8 @@ Annexe 5
 [^26]: Introduit par le ch. I de l’O de l’OFT du 14 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4229).
 [^27]: Introduit par le ch. I de l’O de l’OFT du 15 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 829).
 [^28]: RS 745.1
-[^29]: Anciennement art. 9.
-[^30]: Les instructions de calcul du prix de base lié à l’usure, y compris les valeurs des paramètres sont disponibles gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
-[^31]: Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
+[^29]: Introduit par le ch. I de l’O de l’OFT du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 718).
+[^30]: Anciennement art. 9.
+[^31]: Les instructions de calcul du prix de base lié à l’usure, y compris les valeurs des paramètres sont disponibles gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
 [^32]: Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
+[^33]: Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.

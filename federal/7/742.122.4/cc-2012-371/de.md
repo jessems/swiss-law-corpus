@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Verordnung des BAV vom 14. Mai 2012 über den Eisenbahn-Netzzugang (NZV-BAV)"
 short: "NZV-BAV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-371-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2012-371-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAV<br>über den Eisenbahn-Netzzugang[^1]
 
 (NZV-BAV)
 
-vom 14. Mai 2012 (Stand am 1. Januar 2023)
+vom 14. Mai 2012 (Stand am 1. Januar 2024)
 
 Das Bundesamt für Verkehr (BAV),
 
@@ -243,9 +243,11 @@ Für Fahrzeuge, für die beim Inkrafttreten der Änderung vom 14. November 2019 
 
 ###### Art. 12b[^27] Übergangsbestimmung zur Änderung vom 15. Dezember 2022
 
-Für Züge des abgeltungsberechtigten regionalen Personenverkehrs nach Artikel 28 des Personenbeförderungsgesetzes vom 20. März 2009<sup>[^28]</sup>, des Autoverlads und des Güterverkehrs, einschliesslich der zugehörigen Leerfahrten und Lokzüge, beträgt der Strompreis nach Artikel 3 Absatz 1 dieser Verordnung bis zum 31. Dezember 2023 12 Rp./kWh.
+<sup>1</sup> Für Züge des abgeltungsberechtigten regionalen Personenverkehrs nach Artikel 28 des Personenbeförderungsgesetzes vom 20. März 2009[^28], des Autoverlads und des Güterverkehrs, einschliesslich der zugehörigen Leerfahrten und Lokzüge, beträgt der Strompreis nach Artikel 3 Absatz 1 dieser Verordnung bis zum 31. Dezember 2023 12 Rp./kWh.
 
-###### Art. 13[^29] Inkrafttreten
+<sup>2</sup> Die Geltungsdauer nach Absatz 1 wird bis zum 31. Dezember 2024 verlängert.[^29]
+
+###### Art. 13[^30] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
@@ -498,7 +500,7 @@ Anhang 1a
 
 # Basispreis Verschleiss: Formel
 
-Der Basispreis Verschleiss entspricht den Kosten, die nach der folgenden Formel berechnet werden:[^30]
+Der Basispreis Verschleiss entspricht den Kosten, die nach der folgenden Formel berechnet werden:[^31]
 
 C(V,R)<sub>i</sub> = [k<sub>1</sub>xF<sub>RQ</sub>xQ<sub>f</sub><sup>3</sup>+k<sub>2</sub>xQ<sub>f</sub><sup>1.2</sup>+ α(k<sub>3</sub>xT<sub>pv</sub>)+k4xF<sub>RWb</sub>xW<sub>bf</sub>+k<sub>5</sub>x√(f5<sub>1</sub>xQ<sub>W185</sub><sup>2</sup>+f5<sub>2</sub>xY<sub>W185</sub><sup>2</sup>)]xS
 
@@ -548,13 +550,13 @@ Anhang 1c
 
 (Art. 1 Abs. 4 Bst. b)
 
-# Basispreis Verschleiss: Preise der Fahrzeugtypen pro Geschwindigkeits- und Radienband nach Anhang 1b<sup>[^31]</sup>
+# Basispreis Verschleiss: Preise der Fahrzeugtypen pro Geschwindigkeits- und Radienband nach Anhang 1b<sup>[^32]</sup>
 
 Anhang 1d
 
 (Art. 1 Abs. 4 Bst. c)
 
-# Basispreis Verschleiss: historische Fahrzeuge[^32]
+# Basispreis Verschleiss: historische Fahrzeuge[^33]
 
 Anhang 2
 
@@ -784,7 +786,8 @@ Anhang 5
 [^26]: Eingefügt durch Ziff. I der V des BAV vom 14. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4229).
 [^27]: Eingefügt durch Ziff. I der V des BAV vom 15. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 829).
 [^28]: SR 745.1
-[^29]: Ursprünglich Art. 9.
-[^30]: Die Anleitung für die Berechnung des Basispreises Verschleiss einschliesslich der Parameterwerte kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
-[^31]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos eingesehen werden unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV.
-[^32]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
+[^29]: Eingefügt durch Ziff. I der V des BAV vom 27. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 718).
+[^30]: Ursprünglich Art. 9.
+[^31]: Die Anleitung für die Berechnung des Basispreises Verschleiss einschliesslich der Parameterwerte kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
+[^32]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos eingesehen werden unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV.
+[^33]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
