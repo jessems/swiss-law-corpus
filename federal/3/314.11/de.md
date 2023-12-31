@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230801-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 1. August 2023)
+vom 16. Januar 2019 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -692,11 +692,6 @@ Anhang 2
 | 14001. Ausübung des Reisendengewerbes ohne Bewilligung (Art. 14 Abs. 1 Bst. b und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14002. Anbieten von Waren oder Dienstleistungen, deren Vertrieb im Reisendengewerbe gegen Einschränkungen oder Verbote verstösst (Art. 14 Abs. 1 Bst. e und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
-| XV. … |  |
-| XVI. … |  |
-| **XVII.**[^39]**Epidemiengesetz vom 28. September 2012**[^40]**(EpG) i.V.m.****<br>****Covid-19-Verordnung internationaler Personenverkehr vom****<br>****23. Juni 2021**[^41] | [tab] |
-| 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | [tab]200 |
-| 17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
 
 Anhang 3
 
@@ -706,7 +701,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^42]
+…[^39]
 
 [^1]: SR 314.1
 [^2]: SR 741.01
@@ -746,7 +741,4 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^36]: SR 923.0
 [^37]: V vom 24. Nov. 1993 zum Bundesgesetz über die Fischerei (SR 923.01)
 [^38]: SR 943.1
-[^39]: Die beiden Einträge verfügen seit dem 1. Jan. 2023 über keine rechtliche Grundlage mehr. Siehe Art. 1 Abs. 1 Bst. a Ziff. 12a des Ordnungsbussengesetzes vom 18. März 2016 (SR 314.1; AS 2020 5821; 2021 878 Ziff. III 2).
-[^40]: SR 818.101
-[^41]: SR 818.101.27
-[^42]: Die Änderungen können unter AS 2019 529 konsultiert werden.
+[^39]: Die Änderungen können unter AS 2019 529 konsultiert werden.
