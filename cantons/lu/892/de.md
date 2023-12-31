@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892/versions/4020/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892/versions/4151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10961"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 16.03.2015 (Stand 01.01.2023)
+vom 16.03.2015 (Stand 01.01.2024)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -358,11 +358,17 @@ beschliesst:
 
 <sup>2</sup> … \*
 
+<sup>3</sup> In grenzüberschreitenden Fällen hat das unterhaltsberechtigte Kind, der unterhaltsberechtigte Ehegatte oder die unterhaltsberechtigte Ehegattin, der unterhaltsberechtigte eingetragene Partner oder die unterhaltsberechtigte eingetragene Partnerin gegenüber dem Kanton Anspruch auf Inkassohilfe. \*
+
+<sup>4</sup> Der Kanton kann die Aufgabe der Inkassohilfe in grenzüberschreitenden Fällen an Dritte übertragen. Der Regierungsrat regelt das Nähere durch Verordnung. \*
+
 <sup>5</sup> Im Übrigen richtet sich die Inkassohilfe nach den Vorschriften der eidgenössischen Inkassohilfeverordnung[^12]. \*
 
 ###### § 43a \* Kostenpflicht
 
 <sup>1</sup> Die Einwohnergemeinde am Wohnsitz der berechtigten Person trägt die Kosten ihrer Inkassohilfe.
+
+<sup>2</sup> In grenzüberschreitenden Fällen tragen der Kanton und die Einwohnergemeinden die Kosten der Inkassohilfe je zur Hälfte. Der Anteil der einzelnen Gemeinden berechnet sich nach Massgabe der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern. \*
 
 <sup>3</sup> Vorbehalten bleibt die Kostenbeteiligung berechtigter Personen gemäss § 43b.
 
@@ -581,8 +587,11 @@ K 2015 867 | G 2015 253
 | Titel 7.1 | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
 | § 43 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
 | § 43 Abs. 2 | 24.10.2022 | 01.01.2023 | aufgehoben | G 2023-006 |
+| § 43 Abs. 3 | 24.10.2022 | 01.01.2024 | eingefügt | G 2023-006 |
+| § 43 Abs. 4 | 24.10.2022 | 01.01.2024 | eingefügt | G 2023-006 |
 | § 43 Abs. 5 | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
 | § 43a | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| § 43a Abs. 2 | 24.10.2022 | 01.01.2024 | eingefügt | G 2023-006 |
 | § 43b | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
 | § 43c | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
 | Titel 7.2 | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
@@ -633,8 +642,11 @@ K 2015 867 | G 2015 253
 | 24.10.2022 | 01.01.2023 | Titel 7.1 | eingefügt | G 2023-006 |
 | 24.10.2022 | 01.01.2023 | § 43 Abs. 1 | geändert | G 2023-006 |
 | 24.10.2022 | 01.01.2023 | § 43 Abs. 2 | aufgehoben | G 2023-006 |
+| 24.10.2022 | 01.01.2024 | § 43 Abs. 3 | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2024 | § 43 Abs. 4 | eingefügt | G 2023-006 |
 | 24.10.2022 | 01.01.2023 | § 43 Abs. 5 | eingefügt | G 2023-006 |
 | 24.10.2022 | 01.01.2023 | § 43a | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2024 | § 43a Abs. 2 | eingefügt | G 2023-006 |
 | 24.10.2022 | 01.01.2023 | § 43b | eingefügt | G 2023-006 |
 | 24.10.2022 | 01.01.2023 | § 43c | eingefügt | G 2023-006 |
 | 24.10.2022 | 01.01.2023 | Titel 7.2 | eingefügt | G 2023-006 |
