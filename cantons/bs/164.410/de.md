@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "164.410"
 title: "Verordnung betreffend Zulagen gemäss § 15a Lohngesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224095/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/241003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5178"
 format: "pdf"
 ---
 
-Zulagenverordnung
+Lohn und Entschädigungen
 
 164.410
 
 Verordnung betreffend Zulagen gemäss § 15a Lohngesetz
 (Zulagenverordnung)
-Vom 3. Dezember 2013 (Stand 1. Januar 2023)
+Vom 3. Dezember 2013 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 15a des Lohngesetzes vom 18. Januar 1995 1) sowie § 38 der Arbeitszeitverordnung
 vom 6. Juli 2004 2),
@@ -41,7 +41,7 @@ Zulagen, die während bestimmter Zeitperioden abgerechnet werden, werden bei vor
 Soweit nicht anders festgehalten, sind mit den Zulagen sowohl allfällige Einsätze in der Nacht, als
 auch an Sonn- und Feiertagen abgegolten. Die entsprechenden Zusatzvergütungen gemäss den Bestimmungen der Arbeitszeitverordnung sind nicht anwendbar.
 4
-Die in dieser Verordnung festgelegten Geldzulagen werden unter Berücksichtigung der Teuerungs entwicklung vom Regierungsrat periodisch angepasst.
+Die in dieser Verordnung festgelegten Geldzulagen werden unter Berücksichtigung der Teuerungsentwicklung vom Regierungsrat periodisch angepasst.
 5
 Während den Ferien, bei Arbeitsunfähigkeit aufgrund von Krankheit oder Unfall sowie während eines bezahlten Urlaubs (inkl. allfälligem Schwangerschafts- bzw. Mutterschaftsurlaubs) besteht kein
 Anspruch auf Weiterzahlung der Zulagen gemäss § 15a des Lohngesetzes.
@@ -72,7 +72,7 @@ SG 162.200.
 
 1
 
-Zulagenverordnung
+Lohn und Entschädigungen
 
 164.410
 
@@ -154,7 +154,7 @@ Die Entschädigung erfolgt pauschal pro Stunde Projektmitarbeit. Eine allfällig
 
 2
 
-Zulagenverordnung
+Lohn und Entschädigungen
 
 § 11
 
@@ -171,22 +171,26 @@ Die Zulage wird pro Klasse und Jahr ausgerichtet.
 
 § 12
 
-Vereinszulage
+Zulagen für Vereinsdienst *
 
 Mitarbeitende, die Hauswartsfunktionen inne haben, werden für die ausserhalb des ordentlichen
-Schulbetriebs geleistete Arbeit (insbesondere Schliessdienst, Kontrollgänge und Reinigung), die durch
-die Benutzung der Anlagen durch Vereine oder sonstige Dritte entsteht (Semesterbelegungen), mit einer Zulage entschädigt.
+Schulbetriebs geleistete Vereinshauswartung (insbesondere Schliessdienst, Kontrollgänge und Reinigung), die durch die Benutzung der Anlagen durch Vereine oder sonstige Dritte entsteht, mit einer Zulage entschädigt. *
+1bis
+Sie werden für die Übernahme der Aufgabe Koordination der Vereinshauswartung (insbesondere
+für die Organisation der Nutzung der Anlagen, Dienstplanung und Führung der Mitarbeitenden) mit
+einer Zulage entschädigt. *
 2
-Basierend auf Grösse und Nutzungsintensität werden die Schulhausanlagen in die Kategorien A–D
-eingeteilt, wobei mehrere Schulhausanlagen zu einer Anlage zusammengefasst werden können.
+…*
 3
 In der Zulage enthalten ist eine Entschädigung für allfällige Einsätze in der Nacht und an schulfreien
 Tagen.
 4
-Das Erziehungsdepartement führt eine Liste, welcher die Einteilung der Schulhausanlagen in die einzelnen Kategorien entnommen werden kann. Diese Einteilung wird vom Erziehungsdepartement jähr lich überprüft.
+…*
 5
-Das Erziehungsdepartement bestimmt die Schulhausanlagen, bei denen die Semesterbelegungen
-nicht mittels einer Zulage entschädigt, sondern von Dritten übernommen werden. Die Liste der Schulhausanlagen, welche nicht zulagenberechtigt sind, wird vom Erziehungsdepartement periodisch überprüft.
+…*
+6
+Die maximale Stundenanzahl für Vereinsdienste gemäss Abs. 1 und 1bis beträgt 170 Stunden im
+Jahr. *
 1
 
 § 13
@@ -228,7 +232,7 @@ aufgehoben, insbesondere
 – RRB 08/01/32 vom 8. Januar 2008
 3
 
-Zulagenverordnung
+Lohn und Entschädigungen
 
 164.410
 
@@ -237,18 +241,256 @@ Projektmitarbeitern vom 12. März 1990.
 
 3)
 
-Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018 in «HR Ba sel-Stadt».
+Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
 
 4
+
+164.410
+
+Lohn und Entschädigungen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.12.2013
+
+01.01.2014
+
+Erlass
+
+Erstfassung
+
+KB 07.12.2013
+
+06.12.2022
+
+01.01.2023
+
+Anhang 164.410
+
+Inhalt geändert
+
+KB 17.12.2022
+
+06.02.2024
+
+01.01.2024
+
+§ 12
+
+Titel geändert
+
+KB 10.02.2024
+
+06.02.2024
+
+01.01.2024
+
+§ 12 Abs. 1
+
+geändert
+
+KB 10.02.2024
+
+06.02.2024
+
+01.01.2024
+
+§ 12 Abs. 1
+
+eingefügt
+
+KB 10.02.2024
+
+06.02.2024
+
+01.01.2024
+
+§ 12 Abs. 2
+
+aufgehoben
+
+KB 10.02.2024
+
+06.02.2024
+
+01.01.2024
+
+§ 12 Abs. 4
+
+aufgehoben
+
+KB 10.02.2024
+
+06.02.2024
+
+01.01.2024
+
+§ 12 Abs. 5
+
+aufgehoben
+
+KB 10.02.2024
+
+06.02.2024
+
+01.01.2024
+
+§ 12 Abs. 6
+
+eingefügt
+
+KB 10.02.2024
+
+06.02.2024
+
+01.01.2024
+
+Anhang 164.410
+
+Inhalt geändert
+
+KB 10.02.2024
+
+bis
+
+5
+
+164.410
+
+Lohn und Entschädigungen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+03.12.2013
+
+01.01.2014
+
+Erstfassung
+
+KB 07.12.2013
+
+§ 12
+
+06.02.2024
+
+01.01.2024
+
+Titel geändert
+
+KB 10.02.2024
+
+§ 12 Abs. 1
+
+06.02.2024
+
+01.01.2024
+
+geändert
+
+KB 10.02.2024
+
+§ 12 Abs. 1bis
+
+06.02.2024
+
+01.01.2024
+
+eingefügt
+
+KB 10.02.2024
+
+§ 12 Abs. 2
+
+06.02.2024
+
+01.01.2024
+
+aufgehoben
+
+KB 10.02.2024
+
+§ 12 Abs. 4
+
+06.02.2024
+
+01.01.2024
+
+aufgehoben
+
+KB 10.02.2024
+
+§ 12 Abs. 5
+
+06.02.2024
+
+01.01.2024
+
+aufgehoben
+
+KB 10.02.2024
+
+§ 12 Abs. 6
+
+06.02.2024
+
+01.01.2024
+
+eingefügt
+
+KB 10.02.2024
+
+Anhang 164.410
+
+06.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+KB 17.12.2022
+
+Anhang 164.410
+
+06.02.2024
+
+01.01.2024
+
+Inhalt geändert
+
+KB 10.02.2024
+
+6
 
 Anhang 164.410
 
 Zulagenverordnung
 
-Anhang: Zulagenansätze1
+Anhang: Zulagenansätze1)
 Zulage
 
 Ansatz (in Fr.)
+
+Bemerkungen
 
 Zulage für ausserordentliches Ausrücken
 
@@ -265,12 +507,12 @@ Schliefzulage
 Schliessdienstzulage
 
 29.20 Pro Stunde
+1’042.00 Pro Kalenderjahr
 
 Zulage KKO (Grundpauschale für die Rufbereitschaft) gemäss § 7 Abs. 1 der Verordnung
 Zulage KKO (ggf. zusätzlich zur Rufbereitschaft für Fachbereichsleiterinnen und -leiter,
 deren Stv. und Dienstchefinnen und -chefs) gemäss § 7 Abs. 2 der Verordnung
 
-1’042.00 Pro Kalenderjahr
 Fachbereichsleiterinnen
 und -leiter: 4'168.00
 Fachbereichsleiterinnen
@@ -306,22 +548,18 @@ Zulage für ausserordentliche Projektmitarbeit
 
 62.50 Pro Stunde
 
-Vereinszulage
+Zulagen für Vereinsdienst
 
 Zulage für Bibliotheksbetreuung
 
-1)
-
-Bemerkungen
-
-Kategorie A: 41.70 Pro Abend
-Kategorie B: 72.95
-Kategorie C: 104.20
-Kategorie D: 135.45
+Vereinshauswartung: Pro Stunde
+38.15
+Koordination:
+39.95
 Bibliothek für Schülerinnen und Schüler:
-125.80
+125.80 Pro Klasse inkl. Klassenlektüre (Primarschulen)
 
-Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 17.12.2022)
+1) Fassung vom 6. Februar 2024, in Kraft seit 1. Januar 2024 (KB 10.02.2024)
 
 1
 
@@ -334,35 +572,22 @@ Zulage
 Ansatz (in Fr.)
 
 Bemerkungen
-220.35
 
-188.85
-
-31.00
-
-188.85
-
-157.50
-
+220.35 Pro Klasse inkl. Klassenlektüre (Mittlere
+Schulen)
+188.85 Pro Klasse exkl. Klassenlektüre (Mittlere
+Schulen)
+31.00 Pro Klasse nur Klassenlektüre (Mittlere
+Schulen)
+188.85 Pro Klasse exkl. Klassenlektüre (Obere
+Schulen)
+157.50 Pro Klasse nur Klassenlektüre (Obere
+Schulen)
 Bibliothek für
 Lehrpersonen:
-157.50
-
-Pro Klasse inkl. Klassenlektüre (Primarschulen)
-Pro Klasse inkl. Klassenlektüre (Mittlere
-Schulen)
-Pro Klasse exkl. Klassenlektüre (Mittlere
-Schulen)
-Pro Klasse nur Klassenlektüre (Mittlere
-Schulen)
-Pro Klasse exkl. Klassenlektüre (Obere
-Schulen)
-Pro Klasse nur Klassenlektüre (Obere
-Schulen)
-
-63.10 Grundpauschale (bis
+157.50 Grundpauschale (bis
 200 Bände)
-Zuschlag pro weitere
+63.10 Zuschlag pro weitere
 100 Bände (arithmetisch auf- bzw. abrunden)
 Zulage für die Verwaltung von Schulmaterial
 
