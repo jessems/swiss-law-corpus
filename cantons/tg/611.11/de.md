@@ -1,25 +1,24 @@
 ---
 jurisdiction: "TG"
 number: "611.11"
-title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
+title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/214152/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "pdf"
 ---
 
 611.11
 
-Verordnung des Regierungsrates zum Gesetz über den
-Finanzhaushalt (FHV)
-vom 29. November 2011 (Stand 1. Januar 2019)
+Finanzhaushaltsverordnung * (FHV)
+vom 29. November 2011 (Stand 1. Januar 2024)
 
 1. Allgemeines und Grundsätze
 § 1
 Geltungsbereich
-1 Das Gesetz über den Finanzhaushalt des Staates 1) und diese Verordnung finden auf
-die Ämter und Betriebe gemäss Organisationsplan sowie die Organe der Rechtspflege Anwendung.
+1 Das Finanzhaushaltsgesetz (FHG) 1) und diese Verordnung finden auf die Ämter
+und Betriebe gemäss Organisationsplan sowie die Organe der Rechtspflege Anwendung.
 § 2
 Kontenrahmen
 1 Der Regierungsrat legt den Kontenrahmen aufgrund der Vorgaben des harmonisierten Rechnungsmodells fest.
@@ -28,7 +27,7 @@ Kontenrahmen
 Neue Ausgaben
 1 Der Regierungsrat bezeichnet im Budget und soweit möglich bereits im Finanzplan
 diejenigen Ausgabenpositionen, die nicht als gebunden gelten und somit gemäss
-§ 23 der Kantonsverfassung2) dem obligatorischen oder fakultativen Referendum unterstehen.
+§ 23 der Kantonsverfassung (KV)2) dem obligatorischen oder fakultativen Referendum unterstehen.
 § 4
 Rechnungsmodell
 1 Die Rechnungsführung und -darstellung erfolgt in Anlehnung an die Empfehlungen gemäss Handbuch «Harmonisiertes Rechnungslegungsmodell für die Kantone
@@ -37,6 +36,7 @@ und Gemeinden HRM2», herausgegeben von der Konferenz der Kantonalen Finanzdirek
 Vertretung bei Beteiligungen
 1 Die Vertretung in Organen juristischer Personen, deren Mitglied der Kanton ist
 oder an denen er finanziell beteiligt ist, obliegt der Finanzverwaltung, soweit der Regierungsrat nichts anderes bestimmt.
+
 1)
 2)
 
@@ -75,10 +75,10 @@ Verwendung der bewilligten Kredite verantwortlich.
 Verfügungskompetenzen:
 1.
 Ämter und Betriebe bis
-Fr. 50'000;
+Fr. 50'000
 2.
 Departemente und Staatskanzlei über
-Fr. 50'000.
+Fr. 50'000
 Für die Verfügung über Budgetkredite ab Fr. 100'000 ist grundsätzlich der Regierungsrat zuständig. Er regelt die Einzelheiten.
 3 Die Departemente und die Staatskanzlei können die Verfügungsberechtigung ihrer
 Ämter und Betriebe einschränken oder erhöhen.
@@ -121,11 +121,11 @@ Ertrag LSVA
 1 Der Kantonsanteil an der leistungsabhängigen Schwerverkehrsabgabe des Bundes
 (LSVA) gilt als frei verfügbare Einnahme und wird wie folgt verbucht:
 1.
-45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im Kantonsstrassenunterhalt eingesetzt;
+45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im Kantonsstrassenunterhalt eingesetzt
 2.
-45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im regionalen Personenverkehr eingesetzt;
+45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im regionalen Personenverkehr eingesetzt
 3.
-10 % des Kantonsanteils werden in eine Rückstellung, insbesondere für besondere Vorhaben und Projekte des gemischten Verkehrs, überführt.
+10 % des Kantonsanteils werden in eine Rückstellung, insbesondere für besondere Vorhaben und Projekte des gemischten Verkehrs, überführt
 § 16
 Ertrag Kontrollschilderauktion
 1 Der Nettoertrag aus der Kontrollschilderauktion des Strassenverkehrsamtes wird in
@@ -143,8 +143,8 @@ FHV
 
 Der kantonale Anteil am Ertrag der Swisslos Interkantonale Landeslotterie wird
 wie folgt aufgeteilt: *
-1. * 78 % an den Lotteriefonds;
-2. * 22 % an den Sportfonds.
+1. * 75 % an den Lotteriefonds
+2. * 25 % an den Sportfonds
 3 Das Departement für Finanzen und Soziales regelt die Einzelheiten des Vollzugs.
 2
 
@@ -173,15 +173,15 @@ Inhalt der Jahresrechnung und Anhang
 1 Die Jahresrechnung soll eine transparente und nachvollziehbare Darstellung der finanziellen Verhältnisse ermöglichen.
 2 Im Anhang zur Bilanz sind folgende Informationen und Übersichten aufzulisten:
 1.
-Eigenkapitalnachweis;
+Eigenkapitalnachweis
 2.
-Eventualverpflichtungen;
+Eventualverpflichtungen
 3.
-Verpflichtungskredite;
+Verpflichtungskredite
 4.
-Darlehen des Finanzvermögens;
+Darlehen des Finanzvermögens
 5.
-abzuschreibende Verwaltungsvermögen;
+abzuschreibende Verwaltungsvermögen
 
 4
 
@@ -195,27 +195,27 @@ FHV
 9.
 10.
 
-Immobilienbestand;
-Beteiligungen;
-Fremdkapital;
-Rückstellungen;
-Spezialfinanzierungen.
+Immobilienbestand
+Beteiligungen
+Fremdkapital
+Rückstellungen
+Spezialfinanzierungen
 
 § 23
 Abschreibungen und Bewertungen
 1 Die Abschreibung des Verwaltungsvermögens erfolgt grundsätzlich linear, basierend auf der Nutzungsdauer. Es gelten folgende Mindestabschreibungssätze:
 1.
 Immobilien
-3 %;
+3%
 2.
 Mobilien
-10 %;
+10 %
 3.
 Informatikinvestitionen
-20 %;
+20 %
 4.
 Strassenbauten
-2,5 %.
+2,5 %
 1bis Für Informatikinvestitionen mit einer Nutzungsdauer von mehr als zehn Jahren
 gilt ein Mindestabschreibungssatz von 10 %. *
 2 Investitionsbeiträge und Strasseninvestitionen können sofort voll abgeschrieben
@@ -231,9 +231,9 @@ ein systematisches Controlling sicher. Auf Mitte und Ende Jahr ist dem Regierung
 § 25
 Finanzielles Risikomanagement *
 1 Instrumente des finanziellen Risikomanagements sind insbesondere: *
-1. * Risikoportfolio und -landkarte;
-2. * Internes Kontrollsystem (IKS);
-3. * Controllingbericht.
+1. * Risikoportfolio und -landkarte
+2. * Internes Kontrollsystem (IKS)
+3. * Controllingbericht
 2 Das Departement definiert Richtlinien über die Organisation und die Umsetzung
 des Risikomanagements. Der Regierungsrat genehmigt die Richtlinien. *
 
@@ -352,22 +352,11 @@ Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
 
 8
 
-611.11
-
 FHV
 
-§ 42
+611.11
 
-Aufhebung bisherigen Rechtes
-
-Die Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt vom
-26. Mai 1992 wird aufgehoben.
-1
-
-§ 43
-Inkrafttreten
-1 Diese Verordnung und das Gesetz über den Finanzhaushalt des Staates vom
-15. Juni 2011 treten am 1. Januar 2012 in Kraft.
+§ 42–43 * …
 
 9
 
@@ -378,9 +367,12 @@ FHV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 17 Abs. 1
 § 17 Abs. 2
 § 17 Abs. 2, 1.
+§ 17 Abs. 2, 1.
+§ 17 Abs. 2, 2.
 § 17 Abs. 2, 2.
 § 23 Abs. 1bis
 § 25
@@ -393,15 +385,20 @@ Erlass
 § 26 Abs. 1
 § 33 Abs. 2
 § 33 Abs. 3
+§ 42
+§ 43
 
 10
 
 Beschluss
 29.11.2011
+30.05.2023
 21.08.2018
 21.08.2018
 21.08.2018
+30.05.2023
 21.08.2018
+30.05.2023
 21.06.2016
 26.05.2015
 26.05.2015
@@ -413,13 +410,18 @@ Beschluss
 26.05.2015
 21.06.2016
 21.06.2016
+30.05.2023
+30.05.2023
 
 Inkrafttreten
 01.01.2012
+01.01.2024
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2024
 01.01.2019
+01.01.2024
 01.07.2016
 01.07.2015
 01.07.2015
@@ -431,13 +433,18 @@ Inkrafttreten
 01.07.2015
 01.07.2016
 01.07.2016
+01.01.2024
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -449,13 +456,18 @@ Titel geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+aufgehoben
 
 Amtsblatt
 ABl. 49/2011
+22/2023
 34/2018
 34/2018
 34/2018
+22/2023
 34/2018
+22/2023
 25/2016
 22/2015
 22/2015
@@ -467,3 +479,5 @@ ABl. 49/2011
 22/2015
 25/2016
 25/2016
+22/2023
+22/2023
