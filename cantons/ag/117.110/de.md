@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "117.110"
 title: "Dekret über die Bezirks- und Kreiseinteilung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/227079/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/241620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1534"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Bezirks- und Kreiseinteilung (DBK)
-Vom 21. September 2010 (Stand 1. Januar 2022)
+Vom 21. September 2010 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 37 Abs. 1 des Gesetzes über die Organisation des Regierungsrates und
@@ -27,31 +27,27 @@ Die Gemeinden werden wie folgt den Bezirken zugeteilt:
 1.
 Bezirk Aarau: Aarau, Biberstein, Buchs, Densbüren, Erlinsbach, Gränichen,
 Hirschthal, Küttigen, Muhen, Oberentfelden, Suhr, Unterentfelden.
-2.
-Bezirk Baden: Baden, Bellikon, Bergdietikon, Birmenstorf, Ehrendingen, Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Killwangen, Künten, Mägenwil,
-Mellingen, Neuenhof, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Remetschwil, Spreitenbach, Stetten, Turgi, Untersiggenthal, Wettingen, Wohlenschwil, Würenlingen, Würenlos.
+2. * Bezirk Baden: Baden, Bellikon, Bergdietikon, Birmenstorf, Ehrendingen, Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Killwangen, Künten, Mägenwil,
+Mellingen, Neuenhof, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Remetschwil, Spreitenbach, Stetten, Untersiggenthal, Wettingen, Wohlenschwil,
+Würenlingen, Würenlos.
 3. * Bezirk Bremgarten: Arni, Berikon, Bremgarten, Büttikon, Dottikon, Eggenwil, Fischbach-Göslikon, Hägglingen, Islisberg, Jonen, Niederwil, Oberlunkhofen, Oberwil-Lieli, Rudolfstetten-Friedlisberg, Sarmenstorf, Tägerig, Uezwil, Unterlunkhofen, Villmergen, Widen, Wohlen, Zufikon.
 4. * Bezirk Brugg: Auenstein, Birr, Birrhard, Bözberg, Brugg, Habsburg, Hausen,
 Lupfig, Mandach, Mönthal, Mülligen, Remigen, Riniken, Rüfenach, Schinznach, Thalheim, Veltheim, Villigen, Villnachern, Windisch.
-
+5. * Bezirk Kulm: Beinwil am See, Birrwil, Dürrenäsch, Gontenschwil, Holziken,
+Leimbach, Leutwil, Menziken, Oberkulm, Reinach, Schlossrued,
+Schmiedrued, Schöftland, Teufenthal, Unterkulm, Zetzwil.
+6. * Bezirk Laufenburg: Böztal, Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach-Ueken, Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen, Schwaderloch, Sisseln, Wittnau, Wölflinswil, Zeihen.
 1)
 
 SAR 153.100
 
 * Änderungstabellen am Schluss des Erlasses
-2011/3-11
 
 1
 
 117.110
-5.
-
-Bezirk Kulm: Beinwil am See, Birrwil, Burg 1), Dürrenäsch, Gontenschwil,
-Holziken, Leimbach, Leutwil, Menziken 2), Oberkulm, Reinach, Schlossrued,
-Schmidrued, Schöftland, Teufenthal, Unterkulm, Zetzwil.
-6. * Bezirk Laufenburg: Böztal, Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach 3), Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen,
-Schwaderloch, Sisseln, Ueken 4), Wittnau, Wölflinswil, Zeihen.
 7.
+
 Bezirk Lenzburg: Ammerswil, Boniswil, Brunegg, Dintikon, Egliswil, Fahrwangen, Hallwil, Hendschiken, Holderbank, Hunzenschwil, Lenzburg, Meisterschwanden, Möriken-Wildegg, Niederlenz, Othmarsingen, Rupperswil,
 Schafisheim, Seengen, Seon, Staufen.
 8. * Bezirk Muri: Abtwil, Aristau, Auw, Beinwil/Freiamt, Besenbüren, Bettwil,
@@ -72,35 +68,21 @@ Die Gemeinden werden wie folgt den Kreisen zugeteilt:
 3. * Kreis III: Baden, Ehrendingen, Ennetbaden, Freienwil, Obersiggenthal, Untersiggenthal, Würenlingen.
 4. * Kreis IV: Bergdietikon, Killwangen, Neuenhof, Spreitenbach, Wettingen, Würenlos.
 5. * Kreis V: Bellikon, Birmenstorf, Fislisbach, Gebenstorf, Künten, Mägenwil,
-Mellingen, Niederrohrdorf, Oberrohrdorf, Remetschwil, Stetten, Turgi, Wohlenschwil.
+Mellingen, Niederrohrdorf, Oberrohrdorf, Remetschwil, Stetten, Wohlenschwil.
 6. * Kreis VI: Büttikon, Dottikon, Fischbach-Göslikon, Hägglingen, Niederwil,
 Sarmenstorf, Tägerig, Uezwil, Villmergen, Wohlen.
-1)
-
-2)
-
-3)
-
-4)
+7. * Kreis VII: Arni, Berikon, Bremgarten, Eggenwil, Islisberg, Jonen, Oberlunkhofen, Oberwil-Lieli, Rudolfstetten-Friedlisberg, Unterlunkhofen, Widen, Zufikon.
+8. * Kreis VIII: Auenstein, Birr, Birrhard, Bözberg, Brugg, Habsburg, Hausen,
+Lupfig, Mandach, Mönthal, Mülligen, Remigen, Riniken, Rüfenach, Schinznach, Thalheim, Veltheim, Villigen, Villnachern, Windisch.
+9. * Kreis IX: Beinwil am See, Birrwil, Dürrenäsch, Gontenschwil, Holziken,
+Leimbach, Leutwil, Menziken, Oberkulm, Reinach, Schlossrued,
+Schmiedrued, Schöftland, Teufenthal, Unterkulm, Zetzwil.
+10. * Kreis X: Böztal, Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach-Ueken,
+Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen, Schwaderloch, Sisseln, Wittnau, Wölflinswil, Zeihen.
 
 2
 
-Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
-Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
-Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
-1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
-Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
-1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
-
 117.110
-7. *
-
-Kreis VII: Arni, Berikon, Bremgarten, Eggenwil, Islisberg, Jonen, Oberlunkhofen, Oberwil-Lieli, Rudolfstetten-Friedlisberg, Unterlunkhofen, Widen, Zufikon.
-8. * Kreis VIII: Auenstein, Birr, Birrhard, Bözberg, Brugg, Habsburg, Hausen,
-Lupfig, Mandach, Mönthal, Mülligen, Remigen, Riniken, Rüfenach, Schinznach, Thalheim, Veltheim, Villigen, Villnachern, Windisch.
-9. * Kreis IX: Beinwil am See, Birrwil, Burg 1), Dürrenäsch, Gontenschwil, Holziken, Leimbach, Leutwil, Menziken 2), Oberkulm, Reinach, Schlossrued,
-Schmiedrued, Schöftland, Teufenthal, Unterkulm, Zetzwil.
-10. * Kreis X: Böztal, Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach 3), Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen, Schwaderloch, Sisseln, Ueken 4), Wittnau, Wölflinswil, Zeihen.
 11. * Kreis XI: Ammerswil, Brunegg, Dintikon, Hendschiken, Holderbank, Lenzburg, Möriken-Wildegg, Niederlenz, Othmarsingen.
 12. * Kreis XII: Boniswil, Egliswil, Fahrwangen, Hallwil, Hunzenschwil, Meisterschwanden, Rupperswil, Schafisheim, Seengen, Seon, Staufen.
 13. * Kreis XIII: Abtwil, Aristau, Auw, Beinwil (Freiamt), Besenbüren, Bettwil,
@@ -121,24 +103,6 @@ Safenwil, Staffelbach, Strengelbach, Uerkheim, Vordemwald, Wiliberg, Zofingen.
 23. * …
 24. * …
 25. * …
-1)
-
-2)
-
-3)
-
-4)
-
-Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
-Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
-Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
-1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
-Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
-1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
-
-3
-
-117.110
 26. * …
 27. * …
 28. * …
@@ -159,11 +123,21 @@ Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
 43. * …
 44. * …
 45. * …
+3
+
+117.110
 46. * …
 47. * …
 48. * …
 49. * …
 50. * …
+§ 3*
+Gemeindezusammenschlüsse
+1
+Bei Gemeindezusammenschlüssen wird dieses Dekret mit den neuen Gemeindenamen nachgeführt.
+2
+In den anderen Erlassen werden bisherige Namen von zusammengeschlossenen
+Gemeinden mit Fussnoten gekennzeichnet.
 
 Aarau, 21.September 2010
 
@@ -180,6 +154,7 @@ Inkrafttreten: 1. Juli 2011
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+21.09.2010
 05.06.2012
 05.06.2012
 05.06.2012
@@ -230,7 +205,6 @@ Beschluss
 05.06.2012
 05.06.2012
 05.06.2012
-10.11.2020
 10.11.2020
 10.11.2020
 10.11.2020
@@ -243,6 +217,7 @@ Beschluss
 10.11.2020
 
 Inkrafttreten
+01.07.2011
 01.04.2013
 01.04.2013
 01.04.2013
@@ -293,7 +268,6 @@ Inkrafttreten
 01.04.2013
 01.04.2013
 01.04.2013
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -306,6 +280,7 @@ Inkrafttreten
 01.01.2022
 
 Element
+Erlass
 § 2 Abs. 1, lit. 1.
 § 2 Abs. 1, lit. 2.
 § 2 Abs. 1, lit. 3.
@@ -366,9 +341,9 @@ Element
 § 2 Abs. 1, lit. 8.
 § 2 Abs. 1, lit. 10.
 § 2 Abs. 1, lit. 16.
-§ 2 Abs. 1, lit. 17.
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -419,7 +394,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -432,6 +406,7 @@ geändert
 geändert
 
 AGS Fundstelle
+2011/3-11
 2013/1-10
 2013/1-10
 2013/1-10
@@ -482,7 +457,6 @@ AGS Fundstelle
 2013/1-10
 2013/1-10
 2013/1-10
-2021/09-03
 2021/09-03
 2021/09-03
 2021/09-03
@@ -497,11 +471,68 @@ AGS Fundstelle
 5
 
 117.110
+Beschluss
+10.11.2020
+12.09.2023
+12.09.2023
+12.09.2023
+12.09.2023
+12.09.2023
+12.09.2023
+12.09.2023
+
+6
+
+Inkrafttreten
+01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Element
+§ 2 Abs. 1, lit. 17.
+§ 1 Abs. 1, lit. 2.
+§ 1 Abs. 1, lit. 5.
+§ 1 Abs. 1, lit. 6.
+§ 2 Abs. 1, lit. 5.
+§ 2 Abs. 1, lit. 9.
+§ 2 Abs. 1, lit. 10.
+§3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+AGS Fundstelle
+2021/09-03
+2023/10-08
+2023/10-08
+2023/10-08
+2023/10-08
+2023/10-08
+2023/10-08
+2023/10-08
+
+117.110
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 1 Abs. 1, lit. 2.
 § 1 Abs. 1, lit. 3.
 § 1 Abs. 1, lit. 4.
+§ 1 Abs. 1, lit. 5.
+§ 1 Abs. 1, lit. 6.
 § 1 Abs. 1, lit. 6.
 § 1 Abs. 1, lit. 8.
 § 1 Abs. 1, lit. 10.
@@ -511,12 +542,15 @@ Element
 § 2 Abs. 1, lit. 3.
 § 2 Abs. 1, lit. 4.
 § 2 Abs. 1, lit. 5.
+§ 2 Abs. 1, lit. 5.
 § 2 Abs. 1, lit. 6.
 § 2 Abs. 1, lit. 7.
 § 2 Abs. 1, lit. 7.
 § 2 Abs. 1, lit. 8.
 § 2 Abs. 1, lit. 8.
 § 2 Abs. 1, lit. 9.
+§ 2 Abs. 1, lit. 9.
+§ 2 Abs. 1, lit. 10.
 § 2 Abs. 1, lit. 10.
 § 2 Abs. 1, lit. 10.
 § 2 Abs. 1, lit. 11.
@@ -554,52 +588,43 @@ Element
 § 2 Abs. 1, lit. 41.
 § 2 Abs. 1, lit. 42.
 § 2 Abs. 1, lit. 43.
-§ 2 Abs. 1, lit. 44.
-§ 2 Abs. 1, lit. 45.
-§ 2 Abs. 1, lit. 46.
-§ 2 Abs. 1, lit. 47.
-§ 2 Abs. 1, lit. 48.
-§ 2 Abs. 1, lit. 49.
-§ 2 Abs. 1, lit. 50.
-
-6
 
 Beschluss
+21.09.2010
+12.09.2023
+10.11.2020
+10.11.2020
+12.09.2023
+10.11.2020
+12.09.2023
 10.11.2020
 10.11.2020
 10.11.2020
-10.11.2020
-10.11.2020
-10.11.2020
 05.06.2012
 05.06.2012
 05.06.2012
 05.06.2012
 05.06.2012
-05.06.2012
-05.06.2012
-10.11.2020
-05.06.2012
-10.11.2020
-05.06.2012
-05.06.2012
-10.11.2020
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
+12.09.2023
 05.06.2012
 05.06.2012
 10.11.2020
 05.06.2012
 10.11.2020
 05.06.2012
+12.09.2023
+05.06.2012
+10.11.2020
+12.09.2023
 05.06.2012
 05.06.2012
 05.06.2012
 05.06.2012
 05.06.2012
 05.06.2012
+10.11.2020
+05.06.2012
+10.11.2020
 05.06.2012
 05.06.2012
 05.06.2012
@@ -628,41 +653,41 @@ Beschluss
 05.06.2012
 
 Inkrafttreten
+01.07.2011
+01.01.2024
+01.01.2022
+01.01.2022
+01.01.2024
+01.01.2022
+01.01.2024
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
-01.04.2013
-01.04.2013
-01.01.2022
-01.04.2013
-01.01.2022
-01.04.2013
-01.04.2013
-01.01.2022
-01.04.2013
-01.04.2013
-01.04.2013
-01.04.2013
+01.01.2024
 01.04.2013
 01.04.2013
 01.01.2022
 01.04.2013
 01.01.2022
 01.04.2013
+01.01.2024
+01.04.2013
+01.01.2022
+01.01.2024
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
+01.01.2022
+01.04.2013
+01.01.2022
 01.04.2013
 01.04.2013
 01.04.2013
@@ -691,6 +716,7 @@ Inkrafttreten
 01.04.2013
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -719,13 +745,12 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -754,35 +779,41 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2011/3-11
+2023/10-08
+2021/09-03
+2021/09-03
+2023/10-08
+2021/09-03
+2023/10-08
 2021/09-03
 2021/09-03
 2021/09-03
-2021/09-03
-2021/09-03
-2021/09-03
 2013/1-10
 2013/1-10
 2013/1-10
 2013/1-10
 2013/1-10
-2013/1-10
-2013/1-10
-2021/09-03
-2013/1-10
-2021/09-03
-2013/1-10
-2013/1-10
-2021/09-03
-2013/1-10
-2013/1-10
-2013/1-10
-2013/1-10
+2023/10-08
 2013/1-10
 2013/1-10
 2021/09-03
 2013/1-10
 2021/09-03
 2013/1-10
+2023/10-08
+2013/1-10
+2021/09-03
+2023/10-08
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2021/09-03
+2013/1-10
+2021/09-03
 2013/1-10
 2013/1-10
 2013/1-10
@@ -809,13 +840,58 @@ AGS Fundstelle
 2013/1-10
 2013/1-10
 2013/1-10
-2013/1-10
-2013/1-10
-2013/1-10
-2013/1-10
-2013/1-10
-2013/1-10
-
-117.110
 
 7
+
+117.110
+Element
+§ 2 Abs. 1, lit. 44.
+§ 2 Abs. 1, lit. 45.
+§ 2 Abs. 1, lit. 46.
+§ 2 Abs. 1, lit. 47.
+§ 2 Abs. 1, lit. 48.
+§ 2 Abs. 1, lit. 49.
+§ 2 Abs. 1, lit. 50.
+§3
+
+8
+
+Beschluss
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+12.09.2023
+
+Inkrafttreten
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.01.2024
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+
+AGS Fundstelle
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2023/10-08
