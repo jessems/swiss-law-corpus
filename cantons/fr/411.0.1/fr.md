@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7581/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/8484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la scolarité obligatoire
 
 (loi scolaire, LS)
 
-du 09.09.2014 (version entrée en vigueur le 01.01.2023)
+du 09.09.2014 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -231,7 +231,7 @@ Décrète:
 
 <sup>1</sup> L'horaire hebdomadaire comprend un temps mis à la disposition des Eglises et des communautés religieuses reconnues pour l'enseignement religieux confessionnel. A cet effet, les Eglises et les communautés religieuses reconnues ont le droit d'utiliser gratuitement les locaux scolaires.
 
-<sup>2</sup> L'Etat peut participer à la rémunération des personnes chargées de l'enseignement religieux confessionnel selon des modalités fixées par convention. La convention détermine également le statut de ces personnes, lesquelles doivent produire, lors de leur engagement, un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent. Durant une période transitoire expirant le 31 décembre 2041, le candidat ou la candidate retenu‑e doit produire en sus un extrait ordinaire de son casier judiciaire.
+<sup>2</sup> L'Etat peut participer à la rémunération des personnes chargées de l'enseignement religieux confessionnel selon des modalités fixées par convention. La convention détermine également le statut de ces personnes, lesquelles doivent produire, lors de leur engagement, un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse[^2] , ou, pour les ressortissants et ressortissantes étrangers, un document équivalent. Durant une période transitoire expirant le 31 décembre 2041, le candidat ou la candidate retenu‑e doit produire en sus un extrait ordinaire de son casier judiciaire.
 
 <sup>3</sup> Les parents peuvent, sans indication de motifs, déclarer par écrit que leur enfant ne suivra pas les cours d'enseignement religieux confessionnel. Les élèves âgés de 16 ans révolus peuvent agir par eux-mêmes.
 
@@ -383,9 +383,9 @@ Décrète:
 
 ###### Art. 41 Santé des élèves
 
-<sup>1</sup> Les parents veillent à la santé de leurs enfants, en collaboration avec l'école et les partenaires de la santé à l'école. Les thèmes relatifs à la prévention des comportements à risque et à la promotion de la santé sont traités selon une conception générale élaborée en commun par la Direction et la Direction chargée de la promotion de la santé et de la prévention[^2].
+<sup>1</sup> Les parents veillent à la santé de leurs enfants, en collaboration avec l'école et les partenaires de la santé à l'école. Les thèmes relatifs à la prévention des comportements à risque et à la promotion de la santé sont traités selon une conception générale élaborée en commun par la Direction et la Direction chargée de la promotion de la santé et de la prévention[^3].
 
-<sup>2</sup> Les élèves sont soumis périodiquement à des contrôles médicaux et dentaires. Les communes sont responsables de l'organisation et de la mise en œuvre de ces contrôles, selon les instructions et sous la surveillance de la Direction chargée de la promotion de la santé et de la prévention.
+<sup>2</sup> Les élèves sont soumis périodiquement à des contrôles médicaux et dentaires. Les communes sont responsables de l'organisation et de la mise en œuvre de ces contrôles, selon les instructions et sous la surveillance de la Direction chargée de la promotion de la santé et de la prévention[^4].
 
 <sup>3</sup> Les communes s'assurent que les locaux et installations scolaires soient entretenus, adaptés aux élèves et conformes aux normes usuelles de sécurité, d'hygiène et d'ergonomie.
 
@@ -403,7 +403,9 @@ Décrète:
 
 <sup>3</sup> L'utilisation du numéro AVS (NAVS13) est réservée à des fins d'identification des personnes, notamment en lien avec la plate-forme Fri-Pers, ainsi que pour transmettre les données requises par le système d'information statistique suisse.
 
-<sup>4</sup> Les données personnelles peuvent être rendues accessibles au moyen d'une procédure d'appel électronique au sens de l'article 10 al. 2 de la loi du 25 novembre 1994 sur la protection des données. Le Conseil d'Etat en fixe les modalités d'application.
+<sup>3a</sup> Le NAVS13 peut également être transmis à des fins d'identification à la Fédération des services d'identité de l'espace suisse de formation mandatée par la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP). Le Conseil d'Etat édicte les dispositions d'exécution nécessaires.
+
+<sup>4</sup> Les données personnelles peuvent être rendues accessibles au moyen d'une procédure d'appel électronique au sens de l'article 14 al. 4 de la loi du 12 octobre 2023 sur la protection des données[^5]. Le Conseil d'Etat en fixe les modalités d'application.
 
 # 5 Enseignants et enseignantes
 
@@ -441,7 +443,7 @@ Décrète:
 
 <sup>3</sup> Le retrait de l'autorisation d'enseigner est communiqué à la CDIP, en vue d'une inscription sur la liste intercantonale des enseignants et enseignantes auxquels a été retiré le droit d'enseigner.
 
-<sup>4</sup> La procédure d'inscription et de radiation, la voie de droit et l'accès à la liste sont réglés par l'Accord intercantonal sur la reconnaissance des diplômes de fin d'études.
+<sup>4</sup> La procédure d'inscription et de radiation, la voie de droit et l'accès à la liste sont réglés par l'Accord intercantonal sur la reconnaissance des diplômes de fin d'études[^6].
 
 ###### Art. 48 Consultation
 
@@ -524,7 +526,7 @@ Décrète:
 - g) pourvoir au transport des élèves;
 - h) proposer un accueil extrascolaire des élèves, conformément à la législation spéciale, en portant une attention particulière aux transports.
 
-<sup>2<sup>bis</sup></sup> Par analogie avec l'article 26 al. 3<sup>bis</sup> à 3<sup>quater</sup> de la loi du 17 octobre 2001 sur le personnel de l'Etat, les communes peuvent, en tant qu'autorité d'engagement, exiger, pour toute fonction ou activité impliquant des contacts réguliers avec des personnes mineures, un extrait spécial du casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent.
+<sup>2<sup>bis</sup></sup> Par analogie avec l'article 26 al. 3<sup>bis</sup> à 3<sup>quater</sup> de la loi du 17 octobre 2001 sur le personnel de l'Etat[^7], les communes peuvent, en tant qu'autorité d'engagement, exiger, pour toute fonction ou activité impliquant des contacts réguliers avec des personnes mineures, un extrait spécial du casier judiciaire, au sens de l'article 371a du code pénal suisse[^8], ou, pour les ressortissants et ressortissantes étrangers, un document équivalent.
 
 <sup>3</sup> Les communes collaborent étroitement avec les directeurs et directrices dans l'accomplissement de leurs tâches.
 
@@ -570,7 +572,7 @@ Décrète:
 
 <sup>1</sup> Les communes assurent, selon les instructions et sous la surveillance de la Direction, un service qui a pour objet d'aider les élèves par des examens, des conseils et des mesures de soutien en matière de psychologie et par des examens et des traitements en matière de logopédie et de psychomotricité.
 
-<sup>2</sup> Les communes peuvent charger des centres régionaux d'assumer ces tâches. Les thérapeutes du service doivent produire, lors de leur engagement, un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent. Durant une période transitoire expirant le 31 décembre 2041, le candidat ou la candidate retenu‑e doit produire en sus un extrait ordinaire de son casier judiciaire.
+<sup>2</sup> Les communes peuvent charger des centres régionaux d'assumer ces tâches. Les thérapeutes du service doivent produire, lors de leur engagement, un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse[^9], ou, pour les ressortissants et ressortissantes étrangers, un document équivalent. Durant une période transitoire expirant le 31 décembre 2041, le candidat ou la candidate retenu‑e doit produire en sus un extrait ordinaire de son casier judiciaire.
 
 <sup>3</sup> Le service collabore avec les parents, le corps enseignant, le service médico-scolaire et toute personne intervenant auprès de l'élève.
 
@@ -814,7 +816,7 @@ Décrète:
 
 <sup>2</sup> Les communes et les associations de communes ont qualité pour recourir contre les décisions concernant l'organisation et le fonctionnement des cercles scolaires.
 
-<sup>3</sup> Les amendes prononcées par la préfecture sont attaquables conformément à la loi sur la justice.
+<sup>3</sup> Les amendes prononcées par la préfecture sont attaquables conformément à la loi sur la justice[^10].
 
 ###### Art. 93 Décisions en matière de personnel
 
@@ -898,7 +900,7 @@ Décrète:
 
 <sup>2</sup> Le montant de la subvention est décidé par le Conseil d'Etat, sur la base des montants supportés par les communes. La Direction alloue la subvention en fonction des effectifs arrêtés au 15 mai pour chaque cercle scolaire.
 
-<sup>3</sup> Les articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al. 2 entrent en vigueur le 1<sup>er</sup> janvier 2020 en vue de l'année scolaire 2020/21.[^3]
+<sup>3</sup> Les articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al. 2 entrent en vigueur le 1<sup>er</sup> janvier 2020 en vue de l'année scolaire 2020/21.[^11]
 
 ###### Art. 105 Abrogations
 
@@ -910,7 +912,7 @@ Décrète:
 
 ###### Art. 106 Entrée en vigueur et referendum
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^4]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^12]
 
 <sup>2</sup> La présente loi est soumise au referendum législatif. Elle est également soumise au referendum financier facultatif.
 
@@ -970,6 +972,8 @@ Décrète:
 | 05.11.2021 | Section 1a | introduit | 01.01.2023 | 2021_147 |
 | 05.11.2021 | Art. 17 al. 2a | introduit | 01.01.2023 | 2021_147 |
 | 05.11.2021 | Art. 17a | introduit | 01.01.2023 | 2021_147 |
+| 12.10.2023 | Art. 43 al. 3a | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 43 al. 4 | modifié | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -995,6 +999,8 @@ Décrète:
 | Art. 39 al. 3 | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 41 al. 4 | introduit | 27.03.2019 | 01.08.2019 | 2019_020 |
 | Art. 42 al. 1 | modifié | 19.05.2021 | 01.08.2021 | 2021_051 |
+| Art. 43 al. 3a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 43 al. 4 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 48 al. 1 | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 50 al. 2 | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 50 al. 3 | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
@@ -1023,6 +1029,14 @@ Décrète:
 | Annexe 1 | abrogé | 15.09.2020 | 01.01.2021 | 2020_118 |
 
 [^1]: Actuellement: Direction de la formation et des affaires culturelles.
-[^2]: Actuellement: Direction de la santé et des affaires sociales.
-[^3]: Le présent alinéa fait référence à la teneur des articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al. 2 selon la modification du 27.03.2019.
-[^4]: Date d'entrée en vigueur: 1<sup>er</sup> août 2015, à l'exception de l'art. 18 al. 1 qui entre en vigueur le 1<sup>er</sup> août 2016 (ACE 13.01.2015).
+[^2]: RS 311.0
+[^3]: Actuellement: Direction de la santé et des affaires sociales.
+[^4]: Actuellement: Direction de la santé et des affaires sociales.
+[^5]: RSF 17.1
+[^6]: RSF 410.4
+[^7]: RSF 122.70.1
+[^8]: RS 311.0
+[^9]: RS 311.0
+[^10]: RSF 130.1
+[^11]: Le présent alinéa fait référence à la teneur des articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al. 2 selon la modification du 27.03.2019.
+[^12]: Date d'entrée en vigueur: 1<sup>er</sup> août 2015, à l'exception de l'art. 18 al. 1 qui entre en vigueur le 1<sup>er</sup> août 2016 (ACE 13.01.2015).
