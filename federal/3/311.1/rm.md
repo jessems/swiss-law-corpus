@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Lescha federala dals 20 da zercladur 2003 davart il dretg penal per giuvenils (Dretg penal per giuvenils, DPG)"
 short: "DPG"
 lang: "rm"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20230123/rm/xml/fedlex-data-admin-ch-eli-cc-2006-551-20230123-rm-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-2006-551-20240101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart il dretg penal per giuvenils
 
 (Dretg penal per giuvenils, DPG)
 
-dals 20 da zercladur 2003 (versiun dals 23 da schaner 2023)
+dals 20 da zercladur 2003 (versiun dal 1. da schaner 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -377,7 +377,9 @@ La persecuziun penala surannescha en:
 - b. 3 onns, sch’il dretg applitgabel per persunas creschidas prevesa in chasti da detenziun da fin 3 onns per il malfatg;
 - c. 1 onn, sch’il dretg applitgabel per persunas creschidas prevesa in auter chasti per il malfatg.
 
-<sup>2</sup> En cas da malfatgs tenor ils artitgels 111–113, 122, 189–191, 195 e 196 CP[^33] che sa drizzan cunter in uffant sut 16 onns, dura la surannaziun da la persecuziun penala en mintga cas almain fin che la victima ha cumplenì il 25avel onn da vita. Quai vala er, sche tals malfatgs èn vegnids commess avant l’entrada en vigur da questa lescha e sche la persecuziun penala n’è betg anc surannada quel mument.
+<sup>1bis</sup> Sch’ina sentenzia d’emprima instanza è vegnida pronunziada avant la scadenza dal termin da surannaziun, s’extingua la surannaziun.[^33]
+
+<sup>2</sup> En cas da malfatgs tenor ils artitgels 111–113, 122, 182, 189–191 e 195 CP[^34] che sa drizzan cunter in uffant sut 16 onns, dura la surannaziun da la persecuziun penala en mintga cas almain fin che la victima ha cumplenì il 25avel onn da vita.[^35] Quai vala er, sche tals malfatgs èn vegnids commess avant l’entrada en vigur da questa lescha e sche la persecuziun penala n’è betg anc surannada quel mument.
 
 ###### Art. 37 Surannaziun da l’execuziun
 
@@ -392,7 +394,7 @@ Ils chastis suranneschan en:
 
 # 5. chapitel …
 
-###### Art. 38–43[^34]
+###### Art. 38–43[^36]
 
 # 6. chapitel Disposiziuns finalas
 
@@ -400,40 +402,40 @@ Ils chastis suranneschan en:
 
 ###### Art. 44
 
-…[^35]
+…[^37]
 
 ## 2. secziun Disposiziuns transitoricas
 
 ###### Art. 45 Uffants en la vegliadetgna tranter 7 e 10 onns
 
-<sup>1</sup> Mesiras d’educaziun, tractaments spezials e chastis disciplinars, ch’èn vegnids ordinads tenor ils vegls artitgels 84, 85 u 87 CP[^36] envers uffants che n’avevan betg anc cumplenì il 10avel onn da vegliadetgna il mument ch’els han commess il malfatg, ma che n’èn betg vegnids exequids u vegnids exequids mo per part, na vegnan betg pli exequids suenter l’entrada en vigur da questa lescha.
+<sup>1</sup> Mesiras d’educaziun, tractaments spezials e chastis disciplinars, ch’èn vegnids ordinads tenor ils vegls artitgels 84, 85 u 87 CP[^38] envers uffants che n’avevan betg anc cumplenì il 10avel onn da vegliadetgna il mument ch’els han commess il malfatg, ma che n’èn betg vegnids exequids u vegnids exequids mo per part, na vegnan betg pli exequids suenter l’entrada en vigur da questa lescha.
 
-<sup>2</sup> Sch’i dat indizis che l’uffant dovria agid spezial, infurmescha l’autoritad executiva l’autoritad tutelara[^37] u il post spezialisà per l’agid a la giuventetgna designà tenor il dretg chantunal.
+<sup>2</sup> Sch’i dat indizis che l’uffant dovria agid spezial, infurmescha l’autoritad executiva l’autoritad tutelara[^39] u il post spezialisà per l’agid a la giuventetgna designà tenor il dretg chantunal.
 
 ###### Art. 46 Execuziun da la detenziun
 
 <sup>1</sup>
 
-Per giuvenils ch’eran vegnids sentenziads ad ina detenziun tenor il vegl artitgel 95 cifra 1 alinea 1 CP[^38] èn applitgablas las suandantas disposiziuns da questa lescha:
+Per giuvenils ch’eran vegnids sentenziads ad ina detenziun tenor il vegl artitgel 95 cifra 1 alinea 1 CP[^40] èn applitgablas las suandantas disposiziuns da questa lescha:
 
 - a. l’artitgel 26 davart l’execuziun da la detenziun en furma d’ina prestaziun persunala;
 - b. l’artitgel 27 alinea 1 davart l’execuziun da la detenziun en furma da l’execuziun a dis u da la mesa-praschunia;
 - c. l’artitgel 27 alinea 5 davart la designaziun d’ina persuna accumpagnanta;
 - d. ils artitgels 28–31 davart la relaschada cundiziunada.
 
-<sup>2</sup> Fin ch’ils chantuns han creà las instituziuns necessarias per exequir la detenziun tenor l’artitgel 27 da questa lescha (art. 48), resta applitgabel il vegl artitgel 95 cifra 3 alinea 1 CP[^39]. La detenziun sto vegnir exequida uschenavant sco pussaivel tenor l’artitgel 27 alineas 2–4 da questa lescha.
+<sup>2</sup> Fin ch’ils chantuns han creà las instituziuns necessarias per exequir la detenziun tenor l’artitgel 27 da questa lescha (art. 48), resta applitgabel il vegl artitgel 95 cifra 3 alinea 1 CP[^41]. La detenziun sto vegnir exequida uschenavant sco pussaivel tenor l’artitgel 27 alineas 2–4 da questa lescha.
 
 ###### Art. 47 Ordinaziun ed execuziun da mesiras da protecziun
 
 <sup>1</sup> Las disposiziuns davart las mesiras da protecziun (art. 10 e 12–20) èn applitgablas er, sch’in malfatg è vegnì commess u giuditgà avant l’entrada en vigur da questa lescha. Mesiras da protecziun ch’èn vegnidas ordinadas pervia da malfatgs ch’il giuvenil ha commess avant la cumplenida da ses 15avel onn da vegliadetgna ed avant l’entrada en vigur da questa lescha fineschan il pli tard, cur ch’il giuvenil ha cumplenì il 20avel onn da vegliadetgna.
 
-<sup>2</sup> Tractaments spezials en il senn dals vegls artitgels 85 e 92 CP[^40] vegnan cuntinuads sco tractaments ambulants (art. 14) u sco plazzaments (art. 15). Sche las premissas per questas mesiras da protecziun n’èn betg ademplidas, infurmescha l’autoritad executiva l’autoritad civila chantunala cumpetenta.
+<sup>2</sup> Tractaments spezials en il senn dals vegls artitgels 85 e 92 CP[^42] vegnan cuntinuads sco tractaments ambulants (art. 14) u sco plazzaments (art. 15). Sche las premissas per questas mesiras da protecziun n’èn betg ademplidas, infurmescha l’autoritad executiva l’autoritad civila chantunala cumpetenta.
 
 ###### Art. 48 Instituziuns per l’execuziun dal plazzament e da la detenziun
 
 Fin il pli tard 10 onns suenter l’entrada en vigur da questa lescha creeschan ils chantuns las instituziuns necessarias per exequir il plazzament (art. 15) e la detenziun (art. 27).
 
-## 2a. secziun[^41] Disposiziun transitorica da la midada dals 19 da zercladur 2015
+## 2a. secziun[^43] Disposiziun transitorica da la midada dals 19 da zercladur 2015
 
 ###### Art. 48a
 
@@ -445,11 +447,11 @@ Per giuvenils, envers ils quals è vegnida ordinada ina mesira avant l’entrada
 
 <sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
-<sup>2</sup> Ella entra en vigur a medem temp sco las midadas dals 13 da december 2002[^42] dal Cudesch penal e sco las midadas dals 21 da mars 2003[^43] da la Lescha penala militara.
+<sup>2</sup> Ella entra en vigur a medem temp sco las midadas dals 13 da december 2002[^44] dal Cudesch penal e sco las midadas dals 21 da mars 2003[^45] da la Lescha penala militara.
 
 <sup>3</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2007[^44]
+Data da l’entrada en vigur: 1. da schaner 2007[^46]
 
 [^1]: SR 101
 [^2]: BBl 1999 1979
@@ -483,15 +485,17 @@ Data da l’entrada en vigur: 1. da schaner 2007[^44]
 [^30]: Integrà tras la cifra 1 da l’agiunta da la Procedura penala per giuvenils dals 20 da mars 2009, en vigur dapi il 1. da schan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
 [^31]: SR 311.0
 [^32]: SR 311.0
-[^33]: SR 311.0. Ussa: tenor ils art. 111–113, 122, 182, 189–191 e 195.
-[^34]: Abolì tras la cifra 1 da l’agiunta da la Procedura penala per giuvenils dals 20 da mars 2009, cun effect dapi il 1. da schan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^35]: Las midadas pon vegnir consultadas en la AS 2006 3545.
-[^36]: AS 1971 777
-[^37]: Dapi l’entrada en vigur da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants; AS 2011 725) il 1. da schan. 2013: autoritad per la protecziun d’uffants.
+[^33]: Integrà tras la cifra 5 da l’agiunta 1 da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^34]: SR 311.0
+[^35]: Versiun tenor la cifra 5 da l’agiunta 1 da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468, BBl 2019 6697).
+[^36]: Abolì tras la cifra 1 da l’agiunta da la Procedura penala per giuvenils dals 20 da mars 2009, cun effect dapi il 1. da schan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^37]: Las midadas pon vegnir consultadas en la AS 2006 3545.
 [^38]: AS 1971 777
-[^39]: AS 1971 777
+[^39]: Dapi l’entrada en vigur da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants; AS 2011 725) il 1. da schan. 2013: autoritad per la protecziun d’uffants.
 [^40]: AS 1971 777
-[^41]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (midadas dal dretg da sancziuns), en vigur dapi il 1. da fan. 2016 (AS 2016 1249; BBl 2012 4721).
-[^42]: AS 2006 3459
-[^43]: AS 2006 3389
-[^44]: COCF dals 5 da fan. 2006
+[^41]: AS 1971 777
+[^42]: AS 1971 777
+[^43]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (midadas dal dretg da sancziuns), en vigur dapi il 1. da fan. 2016 (AS 2016 1249; BBl 2012 4721).
+[^44]: AS 2006 3459
+[^45]: AS 2006 3389
+[^46]: COCF dals 5 da fan. 2006

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Legge federale del 20 giugno 2003 sul diritto penale minorile (Diritto penale minorile, DPMin)"
 short: "DPMin"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2006-551-20230123-it-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-551-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul diritto penale minorile
 
 (Diritto penale minorile, DPMin)
 
-del 20 giugno 2003 (Stato 23 gennaio 2023)
+del 20 giugno 2003 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -376,7 +376,10 @@ L’azione penale si prescrive:
 - a. in cinque anni, se secondo il diritto applicabile agli adulti per il reato è comminata una pena privativa della libertà superiore a tre anni;
 - b. in tre anni, se secondo il diritto applicabile agli adulti per il reato è comminata una pena privativa della libertà non superiore a tre anni;
 - c. in un anno, se secondo il diritto applicabile agli adulti per il reato è comminata un’altra pena.
-- [tab] <sup>2</sup> In caso di reati secondo gli articoli 111–113, 122, 189–191, 195 e 196 CP[^31], diretti contro una persona minore di 16 anni, l’azione penale non si prescrive in nessun caso prima che la vittima compia il 25° anno di età. Ciò vale anche se il reato è stato commesso prima dell’entrata in vigore della presente legge e a tale momento l’azione penale non si è ancora prescritta.
+
+<sup>1bis</sup> Se prima della scadenza del termine di prescrizione è stata pronunciata una sentenza di primo grado, la prescrizione si estingue.[^31]
+
+- [tab] <sup>2</sup> In caso di reati secondo gli articoli 111–113, 122, 182, 189–191 e 195 CP[^32], diretti contro una persona minore di 16 anni, l’azione penale non si prescrive in nessun caso prima che la vittima compia il 25° anno di età.[^33] Ciò vale anche se il reato è stato commesso prima dell’entrata in vigore della presente legge e a tale momento l’azione penale non si è ancora prescritta.
 
 ###### Art. 37 Prescrizione della pena
 
@@ -391,7 +394,7 @@ La pena si prescrive:
 
 # Capitolo 5: ...
 
-###### Art. 38 a 43[^32]
+###### Art. 38 a 43[^34]
 
 # Capitolo 6: Disposizioni finali
 
@@ -399,40 +402,40 @@ La pena si prescrive:
 
 ###### Art. 44
 
-...[^33]
+...[^35]
 
 ## Sezione 2: Disposizioni transitorie
 
 ###### Art. 45 Fanciulli di età compresa tra i sette e i dieci anni
 
-<sup>1</sup> Le misure educative, i trattamenti speciali e le pene disciplinari ordinati in virtù degli ex articoli 84, 85 o 87 CP[^34] nei confronti di fanciulli che al momento del fatto non avevano ancora compiuto i dieci anni e non ancora eseguiti o eseguiti soltanto in parte non sono più eseguiti dopo l’entrata in vigore della presente legge.
+<sup>1</sup> Le misure educative, i trattamenti speciali e le pene disciplinari ordinati in virtù degli ex articoli 84, 85 o 87 CP[^36] nei confronti di fanciulli che al momento del fatto non avevano ancora compiuto i dieci anni e non ancora eseguiti o eseguiti soltanto in parte non sono più eseguiti dopo l’entrata in vigore della presente legge.
 
-<sup>2</sup> Qualora vi siano indizi secondo i quali il fanciullo necessita di un aiuto particolare, l’autorità d’esecuzione ne informa l’autorità tutoria[^35] o il servizio di aiuto alla gioventù designato dal diritto cantonale.
+<sup>2</sup> Qualora vi siano indizi secondo i quali il fanciullo necessita di un aiuto particolare, l’autorità d’esecuzione ne informa l’autorità tutoria[^37] o il servizio di aiuto alla gioventù designato dal diritto cantonale.
 
 ###### Art. 46 Esecuzione della privazione della libertà
 
 <sup>1</sup>
 
-Ai minori che in virtù dell’ex articolo 95 numero 1 primo comma CP[^36] sono stati condannati alla carcerazione si applicano le seguenti disposizioni della presente legge:
+Ai minori che in virtù dell’ex articolo 95 numero 1 primo comma CP[^38] sono stati condannati alla carcerazione si applicano le seguenti disposizioni della presente legge:
 
 - a. l’articolo 26 sull’esecuzione della privazione della libertà sotto forma di prestazione personale;
 - b. l’articolo 27 capoverso 1 sull’esecuzione della privazione della libertà per giorni o sotto forma di semiprigionia;
 - c. l’articolo 27 capoverso 5 sulla designazione di una persona idonea che accompagni il minore;
 - d. gli articoli 28–31 sulla liberazione condizionale.
 
-<sup>2</sup> Fino a quando i Cantoni non abbiano creato gli istituti necessari per l’esecuzione della privazione della libertà secondo l’articolo 27 della presente legge (art. 48), l’ex articolo 95 numero 3 primo comma CP[^37] rimane applicabile. La privazione della libertà dev’essere eseguita per quanto possibile conformemente all’articolo 27 capoversi 2–4 della presente legge.
+<sup>2</sup> Fino a quando i Cantoni non abbiano creato gli istituti necessari per l’esecuzione della privazione della libertà secondo l’articolo 27 della presente legge (art. 48), l’ex articolo 95 numero 3 primo comma CP[^39] rimane applicabile. La privazione della libertà dev’essere eseguita per quanto possibile conformemente all’articolo 27 capoversi 2–4 della presente legge.
 
 ###### Art. 47 Decisione e esecuzione di misure protettive
 
 <sup>1</sup> Le disposizioni relative alle misure protettive (art. 10 e 12–20) sono applicabili anche quando un atto è stato commesso o giudicato prima dell’entrata in vigore della presente legge. Le misure protettive cessano al più tardi quando l’interessato compie il ventesimo anno di età se sono state ordinate per atti ch’egli aveva commesso prima di aver compiuto i 15 anni e prima dell’entrata in vigore della presente legge.
 
-<sup>2</sup> I trattamenti speciali ai sensi degli ex articoli 85 e 92 CP[^38] vengono proseguiti sotto forma di trattamento ambulatoriale (art. 14) o di collocamento (art. 15). Se i presupposti per queste misure protettive non sono adempiuti, l’autorità d’esecuzione informa la competente autorità civile del Cantone.
+<sup>2</sup> I trattamenti speciali ai sensi degli ex articoli 85 e 92 CP[^40] vengono proseguiti sotto forma di trattamento ambulatoriale (art. 14) o di collocamento (art. 15). Se i presupposti per queste misure protettive non sono adempiuti, l’autorità d’esecuzione informa la competente autorità civile del Cantone.
 
 ###### Art. 48 Istituti per l’esecuzione del collocamento e della privazione della libertà
 
 I Cantoni creano al più tardi dopo dieci anni dall’entrata in vigore della presente legge gli istituti necessari per l’esecuzione del collocamento (art. 15) e della privazione della libertà (art. 27).
 
-## Sezione 2a:[^39] Disposizione transitoria della modifica del 19 giugno 2015
+## Sezione 2a:[^41] Disposizione transitoria della modifica del 19 giugno 2015
 
 ###### Art. 48a
 
@@ -444,11 +447,11 @@ Ai minori nei confronti dei quali è stata ordinata una misura prima dell’entr
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Entra in vigore contemporaneamente alla modifica del 13 dicembre 2002[^40] del Codice penale e alla modifica del 21 marzo 2003[^41] del Codice penale militare.
+<sup>2</sup> Entra in vigore contemporaneamente alla modifica del 13 dicembre 2002[^42] del Codice penale e alla modifica del 21 marzo 2003[^43] del Codice penale militare.
 
 <sup>3</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2007[^42]
+Data dell’entrata in vigore: 1° gennaio 2007[^44]
 
 [^1]: RS 101
 [^2]: FF 1999 1669
@@ -480,15 +483,17 @@ Data dell’entrata in vigore: 1° gennaio 2007[^42]
 [^28]: Introdotto dall’all. n. 1 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 [^29]: RS 311.0
 [^30]: RS 311.0
-[^31]: RS 311.0. Ora: secondo gli art. 111–113, 122, 182, 189–191 e 195.
-[^32]: Abrogati dall’all. n. 1 della Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^33]: Le mod. possono essere consultate alla RU 2006 3545.
-[^34]: RU 1971 777
-[^35]: Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione dei minori.
+[^31]: Introdotto dall’all. 1 n. 5 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^32]: RS 311.0
+[^33]: Nuovo testo giusta l’all. 1 n. 5 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^34]: Abrogati dall’all. n. 1 della Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^35]: Le mod. possono essere consultate alla RU 2006 3545.
 [^36]: RU 1971 777
-[^37]: RU 1971 777
+[^37]: Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione dei minori.
 [^38]: RU 1971 777
-[^39]: Introdotta dall’all. n. 2 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° lug. 2016 (RU 2016 1249; FF 2012 4181).
-[^40]: RU 2006 3459
-[^41]: RU 2006 3389
-[^42]: DCF del 5 lug. 2006.
+[^39]: RU 1971 777
+[^40]: RU 1971 777
+[^41]: Introdotta dall’all. n. 2 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° lug. 2016 (RU 2016 1249; FF 2012 4181).
+[^42]: RU 2006 3459
+[^43]: RU 2006 3389
+[^44]: DCF del 5 lug. 2006.
