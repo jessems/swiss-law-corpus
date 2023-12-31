@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordinanza del 15 agosto 2018 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20231015/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20231015-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’entrata e il rilascio del visto
 
 (OEV)
 
-del 15 agosto 2018 (Stato 15 ottobre 2023)
+del 15 agosto 2018 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -158,7 +158,7 @@ In casi motivati, in particolare per motivi umanitari o per salvaguardare intere
 
 ###### Art. 8 Obbligo del visto per soggiorni di breve durata
 
-<sup>1</sup> I cittadini di uno degli Stati di cui all’allegato I del regolamento (UE) 2018/1806[^37] sono soggetti all’obbligo del visto per soggiorni di breve durata.[^38]
+<sup>1</sup> I cittadini di uno degli Stati di cui all’allegato I del regolamento (UE) 2018/1806<sup>[^37]</sup> sono soggetti all’obbligo del visto per soggiorni di breve durata.[^38]
 
 <sup>2</sup>
 
@@ -907,9 +907,11 @@ Allegato 2
 
 Albania
 
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 
 Georgia
+
+Kosovo
 
 Macedonia del Nord
 
@@ -1009,8 +1011,8 @@ Regolamento delegato (UE) 2023/222 della Commissione del 1° dicembre 2022 sulla
 [^34]: Nuovo testo giusta il n. I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
 [^35]: Nuovo testo giusta il n. I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
 [^36]: RS 0.748.0
-[^37]: Regolamento (UE) 2018/1806 del Parlamento europeo e del Consiglio, del 14 novembre 2018, che adotta l’elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all’atto dell’attraversamento delle frontiere esterne e l’elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo, GU L 303 del 28.11.2018, pag. 39; modificato da ultimo da il regolamento (UE) 2019/592, GU L 103l del 12.4.2019, pag. 1.
-[^38]: Nuovo testo giusta il n. I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6415).
+[^37]: Regolamento (UE) 2018/1806 del Parlamento europeo e del Consiglio, del 14 novembre 2018, che adotta l’elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all’atto dell’attraversamento delle frontiere esterne e l’elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo, GU L 303 del 28.11.2018, pag. 39; modificato da ultimo dal regolamento (UE) 2023/850, GU L 110 del 25.4.2023, pag. 1.
+[^38]: Nuovo testo giusta il n. I dell’O del 17 mag. 2023, in vigore dal 1° gen. 2024 (RU 2023 262).
 [^39]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
 [^40]: Decisione del Consiglio, del 30 nov. 1994, relativa a un’azione comune adottata dal Consiglio sulla base dell’art. K.3, par. 2, lett. b) del trattato sull’Unione europea in materia di agevolazioni per i viaggi compiuti da scolari di paesi terzi residenti in uno Stato membro (94/795/GAI), versione della GU L 327 del 19.12.1994, pag. 1.
 [^41]: Nuovo testo giusta il n. I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6415).
