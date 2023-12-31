@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordonnance du 3 mars 1997 sur la prévoyance professionnelle obligatoire des chômeurs"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20220101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur la prévoyance professionnelle obligatoire des chômeurs
 
-du 3 mars 1997 (État le 1<sup>er</sup> janvier 2022)
+du 3 mars 1997 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -70,7 +70,7 @@ Le salaire journalier coordonné correspond à la somme:
 
 <sup>1</sup> Les prestations versées en cas de décès ou d’invalidité se calculent sur la base du salaire coordonné de la période de contrôle au cours de laquelle l’événement assuré s’est produit. Si l’assuré ne peut se conformer aux prescriptions de contrôle, en raison de l’événement, les jours de chaque période de contrôle antérieurs à la survenance de l’événement sont considérés comme contrôlés.
 
-<sup>2</sup> Le montant des rentes se calcule sur la base de l’avoir de vieillesse acquis par l’assuré avant le début de l’assurance et de la somme des bonifications de vieillesse afférentes aux années manquantes depuis le début de l’assurance jusqu’à l’âge ouvrant le droit à la retraite, sans intérêts.[^12]
+<sup>2</sup> Le montant des rentes se calcule sur la base de l’avoir de vieillesse acquis par l’assuré avant le début de l’assurance et de la somme des bonifications de vieillesse afférentes aux années manquantes depuis le début de l’assurance jusqu’à l’âge de référence fixé à l’art. 13, al. 1, LPP, sans intérêts.[^12]
 
 ###### Art. 7 Cessation de l’affiliation des chômeurs à l’assurance obligatoire
 
@@ -110,11 +110,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1997.
 [^5]: RS 831.20
 [^6]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 2551).
-[^8]: Introduit par le ch. 3 de l’annexe à l’O du 10 juin 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4279).
+[^8]: Introduit par l’annexe ch. 3 de l’O du 10 juin 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4279).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 2551).
 [^10]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 2551).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 2551).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 202).
+[^12]: Nouvelle teneur selon l’annexe ch. 13 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
 [^13]: Actuellement «art. 2, al. 3, LPP»
 [^14]: Actuellement «ou 3»
 [^15]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4689).
