@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/497"
 title: "Verordnung vom 16. August 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten (VAND)"
 short: "VAND"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2017-497-20211201-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-497-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Aufsicht über die nachrichtendienstlichen Tätigkeiten
 
 (VAND)
 
-vom 16. August 2017 (Stand am 1. Dezember 2021)
+vom 16. August 2017 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -98,12 +98,12 @@ Die AB-ND reicht den Entwurf ihres Budgets jährlich via das Eidgenössische Dep
 
 Die UKI kann zur Ausübung ihres Kontrollauftrags insbesondere folgende Prüfhandlungen durchführen:
 
-- a. Sie überprüft die Funkaufklärungsaufträge, die der NDB und der NDA dem Zentrum für elektronische Operationen (ZEO) erteilen, auf ihre Rechtmässigkeit.
+- a.[^4] Sie überprüft die Funkaufklärungsaufträge, die der NDB und der NDA dem Dienst für Cyber- und elektromagnetische Aktionen (CEA) erteilen, auf ihre Rechtmässigkeit.
 - b. Sie sieht die Anträge zur Kabelaufklärung, die Entscheide über Genehmigungen und Freigaben sowie die Kabelaufklärungsaufträge ein.
-- c. Sie sieht die Dokumente des ZEO zu Planung, Aufbau und Nutzen der Funk- und Kabelaufklärungsaufträge ein.
+- c.[^5] Sie sieht die Dokumente des CEA zu Planung, Aufbau und Nutzen der Funk- und Kabelaufklärungsaufträge ein.
 - d. Sie untersucht die Resultate der Funk- und Kabelaufklärung stichprobenweise.
-- e. Sie untersucht Abläufe, Daten und Systeme des ZEO, die sie sich nach ihren Weisungen separat dokumentieren lassen kann.
-- f. Sie kann die Mitarbeiterinnen und Mitarbeiter des NDB und des NDA sowie des ZEO mündlich oder schriftlich befragen.
+- e.[^6] Sie untersucht Abläufe, Daten und Systeme des CEA, die sie sich nach ihren Weisungen separat dokumentieren lassen kann.
+- f.[^7] Sie kann die Mitarbeiterinnen und Mitarbeiter des NDB, des NDA und des CEA mündlich oder schriftlich befragen.
 
 <sup>2</sup> Sie prüft die Funkaufklärungsaufträge in der Regel jährlich. Sie prüft den Vollzug der Kabelaufklärungsaufträge innerhalb von sechs Monaten ab Beginn der Aufklärung. Dauert die Ausführung eines Kabelaufklärungsauftrags länger als sechs Monate, so prüft sie den Vollzug mindestens jährlich.
 
@@ -161,7 +161,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 ###### Art. 16 Übergangsbestimmung
 
-Die Mitglieder der UKI, die nach den Bestimmungen der Verordnung vom 17. Oktober 2012[^4] über die elektronische Kriegsführung und die Funkaufklärung gewählt wurden, bleiben bis zum Ablauf der ordentlichen Amtsdauer im Amt.
+Die Mitglieder der UKI, die nach den Bestimmungen der Verordnung vom 17. Oktober 2012[^8] über die elektronische Kriegsführung und die Funkaufklärung gewählt wurden, bleiben bis zum Ablauf der ordentlichen Amtsdauer im Amt.
 
 ###### Art. 17 Inkrafttreten
 
@@ -175,10 +175,14 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^5]
+…[^9]
 
 [^1]: SR 121
 [^2]: SR 510.10
 [^3]: Aufgehoben durch Ziff. II 1 der V vom 27. Okt. 2021, mit Wirkung seit 1. Dez. 2021 (AS 2021 670).
-[^4]: SR 510.292
-[^5]: Die Änderungen können unter AS 2017 4231 konsultiert werden.
+[^4]: Fassung gemäss Ziff. II 2 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^5]: Fassung gemäss Ziff. II 2 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^6]: Fassung gemäss Ziff. II 2 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^7]: Fassung gemäss Ziff. II 2 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^8]: SR 510.292
+[^9]: Die Änderungen können unter AS 2017 4231 konsultiert werden.
