@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.1"
 title: "Gesetz über die Archivierung"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207278/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23598"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'archivage (LArch)
-du 31.03.2009 (état au 01.07.2021)
+du 31.03.2009 (état au 01.01.2024)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -41,7 +41,7 @@ conservation d’archives textuelles, sonores ou iconographiques, dans l’inté
 Art. 3
 Définitions
 1
-Par documents sont entendus toute information enregistrée sur quelque support que ce soit, ainsi que tous les outils et toutes les données complémen taires qui sont nécessaires à la compréhension et à l’utilisation de ces informations.
+Par documents sont entendus toute information enregistrée sur quelque support que ce soit, ainsi que tous les outils et toutes les données complémentaires qui sont nécessaires à la compréhension et à l’utilisation de ces informations.
 2
 
 Les documents qui présentent une valeur d’information grande et durable au
@@ -204,7 +204,7 @@ Art. 14
 Archivage des données personnelles
 1
 Les données personnelles qui ne sont plus utilisées, au sens de l’article 19 de
-la loi du 19 février 1986 sur la protection des données (LCPD) 1), peuvent être
+la loi du 19 février 1986 sur la protection des données (LCPD) 2), peuvent être
 confiées aux Archives dans la mesure où leur archivage est justifié selon la
 présente loi.
 2
@@ -229,7 +229,7 @@ Tâches des Archives de l’Etat
 Les Archives de l’Etat assument notamment les tâches suivantes:
 a
 b
-1)
+2)
 
 elles collectent, classent et conservent tous les documents ayant une valeur archivistique des autorités soumises à l’obligation de les leur proposer et, si nécessaire, les restaurent;
 elles contribuent à la transmission du savoir historique et à la recherche
@@ -269,8 +269,8 @@ Art. 16
 Principe
 1
 Les archives des autorités au sens de l’article 3, alinéa 4 sont accessibles au
-public selon les dispositions de la loi du 2 novembre 1993 sur l’information du
-public (loi sur l’information; LIn)1) et de la loi sur la protection des données.
+public selon les dispositions de la loi du 2 novembre 1993 sur l’information et
+l'aide aux médias (LIAM)3) et de la loi sur la protection des données. *
 2
 
 L’accès du public à des archives d’autres provenances est régi par les
@@ -287,7 +287,7 @@ autant qu’ils ne contiennent pas de données personnelles.
 Le délai de 30 ans commence à courir à la date du document le plus récent
 du dossier.
 
-1)
+3)
 
 RSB 107.1
 
@@ -423,9 +423,9 @@ Les actes législatifs suivants sont modifiés:
 3.
 
 Loi du 2 novembre 1993 sur l’information du public (Loi sur l’information,
-LIn)1)
-Loi du 19 février 1986 sur la protection des données (LCPD) 2)
-Loi du 16 mars 1998 sur les communes (LCo)3)
+LIn)4)
+Loi du 19 février 1986 sur la protection des données (LCPD)5)
+Loi du 16 mars 1998 sur les communes (LCo)6)
 
 Art. 29
 Entrée en vigueur
@@ -441,9 +441,9 @@ le vice-chancelier: Krähenbühl
 ACE no 1898 du 4 novembre 2009:
 entrée en vigueur le 1er janvier 2010
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 RSB 107.1
 RSB 152.04
@@ -457,10 +457,12 @@ Tableau des modifications par date de décision
 Décision
 31.03.2009
 07.04.2021
+05.09.2022
 
 Entrée en vigueur
 01.01.2010
 01.07.2021
+01.01.2024
 
 Elément
 
@@ -470,12 +472,15 @@ Référence ROB
 
 Texte législatif
 Art. 11 al. 2
+Art. 16 al. 1
 
 première version
+modifié
 modifié
 
 09-146
 21-033
+23-073
 
 108.1
 
@@ -488,13 +493,16 @@ Décision
 
 Texte législatif
 Art. 11 al. 2
+Art. 16 al. 1
 
 31.03.2009
 07.04.2021
+05.09.2022
 
 Entrée en vigueur
 01.01.2010
 01.07.2021
+01.01.2024
 
 Modification
 
@@ -502,6 +510,8 @@ Référence ROB
 
 première version
 modifié
+modifié
 
 09-146
 21-033
+23-073

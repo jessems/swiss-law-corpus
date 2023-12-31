@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.1"
 title: "Gesetz über die Archivierung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207278/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23598"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Archivierung (ArchG)
-vom 31.03.2009 (Stand 01.07.2021)
+vom 31.03.2009 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -80,8 +80,7 @@ Dieses Gesetz gilt für die Archivierung der Unterlagen von Behörden im Sinn
 von Artikel 3 Absatz 4.
 2
 
-Es gilt auch für die Archivierung der Unterlagen von Behörden gemäss Absatz
-1, die aufgelöst worden sind.
+Es gilt auch für die Archivierung der Unterlagen von Behörden gemäss Absatz 1, die aufgelöst worden sind.
 Art. 5
 
 Grundsätze der Archivierung
@@ -200,7 +199,7 @@ Art. 14
 Archivierung von Personendaten
 1
 Im Sinne von Artikel 19 des Datenschutzgesetzes vom 19. Februar 1986
-(KDSG)1) nicht mehr benötigte Personendaten dürfen dem Archiv überlassen
+(KDSG)2) nicht mehr benötigte Personendaten dürfen dem Archiv überlassen
 werden, soweit eine Archivierung nach diesem Gesetz angezeigt ist.
 2
 
@@ -227,7 +226,7 @@ Das Staatsarchiv erfüllt namentlich folgende Aufgaben:
 a
 b
 c
-1)
+2)
 
 es übernimmt, ordnet und bewahrt alle archivwürdigen Unterlagen der anbietepflichtigen Behörden auf und restauriert sie bei Bedarf,
 es trägt zur Vermittlung historischen Wissens und zur historischen Forschung für die Bedürfnisse des Kantons, der Wissenschaft und der Kultur
@@ -259,8 +258,9 @@ des Staatsarchivs durch Verordnung.
 Art. 16
 Grundsatz
 1
-Das Archivgut der Behörden gemäss Artikel 3 Absatz 4 steht der Öffentlichkeit
-nach den Bestimmungen des Gesetzes vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz, IG) 1) und des Datenschutzgesetzes zur Einsichtnahme zur Verfügung.
+Das Archivgut der Behörden gemäss Artikel 3 Absatz 4 steht der Öffentlichkeit nach den Bestimmungen des Gesetzes vom 2. November 1993 über die
+Information und die Medienförderung (IMG)3) und des Datenschutzgesetzes zur
+Einsichtnahme zur Verfügung. *
 2
 
 Der Zugang der Öffentlichkeit zu Archivgut anderer Herkunft richtet sich nach
@@ -276,7 +276,7 @@ Unterlagen, die nach Artikel 16 Absatz 1 nicht zur Einsichtnahme durch die
 Die Frist von 30 Jahren beginnt mit dem Datum der jüngsten Unterlage eines
 Dossiers zu laufen.
 
-1)
+3)
 
 BSG 107.1
 
@@ -288,12 +288,12 @@ Art. 18
 Unterlagen mit Personendaten
 1
 Unterlagen, deren Zugänglichkeit beschränkt oder ausgeschlossen ist, weil
-sie Personendaten enthalten, stehen der Öffentlichkeit nach Ablauf dreier Jahre
-nach dem Tod der Person zur Einsichtnahme zur Verfügung, sofern die Frist
+sie Personendaten enthalten, stehen der Öffentlichkeit nach Ablauf dreier Jahre nach dem Tod der Person zur Einsichtnahme zur Verfügung, sofern die Frist
 von 30 Jahren nach Artikel 17 abgelaufen ist.
 2
 
-Ist das Todesdatum einer Person nicht bekannt, stehen die Unterlagen der Öffentlichkeit ab dem 110. Altersjahr der betroffenen Person zur Einsichtnahme
+Ist das Todesdatum einer Person nicht bekannt, stehen die Unterlagen der
+Öffentlichkeit ab dem 110. Altersjahr der betroffenen Person zur Einsichtnahme
 zur Verfügung, sofern die Frist von 30 Jahren nach Artikel 17 abgelaufen ist.
 3
 
@@ -305,8 +305,7 @@ Die Zugänglichkeit zu Unterlagen nach den Absätzen 1 bis 3 bleibt eingeschrän
 des Bundesrechts oder des kantonalen Rechts dies verlangt.
 5
 
-Die Frist von 110 Jahren beginnt mit dem Datum der jüngsten Unterlage eines
-Dossiers zu laufen.
+Die Frist von 110 Jahren beginnt mit dem Datum der jüngsten Unterlage eines Dossiers zu laufen.
 Art. 19
 Benützung durch die abliefernden Stellen
 1
@@ -406,9 +405,9 @@ Folgende Erlasse werden geändert:
 2.
 3.
 
-Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz, IG)1)
-Datenschutzgesetz vom 19. Februar 1986 (KDSG)2)
-Gemeindegesetz vom 16. März 1998 (GG)3)
+Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz, IG)4)
+Datenschutzgesetz vom 19. Februar 1986 (KDSG)5)
+Gemeindegesetz vom 16. März 1998 (GG)6)
 
 Art. 29
 Inkrafttreten
@@ -424,9 +423,9 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr.1898 vom 4. November 2009:
 Inkraftsetzung auf den 1. Januar 2010
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 BSG 107.1
 BSG 152.04
@@ -440,22 +439,27 @@ BSG 170.11
 Beschluss
 31.03.2009
 07.04.2021
+05.09.2022
 
 Inkrafttreten
 01.01.2010
 01.07.2021
+01.01.2024
 
 Element
 Erlass
 Art. 11 Abs. 2
+Art. 16 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 BAG-Fundstelle
 09-146
 21-033
+23-073
 
 108.1
 
@@ -465,19 +469,24 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 11 Abs. 2
+Art. 16 Abs. 1
 
 Beschluss
 31.03.2009
 07.04.2021
+05.09.2022
 
 Inkrafttreten
 01.01.2010
 01.07.2021
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 BAG-Fundstelle
 09-146
 21-033
+23-073
