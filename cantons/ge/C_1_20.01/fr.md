@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d'application de la loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2023-07-12"
-source: "https://www.lexfind.ch/tolv/231093/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 12 juillet 2023
+Dernières modifications au 1er janvier 2024
 
 Règlement d'application de la loi
 sur les bourses et prêts d'études
@@ -186,17 +186,28 @@ Le service peut octroyer des bourses pour des cas de rigueur, en particulier pou
 qui, pour des raisons familiales, personnelles ou de santé, se trouveraient dans une situation de précarité.
 Art. 17
 Indexation
-1 Les montants des bourses, des prêts, de la franchise, des frais de formation et du supplément d'intégration
-sont indexés tous les 2 ans au coût de la vie par révision des montants dans le présent règlement.
+1 Les montants des bourses et prêts d'études, de la franchise, du forfait pour les frais annuels de logement, du
+supplément d'intégration et des frais de formation sont indexés tous les 2 ans au coût de la vie par révision des
+montants dans le présent règlement, pour autant que l'indice genevois des prix à la consommation du mois
+d'avril de l'année en cours ait augmenté d'au moins 1,5 point depuis la précédente indexation. L'indexation
+déploie ses effets au 1er septembre de l'année en cours. Les montants sont arrondis à la dizaine inférieure ou
+supérieure la plus proche.(8)
+2 Les montants relatifs au forfait pour les frais annuels de logement correspondent au minimum aux montants
+prévus par l'article 10, alinéa 1, lettre b, de la loi fédérale sur les prestations complémentaires à l’AVS et à l’AI,
+du 6 octobre 2006, à l'exception du forfait pour une personne seule figurant à l'article 12, alinéa 2, lettre a, du
+présent règlement.(8)
 Montants indexés des bourses et prêts d'études
-2 Compte tenu de l'indexation, le montant maximum annuel des bourses et/ou prêts d'études figurant à l'article
+3 Compte tenu de l'indexation, le montant maximum annuel des bourses et/ou prêts d'études figurant à l'article
 22, alinéa 1, de la loi, s'élève à :
 a) 12 550 francs pour le niveau secondaire II et à 16 740 francs pour le niveau tertiaire;
-b) 41 830 francs en cas de reconversion professionnelle définie à l’article 11 de la loi.(7)
+b) 41 830 francs en cas de reconversion professionnelle définie à l’article 11 de la loi.(8)
 
 Chapitre IV
 
 Remboursement
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 
 Art. 18
 Remboursement des prêts (art. 25 de la loi)
@@ -205,11 +216,7 @@ autant que les conditions minimales suivantes soient respectées :
 a) 1/10 du prêt par année civile, dès la deuxième année civile qui suit l'année de fin des études et durant 4
 ans, puis
 b) 1/5 du prêt pendant chacune des 3 années qui suivent.
-Source SILGENEVE PUBLIC, 3
-
-rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 2 En cas de retard de plus de 3 mois dans le paiement d'une annuité, le montant total du prêt non encore
-
 remboursé devient immédiatement exigible, sous réserve des alinéas 3 et 4.
 3 Lorsque le remboursement occasionne des difficultés financières au débiteur, le service peut échelonner le
 remboursement.
@@ -264,15 +271,15 @@ c) la personne représentant la direction générale de l’enseignement seconda
 d) la personne représentant la direction générale des Hautes écoles spécialisées;
 e) la personne représentant le rectorat de l'Université de Genève;
 f) la personne représentant la Conférence universitaire des associations d'étudiantEs;
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 g) la personne représentant l'Union des associations patronales genevoises;
 h) la personne représentant la Communauté genevoise d'action syndicale;
 i) la personne représentant l'Association genevoise des écoles privées;
 j) la personne représentant la direction de l'Hospice général;
 k) la personne représentant l’office de l’action, de l’insertion et de l’intégration sociales (4).
 3 Le directeur ou la directrice du service participe, avec voix consultative, aux travaux de la commission.
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 Art. 23(1) Organisation et rémunération
 1 Sur convocation de la présidence, la commission se réunit au moins 2 fois par année.
 2 Le service assure le secrétariat de la commission.
@@ -306,6 +313,7 @@ Modifications :
 5. n. : 21/e
 6. n. : 12/6; n.t. : 6, 8, 12/2, 12/5; a. : 7
 7. n. : 17/2; n.t. : 11, 12/2, 12/4, 13/1
+8. n. : (d. : 17/2 >> 17/3) 17/2; n.t. : 17/1
 
 Date
 d'adoption
@@ -332,9 +340,11 @@ vigueur
 28.10.2020
 12.05.2021
 05.07.2023
+20.12.2023
 
 04.11.2020
 01.06.2021
 12.07.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 5
