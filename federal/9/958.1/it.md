@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Legge federale del 19 giugno 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Legge sull'infrastruttura finanziaria, LInFi)"
 short: "LInFi"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-853-20230101-it-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle infrastrutture del mercato finanziario<br>e il comportam
 
 (Legge sull’infrastruttura finanziaria, LInFi)
 
-del 19 giugno 2015 (Stato 1° gennaio 2023)
+del 19 giugno 2015 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -470,7 +470,7 @@ La FINMA accorda l’autorizzazione a un partecipante estero che intende parteci
 
 <sup>4</sup> Per la partecipazione a operazioni di politica monetaria con la BNS non occorre l’autorizzazione della FINMA.
 
-###### Art. 41 Riconoscimento di sedi di negoziazione estere
+###### Art. 41 Riconoscimento di sedi di negoziazione estere per concedere l’accesso ai partecipanti svizzeri[^35]
 
 <sup>1</sup> Prima di accordare ai partecipanti svizzeri soggetti alla vigilanza della FINMA l’accesso diretto alle sue istituzioni, la sede di negoziazione con sede all’estero (sede di negoziazione estera) necessita del riconoscimento della FINMA.
 
@@ -494,6 +494,44 @@ La sede di negoziazione estera è considerata riconosciuta se la FINMA constata 
 
 <sup>4</sup> La FINMA può negare il riconoscimento se lo Stato in cui ha sede la sede di negoziazione estera non garantisce alle sedi di negoziazione svizzere un accesso effettivo ai propri mercati né offre loro le medesime condizioni di concorrenza di cui godono le sedi di negoziazione nazionali. Sono fatti salvi gli impegni internazionali di diverso tenore.
 
+### Sezione 1a:[^36] Riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera
+
+###### Art. 41a Obbligo di riconoscimento
+
+<sup>1</sup>
+
+Le sedi di negoziazione con sede all’estero necessitano previamente di un riconoscimento della FINMA se:
+
+- a. vi vengono negoziati titoli di partecipazione di società con sede in Svizzera o se esse consentono in altro modo il commercio di simili titoli di partecipazione; e
+- b. i titoli di partecipazione di cui alla lettera a sono quotati in una borsa in Svizzera o negoziati presso una sede di negoziazione svizzera.
+
+<sup>2</sup>
+
+Una borsa estera non necessita di un riconoscimento per il commercio di titoli di partecipazione:
+
+- a. che sono quotati o ammessi al commercio nella borsa in questione con il consenso esplicito dell’emittente dato prima del 30 novembre 2018;
+- b. che sono stati quotati o ammessi al commercio nella borsa in questione prima del 30 novembre 2018; e
+- c. il cui emittente si assume presso la borsa in questione gli obblighi connessi con la quotazione o l’ammissione al commercio.
+
+<sup>3</sup> Il riconoscimento decade non appena la sede di negoziazione ha la sua sede in una Giurisdizione secondo l’articolo 41*c* capoverso 2.
+
+###### Art. 41b Condizioni per il riconoscimento e procedura
+
+<sup>1</sup>
+
+La FINMA accorda il riconoscimento su domanda se la sede di negoziazione estera:
+
+- a. sottostà a una regolamentazione e a una vigilanza adeguate; e
+- b. non ha la sua sede in una Giurisdizione che pone restrizioni ai suoi partecipanti al mercato per il commercio, presso sedi di negoziazione svizzere, di titoli di partecipazione di società con sede in Svizzera, pregiudicando così notevolmente il commercio di questi titoli presso le sedi di negoziazione svizzere.
+
+<sup>2</sup> Se la sede di negoziazione soddisfa i requisiti di cui al capoverso 1, la FINMA può accordare il riconoscimento anche se non è stata presentata alcuna domanda.
+
+###### Art. 41c Pubblicazione di elenchi
+
+<sup>1</sup> La FINMA pubblica un elenco delle sedi di negoziazione estere riconosciute.
+
+<sup>2</sup> Il Consiglio federale pubblica un elenco delle Giurisdizioni di cui all’articolo 41*b* capoverso 1 lettera b.
+
 ### Sezione 2: Sistemi organizzati di negoziazione
 
 ###### Art. 42 Definizione
@@ -506,7 +544,7 @@ Si considera sistema organizzato di negoziazione l’istituzione per:
 
 ###### Art. 43 Obbligo di autorizzazione o di riconoscimento
 
-<sup>1</sup> Chiunque gestisce un sistema organizzato di negoziazione necessita di un’autorizzazione quale banca, società di intermediazione mobiliare o sistema di negoziazione TRD oppure di un’autorizzazione o di un riconoscimento quale sede di negoziazione.[^35]
+<sup>1</sup> Chiunque gestisce un sistema organizzato di negoziazione necessita di un’autorizzazione quale banca, società di intermediazione mobiliare o sistema di negoziazione TRD oppure di un’autorizzazione o di un riconoscimento quale sede di negoziazione.[^37]
 
 <sup>2</sup>
 
@@ -837,7 +875,7 @@ La costituzione di collegamenti di accesso in base ai quali un depositario centr
 
 <sup>4</sup> Il partecipante a un depositario centrale rende pubblici i costi e i dettagli relativi al livello di protezione garantito dalla tenuta dei conti secondo il capoverso 2.
 
-## Capitolo 4a:[^36] Sistemi di negoziazione TRD
+## Capitolo 4a:[^38] Sistemi di negoziazione TRD
 
 ###### Art. 73a Definizione
 
@@ -870,8 +908,8 @@ Ai sistemi di negoziazione TRD si applicano i requisiti per le sedi di negoziazi
 
 Possono essere ammessi quali partecipanti a un sistema di negoziazione TRD:
 
-- a. le società di intermediazione mobiliare di cui all’articolo 41 LIsFi[^37];
-- b. altri assoggettati alla vigilanza della FINMA secondo l’articolo 3 LFINMA[^38] nonché assoggettati alla vigilanza di un’autorità estera, sempre che il sistema di negoziazione TRD garantisca che essi adempiono condizioni tecniche e operative equivalenti a quelle delle società di intermediazione mobiliare;
+- a. le società di intermediazione mobiliare di cui all’articolo 41 LIsFi[^39];
+- b. altri assoggettati alla vigilanza della FINMA secondo l’articolo 3 LFINMA[^40] nonché assoggettati alla vigilanza di un’autorità estera, sempre che il sistema di negoziazione TRD garantisca che essi adempiono condizioni tecniche e operative equivalenti a quelle delle società di intermediazione mobiliare;
 - c. la BNS;
 - d. la Banca dei regolamenti internazionali;
 - e. altre persone fisiche e giuridiche, sempre che dichiarino di partecipare a proprio nome e per conto proprio.
@@ -888,7 +926,7 @@ Possono essere ammessi quali partecipanti a un sistema di negoziazione TRD:
 
 ###### Art. 73d Ammissione di valori mobiliari TRD e di altri valori patrimoniali
 
-<sup>1</sup> Il sistema di negoziazione TRD emana un regolamento sull’ammissione dei valori mobiliari TRD al commercio e agli altri suoi servizi. Stabilisce in particolare i requisiti che i valori mobiliari TRD e gli emittenti o i terzi devono soddisfare in materia di ammissione. L’obbligo di pubblicare un prospetto è retto esclusivamente dagli articoli 35–57 della legge del 15 giugno 2018[^39] sui servizi finanziari.
+<sup>1</sup> Il sistema di negoziazione TRD emana un regolamento sull’ammissione dei valori mobiliari TRD al commercio e agli altri suoi servizi. Stabilisce in particolare i requisiti che i valori mobiliari TRD e gli emittenti o i terzi devono soddisfare in materia di ammissione. L’obbligo di pubblicare un prospetto è retto esclusivamente dagli articoli 35–57 della legge del 15 giugno 2018[^41] sui servizi finanziari.
 
 <sup>2</sup> Se, oltre ai valori mobiliari TRD, ammette altri valori patrimoniali al commercio o agli altri suoi servizi, il sistema di negoziazione TRD disciplina in un regolamento l’ammissione di tali valori patrimoniali.
 
@@ -976,7 +1014,7 @@ Il repertorio di dati sulle negoziazioni accorda alle seguenti autorità l’acc
 Il repertorio di dati sulle negoziazioni accorda alle autorità estere di vigilanza sui mercati finanziari l’accesso gratuito ai dati di cui esse necessitano per l’adempimento dei loro compiti se un accordo di collaborazione tra le competenti autorità svizzere ed estere di vigilanza conferma che sono adempiute le seguenti condizioni:
 
 - a. l’autorità estera di vigilanza sui mercati finanziari sottostà all’obbligo legale di tutela del segreto;
-- b. l’autorità estera di vigilanza sui mercati finanziari può trasmettere i dati ad altre autorità estere soltanto a condizione che in caso di trasmissione a un’autorità penale sia possibile l’assistenza giudiziaria secondo la legge federale del 20 marzo 1981[^40] sull’assistenza internazionale in materia penale;
+- b. l’autorità estera di vigilanza sui mercati finanziari può trasmettere i dati ad altre autorità estere soltanto a condizione che in caso di trasmissione a un’autorità penale sia possibile l’assistenza giudiziaria secondo la legge federale del 20 marzo 1981[^42] sull’assistenza internazionale in materia penale;
 - c. le autorità svizzere di cui all’articolo 77 capoverso 1 ottengono l’accesso immediato ai repertori di dati sulle negoziazioni nello Stato dell’autorità estera di vigilanza sui mercati finanziari.
 
 <sup>2</sup> Il Consiglio federale disciplina l’accesso ai dati concernenti le transazioni delle banche centrali tenendo conto degli standard internazionali riconosciuti.
@@ -1035,9 +1073,9 @@ Se necessario ai fini dell’attuazione di standard internazionali riconosciuti,
 
 ###### Art. 84 Verifica
 
-<sup>1</sup> Le infrastrutture del mercato finanziario e i gruppi finanziari devono incaricare una società di audit, abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^41], di effettuare una verifica secondo l’articolo 24 LFINMA[^42].
+<sup>1</sup> Le infrastrutture del mercato finanziario e i gruppi finanziari devono incaricare una società di audit, abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^43], di effettuare una verifica secondo l’articolo 24 LFINMA[^44].
 
-<sup>2</sup> Essi devono parimenti far verificare il loro conto annuale e, se del caso, il loro conto di gruppo da un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni (CO)[^43].
+<sup>2</sup> Essi devono parimenti far verificare il loro conto annuale e, se del caso, il loro conto di gruppo da un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni (CO)[^45].
 
 <sup>3</sup> La FINMA può effettuare verifiche dirette presso le infrastrutture del mercato finanziario.
 
@@ -1063,7 +1101,7 @@ Il piano di liquidazione deve contenere indicazioni riguardanti:
 
 <sup>1</sup>
 
-A complemento dell’articolo 37 LFINMA[^44], la FINMA può revocare l’autorizzazione o il riconoscimento a un’infrastruttura del mercato finanziario se quest’ultima:
+A complemento dell’articolo 37 LFINMA[^46], la FINMA può revocare l’autorizzazione o il riconoscimento a un’infrastruttura del mercato finanziario se quest’ultima:
 
 - a. non ha fatto uso dell’autorizzazione entro dodici mesi;
 - b. nel corso dei sei mesi precedenti non ha fornito alcun servizio ammesso esclusivamente in forza dell’autorizzazione;
@@ -1075,17 +1113,17 @@ A complemento dell’articolo 37 LFINMA[^44], la FINMA può revocare l’autoriz
 
 ###### Art. 88 Misure in caso di insolvenza
 
-<sup>1</sup> Salvo disposizione contraria della presente legge, alle infrastrutture del mercato finanziario si applicano per analogia gli articoli 25–37 e 37*d*–37*g*<sup>quinquies</sup>, eccetto l’articolo 37*g* capoverso 4<sup>bis</sup>, della legge dell’8 novembre 1934[^45] sulle banche.[^46]
+<sup>1</sup> Salvo disposizione contraria della presente legge, alle infrastrutture del mercato finanziario si applicano per analogia gli articoli 25–37 e 37*d*–37*g*<sup>quinquies</sup>, eccetto l’articolo 37*g* capoverso 4<sup>bis</sup>, della legge dell’8 novembre 1934[^47] sulle banche.[^48]
 
 <sup>2</sup> Nel caso di infrastrutture del mercato finanziario di rilevanza sistemica, la FINMA consulta la BNS prima di adottare misure in caso di insolvenza.
 
 ###### Art. 89 Protezione del sistema
 
-<sup>1</sup> La FINMA informa le controparti centrali, i depositari centrali e i sistemi di pagamento, nonché i sistemi di negoziazione TRD che offrono servizi equivalenti nell’ambito della custodia accentrata, della compensazione o del regolamento, in Svizzera e all’estero, per quanto possibile e per quanto essi ne siano interessati, sulle misure applicabili in caso di insolvenza che intende adottare nei confronti di un partecipante e che limitano la facoltà di disporre di quest’ultimo, nonché sul momento della loro entrata in vigore.[^47]
+<sup>1</sup> La FINMA informa le controparti centrali, i depositari centrali e i sistemi di pagamento, nonché i sistemi di negoziazione TRD che offrono servizi equivalenti nell’ambito della custodia accentrata, della compensazione o del regolamento, in Svizzera e all’estero, per quanto possibile e per quanto essi ne siano interessati, sulle misure applicabili in caso di insolvenza che intende adottare nei confronti di un partecipante e che limitano la facoltà di disporre di quest’ultimo, nonché sul momento della loro entrata in vigore.[^49]
 
 <sup>2</sup>
 
-L’istruzione impartita a una controparte centrale, a un depositario centrale o a un sistema di pagamento, oppure a un sistema di negoziazione TRD che offre servizi equivalenti nell’ambito della custodia accentrata, della compensazione o del regolamento, da un partecipante nei confronti del quale è stata ordinata una misura applicabile in caso di insolvenza è giuridicamente vincolante ed efficace nei confronti di terzi se:[^48]
+L’istruzione impartita a una controparte centrale, a un depositario centrale o a un sistema di pagamento, oppure a un sistema di negoziazione TRD che offre servizi equivalenti nell’ambito della custodia accentrata, della compensazione o del regolamento, da un partecipante nei confronti del quale è stata ordinata una misura applicabile in caso di insolvenza è giuridicamente vincolante ed efficace nei confronti di terzi se:[^50]
 
 - a. è stata impartita prima che fosse ordinata la misura ed è divenuta irrevocabile secondo le regole dell’infrastruttura del mercato finanziario; o
 - b. è stata eseguita il giorno operativo, definito secondo le regole dell’infrastruttura del mercato finanziario, durante il quale la misura è stata ordinata, sempre che l’infrastruttura del mercato finanziario fornisca la prova che non aveva o non doveva avere conoscenza della misura ordinata.
@@ -1112,8 +1150,8 @@ Il capoverso 2 si applica per analogia:
 Le misure applicabili in caso di insolvenza disposte nei confronti di un partecipante a una controparte centrale non pregiudicano gli accordi conclusi in precedenza tra la controparte centrale e il partecipante e riguardanti:
 
 - a. la compensazione di crediti, compresi il metodo concordato e la determinazione del valore;
-- b.[^49] la realizzazione mediante trattative private di garanzie sotto forma di titoli mobiliari o di altri strumenti finanziari, comprese garanzie in contanti (ad eccezione del denaro contante), il cui valore è oggettivamente determinabile;
-- c.[^50] il trasferimento di crediti e obbligazioni, nonché di garanzie sotto forma di valori mobiliari o di altri strumenti finanziari, comprese garanzie in contanti (ad eccezione del denaro contante), il cui valore è oggettivamente determinabile.
+- b.[^51] la realizzazione mediante trattative private di garanzie sotto forma di titoli mobiliari o di altri strumenti finanziari, comprese garanzie in contanti (ad eccezione del denaro contante), il cui valore è oggettivamente determinabile;
+- c.[^52] il trasferimento di crediti e obbligazioni, nonché di garanzie sotto forma di valori mobiliari o di altri strumenti finanziari, comprese garanzie in contanti (ad eccezione del denaro contante), il cui valore è oggettivamente determinabile.
 
 <sup>2</sup> Le pretese del partecipante sussistenti dopo la compensazione o la realizzazione ad opera della controparte centrale secondo il capoverso 1 lettera a o b sono scorporate a favore dei clienti del partecipante e dei suoi partecipanti indiretti.
 
@@ -1147,13 +1185,13 @@ Se differisce la disdetta di contratti e l’esercizio del diritto di disdetta, 
 
 Per controparti finanziarie s’intendono:
 
-- a. le banche ai sensi dell’articolo 1 capoverso 1 della legge dell’8 novembre 1934[^51] sulle banche;
-- b.[^52] le società di intermediazione mobiliare secondo l’articolo 41 LIsFi[^53];
-- c. le imprese di assicurazione e riassicurazione ai sensi dell’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 2004[^54] sulla sorveglianza degli assicuratori;
+- a. le banche ai sensi dell’articolo 1 capoverso 1 della legge dell’8 novembre 1934[^53] sulle banche;
+- b.[^54] le società di intermediazione mobiliare secondo l’articolo 41 LIsFi[^55];
+- c. le imprese di assicurazione e riassicurazione ai sensi dell’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 2004[^56] sulla sorveglianza degli assicuratori;
 - d. le società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo;
-- e.[^55] i gestori di patrimoni collettivi e le direzioni dei fondi secondo l’articolo 2 capoverso 1 lettere c e d LIsFi;
+- e.[^57] i gestori di patrimoni collettivi e le direzioni dei fondi secondo l’articolo 2 capoverso 1 lettere c e d LIsFi;
 - f. gli investimenti collettivi di capitale ai sensi della legge del 23 giugno 2006 sugli investimenti collettivi;
-- g. gli istituti di previdenza e le fondazioni d’investimento di cui agli articoli 48–53*k*della legge federale del 25 giugno 1982[^56] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+- g. gli istituti di previdenza e le fondazioni d’investimento di cui agli articoli 48–53*k*della legge federale del 25 giugno 1982[^58] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 <sup>3</sup> Per controparti non finanziarie s’intendono le imprese che non sono controparti finanziarie.
 
@@ -1327,7 +1365,7 @@ Per ciascuna operazione occorre almeno comunicare:
 
 ###### Art. 106 Conservazione dei documenti giustificativi
 
-Le controparti devono conservare i documenti giustificativi delle loro operazioni in derivati conformemente alle disposizioni dell’articolo 958*f* CO[^57].
+Le controparti devono conservare i documenti giustificativi delle loro operazioni in derivati conformemente alle disposizioni dell’articolo 958*f* CO[^59].
 
 ### Sezione 4: Riduzione dei rischi
 
@@ -1340,7 +1378,7 @@ Le controparti devono conservare i documenti giustificativi delle loro operazion
 Tali obblighi non si applicano:
 
 - a. alle operazioni in derivati effettuate con controparti di cui agli articoli 93 capoverso 4 e 94 capoverso 1;
-- b.[^58] agli swap su valute e ai contratti in cambi a termine, nella misura in cui sono regolati secondo il principio pagamento contro pagamento (*payment versus payment*);
+- b.[^60] agli swap su valute e ai contratti in cambi a termine, nella misura in cui sono regolati secondo il principio pagamento contro pagamento (*payment versus payment*);
 - c. alle operazioni in derivati compensate volontariamente per il tramite di una controparte centrale autorizzata o riconosciuta dalla FINMA.
 
 <sup>3</sup> Per motivi di proporzionalità e tenendo conto degli standard internazionali riconosciuti, il Consiglio federale può esentare integralmente o parzialmente da tali obblighi altre operazioni.
@@ -1433,7 +1471,7 @@ L’obbligo di cui all’articolo 112 non sussiste se:
 
 ###### Art. 116 Competenze
 
-<sup>1</sup> Gli uffici di revisione di cui agli articoli 727 e 727*a* CO[^59] verificano, nel quadro della loro revisione, l’osservanza delle disposizioni del presente capitolo da parte delle controparti.
+<sup>1</sup> Gli uffici di revisione di cui agli articoli 727 e 727*a* CO[^61] verificano, nel quadro della loro revisione, l’osservanza delle disposizioni del presente capitolo da parte delle controparti.
 
 <sup>2</sup> La verifica degli assoggettati è retta dalle leggi sui mercati finanziari.
 
@@ -1443,7 +1481,7 @@ L’obbligo di cui all’articolo 112 non sussiste se:
 
 <sup>1</sup> Le società di audit rendono conto alla FINMA.
 
-<sup>2</sup> In presenza di infrazioni agli obblighi del presente capitolo si applicano gli obblighi di avviso di cui all’articolo 728*c* capoversi 1 e 2 CO[^60].
+<sup>2</sup> In presenza di infrazioni agli obblighi del presente capitolo si applicano gli obblighi di avviso di cui all’articolo 728*c* capoversi 1 e 2 CO[^62].
 
 <sup>3</sup> Se, nonostante l’avviso da parte dell’ufficio di revisione, l’impresa non adotta misure adeguate, l’ufficio di revisione segnala le infrazioni al Dipartimento federale delle finanze.
 
@@ -1555,7 +1593,7 @@ Se il diritto svizzero e il diritto estero si applicano simultaneamente a un’o
 
 <sup>3</sup> Prima della quotazione dei loro titoli di partecipazione secondo il capoverso 1, le società possono stabilire nel loro statuto che l’assuntore non è obbligato a presentare un’offerta pubblica d’acquisto secondo gli articoli 135 e 163.
 
-<sup>4</sup> Una società può introdurre in qualsiasi momento nel proprio statuto una disposizione ai sensi del capoverso 3, purché questo non costituisca nei confronti degli azionisti un pregiudizio ai sensi dell’articolo 706 CO[^61].
+<sup>4</sup> Una società può introdurre in qualsiasi momento nel proprio statuto una disposizione ai sensi del capoverso 3, purché questo non costituisca nei confronti degli azionisti un pregiudizio ai sensi dell’articolo 706 CO[^63].
 
 ###### Art. 126 Commissione delle offerte pubbliche di acquisto
 
@@ -1581,7 +1619,7 @@ Se il diritto svizzero e il diritto estero si applicano simultaneamente a un’o
 
 ###### Art. 128 Verifica dell’offerta
 
-<sup>1</sup> Prima della pubblicazione, l’offerente deve sottoporre l’offerta alla verifica di una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^62] oppure alla verifica di una società di intermediazione mobiliare.
+<sup>1</sup> Prima della pubblicazione, l’offerente deve sottoporre l’offerta alla verifica di una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^64] oppure alla verifica di una società di intermediazione mobiliare.
 
 <sup>2</sup> L’organo di verifica controlla se l’offerta è conforme alla legge e alle disposizioni di esecuzione.
 
@@ -1602,7 +1640,7 @@ La Commissione emana disposizioni supplementari riguardanti:
 - a. l’annuncio di un’offerta prima della sua pubblicazione;
 - b. il contenuto e la pubblicazione del prospetto dell’offerta, come pure le condizioni alle quali quest’ultima può essere subordinata;
 - c. le norme di lealtà in materia di OPA;
-- d. la verifica dell’offerta da parte di una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^63] oppure da parte di una società di intermediazione mobiliare;
+- d. la verifica dell’offerta da parte di una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^65] oppure da parte di una società di intermediazione mobiliare;
 - e. il termine dell’offerta e la sua proroga, le condizioni di revoca e di modificazione dell’offerta nonché il termine di recesso del venditore;
 - f. le operazioni effettuate d’intesa con terzi;
 - g. la sua procedura.
@@ -1692,7 +1730,7 @@ In casi motivati, la Commissione può concedere deroghe all’obbligo di present
 
 ###### Art. 139 Procedura dinanzi alla Commissione
 
-<sup>1</sup> Fatte salve le seguenti eccezioni, alla procedura della Commissione si applicano le disposizioni della legge federale del 20 dicembre 1968[^64] sulla procedura amministrativa.
+<sup>1</sup> Fatte salve le seguenti eccezioni, alla procedura della Commissione si applicano le disposizioni della legge federale del 20 dicembre 1968[^66] sulla procedura amministrativa.
 
 <sup>2</sup>
 
@@ -1718,7 +1756,7 @@ Nelle procedure concernenti le OPA hanno qualità di parte:
 
 ###### Art. 141 Procedura di ricorso al Tribunale amministrativo federale
 
-<sup>1</sup> Le decisioni della FINMA in materia di OPA possono essere impugnate con ricorso al Tribunale amministrativo federale conformemente alla legge del 17 giugno 2005[^65] sul Tribunale amministrativo federale.
+<sup>1</sup> Le decisioni della FINMA in materia di OPA possono essere impugnate con ricorso al Tribunale amministrativo federale conformemente alla legge del 17 giugno 2005[^67] sul Tribunale amministrativo federale.
 
 <sup>2</sup> Il ricorso deve essere presentato entro un termine di dieci giorni dalla notifica della decisione. Il ricorso non ha effetto sospensivo.
 
@@ -1732,9 +1770,9 @@ Nelle procedure concernenti le OPA hanno qualità di parte:
 
 Agisce in maniera illecita chiunque, detenendo un’informazione privilegiata di cui sa o deve sapere che si tratta di un’informazione privilegiata oppure una raccomandazione di cui sa o deve sapere che si fonda su un’informazione privilegiata:
 
-- a.[^66] la sfrutta per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori;
+- a.[^68] la sfrutta per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori;
 - b. la comunica ad altri;
-- c.[^67] la sfrutta per raccomandare ad altri l’acquisto o l’alienazione di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per raccomandare ad altri l’impiego di derivati relativi a tali valori.
+- c.[^69] la sfrutta per raccomandare ad altri l’acquisto o l’alienazione di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per raccomandare ad altri l’impiego di derivati relativi a tali valori.
 
 <sup>2</sup>
 
@@ -1750,7 +1788,7 @@ Il Consiglio federale emana disposizioni sull’impiego lecito di informazioni p
 Agisce in maniera illecita chiunque:
 
 - a. diffonde pubblicamente informazioni di cui sa o deve sapere che forniscono segnali falsi o fuorvianti in merito all’offerta, alla domanda o al corso di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera;
-- b. esegue operazioni oppure ordini di acquisto o vendita di cui sa o deve sapere che forniscono segnali falsi o fuorvianti in merito all’offerta, alla domanda o al corso di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera.[^68]
+- b. esegue operazioni oppure ordini di acquisto o vendita di cui sa o deve sapere che forniscono segnali falsi o fuorvianti in merito all’offerta, alla domanda o al corso di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera.[^70]
 
 <sup>2</sup>
 
@@ -1770,7 +1808,7 @@ Se sussistono sufficienti indizi per ritenere che una persona non abbia ottemper
 
 ###### Art. 145 Strumenti di vigilanza secondo la LFINMA
 
-Gli strumenti di vigilanza secondo gli articoli 29 capoverso 1, 30, 32, 34 e 35 LFINMA[^69] si applicano a tutte le persone che violano gli articoli 120, 121, 124, 142 o 143.
+Gli strumenti di vigilanza secondo gli articoli 29 capoverso 1, 30, 32, 34 e 35 LFINMA[^71] si applicano a tutte le persone che violano gli articoli 120, 121, 124, 142 o 143.
 
 ###### Art. 146 Obbligo d’informazione
 
@@ -1792,7 +1830,7 @@ Le persone soggette all’obbligo di comunicazione di cui all’articolo 134 o c
 
 <sup>2</sup> È punito con una pena detentiva sino a cinque anni o con una pena pecuniaria chiunque procura a sé stesso o ad altri un vantaggio patrimoniale con un atto di cui al capoverso 1 lettere a o c.
 
-<sup>3</sup> Chi agisce per negligenza è punito con la multa sino a 250 000 franchi.[^70]
+<sup>3</sup> Chi agisce per negligenza è punito con la multa sino a 250 000 franchi.[^72]
 
 <sup>4</sup> La violazione del segreto professionale è punibile anche dopo la cessazione della carica, della funzione o dell’esercizio della professione.
 
@@ -1853,21 +1891,21 @@ Le persone soggette all’obbligo di comunicazione di cui all’articolo 134 o c
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, in qualità di organo o membro di un organo direttivo o di vigilanza di un emittente o di una società che controlla l’emittente o ne è controllata, oppure in qualità di persona che, in virtù della sua partecipazione o della sua attività, ha accesso a informazioni privilegiate, ottiene per sé o per altri un vantaggio patrimoniale:
 
-- a.[^71] sfruttando un’informazione privilegiata per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori;
+- a.[^73] sfruttando un’informazione privilegiata per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori;
 - b. comunicando ad altri un’informazione privilegiata;
-- c.[^72] sfruttando un’informazione privilegiata per raccomandare ad altri l’acquisto o l’alienazione di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per raccomandare ad altri l’impiego di derivati relativi a tali valori.
+- c.[^74] sfruttando un’informazione privilegiata per raccomandare ad altri l’acquisto o l’alienazione di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per raccomandare ad altri l’impiego di derivati relativi a tali valori.
 
 <sup>2</sup> È punito con una pena detentiva sino a cinque anni o con una pena pecuniaria chiunque, commettendo un atto di cui al capoverso 1, ottiene un vantaggio patrimoniale di oltre un milione di franchi.
 
-<sup>3</sup> È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque ottiene per sé o per altri un vantaggio patrimoniale sfruttando un’informazione privilegiata oppure una raccomandazione fondata su di essa che gli è stata comunicata da una persona di cui al capoverso 1 o che si è procurato commettendo un crimine o un delitto, per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori.[^73]
+<sup>3</sup> È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque ottiene per sé o per altri un vantaggio patrimoniale sfruttando un’informazione privilegiata oppure una raccomandazione fondata su di essa che gli è stata comunicata da una persona di cui al capoverso 1 o che si è procurato commettendo un crimine o un delitto, per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori.[^75]
 
-<sup>4</sup> È punito con la multa chiunque, senza appartenere alla cerchia delle persone di cui ai capoversi 1–3, ottiene per sé o per altri un vantaggio patrimoniale sfruttando un’informazione privilegiata oppure una raccomandazione fondata su di essa per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori.[^74]
+<sup>4</sup> È punito con la multa chiunque, senza appartenere alla cerchia delle persone di cui ai capoversi 1–3, ottiene per sé o per altri un vantaggio patrimoniale sfruttando un’informazione privilegiata oppure una raccomandazione fondata su di essa per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera oppure per impiegare derivati relativi a tali valori.[^76]
 
 ###### Art. 155 Manipolazione dei corsi
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, nell’intento di influenzare notevolmente il corso di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera, per procurare a sé o ad altri un vantaggio patrimoniale:[^75]
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, nell’intento di influenzare notevolmente il corso di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera o un sistema di negoziazione TRD con sede in Svizzera, per procurare a sé o ad altri un vantaggio patrimoniale:[^77]
 
 - a. diffonde in malafede informazioni false o fuorvianti;
 - b. effettua acquisti e vendite di siffatti valori mobiliari direttamente o indirettamente per conto della medesima persona o di persone agenti di concerto a tal fine.
@@ -1924,6 +1962,10 @@ Il Consiglio federale stabilisce quali operazioni in derivati ancora in corso al
 
 <sup>2</sup> Il capoverso 1 si applica anche alle partecipazioni interessate dalle disposizioni sulle OPA per la prima volta il 1° maggio 2013.
 
+###### Art. 163a[^78] Disposizione transitoria della modifica del 17 marzo 2023
+
+Non necessitano di un nuovo riconoscimento secondo l’articolo 41*a* le sedi di negoziazione estere che, all’entrata in vigore della modifica del 17 marzo 2023, dispongono di un riconoscimento della FINMA ai sensi dell’ordinanza del 30 novembre 2018[^79] concernente il riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera.
+
 ### Sezione 4: Referendum ed entrata in vigore
 
 ###### Art. 164
@@ -1934,7 +1976,7 @@ Il Consiglio federale stabilisce quali operazioni in derivati ancora in corso al
 
 <sup>3</sup> Pone in vigore gli articoli 112–115 (obbligo di commercio presso una sede di negoziazione o un sistema organizzato di negoziazione) soltanto se opportuno alla luce degli sviluppi internazionali.
 
-Data dell’entrata in vigore: 1° gennaio 2016[^76]Art. 112–115: 1° agosto 2017[^77]
+Data dell’entrata in vigore: 1° gennaio 2016[^80]<br>Art. 112–115: 1° agosto 2017[^81]
 
 Allegato
 
@@ -1944,7 +1986,7 @@ Allegato
 
 Le leggi qui appresso sono modificate come segue:
 
-...[^78]
+...[^82]
 
 [^1]: RS 101
 [^2]: FF 2014 6445
@@ -1966,12 +2008,12 @@ Le leggi qui appresso sono modificate come segue:
 [^18]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^19]: RS 954.1
 [^20]: RS 956.1
-[^21]: Nuova espressione giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).Di detta mod. è tenuto conto in tutto il testo.
+[^21]: Nuova espr. giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).Di detta mod. è tenuto conto in tutto il testo.
 [^22]: Introdotta dall’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^23]: Introdotta dall’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^24]: Introdotta dall’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^25]: Introdotto dall’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
-[^26]: Nuova espressione giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293). Di detta mod. è tenuto conto in tutto il testo.
+[^26]: Nuova espr. giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293). Di detta mod. è tenuto conto in tutto il testo.
 [^27]: Nuovo testo giusta l’all. n. 5 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
 [^28]: Art. 8 cpv. 1 lett. c e d non sono mai entrati in vigore.
 [^29]: RS 221.302
@@ -1980,47 +2022,51 @@ Le leggi qui appresso sono modificate come segue:
 [^32]: Nuovo testo giusta l’all. n. 5 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
 [^33]: RS 950.1
 [^34]: Introdotto dall’all. n. 5 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^35]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^36]: Introdotto dal n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^37]: RS 954.1
-[^38]: RS 956.1
-[^39]: RS 950.1
-[^40]: RS 351.1
-[^41]: RS 221.302
-[^42]: RS 956.1
-[^43]: RS 220
+[^35]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera), in vigore dal 1° gen. 2024 al 31 dic. 2028 (RU 2023 731; FF 2022 1673).
+[^36]: Introdotta dal n. I della LF del 17 mar. 2023 (Riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera), in vigore dal 1° gen. 2024 al 31 dic. 2028 (RU 2023 731; FF 2022 1673).
+[^37]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^38]: Introdotto dal n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^39]: RS 954.1
+[^40]: RS 956.1
+[^41]: RS 950.1
+[^42]: RS 351.1
+[^43]: RS 221.302
 [^44]: RS 956.1
-[^45]: RS 952.0
-[^46]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
-[^47]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^48]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^49]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
-[^50]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
-[^51]: RS 952.0
-[^52]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^53]: RS 954.1
-[^54]: RS 961.01
-[^55]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^56]: RS 831.40
-[^57]: RS 220
-[^58]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^45]: RS 220
+[^46]: RS 956.1
+[^47]: RS 952.0
+[^48]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^49]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^50]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^51]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^52]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^53]: RS 952.0
+[^54]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^55]: RS 954.1
+[^56]: RS 961.01
+[^57]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^58]: RS 831.40
 [^59]: RS 220
-[^60]: RS 220
+[^60]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^61]: RS 220
-[^62]: RS 221.302
-[^63]: RS 221.302
-[^64]: RS 172.021
-[^65]: RS 173.32
-[^66]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^67]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^62]: RS 220
+[^63]: RS 220
+[^64]: RS 221.302
+[^65]: RS 221.302
+[^66]: RS 172.021
+[^67]: RS 173.32
 [^68]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^69]: RS 956.1
-[^70]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^71]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^72]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^69]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^70]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^71]: RS 956.1
+[^72]: Nuovo testo giusta l’all. n. II 18 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^73]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^74]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^75]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^76]: DCF del 25 nov. 2015.
-[^77]: O del 5 lug. 2017 (RU 2017 3713).
-[^78]: Le mod. possono essere consultate alla RU 2015 5339.
+[^76]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^77]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^78]: Introdotto dal n. I della LF del 17 mar. 2023 (Riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera), in vigore dal 1° gen. 2024 al 31 dic. 2028 (RU 2023 731; FF 2022 1673).
+[^79]: RS 958.2
+[^80]: DCF del 25 nov. 2015.
+[^81]: O del 5 lug. 2017 (RU 2017 3713).
+[^82]: Le mod. possono essere consultate alla RU 2015 5339.
