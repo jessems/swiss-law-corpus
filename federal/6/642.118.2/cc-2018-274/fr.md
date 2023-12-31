@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Ordonnance du DFF du 11 avril 2018 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-274-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-274-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur l’imposition à la source dans le cadre<br>de l’imp
 
 (Ordonnance sur l’imposition à la source, OIS)
 
-du 11 avril 2018 (État le 1<sup>er</sup> janvier 2023)
+du 11 avril 2018 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral des finances (DFF),
 
@@ -37,16 +37,23 @@ Pour la retenue de l’impôt à la source, les barèmes suivants sont appliqué
 - c. *barème C:* couples mariés vivant en ménage commun, dont les deux conjoints exercent une activité lucrative;
 - d. *barème D:*personnes qui perçoivent des prestations au sens de l’art. 18, al. 3, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^3];
 - e. *barème E:* personnes imposées selon la procédure simplifiée prévue aux art. 21 à 24;
-- f. *barème F:* frontaliers qui, conformément à l’accord du 3 octobre 1974 entre la Suisse et l’Italie relatif à l’imposition des travailleurs frontaliers et à la compensation financière en faveur des communes italiennes limitrophes[^4], vivent dans une commune italienne limitrophe et dont le conjoint travaille ailleurs qu’en Suisse;
+- f.[^4] …
 - g. *barème G:* personnes imposées à la source touchant des revenus acquis en compensation au sens de l’art. 3 qui ne sont pas versés par le truchement de l’employeur;
 - h. *barème H:* personnes célibataires, divorcées, séparées judiciairement ou de fait ou veuves, vivant en ménage commun avec des enfants ou des personnes nécessiteuses et qui assument l’essentiel de l’entretien de ces derniers;
 - i. *barème L:* frontaliers au sens de la Convention du 11 août 1971 entre la Confédération suisse et la République fédérale d’Allemagne en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (CDI-D)[^5] qui remplissent les conditions pour l’octroi du barème A;
 - j. *barème M:* frontaliers au sens de la CDI-D qui remplissent les conditions pour l’octroi du barème B;
 - k. *barème N:* frontaliers au sens de la CDI-D qui remplissent les conditions pour l’octroi du barème C;
 - l. *barème P:* frontaliers au sens de la CDI-D qui remplissent les conditions pour l’octroi du barème H;
-- m. *barème Q:* frontaliers au sens de la CDI-D qui remplissent les conditions pour l’octroi du barème G.
+- m. *barème Q:* frontaliers au sens de la CDI-D qui remplissent les conditions pour l’octroi du barème G;
+- n.[^6] *barème R:* frontaliers imposés selon l’art. 3, par. 1, de l’accord du 23 décembre 2020 entre la Confédération suisse et la République italienne relatif à l’imposition des travailleurs frontaliers (accord CH-IT sur l’imposition des frontaliers)[^7] qui remplissent les conditions pour l’octroi du barème A;
+- o.[^8] *barème S:* frontaliers imposés selon l’art. 3, par. 1, de l’accord CH-IT sur l’imposition des frontaliers qui remplissent les conditions pour l’octroi du barème B;
+- p.[^9] *barème T:* frontaliers imposés selon l’art. 3, par. 1, de l’accord CH-IT sur l’imposition des frontaliers qui remplissent les conditions pour l’octroi du barème C;
+- q.[^10] *barème U:* frontaliers imposés selon l’art. 3, par. 1, de l’accord CH-IT sur l’imposition des frontaliers qui remplissent les conditions pour l’octroi du barème H;
+- r.[^11] *barème V:* frontaliers imposés selon l’art. 3, par. 1, de l’accord CH-IT sur l’imposition des frontaliers qui remplissent les conditions pour l’octroi du barème G.
 
 <sup>2</sup> Le taux de l’impôt appliqué aux revenus soumis à l’impôt à la source en vertu de l’al. 1, let. d et g, se calcule d’après les ch. 1 et 2 de l’annexe.
+
+<sup>3</sup> Le taux de l’impôt à la source appliqué aux frontaliers visés à l’al. 1, let. n à r, s’élève à 80 % du taux applicable pour le barème qui les concerne.[^12]
 
 ###### Art. 2 Échéance et calcul de l’impôt à la source
 
@@ -70,7 +77,7 @@ Le contribuable est cependant imposé à la source en Suisse dans les cas suivan
 
 - a. la rémunération de la prestation est financée par une succursale ou par un établissement stable que l’employeur a en Suisse;
 - b. il fait l’objet d’un détachement d’employés entre sociétés liées et la société sise en Suisse doit être considérée comme son employeur de fait;
-- c. il est fourni à une entreprise locataire de services sise en Suisse par un bailleur de services étranger, en violation de l’art. 12, al. 2, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de services[^6], et la rémunération de la prestation est financée par l’entreprise locataire.
+- c. il est fourni à une entreprise locataire de services sise en Suisse par un bailleur de services étranger, en violation de l’art. 12, al. 2, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de services[^13], et la rémunération de la prestation est financée par l’entreprise locataire.
 
 ###### Art. 5 Obligations d’annoncer
 
@@ -147,11 +154,15 @@ Une personne soumise jusqu’alors à l’impôt à la source est imposée selon
 
 <sup>2</sup> L’autorité fiscale vérifie, dans le cadre de la procédure de taxation, si la personne soumise à l’impôt à la source remplit les conditions de la quasi-résidence durant l’année fiscale. À cet effet, elle détermine tout d’abord les revenus bruts réalisés à l’échelle mondiale d’après les art. 16 à 18 et 20 à 23 LIFD et, ensuite, la part des revenus bruts imposables en Suisse.
 
+<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure en cas de quasi-résidence.[^14]
+
 ###### Art. 15 Taxation ordinaire ultérieure d’office
 
 <sup>1</sup> Les autorités cantonales compétentes peuvent effectuer d’office une taxation ordinaire ultérieure lorsque, sur la base du dossier, elles ont de sérieuses raisons de penser qu’il existe une situation d’iniquité manifeste en faveur ou en défaveur du contribuable.
 
 <sup>2</sup> Le lancement d’une procédure de taxation ordinaire ultérieure d’office est régi par l’art. 120 LIFD.
+
+<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure d’office.[^15]
 
 ###### Art. 16 Artistes, sportifs et conférenciers
 
@@ -206,7 +217,7 @@ L’impôt est prélevé sur la base du salaire brut déclaré par l’employeur
 
 ###### Art. 23 Paiement de l’impôt à la source par l’employeur
 
-<sup>1</sup> Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^7] relatives à la procédure simplifiée s’appliquent par analogie au décompte et au versement de l’impôt à la source à la caisse de compensation AVS compétente.
+<sup>1</sup> Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^16] relatives à la procédure simplifiée s’appliquent par analogie au décompte et au versement de l’impôt à la source à la caisse de compensation AVS compétente.
 
 <sup>2</sup> Si, après sommation de la caisse de compensation AVS, l’employeur ne verse pas l’impôt, la caisse en informe l’autorité fiscale du canton dans lequel l’employeur a son siège ou son domicile. L’autorité fiscale recouvre alors l’impôt conformément à la législation sur les impôts.
 
@@ -218,11 +229,11 @@ Après déduction de la provision à laquelle elle a droit, la caisse de compens
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du 19 octobre 1993 sur l’imposition à la source[^8] est abrogée.
+L’ordonnance du 19 octobre 1993 sur l’imposition à la source[^17] est abrogée.
 
 ###### Art. 26 Modification d’un autre acte
 
-…[^9]
+…[^18]
 
 ###### Art. 27 Entrée en vigueur
 
@@ -241,16 +252,16 @@ Annexe
 |---|---|
 | 0,80 francs | pour chaque tranche de 100 francs supplémentaire; |
 | 144,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 36 000 francs, puis à |
-| 2,40 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 720,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 60 000 francs, puis à |
-| 4,30 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 2 010,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 90 000 francs, puis à |
-| 7,60 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 4 290,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 120 000 francs, puis à |
-| 10,50 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 10 590,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 180 000 francs, puis à |
-| 13,00 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 90 150,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 792 000 francs, puis à |
+| 2,35 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 708,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 60 000 francs, puis à |
+| 4,25 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 1983,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 90 000 francs, puis à |
+| 7,45 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 4218,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 120 000 francs, puis à |
+| 10,30 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 10 398,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 180 000 francs, puis à |
+| 13,05 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 88 698,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 780 000 francs, puis à |
 | 11,50 francs | pour chaque tranche de 100 francs supplémentaire. |
 
 - 3. a. Pour les personnes seules, l’impôt à la source perçu sur le montant brut des prestations en capital au sens de l’art. 19, al. 1, s’élève à:
@@ -258,10 +269,10 @@ Annexe
 | 0,00 % | pour les montants allant jusqu’à | 25 000 francs |
 |---|---|---|
 | 0,35 % | pour les montants supérieurs à 25 000 et allant jusqu’à | 50 000 francs |
-| 0,60 % | pour les montants supérieurs à 50 000 et allant jusqu’à | 75 000 francs |
+| 0,55 % | pour les montants supérieurs à 50 000 et allant jusqu’à | 75 000 francs |
 | 1,30 % | pour les montants supérieurs à 75 000 et allant jusqu’à | 100 000 francs |
-| 1,70 % | pour les montants supérieurs à 100 000 et allant jusqu’à | 125 000 francs |
-| 2,00 % | pour les montants supérieurs à 125 000 et allant jusqu’à | 150 000 francs |
+| 1,60 % | pour les montants supérieurs à 100 000 et allant jusqu’à | 125 000 francs |
+| 1,95 % | pour les montants supérieurs à 125 000 et allant jusqu’à | 150 000 francs |
 | 2,60 % | pour les montants supérieurs à 150 000 et allant jusqu’à | 750 000 francs |
 | 2,30 % | pour les montants supérieurs à | 750 000 francs |
 
@@ -269,28 +280,31 @@ Annexe
 
 | 0,00 % | pour les montants allant jusqu’à | 25 000 francs |
 |---|---|---|
-| 0,20 % | pour les montants supérieurs à 25 000 et allant jusqu’à | 50 000 francs |
+| 0,15 % | pour les montants supérieurs à 25 000 et allant jusqu’à | 50 000 francs |
 | 0,50 % | pour les montants supérieurs à 50 000 et allant jusqu’à | 75 000 francs |
 | 0,85 % | pour les montants supérieurs à 75 000 et allant jusqu’à | 100 000 francs |
 | 1,20 % | pour les montants supérieurs à 100 000 et allant jusqu’à | 125 000 francs |
-| 1,90 % | pour les montants supérieurs à 125 000 et allant jusqu’à | 150 000 francs |
+| 1,75 % | pour les montants supérieurs à 125 000 et allant jusqu’à | 150 000 francs |
 | 2,60 % | pour les montants supérieurs à 150 000 et allant jusqu’à | 900 000 francs |
 | 2,30 % | pour les montants supérieurs à | 900 000 francs |
 
-- 4. En application des dispositions de l’art. 20, l’impôt à la source n’est pas prélevé lorsque les revenus bruts imposables sont inférieurs à:
-
-| – pour les artistes, sportifs et conférenciers (art. 92 LIFD) | 300 francs en ce qui concerne les prestations versées par le débiteur de la prestation imposable pour un événement; |
-|---|---|
-| – pour les administrateurs (art. 93 LIFD) | 300 francs en ce qui concerne le total des prestations versées par le débiteur de la prestation imposable pendant l’année fiscale; |
-| – pour les créanciers hypothécaires (art. 94 LIFD) | 300 francs par année fiscale; |
-| – pour les bénéficiaires de rentes (art. 95 et 96 LIFD) | 1000 francs par année fiscale. |
+- [tab]
 
 [^1]: RS 642.11
 [^2]: RS 642.118
 [^3]: RS 831.10
-[^4]: RS 0.642.045.43
+[^4]: Abrogée par le ch. I de l’O du DFF du 31 oct. 2022, avec effet au 1er janv. 2024 (RO 2023 398).
 [^5]: RS 0.672.913.62
-[^6]: RS 823.11
-[^7]: RS 831.101
-[^8]: [RO 1993 3324, 1994 1788, 2001 1055,2007 373 annexe ch. 1, 2010 4481, 2011 4329, 2013 783]
-[^9]: La mod. peut être consultée au RO 2018 1829.
+[^6]: Introduite par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^7]: RS 0.642.045.43; FF 2021 1919
+[^8]: Introduite par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^9]: Introduite par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^10]: Introduite par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^11]: Introduite par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^12]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^13]: RS 823.11
+[^14]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^15]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^16]: RS 831.101
+[^17]: [RO 1993 3324, 1994 1788, 2001 1055,2007 373 annexe ch. 1, 2010 4481, 2011 4329, 2013 783]
+[^18]: La mod. peut être consultée au RO 2018 1829.

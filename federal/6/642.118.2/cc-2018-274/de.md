@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Verordnung des EFD vom 11. April 2018 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)"
 short: "QStV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-274-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-274-20240101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über die Quellensteuer bei der direkten Bundessteuer
 
 (Quellensteuerverordnung, QStV)
 
-vom 11. April 2018 (Stand am 1. Januar 2023)
+vom 11. April 2018 (Stand am 1. Januar 2024)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -37,16 +37,23 @@ Folgende Tarifcodes werden bei den nachstehend aufgeführten Personen für den Q
 - c. *Tarifcode C:*bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei welchen beide Eheleute erwerbstätig sind;
 - d. *Tarifcode D:* bei Personen, die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung erhalten;
 - e. *Tarifcode E:*bei Personen, die im vereinfachten Abrechnungsverfahren nach den Artikeln 21*–*24 besteuert werden;
-- f. *Tarifcode F:*bei Grenzgängerinnen und Grenzgängern nach der Vereinbarung vom 3. Oktober 1974[^4] zwischen der Schweiz und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb der Schweiz erwerbstätig ist;
+- f.[^4] …
 - g. *Tarifcode G:* bei Ersatzeinkünften nach Artikel 3, die nicht über die Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt werden;
 - h. *Tarifcode H:*bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
 - i. *Tarifcode L:*bei Grenzgängerinnen und Grenzgängern nach dem Abkommen vom 11. August 1971[^5] zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
 - j. *Tarifcode M:* bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
 - k. *Tarifcode N:* bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen;
 - l. *Tarifcode P:*bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen;
-- m. *Tarifcode Q:* bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode G erfüllen.
+- m. *Tarifcode Q:* bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode G erfüllen;
+- n.[^6] *Tarifcode R:* bei Grenzgängerinnen und Grenzgängern, die nach Artikel 3 Absatz 1 des Abkommens vom 23. Dezember 2020[^7] zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Besteuerung der Grenzgängerinnen und Grenzgänger (Grenzgängerabkommen CH-IT) besteuert werden und die Voraussetzungen für den Tarifcode A erfüllen;
+- o.[^8] *Tarifcode S:* bei Grenzgängerinnen und Grenzgängern, die nach Artikel 3 Absatz 1 des Grenzgängerabkommens CH-IT besteuert werden und die Voraussetzungen für den Tarifcode B erfüllen;
+- p.[^9] *Tarifcode T:* bei Grenzgängerinnen und Grenzgängern, die nach Artikel 3 Absatz 1 des Grenzgängerabkommens CH-IT besteuert werden und die Voraussetzungen für den Tarifcode C erfüllen;
+- q.[^10] *Tarifcode U:* bei Grenzgängerinnen und Grenzgängern, die nach Artikel 3 Absatz 1 des Grenzgängerabkommens CH-IT besteuert werden und die Voraussetzungen für den Tarifcode H erfüllen;
+- r.[^11] *Tarifcode V:* bei Grenzgängerinnen und Grenzgängern, die nach Artikel 3 Absatz 1 des Grenzgängerabkommens CH-IT besteuert werden und die Voraussetzungen für den Tarifcode G erfüllen.
 
 <sup>2</sup> Der Steuersatz für Einkünfte, die nach Absatz 1 Buchstaben d und g der Quellensteuer unterliegen, richtet sich nach den Ziffern 1 und 2 des Anhangs.
+
+<sup>3</sup> Die Quellensteuer der Grenzgängerinnen und Grenzgänger nach Absatz 1 Buchstaben n–r beträgt 80 Prozent der Quellensteuer nach dem Tarifcode, für den sie die Voraussetzungen erfüllen.[^12]
 
 ###### Art. 2 Fälligkeit und Berechnung der Quellensteuer
 
@@ -70,7 +77,7 @@ Sie wird jedoch in der Schweiz an der Quelle besteuert, wenn:
 
 - a. die Vergütung der Leistung von einer in der Schweiz gelegenen Betriebsstätte oder festen Einrichtung des Arbeitgebers getragen wird;
 - b. eine Arbeitnehmerentsendung unter verbundenen Gesellschaften vorliegt und die Gesellschaft mit Sitz in der Schweiz als faktischer Arbeitgeber zu qualifizieren ist; oder
-- c. ein ausländischer Personalverleiher im Widerspruch zu Artikel 12 Absatz 2 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989[^6] Personal an einen Einsatzbetrieb in der Schweiz verleiht und die Vergütung der Leistung von diesem Einsatzbetrieb getragen wird.
+- c. ein ausländischer Personalverleiher im Widerspruch zu Artikel 12 Absatz 2 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989[^13] Personal an einen Einsatzbetrieb in der Schweiz verleiht und die Vergütung der Leistung von diesem Einsatzbetrieb getragen wird.
 
 ###### Art. 5 Meldepflichten
 
@@ -147,11 +154,15 @@ Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im
 
 <sup>2</sup> Die Steuerbehörde prüft im Veranlagungsverfahren, ob die quellensteuerpflichtige Person im Steuerjahr die Voraussetzungen der Quasi-Ansässigkeit erfüllt. Dazu ermittelt sie nach den Artikeln 16–18 und 20–23 DBG zuerst die weltweiten Bruttoeinkünfte und danach den Anteil der in der Schweiz steuerbaren Bruttoeinkünfte.
 
+<sup>3</sup> Für Grenzgängerinnen und Grenzgänger nach Artikel 2 Buchstabe b des Grenzgängerabkommens CH-IT darf keine nachträgliche ordentliche Veranlagung bei Quasi-Ansässigkeit durchgeführt werden.[^14]
+
 ###### Art. 15 Nachträgliche ordentliche Veranlagung von Amtes wegen
 
 <sup>1</sup> Die zuständigen kantonalen Steuerbehörden können von Amtes wegen eine nachträgliche ordentliche Veranlagung durchführen, wenn sich aus der Aktenlage der begründete Verdacht ergibt, dass stossende Verhältnisse zugunsten oder zuungunsten der steuerpflichtigen Person vorliegen.
 
 <sup>2</sup> Für die Einleitung einer nachträglichen ordentlichen Veranlagung von Amtes wegen gilt Artikel 120 DBG über die Veranlagungsverjährung.
+
+<sup>3</sup> Für Grenzgängerinnen und Grenzgänger nach Artikel 2 Buchstabe b des Grenzgängerabkommens CH-IT darf keine nachträgliche ordentliche Veranlagung von Amtes wegen durchgeführt werden.[^15]
 
 ###### Art. 16 Künstlerinnen und Künstler, Sportlerinnen und Sportler, Referentinnen und Referenten
 
@@ -206,7 +217,7 @@ Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse ge
 
 ###### Art. 23 Ablieferung der Quellensteuer durch den Arbeitgeber
 
-<sup>1</sup> Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung vom 31. Oktober 1947[^7] über die Alters- und Hinterlassenenversicherung über das vereinfachte Abrechnungsverfahren sinngemäss.
+<sup>1</sup> Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung vom 31. Oktober 1947[^16] über die Alters- und Hinterlassenenversicherung über das vereinfachte Abrechnungsverfahren sinngemäss.
 
 <sup>2</sup> Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht abgeliefert, so erstattet diese der Steuerbehörde des Kantons Meldung, in dem der Arbeitgeber seinen Sitz oder Wohnsitz hat. Die Steuerbehörde bezieht die Steuer nach den Vorschriften der Steuergesetzgebung.
 
@@ -218,11 +229,11 @@ Die AHV-Ausgleichskasse überweist die einkassierten Steuerzahlungen nach Abzug 
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Quellensteuerverordnung vom 19. Oktober 1993[^8] wird aufgehoben.
+Die Quellensteuerverordnung vom 19. Oktober 1993[^17] wird aufgehoben.
 
 ###### Art. 26 Änderung eines anderen Erlasses
 
-…[^9]
+…[^18]
 
 ###### Art. 27 Inkrafttreten
 
@@ -239,23 +250,23 @@ Anhang
 
 |  | Franken |
 |---|---|
-| bis 18 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 0.00<br> 0.80; |
-| für 36 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 144.00<br> 2.40 mehr; |
-| für 60 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 720.00<br> 4.30 mehr; |
-| für 90 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 2 010.00<br> 7.60 mehr; |
-| für 120 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 4 290.00<br> 10.50 mehr; |
-| für 180 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 10 590.00<br> 13.00 mehr; |
-| für 792 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 90 150.00<br> 11.50 mehr. |
+| bis 18 000 Franken jährliche Bruttoeinkünfte undfür je weitere 100 Franken jährliche Bruttoeinkünfte | 0.00<br> 0.80; |
+| für 36 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 144.00<br> 2.35 mehr; |
+| für 60 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 708.00<br> 4.25 mehr; |
+| für 90 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 1 983.00<br> 7.45 mehr; |
+| für 120 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 4 218.00<br> 10.30 mehr; |
+| für 180 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 10 398.00<br> 13.05 mehr; |
+| für 780 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 88 698.00<br> 11.50 mehr. |
 
 - 3. a. Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel 19 Absatz 1 beträgt für alleinstehende Personen:
 
 | – auf dem Betrag bis | 25 000 Franken | 0,00 % |
 |---|---|---|
 | – auf dem Betrag über 25 000 bis | 50 000 Franken | 0,35 % |
-| – auf dem Betrag über 50 000 bis | 75 000 Franken | 0,60 % |
+| – auf dem Betrag über 50 000 bis | 75 000 Franken | 0,55 % |
 | – auf dem Betrag über 75 000 bis | 100 000 Franken | 1,30 % |
-| – auf dem Betrag über 100 000 bis | 125 000 Franken | 1,70 % |
-| – auf dem Betrag über 125 000 bis | 150 000 Franken | 2,00 % |
+| – auf dem Betrag über 100 000 bis | 125 000 Franken | 1,60 % |
+| – auf dem Betrag über 125 000 bis | 150 000 Franken | 1,95 % |
 | – auf dem Betrag über 150 000 bis | 750 000 Franken | 2,60 % |
 | – auf dem Betrag über | 750 000 Franken | 2,30 % |
 
@@ -263,11 +274,11 @@ Anhang
 
 | – auf dem Betrag bis | 25 000 Franken | 0,00 % |
 |---|---|---|
-| – auf dem Betrag über 25 000 bis | 50 000 Franken | 0,20 % |
+| – auf dem Betrag über 25 000 bis | 50 000 Franken | 0,15 % |
 | – auf dem Betrag über 50 000 bis | 75 000 Franken | 0,50 % |
 | – auf dem Betrag über 75 000 bis | 100 000 Franken | 0,85 % |
 | – auf dem Betrag über 100 000 bis | 125 000 Franken | 1,20 % |
-| – auf dem Betrag über 125 000 bis | 150 000 Franken | 1,90 % |
+| – auf dem Betrag über 125 000 bis | 150 000 Franken | 1,75 % |
 | – auf dem Betrag über 150 000 bis | 900 000 Franken | 2,60 % |
 | – auf dem Betrag über | 900 000 Franken | 2,30 % |
 
@@ -282,9 +293,18 @@ Anhang
 [^1]: SR 642.11
 [^2]: SR 642.118
 [^3]: SR 831.10
-[^4]: SR 0.642.045.43
+[^4]: Aufgehoben durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
 [^5]: SR 0.672.913.62
-[^6]: SR 823.11
-[^7]: SR 831.101
-[^8]: [AS 1993 3324; 1994 1788; 2001 1055; 2007 373 Anhang Ziff. 1; 2010 4481; 2011 4329; 2013 783]
-[^9]: Die Änderung kann unter AS 2018 1829 konsultiert werden.
+[^6]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^7]: SR 0.642.045.43; BBl 2021 1919
+[^8]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^9]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^10]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^11]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^12]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^13]: SR 823.11
+[^14]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^15]: Eingefügt durch Ziff. I der V des EFD vom 31. Okt. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2023 398).
+[^16]: SR 831.101
+[^17]: [AS 1993 3324; 1994 1788; 2001 1055; 2007 373 Anhang Ziff. 1; 2010 4481; 2011 4329; 2013 783]
+[^18]: Die Änderung kann unter AS 2018 1829 konsultiert werden.
