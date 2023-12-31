@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.13"
 title: "Gesetz über die berufliche Vorsorge der Magistraten"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.13/versions/2579/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.13/versions/3259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18884"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die berufliche Vorsorge der Magistraten \*
 
-vom 23.06.1999 (Stand 01.01.2020)
+vom 23.06.1999 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -27,7 +27,7 @@ verordnet:
 
 <sup>1</sup> Das vorliegende Gesetz regelt die Ordnung der beruflichen Vorsorge der Magistraten der Exekutive, der Justiz und der Staatsanwaltschaft.
 
-<sup>2</sup> Als Magistraten im Sinne von Absatz 1 gelten die Mitglieder des Staatsrates und des Kantonsgerichts, der Staatskanzler, die Staatsanwälte, die Jugendrichter, die Bezirksrichter, die Zwangsmassnahmenrichter sowie die Straf- und Massnahmenvollzugsrichter. \*
+<sup>2</sup> Als Magistraten im Sinne von Absatz 1 gelten die Mitglieder des Staatsrates und des Kantonsgerichts, der Staatskanzler, die Staatsanwälte, die Substituten, die Jugendrichter, die Bezirksrichter, die Zwangsmassnahmenrichter sowie die Straf- und Massnahmenvollzugsrichter. \*
 
 ###### Art. 2 Magistraten der Justiz und der Staatsanwaltschaft sowie Staatskanzler
 
@@ -209,6 +209,7 @@ CSW RO/AGS 1999 f 385 | d 391
 | 14.12.2018 | 01.01.2020 | Art. 2c | eingefügt | RO/AGS 2019-105, 2019-106 |
 | 14.12.2018 | 01.01.2020 | Art. 2d | eingefügt | RO/AGS 2019-105, 2019-106 |
 | 14.12.2018 | 01.01.2020 | Art. 2e | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 07.09.2023 | 01.01.2024 | Art. 1 Abs. 2 | geändert | RO/AGS 2023-130 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -217,6 +218,7 @@ CSW RO/AGS 1999 f 385 | d 391
 | Erlass | 23.06.1999 | 01.01.2010 | Erstfassung | RO/AGS 1999 f 385 \| d 391 |
 | Erlasstitel | 12.06.2014 | 01.01.2015 | geändert | BO/Abl. 27/2014, 51/2014 |
 | Art. 1 Abs. 2 | 12.06.2014 | 01.01.2015 | geändert | BO/Abl. 27/2014, 51/2014 |
+| Art. 1 Abs. 2 | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
 | Art. 2 Abs. 1 | 10.09.2009 | 01.01.2010 | geändert | RO/AGS 2009 f 84, 382 \| d 89, 400 |
 | Art. 2 Abs. 2 | 12.06.2014 | 01.01.2015 | aufgehoben | BO/Abl. 27/2014, 51/2014 |
 | Art. 2 Abs. 3 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 38/2010, 52/2010 |

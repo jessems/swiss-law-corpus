@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.13"
 title: "Gesetz über die berufliche Vorsorge der Magistraten"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.13/versions/2579/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.13/versions/3259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18884"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur la prévoyance professionnelle des magistrats \*
 
-du 23.06.1999 (état 01.01.2020)
+du 23.06.1999 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -27,7 +27,7 @@ ordonne:
 
 <sup>1</sup> La présente loi régit le système de prévoyance professionnelle des magistrats de l'ordre exécutif, judiciaire et du ministère public.
 
-<sup>2</sup> Sont considérés comme magistrats au sens de l'alinéa 1 les membres du Conseil d'Etat et du Tribunal cantonal, le chancelier d'Etat, les procureurs, les juges des mineurs, les juges de district, les juges des mesures de contraintes et les juges de l'application des peines et des mesures. \*
+<sup>2</sup> Sont considérés comme magistrats au sens de l'alinéa 1 les membres du Conseil d'Etat et du Tribunal cantonal, le chancelier d'Etat, les procureurs, les substituts, les juges des mineurs, les juges de district, les juges des mesures de contraintes et les juges de l'application des peines et des mesures. \*
 
 ###### Art. 2 Magistrats de l'ordre judiciaire et du Ministère public et chancelier d'Etat
 
@@ -209,6 +209,7 @@ RCV RO/AGS 1999 f 385 | d 391
 | 14.12.2018 | 01.01.2020 | Art. 2c | introduit | RO/AGS 2019-105, 2019-106 |
 | 14.12.2018 | 01.01.2020 | Art. 2d | introduit | RO/AGS 2019-105, 2019-106 |
 | 14.12.2018 | 01.01.2020 | Art. 2e | introduit | RO/AGS 2019-105, 2019-106 |
+| 07.09.2023 | 01.01.2024 | Art. 1 al. 2 | modifié | RO/AGS 2023-130 |
 
 # Tableau des modifications par disposition
 
@@ -217,6 +218,7 @@ RCV RO/AGS 1999 f 385 | d 391
 | Acte législatif | 23.06.1999 | 01.01.2010 | première version | RO/AGS 1999 f 385 \| d 391 |
 | Titre de l'acte législatif | 12.06.2014 | 01.01.2015 | modifié | BO/Abl. 27/2014, 51/2014 |
 | Art. 1 al. 2 | 12.06.2014 | 01.01.2015 | modifié | BO/Abl. 27/2014, 51/2014 |
+| Art. 1 al. 2 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
 | Art. 2 al. 1 | 10.09.2009 | 01.01.2010 | modifié | RO/AGS 2009 f 84, 382 \| d 89, 400 |
 | Art. 2 al. 2 | 12.06.2014 | 01.01.2015 | abrogé | BO/Abl. 27/2014, 51/2014 |
 | Art. 2 al. 3 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 38/2010, 52/2010 |
