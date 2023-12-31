@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.31"
 title: "Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/108048/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20400"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Gesetz
 über das Dienstverhältnis und die Besoldung der
 Lehrpersonen an den gemeindlichen Schulen *
 (Lehrpersonalgesetz)
-Vom 21. Oktober 1976 (Stand 1. August 2016)
+Vom 21. Oktober 1976 (Stand 1. Januar 2024)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung1), *
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -104,24 +104,22 @@ mehr verpflichtet.
 § 6
 1
 Die Einwohnergemeinden haben an die Lehrpersonen folgende Besoldungen auszurichten: *
-1.
-Jahresgehalt, bestehend aus:
-a) Grundgehalt (12/13 des Jahresgehaltes)
-b) 13. Monatsgehalt (1/13 des Jahresgehaltes)
+1. * Jahreslohn, bestehend aus:
+a) * Grundlohn (12/13 des Jahreslohns)
+b) * 13. Monatslohn (1/13 des Jahreslohns)
 2.
 Teuerungszulage
 3.
 Familienzulage
 4.
 Kinderzulage
-5.
-Treue- und Erfahrungszulage
+5. * …
 6.
 allfällige Zulagen gemäss § 17.
 2
-Die einzelnen Kategorien von Lehrpersonen werden entsprechend der Unterrichtsstufe wie folgt den Gehaltsklassen gemäss Personalgesetz 1) zugeordnet: *
-A. * Kindergartenstufe
-a) * Lehrpersonen mit Kindergartenlehrdiplom oder Bachelorabschluss für die Kindergartenstufe: Klassen 10 – 13
+Die einzelnen Kategorien von Lehrpersonen werden entsprechend der Unterrichtsstufe wie folgt den Lohnklassen gemäss Personalgesetz 1) zugeordnet: *
+A. * …
+
 1)
 
 BGS 154.21
@@ -129,17 +127,13 @@ BGS 154.21
 3
 
 412.31
-b) * Lehrpersonen für Deutschunterricht als Zweitsprache mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12 – 15 (Unterrichtszeit
-der Primarstufe)
-c) Schulische Heilpädagoginnen und -pädagogen sowie Sonderschullehrpersonen mit Lehrdiplom in Schulischer Heilpädagogik, Masterabschluss für Schulische Heilpädagogik, Kleinklassenlehrdiplom oder Sonderschullehrdiplom: Klassen 13 – 16
-plus Zulage (Unterrichtszeit der Primarstufe)
-B. * Primarstufe und Grund- oder Basisstufe
+B. * Kindergarten-, Primarstufe und Grund- oder Basisstufe
 a) * Lehrpersonen mit Primarlehrdiplom, Bachelorabschluss für die
 Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12
 – 15
-a1) * Lehrpersonen mit Kindergartenlehrdiplom für den Unterricht auf
-der Grund- oder Basisstufe: Klassen 12 - 15 (Unterrichtszeit der
-Primarstufe)
+a1) * Lehrpersonen mit Kindergartenlehrdiplom, Kindergartenlehrdiplom für den Unterricht auf der Grund- oder Basisstufe oder Bachelorabschluss für die Kindergartenstufe sowie Lehrpersonen
+für Deutschunterricht als Zweitsprache mit Primarlehrdiplom,
+Bachelorabschluss für die Primarstufe oder Bachelor Kindergarten/Unterstufe: Klassen 12–15 (Unterrichtszeit der Primarstufe)
 b) Fachlehrpersonen mit Lehrdiplom für Turnen und Sport, Bachelorabschluss für Turnen und Sport, Lehrdiplom für Textiles Werken oder Lehrdiplom für Bildnerisches Gestalten: Klassen 12 –
 15
 c) Kleinklassenlehrpersonen mit Primarlehrdiplom oder Bachelorabschluss für die Primarstufe: Klassen 12 – 15 plus Zulage
@@ -149,22 +143,21 @@ Heilpädagogik, Kleinklassenlehrdiplom oder Sonderschullehrdiplom: Klassen 13 �
 e) Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen und -therapeuten mit Diplom in Logopädie bzw. Psychomotoriktherapie oder Bachelor für Logopädie bzw. Psychomotoriktherapie: Klassen 13 – 16 plus Zulage
 C. Sekundarstufe I
 a) Lehrpersonen mit Sekundarlehrdiplom phil. I oder phil. II, Masterabschluss für die Sekundarstufe I, Diplom für die kooperative
-Oberstufe, Diplom für die Realschule, Diplom für die Werkschule, Diplom für Schulische Heilpädagogik, Masterabschluss für
-Schulische Heilpädagogik oder Sonderschullehrdiplom: Klassen
-15 – 18
+Oberstufe, Diplom für die Realschule, Diplom für die Werkschule, Diplom für Schulische Heilpädagogik, Masterabschluss
+für Schulische Heilpädagogik oder Sonderschullehrdiplom:
+Klassen 15 – 18
+b) Schulische Heilpädagoginnen und -pädagogen, Sonderschullehrpersonen sowie Lehrpersonen der Werkschule mit Lehrdiplom in
+Schulischer Heilpädagogik und Sekundarlehrdiplom, Masterabschluss für Schulische Heilpädagogik und Sekundarlehrdiplom,
+Sonderschullehrdiplom und Sekundarlehrdiplom oder Werkschullehrdiplom und Sekundarlehrdiplom: Klassen 15 – 18 plus
+Zulage
 
 4
 
 412.31
-b)
-
-Schulische Heilpädagoginnen und -pädagogen, Sonderschullehrpersonen sowie Lehrpersonen der Werkschule mit Lehrdiplom in
-Schulischer Heilpädagogik und Sekundarlehrdiplom, Masterabschluss für Schulische Heilpädagogik und Sekundarlehrdiplom,
-Sonderschullehrdiplom und Sekundarlehrdiplom oder Werkschullehrdiplom und Sekundarlehrdiplom: Klassen 15 – 18 plus
-Zulage
-c) Fachlehrpersonen mit einem Diplom für eines oder mehrere der
-nachstehenden Fächer aber ohne Sekundarlehrdiplom phil. I
-oder II oder ohne Masterabschluss einer Pädagogischen Hochschule: Turnen, Werken, Bildnerisches Gestalten, Musik, Textiles Werken, Hauswirtschaft, Sprachen, Informatik, Maschinenschreiben: Klassen 14 – 17
+c) * Lehrpersonen mit einem Diplom für eines oder mehrere der
+nachstehenden Fächer ohne Sekundarlehrdiplom phil. I oder II
+oder ohne Masterabschluss einer Pädagogischen Hochschule:
+Turnen, Werken, Bildnerisches Gestalten, Musik, Textiles Werken, Hauswirtschaft, Informatik: Klassen 15–18
 D. Schulleitungsfunktionen
 a) * Schulleiterinnen und -leiter: Klassen 17 – 20
 b) Prorektorinnen und Prorektoren: Klassen 18 – 21
@@ -174,35 +167,37 @@ c) Rektorinnen und Rektoren: Klassen 19 – 22
 4
 Lehrpersonen ohne Lehrdiplom der entsprechenden Stufe sind wie folgt
 tiefer einzureihen:
-a) Lehrdiplom einer tieferen Schulstufe: eine Klasse tiefer
+a) * Lehrdiplom einer tieferen oder höheren Schulstufe: eine Klasse tiefer
 b) ohne Lehrdiplom: drei Klassen tiefer
-c) Lehrdiplom einer höheren Schulstufe: gemäss Abs. 2
+c) * …
 5
 Bei der Besoldungseinreihung sind Ausbildung, Berufserfahrung und die
 ausserberufliche Erfahrung, soweit diese für die Arbeit von Nutzen sind, sowie Fähigkeit und Eignung zu berücksichtigen. Die Dauer gleichwertiger
-Tätigkeit innerhalb oder ausserhalb des Staatsdienstes kann angemessen angerechnet werden. *
+Tätigkeit innerhalb oder ausserhalb des Staatsdienstes kann angemessen
+angerechnet werden. *
 6
-Jede Gehaltsklasse besteht aus zehn Gehaltsstufen. Die erste Stufe entspricht dem Minimum der Gehaltsklasse. Die weiteren Stufen erhöhen sich
-jeweils um den neunten Teil der Differenz zwischen dem Klassenmaximum
-und dem Klassenminimum. Die zehnte Stufe entspricht dem Maximum der
-Gehaltsklasse. *
+Jede Lohnklasse besteht aus zehn Lohnstufen. Die erste Stufe entspricht
+dem Minimum der Lohnklasse. Die weiteren Stufen erhöhen sich jeweils
+um den neunten Teil der Differenz zwischen dem Klassenmaximum und
+dem Klassenminimum. Die zehnte Stufe entspricht dem Maximum der
+Lohnklasse. *
 7
-Der Aufstieg innerhalb der Gehaltsklasse erfolgt in einjährigen Stufen. Der
+Der Aufstieg innerhalb der Lohnklasse erfolgt in einjährigen Stufen. Der
 Stufenanstieg erfolgt jeweils auf Beginn eines Kalenderjahres. Bei ungenügender Leistung, Fähigkeit oder Eignung kann der Stufenaufstieg jederzeit
 hinausgeschoben oder verweigert werden. Vor dieser Massnahme ist das
 rechtliche Gehör zu gewähren. Die Massnahme ist zu begründen. *
 8
 Bei unbezahltem Urlaub, Krankheit oder Unfall von mehr als einem halben Jahr wird der nächste Stufenaufstieg entsprechend hinausgeschoben. *
+
 5
 
 412.31
-9
-
-Bei guter Leistung, Fähigkeit und Eignung erfolgt der Aufstieg in die höhere Gehaltsklasse zu Beginn jenes Kalenderjahres, in welchem das 3., 12.
+Bei guter Leistung, Fähigkeit und Eignung erfolgt der Aufstieg in die höhere Lohnklasse zu Beginn jenes Kalenderjahres, in welchem das 3., 12.
 und 24. Dienstjahr erfüllt wird. Beim Klassenaufstieg nach dem 3. und 12.
 Dienstjahr wird die Zahl der angerechneten Stufen um eine reduziert. Mitglieder der Schulleitung werden bezüglich der Schulleitungsfunktion nach
-den Bestimmungen des kantonalen Personalgesetzes befördert. Bei ungenügender Leistung, Fähigkeit oder Eignung kann der Klassenaufstieg hinausgeschoben oder verweigert werden. Vor dieser Massnahme ist das rechtliche
-Gehör zu gewähren. Die Massnahme ist zu begründen. *
+den Bestimmungen des kantonalen Personalgesetzes befördert. Bei ungenügender Leistung, Fähigkeit oder Eignung kann der Klassenaufstieg hinausgeschoben oder verweigert werden. Vor dieser Massnahme ist das rechtliche Gehör zu gewähren. Die Massnahme ist zu begründen. *
+9
+
 § 6bis *
 1
 Wird eine Lehrperson oder eine Schulleiterin bzw. ein Schulleiter für mehr
@@ -215,10 +210,12 @@ Die Dienstjahre werden für alle Funktionen gleich angerechnet.
 Für die Erfüllung ihres beruflichen Auftrages wird die Lehrperson nach
 Massgabe der Unterrichtszeit besoldet.
 2
-Der ungekürzte Anspruch auf das gesetzliche Gehalt besteht bei folgender
+Der ungekürzte Anspruch auf den gesetzlichen Lohn besteht bei folgender
 wöchentlicher Unterrichtszeit, wobei eine Lektion 45 Minuten dauert: *
-a) * für Kindergartenlehrpersonen: 28 Lektionen;
-b) * für Lehrpersonen der Primarstufe, Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen und -therapeuten: 30 Lektionen;
+a) * …
+b) * für Lehrpersonen der Kindergarten- und der Primarstufe, Logopädinnen und Logopäden, Psychomotoriktherapeutinnen und -therapeuten
+sowie Lehrpersonen für Deutschunterricht als Zweitsprache mit Primarlehrdiplom, Bachelorabschluss für die Primarstufe oder Bachelor
+Kindergarten/Unterstufe: 30 Lektionen;
 c) * …
 d) * für Lehrpersonen der Sekundarstufe I: 29 Lektionen.
 2a
@@ -226,126 +223,98 @@ Für die Lehrpersonen der Grund- oder Basisstufe gilt die Unterrichtszeit
 der Lehrpersonen auf der Primarstufe. *
 3
 Als Unterrichtszeit gilt auch *
-a) * die individuelle Förderung der Schüler auf der Kindergarten-, Primarund Sekundarstufe I;
+a) * die individuelle Förderung der Schüler auf der Primar- und Sekundarstufe I;
 b) * der Unterricht mit Halbklassen im Kindergarten und in den ersten vier
 Primarklassen.
 Die entsprechende Unterrichtszeit ist im Stundenplan einzutragen.
-4
-Als Unterrichtszeit angerechnet werden: *
-a) * zwei Lektionen pro Klasse auf der Primar- und Sekundarstufe I für die
-Aufgabe der Klassenlehrperson;
 6
 
 412.31
+Als Unterrichtszeit angerechnet werden *
+a) * zwei Lektionen pro Klasse auf der Kindergarten-, Primar- und Sekundarstufe I für die Aufgabe der Klassenlehrperson;
 b) * eine Lektion in der 6. Primarklasse für Arbeiten im Zusammenhang
 mit dem Übertrittsverfahren;
-c) * eine Lektion für Klassenlehrpersonen auf der Kindergarten-, Primarund Sekundarstufe I für Arbeiten, die sich aus der integrativen Sonderschulung eines Kindes oder mehrerer Kinder in einer Klasse ergeben;
-d) * 30 Minuten pro Klasse auf der Kindergartenstufe für die Aufgabe der
-Klassenlehrperson.
+c) * eine Lektion für Klassenlehrpersonen auf der Kindergarten-, Primarund Sekundarstufe I für Arbeiten, die sich aus der integrativen
+Sonderschulung eines Kindes oder mehrerer Kinder in einer Klasse ergeben;
+d) * …
 5
-Die Direktion für Bildung und Kultur kann in Absprache mit den gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im
-Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für eine
-Freistellung vom Unterricht von einer Lektion während eines Schuljahres
-sind 50 Jahresarbeitsstunden zu leisten. *
+Die Direktion für Bildung und Kultur kann in Absprache mit den
+gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für
+eine Freistellung vom Unterricht von einer Lektion während eines Schuljahres sind 50 Jahresarbeitsstunden zu leisten. *
+4
+
 § 7*
 1
 Die Einwohnergemeinden haben die Lehrpersonen der Musikschulen mindestens in nachstehende Besoldungsklassen einzureihen:
-a) 8. – 11. Klasse: Lehrpersonen ohne konservatorische Berufsausbildung (Hilfslehrpersonen)
-b) 9. – 12. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung
-1.
-Ausweis A der Schweizerischen Arbeitsgemeinschaft für Jugendmusik und Musikerziehung (SAJM)
-2.
-Zertifikat für Laienmusiker (z.B. Tambourenleiterkurse des
-Schweizerischen Tambourenverbandes)
-3.
-Bläserkurs Oberstufe des eidg. Musikverbandes (EMV)
-c) 10. – 13. Klasse: Lehrpersonen mit folgender musikpädagogischer
-Ausbildung
+a) * 8.–11. Klasse: Lehrpersonen ohne musikpädagogische Ausbildung
+b) * 9.–12. Klasse: Lehrpersonen mit Ausweis A der Schweizerischen
+Arbeitsgemeinschaft für Jugendmusik und Musikerziehung (SAJM)
+1. * …
+2. * …
+3. * …
+c) * 10.–13. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung:
 1.
 SAJM-Fähigkeitsausweis A und B
-2.
-Musikstudierende der Berufsausbildung ohne Abschluss der
-Theorie- und Pädagogikfächer
-3.
-Schulmusikdiplom I (für Instrumentalunterricht)
-4.
-Ausweis des Schweizerischen Akkordeonlehrerverbandes
-(SALV)
-5.
-Ausweis für Mandolinenlehrer des Schweizerischen Mandolinen- und Gitarren-Orchesterverbandes (SMGOV)
-6.
-EMV-Dirigentenkurs Oberstufe
-d) 12. – 15. Klasse: Lehrpersonen mit folgender musikpädagogischer
-Ausbildung
+2. * Akkordeonlehrpersonen Schweizerischer Akkordeonlehrerverband (SALV)
+3. * Musikstudierende ohne Abschluss auf Stufe Bachelor
+4. * Grundschullehrpersonen mit Abschluss Master Pädagogik Instrumental
+5. * …
+6. * …
+d) * 12.–15. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung:
 1.
 SAJM-Fähigkeitsausweis C
-
+2. * Fähigkeitsausweis für Musikalische Früherziehung und Grundschule
 7
 
 412.31
-2.
-
-Fähigkeitsausweis für musikalische Früherziehung und Grundschulung
-3.
-Musikstudierende der Berufsausbildung nach Abschluss der
-Theorie- und Pädagogikfächer
-4.
-Schulmusikdiplom I (für Theorie-, Chor- und Ensembleleitung)
-5.
-Blasmusik-Dirigentendiplom B (für Instrumentalunterricht)
-e) 13. – 16. Klasse: Lehrpersonen mit konservatorischer Ausbildung im
-Unterrichtsfach
-1.
-Absolventen staatlich anerkannter Musikberufsschulen mit Teilabschluss im Hauptfach oder mit gleichwertigem Spezialausweis
-2.
-Rhythmikdiplom (für Grundschulung)
-3.
-Schulmusikdiplom II (für Instrumentalunterricht)
-4.
-Blasmusik-Dirigentendiplom A (für Instrumentalunterricht)
-5.
-Blasmusik-Dirigentendiplom B (für Ensembleleitung)
-6.
-Kirchenmusikdiplom B (für Orgel- und Ensembleleitung)
-7.
-Bachelor of Music (USA)
-f)
-15. – 18. Klasse: Lehrpersonen mit Berufsdiplom im Unterrichtsfach
-1.
-Lehrdiplom staatlich anerkannter Musikberufsschulen
-2.
-Lehrdiplom des Schweizerischen Musikpädagogischen Verbandes (SMPV)
-3.
-Schulmusikdiplom II (für Theorie-, Chor- und Ensembleleitung)
-4.
-Blasmusik-Dirigentendiplom A (für Ensembleleitung)
-5.
-Kirchenmusikdiplom A (für Orgel- und Ensembleleitung)
-6.
-Master of Arts (USA)
-7.
-Master of Music (GB)
+3. * Bachelor Musik und Bewegung (berufsqualifizierend)
+4. * Bachelor Instrumental CH (nicht berufsqualifizierend)
+5. * …
+e) * 13.–16. Klasse: Lehrpersonen mit folgender musikpädagogischer Ausbildung:
+1. * Bachelor Instrumental EU/USA berufsqualifizierend (Dauer vier
+Jahre)
+2. * Master of Arts Performance (ohne Pädagogikausbildung)
+3. * …
+4. * …
+5. * …
+6. * …
+7. * …
+f) * 15.–18. Klasse: Lehrpersonen mit Master of Arts Musikpädagogik
+1. * …
+2. * …
+3. * …
+4. * …
+5. * …
+6. * …
+7. * …
 2
-Das Anfangsgehalt der Musikschullehrpersonen gilt bis Ende jenes Kalenderjahres, in welchem die Lehrperson das 22. Altersjahr erfüllt.
+Der Anfangslohn der Musikschullehrpersonen gilt bis Ende jenes Kalenderjahres, in welchem die Lehrperson das 22. Altersjahr erfüllt. *
 3
-Der Gehaltsanstieg innerhalb der Gehaltsklasse des Anfangsgehalts erfolgt
-entsprechend den Altersjahren der betreffenden Lehrperson in weiteren einjährigen Stufen. Der Aufstieg in die nächst höhere Besoldungsklasse erfolgt
-in jenem Kalenderjahr, in welchem die Lehrperson das 34., 44., bzw. 54. Altersjahr erfüllt.
+Der Lohnanstieg innerhalb der Lohnklasse des Anfangslohns erfolgt entsprechend den Altersjahren der betreffenden Lehrperson in weiteren einjährigen Stufen. Der Aufstieg in die nächsthöhere Besoldungsklasse erfolgt in
+jenem Kalenderjahr, in welchem die Lehrperson das 34., 44. bzw. 54. Altersjahr erfüllt. *
 § 8*
 1
 Die Lehrpersonen der gemeindlichen Musikschulen haben Anspruch auf
-das gesetzliche Gehalt bei folgenden Unterrichtszeiten:
+den gesetzlichen Lohn bei folgenden Unterrichtszeiten: *
 a) bei Instrumentalunterricht: 29 Lektionen zu 60 Minuten
 b) bei der musikalischen Grundschulung: 29 Lektionen zu 45 Minuten
-
+2
+Bei der Unterrichtszeit für die Lehrpersonen, die musikalische Grundschulung erteilen, ist berücksichtigt, dass sie im Sinne von § 4 dieses Gesetzes
+zur Mitwirkung bei der Gestaltung und Weiterentwicklung der Schule sowie für gemeindliche und schulhausinterne Weiterbildung beigezogen werden.
 8
 
 412.31
+§ 8bis *
+1
+Lehrpersonen werden pro Schuljahr folgende Entlastungen an ihr Pensum
+angerechnet:
+a) ab dem Schuljahr, in welchem sie das 45. Altersjahr erfüllen, eine
+Lektion;
+b) ab dem Schuljahr, in welchem sie das 55. Altersjahr erfüllen, zwei zusätzliche Lektionen;
+c) ab dem Schuljahr, in welchem sie das 60. Altersjahr erfüllen, eine
+weitere Lektion.
 2
-
-Bei der Unterrichtszeit für die Lehrpersonen, die musikalische Grundschulung erteilen, ist berücksichtigt, dass sie im Sinne von § 4 dieses Gesetzes
-zur Mitwirkung bei der Gestaltung und Weiterentwicklung der Schule sowie
-für gemeindliche und schulhausinterne Weiterbildung beigezogen werden.
+Die Entlastungen werden anteilsmässig entsprechend dem Pensum entrichtet.
 § 9*
 1
 Die Gemeinden können Lehrpersonen nach einer zwölfjährigen Unterrichtstätigkeit und zum zweiten Mal nach weiteren zwölf Jahren Unterricht
@@ -363,15 +332,20 @@ insbesondere jene betreffend die Lehrpersonen der kantonalen Schulen,
 sinngemäss anzuwenden.
 2
 Im Übrigen haben die Lehrpersonen die gleichen Ansprüche wie die Lehrpersonen der kantonalen Schulen in folgenden Bereichen:
-a) Altersentlastung,
-b) Treue- und Erfahrungszulage,
+a) * …
+b) * …
 c) Familien- und Kinderzulagen,
-d) Besoldung und Urlaub im Falle von Krankheit, Unfall, Schwangerschaft, Militär und Zivilschutzdienst,
-e) Teuerungszulage.
+d) * Besoldung und Urlaub im Falle von Krankheit, Unfall, Mutterschaft,
+Vaterschaft, Betreuung eines gesundheitlich schwer beeinträchtigten
+Kindes, Militär und Zivilschutzdienst;
+e) * Teuerungszulage;
+f) * Dienstaltersgeschenk.
 § 11 *
 
 …
+9
 
+412.31
 § 12 *
 
 …
@@ -388,9 +362,6 @@ e) Teuerungszulage.
 
 …
 
-9
-
-412.31
 § 16 *
 
 …
@@ -398,15 +369,14 @@ e) Teuerungszulage.
 3. Andere Besoldungen
 § 17 *
 1
-Es werden folgende jährliche Zulagen zum Jahresgehalt gemäss § 6 Abs. 2
-ausgerichtet an:
-a) * Kleinklassen- und Sonderschullehrpersonen sowie Logopädinnen und
-Logopäden: Fr. 3 417.–
+Es werden folgende jährliche Zulagen zum Jahreslohn gemäss § 6 Abs. 2
+ausgerichtet an: *
+a) * Kleinklassen- und Sonderschullehrpersonen, Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen und -therapeuten:
+Fr. 3 417.–
 b) * Lehrpersonen, welche in einer drei- oder mehrklassigen Abteilung auf
 einer Schulstufe unterrichten, mit Ausnahme der Lehrpersonen der
 Grund- oder Basisstufe: Fr. 2 605.–
-c) * Kindergartenlehrpersonen, welche die Funktion der Klassenlehrperson
-ausüben: 2,4 % des aktuellen Bruttojahresgehalts.
+c) * …
 § 18 *
 1
 Der Regierungsrat erlässt Richtlinien über die subventionsberechtigten Tätigkeiten von Lehrpersonen für Schulleitungsaufgaben.
@@ -420,22 +390,22 @@ Der Regierungsrat erlässt Richtlinien über die subventionsberechtigten Tätigk
 
 4. Übergangsbestimmung
 § 21
-
-1)
-
-§ 21bis *
-1
-Lehrpersonen, welche am 31. Dezember 2007 aufgrund des bisherigen
-Lehrerbesoldungsgesetzes in eine höhere Gehaltsklasse und -stufe eingereiht sind, bleiben solange in der betreffenden Gehaltsklasse und -stufe, bis
-die Gehaltseinreihung nach neuem Gesetz höher ist.
-
 1)
 
 10
 
 obsolet
 
+1)
+
 412.31
+§ 21bis *
+1
+Lehrpersonen, welche am 31. Dezember 2007 aufgrund des bisherigen
+Lehrerbesoldungsgesetzes in eine höhere Lohnklasse und -stufe eingereiht
+sind, bleiben solange in der betreffenden Lohnklasse und -stufe, bis die
+Lohneinreihung nach neuem Gesetz höher ist. *
+
 5. Schlussbestimmung
 § 22
 1
@@ -691,6 +661,13 @@ Beschluss
 02.07.2015
 02.07.2015
 02.07.2015
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
 
 Inkrafttreten
 01.01.2008
@@ -725,6 +702,13 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 § 21bis
@@ -759,6 +743,13 @@ Titel 2.
 § 6ter Abs. 4, d)
 § 6ter Abs. 5
 § 17 Abs. 1, c)
+Ingress
+§ 6 Abs. 1, 1.
+§ 6 Abs. 1, 1., a)
+§ 6 Abs. 1, 1., b)
+§ 6 Abs. 1, 5.
+§ 6 Abs. 2
+§ 6 Abs. 2, A.
 
 Änderung
 totalrevidiert
@@ -793,6 +784,13 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 29, 693
@@ -827,8 +825,341 @@ GS 2015/043
 GS 2015/043
 GS 2015/043
 GS 2015/043
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
 
 13
+
+412.31
+Beschluss
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+
+14
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Element
+§ 6 Abs. 2, B.
+§ 6 Abs. 2, B., a1)
+§ 6 Abs. 2, C., c)
+§ 6 Abs. 4, a)
+§ 6 Abs. 4, c)
+§ 6 Abs. 6
+§ 6 Abs. 7
+§ 6 Abs. 9
+§ 6ter Abs. 2
+§ 6ter Abs. 2, a)
+§ 6ter Abs. 2, b)
+§ 6ter Abs. 3, a)
+§ 6ter Abs. 4
+§ 6ter Abs. 4, a)
+§ 6ter Abs. 4, d)
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, b), 1.
+§ 7 Abs. 1, b), 2.
+§ 7 Abs. 1, b), 3.
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, c), 2.
+§ 7 Abs. 1, c), 3.
+§ 7 Abs. 1, c), 4.
+§ 7 Abs. 1, c), 5.
+§ 7 Abs. 1, c), 6.
+§ 7 Abs. 1, d)
+§ 7 Abs. 1, d), 2.
+§ 7 Abs. 1, d), 3.
+§ 7 Abs. 1, d), 4.
+§ 7 Abs. 1, d), 5.
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, e), 1.
+§ 7 Abs. 1, e), 2.
+§ 7 Abs. 1, e), 3.
+§ 7 Abs. 1, e), 4.
+§ 7 Abs. 1, e), 5.
+§ 7 Abs. 1, e), 6.
+§ 7 Abs. 1, e), 7.
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+
+412.31
+Beschluss
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Element
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, f), 1.
+§ 7 Abs. 1, f), 2.
+§ 7 Abs. 1, f), 3.
+§ 7 Abs. 1, f), 4.
+§ 7 Abs. 1, f), 5.
+§ 7 Abs. 1, f), 6.
+§ 7 Abs. 1, f), 7.
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 8 Abs. 1
+§ 8bis
+§ 10 Abs. 2, a)
+§ 10 Abs. 2, b)
+§ 10 Abs. 2, d)
+§ 10 Abs. 2, e)
+§ 10 Abs. 2, f)
+§ 17 Abs. 1
+§ 17 Abs. 1, a)
+§ 17 Abs. 1, c)
+§ 21bis Abs. 1
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+
+15
 
 412.31
 
@@ -836,6 +1167,7 @@ GS 2015/043
 Element
 Erlass
 Erlasstitel
+Ingress
 Ingress
 Ingress
 §1
@@ -851,33 +1183,33 @@ Ingress
 § 5ter
 Titel 2.
 § 6 Abs. 1
+§ 6 Abs. 1, 1.
+§ 6 Abs. 1, 1., a)
+§ 6 Abs. 1, 1., b)
+§ 6 Abs. 1, 5.
 § 6 Abs. 2
 § 6 Abs. 2
+§ 6 Abs. 2
+§ 6 Abs. 2, A.
 § 6 Abs. 2, A.
 § 6 Abs. 2, A., a)
 § 6 Abs. 2, A., b)
 § 6 Abs. 2, B.
+§ 6 Abs. 2, B.
 § 6 Abs. 2, B., a)
 § 6 Abs. 2, B., a1)
+§ 6 Abs. 2, B., a1)
+§ 6 Abs. 2, C., c)
 § 6 Abs. 2, D., a)
-§ 6 Abs. 3
-§ 6 Abs. 5
-§ 6 Abs. 6
-§ 6 Abs. 7
-§ 6 Abs. 8
-§ 6 Abs. 9
-§ 6bis
-§ 6ter
-§ 6ter Abs. 2
-§ 6ter Abs. 2, a)
 
-14
+16
 
 Beschluss
 21.10.1976
 30.08.2007
 02.04.2015
 02.07.2015
+27.10.2022
 30.08.2007
 31.01.2008
 30.08.2007
@@ -891,31 +1223,31 @@ Beschluss
 30.08.2007
 02.07.2015
 03.05.2007
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
 31.01.2008
 02.07.2015
+27.10.2022
 02.07.2015
+27.10.2022
 02.07.2015
 02.07.2015
 02.04.2015
+27.10.2022
 02.07.2015
 02.04.2015
+27.10.2022
+27.10.2022
 23.05.2013
-31.01.2008
-31.01.2008
-01.09.1994
-31.01.2008
-01.09.1994
-31.01.2008
-31.01.2008
-31.01.2008
-02.07.2015
-02.07.2015
 
 Inkrafttreten
 01.01.1977
 01.01.2008
 01.08.2016
 01.08.2016
+01.01.2024
 01.01.2008
 01.01.2008
 01.01.2008
@@ -929,31 +1261,31 @@ Inkrafttreten
 01.01.2008
 01.08.2016
 01.08.2007
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2008
 01.08.2016
+01.01.2024
+01.08.2016
+01.01.2024
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2024
 01.08.2016
 01.08.2016
-01.08.2016
+01.01.2024
+01.01.2024
 01.08.2013
-01.01.2008
-01.01.2008
-01.01.1995
-01.01.2008
-01.01.1995
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2016
-01.08.2016
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -969,6 +1301,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -976,14 +1315,6 @@ geändert
 geändert
 eingefügt
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
 geändert
 geändert
 
@@ -992,6 +1323,7 @@ GS 20, 739
 GS 29, 373
 GS 2015/065
 GS 2015/043
+GS 2023/058
 GS 29, 373
 GS 29, 693
 GS 29, 373
@@ -1005,46 +1337,446 @@ GS 29, 373
 GS 29, 373
 GS 2015/043
 GS 29, 267
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
 GS 29, 693
 GS 2015/043
+GS 2023/058
 GS 2015/043
+GS 2023/058
 GS 2015/043
 GS 2015/043
 GS 2015/065
+GS 2023/058
 GS 2015/043
 GS 2015/065
+GS 2023/058
+GS 2023/058
 GS 2013/046
-GS 29, 693
-GS 29, 693
-GS 24, 535
-GS 29, 693
-GS 24, 535
-GS 29, 693
-GS 29, 693
-GS 29, 693
-GS 2015/043
-GS 2015/043
 
 412.31
 Element
+§ 6 Abs. 3
+§ 6 Abs. 4, a)
+§ 6 Abs. 4, c)
+§ 6 Abs. 5
+§ 6 Abs. 6
+§ 6 Abs. 6
+§ 6 Abs. 7
+§ 6 Abs. 7
+§ 6 Abs. 8
+§ 6 Abs. 9
+§ 6 Abs. 9
+§ 6bis
+§ 6ter
+§ 6ter Abs. 2
+§ 6ter Abs. 2
+§ 6ter Abs. 2, a)
+§ 6ter Abs. 2, a)
+§ 6ter Abs. 2, b)
 § 6ter Abs. 2, b)
 § 6ter Abs. 2, c)
 § 6ter Abs. 2, d)
 § 6ter Abs. 2a
 § 6ter Abs. 3
 § 6ter Abs. 3, a)
+§ 6ter Abs. 3, a)
 § 6ter Abs. 3, b)
 § 6ter Abs. 4
 § 6ter Abs. 4
+§ 6ter Abs. 4
+§ 6ter Abs. 4, a)
 § 6ter Abs. 4, a)
 § 6ter Abs. 4, b)
 § 6ter Abs. 4, c)
 § 6ter Abs. 4, d)
+§ 6ter Abs. 4, d)
 § 6ter Abs. 5
 §7
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+
+Beschluss
+31.01.2008
+27.10.2022
+27.10.2022
+31.01.2008
+01.09.1994
+27.10.2022
+31.01.2008
+27.10.2022
+01.09.1994
+31.01.2008
+27.10.2022
+31.01.2008
+31.01.2008
+02.07.2015
+27.10.2022
+02.07.2015
+27.10.2022
+02.07.2015
+27.10.2022
+02.07.2015
+02.07.2015
+02.04.2015
+02.07.2015
+02.07.2015
+27.10.2022
+02.07.2015
+06.05.2010
+02.07.2015
+27.10.2022
+02.07.2015
+27.10.2022
+02.07.2015
+02.07.2015
+02.07.2015
+27.10.2022
+02.07.2015
+30.08.2007
+27.10.2022
+27.10.2022
+
+Inkrafttreten
+01.01.2008
+01.01.2024
+01.01.2024
+01.01.2008
+01.01.1995
+01.01.2024
+01.01.2008
+01.01.2024
+01.01.1995
+01.01.2008
+01.01.2024
+01.01.2008
+01.01.2008
+01.08.2016
+01.01.2024
+01.08.2016
+01.01.2024
+01.08.2016
+01.01.2024
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.01.2024
+01.08.2016
+01.08.2010
+01.08.2016
+01.01.2024
+01.08.2016
+01.01.2024
+01.08.2016
+01.08.2016
+01.08.2016
+01.01.2024
+01.08.2016
+01.01.2008
+01.01.2024
+01.01.2024
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+totalrevidiert
+geändert
+geändert
+
+GS Fundstelle
+GS 29, 693
+GS 2023/058
+GS 2023/058
+GS 29, 693
+GS 24, 535
+GS 2023/058
+GS 29, 693
+GS 2023/058
+GS 24, 535
+GS 29, 693
+GS 2023/058
+GS 29, 693
+GS 29, 693
+GS 2015/043
+GS 2023/058
+GS 2015/043
+GS 2023/058
+GS 2015/043
+GS 2023/058
+GS 2015/043
+GS 2015/043
+GS 2015/065
+GS 2015/043
+GS 2015/043
+GS 2023/058
+GS 2015/043
+GS 30, 531
+GS 2015/043
+GS 2023/058
+GS 2015/043
+GS 2023/058
+GS 2015/043
+GS 2015/043
+GS 2015/043
+GS 2023/058
+GS 2015/043
+GS 29, 373
+GS 2023/058
+GS 2023/058
+
+17
+
+412.31
+Element
+§ 7 Abs. 1, b), 1.
+§ 7 Abs. 1, b), 2.
+§ 7 Abs. 1, b), 3.
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, c), 2.
+§ 7 Abs. 1, c), 3.
+§ 7 Abs. 1, c), 4.
+§ 7 Abs. 1, c), 5.
+§ 7 Abs. 1, c), 6.
+§ 7 Abs. 1, d)
+§ 7 Abs. 1, d), 2.
+§ 7 Abs. 1, d), 3.
+§ 7 Abs. 1, d), 4.
+§ 7 Abs. 1, d), 5.
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, e), 1.
+§ 7 Abs. 1, e), 2.
+§ 7 Abs. 1, e), 3.
+§ 7 Abs. 1, e), 4.
+§ 7 Abs. 1, e), 5.
+§ 7 Abs. 1, e), 6.
+§ 7 Abs. 1, e), 7.
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, f), 1.
+§ 7 Abs. 1, f), 2.
+§ 7 Abs. 1, f), 3.
+§ 7 Abs. 1, f), 4.
+§ 7 Abs. 1, f), 5.
+§ 7 Abs. 1, f), 6.
+§ 7 Abs. 1, f), 7.
+§ 7 Abs. 2
+§ 7 Abs. 3
 §8
+§ 8 Abs. 1
+§ 8bis
 §9
 § 10
+§ 10 Abs. 2, a)
+§ 10 Abs. 2, b)
+
+18
+
+Beschluss
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
+30.08.2007
+27.10.2022
+27.10.2022
+30.08.2007
+30.08.2007
+27.10.2022
+27.10.2022
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2008
+01.01.2024
+01.01.2024
+01.01.2008
+01.01.2008
+01.01.2024
+01.01.2024
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 2023/058
+GS 29, 373
+GS 2023/058
+GS 2023/058
+GS 29, 373
+GS 29, 373
+GS 2023/058
+GS 2023/058
+
+412.31
+Element
+§ 10 Abs. 2, d)
+§ 10 Abs. 2, e)
+§ 10 Abs. 2, f)
 § 11
 § 12
 § 13
@@ -1052,33 +1784,22 @@ Element
 § 15
 § 16
 § 17
+§ 17 Abs. 1
+§ 17 Abs. 1, a)
 § 17 Abs. 1, a)
 § 17 Abs. 1, b)
+§ 17 Abs. 1, c)
 § 17 Abs. 1, c)
 § 18
 § 19
 § 20
 § 21bis
+§ 21bis Abs. 1
 
 Beschluss
-02.07.2015
-02.07.2015
-02.07.2015
-02.04.2015
-02.07.2015
-02.07.2015
-02.07.2015
-06.05.2010
-02.07.2015
-02.07.2015
-02.07.2015
-02.07.2015
-02.07.2015
-02.07.2015
-30.08.2007
-30.08.2007
-30.08.2007
-30.08.2007
+27.10.2022
+27.10.2022
+27.10.2022
 30.08.2007
 30.08.2007
 30.08.2007
@@ -1086,33 +1807,22 @@ Beschluss
 30.08.2007
 30.08.2007
 01.09.1994
+27.10.2022
 17.12.1998
+27.10.2022
 02.04.2015
 02.07.2015
+27.10.2022
 31.01.2008
 30.08.2007
 30.08.2007
 31.01.2008
+27.10.2022
 
 Inkrafttreten
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2010
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1120,33 +1830,22 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.1995
+01.01.2024
 01.08.2000
+01.01.2024
 01.08.2016
 01.08.2016
+01.01.2024
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2024
 
 Änderung
 geändert
-aufgehoben
 geändert
 eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1156,31 +1855,20 @@ aufgehoben
 totalrevidiert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+aufgehoben
 totalrevidiert
 aufgehoben
 aufgehoben
 totalrevidiert
+geändert
 
 GS Fundstelle
-GS 2015/043
-GS 2015/043
-GS 2015/043
-GS 2015/065
-GS 2015/043
-GS 2015/043
-GS 2015/043
-GS 30, 531
-GS 2015/043
-GS 2015/043
-GS 2015/043
-GS 2015/043
-GS 2015/043
-GS 2015/043
-GS 29, 373
-GS 29, 373
-GS 29, 373
-GS 29, 373
+GS 2023/058
+GS 2023/058
+GS 2023/058
 GS 29, 373
 GS 29, 373
 GS 29, 373
@@ -1188,12 +1876,16 @@ GS 29, 373
 GS 29, 373
 GS 29, 373
 GS 24, 535
+GS 2023/058
 GS 26, 305
+GS 2023/058
 GS 2015/065
 GS 2015/043
+GS 2023/058
 GS 29, 693
 GS 29, 373
 GS 29, 373
 GS 29, 693
+GS 2023/058
 
-15
+19
