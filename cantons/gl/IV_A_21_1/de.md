@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2023-02-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2422/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV A/21/1
 
 Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.02.2023)
+Vom 24.01.1991 (Stand 01.01.2024)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1163,19 +1163,27 @@ Das Präsidium des kantonalen Kirchenrates entscheidet, ob die Disziplinarbehör
 
 <sup>1</sup> Die Ausbildungsorte von Lernvikaren oder Lernvikarinnen sind vom kantonalen Kirchenrat zu genehmigen. Hinsichtlich Ausbildung und Ausbildungsbeiträgen sind die Regelungen der Konkordatskonferenz massgebend. \*
 
-###### Art. 173 \* Besoldung, Sozialversicherung, Abzug für Amtswohnung, Spesen, Anstellungsvertrag \*
+###### Art. 173 \* Besoldung, Sozialversicherung, Spesen, Anstellungsvertrag \*
 
 <sup>1</sup> Die Synode regelt auf dem Verordnungsweg die Besoldung sowie die Sozialversicherung der Pfarrpersonen.
 
 <sup>2</sup> Der kantonale Kirchenrat regelt:
 
-- a. \* die Miete für die Amtswohnung in Absprache mit dem Steueramt
+- a. \* …
 - b. die Spesenentschädigung sowie
-- c. \* die Anstellungsbedingungen der Pfarrperson. Der kantonale Kirchenrat erstellt einen Musteranstellungsvertrag und ein Pflichtenheft, welche unter Vorbehalt abweichender Vertragsbestimmungen für die Kirchgemeinden verbindlich sind. Der Entwurf des Anstellungsvertrags ist dem kantonalen Kirchenrat zur Stellungnahme zuzustellen.
+- c. \* die Anstellungsbedingungen der Pfarrpersonen. Der kantonale Kirchenrat erstellt einen Musteranstellungsvertrag und ein Pflichtenheft, welche unter Vorbehalt abweichender Vertragsbestimmungen für die Kirchgemeinden verbindlich sind. Der Entwurf des Anstellungsvertrages ist dem kantonalen Kirchenrat zur Stellungnahme zuzustellen.
 
-<sup>3</sup> … \*
+<sup>3–4</sup> … \*
 
-<sup>4</sup> Pfarrpersonen sind verpflichtet, in der von der Gemeinde zur Verfügung gestellten Amtswohnung Wohnsitz zu nehmen.
+###### Art. 173a \* Wohnsitzpflicht
+
+<sup>1</sup> Pfarrpersonen sind verpflichtet, auf dem Gebiet einer Glarner Kirchgemeinde Wohnsitz zu nehmen.
+
+<sup>2</sup> Der örtliche Kirchenrat kann eine Pfarrperson vertraglich verpflichten, in der Kirchgemeinde Wohnsitz zu nehmen. Dies kann sich auf eine dafür vorgesehene Amtswohnung oder auf eine freigewählte Wohnung beziehen.
+
+<sup>3</sup> Ein vergünstigter Mietzins wird nur für eine von der Kirchgemeinde bestimmte Amtswohnung gewährt.
+
+<sup>4</sup> Der kantonale Kirchenrat regelt die Miete für die Amtswohnung.
 
 ###### Art. 174 Rücktritt
 
@@ -1958,6 +1966,11 @@ SBE IV/6 415
 | 10.11.2022 | 01.02.2023 | Art. 209 Abs. 1 | geändert | SBE 2023 15 |
 | 10.11.2022 | 01.02.2023 | Art. 209 Abs. 2 | geändert | SBE 2023 15 |
 | 10.11.2022 | 01.02.2023 | Art. 209 Abs. 3 | geändert | SBE 2023 15 |
+| 16.11.2023 | 01.01.2024 | Art. 173 | Sachüberschrift geänd. | SBE 2024 01 |
+| 16.11.2023 | 01.01.2024 | Art. 173 Abs. 2, a. | aufgehoben | SBE 2024 01 |
+| 16.11.2023 | 01.01.2024 | Art. 173 Abs. 2, c. | geändert | SBE 2024 01 |
+| 16.11.2023 | 01.01.2024 | Art. 173 Abs. 4 | aufgehoben | SBE 2024 01 |
+| 16.11.2023 | 01.01.2024 | Art. 173a | eingefügt | SBE 2024 01 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2083,9 +2096,14 @@ SBE IV/6 415
 | Art. 172 Abs. 1 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 | Art. 173 | 30.05.2002 | 30.05.2002 | totalrevidiert | - |
 | Art. 173 | 17.11.2016 | 17.11.2016 | Sachüberschrift geänd. | SBE 2017 02 |
+| Art. 173 | 16.11.2023 | 01.01.2024 | Sachüberschrift geänd. | SBE 2024 01 |
 | Art. 173 Abs. 2, a. | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
+| Art. 173 Abs. 2, a. | 16.11.2023 | 01.01.2024 | aufgehoben | SBE 2024 01 |
 | Art. 173 Abs. 2, c. | 12.11.2009 | 12.11.2009 | geändert | - |
+| Art. 173 Abs. 2, c. | 16.11.2023 | 01.01.2024 | geändert | SBE 2024 01 |
 | Art. 173 Abs. 3 | 14.11.2019 | 01.01.2020 | aufgehoben | SBE 2020 08 |
+| Art. 173 Abs. 4 | 16.11.2023 | 01.01.2024 | aufgehoben | SBE 2024 01 |
+| Art. 173a | 16.11.2023 | 01.01.2024 | eingefügt | SBE 2024 01 |
 | Art. 174 Abs. 1 | 14.11.2019 | 01.01.2020 | geändert | SBE 2020 08 |
 | Art. 175 | 15.11.2001 | 15.11.2001 | totalrevidiert | - |
 | Art. 175 | 14.11.2019 | 01.01.2020 | Sachüberschrift geänd. | SBE 2020 08 |
