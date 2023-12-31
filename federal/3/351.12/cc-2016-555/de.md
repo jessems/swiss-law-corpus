@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Verordnung vom 23. September 2016 über das elektronische Personen-, Akten- und Geschäftsverwaltungssystem des Bundesamtes für Justiz (ELPAG-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-555-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-555-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das elektronische Personen-, Akten- und Geschäftsverwaltung
 
 (ELPAG-Verordnung)
 
-vom 23. September 2016 (Stand am 1. September 2023)
+vom 23. September 2016 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -152,7 +152,7 @@ Die für den Vollzug des Bundesgesetzes vom 21. März 1997[^9] über Massnahmen 
 
 <sup>3</sup> Jede Form von Bekanntgabe ist im System festzuhalten.
 
-# 6. Abschnitt: Richtigkeit der Daten, Informatiksicherheit, Aufbewahrungsdauer, Archivierung und Statistik
+# 6. Abschnitt: Richtigkeit der Daten, Informationssicherheit, Aufbewahrungsdauer, Archivierung und Statistik[^10]
 
 ###### Art. 13 Richtigkeit der Daten
 
@@ -160,23 +160,23 @@ Die für den Vollzug des Bundesgesetzes vom 21. März 1997[^9] über Massnahmen 
 
 <sup>2</sup> Falsche Daten sind von Amtes wegen zu berichtigen.
 
-###### Art. 14 Informatiksicherheit
+###### Art. 14 Daten- und Informationssicherheit[^11]
 
 <sup>1</sup>
 
-Die Datensicherheit richtet sich nach:
+Die Daten- und Informationssicherheit richten sich nach:[^12]
 
-- a.[^10] der Datenschutzverordnung vom 31. August 2022[^11];
-- b.[^12] der Cyberrisikenverordnung vom 27. Mai 2020[^13];
-- c.[^14] …
+- a.[^13] der Datenschutzverordnung vom 31. August 2022[^14];
+- b. [^15] der Informationssicherheitsverordnung vom 8. November 2023[^16];
+- c.[^17] …
 
-<sup>2</sup> Dokumente im System werden abweichend von Artikel 12 Absatz 2 der GEVER-Verordnung vom 30. November 2012[^15] nicht verschlüsselt; sie werden jedoch durch technische Vorkehrungen vor unbefugtem Zugriff geschützt.
+<sup>2</sup> Dokumente im System werden abweichend von Artikel 12 Absatz 2 der GEVER-Verordnung vom 30. November 2012[^18] nicht verschlüsselt; sie werden jedoch durch technische Vorkehrungen vor unbefugtem Zugriff geschützt.
 
 ###### Art. 15 Protokollierung
 
 <sup>1</sup> Der Zugriff auf und die Bearbeitung von Daten im System sind elektronisch zu protokollieren.
 
-<sup>2</sup> Die Protokolle werden während zwei Jahren getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^16]
+<sup>2</sup> Die Protokolle werden während zwei Jahren getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^19]
 
 ###### Art. 16 Aufbewahrungsdauer und Archivierung
 
@@ -186,7 +186,7 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 17 Statistik
 
-<sup>1</sup> Die Verwendung von im System erfassten Personendaten für statistische Zwecke richtet sich nach Artikel 39 des Datenschutzgesetzes vom 25. September 2020[^17].[^18]
+<sup>1</sup> Die Verwendung von im System erfassten Personendaten für statistische Zwecke richtet sich nach Artikel 39 des Datenschutzgesetzes vom 25. September 2020[^20].[^21]
 
 <sup>2</sup> Die für statistische Zwecke verwendeten und veröffentlichten Daten müssen so aufbereitet werden, dass jegliche Rückschlüsse auf konkrete Personen unmöglich sind.
 
@@ -194,7 +194,7 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 18 Aufhebung eines anderen Erlasses
 
-Die PAGIRUS-Verordnung vom 16. Dezember 2009[^19] wird aufgehoben.
+Die PAGIRUS-Verordnung vom 16. Dezember 2009[^22] wird aufgehoben.
 
 ###### Art. 19 Übergangsbestimmungen
 
@@ -207,11 +207,11 @@ Die folgenden Daten werden nach dieser Verordnung elektronisch im System erfasst
 - a. alle im PAGIRUS elektronisch vorhandenen Daten;
 - b. Papier-Dokumente, die zur Weiterbearbeitung eines Falls benötigt werden.
 
-<sup>3</sup> Die Dokumente aus PAGIRUS-Dossiers, die im System elektronisch erfasst werden, unterstehen dem neuen Recht. Insbesondere gelten für die elektronische Erfassung von Papierdokumenten Artikel 10 der GEVER-Verordnung vom 30. November 2012[^20] und die betreffenden Bestimmungen des Bearbeitungsreglements zum Trägerwandel.
+<sup>3</sup> Die Dokumente aus PAGIRUS-Dossiers, die im System elektronisch erfasst werden, unterstehen dem neuen Recht. Insbesondere gelten für die elektronische Erfassung von Papierdokumenten Artikel 10 der GEVER-Verordnung vom 30. November 2012[^23] und die betreffenden Bestimmungen des Bearbeitungsreglements zum Trägerwandel.
 
 <sup>4</sup> Die verbleibenden PAGIRUS-Papierdossiers mit den darin noch enthaltenen Dokumenten unterstehen weiterhin dem bisherigen Recht.
 
-###### Art. 19a[^21] Übergangsbestimmung zur Änderung vom 2. November 2022
+###### Art. 19a[^24] Übergangsbestimmung zur Änderung vom 2. November 2022
 
 Die im bisherigen Spenderdatenregister enthaltenen Daten werden in das System migriert und anschliessend im bisherigen Register vernichtet.
 
@@ -228,15 +228,18 @@ Diese Verordnung tritt am 1. November 2016 in Kraft.
 [^7]: SR 810.112.2
 [^8]: [AS 2012 6669; 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
 [^9]: SR 120
-[^10]: Fassung gemäss Anhang 2 Ziff. II 39 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^11]: SR 235.11
-[^12]: Fassung gemäss Anhang Ziff. 16 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^13]: SR 120.73
-[^14]: Aufgehoben durch Anhang Ziff. 16 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^15]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
-[^16]: Fassung gemäss Anhang 2 Ziff. II 39 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^17]: SR 235.1
-[^18]: Fassung gemäss Anhang 2 Ziff. II 39 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^19]: [AS 2010 1; 2012 6731 Anhang Ziff. 5; 2014 3789 Ziff. I 3]
-[^20]: [AS 2012 6669; 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
-[^21]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 648).
+[^10]: Fassung gemäss Anhang 2 Ziff. II 16 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^11]: Fassung gemäss Anhang 2 Ziff. II 16 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^12]: Fassung gemäss Anhang 2 Ziff. II 16 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^13]: Fassung gemäss Anhang 2 Ziff. II 39 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: SR 235.11
+[^15]: Fassung gemäss Anhang 2 Ziff. II 16 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^16]: SR 128.1
+[^17]: Aufgehoben durch Anhang Ziff. 16 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^18]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
+[^19]: Fassung gemäss Anhang 2 Ziff. II 39 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^20]: SR 235.1
+[^21]: Fassung gemäss Anhang 2 Ziff. II 39 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^22]: [AS 2010 1; 2012 6731 Anhang Ziff. 5; 2014 3789 Ziff. I 3]
+[^23]: [AS 2012 6669; 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
+[^24]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 648).
