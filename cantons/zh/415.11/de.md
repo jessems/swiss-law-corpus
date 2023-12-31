@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.11"
 title: "Universitätsgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/415.11-119.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/415.11-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -233,7 +233,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 Externe Lehrpersonen sind Dozentinnen und Dozenten, denen hauptsächlich Lehraufgaben übertragen werden und deren Tätigkeit nicht im Rahmen einer anderweitigen Beschäftigung an der Universität erfolgt.
 
-## <sup>D33.</sup> Studierende
+## D[^10]. Studierende
 
 ###### § 13[^10] Immatrikulation
 
@@ -465,7 +465,8 @@ Der Universitätsrat regelt die Rechte und Pflichten der Studierenden sowie der 
 - 4. [^10] Erlass der Institutsordnungen,
 - 5. Führung der Berufungsverhandlungen und Antragstellung auf Ernennung und Beförderung von Professorinnen und Professoren zuhanden des Universitätsrates,
 - 6. [^10] Ernennung und Entlassung von Assistenzprofessorinnen und -professoren ohne Tenure Track sowie Verlängerung dieser Assistenzprofessuren,
-- 7. [^16] Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
+- 7. [^16] Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates,
+- 8. [^24] Sicherstellung der Zusammenarbeit mit den Universitätsspitälern im Bereich der Medizin.
 
 <sup>4</sup> Sie ist für alle universitären Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 
@@ -490,7 +491,7 @@ Der Universitätsrat regelt die Rechte und Pflichten der Studierenden sowie der 
 - 3. Verabschiedung der Rahmenverordnungen über die Habilitation, die Titularprofessur und die Weiterbildung sowie der Rahmeninstitutsverordnung zuhanden des Universitätsrates,
 - 4. Verabschiedung der Rahmenverordnungen für das Studium und der Promotionsverordnungen zuhanden des Universitätsrates,
 - 5. Genehmigung der Studienordnungen, der Verordnungen über Weiterbildungsstudiengänge und über die Titularprofessur sowie der Habilitationsordnungen der Fakultäten,
-- 6. Erlass des Reglements für die Wahl der Delegierten der Stände[^24] des wissenschaftlichen Nachwuchses, der fortgeschrittenen Forschenden und Lehrenden sowie des administrativen und technischen Personals in Organe der Universität,
+- 6. Erlass des Reglements für die Wahl der Delegierten der Stände[^25] des wissenschaftlichen Nachwuchses, der fortgeschrittenen Forschenden und Lehrenden sowie des administrativen und technischen Personals in Organe der Universität,
 - 7. Genehmigung der Organisationsreglemente der Fakultäten,
 - 8. Erteilung und Entzug der Venia Legendi, Verleihung, Verlängerung und Entzug des Titels einer Titularprofessorin oder eines Titularprofessors sowie weiterer vom Universitätsrat bezeichneter akademischer Titel,
 - 9. Wahl der Mitglieder der ständigen Kommissionen der Universität.
@@ -520,7 +521,7 @@ Der Universitätsrat regelt die Rechte und Pflichten der Studierenden sowie der 
 
 <sup>4</sup> Das Organisationsreglement regelt die Organisation der Fakultät und die Vertretung der Stände.
 
-###### § 34a[^25] Fakultätskommission
+###### § 34a[^26] Fakultätskommission
 
 Die Antragstellung auf Berufung und Beförderung von Professorinnen und Professoren zuhanden der Universitätsleitung erfolgt durch eine Kommission der Fakultät. Bei Berufungen gehören ihr mindestens zwei externe Expertinnen und Experten an.
 
@@ -552,25 +553,25 @@ Die Universität erstellt einen Entwicklungs- und Finanzplan mit den Zielen und 
 
 ## B. Mittel der Universität
 
-###### § 39[^26] Staatsmittel
+###### § 39[^27] Staatsmittel
 
 <sup>1</sup> Der Kanton bewilligt mit einem Globalbudget die Kostenbeiträge für den Betrieb der Universität.
 
 <sup>2</sup> Der Kanton haftet subsidiär für die Verbindlichkeiten der Universität.
 
-###### § 39a[^27] Bauten – a. Grundsatz
+###### § 39a[^28] Bauten – a. Grundsatz
 
 <sup>1</sup> Der Kanton stellt der Universität die Bauten gegen Verrechnung der Kapitalkosten zur Verfügung.
 
 <sup>2</sup> Der Regierungsrat schliesst mit der Universität eine Vereinbarung über die Anforderungen an die universitären Bauten ab. Die Vereinbarung bedarf der Genehmigung des Kantonsrates.
 
-###### § 39b[^27] b. Planung und Erstellung
+###### § 39b[^28] b. Planung und Erstellung
 
 <sup>1</sup> Die Universität erstellt eine langfristige Investitionsplanung.
 
 <sup>2</sup> Sie beauftragt in der Regel den Kanton mit der Erstellung von Neu-, Um- und Erweiterungsbauten. Sie schliesst mit dem Kanton eine Vereinbarung über die Zusammenarbeit ab.
 
-###### § 39c[^27] c. Verordnung
+###### § 39c[^28] c. Verordnung
 
 Der Regierungsrat erlässt eine Verordnung über die Grundzüge der Investitionsplanung und der Vereinbarungen sowie über das Verfahren. Die Verordnung bedarf der Genehmigung des Kantonsrates.
 
@@ -634,7 +635,7 @@ Die Universität führt eine Kostenrechnung.
 
 ###### § 46 Rechtspflege
 
-<sup>1</sup> Anordnungen des Universitätsrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^28] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^1]
+<sup>1</sup> Anordnungen des Universitätsrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^29] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^1]
 
 <sup>2</sup> Anordnungen der übrigen Organe der Universität können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden. Vorbehalten bleiben die Bestimmungen der eidgenössischen Medizinalgesetzgebung.[^1]
 
@@ -642,7 +643,7 @@ Die Universität führt eine Kostenrechnung.
 
 <sup>4</sup> Angefochtene Verfügungen über das Ergebnis von Prüfungen und Promotionen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-<sup>5</sup> Die Entscheide der Rekurskommission sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^28] an das Verwaltungsgericht weiterziehbar.
+<sup>5</sup> Die Entscheide der Rekurskommission sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^29] an das Verwaltungsgericht weiterziehbar.
 
 ###### § 47 Titelschutz
 
@@ -666,15 +667,15 @@ Die von der Universität in der Stadt Zürich belegten Gebäude und Liegenschaft
 
 ###### § 51 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden die §§ 124 bis 164 des Unterrichtsgesetzes vom 23. Dezember 1859[^29] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes werden die §§ 124 bis 164 des Unterrichtsgesetzes vom 23. Dezember 1859[^30] aufgehoben.
 
 ###### § 52 Änderung bisherigen Rechts
 
-Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^30]
+Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^31]
 
 ###### § 53
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^31].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^32].
 
 # Übergangsbestimmung zur Änderung vom 2. April 2007
 
@@ -705,17 +706,18 @@ Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. 
 [^21]: Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
 [^22]: LS 415.23.
 [^23]: Fassung gemäss G vom 26. November 2018 (OS 74, 377; ABl 2018-06-01). In Kraft seit 1. August 2019.
-[^24]: LS 415.111.2.
-[^25]: Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
-[^26]: Fassung gemäss G vom 14. September 2015 (OS 74, 96; ABl 2014-09-19). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
-[^27]: Eingefügt durch G vom 14. September 2015 (OS 74, 96; ABl 2014-09-19). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
-[^28]: LS 175.2.
-[^29]: LS 410.1.
-[^30]: Text siehe OS 54, 502.
-[^31]: In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^32]: Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
-[^33]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^34]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^35]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
-[^36]: Fassung gemäss G vom 29. August 2011 (OS 67, 478; ABl 2011, 1418). In Kraft seit 1. Oktober 2012.
-[^37]: Eingefügt durch G vom 22. September 2014 (OS 70, 148; ABl 2014-04-25). In Kraft seit 1. Juli 2015.
+[^24]: Eingefügt durch G über das Universitätsspital Zürich vom 3. April 2023 (OS 78, 491; ABl 2022-06-03). In Kraft seit 1. Januar 2024.
+[^25]: LS 415.111.2.
+[^26]: Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
+[^27]: Fassung gemäss G vom 14. September 2015 (OS 74, 96; ABl 2014-09-19). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
+[^28]: Eingefügt durch G vom 14. September 2015 (OS 74, 96; ABl 2014-09-19). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
+[^29]: LS 175.2.
+[^30]: LS 410.1.
+[^31]: Text siehe OS 54, 502.
+[^32]: In Kraft seit 1. Oktober 1998 (OS 54, 672).
+[^33]: Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
+[^34]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^35]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^36]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
+[^37]: Fassung gemäss G vom 29. August 2011 (OS 67, 478; ABl 2011, 1418). In Kraft seit 1. Oktober 2012.
+[^38]: Eingefügt durch G vom 22. September 2014 (OS 70, 148; ABl 2014-04-25). In Kraft seit 1. Juli 2015.
