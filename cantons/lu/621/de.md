@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/3979/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/4139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2023)
+vom 12.12.2000 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -162,7 +162,7 @@ beschliesst:
 
 ###### § 14b \* Kosten für die Drittbetreuung von Kindern \*
 
-<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 3000 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 5000 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. \*
+<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 550 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 3050 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 5000 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. \*
 
 ###### § 15 Geschäftsjahr
 
@@ -502,6 +502,7 @@ G 2000 430
 | § 14b | 14.03.2017 | 01.01.2018 | Titel geändert | G 2017-051 |
 | § 14b Abs. 1 | 14.03.2017 | 01.01.2018 | geändert | G 2017-051 |
 | § 14b Abs. 1 | 02.11.2022 | 01.01.2023 | geändert | G 2022-062 |
+| § 14b Abs. 1 | 05.09.2023 | 01.01.2024 | geändert | K 2023 2658 |
 | § 19 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | § 20 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | Titel 1.2.4 | 07.12.2004 | 01.01.2005 | eingefügt | G 2004 580 |
@@ -605,6 +606,7 @@ G 2000 430
 | 02.11.2022 | 01.01.2023 | § 14b Abs. 1 | geändert | G 2022-062 |
 | 02.11.2022 | 01.01.2023 | § 33 Abs. 2 | geändert | G 2022-062 |
 | 02.11.2022 | 01.01.2023 | § 36 | aufgehoben | G 2022-062 |
+| 05.09.2023 | 01.01.2024 | § 14b Abs. 1 | geändert | K 2023 2658 |
 
 [^1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 645
