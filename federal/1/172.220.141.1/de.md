@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/190"
 title: "Vorsorgereglement vom 15. Juni 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund (VRAB)"
 short: "VRAB"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-190-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2012-190-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Vorsorgereglement <br>für die Angestellten und die Rentenbeziehenden <br>des Vo
 
 (VRAB)
 
-vom 15. Juni 2007 (Stand am 1. Januar 2023)
+vom 15. Juni 2007 (Stand am 1. Januar 2024)
 
 Das paritätische Organ des Vorsorgewerks Bund (POB),
 
@@ -34,9 +34,9 @@ beschliesst:
 
 ###### Art. 2[^3] Geltungsbereich
 
-Dieses Reglement gilt für die Arbeitgeber des Vorsorgewerks Bund, deren Angestellte und Rentenbeziehende, für Personen, die nach Artikel 18*d* weiterversichert sind, und für Personen, denen PUBLICA infolge Scheidung Leistungen ausrichtet.
+Dieses Reglement gilt für die Arbeitgeber des Vorsorgewerks Bund, für deren Angestellte und Rentenbeziehende, für Personen, die gestützt auf Artikel 3 Absatz 3 des Vorsorgereglements vom 6. Dezember 2011[^4] für die Honorarbeziehenden im Vorsorgewerk Bund in diesem Reglement versichert werden, für Personen, die nach Artikel 18*d* weiterversichert sind, und für Personen, denen PUBLICA infolge Scheidung Leistungen ausrichtet.
 
-###### Art. 3[^4] Vorsorgepläne
+###### Art. 3[^5] Vorsorgepläne
 
 <sup>1</sup>
 
@@ -45,25 +45,25 @@ Für die Sparbeiträge (Art. 24), die freiwilligen Sparbeiträge (Art. 25) und d
 - a. Standardplan: für die Versicherung der angestellten Personen bis und mit Lohnklasse 23;
 - b. Kaderplan: für die Versicherung der angestellten Personen ab Lohnklasse 24.
 
-<sup>2</sup> Angestellte von Arbeitgebern, die den Lohn nicht nach der BPV regeln, sind gemäss der Personalverordnung des Arbeitgebers im Standardplan oder im Kaderplan versichert.[^5]
+<sup>2</sup> Angestellte von Arbeitgebern, die den Lohn nicht nach der BPV regeln, sind gemäss der Personalverordnung des Arbeitgebers im Standardplan oder im Kaderplan versichert.[^6]
 
-###### Art. 3a[^6] Vorsorgepläne für Angehörige der besonderen Personalkategorien
+###### Art. 3a[^7] Vorsorgepläne für Angehörige der besonderen Personalkategorien
 
 <sup>1</sup> Solange Angehörige der besonderen Personalkategorien zusätzliche Sparbeiträge des Arbeitgebers nach Artikel 3 VPABP erhalten, sind sie in einem Vorsorgeplan nach Anhang 6*a*versichert.
 
 <sup>2</sup> Die Entrichtung der Sparbeiträge richtet sich in Abweichung von Artikel 24 Absatz 2 nach Anhang 6*a* Ziffer I.
 
-<sup>3</sup> Die Leistung freiwilliger Sparbeiträge richtet sich in Abweichung von Artikel 25 Absätze 1 und 2 nach Anhang 6*a* Ziffer II.[^7]
+<sup>3</sup> Die Leistung freiwilliger Sparbeiträge richtet sich in Abweichung von Artikel 25 Absätze 1 und 2 nach Anhang 6*a* Ziffer II.[^8]
 
-<sup>3bis</sup> Personen, die frühestens seit dem 1. Mai 2019 Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a Ziffern 1 und 2 sowie b Ziffern 1, 2 und 4 VPABP sind, können keine freiwilligen Sparbeiträge leisten. Die übrigen Angehörigen dieser Personalkategorien, die vor dem 1. Januar 2020 weder das 50. Altersjahr noch 23 Dienstjahre vollendet haben, können ab diesem Datum keine freiwilligen Sparbeiträge leisten.[^8]
+<sup>3bis</sup> Personen, die frühestens seit dem 1. Mai 2019 Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a Ziffern 1 und 2 sowie b Ziffern 1, 2 und 4 VPABP sind, können keine freiwilligen Sparbeiträge leisten. Die übrigen Angehörigen dieser Personalkategorien, die vor dem 1. Januar 2020 weder das 50. Altersjahr noch 23 Dienstjahre vollendet haben, können ab diesem Datum keine freiwilligen Sparbeiträge leisten.[^9]
 
-<sup>3ter</sup> Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstabe a Ziffer 3 VPAPB können keine freiwilligen Sparbeiträge leisten.[^9]
+<sup>3ter</sup> Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstabe a Ziffer 3 VPAPB können keine freiwilligen Sparbeiträge leisten.[^10]
 
 <sup>4</sup> Der Einkauf richtet sich nach Anhang 6*a* Ziffer III.
 
-###### Art. 4 Leistungsziel
+###### Art. 4[^11] Leistungsziel und Referenzalter
 
-Die dem vorliegenden Reglement zugrunde liegenden Modellrechnungen basieren auf dem Rücktrittsalter 65.
+Die dem vorliegenden Reglement zugrunde liegenden Modellrechnungen basieren auf dem Referenzalter gemäss Artikel 13 des Bundesgesetzes vom 25. Juni 1982[^12] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG).
 
 ###### Art. 5 Abkürzungen
 
@@ -87,18 +87,18 @@ Die Finanzierung der Verwaltungskosten, der Gebühren der Aufsichtsbehörde und 
 
 ###### Art. 10 Auskunfts- und Meldepflichten der Versicherten, <br>Rentenbeziehenden und Hinterlassenen
 
-<sup>1</sup> Neu zu versichernde angestellte Personen sowie versicherte Personen, Rentenbeziehende und ihre Hinterlassenen sind verpflichtet, über alle Tatsachen, welche die Beziehung zu PUBLICA betreffen, wahrheitsgetreu Auskunft zu erteilen und alle erforderlichen Unterlagen einzureichen.[^10]
+<sup>1</sup> Neu zu versichernde angestellte Personen sowie versicherte Personen, Rentenbeziehende und ihre Hinterlassenen sind verpflichtet, über alle Tatsachen, welche die Beziehung zu PUBLICA betreffen, wahrheitsgetreu Auskunft zu erteilen und alle erforderlichen Unterlagen einzureichen.[^13]
 
 <sup>2</sup>
 
 Versicherte Personen und Rentenbeziehende, die Anspruch auf Leistungen von PUBLICA haben, oder deren Hinterlassene haben insbesondere unverzüglich schriftlich zu melden:
 
 - a. die Heirat oder die Wiederverheiratung beziehungsweise das Eingehen einer Lebenspartnerschaft im Sinne von Artikel 45 im Falle eines Anspruchs auf Ehegatten- oder Lebenspartnerrente;
-- b.[^11] …
+- b.[^14] …
 - c. den Abschluss der Ausbildung bzw. die Erlangung der Erwerbsfähigkeit eines Kindes, für das ein Anspruch auf Kinder- bzw. Waisenrente über das 18. Altersjahr hinaus besteht;
 - d. den Tod der versicherten oder der rentenbeziehenden Person.
 
-<sup>3</sup> Versicherte Personen und Rentenbeziehende mit Anspruch auf Invalidenleistungen von PUBLICA haben darüber hinaus die anrechenbaren Leistungen und Einkünfte nach Artikel 77 Absatz 1, deren Veränderungen sowie Änderungen des Invaliditätsgrades und der Rentenhöhe unverzüglich und unaufgefordert schriftlich zu melden.[^12]
+<sup>3</sup> Versicherte Personen und Rentenbeziehende mit Anspruch auf Invalidenleistungen von PUBLICA haben darüber hinaus die anrechenbaren Leistungen und Einkünfte nach Artikel 77 Absatz 1, deren Veränderungen sowie Änderungen des Invaliditätsgrades und der Rentenhöhe unverzüglich und unaufgefordert schriftlich zu melden.[^15]
 
 <sup>4</sup> Ansprüche gegenüber anderen Versicherungen oder Haftpflichtigen sind PUBLICA unverzüglich und unaufgefordert schriftlich zu melden.
 
@@ -114,9 +114,9 @@ Versicherte Personen und Rentenbeziehende, die Anspruch auf Leistungen von PUBLI
 
 <sup>5</sup> Leistungen werden in jedem Fall erst ausbezahlt, wenn die anspruchsberechtigte Person alle zur Beurteilung des Leistungsanspruchs notwendigen Unterlagen beigebracht hat. Bei verspäteter Einreichung dieser Unterlagen werden die Leistungen ohne Zinsen ausbezahlt.
 
-###### Art. 12 Informationspflicht von PUBLICA, Vorsorgeausweis[^13]
+###### Art. 12 Informationspflicht von PUBLICA, Vorsorgeausweis[^16]
 
-<sup>1</sup> Mit der Aufnahme in PUBLICA erhält die versicherte Person einen Vorsorgeausweis. Dieser enthält die für sie massgebenden Angaben über die berufliche Vorsorge. Die versicherten Personen erhalten mindestens einmal pro Jahr einen Vorsorgeausweis zugestellt.[^14]
+<sup>1</sup> Mit der Aufnahme in PUBLICA erhält die versicherte Person einen Vorsorgeausweis. Dieser enthält die für sie massgebenden Angaben über die berufliche Vorsorge. Die versicherten Personen erhalten mindestens einmal pro Jahr einen Vorsorgeausweis zugestellt.[^17]
 
 <sup>2</sup> PUBLICA informiert die versicherten Personen mindestens einmal pro Jahr in geeigneter Weise über ihre Organisation und die Finanzierung sowie über die Zusammensetzung des paritätischen Organs.
 
@@ -130,20 +130,23 @@ Versicherte Personen und Rentenbeziehende, die Anspruch auf Leistungen von PUBLI
 
 ###### Art. 14 Voraussetzungen für die Aufnahme in die Versicherung
 
-Angestellte Personen werden ab dem 1. Januar nach Vollendung des 17. Altersjahres gegen die Risiken Tod und Invalidität versichert. Ab dem 1. Januar nach Vollendung des 21. Altersjahres werden sie auch für das Alter versichert.
+<sup>1</sup> Angestellte Personen werden ab dem 1. Januar nach Vollendung des 17. Altersjahres gegen die Risiken Tod und Invalidität versichert. Ab dem 1. Januar nach Vollendung des 21. Altersjahres werden sie auch für das Alter versichert.
 
-###### Art. 15 und 16[^15]
+<sup>2</sup> Personen, die bei einem Arbeitgeber des Vorsorgewerk Bund nebenberuflich angestellt sind und bereits für eine hauptberufliche Erwerbstätigkeit obligatorisch versichert sind, werden ebenfalls versichert.[^18]
 
-###### Art. 17 Nicht zu versichernde Personen
+###### Art. 15 und 16[^19]
+
+###### Art. 17[^20] Nicht zu versichernde Personen
 
 Nicht in die Versicherung bei PUBLICA aufgenommen werden angestellte Personen:
 
-- a.[^16] für die ein befristeter Arbeitsvertrag von höchstens drei Monaten begründet wurde; vorbehalten ist Artikel 1*k* BVV 2;
-- b. die bei einem Arbeitgeber des Vorsorgewerks Bund lediglich nebenberuflich tätig sind und bereits für eine hauptberufliche Erwerbstätigkeit obligatorisch versichert sind oder im Hauptberuf eine selbständige Erwerbstätigkeit ausüben;
-- c. die im Sinne des IVG zu mindestens 70 Prozent invalid sind;
-- c<sup>bis</sup>.[^17] die nach Artikel 26*a* BVG bei der leistungspflichtigen Vorsorgeeinrichtung provisorisch weiterversichert werden;
-- d. die als Lokalpersonal im Ausland als nicht versetzbares Personal des EDA tätig sind und für die das EDA gegenüber der AHV nicht beitragspflichtig ist; oder
-- e. die das 65. Altersjahr vollendet haben.
+- a. für die ein befristeter Arbeitsvertrag von höchstens drei Monaten begründet wurde; vorbehalten ist Artikel 1*k* der Verordnung vom 18. April 1984[^21] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2);
+- b. die bei einem Arbeitgeber des Vorsorgewerks Bund lediglich nebenberuflich tätig sind und die im Hauptberuf eine selbständige Erwerbstätigkeit ausüben;
+- c. die im Sinne des Bundesgesetzes vom 19. Juni 1959[^22] über die Invalidenversicherung (IVG) zu mindestens 70 Prozent invalid sind;
+- d. die nach Artikel 26*a* BVG[^23] bei der leistungspflichtigen Vorsorgeeinrichtung provisorisch weiterversichert werden;
+- e. die als Lokalpersonal im Ausland als nicht versetzbares Personal des EDA tätig sind und für die das EDA gegenüber der AHV nicht beitragspflichtig ist; oder
+- f*.* die das Referenzalter erreicht haben;
+- g. die bei einem Arbeitgeber als gewähltes Leitungsorgan oder in einer ausserparlamentarischen Kommission nebenberuflich tätig sind und die bereits für eine hauptberufliche Erwerbstätigkeit obligatorisch versichert sind oder im Hauptberuf eine selbständige Erwerbstätigkeit ausüben.
 
 ###### Art. 18 Ende der Versicherung
 
@@ -151,36 +154,38 @@ Nicht in die Versicherung bei PUBLICA aufgenommen werden angestellte Personen:
 
 Die Versicherung endet:
 
-- a.[^18] mit der Beendigung des Arbeitsverhältnisses, sofern in diesem Zeitpunkt kein Anspruch auf Alters- oder Invalidenleistungen fällig wird und die Versicherung nicht nach Artikel 18*d* weitergeführt wird;
-- b.[^19] bei Vollendung des 65. Altersjahres, unter Vorbehalt von Artikel 18*b.*
-- c.[^20] …
+- a.[^24] mit der Beendigung des Arbeitsverhältnisses, sofern in diesem Zeitpunkt kein Anspruch auf Alters- oder Invalidenleistungen fällig wird und die Versicherung nicht nach Artikel 18*d* weitergeführt wird;
+- b.[^25] bei Erreichen des Referenzalters[^26], unter Vorbehalt von Artikel 18*b.*
+- c.[^27] …
 
 <sup>2</sup>
 
 Für die Risiken Tod und Invalidität bleibt die Person versichert während:
 
 - a. eines Monats nach Beendigung ihres Arbeitsverhältnisses;
-- b. höchstens zehn Monaten nach Ende der Lohnfortzahlung gemäss den arbeitsrechtlichen Bestimmungen, wenn das Arbeitsverhältnis noch andauert; bei bestrittener Auflösung des Arbeitsverhältnisses ist Artikel 10 der Arbeitslosenversicherungsverordnung vom 31. August 1983[^21] (AVIV) vorbehalten.[^22]
+- b. höchstens zehn Monaten nach Ende der Lohnfortzahlung gemäss den arbeitsrechtlichen Bestimmungen, wenn das Arbeitsverhältnis noch andauert; bei bestrittener Auflösung des Arbeitsverhältnisses ist Artikel 10 der Arbeitslosenversicherungsverordnung vom 31. August 1983[^28] (AVIV) vorbehalten.[^29]
 
-<sup>3</sup> In den Fällen nach Absatz 2 entsprechen die Leistungen jenen, die bei Beendigung des Arbeitsverhältnisses versichert waren. Wird innert der Frist nach Absatz 2 Buchstabe a oder b ein neues Vorsorgeverhältnis begründet, so ist die neue Vorsorgeeinrichtung zuständig.[^23]
+<sup>3</sup> In den Fällen nach Absatz 2 entsprechen die Leistungen jenen, die bei Beendigung des Arbeitsverhältnisses versichert waren. Wird innert der Frist nach Absatz 2 Buchstabe a oder b ein neues Vorsorgeverhältnis begründet, so ist die neue Vorsorgeeinrichtung zuständig.[^30]
 
-###### Art. 18a[^24] Aufrechterhalten des Vorsorgeschutzes bei unbezahltem Urlaub
+###### Art. 18a[^31] Aufrechterhalten des Vorsorgeschutzes bei unbezahltem Urlaub
 
 Während eines unbezahlten oder teilweise bezahlten Urlaubs wird auf Verlangen der versicherten Person nach Massgabe der arbeitsrechtlichen Bestimmungen der bisherige Versicherungsschutz ganz oder teilweise aufrechterhalten.
 
-###### Art. 18b[^25] Weiterführung der Altersvorsorge nach Vollendung <br>des 65. Altersjahres
+###### Art. 18b[^32] Weiterführung der Versicherung nach Erreichen des Referenzalters
 
-Wird das Arbeitsverhältnis nach dem vollendeten 65. Altersjahr fortgesetzt, so wird auf Verlangen der versicherten Person die Altersvorsorge bis zur Beendigung des Arbeitsverhältnisses, höchstens aber bis zur Vollendung des 70. Altersjahres weitergeführt.
+<sup>1</sup> Wird das Arbeitsverhältnis nach Erreichen des Referenzalters fortgesetzt, so wird auf Verlangen der versicherten Person entweder die Altersvorsorge weitergeführt oder der Bezug der Altersleistung nach Artikel 13*b* BVG[^33] aufgeschoben, beides bis zur Beendigung des Arbeitsverhältnisses, höchstens aber bis zur Vollendung des 70. Altersjahres.
 
-###### Art. 18c[^26] Weiterführung der Vorsorge bei Reduktion <br>des massgebenden Jahreslohnes
+<sup>2</sup> Beim Aufschub des Bezuges der Altersleistung wird das Altersguthaben gemäss Artikel 36*b*Absatz 2 verzinst.
+
+###### Art. 18c[^34] Weiterführung der Vorsorge bei Reduktion <br>des massgebenden Jahreslohnes
 
 <sup>1</sup> Wird der massgebende Jahreslohn einer versicherten Person nach Vollendung des 58. Altersjahres um maximal die Hälfte reduziert, so wird auf Verlangen der versicherten Person die Vorsorge für den bisherigen versicherten Verdienst ganz oder teilweise weitergeführt.
 
-<sup>2</sup> Die Weiterversicherung des bisherigen versicherten Verdienstes dauert höchstens bis zum Ende des Arbeitsverhältnisses. Sie endet in jedem Fall bei Vollendung des 65. Altersjahres.
+<sup>2</sup> Die Weiterversicherung des bisherigen versicherten Verdienstes dauert höchstens bis zum Ende des Arbeitsverhältnisses. Sie endet in jedem Fall bei Erreichen des Referenzalters.[^35]
 
-###### Art. 18d[^27] Weiterführung der Versicherung bei Auflösung des Arbeitsverhältnisses durch den Arbeitgeber oder in gegenseitigem Einvernehmen
+###### Art. 18d[^36] Weiterführung der Versicherung bei Auflösung des Arbeitsverhältnisses durch den Arbeitgeber oder in gegenseitigem Einvernehmen
 
-<sup>1</sup> Wird das Arbeitsverhältnis einer versicherten Person nach Vollendung des 58. Altersjahres und vor Vollendung des 65. Altersjahres vom Arbeitgeber oder in gegenseitigem Einvernehmen aufgelöst, so wird auf Verlangen der versicherten Person die Versicherung nach Artikel 47*a* Absätze 2–6 BVG weitergeführt. Die Anmeldung zur Weiterführung der Versicherung muss innerhalb von drei Monaten nach Auflösung des Arbeitsverhältnisses in schriftlicher Form bei PUBLICA eingehen.
+<sup>1</sup> Wird das Arbeitsverhältnis einer versicherten Person nach Vollendung des 58. Altersjahres und vor Erreichen des Referenzalters vom Arbeitgeber oder in gegenseitigem Einvernehmen aufgelöst, so wird auf Verlangen der versicherten Person die Versicherung nach Artikel 47*a* Absätze 2–6 BVG weitergeführt. Die Anmeldung zur Weiterführung der Versicherung muss innerhalb von drei Monaten nach Auflösung des Arbeitsverhältnisses in schriftlicher Form bei PUBLICA eingehen.
 
 <sup>2</sup> Die versicherte Person schuldet die Verwaltungskosten gemäss Kostenreglement und die Risikoprämie für die Versicherung der Risiken Tod und Invalidität. Führt sie auch die Altersvorsorge weiter, so schuldet sie zudem nebst den eigenen Sparbeiträgen auch die Sparbeiträge des Arbeitgebers; sie kann freiwillige Sparbeiträge leisten.
 
@@ -188,9 +193,9 @@ Wird das Arbeitsverhältnis nach dem vollendeten 65. Altersjahr fortgesetzt, so 
 
 <sup>4</sup> Im Übrigen ist die versicherte Person gleichberechtigt wie die aufgrund eines bestehenden Arbeitsverhältnisses Versicherten.
 
-<sup>5</sup> Die Weiterführung der Versicherung endet bei Eintritt der Risiken Tod oder Invalidität oder bei Vollendung des 65. Altersjahres. Bei Teilinvalidität wird der versicherte Verdienst entsprechend dem Anspruch auf Invalidenrente gekürzt.
+<sup>5</sup> Die Weiterführung der Versicherung endet bei Eintritt der Risiken Tod oder Invalidität oder bei Erreichen des Referenzalters. Bei Teilinvalidität wird der versicherte Verdienst entsprechend dem Anspruch auf Invalidenrente gekürzt.
 
-<sup>6</sup> Tritt die versicherte Person vor Vollendung des 65. Altersjahres in eine neue Vorsorgeeinrichtung ein, so wird die Austrittsleistung mindestens in dem Umfang überwiesen, der für den Einkauf in die vollen reglementarischen Leistungen der neuen Vorsorgeeinrichtung verwendet werden kann.
+<sup>6</sup> Tritt die versicherte Person vor Erreichen des Referenzalters in eine neue Vorsorgeeinrichtung ein, so wird die Austrittsleistung mindestens in dem Umfang überwiesen, der für den Einkauf in die vollen reglementarischen Leistungen der neuen Vorsorgeeinrichtung verwendet werden kann.
 
 <sup>7</sup> Verbleibt nach dieser Überweisung mindestens ein Drittel der Austrittsleistung bei PUBLICA, so wird die Versicherung weitergeführt. Der versicherte Verdienst wird entsprechend der überwiesenen Austrittsleistung gekürzt.
 
@@ -216,7 +221,7 @@ Endet die Versicherung infolge Kündigung durch die versicherte Person oder Kün
 
 <sup>2</sup> Die für die Ermittlung des massgebenden Jahreslohnes ausschlaggebenden Kriterien sind durch den Arbeitgeber für jede Kategorie von versicherten Personen nach einheitlichen Grundsätzen unter Beachtung der Bestimmungen des BVG und seiner Ausführungsbestimmungen festzulegen.
 
-<sup>3</sup> Der massgebende Jahreslohn darf das AHV-pflichtige Einkommen der versicherten Person nicht übersteigen. Vorbehalten bleiben die Artikel 18*a* und 18*c*.[^28]
+<sup>3</sup> Der massgebende Jahreslohn darf das AHV-pflichtige Einkommen der versicherten Person nicht übersteigen. Vorbehalten bleiben die Artikel 18*a* und 18*c*.[^37]
 
 <sup>4</sup> Der Arbeitgeber kann den massgebenden Jahreslohn zum Voraus aufgrund des letzten bekannten Jahreslohnes bestimmen. Für das laufende Jahr bereits vereinbarte Änderungen sind dabei zu berücksichtigen. Wo der Beschäftigungsgrad oder die Einkommenshöhe stark schwanken, wird der massgebende Jahreslohn aufgrund des Durchschnittslohnes der jeweiligen Berufsgruppe pauschal festgesetzt.
 
@@ -224,17 +229,19 @@ Endet die Versicherung infolge Kündigung durch die versicherte Person oder Kün
 
 <sup>6</sup> Ist eine versicherte Person weniger als ein Jahr angestellt, so gilt als massgebender Jahreslohn der Lohn, den sie bei ganzjähriger Beschäftigung erzielen würde.
 
+<sup>7</sup> Verfügt eine versicherte Person über mehrere Beschäftigungen beim gleichen Arbeitgeber des Vorsorgewerks Bund, so wird bei der Ermittlung des massgebenden Jahreslohnes der gesamte erzielte Lohn berücksichtigt.[^38]
+
 ###### Art. 20 Versicherter Verdienst
 
 <sup>1</sup> Der versicherte Verdienst entspricht dem massgebenden Jahreslohn vermindert um den Koordinationsbetrag.
 
 <sup>2</sup> Der Koordinationsbetrag entspricht 30 Prozent des massgebenden Jahreslohnes, höchstens aber dem unteren Grenzbetrag nach Artikel 8 Absatz 1 BVG.
 
-<sup>3</sup> Bei einer teilinvaliden versicherten Person gilt für die Berechnung des versicherten Verdienstes Artikel 21 sinngemäss.[^29]
+<sup>3</sup> Bei einer teilinvaliden versicherten Person gilt für die Berechnung des versicherten Verdienstes Artikel 21 sinngemäss.[^39]
 
-<sup>4</sup> Als Bemessungsgrundlage für den höchsten beibehaltenen versicherten Verdienst gilt der versicherte Verdienst, der unmittelbar vor einer Reduktion galt.[^30]
+<sup>4</sup> Als Bemessungsgrundlage für den höchsten beibehaltenen versicherten Verdienst gilt der versicherte Verdienst, der unmittelbar vor einer Reduktion galt.[^40]
 
-###### Art. 21[^31] Teilzeitbeschäftigung
+###### Art. 21[^41] Teilzeitbeschäftigung
 
 Bei teilzeitbeschäftigten versicherten Personen entspricht der massgebende Jahreslohn dem Lohn, der bei einem Beschäftigungsgrad von 100 Prozent erzielt würde. Der versicherte Verdienst entspricht dem massgebenden Jahreslohn, vermindert um den Koordinationsbetrag und umgerechnet auf den für die Versicherung massgebenden Beschäftigungsgrad.
 
@@ -274,13 +281,13 @@ Für die einzelnen Vorsorgepläne gelten folgende Sparbeiträge:
 | 35–44 | 7,25 | 9,00 | 16,25 |
 | 45–54 | 9,70 | 19,20 | 28,90 |
 | 55–65 | 12,80 | 24,30 | 37,10 |
-| 66–70 | 5,95 | 5,95 | 11,90.[^32] |
+| 66–70 | 5,95 | 5,95 | 11,90.[^42] |
 
 <sup>3</sup> Das Alter für die Festlegung der Sparbeiträge und damit der Altersgutschriften entspricht der Differenz zwischen dem laufenden Kalenderjahr und dem Geburtsjahr der versicherten Person.
 
 <sup>4</sup> Die Änderung der Beitragsklasse nach Absatz 1 erfolgt auf den 1. Januar des Jahres, in dem die entsprechende Altersklasse erreicht wird.
 
-<sup>5</sup> …[^33]
+<sup>5</sup> …[^43]
 
 ###### Art. 25 Freiwilliger Sparbeitrag
 
@@ -291,24 +298,24 @@ Für die einzelnen Vorsorgepläne gelten folgende Sparbeiträge:
 | Altersstaffelung (Beitragsklasse) | Freiwilliger Sparbeitrag (%) Variante 1 | Freiwilliger Sparbeitrag (%) Variante 2 |
 |---|---|---|
 | 22–44 | 1,0 | 2,0 |
-| 45–70 | 2,0 | 5,0.[^34] |
+| 45–70 | 2,0 | 5,0.[^44] |
 
 <sup>2bis</sup> Bei einer Versicherung im Kaderplan besteht die Wahl zwischen folgenden freiwilligen Sparbeiträgen:
 
 | Altersstaffelung (Beitragsklasse) | Freiwilliger Sparbeitrag (%) Variante 1 | Freiwilliger Sparbeitrag (%) Variante 2 |
 |---|---|---|
 | 22–44 | 1,0 | 2,0 |
-| 45–70 | 3,0 | 6,0.[^35] |
+| 45–70 | 3,0 | 6,0.[^45] |
 
-<sup>3</sup> …[^36]
+<sup>3</sup> …[^46]
 
-<sup>4</sup> Grundlage für die Festsetzung des freiwilligen Sparbeitrags ist der versicherte Verdienst der versicherten Person.[^37]
+<sup>4</sup> Grundlage für die Festsetzung des freiwilligen Sparbeitrags ist der versicherte Verdienst der versicherten Person.[^47]
 
-<sup>5</sup> Der Arbeitgeber meldet PUBLICA unverzüglich die Entrichtung eines freiwilligen Sparbeitrags, die Änderung der Höhe oder den vollständigen Verzicht darauf.[^38]
+<sup>5</sup> Die versicherte Person teilt dem Arbeitgeber den Entscheid über die Entrichtung von freiwilligen Sparbeiträgen, die Änderung der Höhe oder den vollständigen Verzicht darauf mit. Der Arbeitgeber meldet PUBLICA unverzüglich den Entscheid der versicherten Person.[^48]
 
-<sup>6</sup> Die Mutation wird jeweils auf den ersten Tag des Folgemonats nach der Meldung wirksam. Eine erneute Mutation wird frühestens ein halbes Jahr nach der letzten Mutation wirksam.[^39]
+<sup>6</sup> Die Mutation wird jeweils auf den ersten Tag des Folgemonats nach der Meldung wirksam.[^49]
 
-<sup>7</sup> Die freiwilligen Sparbeiträge werden dem Sondersparguthaben[^40] (Art. 36*a*) gutgeschrieben.[^41]
+<sup>7</sup> Die freiwilligen Sparbeiträge werden dem Sondersparguthaben[^50] (Art. 36*a*) gutgeschrieben.[^51]
 
 ###### Art. 26 Risikoprämie
 
@@ -322,29 +329,29 @@ Die Prämienpflicht besteht ab Aufnahme in die Versicherung. Sie endet:
 
 - a. beim Tod der versicherten Person;
 - b. mit Beendigung des Arbeitsverhältnisses;
-- c. bei Vollendung des 65. Altersjahres der versicherten Person;
+- c. bei Erreichen des Referenzalters der versicherten Person;
 - d. bei Invalidität gemäss Artikel 53.
 
 <sup>4</sup>
 
 Die Risikoprämie wird in den folgenden Fällen nicht vom Arbeitgeber bezahlt:
 
-- a. bei einem anrechenbaren Arbeitsausfall nach Artikel 10 AVIV[^42] in Verbindung mit Artikel 18 Absatz 2 Buchstabe b dieses Reglements;
-- b. bei einer Weiterführung der Versicherung nach Artikel 18*d* Absatz 2.[^43]
+- a. bei einem anrechenbaren Arbeitsausfall nach Artikel 10 AVIV[^52] in Verbindung mit Artikel 18 Absatz 2 Buchstabe b dieses Reglements;
+- b. bei einer Weiterführung der Versicherung nach Artikel 18*d* Absatz 2.[^53]
 
 ###### Art. 27 Bezahlung der Sparbeiträge und der Risikoprämie
 
 <sup>1</sup> Die Sparbeiträge und die Risikoprämie sind gesamthaft vom Arbeitgeber geschuldet. Sie sind PUBLICA monatlich zu überweisen. Der Sparbeitrag (Art. 24 und 25) der versicherten Person wird dieser monatlich vom Lohn abgezogen.
 
-<sup>2</sup> Bei einer Weiterführung der Versicherung nach Artikel 18*d*sind die Sparbeiträge und die Risikoprämie gesamthaft von der versicherten Person geschuldet. Sie werden dieser monatlich in Rechnung gestellt.[^44]
+<sup>2</sup> Bei einer Weiterführung der Versicherung nach Artikel 18*d*sind die Sparbeiträge und die Risikoprämie gesamthaft von der versicherten Person geschuldet. Sie werden dieser monatlich in Rechnung gestellt.[^54]
 
-###### Art. 28 Beitrags- und Prämienpflicht bei untermonatigem Ein- und Austritt, unbezahltem Urlaub, bei Reduktion des massgebenden Jahreslohnes sowie Tod[^45]
+###### Art. 28 Beitrags- und Prämienpflicht bei untermonatigem Ein- und Austritt, unbezahltem Urlaub, bei Reduktion des massgebenden Jahreslohnes sowie Tod[^55]
 
 <sup>1</sup> Erfolgt die Aufnahme der versicherten Person in die Versicherung vor dem 15. des Monats, wird der ganze Monatsbeitrag geschuldet. Erfolgt die Aufnahme der versicherten Person am 15. des Monats oder später, sind die Beiträge ab dem 1. Tag des Folgemonats geschuldet.
 
 <sup>2</sup> Erfolgt der Austritt der versicherten Person vor dem 15. des Monats, ist für diesen Monat kein Beitrag geschuldet. Erfolgt der Austritt der versicherten Person am 15. des Monats oder später, ist der ganze Monatsbeitrag geschuldet.
 
-<sup>3</sup> Die Regelung nach den Absätzen 1 und 2 gilt bei unbezahltem Urlaub (Art. 29) und Weiterführung der Vorsorge bei Reduktion des massgebenden Jahreslohnes (Art. 29*a*) sinngemäss.[^46]
+<sup>3</sup> Die Regelung nach den Absätzen 1 und 2 gilt bei unbezahltem Urlaub (Art. 29) und Weiterführung der Vorsorge bei Reduktion des massgebenden Jahreslohnes (Art. 29*a*) sinngemäss.[^56]
 
 <sup>4</sup> Beim Tod der versicherten Person ist der Beitrag für den gesamten Monat geschuldet.
 
@@ -352,9 +359,9 @@ Die Risikoprämie wird in den folgenden Fällen nicht vom Arbeitgeber bezahlt:
 
 <sup>1</sup> Während eines unbezahlten oder teilweise bezahlten Urlaubs bleibt die Versicherung ohne gegenteilige Mitteilung des Arbeitgebers, mindestens aber während zwei Monaten unverändert.
 
-<sup>2</sup> Die versicherte Person kann die Versicherung ab dem dritten Monat des Urlaubs auch nur für die Risiken Tod und Invalidität weiterführen. In diesem Fall werden das Altersguthaben und ein Sondersparguthaben bis zur Beendigung des Urlaubs verzinst (Art. 36*b*).[^47]
+<sup>2</sup> Die versicherte Person kann die Versicherung ab dem dritten Monat des Urlaubs auch nur für die Risiken Tod und Invalidität weiterführen. In diesem Fall werden das Altersguthaben und ein Sondersparguthaben bis zur Beendigung des Urlaubs verzinst (Art. 36*b*).[^57]
 
-###### Art. 29a[^48] Sparbeiträge und Risikoprämie im Falle der Weiterführung der <br>Vorsorge bei Reduktion des massgebenden Jahreslohnes
+###### Art. 29a[^58] Sparbeiträge und Risikoprämie im Falle der Weiterführung der <br>Vorsorge bei Reduktion des massgebenden Jahreslohnes
 
 <sup>1</sup> Führt die versicherte Person bei Reduktion des massgebenden Jahreslohnes ihre Vorsorge nach Artikel 18*c*weiter, so hat sie für die Weiterversicherung des bisherigen versicherten Verdienstes nebst den eigenen Sparbeiträgen auch die Sparbeiträge des Arbeitgebers und die Risikoprämie zu bezahlen (Art. 24 und 26).
 
@@ -364,58 +371,58 @@ Die Risikoprämie wird in den folgenden Fällen nicht vom Arbeitgeber bezahlt:
 
 Austrittsleistungen anderer Vorsorgeeinrichtungen und Guthaben bei Freizügigkeitseinrichtungen müssen bei Aufnahme in PUBLICA überwiesen werden. Sie werden in vollem Umfang dem Altersguthaben der versicherten Person gutgeschrieben.
 
-###### Art. 31[^49]
+###### Art. 31[^59]
 
 ###### Art. 32 Einkauf
 
 <sup>1</sup> Der Einkauf ist unter Vorbehalt von Absatz 4 innerhalb der vom BVG festgelegten Grenzen gemäss Anhang 2 möglich. Massgebend sind das Alter und der versicherte Verdienst im Zeitpunkt des Einkaufs. Bei den gemäss Artikel 19 Absatz 4 (Jahreslohn) versicherten Personen ist der zwölffache Betrag des durchschnittlichen monatlichen versicherten Verdienstes, berechnet auf höchstens die letzten zwölf Monate, massgebend.
 
-<sup>2</sup> Die versicherte Person kann im Rahmen von Absatz 1 innerhalb von 90 Tagen ab Aufnahme in die Versicherung die Höhe des ersten Einkaufs frei bestimmen. Nach Ablauf dieser Frist beträgt der Mindestbetrag für einen Einkauf 2000 Franken. Ist die verbleibende mögliche Einkaufssumme geringer als 2000 Franken, so ist die gesamte Summe in einer Zahlung zu entrichten.[^50]
+<sup>2</sup> Die versicherte Person kann im Rahmen von Absatz 1 innerhalb von 90 Tagen ab Aufnahme in die Versicherung die Höhe des ersten Einkaufs frei bestimmen. Nach Ablauf dieser Frist beträgt der Mindestbetrag für einen Einkauf 2000 Franken. Ist die verbleibende mögliche Einkaufssumme geringer als 2000 Franken, so ist die gesamte Summe in einer Zahlung zu entrichten.[^60]
 
-<sup>2bis</sup> Einkäufe werden dem Altersguthaben (Art. 36) bis zu dessen maximaler Höhe gutgeschrieben. Weitergehende Einkäufe werden einem Sondersparguthaben (Art. 36*a*) bis zu dessen maximaler Höhe gutgeschrieben. Ein überschüssiger Betrag wird zurückerstattet.[^51]
+<sup>2bis</sup> Einkäufe werden dem Altersguthaben (Art. 36) bis zu dessen maximaler Höhe gutgeschrieben. Weitergehende Einkäufe werden einem Sondersparguthaben (Art. 36*a*) bis zu dessen maximaler Höhe gutgeschrieben. Ein überschüssiger Betrag wird zurückerstattet.[^61]
 
-<sup>3</sup> Bezügerinnen und Bezüger von Altersleistungen, die das 65. Altersjahr noch nicht vollendet haben und bei einem Arbeitgeber des Vorsorgewerks Bund eine Arbeit aufnehmen, können sich nur soweit in reglementarische Leistungen einkaufen, als diese den Vorsorgeschutz, wie er vor dem Eintritt des Vorsorgefalls Alter bestanden hat, übersteigen.
+<sup>3</sup> Bezügerinnen und Bezüger von Altersleistungen, die das Referenzalter noch nicht erreicht haben und bei einem Arbeitgeber des Vorsorgewerks Bund eine Arbeit aufnehmen, können sich nur soweit in reglementarische Leistungen einkaufen, als diese den Vorsorgeschutz, wie er vor dem Eintritt des Vorsorgefalls Alter bestanden hat, übersteigen.[^62]
 
 <sup>4</sup> Einkäufe, die nach Eintritt der Arbeitsunfähigkeit, die zur Invalidität geführt hat, getätigt wurden, werden rück abgewickelt (Art. 57 Abs. 3).
 
-<sup>5</sup> Wurden Vorbezüge für die Wohneigentumsförderung getätigt, so dürfen Einkäufe erst vorgenommen werden, wenn die Vorbezüge zurückbezahlt sind.[^52]
+<sup>5</sup> Wurden Vorbezüge für die Wohneigentumsförderung getätigt, so dürfen Einkäufe erst vorgenommen werden, wenn die Vorbezüge zurückbezahlt sind.[^63]
 
-###### Art. 32a[^53] Einkauf zur Erhöhung der Altersrente bei Rücktritt vor Vollendung des 65. Altersjahres[^54]
+###### Art. 32a[^64] Einkauf zur Erhöhung der Altersrente bei Rücktritt vor Erreichen des Referenzalters[^65]
 
-<sup>1</sup> Frühestens mit der Anmeldung zum Rentenbezug vor Vollendung des 65. Altersjahres kann die versicherte Person durch einen Einkauf ihre Altersrente maximal bis zur Höhe ihrer versicherten Invalidenrente erhöhen. Für diese Berechnung der Altersrente bleibt ein allfälliges Sondersparguthaben unberücksichtigt. Erfolgt die Meldung dieses Einkaufs weniger als drei Monate vor dem Rücktritt, so werden der versicherten Person die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt.
+<sup>1</sup> Frühestens mit der Anmeldung zum Rentenbezug vor Erreichen des Referenzalters kann die versicherte Person durch einen Einkauf ihre Altersrente maximal bis zur Höhe ihrer versicherten Invalidenrente erhöhen. Für diese Berechnung der Altersrente bleibt ein allfälliges Sondersparguthaben unberücksichtigt. Erfolgt die Meldung dieses Einkaufs weniger als drei Monate vor dem Rücktritt, so werden der versicherten Person die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt.
 
 <sup>2</sup> Diese Erhöhung der Altersrente kann nur mittels einer einmaligen Direktzahlung erfolgen.
 
 <sup>3</sup> Trifft die Zahlung für die Finanzierung der Erhöhung der Altersrente nach dem Altersrücktritt der versicherten Person bei PUBLICA ein, so wird sie zurückerstattet.
 
-###### Art. 32b[^55] Einkauf nach Vollendung des 65. Altersjahres
+###### Art. 32b[^66] Einkauf nach Erreichen des Referenzalters
 
 <sup>1</sup>
 
-Ein Einkauf nach Vollendung des 65. Altersjahres ist möglich, wenn die versicherte Person:
+Ein Einkauf nach Erreichen des Referenzalters ist möglich, wenn die versicherte Person: [^67]
 
-- a. sich bei Vollendung des 65. Altersjahres nicht vollständig eingekauft hat; und
-- b. seit Vollendung des 65. Altersjahres die Altersvorsorge nach Artikel 18*b* weitergeführt hat.
+- a. sich bei Erreichen des Referenzalters nicht vollständig eingekauft hat; und
+- b.[^68] bei Erreichen des Referenzalters die Altersvorsorge weitergeführt oder den Bezug der Altersleistung aufgeschoben hat; beides nach Artikel 18*b*.
 
 <sup>2</sup>
 
 Massgebend für die Berechnung der Einkaufssumme sind:
 
-- a. der versicherte Verdienst bei Vollendung des 65. Altersjahres;
+- a. der versicherte Verdienst bei Erreichen des Referenzalters;
 - b. die anwendbaren Faktoren gemäss Anhang 2; und
 - c. das im Zeitpunkt des Einkaufs vorhandene Altersguthaben.
 
 ###### Art. 33 Meldungen des Einkaufs an die Steuerbehörden
 
-<sup>1</sup> Bei Vorbezügen, die innerhalb von drei Jahren nach einem Einkauf getätigt werden, meldet PUBLICA den Steuerbehörden gleichzeitig mit der Mitteilung betreffend den Vorbezug auch die innert der drei vorangegangenen Jahre erfolgten Einkäufe.[^56]
+<sup>1</sup> Bei Vorbezügen, die innerhalb von drei Jahren nach einem Einkauf getätigt werden, meldet PUBLICA den Steuerbehörden gleichzeitig mit der Mitteilung betreffend den Vorbezug auch die innert der drei vorangegangenen Jahre erfolgten Einkäufe.[^69]
 
-<sup>2</sup> Tritt die versicherte Person innerhalb von drei Jahren nach dem Einkauf aus PUBLICA aus und besteht Anspruch auf eine Barauszahlung der Austrittsleistung gemäss Artikel 83, so meldet PUBLICA den Steuerbehörden gleichzeitig mit der Mitteilung betreffend die Barauszahlung auch die innert der drei vorangegangenen Jahre erfolgten Einkäufe.[^57]
+<sup>2</sup> Tritt die versicherte Person innerhalb von drei Jahren nach dem Einkauf aus PUBLICA aus und besteht Anspruch auf eine Barauszahlung der Austrittsleistung gemäss Artikel 83, so meldet PUBLICA den Steuerbehörden gleichzeitig mit der Mitteilung betreffend die Barauszahlung auch die innert der drei vorangegangenen Jahre erfolgten Einkäufe.[^70]
 
 # 5. Kapitel: Sanierungsmassnahmen
 
 ###### Art. 34 Massnahmen bei Unterdeckung
 
-<sup>1</sup> Ergibt die versicherungstechnische Überprüfung eine Unterdeckung im Sinne des BVG, so sind vom paritätischen Organ unter Beachtung der gesetzlichen Vorschriften Sanierungsmassnahmen umzusetzen.[^58]
+<sup>1</sup> Ergibt die versicherungstechnische Überprüfung eine Unterdeckung im Sinne des BVG, so sind vom paritätischen Organ unter Beachtung der gesetzlichen Vorschriften Sanierungsmassnahmen umzusetzen.[^71]
 
 <sup>2</sup> Das paritätische Organ kann von den Arbeitgebern, von den versicherten Personen und, im Rahmen von Artikel 65*d* Absatz 3 Buchstabe b BVG, von den Rentenbeziehenden befristet einen Sanierungsbeitrag erheben, sofern andere Massnahmen nicht zum Ziel führen. Der Beitrag des Arbeitgebers muss mindestens so hoch sein wie die Summe der Beiträge der versicherten Personen.
 
@@ -442,7 +449,7 @@ Wird ein Sanierungsbeitrag erhoben, informiert das paritätische Organ des Vorso
 
 <sup>1</sup> Die vom Arbeitgeber und von den versicherten Personen zu leistenden Sanierungsbeiträge sind gesamthaft vom Arbeitgeber geschuldet.
 
-<sup>1bis</sup> Bei einer Weiterführung der Versicherung nach Artikel 18*d* schuldet die versicherte Person ihren Sanierungsbeitrag. Dieser wird ihr in Rechnung gestellt.[^59]
+<sup>1bis</sup> Beim Aufschub des Leistungsbezuges nach Artikel 18*b* oder einer Weiterführung der Versicherung nach Artikel 18*d* schuldet die versicherte Person ihren Sanierungsbeitrag. Dieser wird ihr in Rechnung gestellt.[^72]
 
 <sup>2</sup>
 
@@ -463,12 +470,12 @@ Der Abzug des Beitragsanteils erfolgt:
 
 Das Altersguthaben setzt sich zusammen aus:
 
-- a.[^60] den Altersgutschriften nach Artikel 24 und Anhang 6*a* Ziffer I;
+- a.[^73] den Altersgutschriften nach Artikel 24 und Anhang 6*a* Ziffer I;
 - b. den eingebrachten Austrittsleistungen nach Artikel 30;
-- c.[^61] den Beträgen, die nach Artikel 100 Absatz 1 infolge Scheidung gutgeschrieben worden sind;
-- d.[^62] den gutgeschriebenen Einkäufen nach Artikel 32 Absatz 2<sup>bis</sup>;
-- d<sup>bis</sup>.[^63] den Wiedereinkäufen nach Scheidung nach Artikel 100 Absatz 2 dritter Satz;
-- e.[^64] den Rückzahlungen der für Wohneigentum vorbezogenen Beträge oder der Einzahlung des aus der Pfandverwertung des Vorsorgeguthabens erzielten Erlöses;
+- c.[^74] den Beträgen, die nach Artikel 100 Absatz 1 infolge Scheidung gutgeschrieben worden sind;
+- d.[^75] den gutgeschriebenen Einkäufen nach Artikel 32 Absatz 2<sup>bis</sup>;
+- d<sup>bis</sup>.[^76] den Wiedereinkäufen nach Scheidung nach Artikel 100 Absatz 2 dritter Satz;
+- e.[^77] den Rückzahlungen der für Wohneigentum vorbezogenen Beträge oder der Einzahlung des aus der Pfandverwertung des Vorsorgeguthabens erzielten Erlöses;
 - f. allfälligen Zusatzgutschriften;
 - g. dem vom Arbeitgeber allfällig geleisteten Einkauf;
 - h. den Zinsen nach Anhang 1.
@@ -477,25 +484,25 @@ Das Altersguthaben setzt sich zusammen aus:
 
 Vom Altersguthaben werden abgezogen:
 
-- a.[^65] Vorbezüge im Rahmen der Wohneigentumsförderung oder aus der Pfandverwertung des Vorsorgeguthabens erzielte Erlöse, soweit sie nicht von einem Sondersparguthaben abgezogen werden können (Art. 97 Abs. 1);
-- b.[^66] der Anteil der Austrittsleistung, der infolge Scheidung zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragen wurde, soweit er nicht von einem Sondersparguthaben abgezogen werden kann (Art. 100 Abs. 2 erster Satz);
-- c.[^67] der Anteil des Altersguthabens, der infolge Teilpensionierung in eine Altersleistung umgewandelt wurde (Art. 38).
+- a.[^78] Vorbezüge im Rahmen der Wohneigentumsförderung oder aus der Pfandverwertung des Vorsorgeguthabens erzielte Erlöse, soweit sie nicht von einem Sondersparguthaben abgezogen werden können (Art. 97 Abs. 1);
+- b.[^79] der Anteil der Austrittsleistung, der infolge Scheidung zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragen wurde, soweit er nicht von einem Sondersparguthaben abgezogen werden kann (Art. 100 Abs. 2 erster Satz);
+- c.[^80] der Anteil des Altersguthabens, der infolge Teilpensionierung in eine Altersleistung umgewandelt wurde (Art. 38).
 
-<sup>4–8</sup> …[^68]
+<sup>4–8</sup> …[^81]
 
-###### Art. 36a[^69] Sondersparguthaben
+###### Art. 36a[^82] Sondersparguthaben
 
-<sup>1</sup> Für jede versicherte Person, die freiwillige Sparbeiträge nach Artikel 25 leistet oder deren Arbeitgeber einen zusätzlichen Sparbeitrag nach Anhang 6*a* Ziffer I leistet, wird ein individuelles Sondersparguthaben gebildet.[^70]
+<sup>1</sup> Für jede versicherte Person, die freiwillige Sparbeiträge nach Artikel 25 leistet oder deren Arbeitgeber einen zusätzlichen Sparbeitrag nach Anhang 6*a* Ziffer I leistet, wird ein individuelles Sondersparguthaben gebildet.[^83]
 
 <sup>2</sup>
 
 Das Sondersparguthaben setzt sich zusammen aus:
 
 - a. den freiwilligen Sparbeiträgen nach Artikel 25;
-- a<sup>bis</sup>.[^71] den zusätzlichen Sparbeiträgen des Arbeitgebers nach Anhang 6*a* Ziffer I;
-- a<sup>ter</sup>.[^72] der einmaligen Gutschrift nach Artikel 9 VPABP;
+- a<sup>bis</sup>.[^84] den zusätzlichen Sparbeiträgen des Arbeitgebers nach Anhang 6*a* Ziffer I;
+- a<sup>ter</sup>.[^85] der einmaligen Gutschrift nach Artikel 9 VPABP;
 - b. den gutgeschriebenen Einkäufen nach Artikel 32 Absatz 2<sup>bis</sup>;
-- b<sup>bis</sup>.[^73] den Wiedereinkäufen nach Scheidung nach Artikel 100 Absatz 2 dritter Satz, soweit sie nicht dem Altersguthaben gutgeschrieben werden;
+- b<sup>bis</sup>.[^86] den Wiedereinkäufen nach Scheidung nach Artikel 100 Absatz 2 dritter Satz, soweit sie nicht dem Altersguthaben gutgeschrieben werden;
 - c. den Rückzahlungen der für Wohneigentum vorbezogenen Beträge und der Einzahlung des aus der Pfandverwertung des Vorsorgeguthabens erzielten Erlöses, soweit sie nicht dem Altersguthaben gutgeschrieben werden;
 - d. den Zinsen nach Anhang 1.
 
@@ -504,11 +511,11 @@ Das Sondersparguthaben setzt sich zusammen aus:
 Vom Sondersparguthaben werden abgezogen:
 
 - a. Vorbezüge im Rahmen der Wohneigentumsförderung und aus der Pfandverwertung des Vorsorgeguthabens erzielte Erlöse (Art. 97 Abs. 1);
-- b.[^74] der Anteil der Austrittsleistung, der infolge Scheidung zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragen wurde (Art. 100 Abs. 2 erster Satz);
+- b.[^87] der Anteil der Austrittsleistung, der infolge Scheidung zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragen wurde (Art. 100 Abs. 2 erster Satz);
 - c. der Anteil des Sondersparguthabens, der infolge Teilpensionierung in eine Altersleistung umgewandelt wurde (Art. 38 Abs. 3);
-- d.[^75] der Anteil des Sondersparguthabens, der infolge Teilinvalidität als Kapitalabfindung bezogen wurde (Art. 55 Abs. 1 Bst. b).
+- d.[^88] der Anteil des Sondersparguthabens, der infolge Teilinvalidität als Kapitalabfindung bezogen wurde (Art. 55 Abs. 1 Bst. b).
 
-###### Art. 36b[^76] Verzinsung
+###### Art. 36b[^89] Verzinsung
 
 <sup>1</sup> Die Altersgutschriften werden im laufenden Jahr ohne Zins dem Altersguthaben gutgeschrieben.
 
@@ -531,53 +538,55 @@ Das paritätische Organ bestimmt jeweils Ende Jahr die Zinssätze für:
 
 <sup>2</sup> Er erlischt am Ende des Monats, in dessen Verlauf die rentenbeziehende Person stirbt.
 
-<sup>3</sup> Hat eine versicherte Person bei Beendigung des Arbeitsverhältnisses Anspruch auf eine Altersrente und hat sie das 70. Altersjahr noch nicht vollendet, so kann sie statt der Altersrente verlangen, dass ihr die Austrittsleistung an die Vorsorgeeinrichtung des neuen Arbeitgebers überwiesen wird. Wenn sie das 65. Altersjahr noch nicht vollendet hat und als arbeitslos gemeldet ist, kann sie statt der Altersrente die Überweisung der Austrittsleistung an eine Freizügigkeitseinrichtung verlangen (Art. 84).[^77]
+<sup>3</sup> Hat eine versicherte Person bei Beendigung des Arbeitsverhältnisses Anspruch auf eine Altersrente und hat sie das 70. Altersjahr noch nicht vollendet, so kann sie statt der Altersrente verlangen, dass ihr die Austrittsleistung an die Vorsorgeeinrichtung des neuen Arbeitgebers überwiesen wird. Wenn sie das Referenzalter noch nicht erreicht hat und als arbeitslos gemeldet ist, kann sie statt der Altersrente die Überweisung der Austrittsleistung an eine Freizügigkeitseinrichtung verlangen (Art. 84).[^90]
 
-<sup>4</sup> Die versicherte Person muss die Überweisung der Austrittsleistung spätestens 30 Tage vor der Beendigung des Arbeitsverhältnisses schriftlich bei PUBLICA beantragen.[^78] Erfolgt der Antrag weniger als 30 Tage vor Beendigung des Arbeitsverhältnisses oder nach dessen Beendigung, so können der versicherten Person die dafür vorgesehenen Verwaltungskosten in Rechnung gestellt werden, sofern das Kostenreglement dies vorsieht.
+<sup>4</sup> Die versicherte Person muss die Überweisung der Austrittsleistung spätestens 30 Tage vor der Beendigung des Arbeitsverhältnisses schriftlich bei PUBLICA beantragen.[^91] Erfolgt der Antrag weniger als 30 Tage vor Beendigung des Arbeitsverhältnisses oder nach dessen Beendigung, so können der versicherten Person die dafür vorgesehenen Verwaltungskosten in Rechnung gestellt werden, sofern das Kostenreglement dies vorsieht.
 
 ###### Art. 38 Teilpensionierung
 
-<sup>1</sup> Wird der Lohn der versicherten Person nach dem vollendeten 60. Altersjahr in einem oder mehreren Schritten reduziert, so hat sie für jede Reduktion Anspruch auf eine Altersrente, die der Reduktion des versicherten Verdienstes entspricht.[^79]
+<sup>1</sup> Wird der Lohn der versicherten Person nach dem vollendeten 60. Altersjahr in einem oder mehreren Schritten reduziert, so hat sie für jede Reduktion Anspruch auf eine Altersleistung. Der Anteil der vorbezogenen Altersleistung darf den Anteil der Lohnreduktion jeweils nicht übersteigen.[^92]
 
-<sup>2</sup> …[^80]
+<sup>2</sup> …[^93]
 
-<sup>3</sup> Das Altersguthaben (Art. 36) sowie ein Sondersparguthaben (Art. 36*a*) werden bei Teilpensionierung anteilmässig in eine Teilaltersleistung nach Artikel 39 umgewandelt. Die verbleibenden Teile des Altersguthabens und eines Sondersparguthabens werden weitergeführt. Der verbleibende versicherte Verdienst wird nach den Bestimmungen über die Teilzeitbeschäftigung (Art. 21) berechnet.[^81]
+<sup>3</sup> Das Altersguthaben (Art. 36) sowie ein Sondersparguthaben (Art. 36*a*) werden bei Teilpensionierung anteilmässig in eine Teilaltersleistung nach Artikel 39 umgewandelt. Die verbleibenden Teile des Altersguthabens und eines Sondersparguthabens werden weitergeführt. Der verbleibende versicherte Verdienst wird nach den Bestimmungen über die Teilzeitbeschäftigung (Art. 21) berechnet.[^94]
 
-<sup>4</sup> Hat eine versicherte Person bei Beendigung des Arbeitsverhältnisses Anspruch auf eine Teilaltersrente und hat sie das 70. Altersjahr noch nicht vollendet, so gilt Artikel 37 Absätze 3 und 4 sinngemäss. Vorbehalten bleibt die Weiterführung der Vorsorge nach Artikel 18*c*.[^82]
+<sup>4</sup> Hat eine versicherte Person bei Beendigung des Arbeitsverhältnisses Anspruch auf eine Teilaltersrente und hat sie das 70. Altersjahr noch nicht vollendet, so gilt Artikel 37 Absätze 3 und 4 sinngemäss. Vorbehalten bleibt die Weiterführung der Vorsorge nach Artikel 18*c*.[^95]
 
 ###### Art. 39 Altersrente
 
 <sup>1</sup> Die Altersleistung wird, vorbehältlich Artikel 40, als Rente ausbezahlt.
 
-<sup>2</sup> Der Betrag der jährlichen Altersrente bestimmt sich nach dem im Zeitpunkt der Pensionierung vorhandenen Altersguthaben nach Artikel 36, erhöht um ein Sondersparguthaben (Art. 36*a*), multipliziert mit dem für das Pensionierungsalter massgebenden Umwandlungssatz gemäss Anhang 3; bei Scheidung vorbehalten ist Artikel 100 Absätze 4 und 5.[^83]
+<sup>2</sup> Der Betrag der jährlichen Altersrente bestimmt sich nach dem im Zeitpunkt der Pensionierung vorhandenen Altersguthaben nach Artikel 36, erhöht um ein Sondersparguthaben (Art. 36*a*), multipliziert mit dem für das Pensionierungsalter massgebenden Umwandlungssatz gemäss Anhang 3; bei Scheidung vorbehalten ist Artikel 100 Absätze 4 und 5.[^96]
 
 <sup>3</sup> Der Umwandlungssatz wird auf den Monat genau ermittelt.
 
 ###### Art. 40 Kapitalbezug
 
-<sup>1</sup> Bei Altersrücktritt können bis zu 100 Prozent der Summe aus dem Altersguthaben nach Artikel 36 sowie aus einem Sondersparguthaben (Art. 36*a*), welche in diesem Zeitpunkt für die Altersleistung ausgeschieden wird, als einmalige Kapitalabfindung bezogen werden. Meldet die versicherte Person den Kapitalbezug weniger als drei Monate vor dem Rücktritt, so werden ihr die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt; die Kapitalabfindung wird nach Bezahlung der Verwaltungskosten überwiesen.[^84]
+<sup>1</sup> Bei Altersrücktritt können bis zu 100 Prozent der Summe aus dem Altersguthaben nach Artikel 36 sowie aus einem Sondersparguthaben (Art. 36*a*), welche in diesem Zeitpunkt für die Altersleistung ausgeschieden wird, als einmalige Kapitalabfindung bezogen werden. Meldet die versicherte Person den Kapitalbezug weniger als drei Monate vor dem Rücktritt, so werden ihr die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt; die Kapitalabfindung wird nach Bezahlung der Verwaltungskosten überwiesen.[^97]
 
-<sup>2</sup> …[^85]
+<sup>1bis</sup> Der Bezug der Altersleistung in Kapitalform ist in höchstens drei Schritten zulässig. Ein Schritt umfasst sämtliche Bezüge von Altersleistungen in Kapitalform innerhalb eines Kalenderjahres.[^98]
 
-<sup>3</sup> Wird das Arbeitsverhältnis einer versicherten Person, die eine Kapitalabfindung beziehen kann, ohne deren Verschulden durch den Arbeitgeber aufgelöst, so kann die versicherte Person den Kapitalbezug oder die einmalige Änderung eines bereits gemeldeten Kapitalbezugs bis zum Altersrücktritt melden. Für die Bezahlung der Verwaltungskosten gilt Absatz 1 sinngemäss.[^86]
+<sup>2</sup> …[^99]
+
+<sup>3</sup> …[^100]
 
 <sup>4</sup> Bei verheirateten versicherten Personen setzt der Bezug einer Kapitalabfindung die schriftliche Zustimmung des Ehegatten oder der Ehegattin mittels beglaubigter Unterschrift voraus. Statt die Unterschrift beglaubigen zu lassen, kann der Ehegatte oder die Ehegattin bei PUBLICA die Zustimmungserklärung persönlich unter Vorlage eines amtlichen Personalausweises unterschreiben.
 
 <sup>5</sup> Im Umfang des Bezugs einer Kapitalabfindung werden die Altersrente und die damit versicherten übrigen Leistungen mit Ausnahme der Überbrückungsrente gekürzt.
 
-<sup>5bis</sup> Anteile am Altersguthaben, die der Arbeitgeber auf den Zeitpunkt des Altersrücktritts der versicherten Person finanziert hat, sind nach Massgabe der arbeitsrechtlichen Bestimmungen vom Kapitalbezug ausgenommen.[^87]
+<sup>5bis</sup> Anteile am Altersguthaben, die der Arbeitgeber auf den Zeitpunkt des Altersrücktritts der versicherten Person finanziert hat, sind nach Massgabe der arbeitsrechtlichen Bestimmungen vom Kapitalbezug ausgenommen.[^101]
 
-<sup>6</sup> Wurden Einkäufe (Art. 32) getätigt, so dürfen die daraus resultierenden Leistungen innerhalb der nächsten drei Jahre nicht in Kapitalform aus der Vorsorge zurückgezogen werden. Von der Begrenzung ausgenommen sind die Wiedereinkäufe im Falle der Scheidung nach Artikel 22*d* FZG.[^88]
+<sup>6</sup> Wurden Einkäufe (Art. 32) getätigt, so dürfen die daraus resultierenden Leistungen innerhalb der nächsten drei Jahre nicht in Kapitalform aus der Vorsorge zurückgezogen werden. Von der Begrenzung ausgenommen sind die Wiedereinkäufe im Falle der Scheidung nach Artikel 22*d* FZG.[^102]
 
-<sup>7</sup> Der Kapitalbezug ist ausgeschlossen, wenn die Weiterführung der Versicherung nach Artikel 18*d* mehr als zwei Jahre gedauert hat.[^89]
+<sup>7</sup> Der Kapitalbezug ist ausgeschlossen, wenn die Weiterführung der Versicherung nach Artikel 18*d* mehr als zwei Jahre gedauert hat.[^103]
 
 ###### Art. 41 Anspruch auf Alters-Kinderrente
 
-<sup>1</sup> Bezügerinnen und Bezüger einer Altersrente haben Anspruch auf eine Alters-Kinderrente für jedes Kind, das im Falle ihres Todes eine Waisenrente beanspruchen könnte.
+<sup>1</sup> Bezügerinnen und Bezüger einer Altersrente haben Anspruch auf eine Alters-Kinderrente für jedes Kind, dass im Falle des Todes eine Waisenrente beanspruchen könnte.
 
 <sup>2</sup> Für Kinder, die nach Vollendung des 18. Altersjahres in Ausbildung sind, ist jährlich und unaufgefordert ein Ausbildungsnachweis zu erbringen. Ohne diesen Nachweis wird die Auszahlung der Alters-Kinderrente eingestellt.
 
-###### Art. 42[^90] Höhe der Alters-Kinderrente
+###### Art. 42[^104] Höhe der Alters-Kinderrente
 
 Die Alters-Kinderrente beträgt einen Sechstel der laufenden Altersrente; bei Scheidung vorbehalten ist Artikel 100 Absatz 6 erster Satz.
 
@@ -589,23 +598,23 @@ Die Alters-Kinderrente beträgt einen Sechstel der laufenden Altersrente; bei Sc
 
 Ein Anspruch auf Hinterlassenenleistungen besteht, wenn die verstorbene Person:
 
-- a.[^91] im Zeitpunkt des Todes oder bei Beginn der Arbeitsunfähigkeit, deren Ursache zum Tod geführt hat, bei PUBLICA versichert war (Art. 18 Bst. a BVG);
+- a.[^105] im Zeitpunkt des Todes oder bei Beginn der Arbeitsunfähigkeit, deren Ursache zum Tod geführt hat, bei PUBLICA versichert war (Art. 18 Bst. a BVG);
 - b. infolge eines Geburtsgebrechens bei Aufnahme einer Erwerbstätigkeit mindestens zu 20 Prozent, aber weniger als zu 40 Prozent arbeitsunfähig war und bei Erhöhung der Arbeitsunfähigkeit, deren Ursache zum Tod geführt hat, auf mindestens 40 Prozent versichert war (Art. 18 Bst. b BVG);
 - c. als Minderjährige invalid (Art. 8 Abs. 2 ATSG) wurde und deshalb bei Aufnahme einer Erwerbstätigkeit mindestens zu 20 Prozent, aber weniger als zu 40 Prozent arbeitsunfähig war und bei Erhöhung der Arbeitsunfähigkeit, deren Ursache zum Tod geführt hat, auf mindestens 40 Prozent versichert war (Art. 18 Bst. c BVG); oder
 - d. von PUBLICA im Zeitpunkt des Todes eine Alters- oder Invalidenrente erhielt (Art. 18 Bst. d BVG).
 
 <sup>2</sup>
 
-Ein Sondersparguthaben (Art. 36*a*) wird in jedem Fall als einmalige Kapitalabfindung in nachstehender Reihenfolge ausbezahlt:[^92]
+Ein Sondersparguthaben (Art. 36*a*) wird in jedem Fall als einmalige Kapitalabfindung in nachstehender Reihenfolge ausbezahlt:[^106]
 
 - a. an den überlebenden Ehegatten oder die überlebende Ehegattin sowie an die Kinder mit Anspruch auf Waisenrente;
-- b.[^93] an die natürlichen Personen, die von der verstorbenen Person in erheblichem Masse unterstützt worden sind, oder die Person, die mit dieser in den letzten fünf Jahren bis zu ihrem Tod ununterbrochen eine Lebensgemeinschaft im Sinne von Artikel 45 Absatz 3 geführt hat oder die für den Unterhalt eines oder mehrerer gemeinsamer Kinder aufkommen muss;
+- b.[^107] an die natürlichen Personen, die von der verstorbenen Person in erheblichem Masse unterstützt worden sind, oder die Person, die mit dieser in den letzten fünf Jahren bis zu ihrem Tod ununterbrochen eine Lebensgemeinschaft im Sinne von Artikel 45 Absatz 3 geführt hat oder die für den Unterhalt eines oder mehrerer gemeinsamer Kinder aufkommen muss;
 - c. an die Kinder ohne Anspruch auf Waisenrente;
 - d. an die Eltern;
 - e. an die Geschwister;
-- f. an die gesetzlichen Erben unter Ausschluss des Gemeinwesens.[^94]
+- f. an die gesetzlichen Erben unter Ausschluss des Gemeinwesens.[^108]
 
-<sup>3</sup> Die Kapitalabfindung steht mehreren Anspruchsberechtigten derselben Begünstigtengruppe zu gleichen Teilen zu.[^95]
+<sup>3</sup> Die Kapitalabfindung steht mehreren Anspruchsberechtigten derselben Begünstigtengruppe zu gleichen Teilen zu.[^109]
 
 ###### Art. 44 Anspruch auf Ehegattenrente
 
@@ -614,7 +623,7 @@ Ein Sondersparguthaben (Art. 36*a*) wird in jedem Fall als einmalige Kapitalabfi
 Beim Tod der versicherten oder rentenbeziehenden Person hat der überlebende Ehegatte oder die überlebende Ehegattin Anspruch auf eine Ehegattenrente, wenn er oder sie:
 
 - a. für den Unterhalt mindestens eines Kindes aufkommen muss;
-- b.[^96] das 40. Altersjahr vollendet hat und mindestens zwei Jahre mit der verstorbenen Person verheiratet war; oder
+- b.[^110] das 40. Altersjahr vollendet hat und mindestens zwei Jahre mit der verstorbenen Person verheiratet war; oder
 - c. eine ganze Rente nach IVG bezieht oder innert zweier Jahre seit dem Tod des Ehegatten oder der Ehegattin Anspruch auf eine solche Rente bekommt.
 
 <sup>2</sup>
@@ -622,15 +631,15 @@ Beim Tod der versicherten oder rentenbeziehenden Person hat der überlebende Ehe
 Erfüllt der überlebende Ehegatte oder die überlebende Ehegattin keine dieser Voraussetzungen, so hat er oder sie:
 
 - a. beim Tod der versicherten Person Anspruch auf eine einmalige Abfindung in der Höhe des Todesfallkapitals nach Artikel 50;
-- b. beim Tod der rentenbeziehenden Person Anspruch auf eine einmalige Abfindung in der Höhe von drei Ehegatten-Jahresrenten nach BVG.[^97]
+- b. beim Tod der rentenbeziehenden Person Anspruch auf eine einmalige Abfindung in der Höhe von drei Ehegatten-Jahresrenten nach BVG.[^111]
 
-<sup>2bis</sup> Entsteht in einem Fall nach Absatz 2 ein Anspruch auf Ehegattenrente, nachdem der überlebende Ehegatte oder die überlebende Ehegattin die Abfindung erhalten hat, so wird diese an die Ehegattenrente angerechnet.[^98]
+<sup>2bis</sup> Entsteht in einem Fall nach Absatz 2 ein Anspruch auf Ehegattenrente, nachdem der überlebende Ehegatte oder die überlebende Ehegattin die Abfindung erhalten hat, so wird diese an die Ehegattenrente angerechnet.[^112]
 
 <sup>3</sup> Der Anspruch auf die Ehegattenrente beginnt mit dem Tod der versicherten oder rentenbeziehenden Person, frühestens aber nach dem Tag, an dem der Anspruch der verstorbenen Person auf Lohn, Lohnnachgenuss, Alters- oder Invalidenrente aufhört.
 
 <sup>4</sup> Der Anspruch erlischt bei Heirat, Wiederverheiratung oder beim Tod.
 
-<sup>5</sup> Der geschiedene Ehegatte oder die geschiedene Ehegattin hat Anspruch auf eine Ehegattenrente, wenn die Ehe mindestens zehn Jahre gedauert hat und ihm oder ihr infolge Scheidung eine Rente nach Artikel 124*e* Absatz 1 oder 126 Absatz 1 ZGB zugesprochen worden ist. Der Anspruch besteht, solange die Rente geschuldet gewesen wäre.[^99]
+<sup>5</sup> Der geschiedene Ehegatte oder die geschiedene Ehegattin hat Anspruch auf eine Ehegattenrente, wenn die Ehe mindestens zehn Jahre gedauert hat und ihm oder ihr infolge Scheidung eine Rente nach Artikel 124*e* Absatz 1 oder 126 Absatz 1 ZGB zugesprochen worden ist. Der Anspruch besteht, solange die Rente geschuldet gewesen wäre.[^113]
 
 ###### Art. 45 Anspruch auf Lebenspartnerrente
 
@@ -638,7 +647,7 @@ Erfüllt der überlebende Ehegatte oder die überlebende Ehegattin keine dieser 
 
 Beim Tod der versicherten oder rentenbeziehenden Person hat die überlebende Lebenspartnerin oder der überlebende Lebenspartner Anspruch auf eine Lebenspartnerrente, wenn sie oder er keine Ehegattenrente oder keine aus einem anderen Vorsorgefall bereits laufende Lebenspartnerrente einer Vorsorgeeinrichtung der 2. Säule bezieht und:
 
-- a.[^100] das 40. Altersjahr vollendet hat und mit der verstorbenen Person mindestens in den letzten fünf Jahren vor dem Tod ununterbrochen eine Lebenspartnerschaft geführt hat; oder
+- a.[^114] das 40. Altersjahr vollendet hat und mit der verstorbenen Person mindestens in den letzten fünf Jahren vor dem Tod ununterbrochen eine Lebenspartnerschaft geführt hat; oder
 - b. für den Unterhalt eines oder mehrerer gemeinsamer Kinder, die gemäss vorliegendem Reglement Anspruch auf Waisenrenten haben, aufkommen muss.
 
 <sup>2</sup> Der Anspruch auf eine Lebenspartnerrente besteht nur, wenn die Lebenspartnerschaft PUBLICA in Form eines Lebenspartnervertrages schriftlich gemeldet worden ist. Dieser von beiden Lebenspartnern unterzeichnete Lebenspartnervertrag ist im Original und zu Lebzeiten der beiden Lebenspartner PUBLICA zuzustellen.
@@ -673,35 +682,29 @@ Der Anspruch erlischt:
 
 Die jährliche Ehegatten- und die Lebenspartnerrente betragen:
 
-- a.
-  beim Tod einer versicherten Person, die das 65. Altersjahr noch nicht erreicht hat:
-  - – zwei Drittel der versicherten Invalidenrente;
-- b.
-  beim Tod einer Person, die eine Alters- oder Invalidenrente bezieht:
-  - – zwei Drittel der laufenden Rente;
-- c.
-  beim Tod einer versicherten Person, die das 65. Altersjahr vollendet hat:
-  - – zwei Drittel der im Zeitpunkt des Todes von der versicherten Person erworbenen Altersrente, berechnet auf der Grundlage des Altersguthabens nach Artikel 36.
+- a. beim Tod einer versicherten Person, die das Referenzalter noch nicht erreicht hat: zwei Drittel der versicherten Invalidenrente;
+- b. beim Tod einer Person, die eine Alters- oder Invalidenrente bezieht: zwei Drittel der laufenden Rente;
+- c. beim Tod einer versicherten Person, die das Referenzalter erreicht hat: zwei Drittel der im Zeitpunkt des Todes von der versicherten Person erworbenen Altersrente, berechnet auf der Grundlage des Altersguthabens nach Artikel 36.[^115]
 
 <sup>2</sup> Ist der überlebende Ehegatte bzw. Lebenspartner oder die überlebende Ehegattin bzw. Lebenspartnerin mehr als 15 Jahre jünger als die verstorbene Person und hat die Ehe bzw. die Lebenspartnerschaft weniger als 5 Jahre gedauert und muss die überlebende Person nicht für den Unterhalt von wenigstens einem Kind aufkommen, so wird die Rente um zwei Prozent ihres vollen Betrages für jedes ganze oder angebrochene Jahr gekürzt, um das die überlebende anspruchsberechtigte Person mehr als 15 Jahre jünger ist als die verstorbene Person.
 
-<sup>3</sup> Die Ehegattenrente nach Artikel 44 Absatz 5 entspricht höchstens dem Betrag der Ehegattenrente gemäss BVG. …[^101]
+<sup>3</sup> Die Ehegattenrente nach Artikel 44 Absatz 5 entspricht höchstens dem Betrag der Ehegattenrente gemäss BVG. …[^116]
 
-<sup>4</sup> Sie wird um jenen Betrag gekürzt, um den sie zusammen mit den Hinterlassenenleistungen der AHV den Anspruch aus dem Scheidungsurteil übersteigt. Hinterlassenenrenten der AHV werden dabei nur so weit angerechnet, als sie höher sind als ein eigener Anspruch auf eine Invalidenrente der IV oder eine Altersrente der AHV.[^102]
+<sup>4</sup> Sie wird um jenen Betrag gekürzt, um den sie zusammen mit den Hinterlassenenleistungen der AHV den Anspruch aus dem Scheidungsurteil übersteigt. Hinterlassenenrenten der AHV werden dabei nur so weit angerechnet, als sie höher sind als ein eigener Anspruch auf eine Invalidenrente der IV oder eine Altersrente der AHV.[^117]
 
-###### Art. 46a[^103] Kapitalbezug anstelle einer Ehegatten- oder Lebenspartnerrente
+###### Art. 46a[^118] Kapitalbezug anstelle einer Ehegatten- oder Lebenspartnerrente
 
 <sup>1</sup> Die Ehegatten- und die Lebenspartnerrente nach Artikel 46 Absatz 1 Buchstaben a und c können ganz oder teilweise als einmalige Kapitalabfindung bezogen werden. Dasselbe gilt für die Ehegatten- und die Lebenspartnerrenten nach Artikel 46 Absatz 1 Buchstabe b, sofern die verstorbene Person eine Invalidenrente bezog.
 
-<sup>2</sup> Wünscht die anspruchsberechtigte Person die Ehegatten- oder Lebenspartnerrente ganz oder teilweise in Kapitalform zu beziehen, so muss sie PUBLICA eine entsprechende schriftliche und eigenhändig unterzeichnete Erklärung zustellen. Diese Erklärung muss bis spätestens drei Monate nach dem Tod der versicherten oder rentenbeziehenden Person bei PUBLICA eingehen. Allfällige Rentenzahlungen werden von der Kapitalabfindung abgezogen.[^104]
+<sup>2</sup> Wünscht die anspruchsberechtigte Person die Ehegatten- oder Lebenspartnerrente ganz oder teilweise in Kapitalform zu beziehen, so muss sie PUBLICA eine entsprechende schriftliche und eigenhändig unterzeichnete Erklärung zustellen. Diese Erklärung muss bis spätestens drei Monate nach dem Tod der versicherten oder rentenbeziehenden Person bei PUBLICA eingehen. Allfällige Rentenzahlungen werden von der Kapitalabfindung abgezogen.[^119]
 
 <sup>3</sup> Die Kapitalabfindung entspricht dem Barwert der als Kapitalabfindung bezogenen Rente.
 
 <sup>4</sup> Im Umfang des Bezugs der Kapitalabfindung werden die Ehegatten- und die Lebenspartnerrente gekürzt.
 
-<sup>5</sup> Hat der überlebende Ehegatte oder Lebenspartner oder die überlebende Ehegattin oder Lebenspartnerin das 45. Altersjahr noch nicht vollendet, so wird die Kapitalabfindung um zwei Prozent für jedes ganze oder angebrochene Jahr gekürzt, um das die anspruchsberechtigte Person beim Tod der versicherten Person oder der Bezügerin oder des Bezügers einer Invalidenrente jünger als 45 Jahre alt ist. Die volle Kapitalabfindung entspricht jedoch mindestens dem Todesfallkapital nach Artikel 50.[^105]
+<sup>5</sup> Hat der überlebende Ehegatte oder Lebenspartner oder die überlebende Ehegattin oder Lebenspartnerin das 45. Altersjahr noch nicht vollendet, so wird die Kapitalabfindung um zwei Prozent für jedes ganze oder angebrochene Jahr gekürzt, um das die anspruchsberechtigte Person beim Tod der versicherten Person oder der Bezügerin oder des Bezügers einer Invalidenrente jünger als 45 Jahre alt ist. Die volle Kapitalabfindung entspricht jedoch mindestens dem Todesfallkapital nach Artikel 50.[^120]
 
-###### Art. 46b[^106] Zusätzliches Todesfallkapital
+###### Art. 46b[^121] Zusätzliches Todesfallkapital
 
 Übersteigt das Todesfallkapital nach Artikel 50 das für die Rente nach Artikel 46 Absatz 1 notwendige Deckungskapital, so wird der übersteigende Teil als einmalige Kapitalabfindung an die nach Artikel 44 oder 45 anspruchsberechtigte Person ausbezahlt.
 
@@ -723,15 +726,9 @@ Die jährliche Ehegatten- und die Lebenspartnerrente betragen:
 
 Die Waisenrente beträgt:
 
-- a.
-  beim Tod einer versicherten Person, die das 65. Altersjahr noch nicht erreicht hat:
-  - – einen Sechstel der versicherten Invalidenrente;
-- b.[^107]
-  beim Tod einer Person, die eine Alters- oder Invalidenrente bezieht:
-  - – einen Sechstel der laufenden Rente; bei Scheidung vorbehalten ist Artikel 100 Absatz 6 zweiter Satz;
-- c.
-  beim Tod einer versicherten Person, die das 65. Altersjahr vollendet hat:
-  - – einen Sechstel der im Zeitpunkt des Todes von der versicherten Person erworbenen Altersrente, berechnet auf der Grundlage des Altersguthabens nach Artikel 36.
+- a. beim Tod einer versicherten Person, die das Referenzalter noch nicht erreicht hat: einen Sechstel der versicherten Invalidenrente;
+- b. beim Tod einer Person, die eine Alters- oder Invalidenrente bezieht: einen Sechstel der laufenden Rente; bei Scheidung vorbehalten ist Artikel 100 Absatz 6 zweiter Satz;
+- c. beim Tod einer versicherten Person, die das Referenzalter erreicht hat: einen Sechstel der im Zeitpunkt des Todes von der versicherten Person erworbenen Altersrente, berechnet auf der Grundlage des Altersguthabens nach Artikel 36.[^122]
 
 <sup>2</sup> Vollwaisen erhalten die doppelte Waisenrente.
 
@@ -739,28 +736,29 @@ Die Waisenrente beträgt:
 
 <sup>1</sup>
 
-Stirbt eine versicherte Person und entsteht kein Anspruch nach den Artikeln 44 und 45, so zahlt PUBLICA ein Todesfallkapital aus.[^108] Anspruchsberechtigt sind, unabhängig vom Erbrecht, in nachstehender Reihenfolge:
+Stirbt eine versicherte Person und entsteht kein Anspruch nach den Artikeln 44 Absätze 1 und 2 und 45, so zahlt PUBLICA ein Todesfallkapital aus. Nicht ausgeschlossen ist der Anspruch auf ein Todesfallkapital bei Ausrichtung einer Ehegattenrente an den geschiedenen Ehegatten oder die geschiedene Ehegattin (Art. 44 Abs. 5). Anspruchsberechtigt sind, unabhängig vom Erbrecht, in nachstehender Reihenfolge:[^123]
 
 - a. natürliche Personen, die von der versicherten Person in erheblichem Masse unterstützt worden sind;
-- b.[^109] die Person, die mit der versicherten Person in den letzten fünf Jahren vor dem Tod ununterbrochen eine Lebenspartnerschaft geführt hat oder die für den Unterhalt eines oder mehrerer gemeinsamer Kinder aufkommen muss, sofern die Anspruchsvoraussetzungen nach Artikel 45 Absätze 2 und 3 erfüllt sind;
+- b.[^124] die Person, die mit der versicherten Person in den letzten fünf Jahren vor dem Tod ununterbrochen eine Lebenspartnerschaft geführt hat oder die für den Unterhalt eines oder mehrerer gemeinsamer Kinder aufkommen muss, sofern die Anspruchsvoraussetzungen nach Artikel 45 Absätze 2 und 3 erfüllt sind;
 - c. die Kinder der versicherten Person;
-- d. die Eltern.
+- d. die Eltern;
+- e.[^125] die Geschwister.
 
-<sup>2</sup> Nicht anspruchsberechtigt sind Personen nach Absatz 1 Buchstaben a und b, die von einer anderen Vorsorgeeinrichtung eine Ehegatten- oder Lebenspartnerrente beziehen.[^110]
+<sup>2</sup> Nicht anspruchsberechtigt sind Personen nach Absatz 1 Buchstaben a und b, die von einer anderen Vorsorgeeinrichtung eine Ehegatten- oder Lebenspartnerrente beziehen.[^126]
 
 <sup>3</sup> Das Todesfallkapital steht mehreren Anspruchsberechtigten derselben Begünstigtengruppe zu gleichen Teilen zu.
 
-<sup>4</sup> Werden innerhalb eines Jahres seit dem Tod der versicherten Person keine Ansprüche geltend gemacht, so verfällt das Todesfallkapital dem Vorsorgewerk Bund.[^111]
+<sup>4</sup> Werden innerhalb eines Jahres seit dem Tod der versicherten Person keine Ansprüche geltend gemacht, so verfällt das Todesfallkapital dem Vorsorgewerk Bund.[^127]
 
-###### Art. 50 Höhe des Todesfallkapitals
+###### Art. 50[^128] Höhe des Todesfallkapitals
 
-Das Todesfallkapital entspricht der Hälfte des Altersguthabens im Zeitpunkt des Todes der versicherten Person. Es wird um den Barwert einer allfälligen Waisenrente (Art. 47 und 48) reduziert.[^112]
+Das Todesfallkapital entspricht einer Kapitalabfindung in der Höhe von 100 Prozent des Altersguthabens im Zeitpunkt des Todes der versicherten Person. Das Todesfallkapital wird um den Barwert einer Waisenrente (Art. 47 und 48) und einer Rente an einen geschiedenen Ehegatten oder einer geschiedenen Ehegattin (Art. 44 Abs. 5) reduziert.
 
 ## 3. Abschnitt: Invalidenleistungen
 
 ###### Art. 51 Invalidität
 
-<sup>1</sup> …[^113]
+<sup>1</sup> …[^129]
 
 <sup>2</sup>
 
@@ -772,15 +770,15 @@ Anspruch auf Invalidenleistungen hat die versicherte Person, die:
 
 <sup>3</sup> Arbeitsunfähigkeit ist die durch eine Beeinträchtigung der körperlichen, geistigen oder psychischen Gesundheit bedingte, volle oder teilweise Unfähigkeit, im bisherigen Beruf oder Aufgabenbereich zumutbare Arbeit zu leisten. Bei langer Dauer wird auch die zumutbare Tätigkeit in einem anderen Beruf oder Aufgabenbereich berücksichtigt (Art. 6 ATSG).
 
-<sup>4</sup> Bei Rücktritt vor vollendetem 65. Altersjahr kann der Anspruch auf Invalidenrente nur entstehen, wenn die Arbeitsunfähigkeit, die zur Invalidität geführt hat, vor der Pensionierung eingetreten ist.
+<sup>4</sup> Bei Rücktritt vor Erreichen des Referenzalters kann der Anspruch auf Invalidenrente nur entstehen, wenn die Arbeitsunfähigkeit, die zur Invalidität geführt hat, vor der Pensionierung eingetreten ist.[^130]
 
-###### Art. 52[^114] Beginn des Anspruchs und der Auszahlung
+###### Art. 52[^131] Beginn des Anspruchs und der Auszahlung
 
 <sup>1</sup> Für den Beginn des Anspruchs auf Invalidenleistungen gelten sinngemäss die entsprechenden Bestimmungen des IVG (Art. 26 Abs. 1 BVG).
 
 <sup>2</sup> Die Auszahlung von Invalidenleistungen setzt einen rechtskräftigen Entscheid der IV voraus. Sie beginnt am ersten Tag nach dem Ende des Anspruchs der invaliden Person auf die Lohnfortzahlung durch den Arbeitgeber.
 
-###### Art. 52a[^115] Ende des Anspruchs
+###### Art. 52a[^132] Ende des Anspruchs
 
 <sup>1</sup>
 
@@ -788,11 +786,11 @@ Der Anspruch der rentenbeziehenden Person auf Invalidenleistungen erlischt:
 
 - a. mit dem Tod;
 - b. im Umfang, in dem sie die Erwerbsfähigkeit wieder erlangt, unter Vorbehalt von Artikel 52*b* Absätze 1 und 2; oder
-- c. bei Vollendung des 65. Altersjahres.
+- c. bei Erreichen des Referenzalters.
 
-<sup>2</sup> Nach Vollendung des 65. Altersjahres wird anstelle der Invalidenrente eine Altersrente ausgerichtet. Diese Altersrente kann nicht in Kapitalform bezogen werden.
+<sup>2</sup> Nach Erreichen des Referenzalters wird anstelle der Invalidenrente eine Altersrente ausgerichtet. Diese Altersrente kann nicht in Kapitalform bezogen werden.
 
-###### Art. 52b[^116] Anspruch bei Herabsetzung oder Aufhebung der IV-Rente
+###### Art. 52b[^133] Anspruch bei Herabsetzung oder Aufhebung der IV-Rente
 
 <sup>1</sup> Wird die IV-Rente nach Verminderung des Invaliditätsgrades herabgesetzt oder aufgehoben, so bleibt die rentenbeziehende Person während drei Jahren zu den gleichen Bedingungen versichert, sofern sie vor der Herabsetzung oder der Aufhebung der IV-Rente an Massnahmen zu Wiedereingliederung teilgenommen hat oder die IV-Rente wegen der Wiederaufnahme einer Erwerbstätigkeit oder Erhöhung des Beschäftigungsgrades herabgesetzt oder aufgehoben wurde (Art. 26*a* Abs. 1 BVG).
 
@@ -804,7 +802,7 @@ Der Anspruch der rentenbeziehenden Person auf Invalidenleistungen erlischt:
 
 ###### Art. 53 Befreiung von der Bezahlung der Sparbeiträge und der Risikoprämie
 
-<sup>1</sup> Solange der Anspruch auf Invalidenleistungen besteht, sind die invalide Person und der Arbeitgeber entsprechend dem Rentenanspruch von der Bezahlung der Sparbeiträge nach Artikel 24 und der Risikoprämie nach Artikel 26 befreit.[^117]
+<sup>1</sup> Solange der Anspruch auf Invalidenleistungen besteht, sind die invalide Person und der Arbeitgeber entsprechend dem Rentenanspruch von der Bezahlung der Sparbeiträge nach Artikel 24 und der Risikoprämie nach Artikel 26 befreit.[^134]
 
 <sup>2</sup>
 
@@ -817,13 +815,13 @@ Diese Befreiung:
 
 <sup>1</sup> Das Altersguthaben der invaliden Person wird dem Rentenanspruch entsprechend in einen aktiven und einen passiven Teil aufgeteilt.
 
-<sup>2</sup> In dem Umfang, in welchem die versicherte Person eine Invalidenrente erhält, wird der passive Teil ihres Altersguthabens durch diejenigen jährlichen Altersgutschriften geäufnet, die sich ergeben würden, wenn sie nicht invalid geworden wäre; massgebend dabei ist der versicherte Verdienst bei Eintritt der Arbeitsunfähigkeit, die zur Invalidität geführt hat. Allfällige Teuerungsausgleiche bis zum Beginn des Anspruchs auf die Invalidenrente werden nicht berücksichtigt.[^118]
+<sup>2</sup> In dem Umfang, in welchem die versicherte Person eine Invalidenrente erhält, wird der passive Teil ihres Altersguthabens durch diejenigen jährlichen Altersgutschriften geäufnet, die sich ergeben würden, wenn sie nicht invalid geworden wäre; massgebend dabei ist der versicherte Verdienst bei Eintritt der Arbeitsunfähigkeit, die zur Invalidität geführt hat. Allfällige Teuerungsausgleiche bis zum Beginn des Anspruchs auf die Invalidenrente werden nicht berücksichtigt.[^135]
 
 <sup>3</sup> Für die Berechnung der Altersrente gilt Artikel 39 sinngemäss.
 
-<sup>4</sup> Im Fall einer Wiedereingliederung entspricht die Austrittsleistung demjenigen Teil des gemäss Absatz 2 gebildeten Altersguthabens, der durch das Ende des Anspruchs auf die Invalidenrente wieder aktiv wird; bei Scheidung vorbehalten ist Artikel 100 Absatz 3 erster Satz.[^119]
+<sup>4</sup> Im Fall einer Wiedereingliederung entspricht die Austrittsleistung demjenigen Teil des gemäss Absatz 2 gebildeten Altersguthabens, der durch das Ende des Anspruchs auf die Invalidenrente wieder aktiv wird; bei Scheidung vorbehalten ist Artikel 100 Absatz 3 erster Satz.[^136]
 
-###### Art. 55[^120] Behandlung eines Sondersparguthabens bei Invalidität
+###### Art. 55[^137] Behandlung eines Sondersparguthabens bei Invalidität
 
 <sup>1</sup>
 
@@ -836,29 +834,42 @@ Bei Teilinvalidität kann die anspruchsberechtigte Person ein Sondersparguthaben
 
 <sup>3</sup> Im Todesfall wird ein Sondersparguthaben gemäss Artikel 43 Absatz 2 ausbezahlt.
 
-###### Art. 56 Umfang des Anspruchs auf eine Invalidenrente
+###### Art. 56[^138] Umfang des Anspruchs auf eine Invalidenrente
 
-Die invalide Person hat Anspruch auf:
+<sup>1</sup> Der Umfang der Invalidenrente ist abhängig vom Invaliditätsgrad im Sinne des IVG[^139] und entspricht einem prozentualen Anteil der ganzen Invalidenrente:
 
-- a. eine Viertelsrente bei einer Invalidität im Sinne des IVG von mindestens 40 Prozent;
-- b. eine halbe Rente bei einer Invalidität im Sinne des IVG von mindestens 50 Prozent;
-- c. eine Dreiviertelsrente bei einer Invalidität im Sinne des IVG von mindestens 60 Prozent;
-- d. eine ganze Invalidenrente bei einer Invalidität im Sinne des IVG von mindestens 70 Prozent.
+| Invaliditätsgrad im Sinne des IVG | Umfang der Invalidenrente |
+|---|---|
+| 0–39 % | 0,0 % |
+| 40 % | 25,0 % |
+| 41 % | 27,5 % |
+| 42 % | 30,0% |
+| 43 % | 32,5 % |
+| 44 % | 35,0 % |
+| 45 % | 37,5 % |
+| 46 % | 40,0 % |
+| 47 % | 42,5 % |
+| 48 % | 45,0 % |
+| 49 % | 47,5 % |
+| 50–69 % | entspricht dem Invaliditätsgrad 50–69 % |
+| 70–100 % | 100,0 % |
+
+<sup>2</sup> Die Anpassung des Umfangs der Invalidenrente setzt eine Änderung des Invaliditätsgrades im Sinne des IVG von mindestens 5 Prozentpunkten voraus (Art. 17 Abs. 1 Bst. a ATSG[^140]); vorbehalten ist Artikel 52*b* Absätze 1 und 2.
 
 ###### Art. 57 Berechnung der Invalidenrente
 
 <sup>1</sup>
 
-Die Invalidenleistungen werden nach dem für das ordentliche AHV-Alter geltenden Umwandlungssatz (Anhang 3) berechnet. Als Altersguthaben werden dabei, bei Scheidung unter Vorbehalt von Artikel 100 Absatz 3, angerechnet:[^121]
+Die Invalidenleistungen werden nach dem für das Referenzalter[^141] geltenden Umwandlungssatz (Anhang 3) berechnet. Als Altersguthaben werden dabei, bei Scheidung unter Vorbehalt von Artikel 100 Absatz 3, angerechnet:[^142]
 
 - a. das Altersguthaben nach Artikel 36, das die versicherte Person bis zum Beginn des Anspruchs auf die Invalidenleistung erworben hat; und
-- b. die Summe der Altersgutschriften nach Artikel 24 ab Beginn des Anspruchs auf die Invalidenleistung bis zur Vollendung des 65. Altersjahres. Massgebend für die Höhe der Altersgutschriften ist der versicherte Verdienst bei Eintritt der Arbeitsunfähigkeit, die zur Invalidität geführt hat. Allfällige Teuerungsausgleiche bis zum Beginn des Anspruchs auf eine Invalidenrente werden nicht berücksichtigt.[^122]
+- b. die Summe der Altersgutschriften nach Artikel 24 ab Beginn des Anspruchs auf die Invalidenleistung bis zur Erreichen des Referenzalters. Massgebend für die Höhe der Altersgutschriften ist der versicherte Verdienst bei Eintritt der Arbeitsunfähigkeit, die zur Invalidität geführt hat. Allfällige Teuerungsausgleiche bis zum Beginn des Anspruchs auf eine Invalidenrente werden nicht berücksichtigt.[^143]
 
-<sup>2</sup> Das Altersguthaben und die Altersgutschriften werden zu zwei Prozent verzinst. Der Artikel 36*b*Absätze 1 und 2 wird angewendet.[^123]
+<sup>2</sup> Das Altersguthaben und die Altersgutschriften werden zu zwei Prozent verzinst. Der Artikel 36*b*Absätze 1 und 2 wird angewendet.[^144]
 
-<sup>3</sup> Bei der Berechnung des Altersguthabens nach Absatz 1 nicht berücksichtigt werden Einkäufe, die nach Eintritt der Arbeitsunfähigkeit getätigt werden, die zur Invalidität geführt hat. Diese Einkäufe werden zurückerstattet.[^124]
+<sup>3</sup> Bei der Berechnung des Altersguthabens nach Absatz 1 nicht berücksichtigt werden Einkäufe, die nach Eintritt der Arbeitsunfähigkeit getätigt werden, die zur Invalidität geführt hat. Diese Einkäufe werden zurückerstattet.[^145]
 
-<sup>4</sup> Die Invalidenleistung darf 60 Prozent des versicherten Verdienstes bei Eintritt der Arbeitsunfähigkeit, die zur Invalidität geführt hat, nicht übersteigen. Allfällige Teuerungsausgleiche bis zum Beginn des Anspruchs auf eine Invalidenrente werden nicht berücksichtigt.[^125]
+<sup>4</sup> Die Invalidenleistung darf 60 Prozent des versicherten Verdienstes bei Eintritt der Arbeitsunfähigkeit, die zur Invalidität geführt hat, nicht übersteigen. Allfällige Teuerungsausgleiche bis zum Beginn des Anspruchs auf eine Invalidenrente werden nicht berücksichtigt.[^146]
 
 <sup>5</sup> Entsteht der Anspruch auf eine Invalidenrente während eines unbezahlten oder teilweise bezahlten Urlaubs, ist für die Berechnung der Invalidenrente der letzte versicherte Verdienst vor Beginn des Urlaubs massgebend.
 
@@ -870,15 +881,15 @@ Die Invalidenleistungen werden nach dem für das ordentliche AHV-Alter geltenden
 
 <sup>2</sup> Für Kinder, die nach Vollendung des 18. Altersjahres in Ausbildung sind, ist jährlich und unaufgefordert ein Ausbildungsnachweis zu erbringen. Ohne diesen Nachweis wird die Auszahlung der Invaliden-Kinderrente eingestellt.
 
-###### Art. 59[^126] Höhe der Invaliden-Kinderrente
+###### Art. 59[^147] Höhe der Invaliden-Kinderrente
 
 Die Invaliden-Kinderrente beträgt einen Sechstel der Invalidenrente; bei Scheidung vorbehalten ist Artikel 100 Absatz 6 erster Satz.
 
-# 7. Kapitel: Überbrückungsrente und Sozialplan[^127]
+# 7. Kapitel: Überbrückungsrente und Sozialplan[^148]
 
 ###### Art. 60 Anspruch
 
-<sup>1</sup> Bezügerinnen und Bezüger einer Altersrente haben vom Beginn des Bezugs der Altersrente bis zum ordentlichen AHV-Alter Anspruch auf eine Überbrückungsrente, die dem Grad der Pensionierung entspricht.[^128]
+<sup>1</sup> Bezügerinnen und Bezüger einer Altersrente haben vom Beginn des Bezugs der Altersrente bis zum Referenzalter Anspruch auf eine Überbrückungsrente, die dem Grad der Pensionierung entspricht.[^149]
 
 <sup>2</sup> Die versicherte Person muss PUBLICA spätestens drei Monate vor dem Beginn des Bezugs der Altersrente mitteilen, ob sie eine ganze, eine halbe oder keine Überbrückungsrente beziehen will.
 
@@ -886,17 +897,17 @@ Die Invaliden-Kinderrente beträgt einen Sechstel der Invalidenrente; bei Scheid
 
 <sup>4</sup>
 
-Die versicherte Person teilt PUBLICA spätestens drei Monate vor dem Bezug der Überbrückungsrente mit, nach welchem der folgenden Berechnungsgrundsätze sie ihren Anteil finanzieren will:[^129]
+Die versicherte Person teilt PUBLICA spätestens drei Monate vor dem Bezug der Überbrückungsrente mit, nach welchem der folgenden Berechnungsgrundsätze sie ihren Anteil finanzieren will:[^150]
 
-- a. mit einer sofort beginnenden lebenslänglichen Kürzung der Altersrente, auf die sie gemäss Artikel 39 Anspruch hat (Anhang 4, Ziffer I, Tabelle 1 oder 2);
+- a.[^151] mit einer sofort beginnenden lebenslänglichen Kürzung der Altersrente, auf die sie gemäss Artikel 39 Anspruch hat (Anhang 4, Ziffer I);
 - b. mit einem Auskauf der Kürzung nach Buchstabe a (Anhang 4, Ziffer II); oder
-- c. mit einer bei Erreichen des AHV-Alters beginnenden lebenslänglichen Kürzung der Altersrente und der damit verbundenen Leistungen, auf die sie gemäss Artikel 39 Anspruch hat (Anhang 5, Ziffer I, Tabelle 1 oder 2).[^130]
+- c.[^152] mit einer bei Erreichen des Referenzalters beginnenden lebenslänglichen Kürzung der Altersrente und der damit verbundenen Leistungen, auf die sie gemäss Artikel 39 Anspruch hat (Anhang 5, Ziffer I).[^153]
 
-<sup>4bis</sup> Trifft die Mitteilung der versicherten Person weniger als drei Monate vor dem Bezug der Überbrückungsrente bei PUBLICA ein, so werden ihr die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt.[^131]
+<sup>4bis</sup> Trifft die Mitteilung der versicherten Person weniger als drei Monate vor dem Bezug der Überbrückungsrente bei PUBLICA ein, so werden ihr die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt.[^154]
 
-<sup>5</sup> Stirbt die rentenbeziehende Person, die sich für die Finanzierung nach Absatz 4 Buchstabe c entschieden hatte, vor Erreichen des AHV-Alters, so werden die Hinterlassenenleistungen versicherungstechnisch gekürzt (Anhang 5, Ziffer II).[^132]
+<sup>5</sup> Stirbt die rentenbeziehende Person, die sich für die Finanzierung nach Absatz 4 Buchstabe c entschieden hatte, vor Erreichen des Referenzalters[^155], so werden die Hinterlassenenleistungen versicherungstechnisch gekürzt (Anhang 5, Ziffer II).[^156]
 
-<sup>6</sup> Wer die Altersrente als Kapital bezieht, kann die Überbrückungsrente nur beanspruchen, wenn er oder sie die Kürzung nach Absatz 4 Buchstabe b auskauft.[^133]
+<sup>6</sup> Wer die Altersrente als Kapital bezieht, kann die Überbrückungsrente nur beanspruchen, wenn er oder sie die Kürzung nach Absatz 4 Buchstabe b auskauft.[^157]
 
 ###### Art. 61 Höhe der Überbrückungsrente
 
@@ -904,9 +915,9 @@ Die versicherte Person teilt PUBLICA spätestens drei Monate vor dem Bezug der �
 
 <sup>2</sup> Die Arbeitgeber melden PUBLICA den durchschnittlichen Beschäftigungsgrad drei Monate vor dem altersbedingten Austritt der versicherten Person.
 
-###### Art. 62 und 63[^134]
+###### Art. 62 und 63[^158]
 
-###### Art. 64[^135] Sozialplanleistungen[^136]
+###### Art. 64[^159] Sozialplanleistungen[^160]
 
 <sup>1</sup> Wird das Arbeitsverhältnis einer versicherten Person gemäss den arbeitsrechtlichen Bestimmungen nach Sozialplan beendet, so entsteht ein Anspruch auf eine lebenslängliche Altersrente und eine vom Arbeitgeber vollständig finanzierte Überbrückungsrente gemäss Artikel 61.
 
@@ -914,14 +925,15 @@ Die versicherte Person teilt PUBLICA spätestens drei Monate vor dem Bezug der �
 
 Hat die versicherte Person bei Beginn des Anspruchs auf Altersleistungen das 60., aber noch nicht das 63. Altersjahr vollendet, so erhält sie die Altersrente, die ihr im Falle der Pensionierung bei Vollendung des 63. Altersjahres zustünde. Als Altersguthaben werden angerechnet:
 
-- a. das Altersguthaben nach Artikel 36, das die versicherte Person bis zum Beginn des Anspruchs auf Altersleistungen erworben hat; und
-- b. die Summe der Altersgutschriften nach Artikel 24 ab Beginn des Anspruchs auf Altersleistungen bis zur Vollendung des 63. Altersjahres; massgebend für die Höhe der Altersgutschriften ist der versicherte Verdienst unmittelbar vor Beginn des Anspruchs auf Altersleistungen.
+- a. das Altersguthaben nach Artikel 36, das die versicherte Person bis zum Beginn des Anspruchs auf Altersleistungen erworben hat;
+- b. die Summe der Altersgutschriften nach Artikel 24 ab Beginn des Anspruchs auf Altersleistungen bis zur Vollendung des 63. Altersjahres; massgebend für die Höhe der Altersgutschriften ist der versicherte Verdienst unmittelbar vor Beginn des Anspruchs auf Altersleistungen; und
+- c.[^161] der Zins von zwei Prozent pro Jahr für die Zeit vom Beginn des Anspruchs auf Altersleistungen bis zur Vollendung des 63. Altersjahres; Artikel 36*b* Ab-sätze 1 und 2 gilt sinngemäss.
 
 <sup>3</sup> Hat die versicherte Person bei Beginn des Anspruchs auf Altersleistungen das 63. Altersjahr vollendet, so erhält sie die Altersrente nach Artikel 39.
 
 <sup>4</sup> Ein Sondersparguthaben kann zur Erhöhung der nach Absatz 2 und 3 festgelegten Altersrente verwendet werden. Das Altersguthaben und ein Sondersparguthaben können in Anwendung von Artikel 40 als einmalige Kapitalabfindung bezogen werden.
 
-<sup>5</sup> Der Arbeitgeber überweist PUBLICA das für die Finanzierung der Altersrente nach Absatz 2 und der Überbrückungsrente notwendige Deckungskapital.[^137]
+<sup>5</sup> Der Arbeitgeber überweist PUBLICA das für die Finanzierung der Altersrente nach Absatz 2 und der Überbrückungsrente notwendige Deckungskapital.[^162]
 
 # 8. Kapitel: Gemeinsame Bestimmungen zu den Leistungen
 
@@ -939,7 +951,7 @@ PUBLICA richtet anstelle von Renten immer dann eine nach den versicherungstechni
 
 - a. die Altersrente weniger als 10 Prozent oder die Alters-Kinderrente weniger als zwei Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt;
 - b. die Ehegatten- oder die Lebenspartnerrente weniger als 6 Prozent oder die Waisenrente weniger als zwei Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt;
-- c.[^138] die Invalidenrente weniger als 10 Prozent oder die Invaliden-Kinderrente weniger als 2 Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt.
+- c.[^163] die Invalidenrente weniger als 10 Prozent oder die Invaliden-Kinderrente weniger als 2 Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt.
 
 <sup>2</sup> Mit der Kapitalauszahlung erlöschen alle weiteren Ansprüche der versicherten Person oder ihrer Hinterlassenen gegenüber PUBLICA, insbesondere auf allfällige künftige gesetzliche oder freiwillige Anpassungen an die Preisentwicklung sowie auf Alters-Kinderrente oder Invaliden-Kinderrente.
 
@@ -971,11 +983,11 @@ Wird PUBLICA vorleistungspflichtig, weil die für die Leistungserbringung zustä
 
 <sup>1</sup> Stellt sich nachträglich heraus, dass eine Leistung unrichtig festgesetzt worden ist, nimmt PUBLICA die Berichtigung vor.
 
-<sup>2</sup> Hat PUBLICA zu tiefe Rentenleistungen erbracht, so leistet sie die infolge Berichtigung erforderliche Nachzahlung unverzüglich ohne Zins. Wird PUBLICA in Verzug gesetzt, so bezahlt sie Verzugszinsen nach Anhang 1.[^139]
+<sup>2</sup> Hat PUBLICA zu tiefe Rentenleistungen erbracht, so leistet sie die infolge Berichtigung erforderliche Nachzahlung unverzüglich ohne Zins. Wird PUBLICA in Verzug gesetzt, so bezahlt sie Verzugszinsen nach Anhang 1.[^164]
 
 ###### Art. 72 Rückerstattung von zu Unrecht bezogenen Leistungen
 
-<sup>1</sup> Wer eine Leistung von PUBLICA entgegennimmt, auf die er oder sie keinen Anspruch hat, muss sie samt Zinsen (Anhang 1 Ziff. 4) zurückerstatten.[^140]
+<sup>1</sup> Wer eine Leistung von PUBLICA entgegennimmt, auf die er oder sie keinen Anspruch hat, muss sie samt Zinsen (Anhang 1 Ziff. 4) zurückerstatten.[^165]
 
 <sup>2</sup> In Härtefällen oder aus verwaltungsökonomischen Gründen kann PUBLICA auf die Rückforderung von Leistungen ganz oder teilweise verzichten. Die Kassenkommission regelt die Einzelheiten in einem Härtefallreglement.
 
@@ -1001,11 +1013,11 @@ Die Alters-, Hinterlassenen- und Invalidenrenten werden im Rahmen der finanziell
 
 <sup>2</sup> In Härtefällen kann die Kürzung der Leistungen ganz oder teilweise unterbleiben. Die Kassenkommission regelt die Einzelheiten in einem Härtefallreglement.
 
-###### Art. 77[^141] Überentschädigung
+###### Art. 77[^166] Überentschädigung
 
 <sup>1</sup> Für die Überentschädigungsberechnung sind die Artikel 34a BVG sowie 24, 24*a* und 25 BVV 2 anwendbar. Abweichend von Artikel 34a Absatz 1 BVG dürfen die Hinterlassenen-, Invaliden- und Berufsinvalidenleistungen von PUBLICA zusammen mit anderen Leistungen gleicher Art und Zweckbestimmung sowie weiteren anrechenbaren Einkünften 100 Prozent des mutmasslich entgangenen Verdienstes nicht übersteigen.
 
-<sup>2</sup> Wird nach Vollendung des 65. Altersjahres anstelle der Invaliden- oder Berufsinvalidenrente eine Altersrente ausgerichtet, so wird diese wie eine Invaliden- oder Berufsinvalidenrente behandelt.
+<sup>2</sup> Wird nach Erreichen des Referenzalters anstelle der Invaliden- oder Berufsinvalidenrente eine Altersrente ausgerichtet, so wird diese wie eine Invaliden- oder Berufsinvalidenrente behandelt.
 
 <sup>3</sup> Zu den anrechenbaren Einkünften im Sinne von Absatz 1 zählt auch der nach Artikel 43 Absatz 2 oder nach Artikel 55 Absatz 1 Buchstabe b oder 2 als einmalige Kapitalabfindung bezogene Teil des Sondersparguthabens, der den zusätzlichen Sparbeiträgen des Arbeitgebers nach Artikel 36*a*Absatz 2 Buchstabe a<sup>bis</sup> und der einmaligen Gutschrift nach Artikel 36*a* Absatz 2 Buchstabe a<sup>ter</sup> entspricht.
 
@@ -1029,7 +1041,7 @@ Gegenüber einer Drittperson, die für den Versicherungsfall haftet, tritt PUBLI
 
 ###### Art. 80 Anspruch bei Beendigung des Arbeitsverhältnisses<br>vor dem 1. Januar nach Vollendung des 21. Altersjahres
 
-Endet das Arbeitsverhältnis einer versicherten Person vor dem 1. Januar nach Vollendung des 21. Altersjahres, so entsteht kein Anspruch auf eine Austrittsleistung, es sei denn, die versicherte Person habe eine Austrittsleistung in PUBLICA eingebracht. In diesem Fall hat sie Anspruch auf die eingebrachte Austrittsleistung, einschliesslich Zins (Anhang 1 Ziff. 5).[^142]
+Endet das Arbeitsverhältnis einer versicherten Person vor dem 1. Januar nach Vollendung des 21. Altersjahres, so entsteht kein Anspruch auf eine Austrittsleistung, es sei denn, die versicherte Person habe eine Austrittsleistung in PUBLICA eingebracht. In diesem Fall hat sie Anspruch auf die eingebrachte Austrittsleistung, einschliesslich Zins (Anhang 1 Ziff. 5).[^167]
 
 ###### Art. 81 Anspruch bei vollständiger Beendigung des Arbeitsverhältnisses <br>vor Vollendung des 60. Altersjahres
 
@@ -1037,7 +1049,7 @@ Endet das Arbeitsverhältnis einer versicherten Person vor dem 1. Januar nach Vo
 
 <sup>2</sup> Bei einer teilinvaliden Person beschränkt sich der Anspruch auf Austrittsleistung auf den aktiven Teil der Versicherung.
 
-###### Art. 81a[^143] Anspruch am Ende der Versicherung nach Artikel 18d
+###### Art. 81a[^168] Anspruch am Ende der Versicherung nach Artikel 18d
 
 Endet die Versicherung, ohne dass ein Vorsorgefall eintritt, so richtet sich der Anspruch auf die Austrittsleistung nach Artikel 18*d* Absätze 8 und 9.
 
@@ -1051,9 +1063,9 @@ Endet die Versicherung, ohne dass ein Vorsorgefall eintritt, so richtet sich der
 
 <sup>4</sup> Bleibt die Mitteilung der versicherten Person aus, so überweist PUBLICA die Austrittsleistung frühestens nach Ablauf von 6 Monaten und spätestens nach zwei Jahren an die Stiftung Auffangeinrichtung.
 
-<sup>5</sup> Die Verzinsung der Austrittsleistung richtet sich nach Artikel 2 Absätze 3 und 4 FZG (Anhang 1 Ziff. 6).[^144]
+<sup>5</sup> Die Verzinsung der Austrittsleistung richtet sich nach Artikel 2 Absätze 3 und 4 FZG (Anhang 1 Ziff. 6).[^169]
 
-<sup>6</sup> Reduziert eine versicherte Person ihren Beschäftigungsgrad, ohne dass ein Vorsorgefall eintritt, so verbleibt das ganze bis zu diesem Zeitpunkt angesparte Altersguthaben bei PUBLICA. Die versicherte Person kann jedoch innert drei Monaten nach der Reduktion des Beschäftigungsgrades die Überweisung des dem Umfang dieser Reduktion entsprechenden Anteils des Altersguthabens schriftlich geltend machen. Für die Überweisung dieses Anteils gelten die Absätze 1 und 3 sinngemäss. Vorbehalten bleibt die Weiterführung der Vorsorge nach Artikel 18*c* für versicherte Personen, die das 58. Altersjahr vollendet und das 60. Altersjahr noch nicht vollendet haben. Bei Reduktionen des Beschäftigungsgrades nach dem vollendeten 60. Altersjahr gilt Artikel 84*a*.[^145]
+<sup>6</sup> Reduziert eine versicherte Person ihren Beschäftigungsgrad, ohne dass ein Vorsorgefall eintritt, so verbleibt das ganze bis zu diesem Zeitpunkt angesparte Altersguthaben bei PUBLICA. Die versicherte Person kann jedoch innert drei Monaten nach der Reduktion des Beschäftigungsgrades die Überweisung des dem Umfang dieser Reduktion entsprechenden Anteils des Altersguthabens schriftlich geltend machen. Für die Überweisung dieses Anteils gelten die Absätze 1 und 3 sinngemäss. Vorbehalten bleibt die Weiterführung der Vorsorge nach Artikel 18*c* für versicherte Personen, die das 58. Altersjahr vollendet und das 60. Altersjahr noch nicht vollendet haben. Bei Reduktionen des Beschäftigungsgrades nach dem vollendeten 60. Altersjahr gilt Artikel 84*a*.[^170]
 
 ###### Art. 83 Barauszahlung
 
@@ -1062,7 +1074,7 @@ Endet die Versicherung, ohne dass ein Vorsorgefall eintritt, so richtet sich der
 Die versicherte Person kann die Barauszahlung der Austrittsleistung verlangen, wenn:
 
 - a. sie die Schweiz endgültig verlässt und sich nicht im Fürstentum Liechtenstein niederlässt; Absatz 4 bleibt vorbehalten;
-- b.[^146] sie in der Schweiz eine selbstständige Erwerbstätigkeit aufnimmt und der obligatorischen beruflichen Vorsorge nicht mehr untersteht; oder
+- b.[^171] sie in der Schweiz eine selbstständige Erwerbstätigkeit aufnimmt und der obligatorischen beruflichen Vorsorge nicht mehr untersteht; oder
 - c. die Austrittsleistung weniger als dem von ihr entrichteten Jahresbeitrag entspricht.
 
 <sup>2</sup>
@@ -1076,13 +1088,13 @@ Die versicherte Person hat den Nachweis für das Bestehen eines Barauszahlungsgr
 
 <sup>4</sup> Verlegt die versicherte Person ihren Wohnsitz in einen Mitgliedstaat der Europäischen Union, nach Island oder nach Norwegen und untersteht sie in diesem Staat weiterhin der obligatorischen Versicherung für das Alter und gegen die Risiken Tod und Invalidität, so kann sie die Barauszahlung im Umfang des bis zum Austritt aus PUBLICA erworbenen Altersguthabens nach Artikel 15 BVG nicht verlangen.
 
-<sup>5</sup> …[^147]
+<sup>5</sup> …[^172]
 
 <sup>6</sup> Bei verheirateten versicherten Personen setzt die Barauszahlung der Austrittsleistung die schriftliche Zustimmung des Ehegatten oder der Ehegattin mittels beglaubigter Unterschrift voraus. Statt die Unterschrift beglaubigen zu lassen, kann der Ehegatte oder die Ehegattin bei PUBLICA die Zustimmungserklärung persönlich unter Vorlage eines amtlichen Personalausweises unterschreiben.
 
 <sup>7</sup> Hat die versicherte Person zur Verbesserung ihres Vorsorgeschutzes innerhalb der letzten drei Jahre vor der Barauszahlung einen Einkauf geleistet, bleiben allfällige gesetzliche Auszahlungsbeschränkungen vorbehalten.
 
-###### Art. 84 Anspruch bei ganzer oder teilweiser Beendigung des <br>Arbeitsverhältnisses nach Vollendung des 60. Altersjahres[^148]
+###### Art. 84 Anspruch bei ganzer oder teilweiser Beendigung des <br>Arbeitsverhältnisses nach Vollendung des 60. Altersjahres[^173]
 
 <sup>1</sup>
 
@@ -1090,20 +1102,20 @@ Wird das Arbeitsverhältnis einer versicherten Person nach Vollendung des 60. Al
 
 - a. der Überweisung der Austrittsleistung an die Vorsorgeeinrichtung des neuen Arbeitgebers;
 - b. dem Bezug von Altersleistungen; oder
-- c.[^149] der Überweisung der Austrittsleistung an eine Freizügigkeitseinrichtung, wenn sie als arbeitslos gemeldet ist.
+- c.[^174] der Überweisung der Austrittsleistung an eine Freizügigkeitseinrichtung, wenn sie als arbeitslos gemeldet ist.
 
-<sup>2</sup> Versicherte Personen, die das 65. Altersjahr vollendet haben, können die Überweisung der Austrittsleistung nach Absatz 1 Buchstabe a nur verlangen, wenn sie nach dem Reglement der Vorsorgeeinrichtung des neuen Arbeitgebers in die Versicherung aufgenommen werden und ihre Vorsorge nach Artikel 33*b* BVG weiterführen.[^150]
+<sup>2</sup> Versicherte Personen, die das Referenzalter erreicht haben, können die Überweisung der Austrittsleistung nach Absatz 1 Buchstabe a nur verlangen, wenn sie nach dem Reglement der Vorsorgeeinrichtung des neuen Arbeitgebers in die Versicherung aufgenommen werden und ihre Vorsorge nach Artikel 33*b* BVG[^175] weiterführen oder den Bezug der Altersleistung nach Artikel 13*b* BVG aufschieben.[^176]
 
-###### Art. 84a[^151] Anspruch bei Reduktion des massgebenden Jahreslohnes nach Vollendung des 60. Altersjahres
+###### Art. 84a[^177] Anspruch bei Reduktion des massgebenden Jahreslohnes nach Vollendung des 60. Altersjahres
 
-Reduziert sich der massgebende Jahreslohn einer versicherten Person nach Vollendung des 60. Altersjahres aus anderen Gründen als infolge Invalidität, so kann sie zusätzlich zu den Möglichkeiten nach Artikel 84 wählen zwischen:[^152]
+Reduziert sich der massgebende Jahreslohn einer versicherten Person nach Vollendung des 60. Altersjahres aus anderen Gründen als infolge Invalidität, so kann sie zusätzlich zu den Möglichkeiten nach Artikel 84 wählen zwischen:[^178]
 
 - a. dem Belassen des bis zu diesem Zeitpunkt angesparten Altersguthabens bei PUBLICA;
-- b.[^153] der Weiterführung der Vorsorge gemäss den Voraussetzungen von Artikel 18*c*.
+- b.[^179] der Weiterführung der Vorsorge gemäss den Voraussetzungen von Artikel 18*c*.
 
 ###### Art. 85 Berechnung
 
-<sup>1</sup> Die Austrittsleistung wird aufgrund von Artikel 15 FZG (Ansprüche im Beitragsprimat) berechnet und entspricht der Summe des im Zeitpunkt der Beendigung des Arbeitsverhältnisses vorhandenen Altersguthabens nach Artikel 36 und eines Sondersparguthabens nach Artikel 36*a*. In jedem Fall besteht jedoch mindestens Anspruch auf die Austrittsleistung nach Artikel 17 FZG beziehungsweise auf das Altersguthaben nach Artikel 15 BVG, wenn dieses die Austrittsleistung nach Artikel 17 FZG übersteigt.[^154]
+<sup>1</sup> Die Austrittsleistung wird aufgrund von Artikel 15 FZG (Ansprüche im Beitragsprimat) berechnet und entspricht der Summe des im Zeitpunkt der Beendigung des Arbeitsverhältnisses vorhandenen Altersguthabens nach Artikel 36 und eines Sondersparguthabens nach Artikel 36*a*. In jedem Fall besteht jedoch mindestens Anspruch auf die Austrittsleistung nach Artikel 17 FZG beziehungsweise auf das Altersguthaben nach Artikel 15 BVG, wenn dieses die Austrittsleistung nach Artikel 17 FZG übersteigt.[^180]
 
 <sup>2</sup>
 
@@ -1111,19 +1123,19 @@ Der Mindestbetrag nach Artikel 17 FZG setzt sich unter Abzug von Vorbezügen fü
 
 - a. von der versicherten Person eingebrachten Austrittsleistungen und geleisteten Einkäufe, beides samt Zinsen;
 - b. während der Beitragsdauer von der versicherten Person geleisteten Sparbeiträge (Art. 24 und 25) samt einem Zuschlag von 4 Prozent pro Altersjahr ab dem 20. Altersjahr, höchstens aber von 100 Prozent; vorbehalten ist Absatz 5;
-- c. allfälligen vom Arbeitgeber geleisteten Einkäufe nach Artikel 87, samt Zinsen.[^155]
+- c. allfälligen vom Arbeitgeber geleisteten Einkäufe nach Artikel 87, samt Zinsen.[^181]
 
-<sup>3</sup> Der Zinssatz für die Verzinsung nach Absatz 2 richtet sich nach dem FZG. Während der Dauer einer Unterdeckung kann er auf den Zinssatz, mit dem die Altersguthaben verzinst werden, herabgesetzt werden.[^156]
+<sup>3</sup> Der Zinssatz für die Verzinsung nach Absatz 2 richtet sich nach dem FZG. Während der Dauer einer Unterdeckung kann er auf den Zinssatz, mit dem die Altersguthaben verzinst werden, herabgesetzt werden.[^182]
 
-<sup>4</sup> Die allenfalls zur Behebung einer Unterdeckung erhobenen Beiträge (Art. 34) werden nicht angerechnet (Art. 17 Abs. 2 Bst. f FZG). …[^157]
+<sup>4</sup> Die allenfalls zur Behebung einer Unterdeckung erhobenen Beiträge (Art. 34) werden nicht angerechnet (Art. 17 Abs. 2 Bst. f FZG). …[^183]
 
-<sup>5</sup> Für Sparbeiträge, welche die versicherte Person bei unbezahltem Urlaub nach Artikel 18*a,* Weiterführung der Vorsorge nach Artikel 18*c* oder Weiterführung der Versicherung nach Artikel 18*d* anstelle des Arbeitgebers geleistet hat, wird kein Zuschlag nach Absatz 2 Buchstabe b berechnet.[^158]
+<sup>5</sup> Für Sparbeiträge, welche die versicherte Person bei unbezahltem Urlaub nach Artikel 18*a,* Weiterführung der Vorsorge nach Artikel 18*c* oder Weiterführung der Versicherung nach Artikel 18*d* anstelle des Arbeitgebers geleistet hat, wird kein Zuschlag nach Absatz 2 Buchstabe b berechnet.[^184]
 
-<sup>6</sup> …[^159]
+<sup>6</sup> …[^185]
 
 ###### Art. 86 Berichtigung von Austrittsleistungen
 
-Hat PUBLICA eine zu tiefe Austrittsleistung erbracht, so richtet sich der Zins auf der Nachzahlung nach Artikel 7 FZV (Anhang 1 Ziff. 7).[^160]
+Hat PUBLICA eine zu tiefe Austrittsleistung erbracht, so richtet sich der Zins auf der Nachzahlung nach Artikel 7 FZV (Anhang 1 Ziff. 7).[^186]
 
 ###### Art. 87 Beteiligung des Arbeitgebers am Einkauf
 
@@ -1136,14 +1148,19 @@ Hat PUBLICA eine zu tiefe Austrittsleistung erbracht, so richtet sich der Zins a
 Die versicherte Person und die neue Vorsorgeeinrichtung beziehungsweise die Freizügigkeitseinrichtung oder die Stiftung Auffangeinrichtung erhalten von PUBLICA im Freizügigkeitsfall folgende Informationen:
 
 - a. die Höhe des Altersguthabens gemäss Artikel 36;
-- b. die Höhe des Mindestbetrags gemäss Artikel 85 Absatz 2 (Art. 17 FZG);
+- b.[^187] die Höhe des Mindestbetrags gemäss Artikel 85 Absatz 2 (Art. 17 FZG[^188]);
 - c. die Höhe des Altersguthabens gemäss Artikel 15 BVG;
-- d.[^161] …
-- e.[^162] Informationen betreffend Vorbezüge für die Wohneigentumsförderung gemäss den Artikeln 91–98;
+- d.[^189] …
+- e.[^190] Informationen betreffend Vorbezüge für die Wohneigentumsförderung gemäss den Artikeln 91–98;
 - f. Informationen betreffend die Verpfändung des Anspruchs auf Vorsorgeleistungen gemäss den Artikeln 91 und 94;
-- g.[^163] gegebenenfalls die Höhe des Altersguthabens bei Vollendung des 50. Altersjahres;
+- g.[^191] gegebenenfalls die Höhe des Altersguthabens bei Vollendung des 50. Altersjahres;
 - h. gegebenenfalls die Höhe des Altersguthabens bei Heirat beziehungsweise am 1. Januar 1995;
-- i.[^164] Informationen betreffend Beträge, die nach Artikel 100 Absatz 2 infolge Scheidung übertragen worden sind.
+- i.[^192] Informationen betreffend Beträge, die nach Artikel 100 Absatz 2 infolge Scheidung übertragen worden sind;
+- j.[^193]
+  bei der versicherten Person, die eine Altersleistung bezieht oder bezogen hat oder eine Rente infolge Teilinvalidität bezieht, die Information über den Bezug der Alters- und Invalidenleistung, die notwendig sind für die:
+  - 1. Berechnung der Einkaufsmöglichkeit,
+  - 2. Berechnung des obligatorisch zu versichernden Verdienstes,
+  - 3. Beachtung der Höchstzahl der drei Bezüge bei Kapitalform.
 
 ###### Art. 89 Erhaltung des Vorsorgeschutzes in besonderen Fällen
 
@@ -1151,7 +1168,7 @@ Wechselt die versicherte Person vom Vorsorgewerk Bund zu einem anderen Vorsorgew
 
 ###### Art. 90 Rücküberweisung der Austrittsleistung an PUBLICA
 
-<sup>1</sup> Muss PUBLICA Hinterlassenen- oder Invalidenleistungen erbringen, nachdem sie die Austrittsleistung an die neue Vorsorgeeinrichtung oder eine Freizügigkeitseinrichtung überwiesen hat, so ist ihr diese Austrittsleistung samt Zins (Anhang 1 Ziff. 8) soweit zurückzuerstatten, als dies zur Auszahlung der Hinterlassenen- oder Invalidenleistungen nötig ist.[^165]
+<sup>1</sup> Muss PUBLICA Hinterlassenen- oder Invalidenleistungen erbringen, nachdem sie die Austrittsleistung an die neue Vorsorgeeinrichtung oder eine Freizügigkeitseinrichtung überwiesen hat, so ist ihr diese Austrittsleistung samt Zins (Anhang 1 Ziff. 8) soweit zurückzuerstatten, als dies zur Auszahlung der Hinterlassenen- oder Invalidenleistungen nötig ist.[^194]
 
 <sup>2</sup> Wurde die Austrittsleistung an die invalide Person oder an ihre Hinterlassenen ausbezahlt, so berechnet sich die Höhe der Hinterlassenen- oder Invalidenleistungen auf der Basis der zurückerstatteten Austrittsleistung.
 
@@ -1161,9 +1178,9 @@ Wechselt die versicherte Person vom Vorsorgewerk Bund zu einem anderen Vorsorgew
 
 <sup>1</sup> Zur Finanzierung von Wohneigentum zum eigenen Bedarf im Sinne der Arti-kel 1–4 WEFV kann die versicherte Person Leistungen von PUBLICA vor deren Fälligkeit vorbeziehen oder den Anspruch auf Vorsorgeleistungen oder einen Betrag bis zur Höhe ihrer Austrittsleistung verpfänden.
 
-<sup>1bis</sup> Hat die Weiterführung der Versicherung nach Artikel 18*d* mehr als zwei Jahre gedauert, so besteht kein Anspruch auf Vorbezug oder Verpfändung.[^166]
+<sup>1bis</sup> Hat die Weiterführung der Versicherung nach Artikel 18*d* mehr als zwei Jahre gedauert, so besteht kein Anspruch auf Vorbezug oder Verpfändung.[^195]
 
-<sup>2</sup> Für Vorbezug und Verpfändung zur Finanzierung von Wohneigentum kann PUBLICA Verwaltungsgebühren erheben. Diese werden im Kostenreglement festgehalten und der versicherten Person auf Verlangen vorgängig mitgeteilt.[^167]
+<sup>2</sup> Für Vorbezug und Verpfändung zur Finanzierung von Wohneigentum kann PUBLICA Verwaltungsgebühren erheben. Diese werden im Kostenreglement festgehalten und der versicherten Person auf Verlangen vorgängig mitgeteilt.[^196]
 
 ###### Art. 92 Vorbezug
 
@@ -1171,7 +1188,7 @@ Wechselt die versicherte Person vom Vorsorgewerk Bund zu einem anderen Vorsorgew
 
 <sup>2</sup> Der Mindestbetrag für den Vorbezug beträgt 20 000 Franken. Dieser Mindestbetrag gilt nicht für den Erwerb von Anteilscheinen an Wohnbaugenossenschaften und von ähnlichen Beteiligungen.
 
-<sup>3</sup> Ein Vorbezug kann bis zur Vollendung des 62. Altersjahres alle fünf Jahre geltend gemacht werden.[^168] Hat die versicherte Person vor der Aufnahme bei PUBLICA bei einer anderen Vorsorgeeinrichtung einen Vorbezug getätigt, so sind die seither vergangenen Jahre anzurechnen.
+<sup>3</sup> Ein Vorbezug kann bis zur Vollendung des 62. Altersjahres alle fünf Jahre geltend gemacht werden.[^197] Hat die versicherte Person vor der Aufnahme bei PUBLICA bei einer anderen Vorsorgeeinrichtung einen Vorbezug getätigt, so sind die seither vergangenen Jahre anzurechnen.
 
 <sup>4</sup> Die versicherte Person darf bis zum 50. Altersjahr einen Betrag bis zur Höhe der Austrittsleistung beziehen.
 
@@ -1198,13 +1215,13 @@ Der vorbezogene Betrag muss zurückbezahlt werden, wenn:
 
 <sup>2</sup>
 
-Der vorbezogene Betrag kann zurückbezahlt werden bis:[^169]
+Der vorbezogene Betrag kann zurückbezahlt werden bis:[^198]
 
-- a.[^170] zur Vollendung des 65. Altersjahres;
+- a.[^199] zum Erreichen des Referenzalters;
 - b. zum Eintritt eines anderen Vorsorgefalles; oder
 - c. zur Barauszahlung der Austrittsleistung.
 
-<sup>3</sup> Bezahlt die versicherte Person den Vorbezug zurück, so wird der entsprechende Betrag valutagerecht dem Altersguthaben nach Artikel 36 Absatz 2 Buchstabe e gutgeschrieben. Der Mindestbetrag für die Rückzahlung beträgt 10 000 Franken. Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so ist die Rückzahlung in einem einzigen Betrag zu leisten.[^171]
+<sup>3</sup> Bezahlt die versicherte Person den Vorbezug zurück, so wird der entsprechende Betrag valutagerecht dem Altersguthaben nach Artikel 36 Absatz 2 Buchstabe e gutgeschrieben. Der Mindestbetrag für die Rückzahlung beträgt 10 000 Franken. Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so ist die Rückzahlung in einem einzigen Betrag zu leisten.[^200]
 
 ###### Art. 94 Verpfändung
 
@@ -1240,13 +1257,13 @@ Will eine versicherte Person von einem Vorbezug oder einer Verpfändung Gebrauch
 
 <sup>4</sup> Ist eine Auszahlung innerhalb von sechs Monaten aus Liquiditätsgründen nicht möglich oder zumutbar, so erstellt PUBLICA eine Prioritätenordnung, die der Aufsichtsbehörde zur Kenntnis zu bringen ist.
 
-###### Art. 97 Vorsorgerechtliche Auswirkungen[^172]
+###### Art. 97 Vorsorgerechtliche Auswirkungen[^201]
 
-<sup>1</sup> Bei der Auszahlung eines Vorbezugs oder der Verwertung eines Pfandes werden ein Sondersparguthaben und, soweit erforderlich, das Altersguthaben entsprechend herabgesetzt. Das Altersguthaben nach BVG wird im selben Verhältnis wie die Summe aus dem Altersguthaben und einem Sondersparguthaben herabgesetzt. Die versicherten Leistungen werden entsprechend gekürzt.[^173]
+<sup>1</sup> Bei der Auszahlung eines Vorbezugs oder der Verwertung eines Pfandes werden ein Sondersparguthaben und, soweit erforderlich, das Altersguthaben entsprechend herabgesetzt. Das Altersguthaben nach BVG wird im selben Verhältnis wie die Summe aus dem Altersguthaben und einem Sondersparguthaben herabgesetzt. Die versicherten Leistungen werden entsprechend gekürzt.[^202]
 
 <sup>2</sup> Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung bei Tod oder Invalidität zu vermeiden, informiert PUBLICA die versicherte Person über die Möglichkeiten einer Risikoversicherung bei einer Privatversicherung.
 
-<sup>3</sup> Bezahlt die versicherte Person den Vorbezug oder die Auszahlung wegen einer Pfandverwertung zurück, so wird der entsprechende Betrag valutagerecht entsprechend der Herabsetzung nach Absatz 1 gutgeschrieben. Das Altersguthaben nach BVG wird im selben Verhältnis wie bei der Herabsetzung nach Absatz 1 erhöht.[^174]
+<sup>3</sup> Bezahlt die versicherte Person den Vorbezug oder die Auszahlung wegen einer Pfandverwertung zurück, so wird der entsprechende Betrag valutagerecht entsprechend der Herabsetzung nach Absatz 1 gutgeschrieben. Das Altersguthaben nach BVG wird im selben Verhältnis wie bei der Herabsetzung nach Absatz 1 erhöht.[^203]
 
 ###### Art. 98 Rückerstattung bezahlter Steuern
 
@@ -1254,21 +1271,21 @@ Das Recht auf Rückerstattung der bezahlten Steuern erlischt nach Ablauf von dre
 
 # 11. Kapitel: Scheidung
 
-###### Art. 99[^175] Vorsorgeausgleich
+###### Art. 99[^204] Vorsorgeausgleich
 
 Für den Vorsorgeausgleich bei Scheidung gelten die entsprechenden Bestimmungen des ZGB, der ZPO, des BVG und des FZG samt Ausführungsbestimmungen.
 
-###### Art. 100[^176] Vorsorgerechtliche Auswirkungen
+###### Art. 100[^205] Vorsorgerechtliche Auswirkungen
 
 <sup>1</sup> Ein zugunsten einer versicherten Person infolge Scheidung übertragener Anteil der Austrittsleistung oder als lebenslange Rente beziehungsweise in Kapitalform übertragener Rentenanteil wird im Verhältnis, in dem er der Vorsorge des verpflichteten Ehegatten oder der verpflichteten Ehegattin belastet wurde, dem Altersguthaben nach BVG und dem Altersguthaben nach diesem Reglement gutgeschrieben.
 
-<sup>2</sup> Ein zulasten einer versicherten Person infolge Scheidung übertragener Anteil der Austrittsleistung wird von einem Sondersparguthaben und, soweit erforderlich, vom Altersguthaben abgezogen. Das Altersguthaben nach BVG wird im selben Verhältnis wie die Summe aus dem Altersguthaben und einem Sondersparguthaben herabgesetzt. Die versicherte Person kann sich im Rahmen der übertragenen Austrittsleistung wieder einkaufen; bei einem Wiedereinkauf wird das Altersguthaben nach BVG im selben Verhältnis wie bei der Herabsetzung erhöht. Artikel 32 Absatz 4 ist anwendbar.[^177]
+<sup>2</sup> Ein zulasten einer versicherten Person infolge Scheidung übertragener Anteil der Austrittsleistung wird von einem Sondersparguthaben und, soweit erforderlich, vom Altersguthaben abgezogen. Das Altersguthaben nach BVG wird im selben Verhältnis wie die Summe aus dem Altersguthaben und einem Sondersparguthaben herabgesetzt. Die versicherte Person kann sich im Rahmen der übertragenen Austrittsleistung wieder einkaufen; bei einem Wiedereinkauf wird das Altersguthaben nach BVG im selben Verhältnis wie bei der Herabsetzung erhöht. Artikel 32 Absatz 4 ist anwendbar.[^206]
 
 <sup>3</sup> Wird infolge Scheidung ein Anteil der Austrittsleistung einer invaliden versicherten Person zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragen, so führt dies zu einer Reduktion der Austrittsleistung. Diese berechnet sich nach Artikel 54 Absatz 4. Die Kürzung der Invalidenrente der verpflichteten Person berechnet sich nach Artikel 19 Absätze 2 und 3 BVV 2. Dieser Absatz gilt sinngemäss für berufsinvalide Personen.
 
 <sup>4</sup> Wird infolge Scheidung ein Rentenanteil als lebenslange Rente beziehungsweise in Kapitalform zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragen, so führt dies zu einer Reduktion der Leistungen von PUBLICA an die verpflichtete Person. Ein übertragener Rentenanteil gehört nicht zur laufenden Rente der verpflichteten Person nach Artikel 46 Absatz 1 Buchstabe b oder Artikel 48 Absatz 1 Buchstabe b. Er löst keinen Anspruch der berechtigten Person auf weitere Leistungen von PUBLICA aus. Vor der ersten jährlichen Rentenübertragung an die Vorsorge- oder Freizügigkeitseinrichtung der berechtigten Person kann diese mit PUBLICA vereinbaren, dass der Rentenanteil in Kapitalform überwiesen wird.
 
-<sup>5</sup> Tritt während des Scheidungsverfahrens der Vorsorgefall Alter ein oder vollendet eine invalide oder berufsinvalide Person während des Scheidungsverfahrens das 65. Altersjahr, so nimmt PUBLICA eine Kürzung der Leistungen nach Artikel 19*g* FZV vor.
+<sup>5</sup> Tritt während des Scheidungsverfahrens der Vorsorgefall Alter ein oder erreicht eine invalide oder berufsinvalide Person während des Scheidungsverfahrens das Referenzalter, so nimmt PUBLICA eine Kürzung der Leistungen nach Artikel 19*g* FZV[^207] vor.[^208]
 
 <sup>6</sup> Der Anspruch auf eine Alters- oder Invaliden-Kinderrente oder auf eine Kinderrente zur Berufsinvalidenleistung, der im Zeitpunkt der Einleitung des Scheidungsverfahrens besteht, wird vom Vorsorgeausgleich nicht berührt. Wurde eine Kinderrente nicht berührt, so wird die Waisenrente auf den gleichen Grundlagen berechnet.
 
@@ -1286,15 +1303,15 @@ Für den Vorsorgeausgleich bei Scheidung gelten die entsprechenden Bestimmungen 
 
 ## 1. Abschnitt: Übergangsbestimmungen
 
-###### Art. 102[^178]
+###### Art. 102[^209]
 
-###### Art. 103[^179] Versicherungsleistungen nach bisherigem Recht
+###### Art. 103[^210] Versicherungsleistungen nach bisherigem Recht
 
 <sup>1</sup> Alle unter bisherigem Recht entstandenen Renten, festen Zuschläge, Überbrückungsrenten und IV-Ersatzrenten werden betragsmässig überführt.
 
 <sup>2</sup> Die Kürzung der Altersrenten infolge Bezugs einer nach bisherigem Recht ausgerichteten Überbrückungsrente richtet sich nach bisherigem Recht (Anhang 6).
 
-<sup>3</sup> Die infolge administrativer Auflösung des Dienstverhältnisses im Sinne von Artikel 32 der EVK-Statuten und Artikel 43 der PKB-Statuten zugesprochenen Renten werden bei Erreichen des ordentlichen AHV-Alters in Altersrenten gleicher Höhe umgewandelt.
+<sup>3</sup> Die infolge administrativer Auflösung des Dienstverhältnisses im Sinne von Artikel 32 der EVK-Statuten und Artikel 43 der PKB-Statuten zugesprochenen Renten werden bei Erreichen des Referenzalters in Altersrenten gleicher Höhe umgewandelt.
 
 <sup>4</sup>
 
@@ -1307,26 +1324,26 @@ Für unter bisherigem Recht entstandene Renten, die nach Absatz 1 überführt wo
 - e.
   die Überentschädigungsberechnung (Art. 77):
   - 1. beim Tod der rentenbeziehenden Person,
-  - 2. wenn die rentenbeziehende Person das ordentliche AHV-Alter erreicht, oder
+  - 2. wenn die rentenbeziehende Person das Referenzalter erreicht, oder
   - 3. bei der Neuberechnung des Leistungsanspruchs durch die MV, UV oder eine andere Sozialversicherung.
 
-###### Art. 104[^180] Fester Zuschlag, Überbrückungsrente und IV-Ersatzrente nach bisherigem Recht
+###### Art. 104[^211] Fester Zuschlag, Überbrückungsrente und IV-Ersatzrente nach bisherigem Recht
 
 <sup>1</sup>
 
 Der unter bisherigem Recht entstandene Anspruch auf den festen Zuschlag und die Überbrückungsrente erlischt, wenn:
 
-- a. die rentenbeziehende Person stirbt, spätestens aber wenn sie das ordentliche AHV-Alter erreicht;
-- b. der Ehegatte oder die Ehegattin einer rentenbeziehenden Person stirbt, spätestens aber wenn er oder sie das ordentliche AHV-Alter erreicht, oder bei Scheidung der Ehe, sofern die rentenbeziehende Person einen Zuschlag gemäss Artikel 29 Absatz 1 Buchstabe b Ziffer 3 der EVK-Statuten oder gemäss Artikel 40 Absatz 1 Buchstabe b Ziffer 3 der PKB-Statuten bezieht; oder
+- a. die rentenbeziehende Person stirbt, spätestens aber wenn sie das Referenzalter erreicht;
+- b. der Ehegatte oder die Ehegattin einer rentenbeziehenden Person stirbt, spätestens aber wenn er oder sie das Referenzalter erreicht, oder bei Scheidung der Ehe, sofern die rentenbeziehende Person einen Zuschlag gemäss Artikel 29 Absatz 1 Buchstabe b Ziffer 3 der EVK-Statuten oder gemäss Artikel 40 Absatz 1 Buchstabe b Ziffer 3 der PKB-Statuten bezieht; oder
 - c. mit Wirkung nach dem Inkrafttreten dieses Reglements eine IV-Rente erstmals zugesprochen, der Anspruch auf eine IV-Rente geändert oder der Berufsinvaliditätsgrad aufgrund der Feststellungen des ärztlichen Dienstes herabgesetzt oder erhöht wird.
 
 <sup>2</sup> Erlischt gemäss Absatz 1 Buchstabe c der Anspruch auf den festen Zuschlag, so hat die Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente bezieht, entsprechend dem noch bestehenden Berufsinvaliditätsgrad Anspruch auf eine IV‑Ersatzrente nach diesem Reglement. Dasselbe gilt, wenn die Person keinen Anspruch auf einen festen Zuschlag hatte und der Anspruch auf eine IV-Rente erstmals und mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt wird.
 
 <sup>3</sup> Wird der Berufsinvaliditätsgrad infolge eines Entscheids der IV oder des ärztlichen Dienstes mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so wird die Höhe der unter bisherigem Recht entstandenen IV-Ersatzrente entsprechend der Herabsetzung des Berufsinvaliditätsgrades gekürzt.
 
-<sup>4</sup> Der Anspruch auf die unter bisherigem Recht entstandene IV-Ersatzrente erlischt, wenn die rentenbeziehende Person stirbt, spätestens aber wenn sie das ordentliche AHV-Alter erreicht.
+<sup>4</sup> Der Anspruch auf die unter bisherigem Recht entstandene IV-Ersatzrente erlischt, wenn die rentenbeziehende Person stirbt, spätestens aber wenn sie das Referenzalter erreicht.
 
-###### Art. 105[^181] Überführte Invalidenrenten
+###### Art. 105[^212] Überführte Invalidenrenten
 
 <sup>1</sup> Vor dem 1. Juni 2003 entstandene Invalidenrenten sowie vor dem Inkrafttreten dieses Reglements entstandene PUBLICA-Berufsinvalidenrenten werden betragsmässig in Berufsinvalidenrenten überführt.
 
@@ -1334,21 +1351,21 @@ Der unter bisherigem Recht entstandene Anspruch auf den festen Zuschlag und die 
 
 <sup>3</sup> Für die Invaliden- oder Berufsinvalidenrenten gemäss den Absätzen 1 und 2 findet dieses Reglement Anwendung in Bezug auf die Voraussetzungen (Art. 62 und 51) und den Umfang (Art. 62 und 56) des Rentenanspruchs. Es findet ebenfalls Anwendung in Bezug auf den Beginn (Art. 62 und 52) und die Berechnung (Art. 63 und 57) des Leistungsanspruchs infolge einer Erhöhung des Invaliditäts- oder Berufsinvaliditätsgrades, sofern diese Erhöhung nach dem Inkrafttreten dieses Reglements Wirkung entfaltet.
 
-<sup>4</sup> Für die Berufsinvalidenrenten gemäss Absatz 1 findet Artikel 62 Absatz 6 in Bezug auf das Ende des Anspruchs Anwendung; vorbehalten bleibt der Fall, in welchem die Person Anspruch auf eine AHV-Altersrente hat. Für die Invalidenrenten gemäss Absatz 2 findet Artikel 52*a* Absatz 1 Buchstaben a und b in Bezug auf das Ende des Anspruchs Anwendung.[^182]
+<sup>4</sup> Für die Berufsinvalidenrenten gemäss Absatz 1 findet Artikel 62 Absatz 6 in Bezug auf das Ende des Anspruchs Anwendung; vorbehalten bleibt der Fall, in welchem die Person Anspruch auf eine AHV-Altersrente hat. Für die Invalidenrenten gemäss Absatz 2 findet Artikel 52*a* Absatz 1 Buchstaben a und b in Bezug auf das Ende des Anspruchs Anwendung.[^213]
 
 <sup>5</sup> Wird infolge eines Entscheids der IV oder des ärztlichen Dienstes mit Wirkung nach dem Inkrafttreten dieses Reglements der Anspruch auf eine Invaliden- oder Berufsinvalidenrente gemäss den Absätzen 1 und 2 herabgesetzt, so wird die Höhe der Rente entsprechend der Herabsetzung des Anspruchs gekürzt. Wird mit Wirkung nach dem Inkrafttreten dieses Reglements erstmals eine IV-Rente zugesprochen oder erstmals der Anspruch auf eine IV-Rente geändert, so bleibt die Höhe der vor dem 1. Juni 2003 entstandenen Invalidenrente unverändert.
 
-###### Art. 106[^183] Wiedereingliederung von Bezügerinnen und Bezügern <br>einer überführten Invalidenrente[^184]
+###### Art. 106[^214] Wiedereingliederung von Bezügerinnen und Bezügern <br>einer überführten Invalidenrente[^215]
 
-Wird eine Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente oder eine vor dem 1. Juli 2008 entstandene PUBLICA-Berufsinvalidenrente oder PUBLICA-Invalidenrente (Art. 105 Abs. 1 oder 2) bezieht, mit Wirkung nach dem Inkrafttreten dieses Reglements wiedereingegliedert, so wird auf den Vortag des Inkrafttretens dieses Reglements eine Austrittsleistung nach Artikel 46 PKBV 1 beziehungsweise Artikel 27 Absatz 3 PKBV 2 berechnet.[^185] Dieser Betrag wird in dem ab Inkrafttreten dieses Reglements nach Artikel 54 Absatz 2 weiter geäufneten Altersguthaben für die Berechnung der Austrittsleistung berücksichtigt (Art. 54 Abs. 4).
+Wird eine Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente oder eine vor dem 1. Juli 2008 entstandene PUBLICA-Berufsinvalidenrente oder PUBLICA-Invalidenrente (Art. 105 Abs. 1 oder 2) bezieht, mit Wirkung nach dem Inkrafttreten dieses Reglements wiedereingegliedert, so wird auf den Vortag des Inkrafttretens dieses Reglements eine Austrittsleistung nach Artikel 46 PKBV 1 beziehungsweise Artikel 27 Absatz 3 PKBV 2 berechnet.[^216] Dieser Betrag wird in dem ab Inkrafttreten dieses Reglements nach Artikel 54 Absatz 2 weiter geäufneten Altersguthaben für die Berechnung der Austrittsleistung berücksichtigt (Art. 54 Abs. 4).
 
-###### Art. 107[^186]
+###### Art. 107[^217]
 
 ###### Art. 108 Garantie nach Artikel 25 PUBLICA-Gesetz
 
 <sup>1</sup> Die Garantie setzt voraus, dass bis zum Beginn des Rentenanspruchs die reglementarischen Sparbeiträge des Arbeitgebers und der angestellten Person lückenlos und entsprechend dem Beschäftigungsgrad am Vortag des Inkrafttretens dieses Reglements bezahlt wurden.
 
-<sup>2</sup> …[^187]
+<sup>2</sup> …[^218]
 
 <sup>3</sup> Nach dem Inkrafttreten dieses Reglements geleistete Einkäufe, Rückzahlungen von Vorbezügen für die Wohneigentumsförderung oder Einlagen infolge Scheidung beeinflussen den Garantieanspruch nicht.
 
@@ -1356,31 +1373,31 @@ Wird eine Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente oder 
 
 <sup>5</sup> Wird das Altersguthaben der versicherten Person aus Gründen nach Absatz 4 reduziert und erfolgt vor dem Rücktritt eine vollständige Rückerstattung oder ein vollständiger Wiedereinkauf, so lebt der ursprüngliche Garantieanspruch wieder auf. Ansonsten erfolgt eine versicherungstechnische Kürzung des ursprünglichen Garantieanspruchs im Umfang der nicht erfolgten Rückerstattung oder des nicht erfolgten Wiedereinkaufs.
 
-###### Art. 108a[^188] Übergangsbestimmung zur Änderung vom 8. September 2010
+###### Art. 108a[^219] Übergangsbestimmung zur Änderung vom 8. September 2010
 
 <sup>1</sup> Für versicherte Personen, die bei der Reduktion des Beschäftigungsgrades den Vorsorgeschutz nach bisherigem Recht beibehalten haben, gelten nach Inkrafttreten dieser Änderung die Vorschriften zur Weiterführung der Vorsorge nach Artikel 18*c* (Art. 29*a* und 85 Abs. 5).
 
-<sup>2</sup> Die Verzinsung bei der Berechnung der Austrittsleistung (Art. 36*b*Abs. 4 Bst. b) im Jahr 2011 richtet sich nach dem Ende 2010 festgelegten Zinssatz.[^189]
+<sup>2</sup> Die Verzinsung bei der Berechnung der Austrittsleistung (Art. 36*b*Abs. 4 Bst. b) im Jahr 2011 richtet sich nach dem Ende 2010 festgelegten Zinssatz.[^220]
 
-###### Art. 108b[^190] Übergangsbestimmung zur Änderung vom 21. Juni 2011
+###### Art. 108b[^221] Übergangsbestimmung zur Änderung vom 21. Juni 2011
 
-<sup>1</sup> Die bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2008 und dem Inkrafttreten der Änderung vom 21. Juni 2011 entstandenen Altersrenten infolge Bezugs einer Überbrückungsrente richtet sich sinngemäss nach Artikel 103 Absatz 2.
+<sup>1</sup> Die bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2008 und dem Inkrafttreten der Änderung vom 21. Juni 2011 entstandenen Altersrenten infolge Bezugs einer Überbrückungsrente richtet sich sinngemäss nach Artikel 103 Absatz 2.
 
-<sup>2</sup> Die Kürzung der nach dem Inkrafttreten der Änderung vom 21. Juni 2011 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 103 Absatz 4 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli 2008 und dem Inkrafttreten dieser Änderung entstandene Altersrente bezieht, vor Erreichen des AHV-Alters stirbt.
+<sup>2</sup> Die Kürzung der nach dem Inkrafttreten der Änderung vom 21. Juni 2011 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 103 Absatz 4 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli 2008 und dem Inkrafttreten dieser Änderung entstandene Altersrente bezieht, vor Erreichen des Referenzalters stirbt.
 
-###### Art. 108c[^191] Übergangsbestimmung zur Änderung vom 15. Oktober 2013
+###### Art. 108c[^222] Übergangsbestimmung zur Änderung vom 15. Oktober 2013
 
-<sup>1</sup> Die bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2012 und dem Inkrafttreten der Änderung vom 15. Oktober 2013 entstandenen Altersrenten infolge Bezugs einer Überbrückungsrente richtet sich sinngemäss nach Artikel 103 Absatz 2.
+<sup>1</sup> Die bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2012 und dem Inkrafttreten der Änderung vom 15. Oktober 2013 entstandenen Altersrenten infolge Bezugs einer Überbrückungsrente richtet sich sinngemäss nach Artikel 103 Absatz 2.
 
-<sup>2</sup> Die Kürzung der nach dem Inkrafttreten der Änderung vom 15. Oktober 2013 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 103 Absatz 4 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli 2012 und dem Inkrafttreten dieser Änderung entstandene Altersrente bezieht, vor Erreichen des AHV-Alters stirbt.
+<sup>2</sup> Die Kürzung der nach dem Inkrafttreten der Änderung vom 15. Oktober 2013 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 103 Absatz 4 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli 2012 und dem Inkrafttreten dieser Änderung entstandene Altersrente bezieht, vor Erreichen des Referenzalters stirbt.
 
-###### Art. 108d[^192] Übergangsbestimmung zur Änderung vom 25. November 2015
+###### Art. 108d[^223] Übergangsbestimmung zur Änderung vom 25. November 2015
 
 <sup>1</sup> Die am 31. Dezember 2016 im Kaderplan 2 versicherten Personen werden auf den 1. Januar 2017 in den Kaderplan (bisher: Kaderplan 1) überführt.
 
 <sup>2</sup> Für versicherte Personen, die auf den 1. Juli 2008 in das Beitragsprimat und in den Kaderplan 2 überführt wurden und die bis und mit dem 31. Dezember 2016 das 60. Altersjahr vollendet haben, gelten die Bestimmungen des Kaderplans 2 nach bisherigem Recht bis zum 31. Dezember 2017.
 
-###### Art. 108e[^193] Übergangsbestimmungen zur Änderung vom 6. September 2016
+###### Art. 108e[^224] Übergangsbestimmungen zur Änderung vom 6. September 2016
 
 <sup>1</sup> Geschiedene Ehegatten oder Ehegattinnen, denen vor Inkrafttreten der Änderung vom 6. September 2016 infolge Scheidung eine Rente oder eine Kapitalabfindung für eine lebenslängliche Rente zugesprochen wurde, haben Anspruch auf Hinterlassenenleistungen nach bisherigem Recht.
 
@@ -1388,9 +1405,9 @@ Wird eine Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente oder 
 
 <sup>3</sup> Nach Inkrafttreten dieser Änderung infolge Scheidung zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragene Anteile der Austrittsleistung führen zu einer versicherungstechnischen Kürzung des Garantieanspruchs nach Artikel 108.
 
-<sup>4</sup> Für die vor dem 1. Juli 2008 entstandenen Renten, die nach Artikel 103 Absatz 1 betragsmässig überführt worden sind, gilt in Bezug auf die Reduktion der Austrittsleistung und der Leistungen infolge Scheidung Artikel 100 Absätze 3–5. Die Kürzung dieser Renten wird mit den im Zeitpunkt der Rechtskraft des Scheidungsurteils geltenden technischen Grundlagen berechnet.[^194]
+<sup>4</sup> Für die vor dem 1. Juli 2008 entstandenen Renten, die nach Artikel 103 Absatz 1 betragsmässig überführt worden sind, gilt in Bezug auf die Reduktion der Austrittsleistung und der Leistungen infolge Scheidung Artikel 100 Absätze 3–5. Die Kürzung dieser Renten wird mit den im Zeitpunkt der Rechtskraft des Scheidungsurteils geltenden technischen Grundlagen berechnet.[^225]
 
-###### Art. 108f[^195] Übergangsbestimmung zur Änderung vom 15. Februar 2018: nominelle Besitzstandsgarantie für die Altersrente der Übergangsgeneration
+###### Art. 108f[^226] Übergangsbestimmung zur Änderung vom 15. Februar 2018: nominelle Besitzstandsgarantie für die Altersrente der Übergangsgeneration
 
 <sup>1</sup> Versicherte, die am 31. Dezember 2018 mindestens 60 Jahre alt sind, haben bei Altersrücktritt Anspruch auf eine nominelle Besitzstandsgarantie im Umfang der Altersrente, die sie bei einem Altersrücktritt am 31. Dezember 2018 unter Anwendung der zu diesem Zeitpunkt geltenden technischen Parameter erhalten hätten.
 
@@ -1402,7 +1419,7 @@ Der Anspruch erlischt, wenn ab dem 1. Januar 2019:
 - b. eine Teilpensionierung erfolgt; oder
 - c. die versicherte Person aus dem Vorsorgewerk Bund austritt.
 
-###### Art. 108g[^196] Übergangsbestimmung zur Änderung vom 15. Februar 2018: Aufwertung der Alters-, Invaliden- oder Hinterlassenenrente der Übergangsgeneration
+###### Art. 108g[^227] Übergangsbestimmung zur Änderung vom 15. Februar 2018: Aufwertung der Alters-, Invaliden- oder Hinterlassenenrente der Übergangsgeneration
 
 <sup>1</sup> Die Altersguthaben und Sondersparguthaben von Versicherten, die am 31. Dezember 2018 mindestens 60 Jahre alt sind und zwischen dem 1. Januar 2018 und dem 31. Dezember 2018 ununterbrochen im Vorsorgewerk Bund versichert waren, werden aufgewertet.
 
@@ -1456,7 +1473,7 @@ Ist vor dem 1. Januar 2019 ein Anspruch auf eine Invaliden- oder Berufsinvaliden
 
 <sup>8</sup> Stirbt eine versicherte Person nach dem 31. Dezember 2018, so erfolgt für die Berechnung der Hinterlassenenrente die Aufwertung auf dem am 31. Dezember 2018 vorhandenen Altersguthaben. Wird die Ehegatten- oder die Lebenspartnerrente ganz oder teilweise als einmalige Kapitalabfindung bezogen, so wird die Aufwertung anteilsmässig gekürzt.
 
-###### Art. 108h[^197] Übergangsbestimmung zur Änderung vom 15. Februar 2018: Einmaleinlage des Vorsorgewerks Bund
+###### Art. 108h[^228] Übergangsbestimmung zur Änderung vom 15. Februar 2018: Einmaleinlage des Vorsorgewerks Bund
 
 <sup>1</sup> Das Vorsorgewerk Bund erhöht die Altersguthaben und Sondersparguthaben von Versicherten, die am 31. Dezember 2018 das 45., aber noch nicht das 60. Altersjahr vollendet haben und zwischen dem 1. Januar 2018 und dem 31. Dezember 2018 ununterbrochen im Vorsorgewerk Bund versichert waren, durch eine Einmaleinlage. Diese wird gestaffelt über drei Jahre in gleichmässigen monatlichen Teilbeträgen erworben.
 
@@ -1477,28 +1494,60 @@ Ist ein Anspruch auf eine Invaliden- oder Berufsinvalidenrente vor dem 1. Januar
 - a. der Anspruch auf Invalidenleistungen bei Vollendung des 65. Altersjahres erlischt;
 - b. der Anspruch auf Berufsinvalidenleistung bei Erreichen des AHV-Alters erlischt.
 
-###### Art. 108i[^198] Übergangsbestimmung zur Änderung vom 15. Februar 2018: Kürzung von Alters- und Hinterlassenenrenten infolge Bezugs einer Überbrückungsrente
+###### Art. 108i[^229] Übergangsbestimmung zur Änderung vom 15. Februar 2018: Kürzung von Alters- und Hinterlassenenrenten infolge Bezugs einer Überbrückungsrente
 
 <sup>1</sup> Die bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Januar 2015 und dem 31. Dezember 2018 entstandenen Altersrenten infolge Bezugs einer Überbrückungsrente richtet sich sinngemäss nach Artikel 103 Absatz 2.
 
 <sup>2</sup> Die Kürzung der nach dem Inkrafttreten der Änderung vom 15. Februar 2018 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 103 Absatz 4 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Januar 2015 und dem 31. Dezember 2018 entstandene Altersrente bezieht, vor Erreichen des AHV-Alters stirbt.
 
-###### Art. 108j[^199] Übergangsbestimmungen zur Änderung vom 21. März 2019
+###### Art. 108j[^230] Übergangsbestimmungen zur Änderung vom 21. März 2019
 
-<sup>1</sup> Für Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a Ziffern 1 und 2 sowie b Ziffern 1, 2 und 4 VPABP, die spätestens seit dem 30. April 2019 Angehörige dieser Personalkategorien sind und vor dem 1. Januar 2020 das 50. Altersjahr oder 23 Dienstjahre vollendet haben, richten sich die Sparbeiträge, die Leistung freiwilliger Sparbeiträge und der Einkauf nach Anhang 6*a* in der Fassung vom 15. Februar 2018[^200]. Vorbehalten bleibt für Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstabe a Ziffern 1 und 2 VPABP die Unterstellung unter das neue Recht nach Artikel 9*a* Absatz 3 VPABP.
+<sup>1</sup> Für Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a Ziffern 1 und 2 sowie b Ziffern 1, 2 und 4 VPABP, die spätestens seit dem 30. April 2019 Angehörige dieser Personalkategorien sind und vor dem 1. Januar 2020 das 50. Altersjahr oder 23 Dienstjahre vollendet haben, richten sich die Sparbeiträge, die Leistung freiwilliger Sparbeiträge und der Einkauf nach Anhang 6*a* in der Fassung vom 15. Februar 2018[^231]. Vorbehalten bleibt für Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstabe a Ziffern 1 und 2 VPABP die Unterstellung unter das neue Recht nach Artikel 9*a* Absatz 3 VPABP.
 
 <sup>2</sup> Für Personen, die spätestens seit dem 30. April 2019 Angehörige dieser Personalkategorien sind und vor dem 1. Januar 2020 weder das 50. Altersjahr noch 23 Dienstjahre vollendet haben, richten sich die Sparbeiträge, die Leistung freiwilliger Sparbeiträge und der Einkauf bis zum 31. Dezember 2019 nach Anhang 6*a* in der Fassung vom 15. Februar 2018.
 
-###### Art. 108k[^201] Übergangsbestimmung zur Änderung vom 30. September 2019
+###### Art. 108k[^232] Übergangsbestimmung zur Änderung vom 30. September 2019
 
 Bestehende Gesundheitsvorbehalte werden mit dem Inkrafttreten der Änderung vom 30. September 2019 hinfällig.
 
-###### Art. 108l[^202] Übergangsbestimmung zur Änderung<br>vom 17. und 26. November 2020
+###### Art. 108l[^233] Übergangsbestimmung zur Änderung <br>vom 17. und 26. November 2020
 
 Versicherte, die vor dem 1. Dezember 2020 das 62. Altersjahr vollendet und vor dem 1. Januar 2021 Vorbezüge für die Wohneigentumsförderung noch nicht zurückbezahlt haben:
 
 - a. können die Vorbezüge nicht mehr zurückbezahlen; die Pflichten nach Artikel 93 Absatz 1 entfallen;
 - b. können Einkäufe tätigen, soweit diese zusammen mit den Vorbezügen die maximalen Leistungen nach diesem Reglement nicht überschreiten.
+
+###### Art. 108m[^234] Übergangsbestimmung zur Änderung vom 7. August 2023: stufenloses Rentensystem
+
+<sup>1</sup> Der Anspruch von Personen mit Geburtsjahr 1966 oder älter, deren Anspruch auf eine Invalidenrente vor dem 1. Januar 2022 entstanden ist, richtet sich nach den bis am 31. Dezember 2023 gültigen reglementarischen Bestimmungen.
+
+<sup>2</sup>
+
+Der Anspruch von Personen mit Geburtsjahr 1967 und jünger, deren Anspruch auf eine Invalidenrente vor dem 1. Januar 2022 entstanden ist, richtet sich unter Vorbehalt von Absatz 4 und Artikel 52*b* Absätze 1 und 2 und unter den folgenden Voraussetzungen nach den bis am 31. Dezember 2023 geltenden reglementarischen Bestimmungen:
+
+- a. Der Invaliditätsgrad im Sinne des IVG[^235] verändert sich um weniger als fünf Prozentpunkte (Art. 17 Abs. 1 Bst. a ATSG[^236]).
+- b.
+  Der Invaliditätsgrad im Sinne des IVG verändert sich um mindestens fünf Prozentpunkte und führt bei der Berechnung nach neuem Recht:
+  - 1. im Fall einer Erhöhung zu einer Reduktion des Umfangs der Invalidenrente;
+  - 2. im Fall einer Verminderung zu einer Erhöhung des Umfangs der Invalidenrente.
+
+<sup>3</sup> Absatz 2 gilt auch für alle Personen, deren Anspruch auf eine Invalidenrente in der Zeit vom 1. Januar 2022 bis am 31. Dezember 2023 entstanden ist.
+
+<sup>4</sup> Der Umfang der Invalidenrente von Personen mit Geburtsjahr 1992 und jünger, deren Anspruch auf eine Invalidenrente vor dem 1. Januar 2024 entstanden ist, richtet sich längstens bis am 31. Dezember 2031 nach den bis am 31. Dezember 2023 geltenden reglementarischen Bestimmungen. Sinkt der Umfang der Invalidenrente bei der Berechnung nach neuem Recht, so bleibt der bisherige Umfang so lange unverändert, bis sich der Invaliditätsgrad im Sinne des IVG um mindestens fünf Prozentpunkte verändert (Art. 17 Abs. 1 Bst. a ATSG); vorbehalten ist Artikel 52*b* Absätze 1 und 2.
+
+###### Art. 108n[^237] Übergangsbestimmung zur Änderung vom 7. August 2023: Referenzalter der Übergangsgeneration
+
+<sup>1</sup>
+
+Für den Anspruch und die Berechnung der Überbrückungsrente nach Artikel 60 gilt für Frauen der Übergangsgeneration das folgende Referenzalter:
+
+- a. 64 Jahre für Frauen bis und mit Jahrgang 1960;
+- b. 64 Jahre und drei Monaten für Frauen mit Jahrgang 1961;
+- c. 64 Jahre und sechs Monaten für Frauen mit Jahrgang 1962;
+- d. 64 Jahre und neun Monaten für Frauen mit Jahrgang 1963;
+- e. 65 Jahre für Frauen ab Jahrgang 1964.
+
+<sup>2</sup> Für die restlichen Bestimmungen gilt für Frauen das Referenzalter 65.
 
 ## 2. Abschnitt: Inkrafttreten
 
@@ -1508,7 +1557,7 @@ Versicherte, die vor dem 1. Dezember 2020 das 62. Altersjahr vollendet und vor d
 
 <sup>2</sup> Änderungen des Vorsorgereglements stellen eine Änderung des Anschlussvertrags dar. Sie bedürfen zu ihrer Gültigkeit der Zustimmung der Vertragspartner des Anschlussvertrags und des paritätischen Organs.
 
-# Anhänge[^203]
+# Anhänge[^238]
 
 Anhang 1 Zinsen
 
@@ -1518,19 +1567,19 @@ Anhang 3 Umwandlungssätze
 
 Anhang 4 Überbrückungsrente
 
-- I. Sofort beginnende lebenslängliche Kürzung der monatlichen Altersrente bei Bezugsbeginn der Überbrückungsrente
-- II. Auskauf der Kürzung der monatlichen Altersrente bei sofort beginnender lebenslänglicher Kürzung
+- I. Sofort beginnende lebenslängliche Kürzung der monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 60 Abs. 4 Bst. a)
+- II. Auskauf der Kürzung der monatlichen Altersrente bei sofort beginnender lebenslänglicher Kürzung (Art. 60 Abs. 4 Bst. b)
 
 Anhang 5 Überbrückungsrente
 
-- I. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der monatlichen Altersrente wegen bezogener Überbrückungsrente
-- II. Kürzung der Hinterlassenenrenten
+- I. Bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung der monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 60 Abs. 4 Bst. c)
+- II. Kürzung der Hinterlassenenrenten (Art. 60 Abs. 5)
 
 Anhang 6 Überbrückungsrente
 
-- I. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen 1. Juli 2008 und 30. Juni 2012 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente
-- II. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen 1. Juli 2012 und 31. Dezember 2014 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente
-- III. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen 1. Januar 2015 und 31. Dezember 2018 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente
+- I. Bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung der zwischen 1. Juli 2008 und 30. Juni 2012 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente
+- II. Bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung der zwischen 1. Juli 2012 und 31. Dezember 2014 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente
+- III. Bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung der zwischen 1. Januar 2015 und 31. Dezember 2018 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente
 
 Anhang 6a Vorsorgepläne für Angehörige der besonderen Personalkategorien
 
@@ -1542,7 +1591,7 @@ Anhang 1
 
 # Zinsen
 
-|  |  | Stand 1. Januar 2017<sup>[^204]</sup> |
+|  |  | Stand 1. Januar 2017<sup>[^239]</sup> |
 |---|---|---|
 | 1. Art. 36*b* | Verzinsung des Altersguthabens im laufenden Jahr | *offen* |
 | 2. Art. 36*b* | Verzinsung bei der Berechnung der Austrittsleistung im laufenden Jahr | 1,00 % |
@@ -1687,80 +1736,61 @@ Anhang 4
 
 ## I. Sofort beginnende lebenslängliche Kürzung der monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 60 Abs. 4 Bst. a)
 
-Tabelle 1: AHV-Alter 65
+Tabelle 1: Männer
 
-|  | Monat |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | **0** | 1 | 2 | 3 | 4 | 5 |
-| Alter bei <br>Bezugsbeginn | 60 | **208.55** | 205.55 | 202.55 | 199.60 | 196.60 | 193.60 |
-|  | **61** | **172.65** | 169.45 | 166.25 | 163.05 | 159.85 | 156.65 |
-|  | **62** | **134.20** | 130.75 | 127.30 | 123.85 | 120.40 | 116.95 |
-|  | **63** | **92.80** | 89.10 | 85.35 | 81.65 | 77.95 | 74.20 |
-|  | **64** | **48.20** | 44.20 | 40.15 | 36.15 | 32.15 | 28.10 |
-|  | **65** | **0.00** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| Alter bei <br>Bezugsbeginn | 60 | 208.55 |
+|---|---|---|
+|  | **61** | 172.65 |
+|  | **62** | 134.20 |
+|  | **63** | 92.80 |
+|  | **64** | 48.20 |
+|  | **65** | 0.00 |
 
-|  | Monat |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 6 | 7 | 8 | 9 | 10 | 11 |
-| Alter bei <br>Bezugsbeginn | 60 | 190.60 | 187.60 | 184.60 | 181.65 | 178.65 | 175.65 |
-|  | **61** | 153.45 | 150.20 | 147.00 | 143.80 | 140.60 | 137.40 |
-|  | **62** | 113.50 | 110.05 | 106.60 | 103.15 | 99.70 | 96.25 |
-|  | **63** | 70.50 | 66.80 | 63.05 | 59.35 | 55.65 | 51.90 |
-|  | **64** | 24.10 | 20.10 | 16.05 | 12.05 | 8.05 | 4.00 |
-|  | **65** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+Tabelle 2: Frauen (abhängig vom Jahrgang)
 
-Tabelle 2: AHV-Alter 64
+|  |  | 1960 und älter | 1961 | 1962 | 1963 | 1964 und jünger |
+|---|---|---|---|---|---|---|
+| Alter bei <br>Bezugsbeginn | 60 | 179.20 | 189.80 | 200.35 | 210.90 | 221.45 |
+|  | **61** | 139.45 | 150.50 | 161.60 | 172.65 | 183.75 |
+|  | **62** | 96.55 | 108.20 | 119.85 | 131.45 | 143.10 |
+|  | **63** | 50.20 | 62.45 | 74.70 | 86.95 | 99.20 |
+|  | **64** | 0.00 | 12.90 | 25.85 | 38.75 | 51.65 |
+|  | **65** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
 
-|  | Monat |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
-| Alter bei <br>Bezugsbeginn | 60 | **179.20** | 175.90 | 172.60 | 169.25 | 165.95 | 162.65 |
-|  | **61** | **139.45** | 135.90 | 132.30 | 128.75 | 125.15 | 121.60 |
-|  | **62** | **96.55** | 92.70 | 88.85 | 84.95 | 81.10 | 77.25 |
-|  | **63** | **50.20** | 46.00 | 41.85 | 37.65 | 33.45 | 29.30 |
-|  | **64** | **0.00** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-
-|  | Monat |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 6 | 7 | 8 | 9 | 10 | 11 |
-| Alter bei <br>Bezugsbeginn | 60 | 159.35 | 156.00 | 152.70 | 149.40 | 146.10 | 142.75 |
-|  | **61** | 118.00 | 114.45 | 110.85 | 107.30 | 103.70 | 100.15 |
-|  | **62** | 73.40 | 69.50 | 65.65 | 61.80 | 57.95 | 54.05 |
-|  | **63** | 25.10 | 20.90 | 16.75 | 12.55 | 8.35 | 4.20 |
-|  | **64** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+Die Kürzung wird auf den Monat genau ermittelt.
 
 **Erklärung:**
 
 1. Die Beträge in den Tabellen 1 und 2 entsprechen der Rentenkürzung pro 1000 Franken bezogener Überbrückungsrente, wenn die Bezügerin oder der Bezüger die Überbrückungsrente voll selbst finanziert.
 
-2. Wird nach Massgabe der arbeitsrechtlichen Bestimmungen der BPV eine Beteiligung des Arbeitgebers an der Finanzierung vorgesehen, so sind die Beträge in den Tabellen 1 und 2 mit dem prozentualen Anteil der versicherten Person an der Finanzierung zu gewichten.
+2. Wird nach Massgabe der arbeitsrechtlichen Bestimmungen der BPV[^240] eine Beteiligung des Arbeitgebers an der Finanzierung vorgesehen, so sind die Beträge in den Tabellen 1 und 2 mit dem prozentualen Anteil der versicherten Person an der Finanzierung zu gewichten.
 
 **Beispiel 1:**
 
-Die Überbrückungsrente beträgt Fr. 27 840.– pro Jahr (Fr. 2320.– pro Monat). Sie wird ab dem 60. Altersjahr beansprucht. Der Arbeitgeber finanziert 50 Prozent der Kosten.
+Die Überbrückungsrente beträgt Fr. 27 840.– pro Jahr (Fr. 2320.– pro Monat). Sie wird ab dem Alter 62 und 3 Monate (bspw. Jahrgang 1962) beansprucht. Der Arbeitgeber finanziert 50 Prozent der Kosten.
 
 Berechnung:
 
-Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/ 1000) = lebenslängliche Kürzung der Altersrente pro Monat.
+Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/ 1000) = lebenslängliche Kürzung der Altersrente pro Monat
 
-- a. AHV-Alter 65:<br> 208.55 × 0.5 × 2.32 = **Fr. 241.90**
-- b. AHV-Alter 64:<br> 179.20 × 0.5 × 2.32 = **Fr. 207.85**
+- a. Männer:<br> Kürzung im Alter 62 Jahre und 3 Monate: <br> 134.20 + (92.80 – 134.20) / 12 × 3 = 123.85<br> 123.85 × 0,5 × 2.32 = **Fr. 143.65**
+- b. Frauen (Jahrgang 1962):<br> Kürzung im Alter 62 Jahre und 3 Monate: <br> 119.85 + (74.70 – 119.85) / 12 × 3 = 108.55<br> 108.55 × 0,5 × 2.32 = **Fr. 125.95**
 
 ## II. Auskauf der Kürzung der monatlichen Altersrente bei sofort beginnender lebenslänglicher Kürzung (Art. 60 Abs. 4 Bst. b)
 
-| Barwerte für den Auskauf der Rentenkürzung |  |  |
+| **Barwerte für den Auskauf der Rentenkürzung** |  |  |
 |---|---|---|
 | Alter | Männer | Frauen |
-| 60 | 22.571 | 21.346 |
-| 61 | 22.060 | 20.807 |
-| 62 | 21.543 | 20.261 |
-| 63 | 21.019 | 19.707 |
-| 64 | 20.490 | 19.147 |
-| 65 | 19.954 | 18.581 |
+| 60 | 22 571 | 21 346 |
+| 61 | 22 060 | 20 807 |
+| 62 | 21 543 | 20 261 |
+| 63 | 21 019 | 19 707 |
+| 64 | 20 490 | 19 147 |
+| 65 | 19 954 | 18 581 |
 
 **Beispiel 2:**
 
-Die versicherte Person geht mit 60 Jahren in Pension und bezieht die Überbrückungsrente.
+Die versicherte Person (Jahrgang 1962) geht mit 62 Jahren und 3 Monaten in Pension und bezieht die Überbrückungsrente.
 
 Der Arbeitgeber beteiligt sich an der Finanzierung zu 50 Prozent.
 
@@ -1770,8 +1800,8 @@ Berechnung:
 
 (Faktor gemäss Ziffer II × monatliche Kürzung [gem. Bsp. 1] × 12) = Anteil des Arbeitnehmers = Einmaleinlage
 
-- a. AHV-Alter 65:<br> 22.571 × 241.90 × 12 = **Fr. 65 519.10**
-- b. AHV-Alter 64:<br> 21.346 × 207.85 × 12 = **Fr. 53 241.20**
+- a. Männer:<br> Barwert im Alter 62 Jahre und 3 Monate: 21 543 + (21 019 – 21 543) / 12 × 3) = 21 412<br> 21 412 × 143.65 × 12 = **Fr. 36 909.75**
+- b. Frauen (gemäss Beispiel mit Jahrgang 1962):<br> Barwert im Alter 62 Jahre und 3 Monate: 20 261 + (19 707 – 20 261) / 12 × 3) = 20 122<br> 20 122 × 125.95 × 12 = **Fr. 30 412.80**
 
 Anhang 5
 
@@ -1779,89 +1809,81 @@ Anhang 5
 
 # Überbrückungsrente
 
-## I. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 60 Abs. 4 Bst. c)
+## I. Bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung der monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 60 Abs. 4 Bst. c)
 
-Tabelle 1: AHV-Alter 65
+Tabelle 1: Männer
 
-|  | Monat |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | **0** | 1 | 2 | 3 | 4 | 5 |
-| Alter bei <br>Bezugsbeginn | 60 | **267.75** | 263.05 | 258.40 | 253.70 | 249.00 | 244.30 |
-|  | **61** | **211.50** | 206.95 | 202.35 | 197.80 | 193.20 | 188.65 |
-|  | **62** | **156.60** | 152.15 | 147.70 | 143.20 | 138.75 | 134.30 |
-|  | **63** | **103.05** | 98.70 | 94.35 | 90.00 | 85.65 | 81.30 |
-|  | **64** | **50.85** | 46.60 | 42.40 | 38.15 | 33.90 | 29.65 |
-|  | **65** | **0.00** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| Alter bei <br>Bezugsbeginn | 60 | 267.75 |
+|---|---|---|
+|  | **61** | 211.50 |
+|  | **62** | 156.60 |
+|  | **63** | 103.05 |
+|  | **64** | 50.85 |
+|  | **65** | 0.00 |
 
-|  | Monat |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 6 | 7 | 8 | 9 | 10 | 11 |
-| Alter bei <br>Bezugsbeginn | 60 | 239.65 | 234.95 | 230.25 | 225.55 | 220.90 | 216.20 |
-|  | **61** | 184.05 | 179.50 | 174.90 | 170.35 | 165.75 | 161.20 |
-|  | **62** | 129.85 | 125.35 | 120.90 | 116.45 | 112.00 | 107.50 |
-|  | **63** | 76.95 | 72.60 | 68.25 | 63.90 | 59.55 | 55.20 |
-|  | **64** | 25.45 | 21.20 | 16.95 | 12.70 | 8.50 | 4.25 |
-|  | **65** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+Tabelle 2: Frauen (abhängig vom Jahrgang)
 
-Tabelle 2: AHV-Alter 64
+|  |  | 1960 und älter | 1961 | 1962 | 1963 | 1964 und jünger |
+|---|---|---|---|---|---|---|
+| Alter bei <br>Bezugsbeginn | 60 | 219.20 | 235.25 | 251.70 | 268.60 | 285.90 |
+|  | **61** | 162.50 | 177.75 | 193.45 | 209.55 | 226.05 |
+|  | **62** | 107.05 | 121.60 | 136.50 | 151.80 | 167.55 |
+|  | **63** | 52.90 | 66.70 | 80.90 | 95.45 | 110.35 |
+|  | **64** | 0.00 | 13.10 | 26.55 | 40.35 | 54.55 |
 
-|  | Monat |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
-| Alter bei <br>Bezugsbeginn | 60 | **219.20** | 214.50 | 209.75 | 205.05 | 200.30 | 195.60 |
-|  | **61** | **162.50** | 157.90 | 153.25 | 148.65 | 144.00 | 139.40 |
-|  | **62** | **107.05** | 102.55 | 98.05 | 93.50 | 89.00 | 84.50 |
-|  | **63** | **52.90** | 48.50 | 44.10 | 39.70 | 35.25 | 30.85 |
-|  | **64** | **0.00** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-
-|  | Monat |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  |  | 6 | 7 | 8 | 9 | 10 | 11 |
-| Alter bei <br>Bezugsbeginn | 60 | 190.85 | 186.15 | 181.40 | 176.70 | 171.95 | 167.25 |
-|  | **61** | 134.80 | 130.15 | 125.55 | 120.90 | 116.30 | 111.65 |
-|  | **62** | 80.00 | 75.45 | 70.95 | 66.45 | 61.95 | 57.40 |
-|  | **63** | 26.45 | 22.05 | 17.65 | 13.25 | 8.80 | 4.40 |
-|  | **64** | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+Die Kürzung wird auf den Monat genau ermittelt.
 
 **Erklärung:**
 
 1. Die Beträge in den Tabellen 1 und 2 entsprechen der Rentenkürzung pro 1000 Franken bezogener Überbrückungsrente, wenn die Bezügerin oder der Bezüger die Überbrückungsrente voll selbst finanziert.
 
-2. Wird nach Massgabe der arbeitsrechtlichen Bestimmungen der BPV eine Beteiligung des Arbeitgebers an der Finanzierung vorgesehen, so sind die Beträge in den Tabellen 1 und 2 mit dem prozentualen Anteil der versicherten Person an der Finanzierung zu gewichten.
+2. Wird nach Massgabe der arbeitsrechtlichen Bestimmungen der BPV[^241] eine Beteiligung des Arbeitgebers an der Finanzierung vorgesehen, so sind die Beträge in den Tabellen 1 und 2 mit dem prozentualen Anteil der versicherten Person an der Finanzierung zu gewichten.
 
 **Beispiel 1:**
 
-Die Überbrückungsrente beträgt Fr. 27 840.– pro Jahr (Fr. 2320.– pro Monat). Sie wird ab dem 60. Altersjahr beansprucht. Der Arbeitgeber finanziert 50 Prozent der Kosten.
+Die Überbrückungsrente beträgt Fr. 27 840.– pro Jahr (Fr. 2320.– pro Monat). Sie wird ab dem Alter 62 und 3 Monate (bspw. Jahrgang 1962) beansprucht. Der Arbeitgeber finanziert 50 Prozent der Kosten.
 
 Berechnung:
 
-Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/ 1000) = lebenslängliche Kürzung der Altersrente pro Monat.
+Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/ 1000) = lebenslängliche Kürzung der Altersrente pro Monat
 
-- a. AHV-Alter 65:<br> 267.75 × 0.5 × 2.32 = **Fr. 310.60**
-- b. AHV-Alter 64: <br> 219.20 × 0.5 × 2.32 = **Fr. 254.25**
+- a. Männer:<br> Kürzung im Alter 62 Jahre und 3 Monate: 156.60 + (103.05 – 156.60) / 12 × 3 = 143.20<br> 143.20 × 0,5 × 2.32 = **Fr. 166.10**
+- b. Frauen (gemäss Beispiel mit Jahrgang 1962): <br> Kürzung im Alter 62 Jahre und 3 Monate: 136.50 + (80.90 – 136.50) / 12 × 3 = 122.60<br> 122.60 × 0,5 × 2.32 = **Fr. 142.20**
 
 ## II. Kürzung der Hinterlassenenrenten (Art. 60 Abs. 5)
 
-|  | Kürzungssatz auf der ab Erreichen des AHV-Alters lebenslänglichen Kürzung bei Tod vor Erreichen des AHV-Alters |  |
+Kürzungssatz auf der ab Erreichen des Referenzalters lebenslänglichen Kürzung bei Tod vor Erreichen des Referenzalters
+
+a. Männer
+
+| Alter bei Bezugsbeginn der Altersrente | 60 | 4,42 % |
 |---|---|---|
-| Alter bei Bezugsbeginn der Altersrente | a. AHV-Alter 65 | b. AHV-Alter 64 |
-| 60 | 4,42 % | 4,56 % |
-| 61 | 4,59 % | 4,73 % |
-| 62 | 4,77 % | 4,90 % |
-| 63 | 4,97 % | 5,10 % |
-| 64 | 5,21 % | 0.0 % |
-| 65 | 0,0 % |  |
+|  | **61** | 4,59 % |
+|  | **62** | 4,77 % |
+|  | **63** | 4,97 % |
+|  | **64** | 5,21 % |
+|  | **65** | 0,00 % |
+
+b. Frauen (abhängig vom Jahrgang)
+
+|  |  | 1960 und älter | 1961 | 1962 | 1963 | 1964 und jünger |
+|---|---|---|---|---|---|---|
+| Alter bei <br>Bezugsbeginn | 60 | 4,56 % | 4,55 % | 4,53 % | 4,52 % | 4,51 % |
+|  | **61** | 4,73 % | 4,72 % | 4,71 % | 4,69 % | 4,68 % |
+|  | **62** | 4,90 % | 4,90 % | 4,89 % | 4,87 % | 4,86 % |
+|  | **63** | 5,10 % | 5,10 % | 5,09 % | 5,07 % | 5,06 % |
+|  | **64** | 0,00 % | 5,32 % | 5,30 % | 5,28 % | 5,27 % |
 
 **Berechnungsbeispiel:**
 
-Ein Versicherter geht mit **Alter 60 in Pension** und hat Anspruch auf eine Altersrente von Fr. 6000.– pro Monat. Er bezieht eine Überbrückungsrente von monatlich Fr. 2320.–. Im **Alter von 63 stirbt** er.
+Ein Versicherter geht mit Alter 62 Jahre und 3 Monate und hat Anspruch auf eine Altersrente von Fr. 6000.– pro Monat. Er bezieht eine Überbrückungsrente von monatlich Fr. 2320.–. Im Alter von 63 stirbt er.
 
 Berechnung/Kürzung der Ehegatten-, Lebenspartnerrente:
 
-- 1. Das Pensionierungsalter legt den lebenslänglichen Kürzungssatz fest. 🡪 Für Alter 60 bei Männern beträgt er 4,42 %.
-- 2. Dieser Satz ist mit der Anzahl Jahre, die zwischen dem Tod und dem AHV-Alter liegen, zu multiplizieren. <br> 🡪 Der Versicherte ist im Alter 63 verstorben, die Differenz zwischen dem Alter bei Tod und dem AHV-Alter beträgt 2 Jahre. <br> 🡪 Der Kürzungssatz auf der lebenslänglichen Kürzung der monatlichen <br> Altersrente bei Erreichen des AHV-Alters beträgt 2 × 4,42 %. = 8,84 %.
-- 3. Der Betrag der lebenslänglichen Kürzung der monatlichen Altersrente bei Erreichen des AHV-Alters ist um diesem Satz zu kürzen. <br> 🡪 Die monatliche Kürzung im AHV-Alter bei Pensionierung im Alter 60 beträgt Fr. 310.60 (gemäss Anhang 5 I Beispiel 1 Bst. a) und wird um Fr. 27.45 (8,84 % von 310.60) reduziert. Die definitive Kürzung beträgt somit Fr. 283.15.
-- 4. Die gekürzte Altersrente beträgt also Fr. 5716.85 (Fr. 6000.– minus Fr. 283.15), die Hinterlassenenrente Fr. 3811.35 (⅔ der gekürzten Alters-rente).
+- 1. Das Pensionierungsalter legt den lebenslänglichen Kürzungssatz fest. <br> 🡪 Für Alter 62 Jahre und 3 Monate bei Männern beträgt er 4,82 %.
+- 2. Dieser Satz ist mit der Anzahl Jahre, die zwischen dem Tod und dem Referenzalter liegen, zu multiplizieren. <br> 🡪 Der Versicherte ist im Alter von 63 Jahren verstorben, die Differenz zwischen dem Alter bei Tod und dem Referenzalter beträgt 2 Jahre. <br> 🡪 Der Kürzungssatz auf der lebenslänglichen Kürzung der monatlichen Altersrente bei Erreichen des Referenzalters beträgt 2 × 4,82 % = 9,64 %.
+- 3. Der Betrag der lebenslänglichen Kürzung der monatlichen Altersrente bei Erreichen des Referenzalters ist um diesem Satz zu kürzen. <br> 🡪 Die monatliche Kürzung im Referenzalter bei Pensionierung im Alter 62 Jahre und 3 Monate beträgt Fr. 166.10 (gemäss Anhang 5 Ziffer I Beispiel 1 Bst. a) und wird um Fr. 16.00 (9,64 % von 166.10) reduziert. Die definitive Kürzung beträgt somit Fr. 150.10.
+- 4. Die gekürzte Altersrente beträgt also Fr. 5849.90 (Fr. 6000.– minus Fr. 150.10), die Hinterlassenenrente Fr. 3899.95 (⅔ der gekürzten Alters-rente).
 
 Anhang 6
 
@@ -1869,7 +1891,7 @@ Anhang 6
 
 # Überbrückungsrente
 
-## I. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2008 und dem 30. Juni 2012 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 108b Abs. 1)
+## I. Bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung der zwischen dem 1. Juli 2008 und dem 30. Juni 2012 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 108b Abs. 1)
 
 Tabelle 1: AHV-Alter 65
 
@@ -1930,7 +1952,7 @@ Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/ 1
 - a. AHV-Alter 65:<br> 368.20 × 0.5 × 2.21 = **Fr. 406.85**
 - b. AHV-Alter 64: <br> 280.30 × 0.5 × 2.21 = **Fr. 309.75**
 
-## II. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung<br>der zwischen dem 1. Juli 2012 und dem 31. Dezember 2014 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 108c Abs. 1)
+## II. Bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung<br>der zwischen dem 1. Juli 2012 und dem 31. Dezember 2014 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 108c Abs. 1)
 
 Tabelle 1: AHV-Alter 65
 
@@ -1991,7 +2013,7 @@ Betrag gemäss Tabelle 1 oder 2 × Anteil des Arbeitnehmers × (ÜR pro Monat/ 1
 - a. AHV-Alter 65:<br> 338.25 × 0.5 × 2.32 = **Fr. 392.35**
 - b. AHV-Alter 64: <br> 271.95 × 0.5 × 2.32 = **Fr. 315.45**
 
-## III. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung der zwischen dem 1. Januar 2015 und dem 31. Dezember 2018 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 108i Abs. 1)
+## III. Bei Erreichen des Referenzalters beginnende lebenslängliche Kürzung der zwischen dem 1. Januar 2015 und dem 31. Dezember 2018 entstandenen monatlichen Altersrente wegen bezogener Überbrückungsrente (Art. 108i Abs. 1)
 
 Tabelle 1: AHV-Alter 65
 
@@ -2115,7 +2137,7 @@ In den Vorsorgeplänen für versetzungspflichtige Angestellte des EDA kann die v
 
 ### III. Einkauf
 
-<sup>1</sup> In den Vorsorgeplänen für Berufsmilitär und Grenzwachtkorps kann die versicherte Person innerhalb der vom BVG festgelegten Grenzen einen Einkauf bis zur Vollendung des 65. Altersjahres gemäss folgender Tabelle tätigen:
+<sup>1</sup> In den Vorsorgeplänen für Berufsmilitär und Grenzwachtkorps kann die versicherte Person innerhalb der vom BVG festgelegten Grenzen einen Einkauf bis zur Erreichen des Referenzalters gemäss folgender Tabelle tätigen:
 
 | Standard |  |  | Kader |  |  |
 |---|---|---|---|---|---|
@@ -2194,7 +2216,7 @@ Beispiel:
 | **Maximaler Einkauf im Standardplan, wenn zusätzliche Sparbeiträge****<br>des Arbeitgebers geleistet werden, im Vergleich zum maximalen Einkauf im Standardplan** | **Fr. 79 650.00** |
 |---|---|
 
-<sup>2</sup> In den Vorsorgeplänen für versetzungspflichtige Angestellte des EDA kann die versicherte Person innerhalb der vom BVG festgelegten Grenzen einen Einkauf bis zur Vollendung des 65. Altersjahres gemäss folgender Tabelle tätigen:
+<sup>2</sup> In den Vorsorgeplänen für versetzungspflichtige Angestellte des EDA kann die versicherte Person innerhalb der vom BVG festgelegten Grenzen einen Einkauf bis zur Erreichen des Referenzalters gemäss folgender Tabelle tätigen:
 
 | Standard |  |  |  |  | Kader |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|
@@ -2364,205 +2386,242 @@ ZSAG zusätzliche Sparbeiträge des Arbeitgebers
 
 [^1]: SR 172.220.1
 [^2]: BBl 2008 5915
-[^3]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^4]: Fassung gemäss Ziff. I des Beschlusses des POB vom 25. Nov. 2015, vom BR genehmigt am 3. Juni 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 1789).
-[^5]: Eingefügt durch Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
-[^6]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
-[^7]: Fassung gemäss Ziff. I des Beschlusses des POB vom 25. Nov. 2015, vom BR genehmigt am 3. Juni 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 1789).
-[^8]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März 2019, vom BR genehmigt am 10. April 2019 und in Kraft seit 1. Mai 2019 (AS 2019 1241).
-[^9]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März 2019, vom BR genehmigt am 10. April 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 1241).
-[^10]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
-[^11]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 13. Sept. 2022, vom BR genehmigt am 23. Nov. 2022 und mit Wirkung seit 1. Juli 2022 (AS 2022 748).
-[^12]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
-[^13]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
-[^14]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
-[^15]: Aufgehoben durch Ziff. I der Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und mit Wirkung seit 1. Jan. 2020 (AS 2019 3447).
-[^16]: Fassung gemäss Beschluss des POB vom 2. und 15. Sept. sowie 20. Okt. 2009, vom BR genehmigt am 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (BBl 2009 8465).
-[^17]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^18]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^19]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^20]: Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
-[^21]: SR 837.02
-[^22]: Fassung gemäss Ziff. I des Beschlusses des POB vom 13. Sept. 2022, vom BR genehmigt am 23. Nov. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 748).
-[^23]: Eingefügt durch Ziff. I des Beschlusses des POB vom 13. Sept. 2022, vom BR genehmigt am 23. Nov. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 748).
-[^24]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^25]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^26]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^27]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^28]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^29]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^30]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^31]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^32]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
-[^33]: Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
-[^34]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
-[^35]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
-[^36]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 25. Nov. 2015, vom BR genehmigt am 3. Juni 2016 und mit Wirkung seit 1. Jan. 2017 (AS 2016 1789).
-[^37]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^38]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^39]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^40]: Ausdruck gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783). Die Änd. ist im ganzen Erlass berücksichtigt.
+[^3]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^4]: SR 172.220.141.2
+[^5]: Fassung gemäss Ziff. I des Beschlusses des POB vom 25. Nov. 2015, vom BR genehmigt am 3. Juni 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 1789).
+[^6]: Eingefügt durch Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
+[^7]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
+[^8]: Fassung gemäss Ziff. I des Beschlusses des POB vom 25. Nov. 2015, vom BR genehmigt am 3. Juni 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 1789).
+[^9]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März 2019, vom BR genehmigt am 10. April 2019 und in Kraft seit 1. Mai 2019 (AS 2019 1241).
+[^10]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März 2019, vom BR genehmigt am 10. April 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 1241).
+[^11]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^12]: SR 831.40
+[^13]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
+[^14]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 13. Sept. 2022, vom BR genehmigt am 23. Nov. 2022 und mit Wirkung seit 1. Juli 2022 (AS 2022 748).
+[^15]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
+[^16]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
+[^17]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
+[^18]: Eingefügt durch Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^19]: Aufgehoben durch Ziff. I der Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und mit Wirkung seit 1. Jan. 2020 (AS 2019 3447).
+[^20]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^21]: SR 831.411.1
+[^22]: SR 831.20
+[^23]: SR 831.40
+[^24]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^25]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^26]: Ausdruck gemäss Ziff. I Abs. 1 des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^27]: Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
+[^28]: SR 837.02
+[^29]: Fassung gemäss Ziff. I des Beschlusses des POB vom 13. Sept. 2022, vom BR genehmigt am 23. Nov. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 748).
+[^30]: Eingefügt durch Ziff. I des Beschlusses des POB vom 13. Sept. 2022, vom BR genehmigt am 23. Nov. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 748).
+[^31]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^32]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010 (BBl 2010 9039). Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^33]: SR 831.40
+[^34]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^35]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^36]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^37]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^38]: Eingefügt durch Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^39]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^40]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 [^41]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^42]: SR 837.02
-[^43]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020 (AS 2020 5903). Fassung gemäss Ziff. I der Änd. des POB vom 13. Sept. 2022, vom BR genehmigt am 23. Nov. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 748).
-[^44]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^45]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^46]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^47]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^48]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^49]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, mit Wirkung seit 1. Jan. 2017 (AS 2017 3279).
-[^50]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-[^51]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^52]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^53]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^54]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
-[^55]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
+[^42]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
+[^43]: Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
+[^44]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
+[^45]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
+[^46]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 25. Nov. 2015, vom BR genehmigt am 3. Juni 2016 und mit Wirkung seit 1. Jan. 2017 (AS 2016 1789).
+[^47]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^48]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^49]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^50]: Ausdruck gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783). Die Änd. ist im ganzen Erlass berücksichtigt.
+[^51]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^52]: SR 837.02
+[^53]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020 (AS 2020 5903). Fassung gemäss Ziff. I der Änd. des POB vom 13. Sept. 2022, vom BR genehmigt am 23. Nov. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 748).
+[^54]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^55]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
 [^56]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^57]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^58]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^59]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^60]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
-[^61]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^62]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^63]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^64]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^65]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^66]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^67]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-[^68]: Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
-[^69]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^70]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
-[^71]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
-[^72]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
-[^73]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^57]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^58]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^59]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, mit Wirkung seit 1. Jan. 2017 (AS 2017 3279).
+[^60]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+[^61]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^62]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^63]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^64]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^65]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
+[^66]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
+[^67]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^68]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^69]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^70]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^71]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^72]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020 (AS 2020 5903). Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^73]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
 [^74]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^75]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
-[^76]: Ursprünglich: Art. 36a. Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^75]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^76]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
 [^77]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^78]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^78]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 [^79]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^80]: Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
-[^81]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^82]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^83]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^84]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^85]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5903).
-[^86]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-[^87]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-[^88]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^89]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^90]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^80]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+[^81]: Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
+[^82]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^83]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
+[^84]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
+[^85]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
+[^86]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^87]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^88]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Mai 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1783).
+[^89]: Ursprünglich: Art. 36a. Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^90]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
 [^91]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^92]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^93]: Fassung gemäss Beschluss des POB vom 2. und 15. Sept. sowie 20. Okt. 2009, vom BR genehmigt am 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (BBl 2009 8465).
-[^94]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^95]: Eingefügt durch Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^96]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^97]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^98]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^99]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^100]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^101]: Satz aufgehoben gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, mit Wirkung seit 1. Febr. 2009 (BBl 2009 2721).
+[^92]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^93]: Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
+[^94]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^95]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^96]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^97]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^98]: Eingefügt durch Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^99]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5903).
+[^100]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und mit Wirkung seit 1. Jan. 2024 (AS 2023 774).
+[^101]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
 [^102]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^103]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^104]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^105]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
-[^106]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^107]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^108]: Fassung gemäss Beschuss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^109]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-[^110]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^111]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^112]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^113]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, mit Wirkung seit 1. Jan. 2013 (AS 2013 979).
-[^114]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^115]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^116]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^117]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^118]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^119]: Eingefügt durch Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009 (BBl 2009 2721). Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^120]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^121]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^122]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^123]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^124]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
-[^125]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^126]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^127]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^128]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^129]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^130]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^131]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^132]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^133]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^134]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5903).
-[^135]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Okt. 2014, vom BR genehmigt am 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4569).
-[^136]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^137]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^138]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^139]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^140]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^141]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
-[^142]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^143]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^144]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^145]: Vierter und fünfter Satz eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^146]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^147]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5903).
-[^148]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^149]: Eingefügt durch Beschluss des POB vom 2. und 15. Sept. sowie 20. Okt. 2009, vom BR genehmigt am 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (BBl 2009 8465).
-[^150]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^151]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^152]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^153]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^154]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
-[^155]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
-[^156]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^157]: Zweiter Satz eingefügt durch Beschluss des POB vom 2. und 15. Sept. sowie 20. Okt. 2009, vom BR genehmigt am 11. Nov. 2009 (BBl 2009 8465). Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
-[^158]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^159]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010 (BBl 2010 9039). Aufgehoben durch Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4749).
-[^160]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^161]: Aufgehoben durch Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, mit Wirkung seit 1. Febr. 2009 (BBl 2009 2721).
-[^162]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^163]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^164]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^103]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^104]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^105]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^106]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^107]: Fassung gemäss Beschluss des POB vom 2. und 15. Sept. sowie 20. Okt. 2009, vom BR genehmigt am 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (BBl 2009 8465).
+[^108]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^109]: Eingefügt durch Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^110]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^111]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^112]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^113]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^114]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^115]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^116]: Satz aufgehoben gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, mit Wirkung seit 1. Febr. 2009 (BBl 2009 2721).
+[^117]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^118]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^119]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^120]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
+[^121]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^122]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^123]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^124]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+[^125]: Eingefügt durch Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^126]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^127]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^128]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^129]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, mit Wirkung seit 1. Jan. 2013 (AS 2013 979).
+[^130]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^131]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^132]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^133]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^134]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^135]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^136]: Eingefügt durch Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009 (BBl 2009 2721). Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^137]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^138]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^139]: SR 831.20
+[^140]: SR 830.1
+[^141]: Ausdruck gemäss Ziff. I Abs. 2 des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^142]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^143]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^144]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^145]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
+[^146]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^147]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^148]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^149]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^150]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^151]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^152]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^153]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^154]: Eingefügt durch Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^155]: Ausdruck gemäss Ziff. I Abs. 3 des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^156]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^157]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^158]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5903).
+[^159]: Fassung gemäss Ziff. I des Beschlusses des POB vom 21. Okt. 2014, vom BR genehmigt am 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4569).
+[^160]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^161]: Eingefügt durch Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^162]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^163]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^164]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
 [^165]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^166]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^166]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
 [^167]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^168]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^169]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^170]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^171]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
-[^172]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^173]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
-[^174]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^175]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^176]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^177]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
-[^178]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, mit Wirkung seit 1. Jan. 2017 (AS 2017 3279).
-[^179]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^180]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^181]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^182]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^183]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
-[^184]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^185]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^186]: Aufgehoben durch Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4749).
-[^187]: Aufgehoben durch Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4749).
-[^188]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
-[^189]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
-[^190]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
-[^191]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Okt. 2013, vom BR genehmigt am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
-[^192]: Eingefügt durch Ziff. I des Beschlusses des POB vom 25. Nov. 2015, vom BR genehmigt am 3. Juni 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 1789).
-[^193]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
-[^194]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
-[^195]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
-[^196]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
-[^197]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
-[^198]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
-[^199]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März 2019, vom BR genehmigt am 10. April 2019 und in Kraft seit 1. Mai 2019 (AS 2019 1241).
-[^200]: AS 2018 2431
-[^201]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
-[^202]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
-[^203]: Fassung gemäss Ziff. II des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
-[^204]: Die aktuellen Zinssätze sind auf der Homepage von PUBLICA abrufbar.
+[^168]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^169]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^170]: Vierter und fünfter Satz eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^171]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^172]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5903).
+[^173]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^174]: Eingefügt durch Beschluss des POB vom 2. und 15. Sept. sowie 20. Okt. 2009, vom BR genehmigt am 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (BBl 2009 8465).
+[^175]: SR 831.40
+[^176]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^177]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^178]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^179]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^180]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
+[^181]: Fassung gemäss Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4749).
+[^182]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^183]: Zweiter Satz eingefügt durch Beschluss des POB vom 2. und 15. Sept. sowie 20. Okt. 2009, vom BR genehmigt am 11. Nov. 2009 (BBl 2009 8465). Aufgehoben durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (BBl 2010 9039).
+[^184]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^185]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010 (BBl 2010 9039). Aufgehoben durch Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4749).
+[^186]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^187]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^188]: SR 831.42
+[^189]: Aufgehoben durch Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, mit Wirkung seit 1. Febr. 2009 (BBl 2009 2721).
+[^190]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^191]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^192]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^193]: Eingefügt durch Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^194]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^195]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^196]: Fassung des letzten Satzes gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^197]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^198]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^199]: Fassung gemäss Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^200]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
+[^201]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^202]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
+[^203]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^204]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^205]: Fassung gemäss Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^206]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
+[^207]: SR 831.425
+[^208]: Fassung gemäss Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^209]: Aufgehoben durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, mit Wirkung seit 1. Jan. 2017 (AS 2017 3279).
+[^210]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^211]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^212]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^213]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^214]: Fassung gemäss Beschluss des POB vom 5. Nov. 2008, vom BR genehmigt am 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (BBl 2009 2721).
+[^215]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^216]: Fassung gemäss Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^217]: Aufgehoben durch Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4749).
+[^218]: Aufgehoben durch Ziff. I der Beschlüsse des POB vom 19. Juni 2018 und vom 8. Okt. 2018, vom BR genehmigt am 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4749).
+[^219]: Eingefügt durch Beschluss des POB vom 8. Sept. 2010, vom BR genehmigt am 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (BBl 2010 9039).
+[^220]: Fassung gemäss Ziff. I des Beschlusses des POB vom 26. Juni 2012, vom BR genehmigt am 15. März 2013, in Kraft seit 1. Jan. 2013 (AS 2013 979).
+[^221]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. Juni 2011, vom BR genehmigt am 19. Okt. 2011, in Kraft seit 1. Juli 2012 (AS 2012 2069).
+[^222]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Okt. 2013, vom BR genehmigt am 20. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2947).
+[^223]: Eingefügt durch Ziff. I des Beschlusses des POB vom 25. Nov. 2015, vom BR genehmigt am 3. Juni 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 1789).
+[^224]: Eingefügt durch Ziff. I des Beschlusses des POB vom 6. Sept. 2016, vom BR genehmigt am 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3279).
+[^225]: Fassung gemäss Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 2431).
+[^226]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
+[^227]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
+[^228]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
+[^229]: Eingefügt durch Ziff. I des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
+[^230]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März 2019, vom BR genehmigt am 10. April 2019 und in Kraft seit 1. Mai 2019 (AS 2019 1241).
+[^231]: AS 2018 2431
+[^232]: Eingefügt durch Ziff. I des Beschlusses des POB vom 21. März, 7. Mai und 30. Sept. 2019, vom BR genehmigt am 30. Okt. 2019 und in Kraft seit 1. Jan. 2020 (AS 2019 3447).
+[^233]: Eingefügt durch Ziff. I des Beschlusses des POB vom 17. und 26. Nov. 2020, vom BR genehmigt am 4. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5903).
+[^234]: Eingefügt durch Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^235]: SR 831.20
+[^236]: SR 830.1
+[^237]: Eingefügt durch Ziff. I des Beschlusses des POB vom 7. Aug. und 27. Nov. 2023, vom BR genehmigt am 29. Nov. 2023 und in Kraft seit 1. Jan. 2024 (AS 2023 774).
+[^238]: Fassung gemäss Ziff. II des Beschlusses des POB vom 15. Febr. 2018, vom BR genehmigt am 25. April 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2431).
+[^239]: Die aktuellen Zinssätze sind auf der Homepage von PUBLICA abrufbar.
+[^240]: SR 172.220.111.3
+[^241]: SR 172.220.111.3
