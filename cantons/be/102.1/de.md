@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/220103/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Gesetz
 über das Sonderstatut des Berner Juras und über die
 französischsprachige Minderheit des Verwaltungskreises Biel/Bienne *
 (Sonderstatutsgesetz, SStG)
-vom 13.09.2004 (Stand 01.12.2021)
+vom 13.09.2004 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 4 und 5 der Kantonsverfassung 1),
+in Ausführung von Artikel 4 und 5 der Kantonsverfassung1),
 auf Antrag des Regierungsrates,
 beschliesst:
 
@@ -100,11 +100,11 @@ a * die in kantonalen Angelegenheiten Stimmberechtigten mit Wohnsitz in der
 Verwaltungsregion Berner Jura,
 b * Auslandschweizerinnen und Auslandschweizer, deren Stimmgemeinde im
 Sinne von Artikel 18 des Bundesgesetzes vom 26. September 2014 über
-Schweizer Personen und Institutionen im Ausland (Auslandschweizergesetz, ASG)1) in der Verwaltungsregion Berner Jura liegt.
+Schweizer Personen und Institutionen im Ausland (Auslandschweizergesetz, ASG)2) in der Verwaltungsregion Berner Jura liegt.
 2
 …*
 
-1)
+2)
 
 SR 195.1
 
@@ -219,9 +219,7 @@ Art. 15 *
 Umfang der Befugnisse und Kostenverteilung
 1
 Der BJR bewilligt an Stelle der Bildungs- und Kulturdirektion oder einer ihrer
-untergeordneten Stellen Staatsbeiträge aus dem Kulturförderungsfonds an kulturelle Tätigkeiten im Berner Jura oder mit besonderem Bezug zum Berner
-Jura, sofern der Beitrag nicht Vorhaben von nationaler, interkantonaler oder
-gesamtkantonaler Bedeutung dient, mit Ausnahme der interjurassischen Vorhaben. *
+untergeordneten Stellen Staatsbeiträge aus dem Kulturförderungsfonds an kulturelle Tätigkeiten im Berner Jura oder mit besonderem Bezug zum Berner Jura, sofern der Beitrag nicht Vorhaben von nationaler, interkantonaler oder gesamtkantonaler Bedeutung dient, mit Ausnahme der interjurassischen Vorhaben. *
 2
 
 Übersteigt die Höhe des in Aussicht gestellten Staatsbeitrags die Befugnis
@@ -231,7 +229,7 @@ Absatz 3. *
 3
 
 Der BJR beschliesst an Stelle des Regierungsrates über Leistungsverträge
-mit Kulturinstitutionen gemäss Artikel 22 des Kantonalen Kulturförderungsgesetzes vom 12. Juni 2012 (KKFG) 1), die sich im Berner Jura befinden. Er beschliesst mit den Leistungsverträgen gleichzeitig die damit verbundenen Ausgaben. Er kann von der Kostenverteilung gemäss Artikel 19 KKFG abweichen,
+mit Kulturinstitutionen gemäss Artikel 22 des Kantonalen Kulturförderungsgesetzes vom 12. Juni 2012 (KKFG)3), die sich im Berner Jura befinden. Er beschliesst mit den Leistungsverträgen gleichzeitig die damit verbundenen Ausgaben. Er kann von der Kostenverteilung gemäss Artikel 19 KKFG abweichen,
 wenn die zuständigen Organe der Standortgemeinde und der regionalen Organisationen der Gemeinden zustimmen. *
 Art. 16
 Verfahren
@@ -250,7 +248,7 @@ Mittel des Kantons zur Verfügung.
 Der Anteil richtet sich nach dem Anteil des Berner Juras an der gesamten
 Kantonsbevölkerung.
 
-1)
+3)
 
 BSG 423.11
 
@@ -274,10 +272,10 @@ Sportfonds. *
 1a
 
 Vorbehalten bleiben die Bestimmungen gemäss Artikel 50 Absatz 2 und Artikel 66 Absatz 1 des Kantonalen Geldspielgesetzes vom 10. Juni 2020
-(KGSG)2). *
+(KGSG)4). *
 1b
 
-Der BJR erlässt seine Beitragsbeschlüsse auf der Grundlage eines sportpolitischen Konzepts für den Berner Jura, das er in Zusammenarbeit mit der zu ständigen Stelle der Sicherheitsdirektion erstellt. *
+Der BJR erlässt seine Beitragsbeschlüsse auf der Grundlage eines sportpolitischen Konzepts für den Berner Jura, das er in Zusammenarbeit mit der zuständigen Stelle der Sicherheitsdirektion erstellt. *
 2
 
 Übersteigt die Höhe des in Aussicht gestellten Beitrags die Ausgabenbefugnis
@@ -303,7 +301,7 @@ Verfahren und Geschäftsverwaltung
 Artikel 16 und 18 gelten sinngemäss für das Verfahren und die Verwaltung
 der Geschäfte.
 
-2)
+4)
 
 BSG 935.52
 
@@ -339,8 +337,7 @@ werden.
 3.5.3 Konzept für eine allgemeine Kulturpolitik
 Art. 22
 1
-Der BJR erlässt seine Beitragsverfügungen auf Grund eines Konzepts für
-eine allgemeine Kulturpolitik. *
+Der BJR erlässt seine Beitragsverfügungen auf Grund eines Konzepts für eine allgemeine Kulturpolitik. *
 2
 
 Für die Ausarbeitung dieses Konzepts kann er die zuständigen Stellen der
@@ -448,14 +445,13 @@ a
 
 b
 
-Erlasse im Sinne von Artikel 2 bis 4 des Publikationsgesetzes vom 18. Januar 1993 (PuG)1), sofern sie Gegenstand eines Vernehmlassungsverfahrens sind oder den Berner Jura besonders betreffen,
+Erlasse im Sinne von Artikel 2 bis 4 des Publikationsgesetzes vom 18. Januar 1993 (PuG)5), sofern sie Gegenstand eines Vernehmlassungsverfahrens sind oder den Berner Jura besonders betreffen,
 c
 Grundsatzbeschlüsse des Grossen Rates,
 d
 Grossratsbeschlüsse über Ausgabenbewilligungen, Konzessionserteilungen oder Kenntnisnahmen von Berichten, sofern sie den Berner Jura besonders betreffen,
 e * die Anordnung von Gemeindezusammenschlüssen gemäss Artikel 108
-Absatz 3 der Kantonsverfassung, soweit Gemeinden aus dem Berner
-Jura betroffen sind,
+Absatz 3 der Kantonsverfassung, soweit Gemeinden aus dem Berner Jura betroffen sind,
 f
 Regierungsratsbeschlüsse, sofern sie den Berner Jura besonders betreffen,
 g
@@ -487,8 +483,7 @@ zur Kenntnis gebracht. *
 3
 
 Der Regierungsrat regelt die weiteren Einzelheiten der Ausübung der politischen Mitwirkung durch Verordnung.
-
-1)
+5)
 
 BSG 103.1
 
@@ -674,8 +669,7 @@ Art. 46
 Politische Mitwirkung auf Kantonsebene
 1
 Die politische Mitwirkung des RFB bezieht sich auf *
-a * die in Artikel 31 Absatz 1 Buchstabe a bis g genannten Gegenstände, sofern sie die französischsprachige Bevölkerung des Verwaltungskreises
-Biel/Bienne besonders betreffen,
+a * die in Artikel 31 Absatz 1 Buchstabe a bis g genannten Gegenstände, sofern sie die französischsprachige Bevölkerung des Verwaltungskreises Biel/Bienne besonders betreffen,
 b * Geschäfte im Zusammenhang mit der Gewährung von Staatsbeiträgen an
 kulturelle Tätigkeiten im Verwaltungskreis Biel/Bienne,
 c * Geschäfte im Zusammenhang mit der Gewährung von Beiträgen aus dem
@@ -689,8 +683,8 @@ den Kanton in Organen gemäss Artikel 26 Absatz 1 Buchstabe a, b, und f
 vertreten,
 f * Geschäfte im Zusammenhang mit der Anwendung des Bundesgesetzes
 vom 5. Oktober 2007 über die Landessprachen und die Verständigung
-zwischen den Sprachgemeinschaften (Sprachengesetz, SpG) 1).
-1)
+zwischen den Sprachgemeinschaften (Sprachengesetz, SpG)6).
+6)
 
 SR 441.1
 
@@ -788,13 +782,13 @@ Berner Juras stehen muss.
 
 2
 
-Sofern dieses Gesetz nichts anderes vorsieht, kommen bei den Regionalinitiativen die für die Volksinitiativen geltenden Bestimmungen der Kantonsverfassung und des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG) 1)
+Sofern dieses Gesetz nichts anderes vorsieht, kommen bei den Regionalinitiativen die für die Volksinitiativen geltenden Bestimmungen der Kantonsverfassung und des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG) 7)
 zur Anwendung. *
 Art. 55
 Gegenstand
 1
 Die Regionalinitiative betrifft dieselben Gegenstände, die für die Volksinitiative
-zugelassen sind (Art. 58 Abs.1 der Kantonsverfassung 2)), mit Ausnahme von
+zugelassen sind (Art. 58 Abs.1 der Kantonsverfassung8)), mit Ausnahme von
 Begehren um Totalrevision der Kantonsverfassung.
 Art. 56
 Vorprüfung
@@ -809,15 +803,15 @@ sechs Monaten von 2000 Stimmberechtigten aus dem Berner Jura unterzeichnet wird.
 Art. 58
 Gültigkeit
 1
-Im Rahmen der Prüfung der Gültigkeit einer Initiative (Art. 59 der Kantonsver fassung3)) erklärt der Grosse Rat eine Regionalinitiative für ungültig, wenn das
+Im Rahmen der Prüfung der Gültigkeit einer Initiative (Art. 59 der Kantonsverfassung9)) erklärt der Grosse Rat eine Regionalinitiative für ungültig, wenn das
 Begehren nicht im Zusammenhang mit der Identität, der sprachlichen oder kulturellen Eigenart des Berner Juras steht.
 
 9a … *
 Art. 58a–58c *
 
-1)
-2)
-3)
+7)
+8)
+9)
 
 BSG 141.1
 BSG 101.1
@@ -844,31 +838,35 @@ Art. 60–62a *
 …
 
 11 Finanzhilfen
-11.1 Lokale und regionale Veranstalter von Radioprogrammen
+11.1 Medienförderung *
 Art. 63
 Begünstigte
 1
-Der Kanton kann einem lokalen oder regionalen Veranstalter von Radioprogrammen im Berner Jura sowie einem französischsprachigen lokalen oder regionalen Veranstalter von Radioprogrammen im Verwaltungskreis Biel/Bienne
-Finanzhilfe gewähren. *
+Der Kanton kann folgenden Medien Finanzhilfen gewähren: *
+a * regionalen oder lokalen Medien im Berner Jura,
+b * regionalen oder lokalen französisch- oder zweisprachigen Medien im Verwaltungskreis Biel/Bienne.
+2
+Der Begriff der Medien richtet sich nach Artikel 2b des Gesetzes vom 2. November 1993 über die Information und die Medienförderung (IMG)10). *
 Art. 64
 Voraussetzungen
 1
 Die Finanzhilfe kann nur gewährt werden, wenn
-a
-
-ein gewichtiger Teil der im Versorgungsgebiet liegenden Gemeinden den
-betreffenden Veranstalter ebenfalls finanziell unterstützt,
-b
-die ausgestrahlten Programme und Sendungen weitgehend der Information dienen und zur Bildung der öffentlichen Meinung beitragen,
-c
-der informative Inhalt der Programme und Sendungen von allgemeinem
-Interesse ist und besonders öffentliche Angelegenheiten des Kantons und
-der Gemeinden betrifft.
+a * ein gewichtiger Teil der im Versorgungsgebiet liegenden Gemeinden das
+betreffende Medienangebot ebenfalls finanziell unterstützt,
+b * die Medienangebote weitgehend der Information dienen und zur Bildung
+der öffentlichen Meinung beitragen und
+c * der informative Inhalt der Medienangebote von allgemeinem Interesse ist
+und insbesondere öffentliche Angelegenheiten des Kantons und der
+Gemeinden betrifft.
 2
-Die Finanzhilfe wird jährlich gewährt.
+Sie wird jährlich gewährt. *
 3
 
-Es besteht kein Anspruch auf Finanzhilfe.
+Es besteht kein Anspruch auf Finanzhilfe. *
+
+10)
+
+BSG 107.1
 
 19
 
@@ -877,17 +875,18 @@ Es besteht kein Anspruch auf Finanzhilfe.
 Art. 65
 Höhe der Beiträge
 1
-Die Höhe der jährlichen Finanzhilfe zu Gunsten eines Veranstalters darf weder die Ausgabenbefugnis des Regierungsrates noch die Gesamtsumme der
-Beiträge übersteigen, welche die Gemeinden des betreffenden Versorgungsgebiets ausrichten.
+Die Höhe der jährlichen Finanzhilfe zugunsten eines Medienangebots darf
+weder die Ausgabenbefugnis des Regierungsrates noch die Gesamtsumme
+der Beiträge übersteigen, welche die Gemeinden des betreffenden Versorgungsgebiets ausrichten. *
 Art. 66
 Verfahren
 1
-Das Gesuch um Gewährung einer Finanzhilfe ist vom Veranstalter bei der
-Staatskanzlei einzureichen.
+Das Gesuch um Gewährung einer Finanzhilfe ist von der Medienanbieterin
+oder vom Medienanbieter bei der Staatskanzlei einzureichen. *
 2
 
 Dem Gesuch sind das Budget, die Betriebsrechnung sowie der Geschäftsplan
-des Veranstalters beizulegen.
+der Medienanbieterin oder des Medienanbieters beizulegen. *
 3
 
 Der Regierungsrat legt die Höhe der Finanzhilfe fest.
@@ -931,11 +930,11 @@ Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
 Art. 68a * Rechtspflege
 1
 Für das Verfahren und den Rechtsschutz gilt das Gesetz vom 23. Mai 1989
-über die Verwaltungsrechtspflege (VRPG)1).
+über die Verwaltungsrechtspflege (VRPG)11).
 2
 
 Abweichende Bestimmungen des Staatsbeitragsgesetzes vom 16. September
-1992 (StBG)2) über die Rechtspflege sind nicht anwendbar.
+1992 (StBG)12) über die Rechtspflege sind nicht anwendbar.
 
 13 Übergangs- und Schlussbestimmungen
 Art. 69
@@ -961,25 +960,26 @@ Folgende Erlasse werden geändert:
 2.
 3.
 4.
-1)
-2)
-3)
-4)
-5)
-6)
+11)
 
-Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)3):
+Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)13):
 Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz,
-GRG)4):
+GRG)14):
 Gesetz vom 9. April 2003 über das Interregionale Fortbildungszentrum
-(IFZG)5):
-Lotteriegesetz vom 4. Mai 19936):
+(IFZG)15):
+Lotteriegesetz vom 4. Mai 199316):
+
 BSG 155.21
 BSG 641.1
 Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+14)
 Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
+15)
 BSG 435.311
+16)
 BSG 935.52
+12)
+13)
 
 21
 
@@ -1200,14 +1200,10 @@ BAG-Fundstelle
 13-46
 13-86
 13-86
-FOJB no 50 |
-FOJB Nr. 50
-FOJB no 50 |
-FOJB Nr. 50
-FOJB no 50 |
-FOJB Nr. 50
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 20-115
 20-115
 20-115
@@ -1729,6 +1725,19 @@ Beschluss
 08.03.2021
 08.03.2021
 08.03.2021
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
 
 102.1
 Inkrafttreten
@@ -1759,6 +1768,19 @@ Inkrafttreten
 01.12.2021
 01.12.2021
 01.12.2021
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Titel 5
@@ -1788,6 +1810,19 @@ Titel 11.3
 Art. 67a
 Art. 67b
 Art. 67c
+Titel 11.1
+Art. 63 Abs. 1
+Art. 63 Abs. 1, a
+Art. 63 Abs. 1, b
+Art. 63 Abs. 2
+Art. 64 Abs. 1, a
+Art. 64 Abs. 1, b
+Art. 64 Abs. 1, c
+Art. 64 Abs. 2
+Art. 64 Abs. 3
+Art. 65 Abs. 1
+Art. 66 Abs. 1
+Art. 66 Abs. 2
 
 Änderung
 geändert
@@ -1817,6 +1852,19 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 21-094
@@ -1846,6 +1894,19 @@ BAG-Fundstelle
 21-094
 21-094
 21-094
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
 
 102.1
 
@@ -2602,7 +2663,20 @@ Art. 61
 Art. 62
 Art. 62a
 Art. 62a
+Titel 11.1
 Art. 63 Abs. 1
+Art. 63 Abs. 1
+Art. 63 Abs. 1, a
+Art. 63 Abs. 1, b
+Art. 63 Abs. 2
+Art. 64 Abs. 1, a
+Art. 64 Abs. 1, b
+Art. 64 Abs. 1, c
+Art. 64 Abs. 2
+Art. 64 Abs. 3
+Art. 65 Abs. 1
+Art. 66 Abs. 1
+Art. 66 Abs. 2
 Titel 11.3
 Art. 67a
 Art. 67b
@@ -2620,7 +2694,20 @@ Art. 68a
 08.03.2021
 17.06.2007
 08.03.2021
+05.09.2022
 08.03.2021
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
 08.03.2021
 08.03.2021
 08.03.2021
@@ -2638,7 +2725,20 @@ Art. 68a
 01.12.2021
 01.01.2008
 01.12.2021
+01.01.2024
 01.12.2021
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.12.2021
 01.12.2021
 01.12.2021
@@ -2656,6 +2756,19 @@ aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2666,17 +2779,13 @@ Titel geändert
 eingefügt
 
 BAG-Fundstelle
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 13-46
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 13-46
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 13-46
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 21-094
 21-094
 21-094
@@ -2686,7 +2795,20 @@ FOJB Nr. 50
 21-094
 07-103
 21-094
+23-073
 21-094
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
 21-094
 21-094
 21-094

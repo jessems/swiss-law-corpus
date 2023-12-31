@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne"
 lang: "fr"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/220103/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Loi
 sur le statut particulier du Jura bernois et sur la minorité francophone de
 l'arrondissement administratif de Biel/Bienne * (Loi sur le statut
 particulier, LStP)
-du 13.09.2004 (état au 01.12.2021)
+du 13.09.2004 (état au 01.01.2024)
 
 Le Grand Conseil du canton de Berne,
-en application des articles 4 et 5 de la Constitution cantonale 1),
+en application des articles 4 et 5 de la Constitution cantonale1),
 sur proposition du Conseil-exécutif,
 arrête:
 
@@ -99,7 +99,7 @@ qui résident dans la région administrative du Jura bernois;
 b * les Suisses et Suissesses de l'étranger dont la commune de vote, au sens
 de l'article 18 de la loi fédérale du 26 septembre 2014 sur les personnes
 et les institutions suisses à l'étranger (loi sur les Suisses de l'étranger,
-LSEtr)1), se situe dans la région administrative du Jura bernois.
+LSEtr)2), se situe dans la région administrative du Jura bernois.
 2
 …*
 
@@ -116,7 +116,7 @@ Art. 7
 Majorité
 1
 Le CJB prend ses décisions à la majorité des voix exprimées. *
-1)
+2)
 
 RS 195.1
 
@@ -230,7 +230,7 @@ la Direction de l’instruction publique et de la culture, le CJB lui transmet l
 3
 
 Le CJB statue, à la place du Conseil-exécutif, sur les contrats de prestations
-au sens de l’article 22 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)1) conclus avec des institutions culturelles qui se trouvent
+au sens de l’article 22 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)3) conclus avec des institutions culturelles qui se trouvent
 dans le Jura bernois. Il décide des dépenses liées aux contrats de prestations
 en même temps qu’il statue sur ces contrats. Il peut déroger à la répartition des
 coûts définie à l’article 19 LEAC moyennant l’accord des organes compétents
@@ -267,10 +267,10 @@ subventions à prélever sur le Fonds de loterie ou sur le Fonds du sport lorsqu
 1a
 
 Les dispositions des articles 50, alinéa 2 et 66, alinéa 1 de la loi cantonale du
-10 juin 2020 sur les jeux d'argent (LCJAr)2) sont réservées. *
+10 juin 2020 sur les jeux d'argent (LCJAr)4) sont réservées. *
 
-1)
-2)
+3)
+4)
 
 RSB 423.11
 RSB 935.52
@@ -444,7 +444,7 @@ b
 
 les modifications de la Constitution cantonale;
 les actes législatifs au sens des articles 2 à 4 de la loi du 18 janvier 1993
-sur les publications officielles (LPO)1), pour autant qu’ils fassent l’objet
+sur les publications officielles (LPO)5), pour autant qu’ils fassent l’objet
 d’une procédure de consultation ou qu’ils concernent spécifiquement le
 Jura bernois;
 c
@@ -456,15 +456,15 @@ autant qu’ils concernent spécifiquement le Jura bernois;
 e * les fusions ordonnées au sens de l’article 108, alinéa 3 de la Constitution
 cantonale, pour autant que des communes du Jura bernois soient concernées;
 f
-les arrêtés du Conseil-exécutif pour autant qu’ils concernent spécifiquement le Jura bernois;2)
+les arrêtés du Conseil-exécutif pour autant qu’ils concernent spécifiquement le Jura bernois;6)
 g
 les affaires relevant de la compétence des Directions définies par voie
-d’ordonnance;3)
+d’ordonnance;7)
 h
 les décisions de nomination définies par voie d’ordonnance concernant
 des agents ou des agentes de l’administration cantonale qui ont, de par la
 législation sur l’organisation, pour tâche principale de traiter à un niveau
-hiérarchique supérieur des affaires concernant le Jura bernois. 4)
+hiérarchique supérieur des affaires concernant le Jura bernois.8)
 Art. 32
 Contenu
 1
@@ -474,10 +474,10 @@ affaires définies à l’article 31 et d’émettre des propositions. *
 
 Le CJB peut, de sa propre initiative, émettre des propositions sur toute affaire
 d’intérêt général pour le Jura bernois. *
-1)
-2)
-3)
-4)
+5)
+6)
+7)
+8)
 
 RSB 103.1
 Anciennes lettres e à g
@@ -614,7 +614,7 @@ Secrétariat général
 Le CAF dispose d’un secrétariat général dont le siège est à Bienne. *
 2
 
-Il nomme le secrétaire général ou la secrétaire générale qui est engagée se lon les dispositions de la législation sur le personnel du canton.
+Il nomme le secrétaire général ou la secrétaire générale qui est engagée selon les dispositions de la législation sur le personnel du canton.
 3
 
 Le secrétaire général ou la secrétaire générale travaille selon les instructions
@@ -690,7 +690,7 @@ f*
 
 sur les affaires relatives à l'application de la loi fédérale du 5 octobre 2007
 sur les langues nationales et la compréhension entre les communautés
-linguistiques (loi sur les langues, LLC)1).
+linguistiques (loi sur les langues, LLC)9).
 2
 Le CAF peut demander à être entendu par le CJB. *
 3
@@ -727,7 +727,7 @@ Libre choix de la langue
 1
 Toute personne peut s’adresser dans la langue officielle de son choix aux autorités compétentes pour l'arrondissement administratif de Biel/Bienne. *
 
-1)
+9)
 
 RS 441.1
 
@@ -790,12 +790,12 @@ l’identité ou à la spécificité linguistique ou culturelle du Jura bernois.
 2
 
 Les dispositions de la Constitution cantonale et de la loi du 5 juin 2012 sur les
-droits politiques (LDP)1) relatives à l’initiative populaire s’appliquent à l’initiative
+droits politiques (LDP)10) relatives à l’initiative populaire s’appliquent à l’initiative
 régionale, sauf dispositions contraires de la présente loi. *
 Art. 55
 Objet
 1
-L’initiative régionale porte sur les mêmes objets que ceux admis pour l’initia tive populaire (art. 58, al.1 de la Constitution cantonale), à l’exception de la demande de révision totale de la Constitution cantonale.
+L’initiative régionale porte sur les mêmes objets que ceux admis pour l’initiative populaire (art. 58, al.1 de la Constitution cantonale), à l’exception de la demande de révision totale de la Constitution cantonale.
 Art. 56
 Examen préalable
 1
@@ -816,7 +816,7 @@ n’est pas lié à l’identité ou à la spécificité linguistique ou culture
 9a … *
 Art. 58a–58c *
 
-1)
+10)
 
 RSB 141.1
 
@@ -842,34 +842,37 @@ Art. 60–62a *
 …
 
 11 Aides financières
-11.1 Diffuseurs radiophoniques locaux et régionaux
+11.1 Aide aux médias *
 Art. 63
 Bénéficiaires
 1
-Le canton peut octroyer une aide financière à un diffuseur local ou régional
-dans le Jura bernois et à un diffuseur local ou régional d’expression française
-dans l'arrondissement administratif de Biel/Bienne. *
+Le canton peut octroyer une aide financière aux médias suivants: *
+a * médias locaux ou régionaux dans le Jura bernois,
+b * médias locaux ou régionaux d'expression française ou bilingues dans l'arrondissement administratif de Biel/Bienne.
+2
+Le terme de médias est régi par l'article 2b de la loi du 2 novembre 1993 sur
+l'information et l'aide aux médias (LIAM)11). *
 Art. 64
 Conditions d’octroi
 1
 L’aide financière ne peut être octroyée que
-a
-
-si une part importante des communes situées dans la zone de diffusion
-concernée fournissent également une aide financière;
-b
-si les programmes et les émissions proposés contribuent dans une large
-mesure à l’information et à la formation de l’opinion publique, et
-c
-si le contenu informatif des programmes et des émissions revêt un intérêt
+a * si une part importante des communes situées dans la zone de diffusion
+concernée fournissent également une aide financière à l'offre médiatique
+concernée ;
+b * si les offres médiatiques concernées contribuent dans une large mesure à
+l’information et à la formation de l’opinion publique, et
+c * si le contenu informatif des offres médiatiques concernées revêt un intérêt
 général et porte en particulier sur les affaires publiques du canton et des
 communes.
 2
-L’aide financière est octroyée annuellement.
+Elle est octroyée annuellement. *
 3
 
-Les diffuseurs concernés ne peuvent en aucun cas prétendre à l’octroi de
-l’aide financière.
+Nul ne peut prétendre à l’octroi de l’aide financière. *
+
+11)
+
+RSB 107.1
 
 102.1
 
@@ -878,17 +881,18 @@ l’aide financière.
 Art. 65
 Montant
 1
-Le montant annuel de l’aide financière ne peut excéder, pour chaque diffuseur, ni la compétence du Conseil-exécutif en matière d’autorisation de dépenses ni la somme des prestations des communes de la zone de diffusion
-concernée.
+Le montant annuel de l’aide financière ne peut excéder, pour chaque offre
+médiatique, ni la compétence du Conseil-exécutif en matière d’autorisation de
+dépenses ni la somme des subventions des communes de la zone de diffusion
+concernée. *
 Art. 66
 Procédure
 1
-Le diffuseur qui requiert une aide financière du canton présente une demande
-auprès de la Chancellerie d’Etat.
+La diffuseuse ou le diffuseur qui requiert une aide financière du canton présente une demande auprès de la Chancellerie d’Etat. *
 2
 
-Le requérant joint à sa demande son budget, son compte d’exploitation et son
-plan d’affaires.
+La requérante ou le requérant joint à sa demande son budget, son compte
+d’exploitation et son plan d’affaires. *
 3
 
 Le Conseil-exécutif fixe le montant de l’aide financière.
@@ -896,8 +900,7 @@ Le Conseil-exécutif fixe le montant de l’aide financière.
 11.2 Organe de statistique du Jura bernois
 Art. 67
 1
-Le canton peut octroyer une aide financière à un organe de statistique du
-Jura bernois pour l’établissement de statistiques qui concernent le Jura bernois.
+Le canton peut octroyer une aide financière à un organe de statistique du Jura bernois pour l’établissement de statistiques qui concernent le Jura bernois.
 
 11.3 Organisations faîtières actives dans les domaines du
 développement et de la coopération *
@@ -932,10 +935,10 @@ Le Conseil-exécutif édicte les dispositions d’exécution nécessaires.
 Art. 68a * Voies de droit
 1
 La procédure et la protection juridique sont régies par la loi du 23 mai 1989
-sur la procédure et la juridiction administratives (LPJA)1).
+sur la procédure et la juridiction administratives (LPJA)12).
 2
 
-Les dispositions dérogatoires de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)2) relatives aux voies de droit ne sont pas applicables.
+Les dispositions dérogatoires de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)13) relatives aux voies de droit ne sont pas applicables.
 
 13 Dispositions transitoires et dispositions finales
 Art. 69
@@ -963,24 +966,25 @@ Les actes législatifs suivants sont modifiés:
 2.
 3.
 4.
-1)
-2)
-3)
-4)
-5)
-6)
+12)
 
-Loi du 5 mai 1980 sur les droits politiques (LDP):3)
-Loi du 8 novembre 1988 sur le Grand Conseil (LGC):4)
+Loi du 5 mai 1980 sur les droits politiques (LDP):14)
+Loi du 8 novembre 1988 sur le Grand Conseil (LGC):15)
 Loi du 9 avril 2003 sur le Centre interrégional de perfectionnement
-(LCIP):5)
-Loi du 4 mai 1993 sur les loteries:6)
+(LCIP):16)
+Loi du 4 mai 1993 sur les loteries:17)
+
 RSB 155.21
 RSB 641.1
 Abrogée par L du 5. 6. 2012 sur les droits politiques; RSB 141.1
+15)
 Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
+16)
 RSB 435.311
+17)
 RSB 935.52
+13)
+14)
 
 102.1
 
@@ -1189,14 +1193,10 @@ Art. 5 al. 2
 13-46
 13-86
 13-86
-FOJB no 50 |
-FOJB Nr. 50
-FOJB no 50 |
-FOJB Nr. 50
-FOJB no 50 |
-FOJB Nr. 50
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 20-115
 20-115
 20-115
@@ -1729,6 +1729,19 @@ Décision
 08.03.2021
 08.03.2021
 08.03.2021
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
 
 24
 Entrée en vigueur
@@ -1763,6 +1776,19 @@ Entrée en vigueur
 01.12.2021
 01.12.2021
 01.12.2021
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -1801,6 +1827,19 @@ Titre 11.3
 Art. 67a
 Art. 67b
 Art. 67c
+Titre 11.1
+Art. 63 al. 1
+Art. 63 al. 1, a
+Art. 63 al. 1, b
+Art. 63 al. 2
+Art. 64 al. 1, a
+Art. 64 al. 1, b
+Art. 64 al. 1, c
+Art. 64 al. 2
+Art. 64 al. 3
+Art. 65 al. 1
+Art. 66 al. 1
+Art. 66 al. 2
 
 modifié
 modifié
@@ -1833,6 +1872,19 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 21-094
 21-094
@@ -1865,6 +1917,19 @@ introduit
 21-094
 21-094
 21-094
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
 
 25
 
@@ -2643,7 +2708,20 @@ Art. 61
 Art. 62
 Art. 62a
 Art. 62a
+Titre 11.1
 Art. 63 al. 1
+Art. 63 al. 1
+Art. 63 al. 1, a
+Art. 63 al. 1, b
+Art. 63 al. 2
+Art. 64 al. 1, a
+Art. 64 al. 1, b
+Art. 64 al. 1, c
+Art. 64 al. 2
+Art. 64 al. 3
+Art. 65 al. 1
+Art. 66 al. 1
+Art. 66 al. 2
 Titre 11.3
 Art. 67a
 Art. 67b
@@ -2661,7 +2739,20 @@ Art. 68a
 08.03.2021
 17.06.2007
 08.03.2021
+05.09.2022
 08.03.2021
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
 08.03.2021
 08.03.2021
 08.03.2021
@@ -2679,7 +2770,20 @@ Art. 68a
 01.12.2021
 01.01.2008
 01.12.2021
+01.01.2024
 01.12.2021
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.12.2021
 01.12.2021
 01.12.2021
@@ -2697,6 +2801,19 @@ abrogé
 abrogé
 introduit
 abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 introduit
@@ -2709,17 +2826,13 @@ introduit
 21-094
 21-094
 13-68
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 13-46
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 13-46
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 13-46
-FOJB no 50 |
-FOJB Nr. 50
+FOJB no 50 | FOJB Nr. 50
 21-094
 21-094
 21-094
@@ -2729,7 +2842,20 @@ FOJB Nr. 50
 21-094
 07-103
 21-094
+23-073
 21-094
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
 21-094
 21-094
 21-094
@@ -2737,3 +2863,7 @@ FOJB Nr. 50
 12-91
 12-91
 12-91
+
+29
+
+102.1
