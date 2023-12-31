@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.3"
 title: "Gesetz über die Videoüberwachung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/7469/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/7937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Videoüberwachung
 
 (VidG)
 
-vom 07.12.2010 (Fassung in Kraft getreten am 01.01.2022)
+vom 07.12.2010 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Videoüberwachungsanlagen können in der Öffentlichkeit auf öffentlichem Grund eingerichtet oder betrieben werden, um Übergriffen auf Personen und Sachen vorzubeugen und zur Verfolgung und zur Ahndung solcher Übergriffe beizutragen.
 
-<sup>2</sup> Videoüberwachungsanlagen ohne Datenaufzeichnung müssen vor der Inbetriebnahme der Oberamtsperson und der oder dem Datenschutzbeauftragten gemeldet werden.
+<sup>2</sup> Videoüberwachungsanlagen ohne Datenaufzeichnung müssen vor der Inbetriebnahme der Oberamtsperson und der oder dem Öffentlichkeits- und Datenschutzbeauftragten (der oder dem Beauftragten) gemeldet werden.
 
 <sup>3</sup> Videoüberwachungsanlagen mit Datenaufzeichnung sind den folgenden besonderen Anforderungen unterstellt.
 
@@ -69,12 +69,15 @@ beschliesst:
 
 <sup>2</sup> Jede Videoüberwachungsanlage muss in einem Benutzungsreglement dokumentiert werden, das die technischen Eigenschaften und die zur Einhaltung der allgemeinen Anforderungen des Datenschutzes getroffenen Massnahmen umschreibt.
 
+<sup>3</sup> Vor jeder Installation einer neuen Anlage zur systematischen Videoüberwachung von grossen Teilen des öffentlichen Raums muss eine Datenschutz-Folgenabschätzung im Sinne von Artikel 41 des Gesetzes vom 12. Oktober 2023 über den Datenschutz durchgeführt werden.
+
 ###### Art. 5 Videoüberwachung mit Datenaufzeichnung – Bewilligung
 
 <sup>1</sup> Wer eine Videoüberwachungsanlage mit Datenaufzeichnung in Betrieb nehmen will, braucht eine Bewilligung. Die Bewilligung wird erteilt, wenn:
 
 - a) der Grundsatz der Verhältnismässigkeit nach Artikel 4 Abs. 1 Bst. a eingehalten erscheint;
-- b) die im Benutzungsreglement aufgeführten Massnahmen ausreichend erscheinen, um die allgemeinen Anforderungen und den Datenschutz einzuhalten.
+- b) die im Benutzungsreglement aufgeführten Massnahmen ausreichend erscheinen, um die allgemeinen Anforderungen und den Datenschutz einzuhalten;
+- c) in den Fällen nach Artikel 4 Abs. 3 eine Datenschutz-Folgenabschätzung durchgeführt wurde und deren Schlussfolgerungen bekannt sind.
 
 <sup>2</sup> Die Oberamtsperson ist für die Ausstellung der Bewilligung zuständig; sie entscheidet nach Einholen der Stellungnahme der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation und gegebenenfalls derjenigen Gemeinde, auf deren Gebiet die Einrichtung der Überwachungsanlage vorgesehen ist. Den Organen, die Stellung genommen haben, wird eine Kopie des Entscheides zugestellt.
 
@@ -94,7 +97,7 @@ beschliesst:
 
 ###### Art. 7 Videoüberwachung ohne Datenaufzeichnung
 
-<sup>1</sup> Die Verwaltungsorgane und Privatpersonen, die eine Videoüberwachungsanlage ohne Datenaufzeichnung aufstellen wollen, müssen vorgängig die Oberamtsperson und die Datenschutzbeauftragte oder den Datenschutzbeauftragten benachrichtigen. Die Verwaltungsorgane informieren gleichzeitig die Direktion des Staatsrates, welcher sie angehören oder zugeordnet sind oder in deren Zuständigkeitsbereich die Tätigkeit fällt, die im zu überwachenden Raum ausgeübt wird.
+<sup>1</sup> Die Verwaltungsorgane und Privatpersonen, die eine Videoüberwachungsanlage ohne Datenaufzeichnung aufstellen wollen, müssen vorgängig die Oberamtsperson und die Beauftragte oder den Beauftragten benachrichtigen. Die Verwaltungsorgane informieren gleichzeitig die Direktion des Staatsrates, der sie angehören oder zugeordnet sind oder in deren Zuständigkeitsbereich die Tätigkeit fällt, die im zu überwachenden Raum ausgeübt wird.
 
 <sup>2</sup> Artikel 4 Abs. 1 Bst. b gilt auch für die Videoüberwachung ohne Datenaufzeichnung.
 
@@ -140,12 +143,26 @@ beschliesst:
 |---|---|---|---|---|
 | 07.12.2010 | Erlass | Grunderlass | 01.01.2012 | 2010_149 |
 | 07.10.2021 | Art. 5 Abs. 2 | geändert | 01.01.2022 | 2021_121 |
+| 12.10.2023 | Art. 3 Abs. 2 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 4 Abs. 3 | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 5 Abs. 1, b) | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 5 Abs. 1, c) | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 5 Abs. 2 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 6 Abs. 1 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 7 Abs. 1 | geändert | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.12.2010 | 01.01.2012 | 2010_149 |
+| Art. 3 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 4 Abs. 3 | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 5 Abs. 1, b) | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 5 Abs. 1, c) | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 5 Abs. 2 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 5 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 6 Abs. 1 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 7 Abs. 1 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 
 [^1]: Datum des Inkrafttretens: 1. Januar 2012 (StRB 08.02.2011).
