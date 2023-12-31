@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446"
 title: "Ordinanza del 18 novembre 1992 concernente la misurazione ufficiale (OMU)"
 short: "OMU"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20230901-it-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la misurazione ufficiale
 
 (OMU)
 
-del 18 novembre 1992 (Stato 1° settembre 2023)
+del 18 novembre 1992 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -26,17 +26,20 @@ ordina:
 
 # Capitolo 1: Disposizioni generali
 
-###### Art. 1[^5] Definizione e scopo
+###### Art. 1[^5] Funzioni della misurazione ufficiale
 
-<sup>1</sup> Sono considerate misurazioni ufficiali ai sensi dell’articolo 950 CC le misurazioni catastali per l’impianto e la tenuta del registro fondiario approvate dal Cantone e riconosciute dalla Confederazione.
+La misurazione ufficiale:
 
-<sup>2</sup> I dati della misurazione ufficiale sono geodati di riferimento utilizzati da autorità della Confederazione, dei Cantoni e dei Comuni nonché dall’economia, dalla scienza e da terzi per ottenere geoinformazioni.
+- a. mette a disposizione delle autorità federali, cantonali e comunali nonché dell’economia, della scienza e di terzi i geodati di riferimento secondo l’articolo 29 capoverso 1 LGI relativi a oggetti situati su, sopra o sotto la superficie terrestre;
+- b. assicura la disponibilità dei geodati necessari per l’impianto e la tenuta del registro fondiario ai sensi dell’articolo 950 CC.
 
 ###### Art. 1a[^6] Rapporto con il diritto generale in materia di geoinformazione
 
 Per quanto la presente ordinanza non preveda prescrizioni particolari, alla misurazione ufficiale si applica l’ordinanza del 21 maggio 2008[^7] sulla geoinformazione (OGI).
 
-###### Art. 2[^8]
+###### Art. 2[^8] Cooperazione dei Cantoni, audizione delle organizzazioni
+
+Nella preparazione di norme tecniche e altre disposizioni federali nell’ambito di validità della presente ordinanza che non riguardano esclusivamente l’Amministrazione federale, la Confederazione assicura in modo idoneo la partecipazione dei Cantoni e l’audizione delle organizzazioni partner.
 
 ###### Art. 3[^9] Pianificazione e attuazione
 
@@ -44,72 +47,61 @@ Per quanto la presente ordinanza non preveda prescrizioni particolari, alla misu
 
 <sup>2</sup> I Cantoni allestiscono i piani d’attuazione che costituiscono la base per la conclusione di accordi di programma giusta l’articolo 31 capoverso 2 LGI.
 
-<sup>3</sup> In occasione di ricomposizioni particellari e nelle regioni in cui un riordino fondiario o selvicolo necessario non è realizzabile in un prossimo avvenire, i lavori tecnici di rilevamento dei dati relativi al livello d’informazione «beni immobili» sono eseguiti secondo una procedura semplificata. Il DDPS stabilisce i requisiti tecnici.
+<sup>3</sup> ...[^10]
 
 ###### Art. 4 Impianti militari
 
-È fatta riserva delle prescrizioni sulla misurazione di impianti militari che derogano alla presente ordinanza.
+<sup>1</sup> È fatta riserva delle prescrizioni sulla misurazione di impianti militari che derogano alla presente ordinanza.
+
+<sup>2</sup> In caso di conversione di impianti militari all’uso civile, il DDPS disciplina la procedura per il loro inserimento nella misurazione ufficiale e la copertura dei costi.[^11]
 
 # Capitolo 2: Contenuto della misurazione ufficiale
 
-###### Art. 5 Componenti della misurazione ufficiale
+###### Art. 5[^12] Componenti della misurazione ufficiale
+
+<sup>1</sup>
 
 Sono componenti della misurazione ufficiale:
 
-- a. i punti fissi e i segni di terminazione;
-- b.[^10] i dati secondo il modello dei dati della misurazione ufficiale;
-- c.[^11] il piano per il registro fondiario e gli altri estratti dei dati della misurazione ufficiale allestiti per la tenuta del registro fondiario;
-- d. i documenti tecnici da allestire;
-- e. le componenti e le basi della misurazione ufficiale secondo il vecchio regime;
-- f.[^12] il piano di base della misurazione ufficiale.
+- a. i dati;
+- b. i segni dei punti fissi e i segni di terminazione sul terreno (segni puntuali);
+- c. i documenti tecnici e amministrativi;
+- d. le componenti e le basi della misurazione ufficiale secondo il vecchio regime.
 
-###### Art. 6[^13] Modello dei dati della misurazione ufficiale
+<sup>2</sup> Il DDPS regola i dettagli, in particolare i prodotti derivati dai dati della misurazione ufficiale. È fatto salvo l’articolo 7.
 
-<sup>1</sup> Il modello dei dati descrive il contenuto, conformemente al catalogo degli oggetti, e la struttura dei dati in un linguaggio di descrizione dei dati normalizzato.
+###### Art. 6[^13] Modello di geodati della misurazione ufficiale
+
+<sup>1</sup> Il DDPS stabilisce i requisiti del modello di geodati per la misurazione ufficiale, segnatamente per quanto riguarda il contenuto, le dimensioni, la precisione e l’attendibilità. Il modello di geodati può avere una struttura modulare.
+
+<sup>2</sup> Non sono ammesse estensioni cantonali del modello di geodati.
+
+###### Art. 6a[^14]
+
+###### Art. 6<sup>bis</sup>[^15]
+
+###### Art. 7[^16] Piano per il registro fondiario
+
+<sup>1</sup> Il piano per il registro fondiario è un estratto analogico o digitale dei dati della misurazione ufficiale.
 
 <sup>2</sup>
 
-Il catalogo degli oggetti comprende i livelli d’informazione seguenti:
+Contiene almeno i dati su:
 
-- a. i punti fissi;
-- b. la copertura del suolo;
-- c. gli oggetti singoli;
-- d. l’altimetria;
-- e. la nomenclatura;
-- f. i beni immobili;
-- g. le condotte sotterranee;
-- h.[^14] i confini giurisdizionali;
-- i.[^15] gli spostamenti di terreno permanenti;
-- j.[^16] gli indirizzi degli edifici;
-- k.[^17] le suddivisioni amministrative.
+- a. i punti e le linee di confine dei beni immobili (art. 943 cpv. 1 n. 1 CC);
+- b. i punti e le linee di confine dei diritti per sé stanti e permanenti costituiti sui fondi e differenziati secondo la superficie (art. 943 cpv. 1 n. 2 CC);
+- c. le miniere (art. 943 cpv. 1 n. 3 CC);
+- d. i territori interessati da spostamenti di terreno permanenti (art. 660*a* CC).
 
-<sup>3</sup> Il livello d’informazione «beni immobili» comprende i fondi ai sensi dell’articolo 655 capoverso 2 CC, sempre che possano essere differenziati secondo la superficie, eccettuate le quote di comproprietà.[^18]
+<sup>3</sup> L’insieme minimo del piano ha effetto sul registro fondiario (art. 971–974 CC).
 
-###### Art. 6a[^19] Competenza del DDPS
+<sup>4</sup> I Cantoni possono prescrivere che oltre ai dati della misurazione ufficiale anche i confini delle servitù siano rappresentati, sempreché sia possibile una chiara definizione planimetrica.
 
-<sup>1</sup> Il DDPS definisce il catalogo degli oggetti e stabilisce i dati da rilevare, la loro precisione e attendibilità, nonché le altre esigenze ad essi relative. Per motivi imperativi di ordine materiale può derogare agli articoli 3, 10 e 17 OGI[^20] [^21].
+<sup>5</sup> Il Dipartimento federale di giustizia e polizia (DFGP) e il DDPS stabiliscono congiuntamente i requisiti del piano per il registro fondiario e degli altri estratti, segnatamente per quanto riguarda il contenuto e la presentazione.
 
-<sup>2</sup> Stabilisce l’interfaccia della misurazione ufficiale (IMU).
+###### Art. 8 e 9[^17]
 
-<sup>3</sup> Stabilisce il contenuto e disciplina la tenuta a giorno e la gestione degli estratti dei dati della misurazione ufficiale e dei documenti tecnici da allestire.
-
-###### Art. 6<sup>bis</sup>[^22]
-
-###### Art. 7[^23] Piano per il registro fondiario
-
-<sup>1</sup> Il piano per il registro fondiario è l’estratto grafico analogico o digitale allestito sulla base dei dati della misurazione ufficiale che, come parte integrante del registro fondiario, delimita i beni immobili, i diritti per sé stanti e permanenti nonché le miniere, differenziati secondo la superficie; ad esso sono conferiti gli effetti giuridici delle iscrizioni nel registro fondiario.[^24]
-
-<sup>2</sup> Nel piano per il registro fondiario sono indicati i contenuti dei livelli d’informazione «punti fissi», «copertura del suolo», «oggetti singoli», «nomenclatura», «beni immobili», «condotte sotterranee», «confini giurisdizionali», «indirizzi degli edifici» e «suddivisioni amministrative».[^25]
-
-<sup>3</sup> I Cantoni possono prescrivere che oltre ai dati della misurazione ufficiale anche i confini delle servitù siano rappresentati, sempreché sia possibile una chiara definizione planimetrica.
-
-<sup>4</sup> La Direzione federale delle misurazioni catastali definisce il modello di rappresentazione del piano per il registro fondiario.[^26]
-
-###### Art. 8 e 9[^27]
-
-###### Art. 10[^28] Ampliamenti cantonali del modello dei dati della Confederazione
-
-I Cantoni possono ampliare i contenuti della misurazione ufficiale previsti dal diritto federale nei limiti stabiliti dal DDPS[^29] e prescrivere esigenze supplementari in materia di misurazione.
+###### Art. 10[^18]
 
 # Capitolo 3: Demarcazione
 
@@ -119,7 +111,7 @@ I Cantoni possono ampliare i contenuti della misurazione ufficiale previsti dal 
 
 <sup>1</sup> La demarcazione comprende l’accertamento dei confini e la posa dei segni di terminazione.
 
-<sup>2</sup> Devono essere fissati con termini i confini territoriali, i confini degli immobili nonché i confini di diritti per sé stanti e permanenti (sempre che possano essere differenziati secondo la superficie).
+<sup>2</sup> Devono essere fissati con termini i confini giurisdizionali, i confini dei beni immobili nonché i confini dei diritti per sé stanti e permanenti (sempre che possano essere differenziati secondo la superficie). È fatto salvo l’articolo 17.[^19]
 
 ###### Art. 12 Diritto cantonale
 
@@ -135,18 +127,18 @@ Nei limiti della presente ordinanza i Cantoni emanano prescrizioni sulla demarca
 
 I Cantoni possono disporre che l’accertamento dei confini avvenga in base a piani, riprese fotogrammetriche o altri documenti idonei:
 
-- a.[^30] nelle zone agricole e forestali delle regioni di montagna o di estivazione secondo il catasto della produzione agricola[^31] nonché in quelle non produttive;
-- b. nell’ambito della tenuta a giorno, sempreché i proprietari interessati diano il loro consenso.
+- a.[^20] nelle zone agricole e forestali delle regioni di montagna o di estivazione secondo il catasto della produzione agricola[^21] nonché in quelle non produttive;
+- b.[^22] nell’ambito della tenuta a giorno, sempreché i proprietari fondiari interessati diano il loro consenso.
 
-###### Art. 14[^32] Tracciato dei confini
+###### Art. 14[^23] Tracciato dei confini
 
-<sup>1</sup> Come linea di confine vale la retta o un arco di cerchio tra due punti del confine.
+<sup>1</sup> Come linea di confine vale una linea o un arco di cerchio tra due punti di confine.
 
-<sup>2</sup> In occasione del primo rilevamento, del rinnovamento o dei lavori di tenuta a giorno del livello d’informazione «beni immobili» occorre tendere a una semplificazione del tracciato dei confini. Le linee di confine esistenti devono essere per quanto possibile rettificate.
+<sup>2</sup> In occasione del primo rilevamento, del rinnovamento o dei lavori di tenuta a giorno permanente occorre tendere a una semplificazione del tracciato dei confini. Le linee di confine esistenti devono essere per quanto possibile rettificate.
 
-###### Art. 14a[^33] Correzione di contraddizioni
+###### Art. 14a[^24] Correzione di contraddizioni
 
-Le contraddizioni tra i piani della misurazione ufficiale e la realtà o tra i piani stessi sono corrette d’ufficio.
+Le contraddizioni tra i dati della misurazione ufficiale e la situazione sul terreno o tra il piano per il registro fondiario e altri piani della misurazione ufficiale sono corrette d’ufficio, tenendo conto dell’articolo 668 capoverso 2 CC.
 
 ## Sezione 3: Posa dei segni di terminazione
 
@@ -156,7 +148,7 @@ I segni di terminazione devono essere posati in modo che i confini siano sempre 
 
 ###### Art. 16 Momento della posa
 
-<sup>1</sup> Di regola i segni di terminazione devono essere posati prima del rilevamento dei dati del livello d’informazione «beni immobili».
+<sup>1</sup> Di regola i segni di terminazione devono essere posati prima che i confini siano rilevati per la prima volta.[^25]
 
 <sup>2</sup>
 
@@ -176,10 +168,10 @@ La posa di singoli segni di terminazione può avvenire dopo il rilevamento dei d
 I Cantoni possono prevedere ulteriori eccezioni, segnatamente:
 
 - a. nelle regioni in cui beni immobili nonché diritti per sé stanti e permanenti differenziati secondo la superficie devono fare oggetto di riordino fondiario;
-- b.[^34] per i beni immobili nonché diritti per sé stanti e permanenti differenziati secondo la superficie, i cui segni di terminazione sono costantemente minacciati dall’attività agricola o da altre cause;
-- c.[^35] in zone agricole e forestali delle regioni di montagna o di estivazione secondo il catasto della produzione agricola, nonché nelle regioni non produttive.
+- b.[^26] per i beni immobili nonché diritti per sé stanti e permanenti differenziati secondo la superficie, i cui segni di terminazione sono costantemente minacciati dall’attività agricola o da altre cause;
+- c.[^27] in zone agricole e forestali delle regioni di montagna o di estivazione secondo il catasto della produzione agricola, nonché nelle regioni non produttive.
 
-# Capitolo 4: Primo rilevamento, rinnovamento, tenuta a giorno e progetti pilota[^36]
+# Capitolo 4: Primo rilevamento, rinnovamento, tenuta a giorno e progetti pilota[^28]
 
 ## Sezione 1: Disposizioni generali
 
@@ -187,25 +179,25 @@ I Cantoni possono prevedere ulteriori eccezioni, segnatamente:
 
 <sup>1</sup> Per primo rilevamento s’intende l’allestimento delle componenti della misurazione ufficiale nelle regioni per le quali non esiste una misurazione ufficiale riconosciuta definitivamente nonché nelle regioni ai sensi dell’articolo 51 capoversi 3 e 4.
 
-<sup>2</sup> Per rinnovamento s’intende l’allestimento delle componenti della misurazione ufficiale secondo il nuovo regime mediante trasformazione e completamento di una misurazione ufficiale riconosciuta come definitiva.
+<sup>2</sup> Per rinnovamento s’intende la trasformazione o il completamento di una misurazione ufficiale riconosciuta come definitiva per adeguarla alle prescrizioni attuali.[^29]
 
 <sup>3</sup> Per tenuta a giorno s’intende l’adeguamento delle componenti della misurazione ufficiale alle mutate situazioni giuridiche ed effettive.
 
 ###### Art. 19 Metodo
 
-La Direzione federale delle misurazioni catastali[^37] può emanare direttive concernenti il primo rilevamento, il rinnovamento e la tenuta a giorno.
+Il servizio specializzato Direzione federale delle misurazioni catastali[^30] può emanare direttive concernenti il primo rilevamento, il rinnovamento e la tenuta a giorno.
 
-###### Art. 20[^38] Sistema di riferimento geodetico
+###### Art. 20[^31] Sistema di riferimento geodetico
 
-Il riferimento planimetrico e altimetrico della misurazione ufficiale si fonda sugli articoli 4 e 5 OGI[^39].
+Il riferimento planimetrico e altimetrico della misurazione ufficiale si fonda sugli articoli 4 e 5 OGI[^32].
 
-###### Art. 21[^40] Data dell’esecuzione
+###### Art. 21[^33] Data dell’esecuzione
 
-<sup>1</sup> La Direzione federale delle misurazioni catastali e il servizio cantonale competente pianificano l’esecuzione della misurazione ufficiale sulla base dell’accordo di programma.
+<sup>1</sup> Il servizio specializzato Direzione federale delle misurazioni catastali e il servizio cantonale competente pianificano l’esecuzione della misurazione ufficiale sulla base dell’accordo di programma.
 
 <sup>2</sup> Il Cantone stabilisce la data dell’esecuzione delle singole misurazioni. Esso disciplina la procedura d’indagine conoscitiva.
 
-<sup>3</sup> Il Cantone può stabilire che il primo rilevamento e il rinnovamento siano eseguiti a tappe. Ogni tappa comprende almeno un livello d’informazione completo e si estende a un più vasto territorio contiguo; la prima tappa deve comprendere il livello d’informazione «punti fissi». Se dal profilo tecnico, si rivela opportuna un’altra procedura, il Cantone la sottopone alla Direzione federale delle misurazioni catastali per approvazione.
+<sup>3</sup> ...[^34]
 
 ## Sezione 2: Tenuta a giorno
 
@@ -213,11 +205,13 @@ Il riferimento planimetrico e altimetrico della misurazione ufficiale si fonda s
 
 Tutte le componenti della misurazione ufficiale soggiacciono all’obbligo della tenuta a giorno.
 
-###### Art. 23 Tenuta a giorno permanente
+###### Art. 23[^35] Tenuta a giorno permanente
 
-<sup>1</sup> Le componenti della misurazione ufficiale per la cui tenuta a giorno può essere istituito un sistema di comunicazione, devono essere aggiornate entro un anno da quando è avvenuta una modifica.[^41]
+<sup>1</sup> Le componenti della misurazione ufficiale per la cui tenuta a giorno può essere istituito un sistema di comunicazione, devono essere aggiornate entro sei mesi da quando è avvenuta una modifica.
 
-<sup>2</sup> I Cantoni organizzano il sistema di comunicazione e fissano i termini della tenuta a giorno.
+<sup>2</sup> Sentito il servizio specializzato Direzione federale delle misurazioni catastali, in casi fondati i Cantoni possono prevedere termini differenti.
+
+<sup>3</sup> I Cantoni organizzano il sistema di comunicazione.
 
 ###### Art. 24 Tenuta a giorno periodica
 
@@ -225,35 +219,21 @@ Tutte le componenti della misurazione ufficiale soggiacciono all’obbligo della
 
 <sup>2</sup> Ciascuna tenuta a giorno periodica deve estendersi ad un più vasto territorio contiguo.
 
-<sup>3</sup> Il ciclo della tenuta a giorno si fonda per quanto possibile su quello della misurazione nazionale. Non può superare i 12 anni.[^42]
+<sup>3</sup> Il ciclo di tenuta a giorno si fonda per quanto possibile su quello della misurazione nazionale. Non può superare i 12 anni. Il DDPS disciplina i dettagli della tenuta a giorno.[^36]
 
-###### Art. 25 Tenuta a giorno e registro fondiario
-
-<sup>1</sup> L’ufficiale del registro fondiario può iscrivere nel registro fondiario la divisione o riunione di fondi, nonché diritti per sé stanti e permanenti differenziati secondo la superficie solo qualora venga esibito il documento di mutazione, firmato dall’ingegnere geometra competente iscritto nel registro dei geometri.[^43]
-
-<sup>2</sup> Per il rimanente i Cantoni disciplinano le relazioni tra misurazione ufficiale e registro fondiario.
+###### Art. 25[^37]
 
 ## Sezione 3: Verifica
 
-###### Art. 26
+###### Art. 26[^38]
 
-<sup>1</sup> L’autorità cantonale di vigilanza sulle misurazioni esamina, secondo le direttive della Direzione federale delle misurazioni catastali, qualità e completezza di tutte le componenti della misurazione ufficiale. È fatta riserva del capoverso 2.
-
-<sup>2</sup> L’esecuzione della verifica dei punti fissi planimetrici 2 nonché dei punti fissi altimetrici 2 compete all’Ufficio federale di topografia. Il DDPS definisce i termini «punto fisso planimetrico» e «punto fisso altimetrico».
+Il servizio cantonale di vigilanza sulle misurazioni (art. 42) esamina, secondo le direttive del servizio specializzato Direzione federale delle misurazioni catastali, qualità e completezza di tutte le componenti della misurazione ufficiale.
 
 ## Sezione 4: Procedura d’opposizione, approvazione e indennizzo
 
-###### Art. 27 Esame preliminare
+###### Art. 27[^39]
 
-<sup>1</sup> Terminata la verifica, la Direzione federale delle misurazioni catastali esamina se le esigenze della Confederazione sono state rispettate. Essa designa i documenti da presentare.[^44]
-
-<sup>2</sup> Essa comunica al Cantone il risultato dell’esame in un rapporto e gli garantisce il versamento dell’indennizzo, sempre che siano state corrette le carenze rilevate.
-
-<sup>3</sup> Eventuali carenze rilevate nel rapporto devono essere corrette prima del deposito pubblico.
-
-<sup>4</sup> La Confederazione e il Cantone possono convenire di rinunciare all’esame preliminare.[^45]
-
-###### Art. 28[^46] Deposito pubblico
+###### Art. 28[^40] Deposito pubblico
 
 <sup>1</sup> Al termine del primo rilevamento o di un rinnovamento della misurazione ufficiale e dopo la correzione di contraddizioni giusta l’articolo 14*a*, se sono toccati i diritti reali dei proprietari fondiari viene eseguito un deposito pubblico con procedura d’opposizione.
 
@@ -266,38 +246,38 @@ I Cantoni disciplinano la procedura tenendo conto dei principi seguenti:
 - a. il deposito pubblico dura 30 giorni;
 - b. il deposito è pubblicato ufficialmente;
 - c. i proprietari fondiari il cui indirizzo è noto sono inoltre informati per posta normale sul deposito e sui rimedi giuridici a loro disposizione;
-- d. al proprietario fondiario che lo richiede è spedita una copia dell’estratto del piano per il registro fondiario;
+- d.[^41] al proprietario fondiario che lo richiede è spedito un estratto del piano per il registro fondiario relativo al suo fondo secondo l’articolo 7 capoverso 2 lettere a–c.
 - e. la decisione su opposizione può essere impugnata dinanzi a un’autorità cantonale; essa esamina liberamente la decisione;
-- f. quale ultima istanza cantonale deve essere possibile il ricorso a un tribunale giusta l’articolo 75 capoverso 2 della legge del 17 giugno 2005[^47] sul Tribunale federale.
+- f. quale ultima istanza cantonale deve essere possibile il ricorso a un tribunale giusta l’articolo 75 capoverso 2 della legge del 17 giugno 2005[^42] sul Tribunale federale.
 
-###### Art. 29[^48] Approvazione
+<sup>4</sup> Possono prevedere che il deposito pubblico e la pubblicazione ufficiale siano effettuati esclusivamente per via elettronica.[^43]
 
-<sup>1</sup>
+###### Art. 29[^44] Approvazione
 
-Ultimata la procedura di deposito pubblico, compresa la liquidazione delle opposizioni presentate in prima istanza, l’autorità cantonale competente approva, indipendentemente dalle controversie non ancora liquidate in via giudiziaria, i dati della misurazione ufficiale e gli estratti allestiti sulla loro base, segnatamente il piano per il registro fondiario, se:
-
-- a. i dati soddisfano i requisiti tecnici e qualitativi del diritto federale;
-- b. un eventuale esame preliminare ha avuto di principio esito positivo; e
-- c. le carenze emerse in occasione di un esame preliminare sono state eliminate.[^49]
+<sup>1</sup> Ultimata la procedura di deposito pubblico, compresa l’evasione delle opposizioni presentate in prima istanza, l’autorità cantonale competente approva, indipendentemente dalle controversie non ancora liquidate in via giudiziaria, i dati della misurazione ufficiale e gli estratti allestiti sulla loro base, segnatamente il piano per il registro fondiario, se i dati soddisfano i requisiti tecnici e qualitativi del diritto federale.[^45]
 
 <sup>2</sup> Con l’approvazione, questi elementi della misurazione assumono la forza probatoria di documenti pubblici.
 
-###### Art. 30[^50] Riconoscimento da parte della Confederazione
+###### Art. 30[^46] Riconoscimento da parte della Confederazione
 
-La Direzione federale delle misurazioni catastali riconosce i lavori di misurazione se:
+<sup>1</sup>
 
-- a. i dati soddisfano i requisiti tecnici e qualitativi del diritto federale; e
+Il servizio specializzato Direzione federale delle misurazioni catastali riconosce i lavori di misurazione se:
+
+- a. la sua verifica formale ha mostrato che i dati soddisfano i requisiti del diritto federale; e
 - b. i lavori di misurazione sono stati approvati dal Cantone.
 
-###### Art. 30<sup>bis</sup>[^51]
+<sup>2</sup> Esso designa i documenti che l’autorità cantonale competente deve presentare.
 
-## Sezione 5:[^52] Progetti pilota
+###### Art. 30<sup>bis</sup>[^47]
+
+## Sezione 5:[^48] Progetti pilota
 
 ###### Art. 30a
 
 <sup>1</sup>
 
-Nell’ambito della misurazione ufficiale, la Direzione federale delle misurazioni catastali può approvare progetti pilota in singoli Cantoni o per aree geografiche limitate a scopo di sperimentazione e sviluppo:
+Nell’ambito della misurazione ufficiale, il servizio specializzato Direzione federale delle misurazioni catastali può approvare progetti pilota in singoli Cantoni o per aree geografiche limitate a scopo di sperimentazione e sviluppo:
 
 - a. di nuove procedure e competenze;
 - b. di nuove tecnologie;
@@ -308,28 +288,28 @@ Nell’ambito della misurazione ufficiale, la Direzione federale delle misurazio
 Per ogni progetto pilota il DDPS emana in un’ordinanza separata, in accordo con gli uffici federali interessati, le disposizioni che derogano:
 
 - a. alla presente ordinanza;
-- b. all’OGI[^53];
-- c. all’ordinanza del 23 settembre 2011[^54] sul registro fondiario;
-- d. all’ordinanza del 21 maggio 2008[^55] sui nomi geografici;
-- e. all’ordinanza tecnica del DFGP e del DDPS del 28 dicembre 2012[^56] sul registro fondiario.
+- b. all’OGI[^49];
+- c. all’ordinanza del 23 settembre 2011[^50] sul registro fondiario;
+- d. all’ordinanza del 21 maggio 2008[^51] sui nomi geografici;
+- e. all’ordinanza tecnica del DFGP e del DDPS del 28 dicembre 2012[^52] sul registro fondiario.
 
 <sup>3</sup> I progetti pilota devono essere limitati nel tempo e valutati.
 
-# Capitolo 5:[^57] Gestione della misurazione ufficiale
+# Capitolo 5:[^53] Gestione della misurazione ufficiale
 
 ###### Art. 31
 
 <sup>1</sup> Le componenti della misurazione ufficiale devono essere gestite in modo tale che l’integralità e la qualità siano garantite in ogni momento.
 
-<sup>2</sup> Il DDPS disciplina i requisiti tecnici e organizzativi della gestione, segnatamente la sicurezza dei dati, l’archiviazione e la storicizzazione.
+<sup>2</sup> Il DDPS disciplina i requisiti tecnici e organizzativi della gestione, segnatamente la sicurezza dei dati, l’archiviazione e la storicizzazione secondo gli articoli 13–16 OGI[^54].[^55]
 
-###### Art. 32[^58]
+###### Art. 32[^56]
 
 ###### Art. 33
 
 Abrogato
 
-# Capitolo 6:[^59] Accesso e utilizzazione
+# Capitolo 6:[^57] Accesso e utilizzazione
 
 ###### Art. 34 Principio
 
@@ -337,31 +317,33 @@ Abrogato
 
 <sup>2</sup> Il Cantone designa il servizio che decide in merito all’accesso e all’utilizzazione e che è competente per il rilascio di estratti e valutazioni.
 
+<sup>3</sup> L’Ufficio federale di topografia gestisce un geoservizio per l’accesso interconnesso ai dati della misurazione ufficiale (art. 36 lett. e OGI[^58]).[^59]
+
 ###### Art. 35 Descrizione degli estratti e delle valutazioni
 
 Il rilascio di estratti e valutazioni della misurazione ufficiale comprende anche il rilascio dei geometadati, sempre che siano disponibili; in ogni caso devono essere comunicate almeno le informazioni relative all’attualità, alla qualità e alla completezza dei dati.
 
-###### Art. 36 Interfaccia della misurazione ufficiale
+###### Art. 36[^60] Servizio di telecaricamento e interfacce
 
-L’accesso ai dati della misurazione ufficiale deve essere garantito come servizio di telecaricamento almeno per il tramite dell’IMU.
+<sup>1</sup> L’accesso ai dati della misurazione ufficiale deve essere garantito attraverso un servizio di telecaricamento.
+
+<sup>2</sup> Il DDPS disciplina i dettagli tecnici e organizzativi del servizio.
+
+<sup>3</sup> Può prevedere ulteriori interfacce.
 
 ###### Art. 37 Estratti autenticati
 
-<sup>1</sup> Sono considerati autenticati gli estratti dei geodati di base della misurazione ufficiale in forma analogica o digitale per i quali la conformità con i dati determinanti della misurazione ufficiale è ufficialmente attestata da un ingegnere geometra iscritto nel registro dei geometri.
+<sup>1</sup> Sono considerati autenticati gli estratti dei dati della misurazione ufficiale in forma analogica o digitale per i quali la conformità con i dati determinanti della misurazione ufficiale è ufficialmente attestata da un ingegnere geometra iscritto nel registro dei geometri e autorizzato all*’*autenticazione secondo l*’*articolo 46*a* capoverso 1 lettera b.[^61]
 
 <sup>2</sup> Gli estratti autenticati sono documenti pubblici ai sensi dell’articolo 9 CC.
 
-<sup>3</sup> Il DDPS disciplina il rilascio di estratti autenticati in forma elettronica.
+<sup>3</sup> ... [^62]
 
-###### Art. 38 Emolumenti per l’autenticazione
+###### Art. 38[^63]
 
-<sup>1</sup> Per l’autenticazione di estratti, oltre agli emolumenti per l’acquisizione dei dati è riscosso un emolumento unitario. Il DDPS stabilisce tale emolumento.
+###### Art. 39[^64] Rilascio ad autorità federali
 
-<sup>2</sup> L’emolumento per un’autenticazione che non ha luogo contemporaneamente al rilascio dei dati è calcolato in funzione del tempo impiegato.
-
-###### Art. 39 Rilascio ad autorità federali
-
-In occasione del disciplinamento contrattuale giusta l’articolo 14 capoverso 3 LGI, per l’acquisizione di dati della misurazione ufficiale da parte delle autorità federali sono considerati soltanto il tempo impiegato e i costi determinanti dal mandato.
+Se lo scambio di dati tra autorità non è disciplinato contrattualmente giusta l’articolo 14 capoverso 3 LGI, per l’indennizzo del rilascio di dati della misurazione ufficiale ad autorità federali sono considerati soltanto il tempo impiegato e i costi determinanti dal mandato.
 
 # Capitolo 7: Organizzazione ed esecuzione
 
@@ -369,77 +351,80 @@ In occasione del disciplinamento contrattuale giusta l’articolo 14 capoverso 3
 
 ###### Art. 40 Servizio specializzato della Confederazione
 
-<sup>1</sup> La Direzione federale delle misurazioni catastali è il servizio specializzato della Confederazione. È diretta da un ingegnere geometra iscritto nel registro dei geometri.[^60]
+<sup>1</sup> Il servizio specializzato Direzione federale delle misurazioni catastali è il servizio specializzato della Confederazione. È diretto da un ingegnere geometra iscritto nel registro dei geometri.[^65]
 
 <sup>2</sup> Ad essa spettano la direzione generale e l’alta sorveglianza in materia di misurazione ufficiale.
 
-<sup>3</sup> Essa provvede all’applicazione e all’esecuzione delle prescrizioni sui requisiti tecnici e qualitativi per la misurazione ufficiale.[^61]
+<sup>3</sup> Essa provvede all’applicazione e all’esecuzione delle prescrizioni sui requisiti tecnici e qualitativi per la misurazione ufficiale.[^66]
 
-<sup>4</sup> Essa assicura inoltre il coordinamento tra la misurazione ufficiale e altri progetti federali di misurazione, consiglia gli uffici federali nell’ambito della raccolta dei dati della misurazione ufficiale e rappresenta gli interessi della Confederazione nei confronti dei Cantoni e di terzi.[^62]
+<sup>3bis</sup> In collaborazione con i Cantoni, con l’Ufficio federale per il diritto del registro fondiario e del diritto fondiario e con le organizzazioni partner, essa provvede all’ulteriore sviluppo del modello di geodati della misurazione ufficiale; a questo scopo, può istituire gruppi di lavoro.[^67]
 
-<sup>5</sup> In collaborazione con i servizi cantonali di vigilanza sulle misurazioni, essa è autorizzata, nell’adempimento del suo compito, a trattare dati concernenti i differenti lavori di misurazione e i relativi assuntori responsabili.[^63]
+<sup>4</sup> Essa assicura inoltre il coordinamento tra la misurazione ufficiale e altri progetti federali di misurazione, consiglia gli uffici federali nell’ambito della raccolta dei dati della misurazione ufficiale e rappresenta gli interessi della Confederazione nei confronti dei Cantoni e di terzi.[^68]
 
-<sup>6</sup>
+<sup>5</sup> In collaborazione con i servizi cantonali di vigilanza sulle misurazioni, essa è autorizzata, nell’adempimento del suo compito, a trattare dati concernenti i differenti lavori di misurazione e i relativi assuntori responsabili.[^69]
 
-Nel quadro degli accordi di programma essa stabilisce:
+<sup>6</sup> ...[^70]
 
-- a. quali lavori di misurazione sono considerati adeguamenti speciali di interesse nazionale straordinario;
-- b. quali lavori di misurazione sono considerati tenute a giorno periodiche.[^64]
+###### Art. 41[^71]
 
-###### Art. 41[^65]
+## Sezione 2: Vigilanza sulle misurazioni[^72]
 
-## Sezione 2: Vigilanza cantonale
+###### Art. 42 Servizio cantonale di vigilanza sulle misurazioni[^73]
 
-###### Art. 42
+<sup>1</sup> Il Cantone designa il servizio competente per la vigilanza sulla misurazione ufficiale (servizio di vigilanza sulle misurazioni). Quest’ultimo sottostà alla direzione specialistica autonoma di un ingegnere geometra iscritto nel registro dei geometri.[^74]
 
-<sup>1</sup> Il Cantone designa il servizio competente per la vigilanza sulla misurazione ufficiale (servizio di vigilanza sulle misurazioni). Quest’ultimo è diretto da un ingegnere geometra iscritto nel registro dei geometri.[^66]
+<sup>2</sup> Il servizio di vigilanza sulle misurazioni dirige, sorveglia e verifica i lavori della misurazione ufficiale. Provvede al coordinamento della misurazione ufficiale con altri progetti di misurazione e sistemi d’informazione geografica.[^75]
 
-<sup>2</sup> Il servizio di vigilanza sulle misurazioni dirige, sorveglia e verifica i lavori della misurazione ufficiale. Provvede al coordinamento della misurazione ufficiale con altri progetti di misurazione e sistemi d’informazione geografica.[^67]
+<sup>3</sup> Dietro rimborso dei costi il Cantone può affidare, in tutto o in parte, al servizio specializzato Direzione federale delle misurazioni catastali, i compiti di vigilanza sulle misurazioni, qualora non fosse in grado di assolverli.
 
-<sup>3</sup> Dietro rimborso dei costi il Cantone può affidare, in tutto o in parte, alla Direzione federale delle misurazioni catastali, i compiti di vigilanza sulle misurazioni, qualora non fosse in grado di assolverli.
+<sup>4</sup> I Cantoni possono affidarsi reciprocamente la vigilanza sulle misurazioni o creare istituzioni comuni per la vigilanza sulle misurazioni.[^76]
 
-###### Art. 42a[^68] Accordo amministrativo con il Liechtenstein
+###### Art. 42a[^77] Accordo amministrativo con il Liechtenstein
 
-Il DDPS può concludere con il Principato del Liechtenstein un accordo di diritto internazionale pubblico, denunciabile e limitato nel tempo, concernente il trasferimento integrale o parziale del servizio di vigilanza sulle misurazioni del Liechtenstein alla Direzione federale delle misurazioni catastali.
+Il DDPS può concludere con il Principato del Liechtenstein un accordo di diritto internazionale pubblico, denunciabile e limitato nel tempo, concernente il trasferimento integrale o parziale del servizio di vigilanza sulle misurazioni del Liechtenstein al servizio specializzato Direzione federale delle misurazioni catastali.
 
 ## Sezione 3: Esecuzione della misurazione ufficiale
 
-###### Art. 43[^69] Competenza
+###### Art. 43[^78] Competenza
 
 <sup>1</sup> Il Cantone è competente per l’esecuzione della misurazione ufficiale.
 
 <sup>2</sup> Designa il servizio competente per l’insieme dei dati della misurazione ufficiale originale e determinante.
 
-###### Art. 44[^70] Diritto di eseguire i lavori
+###### Art. 44[^79] Diritto di eseguire i lavori
 
-<sup>1</sup> I Cantoni disciplinano l’esecuzione dei lavori da parte di ingegneri geometri iscritti nel registro dei geometri e di altri specialisti della misurazione mediante contratti d’appalto o istruzioni di servizio. È fatto salvo l’articolo 46.
+<sup>1</sup> I lavori della misurazione ufficiale possono essere eseguiti solo da ingegneri geometri autonomi e iscritti nel registro dei geometri, o sotto la loro direzione specialistica.
 
-<sup>2</sup>
+<sup>2</sup> Il DDPS può consentire l’esecuzione di lavori della misurazione ufficiale da parte di altri professionisti specializzati, purché la qualità dei lavori lavoro soddisfi i requisiti della misurazione ufficiale e i lavori non riguardino i contenuti minimi del piano per il registro fondiario secondo l’articolo 7 capoverso 2 o i confini giurisdizionali.
 
-I lavori non eseguiti direttamente dal Cantone concernenti i livelli d’informazione «punti fissi», «beni immobili», «nomenclatura», «confini giurisdizionali», «spostamenti di terreno permanenti» e «suddivisioni amministrative», nonché la tenuta a giorno e la gestione della misurazione ufficiale possono essere affidati soltanto a:
-
-- a. Comuni, altri enti di diritto pubblico o persone giuridiche di diritto pubblico che dispongono di un proprio ufficio di misurazione diretto da un ingegnere geometra iscritto nel registro dei geometri;
-- b. ingegneri geometri iscritti nel registro dei geometri.
-
-###### Art. 45[^71] Aggiudicazione dei lavori
+###### Art. 45[^80] Aggiudicazione dei lavori
 
 <sup>1</sup> L’aggiudicazione dei lavori di terminazione, di primo rilevamento, di rinnovamento, di tenuta a giorno periodica e di digitalizzazione provvisoria avviene conformemente alle prescrizioni determinanti per il Cantone in materia di acquisti pubblici.
 
 <sup>2</sup> I lavori della misurazione ufficiale da aggiudicare per un’esecuzione esclusiva in un determinato settore geografico devono essere oggetto di una gara pubblica.
 
-###### Art. 46 Lavori sui terreni delle ferrovie
+###### Art. 46[^81] Relazioni con il registro fondiario
 
-<sup>1</sup> D’intesa con il servizio cantonale di vigilanza sulle misurazioni, le imprese ferroviarie soggette alla legge federale del 20 dicembre 1957[^72] sulle ferrovie sono autorizzate a effettuare determinati lavori della misurazione ufficiale sui terreni ferroviari, sempre che dispongano di un proprio servizio di misurazione diretto da un ingegnere geometra iscritto nel registro dei geometri.[^73]
+<sup>1</sup> Il DFGP e il DDPS disciplinano congiuntamente gli aspetti fondamentali delle relazioni elettroniche tra gli uffici della misurazione ufficiale e gli uffici del registro fondiario.
 
-<sup>2</sup> Per i progetti di primo rilevamento, rinnovamento e tenuta a giorno, devono essere ascoltate le aziende ferroviarie ai sensi del capoverso 1. I dati dei livelli d’informazione «punti fissi», «copertura del suolo», «oggetti singoli» e «altimetria», rilevati conformemente ai principi e alle esigenze della misurazione ufficiale dalle aziende ferroviarie, devono essere ripresi nella misurazione ufficiale.[^74]
+<sup>2</sup> Per il rimanente i Cantoni disciplinano le relazioni tra misurazione ufficiale e registro fondiario.
 
-<sup>3</sup> I Cantoni e le aziende ferroviarie convengono l’indennizzo delle prestazioni secondo i capoversi 1 e 2.
+###### Art. 46a[^82] Documenti di mutazione ed estratti autenticati
 
-# Capitolo 8: Accordi di programma, contributi federali e costi residui[^75]
+<sup>1</sup>
 
-## Sezione 1: Accordi di programma[^76]
+I Cantoni stabiliscono quali ingegneri geometri iscritti nel registro dei geometri:
 
-###### Art. 47[^77] Oggetto e durata
+- a. possono firmare documenti di mutazione;
+- b. possono rilasciare estratti autenticati conformemente all’articolo 37.
+
+<sup>2</sup> Il rilascio elettronico di estratti autenticati si basa sull’ordinanza dell’8 dicembre 2017[^83] sulla realizzazione di atti pubblici e autenticazioni in forma elettronica.
+
+# Capitolo 8: Accordi di programma, contributi federali e costi residui[^84]
+
+## Sezione 1: Accordi di programma[^85]
+
+###### Art. 47[^86] Oggetto e durata
 
 <sup>1</sup>
 
@@ -452,7 +437,7 @@ Oggetto degli accordi di programma tra l’Ufficio federale di topografia e i Ca
 
 <sup>2</sup> La durata dell’accordo di programma è di quattro anni. Possono essere concordati obiettivi parziali per una durata più breve.
 
-###### Art. 47a[^78] Rendicontazione e controllo
+###### Art. 47a[^87] Rendicontazione e controllo
 
 <sup>1</sup> Il Cantone presenta ogni anno all’Ufficio federale di topografia un rapporto sull’utilizzo dei contributi.
 
@@ -463,7 +448,7 @@ L’Ufficio federale di topografia esegue controlli a campione su:
 - a. l’attuazione di singole misure in conformità con gli obiettivi del programma;
 - b. l’impiego dei contributi versati.
 
-###### Art. 47b[^79] Adempimento parziale
+###### Art. 47b[^88] Adempimento parziale
 
 <sup>1</sup>
 
@@ -474,15 +459,15 @@ L’Ufficio federale di topografia trattiene i pagamenti dei contributi federali
 
 <sup>2</sup> Se, dopo la conclusione del programma, si rileva che la prestazione è lacunosa, l’Ufficio federale di topografia ne esige la corretta esecuzione da parte del Cantone, fissandogli a questo scopo un termine appropriato.
 
-<sup>3</sup> Se la prestazione rimane lacunosa anche dopo la scadenza di questo termine, l’Ufficio federale di topografia esige la restituzione dei pagamenti nella misura dell’inadempienza, incluso un interesse annuo del 5 per cento (art. 28 cpv. 2 della legge del 5 ottobre 1990[^80] sui sussidi).
+<sup>3</sup> Se la prestazione rimane lacunosa anche dopo la scadenza di questo termine, l’Ufficio federale di topografia esige la restituzione dei pagamenti nella misura dell’inadempienza, incluso un interesse annuo del 5 per cento (art. 28 cpv. 2 della legge del 5 ottobre 1990[^89] sui sussidi).
 
-## Sezione 2: Contributi federali[^81]
+## Sezione 2: Contributi federali[^90]
 
-###### Art. 47c[^82] Commisurazione dei contributi federali
+###### Art. 47c[^91] Commisurazione dei contributi federali
 
 La commisurazione dei contributi federali al finanziamento della misurazione ufficiale si basa sull’allegato.
 
-###### Art. 47d[^83] Spese computabili
+###### Art. 47d[^92] Spese computabili
 
 <sup>1</sup> Sono computabili unicamente le spese sopportate per l’adempimento dei compiti conforme alle prescrizioni e al principio dell’economicità.
 
@@ -491,7 +476,7 @@ La commisurazione dei contributi federali al finanziamento della misurazione uff
 Sono esclusi dal calcolo segnatamente:
 
 - a. le spese per la tenuta a giorno corrente e la gestione;
-- b. le spese cagionate dagli ampliamenti cantonali;
+- b.[^93] ...
 - c. le spese di vigilanza cantonale in materia di misurazione;
 - d. gli indennizzi pagati agli organi cantonali e comunali per la collaborazione da essi prestata in materia di terminazione e misurazione;
 - e. le spese della verifica cantonale e del deposito pubblico;
@@ -501,7 +486,7 @@ Sono esclusi dal calcolo segnatamente:
 - i. la determinazione degli indirizzi degli edifici;
 - j. i costi della correzione di contraddizioni giusta l’articolo 14*a.*
 
-###### Art. 48[^84] Calcolo delle spese computabili
+###### Art. 48[^94] Calcolo delle spese computabili
 
 <sup>1</sup> Per i lavori aggiudicati secondo le prescrizioni del diritto sugli appalti pubblici, le spese computabili corrispondono al prezzo fissato, fatto salvo l’articolo 47*d*.
 
@@ -511,11 +496,11 @@ Sono esclusi dal calcolo segnatamente:
 
 <sup>4</sup> Nell’accordo di programma, al posto delle spese computabili può essere concordato un contributo federale forfettario.
 
-###### Art. 48a[^85]
+###### Art. 48a[^95]
 
-## Sezione 3:[^86] Costi residui
+## Sezione 3:[^96] Costi residui
 
-###### Art. 49[^87]
+###### Art. 49[^97]
 
 I Cantoni stabiliscono chi debba sopportare i costi ancora scoperti dopo deduzione degli indennizzi federali.
 
@@ -527,10 +512,10 @@ I Cantoni stabiliscono chi debba sopportare i costi ancora scoperti dopo deduzio
 
 Sono abrogati:
 
-- 1. l’istruzione del 10 giugno 1919[^88] concernente la triangolazione di IV ordine;
-- 2. l’istruzione del 10 giugno 1919[^89] concernente la terminazione e la misurazione particellare;
-- 3. il decreto del Consiglio federale del 6 gennaio 1920[^90] che abroga il decreto del 17 novembre 1911 accordando sussidi federali alle spese per l’assicurazione dei punti poligonometrici;
-- 4. l’ordinanza del 12 maggio 1971[^91] concernente la misurazione catastale.
+- 1. l’istruzione del 10 giugno 1919[^98] concernente la triangolazione di IV ordine;
+- 2. l’istruzione del 10 giugno 1919[^99] concernente la terminazione e la misurazione particellare;
+- 3. il decreto del Consiglio federale del 6 gennaio 1920[^100] che abroga il decreto del 17 novembre 1911 accordando sussidi federali alle spese per l’assicurazione dei punti poligonometrici;
+- 4. l’ordinanza del 12 maggio 1971[^101] concernente la misurazione catastale.
 
 ## Sezione 2: Disposizioni transitorie
 
@@ -544,33 +529,33 @@ Sono abrogati:
 
 <sup>4</sup> Per le misurazioni riconosciute definitivamente, la cui rete dei punti fissi non è stata stabilita nel sistema di coordinate nazionali, i lavori d’adattamento di tale rete alle nuove disposizioni equivalgono a un primo rilevamento.
 
-<sup>5</sup> Le misurazioni riconosciute secondo le disposizioni della presente ordinanza sono considerate misurazioni secondo il nuovo regime.[^92]
+<sup>5</sup> Le misurazioni riconosciute secondo le disposizioni della presente ordinanza sono considerate misurazioni secondo il nuovo regime.[^102]
 
 ###### Art. 52 Prime misurazioni, rinnovamenti e misurazioni in corso d’esecuzione
 
 <sup>1</sup> Il servizio cantonale di vigilanza sulle misurazioni determina se le prime misurazioni e i rinnovamenti iniziati meno di due anni dopo l’entrata in vigore della presente ordinanza debbano essere eseguiti secondo il vecchio o il nuovo regime.
 
-<sup>2</sup> Il servizio cantonale di vigilanza sulle misurazioni, d’intesa con la Direzione federale delle misurazioni catastali, decide se, ed eventualmente fino a che punto, le misurazioni in corso al momento dell’entrata in vigore della presente ordinanza debbano essere portate a termine conformemente al nuovo regime.
+<sup>2</sup> Il servizio cantonale di vigilanza sulle misurazioni, d’intesa con il servizio specializzato Direzione federale delle misurazioni catastali, decide se, ed eventualmente fino a che punto, le misurazioni in corso al momento dell’entrata in vigore della presente ordinanza debbano essere portate a termine conformemente al nuovo regime.
 
 ###### Art. 53 Tenuta a giorno delle vecchie misurazioni
 
-Il servizio cantonale di vigilanza sulle misurazioni, d’intesa con la Direzione federale delle misurazioni catastali, decide se, ed eventualmente fino a che punto, le misurazioni attuate secondo il vecchio regime debbano essere aggiornate conformemente al nuovo regime.
+Il servizio cantonale di vigilanza sulle misurazioni, d’intesa con il servizio specializzato Direzione federale delle misurazioni catastali, decide se, ed eventualmente fino a che punto, le misurazioni attuate secondo il vecchio regime debbano essere aggiornate conformemente al nuovo regime.
 
 ###### Art. 54 Validità del diritto previgente
 
-Per i lavori eseguiti o proseguiti conformemente al vecchio regime, giusta una decisione cantonale ai sensi degli articoli 52 e 53, restano applicabili l’istruzione del 10 giugno 1919[^93] concernente la terminazione e la misurazione particellare e l’ordinanza del 12 maggio 1971[^94] concernente la misurazione ufficiale.
+Per i lavori eseguiti o proseguiti conformemente al vecchio regime, giusta una decisione cantonale ai sensi degli articoli 52 e 53, restano applicabili l’istruzione del 10 giugno 1919[^103] concernente la terminazione e la misurazione particellare e l’ordinanza del 12 maggio 1971[^104] concernente la misurazione ufficiale.
 
-###### Art. 55[^95] Piano corografico
+###### Art. 55[^105] Piano corografico
 
 <sup>1</sup> I Cantoni possono stabilire che i piani corografici originali o relative riproduzioni vengano allestiti fintanto che non siano disponibili i dati della misurazione ufficiale necessari alla loro sostituzione.
 
 <sup>2</sup> I piani corografici esistenti devono essere tenuti a giorno nei settori in cui non sono disponibili i dati della misurazione ufficiale necessari alla loro sostituzione.
 
-<sup>3</sup> La Confederazione partecipa alle spese unicamente nella misura in cui non esista una misurazione ufficiale conformemente alle nuove disposizioni.
+<sup>3</sup> ... [^106]
 
 ###### Art. 56 Provvedimenti speciali per la conservazione delle misurazioni particellari
 
-<sup>1</sup> Le numerizzazioni provvisorie sono considerate provvedimenti speciali per la conservazione delle misurazioni particellari ai sensi dell’articolo 5 capoverso 3 del decreto federale del 20 marzo 1992[^96] concernente il contributo alle spese per la misurazione ufficiale.[^97]
+<sup>1</sup> Le numerizzazioni provvisorie sono considerate provvedimenti speciali per la conservazione delle misurazioni particellari ai sensi dell’articolo 5 capoverso 3 del decreto federale del 20 marzo 1992[^107] concernente il contributo alle spese per la misurazione ufficiale.[^108]
 
 <sup>2</sup> Per numerizzazione provvisoria s’intende la trasformazione di una misurazione ufficiale, riconosciuta come provvisoria o definitiva e attuata secondo il vecchio regime, in una forma numerica completa qualora le esigenze poste ad una misurazione ufficiale secondo il nuovo regime non siano soddisfatte o lo siano soltanto parzialmente.
 
@@ -578,11 +563,25 @@ Per i lavori eseguiti o proseguiti conformemente al vecchio regime, giusta una d
 
 <sup>4</sup> Il DDPS di giustizia e polizia stabilisce le esigenze cui deve soddisfare la numerizzazione provvisoria.
 
-###### Art. 57[^98] Disposizioni transitorie della modifica del 21 maggio 2008
+###### Art. 57[^109] Disposizioni transitorie della modifica del 21 maggio 2008
 
 <sup>1</sup> Fino all’entrata in vigore del contratto giusta l’articolo 14 capoverso 3 LGI, per l’acquisizione di dati della misurazione ufficiale da parte delle autorità federali sono considerati soltanto il tempo impiegato e i costi determinati dal mandato.
 
-<sup>2</sup> Per il periodo transitorio fino al 31 dicembre 2016, per la misurazione ufficiale i Cantoni definiscono sull’intero territorio cantonale un sistema di riferimento planimetrico unitario con quadro di riferimento.
+<sup>2</sup> ... [^110]
+
+###### Art. 57a[^111] Disposizioni transitorie della modifica del 23 agosto 2023
+
+<sup>1</sup> Se il DDPS modifica i requisiti per il modello di geodati (art. 6), esso disciplina la transizione dal modello di geodati esistente a quello modificato.
+
+<sup>2</sup> In questo contesto, stabilisce quali disposizioni della presente ordinanza relative al modello di geodati continueranno ad avere validità per un determinato periodo.
+
+<sup>3</sup>
+
+L’abrogazione del livello d’informazione «condotte sotterranee» ha luogo rispettando i seguenti passaggi:
+
+- a. il set di geodati di base «impianti di trasporto in condotta» (identificatore 222), creato con l’ordinanza del 4 giugno 2021[^112] sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta, e il livello d’informazione «condotte sotterranee» della misurazione ufficiale sono provvisoriamente gestiti e aggiornati in parallelo;
+- b. l’Ufficio federale dell’energia (UFE) verifica i dati del set di geodati di base «impianti di trasporto in condotta» utilizzando i dati del livello d’informazione «condotte sotterranee»;
+- c. l’Ufficio federale di topografia, d’intesa con l’UFE, stabilisce la data in cui il livello d’informazione «condotte sotterranee» della misurazione ufficiale può essere abrogato e cancellato; esso comunica tale data ai Cantoni e pubblica la decisione sul Foglio federale.
 
 ## Sezione 3: Entrata in vigore
 
@@ -616,97 +615,111 @@ Ai fini della commisurazione dei contributi federali al finanziamento dei proget
 [^2]: RS 210
 [^3]: RS 510.62
 [^4]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^5]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^5]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
 [^6]: Introdotto dal n. I dell’O del 21 mag. 2008 (RU 2008 2745). Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
 [^7]: RS 510.620
-[^8]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
+[^8]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
 [^9]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^10]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^11]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^12]: Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^13]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^14]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^15]: Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^16]: Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^17]: Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^18]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^19]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^20]: Nuova espr. giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^21]: RS 510.620
-[^22]: Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
-[^23]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^24]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^25]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^26]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^27]: Abrogati dal n. I dell’O del 7 mar. 2003, con effetto dal 1° apr. 2003 (RU 2003 507).
-[^28]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^29]: Nuova espressione giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^30]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^31]: RS 912.1
-[^32]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^33]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^34]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^35]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^36]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^37]: Nuova espressione giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^38]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^39]: RS 510.620
+[^10]: Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^11]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^12]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^13]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^14]: Introdotto dal n. I dell’O del 21 mag. 2008 (RU 2008 2745). Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^15]: Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
+[^16]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^17]: Abrogati dal n. I dell’O del 7 mar. 2003, con effetto dal 1° apr. 2003 (RU 2003 507).
+[^18]: Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^19]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^20]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^21]: RS 912.1
+[^22]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^23]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^24]: Introdotto dal n. I dell’O del 21 mag. (RU 2008 2745). Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^25]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^26]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^27]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^28]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^29]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^30]: Nuova espr. giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529). Di detta mod. è stato tenuto conto in tutto il presente testo.
+[^31]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^32]: RS 510.620
+[^33]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^34]: Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^35]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^36]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^37]: Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^38]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^39]: Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
 [^40]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^41]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^42]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^43]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^41]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^42]: RS 173.110
+[^43]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
 [^44]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^45]: Introdotto dal n. I dell’O del 28 gen. 1998 (RU 1998 270). Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^46]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^47]: RS 173.110
-[^48]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^49]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^50]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^51]: Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
-[^52]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^53]: RS 510.620
-[^54]: RS 211.432.1
-[^55]: RS 510.625
-[^56]: RS 211.432.11
+[^45]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^46]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^47]: Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
+[^48]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^49]: RS 510.620
+[^50]: RS 211.432.1
+[^51]: RS 510.625
+[^52]: RS 211.432.11
+[^53]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^54]: RS 510.620
+[^55]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^56]: Abrogato dal n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^57]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^58]: Abrogato dal n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^59]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^60]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^61]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^62]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^63]: Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Nuovo testo giusta l’all. 2 n. II 28 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^64]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^65]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
+[^58]: RS 510.620
+[^59]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^60]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^61]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^62]: Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^63]: Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^64]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^65]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^66]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^67]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^68]: Introdotto dal il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^69]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^70]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^71]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^72]: RS 742.101
-[^73]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^74]: Nuovo testo del per. giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^75]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^76]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^77]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^78]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^79]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^80]: RS 616.1
-[^81]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^82]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^83]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^67]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^68]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^69]: Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Nuovo testo giusta l’all. 2 n. II 28 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^70]: Introdotto dal n. I dell’O del 21 mag. 2008 (RU 2008 2745). Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^71]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
+[^72]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^73]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^74]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^75]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^76]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^77]: Introdotto dal il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^78]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^79]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^80]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^81]: Nuovo testo giusta il n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^82]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^83]: RS 211.435.1
 [^84]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^85]: Originario art. 48bis. Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 764).
-[^86]: Originaria Sez. 2.
-[^87]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^88]: [CS 2 552]
-[^89]: [CS 2 576, 1991 370 all. n.2]
-[^90]: [CS 2 645]
-[^91]: [RU 1971 704, 1991 370 all. n. 2]
-[^92]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^93]: [CS 2 576; RU 1980 106]
-[^94]: [RU 1971 704, 1991 370 all. n. 2]
-[^95]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^96]: [RU 1992 2461, 1994 1612. RU 2007 5819 art. 7]. Vedi ora O dell’AF del 6 ott. 2006 sul finanziamento della misurazione ufficiale (RS 211.432.27).
+[^85]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^86]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^87]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^88]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^89]: RS 616.1
+[^90]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^91]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^92]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^93]: Abrogata dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^94]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^95]: Originario art. 48bis. Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 764).
+[^96]: Originaria Sez. 2.
 [^97]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
-[^98]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^98]: [CS 2 552]
+[^99]: [CS 2 576, 1991 370 all. n.2]
+[^100]: [CS 2 645]
+[^101]: [RU 1971 704, 1991 370 all. n. 2]
+[^102]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^103]: [CS 2 576; RU 1980 106]
+[^104]: [RU 1971 704, 1991 370 all. n. 2]
+[^105]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^106]: Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^107]: [RU 1992 2461, 1994 1612. RU 2007 5819 art. 7]. Vedi ora O dell’AF del 6 ott. 2006 sul finanziamento della misurazione ufficiale (RS 211.432.27).
+[^108]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^109]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
+[^110]: Abrogato dal n. I dell’O del 23 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 529).
+[^111]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^112]: RS 746.12

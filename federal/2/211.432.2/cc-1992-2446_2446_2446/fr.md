@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446"
 title: "Ordonnance du 18 novembre 1992 sur la mensuration officielle (OMO)"
 short: "OMO"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20230901-fr-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la mensuration officielle
 
 (OMO)
 
-du 18 novembre 1992 (État le 1<sup>er</sup> septembre 2023)
+du 18 novembre 1992 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -26,17 +26,20 @@ arrête:
 
 # Chapitre 1 Dispositions générales
 
-###### Art. 1[^5] Définition et but
+###### Art. 1[^5] Fonctions de la mensuration officielle
 
-<sup>1</sup> La mensuration officielle au sens de l’art. 950 CC désigne les mensurations approuvées par le canton et reconnues par la Confédération qui sont exécutées en vue de l’établissement et de la tenue du registre foncier.
+La mensuration officielle:
 
-<sup>2</sup> Les données de la mensuration officielle sont des géodonnées de référence utilisées par des autorités fédérales, cantonales et communales, des milieux économiques, des milieux scientifiques et des tiers pour obtenir des géoinformations.
+- a. met à la disposition des autorités fédérales, cantonales et communales, des milieux économiques, des milieux scientifiques et des tiers des géodonnées de référence visées à l’art. 29, al. 1, LGéo concernant des objets se trouvant à la surface du sol, au-dessus ou en dessous d’elle;
+- b. garantit la disponibilité des géodonnées de base nécessaires à l’établissement et à la tenue du registre foncier visés à l’art. 950 CC.
 
 ###### Art. 1a[^6] Relation avec le droit général de la géoinformation
 
 La mensuration officielle est régie par l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)[^7], sauf disposition particulière de la présente ordonnance.
 
-###### Art. 2[^8]
+###### Art. 2[^8] Participation des cantons, audition des organisations
+
+Lors de l’élaboration de normes techniques et d’autres prescriptions de la Confédération relevant du champ d’application de la présente ordonnance et ne concernant pas exclusivement l’administration fédérale, la Confédération garantit la participation des cantons et l’audition des organisations partenaires de manière adéquate.
 
 ###### Art. 3[^9] Planification et mise en œuvre
 
@@ -44,72 +47,61 @@ La mensuration officielle est régie par l’ordonnance du 21 mai 2008 sur la g�
 
 <sup>2</sup> Les cantons établissent des plans de mise en œuvre qui servent de base pour conclure les conventions-programmes visées à l’art. 31, al. 2, LGéo.
 
-<sup>3</sup> En cas de remaniement parcellaire et dans les régions où un remaniement agricole ou sylvicole est nécessaire, mais impossible à réaliser dans un proche avenir, les travaux techniques visant à saisir les données de la couche d’information «biens-fonds» sont exécutés selon une méthode simplifiée. Le DDPS fixe les exigences techniques applicables.
+<sup>3</sup> ...[^10]
 
-###### Art. 4 Installations militaires
+###### Art. 4[^11] Ouvrages militaires
 
-Les dispositions relatives à la mensuration des installations militaires qui dérogent à la présente ordonnance sont réservées.
+<sup>1</sup> Les dispositions relatives à la mensuration des ouvrages militaires qui dérogent à la présente ordonnance sont réservées.
+
+<sup>2</sup> Lors du passage d’ouvrages militaires à une utilisation civile, le DDPS régit les modalités d’enregistrement dans la mensuration officielle et la prise en charge des frais.
 
 # Chapitre 2 Contenu de la mensuration officielle
 
-###### Art. 5 Éléments de la mensuration officielle
+###### Art. 5[^12] Éléments de la mensuration officielle
+
+<sup>1</sup>
 
 La mensuration officielle comprend:
 
-- a. les points de repère et les signes de démarcation;
-- b.[^10] les données selon le modèle de données de la mensuration officielle;
-- c.[^11] le plan du registre foncier et les autres extraits des données de la mensuration officielle établis en vue de la tenue du registre foncier;
-- d. les documents techniques à établir;
-- e. les éléments et les documents de l’ancienne mensuration officielle;
-- f.[^12] le plan de base de la mensuration officielle.
+- a. les données;
+- b. les repères des points fixes et les signes de démarcation sur le terrain (signes ponctuels);
+- c. les documents techniques et administratifs;
+- d. les éléments et les documents de l’ancienne mensuration officielle.
 
-###### Art. 6[^13] Modèle de données de la mensuration officielle
+<sup>2</sup> Le DDPS règle les détails, en matière notamment de produits dérivés issus des données de la mensuration officielle. L’art. 7 est réservé.
 
-<sup>1</sup> Le modèle de données décrit le contenu, selon un catalogue d’objets et la structure des données dans un langage normalisé de description des données.
+###### Art. 6[^13] Modèle de géodonnées de la mensuration officielle
+
+<sup>1</sup> Le DDPS fixe les exigences applicables au modèle de géodonnées pour la mensuration officielle, notamment en matière de contenu, de dimensions, de précision et de fiabilité. Le modèle de géodonnées peut présenter une structure modulaire.
+
+<sup>2</sup> Les extensions cantonales du modèle de géodonnées ne sont pas admises.
+
+###### Art. 6a[^14]
+
+###### Art. 6<sup>bis</sup>[^15]
+
+###### Art. 7[^16] Plan du registre foncier
+
+<sup>1</sup> Le plan du registre foncier est un extrait analogique ou numérique issu des données de la mensuration officielle.
 
 <sup>2</sup>
 
-Le catalogue des objets comprend les couches d’information suivantes:
+Il contient au moins les données concernant:
 
-- a. points fixes;
-- b. couverture du sol;
-- c. objets divers;
-- d. altimétrie;
-- e. nomenclature;
-- f. biens-fonds;
-- g. conduites;
-- h.[^14] limites territoriales;
-- i.[^15] territoires en mouvement permanent;
-- j.[^16] adresses de bâtiments;
-- k.[^17] divisions administratives.
+- a. les points limites et le tracé des limites des biens-fonds (art. 943, al. 1, ch. 1, CC);
+- b. les points limites et le tracé des limites des droits distincts et permanents sur des immeubles différenciés par la surface (art. 943, al. 1, ch. 2, CC);
+- c. les mines (art. 943, al. 1, ch. 3, CC);
+- d. les zones de territoires en mouvement permanent (art. 660*a* CC).
 
-<sup>3</sup> La couche d’information «biens-fonds» comprend les immeubles visés à l’art. 655, al. 2, CC, pour autant qu’ils puissent être différenciés par la surface, à l’exception des parts de copropriété.[^18]
+<sup>3</sup> Le contenu minimal du plan bénéficie des effets attachés au registre foncier (art. 971 à 974 CC).
 
-###### Art. 6a[^19] Compétence du DDPS
+<sup>4</sup> Les cantons peuvent en outre prescrire que soient représentées également les limites de servitudes, pour autant qu’elles soient définies clairement sur le terrain.
 
-<sup>1</sup> Le DDPS décrit le catalogue des objets et fixe les données à saisir, leur degré de précision et de fiabilité, ainsi que les autres exigences qui s’y rapportent. Il est autorisé à déroger aux art. 3, 10 et 17 OGé[^20] [^21] lorsque des raisons objectives l’exigent.
+<sup>5</sup> Le Département fédéral de justice et police (DFJP) et le DDPS fixent conjointement les exigences applicables au plan du registre foncier et à d’autres extraits, notamment en matière de contenu et de représentation.
 
-<sup>2</sup> Il fixe l’interface de la mensuration officielle (IMO).
+###### Art. 8 et 9[^17]
 
-<sup>3</sup> Il définit le contenu, la mise à jour et la gestion des extraits des données de la mensuration officielle, ainsi que la documentation technique à établir.
-
-###### Art. 6<sup>bis</sup>[^22]
-
-###### Art. 7[^23] Plan du registre foncier
-
-<sup>1</sup> Le plan du registre foncier est un produit graphique établi sous forme analogique ou numérique à partir des données de la mensuration officielle et qui, en tant qu’élément constitutif du registre foncier, délimite les biens-fonds, ainsi que les droits distincts et permanents et les mines différenciés par la surface; il acquiert la force juridique des inscriptions au registre foncier.[^24]
-
-<sup>2</sup> Il comprend le contenu des couches d’information «points fixes», «couverture du sol», «objets divers», «nomenclature», «biens-fonds», «conduites», «limites territoriales», «adresses de bâtiments» et «divisions administratives».[^25]
-
-<sup>3</sup> Les cantons peuvent en outre prescrire que soient représentées également les limites de servitudes, pour autant qu’elles soient définies clairement sur le terrain.
-
-<sup>4</sup> La Direction fédérale des mensurations cadastrales définit le modèle de représentation du plan du registre foncier.[^26]
-
-###### Art. 8 et 9[^27]
-
-###### Art. 10[^28] Extensions cantonales du modèle de données de la Confédération
-
-Les cantons peuvent élargir le contenu de la mensuration officielle prévu par le droit fédéral dans les limites fixées par le DDPS[^29] et prescrire des exigences supplémentaires en matière de mensuration.
+###### Art. 10[^18]
 
 # Chapitre 3 Abornement
 
@@ -119,7 +111,7 @@ Les cantons peuvent élargir le contenu de la mensuration officielle prévu par 
 
 <sup>1</sup> L’abornement comprend la détermination des limites et la pose des signes de démarcation.
 
-<sup>2</sup> Sont abornées les limites territoriales, les limites de biens-fonds et les limites de droits distincts et permanents, pour autant qu’ils puissent être différenciés par la surface.[^30]
+<sup>2</sup> Sont abornées les limites territoriales, les limites des biens-fonds et les limites des droits distincts et permanents, pour autant qu’ils puissent être différenciés par la surface. L’art. 17 est réservé.[^19]
 
 ###### Art. 12 Droit cantonal
 
@@ -135,18 +127,18 @@ Les cantons édictent les dispositions relatives à l’abornement dans les limi
 
 Les cantons peuvent prescrire que les limites soient déterminées sur la base de plans, de photos aériennes ou de tout autre document approprié:
 
-- a.[^31] dans les régions agricoles ou forestières en zone de montagne ou d’estivage selon le cadastre de la production agricole[^32] ainsi que dans les régions improductives;
-- b. lors d’une mise à jour, si les propriétaires concernés y consentent.
+- a.[^20] dans les régions agricoles ou forestières en zone de montagne ou d’estivage selon le cadastre de la production agricole[^21] ainsi que dans les régions improductives;
+- b.[^22] lors d’une mise à jour, si les propriétaires fonciers concernés y consentent.
 
-###### Art. 14[^33] Tracé des limites
+###### Art. 14[^23] Tracé des limites
 
-<sup>1</sup> Le tracé des limites n’utilise que la ligne droite ou un arc de cercle entre deux points limites.
+<sup>1</sup> Le tracé des limites n’utilise que la ligne droite ou l’arc de cercle entre deux points limites.
 
-<sup>2</sup> Une simplification du tracé des limites doit être visée lors du premier relevé, du renouvellement et de la mise à jour de la couche d’information «biens-fonds». Le tracé des limites existantes doit si possible être rectifié.
+<sup>2</sup> Une simplification du tracé des limites doit être visée lors du premier relevé, du renouvellement et de la mise à jour permanente. Le tracé des limites existantes doit si possible être rectifié.
 
-###### Art. 14a[^34] Correction de contradictions
+###### Art. 14a[^24] Correction de contradictions
 
-Des contradictions relevées entre les plans de la mensuration officielle et la réalité ou entre ces plans sont corrigées d’office.
+Des contradictions relevées entre les données de la mensuration officielle et la situation sur le terrain ou entre le plan du registre foncier et d’autres plans de la mensuration officielle sont corrigées d’office en tenant compte de l’art. 668, al. 2, CC.
 
 ## Section 3 Pose des signes de démarcation
 
@@ -156,7 +148,7 @@ Les signes de démarcation sont posés de telle sorte que les limites soient tou
 
 ###### Art. 16 Moment de la pose
 
-<sup>1</sup> En règle générale, les signes de démarcation sont posés avant la première saisie des données de la couche d’information «biens-fonds».
+<sup>1</sup> En règle générale, les signes de démarcation sont posés avant la première saisie des limites.[^25]
 
 <sup>2</sup>
 
@@ -176,10 +168,10 @@ Des signes de démarcation isolés peuvent être posés après la saisie des don
 Les cantons peuvent prévoir d’autres exceptions, notamment:
 
 - a. dans les régions où des biens-fonds et des droits distincts et permanents différenciés par la surface devraient faire l’objet d’un remaniement parcellaire;
-- b.[^35] pour les biens-fonds ainsi que les droits distincts et permanents différenciés par la surface pour lesquels les signes de démarcation sont constamment menacés par l’utilisation agricole ou par d’autres atteintes;
-- c.[^36] dans les régions agricoles et sylvicoles en zone de montagne et en zone d’estivage selon le cadastre de la production agricole, ainsi que dans les régions improductives;
+- b.[^26] pour les biens-fonds ainsi que les droits distincts et permanents différenciés par la surface pour lesquels les signes de démarcation sont constamment menacés par l’utilisation agricole ou par d’autres atteintes;
+- c.[^27] dans les régions agricoles et sylvicoles en zone de montagne et en zone d’estivage selon le cadastre de la production agricole, ainsi que dans les régions improductives;
 
-# Chapitre 4 <br>Premier relevé, renouvellement, mise à jour et projets pilotes[^37]
+# Chapitre 4 <br>Premier relevé, renouvellement, mise à jour et projets pilotes[^28]
 
 ## Section 1 Dispositions générales
 
@@ -187,25 +179,25 @@ Les cantons peuvent prévoir d’autres exceptions, notamment:
 
 <sup>1</sup> Un premier relevé consiste à saisir les éléments de la mensuration officielle dans les régions dépourvues d’une mensuration officielle approuvée définitivement, ainsi que dans les régions visées à l’art. 51, al. 3 et 4.
 
-<sup>2</sup> Un renouvellement consiste à modifier et compléter les éléments d’une mensuration officielle approuvée définitivement pour les adapter aux exigences des présentes dispositions.
+<sup>2</sup> Un renouvellement consiste à modifier ou à compléter une mensuration officielle approuvée définitivement pour l’adapter aux exigences des présentes dispositions.[^29]
 
 <sup>3</sup> Une mise à jour consiste à adapter les éléments de la mensuration officielle lorsque les conditions juridiques ou réelles ont changé.
 
 ###### Art. 19 Méthode
 
-La Direction fédérale des mensurations cadastrales peut édicter des directives sur la manière de procéder aux premiers relevés, aux renouvellements et aux mises à jour.
+Le service spécialisé Direction fédérale des mensurations cadastrales[^30] peut édicter des directives sur la manière de procéder aux premiers relevés, aux renouvellements et aux mises à jour.
 
-###### Art. 20[^38] Système de référence géodésique
+###### Art. 20[^31] Système de référence géodésique
 
-Les références planimétrique et altimétrique de la mensuration officielle sont fixées par les art. 4 et 5 OGé[^39].
+Les références planimétrique et altimétrique de la mensuration officielle sont fixées par les art. 4 et 5 OGé[^32].
 
-###### Art. 21[^40] Date d’exécution
+###### Art. 21[^33] Date d’exécution
 
-<sup>1</sup> La Direction fédérale des mensurations cadastrales et le service compétent du canton planifient l’exécution de la mensuration officielle sur la base de la convention-programme.
+<sup>1</sup> Le service spécialisé Direction fédérale des mensurations cadastrales et le service compétent du canton planifient l’exécution de la mensuration officielle sur la base de la convention-programme.
 
 <sup>2</sup> Le canton fixe la date d’exécution des différents travaux de mensuration. Il règle la procédure d’audition.
 
-<sup>3</sup> Il peut prescrire l’exécution par étapes du premier relevé et du renouvellement. Chaque étape doit comprendre au moins une couche d’information complète et couvrir une région d’un seul tenant et d’une certaine ampleur; la couche d’information «points fixes» doit être saisie pendant la première étape. Si un autre mode opératoire semble techniquement opportun, il le soumet à la Direction fédérale des mensurations cadastrales pour approbation.
+<sup>3</sup> ...[^34]
 
 ## Section 2 Mise à jour
 
@@ -213,11 +205,13 @@ Les références planimétrique et altimétrique de la mensuration officielle so
 
 Tous les éléments de la mensuration officielle sont sujets à la mise à jour.
 
-###### Art. 23 Mise à jour permanente
+###### Art. 23[^35] Mise à jour permanente
 
-<sup>1</sup> Les éléments de la mensuration officielle pour la mise à jour desquels un système d’annonces peut être organisé doivent être mis à jour dans un délai d’un an à compter de l’instant où survient une modification.[^41]
+<sup>1</sup> Les éléments de la mensuration officielle pour la mise à jour desquels un système d’annonces peut être organisé doivent être mis à jour dans un délai de six mois à compter de l’instant où survient une modification.
 
-<sup>2</sup> Les cantons règlent le système d’annonces et fixent les délais de mise à jour.
+<sup>2</sup> Les cantons peuvent prévoir des délais différents pour des cas justifiés, après audition du service spécialisé Direction fédérale des mensurations cadastrales.
+
+<sup>3</sup> Ils règlent le système d’annonces.
 
 ###### Art. 24 Mise à jour périodique
 
@@ -225,35 +219,21 @@ Tous les éléments de la mensuration officielle sont sujets à la mise à jour.
 
 <sup>2</sup> Toute mise à jour périodique doit couvrir un large territoire formant un tout.
 
-<sup>3</sup> Le cycle de mise à jour est si possible calqué sur celui de la mensuration nationale. Il ne doit pas excéder douze ans.[^42]
+<sup>3</sup> Le cycle de mise à jour est si possible calqué sur celui de la mensuration nationale. Il ne doit pas excéder douze ans. Le DDPS régit la mise à jour en détail.[^36]
 
-###### Art. 25 Mise à jour et registre foncier
-
-<sup>1</sup> Le conservateur du registre foncier ne doit inscrire au registre le partage ou la réunion de biens-fonds et de droits distincts et permanents différenciés par la surface que sur présentation d’un document signé par l’ingénieur géomètre compétent inscrit au registre des géomètres.[^43]
-
-<sup>2</sup> Les cantons règlent au demeurant les relations entre la mensuration officielle et le registre foncier.
+###### Art. 25[^37]
 
 ## Section 3 Vérification
 
-###### Art. 26
+###### Art. 26[^38]
 
-<sup>1</sup> Tous les éléments de la mensuration officielle sont examinés quant à leur qualité et leur intégralité par le service cantonal du cadastre, conformément aux directives de la Direction fédérale des mensurations cadastrales. L’al. 2 est réservé.
-
-<sup>2</sup> La vérification des points fixes planimétriques 2 et des points fixes altimétriques 2 incombe à l’Office fédéral de topographie. Le DDPS définit les termes «point fixe planimétrique» et «point fixe altimétrique».
+Tous les éléments de la mensuration officielle sont examinés quant à leur qualité et leur intégralité par le service cantonal du cadastre (art. 42), conformément aux directives du service spécialisé Direction fédérale des mensurations cadastrales.
 
 ## Section 4 Procédure d’opposition, approbation et indemnisation
 
-###### Art. 27 Examen préalable
+###### Art. 27[^39]
 
-<sup>1</sup> Une fois la vérification achevée, la Direction fédérale des mensurations cadastrales[^44] examine si les exigences fédérales ont été respectées. Elle détermine les documents à transmettre.[^45]
-
-<sup>2</sup> Elle communique au canton le résultat de son examen dans un rapport et lui garantit le versement des indemnités pour autant que les défauts relevés soient corrigés.
-
-<sup>3</sup> Les défauts éventuellement relevés dans le rapport doivent être corrigés avant l’enquête publique.[^46]
-
-<sup>4</sup> La Confédération et le canton peuvent convenir de renoncer à l’examen préalable.[^47]
-
-###### Art. 28[^48] Enquête publique
+###### Art. 28[^40] Enquête publique
 
 <sup>1</sup> Au terme d’un premier relevé ou d’un renouvellement de la mensuration officielle, ainsi qu’après la correction des contradictions visée à l’art. 14*a*, une enquête publique assortie d’une procédure d’opposition est organisée lorsque les droits réels de propriétaires fonciers sont touchés.
 
@@ -266,38 +246,38 @@ Les cantons règlent la procédure, en respectant les principes suivants:
 - a. l’enquête publique dure 30 jours;
 - b. elle fait l’objet d’une publication officielle;
 - c. les propriétaires fonciers dont l’adresse est connue sont en outre informés par courrier simple de l’ouverture de l’enquête et des voies de recours à leur disposition;
-- d. une copie d’un extrait du plan du registre foncier est remise au propriétaire foncier qui en fait la demande;
+- d.[^41] un extrait relatif à son immeuble, issu du plan du registre foncier et respectant l’art. 7, al. 2, let. a à c, est remis au propriétaire foncier qui en fait la demande;
 - e. la décision prise lors de la procédure d’opposition peut faire l’objet d’un recours devant une autorité cantonale; cette dernière examine librement la décision;
-- f. la décision peut faire l’objet d’un recours en dernière instance cantonale devant un tribunal au sens de l’art. 75, al. 2, de la loi du 17 juin 2005 sur le Tribunal fédéral[^49].
+- f. la décision peut faire l’objet d’un recours en dernière instance cantonale devant un tribunal au sens de l’art. 75, al. 2, de la loi du 17 juin 2005 sur le Tribunal fédéral[^42].
 
-###### Art. 29[^50] Approbation
+<sup>4</sup> Ils peuvent prévoir que l’enquête publique et la publication officielle aient exclusivement lieu sous forme électronique.[^43]
 
-<sup>1</sup>
+###### Art. 29[^44] Approbation
 
-Au terme de l’enquête publique et après le règlement des oppositions formées auprès de la première instance, l’autorité cantonale compétente approuve, indépendamment des litiges à régler par voie judiciaire, les données de la mensuration officielle et les extraits produits sur cette base, notamment le plan du registre foncier, dès lors:
-
-- a. que les données répondent aux exigences qualitatives et techniques prévues par le droit fédéral;
-- b. qu’un éventuel examen préalable a donné un résultat favorable, et
-- c. que les défauts relevés par un examen préalable ont été corrigés.[^51]
+<sup>1</sup> Au terme de l’enquête publique et après le règlement des oppositions formées auprès de la première instance, l’autorité cantonale compétente approuve, indépendamment des litiges à régler par voie judiciaire, les données de la mensuration officielle et les extraits produits sur cette base, notamment le plan du registre foncier, dès lors que les données répondent aux exigences qualitatives et techniques prévues par le droit fédéral.[^45]
 
 <sup>2</sup> L’approbation confère à ces éléments de la mensuration le caractère de documents officiels.
 
-###### Art. 30[^52] Reconnaissance par la Confédération
+###### Art. 30[^46] Reconnaissance par la Confédération
 
-La Direction fédérale des mensurations cadastrales reconnaît les travaux de mensuration lorsque:
+<sup>1</sup>
 
-- a. les données répondent aux exigences qualitatives et techniques prévues par le droit fédéral, et que
+Le service spécialisé Direction fédérale des mensurations cadastrales reconnaît les travaux de mensuration lorsque:
+
+- a. son examen formel a révélé que les données répondent aux exigences prévues par le droit fédéral, et que
 - b. les travaux de mensuration ont été approuvés par le canton.
 
-###### Art. 30<sup>bis</sup>[^53]
+<sup>2</sup> Il détermine les documents à transmettre par l’autorité cantonale compétente.
 
-## Section 5[^54] Projets pilotes
+###### Art. 30<sup>bis</sup>[^47]
+
+## Section 5[^48] Projets pilotes
 
 ###### Art. 30a
 
 <sup>1</sup>
 
-La Direction fédérale des mensurations cadastrales peut autoriser que soient menés au niveau cantonal ou dans des zones géographiquement limitées des projets pilotes de mensuration officielle destinés à tester ou à développer:
+Le service spécialisé Direction fédérale des mensurations cadastrales peut autoriser que soient menés au niveau cantonal ou dans des zones géographiquement limitées des projets pilotes de mensuration officielle destinés à tester ou à développer:
 
 - a. de nouveaux processus et de nouvelles compétences;
 - b. de nouvelles technologies;
@@ -308,28 +288,28 @@ La Direction fédérale des mensurations cadastrales peut autoriser que soient m
 Pour chaque projet pilote, le DDPS arrête dans une ordonnance séparée, en accord avec les services fédéraux concernés, les dispositions dérogeant:
 
 - a. à la présente ordonnance;
-- b. à la OGéo[^55];
-- c. à l’ordonnance du 23 septembre 2011 sur le registre foncier[^56];
-- d. à l’ordonnance du 21 mai 2008 sur les noms géographiques[^57];
-- e. à l’ordonnance technique du DFJP et du DDPS du 28 décembre 2012 concernant le registre foncier[^58].
+- b. à la OGéo[^49];
+- c. à l’ordonnance du 23 septembre 2011 sur le registre foncier[^50];
+- d. à l’ordonnance du 21 mai 2008 sur les noms géographiques[^51];
+- e. à l’ordonnance technique du DFJP et du DDPS du 28 décembre 2012 concernant le registre foncier[^52].
 
 <sup>3</sup> Les projets pilotes doivent être limités dans le temps et faire l’objet d’une évaluation.
 
-# Chapitre 5[^59] Gestion de la mensuration officielle
+# Chapitre 5[^53] Gestion de la mensuration officielle
 
-###### Art. 31 Entretien
+###### Art. 31 ...[^54]
 
 <sup>1</sup> Les éléments de la mensuration officielle doivent être gérés de manière à garantir en permanence leur état et leur qualité.
 
-<sup>2</sup> Le DDPS fixe les exigences d’ordre technique et organisationnel en matière de gestion, en particulier en ce qui concerne la sécurité des données, l’archivage et l’établissement de leur historique.
+<sup>2</sup> Le DDPS fixe les exigences d’ordre technique et organisationnel en matière de gestion, en particulier en ce qui concerne la sécurité des données, l’archivage et l’établissement de l’historique conformément aux art. 13 à 16 OGéo[^55].[^56]
 
-###### Art. 32[^60]
+###### Art. 32[^57]
 
 ###### Art. 33
 
 Abrogé
 
-# Chapitre 6[^61] Accès et utilisation
+# Chapitre 6[^58] Accès et utilisation
 
 ###### Art. 34 Principe
 
@@ -337,31 +317,33 @@ Abrogé
 
 <sup>2</sup> Le canton désigne le service qui décide de l’accès et de l’utilisation des données et qui est responsable de la remise d’extraits et de restitutions.
 
+<sup>3</sup> L’Office fédéral de topographie exploite un géoservice pour l’accès en réseau aux données de la mensuration officielle (art. 36, let. e, OGéo[^59]).[^60]
+
 ###### Art. 35 Description des extraits et des restitutions
 
 Les géométadonnées font aussi partie des données remises avec les extraits et les restitutions de la mensuration officielle, pour autant qu’elles soient disponibles. Les informations relatives à l’actualité, à la qualité et à l’intégralité des données doivent au moins être remises dans tous les cas.
 
-###### Art. 36 Interface de la mensuration officielle
+###### Art. 36[^61] Service de téléchargement et interfaces
 
-L’accès aux données de la mensuration officielle doit au moins être garanti comme service de téléchargement via l’IMO.
+<sup>1</sup> L’accès aux données de la mensuration officielle doit être garanti via un service de téléchargement.
+
+<sup>2</sup> Le DDPS règle les détails techniques et organisationnels du service.
+
+<sup>3</sup> Il peut prévoir d’autres interfaces.
 
 ###### Art. 37 Extraits certifiés conformes
 
-<sup>1</sup> Les extraits certifiés conformes sont des extraits des géodonnées de base de la mensuration officielle, produits sous forme analogique ou numérique, dont la conformité avec les données en vigueur de la mensuration officielle a été certifiée par un ingénieur géomètre inscrit au registre des géomètres.
+<sup>1</sup> Les extraits certifiés conformes sont des extraits des données de la mensuration officielle, produits sous forme analogique ou numérique, dont la conformité avec les données en vigueur de la mensuration officielle a été certifiée par un ingénieur géomètre inscrit au registre des géomètres et habilité à délivrer de tels extraits en vertu de l’art. 46a, al. 1, let. b.[^62]
 
 <sup>2</sup> Les extraits certifiés conformes constituent des documents officiels au sens de l’art. 9 CC.
 
-<sup>3</sup> Le DDPS réglemente la délivrance sous forme électronique des extraits certifiés conformes.
+<sup>3</sup> ...[^63]
 
-###### Art. 38 Émoluments perçus pour l’établissement du certificat de conformité
+###### Art. 38[^64]
 
-<sup>1</sup> Un émolument uniforme est perçu pour l’établissement du certificat de conformité, en plus des émoluments perçus pour la remise des extraits de données. Cet émolument est fixé par le DDPS.
+###### Art. 39[^65] Remise à des autorités fédérales
 
-<sup>2</sup> Lorsque le certificat de conformité n’est pas établi lors de la remise des données, l’émolument est calculé au prorata du temps consacré.
-
-###### Art. 39 Remise à des autorités fédérales
-
-Le contrat visé à l’art. 14, al. 3, LGéo, doit prévoir que seuls les frais liés au mandat et au temps qui y est consacré sont facturés aux autorités fédérales pour la remise de données de la mensuration officielle.
+Si l’échange de données entre autorités n’est pas réglé par le contrat visé à l’art. 14, al. 3, LGéo, la remise des données de la mensuration officielle à des autorités fédérales est indemnisée sur la seule base des frais liés au mandat et au temps qui y est consacré.
 
 # Chapitre 7 Organisation et exécution
 
@@ -369,77 +351,80 @@ Le contrat visé à l’art. 14, al. 3, LGéo, doit prévoir que seuls les frais
 
 ###### Art. 40 Service spécialisé de la Confédération
 
-<sup>1</sup> La Direction fédérale des mensurations cadastrales est le service spécialisé de la Confédération. Elle est dirigée par un ingénieur géomètre inscrit au registre des géomètres.[^62]
+<sup>1</sup> Le service spécialisé Direction fédérale des mensurations cadastrales est le service spécialisé de la Confédération. Il est dirigé par un ingénieur géomètre inscrit au registre des géomètres.[^66]
 
-<sup>2</sup> Elle est chargée de la direction générale et de la haute surveillance en matière de mensuration officielle.
+<sup>2</sup> Il est chargé de la direction générale et de la haute surveillance en matière de mensuration officielle.
 
-<sup>3</sup> Elle veille à la mise en œuvre et à l’application des prescriptions relatives aux exigences qualitatives et techniques qui s’appliquent à la mensuration officielle.[^63]
+<sup>3</sup> Il veille à la mise en œuvre et à l’application des prescriptions relatives aux exigences qualitatives et techniques qui s’appliquent à la mensuration officielle.[^67]
 
-<sup>4</sup> Elle assure en outre la coordination entre la mensuration officielle et les autres projets de mensuration de la Confédération, elle conseille les services fédéraux lors de l’acquisition de données de la mensuration officielle et représente les intérêts de la Confédération vis-à-vis des cantons et des tiers.[^64]
+<sup>3bis</sup> Il veille à poursuivre le développement du modèle de géodonnées de la mensuration officielle avec la participation de l’Office fédéral chargé du droit du registre foncier et du droit foncier, des cantons et des organisations partenaires; il peut instaurer des groupes de travail à cette fin.[^68]
 
-<sup>5</sup> En collaboration avec les organes cantonaux chargés de la surveillance de la mensuration officielle, elle est habilitée, dans les limites de sa tâche, à traiter des données concernant les différents travaux de mensuration et les adjudicataires mandatés à cet effet.[^65]
+<sup>4</sup> Il assure en outre la coordination entre la mensuration officielle et les autres projets de mensuration de la Confédération, il conseille les services fédéraux lors de l’acquisition de données de la mensuration officielle et représente les intérêts de la Confédération vis-à-vis des cantons et des tiers.[^69]
 
-<sup>6</sup>
+<sup>5</sup> En collaboration avec les organes cantonaux chargés de la surveillance de la mensuration officielle, il est habilité, dans les limites de sa tâche, à traiter des données concernant les différents travaux de mensuration et les adjudicataires mandatés à cet effet.[^70]
 
-Dans le cadre des conventions-programmes, elle fixe:
+<sup>6</sup> ...[^71]
 
-- a. les travaux de mensuration considérés comme des adaptations particulières qui présentent un intérêt national exceptionnellement élevé;
-- b. les travaux de mensuration considérés comme des mises à jour périodiques.[^66]
+###### Art. 41[^72]
 
-###### Art. 41[^67]
+## Section 2 Service du cadastre[^73]
 
-## Section 2 Surveillance cantonale
+###### Art. 42 Service cantonal du cadastre[^74]
 
-###### Art. 42
+<sup>1</sup> Le canton désigne le service compétent pour la surveillance de la mensuration officielle (service du cadastre). Ce service est placé sous la direction technique autonome d’un ingénieur géomètre inscrit au registre des géomètres.[^75]
 
-<sup>1</sup> Le canton désigne le service compétent pour la surveillance de la mensuration officielle (service du cadastre). Ce service est placé sous la direction d’un ingénieur géomètre inscrit au registre des géomètres.[^68]
+<sup>2</sup> Le service du cadastre dirige, surveille et vérifie les travaux de la mensuration officielle. Il veille à la coordination entre la mensuration officielle et d’autres projets de mensuration et systèmes de géoinformation.[^76]
 
-<sup>2</sup> Le service du cadastre dirige, surveille et vérifie les travaux de la mensuration officielle. Il veille à la coordination entre la mensuration officielle et d’autres projets de mensuration et systèmes de géoinformation.[^69]
+<sup>3</sup> Un canton qui n’est pas en mesure de remplir ses tâches de surveillance de la mensuration peut en déléguer tout ou partie au service spécialisé Direction fédérale des mensurations cadastrales contre paiement des frais.
 
-<sup>3</sup> Un canton qui n’est pas en mesure de remplir ses tâches de surveillance de la mensuration peut en déléguer tout ou partie à la Direction fédérale des mensurations cadastrales contre paiement des frais.
+<sup>4</sup> Les cantons peuvent transférer la surveillance de la mensuration de l’un à l’autre ou établir des institutions communes pour l’assurer.[^77]
 
-###### Art. 42a[^70] Convention administrative avec le Liechtenstein
+###### Art. 42a[^78] Convention administrative avec le Liechtenstein
 
-Le DDPS peut conclure avec la Principauté du Liechtenstein un traité de droit public, résiliable et à durée déterminée, relatif au transfert partiel ou total de la surveillance de la mensuration du Liechtenstein à la Direction fédérale des mensurations cadastrales.
+Le DDPS peut conclure avec la Principauté du Liechtenstein un traité de droit public, résiliable et à durée déterminée, relatif au transfert partiel ou total de la surveillance de la mensuration du Liechtenstein au service spécialisé Direction fédérale des mensurations cadastrales.
 
 ## Section 3 Exécution de la mensuration officielle
 
-###### Art. 43[^71] Compétence
+###### Art. 43[^79] Compétence
 
 <sup>1</sup> L’exécution de la mensuration officielle relève de la compétence du canton.
 
 <sup>2</sup> Le canton désigne le service compétent pour les données originales et en vigueur de la mensuration officielle.
 
-###### Art. 44[^72] Habilitation à l’exécution de travaux
+###### Art. 44[^80] Habilitation à l’exécution de travaux
 
-<sup>1</sup> Les cantons règlent l’exécution des travaux par des ingénieurs géomètres inscrits au registre des géomètres et d’autres spécialistes en mensuration qualifiés au moyen de contrats d’entreprise ou de règlements de service. L’art. 46 est réservé.
+<sup>1</sup> Les travaux de la mensuration officielle ne peuvent être exécutés que par des ingénieurs géomètres autonomes inscrits au registre des géomètres ou sous leur direction technique.
 
-<sup>2</sup>
+<sup>2</sup> Le DDPS peut permettre l’exécution de travaux de la mensuration officielle par d’autres personnes qualifiées, si la qualité du travail répond aux exigences de la mensuration officielle et si les travaux ne concernent pas le contenu minimal du plan du registre foncier visé à l’art. 7, al. 2, ou des limites territoriales.
 
-L’exécution des travaux concernant les couches d’information «points fixes», «biens-fonds», «nomenclature», «limites territoriales», «territoires en mouvement permanent» et «divisions administratives», de même que la mise à jour et la gestion de la mensuration officielle, ne peuvent être confiées qu’à:
-
-- a. des communes ou d’autres collectivités de droit public ou personnes morales de droit public, si celles-ci disposent d’un propre service de mensuration dirigé par un ingénieur géomètre inscrit au registre des géomètres;
-- b. des ingénieurs géomètres inscrits au registre des géomètres.
-
-###### Art. 45[^73] Adjudication de travaux
+###### Art. 45[^81] Adjudication de travaux
 
 <sup>1</sup> L’adjudication de travaux tels que l’abornement, le premier relevé, le renouvellement, la mise à jour périodique et la numérisation préalable doit respecter les prescriptions applicables au canton concerné en matière de marchés publics.
 
-<sup>2</sup> Les travaux de la mensuration officielle mis en adjudication pour une exécution exclusive dans une zone géographique donnée doivent faire l’objet d’une publication officielle.
+<sup>2</sup> Les travaux de la mensuration officielle à adjuger pour une exécution exclusive dans une zone géographique donnée doivent faire l’objet d’un appel d’offre.[^82]
 
-###### Art. 46 Travaux sur le domaine ferroviaire
+###### Art. 46[^83] Relations avec le registre foncier
 
-<sup>1</sup> D’entente avec le service cantonal du cadastre, les entreprises ferroviaires assujetties à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^74] sont habilitées à effectuer certains travaux de mensuration officielle sur leur domaine, pour autant qu’elles disposent d’un propre service de mensuration dirigé par un ingénieur géomètre inscrit au registre des géomètres.[^75]
+<sup>1</sup> Le DFJP et le DDPS fixent conjointement les principes régissant les communications et les transactions électroniques entre les services de la mensuration officielle et du registre foncier.
 
-<sup>2</sup> Pour les projets de premiers relevés, de renouvellements et de mises à jour sur le domaine ferroviaire, les entreprises ferroviaires au sens de l’al. 1 doivent être entendues. Les données des couches d’information «points fixes», «couverture du sol», «objets divers» et «altimétrie», saisies conformément aux principes et aux exigences de la mensuration officielle par les entreprises ferroviaires, doivent être reprises par la mensuration officielle.[^76]
+<sup>2</sup> Pour le reste, les cantons règlent les relations entre la mensuration officielle et le registre foncier.
 
-<sup>3</sup> Les cantons et les entreprises ferroviaires conviennent de l’indemnisation des prestations pour les cas prévus aux al. 1 et 2.
+###### Art. 46a[^84] Documents de mutation et extraits certifiés conformes
 
-# Chapitre 8 <br>Conventions-programmes, contributions fédérales et frais restants[^77]
+<sup>1</sup>
 
-## Section 1 Conventions-programmes[^78]
+Les cantons désignent les ingénieurs géomètres inscrits au registre des géomètres habilités à:
 
-###### Art. 47[^79] Objet et durée
+- a. signer des documents de mutation;
+- b. délivrer des extraits certifiés conformes au sens de l’art. 37.
+
+<sup>2</sup> La délivrance électronique d’extraits certifiés conformes se fonde sur l’ordonnance du 8 décembre 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique[^85].
+
+# Chapitre 8 <br>Conventions-programmes, contributions fédérales et frais restants[^86]
+
+## Section 1 Conventions-programmes[^87]
+
+###### Art. 47[^88] Objet et durée
 
 <sup>1</sup>
 
@@ -452,7 +437,7 @@ Les conventions-programmes établies entre l’Office fédéral de topographie e
 
 <sup>2</sup> Elles sont conclues pour une durée de quatre ans. Les accords relatifs à des objectifs partiels peuvent porter sur une durée plus courte.
 
-###### Art. 47a[^80] Compte rendu et contrôle
+###### Art. 47a[^89] Compte rendu et contrôle
 
 <sup>1</sup> Le canton rend compte annuellement à l’Office fédéral de topographie de l’utilisation des contributions.
 
@@ -463,7 +448,7 @@ L’Office fédéral de topographie procède à des contrôles par sondage desti
 - a. à vérifier la conformité de l’exécution de certaines mesures avec les objectifs du programme;
 - b. à vérifier l’utilisation des contributions versées.
 
-###### Art. 47b[^81] Exécution imparfaite
+###### Art. 47b[^90] Exécution imparfaite
 
 <sup>1</sup>
 
@@ -474,15 +459,15 @@ L’Office fédéral de topographie retient tout ou partie des paiements échelo
 
 <sup>2</sup> Si, après la durée du programme, il s’avère que la prestation a été fournie de manière imparfaite, l’Office fédéral de topographie en exige l’exécution correcte par le canton; il lui fixe un délai raisonnable à cet effet.
 
-<sup>3</sup> Si les manquements ne sont pas corrigés à l’expiration de ce délai, l’Office fédéral de topographie exige la restitution d’une somme permettant de les couvrir, grevée d’un intérêt annuel de 5 % (art. 28, al. 2, de la loi du 5 octobre 1990 sur les subventions[^82]).
+<sup>3</sup> Si les manquements ne sont pas corrigés à l’expiration de ce délai, l’Office fédéral de topographie exige la restitution d’une somme permettant de les couvrir, grevée d’un intérêt annuel de 5 % (art. 28, al. 2, de la loi du 5 octobre 1990 sur les subventions[^91]).
 
-## Section 2 Contributions fédérales[^83]
+## Section 2 Contributions fédérales[^92]
 
-###### Art. 47c[^84] Détermination de la contribution fédérale
+###### Art. 47c[^93] Détermination de la contribution fédérale
 
 La contribution fédérale au financement de la mensuration officielle est déterminée conformément aux dispositions de l’annexe.
 
-###### Art. 47d[^85] Frais pris en compte
+###### Art. 47d[^94] Frais pris en compte
 
 <sup>1</sup> Ne sont pris en compte pour l’indemnisation par la Confédération que les frais résultant d’une exécution des tâches économique et conforme aux prescriptions.
 
@@ -491,7 +476,7 @@ La contribution fédérale au financement de la mensuration officielle est déte
 Sont notamment exclus du calcul:
 
 - a. les frais de mise à jour permanente et de gestion;
-- b. les frais occasionnés par des extensions cantonales;
+- b.[^95] ...
 - c. les frais du service cantonal du cadastre;
 - d. les indemnités payées à des organes cantonaux et communaux pour leur collaboration à des travaux d’abornement et de mensuration;
 - e. les frais de la vérification cantonale et de l’enquête publique;
@@ -501,7 +486,7 @@ Sont notamment exclus du calcul:
 - i. l’établissement de l’adressage des bâtiments;
 - j. les frais occasionnés par la correction de contradictions visées à l’art. 14*a*.
 
-###### Art. 48[^86] Calcul des frais pris en compte
+###### Art. 48[^96] Calcul des frais pris en compte
 
 <sup>1</sup> S’agissant de travaux adjugés conformément aux prescriptions du droit des marchés publics, les frais pris en compte correspondent au prix fixé, sous réserve de l’art. 47*d*.
 
@@ -511,11 +496,11 @@ Sont notamment exclus du calcul:
 
 <sup>4</sup> Une contribution fédérale forfaitaire peut être fixée dans la convention-programme à la place des frais pris en compte.
 
-###### Art. 48a[^87]
+###### Art. 48a[^97]
 
-## Section 3[^88] Frais restants
+## Section 3[^98] Frais restants
 
-###### Art. 49[^89]
+###### Art. 49[^99]
 
 Les cantons fixent la répartition des frais restants après déduction de l’indemnité fédérale.
 
@@ -527,10 +512,10 @@ Les cantons fixent la répartition des frais restants après déduction de l’i
 
 Sont abrogés:
 
-- 1. l’instruction du 10 juin 1919[^90] pour la triangulation de IV<sup>e</sup> ordre;
-- 2. l’instruction du 10 juin 1919[^91] pour l’abornement et la mensuration parcellaire;
-- 3. l’arrêté du Conseil fédéral du 6 janvier 1920[^92] abrogeant celui du 17 novembre 1911 sur la participation de la Confédération aux frais de repérage des points de polygones;
-- 4. l’ordonnance du 12 mai 1971[^93] sur la mensuration cadastrale.
+- 1. l’instruction du 10 juin 1919[^100] pour la triangulation de IV<sup>e</sup> ordre;
+- 2. l’instruction du 10 juin 1919[^101] pour l’abornement et la mensuration parcellaire;
+- 3. l’arrêté du Conseil fédéral du 6 janvier 1920[^102] abrogeant celui du 17 novembre 1911 sur la participation de la Confédération aux frais de repérage des points de polygones;
+- 4. l’ordonnance du 12 mai 1971[^103] sur la mensuration cadastrale.
 
 ## Section 2 Dispositions transitoires
 
@@ -544,33 +529,33 @@ Sont abrogés:
 
 <sup>4</sup> Pour les mensurations approuvées définitivement, dont le réseau des points fixes n’a pas été établi dans le système de coordonnées nationales, les travaux d’adaptation de ce réseau aux nouvelles dispositions équivalent à un premier relevé.
 
-<sup>5</sup> Les mensurations approuvées selon les dispositions de la présente ordonnance sont considérées comme des mensurations selon les nouvelles dispositions.[^94]
+<sup>5</sup> Les mensurations approuvées selon les dispositions de la présente ordonnance sont considérées comme des mensurations selon les nouvelles dispositions.[^104]
 
 ###### Art. 52 Premiers relevés, renouvellements, mensurations en cours <br>d’exécution
 
 <sup>1</sup> Le service cantonal du cadastre détermine si les premiers relevés et renouvellements commencés moins de deux ans après l’entrée en vigueur de la présente ordonnance doivent être exécutés selon les anciennes ou les nouvelles dispositions.
 
-<sup>2</sup> Le service cantonal du cadastre décide, d’entente avec la Direction fédérale des mensurations cadastrales, si et dans quelle mesure les mensurations en cours d’exécution au moment de l’entrée en vigueur de la présente ordonnance doivent être achevées conformément aux nouvelles dispositions.
+<sup>2</sup> Le service cantonal du cadastre décide, d’entente avec le service spécialisé Direction fédérale des mensurations cadastrales, si et dans quelle mesure les mensurations en cours d’exécution au moment de l’entrée en vigueur de la présente ordonnance doivent être achevées conformément aux nouvelles dispositions.
 
 ###### Art. 53 Mise à jour d’anciennes mensurations
 
-Le service cantonal du cadastre décide, d’entente avec la Direction fédérale des mensurations cadastrales, si et dans quelle mesure les mensurations conformes aux anciennes dispositions doivent être mises à jour selon les nouvelles dispositions.
+Le service cantonal du cadastre décide, d’entente avec le service spécialisé Direction fédérale des mensurations cadastrales, si et dans quelle mesure les mensurations conformes aux anciennes dispositions doivent être mises à jour selon les nouvelles dispositions.
 
 ###### Art. 54 Validité des anciennes dispositions
 
-Pour les travaux exécutés ou poursuivis conformément aux anciennes dispositions en vertu d’une décision cantonale au sens des art. 52 et 53, l’instruction du 10 juin 1919[^95] pour l’abornement et la mensuration parcellaire et l’ordonnance du 12 mai 1971[^96] sur la mensuration cadastrale restent applicables.
+Pour les travaux exécutés ou poursuivis conformément aux anciennes dispositions en vertu d’une décision cantonale au sens des art. 52 et 53, l’instruction du 10 juin 1919[^105] pour l’abornement et la mensuration parcellaire et l’ordonnance du 12 mai 1971[^106] sur la mensuration cadastrale restent applicables.
 
-###### Art. 55[^97] Plan d’ensemble
+###### Art. 55[^107] Plan d’ensemble
 
 <sup>1</sup> Les cantons peuvent décider que les plans d’ensemble originaux ou leurs reproductions continuent à être établis jusqu’à ce que les données provenant de la mensuration officielle, et nécessaires à leur remplacement, soient disponibles.
 
 <sup>2</sup> Les plans d’ensemble existants continuent à être mis à jour dans les régions ou secteurs où les données provenant de la mensuration officielle, et nécessaires à leur remplacement, ne sont pas encore disponibles.
 
-<sup>3</sup> La Confédération ne participe aux frais que dans la mesure où il n’existe pas de mensuration officielle selon les nouvelles dispositions.
+<sup>3</sup> ...[^108]
 
 ###### Art. 56 Mesures particulières en vue du maintien des mensurations <br>parcellaires
 
-<sup>1</sup> Par mesures particulières en vue du maintien des mensurations parcellaires au sens de l’art. 5, al. 3, de l’arrêté fédéral du 20 mars 1992 concernant les indemnités dans le domaine de la mensuration officielle[^98], on entend la numérisation préalable.[^99]
+<sup>1</sup> Par mesures particulières en vue du maintien des mensurations parcellaires au sens de l’art. 5, al. 3, de l’arrêté fédéral du 20 mars 1992 concernant les indemnités dans le domaine de la mensuration officielle[^109], on entend la numérisation préalable.[^110]
 
 <sup>2</sup> La numérisation préalable est la transformation d’une ancienne mensuration officielle approuvée provisoirement ou définitivement en une mensuration complètement numérique qui ne remplit pas toutes les nouvelles exigences d’une mensuration officielle conforme aux présentes dispositions.
 
@@ -578,11 +563,25 @@ Pour les travaux exécutés ou poursuivis conformément aux anciennes dispositio
 
 <sup>4</sup> Le DDPS fixe les exigences relatives à la numérisation préalable.
 
-###### Art. 57[^100] Dispositions transitoires relatives à la modification du 21 mai 2008
+###### Art. 57[^111] Dispositions transitoires relatives à la modification du 21 mai 2008
 
 <sup>1</sup> Jusqu’à l’entrée en vigueur du contrat visé à l’art. 14, al. 3, LGéo, seuls les frais liés au mandat et au temps qui y est consacré peuvent être facturés aux autorités fédérales pour la remise de données de la mensuration officielle.
 
-<sup>2</sup> Les cantons définissent, pour la période transitoire courant jusqu’au 31 décembre 2016, un système de référence planimétrique homogène et un cadre de référence planimétrique pour la mensuration officielle applicables à l’ensemble de leur territoire cantonal.
+<sup>2</sup> ...[^112]
+
+###### Art. 57a[^113] Dispositions transitoires relatives à la modification du 23 août 2023
+
+<sup>1</sup> Si le DDPS modifie les exigences applicables au modèle de géodonnées (art. 6), il règle le passage du modèle de géodonnées existant au nouveau modèle.
+
+<sup>2</sup> Il précise les dispositions de la présente ordonnance concernant le modèle de données qui restent en vigueur pour une durée déterminée.
+
+<sup>3</sup>
+
+La suppression de la couche d’information «conduites» s’effectue dans le respect des étapes suivantes:
+
+- a. le jeu de géodonnées de base «conduites» (identificateur 222), créé par l’ordonnance du 4 juin 2021 sur la sécurité des installations de transport par conduites[^114] et la couche d’information «conduites» de la mensuration officielle sont temporairement gérés et mis à jour en parallèle;
+- b. l’Office fédéral de l’énergie (OFEN) vérifie les données du jeu de géodonnées de base «conduites» à l’aide des données de la couche d’information «conduites»;
+- c. l’Office fédéral de topographie fixe une date, en accord avec l’OFEN, à laquelle la couche d’information «conduites» de la mensuration officielle peut être annulée et supprimée; il informe les cantons de cette date et publie la décision dans la Feuille fédérale.
 
 ## Section 3 Entrée en vigueur
 
@@ -636,99 +635,113 @@ Projets pilotes innovants visant à poursuivre le développement de la mensurati
 [^2]: RS 210
 [^3]: RS 510.62
 [^4]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
 [^6]: Introduit par le ch. I de l’O du 21 mai 2008 (RO 2008 2745). Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
 [^7]: RS 510.620
-[^8]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2745).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^12]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^15]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^16]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^17]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^19]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^20]: Nouvelle expression selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764). Il a été tenu compte de cette mod. dans tout le texte.
-[^21]: RS 510.620
-[^22]: Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2745).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^27]: Abrogés par le ch. I de l’O du 7 mars 2003, avec effet au 1er avr. 2003 (RO 2003 507).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^29]: Nouvelle expression selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745). Il a été tenu compte de cette modification dans tout le présent texte.
-[^30]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^32]: RS 912.1
+[^10]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^14]: Introduit par le ch. I de l’O du 21 mai 2008 (RO 2008 2745). Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^15]: Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2745).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^17]: Abrogés par le ch. I de l’O du 7 mars 2003, avec effet au 1er avr. 2003 (RO 2003 507).
+[^18]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
+[^21]: RS 912.1
+[^22]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^24]: Introduit par le ch. I de l’O du 21 mai 2008 (RO 2008 2745). Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^30]: Nouvelle expression selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529). Il a été tenu compte de cette mod. dans tout le texte.
+[^31]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^32]: RS 510.620
 [^33]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^34]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^39]: RS 510.620
+[^34]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^37]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^39]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
 [^40]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^44]: Nouvelle expression selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^47]: Introduit par le ch. I de l’O du 28 janv. 1998 (RO 1998 270). Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^49]: RS 173.110
-[^50]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^53]: Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2745).
-[^54]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^42]: RS 173.110
+[^43]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^47]: Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2745).
+[^48]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^49]: RS 510.620
+[^50]: RS 211.432.1
+[^51]: RS 510.625
+[^52]: RS 211.432.11
+[^53]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^54]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
 [^55]: RS 510.620
-[^56]: RS 211.432.1
-[^57]: RS 510.625
-[^58]: RS 211.432.11
-[^59]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^60]: Abrogé par le ch. I de l’O du 7 mars 2003, avec effet au 1er avr. 2003 (RO 2003 507).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^65]: Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507). Nouvelle teneur selon l’annexe 2 ch. II 28 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^66]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^67]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2745).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^70]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^74]: RS 742.101
-[^75]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^76]: Nouvelle teneur de la phrase selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^80]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^81]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^82]: RS 616.1
-[^83]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^84]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^85]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^57]: Abrogé par le ch. I de l’O du 7 mars 2003, avec effet au 1er avr. 2003 (RO 2003 507).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^59]: RS 510.620
+[^60]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^63]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^64]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^68]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
+[^70]: Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507). Nouvelle teneur selon l’annexe 2 ch. II 28 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^71]: Introduit par le ch. I de l’O du 21 mai 2008 (RO 2008 2745). Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^72]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2745).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^74]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^77]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^78]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^84]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^85]: RS 211.435.1
 [^86]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
-[^87]: Anciennement art. 48bis. Introduit par ch. I de l’O du 7 mars 2003 (RO 2003 507). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 764).
-[^88]: Anciennement sec. 2.
-[^89]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^90]: [RS 2 551]
-[^91]: [RS 2 575; RO 1980 106]
-[^92]: [RS 2 646]
-[^93]: [RO 1971 704; RO 1991 370 annexe ch. 2]
-[^94]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
-[^95]: [RS 2 575; RO 1980 106]
-[^96]: [RO 1971 704, 1991 370 annexe ch. 2]
-[^97]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^98]: [RO 1992 2461, 1994 1612. RO 2007 5819 art. 6]. Voir actuellement l'O de l'Ass. féd. du 6 oct. 2006 sur le financement de la mensuration officielle (RS 211.432.27).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^89]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^90]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^91]: RS 616.1
+[^92]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^93]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^94]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^95]: Abrogée par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 764).
+[^97]: Anciennement art. 48bis. Introduit par ch. I de l’O du 7 mars 2003 (RO 2003 507). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 764).
+[^98]: Anciennement sec. 2.
 [^99]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^100]: [RS 2 551]
+[^101]: [RS 2 575; RO 1980 106]
+[^102]: [RS 2 646]
+[^103]: [RO 1971 704; RO 1991 370 annexe ch. 2]
+[^104]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^105]: [RS 2 575; RO 1980 106]
+[^106]: [RO 1971 704, 1991 370 annexe ch. 2]
+[^107]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
+[^108]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^109]: [RO 1992 2461; 1994 1612. RO 2007 5819 art. 6]. Voir actuellement l’O de l'Ass. féd. du 6 oct. 2006 sur le financement de la mensuration officielle (RS 211.432.27).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 507).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2745).
+[^112]: Abrogé par le ch. I de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
+[^113]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^114]: RS 746.12
