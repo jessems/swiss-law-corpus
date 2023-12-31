@@ -4,8 +4,8 @@ sr: "121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/495"
 title: "Ordinanza del 16 agosto 2017 sulle attività informative (OAIn)"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2017-495-20220601-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-495-20240101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulle attività informative
 
 (OAIn)
 
-del 16 agosto 2017 (Stato 1° giugno 2022)
+del 16 agosto 2017 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -280,15 +280,15 @@ Mediante l’esplorazione di segnali via cavo, il SIC può acquisire informazion
 
 ###### Art. 26 Servizio preposto all’esecuzione
 
-<sup>1</sup> L’esplorazione di segnali via cavo è eseguita dal Centro operazioni elettroniche (COE).
+<sup>1</sup> L’esplorazione di segnali via cavo è eseguita dal Servizio delle attività ciber ed elettromagnetiche (ACE).[^8]
 
-<sup>2</sup> Il SIC conviene con il COE i principi della collaborazione, dell’assegnazione dei mandati e del disbrigo dei mandati.
+<sup>2</sup> Il SIC conviene con l’ACE[^9] i principi della collaborazione, dell’assegnazione dei mandati e del disbrigo dei mandati.
 
-<sup>3</sup> Il COE assicura i contatti con i gestori di reti filari e i fornitori di servizi di telecomunicazione per tutte le questioni inerenti all’esplorazione di segnali via cavo.
+<sup>3</sup> L’ACE assicura i contatti con i gestori di reti filari e i fornitori di servizi di telecomunicazione per tutte le questioni inerenti all’esplorazione di segnali via cavo.
 
-###### Art. 27 Compiti del COE
+###### Art. 27 Compiti dell’ACE
 
-<sup>1</sup> Il COE sollecita presso i gestori di reti filari e i fornitori di servizi di telecomunicazione le indicazioni tecniche necessarie per l’allestimento di mandati e per l’esecuzione di mandati di esplorazione di segnali via cavo; in caso di necessità, può chiedere che dette indicazioni siano oggetto di spiegazioni, completate o aggiornate.
+<sup>1</sup> L’ACE sollecita presso i gestori di reti filari e i fornitori di servizi di telecomunicazione le indicazioni tecniche necessarie per l’allestimento di mandati e per l’esecuzione di mandati di esplorazione di segnali via cavo; in caso di necessità, può chiedere che dette indicazioni siano oggetto di spiegazioni, completate o aggiornate.
 
 <sup>2</sup> Esso elabora i mandati di esplorazione di segnali via cavo del SIC.
 
@@ -296,11 +296,11 @@ Mediante l’esplorazione di segnali via cavo, il SIC può acquisire informazion
 
 <sup>4</sup> Nel quadro delle categorie autorizzate e che hanno ricevuto il nullaosta, esso può proporre al SIC di aggiungere chiavi di ricerca supplementari ai mandati in corso. Dette chiavi di ricerca possono essere definite anche in base a informazioni ottenute nel quadro di altri mandati, segnatamente nel quadro dell’esplorazione radio.
 
-<sup>5</sup> Il COE assicura mediante misure interne che l’adempimento dei mandati si svolga nel quadro delle autorizzazioni.
+<sup>5</sup> L’ACE assicura mediante misure interne che l’adempimento dei mandati si svolga nel quadro delle autorizzazioni.
 
 ###### Art. 28 Trattamento dei dati
 
-<sup>1</sup> Il COE distrugge i risultati ottenuti nel quadro dell’esplorazione di segnali via cavo al più tardi al momento della cessazione del corrispondente mandato di esplorazione di segnali via cavo.
+<sup>1</sup> L’ACE distrugge i risultati ottenuti nel quadro dell’esplorazione di segnali via cavo al più tardi al momento della cessazione del corrispondente mandato di esplorazione di segnali via cavo.
 
 <sup>2</sup> Esso distrugge le comunicazioni rilevate al momento della cessazione del mandato, ma al più tardi 18 mesi dopo il loro rilevamento.
 
@@ -308,9 +308,9 @@ Mediante l’esplorazione di segnali via cavo, il SIC può acquisire informazion
 
 ###### Art. 29 Compiti dei gestori di reti filari e dei fornitori di servizi di telecomunicazione
 
-<sup>1</sup> I gestori di reti filari e i fornitori di servizi di telecomunicazione comunicano al COE qual è l’organo competente per il trattamento.
+<sup>1</sup> I gestori di reti filari e i fornitori di servizi di telecomunicazione comunicano all’ACE qual è l’organo competente per il trattamento.
 
-<sup>2</sup> Essi consentono al COE di accedere ai locali necessari per l’esplorazione di segnali via cavo, al fine di consentire l’installazione di componenti tecniche necessarie per l’esecuzione di mandati di esplorazione di segnali via cavo.
+<sup>2</sup> Essi consentono all’ACE di accedere ai locali necessari per l’esplorazione di segnali via cavo, al fine di consentire l’installazione di componenti tecniche necessarie per l’esecuzione di mandati di esplorazione di segnali via cavo.
 
 ###### Art. 30 Indennità per i gestori di reti filari e i fornitori di servizi di telecomunicazione
 
@@ -318,7 +318,7 @@ Le indennità per i gestori di reti filari e i fornitori di servizi di telecomun
 
 ###### Art. 31 Contatti con servizi specializzati esteri
 
-I contatti informativi del COE con servizi specializzati esteri avvengono per il tramite del SIC.
+I contatti informativi dell’ACE con servizi specializzati esteri avvengono per il tramite del SIC.
 
 # Capitolo 3: Disposizioni particolari sulla protezione dei dati
 
@@ -332,7 +332,7 @@ I contatti informativi del COE con servizi specializzati esteri avvengono per il
 
 <sup>4</sup> La comunicazione di dati personali è vietata se vi si oppongono interessi preponderanti pubblici o privati.
 
-###### Art. 33[^8] Comunicazione ordinaria di valutazioni della situazione e di dati da parte di autorità d’esecuzione cantonali
+###### Art. 33[^10] Comunicazione ordinaria di valutazioni della situazione e di dati da parte di autorità d’esecuzione cantonali
 
 <sup>1</sup>
 
@@ -353,7 +353,7 @@ Le autorità d’esecuzione cantonali possono comunicare valutazioni della situa
 
 <sup>4</sup> Il SIC può accordare all’autorità di vigilanza cantonale il consenso per la consultazione di valutazioni della situazione o dati trattati dal Cantone su mandato della Confederazione per determinate categorie di dati e destinatari.
 
-###### Art. 33a[^9] Comunicazione urgente di valutazioni della situazione e di dati da parte di autorità d’esecuzione cantonali
+###### Art. 33a[^11] Comunicazione urgente di valutazioni della situazione e di dati da parte di autorità d’esecuzione cantonali
 
 <sup>1</sup> In caso d’urgenza un’autorità d’esecuzione cantonale può comunicare ad altre autorità o a terzi valutazioni della situazione e dati senza il consenso del SIC, se questi non possono richiederle tempestivamente e la comunicazione è necessaria per sventare una minaccia grave e imminente per la sicurezza interna o esterna oppure per un bene giuridico importante quale la vita e l’integrità fisica o per proprietà di notevole valore.
 
@@ -371,7 +371,7 @@ La comunicazione ad autorità di perseguimento penale di informazioni, per l’u
 
 <sup>2</sup> Il SIC può scambiare direttamente dati personali con autorità estere anche mediante installazioni di trasmissione comuni nonché tramite sistemi d’informazione automatizzati internazionali secondo l’articolo 12 capoverso 1 lettera e LAIn.
 
-<sup>3</sup> Per quanto concerne i rapporti con autorità di perseguimento penale estere, il SIC osserva le disposizioni della legge federale del 20 marzo 1981<sup>[^10]</sup> sull’assistenza internazionale in materia penale.
+<sup>3</sup> Per quanto concerne i rapporti con autorità di perseguimento penale estere, il SIC osserva le disposizioni della legge federale del 20 marzo 1981<sup>[^12]</sup> sull’assistenza internazionale in materia penale.
 
 <sup>4</sup> In occasione della comunicazione di dati personali, il SIC informa l’organo destinatario sull’affidabilità e l’attualità dei medesimi.
 
@@ -474,7 +474,7 @@ Le prestazioni secondo l’articolo 69 LAIn devono essere convenute oralmente o 
 
 ###### Art. 43 Emolumenti
 
-<sup>1</sup> Sempre che la presente ordinanza non preveda disposizioni specifiche, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004<sup>[^11]</sup> sugli emolumenti e dell’ordinanza dell’8 novembre 2006<sup>[^12]</sup> sugli emolumenti del DDPS.
+<sup>1</sup> Sempre che la presente ordinanza non preveda disposizioni specifiche, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004<sup>[^13]</sup> sugli emolumenti e dell’ordinanza dell’8 novembre 2006<sup>[^14]</sup> sugli emolumenti del DDPS.
 
 <sup>2</sup>
 
@@ -615,7 +615,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>1</sup> Il termine di protezione di 50 anni applicabile ad archivi provenienti dal SIC o da una delle organizzazioni che lo hanno preceduto e già consegnati all’Archivio federale al momento dell’entrata in vigore della presente ordinanza è prorogato di 30 anni.
 
-<sup>2</sup> Fatto salvo l’articolo 12 capoverso 2 della legge del 26 giugno 1998[^13] sull’archiviazione, gli archivi con un termine di protezione prorogato secondo il capoverso 1 possono essere consultati se il servizio di sicurezza estero interessato non formula riserve su una loro consultazione.
+<sup>2</sup> Fatto salvo l’articolo 12 capoverso 2 della legge del 26 giugno 1998[^15] sull’archiviazione, gli archivi con un termine di protezione prorogato secondo il capoverso 1 possono essere consultati se il servizio di sicurezza estero interessato non formula riserve su una loro consultazione.
 
 ###### Art. 58 Entrata in vigore
 
@@ -697,7 +697,7 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
 - 3. Stati maggiori di crisi e speciali della Confederazione: per la gestione di situazioni particolari;
 - 4. Autorità d’esecuzione cantonali: per l’applicazione della LAIn;
 - 5. Autorità cantonali di polizia: per l’adozione di misure di sicurezza cantonali al di fuori del perseguimento penale;
-- 6. Servizio specializzato nei controlli di sicurezza relativi alle persone della Cancelleria federale: per l’esecuzione di controlli di sicurezza relativi alle persone;
+- 6. Servizio specializzato per i controlli di sicurezza relativi alle persone della Cancelleria federale: per l’esecuzione di controlli di sicurezza relativi alle persone;
 - 7.
   Dipartimento federale degli affari esteri:
   - 7.1 per la valutazione delle istanze di accreditamento o dei diritti di presenza in Svizzera di cittadini di Stati esteri o di membri di organizzazioni internazionali,
@@ -721,27 +721,27 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
     - 9.2.4 per la valutazione della situazione nei luoghi di migrazione,
   - 9.3
     fedpol:
-    - 9.3.1 per il disbrigo di compiti secondo la legge federale del 7 ottobre 1994[^14] sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati,
+    - 9.3.1 per il disbrigo di compiti secondo la legge federale del 7 ottobre 1994[^16] sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati,
     - 9.3.2 per l’esecuzione di accordi di cooperazione in materia di polizia bilaterali o internazionali,
     - 9.3.3 per il trattamento di richieste di assistenza giudiziaria in materia di polizia,
     - 9.3.4 per iscrizioni nel sistema di ricerca informatizzato di polizia (RIPOL),
-    - 9.3.5 per la protezione di persone ed edifici secondo l’ordinanza del 27 giugno 2001[^15] sui Servizi di sicurezza di competenza federale,
+    - 9.3.5 per la protezione di persone ed edifici secondo l’ordinanza del 27 giugno 2001[^17] sui Servizi di sicurezza di competenza federale,
     - 9.3.6 per la protezione delle rappresentanze svizzere all’estero,
     - 9.3.7 per l’attuazione di misure di protezione di oggetti, informazioni e valori in Svizzera e all’estero,
     - 9.3.8 Sezione Documenti d’identità nonché Ufficio centrale esplosivi e pirotecnica e Ufficio centrale armi: per l’adempimento dei loro compiti legali,
     - 9.3.9 per la pronuncia di misure di respingimento ed espulsioni,
-    - 9.3.10 per il sequestro di materiale di propaganda nonché per la cancellazione e il blocco di siti Internet secondo l’articolo 13*e* della legge federale del 21 marzo 1997[^16] sulle misure per la salvaguardia della sicurezza interna,
+    - 9.3.10 per il sequestro di materiale di propaganda nonché per la cancellazione e il blocco di siti Internet secondo l’articolo 13*e* della legge federale del 21 marzo 1997[^18] sulle misure per la salvaguardia della sicurezza interna,
     - 9.3.11 per la sicurezza delle persone ammesse a un programma di protezione dei testimoni e delle persone ad esse vicine,
     - 9.3.12 per la sicurezza di passeggeri di aeromobili svizzeri,
-    - 9.3.13 per il disbrigo di compiti secondo la legge federale del 21 marzo 1997[^17] sulle misure per la salvaguardia della sicurezza interna;
+    - 9.3.13 per il disbrigo di compiti secondo la legge federale del 21 marzo 1997[^19] sulle misure per la salvaguardia della sicurezza interna;
 - 10.
   Dipartimento federale della difesa, della protezione della popolazione e dello sport:
   - 10.1
-    Stati maggiori dell’esercito:
+    Comandi e Stati maggiori dell’esercito:
     - 10.1.1 in relazione con la valutazione della situazione di minaccia e di informazioni concernenti l’estero rilevanti sotto il profilo della politica di sicurezza nonché in relazione con le zone d’impiego dell’esercito all’estero,
     - 10.1.2 in relazione con servizi d’appoggio in Svizzera e all’estero,
     - 10.1.3 per la valutazione di agenti patogeni e sostanze chimiche messi in circolazione,
-    - 10.1.4 per la valutazione della sicurezza di sistemi e banche dati EED della Confederazione nel caso di influenze per le quali non è possibile escludere una relazione con il terrorismo, lo spionaggio o l’estremismo violento,
+    - 10.1.4 per la valutazione della sicurezza informatica della Confederazione nel caso di influenze per le quali non è possibile escludere una relazione con il terrorismo, lo spionaggio o l’estremismo violento,
   - 10.2 Segreteria generale: per la valutazione della situazione di minaccia e gli interessi svizzeri in materia di politica di sicurezza,
   - 10.3
     Organi della Sicurezza militare:
@@ -752,9 +752,15 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
   - 10.4
     Ufficio federale della protezione della popolazione:
     - 10.4.1 Divisione Politica di protezione della popolazione: in relazione con la protezione di infrastrutture critiche,
-    - 10.4.2 Centrale nazionale d’allarme: in vista dell’acquisizione, dell’analisi e della diffusione di informazioni secondo l’ordinanza dell’11 novembre 2020[^18] sulla protezione della popolazione,
+    - 10.4.2 Centrale nazionale d’allarme: in vista dell’acquisizione, dell’analisi e della diffusione di informazioni secondo l’ordinanza dell’11 novembre 2020[^20] sulla protezione della popolazione,
     - 10.4.3 Laboratorio di Spiez: in relazione a informazioni riguardanti la sicurezza NBC,
-  - 10.5 servizio specializzato per i controlli di sicurezza relativi alle persone: per l’esecuzione di controlli di sicurezza relativi alle persone;
+  - 10.5
+    Segreteria di Stato della politica di sicurezza: per la valutazione della situazione di minaccia e per la tutela degli interessi della Svizzera in materia di politica di sicurezza:
+    - 10.5.1 Servizio specializzato della Confederazione per la sicurezza delle informazioni: in relazione con la tutela della sicurezza delle informazioni,
+    - 10.5.2 Servizio specializzato per i controlli di sicurezza relativi alle persone: per l’esecuzione di controlli di sicurezza relativi alle persone,
+    - 10.5.3 Servizio specializzato competente per l’esecuzione della procedura di sicurezza relativa alle aziende (Servizio specializzato PSA): per l’esecuzione di procedure di sicurezza relative alle aziende,
+  - 10.6 Ufficio federale della cibersicurezza: in relazione con la protezione della Svizzera dalle ciberminacce,
+  - 10.7 Ufficio federale dell’armamento: nell’ambito di progetti nel settore dello sviluppo di soluzioni tecniche e analisi di sicurezza;
 - 11.
   Dipartimento federale delle finanze:
   - 11.1
@@ -771,7 +777,7 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
   Dipartimento federale dell’economia, della formazione e della ricerca:
   - 12.1
     Segreteria di Stato dell’economia:
-    - 12.1.1 per l’esecuzione della legge del 13 dicembre 1996[^19] sul materiale bellico e della legge del 13 dicembre 1996[^20] sul controllo dei beni a duplice impiego,
+    - 12.1.1 per l’esecuzione della legge del 13 dicembre 1996[^21] sul materiale bellico e della legge del 13 dicembre 1996[^22] sul controllo dei beni a duplice impiego,
     - 12.1.2 per l’adozione di misure nel settore del diritto riguardante l’economia esterna,
     - 12.1.3 per la preparazione o l’esecuzione di un’indagine di polizia,
     - 12.1.4 per la valutazione della situazione economica e in materia di politica economica nelle aree di interesse per la Svizzera,
@@ -785,7 +791,7 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
     Ufficio federale dell’energia:
     - 13.2.1 per l’applicazione della legislazione sull’energia nucleare,
     - 13.2.2 per l’esercizio dei suoi diritti di partecipazione nel settore del diritto riguardante l’economia esterna,
-  - 13.3 Ispettorato federale della sicurezza nucleare: per l’esecuzione della legislazione sulla radioprotezione e dei compiti secondo l’articolo 2 capoverso 1 della legge federale del 22 giugno 2007[^21] sull’Ispettorato federale della sicurezza nucleare,
+  - 13.3 Ispettorato federale della sicurezza nucleare: per l’esecuzione della legislazione sulla radioprotezione e dei compiti secondo l’articolo 2 capoverso 1 della legge federale del 22 giugno 2007[^23] sull’Ispettorato federale della sicurezza nucleare,
   - 13.4 Ufficio federale dell’ambiente: in relazione all’esecuzione della legislazione sulla protezione dell’ambiente;
 - 14. Autorità e servizi della Confederazione, dei Cantoni e dei Comuni: se necessario per la loro sicurezza o per sventare una minaccia incombente.
 
@@ -799,36 +805,38 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza LMSI del 1° dicembre 1999<sup>[^22]</sup> sulle prestazioni finanziarie;
-- 2. l’ordinanza del 4 dicembre 2009<sup>[^23]</sup> sul Servizio delle attività informative della Confederazione.
+- 1. l’ordinanza LMSI del 1° dicembre 1999<sup>[^24]</sup> sulle prestazioni finanziarie;
+- 2. l’ordinanza del 4 dicembre 2009<sup>[^25]</sup> sul Servizio delle attività informative della Confederazione.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^24]
+…[^26]
 
 [^1]: RS 121
 [^2]: RS 172.010
-[^3]: Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
+[^3]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
 [^4]: RS 510.10
 [^5]: RS 172.021
 [^6]: RS 173.32
 [^7]: RS 312.0
-[^8]: Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
-[^9]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
-[^10]: RS 351.1
-[^11]: RS 172.041.1
-[^12]: RS 172.045.103
-[^13]: RS 152.1
-[^14]: RS 360
-[^15]: [RU 2001 1741; 2007 6657 all. n. 1; 2008 4295; 2014 2291; 2017 4151 all. 4 n. II 2. RU 2020 2929 art. 54]. Vedi ora l’O del 27 giu. 2001 sulla protezione di persone ed edifici di competenza federale (RS 120.72).
-[^16]: RS 120
-[^17]: RS 120
-[^18]: RS 520.12
-[^19]: RS 514.51
-[^20]: RS 946.202
-[^21]: RS 732.2
-[^22]: [RU 2000 61, 2001 1369, 2006 5249, 2008 6305 all. n. 5, 2009 6937 all. 4 n. II 3]
-[^23]: [RU 2009 6937; 2010 3865; 2012 3767, 5527 art. 15 n. 2, 6731 all. n. 1; 2013 3041 n. I 2; 2014 3231 art. 46; 2016 2577 all. n. II 1; 2017 707]
-[^24]: Le mod. possono essere consultate alla RU 2017 4151.
+[^8]: Nuovo testo giusta la cifra II n. 1 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^9]: Nuova espressione giusta la cifra II n. 1 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746). Di detta mod. é tenuto conto in tutto il presente testo.
+[^10]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
+[^11]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
+[^12]: RS 351.1
+[^13]: RS 172.041.1
+[^14]: RS 172.045.103
+[^15]: RS 152.1
+[^16]: RS 360
+[^17]: [RU 2001 1741; 2007 6657 all. n. 1; 2008 4295; 2014 2291; 2017 4151 all. 4 cifra II n. 2. RU 2020 2929 art. 54]. Vedi ora l’O del 27 giu. 2001 sulla protezione di persone ed edifici di competenza federale (RS 120.72).
+[^18]: RS 120
+[^19]: RS 120
+[^20]: RS 520.12
+[^21]: RS 514.51
+[^22]: RS 946.202
+[^23]: RS 732.2
+[^24]: [RU 2000 61, 2001 1369, 2006 5249, 2008 6305 all. n. 5, 2009 6937 all. 4 cifra II n. 3]
+[^25]: [RU 2009 6937; 2010 3865; 2012 3767, 5527 art. 15 n. 2, 6731 all. n. 1; 2013 3041 cifra I n. 2; 2014 3231 art. 46; 2016 2577 all. cifra II n. 1; 2017 707]
+[^26]: Le mod. possono essere consultate alla RU 2017 4151.

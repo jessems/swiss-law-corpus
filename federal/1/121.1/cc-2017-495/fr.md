@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/495"
 title: "Ordonnance du 16 août 2017 sur le service de renseignement (Ordonnance sur le renseignement, ORens)"
 short: "ORens"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-495-20220601-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-495-20240101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Service de renseignement
 
 (Ordonnance sur le renseignement, ORens)
 
-du 16 août 2017 (Etat le 1<sup>er</sup> juin 2022)
+du 16 août 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -60,7 +60,7 @@ La collaboration porte en particulier sur les domaines suivants:
 
 <sup>2</sup>
 
-Ils s’épaulent mutuellement dans l’accomplissement des tâches qui leurs sont dévolues, notamment par:
+Ils s’épaulent mutuellement dans l’accomplissement des tâches qui leur sont dévolues, notamment par:
 
 - a. la transmission régulière d’informations et d’appréciations dans les domaines où se chevauchent les tâches à exécuter en vertu des art. 6, al. 1, LRens, et 99, al. 1, LAAM;
 - b. la recherche d’informations;
@@ -97,7 +97,7 @@ Dans la perspective d’un service actif commandé par l’armée, le Départeme
 
 ###### Art. 7 Fixation annuelle des principes de la collaboration
 
-<sup>1</sup> Après avoir consulté le chef du Département fédéral de justice et police (DFJP) et le du Département fédéral des affaires étrangères (DFAE), le DDPS soumet chaque année au Conseil fédéral une proposition classifiée secret sur les principes de la collaboration du SRC en matière de renseignement avec des services étrangers.
+<sup>1</sup> Après avoir consulté le chef du Département fédéral de justice et police (DFJP) et le chef du Département fédéral des affaires étrangères (DFAE), le DDPS soumet chaque année au Conseil fédéral une proposition classifiée secret sur les principes de la collaboration du SRC en matière de renseignement avec des services étrangers.
 
 <sup>2</sup> La proposition comporte une liste des services étrangers avec lesquels le SRC entretient régulièrement des contacts en matière de renseignement ainsi qu’une appréciation de l’utilité, des coûts et des risques de ces contacts.
 
@@ -131,7 +131,7 @@ Les cantons informent le SRC de leur collaboration en matière de sécurité ave
 
 ###### Art. 12 Opérations
 
-<sup>1</sup> Le SRC peut mener des opérations, à savoir des processus connexes limités dans le temps servant à la recherche d’informations en vertu de l’art. 6 LRens et dépassant le cadre normal d’une activité ordinaire du renseignement de par son importance, son étendue, les moyens requis ou le maintien du secret. Ces opérations doivent être débutées et terminées formellement et être documentées séparément.
+Le SRC peut mener des opérations, à savoir des processus connexes limités dans le temps servant à la recherche d’informations en vertu de l’art. 6 LRens et dépassant le cadre normal d’une activité ordinaire du renseignement de par son importance, son étendue, les moyens requis ou le maintien du secret. Ces opérations doivent être débutées et terminées formellement et être documentées séparément.
 
 ###### Art. 13 Collaboration avec des services nationaux et mandats de recherche d’informations
 
@@ -281,15 +281,15 @@ Le SRC peut collecter des informations importantes en matière de politique de s
 
 ###### Art. 26 Service exécutant
 
-<sup>1</sup> Le Centre des opérations électroniques (COE) procède à l’exploration du réseau câblé.
+<sup>1</sup> Le service Actions dans le cyberespace et dans l’espace électromagnétique (ACEM) procède à l’exploration du réseau câblé.[^8]
 
-<sup>2</sup> Le SRC et le COE s’entendent sur les principes de la collaboration, de l’octroi des mandats et de leur exécution.
+<sup>2</sup> Le SRC et l’ACEM[^9] s’entendent sur les principes de la collaboration, de l’octroi des mandats et de leur exécution.
 
-<sup>3</sup> Le COE fonctionne comme interlocuteur des exploitants de réseaux filaires et des opérateurs de télécommunications pour toutes les questions en lien avec l’exploration du réseau câblé.
+<sup>3</sup> L’ACEM fonctionne comme interlocuteur des exploitants de réseaux filaires et des opérateurs de télécommunications pour toutes les questions en lien avec l’exploration du réseau câblé.
 
-###### Art. 27 Tâches du COE
+###### Art. 27 Tâches de l’ACEM
 
-<sup>1</sup> Le COE demande aux exploitants des réseaux filaires et aux opérateurs de télécommunications les données techniques requises pour l’établissement des demandes d’exploration et l’exécution des mandats d’exploration du réseau câblé; au besoin, il peut demander que ces données soient déclarées requises et qu’elles soient complétées ou actualisées.
+<sup>1</sup> L’ACEM demande aux exploitants des réseaux filaires et aux opérateurs de télécommunications les données techniques requises pour l’établissement des demandes d’exploration et l’exécution des mandats d’exploration du réseau câblé; au besoin, il peut demander que ces données soient déclarées requises et qu’elles soient complétées ou actualisées.
 
 <sup>2</sup> Il traite les mandats d’exploration du réseau câblé du SRC.
 
@@ -297,11 +297,11 @@ Le SRC peut collecter des informations importantes en matière de politique de s
 
 <sup>4</sup> Il peut proposer au SRC d’intégrer des critères de recherches supplémentaires dans les mandats en cours dans le cadre des catégories autorisées et avalisées. Ces critères de recherche peuvent aussi provenir de résultats obtenus dans le cadre d’autres mandats, en particulier de l’exploration radio.
 
-<sup>5</sup> Le COE, par le biais de mesures internes, s’assure que la mission est effectuée dans le cadre de l’autorisation.
+<sup>5</sup> L’ACEM, par le biais de mesures internes, s’assure que la mission est effectuée dans le cadre de l’autorisation.
 
 ###### Art. 28 Traitement des données
 
-<sup>1</sup> Le COE détruit les résultats issus de l’exploration du réseau câblé au plus tard au terme du mandat d’exploration du réseau câblé concerné.
+<sup>1</sup> L’ACEM détruit les résultats issus de l’exploration du réseau câblé au plus tard au terme du mandat d’exploration du réseau câblé concerné.
 
 <sup>2</sup> Il détruit les communications enregistrées au moment du terme du mandat, mais au plus tard 18 mois après leur enregistrement.
 
@@ -309,9 +309,9 @@ Le SRC peut collecter des informations importantes en matière de politique de s
 
 ###### Art. 29 Tâches des exploitants de réseaux filaires et des opérateurs de télécommunications
 
-<sup>1</sup> Les exploitants des réseaux filaires et les opérateurs de télécommunications indiquent au COE leur service chargé du traitement des mandats.
+<sup>1</sup> Les exploitants des réseaux filaires et les opérateurs de télécommunications indiquent à l’ACEM leur service chargé du traitement des mandats.
 
-<sup>2</sup> Ils garantissent au COE l’accès à leurs locaux en vue de l’exploration du réseau câblé afin qu’il puisse installer les composants techniques nécessaires à l’exécution des mandats d’exploration du réseau câblé.
+<sup>2</sup> Ils garantissent à l’ACEM l’accès à leurs locaux en vue de l’exploration du réseau câblé afin qu’il puisse installer les composants techniques nécessaires à l’exécution des mandats d’exploration du réseau câblé.
 
 ###### Art. 30 Indemnisation des exploitants de réseaux filaires et des opérateurs de télécommunications
 
@@ -319,7 +319,7 @@ L’annexe 2 règle l’indemnisation des prestations fournies par les exploitan
 
 ###### Art. 31 Contacts avec des services étrangers
 
-Les contacts du COE avec des services étrangers relevant du renseignement interviennent par l’intermédiaire du SRC.
+Les contacts de l’ACEM avec des services étrangers relevant du renseignement interviennent par l’intermédiaire du SRC.
 
 # Chapitre 3 Dispositions particulières relatives à la protection des données
 
@@ -333,7 +333,7 @@ Les contacts du COE avec des services étrangers relevant du renseignement inter
 
 <sup>4</sup> La communication de données personnelles est interdite lorsqu’elle est contraire à des intérêts publics ou privés prépondérants.
 
-###### Art. 33[^8] Communication ordinaire d’appréciations de la situation <br>et de données par les autorités d’exécution cantonales
+###### Art. 33[^10] Communication ordinaire d’appréciations de la situation <br>et de données par les autorités d’exécution cantonales
 
 <sup>1</sup>
 
@@ -354,7 +354,7 @@ Les autorités d’exécution cantonales peuvent communiquer des appréciations 
 
 <sup>4</sup> Le SRC peut délivrer à l’autorité de surveillance cantonale une autorisation de consulter des appréciations de la situation ou des données traitées par le canton sur mandat de la Confédération, pour certaines catégories de données et de destinataires.
 
-###### Art. 33a[^9] Communication urgente d’appréciations de la situation <br>et de données par les autorités d’exécution cantonales
+###### Art. 33a[^11] Communication urgente d’appréciations de la situation <br>et de données par les autorités d’exécution cantonales
 
 <sup>1</sup> En cas d’urgence, une autorité d’exécution cantonale peut communiquer des appréciations de la situation et des données à d’autres autorités ou à des tiers sans l’autorisation du SRC, pour autant qu’elle ne puisse pas l’obtenir à temps et que la communication soit nécessaire pour écarter une grave menace imminente pour la sûreté intérieure ou extérieure, ou pour des biens juridiques importants tels que l’intégrité corporelle ou la vie, ou pour des biens d’une valeur considérable.
 
@@ -372,7 +372,7 @@ Des informations peuvent être communiquées aux autorités de poursuite pénale
 
 <sup>2</sup> Le SRC peut également échanger directement des données personnelles avec des autorités étrangères par le biais de systèmes internationaux d’informations automatisés en vertu de l’art. 12, al. 1, let. e, LRens.
 
-<sup>3</sup> Dans le trafic avec des autorités de poursuite pénale étrangères, il observe les dispositions de la loi du 20 mars 1981 sur l’entraide pénale internationale<sup>[^10]</sup>.
+<sup>3</sup> Dans le trafic avec des autorités de poursuite pénale étrangères, il observe les dispositions de la loi du 20 mars 1981 sur l’entraide pénale internationale<sup>[^12]</sup>.
 
 <sup>4</sup> Lorsqu’il communique des données personnelles, il informe le destinataire quant à la fiabilité et l’actualité des données transmises.
 
@@ -475,7 +475,7 @@ Les prestations au sens de l’art. 69 LRens ainsi que les conditions régissant
 
 ###### Art. 43 Émoluments
 
-<sup>1</sup> Dans la mesure où la présente ordonnance ne comporte aucune réglementation particulière en la matière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments<sup>[^11]</sup> et de l’ordonnance du 8 novembre 2006 sur les émoluments du DDPS<sup>[^12]</sup> s’appliquent.
+<sup>1</sup> Dans la mesure où la présente ordonnance ne comporte aucune réglementation particulière en la matière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments<sup>[^13]</sup> et de l’ordonnance du 8 novembre 2006 sur les émoluments du DDPS<sup>[^14]</sup> s’appliquent.
 
 <sup>2</sup>
 
@@ -575,7 +575,7 @@ Sont réputées armes de service:
 Le directeur du SRC confirme l’appartenance au groupe de personnes visé à l’al. 2 en autorisant le port d’une arme de service lorsque:
 
 - a. le danger individuel encouru par le collaborateur concerné le commande, et que
-- b. le supérieur hiérarchique du collaborateur concerné ou le responsable des armes et du tir du SRC ne voit aucune objection à ce que ce collaborateur porte une arme de service; il y a notamment motif lorsque des indices laissent présumer que collaborateur présente une menace pour lui-même ou des tiers.
+- b. le supérieur hiérarchique du collaborateur concerné ou le responsable des armes et du tir du SRC ne voit aucune objection à ce que ce collaborateur porte une arme de service; il y a notamment motif lorsque des indices laissent présumer que le collaborateur présente une menace pour lui-même ou des tiers.
 
 <sup>4</sup>
 
@@ -616,7 +616,7 @@ L’abrogation et la modification d’autres actes sont réglées à l’annexe 
 
 <sup>1</sup> Le délai de protection de 50 ans des archives du SRC ou de l’une des organisations qui l’ont précédé est prolongé de 30 ans pour les dossiers déjà classés aux Archives fédérales suisses au moment de l’entrée en vigueur de la présente ordonnance.
 
-<sup>2</sup> Les archives dont le délai de protection est prolongé au sens de l’al. 1 peuvent être consultées sous réserve de l’art. 12, al. 2, de la loi fédérale du 26 juin 1998 sur l’archivage[^13], si le service de sûreté étranger concerné par les archives en question n’émet aucune réserve quant à la consultation.
+<sup>2</sup> Les archives dont le délai de protection est prolongé au sens de l’al. 1 peuvent être consultées sous réserve de l’art. 12, al. 2, de la loi fédérale du 26 juin 1998 sur l’archivage[^15], si le service de sûreté étranger concerné par les archives en question n’émet aucune réserve quant à la consultation.
 
 ###### Art. 58 Entrée en vigueur
 
@@ -691,7 +691,7 @@ Annexe 3
 
 Le SRC communique des données personnelles aux autorités suisses de poursuite pénale aux conditions énumérées à l’art. 60, al. 2 à 4, LRens; il les communique sans réserve aux autorités de surveillance.
 
-Le SRC peut communiquer des données personnelles aux autorités et services suisses mentionnés ci après aux conditions énumérées à l’art. 60 LRens aux fins suivantes:
+Le SRC peut communiquer des données personnelles aux autorités et services suisses mentionnés ci-après aux conditions énumérées à l’art. 60 LRens aux fins suivantes:
 
 - 1. autorités de surveillance et de régulation comme la Commission fédérale de l’électricité ou la Commission fédérale de la communication: à des fins de protection en cas d’attaques visant des infrastructures critiques;
 - 2. organes de conduite de la politique de sécurité du Conseil fédéral: pour préserver la sûreté intérieure ou extérieure;
@@ -702,14 +702,14 @@ Le SRC peut communiquer des données personnelles aux autorités et services sui
 - 7.
   Département fédéral des affaires étrangères:
   - 7.1 pour l’évaluation des demandes d’accréditation ou d’autorisations d’établissement émanant de ressortissants étrangers ou d’organisations internationales,
-  - 7.2 pour l’exécution de devoirs de protection découlant du droit international publi,
-  - 7.3 dans le cadre de ses droits de participation dans le domaine du droit du commerce extérieu,
-  - 7.4 pour la constatation et l’évaluation de faits relatifs à la sécurité et concernant des représentations suisses à l’étrange,
-  - 7.5 pour l’évaluation de la situation de la menace et des intérêts de politique de sécurité de la Suiss,
-  - 7.6 pour l’analyse de la situation en vue de projets de développement et d’encouragement ainsi que d’initiatives de politique extérieur,
+  - 7.2 pour l’exécution de devoirs de protection découlant du droit international public,
+  - 7.3 dans le cadre de ses droits de participation dans le domaine du droit du commerce extérieur,
+  - 7.4 pour la constatation et l’évaluation de faits relatifs à la sécurité et concernant des représentations suisses à l’étranger,
+  - 7.5 pour l’évaluation de la situation de la menace et des intérêts de politique de sécurité de la Suisse,
+  - 7.6 pour l’analyse de la situation en vue de projets de développement et d’encouragement ainsi que d’initiatives de politique extérieure,
 - 8.
   Département fédéral de l’intérieur:
-  - 8.1 Office fédéral de la santé publique: en corrélation avec l’exécution de la législation sur la radioprotection, les toxiques, les épidémies et les stupéfiant,
+  - 8.1 Office fédéral de la santé publique: en corrélation avec l’exécution de la législation sur la radioprotection, les toxiques, les épidémies et les stupéfiants,
   - 8.2 Office fédéral de la sécurité alimentaire et des affaires vétérinaires: en corrélation avec l’exécution de la législation sur les denrées alimentaires, les épizooties, la protection des animaux et la conservation des espèces;
 - 9.
   Département fédéral de justice et police:
@@ -722,27 +722,27 @@ Le SRC peut communiquer des données personnelles aux autorités et services sui
     - 9.2.4 pour l’appréciation de la situation dans les lieux de migration,
   - 9.3
     fedpol:
-    - 9.3.1 pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^14] et les centres de coopération policière et douanière communs avec d’autres États,
+    - 9.3.1 pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^16] et les centres de coopération policière et douanière communs avec d’autres États,
     - 9.3.2 pour l’exécution des accords bilatéraux ou internationaux en matière de coopération policière,
     - 9.3.3 pour le traitement de demandes d’entraide policière,
-    - 9.3.4 pour la saisie dans le système système de recherches informatisées de police (RIPOL),
-    - 9.3.5 pour la protection des personnes et des bâtiments au sens de l’ordonnance du 27 juin 2001 sur la sécurité relevant de la compétence fédérale[^15],
+    - 9.3.4 pour la saisie dans le système de recherches informatisées de police (RIPOL),
+    - 9.3.5 pour la protection des personnes et des bâtiments au sens de l’ordonnance du 27 juin 2001 sur la sécurité relevant de la compétence fédérale[^17],
     - 9.3.6 pour la protection de représentations suisses à l’étranger,
     - 9.3.7 pour l’exécution de mesures de protection des objets, des informations et des valeurs en Suisse et à l’étranger,
     - 9.3.8 section Documents d’identité, office central pour les explosifs et la pyrotechnie ainsi qu’office central des armes: pour accomplir les tâches dévolues par la loi;section Offices centraux: pour accomplir les tâches dévolues par la loi,
     - 9.3.9 pour ordonner des mesures d’éloignement et d’expulsion,
-    - 9.3.10 pour la saisie de matériel de propagande ainsi que suppression et blocage de sites Internet conformément à l’art. 13*e* de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^16],
+    - 9.3.10 pour la saisie de matériel de propagande ainsi que suppression et blocage de sites Internet conformément à l’art. 13*e* de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^18],
     - 9.3.11 pour la sécurité de personnes faisant l’objet d’un programme de protection des témoins et de leurs proches,
     - 9.3.12 pour la sécurité des passagers voyageant à bord d’aéronefs suisses,
-    - 9.3.13 pour le traitement de tâches prévues par la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^17];
+    - 9.3.13 pour le traitement de tâches prévues par la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^19];
 - 10.
   Département fédéral de la défense, de la protection de la population et des sports:
   - 10.1
-    états-majors de l’armée:
+    commandements et états-majors de l’armée:
     - 10.1.1 en corrélation avec l’appréciation de la situation de la menace et avec les informations sur l’étranger importantes en matière de sécurité politique ainsi qu’en corrélation avec les zones d’engagement de l’armée à l’étranger,
     - 10.1.2 en corrélation avec les services d’appui en Suisse et à l’étranger,
     - 10.1.3 pour l’appréciation des agents pathogènes et substances chimiques mis en circulation,
-    - 10.1.4 pour l’appréciation des atteintes à la sécurité de systèmes et de banques de données informatiques de la Confédération par des actes dont les auteurs pourraient être liés à des activités de terrorisme, de service de renseignements ou d’extrémisme violent,
+    - 10.1.4 pour l’évaluation de la sécurité informatique de la Confédération contre des actes en lien avec lesquels des activités de terrorisme, de service de renseignement ou d’extrémisme violent ne sauraient être exclues,
   - 10.2 secrétariat général: pour l’appréciation de la situation de la menace et les intérêts en matière de politique de sécurité de la Suisse,
   - 10.3
     organes de la sécurité militaire:
@@ -752,10 +752,16 @@ Le SRC peut communiquer des données personnelles aux autorités et services sui
     - 10.3.4 lorsque des membres du service de sécurité militaire sont convoqués pour un service actif, afin de protéger l’armée à titre préventif contre l’espionnage, le sabotage et d’autres activités illicites, afin de rechercher des renseignements et de protéger les membres du Conseil fédéral, le chancelier de la Confédération et d’autres personnes,
   - 10.4
     Office fédéral de la protection de la population:
-    - 10.4.1 division de la politique en matière protection de la population, en corrélation avec la protection des infrastructures critiques,
-    - 10.4.2 Centrale nationale d’alarme: en vue de rechercher, d’analyser et de communiquer des informations conformément à l’ordonnance du 11 novembre 2020 sur la protection de la population[^18],
+    - 10.4.1 division de la politique en matière de protection de la population, en corrélation avec la protection des infrastructures critiques,
+    - 10.4.2 Centrale nationale d’alarme: en vue de rechercher, d’analyser et de communiquer des informations conformément à l’ordonnance du 11 novembre 2020 sur la protection de la population[^20],
     - 10.4.3 laboratoire de Spiez: en corrélation avec des informations, des renseignements et des rapports relatifs à la sécurité NBC,
-  - 10.5 service spécialisé chargé des contrôles de sécurité relatifs aux personnes: pour l’exécution des contrôles;
+  - 10.5
+    Secrétariat d’État à la politique de sécurité, pour l’évaluation de la menace et pour la sauvegarde des intérêts de la Suisse en matière de politique de sécurité:
+    - 10.5.1 service spécialisé de la Confédération pour la sécurité de l’information en lien avec le domaine de compétences de celui-ci,
+    - 10.5.2 service spécialisé chargé des contrôles de sécurité relatifs aux personnes, dans l’exécution desdits contrôles,
+    - 10.5.3 service spécialisé chargé de mener la procédure de sécurité relative aux entreprises, dans l’exécution desdits contrôles,
+  - 10.6 Office fédéral de la cybersécurité, dans le contexte de la protection de la Suisse contre les cybermenaces,
+  - 10.7 Office fédéral de l’armement, dans le cadre de projets relevant du développement de solutions techniques et d’analyses en matière de sécurité;
 - 11.
   Département fédéral des finances:
   - 11.1
@@ -772,7 +778,7 @@ Le SRC peut communiquer des données personnelles aux autorités et services sui
   Département fédéral de l’économie, de la formation et de la recherche:
   - 12.1
     Secrétariat d’État à l’économie:
-    - 12.1.1 pour l’exécution de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^19] et de la loi du 13 décembre 1996 sur le contrôle des biens[^20],
+    - 12.1.1 pour l’exécution de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^21] et de la loi du 13 décembre 1996 sur le contrôle des biens[^22],
     - 12.1.2 pour la prise de mesures dans le domaine du droit du commerce extérieur,
     - 12.1.3 pour la préparation ou l’exécution de procédures d’enquête de police judiciaire,
     - 12.1.4 pour l’appréciation de la situation économique et de politique d’économie dans les zones d’intérêts du territoire national,
@@ -786,7 +792,7 @@ Le SRC peut communiquer des données personnelles aux autorités et services sui
     Office fédéral de l’énergie:
     - 13.2.1 dans le cadre de l’exécution de la législation sur l’énergie nucléaire,
     - 13.2.2 dans le cadre de ses droits de participation relevant du droit du commerce extérieur,
-  - 13.3 Inspection fédérale de la sécurité nucléaire: dans le cadre de l’exécution de la législation sur la radioprotection et de ses tâches selon l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire[^21],
+  - 13.3 Inspection fédérale de la sécurité nucléaire: dans le cadre de l’exécution de la législation sur la radioprotection et de ses tâches selon l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire[^23],
   - 13.4 Office fédéral de l’agriculture: en corrélation avec l’exécution de la législation sur la protection de l’environnement.
 - 14. autorités et services de la Confédération, des cantons et des communes, lorsqu’il y a une nécessité pour leur sécurité ou pour contrer une menace imminente.
 
@@ -800,14 +806,14 @@ I
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance LMSI du 1<sup>er</sup> décembre 1999 sur les prestations financières[^22];
-- 2. ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération[^23].
+- 1. ordonnance LMSI du 1<sup>er</sup> décembre 1999 sur les prestations financières[^24];
+- 2. ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération[^25].
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^24]
+…[^26]
 
 [^1]: RS 121
 [^2]: RS 172.010
@@ -816,20 +822,22 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^5]: RS 172.021
 [^6]: RS 173.32
 [^7]: RS 312.0
-[^8]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 670).
-[^9]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 670).
-[^10]: RS 351.1
-[^11]: RS 172.041.1
-[^12]: RS 172.045.103
-[^13]: RS 152.1
-[^14]: RS 360
-[^15]: [RO 2001 1741; 2007 6657 annexe ch. 1; 2008 4295; 2014 2291; 2017 4151 annexe 4 ch. II 2. RO 2020 2929 art. 54]. Voir actuellement l’O du 24 juin 2020 sur la protection des personnes et des bâtiments relevant de la compétence fédérale (RS 120.72).
-[^16]: RS 120
-[^17]: RS 120
-[^18]: RS 520.12
-[^19]: RS 514.51
-[^20]: RS 946.202
-[^21]: RS 732.2
-[^22]: [RO 2000 61, 2001 1369, 2006 5249, 2008 6305 annexe ch. 5, 2009 6937 annexe 4 ch. II 3]
-[^23]: [RO 2009 6937, 2010 3865, 2012 3767 5527 art. 15 ch. 2 6731 annexe ch. 1, 2013 3041 ch. I 2, 2014 3231 art. 46, 2016 2577 annexe ch. II 1, 2017 707]
-[^24]: Les mod. peuvent être consultées au RO 2017 4151.
+[^8]: Nouvelle teneur selon le ch. II 1 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^9]: Nouvelle expression selon le ch. II 1 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 670).
+[^11]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 670).
+[^12]: RS 351.1
+[^13]: RS 172.041.1
+[^14]: RS 172.045.103
+[^15]: RS 152.1
+[^16]: RS 360
+[^17]: [RO 2001 1741; 2007 6657 annexe ch. 1; 2008 4295; 2014 2291; 2017 4151 annexe 4 ch. II 2. RO 2020 2929 art. 54]. Voir actuellement l’O du 24 juin 2020 sur la protection des personnes et des bâtiments relevant de la compétence fédérale (RS 120.72).
+[^18]: RS 120
+[^19]: RS 120
+[^20]: RS 520.12
+[^21]: RS 514.51
+[^22]: RS 946.202
+[^23]: RS 732.2
+[^24]: [RO 2000 61; 2001 1369; 2006 5249; 2008 6305 annexe ch. 5; 2009 6937 annexe 4 ch. II 3]
+[^25]: [RO 2009 6937; 2010 3865; 2012 3767, 5527 art. 15 ch. 2, 6731 annexe ch. 1; 2013 3041 ch. I 2; 2014 3231 art. 46; 2016 2577 annexe ch. II 1; 2017 707]
+[^26]: Les mod. peuvent être consultées au RO 2017 4151.
