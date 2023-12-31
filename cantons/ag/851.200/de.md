@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2018-04-08"
-source: "https://www.lexfind.ch/tolv/206187/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die öffentliche Sozialhilfe und die soziale Prävention
 (Sozialhilfe- und Präventionsgesetz, SPG)
-Vom 6. März 2001 (Stand 8. April 2018)
+Vom 6. März 2001 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 25 und 39 der Kantonsverfassung,
@@ -33,8 +33,7 @@ der Eigenverantwortung, der Selbsthilfe und der Solidarität.
 Mitwirkungs- und Meldepflicht
 1 Personen, die Leistungen nach diesem Gesetz geltend machen, beziehen oder erhalten haben, sind verpflichtet, über ihre Verhältnisse wahrheitsgetreu und umfassend
 Auskunft zu geben sowie die erforderlichen Unterlagen vorzulegen.
-2
-Kommen sie dieser Verpflichtung nicht nach, sind die zuständigen Behörden berechtigt, die für den Vollzug erforderlichen Auskünfte einzuholen.
+2 Kommen sie dieser Verpflichtung nicht nach, sind die zuständigen Behörden berechtigt, die für den Vollzug erforderlichen Auskünfte einzuholen.
 3 Personen, die Leistungen nach diesem Gesetz geltend machen oder beziehen, sind
 verpflichtet, Veränderungen in ihren Verhältnissen umgehend zu melden.
 § 3
@@ -96,10 +95,10 @@ Zuständigkeit
 die Vorschriften des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) vom 24. Juni 1977 1).
 § 7
 Unterhalts- und Verwandtenunterstützungspflicht
-1 Die Gemeinde prüft das Vorliegen von Ansprüchen aus Unterhalts- und Verwandtenunterstützungspflicht gemäss Art. 131 Abs. 3, Art. 289 Abs. 2 und Art. 329 Abs. 3
-des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 2) und trifft
-mit pflichtigen Personen nach Möglichkeit eine Vereinbarung über Art und Umfang
-der Leistung.
+1 Die Gemeinde prüft das Vorliegen von Ansprüchen aus Unterhalts- und Verwandtenunterstützungspflicht gemäss den Art. 131a Abs. 2, 289 Abs. 2 und 329 Abs. 3 des
+Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 2) und trifft mit
+pflichtigen Personen nach Möglichkeit eine Vereinbarung über Art und Umfang der
+Leistung. *
 2 Sie ergreift die erforderlichen prozessualen Massnahmen.
 3 Für unterhalts- und unterstützungspflichtige Personen gilt die Mitwirkungspflicht
 nach § 2 Abs. 1 sinngemäss.
@@ -236,8 +235,7 @@ Sinne von § 15 anerkannt ist. Besondere Bestimmungen bleiben vorbehalten.
 4 Sie stützt sich bei ihrem Entscheid auf die Abklärungen und Empfehlungen medizinischer und anderer Fachstellen, die dabei die Bedürfnisse der Hilfe suchenden Personen berücksichtigen.
 § 15
 Therapieeinrichtungen
-1
-Therapieeinrichtungen im Kanton Aargau gelten als anerkannt, wenn sie vom Gesundheitsdepartement 1) bewilligt sind und mit dem Kanton eine Leistungsvereinbarung abgeschlossen haben.
+1 Therapieeinrichtungen im Kanton Aargau gelten als anerkannt, wenn sie vom Gesundheitsdepartement 1) bewilligt sind und mit dem Kanton eine Leistungsvereinbarung abgeschlossen haben.
 2 Die Bewilligung wird erteilt, wenn
 a)
 die Therapieeinrichtung über ein zweckmässiges Therapiekonzept verfügt und
@@ -284,6 +282,7 @@ Bund dem Kanton ausgerichteten Beiträgen.
 3 Die Einschränkung der Sozialhilfe richtet sich nach den massgeblichen Bestimmungen des Bundesrechts.
 § 17a * Zuständigkeiten
 1 Der Kanton ist in der Regel zuständig für Unterbringung, Unterstützung und Betreuung von Asylsuchenden und ausreisepflichtigen Personen.
+1bis Er ist auch zuständig für Unterbringung, Unterstützung und Betreuung von Flüchtlingen während des Aufenthalts in einer kantonalen Unterkunft. *
 2 Die Gemeinden sind in der Regel zuständig für Unterbringung, Unterstützung und
 Betreuung von vorläufig Aufgenommenen ohne Flüchtlingseigenschaft.
 3 Vorbehalten bleibt das Recht auf freie Wohnsitzwahl gemäss den bundesrechtlichen
@@ -295,7 +294,6 @@ Zuweisung an die Gemeinden, Unterstützung und Betreuung *
 die sich am zu erwartenden Aufwand für die Ersatzvornahmen orientiert. *
 2 Eine Beschwerde gegen die Zuweisungsverfügung hat in der Regel keine aufschiebende Wirkung. Die Beschwerdeinstanz kann von Amtes wegen oder auf Antrag eine
 andere Anordnung treffen. *
-
 7
 
 851.200
@@ -310,9 +308,9 @@ a)
 Personen in kantonalen Unterkünften,
 b)
 Personen in Bundesunterkünften,
-c)
-Personen gemäss Art. 83 Abs. 1 des Bundesgesetzes über die Ausländerinnen
-und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005 1).
+c) * Personen gemäss Art. 83 Abs. 1 des Bundesgesetzes über die Ausländerinnen
+und Ausländer und über die Integration (Ausländer- und Integrationsgesetz,
+AIG) vom 16. Dezember 2005 1).
 § 19
 Kantonale Unterkünfte *
 1 Der Kanton sorgt für die Bereitstellung genügender Unterkünfte zur Unterbringung
@@ -329,13 +327,7 @@ teilweise Dritten übertragen. *
 erheblich stören, nicht in ein besonderes Zentrum des Bundes zurückversetzt werden,
 sind sie in einer kantonalen Unterkunft mit besonderen Einschränkungen gemäss Absatz 5 unterzubringen.
 4 Der Betrieb einer Unterkunft ist in Bezug auf Unterbringung, Betreuung und Sicherheit auf die verschiedenen Zielgruppen wie Familien, unbegleitete minderjährige Personen, alleinreisende Männer oder Ausreisepflichtige auszurichten.
-5 Zur Wahrung eines geordneten Betriebs kann die zuständige kantonale Behörde folgende Anordnungen treffen:
-a)
-zeitliche und örtliche Beschränkung des Ausgangs,
-b)
-Einschränkung des Besuchsrechts,
-c)
-Zutrittskontrollen,
+
 1)
 
 8
@@ -343,6 +335,15 @@ Zutrittskontrollen,
 SR 142.20
 
 851.200
+5 Zur Wahrung eines geordneten Betriebs kann die zuständige kantonale Behörde fol-
+
+gende Anordnungen treffen:
+a)
+zeitliche und örtliche Beschränkung des Ausgangs,
+b)
+Einschränkung des Besuchsrechts,
+c)
+Zutrittskontrollen,
 d)
 Personen- und Effektenkontrollen,
 e)
@@ -355,6 +356,51 @@ für eine rechtlich und qualitativ einwandfreie Durchführung bieten, übertrage
 § 19b * Ergänzende Vorschriften zur Unterbringung von Asylsuchenden
 1 Der Regierungsrat regelt Einzelheiten und Sanktionen durch Verordnung.
 
+2.1.5. Observation *
+§ 19c * Zulässigkeitsvoraussetzungen
+1 Die zuständige Gemeinde kann eine Person im Rahmen eines laufenden Sozialhilfeverfahrens verdeckt observieren, wenn
+a)
+aufgrund konkreter Anhaltspunkte anzunehmen ist, dass die Person unrechtmässig Sozialhilfeleistungen geltend macht, bezieht oder erhalten hat, und
+b)
+alle zur Verfügung stehenden Mittel zur Feststellung des Sachverhalts ausgeschöpft worden sind.
+2 Die Sozialbehörde gemäss § 44 Abs. 1 ist zuständig für die Anordnung der Observation. Zuständig für die Durchführung der angeordneten Observation sind geeignete
+Mitarbeitende der betroffenen Gemeinde oder von dieser beauftragte geeignete Dritte.
+Der Regierungsrat regelt die persönlichen und fachlichen Anforderungen an die
+durchführenden Personen durch Verordnung.
+3 Die Person darf nur observiert werden, wenn sie sich
+a)
+an einem allgemein zugänglichen Ort befindet, oder
+b)
+an einem Ort befindet, der von einem allgemein zugänglichen Ort aus frei einsehbar ist.
+4 Bei der Observation dürfen Bild- und Tonaufzeichnungen gemacht werden. Nicht
+erlaubt ist der Einsatz von technischen Instrumenten
+a)
+zur Verstärkung oder Erweiterung der menschlichen Wahrnehmung sowie
+b)
+zur Standortbestimmung.
+
+9
+
+851.200
+5 Die angeordnete Observation findet in einem Zeitraum von höchstens 30 Tagen ab
+
+dem ersten Observationstag statt. Sie kann mit Genehmigung der zuständigen kantonalen Behörde um maximal 15 Tage verlängert werden.
+6 Die Sozialbehörde informiert die betroffene Person spätestens vor Erlass des Entscheids betreffend die Sozialhilfeleistungen über den Grund, die Art und die Dauer
+der durchgeführten Observation sowie über die bei der Observation gemachten Feststellungen.
+7 Konnten die konkreten Anhaltspunkte durch die Observation nicht bestätigt werden,
+teilt die Sozialbehörde der betroffenen Person den Grund, die Art und die Dauer der
+durchgeführten Observation, die bei der Observation gemachten Feststellungen sowie
+das Recht auf einen anfechtbaren Entscheid schriftlich mit.
+§ 19d * Umgang mit dem Observationsmaterial
+1 Der Regierungsrat regelt die Aufbewahrung und die Vernichtung des Observationsmaterials durch Verordnung. Im Übrigen gelten die Bestimmungen des Gesetzes über
+die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG)
+vom 24. Oktober 2006 1) und dieses Gesetzes (§§ 45 f.) sowie der entsprechenden
+Ausführungsbestimmungen.
+§ 19e * Berichterstattung
+1 Die Gemeinden erstatten dem Kantonalen Sozialdienst regelmässig Bericht über die
+angeordneten und die durchgeführten Observationen. Der Regierungsrat regelt Form,
+Umfang und Regelmässigkeit der Berichterstattung.
+
 2.2. Rückerstattung
 § 20
 Grundsatz
@@ -364,12 +410,19 @@ teilweise zugemutet werden kann.
 3 Die Erbinnen und Erben der unterstützten Person sind höchstens im Umfang der
 empfangenen Erbschaft, und soweit sie dadurch bereichert sind, zur Rückerstattung
 verpflichtet.
-3bis
-Personen, die durch eine mit dem Ableben einer unterstützten Person fällig gewordenen Kapitalleistung der zweiten oder dritten Säule begünstigt worden sind, sind
+3bis Personen, die durch eine mit dem Ableben einer unterstützten Person fällig gewordenen Kapitalleistung der zweiten oder dritten Säule begünstigt worden sind, sind
 höchstens in diesem Umfang rückerstattungspflichtig. Davon ausgenommen sind
 überlebende Ehegatten, überlebende Konkubinatspartner, minderjährige Kinder sowie volljährige Kinder in Ausbildung bis zum vollendeten 25. Altersjahr. *
 4 Rückerstattungsforderungen sind unverzinslich.
+1)
+
+10
+
+SAR 150.700
+
+851.200
 5 Besondere Bestimmungen des Bundesrechts bleiben vorbehalten.
+
 § 21
 Zuständigkeit und Verfahren
 1 Die Gemeinde, die den Beschluss über die materielle Hilfe gefasst hat, klärt periodisch die Voraussetzungen der Rückerstattung ab.
@@ -377,10 +430,6 @@ Zuständigkeit und Verfahren
 3 Kommt keine Vereinbarung zu Stande, entscheidet die Gemeinde über die Rückerstattung.
 4 Vorbehalten bleibt die Zuständigkeit der kantonalen Behörde in den Fällen gemäss
 § 51 Abs. 1 lit. b–d.
-
-9
-
-851.200
 § 22
 Erlöschen der Rückerstattungsforderung
 1 Der Anspruch auf Rückerstattung gegenüber unterstützten Personen sowie Erbinnen
@@ -410,14 +459,14 @@ c)
 Ausrichtung von Beiträgen an erwerbslose unterstützte Personen, die eigene
 vorschulpflichtige Kinder oder pflegebedürftige nahe Angehörige betreuen.
 2 Beiträge gemäss Absatz 1 lit. b und c sind nicht rückerstattungspflichtig.
+11
+
+851.200
 § 25
 Projekte
 1 Der Regierungsrat kann Projekte fördern, welche die wirtschaftliche Verselbstständigung unterstützter oder sonst in wirtschaftliche Not geratener Personen zum Ziel
 haben.
 
-10
-
-851.200
 3.3. Elternschaftsbeihilfe
 § 26
 Grundsatz
@@ -432,23 +481,25 @@ b)
 der betreuende Elternteil seit mindestens einem Jahr vor der Geburt und während der Bezugsdauer im Kanton zivilrechtlichen Wohnsitz hat,
 c)
 der betreuende Elternteil und das Kind sich während der Bezugsdauer im Kanton aufhalten,
-d) * sowohl die voraussichtlichen Jahreseinkünfte ab Geburt als auch das steuerbare
-Vermögen gemäss letzter rechtskräftiger Steuerveranlagung unter den vom Regierungsrat festgelegten Grenzbeträgen liegen,
+d) * sowohl die voraussichtlichen Halbjahreseinkünfte ab Geburt als auch das steuerbare Vermögen gemäss letzter rechtskräftiger Steuerveranlagung unter den
+vom Regierungsrat festgelegten Grenzbeträgen liegen,
 e) * der betreuende Elternteil nicht Sozialhilfe bezieht.
 2 Anspruchsberechtigt sind die im gleichen Haushalt lebenden Eltern oder ein allein
 erziehender Elternteil.
 3 Im gleichen Haushalt lebende, nicht miteinander verheiratete Eltern werden bei der
-Berechnung der voraussichtlichen Jahreseinkünfte und des steuerbaren Vermögens
-den Ehepaaren gleichgestellt.
+Berechnung der voraussichtlichen Halbjahreseinkünfte und des steuerbaren Vermögens den Ehepaaren gleichgestellt. *
 § 28
 Höhe und Dauer der Elternschaftsbeihilfe
 1 Die Elternschaftsbeihilfe entspricht der Differenz zwischen dem Grenzbetrag und
-den Jahreseinkünften gemäss § 27 Abs. 1 lit. d. Sie wird im Voraus in monatlichen
-Raten ausgerichtet.
+den Halbjahreseinkünften gemäss § 27 Abs. 1 lit. d. Sie wird im Voraus in monatlichen Raten ausgerichtet. *
 2 Sie wird ab Gesuchstellung mit dreimonatiger Rückwirkung, frühestens ab Geburt,
 bis zur Vollendung der ersten 6 Lebensmonate des Kindes gewährt. In Härtefällen
 kann Elternschaftsbeihilfe bis zur Vollendung des 24. Lebensmonats ausgerichtet
 werden.
+
+12
+
+851.200
 § 29
 Zuständigkeit und Informationspflichten
 1 Zuständig für die Elternschaftsbeihilfe ist die Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten Eltern beziehungsweise des anspruchsberechtigten Elternteils.
@@ -457,19 +508,54 @@ auf Elternschaftsbeihilfe.
 § 30
 Rückerstattung
 1 Die Elternschaftsbeihilfe ist nicht rückerstattungspflichtig.
-11
 
-851.200
 3.4. Inkassohilfe
 § 31
-Zuständigkeit und Kostenbeteiligung
-1 Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB sowie für die über die
-Volljährigkeit hinausgehenden Unterhaltsansprüche liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten Person. *
-2 Die Gemeinde kann diese Aufgabe an eine geeignete Amtsstelle oder private Institution übertragen.
-3 Unter Vorbehalt von Art. 290 ZGB erheben die Gemeinden jährlich für ihre Aufwändungen im Rahmen der Inkassohilfe bei guten finanziellen Verhältnissen der anspruchsberechtigten Person eine Gebühr. Der Regierungsrat regelt die Einzelheiten
-und bestimmt die Ansätze.
+Zuständigkeit, Organisation, Gegenstand und Kosten *
+1 Die Inkassohilfe gemäss den Art. 131, 176a und 290 ZGB, Art. 34 Abs. 4 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004 1) sowie der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (Inkassohilfeverordnung, InkHV) vom 6. Dezember 2019 2) liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der berechtigten Person. *
+2 Die Gemeinde kann in einzelnen oder sämtlichen Fällen die Erbringung von Leistungen der Inkassohilfe geeigneten Dritten übertragen. Nicht übertragbar ist die Befugnis, Entscheide betreffend die Inkassohilfe zu erlassen. *
+2bis
+Dritte sind geeignet, wenn sie über die notwendigen Fachkenntnisse verfügen, um
+im betreffenden Einzelfall die entsprechenden Leistungen erbringen zu können. *
+2ter Fachstelle im Sinne des Bundesrechts zur Inkassohilfe ist die Gemeinde, auch
+bei Übertragung gemäss Absatz 2. Die Gemeinde verfügt über die notwendigen Fachkenntnisse, *
+a)
+um im betreffenden Einzelfall die entsprechenden Leistungen der Inkassohilfe
+selber erbringen zu können, oder
+b)
+um entscheiden zu können, in welchen Fällen die Erbringung von Leistungen
+der Inkassohilfe an geeignete Dritte übertragen wird, und auch um bei einer
+Übertragung in der Lage zu sein, allfällige Entscheide betreffend die Inkassohilfe zu erlassen.
+2quater Gegenstand der Inkassohilfe sind Unterhaltsansprüche aus dem Kindesrecht,
+dem Ehe- und Scheidungsrecht und dem Partnerschaftsgesetz gemäss Art. 3
+Abs. 1–3 InkHV sowie die weiteren familienrechtlichen Ansprüche gemäss Art. 3
+Abs. 4 lit. a und b InkHV. *
+
+1)
+2)
+
+SR 211.231
+SR 211.214.32
+
+13
+
+851.200
+3 Leistungen der Gemeinde zur Inkassohilfe für Unterhaltsbeiträge
+
+*
+a) * für Kinder sind unentgeltlich,
+b) * für andere berechtigte Personen sind in der Regel unentgeltlich. Verfügt die
+berechtigte Person über die erforderlichen Mittel, verlangt die Gemeinde von
+ihr, sich an den Kosten für deren Leistungen zu beteiligen. Der Regierungsrat
+regelt durch Verordnung die Einzelheiten und bestimmt die Ansätze.
+3bis Kosten der Leistungen anderer Dritter, namentlich Betreibungs-, Verfahrens- und
+Übersetzungskosten, werden von der Gemeinde bevorschusst. Können die Kosten
+nicht von der verpflichteten Person erhältlich gemacht werden, werden sie der berechtigten Person nur auferlegt, wenn diese über die erforderlichen Mittel verfügt. Der
+Regierungsrat regelt durch Verordnung die Einzelheiten und bestimmt die Ansätze. *
 4 Die Inkassohilfe gemäss internationalen Übereinkommen über die Geltendmachung
-von Unterhaltsansprüchen liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten beziehungsweise unterhaltspflichtigen Person. *
+von Unterhaltsansprüchen liegt in der Zuständigkeit der Gemeinde. Fachstelle ist die
+gemäss Inkassohilfeverordnung örtlich zuständige Gemeinde, auch bei Übertragung
+gemäss Absatz 2. *
 
 3.5. Bevorschussung von Unterhaltsbeiträgen für Kinder
 § 32
@@ -480,8 +566,7 @@ mindern.
 § 33
 Anspruchsvoraussetzungen
 1 Minderjährige und Personen in Ausbildung bis zum vollendeten 20. Altersjahr haben
-unter Vorbehalt von § 34 Anspruch auf Bevorschussung der Unterhaltsbeiträge,
-wenn *
+unter Vorbehalt von § 34 Anspruch auf Bevorschussung sowohl der Unterhaltsbeiträge zur Deckung der direkten Kosten für das Kind (Barunterhalt) als auch der Unterhaltsbeiträge zur Deckung der indirekten Kosten aufgrund der persönlichen Betreuung des Kindes durch die Eltern (Betreuungsunterhalt), wenn *
 a)
 der unterhaltsbeitragspflichtige Elternteil seiner Unterhaltspflicht nicht oder
 nicht rechtzeitig nachkommt,
@@ -491,7 +576,7 @@ c)
 das Kind zivilrechtlichen Wohnsitz im Kanton hat und
 d) * sowohl die voraussichtlichen Jahreseinkünfte als auch das Reinvermögen gemäss steuerrechtlichen Vorgaben des nicht unterhaltsbeitragspflichtigen Elternteils und des Kindes unter den vom Regierungsrat festzulegenden Grenzbeträgen liegen. Einkünfte und Vermögen des Stiefelternteils oder derjenigen Person, mit welcher der Elternteil in stabiler eheähnlicher Beziehung lebt, sind anzurechnen.
 
-12
+14
 
 851.200
 § 34
@@ -518,8 +603,9 @@ Zuständigkeit und Verfahren
 die Bevorschussung.
 2 Bevorschusst werden die nach der Gesuchstellung fällig werdenden Unterhaltsbeiträge. Im Zeitpunkt der Gesuchstellung ausstehende Beiträge werden auf drei Monate
 zurück bevorschusst.
-3 Die Durchführung der Bevorschussung kann privaten Organisationen übertragen
-werden.
+3 Die Durchführung der Bevorschussung kann geeigneten Dritten übertragen werden.
+Dritte sind geeignet, wenn sie über die notwendigen Fachkenntnisse verfügen, um im
+betreffenden Einzelfall die entsprechenden Leistungen erbringen zu können. *
 § 37
 Rückforderung
 1 Die Gemeinde fordert die ausgerichtete Bevorschussung beim unterhaltsbeitragspflichtigen Elternteil zurück.
@@ -527,18 +613,16 @@ Rückforderung
 sind, dürfen – unter Vorbehalt von Absatz 3 – weder vom Kind, noch vom nicht
 pflichtigen Elternteil, noch von unterstützungspflichtigen Verwandten zurückgefordert werden.
 3 Das Kind ist zur Rückerstattung verpflichtet, wenn es den pflichtigen Elternteil beerbt. Die Rückerstattungspflicht besteht höchstens im Umfang der empfangenen Erbschaft und soweit dadurch eine Bereicherung vorliegt. § 22 gilt sinngemäss.
+
+15
+
+851.200
 § 38
 Vernachlässigung von Unterhaltspflichten
 1 Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217
 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 1)
 steht den Sozialbehörden der Gemeinden sowie der Kindes- und Erwachsenenschutzbehörde zu. *
-1)
 
-SR 311.0
-
-13
-
-851.200
 3.6. Weitere Massnahmen
 § 39 *
 
@@ -566,12 +650,17 @@ die Unterstützung weiterer Präventionsmassnahmen.
 2 Der Regierungsrat überträgt die in Absatz 1 genannten Aufgaben geeigneten kantonalen, kommunalen oder privaten Fachstellen und schliesst mit diesen Leistungsverträge ab.
 3 Die gewaltausübenden Personen übernehmen nach Massgabe ihrer wirtschaftlichen
 Leistungsfähigkeit die Kosten ihrer Beratungs- und Unterstützungsmassnahmen vollständig oder teilweise.
+
+1)
+
+16
+
+SR 311.0
+
+851.200
 § 41b * Einarbeitungszuschüsse
 1 Der Kanton und die Gemeinden können die Wiedereingliederung von stellensuchenden Personen, die Sozialhilfe beziehen, mit Einarbeitungszuschüssen an Arbeitgebende fördern. Der Regierungsrat regelt die begrenzte Dauer und Höhe der Einarbeitungszuschüsse an Arbeitgebende durch Verordnung.
 
-14
-
-851.200
 4. Behörden
 § 42
 Kanton
@@ -605,18 +694,18 @@ Sozialbehörde
 über die Zusammenarbeit der Gemeinden.
 2 Die Sozialbehörde trifft die nach diesem Gesetz erforderlichen Verfügungen und
 Entscheide, soweit die Zuständigkeit nicht ausdrücklich einer anderen Behörde zugewiesen ist.
+
+17
+
+851.200
 3 Sie fördert und koordiniert die private soziale Tätigkeit in der Gemeinde und die
+
 Zusammenarbeit von öffentlichen und privaten Sozialinstitutionen.
 § 45
 Schweigepflicht
 1 Personen, die sich mit dem Vollzug dieses Gesetzes befassen, unterstehen dem
 Amtsgeheimnis.
-
-15
-
-851.200
 2 Das Amtsgeheimnis bleibt auch nach Beendigung der Tätigkeit bestehen.
-
 § 46
 Amtshilfe und Bekanntgabe von Daten *
 1 Behörden und Dritte im Sinne der §§ 42 Abs. 2 und 43 Abs. 4 sowie Fachstellen
@@ -636,6 +725,9 @@ Statistikzwecken erfolgt in anonymisierter Form.
 notwendigen Daten austauschen.
 2 Der Regierungsrat regelt die Einzelheiten zum Betrieb der Datenbank durch Verordnung.
 
+18
+
+851.200
 5. Kostentragung und Kostenteilung
 § 47
 Kanton und Gemeinde; Grundsätze
@@ -652,17 +744,14 @@ e)
 der Beschäftigungsprogramme.
 2 Die Kosten der materiellen Hilfe gemäss § 51 Abs. 1 lit. b–d werden der Gemeinde
 vom Kanton voll vergütet.
-
-16
-
-851.200
 3 Entstehen einer Gemeinde in einem einzelnen Fall pro Rechnungsjahr Nettokosten
-
 gemäss Absatz 1 lit. a, b und e, die den Betrag von Fr. 60'000.– überschreiten, wird
 der über diesem Betrag liegende Kostenanteil durch einen Fonds getragen, den alle
 Gemeinden gemeinsam im Verhältnis zu ihrer Einwohnerzahl finanzieren. *
 a) * …
 b) * …
+3bis Die Gemeinde meldet dem Kantonalen Sozialdienst Fälle gemäss Absatz 3 innerhalb der vom Regierungsrat durch Verordnung festgelegten Verwirkungsfrist. Der
+Regierungsrat regelt durch Verordnung auch den Beginn des Fristenlaufs. *
 4 Erhält eine Gemeinde in einem Fall, der durch den Fonds mitfinanziert wurde, nachträglich Rückerstattungen, hat sie diese bis maximal zur Höhe der durch den Fonds
 getragenen Kosten an diesen weiterzuleiten. *
 5 Das zuständige Departement organisiert die Durchführung der gemeinsamen Finanzierung gemäss Absatz 3. Es kann externe Dienstleistende mit der Verwaltung und
@@ -681,9 +770,13 @@ Begriffe
 
 § 49
 1…*
-2…*
 
 Beitragshöhe
+
+19
+
+851.200
+2…*
 
 § 50
 1…*
@@ -701,22 +794,20 @@ die Infrastruktur und den Betrieb des Kantonalen Sozialdienstes,
 b) * die materielle Hilfe im Rahmen internationaler Abkommen,
 c)
 die materielle Hilfe an Personen ohne Unterstützungswohnsitz,
-
-17
-
-851.200
 d)
-
 die im Rahmen von § 17 Abs. 2 ausgerichtete materielle Hilfe an Personen gemäss § 16 Abs. 1, soweit sie nicht vom Bund getragen wird,
-Projekte gemäss § 25,
-seine Aufsicht über stationäre Einrichtungen mit sozialer Zweckbestimmung.
-
 e)
+Projekte gemäss § 25,
 f)
+seine Aufsicht über stationäre Einrichtungen mit sozialer Zweckbestimmung.
 2…*
 3…*
 4 Der Regierungsrat regelt durch Verordnung, in welchen Fällen der Kanton anstelle
 der Standortgemeinde einer kantonalen Unterkunft als Wohnsitzgemeinde von Personen gemäss § 16 Abs. 1 die Folgekosten trägt. *
+5 Für die vom Kanton gemäss Absatz 1 lit. b–d voll zu vergütenden Sozialhilfekosten
+stellen die Gemeinden dem Kantonalen Sozialdienst innerhalb der vom Regierungsrat
+durch Verordnung festgelegten Verwirkungsfrist Rechnung. Der Regierungsrat regelt
+durch Verordnung auch den Beginn des Fristenlaufs. *
 § 52
 Gemeinde
 1 Die Gemeinde trägt die Kosten für
@@ -725,8 +816,7 @@ die Infrastruktur und den Betrieb des kommunalen oder regionalen Sozialdienstes,
 b) * die persönliche Hilfe,
 c)
 die Inkassohilfe,
-d) * die weiteren Massnahmen der sozialen Prävention gemäss den §§ 39 und 40
-vorbehältlich der Leistungen des Kantons gemäss § 51 Abs. 2,
+d) * die Notunterkünfte für Obdachlose gemäss § 40,
 e) * die an Arbeitgebende ausgerichteten Einarbeitungszuschüsse.
 § 53
 Kostenersatz
@@ -735,6 +825,9 @@ Kostenersatz
 nach Art. 10 ZUG. Über das Vorliegen einer Abschiebung sowie über die Höhe des
 Kostenersatzes entscheidet im Streitfall die zuständige kantonale Behörde.
 
+20
+
+851.200
 6. Weitere Bestimmungen
 § 54
 Beiträge an Institutionen der Sozialhilfe und der sozialen Prävention
@@ -753,9 +846,6 @@ der Kanton Schulgelder ganz oder teilweise übernehmen.
 
 …
 
-18
-
-851.200
 7. Rechtsschutz
 § 58
 Rechtsmittel
@@ -774,77 +864,36 @@ Verschweigen von veränderten Verhältnissen oder in anderer Weise für sich ode
 2 Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches (StGB)
 betreffend Übertretungen.
 3 Besondere Strafbestimmungen bleiben vorbehalten.
-
-9. Übergangs- und Schlussbestimmungen
-§ 60
-Übergangsrecht
-1 Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936 2) dauernd durch ihn unterstützten Personen mit Aargauer
-Bürgerrecht.
-2 Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und Verfahren und deren Kostenverteilung ist das bisherige Recht anwendbar, soweit es um
-Ansprüche oder Leistungen für die Zeit vor dem Inkrafttreten geht.
-3 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes beim Regierungsrat hängigen
-Beschwerdeverfahren werden durch diesen zu Ende geführt.
-
 1)
-2)
 
 SAR 271.200
-AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
 
-19
+21
 
 851.200
-4 Die Zuständigkeit zur Geltendmachung von Ansprüchen auf Rückerstattung, Unter-
+9. Übergangs- und Schlussbestimmungen
+§ 60 *
 
-halt und Verwandtenunterstützung sowie die Vereinnahmung der daraus resultierenden Geldbeträge verbleiben bezüglich jener Leistungen, deren Kosten der Kanton getragen hat, bis zum Ablauf von 5 Jahren seit Inkrafttreten dieses Gesetzes beim Kanton, wobei der Rechtsschutz sich nach dem bisherigen Recht richtet. Diese Zuständigkeit verbleibt darüber hinaus beim Kanton, wenn
-a)
-die rückerstattungspflichtige Person nicht mehr im Kanton Aargau Wohnsitz
-hat oder
-b)
-der Kanton eine schriftliche Rückerstattungsverpflichtung, eine pfandrechtliche
-Sicherstellung oder eine Forderungsabtretung besitzt.
-5 Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes 1) als anerkannt.
-6 Bewilligungspflichtige stationäre Einrichtungen mit sozialer Zweckbestimmung im
-Sinne von § 57 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch
-um Bewilligungserteilung einzureichen.
-7 Stationären Einrichtungen mit sozialer Zweckbestimmung, die bereits vor Inkrafttreten dieses Gesetzes in Betrieb waren, kann bei Vorliegen wichtiger Gründe die Bewilligung unter erleichterten Bedingungen erteilt werden.
-8 Die beim Inkrafttreten der Änderung von § 58 Abs. 1 und 2 beim Bezirksamt hängigen Beschwerden sind der neu zuständigen Behörde zur Bearbeitung zu überweisen. *
+…
+
+§ 60a * Übergangsrecht zur Änderung vom 27. Juni 2023
+1 Die Verwirkungsfrist gemäss § 51 Abs. 5 kommt ab dem 1. Januar 2025 zur Anwendung.
 § 61
 Aufhebung und Änderung bisherigen Rechts
 1 Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 a)
-das Sozialhilfegesetz vom 2. März 1982 2) mit Ausnahme der §§ 42 und 44;
+das Sozialhilfegesetz vom 2. März 1982 1) mit Ausnahme der §§ 42 und 44;
 b)
-das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946 3);
+das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946 2);
 c)
-das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915 4).
-2 Das Gesundheitsgesetz (GesG) vom 10. November 1987 5) wird wie folgt geändert:
+das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915 3).
+2 Das Gesundheitsgesetz (GesG) vom 10. November 1987 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 3 Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 6) wird wie folgt geändert:
+VRPG) vom 9. Juli 1968 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-20
-
-Heute: Departement Gesundheit und Soziales
-AGS Bd. 11 S. 13; 1995 S. 146
-AGS Bd. 3 S. 479; Bd. 5 S. 303
-AGS Bd. 2 S. 128; Bd. 10 S. 310
-AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
-AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-
-851.200
-4 Das
-
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom
-27. März 1911 1) wird wie folgt geändert:
+4 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom
+27. März 1911 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 62
 Änderung von bundesrechtlichen Bestimmungen
@@ -853,6 +902,25 @@ und dabei keine erhebliche Entscheidungsfreiheit besteht.
 § 63
 Vollzug
 1 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+22
+
+AGS Bd. 11 S. 13; 1995 S. 146
+AGS Bd. 3 S. 479; Bd. 5 S. 303
+AGS Bd. 2 S. 128; Bd. 10 S. 310
+AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
+AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497,
+596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
+
+851.200
 § 64
 Publikation und Inkrafttreten
 1 Dieses Gesetz ist nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -865,17 +933,13 @@ Staatsschreiber
 i.V. MEIER
 
 Angenommen in der Volksabstimmung vom 10. Juni 2001.
-Inkrafttreten: 1. Januar 2003 2)
+Inkrafttreten: 1. Januar 2003 1)
 
 1)
 
-2)
-
-AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497,
-596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
 RRB vom 6. März 2002 (AGS 2002 S. 275)
 
-21
+23
 
 851.200
 Änderungstabelle - Nach Beschluss
@@ -945,7 +1009,7 @@ Beschluss
 01.03.2016
 01.03.2016
 
-22
+24
 
 Inkrafttreten
 01.01.2003
@@ -1249,6 +1313,34 @@ Beschluss
 27.06.2017
 27.06.2017
 27.06.2017
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
 
 Inkrafttreten
 31.12.2017
@@ -1287,6 +1379,34 @@ Inkrafttreten
 01.01.2018
 08.04.2018
 01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 § 47a Abs. 2
@@ -1325,6 +1445,34 @@ Titel 2.1.2.
 § 46 Abs. 3bis
 § 51 Abs. 1, lit. b)
 § 52 Abs. 1, lit. b)
+§ 7 Abs. 1
+§ 17a Abs. 1bis
+§ 18a Abs. 2, lit. c)
+Titel 2.1.5.
+§ 19c
+§ 19d
+§ 19e
+§ 27 Abs. 1, lit. d)
+§ 27 Abs. 3
+§ 28 Abs. 1
+§ 31
+§ 31 Abs. 1
+§ 31 Abs. 2
+§ 31 Abs. 2bis
+§ 31 Abs. 2ter
+§ 31 Abs. 2quater
+§ 31 Abs. 3
+§ 31 Abs. 3, lit. a)
+§ 31 Abs. 3, lit. b)
+§ 31 Abs. 3bis
+§ 31 Abs. 4
+§ 33 Abs. 1
+§ 36 Abs. 3
+§ 47 Abs. 3bis
+§ 51 Abs. 5
+§ 52 Abs. 1, lit. d)
+§ 60
+§ 60a
 
 Änderung
 aufgehoben
@@ -1363,6 +1511,34 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 2017/9-02
@@ -1401,8 +1577,36 @@ AGS Fundstelle
 2017/9-10
 2017/9-10
 2017/9-10
+2023/10-05
+2023/10-05
+2023/10-05
+2023/10-04
+2023/10-04
+2023/10-04
+2023/10-04
+2023/10-05
+2023/10-05
+2023/10-05
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-05
+2023/10-05
+2023/10-05
+2023/10-05
+2023/10-05
 
-23
+25
 
 851.200
 Änderungstabelle - Nach Paragraph
@@ -1410,6 +1614,7 @@ Element
 § 1a
 § 4 Abs. 2
 § 5a
+§ 7 Abs. 1
 Titel 2.1.2.
 § 8 Abs. 1
 § 11 Abs. 4
@@ -1427,6 +1632,7 @@ Titel 2.1.2.
 § 13b
 § 13c
 § 17a
+§ 17a Abs. 1bis
 § 18
 § 18 Abs. 1
 § 18 Abs. 1bis
@@ -1434,6 +1640,7 @@ Titel 2.1.2.
 § 18 Abs. 3
 § 18 Abs. 4
 § 18a
+§ 18a Abs. 2, lit. c)
 § 19
 § 19
 § 19 Abs. 1
@@ -1447,14 +1654,303 @@ Titel 2.1.2.
 § 19 Abs. 5
 § 19a
 § 19b
+Titel 2.1.5.
+§ 19c
+§ 19d
+§ 19e
 § 20 Abs. 3bis
 § 27 Abs. 1, lit. d)
+§ 27 Abs. 1, lit. d)
 § 27 Abs. 1, lit. e)
+§ 27 Abs. 3
+§ 28 Abs. 1
+§ 31
 § 31 Abs. 1
+§ 31 Abs. 1
+§ 31 Abs. 2
+§ 31 Abs. 2bis
+§ 31 Abs. 2ter
+§ 31 Abs. 2quater
+§ 31 Abs. 3
+§ 31 Abs. 3, lit. a)
+§ 31 Abs. 3, lit. b)
+§ 31 Abs. 3bis
+
+26
+
+Beschluss
+20.03.2007
+27.06.2017
+27.06.2017
+27.06.2023
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+05.05.2015
+27.06.2023
+05.05.2015
+05.05.2015
+05.05.2015
+05.05.2015
+22.06.2004
+22.06.2004
+05.05.2015
+27.06.2023
+22.06.2004
+05.05.2015
+05.05.2015
+22.06.2004
+05.05.2015
+22.06.2004
+05.05.2015
+22.06.2004
+05.05.2015
+22.06.2004
+05.05.2015
+05.05.2015
+05.05.2015
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2017
+18.01.2011
+27.06.2023
+18.01.2011
+27.06.2023
+27.06.2023
+27.06.2023
+06.12.2011
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+
+Inkrafttreten
+01.01.2008
+01.01.2018
+01.01.2018
+01.01.2024
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2016
+01.01.2024
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2005
+01.01.2005
+01.01.2016
+01.01.2024
+01.01.2005
+01.01.2016
+01.01.2016
+01.01.2005
+01.01.2016
+01.01.2005
+01.01.2016
+01.01.2005
+01.01.2016
+01.01.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2018
+01.07.2011
+01.01.2024
+01.07.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2007 S. 329
+2017/9-10
+2017/9-10
+2023/10-05
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2017/9-10
+2015/6-02
+2023/10-05
+2015/6-02
+2015/6-02
+2015/6-02
+2015/6-02
+2004 S. 189
+2004 S. 189
+2015/6-02
+2023/10-05
+2004 S. 190
+2015/6-02
+2015/6-02
+2004 S. 190
+2015/6-02
+2004 S. 190
+2015/6-02
+2004 S. 190
+2015/6-02
+2004 S. 190
+2015/6-02
+2015/6-02
+2015/6-02
+2023/10-04
+2023/10-04
+2023/10-04
+2023/10-04
+2017/9-10
+2011/3-17
+2023/10-05
+2011/3-17
+2023/10-05
+2023/10-05
+2023/10-03
+2012/6-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+2023/10-03
+
+851.200
+Element
+§ 31 Abs. 4
 § 31 Abs. 4
 § 31 Abs. 4
 § 33 Abs. 1
+§ 33 Abs. 1
 § 33 Abs. 1, lit. d)
+§ 36 Abs. 3
 § 38 Abs. 1
 § 39
 § 41a
@@ -1471,278 +1967,10 @@ Titel 2.1.2.
 § 46 Abs. 3
 § 46 Abs. 3bis
 § 46a
-
-24
-
-Beschluss
-20.03.2007
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-27.06.2017
-05.05.2015
-05.05.2015
-05.05.2015
-05.05.2015
-05.05.2015
-22.06.2004
-22.06.2004
-05.05.2015
-22.06.2004
-05.05.2015
-05.05.2015
-22.06.2004
-05.05.2015
-22.06.2004
-05.05.2015
-22.06.2004
-05.05.2015
-22.06.2004
-05.05.2015
-05.05.2015
-05.05.2015
-27.06.2017
-18.01.2011
-18.01.2011
-06.12.2011
-06.12.2011
-27.06.2017
-06.12.2011
-09.05.2006
-06.12.2011
-12.01.2016
-08.01.2008
-01.03.2016
-18.01.2011
-06.12.2011
-06.12.2011
-27.06.2017
-18.01.2011
-18.01.2011
-27.06.2017
-08.01.2008
-08.01.2008
-27.06.2017
-27.06.2017
-16.03.2010
-
-Inkrafttreten
-01.01.2008
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2005
-01.01.2005
-01.01.2016
-01.01.2005
-01.01.2016
-01.01.2016
-01.01.2005
-01.01.2016
-01.01.2005
-01.01.2016
-01.01.2005
-01.01.2016
-01.01.2005
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2018
-01.07.2011
-01.07.2011
-01.01.2013
-01.01.2013
-01.01.2018
-01.01.2013
-01.01.2007
-01.01.2013
-01.08.2016
-01.07.2009
-31.12.2017
-01.07.2011
-01.01.2013
-01.01.2013
-01.01.2018
-01.07.2011
-01.07.2011
-01.01.2018
-01.07.2009
-01.07.2009
-01.01.2018
-01.01.2018
-01.01.2011
-
-Änderung
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2007 S. 329
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2017/9-10
-2015/6-02
-2015/6-02
-2015/6-02
-2015/6-02
-2015/6-02
-2004 S. 189
-2004 S. 189
-2015/6-02
-2004 S. 190
-2015/6-02
-2015/6-02
-2004 S. 190
-2015/6-02
-2004 S. 190
-2015/6-02
-2004 S. 190
-2015/6-02
-2004 S. 190
-2015/6-02
-2015/6-02
-2015/6-02
-2017/9-10
-2011/3-17
-2011/3-17
-2012/6-03
-2012/6-03
-2017/9-10
-2012/6-03
-2006 S. 148
-2012/6-03
-2016/4-01
-2009 S. 99
-2017/9-02
-2011/3-17
-2012/6-03
-2012/6-03
-2017/9-10
-2011/3-17
-2011/3-17
-2017/9-10
-2009 S. 99
-2009 S. 99
-2017/9-10
-2017/9-10
-2010/5-03
-
-851.200
-Element
 § 47 Abs. 3
 § 47 Abs. 3, lit. a)
 § 47 Abs. 3, lit. b)
+§ 47 Abs. 3bis
 § 47 Abs. 4
 § 47 Abs. 4
 § 47 Abs. 5
@@ -1764,7 +1992,9 @@ Element
 § 51 Abs. 2
 § 51 Abs. 3
 § 51 Abs. 4
+§ 51 Abs. 5
 § 52 Abs. 1, lit. b)
+§ 52 Abs. 1, lit. d)
 § 52 Abs. 1, lit. d)
 § 52 Abs. 1, lit. e)
 § 56
@@ -1775,12 +2005,38 @@ Element
 § 58 Abs. 3
 § 58 Abs. 4
 § 59 Abs. 1
+§ 60
 § 60 Abs. 8
+§ 60a
 
 Beschluss
+06.12.2011
+27.06.2017
+27.06.2023
+06.12.2011
+27.06.2023
+09.05.2006
+27.06.2023
+06.12.2011
+12.01.2016
+08.01.2008
+01.03.2016
+18.01.2011
+06.12.2011
+06.12.2011
+27.06.2017
+18.01.2011
+18.01.2011
+27.06.2017
+08.01.2008
+08.01.2008
+27.06.2017
+27.06.2017
+16.03.2010
 01.03.2016
 01.03.2016
 01.03.2016
+27.06.2023
 16.03.2010
 01.03.2016
 01.03.2016
@@ -1802,8 +2058,10 @@ Beschluss
 12.01.2016
 02.07.2002
 05.05.2015
+27.06.2023
 27.06.2017
 18.01.2011
+27.06.2023
 18.01.2011
 02.05.2006
 26.06.2007
@@ -1813,12 +2071,38 @@ Beschluss
 04.12.2007
 04.12.2007
 18.03.2008
+27.06.2023
 16.03.2010
+27.06.2023
 
 Inkrafttreten
+01.01.2013
+01.01.2018
+01.01.2024
+01.01.2013
+01.01.2024
+01.01.2007
+01.01.2024
+01.01.2013
+01.08.2016
+01.07.2009
+31.12.2017
+01.07.2011
+01.01.2013
+01.01.2013
+01.01.2018
+01.07.2011
+01.07.2011
+01.01.2018
+01.07.2009
+01.07.2009
+01.01.2018
+01.01.2018
+01.01.2011
 31.12.2017
 31.12.2017
 31.12.2017
+01.01.2024
 01.01.2011
 31.12.2017
 31.12.2017
@@ -1840,8 +2124,10 @@ Inkrafttreten
 01.08.2016
 01.01.2003
 01.01.2016
+01.01.2024
 01.01.2018
 01.07.2011
+01.01.2024
 01.07.2011
 01.01.2007
 01.01.2008
@@ -1851,12 +2137,38 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2024
 01.01.2013
+01.01.2024
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1878,6 +2190,8 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -1889,12 +2203,38 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
 eingefügt
 
 AGS Fundstelle
+2012/6-03
+2017/9-10
+2023/10-03
+2012/6-03
+2023/10-03
+2006 S. 148
+2023/10-03
+2012/6-03
+2016/4-01
+2009 S. 99
+2017/9-02
+2011/3-17
+2012/6-03
+2012/6-03
+2017/9-10
+2011/3-17
+2011/3-17
+2017/9-10
+2009 S. 99
+2009 S. 99
+2017/9-10
+2017/9-10
+2010/5-03
 2017/9-02
 2017/9-02
 2017/9-02
+2023/10-05
 2010/5-03
 2017/9-02
 2017/9-02
@@ -1916,8 +2256,10 @@ AGS Fundstelle
 2016/4-01
 2002 S. 392
 2015/6-02
+2023/10-05
 2017/9-10
 2011/3-17
+2023/10-05
 2011/3-17
 2006 S. 133
 2007 S. 356
@@ -1927,6 +2269,8 @@ AGS Fundstelle
 2008 S. 373
 2008 S. 373
 2008 S. 419
+2023/10-05
 2010/5-03
+2023/10-05
 
-25
+27
