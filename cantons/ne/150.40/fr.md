@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.40"
 title: "Loi sur le guichet sécurisé unique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/224960/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245588/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10423"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le guichet sécurisé unique (LGSU)
 
 Etat au
-1er janvier 2011
+1er janvier 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 11 août 2004,
@@ -60,13 +60,14 @@ Le Conseil d'Etat peut autoriser l'ouverture du GSU à d'autres entités que cel
 mentionnées à l'alinéa 2.
 Définitions
 
-Art. 3 On entend par:
+Art. 31) On entend par:
 a) guichet sécurisé unique, l'infrastructure sécurisée de communication entre
 les autorités cantonales et communales et les utilisateurs pour toutes les
 prestations s'appuyant sur les technologies de l'information et de la
 communication;
 
 FO 2004 No 80
+1) Teneur selon L du 25 juin 2024 (FO 2024 N° 28) avec effet rétroactif au 1er janvier 2024
 
 1
 
@@ -93,13 +94,17 @@ GSU;
 i) système-informatique, matériel et logiciel faisant partie de l'infrastructure
 sécurisée du GSU;
 j) rôle spécifique, regroupement d'un ensemble de prestations associé à un
-statut (citoyen, mandataire fiscal, notaire, garagiste, etc.).
+statut (citoyen, mandataire fiscal, notaire, garagiste, etc.);
+k) identité numérique reconnue (ci-après: INR), identité numérique établie par
+l’exploitant ou par un fournisseur d’identité externe reconnue par le Conseil
+d’Etat parce qu’elle présente le niveau de sécurité nécessaire pour garantir
+la sécurité des accès.
 
 CHAPITRE 2
 Organisation et autorités
 Conseil d'Etat
 
-Art. 4
+Art. 42)
 
 1
 
@@ -121,6 +126,10 @@ Il nomme la commission du GSU.
 
 Il signe les contrats de collaboration avec les partenaires du GSU.
 
+6
+
+Il établit la liste des INR.
+
 Chancellerie d'Etat Art. 5
 
 1
@@ -130,21 +139,27 @@ La chancellerie d'Etat:
 a) organise administrativement le GSU et gère les relations avec les utilisateurs;
 b) conclut avec les utilisateurs les contrats d'utilisation du GSU;
 c) tient à jour le registre des utilisateurs du GSU;
+
+2)
+
+2
+
+Teneur selon L du 25 juin 2024 (FO 2024 N° 28) avec effet rétroactif au 1 er janvier 2024
+
+150.40
 d) tient à jour et contrôle le registre des procurations du GSU;
 e) coordonne les relations entre la Confédération, les cantons et les autorités
 cantonales et communales en matière de gouvernement électronique.
 Département
 compétent
 
-2
-
-150.40
 Art. 6 Le département compétent:
 a) définit les conditions-cadres d’adhésion au GSU par les autorités cantonales
 et communales;
 b) règle les conditions d’accès et d’utilisation du GSU par les utilisateurs;
 c) définit les normes de sécurité du GSU;
 d) contrôle l’exploitant du GSU.
+
 Exploitant du GSU Art. 7
 
 L'exploitant du GSU:
@@ -180,24 +195,24 @@ d) favorise le développement du GSU auprès des partenaires, de l'exploitant et
 des utilisateurs.
 Groupe d’usagers
 
-Art. 8a1) La commission du GSU constitue, à titre consultatif, un groupe
+Art. 8a3) La commission du GSU constitue, à titre consultatif, un groupe
 d’usagers, constitué de quinze membres au maximum, présidé par le chancelier
 ou la chancelière et composé de représentants de la société civile, du service
 informatique de l'entité neuchâteloise, du Centre électronique de gestion, de
 l'Association des communes neuchâteloises et de l'office d'organisation pour
 contribuer à:
 a) la définition des besoins et des attentes des utilisateurs du Guichet unique;
-b) l’évaluation des prestations délivrées sur le Guichet unique et leur adéquation
-avec ces besoins;
-c) l’élaboration et l’appréciation d’enquêtes de satisfaction.
-
-1)
+3)
 
 Introduit par L du 2 septembre 2009 (FO 2009 N° 36)
 
 3
 
 150.40
+b) l’évaluation des prestations délivrées sur le Guichet unique et leur adéquation
+avec ces besoins;
+c) l’élaboration et l’appréciation d’enquêtes de satisfaction.
+
 CHAPITRE 3
 Guichet sécurisé unique
 Architecture
@@ -213,27 +228,26 @@ f) d'une connexion à Internet.
 Droits d'accès
 1. Accès
 
-Art. 10
-
-1
-
-Chaque utilisateur reçoit des droits d'accès personnels et secrets.
-
+Art. 104) 1Chaque utilisateur et utilisatrice dispose de droits d'accès personnels
+et secrets.
 2
 
 Pour identifier l'utilisateur, l'exploitant a l'autorisation d'utiliser les données
 existantes dans les bases de données cantonales relatives aux personnes et
 aux entreprises.
+Les droits d’accès au GSU sont construits sur la base d’une authentification
+forte composée au minimum de deux types d’informations parmi les trois
+suivantes:
 3
 
-Les droits d'accès au GSU sont construits sur deux types d'informations:
-
-a) informations à mémoriser;
-b) informations à posséder sur soi.
+a) une information à mémoriser;
+b) une information à posséder sur soi;
+c) une information biométrique.
+La transmission des droits d’accès aux utilisateurs et utilisatrices du GSU doit
+se faire de manière sécurisée. Le Conseil d’Etat détermine les exigences de
+sécurité.
 4
 
-La transmission des droits d'accès aux utilisateurs du GSU doit se faire de
-manière séparée.
 2. Contrôle
 
 Art. 11 1Les droits d'accès sont contrôlés en permanence par l'infrastructure
@@ -256,6 +270,14 @@ transactions
 
 Art. 12 1L’infrastructure sécurisée doit intégrer un système comportant
 l’historique temporaire des transactions des utilisateurs.
+
+4)
+
+4
+
+Teneur selon L du 25 juin 2024 (FO 2024 N° 28) avec effet rétroactif au 1er janvier 2024
+
+150.40
 Les données transmises ne sont pas conservées dans l’historique temporaire
 des transactions.
 2
@@ -271,13 +293,9 @@ du GSU pour le vote électronique.
 Sécurité
 1. Concept
 
-4
-
 Art. 13 1Le concept de sécurité du GSU détermine les règles relatives à
 l'infrastructure sécurisée, aux personnes autorisées, à l'intervention et à
 l'environnement.
-
-150.40
 2
 
 Il fait régulièrement l'objet d'un audit dont les modalités sont définies par le
@@ -347,10 +365,18 @@ Le Conseil d'Etat en fixe les modalités.
 
 CHAPITRE 4
 Contrats d'utilisateurs
-Contenu
+Forme et contenu
 
-Art. 18 1Les utilisateurs du GSU signent un contrat d'utilisation avec l'Etat de
-Neuchâtel.
+5
+
+150.40
+Art. 185) 1Les utilisateurs et utilisatrices du GSU concluent un contrat
+d’utilisation avec l’Etat de Neuchâtel.
+La conclusion du contrat et l’acceptation des conditions générales peuvent se
+faire sous forme papier ou sous forme numérique via le site du GSU en utilisant
+une INR.
+1bis
+
 2
 
 Le contrat d'utilisation détermine les rôles spécifiques auxquels chaque
@@ -359,19 +385,16 @@ utilisateur peut prétendre.
 
 Les droits de chaque utilisateur sont déterminés par son statut et les pouvoirs
 de représentation dont il dispose.
-Délivrance des
-contrats
+Signature et suivi
+du contrat
 
-5
+Art. 196) 1Les signatures des contrats sous forme papier doivent être légalisées
+ou apposées par les utilisateurs et utilisatrices devant:
+a) des personnes de la chancellerie d’Etat ou autorisées par elle;
+b) des administrations communales habilitées à cet effet.
+Pour les contrats conclus en ligne, l’utilisation de l’INR vaut signature.
 
-150.40
-Art. 192) 1Les signatures des utilisateurs sur les contrats doivent être légalisées
-ou apposées par ceux-ci devant des personnes de la chancellerie d’Etat ou
-autorisées par elle ou des administrations communales habilitées à cet effet.
 2
-
-Les contrats sont transmis à la chancellerie d'Etat pour y être traités.
-
 3
 
 Sur demande de la chancellerie d'Etat, les informations à posséder sur soi sont
@@ -385,12 +408,8 @@ CHAPITRE 5
 Prestations
 Prestations
 
-Art. 20
-
-1
-
-Les prestations du GSU sont celles qui notamment permettent:
-
+Art. 207) 1Les prestations du GSU qui contribuent au développement de la
+cyberadministration sont celles qui, notamment, permettent:
 a) d'offrir aux utilisateurs un accès simplifié aux services des autorités
 cantonales et communales;
 b) de faciliter, pour les utilisateurs, la gestion des procédures administratives;
@@ -416,7 +435,19 @@ informations relatives aux personnes qu'ils représentent.
 Ils doivent justifier de leur pouvoir de représentation légale auprès de la
 chancellerie d'Etat.
 Mandataire
+5)
+6)
 
+7)
+
+6
+
+Teneur selon L du 25 juin 2024 (FO 2024 N° 28) avec effet rétroactif au 1 er janvier 2024
+Teneur selon L du 2 septembre 2009 (FO 2009 N° 36) et L du 25 juin 2024 (FO 2024 N° 28)
+avec effet rétroactif au 1er janvier 2024
+Teneur selon L du 25 juin 2024 (FO 2024 N° 28) avec effet rétroactif au 1er janvier 2024
+
+150.40
 Art. 22 1Toute personne peut se faire représenter par un mandataire, sauf pour
 l'exercice des droits politiques.
 2
@@ -441,13 +472,6 @@ du GSU.
 
 Au surplus, le Conseil d'Etat règle les modalités d'utilisation des procurations.
 
-2)
-
-6
-
-Teneur selon L du 2 septembre 2009 (FO 2009 N° 36)
-
-150.40
 CHAPITRE 7
 Protection des données
 Traitement de
@@ -497,6 +521,10 @@ l'Etat
 Art. 26 1L'Etat ne répond pas des dommages, directs ou indirects, résultant de
 l'accès à des éléments du site ou de leur utilisation, de l'incapacité d'y accéder
 ou de les utiliser.
+
+7
+
+150.40
 2
 
 Les renseignements sont fournis d'après les registres des partenaires, sans
@@ -524,14 +552,11 @@ L'utilisateur est seul responsable de son système informatique.
 Il supporte également tous les risques résultant de l'utilisation par un tiers de
 ses droits d'accès.
 
-7
-
-150.40
 CHAPITRE 9
 Recours
 Recours
 
-Art. 303) 1Les décisions rendues par la chancellerie d'Etat sont susceptibles
+Art. 308) 1Les décisions rendues par la chancellerie d'Etat sont susceptibles
 d'un recours auprès du Tribunal cantonal.
 2
 
@@ -540,7 +565,7 @@ département, celles du département auprès du Tribunal cantonal.
 3
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19794).
+administratives (LPJA), du 27 juin 19799).
 
 CHAPITRE 10
 Emoluments
@@ -573,10 +598,10 @@ Loi approuvée par la Chancellerie fédérale le 3 décembre 2004.
 Loi promulguée par le Conseil d'Etat le 22 décembre 2004.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2005.
 
-3)
-4)
+8)
+9)
 
 8
 
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 RSN 152.130
