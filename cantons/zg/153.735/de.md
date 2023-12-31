@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.735"
 title: "Verfügung über die Regelung der Zuständigkeit betreffend individuelle Personalgeschäfte bei der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2019-11-09"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.735/versions/2020/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.735/versions/2494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21313"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Regelung der Zuständigkeit betreffend individuelle Personalgeschäfte bei der Volkswirtschaftsdirektion
 
-Vom 2. Dezember 2011 (Stand 9. November 2019)
+Vom 2. Dezember 2011 (Stand 1. Januar 2024)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -34,7 +34,8 @@ verfügt:
 - c) Nachträgliche Genehmigung und Vergütung von Überstundenarbeit;
 - d) Weiter- und Zusatzbildung sowie Studienurlaub ab einer Kostenübernahme von gesamthaft (Kursgeld, Kursspesen und Lohnkosten für Zeitaufwand) Fr. 4’000.–;
 - e) Ausrichten von einmaligen Zuwendungen (§ 49 Abs. 2 PG);
-- f) Gehaltskürzung (§ 50 PG).
+- f) \* Gehaltskürzung (§ 50 PG);
+- g) \* Gewährung von Urlaub von mehr als 10 Tagen (§ 25 Arbeitszeitverordnung)[^4].
 
 ###### Ziff. 3
 
@@ -48,6 +49,8 @@ GS 31, 347
 |---|---|---|---|---|
 | 02.12.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 347 |
 | 18.10.2019 | 09.11.2019 | Ingress | geändert | GS 2019/061 |
+| 11.09.2023 | 01.01.2024 | Ziff. 2 Abs. 1, f) | geändert | GS 2023/062 |
+| 11.09.2023 | 01.01.2024 | Ziff. 2 Abs. 1, g) | eingefügt | GS 2023/062 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -55,7 +58,10 @@ GS 31, 347
 |---|---|---|---|---|
 | Erlass | 02.12.2011 | 01.01.2012 | Erstfassung | GS 31, 347 |
 | Ingress | 18.10.2019 | 09.11.2019 | geändert | GS 2019/061 |
+| Ziff. 2 Abs. 1, f) | 11.09.2023 | 01.01.2024 | geändert | GS 2023/062 |
+| Ziff. 2 Abs. 1, g) | 11.09.2023 | 01.01.2024 | eingefügt | GS 2023/062 |
 
 [^1]: BGS 154.21
 [^2]: BGS 153.3
 [^3]: BGS 154.211
+[^4]: BGS 154.214
