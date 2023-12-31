@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.81"
 title: "Gesetz über das Sozialversicherungsgericht"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207305/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22135"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ j. die Familienzulagen (FamZG)25.
 2 Im Weiteren ist das Sozialversicherungsgericht, soweit es das Bundesrecht vorschreibt oder zulässt, als einzige kantonale Gerichtsinstanz
 zuständig für:
 a.40 Klagen nach Art. 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)18 einschliesslich der freiwilligen Vorsorge der Personalfürsorgestiftungen gemäss Art. 89 a Abs. 5 und 6 des Schweizerischen Zivilgesetzbuches
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 1
 
@@ -136,7 +136,7 @@ b. gegen das Mitglied einer Kammer als Einzelrichterin oder Einzelrichter.
 3 Ist eine Kammer bei der Behandlung eines Ausstandsbegehrens
 nicht mehr ordentlich besetzt, wird sie durch voll- oder teilamtliche Mitglieder einer andern Kammer ergänzt.
 
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 3
 
@@ -230,7 +230,7 @@ Sache selber sind auch für die Beigeladenen verbindlich.
 gehren nicht aussichtslos erscheint, wird in kostenpflichtigen Verfahren Rechtspflege
 auf Gesuch die Bezahlung von Verfahrenskosten und Kostenvorschüssen erlassen.40
 
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 5
 
@@ -318,7 +318,7 @@ der Parteien nicht gebunden.
 wird vorher Gelegenheit zur Stellungnahme sowie zum Rückzug der
 Beschwerde gegeben.
 
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 7
 
@@ -391,8 +391,8 @@ Bestimmungen
 nach der Zivilprozessordnung12.
 
 E. Kosten und Entschädigungen
-§ 33.31 1 Das Verfahren ist kostenlos, soweit dies von andern Ge- Kosten35
-setzen so vorgeschrieben ist.
+§ 33. 1 Das Verfahren ist kostenlos. Besondere gesetzliche Bestim- Kosten35
+mungen bleiben vorbehalten.42
 2 Einer Partei, die sich mutwillig oder leichtsinnig verhält, kann in
 kostenlosen Verfahren jedoch eine Gerichtskostenpauschale auferlegt
 werden.36
@@ -415,7 +415,7 @@ F. Schiedsgericht
 Streitigkeiten nach Art. 89 KVG20, Art. 57 UVG21, Art. 26 Abs. 4 und 1. Zuständigkeit
 Art. 27bis IVG16 sowie Art. 27 MVG22.
 
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 9
 
@@ -515,7 +515,7 @@ nichts anderes vereinbart haben, wird sie ihnen bei einem Vergleich je
 zur Hälfte und in den übrigen Fällen nach richterlichem Ermessen auferlegt.
 3 Wird der Prozess im Sühnverfahren erledigt, werden keine Entschädigungen zugesprochen. Abweichende Vereinbarungen der Parteien bleiben vorbehalten.36
 
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 11
 
@@ -610,7 +610,7 @@ LS 161.
 9 LS 910.1; heute: Landwirtschaftsgesetz.
 2
 
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 13
 
@@ -675,7 +675,9 @@ Kraft seit 1. Juni 2020.
 Kraft seit 1. Juni 2020.
 41 Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In
 Kraft seit 1. Juli 2021.
+42 Fassung gemäss G vom 20. März 2023 (OS 78, 465; ABl 2022-03-18). In Kraft
+seit 1. Januar 2024.
 
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 15
