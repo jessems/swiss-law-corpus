@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "371.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/371.1/versions/2801/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/371.1/versions/3542/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zur Bundesgesetzgebung über die Familienzulagen
 
-vom 27.06.2017 (Stand 01.01.2020)
+vom 27.06.2017 (Stand 01.01.2024)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -184,6 +184,14 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die kantonale Familienausgleichskasse ist Durchführungsorgan. Sie besorgt die Auszahlung der Zulagen.
 
+###### Art. 17a\* Finanzierung
+
+<sup>1</sup> Nichterwerbstätige leisten einen Beitrag an die Finanzierung der Familienzulagen für Nichterwerbstätige, sofern ihre AHV-Beiträge den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^12] übersteigen.
+
+<sup>2</sup> Die Regierung legt den Beitragssatz fest und regelt das Verfahren.
+
+<sup>3</sup> Der Kanton trägt die weiteren Kosten.
+
 # (4.) IV. Schlussbestimmungen
 
 ###### Art. 18 Übergangsbestimmungen a) bestehende Familienausgleichskassen
@@ -198,7 +206,7 @@ als Gesetz:[^2]
 
 ###### Art. 20 c) Übernahme der Familienausgleichskasse für Selbständigerwerbende
 
-<sup>1</sup> Abschnitt II des VI. Nachtrags zum Kinderzulagengesetz vom 27. November 2012[^12] betreffend die Übernahme der Familienausgleichskasse für Selbständigerwerbende durch die kantonale Familienausgleichskasse bleibt bis am 1. Januar 2018 in Vollzug.
+<sup>1</sup> Abschnitt II des VI. Nachtrags zum Kinderzulagengesetz vom 27. November 2012[^13] betreffend die Übernahme der Familienausgleichskasse für Selbständigerwerbende durch die kantonale Familienausgleichskasse bleibt bis am 1. Januar 2018 in Vollzug.
 
 nGS 2017-063
 
@@ -208,6 +216,7 @@ nGS 2017-063
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2017-063 | 27.06.2017 | 01.01.2018 |
 | Art. 1a | eingefügt | 2019-046 | 24.04.2019 | 01.01.2020 |
+| Art. 17a | eingefügt | 2023-053 | 08.08.2023 | 01.01.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -215,6 +224,7 @@ nGS 2017-063
 |---|---|---|---|---|
 | 27.06.2017 | 01.01.2018 | Erlass | Grunderlass | 2017-063 |
 | 24.04.2019 | 01.01.2020 | Art. 1a | eingefügt | 2019-046 |
+| 08.08.2023 | 01.01.2024 | Art. 17a | eingefügt | 2023-053 |
 
 [^1]: ABl 2016, 2945 ff.
 [^2]: Abgekürzt EG-FamZG. Vom Kantonsrat erlassen am 25. April 2017; nach unbenützter Referendumsfrist rechtsgültig geworden am 27. Juni 2017; in Vollzug ab 1. Januar 2018.
@@ -227,4 +237,5 @@ nGS 2017-063
 [^9]: SR 836.2.
 [^10]: SR 836.2.
 [^11]: SR 836.2.
-[^12]: nGS 48–35.
+[^12]: SR 831.10.
+[^13]: nGS 48–35.
