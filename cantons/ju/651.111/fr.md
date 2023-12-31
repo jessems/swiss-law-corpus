@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2023"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2024"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224663/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2023
-du 29 novembre 2022
+financière pour l'année 2024
+du 7 novembre 2023
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière 1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-CHF 2'834.76/habitant
+CHF 2'866.46/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -100,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.35 (arrondi)
-2.35 (arrondi)
+1.30 (arrondi)
+2.30 (arrondi)
 0.75
 1
-2.35 (arrondi)
+2.30 (arrondi)
 1
 
 651.111
@@ -328,8 +328,8 @@ e) Répartition
 pour le district
 de Porrentruy
 
-CHF 987’099
-CHF 443’835
+CHF 972'448
+CHF 420'567
 
 District de Porrentruy
  Communes de la couronne
@@ -358,9 +358,8 @@ La Baroche, Cornol, DamphreuxLugnez, Haute-Ajoie et Vendlincourt.
 
 :
 
-Basse-Allaine, Beurnevésin,
-Boncourt, Bonfol, Fahy et
-Grandfontaine.
+Basse-Allaine, Basse-Vendline,
+Boncourt, Fahy et Grandfontaine.
 Clos du Doubs.
 
 f) Compensations
@@ -380,18 +379,18 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 7 décembre 2021 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2022 est abrogé.
+Art. 7 L'arrêté du Gouvernement du 29 novembre 2022 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2023 est abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2023.
-Delémont, le 29 novembre 2022
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2024.
+Delémont, le 7 novembre 2023
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : David Eray
+Le président : Jacques Gerber
 Le chancelier : Jean-Baptiste Maître
 
 1)
@@ -401,6 +400,6 @@ Le chancelier : Jean-Baptiste Maître
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle se
-trouve dans le Journal officiel 2022, n° 44, p. 924-925
+trouve dans le Journal officiel 2023, n° 42, p. 914-915
 
 4
