@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/7724/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/7841/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur
 
-vom 09.07.1991 (Fassung in Kraft getreten am 01.01.2023)
+vom 09.07.1991 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -153,7 +153,7 @@ beschliesst:
 
 ###### Art. 11b Hilfsaufseherinnen und Hilfsaufseher
 
-<sup>1</sup> Nehmen Hilfsaufseherinnen und Hilfsaufseher besondere Aufgaben wahr, die ihnen von der Wildhüterin-Fischereiaufseherin oder vom Wildhüter-Fischereiaufseher, der oder dem sie unterstellt sind, übertragen werden, so erhalten sie eine Entschädigung nach Artikel 11a Abs. 1 und 4 dieses Reglements.
+<sup>1</sup> Nehmen Hilfsaufseherinnen und Hilfsaufseher besondere Aufgaben wahr, die ihnen von der Wildhüterin-Fischereiaufseherin oder vom Wildhüter-Fischereiaufseher, der oder dem sie unterstellt sind, übertragen werden, so erhalten sie eine Entschädigung nach Artikel 11a Abs. 1, 4 und 5 dieses Reglements.
 
 # 7 Inkrafttreten und Veröffentlichung
 
@@ -225,6 +225,7 @@ BL/AGS 1991 f 332 / d 338
 | 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 10b Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 | 17.01.2023 | Art. 11a Abs. 5 | geändert | 01.01.2023 | 2023_006 |
+| 09.10.2023 | Art. 11b Abs. 1 | geändert | 01.01.2024 | 2023_081 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -286,3 +287,4 @@ BL/AGS 1991 f 332 / d 338
 | Art. 11a Abs. 5 | geändert | 17.01.2023 | 01.01.2023 | 2023_006 |
 | Art. 11b | eingefügt | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 11b | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 11b Abs. 1 | geändert | 09.10.2023 | 01.01.2024 | 2023_081 |

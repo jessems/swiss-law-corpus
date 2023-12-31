@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/7724/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/7841/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature
 
-du 09.07.1991 (version entrée en vigueur le 01.01.2023)
+du 09.07.1991 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -153,7 +153,7 @@ Arrête:
 
 ###### Art. 11b Gardes auxiliaires
 
-<sup>1</sup> Lorsqu'ils sont appelés à assumer des tâches spéciales ordonnées par le ou la garde-faune auquel ou à laquelle ils sont subordonnés, les gardes auxiliaires bénéficient des indemnités fixées à l'article 11a al. 1 et 4 du présent règlement.
+<sup>1</sup> Lorsqu'ils sont appelés à assumer des tâches spéciales ordonnées par le ou la garde-faune auquel ou à laquelle ils sont subordonnés, les gardes auxiliaires bénéficient des indemnités fixées à l'article 11a al. 1, 4 et 5 du présent règlement.
 
 # 7 Entrée en vigueur et publication
 
@@ -225,6 +225,7 @@ BL/AGS 1991 f 332 / d 338
 | 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 10b al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 17.01.2023 | Art. 11a al. 5 | modifié | 01.01.2023 | 2023_006 |
+| 09.10.2023 | Art. 11b al. 1 | modifié | 01.01.2024 | 2023_081 |
 
 # Tableau des modifications – Par article
 
@@ -286,3 +287,4 @@ BL/AGS 1991 f 332 / d 338
 | Art. 11a al. 5 | modifié | 17.01.2023 | 01.01.2023 | 2023_006 |
 | Art. 11b | introduit | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 11b | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 11b al. 1 | modifié | 09.10.2023 | 01.01.2024 | 2023_081 |
