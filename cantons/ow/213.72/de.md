@@ -3,281 +3,98 @@ jurisdiction: "OW"
 number: "213.72"
 title: "Verordnung über die Schätzungsgebühren"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/227649/de"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.72/versions/1835/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13872"
-format: "pdf"
+format: "lexwork"
 ---
 
 213.72
-Verordnung
-über die Schätzungsgebühren
-vom 15. März 2012 (Stand 1. Januar 2017)
+
+Verordnung<br>über die Schätzungsgebühren
+
+vom 30.11.2023 (Stand 01.01.2024)
+
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 15 Absatz 6 des Gesetzes über die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und
-Grundpfandgesetz) vom 26. Oktober 20061), *
+
+gestützt auf Artikel 15 Absatz 6 des Gesetzes über die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und Grundpfandgesetz) vom 26. Oktober 2006[^1],
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
 
-Gebührenpflicht
+###### Art. 1 Gebührenpflicht
 
-Für die Amtshandlungen im Anwendungsbereich des Schätzungs- und
-Grundpfandgesetzes werden Gebühren im Rahmen des Allgemeinen Gebührengesetzes2) und dieser Verordnung erhoben.
-1
+<sup>1</sup> Für die Amtshandlungen im Zusammenhang mit Schätzungen gemäss Art. 15 Abs. 1, 2 und 4 des Schätzungs- und Grundpfandgesetzes werden Gebühren im Rahmen des Allgemeinen Gebührengesetzes[^2] und dieser Verordnung erhoben.
 
-Art. 2
+###### Art. 2 Schätzungsgebühren nichtlandwirtschaftliche Grundstücke
 
-Schätzungsgebühren
+<sup>1</sup> Für nichtlandwirtschaftliche Grundstücke werden folgende Gebühren erhoben:
 
-Für Verkehrswertschätzungen werden folgende Gebühren erhoben: *
-a.
-bei überbauten Grundstücken eine Grundgebühr von Fr. 600.–;
-b.
-bei unüberbauten Grundstücken, ausgenommen unüberbaute landund forstwirtschaftliche Grundstücke, eine Grundgebühr von Fr.
-300.–;
-c. * zuzüglich zur Grundgebühr eine Wertgebühr von 0,25 Promille des
-Schätzungswerts, mindestens Fr. 100.–;
-d. * zuzüglich zur Grundgebühr bei land- und forstwirtschaftlichen
-Grundstücken eine Wertgebühr von 0,25 Promille des Schätzungswerts, mindestens Fr. 100.– bei überbauten und Fr. 200.– bei unüberbauten Grundstücken.
-1
+- a. für die Verkehrswertschätzung eines bebauten oder unbebauten Grundstücks und die Erstellung eines Berichts eine Grundgebühr von Fr. 600.–;
+- b. bei gleichzeitiger Durchführung der von Amtes wegen vorzunehmenden Steuerschätzung wird die Grundgebühr für die Verkehrswertschätzung um 50 Prozent ermässigt. Bei gleichzeitiger Schätzung mehrerer benachbarter Grundstücke des gleichen Grundeigentümers oder der gleichen Grundeigentümerin werden sämtliche Grundgebühren ermässigt, auch wenn die Steuerschätzung nur ein Grundstück betrifft;
+- c. bei gleichzeitiger Verkehrswertschätzung mehrerer benachbarter Grundstücke des gleichen Grundeigentümers oder der gleichen Grundeigentümerin wird die Grundgebühr für die weiteren Grundstücke um 50 Prozent ermässigt;
+- d. zuzüglich zur Grundgebühr eine Wertgebühr von 0,05 Prozent des Gesamtwerts des Verkehrswerts aller geschätzten Grundstücke.
 
-1)
-2)
+<sup>2</sup> Je geschätztes Grundstück wird maximal eine Gebühr von Fr. 5 000.– erhoben.
 
-GDB 213.7
-GDB 643.1
+<sup>3</sup> Für besondere Aufträge werden die Kosten nach dem effektiven Aufwand berechnet. Der Regierungsrat legt die Stundenansätze in Ausführungsbestimmungen fest.
 
-OGS 2012, 20
+###### Art. 3 Schätzungsgebühren landwirtschaftliche Grundstücke
 
-213.72
-Beantragt der Grundeigentümer oder die Grundeigentümerin eine nichtlandwirtschaftliche Steuerschätzung, werden die Gebühren gemäss Absatz 1 um 25 Prozent ermässigt. *
-2
+<sup>1</sup> Für landwirtschaftliche Grundstücke werden folgende Gebühren erhoben:
 
-Bei gleichzeitiger Durchführung der von Amtes wegen vorzunehmenden
-Steuerschätzung wird die Grundgebühr um 50 Prozent ermässigt. Bei
-gleichzeitiger Schätzung mehrerer benachbarter Grundstücke des gleichen Grundeigentümers oder der gleichen Grundeigentümerin werden
-sämtliche Grundgebühren ermässigt, auch wenn die Steuerschätzung nur
-ein Grundstück betrifft. *
-3
+- a. für die Schätzung des Ertragswerts und der Belastungsgrenze eines Grundstücks eine Grundgebühr von Fr. 600.–;
+- b. bei gleichzeitiger Schätzung mehrerer Grundstücke des gleichen Grundeigentümers oder der gleichen Grundeigentümerin pro weiteres bebautes Grundstück eine Grundgebühr von Fr. 100.– und pro weiteres unbebautes Grundstück eine Grundgebühr von Fr. 20.–;
+- c. zuzüglich zur Grundgebühr für die Schätzung des Verkehrswerts und die Erstellung eines Berichts Fr. 300.–;
+- d. zuzüglich zur Grundgebühr eine Wertgebühr von 0,05 Prozent des Gesamtwerts des Verkehrswerts aller geschätzten Grundstücke. Liegt keine Verkehrswertschätzung vor, so gilt der Gesamtwert der Belastungsgrenzen.
 
-Bei gleichzeitiger Schätzung mehrerer benachbarter Grundstücke des
-gleichen Grundeigentümers oder der gleichen Grundeigentümerin werden
-für das Grundstück mit der höchsten Grundgebühr diese zu 100 Prozent
-und für die restlichen Objekte zu 50 Prozent erhoben. *
-4
+<sup>2</sup> Für Schätzungen des Ertragswerts, der Belastungsgrenze oder des Verkehrswerts innerhalb von sechs Monaten nach einer von Amtes wegen durchgeführten Steuerschätzung werden die Grundgebühren um 50 Prozent ermässigt.
 
-Wird je geschätztes Grundstück eine Gebühr von Fr. 5 000.– erreicht, so
-ist der Gebührenansatz stufenweise um maximal 20 Prozent zu reduzieren. *
-5
+<sup>3</sup> Für besondere Aufträge wird eine Gebühr nach effektivem Aufwand erhoben. Der Regierungsrat legt die Stundenansätze in Ausführungsbestimmungen fest.
 
-Für die Erstellung eines ausführlichen Berichts sowie für besondere Aufträge werden die tatsächlichen Kosten nach Aufwand berechnet. *
-6
+###### Art. 4 Rechtskraftbescheinigung
 
-Art. 3
+<sup>1</sup> Für Rechtskraftbescheinigungen wird eine Gebühr von je Fr. 30.– erhoben.
 
-Rechnungsstellung
+###### Art. 5 Rechnungsstellung
 
-Die Rechnungsstellung erfolgt durch die kantonale Steuerverwaltung 3)
-zugunsten der Finanzverwaltung, welche das Inkasso besorgt und die
-Rechnung führt.
-1
+<sup>1</sup> Die Rechnungsstellung erfolgt
 
-2. Schluss- und Übergangsbestimmungen
-Art. 4
+- a. für nichtlandwirtschaftliche Grundstücke durch die kantonale Steuerverwaltung;
+- b. für landwirtschaftliche Grundstücke durch das Amt für Landwirtschaft und Umwelt.
 
-Ausführungsbestimmungen
+###### Art. 6 Ausführungsbestimmungen
 
-Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
-1
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
 
-Art. 5
+###### Art. 7 Übergangsbestimmung
 
-Übergangsbestimmung
+<sup>1</sup> Diese Verordnung wird auf alle Verfahren angewendet, die nach dem Zeitpunkt des Inkrafttretens eingeleitet wurden.
 
-Diese Verordnung wird auf alle Verfahren angewendet, die nach dem
-Zeitpunkt des Inkrafttretens eingeleitet wurden.
-1
+**Informationen zum Erlass**
 
-3)
+Ursprüngliche Fundstelle: OGS 2023, 34
 
-2
+Ursprüngliches Inkrafttreten: 1. Januar 2024
 
-Die amtliche Schätzung landwirtschaftlicher Grundstücke wurden dem Amt für
-Landwirtschaft und Umwelt übertragen (Art. 4 Abs. 1 Bst. d Ziff. 10 AB über die Aufgaben und Gliederung der Departemente [GDB 133.111]).
+Botschaft und Vorlage des Regierungsrats vom 26. September 2023, Kantonsratssitzung vom 30. November 2023 (23.23.03)
 
-213.72
-Art. 6
-1
+Aufgehobener Erlass:
 
-...4)
+Verordnung über die Schätzungsgebühren vom 15. März 2012 (OGS 2012, 20, OGS 2016, 60)
 
-Art. 7
-1
+OGS 2023, 34
 
-Aufhebung bisherigen Rechts
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 30.11.2023 | 01.01.2024 | Erlass | Erstfassung | OGS 2023, 34 |
 
-Diese Verordnung tritt am 1. April 2012 in Kraft.
+# Änderungstabelle - Nach Artikel
 
-Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 2012, 20
-Ursprüngliches Inkrafttreten: 1. April 2012
-Geändert durch:
-- Nachtrag vom 26. Oktober 2016 (OGS 2016, 60), Botschaft und Vorlage
-des Regierungsrats vom 7. Juni 2016, Kanotnsratsprotokoll vom 26. Oktober 2016 (23.16.05), in Kraft seit 1. Januar 2017
-Änderung der Zuständigkeit
-Mit dem Nachtrag zu den AB über die Aufgaben und Gliederung der Departemente vom 10. April 2018 (OGS 2018, 7) wurde die amtliche Schätzung landwirtschaftlicher Grundstücke dem Amt für Landwirtschaft und
-Umwelt übertragen (siehe Art. 3 der Organisationsverordnung [GDB
-133.11]) .
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.11.2023 | 01.01.2024 | Erstfassung | OGS 2023, 34 |
 
-4)
-
-Die Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
-vom 29. Februar 1980 (OGS 1980, 40, OGS 1980, 60, OGS 1986, 88, OGS 1986,
-118, OGS 1993, 85, OGS 1995, 95, OGS 2004, 73, OGS 2006, 70, OGS 2007, 13)
-wurden durch die Verordnung über die Schätzungsgebühren vom 15. März 2012
-(Titel, Ingress, Art. 1 bis 6 und Art. 26 bis 31), die Verordnung über die Beurkun dungsgebühren vom 15. März 2012 (Titel, Ingress, Art. 1 bis 6 und Art. 7 bis 10)
-und die Verordnung über die Grundbuchgebühren vom 15. März 2012 (Titel, Ingress, Art. 1 bis 6 und Art. 11 bis 25) aufgehoben
-3
-
-213.72
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-15.03.2012
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-
-01.04.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Erlass
-Ingress
-Art. 2 Abs. 1
-Art. 2 Abs. 1, c.
-Art. 2 Abs. 1, d.
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 2 Abs. 4
-Art. 2 Abs. 5
-Art. 2 Abs. 6
-
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-OGS 2012, 20
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-
-4
-
-213.72
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Ingress
-Art. 2 Abs. 1
-Art. 2 Abs. 1, c.
-Art. 2 Abs. 1, d.
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 2 Abs. 4
-Art. 2 Abs. 5
-Art. 2 Abs. 6
-
-15.03.2012
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-
-01.04.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-OGS 2012, 20
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-OGS 2016, 60
-
-5
+[^1]: GDB 213.7
+[^2]: GDB 643.1
