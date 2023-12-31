@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG)"
 short: "MinöStG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20230901-de-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mineralölsteuergesetz
 
 (MinöStG)
 
-vom 21. Juni 1996 (Stand am 1. September 2023)
+vom 21. Juni 1996 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -573,13 +573,17 @@ Rückerstattungsgesuche für zollbegünstigte Waren, die vor Inkrafttreten diese
 
 Datum des Inkrafttretens: 1. Januar 1997[^44]
 
+# Übergangsbestimmung zur Änderung vom 23. März 2007[^45]
+
+Die Artikel 12*a*, 12*b*, 12*c* und 20*a* sowie Anhang 1*a* gelten längstens bis zum Ablauf von zwölf Jahren nach Inkrafttreten dieser Änderung.
+
 Anhang 1
 
 (Art. 12 Abs. 1)
 
 # Mineralölsteuertarif
 
-| Zolltarifnummer<sup>[^45]</sup> | Warenbezeichnung | Steuersatz<br>Fr. |
+| Zolltarifnummer<sup>[^46]</sup> | Warenbezeichnung | Steuersatz<br>Fr. |
 |---|---|---|
 |  |  | je 1000 l<br>bei 15 °C |
 | 2707. | Öle und andere Erzeugnisse der Destillation des Hochtemperatur-Steinkohlenteers; ähnliche Erzeugnisse, in denen die aromatischen Bestandteile im Gewicht gegenüber den nichtaromatischen Bestandteilen überwiegen: |  |
@@ -647,25 +651,21 @@ Anhang 1
 | 9900 | [tab]– – andere | 11.90 |  |
 | 2711. | Erdgas und andere gasförmige Kohlenwasserstoffe: |  |  |
 |  | – verflüssigt: |  |  |
+|  | [tab] | je 1000 l<br>bei 15 °C |  |
 |  | [tab]– – Erdgas: |  |  |
 | 1110 | [tab]– – – zur Verwendung als Treibstoff | 409.90 |  |
 | 1190 | [tab]– – – anderes | 2.10 |  |
-|  |  | je 1000 l<br>bei 15 °C |  |
 |  | [tab]– – Propan: |  |  |
 | 1210 | [tab]– – – zur Verwendung als Treibstoff | 209.10 |  |
 | 1290 | [tab]– – – anderes | 1.10 |  |
 |  | [tab]– – Butane: |  |  |
-| 1310 | [tab]– – – zur Verwendung als Treibstoff | 209.10 |  |
+| 1310 | [tab]– – – zur Verwendung als Treibstoff | 409.90 |  |
 | 1390 | [tab]– – – andere | 1.10 |  |
 |  | [tab]– – Ethylen, Propylen, Butylen und Butadien: |  |  |
 | 1410 | [tab]– – – zur Verwendung als Treibstoff | 209.10 |  |
 | 1490 | [tab]– – – andere | 1.10 |  |
 |  | [tab]– – andere: |  |  |
-| 1910 | [tab]– – – zur Verwendung als Treibstoff: |  |  |
-|  |  | je 1000 kg |  |
-|  | – – – – aus Biomasse oder anderen erneuerbaren Energieträgern | 409.90 |  |
-|  | [tab] | je 1000 l<br>bei 15 °C |  |
-|  | [tab]– – – – andere | 209.10 |  |
+| 1910 | [tab]– – – zur Verwendung als Treibstoff: | 209.10 |  |
 | 1990 | [tab]– – – andere | 1.10 |  |
 |  |  | je 1000 kg |  |
 |  | – in gasförmigem Zustand: |  |  |
@@ -789,7 +789,7 @@ Anhang 1a
 
 # Steuertarif für Erd- und Flüssiggas als Treibstoff
 
-| Zolltarifnummer<sup>[^46]</sup> | Warenbezeichnung | Steuerbelastung<sup>[^47]</sup> (Art. 12) | Steuererleichterung (Art. 12*a*) | Steuerbelastung (Art. 12*a*) | Mineralölsteuer | Mineralölsteuerzuschlag |
+| Zolltarifnummer<sup>[^47]</sup> | Warenbezeichnung | Steuerbelastung<sup>[^48]</sup> (Art. 12) | Steuererleichterung (Art. 12*a*) | Steuerbelastung (Art. 12*a*) | Mineralölsteuer | Mineralölsteuerzuschlag |
 |---|---|---|---|---|---|---|
 |  |  | Fr. | Fr. | Fr. | Fr. | Fr. |
 |  |  | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg |
@@ -807,7 +807,7 @@ Anhang 1a
 |  | – – andere unvermischt: |  |  |  |  |  |
 | 1910 | – – – zur Verwendung als Treibstoff: |  |  |  |  |  |
 |  |  | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg |
-|  | – – – – aus Biomasse oder anderen <br>erneuerbaren Energieträgern | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
+|  | – – – – aus Biomasse <br>oder anderen <br>erneuerbaren Energieträgern | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
 |  |  | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C |
 |  | – – – – andere | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
 
@@ -825,7 +825,7 @@ Anhang 2
 
 # Änderung bisherigen Rechts
 
-…[^48]
+…[^49]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
@@ -835,15 +835,15 @@ Anhang 2
 [^6]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 30. Juni 2021 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2022 (AS 2021 445).
 [^7]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
 [^8]: Eingefügt durch Anhang 3 Ziff. 1 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
-[^9]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^10]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^9]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^10]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^11]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^12]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^13]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^14]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^15]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^16]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2028 (AS 2020 1269; BBl 2019 5679 5813).
-[^17]: Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^12]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^13]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^14]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^15]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^16]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2028 (AS 2020 1269; BBl 2019 5679, 5813).
+[^17]: Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^18]: Eingefügt durch Anhang Ziff. II 6 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 [^19]: SR 192.12
 [^20]: Eingefügt durch Anhang Ziff. II 6 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
@@ -852,9 +852,9 @@ Anhang 2
 [^23]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
 [^24]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
 [^25]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2693; BBl 2006 2427 2449).
-[^26]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^26]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^27]: Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^28]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^28]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^29]: SR 235.1
 [^30]: Eingefügt durch Anhang 1 Ziff. II 52 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^31]: SR 281.1
@@ -871,7 +871,8 @@ Anhang 2
 [^42]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^43]: Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 [^44]: BRB vom 20. Nov. 1996
-[^45]: SR 632.10 Anhang
-[^46]: SR 632.10 Anhang; der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann unter www.bazg.admin.ch/ eingesehen werden. Die Änderungen werden zudem auch in den Zolltarif übernommen, siehe www.tares.ch.
-[^47]: Mineralölsteuer und Mineralölsteuerzuschlag.
-[^48]: Die Änderungen können unter AS 1996 3371 konsultiert werden.
+[^45]: AS 2008 579; BBl 2006 4259
+[^46]: SR 632.10 Anhang
+[^47]: SR 632.10 Anhang; der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann unter www.bazg.admin.ch/ eingesehen werden. Die Änderungen werden zudem auch in den Zolltarif übernommen, siehe www.tares.ch.
+[^48]: Mineralölsteuer und Mineralölsteuerzuschlag.
+[^49]: Die Änderungen können unter AS 1996 3371 konsultiert werden.
