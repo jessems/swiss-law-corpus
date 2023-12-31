@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.221"
 title: "Reglement über Aufnahmen und Übertritte"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.221/versions/3533/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.221/versions/3739/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34329"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über Aufnahmen und Übertritte
 
-Vom 05.03.2021 (Stand 01.01.2023)
+Vom 05.03.2021 (Stand 01.01.2024)
 
 Die Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH),
 
@@ -51,8 +51,8 @@ beschliesst:[^2]
 <sup>2</sup> Die Aufnahme in die BM 2 erfolgt prüfungsfrei, wenn eine der folgenden Bedingungen erfüllt ist:
 
 - a. Am Schluss der obligatorischen Schulzeit wurden die Bedingungen für den prüfungsfreien Übertritt in die BMS erfüllt. Es gelten die Übertrittsbedingungen der jeweiligen Kantone.
-- b. Das Eidgenössische Fähigkeitszeugnis (EFZ) Kauffrau oder Kaufmann E-Profil weist eine Gesamtnote (schulischer und betrieblicher Teil) von mindestens 5.0 aus.
-- c. Das EFZ eines anderen Berufs weist eine Gesamtnote (schulischer und betrieblicher Teil) von mindestens 5.3 aus.
+- b. \* Das Eidgenössische Fähigkeitszeugnis (EFZ) Kauffrau oder Kaufmann E-Profil weist eine Gesamtnote (schulischer und betrieblicher Teil) von mindestens 4.7 aus.
+- c. \* Das EFZ eines anderen Berufs weist eine Gesamtnote (schulischer und betrieblicher Teil) von mindestens 5.0 aus.
 
 <sup>3</sup> Gelernte Berufsleute EFZ, welche die Bedingungen für eine prüfungsfreie Aufnahme gemäss Abs. 2 nicht erfüllen, legen in den Fächern Deutsch und Mathematik eine Prüfung ab.
 
@@ -134,6 +134,8 @@ GS 2021.020
 | 05.03.2021 | 01.03.2021 | Erlass | Erstfassung | GS 2021.020 |
 | 16.02.2023 | 01.01.2023 | § 1 Abs. 2 | geändert | GS 2023.014 |
 | 16.02.2023 | 01.01.2023 | § 2 Abs. 2 | geändert | GS 2023.014 |
+| 19.09.2023 | 01.01.2024 | § 3 Abs. 2, Bst. b. | geändert | GS 2023.072 |
+| 19.09.2023 | 01.01.2024 | § 3 Abs. 2, Bst. c. | geändert | GS 2023.072 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -142,6 +144,8 @@ GS 2021.020
 | Erlass | 05.03.2021 | 01.03.2021 | Erstfassung | GS 2021.020 |
 | § 1 Abs. 2 | 16.02.2023 | 01.01.2023 | geändert | GS 2023.014 |
 | § 2 Abs. 2 | 16.02.2023 | 01.01.2023 | geändert | GS 2023.014 |
+| § 3 Abs. 2, Bst. b. | 19.09.2023 | 01.01.2024 | geändert | GS 2023.072 |
+| § 3 Abs. 2, Bst. c. | 19.09.2023 | 01.01.2024 | geändert | GS 2023.072 |
 
 [^1]: SGS 640.21
 [^2]: Von der Bildungs-, Kultur- und Sportdirektion genehmigt am 5. März 2021.
