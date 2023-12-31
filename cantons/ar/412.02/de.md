@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "412.02"
 title: "Besoldungsverordnung für die Lehrpersonen der Volksschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231626/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34343"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Besoldungsverordnung
 für die Lehrpersonen der Volksschule
 (BLV)
-vom 27. März 2023 (Stand 1. August 2023)
+vom 27. März 2023 (Stand 1. Januar 2024)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 44 des Gesetzes über die Volksschule vom 27. März 2023,
@@ -23,9 +23,9 @@ Art. 1
 
 Lohnkategorien
 
-Die Lehrpersonen der Volksschule werden aufgrund ihrer Anstellung in folgende Lohnkategorien eingeteilt:
 1
 
+Die Lehrpersonen der Volksschule werden aufgrund ihrer Anstellung in folgende Lohnkategorien eingeteilt:
 a)
 b)
 c)
@@ -42,10 +42,10 @@ Lohnkategorie II
 
 Jahreslohn1)
 
-Innerhalb der Lohnkategorie richtet sich der Lohnanspruch nach Lohnstufe.
-Der Jahreslohn beträgt bei einem Vollpensum:
 1
 
+Innerhalb der Lohnkategorie richtet sich der Lohnanspruch nach Lohnstufe.
+Der Jahreslohn beträgt bei einem Vollpensum:
 Lohnstufe
 
 Lohnkategorie I (in
@@ -84,10 +84,11 @@ Franken)
 
 105'300
 
+1)
+
 Siehe Anhang 1 für aktuelle Lohnwerte
 * vgl. Änderungstabelle am Schluss des Erlasses
 Lf. Nr. / Abl. 26 / 30.06.2023
-1)
 
 1
 
@@ -223,18 +224,17 @@ Franken)
 
 140'917
 
-Der Regierungsrat kann die Lohnwerte jeweils auf den 1. Januar der Entwicklung der Lebenshaltungskosten anpassen.
 2
 
+Der Regierungsrat kann die Lohnwerte jeweils auf den 1. Januar der Entwicklung der Lebenshaltungskosten anpassen.
 Art. 3
+1
 
 Lohneinstufung bei Diensteintritt
 
 Bei Diensteintritt erfolgt die Lohneinstufung nach anrechenbaren Dienstjahren. Eintretende Lehrpersonen ohne anrechenbare Dienstjahre werden nach
 Lohnstufe 1 entlöhnt. Für jedes anrechenbare ganze Dienstjahr wird der
 Jahreslohn um eine Lohnstufe erhöht.
-1
-
 2
 
 Ausserrhodische Gesetzessammlung
@@ -246,6 +246,7 @@ Ausserrhodische Gesetzessammlung
 Folgende Tätigkeiten sind als Dienstjahre anrechenbar:
 
 a)
+
 b)
 c)
 
@@ -260,47 +261,47 @@ Kindererziehung in der Familie ab dem 21. Lebensjahr: 1/2 Dienstjahr
 pro Jahr der Kindererziehung.
 Lohnstufenanstieg
 
+1
+
 Die Lehrpersonen werden im folgenden Kalenderjahr auf der nächsten
 Lohnstufe entlöhnt, sofern sie eine gute Leistung erbringen.
-1
+2
 
 Erbringt eine Lehrperson eine aussergewöhnlich gute Leistung, kann ihr
 ein zusätzlicher Lohnstufenanstieg bewilligt werden.
-2
+3
 
 Erbringt eine Lehrperson höchstens eine genügende Leistung, wird sie im
 folgenden Kalenderjahr auf der gleichen Lohnstufe entlöhnt.
-3
+4
 
 Die Schulleitung beurteilt die Leistungen der Lehrpersonen und stellt dem
 zuständigen Schulorgan die erforderlichen Anträge für die Lohneinstufung.
-4
-
 Art. 5
 
 Lehrpersonen mit abweichender Berufsqualifikation
 
+1
+
 Lehrpersonen ohne Lehrdiplom haben Anspruch auf 90 Prozent des
 Jahreslohnes der jeweiligen Lohnkategorie. Die höchste Lohneinstufung entspricht Lohnstufe 4.
-1
+2
 
 Lehrpersonen im 3. Zyklus, die nur über ein Lehrdiplom für einen tieferen
 Zyklus verfügen, haben Anspruch auf 90 Prozent des Jahreslohnes der
 Lohnkategorie II.
-2
+3
 
 Förderlehrpersonen ohne Masterabschluss in Schulischer Heilpädagogik
 oder gleichwertigen Abschluss haben Anspruch auf 90 Prozent des Jahreslohnes der Lohnkategorie II.
-3
-
 Art. 6
 
 Lohnmodalitäten
 
-Der Lohnanspruch für das 1. Semester eines Schuljahres erstreckt sich
-vom 1. August bis zum 31. Januar, derjenige für das 2. Semester vom 1. Februar bis zum 31. Juli.
 1
 
+Der Lohnanspruch für das 1. Semester eines Schuljahres erstreckt sich
+vom 1. August bis zum 31. Januar, derjenige für das 2. Semester vom 1. Februar bis zum 31. Juli.
 2
 
 Der Lohn kann in 12 oder 13 Teilen ausbezahlt werden.
@@ -313,43 +314,87 @@ Ausserrhodische Gesetzessammlung
 
 Anerkennungsprämien
 
-Für besondere Leistungen können Anerkennungsprämien ausgerichtet
-werden.
 1
 
+Für besondere Leistungen können Anerkennungsprämien ausgerichtet
+werden.
 2
 
 Die Prämie beträgt maximal 3‘000 Franken pro Lehrperson und Jahr.
 
+3
+
 Der jährliche Gesamtbetrag der Anerkennungsprämien darf höchstens ein
 halbes Prozent der Lohnsumme aller Lehrpersonen desselben Schulträgers
 betragen.
-3
-
 Art. 8
 
 Dienstaltersgeschenk
+
+1
 
 Lehrpersonen erhalten als Anerkennung nach Vollendung des 10., 20., 30.
 und 40. Dienstjahres beim gleichen Schulträger ein Dienstaltersgeschenk
 von je einem Monatslohn. Das zuständige Schulorgan kann anstelle des
 Geldbetrags einen Urlaub von vier Wochen während der Unterrichtszeit bewilligen.
-1
+2
 
 Die individuelle Höhe des Dienstaltersgeschenkes bemisst sich nach dem
 durchschnittlichen Beschäftigungsgrad der letzten zehn Jahre.
-2
-
 Art. 9
+1
 
 Spesenentschädigung
 
 Die Schulträger regeln den Anspruch auf Ersatz der berufsbedingten Auslagen.
-1
 
 4
 
-Anhang 1: Lohnwerte gemäss Art. 2 Abs. 1; Anpassung 2023
+Ausserrhodische Gesetzessammlung
+
+412.02
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+12.12.2023
+
+Inkrafttreten
+01.01.2024
+
+Element
+Anhang 1
+
+Änderung
+Name und Inhalt geändert
+
+Lf. Nr. / Abl.
+50 / 15.12.2023
+
+5
+
+412.02
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Anhang 1
+
+6
+
+Beschluss
+12.12.2023
+
+Inkrafttreten
+01.01.2024
+
+Änderung
+Name und Inhalt geändert
+
+Lf. Nr. / Abl.
+50 / 15.12.2023
+
+Anhang 1: Lohnwerte gemäss Art. 2 Abs. 1; Anpassung 2024
 
 Lohnstufe
 
@@ -385,57 +430,56 @@ Lohnkategorie II
 24
 25
 
-80'376
-83'232
-83'640
-84'252
-86'700
-88'267
-91'750
-95'236
-98'819
-98'916
-99'691
-100'466
-101'243
-104'151
-107'061
-109'969
-112'992
-113'480
-113'969
-114'457
-114'946
-115'435
-117'300
-119'049
-121'158
+81'582
+84'480
+84'895
+85'516
+88'001
+89'591
+93'126
+96'665
+100'301
+100'400
+101'186
+101'973
+102'762
+105'713
+108'667
+111'619
+114'687
+115'182
+115'679
+116'174
+116'670
+117'167
+119'060
+120'835
+122'975
 
-96'390
-99'246
-103'326
-105'366
-107'406
-111'505
-115'613
-119'842
-120'687
-121'533
-122'379
-123'224
-124'074
-128'191
-132'306
-136'423
-140'539
-140'814
-141'106
-141'398
-141'689
-141'981
-142'275
-142'864
-143'735
+97'836
+100'735
+104'876
+106'946
+109'017
+113'178
+117'347
+121'640
+122'497
+123'356
+124'215
+125'072
+125'935
+130'114
+134'291
+138'469
+142'647
+142'926
+143'223
+143'519
+143'814
+144'111
+144'409
+145'007
+145'891
 
-Anpassung gemäss Beschluss des Regierungsrates vom 6. Juli 2023 (RRB-2023-286), in
-Kraft seit 1. August 2023 (Abl. 2023 27, 07.07.2023).
+Anpassung gemäss Beschluss des Regierungsrates vom 12. Dezember 2023 (RRB2023-494), in Kraft seit 1. Januar 2024 (Abl. 2023 50, 15.12.2023).
