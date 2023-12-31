@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.12"
 title: "Verordnung über die sonderpädagogischen Massnahmen im Vor- und Nachschulbereich"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223658/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23847"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Früherziehung
 lienergänzenden Umfeld.
 § 6.12 Audiopädagogik ist die Behandlung und Förderung von Kin- b. Audiodern und Jugendlichen mit Schwerhörigkeit, Resthörigkeit, Gehörlosig- pädagogik
 keit sowie auditiver Verarbeitungsproblematik.
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 1
 
@@ -138,7 +138,7 @@ Leistungsanbieter und melden dies der Abklärungsstelle. Aufträge an a. Allgeme
 ausserkantonale Leistungsanbieterinnen und -anbieter sind vom Amt
 im Voraus zu bewilligen.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 3
 
@@ -216,7 +216,7 @@ b befinden.
 a. eine Stunde pro Erstberatung gemäss § 13 zuzüglich Wegpauschale,
 b. höchstens drei Stunden pro Massnahme gemäss § 17 zuzüglich Wegpauschale.
 3 Das Amt entschädigt Dolmetscherinnen und Dolmetscher in Gebärdensprache nach Vereinbarung.14
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 5
 
@@ -304,7 +304,7 @@ b. ab dem 1. Juli 2012 für die übrigen Leistungsanbieterinnen und
 2 Die Anpassung der Entschädigungen an den Landesindex der Konsumentenpreise gemäss § 22 Abs. 4 erfolgt erstmals auf den 1. Januar
 2018.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 7
 
@@ -342,7 +342,7 @@ seit 1. August 2020.
 Kraft seit 1. August 2020.
 14 Eingefügt durch RRB vom 6. Oktober 2021 (OS 76, 656; ABl 2021-10-29). In
 Kraft seit 1. Januar 2022.
-15 Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 11. Oktober 2022 (OS 77, 553; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
+15 Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 16. Oktober 2023 (OS 78, 508; ABl 2023-10-20). In Kraft seit 1. Januar 2024.
 2
 
 8
@@ -358,10 +358,10 @@ Entschädigung (§ 22)
 2.1 Standardpauschale
 2.2 Erhöhte Pauschale
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
-Fr. 181.65
-Fr. 84.70
-Fr. 180.00
+Fr. 184.65
+Fr. 86.10
+Fr. 182.95
 
 9
