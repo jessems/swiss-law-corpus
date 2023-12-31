@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/2344/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/3275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Verwaltungsverfahren und die Verwaltungsrechtspflege
 
 (VVRG)
 
-vom 06.10.1976 (Stand 01.01.2018)
+vom 06.10.1976 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -42,7 +42,7 @@ beschliesst:
 <sup>1</sup> Dieses Gesetz findet keine Anwendung:
 
 - a) auf erstinstanzliche Verwaltungsverfügungen, die ihrer Natur nach auf der Stelle zu treffen und sofort zu vollziehen sind. Vorbehalten bleiben die Artikel 62 und 63;
-- b) auf das Verfahren vor den Steuerbehörden und vor der kantonalen Steuerrekurskommission;
+- b) \* auf das Verfahren vor den Steuerbehörden;
 - c) \* wenn der Rechtsweg an den Grossen Rat oder ein anderer Rechtsweg offen steht.
 
 ## 1.2 Begriffe
@@ -690,26 +690,33 @@ beschliesst:
 
 ## 5.1 Organisation des Kantonsgerichtes \*
 
-###### Art. 65 \* Verwaltungs- und Sozialversicherungsgerichtsbarkeit
+###### Art. 65 \* Verwaltungs-, Steuer- und Sozialversicherungsgerichtsbarkeit \*
 
 <sup>1</sup> Das kantonale Verwaltungsgericht bildet eine Abteilung des Kantonsgerichts: die öffentlichrechtliche Abteilung.
 
+<sup>1<sup>bis</sup></sup> Das kantonale Steuergericht bildet eine Abteilung des Kantonsgerichts: die steuerrechtliche Abteilung. Sie setzt sich zusammen aus Richtern, Ersatzrichtern und Beisitzern. \*
+
 <sup>2</sup> Das kantonale Versicherungsgericht bildet eine Abteilung des Kantonsgerichts: die sozialversicherungsrechtliche Abteilung.
 
-<sup>3</sup> Ein Einzelrichter der öffentlichrechtlichen und der sozialversicherungsrechtlichen Abteilungen kann in folgenden Fällen allein entscheiden:
+<sup>3</sup> Ein Einzelrichter der öffentlichrechtlichen und der sozialversicherungsrechtlichen Abteilungen kann in folgenden Fällen allein entscheiden: \*
 
 - a) bei Beschwerden gegen einen Departementsentscheid;
 - b) bei Beschwerden gegen Verfahrensentscheide;
 - c) bei Beschwerden gegen vorsorgliche Massnahmen, Vor- oder Zwischenentscheide, die selbständig anfechtbar sind.
 
+<sup>3<sup>bis</sup></sup> Ein Einzelrichter der steuerrechtlichen Abteilung kann in folgenden Fällen allein entscheiden: \*
+
+- a) bei Beschwerden gegen Verfahrensentscheide;
+- b) bei Beschwerden gegen vorsorgliche Massnahmen, Vor- oder Zwischenentscheide, die selbständig anfechtbar sind.
+
 <sup>4</sup> …
 
 ###### Art. 66 \* Gerichtsorganisation
 
-<sup>1</sup> Die Bestimmungen des Gesetzes über die Gerichtsbehörden und des Vollzugsdekretes sind anwendbar, in bezug auf:
+<sup>1</sup> Die Bestimmungen des Gesetzes über die Gerichtsbehörden und des Vollzugsdekretes sind anwendbar, in Bezug auf: \*
 
 - a) die Richter, die Gerichtsschreiber, die Weibel und das Kanzleipersonal;
-- b) \* die Arbeitsweise der öffentlichrechtlichen Abteilung und der sozialversicherungsrechtlichen Abteilung;
+- b) \* die Arbeitsweise der öffentlichrechtlichen, der steuerrechtlichen und der sozialversicherungsrechtlichen Abteilung;
 - c) die Oberaufsicht durch den Grossen Rat;
 - d) die finanzielle Autonomie.
 
@@ -804,6 +811,7 @@ beschliesst:
   -  von Verfügungen über den Schutz der Minderjährigen,
   -  von Verfügungen über die Zulassung zu öffentlichen Anstalten,
   -  von Verfügungen, die an eine Bundesbehörde mit unbeschränkter Kognitionsbefugnis weitergezogen werden können,
+  -  von Verfügungen der Steuerbehörden,
   -  von andern Verfügungen, sofern das Gesetz es vorsieht.
 
 ###### Art. 79 b) Entscheidkompetenz
@@ -841,15 +849,15 @@ beschliesst:
 
 <sup>1</sup> Im Übrigen finden die Bestimmungen der Zivilprozessordnung subsidiäre Anwendung.
 
-### 5.2.2 Sozialversicherungsgerichtsbarkeit \*
+### 5.2.2 Steuer- und Sozialversicherungsgerichtsbarkeit \*
 
 ###### Art. 81a \* Zuständigkeit
 
-<sup>1</sup> Das Kantonsgericht beurteilt als einzige Instanz Beschwerden auf dem Gebiet des Sozialversicherungsrechts.
+<sup>1</sup> Das Kantonsgericht beurteilt als einzige Instanz Beschwerden auf dem Gebiet des Steuer- und des Sozialversicherungsrechts. \*
 
 <sup>2</sup> Unter Vorbehalt spezieller Bundes- oder kantonaler Vorschriften findet das Verfahren der Verwaltungsgerichtsbarkeit analog Anwendung.
 
-<sup>3</sup> Die sozialversicherungsrechtliche Abteilung ist nicht an die Begehren der Parteien gebunden. Sie kann den Entscheid zum Nachteil des Beschwerdeführers ändern oder ihm mehr als verlangt gewähren. Sie muss in diesem Fall den Parteien die Möglichkeit geben, sich zur Sache zu äussern oder die Beschwerde zurückzuziehen.
+<sup>3</sup> Die steuer- und die sozialversicherungsrechtliche Abteilung sind nicht an die Begehren der Parteien gebunden. Sie können den Entscheid zum Nachteil des Beschwerdeführers ändern oder ihm mehr als verlangt gewähren. Sie müssen in diesem Fall den Parteien die Möglichkeit geben, sich zur Sache zu äussern oder die Beschwerde zurückzuziehen. \*
 
 ## 5.3 Das Kantonsgericht als einzige Instanz \*
 
@@ -1220,6 +1228,17 @@ CSW RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | 11.02.2009 | 01.01.2011 | Art. 34n | eingefügt | BO/Abl. 13/2009; RO/AGS f 390 \| d 399 |
 | 12.11.2015 | 01.04.2016 | Art. 25 Abs. 3 | eingefügt | BO/Abl. 49/2015, 13/2016 |
 | 12.05.2016 | 01.01.2018 | Art. 34h Abs. 2, b) | aufgehoben | BO/Abl. 24/2016, 40/2017 |
+| 11.03.2022 | 01.01.2024 | Art. 2 Abs. 1, b) | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 65 | Titel geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 65 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 65 Abs. 3 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 65 Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 66 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 66 Abs. 1, b) | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 78 Abs. 1, b), 4.<sup>bis</sup> | eingefügt | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Titel 5.2.2 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 81a Abs. 1 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 81a Abs. 3 | geändert | RO/AGS 2022-102 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1228,6 +1247,7 @@ CSW RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Erlass | 06.10.1976 | 02.01.1978 | Erstfassung | RO/AGS 1976 f 285 \| d 291, 1977 f 175 \| d 138 |
 | Art. 1 Abs. 2 | 09.11.2006 | 01.07.2007 | eingefügt | BO/Abl. 48/2006, 22/2007 |
 | Art. 1 Abs. 3 | 09.11.2006 | 01.07.2007 | eingefügt | BO/Abl. 48/2006, 22/2007 |
+| Art. 2 Abs. 1, b) | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 2 Abs. 1, c) | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Art. 2 Abs. 1, c) | 09.11.2006 | 01.07.2007 | geändert | BO/Abl. 48/2006, 22/2007 |
 | Art. 4 Abs. 1 | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
@@ -1359,8 +1379,14 @@ CSW RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Titel 5.1 | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Art. 65 | 16.05.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 17 \| d 17 |
 | Art. 65 | 09.11.2006 | 01.07.2007 | totalrevidiert | BO/Abl. 48/2006, 22/2007 |
+| Art. 65 | 11.03.2022 | 01.01.2024 | Titel geändert | RO/AGS 2022-102 |
+| Art. 65 Abs. 1<sup>bis</sup> | 11.03.2022 | 01.01.2024 | eingefügt | RO/AGS 2022-102 |
+| Art. 65 Abs. 3 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
+| Art. 65 Abs. 3<sup>bis</sup> | 11.03.2022 | 01.01.2024 | eingefügt | RO/AGS 2022-102 |
 | Art. 66 | 16.05.1991 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 17 \| d 17 |
+| Art. 66 Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 66 Abs. 1, b) | 09.11.2006 | 01.07.2007 | geändert | BO/Abl. 48/2006, 22/2007 |
+| Art. 66 Abs. 1, b) | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 67 | 16.05.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 17 \| d 17 |
 | Art. 68 | 16.05.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 17 \| d 17 |
 | Art. 69 | 16.05.1991 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 17 \| d 17 |
@@ -1402,6 +1428,7 @@ CSW RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Art. 76 Abs. 1, m) | 16.05.1991 | 01.01.1993 | eingefügt | RO/AGS 1992 f 17 \| d 17 |
 | Art. 76 Abs. 1, m) | 09.11.2006 | 01.07.2007 | aufgehoben | BO/Abl. 48/2006, 22/2007 |
 | Art. 77a | 09.11.2006 | 01.07.2007 | eingefügt | BO/Abl. 48/2006, 22/2007 |
+| Art. 78 Abs. 1, b), 4.<sup>bis</sup> | 11.03.2022 | 01.01.2024 | eingefügt | RO/AGS 2022-102 |
 | Art. 79 Abs. 1 | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Art. 79 Abs. 2 | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Art. 79 Abs. 3 | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
@@ -1414,7 +1441,10 @@ CSW RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Art. 80 Abs. 1, e) | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Art. 80 Abs. 1, f) | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Titel 5.2.2 | 09.11.2006 | 01.07.2007 | eingefügt | BO/Abl. 48/2006, 22/2007 |
+| Titel 5.2.2 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 81a | 09.11.2006 | 01.07.2007 | eingefügt | BO/Abl. 48/2006, 22/2007 |
+| Art. 81a Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
+| Art. 81a Abs. 3 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Titel 5.3 | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Titel 5.3.1 | 09.11.2006 | 01.07.2007 | eingefügt | BO/Abl. 48/2006, 22/2007 |
 | Art. 82 Abs. 1 | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
