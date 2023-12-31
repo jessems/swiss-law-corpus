@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.2"
 title: "Verordnung über die Aufnahme in die Maturitätsschulen im Anschluss an die Sekundarstufe und nach Abschluss der beruflichen Grundbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/413.250.2-118.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/413.250.2-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23324"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -254,11 +254,15 @@ Die Prüfungskommissionen legen die Prüfungstermine fest und veröffentlichen d
 
 Die Schulleitung erklärt die Prüfung als nicht bestanden, wenn eine Schülerin oder ein Schüler anlässlich der Prüfung unerlaubte Hilfsmittel verwendet, zu verwenden versucht oder sonstige Unredlichkeiten begeht.
 
-###### § 30 Prüfungsergebnis – a. Allgemeines
+###### § 30[^5] Prüfungsergebnis – a. Allgemeines
 
-<sup>1</sup> Die Leitungen der Prüfungskommissionen legen mit den Leitungen der Fachkommissionen die Bewertungsskala fest.
+<sup>1</sup> Die Leitungen der Prüfungskommissionen legen mit den Leitungen der Fachkommissionen die Bewertungsskalen fest.
 
-<sup>2</sup> Die Lehrpersonen der verschiedenen Maturitätsschulen bewerten die Prüfungsleistungen. Sekundarlehrpersonen wirken nach Vorgaben des Mittelschul- und Berufsbildungsamtes als Expertinnen und Experten mit.
+<sup>2</sup> Für die Aufnahmeprüfungen gemäss § 14 Abs. 1 lit. a gilt eine einheitliche Bewertungsskala.
+
+<sup>3</sup> Für die Aufnahmeprüfungen gemäss § 14 Abs. 1 lit. b werden separate Bewertungsskalen erstellt.
+
+<sup>4</sup> Die Lehrpersonen der verschiedenen Maturitätsschulen bewerten die Prüfungsleistungen. Sekundarlehrpersonen wirken nach Vorgaben des Mittelschul- und Berufsbildungsamtes als Expertinnen und Experten mit.
 
 ###### § 31 b. Prüfungsnoten
 
@@ -371,7 +375,7 @@ Schülerinnen und Schüler, die in einem anderen Kanton das Zulassungsverfahren 
 
 ###### § 47 HMS
 
-<sup>1</sup> Schülerinnen und Schüler ab der 3. Klasse (11. Schuljahr) einer öffentlichen gymnasialen Maturitätsschule mit Anschluss an die 6. Klasse der Primarschule sowie Schülerinnen und Schüler einer öffentlichen gymnasialen Maturitätsschule im Anschluss an die Sekundarstufe werden prüfungsfrei in die HMS aufgenommen, sofern sie am Ende des Schuljahres vor dem Übertritt promoviert worden sind.
+<sup>1</sup> Schülerinnen und Schüler ab der 2. Klasse (10. Schuljahr) einer öffentlichen gymnasialen Maturitätsschule mit Anschluss an die 6. Klasse der Primarschule sowie Schülerinnen und Schüler einer öffentlichen gymnasialen Maturitätsschule im Anschluss an die Sekundarstufe werden prüfungsfrei in die HMS aufgenommen, sofern sie am Ende des Schuljahres vor dem Übertritt promoviert worden sind.[^5]
 
 <sup>2</sup> Schülerinnen und Schüler, die in einem anderen Kanton das Zulassungsverfahren für eine öffentliche HMS erfolgreich durchlaufen haben, werden prüfungsfrei aufgenommen.
 
@@ -401,16 +405,16 @@ Schülerinnen und Schüler, die in einem anderen Kanton das Zulassungsverfahren 
 
 <sup>2</sup> Sie müssen am Ende des Schuljahres vor dem Übertritt promoviert worden sein.
 
-###### § 50[^5] BMS für die BM 2 – a. Grundsatz
+###### § 50[^6] BMS für die BM 2 – a. Grundsatz
 
 <sup>1</sup> Schülerinnen und Schüler werden prüfungsfrei in die BMS zum Erwerb der BM 2 aufgenommen, wenn sie innerhalb der letzten zwei Kalenderjahre
 
 - a. die BM 1 mit gleicher Ausrichtung abgebrochen oder
 - b. das EFZ mit einer Gesamtnote von mindestens 5,0 erlangt haben.
 
-<sup>2</sup> Liegt das EFZ im Zeitpunkt des Entscheides über die prüfungsfreie Zulassung gemäss Abs. 1 lit. b nicht vor, wird auf die bis zum Ende des ersten Semesters des letzten Schuljahres vorliegenden Noten der beruflichen Grundbildung gemäss Art. 16 Abs. 1 Bst. b des Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG[^6]) abgestellt. Die Berechnung der Noten erfolgt in Übereinstimmung mit der Berechnung der Noten im Qualifikationsverfahren nach Massgabe der jeweiligen Bildungsverordnung gemäss Art. 19 BBG.
+<sup>2</sup> Liegt das EFZ im Zeitpunkt des Entscheides über die prüfungsfreie Zulassung gemäss Abs. 1 lit. b nicht vor, wird auf die bis zum Ende des ersten Semesters des letzten Schuljahres vorliegenden Noten der beruflichen Grundbildung gemäss Art. 16 Abs. 1 Bst. b des Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG[^7]) abgestellt. Die Berechnung der Noten erfolgt in Übereinstimmung mit der Berechnung der Noten im Qualifikationsverfahren nach Massgabe der jeweiligen Bildungsverordnung gemäss Art. 19 BBG.
 
-###### § 50a[^7] b. Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft
+###### § 50a[^8] b. Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft
 
 <sup>1</sup> Schülerinnen und Schüler werden prüfungsfrei in die BMS zum Erwerb der BM 2 mit Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, aufgenommen, wenn sie innerhalb der letzten zwei Kalenderjahre die berufliche Grundbildung Kauffrau/Kaufmann EFZ, E-Profil, mit einem Durchschnitt von mindestens 4,5 der Fachnoten Standardsprache, erste Fremdsprache, zweite Fremdsprache sowie Wirtschaft und Gesellschaft I und II abgeschlossen haben.
 
@@ -420,7 +424,7 @@ Schülerinnen und Schüler, die in einem anderen Kanton das Zulassungsverfahren 
 
 Schülerinnen und Schüler, die in einem anderen Kanton das Zulassungsverfahren für eine öffentliche BMS erfolgreich durchlaufen haben, werden prüfungsfrei aufgenommen.
 
-###### § 51a[^7] Anmeldung
+###### § 51a[^8] Anmeldung
 
 Für die Anmeldung zur Aufnahme ohne Aufnahmeprüfung gilt der Termin gemäss § 15 Abs. 1 lit. c.
 
@@ -504,7 +508,7 @@ Schülerinnen und Schüler, die freiwillig aus der Maturitätsschule ausgetreten
 
 <sup>1</sup> Jede Maturitätsschule erstellt bei Vorliegen besonderer Gründe ausserordentliche Aufnahmeprüfungen und führt diese durch. Bei entsprechender Nachfrage müssen sie mindestens auf Beginn jedes Semesters hin angesetzt werden.
 
-<sup>2</sup> §§ 27 ff., 39 und 40 gelten sinngemäss.
+<sup>2</sup> §§ 27ff., 39 und 40 gelten sinngemäss.
 
 <sup>3</sup> Für ausserordentliche Aufnahmeprüfungen wird eine angemessene Gebühr erhoben.
 
@@ -531,7 +535,7 @@ Als Stichtage für die Altersgrenze gemäss § 3 gelten:
 - e. im Eintrittsjahr 2027 der 1. Juli,
 - f. im Eintrittsjahr 2028 der 16. Juli.
 
-###### § 67[^8] ZAP im Schuljahr 2021/2022
+###### § 67[^9] ZAP im Schuljahr 2021/2022
 
 Für Schülerinnen und Schüler, die im Schuljahr 2021/2022 die zentrale Aufnahmeprüfung absolvieren, gilt das bisherige Recht.
 
@@ -539,7 +543,8 @@ Für Schülerinnen und Schüler, die im Schuljahr 2021/2022 die zentrale Aufnahm
 [^2]: Inkrafttreten: 1. August 2022 (OS 76, 268).
 [^3]: LS 413.21.
 [^4]: LS 413.31.
-[^5]: Fassung gemäss RRB vom 4. Mai 2022 (OS 77, 341; ABl 2022-05-13). In Kraft seit 1. August 2022.
-[^6]: SR 412.10.
-[^7]: Eingefügt durch RRB vom 4. Mai 2022 (OS 77, 341; ABl 2022-05-13). In Kraft seit 1. August 2022.
-[^8]: Fassung gemäss RRB vom 2. Juni 2021 (OS 76, 269; ABl 2021-06-11). In Kraft seit 1. August 2022.
+[^5]: Fassung gemäss RRB vom 4. Oktober 2023 (OS 78, 466; ABl 2023-10-20). In Kraft seit 1. Januar 2024.
+[^6]: Fassung gemäss RRB vom 4. Mai 2022 (OS 77, 341; ABl 2022-05-13). In Kraft seit 1. August 2022.
+[^7]: SR 412.10.
+[^8]: Eingefügt durch RRB vom 4. Mai 2022 (OS 77, 341; ABl 2022-05-13). In Kraft seit 1. August 2022.
+[^9]: Fassung gemäss RRB vom 2. Juni 2021 (OS 76, 269; ABl 2021-06-11). In Kraft seit 1. August 2022.
