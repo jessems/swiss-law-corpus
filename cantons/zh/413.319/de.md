@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219814/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Integration in das Bildungssystem und in die Berufs- und Arbeitswelt,
 e. Unterstützung der Lehrpersonen der Sekundarstufe I und II bei
 der Vorbereitung ihrer Lernenden auf die Schul-, Berufs- und Studienwahl,
 
-1. 10. 22 - 118
+1. 1. 21 - 111
 
 1
 
@@ -121,7 +121,7 @@ b. die Teilnahme an Veranstaltungen.
 2 Auskünfte, die nicht länger als eine Viertelstunde dauern, sind
 unentgeltlich.
 3 Veranstaltungsunterlagen werden separat in Rechnung gestellt.
-§ 10.10 1 Von der Gebührenpflicht für Beratungen befreit sind:
+§ 10. 1 Von der Gebührenpflicht für Beratungen befreit sind:
 Befreiung von
 Gebührena. Personen ohne einen vom Bund oder Kanton anerkannten Ab- der
 pflicht
@@ -129,7 +129,7 @@ schluss auf Sekundarstufe II,
 b. Personen, denen wirtschaftliche Hilfe gemäss Sozialhilfegesetzgebung gewährt wird,
 c.8 Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
 
-1. 10. 22 - 118
+1. 1. 21 - 111
 
 3
 
@@ -141,17 +141,14 @@ d.8 Personen, bei denen die Stipendienstelle des Kantons oder eines
 öffentlichen Organs zur Prüfung ihres Gesuchs um Ausbildungsbeiträge die Abklärung verlangt,
 e.9 Personen über 40 Jahre, die eine Beratung gemäss der vom Bundesrat beschlossenen Massnahme «Kostenlose Standortbestimmung,
 Potenzialabklärung und Laufbahnberatung für Erwachsene über
-40 Jahre (STAPAL)» in Anspruch nehmen,
-f. Personen über 20 Jahre, die eine Beratung im Umfang von höchstens drei Stunden in Anspruch nehmen, wenn sie in den Jahren 2022
-oder 2023 einen vom Bund oder Kanton anerkannten Abschluss auf
-Sekundarstufe II erworben haben.
+40 Jahre (STAPAL)» in Anspruch nehmen.
 2 Abweichend von Abs. 1 werden Gebühren erhoben von:
-a. Personen gemäss Abs. 1 lit. a–d und f, wenn sie durch ein Regionales
+a. Personen gemäss Abs. 1 lit. a–d, wenn sie durch ein Regionales
 Arbeitsvermittlungszentrum überwiesen worden sind,
 b. Personen gemäss Abs. 1 lit. c, wenn sie eine Ausbildung auf der
 Tertiärstufe abgeschlossen haben.
-3 Beruft sich eine Person auf Abs. 1 lit. b–d oder f, weist sie nach,
-dass die Voraussetzungen für eine Gebührenbefreiung erfüllt sind.
+3 Beruft sich eine Person auf Abs. 1 lit. b–d, weist sie nach, dass
+die Voraussetzungen für eine Gebührenbefreiung erfüllt sind.
 Gebührenhöhe
 
 § 11. Das Amt erhebt die in § 42 EG BBG vorgesehenen Gebühren gemäss dem Anhang zu dieser Verordnung.
@@ -169,6 +166,7 @@ Auswertung von Tests werden angebrochene Viertelstunden aufgerundet und die Geb�
 geschuldet.5
 5 Auf die Erhebung von Gebühren kann verzichtet werden, wenn
 jemand wegen Krankheit oder aus anderen wichtigen Gründen verhindert ist und die Beratungs- oder Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
+
 1
 
 OS 69, 55; Begründung siehe ABl 2013-12-06.
@@ -195,9 +193,7 @@ In Kraft seit 1. Februar 2019.
 seit 1. Januar 2021.
 9 Eingefügt durch RRB vom 2. September 2020 (OS 75, 480; ABl 2020-09-11).
 In Kraft seit 1. Januar 2021. Diese Änderung gilt bis zum 31. Dezember 2024.
-10 Fassung gemäss RRB vom 4. Mai 2022 (OS 77, 343; ABl 2022-05-13). In Kraft
-seit 1. August 2022. Diese Änderung gilt bis zum 31. Dezember 2023.
-1. 10. 22 - 118
+1. 1. 21 - 111
 
 5
 
