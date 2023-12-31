@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-415-20220101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2006-415-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Gebühren des Bundesamtes für Landwirtschaft
 
 (GebV-BLW)
 
-vom 16. Juni 2006 (Stand am 1. Januar 2022)
+vom 16. Juni 2006 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -82,15 +82,15 @@ Anhang 1
 
 |  |  | Franken |
 |---|---|---|
-| 1 | Bio-Verordnung vom 22. September 1997**[^18]** |  |
+| 1 | Bio-Verordnung vom 22. September 1997[^18] |  |
 | 1.1 | Prüfung der Zulassung der schrittweisen Umstellung (Art. 9) | 200 |
 | 1.2 | Prüfung eines Gesuchs um befristete Verwendung von Zutaten landwirtschaftlichen Ursprungs, die nicht vom Departement zugelassen wurden (Art. 16*k* Abs. 3) | 250 |
 | 1.3 | Prüfung zur Verlängerung von erteilten Bewilligungen | 100 |
-| 2 | Landwirtschaftliche Zonen-Verordnung vom <br>7. Dezember 1998**[^19]** |  |
+| 2 | Landwirtschaftliche Zonen-Verordnung vom <br>7. Dezember 1998[^19] |  |
 | 2.1 | Nichteintretensentscheid über Gesuch um Änderung der <br>Zonengrenzen (Art. 6) | 300 |
 | 2.2 | Materieller Entscheid über Gesuch um Änderung <br>der Zonengrenzen (Art. 6); Einzelgesuch | 600 |
 | 2.3 | Materieller Entscheid über Gesuch um Änderung <br>der Zonengrenzen (Art. 6); mehrere Gesuchsteller | 1200 |
-| 3 | Verordnung des BLW vom 7. Dezember 1998**[^20]** <br>über die Kontrolle von Traubenmosten, Traubensäften <br>und Weinen für die Ausfuhr |  |
+| 3 | Verordnung des BLW vom 7. Dezember 1998[^20] <br>über die Kontrolle von Traubenmosten, Traubensäften <br>und Weinen für die Ausfuhr |  |
 | 3.1 | Grundanalyse für die Qualitätsprüfung für Traubenmost und Traubensaft (Art. 2 Abs. 1 Bst. a) | 180 |
 | 3.2 | Grundanalyse für die Qualitätsprüfung für Wein und teilweise vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b) | 250 |
 | 3.3 | Zusätzliche Analysen (Art. 2 Abs. 2): |  |
@@ -100,14 +100,14 @@ Anhang 1
 | [tab] | d. Hefen und Milchsäurebakterien (mikrobiologische Bestimmung) | 80 |
 | [tab] | e. Methanol (GC) | 80 |
 | [tab] | f. Chlorid und Sulfat (Photometrie) | 50 |
-| 4 | Vermehrungsmaterial-Verordnung vom <br>7. Dezember 1998**[^21]** |  |
+| 4 | Vermehrungsmaterial-Verordnung vom <br>7. Dezember 1998[^21] |  |
 | 4.1 | Behandlung eines Gesuchs um Aufnahme in den nationalen Sortenkatalog bzw. in die Sortenliste (Art. 4 und 9) | 150 |
 | 4.2 | Kontrolle von Saat- und Pflanzgut (Art. 22 Abs. 4): |  |
 | 4.2.1 | Probenahme | 50 |
 | 4.2.2 | Vollständige Analyse (Reinheit, Keimfähigkeit, Anzahl fremder Samen) von gereinigten Proben für die Saatgutzertifizierung von: |  |
 | [tab] | a. Getreide, Mais und grosssamigen Körnerleguminosen | 55 |
 | [tab] | b. anderen Arten | 90 |
-| 5 | Saat- und Pflanzgut-Verordnung des WBF vom <br>7. Dezember 1998**[^22]** |  |
+| 5 | Saat- und Pflanzgut-Verordnung des WBF vom <br>7. Dezember 1998[^22] |  |
 | 5.1 | Anbau- und Verwendungsprüfung (Art. 17); <br>jährliche Gebühr für: |  |
 |  | a. Kartoffeln: |  |
 |  | 1. eine Sorte | 4000 |
@@ -119,20 +119,18 @@ Anhang 1
 | 5.3 | Nachkontrollanbau von Vorstufen- und Basissaatgutposten, pro Probe (Art. 24 Abs. 3) | 40 |
 | 5.4 | Prüfung und Genehmigung einer Sortenbezeichnung (Art. 16*a*) | 100 |
 | 6 | … |  |
-| 7 | Dünger-Verordnung vom 10. Januar 2001**[^23]** |  |
-| 7.1 | Behandlung eines Antrags um Aufnahme eines Düngertyps <br>in die Düngerliste (Art. 7) | 200 |
-| 7.2 | Behandlung eines Gesuchs für die Bewilligung eines Düngers (Art. 10) | 200 |
-| 7.3 | Behandlung der Anmeldung eines Düngers (Art. 19) | 100 |
-| 7.4 | Kontrollanalysen (Art. 29): |  |
-|  | Kompostanalyse TS, OS, Leitfähigkeit, N, P, K, Ca, Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn | 570 |
-| 8 | Futtermittel-Verordnung vom 26. Oktober 2011**[^24]** |  |
+| 7 | Düngerverordnung vom 1. November 2023[^23] |  |
+| 7.1 | Behandlung eines Gesuchs für die Bewilligung eines Düngers (Art. 20) | 200 |
+| 8 | Futtermittel-Verordnung vom 26. Oktober 2011[^24] |  |
 | 8.1 | Behandlung eines Gesuchs um Aufnahme in die Liste der zugelassenen Futtermittelzusatzstoffe (Art. 20) | 100 |
 | 8.2 | Behandlung eines Gesuchs für die Bewilligung eines <br>Futtermittelzusatzstoffs (Art. 22) | 1400 |
 | 8.3 | Behandlung eines Gesuchs um Aufnahme <br>in die GVO-Futtermittelliste (Art. 62) | 1400 |
 | 8.4 | Futtermittelkontrolle (Art. 70), sofern das Produkt in Ordnung ist; andernfalls wird die Gebühr nach Artikel 4 Absatz 2 <br>berechnet | 70 |
 | 8.5 | Behandlung eines Gesuchs um Erneuerung (Art. 31) oder <br>Erweiterung einer Zulassung (Art. 22) für Futtermittelzusatzstoffe | 400 |
+| 8.6 | Verstärkte Kontrollen von Futtermitteln aus Drittländern, auch wenn sie zu keiner Beanstandung führen (Art. 58 in Verbindung mit Art. 3 Futtermittelbuch-Verordnung vom 26. Okt. 2011[^25]), Gebühr pro Sendung | 50 |
+| 8.7 | Analysen im Rahmen verstärkter Kontrollen von Futtermitteln aus Drittländern (Art. 58 in Verbindung mit Art. 3 Futtermittelbuch-Verordnung) | tatsächliche <br>Ausgaben |
 | 9 | … |  |
-| 10 | Verordnung vom 23. Oktober 2013**[^25]** über Informationssysteme im Bereich der Landwirtschaft |  |
+| 10 | Verordnung vom 23. Oktober 2013[^26] über Informationssysteme im Bereich der Landwirtschaft |  |
 | 10.1 | Anschluss eines externen Informationssystems an das IAM‑System des Internetportals Agate (Art. 20*a* Abs. 4): |  |
 |  | a. einmalige Pauschale für Arbeiten im Zusammenhang mit dem Anschluss | 1300–3300 |
 |  | b. jährliche Pauschale zur Deckung von Lizenz- und Supportkosten | 500–2000 |
@@ -162,7 +160,7 @@ Anhang 2
 |  | e. Monatliche Verwertungsmengen pro Produkt und pro <br>Milchverwerter/in inklusive folgende Daten:– Gemeindezugehörigkeit– Kantonszugehörigkeit– Ganzjahres-/Sömmerungsbetrieb– Direktvermarkter/in ja/nein– Verwertung von Bio-Milch ja/nein– Verwertung von silofreier Milch ja/nein | 0.50 je Verarbeitungsprodukt nach Produktliste TSM und je Milchverwerter/in, höchstens jedoch 5 je Milchverwerter/in |
 | 1.3 | Keine Gebühren werden erhoben |  |
 |  | a. von Meldepflichtigen, die selber gemeldete Milchdaten beziehen |  |
-|  | b. beim Bezug von Milchdaten nach den Anhängen 1 und 2 der Verordnung vom 30. Oktober 2002[^26] über die Branchen- und Produzentenorganisationen |  |
+|  | b. beim Bezug von Milchdaten nach den Anhängen 1 und 2 der Verordnung vom 30. Oktober 2002[^27] über die Branchen- und Produzentenorganisationen |  |
 | 2 | Standardauswertungen |  |
 |  | Jahresabonnement für den Zugang zur Auswertungsplattform des BLW, um Standardauswertungen der folgenden Bereiche abrufen zu können:– Strukturen Milchwirtschaftsbetriebe Schweiz– Verwertung– Markt– Ausgaben des Bundes | Abonnement für 1 natürliche Person 300 pro Jahr; <br>Firmenabonnement (2–5 natürliche Personen) 600 pro Jahr |
 | 3 | Individuelle Auswertungen auf Anfrage und Bezug <br>von einzelnen Standardauswertungen |  |
@@ -173,7 +171,7 @@ Anhang 3
 
 (Art. 4 Abs. 1<sup>bis</sup>)
 
-# Gebühren für Dienstleistungen und Verfügungen im Zusammenhang mit der Pflanzengesundheitsverordnung vom 31. Oktober 2018<sup>[^27]</sup> (PGesV)
+# Gebühren für Dienstleistungen und Verfügungen im Zusammenhang mit der Pflanzengesundheitsverordnung vom 31. Oktober 2018<sup>[^28]</sup> (PGesV)
 
 |  |  | Franken/Zeitaufwand/ effektive Kosten |
 |---|---|---|
@@ -233,6 +231,7 @@ Anhang 3
 [^22]: SR 916.151.1
 [^23]: SR 916.171
 [^24]: SR 916.307
-[^25]: SR 919.117.71
-[^26]: SR 919.117.72
-[^27]: SR 916.20
+[^25]: SR 916.307.1
+[^26]: SR 919.117.71
+[^27]: SR 919.117.72
+[^28]: SR 916.20
