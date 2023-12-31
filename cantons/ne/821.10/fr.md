@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.10"
 title: "Loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221256/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10693"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi d'introduction
 de la loi fédérale sur l'assurance-maladie (LILAMal)
 
 Etat au
-1er janvier 2022
+1er janvier 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941), et ses
@@ -386,8 +386,8 @@ classifications et les montants des subsides de manière à limiter les effets d
 seuil et à éviter les incitations négatives.
 3
 
-Le subside maximal est fixé au même niveau que le subside octroyé aux
-bénéficiaires de l’aide sociale.
+Le subside maximal est fixé au moins au même niveau que le subside octroyé
+aux bénéficiaires de l’aide sociale.
 Classification
 initiale
 
@@ -409,13 +409,13 @@ Art. 1720) 1La classification est revue d'office sur la base de la décision de
 taxation fiscale postnumerando de l'année courante, selon les critères définis
 par le Conseil d'Etat. Celui-ci peut prévoir que le droit de certains bénéficiaires
 soit subordonné à une déclaration formelle de revendication.
-
 17)
 
 Teneur selon L du 23 juin 1999 (FO 1999 N° 50), L du 5 novembre 2013 (FO 2013 N° 47) avec
 effet au 1er janvier 2014 et L du 28 mai 2019 (FO 2019 N° 24) avec effet au 1 er juillet 2019
 18) Teneur selon L du 23 juin 1999 (FO 1999 N° 50)
-19) Introduit par L du 28 mai 2019 (FO 2019 N° 24) avec effet au 1 er juillet 2019
+19) Introduit par L du 28 mai 2019 (FO 2019 N° 24) avec effet au 1 er juillet 2019 et modifié par L
+du 5 décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024
 20) Teneur selon L du 23 juin 1999 (FO 1999 N° 50) et L du 2 septembre 2003 (FO 2003 N° 69)
 
 5
@@ -587,12 +587,12 @@ concernées, soumises à la loi fédérale sur l'asile, du 26 juin 1998.
 
 Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 Abrogés par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-28) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+28) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014
 29) Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
 30) Teneur selon L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 er janvier 2006, L
 du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014 et L du 24 juin 2020 (FO
 2020 N° 28) avec effet au 1er janvier 2021
-31) Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1er janvier 2006 et L
+31) Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 er janvier 2006 et L
 du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 32) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 33) Introduit par L du 2 septembre 2003 (FO 2003 N° 69) et modifié par L du 7 décembre 2011
@@ -687,9 +687,9 @@ Si le droit naît d'un acte punissable pour lequel la loi pénale prévoit un d�
 prescription plus long, ce délai est déterminant.
 34)
 
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012 et L du 5
-novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014
+novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 36) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 37) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 38) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
@@ -856,7 +856,7 @@ janvier 2012
 49) RS 830.1
 50) RSN 152.130
 51) Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
-86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 52) Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
 53) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 
@@ -940,7 +940,7 @@ Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 56) RS 961.01
 57) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-58) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+58) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 55)
 
 11
@@ -980,7 +980,7 @@ L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 RLN VII 318
 RLN XI 386
 61) RLN VII 835
-62) Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1er janvier 2013 et L du 18
+62) Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 er janvier 2013 et L du 18
 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015
 63) RSN 831.0
 60)
