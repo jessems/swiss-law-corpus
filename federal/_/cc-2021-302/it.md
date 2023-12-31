@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/302"
 title: "Ordinanza della SEFRI del 14 maggio 2021 sulla formazione professionale di base Informatica aziendale / Informatico aziendale con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/302/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-302-20210701-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/302/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-302-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Informatica aziendale/Informatico aziendale<br>con attestato federale di capacità (AFC)
 
-del 14 maggio 2021 (Stato 1° luglio 2021)
+del 14 maggio 2021 (Stato 1° gennaio 2024)
 
 | 88614 | Informatica aziendale AFC / <br>Informatico aziendale AFC Informaticienne d’entreprise CFC / <br>Informaticien d’entreprise CFC Betriebsinformatikerin EFZ / <br>Betriebsinformatiker EFZ |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 nove (Stato 1° gennaio 2024)mbre 2003[^2] sulla formazione professionale (OFPr),
 
 ordina:
 
@@ -178,7 +178,8 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente;
 - c. determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione.
-- [tab] <sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
+
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
@@ -393,9 +394,16 @@ Essa svolge in particolare i compiti seguenti:
 
 <sup>2</sup> Gli articoli da 16 a 21 entrano in vigore il 1° gennaio 2025.
 
+# Disposizioni transitorie dell’abrogazione del 22 novembre 2023[^7]
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di informatico aziendale AFC prima del 1° gennaio 2024 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2029.
+
+<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per informatico aziendale AFC entro il 31 dicembre 2029 sono valutati in base al diritto anteriore.
+
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: www.ict-berufsbildung.ch/it/ > Panorama formativo ICT > ICT Competence Framework
 [^4]: RS 412.101.241
 [^5]: Il piano è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch/bvz/index.html?lang=it > Professioni A–Z.
 [^6]: RS 412.101.241
+[^7]: RU 2023 741

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/302"
 title: "Verordnung des SBFI vom 14. Mai 2021 über die berufliche Grundbildung Betriebsinformatikerin/Betriebsinformatiker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/302/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2021-302-20210701-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/302/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-302-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Betriebsinformatikerin/Betriebsinformatiker<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 14. Mai 2021 (Stand am 1. Juli 2021)
+vom 14. Mai 2021 (Stand am 1. Januar 2024)
 
 | 88614 | Betriebsinformatikerin EFZ / <br>Betriebsinformatiker EFZ Informaticienne d’entreprise CFC / <br>Informaticien d’entreprise CFC Informatica aziendale AFC / <br>Informatico aziendale AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG)<br>und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG) <br>und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV),
 
 verordnet:
 
@@ -394,9 +394,16 @@ Sie hat insbesondere folgende Aufgaben:
 
 <sup>2</sup> Die Artikel 16–21 treten am 1. Januar 2025 in Kraft.
 
+# Übergangsbestimmungen zur Aufhebung vom 22. November 2023[^7]
+
+<sup>1</sup> Lernende, die ihre Ausbildung als Betriebsinformatikerin oder Betriebsinformatiker EFZ vor dem 1. Januar 2024 begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2029 erfolgt.
+
+<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Betriebsinformatikerin oder Betriebsinformatiker EFZ bis zum 31. Dezember 2029 wiederholen, werden nach bisherigem Recht beurteilt.
+
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: www.ict-berufsbildung.ch > Berufsbildung > ICT Competence Framework
 [^4]: SR 412.101.241
 [^5]: Der Bildungsplan vom 14. Mai 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
 [^6]: SR 412.101.241
+[^7]: AS 2023 741

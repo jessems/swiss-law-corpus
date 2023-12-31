@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/302"
 title: "Ordonnance du SEFRI du 14 mai 2021 sur la formation professionnelle initiale d’informaticienne d’entreprise / informaticien d’entreprise avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/302/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-302-20210701-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/302/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-302-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>d’informaticienne d’entreprise / informaticien d’entreprise avec certificat fédéral de capacité (CFC)
 
-du 14 mai 2021 (Etat le 1<sup>er</sup> juillet 2021)
+du 14 mai 2021 (État le 1<sup>er</sup> janvier 2024)
 
 | 88614 | Informaticienne d’entreprise CFC / <br>Informaticien d’entreprise CFC Betriebsinformatikerin EFZ / <br>Betriebsinformatiker EFZ Informatica aziendale AFC / <br>Informatico aziendale AFC |
 |---|---|
@@ -394,9 +394,16 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>2</sup> Les art. 16 à 21 entrent en vigueur le 1<sup>er</sup> janvier 2025.
 
+# Dispositions transitoires relatives à l’abrogation du 22 novembre 2023[^7]
+
+<sup>1</sup> Les personnes qui ont commencé leur formation d’informaticien d’entreprise CFC avant le 1<sup>er</sup> janvier 2024 l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2029.
+
+<sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final d’informaticien d’entreprise CFC jusqu’au 31 décembre 2029 voient leurs prestations appréciées selon l’ancien droit.
+
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: www.ict-formationprofessionnelle.ch > Formation professionnelle > ICT Competence Framework.
 [^4]: RS 412.101.241
 [^5]: Le plan de formation du 14 mai 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
 [^6]: RS 412.101.241
+[^7]: RO 2023 741
