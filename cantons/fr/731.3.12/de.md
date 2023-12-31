@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.3.12"
 title: "Tarif der Kosten der Feuerwehreinsätze"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/731.3.12/versions/7564/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/731.3.12/versions/7906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34121"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tarif der Kosten der Feuerwehreinsätze
 
-vom 20.09.2022 (Fassung in Kraft getreten am 01.01.2023)
+vom 20.09.2022 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -38,7 +38,7 @@ beschliesst:
 <sup>1</sup> Die Kosten der Feuerwehreinsätze werden wie folgt berechnet:
 
 - a) Personal: 50 Franken pro Stunde, verrechnet pro Viertelstunde, mindestens aber 1 Stunde;
-- b) Material und Geräte: 15 % der Personalkosten, mindestens aber 50 Franken und höchstens 1500 Franken;
+- b) Material, Verbrauchsgüter und Geräte: 15 % der Personalkosten, mindestens aber 50 Franken und höchstens 1500 Franken, unter Vorbehalt von Absatz 1a;
 - c) leichtes Fahrzeug, bis 3,5 Tonnen:
   -  Einsatzpauschale: 110 Franken;
   -  Kilometerentschädigung: Fr. 1.20 pro Kilometer;
@@ -48,7 +48,11 @@ beschliesst:
   -  Kilometerentschädigung: Fr. 3.50 pro Kilometer;
 - e) Schiff:
   -  stationärer Einsatz: 130 Franken pro Stunde, verrechnet pro halbe Stunde;
-- f) Verwaltungskosten: 3 % der Personalkosten, aber mindestens 10 Franken und höchstens 200 Franken.
+- f) Verwaltungskosten: 3 % der Personalkosten, aber mindestens 10 Franken und höchstens 200 Franken, unter Vorbehalt von Absatz 1a;
+
+<sup>1a</sup> Bei einem Grosseinsatz, bei dem die Summe der effektiven Kosten für Verbrauchsgüter 15'000 Franken übersteigt, wird die Höchstgrenze von 1500 Franken nach Absatz 1 Bst. b aufgehoben und die Höchstgrenze für die Verwaltungskosten auf 1000 Franken erhöht.
+
+<sup>1b</sup> Kosten von nicht-öffentlichen Hilfsdiensten, die für die Zwecke des Einsatzes benötigt werden (z. B. Miete einer Kehrmaschine), und Kosten, die der Feuerwehr entstehen, wenn der eigentliche Einsatz bereits beendet ist (z. B. Kosten für die Entsorgung von Feuerwehrabfällen nach einem Einsatz), werden zur Weiterverrechnung zu den Einsatzkosten hinzugezählt.
 
 <sup>2</sup> Die Gemeindeverbände können ausnahmsweise beschliessen, Dritten die Kosten der Feuerwehreinsätze nicht in Rechnung zu stellen und diese allein zu tragen, wenn sie geringfügig sind und es die Umstände rechtfertigen.
 
@@ -71,9 +75,17 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 20.09.2022 | Erlass | Grunderlass | 01.01.2023 | 2022_099 |
+| 12.12.2023 | Art. 2 Abs. 1, b) | geändert | 01.01.2024 | 2023_122 |
+| 12.12.2023 | Art. 2 Abs. 1, f) | geändert | 01.01.2024 | 2023_122 |
+| 12.12.2023 | Art. 2 Abs. 1a | eingefügt | 01.01.2024 | 2023_122 |
+| 12.12.2023 | Art. 2 Abs. 1b | eingefügt | 01.01.2024 | 2023_122 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 20.09.2022 | 01.01.2023 | 2022_099 |
+| Art. 2 Abs. 1, b) | geändert | 12.12.2023 | 01.01.2024 | 2023_122 |
+| Art. 2 Abs. 1, f) | geändert | 12.12.2023 | 01.01.2024 | 2023_122 |
+| Art. 2 Abs. 1a | eingefügt | 12.12.2023 | 01.01.2024 | 2023_122 |
+| Art. 2 Abs. 1b | eingefügt | 12.12.2023 | 01.01.2024 | 2023_122 |
