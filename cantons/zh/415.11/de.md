@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.11"
 title: "Universitätsgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223671/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ zerischen und ausländischen Bildungs- und Forschungseinrichtungen.
 und Wissenschaftern sowie von Studierenden.
 3 Der Regierungsrat kann über die Zusammenarbeit im Hochschulbereich und über Hochschulbeiträge interkantonale Vereinbarungen
 abschliessen.
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 1
 
@@ -142,7 +142,7 @@ Personal.
 2 Der Universitätsrat kann weitere Kategorien von Angehörigen des
 Universitätspersonals bilden oder diese wieder aufheben.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 3
 
@@ -222,7 +222,7 @@ am Gewinn zu beteiligen.
 3 Erzielt das Universitätspersonal aus der Nutzung von urheberrechtlich geschützten Werken, die es in Ausübung seiner dienstlichen
 Tätigkeit geschaffen hat, einen erheblichen Gewinn, kann es verpflichtet werden, die Universität angemessen daran zu beteiligen.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 5
 
@@ -299,7 +299,7 @@ den gleichen Bedingungen zuzulassen wie zürcherische Studierende.
 § 15. 1 Der Universitätsrat legt die Normalstudiendauer fest und Studiendauer
 kann die Dauer des Studiums und der einzelnen Studienabschnitte beschränken. Für besondere Fälle sind Fristverlängerungen vorzusehen.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 7
 
@@ -380,7 +380,7 @@ selbst.
 3 Die Institutsordnung legt die Bereiche fest, in welchen das Institut
 in eigenem Namen Rechte und Pflichten gegenüber Dritten begründen kann.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 9
 
@@ -466,7 +466,7 @@ Finanzreglements,
 3 Für die Antragstellung gilt das Organisationsrecht des Regierungsrates.
 4 Der Universitätsrat übt die unmittelbare Aufsicht über die Universität aus.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 11
 
@@ -524,7 +524,9 @@ dem Direktor Universitäre Medizin,
 5. Führung der Berufungsverhandlungen und Antragstellung auf
 Ernennung und Beförderung von Professorinnen und Professoren zuhanden des Universitätsrates,
 6.33 Ernennung und Entlassung von Assistenzprofessorinnen und -professoren ohne Tenure Track sowie Verlängerung dieser Assistenzprofessuren,
-7.15 Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
+7.15 Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates,
+8.38 Sicherstellung der Zusammenarbeit mit den Universitätsspitälern
+im Bereich der Medizin.
 4 Sie ist für alle universitären Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 5 Die Rektorin oder der Rektor führt den Vorsitz in der Universitätsleitung und in der Erweiterten Universitätsleitung. Sie oder er
 vertritt die Universität gegen aussen.
@@ -538,9 +540,8 @@ leitung
 die Generalsekretärin oder der Generalsekretär der Universität und
 die Präsidentin oder der Präsident der Gleichstellungskommission mit
 beratender Stimme teil. Die Erweiterte Universitätsleitung kann weitere Personen als ständige Teilnehmerinnen und Teilnehmer mit beratender Stimme zu ihren Sitzungen einladen.33
-3 Die Erweiterte Universitätsleitung ist das oberste Organ im akademischen Bereich.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 13
 
@@ -548,40 +549,25 @@ beratender Stimme teil. Die Erweiterte Universitätsleitung kann weitere Persone
 
 Universitätsgesetz (UniG)
 
-4
-
-1.
-2.
-3.
-
-4.
-5.
-
-6.
-
-7.
-8.
-
-9.
-
-Sie hat insbesondere folgende Aufgaben:33
-Verabschiedung des Leitbilds der Universität unter Vorbehalt der
+3 Die Erweiterte Universitätsleitung ist das oberste Organ im akademischen Bereich.
+4 Sie hat insbesondere folgende Aufgaben:33
+1. Verabschiedung des Leitbilds der Universität unter Vorbehalt der
 Genehmigung durch den Universitätsrat,
-Verabschiedung des Entwicklungs- und Finanzplans mit Ausnahme
+2. Verabschiedung des Entwicklungs- und Finanzplans mit Ausnahme
 des Jahresbudgets zuhanden des Universitätsrates,
-Verabschiedung der Rahmenverordnungen über die Habilitation,
+3. Verabschiedung der Rahmenverordnungen über die Habilitation,
 die Titularprofessur und die Weiterbildung sowie der Rahmeninstitutsverordnung zuhanden des Universitätsrates,
-Verabschiedung der Rahmenverordnungen für das Studium und der
+4. Verabschiedung der Rahmenverordnungen für das Studium und der
 Promotionsverordnungen zuhanden des Universitätsrates,
-Genehmigung der Studienordnungen, der Verordnungen über Weiterbildungsstudiengänge und über die Titularprofessur sowie der
+5. Genehmigung der Studienordnungen, der Verordnungen über Weiterbildungsstudiengänge und über die Titularprofessur sowie der
 Habilitationsordnungen der Fakultäten,
-Erlass des Reglements für die Wahl der Delegierten der Stände5 des
+6. Erlass des Reglements für die Wahl der Delegierten der Stände5 des
 wissenschaftlichen Nachwuchses, der fortgeschrittenen Forschenden
 und Lehrenden sowie des administrativen und technischen Personals in Organe der Universität,
-Genehmigung der Organisationsreglemente der Fakultäten,
-Erteilung und Entzug der Venia Legendi, Verleihung, Verlängerung
+7. Genehmigung der Organisationsreglemente der Fakultäten,
+8. Erteilung und Entzug der Venia Legendi, Verleihung, Verlängerung
 und Entzug des Titels einer Titularprofessorin oder eines Titularprofessors sowie weiterer vom Universitätsrat bezeichneter akademischer Titel,
-Wahl der Mitglieder der ständigen Kommissionen der Universität.
+9. Wahl der Mitglieder der ständigen Kommissionen der Universität.
 
 C. Fakultäts- und Institutsorgane
 Fakultätsorgane
@@ -595,8 +581,6 @@ Fakultätsversammlung
 § 34.33 1 Die Fakultätsversammlung setzt sich aus den Professorinnen und Professoren sowie den Delegierten der Stände zusammen.
 Für einzelne Geschäfte können weitere Personen beigezogen werden.
 2 Die Fakultätsversammlung ist das oberste Organ der Fakultät.
-3 Sie hat insbesondere folgende Aufgaben:
-1. Antragstellung auf Erlass der Rahmenverordnungen für das Studium sowie der Promotionsverordnungen zuhanden der Erweiterten Universitätsleitung,
 
 14
 
@@ -604,6 +588,10 @@ Universitätsgesetz (UniG)
 
 415.11
 
+3
+
+Sie hat insbesondere folgende Aufgaben:
+1. Antragstellung auf Erlass der Rahmenverordnungen für das Studium sowie der Promotionsverordnungen zuhanden der Erweiterten Universitätsleitung,
 2. Antragstellung auf Genehmigung der Studienordnungen, der Verordnungen über Weiterbildungsstudiengänge und über die Titularprofessur sowie der Habilitationsordnung zuhanden der Erweiterten Universitätsleitung,
 3. Verabschiedung des Organisationsreglements der Fakultät unter
 Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung,
@@ -632,7 +620,7 @@ tutsordnung zuhanden der Universitätsleitung.
 2 Die Institutsordnung regelt die Organisation des Instituts, die Zusammensetzung der Institutsversammlung sowie die Vertretung der
 Stände.33
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 15
 
@@ -726,7 +714,7 @@ versität oder in ihrem Auftrag Dritte für Universitätsangehörige erbrin- kul
 sportliche
 gen, kann die Universitätsleitung angemessene Gebühren festsetzen. Einrichtungen
 2 Die Gebühren dürfen die anrechenbaren Nettokosten nicht übersteigen.
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 17
 
@@ -813,7 +801,7 @@ LS 170.4.
 7 LS 415.24.
 2
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 19
 
@@ -888,7 +876,9 @@ In Kraft seit 1. April 2020.
 seit 1. Januar 2023.
 37 Fassung gemäss G vom 13. Juni 2022 (OS 77, 547; ABl 2021-09-24). In Kraft
 seit 1. Januar 2023.
+38 Eingefügt durch G über das Universitätsspital Zürich vom 3. April 2023 (OS
+78, 491; ABl 2022-06-03). In Kraft seit 1. Januar 2024.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 21
