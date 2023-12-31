@@ -1,37 +1,41 @@
 ---
 jurisdiction: "VS"
 number: "520.101"
-title: "Reglement über die Administration während des Zivilschutzdienstes auf Stufe Gemeinde und Kanton"
+title: "Reglement über die Administration während des Zivilschutzdienstes"
 lang: "fr"
-version: "2006-06-09"
-source: "https://lex.vs.ch/api/fr/texts_of_law/520.101/versions/1882/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.101/versions/3301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19341"
 format: "lexwork"
 ---
 
 520.101
 
-Règlement<br>concernant l'administration durant le service de protection civile aux niveaux communal et cantonal
+Règlement<br>concernant l'administration durant le service de protection civile \*
 
-du 10.05.2006 (état 09.06.2006)
+(RASPCi)
+
+du 10.05.2006 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les articles 57 de la Constitution cantonale et 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs;
+vu l'article 57 de la Constitution cantonale;
 
-vu l'article 75 de la loi fédérale sur la protection de la population et sur la protection civile du 4 octobre 2002 (LPPCi);
+vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
 
-vu l'article 2 de la loi d'application de la loi fédérale sur la protection de la population et sur la protection civile du 11 février 2005;
+vu l'article 96 de la loi fédérale sur la protection de la population et sur la protection civile du 20 décembre 2019 (LPPCi);
 
-sur la proposition du Département des finances, des institutions et de la sécurité,
+vu l'article 15 alinéa 3 de la loi d'application de la législation fédérale sur la protection civile du 10 septembre 2010 (LALPCi);
 
-arrête:
+sur la proposition du département en charge de la sécurité, \*
+
+ordonne:
 
 # 1 Dispositions générales
 
 ###### Art. 1 But
 
-<sup>1</sup> Le présent règlement règle l'administration uniforme durant le service de protection civile, à l'échelon des communes et du canton.
+<sup>1</sup> Le présent règlement règle l'administration uniforme durant le service de protection civile. \*
 
 ###### Art. 2 Champ d'application
 
@@ -39,15 +43,15 @@ arrête:
 
 - a) aux services d'instruction de la protection civile dispensés au centre cantonal d'instruction;
 - b) aux cours de répétition;
-- c) aux engagements de la protection civile ordonnés par le Conseil d'Etat ou par le Conseil municipal.
+- c) \* aux engagements de la protection civile.
 
 # 2 Solde
 
 ###### Art. 3 Remise de la solde
 
-<sup>1</sup> La solde correspondant au grade inscrit sur le livret de service est remise à la fin du service ou de la période comptable.
+<sup>1</sup> La solde correspondant au grade inscrit sur le livret de service est remise à la fin du service. \*
 
-<sup>2</sup> La solde est remise par virement ou en espèce.
+<sup>2</sup> La solde est remise par virement. \*
 
 ###### Art. 4 Voyage la veille du service
 
@@ -81,43 +85,17 @@ arrête:
 
 <sup>2</sup> Le domicile de l'astreint est au lieu où ses papiers d'identité sons déposés, subsidiairement, au lieu où il est incorporé.
 
-# 4 Comptabilité
+# 4 … \*
 
-###### Art. 10 Responsabilité
+###### Art. 10 \* …
 
-<sup>1</sup> L'autorité chargée de convoquer désigne les personnes responsables de l'exécution et du contrôle de la comptabilité.
+###### Art. 11 \* …
 
-<sup>2</sup> Un fourrier responsable est désigné pour chaque service.
+###### Art. 12 \* …
 
-###### Art. 11 Tenue des comptes
+###### Art. 13 \* …
 
-<sup>1</sup> Une comptabilité doit être tenue pour tous les services de la protection civile.
-
-<sup>2</sup> La comptabilité doit faire ressortir les informations concernant les recettes, les dépenses et la répartition des coûts du service correspondant.
-
-<sup>3</sup> Le numéro de référence doit être conforme à l'annexe des "instructions de l'Office fédéral des assurances sociales aux comptables de la protection civile concernant l'attestation du nombre de jours de service accomplis, prévus par le régime des allocations pour perte de gain".
-
-<sup>4</sup> L'exactitude des pièces comptables doit être confirmée par la comptabilité et vérifiée par le supérieur.
-
-<sup>5</sup> Les pièces justificatives sont archivées selon les prescriptions légales correspondantes.
-
-###### Art. 12 Période comptable
-
-<sup>1</sup> La période comptable correspond à la durée du service.
-
-<sup>2</sup> En cas de convocation en vue d'interventions selon l'article 27 alinéa 2 LPPCi, la période comptable est d'une durée d'un mois civil.
-
-###### Art. 13 Liste des participants et contrôle des jours de service
-
-<sup>1</sup> Pour chaque service, il est nécessaire de rédiger une liste des participants et d'effectuer un contrôle des jours de service.
-
-<sup>2</sup> La liste des participants et le contrôle des jours de service font partie intégrante de la comptabilité.
-
-<sup>3</sup> Les indications portées dans le livret de service et sur le questionnaire pour l'allocation pour perte de gain doivent concorder avec celles figurant sur la liste des participants et du contrôle des jours de service.
-
-###### Art. 14 Attestation des jours de service selon le régime des allocations pour perte de gain
-
-<sup>1</sup> Les instructions de l'Office fédéral des assurances sociales aux comptables de l'armée et de la protection civile concernant l'attestation du nombre de jours de service accomplis, prévus par le régime des allocations pour perte de gain, sont applicables.
+###### Art. 14 \* …
 
 # 5 Domaine médical
 
@@ -164,9 +142,33 @@ RCV BO/Abl. 23/2006
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 10.05.2006 | 09.06.2006 | Acte législatif | première version | BO/Abl. 23/2006 |
+| 20.03.2024 | 01.01.2024 | Titre de l'acte législatif | modifié | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Préambule | modifié | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 1 al. 1 | modifié | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 2 al. 1, c) | modifié | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 3 al. 1 | modifié | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 3 al. 2 | modifié | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Titre 4 | abrogé | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 10 | abrogé | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 11 | abrogé | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 12 | abrogé | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 13 | abrogé | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 14 | abrogé | RO/AGS 2024-034 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 10.05.2006 | 09.06.2006 | première version | BO/Abl. 23/2006 |
+| Titre de l'acte législatif | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-034 |
+| Préambule | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-034 |
+| Art. 1 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-034 |
+| Art. 2 al. 1, c) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-034 |
+| Art. 3 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-034 |
+| Art. 3 al. 2 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-034 |
+| Titre 4 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-034 |
+| Art. 10 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-034 |
+| Art. 11 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-034 |
+| Art. 12 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-034 |
+| Art. 13 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-034 |
+| Art. 14 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-034 |
