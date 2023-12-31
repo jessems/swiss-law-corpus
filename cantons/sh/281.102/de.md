@@ -3,109 +3,94 @@ jurisdiction: "SH"
 number: "281.102"
 title: "Verordnung des Obergerichts über die Organisation des Betreibungsamts und seiner Regionalstellen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/74826/de"
+version: "2024-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/281.102/versions/1539/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14855"
-format: "pdf"
+format: "lexwork"
 ---
 
 281.102
 
-Verordnung
-des Obergerichts über die Organisation des
-Betreibungsamts und seiner Regionalstellen
+Verordnung des Obergerichts über die Organisation des Betreibungsamts und seiner Regionalstellen
+
 (VOBA)
-vom 2. Dezember 2016
+
+Vom 02.12.2016 (Stand 01.01.2024)
 
 Das Obergericht des Kantons Schaffhausen,
-gestützt auf Art. 78 Abs. 4 der Kantonsverfassung 1) und die Änderung vom 14. Juni 2016 der Verordnung über die Betreibungskreise
-vom 28. April 2009 2),
-verordnet:
-§1
-Das "Betreibungsamt Schaffhausen" ist das für den ganzen Kanton Bezeichnungen
-Schaffhausen zuständige Betreibungsamt. Es hat seinen Sitz in der
-Stadt Schaffhausen und bildet zusammen mit dem Konkursamt
-Schaffhausen eine Dienststelle mit der Bezeichnung "Betreibungsund Konkursamt Schaffhausen".
-2 Das Betreibungsamt Schaffhausen führt drei Regionalstellen in den
-folgenden Hauptorten:
-1. Regionalstelle Klettgau in Neunkirch
-2. Regionalstelle Reiat in Thayngen
-3. Regionalstelle Stein in Stein am Rhein
-1
 
-§2
-1 Die Regionalstellen Klettgau, Reiat und Stein führen als ZweigstelOrganisation
-len des Betreibungsamts Schaffhausen im Rahmen ihrer Zuständig- und Aufgaben
-keit gemäss § 3 dieser Verordnung selbständig betreibungsrechtliche Amtshandlungen durch und erteilen Betreibungsauskünfte.
-2 Das Betreibungsamt Schaffhausen ist verantwortlich für die Buchhaltung der Amtsgeschäfte des ganzen Betreibungskreises. Es kann
+gestützt auf Art. 78 Abs. 4 der Kantonsverfassung[^1] und die Änderung vom 14. Juni 2016 der Verordnung über die Betreibungskreise vom 28. April 2009[^2],
 
-Amtsblatt 2016, S. 2031
-Schaffhauser Rechtsbuch 1997
+beschliesst:
 
-1/2017
+###### § 1 Bezeichnungen
 
-1
+<sup>1</sup> Das «Betreibungsamt Schaffhausen» ist das für den ganzen Kanton Schaffhausen zuständige Betreibungsamt. Es hat seinen Sitz in der Stadt Schaffhausen und bildet zusammen mit dem Konkursamt Schaffhausen eine Dienststelle mit der Bezeichnung «Betreibungs- und Konkursamt Schaffhausen».
 
-281.102
+<sup>2</sup> Das Betreibungsamt Schaffhausen führt in Neunkirch die Regionalstelle Klettgau. \*
 
-V über Org. Betreibungsamt und Regionalstellen
+###### § 2 \* Organisation und Aufgaben
 
-die Führung der Buchhaltung der Regionalstellen an diese delegieren.
-3 Für die Geschäftsdatenverwaltung des ganzen Betreibungskreises
-besteht ein einheitliches IT-System. Zur Arbeitserfüllung oder zur Sicherstellung der Stellvertretung stehen dem Betreibungsamt Schaffhausen sowie den jeweiligen Regionalstellen die notwendigen Leseund Schreibrechte auf die Fall-Dokumentationen des ganzen Betreibungskreises zu.
-4 Die Leitung des Betreibungsamts Schaffhausen sorgt für eine einheitliche Praxis im ganzen Betreibungskreis. Sie legt in Zusammenarbeit mit den Regionalstellen die Arbeitsabläufe und die Zuständigkeiten im Detail fest. Dabei achtet sie auf effiziente Abläufe und gewährleistet ein breites Dienstleistungsangebot in den Regionen.
-§3
-Zuständigkeit
+<sup>1</sup> Die Regionalstelle Klettgau führt als Zweigstelle des Betreibungsamts Schaffhausen im Rahmen ihrer Zuständigkeit gemäss § 3 dieser Verordnung selbständig betreibungsrechtliche Amtshandlungen durch und erteilt Betreibungsauskünfte.
 
-1 Die Regionalstellen sind zuständig für ordentliche Betreibungen auf
-Pfändung und auf Konkurs von Schuldnerinnen und Schuldnern mit
-Wohnsitz oder Sitz in einer Gemeinde ihrer Region gemäss § 1 Abs.
-2 der Verordnung über die Betreibungskreise.
-2
-Für ordentliche Betreibungen von Schuldnerinnen und Schuldnern
-mit Wohnsitz oder Sitz in Schaffhausen, Bargen, Beringen, Buchberg, Merishausen, Neuhausen am Rheinfall und Rüdlingen ist die
-Abteilung Betreibungen in Schaffhausen zuständig.
-3
-Die Abteilung Betreibungen in Schaffhausen ist ausschliesslich zuständig für Betreibungen auf Sicherheitsleistung, Betreibungen auf
-Pfandverwertung, Wechselbetreibungen, Arreste, Retentionen, Eigentumsvorbehalte und Viehverschreibungen für den ganzen Kanton.
-4 Auszüge aus dem Betreibungsregister können Berechtigte beim
-Betreibungsamt Schaffhausen oder bei einer Regionalstelle einholen.
+<sup>2</sup> Das Betreibungsamt Schaffhausen ist verantwortlich für die Buchhaltung der Amtsgeschäfte des ganzen Betreibungskreises. Es kann die Führung der Buchhaltung der Regionalstelle an diese delegieren.
 
-§4
-Wahl der Betreibungsbeamtinnen und
--beamten
+<sup>3</sup> Für die Geschäftsdatenverwaltung des ganzen Betreibungskreises besteht ein einheitliches IT-System. Zur Arbeitserfüllung oder zur Sicherstellung der Stellvertretung stehen dem Betreibungsamt Schaffhausen sowie der Regionalstelle die notwendigen Lese- und Schreibrechte auf die Fall-Dokumentationen des ganzen Betreibungskreises zu.
 
-2
+<sup>4</sup> Die Leitung des Betreibungsamts Schaffhausen sorgt für eine einheitliche Praxis im ganzen Betreibungskreis. Sie legt in Zusammenarbeit mit der Regionalstelle die Arbeitsabläufe und die Zuständigkeiten im Detail fest. Dabei achtet sie auf effiziente Abläufe und gewährleistet ein breites Dienstleistungsangebot in der Region.
 
-1 Das Obergericht als Aufsichtsbehörde über das Schuldbetreibungs- und Konkurswesen wählt die Betreibungsbeamtinnen und beamten des Betreibungsamts Schaffhausen und der Regionalstellen sowie deren Stellvertretungen.
-2 Die Leitung des Betreibungs- und Konkursamts Schaffhausen, die
-Abteilungsleitung Betreibungen Schaffhausen sowie die Leitung einer Regionalstelle bedarf des eidgenössischen Fachausweises
-"Fachfrau/Fachmann Betreibung und Konkurs" oder einer gleichwertigen Ausbildung.
+###### § 3 Zuständigkeit
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Regionalstelle ist zuständig für ordentliche Betreibungen auf Pfändung und auf Konkurs von Schuldnerinnen und Schuldnern mit Wohnsitz oder Sitz in einer Gemeinde ihrer Region gemäss § 1 Abs. 2 der Verordnung über die Betreibungskreise. \*
 
-V über Org. Betreibungsamt und Regionalstellen
+<sup>2</sup> Für ordentliche Betreibungen von Schuldnerinnen und Schuldnern mit Wohnsitz in den übrigen Gemeinden ist die Abteilung Betreibungen in Schaffhausen zuständig. \*
 
-281.102
+<sup>3</sup> Die Abteilung Betreibungen in Schaffhausen ist ausschliesslich zuständig für Betreibungen auf Sicherheitsleistung, Betreibungen auf Pfandverwertung, Wechselbetreibungen, Arreste, Retentionen, Eigentumsvorbehalte und Viehverschreibungen für den ganzen Kanton.
 
-3 Von der Pflicht zum Erwerb eines Fähigkeitsausweises nach Absatz 2 befreit sind Mitarbeitende, die bis zum 31. Dezember 2016
-aufgrund der bis dahin geltenden Wählbarkeitsvoraussetzungen ein
-Betreibungsamt geführt haben.
+<sup>4</sup> Auszüge aus dem Betreibungsregister können Berechtigte beim Betreibungsamt Schaffhausen oder bei der Regionalstelle einholen. \*
 
-§5
-Diese Verordnung tritt am 1. Januar 2017 in Kraft.
-Inkrafttreten
-Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
-1
-2
+###### § 4 Wahl der Betreibungsbeamtinnen und ‑beamten
 
-Fussnoten:
-1) SHR 101.000.
-2) SHR 281.101.
-3) Amtsblatt 2016, S. 2031.
+<sup>1</sup> Das Obergericht als Aufsichtsbehörde über das Schuldbetreibungs- und Konkurswesen wählt die Betreibungsbeamtinnen und ‑beamten des Betreibungsamts Schaffhausen und der Regionalstellen sowie deren Stellvertretungen.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Die Amtsleitung des Betreibungs- und Konkursamts Schaffhausen, die Abteilungsleitung Betreibungen Schaffhausen sowie die Regionalstellenleitung bedarf des eidgenössischen Fachausweises «Fachfrau / Fachmann Betreibung und Konkurs» oder einer gleichwertigen Ausbildung. \*
 
-1/2017
+<sup>3</sup> … \*
 
-3
+###### § 5 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2017 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2016, S. 2031
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 02.12.2016 | 01.01.2017 | Erlass | Erstfassung | Abl. 2016, S. 2031 |
+| 05.12.2023 | 01.01.2024 | § 1 Abs. 2 | geändert | Abl. 2023, S. 2127 |
+| 05.12.2023 | 01.01.2024 | § 2 | totalrevidiert | Abl. 2023, S. 2127 |
+| 05.12.2023 | 01.01.2024 | § 3 Abs. 1 | geändert | Abl. 2023, S. 2127 |
+| 05.12.2023 | 01.01.2024 | § 3 Abs. 2 | geändert | Abl. 2023, S. 2127 |
+| 05.12.2023 | 01.01.2024 | § 3 Abs. 4 | geändert | Abl. 2023, S. 2127 |
+| 05.12.2023 | 01.01.2024 | § 4 Abs. 2 | geändert | Abl. 2023, S. 2127 |
+| 05.12.2023 | 01.01.2024 | § 4 Abs. 3 | aufgehoben | Abl. 2023, S. 2127 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.12.2016 | 01.01.2017 | Erstfassung | Abl. 2016, S. 2031 |
+| § 1 Abs. 2 | 05.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2127 |
+| § 2 | 05.12.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 2127 |
+| § 3 Abs. 1 | 05.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2127 |
+| § 3 Abs. 2 | 05.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2127 |
+| § 3 Abs. 4 | 05.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2127 |
+| § 4 Abs. 2 | 05.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2127 |
+| § 4 Abs. 3 | 05.12.2023 | 01.01.2024 | aufgehoben | Abl. 2023, S. 2127 |
+
+[^1]: SHR 101.000.
+[^2]: SHR 281.101.
+[^3]: Amtsblatt 2016, S. 2031.
