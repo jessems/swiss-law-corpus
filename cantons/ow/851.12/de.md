@@ -1,19 +1,19 @@
 ---
 jurisdiction: "OW"
 number: "851.12"
-title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2023"
+title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2024"
 lang: "de"
-version: "2023-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/851.12/versions/1804/show_as_json"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.12/versions/1858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13784"
 format: "lexwork"
 ---
 
 851.12
 
-Kantonsratsbeschluss<br>über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2023
+Kantonsratsbeschluss<br>über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2024
 
-vom 16.03.2023 (Stand 01.01.2023)
+vom 14.03.2023 (Stand 01.01.2024)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -25,25 +25,25 @@ beschliesst:
 
 ###### Ziff. 1
 
-<sup>1</sup> Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum Krankenversicherungsgesetz beträgt für 2023 bis Fr. 35 000.– anrechenbares Einkommen 10,00 Prozent, danach steigt der Selbstbehalt pro Fr. 100.– anrechenbares Einkommen um je 0,01 Prozent.
+<sup>1</sup> Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum Krankenversicherungsgesetz beträgt für 2024 bis Fr. 35 000.– anrechenbares Einkommen 10,00 Prozent, danach steigt der Selbstbehalt pro Fr. 100.– anrechenbares Einkommen um je 0,01 Prozent.
 
 ###### Ziff. 2
 
 <sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-OGS 2023, 10
+OGS 2024, 3
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 16.03.2023 | 01.01.2023 | Erlass | Erstfassung | OGS 2023, 10 |
+| 14.03.2023 | 01.01.2024 | Erlass | Erstfassung | OGS 2024, 3 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 16.03.2023 | 01.01.2023 | Erstfassung | OGS 2023, 10 |
+| Erlass | 14.03.2023 | 01.01.2024 | Erstfassung | OGS 2024, 3 |
 
 [^1]: GDB 101.0
 [^2]: GDB 851.1
