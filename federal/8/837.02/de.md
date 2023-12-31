@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die obligatorische Arbeitslosenversicherung <br>und die Inso
 
 (Arbeitslosenversicherungsverordnung, AVIV)
 
-vom 31. August 1983 (Stand am 1. September 2023)
+vom 31. August 1983 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -184,21 +184,21 @@ Die für die berufliche Vorsorge verwendeten Beträge werden von den zu berücks
 
 <sup>1</sup> Wird eine für einen bestimmten Zeitraum in Monatsraten auszurichtende freiwillige Leistung vereinbart, so wird von der Summe dieser monatlichen Leistungen der Jahreshöchstbetrag nach Artikel 3 Absatz 2 AVIG abgezogen und das Ergebnis durch die vereinbarte Anzahl Monate geteilt. Der sich daraus ergebende Betrag wird von der Arbeitslosenentschädigung abgezogen.
 
-<sup>2</sup> Wurde kein Zeitraum festgelegt, so erfolgt die Berechnung nach Absatz 1 auf Grund der Anzahl Monate bis zum Erreichen des ordentlichen AHV-Rentenalters.
+<sup>2</sup> Wurde kein Zeitraum festgelegt, so erfolgt die Berechnung nach Absatz 1 aufgrund der Anzahl Monate bis zum Erreichen des Referenzalters nach Artikel 21 Absatz 1 des Bundesgesetzes vom 20. Dezember 1946[^35] über die Alters- und Hinterlassenenversicherung (AHVG).[^36]
 
-###### Art. 10e[^35] Rahmenfrist für den Leistungsbezug (Art. 11 Abs. 1 AVIG)
+###### Art. 10e[^37] Rahmenfrist für den Leistungsbezug (Art. 11 Abs. 1 AVIG)
 
 Die Rahmenfrist für den Leistungsbezug der versicherten Person, die freiwillige Leistungen des Arbeitgebers bezogen hat, beginnt mit dem ersten Tag, für den der Arbeitsausfall anrechenbar ist und alle Voraussetzungen für den Anspruch auf Arbeitslosenentschädigung erfüllt sind (Art. 9 Abs. 2 AVIG).
 
-###### Art. 10f[^36] Zeiten, die den Beitragszeiten gleichgestellt sind (Art. 11a Abs. 2 und 13 AVIG)
+###### Art. 10f[^38] Zeiten, die den Beitragszeiten gleichgestellt sind (Art. 11a Abs. 2 und 13 AVIG)
 
 Die Zeiten, während denen der Arbeitsausfall wegen berücksichtigter freiwilliger Leistungen nicht anrechenbar ist, gelten als Beitragszeiten. Die nicht berücksichtigten freiwilligen Leistungen ergeben keine Beitragszeit.
 
-###### Art. 10g[^37] Versicherter Verdienst (Art. 11a Abs. 2 und Art. 23 Abs. 1 AVIG)
+###### Art. 10g[^39] Versicherter Verdienst (Art. 11a Abs. 2 und Art. 23 Abs. 1 AVIG)
 
 Die berücksichtigten freiwilligen Leistungen werden in die Berechnung des versicherten Verdienstes nach Artikel 37 mit einbezogen. Übt die versicherte Person während der Frist nach Artikel 10*c* eine Erwerbstätigkeit aus, so wird der versicherte Verdienst, soweit dies zu ihren Gunsten ist, auf der Grundlage des mit dieser Tätigkeit erzielten Verdienstes berechnet.
 
-###### Art. 10h[^38] Anrechenbarer Arbeitsausfall bei vorzeitiger Auflösung <br>des Arbeitsverhältnisses im gegenseitigen Einvernehmen (Art. 11 Abs. 3 und 11a AVIG)
+###### Art. 10h[^40] Anrechenbarer Arbeitsausfall bei vorzeitiger Auflösung <br>des Arbeitsverhältnisses im gegenseitigen Einvernehmen (Art. 11 Abs. 3 und 11a AVIG)
 
 <sup>1</sup> Wird das Arbeitsverhältnis im gegenseitigen Einvernehmen vorzeitig aufgelöst, so wird der versicherten Person während der Zeit, die der Kündigungsfrist oder der Frist des befristeten Arbeitsvertrags entspricht, so lange kein Arbeitsausfall angerechnet, wie die Leistungen des Arbeitgebers den Einkommensverlust während dieser Zeit decken.
 
@@ -214,22 +214,11 @@ Die berücksichtigten freiwilligen Leistungen werden in die Berechnung des versi
 
 <sup>4</sup> Die Beitragszeit von Teilzeitbeschäftigten wird nach den gleichen Regeln ermittelt wie bei Arbeitnehmern mit Vollzeitbeschäftigung. Übt der Versicherte gleichzeitig mehrere Teilzeitbeschäftigungen aus, so wird die Beitragszeit nur einmal gezählt.
 
-<sup>5</sup> …[^39]
+<sup>5</sup> …[^41]
 
-###### Art. 11a–11b[^40]
+###### Art. 11a–11b[^42]
 
-###### Art. 12 Beitragszeit vorzeitig pensionierter Versicherter (Art. 13 Abs. 3 AVIG)
-
-<sup>1</sup> Versicherten, die vor Erreichung des Rentenalters der AHV pensioniert worden sind, wird nur jene beitragspflichtige Beschäftigung als Beitragszeit angerechnet, die sie nach der Pensionierung ausgeübt haben.
-
-<sup>2</sup>
-
-Absatz 1 gilt nicht, wenn der Versicherte:
-
-- a. aus wirtschaftlichen Gründen oder aufgrund von zwingenden Regelungen im Rahmen der beruflichen Vorsorge vorzeitig pensioniert wurde und
-- b.[^41] einen Anspruch auf Altersleistungen erwirbt, der geringer ist als die Entschädigung, die ihm nach Artikel 22 AVIG zustünde.[^42]
-
-<sup>3</sup> Als Altersleistungen gelten Leistungen der obligatorischen und weitergehenden beruflichen Vorsorge sowie Altersleistungen einer ausländischen obligatorischen oder freiwilligen Altersversicherung, unabhängig davon, ob es sich um eine ordentliche Altersleistung oder um eine Vorruhestandsleistung handelt.[^43]
+###### Art. 12[^43]
 
 ###### Art. 12a[^44] Beitragszeit in Berufen mit häufig wechselnden oder befristeten <br>Anstellungen (Art. 13 Abs. 4 und 5 AVIG)
 
@@ -439,9 +428,9 @@ Zur Geltendmachung ihres Anspruchs für die weiteren Kontrollperioden legt die v
 
 Der Versicherte hat Anspruch auf einen angemessenen Vorschuss für kontrollierte Tage, wenn er seine Anspruchsberechtigung glaubhaft macht.
 
-###### Art. 32[^96] Entschädigung vorzeitig pensionierter Versicherter (Art. 18c Abs. 1 und 22 AVIG)<sup>[^97]</sup>
+###### Art. 32[^96] Altersleistungen der beruflichen Vorsorge
 
-Als Altersleistungen gelten Leistungen der obligatorischen und weitergehenden beruflichen Vorsorge, auf die bei Erreichen der reglementarischen Altersgrenze für die vorzeitige Pensionierung ein Anspruch erworben wurde.
+Als Altersleistungen der beruflichen Vorsorge, die von der Arbeitslosenentschädigung abzuziehen sind, gelten Leistungen der obligatorischen und der überobligatorischen beruflichen Vorsorge, die der versicherten Person vor Erreichen des Referenzalters nach Artikel 21 Absatz 1 AHVG[^97] ausbezahlt werden.
 
 ###### Art. 33[^98] Taggeldansatz (Art. 22 Abs. 2 und 3 AVIG)<sup>[^99]</sup>
 
@@ -570,27 +559,27 @@ Wird das Arbeitsverhältnis innerhalb eines Jahres zwischen den gleichen Parteie
 
 <sup>5</sup> Das Einkommen aus selbstständiger Erwerbstätigkeit wird in derjenigen Kontrollperiode angerechnet, in der die Arbeitsleistung erbracht worden ist. Das anrechenbare Einkommen wird ermittelt, indem vom Bruttoeinkommen die nachgewiesenen Material- und Warenkosten abgezogen werden und der verbleibende Betrag um 20 Prozent als Pauschale für die übrigen berufsbedingten Auslagen gekürzt wird.[^139]
 
-###### Art. 41b[^140] Rahmenfrist und Anzahl Taggelder für kurz vor dem Rentenalter stehende Versicherte (Art. 27 Abs. 3 AVIG)
+###### Art. 41b[^140] Rahmenfrist und Anzahl Taggelder für kurz vor dem Erreichen des Referenzalters stehende Versicherte (Art. 27 Abs. 3 AVIG)[^141]
 
-<sup>1</sup> Versicherte, denen innerhalb der letzten vier Jahre vor Erreichen des ordentlichen AHV-Rentenalters aufgrund von Artikel 13 AVIG eine Rahmenfrist für den Leistungsbezug eröffnet wird, haben Anspruch auf zusätzliche 120 Taggelder.
+<sup>1</sup> Versicherte, denen innerhalb der letzten vier Jahre vor Erreichen des Referenzalters nach Artikel 21 Absatz 1 AHVG[^142] aufgrund von Artikel 13 AVIG eine Rahmenfrist für den Leistungsbezug eröffnet wird, haben Anspruch auf zusätzliche 120 Taggelder.[^143]
 
 <sup>2</sup> Die Rahmenfrist für den Leistungsbezug wird bis zum Ende des der Ausrichtung der AHV-Rente vorangehenden Monats verlängert.
 
 <sup>3</sup> Ist der Taggeldhöchstanspruch ausgeschöpft, so wird eine neue Rahmenfrist für den Leistungsbezug eröffnet, wenn die Voraussetzungen dafür erfüllt sind.
 
-###### Art. 41c[^141]
+###### Art. 41c[^144]
 
-###### Art. 42[^142] Taggeldanspruch bei vorübergehender Arbeitsunfähigkeit (Art. 28 AVIG)
+###### Art. 42[^145] Taggeldanspruch bei vorübergehender Arbeitsunfähigkeit (Art. 28 AVIG)
 
-<sup>1</sup> Versicherte, die vorübergehend ganz oder teilweise arbeitsunfähig sind und ihren Taggeldanspruch geltend machen wollen, müssen ihre Arbeitsunfähigkeit innert einer Woche nach deren Beginn dem regionalen Arbeitsvermittlungszentrum (RAV) melden.[^143]
+<sup>1</sup> Versicherte, die vorübergehend ganz oder teilweise arbeitsunfähig sind und ihren Taggeldanspruch geltend machen wollen, müssen ihre Arbeitsunfähigkeit innert einer Woche nach deren Beginn dem regionalen Arbeitsvermittlungszentrum (RAV) melden.[^146]
 
 <sup>2</sup> Meldet die versicherte Person ihre Arbeitsunfähigkeit ohne entschuldbaren Grund nach Ablauf dieser Frist und hat sie die Arbeitsunfähigkeit auch nicht auf dem Formular «Angaben der versicherten Person» angegeben, so hat sie keinen Taggeldanspruch für die Tage der Arbeitsunfähigkeit vor der Meldung.
 
-###### Art. 43[^144]
+###### Art. 43[^147]
 
 ### 4. Abschnitt: Einstellung in der Anspruchsberechtigung
 
-###### Art. 44[^145] Selbstverschuldete Arbeitslosigkeit[^146] (Art. 30 Abs. 1 Bst. a AVIG)<sup>[^147]</sup>
+###### Art. 44[^148] Selbstverschuldete Arbeitslosigkeit[^149] (Art. 30 Abs. 1 Bst. a AVIG)<sup>[^150]</sup>
 
 <sup>1</sup>
 
@@ -601,9 +590,9 @@ Die Arbeitslosigkeit gilt insbesondere dann als selbstverschuldet, wenn der Vers
 - c. ein Arbeitsverhältnis von voraussichtlich längerer Dauer von sich aus aufgelöst hat und ein anderes eingegangen ist, von dem er wusste oder hätte wissen müssen, dass es nur kurzfristig sein wird, es sei denn, dass ihm das Verbleiben an der vorherigen Arbeitsstelle nicht zugemutet werden konnte;
 - d. eine unbefristete zumutbare Stelle nicht angenommen hat und stattdessen ein Arbeitsverhältnis eingegangen ist, von dem er wusste oder hätte wissen müssen, dass es nur kurzfristig sein wird.
 
-<sup>2</sup> …[^148]
+<sup>2</sup> …[^151]
 
-###### Art. 45[^149] Beginn der Einstellungsfrist und Dauer der Einstellung (Art. 30 Abs. 3 und 3<sup>bis</sup> AVIG)
+###### Art. 45[^152] Beginn der Einstellungsfrist und Dauer der Einstellung (Art. 30 Abs. 3 und 3<sup>bis</sup> AVIG)
 
 <sup>1</sup>
 
@@ -633,7 +622,7 @@ Ein schweres Verschulden liegt vor, wenn die versicherte Person ohne entschuldba
 
 ## Zweites Kapitel: Kurzarbeitsentschädigung
 
-###### Art. 46[^150] Normale und verkürzte Arbeitszeit (Art. 31 Abs. 1 und 35 Abs. 1 AVIG)
+###### Art. 46[^153] Normale und verkürzte Arbeitszeit (Art. 31 Abs. 1 und 35 Abs. 1 AVIG)
 
 <sup>1</sup> Als normale Arbeitszeit gilt die vertragliche Arbeitszeit des Arbeitnehmers, jedoch höchstens die ortsübliche Arbeitszeit im betreffenden Wirtschaftszweig. Für Arbeitnehmer mit flexiblem Arbeitszeitsystem gilt die vertraglich vereinbarte jahresdurchschnittliche Arbeitszeit als normale Arbeitszeit.
 
@@ -645,9 +634,9 @@ Ein schweres Verschulden liegt vor, wenn die versicherte Person ohne entschuldba
 
 <sup>5</sup> Während der Rahmenfrist für den Leistungsbezug werden alle von den einzelnen Arbeitnehmern bis zum Zeitpunkt eines erneuten Arbeitsausfalles geleisteten Mehrstunden von ihren Arbeitsausfällen abgezogen, jedoch längstens aus den letzten zwölf Monaten.
 
-###### Art. 46a[^151]
+###### Art. 46a[^154]
 
-###### Art. 46b[^152] Kontrollierbarkeit des Arbeitsausfalles (Art. 31 Abs. 3 Bst. a AVIG)
+###### Art. 46b[^155] Kontrollierbarkeit des Arbeitsausfalles (Art. 31 Abs. 3 Bst. a AVIG)
 
 <sup>1</sup> Die genügende Kontrollierbarkeit des Arbeitsausfalles setzt eine betriebliche Arbeitszeitkontrolle voraus.
 
@@ -672,7 +661,7 @@ Die kantonale Amtsstelle darf ihre Einwilligung nur geben, wenn die Weiterbildun
 
 <sup>2</sup> Der Arbeitsausfall eines Heimarbeitnehmers ist nur anrechenbar, soweit der Heimarbeitslohn einer Abrechnungsperiode 20 Prozent oder mehr unter dem Durchschnittslohn liegt, den der Heimarbeitnehmer vor der ersten Abrechnungsperiode, höchstens aber in den letzten zwölf Monaten zuvor erzielt hat.
 
-###### Art. 48a[^153] Mindestausfall von 10 Prozent der Arbeitsstunden (Art. 32 Abs. 1 Bst. b AVIG)
+###### Art. 48a[^156] Mindestausfall von 10 Prozent der Arbeitsstunden (Art. 32 Abs. 1 Bst. b AVIG)
 
 <sup>1</sup> Fällt die Einführung von Kurzarbeit nicht auf den Beginn einer Abrechnungsperiode und wurde in der vorausgegangenen Abrechnungsperiode keine Kurzarbeit geleistet, so berechnet sich der Mindestausfall von 10 Prozent auf den normalen Arbeitsstunden seit Beginn der Kurzarbeit.
 
@@ -680,7 +669,7 @@ Die kantonale Amtsstelle darf ihre Einwilligung nur geben, wenn die Weiterbildun
 
 <sup>3</sup> Abrechnungsperioden, in denen im Sinne der Absätze 1 und 2 nur teilweise verkürzt gearbeitet wird, werden zur Bestimmung des Höchstanspruches (Art. 35 AVIG) voll angerechnet.
 
-###### Art. 48b[^154] Betriebsanalyse (Art. 31 Abs. 1<sup>bis</sup> und 83 Abs. 1 Bst. s AVIG)
+###### Art. 48b[^157] Betriebsanalyse (Art. 31 Abs. 1<sup>bis</sup> und 83 Abs. 1 Bst. s AVIG)
 
 <sup>1</sup> Hat die kantonale Amtsstelle begründete Zweifel daran, dass die Kurzarbeit vorübergehend ist und der Erhaltung der Arbeitsplätze dient (Art. 31 Abs. 1 Bst. d AVIG), so kann sie die Ausgleichsstelle ersuchen, Dritte mit der Betriebsanalyse zu beauftragen.
 
@@ -690,13 +679,13 @@ Die kantonale Amtsstelle darf ihre Einwilligung nur geben, wenn die Weiterbildun
 
 Als voller Arbeitstag gilt der fünfte Teil der normalen wöchentlichen Arbeitszeit des Arbeitnehmers (Art. 46).
 
-###### Art. 50[^155] Karenzzeit (Art. 32 Abs. 2 AVIG)
+###### Art. 50[^158] Karenzzeit (Art. 32 Abs. 2 AVIG)
 
 <sup>1</sup> Die Karenzzeit wird bestimmt, indem die Abrechnungsperioden zusammengezählt werden, für die eine Kurzarbeits- oder Schlechtwetterentschädigung bezogen wurde.
 
-<sup>2</sup> Vom anrechenbaren Arbeitsausfall wird für jede Abrechnungsperiode eine Karenzzeit von einem Tag abgezogen.[^156]
+<sup>2</sup> Vom anrechenbaren Arbeitsausfall wird für jede Abrechnungsperiode eine Karenzzeit von einem Tag abgezogen.[^159]
 
-<sup>3</sup> …[^157]
+<sup>3</sup> …[^160]
 
 ###### Art. 51 Arbeitsausfälle wegen behördlicher Massnahmen und anderer <br>nicht vom Arbeitgeber zu vertretender Umstände (Art. 32 Abs. 3 AVIG)
 
@@ -716,7 +705,7 @@ Der Arbeitsausfall ist insbesondere anrechenbar, wenn er verursacht wird durch:
 
 <sup>4</sup> Der Arbeitsausfall wegen eines Schadenereignisses ist nicht anrechenbar, solange er durch eine private Versicherung gedeckt ist. Hat sich der Arbeitgeber gegen einen solchen Arbeitsausfall nicht versichert, obwohl dies möglich gewesen wäre, so ist der Arbeitsausfall frühestens nach Ablauf der für das einzelne Arbeitsverhältnis geltenden Kündigungsfrist anrechenbar.
 
-###### Art. 51a[^158] Arbeitsausfälle infolge wetterbedingter Kundenausfälle (Art. 32 Abs. 3 AVIG)
+###### Art. 51a[^161] Arbeitsausfälle infolge wetterbedingter Kundenausfälle (Art. 32 Abs. 3 AVIG)
 
 <sup>1</sup> Ein Arbeitsausfall ist anrechenbar, wenn er auf einen ungewöhnlichen Wetterverlauf zurückzuführen ist, der den Betrieb stilllegt oder erheblich einschränkt.
 
@@ -747,6 +736,12 @@ Eine Betriebsabteilung ist einem Betrieb gleichgestellt, wenn sie eine mit eigen
 
 <sup>2</sup> Gibt es in einem Betrieb unterschiedliche Lohnperioden, so werden für die Kurzarbeitsentschädigung die entsprechenden Abrechnungsperioden von einem Monat oder vier Wochen angewendet.
 
+###### Art. 53a[^162] Bewilligung für Berufsbildnerinnen und Berufsbildner (Art. 32 Abs. 6 AVIG)
+
+<sup>1</sup> Ein Arbeitgeber, der eine Bewilligung nach Artikel 32 Absatz 6 AVIG erhalten will, muss diese innerhalb der in Artikel 36 Absatz 1 AVIG vorgesehenen Frist bei der zuständigen kantonalen Amtsstelle beantragen, bevor die Ausbildung der Lernenden während der Stunden, die als anrechenbarer Arbeitsausfall gelten, fortgesetzt werden kann.
+
+<sup>2</sup> Muss die Voranmeldung von Kurzarbeit gemäss Artikel 36 Absatz 1 letzter Satz AVIG erneuert werden, so ist ein neuer Bewilligungsantrag zu stellen.
+
 ###### Art. 54 Anrechenbarer Arbeitsausfall bei Kurzarbeit vor oder nach <br>Feiertagen oder Betriebsferien (Art. 33 Abs. 1 Bst. c AVIG)
 
 <sup>1</sup> Der Arbeitsausfall ist nicht anrechenbar
@@ -754,9 +749,9 @@ Eine Betriebsabteilung ist einem Betrieb gleichgestellt, wenn sie eine mit eigen
 - a. an den zwei Arbeitstagen unmittelbar vor und nach Feiertagen, die nicht auf einen Samstag oder Sonntag fallen;
 - b. an den fünf Arbeitstagen unmittelbar vor und nach Betriebsferien.
 
-<sup>2</sup> Die Ausgleichsstelle der Arbeitslosenversicherung kann in Fällen nach Absatz 1 Buchstabe b auf Gesuch des Arbeitgebers Ausnahmen gewähren, wenn nach den besonderen Umständen ein Missbrauch ausgeschlossen werden kann. Der Arbeitgeber muss das Gesuch an die kantonale Amtsstelle richten; diese leitet es zusammen mit ihrer Stellungnahme an die Ausgleichsstelle der Arbeitslosenversicherung weiter.[^159]
+<sup>2</sup> Die Ausgleichsstelle der Arbeitslosenversicherung kann in Fällen nach Absatz 1 Buchstabe b auf Gesuch des Arbeitgebers Ausnahmen gewähren, wenn nach den besonderen Umständen ein Missbrauch ausgeschlossen werden kann. Der Arbeitgeber muss das Gesuch an die kantonale Amtsstelle richten; diese leitet es zusammen mit ihrer Stellungnahme an die Ausgleichsstelle der Arbeitslosenversicherung weiter.[^163]
 
-###### Art. 54a[^160] Saisonale Beschäftigungsschwankungen (Art. 33 Abs. 1 Bst. b und 3 AVIG)
+###### Art. 54a[^164] Saisonale Beschäftigungsschwankungen (Art. 33 Abs. 1 Bst. b und 3 AVIG)
 
 Beschäftigungsschwankungen gelten als saisonal, wenn der Arbeitsausfall nicht höher ist als der durchschnittliche Arbeitsausfall derselben Periode aus den beiden Vorjahren.
 
@@ -770,19 +765,19 @@ Die Kurzarbeitsentschädigung für Heimarbeitnehmer bemisst sich nach dem Durchs
 
 <sup>2</sup> Bei hundertprozentiger Kurzarbeit bemisst sich die Kurzarbeitsentschädigung nach dem für die Zeit nach der Einarbeitung vertraglich vereinbarten Lohn.
 
-###### Art. 57[^161] Bemessungsgrundlagen bei erheblich schwankendem Lohn (Art. 34 Abs. 3 AVIG)
+###### Art. 57[^165] Bemessungsgrundlagen bei erheblich schwankendem Lohn (Art. 34 Abs. 3 AVIG)
 
 Weicht der Lohn im letzten Beitragsmonat um mindestens 10 Prozent vom Durchschnittslohn der letzten zwölf Monate ab, so bemisst sich die Kurzarbeitsentschädigung aufgrund dieses Durchschnittslohnes.
 
-###### Art. 57a[^162] Begrenzung des anrechenbaren Arbeitsausfalles (Art. 35 Abs. 1<sup>bis</sup> AVIG)
+###### Art. 57a[^166] Begrenzung des anrechenbaren Arbeitsausfalles (Art. 35 Abs. 1<sup>bis</sup> AVIG)
 
 <sup>1</sup> Überschreitet der Arbeitsausfall innerhalb der Rahmenfrist während mehr als vier zusammenhängenden oder einzelnen Abrechnungsperioden 85 Prozent der normalen betrieblichen Arbeitszeit, besteht nur für die vier ersten Abrechnungsperioden ein Anspruch auf Kurzarbeitsentschädigung.
 
 <sup>2</sup> Die normale betriebliche Arbeitszeit bestimmt sich nach Artikel 46.
 
-###### Art. 57b[^163]
+###### Art. 57b[^167]
 
-###### Art. 58[^164] Voranmeldefrist (Art. 36 Abs. 1 AVIG)
+###### Art. 58[^168] Voranmeldefrist (Art. 36 Abs. 1 AVIG)
 
 <sup>1</sup> Die Voranmeldefrist für Kurzarbeit beträgt ausnahmsweise drei Tage, wenn der Arbeitgeber nachweist, dass die Kurzarbeit wegen plötzlich eingetretener Umstände, die nicht voraussehbar waren, eingeführt werden muss.
 
@@ -794,7 +789,7 @@ Weicht der Lohn im letzten Beitragsmonat um mindestens 10 Prozent vom Durchschni
 
 <sup>5</sup> Bei Arbeitsausfällen infolge von wetterbedingten Kundenausfällen gilt Artikel 69 Absätze 1 und 2.
 
-###### Art. 59 Einzureichende Unterlagen (Art 36 Abs. 2, 3 und 5 AVIG)[^165]
+###### Art. 59 Einzureichende Unterlagen (Art 36 Abs. 2, 3 und 5 AVIG)[^169]
 
 <sup>1</sup>
 
@@ -804,7 +799,7 @@ Zur Voranmeldung der Kurzarbeit muss der Arbeitgeber nebst den Angaben nach Arti
 - b. die Zahl der Arbeitnehmer, deren Arbeitsverhältnis gekündigt oder für welche die Kündigung vorgesehen ist;
 - c. alle weiteren von der kantonalen Amtsstelle verlangten Unterlagen.
 
-<sup>2</sup> Der Arbeitgeber muss der kantonalen Amtsstelle die Kurzarbeit mit dem Formular der Ausgleichsstelle der Arbeitslosenversicherung melden.[^166]
+<sup>2</sup> Der Arbeitgeber muss der kantonalen Amtsstelle die Kurzarbeit mit dem Formular der Ausgleichsstelle der Arbeitslosenversicherung melden.[^170]
 
 <sup>3</sup> Die Ausgleichsstelle der Arbeitslosenversicherung kann ein vereinfachtes Verfahren für den Fall vorsehen, dass ein Betrieb während der Zweijahresfrist (Art. 35 Abs. 1 AVIG) unter gleich bleibenden Umständen mehrmals Kurzarbeit anmeldet.
 
@@ -823,23 +818,23 @@ Hat der Arbeitgeber die Kurzarbeit angemeldet und eine Kasse bezeichnet, so darf
 
 <sup>4</sup> Die Ausgleichsstelle der Arbeitslosenversicherung kann einen Kassenwechsel bewilligen, wenn der Arbeitgeber nachweist, dass die bisherige Kasse nicht in der Lage ist, den Entschädigungsfall ordnungsgemäss abzuwickeln, oder dass sie bei der Erledigung eines früheren Entschädigungsfalles schwerwiegende Fehler begangen hat.
 
-<sup>5</sup> Bei einem Kassenwechsel erhält die neue Arbeitslosenkasse Zugriffsrechte auf die Daten des entsprechenden Versichertenfalls sinngemäss nach Artikel 28 Absatz 3.[^167]
+<sup>5</sup> Bei einem Kassenwechsel erhält die neue Arbeitslosenkasse Zugriffsrechte auf die Daten des entsprechenden Versichertenfalls sinngemäss nach Artikel 28 Absatz 3.[^171]
 
 ###### Art. 61 Geltendmachung des Anspruchs (Art. 38 Abs. 1 AVIG)
 
 Die Frist für die Geltendmachung des Entschädigungsanspruchs beginnt mit dem ersten Tag nach der Abrechnungsperiode.
 
-###### Art. 61a[^168] Vergütung der Arbeitgeberbeiträge (Art. 39 Abs. 2 AVIG)
+###### Art. 61a[^172] Vergütung der Arbeitgeberbeiträge (Art. 39 Abs. 2 AVIG)
 
 Die auf die Ausfallzeiten entfallenden Arbeitgeberbeiträge an die AHV/IV/ EO/<br>ALV werden dem Arbeitgeber zusammen mit der Kurzarbeitsentschädigung ausgerichtet.
 
-###### Art. 62[^169]
+###### Art. 62[^173]
 
 ###### Art. 63 Anrechnung von Einkommen aus Zwischenbeschäftigung (Art. 41 Abs. 4 AVIG)
 
 Die Kurzarbeitsentschädigung wird gekürzt, soweit sie zusammen mit dem durch Zwischenbeschäftigung erzielten Einkommen den anrechenbaren Verdienstausfall übersteigt.
 
-###### Art. 64[^170]
+###### Art. 64[^174]
 
 ## Drittes Kapitel: Schlechtwetterentschädigung
 
@@ -853,23 +848,23 @@ Schlechtwetterentschädigung kann in den folgenden Erwerbszweigen ausgerichtet w
 - b. Sand- und Kiesgewinnung;
 - c. Geleise- und Freileitungsbau;
 - d. Landschaftsgartenbau;
-- e.[^171] Waldwirtschaft, Baumschulen und Torfabbau, soweit sie nicht Nebenzweig eines landwirtschaftlichen Betriebes sind;
+- e.[^175] Waldwirtschaft, Baumschulen und Torfabbau, soweit sie nicht Nebenzweig eines landwirtschaftlichen Betriebes sind;
 - f. Ausbeutung von Lehmgruben sowie Ziegelei;
 - g. Berufsfischerei;
-- [tab] h.[^172] Transportgewerbe, soweit Fahrzeuge ausschliesslich für den Transport von Aushub oder Baumaterial von und zu Baustellen oder für den Abtransport von Sand oder Kies von der Abbaustelle verwendet werden;
-- i.[^173] Sägerei.
+- [tab] h.[^176] Transportgewerbe, soweit Fahrzeuge ausschliesslich für den Transport von Aushub oder Baumaterial von und zu Baustellen oder für den Abtransport von Sand oder Kies von der Abbaustelle verwendet werden;
+- i.[^177] Sägerei.
 
-<sup>2</sup> …[^174]
+<sup>2</sup> …[^178]
 
-<sup>3</sup> Ausserdem können die Arbeitnehmer reiner Reb-, Pflanzen-, Obst- und Gemüsebaubetriebe entschädigt werden, wenn die normalerweise anfallenden Arbeiten wegen aussergewöhnlicher Trockenheit oder Nässe nicht verrichtet werden können.[^175]
+<sup>3</sup> Ausserdem können die Arbeitnehmer reiner Reb-, Pflanzen-, Obst- und Gemüsebaubetriebe entschädigt werden, wenn die normalerweise anfallenden Arbeiten wegen aussergewöhnlicher Trockenheit oder Nässe nicht verrichtet werden können.[^179]
 
 ###### Art. 66 Anrechenbarer Arbeitsausfall (Art. 43 Abs. 2 AVIG)
 
-<sup>1</sup> Der Arbeitsausfall zählt als halber Tag, wenn er einen Vor- oder Nachmittag oder mindestens 50 Prozent, aber weniger als 100 Prozent eines vollen Arbeitstages ausmacht.[^176]
+<sup>1</sup> Der Arbeitsausfall zählt als halber Tag, wenn er einen Vor- oder Nachmittag oder mindestens 50 Prozent, aber weniger als 100 Prozent eines vollen Arbeitstages ausmacht.[^180]
 
-<sup>2</sup> …[^177]
+<sup>2</sup> …[^181]
 
-###### Art. 66a[^178] Normale und verkürzte Arbeitszeit (Art. 42 Abs. 1 und 44a Abs. 1 AVIG)
+###### Art. 66a[^182] Normale und verkürzte Arbeitszeit (Art. 42 Abs. 1 und 44a Abs. 1 AVIG)
 
 <sup>1</sup> Als normale Arbeitszeit gilt die vertragliche Arbeitszeit des Arbeitnehmers, jedoch höchstens die ortsübliche Arbeitszeit im betreffenden Wirtschaftszweig. Für Arbeitnehmer mit flexiblem Arbeitszeitsystem gilt die vertraglich vereinbarte jahresdurchschnittliche Arbeitszeit als normale Arbeitszeit.
 
@@ -885,7 +880,7 @@ Schlechtwetterentschädigung kann in den folgenden Erwerbszweigen ausgerichtet w
 
 Als voller Arbeitstag gilt der fünfte Teil der normalen wöchentlichen Arbeitszeit des Arbeitnehmers (Art. 46).
 
-###### Art. 67a[^179] Karenzzeit (Art. 43 Abs. 3 AVIG)
+###### Art. 67a[^183] Karenzzeit (Art. 43 Abs. 3 AVIG)
 
 <sup>1</sup> Die Karenzzeit wird bestimmt, indem die Abrechnungsperioden zusammengezählt werden, für die eine Kurzarbeits- oder Schlechtwetterentschädigung bezogen wurde.
 
@@ -902,9 +897,9 @@ Der anrechenbare Arbeitsausfall vermindert sich für jede dieser Abrechnungsperi
 
 <sup>2</sup> Gibt es in einem Betrieb unterschiedliche Lohnperioden, so werden für die Schlechtwetterentschädigung die entsprechenden Abrechnungsperioden von einem Monat oder vier Wochen angewendet.
 
-###### Art. 69[^180] Meldung (Art. 45 AVIG)
+###### Art. 69[^184] Meldung (Art. 45 AVIG)
 
-<sup>1</sup> Der Arbeitgeber muss der kantonalen Amtsstelle den wetterbedingten Arbeitsausfall spätestens am fünften Tag des folgenden Kalendermonats mit dem Formular der Ausgleichsstelle der Arbeitslosenversicherung melden.[^181]
+<sup>1</sup> Der Arbeitgeber muss der kantonalen Amtsstelle den wetterbedingten Arbeitsausfall spätestens am fünften Tag des folgenden Kalendermonats mit dem Formular der Ausgleichsstelle der Arbeitslosenversicherung melden.[^185]
 
 <sup>2</sup> Hat der Arbeitgeber den wetterbedingten Arbeitsausfall ohne entschuldbaren Grund verspätet gemeldet, so wird der Beginn des Anspruchs um die Dauer der Verspätung verschoben.
 
@@ -918,11 +913,11 @@ Die Frist für die Geltendmachung des Entschädigungsanspruchs beginnt mit dem e
 
 Läuft für den Betrieb eine Zweijahresfrist für Kurzarbeitsentschädigung (Art. 35 Abs. 1 AVIG) oder hat er innert der letzten zwei Jahre Schlechtwetterentschädigung geltend gemacht, so kann er einen neuen Entschädigungsanspruch nur dann bei einer andern Kasse geltend machen, wenn eine Voraussetzung nach Artikel 60 Absatz 2 erfüllt ist.
 
-###### Art. 71a[^182] Vergütung der Arbeitgeberbeiträge (Art. 48 Abs. 2 AVIG)
+###### Art. 71a[^186] Vergütung der Arbeitgeberbeiträge (Art. 48 Abs. 2 AVIG)
 
 Die auf die Ausfallzeiten entfallenden Arbeitgeberbeiträge an die AHV/IV/ EO/<br>ALV werden dem Arbeitgeber zusammen mit der Schlechtwetterentschädigung ausgerichtet.
 
-###### Art. 72[^183]
+###### Art. 72[^187]
 
 ## Viertes Kapitel: Insolvenzentschädigung
 
@@ -930,13 +925,13 @@ Die auf die Ausfallzeiten entfallenden Arbeitgeberbeiträge an die AHV/IV/ EO/<b
 
 Arbeitnehmer, die das Mindestalter für die Beitragspflicht in der AHV noch nicht erreicht haben, sind den beitragspflichtigen Arbeitnehmern gleichgestellt.
 
-###### Art. 74[^184] Glaubhaftmachung der Forderung (Art. 51 AVIG)
+###### Art. 74[^188] Glaubhaftmachung der Forderung (Art. 51 AVIG)
 
 Die Kasse darf eine Insolvenzentschädigung nur ausrichten, wenn der Arbeitnehmer seine Lohnforderung glaubhaft macht.
 
-###### Art. 75[^185]
+###### Art. 75[^189]
 
-###### Art. 75a[^186] Gleiches Arbeitsverhältnis (Art. 52 Abs. 1 AVIG)
+###### Art. 75a[^190] Gleiches Arbeitsverhältnis (Art. 52 Abs. 1 AVIG)
 
 Als gleiches Arbeitsverhältnis im Sinne von Artikel 52 Absatz 1 AVIG gilt auch ein Arbeitsverhältnis, das innerhalb eines Jahres:
 
@@ -970,15 +965,15 @@ Die versicherte Person, die Insolvenzentschädigung beansprucht, muss der zustä
 - a. den Antrag auf Insolvenzentschädigung;
 - b. die AHV-Nummer;
 - c. bei ausländischer Staatsbürgerschaft den Ausländerausweis;
-- d. die weiteren Informationen, welche die Arbeitslosenkasse zur Beurteilung des Anspruchs verlangt.[^187]
+- d. die weiteren Informationen, welche die Arbeitslosenkasse zur Beurteilung des Anspruchs verlangt.[^191]
 
-<sup>2</sup> Nötigenfalls setzt die Arbeitslosenkasse der versicherten Person eine angemessene Frist für die Vervollständigung des Dossiers und macht sie auf die Folgen der Unterlassung aufmerksam.[^188]
+<sup>2</sup> Nötigenfalls setzt die Arbeitslosenkasse der versicherten Person eine angemessene Frist für die Vervollständigung des Dossiers und macht sie auf die Folgen der Unterlassung aufmerksam.[^192]
 
-<sup>3</sup> Sind im Konkurs eines Arbeitgebers Zweigniederlassungen oder Betriebsstätten in einem andern Kanton betroffen, so können deren Arbeitnehmerinnen und Arbeitnehmer ihren Anspruch bei der öffentlichen Arbeitslosenkasse dieses Kantons geltend machen. Zuständig für die Bearbeitung dieser Anträge ist die öffentliche Arbeitslosenkasse am Sitz des Arbeitgebers.[^189]
+<sup>3</sup> Sind im Konkurs eines Arbeitgebers Zweigniederlassungen oder Betriebsstätten in einem andern Kanton betroffen, so können deren Arbeitnehmerinnen und Arbeitnehmer ihren Anspruch bei der öffentlichen Arbeitslosenkasse dieses Kantons geltend machen. Zuständig für die Bearbeitung dieser Anträge ist die öffentliche Arbeitslosenkasse am Sitz des Arbeitgebers.[^193]
 
-<sup>4</sup> Unterliegt der Arbeitgeber nicht der Zwangsvollstreckung in der Schweiz, so ist die öffentliche Arbeitslosenkasse des Kantons zuständig, in dem der frühere Arbeitsort der versicherten Person liegt. Bestanden Arbeitsorte in verschiedenen Kantonen, so bezeichnet die Ausgleichsstelle der Arbeitslosenversicherung die zuständige Arbeitslosenkasse.[^190]
+<sup>4</sup> Unterliegt der Arbeitgeber nicht der Zwangsvollstreckung in der Schweiz, so ist die öffentliche Arbeitslosenkasse des Kantons zuständig, in dem der frühere Arbeitsort der versicherten Person liegt. Bestanden Arbeitsorte in verschiedenen Kantonen, so bezeichnet die Ausgleichsstelle der Arbeitslosenversicherung die zuständige Arbeitslosenkasse.[^194]
 
-<sup>5</sup> Im Fall nach Artikel 51 Buchstabe b AVIG hat der Arbeitnehmer oder die Arbeitnehmerin den Anspruch auf Insolvenzentschädigung spätestens 60 Tage nach Kenntnisnahme des unbenützten Ablaufs der Frist für die Leistung des Kostenvorschusses nach Artikel 169 Absatz 2 des Bundesgesetzes vom 11. April 1889[^191] über Schuldbetreibung und Konkurs geltend zu machen.[^192]
+<sup>5</sup> Im Fall nach Artikel 51 Buchstabe b AVIG hat der Arbeitnehmer oder die Arbeitnehmerin den Anspruch auf Insolvenzentschädigung spätestens 60 Tage nach Kenntnisnahme des unbenützten Ablaufs der Frist für die Leistung des Kostenvorschusses nach Artikel 169 Absatz 2 des Bundesgesetzes vom 11. April 1889[^195] über Schuldbetreibung und Konkurs geltend zu machen.[^196]
 
 ###### Art. 78 Zusammenarbeit der Kassen (Art. 53 AVIG)
 
@@ -994,33 +989,33 @@ Verfahrensanträge, die für die Kasse mit einem Kostenrisiko verbunden sind, da
 
 <sup>2</sup> Erscheint die Durchsetzung der Forderung zweifelhaft oder muss mit Umtrieben gerechnet werden, die in keinem vertretbaren Verhältnis zum Ergebnis stehen, so kann die Ausgleichsstelle der Arbeitslosenversicherung die Kasse ermächtigen, auf die Geltendmachung der Forderung zu verzichten.
 
-## Fünftes Kapitel: Arbeitsmarktliche Massnahmen[^193]
+## Fünftes Kapitel: Arbeitsmarktliche Massnahmen[^197]
 
 ### 1. Abschnitt: Umschulung, Weiterbildung, Eingliederung
 
-###### Art. 81 Teilnahme an Bildungs- oder Beschäftigungsmassnahmen[^194] (Art. 60 und 64a AVIG)<sup>[^195]</sup>
+###### Art. 81 Teilnahme an Bildungs- oder Beschäftigungsmassnahmen[^198] (Art. 60 und 64a AVIG)<sup>[^199]</sup>
 
-<sup>1</sup> Die kantonale Amtsstelle darf eine Weisung oder Zustimmung zur Teilnahme an einer Bildungs- oder Beschäftigungsmassnahme nur erteilen, wenn diese nach einem im Voraus festgelegten Programm und von sachkundigen Personen durchgeführt wird.[^196]
+<sup>1</sup> Die kantonale Amtsstelle darf eine Weisung oder Zustimmung zur Teilnahme an einer Bildungs- oder Beschäftigungsmassnahme nur erteilen, wenn diese nach einem im Voraus festgelegten Programm und von sachkundigen Personen durchgeführt wird.[^200]
 
 <sup>2</sup> Ausgeschlossen sind berufs- und betriebsübliche Massnahmen zur Einarbeitung neuer Mitarbeiter.
 
-<sup>3</sup> Für die Frist zur Einreichung des Gesuches um Zustimmung gilt Artikel 81*e* Absatz 1 sinngemäss.[^197]
+<sup>3</sup> Für die Frist zur Einreichung des Gesuches um Zustimmung gilt Artikel 81*e* Absatz 1 sinngemäss.[^201]
 
-###### Art. 81a[^198] Erfolgskontrolle der Massnahmen (Art. 59a AVIG)
+###### Art. 81a[^202] Erfolgskontrolle der Massnahmen (Art. 59a AVIG)
 
-<sup>1</sup> Die kantonale Amtsstelle übermittelt die für die Durchführung der Erfolgskontrolle notwendigen Daten dem Informationssystem für die öffentliche Arbeitsvermittlung (Art. 83 Abs. 1<sup>bis</sup> Bst. b AVIG).[^199]
+<sup>1</sup> Die kantonale Amtsstelle übermittelt die für die Durchführung der Erfolgskontrolle notwendigen Daten dem Informationssystem für die öffentliche Arbeitsvermittlung (Art. 83 Abs. 1<sup>bis</sup> Bst. b AVIG).[^203]
 
 <sup>2</sup> Institutionen und Personen, die arbeitsmarktliche Massnahmen durchführen, liefern Informationen, nehmen an den Kontrollmassnahmen teil und erstellen eine Auswertung der erzielten Resultate.
 
-<sup>3</sup> Die Ausgleichsstelle wertet die Daten nach Absatz 1 aus. Sie verwendet die Ergebnisse zur Weiterentwicklung von arbeitsmarktlichen Massnahmen. Dabei berücksichtigt sie insbesondere die Bedürfnisse von Stellensuchenden, deren Eingliederung in den Arbeitsmarkt erschwert ist.[^200]
+<sup>3</sup> Die Ausgleichsstelle wertet die Daten nach Absatz 1 aus. Sie verwendet die Ergebnisse zur Weiterentwicklung von arbeitsmarktlichen Massnahmen. Dabei berücksichtigt sie insbesondere die Bedürfnisse von Stellensuchenden, deren Eingliederung in den Arbeitsmarkt erschwert ist.[^204]
 
-###### Art. 81b[^201] Mindesttaggeld (Art. 59b Abs. 2 AVIG)
+###### Art. 81b[^205] Mindesttaggeld (Art. 59b Abs. 2 AVIG)
 
 Das Mindesttaggeld für Versicherte nach Artikel 59*b* Absatz 2 AVIG beträgt 102 Franken.
 
-###### Art. 81c[^202]
+###### Art. 81c[^206]
 
-###### Art. 81d[^203] Beiträge der zuständigen Amtsstelle an die Veranstalter von <br>arbeitsmarktlichen Massnahmen (Art. 59c AVIG)
+###### Art. 81d[^207] Beiträge der zuständigen Amtsstelle an die Veranstalter von <br>arbeitsmarktlichen Massnahmen (Art. 59c AVIG)
 
 <sup>1</sup> Die zuständige Amtsstelle gewährt durch Verfügung oder Leistungsvereinbarung Beiträge an die Veranstalter von arbeitsmarktlichen Massnahmen. Sie kann die Gewährung der Beiträge mit Auflagen verbinden.
 
@@ -1028,7 +1023,7 @@ Das Mindesttaggeld für Versicherte nach Artikel 59*b* Absatz 2 AVIG beträgt 10
 
 <sup>3</sup> Werden die Beiträge durch Leistungsvereinbarung gewährt, so sind darin zudem die zuständige Amtsstelle, der Veranstalter der Massnahme, die Rechte und Pflichten der Parteien, Zielwerte und Indikatoren, die Modalitäten der Kündigung oder Änderung der Leistungsvereinbarung sowie das Verfahren bei Streitigkeiten festzuhalten.
 
-###### Art. 81e[^204] Zuständigkeit und Verfahren (Art. 59c AVIG)
+###### Art. 81e[^208] Zuständigkeit und Verfahren (Art. 59c AVIG)
 
 <sup>1</sup> Unter Vorbehalt der Artikel 90*a* und 95*b*–95*d* muss die an einer arbeitsmarktlichen Massnahme teilnehmende Person das Gesuch um Zustimmung spätestens zehn Tage vor Beginn der Massnahme der zuständigen kantonalen Amtsstelle einreichen. Reicht sie das Gesuch ohne entschuldbaren Grund nach Beginn der Massnahme ein, so werden die Leistungen erst vom Zeitpunkt der Gesuchstellung an ausgerichtet.
 
@@ -1040,19 +1035,19 @@ Das Mindesttaggeld für Versicherte nach Artikel 59*b* Absatz 2 AVIG beträgt 10
 
 <sup>5</sup> Spätestens am Ende des dritten Quartals erstattet der Kanton der Ausgleichsstelle Bericht über die ergangenen Entscheide sowie über seine Praxis für das laufende Jahr. Auf gleiche Weise erstattet die Ausgleichsstelle gegenüber der Aufsichtskommission Bericht über die von ihr und von den kantonalen Amtsstellen getroffenen Entscheide.
 
-###### Art. 82[^205] Teilnahme an Massnahmen nach Ablauf der Rahmenfrist <br>für den Leistungsbezug (Art. 59d Abs. 1 AVIG)
+###### Art. 82[^209] Teilnahme an Massnahmen nach Ablauf der Rahmenfrist <br>für den Leistungsbezug (Art. 59d Abs. 1 AVIG)
 
 Nach Ablauf der Rahmenfrist für den Leistungsbezug kann während zwei Jahren nicht an einer Bildungs- oder Beschäftigungsmassnahme nach Artikel 59*d* Absatz 1 AVIG teilgenommen werden.
 
-###### Art. 83 Berücksichtigung von Fähigkeiten und Neigungen des Versicherten (Art. 60 AVIG)<sup>[^206]</sup>
+###### Art. 83 Berücksichtigung von Fähigkeiten und Neigungen des Versicherten (Art. 60 AVIG)<sup>[^210]</sup>
 
 Weist die kantonale Amtsstelle einen Versicherten an, einen Kurs zu besuchen, so muss sie neben der Arbeitsmarktlage auch seine Fähigkeiten und Neigungen angemessen berücksichtigen. Mit dem Einverständnis des Versicherten kann sie wenn nötig eine Abklärung durch die öffentliche Berufsberatung veranlassen.
 
-###### Art. 84[^207] Kontrolle der arbeitsmarktlichen Massnahmen (Art. 59–71d, 75a, 75b, 83 Abs. 1 und 110 AVIG)<sup>[^208]</sup>
+###### Art. 84[^211] Kontrolle der arbeitsmarktlichen Massnahmen (Art. 59–71d, 75a, 75b, 83 Abs. 1 und 110 AVIG)<sup>[^212]</sup>
 
 Die Ausgleichsstelle kann Kontrollen der arbeitsmarktlichen Massnahmen im Sinne des AVIG durchführen.
 
-###### Art. 85[^209] Ersatz der Auslagen für die Teilnahme an Bildungs- und <br>Beschäftigungsmassnahmen (Art. 59c<sup>bis</sup> Abs. 3 AVIG)
+###### Art. 85[^213] Ersatz der Auslagen für die Teilnahme an Bildungs- und <br>Beschäftigungsmassnahmen (Art. 59c<sup>bis</sup> Abs. 3 AVIG)
 
 <sup>1</sup> Wer an einer Bildungs- oder Beschäftigungsmassnahme teilnimmt, muss der Kasse mit den Rechnungen für die Auslagen eine Bescheinigung einreichen, in der die Leitung der Massnahme die Notwendigkeit der Anschaffung bestätigt.
 
@@ -1066,11 +1061,11 @@ Das WBF bestimmt:
 - b. die Ansätze für die Beiträge bei Benützung privater Fahrzeuge;
 - c. die Maximalansätze bei den verschiedenen Massnahmenarten.
 
-###### Art. 85a[^210] Kosten der Durchführung der Massnahme (Art. 59c<sup>bis</sup> Abs. 2 AVIG)[^211]
+###### Art. 85a[^214] Kosten der Durchführung der Massnahme (Art. 59c<sup>bis</sup> Abs. 2 AVIG)[^215]
 
 Der Veranstalter der Massnahme darf von den teilnehmenden Personen keine Beiträge für Kursgeld und Lehrmittel erheben.
 
-###### Art. 86 Auszahlung der Vergütungen und Vorschuss (Art. 59c<sup>bis</sup> Abs. 3 AVIG)[^212]
+###### Art. 86 Auszahlung der Vergütungen und Vorschuss (Art. 59c<sup>bis</sup> Abs. 3 AVIG)[^216]
 
 <sup>1</sup> Die Kasse zahlt die Vergütungen in der Regel zusammen mit dem Taggeld aus, wenn der Versicherte die Auslagen bis Ende der Kontrollperiode (Art. 18 Abs. 2 AVIG) nachweist. Kursbesucher, die keine Taggelder beziehen, legen ihre Unterlagen der Kasse jeweils bis Monatsende vor. Rechnungen für Kursbeiträge sowie für grössere Anschaffungen von Lehrmitteln können der Kasse zur direkten Bezahlung eingereicht werden.
 
@@ -1078,11 +1073,11 @@ Der Veranstalter der Massnahme darf von den teilnehmenden Personen keine Beiträ
 
 <sup>3</sup> An die Reisekosten sowie an die Auslagen für Unterkunft und Verpflegung darf die Kasse einen Vorschuss gewähren, wenn der Versicherte sonst in eine wirtschaftliche Notlage gerät.
 
-###### Art. 87[^213] Bescheinigung des Veranstalters der Bildungs- oder Beschäftigungsmassnahme (Art. 59c<sup>bis</sup> AVIG)
+###### Art. 87[^217] Bescheinigung des Veranstalters der Bildungs- oder Beschäftigungsmassnahme (Art. 59c<sup>bis</sup> AVIG)
 
 Der Veranstalter von Bildungs- oder Beschäftigungsmassnahmen bestätigt für jede Kontrollperiode spätestens am dritten Werktag des folgenden Monats die Anzahl Tage, an denen die versicherte Person effektiv an der Massnahme teilgenommen hat, und führt die Absenzen auf.
 
-###### Art. 88[^214] Anrechenbare Kosten der Durchführung von Bildungsmassnahmen (Art. 59c<sup>bis</sup> Abs. 2 AVIG)[^215]
+###### Art. 88[^218] Anrechenbare Kosten der Durchführung von Bildungsmassnahmen (Art. 59c<sup>bis</sup> Abs. 2 AVIG)[^219]
 
 <sup>1</sup>
 
@@ -1097,23 +1092,23 @@ Als anrechenbare Kosten der Bildungsmassnahme gelten:
 
 <sup>2</sup> Die Träger der Bildungsmassnahmen führen ein Inventar über die mit Beiträgen der Arbeitslosenversicherung angeschafften Lehrmittel und Materialien. Diese dürfen nur mit Zustimmung der Ausgleichsstelle veräussert werden. Der dem geleisteten Beitrag entsprechende Anteil am Erlös wird dem Ausgleichsfonds zurückerstattet.
 
-###### Art. 89[^216]
+###### Art. 89[^220]
 
-###### Art. 90 Einarbeitungszuschüsse (Art. 65 und 66 AVIG)<sup>[^217]</sup>
+###### Art. 90 Einarbeitungszuschüsse (Art. 65 und 66 AVIG)<sup>[^221]</sup>
 
 <sup>1</sup>
 
-Die Vermittlung einer versicherten Person gilt als erschwert, wenn sie bei der herrschenden Arbeitsmarktlage besonders grosse Schwierigkeiten hat, eine Stelle zu finden, weil sie:[^218]
+Die Vermittlung einer versicherten Person gilt als erschwert, wenn sie bei der herrschenden Arbeitsmarktlage besonders grosse Schwierigkeiten hat, eine Stelle zu finden, weil sie:[^222]
 
 - a. in fortgeschrittenem Alter steht;
 - b. körperlich, psychisch oder geistig behindert ist;
-- c.[^219] ungenügende berufliche Voraussetzungen hat;
+- c.[^223] ungenügende berufliche Voraussetzungen hat;
 - d. bereits 150 Taggelder bezogen hat;
-- e.[^220] in einer Zeit erhöhter Arbeitslosigkeit nach Artikel 6 Absatz 1<sup>ter</sup> mangelnde berufliche Erfahrungen hat.[^221]
+- e.[^224] in einer Zeit erhöhter Arbeitslosigkeit nach Artikel 6 Absatz 1<sup>ter</sup> mangelnde berufliche Erfahrungen hat.[^225]
 
-<sup>1bis</sup> Die Einarbeitungszuschüsse dürfen für längstens zwölf Monate ausgerichtet werden, wenn aufgrund der persönlichen Verhältnisse des Versicherten davon ausgegangen werden muss, dass das Einarbeitungsziel in sechs Monaten nicht erreicht werden kann.[^222]
+<sup>1bis</sup> Die Einarbeitungszuschüsse dürfen für längstens zwölf Monate ausgerichtet werden, wenn aufgrund der persönlichen Verhältnisse des Versicherten davon ausgegangen werden muss, dass das Einarbeitungsziel in sechs Monaten nicht erreicht werden kann.[^226]
 
-<sup>2</sup> Für die Einreichung des Gesuches um einen Einarbeitungszuschuss gilt Artikel 81*e*Absatz 1 sinngemäss.[^223]
+<sup>2</sup> Für die Einreichung des Gesuches um einen Einarbeitungszuschuss gilt Artikel 81*e*Absatz 1 sinngemäss.[^227]
 
 <sup>3</sup> Die kantonale Amtsstelle klärt beim Arbeitgeber ab, ob die Voraussetzungen zur Gewährung von Einarbeitungszuschüssen erfüllt sind. Sie kann verlangen, dass die Bedingungen nach Artikel 65 Buchstaben b und c AVIG schriftlich vereinbart werden.
 
@@ -1121,19 +1116,19 @@ Die Vermittlung einer versicherten Person gilt als erschwert, wenn sie bei der h
 
 <sup>5</sup> Die Ausgleichsstelle kann für die Bemessung der Zuschüsse Richtlinien erlassen.
 
-###### Art. 90a[^224] Ausbildungszuschüsse (Art. 66a und 66c AVIG)<sup>[^225]</sup>
+###### Art. 90a[^228] Ausbildungszuschüsse (Art. 66a und 66c AVIG)<sup>[^229]</sup>
 
 <sup>1</sup> Als höhere Fachschulen gelten höhere technische Lehranstalten (HTL), höhere Wirtschafts- und Verwaltungsschulen (HWV), höhere Fachschulen für Gestaltung, höhere hauswirtschaftliche Fachschulen, andere als höhere Fachschulen anerkannte schweizerische oder ausländische Ausbildungsstätten sowie Schulen mit vergleichbarer Ausbildungsdauer, die unter die kantonale Hoheit fallen.
 
-<sup>2</sup> Der Ausbildungsvertrag ist nach dem Bundesgesetz vom 19. April 1978[^226] über die Berufsbildung als Lehrvertrag auszugestalten, sofern die angestrebte Ausbildung Anspruch auf ein eidgenössisches Fähigkeitszeugnis gibt. Gibt die Ausbildung Anspruch auf ein kantonales Fähigkeitszeugnis, so richtet sich die Ausgestaltung nach dem jeweiligen kantonalen Recht.[^227]
+<sup>2</sup> Der Ausbildungsvertrag ist nach dem Bundesgesetz vom 19. April 1978[^230] über die Berufsbildung als Lehrvertrag auszugestalten, sofern die angestrebte Ausbildung Anspruch auf ein eidgenössisches Fähigkeitszeugnis gibt. Gibt die Ausbildung Anspruch auf ein kantonales Fähigkeitszeugnis, so richtet sich die Ausgestaltung nach dem jeweiligen kantonalen Recht.[^231]
 
-<sup>3</sup> Die Entlöhnung bemisst sich nach dem orts- und branchenüblichen Lohn im letzten Jahr der beruflichen Grundbildung. Verfügt die versicherte Person über keine Erfahrungen im auszubildenden oder in einem nahe verwandten Beruf, so bemisst sich die Entlöhnung nach dem orts- und branchenüblichen Lohn im entsprechenden Jahr der beruflichen Grundbildung.[^228]
+<sup>3</sup> Die Entlöhnung bemisst sich nach dem orts- und branchenüblichen Lohn im letzten Jahr der beruflichen Grundbildung. Verfügt die versicherte Person über keine Erfahrungen im auszubildenden oder in einem nahe verwandten Beruf, so bemisst sich die Entlöhnung nach dem orts- und branchenüblichen Lohn im entsprechenden Jahr der beruflichen Grundbildung.[^232]
 
 <sup>4</sup> Der Höchstbetrag nach Artikel 66*c* Absatz 2 AVIG beträgt 3500 Franken pro Monat. Gesprochene Stipendien werden an den Betrag der Ausbildungszuschüsse angerechnet, soweit sie nicht der Deckung der Familienunterhaltskosten dienen.
 
-<sup>5</sup> Für die versicherte Person gilt die Rahmenfrist für den Leistungsbezug nach Artikel 9 Absätze 1 und 2 AVIG. Mit Beginn der Ausbildung wird diese Rahmenfrist bis zum Abschluss der Ausbildung verlängert, für die der Zuschuss gewährt wurde. Am Tag des Abbruchs oder der Beendigung der Ausbildung wird die verlängerte Rahmenfrist aufgehoben. Sind die Voraussetzungen nach Artikel 8 AVIG erfüllt, so kann am Folgetag eine neue Rahmenfrist für den Leistungsbezug eröffnet werden.[^229]
+<sup>5</sup> Für die versicherte Person gilt die Rahmenfrist für den Leistungsbezug nach Artikel 9 Absätze 1 und 2 AVIG. Mit Beginn der Ausbildung wird diese Rahmenfrist bis zum Abschluss der Ausbildung verlängert, für die der Zuschuss gewährt wurde. Am Tag des Abbruchs oder der Beendigung der Ausbildung wird die verlängerte Rahmenfrist aufgehoben. Sind die Voraussetzungen nach Artikel 8 AVIG erfüllt, so kann am Folgetag eine neue Rahmenfrist für den Leistungsbezug eröffnet werden.[^233]
 
-<sup>6</sup> …[^230]
+<sup>6</sup> …[^234]
 
 <sup>7</sup> Gesuche um Ausbildungszuschüsse müssen acht Wochen vor Beginn der Massnahme bei der kantonalen Amtsstelle eingereicht werden.
 
@@ -1141,7 +1136,7 @@ Die Vermittlung einer versicherten Person gilt als erschwert, wenn sie bei der h
 
 ### 2. Abschnitt: Arbeit ausserhalb der Wohnortsregion
 
-###### Art. 91[^231] Wohnortsregion (Art. 68 Abs. 1 Bst. a AVIG)
+###### Art. 91[^235] Wohnortsregion (Art. 68 Abs. 1 Bst. a AVIG)
 
 Der Arbeitsort liegt in der Wohnortsregion der versicherten Person, wenn:
 
@@ -1158,16 +1153,16 @@ Der Pendlerkostenbeitrag bestimmt sich sinngemäss nach der Regelung über den R
 
 <sup>2</sup> Der Fahrkostenersatz bestimmt sich sinngemäss nach der Regelung über den Reisekostenersatz bei Kursbesuch (Art. 85 Abs. 2 und 3 Bst. b).
 
-###### Art. 94[^232] Finanzielle Einbusse gegenüber der letzten Erwerbstätigkeit (Art. 68 Abs. 3 AVIG)
+###### Art. 94[^236] Finanzielle Einbusse gegenüber der letzten Erwerbstätigkeit (Art. 68 Abs. 3 AVIG)
 
 Die versicherte Person erleidet eine finanzielle Einbusse, wenn bei ihrer neuen Tätigkeit:
 
 - a. der Verdienst, abzüglich der notwendigen Auslagen (Fahrkosten, Unterkunft, Verpflegung), den vor der Arbeitslosigkeit erzielten versicherten Verdienst (Art. 23 Abs. 1 AVIG), abzüglich der entsprechenden Auslagen, nicht erreicht; und
 - b. die notwendigen Auslagen (Fahrkosten, Unterkunft, Verpflegung) höher sind als die entsprechenden Auslagen vor der Arbeitslosigkeit.
 
-###### Art. 95 Auszahlung der Leistungen und Vorschuss (Art. 19 ATSG, 59c Abs. 1 und 68 AVIG)<sup>[^233]</sup>
+###### Art. 95 Auszahlung der Leistungen und Vorschuss (Art. 19 ATSG, 59c Abs. 1 und 68 AVIG)<sup>[^237]</sup>
 
-<sup>1</sup> Für die Frist zur Einreichung des Gesuches um einen Pendlerkostenbeitrag oder einen Beitrag an Wochenaufenthalter gilt Artikel 81*e* Absatz 1 sinngemäss.[^234]
+<sup>1</sup> Für die Frist zur Einreichung des Gesuches um einen Pendlerkostenbeitrag oder einen Beitrag an Wochenaufenthalter gilt Artikel 81*e* Absatz 1 sinngemäss.[^238]
 
 <sup>2</sup> Der Versicherte muss der kantonalen Amtsstelle mit dem Gesuch um einen Pendlerkostenbeitrag oder einen Beitrag an Wochenaufenthalter die von ihm gewählte Kasse angeben. Er kann die Kasse nur wechseln, wenn eine der Voraussetzungen nach Artikel 28 Absatz 2 erfüllt ist.
 
@@ -1177,11 +1172,11 @@ Die versicherte Person erleidet eine finanzielle Einbusse, wenn bei ihrer neuen 
 
 <sup>5</sup> Die Leistungen werden nicht ausgerichtet, wenn sie der Versicherte nicht spätestens drei Monate nach Ablauf des Monats, in dem die betreffenden Kosten angefallen sind, geltend macht. Unzustellbare Beiträge verfallen nach drei Jahren.
 
-###### Art. 95a[^235] Planungsphase (Art. 71a Abs. 1 AVIG)
+###### Art. 95a[^239] Planungsphase (Art. 71a Abs. 1 AVIG)
 
 Als Planungsphase gilt der Zeitraum, den die versicherte Person zur Planung und Vorbereitung einer selbstständigen Erwerbstätigkeit benötigt. Sie beginnt mit der Bewilligung des Gesuches und endet nach dem Bezug der bewilligten Taggelder nach Artikel 95*b*.
 
-###### Art. 95b[^236] Gesuch um Taggelder[^237] (Art. 71b Abs. 1 AVIG)<sup>[^238]</sup>
+###### Art. 95b[^240] Gesuch um Taggelder[^241] (Art. 71b Abs. 1 AVIG)<sup>[^242]</sup>
 
 <sup>1</sup>
 
@@ -1197,11 +1192,11 @@ Das Gesuch muss mindestens enthalten:
 
 <sup>2</sup> Die kantonale Amtsstelle prüft die Anspruchsvoraussetzungen und unterzieht das Gesuch einer formellen und einer summarischen materiellen Prüfung.
 
-<sup>3</sup> Sie entscheidet innert vier Wochen nach Eingang des Gesuchs, ob Taggelder ausgerichtet werden, und setzt deren Anzahl fest.[^239]
+<sup>3</sup> Sie entscheidet innert vier Wochen nach Eingang des Gesuchs, ob Taggelder ausgerichtet werden, und setzt deren Anzahl fest.[^243]
 
-<sup>4</sup> Taggelder werden nur einmal pro Rahmenfrist ausgerichtet.[^240]
+<sup>4</sup> Taggelder werden nur einmal pro Rahmenfrist ausgerichtet.[^244]
 
-###### Art. 95c[^241] Gesuch um Übernahme des Verlustrisikos ohne Taggelder (Art. 71b Abs. 2 AVIG)
+###### Art. 95c[^245] Gesuch um Übernahme des Verlustrisikos ohne Taggelder (Art. 71b Abs. 2 AVIG)
 
 <sup>1</sup> Das Gesuch ist innert der ersten 35 Wochen kontrollierter Arbeitslosigkeit bei der kantonalen Amtsstelle einzureichen. Es muss ein ausgearbeitetes Projekt mit detaillierten Unterlagen über den Kapitalbedarf sowie über die Finanzierung während des ersten Geschäftsjahres enthalten.
 
@@ -1209,33 +1204,33 @@ Das Gesuch muss mindestens enthalten:
 
 <sup>3</sup> Die zuständige Bürgschaftsorganisation entscheidet innert vier Wochen nach Zustellung des Gesuches und stellt eine Kopie ihres Entscheides der kantonalen Amtsstelle zu.
 
-<sup>4</sup> Wird eine Bürgschaft nach dem Bundesgesetz vom 6. Oktober 2006[^242] über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen gewährt, so übernimmt der Ausgleichsfonds zugunsten der Bürgschaftsorganisation zusätzlich 20 Prozent des Verlustrisikos. Die kantonale Amtsstelle erlässt eine Verfügung über den vom Ausgleichsfonds garantierten Betrag.
+<sup>4</sup> Wird eine Bürgschaft nach dem Bundesgesetz vom 6. Oktober 2006[^246] über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen gewährt, so übernimmt der Ausgleichsfonds zugunsten der Bürgschaftsorganisation zusätzlich 20 Prozent des Verlustrisikos. Die kantonale Amtsstelle erlässt eine Verfügung über den vom Ausgleichsfonds garantierten Betrag.
 
-###### Art. 95d[^243] Gesuch um Übernahme des Verlustrisikos mit Taggeldern (Art. 71b Abs. 2 AVIG)
+###### Art. 95d[^247] Gesuch um Übernahme des Verlustrisikos mit Taggeldern (Art. 71b Abs. 2 AVIG)
 
 <sup>1</sup> Das Gesuch ist innert der ersten 19 Wochen kontrollierter Arbeitslosigkeit bei der kantonalen Amtsstelle einzureichen. Es muss ein Grobprojekt der selbstständigen Erwerbstätigkeit enthalten.
 
-<sup>2</sup> Die kantonale Amtsstelle prüft die Anspruchsvoraussetzungen innert vier Wochen nach Zustellung des Gesuchs und unterzieht dieses einer formellen Prüfung. Anschliessend entscheidet sie, ob Taggelder ausgerichtet werden, und setzt deren Anzahl fest. Bei positivem Entscheid verweist sie die versicherte Person an die zuständige Bürgschaftsorganisation und stellt dieser eine Kopie der entsprechenden Verfügung zu. Sie weist die versicherte Person darauf hin, dass diese aus dem Grobprojekt der selbstständigen Erwerbstätigkeit ein ausgearbeitetes Projekt zuhanden der Bürgschaftsorganisation entwickeln muss.[^244]
+<sup>2</sup> Die kantonale Amtsstelle prüft die Anspruchsvoraussetzungen innert vier Wochen nach Zustellung des Gesuchs und unterzieht dieses einer formellen Prüfung. Anschliessend entscheidet sie, ob Taggelder ausgerichtet werden, und setzt deren Anzahl fest. Bei positivem Entscheid verweist sie die versicherte Person an die zuständige Bürgschaftsorganisation und stellt dieser eine Kopie der entsprechenden Verfügung zu. Sie weist die versicherte Person darauf hin, dass diese aus dem Grobprojekt der selbstständigen Erwerbstätigkeit ein ausgearbeitetes Projekt zuhanden der Bürgschaftsorganisation entwickeln muss.[^248]
 
-<sup>3</sup> Die versicherte Person hat das ausgearbeitete Projekt innert der ersten 35 Wochen kontrollierter Arbeitslosigkeit der zuständigen Bürgschaftsorganisation zur materiellen Prüfung zu unterbreiten.[^245]
+<sup>3</sup> Die versicherte Person hat das ausgearbeitete Projekt innert der ersten 35 Wochen kontrollierter Arbeitslosigkeit der zuständigen Bürgschaftsorganisation zur materiellen Prüfung zu unterbreiten.[^249]
 
 <sup>4</sup> Das weitere Verfahren richtet sich nach Artikel 95*c* Absätze 3 und 4.
 
-###### Art. 95e[^246] Abschluss der Planungsphase und Rahmenfrist (Art. 71d AVIG)
+###### Art. 95e[^250] Abschluss der Planungsphase und Rahmenfrist (Art. 71d AVIG)
 
 <sup>1</sup> Die Realisierung beziehungsweise Nichtrealisierung des Projekts ist der kantonalen Amtsstelle schriftlich mitzuteilen.
 
-<sup>2</sup> …[^247]
+<sup>2</sup> …[^251]
 
-<sup>3</sup> Die verlängerte Rahmenfrist nach Artikel 71*d* Absatz 2 AVIG wird durch eine neue Rahmenfrist ersetzt, wenn nach Ausschöpfung des Taggeldhöchstanspruchs die Voraussetzungen für die Eröffnung einer neuen Rahmenfrist für den Leistungsbezug erfüllt sind.[^248]
+<sup>3</sup> Die verlängerte Rahmenfrist nach Artikel 71*d* Absatz 2 AVIG wird durch eine neue Rahmenfrist ersetzt, wenn nach Ausschöpfung des Taggeldhöchstanspruchs die Voraussetzungen für die Eröffnung einer neuen Rahmenfrist für den Leistungsbezug erfüllt sind.[^252]
 
 ### 3. Abschnitt: Weitere Massnahmen
 
-###### Art. 96[^249]
+###### Art. 96[^253]
 
-###### Art. 96a[^250]
+###### Art. 96a[^254]
 
-###### Art. 97[^251] Anrechenbare Kosten der Durchführung <br>von Beschäftigungsmassnahmen (Art. 59c<sup>bis</sup> Abs. 2 AVIG)[^252]
+###### Art. 97[^255] Anrechenbare Kosten der Durchführung <br>von Beschäftigungsmassnahmen (Art. 59c<sup>bis</sup> Abs. 2 AVIG)[^256]
 
 <sup>1</sup>
 
@@ -1256,29 +1251,29 @@ Als anrechenbare Kosten der Durchführung einer Beschäftigungsmassnahme gelten:
 
 <sup>5</sup> Die Zusprechung von Beiträgen an Beschäftigungsmassnahmen kann mit Auflagen verbunden werden.
 
-###### Art. 97a[^253] Finanzielle Beteiligung des Praktikumsbetriebes (Art. 64b Abs. 2 AVIG)
+###### Art. 97a[^257] Finanzielle Beteiligung des Praktikumsbetriebes (Art. 64b Abs. 2 AVIG)
 
 Der Praktikumsbetrieb beteiligt sich mit 25 Prozent, mindestens aber mit 500 Franken am monatlichen Praktikums-Bruttotaggeld oder am Unterstützungsbeitrag nach Artikel 98. Bei Teilzeitarbeit wird dieser Mindestbetrag anteilsmässig gekürzt. Die kantonale Amtsstelle kann einen höheren Prozentsatz festlegen. Die Arbeitslosenkasse der versicherten Person rechnet am Ende der Massnahme mit dem Praktikumsbetrieb ab.
 
-###### Art. 97b[^254] Motivationssemester (Art. 59c<sup>bis</sup> Abs. 2, 59d, 64a Abs. 1 Bst. c und 5 AVIG)
+###### Art. 97b[^258] Motivationssemester (Art. 59c<sup>bis</sup> Abs. 2, 59d, 64a Abs. 1 Bst. c und 5 AVIG)
 
 Wer während der Wartezeit an einem Motivationssemester teilnimmt, hat Anspruch auf einen monatlichen Unterstützungsbeitrag von durchschnittlich 450 Franken netto.
 
-###### Art. 98[^255] Berufspraktikum (Art. 64a Abs. 1 Bst. b AVIG)
+###### Art. 98[^259] Berufspraktikum (Art. 64a Abs. 1 Bst. b AVIG)
 
 Versicherte Personen nach Artikel 6 Absatz 1<sup>ter</sup>, die an einem Berufspraktikum teilnehmen, haben während der Wartezeit Anspruch auf einen Unterstützungsbeitrag in Höhe des Mindesttaggeldes nach Artikel 81*b*.
 
-###### Art. 98a[^256] Massnahmen zu Gunsten von Personen, die von Arbeitslosigkeit <br>bedroht sind (Art. 59 Abs. 1 AVIG)
+###### Art. 98a[^260] Massnahmen zu Gunsten von Personen, die von Arbeitslosigkeit <br>bedroht sind (Art. 59 Abs. 1 AVIG)
 
 Arbeitgeber, die arbeitsmarktliche Massnahmen nach Artikel 59 Absatz 1 AVIG durchführen wollen, müssen die kantonale Amtsstelle bereits bei der Projektierungsphase einbeziehen und danach ein schriftliches Gesuch einreichen. Dieses Gesuch gilt für alle im Betrieb von Arbeitslosigkeit bedrohten Personen. Die kantonale Amtsstelle leitet das Gesuch mit einer Stellungnahme innert zwei Wochen nach dessen Zustellung an die Ausgleichsstelle weiter. Diese entscheidet innert einer Woche. Vorbehalten bleibt Artikel 59*c* Absatz 4 AVIG.
 
-###### Art. 98b[^257]
+###### Art. 98b[^261]
 
-###### Art. 99[^258]
+###### Art. 99[^262]
 
-###### Art. 99a[^259]
+###### Art. 99a[^263]
 
-###### Art. 100 Beiträge zur Förderung der Arbeitsmarktforschung (Art. 73 AVIG)<sup>[^260]</sup>
+###### Art. 100 Beiträge zur Förderung der Arbeitsmarktforschung (Art. 73 AVIG)<sup>[^264]</sup>
 
 <sup>1</sup>
 
@@ -1292,15 +1287,15 @@ Als anrechenbare Kosten gelten in der Regel:
 
 <sup>3</sup> Die Zusprechung von Beiträgen kann mit Auflagen verbunden werden.
 
-<sup>4</sup> Gesuche für Beiträge müssen der Ausgleichsstelle in der Regel mindestens drei Monate vor dem geplanten Projektbeginn eingereicht werden.[^261]
+<sup>4</sup> Gesuche für Beiträge müssen der Ausgleichsstelle in der Regel mindestens drei Monate vor dem geplanten Projektbeginn eingereicht werden.[^265]
 
-<sup>5</sup> Der Empfänger der Beiträge berichtet der Ausgleichsstelle zuhanden der Aufsichtskommission über die Forschungsergebnisse.[^262]
+<sup>5</sup> Der Empfänger der Beiträge berichtet der Ausgleichsstelle zuhanden der Aufsichtskommission über die Forschungsergebnisse.[^266]
 
-###### Art. 101–102[^263]
+###### Art. 101–102[^267]
 
-###### Art. 102a–102b[^264]
+###### Art. 102a–102b[^268]
 
-###### Art. 102c[^265]
+###### Art. 102c[^269]
 
 # Dritter Titel: Organisation und Finanzierung
 
@@ -1318,25 +1313,25 @@ Die Kassen zahlen die Leistungen der Arbeitslosenversicherung soweit möglich ba
 
 <sup>1</sup> Die Kassen verwenden das Betriebskapital für die laufenden Auszahlungen. Sie sorgen für ausreichende Liquidität und für die sichere Aufbewahrung der Vermögenswerte.
 
-<sup>2</sup> …[^266]
+<sup>2</sup> …[^270]
 
-###### Art. 106[^267]
+###### Art. 106[^271]
 
-###### Art. 107[^268] Monatliche Betriebsrechnung (Art. 81 Abs. 1 Bst. c AVIG)
+###### Art. 107[^272] Monatliche Betriebsrechnung (Art. 81 Abs. 1 Bst. c AVIG)
 
 Die Kassen erstellen auf Ende jedes Monats nach den Weisungen der Ausgleichsstelle eine Betriebsrechnung samt den erforderlichen statistischen Angaben. Sie reichen sie bis spätestens am 10. des folgenden Monats der Ausgleichsstelle ein.
 
-###### Art. 108[^269] Rechnungsführung und Rechnungsabschluss (Art. 81 Abs. 1 Bst. e AVIG)
+###### Art. 108[^273] Rechnungsführung und Rechnungsabschluss (Art. 81 Abs. 1 Bst. e AVIG)
 
 <sup>1</sup> Die Kassen führen ihre Bücher nach den Weisungen der Ausgleichsstelle.
 
-<sup>2</sup> Das Rechnungsjahr entspricht dem Kalenderjahr. Die Kassen reichen Betriebsrechnung und Bilanz des Rechnungsjahres bis Ende Januar der Ausgleichsstelle ein.[^270]
+<sup>2</sup> Das Rechnungsjahr entspricht dem Kalenderjahr. Die Kassen reichen Betriebsrechnung und Bilanz des Rechnungsjahres bis Ende Januar der Ausgleichsstelle ein.[^274]
 
 ## Zweites Kapitel: Übrige Durchführungsstellen
 
 ### 1. Abschnitt: Ausgleichsstelle
 
-###### Art. 109[^271] Prüfung der Geschäftsführung bei den ALV-Durchführungsstellen (Art. 83 und 92 AVIG)
+###### Art. 109[^275] Prüfung der Geschäftsführung bei den ALV-Durchführungsstellen (Art. 83 und 92 AVIG)
 
 <sup>1</sup>
 
@@ -1345,45 +1340,45 @@ Die Prüfungen der Geschäftsführung bei den ALV-Durchführungsstellen umfassen
 - a. Prüfung der Rechnungsführung und des Inventars (Art. 109*a*);
 - b. Prüfung der EDV-Anwendungen (Art. 109*b*);
 - c. Revision der Auszahlungen und Arbeitgeberkontrollen (Art. 110);
-- d.[^272] Prüfung des Gesetzesvollzugs der zuständigen Amtsstellen.
+- d.[^276] Prüfung des Gesetzesvollzugs der zuständigen Amtsstellen.
 
 <sup>2</sup> Die Ausgleichsstelle kann eine Treuhandstelle mit der Prüfung beauftragen.
 
-<sup>3</sup> …[^273]
+<sup>3</sup> …[^277]
 
-###### Art. 109a[^274] Prüfung der Rechnungsführung und des Inventars (Art. 83 Abs. 1 Bst. c AVIG)
+###### Art. 109a[^278] Prüfung der Rechnungsführung und des Inventars (Art. 83 Abs. 1 Bst. c AVIG)
 
 <sup>1</sup> Die Ausgleichsstelle und die von ihr beauftragten Treuhandstellen prüfen jährlich die Rechnungsführung sowie periodisch und stichprobenweise das Inventar der Anlagen, die vom Ausgleichsfonds der Arbeitslosenversicherung finanziert wurden.
 
 <sup>2</sup> Hat ein Kassenträger bereits eine Treuhandstelle mit der Revision anderer von ihm getragener Institutionen oder seiner eigenen Geschäftsstelle beauftragt, so kann die Ausgleichsstelle auf seinen Antrag, dieselbe Treuhandstelle mit der Rechnungsprüfung der ALV-Kasse beauftragen. Dem Gesuch ist stattzugeben, wenn die Treuhandstelle die Voraussetzungen nach Artikel 109 Absatz 3 erfüllt und aus ihrer Wahl als Revisionsstelle keine Nachteile zu gewärtigen sind. Auftraggeber gegenüber der Treuhandstelle ist in jedem Fall die Ausgleichsstelle. Die beauftragte Treuhandstelle ist an die Weisungen der Ausgleichsstelle gebunden.
 
-###### Art. 109b[^275] Prüfung der EDV-Anwendungen (Art. 83 Abs. 1<sup>bis</sup> AVIG)[^276]
+###### Art. 109b[^279] Prüfung der EDV-Anwendungen (Art. 83 Abs. 1<sup>bis</sup> AVIG)[^280]
 
 Die Ausgleichsstelle und die von ihr beauftragten Treuhandstellen prüfen periodisch und stichprobenweise die EDV-Anwendungen sowie die technischen Vorkehren und die Sicherheitsaspekte. Die Prüfung erstreckt sich insbesondere auf das Auszahlungssystem der Arbeitslosenkassen und die Buchhaltungs- und Finanzanwendungen.
 
-###### Art. 110 Revision der Auszahlungen und Arbeitgeberkontrollen[^277] (Art. 28 und 46 ATSG, Art. 83 Abs. 1 Bst. d und 83a Abs. 3 AVIG)<sup>[^278]</sup>
+###### Art. 110 Revision der Auszahlungen und Arbeitgeberkontrollen[^281] (Art. 28 und 46 ATSG, Art. 83 Abs. 1 Bst. d und 83a Abs. 3 AVIG)<sup>[^282]</sup>
 
-<sup>1</sup> Die Ausgleichsstelle prüft in regelmässigen Abständen vollumfänglich oder stichprobenweise, ob die Auszahlungen der Kassen rechtmässig sind.[^279]
+<sup>1</sup> Die Ausgleichsstelle prüft in regelmässigen Abständen vollumfänglich oder stichprobenweise, ob die Auszahlungen der Kassen rechtmässig sind.[^283]
 
 <sup>2</sup> Die Kassen bewahren die Akten über die Versicherungsfälle vollständig und geordnet auf. Die Ausgleichsstelle kann jederzeit Einsicht nehmen.
 
-<sup>3</sup> Die Kassenrevision erstreckt sich auf die Vorgänge seit der letzten Revision. Liegt die letzte Revision weniger als ein Jahr zurück, so können sämtliche Vorgänge der letzten zwölf Monate geprüft werden. Die strafrechtliche Verjährungsfrist ist massgebend, wenn durch eine strafbare Handlung auf die Auszahlung eingewirkt wurde.[^280]
+<sup>3</sup> Die Kassenrevision erstreckt sich auf die Vorgänge seit der letzten Revision. Liegt die letzte Revision weniger als ein Jahr zurück, so können sämtliche Vorgänge der letzten zwölf Monate geprüft werden. Die strafrechtliche Verjährungsfrist ist massgebend, wenn durch eine strafbare Handlung auf die Auszahlung eingewirkt wurde.[^284]
 
-<sup>4</sup> Die Ausgleichsstelle und die von ihr beauftragten Treuhandstellen prüfen stichprobenweise bei den Arbeitgebern die ausbezahlten Kurzarbeits- und Schlechtwetterentschädigungen.[^281]
+<sup>4</sup> Die Ausgleichsstelle und die von ihr beauftragten Treuhandstellen prüfen stichprobenweise bei den Arbeitgebern die ausbezahlten Kurzarbeits- und Schlechtwetterentschädigungen.[^285]
 
-###### Art. 111 Revisionsbericht und Verfügung[^282] (Art. 83 Abs. 1 Bst. d, 83a Abs. 3 und 95 Abs. 2 und 3 AVIG)<sup>[^283]</sup>
+###### Art. 111 Revisionsbericht und Verfügung[^286] (Art. 83 Abs. 1 Bst. d, 83a Abs. 3 und 95 Abs. 2 und 3 AVIG)<sup>[^287]</sup>
 
 <sup>1</sup> Die Ausgleichsstelle hält das Ergebnis der Revision der Auszahlungen in einem schriftlichen Bericht fest und gibt es der Kasse sowie dem Träger in der Regel innert 60 Tagen bekannt.
 
-<sup>2</sup> Sie eröffnet mittels Verfügung dem Arbeitgeber das Ergebnis der Arbeitgeberkontrolle. Der Arbeitslosenkasse obliegt das Inkasso allfälliger zurückgeforderter Beträge auf der Grundlage dieser Verfügung.[^284]
+<sup>2</sup> Sie eröffnet mittels Verfügung dem Arbeitgeber das Ergebnis der Arbeitgeberkontrolle. Der Arbeitslosenkasse obliegt das Inkasso allfälliger zurückgeforderter Beträge auf der Grundlage dieser Verfügung.[^288]
 
-###### Art. 111a[^285] Mehrkosten im Rahmen der Arbeitgeberkontrollen im Falle <br>missbräuchlicher Erwirkung von Leistungen (Art. 88 Abs. 2<sup><sup>bis</sup></sup> AVIG)
+###### Art. 111a[^289] Mehrkosten im Rahmen der Arbeitgeberkontrollen im Falle <br>missbräuchlicher Erwirkung von Leistungen (Art. 88 Abs. 2<sup><sup>bis</sup></sup> AVIG)
 
 <sup>1</sup> Als Mehrkosten im Falle missbräuchlicher Erwirkung von Leistungen gelten die Kosten, welche die durchschnittlichen Kosten einer üblichen Arbeitgeberkontrolle übersteigen.
 
 <sup>2</sup> Die Ausgleichsstelle legt die zu berücksichtigenden Kosten in der Rückforderungsverfügung fest.
 
-###### Art. 111b[^286] Sanktion bei missbräuchlicher Erwirkung von Kurzarbeits- oder <br>Schlechtwetterentschädigung durch den Arbeitgeber (Art. 88 Abs. 2<sup><sup>ter</sup></sup> AVIG)
+###### Art. 111b[^290] Sanktion bei missbräuchlicher Erwirkung von Kurzarbeits- oder <br>Schlechtwetterentschädigung durch den Arbeitgeber (Art. 88 Abs. 2<sup><sup>ter</sup></sup> AVIG)
 
 Erwirkt der Arbeitgeber missbräuchlich eine Kurzarbeits- oder Schlechtwetterentschädigung so berechnet sich der zu zahlende Betrag, indem die missbräuchlich erwirkte Entschädigung mit dem Zweifachen des Ergebnisses aus der Division der missbräuchlich angegebenen Stunden durch die gesamten der Kasse gemeldeten Stunden multipliziert wird.
 
@@ -1403,7 +1398,7 @@ Erwirkt der Arbeitgeber missbräuchlich eine Kurzarbeits- oder Schlechtwetterent
 
 <sup>3</sup> Für beanstandete Auszahlungen, die nicht zurückgefordert werden können, macht sie allfällige Schadenersatzansprüche gegenüber dem Träger geltend.
 
-###### Art. 114[^287] Ersatzpflicht des Kassenträgers oder des Kantons (Art. 82, 83 Abs. 1 Bst. f und 85g AVIG)
+###### Art. 114[^291] Ersatzpflicht des Kassenträgers oder des Kantons (Art. 82, 83 Abs. 1 Bst. f und 85g AVIG)
 
 <sup>1</sup> Kann eine zu Unrecht erfolgte Auszahlung nicht eingebracht werden, so ist der haftende Kassenträger oder Kanton ersatzpflichtig.
 
@@ -1411,11 +1406,11 @@ Erwirkt der Arbeitgeber missbräuchlich eine Kurzarbeits- oder Schlechtwetterent
 
 <sup>3</sup> Die Ausgleichsstelle widerruft die Verfügung, wenn auf Beschwerde des Leistungsempfängers rechtskräftig entschieden ist, dass die Auszahlung rechtmässig oder nicht zweifellos unrichtig war.
 
-###### Art. 114a[^288] Haftungsrisikovergütung an die Kassenträger und die Kantone (Art. 82 Abs. 5, 83 und 85g Abs. 5 AVIG)
+###### Art. 114a[^292] Haftungsrisikovergütung an die Kassenträger und die Kantone (Art. 82 Abs. 5, 83 und 85g Abs. 5 AVIG)
 
 Das WBF legt die Grundlage für die Berechnung der Haftungsrisikovergütung des Ausgleichsfonds an die Kassenträger und die Kantone sowie die Vergütungssumme und deren Ausrichtung fest.
 
-###### Art. 115[^289] Befreiung von der Ersatzpflicht (Art. 82, 83 Abs. 1 Bst. f und 85g AVIG)<sup>[^290]</sup>
+###### Art. 115[^293] Befreiung von der Ersatzpflicht (Art. 82, 83 Abs. 1 Bst. f und 85g AVIG)<sup>[^294]</sup>
 
 <sup>1</sup> Die Ausgleichsstelle kann den Träger auf sein Gesuch hin von der Ersatzpflicht befreien, wenn er glaubhaft macht, dass die Kasse an der fehlerhaften Auszahlung nur ein leichtes Verschulden trifft.
 
@@ -1425,7 +1420,7 @@ Das WBF legt die Grundlage für die Berechnung der Haftungsrisikovergütung des 
 
 <sup>4</sup> Artikel 114 sowie die Absätze 1 und 2 dieses Artikels gelten sinngemäss, wenn die Kasse von sich aus eine zu Unrecht erfolgte Auszahlung zurückfordert.
 
-###### Art. 115a[^291]
+###### Art. 115a[^295]
 
 Die Artikel 109–115 gelten sinngemäss auch für die Kantone bezüglich ihrer zuständigen Amtsstellen.
 
@@ -1439,7 +1434,7 @@ Die Artikel 109–115 gelten sinngemäss auch für die Kantone bezüglich ihrer 
 
 Bei der Zuweisung der Mittel an die Kassen berücksichtigt die Ausgleichsstelle den Stand des Betriebskapitals und den voraussichtlichen Bedarf.
 
-###### Art. 117a[^292] Anstellung von Personal zulasten des Ausgleichsfonds (Art. 92 Abs. 3 AVIG)
+###### Art. 117a[^296] Anstellung von Personal zulasten des Ausgleichsfonds (Art. 92 Abs. 3 AVIG)
 
 Über die Anstellung von Personal für die Ausgleichsstelle zulasten des Ausgleichsfonds der Versicherung entscheidet die Ausgleichsstelle abschliessend.
 
@@ -1463,15 +1458,15 @@ Die örtliche Zuständigkeit der kantonalen Amtsstelle richtet sich:
 - b. für die Kurzarbeitsentschädigung: nach dem Ort des Betriebs;
 - c. für die Schlechtwetterentschädigung: nach dem Ort des Betriebs;
 - d. für die Beiträge an Umschulungs- und Weiterbildungseinrichtungen sowie an Programme zur vorübergehenden Beschäftigung: nach dem Sitz der gesuchstellenden Institution;
-- e. für alle übrigen Fälle: nach dem Wohnort der versicherten Person.[^293]
+- e. für alle übrigen Fälle: nach dem Wohnort der versicherten Person.[^297]
 
 <sup>2</sup> Massgebend ist der Zeitpunkt der Verfügung.
 
-<sup>3</sup> Zuständig für die Beurteilung eines Gesuches um Erlass einer Rückforderung ist die kantonale Amtsstelle des Kantons, in dem der Versicherte bei Eröffnung der Rückforderungsverfügung seinen Wohnort hatte.[^294]
+<sup>3</sup> Zuständig für die Beurteilung eines Gesuches um Erlass einer Rückforderung ist die kantonale Amtsstelle des Kantons, in dem der Versicherte bei Eröffnung der Rückforderungsverfügung seinen Wohnort hatte.[^298]
 
-<sup>4</sup> Zweifelt eine Amtsstelle an ihrer Zuständigkeit, so klärt sie diese zusammen mit jener Amtsstelle ab, die ebenfalls zuständig sein könnte. Können sich die beiden Amtsstellen nicht einigen, so wenden sie sich an die Ausgleichsstelle; diese bezeichnet die zuständige Amtsstelle.[^295]
+<sup>4</sup> Zweifelt eine Amtsstelle an ihrer Zuständigkeit, so klärt sie diese zusammen mit jener Amtsstelle ab, die ebenfalls zuständig sein könnte. Können sich die beiden Amtsstellen nicht einigen, so wenden sie sich an die Ausgleichsstelle; diese bezeichnet die zuständige Amtsstelle.[^299]
 
-###### Art. 119a[^296] Errichtung und Betrieb der Regionalen <br>Arbeitsvermittlungszentren (RAV) und der Logistikstellen für <br>arbeitsmarktliche Massnahmen (LAM-Stellen)[^297] (Art. 85b, 85c und 85e AVIG)<sup>[^298]</sup>
+###### Art. 119a[^300] Errichtung und Betrieb der Regionalen <br>Arbeitsvermittlungszentren (RAV) und der Logistikstellen für <br>arbeitsmarktliche Massnahmen (LAM-Stellen)[^301] (Art. 85b, 85c und 85e AVIG)<sup>[^302]</sup>
 
 <sup>1</sup> Die Ausgleichsstelle erlässt Weisungen über die Errichtung und den Betrieb der RAV. Sie sorgt für die Koordination auf nationaler Ebene sowie für die Wahrnehmung anderer Aufgaben von gesamtschweizerischer Bedeutung.
 
@@ -1484,27 +1479,27 @@ Mehrere Kantone können durch Vereinbarung gemeinsam RAV und LAM-Stellen erricht
 - a. den Sitz der RAV oder LAM-Stellen;
 - b. deren interne Organisation;
 - c. die rechtliche Stellung der Leitung und der Mitarbeitenden;
-- d. die Vertretung gegenüber der Ausgleichsstelle.[^299]
+- d. die Vertretung gegenüber der Ausgleichsstelle.[^303]
 
-<sup>4</sup> …[^300]
+<sup>4</sup> …[^304]
 
-###### Art. 119b[^301] Anforderungen an die mit der öffentlichen Arbeitsvermittlung <br>betrauten Personen (Art. 85b Abs. 4 AVIG)
+###### Art. 119b[^305] Anforderungen an die mit der öffentlichen Arbeitsvermittlung <br>betrauten Personen (Art. 85b Abs. 4 AVIG)
 
-<sup>1</sup> Die mit der öffentlichen Arbeitsvermittlung betrauten Personen müssen innerhalb von fünf Jahren nach ihrer Einstellung einen Berufsabschluss mit dem Titel «HR-Fachmann/HR-Fachfrau mit eidgenössischem Fachausweis, Fachrichtung Öffentliche Personalvermittlung und -beratung» haben oder eine von der Ausgleichsstelle der Arbeitslosenversicherung als gleichwertig anerkannte Ausbildung oder Berufserfahrung vorweisen.[^302]
+<sup>1</sup> Die mit der öffentlichen Arbeitsvermittlung betrauten Personen müssen innerhalb von fünf Jahren nach ihrer Einstellung einen Berufsabschluss mit dem Titel «HR-Fachmann/HR-Fachfrau mit eidgenössischem Fachausweis, Fachrichtung Öffentliche Personalvermittlung und -beratung» haben oder eine von der Ausgleichsstelle der Arbeitslosenversicherung als gleichwertig anerkannte Ausbildung oder Berufserfahrung vorweisen.[^306]
 
 <sup>2</sup> Die Kantone sind verantwortlich für die Qualifizierung der mit der öffentlichen Arbeitsvermittlung betrauten Personen. Sie sorgen für eine spezifische Grundausbildung und eine adäquate Weiterbildung.
 
 <sup>3</sup> Die Ausgleichsstelle stellt zur Aufrechterhaltung der Transparenz im Ausbildungsbereich geeignete Informatikmittel zur Verfügung. In besonderen Fällen kann sie selber Ausbildungskurse anbieten oder solche als obligatorisch erklären.
 
-###### Art. 119c[^303] Tripartite Kommission (Art. 85d und 113 Abs. 2 Bst. d AVIG)
+###### Art. 119c[^307] Tripartite Kommission (Art. 85d und 113 Abs. 2 Bst. d AVIG)
 
 <sup>1</sup> Der Kanton erstellt für seine tripartiten Kommissionen ein Geschäftsreglement mit deren Aufgaben, Kompetenzen und Organisation. Das Reglement wird der Ausgleichsstelle zur Kenntnisnahme zugestellt.
 
-<sup>2</sup> …[^304]
+<sup>2</sup> …[^308]
 
 <sup>3</sup> Die Arbeitgeber- und Arbeitnehmervertreter erhalten Sitzungsgelder und Reiseentschädigungen. Die Ausgleichsstelle legt die Ansätze fest. Die Entschädigungen werden den Kantonen im Rahmen der Finanzierung der RAV vergütet.
 
-###### Art. 119c<sup>bis</sup>[^305] Zusammenarbeit mit privaten Stellenvermittlern (Art. 85 Abs. 1 Bst. a und 85b Abs. 2 AVIG)
+###### Art. 119c<sup>bis</sup>[^309] Zusammenarbeit mit privaten Stellenvermittlern (Art. 85 Abs. 1 Bst. a und 85b Abs. 2 AVIG)
 
 <sup>1</sup> Privaten Stellenvermittlern, die zur Erfüllung der Beratungs- und Vermittlungsaufgaben beigezogen werden, dürfen keine hoheitlichen Aufgaben wie die Überprüfung der Vermittlungsfähigkeit oder die Verfügung von Sanktionen übertragen werden.
 
@@ -1513,13 +1508,13 @@ Mehrere Kantone können durch Vereinbarung gemeinsam RAV und LAM-Stellen erricht
 Die zuständige kantonale Amtsstelle regelt die Zusammenarbeit zwischen privaten Stellenvermittlern und den RAV schriftlich in einem Vertrag. Darin verpflichten sich die privaten Stellenvermittler, das RAV:
 
 - a. über den Ausgang der Vermittlungsbemühungen zu orientieren und ihm fehlbares Verhalten von Versicherten zu melden;
-- b.[^306] mit den nötigen Informationen zu versehen, damit dieses seine Aufgaben in der Arbeitsmarktbeobachtung über das Informationssystem für die öffentliche Arbeitsvermittlung (Art. 83 Abs. 1<sup>bis</sup> Bst. b AVIG) wahrnehmen kann.
+- b.[^310] mit den nötigen Informationen zu versehen, damit dieses seine Aufgaben in der Arbeitsmarktbeobachtung über das Informationssystem für die öffentliche Arbeitsvermittlung (Art. 83 Abs. 1<sup>bis</sup> Bst. b AVIG) wahrnehmen kann.
 
 <sup>3</sup> Private Stellenvermittler können für die erbrachten Dienstleistungen aus dem Ausgleichsfonds der Arbeitslosenversicherung entschädigt werden. Die Ausgleichsstelle legt die zu Entschädigungen berechtigenden Dienstleistungen und die Höhe der Entschädigung fest.
 
 <sup>4</sup> Daten über Versicherte oder offene Stellen dürfen nur mit dem Einverständnis der betroffenen Versicherten oder Arbeitgeber an private Stellenvermittler oder an Dritte weitergegeben werden.
 
-###### Art. 119d[^307] Interinstitutionelle Zusammenarbeit (Art. 85f und 92 Abs. 7 AVIG)
+###### Art. 119d[^311] Interinstitutionelle Zusammenarbeit (Art. 85f und 92 Abs. 7 AVIG)
 
 <sup>1</sup>
 
@@ -1540,7 +1535,7 @@ Die Ausgleichsstelle kann Gesuche um vorübergehende Kostenbeteiligung an der Op
 
 <sup>2</sup> Sie stellt der Ausgleichsstelle der Arbeitslosenversicherung jeweils bis am 30. April des folgenden Jahres eine Abrechnung zu, in der die Beitragseinnahmen des Rechnungsjahres nach den einzelnen AHV-Ausgleichskassen aufgegliedert sind.
 
-###### Art. 120a[^308] Verfahren für die Abrechnung mit der Invalidenversicherung (Art. 94a AVIG, Art. 68<sup>septies</sup> IVG)
+###### Art. 120a[^312] Verfahren für die Abrechnung mit der Invalidenversicherung (Art. 94a AVIG, Art. 68<sup>septies</sup> IVG)
 
 <sup>1</sup> Die Ausgleichsstelle der Arbeitslosenversicherung stellt der Zentralen Aus-gleichstelle der AHV zulasten des Ausgleichsfonds der Invalidenversicherung jeweils bis Ende Januar des Folgejahres eine jährliche Abrechnung zu.
 
@@ -1549,7 +1544,7 @@ Die Ausgleichsstelle kann Gesuche um vorübergehende Kostenbeteiligung an der Op
 Die Abrechnung muss mindestens enthalten:
 
 - a. Angaben über den zu vergütenden Frankenbetrag;
-- [tab] b.[^309] AHV-Nummer der versicherten Personen;
+- [tab] b.[^313] AHV-Nummer der versicherten Personen;
 - c. Anzahl ausbezahlter Taggelder;
 - d. Sozialversicherungsbeiträge; und
 - e. die Kosten für die besuchten arbeitsmarktlichen Massnahmen.
@@ -1560,13 +1555,13 @@ Die Abrechnung muss mindestens enthalten:
 
 ### 5. Abschnitt: Aufsichtskommission
 
-###### Art. 121[^310]
+###### Art. 121[^314]
 
-###### Art. 121a[^311] Ausschuss der Aufsichtskommission (Art. 89 AVIG)
+###### Art. 121a[^315] Ausschuss der Aufsichtskommission (Art. 89 AVIG)
 
 Die Aufsichtskommission kann Aufgaben nach Artikel 89 AVIG einem Ausschuss übertragen.
 
-###### Art. 121b[^312] Vermögensanlage des Ausgleichsfonds (Art. 89 Abs. 1 AVIG)
+###### Art. 121b[^316] Vermögensanlage des Ausgleichsfonds (Art. 89 Abs. 1 AVIG)
 
 <sup>1</sup> Die Aufsichtskommission entscheidet über die Anlage der Mittel*.*
 
@@ -1584,7 +1579,7 @@ Die Aufsichtskommission kann Aufgaben nach Artikel 89 AVIG einem Ausschuss über
 
 <sup>4</sup> AHV-Ausgleichskassen, die nachweisen, dass die Entschädigung die Kosten des Beitragsbezuges offensichtlich nicht deckt, können beim Bundesamt für Sozialversicherungen eine angemessene zusätzliche Entschädigung verlangen. Dieses Amt entscheidet im Einvernehmen mit der Ausgleichsstelle der Arbeitslosenversicherung.
 
-###### Art. 122a[^313] Anrechenbare Kosten der RAV, der LAM-Stelle und der kantonalen Amtsstelle (Art. 92 Abs. 7 AVIG)
+###### Art. 122a[^317] Anrechenbare Kosten der RAV, der LAM-Stelle und der kantonalen Amtsstelle (Art. 92 Abs. 7 AVIG)
 
 <sup>1</sup> Anrechenbar sind die Betriebskosten und Investitionskosten.
 
@@ -1600,11 +1595,11 @@ Die Aufsichtskommission kann Aufgaben nach Artikel 89 AVIG einem Ausschuss über
 
 <sup>7</sup> Bis spätestens Ende Januar reicht der Kanton der Ausgleichsstelle eine detaillierte Abrechnung über die effektiv entstandenen Kosten des Vorjahres ein.
 
-<sup>8</sup> Die Ausgleichsstelle prüft die Abrechnung nach den Vorgaben der Verordnung vom 29. Juni 2001[^314] über die Entschädigung der Kantone für den Vollzug des Arbeitslosenversicherungsgesetzes.[^315]
+<sup>8</sup> Die Ausgleichsstelle prüft die Abrechnung nach den Vorgaben der Verordnung vom 29. Juni 2001[^318] über die Entschädigung der Kantone für den Vollzug des Arbeitslosenversicherungsgesetzes.[^319]
 
 <sup>9</sup> Die kantonale Amtsstelle führt über die mit Beiträgen der Arbeitslosenversicherung angeschafften Objekte ein Inventar. Solche Objekte dürfen nur mit Zustimmung der Ausgleichsstelle veräussert oder zweckentfremdet werden. Ihr Restwert muss bei der Abrechnung abgezogen werden.
 
-###### Art. 122b[^316] Vereinbarung mit den Trägern der Arbeitslosenkassen (Art. 92 Abs. 6 AVIG)
+###### Art. 122b[^320] Vereinbarung mit den Trägern der Arbeitslosenkassen (Art. 92 Abs. 6 AVIG)
 
 <sup>1</sup>
 
@@ -1620,11 +1615,11 @@ Die Vereinbarung nach Artikel 92 Absatz 6 AVIG regelt die Zusammenarbeit zwische
 
 <sup>2</sup> Das WBF kann die Ausarbeitung der Vereinbarung sowie die Evaluation der erreichten Wirkungen einer durch die Ausgleichsstelle geleiteten Kommission übertragen, in welcher die Kassen vertreten sind.
 
-<sup>3</sup> Hat ein Träger für ein Kalenderjahr die Vereinbarung nicht unterzeichnet, so wird die Vergütung seiner anrechenbaren Kosten auf Grund der erzielten Leistung festgelegt. Die Bemessung der Leistungsindikatoren erfolgt analog der Leistungsvereinbarung nach Artikel 92 Absatz 6 AVIG, die das WBF mit den anderen Kassenträgern abgeschlossen hat. Befindet sich die Leistung einer Arbeitslosenkasse innerhalb der neutralen Zone oder in der Bonuszone, so werden dem Träger 100 Prozent der anrechenbaren Kosten nach der Verordnung vom 12. Februar 1986[^317] über die Verwaltungskostenentschädigung der Arbeitslosenkassen entschädigt. Befindet sich die Leistung in der Maluszone, so wird die Malusregelung der Leistungsvereinbarung angewendet, die mit den anderen Trägern abgeschlossen wurde.
+<sup>3</sup> Hat ein Träger für ein Kalenderjahr die Vereinbarung nicht unterzeichnet, so wird die Vergütung seiner anrechenbaren Kosten auf Grund der erzielten Leistung festgelegt. Die Bemessung der Leistungsindikatoren erfolgt analog der Leistungsvereinbarung nach Artikel 92 Absatz 6 AVIG, die das WBF mit den anderen Kassenträgern abgeschlossen hat. Befindet sich die Leistung einer Arbeitslosenkasse innerhalb der neutralen Zone oder in der Bonuszone, so werden dem Träger 100 Prozent der anrechenbaren Kosten nach der Verordnung vom 12. Februar 1986[^321] über die Verwaltungskostenentschädigung der Arbeitslosenkassen entschädigt. Befindet sich die Leistung in der Maluszone, so wird die Malusregelung der Leistungsvereinbarung angewendet, die mit den anderen Trägern abgeschlossen wurde.
 
 <sup>4</sup> Das WBF definiert die erforderliche Minimalstruktur für die Bereitschaftsfunktion der Arbeitslosenkassen. Es legt die Bereitschaftskosten so fest, dass die bestehende Qualifikation des Personals erhalten bleibt und ein rascher Aufbau der Strukturen bei einem Wiederanstieg der Anzahl der Arbeitslosen gewährleistet ist.
 
-###### Art. 122c[^318] Vereinbarung mit RAV, LAM-Stelle und kantonaler Amtsstelle (Art. 92 Abs. 7 AVIG)
+###### Art. 122c[^322] Vereinbarung mit RAV, LAM-Stelle und kantonaler Amtsstelle (Art. 92 Abs. 7 AVIG)
 
 <sup>1</sup>
 
@@ -1645,11 +1640,11 @@ Die Vereinbarung nach Artikel 92 Absatz 7 AVIG regelt die Zusammenarbeit zwische
 
 <sup>5</sup> Hat ein Kanton die vorgeschlagene Vereinbarung nicht unterzeichnet, so bestimmt das WBF per Verfügung darüber, in welchem Umfang diese angewendet wird.
 
-###### Art. 123[^319]
+###### Art. 123[^323]
 
 # Vierter Titel: Verschiedene Bestimmungen
 
-###### Art. 124[^320] Nachzahlungen an bevorschussende Dritte (Art. 94 Abs. 3 AVIG)
+###### Art. 124[^324] Nachzahlungen an bevorschussende Dritte (Art. 94 Abs. 3 AVIG)
 
 <sup>1</sup> Die bevorschussende Stelle hat ihren Anspruch bei der zuständigen Arbeitslosenkasse im Zeitpunkt der Ausrichtung des Vorschusses geltend zu machen.
 
@@ -1660,9 +1655,9 @@ Als Vorschussleistungen gelten:
 - a. freiwillige Leistungen, sofern die versicherte Person zu deren Rückerstattung verpflichtet ist und sie der Auszahlung der Nachzahlung an die bevorschussende Stelle schriftlich zugestimmt hat;
 - b. von Gesetzes wegen oder aufgrund eines Vertrages erbrachte Leistungen, soweit aus dem Gesetz oder dem Vertrag ein eindeutiges Rückforderungsrecht infolge der Nachzahlung abgeleitet werden kann.
 
-###### Art. 124a[^321]
+###### Art. 124a[^325]
 
-###### Art. 125[^322] Datenaufbewahrung (Art. 46 ATSG; Art. 96c Abs. 3 AVIG)
+###### Art. 125[^326] Datenaufbewahrung (Art. 46 ATSG; Art. 96c Abs. 3 AVIG)
 
 <sup>1</sup> Daten aus Geschäftsbüchern und Buchungsbelegen sind zehn Jahre aufzubewahren.
 
@@ -1670,7 +1665,7 @@ Als Vorschussleistungen gelten:
 
 <sup>3</sup> Die Ausgleichsstelle der Arbeitslosenversicherung überwacht die Datenaufbewahrung.
 
-###### Art. 126 Datenschutzrechte der betroffenen Person (Art. 96b, 96c und 97a AVIG)<sup>[^323]</sup>
+###### Art. 126 Datenschutzrechte der betroffenen Person (Art. 96b, 96c und 97a AVIG)<sup>[^327]</sup>
 
 <sup>1</sup>
 
@@ -1680,7 +1675,7 @@ Bei der Anmeldung und der Geltendmachung von Ansprüchen werden die betroffenen 
 - b. den Zweck der Informationssysteme;
 - c. die bearbeiteten Daten;
 - d. gegebenenfalls die Empfänger oder die Kategorien von Empfängern, denen die Personendaten bekanntgegeben werden;
-- e. ihre Rechte.[^324]
+- e. ihre Rechte.[^328]
 
 <sup>2</sup>
 
@@ -1692,27 +1687,27 @@ Die betroffene Person kann von den Stellen, welche die Daten bearbeiten, verlang
 
 <sup>3</sup> Die betroffene Person kann zudem verlangen, dass eine Berichtigung, Ergänzung oder Vernichtung von Daten auch denjenigen Stellen mitgeteilt wird, an welche die Daten weitergegeben wurden.
 
-<sup>4</sup> …[^325]
+<sup>4</sup> …[^329]
 
-<sup>5</sup> Beteiligen sich mehrere Durchführungsstellen an einem gemeinsamen Informationssystem, so ist eine zu bezeichnen, die insgesamt die Verantwortung trägt.[^326]
+<sup>5</sup> Beteiligen sich mehrere Durchführungsstellen an einem gemeinsamen Informationssystem, so ist eine zu bezeichnen, die insgesamt die Verantwortung trägt.[^330]
 
-###### Art. 126a[^327] Kosten der Bekanntgabe und Publikation von Daten (Art. 97a Abs. 6 AVIG)
+###### Art. 126a[^331] Kosten der Bekanntgabe und Publikation von Daten (Art. 97a Abs. 6 AVIG)
 
-<sup>1</sup> In Fällen nach Artikel 97*a* Absatz 4 AVIG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Es gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^328].[^329]
+<sup>1</sup> In Fällen nach Artikel 97*a* Absatz 4 AVIG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Es gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^332].[^333]
 
 <sup>2</sup> Für Publikationen nach Artikel 97*a* Absatz 3 AVIG wird eine kostendeckende Gebühr erhoben.
 
 <sup>3</sup> Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus anderen wichtigen Gründen ermässigt oder erlassen werden.
 
-###### Art. 127[^330]
+###### Art. 127[^334]
 
-###### Art. 128[^331] Zuständigkeit des kantonalen Versicherungsgerichts (Art. 100 Abs. 3 AVIG)
+###### Art. 128[^335] Zuständigkeit des kantonalen Versicherungsgerichts (Art. 100 Abs. 3 AVIG)
 
-<sup>1</sup> Die Zuständigkeit des kantonalen Versicherungsgerichts für die Beurteilung von Beschwerden gegen Kassenverfügungen richtet sich sinngemäss nach den Artikeln 77 und 119.[^332]
+<sup>1</sup> Die Zuständigkeit des kantonalen Versicherungsgerichts für die Beurteilung von Beschwerden gegen Kassenverfügungen richtet sich sinngemäss nach den Artikeln 77 und 119.[^336]
 
 <sup>2</sup> Zuständig für die Beurteilung von Beschwerden gegen Verfügungen einer kantonalen Amtsstelle ist das Versicherungsgericht desselben Kantons.
 
-###### Art. 128a[^333] Übriges Verfahren (Art. 34 ATSG, 102 AVIG)<sup>[^334]</sup>
+###### Art. 128a[^337] Übriges Verfahren (Art. 34 ATSG, 102 AVIG)<sup>[^338]</sup>
 
 <sup>1</sup> Die Entscheide der letzten kantonalen Instanz sind den Parteien, der Vorinstanz, der kantonalen Amtsstelle und der Ausgleichsstelle der Arbeitslosenversicherung zu eröffnen.
 
@@ -1723,44 +1718,52 @@ Der Ausgleichsstelle der Arbeitslosenversicherung sind überdies zu eröffnen:
 - a. Einstellungsverfügungen nach Artikel 30 Absatz 1 Buchstaben c und d AVIG, sofern diese nicht durch die RAV erlassen werden (Art. 85*b* Abs. 1 AVIG);
 - b. Einstellungsverfügungen nach Artikel 30 Absatz 1 Buchstabe e AVIG, sofern die Auskunftspflicht gegenüber der kantonalen Amtsstelle oder dem Arbeitsamt verletzt wurde und die Verfügungen nicht durch die RAV erlassen werden (Art. 85*b* Abs. 1 AVIG);
 - c. Einstellungsverfügungen nach Artikel 30 Absatz 4 AVIG;
-- d.[^335] …
+- d.[^339] …
 - e. Verfügungen nach Artikel 36 Absatz 4 und Artikel 45 Absatz 4 AVIG;
 - f. Verfügungen über Fälle, die gestützt auf Artikel 81 Absatz 2 AVIG der kantonalen Amtsstelle oder einer von dieser bezeichneten Stelle zum Entscheid unterbreitet worden sind;
 - g. Verfügungen nach Artikel 85 Absatz 1 Buchstabe d AVIG, sofern diese nicht durch die RAV erlassen werden (Art. 85*b* Abs. 1 AVIG);
 - h. Entscheide über Erlassgesuche nach Artikel 95 AVIG;
 - i. Einspracheentscheide über Verfügungen, die gemäss Buchstaben a–h der Ausgleichsstelle der Arbeitslosenversicherung zu eröffnen sind, sowie Einspracheentscheide, die von einer anderen als der verfügenden Stelle erlassen werden (Art. 100 Abs. 2 AVIG).
 
-###### Art. 129[^336]
+###### Art. 129[^340]
 
-###### Art. 129a[^337] Verhältnis zum europäischen Recht
+###### Art. 129a[^341] Verhältnis zum europäischen Recht
 
 Mitgliedstaaten der Europäischen Gemeinschaft im Sinn von Artikel 14 Absatz 3 AVIG sind diejenigen Mitgliedstaaten der Europäischen Union, für die das in Artikel 121 Absatz 1 Buchstabe a AVIG erwähnte Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit gilt.
 
 # Fünfter Titel: Schlussbestimmungen
 
-###### Art. 130[^338] Aufhebung bisherigen Rechts
+###### Art. 130[^342] Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. Februar 1986[^339] über die Verwaltungskostenbeschwerden der Arbeitslosenkassen wird aufgehoben
+Die Verordnung vom 25. Februar 1986[^343] über die Verwaltungskostenbeschwerden der Arbeitslosenkassen wird aufgehoben
 
-###### Art. 131[^340] Änderung bisherigen Rechts
+###### Art. 131[^344] Änderung bisherigen Rechts
 
-…[^341]
+…[^345]
 
-###### Art. 131a[^342]
+###### Art. 131a[^346]
 
-###### Art. 132[^343] Inkrafttreten
+###### Art. 132[^347] Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt mit Ausnahme von Artikel 76 Absätze 1 Buchstabe c und 2 am 1. Januar 1984 in Kraft.
 
 <sup>2</sup> Artikel 76 Absätze 1 Buchstabe c und 2 tritt am 1. Januar 1985 in Kraft.
 
-# Schlussbestimmung der Änderung vom 25. April 1985[^344]
+# Schlussbestimmung der Änderung vom 25. April 1985[^348]
 
-# Schlussbestimmungen der Änderung vom 6. November 1996[^345]
+# Schlussbestimmungen der Änderung vom 6. November 1996[^349]
 
-# Übergangsbestimmung zur Änderung vom 2. März 2012[^346]
+# Übergangsbestimmung zur Änderung vom 2. März 2012[^350]
 
-In Bezug auf Island, Liechtenstein, und Norwegen gilt bis zum Inkrafttreten der Änderung vom 12. November 2015[^347] von Anhang K des Übereinkommens vom 4. Januar 1960[^348] zur Errichtung der Europäischen Freihandelsassoziation das bisherige Recht.
+In Bezug auf Island, Liechtenstein, und Norwegen gilt bis zum Inkrafttreten der Änderung vom 12. November 2015[^351] von Anhang K des Übereinkommens vom 4. Januar 1960[^352] zur Errichtung der Europäischen Freihandelsassoziation das bisherige Recht.
+
+# Übergangsbestimmung zur Änderung vom 30. August 2023[^353]
+
+<sup>1</sup> Wurde für die Ausrichtung von monatlichen freiwilligen Leistungen des Arbeitgebers an weibliche Versicherte kein Zeitraum festgelegt, so erfolgt die Berechnung nach Artikel 10*d* Absatz 1 aufgrund der Anzahl Monate bis zum Erreichen des in Buchstabe a Buchstaben a–d der Übergangsbestimmungen der Änderung vom 17. Dezember 2021[^354] des AHVG[^355] festgelegten Referenzalters.
+
+<sup>2</sup> Als Altersleistungen der beruflichen Vorsorge, die von der Arbeitslosenentschädigung abzuziehen sind, gelten Leistungen der obligatorischen und der überobligatorischen beruflichen Vorsorge, die der weiblichen Versicherten vor Erreichen des in Buchstabe a Buchstaben a–d der Übergangsbestimmungen der Änderung vom 17. Dezember 2021 des AHVG festgelegten Referenzalters ausbezahlt werden.
+
+<sup>3</sup> Weibliche Versicherte, denen innerhalb der letzten vier Jahre vor Erreichen des in Buchstabe a Buchstaben a–d der Übergangsbestimmungen der Änderung vom 17. Dezember 2021 des AHVG festgelegten Referenzalters aufgrund von Artikel 13 AVIG eine Rahmenfrist für den Leistungsbezug eröffnet wird, haben Anspruch auf zusätzliche 120 Taggelder.
 
 Anhang
 
@@ -1810,15 +1813,15 @@ Anhang
 [^32]: SR 831.40
 [^33]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^34]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^35]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^36]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^35]: SR 831.10
+[^36]: Fassung gemäss Anhang Ziff. 12 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^37]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^38]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^39]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2002 1094). Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. April 2012 (AS 2012 1203).
-[^40]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
-[^41]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^42]: Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
-[^43]: Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Juni 2002 (AS 2002 1094).
+[^39]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^40]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^41]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2002 1094). Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. April 2012 (AS 2012 1203).
+[^42]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
+[^43]: Aufgehoben durch Anhang Ziff. 12 der V vom 30. Aug. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 506).
 [^44]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^45]: Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 845).
 [^46]: Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
@@ -1871,8 +1874,8 @@ Anhang
 [^93]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
 [^94]: Fassung gemäss Ziff. I der V vom 11. Nov. 1992, in Kraft seit 1. Jan. 1993 (AS 1992 2409).
 [^95]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^96]: Fassung gemäss Ziff. I 6 der V über das Stabilisierungsprogramm 1998 vom 11. Aug. 1999, in Kraft seit 1. Sept. 1999 (AS 1999 2387).
-[^97]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^96]: Fassung gemäss Anhang Ziff. 12 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^97]: SR 831.10
 [^98]: Aufgehoben durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
 [^99]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^100]: SR 210
@@ -1916,211 +1919,218 @@ Anhang
 [^138]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^139]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^140]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^141]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^142]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^143]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^144]: Aufgehoben durch Ziff. I der V vom 28. Aug. 1991, mit Wirkung seit 1. Jan. 1992 (AS 1991 2132).
-[^145]: Fassung gemäss Ziff. I der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3071).
-[^146]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^147]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^148]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
-[^149]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^150]: Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
-[^151]: Eingefügt durch Ziff. I der V vom 25. April 1985 (AS 1985 648). Aufgehoben durch Ziff. I der V vom 24. Nov. 1999, mit Wirkung seit 1. Jan. 2000 (AS 2000 174).
-[^152]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3071).
-[^153]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
-[^154]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^155]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^156]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2875).
-[^157]: Eingefügt durch Ziff. I der V vom 19. Sept. 2003 (AS 2003 3491). Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft vom 1. Febr. 2016 bis zum 31. Juli 2017 (AS 2016 351).
-[^158]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132). Laut Ziff. II kann die Karenzfrist von zwei Wochen nach Abs. 4 bereits vor dem Inkrafttreten dieser Änd. zu laufen beginnen, sofern die Kurzarbeit vorangemeldet worden ist.
-[^159]: Fassung gemäss Ziff. I der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3071).
-[^160]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
-[^161]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^162]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^163]: Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft vom 1. Sept. 2020 bis zum 30. Juni 2021 (AS 2020 2875, 2021 382).
-[^164]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^165]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^166]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^167]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^168]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
-[^169]: Aufgehoben durch Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^170]: Aufgehoben durch Ziff. I der V vom 26. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 339).
-[^171]: Fassung gemäss Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^172]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
-[^173]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
-[^174]: Aufgehoben durch Ziff. I der V vom 28. Aug. 1991, mit Wirkung seit 1. Jan. 1992 (AS 1991 2132).
-[^175]: Fassung gemäss Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
-[^176]: Fassung gemäss Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
-[^177]: Aufgehoben durch Ziff. I der V vom 24. Nov. 1999, mit Wirkung seit 1. Jan. 2000 (AS 2000 174).
-[^178]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
-[^179]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^180]: Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
-[^181]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^182]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
-[^183]: Aufgehoben durch Ziff. I der V vom 26. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 339).
+[^141]: Fassung gemäss Anhang Ziff. 12 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^142]: SR 831.10
+[^143]: Fassung gemäss Anhang Ziff. 12 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^144]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^145]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^146]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^147]: Aufgehoben durch Ziff. I der V vom 28. Aug. 1991, mit Wirkung seit 1. Jan. 1992 (AS 1991 2132).
+[^148]: Fassung gemäss Ziff. I der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3071).
+[^149]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^150]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^151]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
+[^152]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^153]: Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
+[^154]: Eingefügt durch Ziff. I der V vom 25. April 1985 (AS 1985 648). Aufgehoben durch Ziff. I der V vom 24. Nov. 1999, mit Wirkung seit 1. Jan. 2000 (AS 2000 174).
+[^155]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3071).
+[^156]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
+[^157]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^158]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^159]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2875).
+[^160]: Eingefügt durch Ziff. I der V vom 19. Sept. 2003 (AS 2003 3491). Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft vom 1. Febr. 2016 bis zum 31. Juli 2017 (AS 2016 351).
+[^161]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132). Laut Ziff. II kann die Karenzfrist von zwei Wochen nach Abs. 4 bereits vor dem Inkrafttreten dieser Änd. zu laufen beginnen, sofern die Kurzarbeit vorangemeldet worden ist.
+[^162]: Eingefügt durch Ziff. I der V vom 24. Jan. 2024, in Kraft seit 1. Jan. 2024 (AS 2024 62).
+[^163]: Fassung gemäss Ziff. I der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3071).
+[^164]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
+[^165]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^166]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^167]: Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft vom 1. Sept. 2020 bis zum 30. Juni 2021 (AS 2020 2875, 2021 382).
+[^168]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^169]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^170]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^171]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^172]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
+[^173]: Aufgehoben durch Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^174]: Aufgehoben durch Ziff. I der V vom 26. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 339).
+[^175]: Fassung gemäss Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^176]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
+[^177]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
+[^178]: Aufgehoben durch Ziff. I der V vom 28. Aug. 1991, mit Wirkung seit 1. Jan. 1992 (AS 1991 2132).
+[^179]: Fassung gemäss Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
+[^180]: Fassung gemäss Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
+[^181]: Aufgehoben durch Ziff. I der V vom 24. Nov. 1999, mit Wirkung seit 1. Jan. 2000 (AS 2000 174).
+[^182]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
+[^183]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^184]: Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
-[^185]: Aufgehoben durch Ziff. I der V vom 28. Aug. 1991, mit Wirkung seit 1. Jan. 1992 (AS 1991 2132).
-[^186]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^187]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^188]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^189]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^190]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^191]: SR 281.1
-[^192]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^193]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
-[^194]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^195]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^196]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^197]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^198]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^199]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^200]: Eingefügt durch Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^201]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^202]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^203]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^204]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^205]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^206]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^207]: Aufgehoben durch Ziff. I der V vom 18. Dez. 1996 (AS 1997 60). Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^208]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
+[^185]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^186]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
+[^187]: Aufgehoben durch Ziff. I der V vom 26. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 339).
+[^188]: Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
+[^189]: Aufgehoben durch Ziff. I der V vom 28. Aug. 1991, mit Wirkung seit 1. Jan. 1992 (AS 1991 2132).
+[^190]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^191]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^192]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^193]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^194]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^195]: SR 281.1
+[^196]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^197]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
+[^198]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^199]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^200]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^201]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^202]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^203]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^204]: Eingefügt durch Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^205]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^206]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^207]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^208]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^209]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^210]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^211]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^212]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^213]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^214]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^210]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^211]: Aufgehoben durch Ziff. I der V vom 18. Dez. 1996 (AS 1997 60). Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^212]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
+[^213]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^214]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^215]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^216]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
-[^217]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
-[^218]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^216]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^217]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^218]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^219]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^220]: Eingefügt durch Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^221]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^222]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
-[^223]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^224]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^225]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^226]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]. Heute: das Berufsbildungsgesetz vom 13. Dez. 2002 (SR 412.10).
+[^220]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
+[^221]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
+[^222]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^223]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^224]: Eingefügt durch Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^225]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^226]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
 [^227]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^228]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^229]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^230]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
-[^231]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^228]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^229]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^230]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]. Heute: das Berufsbildungsgesetz vom 13. Dez. 2002 (SR 412.10).
+[^231]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^232]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^233]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^234]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^235]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^236]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^233]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^234]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
+[^235]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^236]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^237]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^238]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^239]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^240]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^241]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^242]: SR 951.25
-[^243]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^244]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^245]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^246]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^247]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^248]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^249]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^250]: Eingefügt durch Ziff. I 6 der V über das Stabilisierungsprogramm 1998 vom 11. Aug. 1999 (AS 1999 2387). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^251]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^252]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^253]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^254]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^255]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^256]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^257]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Aufgehoben durch Art. 13 der V vom 19. Nov. 2003 über die Finanzierung der Arbeitslosenversicherung, mit Wirkung seit 1. Juli 2003 (AS 2003 4863).
-[^258]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
-[^259]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
-[^260]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^261]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
-[^262]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^263]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
-[^264]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
-[^265]: Eingefügt durch Ziff. I der V vom 29. Juni 2005 (AS 2005 3591). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^266]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^267]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2921).
-[^268]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^269]: Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
-[^270]: Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-[^271]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^272]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-[^273]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
-[^274]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^275]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^276]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^277]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^278]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^279]: Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
-[^280]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^281]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^239]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^240]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^241]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^242]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^243]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^244]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^245]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^246]: SR 951.25
+[^247]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^248]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^249]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^250]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^251]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^252]: Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^253]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^254]: Eingefügt durch Ziff. I 6 der V über das Stabilisierungsprogramm 1998 vom 11. Aug. 1999 (AS 1999 2387). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^255]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^256]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^257]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^258]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^259]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^260]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^261]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Aufgehoben durch Art. 13 der V vom 19. Nov. 2003 über die Finanzierung der Arbeitslosenversicherung, mit Wirkung seit 1. Juli 2003 (AS 2003 4863).
+[^262]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
+[^263]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
+[^264]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^265]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
+[^266]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^267]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
+[^268]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
+[^269]: Eingefügt durch Ziff. I der V vom 29. Juni 2005 (AS 2005 3591). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^270]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^271]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2921).
+[^272]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^273]: Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
+[^274]: Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+[^275]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^276]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+[^277]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
+[^278]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^279]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^280]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^281]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^282]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^283]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^284]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^285]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^286]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^287]: Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 mit Ausnahme von Abs. 2, in Kraft seit 1. April 2011 (AS 2010 5529).
-[^288]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5529).
-[^289]: Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-[^290]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^291]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-[^292]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-[^293]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^294]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
-[^295]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
-[^296]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^297]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^298]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
-[^299]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^300]: Aufgehoben durch Ziff. I der V vom 26. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 339).
-[^301]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^302]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^303]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^304]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^305]: Eingefügt durch Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
+[^283]: Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
+[^284]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^285]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^286]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^287]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^288]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^289]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^290]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^291]: Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 mit Ausnahme von Abs. 2, in Kraft seit 1. April 2011 (AS 2010 5529).
+[^292]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5529).
+[^293]: Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+[^294]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^295]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+[^296]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+[^297]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^298]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
+[^299]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
+[^300]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^301]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^302]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
+[^303]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^304]: Aufgehoben durch Ziff. I der V vom 26. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 339).
+[^305]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^306]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^307]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^308]: Eingefügt durch Anhang Ziff. 6 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^309]: Berichtigung vom 7. Febr. 2023 (AS 2023 53).
-[^310]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
-[^311]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^312]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^313]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-[^314]: SR 837.023.3
-[^315]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^316]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^317]: SR 837.12
-[^318]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^319]: Aufgehoben durch Ziff. I der V vom 11. Dez. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1996 295).
-[^320]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^321]: Eingefügt durch Ziff. I der V vom 25. April 1985 (AS 1985 648). Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3945).
-[^322]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^323]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
-[^324]: Fassung gemäss Anhang 2 Ziff. II 122 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^325]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2921).
-[^326]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
-[^327]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
-[^328]: SR 172.041.1
-[^329]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^330]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^331]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
-[^332]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^333]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
-[^334]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^335]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
-[^336]: Aufgehoben durch Ziff. II 100 der V über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^337]: Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1715). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1203).
-[^338]: Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-[^339]: [AS 1986 507]
-[^340]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^341]: Die Änderung kann unter AS 2011 1179 konsultiert werden.
-[^342]: Eingefügt durch Ziff. I der V vom 29. Juni 2005 (AS 2005 3591). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^343]: AS 2011 1241
-[^344]: AS 1985 648. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^345]: AS 1996 3071. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^346]: AS 2012 1203
-[^347]: AS 2015 5877
-[^348]: SR 0.632.31
+[^307]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^308]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^309]: Eingefügt durch Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
+[^310]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^311]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^312]: Eingefügt durch Anhang Ziff. 6 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^313]: Berichtigung vom 7. Febr. 2023 (AS 2023 53).
+[^314]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
+[^315]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^316]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^317]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+[^318]: SR 837.023.3
+[^319]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^320]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^321]: SR 837.12
+[^322]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^323]: Aufgehoben durch Ziff. I der V vom 11. Dez. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1996 295).
+[^324]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^325]: Eingefügt durch Ziff. I der V vom 25. April 1985 (AS 1985 648). Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3945).
+[^326]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^327]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
+[^328]: Fassung gemäss Anhang 2 Ziff. II 122 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^329]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2921).
+[^330]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
+[^331]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
+[^332]: SR 172.041.1
+[^333]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^334]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^335]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
+[^336]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^337]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
+[^338]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^339]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
+[^340]: Aufgehoben durch Ziff. II 100 der V über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^341]: Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1715). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1203).
+[^342]: Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+[^343]: [AS 1986 507]
+[^344]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^345]: Die Änderung kann unter AS 2011 1179 konsultiert werden.
+[^346]: Eingefügt durch Ziff. I der V vom 29. Juni 2005 (AS 2005 3591). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^347]: AS 2011 1241
+[^348]: AS 1985 648. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^349]: AS 1996 3071. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^350]: AS 2012 1203
+[^351]: AS 2015 5877
+[^352]: SR 0.632.31
+[^353]: AS 2023 506
+[^354]: AS 2023 92
+[^355]: SR 831.10

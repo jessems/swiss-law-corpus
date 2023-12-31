@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20230901-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance-chômage obligatoire et l’indemnité en cas d�
 
 (Ordonnance sur l’assurance-chômage, OACI)
 
-du 31 août 1983 (État le 1<sup>er</sup> septembre 2023)
+du 31 août 1983 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -186,21 +186,21 @@ Les montants affectés à la prévoyance professionnelle sont déduits des prest
 
 <sup>1</sup> Lorsque des prestations volontaires mensuelles ont été convenues pour une période déterminée, le montant maximum du gain annuel assuré visé à l’art. 3, al. 2, LACI est déduit de la somme de ces prestations mensuelles ’et le résultat est divisé par le nombre de mois convenu. Le montant qui en résulte est déduit de l’indemnité de chômage.
 
-<sup>2</sup> Si aucune période n’a été fixée, le calcul visé à l’al. 1 est effectué sur la base du nombre de mois qui précèdent l’âge ordinaire de l’AVS.
+<sup>2</sup> Si aucune période n’a été fixée, le calcul visé à l’al. 1 est effectué sur la base du nombre de mois qui précèdent l’âge de référence fixé à l’art. 21, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^35].[^36]
 
-###### Art. 10e[^35] Délais-cadre d’indemnisation (art. 11, al. 1 LACI)
+###### Art. 10e[^37] Délais-cadre d’indemnisation (art. 11, al. 1 LACI)
 
 Le délai-cadre d’indemnisation de l’assuré qui a perçu des prestations volontaires de l’employeur commence à courir le premier jour où la perte de travail est prise en considération et où toutes les conditions à remplir pour avoir droit à l’indemnité de chômage sont réunies (art. 9, al. 2, LACI).
 
-###### Art. 10f[^36] Périodes assimilées à des périodes de cotisation (art. 11a, al. 2, et 13 LACI)
+###### Art. 10f[^38] Périodes assimilées à des périodes de cotisation (art. 11a, al. 2, et 13 LACI)
 
 Les périodes pendant lesquelles la perte de travail n’est pas prise en considération en raison du versement, par l’employeur, de prestations volontaires sont assimilées à des périodes de cotisation. Les prestations volontaires non prises en compte n’entrent pas dans le calcul de la période de cotisation.
 
-###### Art. 10g[^37] Gain assuré (art. 11a, al. 2, et 23, al. 1, LACI)
+###### Art. 10g[^39] Gain assuré (art. 11a, al. 2, et 23, al. 1, LACI)
 
 Les prestations volontaires prises en compte entrent dans le calcul du gain assuré selon l’art. 37. Lorsque, pendant la période visée à l’art. 10*c*, l’assuré a exercé une activité salariée, le calcul du gain assuré est basé, dans la mesure où il est favorable à l’assuré, sur le salaire perçu.
 
-###### Art. 10h[^38] Perte de travail à prendre en considération en cas de résiliation anticipée des rapports de travail d’un commun accord (art. 11, al. 3, et 11a LACI)
+###### Art. 10h[^40] Perte de travail à prendre en considération en cas de résiliation anticipée des rapports de travail d’un commun accord (art. 11, al. 3, et 11a LACI)
 
 <sup>1</sup> S’il y a résiliation anticipée des rapports de travail d’un commun accord, la perte de travail, pendant la période correspondant au délai de congé, ou jusqu’au terme prévu par le contrat dans le cas des contrats à durée déterminée, n’est pas prise en considération tant que les prestations de l’employeur couvrent la perte de revenu afférant à cette période.
 
@@ -216,22 +216,11 @@ Les prestations volontaires prises en compte entrent dans le calcul du gain assu
 
 <sup>4</sup> La période de cotisation des personnes occupées à temps partiel est calculée d’après les règles applicables aux travailleurs occupés à plein temps. Lorsque l’assuré exerce simultanément plusieurs activités à temps partiel, la période de cotisation ne compte qu’une seule fois.
 
-<sup>5</sup> …[^39]
+<sup>5</sup> …[^41]
 
-###### Art. 11a et 11b[^40]
+###### Art. 11a et 11b[^42]
 
-###### Art. 12 Période de cotisation des assurés à la retraite anticipée (art. 13, al. 3, LACI)
-
-<sup>1</sup> Pour les assurés qui ont été mis à la retraite avant d’avoir atteint l’âge donnant droit aux prestations de l’AVS, seule est prise en compte, comme période de cotisation, l’activité soumise à cotisation qu’ils ont exercée après leur mise à la retraite.
-
-<sup>2</sup>
-
-L’al. 1 n’est pas applicable lorsque l’assuré:
-
-- a. a été mis à la retraite anticipée pour des raisons d’ordre économique ou sur la base de réglementations impératives entrant dans le cadre de la prévoyance professionnelle et
-- b.[^41] a droit à des prestations de retraite inférieures à l’indemnité de chômage à laquelle il a droit en vertu de l’art. 22 LACI.[^42]
-
-<sup>3</sup> Sont considérées comme des prestations de vieillesse les prestations de la prévoyance professionnelle obligatoire et surobligatoire, ainsi que les prestations de vieillesse d’une assurance-vieillesse étrangère, obligatoire ou facultative, quelles soient versées au titre d’une rente de vieillesse ordinaire ou d’une prestation de préretraite.[^43]
+###### Art. 12[^43]
 
 ###### Art. 12a[^44] Période de cotisation dans les professions où les changements fréquents d’employeur ou les contrats de durée limitée sont usuels (art. 13, al. 4 et 5, LACI)
 
@@ -441,9 +430,9 @@ Afin de faire valoir son droit à l’indemnité pour les périodes de contrôle
 
 L’assuré a droit à une avance convenable correspondant aux jours contrôlés lorsqu’il rend vraisemblable son droit aux indemnités.
 
-###### Art. 32[^99] Indemnisation des assurés à la retraite anticipée (art. 18c, al. 1, et 22 LACI<sup>)</sup><sup>[^100]</sup>
+###### Art. 32[^99] Prestations de vieillesse de la prévoyance professionnelle
 
-Sont considérées comme prestations de vieillesse les prestations de prévoyance professionnelle obligatoire et surobligatoire auxquelles l’assuré avait droit lorsqu’il a atteint la limite d’âge réglementaire pour la retraite anticipée.
+Sont considérées comme prestations de vieillesse de la prévoyance professionnelle à déduire de l’indemnité de chômage les prestations de la prévoyance professionnelle obligatoire et de la prévoyance professionnelle surobligatoire qui sont versées à l’assuré avant qu’il atteigne l’âge de référence fixé à l’art. 21, al. 1, LAVS[^100].
 
 ###### Art. 33[^101] Taux d’indemnisation (art. 22, al. 2 et 3, LACI)<sup>[^102]</sup>
 
@@ -572,27 +561,27 @@ Lorsque les mêmes parties reprennent les rapports de travail dans un délai d�
 
 <sup>5</sup> Le revenu provenant d’une activité indépendante est toujours pris en compte pendant la période de contrôle au cours de laquelle le travail a été fourni. Les frais attestés de matériel et de marchandise sont déduits du revenu brut. Les autres dépenses professionnelles font ensuite l’objet d’une déduction forfaitaire s’élevant à 20 % du revenu brut restant.[^144]
 
-###### Art. 41b[^145] Délai-cadre et nombre d’indemnités journalières pour les assurés proches de l’âge de la retraite (art. 27, al. 3, LACI)
+###### Art. 41b[^145] Délai-cadre et nombre d’indemnités journalières pour les assurés proches de l’âge de référence[^146] (art. 27, al. 3, LACI)
 
-<sup>1</sup> L’assuré pour lequel un délai-cadre d’indemnisation fondé sur l’art. 13 LACI a été ouvert dans les quatre ans précédant l’âge donnant droit à une rente ordinaire AVS a droit à 120 indemnités journalières supplémentaires.
+<sup>1</sup> L’assuré pour lequel un délai-cadre d’indemnisation fondé sur l’art. 13 LACI a été ouvert dans les quatre ans précédant l’âge de référence fixé à l’art. 21, al. 1, LAVS[^147] a droit à 120 indemnités journalières supplémentaires.[^148]
 
 <sup>2</sup> Le délai-cadre d’indemnisation est prolongé jusqu’à la fin du mois précédant celui du versement de la rente AVS.
 
 <sup>3</sup> Un nouveau délai-cadre d’indemnisation est ouvert lorsque l’assuré a épuisé son droit maximum aux indemnités si les conditions sont remplies.
 
-###### Art. 41c[^146]
+###### Art. 41c[^149]
 
-###### Art. 42[^147] Droit à l’indemnité journalière en cas d’incapacité de travail passagère (art. 28 LACI)
+###### Art. 42[^150] Droit à l’indemnité journalière en cas d’incapacité de travail passagère (art. 28 LACI)
 
-<sup>1</sup> Les assurés qui entendent faire valoir leur droit à l’indemnité journalière en cas d’incapacité passagère totale ou partielle de travail sont tenus d’annoncer leur incapacité de travail à l’office régional de placement (ORP), dans un délai d’une semaine à compter du début de celle‑ci.[^148]
+<sup>1</sup> Les assurés qui entendent faire valoir leur droit à l’indemnité journalière en cas d’incapacité passagère totale ou partielle de travail sont tenus d’annoncer leur incapacité de travail à l’office régional de placement (ORP), dans un délai d’une semaine à compter du début de celle‑ci.[^151]
 
-<sup>2</sup> Si l’assuré annonce son incapacité de travail après ce délai sans excuse valable et qu’il ne l’a pas non plus indiquée sur le formulaire «Indications de la personne assurée», il perd son droit à l’indemnité journalière pour les jours d’incapacité précédant sa communication.[^149]
+<sup>2</sup> Si l’assuré annonce son incapacité de travail après ce délai sans excuse valable et qu’il ne l’a pas non plus indiquée sur le formulaire «Indications de la personne assurée», il perd son droit à l’indemnité journalière pour les jours d’incapacité précédant sa communication.[^152]
 
-###### Art. 43[^150]
+###### Art. 43[^153]
 
 ### Section 4 Suspension du droit à l’indemnité
 
-###### Art. 44[^151] Chômage imputable à une faute de l’assuré<sup>[^152]</sup> (art. 30, al. 1, let. a, LACI)<sup>[^153]</sup>
+###### Art. 44[^154] Chômage imputable à une faute de l’assuré<sup>[^155]</sup> (art. 30, al. 1, let. a, LACI)<sup>[^156]</sup>
 
 <sup>1</sup>
 
@@ -603,13 +592,13 @@ Est notamment réputé sans travail par sa propre faute l’assuré qui:
 - c. a résilié lui-même un contrat de travail vraisemblablement de longue durée et en a conclu un autre dont il savait ou aurait dû savoir qu’il ne serait que de courte durée, sauf s’il ne pouvait être exigé de lui qu’il conservât son ancien emploi;
 - d. a refusé un emploi convenable de durée indéterminée au profit d’un contrat de travail dont il savait ou aurait dû savoir qu’il ne serait que de courte durée.
 
-<sup>2</sup> …[^154]
+<sup>2</sup> …[^157]
 
-###### Art. 45[^155] Début du délai de suspension et durée de la suspension (art. 30, al. 3 et 3<sup>bis</sup>, LACI)
+###### Art. 45[^158] Début du délai de suspension et durée de la suspension (art. 30, al. 3 et 3<sup>bis</sup>, LACI)
 
 <sup>1</sup>
 
-Le délai de suspension du droit à l’indemnité prend effet à partir du premier jour qui suit:[^156]
+Le délai de suspension du droit à l’indemnité prend effet à partir du premier jour qui suit:[^159]
 
 - a. la cessation du rapport de travail lorsque l’assuré est devenu chômeur par sa propre faute;
 - b. l’acte ou la négligence qui fait l’objet de la décision.
@@ -635,7 +624,7 @@ Il y a faute grave lorsque, sans motif valable, l’assuré:
 
 ## Chapitre 2 Indemnité en cas de réduction de l’horaire de travail
 
-###### Art. 46[^157] Durée normale et durée réduite de travail (art. 31, al. 1, et 35, al. 1, LACI)
+###### Art. 46[^160] Durée normale et durée réduite de travail (art. 31, al. 1, et 35, al. 1, LACI)
 
 <sup>1</sup> Est réputée durée normale du travail, la durée contractuelle du travail accompli par le travailleur, mais au plus la durée selon l’usage local dans la branche économique en question. Pour les travailleurs dont le temps de travail est variable, l’horaire annuel moyen convenu contractuellement est considéré comme horaire normal de travail.
 
@@ -647,9 +636,9 @@ Il y a faute grave lorsque, sans motif valable, l’assuré:
 
 <sup>5</sup> Pendant le délai-cadre d’indemnisation, les heures de travail en plus accomplies par les travailleurs avant une nouvelle réduction de l’horaire de travail, mais pendant les douze derniers mois au plus, sont déduites de leur perte de travail.
 
-###### Art. 46a[^158]
+###### Art. 46a[^161]
 
-###### Art. 46b[^159] Perte de travail contrôlable (art. 31, al. 3, let. a, LACI)
+###### Art. 46b[^162] Perte de travail contrôlable (art. 31, al. 3, let. a, LACI)
 
 <sup>1</sup> La perte de travail n’est suffisamment contrôlable que si le temps de travail est contrôlé par l’entreprise.
 
@@ -674,7 +663,7 @@ L’autorité cantonale n’est habilitée à donner son accord qu’à conditio
 
 <sup>2</sup> La perte de travail d’un travailleur à domicile n’est prise en considération que dans la mesure où le salaire dudit travailleur pour une période de décompte est inférieur de 20 pour cent ou plus au salaire moyen que ledit travailleur a obtenu avant la première période de décompte, mais durant les douze derniers mois précédents au plus.
 
-###### Art. 48a[^160] Perte d’au moins 10 pour cent des heures de travail (art. 32, al. 1, let. b LACI)
+###### Art. 48a[^163] Perte d’au moins 10 pour cent des heures de travail (art. 32, al. 1, let. b LACI)
 
 <sup>1</sup> Si l’introduction de la réduction de l’horaire de travail ne coïncide pas avec le début d’une période de décompte et si aucune réduction de l’horaire n’a été effectuée durant la période de décompte précédente, la perte de travail d’au moins 10 % se calcule sur les heures normales de travail à compter du début de la réduction de l’horaire de travail.
 
@@ -682,7 +671,7 @@ L’autorité cantonale n’est habilitée à donner son accord qu’à conditio
 
 <sup>3</sup> Les périodes de décompte au cours desquelles le travail a été partiellement réduit au sens des al. 1 et 2 sont entièrement prises en compte pour déterminer la durée maximum d’indemnisation (art. 35 LACI).
 
-###### Art. 48b[^161] Analyse de l’entreprise (art. 31, al. 1<sup>bis</sup>, et 83, al. 1, let. s, LACI)
+###### Art. 48b[^164] Analyse de l’entreprise (art. 31, al. 1<sup>bis</sup>, et 83, al. 1, let. s, LACI)
 
 <sup>1</sup> Lorsque l’autorité cantonale a des raisons sérieuses de douter que la réduction de l’horaire de travail soit temporaire et permette de maintenir les emplois en question (art. 31, al. 1, let. d, LACI), elle peut demander à l’organe de compensation de confier l’analyse de l’entreprise à un tiers.
 
@@ -692,13 +681,13 @@ L’autorité cantonale n’est habilitée à donner son accord qu’à conditio
 
 Est réputé jour entier de travail le cinquième de la durée normale du travail hebdomadaire accompli par le travailleur (art. 46).
 
-###### Art. 50[^162] Délai d’attente (art. 32, al. 2, LACI)
+###### Art. 50[^165] Délai d’attente (art. 32, al. 2, LACI)
 
 <sup>1</sup> Pour déterminer le délai d’attente, il faut ajouter les périodes de décompte ayant donné lieu à une indemnisation pour cause de réduction de l’horaire de travail à celles ayant donné lieu à une indemnisation pour cause d’intempéries.
 
-<sup>2</sup> Pour chaque période de décompte, un délai d’attente d’un jour est déduit de la perte de travail à prendre en considération.[^163]
+<sup>2</sup> Pour chaque période de décompte, un délai d’attente d’un jour est déduit de la perte de travail à prendre en considération.[^166]
 
-<sup>3</sup> …[^164]
+<sup>3</sup> …[^167]
 
 ###### Art. 51 Pertes de travail consécutives à des mesures prises par les autorités ou dues à d’autres motifs indépendants de la volonté de l’employeur (art. 32, al. 3, LACI)
 
@@ -718,7 +707,7 @@ La perte de travail est notamment à prendre en considération lorsqu’elle est
 
 <sup>4</sup> La perte de travail causée par un dommage n’est pas prise en considération tant qu’elle est couverte par une assurance privée. Si l’employeur ne s’est pas assuré contre une telle perte de travail, bien que cela eût été possible, la perte de travail n’est prise en considération qu’à l’expiration du délai de résiliation applicable au contrat de travail individuel.
 
-###### Art. 51a[^165] Perte de travail due à une baisse de la clientèle imputable aux conditions météorologiques (art. 32, al. 3, LACI)
+###### Art. 51a[^168] Perte de travail due à une baisse de la clientèle imputable aux conditions météorologiques (art. 32, al. 3, LACI)
 
 <sup>1</sup> Une perte de travail est prise en considération lorsqu’elle est imputable à des conditions météorologiques exceptionnelles qui immobilisent l’entreprise ou restreignent considérablement son activité.
 
@@ -749,6 +738,12 @@ Un secteur d’exploitation est assimilé à une entreprise lorsqu’il constitu
 
 <sup>2</sup> Lorsqu’une entreprise connaît différentes périodes de salaire, la période de décompte correspondante, d’un mois ou de quatre semaines, est applicable à l’indemnité en cas de réduction de l’horaire de travail.
 
+###### Art. 53a[^169] Autorisation pour les formateurs (art. 32, al. 6, LACI)
+
+<sup>1</sup> L’employeur qui souhaite obtenir une autorisation visée à l’art. 32, al. 6, LACI, doit en faire la demande à l’autorité cantonale compétente dans le délai prévu à l’art. 36, al. 1, LACI avant que le formateur puisse poursuivre la formation pendant les heures qui comptent comme une perte de travail à prendre en considération.
+
+<sup>2</sup> Lorsque le préavis de réduction de l’horaire de travail doit être renouvelé en application de l’art. 36, al. 1, dernière phrase LACI, une nouvelle demande d’autorisation doit être déposée.
+
 ###### Art. 54 Perte de travail à prendre en considération en cas de réduction de l’horaire de travail avant ou après des jours fériés ou des vacances d’entreprise (art. 33, al. 1, let. c, LACI)
 
 <sup>1</sup>
@@ -758,9 +753,9 @@ La perte de travail n’est pas prise en considération:
 - a. durant les deux jours de travail qui précèdent ou suivent immédiatement des jours fériés ne tombant pas sur un samedi ou un dimanche;
 - b. durant les cinq jours de travail immédiatement avant et après les vacances d’entreprise.
 
-<sup>2</sup> Dans les cas relevant de l’al. 1, let. b, l’organe de compensation de l’assurance-chômage[^166] peut, sur requête de l’employeur, accorder des dérogations, à condition que des circonstances particulières permettent d’exclure tout abus. L’employeur doit présenter sa requête à l’autorité cantonale, qui la transmettra à l’organe de compensation de l’assurance-chômage avec son préavis.[^167]
+<sup>2</sup> Dans les cas relevant de l’al. 1, let. b, l’organe de compensation de l’assurance-chômage[^170] peut, sur requête de l’employeur, accorder des dérogations, à condition que des circonstances particulières permettent d’exclure tout abus. L’employeur doit présenter sa requête à l’autorité cantonale, qui la transmettra à l’organe de compensation de l’assurance-chômage avec son préavis.[^171]
 
-###### Art. 54a[^168] Fluctuations saisonnières de l’emploi (art. 33, al. 1, let. b, et 3, LACI)
+###### Art. 54a[^172] Fluctuations saisonnières de l’emploi (art. 33, al. 1, let. b, et 3, LACI)
 
 Les fluctuations de l’emploi sont réputées saisonnières lorsque la perte de travail n’excède pas la perte de travail moyenne des deux années précédentes.
 
@@ -774,19 +769,19 @@ L’indemnité en cas de réduction de l’horaire de travail pour les travaille
 
 <sup>2</sup> Lorsque la réduction de l’horaire de travail atteint cent pour cent, l’indemnité en cas de réduction de cet horaire se calcule d’après le salaire convenu contractuellement pour la période qui suit la mise au courant.
 
-###### Art. 57[^169] Bases de calcul applicables aux salaires subissant des fluctuations considérables (art. 34, al. 3, LACI)
+###### Art. 57[^173] Bases de calcul applicables aux salaires subissant des fluctuations considérables (art. 34, al. 3, LACI)
 
 Lorsque le salaire du dernier mois de cotisation s’écarte d’au moins 10 % du salaire moyen des douze derniers mois, l’indemnité en cas de réduction de l’horaire de travail est calculée sur la base de ce salaire moyen.
 
-###### Art. 57a[^170] Perte de travail maximale (art. 35, al. 1<sup>bis</sup>, LACI)
+###### Art. 57a[^174] Perte de travail maximale (art. 35, al. 1<sup>bis</sup>, LACI)
 
 <sup>1</sup> Lorsque, pendant le délai-cadre, la perte de travail excède 85 pour cent de l’horaire normal de travail durant plus de quatre périodes de décompte consécutives ou isolées, seules les quatre premières périodes de décompte donnent droit à l’indemnité.
 
 <sup>2</sup> L’horaire normal de travail de l’entreprise est déterminé conformément à l’art. 46.
 
-###### Art. 57b[^171]
+###### Art. 57b[^175]
 
-###### Art. 58[^172] Délai de préavis (art. 36, al 1, LACI)
+###### Art. 58[^176] Délai de préavis (art. 36, al 1, LACI)
 
 <sup>1</sup> Le délai de préavis en cas de réduction de l’horaire de travail est exceptionnellement de trois jours lorsque l’employeur prouve que la réduction de l’horaire de travail doit être instaurée en raison de circonstances subites et imprévisibles.
 
@@ -798,7 +793,7 @@ Lorsque le salaire du dernier mois de cotisation s’écarte d’au moins 10 % d
 
 <sup>5</sup> L’art. 69, al. 1 et 2, sont applicables lorsque la perte de travail est due à des pertes de clientèle imputables aux conditions météorologiques.
 
-###### Art. 59 Documents à remettre (art. 36, al. 2, 3 et 5, LACI)[^173]
+###### Art. 59 Documents à remettre (art. 36, al. 2, 3 et 5, LACI)[^177]
 
 <sup>1</sup>
 
@@ -808,7 +803,7 @@ Avec son préavis de réduction de l’horaire de travail, l’employeur doit, e
 - b. le nombre des travailleurs dont le contrat a été résilié ou le sera prochainement;
 - c. tous les autres documents exigés par l’autorité cantonale.
 
-<sup>2</sup> L’employeur doit annoncer la réduction de l’horaire de travail à l’autorité cantonale au moyen du formulaire fourni par l’organe de compensation de l’assurance-chômage.[^174]
+<sup>2</sup> L’employeur doit annoncer la réduction de l’horaire de travail à l’autorité cantonale au moyen du formulaire fourni par l’organe de compensation de l’assurance-chômage.[^178]
 
 <sup>3</sup> L’organe de compensation de l’assurance-chômage peut prévoir une procédure simplifiée pour le cas où, dans des circonstances identiques, une entreprise annonce à plusieurs reprises une réduction de l’horaire de travail dans une période de deux ans (art. 35, al. 1, LACI).
 
@@ -827,23 +822,23 @@ Lorsque l’employeur a annoncé la réduction de l’horaire de travail et choi
 
 <sup>4</sup> L’organe de compensation de l’assurance-chômage peut autoriser un changement de caisse si l’employeur prouve que l’ancienne caisse n’est pas en mesure de régler le cas d’indemnisation conformément aux prescriptions ou qu’elle a commis de graves erreurs dans le règlement d’un cas d’indemnisation précédent.
 
-<sup>5</sup> En cas de changement de caisse, la nouvelle caisse acquiert les droits d’accès aux données du cas de l’assuré correspondant de manière analogue à l’art. 28, al. 3.[^175]
+<sup>5</sup> En cas de changement de caisse, la nouvelle caisse acquiert les droits d’accès aux données du cas de l’assuré correspondant de manière analogue à l’art. 28, al. 3.[^179]
 
 ###### Art. 61 Exercice du droit à l’indemnité (art. 38, al. 1, LACI)
 
 Le délai pour exercer le droit à l’indemnité commence à courir le premier jour qui suit la fin de la période de décompte.
 
-###### Art. 61a[^176] Bonification des cotisations patronales (art. 39, al. 2, LACI)
+###### Art. 61a[^180] Bonification des cotisations patronales (art. 39, al. 2, LACI)
 
 Le montant des cotisations patronales AVS/AI/APG/AC versées pour les heures perdues est bonifié à l’employeur au moment du versement de l’indemnité.
 
-###### Art. 62[^177]
+###### Art. 62[^181]
 
 ###### Art. 63 Prise en compte du revenu tiré d’une occupation provisoire (art. 41, al. 4, LACI)
 
 L’indemnité en cas de réduction de l’horaire de travail est réduite dans la mesure où, lorsqu’on l’ajoute au revenu tiré d’une occupation provisoire, le total dépasse la perte de gain à prendre en considération.
 
-###### Art. 64[^178]
+###### Art. 64[^182]
 
 ## Chapitre 3 L’indemnité en cas d’intempéries
 
@@ -857,23 +852,23 @@ L’indemnité en cas d’intempéries peut être versée dans les branches suiv
 - b. extraction de sable et gravier;
 - c. construction de voies ferrées et de conduites en plein air;
 - d. aménagements extérieurs (jardins);
-- e.[^179] sylviculture, pépinières et extraction de tourbe, dans la mesure où ces activités ne sont pas des activités accessoires exercées parallèlement à une exploitation agricole;
+- e.[^183] sylviculture, pépinières et extraction de tourbe, dans la mesure où ces activités ne sont pas des activités accessoires exercées parallèlement à une exploitation agricole;
 - f. extraction de terre glaise et tuilerie;
 - g. pêche professionnelle;
-- [tab] h.[^180] transports dans la mesure où les véhicules sont occupés exclusivement au transport de matériaux d’excavation et de construction vers ou à partir des chantiers ou au transport de matériaux provenant de lieux d’extraction de sable et de gravier;
-- i.[^181] scierie.
+- [tab] h.[^184] transports dans la mesure où les véhicules sont occupés exclusivement au transport de matériaux d’excavation et de construction vers ou à partir des chantiers ou au transport de matériaux provenant de lieux d’extraction de sable et de gravier;
+- i.[^185] scierie.
 
-<sup>2</sup> …[^182]
+<sup>2</sup> …[^186]
 
-<sup>3</sup> De surcroît, l’indemnité en cas d’intempéries peut être versée aux seules exploitations viticoles, plantations et exploitations fruitières ou maraîchères, lorsque les travaux saisonniers ne peuvent pas s’effectuer normalement en raison d’une sécheresse inhabituelle ou de pluies intempestives.[^183]
+<sup>3</sup> De surcroît, l’indemnité en cas d’intempéries peut être versée aux seules exploitations viticoles, plantations et exploitations fruitières ou maraîchères, lorsque les travaux saisonniers ne peuvent pas s’effectuer normalement en raison d’une sécheresse inhabituelle ou de pluies intempestives.[^187]
 
 ###### Art. 66 Perte de travail à prendre en considération (art. 43, al. 2, LACI)
 
-<sup>1</sup> La perte de travail est d’un demi jour lorsqu’elle est subie le matin ou l’après-midi ou lorsqu’elle atteint au minimum 50 pour cent, mais moins de 100 pour cent d’un jour entier de travail.[^184]
+<sup>1</sup> La perte de travail est d’un demi jour lorsqu’elle est subie le matin ou l’après-midi ou lorsqu’elle atteint au minimum 50 pour cent, mais moins de 100 pour cent d’un jour entier de travail.[^188]
 
-<sup>2</sup> …[^185]
+<sup>2</sup> …[^189]
 
-###### Art. 66a[^186] Durée normale et durée réduite de travail (art. 42, al. 1, et 44a, al. 1, LACI)
+###### Art. 66a[^190] Durée normale et durée réduite de travail (art. 42, al. 1, et 44a, al. 1, LACI)
 
 <sup>1</sup> Est réputée durée normale du travail, la durée contractuelle du travail accompli par le travailleur, mais au plus la durée selon l’usage local dans la branche économique en question. Pour les travailleurs dont le temps de travail est variable, l’horaire annuel moyen convenu contractuellement est considéré comme horaire normal de travail.
 
@@ -889,7 +884,7 @@ L’indemnité en cas d’intempéries peut être versée dans les branches suiv
 
 Est réputé jour entier de travail le cinquième de la durée normale du travail hebdomadaire accompli par le travailleur (art. 46).
 
-###### Art. 67a[^187] Délai d’attente (art. 43, al. 3, LACI)
+###### Art. 67a[^191] Délai d’attente (art. 43, al. 3, LACI)
 
 <sup>1</sup> Pour déterminer le délai d’attente, il faut ajouter les périodes de décompte ayant donné lieu à une indemnisation pour cause de réduction de l’horaire de travail à celles ayant donné lieu à une indemnisation pour cause d’intempéries.
 
@@ -906,9 +901,9 @@ Pour chacune de ces périodes de décompte, on déduit de la perte de travail à
 
 <sup>2</sup> Lorsqu’une entreprise connaît différentes périodes de salaire, les périodes de décompte correspondantes, d’un mois ou de quatre semaines, s’appliquent à l’indemnité en cas d’intempéries.
 
-###### Art. 69[^188] Avis (art. 45, LACI)
+###### Art. 69[^192] Avis (art. 45, LACI)
 
-<sup>1</sup> L’employeur est tenu d’aviser l’autorité cantonale, au moyen du formulaire fourni par l’organe de compensation de l’assurance-chômage, de la perte de travail due aux intempéries, au plus tard le cinquième jour du mois civil suivant.[^189]
+<sup>1</sup> L’employeur est tenu d’aviser l’autorité cantonale, au moyen du formulaire fourni par l’organe de compensation de l’assurance-chômage, de la perte de travail due aux intempéries, au plus tard le cinquième jour du mois civil suivant.[^193]
 
 <sup>2</sup> Lorsque l’employeur a communiqué avec retard, sans raison valable, la perte de travail due aux intempéries, le début du droit à l’indemnité est repoussé d’autant.
 
@@ -922,11 +917,11 @@ Le délai pour exercer le droit à l’indemnité commence à courir le jour qui
 
 Lorsqu’en matière d’indemnité en cas de réduction de l’horaire de travail, un délai de deux ans court pour l’entreprise (art. 35, al. 1, LACI) ou que celle-ci a fait valoir des indemnités en cas d’intempéries au cours des deux dernières années, elle ne peut faire valoir de nouvelles indemnités auprès d’une autre caisse que si elle remplit une des conditions mentionnées à l’art. 60, al. 2.
 
-###### Art. 71a[^190] Bonification des cotisations patronales (art. 48. al. 2, LACI)
+###### Art. 71a[^194] Bonification des cotisations patronales (art. 48. al. 2, LACI)
 
 Le montant des cotisations patronales AVS/AI/APG/AC versées pour les heures perdues est bonifié à l’employeur au moment du versement de l’indemnité.
 
-###### Art. 72[^191]
+###### Art. 72[^195]
 
 ## Chapitre 4 L’indemnité en cas d’insolvabilité
 
@@ -934,13 +929,13 @@ Le montant des cotisations patronales AVS/AI/APG/AC versées pour les heures per
 
 Les travailleurs qui n’ont pas encore atteint l’âge minimum pour cotiser à l’AVS sont assimilés aux travailleurs assujettis au paiement des cotisations.
 
-###### Art. 74[^192] Vraisemblance des créances de salaire (art. 51 LACI)
+###### Art. 74[^196] Vraisemblance des créances de salaire (art. 51 LACI)
 
 La caisse n’est autorisée à verser une indemnité en cas d’insolvabilité que lorsque le travailleur rend plausible sa créance de salaire envers l’employeur.
 
-###### Art. 75[^193]
+###### Art. 75[^197]
 
-###### Art. 75a[^194] Même rapport de travail (art. 52, al. 1, LACI)
+###### Art. 75a[^198] Même rapport de travail (art. 52, al. 1, LACI)
 
 Compte comme même rapport de travail au sens de l’art. 52, al. 1, LACI, également un rapport de travail que:
 
@@ -961,7 +956,7 @@ La caisse prélève sur l’indemnité en cas d’insolvabilité les cotisations
 
 <sup>3</sup> La caisse déduit la part du travailleur de l’indemnité à verser en cas d’insolvabilité.
 
-<sup>4</sup> L’organe de compensation de l’assurance-chômage règle la procédure en accord avec l’OFAS.[^195]
+<sup>4</sup> L’organe de compensation de l’assurance-chômage règle la procédure en accord avec l’OFAS.[^199]
 
 <sup>5</sup> L’art. 35, al. 3, est applicable par analogie à l’examen des déductions.
 
@@ -974,15 +969,15 @@ L’assuré qui prétend à une indemnité pour insolvabilité doit fournir à l
 - a. la demande d’indemnité en cas d’insolvabilité;
 - b. le numéro AVS;
 - c. le titre de séjour, s’il est de nationalité étrangère;
-- d. les autres informations que la caisse de chômage exige pour l’examen du droit à l’indemnité.[^196]
+- d. les autres informations que la caisse de chômage exige pour l’examen du droit à l’indemnité.[^200]
 
-<sup>2</sup> Au besoin, la caisse de chômage impartit à l’assuré un délai approprié pour compléter le dossier et le rend attentif aux conséquences d’un manquement de sa part.[^197]
+<sup>2</sup> Au besoin, la caisse de chômage impartit à l’assuré un délai approprié pour compléter le dossier et le rend attentif aux conséquences d’un manquement de sa part.[^201]
 
-<sup>3</sup> Lorsque la faillite d’un employeur touche des succursales ou des établissements situés dans un autre canton, leurs travailleurs peuvent faire valoir leur droit auprès de la caisse de chômage publique dudit canton. La caisse de chômage publique du siège de l’employeur est compétente pour le traitement de ces demandes.[^198]
+<sup>3</sup> Lorsque la faillite d’un employeur touche des succursales ou des établissements situés dans un autre canton, leurs travailleurs peuvent faire valoir leur droit auprès de la caisse de chômage publique dudit canton. La caisse de chômage publique du siège de l’employeur est compétente pour le traitement de ces demandes.[^202]
 
-<sup>4</sup> Lorsque l’employeur ne tombe pas sous le coup de l’exécution forcée en Suisse, la caisse de chômage publique du canton dans lequel se trouve l’ancien lieu de travail de l’assuré est compétente. S’il y a eu plusieurs lieux de travail dans divers cantons, l’organe de compensation de l’assurance-chômage désigne la caisse de chômage compétente.[^199]
+<sup>4</sup> Lorsque l’employeur ne tombe pas sous le coup de l’exécution forcée en Suisse, la caisse de chômage publique du canton dans lequel se trouve l’ancien lieu de travail de l’assuré est compétente. S’il y a eu plusieurs lieux de travail dans divers cantons, l’organe de compensation de l’assurance-chômage désigne la caisse de chômage compétente.[^203]
 
-<sup>5</sup> Dans le cas de l’art. 51, let. b, LACI, le travailleur doit présenter sa demande d’indemnisation dans un délai de 60 jours à compter du moment où il a eu connaissance de l’expiration du délai non utilisé pour effectuer l’avance des frais au sens de l’art. 169, al. 2, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^200].[^201]
+<sup>5</sup> Dans le cas de l’art. 51, let. b, LACI, le travailleur doit présenter sa demande d’indemnisation dans un délai de 60 jours à compter du moment où il a eu connaissance de l’expiration du délai non utilisé pour effectuer l’avance des frais au sens de l’art. 169, al. 2, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^204].[^205]
 
 ###### Art. 78 Collaboration des caisses (art. 53 LACI)
 
@@ -998,33 +993,33 @@ La caisse n’est autorisée à engager des procédures pouvant entraîner des f
 
 <sup>2</sup> Lorsque l’exigibilité de la créance est douteuse ou qu’il faut s’attendre à des complications sans rapport avec le résultat escompté, l’organe de compensation de l’assurance-chômage peut autoriser la caisse à renoncer à faire valoir la créance.
 
-## Chapitre 5 Mesures relatives au marché du travail[^202]
+## Chapitre 5 Mesures relatives au marché du travail[^206]
 
 ### Section 1 Reconversion, perfectionnement, intégration
 
-###### Art. 81 Participation à une mesure de formation ou d’emploi<sup>[^203]</sup> (art. 60 et 64a LACI)<sup>[^204]</sup>
+###### Art. 81 Participation à une mesure de formation ou d’emploi<sup>[^207]</sup> (art. 60 et 64a LACI)<sup>[^208]</sup>
 
-<sup>1</sup> L’autorité cantonale ne peut enjoindre à l’assuré de participer à une mesure de formation ou d’emploi ou approuver sa participation à une telle mesure qu’à la condition que celle-ci soit organisée par des personnes qualifiées et selon un programme fixé à l’avance.[^205]
+<sup>1</sup> L’autorité cantonale ne peut enjoindre à l’assuré de participer à une mesure de formation ou d’emploi ou approuver sa participation à une telle mesure qu’à la condition que celle-ci soit organisée par des personnes qualifiées et selon un programme fixé à l’avance.[^209]
 
 <sup>2</sup> Sont exclues les mesures usuelles dans les professions et au sein des entreprises pour mettre au courant de nouveaux collaborateurs.
 
-<sup>3</sup> L’art. 81*e*, al. 1, s’applique par analogie au délai de dépôt de la demande d’approbation.[^206]
+<sup>3</sup> L’art. 81*e*, al. 1, s’applique par analogie au délai de dépôt de la demande d’approbation.[^210]
 
-###### Art. 81a[^207] Contrôle de l’efficacité des mesures (art. 59a LACI)
+###### Art. 81a[^211] Contrôle de l’efficacité des mesures (art. 59a LACI)
 
-<sup>1</sup> L’autorité cantonale transfère au système d’information servant au placement public (art. 83, al. 1<sup>bis</sup>, let. b, LACI) les données nécessaires au contrôle de l’efficacité des mesures.[^208]
+<sup>1</sup> L’autorité cantonale transfère au système d’information servant au placement public (art. 83, al. 1<sup>bis</sup>, let. b, LACI) les données nécessaires au contrôle de l’efficacité des mesures.[^212]
 
 <sup>2</sup> Les personnes et les institutions qui organisent des mesures relatives au marché du travail fournissent des informations, participent aux mesures de contrôle et établissent une évaluation des résultats obtenus.
 
-<sup>3</sup> L’organe de compensation évalue les données conformément à l’al. 1. Il utilise les résultats de ses analyses pour développer les mesures relatives au marché du travail. À cet effet, il tient notamment compte des besoins des demandeurs d’emploi dont la réinsertion sur le marché du travail est difficile.[^209]
+<sup>3</sup> L’organe de compensation évalue les données conformément à l’al. 1. Il utilise les résultats de ses analyses pour développer les mesures relatives au marché du travail. À cet effet, il tient notamment compte des besoins des demandeurs d’emploi dont la réinsertion sur le marché du travail est difficile.[^213]
 
-###### Art. 81b[^210] Indemnité journalière minimale (art. 59b, al. 2, LACI)
+###### Art. 81b[^214] Indemnité journalière minimale (art. 59b, al. 2, LACI)
 
 L’indemnité journalière minimale versée aux assurés visés à l’art. 59*b*, al. 2, LACI est de 102 francs.
 
-###### Art. 81c[^211]
+###### Art. 81c[^215]
 
-###### Art. 81d[^212] Subventions allouées par l’autorité compétente aux organisateurs de mesures relatives au marché du travail (art. 59c LACI)
+###### Art. 81d[^216] Subventions allouées par l’autorité compétente aux organisateurs de mesures relatives au marché du travail (art. 59c LACI)
 
 <sup>1</sup> L’autorité compétente octroie des subventions aux organisateurs de mesures relatives au marché du travail par voie de décision ou par accord de prestation. Elle peut assortir l’octroi de subventions de conditions.
 
@@ -1032,7 +1027,7 @@ L’indemnité journalière minimale versée aux assurés visés à l’art. 59*
 
 <sup>3</sup> Lorsque les subventions sont octroyées par accord de prestation, ce dernier indique également l’autorité compétente et l’organisateur de la mesure, les droits et devoirs des parties, les valeurs cibles et les indicateurs, les modalités de résiliation ou de modification de l’accord de prestation et la procédure à suivre en cas de litige.
 
-###### Art. 81e[^213] Compétence et procédure (art. 59c LACI)
+###### Art. 81e[^217] Compétence et procédure (art. 59c LACI)
 
 <sup>1</sup> Sous réserve des art. 90*a* et 95*b* à 95*d*, la personne qui participe à une mesure relative au marché du travail doit remettre à l’autorité cantonale compétente sa demande d’approbation au plus tard dix jours avant le début de la mesure. Si cette personne présente sa demande après le début de la mesure, sans excuse valable, les prestations ne lui sont versées qu’à partir du moment où elle a présenté cette demande.
 
@@ -1044,19 +1039,19 @@ L’indemnité journalière minimale versée aux assurés visés à l’art. 59*
 
 <sup>5</sup> À la fin du troisième trimestre au plus tard, le canton rend compte à l’organe de compensation des décisions qu’il a prises et de sa pratique pour l’année en cours. L’organe de compensation rend compte selon les mêmes modalités à la commission de surveillance des décisions qu’il a prises et des décisions prises par les autorités cantonales.
 
-###### Art. 82[^214] Participation à des mesures au terme du délai-cadre d’indemnisation (art. 59d, al. 1, LACI)
+###### Art. 82[^218] Participation à des mesures au terme du délai-cadre d’indemnisation (art. 59d, al. 1, LACI)
 
 Après expiration du délai-cadre d’indemnisation, l’assuré ne peut participer à aucune mesure de formation ou d’emploi au sens de l’art. 59*d*, al. 1, LACI pendant deux ans.
 
-###### Art. 83 Prise en considération des aptitudes et des inclinations de l’assuré (art. 60 LACI)<sup>[^215]</sup>
+###### Art. 83 Prise en considération des aptitudes et des inclinations de l’assuré (art. 60 LACI)<sup>[^219]</sup>
 
 Lorsque l’autorité cantonale enjoint à un assuré de suivre un cours, elle est tenue de prendre également en considération de manière appropriée, outre la situation du marché de l’emploi, les aptitudes et les inclinations de l’assuré. Avec l’accord de celui-ci, elle peut, au besoin, charger l’orientation professionnelle publique de clarifier le cas.
 
-###### Art. 84[^216] Contrôle des mesures relatives au marché du travail (art. 59 à 71d, 75a, 75b, 83, al. 1, et 110 LACI)<sup>[^217]</sup>
+###### Art. 84[^220] Contrôle des mesures relatives au marché du travail (art. 59 à 71d, 75a, 75b, 83, al. 1, et 110 LACI)<sup>[^221]</sup>
 
 L’organe de compensation peut contrôler les mesures relatives au marché du travail visées dans la LACI.
 
-###### Art. 85[^218] Remboursement des frais occasionnés par la participation à des mesures de formation ou d’emploi (art. 59c<sup>bis</sup>, al. 3, LACI)
+###### Art. 85[^222] Remboursement des frais occasionnés par la participation à des mesures de formation ou d’emploi (art. 59c<sup>bis</sup>, al. 3, LACI)
 
 <sup>1</sup> La personne qui participe à une mesure de formation ou d’emploi doit remettre à la caisse les factures relatives aux dépenses, en y joignant une attestation de la direction de la mesure certifiant que ces dépenses sont indispensables.
 
@@ -1070,11 +1065,11 @@ Le DEFR fixe:
 - b. les montants alloués en cas d’utilisation de véhicules privés;
 - c. les frais maximaux à prendre en considération pour les différents types de mesure.
 
-###### Art. 85a[^219] Frais d’organisation de la mesure (art. 59c<sup>bis</sup>, al. 2, LACI)[^220]
+###### Art. 85a[^223] Frais d’organisation de la mesure (art. 59c<sup>bis</sup>, al. 2, LACI)[^224]
 
 L’organisateur de la mesure ne peut percevoir de frais d’écolage ni de contribution pour le matériel didactique auprès des participants.
 
-###### Art. 86 Remboursement et avances (art. 59c<sup>bis</sup>, al. 3, LACI)[^221]
+###### Art. 86 Remboursement et avances (art. 59c<sup>bis</sup>, al. 3, LACI)[^225]
 
 <sup>1</sup> En règle générale, la caisse rembourse l’assuré en même temps qu’elle lui verse les indemnités journalières, pour autant que celui-ci apporte la preuve de ses dépenses jusqu’à la fin de la période de contrôle (art. 18, al. 2, LACI). Les participants à un cours qui ne reçoivent pas d’indemnités journalières présentent leurs documents à la caisse pour la fin de chaque mois. Les factures concernant les frais d’écolage ainsi que les achats importants de matériel de cours peuvent être remises à la caisse qui les réglera directement.
 
@@ -1082,11 +1077,11 @@ L’organisateur de la mesure ne peut percevoir de frais d’écolage ni de cont
 
 <sup>3</sup> La caisse peut verser une avance sur l’indemnisation des frais de déplacement ainsi que de logement et de subsistance, lorsqu’à défaut d’une telle avance l’assuré tomberait dans un état de nécessité.
 
-###### Art. 87[^222] Attestation de l’organisateur de la mesure de formation ou d’emploi (art. 59c<sup>bis</sup> LACI)
+###### Art. 87[^226] Attestation de l’organisateur de la mesure de formation ou d’emploi (art. 59c<sup>bis</sup> LACI)
 
 L’organisateur de la mesure de formation ou d’emploi établit pour chaque période de contrôle, au plus tard le troisième jour ouvrable du mois suivant, une attestation qui mentionne le nombre de jours pendant lesquels l’assuré a participé effectivement à la mesure, ainsi que ses absences.
 
-###### Art. 88[^223] Frais à prendre en compte pour l’organisation d’une mesure de formation (art. 59c<sup>bis</sup>, al. 2, LACI)[^224]
+###### Art. 88[^227] Frais à prendre en compte pour l’organisation d’une mesure de formation (art. 59c<sup>bis</sup>, al. 2, LACI)[^228]
 
 <sup>1</sup>
 
@@ -1101,9 +1096,9 @@ Sont réputés frais à prendre en compte pour l’organisation d’une mesure d
 
 <sup>2</sup> L’organisation responsable de la mesure de formation dresse un inventaire du matériel didactique et autre acheté à l’aide des contributions de l’assurance-chômage. Ce matériel ne peut être aliéné qu’avec l’accord de l’organe de compensation. Le produit de la vente correspondant à la part de la subvention versée est restitué au fonds de compensation.
 
-###### Art. 89[^225]
+###### Art. 89[^229]
 
-###### Art. 90 Allocations d’initiation au travail (art. 65 et 66 LACI)<sup>[^226]</sup>
+###### Art. 90 Allocations d’initiation au travail (art. 65 et 66 LACI)<sup>[^230]</sup>
 
 <sup>1</sup>
 
@@ -1111,13 +1106,13 @@ Le placement d’un assuré est réputé difficile lorsque, compte tenu de la si
 
 - a. de son âge avancé,
 - b. de son handicap physique, psychique ou mental,
-- c.[^227] d’antécédents professionnels lacunaires;
+- c.[^231] d’antécédents professionnels lacunaires;
 - d. du fait qu’il a déjà touché 150 indemnités journalières;
-- e.[^228] de son manque d’expériences professionnelles lors d’une période de chômage élevé au sens de l’art. 6, al. 1<sup>ter</sup>.[^229]
+- e.[^232] de son manque d’expériences professionnelles lors d’une période de chômage élevé au sens de l’art. 6, al. 1<sup>ter</sup>.[^233]
 
-<sup>1bis</sup> Les allocations d’initiation au travail peuvent être versées durant une période de douze mois au maximum si la situation personnelle de l’assuré laisse présumer que le but de l’initiation au travail ne peut être atteint en six mois.[^230]
+<sup>1bis</sup> Les allocations d’initiation au travail peuvent être versées durant une période de douze mois au maximum si la situation personnelle de l’assuré laisse présumer que le but de l’initiation au travail ne peut être atteint en six mois.[^234]
 
-<sup>2</sup> L’art. 81*e*, al. 1, s’applique par analogie au délai de dépôt de la demande d’allocation d’initiation au travail.[^231]
+<sup>2</sup> L’art. 81*e*, al. 1, s’applique par analogie au délai de dépôt de la demande d’allocation d’initiation au travail.[^235]
 
 <sup>3</sup> L’autorité cantonale vérifie auprès de l’employeur si les conditions dont dépend l’octroi d’allocations d’initiation au travail sont remplies. Elle peut exiger que les conditions selon l’art. 65, let. b et c, LACI fasse l’objet d’un contrat écrit.
 
@@ -1125,19 +1120,19 @@ Le placement d’un assuré est réputé difficile lorsque, compte tenu de la si
 
 <sup>5</sup> L’organe de compensation peut donner des directives pour le calcul des allocations.
 
-###### Art. 90a[^232] Allocations de formation (art. 66a et 66c LACI)<sup>[^233]</sup>
+###### Art. 90a[^236] Allocations de formation (art. 66a et 66c LACI)<sup>[^237]</sup>
 
 <sup>1</sup> Sont réputées hautes écoles spécialisées les ETS, les ESCEA, les écoles supérieures d’arts appliqués, les écoles supérieures d’enseignement ménager, les autres établissements de formation, suisses ou étrangers, reconnus comme hautes écoles spécialisées, ainsi que les écoles ayant une durée de formation comparable et qui relèvent de la compétence des cantons.
 
-<sup>2</sup> Lorsque la formation envisagée est sanctionnée par un certificat fédéral de capacité (CFC), le contrat de formation est conclu sous la forme d’un contrat d’apprentissage conformément à la loi fédérale du 19 avril 1978 sur la formation professionnelle[^234]. Lorsqu’elle est sanctionnée par un certificat cantonal, le contrat de formation est conclu sous la forme prévue par le droit cantonal applicable en la matière.[^235]
+<sup>2</sup> Lorsque la formation envisagée est sanctionnée par un certificat fédéral de capacité (CFC), le contrat de formation est conclu sous la forme d’un contrat d’apprentissage conformément à la loi fédérale du 19 avril 1978 sur la formation professionnelle[^238]. Lorsqu’elle est sanctionnée par un certificat cantonal, le contrat de formation est conclu sous la forme prévue par le droit cantonal applicable en la matière.[^239]
 
-<sup>3</sup> La rémunération correspond au salaire en usage dans la localité et la branche considérées lors de la dernière année de la formation professionnelle de base. Si l’assuré n’a pas d’expérience dans la profession en question ou dans une profession apparentée, la rémunération est calculée conformément à l’usage dans la localité et la branche considérées sur la base du salaire de l’année correspondante dans la formation professionnelle de base.[^236]
+<sup>3</sup> La rémunération correspond au salaire en usage dans la localité et la branche considérées lors de la dernière année de la formation professionnelle de base. Si l’assuré n’a pas d’expérience dans la profession en question ou dans une profession apparentée, la rémunération est calculée conformément à l’usage dans la localité et la branche considérées sur la base du salaire de l’année correspondante dans la formation professionnelle de base.[^240]
 
 <sup>4</sup> Le montant maximum visé à l’art. 66*c*, al. 2, LACI, s’élève à 3500 francs par mois. Les bourses de formation allouées à l’assuré sont imputées sur l’allocation de formation si elles ne servent pas à couvrir les frais d’entretien de la famille.
 
-<sup>5</sup> Le délai-cadre d’indemnisation fixé à l’art. 9, al. 1 et 2, LACI s’applique à l’assuré. Au moment où il commence sa formation, ce délai-cadre est prolongé jusqu’au terme de la formation pour laquelle l’allocation a été octroyée. S’il interrompt sa formation ou s’il l’achève, la prolongation du délai-cadre cesse le jour où il interrompt ou termine la formation. Un nouveau délai-cadre peut être ouvert dès le jour suivant s’il remplit les conditions fixées à l’art. 8 LACI.[^237]
+<sup>5</sup> Le délai-cadre d’indemnisation fixé à l’art. 9, al. 1 et 2, LACI s’applique à l’assuré. Au moment où il commence sa formation, ce délai-cadre est prolongé jusqu’au terme de la formation pour laquelle l’allocation a été octroyée. S’il interrompt sa formation ou s’il l’achève, la prolongation du délai-cadre cesse le jour où il interrompt ou termine la formation. Un nouveau délai-cadre peut être ouvert dès le jour suivant s’il remplit les conditions fixées à l’art. 8 LACI.[^241]
 
-<sup>6</sup> …[^238]
+<sup>6</sup> …[^242]
 
 <sup>7</sup> Les demandes d’allocations de formation doivent être présentées par l’assuré à l’autorité cantonale huit semaines avant le début de la formation.
 
@@ -1145,7 +1140,7 @@ Le placement d’un assuré est réputé difficile lorsque, compte tenu de la si
 
 ### Section 2 Emploi hors de la région de domicile
 
-###### Art. 91[^239] Région de domicile (art. 68, al. 1, let. a, LACI)
+###### Art. 91[^243] Région de domicile (art. 68, al. 1, let. a, LACI)
 
 Le lieu de travail se trouve dans la région de domicile de l’assuré:
 
@@ -1162,16 +1157,16 @@ La contribution aux frais de déplacement quotidien se calcule par analogie à l
 
 <sup>2</sup> Par analogie, le remboursement des frais de déplacement se calcule selon la réglementation concernant le remboursement de ces frais en cas de fréquentation d’un cours (art. 85, al. 2 et 3, let. b).
 
-###### Art. 94[^240] Désavantage financier par rapport à l’activité précédente (art. 68, al. 3, LACI)
+###### Art. 94[^244] Désavantage financier par rapport à l’activité précédente (art. 68, al. 3, LACI)
 
 L’assuré subit un désavantage financier lorsque, dans sa nouvelle activité:
 
 - a. son gain n’atteint pas, après déduction des dépenses nécessaires (frais de déplacement, de logement et de subsistance), le gain assuré obtenu avant le chômage (art. 23, al. 1, LACI), déduction faite des dépenses correspondantes, et que
 - b. les dépenses nécessaires (frais de déplacement, de logement et de subsistance) sont plus élevées que les dépenses correspondantes avant le chômage.
 
-###### Art. 95 Versement des prestations et avances (art. 19 LPGA, et 59c, al. 1, et 68, LACI)<sup>[^241]</sup>
+###### Art. 95 Versement des prestations et avances (art. 19 LPGA, et 59c, al. 1, et 68, LACI)<sup>[^245]</sup>
 
-<sup>1</sup> L’art. 81*e*, al. 1, s’applique par analogie au délai de dépôt de la demande de contribution aux frais de déplacement quotidien ou de déplacement et de séjour hebdomadaires.[^242]
+<sup>1</sup> L’art. 81*e*, al. 1, s’applique par analogie au délai de dépôt de la demande de contribution aux frais de déplacement quotidien ou de déplacement et de séjour hebdomadaires.[^246]
 
 <sup>2</sup> Avec sa requête en vue d’obtenir une contribution aux frais de déplacement quotidien ou aux frais de déplacement et de séjour hebdomadaires, l’assuré doit indiquer à l’autorité cantonale la caisse qu’il a choisie. Il ne peut changer de caisse que s’il remplit l’une des conditions posées à l’art. 28, al. 2.
 
@@ -1181,11 +1176,11 @@ L’assuré subit un désavantage financier lorsque, dans sa nouvelle activité:
 
 <sup>5</sup> Les prestations ne sont plus versées lorsque l’assuré n’a pas fait valoir son droit au plus tard trois mois après la fin du mois au cours duquel les frais ont été occasionnés. Les contributions non remboursées se prescrivent par trois ans.
 
-###### Art. 95a[^243] Phase d’élaboration du projet (art. 71a, al. 1, LACI)
+###### Art. 95a[^247] Phase d’élaboration du projet (art. 71a, al. 1, LACI)
 
 Est réputé phase d’élaboration du projet le laps de temps nécessaire à l’assuré pour planifier et préparer une activité indépendante. Cette phase débute avec l’acceptation de la demande et prend fin lorsque l’assuré a perçu les indemnités journalières octroyées selon l’art. 95*b*.
 
-###### Art. 95b[^244] Demande d’indemnités journalières<sup>[^245]</sup> (art. 71b, al. 1 LACI)<sup>[^246]</sup>
+###### Art. 95b[^248] Demande d’indemnités journalières<sup>[^249]</sup> (art. 71b, al. 1 LACI)<sup>[^250]</sup>
 
 <sup>1</sup>
 
@@ -1200,11 +1195,11 @@ La demande doit contenir au moins:
 
 <sup>2</sup> L’autorité cantonale examine si l’assuré remplit les conditions ouvrant droit aux prestations et soumet la demande à un examen formel ainsi qu’à un examen matériel sommaire.
 
-<sup>3</sup> Elle statue sur l’octroi des indemnités journalières dans les quatre semaines qui suivent la réception de la demande et détermine le nombre d’indemnités à verser.[^247]
+<sup>3</sup> Elle statue sur l’octroi des indemnités journalières dans les quatre semaines qui suivent la réception de la demande et détermine le nombre d’indemnités à verser.[^251]
 
-<sup>4</sup> Les indemnités journalières ne sont octroyées qu’une seule fois par délai-cadre.[^248]
+<sup>4</sup> Les indemnités journalières ne sont octroyées qu’une seule fois par délai-cadre.[^252]
 
-###### Art. 95c[^249] Demande de prise en charge des risques de perte sans indemnités journalières (art. 71b, al. 2, LACI)
+###### Art. 95c[^253] Demande de prise en charge des risques de perte sans indemnités journalières (art. 71b, al. 2, LACI)
 
 <sup>1</sup> La demande doit être présentée à l’autorité cantonale dans les 35 premières semaines de chômage contrôlé. Elle doit contenir un projet mis au point et des documents détaillés relatifs au besoin en capital ainsi qu’au financement pendant la première année d’activité.
 
@@ -1212,33 +1207,33 @@ La demande doit contenir au moins:
 
 <sup>3</sup> L’organisation de cautionnement compétente statue dans les quatre semaines qui suivent l’expédition de la demande et envoie une copie de sa décision à l’autorité cantonale.
 
-<sup>4</sup> Si un cautionnement est accordé en vertu de la loi du 6 octobre 2006 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises[^250], le fonds de compensation prend à sa charge la couverture de 20 % supplémentaires des risques de perte au profit de l’organisation de cautionnement. L’autorité cantonale rend une décision sur le montant garanti par le fonds de compensation.
+<sup>4</sup> Si un cautionnement est accordé en vertu de la loi du 6 octobre 2006 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises[^254], le fonds de compensation prend à sa charge la couverture de 20 % supplémentaires des risques de perte au profit de l’organisation de cautionnement. L’autorité cantonale rend une décision sur le montant garanti par le fonds de compensation.
 
-###### Art. 95d[^251] Demande de prise en charge des risques de perte avec indemnités journalières (art. 71b, al. 2, LACI)
+###### Art. 95d[^255] Demande de prise en charge des risques de perte avec indemnités journalières (art. 71b, al. 2, LACI)
 
 <sup>1</sup> La demande doit être présentée à l’autorité cantonale dans les 19 premières semaines de chômage contrôlé. Elle doit contenir le projet d’activité indépendante dans ses grandes lignes.
 
-<sup>2</sup> Dans les quatre semaines qui suivent l’expédition de la demande, l’autorité cantonale examine les conditions ouvrant droit aux prestations et soumet la demande à un examen formel. Elle statue ensuite sur le versement des indemnités journalières et détermine leur nombre. Si elle accepte la demande, elle dirige l’assuré vers l’organisation de cautionnement compétente et envoie à cette dernière une copie de la décision correspondante. Elle avise l’assuré qu’il doit réaliser, à partir des grandes lignes de son projet, un projet élaboré qui sera soumis à l’organisation de cautionnement.[^252]
+<sup>2</sup> Dans les quatre semaines qui suivent l’expédition de la demande, l’autorité cantonale examine les conditions ouvrant droit aux prestations et soumet la demande à un examen formel. Elle statue ensuite sur le versement des indemnités journalières et détermine leur nombre. Si elle accepte la demande, elle dirige l’assuré vers l’organisation de cautionnement compétente et envoie à cette dernière une copie de la décision correspondante. Elle avise l’assuré qu’il doit réaliser, à partir des grandes lignes de son projet, un projet élaboré qui sera soumis à l’organisation de cautionnement.[^256]
 
-<sup>3</sup> L’assuré doit soumettre le projet élaboré à l’organisation de cautionnement compétente dans les 35 premières semaines de chômage contrôlé pour examen matériel.[^253]
+<sup>3</sup> L’assuré doit soumettre le projet élaboré à l’organisation de cautionnement compétente dans les 35 premières semaines de chômage contrôlé pour examen matériel.[^257]
 
 <sup>4</sup> La suite de la procédure est régie par l’art. 95*c*, al. 3 et 4.
 
-###### Art. 95e[^254] Issue de la phase d’élaboration du projet et délai-cadre (art. 71d LACI)<sup>[^255]</sup>
+###### Art. 95e[^258] Issue de la phase d’élaboration du projet et délai-cadre (art. 71d LACI)<sup>[^259]</sup>
 
 <sup>1</sup> La réalisation ou la non-réalisation du projet doit être notifiée par écrit à l’autorité cantonale.
 
-<sup>2</sup> …[^256]
+<sup>2</sup> …[^260]
 
-<sup>3</sup> Le délai-cadre prolongé selon l’art. 71*d*, al. 2, LACI est remplacé par un nouveau délai-cadre d’indemnisation dès que l’assuré qui a épuisé son droit à l’indemnité remplit les conditions d’ouverture de ce délai-cadre.[^257]
+<sup>3</sup> Le délai-cadre prolongé selon l’art. 71*d*, al. 2, LACI est remplacé par un nouveau délai-cadre d’indemnisation dès que l’assuré qui a épuisé son droit à l’indemnité remplit les conditions d’ouverture de ce délai-cadre.[^261]
 
 ### Section 3 Autres mesures
 
-###### Art. 96[^258]
+###### Art. 96[^262]
 
-###### Art. 96a[^259]
+###### Art. 96a[^263]
 
-###### Art. 97[^260] Frais à prendre en compte pour l’organisation d’une mesure d’emploi (art. 59c<sup>bis</sup>, al. 2, LACI)[^261]
+###### Art. 97[^264] Frais à prendre en compte pour l’organisation d’une mesure d’emploi (art. 59c<sup>bis</sup>, al. 2, LACI)[^265]
 
 <sup>1</sup>
 
@@ -1259,29 +1254,29 @@ Sont réputés frais à prendre en compte pour l’organisation d’une mesure d
 
 <sup>5</sup> L’allocation de subventions pour les mesures d’emploi peut être assortie de charges.
 
-###### Art. 97a[^262] Participation financière de l’employeur aux stages professionnels (art. 64b, al. 2, LACI)
+###### Art. 97a[^266] Participation financière de l’employeur aux stages professionnels (art. 64b, al. 2, LACI)
 
 L’employeur prend à sa charge 25 % mais au moins 500 francs de l’indemnité journalière de stage brute ou de la contribution mensuelle visée à l’art. 98 versée à l’assuré. Le montant minimal est réduit proportionnellement en cas de travail à temps partiel. L’autorité cantonale peut fixer un pourcentage plus élevé. La caisse de chômage de l’assuré établit un décompte à l’intention de l’employeur à la fin de la mesure.
 
-###### Art. 97b[^263] Semestre de motivation (art. 59c<sup>bis</sup>, al. 2, 59d et 64a, al. 1, let. c, et 5, LACI)
+###### Art. 97b[^267] Semestre de motivation (art. 59c<sup>bis</sup>, al. 2, 59d et 64a, al. 1, let. c, et 5, LACI)
 
 Les personnes qui participent à un semestre de motivation pendant le délai d’attente ont droit à une contribution mensuelle nette de 450 francs en moyenne.
 
-###### Art. 98[^264] Stage professionnel (art. 64a, al. 1, let. b, LACI)
+###### Art. 98[^268] Stage professionnel (art. 64a, al. 1, let. b, LACI)
 
 Les assurés au sens de l’art. 6, al. 1<sup>ter</sup>, qui participent à un stage professionnel au pendant le délai d’attente ont droit à une contribution correspondant à l’indemnité journalière minimale fixée à l’art. 81*b*.
 
-###### Art. 98a[^265] Mesures en faveur des personnes menacées de chômage (art. 59, al. 1, LACI)
+###### Art. 98a[^269] Mesures en faveur des personnes menacées de chômage (art. 59, al. 1, LACI)
 
 Les employeurs qui désirent organiser des mesures relatives au marché du travail relevant de l’art. 59, al. 1, LACI, doivent associer l’autorité cantonale dès la phase d’élaboration du projet et présenter ensuite une demande écrite. Cette demande vaut pour toutes les personnes menacées de chômage au sein de l’entreprise. L’autorité cantonale transmet la demande avec son préavis, dans un délai de deux semaines, à l’organe de compensation, qui statue dans un délai d’une semaine. L’art. 59*c*, al. 4, LACI est réservé.
 
-###### Art. 98b[^266]
+###### Art. 98b[^270]
 
-###### Art. 99[^267]
+###### Art. 99[^271]
 
-###### Art. 99a[^268]
+###### Art. 99a[^272]
 
-###### Art. 100 Subventions destinées à promouvoir la recherche en matière de marché de l’emploi (art. 73 LACI<sup>)</sup><sup>[^269]</sup>
+###### Art. 100 Subventions destinées à promouvoir la recherche en matière de marché de l’emploi (art. 73 LACI<sup>)</sup><sup>[^273]</sup>
 
 <sup>1</sup>
 
@@ -1295,15 +1290,15 @@ En règle générale sont pris en compte:
 
 <sup>3</sup> L’allocation de subventions peut être assortie de conditions.
 
-<sup>4</sup> Les demandes de subvention doivent en règle générale être soumises à l’organe de compensation au moins trois mois avant le début de la réalisation du projet.[^270]
+<sup>4</sup> Les demandes de subvention doivent en règle générale être soumises à l’organe de compensation au moins trois mois avant le début de la réalisation du projet.[^274]
 
-<sup>5</sup> Le bénéficiaire des subventions rend compte des résultats de la recherche à l’organe de compensation, à l’intention de la commission de surveillance.[^271]
+<sup>5</sup> Le bénéficiaire des subventions rend compte des résultats de la recherche à l’organe de compensation, à l’intention de la commission de surveillance.[^275]
 
-###### Art. 101 et 102[^272]
+###### Art. 101 et 102[^276]
 
-###### Art. 102a et 102b[^273]
+###### Art. 102a et 102b[^277]
 
-###### Art. 102c[^274]
+###### Art. 102c[^278]
 
 # Titre 3 Organisation et financement
 
@@ -1321,25 +1316,25 @@ Les caisses versent les prestations de l’assurance-chômage autant que possibl
 
 <sup>1</sup> Les caisses utilisent le fonds de roulement pour leurs versements courants. Elles veillent à disposer de liquidités en suffisance et à mettre en sûreté les valeurs en capital.
 
-<sup>2</sup> …[^275]
+<sup>2</sup> …[^279]
 
-###### Art. 106[^276]
+###### Art. 106[^280]
 
-###### Art. 107[^277] Compte d’exploitation mensuel (art. 81, al. 1, let. c, LACI)
+###### Art. 107[^281] Compte d’exploitation mensuel (art. 81, al. 1, let. c, LACI)
 
 À la fin de chaque mois, les caisses établissent, conformément aux instructions de l’organe de compensation, un compte d’exploitation incluant les données statistiques nécessaires. Elles le remettent à l’organe de compensation au plus tard le 10 du mois suivant.
 
-###### Art. 108[^278] Tenue et clôture des comptes (art. 81, al. 1, let. e, LACI)
+###### Art. 108[^282] Tenue et clôture des comptes (art. 81, al. 1, let. e, LACI)
 
 <sup>1</sup> Les caisses tiennent leurs livres de comptes en se conformant aux instructions de l’organe de compensation.
 
-<sup>2</sup> L’année comptable correspond à l’année civile. Les caisses remettent le compte d’exploitation et le bilan de l’année comptable à l’organe de compensation à la fin du mois de janvier au plus tard.[^279]
+<sup>2</sup> L’année comptable correspond à l’année civile. Les caisses remettent le compte d’exploitation et le bilan de l’année comptable à l’organe de compensation à la fin du mois de janvier au plus tard.[^283]
 
 ## Chapitre 2 Autres organes d’exécution
 
 ### Section 1 Organe de compensation
 
-###### Art. 109[^280] Contrôle de la gestion des organes d’exécution de l’assurance‑chômage (art. 83 et 92, LACI)
+###### Art. 109[^284] Contrôle de la gestion des organes d’exécution de l’assurance‑chômage (art. 83 et 92, LACI)
 
 <sup>1</sup>
 
@@ -1348,45 +1343,45 @@ Les révisions de la gestion des organes d’exécution de l’assurance-chômag
 - a. le contrôle des comptes et de l’inventaire (art. 109*a*);
 - b. le contrôle des applications informatiques (art. 109*b*);
 - c. le contrôle des paiements et les contrôles auprès des employeurs (art. 110);
-- [tab] d.[^281] le contrôle de la manière dont les autorités compétentes exécutent la loi.
+- [tab] d.[^285] le contrôle de la manière dont les autorités compétentes exécutent la loi.
 
 <sup>2</sup> L’organe de compensation peut confier ces tâches à un bureau fiduciaire.
 
-<sup>3</sup> …[^282]
+<sup>3</sup> …[^286]
 
-###### Art. 109a[^283] Contrôle des comptes et de l’inventaire (art. 83, al. 1, let. c, LACI)
+###### Art. 109a[^287] Contrôle des comptes et de l’inventaire (art. 83, al. 1, let. c, LACI)
 
 <sup>1</sup> L’organe de compensation et les bureaux fiduciaires qu’il a mandatés examinent chaque année les comptes des caisses. Ils procèdent à un contrôle périodique par sondages de l’inventaire des placements financés par le fonds de compensation de l’assurance-chômage.
 
 <sup>2</sup> Lorsque le fondateur d’une caisse a déjà mandaté un bureau fiduciaire de la révision d’autres institutions dont il a la charge ou de sa propre caisse, l’organe de compensation peut, sur demande du fondateur de la caisse, confier le contrôle de la comptabilité de la caisse de chômage au même bureau fiduciaire. La demande est agréée pour autant que ladite fiduciaire satisfasse aux conditions de l’art. 109, al. 3, et que ce choix ne présente aucun inconvénient. Le mandant est dans tous les cas l’organe de compensation. Le mandataire est lié aux directives de l’organe de compensation.
 
-###### Art. 109b[^284] Contrôle des applications informatiques (art. 83, al. 1<sup>bis</sup>, LACI)[^285]
+###### Art. 109b[^288] Contrôle des applications informatiques (art. 83, al. 1<sup>bis</sup>, LACI)[^289]
 
 L’organe de compensation et les bureaux fiduciaires qu’il a mandatés examinent périodiquement par sondages les applications informatiques ainsi que les aspects techniques et les mesures de sécurité. Le contrôle porte spécialement sur le système de paiement des caisses de chômage et sur les applications concernant la comptabilité et les finances.
 
-###### Art. 110 Révision des paiements et contrôles auprès de employeurs<sup>[^286]</sup> (art. 28 et 46 LPGA, et 83, al. 1, let. d, et 83a, al. 3, LACI)<sup>[^287]</sup>
+###### Art. 110 Révision des paiements et contrôles auprès de employeurs<sup>[^290]</sup> (art. 28 et 46 LPGA, et 83, al. 1, let. d, et 83a, al. 3, LACI)<sup>[^291]</sup>
 
-<sup>1</sup> L’organe de compensation de l’assurance-chômage contrôle à intervalles réguliers, soit de manière approfondie soit par sondages, si les versements des caisses ont été effectués à bon droit.[^288]
+<sup>1</sup> L’organe de compensation de l’assurance-chômage contrôle à intervalles réguliers, soit de manière approfondie soit par sondages, si les versements des caisses ont été effectués à bon droit.[^292]
 
 <sup>2</sup> Les caisses conservent, dans leur intégralité et en bon ordre, les dossiers relatifs aux cas d’assurance. L’organe de compensation peut les consulter en tout temps.
 
-<sup>3</sup> La révision des caisses porte sur les dossiers ouverts depuis la dernière révision. Lorsque moins d’un an s’est écoulé depuis la dernière révision, le contrôle peut porter sur l’ensemble des dossiers des douze derniers mois. Le délai de prescription fixé par la législation pénale est déterminant lorsqu’un acte punissable a eu pour effet l’obtention d’un versement.[^289]
+<sup>3</sup> La révision des caisses porte sur les dossiers ouverts depuis la dernière révision. Lorsque moins d’un an s’est écoulé depuis la dernière révision, le contrôle peut porter sur l’ensemble des dossiers des douze derniers mois. Le délai de prescription fixé par la législation pénale est déterminant lorsqu’un acte punissable a eu pour effet l’obtention d’un versement.[^293]
 
-<sup>4</sup> L’organe de compensation de l’assurance-chômage et les bureaux fiduciaires qu’il a mandatés contrôlent périodiquement par sondages auprès des employeurs les indemnités versées en cas de réduction de l’horaire de travail ou en cas d’intempéries.[^290]
+<sup>4</sup> L’organe de compensation de l’assurance-chômage et les bureaux fiduciaires qu’il a mandatés contrôlent périodiquement par sondages auprès des employeurs les indemnités versées en cas de réduction de l’horaire de travail ou en cas d’intempéries.[^294]
 
-###### Art. 111 Rapport et décision de révision[^291] (art. 83, al. 1, let. d, 83a, al. 3, et 95, al. 2 et 3, LACI)<sup>[^292]</sup>
+###### Art. 111 Rapport et décision de révision[^295] (art. 83, al. 1, let. d, 83a, al. 3, et 95, al. 2 et 3, LACI)<sup>[^296]</sup>
 
 <sup>1</sup> L’organe de compensation consigne le résultat de la révision des versements dans un rapport écrit dont il donne connaissance à la caisse et à son fondateur dans un délai de 60 jours, en règle générale.
 
-<sup>2</sup> Il communique à l’employeur, par voie de décision, le résultat du contrôle effectué auprès de ce dernier. La caisse se charge de l’encaissement des éventuels montants à rembourser en se fondant sur la décision de l’organe de compensation.[^293]
+<sup>2</sup> Il communique à l’employeur, par voie de décision, le résultat du contrôle effectué auprès de ce dernier. La caisse se charge de l’encaissement des éventuels montants à rembourser en se fondant sur la décision de l’organe de compensation.[^297]
 
-###### Art. 111a[^294] Frais supplémentaires pour le contrôle de l’employeur en cas de perception abusive de prestations (art. 88, al. 2<sup>bis</sup>, LACI)
+###### Art. 111a[^298] Frais supplémentaires pour le contrôle de l’employeur en cas de perception abusive de prestations (art. 88, al. 2<sup>bis</sup>, LACI)
 
 <sup>1</sup> Sont réputés frais supplémentaires pour le contrôle de l’employeur en cas de perception abusive de prestations les frais qui dépassent le coût moyen d’un contrôle ordinaire de l’employeur.
 
 <sup>2</sup> L’organe de compensation fixe les frais à prendre en compte dans la décision de restitution.
 
-###### Art. 111b[^295] Sanction infligée à l’employeur qui perçoit abusivement l’indemnité allouée en cas de réduction de l’horaire de travail ou en cas d’intempéries (art. 88, al. 2<sup><sup>ter</sup></sup>, LACI)
+###### Art. 111b[^299] Sanction infligée à l’employeur qui perçoit abusivement l’indemnité allouée en cas de réduction de l’horaire de travail ou en cas d’intempéries (art. 88, al. 2<sup><sup>ter</sup></sup>, LACI)
 
 Si l’employeur perçoit abusivement l’indemnité allouée en cas de réduction de l’horaire de travail ou en cas d’intempéries, le montant qu’il doit payer équivaut au montant de l’indemnité perçue abusivement multiplié par le double du rapport entre les heures déclarées abusivement et le nombre total d’heures annoncées à la caisse.
 
@@ -1406,7 +1401,7 @@ Si l’employeur perçoit abusivement l’indemnité allouée en cas de réducti
 
 <sup>3</sup> Pour les versements contestés dont on ne peut exiger le remboursement, l’organe de compensation fait valoir envers le fondateur ses prétentions éventuelles en dommages-intérêts.
 
-###### Art. 114[^296] Obligation du fondateur de la caisse et du canton de réparer le dommage (art. 82, 83, al. 1, let. f, et 85g LACI)
+###### Art. 114[^300] Obligation du fondateur de la caisse et du canton de réparer le dommage (art. 82, 83, al. 1, let. f, et 85g LACI)
 
 <sup>1</sup> Lorsqu’il n’est pas possible d’obtenir le remboursement d’un versement erroné, le fondateur de la caisse ou le canton responsable est tenu de réparer le dommage.
 
@@ -1414,21 +1409,21 @@ Si l’employeur perçoit abusivement l’indemnité allouée en cas de réducti
 
 <sup>3</sup> L’organe de compensation annule la décision lorsque, sur recours du bénéficiaire de prestations, il a été décidé définitivement que le versement était légal ou n’était pas indubitablement erroné.
 
-###### Art. 114a[^297] Bonification pour risque de responsabilité octroyée aux fondateurs des caisses et aux cantons (art. 82, al. 5, 83 et 85g, al. 5, LACI)
+###### Art. 114a[^301] Bonification pour risque de responsabilité octroyée aux fondateurs des caisses et aux cantons (art. 82, al. 5, 83 et 85g, al. 5, LACI)
 
 Le DEFR fixe la base de calcul appliquée par l’organe de compensation pour la bonification pour risque de responsabilité octroyée aux fondateurs des caisses et aux cantons, ainsi que le montant de la bonification et les modalités de son versement.
 
-###### Art. 115[^298] Libération de l’obligation de réparer<sup>[^299]</sup> (art. 82, 83, al. 1, let. f, et 85g, LACI)<sup>[^300]</sup>
+###### Art. 115[^302] Libération de l’obligation de réparer<sup>[^303]</sup> (art. 82, 83, al. 1, let. f, et 85g, LACI)<sup>[^304]</sup>
 
-<sup>1</sup> À la demande du fondateur, l’organe de compensation peut le libérer de son obligation de réparer le dommage lorsqu’il rend plausible que la caisse n’a commis qu’une faute légère en effectuant le versement des prestations indues.[^301]
+<sup>1</sup> À la demande du fondateur, l’organe de compensation peut le libérer de son obligation de réparer le dommage lorsqu’il rend plausible que la caisse n’a commis qu’une faute légère en effectuant le versement des prestations indues.[^305]
 
 <sup>2</sup> Le fondateur doit présenter la demande de libération dans les 90 jours après que la caisse a eu connaissance de l’inexigibilité du remboursement.
 
-<sup>3</sup> La libération de l’obligation de réparer est exclue lorsque, contrairement aux instructions de l’organe de compensation, la caisse n’a pas exigé du destinataire qu’il rembourse les prestations indues.[^302]
+<sup>3</sup> La libération de l’obligation de réparer est exclue lorsque, contrairement aux instructions de l’organe de compensation, la caisse n’a pas exigé du destinataire qu’il rembourse les prestations indues.[^306]
 
 <sup>4</sup> L’art. 114 ainsi que les al. 1 et 2 s’appliquent par analogie lorsque la caisse réclame d’elle-même le remboursement d’un versement erroné.
 
-###### Art. 115a[^303]
+###### Art. 115a[^307]
 
 Les art. 109 à 115 s’appliquent par analogie aux cantons s’agissant de leurs autorités compétentes.
 
@@ -1442,7 +1437,7 @@ Les art. 109 à 115 s’appliquent par analogie aux cantons s’agissant de leur
 
 En attribuant les ressources aux caisses, l’organe de compensation tient compte de l’état du fonds de roulement et des besoins probables.
 
-###### Art. 117a[^304] Engagement de personnel à charge du fonds de compensation (art. 92, al. 3, LACI)
+###### Art. 117a[^308] Engagement de personnel à charge du fonds de compensation (art. 92, al. 3, LACI)
 
 L’organe de compensation décide définitivement de l’engagement du personnel à charge du fonds de compensation de l’assurance.
 
@@ -1466,15 +1461,15 @@ La compétence de l’autorité cantonale à raison du lieu se détermine:
 - b. d’après le lieu de l’entreprise, pour l’indemnité en cas de réduction de l’horaire de travail;
 - c. d’après le lieu de l’entreprise, pour l’indemnité en cas d’intempéries;
 - d. d’après le siège de l’institution requérante, pour les subventions en faveur d’institutions de reconversion et de perfectionnement professionnels ou de programmes d’emploi temporaire;
-- e. d’après le lieu de domicile de l’assuré, pour tous les autres cas.[^305]
+- e. d’après le lieu de domicile de l’assuré, pour tous les autres cas.[^309]
 
 <sup>2</sup> Est déterminant le moment où la décision est prise.
 
-<sup>3</sup> Est compétente pour statuer sur une demande de remise de l’obligation de restituer les prestations l’autorité cantonale du canton dans lequel l’assuré était domicilié lorsque la décision de restitution lui a été notifiée.[^306]
+<sup>3</sup> Est compétente pour statuer sur une demande de remise de l’obligation de restituer les prestations l’autorité cantonale du canton dans lequel l’assuré était domicilié lorsque la décision de restitution lui a été notifiée.[^310]
 
-<sup>4</sup> Lorsqu’une autorité doute de sa compétence, elle en discute avec l’autorité qui pourrait également être compétente. Si les deux autorités ne parviennent pas à tomber d’accord, elles s’adressent à l’organe de compensation; celui-ci désigne l’autorité compétente.[^307]
+<sup>4</sup> Lorsqu’une autorité doute de sa compétence, elle en discute avec l’autorité qui pourrait également être compétente. Si les deux autorités ne parviennent pas à tomber d’accord, elles s’adressent à l’organe de compensation; celui-ci désigne l’autorité compétente.[^311]
 
-###### Art. 119a[^308] Institution et exploitation des ORP et des services de logistique des mesures relatives au marché du travail (LMMT)<sup>[^309]</sup> (art. 85b, 85c et 85e LACI)<sup>[^310]</sup>
+###### Art. 119a[^312] Institution et exploitation des ORP et des services de logistique des mesures relatives au marché du travail (LMMT)<sup>[^313]</sup> (art. 85b, 85c et 85e LACI)<sup>[^314]</sup>
 
 <sup>1</sup> L’organe de compensation édicte des directives relatives à l’institution et à l’exploitation des ORP. Il assure la coordination à l’échelon national et d’autres tâches d’importance nationale.
 
@@ -1487,27 +1482,27 @@ Plusieurs cantons peuvent, par voie d’accord, instituer et exploiter conjointe
 - a. le siège de l’ORP ou du service LMMT;
 - b. son organisation interne;
 - c. le statut juridique de son directeur et de ses collaborateurs;
-- d. la personne qui représentera l’ORP ou le service LMMT auprès de l’organe de compensation.[^311]
+- d. la personne qui représentera l’ORP ou le service LMMT auprès de l’organe de compensation.[^315]
 
-<sup>4</sup> …[^312]
+<sup>4</sup> …[^316]
 
-###### Art. 119b[^313] Exigences professionnelles imposées aux personnes chargées du service public de l’emploi (art. 85b, al. 4, LACI)
+###### Art. 119b[^317] Exigences professionnelles imposées aux personnes chargées du service public de l’emploi (art. 85b, al. 4, LACI)
 
-<sup>1</sup> Les personnes chargées de mettre en œuvre le service public de l’emploi doivent, dans les cinq ans qui suivent leur entrée en fonction, disposer du titre de «Spécialiste RH avec brevet fédéral, option de spécialisation Placement public et conseil en personnel» ou justifier d’une formation ou d’une expérience professionnelles reconnue équivalente par l’organe de compensation de l’assurance-chômage.[^314]
+<sup>1</sup> Les personnes chargées de mettre en œuvre le service public de l’emploi doivent, dans les cinq ans qui suivent leur entrée en fonction, disposer du titre de «Spécialiste RH avec brevet fédéral, option de spécialisation Placement public et conseil en personnel» ou justifier d’une formation ou d’une expérience professionnelles reconnue équivalente par l’organe de compensation de l’assurance-chômage.[^318]
 
 <sup>2</sup> Les cantons veillent à ce que les personnes chargées du service public de l’emploi possèdent les qualifications requises. Ils veillent également à ce qu’elles disposent d’une formation initiale spécifique et d’une formation continue adéquate.
 
 <sup>3</sup> L’organe de compensation fournit les outils informatiques propres à garantir la transparence de la formation. Dans les cas particuliers, il peut déclarer des cours obligatoires ou organiser lui-même des cours.
 
-###### Art. 119c[^315] Commissions tripartites (art. 85d et 113, al. 2, let. d, LACI)
+###### Art. 119c[^319] Commissions tripartites (art. 85d et 113, al. 2, let. d, LACI)
 
 <sup>1</sup> Le canton fixe, dans un règlement, les tâches, les compétences et l’organisation de ses commissions tripartites. Ce règlement est porté à la connaissance de l’organe de compensation.
 
-<sup>2</sup> …[^316]
+<sup>2</sup> …[^320]
 
 <sup>3</sup> Les représentants des employeurs et des travailleurs touchent des jetons de présence et des indemnités de déplacement. L’organe de compensation fixe le montant de ces indemnités. Celles-ci sont remboursées aux cantons dans le cadre du financement des ORP.
 
-###### Art. 119c<sup>bis</sup>[^317] Collaboration avec des placeurs privés (art. 85, al. 1, let. a, et 85b, al. 2, LACI)
+###### Art. 119c<sup>bis</sup>[^321] Collaboration avec des placeurs privés (art. 85, al. 1, let. a, et 85b, al. 2, LACI)
 
 <sup>1</sup> Les ORP ne peuvent pas déléguer aux placeurs privés auxquels ils font appel pour remplir leurs tâches de conseil et de placement des tâches relevant de l’exercice de la puissance publique telles que l’examen de l’aptitude au placement ou la décision de sanction.
 
@@ -1516,13 +1511,13 @@ Plusieurs cantons peuvent, par voie d’accord, instituer et exploiter conjointe
 L’autorité cantonale compétente fixe les modalités de la collaboration entre l’ORP et les placeurs privés par contrat écrit. Dans ce contrat, les placeurs privés s’engagent:
 
 - a. à informer l’ORP de l’issue des démarches entreprises en vue du placement et à l’aviser en cas de comportement fautif des chômeurs;
-- b.[^318] à lui fournir les informations nécessaires afin qu’il puisse remplir sa tâche d’observation du marché du travail au moyen du système d’information servant au placement public (art. 83, al. 1<sup>bis</sup>, let. b, LACI).
+- b.[^322] à lui fournir les informations nécessaires afin qu’il puisse remplir sa tâche d’observation du marché du travail au moyen du système d’information servant au placement public (art. 83, al. 1<sup>bis</sup>, let. b, LACI).
 
 <sup>3</sup> Les placeurs privés peuvent être indemnisés par le fonds de compensation de l’assurance-chômage pour les prestations fournies. L’organe de compensation fixe les prestations donnant droit à une indemnité et le montant de l’indemnité.
 
 <sup>4</sup> Les données relatives aux assurés ou aux emplois vacants ne peuvent être transmises à des placeurs privés ou à des tiers qu’avec l’assentiment des assurés ou des employeurs concernés.
 
-###### Art. 119d[^319] Collaboration interinstitutionnelle (art. 85f et 92, al. 7, LACI)
+###### Art. 119d[^323] Collaboration interinstitutionnelle (art. 85f et 92, al. 7, LACI)
 
 <sup>1</sup>
 
@@ -1543,7 +1538,7 @@ L’organe de compensation peut approuver les demandes de prise en charge tempor
 
 <sup>2</sup> Elle remet à l’organe de compensation de l’assurance-chômage, jusqu’au 30 avril de l’année suivante, un décompte où apparaissent les recettes provenant des cotisations de l’exercice annuel, ventilées par caisse de compensation AVS.
 
-###### Art. 120a[^320] Procédure de décompte avec l’assurance-invalidité (art. 94a LACI, art. 68<sup>septies</sup> LAI)
+###### Art. 120a[^324] Procédure de décompte avec l’assurance-invalidité (art. 94a LACI, art. 68<sup>septies</sup> LAI)
 
 <sup>1</sup> L’organe de compensation de l’assurance-chômage remet à la Centrale de compensation de l’AVS un décompte annuel des coûts à la charge du Fonds de compensation de l’assurance-invalidité au plus tard à la fin du mois de janvier de l’année suivante.
 
@@ -1552,7 +1547,7 @@ L’organe de compensation peut approuver les demandes de prise en charge tempor
 Le décompte contient au moins:
 
 - a. des indications sur le montant à rembourser en francs;
-- b.[^321] le numéro AVS des assurés;
+- b.[^325] le numéro AVS des assurés;
 - c. le nombre d’indemnités journalières versées;
 - d. les cotisations aux assurances sociales, et
 - e. les coûts des mesures relatives au marché du travail.
@@ -1563,13 +1558,13 @@ Le décompte contient au moins:
 
 ### Section 5 Commission de surveillance
 
-###### Art. 121[^322]
+###### Art. 121[^326]
 
-###### Art. 121a[^323] Sous-commission de la commission de surveillance (art. 89 LACI)
+###### Art. 121a[^327] Sous-commission de la commission de surveillance (art. 89 LACI)
 
 La commission de surveillance peut déléguer à une sous-commission des tâches relevant de l’art. 89 LACI.
 
-###### Art. 121b[^324] Placement de la fortune du fonds de compensation (art. 89, al. 1, LACI)
+###### Art. 121b[^328] Placement de la fortune du fonds de compensation (art. 89, al. 1, LACI)
 
 <sup>1</sup> La Commission de surveillance statue sur les placements de la fortune.
 
@@ -1581,13 +1576,13 @@ La commission de surveillance peut déléguer à une sous-commission des tâches
 
 <sup>1</sup> Les frais occasionnés par la perception des cotisations sont remboursés aux caisses de compensation de l’AVS sous forme d’une indemnité forfaitaire.
 
-<sup>2</sup> L’indemnité de la caisse de compensation de l’AVS se calcule d’après le nombre des employeurs affiliés et d’après la somme moyenne des cotisations AVS/AI/APG versées par employeur. L’OFAS fixe les taux d’indemnisation en accord avec l’organe de compensation de l’assurance-chômage.[^325]
+<sup>2</sup> L’indemnité de la caisse de compensation de l’AVS se calcule d’après le nombre des employeurs affiliés et d’après la somme moyenne des cotisations AVS/AI/APG versées par employeur. L’OFAS fixe les taux d’indemnisation en accord avec l’organe de compensation de l’assurance-chômage.[^329]
 
-<sup>3</sup> L’OFAS fixe les années de référence, fournit les éléments de calcul et détermine chaque indemnité.[^326]
+<sup>3</sup> L’OFAS fixe les années de référence, fournit les éléments de calcul et détermine chaque indemnité.[^330]
 
-<sup>4</sup> Les caisses de compensation de l’AVS qui apportent la preuve que leur indemnité ne couvre manifestement pas leurs frais de perception des cotisations peuvent exiger une indemnité complémentaire équitable auprès de l’OFAS. Ce dernier statue en accord avec l’organe de compensation de l’assurance-chômage.[^327]
+<sup>4</sup> Les caisses de compensation de l’AVS qui apportent la preuve que leur indemnité ne couvre manifestement pas leurs frais de perception des cotisations peuvent exiger une indemnité complémentaire équitable auprès de l’OFAS. Ce dernier statue en accord avec l’organe de compensation de l’assurance-chômage.[^331]
 
-###### Art. 122a[^328] Frais à prendre en compte pour la gestion des ORP, du service LMMT et de l’autorité cantonale (art. 92, al. 7, LACI)
+###### Art. 122a[^332] Frais à prendre en compte pour la gestion des ORP, du service LMMT et de l’autorité cantonale (art. 92, al. 7, LACI)
 
 <sup>1</sup> Sont pris en compte les frais d’exploitation et les frais d’investissement.
 
@@ -1603,11 +1598,11 @@ La commission de surveillance peut déléguer à une sous-commission des tâches
 
 <sup>7</sup> À la fin janvier au plus tard, le canton présente à l’organe de compensation un décompte détaillé des frais effectifs de l’année précédente.
 
-<sup>8</sup> L’organe de compensation examine le décompte conformément à l’ordonnance du 29 juin 2001 sur l’indemnisation des frais d’exécution de la LACI[^329].[^330]
+<sup>8</sup> L’organe de compensation examine le décompte conformément à l’ordonnance du 29 juin 2001 sur l’indemnisation des frais d’exécution de la LACI[^333].[^334]
 
 <sup>9</sup> L’autorité cantonale tient un inventaire des objets achetés à l’aide des subventions de l’assurance-chômage. De tels objets ne peuvent être aliénés ou affectés à un autre usage qu’avec l’approbation de l’organe de compensation. Leur valeur résiduelle sera portée en déduction dans le décompte final.
 
-###### Art. 122b[^331] Accord de prestations avec les fondateurs des caisses de chômage (art. 92, al. 6, LACI)
+###### Art. 122b[^335] Accord de prestations avec les fondateurs des caisses de chômage (art. 92, al. 6, LACI)
 
 <sup>1</sup>
 
@@ -1623,11 +1618,11 @@ L’accord de prestations selon l’art. 92, al. 6, LACI régit la coopération 
 
 <sup>2</sup> Le DEFR peut confier l’élaboration de l’accord ainsi que l’évaluation des résultats obtenus à une commission dirigée par l’organe de compensation, dans laquelle les caisses sont représentées.
 
-<sup>3</sup> Si un fondateur ne signe pas l’accord pour une année civile, les frais à prendre en compte sont remboursés sur la base des prestations fournies. Les indicateurs de prestations sont mesurés conformément à l’accord de prestations visé à l’art. 92, al. 6, LACI que le DEFR a conclu avec les autres fondateurs de caisses. Si les indicateurs de prestations d’une caisse se situent dans la zone neutre ou dans la zone de bonus, les frais pris en compte selon l’ordonnance du 12 février 1986 sur l’indemnisation des frais d’administration des caisses de chômage[^332] sont entièrement remboursés au fondateur. Si cet indice se trouve dans la zone de malus, le système de malus de l’accord de prestations conclu avec les autres fondateurs est appliqué.
+<sup>3</sup> Si un fondateur ne signe pas l’accord pour une année civile, les frais à prendre en compte sont remboursés sur la base des prestations fournies. Les indicateurs de prestations sont mesurés conformément à l’accord de prestations visé à l’art. 92, al. 6, LACI que le DEFR a conclu avec les autres fondateurs de caisses. Si les indicateurs de prestations d’une caisse se situent dans la zone neutre ou dans la zone de bonus, les frais pris en compte selon l’ordonnance du 12 février 1986 sur l’indemnisation des frais d’administration des caisses de chômage[^336] sont entièrement remboursés au fondateur. Si cet indice se trouve dans la zone de malus, le système de malus de l’accord de prestations conclu avec les autres fondateurs est appliqué.
 
 <sup>4</sup> Le DEFR définit la structure minimale propre à garantir le service minimal des caisses de chômage. Il fixe le coût de ce service minimal en tenant compte de la nécessité de préserver le niveau de qualification du personnel et de garantir un agrandissement rapide des structures en cas d’augmentation du nombre de demandeurs d’emploi.
 
-###### Art. 122c[^333] Accord de prestations pour la gestion des ORP, du service LMMT et de l’autorité cantonale (art. 92, al. 7, LACI)
+###### Art. 122c[^337] Accord de prestations pour la gestion des ORP, du service LMMT et de l’autorité cantonale (art. 92, al. 7, LACI)
 
 <sup>1</sup>
 
@@ -1648,11 +1643,11 @@ L’accord de prestations selon l’art. 92, al. 7, LACI, régit la coopération
 
 <sup>5</sup> Si un canton n’a pas signé l’accord, le DEFR détermine par voie de décision dans quelle mesure l’accord doit être appliqué.
 
-###### Art. 123[^334]
+###### Art. 123[^338]
 
 # Titre 4 Dispositions diverses
 
-###### Art. 124[^335] Recouvrement des avances versées par des tiers (art. 94, al. 3, LACI)
+###### Art. 124[^339] Recouvrement des avances versées par des tiers (art. 94, al. 3, LACI)
 
 <sup>1</sup> L’institution qui verse une avance doit exercer son droit auprès de la caisse de chômage compétente au moment du versement de l’avance.
 
@@ -1663,9 +1658,9 @@ Sont réputées avances:
 - a. les prestations volontaires pour autant que l’assuré soit tenu de les rembourser et qu’il ait donné son consentement écrit au paiement des prestations versées ultérieurement à l’institution qui en a fait l’avance;
 - b. les prestations allouées en vertu de la loi ou d’un contrat, dans la mesure où le droit à leur restitution en cas de recouvrement ressort clairement de la loi ou du contrat.
 
-###### Art. 124a[^336]
+###### Art. 124a[^340]
 
-###### Art. 125[^337] Conservation des données (art. 46 LPGA; art. 96c, al. 3, LACI)
+###### Art. 125[^341] Conservation des données (art. 46 LPGA; art. 96c, al. 3, LACI)
 
 <sup>1</sup> Les données des livres et pièces comptables sont conservées pendant dix ans.
 
@@ -1673,7 +1668,7 @@ Sont réputées avances:
 
 <sup>3</sup> L’organe de compensation de l’assurance-chômage supervise la conservation des données.
 
-###### Art. 126 Droits des personnes concernées à la protection des données (art. 96b, 96c et 97a LACI)<sup>[^338]</sup>
+###### Art. 126 Droits des personnes concernées à la protection des données (art. 96b, 96c et 97a LACI)<sup>[^342]</sup>
 
 <sup>1</sup>
 
@@ -1683,7 +1678,7 @@ Au moment où les personnes concernées s’annoncent ou font valoir leurs droit
 - b. la finalité des systèmes d’information;
 - c. les données traitées;
 - d. le cas échéant, les destinataires ou les catégories de destinataires auxquelles des données sont transmises;
-- e. leurs droits.[^339]
+- e. leurs droits.[^343]
 
 <sup>2</sup>
 
@@ -1695,27 +1690,27 @@ La personne concernée peut exiger des services qui traitent les données qu’i
 
 <sup>3</sup> La personne concernée peut exiger, de surcroît, qu’une rectification, un complément ou une destruction de données soit également communiqué aux services auxquels lesdites données avaient été transmises.
 
-<sup>4</sup> …[^340]
+<sup>4</sup> …[^344]
 
-<sup>5</sup> Lorsque plusieurs organes d’exécution participent à un système d’information commun, l’un d’eux est désigné comme responsable de l’ensemble.[^341]
+<sup>5</sup> Lorsque plusieurs organes d’exécution participent à un système d’information commun, l’un d’eux est désigné comme responsable de l’ensemble.[^345]
 
-###### Art. 126a[^342] Frais de communication et de publication de données (art. 97a, al. 6, LACI)
+###### Art. 126a[^346] Frais de communication et de publication de données (art. 97a, al. 6, LACI)
 
-<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 97*a*, al. 4, LACI, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières. L’ordonnance générale du 8 septembre 2004 sur les émoluments[^343] est applicable.[^344]
+<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 97*a*, al. 4, LACI, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières. L’ordonnance générale du 8 septembre 2004 sur les émoluments[^347] est applicable.[^348]
 
 <sup>2</sup> Un émolument couvrant les frais est perçu pour les publications au sens de l’art. 97*a*, al. 3, LACI.
 
 <sup>3</sup> L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou pour d’autres justes motifs.
 
-###### Art. 127[^345]
+###### Art. 127[^349]
 
-###### Art. 128[^346] Compétence du tribunal cantonal des assurances (art. 100, al. 3, LACI)
+###### Art. 128[^350] Compétence du tribunal cantonal des assurances (art. 100, al. 3, LACI)
 
-<sup>1</sup> La compétence du tribunal cantonal des assurances pour connaître des recours contre les décisions des caisses de chômage est réglée par analogie aux art. 77 et 119.[^347]
+<sup>1</sup> La compétence du tribunal cantonal des assurances pour connaître des recours contre les décisions des caisses de chômage est réglée par analogie aux art. 77 et 119.[^351]
 
 <sup>2</sup> Le tribunal cantonal des assurances est compétent pour connaître des recours contre les décisions d’une autorité du même canton.
 
-###### Art. 128a[^348] Autre procédure (art. 34 LPGA, et 102 LACI)<sup>[^349]</sup>
+###### Art. 128a[^352] Autre procédure (art. 34 LPGA, et 102 LACI)<sup>[^353]</sup>
 
 <sup>1</sup> Les décisions prises par l’autorité cantonale de dernière instance seront notifiées aux parties, à l’autorité inférieure, à l’autorité cantonale et à l’organe de compensation de l’assurance-chômage.
 
@@ -1726,44 +1721,52 @@ Sont en outre notifiées à l’organe de compensation de l’assurance-chômage
 - a. les décisions de suspension en vertu de l’art. 30, al. 1, let. c et d, LACI, dans la mesure où elles ne sont pas rendues par un ORP (art. 85*b*, al. 1, LACI);
 - b. les décisions de suspension en vertu de l’art. 30, al. 1, let. e, LACI, dans la mesure où l’obligation de renseigner l’autorité cantonale ou l’office du travail a été enfreinte et où les décisions ne sont pas rendues par un ORP (art. 85*b*, al. 1, LACI);
 - c. les décisions de suspension en vertu de l’art. 30, al. 4, LACI;
-- d.[^350] …
+- d.[^354] …
 - e. les décisions en vertu de l’art. 36, al. 4, et de l’art. 45, al. 4, LACI;
 - f. les décisions concernant des cas soumis pour décision à l’autorité cantonale ou à un organe désigné par elle en vertu de l’art. 81, al. 2, LACI;
 - g. les décisions en vertu de l’art. 85, al. 1, let. d, LACI, dans la mesure où elles n’ont pas été rendues par un ORP (art. 85*b*, al. 1, LACI);
 - h. les décisions sur les demandes de remise en vertu de l’art. 95 LACI;
 - i. les décisions sur opposition concernant les décisions devant être notifiées à l’organe de compensation de l’assurance-chômage conformément aux let. a à h, ainsi que les décisions sur opposition rendues par une autorité autre que celle qui a pris la décision (art. 100, al. 2, LACI).
 
-###### Art. 129[^351]
+###### Art. 129[^355]
 
-###### Art. 129a[^352] Relation avec le droit européen (art. 121 LACI)
+###### Art. 129a[^356] Relation avec le droit européen (art. 121 LACI)
 
 Les États membres de la Communauté européenne au sens de l’art. 14, al. 3, LACI sont les États membres de l’Union européenne auxquels s’applique l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses État membres, d’autre part, sur la libre circulation des personnes, mentionné à l’art. 121, al. 1, let. a, LACI.
 
 # Titre 5 Dispositions finales
 
-###### Art. 130[^353] Abrogation du droit en vigueur
+###### Art. 130[^357] Abrogation du droit en vigueur
 
-L’ordonnance du 25 février 1986 sur les décisions en cas de recours concernant l’indemnisation des frais d’administration de l’assurance-chômage[^354] est abrogée.
+L’ordonnance du 25 février 1986 sur les décisions en cas de recours concernant l’indemnisation des frais d’administration de l’assurance-chômage[^358] est abrogée.
 
-###### Art. 131[^355] Modification du droit en vigueur
+###### Art. 131[^359] Modification du droit en vigueur
 
-…[^356]
+…[^360]
 
-###### Art. 131a[^357]
+###### Art. 131a[^361]
 
-###### Art. 132[^358] Entrée en vigueur
+###### Art. 132[^362] Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1984, à l’exception de l’art. 76, al. 1, let. c, et al. 2.
 
 <sup>2</sup> L’art. 76, al. 1, let. c, et al. 2, entre en vigueur le 1<sup>er</sup> janvier 1985.
 
-# Disposition finale de la modification du 25 avril 1985[^359]
+# Disposition finale de la modification du 25 avril 1985[^363]
 
-# Dispositions finales de la modification du 6 novembre 1996[^360]
+# Dispositions finales de la modification du 6 novembre 1996[^364]
 
-# Disposition transitoire de la modification du 2 mars 2012[^361]
+# Disposition transitoire de la modification du 2 mars 2012[^365]
 
-L’ancien droit reste applicable à l’Islande, au Liechtenstein et à la Norvège jusqu’à l’entrée en vigueur de la modification du 12 novembre 2015[^362] de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Échange[^363].
+L’ancien droit reste applicable à l’Islande, au Liechtenstein et à la Norvège jusqu’à l’entrée en vigueur de la modification du 12 novembre 2015[^366] de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Échange[^367].
+
+# Dispositions transitoires de la modification du 30 août 2023[^368]
+
+<sup>1</sup> Si aucune période n’a été fixée pour le versement de prestations volontaires mensuelles de l’employeur à l’assurée, le calcul visé à l’art. 10*d*, al. 1, est effectué sur la base du nombre de mois qui précèdent l’âge de référence fixé à la let. a, let. a à d, des dispositions transitoires de la modification du 17 décembre 2021[^369] de la LAVS[^370].
+
+<sup>2</sup>Sont considérées comme prestations de vieillesse de la prévoyance professionnelle à déduire de l’indemnité de chômage les prestations de la prévoyance professionnelle obligatoire et de la prévoyance professionnelle surobligatoire qui sont versées à l’assurée avant qu’elle atteigne l’âge de référence fixé à la let. a, let. a à d, des dispositions transitoires de la modification du 17 décembre 2021 de la LAVS.
+
+<sup>3</sup> L’assurée pour laquelle un délai-cadre d’indemnisation fondé sur l’art. 13 LACI a été ouvert dans les quatre ans précédant l’âge de référence fixé à la let. a, let. a à d, des dispositions transitoires de la modification du 17 décembre 2021 de la LAVS a droit à 120 indemnités journalières supplémentaires.
 
 Annexe
 
@@ -1813,15 +1816,15 @@ Annexe
 [^32]: RS 831.40
 [^33]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^34]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^35]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^36]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^35]: RS 831.10
+[^36]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 [^37]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^38]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^39]: Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2002 1094). Abrogé par le ch. I de l’O du 2 mars 2012, avec effet au 1er avr. 2012 (RO 2012 1203).
-[^40]: Introduits par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Abrogés par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er juin 2002 (RO 2002 1094).
+[^39]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^40]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^41]: Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2002 1094). Abrogé par le ch. I de l’O du 2 mars 2012, avec effet au 1er avr. 2012 (RO 2012 1203).
+[^42]: Introduits par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Abrogés par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+[^43]: Abrogé par l’annexe ch. 12 de l’O du 30 août 2023, avec effet au 1er janv. 2024 (RO 2023 506).
 [^44]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 845).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
@@ -1877,8 +1880,8 @@ Annexe
 [^96]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^97]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 1992, en vigueur depuis le 1er janv. 1993 (RO 1992 2409).
 [^98]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^99]: Nouvelle teneur selon le ch. I 6 de l’O du 11 août 1999 sur le programme de stabilisation 1998 (RO 1999 2387).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^99]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^100]: RS 831.10
 [^101]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
 [^102]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^103]: RS 210
@@ -1924,221 +1927,228 @@ Annexe
 [^143]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^144]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^145]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^146]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^147]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^148]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^149]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^150]: Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
-[^151]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3071).
-[^152]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^153]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^154]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-[^155]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^156]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^157]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
-[^158]: Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du 24 nov. 1999, avec effet au 1er janvier 2000 (RO 2000 174).
-[^159]: Introduit par le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3071).
-[^160]: Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
-[^161]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^162]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^163]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 2875).
-[^164]: Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur du 1er fév. 2016 au 31 juil. 2017 (RO 2016 351).
-[^165]: Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132). Selon le ch. II de ladite mod., le délai d’attente de deux semaines selon l’al. 4 peut commencer à courir avant l’entrée en vigueur de la présente mod., dans la mesure où la réduction de l’horaire a été annoncée
-[^166]: Nouvelle expression selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339). Il a été tenu compte de cette mod. dans tout le texte.
-[^167]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3071).
-[^168]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
-[^169]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^170]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^171]: Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur du 1er sept. 2020 au 30 juin 2021 (RO 2020 2875; 2021 382).
-[^172]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^173]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^174]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^175]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^176]: Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
-[^177]: Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
-[^178]: Abrogé par le ch. I de l’O du 26 mai 2021, avec effet au 1er juil. 2021 (RO 2021 339).
-[^179]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^180]: Introduite par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
-[^181]: Introduite par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
-[^182]: Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
-[^183]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
-[^184]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
-[^185]: Abrogé par le ch. I de l’O du 24 nov. 1999, avec effet au 1er janv. 2000 (RO 2000 174).
-[^186]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
-[^187]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^188]: Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
-[^189]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^190]: Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
-[^191]: Abrogé par le ch. I de l’O du 26 mai 2021, avec effet au 1er juil. 2021 (RO 2021 339).
+[^146]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^147]: RS 831.10
+[^148]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^149]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^150]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^151]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^152]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^153]: Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
+[^154]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3071).
+[^155]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^156]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^157]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+[^158]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^159]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^160]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
+[^161]: Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du 24 nov. 1999, avec effet au 1er janvier 2000 (RO 2000 174).
+[^162]: Introduit par le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3071).
+[^163]: Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
+[^164]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^165]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^166]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 2875).
+[^167]: Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur du 1er fév. 2016 au 31 juil. 2017 (RO 2016 351).
+[^168]: Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132). Selon le ch. II de ladite mod., le délai d’attente de deux semaines selon l’al. 4 peut commencer à courir avant l’entrée en vigueur de la présente mod., dans la mesure où la réduction de l’horaire a été annoncée
+[^169]: Introduit par le ch. I de l’O du 24 janv. 2024, en vigueur depuis le 1er janv. 2024 (RO 2024 62).
+[^170]: Nouvelle expression selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339). Il a été tenu compte de cette mod. dans tout le texte.
+[^171]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3071).
+[^172]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
+[^173]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^174]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^175]: Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur du 1er sept. 2020 au 30 juin 2021 (RO 2020 2875; 2021 382).
+[^176]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^177]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^178]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^179]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^180]: Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
+[^181]: Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
+[^182]: Abrogé par le ch. I de l’O du 26 mai 2021, avec effet au 1er juil. 2021 (RO 2021 339).
+[^183]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^184]: Introduite par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
+[^185]: Introduite par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
+[^186]: Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
+[^187]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
+[^188]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
+[^189]: Abrogé par le ch. I de l’O du 24 nov. 1999, avec effet au 1er janv. 2000 (RO 2000 174).
+[^190]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
+[^191]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^192]: Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
-[^193]: Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
-[^194]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^195]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^196]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^197]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^198]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^193]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^194]: Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
+[^195]: Abrogé par le ch. I de l’O du 26 mai 2021, avec effet au 1er juil. 2021 (RO 2021 339).
+[^196]: Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
+[^197]: Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
+[^198]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^199]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^200]: RS 281.1
-[^201]: Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^202]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
-[^203]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^204]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^205]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^206]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^207]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^208]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^209]: Introduit par le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^210]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^211]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^212]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^213]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^214]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^215]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^216]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^217]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
+[^200]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^201]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^202]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^203]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^204]: RS 281.1
+[^205]: Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^206]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
+[^207]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^208]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^209]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^210]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^211]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^212]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^213]: Introduit par le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^214]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^215]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^216]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^217]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^218]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^219]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^220]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^221]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^222]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^223]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^219]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^220]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^221]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
+[^222]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^223]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^224]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^225]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-[^226]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
-[^227]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^228]: Introduite par le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^229]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^230]: Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
-[^231]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^232]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^233]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^234]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]. Actuellement: LF du 13 déc. 2002 (RS 412.10).
+[^225]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^226]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^227]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^228]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^229]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+[^230]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
+[^231]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^232]: Introduite par le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^233]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^234]: Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
 [^235]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^236]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^237]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^238]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-[^239]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^236]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^237]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^238]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]. Actuellement: LF du 13 déc. 2002 (RS 412.10).
+[^239]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^240]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^241]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^242]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^243]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^244]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^241]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^242]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+[^243]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^244]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^245]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^246]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^247]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^248]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^249]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^250]: RS 951.25
-[^251]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^252]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^253]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^254]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^255]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^256]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^257]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^258]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^259]: Introduit par le ch. I 6 de l’O du 11 août 1999 sur le programme de stabilisation 1998 (RO 1999 2387). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^260]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^261]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^262]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^263]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^264]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^265]: Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^266]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par l’art. 13 de l’O du 19 nov. 2003 sur le financement de l’assurance-chômage, avec effet au 1er juil. 2003 (RO 2003 4863).
-[^267]: Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
-[^268]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
-[^269]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^270]: Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
-[^271]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^272]: Abrogés par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-[^273]: Introduits par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Abrogés par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-[^274]: Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^275]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^276]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
-[^277]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^278]: Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
-[^279]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-[^280]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^281]: Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-[^282]: Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
-[^283]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^284]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^285]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^286]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^287]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^288]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^289]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^290]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^247]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^248]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^249]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^250]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^251]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^252]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^253]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^254]: RS 951.25
+[^255]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^256]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^257]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^258]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^259]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^260]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^261]: Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^262]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^263]: Introduit par le ch. I 6 de l’O du 11 août 1999 sur le programme de stabilisation 1998 (RO 1999 2387). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^264]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^265]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^266]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^267]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^268]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^269]: Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^270]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par l’art. 13 de l’O du 19 nov. 2003 sur le financement de l’assurance-chômage, avec effet au 1er juil. 2003 (RO 2003 4863).
+[^271]: Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
+[^272]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
+[^273]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^274]: Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
+[^275]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^276]: Abrogés par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+[^277]: Introduits par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Abrogés par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+[^278]: Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^279]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^280]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
+[^281]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^282]: Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
+[^283]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+[^284]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^285]: Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+[^286]: Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
+[^287]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^288]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^289]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^290]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^291]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^292]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^293]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^294]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^295]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^296]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011, à l'exception de l'al. 2 qui entre en vigueur le 1er avr. 2011 (RO 2010 5529).
-[^297]: Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5529).
-[^298]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-[^299]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^300]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^301]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^302]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^303]: Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-[^304]: Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-[^305]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^306]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
-[^307]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
-[^308]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^309]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^310]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
-[^311]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^312]: Abrogé par le ch. I de l’O du 26 mai 2021, avec effet au 1er juil. 2021 (RO 2021 339).
-[^313]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^314]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^315]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^316]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^317]: Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
+[^292]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^293]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^294]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^295]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^296]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^297]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^298]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^299]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^300]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011, à l’exception de l’al. 2 qui entre en vigueur le 1er avr. 2011 (RO 2010 5529).
+[^301]: Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5529).
+[^302]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+[^303]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^304]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^305]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^306]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^307]: Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+[^308]: Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+[^309]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^310]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
+[^311]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
+[^312]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
+[^313]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^314]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
+[^315]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^316]: Abrogé par le ch. I de l’O du 26 mai 2021, avec effet au 1er juil. 2021 (RO 2021 339).
+[^317]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^318]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^319]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^320]: Introduit par l’annexe ch. 6 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^321]: Erratum du 7 fév. 2023 (RO 2023 53).
-[^322]: Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
-[^323]: Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^324]: Introduit par ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^325]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^326]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^327]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^328]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-[^329]: RS 837.023.3
-[^330]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^331]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^332]: RS 837.12
-[^333]: Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^334]: Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
-[^335]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^336]: Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3945).
-[^337]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^338]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
-[^339]: Nouvelle teneur selon l’annexe 2 ch. II 122 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^340]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
-[^341]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
-[^342]: Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
-[^343]: RS 172.041.1
-[^344]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^345]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^346]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
-[^347]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^348]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
-[^349]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^350]: Abrogée par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-[^351]: Abrogé par le ch. II 100 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^352]: Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1715). Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1203).
-[^353]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-[^354]: [RO 1986 507]
-[^355]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^356]: La mod. peut être consultée au RO 2011 1179.
-[^357]: Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^358]: RO 2011 1241
-[^359]: RO 1985 648. Abrogée par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^360]: RO 1996 3071. Abrogées par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^361]: RO 2012 1203
-[^362]: RO 2015 5877
-[^363]: RS 0.632.31
+[^319]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^320]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^321]: Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4861).
+[^322]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^323]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^324]: Introduit par l’annexe ch. 6 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^325]: Erratum du 7 fév. 2023 (RO 2023 53).
+[^326]: Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
+[^327]: Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^328]: Introduit par ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^329]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^330]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^331]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^332]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+[^333]: RS 837.023.3
+[^334]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^335]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^336]: RS 837.12
+[^337]: Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^338]: Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
+[^339]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^340]: Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3945).
+[^341]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^342]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
+[^343]: Nouvelle teneur selon l’annexe 2 ch. II 122 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^344]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
+[^345]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
+[^346]: Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
+[^347]: RS 172.041.1
+[^348]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^349]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^350]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
+[^351]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^352]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
+[^353]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^354]: Abrogée par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+[^355]: Abrogé par le ch. II 100 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^356]: Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1715). Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1203).
+[^357]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+[^358]: [RO 1986 507]
+[^359]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^360]: La mod. peut être consultée au RO 2011 1179.
+[^361]: Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^362]: RO 2011 1241
+[^363]: RO 1985 648. Abrogée par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^364]: RO 1996 3071. Abrogées par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^365]: RO 2012 1203
+[^366]: RO 2015 5877
+[^367]: RS 0.632.31
+[^368]: RO 2023 506
+[^369]: RO 2023 92
+[^370]: RS 831.10
