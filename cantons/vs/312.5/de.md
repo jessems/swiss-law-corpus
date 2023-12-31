@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "312.5"
 title: "Ausführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2009-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.5/versions/1699/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.5/versions/3240/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19334"
 format: "lexwork"
 ---
 
 312.5
 
-Ausführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten
+Ausführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten \*
 
-vom 10.04.2008 (Stand 01.01.2009)
+(AGOHG)
+
+vom 10.04.2008 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -66,7 +68,7 @@ verordnet:
 - a) die Opfer über die Hilfe an Opfer von Straftaten informieren und beraten;
 - b) den Opfern innert einer angemessenen Frist die durch das OHG vorgesehene Soforthilfe zukommen lassen;
 - c) falls notwendig, die durch das OHG vorgesehene längerfristige Hilfe anbieten;
-- d) den in Artikel 36 Absatz 1 OHG vorgesehenen Beistand leisten.
+- d) \* die Rolle der Vertrauensperson, wie in der Strafprozessordnung vorgesehen, wahrnehmen.
 
 <sup>2</sup> Die Beratungsstellen geben den Opfern die angemessene medizinische, psychologische, soziale, materielle und rechtliche Hilfe, die sie benötigen. Diese kann von der Beratungsstelle selbst oder durch öffentliche oder private, ernannte oder anerkannte Drittinstanzen erbracht werden.
 
@@ -146,7 +148,7 @@ verordnet:
 
 ###### Art. 16 Untersuchung und Urteil der Straftaten gegen die sexuelle Integrität
 
-<sup>1</sup> Auf Gesuch des Untersuchungsrichters oder des Präsidenten des angegangenen Gerichtes bestimmt das Kantonsgericht einen Richter ad hoc, um die Anwendung von Artikel 35 Buchstaben a und b OHG zu gewährleisten.
+<sup>1</sup> … \*
 
 # 6 Schlussbestimmungen
 
@@ -184,9 +186,15 @@ CSW BO/Abl. 26/2008
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 10.04.2008 | 01.01.2009 | Erlass | Erstfassung | BO/Abl. 26/2008 |
+| 11.05.2023 | 01.01.2024 | Erlasstitel | geändert | RO/AGS 2023-103 |
+| 11.05.2023 | 01.01.2024 | Art. 6 Abs. 1, d) | geändert | RO/AGS 2023-103 |
+| 11.05.2023 | 01.01.2024 | Art. 16 Abs. 1 | aufgehoben | RO/AGS 2023-103 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 10.04.2008 | 01.01.2009 | Erstfassung | BO/Abl. 26/2008 |
+| Erlasstitel | 11.05.2023 | 01.01.2024 | geändert | RO/AGS 2023-103 |
+| Art. 6 Abs. 1, d) | 11.05.2023 | 01.01.2024 | geändert | RO/AGS 2023-103 |
+| Art. 16 Abs. 1 | 11.05.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-103 |
