@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.100"
 title: "Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "rm"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/44930/rm"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237936/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8356"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart l'assicuranza da malsauns e la reducziun da
 las premias (LARP)
-dals 26-11-1995 (versiun dals 01-01-2014)
+dals 26-11-1995 (versiun dals 01-01-2024)
 
 sa basond sin l'art. 97 da la lescha federala davart l'assicuranza da malsauns dals 18
 da mars 19941)
@@ -74,7 +74,7 @@ Art. 4
 Dretg subsidiar
 1
 Uschenavant che questa lescha na dispona betg autramain, valan las prescripziuns
-da la lescha federala davart l'assicuranza per vegls e survivents 1) confurm al senn.
+da la lescha federala davart l'assicuranza per vegls e survivents1) confurm al senn.
 Art. 5
 Persunas cun dretg d'ina reducziun
 1
@@ -360,14 +360,14 @@ Las vischnancas portan ils custs administrativs ch'èn colliads cun quai. *
 Art. 19
 Meds legals
 1
-Cunter disposiziuns da la cassa da cumpensaziun da la AVS poi vegnir fatg protesta
-en scrit e cun motivaziun tar la medema instanza, e quai entaifer 30 dis dapi la
-communicaziun. La procedura da protesta è gratuita. I n'exista nagin dretg d'ina
+Cunter disposiziuns da la cassa da cumpensaziun da la AVS poi vegnir fatg
+protesta en scrit e cun motivaziun tar la medema instanza, e quai entaifer 30 dis dapi
+la communicaziun. La procedura da protesta è gratuita. I n'exista nagin dretg d'ina
 indemnisaziun da las partidas.
 2
-Cunter decisiuns da protesta da la cassa da cumpensaziun da la AVS poi vegnir fatg
-recurs en scrit tar la dretgira administrativa dal chantun Grischun, e quai entaifer 30
-dis dapi la communicaziun. *
+Cunter decisiuns da protesta da la cassa da cumpensaziun da la AVS poi vegnir
+fatg recurs en scrit tar la dretgira administrativa dal chantun Grischun, e quai
+entaifer 30 dis dapi la communicaziun. *
 
 3. Program per il screening mammografic *
 Art. 19a *
@@ -383,27 +383,132 @@ A l'organisaziun, ch'è incumbensada dal chantun da realisar il program han las
 vischnancas da trametter gratuitamain las datas necessarias da persunas en furma
 electronica.
 
+7
+
+542.100
+3a. Admissiun a l'activitad a quint da l'assicuranza obligatorica
+per la tgira da malsauns *
+Art. 19c *
+Concessiun da l'admissiun
+1
+L'admissiun a l'activitad a quint da l'assicuranza obligatorica per la tgira da
+malsauns tenor l'artitgel 36 LAMal1) vegn concedida da l'uffizi cumpetent.
+2
+L'admissiun scada:
+a)
+sche sia titulara u ses titular na fa betg diever da quella entaifer 6 mais suenter
+ch'ella è vegnida concedida, nun ch'il termin na possia betg vegnir observà per
+motivs giustifitgads sco malsogna, accident u furmaziun supplementara.
+L'admissiun scada independentamain da l'existenza da motivs giustifitgads,
+sche sia titulara u ses titular na fa betg diever da quella entaifer 12 mais
+suenter ch'ella è vegnida concedida;
+b)
+cun declerar en scrit la renunzia a l'admissiun;
+c)
+cun renunziar a la pratica da la professiun u cun serrar il manaschi da
+l'organisaziun en il chantun Grischun;
+d)
+cun la cumplenida dal 70. onn da vegliadetgna, nun che la media uffiziala u il
+medi uffizial cumprovia ch'i na dettia nagins motivs fisics u psichics per betg
+pratitgar la professiun. La cumprova sto vegnir furnida mintga 2 onns.
+Art. 19d *
+Surveglianza
+1
+L'uffizi exequescha la surveglianza tenor l'artitgel 38 LAMal2).
+2
+Per las controllas ordinarias vegn fatg giu in termin. Per las controllas sto vegnir
+concedì access a las localitads, a las installaziuns ed a las registraziuns e ston vegnir
+dadas las infurmaziuns necessarias a l'uffizi u a las terzas persunas ch'èn
+incumbensadas dad el.
+3
+En cas d'in suspect che las premissas d'admissiun na vegnian posteriuramain betg
+ademplidas u che l'admissiun saja scadida, sto la persuna pertutgada respectivamain
+l'organisaziun pertutgada conceder a l'uffizi u a las terzas persunas ch'èn
+incumbensadas dad el da tut temp e senza annunzia access a las localitads, a las
+installaziuns ed a las registraziuns.
+4
+L'uffizi po sequestrar actas u objects.
+Art. 19e *
+Limitaziun da l'admissiun da medias e medis
+1
+La Regenza è cumpetenta per limitar il dumber da medias e medis tenor
+l'artitgel 55a LAMal3) e tenor l'Ordinaziun davart la determinaziun dals dumbers
+maximals da medis en il sectur ambulant4).
+1)
+2)
+3)
+4)
+
+8
+
+CS 832.10
+CS 832.10
+CS 832.10
+CS 832.107
+
+542.100
+2
+
+Ella po:
+a)
+fixar dumbers maximals per l'admissiun da medias e medis en secturs
+medicinals spezials che na tutgan betg tar il provediment da basa;
+b)
+sistir la concessiun d'admissiuns da medias e medis tenor l'artitgel 55a alinea 6
+LAMal en secturs medicinals spezials che han in augment dals custs sur la
+media.
+3
+Avant che fixar ils dumbers maximals taidla la Regenza las federaziuns dals
+furniturs da prestaziuns, dals assicuraders e da las persunas assicuradas sco er las
+vischnancas e las regiuns da provediment da la sanadad pertutgadas.
+Art. 19f *
+Fixaziun dals dumbers maximals da medias e medis
+1
+Cun fixar ils dumbers maximals da medias e medis resguarda la Regenza la
+cuntanschibladad dals furniturs da prestaziuns e la garanzia d'in provediment
+decentral da la sanadad.
+2
+Ella fixescha ils dumbers maximals da medias e medis per regiun respectivamain
+per subregiun da provediment da la sanadad u cuminaivlamain per pliras regiuns da
+provediment da la sanadad vischinas.
+3
+En enclegientscha cun ils chantuns pertutgads po ella fixar ils dumbers maximals
+da medias e medis sin plaun interchantunal.
+4
+Ella fixescha il factur da valitaziun che sto vegnir resguardà – tenor
+l'artitgel 5 alinea 2 da l'Ordinaziun davart la determinaziun dals dumbers maximals
+da medis en il sectur ambulant1) – tar la fixaziun dals dumbers maximals per mintga
+sectur medicinal spezial e per mintga regiun da provediment da la sanadad.
+
 4. Disposiziuns finalas e transitoricas *
 Art. 20 *
 
 …
 
-7
-
-542.100
 Art. 21
 Aboliziun da relaschs
 1
-La lescha davart l'assicuranza da malsauns dals 26 da settember 1993 1) vegn
+La lescha davart l'assicuranza da malsauns dals 26 da settember 1993 2) vegn
 abolida.
 Art. 21a *
 
-Midada da relaschs2)
+Midada da relaschs3)
 
 Art. 22 *
 
 …
 
+1)
+2)
+3)
+
+CS 832.107
+CUL 1993, 2860
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+9
+
+542.100
 Art. 22a *
 Applicaziun dal dretg vegl
 1
@@ -418,16 +523,12 @@ Art. 23
 Entrada en vigur
 1
 Questa lescha vegn messa en vigur da la regenza suenter ch'ella è vegnida
-acceptada dal pievel ed approvada da la confederaziun 3).
+acceptada dal pievel ed approvada da la confederaziun3).
 
-1)
-2)
 3)
 
-8
+10
 
-CUL 1993, 2860
-Las midadas dal dretg vertent na vegnan betg inditgadas.
 messa en vigur cun CR dals 5 da december 1995 per il 1. da schaner 1996
 
 542.100
@@ -482,6 +583,11 @@ Conclus
 28-08-2013
 28-08-2013
 28-08-2013
+13-06-2023
+13-06-2023
+13-06-2023
+13-06-2023
+13-06-2023
 
 Entrada en vigur
 01-01-1996
@@ -532,6 +638,11 @@ Entrada en vigur
 01-01-2014
 01-01-2014
 01-01-2014
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
 
 Element
 relasch
@@ -582,6 +693,11 @@ Art. 20
 Art. 21a
 Art. 22
 Art. 22a al. 2
+Titel 3a.
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
 
 Modificaziun
 emprima versiun
@@ -632,12 +748,21 @@ aboliziun
 revisiun totala
 aboliziun
 integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 3318
--
+2023-035
+2023-035
+2023-035
+2023-035
+2023-035
 
-9
+11
 
 542.100
 
@@ -685,6 +810,11 @@ Art. 19 al. 2
 Titel 3.
 Art. 19a
 Art. 19b
+Titel 3a.
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
 Titel 4.
 Art. 20
 Art. 21a
@@ -692,7 +822,7 @@ Art. 22
 Art. 22a
 Art. 22a al. 2
 
-10
+12
 
 Conclus
 26-11-1995
@@ -737,6 +867,11 @@ Conclus
 27-08-2009
 27-08-2009
 27-08-2009
+13-06-2023
+13-06-2023
+13-06-2023
+13-06-2023
+13-06-2023
 27-08-2009
 28-08-2013
 28-08-2013
@@ -787,6 +922,11 @@ Entrada en vigur
 01-04-2010
 01-04-2010
 01-04-2010
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
 01-04-2010
 01-01-2014
 01-01-2014
@@ -837,6 +977,11 @@ midada
 integraziun
 integraziun
 integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 midada
 aboliziun
 revisiun totala
@@ -846,4 +991,9 @@ integraziun
 
 Publicaziun en la CUL
 2006, 3318
+2023-035
+2023-035
+2023-035
+2023-035
+2023-035
 -
