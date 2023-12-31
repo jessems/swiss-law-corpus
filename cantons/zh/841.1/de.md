@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "841.1"
 title: "Wohnbauförderungsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/841.1-077.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/841.1-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22067"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,7 +26,7 @@ beschliesst:
 
 <sup>1</sup> Zuständige Direktion im Sinne des Gesetzes ist die Volkswirtschaftsdirektion.
 
-<sup>2</sup> Das Amt für Wirtschaft und Arbeit ist Vollzugsbehörde. Es vollzieht das Gesetz und diese Verordnung, soweit nachfolgend nichts anderes geregelt ist.
+<sup>2</sup> Das Amt für Wirtschaft[^4] ist Vollzugsbehörde. Es vollzieht das Gesetz und diese Verordnung, soweit nachfolgend nichts anderes geregelt ist.
 
 ###### § 2 Wohnbaukommission
 
@@ -78,9 +78,9 @@ Menschen mit Behinderungen im Sinne dieser Verordnung sind Personen, die Leistun
 |  | 1½ | 2 | 2½ | 3 | 3½ | 4 | 4½ | 5 | 5½ 6 |
 | Punkte pro Wohnung | 5,5 | 6,0 | 6,5 | 7,5 | 8,0 | 9,0 | 9,5 | 10,5 | 11,5 12,5 |
 
-<sup>3</sup> Die Vollzugsbehörde kann in begründeten Fällen abweichende Punktezuteilungen vornehmen. \*Bezugsquelle: www.sia.ch. Einsehbar beim kantonalen Amt für Wirtschaft und Arbeit, Fachstelle Wohnbauförderung.
+<sup>3</sup> Die Vollzugsbehörde kann in begründeten Fällen abweichende Punktezuteilungen vornehmen. \* Bezugsquelle: www.sia.ch . Einsehbar beim kantonalen Amt für Wirtschaft[^4], Fachstelle Wohnbauförderung.
 
-###### § 6a[^4] b. Voraussetzungen für eine Unterstützung
+###### § 6a[^5] b. Voraussetzungen für eine Unterstützung
 
 <sup>1</sup> Neubauvorhaben werden unterstützt, wenn:
 
@@ -97,7 +97,7 @@ Menschen mit Behinderungen im Sinne dieser Verordnung sind Personen, die Leistun
 - a. die gesamten tatsächlichen Investitionskosten die pauschalierten Gesamtinvestitionskosten nicht überschreiten und
 - b. die tatsächlichen wertvermehrenden Erneuerungskosten zusammen mit dem Erstellungskostenanteil des Altwerts die pauschalierten Erstellungskosten nicht überschreiten.
 
-###### § 6b[^4] c. Höchstwerte
+###### § 6b[^5] c. Höchstwerte
 
 <sup>1</sup> Die pauschalierten Gesamtinvestitionskosten betragen Fr. 52 000 pro Punkt.
 
@@ -109,7 +109,7 @@ Menschen mit Behinderungen im Sinne dieser Verordnung sind Personen, die Leistun
 
 <sup>5</sup> Die Höchstwerte beruhen auf dem Stand des Zürcher Indexes der Wohnbaupreise vom 1. April 2008 (Indexbasis Oktober 1988 = 100 Punkte). Die Vollzugsbehörde passt die Beträge jährlich per 1. Juli dem aktuellen Indexstand an und veröffentlicht die Werte im Amtsblatt.
 
-###### § 6c[^4] d. Umweltschutz
+###### § 6c[^5] d. Umweltschutz
 
 Bei Neubauvorhaben und bei Erneuerungen können für ausserordentliche technische Anlagen und Massnahmen, die der sparsamen und rationellen Energieverwendung sowie der Schonung der Umwelt dienen, zusätzliche Investitionskosten von höchstens 5% der pauschalierten Erstellungskosten anerkannt werden. Die Vollzugsbehörde legt dafür die Anforderungen fest.
 
@@ -130,7 +130,7 @@ Bei Neubauvorhaben und bei Erneuerungen können für ausserordentliche technisch
 
 <sup>6</sup> Die Darlehen werden zinslos gewährt.
 
-###### § 8[^5] b. Gemeindeleistungen
+###### § 8[^6] b. Gemeindeleistungen
 
 Die Gemeindeleistung kann erbracht werden
 
@@ -147,9 +147,9 @@ Die Vollzugsbehörde lässt für Grundstücke mit unterstützten Mietwohnungen f
 
 - 1. Das Gebäude muss hauptsächlich zu Wohnzwecken genutzt werden.
 - 2. Die unterstützten Wohnungen dürfen nur von Bewohnerinnen und Bewohnern benutzt werden, welche die Subventionsvoraussetzungen erfüllen.
-- 3. Die unterstützten Wohnungen müssen nach dem Grundsatz der Kostenmiete vermietet werden. Die massgebenden Investitionskosten einschliesslich der anerkannten wertvermehrenden Investitionen richten sich nach dem Subventionsvertrag und ergänzenden Verfügungen des Amtes für Wirtschaft und Arbeit.
-- 4. Bauliche Veränderungen dürfen nur mit Bewilligung des Amtes für Wirtschaft und Arbeit ausgeführt werden.
-- 5. Jede Grundpfandbelastung bedarf der Zustimmung des Amtes für Wirtschaft und Arbeit.
+- 3. Die unterstützten Wohnungen müssen nach dem Grundsatz der Kostenmiete vermietet werden. Die massgebenden Investitionskosten einschliesslich der anerkannten wertvermehrenden Investitionen richten sich nach dem Subventionsvertrag und ergänzenden Verfügungen des Amtes für Wirtschaft[^4].
+- 4. Bauliche Veränderungen dürfen nur mit Bewilligung des Amtes für Wirtschaft[^4] ausgeführt werden.
+- 5. Jede Grundpfandbelastung bedarf der Zustimmung des Amtes für Wirtschaft[^4].
 - 6. Es besteht ein Vorkaufsrecht zu den Selbstkosten zugunsten des Staates und der Gemeinde.
 
 ###### § 11 e. Entscheid über staatliche Leistungen
@@ -174,11 +174,11 @@ Die Vollzugsbehörde lässt für Grundstücke mit unterstützten Mietwohnungen f
 
 ###### § 13 Wohnungsbelegung – a. Persönliche Voraussetzungen
 
-<sup>1</sup> Wer staatliche Unterstützung erhalten hat, darf die Wohnung nur mit Personen belegen, die seit mindestens zwei Jahren im Kanton zivilrechtlichen Wohnsitz haben und über eine Niederlassungs- oder Daueraufenthaltsbewilligung verfügen. Bei Ehepaaren, Paaren in eingetragener Partnerschaft und Lebensgemeinschaften gilt diese Voraussetzung als erfüllt, wenn eine Partnerin oder ein Partner dieser Anforderung genügt.[^6]
+<sup>1</sup> Wer staatliche Unterstützung erhalten hat, darf die Wohnung nur mit Personen belegen, die seit mindestens zwei Jahren im Kanton zivilrechtlichen Wohnsitz haben und über eine Niederlassungs- oder Daueraufenthaltsbewilligung verfügen. Bei Ehepaaren, Paaren in eingetragener Partnerschaft und Lebensgemeinschaften gilt diese Voraussetzung als erfüllt, wenn eine Partnerin oder ein Partner dieser Anforderung genügt.[^7]
 
 <sup>2</sup> Die Zahl der in einer Wohnung lebenden Personen muss mindestens der um eins verminderten Zahl der Zimmer der Wohnung entsprechen.
 
-<sup>3</sup> Wohnungen mit drei und mehr Zimmern dürfen unter Vorbehalt von § 18 Abs. 3 nur an Familien vermietet werden, wobei die Familie mindestens einen Elternteil und ein minderjähriges oder in Ausbildung stehendes Kind oder ein Kind mit Behinderung umfassen muss. Im Übrigen gelten als Familienangehörige Eltern, Grosseltern, erwachsene Kinder, Geschwister, Enkelkinder, Pflegekinder sowie Personen, mit denen eine faktische Lebensgemeinschaft besteht.[^6]
+<sup>3</sup> Wohnungen mit drei und mehr Zimmern dürfen unter Vorbehalt von § 18 Abs. 3 nur an Familien vermietet werden, wobei die Familie mindestens einen Elternteil und ein minderjähriges oder in Ausbildung stehendes Kind oder ein Kind mit Behinderung umfassen muss. Im Übrigen gelten als Familienangehörige Eltern, Grosseltern, erwachsene Kinder, Geschwister, Enkelkinder, Pflegekinder sowie Personen, mit denen eine faktische Lebensgemeinschaft besteht.[^7]
 
 ###### § 14[^1] b. Einkommen und Vermögen
 
@@ -198,7 +198,7 @@ Die Vollzugsbehörde lässt für Grundstücke mit unterstützten Mietwohnungen f
 
 <sup>2</sup> Berücksichtigt werden
 
-- a. [^1] die Verzinsung der gesamten Investitionskosten zum hypothekarischen Referenzzinssatz gemäss Art. 12 a der Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen vom 9. Mai 1990[^7],
+- a. [^1] die Verzinsung der gesamten Investitionskosten zum hypothekarischen Referenzzinssatz gemäss Art. 12 a der Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen vom 9. Mai 1990[^8],
 - b. die ausgewiesenen Baurechtszinsen,
 - c. die Verbilligung durch Leistungen von Bund, Staat, Gemeinde und Dritten,
 - d. ein Zuschlag von höchstens 3¼% des Gebäudeversicherungswertes für öffentliche Abgaben, Einlagen in Erneuerungs- und Heimfallfonds sowie Abschreibungen, Versicherungen, Unterhalt und Verwaltung.
@@ -265,7 +265,7 @@ Die Vollzugsbehörde lässt für Grundstücke mit unterstützten Mietwohnungen f
 
 <sup>2</sup> Wird die Belehnungsgrenze überschritten, ist die staatliche Leistung zurückzuerstatten.
 
-<sup>3</sup> Für die Dauer der Zweckentfremdung einschliesslich einer Kündigungsfrist oder Erstreckung des Mietverhältnisses nach Art. 272 ff. OR[^8] entfällt die Verbilligung. § 20 Abs. 2 und 3 gelten sinngemäss.
+<sup>3</sup> Für die Dauer der Zweckentfremdung einschliesslich einer Kündigungsfrist oder Erstreckung des Mietverhältnisses nach Art. 272 ff. OR[^9] entfällt die Verbilligung. § 20 Abs. 2 und 3 gelten sinngemäss.
 
 ###### § 22 Bauliche Änderungen
 
@@ -275,11 +275,11 @@ Die Vollzugsbehörde lässt für Grundstücke mit unterstützten Mietwohnungen f
 
 ###### § 23 Rechnungsführung
 
-<sup>1</sup> Wohnbauträgerschaften mit mehreren unterstützten Wohnungen haben eine Rechnung nach kaufmännischen Grundsätzen (Art. 957–964 OR[^8]) zu führen. Der Erneuerungsfonds, das Abschreibungskonto und ein allfälliger Heimfallfonds sind für jedes Subventionsgeschäft gesondert auszuweisen.
+<sup>1</sup> Wohnbauträgerschaften mit mehreren unterstützten Wohnungen haben eine Rechnung nach kaufmännischen Grundsätzen (Art. 957–964 OR[^9]) zu führen. Der Erneuerungsfonds, das Abschreibungskonto und ein allfälliger Heimfallfonds sind für jedes Subventionsgeschäft gesondert auszuweisen.
 
 <sup>2</sup> In den Erneuerungsfonds sind jährlich zulasten der Erfolgsrechnung mindestens 1% des Gebäudeversicherungswertes einzulegen. Die Fondsmittel sind so anzulegen, dass die Liquidität für Erneuerungen sichergestellt ist. Die Fondsmittel dürfen nur für umfassende Erneuerungsarbeiten oder für Rückzahlungen von bestehenden Hypotheken verwendet werden. Ordentliche Reparatur- und Unterhaltskosten sind aus den Erträgen der laufenden Rechnung zu decken.
 
-<sup>3</sup> Spätestens ab dem elften Jahr nach Erstbezug der Wohnung müssen jährlich mindestens ½% der gesamten Erstellungskosten als indirekte Abschreibungen verbucht werden. Bei Erneuerungen müssen die entsprechenden Abschreibungen unmittelbar nach Bezug der Wohnungen vorgenommen werden. Bei im Baurecht erstellten Bauten gelten die nach Massgabe des Baurechtsvertrags getätigten Einlagen in den Heimfallfonds als Abschreibung.[^9]
+<sup>3</sup> Spätestens ab dem elften Jahr nach Erstbezug der Wohnung müssen jährlich mindestens ½% der gesamten Erstellungskosten als indirekte Abschreibungen verbucht werden. Bei Erneuerungen müssen die entsprechenden Abschreibungen unmittelbar nach Bezug der Wohnungen vorgenommen werden. Bei im Baurecht erstellten Bauten gelten die nach Massgabe des Baurechtsvertrags getätigten Einlagen in den Heimfallfonds als Abschreibung.[^10]
 
 <sup>4</sup> Die Jahresrechnung ist zusammen mit dem Bericht der Kontrollstelle der Gemeinde und der Vollzugsbehörde einzureichen.
 
@@ -305,7 +305,7 @@ Die Vollzugsbehörde lässt für Grundstücke mit unterstützten Mietwohnungen f
 
 <sup>2</sup> Bürgschaftsgebühren werden gewährt, wenn das steuerbare Einkommen Fr. 80 000 und das gesamte steuerbare Vermögen im gemeinsamen Haushalt Fr. 200 000 nicht übersteigt. Die Berechnung des massgebenden Einkommens und Vermögens richtet sich nach § 14. Die Gemeinden und die kantonalen Steuerämter erteilen der Vollzugsbehörde kostenlos die entsprechenden Auskünfte.
 
-<sup>3</sup> Die Zahl der im gemeinsamen Haushalt lebenden Personen muss mindestens zwei sein oder der um zwei verminderten Zahl der Zimmer des Wohnungseigentums entsprechen. Die Personen müssen seit mindestens zwei Jahren im Kanton zivilrechtlichen Wohnsitz haben und über eine Niederlassungs- oder Daueraufenthaltsbewilligung verfügen. Bei Ehepaaren, Paaren in eingetragener Partnerschaft und Paaren in faktischer Lebensgemeinschaft gilt diese Voraussetzung als erfüllt, wenn eine Partnerin oder ein Partner dieser Anforderung genügt.[^6]
+<sup>3</sup> Die Zahl der im gemeinsamen Haushalt lebenden Personen muss mindestens zwei sein oder der um zwei verminderten Zahl der Zimmer des Wohnungseigentums entsprechen. Die Personen müssen seit mindestens zwei Jahren im Kanton zivilrechtlichen Wohnsitz haben und über eine Niederlassungs- oder Daueraufenthaltsbewilligung verfügen. Bei Ehepaaren, Paaren in eingetragener Partnerschaft und Paaren in faktischer Lebensgemeinschaft gilt diese Voraussetzung als erfüllt, wenn eine Partnerin oder ein Partner dieser Anforderung genügt.[^7]
 
 ###### § 27 Einstellung der Unterstützung
 
@@ -317,9 +317,9 @@ Die Vollzugsbehörde lässt für Grundstücke mit unterstützten Mietwohnungen f
 
 ###### § 28[^1] Übergangsbestimmungen
 
-<sup>1</sup> Für die Fälle gemäss § 16 Abs. 2 des Gesetzes über die Wohnbau- und Wohneigentumsförderung vom 7. Juni 2004[^3] bleibt die Wohnbauförderungsverordnung vom 9. Dezember 1998[^10] für eine Übergangsfrist von 25 Jahren anwendbar.
+<sup>1</sup> Für die Fälle gemäss § 16 Abs. 2 des Gesetzes über die Wohnbau- und Wohneigentumsförderung vom 7. Juni 2004[^3] bleibt die Wohnbauförderungsverordnung vom 9. Dezember 1998[^11] für eine Übergangsfrist von 25 Jahren anwendbar.
 
-<sup>2</sup> Für Wohnungen der Kat. II gemäss § 7 der Wohnbauförderungsverordnung vom 9. Dezember 1998[^10] darf das Einkommen bei Einpersonenhaushalten Fr. 59 000 und bei Mehrpersonenhaushalten Fr. 70 000 nicht übersteigen. Die Einkommensgrenzen können nach Ablauf von vier Jahren seit Bezug der Wohnung für Einpersonenhaushalte auf Fr. 67 000 und für Mehrpersonenhaushalte auf Fr. 78 000 erhöht werden.
+<sup>2</sup> Für Wohnungen der Kat. II gemäss § 7 der Wohnbauförderungsverordnung vom 9. Dezember 1998[^11] darf das Einkommen bei Einpersonenhaushalten Fr. 59 000 und bei Mehrpersonenhaushalten Fr. 70 000 nicht übersteigen. Die Einkommensgrenzen können nach Ablauf von vier Jahren seit Bezug der Wohnung für Einpersonenhaushalte auf Fr. 67 000 und für Mehrpersonenhaushalte auf Fr. 78 000 erhöht werden.
 
 <sup>3</sup> Die in Abs. 2 genannten Beträge beruhen auf dem Landesindex der Konsumentenpreise Stand April 2008 (Indexbasis Mai 1993 = 100 Punkte). Die Vollzugsbehörde passt die Beträge jährlich per 1. Juli dem Indexstand des Monats April an und veröffentlicht die Werte im Amtsblatt.
 
@@ -340,10 +340,11 @@ Diese Verordnung tritt auf den 1. Juli 2005 in Kraft. Auf den gleichen Zeitpunkt
 [^1]: Fassung gemäss RRB vom 7. Mai 2009 (OS 64, 177; ABl 2009, 681). In Kraft seit 1. März 2009.
 [^2]: OS 60, 174.
 [^3]: LS 841.
-[^4]: Eingefügt durch RRB vom 7. Mai 2009 (OS 64, 177; ABl 2009, 681). In Kraft seit 1. März 2009.
-[^5]: Fassung gemäss RRB vom 29. Februar 2012 (OS 67, 155; ABl 2012, 357). In Kraft seit 1. Januar 2012.
-[^6]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 497; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^7]: SR 221.213.11.
-[^8]: SR 220.
-[^9]: Fassung gemäss RRB vom 7. Mai 2009 (OS 64, 177; ABl 2009, 681). In Kraft seit 1. Januar 2009.
-[^10]: OS 54, 925.
+[^4]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 560; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
+[^5]: Eingefügt durch RRB vom 7. Mai 2009 (OS 64, 177; ABl 2009, 681). In Kraft seit 1. März 2009.
+[^6]: Fassung gemäss RRB vom 29. Februar 2012 (OS 67, 155; ABl 2012, 357). In Kraft seit 1. Januar 2012.
+[^7]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 497; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^8]: SR 221.213.11.
+[^9]: SR 220.
+[^10]: Fassung gemäss RRB vom 7. Mai 2009 (OS 64, 177; ABl 2009, 681). In Kraft seit 1. Januar 2009.
+[^11]: OS 54, 925.
