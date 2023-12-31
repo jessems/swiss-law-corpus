@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/1"
 title: "Steuergesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/1/versions/2436/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/1/versions/2445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz \*
 
 (StG)
 
-Vom 07.05.2000 (Stand 01.01.2023)
+Vom 07.05.2000 (Stand 01.01.2024)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -164,9 +164,9 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 <sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, müssen beide die Voraussetzungen nach Absatz 1 erfüllen. \*
 
-<sup>3</sup> Die Steuer wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen: \*
+<sup>3</sup> Die Steuer wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen[^1]: \*
 
-- 1. \* 400 000 Franken;
+- 1. \* 429 100 Franken;
 - 2. \* für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen Mietzinses oder Eigenmietwerts;
 - 3. \* für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises für Unterkunft und Verpflegung.
 - 4.–6. \* …
@@ -310,6 +310,8 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 <sup>7</sup> Entspricht bei der Rückgabe von Beteiligungsrechten an einer Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, die Rückzahlung der Reserven aus Kapitaleinlagen nicht mindestens der Hälfte des erhaltenen Liquidationsüberschusses, so vermindert sich der steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz zwischen diesem Anteil und der Rückzahlung, höchstens aber im Umfang der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen. \*
 
+<sup>8</sup> Absatz 3 gilt für Einlagen und Aufgelder, die während eines Kapitalbands nach Artikel 653s bis Artikel 653v des Obligationenrechts (OR)[^2] geleistet werden, nur soweit sie die Rückzahlungen von Reserven im Rahmen dieses Kapitalbandes übersteigen. \*
+
 ###### Art. 20a \* Besondere Fälle
 
 <sup>1</sup> Als Vermögensertrag im Sinne von Artikel 20 Absatz 1 gilt auch:
@@ -353,7 +355,7 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 ###### Art. 24
 
-<sup>1</sup> Steuerfrei sind:
+<sup>1</sup> Steuerfrei sind[^3]: \*
 
 - 1. der Erlös aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören;
 - 2. Vermögensanfälle infolge Erbschaft, Vermächtnis, Schenkung oder güterrechtlicher Auseinandersetzung;
@@ -364,13 +366,13 @@ Vom 07.05.2000 (Stand 01.01.2023)
 - 7. die Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge gemäss Artikel 23 Ziffer 6 dieses Gesetzes;
 - 8. der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
 - 9. die Zahlung von Genugtuungssummen;
-- 9a. \* der Sold der Milizfeuerwehrleute bis zum Betrag von 5200 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, wie Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung. Ausgenommen sind Pauschalzulagen für Kader sowie Funktionszulagen und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
+- 9a. \* der Sold der Milizfeuerwehrleute bis zum Betrag von 5300 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, wie Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung. Ausgenommen sind Pauschalzulagen für Kader sowie Funktionszulagen und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 - 10. die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
-- 11. \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz vom 29. September 2017 (BGS)[^1] zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
-- 11a. \* die einzelnen Gewinne bis zum Betrag von 1 038 300 Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+- 11. \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz vom 29. September 2017 (BGS)[^4] zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
+- 11a. \* die einzelnen Gewinne bis zum Betrag von 1 056 600 Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
 - 11b. \* die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
-- 12. \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstaben d und e BGS diesem nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten wird.
-- 13. \* Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere Arbeitslose[^2].
+- 12. \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstaben d und e BGS diesem nicht unterstehen, sofern die Grenze von 1100 Franken nicht überschritten wird;
+- 13. \* Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere Arbeitslose[^5].
 
 #### 1.2.2.3. Ermittlung des Reineinkommens
 
@@ -402,8 +404,19 @@ Vom 07.05.2000 (Stand 01.01.2023)
 - 4. die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - 5. \* Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach Artikel 18 Absatz 2 dieses Gesetzes entfallen;
 - 6. \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
+- 7. \* gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 
-<sup>3</sup> Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
+<sup>3</sup> Nicht abziehbar sind insbesondere: \*
+
+- 1. \* Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
+- 2. \* Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+- 3. \* Bussen und Geldstrafen;
+- 4. \* finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+
+<sup>4</sup> Sind Sanktionen nach Absatz 3 Ziffer 3 und 4 von einer ausländischen Straf- oder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn: \*
+
+- 1. die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+- 2. die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
 
 ###### Art. 28 Selbstständige Erwerbstätigkeit: Ersatzbeschaffungen
 
@@ -435,7 +448,7 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 ###### Art. 31 Allgemeine Abzüge
 
-<sup>1</sup> Von den Einkünften werden abgezogen:
+<sup>1</sup> Von den Einkünften werden abgezogen[^6]: \*
 
 - 1. \* die privaten Schuldzinsen im Umfang der nach den Artikeln 20, 20a und 21 steuerbaren Vermögenserträge und weiterer 50 000 Franken. Nicht abzugsfähig sind Schuldzinsen für Darlehen, die eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonst wie nahe stehenden natürlichen Personen zu Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen;
 - 2. die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten;
@@ -443,22 +456,22 @@ Vom 07.05.2000 (Stand 01.01.2023)
 - 4. die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge zum Erwerb von Ansprüchen aus der Alters-, Hinterlassenen- und Invalidenversicherung und aus Einrichtungen der beruflichen Vorsorge;
 - 5. Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge im Sinn und im Umfang von Artikel 82 BVG;
 - 6. die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
-- 7. \* die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Ziffer 6 fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen, bis zum Gesamtbetrag von 6000 Franken für in ungetrennter Ehe lebende Steuerpflichtige und von bis zu 3000 Franken für die übrigen Steuerpflichtigen. Für Steuerpflichtige ohne Beiträge gemäss den Ziffern 4 und 5 erhöhen sich diese Ansätze um die Hälfte. Zudem erhöhen sich diese Abzüge um 1000 Franken für jedes Kind, für das der Steuerpflichtige einen Kinderabzug geltend machen kann;
+- 7. \* die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Ziffer 6 fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen, bis zum Gesamtbetrag von 6100 Franken für in ungetrennter Ehe lebende Steuerpflichtige und von bis zu 3100 Franken für die übrigen Steuerpflichtigen. Für Steuerpflichtige ohne Beiträge gemäss den Ziffern 4 und 5 erhöhen sich diese Ansätze um die Hälfte. Zudem erhöhen sich diese Abzüge um 1000 Franken für jedes Kind, für das der Steuerpflichtige einen Kinderabzug geltend machen kann;
 - 8. \* die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selbst trägt und diese 2 Prozent der Nettoeinkünfte übersteigen;
 - 8a. \* die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit der Steuerpflichtige die Kosten selber trägt;
 - 9. \* die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (Art. 60 Abs. 1 Ziff. 7), wenn diese Leistungen im Steuerjahr 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen (Art. 26–31) verminderten Einkünfte nicht übersteigen. Im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kantone, Gemeinden und deren Anstalten (Art. 60 Abs. 1 Ziff. 1–4).
-- 10. \* die nachgewiesenen Kosten, jedoch höchstens 25 000 Franken, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem und kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
-- 11. \* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 10 300 Franken an politische Parteien, die:
+- 10. \* die nachgewiesenen Kosten, jedoch höchstens 25 500 Franken, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem und kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
+- 11. \* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 10 400 Franken an politische Parteien, die:
   -  im Parteienregister nach Artikel 76a des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte eingetragen sind,
   -  in einem kantonalen Parlament vertreten sind, oder
   -  in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben.
-- 12. \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von 12 700 Franken, sofern:
+- 12. \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von 12 900 Franken, sofern:
   -  ein erster Abschluss auf der Sekundarstufe II vorliegt, oder
   -  das 20. Altersjahr vollendet ist und soweit es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
 
-<sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und erzielen beide ein Erwerbseinkommen, so werden vom niedrigeren Erwerbseinkommen 10 Prozent, jedoch mindestens 3500 Franken und höchstens 10'000 Franken abgezogen. Als Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit abzüglich der Aufwendungen nach den Artikeln 26–29 und der allgemeinen Abzüge nach Absatz 1 Ziffern 4–6. Bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten oder bei gemeinsamer selbständiger Erwerbstätigkeit wird jedem Ehegatten die Hälfte des gemeinsamen Erwerbseinkommens zugewiesen. Eine abweichende Aufteilung ist vom Ehepaar nachzuweisen. \*
+<sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und erzielen beide ein Erwerbseinkommen, so werden vom niedrigeren Erwerbseinkommen 10 Prozent, jedoch mindestens 3600 Franken und höchstens 10 200 Franken abgezogen. Als Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit abzüglich der Aufwendungen nach den Artikeln 26–29 und der allgemeinen Abzüge nach Absatz 1 Ziffern 4–6. Bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten oder bei gemeinsamer selbständiger Erwerbstätigkeit wird jedem Ehegatten die Hälfte des gemeinsamen Erwerbseinkommens zugewiesen. Eine abweichende Aufteilung ist vom Ehepaar nachzuweisen[^7]. \*
 
-<sup>3</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Artikel 24 Ziffern 11–12 steuerfrei sind, werden 5 Prozent, jedoch höchstens 5200 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Artikel 24 Ziffer 11a werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 26 000 Franken abgezogen. \*
+<sup>3</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Artikel 24 Ziffern 11–12 steuerfrei sind, werden 5 Prozent, jedoch höchstens 5300 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Artikel 24 Ziffer 11a werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 26 400 Franken abgezogen[^8]. \*
 
 ###### Art. 32 Nicht abziehbare Kosten und Aufwendungen
 
@@ -472,11 +485,11 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 ###### Art. 33 Sozialabzüge
 
-<sup>1</sup> Vom Reineinkommen werden für die Steuerberechnung abgezogen:
+<sup>1</sup> Vom Reineinkommen werden für die Steuerberechnung abgezogen[^9]: \*
 
 - 1. \* als Kinderabzug:
-  -  für minderjährige Kinder unter der elterlichen Sorge oder Obhut des Steuerpflichtigen sowie für volljährige Kinder, die in der schulischen oder beruflichen Ausbildung stehen und deren Unterhalt der Steuerpflichtige zur Hauptsache bestreitet, je 7000 Franken;
-  -  für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige Kind, das in der schulischen oder beruflichen Ausbildung steht und sich hiefür ständig am Ausbildungsort ausserhalb des Kantons aufhalten muss und dessen Unterhalt der Steuerpflichtige zur Hauptsache bestreitet; zusätzlich je 7000 Franken;
+  -  für minderjährige Kinder unter der elterlichen Sorge oder Obhut des Steuerpflichtigen sowie für volljährige Kinder, die in der schulischen oder beruflichen Ausbildung stehen und deren Unterhalt der Steuerpflichtige zur Hauptsache bestreitet, je 7100 Franken;
+  -  für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige Kind, das in der schulischen oder beruflichen Ausbildung steht und sich hiefür ständig am Ausbildungsort ausserhalb des Kantons aufhalten muss und dessen Unterhalt der Steuerpflichtige zur Hauptsache bestreitet; zusätzlich je 7100 Franken;
   -  stehen Kinder unter gemeinsamer elterlicher Sorge nicht gemeinsam besteuerter Eltern, kommt der Kinderabzug jenem Elternteil zu, der für das Kind Unterhaltsbeiträge gemäss Artikel 23 Ziffer 6 dieses Gesetzes erhält; werden keine Unterhaltsbeiträge geleistet, kommt der Kinderabzug jenem Elternteil zu, der für den Unterhalt des Kindes zur Hauptsache aufkommt und keinen Abzug gemäss Artikel 23 Ziffer 6 dieses Gesetzes beansprucht;
 - 2. \* als weiterer Abzug für allein stehende AHV/IV-Rentner soweit das satzbestimmende Einkommen 30 000 Franken und das satzbestimmende Vermögen 300 000 Franken nicht übersteigt 2000 Franken;
 - 3. als Unterstützungsabzug: für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt der Steuerpflichtige mindestens in der Höhe des Abzuges beiträgt, je 2000 Franken;
@@ -490,37 +503,37 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 ###### Art. 34 \* Steuertarife
 
-<sup>1</sup> Die einfache Einkommenssteuer beträgt (Grundtarif): \*
+<sup>1</sup> Die einfache Einkommenssteuer beträgt (Grundtarif)[^10]: \*
 
-- a. bis 10 000 Franken Einkommen
+- a. \* bis 10 200 Franken
   -  Basis
   -  und für je weitere 100 Franken
-- b. für 20 000 Franken Einkommen
+- b. \* für 20 400 Franken
   -  Basis
   -  und für je weitere 100 Franken
-- c. für 30 000 Franken Einkommen
+- c. \* für 30 500 Franken
   -  Basis
   -  und für je weitere 100 Franken
-- d. für 50 000 Franken Einkommen
+- d. \* für 50 900 Franken
   -  Basis
   -  und für je weitere 100 Franken
-- e. für 100 000 Franken Einkommen
+- e. \* für 101 800 Franken
   -  Basis
   -  und für je weitere 100 Franken
-- f. für 150 000 Franken Einkommen
+- f. \* für 152 600 Franken
   -  Basis
   -  und für je weitere 100 Franken
-- g. für 250 000 Franken Einkommen
+- g. \* für 254 400 Franken
   -  Basis
   -  und für je weitere 100 Franken
-- h. für 400 000 Franken Einkommen
+- h. \* für 407 000 Franken
   -  Basis
   -  und für je weitere 100 Franken
-- i. für 450 000 Franken Einkommen
+- i. \* für 457 900 Franken
   -  Basis
   -  für höhere Einkommen beträgt der Satz einheitlich 17 Prozent.
 
-<sup>2</sup> Für in ungetrennter Ehe lebende Steuerpflichtige sowie für getrennt lebende, geschiedene, verwitwete und ledige Steuerpflichtige, die mit Kindern im Sinne von Artikel 33 dieses Gesetzes zusammenleben, ist für die Ermittlung des satzbestimmenden Einkommens das steuerbare Gesamteinkommen durch den Divisor 1,6 zu teilen. \*
+<sup>2</sup> Für in ungetrennter Ehe lebende Steuerpflichtige sowie für getrennt lebende, geschiedene, verwitwete und ledige Steuerpflichtige, die mit Kindern im Sinne von Artikel 33 dieses Gesetzes zusammenleben, ist für die Ermittlung des satzbestimmenden Einkommens das steuerbare Gesamteinkommen durch den Divisor 1,7 zu teilen. \*
 
 <sup>3</sup> … \*
 
@@ -570,7 +583,7 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 <sup>2a</sup> Das steuerbare Vermögen ermässigt sich im Verhältnis der Patente und vergleichbaren Rechte nach Artikel 63a zum gesamten Geschäftsvermögen. \*
 
-<sup>3</sup> Der Landrat erlässt die für eine gleichmässige Bewertung von Grundstücken notwendige Verordnung[^3].
+<sup>3</sup> Der Landrat erlässt die für eine gleichmässige Bewertung von Grundstücken notwendige Verordnung[^11].
 
 <sup>4</sup> Bei Neu- und Anbauten, für die noch keine Bewertung vorliegt, erfolgt ein Zuschlag zur geltenden amtlichen Bewertung in der Höhe von 80 Prozent der Neu- oder Anbaukosten.
 
@@ -622,12 +635,12 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 ###### Art. 45 Steuerfreie Beträge
 
-<sup>1</sup> Vom Reinvermögen werden für die Berechnung des steuerbaren Vermögens abgezogen: \*
+<sup>1</sup> Vom Reinvermögen werden für die Berechnung des steuerbaren Vermögens abgezogen[^12]: \*
 
-- 1. 75 000 Franken für alleinstehende Steuerpflichtige;
-- 2. 150 000 Franken für gemeinsam steuerpflichtige Ehegatten sowie verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die allein mit Kindern im Sinne von Artikel 33 dieses Gesetzes zusammenleben;
-- 3. 25 000 Franken für jedes minderjährige, unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende Kind;
-- 4. zusätzlich 25 000 Franken für Steuerpflichtige, die mindestens eine halbe Rente der eidgenössischen Invalidenversicherung beziehen.
+- 1. \* 76 300 Franken für alleinstehende Steuerpflichtige;
+- 2. \* 152 600 Franken für gemeinsam steuerpflichtige Ehegatten sowie verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die allein mit Kindern im Sinne von Artikel 33 dieses Gesetzes zusammenleben;
+- 3. \* 25 400 Franken für jedes minderjährige, unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende Kind;
+- 4. \* zusätzlich 25 400 Franken für Steuerpflichtige, die mindestens eine halbe Rente der eidgenössischen Invalidenversicherung beziehen.
 
 <sup>2</sup> Die steuerfreien Beträge bemessen sich nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht.
 
@@ -824,17 +837,17 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 <sup>1</sup> Als Patente gelten:
 
-- 1. Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000 mit Benennung Schweiz[^4];
-- 2. Patente nach dem Patentgesetz vom 25. Juni 1954[^5];
+- 1. Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000 mit Benennung Schweiz[^13];
+- 2. Patente nach dem Patentgesetz vom 25. Juni 1954[^14];
 - 3. ausländische Patente, die den Patenten nach den Ziffern 1 oder 2 entsprechen.
 
 <sup>2</sup> Als vergleichbare Rechte gelten:
 
 - 1. ergänzende Schutzzertifikate nach dem Patentgesetz vom 25. Juni 1954 und deren Verlängerung;
-- 2. Topographien, die nach dem Topographiengesetz vom 9. Oktober 1992 geschützt sind[^6];
-- 3. Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März 1975 geschützt sind[^7];
-- 4. Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000 geschützt sind[^8];
-- 5. Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998 ein Berichtschutz besteht[^9];
+- 2. Topographien, die nach dem Topographiengesetz vom 9. Oktober 1992 geschützt sind[^15];
+- 3. Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März 1975 geschützt sind[^16];
+- 4. Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000 geschützt sind[^17];
+- 5. Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998 ein Berichtschutz besteht[^18];
 - 6. ausländische Rechte, die den Rechten nach den Ziffern 1–5 entsprechen.
 
 ###### Art. 63b \* Patente und vergleichbare Rechte, b. Besteuerung
@@ -853,16 +866,27 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 ###### Art. 64 Geschäftsmässig begründeter Aufwand
 
-<sup>1</sup> Zum geschäftsmässig begründeten Aufwand gehören auch:
+<sup>1</sup> Zum geschäftsmässig begründeten Aufwand gehören insbesondere: \*
 
-- 1. die Steuern, nicht aber Steuerbussen;
+- 1. \* eidgenössische, kantonale und kommunale Steuern;
 - 2. die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - 3. \* die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 20 Prozent des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (Art. 60 Abs. 1 Ziff. 7), sowie an Bund, Kantone, Gemeinden und deren Anstalten (Art. 60 Abs. 1 Ziff. 1–4);
 - 4. die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie zur Verteilung an die Versicherten bestimmte Überschüsse von Versicherungsgesellschaften;
 - 5. \* die Rücklagen für künftige Forschungs- und Entwicklungsaufträge an Dritte bis zu 10 Prozent des steuerbaren Gewinns, insgesamt jedoch höchstens bis 1 Million Franken;
-- 6. \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
+- 6. \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals;
+- 7. \* gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 
-<sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
+<sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören insbesondere: \*
+
+- 1. \* Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
+- 2. \* Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+- 3. \* Bussen;
+- 4. \* finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+
+<sup>3</sup> Sind Sanktionen nach Absatz 3 Buchstaben c und d von einer ausländischen Straf- oder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn: \*
+
+- 1. die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+- 2. die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
 
 ###### Art. 65 Erfolgsneutrale Vorgänge
 
@@ -1029,11 +1053,15 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 <sup>3</sup> Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die Verwaltung, einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland, so werden die aus nicht versteuertem Gewinn gebildeten stillen Reserven zusammen mit dem Reingewinn des letzten Geschäftsjahrs besteuert.
 
+<sup>4</sup> Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist der steuerbare Reingewinn in Franken umzurechnen. Massgebend ist der durchschnittliche Devisenkurs (Verkauf) der Steuerperiode. \*
+
 ###### Art. 84 Bemessung des Eigenkapitals
 
 <sup>1</sup> Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der Steuerperiode.
 
 <sup>2</sup> Bei über- oder unterjährigen Geschäftsabschlüssen bestimmt sich die Höhe der Kapitalsteuer nach der Dauer des Geschäftsjahrs.
+
+<sup>3</sup> Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist das steuerbare Eigenkapital in Franken umzurechnen. Massgebend ist der Devisenkurs (Verkauf) am Ende der Steuerperiode. \*
 
 ###### Art. 85 Tarife und Steuerfüsse
 
@@ -1057,7 +1085,7 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 - 1. \* die Einkommen aus unselbstständiger Erwerbstätigkeit nach Artikel 86 Absatz 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach Artikel 17 Absatz 1a;
 - 2. \* die Ersatzeinkünfte; und
-- 3. \* die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^10] (AHVG).
+- 3. \* die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^19] (AHVG).
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
@@ -1588,7 +1616,7 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 <sup>1</sup> Gegen pflichtwidrige Amtsführung, Rechtsverweigerung oder Rechtsverzögerung durch Verwaltungs- und Veranlagungsbehörden kann innert 30 Tagen nach Entdeckung des Grundes Beschwerde beim zuständigen Departement erhoben werden. \*
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen des Gesetzes vom 4. Mai 1986 über die Verwaltungsrechtspflege[^11], insbesondere Artikel 84.
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Gesetzes vom 4. Mai 1986 über die Verwaltungsrechtspflege[^20], insbesondere Artikel 84.
 
 ### 1.8.2. Allgemeine Verfahrensgrundsätze
 
@@ -1602,7 +1630,7 @@ Vom 07.05.2000 (Stand 01.01.2023)
 
 <sup>3</sup> Auf Verlangen der Gemeindevorsteherschaft sind jährlich für jede in ihrer Gemeinde steuerpflichtige natürliche und juristische Person die anfallenden Steuerbeträge und die ausstehenden Steuern bekannt zu geben. \*
 
-<sup>4</sup> Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^12] finden in Steuersachen keine Anwendung. \*
+<sup>4</sup> Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^21] finden in Steuersachen keine Anwendung. \*
 
 ###### Art. 137 Auskunftspflichten von Verwaltungsbehörden und Gerichten
 
@@ -2533,7 +2561,7 @@ wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestra
 
 ###### Art. 251 Verordnung
 
-<sup>1</sup> Der Landrat erlässt eine Verordnung[^13] zu diesem Gesetz. \*
+<sup>1</sup> Der Landrat erlässt eine Verordnung[^22] zu diesem Gesetz. \*
 
 <sup>2</sup> Er regelt insbesondere die Kosten des Verwaltungsverfahrens sowie für Strafbescheide und legt deren Rahmen fest. \*
 
@@ -3060,19 +3088,80 @@ SBE VII/6 197
 | 05.09.2021 | 01.01.2023 | Art. 136 Abs. 4 | eingefügt | SBE 2022 47 |
 | 01.05.2022 | 01.01.2023 | Art. 129 Abs. 1 | geändert | SBE 2022 30 |
 | 01.05.2022 | 01.01.2023 | Art. 206a Abs. 1 | geändert | SBE 2022 30 |
+| 07.05.2023 | 01.01.2024 | Art. 13 Abs. 3, 1. | geändert | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 20 Abs. 8 | eingefügt | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 24 Abs. 1, 9a. | geändert | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 24 Abs. 1, 11a. | geändert | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 24 Abs. 1, 13. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 27 Abs. 2, 7. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 27 Abs. 3 | geändert | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 27 Abs. 3, 1. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 27 Abs. 3, 2. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 27 Abs. 3, 3. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 27 Abs. 3, 4. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 27 Abs. 4 | eingefügt | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 31 Abs. 1, 10. | geändert | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 31 Abs. 1, 11. | geändert | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 31 Abs. 1, 12. | geändert | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 31 Abs. 3 | geändert | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 34 Abs. 2 | geändert | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 47 | Sachüberschrift geänd. | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 47 Abs. 1 | geändert | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 47 Abs. 1a | eingefügt | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 47 Abs. 2 | aufgehoben | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 47 Abs. 3 | aufgehoben | SBE 2023 24 |
 | 07.05.2023 | 01.01.2023 | Art. 47 Abs. 4 | geändert | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 1 | geändert | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 1, 1. | geändert | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 1, 6. | geändert | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 1, 7. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 2 | geändert | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 2, 1. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 2, 2. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 2, 3. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 2, 4. | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 64 Abs. 3 | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 83 Abs. 4 | eingefügt | SBE 2023 24 |
+| 07.05.2023 | 01.01.2024 | Art. 84 Abs. 3 | eingefügt | SBE 2023 24 |
+| 03.10.2023 | 01.01.2024 | Art. 13 Abs. 3 | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 13 Abs. 3, 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 24 Abs. 1 | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 24 Abs. 1, 9a. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 24 Abs. 1, 11a. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 24 Abs. 1, 12. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 31 Abs. 1 | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 31 Abs. 1, 7. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 31 Abs. 1, 10. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 31 Abs. 1, 11. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 31 Abs. 1, 12. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 31 Abs. 2 | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 31 Abs. 3 | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 33 Abs. 1 | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 33 Abs. 1, 1., a. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 33 Abs. 1, 1., b. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1 | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, a. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, b. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, b., 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, c. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, c., 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, d. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, d., 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, e. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, e., 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, f. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, f., 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, g. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, g., 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, h. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, h., 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, i. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 34 Abs. 1, i., 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 45 Abs. 1 | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 45 Abs. 1, 1. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 45 Abs. 1, 2. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 45 Abs. 1, 3. | geändert | SBE 2023 33 |
+| 03.10.2023 | 01.01.2024 | Art. 45 Abs. 1, 4. | geändert | SBE 2023 33 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -3101,7 +3190,10 @@ SBE VII/6 197
 | Art. 13 Abs. 1, 3. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 16 |
 | Art. 13 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
 | Art. 13 Abs. 3 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
+| Art. 13 Abs. 3 | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 13 Abs. 3, 1. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
+| Art. 13 Abs. 3, 1. | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 24 |
+| Art. 13 Abs. 3, 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 13 Abs. 3, 2. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
 | Art. 13 Abs. 3, 3. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
 | Art. 13 Abs. 3, 4. | 03.05.2015 | 01.01.2016 | aufgehoben | SBE 2015 16 |
@@ -3130,31 +3222,45 @@ SBE VII/6 197
 | Art. 20 Abs. 5 | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 22 |
 | Art. 20 Abs. 6 | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 22 |
 | Art. 20 Abs. 7 | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 22 |
+| Art. 20 Abs. 8 | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
 | Art. 20a | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 276 |
 | Art. 20a Abs. 1, 2. | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 22 |
 | Art. 23 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
 | Art. 23 Abs. 1, 5. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
 | Art. 23 Abs. 1, 5. | 05.05.2019 | 01.01.2020 | aufgehoben | SBE 2019 18 |
+| Art. 24 Abs. 1 | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 24 Abs. 1, 5. | 02.05.2004 | 01.01.2005 | geändert | SBE IX/2 84 |
 | Art. 24 Abs. 1, 9a. | 05.05.2013 | 01.01.2013 | eingefügt | SBE 2013 17 |
 | Art. 24 Abs. 1, 9a. | 07.05.2023 | 01.01.2023 | geändert | SBE 2023 24 |
+| Art. 24 Abs. 1, 9a. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 24 Abs. 1, 11. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
 | Art. 24 Abs. 1, 11. | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 18 |
 | Art. 24 Abs. 1, 11a. | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 18 |
 | Art. 24 Abs. 1, 11a. | 07.05.2023 | 01.01.2023 | geändert | SBE 2023 24 |
+| Art. 24 Abs. 1, 11a. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 24 Abs. 1, 11b. | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 18 |
 | Art. 24 Abs. 1, 12. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 16 |
 | Art. 24 Abs. 1, 12. | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 18 |
+| Art. 24 Abs. 1, 12. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 24 Abs. 1, 13. | 07.05.2023 | 01.01.2023 | eingefügt | SBE 2023 24 |
 | Art. 26 Abs. 1, 3. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
 | Art. 27 Abs. 2, 5. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
 | Art. 27 Abs. 2, 6. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 16 |
+| Art. 27 Abs. 2, 7. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 27 Abs. 3 | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 24 |
+| Art. 27 Abs. 3, 1. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 27 Abs. 3, 2. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 27 Abs. 3, 3. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 27 Abs. 3, 4. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 27 Abs. 4 | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
 | Art. 30 Abs. 2 | 02.05.2010 | 01.01.2010 | geändert | SBE XI/5 341 |
 | Art. 30 Abs. 2 | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 18 |
 | Art. 30 Abs. 2a | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 18 |
+| Art. 31 Abs. 1 | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 31 Abs. 1, 1. | 03.05.2009 | 01.01.2011 | geändert | SBE XI/2 165 |
 | Art. 31 Abs. 1, 7. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 276 |
 | Art. 31 Abs. 1, 7. | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 21 |
+| Art. 31 Abs. 1, 7. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 31 Abs. 1, 8. | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 7 |
 | Art. 31 Abs. 1, 8. | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 21 |
 | Art. 31 Abs. 1, 8a. | 02.05.2004 | 01.01.2005 | eingefügt | SBE IX/2 84 |
@@ -3162,18 +3268,26 @@ SBE VII/6 197
 | Art. 31 Abs. 1, 9. | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 7 |
 | Art. 31 Abs. 1, 10. | 01.05.2011 | 01.01.2011 | eingefügt | SBE XII/2 99 |
 | Art. 31 Abs. 1, 10. | 07.05.2023 | 01.01.2023 | geändert | SBE 2023 24 |
+| Art. 31 Abs. 1, 10. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 31 Abs. 1, 11. | 01.05.2011 | 01.01.2011 | eingefügt | SBE XII/2 99 |
 | Art. 31 Abs. 1, 11. | 07.05.2023 | 01.01.2023 | geändert | SBE 2023 24 |
+| Art. 31 Abs. 1, 11. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 31 Abs. 1, 12. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 16 |
 | Art. 31 Abs. 1, 12. | 07.05.2023 | 01.01.2023 | geändert | SBE 2023 24 |
+| Art. 31 Abs. 1, 12. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 31 Abs. 2 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/2 165 |
 | Art. 31 Abs. 2 | 04.05.2014 | 01.01.2015 | geändert | SBE 2014 37 |
+| Art. 31 Abs. 2 | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 31 Abs. 3 | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 16 |
 | Art. 31 Abs. 3 | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 18 |
 | Art. 31 Abs. 3 | 07.05.2023 | 01.01.2023 | geändert | SBE 2023 24 |
+| Art. 31 Abs. 3 | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 32 Abs. 1, 2. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
+| Art. 33 Abs. 1 | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 33 Abs. 1, 1. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 276 |
 | Art. 33 Abs. 1, 1. | 03.05.2009 | 01.01.2010 | geändert | SBE XI/2 165 |
+| Art. 33 Abs. 1, 1., a. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 33 Abs. 1, 1., b. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 33 Abs. 1, 2. | 05.05.2002 | 01.01.2002 | geändert | SBE VIII/4 212 |
 | Art. 33 Abs. 1, 2. | 02.05.2004 | 01.01.2005 | geändert | SBE IX/2 84 |
 | Art. 33 Abs. 1, 2. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 276 |
@@ -3183,9 +3297,28 @@ SBE VII/6 197
 | Art. 33 Abs. 1, 5. | 03.05.2009 | 01.01.2010 | aufgehoben | SBE XI/2 165 |
 | Art. 34 | 05.05.2002 | 01.01.2002 | totalrevidiert | SBE VIII/4 212 |
 | Art. 34 Abs. 1 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/2 165 |
+| Art. 34 Abs. 1 | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, a. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, b. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, b., 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, c. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, c., 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, d. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, d., 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, e. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, e., 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, f. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, f., 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, g. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, g., 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, h. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, h., 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, i. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 34 Abs. 1, i., 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 34 Abs. 2 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 7 |
 | Art. 34 Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 276 |
 | Art. 34 Abs. 2 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/2 165 |
+| Art. 34 Abs. 2 | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 24 |
 | Art. 34 Abs. 3 | 07.05.2006 | 01.01.2007 | eingefügt | SBE X/1 7 |
 | Art. 34 Abs. 3 | 01.05.2011 | 01.01.2011 | geändert | SBE XII/2 99 |
 | Art. 34 Abs. 3 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 17 |
@@ -3202,6 +3335,11 @@ SBE VII/6 197
 | Art. 38b | 07.05.2017 | 01.01.2018 | eingefügt | SBE 2017 14 |
 | Art. 43 Abs. 1 | 02.05.2004 | 01.01.2005 | geändert | SBE IX/2 84 |
 | Art. 45 Abs. 1 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 479 |
+| Art. 45 Abs. 1 | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 45 Abs. 1, 1. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 45 Abs. 1, 2. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 45 Abs. 1, 3. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
+| Art. 45 Abs. 1, 4. | 03.10.2023 | 01.01.2024 | geändert | SBE 2023 33 |
 | Art. 47 | 07.05.2023 | 01.01.2023 | Sachüberschrift geänd. | SBE 2023 24 |
 | Art. 47 Abs. 1 | 07.05.2023 | 01.01.2023 | geändert | SBE 2023 24 |
 | Art. 47 Abs. 1a | 07.05.2023 | 01.01.2023 | eingefügt | SBE 2023 24 |
@@ -3227,9 +3365,19 @@ SBE VII/6 197
 | Art. 63a | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 22 |
 | Art. 63b | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 22 |
 | Art. 63c | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 22 |
+| Art. 64 Abs. 1 | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 24 |
+| Art. 64 Abs. 1, 1. | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 24 |
 | Art. 64 Abs. 1, 3. | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 7 |
 | Art. 64 Abs. 1, 5. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 16 |
 | Art. 64 Abs. 1, 6. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 16 |
+| Art. 64 Abs. 1, 6. | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 24 |
+| Art. 64 Abs. 1, 7. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 64 Abs. 2 | 07.05.2023 | 01.01.2024 | geändert | SBE 2023 24 |
+| Art. 64 Abs. 2, 1. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 64 Abs. 2, 2. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 64 Abs. 2, 3. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 64 Abs. 2, 4. | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 64 Abs. 3 | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
 | Art. 66 | 02.05.2004 | 01.07.2004 | totalrevidiert | SBE IX/2 84 |
 | Art. 66 Abs. 2 | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 22 |
 | Art. 66 Abs. 4 | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 22 |
@@ -3265,6 +3413,8 @@ SBE VII/6 197
 | Art. 81a | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/2 165 |
 | Art. 81a | 05.05.2013 | 01.01.2013 | Sachüberschrift geänd. | SBE 2013 17 |
 | Art. 81a | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 17 |
+| Art. 83 Abs. 4 | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
+| Art. 84 Abs. 3 | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 24 |
 | Art. 86 | 05.09.2021 | 01.01.2022 | Sachüberschrift geänd. | SBE 2021 38 |
 | Art. 86 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 276 |
 | Art. 86 Abs. 1 | 05.09.2021 | 01.01.2022 | geändert | SBE 2021 38 |
@@ -3513,16 +3663,25 @@ SBE VII/6 197
 | Art. 260a | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 16 |
 | Art. 260b | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 22 |
 
-[^1]: SR 935.51
-[^2]: SR 837.2
-[^3]: GS VI C/1/4
-[^4]: SR 0.232.142.2
-[^5]: SR 232.14
-[^6]: SR 231.2
-[^7]: SR 232.16
-[^8]: SR 812.21
-[^9]: SR 910.1
-[^10]: SR 831.10
-[^11]: GS III G/1
-[^12]: GS I F/1
-[^13]: GS VI C/1/2
+[^1]: Betrag geändert gemäss Art. 6 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+[^2]: SR 220
+[^3]: Beträge geändert gemäss Art. 7 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+[^4]: SR 935.51
+[^5]: SR 837.2
+[^6]: Beträge geändert gemäss Art. 3 Abs. 1–4 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+[^7]: Beträge geändert gemäss Art. 3 Abs. 5 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+[^8]: Beträge geändert gemäss Art. 3 Abs. 6 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+[^9]: Beträge geändert gemäss Art. 4 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+[^10]: Beträge geändert gemäss Art. 2 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+[^11]: GS VI C/1/4
+[^12]: Beträge geändert gemäss Art. 5 der Kantonalen Verordnung über die Kalte Progression, in Kraft seit 1. Januar 2024 (SBE 2023 32).
+[^13]: SR 0.232.142.2
+[^14]: SR 232.14
+[^15]: SR 231.2
+[^16]: SR 232.16
+[^17]: SR 812.21
+[^18]: SR 910.1
+[^19]: SR 831.10
+[^20]: GS III G/1
+[^21]: GS I F/1
+[^22]: GS VI C/1/2
