@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.11"
 title: "Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/79524/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16031"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 Steuerverordnung Nr. 11:
 Zahlungserleichterungen, Erlass und
 Abschreibungen
-Vom 13. Mai 1986 (Stand 1. Januar 2011)
+Vom 13. Mai 1986 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 118 Absatz 2, 181, 182, 216 Absatz 2, 245 und 264 Absatz 2
-des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember
-19851)
+gestützt auf §§ 118 Absatz 2, 181, 182, 216 Absatz 2, 245, 256 bis Absatz 2
+und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom
+1. Dezember 19851)*
 beschliesst:
 
 1. Zahlungserleichterungen
@@ -68,6 +68,9 @@ GS 90, 438
 1
 Erlass von rechtskräftigen direkten Staatssteuern sowie Nebensteuern,
 Zinsen und Bussen gewährt das Finanzdepartement (§§ 7-14).*
+1bis
+Im Rahmen des Einheitsbezugs gewährt das Finanzdepartement Erlass
+von rechtskräftigen Gemeindesteuern und der Feuerwehrersatzabgabe.*
 2
 Die Veranlagungsbehörden für natürliche Personen entscheiden mit Zustimmung der Einwohnergemeinde im Veranlagungsverfahren über den
 vollständigen Erlass der direkten Staatssteuer mit Verbindlichkeit für die
@@ -109,16 +112,16 @@ werden.
 4
 Haften Dritte für Steuerschulden, kann Erlass nur ausgesprochen werden,
 wenn Erlassgründe sowohl für den Steuerpflichtigen als auch für den Haftenden vorliegen.
-5
-Beim Erlass von Nachsteuern und Bussen ist besondere Zurückhaltung geboten.*
 
 2
 
 614.159.11
+Beim Erlass von Nachsteuern und Bussen ist besondere Zurückhaltung geboten.*
+6
 Ein Erlass wird in der Regel nicht gewährt, wenn der Gesuchsteller seine
 Zahlungsunfähigkeit in der Absicht herbeigeführt hat, seine Gläubiger zu
 benachteiligen.
-6
+5
 
 § 10* 6. Erlassgründe
 1
@@ -152,8 +155,7 @@ kann sie Zahlungserleichterungen gewähren.
 Sofern Erlass gewährt wird, gelten die bis zum Entscheid aufgelaufenen
 Verzugszinsen auf der ganzen Forderung als erlassen.
 3
-Erfüllt die gesuchsstellende Person ihre Verfahrenspflichten trotz Mahnung nicht und erteilt sie insbesondere nicht umfassend Auskunft über
-ihre wirtschaftlichen Verhältnisse, so wird auf das Gesuch nicht eingetreten.*
+Erfüllt die gesuchsstellende Person ihre Verfahrenspflichten trotz Mahnung nicht und erteilt sie insbesondere nicht umfassend Auskunft über ihre wirtschaftlichen Verhältnisse, so wird auf das Gesuch nicht eingetreten.*
 4
 Auf Erlassgesuche, die nach Zustellung des Zahlungsbefehls (Art. 38 Absatz 2 SchKG)1) eingereicht werden, wird nicht eingetreten.*
 § 14
@@ -224,10 +226,8 @@ Die Verwertbarkeit von Verlustscheinen ist regelmässig zu überprüfen.
 
 BGS 831.1.
 
-4. Schlussbestimmung
-
 614.159.11
-
+4. Schlussbestimmung
 § 17
 Inkrafttreten
 1
@@ -236,7 +236,7 @@ Diese Verordnung tritt rückwirkend am 1. Januar 1986 in Kraft.
 5
 
 614.159.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 26.10.1999
 26.10.1999
@@ -249,6 +249,8 @@ Beschluss
 28.09.2010
 28.09.2010
 28.09.2010
+08.05.2023
+08.05.2023
 
 6
 
@@ -264,6 +266,8 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2024
+01.01.2024
 
 Element
 § 8 Abs. 1
@@ -277,6 +281,8 @@ Element
 § 5 Abs. 2
 § 14bis
 § 14ter
+Ingress
+§ 5 Abs. 1bis
 
 Änderung
 geändert
@@ -290,14 +296,19 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
 
 GS Fundstelle
--
+GS 2023, 13
+GS 2023, 13
 
 614.159.11
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
+Ingress
 § 5 Abs. 1
+§ 5 Abs. 1bis
 § 5 Abs. 2
 § 8 Abs. 1
 § 9 Abs. 1
@@ -310,7 +321,9 @@ Element
 § 14ter
 
 Beschluss
+08.05.2023
 28.09.2010
+08.05.2023
 28.09.2010
 26.10.1999
 26.10.1999
@@ -323,7 +336,9 @@ Beschluss
 28.09.2010
 
 Inkrafttreten
+01.01.2024
 01.01.2011
+01.01.2024
 01.01.2011
 01.01.2000
 01.01.2000
@@ -338,6 +353,8 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -349,6 +366,8 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2023, 13
+GS 2023, 13
 -
 
 7
