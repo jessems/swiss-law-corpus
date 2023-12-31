@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2023-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/7769/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/8106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Ausübung der politischen Rechte
 
 (PRG)
 
-vom 06.04.2001 (Fassung in Kraft getreten am 01.06.2023)
+vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -192,7 +192,7 @@ beschliesst:
 
 <sup>1</sup> Vor jedem eidgenössischen, kantonalen oder kommunalen Urnengang erhält jede stimmberechtigte Person von der Gemeindeschreiberei:
 
-- a) den Stimmrechtsausweis, der die im Ausführungsreglement aufgeführten Angaben enthält;
+- a) den Stimmrechtsausweis mit einem Code oder einer anderen elektronischen Lösung, die das Stimmrecht bescheinigt, und den im Ausführungsreglement aufgeführten Angaben;
 - b) das im Ausführungsreglement vorgesehene Stimm- und Informationsmaterial.
 
 <sup>2</sup> Die Stimmberechtigten müssen das Stimmmaterial innerhalb der folgenden Fristen erhalten:
@@ -203,6 +203,15 @@ beschliesst:
 <sup>3</sup> Bei eidgenössischen und kantonalen Urnengängen hat jede stimmberechtigte Person das Recht, das Material in der Amtssprache ihrer Wahl zu erhalten. Dies gilt in Gemeinden, in denen die Zweisprachigkeit allgemein praktiziert wird, auch für kommunale Urnengänge.
 
 <sup>4</sup> Das Wahlbüro sorgt dafür, dass das Stimmmaterial den Stimmberechtigten beim Urnengang zur Verfügung steht.
+
+<sup>5</sup> Der Code oder die andere elektronische Lösung im Sinne von Absatz 1 enthält die persönliche Identifikationsnummer, welche die Stimmberechtigten mit dem Stimmrechtsausweis verbindet, und, wenn nötig, die folgenden Daten:
+
+- a) die Erwähnung der schweizerischen oder ausländischen Staatsangehörigkeit (ohne Angabe der Staatsangehörigkeit);
+- b) das Geschlecht;
+- c) das Geburtsjahr;
+- d) die Nummer der Wohnsitzgemeinde.
+
+<sup>6</sup> Die im vorangehenden Absatz genannten Daten dürfen nur zum Zweck der Überprüfung der Stimmberechtigung verwendet werden.
 
 ###### Art. 12a Abstimmungsbroschüre
 
@@ -1171,7 +1180,7 @@ beschliesst:
 
 <sup>4</sup> Am zweiten Wahlgang können nur die Personen teilnehmen, deren Stimmenzahl im ersten Wahlgang mehr als 5 % der Zahl der gültigen Wahllisten betragen hat.
 
-###### Art. 91 Zweiter Wahlgang – Rückzug von Kandidaturen und Ersatz
+###### Art. 91 Zweiter Wahlgang – Einreichung der Wahllisten
 
 <sup>1</sup> Die zum zweiten Wahlgang zugelassenen Personen können ihre Kandidatur zurückziehen. Sie müssen dies bis spätestens am Mittwoch der dritten Woche vor der Wahl um 12 Uhr mitteilen:
 
@@ -1691,7 +1700,7 @@ beschliesst:
 
 ###### Art. 136h
 
-<sup>1</sup> Steht dem Inkrafttreten eines Erlasses unter dem Gesichtspunkt der Ausübung der Volksrechte nichts oder nichts mehr entgegen, so veröffentlicht die Staatskanzlei diese Angabe unverzüglich in der Amtlichen Sammlung.
+<sup>1</sup> Steht dem Inkrafttreten eines Erlasses, der dem Referendum untersteht, unter dem Gesichtspunkt der Ausübung der Volksrechte nichts mehr entgegen, so veröffentlicht die Staatskanzlei diese Angabe unverzüglich in der Amtlichen Sammlung.
 
 ## 4.4 Initiative und Referendum in Gemeindeangelegenheiten
 
@@ -2170,6 +2179,9 @@ BL/AGS 2001 f 138 / d 141
 | 24.03.2023 | Art. 7 Abs. 5 | eingefügt | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Abschnitt 1.2a | eingefügt | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 9a | eingefügt | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 12 Abs. 1, a) | geändert | 01.01.2024 | 2023_038 |
+| 24.03.2023 | Art. 12 Abs. 5 | eingefügt | 01.01.2024 | 2023_038 |
+| 24.03.2023 | Art. 12 Abs. 6 | eingefügt | 01.01.2024 | 2023_038 |
 | 24.03.2023 | Art. 12a | eingefügt | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 12b | eingefügt | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 18 | Titel geändert | 01.06.2023 | 2023_038 |
@@ -2187,6 +2199,7 @@ BL/AGS 2001 f 138 / d 141
 | 24.03.2023 | Abschnitt 3.3.2.6 | geändert | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 82 Abs. 3 | geändert | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 91 | Titel geändert | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 91 | Titel geändert | 01.01.2024 | 2023_038 |
 | 24.03.2023 | Art. 95 Abs. 2 | geändert | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 96 Abs. 2 | geändert | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 97 Abs. 3 | geändert | 01.06.2023 | 2023_038 |
@@ -2204,6 +2217,7 @@ BL/AGS 2001 f 138 / d 141
 | 24.03.2023 | Art. 152 Abs. 3 | aufgehoben | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 152a | eingefügt | 01.06.2023 | 2023_038 |
 | 17.05.2023 | Art. 91 | Titel geändert | 01.06.2023 | 2023_042 |
+| 10.10.2023 | Art. 136h Abs. 1 | geändert | 01.01.2024 | 2023_083 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2243,6 +2257,9 @@ BL/AGS 2001 f 138 / d 141
 | Art. 9a | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 10 Abs. 3 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 11 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 12 Abs. 1, a) | geändert | 24.03.2023 | 01.01.2024 | 2023_038 |
+| Art. 12 Abs. 5 | eingefügt | 24.03.2023 | 01.01.2024 | 2023_038 |
+| Art. 12 Abs. 6 | eingefügt | 24.03.2023 | 01.01.2024 | 2023_038 |
 | Art. 12a | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 12b | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 18 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
@@ -2319,6 +2336,7 @@ BL/AGS 2001 f 138 / d 141
 | Art. 90 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 91 | geändert | 07.09.2006 | 01.10.2006 | 2006_090 |
 | Art. 91 | Titel geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 91 | Titel geändert | 24.03.2023 | 01.01.2024 | 2023_038 |
 | Art. 91 | Titel geändert | 17.05.2023 | 01.06.2023 | 2023_042 |
 | Art. 93 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 94 Abs. 5 | geändert | 07.09.2021 | 01.12.2021 | 2021_107 |
@@ -2392,6 +2410,7 @@ BL/AGS 2001 f 138 / d 141
 | Abschnitt 4.3a | eingefügt | 07.09.2006 | 01.01.2007 | 2006_086 |
 | Art. 136h | eingefügt | 07.09.2006 | 01.01.2007 | 2006_086 |
 | Art. 136h Abs. 1 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 136h Abs. 1 | geändert | 10.10.2023 | 01.01.2024 | 2023_083 |
 | Art. 137 | geändert | 07.09.2006 | 01.01.2007 | 2006_088 |
 | Art. 137 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 137 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |

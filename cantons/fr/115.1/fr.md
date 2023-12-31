@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2023-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/7769/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/8106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'exercice des droits politiques
 
 (LEDP)
 
-du 06.04.2001 (version entrée en vigueur le 01.06.2023)
+du 06.04.2001 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -192,7 +192,7 @@ Décrète:
 
 <sup>1</sup> Avant tout scrutin fédéral, cantonal ou communal, chaque personne habile à voter reçoit, par l'intermédiaire du secrétariat communal:
 
-- a) le certificat de capacité civique comprenant les mentions prévues dans le règlement d'exécution;
+- a) le certificat de capacité civique, comprenant un code ou une autre solution électronique attestant de la capacité civique, ainsi que les mentions prévues dans le règlement d'exécution;
 - b) le matériel de vote et d'information prévu dans le règlement d'exécution.
 
 <sup>2</sup> Les délais pour la réception du matériel de vote sont les suivants:
@@ -203,6 +203,15 @@ Décrète:
 <sup>3</sup> En matière fédérale et cantonale, les personnes ayant l'exercice des droits politiques ont le droit d'obtenir le matériel de vote dans la langue officielle de leur choix. Il en va de même en matière communale, dans les communes où une pratique bilingue est généralisée.
 
 <sup>4</sup> Le bureau électoral veille à ce que du matériel de vote soit à la disposition des électeurs et électrices lors du scrutin.
+
+<sup>5</sup> Le code ou l'autre solution électronique au sens de l'aliéna premier contient le numéro d'identification personnel reliant le citoyen ou la citoyenne au certificat de capacité civique ainsi que, au besoin, les données suivantes:
+
+- a) la mention de la nationalité suisse ou étrangère (sans indication de la nationalité);
+- b) le genre;
+- c) l'année de naissance;
+- d) le numéro de la commune de domicile.
+
+<sup>6</sup> Les données mentionnées à l'alinéa qui précède ne peuvent être utilisées qu'aux fins de vérification de la qualité d'électeur ou d'électrice.
 
 ###### Art. 12a Brochure explicative
 
@@ -1691,7 +1700,7 @@ Décrète:
 
 ###### Art. 136h
 
-<sup>1</sup> Lorsque, sous l'angle de l'exercice des droits populaires, rien ou plus rien ne s'oppose à l'entrée en vigueur d'un acte, la Chancellerie d'Etat publie sans délai cette information dans le Recueil officiel fribourgeois.
+<sup>1</sup> Lorsque, sous l'angle de l'exercice des droits populaires, plus rien ne s'oppose à l'entrée en vigueur d'un acte soumis à referendum, la Chancellerie d'Etat publie sans délai cette information dans le Recueil officiel fribourgeois.
 
 ## 4.4 Initiative et referendum en matière communale
 
@@ -2170,6 +2179,9 @@ BL/AGS 2001 f 138 / d 141
 | 24.03.2023 | Art. 7 al. 5 | introduit | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Section 1.2a | introduit | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 9a | introduit | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 12 al. 1, a) | modifié | 01.01.2024 | 2023_038 |
+| 24.03.2023 | Art. 12 al. 5 | introduit | 01.01.2024 | 2023_038 |
+| 24.03.2023 | Art. 12 al. 6 | introduit | 01.01.2024 | 2023_038 |
 | 24.03.2023 | Art. 12a | introduit | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 12b | introduit | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 18 | titre modifié | 01.06.2023 | 2023_038 |
@@ -2187,6 +2199,7 @@ BL/AGS 2001 f 138 / d 141
 | 24.03.2023 | Section 3.3.2.6 | modifié | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 82 al. 3 | modifié | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 91 | titre modifié | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 91 | titre modifié | 01.01.2024 | 2023_038 |
 | 24.03.2023 | Art. 95 al. 2 | modifié | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 96 al. 2 | modifié | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 97 al. 3 | modifié | 01.06.2023 | 2023_038 |
@@ -2204,6 +2217,7 @@ BL/AGS 2001 f 138 / d 141
 | 24.03.2023 | Art. 152 al. 3 | abrogé | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 152a | introduit | 01.06.2023 | 2023_038 |
 | 17.05.2023 | Art. 91 | titre modifié | 01.06.2023 | 2023_042 |
+| 10.10.2023 | Art. 136h al. 1 | modifié | 01.01.2024 | 2023_083 |
 
 # Tableau des modifications – Par article
 
@@ -2243,6 +2257,9 @@ BL/AGS 2001 f 138 / d 141
 | Art. 9a | introduit | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 10 al. 3 | modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 11 | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 12 al. 1, a) | modifié | 24.03.2023 | 01.01.2024 | 2023_038 |
+| Art. 12 al. 5 | introduit | 24.03.2023 | 01.01.2024 | 2023_038 |
+| Art. 12 al. 6 | introduit | 24.03.2023 | 01.01.2024 | 2023_038 |
 | Art. 12a | introduit | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 12b | introduit | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 18 | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
@@ -2319,6 +2336,7 @@ BL/AGS 2001 f 138 / d 141
 | Art. 90 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 91 | modifié | 07.09.2006 | 01.10.2006 | 2006_090 |
 | Art. 91 | titre modifié | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 91 | titre modifié | 24.03.2023 | 01.01.2024 | 2023_038 |
 | Art. 91 | titre modifié | 17.05.2023 | 01.06.2023 | 2023_042 |
 | Art. 93 | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 94 al. 5 | modifié | 07.09.2021 | 01.12.2021 | 2021_107 |
@@ -2392,6 +2410,7 @@ BL/AGS 2001 f 138 / d 141
 | Section 4.3a | introduit | 07.09.2006 | 01.01.2007 | 2006_086 |
 | Art. 136h | introduit | 07.09.2006 | 01.01.2007 | 2006_086 |
 | Art. 136h al. 1 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 136h al. 1 | modifié | 10.10.2023 | 01.01.2024 | 2023_083 |
 | Art. 137 | modifié | 07.09.2006 | 01.01.2007 | 2006_088 |
 | Art. 137 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 137 | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
@@ -2425,5 +2444,5 @@ BL/AGS 2001 f 138 / d 141
 | Art. 159 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 160 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Actuellement: Service des affaires institutionnelles, des naturalisations et de l'état civil.
+[^1]: Actuellement: Service de l'état civil et des naturalisations.
 [^2]: Date d'entrée en vigueur:1<sup>er</sup> août 2001, sous réserve de l'approbation par l'autorité fédérale compétente (ACE 02.08.2001).
