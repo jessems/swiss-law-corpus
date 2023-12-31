@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "152.31"
 title: "Verordnung über das Amtsblatt des Kantons Zug"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/152.31/versions/2308/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/152.31/versions/2502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34133"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über das Amtsblatt des Kantons Zug
 
 (Amtsblattverordnung, ABV)
 
-Vom 1. Februar 2022 (Stand 1. Januar 2023)
+Vom 1. Februar 2022 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug vom 31. Januar 1894[^1] sowie die §§ 7b Abs. 8 und 7c Abs. 2 und 3 des Gesetzes über die Veröffentlichung der Erlasse und das Amtsblatt des Kantons Zug (Publikationsgesetz, PublG-ZG) vom 29. Januar 1981[^2],
+gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1] sowie die §§ 7b Abs. 8 und 7c Abs. 2 und 3 des Gesetzes über die Veröffentlichung der Erlasse und das Amtsblatt des Kantons Zug (Publikationsgesetz, PublG-ZG) vom 29. Januar 1981[^2], \*
 
 beschliesst:
 
@@ -46,7 +46,7 @@ beschliesst:
 
 ###### § 3 Liste der Meldestellen
 
-<sup>1</sup> Die Staatskanzlei führt eine Liste sämtlicher Meldestellen und publiziert diese in den Gesetzessammlungen.
+<sup>1</sup> Die Staatskanzlei führt eine Liste sämtlicher Meldestellen und publiziert diese auf der Internetseite des Kantons Zug. \*
 
 ###### § 4 Aufgaben der Meldestellen
 
@@ -109,12 +109,16 @@ GS 2022/008
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 01.02.2022 | 01.01.2023 | Erlass | Erstfassung | GS 2022/008 |
+| 05.12.2023 | 01.01.2024 | Ingress | geändert | GS 2023/069 |
+| 05.12.2023 | 01.01.2024 | § 3 Abs. 1 | geändert | GS 2023/069 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.02.2022 | 01.01.2023 | Erstfassung | GS 2022/008 |
+| Ingress | 05.12.2023 | 01.01.2024 | geändert | GS 2023/069 |
+| § 3 Abs. 1 | 05.12.2023 | 01.01.2024 | geändert | GS 2023/069 |
 
 [^1]: BGS 111.1
 [^2]: BGS 152.3
