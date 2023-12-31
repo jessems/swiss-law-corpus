@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.19"
 title: "Contrat-type de travail avec salaires minimaux impératifs des monteurs de stands"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225233/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31370"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.19: Contrat-type de travail avec salaires minimaux impératifs des m
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 1er janvier 2024
 
 Contrat-type de travail avec
 salaires minimaux impératifs des
@@ -61,15 +61,15 @@ fr./h.
 Personnel qualifié au bénéfice d'une formation certifiante
 achevée ou avec 4 ans d'expérience professionnelle
 
-29,05
+29,44
 
 Personnel sans qualification ou avec une expérience
 professionnelle inférieure à 4 ans
 
-24,00(5)
+24,32(6)
 
 2 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l'article 360a CO.
-3 Le caractère impératif des salaires est valable jusqu'au 31 décembre 2023. (5)
+3 Le caractère impératif des salaires est valable jusqu'au 31 décembre 2026. (6)
 
 Chapitre III
 
@@ -114,6 +114,7 @@ Modifications :
 3. n.t. : 2/1b
 4. n.t. : 1/1bis, 1/2, 2/1
 5. n.t. : 2/1, 2/3
+6. n.t. : 2/1, 2/3
 
 Date
 d'adoption
@@ -130,11 +131,13 @@ vigueur
 15.12.2020
 17.12.2021
 15.12.2022
+14.11.2023
 
 01.04.2016
 01.04.2019
 01.01.2021
 01.01.2022
 01.01.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 2
