@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordinanza del 5 dicembre 2008 sulla gestione immobiliare e la logistica della Confederazione (OILC)"
 short: "OILC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-857-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-857-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla gestione immobiliare e<br>la logistica della Confederazione
 
 (OILC)
 
-del 5 dicembre 2008 (Stato 1° gennaio 2022)
+del 5 dicembre 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -613,11 +613,11 @@ Rimangono salve le procedure derogatorie di conciliazione e d’arbitrato in cas
 L’UFCL emana istruzioni per il settore della logistica. Sono fatte salve:
 
 - a. l’ordinanza del 25 novembre 2020[^46] sulla trasformazione digitale e l’informatica;
-- b. l’ordinanza del 27 maggio 2020[^47] sui ciber-rischi.[^48]
+- b.[^47] l’ordinanza dell’8 novembre 2023[^48]<sup></sup>sulla sicurezza delle informazioni.[^49]
 
 ###### Art. 42 Diritto previgente: abrogazione
 
-L’ordinanza del 14 dicembre 1998[^49] sulla gestione immobiliare e la logistica della Confederazione è abrogata.
+L’ordinanza del 14 dicembre 1998[^50] sulla gestione immobiliare e la logistica della Confederazione è abrogata.
 
 ###### Art. 43 Entrata in vigore
 
@@ -661,7 +661,7 @@ Legenda:
 | 4.1 Diritti di superficie concessi a terzi per utilizzi che esulano dal mandato di prestazioni PF | secondo i bisogni |  |  |  | A |  | E/D/P |
 | 4.2 Modelli di investitori per utilizzi a complemento del mandato di prestazioni, p. es. alloggi studenteschi, alberghi ecc. (nessun fabbisogno proprio dei PF, esercizio e manutenzione da parte di terzi) | secondo i bisogni |  |  |  | A |  | E/D/P |
 | 4.3 Operazioni *leasing* e PPP (copertura fabbisogno proprio in adempimento del mandato di prestazioni dei PF, mediante rilocazione e/o ammortamento); anche senza cessione di diritti di superficie |  |  |  |  |  |  |  |
-| 4.3.1 Rilocazione/*leasing* operativo (ai sensi della LF del 7 ott. 2005[^50] sulle finanze della Confederazione) | secondo i bisogni |  |  | D2 | D2 | i | E/D1/P |
+| 4.3.1 Rilocazione/*leasing* operativo (ai sensi della LF del 7 ott. 2005[^51] sulle finanze della Confederazione) | secondo i bisogni |  |  | D2 | D2 | i | E/D1/P |
 | 4.3.2 *Leasing* di finanziamento (parte integrante del programma edilizio) | secondo i bisogni | A | D4 | C | D2 | D3 | E/D1/P |
 | 4.4 Indennizzo dei relativi costi e incasso dei ricavi | continua |  |  |  |  |  | E |
 | 5. Comproprietà/proprietà globale | secondo i bisogni |  |  | i | D2 | D2 | E/D1/P |
@@ -821,7 +821,8 @@ Compiti del rappresentante dell’OU nei progetti di costruzione (in caso di pro
 [^44]: http://intranet.accounting.admin.ch (Intranet dell’Amministrazione federale)
 [^45]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
 [^46]: RS 172.010.58
-[^47]: RS 120.73
-[^48]: Nuovo testo giusta l’all. n. 6 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^49]: [RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. 2 n. 1 5047 all. II 1, 2004 305 all. II 2, 2005 481, 2006 5613 art. 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1]
-[^50]: RS 611.0
+[^47]: Nuovo testo giusta l’all. 2 n. II 7 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^48]: RS 128.1
+[^49]: Nuovo testo giusta l’all. n. 6 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^50]: [RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. 2 n. 1 5047 all. II 1, 2004 305 all. II 2, 2005 481, 2006 5613 art. 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1]
+[^51]: RS 611.0
