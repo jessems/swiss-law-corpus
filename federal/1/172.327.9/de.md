@@ -4,8 +4,8 @@ sr: "172.327.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/1"
 title: "Verordnung vom 9. Dezember 2005 über die Kommission für Wirtschaftspolitik"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/1/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2006-1-20150101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/1/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2006-1-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Kommission für Wirtschaftspolitik
 
-vom 9. Dezember 2005 (Stand am 1. Januar 2015)
+vom 9. Dezember 2005 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -33,6 +33,8 @@ Die Kommission für Wirtschaftspolitik (Kommission) ist eine ständige Verwaltun
 
 <sup>3</sup> Sie äussert sich zu wesentlichen Fragen der Aussenwirtschaftspolitik.
 
+<sup>4</sup> Sie nimmt die Aufgaben wahr, die ihr durch das Zolltarifgesetz vom 9. Oktober 1986[^6], das Bundesgesetz vom 15. Dezember 2017[^7] über Einfuhren von Erzeugnissen aus Landwirtschaftsprodukten und das Zollpräferenzengesetz vom 9. Oktober 1981[^8] zugewiesen werden.[^9]
+
 ###### Art. 3 Zusammensetzung und Wahl der Kommission
 
 <sup>1</sup> Die Kommission setzt sich zusammen aus einem Präsidenten oder einer Präsidentin und höchstens 19 weiteren Mitgliedern. Abweichungen der Mitgliederanzahl sind zu begründen. Die Mitglieder werden vom Bundesrat auf Antrag des WBF gewählt.
@@ -41,7 +43,7 @@ Die Kommission für Wirtschaftspolitik (Kommission) ist eine ständige Verwaltun
 
 <sup>3</sup> Bei der Auswahl der Kommissionsmitglieder berücksichtigt der Bundesrat Vertreter und Vertreterinnen der Wirtschaft, von Verbänden (inkl. Arbeitgeber- und Arbeitnehmerverbände), der Kantone, der Wissenschaft und der Bundesverwaltung.
 
-<sup>4</sup> Für die Amtsdauer, die Amtszeit und die Altersgrenze gelten die Bestimmungen der Kommissionenverordnung vom 3. Juni 1996[^6].
+<sup>4</sup> Für die Amtsdauer, die Amtszeit und die Altersgrenze gelten die Bestimmungen der Kommissionenverordnung vom 3. Juni 1996[^10].
 
 ###### Art. 4 Arbeitsweise und Sekretariat
 
@@ -61,7 +63,7 @@ Die Kommission für Wirtschaftspolitik (Kommission) ist eine ständige Verwaltun
 
 ###### Art. 6 Entschädigung und Kostenträger
 
-<sup>1</sup> Die Entschädigungen der Kommissionsmitglieder richten sich nach den Bestimmungen der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^7].[^8]
+<sup>1</sup> Die Entschädigungen der Kommissionsmitglieder richten sich nach den Bestimmungen der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^11].[^12]
 
 <sup>2</sup> Die Kosten der Kommission werden vom WBF getragen. Das WBF legt ein jährliches Kostendach fest.
 
@@ -74,6 +76,10 @@ Diese Verordnung tritt am 15. Januar 2006 in Kraft.
 [^3]: Fassung gemäss Ziff. I der V vom 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4459).
 [^4]: SR 172.010.1
 [^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^6]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die Art. 8a ff. RVOV (SR 172.010.1).
-[^7]: SR 172.010.1
-[^8]: Fassung gemäss Ziff. I der V vom 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4459).
+[^6]: SR 632.10
+[^7]: SR 632.111.72
+[^8]: SR 632.91
+[^9]: Eingefügt durch Ziff. I 2 der V vom 9. Dez. 2022 über die Anpassung von Verordnungen infolge der Überprüfung 2022 der ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2024 (AS 2022 842).
+[^10]: [AS 1996 1651; 2000 1157; 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die Art. 8a ff. RVOV (SR 172.010.1).
+[^11]: SR 172.010.1
+[^12]: Fassung gemäss Ziff. I der V vom 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4459).
