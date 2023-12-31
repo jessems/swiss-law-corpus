@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordonnance du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les Etats membres de l'UE et de l'AELE (Ordonnance sur le libre-échange 1)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-455-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-455-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les droits de douane applicables aux marchandises dans le traf
 
 (Ordonnance sur le libre-échange 1)
 
-du 18 juin 2008 (État le 1<sup>er</sup> janvier 2023)
+du 18 juin 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -870,7 +870,7 @@ Annexe 2
 | 2404. 1290 | exempt |  | exempt |  |  |
 | 1990 | exempt |  | exempt |  |  |
 | 9190/9900 | exempt |  | exempt |  |  |
-| 2501. 0010/ 2905.4200 | exempt |  | exempt |  |  |
+| 2501. 0000/ 2905.4200 | exempt |  | exempt |  |  |
 | 2905. 4300 | em |  | em |  |  |
 | 4400/ 3407.0000 | exempt |  | exempt |  |  |
 | 3501. 1010/1090 | em |  |  |  |  |

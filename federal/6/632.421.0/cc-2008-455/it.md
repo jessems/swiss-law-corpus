@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordinanza del 18 giugno 2008 sulle aliquote di dazio per le merci nel traffico con gli Stati membri dell'UE e dell'AELS (Ordinanza sul libero scambio 1)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-455-20230101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-455-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle aliquote di dazio per le merci nel traffico <br>con gli Stati
 
 (Ordinanza sul libero scambio 1)
 
-del 18 giugno 2008 (Stato 1° gennaio 2023)
+del 18 giugno 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -878,7 +878,7 @@ Allegato 2
 | 2404. 1290 | esente |  | esente |  |  |
 | 1990 | esente |  | esente |  |  |
 | 9190/9900 | esente |  | esente |  |  |
-| 2501. 0010/ |  |  |  |  |  |
+| 2501.0000 |  |  |  |  |  |
 | 2905.4200 | esente |  | esente |  |  |
 | 2905.4300 | em |  | em |  |  |
 | 4400/ |  |  |  |  |  |

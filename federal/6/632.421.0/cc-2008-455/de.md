@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Verordnung vom 18. Juni 2008 über die Zollansätze für Waren im Verkehr mit EU- und EFTA-Mitgliedstaaten (Freihandelsverordnung 1)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-455-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-455-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Zollansätze für Waren im Verkehr <br>mit EU- und EFTA-
 
 (Freihandelsverordnung 1)
 
-vom 18. Juni 2008 (Stand am 1. Januar 2023)
+vom 18. Juni 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -879,7 +879,7 @@ Anhang 2
 | 2404. 1290 | frei |  | frei |  |  |
 | 1990 | frei |  | frei |  |  |
 | 9190/9900 | frei |  | frei |  |  |
-| 2501. 0010/ |  |  |  |  |  |
+| 2501. 0000/ |  |  |  |  |  |
 | 2905.4200 | frei |  | frei |  |  |
 | 2905.4300 | bT |  | bT |  |  |
 | 4400/ |  |  |  |  |  |
