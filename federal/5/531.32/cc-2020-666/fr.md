@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/666"
 title: "Ordonnance du 19 août 2020 sur la garantie de l'approvisionnement en eau potable lors d'une pénurie grave (OAP)"
 short: "OAP"
 lang: "fr"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/666/20201001/fr/xml/fedlex-data-admin-ch-eli-cc-2020-666-20201001-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/666/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-666-20240101-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la garantie de l’approvisionnement en eau potable <br>lors d
 
 (OAP)
 
-du 19 août 2020 (Etat le 1<sup>er</sup> octobre 2020)
+du 19 août 2020 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -60,7 +60,9 @@ Lors d’une pénurie grave, les quantités minimales d’eau potable suivantes 
 
 ###### Art. 3 Principe
 
-Les cantons veillent à ce que l’approvisionnement en eau potable soit assuré en cas de pénurie grave. Pour effectuer leurs tâches, ils peuvent coopérer avec d’autres cantons.
+<sup>1</sup> Les cantons veillent à ce que l’approvisionnement en eau potable soit assuré en cas de pénurie grave.
+
+<sup>2</sup> Pour effectuer leurs tâches, ils peuvent coopérer avec d’autres cantons.
 
 ###### Art. 4 Préparatifs
 
@@ -81,7 +83,7 @@ Les cantons font un inventaire électronique des installations d’approvisionne
 
 <sup>4</sup> À partir de l’inventaire, ils réalisent des cartes numérisées et les mettent périodiquement à jour. L’Office fédéral de l’environnement (OFEV) émet des directives à cet effet.
 
-<sup>5</sup> L’inventaire et les cartes numérisées sont à classifier «CONFIDENTIEL» selon l’art. 6, al. 1, let. d, de l’ordonnance du 4 juillet 2007 concernant la protection des informations (OPrI)[^3].
+<sup>5</sup> L’inventaire et les cartes numérisées sont à classifier «CONFIDENTIEL» selon l’art. 19, let. f, de l’ordonnance du 8 novembre 2023 sur la sécurité de l’information (OSI)[^3].[^4]
 
 <sup>6</sup> Les cantons définissent la répartition des tâches entre le canton, l’organisation de gestion des crises, les communes et les exploitants d’installations d’approvisionnement en eau applicable en cas de pénurie grave. Ils assurent l’information de la population et la coordination des acteurs impliqués dans la gestion de la pénurie grave.
 
@@ -113,7 +115,7 @@ Ce plan doit contenir en particulier les données suivantes:
 
 <sup>3</sup> Le plan doit être approuvé par l’autorité cantonale compétente.
 
-<sup>4</sup> Il est classifié «CONFIDENTIEL» en vertu de l’art. 6, al. 1, let. d, OPrI[^4].
+<sup>4</sup> Il est classifié «CONFIDENTIEL» en vertu de l’art. 19, let, f, OSI[^5].[^6]
 
 ###### Art. 8 Documentation
 
@@ -134,7 +136,7 @@ Cette documentation doit notamment contenir les données suivantes:
 
 <sup>4</sup> Ils fournissent au service cantonal compétent, sur demande, une copie gratuite de la documentation.
 
-<sup>5</sup> La documentation est classifiée «CONFIDENTIEL» en vertu de l’art. 6, al. 1, let. d, OPrI[^5].
+<sup>5</sup> La documentation est classifiée «CONFIDENTIEL» en vertu de l’art. 19, let. f, OSI[^7].[^8]
 
 ###### Art. 9 Vérification de la qualité de l’eau potable
 
@@ -184,7 +186,7 @@ Les exploitants d’installations traitant les eaux usées veillent à ce que le
 
 ###### Art. 15 Abrogation d’un autre acte
 
-L’ordonnance du 20 novembre 1991 sur la garantie de l’approvisionnement en eau potable en temps de crise[^6] est abrogée.
+L’ordonnance du 20 novembre 1991 sur la garantie de l’approvisionnement en eau potable en temps de crise[^9] est abrogée.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -192,7 +194,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2020.
 
 [^1]: RS 531
 [^2]: RS 817.0
-[^3]: RS 510.411
-[^4]: RS 510.411
-[^5]: RS 510.411
-[^6]: [RO 1991 2517, 2017 3179 ch. I 2]
+[^3]: RS 128.1
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 34 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^5]: RS 128.1
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 34 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^7]: RS 128.1
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 34 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^9]: [RO 1991 2517, 2017 3179 ch. I 2]

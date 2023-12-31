@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/666"
 title: "Ordinanza del 19 agosto 2020 sulla garanzia dell'approvvigionamento di acqua potabile in situazioni di grave penuria (OAAP)"
 short: "OAAP"
 lang: "it"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/666/20201001/it/xml/fedlex-data-admin-ch-eli-cc-2020-666-20201001-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/666/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2020-666-20240101-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla garanzia dell’approvvigionamento <br>di acqua potabile in s
 
 (OAAP)
 
-del 19 agosto 2020 (Stato 1° ottobre 2020)
+del 19 agosto 202 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -83,7 +83,7 @@ I Cantoni allestiscono un inventario digitale degli impianti di approvvigionamen
 
 <sup>4</sup> Elaborano in base all’inventario cartine digitali e le aggiornano periodicamente. L’Ufficio federale dell’ambiente (UFAM) stabilisce le disposizioni necessarie a tale scopo.
 
-<sup>5</sup> L’inventario e le cartine digitali vengono classificati CONFIDENZIALE conformemente all’articolo 6 capoverso 1 lettera d dell’ordinanza del 4 luglio 2007[^3] sulla protezione delle informazioni (OPrI).
+<sup>5</sup> L’inventario e le cartine digitali vengono classificati CONFIDENZIALE conformemente all’articolo 19 lettera f dell’ordinanza dell’8 novembre 2023[^3] sulla sicurezza delle informazioni (OSIn).[^4]
 
 <sup>6</sup> I Cantoni stabiliscono la ripartizione dei compiti tra Cantone, organizzazione di crisi, Comuni e fornitori di acqua per gestire una situazione di grave penuria. Garantiscono l’informazione della popolazione e il coordinamento tra gli attori coinvolti nella gestione della grave penuria.
 
@@ -115,7 +115,7 @@ Il piano deve contenere in particolare le seguenti indicazioni:
 
 <sup>3</sup> Il piano deve essere sottoposto all’autorità cantonale competente per approvazione.
 
-<sup>4</sup> È classificato CONFIDENZIALE conformemente all’articolo 6 capoverso 1 lettera d OPrI[^4].
+<sup>4</sup> È classificato CONFIDENZIALE conformemente all’articolo 19 lettera f OSIn[^5].[^6]
 
 ###### Art. 8 Documentazione
 
@@ -136,7 +136,7 @@ Tale documentazione deve contenere in particolare le seguenti indicazioni:
 
 <sup>4</sup> Mettono gratuitamente a disposizione dell’autorità cantonale competente, dietro sua richiesta, una copia della documentazione.
 
-<sup>5</sup> La documentazione è classificata CONFIDENZIALE conformemente all’articolo 6 capoverso 1 lettera d OPrI[^5].
+<sup>5</sup> La documentazione è classificata CONFIDENZIALE conformemente all’articolo 19 lettera f OSIn[^7].[^8]
 
 ###### Art. 9 Analisi della qualità dell’acqua potabile
 
@@ -186,7 +186,7 @@ I gestori degli impianti di smaltimento delle acque provvedono affinché i loro 
 
 ###### Art. 15 Abrogazione di un altro atto normativo
 
-L’ordinanza del 20 novembre 1991[^6] sulla garanzia dell’approvvigionamento con acqua potabile in situazioni di emergenza è abrogata.
+L’ordinanza del 20 novembre 1991[^9] sulla garanzia dell’approvvigionamento con acqua potabile in situazioni di emergenza è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -194,7 +194,10 @@ La presente ordinanza entra in vigore il 1° ottobre 2020.
 
 [^1]: RS 531
 [^2]: RS 817.0
-[^3]: RS 510.411
-[^4]: RS 510.411
-[^5]: RS 510.411
-[^6]: [RU 1991 2517, 2017 3179 n. I 2]
+[^3]: RS 128.1
+[^4]: Nuovo testo giusta l’all. 2 n. II 34 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^5]: RS 128.1
+[^6]: Nuovo testo giusta l’all. 2 n. II 34 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^7]: RS 128.1
+[^8]: Nuovo testo giusta l’all. 2 n. II 34 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^9]: [RU 1991 2517, 2017 3179 n. I 2]
