@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-98-20220101-fr-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral des finances
 
 (Org DFF)
 
-du 17 février 2010 (État le 1<sup>er</sup> janvier 2022)
+du 17 février 2010 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -87,7 +87,7 @@ Le DFF observe les principes généraux régissant l’activité administrative 
 
 # Chapitre 2 Unités administratives de l’administration fédérale centrale
 
-## Section 1 Secrétariat général, délégué fédéral au plurilinguisme, délégué fédéral à la cybersécurité et chargé de mission Administration numérique suisse auprès de la Confédération et des cantons[^7]
+## Section 1 Secrétariat général, délégué fédéral au plurilinguisme, et chargé de mission Administration numérique suisse auprès de la Confédération et des cantons[^7]
 
 ###### Art. 5 Secrétariat général[^8]
 
@@ -100,7 +100,7 @@ Le Secrétariat général (SG) assume les fonctions définies à l’art. 42 LOG
 - d<sup>bis</sup>.[^10] il décide s’il convient de reprendre les avoirs en déshérence proposés à la Confédération en vertu de l’art. 54, al. 2, de l’ordonnance du 30 avril 2014 sur les banques[^11];
 - e.[^12] il assure l’exécution des tâches visées à l’art. 3 ainsi que le conseil juridique général au niveau du département;
 - f. il fournit aux unités administratives du DFF des prestations de soutien dans le domaine de la traduction;
-- g.[^13] ...
+- g.[^13] …
 - h.[^14] il exécute les tâches incombant au DFF en lien avec la reconnaissance des organes de médiation visée aux art. 84 et 85 de la loi fédérale du 15 juin 2018 sur les services financiers[^15].
 
 ###### Art. 6[^16] Délégué fédéral au plurilinguisme
@@ -109,19 +109,15 @@ Le Secrétariat général (SG) assume les fonctions définies à l’art. 42 LOG
 
 <sup>2</sup> Il remplit les tâches qui lui sont assignées par l’ordonnance du 4 juin 2010 sur les langues[^17].
 
-###### Art. 6a[^18] Délégué fédéral à la cybersécurité
+###### Art. 6a[^18]
 
-<sup>1</sup> Le délégué fédéral à la cybersécurité dirige le Centre national pour la cybersécurité (NCSC). Le NCSC est rattaché administrativement au SG.[^19]
+###### Art. 6b[^19] Chargé de mission Administration numérique suisse auprès de la Confédération et des cantons
 
-<sup>2</sup> Le délégué est directement soumis aux instructions du chef du département.
-
-###### Art. 6b[^20] Chargé de mission Administration numérique suisse auprès de la Confédération et des cantons
-
-<sup>1</sup> Le chargé de mission Administration numérique suisse auprès de la Confédération et des cantons assure la direction opérationnelle de l’organisation « Cyberadministration suisse ». Cette organisation est rattachée administrativement au SG.
+<sup>1</sup> Le chargé de mission Administration numérique suisse auprès de la Confédération et des cantons assure la direction opérationnelle de l’organisation «Cyberadministration suisse». Cette organisation est rattachée administrativement au SG.
 
 <sup>2</sup> Le chargé de mission Administration numérique suisse auprès de la Confédération et des cantons met en œuvre la stratégie suisse de cyberadministration.
 
-## Section 2 Secrétariat d’État aux questions financières internationales[^21]
+## Section 2 Secrétariat d’État aux questions financières internationales[^20]
 
 ###### Art. 7 Objectifs et fonctions
 
@@ -130,22 +126,22 @@ Le Secrétariat général (SG) assume les fonctions définies à l’art. 42 LOG
 Le SFI poursuit les objectifs suivants:
 
 - a. il défend, en collaboration notamment avec le DFAE, le DEFR (affaires économiques extérieures), la BNS et la FINMA, les intérêts de la Suisse dans les affaires financières, fiscales et monétaires internationales;
-- b.[^22] il favorise la compétitivité internationale et l’intégrité de la place financière suisse, facilite l’accès aux marchés financiers internationaux et renforce la stabilité du secteur financier suisse;
-- c.[^23] il contribue à améliorer la compétitivité fiscale de la Suisse en tenant compte du contexte international.
+- b.[^21] il favorise la compétitivité internationale et l’intégrité de la place financière suisse, facilite l’accès aux marchés financiers internationaux et renforce la stabilité du secteur financier suisse;
+- c.[^22] il contribue à améliorer la compétitivité fiscale de la Suisse en tenant compte du contexte international.
 
 <sup>2</sup>
 
 Dans ce cadre, le SFI exerce en particulier les fonctions suivantes:
 
-- a.[^24] il soutient le DFF et le Conseil fédéral en matière de coordination et de conduite stratégique des affaires financières, fiscales et monétaires internationales ainsi que des affaires douanières internationales, pour autant que les compétences d’autres unités administratives ne soient pas concernées;
-- b.[^25] il prépare les affaires financières, fiscales et monétaires internationales et établit les fondements de la politique de promotion de la place financière et de la réglementation des marchés financiers;
-- c.[^26] il élabore les actes législatifs concernant les affaires financières, fiscales et monétaires internationales ainsi que la réglementation des marchés financiers et l’assistance administrative en matière fiscale;
+- a.[^23] il soutient le DFF et le Conseil fédéral en matière de coordination et de conduite stratégique des affaires financières, fiscales et monétaires internationales ainsi que des affaires douanières internationales, pour autant que les compétences d’autres unités administratives ne soient pas concernées;
+- b.[^24] il prépare les affaires financières, fiscales et monétaires internationales et établit les fondements de la politique de promotion de la place financière et de la réglementation des marchés financiers;
+- c.[^25] il élabore les actes législatifs concernant les affaires financières, fiscales et monétaires internationales ainsi que la réglementation des marchés financiers et l’assistance administrative en matière fiscale;
 - d. il est responsable du suivi des affaires financières, fiscales et monétaires internationales et mène les négociations internationales dans ces domaines;
-- e.[^27] il élabore, pour l’Administration fédérale des contributions (AFC) et l’Office fédéral de la douane et de la sécurité des frontières (OFDF), et en concertation avec ceux-ci, les directives en ce qui concerne les affaires financières, fiscales et monétaires internationales;
+- e.[^26] il élabore, pour l’Administration fédérale des contributions (AFC) et l’Office fédéral de la douane et de la sécurité des frontières (OFDF), et en concertation avec ceux-ci, les directives en ce qui concerne les affaires financières, fiscales et monétaires internationales;
 - f. il représente la Suisse dans les organisations et organes internationaux chargés des affaires financières, fiscales et monétaires internationales;
-- g.[^28] il entretient, au nom de la Confédération, des relations avec la BNS en ce qui concerne la coopération monétaire internationale et la stabilité des marchés financiers, ainsi que des relations avec la FINMA;
-- h.[^29] il entretient les relations avec les associations professionnelles et les autorités étrangères dans son domaine de compétence;
-- i.[^30] il informe sur les affaires financières, fiscales et monétaires internationales ainsi que sur la réglementation des marchés financiers.
+- g.[^27] il entretient, au nom de la Confédération, des relations avec la BNS en ce qui concerne la coopération monétaire internationale et la stabilité des marchés financiers, ainsi que des relations avec la FINMA;
+- h.[^28] il entretient les relations avec les associations professionnelles et les autorités étrangères dans son domaine de compétence;
+- i.[^29] il informe sur les affaires financières, fiscales et monétaires internationales ainsi que sur la réglementation des marchés financiers.
 
 ## Section 3 Administration fédérale des finances
 
@@ -171,9 +167,9 @@ Dans ce cadre, l’AFF exerce en particulier les fonctions suivantes:
 - d.
   elle élabore les actes législatifs dans les domaines:
   - 1. du droit budgétaire,
-  - 2.[^31] du droit monétaire et du droit régissant l’action de la banque nationale, sauf en ce qui concerne la stabilité des marchés financiers;
+  - 2.[^30] du droit monétaire et du droit régissant l’action de la banque nationale, sauf en ce qui concerne la stabilité des marchés financiers;
 - e. elle représente la Confédération en vue de recouvrer des créances contestées ou de repousser des prétentions pécuniaires infondées;
-- f.[^32] elle coordonne la gestion des risques et assure la gestion centralisée des assurances de la Confédération;
+- f.[^31] elle coordonne la gestion des risques et assure la gestion centralisée des assurances de la Confédération;
 - g. elle entretient au nom de la Confédération des relations avec la BNS dans les domaines ne relevant pas de la compétence du SFI.
 
 ###### Art. 9 Dispositions particulières
@@ -185,12 +181,12 @@ L’AFF assume les tâches particulières suivantes:
 - a. elle effectue les emprunts et les placements de la Confédération;
 - b. elle élabore et applique les actes normatifs en matière de péréquation financière entre Confédération et cantons;
 - c. elle établit les statistiques financières des administrations publiques;
-- d.[^33] elle gère le Centre de services en matière de finances;
-- e.[^34] elle donne l’approbation du DFF nécessaire à la conclusion des contrats d’assurance.
+- d.[^32] elle gère le Centre de services en matière de finances;
+- e.[^33] elle donne l’approbation du DFF nécessaire à la conclusion des contrats d’assurance.
 
 <sup>2</sup> L’AFF définit les modalités de la gestion budgétaire, de la comptabilité et des paiements de l’administration fédérale. Elle édicte les directives requises en la matière.
 
-<sup>2bis</sup> Elle exploite le système de gestion des données de référence (GDR) et assume les autres tâches qui lui sont assignées par le chapitre 6 de l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^35].[^36]
+<sup>2bis</sup> Elle exploite le système de gestion des données de référence (GDR) et assume les autres tâches qui lui sont assignées par le chapitre 6 de l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^34].[^35]
 
 <sup>3</sup>
 
@@ -202,9 +198,9 @@ Les unités suivantes sont subordonnées à l’AFF:
   - 2. Caisse fédérale de compensation, avec la Caisse d’allocations familiales,
   - 3. Caisse suisse de compensation,
   - 4. Office AI pour les assurés résidant à l’étranger;
-- b. la Monnaie fédérale (Swissmint).[^37]
+- b. la Monnaie fédérale (Swissmint).[^36]
 
-<sup>4</sup> ...[^38]
+<sup>4</sup> …[^37]
 
 ## Section 4 Office fédéral du personnel
 
@@ -216,9 +212,9 @@ L’Office fédéral du personnel (OFPER) poursuit les objectifs suivants:
 
 - a. il crée les bases permettant à la Confédération de mener une politique du personnel et une politique de prévoyance prospectives;
 - b. il assure l’utilisation efficace et économique des ressources financières et humaines;
-- c.[^39] il encourage au sein de l’administration fédérale l’égalité entre hommes et femmes;
-- d.[^40] ...
-- e.[^41] il assure une formation et un perfectionnement du personnel adaptés aux besoins et axés sur la pratique, à l’exception de la formation spécialisée.
+- c.[^38] il encourage au sein de l’administration fédérale l’égalité entre hommes et femmes;
+- d.[^39] …
+- e.[^40] il assure une formation et un perfectionnement du personnel adaptés aux besoins et axés sur la pratique, à l’exception de la formation spécialisée.
 
 <sup>2</sup>
 
@@ -241,7 +237,7 @@ L’OFPER assume les tâches particulières suivantes:
 - a. il offre un service de consultation sociale destiné au personnel fédéral;
 - b. il gère le Centre de services en matière de personnel du DFF;
 - c. il gère le centre de formation de l’administration fédérale;
-- d.[^42] il procède, pour les départements, aux évaluations des fonctions des classes 1 à 31 déléguées en vertu de l’art. 53, al. 2, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^43].
+- d.[^41] il procède, pour les départements, aux évaluations des fonctions des classes 1 à 31 déléguées en vertu de l’art. 53, al. 2, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^42].
 
 <sup>2</sup>
 
@@ -258,7 +254,7 @@ Sont rattachés administrativement à l’OFPER:
 
 L’AFC poursuit les objectifs suivants:
 
-- a.[^44] elle fournit à la Confédération des recettes issues des impôts, taxes et redevances fédéraux qui relèvent de sa compétence pour lui permettre de financer ses tâches;
+- a.[^43] elle fournit à la Confédération des recettes issues des impôts, taxes et redevances fédéraux qui relèvent de sa compétence pour lui permettre de financer ses tâches;
 - b. elle assure la perception équitable et efficace des impôts et taxes fédéraux relevant de sa compétence.
 
 <sup>2</sup>
@@ -267,28 +263,28 @@ Dans ce cadre, l’AFC exerce en particulier les fonctions suivantes:
 
 - a. elle élabore les actes normatifs dans le domaine du droit fiscal, en prenant en considération les impératifs de la politique économique et budgétaire;
 - b. elle assure, en collaboration avec les cantons, l’harmonisation formelle des impôts directs de la Confédération, des cantons et des communes;
-- c.[^45] elle informe sur les questions fiscales nationales et, en concertation avec le SFI, sur les questions de mise en œuvre du droit fiscal international;
+- c.[^44] elle informe sur les questions fiscales nationales et, en concertation avec le SFI, sur les questions de mise en œuvre du droit fiscal international;
 - d. elle contribue à un climat fiscal favorable et au développement du système fiscal.
 
-###### Art. 13[^46] Tâches particulières
+###### Art. 13[^45] Tâches particulières
 
 L’AFC assume les tâches particulières suivantes:
 
 - a. elle soutient le SFI dans la négociation de traités internationaux concernant la fiscalité et applique ces traités; elle coordonne avec le SFI les contacts nécessaires;
-- b.[^47] elle représente, dans les limites de ses compétences et en accord avec le SFI, la Suisse au sein d’organisations et d’organes internationaux chargés de la mise en œuvre du droit fiscal;
-- c.[^48] elle exécute l’échange international de renseignements conformément à l’art. 15 de la loi fédérale du 18 décembre 2015 sur l’échange international automatique de renseignements en matière fiscale[^49];
+- b.[^46] elle représente, dans les limites de ses compétences et en accord avec le SFI, la Suisse au sein d’organisations et d’organes internationaux chargés de la mise en œuvre du droit fiscal;
+- c.[^47] elle exécute l’échange international de renseignements conformément à l’art. 15 de la loi fédérale du 18 décembre 2015 sur l’échange international automatique de renseignements en matière fiscale[^48];
 - d. elle établit les statistiques relatives à la fiscalité suisse et tient une documentation sur le régime fiscal suisse et, en collaboration avec le SFI, sur les régimes fiscaux étrangers;
-- e.[^50] elle perçoit la redevance des entreprises conformément aux art. 70 à 70*d* de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^51].
+- e.[^49] elle perçoit la redevance des entreprises conformément aux art. 70 à 70*d* de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^50].
 
-## Section 6 <br>Office fédéral de la douane et de la sécurité des frontières[^52]
+## Section 6 <br>Office fédéral de la douane et de la sécurité des frontières[^51]
 
 ###### Art. 14 Objectifs et fonctions
 
 <sup>1</sup>
 
-L’OFDF[^53] poursuit les objectifs suivants:
+L’OFDF[^52] poursuit les objectifs suivants:
 
-- a.[^54] il fournit à la Confédération des recettes issues des impôts, taxes et redevances fédéraux qui relèvent de sa compétence pour lui permettre de financer ses tâches;
+- a.[^53] il fournit à la Confédération des recettes issues des impôts, taxes et redevances fédéraux qui relèvent de sa compétence pour lui permettre de financer ses tâches;
 - b. il gère la circulation des marchandises à la frontière à l’aide de procédures simples et d’un coût raisonnable, en respectant les normes internationales reconnues par la Suisse en matière de flux de marchandises;
 - c. il prévient et combat les actes illicites dans les zones frontalières et contribue ainsi à la sécurité intérieure du pays et à la protection de la population.
 
@@ -303,7 +299,7 @@ Dans ce cadre, l’OFDF exerce en particulier les fonctions suivantes:
 - e. il collabore avec les milieux économiques, notamment en vue de simplifier et d’accélérer les procédures douanières;
 - f. il collabore avec les administrations douanières étrangères, notamment en ce qui concerne la coordination des procédures douanières.
 
-###### Art. 15[^55] Tâches particulières
+###### Art. 15[^54] Tâches particulières
 
 L’OFDF assume les tâches particulières suivantes:
 
@@ -337,11 +333,11 @@ L’OFIT assume les tâches suivantes:
 
 ###### Art. 18 Dispositions particulières
 
-<sup>1</sup> ...[^56]
+<sup>1</sup> …[^55]
 
-<sup>2</sup> L’OFIT facture ses services à ses clients et veille à garantir la transparence des coûts vis-à-vis du DFF.[^57]
+<sup>2</sup> L’OFIT facture ses services à ses clients et veille à garantir la transparence des coûts vis-à-vis du DFF.[^56]
 
-<sup>3</sup> Il fournit des prestations interdépartementales conformément à l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^58].[^59]
+<sup>3</sup> Il fournit des prestations interdépartementales conformément à l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^57].[^58]
 
 <sup>4</sup> Il peut également proposer ses prestations à d’autres services fédéraux, ainsi qu’à des tiers aux conditions de la législation sur les finances de la Confédération.
 
@@ -354,7 +350,7 @@ L’OFIT assume les tâches suivantes:
 L’Office fédéral des constructions et de la logistique (OFCL) poursuit les objectifs suivants:
 
 - a.
-  en application de l’art. 6 de l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^60], il assure la mise à disposition de locaux, en particulier pour:
+  en application de l’art. 6 de l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^59], il assure la mise à disposition de locaux, en particulier pour:
   - 1. l’administration fédérale,
   - 2. l’Assemblée fédérale et les Services du Parlement,
   - 3. les tribunaux fédéraux,
@@ -382,20 +378,20 @@ L’OFCL assume les tâches particulières suivantes:
 
 - a. il dirige la Conférence de coordination des services de la construction et des immeubles des maîtres d’ouvrage publics et assure son secrétariat;
 - b. il dirige la Commission des achats de la Confédération (CA) et assure son secrétariat;
-- c.[^61] il dirige le Centre de compétence des marchés publics;
-- d. il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction[^62] et dirige le secrétariat de la commission des produits de construction.
+- c.[^60] il dirige le Centre de compétence des marchés publics;
+- d. il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction[^61] et dirige le secrétariat de la commission des produits de construction.
 
 <sup>2</sup> Il peut également proposer ses prestations à des tiers aux conditions de la législation sur les finances de la Confédération.
 
-## Section 9 ...
+## Section 9 …
 
-###### Art. 20a[^63]
+###### Art. 20a[^62]
 
 # Chapitre 3 Unités de l’administration fédérale décentralisée
 
-## Section 1 ...
+## Section 1 …
 
-###### Art. 21 et 22[^64]
+###### Art. 21 et 22[^63]
 
 ## Section 2 Autorité fédérale de surveillance des marchés financiers
 
@@ -403,13 +399,13 @@ L’OFCL assume les tâches particulières suivantes:
 
 <sup>1</sup> La FINMA est l’autorité de surveillance de la Confédération dans le domaine des marchés financiers.
 
-<sup>2</sup> Son rôle, ses tâches, ses compétences et son organisation sont régis par la FINMA[^65].
+<sup>2</sup> Son rôle, ses tâches, ses compétences et son organisation sont régis par la FINMA[^64].
 
 ## Section 3 Caisse fédérale de pensions PUBLICA
 
 ###### Art. 24
 
-<sup>1</sup> La Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA[^66];
+<sup>1</sup> La Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA[^65];
 
 <sup>2</sup> Son rôle, ses tâches, ses compétences et son organisation sont régis par la loi relative à PUBLICA.
 
@@ -440,23 +436,23 @@ Le DFF édicte un règlement d’organisation, conformément à l’art. 29 OLOG
 
 ###### Art. 28 Abrogation du droit en vigueur
 
-L’ordonnance du 11 décembre 2000 sur l’organisation du Département fédéral des finances[^67] est abrogée.
+L’ordonnance du 11 décembre 2000 sur l’organisation du Département fédéral des finances[^66] est abrogée.
 
 ###### Art. 29 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
 
-###### Art. 29a[^68] Dispositions transitoires relatives à la modification du 15 septembre 2017
+###### Art. 29a[^67] Dispositions transitoires relatives à la modification du 15 septembre 2017
 
-Jusqu’à l’entrée en vigueur des art. 27, 38, 52, 71 et 76*b* de la modification du 30 septembre 2016[^69] de la loi fédérale du 2 juin 1932 sur l’alcool (LAlc)[^70], l’OFDF assume toutes les tâches découlant de la législation sur l’alcool, sous réserve des exceptions suivantes:
+Jusqu’à l’entrée en vigueur des art. 27, 38, 52, 71 et 76*b* de la modification du 30 septembre 2016[^68] de la loi fédérale du 2 juin 1932 sur l’alcool (LAlc)[^69], l’OFDF assume toutes les tâches découlant de la législation sur l’alcool, sous réserve des exceptions suivantes:
 
-- a.[^71] la Régie fédérale des alcools (RFA) octroie les autorisations visées à l’art. 27, al. 2, LAlc.
+- a.[^70] la Régie fédérale des alcools (RFA) octroie les autorisations visées à l’art. 27, al. 2, LAlc.
 - b. la RFA surveille l’utilisation des boissons distillées qu’elle vend aux détenteurs de licence;
 - c. la RFA continue de gérer l’exploitation de Schachen, située dans le canton de Lucerne, et conclut les actes juridiques correspondants.
 
-###### Art. 29b[^72] Dispositions transitoires relatives à la modification du 28 septembre 2018
+###### Art. 29b[^71] Dispositions transitoires relatives à la modification du 28 septembre 2018
 
-Jusqu’à l’entrée en vigueur des art. 71 et 76*b* de la modification du 30 septembre 2016[^73] de la LAlc[^74]:
+Jusqu’à l’entrée en vigueur des art. 71 et 76*b* de la modification du 30 septembre 2016[^72] de la LAlc[^73]:
 
 - a. l’OFDF assume toutes les tâches découlant de la législation sur l’alcool;
 - b. la RFA conclut tous les actes juridiques qui sont pendants le 1<sup>er</sup> novembre 2018 et qui sont liés à son ancienne activité.
@@ -471,7 +467,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-...[^75]
+…[^74]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -479,7 +475,7 @@ Annexe
 [^4]: RS 956.1
 [^5]: RS 170.32
 [^6]: RS 172.021
-[^7]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
+[^7]: Nouvelle teneur selon le ch. II 5 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
 [^8]: Nouvelle teneur selon le ch. II 2 de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
 [^10]: Introduite par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
@@ -490,61 +486,60 @@ Annexe
 [^15]: RS 950.1
 [^16]: Nouvelle teneur selon le ch. II 2 de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
 [^17]: RS 441.11
-[^18]: Introduit par le ch. I de l’O du 18 fév. 2015 (RO 2015 615). Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
-[^19]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
-[^20]: Introduit par l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
-[^21]: RO 2010 943
-[^22]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
-[^23]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
+[^18]: Introduit par le ch. I de l’O du 18 fév. 2015 (RO 2015 615). Abrogé par le ch. II 5 de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
+[^19]: Introduit par l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
+[^20]: RO 2010 943
+[^21]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
+[^22]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 2741).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
-[^30]: Introduite par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2241).
-[^33]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^34]: Introduite par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2241).
-[^35]: RS 172.010.58
-[^36]: Introduit par l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
-[^38]: Abrogé par l’annexe ch. 2 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au le 1er janv. 2016 (RO 2016 4019).
-[^39]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 4 juin 2010 sur les langues, en vigueur depuis le 1er juil. 2010 (RO 2010 2653).
-[^40]: Abrogée par le ch. II 2 de l’O du 27 août 2014, avec effet au 1er oct. 2014 (RO 2014 2987).
-[^41]: Introduite par l’annexe ch. II 3 de l’O du 4 juin 2010 sur les langues, en vigueur depuis le 1er juil. 2010 (RO 2010 2653).
-[^42]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
-[^43]: RS 172.220.111.3
-[^44]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 2741).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
+[^29]: Introduite par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2241).
+[^32]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^33]: Introduite par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2241).
+[^34]: RS 172.010.58
+[^35]: Introduit par l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
+[^37]: Abrogé par l’annexe ch. 2 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au le 1er janv. 2016 (RO 2016 4019).
+[^38]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 4 juin 2010 sur les langues, en vigueur depuis le 1er juil. 2010 (RO 2010 2653).
+[^39]: Abrogée par le ch. II 2 de l’O du 27 août 2014, avec effet au 1er oct. 2014 (RO 2014 2987).
+[^40]: Introduite par l’annexe ch. II 3 de l’O du 4 juin 2010 sur les langues, en vigueur depuis le 1er juil. 2010 (RO 2010 2653).
+[^41]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
+[^42]: RS 172.220.111.3
+[^43]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
-[^49]: RS 653.1
-[^50]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
-[^51]: RS 784.40
-[^52]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 2741).
-[^53]: Nouvelle expression selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 2741). Il a été tenu compte de cette mod. dans tout le texte.
+[^48]: RS 653.1
+[^49]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
+[^50]: RS 784.40
+[^51]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 2741).
+[^52]: Nouvelle expression selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 2741). Il a été tenu compte de cette mod. dans tout le texte.
+[^53]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
 [^54]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4103).
-[^56]: Abrogé par l’annexe ch. 2 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2016 4019).
-[^57]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2016 4019).
-[^58]: RS 172.010.58
-[^59]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
-[^60]: RS 172.010.21
-[^61]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
-[^62]: [RO 2001 100, 2006 4291 IV, 2010 2631 annexe 4. RO 2014 2887 art. 46]. Voir actuellement l’O du 9 déc. 2014 (RS 933.01).
-[^63]: Introduit par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Abrogé par l’annexe ch. 3 de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5893).
-[^64]: Abrogés par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, avec effet au 1er janv. 2018 (RO 2017 5161).
-[^65]: RS 956.1
-[^66]: RS 172.222.1
-[^67]: [RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II 1 5363 annexe ch. 2]
-[^68]: Introduit par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, en vigueur depuis le 1er janv. 2018 (RO 2017 5161).
-[^69]: RO 2017 777
-[^70]: RS 680
-[^71]: Nouvelle teneur selon l’art. 4 de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3503).
-[^72]: Introduit par l’art. 4 de l’O du 28 sept. 2018 sur l’alcool, en vigueur depuis le 1er nov. 2018 (RO 2011 3787).
-[^73]: RO 2017 777
-[^74]: RS 680
-[^75]: Les mod. peuvent être consultées au RO 2010 635.
+[^55]: Abrogé par l’annexe ch. 2 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2016 4019).
+[^56]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2016 4019).
+[^57]: RS 172.010.58
+[^58]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
+[^59]: RS 172.010.21
+[^60]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
+[^61]: [RO 2001 100, 2006 4291 IV, 2010 2631 annexe 4. RO 2014 2887 art. 46]. Voir actuellement l’O du 9 déc. 2014 (RS 933.01).
+[^62]: Introduit par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Abrogé par l’annexe ch. 3 de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5893).
+[^63]: Abrogés par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, avec effet au 1er janv. 2018 (RO 2017 5161).
+[^64]: RS 956.1
+[^65]: RS 172.222.1
+[^66]: [RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II 1 5363 annexe ch. 2]
+[^67]: Introduit par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, en vigueur depuis le 1er janv. 2018 (RO 2017 5161).
+[^68]: RO 2017 777
+[^69]: RS 680
+[^70]: Nouvelle teneur selon l’art. 4 de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3503).
+[^71]: Introduit par l’art. 4 de l’O du 28 sept. 2018 sur l’alcool, en vigueur depuis le 1er nov. 2018 (RO 2011 3787).
+[^72]: RO 2017 777
+[^73]: RS 680
+[^74]: Les mod. peuvent être consultées au RO 2010 635.
