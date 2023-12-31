@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "651.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224487/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14024"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung
-vom 7. Dezember 1999 (Stand 1. Januar 2023)
+vom 7. Dezember 1999 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -35,7 +35,7 @@ Art. 1
 
 Aufsicht
 
-Das Volkswirtschaftsdepartement übt die Aufsicht über den Vollzug der eidgenössischen und der kantonalen Waldgesetzgebung 3 aus.
+Das Volkswirtschaftsdepartement übt die Aufsicht über den Vollzug der eidgenössischen und der kantonalen Waldgesetzgebung3 aus.
 1
 
 Art. 2
@@ -346,7 +346,7 @@ Durchführung der Veranstaltung ausgearbeitet wird;
 c)* die Veranstaltung bewilligungspflichtig ist und die Eingabe dem Kantonsforstamt weitergeleitet wird.
 3
 
-Kommt keine einvernehmliche Regelung nach Abs. 3 Bst. b dieser Bestimmung zustande, verfügt die zuständige politische Gemeinde Einschränkungen 23.*
+Kommt keine einvernehmliche Regelung nach Abs. 3 Bst. b dieser Bestimmung zustande, verfügt die zuständige politische Gemeinde Einschränkungen23.*
 4
 
 Art. 21
@@ -449,7 +449,7 @@ Art. 25*
 Waldentwicklungsplan
 a) Inhalt27
 
-Der Waldentwicklungsplan orientiert sich an den Waldzielen 28 und legt insbesondere fest:
+Der Waldentwicklungsplan orientiert sich an den Waldzielen28 und legt insbesondere fest:
 a) Waldfunktionen und deren Gewichtung;
 b) Ziele der Waldentwicklung;
 c) Flächen mit besonderer Zielsetzung;
@@ -539,7 +539,7 @@ Waldreservate30
 Das Kantonsforstamt erstellt ein Waldreservate-Konzept.
 
 Gestützt auf die Waldentwicklungspläne werden die Reservate sachgemäss nach
-dem Verfahren für Schutzzonen und Schutzverordnungen 31 ausgeschieden. Zuständige Behörde ist das Kantonsforstamt.
+dem Verfahren für Schutzzonen und Schutzverordnungen31 ausgeschieden. Zuständige Behörde ist das Kantonsforstamt.
 2
 
 Ergänzend zu den planerischen Massnahmen können mit den Waldeigentümern
@@ -595,7 +595,7 @@ Art. 34
 
 Waldschäden34
 
-Die Meldung von Waldschäden, die durch jagdbare Säugetiere verursacht werden, richtet sich nach der Jagdgesetzgebung. 35
+Die Meldung von Waldschäden, die durch jagdbare Säugetiere verursacht werden, richtet sich nach der Jagdgesetzgebung.35
 1
 
 IV. Förderungsmassnahmen und Finanzierung
@@ -603,15 +603,42 @@ Art. 35*
 
 (4.)
 
-Förderung der Holzverwendung36
+Förderung der Holzverwendung und Prüfpflicht36*
 
-Der Kanton fördert bei seinen Tätigkeiten die Verwendung von Holz als Bauund Werkstoff sowie als Energieträger.
+Der Kanton fördert die Verwendung einheimischen Holzes als Bau- und Werkstoff sowie als Energieträger.*
 1
 
-Bei der Planung eigener oder von ihm subventionierter Bauten prüft er Möglichkeiten zur Verwendung einheimischen Holzes. Er berücksichtigt dabei die Richtlinie des Bau- und Umweltdepartementes zur ökologischen Vorbildfunktion der
-öffentlichen Hand bei Bauten.*
+Kanton und Gemeinden prüfen für eigene Bauten und Anlagen die Verwendung
+von nachhaltig produziertem Holz als Bau- und Werkstoff sowie als Energieträger
+bei:*
+a)* Planung;
+b)* Errichtung;
+c)* Erneuerung;
+d)* Erweiterung;
+e)* Betrieb.
 2
 
+Die Prüfung erfolgt auch, wenn sich Kanton oder Gemeinden mit wenigstens 35
+Prozent an den Gesamtkosten einer Baute oder Anlage beteiligen.*
+3
+
+Bei Gebäudekosten von mehr als 5 Mio. Franken wird das Ergebnis der Prüfung
+im Antrag zum Ausgabenbeschluss ausgewiesen.*
+4
+
+33
+34
+35
+36
+
+10
+
+Art. 24 Abs. 3 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 26 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 49 ff. JG, sGS 853.1; Art. 48JV, sGS 853.11.
+Art. 29 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+
+651.11
 Art. 35bis*
 
 Kantonsbeiträge
@@ -621,32 +648,10 @@ Beiträge an Massnahmen nach Art. 30 des Einführungsgesetzes zur eidgenössisch
 a) der forstlichen Planung39 entsprechen;
 b) für die Erreichung der mit dem Bund vereinbarten Ziele und der von der Regierung festgelegten Waldziele40 zweckmässig sind;
 c) den technischen, wirtschaftlichen und ökologischen Anforderungen genügen;
+d) die weiteren Voraussetzungen des Bundesrechts41 und des kantonalen
+Rechts42 erfüllen.
 1
 
-33
-34
-35
-36
-37
-38
-39
-40
-
-10
-
-Art. 24 Abs. 3 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 26 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 49 ff. JG, sGS 853.1; Art. 48JV, sGS 853.11.
-Art. 29 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 30ter EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-sGS 651.1.
-Art. 20 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1, und Art. 25 ff. der V zum
-EG zur eidgenössischen Waldgesetzgebung, sGS 651.11.
-Art. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-
-651.11
-d) die weiteren Voraussetzungen des Bundesrechts 41 und des kantonalen
-Rechts42 erfüllen.
 Art. 35ter*
 
 b) Bemessung
@@ -654,11 +659,12 @@ b) Bemessung
 Die Bemessung der Beiträge richtet sich nach der Bedeutung und Wirksamkeit
 der Massnahmen in Bezug auf die festgelegten Ziele. Die Beiträge einschliesslich
 Bundesanteil betragen höchstens:
-a) 80 Prozent der anrechenbaren Kosten bei Massnahmen nach
-Art. 30 Abs. 1 Bst. a und c des Einführungsgesetzes zur eidgenössischen
+a)* 80 Prozent der anrechenbaren Kosten bei Massnahmen nach
+Art. 30 Abs. 1 Bst. c, e und f des Einführungsgesetzes zur eidgenössischen
 Waldgesetzgebung vom 29. November 1998;43
-b) 100 Prozent der anrechenbaren Kosten bei Massnahmen nach
-Art. 30 Abs. 1 Bst. b des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 1998;44
+b)* 100 Prozent der anrechenbaren Kosten bei Massnahmen nach
+Art. 30 Abs. 1 Bst. a und b des Einführungsgesetzes zur eidgenössischen
+Waldgesetzgebung vom 29. November 1998;44
 c)* 70 Prozent der anrechenbaren Kosten bei Massnahmen nach
 Art. 30 Abs. 1 Bst. d des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 1998;45
 d)* 80 Prozent der anrechenbaren Kosten bei Massnahmen nach Art. 30 Abs. 3
@@ -670,27 +676,22 @@ Art. 35quater* c) Anrechenbare Kosten
 Anrechenbar sind die für die Massnahme notwendigen Kosten, abzüglich allfälliger Erlöse.
 1
 
-Art. 36*
-
-Kantonsbeiträge an Verbesserungen der Bewirtschaftungsbedingungen47
-
-Ein Betrieb der Waldwirtschaft weist eine hinreichende Betriebsgrösse nach Art.
-30bis des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 199848 auf, wenn er:
-a) wenigstens 800 Hektaren eigene oder fremde Waldfläche zur Bewirtschaftung
-hat;
-b) eine durchschnittliche jährliche Nutzung von wenigstens 6000 Kubikmetern
-aufweist.
-1
-
+37
+38
+39
+40
 41
 42
 43
 44
 45
 46
-47
-48
 
+Art. 30ter EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+sGS 651.1.
+Art. 20 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1, und Art. 25 ff. der V zum
+EG zur eidgenössischen Waldgesetzgebung, sGS 651.11.
+Art. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 SR 921.
 Vgl. auch Art. 30bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1, und Art. 36 der V
 zum EG zur eidgenössischen Waldgesetzgebung, sGS 651.11.
@@ -698,42 +699,44 @@ sGS 651.1.
 sGS 651.1.
 sGS 651.1.
 sGS 651.1.
-Art. 30bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-sGS 651.1.
 
 11
 
 651.11
+Art. 36*
+
+…
+
 Art. 36bis*
 
-Kosten der Waldregion aufgrund des Leistungsauftrags49
-a) Kostenschlüssel50
+Kosten der Waldregion aufgrund des Leistungsauftrags47
+a) Kostenschlüssel48
 
 Die Waldfläche bemisst sich nach der Gesamtwaldfläche gemäss kantonaler
-Forststatistik, die Einwohnerzahl nach der ständigen Einwohnerzahl. 52
-1 51
+Forststatistik, die Einwohnerzahl nach der ständigen Einwohnerzahl.50
+1 49
 
 Art. 36ter*
 
-b) Veranlagung und Bezug der Waldeigentümeranteile5354
+b) Veranlagung und Bezug der Waldeigentümeranteile5152
 
 Das Kantonsforstamt teilt der politischen Gemeinde den für Veranlagung und
 Bezug der Kostenanteile der Waldeigentümer nötigen Beitragssatz mit.
 1
 
 Art. 36quater* Weitere Kosten der Waldregion
-a) Kostenteiler55
+a) Kostenteiler53
 Die politischen Gemeinden und die Waldeigentümer der Waldregion regeln die
 Deckung des Fehlbetrags nach Art. 34quinquies Abs. 3 des Einführungsgesetzes zur
-eidgenössischen Waldgesetzgebung vom 29. November 199856 durch Vereinbarung.
+eidgenössischen Waldgesetzgebung vom 29. November 199854 durch Vereinbarung.
 1
 
 2
 
 Kommt keine Vereinbarung zustande, verfügt der Waldrat.
 
-Art. 36quinquies* b) Verfahren57
-Der Waldrat bezieht bei der politischen Gemeinde den ganzen auf ihr Gemeindegebiet entfallenden Anteil am Fehlbetrag. Die Verfügung ist bei der Verwaltungsrekurskommission anfechtbar.58
+Art. 36quinquies* b) Verfahren55
+Der Waldrat bezieht bei der politischen Gemeinde den ganzen auf ihr Gemeindegebiet entfallenden Anteil am Fehlbetrag. Die Verfügung ist bei der Verwaltungsrekurskommission anfechtbar.56
 1
 
 Die politische Gemeinde kann den auf die Waldeigentümer entfallenden Anteil
@@ -743,10 +746,12 @@ am Fehlbetrag mit der Grundsteuer beziehen.
 Art. 37
 1
 
-Kostentragung durch Dritte59
+Kostentragung durch Dritte57
 
 Das Kantonsforstamt führt das Kostenverlegungsverfahren durch.
 
+47
+48
 49
 50
 51
@@ -756,8 +761,6 @@ Das Kantonsforstamt führt das Kostenverlegungsverfahren durch.
 55
 56
 57
-58
-59
 
 12
 
@@ -776,17 +779,17 @@ Art. 35 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 
 651.11
 Das Verfahren richtet sich nach den Vorschriften des Strassengesetzes vom 12.
-Juni 1988.60
+Juni 1988.58
 2
 
 Der Kostenverlegungsentscheid kann bei der Verwaltungsrekurskommission
-angefochten werden.61
+angefochten werden.59
 3
 
 Art. 38
 
 Forstreserve
-a) Verminderung und Erhöhung des Waldvermögens62
+a) Verminderung und Erhöhung des Waldvermögens60
 
 Als Verminderungen des Waldvermögens gelten insbesondere:
 a) Übernutzung;
@@ -827,14 +830,14 @@ Das Kantonsforstamt überwacht die Einlagen und bewilligt die Entnahmen.
 V. Schlussbestimmungen
 Art. 41
 
+58
+59
 60
 61
-62
-63
 
 (5.)
 
-63
+61
 
 Art. 77 ff. StrG, sGS 732.1.
 Art. 41 lit. g VRP, sGS 951.1.
@@ -846,13 +849,13 @@ Art. 38 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 651.11
 Art. 42
 
-64
+62
 
 Art. 43
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Forstgesetz vom 17. August 197165 wird aufgehoben.
+Die Vollzugsverordnung zum Forstgesetz vom 17. August 197163 wird aufgehoben.
 1
 
 Art. 44
@@ -869,8 +872,8 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Januar 2000 angewendet.
 
-64
-65
+62
+63
 
 14
 
@@ -1102,12 +1105,25 @@ Art. 25
 Art. 27
 Art. 33
 Art. 35
+Art. 35
+Art. 35, Abs. 1
 Art. 35, Abs. 2
+Art. 35, Abs. 2
+Art. 35, Abs. 2, a)
+Art. 35, Abs. 2, b)
+Art. 35, Abs. 2, c)
+Art. 35, Abs. 2, d)
+Art. 35, Abs. 2, e)
+Art. 35, Abs. 3
+Art. 35, Abs. 4
 Art. 35bis
 Art. 35ter
+Art. 35ter, Abs. 1, a)
+Art. 35ter, Abs. 1, b)
 Art. 35ter, Abs. 1, c)
 Art. 35ter, Abs. 1, d)
 Art. 35quater
+Art. 36
 Art. 36
 Art. 36bis
 Art. 36ter
@@ -1123,13 +1139,26 @@ geändert
 geändert
 geändert
 geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
-geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1144,17 +1173,7 @@ nGS-Fundstelle
 41–81
 41–81
 41–81
-2021-066
-43–24
-43–24
-2015-064
-2015-064
-43–24
-41–81
-41–81
-41–81
-41–81
-41–81
+2023-077
 
 Erlassdatum
 11.01.2022
@@ -1165,17 +1184,7 @@ Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
-29.06.2021
-11.12.2007
-11.12.2007
-19.05.2015
-19.05.2015
-11.12.2007
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
+05.12.2023
 
 Vollzugsbeginn
 01.05.2022
@@ -1186,13 +1195,75 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2024
+
+2023-077
+2021-066
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+43–24
+43–24
+2023-077
+2023-077
+2015-064
+2015-064
+43–24
+41–81
+2023-077
+41–81
+41–81
+41–81
+41–81
+
+05.12.2023
+29.06.2021
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+11.12.2007
+11.12.2007
+05.12.2023
+05.12.2023
+19.05.2015
+19.05.2015
+11.12.2007
+07.11.2006
+05.12.2023
+07.11.2006
+07.11.2006
+07.11.2006
+07.11.2006
+
+01.01.2024
 01.10.2021
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 keine Angabe
 keine Angabe
+01.01.2024
+01.01.2024
 01.04.2016
 01.04.2016
 keine Angabe
 keine Angabe
+01.01.2024
 01.01.2009
 01.01.2009
 01.01.2009
@@ -1205,20 +1276,6 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 35-10
@@ -1227,20 +1284,6 @@ nGS-Fundstelle
 41–81
 41–81
 41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-43–24
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1250,6 +1293,27 @@ Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
+
+16
+
+Vollzugsbeginn
+01.01.2000
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Erlass
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+
+651.11
+Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
@@ -1264,55 +1328,6 @@ Erlassdatum
 07.11.2006
 07.11.2006
 11.12.2007
-
-16
-
-Vollzugsbeginn
-01.01.2000
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 20
-Art. 22
-Art. 25
-Art. 27
-Art. 33
-Art. 35
-Art. 36
-Art. 36bis
-Art. 36ter
-Art. 36quater
-Art. 36quinquies
-Art. 35bis
-
-651.11
-Erlassdatum
 11.12.2007
 11.12.2007
 19.05.2015
@@ -1342,18 +1357,22 @@ Erlassdatum
 11.01.2022
 11.01.2022
 11.01.2022
-11.01.2022
-11.01.2022
-11.01.2022
-11.01.2022
-11.01.2022
-11.01.2022
-11.01.2022
-11.01.2022
-11.01.2022
-06.12.2022
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+keine Angabe
 keine Angabe
 keine Angabe
 01.04.2016
@@ -1383,18 +1402,22 @@ keine Angabe
 01.05.2022
 01.05.2022
 01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.01.2023
 
 Bestimmung
+Art. 10
+Art. 11
+Art. 20
+Art. 22
+Art. 25
+Art. 27
+Art. 33
+Art. 35
+Art. 36
+Art. 36bis
+Art. 36ter
+Art. 36quater
+Art. 36quinquies
+Art. 35bis
 Art. 35ter
 Art. 35quater
 Art. 35ter, Abs. 1, c)
@@ -1424,18 +1447,22 @@ Art. 21, Abs. 1, a), 2.
 Art. 21, Abs. 1, b)
 Art. 21, Abs. 1, c)
 Art. 21, Abs. 1, d)
-Art. 21, Abs. 1, e)
-Art. 21, Abs. 1, f)
-Art. 21, Abs. 1, g)
-Art. 21, Abs. 1, h)
-Art. 21, Abs. 2
-Art. 22, Abs. 2
-Art. 22, Abs. 3
-Art. 23, Abs. 1
-Art. 23, Abs. 3
-Art. 5, Abs. 1, e)
 
 Änderungstyp
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1464,19 +1491,23 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+43–24
 43–24
 43–24
 2015-064
@@ -1506,6 +1537,116 @@ nGS-Fundstelle
 2022-004
 2022-004
 2022-004
+
+17
+
+651.11
+Erlassdatum
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+06.12.2022
+05.12.2023
+
+Vollzugsbeginn
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.01.2023
+01.01.2024
+
+Bestimmung
+Art. 21, Abs. 1, e)
+Art. 21, Abs. 1, f)
+Art. 21, Abs. 1, g)
+Art. 21, Abs. 1, h)
+Art. 21, Abs. 2
+Art. 22, Abs. 2
+Art. 22, Abs. 3
+Art. 23, Abs. 1
+Art. 23, Abs. 3
+Art. 5, Abs. 1, e)
+Art. 35
+
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Art. 35, Abs. 1
+Art. 35, Abs. 2
+Art. 35, Abs. 2, a)
+Art. 35, Abs. 2, b)
+Art. 35, Abs. 2, c)
+Art. 35, Abs. 2, d)
+Art. 35, Abs. 2, e)
+Art. 35, Abs. 3
+Art. 35, Abs. 4
+Art. 35ter, Abs. 1, a)
+Art. 35ter, Abs. 1, b)
+Art. 36
+
+18
+
+Änderungstyp
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
 2022-004
 2022-004
 2022-004
@@ -1516,8 +1657,19 @@ nGS-Fundstelle
 2022-004
 2022-004
 2022-061
-
-17
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
+2023-077
 
 651.11
 Anhang
