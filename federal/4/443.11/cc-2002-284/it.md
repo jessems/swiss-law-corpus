@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/284"
 title: "Ordinanza del 3 luglio 2002 sulla cinematografia (OCin)"
 short: "OCin"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/284/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2002-284-20160101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/284/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2002-284-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla cinematografia
 
 (OCin)
 
-del 3 luglio 2002 (Stato 1° gennaio 2016)
+del 3 luglio 2002 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -33,7 +33,7 @@ La presente ordinanza disciplina:
 - a. la valutazione della pluralità dell’offerta dei film proiettati in pubblico nelle diverse regioni cinematografiche della Svizzera;
 - b. l’introduzione di una tassa di promozione;
 - c.[^3] l’obbligo di registrazione per le imprese di distribuzione e proiezione;
-- d.[^4] l’obbligo di notifica per le imprese di produzione, distribuzione e proiezione nonché per le imprese che commercializzano film al di fuori dei cinema;
+- d.[^4] l’obbligo di notifica per le imprese di distribuzione e proiezione;
 - e.[^5] gli organi esecutivi della promozione cinematografica.
 
 ###### Art. 2[^6] Definizioni
@@ -53,11 +53,11 @@ Nella presente ordinanza s’intende per:
 
 ###### Art. 3 Valutazioni
 
-<sup>1</sup> L’Ufficio federale della cultura (UFC[^7]) procede annualmente a valutare la pluralità dell’offerta nelle singole regioni cinematografiche.
+<sup>1</sup> L’Ufficio federale della cultura (UFC) valuta periodicamente la pluralità dell’offerta nelle singole regioni cinematografiche.[^7]
 
-<sup>2</sup> Qualora sia fondato supporre che fatti particolari riducano la pluralità dell’offerta in una data regione cinematografica, l’UFC procede a una valutazione intermedia.
+<sup>2</sup> Qualora sia fondato supporre che fatti particolari riducano la pluralità dell’offerta in una data regione cinematografica, l’UFC[^8] procede a una valutazione intermedia.
 
-<sup>3</sup> L’UFC procede a inoltre a una valutazione intermedia qualora le imprese di distribuzione o di proiezione di una regione cinematografica o l’associazione responsabile di un accordo di cui all’articolo 17 capoverso 2 della LCin[^8] ne facciano richiesta.
+<sup>3</sup> L’UFC procede a inoltre a una valutazione intermedia qualora le imprese di distribuzione o di proiezione di una regione cinematografica o l’associazione responsabile di un accordo di cui all’articolo 17 capoverso 2 della LCin[^9] ne facciano richiesta.
 
 ###### Art. 4 Consultazioni per le valutazioni
 
@@ -70,7 +70,7 @@ L’UFC offre la possibilità di prendere posizione in merito alle valutazioni a
 - c. alle associazioni svizzere delle imprese di distribuzione e di proiezione;
 - d. a importanti organizzazioni professionali e culturali della cinematografia.
 
-<sup>2</sup> Il termine per la presa di posizione è di 90 giorni nel caso della valutazione annuale, di 60 nel caso di una valutazione intermedia ai sensi dell’articolo 3 capoversi 2 e 3.
+<sup>2</sup> Il termine per la presa di posizione è di 90 giorni nel caso della valutazione periodica e di 60 giorni nel caso di una valutazione intermedia ai sensi dell’articolo 3 capoversi 2 e 3.[^10]
 
 ###### Art. 5 Invito a ripristinare la pluralità dell’offerta
 
@@ -82,7 +82,7 @@ L’UFC offre la possibilità di prendere posizione in merito alle valutazioni a
 
 ###### Art. 6 Mandato per l’introduzione della tassa
 
-<sup>1</sup> Qualora la valutazione successiva indichi che la pluralità dell’offerta nella regione cinematografica interessata non è migliorata in modo decisivo, l’UFC può chiedere al Dipartimento federale dell’interno (DFI[^9]) l’introduzione di una tassa. Nella domanda l’UFC precisa l’ammontare della tassa e la prevista destinazione dei proventi conformemente all’articolo 21 capoverso 3 della LCin.
+<sup>1</sup> Qualora la valutazione successiva indichi che la pluralità dell’offerta nella regione cinematografica interessata non è migliorata in modo decisivo, l’UFC può chiedere al Dipartimento federale dell’interno (DFI[^11]) l’introduzione di una tassa. Nella domanda l’UFC precisa l’ammontare della tassa e la prevista destinazione dei proventi conformemente all’articolo 21 capoverso 3 della LCin.
 
 <sup>2</sup> Prima di decidere il DFI consulta le cerchie interessate e la Commissione federale della cinematografia. Il termine della consultazione è di 60 giorni.
 
@@ -132,42 +132,51 @@ Le imprese di distribuzione e di proiezione si impegnano a sostenere la pluralit
 
 ## Sezione 1: Obbligo di registrazione
 
-###### Art. 14
+###### Art. 14[^12] Registro
 
-<sup>1</sup> L’UFC tiene il registro pubblico conformemente all’articolo 23 della LCin.
+L’UFC tiene il registro pubblico di cui all’articolo 23 LCin.
 
-<sup>2</sup> Le imprese di distribuzione e di proiezione soggette all’obbligo di registrazione si annunciano spontaneamente all’UFC.
+###### Art. 14a[^13] Registrazione
 
-<sup>3</sup> Nell’annuncio figurano nome, scopo aziendale e sede dell’impresa.
+<sup>1</sup> Le imprese di distribuzione e di proiezione soggette all’obbligo di registrazione sono tenute a notificarsi spontaneamente all’UFC.
 
-<sup>4</sup> Le imprese di proiezione comunicano inoltre nome e numero degli schermi in esercizio e, se l’impresa è una persona giuridica, i membri della sua direzione.
+<sup>2</sup> Nella notifica indicano nome, indirizzo, scopo aziendale, sede e numero d’identificazione dell’impresa e, per le persone giuridiche, i membri del comitato direttivo.
 
-<sup>5</sup> Ogni cambiamento concernente i dati secondo i capoversi 3 e 4 dev’essere comunicato spontaneamente all’UFC entro 30 giorni.
+<sup>3</sup> Le imprese di proiezione comunicano inoltre nome e numero degli schermi in esercizio.
+
+<sup>4</sup> Ogni cambiamento concernente i dati di cui ai capoversi 2 e 3 dev’essere notificato spontaneamente all’UFC entro 30 giorni.
+
+###### Art. 14b[^14] Comunicazione degli obblighi delle imprese registrate
+
+<sup>1</sup> Una volta effettuata la registrazione, l’UFC verifica a quali obblighi legali è soggetta l’impresa e glieli comunica.
+
+<sup>2</sup> Se un’impresa non è d’accordo, l’UFC emana una decisione impugnabile.
 
 ## Sezione 2: Obbligo di notifica
 
-###### Art. 15 Obbligo di notifica per le imprese di produzione sostenute<br>e per le imprese di distribuzione
+###### Art. 15[^15] Obbligo di notifica per le imprese di distribuzione
 
 <sup>1</sup>
 
-Per ogni film proiettato in un cinema registrato, le imprese di produzione sostenute e le imprese di distribuzione notificano:[^10]
+Per ogni film proiettato in un cinema registrato, le imprese di distribuzione notificano:
 
-- a. il titolo originale, il titolo nelle lingue ufficiali della Svizzera e i numeri SUISA o ISAN;
-- b.
+- a. il titolo originale e il titolo nelle lingue ufficiali della Svizzera;
+- b. i numeri SUISA e ISAN;
+- c.
   i principali responsabili della parte creativa e della realizzazione, segnatamente:
   - 1. il regista,
-  - 2. lo sceneggiatore,
-  - 3. il produttore e i coproduttori,
-  - 4. gli interpreti principali,
-  - 5. il compositore della musica originale;
-- c. il genere di film;
-- d. il Paese produttore, i Paesi coproduttori e la lingua originale;
-- e. l’anno di produzione e la data della prima visione svizzera;
-- f. la durata (in minuti), il colore, il formato, le condizioni di proiezione, il sistema sonoro e le versioni linguistiche delle copie importate;
-- g. il titolare dei diritti d’autore;
-- h. il numero di ingressi realizzati annualmente in Svizzera.
+  - 2. il produttore e i coproduttori,
+  - 3. gli interpreti principali;
+- d. il genere di film;
+- e. il Paese produttore, i Paesi coproduttori e il Paese con la maggiore quota di finanziamento;
+- f. la lingua originale;
+- g. l’anno di realizzazione;
+- h. la data della prima visione svizzera;
+- i. la durata in minuti, il colore, il formato, le condizioni di proiezione, il sistema sonoro e le versioni linguistiche delle copie importate;
+- j. il titolare dei diritti di proiezione;
+- k. il numero di ingressi realizzati annualmente in Svizzera.
 
-<sup>2</sup> La lettera b numeri 2, 3 e 5 si applica esclusivamente ai film svizzeri e alle coproduzioni svizzere con l’estero.
+<sup>2</sup> Il capoverso 1 lettera c numero 2 si applica esclusivamente ai film svizzeri e alle coproduzioni svizzere con l’estero.
 
 ###### Art. 16 Obbligo di notifica per le imprese di proiezione
 
@@ -178,53 +187,25 @@ Le imprese di proiezione notificano settimanalmente:
 - c. gli schermi in esercizio;
 - d. il numero delle proiezioni.
 
-###### Art. 16a[^11] Obbligo di notifica per le imprese che commercializzano film al di fuori dei cinema
+###### Art. 16a[^16]
 
-<sup>1</sup>
+# Capitolo 4: Organi esecutivi[^17]
 
-Le imprese svizzere ed estere che vendono in Svizzera film su supporti audiovisivi o li offrono attraverso servizi a richiesta o di abbonamento elettronici, nonché i titolari dei rispettivi diritti di commercializzazione notificano annualmente per ogni film di durata superiore a 60 minuti:
+###### Art. 17 Rilevazione di dati e statistica[^18]
 
-- a. il titolo originale, i titoli nelle lingue ufficiali della Svizzera e i numeri ISAN;
-- b.
-  i principali responsabili della parte creativa e della realizzazione, segnatamente:
-  - 1. il regista,
-  - 2. lo sceneggiatore,
-  - 3. il produttore e il coproduttore;
-- c. il genere di film;
-- d. il Paese produttore e i Paesi coproduttori;
-- e. le versioni linguistiche in cui il film è disponibile;
-- f. l’anno di produzione;
-- g. la data di inizio della commercializzazione per ogni tipo di utilizzazione;
-- h. la durata (in minuti);
-- i. il titolare dei diritti di commercializzazione per la Svizzera.
+<sup>1</sup> La rilevazione dei dati conformemente all’articolo 24 LCin e agli articoli 15 e 16 della presente ordinanza è di competenza dell’Ufficio federale di statistica.[^19]
 
-<sup>2</sup> Il capoverso 1 lettera b numeri 2 e 3 si applica esclusivamente ai film svizzeri e alle coproduzioni svizzere con l’estero.
+<sup>2</sup> L’Ufficio federale di statistica può affidare la raccolta dei dati a un’organizzazione privata. Quest’ultima è soggetta all’obbligo di notifica nei confronti dell’Ufficio federale di statistica. Un contratto di diritto pubblico disciplina i diritti e i doveri dell’organizzazione privata.[^20]
 
-<sup>3</sup> Per la vendita di supporti audiovisivi va notificato anche il numero di supporti venduti annualmente per ogni film.
-
-<sup>4</sup> Per la vendita attraverso servizi a richiesta o di abbonamento elettronici va notificato anche il numero di visionamenti pagati per ogni film.
-
-<sup>5</sup> Le imprese devono annunciarsi all’UFC prima della prima notifica dei dati.
-
-# Capitolo 4: Organi esecutivi[^12]
-
-###### Art. 17 Rilevazione di dati e statistica[^13]
-
-<sup>1</sup> Il DFI designa l’organo incaricato di raccogliere i dati conformemente all’articolo 24 LCin e agli articoli 15–16*a* della presente ordinanza. La raccolta è di competenza dell’Ufficio federale di statistica.[^14]
-
-<sup>2</sup> L’Ufficio federale di statistica può affidare la raccolta dei dati a un’organizzazione privata. Quest’ultima è soggetta all’obbligo di notifica nei confronti dell’Ufficio federale di statistica. Un contratto di diritto pubblico disciplina i diritti e i doveri dell’organizzazione privata.[^15]
-
-<sup>3</sup> L’Ufficio federale di statistica analizza all’attenzione dell’UFC i dati pertinenti per la valutazione della pluralità dell’offerta. Esso può comunicare questi dati all’UFC in forma non anonima mediante una procedura di richiamo.
+<sup>3</sup> L’Ufficio federale di statistica raccoglie i dati pertinenti per la valutazione della pluralità dell’offerta e li trasmette in forma anonima all’UFC.[^21]
 
 <sup>4</sup> Le divergenze tra i dati forniti dalle imprese di distribuzione e quelli comunicati dalle imprese di proiezione sono appianate a intervalli regolari presso l’organo incaricato della raccolta dei dati.
 
-###### Art. 18[^16] Composizione della Commissione federale della cinematografia
+###### Art. 18[^22] Composizione della Commissione federale della cinematografia
 
-<sup>1</sup> La Commissione federale della cinematografia si compone di esperti dei settori della creazione cinematografica, della diffusione di film, della formazione continua, dell’archiviazione e della cultura cinematografica.
+La Commissione federale della cinematografia si compone di esperti del settore audiovisivo, segnatamente dei settori della creazione cinematografica, della diffusione di film, del diritto cinematografico, delle nuove tecnologie, della cultura cinematografica e del mercato cinematografico.
 
-<sup>2</sup> Le autorità culturali dei Cantoni vi hanno un rappresentante
-
-###### Art. 18a[^17] Delega di compiti esecutivi a privati
+###### Art. 18a[^23] Delega di compiti esecutivi a privati
 
 Il DFI può delegare singoli compiti esecutivi della promozione cinematografica a organizzazioni private.
 
@@ -232,11 +213,11 @@ Il DFI può delegare singoli compiti esecutivi della promozione cinematografica 
 
 ###### Art. 19 Abrogazione del diritto vigente
 
-L’ordinanza del 24 giugno 1992[^18] sulla cinematografia e l’ordinanza del 25 novembre 1992[^19] concernente le tasse sulle autorizzazioni di distribuzione di film sono abrogate.
+L’ordinanza del 24 giugno 1992[^24] sulla cinematografia e l’ordinanza del 25 novembre 1992[^25] concernente le tasse sulle autorizzazioni di distribuzione di film sono abrogate.
 
 ###### Art. 20 Modifica del diritto vigente
 
-...[^20]
+...[^26]
 
 ###### Art. 21 Disposizioni transitorie
 
@@ -244,9 +225,15 @@ L’ordinanza del 24 giugno 1992[^18] sulla cinematografia e l’ordinanza del 2
 
 <sup>2</sup> L’obbligo di notifica conformemente agli articoli 15 e 16 vale per tutti i film prodotti, distribuiti o proiettati dal 1° gennaio 2002.
 
-###### Art. 21a[^21] Disposizione transitoria della modifica del 25 novembre 2015
+###### Art. 21a[^27] Disposizione transitoria della modifica del 25 novembre 2015
 
-L’obbligo di notifica di cui all’articolo 16*a* si applica a tutti i film venduti o visionati dal 1° gennaio 2017.
+L’obbligo di notifica di cui all’articolo 16a si applica a tutti i film venduti o visionati dal 1° gennaio 2017.
+
+###### Art. 21b[^28] Disposizione transitoria della modifica del 6 settembre 2023
+
+<sup>1</sup> Le imprese già registrate devono notificare gli ulteriori dati necessari secondo l’articolo 14*a* capoverso 2 a seguito della modifica del 6 settembre 2023 entro 90 giorni dall’entrata in vigore di tale modifica.
+
+<sup>2</sup> Per i film commercializzati fino al 31 dicembre 2023, l’obbligo di notifica per le imprese che commercializzano film al di fuori dei cinema è retto dal diritto previgente.
 
 ###### Art. 22 Entrata in vigore
 
@@ -255,21 +242,28 @@ La presente ordinanza entra in vigore il 1° agosto 2002.
 [^1]: RS 443.1
 [^2]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
 [^3]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^4]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
+[^4]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
 [^5]: Introdotta dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
 [^6]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^7]: Nuova espr. giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
 [^8]: Nuova espr. giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639). Di detta mod. é tenuto conto in tutto il presente testo.
 [^9]: Nuova espr. giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639). Di detta mod. é tenuto conto in tutto il presente testo.
-[^10]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^11]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^12]: Originario avanti art. 18. Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^13]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^14]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^15]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^16]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^17]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
-[^18]: [RU 1992 1554, 1993 2001, 1996 2243 n. I 25 3262]
-[^19]: [RU 1992 2487]
-[^20]: La mod. può essere consultata alla RU 2002 1915.
-[^21]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
+[^10]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
+[^11]: Nuova espr. giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639). Di detta mod. é tenuto conto in tutto il presente testo.
+[^12]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
+[^13]: Introdotto dal n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
+[^14]: Introdotto dal n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
+[^15]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
+[^16]: Introdotto dal n. I dell’O del 25 nov. 2015 (RU 2015 5639). Abrogato dal n. I dell’O del 6 set. 2023, con effetto dal 1° gen. 2024 (RU 2023 532).
+[^17]: Originario avanti art. 18. Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
+[^18]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
+[^19]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
+[^20]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
+[^21]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
+[^22]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).
+[^23]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
+[^24]: [RU 1992 1554; 1993 2001; 1996 2243 n. I 25, 3262]
+[^25]: [RU 1992 2487]
+[^26]: La mod. può essere consultata alla RU 2002 1915.
+[^27]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5639).
+[^28]: Introdotto dal n. I dell’O del 6 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 532).

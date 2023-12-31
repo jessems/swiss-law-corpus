@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/284"
 title: "Ordonnance du 3 juillet 2002 sur le cinéma (OCin)"
 short: "OCin"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/284/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-284-20160101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/284/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-284-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le cinéma
 
 (OCin)
 
-du 3 juillet 2002 (Etat le 1<sup>er</sup> janvier 2016)
+du 3 juillet 2002 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -33,7 +33,7 @@ La présente ordonnance règle:
 - a. l’évaluation de la diversité de l’offre de films projetés en public dans les différentes régions cinématographiques de la Suisse;
 - b. l’introduction d’une taxe d’incitation;
 - c.[^3] l’obligation d’enregistrement des entreprises de distribution et de projection;
-- d.[^4] les obligations de communication des entreprises de production, de distribution et de projection ainsi que des entreprises qui exploitent des films en dehors des salles de cinéma;
+- d.[^4] les obligations de communiquer incombant aux entreprises de distribution et de projection;
 - e.[^5] les organes d’exécution de l’encouragement du cinéma.
 
 ###### Art. 2[^6] Définitions
@@ -49,15 +49,15 @@ Dans la présente ordonnance, on entend par:
 
 # Chapitre 2 Mesures visant à promouvoir la diversité de l’offre cinématographique
 
-## Section 1 Evaluation de la diversité de l’offre
+## Section 1 Évaluation de la diversité de l’offre
 
-###### Art. 3 Evaluations
+###### Art. 3 Évaluations
 
-<sup>1</sup> L’Office fédéral de la culture (OFC[^7]) procède annuellement à l’évaluation de la diversité de l’offre dans les diverses régions cinématographiques.
+<sup>1</sup> L’Office fédéral de la culture (OFC) procède périodiquement à l’évaluation de la diversité de l’offre dans les diverses régions cinématographiques.[^7]
 
-<sup>2</sup> Lorsqu’il y a lieu de penser que des faits particuliers réduisent la diversité de l’offre dans une région cinématographique donnée, l’OFC procède à une évaluation intermédiaire.
+<sup>2</sup> Lorsqu’il y a lieu de penser que des faits particuliers réduisent la diversité de l’offre dans une région cinématographique donnée, l’OFC[^8] procède à une évaluation intermédiaire.
 
-<sup>3</sup> L’OFC procède en outre à une évaluation intermédiaire lorsque des entreprises de distribution ou de projection d’une région cinématographique donnée ou des organisations ayant passé un accord au sens de l’art. 17, al. 2, LCin[^8], en font la demande.
+<sup>3</sup> L’OFC procède en outre à une évaluation intermédiaire lorsque des entreprises de distribution ou de projection d’une région cinématographique donnée ou des organisations ayant passé un accord au sens de l’art. 17, al. 2, LCin[^9], en font la demande.
 
 ###### Art. 4 Consultations relatives aux évaluations
 
@@ -70,7 +70,7 @@ L’OFC donne aux représentants suivants de la branche cinématographique la po
 - c. aux associations suisses d’entreprises de distribution et de projection;
 - d. aux organisations professionnelles et culturelles importantes de la branche cinématographique.
 
-<sup>2</sup> Le délai pour la prise de position est de 90 jours dans le cas de l’évaluation annuelle et de 60 jours dans le cas d’une évaluation intermédiaire au sens de l’art. 3, al. 2 et 3.
+<sup>2</sup> Le délai pour la prise de position est de 90 jours dans le cas de l’évaluation périodique et de 60 jours dans le cas d’une évaluation intermédiaire au sens de l’art. 3, al. 2 et 3.[^10]
 
 ###### Art. 5 Invitation à rétablir la diversité de l’offre
 
@@ -82,7 +82,7 @@ L’OFC donne aux représentants suivants de la branche cinématographique la po
 
 ###### Art. 6 Mandat pour l’introduction de la taxe
 
-<sup>1</sup> Lorsque l’évaluation subséquente montre que la diversité de l’offre n’a pas augmenté de façon décisive dans la région cinématographique concernée, l’OFC peut demander au Département fédéral de l’intérieur (DFI[^9]) l’introduction d’une taxe. La demande de l’OFC précise le montant envisagé pour la taxe ainsi que son affectation prévue conformément à l’art. 21, al. 3, LCin.
+<sup>1</sup> Lorsque l’évaluation subséquente montre que la diversité de l’offre n’a pas augmenté de façon décisive dans la région cinématographique concernée, l’OFC peut demander au Département fédéral de l’intérieur (DFI[^11]) l’introduction d’une taxe. La demande de l’OFC précise le montant envisagé pour la taxe ainsi que son affectation prévue conformément à l’art. 21, al. 3, LCin.
 
 <sup>2</sup> Avant de prendre une décision, le DFI consulte les milieux concernés et la Commission fédérale du cinéma. Le délai pour cette consultation est de 60 jours.
 
@@ -132,42 +132,51 @@ Les entreprises de distribution et de projection s’engagent à contribuer à l
 
 ## Section 1 Enregistrement obligatoire
 
-###### Art. 14
+###### Art. 14[^12] Registre
 
-<sup>1</sup> L’OFC tient le registre public prévu à l’art. 23 LCin.
+L’OFC tient le registre public prévu à l’art. 23 LCin.
 
-<sup>2</sup> Les entreprises de distribution et de projection tenues de s’enregistrer doivent s’annoncer spontanément auprès de l’OFC.
+###### Art. 14a[^13] Enregistrement
 
-<sup>3</sup> La déclaration doit porter le nom, le but et le siège de l’entreprise.
+<sup>1</sup> Les entreprises de distribution et de projection soumises à l’enregistrement doivent s’inscrire d’office auprès de l’OFC.
 
-<sup>4</sup> Les entreprises de projection communiquent en outre le nom des écrans en exploitation ainsi que leur nombre et, pour les personnes morales, le nom des membres de la direction de l’entreprise.
+<sup>2</sup> L’inscription doit comporter le nom, l’adresse, le but commercial, le siège et le numéro d’identification des entreprises (IDE) de l’entreprise, ainsi que, pour les personnes morales, les membres de la direction.
 
-<sup>5</sup> Tout changement intervenant dans les données énoncées aux al. 3 et 4 doit être signalé spontanément à l’OFC dans un délai de 30 jours.
+<sup>3</sup> Les entreprises de projection communiquent en outre le nom et le nombre des écrans exploités.
+
+<sup>4</sup> Toute modification des informations visées aux al. 2 et 3 doit être communiquée d’office à l’OFC dans un délai de 30 jours.
+
+###### Art. 14b[^14] Communication des obligations incombant aux entreprises enregistrées
+
+<sup>1</sup> Une fois l’enregistrement effectué, l’OFC examine les obligations légales auxquelles l’entreprise est soumise et en informe celle-ci.
+
+<sup>2</sup> Si l’entreprise conteste ces obligations, l’OFC rend une décision susceptible de recours.
 
 ## Section 2 Obligations de communiquer
 
-###### Art. 15 Obligation de communiquer pour les entreprises de production<br>soutenues et pour les entreprises de distribution
+###### Art. 15[^15] Obligation de communiquer incombant aux entreprises de distribution
 
 <sup>1</sup>
 
-Pour chaque film projeté dans une salle de cinéma enregistrée, les entreprises de production soutenues et les entreprises de distribution communiquent:[^10]
+Pour chaque film projeté dans une salle de cinéma enregistrée, les entreprises de distribution communiquent:
 
-- a. le titre original, les titres utilisés dans les langues officielles de la Suisse ainsi que les numéros SUISA ou ISAN;
-- b.
+- a. le titre original et les titres utilisés dans les langues officielles de la Suisse;
+- b. les numéros SUISA ou ISAN;
+- c.
   les principaux responsables de la conception et de la réalisation, notamment:
   - 1. le réalisateur,
-  - 2. le scénariste,
-  - 3. le producteur et les coproducteurs,
-  - 4. les acteurs principaux,
-  - 5. le compositeur de la musique originale;
-- c. le genre auquel appartient le film;
-- d. le pays producteur, les pays coproducteurs et la langue originale;
-- e. l’année de réalisation et la date de la première projection en Suisse;
-- f. la durée (en minutes), la couleur, le format, les conditions de projection, le système de sonorisation et les versions linguistiques des copies importées;
-- g. le titulaire des droits d’auteur;
-- h. le nombre d’entrées en Suisse pour chaque année.
+  - 2. le producteur et les coproducteurs,
+  - 3. les acteurs principaux;
+- d. le genre auquel le film appartient;
+- e. le pays producteur, les pays coproducteurs et le pays qui fournit la majeure partie du de financement;
+- f. la langue originale;
+- g. l’année de réalisation;
+- h. la date de la première projection en Suisse;
+- i. la durée (en minutes), la couleur, le format, les conditions de projection, le système de sonorisation et les versions linguistiques des copies importées;
+- j. le titulaire des droits d’auteur;
+- k. le nombre d’entrées en Suisse pour chaque année.
 
-<sup>2</sup> Les ch. 2, 3 et 5 de la let. b ne s’appliquent qu’aux films suisses et aux coproductions helvético-étrangères.
+<sup>2</sup> L’al. 1, let. c, ch. 2, ne s’applique qu’aux films suisses et aux coproductions entre la Suisse et l’étranger.
 
 ###### Art. 16 Obligation de communiquer pour les entreprises de projection
 
@@ -178,53 +187,25 @@ Pour chaque semaine d’exploitation cinématographique, les entreprises de proj
 - c. les écrans en exploitation;
 - d. le nombre de projections.
 
-###### Art. 16a[^11] Obligation de communiquer pour les entreprises qui exploitent <br>les films en dehors des salles de cinéma
+###### Art. 16a[^16]
 
-<sup>1</sup>
+# Chapitre 4 Organes d’exécution[^17]
 
-Les entreprises suisses et étrangères qui vendent des films en Suisse sur des supports physiques ou en fournissent par le biais de services électroniques à la demande ou par abonnement ainsi que les détenteurs des droits d’exploitation correspondants communiquent annuellement les informations suivantes pour chaque film d’une durée supérieure à soixante minutes:
+###### Art. 17 Collecte de données et statistiques[^18]
 
-- a. le titre original, les titres utilisés dans les langues officielles de la Suisse ainsi que les numéros ISAN;
-- b.
-  les noms des principaux responsables de la conception et de la réalisation, notamment ceux:
-  - 1. du réalisateur,
-  - 2. du scénariste,
-  - 3. du producteur et des coproducteurs;
-- c. le genre auquel appartient le film;
-- d. le pays producteur et les pays coproducteurs;
-- e. les versions linguistiques disponibles;
-- f. l’année de réalisation;
-- g. pour tout type d’exploitation : la date de début de l’exploitation;
-- h. la durée (en minutes);
-- i. le détenteur des droits d’exploitation pour la Suisse.
+<sup>1</sup> L’Office fédéral de la statistique est chargé de collecter les données visées aux art. 24 LCin et 15 et 16 de la présente ordonnance.[^19]
 
-<sup>2</sup> L’al. 1, let. b, ch. 2 et 3, ne s’applique qu’aux films suisses et aux coproductions helvético-étrangères.
+<sup>2</sup> L’Office fédéral de la statistique peut confier la collecte des données à une organisation privée. Cette dernière est alors tenue de communiquer les données à l’Office fédéral de la statistique. Un contrat de droit public règle les droits et les devoirs de cette organisation.[^20]
 
-<sup>3</sup> S’agissant de vente de films sur support physique, le nombre de supports vendus par film doit également être communiqué.
-
-<sup>4</sup> S’agissant de vente par le biais de services électroniques à la demande ou par abonnement, le nombre de visionnement payé par titre doit également être communiqué.
-
-<sup>5</sup> Les entreprises doivent s’annoncer auprès de l’OFC avant la première communication.
-
-# Chapitre 4 Organes d’exécution[^12]
-
-###### Art. 17 Collecte de données et statistiques[^13]
-
-<sup>1</sup> Le DFI désigne l’organe chargé de collecter les données visées à l’art. 24 LCin et aux art. 15 à 16*a* de la présente ordonnance. La collecte des données est du ressort de l’Office fédéral de la statistique.[^14]
-
-<sup>2</sup> L’Office fédéral de la statistique peut confier la collecte des données à une organisation privée. Cette dernière est alors tenue de communiquer les données à l’Office fédéral de la statistique. Un contrat de droit public règle les droits et les devoirs de cette organisation.[^15]
-
-<sup>3</sup> L’Office fédéral de la statistique procède, à l’intention de l’OFC, à l’analyse des données pertinentes pour l’évaluation de la diversité de l’offre. Il peut communiquer ces données à l’OFC sous une forme non anonyme par le biais d’une procédure d’appel.
+<sup>3</sup> L’Office fédéral de la statistique rassemble les données déterminantes pour l’évaluation de la diversité de l’offre et les transmet à l’OFC sous une forme non anonymisée.[^21]
 
 <sup>4</sup> Les divergences entre les données fournies par les entreprises de distribution et celles fournies par les entreprises de projection doivent être ajustées à intervalles réguliers auprès de l’organe chargé de collecter les données.
 
-###### Art. 18[^16] Composition de la Commission fédérale du cinéma
+###### Art. 18[^22] Composition de la Commission fédérale du cinéma
 
-<sup>1</sup> La Commission fédérale du cinéma réunit des spécialistes issus des domaines de la création cinématographique, de la diffusion de films, de la formation continue, de l’archivage et de la culture cinématographique.
+La Commission fédérale du cinéma réunit des spécialistes issus du secteur de l’audiovisuel, en particulier des domaines de la création cinématographique, de la diffusion de films, du droit du cinéma, des nouvelles technologies, de la culture cinématographique et des marchés cinématographiques.
 
-<sup>2</sup> Les autorités culturelles des cantons ont un représentant dans la Commission fédérale du cinéma.
-
-###### Art. 18a[^17] Délégation de tâches d’exécution à des organisations privées
+###### Art. 18a[^23] Délégation de tâches d’exécution à des organisations privées
 
 Le DFI peut déléguer certaines tâches d’exécution relatives à l’encouragement du cinéma à des organisations privées.
 
@@ -232,11 +213,11 @@ Le DFI peut déléguer certaines tâches d’exécution relatives à l’encoura
 
 ###### Art. 19 Abrogation du droit en vigueur
 
-L’ordonnance du 24 juin 1992 sur le cinéma[^18] et l’ordonnance du 25 novembre 1992 concernant les taxes sur les autorisations de distribution de films[^19] sont abrogées.
+L’ordonnance du 24 juin 1992 sur le cinéma[^24] et l’ordonnance du 25 novembre 1992 concernant les taxes sur les autorisations de distribution de films[^25] sont abrogées.
 
 ###### Art. 20 Modification du droit en vigueur
 
-…[^20]
+…[^26]
 
 ###### Art. 21 Dispositions transitoires
 
@@ -244,9 +225,15 @@ L’ordonnance du 24 juin 1992 sur le cinéma[^18] et l’ordonnance du 25 novem
 
 <sup>2</sup> Les obligations de communiquer prévues aux art. 15 et 16 s’étendent à tous les films produits, distribués ou projetés depuis le 1<sup>er</sup> janvier 2002.
 
-###### Art. 21a[^21] Dispositions transitoires concernant la modification du 25 novembre 2015
+###### Art. 21a[^27] Dispositions transitoires concernant la modification du 25 novembre 2015
 
 L’obligation de communiquer en vertu de l’art. 16*a* s’applique à tous les films vendus ou visionnés à partir du 1<sup>er</sup> janvier 2017.
+
+###### Art. 21b[^28] Dispositions transitoires relatives à la modification du 6 septembre 2023
+
+<sup>1</sup> Les entreprises déjà enregistrées doivent communiquer les informations supplémentaires requises à l’art. 14*a*, al. 2, en vertu de la modification du 6 septembre 2023 dans les 90 jours suivant l’entrée en vigueur de cette modification.
+
+<sup>2</sup> L’obligation de communiquer incombant aux entreprises qui exploitent des films en dehors des salles de cinéma est régie, pour les films qui seront exploités jusqu’au 31 décembre 2023, par l’ancien droit.
 
 ###### Art. 22 Entrée en vigueur
 
@@ -255,21 +242,28 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2002.
 [^1]: RS 443.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
 [^5]: Introduite par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^7]: Nouvelle expression selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639). Il a été tenu compte de cette mod. dans tout le texte.
+[^7]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
 [^8]: Nouvelle expression selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639). Il a été tenu compte de cette mod. dans tout le texte.
 [^9]: Nouvelle expression selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639). Il a été tenu compte de cette mod. dans tout le texte.
-[^10]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^11]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^12]: Anciennement avant l’art. 18. Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^17]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
-[^18]: [RO 1992 1554, 1993 2001, 1996 2243 ch. I 25 3262]
-[^19]: [RO 1992 2487]
-[^20]: La mod. peut être consultée au RO 2002 1915.
-[^21]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
+[^11]: Nouvelle expression selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639). Il a été tenu compte de cette mod. dans tout le texte.
+[^12]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
+[^13]: Introduit par le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
+[^14]: Introduit par le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
+[^16]: Introduit par le ch. I de l’O du 25 nov. 2015 (RO 2015 5639). Abrogé par le ch. I de l’O du 6 sept. 2023, avec effet au 1er janv. 2024 (RO 2023 532).
+[^17]: Anciennement avant l’art. 18. Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
+[^23]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
+[^24]: [RO 1992 1554, 1993 2001, 1996 2243 ch. I 25 3262]
+[^25]: [RO 1992 2487]
+[^26]: La mod. peut être consultée au RO 2002 1915.
+[^27]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5639).
+[^28]: Introduit par le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 532).
