@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221913/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2976"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verwaltungsverfahrensgesetz Basel-Landschaft *
 (VwVG BL)
-Vom 13. Juni 1988 (Stand 1. Januar 2022)
+Vom 13. Juni 1988 (Stand 1. Januar 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 81 Abs. 1 Bst. c der Verfassung des Kantons Basel-Landschaft
 vom 17. Mai 19841),
@@ -153,6 +153,7 @@ Kann die Behörde nicht sofort verfügen, weil das Verfahren voraussichtlich
 längere Zeit dauert, so kann sie vorsorgliche Massnahmen ergreifen, um einen
 bestimmten tatsächlichen oder rechtlichen Zustand für die Dauer des Verfahrens
 zu schaffen oder zu erhalten.
+
 3) SGS 170
 
 * Änderungstabellen am Schluss des Erlasses
@@ -383,7 +384,7 @@ GS 29.677
 
 175
 
-Die Verfahrenskosten werden in der Regel der unterliegenden Partei in ange messenem Ausmass auferlegt.
+Die Verfahrenskosten werden in der Regel der unterliegenden Partei in angemessenem Ausmass auferlegt.
 3
 Keine Verfahrenskosten werden der Vorinstanz bzw. den Behörden gemäss
 § 2 Abs. 3 dieses Gesetzes auferlegt.
@@ -397,7 +398,7 @@ a. * Beschwerden gegen Einspracheentscheide der Sozialhilfebehörden;
 b.
 Beschwerden gegen Verfügungen der Anstellungsbehörden gemäss § 71
 des Gesetzes vom 25. September 19974) über die Arbeitsverhältnisse der
-Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz); 5)
+Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz);5)
 c.
 Beschwerden wegen Verletzung des Stimmrechts;
 d.
@@ -415,21 +416,13 @@ Beschwerden gegen den Neuzuteilungsplan gemäss § 69 Abs. 4 des
 Raumplanungs- und Baugesetzes (RBG) vom 8. Januar 19988);
 h.
 Beschwerden gegen den Perimeter gemäss § 28 Abs. 2 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 19989);
-i.
-Beschwerden gegen Einsprachen gemäss § 29a Abs. 5 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 199810).
+i. * Beschwerden gegen Einsprachen gemäss § 29a Abs. 5 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 199810);
+j. * Beschwerden wegen Verletzung der Rechte von Menschen mit Behinderungen.
 6
 Wenn nichts anderes bestimmt wird, haben mehrere Personen die ihnen
 gemeinsam auferlegten Verfahrenskosten zu gleichen Teilen und in solidarischer Haftung zu tragen. *
 2
 
-§ 21
-Kostenvorschuss
-1
-Das Eintreten auf ein Begehren kann von der Leistung eines angemessenen
-Kostenvorschusses abhängig gemacht werden:
-a.
-wenn das Begehren sich nach summarischer Prüfung als offensichtlich
-unzulässig oder offensichtlich unbegründet erweist,
 4) SGS 150
 5) Berichtigung vom 16. November 2004 (GS 35.313), in Kraft seit 1. Januar 2005.
 6) SGS 400
@@ -446,13 +439,18 @@ GS 29.677
 
 175
 
+§ 21
+Kostenvorschuss
+1
+Das Eintreten auf ein Begehren kann von der Leistung eines angemessenen
+Kostenvorschusses abhängig gemacht werden:
+a.
+wenn das Begehren sich nach summarischer Prüfung als offensichtlich
+unzulässig oder offensichtlich unbegründet erweist,
 b.
-
 wenn das Begehren auf die Durchführung einer Beweismassnahme gerichtet ist,
-wenn das Begehren auf Erlass einer gebührenpflichtigen Verfügung gerichtet ist und die interessierte Partei ihren Wohnsitz im Ausland hat.
-
 c.
-
+wenn das Begehren auf Erlass einer gebührenpflichtigen Verfügung gerichtet ist und die interessierte Partei ihren Wohnsitz im Ausland hat.
 § 22 *
 Parteientschädigung
 1
@@ -482,16 +480,9 @@ auferlegt werden, sofern diese das Verfahren durch eigene Begehren eingeleitet o
 Unentgeltliche Rechtspflege
 1
 Macht eine Partei ihre Bedürftigkeit glaubhaft und erscheint ihr Begehren
-nicht offensichtlich als aussichtslos, so wird sie auf ihr Begehren von der Be zahlung der Verfahrenskosten, der Kosten von Beweismassnahmen sowie der
+nicht offensichtlich als aussichtslos, so wird sie auf ihr Begehren von der Bezahlung der Verfahrenskosten, der Kosten von Beweismassnahmen sowie der
 Parteientschädigung befreit.
-2
-Unter den gleichen Voraussetzungen wird einer Partei der kostenlose Beizug
-einer Anwältin oder eines Anwalts gewährt, sofern dies zur Wahrung ihrer
-Rechte notwendig erscheint.
-§ 24
-Gebührenerhebung
-1
-Die Gebührenerhebung in anderen Erlassen bleibt vorbehalten.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.677
@@ -500,6 +491,16 @@ GS 29.677
 
 175
 
+Unter den gleichen Voraussetzungen wird einer Partei der kostenlose Beizug
+einer Anwältin oder eines Anwalts gewährt, sofern dies zur Wahrung ihrer
+Rechte notwendig erscheint.
+2
+
+§ 24
+Gebührenerhebung
+1
+Die Gebührenerhebung in anderen Erlassen bleibt vorbehalten.
+2
 Ist der Regierungsrat aufgrund der Kantonsverfassung ermächtigt, ausführende Bestimmungen zum Bundesrecht zu erlassen, ist er auch zum Erlass von
 Gebührentarifen zuständig.
 3
@@ -514,7 +515,6 @@ wenn diese unter Würdigung der gesamten Umstände als zu hoch erscheinen. *
 6
 Das Gesuch muss innert 60 Tagen seit Erlass der Verfügung, bei Weiterzug
 innert 30 Tagen seit Rechtskraft der Verfügung gestellt werden. *
-2
 
 3 Erstinstanzliches Verfahren
 § 25
@@ -538,12 +538,6 @@ a.
 Verfügungen, die durch Einsprache anfechtbar sind;
 b.
 Verfügungen, in denen die Behörde den Begehren aller Parteien voll entspricht;
-c.
-dringlichen Verfügungen, sofern keine besonderen Vorschriften den Parteien einen Anspruch auf vorherige Anhörung einräumen;
-d.
-Zwischenverfügungen, die nicht selbständig durch Beschwerde anfechtbar sind.
-3
-In einer Sache mit widerstreitenden Interessen mehrerer Parteien hört die Behörde jede Partei zu allen erheblichen Vorbringen einer Gegenpartei an.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.677
@@ -551,6 +545,14 @@ GS 29.677
 11
 
 175
+
+c.
+
+dringlichen Verfügungen, sofern keine besonderen Vorschriften den Parteien einen Anspruch auf vorherige Anhörung einräumen;
+d.
+Zwischenverfügungen, die nicht selbständig durch Beschwerde anfechtbar sind.
+3
+In einer Sache mit widerstreitenden Interessen mehrerer Parteien hört die Behörde jede Partei zu allen erheblichen Vorbringen einer Gegenpartei an.
 
 4 Beschwerdeverfahren
 4.1 Beschwerdevoraussetzungen
@@ -599,6 +601,14 @@ Verfügungen letztinstanzlicher Gemeindebehörden,
 bis *
 a . Verfügungen letztinstanzlicher Zweckverbandsorgane,
 ater. * Verfügungen letztinstanzlicher Burgerkorporationsorgane
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.677
+
+12
+
+175
+
 b.
 Verfügungen der Bezirksbehörden,
 c.
@@ -611,14 +621,7 @@ f.
 Verfügungen der übrigen Verwaltungsbehörden.
 2
 Unter Vorbehalt von Abs. 3 sind abweichende Vorschriften in anderen Erlassen, welche die Direktionen als Beschwerdeinstanz vorsehen, unbeachtlich.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.677
-
-12
-
-175
-
+3
 Der Regierungsrat kann durch Verordnung seine Entscheidkompetenz für bestimmte Sachgebiete, in denen der Weiterzug an das Kantonsgericht möglich
 ist, an eine Direktion delegieren, sofern diese nicht erstinstanzlich verfügt hat. *
 4
@@ -626,8 +629,6 @@ Untere Beschwerdeinstanzen sind die Schulräte des Kantons und der
 Einwohnergemeinden. Ihre Verfügungen können an den Regierungsrat weitergezogen werden. *
 5
 Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen, die Rekurskommissionen oder Verwaltungsbehörden als besondere Beschwerdeinstanzen oder Gerichte als einzige Beschwerdeinstanz vorsehen. *
-3
-
 § 30 *
 Sprungbeschwerde an das Kantonsgericht
 1
@@ -657,31 +658,30 @@ c.
 Unangemessenheit.
 2
 Mit der Beschwerde gegen eine Vollzugsverfügung kann der Beschwerdeführer nur die Rechtswidrigkeit oder Unangemessenheit des Vollzugs rügen.
-3
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.677
+
+175
+
+13
+
 Die Rüge der Unangemessenheit ist unzulässig, wenn die Angelegenheit in
 den autonomen Bereich einer Gemeinde fällt.
+3
+
 § 33
 Frist und Form
 1
 Die Beschwerde ist innert 10 Tagen seit Eröffnung der Verfügung schriftlich
 bei der Beschwerdeinstanz einzureichen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.677
-
-13
-
-175
-
+2
 Beschwerdeberechtigte Dritte, die der Behörde nicht bekannt sind, haben die
 Beschwerde innert 10 Tagen seit Kenntnis der Verfügung oder Entdeckung
 des durch die Verfügung geregelten Sachverhalts schriftlich bei der Beschwerdeinstanz einzureichen. Nach Ablauf von 6 Monaten seit Eröffnung der Verfügung gegenüber den Parteien kann keine Beschwerde mehr erhoben werden.
 3
 Auf Gesuch der beschwerdeführenden Person kann die verfahrensleitende
 Instanz eine Frist für die nachträgliche Begründung der Beschwerde gewähren. *
-2
-
 § 34 *
 Aufschiebende Wirkung
 1
@@ -710,7 +710,16 @@ a.
 die Abklärung des Sachverhalts und die Abnahme der Beweise;
 b.
 den Erlass verfahrensleitender Verfügungen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.677
+
+14
+
+175
+
 c.
+
 den Entscheid über vorsorgliche Massnahmen sowie über Entzug und
 Wiederherstellung der aufschiebenden Wirkung;
 d.
@@ -719,15 +728,7 @@ e.
 den Erlass von Abschreibungsverfügungen, wenn
 1.
 die Beschwerde zurückgezogen wird;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.677
-
-175
-
-14
 2.
-
 die Verfügung widerrufen wird oder das schutzwürdige Interesse an
 einem Beschwerdeentscheid aus einem anderen Grund dahinfällt.
 2
@@ -857,7 +858,7 @@ Die anzeigende Person hat nicht die Rechte einer Partei, doch ist ihr Auskunft
 § 44
 Erläuterung
 1
-Die Behörde erläutert auf Begehren einer Partei eine unklare oder wider sprüchliche Verfügung.
+Die Behörde erläutert auf Begehren einer Partei eine unklare oder widersprüchliche Verfügung.
 2
 Muss die Verfügungsformel abgeändert werden, beginnt die Rechtsmittelfrist
 neu zu laufen.
@@ -885,7 +886,7 @@ Vollzug gegen Private
 Die Behörde setzt der pflichtigen Person eine angemessene Frist zur Erfüllung und droht ihr für den Versäumnisfall den Vollzug an, sofern dies nicht bereits in der zu Grunde liegenden Verfügung geschehen ist.
 2
 Verfügungen, die Private zur Geldzahlung oder Sicherheitsleistung verpflichten, werden bei Verzug der pflichtigen Person nach den Bestimmungen des
-Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) 11) vollzogen; sie
+Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)11) vollzogen; sie
 sind gerichtlichen Urteilen im Sinne von Art. 80 SchKG gleichgestellt.
 3
 In allen anderen Fällen lässt die Behörde bei Verzug der pflichtigen Person
@@ -952,8 +953,8 @@ Für die bei Inkrafttreten dieser Gesetzesänderung vom 10. Juni 2004 hängigen 
 § 48
 Änderung des Gemeindegesetzes
 1
-Das Gesetz vom 28. Mai 1970 13) über die Organisation und die Verwaltung
-der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ... 14)
+Das Gesetz vom 28. Mai 197013) über die Organisation und die Verwaltung
+der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...14)
 § 49
 Änderung des Steuer- und Finanzgesetzes
 1
@@ -993,12 +994,12 @@ geändert: ...20)
 
 Änderung des Einführungsgesetzes zum Landwirtschaftsgesetz
 1
-Das Gesetz vom 8. Mai 1958 21) betreffend die Einführung des Bundesgesetzes über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes (LG) wird wie folgt geändert: ... 22)
+Das Gesetz vom 8. Mai 195821) betreffend die Einführung des Bundesgesetzes über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes (LG) wird wie folgt geändert: ...22)
 § 54
 
 Änderung des Einführungsgesetzes zum bäuerlichen Grundbesitz
 1
-Das kantonale Einführungsgesetz vom 9. Oktober 1952 23) zum Bundesgesetz
+Das kantonale Einführungsgesetz vom 9. Oktober 195223) zum Bundesgesetz
 vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes wird wie
 folgt geändert: ...24)
 § 55
@@ -1016,7 +1017,7 @@ Das Schulgesetz vom 26. April 197929) wird wie folgt geändert: ...30)
 § 58
 Änderung des Stipendiengesetzes
 1
-Das Gesetz vom 21. Dezember 1964 31) über die Staatsstipendien und Studiendarlehen wird wie folgt geändert: ...32)
+Das Gesetz vom 21. Dezember 196431) über die Staatsstipendien und Studiendarlehen wird wie folgt geändert: ...32)
 
 19) SGS 455
 20) GS 29.695
@@ -1051,7 +1052,7 @@ geändert: ...34)
 Änderung des Verwaltungs- und Sozialversicherungsrechtspflegegesetzes
 1
 Das Gesetz vom 22. Juni 1959 35) über die Rechtspflege in Verwaltungs- und
-Sozialversicherungssachen wird wie folgt geändert: ... 36)
+Sozialversicherungssachen wird wie folgt geändert: ...36)
 § 61
 Änderung des Fürsorgegesetzes
 1
@@ -1068,11 +1069,11 @@ Das Gesetz vom 21. Mai 195341) über die Beitragsleistung an einfache Wohnbauten
 Änderung des Gesetzes über Wohnbausanierungen
 1
 Das Gesetz vom 21. Mai 195343) über die Beitragsleistungen an Umbauten
-und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbauund Sanierungsaktion) wird wie folgt geändert: ... 44)
+und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbauund Sanierungsaktion) wird wie folgt geändert: ...44)
 § 65
 Änderung des Gesetzes über Mietzinsbeiträge
 1
-Das Gesetz vom 9. Dezember 1963 45) über die Ausrichtung von Mietzinsbeiträgen an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen wird wie folgt geändert: ... 46)
+Das Gesetz vom 9. Dezember 196345) über die Ausrichtung von Mietzinsbeiträgen an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen wird wie folgt geändert: ...46)
 
 33) GS 25.379, SGS 901
 34) GS 29.697
@@ -1100,7 +1101,7 @@ GS 29.677
 § 66
 Änderung des Feuerschutzgesetzes
 1
-Das Gesetz vom 12. Januar 1981 47) über den Feuerschutz wird wie folgt geändert: ...48)
+Das Gesetz vom 12. Januar 198147) über den Feuerschutz wird wie folgt geändert: ...48)
 § 67
 Änderung des Verkehrsabgabegesetzes
 1
@@ -1108,26 +1109,26 @@ Das Gesetz vom 25. Juni 198149) über die Verkehrsabgaben wird wie folgt geände
 § 68
 Änderung des Viehversicherungsgesetzes
 1
-Das Gesetz vom 6. September 1982 51) über die Viehversicherung und die
-Tierseuchenkasse wird wie folgt geändert: ... 52)
+Das Gesetz vom 6. September 198251) über die Viehversicherung und die
+Tierseuchenkasse wird wie folgt geändert: ...52)
 § 69
 Änderung des kantonalen Berufsbildungsgesetzes
 1
-Das Gesetz vom 10. Juni 1985 53) über die Berufsbildung wird wie folgt geändert: ...54)
+Das Gesetz vom 10. Juni 198553) über die Berufsbildung wird wie folgt geändert: ...54)
 § 70
 Änderung des Abwasserbeseitigungsgesetzes
 1
-Das Gesetz vom 22. April 1971 55) über die Abwasserbeseitigung wird wie folgt
+Das Gesetz vom 22. April 197155) über die Abwasserbeseitigung wird wie folgt
 geändert: ...56)
 § 71
 Änderung des Abfallgesetzes
 1
-Das Gesetz vom 5. Dezember 1974 57) über die Verwertung und Beseitigung
-von Abfällen (Abfallgesetz) wird wie folgt geändert: ... 58)
+Das Gesetz vom 5. Dezember 197457) über die Verwertung und Beseitigung
+von Abfällen (Abfallgesetz) wird wie folgt geändert: ...58)
 § 72
 Änderung des Ladenschlussgesetzes
 1
-Das Ladenschlussgesetz vom 6. September 1976 59) wird wie folgt
+Das Ladenschlussgesetz vom 6. September 197659) wird wie folgt
 geändert: ...60)
 
 47) GS 27.704, SGS 761
@@ -1156,7 +1157,7 @@ GS 29.677
 § 73
 Änderung des Einführungsgesetzes zum StGB
 1
-Das Gesetz vom 30. Oktober 1941 61) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ... 62)
+Das Gesetz vom 30. Oktober 1941 61) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...62)
 § 74
 Aufhebung bisherigen Rechts
 1
@@ -1179,8 +1180,8 @@ GS 29.677
 
 23
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1577,7 +1578,7 @@ GS 29.677
 175
 
 24
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1757,6 +1758,36 @@ Name und Inhalt geändert
 
 GS 2021.115
 
+26.01.2023
+
+01.01.2024
+
+§ 20a Abs. 5, lit. i.
+
+geändert
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 20a Abs. 5, lit. j.
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.677
@@ -1768,7 +1799,7 @@ GS 29.677
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2046,6 +2077,26 @@ geändert
 
 GS 37.64
 
+§ 20a Abs. 5, lit. i.
+
+26.01.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.088
+
+§ 20a Abs. 5, lit. j.
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
 § 20a Abs. 6
 
 24.01.2008
@@ -2136,6 +2187,23 @@ eingefügt
 
 GS 34.1224
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.677
+
+175
+
+26
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 29 Abs. 3
 
 22.02.2001
@@ -2155,23 +2223,6 @@ GS 34.186
 geändert
 
 GS 35.295
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.677
-
-175
-
-26
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 29 Abs. 5
 
@@ -2343,6 +2394,16 @@ Name und Inhalt geändert
 
 GS 2021.115
 
+Anhang 1
+
+26.01.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.677
@@ -2363,130 +2424,172 @@ GS-Nr.
 
 Erlassdatum
 
-13.06.1988 (LRV 1986-119)
+13.06.1988 (86/119, Erlass neues Verwaltungsverfahrensgesetz)
 
 In Kraft seit
 
 01.01.1989
 
-> Übersicht Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2.
+Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden
+Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den
+Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und
+allfälligen weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+Weitere Informationen zu den Gesetzessammlungen finden sich unter
+«Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
+26.01.2023 2023.088
+
+01.01.2024 2022/461, Verfassungsinitiative «Für eine
+kantonale
+Behindertengleichstellung»;
+Gegenvorschlag für ein Gesetz des Kantons
+Basel-Landschaft über die Rechte von
+Menschen
+mit
+Behinderungen
+(Behindertenrechtegesetz BL, BRG BL)
+
+15.09.2022 2023.018
+
+01.08.2024 2021/568, Variable Führungsstrukturen für die
+kommunalen Schulen
+01.04.2023 §§ 111 Abs. 2/111b Abs. 1 SGS 640, § 185b
+SGS 180
+01.08.2024 2021/567, Klare Führungsstrukturen für die
+kantonalen Schulen, Stärkung von Qualität
+und Aufsicht im Bildungswesen BL
+
+15.09.2022 2023.016
 10.09.2020 2021.115
 
 01.01.2022 2020/178, Erlass E-GovG
 
 22.09.2011
 
-37.749
+37.758
 
-01.01.2012 wg. Gemeindefusion
+01.01.2012 2011/047, Teilrev. KV und GemG betr.
+Gemeindefusionen
 
 11.02.2010
 
 37.172
 
-01.08.2010 wg. Verlustscheinbewirtschaftung
+01.08.2010 2009/197, Verlustscheinbewirtschaftung
+1/2
+
+Vademecum SGS 175
 
 26.11.2009
 
-37.62
+37.64
 
-01.07.2010 mit Sozialhilfegesetz
+01.07.2010 2009/069, Änderung Sozialhilfegesetz betr.
+Konkubinat etc.
 
 12.03.2009
 
 37.103
 
-01.01.2011 2008/148
+01.01.2011 2008/148, EG StPO
 
 24.01.2008
 
 36.682
 
-01.08.2008 2007-153
+01.08.2008 2007/153, Teilrev. VPO
 
 24.01.2008
 
 36.583
 
-01.05.2008 2007-129
+01.05.2008 2007/129, Erweiterung
+Gmde.beschwerderecht im
+verwaltungsgerichtlichen Verfahren
 
 16.11.2006
 
 36.203
 
-01.08.2007 2005-052
+01.08.2007 2005/052, Totalrevision EG ZGB
 
 02.11.2006
 
 36.5
 
-01.01.2007 2006-163
+01.01.2007 2006/163, Anpassungen ans Bundesrecht
+betr. eingetragene Partnerschaft
+gleichgeschlechtlicher Paare
 
 10.06.2004
 
 35.295
 
-01.01.2005 2004-001
+01.01.2005 2004/001, Teilrev. VwVG betr.
+Parteientschädigung, unentgeltliche
+Rechtspflege etc.
 
 19.06.2003
 
 34.1224
 
-01.01.2004 2003-084
+01.01.2004 2003/084, Teilrev. GemG betr.
+Zusammenarbeit der Gemeinden etc.
 
 06.06.2002
 
 34.666
 
-01.08.2003 2001-105
+01.08.2003 2001/105, Neue Bildungsgesetzgebung
 
 07.02.2002
 
 34.511
 
-01.01.2003 1999-182
+01.01.2003 1999/182, Revision EG ZGB betr.
+Vormundschaft
 
 22.02.2001
 
 34.186
 
-01.04.2002 2000-090
+01.04.2002 2000/090, Weiterführung der Gerichtsreform
 
 08.01.1998
 
 33.331
 
-01.01.1999 1993-308
+01.01.1999 93/308, Raumplanungs- und Baugesetz
 
 27.11.1997
 
 33.96
 
-01.07.1998 1997-089
+01.07.1998 97/089, Einführungsgesetz zum
+Gleichstellungsgesetz
 
 12.06.1995
 
 32.266
 
-01.01.1996 Landratsprotokoll nicht elektronisch
-1/2
-
-Vademecum SGS 175
+01.01.1996 94/142, Revision Gemeindegesetz
 
 16.12.1993
 
 31.868
 
-01.01.1995 Landratsprotokoll nicht elektronisch
+01.01.1995 91/124, Erlass Verwaltungsprozessordnung
 
 2/2
