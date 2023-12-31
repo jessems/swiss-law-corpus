@@ -3,20 +3,20 @@ jurisdiction: "BS"
 number: "RiE 164.110"
 title: "Reglement über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232410/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/240910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4914"
 format: "pdf"
 ---
 
-RiE 164.110
+Besoldung und Entschädigung
 
-Lohnreglement
+RiE 164.110
 
 Reglement über das Gehalt der Mitarbeiterinnen und Mitarbeiter der
 Gemeinde Riehen
 (Lohnreglement)
-Vom 9. Dezember 2008 (Stand 1. Oktober 2023)
+Vom 9. Dezember 2008 (Stand 1. Januar 2024)
 Der Gemeinderat Riehen,
 gestützt auf die Lohnordnung vom 24. September 2008 1),
 erlässt folgendes Reglement:
@@ -35,7 +35,7 @@ Funktionen, Funktionsgruppen oder Stellen besondere Bestimmungen gelten.
 Privatrechtliche Arbeitsverhältnisse
 
 Die Verwaltungsleiterin oder der Verwaltungsleiter erlässt gemeinsam mit der Leitung Fachbereich
-Personal Richtlinien für die Festlegung des Lohns bei privatrechtlichen Arbeitsverhältnissen und regelt die Lohnansätze nach einheitlichen Gesichtspunkten. 2)
+Personal Richtlinien für die Festlegung des Lohns bei privatrechtlichen Arbeitsverhältnissen und regelt die Lohnansätze nach einheitlichen Gesichtspunkten. *
 2
 Der Funktionsraster und die Lohntabelle gemäss den Anhängen 1 und 3 zur Lohnordnung dienen dabei als Grundlage.
 1
@@ -44,59 +44,41 @@ II. Individuelles Gehalt
 § 3
 1
 
-Entscheid betreffend die Zuordnung der Stellen und die Lohnfestsetzung 3)
+Entscheid betreffend die Zuordnung der Stellen und die Lohnfestsetzung *
 
-Die Leitung Fachbereich Personal ist zuständig für
-4)
-
-a) 5)
-b) 6)
-c) 7)
-
+Die Leitung Personal ist zuständig für: *
+a) *
 die Zuordnung der einzelnen Stellen zu einem bestimmten Anforderungsniveau,
+b) *
 die Lohnfestsetzung bei Neueintritt oder internem Stellenwechsel und
+c) *
 die Überprüfung bzw. die Einreihung einer Stelle, wenn sich die Anforderungen an die
 betreffende Funktion erheblich geändert haben, namentlich bei Veränderung mehrerer
 Anforderungskriterien.
 
-Sie trifft ihren Entscheid in Absprache mit der zuständigen Anstellungsinstanz bzw. mit der Verwaltungsleiterin oder dem Verwaltungsleiter, wenn der Gemeinderat Anstellungsinstanz ist. Im Schulbereich erfolgt die Absprache mit der zuständigen Abteilungsleitung. 8)
+Sie trifft ihren Entscheid in Absprache mit der zuständigen Anstellungsinstanz bzw. mit der Verwaltungsleiterin oder dem Verwaltungsleiter oder der Generalsekretärin oder dem Generalsekretär in ih ren Bereichen, wenn der Gemeinderat Anstellungsinstanz ist. Im Schulbereich erfolgt die Absprache
+mit der zuständigen Abteilungsleitung. *
 3
-Den Entscheid eröffnet sie der betroffenen Mitarbeiterin oder dem betroffenen Mitarbeiter mittels re kursfähiger Verfügung. 9)
+Den Entscheid eröffnet sie der betroffenen Mitarbeiterin oder dem betroffenen Mitarbeiter mittels re kursfähiger Verfügung. *
+4
+Sie kann für den Entscheid selber oder auf Antrag der zuständigen Abteilungsleitung bzw. der Ver waltungsleiterin oder des Verwaltungsleiters oder der Generalsekretärin bzw. des Generalsekretärs die
+Bewertungsgruppe gemäss § 3a beiziehen. *
+5
+Die Verwaltungsleiterin oder der Verwaltungsleiter ist in Absprache mit der Leitung Personal zuständig für die Lohnfestsetzung bei internem Stellenwechsel gemäss § 12 der Lohnordnung. Abs. 3 gilt
+sinngemäss. *
 2
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 RIE 164.100.
-Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
 
 1
 
+Besoldung und Entschädigung
+
+§ 3a *
+
 RiE 164.110
-
-Lohnreglement
-
-Sie kann für den Entscheid selber oder auf Antrag der zuständigen Abteilungsleitung bzw. der Ver waltungsleiterin oder des Verwaltungsleiters die Bewertungsgruppe gemäss § 3a beiziehen. 10)
-5
-Die Verwaltungsleiterin oder der Verwaltungsleiter ist in Absprache mit der Leitung Fachbereich
-Personal zuständig für die Lohnfestsetzung bei internem Stellenwechsel gemäss § 12 der Lohnordnung. Abs. 3 gilt sinngemäss. 11)
-4
-
-§ 3a 12)
 
 Bewertungsgruppe
 
@@ -121,7 +103,7 @@ Modellumschreibungen
 
 Die Modellumschreibungen beschreiben in abstrakter Formulierung pro Funktionskette die verschiedenen Anforderungsniveaus.
 2
-Zuständig für die Erstellung der Modellumschreibungen ist die Verwaltungsleiterin oder der Verwaltungsleiter gemeinsam mit der Leitung Fachbereich Personal. 13)
+Zuständig für die Erstellung der Modellumschreibungen ist die Verwaltungsleiterin oder der Verwaltungsleiter gemeinsam mit der Leitung Fachbereich Personal. *
 1
 
 § 5
@@ -139,10 +121,10 @@ die bisherigen beruflichen und ausserberuflichen Tätigkeiten, soweit die dadurc
 In Teilzeitstellen erworbene nutzbare berufliche Erfahrungen werden entsprechend dem Pensum
 angerechnet.
 3
-Ausserberuflich oder nebenberuflich erworbene nutzbare Erfahrungen werden mit in Betracht gezo gen und gegebenenfalls angemessen angerechnet.
+Ausserberuflich oder nebenberuflich erworbene nutzbare Erfahrungen werden mit in Betracht gezogen und gegebenenfalls angemessen angerechnet.
 4
 Die Verwaltungsleiterin oder der Verwaltungsleiter regelt gemeinsam mit der Leitung Fachbereich
-Personal in einer Richtlinie die Modalitäten der Anrechnung von nutzbarer Erfahrung. 14)
+Personal in einer Richtlinie die Modalitäten der Anrechnung von nutzbarer Erfahrung. *
 2
 
 § 6
@@ -157,44 +139,31 @@ persönliche Leistungsbeitrag sowie die nicht beeinflussbaren Rahmenbedingungen 
 3
 Grundlagen für die Beurteilung bilden die Kompetenzkriterien aus der Funktionsbewertung gemäss §
 4 Abs. 3 der Lohnordnung.
-1
-
-10)
-11)
-12)
-13)
-14)
-
-Eingefügt am 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-
-2
-
-RiE 164.110
-
-Lohnreglement
-
+4
 Die Leistungsbeurteilung erfolgt auf einer 5er-Skala.
 A bedeutet: «übertrifft die Erwartungen deutlich»;
 B bedeutet: «übertrifft die Erwartungen»;
 C bedeutet: «erfüllt die Erwartungen» (gute Leistung);
 D bedeutet: «erfüllt die Erwartungen grösstenteils»;
 E bedeutet: «erfüllt die Erwartungen teilweise».
-4
+1
+
+2
+
+Besoldung und Entschädigung
 
 § 7
+
+RiE 164.110
 
 Überprüfung der Leistungsbeurteilung
 
 Wenn Mitarbeiterinnen oder Mitarbeiter mit der Leistungsbeurteilung nicht einverstanden sind, können sie sich für eine Überprüfung der Beurteilung an die Anstellungsinstanz wenden.
 2
-In Konfliktfällen kann die Leitung Fachbereich Personal beigezogen werden. 15)
+In Konfliktfällen kann die Leitung Fachbereich Personal beigezogen werden. *
 3
 Kommt keine einvernehmliche Lösung zustande, werden die unterschiedlichen Haltungen zu Handen
-der Leitung Fachbereich Personal dokumentiert. 16)
+der Leitung Fachbereich Personal dokumentiert. *
 1
 
 § 8
@@ -248,19 +217,7 @@ Findet ein Neueintritt oder ein Stellenwechsel bis spätestens am 1. Juli statt,
 1
 2
 
-15)
-16)
-
-Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-
-3
-
-RiE 164.110
-
-Lohnreglement
-
-§ 10a 17)
+§ 10a *
 
 Lange Abwesenheit
 
@@ -269,7 +226,13 @@ Ist eine Mitarbeiterin oder ein Mitarbeiter während eines Kalenderjahres mehr a
 Davon ausgenommen sind Mitarbeiterinnen oder Mitarbeiter, welche während mehr als sechs Monate nur teilweise arbeitsfähig sind.
 1
 
+3
+
+Besoldung und Entschädigung
+
 § 11
+
+RiE 164.110
 
 Überprüfung und Anpassung des tieferen Einstiegslohns
 
@@ -298,29 +261,32 @@ Funktionen, der Marktvergleich sowie vergleichbare Stellen in der kantonalen Ver
 1
 
 III. Lohnnebenleistungen
-III. 1. Vergütungen 18)
+III. 1. Vergütungen 2)
 § 13
 
 Vergütung für ausserordentliche Einsätze
 
-Die Vergütung gemäss § 16 der Lohnordnung beträgt pauschal CHF 56 pro Einsatz. 19)
-2
+Die Vergütung gemäss § 16 der Lohnordnung beträgt pauschal CHF 56 pro Einsatz. *
 Diese Vergütung wird höchstens einmal pro Einsatz und bei Einsätzen an Sonn- und Feiertagen
 höchstens zweimal innert 24 Stunden ausgerichtet.
 3
 Allfällige Zuschläge für die während des Einsatzes erbrachten Arbeitsleistungen richten sich nach §
 15 der Lohnordnung.
 1
+2
 
-§ 13a 20)
+§ 13a *
 
 …
 
-§ 13b 21)
+§ 13b *
 
 Pikettentschädigung
 
 1
+
+2
+3
 
 Wird Pikettdienst geleistet, betragen die Vergütungen:
 a)
@@ -331,42 +297,19 @@ c)
 Tagespauschale Sonn-/Feiertage
 d)
 Halbtagespauschale Werktage
-
-17)
-18)
-19)
-20)
-21)
+e)
+Halbtagespauschale Sonn-/Feiertage
 
 CHF 260
 CHF 35
 CHF 50
 CHF 20
-
-§ 10a eingefügt durch GB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-Redaktionelle, softwarebedingte Einfügung von Gliederungszahlen und -buchstaben.
-Fassung vom 4. Juli 2023, in Kraft seit 1. Oktober 2023 (KB 08.07.2023)
-Aufgehoben am 4. Juli 2023, in Kraft seit 1. Oktober 2023 (KB 08.07.2023)
-Eingefügt am 4. Juli 2023, in Kraft seit 1. Oktober 2023 (KB 08.07.2023)
-
-4
-
-RiE 164.110
-
-Lohnreglement
-
-e)
-2
-3
-
-Halbtagespauschale Sonn-/Feiertage
-
 CHF 25
 
 Bei Piketteinsätzen besteht kein Anspruch auf Vergütung für ausserordentliche Einsätze gemäss § 13.
 Keinen Anspruch auf Pikettdienstentschädigungen haben Mitarbeitende ab Anforderungsniveau 9.
 
-§ 13c 22)
+§ 13c *
 
 Wegpauschale
 
@@ -377,6 +320,16 @@ Diese Vergütung wird höchstens einmal pro Einsatz und bei Einsätzen an Sonn- 
 höchstens zweimal innert 24 Stunden gewährt.
 1
 
+2)
+
+Redaktionelle, softwarebedingte Einfügung von Gliederungszahlen und -buchstaben.
+
+4
+
+Besoldung und Entschädigung
+
+RiE 164.110
+
 III. 2. Prämien
 III. 2. 1. Spontane Anerkennungsprämie
 § 14
@@ -384,7 +337,7 @@ III. 2. 1. Spontane Anerkennungsprämie
 Form
 
 Die spontane Anerkennungsprämie wird in Form einer Prämie bis maximal CHF 1'000 oder in Form
-von maximal drei freien Tagen ausgerichtet. Bei Anerkennungsprämien für Teams können die einzelnen Prämien für die Teammitglieder abgestuft werden. 23)
+von maximal drei freien Tagen ausgerichtet. Bei Anerkennungsprämien für Teams können die einzelnen Prämien für die Teammitglieder abgestuft werden. *
 1
 
 § 15
@@ -397,7 +350,7 @@ Projektarbeiten auf Antrag der Projektleitung aus.
 Sofern der Gemeinderat Anstellungsinstanz ist, entscheidet die Gemeindepräsidentin oder der
 Gemeindepräsident.
 3
-Die Verwaltungsleiterin oder der Verwaltungsleiter ist zuständig für die Ausrichtung einer Anerkennungsprämie für betriebliche Verbesserungsvorschläge. 24)
+Die Verwaltungsleiterin oder der Verwaltungsleiter ist zuständig für die Ausrichtung einer Anerkennungsprämie für betriebliche Verbesserungsvorschläge. *
 1
 
 III. 2. 2. Treueprämie
@@ -431,29 +384,13 @@ Wird die Treueprämie in bezahlte Ferientage umgewandelt, so betragen sie bei ei
 von:
 a)
 einem Viertel des Monatslohns: 1 Ferienwoche;
-1
-
-22)
-23)
-24)
-
-Eingefügt am 4. Juli 2023, in Kraft seit 1. Oktober 2023 (KB 08.07.2023)
-Fassung vom 26. April 2022, in Kraft seit 1. Mai 2022 (KB 30.04.2022)
-Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-
-5
-
-RiE 164.110
-
-Lohnreglement
-
 b)
-c)
-d)
-
 einem halben Monatslohn: 2 Ferienwochen;
+c)
 einem Monatslohn: 4 Ferienwochen;
+d)
 zwei Monatslöhnen: 8 Ferienwochen.
+1
 
 Es kann auch nur ein Teil der Treueprämie in Form von bezahlten Ferientagen bezogen werden. Die
 Umwandlung in bezahlte Ferientage erfolgt nur in vollen Ferienwochen.
@@ -463,7 +400,13 @@ Der Barbezug der Treueprämie ist für jede bezogene Ferienwoche entsprechend zu
 Die Ferientage sollen innerhalb von maximal zwei Jahren bezogen werden. Aus betrieblichen Gründen kann ein späterer Bezug von der Anstellungsinstanz bewilligt werden.
 2
 
+5
+
+Besoldung und Entschädigung
+
 § 19
+
+RiE 164.110
 
 Treueprämie bei Beendigung des Arbeitsverhältnisses in Folge Pensionierung
 
@@ -505,7 +448,7 @@ Höhe der Zulage
 
 Die Zulage beträgt zwischen 5–15% des Bruttolohns der stellvertretenden Person.
 Die Anstellungsinstanz legt unter Beizug der Leitung Fachbereich Personal die jeweilige Zulage
-fest. 25)
+fest. *
 3
 Der als Zulage festgelegte Betrag wird gegebenenfalls nach Massgabe von § 29 Lohnordnung der
 Teuerung angepasst.
@@ -521,26 +464,22 @@ Wird eine Stellvertretung durch eine oder mehrere Personen nur teilweise ausgeü
 Stellvertretung gekürzt.
 1
 
-25)
-
-Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-
-6
-
-RiE 164.110
-
-Lohnreglement
-
 III. 3. 2. Persönliche Zulage
 § 24
 Der Gemeinderat kann auf Antrag der Anstellungsinstanz und der Leitung Fachbereich Personal
-während längstens zwei Jahren eine persönliche Zulage gemäss § 20 Lohnordnung gewähren. In begründeten Fällen kann sie nochmals während längstens zwei weiteren Jahren zugesprochen werden. 26)
+während längstens zwei Jahren eine persönliche Zulage gemäss § 20 Lohnordnung gewähren. In begründeten Fällen kann sie nochmals während längstens zwei weiteren Jahren zugesprochen werden. *
 2
 Die persönliche Zulage beträgt mindestens 5% des Bruttolohns des entsprechenden Anforderungsniveaus. Sie darf 15% des Bruttolohns nicht überschreiten.
 3
 Der als Zulage festgelegte Betrag wird gegebenenfalls nach Massgabe von § 29 Lohnordnung der
 Teuerung angepasst.
 1
+
+6
+
+Besoldung und Entschädigung
+
+RiE 164.110
 
 IV. Familien- und Unterhaltszulagen
 IV. 1. Familienzulage
@@ -550,15 +489,15 @@ Der Gemeinderat regelt die Ansätze gemäss § 21 Abs. 2 der Lohnordnung im Anha
 Die Ansätze werden nach Massgabe von § 29 Lohnordnung der Teuerung angepasst.
 1
 
-IV. 2. Unterhaltszulagen 27)
+IV. 2. Unterhaltszulagen *
 § 26
 
 Entstehung des Anspruchs
 
 Ein Anspruch der Mitarbeiterinnen und Mitarbeiter auf eine pauschale und altersabhängige Unterhaltszulage gemäss § 22 Abs. 1 der Lohnordnung entsteht mit dem Anspruch auf Familienzulagen ge mäss Einführungsgesetz zum Bundesgesetz über die Familienzulagen (Familienzulagengesetz, EG
-FamZG) vom 4. Juni 2008. 28)
+FamZG) vom 4. Juni 2008. *
 2
-Ein Anspruch auf eine pauschale Unterhaltszulage für die Unterstützung einer verwandten Person gemäss § 22 Abs. 2 der Lohnordnung entsteht, wenn 29)
+Ein Anspruch auf eine pauschale Unterhaltszulage für die Unterstützung einer verwandten Person gemäss § 22 Abs. 2 der Lohnordnung entsteht, wenn *
 a)
 die Voraussetzungen für eine Verwandtenunterstützung gemäss Art. 328 ZGB erfüllt
 sind, und
@@ -580,55 +519,42 @@ erreicht wird.
 Erlöschen des Anspruchs
 
 Der Anspruch auf eine pauschale und altersabhängige Unterhaltszulage erlischt in den Fällen gemäss
-§ 26 Abs. 1 mit dem Erlöschen des Anspruchs auf Familienzulagen. 30)
+§ 26 Abs. 1 mit dem Erlöschen des Anspruchs auf Familienzulagen. *
 2
 Der Anspruch auf eine pauschale und altersabhängige Unterhaltszulage für erwerbsunfähige Kinder,
-für welche keine Familienzulagen mehr gemäss § 26 Abs. 1 ausgerichtet werden, erlischt grundsätz lich mit dem 20. Altersjahr, spätestens aber mit der Ausrichtung der Invalidenrente. 31)
-1
-
-26)
-27)
-28)
-29)
-30)
-31)
-
-Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-
-7
-
-RiE 164.110
-
-Lohnreglement
-
+für welche keine Familienzulagen mehr gemäss § 26 Abs. 1 ausgerichtet werden, erlischt grundsätz lich mit dem 20. Altersjahr, spätestens aber mit der Ausrichtung der Invalidenrente. *
+3
 In den Fällen gemäss § 26 Abs. 2 erlischt der Anspruch auf eine Unterhaltszulage mit dem Wegfall
 der Unterstützungspflicht.
 4
 Der Anspruch auf eine pauschale und altersabhängige Unterhaltszulage fällt dahin, wenn und solange
 der Arbeitsverdienst oder der Einkommensersatz des Kindes bzw. der unterstützten verwandten Person
-den im Anhang aufgeführten Betrag übersteigt. 32)
+den im Anhang aufgeführten Betrag übersteigt. *
 5
 In jedem Fall erlischt der Anspruch auf eine pauschale und altersabhängige Unterhaltszulage mit dem
-Wegfall des Lohnanspruchs. 33)
-3
+Wegfall des Lohnanspruchs. *
+1
 
 § 28
 Die Unterhaltszulagen werden jeweils noch für den ganzen Monat, in welchem der Anspruch erlischt,
-ausgerichtet. 34)
+ausgerichtet. *
 1
 
 § 29
+1
+2
 
 Nachweis der Anspruchsberechtigung
 
 Die Anspruchsberechtigung ist von den Mitarbeiterinnen und Mitarbeitern nachzuweisen.
 Ist das Kind über 16 Jahre alt, erfolgt der Nachweis jährlich.
+7
+
+Besoldung und Entschädigung
 3
+
+RiE 164.110
+
 Sofort mitzuteilen sind der Lohnadministration Veränderungen
 a)
 bezüglich Kinder (Geburt, Erreichen des massgeblichen Alters usw.);
@@ -636,8 +562,6 @@ b)
 in der Situation der Eltern (Wohnsitz, Einkommen des anderen Elternteils);
 c)
 im Haushalt der gemäss § 26 Abs. 2 Anspruchsberechtigten.
-1
-2
 
 § 30
 
@@ -653,7 +577,7 @@ Anspruchskonkurrenz
 
 Sind mehrere Personen nach diesem Reglement oder aufgrund einer anderweitigen Vorschrift für das
 gleiche Kind oder die gleiche verwandte Person anspruchsberechtigt, entsteht nur ein Anspruch auf
-gesamthaft höchstens eine volle pauschale bzw. altersabhängige Unterhaltszulage. 35)
+gesamthaft höchstens eine volle pauschale bzw. altersabhängige Unterhaltszulage. *
 2
 Die Anspruchskonkurrenz richtet sich, ausser in den Fällen von Abs. 3, nach den für die Familienzulagen geltenden Bestimmungen.
 3
@@ -666,7 +590,7 @@ Anspruch derjenigen Person zu, die das höhere Erwerbseinkommen erzielt.
 Anspruch auf Differenzzulage
 
 Hat eine Mitarbeiterin oder ein Mitarbeiter einen Anspruch auf Familienzulagen und ist sie oder er
-nach den für die Familienzulagen geltenden Bestimmungen lediglich zweitanspruchsberechtigt, so besteht Anspruch auf eine Differenzzulage betreffend die pauschale und altersabhängige Unterhaltszulage. 36)
+nach den für die Familienzulagen geltenden Bestimmungen lediglich zweitanspruchsberechtigt, so besteht Anspruch auf eine Differenzzulage betreffend die pauschale und altersabhängige Unterhaltszulage. *
 2
 Der Mitarbeiterin oder dem Mitarbeiter wird die Differenz bis höchstens zu dem Betrag, den sie oder
 er im Falle einer Erstanspruchsberechtigung erhalten hätte, vergütet.
@@ -677,49 +601,34 @@ er im Falle einer Erstanspruchsberechtigung erhalten hätte, vergütet.
 Höhe der Unterhaltszulagen
 
 Der Gemeinderat regelt die einzelnen Ansätze der pauschalen und altersbezogenen Unterhaltszulagen
-in einem Anhang zu diesem Reglement. Sie werden nach Massgabe von § 29 Lohnordnung der Teuerung angepasst. 37)
-1
-
-32)
-33)
-34)
-35)
-36)
-37)
-
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-
-8
-
-RiE 164.110
-
-Lohnreglement
-
+in einem Anhang zu diesem Reglement. Sie werden nach Massgabe von § 29 Lohnordnung der Teuerung angepasst. *
+2
 Die Ansätze der pauschalen Unterhaltszulage sind entsprechend der Anzahl Kinder oder unterstützten
 verwandten Personen abgestuft. Die Ansätze der altersbezogenen Unterhaltszulagen sind nach Alter
-der Kinder und Jugendlichen in Ausbildung abgestuft. 38)
+der Kinder und Jugendlichen in Ausbildung abgestuft. *
 3
 Ab einem 50%-Pensum der Anspruchsberechtigten wird eine ganze pauschale Unterhaltszulage ausgerichtet. Bei Alleinerziehenden liegt die Grenze für eine ganze Zulage bei einem Beschäftigungsgrad
-von 25%. 39)
+von 25%. *
 4
 Bei den übrigen Mitarbeiterinnen und Mitarbeitern mit einem kleineren Pensum als 50% entspricht
 die Höhe der pauschalen Unterhaltszulage dem effektiven Beschäftigungsgrad. Vorbehalten bleibt
-§ 26 Abs. 4 dieses Reglements. 40)
+§ 26 Abs. 4 dieses Reglements. *
 5
 Sind die Voraussetzungen für eine altersabhängige Unterhaltszulage erfüllt, so besteht unabhängig
-vom Pensum ein Anspruch auf eine volle Zulage. 41)
-2
-
-§ 34
-Der Arbeitsverdienst oder der Erwerbsersatz der Ehegattin oder des Ehegatten des unterstützten Kin des wird bei der Berechnung der Höhe des Arbeitsverdienstes oder Erwerbsersatzes des Kindes voll umfänglich angerechnet.
+vom Pensum ein Anspruch auf eine volle Zulage. *
 1
 
+§ 34
+Der Arbeitsverdienst oder der Erwerbsersatz der Ehegattin oder des Ehegatten des unterstützten Kindes wird bei der Berechnung der Höhe des Arbeitsverdienstes oder Erwerbsersatzes des Kindes voll umfänglich angerechnet.
+1
+
+8
+
+Besoldung und Entschädigung
+
 § 35
+
+RiE 164.110
 
 Rückforderung
 
@@ -733,7 +642,7 @@ In Härtefällen kann auf die Rückforderung verzichtet werden.
 
 Verjährung
 
-Der Anspruch auf Nachforderung von nicht oder nicht vollständig bezogenen Unterhaltszulagen ver jährt nach fünf Jahren seit Fälligkeit der einzelnen Zulagen.
+Der Anspruch auf Nachforderung von nicht oder nicht vollständig bezogenen Unterhaltszulagen verjährt nach fünf Jahren seit Fälligkeit der einzelnen Zulagen.
 2
 Der Anspruch auf Rückerstattung von zu Unrecht bezogenen Unterhaltszulagen verjährt nach einem
 Jahr seit Kenntnis, spätestens aber nach fünf Jahren seit dem unrechtmässigen Bezug der Zulagen.
@@ -744,7 +653,9 @@ V. Weitere Bestimmungen
 
 Lohnauszahlungen
 
-Der Lohn des Personals wird monatlich, in der Regel auf den 25. ausgerichtet.
+Der Lohn des Personals wird monatlich, in der Regel am 25. ausgerichtet. *
+Mitarbeiterinnen und Mitarbeiter, die den Arbeitsplatz nicht verlassen können und von der Arbeitgeberin verpflegt werden, haben hierfür eine angemessene Entschädigung zu entrichten. Die Verwaltungsleiterin oder der Verwaltungsleiter legt deren Höhe in einer Richtline fest. *
+2
 Der 13. Monatslohn wird mit dem Novemberlohn ausbezahlt.
 3
 Mitarbeiterinnen und Mitarbeitern, deren Arbeitsverhältnis im Laufe des Jahres beginnt oder endigt,
@@ -753,13 +664,14 @@ wird der 13. Monatslohn pro rata temporis ausgerichtet.
 Vorbehalten bleiben individuelle Auszahlungsmodalitäten bei Mitarbeiterinnen und Mitarbeitern, die
 im Stundenlohn angestellt sind.
 1
-2
+
+1bis
 
 § 38
 
 Ausführungsrichtlinien
 
-Die Verwaltungsleiterin oder der Verwaltungsleiter legt gemeinsam mit der Leitung Fachbereich Personal weitere Richtlinien fest. Diese regeln insbesondere 42)
+Die Verwaltungsleiterin oder der Verwaltungsleiter legt gemeinsam mit der Leitung Fachbereich Personal weitere Richtlinien fest. Diese regeln insbesondere *
 a)
 das Mitarbeiterförderungssystem;
 b)
@@ -769,24 +681,6 @@ die Ausrichtung von Anerkennungsprämien für betriebliche Verbesserungsvorschl�
 d)
 die Vergünstigung der Dienstwohnungen.
 1
-
-38)
-39)
-40)
-41)
-42)
-
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Eingefügt am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
-
-9
-
-RiE 164.110
-
-Lohnreglement
 
 VI. Rechtsmittel und Verfahren
 § 39
@@ -803,7 +697,7 @@ Die Rekurse oder Einsprachen haben keine aufschiebende Wirkung.
 Konstituierung des Beirats in Lohnsachen
 
 Der Gemeinderat konstituiert gemäss § 33 Lohnordnung den Beirat in Lohnsachen, in welchem beide
-Geschlechter ausgeglichen vertreten sein sollen. 43)
+Geschlechter ausgeglichen vertreten sein sollen. *
 2
 Die Personalverbände delegieren je eine Delegierte oder einen Delegierten sowie eine Stellvertretung
 für den Beirat.
@@ -815,7 +709,13 @@ Der Gemeinderat ernennt in Absprache mit den Personalverbänden eine neutrale Le
 Stellvertretung.
 1
 
+9
+
+Besoldung und Entschädigung
+
 § 41
+
+RiE 164.110
 
 Sekretariat
 
@@ -864,16 +764,6 @@ Verfahren
 Die Präsidentin oder der Präsident trifft die für einen regulären Verfahrensablauf notwendigen Anordnungen und Entscheidungen.
 1
 
-43)
-
-Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
-
-10
-
-RiE 164.110
-
-Lohnreglement
-
 § 45
 
 Mündliche Anhörung
@@ -904,16 +794,21 @@ Entschädigung
 
 Die Mitglieder des Beirats in Lohnsachen werden wie Mitglieder von gemeinderätlichen Kommissionen entschädigt.
 2
-Die Sekretärin oder der Sekretär wird nach Aufwand entschädigt. Die Entschädigung richtet sich
-nach den Ansätzen der Lohnordnung.
+…*
 1
 
+10
+
+Besoldung und Entschädigung
+
 § 48
+
+RiE 164.110
 
 Datenschutz
 
 Die Mitglieder des Beirats in Lohnsachen wahren den Datenschutz.
-Sie übergeben im Zeitpunkt der Beendigung des Amts alle Dokumente und Akten, die sie im Zusammenhang mit ihrem Amt erhalten haben, dem Sekretariat.
+Sie übergeben im Zeitpunkt der Beendigung des Amts alle Dokumente und Akten, die sie im Zusam menhang mit ihrem Amt erhalten haben, dem Sekretariat.
 3
 Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit verpflichtet.
 1
@@ -921,7 +816,7 @@ Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit verpflichtet.
 
 VII. Übergangs- und Schlussbestimmungen
 VII. 1. Übergangsregelung
-a) Neue Lohnordnung per 1.1.2009 44)
+a) Neue Lohnordnung per 1.1.2009 *
 § 49
 
 Erstmalige Einreihung
@@ -939,24 +834,13 @@ Bei der Überführung der bestehenden Arbeitsverhältnisse wird für die Zuordnu
 Die bis zum 31. Dezember 2008 in der aktuellen Funktion erworbenen Erfahrungsjahre werden unabhängig vom Pensum als berufliche Erfahrungsjahre berücksichtigt.
 3
 Weitere berufliche Erfahrungen vor dem Eintritt in die aktuelle Funktion werden berücksichtigt,
-wenn sie für die jetzige Funktion nutzbar sind. Dabei kann berufliche Erfahrung frühestens ab Ab schluss der für die betreffende Funktion verlangten Ausbildung in Betracht kommen. Teilzeitlich erbrachte Tätigkeiten als Gemeindeangestellte werden unabhängig vom Pensum berücksichtigt, teilzeitlich erbrachte Tätigkeiten bei anderen Arbeitgebern entsprechend ihrem zeitlichen Anteil.
-1
-
-44)
-
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-
-11
-
-RiE 164.110
-
-Lohnreglement
-
+wenn sie für die jetzige Funktion nutzbar sind. Dabei kann berufliche Erfahrung frühestens ab Abschluss der für die betreffende Funktion verlangten Ausbildung in Betracht kommen. Teilzeitlich erbrachte Tätigkeiten als Gemeindeangestellte werden unabhängig vom Pensum berücksichtigt, teilzeitlich erbrachte Tätigkeiten bei anderen Arbeitgebern entsprechend ihrem zeitlichen Anteil.
+4
 Werden ausserberufliche oder nebenberufliche Tätigkeiten als nutzbare Erfahrungen geltend gemacht, so können diese analog zu § 5 Abs. 3 hiervor angemessen angerechnet werden.
 5
 Das konkrete Vorgehen und die Berechnung der nutzbaren Erfahrung werden in der gemäss § 5 Abs.
 4 zu erlassenden Richtlinie geregelt.
-4
+1
 
 § 51
 
@@ -977,37 +861,40 @@ Bei Mitarbeiterinnen und Mitarbeitern, deren Gehalt erst ab dem 1. Juli 2009 nac
 berechnet wird, wird das Kalenderjahr 2009 für den Zuwachs an Erfahrungsstufen voll angerechnet.
 1
 
+11
+
+Besoldung und Entschädigung
+
 § 53
+
+RiE 164.110
 
 Treueprämie und Besitzstand Jubiläumsgeschenk
 
 Mitarbeiterinnen und Mitarbeitern, welche am 31. Dezember 2008 in einem Anstellungsverhältnis
 bei der Gemeinde Riehen sind und zehn oder mehr Dienstjahre haben, wird nebst der Treueprämie gemäss § 18 der Lohnordnung zusätzlich der Besitzstand auf das altrechtliche Jubiläumsgeschenk gemäss § 41 Lohnordnung wie folgt gewährt:
-Mitarbeiterinnen und Mitarbeiter 45)
-a) 46)
+Mitarbeiterinnen und Mitarbeiter *
+a) *
 mit 10 bis 14 Dienstjahren erhalten beim Erreichen des 15. Dienstjahrs zusätzlich einen
 Viertel Monatslohn und beim Erreichen des 30. sowie 35. Dienstaltersjahrs zusätzlich jeweils einen Monatslohn;
-b) 47)
+b) *
 mit 15 bis 19 Dienstjahren erhalten beim Erreichen des 20. Dienstjahrs zusätzlich einen
 halben Monatslohn und beim Erreichen des 30. sowie 35. Dienstaltersjahrs zusätzlich jeweils einen Monatslohn;
-48)
-c)
+c) *
 mit 20 bis 24 Dienstjahren erhalten beim Erreichen des 30. sowie 35. Dienstaltersjahrs
 zusätzlich jeweils einen Monatslohn;
-49)
-d)
+d) *
 mit 25 bis 29 Dienstjahren erhalten beim Erreichen des 30. sowie 35. Dienstaltersjahrs
 zusätzlich jeweils einen Monatslohn;
-50)
-e)
+e) *
 mit 30 bis 34 Dienstaltersjahren erhalten beim Erreichen des 35. Dienstaltersjahrs zusätzlich einen Monatslohn.
 1
 
 2
 3
 
-… 51)
-… 52)
+…*
+…*
 
 § 54
 
@@ -1018,30 +905,6 @@ Personalreglements abweichende wöchentliche Sollarbeitszeit gilt, gilt ab 1. Ju
 wöchentliche Sollarbeitszeit gemäss § 16 des Personalreglements.
 1
 
-45)
-46)
-47)
-48)
-49)
-50)
-51)
-52)
-
-Fassung vom 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-Eingefügt am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-Eingefügt am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-Eingefügt am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-Eingefügt am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-Eingefügt am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-Aufgehoben am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-Aufgehoben am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-
-12
-
-RiE 164.110
-
-Lohnreglement
-
 § 55
 
 Altrechtliche Haushaltzulagen
@@ -1051,31 +914,38 @@ Bislang gewährte altrechtliche Haushaltzulagen werden gemäss § 36 Abs. 2 Lohn
 Zulage von CHF 194 pro Monat wird dem Überführungslohn als fester Betrag (nicht indexiert) zugeschlagen.
 1
 
-b) Neueinreihung der pädagogischen Funktionen ohne Leistungslohnkomponente per 1.8.2015 53)
-§ 55a 54)
+b) Neueinreihung der pädagogischen Funktionen ohne Leistungslohnkomponente per 1.8.2015 *
+§ 55a *
 
 Gehalt auf Erfahrungsstufe 25
 
 Das Gehalt von Mitarbeitenden, welches am 31. Dezember 2014 gemäss bisheriger Regelung auf der
 Erfahrungsstufe 25 lag, wird auf die spezielle Lohnkurve überführt. Dabei wird der Zuwachs an effek tiv erworbenen Erfahrungsjahren bei den Gemeindeschulen, welcher gemäss bisheriger Regelung
-nicht angerechnet wurde, per 1. August 2015 nachträglich für die neue Erfahrungsstufe berücksichtigt. 55)
+nicht angerechnet wurde, per 1. August 2015 nachträglich für die neue Erfahrungsstufe berücksichtigt. *
 2
 Das Gehalt wächst ab 1. Januar 2016 jährlich um je eine Erfahrungsstufe gemäss dem Lohnkurven verlauf in Anhang 2A der Lohnordnung weiter an.
 1
 
-§ 55b 56)
+§ 55b *
 
 Befristete Anstellungen
 
 Lehr- und Fachpersonen, welche am 31. Juli 2015 befristet angestellt sind, werden in ein unbefristetes Arbeitsverhältnis überführt, wenn nach Ablauf der zweijährigen Befristung gemäss § 21 Abs. 2 des
 Schulreglements die Voraussetzungen für ein unbefristetes Arbeitsverhältnis per 1. August 2015 erfüllt sind. In diesem Fall werden die Arbeitsverhältnisse gemäss den §§ 42b bis 42g überführt.
-2
+1
+
+12
+
+Besoldung und Entschädigung
+
+RiE 164.110
+
 Sind sie zu diesem Zeitpunkt erst ein Jahr befristet angestellt, werden sie mit einem befristeten
 Arbeitsvertrag überführt. Für die Überführung gelten die Regelungen des Neueintritts. Erfolgt im Ausnahmefall bereits nach einem Jahr Befristung eine unbefristete Anstellung per 1. August 2015 gelten
 ebenfalls die Regelungen des Neueintritts.
-1
+2
 
-§ 55c 57)
+§ 55c *
 
 Ausbildungen ohne EDK-Anerkennung
 
@@ -1086,7 +956,7 @@ gemäss § 11 Abs. 4 der Lohnordnung auf die entsprechende spezielle Lohnkurve �
 Sobald die oder der betroffene Mitarbeitende die notwendige Anerkennung oder Gleichwertigkeitsankerkennung der EDK nachweist, erfolgt zu Beginn des folgenden Semesters ein Zuwachs der Erfahrungsstufe.
 1
 
-§ 55d 58)
+§ 55d *
 
 Anstellungen «ad personam»
 
@@ -1094,42 +964,19 @@ Das Gehalt von Lehr- und Fachpersonen, welche mit Bewilligung des Kantons «ad p
 die betroffenen Lehr- und Fachpersonen am 31. Juli 2015 ausüben.
 1
 
-§ 55e 59)
+§ 55e *
 
 Pensionierungen im 2015
 
 Das Gehalt von Lehr- und Fachpersonen, welche bis Ende 2015 vorzeitig oder ordentlich pensioniert
 werden und ab dem 1. August 2015 nicht mehr unterrichten, wird per 1. August 2015 nicht in das neue
 Entlöhnungssystem überführt.
-1
-
-53)
-54)
-55)
-56)
-57)
-58)
-59)
-
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Fassung vom 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-
-13
-
-RiE 164.110
-
-Lohnreglement
-
+2
 Der Abbau der Guthaben aus dem Urlaubs- und Einzellektionen bzw. das Gehalt basieren bis zur
 Pensionierung weiterhin auf der bisherigen Entlöhnungsregelung.
-2
+1
 
-§ 55f 60)
+§ 55f *
 
 Nachqualifikation für Kindergartenlehrpersonen
 
@@ -1137,7 +984,7 @@ Die Nachqualifikation für Kindergartenlehrpersonen mit Unterrichtsberechtigung 
 2
 Die Schulleitung und die betroffene Kindergartenlehrperson vereinbaren die Modalitäten der Nachqualifikation.
 3
-Die Nachqualifikation umfasst 100 Stunden, welche zusätzlich zu der ordentlichen in der Jahresar beitszeit enthaltenen Weiterbildungszeit geleistet werden müssen. Sie wird in der unterrichtsfreien Zeit
+Die Nachqualifikation umfasst 100 Stunden, welche zusätzlich zu der ordentlichen in der Jahresarbeitszeit enthaltenen Weiterbildungszeit geleistet werden müssen. Sie wird in der unterrichtsfreien Zeit
 geleistet und muss schriftlich belegt werden. Der notwendige Zeitaufwand geht zu Lasten der Lehrperson.
 4
 Bisher geleistete Weiterbildungen können angerechnet werden, wenn sie den Anforderungen von
@@ -1147,12 +994,26 @@ Die Leitung Gemeindeschulen regelt die Anforderungen der Nachqualifikation, das 
 die Zuständigkeiten in einem Weiterbildungskonzept, welches vom Gemeinderat genehmigt wird.
 1
 
-VII. 2. Änderungen anderer Erlasse 61)
+VII. 2. Änderungen anderer Erlasse 3)
 § 56
-Das Personalreglement vom 16. Juli 2002 62) wird wie folgt geändert:
-Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni
-2002 63) wird wie folgt geändert:
 1
+
+3)
+4)
+
+Das Personalreglement vom 16. Juli 2002 4) wird wie folgt geändert:
+
+Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
+RiE 162.110.
+
+13
+
+Besoldung und Entschädigung
+
+RiE 164.110
+
+Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni
+2002 5) wird wie folgt geändert:
 2
 
 VII. 3. Aufhebung bisherigen Rechts
@@ -1172,19 +1033,1357 @@ VII. 4. Publikation und Wirksamkeit
 § 58
 1
 
+5)
+
 Dieses Reglement wird publiziert; es wird am 1. Januar 2009 wirksam.
 
-60)
-61)
-62)
-63)
-
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
-RiE 162.110.
 RiE 412.210.
 
 14
+
+RiE 164.110
+
+Besoldung und Entschädigung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+09.12.2008
+
+01.01.2009
+
+Erlass
+
+Erstfassung
+
+KB 17.12.2008
+
+17.12.2013
+
+01.01.2014
+
+§ 10a
+
+eingefügt
+
+-
+
+07.07.2015
+
+01.08.2015
+
+§ 7 Abs. 2
+
+geändert
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 7 Abs. 3
+
+geändert
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 22 Abs. 2
+
+geändert
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+Titel a)
+
+eingefügt
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+Titel b)
+
+eingefügt
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55a
+
+eingefügt
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55b
+
+eingefügt
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55c
+
+eingefügt
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55d
+
+eingefügt
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55e
+
+eingefügt
+
+KB 18.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55f
+
+eingefügt
+
+KB 18.07.2015
+
+21.06.2016
+
+01.07.2016
+
+§ 2 Abs. 1
+
+geändert
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§3
+
+Titel geändert
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 3 Abs. 1, lit. a)
+
+eingefügt
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 3 Abs. 1, lit. b)
+
+eingefügt
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 3 Abs. 1, lit. c)
+
+eingefügt
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 3 Abs. 3
+
+eingefügt
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 3a
+
+eingefügt
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 4 Abs. 2
+
+geändert
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 5 Abs. 4
+
+geändert
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 13a
+
+eingefügt
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 15 Abs. 3
+
+geändert
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 24 Abs. 1
+
+geändert
+
+KB 29.06.2016
+
+21.06.2016
+
+01.07.2016
+
+§ 38 Abs. 1
+
+geändert
+
+KB 29.06.2016
+
+11.07.2017
+
+24.07.2017
+
+§ 53 Abs. 1
+
+geändert
+
+KB 19.07.2017
+
+11.07.2017
+
+24.07.2017
+
+§ 53 Abs. 1, lit. a)
+
+eingefügt
+
+KB 19.07.2017
+
+11.07.2017
+
+24.07.2017
+
+§ 53 Abs. 1, lit. b)
+
+eingefügt
+
+KB 19.07.2017
+
+11.07.2017
+
+24.07.2017
+
+§ 53 Abs. 1, lit. c)
+
+eingefügt
+
+KB 19.07.2017
+
+11.07.2017
+
+24.07.2017
+
+§ 53 Abs. 1, lit. d)
+
+eingefügt
+
+KB 19.07.2017
+
+11.07.2017
+
+24.07.2017
+
+§ 53 Abs. 1, lit. e)
+
+eingefügt
+
+KB 19.07.2017
+
+11.07.2017
+
+24.07.2017
+
+§ 53 Abs. 2
+
+aufgehoben
+
+KB 19.07.2017
+
+11.07.2017
+
+24.07.2017
+
+§ 53 Abs. 3
+
+aufgehoben
+
+KB 19.07.2017
+
+11.07.2017
+
+24.07.2017
+
+§ 55a Abs. 1
+
+geändert
+
+KB 19.07.2017
+
+17.12.2019
+
+01.01.2020
+
+Titel IV. 2.
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 26 Abs. 1
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 26 Abs. 2
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 27 Abs. 1
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 27 Abs. 2
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 27 Abs. 4
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 27 Abs. 5
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 28 Abs. 1
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 31 Abs. 1
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 32 Abs. 1
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 33 Abs. 1
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 33 Abs. 2
+
+geändert
+
+KB 04.01.2020
+
+15
+
+RiE 164.110
+
+Besoldung und Entschädigung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+17.12.2019
+
+01.01.2020
+
+§ 33 Abs. 3
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 33 Abs. 4
+
+geändert
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+§ 33 Abs. 5
+
+eingefügt
+
+KB 04.01.2020
+
+17.12.2019
+
+01.01.2020
+
+Anhang RiE 164.110
+
+Name und Inhalt geändert
+
+KB 04.01.2020
+
+07.12.2021
+
+01.01.2022
+
+§ 40 Abs. 1
+
+geändert
+
+KB 11.12.2021
+
+26.04.2022
+
+01.05.2022
+
+§ 14 Abs. 1
+
+geändert
+
+KB 30.04.2022
+
+04.07.2023
+
+01.10.2023
+
+§ 13 Abs. 1
+
+geändert
+
+KB 08.07.2023
+
+04.07.2023
+
+01.10.2023
+
+§ 13a
+
+aufgehoben
+
+KB 08.07.2023
+
+04.07.2023
+
+01.10.2023
+
+§ 13b
+
+eingefügt
+
+KB 08.07.2023
+
+04.07.2023
+
+01.10.2023
+
+§ 13c
+
+eingefügt
+
+KB 08.07.2023
+
+12.12.2023
+
+01.01.2024
+
+§ 3 Abs. 1
+
+geändert
+
+KB 16.12.2023
+
+12.12.2023
+
+01.01.2024
+
+§ 3 Abs. 2
+
+geändert
+
+KB 16.12.2023
+
+12.12.2023
+
+01.01.2024
+
+§ 3 Abs. 4
+
+geändert
+
+KB 16.12.2023
+
+12.12.2023
+
+01.01.2024
+
+§ 3 Abs. 5
+
+geändert
+
+KB 16.12.2023
+
+12.12.2023
+
+01.01.2024
+
+§ 37 Abs. 1
+
+geändert
+
+KB 16.12.2023
+
+12.12.2023
+
+01.01.2024
+
+§ 37 Abs. 1bis
+
+eingefügt
+
+KB 16.12.2023
+
+12.12.2023
+
+01.01.2024
+
+§ 47 Abs. 2
+
+aufgehoben
+
+KB 16.12.2023
+
+16
+
+RiE 164.110
+
+Besoldung und Entschädigung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+09.12.2008
+
+01.01.2009
+
+Erstfassung
+
+KB 17.12.2008
+
+§ 2 Abs. 1
+
+21.06.2016
+
+01.07.2016
+
+geändert
+
+KB 29.06.2016
+
+§3
+
+21.06.2016
+
+01.07.2016
+
+Titel geändert
+
+KB 29.06.2016
+
+§ 3 Abs. 1
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+KB 16.12.2023
+
+§ 3 Abs. 1, lit. a)
+
+21.06.2016
+
+01.07.2016
+
+eingefügt
+
+KB 29.06.2016
+
+§ 3 Abs. 1, lit. b)
+
+21.06.2016
+
+01.07.2016
+
+eingefügt
+
+KB 29.06.2016
+
+§ 3 Abs. 1, lit. c)
+
+21.06.2016
+
+01.07.2016
+
+eingefügt
+
+KB 29.06.2016
+
+§ 3 Abs. 2
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+KB 16.12.2023
+
+§ 3 Abs. 3
+
+21.06.2016
+
+01.07.2016
+
+eingefügt
+
+KB 29.06.2016
+
+§ 3 Abs. 4
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+KB 16.12.2023
+
+§ 3 Abs. 5
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+KB 16.12.2023
+
+§ 3a
+
+21.06.2016
+
+01.07.2016
+
+eingefügt
+
+KB 29.06.2016
+
+§ 4 Abs. 2
+
+21.06.2016
+
+01.07.2016
+
+geändert
+
+KB 29.06.2016
+
+§ 5 Abs. 4
+
+21.06.2016
+
+01.07.2016
+
+geändert
+
+KB 29.06.2016
+
+§ 7 Abs. 2
+
+07.07.2015
+
+01.08.2015
+
+geändert
+
+KB 18.07.2015
+
+§ 7 Abs. 3
+
+07.07.2015
+
+01.08.2015
+
+geändert
+
+KB 18.07.2015
+
+§ 10a
+
+17.12.2013
+
+01.01.2014
+
+eingefügt
+
+-
+
+§ 13 Abs. 1
+
+04.07.2023
+
+01.10.2023
+
+geändert
+
+KB 08.07.2023
+
+§ 13a
+
+21.06.2016
+
+01.07.2016
+
+eingefügt
+
+KB 29.06.2016
+
+§ 13a
+
+04.07.2023
+
+01.10.2023
+
+aufgehoben
+
+KB 08.07.2023
+
+§ 13b
+
+04.07.2023
+
+01.10.2023
+
+eingefügt
+
+KB 08.07.2023
+
+§ 13c
+
+04.07.2023
+
+01.10.2023
+
+eingefügt
+
+KB 08.07.2023
+
+§ 14 Abs. 1
+
+26.04.2022
+
+01.05.2022
+
+geändert
+
+KB 30.04.2022
+
+§ 15 Abs. 3
+
+21.06.2016
+
+01.07.2016
+
+geändert
+
+KB 29.06.2016
+
+§ 22 Abs. 2
+
+07.07.2015
+
+01.08.2015
+
+geändert
+
+KB 18.07.2015
+
+§ 24 Abs. 1
+
+21.06.2016
+
+01.07.2016
+
+geändert
+
+KB 29.06.2016
+
+Titel IV. 2.
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 26 Abs. 1
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 26 Abs. 2
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 27 Abs. 1
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 27 Abs. 2
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 27 Abs. 4
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 27 Abs. 5
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 28 Abs. 1
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 31 Abs. 1
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 32 Abs. 1
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 33 Abs. 1
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 33 Abs. 2
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 33 Abs. 3
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 33 Abs. 4
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 33 Abs. 5
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+KB 04.01.2020
+
+§ 37 Abs. 1
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+KB 16.12.2023
+
+§ 37 Abs. 1bis
+
+12.12.2023
+
+01.01.2024
+
+eingefügt
+
+KB 16.12.2023
+
+§ 38 Abs. 1
+
+21.06.2016
+
+01.07.2016
+
+geändert
+
+KB 29.06.2016
+
+§ 40 Abs. 1
+
+07.12.2021
+
+01.01.2022
+
+geändert
+
+KB 11.12.2021
+
+§ 47 Abs. 2
+
+12.12.2023
+
+01.01.2024
+
+aufgehoben
+
+KB 16.12.2023
+
+Titel a)
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 18.07.2015
+
+17
+
+RiE 164.110
+
+Besoldung und Entschädigung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 53 Abs. 1
+
+11.07.2017
+
+24.07.2017
+
+geändert
+
+KB 19.07.2017
+
+§ 53 Abs. 1, lit. a)
+
+11.07.2017
+
+24.07.2017
+
+eingefügt
+
+KB 19.07.2017
+
+§ 53 Abs. 1, lit. b)
+
+11.07.2017
+
+24.07.2017
+
+eingefügt
+
+KB 19.07.2017
+
+§ 53 Abs. 1, lit. c)
+
+11.07.2017
+
+24.07.2017
+
+eingefügt
+
+KB 19.07.2017
+
+§ 53 Abs. 1, lit. d)
+
+11.07.2017
+
+24.07.2017
+
+eingefügt
+
+KB 19.07.2017
+
+§ 53 Abs. 1, lit. e)
+
+11.07.2017
+
+24.07.2017
+
+eingefügt
+
+KB 19.07.2017
+
+§ 53 Abs. 2
+
+11.07.2017
+
+24.07.2017
+
+aufgehoben
+
+KB 19.07.2017
+
+§ 53 Abs. 3
+
+11.07.2017
+
+24.07.2017
+
+aufgehoben
+
+KB 19.07.2017
+
+Titel b)
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 18.07.2015
+
+§ 55a
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 18.07.2015
+
+§ 55a Abs. 1
+
+11.07.2017
+
+24.07.2017
+
+geändert
+
+KB 19.07.2017
+
+§ 55b
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 18.07.2015
+
+§ 55c
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 18.07.2015
+
+§ 55d
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 18.07.2015
+
+§ 55e
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 18.07.2015
+
+§ 55f
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 18.07.2015
+
+Anhang RiE 164.110
+
+17.12.2019
+
+01.01.2020
+
+Name und Inhalt geändert
+
+KB 04.01.2020
+
+18
 
 Anhang RIE 164.110
 
