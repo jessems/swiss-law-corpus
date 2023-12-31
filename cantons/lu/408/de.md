@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "408"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2018-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/408/versions/3248/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/408/versions/4146/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10130"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schuldienste
 
-vom 21.12.1999 (Stand 01.04.2018)
+vom 21.12.1999 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -205,7 +205,7 @@ beschliesst:
 
 <sup>1</sup> In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung[^3] gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste enthalten. \*
 
-<sup>2</sup> Für die Schulsozialarbeit werden den Standortgemeinden separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet. \*
+<sup>2</sup> … \*
 
 ###### § 19 \* …
 
@@ -292,6 +292,7 @@ G 1999 392
 | § 18 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
 | § 18 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 18 Abs. 2 | 20.02.2018 | 01.04.2018 | geändert | G 2018-016 |
+| § 18 Abs. 2 | 27.06.2023 | 01.01.2024 | aufgehoben | G 2023-063 |
 | § 19 | 01.02.2011 | 01.03.2011 | aufgehoben | G 2011 70 |
 | § 21a | 24.05.2016 | 01.08.2016 | eingefügt | G 2016 83 |
 | § 21a | 20.02.2018 | 01.04.2018 | aufgehoben | G 2018-016 |
@@ -350,6 +351,7 @@ G 1999 392
 | 20.02.2018 | 01.04.2018 | § 18 Abs. 2 | geändert | G 2018-016 |
 | 20.02.2018 | 01.04.2018 | § 21a | aufgehoben | G 2018-016 |
 | 20.02.2018 | 01.04.2018 | § 21b | eingefügt | G 2018-016 |
+| 27.06.2023 | 01.01.2024 | § 18 Abs. 2 | aufgehoben | G 2023-063 |
 
 [^1]: SRL Nr. 400a
 [^2]: Gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501), wurde in den §§ 11, 13, 14, 16 und 19 die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
