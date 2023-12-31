@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.11"
 title: "Altersbetreuungs- und Pflegeverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/232341/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4176"
 format: "pdf"
 ---
@@ -14,11 +14,12 @@ format: "pdf"
 941.11
 
 Altersbetreuungs- und Pflegeverordnung (APV)
-Vom 20. März 2018 (Stand 1. Januar 2023)
+Vom 20. März 2018 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
 19841) und das Altersbetreuungs- und Pflegegesetz vom 16. November 20172), *
 beschliesst:
+
 1 Bewilligung, Aufsicht und Qualität
 § 1
 Bewilligungsgesuch für stationäre Einrichtungen
@@ -225,7 +226,7 @@ Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der zuständig
 § 10a * Kostenrechnung und Leistungsstatistik
 1
 Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung, die Anlagebuchhaltung und die Leistungsstatistik gemäss der Erfassungsmethodik der
-Fachgruppe Monitoring APH vom Dezember 2022 (Anhang 1). *
+Fachgruppe Monitoring APH vom Dezember 2023 (Anhang 1). *
 2
 Sie lassen sich die Einhaltung der Erfassungsmethodik durch eine akkreditierte Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben, bis Ende Mai des Folgejahres ein. *
 § 11
@@ -284,7 +285,7 @@ und Vertretern des Kantons und der Gemeinden.
 § 15
 Verfahren
 1
-Die Direktion kann Gesuche, die vollständig sind und den Anforderungen ent sprechen, der Fachkommission zur fachlichen Beurteilung vorlegen.
+Die Direktion kann Gesuche, die vollständig sind und den Anforderungen entsprechen, der Fachkommission zur fachlichen Beurteilung vorlegen.
 2
 Der Entscheid erfolgt durch die Direktion unter Berücksichtigung der zur Verfügung stehenden finanziellen Mittel.
 
@@ -328,7 +329,7 @@ Betriebsbewilligung einzuholen.
 § 19
 Übergangsbestimmung betreffend Investitionsbeiträge
 1
-Für Gesuche um Investitionsbeiträge sowie für die Verzinsung der Investitionsbeiträge nach §§ 47 und 49 des Altersbetreuungs- und Pflegegesetzes 10)
+Für Gesuche um Investitionsbeiträge sowie für die Verzinsung der Investitionsbeiträge nach §§ 47 und 49 des Altersbetreuungs- und Pflegegesetzes10)
 gelten die §§ 3–9 der Verordnung zum Gesetz über die Betreuung und Pflege
 im Alter vom 5. Dezember 200611) in der Fassung vom 1. Januar 2017.
 
@@ -346,7 +347,7 @@ GS 2018.020
 941.11
 
 Bauliche Veränderungen an Objekten, die mit Investitionsbeiträgen nach
-§§ 17–21 des Gesetzes über die Betreuung und Pflege im Alter vom 20. Oktober 200512) oder § 47 des Altersbetreuungs- und Pflegegesetzes 13) mitfinanziert
+§§ 17–21 des Gesetzes über die Betreuung und Pflege im Alter vom 20. Oktober 200512) oder § 47 des Altersbetreuungs- und Pflegegesetzes13) mitfinanziert
 worden sind, müssen der Direktion vor Baubeginn gemeldet werden.
 2
 
@@ -472,6 +473,26 @@ eingefügt
 
 GS 2023.009
 
+23.01.2024
+
+01.01.2024
+
+§ 10a Abs. 1
+
+geändert
+
+GS 2024.007
+
+23.01.2024
+
+01.01.2024
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2024.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.020
@@ -571,6 +592,16 @@ geändert
 
 GS 2023.009
 
+§ 10a Abs. 1
+
+23.01.2024
+
+01.01.2024
+
+geändert
+
+GS 2024.007
+
 § 10a Abs. 2
 
 03.12.2019
@@ -591,6 +622,16 @@ eingefügt
 
 GS 2023.009
 
+Anhang 1
+
+23.01.2024
+
+01.01.2024
+
+Name und Inhalt geändert
+
+GS 2024.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.020
@@ -598,15 +639,15 @@ GS 2018.020
 Erfassungsmethodik
 für die Alters- und Pflegeheime im
 Kanton Basel-Landschaft
-Rückwirkend ab 1. Januar 2023 und für die Führung der
-Kostenrechnung ab Betriebsjahr 2022 gültig
+Rückwirkend ab 1. Januar 2024 und für die Führung der
+Kostenrechnung ab Betriebsjahr 2023 gültig
 Erstellt durch die Fachgruppe Monitoring APH
-Version IV vom Dezember 2022
+Version V vom Dezember 2023
 
 Inhaltsverzeichnis:
 1. Einleitung ................................................................................................... 2
 1.1 Geltungsbereich und Einschränkungen der Erfassungsmethodik................ 2
-1.2 Gesetzliche Grundlagen ............................................................................. 2
+1.2 Gesetzliche Grundlagen.............................................................................. 2
 1.3 Erforderliche Materialien ............................................................................. 2
 2. Methodik zur Erfassung der Kosten- und Leistungsrechnung.................... 2
 2.1
@@ -621,15 +662,19 @@ Dienstleistende Kostenstellen: Umlageschlüssel / Umlagetechnik .............. 3
 
 Verteilung der Pflegekosten ........................................................................ 3
 
+2.4
+
+Anwendung eines erlasskonformen Pflegebedarfserfassungsinstruments .. 3
+
 3. Methodik zur Erfassung der Anlagebuchhaltung ....................................... 3
-4. Weitere Bestimmungen.............................................................................. 4
+4. Weitere Bestimmungen .............................................................................. 4
 4.1
 
 Behandlung eines allfälligen Gewinns in der Finanzbuchhaltung ................ 4
 
 4.2
 
-Ausfinanzierung von BVG ........................................................................... 4
+Ausfinanzierung von BVG............................................................................. 4
 
 1. Einleitung
 1.1 Geltungsbereich und Einschränkungen der Erfassungsmethodik
@@ -689,10 +734,14 @@ Die im Handbuch Kostenrechnung Artiset auf S. 31 aufgeführten dienstleistenden 
 (010, 015, 020, 030, 041, 042 und 060) sind zwingend zu führen. Bei sämtlichen Umlageschlüsseln für die dienstleistenden Kostenstellen sind die «Minimalschlüssel» bindend. «Varianten» sind
 nur in Ausnahmefällen mit nachvollziehbarer Begründung und nach Genehmigung durch die Fachgruppe Monitoring APH zugelassen.
 Wird eine bestimmte Dienstleistung wie bspw. «041 Wäscherei» aus dem Betrieb ausgelagert,
-kann anstelle des Minimalschlüssels der Rechnungsbetrag verwendet werden. 1
+kann anstelle des Minimalschlüssels der Rechnungsbetrag verwendet werden.1
 2.3 Verteilung der Pflegekosten
 Für die nicht direkt zurechenbaren Kosten ist die Kostenstelle «Pflege allgemein» zu führen. Diese
-Kosten werden im Verhältnis 70% KVG-Pflege zu 30% Betreuung umgelegt. Im Register 7 («Verteilschlüssel Pflege») sind die Lohnkosten der Pflege mit demselben Schlüssel zu verteilen.
+Kosten werden im Register «7. Verteilschlüssel Pflege») nach dem Ergebnis der Zeiterfassungsstudie 2021/2022 umgelegt. Die Lohnkosten der Aktivierung werden im Register «5. Umlagen» im
+Konto 091 ebenfalls nach dem Ergebnis der Zeiterfassungsstudie 2021/2022 umgelegt.
+2.4 Anwendung eines erlasskonformen Pflegebedarfserfassungsinstruments
+Die Pflegeheimleitung bestätigt, dass das angewendete Pflegebedarfserfassungsinstrument den
+Vorgaben gemäss § 1ter Art 1 VO über die Finanzierung von Pflegeleistungen entspricht.
 
 3. Methodik zur Erfassung der Anlagebuchhaltung
 Die Anlagebuchhaltung ist ein Nebenbuch der Finanzbuchhaltung und der Kostenrechnung. Hier
@@ -700,14 +749,16 @@ werden die mehrjährig nutzbaren Anlagen einer Institution erfasst und verwaltet
 die art-, mengen- und wertmässige Zusammensetzung der Investitionsgüter, welche zur Leistungserbringung notwendig sind.
 Aufgabe der Anlagebuchhaltung ist in erster Linie der Nachweis und die Bewertung des eingesetzten Anlagevermögens und die Ermittlung des Werteverzehrs in Form von Abschreibungen. Zudem
 dient sie als Grundlage für eine angemessene Verzinsung des eingesetzten Kapitals.
-Die Vorgaben im Handbuch Anlagebuchhaltung für Alters- und Pflegeheime Artiset, Version 2019,
-sind verbindlich.
 
-1 Sinngemäss Beiblatt zur Erfassungsmethodik vom 7. April 2022 nach Genehmigung durch die Fachgruppe
+1
 
+Sinngemäss Beiblatt zur Erfassungsmethodik vom 7. April 2022 nach Genehmigung durch die Fachgruppe
 Monitoring APH
 
 Seite 3
+
+Die Vorgaben im Handbuch Anlagebuchhaltung für Alters- und Pflegeheime Artiset, Version 2019,
+sind verbindlich.
 
 4. Weitere Regelungen
 4.1 Behandlung eines allfälligen Gewinnes in der Finanzbuchhaltung
@@ -718,16 +769,17 @@ Buchführung erfolgen. Zum Beispiel «Rückstellungen für Sanierungs- und/oder 
 Rückstellungen sind zweckgebunden, nicht verzinslich und in der Bilanz gesondert auszuweisen.
 APH mit privater Trägerschaft haben Rückstellungen nach den der Gesellschaftsform entsprechenden gesetzlichen Vorgaben vorzunehmen.
 Bei steuerpflichtigen Unternehmen sind die Steuergesetze zu beachten.
+
 4.2 Ausfinanzierungen von BVG
 Ausfinanzierungen von BVG unterstehen dem Betriebszweck und werden in der Kostenrechnung
 über einen Zeitraum von 10 Jahren geltend gemacht. Die Verbuchung der jährlichen Rate erfolgt
-über den Sozialversicherungsaufwand in der Kontenklasse 3 «Personalaufwand» und die dienstleistende Kostenstelle 030 «Verwaltung». 2 Die Revision muss die korrekte Geltendmachung im
+über den Sozialversicherungsaufwand in der Kontenklasse 3 «Personalaufwand» und die dienstleistende Kostenstelle 030 «Verwaltung».2 Die Revision muss die korrekte Geltendmachung im
 Prüfbericht ausweisen.
 
-Liestal, 24. Januar 2023
+Liestal, 23. Januar 2024
 
-2 Diese Bestimmung wurde mit Zirkularbeschluss vom 24. Mai 2022 der Fachgruppe Monitoring APH ge-
+2
 
-mäss 2.2 dieser Erfassungsmethodik gutgeheissen.
+Diese Bestimmung wurde mit Zirkularbeschluss vom 24. Mai 2022 der Fachgruppe Monitoring APH gemäss 2.2 dieser Erfassungsmethodik gutgeheissen.
 
 Seite 4
