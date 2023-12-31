@@ -3,208 +3,126 @@ jurisdiction: "BE"
 number: "161.111.2"
 title: "Reglement über Steuerung von Finanzen und Leistungen der Justiz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132711/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23642"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Règlement sur le pilotage des finances et des prestations de la justice (RFinJ)
 
-161.111.2
-
-Règlement
-sur le pilotage des finances et des prestations de la justice (RFinJ)
-du 27.04.2010 (état au 01.01.2011)
+du 27.04.2010 (état au 01.01.2024)
 
 La Direction de la magistrature du canton de Berne,
-en application de l’article 18, alinéa 1, lettres d, i et k de la loi du 11 juin 2009
-sur l’organisation des autorités judiciaires et du Ministère public (LOJM) 1), ainsi
-que de l’article 36a, alinéa 2 de la loi du 26 mars 2002 sur le pilotage des
-finances et des prestations (LFP)2),
+
+en application de l’article 18, alinéa 1, lettres d, k et m de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)[^1], \*
+
 arrête:
 
-1 Généralités
-Art. 1
-Champ d’application et objet
-1
-Le présent règlement s’applique aux autorités judiciaires et au Ministère
-public.
-2
+# 1 Généralités
 
-a
-b
-c
+###### Art. 1 Champ d’application et objet
 
-Il règle
-la comptabilité,
-les compétences en matière d’autorisation des dépenses,
-le controlling.
+<sup>1</sup> Le présent règlement s’applique aux autorités judiciaires et au Ministère public.
 
-Art. 2
-Droit complémentaire
-1
-Sauf disposition contraire du présent règlement, l’ordonnance du 3 décembre
-2003 sur le pilotage des finances et des prestations 3) est applicable par
-analogie.
+<sup>2</sup> Il règle
 
-2 Compétences en matière d’autorisation de dépenses
-Art. 3
-Cour suprême, Tribunal administratif, Parquet général
-1
-La Cour suprême, le Tribunal administratif et le Parquet général autorisent les
-dépenses suivantes:
-a
-1)
+- a la comptabilité,
+- b les compétences en matière d’autorisation des dépenses,
+- c le controlling.
 
-dépense nouvelle unique inférieure ou égale à 250 000 francs,
+###### Art. 2 Droit complémentaire
 
-RSB 161.1
-RSB 620.0
-3)
-RSB 621.1
-* Tableaux des modifications à la fin du document
-10-87
-2)
+<sup>1</sup> Sauf disposition contraire du présent règlement, l'ordonnance du 16 novembre 2022 (OFin)[^2] sur les finances est applicable par analogie. \*
 
-161.111.2
-b
-c
-d
+# 2 Compétences en matière d’autorisation de dépenses
 
-2
+###### Art. 3 Cour suprême, Tribunal administratif, Parquet général
 
-dépense nouvelle périodique inférieure ou égale à 50 000 francs,
-dépense liée unique inférieure ou égale à 500 000 francs,
-dépense liée périodique inférieure ou égale à 100 000 francs.
+<sup>1</sup> La Cour suprême, le Tribunal administratif et le Parquet général autorisent les dépenses suivantes:
 
-Art. 4
+- a dépense nouvelle unique inférieure ou égale à 250 000 francs,
+- b dépense nouvelle périodique inférieure ou égale à 50 000 francs,
+- c dépense liée unique inférieure ou égale à 500 000 francs,
+- d dépense liée périodique inférieure ou égale à 100 000 francs.
 
-Présidence de la Direction de la magistrature, chef ou cheffe de
-l’état-major des ressources
-1
-Le président ou la présidente de la Direction de la magistrature, ainsi que le
-chef ou la cheffe de l’état-major des ressources sont compétents pour autoriser
-les dépenses suivantes:
-a
-b
-c
-d
+###### Art. 4 Présidence de la Direction administrative de la magistrature, cheffe ou chef de l’état-major des ressources \*
 
-dépense nouvelle unique inférieure ou égale à 50 000 francs,
-dépense nouvelle périodique inférieure ou égale à 10 000 francs,
-dépense liée unique inférieure ou égale à 100 000 francs,
-dépense liée périodique inférieure ou égale à 20 000 francs.
+<sup>1</sup> La présidente ou le président de la Direction administrative de la magistrature, ainsi que la cheffe ou le chef de l’état-major des ressources sont compétents pour autoriser les dépenses suivantes: \*
 
-Art. 5
-Crédits d’engagement pluriannuels
-1
-Les crédits d’engagement pluriannuels sont autorisés par la Direction de la
-magistrature, dans la mesure où la dépense totale dépasse 100 000 francs et
-que le Grand Conseil ou le peuple n’est pas compétent.
-Art. 6
-Autorisation de dépenses selon l’article 48, alinéa 3 LFP
-1
-L’état-major des ressources transmet pour information à la Commission des
-finances du Grand Conseil, au Contrôle des finances et à la Direction des
-finances les autorisations de dépenses de la Direction de la magistrature
-concernant des dépenses liées au sens de l’article 48, alinéa 3 LFP.
-Art. 7
+- a dépense nouvelle unique inférieure ou égale à 50 000 francs,
+- b dépense nouvelle périodique inférieure ou égale à 10 000 francs,
+- c dépense liée unique inférieure ou égale à 100 000 francs,
+- d dépense liée périodique inférieure ou égale à 20 000 francs.
 
-Délégation de compétences en matière d’autorisation de
-dépenses
-1
-La Cour suprême, le Tribunal administratif et le Parquet général peuvent
-déléguer totalement ou partiellement leurs compétences en matière
-d’autorisation de dépenses selon l’article 4 à des unités organisationnelles
-mentionnées dans leurs règlements internes ou à des autorités judiciaires ou
-de poursuite pénale soumises à leur surveillance.
-2
+###### Art. 5 Crédits d’engagement pluriannuels
 
-La délégation de compétences en matière d’autorisation de dépenses doit
-être communiquée au Contrôle des finances dans les plus brefs délais.
-3
+<sup>1</sup> Les crédits d’engagement pluriannuels sont autorisés par la Direction administrative de la magistrature, dans la mesure où la dépense totale dépasse 100 000 francs et que le Grand Conseil ou le peuple n’est pas compétent. \*
 
-La Direction de la magistrature, la Cour suprême, le Tribunal administratif et
-le Parquet général peuvent limiter ou retirer les compétences en matière
-d’autorisation de dépenses à l’un des organes qui leur sont subordonnés ou à
-l’une des autorités judiciaires ou de poursuite pénale soumises à leur
-surveillance.
+###### Art. 6 Autorisation de dépenses selon l’article 30, alinéa 3 LFin[^3] \*
 
-3
+<sup>1</sup> L’état-major des ressources transmet pour information à la Commission de justice du Grand Conseil, au Contrôle des finances et à la Direction des finances les autorisations de dépenses de la Direction administrative de la magistrature concernant des dépenses liées au sens de l’article 30, alinéa 3 LFin. \*
 
-161.111.2
+###### Art. 7 Délégation de compétences en matière d’autorisation de dépenses
 
-3 Controlling
-Art. 8
-Mesures de pilotage
-1
-La Direction de la magistrature arrête les mesures de pilotage des prestations
-et des moyens disponibles qui sont nécessaires.
-Art. 9
-Controlling des unités
-1
-La Cour suprême, le Tribunal administratif, le Parquet général et les unités
-organisationnelles comptables alignent leur controlling sur celui de la Direction
-de la magistrature ou du Conseil-exécutif.
+<sup>1</sup> La Cour suprême, le Tribunal administratif et le Parquet général peuvent déléguer totalement ou partiellement leurs compétences en matière d’autorisation de dépenses selon l’article 3 à des unités organisationnelles mentionnées dans leurs règlements internes ou à des autorités judiciaires ou de poursuite pénale soumises à leur surveillance. \*
 
-4 Entrée en vigueur
-Art. 10
-1
-Le présent règlement entre en vigueur le 1er janvier 2011.
+<sup>2</sup> La délégation de compétences en matière d’autorisation de dépenses doit être communiquée au Contrôle des finances dans les plus brefs délais.
 
-Berne, le 27 avril 2010
+<sup>3</sup> La Direction administrative de la magistrature, la Cour suprême, le Tribunal administratif et le Parquet général peuvent limiter ou retirer les compétences en matière d’autorisation de dépenses à l’un des organes qui leur sont subordonnés ou à l’une des autorités judiciaires ou de poursuite pénale soumises à leur surveillance. \*
 
-Au nom de la Direction de la magistrature,
-le président: Trenkel
-le chef de l’état-major des ressources:
-Cappis
+# 3 Controlling
 
-161.111.2
+###### Art. 8 Mesures de pilotage
 
-4
+<sup>1</sup> La Direction administrative de la magistrature arrête les mesures de pilotage des prestations et des moyens disponibles qui sont nécessaires. \*
+
+###### Art. 9 Controlling des unités
+
+<sup>1</sup> La Cour suprême, le Tribunal administratif, le Parquet général et les unités organisationnelles comptables alignent leur controlling sur celui de la Direction administrative de la magistrature ou du Conseil-exécutif. \*
+
+# 4 Entrée en vigueur
+
+###### Art. 10
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1er janvier 2011.
+
+Berne, le 27 avril 2010 Au nom de la Direction de la magistrature, le président: Trenkel le chef de l’état-major des ressources: Cappis
 
 Tableau des modifications par date de décision
-Décision
-27.04.2010
 
-Entrée en
-vigueur
-01.01.2011
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-10-87
-
-5
-
-161.111.2
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 27.04.2010 | 01.01.2011 | Texte législatif | première version | 10-87 |
+| 09.11.2023 | 01.01.2024 | Préambule | modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 2 al. 1 | modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 4 | titre modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 4 al. 1 | modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 5 al. 1 | modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 6 | titre modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 6 al. 1 | modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 7 al. 1 | modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 7 al. 3 | modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 8 al. 1 | modifié | 23-096 |
+| 09.11.2023 | 01.01.2024 | Art. 9 al. 1 | modifié | 23-096 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 27.04.2010 | 01.01.2011 | première version | 10-87 |
+| Préambule | 09.11.2023 | 01.01.2024 | modifié | 23-096 |
+| Art. 2 al. 1 | 09.11.2023 | 01.01.2024 | modifié | 23-096 |
+| Art. 4 | 09.11.2023 | 01.01.2024 | titre modifié | 23-096 |
+| Art. 4 al. 1 | 09.11.2023 | 01.01.2024 | modifié | 23-096 |
+| Art. 5 al. 1 | 09.11.2023 | 01.01.2024 | modifié | 23-096 |
+| Art. 6 | 09.11.2023 | 01.01.2024 | titre modifié | 23-096 |
+| Art. 6 al. 1 | 09.11.2023 | 01.01.2024 | modifié | 23-096 |
+| Art. 7 al. 1 | 09.11.2023 | 01.01.2024 | modifié | 23-096 |
+| Art. 7 al. 3 | 09.11.2023 | 01.01.2024 | modifié | 23-096 |
+| Art. 8 al. 1 | 09.11.2023 | 01.01.2024 | modifié | 23-096 |
+| Art. 9 al. 1 | 09.11.2023 | 01.01.2024 | modifié | 23-096 |
 
-Texte législatif
-
-27.04.2010
-
-Entrée en
-vigueur
-01.01.2011
-
-Modification
-
-Référence ROB
-
-première version
-
-10-87
+[^1]: RSB 161.1
+[^2]: RSB 621.1
+[^3]: RSB 620.0
