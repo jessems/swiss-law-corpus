@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2022-05-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/173.000/versions/2028/show_as_json"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/173.000/versions/2237/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsorganisationsgesetz
 
 (GOG)
 
-vom 25.04.2010 (Stand 01.05.2022)
+vom 25.04.2010 (Stand 01.01.2024)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -383,11 +383,11 @@ beschliesst:
 
 ###### Art. 45 Gebühren
 
-<sup>1</sup> Die richterlichen Behörden im Sinne dieses Gesetzes erheben für ihre Entscheide grundsätzlich Gebühren bis Fr. 20'000.--.
+<sup>1</sup> Die richterlichen Behörden im Sinne dieses Gesetzes erheben für ihre Entscheide grundsätzlich Gebühren bis Fr. 90'000.--. \*
 
-<sup>2</sup> Der Gebührenrahmen erhöht sich in besonders aufwendigen Fällen und bei Streitwerten von mehr als Fr. 1'000'000.-- auf das Vierfache.
+<sup>2</sup> Der Gebührenrahmen erhöht sich in besonders aufwendigen Fällen oder bei Streitwerten von mehr als Fr. 1'000'000.-- auf das Vierfache. \*
 
-<sup>3</sup> Der Gebührenrahmen ist indexgebunden (Landesindex der Konsumentenpreise, Stand 31. März 2010).
+<sup>3</sup> Der Gebührenrahmen ist indexgebunden (Landesindex der Konsumentenpreise, Stand 31. März 2023). \*
 
 <sup>4</sup> Die nähere Ausgestaltung des Gebührentarifs wird durch den Grossen Rat auf dem Verordnungsweg geregelt.
 
@@ -456,6 +456,9 @@ cGS -
 | 09.05.2021 | 01.06.2021 | Art. 24 Abs. 2, b) | geändert | 2021-10 |
 | 24.04.2022 | 01.05.2022 | Art. 3 Abs. 1, 1. | geändert | 2022-14 |
 | 24.04.2022 | 01.05.2022 | Art. 7 Abs. 1 | geändert | 2022-14 |
+| 30.04.2023 | 01.01.2024 | Art. 45 Abs. 1 | geändert | 2023-15 |
+| 30.04.2023 | 01.01.2024 | Art. 45 Abs. 2 | geändert | 2023-15 |
+| 30.04.2023 | 01.01.2024 | Art. 45 Abs. 3 | geändert | 2023-15 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -506,6 +509,9 @@ cGS -
 | Art. 24 Abs. 2, b) | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 30 | 28.04.2019 | 01.01.2021 | Titel geändert | 2020-27 |
 | Art. 31 Abs. 2 | 27.04.2014 | 01.08.2014 | geändert | - |
+| Art. 45 Abs. 1 | 30.04.2023 | 01.01.2024 | geändert | 2023-15 |
+| Art. 45 Abs. 2 | 30.04.2023 | 01.01.2024 | geändert | 2023-15 |
+| Art. 45 Abs. 3 | 30.04.2023 | 01.01.2024 | geändert | 2023-15 |
 | Art. 46a | 29.04.2012 | 29.04.2012 | eingefügt | - |
 | Art. 46a | 11.03.2014 | 11.03.2014 | aufgehoben | - |
 
