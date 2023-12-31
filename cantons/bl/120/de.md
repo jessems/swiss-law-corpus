@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/3683/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/3916/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3223"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte \*
 
 (GpR)
 
-Vom 07.09.1981 (Stand 01.01.2023)
+Vom 07.09.1981 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -55,7 +55,7 @@ beschliesst:[^2]
 
 <sup>4</sup> In das kantonale bzw. kommunale Stimmregister sind einzutragen: \*
 
-- a. \* alle Schweizer- und Schweizerinnen, die das 18. Altersjahr zurückgelegt haben, in der Gemeinde angemeldet sind und wohnen, sofern sie nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden;
+- a. \* alle Schweizerinnen und Schweizer, die das 18. Altersjahr zurückgelegt haben, in der Gemeinde angemeldet sind und wohnen, sofern sie nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden;
 - b. \* Auslandschweizerinnen und Auslandschweizer gemäss Art. 19 des Bundesgesetzes über Schweizer Personen und Institutionen im Ausland (Auslandschweizergesetz, ASG) vom 26. September 2014[^3].
 
 <sup>5</sup> Das Stimmregister steht allen Stimmberechtigten zur Einsicht offen. Das Erstellen von Kopien ist nicht erlaubt. \*
@@ -115,6 +115,10 @@ beschliesst:[^2]
 <sup>3</sup> Der Regierungsrat kann die Ausübung der elektronischen Stimmabgabe örtlich, sachlich und zeitlich eingrenzen.
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### § 7b \* Ausgestaltung der Wahl- und Abstimmungsunterlagen
+
+<sup>1</sup> Bei der Ausgestaltung der Wahl- und Abstimmungsunterlagen ist auf die Bedürfnisse von Menschen mit Behinderungen Rücksicht zu nehmen.
 
 # 2 Gemeinsame Bestimmungen für Abstimmungen und Wahlen
 
@@ -608,7 +612,9 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Stimmberechtigten müssen ihre Namen und Vornamen handschriftlich und leserlich auf die Unterschriftenliste schreiben sowie zusätzlich ihre eigenhändige Unterschrift beifügen. \*
 
-<sup>2</sup> Sie müssen alle weiteren Angaben machen, die zur Feststellung ihrer Identität nötig sind, wie Geburtsdatum und Adresse. \*
+<sup>1<sup>bis</sup></sup> Schreibunfähige Stimmberechtigte können die Eintragung ihres Namenszuges durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt der empfangenen Anweisungen Stillschweigen. \*
+
+<sup>2</sup> Die Stimmberechtigten müssen alle weiteren Angaben machen, die zur Feststellung ​ihrer Identität nötig sind, wie Geburtsdatum und Adresse. \*
 
 <sup>3</sup> Sie dürfen das gleiche Referendumsbegehren nur einmal unterschreiben. \*
 
@@ -779,7 +785,7 @@ Bei Initiativen und gegenübergestellten Gegenvorschlägen entfällt das Vernehm
 
 <sup>4</sup> Der Regierungsrat trifft geeignete Massnahmen zur Wahrung der Behandlungsfristen.
 
-<sup>5</sup> Im Falle eines Säumnisses legt das Präsidium des Kantonsgerichts (Abteilung Verfassungs- und Verwaltungsrecht) auf Antrag des Initiativkomitees nach Anhören des Regierungsrates und des Landrates den Abstimmungstermin fest. \*
+<sup>5</sup> Im Falle eines Säumnisses legt das Präsidium des Kantonsgerichts (Abteilung Verfassungs- und Verwaltungsrecht) auf Antrag des Initiativkomitees nach Anhören des Regierungsrats und des Landrats den Abstimmungstermin fest. \*
 
 ###### § 79 \* Gegenvorschlag
 
@@ -804,7 +810,7 @@ Bei Initiativen und gegenübergestellten Gegenvorschlägen entfällt das Vernehm
 <sup>2</sup> Das Begehren hat folgende Angaben zu enthalten:
 
 - a. die Angabe des Beschlusses, gegen den das Referendum ergriffen wird, bzw. den Wortlaut der Initiative;
-- b. bei Initiativen eine vorbehaltlose Rückzugsklausel; gegebenenfalls die Ermächtigung an den Gemeindrat zum Rückzug der Initiative (§ 81c Abs. 2);
+- b. bei Initiativen eine vorbehaltlose Rückzugsklausel; gegebenenfalls die Ermächtigung an den Gemeinderat zum Rückzug der Initiative (§ 81c Abs. 2);
 - c. die Bezeichnung der federführenden Gemeinde.
 
 ###### § 81b \* Zustandekommen
@@ -865,7 +871,7 @@ Bei Initiativen und gegenübergestellten Gegenvorschlägen entfällt das Vernehm
 
 ###### § 87 Abstimmungen und Wahlen des Bundes
 
-<sup>1</sup> Entscheide des Regierungsrates über Beschwerden bei Abstimmungen und Wahlen des Bundes sind unter Vorbehalt der bundesrechtlichen Rechtsmittel endgültig.
+<sup>1</sup> Entscheide des Regierungsrats über Beschwerden bei Abstimmungen und Wahlen des Bundes sind unter Vorbehalt der bundesrechtlichen Rechtsmittel endgültig.
 
 # 9.2 Beschwerde beim Kantonsgericht \*
 
@@ -950,7 +956,7 @@ GS 27.820
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16922)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21115)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1157,6 +1163,10 @@ GS 27.820
 | 15.09.2022 | 01.01.2023 | § 83 Abs. 1, Bst. c. | eingefügt | GS 2022.096 |
 | 15.09.2022 | 01.01.2023 | § 92 | aufgehoben | GS 2022.096 |
 | 15.09.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.096 |
+| 26.01.2023 | 01.01.2024 | § 7b | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 56 Abs. 1<sup>bis</sup> | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 56 Abs. 2 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1192,6 +1202,7 @@ GS 27.820
 | § 7 Abs. 2 | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
 | § 7 Abs. 2 | 15.09.2022 | 01.01.2023 | geändert | GS 2022.096 |
 | § 7a | 05.03.2015 | 01.01.2016 | eingefügt | GS 2015.057 |
+| § 7b | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
 | § 9 Abs. 3 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 10 Abs. 1, Bst. b. | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 10 Abs. 1, Bst. c. | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
@@ -1297,7 +1308,9 @@ GS 27.820
 | § 55 Abs. 1, Bst. d. | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 56 Abs. 1 | 10.12.1997 | 01.07.1998 | geändert | GS 33.87 |
 | § 56 Abs. 1 | 15.09.2022 | 01.01.2023 | geändert | GS 2022.096 |
+| § 56 Abs. 1<sup>bis</sup> | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
 | § 56 Abs. 2 | 15.09.2022 | 01.01.2023 | geändert | GS 2022.096 |
+| § 56 Abs. 2 | 26.01.2023 | 01.01.2024 | geändert | GS 2023.088 |
 | § 56 Abs. 3 | 15.09.2022 | 01.01.2023 | geändert | GS 2022.096 |
 | § 58 Abs. 1 | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
 | § 58 Abs. 1<sup>bis</sup> | 23.03.2006 | 01.08.2006 | eingefügt | GS 35.934 |
@@ -1363,6 +1376,7 @@ GS 27.820
 | Anhang 1 | 17.05.2018 | 01.04.2019 | Inhalt geändert | GS 2018.069 |
 | Anhang 1 | 16.09.2021 | 14.02.2022 | Inhalt geändert | GS 2022.030 |
 | Anhang 1 | 15.09.2022 | 01.01.2023 | Inhalt geändert | GS 2022.096 |
+| Anhang 1 | 26.01.2023 | 01.01.2024 | Inhalt geändert | GS 2023.088 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 29. November 1981 angenommen.
