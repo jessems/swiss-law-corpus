@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224201/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und
 Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)
-vom 30.06.2021 (Stand 01.01.2023)
+vom 30.06.2021 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
-Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG) 1),
+Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)1),
 auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion,
 beschliesst:
 
@@ -46,14 +46,16 @@ Heilmittel,
 Betäubungsmittel.
 2
 Sie entscheidet in allen Fällen, für die nicht der Grosse Rat, der Regierungsrat oder eine andere Behörde zuständig ist.
+3
+
 Sie besorgt in ihrem Geschäftsbereich den Verkehr mit den Bundesbehörden
 und ist verantwortlich für die interkantonale und, soweit die kantonale Zuständigkeit gegeben ist, internationale Zusammenarbeit.
-3
+
+1)
 
 BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 21-057
-1)
 
 152.221.121
 
@@ -77,7 +79,7 @@ Gleichgestellte Organisationseinheit *
 1
 Der Direktion ist die Kantonale Ethikkommission für die Forschung (KEK
 Bern) nach den Bestimmungen der Verordnung vom 20. August 2014 über die
-Kantonale Ethikkommission für die Forschung (KEKV) 1) unterstellt. Die KEK
+Kantonale Ethikkommission für die Forschung (KEKV) 2) unterstellt. Die KEK
 Bern ist einem Amt gleichgestellt sowie dem Gesundheitsamt administrativ
 angegliedert. *
 2
@@ -106,11 +108,12 @@ i * Kommission Psychiatrie.
 k* …
 2
 Der Regierungsrat und die Direktion können nichtständige beratende Kommissionen einsetzen.
-Bei der Besetzung der Kommissionen ist darauf zu achten, dass Frauen und
-Männer angemessen vertreten sind.
 3
 
-1)
+Bei der Besetzung der Kommissionen ist darauf zu achten, dass Frauen und
+Männer angemessen vertreten sind.
+
+2)
 
 BSG 811.05
 
@@ -156,8 +159,9 @@ Stellen zusammen.
 2
 
 Sie umschreiben die Organisation ihrer Organisationseinheit in einem Reglement und legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen und Mitarbeiter schriftlich fest.
-Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen, Unterabteilungen und Dienststellen.
 3
+
+Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen, Unterabteilungen und Dienststellen.
 
 152.221.121
 
@@ -214,7 +218,7 @@ zu den Behörden des Bundes,
 o
 die Vorbereitung und Umsetzung der Eigentümerstrategie gemäss Artikel
 12 und 13 der Spitalversorgungsverordnung vom 23. Oktober 2013
-(SpVV)1),
+(SpVV)3),
 p* …
 Art. 8
 2. Querschnitts- und Dienstleistungsaufgaben
@@ -222,9 +226,8 @@ Art. 8
 Das Generalsekretariat ist zuständig für
 a * die Beratung der Direktorin oder des Direktors, der Ämter und der KEK
 Bern in Rechtsfragen sowie die Sicherstellung einer einheitlichen Rechtsanwendung innerhalb der Direktion,
-b
-die Instruktion von Verfahren gemäss der Informationsgesetzgebung um
-Einsicht in Akten der Direktion,
+b * die Instruktion von Verfahren gemäss der Informationsgesetzgebung um
+Zugang zu Informationen der Direktion,
 c
 die Koordination und methodische Unterstützung der Planung, des
 Vollzugs, des Controllings und der Berichterstattung im Bereich der Aufgaben (Ziele und Massnahmen) und Ressourcen der Direktion,
@@ -245,7 +248,7 @@ die Belange der Zweisprachigkeit und die Führung des Übersetzungsdienstes,
 k
 die übrigen zentralen Dienste wie zentrale Postverteilung, Registratur, Kurierdienst, Reprodienst, Beschaffungswesen, Hausverwaltung und -unterhalt,
 
-1)
+3)
 
 BSG 812.112
 
@@ -318,25 +321,25 @@ die ihm durch die Gesetzgebung über den Bevölkerungsschutz übertragenen Aufga
 Führen von Sonderstäben als Teil der Kantonalen Führungsorganisation,
 l
 die Kostenübernahme gemäss Artikel 41 Absatz 3 des Bundesgesetzes
-vom 18. März 1994 über die Krankenversicherung (KVG)1), die Entgegennahme von Meldungen gemäss Artikel 44 Absatz 2 KVG sowie Regresse
-gestützt auf Artikel 79a KVG und Artikel 14 bis Absatz 2 des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung (IVG)2),
+vom 18. März 1994 über die Krankenversicherung (KVG)4), die Entgegennahme von Meldungen gemäss Artikel 44 Absatz 2 KVG sowie Regresse
+gestützt auf Artikel 79a KVG und Artikel 14 bis Absatz 2 des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung (IVG)5),
 m die Erteilung von Bewilligungen gemäss Artikel 8 des Bundesgesetzes
 vom 18. Dezember 1998 über die medizinisch unterstützte Fortpflanzung
-(Fortpflanzungsmedizingesetz, FMedG)3) und die Erfüllung der weiteren
+(Fortpflanzungsmedizingesetz, FMedG)6) und die Erfüllung der weiteren
 Aufgaben der kantonalen Bewilligungsbehörde nach diesem Gesetz,
 n
 die Anerkennung der Fachausbildung von Logopädinnen und Logopäden
 gemäss Artikel 50 der eidgenössischen Verordnung vom 27. Juni 1995
-über die Krankenversicherung (KVV)4),
+über die Krankenversicherung (KVV)7),
 o
 den Vollzug von Artikel 119 des Schweizerischen Strafgesetzbuches
-(StGB)5),
+(StGB)8),
 p
 die Entbindung von der Schweigepflicht gemäss Artikel 8 Absatz 2 und
 Artikel 27 Absatz 2 des Gesundheitsgesetzes vom 2. Dezember 1984
-(GesG)6),
+(GesG)9),
 q
-die Entgegennahme von Meldungen gemäss Artikel 10 Absatz 2 des Bundesgesetzes vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)7),
+die Entgegennahme von Meldungen gemäss Artikel 10 Absatz 2 des Bundesgesetzes vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)10),
 r
 für die Vorbereitung der Leistungsverträge und, ausser im Spitalversorgungsbereich, für den Abschluss der Leistungsverträge.
 3
@@ -348,22 +351,23 @@ Amt für Integration und Soziales
 Das Amt für Integration und Soziales bearbeitet alle Geschäfte, die ihm die
 Gesetzgebung zuweist oder deren Natur seine Mitwirkung als Fachinstanz erfordert, und vollzieht die dem Kanton obliegenden Aufgaben in den Bereichen
 a
-1)
-2)
-3)
 4)
-5)
-6)
-7)
 
 Integration,
+
 SR 832.10
 SR 831.20
+6)
 SR 810.11
+7)
 SR 832.102
+8)
 SR 311.0
+9)
 BSG 811.01
+10)
 SR 211.111.1
+5)
 
 152.221.121
 
@@ -397,7 +401,7 @@ h
 i
 k
 l
-1)
+11)
 
 Massnahmen und Einrichtungen zur sozialen und beruflichen Integration
 wie insbesondere präventive und familienunterstützende Institutionen,
@@ -412,7 +416,8 @@ die Erarbeitung und Weiterentwicklung von Grundlagen, Konzepten und
 Instrumenten zur Angebotssteuerung,
 die Opferhilfe, einschliesslich der Vorbereitung von Eingaben und der Vertretung der Direktion vor kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten,
 die Prüfung der Sozialhilfeaufwendungen der Gemeinden im Hinblick auf
-die Zulassung zum Lastenausgleich, die Durchführung des Lastenausgleichs und der mit dem Gesetz vom 1. Februar 2012 über den Kindesund Erwachsenenschutz (KESG)1) verbundenen Ausgleichszahlungen sowie die Festsetzung der Burgergutsbeiträge,
+die Zulassung zum Lastenausgleich, die Durchführung des Lastenausgleichs und der mit dem Gesetz vom 1. Februar 2012 über den Kindesund Erwachsenenschutz (KESG)11) verbundenen Ausgleichszahlungen
+sowie die Festsetzung der Burgergutsbeiträge,
 die Beratung und Information von Organen und Personal der Sozialdienste sowie der Sozialhilfeinstitutionen in Fachfragen und Fragen der Fortund Weiterbildung,
 die Beratung und Information der Leistungserbringer in Fachfragen sowie
 in Fragen des Finanz-, Rechnungs- und Personalwesens,
@@ -448,7 +453,7 @@ den Vollzug der Bundesgesetzgebung über die Krankenversicherung,
 die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen,
 die Bewilligung und Aufsicht über die Leistungserbringer,
 den Erlass von Verfügungen gemäss Artikel 8 Absatz 2 der Verordnung
-vom 24. Januar 2018 über die Informations- und Telekommunikationstechnik der Kantonsverwaltung (ICTV)1).
+vom 24. Januar 2018 über die Informations- und Telekommunikationstechnik der Kantonsverwaltung (ICTV)12).
 
 b
 c
@@ -475,7 +480,7 @@ c
 d
 e*
 f*
-1)
+12)
 
 eine Generalsekretärin oder einen Generalsekretär,
 zwei stellvertretende Generalsekretärinnen und Generalsekretäre,
@@ -490,10 +495,12 @@ BSG 152.042
 
 10
 
-Die Kantonsärztin oder der Kantonsarzt muss über ein eidgenössisches oder
-ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)1) und einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel nach dem MedBG oder eine vergleichbare Weiterbildung verfügen.
 2
 
+Die Kantonsärztin oder der Kantonsarzt muss über ein eidgenössisches oder
+ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)13) und einen eidgenössischen oder einen anerkannten
+ausländischen Weiterbildungstitel nach dem MedBG oder eine vergleichbare
+Weiterbildung verfügen.
 3
 
 Die Kantonsapothekerin oder der Kantonsapotheker muss über ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Apothekerin oder Apotheker nach dem MedBG verfügen.
@@ -515,35 +522,36 @@ f
 g
 h
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
+13)
 
 Versuchsverordnung vom 16. September 2020 zur Datenbewirtschaftung
-im ERP-Projekt Etappe 1 (ERP Daten VV)2),
-Verordnung vom 24. Oktober 2001 über die Fachkommissionen (Fachkommissionenverordnung, FKV)3),
-Personalverordnung vom 18. Mai 2005 (PV)4),
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)5),
-Verordnung vom 8. Juni 1994 über den schulärztlichen Dienst (SDV) 6),
-Verordnung vom 8. Mai 2013 über die sonderpädagogischen Massnahmen (Sonderpädagogikverordnung, SPMV)7),
+im ERP-Projekt Etappe 1 (ERP Daten VV)14),
+Verordnung vom 24. Oktober 2001 über die Fachkommissionen (Fachkommissionenverordnung, FKV)15),
+Personalverordnung vom 18. Mai 2005 (PV)16),
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)17),
+Verordnung vom 8. Juni 1994 über den schulärztlichen Dienst (SDV)18),
+Verordnung vom 8. Mai 2013 über die sonderpädagogischen Massnahmen (Sonderpädagogikverordnung, SPMV)19),
 Kantonale Bevölkerungsschutzverordnung vom 22. Oktober 2014
-(KBSV)8),
-Verordnung vom 23. Oktober 2002 über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen (Patientenrechtsverordnung, PatV)9),
+(KBSV)20),
+Verordnung vom 23. Oktober 2002 über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen (Patientenrechtsverordnung, PatV)21),
+
 SR 811.11
 BSG 152.081
+15)
 BSG 152.221.121.1
+16)
 BSG 153.011.1
+17)
 BSG 154.21
+18)
 BSG 430.41
+19)
 BSG 432.281
+20)
 BSG 521.10
+21)
 BSG 811.011
+14)
 
 11
 i
@@ -561,54 +569,55 @@ u
 
 v
 
+22)
+
 152.221.121
 Verordnung vom 20. August 2014 über die Kantonale Ethikkommission für
-die Forschung (KEKV)1),
+die Forschung (KEKV)22),
 Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im
-Gesundheitswesen (Gesundheitsverordnung, GesV)2),
-Verordnung vom 27. Oktober 2010 über das Bestattungswesen (Bestattungsverordnung, BestV)3),
-Spitalversorgungsverordnung vom 23. Oktober 2013 (SpVV)4),
-Einführungsverordnung vom 20. Juni 2012 zur eidgenössischen Betäubungsmittelgesetzgebung (EV BetmG)5),
+Gesundheitswesen (Gesundheitsverordnung, GesV)23),
+Verordnung vom 27. Oktober 2010 über das Bestattungswesen (Bestattungsverordnung, BestV)24),
+Spitalversorgungsverordnung vom 23. Oktober 2013 (SpVV)25),
+Einführungsverordnung vom 20. Juni 2012 zur eidgenössischen Betäubungsmittelgesetzgebung (EV BetmG)26),
 Verordnung vom 19. September 2007 über die Kantonale Kommission für
-Gesundheitsförderungs- und Suchtfragen (GSKV)6),
-Einführungsverordnung vom 9. Dezember 2015 zur eidgenössischen Epidemiengesetzgebung (EV EpG)7),
+Gesundheitsförderungs- und Suchtfragen (GSKV)27),
+Einführungsverordnung vom 9. Dezember 2015 zur eidgenössischen Epidemiengesetzgebung (EV EpG)28),
 Verordnung vom 4. November 2020 über Massnahmen zur Bekämpfung
-der Covid-19-Epidemie (Covid-19 V)8),
+der Covid-19-Epidemie (Covid-19 V)29),
 Einführungsverordnung vom 30. Oktober 2019 zur eidgenössischen
-Krebsregistrierungsgesetzgebung (EV KRG)9),
-Fleischkontrollverordnung vom 23. Oktober 1996 (FlKV)10),
+Krebsregistrierungsgesetzgebung (EV KRG)30),
+Fleischkontrollverordnung vom 23. Oktober 1996 (FlKV)31),
 Einführungsverordnung vom 22. September 1993 zur eidgenössischen
-Störfallverordnung (EV StFV)11),
+Störfallverordnung (EV StFV)32),
 Verordnung vom 29. Januar 2014 über die Ausnahmen von der Zulassungseinschränkung für Leistungserbringerinnen und Leistungserbringer
-zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (ZulaV)12),
-Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)13),
+zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (ZulaV)33),
+Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)34),
 
 BSG 811.05
 BSG 811.111
-3)
+24)
 BSG 811.811
-4)
+25)
 BSG 812.112
-5)
+26)
 BSG 813.131
-6)
+27)
 BSG 813.133
-7)
+28)
 BSG 815.122
-8)
+29)
 BSG 815.123
-9)
+30)
 BSG 815.210
-10)
+31)
 BSG 817.191
-11)
+32)
 BSG 820.131
-12)
+33)
 BSG 842.111.5
-13)
+34)
 BSG 860.111
-1)
-2)
+23)
 
 152.221.121
 w
@@ -619,17 +628,17 @@ z
 12
 
 Verordnung vom 18. September 1996 über die Betreuung und Pflege von
-Personen in Heimen und privaten Haushalten (Heimverordnung, HEV) 14),
+Personen in Heimen und privaten Haushalten (Heimverordnung, HEV)35),
 Verordnung vom 8. Februar 2006 über die kantonalen pädagogischen und
-sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion (PSIV)8),
+sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion (PSIV)36),
 Regierungsratsbeschluss vom 10. Dezember 2003 betreffend den Beitritt
-des Kantons Bern zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)9),
-Kantonale Tierseuchenverordnung vom 3. November 1999 (KTSV) 10).
+des Kantons Bern zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)37),
+Kantonale Tierseuchenverordnung vom 3. November 1999 (KTSV)38).
 
 Art. 15
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)11) wird aufgehoben.
+Die Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)39) wird aufgehoben.
 Art. 16
 Inkrafttreten
 1
@@ -644,35 +653,37 @@ Sozial- und Integrationsdirektion enden am 31. Dezember 2022.
 Art. T1-2 * Anwendbares Recht
 1
 Die Änderungen von Artikel 3 Absatz 2, 4 Absatz 1 Buchstabe b, 5 Absatz 3,
-7 Absatz 1 Buchstaben b, f und p, 8 Absatz 1 Buchstabe a, 10 Absatz 3, 12 so wie 13 Absatz 1 Buchstaben e und f sind ab dem 1. Januar 2023 anwendbar.
+7 Absatz 1 Buchstaben b, f und p, 8 Absatz 1 Buchstabe a, 10 Absatz 3, 12 sowie 13 Absatz 1 Buchstaben e und f sind ab dem 1. Januar 2023 anwendbar.
+
+35)
 
 BSG 862.51
 BSG 862.61
-9)
+37)
 BSG 862.71
-10)
+38)
 BSG 916.51
-11)
+39)
 BSG 152.221.121
-14)
-8)
+36)
 
 13
 
 152.221.121
 
+2
+
 Die Bestimmungen der Verordnung vom 8. Februar 2006 über die kantonalen
 pädagogischen und sozialpädagogischen Institutionen der Gesundheits-,
-Sozial- und Integrationsdirektion (PSIV)1) bleiben, mit Ausnahme von Artikel 13,
-bis am 31. Dezember 2022 anwendbar. Die zuständigen Stellen der Gesundheits-, Sozial- und Integrationsdirektion und die Heimkommissionen holen die
-Zustimmung der zuständigen Stellen der Direktion für Inneres und Justiz bzw.
-der Bildungs- und Kulturdirektion ein für Entscheide, die über das Jahr 2022
-hinauswirken.
-2
+Sozial- und Integrationsdirektion (PSIV)40) bleiben, mit Ausnahme von Artikel
+13, bis am 31. Dezember 2022 anwendbar. Die zuständigen Stellen der Gesundheits-, Sozial- und Integrationsdirektion und die Heimkommissionen holen
+die Zustimmung der zuständigen Stellen der Direktion für Inneres und Justiz
+bzw. der Bildungs- und Kulturdirektion ein für Entscheide, die über das Jahr
+2022 hinauswirken.
 
 Bern, 30. Juni 2021
 
-1)
+40)
 
 BSG 862.61
 
@@ -714,6 +725,7 @@ Beschluss
 23.11.2022
 23.11.2022
 23.11.2022
+15.11.2023
 
 Inkrafttreten
 01.08.2021
@@ -744,6 +756,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
 
 Element
 Erlass
@@ -774,6 +787,7 @@ Anhang 1
 Art. 4 Abs. 1, a
 Art. 4 Abs. 1, i
 Art. 4 Abs. 1, k
+Art. 8 Abs. 1, b
 
 Änderung
 Erstfassung
@@ -804,6 +818,7 @@ Inhalt geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 21-057
@@ -834,6 +849,7 @@ BAG-Fundstelle
 22-105
 22-105
 22-105
+23-075
 
 15
 
@@ -856,6 +872,7 @@ Art. 7 Abs. 1, e
 Art. 7 Abs. 1, f
 Art. 7 Abs. 1, p
 Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
 Art. 8 Abs. 1, f
 Art. 8 Abs. 1, g
 Art. 8 Abs. 1, l
@@ -886,6 +903,7 @@ Beschluss
 06.04.2022
 06.04.2022
 06.04.2022
+15.11.2023
 06.04.2022
 06.04.2022
 06.04.2022
@@ -916,6 +934,7 @@ Inkrafttreten
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2024
 01.05.2022
 01.05.2022
 01.05.2022
@@ -951,6 +970,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -976,6 +996,7 @@ BAG-Fundstelle
 22-037
 22-037
 22-037
+23-075
 22-037
 22-037
 22-037
