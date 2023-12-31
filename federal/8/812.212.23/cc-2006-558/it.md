@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 22 giugno 2006 concernente l'omologazione semplificata di medicamenti e l'omologazione di medicamenti con procedura di notifica (OOSM)"
 short: "OOSM"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2006-558-20200701-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-558-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici <br>concernente
 
 (OOSM)
 
-del 22 giugno 2006 (Stato 1° luglio 2020)
+del 22 giugno 2006 (Stato 1° gennaio 2024)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -396,11 +396,11 @@ I radiofarmaci e gli antidoti contenenti un principio attivo che non è o non er
 
 <sup>3</sup> Swissmedic può in casi giustificati prescindere dall’obbligo di documentazione secondo gli articoli 4 e 5 OOMed. La decisione concernente l’omologazione può essere vincolata a condizioni e oneri che garantiscono un controllo sistematico dell’utilizzo del medicamento.
 
-## Sezione 5: Medicamenti importati (art. 14 cpv. 2 LATer)
+## Sezione 5: Medicamenti importati nell’ambito di importazioni parallele (art. 14 cpv. 2 e 3 LATer)[^57]
 
-###### Art. 28[^57] Principio
+###### Art. 28[^58] Principio
 
-<sup>1</sup> Un medicamento importato secondo l’articolo 14 capoverso 2 LATer può essere omologato con procedura semplificata.[^58]
+<sup>1</sup> Un medicamento importato nell’ambito di importazioni parallele può essere omologato con procedura semplificata.[^59]
 
 <sup>2</sup> Swissmedic rende noto al richiedente quali Paesi dispongono di un sistema di omologazione equivalente ai sensi dell’articolo 14 capoverso 2 LATer.
 
@@ -408,16 +408,17 @@ I radiofarmaci e gli antidoti contenenti un principio attivo che non è o non er
 
 <sup>1</sup>
 
-La domanda di omologazione per un medicamento secondo l’articolo 28 capoverso 1 deve contenere:[^59]
+La domanda di omologazione per un medicamento secondo l’articolo 28 capoverso 1 deve contenere:[^60]
 
 - a. una prova che il richiedente dispone di un’autorizzazione di fabbricazione di cui all’articolo 5 capoverso 1 lettera a LATer o di un’autorizzazione per l’importazione di cui all’articolo 18 capoverso 1 lettera a LATer;
-- b.[^60] la designazione e il numero di omologazione del medicamento già omologato in Svizzera;
+- b.[^61] la designazione e il numero di omologazione del medicamento già omologato in Svizzera;
 - c. la designazione e il numero di omologazione del medicamento importato nonché il nome e l’indirizzo del titolare dell’omologazione all’estero (Paese di esportazione);
 - d. un campione della confezione del medicamento omologato all’estero con l’informazione professionale e l’informazione destinata ai pazienti nella lingua originale nonché nella traduzione certificata in una lingua ufficiale svizzera o in inglese, qualora l’originale sia redatto in un’altra lingua;
 - e. una dichiarazione secondo la quale soltanto questo medicamento sarà importato e smerciato in Svizzera;
 - f. le prove secondo cui il fornitore estero del medicamento importato dispone di un’autorizzazione valida del Paese di esportazione che assicura l’osservanza delle norme della Buona prassi di distribuzione (GDP);
-- g. una descrizione dettagliata del procedimento di riconfezionamento conformemente alle norme della Buona prassi di fabbricazione (GMP);
-- h. i dati amministrativi generali di cui all’articolo 2 lettera a dell’OOMed[^61].
+- g.[^62] una prova secondo cui il procedimento di riconfezionamento è stato effettuato conformemente alle norme della Buona prassi di fabbricazione (GMP);
+- h.[^63] progetti di testi e di illustrazioni dell’etichetta con le informazioni specifiche per la Svizzera da apporre sull’imballaggio o una nuova confezione, in entrambi i casi conformemente alla sezione 4 OOMed[^64];
+- i.[^65] progetti di testi dell’informazione sul medicamento conformemente alla sezione 4 OOMed.
 
 <sup>2</sup>
 
@@ -427,9 +428,9 @@ Inoltre:
 - b.
   l’informazione professionale e l’informazione destinata ai pazienti devono includere un’avvertenza ben leggibile che dichiara:
   - 1. che il medicamento importato è stato omologato in virtù dell’articolo 14 capoverso 2 LATer, e
-  - 2. a quale medicamento già omologato in Svizzera il medicamento importato si riferisce, in particolare la sua designazione, il suo numero di omologazione e il titolare dell’omologazione.[^62]
+  - 2. a quale medicamento già omologato in Svizzera il medicamento importato si riferisce, in particolare la sua designazione, il suo numero di omologazione e il titolare dell’omologazione.[^66]
 
-###### Art. 30[^63] Presentazione di documenti concernenti la fabbricazione e l’esame nell’ambito della sorveglianza del mercato
+###### Art. 30[^67] Presentazione di documenti concernenti la fabbricazione e l’esame nell’ambito della sorveglianza del mercato
 
 <sup>1</sup> Swissmedic può esigere dal titolare dell’omologazione del medicamento importato i documenti, di carattere generale o specifici per i singoli lotti, concernenti la fabbricazione e l’esame.
 
@@ -437,7 +438,7 @@ Inoltre:
 
 <sup>3</sup> Se il titolare dell’omologazione del medicamento già omologato in Svizzera rende verosimile di non essere in grado di fornire i documenti richiesti, Swissmedic si rivolge all’autorità del Paese d’esportazione per ottenere i documenti necessari.
 
-###### Art. 31[^64] Modifiche
+###### Art. 31[^68] Modifiche
 
 Se il medicamento già omologato in Svizzera subisce modifiche rilevanti dal punto di vista della polizia sanitaria, queste modifiche devono essere proposte senza indugio anche per il medicamento importato.
 
@@ -452,13 +453,13 @@ Se il medicamento già omologato in Svizzera subisce modifiche rilevanti dal pun
 Swissmedic può rilasciare l’omologazione su semplice notifica a condizione che:
 
 - a. le condizioni per una procedura semplificata conformemente all’articolo 14 capoverso 1 LATer siano soddisfatte; e
-- b. in base alle conoscenze di cui dispone, la presentazione e l’esame dei documenti sulla qualità, la sicurezza e l’efficacia del medicamento non risultino necessari.[^65]
+- b. in base alle conoscenze di cui dispone, la presentazione e l’esame dei documenti sulla qualità, la sicurezza e l’efficacia del medicamento non risultino necessari.[^69]
 
-<sup>2</sup> Il richiedente deve poter presentare a Swissmedic, su semplice richiesta e in qualsiasi momento, una documentazione sulla qualità di cui agli articoli 3 rispettivamente 7 OOMed[^66].
+<sup>2</sup> Il richiedente deve poter presentare a Swissmedic, su semplice richiesta e in qualsiasi momento, una documentazione sulla qualità di cui agli articoli 3 rispettivamente 7 OOMed[^70].
 
 ###### Art. 33 Procedura
 
-La presentazione e l’esame della domanda (notifica) sono retti dall’articolo 3 OM[^67].
+La presentazione e l’esame della domanda (notifica) sono retti dall’articolo 3 OM[^71].
 
 ## Sezione 2: Medicamenti in co-marketing
 
@@ -471,7 +472,7 @@ Swissmedic può omologare come medicamento in co-marketing su semplice notifica 
 La notifica a Swissmedic deve contenere:
 
 - a. una prova che il richiedente dispone di un’autorizzazione secondo l’articolo 10 capoverso 1 lettera b LATer;
-- b. i dati amministrativi generali di cui all’articolo 2 lettera a OOMed[^68];
+- b. i dati amministrativi generali di cui all’articolo 2 lettera a OOMed[^72];
 - c. una dichiarazione scritta del titolare dell’omologazione del preparato di base secondo la quale il richiedente è autorizzato a riferirsi integralmente alla documentazione scientifica di questo preparato;
 - d. una dichiarazione scritta del fabbricante secondo la quale il medicamento in co-marketing è identico al preparato di base dal punto di vista del procedimento di fabbricazione come pure della composizione qualitativa e quantitativa.
 
@@ -483,7 +484,7 @@ L’informazione professionale e l’informazione destinata ai pazienti per il m
 
 Per il medicamento in co-marketing possono essere omologate solo le misure della confezione omologate anche per il preparato di base.
 
-###### Art. 38[^69] Modifiche
+###### Art. 38[^73] Modifiche
 
 <sup>1</sup> Se il preparato di base subisce modifiche che riguardano anche il medicamento in co-marketing, queste modifiche devono essere riprese per il medicamento in co‑marketing.
 
@@ -491,11 +492,11 @@ Per il medicamento in co-marketing possono essere omologate solo le misure della
 
 ## Sezione 3: Medicamenti veterinari
 
-###### Art. 39[^70] Principio
+###### Art. 39[^74] Principio
 
 <sup>1</sup>
 
-Un medicamento veterinario non soggetto a prescrizione per animali domestici secondo l’articolo 3 capoverso 1 lettera b OMVet[^71] può essere omologato su semplice notifica esclusivamente se:
+Un medicamento veterinario non soggetto a prescrizione per animali domestici secondo l’articolo 3 capoverso 1 lettera b OMVet[^75] può essere omologato su semplice notifica esclusivamente se:
 
 - a. è destinato a pesci ornamentali, uccelli ornamentali e canori, piccioni viaggiatori, rettili, anfibi o piccoli mammiferi; e
 - b. contiene principi attivi elencati nella lista dell’allegato 2.
@@ -509,17 +510,17 @@ Un medicamento veterinario non soggetto a prescrizione per animali domestici sec
 La notifica a Swissmedic deve contenere:
 
 - a. i documenti attestanti che i requisiti di cui all’articolo 39 sono soddisfatti; e
-- b. la prova che il richiedente dispone di un’autorizzazione di cui all’articolo 10 capoverso 1 lettera b LATer.[^72]
+- b. la prova che il richiedente dispone di un’autorizzazione di cui all’articolo 10 capoverso 1 lettera b LATer.[^76]
 
 <sup>2</sup> Swissmedic può esigere ulteriori informazioni e documenti.
 
-###### Art. 41[^73]
+###### Art. 41[^77]
 
 ###### Art. 42 Cambiamento di destinazione
 
-I medicamenti veterinari omologati su semplice notifica secondo la presente sezione sono esclusi dalla possibilità di cambiamento di destinazione di cui all’articolo 6 OMVet[^74].
+I medicamenti veterinari omologati su semplice notifica secondo la presente sezione sono esclusi dalla possibilità di cambiamento di destinazione di cui all’articolo 6 OMVet[^78].
 
-# Capitolo 5a:[^75] Omologazione di procedimenti di fabbricazione di medicamenti non standardizzabili
+# Capitolo 5a:[^79] Omologazione di procedimenti di fabbricazione di medicamenti non standardizzabili
 
 ###### Art. 42a
 
@@ -529,7 +530,7 @@ I medicamenti e i gruppi di medicamenti designati nell’allegato 3 della presen
 
 ###### Art. 43 Diritto previgente: abrogazione
 
-L’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 9 novembre 2001[^76] concernente l’omologazione semplificata e l’obbligo di notificazione di medicamenti è abrogata.
+L’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 9 novembre 2001[^80] concernente l’omologazione semplificata e l’obbligo di notificazione di medicamenti è abrogata.
 
 ###### Art. 44 Entrata in vigore
 
@@ -580,13 +581,13 @@ Allegato 2
 
 (art. 39)
 
-# Principi attivi ammessi per l’omologazione di medicamenti veterinari con procedura di notifica[^77]
+# Principi attivi ammessi per l’omologazione di medicamenti veterinari con procedura di notifica[^81]
 
 Allegato 3
 
 (art. 42*a*)
 
-# Medicamenti e gruppi di medicamenti con procedimento di fabbricazione soggetto a omologazione[^78]
+# Medicamenti e gruppi di medicamenti con procedimento di fabbricazione soggetto a omologazione[^82]
 
 [^1]: RS 812.21
 [^2]: RS 946.51
@@ -644,25 +645,29 @@ Allegato 3
 [^54]: RS 812.212.22
 [^55]: RS 812.212.27
 [^56]: Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 5677).
-[^57]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto dell’8 mag. 2009, in vigore dal 1° luglio 2009 (RU 2009 2437).
-[^58]: La correzione del 12 giu. 2019 concerne soltanto il testo francese (RU 2019 1801).
-[^59]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^57]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
+[^58]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto dell’8 mag. 2009, in vigore dal 1° luglio 2009 (RU 2009 2437).
+[^59]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
 [^60]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^61]: RS 812.212.22
-[^62]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^63]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^64]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^65]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^66]: RS 812.212.22
-[^67]: RS 812.212.21
-[^68]: RS 812.212.22
+[^61]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^62]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
+[^63]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
+[^64]: RS 812.212.22
+[^65]: Introdotta dal n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
+[^66]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^67]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^68]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^69]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^70]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^71]: RS 812.212.27
-[^72]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^73]: Abrogato dal. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3657).
-[^74]: RS 812.212.27
-[^75]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^76]: [RU 2001 3469]
-[^77]: Il testo del presente allegato non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
-[^78]: Il testo del presente allegato non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
+[^70]: RS 812.212.22
+[^71]: RS 812.212.21
+[^72]: RS 812.212.22
+[^73]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^74]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^75]: RS 812.212.27
+[^76]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^77]: Abrogato dal. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3657).
+[^78]: RS 812.212.27
+[^79]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^80]: [RU 2001 3469]
+[^81]: Il testo del presente allegato non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch
+[^82]: Il testo del presente allegato non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch
