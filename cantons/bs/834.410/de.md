@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230666/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/236034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Krankenversicherung: Verordnung
 
 Verordnung über die Krankenversicherung im Kanton Basel-Stadt
 (KVO)
-Vom 25. November 2008 (Stand 1. Januar 2023)
+Vom 25. November 2008 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008 3) sowie das Bundesgesetz über die Krankenversicherung (KVG)
 vom 18. März 1994 4),
@@ -125,7 +125,7 @@ II. Förderung der Gesundheit
 
 Gemeinsame Institution
 
-Der Kanton wirkt an der gemeinsamen Institution gemäss Art. 19 KVG zur Förderung der Gesundheit und zur Verhütung von Krankheiten mit.
+Der Kanton wirkt an der gemeinsamen Institution gemäss Art. 19 KVG zur Förderung der Gesund heit und zur Verhütung von Krankheiten mit.
 1
 
 III. Spitäler und andere Einrichtungen
@@ -135,7 +135,7 @@ Grundlagen zur Bedarfsermittlung
 
 Das Gesundheitsdepartement ermittelt die Grundlagen zur Festlegung einer bedarfsgerechten Spitalversorgung und zur Festlegung des Bedarfs an Pflegebetten.
 2
-Es berücksichtigt dabei die Bestrebungen nach einer regionalen und interkantonalen Zusammenar beit.
+Es berücksichtigt dabei die Bestrebungen nach einer regionalen und interkantonalen Zusammenarbeit.
 1
 
 § 4
@@ -391,7 +391,7 @@ Tag. Der maximale Eigenbeitrag ist nur bei einer Leistungsdauer von einer Stunde
 kürzerer Leistungsdauer verringert sich der anrechenbare Eigenbeitrag anteilmässig (pro rata temporis).
 2
 Bei Beizug von zwei oder mehr Leistungserbringern pro Tag erhöht sich der maximale Eigenbeitrag
-insgesamt auf 20 Prozent des höchsten vom Bundesrat festgesetzten Pflegebeitrages pro Tag. Der an rechenbare Eigenbeitrag ist auf die Leistungserbringer anteilmässig der jeweiligen Leistungsdauer auf zuteilen (pro rata temporis), wobei der einzelne Leistungserbringer maximal den Eigenbeitrag gemäss
+insgesamt auf 20 Prozent des höchsten vom Bundesrat festgesetzten Pflegebeitrages pro Tag. Der an rechenbare Eigenbeitrag ist auf die Leistungserbringer anteilmässig der jeweiligen Leistungsdauer aufzuteilen (pro rata temporis), wobei der einzelne Leistungserbringer maximal den Eigenbeitrag gemäss
 Abs. 1 in Rechnung stellen darf. 23)
 1
 
@@ -420,7 +420,7 @@ Die Beiträge werden nur an Personen mit Wohnsitz im Kanton ausgerichtet.
 Restfinanzierung durch den Kanton in Anwendung von Art. 25a Abs. 5 KVG
 
 a) Pflegeheime
-1. Die kantonalen Pflegenormkosten ergeben sich aus der Multiplikation der Indexwerte pro Pflegestu fe (§ 2 Anhang 1) mit dem vom Regierungsrat festgelegten Punktwert in Franken.
+1. Die kantonalen Pflegenormkosten ergeben sich aus der Multiplikation der Indexwerte pro Pflegestufe (§ 2 Anhang 1) mit dem vom Regierungsrat festgelegten Punktwert in Franken.
 Für Nichtvertragsheime reduzieren sich die Normkosten um 10 Prozent. 26)
 1
 
@@ -487,6 +487,7 @@ Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
 834.410
 
 Krankenversicherung: Verordnung
+
 Pflegestufe
 
 Pflegeaufwand in Minuten pro Tag
@@ -631,7 +632,7 @@ Abrechnung vorsehen. Das Gesundheitsdepartement regelt die Einzelheiten der elek
 3. Bei Übernahme vertraglicher Verpflichtungen durch die Spitexanbieter, insbesondere bei erhöhten
 Anforderungen an die Qualifikation des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit, für Spezialleistungen und zur Gewährleistung der Versorgungssicherheit erkennt der Regierungsrat die dadurch entstehenden höheren Kosten an. Der Regierungsrat kann entsprechende Verträge abschliessen. 49)
 4. Für die Dauer der Übergangsbestimmung zur Änderung des Bundesgesetzes über die Krankenversicherung vom 18. Dezember 2020 (Vergütung des Pflegematerials) werden während eines Jahres ab Inkrafttreten der Änderung, sofern die Kosten für Mittel und Gegenstände, welche durch die Pflegefachperson appliziert werden, über einen längeren Zeitraum oder die gesamte Pflegedauer durchschnittlich
-mehr als zehn Prozent der höchsten vom Regierungsrat im Bereich der Behandlungspflege anerkann ten Pflegekosten gemäss Ziffer 1 betragen, diese zusätzlich anerkannt. Das Gesundheitsdepartement
+mehr als zehn Prozent der höchsten vom Regierungsrat im Bereich der Behandlungspflege anerkannten Pflegekosten gemäss Ziffer 1 betragen, diese zusätzlich anerkannt. Das Gesundheitsdepartement
 regelt die Einzelheiten in einem Reglement. 50)
 § 8e 51)
 
@@ -642,7 +643,7 @@ Zuständigkeit für die Restfinanzierung (Art. 25a Abs. 5 KVG)
 3
 Die innerkantonale Zuständigkeit für die Ausrichtung der Restfinanzierung, der Beiträge an die
 Spital- und Pflegeheimtaxen, der Beiträge an die Kosten der ambulanten Pflege und der Akut- und
-Übergangspflege wird in einem Vertrag zwischen dem Kanton Basel-Stadt und den Gemeinden Bet tingen und Riehen geregelt. 54)
+Übergangspflege wird in einem Vertrag zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen geregelt. 54)
 1
 
 52)
@@ -789,8 +790,7 @@ weist Personen, die ihrer Versicherungspflicht gemäss Art. 3 KVG nicht rechtzei
 
 Das Amt für Sozialbeiträge stellt, zusammen mit dem Einwohneramt, dem Zivilstandsamt und dem
 Amt für Wirtschaft und Arbeit sicher, dass die in Art. 3 und Art. 6a Abs. 1 KVG genannten Personen
-über die Versicherungspflicht informiert werden. Die genannten Behörden stellen ihm laufend die
-dazu erforderlichen Personendaten elektronisch zur Verfügung).
+über die Versicherungspflicht informiert werden. Die genannten Behörden stellen ihm laufend die dazu erforderlichen Personendaten elektronisch zur Verfügung).
 3
 Zur Überprüfung der Einhaltung der Versicherungspflicht gemäss KVG aller Einwohnerinnen und
 Einwohner des Kantons Basel-Stadt ist das Amt für Sozialbeiträge befugt, die erforderlichen Personendaten des Einwohneramtes elektronisch zu beziehen und mit den Versichertendaten der Krankenversicherer gemäss KVG abzugleichen.
@@ -869,7 +869,7 @@ Sind die zur Anspruchsprüfung eingereichten Unterlagen unvollständig, fordert 
 ab Zugang des Nachforderungsschreibens einzureichen. Bleibt diese Frist ungenutzt, ist ein neuer Antrag zu stellen.
 2
 Zur Prüfung der Anspruchsberechtigung kann das Amt für Sozialbeiträge Vorladungen aussprechen
-sowie schriftliche Auskunftserteilungen und/oder die Einsendung von bestimmten Unterlagen verlangen. Arbeitgebende von Arbeitnehmenden, die einen Antrag auf Beiträge an die Krankenversiche rungsprämien gestellt haben, haben auf Aufforderung des Amtes für Sozialbeiträge, Lohnbescheinigungen auszustellen und diesem zuzusenden.
+sowie schriftliche Auskunftserteilungen und/oder die Einsendung von bestimmten Unterlagen verlangen. Arbeitgebende von Arbeitnehmenden, die einen Antrag auf Beiträge an die Krankenversicherungsprämien gestellt haben, haben auf Aufforderung des Amtes für Sozialbeiträge, Lohnbescheinigungen auszustellen und diesem zuzusenden.
 1
 
 § 18
@@ -932,7 +932,7 @@ Bei der Festsetzung der Höhe der Beiträge an die Krankenversicherungsprämien 
 orientiert sich der Regierungsrat an der Höhe der jeweiligen Prämien für die Krankenversicherung unter Einbezug der Prämien für besondere Versicherungsformen gemäss Art. 62 KVG sowie unter Einbezug von weiteren zulässigen Prämienreduktionen.
 1bis
 Anspruchsberechtigte Personen, die in einer besonderen Versicherungsform gemäss Art. 62 Abs. 1
-KVG versichert sind, erhalten einen Zuschlag zum monatlichen Beitrag an die Krankenversicherungsprämien. Der entsprechende Versicherungsnachweis ist bei der Antragstellung sowie in der Folge jähr lich beizubringen. Das Amt für Sozialbeiträge kann die für den Zuschlag zu berücksichtigenden Versicherungsmodelle von einem Mindestrabatt gegenüber der ordentlichen Krankenpflegeversicherung
+KVG versichert sind, erhalten einen Zuschlag zum monatlichen Beitrag an die Krankenversicherungsprämien. Der entsprechende Versicherungsnachweis ist bei der Antragstellung sowie in der Folge jährlich beizubringen. Das Amt für Sozialbeiträge kann die für den Zuschlag zu berücksichtigenden Versicherungsmodelle von einem Mindestrabatt gegenüber der ordentlichen Krankenpflegeversicherung
 des entsprechenden Versicherers abhängig machen. 64)
 2
 Für die Umsetzung von Art. 65 Abs. 1bis KVG orientiert sich der Regierungsrat an einer Richtprämie. Diese liegt für die jeweilige Personenkategorie gemäss Abs. 1 bei 90 Prozent der erwarteten
@@ -984,7 +984,7 @@ Krankenversicherung: Verordnung
 
 Finanzierung durch Bund und Kanton
 
-Die aufgrund der Beiträge an die Krankenversicherungsprämien anfallenden Kosten werden einer seits durch den Bund (Art. 66 KVG) und andererseits durch den Kanton getragen.
+Die aufgrund der Beiträge an die Krankenversicherungsprämien anfallenden Kosten werden einerseits durch den Bund (Art. 66 KVG) und andererseits durch den Kanton getragen.
 2
 Es obliegt dem Amt für Sozialbeiträge, die Bundesgelder geltend zu machen.
 1
@@ -1073,7 +1073,7 @@ in Rechnung. Sie stellen dem Amt für Sozialbeiträge dabei alle zur Überprüfu
 3
 Das Amt für Sozialbeiträge bezahlt den nach entsprechender Überprüfung allfällig verbleibenden Betrag nach Abs. 2 bis Ende Juni des Folgejahres an die berechtigten Krankenversicherer aus.
 4
-Das Amt für Sozialbeiträge kann die Ablehnung oder Einstellung von entsprechenden Beiträgen ver fügen, wenn die betroffenen Krankenversicherer bei der Feststellung und Überprüfung des Beitragsanspruchs ungenügend mitwirken.
+Das Amt für Sozialbeiträge kann die Ablehnung oder Einstellung von entsprechenden Beiträgen verfügen, wenn die betroffenen Krankenversicherer bei der Feststellung und Überprüfung des Beitragsanspruchs ungenügend mitwirken.
 5
 Ungerechtfertigt ausbezahlte Beiträge können vom Amt für Sozialbeiträge jederzeit zurückgefordert
 werden.
@@ -1301,7 +1301,7 @@ Anhang 2 834.410
 
 Krankenversicherung: Verordnung
 
-Anhang zu § 22 Abs. 21)
+Anhang zu § 22 Abs. 2 1)
 
 T1
 
@@ -1372,17 +1372,17 @@ Erwachsene
 
 01
 
-139
+147
 
-304
+322
 
-402
+427
 
-145
+153
 
-310
+328
 
-432
+457
 
 24‘375
 
@@ -1402,17 +1402,17 @@ Erwachsene
 
 02
 
-129
+137
 
-284
+301
 
-377
+400
 
-135
+143
 
-290
+307
 
-407
+430
 
 25‘625
 
@@ -1432,17 +1432,27 @@ Erwachsene
 
 03
 
-121
+128
+
+283
+
+371
+
+134
+
+289
+
+401
+
+261
+
+339
+
+126
 
 267
 
-349
-
-127
-
-273
-
-379
+369
 
 26‘875
 
@@ -1462,21 +1472,7 @@ Erwachsene
 
 04
 
-113
-
-247
-
-319
-
-119
-
-253
-
-349
-
-b
-
-b
+120
 
 28‘125
 
@@ -1496,17 +1492,17 @@ b
 
 05
 
-110
+116 b
 
-229
+242
 
-295
+313
 
-116
+122 b
 
-235
+248
 
-325
+343
 
 29‘375
 
@@ -1526,167 +1522,115 @@ b
 
 06
 
-110b
+116 b
 
-213
+226
 
-269
+286
 
-116b
+122 b
 
-219
+232
 
-299
+316
 
 07
-
-110b
-
-212
-
-c
-
-241
-
-116b
-
-218c
-
-271
-
-87‘000
-
-08
-
-110
-
-b
-
-212
-
-c
-
-215
 
 116
 
 b
 
+224
+
 c
 
-218
+256
 
-245
+122
+
+b
+
+230
+
+c
+
+286
+
+08
+
+116
+
+b
+
+224
+
+c
+
+228
+
+122
+
+b
+
+230
+
+c
+
+258
+
+224 c
+
+202
+
+122 b
+
+230 c
+
+232
+
+30‘625
+31‘875
+
+49‘000
+51‘000
+
+59‘000
+61‘000
+
+67‘000
+69‘000
+
+73‘000
+75‘000
+
+77‘000
+79‘000
+
+81‘000
+83‘000
+
+85‘000
+87‘000
+
+33‘125
+
+53‘000
+
+63‘000
+
+71‘000
+
+77‘000
+
+81‘000
+
+85‘000
 
 89‘000
 
 09
 
-110
-
-b
-
-212c
-
-190
-
-116
-
-b
-
-218c
-
-220
-
-10
-
-110
-
-b
-
-212c
-
-163
-
-116
-
-b
-
-218c
-
-193
-
-11
-
-110b
-
-212c
-
-135
-
-116b
-
-218c
-
-165
-
-c
-
-107
-
-116b
-
-c
-
-218
-
-137
-
-82
-
-116
-
-b
-
-c
-
-218
-
-112
-
-218c
-
-86
-
-30‘625
-31‘875
-33‘125
-
-49‘000
-51‘000
-53‘000
-
-59‘000
-61‘000
-63‘000
-
-67‘000
-69‘000
-71‘000
-
-73‘000
-75‘000
-77‘000
-
-77‘000
-79‘000
-81‘000
-
-81‘000
-83‘000
-85‘000
-
-85‘000
+116 b
 
 34‘375
 
@@ -1704,6 +1648,20 @@ c
 
 91‘000
 
+10
+
+116 b
+
+224 c
+
+173
+
+122 b
+
+230 c
+
+203
+
 35‘625
 
 57‘000
@@ -1720,113 +1678,117 @@ c
 
 93‘000
 
-36‘875
-38‘125
-39‘375
+11
 
-59‘000
-61‘000
-63‘000
+116 b
 
-69‘000
-71‘000
-73‘000
+224 c
 
-77‘000
-79‘000
-81‘000
+143
 
-83‘000
-85‘000
-87‘000
+122 b
 
-87‘000
-89‘000
-91‘000
+230 c
 
-91‘000
-93‘000
-95‘000
-
-95‘000
+173
 
 12
 
-110b
-
-212
-
-97‘000
-
-13
-
-110
+116
 
 b
 
-212
+224
 
 c
+
+114
+
+122
+
+b
+
+230
+
+c
+
+144
+
+13
+
+116
+
+b
+
+224
+
+c
+
+87
+
+122
+
+b
+
+230
+
+c
+
+117
+
+224 c
+
+59
+
+122 b
+
+230 c
+
+89
+
+36‘875
+38‘125
+
+59‘000
+61‘000
+
+69‘000
+71‘000
+
+77‘000
+79‘000
+
+83‘000
+85‘000
+
+87‘000
+89‘000
+
+91‘000
+93‘000
+
+95‘000
+97‘000
+
+39‘375
+
+63‘000
+
+73‘000
+
+81‘000
+
+87‘000
+
+91‘000
+
+95‘000
 
 99‘000
 
 14
 
-110
-
-b
-
-212c
-
-56
-
-116b
-
-b
-
-40
-
-116b
-
-218c
-
-70
-
-34
-
-116b
-
-218c
-
-64
-
-30
-
-116
-
-b
-
-c
-
-218
-
-60
-
-27
-
-116
-
-b
-
-c
-
-218
-
-57
-
-218c
-
-54
+116 b
 
 40‘625
 
@@ -1846,9 +1808,17 @@ c
 
 15
 
-110
+116 b
 
-212c
+224 c
+
+42
+
+122 b
+
+230 c
+
+72
 
 41‘875
 
@@ -1868,98 +1838,115 @@ c
 
 16
 
-110b
+116 b
 
-212c
-c
+224 c
 
-43‘125
-44‘375
-45‘625
+36
 
-69‘000
-71‘000
-73‘000
+122 b
 
-79‘000
-81‘000
-83‘000
+230 c
 
-87‘000
-89‘000
-91‘000
-
-93‘000
-95‘000
-97‘000
-
-97‘000
-99‘000
-101‘000
-
-101‘000
-103‘000
-105‘000
-
-105‘000
+66
 
 17
 
-110b
-
-212
-
-107‘000
-
-18
-
-110
+116
 
 b
 
-212
+224
 
 c
+
+32
+
+122
+
+b
+
+230
+
+c
+
+62
+
+18
+
+116
+
+b
+
+224
+
+c
+
+29
+
+122
+
+b
+
+230
+
+c
+
+59
+
+224 c
+
+25
+
+122 b
+
+230 c
+
+55
+
+43‘125
+44‘375
+
+69‘000
+71‘000
+
+79‘000
+81‘000
+
+87‘000
+89‘000
+
+93‘000
+95‘000
+
+97‘000
+99‘000
+
+101‘000
+103‘000
+
+105‘000
+107‘000
+
+45‘625
+
+73‘000
+
+83‘000
+
+91‘000
+
+97‘000
+
+101‘000
+
+105‘000
 
 109‘000
 
 19
 
-110
-
-b
-
-212c
-
-24
-
-116b
-
-b
-
-21
-
-116b
-
-218c
-
-51
-
-18
-
-116b
-
-218c
-
-48
-
-16
-
-b
-
-212c
-
-25
+116 b
 
 46‘875
 
@@ -1979,9 +1966,17 @@ b
 
 20
 
-110
+116 b
 
-212c
+224 c
+
+22
+
+122 b
+
+230 c
+
+52
 
 48‘125
 
@@ -2001,13 +1996,31 @@ b
 
 21
 
-110b
+116 b
 
-212c
+224 c
 
-110b
+19
+
+122 b
+
+230 c
+
+49
+
+22
+
+b
 
 c
+
+17
+
+b
+
+c
+
+26
 
 49‘375
 
@@ -2025,25 +2038,27 @@ c
 
 115‘000
 
-22
+116
 
-212
+224
 
-110
+116
+
+224
 
 PH = Personenhaushalt
 a
 = unabhängig davon ob in Ausbildung oder nicht
 b
-= mind. 80% der Richtprämie. Richtprämie = 90% der kantonalen Durchschnittsprämie der jeweiligen
+= mind. 80 % der Richtprämie. Richtprämie = 90 % der kantonalen Durchschnittsprämie der jeweiligen
 Personenkategorie gemäss Tabelle 1
 c
-= mind. 50% der Richtprämie. Richtprämie = 90% der kantonalen Durchschnittsprämie der jeweiligen
+= mind. 50 % der Richtprämie. Richtprämie = 90 % der kantonalen Durchschnittsprämie der jeweiligen
 Personenkategorie gemäss Tabelle 1
 
-1
+1)
 
-Fassung vom 25. Oktober 2022, in Kraft seit 01. Januar 2023 (KB 14.01.2023)
+Fassung vom 24. Oktober 2023, in Kraft seit 1. Januar 2024 (KB 28.10.2023)
 
 1
 
