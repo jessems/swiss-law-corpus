@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221986/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Kinder- und Jugendhilfe
-Vom 3. Dezember 2013 (Stand 1. Januar 2022)
+Vom 3. Dezember 2013 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) sowie
 § 28a des Gesetzes vom 21. Juni 20012) über die Sozial-, die Jugend- und die
@@ -88,7 +88,8 @@ Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden
 werden. *
 3
 Das Amt unterstellt anerkannte Wohnheime, welche die Voraussetzungen der
-Interkantonalen Vereinbarung vom 13. Dezember 2002 3) für soziale Einrichtungen (kurz: IVSE) erfüllen, dieser Vereinbarung.
+Interkantonalen Vereinbarung für soziale Einrichtungen (kurz: IVSE) vom 13.
+Dezember 20023) erfüllen, dieser Vereinbarung.
 § 4
 Leistungsvereinbarungen
 1
@@ -147,7 +148,7 @@ Der Kanton kann ein inländisches oder benachbartes ausländisches Heim auf
 Antrag der anordnenden oder indizierenden Stelle für die Dauer des Aufenthaltes eines bestimmten Kindes oder Jugendlichen anerkennen. *
 2
 Eine Anerkennung im Einzelfall kann nur erteilt werden, wenn die Voraussetzungen gemäss § 7 Abs. 1 Bst. b und Abs. 2 erfüllt sind, wobei ausländische
-Heime im Besitze einer Betriebsbewilligung des Standortlandes und für die Unterbringung die Voraussetzungen gemäss Art. 2a Abs. 1 Bst. a und b der Verordnung vom 19. Oktober 19774) über die Aufnahme von Pflegekindern erfüllt
+Heime im Besitze einer Betriebsbewilligung des Standortlandes und für die Unterbringung die Voraussetzungen gemäss Art. 2a Abs. 1 Bst. a und b der Verordnung über die Aufnahme von Pflegekindern vom 19. Oktober 19774) erfüllt
 sein müssen. *
 
 4) SR 211.222.338
@@ -173,7 +174,7 @@ Das Amt entscheidet über die Anerkennung.
 § 9
 Anerkennung (§ 30 Abs. 2 SHG)
 1
-Pflegefamilien, die Minderjährige im Sinne von Art. 4 Abs. 1 und 2 der Verordnung vom 19. Oktober 19775) über die Aufnahme von Pflegekindern aufnehmen, können anerkannt werden.
+Pflegefamilien, die Minderjährige im Sinne von Art. 4 Abs. 1 und 2 der Verordnung über die Aufnahme von Pflegekindern vom 19. Oktober 19775) aufnehmen, können anerkannt werden.
 2
 Anerkannt werden können auch Pflegefamilien, die Minderjährige zur regelmässigen Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege in ihren
 Haushalt aufnehmen.
@@ -188,18 +189,17 @@ Pflegefamilie für Kriseninterventionen.
 § 10
 Anerkennung als Pflegefamilie
 1
-Eine Pflegefamilie kann als Pflegefamilie für ein bestimmtes Pflegekind anerkannt werden:
+Eine Pflegefamilie kann als Pflegefamilie für ein bestimmtes Pflegekind anerkannt werden, wenn sie:
 a.
-wenn sie im Besitze einer Bewilligung zur Aufnahme des Pflegekindes
-gemäss § 76 Abs. 1 des Gesetzes vom 16. November 20066) über die
-Einführung des Zivilgesetzbuches (EG ZGB) ist oder
+im Besitze einer Bewilligung zur Aufnahme des Pflegekindes gemäss
+§ 76 Abs. 1 des Gesetzes über die Einführung des Zivilgesetzbuches (EG
+ZGB) vom 16. November 20066) ist oder
 b.
-wenn sie einen empfehlenden Bericht einer Fachstelle in Sozial- oder Familienberatung vorlegt, sofern sie in einem Kanton wohnt, der für das
-fragliche Pflegekinderverhältnis keine Bewilligung vorsieht, oder
+einen empfehlenden Bericht einer Fachstelle in Sozial- oder Familienberatung vorlegt, sofern sie in einem Kanton wohnt, der für das fragliche
+Pflegekinderverhältnis keine Bewilligung vorsieht, oder
 c.
-wenn sie eine Minderjährige oder einen Minderjährigen, die oder der nicht
-bereits untergebracht ist, zur regelmässigen Kurzzeit- (Wochenende oder
-Einzeltage) oder Ferienpflege aufnimmt.
+eine Minderjährige oder einen Minderjährigen, die oder der nicht bereits
+untergebracht ist, zur regelmässigen Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege aufnimmt.
 2
 Die Anerkennung setzt einen schriftlichen Pflegevertrag zwischen den Pflegeeltern und der gesetzlichen Vertretung des Pflegekindes voraus.
 3
@@ -288,8 +288,7 @@ Das Amt ist für den Abschluss der Leistungsvereinbarungen zuständig.
 1
 Anbietende ambulanter erzieherischer Hilfen können anerkannt werden,
 wenn:
-a.
-sie aufsuchende sozialpädagogische Unterstützung für Kinder, Jugendliche und Familien erbringen;
+a. * sie aufsuchende sozialpädagogische Unterstützung oder intensive multisystemische Leistungen für Kinder, Jugendliche und Familien erbringen;
 b.
 ihr Leistungsangebot und ihr Konzept einem ausgewiesenen qualitativen
 und quantitativen Bedarf des Kantons entsprechen;
@@ -398,17 +397,13 @@ Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten,
 für Kriseninterventionen, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist.
 2
 Der Beitrag für die Unterbringung in einer anerkannten Pflegefamilie entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
-a.
-bei Wochenpflege CHF 1'250.– für ein Pflegekind pro Monat;
-b.
-bei Dauerpflege CHF 1'680.– für ein Pflegekind pro Monat;
-c.
-bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 52.– für ein Pflegekind pro Tag.
+a. * bei Wochenpflege CHF 1'313.– für ein Pflegekind pro Monat;
+b. * bei Dauerpflege CHF 1'764.– für ein Pflegekind pro Monat;
+c. * bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 55.– für ein Pflegekind pro Tag.
 3
-Der Beitrag für die Unterbringung in einer anerkannten Fachpflegefamilie entspricht
-dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
-a.
-bei Wochenpflege CHF 2'030.– für ein Pflegekind pro Monat;
+Der Beitrag für die Unterbringung in einer anerkannten Fachpflegefamilie entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens: *
+a. * bei Wochenpflege CHF 2’132.– für ein Pflegekind pro Monat;
+b. * bei Dauerpflege CHF 2’688.– für ein Pflegekind pro Monat;
 7) SGS 855.2
 
 * Änderungstabellen am Schluss des Erlasses
@@ -419,11 +414,9 @@ GS 38.0318
 
 850.15
 
-b.
-c.
+c. *
 
-bei Dauerpflege CHF 2'560.– für ein Pflegekind pro Monat;
-bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 85.– für ein Pflegekind pro Tag.
+bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 89.– für ein Pflegekind pro Tag.
 4
 In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen sowie in Härtefällen bei allen Unterbringungen von den Höchstbeträgen gemäss Abs. 2 und 3 bis zu einer maximalen Höhe von CHF 7500.– für
 ein Pflegekind pro Monat abgewichen werden. *
@@ -431,8 +424,7 @@ ein Pflegekind pro Monat abgewichen werden. *
 Bei Wochenpflege und Dauerpflege wird der Beitrag für den Eintritts- und
 Austrittsmonat abhängig vom Eintritts- bzw. Austrittsdatum anteilsmässig ausgerichtet. *
 6
-Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens CHF 96.– für ein Pflegekind pro Tag. Er wird höchstens
-während 90 Tagen ausgerichtet.
+Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens CHF 101.– für ein Pflegekind pro Tag. Er wird höchstens während 90 Tagen ausgerichtet. *
 7
 Die Beträge gemäss Abs. 2, 3, 4 und 6 beinhalten pauschalierte Auslagen für
 Unterkunft und Verpflegung sowie Kleidung (in Ergänzung zur Herkunftsfamilie) von CHF 1070.– pro Monat bei Dauerpflege und Wochenpflege bzw.
@@ -450,10 +442,9 @@ Liegt eine unselbständige Tätigkeit im Sinne der Bundesgesetzgebung über
 die Alters- und Hinterlassenenversicherung vor, ist der Kanton AHV-rechtlicher
 Arbeitgeber. Vorbehalten sind Anstellungen von Pflegeeltern bei einer Organisation mit einem Dienstleistungsangebot in Familienplatzierung. Diesfalls besteht ausschliesslich ein Arbeitsverhältnis mit dieser Organisation.
 3
-Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sind in der Verordnung vom 12. März 20138) über
-die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die
-Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung
-des Pflegeverhältnisses führen. *
+Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sind in der Verordnung über die Vergütung von
+Mandaten an unselbständig Erwerbende vom 12. März 20138) geregelt, wobei
+die Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung des Pflegeverhältnisses führen. *
 4
 Es erfolgt keine Anstellung im Sinne des Personalgesetzes. Für personalrechtliche Fragen gilt das Obligationenrecht.
 
@@ -759,7 +750,8 @@ für die Verfügung der Kostenbeteiligung ab.
 Das Amt prüft bei Unterbringungen den Sachverhalt, verfügt die Kostenbeteiligungen und zieht diese bei den Unterhaltspflichtigen sowie den jungen Erwachsenen, die gemäss § 28 Abs. 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, und gegebenenfalls bei den Minderjährigen mit
 eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung ein.
 3
-Es kann bei Heimaufenthalt den Kosteneinzug dem Heim übertragen.
+Das Amt kann den Kosteneinzug bei Heimaufenthalt dem Heim und bei Pflegefamilienunterbringung dem Dienstleistungsanbietenden in der Familienpflege
+übertragen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -780,38 +772,37 @@ Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für in
 gemeinsamem Haushalt lebende gemeinsam Unterhaltspflichtige, Unterhaltspflichtige mit Beistand einer gesetzlich verpflichteten Person und Unterhaltspflichtige in gefestigter Lebensgemeinschaft mit einem massgebenden
 Jahreseinkommen: *
 a.
-über CHF 100'000
-13,5 % desselben pro rata, jedoch höchstens CHF
-2'500 pro Monat;
+über CHF 100'000.– 13,5 % desselben pro rata, jedoch höchstens CHF
+2'500.– pro Monat;
 b.
-über CHF 95'000 bis CHF 100'000
+über CHF 95'000.– bis CHF 100'000.–
 12,5 % desselben pro rata;
 c.
-über CHF 90'000 bis CHF 95'000
+über CHF 90'000.– bis CHF 95'000.–
 11,5 % desselben pro rata;
 d.
-über CHF 85'000 bis CHF 90'000
+über CHF 85'000.– bis CHF 90'000.–
 10,5 % desselben pro rata;
 e.
-über CHF 80'000 bis CHF 85'000
+über CHF 80'000.– bis CHF 85'000.–
 9,5 % desselben pro rata;
 f.
-über CHF 75'000 bis CHF 80'000
+über CHF 75'000.– bis CHF 80'000.–
 8,5 % desselben pro rata;
 g.
-über CHF 70'000 bis CHF 75'000
+über CHF 70'000.– bis CHF 75'000.–
 7,5 % desselben pro rata;
 h.
-über CHF 65'000 bis CHF 70'000
+über CHF 65'000.– bis CHF 70'000.–
 6,5 % desselben pro rata;
 i.
-über CHF 60'000 bis CHF 65'000
+über CHF 60'000.– bis CHF 65'000.–
 5,5 % desselben pro rata;
 j.
-über CHF 55'000 bis CHF 60'000
+über CHF 55'000.– bis CHF 60'000.–
 4,5 % desselben pro rata;
 k.
-bis CHF 55'000
+bis CHF 55'000.–
 null.
 § 33
 Kostenbeteiligung der übrigen Unterhaltspflichtigen
@@ -819,40 +810,41 @@ Kostenbeteiligung der übrigen Unterhaltspflichtigen
 Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für die
 übrigen Unterhaltspflichtigen mit einem massgebenden Jahreseinkommen:
 a.
-über CHF 95'000 15 % desselben pro rata,jedoch höchstens CHF 2'500
-pro Monat;
+über CHF 95'000.–
+15 % desselben pro rata,jedoch höchstens CHF
+2'500.– pro Monat;
 b.
-über CHF 90'000 bis CHF 95'000
+über CHF 90'000.– bis CHF 95'000.–
 14 % desselben pro rata;
 c.
-über CHF 85'000 bis CHF 90'000
+über CHF 85'000.– bis CHF 90'000.–
 13 % desselben pro rata;
 d.
-über CHF 80'000 bis CHF 85'000
+über CHF 80'000.– bis CHF 85'000.–
 12 % desselben pro rata;
 e.
-über CHF 75'000 bis CHF 80'000
+über CHF 75'000.– bis CHF 80'000.–
 11 % desselben pro rata;
 f.
-über CHF 70'000 bis CHF 75'000
+über CHF 70'000.– bis CHF 75'000.–
 10 % desselben pro rata;
 g.
-über CHF 65'000 bis CHF 70'000
+über CHF 65'000.– bis CHF 70'000.–
 9 % desselben pro rata;
 h.
-über CHF 60'000 bis CHF 65'000
+über CHF 60'000.– bis CHF 65'000.–
 8 % desselben pro rata;
 i.
-über CHF 55'000 bis CHF 60'000
+über CHF 55'000.– bis CHF 60'000.–
 7 % desselben pro rata;
 j.
-über CHF 50'000 bis CHF 55'000
+über CHF 50'000.– bis CHF 55'000.–
 6 % desselben pro rata;
 k.
-über CHF 45'000 bis CHF 50'000
+über CHF 45'000.– bis CHF 50'000.–
 5 % desselben pro rata;
 l.
-über CHF 40'000 bis CHF 45'000
+über CHF 40'000.– bis CHF 45'000.–
 4 % desselben pro rata;
 * Änderungstabellen am Schluss des Erlasses
 
@@ -863,7 +855,7 @@ GS 38.0318
 17
 m.
 
-bis CHF 40'000
+bis CHF 40'000.–
 
 null.
 
@@ -872,37 +864,38 @@ null.
 Kostenbeteiligung der Minderjährigen ohne Unterhaltspflichtige sowie der jungen Erwachsenen (§ 28a Abs. 1bis SHG)
 1
 Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für
-Minderjährige, die ein eigenes Einkommen erzielen bzw. Verwandtenunterstützung erhalten und die keine Unterhaltspflichtigen haben, sowie für junge Er wachsene, die gemäss § 28 Abs. 3 des Sozialhilfegesetzes weiterhin Anspruch
+Minderjährige, die ein eigenes Einkommen erzielen bzw. Verwandtenunterstützung erhalten und die keine Unterhaltspflichtigen haben, sowie für junge Erwachsene, die gemäss § 28 Abs. 3 des Sozialhilfegesetzes weiterhin Anspruch
 auf Beiträge haben, mit einem massgebenden Jahreseinkommen *
 a.
-über CHF 35'000 60 % desselben pro rata, jedoch höchstens CHF 2'500
-pro Monat;
+über CHF 35'000.–
+60 % desselben pro rata, jedoch höchstens CHF
+2'500.– pro Monat;
 b.
-über CHF 30'000 bis CHF 35'000
+über CHF 30'000.– bis CHF 35'000.–
 55 % desselben pro rata;
 c.
-über CHF 25'000 bis CHF 30'000
+über CHF 25'000.– bis CHF 30'000.–
 45 % desselben pro rata;
 d.
-über CHF 20'000 bis CHF 25'000
+über CHF 20'000.– bis CHF 25'000.–
 35 % desselben pro rata;
 e.
-über CHF 15'000 bis CHF 20'000
+über CHF 15'000.– bis CHF 20'000.–
 25 % desselben pro rata;
 f.
-über CHF 10'000 bis CHF 15'000
+über CHF 10'000.– bis CHF 15'000.–
 15 % desselben pro rata;
 g.
-über CHF 9'000 bis CHF 10'000
+über CHF 9'000.– bis CHF 10'000.–
 5 % desselben pro rata;
 h.
-bis CHF 9'000
+bis CHF 9'000.–
 null.
 § 35
 
 Kostenbeteiligung der Minderjährigen, deren Einkommen, Unterhaltsbeiträge bzw. Verwandtenunterstützung nicht den Unterhaltspflichtigen zukommen
 1
-Kommen Einkommen, vorbehältlich dem Einkommen aus Erwebstätigkeit,
+Kommen Einkommen, vorbehältlich dem Einkommen aus Erwerbstätigkeit,
 Unterhaltsbeiträge bzw. Verwandtenunterstützung einer oder eines untergebrachten Minderjährigen nicht den Unterhaltspflichtigen zu, wird sowohl die
 Kostenbeteiligung der oder des untergebrachten Minderjährigen gemäss § 34
 wie auch die Kostenbeteiligung der Unterhaltspflichtigen gemäss § 32 oder
@@ -994,15 +987,15 @@ zu Unterbringungen in Pflegefamilien kann das Amt Dritte beauftragen, für Mitar
 § 39
 Änderung bisherigen Rechts
 1
-Die Verordnung vom 15. Januar 2002 12) über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt
+Die Verordnung vom 15. Januar 200212) über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt
 geändert: ...13)
 2
 Die Verordnung vom 12. März 2013 14) über die Vergütung von Mandaten an
-unselbständig Erwerbende wird wie folgt geändert: ... 15)
+unselbständig Erwerbende wird wie folgt geändert: ...15)
 § 40
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 5. September 2006 16) über die Kinder- und Jugendhilfe
+Die Verordnung vom 5. September 200616) über die Kinder- und Jugendhilfe
 wird aufgehoben.
 § 41
 Inkrafttreten
@@ -1024,8 +1017,8 @@ GS 38.0318
 
 20
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1109,7 +1102,7 @@ GS 2015.043
 
 01.08.2015
 
-§ 37 Abs. 1, lit. a.
+§ 37 Abs. 1, Bst. a.
 
 geändert
 
@@ -1119,7 +1112,7 @@ GS 2015.043
 
 01.08.2015
 
-§ 37 Abs. 2, lit. a.
+§ 37 Abs. 2, Bst. a.
 
 geändert
 
@@ -1129,7 +1122,7 @@ GS 2015.043
 
 01.08.2015
 
-§ 37 Abs. 2, lit. b.
+§ 37 Abs. 2, Bst. b.
 
 geändert
 
@@ -1139,7 +1132,7 @@ GS 2015.043
 
 01.08.2015
 
-§ 37 Abs. 2, lit. c.
+§ 37 Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -1149,7 +1142,7 @@ GS 2015.043
 
 01.08.2015
 
-§ 37 Abs. 2, lit. d.
+§ 37 Abs. 2, Bst. d.
 
 aufgehoben
 
@@ -1159,7 +1152,7 @@ GS 2015.043
 
 01.08.2015
 
-§ 37 Abs. 2, lit. e.
+§ 37 Abs. 2, Bst. e.
 
 aufgehoben
 
@@ -1169,7 +1162,7 @@ GS 2015.043
 
 01.08.2015
 
-§ 37 Abs. 2, lit. f.
+§ 37 Abs. 2, Bst. f.
 
 aufgehoben
 
@@ -1179,7 +1172,7 @@ GS 2015.043
 
 01.08.2015
 
-§ 37 Abs. 2, lit. g.
+§ 37 Abs. 2, Bst. g.
 
 aufgehoben
 
@@ -1189,7 +1182,7 @@ GS 2015.043
 
 01.08.2015
 
-§ 37 Abs. 2, lit. h.
+§ 37 Abs. 2, Bst. h.
 
 aufgehoben
 
@@ -1259,7 +1252,7 @@ GS 2016.084
 
 01.01.2017
 
-§ 25 Abs. 1, lit. abis.
+§ 25 Abs. 1, Bst. abis.
 
 eingefügt
 
@@ -1299,7 +1292,7 @@ GS 2016.084
 
 01.12.2019
 
-§ 1 Abs. 2, lit. c.
+§ 1 Abs. 2, Bst. c.
 
 geändert
 
@@ -1309,7 +1302,7 @@ GS 2019.068
 
 01.12.2019
 
-§ 1 Abs. 2, lit. d.
+§ 1 Abs. 2, Bst. d.
 
 eingefügt
 
@@ -1359,7 +1352,7 @@ GS 2019.068
 
 01.12.2019
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1369,7 +1362,7 @@ GS 2019.068
 
 01.12.2019
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1422,7 +1415,7 @@ GS 38.0318
 850.15
 
 21
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1486,7 +1479,7 @@ GS 2019.068
 
 01.12.2019
 
-§ 25 Abs. 1, lit. e.
+§ 25 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -1516,7 +1509,7 @@ GS 2021.078
 
 01.01.2022
 
-§ 1 Abs. 2, lit. abis.
+§ 1 Abs. 2, Bst. abis.
 
 eingefügt
 
@@ -1526,7 +1519,7 @@ GS 2021.078
 
 01.01.2022
 
-§ 1 Abs. 2, lit. bbis.
+§ 1 Abs. 2, Bst. bbis.
 
 eingefügt
 
@@ -1536,7 +1529,7 @@ GS 2021.078
 
 01.01.2022
 
-§ 12 Abs. 1, lit. d.
+§ 12 Abs. 1, Bst. d.
 
 geändert
 
@@ -1756,7 +1749,7 @@ GS 2021.078
 
 01.01.2022
 
-§ 25 Abs. 1, lit. f.
+§ 25 Abs. 1, Bst. f.
 
 geändert
 
@@ -1766,7 +1759,7 @@ GS 2021.078
 
 01.01.2022
 
-§ 25 Abs. 1, lit. f., 1.
+§ 25 Abs. 1, Bst. f., 1.
 
 eingefügt
 
@@ -1776,7 +1769,7 @@ GS 2021.078
 
 01.01.2022
 
-§ 25 Abs. 1, lit. f., 2.
+§ 25 Abs. 1, Bst. f., 2.
 
 eingefügt
 
@@ -1786,7 +1779,7 @@ GS 2021.078
 
 01.01.2022
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 geändert
 
@@ -1796,7 +1789,7 @@ GS 2021.078
 
 01.01.2022
 
-§ 27 Abs. 1, lit. d.
+§ 27 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -1806,7 +1799,7 @@ GS 2021.078
 
 01.01.2022
 
-§ 27 Abs. 1, lit. e.
+§ 27 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -1849,7 +1842,7 @@ GS 38.0318
 850.15
 
 22
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2009,6 +2002,106 @@ eingefügt
 
 GS 2021.078
 
+19.12.2023
+
+01.01.2024
+
+§ 13b Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.108
+
+19.12.2023
+
+01.01.2024
+
+§ 17 Abs. 2, Bst. a.
+
+geändert
+
+GS 2023.108
+
+19.12.2023
+
+01.01.2024
+
+§ 17 Abs. 2, Bst. b.
+
+geändert
+
+GS 2023.108
+
+19.12.2023
+
+01.01.2024
+
+§ 17 Abs. 2, Bst. c.
+
+geändert
+
+GS 2023.108
+
+19.12.2023
+
+01.01.2024
+
+§ 17 Abs. 3
+
+geändert
+
+GS 2023.108
+
+19.12.2023
+
+01.01.2024
+
+§ 17 Abs. 3, Bst. a.
+
+geändert
+
+GS 2023.108
+
+19.12.2023
+
+01.01.2024
+
+§ 17 Abs. 3, Bst. b.
+
+geändert
+
+GS 2023.108
+
+19.12.2023
+
+01.01.2024
+
+§ 17 Abs. 3, Bst. c.
+
+geändert
+
+GS 2023.108
+
+19.12.2023
+
+01.01.2024
+
+§ 17 Abs. 6
+
+geändert
+
+GS 2023.108
+
+19.12.2023
+
+01.01.2024
+
+§ 31 Abs. 3
+
+geändert
+
+GS 2023.108
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
@@ -2020,7 +2113,7 @@ GS 38.0318
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2048,7 +2141,7 @@ geändert
 
 GS 2021.078
 
-§ 1 Abs. 2, lit. abis.
+§ 1 Abs. 2, Bst. abis.
 
 14.09.2021
 
@@ -2058,7 +2151,7 @@ eingefügt
 
 GS 2021.078
 
-§ 1 Abs. 2, lit. bbis.
+§ 1 Abs. 2, Bst. bbis.
 
 14.09.2021
 
@@ -2068,7 +2161,7 @@ eingefügt
 
 GS 2021.078
 
-§ 1 Abs. 2, lit. c.
+§ 1 Abs. 2, Bst. c.
 
 26.11.2019
 
@@ -2078,7 +2171,7 @@ geändert
 
 GS 2019.068
 
-§ 1 Abs. 2, lit. d.
+§ 1 Abs. 2, Bst. d.
 
 26.11.2019
 
@@ -2158,7 +2251,7 @@ geändert
 
 GS 2019.068
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 26.11.2019
 
@@ -2168,7 +2261,7 @@ eingefügt
 
 GS 2019.068
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 26.11.2019
 
@@ -2178,7 +2271,7 @@ eingefügt
 
 GS 2019.068
 
-§ 12 Abs. 1, lit. d.
+§ 12 Abs. 1, Bst. d.
 
 14.09.2021
 
@@ -2237,6 +2330,16 @@ GS 2021.078
 eingefügt
 
 GS 2021.078
+
+§ 13b Abs. 1, Bst. a.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
 
 § 13c
 
@@ -2368,6 +2471,93 @@ geändert
 
 GS 2021.078
 
+§ 17 Abs. 2, Bst. a.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
+
+§ 17 Abs. 2, Bst. b.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
+
+§ 17 Abs. 2, Bst. c.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+24
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 17 Abs. 3
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
+
+§ 17 Abs. 3, Bst. a.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
+
+§ 17 Abs. 3, Bst. b.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
+
+§ 17 Abs. 3, Bst. c.
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
+
 § 17 Abs. 4
 
 26.11.2019
@@ -2398,6 +2588,16 @@ geändert
 
 GS 2019.068
 
+§ 17 Abs. 6
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
+
 § 17 Abs. 7
 
 26.11.2019
@@ -2407,23 +2607,6 @@ GS 2019.068
 geändert
 
 GS 2019.068
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-850.15
-
-24
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18 Abs. 3
 
@@ -2515,7 +2698,7 @@ geändert
 
 GS 2021.078
 
-§ 25 Abs. 1, lit. abis.
+§ 25 Abs. 1, Bst. abis.
 
 20.12.2016
 
@@ -2525,7 +2708,7 @@ eingefügt
 
 GS 2016.084
 
-§ 25 Abs. 1, lit. e.
+§ 25 Abs. 1, Bst. e.
 
 26.11.2019
 
@@ -2535,7 +2718,7 @@ aufgehoben
 
 GS 2019.068
 
-§ 25 Abs. 1, lit. f.
+§ 25 Abs. 1, Bst. f.
 
 14.09.2021
 
@@ -2545,7 +2728,7 @@ geändert
 
 GS 2021.078
 
-§ 25 Abs. 1, lit. f., 1.
+§ 25 Abs. 1, Bst. f., 1.
 
 14.09.2021
 
@@ -2555,7 +2738,7 @@ eingefügt
 
 GS 2021.078
 
-§ 25 Abs. 1, lit. f., 2.
+§ 25 Abs. 1, Bst. f., 2.
 
 14.09.2021
 
@@ -2585,7 +2768,7 @@ eingefügt
 
 GS 2016.084
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 14.09.2021
 
@@ -2595,7 +2778,7 @@ geändert
 
 GS 2021.078
 
-§ 27 Abs. 1, lit. d.
+§ 27 Abs. 1, Bst. d.
 
 14.09.2021
 
@@ -2605,7 +2788,7 @@ eingefügt
 
 GS 2021.078
 
-§ 27 Abs. 1, lit. e.
+§ 27 Abs. 1, Bst. e.
 
 14.09.2021
 
@@ -2745,6 +2928,23 @@ eingefügt
 
 GS 2021.078
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 30a
 
 14.09.2021
@@ -2754,6 +2954,16 @@ GS 2021.078
 eingefügt
 
 GS 2021.078
+
+§ 31 Abs. 3
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.108
 
 Titel 4.2
 
@@ -2835,23 +3045,6 @@ eingefügt
 
 GS 2021.078
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-850.15
-
-25
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Titel 4.4
 
 14.09.2021
@@ -2872,7 +3065,7 @@ aufgehoben
 
 GS 2021.078
 
-§ 37 Abs. 1, lit. a.
+§ 37 Abs. 1, Bst. a.
 
 30.06.2015
 
@@ -2882,7 +3075,7 @@ geändert
 
 GS 2015.043
 
-§ 37 Abs. 2, lit. a.
+§ 37 Abs. 2, Bst. a.
 
 30.06.2015
 
@@ -2892,7 +3085,7 @@ geändert
 
 GS 2015.043
 
-§ 37 Abs. 2, lit. b.
+§ 37 Abs. 2, Bst. b.
 
 30.06.2015
 
@@ -2902,7 +3095,7 @@ geändert
 
 GS 2015.043
 
-§ 37 Abs. 2, lit. c.
+§ 37 Abs. 2, Bst. c.
 
 30.06.2015
 
@@ -2912,7 +3105,7 @@ aufgehoben
 
 GS 2015.043
 
-§ 37 Abs. 2, lit. d.
+§ 37 Abs. 2, Bst. d.
 
 30.06.2015
 
@@ -2922,7 +3115,7 @@ aufgehoben
 
 GS 2015.043
 
-§ 37 Abs. 2, lit. e.
+§ 37 Abs. 2, Bst. e.
 
 30.06.2015
 
@@ -2932,7 +3125,7 @@ aufgehoben
 
 GS 2015.043
 
-§ 37 Abs. 2, lit. f.
+§ 37 Abs. 2, Bst. f.
 
 30.06.2015
 
@@ -2942,7 +3135,7 @@ aufgehoben
 
 GS 2015.043
 
-§ 37 Abs. 2, lit. g.
+§ 37 Abs. 2, Bst. g.
 
 30.06.2015
 
@@ -2952,7 +3145,7 @@ aufgehoben
 
 GS 2015.043
 
-§ 37 Abs. 2, lit. h.
+§ 37 Abs. 2, Bst. h.
 
 30.06.2015
 
