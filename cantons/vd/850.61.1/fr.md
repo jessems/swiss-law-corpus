@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.61.1"
 title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées"
 lang: "fr"
-version: "2023-09-06"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ebb9c947-b481-49b1-acff-efa6cbd9d813/html"
+version: "2024-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/850.61.1?id=1529594a-eeca-4a99-849a-4c37c498818a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24161"
 format: "portal-html"
 ---
@@ -313,11 +313,40 @@ arrête
 
 <sup>3</sup> Dans les cas ci-dessus, le département rend une décision après avoir pris l'avis du service. Les personnes concernées de l'organe dirigeant ou le directeur doivent être entendus.
 
+###### Art. 31a Constitution et composition du Comité[^3]
+
+<sup>1</sup> Les membres du Comité sont nommés par le chef du département pour la durée de la législature.
+
+<sup>2</sup> Le Comité se compose de :
+
+- a. Deux représentants du département en tant que président et secrétaire exécutif;
+- b. Du Médecin cantonal (Direction générale de la santé);
+- c. Trois représentants de la Direction générale de la cohésion sociale (DGCS) dont le Directeur de la direction de l'hébergement et de l'accompagnement (DIRHEB);
+- d. Deux représentants du Service des troubles du spectre de l'autisme et apparentés (STSA);
+- e. Trois représentants des associations pour la défense des personnes en situation de handicap;
+- f. Deux représentants des directions d'établissements membres de l'Association vaudoise des organisations privées pour personnes en difficulté (AVOP);
+- g. Deux représentants du personnel d'institutions membre d'Avenir Social Vaud
+- h. Deux représentants des secteurs psychiatriques, dont l'un du secteur Centre;
+- i. Le responsable du Contrôle interdisciplinaire des visites en établissements sanitaires et sociaux (CIVESS) comme membre invité permanent;
+- j. Le président de l'Organe d'évaluation des mesures de contraintes (ODEV) comme membre invité permanent;
+- k. Un éthicien externe comme membre invité;
+
+<sup>3</sup> Le chef du département peut compléter la liste par d'autres représentants des milieux intéressés.
+
+###### Art. 31b Organisation[^4]
+
+<sup>1</sup> Le Comité peut déléguer certaines tâches :
+
+- a. Au bureau qui est notamment chargé de mener les affaires courantes du Comité;
+- b. A un groupe d'évaluation qui est notamment chargé d'analyser chaque mesure de contrainte et de la préaviser à l'attention du Comité.
+
+<sup>2</sup> Pour le surplus, les autres règles d'organisation sont fixées dans la directive du département.
+
 # Chapitre V Mesures financières
 
 ## Section I Aide individuelle
 
-###### Art. 32 Aide individuelle - modalités[^3]
+###### Art. 32 Aide individuelle - modalités[^5]
 
 <sup>1</sup> La personne souhaitant être accueillie en établissement socio-éducatif dépose auprès du département une demande d'aide individuelle, dans laquelle elle détaillera l'ensemble de ses dépenses et ressources (revenu et fortune).
 
@@ -327,7 +356,7 @@ arrête
 
 <sup>3</sup> Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives du service.
 
-###### Art. 33 Contribution personnelle (art. 39 LAIH)[^4] – a) Calcul
+###### Art. 33 Contribution personnelle (art. 39 LAIH)[^6] – a) Calcul
 
 <sup>1</sup> Sont notamment pris en compte pour le calcul de la contribution personnelle, les éléments de fortune et de revenus suivants :
 
@@ -348,7 +377,7 @@ arrête
 
 <sup>4</sup> ...
 
-###### Art. 34 Revenu déterminant[^5]
+###### Art. 34 Revenu déterminant[^7]
 
 <sup>1</sup> ...
 
@@ -382,7 +411,7 @@ arrête
 
 <sup>3</sup> Les directives du service fixent les règles de procédure et les modalités des dispositifs cantonaux d'indication et de suivi, ainsi que les procédures d'urgence.
 
-<sup>4</sup> Afin de garantir le principe instauré à l'article 2 de la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides (LIPPI)[^6] , le département peut soumettre à accord préalable l'accès à une prestation d'hébergement dans un établissement socio-éducatif vaudois d'une personne non domiciliée sur son territoire.
+<sup>4</sup> Afin de garantir le principe instauré à l'article 2 de la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides (LIPPI)[^8] , le département peut soumettre à accord préalable l'accès à une prestation d'hébergement dans un établissement socio-éducatif vaudois d'une personne non domiciliée sur son territoire.
 
 ###### Art. 38 DCIS - Informations
 
@@ -455,7 +484,7 @@ arrête
 
 <sup>2</sup> Sont notamment pris en compte les frais hôteliers, le temps consacré à la personne, les prestations fournies et la spécificité de la structure d'accueil, selon les directives du département.
 
-###### Art. 44 Traitement des excédents de charges et de produits des établissements socio-éducatifs – Excédents de produits (art. 43b LAIH)[^7]
+###### Art. 44 Traitement des excédents de charges et de produits des établissements socio-éducatifs – Excédents de produits (art. 43b LAIH)[^9]
 
 <sup>1</sup> Les excédents de produits reconnus par le département dépassant 3 % du total des charges nettes reconnues de l'exercice sous revue (sans déduction des pensions) sont restitués au département.
 
@@ -480,7 +509,7 @@ arrête
 
 <sup>4</sup> Les directives du département précisent les autres modalités.
 
-###### Art. 46 Garantie de l'Etat (art. 43c et 44 LAIH)[^8]
+###### Art. 46 Garantie de l'Etat (art. 43c et 44 LAIH)[^10]
 
 <sup>1</sup> L'Etat peut octroyer sa garantie aux investissements des établissements socio-éducatifs en appliquant le principe de subsidiarité.
 
@@ -538,7 +567,7 @@ arrête
 
 <sup>1</sup> Le département ordonne la fermeture des établissements socio-éducatifs lorsque ceux-ci ne donnent pas suite aux injonctions ou si, après vérification par le département, il apparaît que le problème n'est pas résolu.
 
-###### Art. 53a Dispositions transitoires[^9]
+###### Art. 53a Dispositions transitoires[^11]
 
 <sup>1</sup> En dérogation à l'article 44 RLAIH, le Conseil d'Etat définit le traitement des excédents de charges et de produits des établissements socio-éducatifs par voie d'arrêté jusqu'au 31 décembre 2027.
 
@@ -554,12 +583,14 @@ arrête
 
 [^1]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
 [^2]: Aux termes de l'article 10 de la convention intercantonale relative aux institutions sociales : "chaque canton contractant désigne un office de liaison"
-[^3]: Historique: Modif. 1 du 18.11.2020 (Introduction Al. 1bis; entrée en vigueur au 01.03.2020)
-[^4]: Historique: Modif. 1 du 18.11.2020 (Modification Al. 1; entrée en vigueur au 01.03.2020; Abrogation Al. 1, a-b; entrée en vigueur au 01.03.2020; Modification Al. 1, b, 1; entrée en vigueur au 01.03.2020; Abrogation Al. 1, b, 6; entrée en vigueur au 01.03.2020; Modification Al. 1, b, 7; entrée en vigueur au 01.03.2020; Modification Al. 2-3; entrée en vigueur au 01.03.2020; Abrogation Al. 4; entrée en vigueur au 01.03.2020)
-[^5]: Historique: Modif. 1 du 18.11.2020 (Modification tArt; entrée en vigueur au 01.03.2020; Abrogation Al. 1-3; entrée en vigueur au 01.03.2020)
-[^6]: Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des personnes invalides (RS 831.26)
-[^7]: Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de réserve prévue à l'article 44 du Règlement du 17.12.2015 d'application de la loi du 10.02.2004 sur les mesures d'aide et d'integration des personnes handicapées (RL 850.61.1)
-[^8]: Historique: Modif. 2 du 15.12.2021 (Modification Al. 1; entrée en vigueur au 01.01.2022)
-[^9]: Historique: Modif. 4 du 06.09.2023 (Introduction tArt; entrée en vigueur au 06.09.2023; Introduction Al. 1-2; entrée en vigueur au 06.09.2023; Introduction Art. 53a; entrée en vigueur au 06.09.2023)
-[^10]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
-[^11]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^3]: Historique: Modif. 3 du 10.05.2023 (Introduction tArt; entrée en vigueur au 01.01.2024; Introduction Al. 1-3; entrée en vigueur au 01.01.2024; Introduction Art. 31a; entrée en vigueur au 01.01.2024)
+[^4]: Historique: Modif. 3 du 10.05.2023 (Introduction Art. 31b; entrée en vigueur au 01.01.2024)
+[^5]: Historique: Modif. 1 du 18.11.2020 (Introduction Al. 1bis; entrée en vigueur au 01.03.2020)
+[^6]: Historique: Modif. 1 du 18.11.2020 (Modification Al. 1; entrée en vigueur au 01.03.2020; Abrogation Al. 1, a-b; entrée en vigueur au 01.03.2020; Modification Al. 1, b, 1; entrée en vigueur au 01.03.2020; Abrogation Al. 1, b, 6; entrée en vigueur au 01.03.2020; Modification Al. 1, b, 7; entrée en vigueur au 01.03.2020; Modification Al. 2-3; entrée en vigueur au 01.03.2020; Abrogation Al. 4; entrée en vigueur au 01.03.2020)
+[^7]: Historique: Modif. 1 du 18.11.2020 (Modification tArt; entrée en vigueur au 01.03.2020; Abrogation Al. 1-3; entrée en vigueur au 01.03.2020)
+[^8]: Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des personnes invalides (RS 831.26)
+[^9]: Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de réserve prévue à l'article 44 du Règlement du 17.12.2015 d'application de la loi du 10.02.2004 sur les mesures d'aide et d'integration des personnes handicapées (RL 850.61.1)
+[^10]: Historique: Modif. 2 du 15.12.2021 (Modification Al. 1; entrée en vigueur au 01.01.2022)
+[^11]: Historique: Modif. 4 du 06.09.2023 (Introduction tArt; entrée en vigueur au 06.09.2023; Introduction Al. 1-2; entrée en vigueur au 06.09.2023; Introduction Art. 53a; entrée en vigueur au 06.09.2023)
+[^12]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
+[^13]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
