@@ -3,391 +3,613 @@ jurisdiction: "VD"
 number: "913.11.2"
 title: "RÈGLEMENT fixant les mesures financières en faveur des améliorations foncières"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/209520/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18629"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 03.01.2024
 
 RÈGLEMENT
 913.11.2
 fixant les mesures financières en faveur des améliorations
 foncières
 (RMFAF)
-du 18 novembre 1988
+du 20 décembre 2023
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi sur les améliorations foncières du 29 novembre 1961, notamment les articles 8,
-10 et 19 [A]
-vu le préavis du Département de l'agriculture, de l'industrie et du commerce [B]
+vu la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr), notamment les articles 87 à 89a et 93
+à 96[A]
+vu l'ordonnance du 2 novembre 2022 sur les améliorations structurelles (OAS)[B]
+vu la loi du 29 novembre 1961 sur les améliorations foncières (LAF)[C], notamment les articles
+8, 10 et 19
+vu le préavis du Département des finances et de l'agriculture
 arrête
-[A] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[B] Voir l'organigramme de l'Etat de Vaud
+[A] Loi fédérale du 29.04.1998 sur l'agriculture, RS 910.1
+[B] Ordonnance du 02.11.2022 sur les améliorations structurelles dans l’agriculture, RS 913.1
+[C] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
 
 Art. 1
 
-1, 2, 3, 4, 5
+Objet
 
-1 Définitions : l'ensemble des mesures de constructions rurales, d'améliorations foncières et de projets
+1 Le présent règlement définit les mesures pouvant bénéficier de subventions dans le cadre des
 
-de développement régional agricole est regroupé sous la terminologie "améliorations structurelles".
-
-Entreprise individuelle : elle comprend les améliorations structurelles réalisées dans une exploitation,
-une communauté d'exploitation, une communauté partielle d'exploitation ou une communauté similaire
-exploitée selon l'art. 2, al. 1 OAS[C] (excepté l'horticulture). Ne sont pas considérées comme mesures
-individuelles les améliorations structurelles concernant les exploitations d'estivage comptant plus
-de 50 pâquiers normaux.
-Entreprise collective : elle comprend des mesures d'améliorations foncières concernant au moins deux
-exploitations agricoles, des mesures d'améliorations foncières dans une exploitation d'estivage
-comptant 50 pâquiers normaux ou plus.
-Entreprise collective d'envergure : elle comprend un ensemble de mesures d'améliorations foncières
-(améliorations intégrales) ou de mesures exigeant un important besoin de coordination représentant
-un intérêt régional important.
-
-1
-2
-3
-4
-5
-
-Modifié par le règlement du 15.05.1992 entré en vigueur le 15.05.1992
-Modifié par le règlement du 23.04.1997 entré en vigueur le 23.04.1997
-Modifié par le règlement du 18.11.1998 entré en vigueur le 18.11.1998
-Modifié par le règlement du 01.07.2009 entré en vigueur le 01.07.2009
-Modifié par le règlement du 04.03.2020 entré en vigueur le 01.01.2020
-
-1
-
-Projet de développement régional agricole : il vise à créer de la valeur ajoutée aux produits indigènes et
-régionaux, par la réalisation de projets d'infrastructures et de branches connexes si nécessaire ; la
-partie améliorations foncières comprend - entre autre - un ensemble de mesures d'améliorations
-foncières soutenant la production et la promotion de produits indigènes et régionaux auxquels
-l'agriculture participe à titre prépondérant (voir art. 1c ci-après).
-2 Les mesures et travaux suivants peuvent être subventionnés et bénéficier des taux maxima ci-après :
-
-2
-
-A. En général :
-
-Plaine
-
-Montagne
-
-%
-
-%
-
-1. Remaniement parcellaire agricole (travaux
-géométriques et travaux collectifs)
-
-40
-
-50
-
-2. Remaniement parcellaire viticole (travaux
-géométriques et travaux collectifs)
-
-40
-
--
-
-3. Constructions, réfection et remise en état de chemins
-dans des terrains non morcelés, y compris les chemins
-desservant les hameaux, les bâtiments agricoles isolés,
-les bâtiments alpestres et les pâturages, pour autant
-toutefois que ces chemins ne puissent pas être
-subventionnés en application de la loi sur les routes[D]
-
-30
-
-55
-
-4. Construction de chemins dans les vignes en
-terrasses
-
-40
-
--
-
-5. Adduction d'eau et d'électricité dans les vignes
-
-30
-
--
-
-- entreprise collective
-
-40
-
-40
-
-- entreprise individuelle
-
-30
-
-30
-
-- entreprise collective
-
-40
-
-55
-
-- entreprise individuelle
-
-30
-
-45
-
-- entreprise collective
-
-30
-
-40
-
-- entreprise individuelle
-
-20
-
-30
-
-6. Mesures visant à maintenir et à améliorer la structure
-et le régime hydrique du sol, par assainissement ou
-irrigation :
-
-7. Téléphérage et autres installations facilitant le
-transport :
-a) de personnes et de marchandises :
-
-b) de marchandises :
-
-3
-
-8. Adduction d'eau aux villages ou en faveur de terrains
-éloignés des villages, aux bâtiments d'exploitation, sur
-les pâturages y compris captages, ouvrages de
-stockage, conduites d'alimentation, abreuvoirs :
-- entreprise collective
-
-30
-
-40
-
-- entreprise individuelle
-
-20
-
-30
-
-- entreprise collective
-
-30
-
-40
-
-- entreprise individuelle
-
-30
-
-40
-
-- entreprise collective
-
-40
-
-50
-
-- entreprise individuelle
-
-30
-
-40
-
-40
-
-50
-
-9. Amenée d'électricité aux villages, aux bâtiments
-d'exploitation et aux bâtiments alpestres ; installations
-servant à la production d'énergie pour les besoins de
-l'exploitation ; installations de production d'énergie
-renouvelable :
-
-10. Construction de fosses à purin et leurs annexes
-pour les étables dont l'état ne réclame pas
-d'amélioration, construction d'installations de
-compostage du petit lait :
-
-B. Constructions rurales :
-11. Construction, transformation, rénovation de
-bâtiments d'exploitation, collectifs ou individuels,
-destinés à loger le bétail consommant du fourrage
-grossier ainsi qu'à leurs bâtiments connexes (stockage
-fourrage, hangar à machines, silos, etc.).
-
-Construction, transformation, rénovation de bâtiments
-d'exploitation ou de bâtiments alpestres, y compris
-leurs installations connexes.
-
-Acquisition de bâtiments d'exploitation ou de bâtiments
-alpestres de tiers au lieu d'une mesure de construction
-
-4
-
-12. Construction, aménagement et assainissement de
-bâtiments et d'installations en commun, en mains
-d'agriculteurs, destinés à la transformation, la
-conservation, au stockage et à la mise en valeur, ainsi
-qu'à la commercialisation de produits agricoles
-régionaux
-
-20
-
-25
-
-13. Soutien à de petites entreprises artisanales
-reconnues par la Confédération
-
-20
-
-25
-
-90
-
-90
-
-40
-
-55
-
-C. Projet de développement régional agricole
-14. Projet de développement régional agricole (PDRA)
-comprenant - entre autre - un ensemble de mesures
-d'améliorations structurelles soutenant la production, la
-promotion et la commercialisation de produits
-indigènes et régionaux auxquels l'agriculture participe à
-titre prépondérant.
-
-Le taux est identique aux taux appliqués aux mesures
-particulières du présent règlement.
-
-Pour les autres mesures admises par l'OFAG, le taux
-cantonal appliqué correspond à la contrepartie
-cantonale légale prévue par l'OAS (taux de 80 % du taux
-fédéral)
-D. Protection des sols et revalorisation écologique
-15. Mesures destinées à la protection des sols et à la
-revalorisation écologique (par exemple création de
-biotopes, remise à ciel ouvert de cours d'eau,
-amélioration de la biodiversité et acquisition de terrains
-d'emprise relatifs à ces mesures (bonus bois aux
-constructions rurales)
-E. Divers
-16. Le défrichement et le nivellement du sol lors de
-remaniement parcellaire et, exceptionnellement,
-d'autres travaux non prévus ci-dessus, mais destinés à
-améliorer le sol et à faciliter son utilisation ou son
-exploitation, sauf s'il s'agit de terrains à bâtir
-17. Travaux de remise en état du sol cultivable, en cas
-de sinistre grave dû aux éléments :
-5
-
-- entreprise collective
-
-30
-
-40
-
-- entreprise individuelle
-
-20
-
-30
-
-18. Construction, entretien de murs en pierres sèches
-sur les pâturages
-
--
-
-25
-
-[C] Ordonnance du 07.12.1998 sur les améliorations structurelles dans l'agriculture (RS 913.1)
-[D] Loi du 10.12.1991 sur les routes (BLV 725.01)
-
-Art. 1a
-
-3, 4
-
-1 Les travaux mentionnés sous chiffres 3, 4, 6, 7 ne peuvent être subventionnés que si un remaniement
-
-parcellaire n'est pas jugé nécessaire par le département en charge des améliorations foncières.
-Toutefois, même si un remaniement parcellaire n'est pas entrepris, il est procédé aux rectifications de
-limites et aux échanges de terrains rendus nécessaires par l'exécution des ouvrages collectifs, ainsi
-qu'à l'adaptation des droits réels restreints.
-
-Art. 1b
-
-4
-
-1 L'étude préliminaire relative à une entreprise d'améliorations foncières qui correspond aux
-
-dispositions légales et aux priorités cantonales est mise au bénéfice d'une subvention d'un taux
-de 50 %. Les sommes versées à ce titre sont considérées comme acomptes payés au syndicat si celuici se constitue. Dans le cas contraire, elles restent acquises aux initiateurs.
+améliorations foncières, leurs taux maxima ainsi que leurs conditions d'octroi supplémentaires.
+2 Une liste exemplative des travaux éligibles est annexée au présent règlement.
 
 Art. 2
 
-3, 4
+Définitions
 
-1 Le département en charge des améliorations foncières fixe les taux et les maxima des subventions
+1 Par entreprise individuelle ou collective, on entend les mesures individuelles ou collectives telles que
 
-applicables en faveur de personnes physiques, en tenant compte de leur situation financière.
+définies dans l'ordonnance du 2 novembre 2022 sur les améliorations structurelles[B] (ci-après : OAS).
+2 Par taux OAS, on entend un pourcentage ou un montant forfaitaire tel que défini par l'OAS.
+3 Par empreinte carbone, on entend le bilan des émissions de gaz à effet de serre.
+4 Par robustesse, on entend la capacité d'un système à rester stable malgré les fluctuations.
+
+[B] Ordonnance du 02.11.2022 sur les améliorations structurelles dans l’agriculture, RS 913.1
+
+1
 
 Art. 3
 
-4
+Principe
 
-1 En principe, peuvent seuls bénéficier de subventions en vertu du présent règlement, les communes,
+1 En principe, les taux de subventionnement maxima s'appliquent aux mesures répondant aux objectifs
 
-les syndicats d'améliorations foncières et d'élevage, les sociétés de coopérative en mains
-d'agriculteurs et les particuliers, propriétaires d'entreprises artisanales ou non, ainsi que les personnes
-morales (associations) agissant en qualité de maître de l'ouvrage ayant pour objectif la réalisation d'un
-projet de développement régional.
+suivants :
+a.
+
+minimisation de l'empreinte carbone et environnementale sur l'ensemble du cycle de vie des
+bâtiments et des ouvrages du génie rural (construction, exploitation, transformation et rénovation,
+démolition) ; ou
+
+b.
+
+utilisation efficiente d'énergies d'origine renouvelable ; ou
+
+c.
+
+favorisation du bien-être animal ; ou
+
+d.
+
+amélioration de la robustesse du système de production agricole et alimentaire.
+
+2 Ces objectifs sont concrétisés par des fiches techniques éditées par le service en charge des
+
+améliorations foncières[D]. Elles peuvent fixer des exigences, notamment en matière de matériaux, de
+techniques de construction ou de volume de stockage.
+[D]
+
+Voir l'organigramme de l'Etat de Vaud
 
 Art. 4
 
-3, 4
+Taux de subventionnement par mesure
 
-1 Le Conseil d'Etat délègue ses compétences au département en charge des améliorations foncières
+1 Les mesures suivantes peuvent être subventionnées et bénéficier des taux maxima ci-après.
 
-pour l'application de l'article 19 de la loi[A] , dans la mesure où la dépense à la charge du canton
-n'excède pas Fr. 50'000.-.
-[A] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+2
+
+2 Une liste exemplative de travaux éligibles est annexée au présent règlement.
+
+a. Génie rural
+
+Zone Zones des
+de
+collines et
+plaine de
+montagne
+
+1. Améliorations foncières : améliorations foncières
+intégrales, remaniements parcellaires,
+regroupements de terrains affermés et autres
+mesures visant à améliorer la structure de
+l'exploitation
+Entreprise collective
+
+1.0 x 1.3 x taux
+taux OAS
+OAS
+
+2. Infrastructures de transports servant à
+l'agriculture (tous secteurs confondus) : dessertes
+telles que les chemins, les téléphériques et autres
+installations de transports similaires
+Entreprise collective
+
+1.0 x 1.5 x taux
+taux OAS
+OAS
+
+Entreprise individuelle
+
+1.0 x 1.5 x taux
+taux OAS
+OAS
+
+3. Installations et mesures dans le domaine du sol et
+du régime hydrique : les irrigations, les drainages et
+l'amélioration de la structure et de la composition du
+sol
+Entreprise collective
+
+1.5 x 1.5 x taux
+taux OAS
+OAS
+
+Entreprise individuelle
+
+1.5 x 1.5 x taux
+taux OAS
+OAS
+
+4. Infrastructures de base dans l'espace rural :
+l'approvisionnement en eau et en électricité et les
+raccordements du service universel dans le secteur
+des télécommunications dans les lieux non
+desservis par une technique de télécommunication
 
 3
+
+Entreprise collective
+
+1.0 x 1.3 x taux
+taux OAS
+OAS
+
+Entreprise individuelle
+
+1.0 x 1.3 x taux
+taux OAS
+OAS
+
+b. Bâtiments
+
+Zone Zones des
+de
+collines et
+plaine de
+montagne
+
+1. Constructions et installations servant à la
+transformation, au stockage ou à la
+commercialisation de produits agricoles et viticoles
+régionaux
+Entreprise collective
+
+1.0 x 1.0 x taux
+taux OAS
+OAS
+
+Entreprise individuelle
+
+1.0 x 1.0 x taux
+taux OAS
+OAS
+
+2. Bâtiments d'exploitation et installations agricoles
+et viticoles
+Entreprise collective
+
+1.0 x 2.0 x taux
+taux OAS
+OAS
+
+Entreprise individuelle
+
+1.0 x 2.0 x taux
+taux OAS
+OAS
+
+c. Mesures supplémentaires
+
+Zone Zones des
+de
+collines et
+plaine de
+montagne
+
+1. Mesures visant à promouvoir la santé animale et
+une production particulièrement respectueuse de
+l'environnement et des animaux
+Entreprise collective
+
+1.0 x 1.0 x taux
+taux OAS
+OAS
 4
 
-Modifié par le règlement du 18.11.1998 entré en vigueur le 18.11.1998
-Modifié par le règlement du 01.07.2009 entré en vigueur le 01.07.2009
+Entreprise individuelle
 
-6
+1.0 x 1.0 x taux
+taux OAS
+OAS
+
+2. Mesures visant à encourager la collaboration
+interentreprises
+Entreprise collective
+
+1.0 x 1.0 x taux
+taux OAS
+OAS
+
+3. Projets de développement régional agricole
+
+1.0 x 1.0 x taux
+taux OAS
+OAS
+
+3 En zone de plaine, si la Confédération ne subventionne pas la mesure, c'est le taux de l'OAS en zone
+
+des collines ou à défaut en zone de montagne I qui s'applique.
+
+4 Les contributions supplémentaires octroyées par la Confédération pour les mesures de génie rural
+
+sont allouées par le Canton avec le coefficient applicable en fonction de la catégorie de projet.
+
+5 Si l'OAS ne définit pas de taux pour les mesures visées à l'alinéa 2, lettre b, chiffre 2 et à la lettre c,
+
+chiffre 1, le taux de 25 % du coût subventionnable s'applique pour toutes les zones.
+
+6 Le montant de la contribution alloué peut être augmenté jusqu'au double des maxima fixés dans
+
+l'OAS[B] pour toutes les mesures visant la protection des ressources, la diminution de la pollution et
+l'autonomie de l'exploitation agricole notamment en termes d'énergie, d'eau et d'alimentation animale.
+7 En principe, les taux maxima sont diminués de moitié lorsque les mesures ne répondent pas aux
+
+objectifs visés à l'article 3, alinéa 1, lettres a à d.
+
+[B] Ordonnance du 02.11.2022 sur les améliorations structurelles dans l’agriculture, RS 913.1
 
 Art. 5
-1 Le règlement du 14 octobre 1981 fixant les mesures financières en faveur des améliorations foncières
 
-est abrogé.
+Remaniement parcellaire
+
+1 Les mesures visées à l'article 4, alinéa 2, lettre a, chiffres 2 à 4 peuvent bénéficier d'une subvention
+
+uniquement si le département en charge des améliorations foncières[D] ne juge pas un remaniement
+parcellaire nécessaire.
+
+2 Si un remaniement parcellaire n'est pas jugé nécessaire, il est procédé aux rectifications de limites et
+
+aux échanges de terrains rendus nécessaires par l'exécution des ouvrages collectifs, ainsi qu'à
+l'adaptation des droits réels restreints.
+[D]
+
+Voir l'organigramme de l'Etat de Vaud
 
 Art. 6
 
-4
+Étude préliminaire
 
-1 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur
+1 L'étude préliminaire relative à une entreprise d'améliorations foncières peut être mise au bénéfice
 
-le 1er juillet 2009.
+d'une subvention d'un taux de 50 % si elle ne bénéficie pas de contributions fédérales selon l'article 5,
+alinéa 1, lettre c, chiffre 2.
+5
 
-4
+2 Les sommes versées en vertu de l'alinéa 1 sont considérées comme acomptes payés à l'entreprise
 
-Modifié par le règlement du 01.07.2009 entré en vigueur le 01.07.2009
+d'améliorations foncières si celle-ci se constitue. Dans le cas contraire, elles restent acquises aux
+initiateurs.
+
+Art. 7
+
+Conditions relatives à la personne
+
+1 Les conditions d'octroi de l'article 31 OAS[B] s'appliquent par analogie aux mesures liées aux
+
+bâtiments et aux mesures supplémentaires.
+
+2 L'article 31 alinéa 3 OAS[B] ne s'applique pas aux coopératives viticoles.
+
+[B] Ordonnance du 02.11.2022 sur les améliorations structurelles dans l’agriculture, RS 913.1
+
+Art. 8
+
+Conditions supplémentaires pour les petites entreprises artisanales
+
+1 Les conditions d'octroi supplémentaires de l'article 35 OAS[B] s'appliquent par analogie.
+
+[B] Ordonnance du 02.11.2022 sur les améliorations structurelles dans l’agriculture, RS 913.1
+
+Art. 9
+
+Réduction pour les mesures individuelles en raison de la fortune
+
+1 Les réductions prévues aux articles 27 et 38 OAS s'appliquent par analogie.
+
+Art. 10
+
+Délégation de compétence
+
+1 Le Conseil d'État délègue ses compétences au département en charge des améliorations foncières[D]
+
+pour appliquer l'article 19 de la loi sur les améliorations foncières[C], dans la mesure où la dépense à la
+charge du Canton n'excède pas fr. 200'000.-.
+[C] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[D]
+
+Voir l'organigramme de l'Etat de Vaud
+
+Art. 11
+
+Disposition transitoire
+
+1 Les dispositions abrogées restent applicables durant un délai de deux ans après l'entrée du présent
+
+règlement aux requêtes déposées avant l'entrée en vigueur du présent règlement en cas de taux de
+subventionnement plus favorable.
+
+Art. 12
+
+Abrogation
+
+1 Le règlement du 18 novembre 1988 fixant les mesures financières en faveur des améliorations
+
+foncières est abrogé.
+
+Art. 13
+
+Entrée en vigueur
+
+1 Le présent règlement entre en vigueur le 1er janvier 2024.
+
+Annexes
+6
+
+1. Liste exemplative de travaux éligibles
 
 7
+
+Liste exemplative de
+travaux éligibles
+
+Annexe RMFAF : liste exemplative de travaux éligibles
+a. Génie rural
+1. Améliorations foncières : améliorations
+foncières intégrales, remaniements
+parcellaires, regroupements de terrains
+affermés et autres mesures visant à
+améliorer la structure de l’exploitation
+2. Infrastructures de transports servant à
+l’agriculture (tous secteurs confondus) :
+dessertes telles que les chemins, les
+téléphériques et d’autres installations
+de transports similaires
+
+Remaniement parcellaire agricole et viticole
+(travaux géométriques, travaux collectifs et
+mesures de promotion de la biodiversité)
+-
+
+-
+
+3. Installations et mesures dans le
+domaine du sol et du régime hydrique :
+les irrigations, les drainages et
+l’amélioration de la structure et de la
+composition du sol
+
+-
+
+-
+
+4. Infrastructures de base dans l’espace
+rural : l’approvisionnement en eau et en
+électricité et les raccordements du
+service universel dans le secteur des
+télécommunications dans les lieux non
+desservis par une technique de
+télécommunication
+
+-
+
+-
+
+-
+
+-1-
+
+Constructions, réfection et remise en
+état de chemins agricoles et viticoles
+dans des terrains non morcelés, y
+compris les chemins desservant les
+hameaux, les bâtiments agricoles isolés,
+les bâtiments alpestres et les pâturages,
+pour autant que ces chemins ne
+puissent pas être subventionnés en
+application de la loi sur les routes
+Téléphérages et autres installations
+facilitant le transport de personnes et de
+marchandises
+Remise en état des installations de
+transport à la suite de dégâts naturels
+Mesures visant à maintenir et à
+améliorer la structure et le régime
+hydrique du sol par assainissement ou
+irrigation
+Mesures d’assainissement des murs de
+soutènement dans les parcelles en
+terrasses
+Mesures de protection des sols
+Remise en état des sols à la suite de
+dégâts naturels
+Adduction d'eau aux villages ou en
+faveur de terrains éloignés des villages,
+aux bâtiments d'exploitation, sur les
+pâturages, y compris captages,
+ouvrages de stockage, conduites
+d'alimentation, abreuvoirs
+Amenée d'électricité aux villages, aux
+bâtiments d'exploitation et aux
+bâtiments alpestres, installations
+servant à la production d'énergie pour
+les besoins de l'exploitation
+Révisions périodiques des installations
+par câbles
+Remise en état des murs de pierres
+sèches en zone alpestre
+
+b. Bâtiments
+1. Constructions et installations servant à
+la transformation, au stockage ou à la
+commercialisation de produits
+agricoles et viticoles régionaux
+
+-
+
+2. Bâtiments d’exploitation et installations
+agricoles et viticoles
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-2-
+
+Construction, rénovation et
+agrandissement de fromagerie
+Construction ou acquisition sur le
+marché libre, rénovation et
+agrandissement de locaux servant au
+stockage ou à la commercialisation de
+produits agricoles régionaux
+Soutien à de petites entreprises
+artisanales reconnues par la
+Confédération
+Construction ou acquisition sur le
+marché libre de bâtiments
+d’exploitations agricoles
+Construction de porcheries répondant
+à la législation sur la protection des
+animaux et particulièrement
+respectueuse du bien-être animal
+Construction, rénovation et
+agrandissement de caves à vin
+Construction ou acquisition sur le
+marché libre de bâtiments, installations
+et cabanes de bergers mobiles pour
+les exploitations d’estivage
+Construction, rénovation et
+agrandissement de fosses à purin
+Construction ou acquisition sur le
+marché libre d’installations destinées à
+la production d’énergie renouvelable à
+partir de la biomasse ou de l’énergie
+solaire
+Infrastructures et équipements
+d’alimentation en énergies
+renouvelables (chauffage ou
+récupération de chaleur) pour les
+installations de séchage en grange
+Infrastructures et équipements
+d’échange de chaleur (air/air) pour les
+étables fermées (porcheries,
+poulaillers)
+
+c. Mesures supplémentaires
+1. Mesures visant à promouvoir la santé
+animale et une production
+particulièrement respectueuse de
+l’environnement et des animaux
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-3-
+
+Construction ou acquisition sur le
+marché libre de bâtiments et
+d’installations, ainsi que la plantation
+d’arbres et d’arbustes pour la
+promotion de la santé des animaux et
+d’une production particulièrement
+respectueuse de l’environnement et
+des animaux via :
+1. La réduction des émissions de
+gaz à effet de serre et
+d’ammoniac
+2. La diminution de la pollution
+3. Les mesures de protection de la
+nature et du paysage
+4. Les mesures de protection du
+climat.
+Aires de remplissage et de nettoyage
+des pulvérisateurs, couvertures et
+installations connexes
+Plantation de variétés robuste d’arbres
+fruitiers à noyaux et à pépins et de
+plants de vigne (cépages)
+Infrastructures écologiques
+Démolition de bâtiments d’exploitation
+juridiquement conformes en dehors de
+la zone à bâtir
+Assainissement des bâtiments pollués
+par des biphényles polychlorés (PCB)
+Coûts supplémentaires de construction
+liés à l’adaptation des bâtiments
+agricoles aux exigences de protection
+du patrimoine
+Constructions, installations et
+équipements destinés à la production
+ou au stockage d’énergies durables en
+majorité pour l’approvisionnement
+personnel
+Constructions, installations de
+recharge et d’alimentation pour les
+véhicules agricoles électriques et
+véhicules agricoles alimentés au
+biométhane
+Mesures d’adaptation aux
+changements climatiques, soit :
+Acquisition de brumisateurs et pose de
+ventilateurs pour le bien-être animal
+Soutien aux installations et
+équipements de lutte contre le gel et la
+grêle
+Installations d’écrans thermiques et/ou
+de parois doubles couches dans les
+serres existantes
+Murs de vigne
+
+2. Mesures visant à encourager la
+collaboration interentreprises
+
+-
+
+-4-
+
+Initiatives collectives visant à une
+baisse des coûts de production
+Élaboration d’une documentation pour
+des mesures collectives (étude
+préliminaire en AF)
