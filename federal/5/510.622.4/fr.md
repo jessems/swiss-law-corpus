@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/553"
 title: "Ordonnance du 2 septembre 2009 sur le cadastre des restrictions de droit public à la propriété foncière (OCRDP)"
 short: "OCRDP"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-553-20200101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-553-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le cadastre des restrictions de droit public à la propriété
 
 (OCRDP)
 
-du 2 septembre 2009 (Etat le 1<sup>er</sup> janvier 2020)
+du 2 septembre 2009 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -137,23 +137,23 @@ Il comporte au moins:
 - c. les renvois aux bases légales visés à l’art. 3, let. d;
 - d. les informations concernant les modifications prévues ou en cours de restrictions de droit public à la propriété foncière visées à l’art. 8*b*, al. 1, let. a.
 
-<sup>3</sup> Les données relatives aux restrictions de droit public à la propriété foncière sont superposées à la couche d’information «bien-fonds» de la mensuration officielle.
+<sup>3</sup> Les données relatives aux restrictions de droit public à la propriété foncière sont superposées aux limites des immeubles correspondant aux données de la mensuration officielle.[^15]
 
 <sup>4</sup> L’extrait précise les éléments de contenu du cadastre qui sont représentés et ceux qui sont omis.
 
 <sup>5</sup> L’Office fédéral de topographie édicte des prescriptions applicables à la production et à la représentation d’extraits.
 
-###### Art. 11 et 12[^15]
+###### Art. 11 et 12[^16]
 
 ###### Art. 13 Service de recherche
 
-L’Office fédéral de topographie permet l’accès aux cadastres des cantons via un service de recherche selon l’art. 36, let. b, OGéo[^16].
+L’Office fédéral de topographie permet l’accès aux cadastres des cantons via un service de recherche selon l’art. 36, let. b, OGéo[^17].
 
 # Section 5 Certification
 
 ###### Art. 14 Extrait certifié conforme
 
-<sup>1</sup> Le canton peut prévoir la certification des extraits. Il désigne l’organisme chargé de produire et de délivrer les extraits certifiés conformes.[^17]
+<sup>1</sup> Le canton peut prévoir la certification des extraits. Il désigne l’organisme chargé de produire et de délivrer les extraits certifiés conformes.[^18]
 
 <sup>2</sup> Des extraits certifiés conformes sont délivrés sur demande.
 
@@ -162,15 +162,15 @@ L’Office fédéral de topographie permet l’accès aux cadastres des cantons 
 Par la certification, il est officiellement confirmé:
 
 - a. que les données reproduites correspondent à l’état du cadastre à la date indiquée;
-- b. que la couche d’information «biens-fonds» correspond bien à son état à la date indiquée.
+- b.[^19] que les limites des immeubles correspondant aux données de la mensuration officielle correspondent bien à leur état à la date indiquée.
 
 <sup>4</sup> Le canton règle les modalités de la procédure de certification.
 
-###### Art. 15[^18]
+###### Art. 15[^20]
 
 # Section 6 …
 
-###### Art. 16[^19]
+###### Art. 16[^21]
 
 # Section 7 Organisation
 
@@ -198,7 +198,7 @@ Il peut notamment:
 
 <sup>3</sup> Il met des instruments de contrôle à la disposition de tous pour l’ensemble des modèles prescrits par la Confédération.
 
-###### Art. 18a[^20] Convention administrative avec le Liechtenstein
+###### Art. 18a[^22] Convention administrative avec le Liechtenstein
 
 Le DDPS peut conclure avec la Principauté de Liechtenstein un traité de droit public, résiliable et à durée déterminée, relatif au transfert partiel ou total à l’Office fédéral de topographie de tâches liées au cadastre liechtensteinois des restrictions de droit public à la propriété foncière, en matière notamment d’aide à la tenue du cadastre, de contrôle et de haute surveillance au sens de l’art. 18.
 
@@ -215,13 +215,13 @@ Le DDPS fixe la stratégie de la Confédération en matière de cadastre.
 Les contributions fédérales sont utilisées comme suit, dans les limites des crédits alloués:
 
 - a. une quote-part de 10% au plus est réservée à des projets prioritaires;
-- b.[^21] au moins 90 % sont versés sous forme de contributions globales aux charges d’exploitation et de développement des cantons.
+- b.[^23] au moins 90 % sont versés sous forme de contributions globales aux charges d’exploitation et de développement des cantons.
 
 <sup>2</sup> Le montant de la contribution globale réservée aux projets prioritaires est négocié entre le DDPS et le canton concerné.
 
 <sup>3</sup>
 
-Les moyens réservés aux contributions globales versées au titre des charges d’exploitation et de développement des cantons sont calculés de manière à ce qu’ils couvrent environ la moitié des frais d’exploitation et de développement des cantons. Ils sont répartis comme suit:[^22]
+Les moyens réservés aux contributions globales versées au titre des charges d’exploitation et de développement des cantons sont calculés de manière à ce qu’ils couvrent environ la moitié des frais d’exploitation et de développement des cantons. Ils sont répartis comme suit:[^24]
 
 - a. pour un cinquième du total, à parts égales entre tous les cantons;
 - b. pour trois cinquièmes du total, au prorata de la population des cantons;
@@ -262,7 +262,7 @@ L’Office fédéral de topographie retient tout ou partie des paiements échelo
 
 <sup>2</sup> Si, après la durée du programme, il s’avère que la prestation a été fournie de manière imparfaite, l’Office fédéral de topographie en exige l’exécution correcte par le canton; il lui fixe un délai raisonnable à cet effet.
 
-<sup>3</sup> Si les manquements ne sont pas corrigés, la restitution est régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions[^23].
+<sup>3</sup> Si les manquements ne sont pas corrigés, la restitution est régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions[^25].
 
 # Section 9 Participation
 
@@ -276,19 +276,19 @@ La Confédération garantit la participation des cantons et l’audition des org
 
 La modification du droit en vigueur est réglée en annexe.
 
-###### Art. 26 à 30[^24]
+###### Art. 26 à 30[^26]
 
-###### Art. 31[^25] Organisme d’accompagnement
+###### Art. 31[^27] Organisme d’accompagnement
 
 <sup>1</sup> L’Office fédéral de topographie met en place un organisme d’accompagnement chargé d’une part de coordonner l’introduction et le développement du cadastre et d’autre part de surveiller et de suivre l’évaluation prévue à l’art. 43 LGéo.
 
-<sup>2</sup> L’organisme d’accompagnement se compose de représentants des conférences cantonales spécialisées, des services spécialisés compétents de la Confédération, des communes et de l’organe de coordination prévu à l’art. 48 OGéo[^26].
+<sup>2</sup> L’organisme d’accompagnement se compose de représentants des conférences cantonales spécialisées, des services spécialisés compétents de la Confédération, des communes et de l’organe de coordination prévu à l’art. 48 OGéo[^28].
 
 <sup>3</sup> Il conseille l’Office fédéral de topographie lors de l’introduction et du développement du cadastre durant quatre exercices au plus après la conclusion de l’évaluation.
 
 <sup>4</sup> L’Office fédéral de topographie définit en détail les tâches et l’organisation de l’organisme d’accompagnement.
 
-###### Art. 32[^27] Délai d’évaluation
+###### Art. 32[^29] Délai d’évaluation
 
 Le délai d’évaluation prévu à l’art. 43, al. 1, LGéo court jusqu’au 31 décembre 2021.
 
@@ -304,7 +304,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^28]
+…[^30]
 
 [^1]: RS 210
 [^2]: RS 510.62
@@ -320,17 +320,19 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^12]: RS 510.620
 [^13]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
-[^15]: Abrogés par le ch. I de l’O du 20 sept. 2019, avec effet au 1er janv. 2020 (RO 2019 3095).
-[^16]: RS 510.620
-[^17]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
-[^18]: Abrogé par le ch. I de l’O du 20 sept. 2019, avec effet au 1er janv. 2020 (RO 2019 3095).
-[^19]: Abrogé par le ch. I de l’O du 20 sept. 2019, avec effet au 1er janv. 2020 (RO 2019 3095).
-[^20]: Introduit par le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
-[^23]: RS 616.1
-[^24]: Abrogés par le ch. I de l’O du 20 sept. 2019, avec effet au 1er janv. 2020 (RO 2019 3095).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
-[^26]: RS 510.620
+[^15]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^16]: Abrogés par le ch. I de l’O du 20 sept. 2019, avec effet au 1er janv. 2020 (RO 2019 3095).
+[^17]: RS 510.620
+[^18]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
+[^19]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^20]: Abrogé par le ch. I de l’O du 20 sept. 2019, avec effet au 1er janv. 2020 (RO 2019 3095).
+[^21]: Abrogé par le ch. I de l’O du 20 sept. 2019, avec effet au 1er janv. 2020 (RO 2019 3095).
+[^22]: Introduit par le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
+[^25]: RS 616.1
+[^26]: Abrogés par le ch. I de l’O du 20 sept. 2019, avec effet au 1er janv. 2020 (RO 2019 3095).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
-[^28]: Les mod. peuvent être consultées au RO 2009 4723.
+[^28]: RS 510.620
+[^29]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3095).
+[^30]: Les mod. peuvent être consultées au RO 2009 4723.
