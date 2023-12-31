@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinance of 18 May 2005 on the Reduction of Risks relating to the Use of Certain Particularly Dangerous Substances, Preparations and Articles (Chemical Risk Reduction Ordinance, ORRChem)"
 short: "ORRChem"
 lang: "en"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20231001/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20231001-en-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Reduction of Risks relating to the Use of Certain Particula
 
 (Chemical Risk Reduction Ordinance, ORRChem)
 
-of 18 May 2005 (Status as of 1 October 2023)
+of 18 May 2005 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -230,21 +230,21 @@ The Confederation is responsible for:
 
 <sup>2</sup> With regard to substances, preparations and articles relating to systems and activities serving the interests of national defence, Article 82 of the Chemicals Ordinance of 5 June 2015[^25] (ChemO) applies.[^26]
 
-<sup>3</sup> With regard to fertilisers, the enforcement provisions of the Fertiliser Ordinance of 10 January 2001[^27] also apply.
+<sup>3</sup> With regard to fertilisers, the enforcement provisions of the Fertiliser Ordinance of 1 November 2023[^27] also apply.[^28]
 
 ###### Art. 17 Monitoring of imports and exports
 
-<sup>1</sup> At the request of the FOPH, FOAG or FOEN, customs offices shall check whether substances, preparations and articles comply with the provisions of this Ordinance.[^28]
+<sup>1</sup> At the request of the FOPH, FOAG or FOEN, customs offices shall check whether substances, preparations and articles comply with the provisions of this Ordinance.[^29]
 
 <sup>2</sup> In cases of suspected infringement, they are authorised to detain goods at the border and call in the other enforcement authorities in accordance with this Ordinance. These authorities shall carry out further investigations and take the necessary measures.
 
 ###### Art. 18 Inspections
 
-<sup>1</sup> On a spot-check basis or at the request of the FOPH, FOAG, FOEN or SECO, the cantonal enforcement authorities shall inspect substances, preparations and articles placed on the market at the premises of manufacturers, traders and professional or commercial users. They shall check whether the substances, preparations and articles comply with the provisions of the Annexes, in particular with regard to composition, labelling and information for purchasers.[^29]
+<sup>1</sup> On a spot-check basis or at the request of the FOPH, FOAG, FOEN or SECO, the cantonal enforcement authorities shall inspect substances, preparations and articles placed on the market at the premises of manufacturers, traders and professional or commercial users. They shall check whether the substances, preparations and articles comply with the provisions of the Annexes, in particular with regard to composition, labelling and information for purchasers.[^30]
 
 <sup>2</sup> They shall also check whether the use of these substances, preparations and articles complies with the requirements of this Ordinance.
 
-<sup>3</sup> If the substances, preparations or articles inspected or the use thereof give cause for complaint, the inspection authority shall inform the authorities responsible for rulings under Article 19. If the latter are cantonal authorities, it shall additionally inform the FOPH, FOEN and SECO and also, in cases of complaints concerning plant protection products, the FSVO and the FOAG, and in cases of complaints concerning fertilisers, the FOAG.[^30]
+<sup>3</sup> If the substances, preparations or articles inspected or the use thereof give cause for complaint, the inspection authority shall inform the authorities responsible for rulings under Article 19. If the latter are cantonal authorities, it shall additionally inform the FOPH, FOEN and SECO and also, in cases of complaints concerning plant protection products, the FSVO and the FOAG, and in cases of complaints concerning fertilisers, the FOAG.[^31]
 
 ###### Art. 19 Rulings arising from inspections
 
@@ -261,13 +261,13 @@ They may require persons who use fertilisers or plant protection products on a p
 - a. to avail themselves of the specialist advice offered for this purpose;
 - b. to make available the operational data required for such advice.
 
-###### Art. 21[^31] Data confidentiality and data exchange
+###### Art. 21[^32] Data confidentiality and data exchange
 
-Data confidentiality and the exchange of data among enforcement authorities and with other countries are governed by Articles 73–76 of the ChemO[^32].
+Data confidentiality and the exchange of data among enforcement authorities and with other countries are governed by Articles 73–76 of the ChemO[^33].
 
 ###### Art. 22 Fees
 
-The obligation to pay fees and the calculation of fees for administrative acts performed by the federal enforcement authorities in accordance with this Ordinance are based on the Chemicals Fees Ordinance of 18 May 2005[^33].
+The obligation to pay fees and the calculation of fees for administrative acts performed by the federal enforcement authorities in accordance with this Ordinance are based on the Chemicals Fees Ordinance of 18 May 2005[^34].
 
 # Chapter 4 Final Provisions
 
@@ -275,11 +275,11 @@ The obligation to pay fees and the calculation of fees for administrative acts p
 
 <sup>1</sup> The transitional provisions on certificates in accordance with Articles 7–12 shall be enacted by the competent Federal Department.
 
-<sup>2</sup> Exemptions granted under the Substances Ordinance of 9 June 1986[^34] remain valid for the period originally specified.
+<sup>2</sup> Exemptions granted under the Substances Ordinance of 9 June 1986[^35] remain valid for the period originally specified.
 
 <sup>3</sup> Applications for exemptions which are pending when this Ordinance comes into force shall be assessed according to this Ordinance.
 
-###### Art. 23a[^35] Transitional provision to the Amendment of 11 March 2022
+###### Art. 23a[^36] Transitional provision to the Amendment of 11 March 2022
 
 Substances, preparations, appliances, articles and systems that are labelled in accordance with the previous law may be supplied to third parties until 31 December 2025.
 
@@ -323,7 +323,7 @@ Annexes
 - 2.9 Plastics and additives
 - 2.10 Refrigerants
 - 2.11 Extinguishing agents
-- 2.12 Aerosol dispensers[^36]
+- 2.12 Aerosol dispensers[^37]
 - 2.13 Thermal fuel additives
 - 2.14 Capacitors and transformers
 - 2.15 Batteries
@@ -377,7 +377,7 @@ Annex 1.1
 
 ## 3 List of prohibited persistent organic pollutants
 
-- a. *Halogenated aliphates*
+- a. *Halogenated**aliphates*
   - – Hexachlorobutadine (CAS no 87-68-3);
   - – Alkanes C<sub>10</sub>–C<sub>13</sub>, chloro (CAS no 85535-84-8);
   - – Perfluorooctane sulfonic acid and its derivatives (PFOS);
@@ -393,11 +393,11 @@ Annex 1.1
   - – Mirex (CAS no 2385-85-5);
   - – Toxaphene (CAS no 8001-35-2).
   - – Perfluorooctanoic acid (PFOA) and its precursor compounds.
-- b. *Halogenated Monoaromaten*
+- b. *Halogenated**Monoaromaten*
   - – Pentachlorobenzene (CAS no 608-93-5);
   - – Hexachlorobenzene (CAS no 118-74-1).
   - – Pentachlorphenol (PCP, CAS no 87-86-5), its salts and esters.
-- c. *Halogenated biphenyls and naphthalenes*
+- c. *Halogenated biphenyls and**naphthalenes*
   - – Polychlorinated biphenyls (CAS no 1336-36-3 and others);
   - – Hexabrombifenyl (CAS no 36355-01-8);
   - – Polychlorinated naphthalenes with the formula C<sub>10</sub>H<sub>n</sub>Cl<sub>8–n</sub> where 0 ≤ n ≤ 7.
@@ -464,7 +464,7 @@ Annex 1.2
 
 ## 3 List of prohibited halogenated organic substances
 
-- a. *Aliphatic polycyclic systems*
+- a. *Aliphatic polycyclic**systems*
   - – isodrin (CAS no 465-73-6);
   - – kelevan (CAS no 4234-79-1);
   - – strobane (CAS no 8001-50-1);
@@ -478,19 +478,19 @@ Annex 1.2
 - d. *Polychlorinated phenols and their derivatives*
   - – pentachlorophenoxy compounds;
   - – tetrachlorphenols (TeCP) and their salts, and tetrachlorophenoxy compounds.
-- e. *Halogenated biphenyls, terphenyls and naphthalenes*
+- e. *Halogenated biphenyls, t**erphenyls and**naphthalenes*
   - – halogenated biphenyls with the formula C<sub>12</sub>H<sub>n</sub>X<sub>10-n</sub>;
   - X = halogen, 0 ≤ n ≤ 9;
   - – halogenated terphenyls with the formula C<sub>18</sub>H<sub>n</sub>X<sub>14–n</sub>;
   - X = halogen, 0 ≤ n ≤ 13;
   - – halogenated naphthalenes with the formula C<sub>10</sub>H<sub>n</sub>X<sub>8–n</sub>;
   - X = halogen, 0 ≤ n ≤ 7.
-- f. *Halogenated diarylalkanes*
+- f. *Halogenated* *diarylalkanes*
   - – monomethyl-tetrachloro-diphenyl methane (CAS no 76253-60-6);
   - – monomethyl-dichloro-diphenyl methane;
   - – monomethyl-dibromo-diphenyl methane (CAS no 99688-47-8).
-- g. *Octabromodiphenyl ether with the molecular formula C**<sub>12</sub>**H**<sub>2</sub>**Br**<sub>8</sub>**O.*
-- h. *Trichlorophenoxy fatty acids and their derivatives*
+- g. *Octabromodiphenyl**ether with the molec**ular formula C**<sub>12</sub>**H**<sub>2</sub>**Br**<sub>8</sub>**O.*
+- h. *Trichlorophenoxy**fatty acids and their derivatives*
   - – 2,4,5-trichlorophenoxyacetic acid (CAS no 93-76-5) and its salts and 2,4,5-trichlorphenoxyacetyl compounds;
   - – 2-(2,4,5-Trichlorphenoxy) propionic acid (CAS no 93-72-1) and its salts, and 2-(2,4,5-trichlorophenoxy) propionyl compounds.
 - i. *1,2,4-trichlorobenzene (CAS no 120-82-1).*
@@ -521,7 +521,7 @@ Annex 1.3
 <sup>1</sup> The prohibitions specified in Number 1 paragraphs 1 and 2 do not apply to:
 
 - a. medicinal products;
-- b. cosmetic products which, based on Article 54 paragraphs 2–5 and 7 of the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^37], may contain substances specified in Number 1 paragraph 1;
+- b. cosmetic products which, based on Article 54 paragraphs 2–5 and 7 of the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^38], may contain substances specified in Number 1 paragraph 1;
 - c. substances and preparations intended for use in closed systems in industrial processes;
 - d. substances and preparations intended for analysis and research.
 
@@ -592,14 +592,14 @@ The prohibition specified in Number 2.1 does not apply to the manufacture of reg
 It is prohibited to place on the market preparations and articles which:
 
 - a. contain substances that deplete the ozone layer;
-- b. were manufactured with substances that deplete the ozone layer and are listed in an Annex to the Montreal Protocol of 16 September 1987[^38] on Substances that Deplete the Ozone Layer (Montreal Protocol).
+- b. were manufactured with substances that deplete the ozone layer and are listed in an Annex to the Montreal Protocol of 16 September 1987[^39] on Substances that Deplete the Ozone Layer (Montreal Protocol).
 
 ### 3.2 Exemptions
 
 The prohibition specified in Number 3.1 does not apply to the placing on the market of:
 
 - a. preparations and articles for whose manufacture or maintenance substances that deplete the ozone layer may be used in accordance with Number 6.2 or on the basis of an exemption permit under Number 6.3.1 paragraph 1;
-- b. preparations and articles which may be placed on the market in accordance with the provisions of Annexes 2.9–2.11 and which, if imported, are imported from countries that comply with the provisions of the Montreal Protocol and the Amendments to the Protocol of 29 June 1990[^39], 25 November 1992[^40], 17 September 1997[^41] and 3 December 1999[^42], as approved by Switzerland;
+- b. preparations and articles which may be placed on the market in accordance with the provisions of Annexes 2.9–2.11 and which, if imported, are imported from countries that comply with the provisions of the Montreal Protocol and the Amendments to the Protocol of 29 June 1990[^40], 25 November 1992[^41], 17 September 1997[^42] and 3 December 1999[^43], as approved by Switzerland;
 - c. preparations deemed equivalent to substances that deplete the ozone layer as specified in Number 1 paragraph 2.
 
 ### 3.3 Import of substances
@@ -623,7 +623,7 @@ Any person wishing to import substances that deplete the ozone layer as specifie
 
 <sup>2</sup> A general import licence entitles the holder to import specific quantities of substances that deplete the ozone layer from specific foreign exporters. It is personal and non-transferable.
 
-<sup>3</sup> The FOEN shall inform the cantons and the Federal Office for Customs and Border Security (FOCBS)[^43] of the granting and revocation of general import licences.
+<sup>3</sup> The FOEN shall inform the cantons and the Federal Office for Customs and Border Security (FOCBS)[^44] of the granting and revocation of general import licences.
 
 #### 3.3.4 Application
 
@@ -634,7 +634,7 @@ Any person wishing to import substances that deplete the ozone layer as specifie
 - c.
   for each substance to be imported, the following information:
   - 1. the chemical name according to an internationally recognised nomenclature,
-  - 2. the customs tariff number according to the Annexes of the Federal Act of 9 October 1986[^44] on Customs Tariffs (CTA),
+  - 2. the customs tariff number according to the Annexes of the Federal Act of 9 October 1986[^45] on Customs Tariffs (CTA),
   - 3. the intended quantity, expressed in kilograms per calendar year,
   - 4. the intended uses.
 
@@ -648,7 +648,7 @@ Any person wishing to import substances that deplete the ozone layer as specifie
 
 #### 3.3.6 Obligations relating to import and storage
 
-<sup>1</sup> The person required to submit a declaration under Article 26 of the Customs Act of 18 March 2005[^45] (CustA) must specify the number of the general import licence in the customs declaration.
+<sup>1</sup> The person required to submit a declaration under Article 26 of the Customs Act of 18 March 2005[^46] (CustA) must specify the number of the general import licence in the customs declaration.
 
 <sup>2</sup> At the request of the customs office, the person required to submit a declaration must submit a copy of the import licence as specified in Number 3.3.5 paragraph 1.
 
@@ -735,7 +735,7 @@ It is prohibited to use substances that deplete the ozone layer.
 <sup>2</sup> If, according to the state of the art, no substitute is available for the substances that deplete the ozone layer or for the preparations and articles manufactured using these substances, the prohibition specified in Number 6.1 does not apply to the use of substances that deplete the ozone layer:
 
 - a. as intermediate products for complete subsequent chemical conversion;
-- b. for the laboratory or analytical purposes permitted in accordance with Decision X/19 of the Parties to the Montreal Protocol[^46].
+- b. for the laboratory or analytical purposes permitted in accordance with Decision X/19 of the Parties to the Montreal Protocol[^47].
 
 ### 6.3 Exemption permits
 
@@ -787,8 +787,8 @@ Annex 1.5
 
 <sup>1</sup> Substances stable in the atmosphere are:
 
-- a. hydrofluorocarbons as listed in Annex F to the Montreal Protocol on Substances that Deplete the Ozone Layer[^47];
-- b. other fluorinated organic compounds[^48] with a vapour pressure of at least 0.1 mbar at 20ºC or whose boiling point does not exceed 240ºC at 1013.25 mbar, and which have a mean atmospheric lifetime of at least 2 years;
+- a. hydrofluorocarbons as listed in Annex F to the Montreal Protocol on Substances that Deplete the Ozone Layer[^48];
+- b. other fluorinated organic compounds[^49] with a vapour pressure of at least 0.1 mbar at 20ºC or whose boiling point does not exceed 240ºC at 1013.25 mbar, and which have a mean atmospheric lifetime of at least 2 years;
 - c. sulfur hexafluoride (CAS no 2551-62-4);
 - d. nitrogen trifluoride (CAS no 7783-54-2).
 
@@ -825,7 +825,7 @@ The prohibition specified in Number 3.1 does not apply to the manufacture of reg
 
 <sup>1</sup> It is prohibited to place on the market preparations and articles containing substances stable in the atmosphere.
 
-<sup>2</sup> Substances listed in Annex I to Regulation (EU) No 517/2014[^49] must be placed on the market in reusable containers if they are intended for use:
+<sup>2</sup> Substances listed in Annex I to Regulation (EU) No 517/2014[^50] must be placed on the market in reusable containers if they are intended for use:
 
 - a. in accordance with Number 6.2 paragraph 2 or Annex 2.3 number 4.2; or
 - b. in systems and appliances that may be placed on the market or imported for private purposes in accordance with Annex 2.10 numbers 2.1 and 2.2 and Annex 2.11 numbers 2.1 and 2.2.
@@ -865,7 +865,7 @@ Without prejudice to Number 8 paragraph 1, an import licence is granted on appli
 - c.
   for each substance to be imported, the following information:
   - 1. the chemical name according to an internationally recognised nomenclature,
-  - 2. the customs tariff number according to the Annexes of the Customs Tariff Act of 9 October 1986[^50] (CTA),
+  - 2. the customs tariff number according to the Annexes of the Customs Tariff Act of 9 October 1986[^51] (CTA),
   - 3. the intended quantity, expressed in kilograms per calendar year,
   - 4. its quality (new, used, regenerated),
   - 5. the intended uses.
@@ -880,7 +880,7 @@ Without prejudice to Number 8 paragraph 1, an import licence is granted on appli
 
 #### 4.3.6 Obligations relating to import and storage
 
-<sup>1</sup> The person required to submit a declaration under Article 26 of the Customs Act of 18 March 2005[^51] (CustA) must specify the number of the general import licence in the customs declaration.
+<sup>1</sup> The person required to submit a declaration under Article 26 of the Customs Act of 18 March 2005[^52] (CustA) must specify the number of the general import licence in the customs declaration.
 
 <sup>2</sup> At the request of the customs office, the person required to submit a declaration must submit a copy of the import licence.
 
@@ -954,7 +954,7 @@ It is prohibited to use substances stable in the atmosphere.
 
 - a. for the manufacture of the high-voltage component of particle accelerators whose gas compartment is continuously monitored or hermetically sealed, in particular X-ray equipment, electron microscopes and industrial particle accelerators used in the production of plastics;
 - b. for the manufacture of mini-relays;
-- c. for the manufacture of electrical distribution systems with voltages according to the International Electrotechnical Commission (IEC) above 1 kV, whose gas compartment is continuously monitored or hermetically sealed in accordance with the standard SN EN 62271-1:2008[^52];
+- c. for the manufacture of electrical distribution systems with voltages according to the International Electrotechnical Commission (IEC) above 1 kV, whose gas compartment is continuously monitored or hermetically sealed in accordance with the standard SN EN 62271-1:2008[^53];
 - d. for the maintenance and operation of equipment and systems allowed to contain sulfur hexafluoride in accordance with letters a to c.
 
 <sup>3</sup> The exemptions specified in paragraphs 1 and 2 apply provided that:
@@ -1028,7 +1028,7 @@ The reporting requirements specified in Number 7.1.1 paragraph 1 do not apply to
 
 <sup>2</sup> Reporting is not required for:
 
-- a. appliances or systems containing more than 1kg sulfur hexafluoride in hermetically sealed pressure systems in accordance with SN EN 62271-1:2008[^53] if one party to a sectoral agreement assumes responsibility for reporting.
+- a. appliances or systems containing more than 1kg sulfur hexafluoride in hermetically sealed pressure systems in accordance with SN EN 62271-1:2008[^54] if one party to a sectoral agreement assumes responsibility for reporting.
 - b. appliances or systems serving the interests of national defence.
 
 ### 7.3 Reporting by the FOEN
@@ -1037,7 +1037,7 @@ The reporting requirements specified in Number 7.1.1 paragraph 1 do not apply to
 
 ## 8 Special labelling
 
-<sup>1</sup> The manufacturer may only place on the market containers containing or designed to contain substances listed in Annex I to Regulation (EU) No 517/2014[^54] or switchgear containing sulfur hexafluoride or preparations with sulfur hexafluoride, if they are labelled with the following information:
+<sup>1</sup> The manufacturer may only place on the market containers containing or designed to contain substances listed in Annex I to Regulation (EU) No 517/2014[^55] or switchgear containing sulfur hexafluoride or preparations with sulfur hexafluoride, if they are labelled with the following information:
 
 - a. the text: «Contains fluorinated greenhouse gases»;
 - b. the abbreviated chemical names for the substances stable in the atmosphere contained or designed to be contained in the containers or systems, using the industry nomenclature accepted for the area concerned;
@@ -1064,7 +1064,7 @@ The reporting requirements specified in Number 7.1.1 paragraph 1 do not apply to
 
 ## 10 Transitional provision
 
-For containers containing substances stable in the atmosphere which are listed in Annex A to the Kyoto Protocol to the United Nations Framework Convention on Climate Change of 11 December 1997[^55] (Kyoto Protocol) and switchgear containing sulfur hexafluoride or preparations with sulfur hexafluoride, labelling as specified in Number 5 of the ORRChem in the version of 11 December 2010[^56] remains permitted until 31 May 2020.
+For containers containing substances stable in the atmosphere which are listed in Annex A to the Kyoto Protocol to the United Nations Framework Convention on Climate Change of 11 December 1997[^56] (Kyoto Protocol) and switchgear containing sulfur hexafluoride or preparations with sulfur hexafluoride, labelling as specified in Number 5 of the ORRChem in the version of 11 December 2010[^57] remains permitted until 31 May 2020.
 
 ## 11 Transitional provision to the Amendment of 24 November 2021
 
@@ -1186,13 +1186,13 @@ Annex 1.7
   - 7. thermometers and other non-electrical thermometric applications,
   - 8. pycnometers,
   - 9. instruments for the determination of the softening point;
-- c.[^57] Switches and relays containing mercury (CAS no 7439-97-6);
+- c.[^58] Switches and relays containing mercury (CAS no 7439-97-6);
 - d.
   the following product types that contain mercury compounds:
   - 1. plant protection products,
-  - 2. biocidal products as specified in Article 1a of the Biocidal Products Ordinance of 18 May 2005[^58] (OBP),
+  - 2. biocidal products as specified in Article 1a of the Biocidal Products Ordinance of 18 May 2005[^59] (OBP),
   - 3. paints and varnishes,
-  - 4. cosmetic products, provided that they are not based on Article 54 paragraphs 4 and 7 of the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^59] may contain mercury compounds as preservatives in ophthalmic products,
+  - 4. cosmetic products, provided that they are not based on Article 54 paragraphs 4 and 7 of the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^60] may contain mercury compounds as preservatives in ophthalmic products,
   - 5. topical antiseptics;
 - e. preparations and articles that contain mercury (CAS no 7439-97-6) or mercury compounds, for a use unknown before 1 January 2018.
 
@@ -1219,7 +1219,7 @@ Annex 1.7
 - a. are intended as components or spare parts for equipment that is required to protect Switzerland's essential security interests, including weapons, ammunition and war materiel for military purposes;
 - b. are intended as components or spare parts for equipment that Annex 2.18 Number 3 specifies may contain switches and relays containing mercury;
 - c. are intended as spare parts for equipment other than that mentioned in letter b that have been or will be placed on the market in accordance with Annex 2.18 number 8 paragraphs 1 and 4;
-- d. are intended as spare parts for the articles, equipment, large-scale tools, large-scale installations, means of transport, machinery, photo-voltaic panels and pipe organs listed in Article 2 paragraph 4 letters b to k of Directive 2011/65/EU[^60].
+- d. are intended as spare parts for the articles, equipment, large-scale tools, large-scale installations, means of transport, machinery, photo-voltaic panels and pipe organs listed in Article 2 paragraph 4 letters b to k of Directive 2011/65/EU[^61].
 
 <sup>5</sup> The prohibition on the placing on the market of biocidal products specified in Number 1.1 paragraph 2 letter d Number 2 does not apply for research and development purposes.
 
@@ -1270,7 +1270,7 @@ An application must contain at least:
 
 No import licence is required by a person who:
 
-- a. imports mercury (CAS no 7439-97-6) or a preparation with a mercury content of 95 % and more by mass from a country that is a signatory[^61] to the Minamata Convention on Mercury of 10 October 2013[^62] (Minamata Convention), provided that the substance or preparation is intended for analysis and research purposes;
+- a. imports mercury (CAS no 7439-97-6) or a preparation with a mercury content of 95 % and more by mass from a country that is a signatory[^62] to the Minamata Convention on Mercury of 10 October 2013[^63] (Minamata Convention), provided that the substance or preparation is intended for analysis and research purposes;
 - b. imports a mercury compound or alloy of mercury if the substance or preparation is intended for analysis and research purposes;
 - c. imports a substance or preparation specified in letter a or b for use as a substance in a preparation or article, if the substance, preparation or article is intended for analysis and research purposes.
 
@@ -1291,7 +1291,7 @@ The application must contain at least:
 - c.
   for each substance and each preparation to be imported:
   - 1. the chemical name in accordance with an internationally recognised nomenclature,
-  - 2. the customs tariff number in accordance with the annexes to the CTA[^63],
+  - 2. the customs tariff number in accordance with the annexes to the CTA[^64],
   - 3. the intended use,
   - 4. the intended import quantity in kilogrammes,
   - 5. the confirmation specified in Number 1.4.3 letter b;
@@ -1305,7 +1305,7 @@ The application must contain at least:
 
 #### 1.4.6 Obligations relating to import and storage
 
-<sup>1</sup> The person required to submit a declaration under Article 26 of the Customs Act of 18 March 2005[^64] (CustA) must specify in the customs declaration:
+<sup>1</sup> The person required to submit a declaration under Article 26 of the Customs Act of 18 March 2005[^65] (CustA) must specify in the customs declaration:
 
 - a. that the importation of mercury (CAS no 7439-97-6), a preparation with a mercury content of 95 % and more by mass, a mercury compound or an alloy of mercury is subject to authorisation in accordance with this Annex;
 - b. the number of the import licence.
@@ -1340,7 +1340,7 @@ Any person who wishes to export mercury (CAS No 7439-97-6) or preparations with 
 
 <sup>1</sup> An export licence shall be granted on application provided the mercury (CAS No 7439-97-6) or preparations with a mercury content of 95 % or more are intended for analysis and research purposes in the importing country and the FOEN has a certificate from the importing country confirming that the latter authorises the import.
 
-<sup>2</sup> If the export is made to a country that is not a signatory[^65] to the Minamata Convention, an export licence shall only be granted if the FOEN also has a certificate from the importing country confirming that the latter has put measures in place to protect human health and the environment when handling mercury.
+<sup>2</sup> If the export is made to a country that is not a signatory[^66] to the Minamata Convention, an export licence shall only be granted if the FOEN also has a certificate from the importing country confirming that the latter has put measures in place to protect human health and the environment when handling mercury.
 
 #### 2.2.3 Application
 
@@ -1393,7 +1393,7 @@ Prohibited is the use of:
 
 <sup>1</sup> On request, the FOEN, with the agreement of the FOPH, may grant temporary exemptions from the prohibition specified in Number 3.1 letter c if the mercury (CAS no 7439-97-6), the mercury compounds or the mercury-containing preparations are not be used for chlorine-alkali electrolysis or in the manufacture of acetaldehyde, vinyl chloride, sodium- or potassium-methylate or ethylate.
 
-<sup>2</sup> An authorisation granted within the meaning of paragraph 1 is subject to an authorisation granted on the basis of Number 2.2 paragraph 1 of this Annex in the version of 1 July 2015[^66].
+<sup>2</sup> An authorisation granted within the meaning of paragraph 1 is subject to an authorisation granted on the basis of Number 2.2 paragraph 1 of this Annex in the version of 1 July 2015[^67].
 
 #### 3.2.2 Authorisation requirements
 
@@ -1420,7 +1420,7 @@ An application must contain at least:
 
 <sup>2</sup> The prohibitions specified in Number 1.1 paragraphs 1 letter f and 3 do not apply to mercury compounds or preparations and articles that contain the mercury compounds specified in Number 1.1 paragraph 1 letter f, which were first placed on the market before 1 January 2018.
 
-<sup>3</sup> The prohibition specified in Number 1.1 paragraph 2 letter b does not apply to the placing on the market of sphygmomanometers intended for use in epidemiological tests, which had not been completed by 1 September 2015.
+<sup>3</sup> The prohibition specified in Number 1.1 paragraph 2 letter b does not apply to the placing on the market of sphygmomanometers intended for use in epitheiological tests, which had not been completed by 1 September 2015.
 
 ### 4.2 Export
 
@@ -1432,7 +1432,7 @@ An application must contain at least:
 | Maintenance of rolling seam welding machines that work with roller heads containing mercury | 31 December 2020 |
 | Manufacture of dental amalgam capsules | 31 December 2027 |
 
-<sup>2</sup> If the export is made to a country that is not a signatory[^67] to the Minamata Convention, an export licence shall only be granted if the FOEN also has a certificate from the importing country confirming that the latter has put measures in place to protect human health and the environment when handling mercury.
+<sup>2</sup> If the export is made to a country that is not a signatory[^68] to the Minamata Convention, an export licence shall only be granted if the FOEN also has a certificate from the importing country confirming that the latter has put measures in place to protect human health and the environment when handling mercury.
 
 <sup>3</sup> An application must contain at least:
 
@@ -1463,7 +1463,7 @@ Annex 1.8
 
 - a. laundry detergents as defined in Annex 2.1;
 - b. cleaning products as defined in Annex 2.2;
-- c. cosmetic products as defined in Art. 35 of the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^68];
+- c. cosmetic products as defined in Art. 35 of the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^69];
 - d. textile processing agents;
 - e. leather processing agents;
 - f. metalworking agents;
@@ -1520,10 +1520,10 @@ It is prohibited for the manufacturer to place on the market textiles containing
 
 <sup>1</sup> For the purposes of Number 4 letter a No 1 and 3, an *aircraft* means:
 
-- a. a civil aircraft produced in accordance with a type certificate issued under Regulation (EU) 2018/1139[^69] or with a design approval issued under the national regulations of a contracting state to the Convention on International Civil Aviation of 7 December 1944[^70] of the International Civil Aviation Organization (ICAO), or for which a certificate of airworthiness has been issued by an ICAO contracting state under Annex 8 to the Convention[^71];
+- a. a civil aircraft produced in accordance with a type certificate issued under Regulation (EU) 2018/1139[^70] or with a design approval issued under the national regulations of a contracting state to the Convention on International Civil Aviation of 7 December 1944[^71] of the International Civil Aviation Organization (ICAO), or for which a certificate of airworthiness has been issued by an ICAO contracting state under Annex 8 to the Convention[^72];
 - b. a military aircraft.
 
-<sup>2</sup> For the purposes of Number 4 letter a No 2 and 4, a *motor vehicle* means a category M, N or O vehicle as defined in Annex II Section A number 1 of Directive 2007/46/EC[^72].
+<sup>2</sup> For the purposes of Number 4 letter a No 2 and 4, a *motor vehicle* means a category M, N or O vehicle as defined in Annex II Section A number 1 of Directive 2007/46/EC[^73].
 
 ### 2.2 Prohibitions
 
@@ -1533,13 +1533,13 @@ It is prohibited for the manufacturer to place on the market textiles containing
 
 <sup>3</sup> For electrical and electronic equipment that contains decaBDE, Annex 2.18 applies.
 
-## 3[^73] Inorganic ammonium salts
+## 3[^74] Inorganic ammonium salts
 
 ### 3.1 Prohibition
 
 <sup>1</sup> Bulk cellulose insulating materials and articles containing cellulose insulating materials may not be placed on the market and used if they contain inorganic ammonium salts unless the emission of ammonia from the insulating materials in a test chamber under the test conditions described in paragraph 2 results in a volume content of less than 3 ppm (2.12 mg/m<sup>3</sup>).
 
-<sup>2</sup> Compliance with the emission limit specified in paragraph 1 shall be demonstrated in accordance with Standard SN EN 16516:2017[^74] by the following measures:
+<sup>2</sup> Compliance with the emission limit specified in paragraph 1 shall be demonstrated in accordance with Standard SN EN 16516:2017[^75] by the following measures:
 
 - a. the minimum test duration is 14 days;
 - b. the ammonia gas emission is measured at least once a day throughout the test;
@@ -1592,7 +1592,7 @@ Annex 1.10
 
 ## 1 Prohibition
 
-<sup>1</sup> It is prohibited to supply to the general public substances classified as carcinogenic, mutagenic or toxic to reproduction according to Annex XVII, Appendices 1–6 to Regulation (EC) No 1907/2006 (EU REACH Regulation)[^75], or substances and preparations containing them, if they have a content by mass exceeding the concentration specified in Annex I No 1.1.2.2 to Regulation (EC) No 1272/2008[^76].
+<sup>1</sup> It is prohibited to supply to the general public substances classified as carcinogenic, mutagenic or toxic to reproduction according to Annex XVII, Appendices 1–6 to Regulation (EC) No 1907/2006 (EU REACH Regulation)[^76], or substances and preparations containing them, if they have a content by mass exceeding the concentration specified in Annex I No 1.1.2.2 to Regulation (EC) No 1272/2008[^77].
 
 <sup>2</sup> The Federal Office of Public Health (FOPH), with the agreement of the Federal Office for the Environment (FOEN) and SECO, shall amend the provisions of paragraph 1 to comply with amendments to Annex XVII, Appendices 1 – 6 of Regulation (EC) No 1907/2006.
 
@@ -1606,7 +1606,7 @@ Annex 1.10
 - b. artists’ paints, subject to Annex 1.17;
 - c. motor fuels;
 - d. mineral oil products used as heating fuels in mobile or fixed combustion plants, and heating fuels in closed systems;
-- e. substances listed in Annex XVII, Appendix 11, Column 1 of Regulation (EC) No 1907/2006[^77], with the applications and any time limits listed in Column 2.
+- e. substances listed in Annex XVII, Appendix 11, Column 1 of Regulation (EC) No 1907/2006[^78], with the applications and any time limits listed in Column 2.
 
 <sup>1bis</sup> The prohibition in number 1 paragraph 3 does not apply to thermal paper used for special applications that require additional technical specifications. These include the following applications in particular:
 
@@ -1616,7 +1616,7 @@ Annex 1.10
 
 <sup>2</sup> The FOPH, with the agreement of the FOEN and SECO, shall amend the provisions of paragraph 1 letter e to comply with amendments to Annex XVII, Appendix 11 of Regulation (EC) No 1907/2006.
 
-<sup>3</sup> For carcinogens, mutagens or substances toxic to reproduction in cosmetic products, the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^78] on applies.
+<sup>3</sup> For carcinogens, mutagens or substances toxic to reproduction in cosmetic products, the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^79] on applies.
 
 ## 3 Special labelling
 
@@ -1626,7 +1626,7 @@ Annex 1.10
 
 ## 4 Transitional Provision to the Amendment of 5 September 2023
 
-Substances included by Regulation (EU) 2023/1132[^79] in Annex XVII Appendices 1–6 of the EU REACH Regulation, and substances and preparations that contain such substances may continue to be supplied to the general public until 30 November 2023.
+Substances included by Regulation (EU) 2023/1132[^80] in Annex XVII Appendices 1–6 of the EU REACH Regulation, and substances and preparations that contain such substances may continue to be supplied to the general public until 30 November 2023.
 
 Annex 1.11
 
@@ -1636,7 +1636,7 @@ Annex 1.11
 
 ## 1 Definition
 
-*Dangerous liquid substances and preparations* are liquid preparations with one of the properties specified in Article 2 paragraph 2 of Directive 1999/45/EC[^80] or liquid substances and preparations which fulfil the criteria for any of the following hazard classes or categories listed in Annex I to Regulation (EC) No 1272/2008[^81]:
+*Dangerous liquid substances and preparations* are liquid preparations with one of the properties specified in Article 2 paragraph 2 of Directive 1999/45/EC[^81] or liquid substances and preparations which fulfil the criteria for any of the following hazard classes or categories listed in Annex I to Regulation (EC) No 1272/2008[^82]:
 
 - a. hazard classes 2.1 – 2.4, 2.6, 2.7, 2.8 types A and B, 2.9, 2.10, 2.12, 2.13 categories 1 and 2, 2.14 categories 1 and 2, 2.15 types A – F;
 - b. hazard classes 3.1 – 3.6, 3.7 owing to adverse effects on sexual function and fertility or on development, 3.8 effects other than narcotic effects, 3.9 and 3.10;
@@ -1653,7 +1653,7 @@ Annex 1.11
 
 <sup>2</sup> It is prohibited to add colouring agents, unless required for fiscal reasons, or perfumes to dangerous liquid substances and preparations:
 
-- a. which present an aspiration hazard and are labelled with R 65 in accordance with Annex III to Directive 67/548/EEC[^82] or H304 in accordance with Annex III to Regulation (EC) No 1272/2008[^83]; and
+- a. which present an aspiration hazard and are labelled with R 65 in accordance with Annex III to Directive 67/548/EEC[^83] or H304 in accordance with Annex III to Regulation (EC) No 1272/2008[^84]; and
 - b. which can be used as fuel in decorative lamps (lamp oil) and are intended for supply to the general public.
 
 ## 3 Special labelling
@@ -1666,7 +1666,7 @@ Annex 1.11
 
 <sup>1</sup> Lamp oils and grill lighter fluids labelled with R 65 or H304 and intended for supply to the general public must be packaged in black opaque containers not exceeding 1 litre.
 
-<sup>2</sup> Decorative oil lamps for supply to the general public may only be placed on the market if they comply with the standard SN EN 14059:2002[^84].
+<sup>2</sup> Decorative oil lamps for supply to the general public may only be placed on the market if they comply with the standard SN EN 14059:2002[^85].
 
 Annex 1.12
 
@@ -1689,9 +1689,9 @@ Annex 1.12
 - a. in closed systems in industrial processes;
 - b. for analysis and research purposes.
 
-<sup>2</sup> For petrol, the above is without prejudice to the provisions of the Ordinance of 16 December 1985[^85] on Air Pollution Control.
+<sup>2</sup> For petrol, the above is without prejudice to the provisions of the Ordinance of 16 December 1985[^86] on Air Pollution Control.
 
-## 2<sup>[^86]</sup> Toluene
+## 2<sup>[^87]</sup> Toluene
 
 It is prohibited to place on the market and to use toluene (CAS no 108-88-3) and preparations with a toluene content of 0.1% or more by mass in adhesives and spray paints intended for supply to the general public.
 
@@ -1725,7 +1725,7 @@ Annex 1.13
 
 <sup>1</sup> The prohibitions specified in Number 2 paragraphs 1 and 2 do not apply to placing on the market and use for analysis and research purposes.
 
-<sup>2</sup> For azo dyes which are used in textiles and leather goods and may release substances specified in Number 2 paragraph 1 or other aromatic amines, Article 64 paragraph 2 of the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^87] applies.
+<sup>2</sup> For azo dyes which are used in textiles and leather goods and may release substances specified in Number 2 paragraph 1 or other aromatic amines, Article 64 paragraph 2 of the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^88] applies.
 
 ## 4 Transitional provision
 
@@ -1741,9 +1741,9 @@ Annex 1.14
 
 ### 1.1 Definitions
 
-<sup>1</sup>*Preparations containing dibutyltin compounds or dioctyltin compounds* are preparations which contain dibutyltin compounds or dioctyltin compounds and have a tin content of 0.1% or more by mass.
+<sup>1</sup>*Preparations containing dibutyltin compounds or**dioctyltin**compounds* are preparations which contain dibutyltin compounds or dioctyltin compounds and have a tin content of 0.1% or more by mass.
 
-- [tab] <sup>2</sup> *Articles containing dibutyltin compounds or dioctyltin compounds* are articles which contain dibutyltin compounds or dioctyltin compounds and where the tin content in the article, or part thereof, is 0.1% or more by mass.
+- [tab] <sup>2</sup> *Articles containing dibutyltin compounds or**dioctyltin**compounds* are articles which contain dibutyltin compounds or dioctyltin compounds and where the tin content in the article, or part thereof, is 0.1% or more by mass.
 
 ### 1.2 Prohibitions
 
@@ -1755,7 +1755,7 @@ It is prohibited to place on the market:
   - 1. two-component room temperature vulcanisation moulding kits (RTV-2 moulding kits),
   - 2. wall and floor coverings.
 
-### 1.3 Relationship to the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^88]
+### 1.3 Relationship to the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^89]
 
 For textiles, leather products and other articles intended to come into contact with the skin which contain dioctyltin compounds, and for articles which contain dibutyltin compounds and are intended, in connection with food production, use or packaging, to come into contact with food, the Foodstuffs and Utility Articles Ordinance applies.
 
@@ -1766,7 +1766,7 @@ For textiles, leather products and other articles intended to come into contact 
 <sup>1</sup> *Preservatives* refers to:
 
 - a. biocidal products used to protect service water from contamination with harmful organisms in the industrial, commercial or municipal sector;
-- b. biocidal products of product type 6 (in-can preservatives) as defined in Annex 10 to the OBP[^89];
+- b. biocidal products of product type 6 (in-can preservatives) as defined in Annex 10 to the OBP[^90];
 - c. biocidal products of product type 7 (film preservatives) as defined in Annex 10 to the OBP.
 - [tab] <sup>2</sup> *Antifouling products* are biocidal products of product type 21 as defined in Annex 10 to the OBP.
 - [tab] <sup>3</sup> *Articles containing tri-substituted organotin compounds* are articles which contain tri-substituted organotin compounds and where the tin content in the article, or part thereof, is 0.1% or more by mass.
@@ -1827,14 +1827,14 @@ Annex 1.15
 
 <sup>1</sup> The following preparations are deemed to be tar-containing if, on account of the concentration of tar constituents, they exceed the following limits specified for polycyclic aromatic hydrocarbons (PAHs):
 
-| Preparations | Limit[^90] |
+| Preparations | Limit[^91] |
 |---|---|
 | Binders used in surfacings, such as foundation, base, binder and surface courses | 100mg/kg |
 | Preparations for surface dressing of paved surfaces | 100mg/kg |
 | Joint sealants for paved surfaces | 100mg/kg |
 | Paints and varnishes | 100mg/kg |
 
-<sup>2</sup> *Tar-containing clay pigeons* are articles used as aerial targets in shooting which contain more than 30 mg PAHs per kilogram[^91].
+<sup>2</sup> *Tar-containing clay pigeons* are articles used as aerial targets in shooting which contain more than 30 mg PAHs per kilogram[^92].
 
 ## 2 Prohibitions
 
@@ -1848,7 +1848,7 @@ It is prohibited:
 
 ## 3 Exemptions
 
-<sup>1</sup> The prohibitions specified in Number 2 are not applicable in cases where authorisations have been granted by the European Commission in accordance with Article 60 paragraph 1 of Regulation (EC) No 1907/2006[^92].
+<sup>1</sup> The prohibitions specified in Number 2 are not applicable in cases where authorisations have been granted by the European Commission in accordance with Article 60 paragraph 1 of Regulation (EC) No 1907/2006[^93].
 
 <sup>2</sup> On receipt of a justified request, the FOEN may, with the agreement of the FOPH and SECO, grant further (possibly temporary) exemptions to the prohibitions specified in Number 2 letters a–c and e, if:
 
@@ -2038,7 +2038,7 @@ Annex 1.17
 
 (Art. 3)
 
-# Substances listed in Annex XIV to Regulation (EC) No 1907/2006[^93]
+# Substances listed in Annex XIV to Regulation (EC) No 1907/2006[^94]
 
 ## 1 Prohibitions
 
@@ -2048,7 +2048,7 @@ It is prohibited to place on the market for use the substances listed in Number 
 
 <sup>1</sup> The prohibitions specified in Number 1 do not apply to use:
 
-- a. as an intermediate as defined in Article 2 paragraph 2 letter j of the Chemicals Ordinance of 5 June 2015[^94] (ChemO);
+- a. as an intermediate as defined in Article 2 paragraph 2 letter j of the Chemicals Ordinance of 5 June 2015[^95] (ChemO);
 - b. in medicinal products;
 - c. in foodstuffs or feedingstuffs;
 - d. in plant protection products;
@@ -2058,8 +2058,8 @@ It is prohibited to place on the market for use the substances listed in Number 
 - h. in cosmetic products, provided that the substance has been included in the list under Number 5 solely on the basis of the intrinsic properties «carcinogenic», «mutagenic», «toxic to reproduction» or «other serious effects to human health»;
 - i. in food contact materials and articles, provided that the substance has been included in the list under Number 5 solely on the basis of the intrinsic properties «carcinogenic», «mutagenic», «toxic to reproduction» or «other serious effects to human health»;
 - j. in scientific research and development;
-- k. of substances present in preparations below a concentration limit of 0.1 % by mass included in the list under Number 5 on the basis of Article 57 letters d, e or f of Regulation (EC) No 1907/2006[^95];
-- l. of substances present in preparations below the lowest of the concentration limits specified in Annex I number 1.1.2.2 of Regulation (EC) No 1272/2008[^96] which result in the classification of the mixture as dangerous, and not included in the list under Number 5 on the basis of Article 57 letters d, e or f of Regulation (EC) No 1907/2006;
+- k. of substances present in preparations below a concentration limit of 0.1 % by mass included in the list under Number 5 on the basis of Article 57 letters d, e or f of Regulation (EC) No 1907/2006[^96];
+- l. of substances present in preparations below the lowest of the concentration limits specified in Annex I number 1.1.2.2 of Regulation (EC) No 1272/2008[^97] which result in the classification of the mixture as dangerous, and not included in the list under Number 5 on the basis of Article 57 letters d, e or f of Regulation (EC) No 1907/2006;
 - m. to maintain the Swiss Air Force’s aviation systems;
 - n.
   to manufacture chemicals, medicinal products or medical devices in a closed system, provided the manufacturer proves that for a period of 10 years from the expiry of the transitional period for the substance listed in Number 5 paragraph 1:
@@ -2104,7 +2104,7 @@ It is prohibited to place on the market for use the substances listed in Number 
 
 <sup>1</sup> Any person who obtains from a manufacturer or trader and uses on a professional or commercial basis a substance listed in Number 5 paragraph 1, or a preparation containing such a substance, must provide the Notification Authority, within three months after the first delivery, with details of the use and the approval number or EU authorisation number of the substance concerned.
 
-<sup>1bis</sup> Any person who uses a chromium(VI) compound listed in Number 5 paragraph 1 entry numbers 16–18 in a process in whose end product chromium is not in hexavalent form must provide the Notification Authority with the following information each year, by 31 March, in respect of the previous calendar year:
+<sup>1bis</sup> Any person who uses a chromium(VI) compound listed in Number 5 paragraph 1 entry numbers 16–18 for hard, decorative or black chrome plating in a process in whose end product chromium is not in hexavalent form must provide the Notification Authority with the following information each year, by 31 March, in respect of the previous calendar year:
 
 - a. the user's name and address;
 - b. the name and CAS number of the chromium(VI) compound or the name of the preparation containing the chromium(VI) compound and the content of the chromium(VI) compound by mass;
@@ -2140,10 +2140,10 @@ It is prohibited to place on the market for use the substances listed in Number 
 | 1. | 5-tert-Butyl-2,4,6-trinitro-m-xylene (musk xylene) EC no: 201-329-4 CAS no: 81-15-2 | vPvB | 21 August 2014 | - | - |
 | 2. | 4,4'-methylenedianiline (MDA) EC no: 202-974-4 CAS no: 101-77-9 | Carcinogenic (category 1B) | 21 August 2014 | - | - |
 | 3. | … | … | … | - | - |
-| 4. | di-(2-ethylhexyl) phthalate (DEHP) EC no: 204-211-0 CAS no: 117-81-7 | Toxic for reproduction (category 1B) | 21 February 2015 | Uses in the immediate packaging of medicinal products covered under Regulation (EC) No 726/2004[^97], Directive 2001/82/EC[^98] and/or Directive 2001/83/EC[^99] |  |
-| 5. | Benzyl butyl phthalate (BBP) EC no: 201-622-7 CAS no: 85-68-7 | Toxic for reproduction (category 1B) | 21 February 2015 | Uses in the immediate packaging of medicinal products covered under Regulation (EC) No 726/2004, Directive 2001/82/EC and/or Directive 2001/83/EC |  |
-| 6. | Dibutyl phthalate (DBP) EC no: 201-557-4 CAS no: 84-74-2 | Toxic for reproduction (category 1B) | 21 February 2015 | Uses in the immediate packaging of medicinal products covered under Regulation (EC) No 726/2004, Directive 2001/82/EC and/or Directive 2001/83/EC |  |
-| 7. | Diisobutyl phthalate (DIBP) EC no: 201-553-2 CAS no: 84-69-5 | Toxic for reproduction (category 1B) | 21 February 2015 | - | - |
+| 4. | di-(2-ethylhexyl) phthalate (DEHP) EC no: 204-211-0 CAS no: 117-81-7 | Toxic for reproduction (category 1B) Endocrine-disrupting properties | 21 February 2015 |  |  |
+| 5. | Benzyl butyl phthalate (BBP) EC no: 201-622-7 CAS no: 85-68-7 | Toxic for reproduction (category 1B) Endocrine-disrupting properties | 21 February 2015 |  |  |
+| 6. | Dibutyl phthalate (DBP) EC no: 201-557-4 CAS no: 84-74-2 | Toxic for reproduction (category 1B) Endocrine-disrupting properties | 21 February 2015 |  |  |
+| 7. | Diisobutyl phthalate (DIBP) EC no: 201-553-2 CAS no: 84-69-5 | Toxic for reproduction (category 1B) Endocrine-disrupting properties | 21 February 2015 | - | - |
 | 8. | Diarsenic trioxide EC no: 215-481-4 CAS no: 1327-53-3 | Carcinogenic (category 1A) | 21 May 2015 | - | - |
 | 9. | Diarsenic pentaoxide EC no: 215-116-9 CAS no: 1303-28-2 | Carcinogenic (category 1A) | 21 May 2015 | - | - |
 | 10. | Lead chromate EC no: 231-846-0 CAS no: 7758-97-6 | Carcinogenic (category 1B) Toxic for reproduction (category 1A) | 21 May 2015 | - | - |
@@ -2152,9 +2152,9 @@ It is prohibited to place on the market for use the substances listed in Number 
 | 13. | Tris(2-chloroethyl) phosphate (TCEP) EC no: 204-118-5 CAS no: 115-96-8 | Toxic for reproduction (category 1B) | 21 August 2015 |  |  |
 | 14. | 2,4-Dinitrotoluene (2,4-DNT) EC no: 204-450-0 CAS no: 121-14-2 | Carcinogenic (category 1B) | 21 August 2015 |  |  |
 | 15. | Trichlorethylene EC no: 201-167-4 CAS no: 79-01-6 | Carcinogenic (category 1B) | 1 December 2019 | – | – |
-| 16. | Chromium trioxide EC no: 215-607-8 CAS no: 1333-82-0 | Carcinogenic (category 1A) Mutagenic category 1B) | 1 June 2021 | Uses in processes in which the end products do not contain chromium in hexavalent form | – |
-| 17. | Acids formed from chromium trioxide, and their oligomers Group with: Chromic acid EC no: 231-801-5 CAS no: 7738-94-5 Dichromic acid EC no: 236-881-5 CAS no: 13530-68-2 Oligomers of chromic acid and dichromic acid EC no: not yet assigned CAS no: not yet assigned | Carcinogenic (category 1B) | 1 June 2021 | Uses in processes in which the end products do not contain chromium in hexavalent form | – |
-| 18. | Sodium dichromate EC no: 234-190-3 CAS no: 7789-12-0 10588-01-9 | Carcinogenic (category 1B) Mutagenic (category 1B) Toxic for reproduction (category 1B) | 1 June 2021 | Uses in processes in which the end products do not contain chromium in hexavalent form | – |
+| 16. | Chromium trioxide EC no: 215-607-8 CAS no: 1333-82-0 | Carcinogenic (category 1A) Mutagenic category 1B) | 1 June 2021 | Hard, decorative and black chrome plating | – |
+| 17. | Acids formed from chromium trioxide, and their oligomers Group with: Chromic acid EC no: 231-801-5 CAS no: 7738-94-5 Dichromic acid EC no: 236-881-5 CAS no: 13530-68-2 Oligomers of chromic acid and dichromic acid EC no: not yet assigned CAS no: not yet assigned | Carcinogenic (category 1B) | 1 June 2021 | Hard, decorative and black chrome plating | – |
+| 18. | Sodium dichromate EC no: 234-190-3 CAS no: 7789-12-0 10588-01-9 | Carcinogenic (category 1B) Mutagenic (category 1B) Toxic for reproduction (category 1B) | 1 June 2021 | Hard, decorative and black chrome plating | – |
 | 19. | Potassium dichromate EC no: 231-906-6 CAS no: 7778-50-9 | Carcinogenic (category 1B) Mutagenic (category 1B) Toxic for reproduction (category 1B) | 1 June 2021 | – | – |
 | 20. | Ammonium dichromate EC no: 232-143-1 CAS no: 7789-09-5 | Carcinogenic (category 1B) Mutagenic (category 1B) Toxic for reproduction (category 1B) | 1 June 2021 | – | – |
 | 21. | Potassium chromate EC no: 232-140-5 CAS no: 7789-00-6 | Carcinogenic (category 1B) Mutagenic (category 1B) | 1 June 2021 | – | – |
@@ -2191,6 +2191,11 @@ It is prohibited to place on the market for use the substances listed in Number 
 | 52. | 2,4-Di-tert-butyl-6-(5-chlorbenzotriazol-2- yl)phenol <br>(UV-327)<br>EC no: 223-383-8<br>CAS no: 3864-99-1 | vPvB | 2 August 2024 |  |  |
 | 53. | 2-(2H-Benzotriazol-2-yl)-4-(tert-butyl)-<br>6- (sec-butyl)phenol (UV-350)<br>EC no: 253-037-1<br>CAS no: 36437-37-3 | vPvB | 2 August 2024 |  |  |
 | 54. | 2-Benzotriazol-2-yl-4,6-di-tert-butylphenol <br>(UV-320)<br>EC no: 223-346-6<br>CAS no: 3846-71-7 | PBT, vPvB | 2 August 2024 |  |  |
+| 55. | Tetraethyllead <br>EC no: 201-075-4 CAS No: 78-00-2 | Toxic for reproduction <br>(category 1A) | 1 January 2027 | – | 55. |
+| 56. | 4,4’-Bis(dimethylamino)-4”-(methylamino) trityl alcohol (with ≥ 0.1 % Michler’s ketone <br>(EC no 202-027-5) or Michler’s base <br>(EC no 202-959-2)) EC no: 209-218-2<br>CAS No: 561-41-1 | Carcinogenic<br>(category 1B) | 1 January 2027 | – | 56. |
+| 57. | Reaction products of 1,3,4-Thiadiazolidine 2,5-dithion-, Formaldehyde and 4‑Heptylphenol, branched and linear (RP-HP) (mit ≥ 0,1 % 4‑Heptylphenol, branched and linear) EC no: —<br>CAS No: — | Endocrine disrupting properties | 1 January 2027 | – | 57. |
+| 58. | 2-Ethylhexyl-10-ethyl-4,4-dioctyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate (DOTE) EC no: 239-622-4 <br>CAS No: 15571-58-1 | Toxic for reproduction <br>(category 1B) | 1 January 2027 | – | 58. |
+| 59. | Reaction mass of 2-Ethylhexyl-10-ethyl-4,4-dioctyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate and 2-Ethylhexyl-10-ethyl-4- [[2- [(2-ethylhexyl) oxy] -2-oxoethyl] thio] -4-octyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate (Reaction mass of DOTE and MOTE) EC no: — <br>CAS No: — | Toxic for reproduction <br>(category 1B) | 1 January 2027 | – | 59. |
 
 <sup>1bis</sup> For substances in entry numbers 4–7, 10–12, 14 and 15, a transitional period also applies until 1 May 2021 for the following uses:
 
@@ -2201,6 +2206,15 @@ It is prohibited to place on the market for use the substances listed in Number 
 
 - a. manufacture of a replacement part in order to repair a product where the substance concerned is or was used in the manufacture of the product and the product will not function properly without this replacement part;
 - b. repair of a product where the substance concerned is or was used in the manufacture of the product and the product can only be repaired by using the substance concerned.
+
+<sup>1quater</sup> For substances in entry numbers 4–7, the following transitional periods also apply:
+
+- a. 1 January 2027 for entry numbers 4–7 for use in a preparation with a substance content of less than 0.3 %;
+- b. 1 January 2027 for entry numbers 4–6 for use in the immediate packaging of a medicinal product;
+- c. 1 January 2027 for entry number 4 for use in a utility article that falls under the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^98];
+- d. 1 July 2027 for entry number 4 for use in a medical device that falls under the Medical Devices Ordinance of 1 July 2020[^99].
+
+<sup>1quinquies</sup> For substances in entry numbers 16–18, a transitional period until 1 January 2026 also applies for use in a process, in the end product of which chromium is not present in hexavalent form.
 
 <sup>2</sup> The FOEN, with the agreement of the FOPH and SECO, shall adapt the provisions specified in paragraph 1, taking into account any amendments to Annex XIV to Regulation (EC) No 1907/2006[^100] and the entries in Annex 3 ChemO.
 
@@ -2550,7 +2564,7 @@ Annex 2.2
 - a. according to the state of the art, no substitute is available; and
 - b. the quantity of the substances used is no greater than is required for the intended purpose.
 
-<sup>3</sup> Number 2 paragraph 1 letters c–f do not apply to surfactants which are active ingredients of disinfectants that are approved under the OBP[^123] or comply with the requirements of the Medical Devices Ordinance of 17 October 2001[^124]. In addition, Numbers 4 and 5 are not applicable to such disinfectants.
+<sup>3</sup> Number 2 paragraph 1 letters c–f does not apply to surfactants which are active ingredients of disinfectants that are approved under the OBP[^123] or comply with the requirements of the Medical Devices Ordinance of 17 October 2001[^124]. In addition, Numbers 4 and 5 are not applicable to such disinfectants.
 
 <sup>4</sup> The prohibition specified in Number 2 paragraph 1 letter e does not apply to the following surfactants listed in Annex V to Regulation (EC) 648/2004:
 
@@ -2626,7 +2640,7 @@ It is prohibited to place on the market:
 
 ### 2.2 Special packaging
 
-Neoprene-based contact adhesives containing cyclohexane (CAS no 110-82-7) in a concentration of 0.1% or more by mass ofd intended for supply to the general public must be packaged in containers not exceeding 350 g.
+Neoprene-based contact adhesives containing cyclohexane (CAS no 110-82-7) in a concentration of 0.1% or more by mass intended for supply to the general public must be packaged in containers not exceeding 350 g.
 
 ## 3 Dichlormethan
 
@@ -2677,7 +2691,7 @@ It is prohibited:
 
 ### 5.1 Definitions
 
-*Halogenated solvents* are solvents containing in total more than 1% of the following substances by weight:
+*Halogen**ated solvents* are solvents containing in total more than 1% of the following substances by weight:
 
 - a. dichloromethane (CAS no 75-09-2);
 - b. 1,1-dichloroethane (CAS no 75-34-3);
@@ -2730,7 +2744,7 @@ Annex 2.4
 
 ### 1.1 Definitions
 
-<sup>1</sup> *Wood preservatives* are biocidal products of product type 8 as defined in Annex 10 to the OBP[^129].
+<sup>1</sup> *Wood pres**ervatives* are biocidal products of product type 8 as defined in Annex 10 to the OBP[^129].
 
 <sup>2</sup> *Tar oils* refers in particular to:
 
@@ -3046,7 +3060,7 @@ Any person who wishes to export the following substances, or preparations that i
 | Novaluron | 116714-46-6 |
 | Omethoate | 1113-02-6 |
 | Oxadiargyl | 39807-15-3 |
-| Oxydemeton-methyl | 301-12-2 |
+| Oxytheeton-methyl | 301-12-2 |
 | Pebulate | 1114-71-2 |
 | Permethrin | 52645-53-1 |
 | Phosalone | 2310-17-0 |
@@ -3075,7 +3089,7 @@ Any person who wishes to export the following substances, or preparations that i
 | Tolylfluanid | 731-27-1 |
 | Triadimefon | 43121-43-3 |
 | Triasulfuron | 82097-50-5 |
-| Tridemorph | 24602-86-6 |
+| Tritheorph | 24602-86-6 |
 | Trifluralin | 1582-09-8 |
 | Vamidothion | 2275-23-2 |
 | Vinclozolin | 50471-44-8 |
@@ -3129,7 +3143,7 @@ Annex 2.6
 
 ## 1 Definitions
 
-<sup>1</sup> The terms used in this Annex are defined in the Ordinance of 10 January 2001[^140] on Fertilisers.
+<sup>1</sup> The terms used in this Annex are defined in the Fertilisers Ordinance of 1 November 2023[^140].
 
 <sup>2</sup> *Forage areas* are meadows and pastures, and vegetated farmland producing crops used wholly or partly as fodder. The term does not apply to farmland where only the grain or cobs are harvested.
 
@@ -3143,20 +3157,180 @@ Annex 2.6
 
 ### 2.2 Quality requirements
 
-#### 2.2.1 Organic fertilisers, recycling fertilisers with the exception of mineral recycling fertilisers and farm manure
+#### 2.2.1 Requirements for product function categories PFC
 
-<sup>1</sup> The pollutant content of organic fertilisers, recycling fertilisers with the exception of mineral recycling fertilisers, and farm manure must not exceed the following limit values:
+##### 2.2.1.1 Organic fertilisers PFC 1(A)
 
-| Pollutant | Limit value in grams per tonne of dry matter |
+<sup>1</sup> The pollutant content of organic fertilisers must not exceed the following limit values:
+
+| Pollutant | Limit values in milligrams per kilogram of dry matter |
+|---|---|
+| Inorganic arsenic (As) | 40 |
+| Cadmium (Cd) | 1 |
+| Chromium (Cr) | 2000∗ |
+| Hexavalent Chromium (Cr VI) | 2 |
+| Copper (Cu) | 100** |
+| Mercury (Hg) | 1 |
+| Nickel (Ni) | 30 |
+| Lead (Pb) | 120 |
+| Zinc (Zn) | 400*** |
+| ∗ applies exclusively to products from animal by-products∗∗ 150 g/t TS dry matter if the proportion of pig excrement is more than 50% of dry matter∗∗∗ from a proportion of more than 50% pig excrement based on 600 g/t dry matter 600 g/t TS |  |
+
+<sup>2</sup> Biuret (C<sub>2</sub>H<sub>5</sub>N<sub>3</sub>O<sub>2</sub>) must not be present in organic fertilisers.
+
+##### 2.2.1.2 Organic mineral fertilisers PFC 1(B)
+
+<sup>1</sup>Pollutants in organic mineral fertilisers may not exceed the following limit values:
+
+| Pollutant | Limit values in milligrams per kilogram of dry matter | Limit value in milligrams per kilogram of phosphorus (P) |
+|---|---|---|
+| Inorganic arsenic (As) | 40 |  |
+| Cadmium (Cd) in fertilisers with a phosphorus content (P) of 5 % or less | 1 |  |
+| Cadmium (Cd) in fertilisers with a phosphorus content (P) of over 5 % |  | 50 |
+| Chromium (Cr) | 2000∗ |  |
+| Hexavalent chromium (Cr VI) | 2 |  |
+| Copper (Cu) | 100** |  |
+| Mercury (Hg) | 1 |  |
+| Nickel (Ni) | 30 |  |
+| Lead (Pb) | 120 |  |
+| Zinc (Zn) | 400*** |  |
+| ∗ applies exclusively to products from animal by-products∗∗ from a proportion of more than 50% pig excrement based on 150 g/t dry matter.∗∗∗ from a proportion of more than 50% pig excrement based on 600 g/t dry matter The limit values for copper (Cu) and zinc (Zn) do not apply if these elements have been deliberately added to the inorganic macronutrient fertiliser to remedy a trace nutrient deficiency in the soil and this is declared in accordance with Annex III. |  |  |
+
+<sup>2</sup> The Biuret (C<sub>2</sub>H<sub>5</sub>N<sub>3</sub>O<sub>2</sub>) content in organic-mineral fertilisers must not exceed 12g/kg of dry matter.
+
+##### 2.2.1.3 Inorganic macronutrient fertilisers PFC 1(C)(I)
+
+<sup>1</sup> The pollutants in inorganic macronutrient fertilisers may not exceed the following limit values:
+
+| Pollutant | Limit values in milligrams per kilogram of dry matter | Limit values in milligrams per kilogram of phosphorus (P) |
+|---|---|---|
+| Arsenic (As) | 40 |  |
+| Cadmium (Cd) in fertilisers with a phosphorus content (P) of 1 % or less | 3 |  |
+| Cadmium (Cd) in fertilisers with a phosphorus content (P) of over 1 % |  | 50 |
+| Chromium (Cr) | 2000 |  |
+| Hexavalent chromium (Cr VI) | 2 |  |
+| Copper (Cu) | 600 |  |
+| Mercury (Hg) | 1 |  |
+| Nickel (Ni) | 100 |  |
+| Lead (Pb) | 120 |  |
+| Vanadium (V) | 4000 |  |
+| Zinc (Zn) | 1500 |  |
+| Perchlorate (ClO<sub>4</sub>-) | 50 |  |
+| The limit values for copper (Cu) and zinc (Zn) do not apply if these elements have been deliberately added to the inorganic macronutrient fertiliser to remedy a trace nutrient deficiency in the soil and this is declared in accordance with the labelling requirements. |  |  |
+
+<sup>2</sup> The Biuret (C<sub>2</sub>H<sub>5</sub>N<sub>3</sub>O<sub>2</sub>) content in organic-mineral fertilisers must not exceed 12g/kg of dry matter.
+
+<sup>3</sup> In solid inorganic simple or compound macronutrient ammonium nitrate-fertilisers with a high nitrogen content (PFC 1(C)(I)(a)(i)(A) and PFC 1(C)(I)(a)(ii)(A)), the copper (Cu) content may not exceed 10 mg/kg and the chlorine (Cl) content 200 mg/kg.
+
+##### 2.2.1.4 Inorganic trace nutrient fertilisers PFC 1(C)(II)
+
+Pollutants in inorganic trace nutrient fertilisers may not exceed the following limit values:
+
+| Pollutant | Limit values in mg, in relation to the total content of trace nutrients in kg.<br>[mg/kg total content of trace nutrients, i.e. boron (B), cobalt (Co), copper (Cu), iron (Fe), manganese (Mn), molybdenum (Mo) or zinc (Zn)] |
+|---|---|
+| Arsenic (As) | 1000 |
+| Cadmium (Cd) | 200 |
+| Lead (Pb) | 600 |
+| Mercury (Hg) | 100 |
+| Nickel (Ni) | 2000 |
+
+##### 2.2.1.5 Lime fertilisers PFC 2
+
+Pollutants in lime fertilisers may not exceed the following limit values:
+
+| Pollutant | Limit values in milligrams per kilogram of dry matter |
+|---|---|
+| Arsenic (As) | 40 |
+| Cadmium (Cd) | 2 |
+| Hexavalent Chromium (Cr VI) | 2 |
+| Copper (Cu) | 300 |
+| Mercury (Hg) | 1 |
+| Nickel (Ni) | 90 |
+| Lead (Pb) | 120 |
+| Zinc (Zn) | 800 |
+
+##### 2.2.1.6 Organic soil improvers PFC 3(A)
+
+Pollutants in organic soil improvers may not exceed the following limit values:
+
+| Pollutant | Limit values in milligrams per kilogram of dry matter |
+|---|---|
+| Inorganic arsenic (As) | 40 |
+| Cadmium (Cd) | 2 |
+| Hexavalent chromium (Cr VI) | 2 |
+| Copper (Cu) | 300 |
+| Mercury (Hg) | 1 |
+| Nickel (Ni) | 50 |
+| Lead (Pb) | 120 |
+| Zinc (Zn) | 800 |
+
+##### 2.2.1.7 Inorganic soil improvers PFC 3(B)
+
+Pollutants in inorganic soil improvers may not exceed the following limit values:
+
+| Pollutant | Limit values in milligrams per kilogram of dry matter |
+|---|---|
+| Inorganic arsenic (As) | 40 |
+| Cadmium (Cd) | 1.5 |
+| Hexavalent Chromium (Cr VI) | 2 |
+| Copper (Cu) | 300 |
+| Mercury (Hg) | 1 |
+| Nickel (Ni) | 100 |
+| Lead (Pb) | 120 |
+| Zinc (Zn) | 800 |
+
+##### 2.2.1.8 Growing medium PFC 4
+
+<sup>1</sup> Pollutants in a growing medium may not exceed the following limit values:
+
+| Pollutant | Limit values in milligrams per kilogram of dry matter |
+|---|---|
+| Inorganic arsenic (As) | 40 |
+| Cadmium (Cd) | 1.5 |
+| Hexavalent chromium (Cr VI) | 2 |
+| Copper (Cu) | 200 |
+| Mercury (Hg) | 1 |
+| Nickel (Ni) | 50* |
+| Lead (Pb) | 120 |
+| Zinc (Zn) | 500 |
+| * In the cases of growing media that consist of more than 70 % mineral substances, the limit value applies to the bioavailable content of the pollutant. |  |
+
+<sup>2</sup> The following guide values apply to growing media:
+
+| Pollutant | Guide value |
+|---|---|
+| Polycyclic aromatic hydrocarbons (PAH) | 4 milligrams per kilogram of dry matter<sup>1</sup> |
+| Dioxine (PCDD) and furane (PCDF) | 20 nanograms WHO<sub>2005</sub>-TEQ<sup>2</sup>per kilogram of dry matter |
+| <sup>1</sup> Sum of the following 16 PAH compounds on the EPA priority pollutants list: napthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benzo[a]anthracene, chrysene, enzo[b]fluoranthene, benzo[k]fluoranthene, benzo[a]pyrene, indeno[1,2,3-cd]pyrene, dibenzo[a,h]anthracene and benzo[ghi]perylene.<sup>2</sup> Toxic equivalency as recommended by the World Health Organisation (WHO) following a consultation of experts in 2005. Reference: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-Like Compounds. Toxicological science 93(2):223–241. https://doi.org/10.1093/toxsci/kfl055. |  |
+
+##### 2.2.1.9 Plant biostimulants PFC 6
+
+The pollutant content of plant biostimulants may not exceed the following limit values:
+
+| Pollutant | Limit values in milligrams per kilogram of dry matter |
+|---|---|
+| Inorganic arsenic (As) | 40 |
+| Cadmium (Cd) | 1,5 |
+| Hexavalent chromium (Cr VI) | 2 |
+| Copper (Cu) | 600 |
+| Mercury (Hg) | 1 |
+| Nickel (Ni) | 50 |
+| Lead (Pb) | 120 |
+| Zinc (Zn) | 1500 |
+
+##### 2.2.1.10 Farm manure PFC 100 and recycling fertilisers PFC 101
+
+<sup>1</sup> The pollutants in farm manure and recycling fertilisers may not exceed the following limit values:
+
+| Pollutant | Limit values in milligrams per kilogram of dry matter |
 |---|---|
 | Cadmium (Cd) | 1 |
 | Copper (Cu) | 100* |
-| Lead (Pb) | 120 |
 | Mercury (Hg) | 1 |
 | Nickel (Ni) | 30 |
+| Lead (Pb) | 120 |
 | Zinc (Zn) | 400** |
-| * 150 g/t dry matter if the proportion of pig excrement is more than 50% of dry matter |  |
-| ** 600 g/t dry matter if the proportion of pig excrement is more than 50% of dry matter |  |
+| ∗ from a proportion of more than 50% pig excrement based on 600 g/t dry matter 150 g/t TS.∗∗ from a proportion of more than 50% pig excrement based on 600 g/t dry matter 600 g/t TS |  |
 
 <sup>2</sup> In addition, the following requirements for inert contaminants apply to compost and digestate:
 
@@ -3168,55 +3342,65 @@ Annex 2.6
 
 | Pollutant | Guide value |
 |---|---|
-| Polycyclic aromatic hydrocarbons (PAHs) | 4 grams per tonne of dry matter<sup>a</sup> |
-| Dioxins (PCDDs) and furans (PCDFs) | 20 nanograms I-TEQ<sup>b</sup>per kilogram of dry matter |
-| <sup>a</sup> Sum of the following 16 PAH compounds on the EPA priority pollutants list: naphthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benzo[a]anthracene, chrysene, benzo[b]fluoranthene, benzo[k]fluoranthene, benzo[a]pyrene, indeno[1,2,3-cd]pyrene, dibenzo[a,h]anthracene and benzo[ghi]perylene |  |
-| <sup>b</sup> I-TEQ = International toxic equivalents |  |
+| Polycyclic aromatic hydrocarbons (PAHs) | 4 milligrams per kilogram of dry matter<sup>1</sup> |
+| Dioxins (PCDDs) and furans (PCDFs) | 20 nanograms WHO<sub>2005</sub>-TEQ<sup>2</sup>per kilogram of dry matter |
+| <sup>1</sup> Sum of the following 16 PAH compounds on the EPA priority pollutants list: naphthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benzo[a]anthracene, chrysene, benzo[b]fluoranthene, benzo[k]fluoranthene, benzo[a]pyrene, indeno[1,2,3-cd]pyrene, dibenzo[a,h]anthracene and benzo[ghi]perylene.<sup>2</sup> Toxic equivalency as recommended by the World Health Organisation (WHO) following a consultation of experts in 2005. Reference: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-Like Compounds. Toxicological science 93(2):223–241; https://doi.org/10.1093/toxsci/kfl055. |  |
 
-<sup>4</sup> The provisions of paragraph 1 do not apply to farm manure intended for own‑farm use or supplied directly to end users by a livestock farm. This is without prejudice to the provisions specified in Article 30*a* paragraph 2 of the Ordinance on Fertilisers.
+<sup>4</sup> The provisions of paragraph 1 do not apply to farm manure intended for own‑farm use or supplied directly to end users by a livestock farm. This is without prejudice to the provisions specified in Article 10 of the Ordinance on Fertilisers.
 
-#### 2.2.2 Mineral fertilisers and fertilisers prepared from animal by‑products
+#### 2.2.2 Requirements for component material categories (CMC)
 
-The pollutant content of mineral fertilisers and fertilisers prepared from animal by‑products must not exceed the following limit values:
+##### 2.2.2.1 Compost (CMC 3), fresh plant digestate (CMC 4) and digestate other than fresh plant digestate (CMC 5)
 
-| Pollutant | Limit value in grams per tonne of |  |
-|---|---|---|
-|  | dry matter | phosphorus (P) |
-| Cadmium (Cd) in phosphorus fertilisers containing more than 1% phosphorus |  | 50 |
-| Chromium (Cr) | 2000 |  |
-| Vanadium (V) | 4000 |  |
+The quality requirements stipulated in Number 2.2.1.10 also apply to compost and digestate as component materials in fertilisers.
 
-#### 2.2.3 Organic mineral fertilisers
+##### 2.2.2.2 Precipitated phosphate salts and their derived products (CMC 12) and materials obtained by thermal oxidation and their derived products (CMC 13)
 
-The pollutant content of organic mineral fertilisers must not exceed the limit values specified in Number 2.2.1; however, if the proportion of phosphorus is more than 5%, the limit value for cadmium specified in Number 2.2.2 applies.
+<sup>1</sup> The pollutant content of precipitated phosphate salts and their derived products and of materials obtained by thermal oxidation and their derived products may not exceed the following limit values:
 
-#### 2.2.4 Mineral recycling fertilisers
-
-<sup>1</sup> The inorganic pollutant content of mineral recycling fertilisers with recovered phosphorus may not exceed the following limit values:
-
-| Pollutant | Limit value in grams per tonne of phosphorus (P) |
+| Pollutant | Limit value in milligrams per kilogram of phosphorus (P) |
 |---|---|
-| Lead (Pb) | 500 |
-| Cadmium (Cd) | 25 |
-| Copper (Cu) | 3 000 |
-| Nickel (Ni) | 500 |
-| Mercury (Hg) | 2 |
-| Zinc (Zn) | 10 000 |
 | Arsenic (As) | 100 |
+| Cadmium (Cd) | 25 |
 | Chromium (Cr) | 1 000 |
+| Copper (Cu) | 3 000 |
+| Mercury (Hg) | 2 |
+| Nickel (Ni) | 500 |
+| Lead (Pb) | 500 |
+| Zinc (Zn) | 10 000 |
 
-<sup>2</sup> The organic pollutant content of mineral recycling fertilisers with recovered phosphorus may not exceed the following limit values:
+<sup>2</sup> The organic pollutant content of precipitated phosphate salts and their derived products and of materials obtained by thermal oxidation and their derived products may not exceed the following limit values:
 
 | Pollutant | Limit value |
 |---|---|
-| Polycyclic aromatic hydrocarbons (PAH) | 25 grams per tonne of phosphorus (P)<sup>a</sup> |
-| Polychlorinated biphenyls (PCB) | 0.5 grams per tonne of phosphorus (P)<sup>b</sup> |
-| Dioxins (PCDD) and furans (PCDF) | 120 nanograms I-TEQ per kilogram of phosphorus (P)<sup>c</sup> |
-| <sup>a</sup> Sum of the following 16 PAH compounds on the EPA priority pollutants list: naphthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benzo[a]anthracene, chrysene, benzo[b]fluoranthene, benzo[k]fluoranthene, benzo[a]pyrene, indeno[1,2,3-cd]pyrene, dibenzo[a,h]anthracene and benzo[ghi]perylene |  |
-| <sup>b</sup> Sum of the 7 congeners according to IRMM (Institute for Reference Materials and Measurements), IUPAC No 28, 52, 101, 118, 138, 153, 180 |  |
-| <sup>c</sup> I-TEQ = International toxic equivalents |  |
+| Polycyclic aromatic hydrocarbons (PAH) | 25 milligrams per kilogram of phosphorus (P)<sup>1</sup> |
+| Polychlorinated biphenyls (PCB) | 0.5 milligrams per kilogram of phosphorus (P)<sup>2</sup> |
+| Dioxins (PCDD) and furans (PCDF) | 120 nanograms WHO<sub>2005</sub>-TEQ per kilogram of phosphorus (P)<sup>3</sup> |
+| <sup>1</sup> Sum of the following 16 PAH compounds on the EPA priority pollutants list: napthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benzo[a]anthracene, chrysene, enzo[b]fluoranthene, benzo[k]fluoranthene, benzo[a]pyrene, indeno[1,2,3-cd]pyrene, dibenzo[a,h]anthracene and benzo[ghi]perylene<sup>2</sup> Sum of the 7 congeners according to the Institute for Reference Materials and Measurements, IUPAC No 28, 52, 101, 118, 138, 153 and 180<sup>3</sup> Toxic equivalency as recommended by the World Health Organisation (WHO) following a consultation of experts in 2005. Reference: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-Like Compounds. Toxicological science93(2):223–241; https://doi.org/10.1093/toxsci/kfl055. |  |
 
-<sup>3</sup> Mineral recycling fertilisers with recovered nitrogen or potassium may not exceed the limit values for recycling fertilisers under No 2.2.1.
+##### 2.2.2.3 Materials obtained by pyrolysis or gasification (CMC 14)
+
+<sup>1</sup> The pollutant content of materials obtained by pyrolysis or gasification may not exceed the following limit values:
+
+| Pollutant | Limit value in milligrams per kilogram of dry matter |
+|---|---|
+| Arsenic (As) | 13 |
+| Cadmium (Cd) | 0.7 |
+| Chromium (Cr) | 70 |
+| Copper (Cu) | 70 |
+| Mercury (Hg) | 0.4 |
+| Nickel (Ni) | 25 |
+| Lead (Pb) | 45 |
+| Zinc (Zn) | 200 |
+
+<sup>2</sup> The organic pollutant content of materials obtained by pyrolysis or gasification may not exceed the following limit values:
+
+| Pollutant | Limit value |
+|---|---|
+| Polycyclic aromatic hydrocarbons(PAH) | 4 milligrams per kilogram of dry matter<sup>1</sup> |
+| Polychlorinated biphenyls (PCB) | 0.2 milligrams per kilogram of dry matter<sup>2</sup> |
+| Dioxine (PCDD) and Furane (PCDF) | 20 nanograms WHO<sub>2005</sub>-TEQ per kilogram of dry matter<sup>3</sup> |
+| <sup>1</sup> Sum of the following 16 PAH compounds on the EPA priority pollutants list: napthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benzo[a]anthracene, chrysene, enzo[b]fluoranthene, benzo[k]fluoranthene, benzo[a]pyrene, indeno[1,2,3-cd]pyrene, dibenzo[a,h]anthracene and benzo[ghi]perylene. Determined by means of two-hour reflux extraction with toluene.<sup>2</sup> Sum of the 7 congeners according to the Institute for Reference Materials and Measurements), IUPAC No 28, 52, 101, 118, 138, 153 and 180. Determined by means of six-hour Soxhlet extraction with toluene or accelerated solvent extraction.<sup>3</sup> Toxic equivalency as recommended by the World Health Organisation (WHO) following a consultation of experts in 2005. Referenz: Martin van den Berg et al. (2006) The 2005 World Health Organization Reevaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-Like Compounds. Toxicological science 93(2):223–241; https://doi.org/10.1093/toxsci/kfl055. Determined by means of 20-hour Soxhlet extraction with toluene or accelerated solvent extraction. |  |
 
 ## 3 Use
 
@@ -3229,7 +3413,7 @@ The pollutant content of organic mineral fertilisers must not exceed the limit v
 - c. meteorological conditions;
 - d. limits ordered or agreed under legislation on water protection, nature and cultural heritage protection or environmental protection.
 
-<sup>2</sup> Any person who has supplies of farm manure may only use recycling or mineral fertilisers if the farm manure is insufficient or not suitable for meeting the nutrient requirements of the plants concerned.
+<sup>2</sup> Any person who has supplies of farm manure may only use recycling or inorganic fertilisers if the farm manure is insufficient or not suitable for meeting the nutrient requirements of the plants concerned.
 
 <sup>3</sup> Inputs of pollutants to agricultural soils must be avoided as far as possible.
 
@@ -3245,13 +3429,17 @@ The pollutant content of organic mineral fertilisers must not exceed the limit v
 
 <sup>1</sup> Over a three-year period, up to 25 tonnes of compost or solid digestate (based on dry matter) may be applied as fertiliser per hectare, or 200m<sup>3</sup> liquid digestate per hectare, provided that these quantities do not exceed the nitrogen and phosphorus requirements of the plants.
 
-<sup>2</sup> It is prohibited to use, over a ten-year period, more than 100 tonnes of organic or organic mineral soil improvement agents, compost or solid digestate per hectare, either for soil improvement, as a substrate, for erosion protection, for recultivation purposes or for artificial topsoil mixtures.
+<sup>2</sup> It is prohibited to use, over a ten-year period, more than 100 tonnes of soil improvers with a C<sub>org</sub> content of over 7.5 %, compost or solid digestate per hectare, either for soil improvement, as a substrate, for erosion protection, for recultivation purposes or for artificial topsoil mixtures.
 
 #### 3.2.3 Residues from small wastewater treatment plants and from non‑agricultural sealed cesspools
 
 <sup>1</sup> Residues from non-agricultural wastewater treatment plants with a maximum of 200 population equivalents and from non-agricultural sealed cesspools may be used on forage areas in remote or poorly accessible locations outside the groundwater protection zones if an authorisation is granted by the cantonal authority.
 
 <sup>2</sup> Without prejudice to the provisions of Number 3.3, they must not be used on vegetable plots or added to slurry pits.
+
+## 3.2.4 Materials obtained by pyrolysis
+
+<sup>1</sup> The maximum permitted spread of materials obtained by pyrolysis or gasification in one year amounts to 1 t per hectare and 10 t per hectare over twenty years.
 
 ### 3.3 Prohibitions and exemptions
 
@@ -3280,18 +3468,18 @@ The pollutant content of organic mineral fertilisers must not exceed the limit v
 <sup>2</sup> Notwithstanding the prohibition specified in Number 3.3.1 paragraph 5 and without prejudice to Number 3.3.1 paragraphs 1–4, the application of fertilisers in forests and in a 3m-wide strip alongside the stand of trees outside groundwater protection zones may be authorised (Art. 4–6) for:
 
 - a.
-  the use of compost, solid digestate and mineral fertilisers:
+  the use of compost, solid digestate and inorganic fertilisers:
   - 1. in forest nurseries,
   - 2. during afforestation or reforestation and for sowing,
   - 3. to promote the development of plant cover on forestry road verges and for bioengineering,
   - 4. on small areas within the framework of scientific trials;
-- b. the spreading of farm manure, compost, solid digestate and non-nitrogenous mineral fertilisers on wooded pastures.
+- b. the spreading of farm manure, compost, solid digestate and non-nitrogenous inorganic fertilisers on wooded pastures.
 
 ## 4 Analyses carried out by the authorities
 
-<sup>1</sup> At appropriate intervals, the FOEN shall carry out analyses to determine the PAH, dioxin and furan content of compost and digestate. It shall publish a summary of the findings and communicate them in advance to the cantonal authority, the FOAG and the owners of the plants in question.
+<sup>1</sup> At appropriate intervals, the FOEN shall carry out analyses to determine the PAH, dioxin and furan content of compost and digestate. It shall publish a summary of the findings and communicate them in advance to the cantonal authority, the FOAG and the owners of the composting or fermentation plants and the person placing the analysed growing media on the market.
 
-<sup>2</sup> The cantonal authorities shall identify the cause of any exceedance of the guide values specified in Number 2.2.1 paragraph 3 and ensure that compost and digestate are not supplied if their use could endanger soil fertility.
+<sup>2</sup> The cantonal authorities shall identify the cause of any exceedance of the guide values specified in Number 2.2.1.10 paragraph 3 and ensure that compost and digestate are not supplied if their use could endanger soil fertility.
 
 Annex 2.7
 
@@ -3495,7 +3683,7 @@ Annex 2.9
 
 <sup>[Bild]</sup>
 
-<sup>3</sup>Preparations containing methylenediphenyl diisocyanate in a concentration of 0.1% or more by mass ofd intended for supply to the general public must be marked as follows: «Persons already sensitised to diisocyanates may develop allergic reactions when using this product. – Persons suffering from asthma, eczema or skin problems should avoid contact, including dermal contact, with this product. – This product should not be used under conditions of poor ventilation unless a protective mask with an appropriate gas filter (i.e. type A1 according to standard EN 14387) is used.»
+<sup>3</sup>Preparations containing methylenediphenyl diisocyanate in a concentration of 0.1% or more by mass intended for supply to the general public must be marked as follows: «Persons already sensitised to diisocyanates may develop allergic reactions when using this product. – Persons suffering from asthma, eczema or skin problems should avoid contact, including dermal contact, with this product. – This product should not be used under conditions of poor ventilation unless a protective mask with an appropriate gas filter (i.e. type A1 according to standard EN 14387) is used.»
 
 <sup>4</sup> …
 
@@ -3503,7 +3691,7 @@ Annex 2.9
 
 ## 4<sup>bis</sup> Special packaging
 
-The packaging of a preparation containing methylenediphenyl diisocyanate in a concentration of 0.1% or more by mass ofd intended for supply to the general public must contain protective gloves which comply with the requirements specified in Article 13 paragraph 2 in conjunction with Article 12 paragraph 2 of the Ordinance on Product Safety of 19 May 2010[^148]. This does not apply to packaging for hot melt adhesives.
+The packaging of a preparation containing methylenediphenyl diisocyanate in a concentration of 0.1% or more by mass intended for supply to the general public must contain protective gloves which comply with the requirements specified in Article 13 paragraph 2 in conjunction with Article 12 paragraph 2 of the Ordinance on Product Safety of 19 May 2010[^148]. This does not apply to packaging for hot melt adhesives.
 
 ## 5 Reporting requirements
 
@@ -3828,7 +4016,7 @@ Annex 2.11
 
 <sup>1</sup> *Ozone-depleting extinguishing agents* are extinguishing agents containing substances that deplete the ozone layer (Annex 1.4).
 
-<sup>2</sup> *Extinguishing agents stable in the atmosphere* are extinguishing agents containing substances stable in the atmosphere (Annex 1.5).
+<sup>2</sup> *Extinguishing agents stable in the atmosp**here* are extinguishing agents containing substances stable in the atmosphere (Annex 1.5).
 
 <sup>3</sup> A system is equipment permanently installed in a building (stationary system) or on a vehicle (mobile system) which distributes the extinguishing agent by means of a pipe system to the places where a fire is being tackled.
 
@@ -4735,78 +4923,78 @@ For batteries in electrical and electronic equipment, Annex 2.15 applies.
 [^25]: SR 813.11
 [^26]: Amended by No I of the O of 1 July 2015, in force since 1 Sept. 2015 (AS 2015 2367).
 [^27]: SR 916.171
-[^28]: Amended by Annex 4 No 45 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^29]: Amended by No I of the O of 1 July 2015, in force since 1 Sept. 2015 (AS 2015 2367).
+[^28]: Amended by Annex 5 No II 3 of the Fertilisers Ordinance of 1 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 711).
+[^29]: Amended by Annex 4 No 45 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
 [^30]: Amended by No I of the O of 1 July 2015, in force since 1 Sept. 2015 (AS 2015 2367).
 [^31]: Amended by No I of the O of 1 July 2015, in force since 1 Sept. 2015 (AS 2015 2367).
-[^32]: SR 813.11
-[^33]: SR 813.153.1
-[^34]: [AS 1986 1254; 1988 911; 1989 270, 2420; 1991 1981; 1992 1749; 1994 678; 1995 1491 Art. 440 No 2, 4425 Annex 1 No II 14, 5505; 1997 697; 1998 2009, 2863 Annex 5 No 3; 1999 39, 1362, 2045 Annex 2 No 3; 2000 703 No II 9, 1949 Art. 22 para. 2; 2001 522 Annex No 2, 1758, 3294 No II 6; 2003 940, 1345, 5421 No II 2; 2004 3209, 4037 No I 7. AS 2005 2695 No I 1].
-[^35]: Inserted by Annex No 2 of the O of 11 March 2022, in force since 1 May 2022 (AS 2022 220).
-[^36]: Term in accordance with No I 2 of the O of 10 Dec. 2010, in force since 1 Feb. 2011 (AS 2011 113). This amendment has been applied throughout the text.
-[^37]: SR 817.02
-[^38]: SR 0.814.021
-[^39]: SR 0.814.021.1
-[^40]: SR 0.814.021.2
-[^41]: SR 0.814.021.3
-[^42]: SR 0.814.021.4
-[^43]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
-[^44]: SR 632.10
-[^45]: SR 631.0
-[^46]: The text of this Decision may be obtained at www.ozone.unep.org > Treaties > Montreal Protocol > Decisions of the Meetings of the Parties to the Montreal Protocol > Twenty-Sixth Meeting of the Parties > Decision XXVI/5.
-[^47]: SR 0.814.021
-[^48]: The list of the most common other fluorinated organic compounds may be obtained at www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen and Verfahren > in der Luft stabile Stoffe.
-[^49]: Regulation (EU) No 517/2014 of the European Parliament and of the Council of 16 April on fluorinated greenhouse gases and repealing Regulation (EC) No 842/2006, Last amended by OJ L 150 of 20.5.2014, p. 195.
-[^50]: SR 632.10
-[^51]: SR 631.0
-[^52]: This standard may be viewed free of charge at or obtained for a fee from the Schweizerische Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^32]: Amended by No I of the O of 1 July 2015, in force since 1 Sept. 2015 (AS 2015 2367).
+[^33]: SR 813.11
+[^34]: SR 813.153.1
+[^35]: [AS 1986 1254; 1988 911; 1989 270, 2420; 1991 1981; 1992 1749; 1994 678; 1995 1491 Art. 440 No 2, 4425 Annex 1 No II 14, 5505; 1997 697; 1998 2009, 2863 Annex 5 No 3; 1999 39, 1362, 2045 Annex 2 No 3; 2000 703 No II 9, 1949 Art. 22 para. 2; 2001 522 Annex No 2, 1758, 3294 No II 6; 2003 940, 1345, 5421 No II 2; 2004 3209, 4037 No I 7. AS 2005 2695 No I 1].
+[^36]: Inserted by Annex No 2 of the O of 11 March 2022, in force since 1 May 2022 (AS 2022 220).
+[^37]: Term in accordance with No I 2 of the O of 10 Dec. 2010, in force since 1 Feb. 2011 (AS 2011 113). This amendment has been applied throughout the text.
+[^38]: SR 817.02
+[^39]: SR 0.814.021
+[^40]: SR 0.814.021.1
+[^41]: SR 0.814.021.2
+[^42]: SR 0.814.021.3
+[^43]: SR 0.814.021.4
+[^44]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^45]: SR 632.10
+[^46]: SR 631.0
+[^47]: The text of this Decision may be obtained at www.ozone.unep.org > Treaties > Montreal Protocol > Decisions of the Meetings of the Parties to the Montreal Protocol > Twenty-Sixth Meeting of the Parties > Decision XXVI/5.
+[^48]: SR 0.814.021
+[^49]: The list of the most common other fluorinated organic compounds may be obtained at www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen and Verfahren > in der Luft stabile Stoffe.
+[^50]: Regulation (EU) No 517/2014 of the European Parliament and of the Council of 16 April on fluorinated greenhouse gases and repealing Regulation (EC) No 842/2006, Last amended by OJ L 150 of 20.5.2014, p. 195.
+[^51]: SR 632.10
+[^52]: SR 631.0
 [^53]: This standard may be viewed free of charge at or obtained for a fee from the Schweizerische Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^54]: Regulation (EU) No 517/2014 of the European Parliament and of the Council of 16 April 2014 on fluorinated greenhouse gases and repealing Regulation (EC) No 842/2006, version in accordance with OJ L 150 of 20.5.2014, p. 195.
-[^55]: SR 0.814.011
-[^56]: AS 2011 113
-[^57]: In force from 1 Jan. 2021 (AS 2017 5963).
-[^58]: SR 813.12
-[^59]: SR 817.02
-[^60]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Directive (EU) 2017/2102 of the European Parliament and of the Council, OJ L 305 of 21.11.2017, p. 8.
-[^61]: The list of the signatories can be found on the internet at the FOEN website under www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations and procedures > Mercury.
-[^62]: SR 0.814.82
-[^63]: SR 632.10
-[^64]: SR 631.0
-[^65]: The list of the signatories can be found on the internet at the FOEN website under www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations and procedures > Mercury.
-[^66]: AS 2015 2367
-[^67]: The list of the signatories can be found on the internet at the FOEN website under www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations and procedures > Mercury.
-[^68]: SR 817.02
-[^69]: Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91, version in accordance with OJ L 212 of 22.8.2018, p. 1.
-[^70]: SR 0.748.0
-[^71]: The list of states can be found on the ICAO website at www.icao.int > About ICAO > List Member States.
-[^72]: Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive), OJ L 263 of 9.10.2007, p. 1; last amended by Regulation (EU) 2017/1347, OJ L 192 of 24.7.2017, p. 1.
-[^73]: In force since 1 June 2021 (AS 2019 1495).
-[^74]: The standard may be inspected free of charge or obtained for a fee from the Swiss Association for Standardization (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^75]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) 2023/1132, OJ L 149 of 9.6.2023, p. 49.
-[^76]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2023/1435, OJ L 176 of 11.7.2023, p. 6.
-[^77]: See footnote to No 1 para. 1.
-[^78]: SR 817.02
-[^79]: Commission Regulation (EU) 2023/1132 of 8 June 2023 amending Regulation (EC) No 1907/2006 of the European Parliament and of the Council as regards carcinogenic, mutagenic or reproductive toxicant substances subject to restrictions, last amended by OJ L 149 of 9.6.2023, p. 49.
-[^80]: Directive 1999/45/EC of the European Parliament and of the Council of 31 May 1999 on the approximation of the laws, regulations and administrative provisions of the Member States relating to the classification, packaging and labelling of dangerous preparations, OJ L 200, 30.7.1999, p. 1; last amended by Regulation (EC) No 1272/2008, OJ L 353, 31.12.2008, p. 1. The texts of the European Union legal documents mentioned in this Annex may be accessed at: http://eur-lex.europa.eu/
-[^81]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU) No 618/2012, OJ L 179, 11.7.2012, p. 3.
-[^82]: Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations and administrative provisions relating to the classification, packaging and labelling of dangerous substances, OJ L 196, 16.8.1967, p. 1; last amended by Directive 2009/2/EC, OJ L 11, 16.1.2009, p. 6.
-[^83]: See footnote to No 1.
-[^84]: This standard may be viewed free of charge at or obtained for a fee from the Schweizerische Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^85]: SR 814.318.142.1
-[^86]: In force from 1 Sept. 2008.
-[^87]: SR 817.02
+[^54]: This standard may be viewed free of charge at or obtained for a fee from the Schweizerische Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^55]: Regulation (EU) No 517/2014 of the European Parliament and of the Council of 16 April 2014 on fluorinated greenhouse gases and repealing Regulation (EC) No 842/2006, version in accordance with OJ L 150 of 20.5.2014, p. 195.
+[^56]: SR 0.814.011
+[^57]: AS 2011 113
+[^58]: In force from 1 Jan. 2021 (AS 2017 5963).
+[^59]: SR 813.12
+[^60]: SR 817.02
+[^61]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Directive (EU) 2017/2102 of the European Parliament and of the Council, OJ L 305 of 21.11.2017, p. 8.
+[^62]: The list of the signatories can be found on the internet at the FOEN website under www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations and procedures > Mercury.
+[^63]: SR 0.814.82
+[^64]: SR 632.10
+[^65]: SR 631.0
+[^66]: The list of the signatories can be found on the internet at the FOEN website under www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations and procedures > Mercury.
+[^67]: AS 2015 2367
+[^68]: The list of the signatories can be found on the internet at the FOEN website under www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations and procedures > Mercury.
+[^69]: SR 817.02
+[^70]: Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91, version in accordance with OJ L 212 of 22.8.2018, p. 1.
+[^71]: SR 0.748.0
+[^72]: The list of states can be found on the ICAO website at www.icao.int > About ICAO > List Member States.
+[^73]: Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive), OJ L 263 of 9.10.2007, p. 1; last amended by Regulation (EU) 2017/1347, OJ L 192 of 24.7.2017, p. 1.
+[^74]: In force since 1 June 2021 (AS 2019 1495).
+[^75]: The standard may be inspected free of charge or obtained for a fee from the Swiss Association for Standardization (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^76]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) 2023/1132, OJ L 149 of 9.6.2023, p. 49.
+[^77]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2023/1435, OJ L 176 of 11.7.2023, p. 6.
+[^78]: See footnote to No 1 para. 1.
+[^79]: SR 817.02
+[^80]: Commission Regulation (EU) 2023/1132 of 8 June 2023 amending Regulation (EC) No 1907/2006 of the European Parliament and of the Council as regards carcinogenic, mutagenic or reproductive toxicant substances subject to restrictions, last amended by OJ L 149 of 9.6.2023, p. 49.
+[^81]: Directive 1999/45/EC of the European Parliament and of the Council of 31 May 1999 on the approximation of the laws, regulations and administrative provisions of the Member States relating to the classification, packaging and labelling of dangerous preparations, OJ L 200, 30.7.1999, p. 1; last amended by Regulation (EC) No 1272/2008, OJ L 353, 31.12.2008, p. 1. The texts of the European Union legal documents mentioned in this Annex may be accessed at: http://eur-lex.europa.eu/
+[^82]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU) No 618/2012, OJ L 179, 11.7.2012, p. 3.
+[^83]: Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations and administrative provisions relating to the classification, packaging and labelling of dangerous substances, OJ L 196, 16.8.1967, p. 1; last amended by Directive 2009/2/EC, OJ L 11, 16.1.2009, p. 6.
+[^84]: See footnote to No 1.
+[^85]: This standard may be viewed free of charge at or obtained for a fee from the Schweizerische Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^86]: SR 814.318.142.1
+[^87]: In force from 1 Sept. 2008.
 [^88]: SR 817.02
-[^89]: SR 813.12
-[^90]: Overall limit for the following PAHs: naphthalene (CAS number 91-20-3), acenaphthylene (208-96-8), acenaphthene (83-32-9), fluorene (86-73-7), phenanthrene (85-01-8), anthracene (120-12-7), fluoranthene (206‑44‑0), pyrene (129-00-0), benzo[a]anthracene (56-55-3), chrysene (218-01-9), benzo[b]fluoranthene (205-99-2), benzo[k]fluoranthene (207-08-9), benzo[a]pyrene (50‑32‑8), indeno[1,2,3-cd]pyrene (193-39-5), dibenzo[a,h]anthracene (53-70-3) and benzo[g,h,i]perylene (191-24-2).
+[^89]: SR 817.02
+[^90]: SR 813.12
 [^91]: Overall limit for the following PAHs: naphthalene (CAS number 91-20-3), acenaphthylene (208-96-8), acenaphthene (83-32-9), fluorene (86-73-7), phenanthrene (85-01-8), anthracene (120-12-7), fluoranthene (206‑44‑0), pyrene (129-00-0), benzo[a]anthracene (56-55-3), chrysene (218-01-9), benzo[b]fluoranthene (205-99-2), benzo[k]fluoranthene (207-08-9), benzo[a]pyrene (50‑32‑8), indeno[1,2,3-cd]pyrene (193-39-5), dibenzo[a,h]anthracene (53-70-3) and benzo[g,h,i]perylene (191-24-2).
-[^92]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Commission Regulation (EU) No 453/2010 of 20 May 2010, OJ L 133, 31.05.2010, p. 1. The texts of the European Union legal documents mentioned in this Annex may be accessed at: www.cheminfo.ch
-[^93]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) No 2017/999, OJ L 150, 14.6.2017, p. 7.
-[^94]: SR 813.11
-[^95]: See footnote on the title of this Annex.
-[^96]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU) 2015/491, OJ L 78, 24.3.2015, p. 12.
-[^97]: Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March 2004 laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU) No 1027/2012, OJ L 316, 14.11.2012, p. 38.
-[^98]: Directive 2001/82/EC of the European Parliament and of the Council of 6 November 2001 on the Community code relating to veterinary medicinal products, OJ L 311, 28.11.2001, p. 1; last amended by Regulation (EC) No 596/2009, OJ L 188, 18.7.2009, p. 14.
-[^99]: Directive 2001/83/EC of the European Parliament and of the Council of 6 November 2001 on the Community code relating to medicinal products for human use, OJ L 311, 28.11.2001, p. 67; last amended by Directive 2017/745, OJ L 117, 5.5.2017, p. 1.
+[^92]: Overall limit for the following PAHs: naphthalene (CAS number 91-20-3), acenaphthylene (208-96-8), acenaphthene (83-32-9), fluorene (86-73-7), phenanthrene (85-01-8), anthracene (120-12-7), fluoranthene (206‑44‑0), pyrene (129-00-0), benzo[a]anthracene (56-55-3), chrysene (218-01-9), benzo[b]fluoranthene (205-99-2), benzo[k]fluoranthene (207-08-9), benzo[a]pyrene (50‑32‑8), indeno[1,2,3-cd]pyrene (193-39-5), dibenzo[a,h]anthracene (53-70-3) and benzo[g,h,i]perylene (191-24-2).
+[^93]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Commission Regulation (EU) No 453/2010 of 20 May 2010, OJ L 133, 31.05.2010, p. 1. The texts of the European Union legal documents mentioned in this Annex may be accessed at: www.cheminfo.ch
+[^94]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) No 2017/999, OJ L 150, 14.6.2017, p. 7.
+[^95]: SR 813.11
+[^96]: See footnote on the title of this Annex.
+[^97]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU) 2015/491, OJ L 78, 24.3.2015, p. 12.
+[^98]: SR 817.02
+[^99]: SR 812.213
 [^100]: See footnote to the title of this Annex.
 [^101]: Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91, version in accordance with OJ L 212 of 22.8.2018, p. 1.
 [^102]: SR 0.748.0
@@ -4890,13 +5078,13 @@ For batteries in electrical and electronic equipment, Annex 2.15 applies.
 [^180]: OJ L 365 of 31.12.1994, p. 10. The texts of the European Union legal documents mentioned in this Annex may be obtained against payment or consulted free of charge at the Chemicals Notification Authority, 3003 Bern; they may also be accessed on the Internet at www.cheminfo.ch.
 [^181]: Directive 2000/53/EC of the European Parliament and of the Council of 18 September 2000 on end-of-life vehicles, version in accordance with OJ L 269, 21.10.2000, p. 34.
 [^182]: Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive), OJ L 263, 9.10.2007, p. 1; last amended by Commission Regulation (EU) 2015/45, OJ L 9, 15.1.2015, p. 1.
-[^183]: Directive 2000/53/EC of the European Parliament and of the Council of 18 September 2000 on end-of-life vehicles, OJ L 269, 21.10.2000, p. 34; last amended by Directive (EU) 2020/363, OJ L 67, 5.11.2020, p. 119.
+[^183]: Directive 2000/53/EC of the European Parliament and of the Council of 18 September 2000 on end-of-life vehicles, OJ L 269, 21.10.2000, p. 34; last amended by Delegated Directive (EU) 2023/544, OJ L 73 of 10.3.2023, p. 5.
 [^184]: See footnote to No 5.3 para. 1.
 [^185]: See footnote to No 5.3 para. 1.
 [^186]: See footnote to No 5.3 para. 1.
 [^187]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Directive (EU) 2017/2102 of the European Parliament and of the Council, OJ L 305 of 21.11.2017, p. 8.
 [^188]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174 of 1.7.2011, p. 88; last amended by Delegated Directive (EU) (EU) 2015/863, OJ L 137 of 4.6.2015, p. 10.
-[^189]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Commission Delegated Directive (EU) 2022/1632, OJ L 245 of 22.9.2022, p. 48.
+[^189]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Commission Delegated Directive (EU) 2023/1526, OJ L 185 of 24.7.2023, p. 26.
 [^190]: Decision No 768/2008/EC of the European Parliament and of the Council of 9 July 2008 on a common framework for the marketing of products, and repealing Council Decision 93/465/EEC, OJ L 218, 13.8.2008, p. 82.
 [^191]: See footnote to No 1 para. 1.
 [^192]: See footnote to No 1 para. 1.
