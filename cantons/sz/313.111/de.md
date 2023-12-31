@@ -3,25 +3,24 @@ jurisdiction: "SZ"
 number: "313.111"
 title: "Vollzugsverordnung zum Kantonalen Waldgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/206815/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17184"
 format: "pdf"
 ---
 
 313.111
 Vollzugsverordnung zum Kantonalen Waldgesetz 1
-
 (Vom 18. Dezember 2001)
-
 Der Regierungsrat,
 gestützt auf §§ 18 und 19 Abs. 1 und 2 des Kantonalen Waldgesetzes vom
 21. Oktober 1998 (KWaG),2
 beschliesst:
+
 I. Forstorganisation
 §13
 
-Amt für Wald und Naturgefahren
+Amt für Wald und Natur
 
 Das Amt für Wald und Natur (AWN) vollzieht die Waldgesetzgebung, soweit das
 Kantonale Waldgesetz (KWaG)4 und diese Verordnung nichts anderes vorsehen.
@@ -30,11 +29,12 @@ Kantonale Waldgesetz (KWaG)4 und diese Verordnung nichts anderes vorsehen.
 Forstkreise und Forstreviere
 
 Der Kanton ist eingeteilt in:
-Forstkreis 1 (Muotathal, Fronalpstock, Schwyz, Rossberg, Rigi) mit den Forstrevieren 1, 5 und 6;
-Forstkreis 2 (Rothenthurm, Alpthal, Einsiedeln, Iberg) mit den Forstrevieren 3, 4
+Forstkreis 1 (Muotatal, Fronalpstock, Schwyz, Rossberg, Rigi) mit den Forstrevieren 1, 5 und 6;
+Forstkreis 2 (Rothenthurm, Alpthal, Einsiedeln, Iberg) mit den Forstrevieren 3, 4
 und 7;
-Forstkreis 3 (March, Höfe, Wägital) mit den Forstrevieren 8, 9 und 10.
+Forstkreis 3 (March, Höfe, Wägital) mit den Forstrevieren 8, 9 und 10.
 §36
+
 II. Zuständigkeit
 §47
 
@@ -55,7 +55,7 @@ Amt für Wald und Natur
 1 Das Amt für Wald und Natur ist das zuständige Amt im Sinne der §§ 4, 9 Abs. 3,
 11, 14, 21 und 24 KWaG.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2024
 
 1
 
@@ -81,7 +81,7 @@ i) die Ausarbeitung von Gefahrenkatastern und Gefahrenkarten zum Schutz vor
 Naturereignissen (Art. 19 WaG);
 j) die Aufsicht über die Pflege und Nutzung der Wälder;
 k) die Bewilligung von Kahlschlägen (Art. 22 Abs. 2 WaG);
-l) die Anordnung von Massnahmen gegen Waldschäden (Art. 27 WaG, Art. 28
+l) die Anordnung von Massnahmen gegen Waldschäden (Art. 27 WaG , Art. 28
 und 29 WaV);
 m) die Beobachtung der Wildschadensituation und die Erstellung von Verhütungskonzepten (§ 14 KWaG) in Zusammenarbeit mit der Jagdverwaltung.
 3 Der Kantonsförster erlässt Weisungen über die Aufgaben der Forstkreise, Forstreviere und des Staatswaldes.
@@ -149,7 +149,7 @@ Naturnahe Bewirtschaftung
 
 Naturnahe Bewirtschaftungen im Sinne von Art. 20 WaG sind namentlich Naturverjüngungen, standortgerechte Baum- und Straucharten sowie natürliche Abläufe der Waldentwicklung.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2024
 
 3
 
@@ -251,12 +251,14 @@ Investitionskredite
 können gewährt werden, sofern die Kreditnehmer für die
 Rückzahlung der Beiträge Sicherheiten bieten.
 2 Die Bedingungen für die Auszahlung werden im Beitragsbeschluss festgelegt.
+
 VI. Förderungsmassnahmen 17
 § 18 18
 
 Zusammenschlüsse von Waldeigentümern
 
 Der Kanton fördert Zusammenschlüsse von Waldeigentümern durch Analysen, Beratungen und Finanzhilfen, wenn die Gemeinschaft der beteiligten Waldeigentümer eine Fläche von mindestens 500 Hektaren Wald betreut.
+
 VII. Schlussbestimmungen
 § 19
 
@@ -265,13 +267,14 @@ Aufhebung bisherigen Rechts
 Die folgenden Erlasse werden aufgehoben:
 a) die Vollzugsverordnung zur Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet zu den Artikeln 35 bis 40 des
 Bundesgesetzes über den Wald vom 27. September 1994.19
-b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen
-Waldbesitzer vom 18. Juni 1947.20
-SRSZ 1.2.2021
+
+SRSZ 1.2.2024
 
 5
 
 313.111
+b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen
+Waldbesitzer vom 18. Juni 1947.20
 § 20
 
 Publikation und Inkrafttreten
@@ -285,9 +288,10 @@ Gesetzsammlung aufgenommen.
 
 22-20 und 22-22n), 18. Juni 2008 (VVzPBG, GS 22-19c), vom 23. April 2013 (GS 23-72), vom
 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 13. März 2018
-(JWV, GS 25-21c), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26 7h) und vom 3. Juni 2020 (GS 26-8).
+(JWV, GS 25-21c), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26 7h), vom 3. Juni 2020 (GS 26-8) und vom 28. November
+2023 (JWV, GS 27-23b).
 2 SRSZ 313.110.
-3 Fassung vom 3. Juni 2020.
+3 Fassung vom 3. Juni 2020; Überschrift in der Fassung vom 28. November 2023.
 4 SRSZ 313.110.
 5 Fassung vom 3. Juni 2020.
 6 Aufgehoben am 3. Juni 2020.
@@ -312,7 +316,7 @@ in der Fassung vom und Abs. 4 aufgehoben am 23. April 2013; Abs. 2 Bst. e in der
 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1324 und 1339), vom 23. April 2013
 am 1. Mai 2013 (Abl 2013 1027), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974),
 vom 13. März 2018 am 1. Mai 2018 (Abl 2018 705), vom 3. Juni 2020 (GS 26 7h) am 1. Juli
-2020 (Abl 2020 1478) und vom 3. Juni 2020 (GS 26-8) am 1. Juli 2020 (Abl 2020 1475) in Kraft
-getreten.
+2020 (Abl 2020 1478), vom 3. Juni 2020 (GS 26-8) am 1. Juli 2020 (Abl 2020 1475) und vom
+28. November 2023 am 1. Januar 2024 (Abl 2023 2839) in Kraft getreten.
 
 6
