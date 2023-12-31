@@ -1,332 +1,174 @@
 ---
 jurisdiction: "VS"
 number: "520.101"
-title: "Reglement über die Administration während des Zivilschutzdienstes auf Stufe Gemeinde und Kanton"
+title: "Reglement über die Administration während des Zivilschutzdienstes"
 lang: "de"
-version: "2006-06-09"
-source: "https://www.lexfind.ch/tolv/98788/de"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.101/versions/3301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19341"
-format: "pdf"
+format: "lexwork"
 ---
 
 520.101
 
-Reglement
-über die Administration während des
-Zivilschutzdienstes auf Stufe Gemeinde und
-Kanton
-vom 10.05.2006 (Stand 09.06.2006)
+Reglement<br>über die Administration während des Zivilschutzdienstes \*
+
+(RAZSD)
+
+vom 10.05.2006 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 57 der Kantonsverfassung und 88 des Gesetzes
-über die Organisation der Räte und die Beziehungen zwischen den Gewalten;
-eingesehen Artikel 75 des Bundesgesetzes über den Bevölkerungsschutz
-und den Zivilschutz vom 4. Oktober 2002 (BZG);
-eingesehen Artikel 2 des Ausführungsgesetzes zum Bundesgesetz über
-den Bevölkerungsschutz und den Zivilschutz vom 11. Februar 2005;
-auf Antrag des Departements für Finanzen, Institutionen und Sicherheit,
+
+eingesehen Artikel 57 der Kantonsverfassung;
+
+eingesehen Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
+
+eingesehen Artikel 96 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 20. Dezember 2019 (BZG);
+
+eingesehen Artikel 15 Absatz 3 des Ausführungsgesetzes zur Bundesgesetzgebung über den Zivilschutz vom 10. September 2010 (AGZSG);
+
+auf Antrag des für die Sicherheit zuständigen Departements, \*
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Das vorliegende Reglement regelt die einheitliche Verwaltung des Zivilschutzdienstes auf Stufe Gemeinde und Kanton.
-1
+<sup>1</sup> Das vorliegende Reglement regelt die einheitliche Verwaltung des Zivilschutzdienstes. \*
 
-Art. 2
-1
+###### Art. 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Reglement gilt:
 
-Dieses Reglement gilt:
+- a) für Ausbildungsdienste des Zivilschutzes, die im kantonalen Ausbildungszentrum durchgeführt werden;
+- b) für Wiederholungskurse;
+- c) \* für Einsätze des Zivilschutzes.
 
-a)
-b)
-c)
+# 2 Sold
 
-für Ausbildungsdienste des Zivilschutzes, die im kantonalen Ausbildungszentrum durchgeführt werden;
-für Wiederholungskurse;
-für Einsätze des Zivilschutzes, welche durch den Staatsrat oder den
-Gemeinderat befohlen worden sind.
+###### Art. 3 Soldabgabe
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Der Sold, welcher dem Grad entspricht, der im Dienstbüchlein eingetragen ist, wird am Ende der Dienstleistung ausbezahlt. \*
 
-1
+<sup>2</sup> Die Soldabgabe erfolgt per Geldüberweisung. \*
 
-520.101
-2 Sold
-Art. 3
+###### Art. 4 Reise am Vortag
 
-Soldabgabe
+<sup>1</sup> Wer wegen ungünstigen Verbindungen der öffentlichen Verkehrsmittel bereits am Vortrag anreisen muss, um zur festgesetzten Zeit einrücken zu können, hat für diesen Tag kein Anrecht auf Sold.
 
-Der Sold, welcher dem Grad entspricht, der im Dienstbüchlein eingetragen ist, wird am Ende der Dienstleistung oder der Abrechnungsperiode
-ausbezahlt.
-1
+###### Art. 5 Entlassung bei Krankheit oder Unfall
 
-2
+<sup>1</sup> Der Tag der Einweisung in ein Spital oder der Entlassung zur Hauspflege ist besoldet.
 
-Die Soldabgabe erfolgt per Geldüberweisung oder in Bargeld.
+<sup>2</sup> Ab dem darauf folgenden Tag entfällt die Berechtigung auf Sold und es gelangen die Leistungen der Militärversicherung zur Anwendung, sofern die Voraussetzungen für eine Leistungspflicht der Militärversicherung erfüllt sind.
 
-Art. 4
+###### Art. 6 Todesfall
 
-Reise am Vortag
+<sup>1</sup> Die Berechtigung auf Sold dauert bis und mit inklusive Todestag.
 
-Wer wegen ungünstigen Verbindungen der öffentlichen Verkehrsmittel bereits am Vortrag anreisen muss, um zur festgesetzten Zeit einrücken zu
-können, hat für diesen Tag kein Anrecht auf Sold.
-1
+# 3 Andere Entschädigungen
 
-Art. 5
+###### Art. 7 Verpflegung
 
-Entlassung bei Krankheit oder Unfall
+<sup>1</sup> Jede dienstpflichtige Person hat gemeinsam mit den andern Dienstpflichtigen seiner Einheit die Mahlzeiten einzunehmen.
 
-Der Tag der Einweisung in ein Spital oder der Entlassung zur Hauspflege
-ist besoldet.
-1
+<sup>2</sup> Eine dienstpflichtige Person, welche aus anerkannten medizinischen oder religiösen Gründen, wegen dienstlichen Gründen auf Grund des Auftrags seine eigene Mahlzeit mitbringen muss, erhält eine Entschädigung. Der Entschädigungsbetrag entspricht den berechneten Mahlzeitkosten der anderen Pflichtigen und wird gemeinsam mit dem Sold ausbezahlt.
 
-Ab dem darauf folgenden Tag entfällt die Berechtigung auf Sold und es
-gelangen die Leistungen der Militärversicherung zur Anwendung, sofern die
-Voraussetzungen für eine Leistungspflicht der Militärversicherung erfüllt
-sind.
-2
+###### Art. 8 Unterkunft
 
-Art. 6
-1
+<sup>1</sup> Sofern Schutzdienstleistende aus dienstlichen Gründen nicht zu Hause übernachten können oder wegen ungünstigen Verbindungen der öffentlichen Verkehrsmittel bereits am Vortag anreisen müssen, haben sie Anspruch auf eine unentgeltliche Unterkunft.
 
-Todesfall
+###### Art. 9 Reisen
 
-Die Berechtigung auf Sold dauert bis und mit inklusive Todestag.
+<sup>1</sup> Für den Diensteintritt und die Rückkehr haben die schutzpflichtigen Personen auf eine Entschädigung Anspruch, welche einer 2. Klasse Fahrkarte vom Wohnort bis zum Dienstort entspricht.
 
-3 Andere Entschädigungen
-Art. 7
+<sup>2</sup> Der Wohnort der schutzpflichtigen Person ist primär der Ort, wo seine Identitätspapiere hinterlegt sind, andernfalls der Ort, wo er eingeteilt ist.
 
-Verpflegung
+# 4 … \*
 
-Jede dienstpflichtige Person hat gemeinsam mit den andern Dienstpflichtigen seiner Einheit die Mahlzeiten einzunehmen.
-1
+###### Art. 10 \* …
 
-Eine dienstpflichtige Person, welche aus anerkannten medizinischen oder
-religiösen Gründen, wegen dienstlichen Gründen auf Grund des Auftrags
-seine eigene Mahlzeit mitbringen muss, erhält eine Entschädigung. Der
-Entschädigungsbetrag entspricht den berechneten Mahlzeitkosten der
-anderen Pflichtigen und wird gemeinsam mit dem Sold ausbezahlt.
-2
+###### Art. 11 \* …
 
-2
+###### Art. 12 \* …
 
-520.101
-Art. 8
+###### Art. 13 \* …
 
-Unterkunft
+###### Art. 14 \* …
 
-Sofern Schutzdienstleistende aus dienstlichen Gründen nicht zu Hause
-übernachten können oder wegen ungünstigen Verbindungen der öffentlichen Verkehrsmittel bereits am Vortag anreisen müssen, haben sie Anspruch auf eine unentgeltliche Unterkunft.
-1
+# 5 Medizinischer Bereich
 
-Art. 9
+###### Art. 15 Entschädigung für ärztliche Leistungen und Arzneimittel
 
-Reisen
+<sup>1</sup> Für jede Dienstleistung des Zivilschutzes ist vorsorglich mit dessen Einverständnis ein Vertrauensarzt zu bezeichnen.
 
-Für den Diensteintritt und die Rückkehr haben die schutzpflichtigen Personen auf eine Entschädigung Anspruch, welche einer 2. Klasse Fahrkarte
-vom Wohnort bis zum Dienstort entspricht.
-1
+<sup>2</sup> Folgende Kosten gehen zu Lasten des Dienstes (entsprechend Militärtarif):
 
-Der Wohnort der schutzpflichtigen Person ist primär der Ort, wo seine
-Identitätspapiere hinterlegt sind, andernfalls der Ort, wo er eingeteilt ist.
-2
+- a) die Umtriebsentschädigung des Arztes beträgt 20 Franken pro Tag für die Sicherstellung des ärztlichen Notfalldienstes. Betreut der Arzt mehrere Dienste gleichzeitig, so besteht nur Anspruch auf eine Entschädigung;
+- b) die Entschädigungen für die Untersuchung und Beurteilung der Diensttauglichkeit in Rahmen der sanitären Eintrittsmusterung;
+- c) die Entschädigungen für die Untersuchung im Rahmen der sanitären Austrittsmusterung.
 
-4 Rechnungswesen
-Art. 10
+<sup>3</sup> Folgende Kosten gehen zu Lasten der Militärversicherung (entsprechend Tarifstruktur TARMED):
 
-Verantwortlichkeit
+- a) die Behandlung erkrankter oder verletzter Dienstleistender während der Dienstzeit und die dafür erforderlichen Arzneimittel;
+- b) die Rechnungen der medizinische Leistungen und der Spitalpflege sowie für Arzneimittel nach der Entlassung, sofern die Voraussetzungen für eine Leistungspflicht der Militärversicherung erfüllt sind.
 
-Die aufbietende Stelle legt die Verantwortlichkeiten für die Kontrolle und
-Durchführung des Rechnungswesens fest.
-1
+<sup>4</sup> Der Arzt stellt die Rechnungen für seine Leistungen:
 
-2
+- a) gemäss Absatz 3 Buchstabe a an die aufbietende Stelle bis Dienstende;
+- b) gemäss Absatz 3 Buchstabe b direkt an die Militärversicherung.
 
-Für jede Dienstleistung ist ein verantwortlicher Fourier zu bestimmen.
+###### Art. 16 Beerdigungskosten
 
-Art. 11
-1
+<sup>1</sup> Für Personen, welche infolge einer durch die Militärversicherung versicherten Gesundheitsschädigung versterben, gelten die Bestimmungen gemäss Artikel 60 des Bundesgesetzes über die Militärversicherung vom 19. Juni 1992 (MVG).
 
-Buchhaltung
+###### Art. 17 Kosten für den interkantonalen Einsatz
 
-Für alle Dienstleistungen des Zivilschutzes ist eine Buchhaltung zu führen.
+<sup>1</sup> Der Kanton, welcher Hilfe erhält, trägt die Kosten für Unterkunft, Verpflegung und Betriebsstoffe während dem Einsatz.
 
-Die Buchhaltung gibt Auskunft über Einnahmen, Ausgaben und die Verteilung der Kosten der entsprechenden Dienstleistung.
-2
+<sup>2</sup> Der Hilfe leistende Kanton trägt die Kosten für Sold, die An- und Abreise, sowie den Unterhalt und Ersatz des Materials.
 
-Die Referenznummer muss der Beilage der "Weisungen des Bundesamtes für Sozialversicherung an die Rechnungsführer und Rechnungsführerinnen des Zivilschutzes betreffend die Bescheinigung der Diensttage gemäss
-Erwerbsersatzordnung" entsprechen.
-3
+<sup>3</sup> Die Bestimmungen der Vereinbarung zwischen den Kantonen über die interkantonale Hilfeleistung durch den Zivilschutz bei Katastrophen und in Notlagen vom 13. Mai 2005 sind zudem anwendbar.
 
-Die Richtigkeit der Buchhaltungsbelege ist durch den Rechnungsführer zu
-bestätigen und durch die vorgesetzte Stelle zu überprüfen.
-4
-
-Die Belege sind den gesetzlichen Vorgaben entsprechend aufzubewahren.
-5
-
-3
-
-520.101
-Art. 12
-1
-
-Buchhaltungsperiode
-
-Die Buchhaltungsperiode entspricht der Dauer der Dienstleistung.
-
-Bei einen Aufgebot für Einsätze gemäss Artikel 27 Absatz 2 BZG dauert
-die Buchhaltungsperiode einen Kalendermonat.
-2
-
-Art. 13
-
-Teilnehmerliste und Kontrolle der Diensttage
-
-Für jede Dienstleitung ist eine Teilnehmerliste und eine Kontrolle der
-Diensttage zu erstellen.
-1
-
-Die Teilnehmerliste und die Kontrolle der Diensttage sind integrierende
-Bestandteile der Buchhandlung.
-2
-
-Die Eintragungen im Dienstbüchlein und auf der Meldekarte der Erwerbsausfallsentschädigung müssen mit den Angaben der Teilnehmerliste und
-der Kontrolle der Diensttage übereinstimmen.
-3
-
-Art. 14
-
-Bescheinigung der Diensttage gemäss Erwerbsersatzordnung
-
-Die Weisungen des Bundesamtes für Sozialversicherung an die Rechnungsführer der Armee und des Zivilschutzes betreffend die Bescheinigung
-der geleisteten Diensttage gemäss Erwerbsersatzordnung sind anwendbar.
-1
-
-5 Medizinischer Bereich
-Art. 15
-
-Entschädigung für ärztliche Leistungen und Arzneimittel
-
-Für jede Dienstleistung des Zivilschutzes ist vorsorglich mit dessen Einverständnis ein Vertrauensarzt zu bezeichnen.
-1
-
-Folgende Kosten gehen zu Lasten des Dienstes (entsprechend Militärtarif):
-2
-
-a)
-
-b)
-c)
-
-4
-
-die Umtriebsentschädigung des Arztes beträgt 20 Franken pro Tag für
-die Sicherstellung des ärztlichen Notfalldienstes. Betreut der Arzt
-mehrere Dienste gleichzeitig, so besteht nur Anspruch auf eine Entschädigung;
-die Entschädigungen für die Untersuchung und Beurteilung der
-Diensttauglichkeit in Rahmen der sanitären Eintrittsmusterung;
-die Entschädigungen für die Untersuchung im Rahmen der sanitären
-Austrittsmusterung.
-
-520.101
-Folgende Kosten gehen zu Lasten der Militärversicherung (entsprechend
-Tarifstruktur TARMED):
-3
-
-a)
-b)
-
-4
-
-die Behandlung erkrankter oder verletzter Dienstleistender während
-der Dienstzeit und die dafür erforderlichen Arzneimittel;
-die Rechnungen der medizinische Leistungen und der Spitalpflege sowie für Arzneimittel nach der Entlassung, sofern die Voraussetzungen
-für eine Leistungspflicht der Militärversicherung erfüllt sind.
-
-Der Arzt stellt die Rechnungen für seine Leistungen:
-
-a)
-b)
-
-gemäss Absatz 3 Buchstabe a an die aufbietende Stelle bis Dienstende;
-gemäss Absatz 3 Buchstabe b direkt an die Militärversicherung.
-
-Art. 16
-
-Beerdigungskosten
-
-Für Personen, welche infolge einer durch die Militärversicherung versicherten Gesundheitsschädigung versterben, gelten die Bestimmungen
-gemäss Artikel 60 des Bundesgesetzes über die Militärversicherung vom
-19. Juni 1992 (MVG).
-1
-
-Art. 17
-
-Kosten für den interkantonalen Einsatz
-
-Der Kanton, welcher Hilfe erhält, trägt die Kosten für Unterkunft, Verpflegung und Betriebsstoffe während dem Einsatz.
-1
-
-Der Hilfe leistende Kanton trägt die Kosten für Sold, die An- und Abreise,
-sowie den Unterhalt und Ersatz des Materials.
-2
-
-Die Bestimmungen der Vereinbarung zwischen den Kantonen über die interkantonale Hilfeleistung durch den Zivilschutz bei Katastrophen und in
-Notlagen vom 13. Mai 2005 sind zudem anwendbar.
-3
-
-Art. 18
-
-Inkraftsetzung
-
-Das vorliegende Reglement tritt mit seiner Veröffentlichung im Amtsblatt in
-Kraft.
-1
-
-5
-
-520.101
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.05.2006
-
-6
-
-Inkrafttreten
-09.06.2006
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 23/2006
-
-520.101
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-10.05.2006
-
-Inkrafttreten
-09.06.2006
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 23/2006
-
-7
+###### Art. 18 Inkraftsetzung
+
+<sup>1</sup> Das vorliegende Reglement tritt mit seiner Veröffentlichung im Amtsblatt in Kraft.
+
+CSW BO/Abl. 23/2006
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.05.2006 | 09.06.2006 | Erlass | Erstfassung | BO/Abl. 23/2006 |
+| 20.03.2024 | 01.01.2024 | Erlasstitel | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Ingress | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 1 Abs. 1 | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 2 Abs. 1, c) | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 3 Abs. 1 | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 3 Abs. 2 | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Titel 4 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 10 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 11 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 12 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 13 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 14 | aufgehoben | RO/AGS 2024-034 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.05.2006 | 09.06.2006 | Erstfassung | BO/Abl. 23/2006 |
+| Erlasstitel | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Ingress | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Art. 1 Abs. 1 | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Art. 2 Abs. 1, c) | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Art. 3 Abs. 1 | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Art. 3 Abs. 2 | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Titel 4 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 10 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 11 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 12 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 13 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 14 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
