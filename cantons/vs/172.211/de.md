@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "de"
-version: "2022-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/3082/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/3251/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Arbeitszeit in der kantonalen Verwaltung \*
 
 (RAZ)
 
-vom 29.11.2011 (Stand 01.12.2022)
+vom 29.11.2011 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -63,7 +63,7 @@ beschliesst:[^1]
 
 <sup>3</sup> Wenn besondere dienstliche Umstände es erfordern, kann der Anspruch von einer oder mehrerer Personen auf Nutzung der Jahresarbeitszeit durch den Dienstchef, nach Absprache mit der DPM, teilweise oder vollständig, dauerhaft oder vorübergehend beschränkt werden.
 
-<sup>4</sup> Die Dienstchefs, die Generalsekretäre des Führungsstabes und die Departementsdelegierten nutzen die Jahresarbeitszeit, ausgenommen die Kompensationsmöglichkeiten, wenn sie nicht dem Kontrolldispositiv für die Arbeitszeit unterstehen.
+<sup>4</sup> Die Dienstchefs, die Generalsekretäre des Führungsstabes, die Departementsdelegierten, die persönlichen Mitarbeiter/Berater der Departementsvorsteher, die Stellvertreter der Dienstchefs und die Stabsoffiziere der Kantonspolizei nutzen die Jahresarbeitszeit und unterstehen keiner Zeitererfassungspflicht. \*
 
 ###### Art. 5 Kontrolle und Aufsicht über die Arbeitszeit
 
@@ -292,13 +292,15 @@ beschliesst:[^1]
 
 ###### Art. 23 Besondere Bestimmungen
 
-<sup>1</sup> Die Dienstchefs, die Generalsekretäre des Führungsstabes, die Departementsdelegierten und die persönlichen Mitarbeiter der Departementsvorsteher verwalten ihre Arbeitszeit entsprechend der beruflichen Tätigkeit. \*
+<sup>1</sup> Die Dienstchefs, die Generalsekretäre des Führungsstabes, die Departementsdelegierten, die persönlichen Mitarbeiter/Berater der Departementsvorsteher, die Stellvertreter der Dienstchefs und die Stabsoffiziere der Kantonspolizei verwalten ihre Arbeitszeit entsprechend der beruflichen Tätigkeit. \*
 
-<sup>2</sup> Sie kommen in den Genuss der Jahresarbeitszeit und unterstehen keiner Zeitererfassungspflicht.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Arbeitsstunden, welche die Referenzarbeitszeit übersteigen, geben keinen Anspruch auf jegliche finanzielle Entschädigung und können nicht verbucht werden. \*
 
-<sup>4</sup> Der Departementsvorsteher kann zum Ausgleich allfälliger Überstunden des nicht registrierungspflichtigen Personals und auf dessen begründeten Antrag hin bis zu fünf zusätzliche Ferientage pro Kalenderjahr gewähren. Der Entscheid des Departementsvorstehers wird zur Registrierung an die DPM weitergeleitet. \*
+<sup>4</sup> Der Departementsvorsteher kann zum Ausgleich der von den Dienstchefs, den Generalsekretären des Führungsstabes, der Departementsdelegierten und der persönlichen Mitarbeiter/Berater der Departementsvorsteher geleisteten Arbeitsstunden, welche die Referenzarbeitszeit übersteigen und auf deren begründeten Antrag hin bis zu fünf zusätzliche freie Tage pro Kalenderjahr gewähren. Der Entscheid des Departementsvorstehers wird zur Registrierung an die DPM weitergeleitet. \*
+
+<sup>5</sup> Der Dienstchef kann zum Ausgleich der von seinem Stellvertreter, beziehungsweise von den Stabsoffizieren der Kantonspolizei geleisteten Arbeitsstunden, welche die Referenzarbeitszeit übersteigen und auf dessen begründeten Antrag hin bis zu fünf zusätzliche freie Tage pro Kalenderjahr gewähren. Der Entscheid des Dienstchefs wird zur Registrierung an die DPM weitergeleitet. \*
 
 ###### Art. 24 Beendigung des Dienstverhältnisses
 
@@ -334,6 +336,12 @@ beschliesst:[^1]
 
 <sup>2</sup> Es hebt alle vorgängigen, ihm widersprechenden Bestimmungen und Entscheide auf, insbesondere das Reglement über die Arbeitszeit in der kantonalen Verwaltung vom 14. November 2001.
 
+# T1 Übergangsbestimmung der Änderung vom 6. Dezember 2023 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Angestellte, die nicht mehr der Arbeitszeiterfassung unterliegen, haben eine Frist bis zum 31. Dezember 2025, um ihr zum Zeitpunkt der Änderung erworbenes Guthaben aufzubrauchen, bzw. werden eventuelle negative Salden mit dem Urlaubssaldo verrechnet. Die Stunden, die innerhalb dieser Frist nicht bezogen wurden, werden ohne Entschädigung oder Neuanrechnung aufgehoben.
+
 CSW BO/Abl. 50/2011
 
 # Änderungstabelle - Nach Beschluss
@@ -350,6 +358,13 @@ CSW BO/Abl. 50/2011
 | 02.11.2022 | 01.12.2022 | Art. 23 Abs. 1 | geändert | RO/AGS 2022-080 |
 | 02.11.2022 | 01.12.2022 | Art. 23 Abs. 3 | geändert | RO/AGS 2022-080 |
 | 02.11.2022 | 01.12.2022 | Art. 23 Abs. 4 | geändert | RO/AGS 2022-080 |
+| 06.12.2023 | 01.01.2024 | Art. 4 Abs. 4 | geändert | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. 23 Abs. 1 | geändert | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. 23 Abs. 2 | aufgehoben | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. 23 Abs. 4 | geändert | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. 23 Abs. 5 | eingefügt | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Titel T1 | eingefügt | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. T1-1 | eingefügt | RO/AGS 2023-119 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -357,13 +372,20 @@ CSW BO/Abl. 50/2011
 |---|---|---|---|---|
 | Erlass | 29.11.2011 | 01.01.2012 | Erstfassung | BO/Abl. 50/2011 |
 | Erlasstitel | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
+| Art. 4 Abs. 4 | 06.12.2023 | 01.01.2024 | geändert | RO/AGS 2023-119 |
 | Art. 6 Abs. 2<sup>bis</sup> | 18.12.2019 | 01.09.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 6 Abs. 3 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 19 Abs. 2 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
 | Art. 19 Abs. 3 | 02.11.2022 | 01.12.2022 | aufgehoben | RO/AGS 2022-080 |
 | Art. 22 Abs. 6 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
 | Art. 23 Abs. 1 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
+| Art. 23 Abs. 1 | 06.12.2023 | 01.01.2024 | geändert | RO/AGS 2023-119 |
+| Art. 23 Abs. 2 | 06.12.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-119 |
 | Art. 23 Abs. 3 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
 | Art. 23 Abs. 4 | 02.11.2022 | 01.12.2022 | geändert | RO/AGS 2022-080 |
+| Art. 23 Abs. 4 | 06.12.2023 | 01.01.2024 | geändert | RO/AGS 2023-119 |
+| Art. 23 Abs. 5 | 06.12.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-119 |
+| Titel T1 | 06.12.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-119 |
+| Art. T1-1 | 06.12.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-119 |
 
 [^1]: Die im vorliegenden Reglement zur Bezeichnung von Personen, Status oder Funktion verwendeten Begriffe zielen gleichermassen auf Männer und Frauen ab.
