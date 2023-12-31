@@ -3,372 +3,198 @@ jurisdiction: "VS"
 number: "312.5"
 title: "Ausführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/98752/de"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.5/versions/3240/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19334"
-format: "pdf"
+format: "lexwork"
 ---
 
 312.5
 
-Ausführungsgesetz zum Bundesgesetz über
-die Hilfe an Opfer von Straftaten
-vom 10.04.2008 (Stand 01.01.2009)
+Ausführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten \*
+
+(AGOHG)
+
+vom 10.04.2008 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen die Artikel 31 Absatz 3 und 42 Absatz 1 und 2 der Kantonsverfassung;
-eingesehen das Bundesgesetz über die Hilfe an Opfer von Straftaten vom
-23. März 2007 (OHG);
+
+eingesehen das Bundesgesetz über die Hilfe an Opfer von Straftaten vom 23. März 2007 (OHG);
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Anwendungsgebiet
+###### Art. 1 Anwendungsgebiet
 
-Das vorliegende Gesetz regelt die Ausführung der Bundesgesetzgebung
-über die Hilfe an Opfer von Straftaten.
-1
+<sup>1</sup> Das vorliegende Gesetz regelt die Ausführung der Bundesgesetzgebung über die Hilfe an Opfer von Straftaten.
 
-Die Bestimmungen der Strafprozessordnung bezüglich der Hilfe an Opfer
-von Straftaten bleiben vorbehalten.
-2
+<sup>2</sup> Die Bestimmungen der Strafprozessordnung bezüglich der Hilfe an Opfer von Straftaten bleiben vorbehalten.
 
-Art. 2
+###### Art. 2 Gleichstellung
 
-Gleichstellung
+<sup>1</sup> Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts
-oder der Funktion in gleicher Weise für Mann oder Frau.
-1
+###### Art. 3 Vorbehalt des Subventionsgesetzes
 
-Art. 3
+<sup>1</sup> Die Bestimmungen des kantonalen Subventionsgesetzes vom 13. November 1995 sind unmittelbar und vollumfänglich auf alle im vorliegenden Gesetz vorgesehenen Subventionen anwendbar. Letzteres bleibt nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes nicht entgegenstehen.
 
-Vorbehalt des Subventionsgesetzes
+###### Art. 4 Information durch die Polizei und Ausbildung
 
-Die Bestimmungen des kantonalen Subventionsgesetzes vom 13. November 1995 sind unmittelbar und vollumfänglich auf alle im vorliegenden Gesetz vorgesehenen Subventionen anwendbar. Letzteres bleibt nur insoweit
-anwendbar, als sie den Bestimmungen des Subventionsgesetzes nicht entgegenstehen.
-1
+<sup>1</sup> Der Staatsrat, vertreten durch die betroffenen Departemente, sorgt dafür, dass die Kantonspolizei sowie die Gemeindepolizei ihre Informationspflichten gemäss Artikel 8 Absatz 1 und 2 OHG erfüllen. Dazu kann er die Mitarbeit der Gemeindebehörden anfordern.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Er unterstützt die Aus- und Weiterbildung der Personen, welche mit der Hilfe an Opfer von Straftaten betraut sind.
 
-1
+# 2 Beratungsstellen
 
-312.5
-Art. 4
+###### Art. 5 Organisation
 
-Information durch die Polizei und Ausbildung
+<sup>1</sup> Das mit dem Sozialwesen betraute Departement sorgt mittels seiner zuständigen Dienstelle dafür, dass fachlich selbständige private oder öffentliche Beratungsstellen zur Verfügung stehen, welche den besonderen Bedürfnissen der verschiedenen Opferkategorien Rechnung tragen.
 
-Der Staatsrat, vertreten durch die betroffenen Departemente, sorgt dafür,
-dass die Kantonspolizei sowie die Gemeindepolizei ihre Informationspflichten gemäss Artikel 8 Absatz 1 und 2 OHG erfüllen. Dazu kann er die Mitar beit der Gemeindebehörden anfordern.
-1
+<sup>2</sup> Zu diesem Zweck kann es eine oder mehrere kantonale oder interkantonale Beratungsstellen eröffnen, Dienststellen des Staates bestimmen oder öffentliche oder private medizinische, sozialmedizinische, soziale oder spezialisierte Einrichtungen beiziehen.
 
-Er unterstützt die Aus- und Weiterbildung der Personen, welche mit der
-Hilfe an Opfer von Straftaten betraut sind.
-2
+<sup>3</sup> Das mit dem Sozialwesen betraute Departement sichert mittels seiner zuständigen Dienststelle die Finanzierung der Zentren, die es eröffnet.
 
-2 Beratungsstellen
-Art. 5
+<sup>4</sup> Es kann eine beratende Kommission über die Hilfe an Opfer von Straftaten ernennen und deren Mitglieder und Aufgaben bestimmen.
 
-Organisation
+###### Art. 6 Aufgaben
 
-Das mit dem Sozialwesen betraute Departement sorgt mittels seiner zuständigen Dienstelle dafür, dass fachlich selbständige private oder öffentliche Beratungsstellen zur Verfügung stehen, welche den besonderen Bedürfnissen der verschiedenen Opferkategorien Rechnung tragen.
-1
+<sup>1</sup> Die Beratungsstellen erfüllen folgende Aufgaben:
 
-Zu diesem Zweck kann es eine oder mehrere kantonale oder interkantonale Beratungsstellen eröffnen, Dienststellen des Staates bestimmen oder
-öffentliche oder private medizinische, sozialmedizinische, soziale oder
-spezialisierte Einrichtungen beiziehen.
-2
+- a) die Opfer über die Hilfe an Opfer von Straftaten informieren und beraten;
+- b) den Opfern innert einer angemessenen Frist die durch das OHG vorgesehene Soforthilfe zukommen lassen;
+- c) falls notwendig, die durch das OHG vorgesehene längerfristige Hilfe anbieten;
+- d) \* die Rolle der Vertrauensperson, wie in der Strafprozessordnung vorgesehen, wahrnehmen.
 
-Das mit dem Sozialwesen betraute Departement sichert mittels seiner zuständigen Dienststelle die Finanzierung der Zentren, die es eröffnet.
-3
+<sup>2</sup> Die Beratungsstellen geben den Opfern die angemessene medizinische, psychologische, soziale, materielle und rechtliche Hilfe, die sie benötigen. Diese kann von der Beratungsstelle selbst oder durch öffentliche oder private, ernannte oder anerkannte Drittinstanzen erbracht werden.
 
-Es kann eine beratende Kommission über die Hilfe an Opfer von Straftaten ernennen und deren Mitglieder und Aufgaben bestimmen.
-4
+<sup>3</sup> Die Beratungsstellen berichten der zuständigen Dienststelle des mit dem Sozialwesen betrauten Departements über ihre Finanzführung.
 
-Art. 6
-1
+###### Art. 7 Rechtlicher Beistand
 
-Die Beratungsstellen erfüllen folgende Aufgaben:
+<sup>1</sup> Die von den OHG-Zentren übernommenen Anwaltskosten werden zum Tarif für unentgeltlichen Rechtsbeistand verrechnet.
 
-a)
-b)
-c)
-d)
+###### Art. 8 Verfahren
 
-2
+<sup>1</sup> Die durch die Beratungsstellen gefassten Entscheide können Gegenstand einer Einsprache im Sinne der Artikel 34a und folgende des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) sein.
 
-Aufgaben
+<sup>2</sup> Die Einspracheentscheide der Beratungsstellen können Gegenstand einer Beschwerde an den Staatsrat sein.
 
-die Opfer über die Hilfe an Opfer von Straftaten informieren und beraten;
-den Opfern innert einer angemessenen Frist die durch das OHG vorgesehene Soforthilfe zukommen lassen;
-falls notwendig, die durch das OHG vorgesehene längerfristige Hilfe
-anbieten;
-den in Artikel 36 Absatz 1 OHG vorgesehenen Beistand leisten.
+# 3 Entschädigung und Genugtuung
 
-312.5
-Die Beratungsstellen geben den Opfern die angemessene medizinische,
-psychologische, soziale, materielle und rechtliche Hilfe, die sie benötigen.
-Diese kann von der Beratungsstelle selbst oder durch öffentliche oder private, ernannte oder anerkannte Drittinstanzen erbracht werden.
-2
+###### Art. 9 Zuständige Behörde
 
-Die Beratungsstellen berichten der zuständigen Dienststelle des mit dem
-Sozialwesen betrauten Departements über ihre Finanzführung.
-3
+<sup>1</sup> Das für den Straf- und Massnahmenvollzug zuständige Departement (nachstehend: Departement) entscheidet erstinstanzlich über Gesuche um Entschädigung und Genugtuung.
 
-Art. 7
+<sup>2</sup> Allfällige Gesuche um Vorschuss werden vorrangig und innert kürzester Frist behandelt.
 
-Rechtlicher Beistand
+###### Art. 10 Verfahren
 
-Die von den OHG-Zentren übernommenen Anwaltskosten werden zum
-Tarif für unentgeltlichen Rechtsbeistand verrechnet.
-1
+<sup>1</sup> Das Gesuch ist, zumindest summarisch, zu begründen und mit den entsprechenden Beweismitteln innert fünf Jahren nach der Straftat oder nach Kenntnis des Schadens einzureichen; andernfalls ist der Anspruch verwirkt.
 
-Art. 8
+<sup>2</sup> Vorbehalten bleiben die vom OHG vorgesehenen Ausnahmen für die fünfjährige Verwirkungsfrist.
 
-Verfahren
+<sup>3</sup> Für das Gesuch müssen die offiziellen Formulare des Departements benutzt werden.
 
-Die durch die Beratungsstellen gefassten Entscheide können Gegenstand
-einer Einsprache im Sinne der Artikel 34a und folgende des Gesetzes über
-das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) sein.
-1
+<sup>4</sup> Im Übrigen wird das Verfahren durch das VVRG geregelt.
 
-Die Einspracheentscheide der Beratungsstellen können Gegenstand einer
-Beschwerde an den Staatsrat sein.
-2
+###### Art. 11 Untersuchung
 
-3 Entschädigung und Genugtuung
-Art. 9
+<sup>1</sup> Das Departement ermittelt den Sachverhalt von Amtes wegen aufgrund der Belege in den Akten der Gesuch stellenden Person. Falls notwendig kann es eine Expertise verlangen, deren Kosten vom Staat Wallis übernommen werden.
 
-Zuständige Behörde
+<sup>2</sup> Die Gesuch stellende Person ist gehalten, Dritte von ihrer Geheimhaltungspflicht zu entbinden, alle zur Prüfung des Gesuchs notwendigen Auskünfte zu erteilen und die nötigen Belege auszuhändigen. Sie hat jede Änderung ihrer persönlichen oder wirtschaftlichen Situation unverzüglich mitzuteilen.
 
-Das für den Straf- und Massnahmenvollzug zuständige Departement
-(nachstehend: Departement) entscheidet erstinstanzlich über Gesuche um
-Entschädigung und Genugtuung.
-1
+<sup>3</sup> Falls die Gesuch stellende Person nach Erhalt einer eingeschriebenen schriftlichen Aufforderung, welche ihr die Konsequenzen ihrer Untätigkeit klarlegt, innerhalb der eingeräumten Frist nicht zur Zusammenarbeit bereit ist, welche man von ihr unter diesen Umständen verlangen darf, kann das OHG-Gesuch mittels einem summarisch motivierten Entscheid ad acta gelegt werden.
 
-Allfällige Gesuche um Vorschuss werden vorrangig und innert kürzester
-Frist behandelt.
-2
+<sup>4</sup> Die Gerichtsbehörden liefern dem Departement in angemessener Form alle für die Behandlung des Gesuchs nötigen Auskünfte und Unterlagen.
 
-Art. 10
+<sup>5</sup> Die zur Mitarbeit aufgeforderten Behörden und Dritten erteilen ihre Auskünfte kostenlos.
 
-Verfahren
+###### Art. 12 Entscheid
 
-Das Gesuch ist, zumindest summarisch, zu begründen und mit den ent sprechenden Beweismitteln innert fünf Jahren nach der Straftat oder nach
-Kenntnis des Schadens einzureichen; andernfalls ist der Anspruch verwirkt.
-1
+<sup>1</sup> Nach Abschluss der Untersuchung erlässt das Departement innerhalb kurzer Frist einen Entscheid.
 
-Vorbehalten bleiben die vom OHG vorgesehenen Ausnahmen für die fünfjährige Verwirkungsfrist.
-2
+<sup>2</sup> Das Departement kann auf die Rückerstattung eines geleisteten Vorschusses ganz oder teilweise verzichten, wenn diese das Opfer in eine schwierige Lage bringt.
 
-3
+<sup>3</sup> Die Entscheide des Departements unterliegen der Verwaltungsgerichtsbeschwerde an das Kantonsgericht; dieses hat freie Überprüfungsbefugnis.
 
-312.5
-Für das Gesuch müssen die offiziellen Formulare des Departements benutzt werden.
-3
+<sup>4</sup> Es werden keine Kosten erhoben und keine Parteientschädigungen ausgerichtet.
 
-4
+<sup>5</sup> Die Kosten können auf die mutwillig handelnde Partei überwälzt werden.
 
-Im Übrigen wird das Verfahren durch das VVRG geregelt.
+# 4 Subrogation und Inkasso
 
-Art. 11
+###### Art. 13 Subrogation
 
-Untersuchung
+<sup>1</sup> Falls der Staat Leistungen für Soforthilfe, längerfristige Hilfe, Entschädigungen oder Genugtuungen in Anwendung des OHG gewährt, tritt er in dieselben Rechte, welche der Anspruchsberechtigte gegenüber dem Straftäter oder einem Dritten geltend machen kann.
 
-Das Departement ermittelt den Sachverhalt von Amtes wegen aufgrund
-der Belege in den Akten der Gesuch stellenden Person. Falls notwendig
-kann es eine Expertise verlangen, deren Kosten vom Staat Wallis übernommen werden.
-1
+###### Art. 14 Inkasso
 
-Die Gesuch stellende Person ist gehalten, Dritte von ihrer Geheimhaltungspflicht zu entbinden, alle zur Prüfung des Gesuchs notwendigen Auskünfte zu erteilen und die nötigen Belege auszuhändigen. Sie hat jede Änderung ihrer persönlichen oder wirtschaftlichen Situation unverzüglich mitzuteilen.
-2
+<sup>1</sup> Das mit den Finanzen betraute Departement besorgt das Inkasso der geleisteten Beträge bei den haftbaren Dritten, insbesondere beim Straftäter und seinen Versicherern, bei der Privatversicherung des Opfers oder seiner Unfall- oder Krankenversicherung.
 
-Falls die Gesuch stellende Person nach Erhalt einer eingeschriebenen
-schriftlichen Aufforderung, welche ihr die Konsequenzen ihrer Untätigkeit
-klarlegt, innerhalb der eingeräumten Frist nicht zur Zusammenarbeit bereit
-ist, welche man von ihr unter diesen Umständen verlangen darf, kann das
-OHG-Gesuch mittels einem summarisch motivierten Entscheid ad acta gelegt werden.
-3
+<sup>2</sup> Vor Geltendmachung seiner Ansprüche gegenüber dem Täter versichert sich das mit den Finanzen betraute Departement bei der zuständigen Behörde, dass der Rückgriff die schützenswerten Interessen des Opfers oder seiner Angehörigen oder die soziale Wiedereingliederung des Täters nicht gefährdet.
 
-Die Gerichtsbehörden liefern dem Departement in angemessener Form
-alle für die Behandlung des Gesuchs nötigen Auskünfte und Unterlagen.
-4
+<sup>3</sup> Wenn die Beteiligung des primär Pflichtigen zur Deckung des Schadens geklärt ist, übermittelt die Beratungsstelle dem mit den Finanzen betrauten Departement eine Abrechnung über die dem Opfer geleistete Hilfe sowie die für das Inkasso unerlässlichen Angaben.
 
-Die zur Mitarbeit aufgeforderten Behörden und Dritten erteilen ihre Auskünfte kostenlos.
-5
+###### Art. 15 Anfechtung
 
-Art. 12
+<sup>1</sup> Im Bestreitungsfalle erfolgt das Inkasso vor den Gerichtsbehörden gemäss den Bestimmungen des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980 und des Reglements betreffend die Vertretung des Staates vor den Gerichten vom 22. Juni 1988.
 
-Entscheid
+# 5 Schutz und besondere Rechte im Strafverfahren
 
-Nach Abschluss der Untersuchung erlässt das Departement innerhalb kurzer Frist einen Entscheid.
-1
+###### Art. 16 Untersuchung und Urteil der Straftaten gegen die sexuelle Integrität
 
-Das Departement kann auf die Rückerstattung eines geleisteten Vorschusses ganz oder teilweise verzichten, wenn diese das Opfer in eine
-schwierige Lage bringt.
-2
+<sup>1</sup> … \*
 
-Die Entscheide des Departements unterliegen der Verwaltungsgerichtsbeschwerde an das Kantonsgericht; dieses hat freie Überprüfungsbefugnis.
-3
+# 6 Schlussbestimmungen
 
-Es werden keine Kosten erhoben und keine Parteientschädigungen ausgerichtet.
-4
+###### Art. 17 Ausführung
 
-5
+<sup>1</sup> Der Staatsrat erlässt die zur Inkraftsetzung des OHG und seiner Verordnung notwendigen Zusatzbestimmungen.
 
-4
+<sup>2</sup> Das mit dem Sozialwesen betraute Departement trifft die Entscheide und Massnahmen, die durch das vorliegende Gesetz nicht ausdrücklich einer anderen Behörde übertragen wurden.
 
-Die Kosten können auf die mutwillig handelnde Partei überwälzt werden.
+###### Art. 18 Änderung und Aufhebung des bisherigen Rechts
 
-312.5
-4 Subrogation und Inkasso
-Art. 13
+<sup>1</sup> Das Ausführungsgesetz des Bundesgesetzes über die Hilfe an Opfer vonStraftaten vom 11. November 1992 wird aufgehoben.
 
-Subrogation
+<sup>2</sup> Das Reglement über die kantonale Kommission für die Hilfe an Opfer vonStraftaten vom 12. April 1995 wird aufgehoben.
 
-Falls der Staat Leistungen für Soforthilfe, längerfristige Hilfe, Entschädigungen oder Genugtuungen in Anwendung des OHG gewährt, tritt er in dieselben Rechte, welche der Anspruchsberechtigte gegenüber dem Straftäter
-oder einem Dritten geltend machen kann.
-1
+<sup>3</sup> Die Walliser Strafprozessordnung vom 22. Februar 1962 wird abgeändert.
 
-Art. 14
+###### Art. 19 Übergangsrecht
 
-Inkasso
+<sup>1</sup> Das bisherige Recht gilt für:
 
-Das mit den Finanzen betraute Departement besorgt das Inkasso der geleisteten Beträge bei den haftbaren Dritten, insbesondere beim Straftäter
-und seinen Versicherern, bei der Privatversicherung des Opfers oder seiner
-Unfall- oder Krankenversicherung.
-1
+- a) Ansprüche auf Entschädigung oder Genugtuung für Straftaten, die vor Inkrafttreten des OHG vom 23. März 2007 und des vorliegenden Gesetzes verübt worden sind; für Ansprüche auf Entschädigung oder Genugtuung für Straftaten, die weniger als zwei Jahre vor dem Inkrafttreten dieser Gesetze verübt worden sind, gelten die Fristen gemäss Artikel 10 des vorliegenden Gesetzes und Artikel 25 OHG;
+- b) Gesuche um Kostenbeiträge, die vor dem Inkrafttreten des vorliegenden Gesetzes und des OHG vom 23. März 2007 eingereicht wurden.
 
-Vor Geltendmachung seiner Ansprüche gegenüber dem Täter versichert
-sich das mit den Finanzen betraute Departement bei der zuständigen Behörde, dass der Rückgriff die schützenswerten Interessen des Opfers oder
-seiner Angehörigen oder die soziale Wiedereingliederung des Täters nicht
-gefährdet.
-2
+###### Art. 20 Referendum und Inkrafttreten
 
-Wenn die Beteiligung des primär Pflichtigen zur Deckung des Schadens
-geklärt ist, übermittelt die Beratungsstelle dem mit den Finanzen betrauten
-Departement eine Abrechnung über die dem Opfer geleistete Hilfe sowie
-die für das Inkasso unerlässlichen Angaben.
-3
+<sup>1</sup> Da es sich um die Anwendung eines Bundesgesetzes handelt, ist das vorliegende Gesetz nicht der Volksabstimmung unterstellt.
 
-Art. 15
+<sup>2</sup> Der Staatsrat bestimmt das Inkrafttreten.
 
-Anfechtung
+CSW BO/Abl. 26/2008
 
-Im Bestreitungsfalle erfolgt das Inkasso vor den Gerichtsbehörden gemäss den Bestimmungen des Gesetzes über die Geschäftsführung und
-den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980
-und des Reglements betreffend die Vertretung des Staates vor den Gerichten vom 22. Juni 1988.
-1
+# Änderungstabelle - Nach Beschluss
 
-5
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.04.2008 | 01.01.2009 | Erlass | Erstfassung | BO/Abl. 26/2008 |
+| 11.05.2023 | 01.01.2024 | Erlasstitel | geändert | RO/AGS 2023-103 |
+| 11.05.2023 | 01.01.2024 | Art. 6 Abs. 1, d) | geändert | RO/AGS 2023-103 |
+| 11.05.2023 | 01.01.2024 | Art. 16 Abs. 1 | aufgehoben | RO/AGS 2023-103 |
 
-312.5
-5 Schutz und besondere Rechte im Strafverfahren
-Art. 16
+# Änderungstabelle - Nach Artikel
 
-Untersuchung und Urteil der Straftaten gegen die sexuelle Integrität
-
-Auf Gesuch des Untersuchungsrichters oder des Präsidenten des angegangenen Gerichtes bestimmt das Kantonsgericht einen Richter ad hoc,
-um die Anwendung von Artikel 35 Buchstaben a und b OHG zu gewährleisten.
-1
-
-6 Schlussbestimmungen
-Art. 17
-
-Ausführung
-
-Der Staatsrat erlässt die zur Inkraftsetzung des OHG und seiner Verordnung notwendigen Zusatzbestimmungen.
-1
-
-Das mit dem Sozialwesen betraute Departement trifft die Entscheide und
-Massnahmen, die durch das vorliegende Gesetz nicht ausdrücklich einer
-anderen Behörde übertragen wurden.
-2
-
-Art. 18
-
-Änderung und Aufhebung des bisherigen Rechts
-
-Das Ausführungsgesetz des Bundesgesetzes über die Hilfe an Opfer vonStraftaten vom 11. November 1992 wird aufgehoben.
-1
-
-Das Reglement über die kantonale Kommission für die Hilfe an Opfer vonStraftaten vom 12. April 1995 wird aufgehoben.
-2
-
-3
-
-Die Walliser Strafprozessordnung vom 22. Februar 1962 wird abgeändert.
-
-Art. 19
-1
-
-Das bisherige Recht gilt für:
-
-a)
-
-b)
-6
-
-Übergangsrecht
-
-Ansprüche auf Entschädigung oder Genugtuung für Straftaten, die
-vor Inkrafttreten des OHG vom 23. März 2007 und des vorliegenden
-Gesetzes verübt worden sind; für Ansprüche auf Entschädigung oder
-Genugtuung für Straftaten, die weniger als zwei Jahre vor dem Inkrafttreten dieser Gesetze verübt worden sind, gelten die Fristen gemäss Artikel 10 des vorliegenden Gesetzes und Artikel 25 OHG;
-Gesuche um Kostenbeiträge, die vor dem Inkrafttreten des vorliegenden Gesetzes und des OHG vom 23. März 2007 eingereicht wurden.
-
-312.5
-Art. 20
-
-Referendum und Inkrafttreten
-
-Da es sich um die Anwendung eines Bundesgesetzes handelt, ist das vorliegende Gesetz nicht der Volksabstimmung unterstellt.
-1
-
-2
-
-Der Staatsrat bestimmt das Inkrafttreten.
-
-7
-
-312.5
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.04.2008
-
-8
-
-Inkrafttreten
-01.01.2009
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 26/2008
-
-312.5
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-10.04.2008
-
-Inkrafttreten
-01.01.2009
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 26/2008
-
-9
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.04.2008 | 01.01.2009 | Erstfassung | BO/Abl. 26/2008 |
+| Erlasstitel | 11.05.2023 | 01.01.2024 | geändert | RO/AGS 2023-103 |
+| Art. 6 Abs. 1, d) | 11.05.2023 | 01.01.2024 | geändert | RO/AGS 2023-103 |
+| Art. 16 Abs. 1 | 11.05.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-103 |
