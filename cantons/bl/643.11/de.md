@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/3746/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/3834/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über das Gymnasium (Maturitätsschule und Fachmittelschule) \*
 
-Vom 13.05.2003 (Stand 01.01.2022)
+Vom 13.05.2003 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 88 Bst. f des Bildungsgesetzes vom 6. Juni 2002[^2], \*
 
 beschliesst:
 
@@ -130,7 +130,7 @@ beschliesst:
 
 <sup>1</sup> Die Hauptabteilung Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) koordiniert die Klassenbildung der Gymnasien und genehmigt deren Klassenbildungspläne. \*
 
-<sup>2</sup> Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 2008[^2], des Vertrags über das Regionale Gymnasium Laufental-Thierstein vom 27. November 2001[^3] und des Vertrags über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien vom 2. Juni 1998[^4]. \*
+<sup>2</sup> Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 2008[^3], des Vertrags über das Regionale Gymnasium Laufental-Thierstein vom 27. November 2001[^4] und des Vertrags über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien vom 2. Juni 1998[^5]. \*
 
 - a. \* …
 - b. \* …
@@ -240,7 +240,8 @@ beschliesst:
 - i. das Vorgehen in Konfliktfällen;
 - j. den Einsatz der finanziellen Mittel;
 - k. \* die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter;
-- l. \* das Medienkonzept.
+- l. \* das Medienkonzept;
+- m. \* das Konzept zur Begabungs- und Begabtenförderung.
 
 ## 3.2 Interne Evaluation
 
@@ -561,13 +562,13 @@ beschliesst:
 
 <sup>1</sup> Mit dieser Verordnung werden aufgehoben:
 
-- a. Schulordnung für die Gymnasien vom 19. März 1985[^5];
-- b. Reglement über die Bildung von Klassen und Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien) vom 20. August 2002[^6];
-- c. Verordnung über die Typenverteilung an den Gymnasien vom 5. Januar 1988[^7].
+- a. Schulordnung für die Gymnasien vom 19. März 1985[^6];
+- b. Reglement über die Bildung von Klassen und Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien) vom 20. August 2002[^7];
+- c. Verordnung über die Typenverteilung an den Gymnasien vom 5. Januar 1988[^8].
 
 ###### § 44a \* Übergangsbestimmung zur Änderung vom 17. Mai 2010
 
-<sup>1</sup> Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 2004[^8].
+<sup>1</sup> Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 2004[^9].
 
 ###### § 44b \* Übergangsbestimmungen zur Änderung vom 29. Juni 2021
 
@@ -701,6 +702,9 @@ GS 34.0985
 | 14.12.2021 | 01.01.2022 | § 9 Abs. 1 | geändert | GS 2021.118 |
 | 14.12.2021 | 01.01.2022 | § 10 Abs. 4 | geändert | GS 2021.118 |
 | 14.12.2021 | 01.01.2022 | § 37 Abs. 1, Bst. a. | geändert | GS 2021.118 |
+| 05.12.2023 | 01.01.2024 | Ingress | geändert | GS 2023.096 |
+| 05.12.2023 | 01.01.2024 | § 14 Abs. 2, Bst. l. | geändert | GS 2023.096 |
+| 05.12.2023 | 01.01.2024 | § 14 Abs. 2, Bst. m. | eingefügt | GS 2023.096 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -708,6 +712,7 @@ GS 34.0985
 |---|---|---|---|---|
 | Erlass | 13.05.2003 | 01.08.2003 | Erstfassung | GS 34.0985 |
 | Erlasstitel | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
+| Ingress | 05.12.2023 | 01.01.2024 | geändert | GS 2023.096 |
 | § 1 | 11.05.2004 | 01.08.2004 | totalrevidiert | GS 35.145 |
 | § 1 Abs. 1, Bst. a. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 4a | 13.03.2012 | 01.08.2012 | eingefügt | GS 37.859 |
@@ -796,6 +801,8 @@ GS 34.0985
 | § 12a Abs. 5 | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 14 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.095 |
 | § 14 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.095 |
+| § 14 Abs. 2, Bst. l. | 05.12.2023 | 01.01.2024 | geändert | GS 2023.096 |
+| § 14 Abs. 2, Bst. m. | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.096 |
 | § 21 | 11.05.2004 | 01.08.2004 | totalrevidiert | GS 35.145 |
 | § 27a | 18.06.2019 | 01.08.2019 | eingefügt | GS 2019.030 |
 | § 33 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
@@ -824,10 +831,11 @@ GS 34.0985
 | § 44b | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 
 [^1]: SGS 100
-[^2]: SGS 649.2
-[^3]: SGS 643.12
-[^4]: SGS 649.212
-[^5]: GS 29.29
-[^6]: GS 34.617
-[^7]: GS 29.567
-[^8]: GS 35.145
+[^2]: SGS 640
+[^3]: SGS 649.2
+[^4]: SGS 643.12
+[^5]: SGS 649.212
+[^6]: GS 29.29
+[^7]: GS 34.617
+[^8]: GS 29.567
+[^9]: GS 35.145
