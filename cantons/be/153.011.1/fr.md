@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226439/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-du 18.05.2005 (état au 01.03.2023)
+du 18.05.2005 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le personnel
@@ -34,11 +34,11 @@ de travail du canton.
 Sauf dispositions contraires, les prescriptions concernant les agents et
 agentes publics travaillant à plein temps s’appliquent également aux agents et
 agentes publics travaillant à temps partiel.
+3
+
 Sont réservées les dispositions spéciales concernant les catégories professionnelles conformément à l’article 2, alinéa 2 LPers et de l’ordonnance du
 21 octobre 2020 sur les indemnités de frais des membres du gouvernement
 (OIG)2). *
-3
-
 4
 
 Les arrêtés adoptés par le Conseil-exécutif en vertu de l’article 2, alinéa 4 et
@@ -50,16 +50,18 @@ Art. 2
 
 Compétences
 
+2
+
 Toute compétence ressortissant ci-après aux chefs et cheffes d’office peut
 être déléguée aux fonctions dirigeantes équivalentes désignées comme telles
 par les Directions ou la Chancellerie d'Etat par voie d'ordonnance. *
-2
+
+1)
 
 RSB 153.01
 RSB 152.141
 * Tableaux des modifications à la fin du document
 05-42
-1)
 2)
 
 153.011.1
@@ -69,25 +71,23 @@ RSB 152.141
 
 S’agissant des autorités judiciaires et du Ministère public: *
 
-a
-
-toute compétence ressortissant ci-après aux Directions et à la Chancellerie d’Etat ressortit aussi à la Direction de la magistrature pour son domaine propre, à la Cour suprême, au Tribunal administratif, aux autorités
-de justice administrative indépendantes de l’administration et au Parquet
-général, sous réserve d’une disposition attribuant la compétence exclusivement à la Direction de la magistrature;
-b
-toute compétence ressortissant ci-après aux chefs et cheffes d’office ressortit aussi aux fonctions dirigeantes équivalentes des autorités judiciaires
-et du Ministère public désignées comme telles par la Direction de la magistrature par voie de règlement.
+a * toute compétence ressortissant ci-après aux Directions et à la Chancellerie d’Etat ressortit aussi à la Direction administrative de la magistrature
+pour son domaine propre, à la Cour suprême, au Tribunal administratif,
+aux autorités de justice administrative indépendantes de l’administration
+et au Parquet général, sous réserve d’une disposition attribuant la compétence exclusivement à la Direction administrative de la magistrature;
+b * toute compétence ressortissant ci-après aux chefs et cheffes d’office ressortit aussi aux fonctions dirigeantes équivalentes des autorités judiciaires
+et du Ministère public désignées comme telles par la Direction administrative de la magistrature par voie de règlement.
 4
 S’agissant de l’Université: toute compétence ressortissant ci-après aux Directions et à la Chancellerie d'Etat ressortit aussi à la Direction de l’Université.
 Toute compétence ressortissant ci-après aux chefs et cheffes d’office ressortit
 aussi aux fonctions dirigeantes équivalentes de l’Université désignées comme
 telles par sa direction par voie de règlement.
+5
+
 S’agissant de la Haute école spécialisée bernoise: toute compétence ressortissant ci-après aux Directions ou à la Chancellerie d'Etat ressortit aussi au recteur ou à la rectrice. Toute compétence ressortissant ci-après aux chefs et
 cheffes d’office ressortit aussi aux fonctions dirigeantes équivalentes de la
 Haute école spécialisée bernoise désignées comme telles par le recteur ou la
 rectrice par voie de règlement.
-5
-
 6
 
 S’agissant de la Haute Ecole Pédagogique: toute compétence ressortissant
@@ -96,11 +96,11 @@ ci-après aux Directions ou à la Chancellerie d'Etat ressortit aussi au recteur
 d’office ressortit aussi aux fonctions dirigeantes équivalentes de la Haute Ecole
 Pédagogique désignées comme telles par le recteur ou la rectrice par voie de
 règlement.
+7
+
 Toute compétence ressortissant ci-après aux Directions, à la Chancellerie
 d’Etat ou aux chefs et cheffes d’office ressortit aussi au délégué ou à la déléguée à la protection des données, au chef ou à la cheffe du Contrôle des finances ainsi qu’au secrétaire général ou à la secrétaire générale du Grand
 Conseil. *
-7
-
 Art. 3
 Egalité entre femmes et hommes
 1
@@ -111,40 +111,40 @@ hommes vise en particulier la répartition équilibrée des sexes à tous les é
 
 153.011.1
 
+2
+
 L’encouragement de la réalisation de l’égalité de fait entre femmes et
 hommes est une tâche de direction qui fait partie intégrante des travaux relatifs
 au personnel.
-2
-
 Art. 4
 Personnes handicapées *
 1
 Le Conseil-exécutif définit les principes de l’emploi et de l’intégration de personnes handicapées.
 2
 
-Il propose, en même temps que le budget, un crédit pour l’emploi et l'intégra tion de ces personnes. *
+Il propose, en même temps que le budget, un crédit pour l’emploi et l'intégration de ces personnes. *
 Art. 5
 Harcèlement sexuel ou moral *
 1
 Les Directions et la Chancellerie d’Etat protègent la dignité des femmes et
 des hommes sur les lieux de travail, ont une action préventive et prennent les
 mesures nécessaires de défense contre le harcèlement sexuel et le harcèlement moral. *
+2
+
 Est considéré comme harcèlement sexuel tout comportement à connotation
 sexuelle qui va à l’encontre de la volonté d'une personne et qui la dégrade en
 vertu du sexe auquel elle appartient.
-2
-
 2a
 
 Est considéré comme harcèlement moral tout comportement inapproprié qui
-s’exerce de façon systématique sur une longue durée dans le but de tourmen ter, d’humilier, d’exclure ou de porter atteinte à la dignité d’une personne ou
+s’exerce de façon systématique sur une longue durée dans le but de tourmenter, d’humilier, d’exclure ou de porter atteinte à la dignité d’une personne ou
 d’un groupe de personnes. *
+3
+
 L’Office du personnel désigne un service d’assistance externe qui se tient à la
 disposition de tous les agents et agentes de l’administration cantonale pour les
 conseiller et les assister en cas de harcèlement sexuel ou de harcèlement moral au poste de travail. Le bilinguisme est assuré. Les deux sexes sont représentés parmi les membres du service d’assistance externe. En cas de harcèlement moral, le Service de consultation de l’Office du personnel (SCPers) se
 tient également à disposition pour fournir conseils et assistance. *
-3
-
 4–7
 
 …*
@@ -159,18 +159,18 @@ des personnes non autorisées et contre la communication illicite à des tiers.
 
 4
 
-Les agents et agentes peuvent demander le blocage des données les concernant conformément aux prescriptions de la loi du 19 février 1986 sur la protection des données (LCPD)1). *
 2
 
+Les agents et agentes peuvent demander le blocage des données les concernant conformément aux prescriptions de la loi du 19 février 1986 sur la protection des données (LCPD)3). *
 3
 
 Les données relatives au personnel seront détruites cinq ans après la fin des
 rapports de travail. Les données qui ne sont pas particulièrement dignes de
 protection peuvent être conservées durant une période plus longue dans l’intérêt des personnes concernées.
-Les délais de conservation et les prescriptions sur l’archivage figurant dans
-une réglementation spéciale sont réservés.
 4
 
+Les délais de conservation et les prescriptions sur l’archivage figurant dans
+une réglementation spéciale sont réservés.
 Art. 6a *
 Traitement de données personnelles
 1
@@ -199,12 +199,13 @@ Les agents et agentes travaillent en principe dans les locaux de service.
 
 Au surplus, les Directions, la Chancellerie d'Etat ou les unités administratives
 par elles habilitées définissent le lieu de travail selon les besoins.
+3
+
 L’Office du personnel édicte des directives sur le travail à domicile et le travail
 mobile. Dans le cadre de ces directives, les agents et agentes concernés et
 leurs supérieurs hiérarchiques fixent ensemble le détail des prestations à fournir indépendamment du lieu de travail. *
-3
 
-1)
+3)
 
 RSB 152.04
 
@@ -244,10 +245,10 @@ Invitations
 1
 Les agents et agentes déclinent toute invitation susceptible de restreindre leur
 indépendance et leur liberté d’action. Sauf autorisation écrite de leurs supérieurs, ils refusent les invitations à l’étranger.
-Les agents et agentes participant à un processus d’achat ou de décision ont
-également l’interdiction d’accepter une invitation
 2
 
+Les agents et agentes participant à un processus d’achat ou de décision ont
+également l’interdiction d’accepter une invitation
 a
 
 si l’invitation provient
@@ -290,17 +291,17 @@ Art. 10
 But et contenu
 1
 L’état des postes sert au pilotage et à la surveillance des charges et des effectifs de personnel.
-Il indique en particulier la fonction, la classe de traitement et le degré d’occupation de chaque poste.
 2
 
+Il indique en particulier la fonction, la classe de traitement et le degré d’occupation de chaque poste.
 3
 
 Il est établi et géré selon les consignes du Conseil-exécutif et de la Direction
-de la magistrature. *
-Pour autant qu'aucun poste ne soit prévu à l'état des postes, les services
-compétents de la Direction de l'instruction publique et de la culture et de la Direction de l'intérieur et de la justice administrent les postes suivants, dans la li mite des ressources autorisées en vertu de la législation spéciale: *
+administrative de la magistrature. *
 4
 
+Pour autant qu'aucun poste ne soit prévu à l'état des postes, les services
+compétents de la Direction de l'instruction publique et de la culture et de la Direction de l'intérieur et de la justice administrent les postes suivants, dans la limite des ressources autorisées en vertu de la législation spéciale: *
 a * les postes dans les institutions cantonales (comportant ou non un établissement de la scolarité obligatoire) qui fournissent des prestations particulières d’encouragement et de protection destinées aux enfants, tant ambulatoires que résidentielles,
 b * les postes dans les écoles du degré secondaire II,
 c * les postes dans les écoles supérieures.
@@ -317,30 +318,33 @@ temps (effectif maximal) de chaque Direction et de la Chancellerie d'État dans
 le budget. *
 2
 
-La Direction de la magistrature arrête le nombre maximal de postes à plein
-temps des autorités judiciaires et du Ministère public. *
-Le Bureau du Grand Conseil arrête le nombre maximal de postes à plein
-temps des Services parlementaires. *
+La Direction administrative de la magistrature arrête le nombre maximal de
+postes à plein temps des autorités judiciaires et du Ministère public. *
 2a
 
+Le Bureau du Grand Conseil arrête le nombre maximal de postes à plein
+temps des Services parlementaires. *
 2b
 
 Le délégué ou la déléguée à la protection des données arrête le nombre
 maximal de postes à plein temps du Bureau cantonal pour la surveillance de la
 protection des données. *
-Le chef ou la cheffe du Contrôle des finances arrête le nombre maximal de
-postes à plein temps du Contrôle des finances. *
 2c
 
+Le chef ou la cheffe du Contrôle des finances arrête le nombre maximal de
+postes à plein temps du Contrôle des finances. *
 3
 
 En plus de l’effectif maximal, des postes supplémentaires ne peuvent être
 créés, dans le cadre des soldes des groupes de produits, que pour une durée
-déterminée de cinq ans au maximum, pour autant que le membre du Conseilexécutif concerné, le chancelier ou la chancelière, la Direction de la magistrature, le secrétaire général ou la secrétaire générale du Grand Conseil, le délégué ou la déléguée à la protection des données, ou le chef ou la cheffe du
-Contrôle des finances l'approuve. Le Conseil-exécutif peut restreindre la création de postes à durée déterminée pour autant qu’elle ne concerne pas la Direction de la magistrature. *
-L’Office du personnel vérifie le classement des nouveaux postes créés. L’article 196 est réservé. *
+déterminée de cinq ans au maximum, pour autant que le membre du Conseilexécutif concerné, le chancelier ou la chancelière, la Direction administrative
+de la magistrature, le secrétaire général ou la secrétaire générale du Grand
+Conseil, le délégué ou la déléguée à la protection des données, ou le chef ou
+la cheffe du Contrôle des finances l'approuve. Le Conseil-exécutif peut restreindre la création de postes à durée déterminée pour autant qu’elle ne
+concerne pas la Direction administrative de la magistrature. *
 4
 
+L’Office du personnel vérifie le classement des nouveaux postes créés. L’article 196 est réservé. *
 5
 
 …*
@@ -348,8 +352,8 @@ L’Office du personnel vérifie le classement des nouveaux postes créés. L’
 Art. 12
 Gestion des postes
 1
-Les Directions, la Chancellerie d’Etat, la Direction de la magistrature ou les
-unités administratives par elles habilitées gèrent leur état des postes sur le système informatique du personnel. *
+Les Directions, la Chancellerie d’Etat, la Direction administrative de la magistrature ou les unités administratives par elles habilitées gèrent leur état des
+postes sur le système informatique du personnel. *
 2
 
 …*
@@ -381,11 +385,11 @@ droit public pour une durée indéterminée. L’article 18, alinéa 1 est rése
 
 La période probatoire dure six mois au plus. Si aucune résiliation des rapports
 de travail n’intervient durant la période probatoire, ces rapports deviennent définitifs.
+4
+
 Si la période probatoire est écourtée en raison d’une absence au poste de
 travail, l’autorité d'engagement peut la prolonger en conséquence de deux
 mois au plus. *
-4
-
 5
 
 …*
@@ -403,10 +407,11 @@ b
 des Directions et de la Chancellerie d’Etat pour tous les autres postes relevant de leur domaine de compétence, à moins qu’elles n'aient délégué
 cette compétence par voie d’ordonnance à des unités administratives qui
 leur sont subordonnées;
-c * de la Direction de la magistrature, de la Cour suprême, du Tribunal administratif, des autres autorités de justice administrative indépendantes de
-l’administration et du Parquet général pour leur personnel et pour le personnel des autorités judiciaires et ministères publics placés sous leur surveillance respective, pour autant que cela ne concerne pas des membres
-d’autorités. La délégation de compétence de l’article 19, alinéas 2a, 3 et 4
-LPers est réservée.
+c * de la Direction administrative de la magistrature, de la Cour suprême, du
+Tribunal administratif, des autres autorités de justice administrative indépendantes de l’administration et du Parquet général pour leur personnel
+et pour le personnel des autorités judiciaires et ministères publics placés
+sous leur surveillance respective, pour autant que cela ne concerne pas
+des membres d’autorités. La délégation de compétence de l’article 19, alinéas 2a, 3 et 4 LPers est réservée.
 d* …
 2
 S’agissant de l’Université, de la Haute école spécialisée bernoise et de la
@@ -456,18 +461,19 @@ Art. 16
 Fin des rapports de travail par voie de résiliation
 1
 La résiliation des rapports de travail par l'employé ou l'employée intervient par
-écrit et doit être remise à l’autorité d'engagement ou à l’unité administrative désignée par celle-ci (art. 24 et 26 LPers 1)). La résiliation des rapports de travail
+écrit et doit être remise à l’autorité d'engagement ou à l’unité administrative désignée par celle-ci (art. 24 et 26 LPers4)). La résiliation des rapports de travail
 est remise aux Directions ou à la Chancellerie d’Etat lorsque l’autorité d'engagement est le Conseil-exécutif. *
 2
 
 L’autorité d'engagement résilie les rapports de travail par voie de décision
 après avoir accordé à la personne concernée le droit d’être entendue (art. 25 et
 26 LPers). Si l'autorité d'engagement est le Conseil-exécutif, le droit d'être entendu est accordé par les Directions et la Chancellerie d'Etat. *
-L’autorité d'engagement ou l’unité administrative désignée par celle-ci informe
-l’Office du personnel de la fin des rapports de travail. *
 3
 
-1)
+L’autorité d'engagement ou l’unité administrative désignée par celle-ci informe
+l’Office du personnel de la fin des rapports de travail. *
+
+4)
 
 RSB 153.01
 
@@ -490,11 +496,11 @@ parties peuvent en outre convenir d’une période probatoire. *
 2
 
 Les rapports de travail à durée déterminée prennent fin à l’expiration de la durée convenue. *
+2a
+
 Ils peuvent être résiliés conformément aux articles 24 à 26 LPers ou conformément à l’article 27a LPers. Si une période probatoire a été convenue, les
 rapports de travail peuvent en outre être résiliés conformément à l’article 22,
 alinéa 2 LPers. *
-2a
-
 3
 
 Le service compétent pour l’engagement informe l’Office du personnel de la
@@ -529,12 +535,12 @@ réservés. *
 
 153.011.1
 
+2
+
 Les membres d’autorité qui souhaitent démissionner au cours de leur période
 de fonction remettent leur démission à l’autorité de nomination en respectant
 un préavis de trois mois. L’autorité de nomination décide de l’acceptation de la
 démission. *
-2
-
 3
 
 La démission n’est autorisée que pour la fin d’un mois.
@@ -585,10 +591,10 @@ d'entrée en fonction au nouveau poste.
 
 12
 
-Les Directions et la Chancellerie d'Etat décident des indemnisations prévues
-à l’alinéa 1, après avoir reçu le corapport de l’Office du personnel.
 3
 
+Les Directions et la Chancellerie d'Etat décident des indemnisations prévues
+à l’alinéa 1, après avoir reçu le corapport de l’Office du personnel.
 Art. 28
 Trajet
 1
@@ -613,8 +619,9 @@ Art. 30
 Revenus perçus au titre d’une autre activité professionnelle
 1
 L’agent ou l’agente qui a été libérée de ses fonctions peut exercer une nouvelle activité professionnelle avant la fin de la période de libération de ses fonctions.
-Les revenus perçus au titre d’une autre activité professionnelle exercée pendant la période de libération des fonctions sont pris en compte. *
 2
+
+Les revenus perçus au titre d’une autre activité professionnelle exercée pendant la période de libération des fonctions sont pris en compte. *
 
 3.6 Résiliation des rapports de travail d’un commun accord *
 3.6.1 Résiliation des rapports de travail conformément à l’article 27a de
@@ -628,10 +635,10 @@ concernée de résilier les rapports de travail (art. 27a LPers) lorsqu’une co
 
 153.011.1
 
-Avant la conclusion d’une convention de départ, elle remet au service compétent un compte-rendu des circonstances de la résiliation des rapports de travail
-d’un commun accord, accompagné de la demande d’approbation.
 2
 
+Avant la conclusion d’une convention de départ, elle remet au service compétent un compte-rendu des circonstances de la résiliation des rapports de travail
+d’un commun accord, accompagné de la demande d’approbation.
 3
 
 Sont compétents pour conclure la convention de départ:
@@ -642,15 +649,15 @@ postes de cadres des Directions et de la Chancellerie d’Etat prévus dans
 les ordonnances d’organisation et pour les postes désignés dans la législation spéciale,
 b
 les Directions et la Chancellerie d’Etat, d’entente avec l’Office du personnel, pour tous les autres postes relevant de leur domaine de compétences, sous réserve de la lettre d,
-c
-la Direction de la magistrature, la Cour suprême, le tribunal administratif,
-les autres autorités de justice administrative indépendantes de l’administration et le Ministère public pour leur domaine propre, après audition de
-l’Office du personnel, et
+c * la Direction administrative de la magistrature, la Cour suprême, le tribunal
+administratif, les autres autorités de justice administrative indépendantes
+de l’administration et le Ministère public pour leur domaine propre, après
+audition de l’Office du personnel, et
 d * la Direction des finances, d’entente avec la Direction de l’intérieur et de la
 justice, pour tous les postes visés à la lettre b qui relèvent du domaine de
 compétences de la Direction des finances.
 4
-L’Office du personnel ou la Direction de l’intérieur et de la justice sont associés dès qu’une résiliation des rapports de travail d’un commun accord se pro file. *
+L’Office du personnel ou la Direction de l’intérieur et de la justice sont associés dès qu’une résiliation des rapports de travail d’un commun accord se profile. *
 Art. 30b * Contenu
 1
 La convention de départ règle en particulier
@@ -697,13 +704,13 @@ Versement du traitement
 1
 Un treizième du traitement annuel est versé mensuellement. La treizième part
 est versée en deux fois, en juin et en décembre, à titre de 13 e mois de traitement.
-Le 13e mois de traitement est calculé sur la base du traitement versé pendant
-la période déterminante pour le calcul, sans tenir compte des allocations éventuelles.
 2
 
+Le 13e mois de traitement est calculé sur la base du traitement versé pendant
+la période déterminante pour le calcul, sans tenir compte des allocations éventuelles.
 3
 
-Dès le début et à la fin des rapports de travail, le 13 e mois de traitement est
+Dès le début et à la fin des rapports de travail, le 13e mois de traitement est
 versé au prorata de la durée de l'engagement pendant l'année considérée. *
 Art. 33
 Traitement de base, échelons de traitement, échelons de départ *
@@ -715,10 +722,10 @@ la loi sur le personnel.
 
 153.011.1
 
-Chaque classe de traitement se compose du traitement de base de 100 pour
-cent et de 80 échelons de traitement. Au sein d'une classe de traitement, l'évolution par rapport au traitement de base est échelonnée de la manière suivante: *
 2
 
+Chaque classe de traitement se compose du traitement de base de 100 pour
+cent et de 80 échelons de traitement. Au sein d'une classe de traitement, l'évolution par rapport au traitement de base est échelonnée de la manière suivante: *
 a * 20 échelons de 1,0 pour cent chacun,
 b * 40 échelons de 0,75 pour cent chacun,
 c * 20 échelons de 0,5 pour cent chacun.
@@ -749,7 +756,7 @@ La Description des fonctions-types (DFT) définit les fonctions figurant à l’
 2
 
 L’Office du personnel édicte la DFT en collaboration avec les Directions, la
-Chancellerie d’Etat et la Direction de la magistrature, et l’actualise si nécessaire. *
+Chancellerie d’Etat et la Direction administrative de la magistrature, et l’actualise si nécessaire. *
 Art. 36
 Suppléance d’une durée indéterminée
 1
@@ -760,11 +767,11 @@ poste plus élevé dans la hiérarchie qui n’entrent pas dans le domaine d’a
 
 16
 
+2
+
 Les suppléances peuvent être indemnisées par l’octroi d’une classe de traitement supplémentaire par rapport à la fonction de base. Lorsque la suppléance
 concerne un poste affecté à une classe seulement au-dessus de celle du suppléant ou de la suppléante, un à six échelons de traitement supplémentaires
 peuvent être accordés à ce dernier ou à cette dernière.
-2
-
 3
 
 Lors de l’extinction du rapport de suppléance, les classes ou échelons de traitement supplémentaires qui ont été octroyés sont annulés.
@@ -792,12 +799,11 @@ L'alinéa 1a est réservé. *
 Si l'engagement relève du Conseil-exécutif, la Direction des finances doit
 être entendue en cas d'écart par rapport aux valeurs définies à l'annexe 2, et il
 n'est pas nécessaire d'obtenir l'accord de l'Office du personnel. *
-Le traitement de départ des fonctions suivantes est fixé par la Direction de la
-magistrature en vertu des principes fixés aux articles 39, 40 et 40a. En cas
-d’écart par rapport aux valeurs déterminées à l’annexe 2, l’Office du personnel
-doit être entendu: *
 2
 
+Le traitement de départ des fonctions suivantes est fixé par la Direction administrative de la magistrature en vertu des principes fixés aux articles 39, 40 et
+40a. En cas d’écart par rapport aux valeurs déterminées à l’annexe 2, l’Office
+du personnel doit être entendu: *
 a * membres à titre principal de la Cour suprême et du Tribunal administratif,
 b * procureur général ou procureure générale et ses suppléants et suppléantes,
 c * juges à titre principal de la Commission des recours en matière fiscale,
@@ -818,10 +824,10 @@ déterminées à l’annexe 2, l’accord de l’Office du personnel est nécess
 
 Le traitement de départ du délégué ou de la déléguée à la protection des données est fixé par la Direction de l’intérieur et de la justice, après consultation de
 la présidence de la Commission de gestion, en vertu des principes fixés aux articles 39, 40 et 40a. En cas d’écart par rapport aux valeurs déterminées à l’annexe 2, l’accord de l’Office du personnel est nécessaire. *
-La fixation du traitement de départ des collaborateurs et des collaboratrices
-de l’Université, de la Haute école spécialisée bernoise et de la Haute école pédagogique relève de la législation spéciale. *
 5
 
+La fixation du traitement de départ des collaborateurs et des collaboratrices
+de l’Université, de la Haute école spécialisée bernoise et de la Haute école pédagogique relève de la législation spéciale. *
 6
 
 Le traitement de départ du personnel de nettoyage au sens de l’article 49 est
@@ -833,10 +839,10 @@ Traitement de départ
 Le traitement de départ correspond au traitement de base de la classe de traitement prévue dans l’état des postes si les exigences fondamentales du poste
 sont satisfaites et si aucun échelon de traitement supplémentaire n’est accordé
 conformément à l’article 40.
-Le Conseil-exécutif peut fixer un échelon de départ comme traitement de départ pour des fonctions déterminées, lorsque le traitement de base est sensiblement plus élevé que les traitements initiaux de postes comparables dans les
-secteurs public et privé. *
 2
 
+Le Conseil-exécutif peut fixer un échelon de départ comme traitement de départ pour des fonctions déterminées, lorsque le traitement de base est sensiblement plus élevé que les traitements initiaux de postes comparables dans les
+secteurs public et privé. *
 3
 
 …*
@@ -846,13 +852,16 @@ Echelons de traitements accordés au personnel à l'engagement
 1
 L’échelon de traitement attribué au personnel à l'engagement est déterminé
 en tenant compte de l’expérience et des capacités utiles à l’exercice de la fonction.
+2
+
 L'attribution d'échelons de traitement au personnel à l'engagement doit tenir
 compte du nombre d'échelons dont bénéficient les agents et agentes qui occupent des fonctions comparables et présentent des caractéristiques professionnelles et personnelles semblables.
-2
 
 153.011.1
 
 18
+
+3
 
 Une année complète d'expérience professionnelle peut donner lieu à l’attribution de quatre échelons de traitement au maximum. Le degré d’occupation des
 postes antérieurement occupés, la comparabilité de l’ancienne activité avec le
@@ -861,24 +870,22 @@ considération. L'expérience professionnelle acquise antérieurement à des
 postes occupés à au moins 50 pour cent est entièrement prise en compte
 comme si le degré d'occupation avait été de 100 pour cent. L’octroi d’échelons
 de traitement supplémentaires nécessite l’accord de l’Office du personnel. *
-3
-
 4
 
 L’exercice d’activités extraprofessionnelles telles qu'une charge publique peut
 donner lieu à l’attribution d’un échelon de traitement par année complète. Un
-échelon de traitement est attribué par année entière d'exercice d'activités édu catives. *
-L’octroi d’échelons de traitements ne peut intervenir qu’une seule fois par année considérée.
+échelon de traitement est attribué par année entière d'exercice d'activités éducatives. *
 5
 
+L’octroi d’échelons de traitements ne peut intervenir qu’une seule fois par année considérée.
 6
 
 Les périodes de formation et de perfectionnement, ainsi que les stages correspondants qui sont nécessaires à l’exercice de la fonction ne sont pas pris en
 compte.
-En cas de changement de poste au sein de l’administration cantonale, le traitement de départ peut être fixé selon les principes des alinéas 1 à 6. Les changements de postes qui sont nécessaires pour des raisons d’organisation ne
-donnent pas droit à l'octroi d'échelons de traitement supplémentaires.
 7
 
+En cas de changement de poste au sein de l’administration cantonale, le traitement de départ peut être fixé selon les principes des alinéas 1 à 6. Les changements de postes qui sont nécessaires pour des raisons d’organisation ne
+donnent pas droit à l'octroi d'échelons de traitement supplémentaires.
 Art. 40a * Traitement de départ dans un échelon de départ
 1
 Des échelons de départ sont applicables pour les agentes et les agents qui
@@ -888,14 +895,14 @@ initiale ou après trois ans d'expérience professionnelle au plus. *
 
 Pour les postes qui ne nécessitent aucune formation professionnelle ou qui
 requièrent un apprentissage accéléré ou une formation élémentaire de moins
-de trois ans, le traitement de départ est fixé au 6 e échelon de départ de la
+de trois ans, le traitement de départ est fixé au 6e échelon de départ de la
 classe de traitement correspondante. Il ne peut pas être inférieur au traitement
 de base de la classe de traitement 1.
+3
+
 Pour les postes qui nécessitent une formation professionnelle commerciale,
 artisanale ou technique de trois ou quatre ans, le traitement de départ est fixé
 au 6e échelon de la classe de traitement correspondante.
-3
-
 4
 
 Pour les postes qui nécessitent une formation initiale dans une école supérieure spécialisée, le traitement de départ est fixé comme suit:
@@ -950,23 +957,23 @@ Traitement de base
 6
 
 L'expérience professionnelle utile à l'exercice de la fonction est prise en
-compte à partir du traitement de départ correspondant, conformément aux prin cipes énoncés à l'article 40. L'article 41 est réservé. *
+compte à partir du traitement de départ correspondant, conformément aux principes énoncés à l'article 40. L'article 41 est réservé. *
+7
+
 Pour tous les postes affectés à la classe de traitement 24 ou à une classe de
 traitement supérieure, ainsi que pour tous les postes impliquant une responsabilité directe dans la conduite de personnel, le traitement de départ correspond
 au minimum au traitement de base de la classe de traitement correspondante.
-7
-
 Art. 41
 Affectation provisoire à un échelon de traitement inférieur
 1
 Si toutes les conditions requises pour l’exercice de la fonction ne sont pas
 remplies, l’agent ou l’agente peut être provisoirement affectée à un échelon inférieur à celui que pourrait lui conférer son expérience.
 2
+3
 
 Le nombre d’échelons déduits est fixé dans le contrat de travail. *
 
 Tous les échelons sont restitués dès que les conditions requises pour l’exercice de la fonction sont remplies.
-3
 
 153.011.1
 
@@ -977,41 +984,41 @@ Art. 42
 Affectation à une classe de traitement supérieure
 1
 Si les exigences et les charges d’un poste ont nettement augmenté, celui-ci
-est affecté à une classe de traitement supérieure sur proposition de la Direction, de la Chancellerie d’Etat ou de la Direction de la magistrature, d’entente
-avec l’Office du personnel. La commission d’évaluation n’est pas impliquée,
-sous réserve de l’article 196. *
+est affecté à une classe de traitement supérieure sur proposition de la Direction, de la Chancellerie d’Etat ou de la Direction administrative de la magistrature, d’entente avec l’Office du personnel. La commission d’évaluation n’est
+pas impliquée, sous réserve de l’article 196. *
 2
 
 L’échelon de traitement est déterminé conformément aux principes fixés à
 l’article 40.
+3
+
 Si un nouveau poste affecté à une classe de traitement supérieure est occupé
 seulement à titre temporaire, le retour au poste antérieur affecté à une classe
 inférieure entraîne au maximum l’annulation de la hausse de traitement induite
 par le changement de classe.
-3
-
 Art. 43
 Affectation à une classe de traitement inférieure
 1
 Si les exigences et les charges d’un poste ont nettement diminué, celui-ci est
 affecté à une classe de traitement inférieure sur proposition de la Direction, de
-la Chancellerie d’Etat ou de la Direction de la magistrature, d’entente avec l’Office du personnel et après avoir entendu la personne concernée. La commission d’évaluation n’est pas impliquée, sous réserve de l’article 196. *
+la Chancellerie d’Etat ou de la Direction administrative de la magistrature, d’entente avec l’Office du personnel et après avoir entendu la personne concernée.
+La commission d’évaluation n’est pas impliquée, sous réserve de l’article 196. *
 2
 
 L’échelon de traitement est déterminé conformément aux principes fixés à
 l’article 40.
+3
+
 Si l’entrée en fonction à un poste affecté à une classe de traitement inférieure
 s’accompagne d’une perte de traitement nominale, il y a lieu de résilier les anciens rapports de travail dans les délais fixés à l’article 25 LPers. De nouveaux
 rapports de travail doivent être créés pour l’entrée en fonction au poste affecté
 à une classe inférieure. Les années de service accomplies sont prises en
 compte.
-3
-
 4
 
-En cas de résiliation conformément à l’alinéa 3, l’ordonnance sur le placement du personnel (OPlac)1) est applicable.
+En cas de résiliation conformément à l’alinéa 3, l’ordonnance sur le placement du personnel (OPlac)5) est applicable.
 
-1)
+5)
 
 RSB 153.011.2
 
@@ -1055,10 +1062,11 @@ bénéficient des agentes ou des agents présentant des caractéristiques profes
 La détermination des échelons de traitement ne doit pas être liée à la classe
 de traitement, au degré d’occupation, au niveau hiérarchique, au lieu de travail
 ni au sexe de la personne concernée.
-L’Office du personnel évalue périodiquement et de façon anonyme, à l’intention du Conseil-exécutif et de la Direction de la magistrature, la mise en œuvre
-de la progression individuelle des traitements. Le Conseil-exécutif et la Direction de la magistrature adoptent le cas échéant les mesures nécessaires pour
-atteindre les objectifs fixés à l’alinéa 2. *
 3
+
+L’Office du personnel évalue périodiquement et de façon anonyme, à l’intention du Conseil-exécutif et de la Direction administrative de la magistrature, la
+mise en œuvre de la progression individuelle des traitements. Le Conseil-exécutif et la Direction administrative de la magistrature adoptent le cas échéant
+les mesures nécessaires pour atteindre les objectifs fixés à l’alinéa 2. *
 
 153.011.1
 
@@ -1068,10 +1076,10 @@ Art. 46
 Exécution
 1
 Le Conseil-exécutif définit les moyens disponibles pour la progression individuelle des traitements et les répartit entre les Directions, la Chancellerie d’Etat
-et la Direction de la magistrature (art. 75 LPers). *
+et la Direction administrative de la magistrature (art. 75 LPers). *
 2
 
-Le passage à un échelon de traitement supérieur intervient au 1 er janvier de
+Le passage à un échelon de traitement supérieur intervient au 1er janvier de
 l’année suivante, dans la mesure où une évaluation systématique des performances et du comportement a pu être réalisée compte tenu de la nature et de
 la durée des rapports de travail.
 3
@@ -1117,10 +1125,10 @@ manière comparable aux traitements du reste du personnel.
 
 153.011.1
 
-Les nouveaux agents et agentes qui occupent l’une des fonctions prévues à
-l’alinéa 1 participent à la progression des traitements s’ils sont entrés au service du canton au plus tard le 1er juillet. *
 3
 
+Les nouveaux agents et agentes qui occupent l’une des fonctions prévues à
+l’alinéa 1 participent à la progression des traitements s’ils sont entrés au service du canton au plus tard le 1er juillet. *
 Art. 48 *
 
 …
@@ -1130,10 +1138,10 @@ Personnel de nettoyage
 1
 Le personnel de nettoyage est exclu de l’évaluation des performances et du
 comportement prévue à l'article 163. *
-Les traitements de cette catégorie de personnel peuvent progresser au maximum de trois échelons par an jusqu’au 45 e échelon de traitement. L’article 47,
-alinéas 2 et 3 s’applique par analogie. *
 2
 
+Les traitements de cette catégorie de personnel peuvent progresser au maximum de trois échelons par an jusqu’au 45 e échelon de traitement. L’article 47,
+alinéas 2 et 3 s’applique par analogie. *
 Art. 50
 Perfectionnement
 1
@@ -1177,10 +1185,10 @@ b * 90 pour cent du traitement la deuxième année.
 La poursuite du versement du traitement est en tout cas liée à l’existence des
 rapports de travail. Le droit de bénéficier d’indemnités journalières plus élevées
 en cas de maladie ou d’accident est réservé. *
-L’allocation familiale et l’allocation d’entretien sont exclues de la réduction du
-traitement durant la deuxième année. *
 3
 
+L’allocation familiale et l’allocation d’entretien sont exclues de la réduction du
+traitement durant la deuxième année. *
 4
 
 Les allocations de fonction cessent d’être versées lorsque l’empêchement de
@@ -1243,20 +1251,21 @@ Si des prestations de même nature, octroyées pour le même événement par
 l’institution de prévoyance concernée, par une autre assurance sociale ou par
 un tiers civilement responsable ne reviennent pas au canton, le traitement versé conformément à l’article 52 pour la même période est réduit du montant de
 ces prestations.
+2
+
 Si des prestations de même nature et concernant le même événement prévues à l’alinéa 1 sont déterminées et versées seulement a posteriori, la poursuite du versement du traitement est réduite du montant de la prestation payée
 après coup pour la même période, et la personne concernée est tenue de rembourser le traitement perçu en trop. Le canton peut exiger que le paiement
 opéré a posteriori lui revienne jusqu’à concurrence du montant de ce droit au
 remboursement. *
-2
-
 3
 
 La personne qui est en état d'accomplir à nouveau sans restriction ses activités antérieures ou des activités de même valeur bénéficie, le cas échéant, de
 l'intégralité des prestations des assurances sociales.
+4
+
 Si les prestations de tiers versées au canton ne constituent pas un traitement
 déterminant au sens de la législation sur l’AVS, la cotisation AVS/AI/APG/AC/
 AA calculée en trop sur celles-ci n’est pas remboursée. *
-4
 
 153.011.1
 
@@ -1273,9 +1282,12 @@ le sixième jour ouvré en cas de maladie. *
 
 Lorsque de courtes absences allant d’un à cinq jours interviennent à plusieurs
 reprises, le certificat médical peut être exigé plus tôt.
-Si une absence pour cause de maladie ou d’accident se prolonge, de nouveaux certificats médicaux doivent être fournis au minimum chaque mois. *
 3
 
+Si une absence pour cause de maladie ou d’accident se prolonge, de nouveaux certificats médicaux doivent être fournis au minimum chaque mois. *
+4
+
+Dans des cas particuliers, le Conseil-exécutif peut, par voie d'arrêté, prolonger le délai de dépôt d'un certificat médical ou dispenser la personne concernée d'en déposer un. *
 Art. 58
 Aide à la réintégration en cas d’absence de longue durée *
 1
@@ -1286,20 +1298,20 @@ question informe immédiatement l’Office du personnel par la voie de service. 
 
 L’Office du personnel peut exiger le cas échéant que la personne concernée
 se soumette à l’examen d’un médecin-conseil dans le but de clarifier la situation. *
-Si l’absence se prolonge ou s’il est incertain que la personne puisse reprendre son travail, le service désigné par l’Office du personnel engage, d’entente avec le service désigné par le chef ou la cheffe d’office, le service du per sonnel décentralisé et la personne concernée, les clarifications nécessaires et
-les mesures appropriées pour appuyer la réintégration dans le processus de
-travail. *
 3
 
+Si l’absence se prolonge ou s’il est incertain que la personne puisse reprendre son travail, le service désigné par l’Office du personnel engage, d’entente avec le service désigné par le chef ou la cheffe d’office, le service du personnel décentralisé et la personne concernée, les clarifications nécessaires et
+les mesures appropriées pour appuyer la réintégration dans le processus de
+travail. *
 4
 
 La personne concernée collabore de façon coopérative et active, dans une
 mesure raisonnablement exigible d’elle, aux efforts consentis pour la réintégrer
 dans le processus de travail, en particulier en exécutant les mesures convenues. *
-Si la personne concernée refuse de se soumettre à l’examen d’un médecinconseil ou qu’elle contrevienne à l’obligation de collaborer prescrite à l’alinéa 4,
-l’Office du personnel peut réduire le traitement qui lui est versé durant son ab sence pour cause de maladie ou d’accident ou en exiger le remboursement. *
 5
 
+Si la personne concernée refuse de se soumettre à l’examen d’un médecinconseil ou qu’elle contrevienne à l’obligation de collaborer prescrite à l’alinéa 4,
+l’Office du personnel peut réduire le traitement qui lui est versé durant son absence pour cause de maladie ou d’accident ou en exiger le remboursement. *
 Art. 59 *
 
 …
@@ -1308,25 +1320,29 @@ Art. 59 *
 
 153.011.1
 
-4.6 Versement du traitement durant le congé de maternité, de paternité
-ou d’adoption *
+4.6 Versement du traitement durant le congé de maternité, le congé de
+l'autre parent et le congé d’adoption *
 Art. 60
 Congé de maternité *
 1
 Un congé payé de maternité de 16 semaines est accordé aux agentes qui
 mettent au monde un enfant. Le traitement est versé à 100 pour cent du degré
 d’occupation moyen des cinq mois précédant le début du droit au congé. *
-Si le droit à l'allocation de maternité est prolongé pour cause d'hospitalisation
-de l'enfant nouveau-né conformément à l'article 16c de la loi fédérale du
-25 septembre 1952 sur les allocations pour perte de gain (LAPG) 1), le droit au
-congé payé de maternité prévu à l'alinéa 1 est prolongé d'autant.
 1a
 
+Si le droit à l'allocation de maternité est prolongé pour cause d'hospitalisation
+de l'enfant nouveau-né conformément à l'article 16c de la loi fédérale du
+25 septembre 1952 sur les allocations pour perte de gain (LAPG)6), le droit au
+congé payé de maternité prévu à l'alinéa 1 est prolongé d'autant.
 *
-Le droit est aussi accordé conformément à l’alinéa 1 si l’enfant ne naît pas
-viable mais que la grossesse a duré au moins 23 semaines. *
+1b
+
+Si l'autre parent décède dans les six mois qui suivent la naissance de l'enfant, l'agente a droit à dix jours de congé payé supplémentaires. Elle peut les
+prendre d'un bloc ou en plusieurs fois dans les six mois à compter du lendemain du décès. Passé ce délai, le congé non pris est perdu sans indemnisation. *
 2
 
+Le droit est aussi accordé conformément à l’alinéa 1 si l’enfant ne naît pas
+viable mais que la grossesse a duré au moins 23 semaines. *
 3
 
 Le congé de maternité débute au plus tard le jour de la naissance et au plus
@@ -1338,7 +1354,7 @@ tôt deux semaines avant le terme prévu. Il n’est pas interrompu en cas de ma
 5
 
 En cas de reprise du travail pendant la période de congé, le congé de maternité est considéré comme perdu, pour autant qu’il n’ait pas été entièrement
-pris. *
+pris. Le droit au congé payé supplémentaire prévu à l'alinéa 1b reste acquis. *
 6
 
 …*
@@ -1348,20 +1364,8 @@ pris. *
 L’allocation de maternité prévue par la législation fédérale échoit au canton.
 En cas d’omission de la remise du formulaire correspondant, le traitement est
 réduit de l’allocation de maternité ayant échappé au canton.
-Art. 60a * Congé de paternité et congé d’adoption
-1
-Un congé payé de paternité de dix jours ouvrés est accordé aux membres du
-personnel masculins lors de la naissance de leur propre enfant.
-Le congé prévu à l'alinéa 1 est également accordé si l'enfant ne naît pas
-viable mais que la grossesse a duré au moins 23 semaines.
-1a
 
-*
-Les agents et les agentes qui adoptent un enfant ont droit à un congé payé
-de dix jours ouvrés.
-2
-
-1)
+6)
 
 RS 834.1
 
@@ -1369,15 +1373,60 @@ RS 834.1
 
 28
 
-Le congé de paternité et le congé d’adoption sont pris en un seul bloc ou de
-manière échelonnée dans les six mois qui suivent la naissance ou l’accueil autorisé d’un enfant en vue de son adoption. Le droit au congé de paternité ou au
-congé d’adoption s’éteint sans dédommagement si le congé n’est pas pris.
+Art. 60a * Congé de l'autre parent et congé d’adoption *
+1
+Un congé payé de dix jours ouvrés est accordé lors de la naissance d'un enfant à la personne qui en est *
+a * le père légal à cette date,
+b * l'autre parent légal à cette date.
+1a
+Le congé prévu à l'alinéa 1 est également accordé si l'enfant ne naît pas
+viable mais que la grossesse a duré au moins 23 semaines.
+*
+2
+
+Les agents et les agentes qui adoptent un enfant ont droit à un congé payé
+de dix jours ouvrés.
 3
 
+…*
+
+3a
+
+L'autre parent légal prend ce congé d'un bloc ou en plusieurs fois dans les
+six mois suivant la naissance. Ce délai est suspendu pendant une période de
+congé au sens de l'article 60a1. À son échéance, l'éventuel solde du congé est
+perdu sans indemnisation. *
+3b
+
+Le congé d'adoption est pris d'un bloc ou en plusieurs fois dans un délai d'un
+an après délivrance de l'autorisation d'accueillir un enfant en vue de son adoption. À l'échéance de ce délai, l'éventuel solde du congé est perdu sans indemnisation. *
 4
 
-L'allocation de paternité fédérale revient au canton. Si le formulaire correspondant n'a pas été remis, le traitement est réduit de l'allocation de paternité
-ayant échappé au canton. *
+Les allocations fédérales prévues pour l'autre parent et en cas d'adoption
+échoient au canton. Si le formulaire correspondant n'a pas été remis, le traitement est réduit de l'allocation en question ayant échappé au canton. *
+Art. 60a1 * Congé de l'autre parent en cas de décès de la mère
+1
+En cas de décès de la mère à la naissance ou dans les 14 semaines qui
+suivent, l'autre parent a droit à 14 semaines de congé payé, à prendre d'un
+bloc à partir du lendemain du décès.
+2
+
+En cas d'hospitalisation de l'enfant nouveau-né au sens de l'article 60, alinéa
+1, le congé prévu à l'alinéa 1 se prolonge d'autant.
+3
+
+En cas de reprise du travail avant la fin du congé, le solde des congés prévus
+aux alinéas 1 et 2 est perdu.
+4
+
+L'allocation fédérale prévue pour l'autre parent en cas de décès de la mère
+échoit au canton. Si le formulaire correspondant n'a pas été remis, le traitement
+est réduit du montant de l'allocation ayant échappé au canton.
+
+29
+
+153.011.1
+
 Art. 60b * Congé non payé
 1
 En cas de naissance ou d’adoption, les agents et agentes ont droit, sur requête, à un congé non payé de six mois au maximum, pour autant que le service ordinaire soit assuré.
@@ -1389,10 +1438,10 @@ adoption
 En cas de naissance ou d'adoption, les agents et agentes ont droit, sur requête, à une réduction de 20 pour cent au maximum du degré d'occupation
 dans la fonction qu'ils occupent, pour autant qu'aucun motif considérable inhérent au service ou à l'organisation ne s'y oppose. Le degré d'occupation ne doit
 pas être abaissé en dessous de 60 pour cent.
-Les agents et agentes doivent faire valoir leur droit à la réduction du degré
-d'occupation dans les douze mois suivant la naissance ou l'adoption.
 2
 
+Les agents et agentes doivent faire valoir leur droit à la réduction du degré
+d'occupation dans les douze mois suivant la naissance ou l'adoption.
 3
 
 Ils commencent à travailler avec le degré d'occupation réduit au plus tard le
@@ -1412,14 +1461,10 @@ Le personnel qui accomplit son école de recrues touche 50 pour cent du traiteme
 
 Le personnel soumis à une obligation d’entretien pendant l’école de recrues
 touche 75 pour cent du traitement ordinaire.
-Pendant leur école de recrues, les apprentis et les apprenties touchent leur
-traitement intégral.
 3
 
-29
-
-153.011.1
-
+Pendant leur école de recrues, les apprentis et les apprenties touchent leur
+traitement intégral.
 Art. 63
 
 Autres services de la formation militaire de base; service dans la
@@ -1427,6 +1472,11 @@ protection civile
 1
 Le traitement est versé intégralement pendant les autres services de la formation militaire de base et les services dans la protection civile prescrits par la
 loi.
+
+153.011.1
+
+30
+
 Art. 64
 Militaires en service long
 1
@@ -1456,19 +1506,20 @@ en cas de départ au cours de la deuxième année de service: 25 pour cent
 du traitement net versé durant les services de formation.
 3
 Le montant à restituer est compensé avec le dernier traitement.
-Le traitement net déterminant correspond au traitement incluant les éventuelles allocations pour enfant et allocations d'entretien, déduction faite des co tisations à l’AVS/AI/APG/AC et des primes de l’assurance-accidents non professionnels. Les autres déductions, notamment pour la caisse de pension, ne
-sont pas prises en considération.
 4
 
-153.011.1
-
-30
+Le traitement net déterminant correspond au traitement incluant les éventuelles allocations pour enfant et allocations d'entretien, déduction faite des cotisations à l’AVS/AI/APG/AC et des primes de l’assurance-accidents non professionnels. Les autres déductions, notamment pour la caisse de pension, ne
+sont pas prises en considération.
+5
 
 Si le départ de la personne concernée du service du canton est dans l’intérêt
 public, la Direction ou la Chancellerie d'Etat peut, d’entente avec l’Office du
 personnel, renoncer partiellement ou totalement à la restitution du traitement
 versé.
-5
+
+31
+
+153.011.1
 
 Art. 66
 Service civil
@@ -1491,10 +1542,10 @@ Service volontaire
 Les Directions et la Chancellerie d'Etat peuvent, d'entente avec l’Office du
 personnel, réduire le traitement des personnes qui accomplissent un service
 volontaire.
-Elles peuvent interdire à une personne d’accomplir un service volontaire si
-des raisons de service l’exigent.
 2
 
+Elles peuvent interdire à une personne d’accomplir un service volontaire si
+des raisons de service l’exigent.
 Art. 68
 Service actif et service d’appui
 1
@@ -1509,11 +1560,6 @@ Art. 70
 Objecteurs de conscience
 1
 Les objecteurs de conscience qui ont fait l’objet d’une condamnation pour refus d’accomplir le service militaire, le service civil ou le service dans la protection civile bénéficient d’un congé non payé pour la durée nécessaire pour accomplir un travail d’intérêt général ou purger une peine privative de liberté.
-
-31
-
-153.011.1
-
 Art. 71
 Maladie ou accident survenant pendant le service
 1
@@ -1523,7 +1569,13 @@ a
 
 tant que la personne astreinte au service touche la solde, le traitement lui
 est versé conformément à l’article 52;
+
+153.011.1
+
+32
+
 b
+
 dès que la personne astreinte au service ne touche plus de solde, le traitement est diminué des prestations qui lui sont allouées par l’assurance
 militaire.
 2
@@ -1534,10 +1586,10 @@ Remise de la carte d’avis de solde
 Au terme de chaque période de service soldé, la carte d’avis de solde est remise au service compétent de la Direction ou de la Chancellerie d’Etat dans un
 délai d’un mois. Il en va de même lorsque le service a été accompli par jours
 isolés ou en dehors de l’horaire de travail ordinaire.
-En cas d’omission de la remise de la carte d’avis de solde, le traitement est
-réduit de l’indemnité APG ayant échappé au canton.
 2
 
+En cas d’omission de la remise de la carte d’avis de solde, le traitement est
+réduit de l’indemnité APG ayant échappé au canton.
 3
 
 Les alinéas 1 et 2 s’appliquent également au personnel travaillant à temps
@@ -1547,6 +1599,10 @@ Perception de l’indemnité APG
 1
 L’allocation pour perte de gain prévue par la législation échoit au canton dans
 la mesure où elle est compensée par le traitement. La cotisation à l’assuranceaccidents versée en trop pendant la période de service n’est pas remboursée.
+2
+
+Elle revient à la personne qui encadre des activités de Jeunesse et Sport
+pendant ses vacances ou son temps libre. *
 
 4.8 Traitement du personnel en cours de formation et du personnel âgé
 de moins de 18 ans
@@ -1555,16 +1611,16 @@ Art. 74
 Le traitement du personnel en cours de formation et du personnel âgé de
 moins de 18 ans est fixé par voie d’arrêté du Conseil-exécutif.
 
-153.011.1
-
-32
-
 4.9 Prestations en nature
 Art. 75
 1
 Le Conseil-exécutif fixe par voie d'arrêté le montant des prestations en nature
 comme la nourriture et le logement ou l’utilisation d’un logement de service qui
 sont prises en compte dans le traitement.
+
+33
+
+153.011.1
 
 5. Prestations spéciales
 5.1 Allocations
@@ -1595,10 +1651,10 @@ Les parents de plus de quatre enfants donnant droit aux allocations ne reçoiven
 3
 
 Les agents et agentes travaillant à temps partiel reçoivent une allocation d’entretien proportionnelle à leur degré d’occupation (art. 86, al. 4 LPers).
-Les allocations d’entretien sont versées en douze mensualités. Leur montant
-est adapté au renchérissement (art. 86, al. 5 LPers).
 4
 
+Les allocations d’entretien sont versées en douze mensualités. Leur montant
+est adapté au renchérissement (art. 86, al. 5 LPers).
 Art. 79b * Adaptation au renchérissement
 1
 Le Conseil-exécutif adapte au renchérissement les montants de l’allocation
@@ -1608,10 +1664,6 @@ adapte les allocations familiales au renchérissement.
 
 Cette adaptation intervient à hauteur de la compensation du renchérissement
 accordée pour les traitements de base.
-
-33
-
-153.011.1
 
 5.1.2 Allocation de fonction
 Art. 80
@@ -1624,10 +1676,15 @@ mensuelle conformément aux valeurs indicatives de l’article 81, alinéa 1. *
 
 Cette allocation est fixée par la Direction concernée ou la Chancellerie d’Etat,
 d’entente avec l’Office du personnel.
-Dans des cas exceptionnels motivés, le Conseil-exécutif peut fixer des écarts
-par rapport aux valeurs indicatives. *
+
+153.011.1
+
+34
+
 3
 
+Dans des cas exceptionnels motivés, le Conseil-exécutif peut fixer des écarts
+par rapport aux valeurs indicatives. *
 4
 
 L’allocation est en règle générale limitée à trois années au maximum. Elle
@@ -1642,28 +1699,24 @@ justifient pas l’affectation à une classe de traitement supérieure.
 
 Les allocations accordées sans limitation de durée sont reconsidérées tous
 les cinq ans par la Direction concernée ou la Chancellerie d’Etat, qui décide
-d’entente avec l’Office du personnel s’il y a lieu de les prolonger ou de les sup primer. *
+d’entente avec l’Office du personnel s’il y a lieu de les prolonger ou de les supprimer. *
+4c
+
 Les allocations octroyées pour une durée limitée ou illimitée doivent être
 adaptées ou supprimées lorsque les conditions de leur attribution ont changé
 ou disparu. *
-4c
-
 4d
 
 Les allocations versées aux agents et agentes des classes de traitement 27
 à 30 doivent être limitées à une année au maximum. Dans des cas exceptionnels motivés, elles peuvent être prolongées pour une durée déterminée, d’entente avec l’Office du personnel. *
+4e
+
 L'Office du personnel soumet chaque année au Conseil-exécutif un compte
 rendu sur les allocations de fonction versées aux agents et agentes des
 classes de traitement 27 à 30. *
-4e
-
 5
 
 L'allocation de fonction est assujettie à la caisse de pension. *
-
-153.011.1
-
-34
 
 Art. 81
 Exercice d’une suppléance d’une durée déterminée
@@ -1674,15 +1727,20 @@ au moins, d’une suppléance en plus des attributions propres par le versement
 d’une allocation. Selon la classe de traitement de la fonction assumée en suppléance, les valeurs indicatives suivantes sont applicables par personne et par
 mois: *
 a * jusqu’à la classe de traitement 18: jusqu'à CHF 300,
+
+35
+
+153.011.1
+
 b * classes de traitement 19 à 23: jusqu'à CHF 400,
 c * classes de traitement 24 à 26: jusqu'à CHF 700,
 d * classes de traitement 27 à 30: jusqu'à CHF 1000.
 2
 Dans des cas exceptionnels motivés, le Conseil-exécutif peut fixer des écarts
 par rapport aux valeurs indicatives. *
-L’allocation est limitée à trois années au maximum, et à une année au maximum pour les agents et les agentes des classes de traitement 27 à 30. *
 3
 
+L’allocation est limitée à trois années au maximum, et à une année au maximum pour les agents et les agentes des classes de traitement 27 à 30. *
 3a
 
 L'Office du personnel soumet chaque année au Conseil-exécutif un compte
@@ -1709,24 +1767,24 @@ Compétence; conditions
 Les Directions et la Chancellerie d'Etat peuvent soumettre au Conseil-exécutif
 une proposition motivée en vue de l’examen des traitements de certaines fonctions ou catégories professionnelles au vu de la situation sur le marché de
 l’emploi.
-Si un ajustement des traitements s’avère nécessaire en raison de la situation
-sur le marché de l’emploi, le Conseil-exécutif peut, sur proposition de la Direction des finances, octroyer une allocation liée au marché de l’emploi aux fonctions ou catégories professionnelles concernées.
 2
 
-35
-
-153.011.1
-
+Si un ajustement des traitements s’avère nécessaire en raison de la situation
+sur le marché de l’emploi, le Conseil-exécutif peut, sur proposition de la Direction des finances, octroyer une allocation liée au marché de l’emploi aux fonctions ou catégories professionnelles concernées.
 Art. 84
 Principe
 1
-L’allocation liée au marché de l’emploi est en règle générale limitée à une du rée de deux ans. Le Conseil-exécutif peut la supprimer, la réduire ou l’augmenter avant l’expiration de ce délai si les conditions ont sensiblement changé.
+L’allocation liée au marché de l’emploi est en règle générale limitée à une durée de deux ans. Le Conseil-exécutif peut la supprimer, la réduire ou l’augmenter avant l’expiration de ce délai si les conditions ont sensiblement changé.
 2
 
 L’allocation liée au marché de l’emploi n’est pas adaptée au renchérissement. *
 3
 
 Elle est assujettie à la caisse de pension. *
+
+153.011.1
+
+36
 
 5.1.4 Allocations pour service de garde, travail de nuit et de fin de
 semaine *
@@ -1738,9 +1796,9 @@ Généralités
 Les allocations pour service de garde, travail de nuit et travail de fin de semaine sont également dues pendant les vacances. Elles sont versées de façon
 forfaitaire en appliquant un supplément de 10,64 pour cent aux montants fixés
 par le Conseil-exécutif.
-Les allocations pour service de garde, travail de nuit et travail de fin de semaine, y compris le supplément pour les vacances de 10,64 pour cent, sont assujetties à la caisse de pension. *
 2
 
+Les allocations pour service de garde, travail de nuit et travail de fin de semaine, y compris le supplément pour les vacances de 10,64 pour cent, sont assujetties à la caisse de pension. *
 Art. 84b * 2 Allocations en cas d’empêchement de travailler
 1
 En cas d’empêchement de travailler, sans qu’il y ait faute de sa part, pour
@@ -1754,16 +1812,11 @@ Les agentes qui sont enceintes ont droit aux allocations dans les mêmes
 conditions à partir de la huitième semaine précédant l’accouchement et pendant leur congé de maternité. Les agentes rattachées au corps de la Police
 cantonale qui sont enceintes et qui, dans l’exercice de leur activité, sont exposées à un potentiel de danger accru, ont droit à la poursuite du versement des
 allocations à partir de la 16e semaine précédant l’accouchement.
-
-153.011.1
-
-36
+3
 
 Les allocations dues pendant l’empêchement de travailler sont calculées le
 premier mois civil en fonction de la répartition individuelle prévue dans le tableau de service, puis en fonction du montant moyen des allocations versées
 au cours des douze derniers mois.
-3
-
 4
 
 Le droit aux allocations durant l’empêchement de travailler prend naissance
@@ -1772,6 +1825,11 @@ médical en cas de maladie ou d’accident. Le délai de carence ne s’applique
 pas si l’empêchement de travailler dure plus de cinq jours ouvrés et le droit
 prend naissance dès le premier jour. Le délai de carence s’applique à chaque
 cas fondant le droit aux allocations.
+
+37
+
+153.011.1
+
 Art. 84c *
 
 Allocations pour service de garde
@@ -1779,43 +1837,34 @@ Allocations pour service de garde
 1
 Le service de garde est ordonné pour raisons de service. Il consiste pour les
 agents et agentes concernés à se tenir à disposition en dehors de l’horaire ordinaire de travail pour intervenir si nécessaire immédiatement.
-Le service de garde est accompli sous forme d’heures de présence ou
-d’heures de disponibilité.
 2
 
+Le service de garde est accompli sous forme d’heures de présence ou
+d’heures de disponibilité.
 3
 
 Les agents et agentes des classes de traitement 24 à 30 n’ont pas droit à une
 indemnité pour service de garde. Le Conseil-exécutif fixe une allocation différenciée pour les autres agents et agentes. Les dispositions régissant les catégories professionnelles qui remplissent des fonctions particulières conformément à l’article 2, alinéa 2 LPers sont réservées.
-La durée minimale du service de garde donnant droit à l’allocation est de huit
-heures, que l’agent ou l’agente concernée ait dû ou non intervenir effectivement.
 4
 
+La durée minimale du service de garde donnant droit à l’allocation est de huit
+heures, que l’agent ou l’agente concernée ait dû ou non intervenir effectivement.
 5
 
 Un seul service de garde est indemnisé par période de 24 heures.
 
-Les articles 14 ss de l’ordonnance fédérale 1 du 10 mai 2000 relative à la loi
-sur le travail (OLT 1)1) sont directement applicables aux médecins- assistants
-et médecins-assistantes.
 6
 
+Les articles 14 ss de l’ordonnance fédérale 1 du 10 mai 2000 relative à la loi
+sur le travail (OLT 1)7) sont directement applicables aux médecins- assistants
+et médecins-assistantes.
 Art. 84d * 2 Heures de présence
 1
 L’agent ou l’agente qui accomplit des heures de présence se tient au repos
 dans un endroit précis de son lieu de travail ou dans un autre endroit prescrit.
-
-1)
-
-RS 822.111
-
-37
-
-153.011.1
-
-Les heures de présence ne peuvent être prescrites qu’en cas de nécessité inhérente au service.
 2
 
+Les heures de présence ne peuvent être prescrites qu’en cas de nécessité inhérente au service.
 3
 
 Les entreprises concernées règlent les modalités de détail.
@@ -1824,13 +1873,21 @@ Art. 84e * 3 Heures de disponibilité
 1
 L’agent ou l’agente qui accomplit des heures de disponibilité se tient dans un
 rayon déterminé de son lieu de travail et doit pouvoir être jointe à tout moment.
-Dans la mesure du possible, il convient d’ordonner des heures de disponibilité
-de préférence aux heures de présence.
 2
 
+Dans la mesure du possible, il convient d’ordonner des heures de disponibilité
+de préférence aux heures de présence.
 3
 
+7)
+
 Les entreprises concernées règlent les modalités de détail.
+
+RS 822.111
+
+153.011.1
+
+38
 
 Art. 84f * 4 Compétence
 1
@@ -1844,20 +1901,16 @@ Allocations pour travail de nuit et de fin de semaine
 Les agents et agentes des classes 23 et inférieures touchent une allocation
 pour le travail effectué de nuit ou en fin de semaine conformément à l'article
 130. Le Conseil-exécutif peut différencier l'allocation et en fixer le montant forfaitairement en fonction des catégories professionnelles et du type de travail.
+2
+
 Les membres du personnel de la privation de liberté travaillant exclusivement
 dans le service de sécurité sans assumer de tâches d'encadrement ainsi que
 les collaborateurs et collaboratrices de la surveillance de la chasse ne bénéficient pas de l'allocation pour travail de nuit. Le travail de nuit est pris en compte
 équitablement par l'affectation à une classe de traitement plus élevée. Le travail de fin de semaine donne néanmoins droit à l'allocation.
-2
-
 Art. 84h * 2 Obligation d’aviser
 1
 L’Office du personnel est avisé au minimum tous les trois mois des services
 de garde effectués ainsi que des heures travaillées de nuit ou en fin de semaine. *
-
-153.011.1
-
-38
 
 5.2 Primes
 5.2.1 Prime de performance
@@ -1870,21 +1923,25 @@ d’Etat peuvent octroyer des primes uniques aux agents et agentes de toute cat�
 
 La prime de performance s’élève au plus à 5000 francs par personne et par
 an.
-Elle peut être octroyée une ou plusieurs fois par année civile, indépendamment de la progression du traitement liée aux performances. Le montant maximum fixé à l'alinéa 2 est applicable dans tous les cas.
 3
 
+Elle peut être octroyée une ou plusieurs fois par année civile, indépendamment de la progression du traitement liée aux performances. Le montant maximum fixé à l'alinéa 2 est applicable dans tous les cas.
 4
 
 La prime de performance n’est pas assujettie à la caisse de pension.
+
+39
+
+153.011.1
 
 Art. 86
 Conditions
 1
 Une prime de performance est versée pour récompenser des prestations qui,
 de par leur nature, leur ampleur et leur qualité, dépassent nettement les prestations attendues compte tenu de la description du poste correspondante.
-Les performances qui peuvent donner lieu à une prime comprennent en particulier
 2
 
+Les performances qui peuvent donner lieu à une prime comprennent en particulier
 a
 b
 c
@@ -1908,14 +1965,10 @@ récompenser la prestation collective d’une équipe.
 
 Une équipe désigne toute forme d’organisation comprenant au moins deux
 agents ou agentes qui est constituée pour accomplir un mandat clairement défini.
-Le montant maximal de la prime d'équipe est fixé à l’article 85, alinéa 2. Elle
-est répartie à parts égales entre tous les membres de l’équipe.
 3
 
-39
-
-153.011.1
-
+Le montant maximal de la prime d'équipe est fixé à l’article 85, alinéa 2. Elle
+est répartie à parts égales entre tous les membres de l’équipe.
 Art. 88
 Aspects administratifs
 1
@@ -1925,10 +1978,15 @@ pour le versement de primes de performances. *
 2
 
 Le montant disponible est réparti entre les unités administratives en fonction
-de leurs budgets de personnel respectifs. *
+de leurs budgets de personnel respectifs. Dans des cas particuliers, le Conseilexécutif peut modifier le montant et la répartition des fonds par voie d'arrêté. *
+3
+
 Les primes sont versées par l’Office du personnel conformément à l’annonce
 des Directions et de la Chancellerie d'Etat.
-3
+
+153.011.1
+
+40
 
 5.2.2 Prime d’innovation
 Art. 89
@@ -1953,18 +2011,15 @@ Evaluation
 1
 Le chef ou la cheffe d’office examine la proposition et en évalue la réalisabilité
 et les avantages.
-Les Directions et la Chancellerie d'Etat assurent l’uniformisation de l’évaluation et de l’attribution des primes dans leurs unités administratives.
 2
 
+Les Directions et la Chancellerie d'Etat assurent l’uniformisation de l’évaluation et de l’attribution des primes dans leurs unités administratives.
 Art. 93
 Attribution de la prime
 1
 Lorsque la proposition procure un avantage moyen, le chef ou la cheffe d’office peut accorder une prime de 1000 francs au plus. Le motif et le montant de
 la prime octroyée sont communiqués à la Direction concernée ou à la Chancellerie d’Etat.
-
-153.011.1
-
-40
+2
 
 Le chef ou la cheffe d’office transmet à sa Direction ou à la Chancellerie
 d’Etat les propositions donnant à escompter des avantages supérieurs à la
@@ -1972,12 +2027,15 @@ moyenne, en les accompagnant d’une demande d’indemnité de plus de 1000
 francs. La Direction ou la Chancellerie d’Etat peut accorder, d’entente avec
 l’Office du personnel, une prime à la mesure des avantages et de la valeur de
 la proposition.
-2
-
 Art. 94
 Aspects financiers
 1
 La prime est imputée en tant que charge de personnel au débit de l’unité administrative concernée.
+
+41
+
+153.011.1
+
 2
 
 Le versement est effectué par l’Office du personnel conformément à l’annonce de l'unité administrative concernée.
@@ -2008,20 +2066,16 @@ Temps de service déterminant
 Le temps de service déterminant comprend la durée totale de travail accomplie dans l’administration cantonale, au service du clergé bernois, dans une
 école publique du canton, à l’Université, à la Haute école spécialisée bernoise
 ou à la Haute école pédagogique. L'alinéa 1a est réservé. *
-Après une interruption, le temps de service est imputé conformément à l'alinéa 1 si la reprise du service intervient dans un délai de dix ans. *
 1a
 
+Après une interruption, le temps de service est imputé conformément à l'alinéa 1 si la reprise du service intervient dans un délai de dix ans. *
 2–3
 
 …*
 
-41
-
-153.011.1
-
-Si des tâches publiques sont transférées au canton, les Directions et la Chancellerie d'Etat décident si les années de travail accomplies à la fonction correspondante sont prises en compte. *
 4
 
+Si des tâches publiques sont transférées au canton, les Directions et la Chancellerie d'Etat décident si les années de travail accomplies à la fonction correspondante sont prises en compte. *
 5
 
 …*
@@ -2032,10 +2086,15 @@ Temps de service non déterminant ou partiellement déterminant
 Le temps de service déterminant ne comprend pas la durée de la formation
 en tant qu’élève, étudiant ou étudiante, apprenti ou apprentie, stagiaire, juristestagiaire, ecclésiastique-stagiaire, assistant ou assistante auxiliaire, recrue de
 police, apprenti-infirmier ou apprentie-infirmière ou dans une fonction analogue.
-Dans des cas particuliers, l’Office du personnel peut déclarer les activités accomplies au service du canton à titre accessoire comme devant être prises en
-compte, en partie ou en totalité, dans le calcul du temps de service déterminant.
+
+153.011.1
+
+42
+
 2
 
+Dans des cas particuliers, l’Office du personnel peut déclarer les activités accomplies au service du canton à titre accessoire comme devant être prises en
+compte, en partie ou en totalité, dans le calcul du temps de service déterminant.
 3
 
 Les congés non payés n’entrent pas en considération.
@@ -2046,8 +2105,9 @@ Décision concernant les demandes de conversion
 Les Directions et la Chancellerie d'Etat ou les unités administratives par elles
 habilitées statuent sur les demandes de conversion de la prime de fidélité en
 rémunération en fonction des besoins du service.
-Les décisions autorisant la conversion sont communiquées à l’Office du personnel.
 2
+
+Les décisions autorisant la conversion sont communiquées à l’Office du personnel.
 
 5.3 Remboursement des frais
 5.3.1 Dispositions générales
@@ -2055,11 +2115,6 @@ Art. 100
 Principe
 1
 Chaque agent ou agente prend les mesures nécessaires pour réduire au minimum les indemnités et allocations qui lui sont dues pour des raisons de service.
-
-153.011.1
-
-42
-
 Art. 101
 Interdiction de cumuler les indemnités
 1
@@ -2077,16 +2132,20 @@ chef ou la cheffe d’office. *
 
 En règle générale, ils sont établis en fin de trimestre. Lorsque les circonstances le permettent, ils sont établis mensuellement.
 
+43
+
+153.011.1
+
 5.3.2 Repas et logement
 Art. 103
 Principe
 1
-Un repas principal qui doit être pris au dehors pour des raisons de service
-donne droit à une indemnité. L’article 105 est réservé.
-Cette indemnité est augmentée lorsque, pour des raisons de service, un autre
-repas doit être pris avant 6 heures ou après 19 heures.
+Les frais d'un repas principal sont indemnisés s'ils ont été engagés pour des
+raisons de service. *
 2
 
+Cette indemnité est augmentée lorsque, pour des raisons de service, un autre
+repas doit être pris avant 6 heures ou après 19 heures.
 3
 
 Les frais occasionnés par le service sont remboursés à leur montant effectif
@@ -2100,17 +2159,8 @@ Montant des indemnités
 1
 Le Conseil-exécutif fixe périodiquement le montant des indemnités.
 Art. 105
+
 Rayon d’application
-1
-Lorsqu'une mission est accomplie sur le lieu de travail ou dans un rayon de
-dix kilomètres au maximum en dehors de celui-ci, l’indemnité prévue à l’article
-103 n’est versée que si l’accomplissement de cette mission entraîne des frais
-de repas. Il en va de même lorsque la destination du déplacement coïncide
-avec le lieu de résidence de l’agent ou de l’agente.
-
-43
-
-153.011.1
 
 Art. 106
 Repas et logement gratuits
@@ -2130,6 +2180,11 @@ Réglementation spéciale
 Si le montant des indemnités prévues à l’article 103 est insuffisant, la Direction, la Chancellerie d'Etat ou les unités administratives par elles habilitées
 peuvent exceptionnellement, dans des cas motivés, accorder des prestations
 plus élevées.
+
+153.011.1
+
+44
+
 Art. 108
 Indemnité forfaitaire *
 1
@@ -2146,14 +2201,10 @@ Les déplacements de service sont effectués en priorité au moyen des transport
 L’utilisation de véhicules privés ou appartenant au canton peut être autorisée
 dans la mesure où elle permet une économie substantielle de temps ou de
 frais, ou lorsqu’elle s’avère plus judicieuse pour des raisons de service. *
-Pour tous les déplacements qui doivent impérativement être effectués au
-moyen des transports aériens, les émissions de gaz carbonique sont en principe compensées au moyen d’un billet climat dont le choix relève de la compétence des services. *
 3
 
-153.011.1
-
-44
-
+Pour tous les déplacements qui doivent impérativement être effectués au
+moyen des transports aériens, les émissions de gaz carbonique sont en principe compensées au moyen d’un billet climat dont le choix relève de la compétence des services. *
 Art. 110
 Mode de calcul *
 1
@@ -2169,15 +2220,18 @@ Le remboursement couvre le prix du billet du trajet effectué au moyen des
 transports publics.
 2
 
-Lorsque les frais de déplacement au moyen des transports publics peuvent
-être réduits par l’utilisation d’une carte multiparcours, le prix du billet individuel
-n’est pas remboursé. Si l’utilisation d’un abonnement mensuel, annuel, demitarif ou d’un abonnement général permet de réduire les frais de déplacement
-par les transports publics, le prix de ces abonnements peut être remboursé totalement ou partiellement. *
+Si l’utilisation d’un abonnement mensuel, annuel, demi-tarif ou général permet
+de réduire les frais de déplacement en transports publics, le prix de ces abonnements peut être remboursé totalement ou partiellement. *
+3
+
 Les agents et agentes des classes de traitement 19 à 30 peuvent porter en
 compte le prix des billets de première classe pour leurs déplacements en train
 ou en bateau. Les agents et agentes qui les accompagnent bénéficient du
 même droit.
-3
+
+45
+
+153.011.1
 
 Art. 112
 Pièces justificatives
@@ -2198,10 +2252,6 @@ automobile privé.
 
 Les frais de stationnement sont remboursés en plus. *
 
-45
-
-153.011.1
-
 Art. 114
 Couverture des dommages subis par le véhicule privé
 1
@@ -2214,15 +2264,19 @@ l’agente ne soit pas fautive ou n'assume qu'une faute concomitante légère.
 En cas de faute de la part de l’agent ou l’agente, le canton peut assumer la
 totalité ou une partie des dommages matériels non couverts subis par le véhicule, si cela semble justifié compte tenu de toutes les circonstances du cas
 d'espèce.
-Les dommages au véhicule seront annoncés sans délai à l’autorité qui a autorisé le déplacement de service, accompagnés du constat d’accident et d’un
-croquis de la situation. Si le montant des dommages est estimé à plus de 5000
-francs, il faut dans tous les cas faire appel à la police pour éclaircir les circons tances de l'accident.
 3
 
+Les dommages au véhicule seront annoncés sans délai à l’autorité qui a autorisé le déplacement de service, accompagnés du constat d’accident et d’un
+croquis de la situation. Si le montant des dommages est estimé à plus de 5000
+francs, il faut dans tous les cas faire appel à la police pour éclaircir les circonstances de l'accident.
 4
 
 Les demandes portant sur la prise en charge de la totalité ou d’une partie des
 dommages seront adressées, par la voie de service, à l’Office du personnel.
+
+153.011.1
+
+46
 
 5.3.4 Infrastructure *
 Art. 114a *
@@ -2230,22 +2284,14 @@ Art. 114a *
 Les agentes et les agents accomplissent leurs tâches en utilisant exclusivement les moyens informatiques et de télécommunication que le canton met à
 leur disposition ou que les autorités spécialisées qui sont compétentes selon
 l'ordonnance du 24 janvier 2018 sur les technologies de l’information et de la
-communication de l’administration cantonale (OTIC) 1) ont autorisés pour l'utilisation professionnelle. *
-Celles et ceux qui utilisent pour des besoins de service impératifs leur infrastructure privée, notamment leur bureau ou leurs moyens informatiques et de
-télécommunication, peuvent recevoir une indemnisation. *
+communication de l’administration cantonale (OTIC)8) ont autorisés pour l'utilisation professionnelle. *
 2
 
+Celles et ceux qui utilisent pour des besoins de service impératifs leur infrastructure privée, notamment leur bureau ou leurs moyens informatiques et de
+télécommunication, peuvent recevoir une indemnisation. *
 3
 
 Quiconque utilise l’infrastructure cantonale à des fins privées verse une indemnité couvrant les frais (art. 53, al. 3 LPers). *
-
-1)
-
-RSB 152.042
-
-153.011.1
-
-46
 
 5.3.5 Réglementations spéciales des frais *
 Art. 114b * Type de service particulier *
@@ -2259,10 +2305,23 @@ et candidates convoqués doivent assumer pour venir se présenter en personne
 peuvent, selon l’appréciation de l’autorité d’engagement, être indemnisés en
 totalité ou en partie.
 
+5.3.6 Autres dépenses *
+Art. 114d *
+1
+La Direction, la Chancellerie d'État ou l'unité administrative par elles habilitée
+peut autoriser le remboursement d'autres dépenses nécessaires à l'accomplissement des tâches.
+
 5.4 … *
 Art. 115–116 *
+8)
+
+RSB 152.042
 
 …
+
+47
+
+153.011.1
 
 Art. 117 *
 Art. 118 *
@@ -2286,16 +2345,10 @@ f * personnel d’encadrement ainsi que collaborateurs et collaboratrices des
 pour enfants ayant un besoin particulier d'encouragement et de protection,
 g * collaboratrices et collaborateurs de la Police cantonale n'ayant pas le statut de policière ou de policier, mais accomplissant des tâches de police
 d'ordre opérationnel.
-
-47
-
-153.011.1
-
+2
 Les collaborateurs et les collaboratrices de la Police cantonale ayant le statut
 de policier ou de policière qui sont affectés aux classes de traitement 1 à 23 reçoivent un bonus-temps de 16 pour cent pour les interventions effectuées entre
 20 h et 6 h. *
-2
-
 3
 
 Il est interdit d’indemniser le bonus-temps en argent liquide. *
@@ -2311,6 +2364,11 @@ Indemnisation de dommages
 Les requêtes d’indemnisation de dommages personnels ou matériels conformément à l’article 54 LPers doivent être adressées à l’Office du personnel par
 la voie de service. Les éventuelles indemnités sont versées directement par
 l’Office du personnel.
+
+153.011.1
+
+48
+
 Art. 122
 Remboursement de frais
 1
@@ -2333,28 +2391,29 @@ selon l’âge et le nombre d’années de service complètes, au maximum toutef
 jusqu’à concurrence du nombre de mois restant jusqu’à la retraite ordinaire de
 la personne concernée. Le traitement mensuel brut est déterminé en tenant
 compte du degré d’occupation moyen pondéré des cinq années précédentes. *
+2a
+
 Les éventuels revenus d’une activité lucrative ou revenus de substitution,
 comme un salaire perçu d’un autre employeur ou des indemnités journalières
 de l'assurance-chômage, de l’assurance-maladie ou de l’assurance-accidents,
 sont imputés à l’indemnité de départ. *
-2a
-
-153.011.1
-
-48
+3
 
 Le 13e mois de traitement et les éventuelles allocations familiales et allocation
 d’entretien ne sont pas pris en compte dans le calcul de l’indemnité de départ. *
-3
-
 4
 
 Sous réserve de l’alinéa 5, l’indemnité de départ est versée en mensualités.
 Une mensualité correspond au traitement mensuel brut calculé selon les alinéas 2 et 3, déduction faite des cotisations aux assurances sociales. Le versement des mensualités est suspendu dès que la personne concernée entre en
 fonction à un poste acceptable auprès du canton ou d’un autre employeur. *
+5
+
 La mensualité est versée si la personne concernée déclare par écrit au service compétent, au plus tard le 10 du mois, qu’elle n’est engagée nulle part
 ailleurs à un poste acceptable. *
-5
+
+49
+
+153.011.1
 
 6
 
@@ -2376,29 +2435,30 @@ Cadre de l’horaire de travail
 1
 Le travail est accompli entre 6 heures et 20 heures. Dans des cas exceptionnels, il est possible de travailler jusqu’à 23 heures d’un commun accord entre
 les supérieurs ou supérieures hiérarchiques et les agents ou agentes concernés.
+2
+
 Le travail est en principe effectué du lundi au vendredi. Il est aussi possible
 de travailler le samedi, le dimanche ou un jour férié d’un commun accord entre
 les supérieurs ou supérieures hiérarchiques et les agents ou agentes concernés. Il n’est, dans ce cas, pas versé d’allocation pour travail effectué en fin de
 semaine conformément à l'article 84g ou à l’article 119, alinéa 1. *
-2
-
-49
-
-153.011.1
-
-Il y a lieu de veiller à ce que la durée du travail quotidien n’excède pas dix
-heures et la durée hebdomadaire de travail 50 heures. Dans des cas excep tionnels, la durée du travail quotidien peut, d’un commun accord entre les supérieurs ou supérieures hiérarchiques et les agents ou agentes concernés, excéder douze heures. *
 3
 
+Il y a lieu de veiller à ce que la durée du travail quotidien n’excède pas dix
+heures et la durée hebdomadaire de travail 50 heures. Dans des cas exceptionnels, la durée du travail quotidien peut, d’un commun accord entre les supérieurs ou supérieures hiérarchiques et les agents ou agentes concernés, excéder douze heures. *
 4
 
 Les agents ou agentes dont la durée du travail quotidien excède sept heures
 doivent prendre une pause non rémunérée d’au moins 30 minutes. Les agents
 ou agentes dont la durée du travail quotidien excède dix heures peuvent
 prendre une pause non rémunérée supplémentaire d’au moins 30 minutes.
+5
+
 Les horaires de travail liés au travail en équipe ou à un engagement spécial
 sont réservés.
-5
+
+153.011.1
+
+50
 
 Art. 126
 Réglementations spéciales
@@ -2412,12 +2472,12 @@ La Direction ou la Chancellerie d'Etat peut fixer une durée hebdomadaire de
 travail supérieure pour les catégories de personnel ou les catégories professionnelles que des raisons de service empêchent de respecter cet horaire. Les
 heures de travail supplémentaires seront compensées régulièrement sous
 forme de jours de congé.
+3
+
 Les Directions et la Chancellerie d’Etat peuvent arrêter des réglementations
 spéciales pour des unités administratives fonctionnant 24 heures sur 24 ou
 dans des circonstances particulières. Elles peuvent déléguer cette compétence
 aux unités administratives fonctionnant 24 heures sur 24. *
-3
-
 4
 
 Les dispositions particulières concernant certaines catégories professionnelles conformément à l’article 1, alinéa 3 sont réservées.
@@ -2434,15 +2494,10 @@ Travail de nuit et de fin de semaine
 1
 Est considéré comme travail de nuit le travail accompli entre 20 heures et 6
 heures. Le travail accompli jusqu’à 23 heures conformément à l’article 125, alinéa 1 est réservé.
-
-153.011.1
-
-50
+2
 
 Est considéré comme travail de fin de semaine le travail accompli le samedi,
 le dimanche et les jours fériés officiels entre 6 heures et 20 heures. *
-2
-
 Art. 131 * Femmes enceintes et mères qui allaitent
 1
 Il est interdit de prolonger la durée ordinaire convenue de la journée de travail
@@ -2453,20 +2508,25 @@ Les femmes enceintes exerçant principalement leur activité en station debout
 bénéficient, à partir de leur quatrième mois de grossesse, d’un repos quotidien
 de douze heures et d’une pause rémunérée supplémentaire de dix minutes le
 matin et l’après-midi. *
-Les activités exercées en station debout n’excèdent pas un total de quatre
-heures par jour à partir du sixième mois de grossesse.
+
+51
+
+153.011.1
+
 3
 
+Les activités exercées en station debout n’excèdent pas un total de quatre
+heures par jour à partir du sixième mois de grossesse.
 4
 
 Il est interdit de faire travailler une femme dans les huit semaines qui suivent
 son accouchement; par la suite, et jusqu’à la fin de la seizième semaine, cela
 n’est possible qu’avec son accord. *
+5
+
 Les mères qui allaitent peuvent disposer des temps nécessaires pour allaiter
 ou tirer leur lait. Au cours de la première année de la vie de l’enfant, le temps
 pris pour allaiter ou tirer le lait est comptabilisé comme temps de travail rémunéré dans les limites suivantes: *
-5
-
 a
 b
 c
@@ -2489,78 +2549,76 @@ L’horaire de travail annualisé s’applique en principe dans l’administrati
 
 …*
 
-51
+Art. 136b * Solde annuel d'heures de travail
+1
+En fin d'année civile, un solde maximal de 100 heures en plus ou en moins
+peut être reporté sur l'année civile suivante. *
 
 153.011.1
 
-Art. 136b * Solde annuel d'heures de travail
-1
-A la fin de la période annuelle de décompte, un solde maximal de 100 heures
-en plus ou en moins peut être reporté sur la nouvelle période de décompte.
+52
+
 2
 
 Si le solde maximal de 100 heures en plus est dépassé à la fin d’une année
 civile, une compensation financière est versée jusqu’à un solde résiduel de 50
 heures en plus, pour autant que l’office dépose une demande de paiement et
 que ce paiement soit approuvé par le membre concerné du Conseil-exécutif, le
-chancelier ou la chancelière, le président ou la présidente de la Direction de la
-magistrature, le secrétaire général ou la secrétaire générale du Grand Conseil,
-le délégué ou la déléguée à la protection des données, le chef ou la cheffe du
-Contrôle des finances, le recteur ou la rectrice de l’Université, le recteur ou la
-rectrice de la Haute école spécialisée bernoise ou le recteur ou la rectrice de la
-Haute école pédagogique germanophone. Si ce paiement est refusé, les
-heures de travail effectuées en plus du solde maximal autorisé sont perdues
-sans indemnisation. *
-Au lieu d’une compensation financière, un report du solde horaire positif sur
-l’année suivante peut être accordé dans les mêmes conditions que celles prévues à l’alinéa 2. Une convention de réduction de solde est impérativement nécessaire pour les heures excédant le solde maximal.
+chancelier ou la chancelière, la Direction administrative de la magistrature, le
+secrétaire général ou la secrétaire générale du Grand Conseil, le délégué ou la
+déléguée à la protection des données, le chef ou la cheffe du Contrôle des finances, le recteur ou la rectrice de l’Université, le recteur ou la rectrice de la
+Haute école spécialisée bernoise ou le recteur ou la rectrice de la Haute école
+pédagogique germanophone. Si ce paiement est refusé, les heures de travail
+effectuées en plus du solde maximal autorisé sont perdues sans indemnisation. *
 3
 
+Au lieu d’une compensation financière, un report du solde horaire positif sur
+l’année suivante peut être accordé dans les mêmes conditions que celles prévues à l’alinéa 2. Une convention de réduction de solde est impérativement nécessaire pour les heures excédant le solde maximal.
 4
 
-Si, à la fin de la période de décompte, le solde négatif dépasse le nombre
-maximal d’heures autorisé fixé à l'alinéa 1, les heures dépassant ce solde
-maximum peuvent, d’entente entre l’agent ou l’agente et son supérieur ou sa
-supérieure hiérarchique, être compensées sous forme de déduction de traitement. *
-À défaut de compensation des heures en moins conformément à l'alinéa 4, un
-accord fixant la date à laquelle elles seront rattrapées l'année suivante est impérativement signé. *
+Si, en fin d'année civile, le solde négatif dépasse le nombre maximal d’heures
+autorisé fixé à l'alinéa 1, les heures dépassant ce solde maximum peuvent,
+d’entente entre l’agent ou l’agente et son supérieur ou sa supérieure hiérarchique, être compensées sous forme de déduction de traitement. *
 5
 
+À défaut de compensation des heures en moins conformément à l'alinéa 4, un
+accord fixant la date à laquelle elles seront rattrapées l'année suivante est impérativement signé. *
 Art. 136c * Compensation des soldes d’heures de travail
 1
 Un solde d’heures de travail positif ou négatif doit, dans la mesure du possible, être compensé avant le changement de type d’horaire de travail (horaire
-de travail fondé sur la confiance), l’entrée en fonction dans une autre unité administrative, la cessation des rapports de travail ou le départ du service du canton. L’article 160g est réservé.
-
-153.011.1
-
-52
+de travail fondé sur la confiance), l’entrée en fonction dans une autre unité administrative ou la cessation des rapports de travail. L’article 160g est réservé. *
+2
 
 Un solde positif fait l’objet d’une indemnisation sur la base du traitement mensuel brut, y compris la part du 13e mois de traitement mais sans les allocations
 éventuelles, si l’agent ou l’agente n’a pas pu, pour des raisons de service ou
 pour cause de maladie, d’accident ou de décès, compenser les heures avant le
 changement de type d’horaire de travail (horaire de travail fondé sur la
-confiance), l’entrée en fonction dans une autre unité administrative, la cessation de ses rapports de travail ou son départ du service du canton.
-2
+confiance), l’entrée en fonction dans une autre unité administrative ou la cessation de ses rapports de travail. *
+
+53
+
+153.011.1
 
 3
 
 Si le solde est négatif au moment du changement de type d’horaire de travail
 (horaire de travail fondé sur la confiance), de l’entrée en fonction dans une
-autre unité administrative, de la cessation des rapports de travail ou du départ
-du service du canton, le dernier traitement est réduit. Le montant versé en trop
-est remboursé sur la base du traitement mensuel brut y compris la part du 13 e
-mois de traitement et les allocations éventuelles.
+autre unité administrative ou de la cessation des rapports de travail, le dernier
+traitement est réduit. Le montant versé en trop est restitué, par remboursement
+ou compensation, sur la base du traitement mensuel brut y compris la part du
+13e mois de traitement mais sans les allocations éventuelles. *
 Art. 136d * Horaire de travail fondé sur la confiance
 1 Personnes concernées et enregistrement du temps de travail
 1
 L’horaire de travail fondé sur la confiance s’applique aux fonctions signalées
 par un astérisque (*) dans l'annexe 1.
+2
+
 Les agents et agentes visés à l’alinéa 1 sont dispensés de l’enregistrement
 de leur temps de travail. Ils doivent cependant enregistrer, en particulier, leurs
 jours de vacances, de congé et de compensation, leurs absences liées à des
 cours de perfectionnement, à l’exercice d’une charge publique ou d’une activité
 accessoire autorisée ainsi que leurs absences pour cause de maladie ou d’accident, pour autant qu’elles durent au moins un jour ouvré.
-2
-
 3
 
 Les articles 84a à 84h concernant les allocations pour service de garde, pour
@@ -2570,24 +2628,23 @@ Art. 136e * 2 Compensation des heures d’appoint
 Les agents et agentes bénéficiant de l’horaire de travail fondé sur la
 confiance reçoivent, selon leur choix, deux des prestations suivantes :
 a
-b
-c
 
 une allocation annuelle sous la forme d’une indemnité représentant au
 plus trois pour cent du traitement annuel brut,
+b
 une allocation annuelle sous la forme de cinq jours de compensation au
 maximum,
+c
 des cotisations d’épargne supplémentaires à la prévoyance professionnelle de trois pour cent du salaire assuré.
-
-53
-
-153.011.1
-
+2
 Le droit d’effectuer un choix conformément à l’alinéa 1 peut être exercé
 chaque année jusqu’au 31 décembre pour l’année suivante. S’il n’est pas exercé, les prestations choisies pour l’année en cours restent valables. Pour les
 personnes nouvellement engagées qui n’ont pas exercé leur droit à effectuer
 un choix, les lettres a et c s’appliquent par défaut.
-2
+
+153.011.1
+
+54
 
 3
 
@@ -2599,14 +2656,14 @@ Art. 136f * 3 Prise et suppression des jours de compensation
 1
 Les jours de compensation au sens de l’article 136e, alinéa 1, lettre b doivent
 être pris pendant l’année civile en cours.
+2
+
 Si cela n’est pas possible du fait d’une maladie, d’un accident ou d’une grossesse, les jours de compensation doivent être pris l’année suivante. Pour
 prendre des jours de compensation a posteriori, il faut l’accord, selon le cas, du
 membre concerné du Conseil-exécutif, du chancelier ou de la chancelière, du
-président ou de la présidente de la Direction de la magistrature, du secrétaire
-général ou de la secrétaire générale du Grand Conseil, du délégué ou de la déléguée à la protection des données ou du chef ou de la cheffe du Contrôle des
-finances.
-2
-
+président ou de la présidente de la Direction administrative de la magistrature,
+du secrétaire général ou de la secrétaire générale du Grand Conseil, du délégué ou de la déléguée à la protection des données ou du chef ou de la cheffe
+du Contrôle des finances. *
 3
 
 Si un agent ou une agente ne prend pas ses jours de compensation pour
@@ -2619,20 +2676,21 @@ Art. 137
 Compétence; principe
 1
 L’autorité d'engagement peut fractionner en plusieurs postes à temps partiel
-un poste qui a été autorisé si l’organisation du travail le permet et si le rende ment de l’unité administrative n’en est pas affecté. *
-Les personnes à temps partiel ne doivent pas être désavantagées par rapport
-à celles qui travaillent à plein temps.
+un poste qui a été autorisé si l’organisation du travail le permet et si le rendement de l’unité administrative n’en est pas affecté. *
 2
 
-153.011.1
-
-54
-
+Les personnes à temps partiel ne doivent pas être désavantagées par rapport
+à celles qui travaillent à plein temps.
 Art. 138
 Modification du degré d’occupation
 1
 Il n’existe pas de droit à la modification du degré d’occupation. L'article 60c
 est réservé. *
+
+55
+
+153.011.1
+
 Art. 139
 Degré d’occupation maximal
 1
@@ -2656,12 +2714,13 @@ Conditions
 1
 L’autorité d'engagement décide si une fonction ou une charge de travail peut
 faire l’objet d’un partage de poste. *
-Cette décision se fonde sur les critères suivants: type de fonction en termes
-de processus et de contenus de travail, besoins en flux d’informations entre les
-personnes impliquées, possibilité d’assumer ensemble les responsabilités et
-les compétences, aptitude des postulants et postulantes.
 2
 
+Cette décision se fonde sur les critères suivants: *
+
+a * exigences du poste,
+b * possibilités d'exercice conjoint des responsabilités et des compétences,
+c * aptitude des postulants et postulantes.
 Art. 142
 Rapports de travail indépendants
 1
@@ -2674,28 +2733,36 @@ Il convient de réglementer dans une convention complémentaire en particulier
 les aspects suivants: horaires de travail, lieu de travail, répartition des tâches et
 exercice conjoint ou séparé des responsabilités, suppléance et conditions dans
 lesquelles le partage du poste prend fin.
+Art. 142a * Direction en binôme
+1
+La direction en binôme consiste, pour l'autorité d'engagement, à confier une
+même fonction de direction à deux personnes.
+2
+3
 
-55
+Cette fonction peut être occupée jusqu'à concurrence de 120 pour cent.
+
+Les règles du partage de poste définies aux articles 140 à 142 s'appliquent
+par analogie.
 
 153.011.1
+
+56
 
 6.2 Vacances
 Art. 143
 Compétence
 1
-Le chef ou la cheffe d’office est compétente pour approuver les dates des va cances. *
-Art. 144 * Durée
+Le chef ou la cheffe d’office est compétente pour approuver les dates des vacances. *
+Art. 144 *
 1
-Les agents et agentes des classes de traitement 1 à 18 ont droit par année civile à des vacances d’une durée de: *
-a * 25 jours ouvrés jusqu’à la fin de l’année civile au cours de laquelle ils atteignent l’âge de 49 ans;
-b * 28 jours ouvrés à partir du début de l’année civile au cours de laquelle ils
-atteignent l’âge de 50 ans, ainsi que jusqu’à la fin de l’année civile au
-cours de laquelle ils atteignent l’âge de 20 ans;
-c * 33 jours ouvrés à partir du début de l’année civile au cours de laquelle ils
-atteignent l’âge de 60 ans.
+…*
 2
-Les agents et agentes des classes de traitement 19 à 30 ont droit par année
-civile à des vacances d’une durée de: *
+
+Durée
+
+La durée des vacances annuelles est de *
+
 a * 25 jours ouvrés jusqu’à la fin de l’année civile au cours de laquelle ils atteignent l’âge de 44 ans;
 b * 28 jours ouvrés à partir du début de l’année civile au cours de laquelle ils
 atteignent l’âge de 45 ans ou jusqu’à la fin de l’année civile au cours de
@@ -2714,11 +2781,6 @@ Occupation à temps partiel
 1
 Les agents et agentes publics qui travaillent à temps partiel ont droit à des vacances d’une durée identique à celles du reste du personnel à raison de leur
 degré d’occupation.
-
-153.011.1
-
-56
-
 Art. 146
 Réduction des vacances
 1
@@ -2728,25 +2790,31 @@ son temps de travail durant cette même année civile. *
 2
 
 En cas de service militaire, de service civil ou de service dans la protection civile, la réduction des vacances conformément à l'alinéa 1 est uniquement déterminée en fonction d'une durée de l’interruption du travail excédant un mois.
-Le congé payé de maternité prévu à l'article 60, le congé payé de paternité et
-le congé payé d'adoption prévus à l'article 60a, le congé payé pour prise en
-charge prévu à l'article 156a, l'empêchement de travailler pour cause d’accident survenu pendant le service et la maladie professionnelle ne sont pas pris
-en compte pour la réduction des vacances. *
+
+57
+
+153.011.1
+
 3
 
+Le congé payé de maternité prévu à l'article 60, le congé payé de l'autre parent et le congé payé d'adoption prévus à l'article 60a, le congé payé de l'autre
+parent en cas de décès de la mère prévu à l'article 60a1, le congé payé pour
+prise en charge prévu à l'article 156a et l'empêchement de travailler pour
+cause d’accident survenu pendant le service et la maladie professionnelle ne
+sont pas pris en compte pour la réduction des vacances. *
 4
 
 …*
 
-Les vacances prises pendant une période d’incapacité de travail partielle sont
-imputées intégralement.
 5
 
+Les vacances prises pendant une période d’incapacité de travail partielle sont
+imputées intégralement.
 Art. 147
 Maladie survenant à la veille des vacances
 1
 L’agent ou l’agente qui est empêchée pour raison de maladie ou d’accident
-de prendre ses vacances à la date fixée a le droit de les reporter. Il ou elle pré sentera un certificat médical.
+de prendre ses vacances à la date fixée a le droit de les reporter. Il ou elle présentera un certificat médical.
 Art. 148
 Maladie survenant pendant les vacances
 1
@@ -2761,18 +2829,18 @@ a * le solde horaire constitué dans le cadre de l’horaire de travail annualis
 b * le solde de vacances, ou
 c * le solde du compte épargne-temps.
 2
-Les agents et agentes prennent en une année civile au moins 20 jours de re pos, dont *
+Les agents et agentes prennent en une année civile au moins 20 jours de repos, dont *
 a * des demi-journées pouvant être prises sur le solde de vacances ou sur le
 compte épargne-temps;
-
-57
-
-153.011.1
-
 b * au moins deux semaines consécutives.
 3
 Au moins 10 des 20 jours de repos prévus à l'alinéa 2 doivent être pris
 chaque année civile sur le solde de vacances. *
+
+153.011.1
+
+58
+
 Art. 149a * Report sur le compte épargne-temps *
 1
 Tout solde de vacances restant en fin d’année civile est reporté sur le compte
@@ -2782,10 +2850,10 @@ Tout solde de vacances restant en fin d’année civile est reporté sur le comp
 Les jours de repos non pris sur le minimum fixé à l’article 149, alinéa 2 sont
 déduits sans indemnisation du solde de vacances à la fin de l’année civile
 concernée. *
-Les jours de vacances non pris sur le minimum fixé à l’article 149, alinéa 3
-sont supprimés sans indemnisation à la fin de l’année civile concernée. *
 3
 
+Les jours de vacances non pris sur le minimum fixé à l’article 149, alinéa 3
+sont supprimés sans indemnisation à la fin de l’année civile concernée. *
 Art. 149b * Vacances prises en trop
 1
 L’agent ou l’agente qui prend plus de vacances que le nombre de jours auxquels il ou elle a droit voit, à la fin de l’année civile, son traitement réduit à hauteur des vacances prises en trop.
@@ -2798,51 +2866,51 @@ Compensation des soldes de vacances *
 Les avoirs de vacances doivent, dans la mesure du possible, être compensés
 avant le départ pour une autre unité administrative ou la cessation des rapports
 de travail. L’article 160g est réservé. *
-Les avoirs de vacances sont indemnisés sur la base du traitement mensuel
-brut actuel, y compris la part au 13 e mois de traitement mais sans les allocations éventuelles, si pour des raisons de service, pour cause de maladie, d’accident ou de décès la personne concernée n’a pas pu les compenser avant son
-départ pour une autre unité administrative ou la fin de ses rapports de travail. *
 2
 
+Les avoirs de vacances sont indemnisés sur la base du traitement mensuel
+brut actuel, y compris la part au 13e mois de traitement mais sans les allocations éventuelles, si pour des raisons de service, pour cause de maladie, d’accident ou de décès la personne concernée n’a pas pu les compenser avant son
+départ pour une autre unité administrative ou la fin de ses rapports de travail. *
 3
 
-Lors du départ pour une autre unité administrative ou de la cessation des rapports de travail, les vacances prises en trop sont imputées sur le dernier traitement sur la base du traitement mensuel brut actuel, y compris la part au 13e
-mois de traitement mais sans les allocations éventuelles. *
+Lors du départ pour une autre unité administrative ou de la cessation des rapports de travail, les vacances prises en trop sont demandées en remboursement ou imputées sur le dernier traitement sur la base du traitement mensuel
+brut actuel, y compris la part au 13e mois de traitement mais sans les allocations éventuelles. *
+
+59
 
 153.011.1
-
-58
 
 6.3 Jours fériés et jours chômés
 Art. 151
 Principe
 1
-Le travail cesse le samedi et le dimanche. Les jours fériés sont le 1 er et le 2
+Le travail cesse le samedi et le dimanche. Les jours fériés sont le 1er et le 2
 janvier, Vendredi saint, le lundi de Pâques, le jeudi de l’Ascension, le lundi de
 Pentecôte, le 1er août, Noël et le 26 décembre. Les après-midi des 24 et 31 décembre sont chômés.
 2
 
 Le Conseil-exécutif peut déclarer chômés certains jours ouvrés. Il peut en imposer la compensation.
-La veille de Vendredi saint et du jeudi de l'Ascension, la durée de travail obligatoire est réduite d'une heure. Il en va de même pour la veille du 1 er août lorsqu'elle ne tombe pas un samedi ou un dimanche.
 3
 
+La veille de Vendredi saint et du jeudi de l'Ascension, la durée de travail obligatoire est réduite d'une heure. Il en va de même pour la veille du 1 er août lorsqu'elle ne tombe pas un samedi ou un dimanche.
 4
 
 Une demi-journée de congé est accordée aux agents et agentes qui prennent
 part à la manifestation du 1er mai.
+5
+
 Si les jours fériés et les jours chômés indiqués à l’alinéa 1 tombent pendant
 une période de service militaire, de service civil ou de service dans la protection civile, de congés payés ou non payés, de maladie ou d’accident, ils ne
 sont pas compensés comme jours fériés. *
-5
-
 6
 
 …*
 
-Les agents et agentes travaillant à temps partiel ont droit, quelle que soit la
-répartition de leur temps de travail, aux jours et demi-journées fériés ou chô més et à la réduction de la durée de travail obligatoire au prorata de leur degré
-d’occupation.
 7
 
+Les agents et agentes travaillant à temps partiel ont droit, quelle que soit la
+répartition de leur temps de travail, aux jours et demi-journées fériés ou chômés et à la réduction de la durée de travail obligatoire au prorata de leur degré
+d’occupation.
 Art. 152
 Cas spéciaux
 1
@@ -2858,9 +2926,9 @@ fête de leur religion pendant l’horaire de travail.
 Le Conseil-exécutif peut édicter une réglementation spéciale pour les jours
 ouvrés où sont célébrées des fêtes traditionnelles d'importance régionale.
 
-59
-
 153.011.1
+
+60
 
 Art. 154
 Interruption du travail pour raisons de service
@@ -2872,6 +2940,10 @@ travail. L’attribution de travaux de remplacement par les supérieurs hiérarc
 2
 
 Le grand nettoyage annuel des bureaux est organisé de sorte à éviter la fermeture temporaire des locaux durant les jours ouvrés (du lundi au vendredi).
+3
+
+Dans des cas particuliers, le Conseil-exécutif peut ordonner, par voie d'arrêté,
+que le solde positif d'heures de travail soit préalablement ramené à zéro. *
 
 6.4 Congés
 Art. 155
@@ -2892,16 +2964,17 @@ famille proche,
 b * un jour ouvré par année civile pour son propre mariage ou son propre déménagement,
 c * un jour ouvré par année civile pour la participation, obligatoire ou facultative, à la séance d'information des conscrits ou pour la restitution du matériel personnel lors de la libération des obligations militaires.
 2
-Le Conseil-exécutif peut, dans des cas spéciaux, en particulier en cas de catastrophe naturelle, accorder de manière générale à un ensemble de personnes bien défini des congés payés de courte durée à concurrence du temps
-nécessaire. *
+Dans des cas particuliers, le Conseil-exécutif peut, par voie d'arrêté, accorder
+de manière générale à un ensemble de personnes défini un congé payé de
+courte durée à concurrence du temps nécessaire. Il peut leur ordonner de réduire préalablement leurs éventuels soldes horaires positifs. *
 3
 
 …*
 
-153.011.1
+61
 4
 
-60
+153.011.1
 
 Le chef ou la cheffe d’office autorise les autres congés payés suivants: *
 
@@ -2916,11 +2989,11 @@ groupe dans des cours ou dans des camps au titre d’activités de jeunesse
 extrascolaires,
 d * trois jours ouvrés au plus pour les membres de la direction ou du comité
 directeur d’associations du personnel cantonal,
-e * trois jours ouvrés au plus en cas de participation à lʼassemblée des délé gués d’associations du personnel de l’administration cantonale ou de ses
+e * trois jours ouvrés au plus en cas de participation à lʼassemblée des délégués d’associations du personnel de l’administration cantonale ou de ses
 institutions de prévoyance, ainsi qu’aux assemblées de leurs associations
 affiliées ou de leurs subdivisions telles que des sections,
-f
-l’utilisation du compte épargne-temps conformément à l’article 160c.
+f * l’utilisation du solde du compte épargne-temps conformément à l’article
+160c.
 5
 Le chef ou la cheffe d’office peut accorder aux agents et agentes dont les rapports de travail ont été résiliés par l’autorité d’engagement les congés payés
 nécessaires pour des entretiens d’engagement sans excéder une demi-journée
@@ -2933,31 +3006,31 @@ L'agente ou l'agent qui a droit à l'allocation de prise en charge prévue aux a
 santé en raison d'une maladie ou d'un accident a droit à un congé payé de
 14 semaines au plus pour s'occuper de son enfant. Son traitement lui est versé
 intégralement à hauteur de son montant mensuel brut au moment considéré.
-Le congé pour prise en charge est pris dans un délai-cadre de 18 mois. Ce
-délai commence à courir le jour où la première indemnité journalière est versée.
 2
 
+Le congé pour prise en charge est pris dans un délai-cadre de 18 mois. Ce
+délai commence à courir le jour où la première indemnité journalière est versée.
 3
 
 Si les deux parents travaillent, chacun a droit à un congé pour prise en
 charge de sept semaines au plus. Ils peuvent choisir de se répartir le congé différemment.
 
-61
-
 153.011.1
+
+62
+
+4
 
 Le congé pour prise en charge peut être pris en une seule ou en plusieurs
 fois.
-4
-
 5
 
 Les responsables hiérarchiques doivent être informés sans délai des modalités de prise de ce congé ainsi que de tout changement.
+6
+
 L'allocation fédérale de prise en charge revient au canton. Si le formulaire
 correspondant n'a pas été remis, le traitement est réduit de l'allocation de prise
 en charge ayant échappé au canton.
-6
-
 Art. 156b * Congé payé pour se rendre à une consultation médicale ou dentaire ou pour subir un traitement thérapeutique prescrit par une ou
 un médecin
 1
@@ -2968,11 +3041,11 @@ compté comme temps de travail, quel que soit le degré d'occupation de la perso
 Pour tout traitement thérapeutique d'une durée plus longue qui a été prescrit
 par une ou un médecin, le temps effectivement requis peut, avec l'autorisation
 de la supérieure ou du supérieur hiérarchique, être compté comme temps travail.
+3
+
 Dès lors qu'une consultation médicale ou dentaire selon l'alinéa 1 ou un traitement thérapeutique selon l'alinéa 2 est compté comme temps de travail, la
 durée du travail du jour ouvré concerné ne peut pas excéder le temps de travail
 réglementaire ou convenu.
-3
-
 Art. 157
 Congés non payés
 1
@@ -2982,9 +3055,9 @@ payés.
 
 …*
 
-Ni une maladie, ni un accident survenant pendant le congé non payé ne justifient l’interruption du congé et la reprise du versement du traitement.
 3
 
+Ni une maladie, ni un accident survenant pendant le congé non payé ne justifient l’interruption du congé et la reprise du versement du traitement.
 4
 
 Les agents et agentes n’ont pas droit à des vacances pendant la durée d'un
@@ -2994,10 +3067,12 @@ Assurance pendant les congés non payés
 1
 La couverture d’assurance pendant un congé non payé est régie par le règlement de prévoyance de l’institution de prévoyance compétente et par les dispositions légales sur l’assurance-accidents. *
 
+63
+
 153.011.1
+
 Art. 159 *
 
-62
 …
 
 Art. 160
@@ -3011,23 +3086,31 @@ Art. 160a * Objet et but
 1
 Le compte épargne-temps (CET) est un compte individuel, qui contient exclusivement du temps (jours ouvrés) et qui sert à enregistrer les jours de vacances non pris. Il est géré séparément par les unités administratives, dans le
 cadre des systèmes d’enregistrement du temps de travail.
+2
+
 Il est ouvert aux agents et agentes qui sont engagés pour une durée indéterminée conformément à la loi sur le personnel et qui perçoivent un traitement
 mensuel. Leur CET leur permet de bénéficier de congés payés sous l’une des
 formes prévues à l’article 160c.
-2
-
 Art. 160b * Alimentation du CET
 1
 Le CET est crédité de jours de vacances non pris et, le cas échéant, de
 primes de fidélité. Le solde maximal autorisé est de 50 jours. *
+1a
+
+Le solde du CET ne peut dépasser le plafond prévu à l'alinéa 1 qu'à la fin de
+l'année au cours de laquelle le degré d'occupation a été diminué. *
 2
 
 Les obligations prescrites à l’article 149, alinéas 2 et 3, concernant le nombre
 minimal de jours à prendre, demeurent réservées. *
-Si le solde maximal de 50 jours autorisé sur le CET est dépassé à la fin d’une
-année civile, l’avoir excédentaire est supprimé sans indemnisation. *
 3
 
+Si le solde maximal de 50 jours autorisé sur le CET est dépassé à la fin d’une
+année civile, l’avoir excédentaire est supprimé sans indemnisation, sous réserve de l'alinéa 1a. *
+4
+
+Dans des cas particuliers, le Conseil-exécutif peut temporairement relever le
+plafond du CET d'un ensemble de personnes défini, par voie d'arrêté. *
 Art. 160c * Formes d’utilisation du CET
 1
 D’entente avec le chef d’office ou la cheffe d’office et à condition de le prévoir
@@ -3039,22 +3122,23 @@ b
 de congés payés,
 d’une réduction temporaire du degré d’occupation, le traitement restant
 par ailleurs inchangé, ou
-c
-de congés de préretraite.
-2
-…*
-
-63
 
 153.011.1
+c
+2
+
+64
+
+de congés de préretraite.
+…*
+
+3
 
 Il fait l’objet d’une compensation financière lorsque l’agent ou l’agente concernée entre en fonction dans une autre unité administrative, quitte le service du
 canton, est reconnue totalement invalide ou décède. Le solde horaire peut aussi être transféré à la nouvelle unité administrative, avec la provision correspondante, à la demande de la personne intéressée. L'article 160g est réservé. *
-3
-
 4
 
-Les soldes CET sont indemnisés sur la base du traitement mensuel brut actuel, y compris la part au 13 e mois de traitement mais sans les autres allocations éventuelles. *
+Les soldes CET sont indemnisés sur la base du traitement mensuel brut actuel, y compris la part au 13e mois de traitement mais sans les autres allocations éventuelles. *
 Art. 160d * Maladie et accident
 1
 En cas de maladie ou d’accident survenant pendant une période d’utilisation
@@ -3074,17 +3158,18 @@ Lorsque des unités administratives sont transférées dans leur intégralité, 
 Conseil-exécutif peut ordonner par voie d’arrêté, en dérogation aux articles
 136c, 150 et 160c, le report uniforme des soldes de l’horaire de travail annualisé, des soldes de vacances et des soldes du compte épargne-temps des
 agents et agentes concernés, avec les provisions correspondantes.
-En ce qui concerne les autorités judiciaires et le Ministère public, la Direction
-de la magistrature décide du report uniforme des soldes horaires au sens de
-l’alinéa 1. Dans le domaine des hautes écoles, cette décision relève, selon le
-cas, du recteur ou de la rectrice de l’Université, du recteur ou de la rectrice de
-la Haute école spécialisée bernoise et du recteur ou de la rectrice de la Haute
-école pédagogique germanophone. *
-2
+
+65
 
 153.011.1
 
-64
+2
+
+En ce qui concerne les autorités judiciaires et le Ministère public, la Direction
+administrative de la magistrature décide du report uniforme des soldes horaires
+au sens de l’alinéa 1. Dans le domaine des hautes écoles, cette décision relève, selon le cas, du recteur ou de la rectrice de l’Université, du recteur ou de
+la rectrice de la Haute école spécialisée bernoise et du recteur ou de la rectrice
+de la Haute école pédagogique germanophone. *
 
 7 Promotion des agents et des agentes
 7.1 Entretien d’évaluation périodique
@@ -3111,15 +3196,20 @@ d’évaluation.
 Les élément clefs des instruments de l’Office du personnel sont contraignants. Au surplus, les Directions et la Chancellerie d’Etat peuvent les modifier
 et les adapter aux besoins spécifiques de certains domaines ou fonctions, en
 respectant les consignes fixées aux articles 161, 163 et 164. *
-Elles informent l’Office du personnel des adaptations auxquelles elles ont procédé.
 3
 
+Elles informent l’Office du personnel des adaptations auxquelles elles ont procédé.
 Art. 163
 Evaluation des performances et du comportement
 1
 L’évaluation des performances et du comportement se fonde en particulier
 sur les objectifs convenus et sur les normes de performance et de qualité (exigences de prestations) fixées pour l’accomplissement des principales tâches
 définies dans la description du poste.
+
+153.011.1
+
+66
+
 2
 
 L’évaluation globale récapitulative et non chiffrée est réalisée selon le schéma
@@ -3130,29 +3220,21 @@ A+: les objectifs ou les exigences de prestations sont dépassés dans des
 domaines importants (très bonnes performances);
 c * A: les objectifs et les exigences de prestations sont entièrement atteints
 (bonnes performances);
-
-65
-
-153.011.1
-
 d
-
 B: les objectifs ou les exigences de prestations sont partiellement atteints
 (performances satisfaisantes);
+e
 C: les objectifs ou les exigences de prestations ne sont pas atteints dans
 des domaines importants (performances insuffisantes).
-
-e
-
 Art. 164
 Résultats
 1
 Les principaux résultats de l’entretien d'évaluation périodique sont consignés
 par écrit. Les participantes et participants à l’entretien confirment avoir pris
 connaissance des résultats. *
-Les résultats sont conservés dans le dossier personnel du service du personnel compétent. *
 1a
 
+Les résultats sont conservés dans le dossier personnel du service du personnel compétent. *
 2
 
 Les agents et agentes reçoivent une copie des documents conservés dans le
@@ -3161,19 +3243,23 @@ Art. 165
 Procédure en cas de désaccord
 1
 S'il ou elle estime que l’appréciation de ses performances et de son comportement est incorrecte ou contraire à la réalité, un agent ou une agente peut
-s’adresser au supérieur ou à la supérieure de son supérieur ou de sa supé rieure hiérarchique directe dans un délai de dix jours suivant la réception des
+s’adresser au supérieur ou à la supérieure de son supérieur ou de sa supérieure hiérarchique directe dans un délai de dix jours suivant la réception des
 résultats écrits afin d’en demander la révision. Cette révision est réalisée dans
 le cadre d’un entretien dont le résultat est consigné par écrit. *
-S'il ou elle n'est pas d'accord avec le résultat de la révision, l'agent ou
-l'agente peut remettre une déclaration écrite en ce sens pour son dossier personnel.
 2
 
+S'il ou elle n'est pas d'accord avec le résultat de la révision, l'agent ou
+l'agente peut remettre une déclaration écrite en ce sens pour son dossier personnel.
 Art. 166
 
 Séparation de l’entretien d’évaluation périodique et de l’évaluation
 des performances et du comportement
 1
 L’évaluation des performances et du comportement peut intervenir si nécessaire à une date différente de celle des autres aspects de l’entretien d’évaluation périodique.
+
+67
+
+153.011.1
 
 7.2 Formation et perfectionnement
 7.2.1 Généralités
@@ -3182,11 +3268,6 @@ Principe
 1
 Le perfectionnement des agents et agentes est encouragé et soutenu selon
 l’intérêt du service. *
-
-153.011.1
-
-66
-
 Art. 168
 Limitation ou exclusion du champ d’application
 1
@@ -3202,11 +3283,11 @@ Art. 169
 Cours de l’Office du personnel
 1
 L’Office du personnel propose des cours de perfectionnement interne à l’intention des agents et agentes. *
+2
+
 L’inscription à un cours de perfectionnement est contraignante pour l’agent ou
 l’agente concernée. Elle est prise d’entente avec le supérieur ou la supérieure
 hiérarchique. *
-2
-
 3
 
 Si une personne inscrite à un cours se désiste ou n’y participe pas, l’Office du
@@ -3229,6 +3310,11 @@ Cours des Directions et de la Chancellerie d'Etat
 Les Directions, la Chancellerie d'Etat, les offices et les établissements
 peuvent organiser des cours spécialisés destinés au personnel de l’ensemble
 de l’administration cantonale.
+
+153.011.1
+
+68
+
 Art. 171
 Prise en compte dans le temps de travail
 1
@@ -3236,14 +3322,10 @@ La participation à des cours de perfectionnement interne est en principe
 considérée comme faisant partie du temps de travail. Pour les cours ayant lieu
 le samedi ou le dimanche, ce principe ne s’applique que s’ils ont été ordonnés
 par l’employeur. *
-
-67
-
-153.011.1
+2
 
 La participation à des cours de perfectionnement interne ne donne en règle
 générale pas lieu à une obligation de rembourser. *
-2
 
 7.2.3 Perfectionnement externe
 Art. 172
@@ -3262,12 +3344,12 @@ Le perfectionnement externe revêt un intérêt majeur pour le canton lorsqu’i
 permet à l’agent ou l’agente concernée de s’acquitter de ses tâches plus rapidement, de manière plus approfondie et avec une qualité accrue, ou lorsqu’il lui
 confère les compétences nécessaires pour assumer de nouvelles tâches qui lui
 seront attribuées.
+2
+
 Le perfectionnement externe revêt un intérêt restreint ou est sans intérêt pour
 le canton lorsqu’il n’est que partiellement en rapport ou lorsqu’il ne présente
 pas de rapport direct avec l’accomplissement des tâches de la personne
 concernée ou avec les nouvelles tâches qui lui seront attribuées.
-2
-
 Art. 174
 Frais donnant droit à des contributions
 1
@@ -3284,17 +3366,16 @@ Congé
 Un congé qui, selon l’intérêt du service, sera payé, partiellement payé ou non
 payé, peut être accordé pour la participation à un cours de perfectionnement
 externe. La durée du congé est fixée en jours ouvrés ou en heures.
+
+69
 2
+
+153.011.1
 
 L’autorisation du congé relève de la compétence *
 
 a * du chef ou de la cheffe d’office pour les congés d’une durée maximale de
 dix jours ouvrés par cours;
-
-153.011.1
-
-68
-
 b * des Directions, de la Chancellerie d’Etat ou des unités administratives par
 elles habilitées pour les congés d’une durée supérieure à dix jours par
 cours;
@@ -3328,20 +3409,20 @@ articles 178 et 179. *
 2
 
 La contribution peut être versée et le congé payé peut être pris dès que l’engagement de rembourser est pris par écrit conformément à l'alinéa 1.
+3
+
 Cet engagement n’est pas nécessaire lorsque la fréquentation du cours est
 expressément ordonnée par écrit.
-3
+
+153.011.1
+
+70
 
 Art. 177
 Préparation et remise de l’engagement
 1
 L’unité administrative qui présente la demande établit le contrat portant sur
 l’octroi d’une contribution ou d’un congé ainsi que sur l’obligation de rembourser, et en remet une copie à l’Office du personnel. *
-
-69
-
-153.011.1
-
 Art. 178
 Naissance de l’obligation de rembourser
 1
@@ -3382,23 +3463,23 @@ payé dans la mesure où celui-ci dépasse dix jours ouvrés.
 Le traitement net déterminant correspond au traitement, déduction faite des
 cotisations à l’AVS/AI/APG/AC et des primes de l’assurance-accidents. Aucune
 autre déduction, notamment pour la caisse de pension, n’est prise en compte.
+
+71
+
+153.011.1
+
 Art. 180
 Etendue de l’obligation de rembourser
 1
 Le montant à rembourser en vertu de l’article 179 est le suivant: *
 a
 b
+c*
 
 100 pour cent du montant total des frais si le perfectionnement est interrompu avant la fin;
 100 pour cent du montant total des frais si la personne concernée quitte le
 service du canton pendant le cours de perfectionnement ou dans l'année
 qui suit la fin du cours;
-
-153.011.1
-c*
-
-70
-
 deux tiers du montant des frais si la personne concernée quitte le service
 du canton durant la deuxième année suivant la fin de la formation et un
 tiers de ce montant si elle quitte le service du canton durant la troisième
@@ -3427,6 +3508,10 @@ Le Conseil-exécutif peut édicter, à l’intention de catégories de personnel
 de catégories professionnelles déterminées, des réglementations dérogatoires
 quant aux compétences en matière d’autorisation et de remboursement.
 
+153.011.1
+
+72
+
 8 Autres aspects des rapports de travail
 8.1 Couverture d’assurance
 8.1.1 Assurance-accidents
@@ -3439,11 +3524,6 @@ un assureur reconnu.
 
 Pour compléter l’assurance-accidents obligatoire, la Direction des finances
 conclut une assurance complémentaire LAA.
-
-71
-
-153.011.1
-
 Art. 185
 Financement des primes *
 1
@@ -3454,11 +3534,11 @@ professionnels et de l’assurance complémentaire LAA. *
 
 Les agents et agentes cantonaux prennent en charge l’autre moitié des
 primes de l’assurance-accidents non professionnels et de l’assurance complémentaire LAA. L’Office du personnel fixe à cet effet un tarif unique. *
+3
+
 Le canton prend en charge la totalité de la prime de l’assurance-accidents
 non professionnels et de l'assurance complémentaire LAA des apprenties et
 des apprentis. *
-3
-
 Art. 186
 Base de calcul
 1
@@ -3476,6 +3556,11 @@ Art. 188
 Administration et exécution; perception de la prime
 1
 L’administration des contrats d’assurance-accidents et l’exécution des mesures qui en découlent incombent à l’Office du personnel.
+
+73
+
+153.011.1
+
 2
 
 Le montant de la prime incombant au personnel est déduit tous les mois du
@@ -3494,11 +3579,6 @@ Art. 190
 Adhésion
 1
 Tout agent ou agente est libre d'adhérer ou non à l'assurance-maladie complémentaire.
-
-153.011.1
-
-72
-
 Art. 191
 Administration et exécution
 1
@@ -3510,10 +3590,10 @@ Art. 191a *
 1
 Le Conseil-exécutif peut conclure une assurance collective pour indemnités
 journalières en cas de maladie pour le personnel cantonal.
-En sa qualité d'employeur, le canton prend la moitié de la prime à sa
-charge. *
 2
 
+En sa qualité d'employeur, le canton prend la moitié de la prime à sa
+charge. *
 3
 
 Dans le cas des apprenties et des apprentis, il prend la totalité de la prime à
@@ -3526,12 +3606,17 @@ Définition
 Les logements de service font partie intégrante des rapports de travail et sont
 inscrits dans le contrat de travail. Ils sont occupés pour la durée des rapports
 de travail et libérés lorsque ceux-ci prennent fin. *
+
+153.011.1
+
+74
+
+2
+
 Ils sont attribués par l'autorité d'engagement lorsque cela s'avère nécessaire
 à l'accomplissement des tâches inhérentes à la fonction. Un garage, une place
 de parking souterrain ou une place de stationnement est en outre attribuée
 avec le logement de service dans la mesure des disponibilités. *
-2
-
 3
 
 Après consultation de la Direction concernée ou de la Chancellerie d'Etat,
@@ -3550,10 +3635,6 @@ d’un degré d’occupation complet. *
 
 La valeur du logement de service est déduite du traitement.
 
-73
-
-153.011.1
-
 Art. 194
 Modification de la valeur des logements de service
 1
@@ -3566,22 +3647,27 @@ et des associations de personnel. *
 
 Toute modification générale de la valeur d'un logement de service est communiquée à ses occupants et occupantes au moins trois mois à l'avance. La
 modification générale n'est pas attaquable. *
+3
+
 Un ajustement individuel de la valeur d'un logement de service intervient par
 voie de décision dès lors que d'importants travaux de transformation ou une
 modification influant sur la valeur locative de l'appartement, du garage, de la
 place de parking souterrain ou de la place de stationnement ont été effectués.
-3
-
 4
 
 L’Office des immeubles et des constructions fixe le nouveau montant de la
 valeur locative en vertu du procès-verbal d'évaluation après que l'Intendance
 des impôts a donné aux personnes occupant le logement de service la possibilité de participer à l'évaluation. *
+
+75
+
+153.011.1
+
+5
+
 Il notifie par voie de décision les adaptations individuelles de la valeur locative
 au sens de l’alinéa 4 et communique les modifications générales de la valeur
 des logements de service et des frais accessoires par écrit. *
-5
-
 Art. 194a * Frais accessoires
 1
 L’Office des immeubles et des constructions détermine les frais accessoires
@@ -3591,13 +3677,10 @@ valeur locative.
 
 L’Office des immeubles et des constructions vérifie périodiquement les frais
 accessoires fixés en vertu de l’alinéa 1. Si un ajustement des mensualités s’impose compte tenu de l’évolution effective des coûts, les occupants et occupantes du logement de service en sont informés trois mois à l’avance.
-L’ajustement éventuel des mensualités en vertu de l’alinéa 2 prend effet à
-l’avenir. Il n’entraîne ni remboursement ni paiement d’arriérés.
 3
 
-153.011.1
-
-74
+L’ajustement éventuel des mensualités en vertu de l’alinéa 2 prend effet à
+l’avenir. Il n’entraîne ni remboursement ni paiement d’arriérés.
 
 9 Commission d’évaluation et commissions des divisions
 administratives *
@@ -3605,7 +3688,7 @@ administratives *
 Art. 195
 Composition *
 1
-Les Directions, la Chancellerie d’Etat, la Direction de la magistrature, l’Université, la Haute école spécialisée bernoise et la Haute école pédagogique germanophone délèguent chacune une représentation à la commission d’évaluation. *
+Les Directions, la Chancellerie d’Etat, la Direction administrative de la magistrature, l’Université, la Haute école spécialisée bernoise et la Haute école pédagogique germanophone délèguent chacune une représentation à la commission d’évaluation. *
 2
 
 La Direction des finances fournit en outre le président ou la présidente. *
@@ -3626,6 +3709,11 @@ a * prise de position sur la modification de l’annexe 1 à l’intention du Co
 de prise de position,
 b * prise de position sur les propositions d’affectation de postes aux classes
 de traitement 27 à 30 à l’intention du Conseil-exécutif,
+
+153.011.1
+
+76
+
 c–d *
 …
 e * évaluation des demandes de reclassement émanant des agents et
@@ -3641,16 +3729,12 @@ L’agent ou l’agente qui estime, compte tenu des exigences de sa fonction et
 des charges inhérentes à celle-ci, ne pas être classée dans la fonction correcte, peut adresser par la voie de service une demande motivée de classement dans une autre fonction de l’annexe 1 à la commission d’évaluation. *
 2
 
-La Direction compétente, la Chancellerie d’Etat ou la Direction de la magistrature transmet cette demande accompagnée de son préavis à la commission
-d’évaluation. *
-
-75
-
-153.011.1
-
-La commission d’évaluation examine la demande de reclassement et communique le résultat de cet examen brièvement motivé au requérant ou à la requérante. *
+La Direction compétente, la Chancellerie d’Etat ou la Direction administrative
+de la magistrature transmet cette demande accompagnée de son préavis à la
+commission d’évaluation. *
 3
 
+La commission d’évaluation examine la demande de reclassement et communique le résultat de cet examen brièvement motivé au requérant ou à la requérante. *
 4
 
 Le requérant ou la requérante peut ensuite exiger que l’Office du personnel
@@ -3668,9 +3752,14 @@ Les unités administratives peuvent instituer leurs propres commissions.
 
 Les commissions des divisions administratives traitent des questions internes
 de personnel.
+3
+
 Le Conseil-exécutif édicte un règlement-type contenant notamment des dispositions sur la nomination des membres et la composition des commissions
 des divisions administratives.
-3
+
+77
+
+153.011.1
 
 10 Activités extérieures au service
 10.1 Exercice d’une charge publique
@@ -3692,15 +3781,10 @@ fonction de l'agent ou de l'agente ou est incompatible avec cette dernière. La
 charge publique entrave l'accomplissement des tâches inhérentes à la fonction
 lorsqu’il y a conflit d’intérêts ou que la capacité de travail de l’agent ou de
 l’agente concernée est mise à contribution durablement et considérablement. *
-
-153.011.1
-
-76
+2
 
 Avant d'accepter d'exercer une charge publique, les agents et les agentes
 doivent en aviser leur chef ou cheffe d'office. *
-2
-
 Art. 201
 Etendue du congé payé *
 1
@@ -3718,10 +3802,15 @@ Réglementation spéciale
 1
 Le Conseil-exécutif fixe une réglementation spéciale sous forme de contrat de
 droit public pour chaque cas où l'exercice d'une charge publique exige une absence de plus de 15 jours de travail par an.
+2
+
 Dans chaque cas, il fixe une réduction du traitement ou ordonne le versement
 des indemnités perçues pour l'exercice de la charge publique en fonction de la
 durée de l'absence dépassant les 15 jours de travail.
-2
+
+153.011.1
+
+78
 
 10.2 Activités annexes
 Art. 203
@@ -3738,11 +3827,6 @@ Les agents et agentes doivent aviser les chefs et cheffes d’office et les coll
 aviser celui-ci de toutes les activités annexes rémunérées et de tous les faits
 pouvant nécessiter une autorisation. Les données particulièrement dignes de
 protection ou soumises au secret de fonction ne doivent pas être communiquées. *
-
-77
-
-153.011.1
-
 Art. 204
 Autorisation obligatoire *
 1
@@ -3750,10 +3834,10 @@ L’exercice d’une activité annexe devant être annoncée ne requiert une aut
 2
 
 Une nouvelle autorisation doit être demandée en cas de changement considérable de la nature ou de l’ampleur d’une activité annexe autorisée. *
-L'exercice des activités annexes suivantes est autorisé de manière générale
-et ne requiert pas d’annonce ni d'autorisation:
 3
 
+L'exercice des activités annexes suivantes est autorisé de manière générale
+et ne requiert pas d’annonce ni d'autorisation:
 a
 b
 
@@ -3772,8 +3856,13 @@ Compétence pour accorder l’autorisation
 1
 L’autorité de surveillance au sens de l’article 20 LPers est compétente pour
 autoriser l’exercice d’une activité annexe soumis à autorisation.
-Elle peut délivrer des autorisations générales d'exercer certaines activités annexes.
 2
+
+Elle peut délivrer des autorisations générales d'exercer certaines activités annexes.
+
+79
+
+153.011.1
 
 Art. 206
 Utilisation de l’infrastructure
@@ -3784,10 +3873,6 @@ pour l'exercice d'une activité annexe autorisée doit être compensée par une 
 
 Les chefs et cheffes d’office établissent périodiquement le décompte des indemnités qui doivent être versées conformément à l'alinéa 1 et en assurent
 l’encaissement.
-
-153.011.1
-
-78
 
 11 Voie de service
 Art. 207
@@ -3819,16 +3904,16 @@ l’article 54 LPers.
 3
 En cas de litige concernant le droit aux allocations familiales, la caisse de
 compensation familiale rend une décision. *
+
+153.011.1
+
+80
+
 4
 
 Dans les autres cas, notamment en cas de litige concernant la progression individuelle du traitement, une décision est rendue par l’autorité d’engagement
 ou l’unité administrative qui est pour le canton partie contractuelle aux rapports
 de travail. *
-
-79
-
-153.011.1
-
 Art. 210
 Litiges concernant la progression individuelle du traitement
 1
@@ -3850,12 +3935,11 @@ Art. 211
 Procédure de conciliation selon la loi sur l’égalité
 1
 L'autorité d'engagement représente le canton en tant qu'employeur dans les
-procédures de conciliation selon la loi du 16 novembre 1998 portant introduction de la loi fédérale sur l'égalité entre femmes et hommes (LiLEg) 1). *
+procédures de conciliation selon la loi du 16 novembre 1998 portant introduction de la loi fédérale sur l'égalité entre femmes et hommes (LiLEg)9). *
 2
 
 Dans les cas d’élection par le peuple ou le Grand Conseil, les autorités suivantes agissent à la place de l’autorité d’engagement: *
-a * la Direction de la magistrature pour les membres des autorités judiciaires
-et du Ministère public,
+a * la Direction administrative de la magistrature pour les membres des autorités judiciaires et du Ministère public,
 b* …
 c * la Direction de l'intérieur et de la justice pour les préfets et préfètes ainsi
 que le délégué ou la déléguée à la protection des données,
@@ -3869,32 +3953,33 @@ harcèlement. *
 
 L'autorité d'engagement est tenue de s'engager au fond dans la procédure de
 conciliation. *
-Le canton est représenté à l’audience de conciliation par l’autorité d'engagement ou par une personne désignée par elle. Le représentant ou la représentante peut s'y faire accompagner pour se faire conseiller. *
-5
-
-1)
+9)
 
 RSB 152.072
 
+81
+
 153.011.1
 
-80
+5
+
+Le canton est représenté à l’audience de conciliation par l’autorité d'engagement ou par une personne désignée par elle. Le représentant ou la représentante peut s'y faire accompagner pour se faire conseiller. *
+6
 
 L’autorité d’engagement concernée informe l’Office du personnel dès qu’elle
 a connaissance du dépôt d’une requête de conciliation auprès de l’autorité cantonale de conciliation. *
-6
-
 7
 
 La signature d’un arrangement requiert l’accord de l’Office du personnel. Si
 l’arrangement est conclu par une Direction ou par la Chancellerie d’Etat, il requiert l’accord de la Direction des finances. Si la Direction des finances conclut
 un arrangement, il requiert l’accord de la Direction de l’intérieur et de la justice.
 Ne sont pas subordonnés à un accord les arrangements signés par la Direction
-de la magistrature, par une autorité judiciaire ou par le Ministère public. *
+administrative de la magistrature, par une autorité judiciaire ou par le Ministère
+public. *
 Art. 212
 Copie de la décision à l’Office du personnel
 1
-L’autorité d'engagement informe l’Office du personnel par une copie des décisions rendues dans les litiges concernant la création initiale de rapports de travail d’employé ou d'employée, l’affectation à une classe de traitement et la mo dification ou la résiliation des rapports de travail. *
+L’autorité d'engagement informe l’Office du personnel par une copie des décisions rendues dans les litiges concernant la création initiale de rapports de travail d’employé ou d'employée, l’affectation à une classe de traitement et la modification ou la résiliation des rapports de travail. *
 
 13 Dispositions transitoires et dispositions finales
 Art. 213
@@ -3907,22 +3992,23 @@ Primes de fidélité
 Les personnes dont les rapports de travail ont été établis entre le 1 er juillet
 1980 et le 30 juin 1985 reçoivent après 25 ans de service une prime de fidélité
 s’élevant à 1/13e du traitement annuel.
+2
+
 Les personnes dont les rapports de travail ont été établis entre le 1 er juillet
 1985 et le 30 juin 1990 reçoivent, après 20 ans de service et après 25 ans de
 service, une prime de fidélité s’élevant à 1/13e du traitement annuel.
-2
-
 3
 
-Les personnes qui devraient toucher une prime de fidélité parce qu'elles atteignent 30, 35, 40 ou 45 ans de service entre le 1 er juillet 2005 et le 31 décembre 2005, reçoivent une prime de fidélité s'élevant à 1/13 e du traitement annuel. *
-La prime de fidélité peut être convertie totalement ou partiellement en congé
-payé.
-4
-
-81
+Les personnes qui devraient toucher une prime de fidélité parce qu'elles atteignent 30, 35, 40 ou 45 ans de service entre le 1 er juillet 2005 et le 31 décembre 2005, reçoivent une prime de fidélité s'élevant à 1/13e du traitement annuel. *
 
 153.011.1
 
+82
+
+4
+
+La prime de fidélité peut être convertie totalement ou partiellement en congé
+payé.
 Art. 215
 Maternité
 1
@@ -3941,17 +4027,17 @@ Le droit à deux jours de vacances supplémentaires en vertu de l’article 144,
 alinéa 1 entre en vigueur le 1er janvier 2006.
 2
 
-Les jours fériés et les jours chômés qui tombent en fin de semaine sont com pensés jusqu’au 31 décembre 2005 selon une circulaire de l’Office du personnel.
+Les jours fériés et les jours chômés qui tombent en fin de semaine sont compensés jusqu’au 31 décembre 2005 selon une circulaire de l’Office du personnel.
 Art. 218
 Licenciement non fautif
 1
 Les agents et agentes qui sont menacés de licenciement et qui sont annoncés par écrit avant le 30 juin 2005 à l’Office du personnel en vue d’un replacement, ont droit en cas de licenciement non fautif aux prestations selon l'ancien
 droit prévues à l’article 51 du règlement n° 1, affiliation et prestations, de la
 Caisse de pension bernoise (version du 27 septembre 1993, révisée le 1 er
-juillet 2001)1) si l'ancien droit prévoit une réglementation plus favorable.
-Le cumul des prestations selon l'ancien droit avec l’indemnité de départ prévue à l’article 123 est exclu.
+juillet 2001)10) si l'ancien droit prévoit une réglementation plus favorable.
 2
 
+Le cumul des prestations selon l'ancien droit avec l’indemnité de départ prévue à l’article 123 est exclu.
 Art. 219
 Personnel de nettoyage
 1
@@ -3959,13 +4045,13 @@ Les échelons de traitement octroyés avant le 1 er juillet 2005 qui dépassent 
 valeur de 40 échelons de traitement en vertu du nouveau droit restent acquis
 aux personnes concernées même après le 1er juillet 2005.
 
-1)
+10)
 
 RSB 153.411.101
 
-153.011.1
+83
 
-82
+153.011.1
 
 Art. 220
 Autorisations accordées en vertu de l’ancien droit
@@ -4014,18 +4100,19 @@ Les actes législatifs suivants sont modifiés:
 1.
 2.
 
-1)
-2)
+Ordonnance du 27 mai 1998 sur l’Université (OUni):11)
+Ordonnance du 22 mars 2000 sur les conditions d’engagement des médecins d’hôpitaux:12)
 
-Ordonnance du 27 mai 1998 sur l’Université (OUni): 1)
-Ordonnance du 22 mars 2000 sur les conditions d’engagement des médecins d’hôpitaux:2)
+11)
 
 Abrogée par O du 12.9.2012 sur l'Université (OUni); RSB 436.111.1
-Abrogée par O du 27.1.2010 sur les rapports de travail des médecins-assistants et médecinsassistantes ainsi que des chefs et cheffes de clinique dans les institutions psychiatriques canto nales (OTACP); RSB 811.123
+Abrogée par O du 27.1.2010 sur les rapports de travail des médecins-assistants et médecinsassistantes ainsi que des chefs et cheffes de clinique dans les institutions psychiatriques cantonales (OTACP); RSB 811.123
 
-83
+12)
 
 153.011.1
+
+84
 
 Art. 225
 Abrogation d’actes législatifs
@@ -4056,10 +4143,10 @@ le compte épargne-temps.
 
 Ces soldes sont représentés individuellement au 31 décembre 2006.
 
-Les personnes concernées ont jusqu'au 31 mars 2007 pour communiquer définitivement à leur unité administrative la solution (al. 1) qu'elles ont choisie
-pour résorber leur solde.
 3
 
+Les personnes concernées ont jusqu'au 31 mars 2007 pour communiquer définitivement à leur unité administrative la solution (al. 1) qu'elles ont choisie
+pour résorber leur solde.
 4
 
 Les chefs et les cheffes d'office déterminent en dernier ressort, en tenant raisonnablement compte des besoins personnels du collaborateur ou de la collaboratrice et de l'intérêt du service, la façon dont le solde doit être résorbé.
@@ -4070,18 +4157,20 @@ Art. T2-1 *
 Les prétentions qui portent sur une différence de montants d'allocations découlant de la nouvelle réglementation des allocations familiales et des allocations d'entretien peuvent être présentées par écrit et dûment motivées lorsque
 la personne concernée quitte le service du canton ou lors de l'extinction complète du droit aux allocations, la période prise en compte étant de dix ans au
 maximum. Ces demandes doivent être adressées à l'Office du personnel jusqu'au 31 décembre 2018 au plus tard.
+2
+
 Les obligations de remboursement contractées avant le 31 décembre 2008
 sont à faire valoir conformément à l'ancien droit.
-2
+
+85
 
 153.011.1
 
-84
+3
 
 Les demandes de reclassement en attente à la commission du personnel le
 31 décembre 2008 continuent d'être traitées de plein droit par la commission
 d'évaluation.
-3
 
 T3 Dispositions transitoires de la modification du 17.10.2012 *
 Art. T3-1 *
@@ -4089,17 +4178,18 @@ Art. T3-1 *
 Les soldes horaires disponibles sur les comptes épargne-temps et dépassant
 125 jours doivent être pris par compensation ou indemnisés financièrement
 dans un délai de trois ans. Cela vaut également pour les soldes horaires de
-travail annualisé qui dépassent les 100 heures au 1 er janvier 2013. La compensation est planifiée d'entente avec le supérieur ou la supérieure et nécessite
+travail annualisé qui dépassent les 100 heures au 1er janvier 2013. La compensation est planifiée d'entente avec le supérieur ou la supérieure et nécessite
 son approbation. Les besoins inhérents au service sont également déterminants à cet égard. Il est possible, sur demande, d'obtenir une indemnisation financière échelonnée. L'alinéa 2 est réservé.
 2
 
 En outre, dans le cadre d'une action unique et sur demande des personnes
-concernées, les CET contenant jusqu'à 125 jours au 1 er janvier 2013 peuvent
+concernées, les CET contenant jusqu'à 125 jours au 1er janvier 2013 peuvent
 faire l'objet, dans les trois ans, d'une indemnisation financière jusqu'à atteindre
 un solde minimal de 25 jours. Il est possible, sur demande, d'obtenir une indemnisation financière échelonnée.
+3
+
 L'Office du personnel règle l'uniformité des aspects administratifs au moyen
 d'une directive.
-3
 
 T4 Dispositions transitoires de la modification du 28.10.2015 *
 Art. T4-1 *
@@ -4112,16 +4202,18 @@ Les soldes horaires disponibles sur les CET qui excèdent 50 jours doivent
 En outre, d’entente avec le chef ou la cheffe d’office et avec son accord, les
 CET comprenant jusqu’à 50 jours peuvent, une seule fois et sur demande de la
 personne concernée, faire l’objet d’un paiement dans le même délai jusqu’à atteindre un solde minimal de 20 jours.
-Le paiement des soldes disponibles sur les CET peut être échelonné d’entente avec la personne concernée.
 3
 
-85
+Le paiement des soldes disponibles sur les CET peut être échelonné d’entente avec la personne concernée.
 
 153.011.1
 
+86
+
+4
+
 L’Office du personnel règle l’uniformité des aspects administratifs par voie
 d’instruction.
-4
 
 T5 Dispositions transitoires de la modification du 9.11.2016 *
 Art. T5-1 *
@@ -4154,19 +4246,19 @@ d'instruction.
 Art. T5-2 (nouveau) *
 1
 Les articles 33, 38, 39, 40a et 49, ainsi que les annexes 2 et 4, sur lesquels
-se fondent le passage au nouveau système salarial et l'introduction de la progression dégressive des traitements avec les changements concernant le traitement de départ, ne sont applicables qu'à partir du 1 er juillet 2017.
+se fondent le passage au nouveau système salarial et l'introduction de la progression dégressive des traitements avec les changements concernant le traitement de départ, ne sont applicables qu'à partir du 1er juillet 2017.
 Art. T5-3 (nouveau) *
 1
 L'ordonnance du 13 septembre 2006 concernant le traitement de départ et la
-progression du traitement après la formation professionnelle de base (ordonnance sur les échelons de départ, OED)1) reste applicable jusqu'au 1er juillet
+progression du traitement après la formation professionnelle de base (ordonnance sur les échelons de départ, OED)13) reste applicable jusqu'au 1er juillet
 2017.
-1)
+13)
 
 RSB 153.011.3
 
-153.011.1
+87
 
-86
+153.011.1
 
 T6 Dispositions transitoires de la modification du 06.11.2019 *
 Art. T6-1 * Introduction de l’horaire de travail fondé sur la confiance
@@ -4178,13 +4270,14 @@ soldes de l’horaire de travail annualisé existants à cette date.
 
 Les soldes horaires positifs sont payés sans qu’il soit nécessaire d’obtenir
 une autorisation lorsqu’ils ne dépassent pas 100 heures.
+3
+
 Pour les soldes horaires positifs qui dépassent le maximum autorisé de 100
 heures, le paiement nécessite l’accord du membre du Conseil-exécutif concerné, du chancelier ou de la chancelière, du président ou de la présidente de la
 Direction de la magistrature, du secrétaire général ou de la secrétaire générale
 du Grand Conseil, du délégué ou de la déléguée à la protection des données,
 du chef ou de la cheffe du Contrôle des finances. Si cet accord est refusé, les
 heures excédant le solde maximal autorisé sont perdues sans compensation.
-3
 
 T7 Disposition transitoire de la modification du 11.11.2020 *
 Art. T7-1 * Temps de service déterminant
@@ -4196,7 +4289,7 @@ conformément au droit en vigueur jusqu’à cette date.
 T8 Dispositions transitoires de la modification du 06.04.2022 *
 Art. T8-1 * Droit applicable
 1
-La modification de l'article 10, alinéa 4 s'appliquent à partir du 1 er janvier
+La modification de l'article 10, alinéa 4 s'appliquent à partir du 1er janvier
 2023.
 
 T9 Dispositions transitoires de la modification du 23.11.2022 *
@@ -4206,17 +4299,17 @@ Les personnes concernées par le transfert, au 1 er janvier 2023, de la fonction
 de «collaboratrice artisane/collaborateur artisan» dans la fonction de «collaboratrice/collaborateur du service de nettoyage» et qui ont dépassé l'échelon de
 traitement 45 ne sont pas rétrogradées.
 
-87
+153.011.1
 Berne, le 18 mai 2005
 
-153.011.1
+88
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 
-153.011.1
+89
 
-88
+153.011.1
 
 Tableau des modifications par date de décision
 Décision
@@ -4437,7 +4530,7 @@ modifié
 06-100
 06-100
 
-89
+153.011.1
 Décision
 13.09.2006
 13.09.2006
@@ -4484,7 +4577,7 @@ Décision
 13.09.2006
 13.09.2006
 
-153.011.1
+90
 Entrée en vigueur
 01.01.2007
 01.01.2007
@@ -4672,7 +4765,7 @@ modifié
 06-100
 06-100
 
-153.011.1
+91
 Décision
 13.09.2006
 13.09.2006
@@ -4719,7 +4812,7 @@ Décision
 15.10.2008
 15.10.2008
 
-90
+153.011.1
 Entrée en vigueur
 01.01.2007
 01.01.2007
@@ -4898,241 +4991,6 @@ modifié
 08-10
 08-10
 08-73
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-
-91
-Décision
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-
-153.011.1
-Entrée en vigueur
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 15 al. 2
-Art. 15 al. 2, a
-Art. 15 al. 2, i
-Art. 16 al. 1
-Art. 16 al. 2
-Art. 16 al. 3
-Titre 3.2
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 19
-Art. 20
-Art. 21
-Art. 26 al. 1
-Art. 29 al. 1
-Art. 30 al. 2
-Titre 3.6
-Art. 30a
-Art. 34 al. 3
-Art. 34a
-Art. 48
-Art. 49 al. 1, a
-Art. 49 al. 1, b
-Art. 49 al. 1, c
-Art. 49 al. 1, d
-Art. 52 al. 3
-Art. 52a
-Art. 53
-Art. 56 al. 2
-Art. 56 al. 4
-Art. 60 al. 4
-Art. 65 al. 1
-Art. 65 al. 1, a
-Art. 65 al. 1, b
-Art. 69
-Art. 69 al. 1
-Titre 5.1.1
-Art. 76
-Art. 76 al. 1
-Art. 76 al. 2
-Art. 76 al. 2, a
-Art. 76 al. 2, b
-Art. 76 al. 3
-
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-modifié
-introduit
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
 08-114
 08-114
 08-114
@@ -5242,95 +5100,95 @@ Modification
 
 Référence ROB
 
-Art. 77 al. 1
-Art. 77 al. 2
-Art. 78
-Art. 78 al. 1
-Art. 78 al. 1, a
-Art. 78 al. 1, b
-Art. 78 al. 1, c
-Art. 78 al. 1, d
-Art. 78 al. 2
-Art. 78 al. 2, a
-Art. 78 al. 2, b
-Art. 78 al. 2, c
-Art. 78 al. 2, d
-Art. 79
-Art. 79 al. 1
-Art. 79 al. 1, a
-Art. 79 al. 1, b
-Art. 79 al. 1, c
-Art. 79 al. 1, d
-Art. 79 al. 1, e
-Art. 79 al. 2
-Titre 5.1.1a
-Art. 79a
-Art. 96 al. 1
-Art. 137 al. 1
-Art. 141 al. 1
-Art. 149 al. 3
-Art. 149a
-Art. 154 al. 1
-Art. 156 al. 4, b
-Art. 156 al. 4, c
-Art. 160c al. 2
-Art. 168 al. 2
-Art. 176 al. 1
-Art. 179 al. 1, a
-Art. 180 al. 1
-Art. 180 al. 1, c
-Art. 181 al. 1
-Art. 185
-Art. 185 al. 1
-Art. 185 al. 2
-Art. 187
-Art. 192 al. 1
-Art. 192 al. 2
+Art. 15 al. 2
+Art. 15 al. 2, a
+Art. 15 al. 2, i
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 16 al. 3
+Titre 3.2
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 19
+Art. 20
+Art. 21
+Art. 26 al. 1
+Art. 29 al. 1
+Art. 30 al. 2
+Titre 3.6
+Art. 30a
+Art. 34 al. 3
+Art. 34a
+Art. 48
+Art. 49 al. 1, a
+Art. 49 al. 1, b
+Art. 49 al. 1, c
+Art. 49 al. 1, d
+Art. 52 al. 3
+Art. 52a
+Art. 53
+Art. 56 al. 2
+Art. 56 al. 4
+Art. 60 al. 4
+Art. 65 al. 1
+Art. 65 al. 1, a
+Art. 65 al. 1, b
+Art. 69
+Art. 69 al. 1
+Titre 5.1.1
+Art. 76
+Art. 76 al. 1
+Art. 76 al. 2
+Art. 76 al. 2, a
+Art. 76 al. 2, b
+Art. 76 al. 3
 
 modifié
-introduit
-titre modifié
 modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
+abrogé
 modifié
 modifié
 modifié
 abrogé
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 titre modifié
 modifié
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
 introduit
 abrogé
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 
 08-114
 08-114
@@ -5422,9 +5280,244 @@ Décision
 15.10.2008
 15.10.2008
 15.10.2008
-29.10.2008
+15.10.2008
 
 153.011.1
+Entrée en vigueur
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 77 al. 1
+Art. 77 al. 2
+Art. 78
+Art. 78 al. 1
+Art. 78 al. 1, a
+Art. 78 al. 1, b
+Art. 78 al. 1, c
+Art. 78 al. 1, d
+Art. 78 al. 2
+Art. 78 al. 2, a
+Art. 78 al. 2, b
+Art. 78 al. 2, c
+Art. 78 al. 2, d
+Art. 79
+Art. 79 al. 1
+Art. 79 al. 1, a
+Art. 79 al. 1, b
+Art. 79 al. 1, c
+Art. 79 al. 1, d
+Art. 79 al. 1, e
+Art. 79 al. 2
+Titre 5.1.1a
+Art. 79a
+Art. 96 al. 1
+Art. 137 al. 1
+Art. 141 al. 1
+Art. 149 al. 3
+Art. 149a
+Art. 154 al. 1
+Art. 156 al. 4, b
+Art. 156 al. 4, c
+Art. 160c al. 2
+Art. 168 al. 2
+Art. 176 al. 1
+Art. 179 al. 1, a
+Art. 180 al. 1
+Art. 180 al. 1, c
+Art. 181 al. 1
+Art. 185
+Art. 185 al. 1
+Art. 185 al. 2
+Art. 187
+Art. 192 al. 1
+Art. 192 al. 2
+
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+
+153.011.1
+Décision
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+29.10.2008
+
+94
 Entrée en vigueur
 01.01.2009
 01.01.2009
@@ -5612,7 +5705,7 @@ Contenu modifié
 08-114
 08-125
 
-153.011.1
+95
 Décision
 08.04.2009
 12.05.2010
@@ -5659,7 +5752,7 @@ Décision
 18.08.2010
 18.08.2010
 
-94
+153.011.1
 Entrée en vigueur
 01.07.2009
 01.08.2010
@@ -5847,7 +5940,7 @@ modifié
 10-65
 10-65
 
-95
+153.011.1
 Décision
 18.08.2010
 18.08.2010
@@ -5894,7 +5987,7 @@ Décision
 17.10.2012
 17.10.2012
 
-153.011.1
+96
 Entrée en vigueur
 01.01.2011
 01.01.2011
@@ -6060,241 +6153,6 @@ modifié
 11-114
 11-114
 11-129
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-
-153.011.1
-Décision
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-
-96
-Entrée en vigueur
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 53
-Art. 60 al. 3
-Art. 60 al. 4
-Art. 60 al. 5
-Art. 79a
-Art. 79b
-Art. 95 al. 3
-Art. 97 al. 1
-Art. 97 al. 2
-Art. 108
-Art. 113 al. 3
-Art. 114b
-Art. 114c
-Art. 123 al. 3
-Art. 129
-Art. 129a al. 2
-Art. 129b
-Art. 131
-Art. 139 al. 1
-Art. 144 al. 1
-Art. 144 al. 1, a
-Art. 144 al. 1, b
-Art. 144 al. 1, c
-Art. 144 al. 2
-Art. 144 al. 2, a
-Art. 144 al. 2, b
-Art. 144 al. 2, c
-Art. 146 al. 3
-Art. 149 al. 1, a
-Art. 149 al. 1, b
-Art. 149 al. 1, c
-Art. 149 al. 2
-Art. 149 al. 3
-Art. 149a
-Art. 149a al. 1
-Art. 149a al. 2
-Art. 149a al. 3
-Art. 150 al. 2
-Art. 150 al. 3
-Art. 156 al. 1, a
-Art. 156 al. 1, b
-Art. 156 al. 1, c
-Art. 156 al. 4
-Art. 160b al. 1
-
-modifié
-modifié
-modifié
-introduit
-titre modifié
-introduit
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-titre modifié
-introduit
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
 12-93
 12-93
 12-93
@@ -6342,27 +6200,27 @@ Décision
 17.10.2012
 17.10.2012
 17.10.2012
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-26.02.2014
-26.02.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
 
 153.011.1
 Entrée en vigueur
@@ -6388,7 +6246,242 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 53
+Art. 60 al. 3
+Art. 60 al. 4
+Art. 60 al. 5
+Art. 79a
+Art. 79b
+Art. 95 al. 3
+Art. 97 al. 1
+Art. 97 al. 2
+Art. 108
+Art. 113 al. 3
+Art. 114b
+Art. 114c
+Art. 123 al. 3
+Art. 129
+Art. 129a al. 2
+Art. 129b
+Art. 131
+Art. 139 al. 1
+Art. 144 al. 1
+Art. 144 al. 1, a
+Art. 144 al. 1, b
+Art. 144 al. 1, c
+Art. 144 al. 2
+Art. 144 al. 2, a
+Art. 144 al. 2, b
+Art. 144 al. 2, c
+Art. 146 al. 3
+Art. 149 al. 1, a
+Art. 149 al. 1, b
+Art. 149 al. 1, c
+Art. 149 al. 2
+Art. 149 al. 3
+Art. 149a
+Art. 149a al. 1
+Art. 149a al. 2
+Art. 149a al. 3
+Art. 150 al. 2
+Art. 150 al. 3
+Art. 156 al. 1, a
+Art. 156 al. 1, b
+Art. 156 al. 1, c
+Art. 156 al. 4
+Art. 160b al. 1
+
+modifié
+modifié
+modifié
+introduit
+titre modifié
+introduit
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+titre modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+
+153.011.1
+Décision
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+26.02.2014
+26.02.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+
+98
+Entrée en vigueur
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2012
+01.01.2013
 01.06.2014
 01.06.2014
 01.06.2014
@@ -6552,7 +6645,7 @@ introduit
 14-96
 14-96
 
-153.011.1
+99
 Décision
 22.10.2014
 22.10.2014
@@ -6599,7 +6692,7 @@ Décision
 22.10.2014
 22.10.2014
 
-98
+153.011.1
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -6787,7 +6880,7 @@ introduit
 14-96
 14-96
 
-99
+153.011.1
 Décision
 22.10.2014
 22.10.2014
@@ -6834,7 +6927,7 @@ Décision
 09.11.2016
 09.11.2016
 
-153.011.1
+100
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -7022,10 +7115,10 @@ introduit
 16-084
 16-084
 
-153.011.1
+101
 Décision
 
-100
+153.011.1
 
 09.11.2016
 09.11.2016
@@ -7256,7 +7349,7 @@ Art. 11 al. 1
 17-057
 17-057
 
-101
+153.011.1
 Décision
 08.11.2017
 08.11.2017
@@ -7303,7 +7396,7 @@ Décision
 06.11.2019
 06.11.2019
 
-153.011.1
+102
 Entrée en vigueur
 01.01.2018
 01.01.2018
@@ -7480,241 +7573,6 @@ modifié
 19-017
 19-033
 19-069
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-
-153.011.1
-Décision
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-
-102
-Entrée en vigueur
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 17 al. 1
-Art. 18 al. 2
-Art. 18 al. 2a
-Art. 22 al. 2
-Art. 24 al. 1
-Art. 30a al. 3, d
-Art. 30a al. 4
-Art. 38 al. 3
-Art. 38 al. 4
-Art. 40a al. 1
-Art. 45 al. 1
-Art. 46 al. 4
-Art. 47 al. 3
-Art. 49 al. 1, c
-Art. 49 al. 1, d
-Art. 57 al. 1
-Art. 57 al. 3
-Art. 59
-Art. 80 al. 1
-Art. 80 al. 4
-Art. 80 al. 4, a
-Art. 80 al. 4, b
-Art. 80 al. 4a
-Art. 80 al. 4b
-Art. 80 al. 4c
-Art. 80 al. 4d
-Art. 80 al. 4e
-Art. 80 al. 5
-Art. 81 al. 3
-Art. 81 al. 5
-Art. 84 al. 2
-Art. 84 al. 3
-Art. 84a al. 2
-Art. 102 al. 1
-Art. 111 al. 2
-Art. 114a al. 1
-Art. 123 al. 2a
-Art. 128
-Art. 129
-Art. 129a
-Titre 6.1.1a
-Art. 136a
-Art. 136b
-Art. 136c
-
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-introduit
-introduit
-abrogé
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
-19-066
 19-066
 19-066
 19-066
@@ -7759,6 +7617,241 @@ Décision
 06.11.2019
 06.11.2019
 06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+
+153.011.1
+Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 17 al. 1
+Art. 18 al. 2
+Art. 18 al. 2a
+Art. 22 al. 2
+Art. 24 al. 1
+Art. 30a al. 3, d
+Art. 30a al. 4
+Art. 38 al. 3
+Art. 38 al. 4
+Art. 40a al. 1
+Art. 45 al. 1
+Art. 46 al. 4
+Art. 47 al. 3
+Art. 49 al. 1, c
+Art. 49 al. 1, d
+Art. 57 al. 1
+Art. 57 al. 3
+Art. 59
+Art. 80 al. 1
+Art. 80 al. 4
+Art. 80 al. 4, a
+Art. 80 al. 4, b
+Art. 80 al. 4a
+Art. 80 al. 4b
+Art. 80 al. 4c
+Art. 80 al. 4d
+Art. 80 al. 4e
+Art. 80 al. 5
+Art. 81 al. 3
+Art. 81 al. 5
+Art. 84 al. 2
+Art. 84 al. 3
+Art. 84a al. 2
+Art. 102 al. 1
+Art. 111 al. 2
+Art. 114a al. 1
+Art. 123 al. 2a
+Art. 128
+Art. 129
+Art. 129a
+Titre 6.1.1a
+Art. 136a
+Art. 136b
+Art. 136c
+
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+19-066
+
+153.011.1
+Décision
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
 20.11.2019
 21.10.2020
 11.11.2020
@@ -7773,7 +7866,7 @@ Décision
 11.11.2020
 11.11.2020
 
-153.011.1
+104
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -7961,7 +8054,7 @@ abrogé
 20-117
 20-117
 
-153.011.1
+105
 Décision
 11.11.2020
 11.11.2020
@@ -8008,7 +8101,7 @@ Décision
 23.11.2022
 23.11.2022
 
-104
+153.011.1
 Entrée en vigueur
 01.01.2021
 01.01.2021
@@ -8196,7 +8289,7 @@ modifié
 22-110
 22-110
 
-105
+153.011.1
 Décision
 23.11.2022
 23.11.2022
@@ -8243,7 +8336,7 @@ Décision
 23.11.2022
 23.11.2022
 
-153.011.1
+106
 Entrée en vigueur
 01.01.2023
 01.01.2023
@@ -8431,10 +8524,10 @@ introduit
 22-110
 22-110
 
-153.011.1
+107
 Décision
 
-106
+153.011.1
 Elément
 
 Modification
@@ -8666,17 +8759,99 @@ modifié
 22-110
 23-006
 
-107
+153.011.1
 Décision
 11.01.2023
 11.01.2023
 11.01.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
 
-153.011.1
+108
 Entrée en vigueur
 01.03.2023
 01.03.2023
 01.03.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -8687,18 +8862,271 @@ Référence ROB
 Art. 164 al. 1a
 Art. 177 al. 1
 Art. 207 al. 1
+Art. 2 al. 3, a
+Art. 2 al. 3, b
+Art. 10 al. 3
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 12 al. 1
+Art. 14 al. 1, c
+Art. 30a al. 3, c
+Art. 35 al. 2
+Art. 38 al. 2
+Art. 42 al. 1
+Art. 43 al. 1
+Art. 45 al. 3
+Art. 46 al. 1
+Art. 57 al. 4
+Titre 4.6
+Art. 60 al. 1b
+Art. 60 al. 5
+Art. 60a
+Art. 60a al. 1
+Art. 60a al. 1, a
+Art. 60a al. 1, b
+Art. 60a al. 3
+Art. 60a al. 3a
+Art. 60a al. 3b
+Art. 60a al. 4
+Art. 60a1
+Art. 73 al. 2
+Art. 88 al. 2
+Art. 103 al. 1
+Art. 105 al. 1
+Art. 111 al. 2
+Titre 5.3.6
+Art. 114d
+Art. 136b al. 1
+Art. 136b al. 2
+Art. 136b al. 4
+Art. 136c al. 1
+Art. 136c al. 2
+Art. 136c al. 3
+Art. 136f al. 2
 
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+introduit
+abrogé
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 23-006
 23-006
 23-006
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+
+109
+Décision
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+
+153.011.1
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 141 al. 2
+Art. 141 al. 2, a
+Art. 141 al. 2, b
+Art. 141 al. 2, c
+Art. 142a
+Art. 144 al. 1
+Art. 144 al. 2
+Art. 146 al. 3
+Art. 150 al. 2
+Art. 150 al. 3
+Art. 154 al. 3
+Art. 156 al. 2
+Art. 156 al. 4, f
+Art. 160b al. 1a
+Art. 160b al. 3
+Art. 160b al. 4
+Art. 160g al. 2
+Art. 195 al. 1
+Art. 197 al. 2
+Art. 211 al. 1
+Art. 211 al. 2, a
+Art. 211 al. 7
+Annexe 1
+
+modifié
+introduit
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
+
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
+23-089
 
 153.011.1
 
-108
+110
 
 Tableau des modifications par disposition
 Elément
@@ -8710,6 +9138,8 @@ Art. 1 al. 3
 Art. 2 al. 1
 Art. 2 al. 2
 Art. 2 al. 3
+Art. 2 al. 3, a
+Art. 2 al. 3, b
 Art. 2 al. 7
 Art. 2 al. 7
 Art. 4
@@ -8739,19 +9169,19 @@ Art. 9 al. 2, b
 Art. 9a
 Titre 2
 Art. 10 al. 3
+Art. 10 al. 3
 Art. 10 al. 4
 Art. 10 al. 4
 Art. 10 al. 4
 Art. 10 al. 4, a
-Art. 10 al. 4, b
-Art. 10 al. 4, c
-Art. 11
 
 18.05.2005
 21.10.2020
 18.08.2010
 18.08.2010
 18.08.2010
+29.11.2023
+29.11.2023
 17.10.2012
 19.02.2014
 15.10.2008
@@ -8781,13 +9211,11 @@ Art. 11
 13.09.2006
 08.11.2017
 18.08.2010
+29.11.2023
 05.07.2017
 06.11.2019
 06.04.2022
 06.04.2022
-06.04.2022
-06.04.2022
-08.11.2017
 
 Entrée en vigueur
 01.07.2005
@@ -8795,6 +9223,8 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2024
+01.01.2024
 01.01.2013
 01.06.2014
 01.01.2009
@@ -8824,13 +9254,11 @@ Entrée en vigueur
 01.01.2007
 01.01.2018
 01.01.2011
+01.01.2024
 01.08.2017
 01.01.2020
 01.05.2022
 01.05.2022
-01.05.2022
-01.05.2022
-01.01.2018
 
 Modification
 
@@ -8841,6 +9269,8 @@ modifié
 abrogé
 modifié
 introduit
+modifié
+modifié
 introduit
 modifié
 titre modifié
@@ -8870,19 +9300,19 @@ modifié
 introduit
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
 introduit
-introduit
-introduit
-titre modifié
 
 05-42
 20-105
 10-65
 10-65
 10-65
+23-089
+23-089
 12-93
 14-28
 08-114
@@ -8912,15 +9342,13 @@ titre modifié
 06-100
 17-057
 10-65
+23-089
 17-036
 19-066
 22-037
 22-037
-22-037
-22-037
-17-057
 
-109
+111
 
 153.011.1
 
@@ -8928,9 +9356,13 @@ Elément
 
 Décision
 
+Art. 10 al. 4, b
+Art. 10 al. 4, c
+Art. 11
 Art. 11 al. 1
 Art. 11 al. 1
 Art. 11 al. 1
+Art. 11 al. 2
 Art. 11 al. 2
 Art. 11 al. 2
 Art. 11 al. 2a
@@ -8938,9 +9370,11 @@ Art. 11 al. 2b
 Art. 11 al. 2c
 Art. 11 al. 3
 Art. 11 al. 3
+Art. 11 al. 3
 Art. 11 al. 4
 Art. 11 al. 5
 Art. 11 al. 5
+Art. 12 al. 1
 Art. 12 al. 1
 Art. 12 al. 1
 Art. 12 al. 2
@@ -8954,6 +9388,7 @@ Art. 13 al. 5
 Art. 14 al. 1
 Art. 14 al. 1, c
 Art. 14 al. 1, c
+Art. 14 al. 1, c
 Art. 14 al. 1, d
 Art. 15
 Art. 15 al. 1
@@ -8965,6 +9400,200 @@ Art. 15 al. 2, f
 Art. 15 al. 2, i
 Art. 15 al. 3
 Art. 16 al. 1
+
+06.04.2022
+06.04.2022
+08.11.2017
+17.10.2012
+08.11.2017
+16.11.2022
+18.08.2010
+08.11.2017
+29.11.2023
+08.11.2017
+08.11.2017
+08.11.2017
+17.10.2012
+08.11.2017
+29.11.2023
+18.08.2010
+22.02.2006
+18.08.2010
+18.08.2010
+11.11.2020
+29.11.2023
+18.08.2010
+08.11.2017
+08.11.2017
+08.11.2017
+15.10.2008
+06.11.2019
+15.10.2008
+23.11.2022
+15.10.2008
+18.08.2010
+06.11.2019
+29.11.2023
+18.08.2010
+15.10.2008
+15.10.2008
+23.11.2022
+15.10.2008
+23.11.2022
+15.10.2008
+08.11.2017
+15.10.2008
+23.11.2022
+15.10.2008
+
+Entrée en vigueur
+01.05.2022
+01.05.2022
+01.01.2018
+01.01.2013
+01.01.2018
+01.01.2023
+01.01.2011
+01.01.2018
+01.01.2024
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2013
+01.01.2018
+01.01.2024
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2021
+01.01.2024
+01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2009
+01.01.2020
+01.01.2009
+01.01.2023
+01.01.2009
+01.01.2011
+01.01.2020
+01.01.2024
+01.01.2011
+01.01.2009
+01.01.2009
+01.01.2023
+01.01.2009
+01.01.2023
+01.01.2009
+01.01.2018
+01.01.2009
+01.01.2023
+01.01.2009
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+
+22-037
+22-037
+17-057
+12-93
+17-057
+22-099
+10-65
+17-057
+23-089
+17-057
+17-057
+17-057
+12-93
+17-057
+23-089
+10-65
+06-34
+10-65
+10-65
+20-117
+23-089
+10-65
+17-057
+17-057
+17-057
+08-114
+19-066
+08-114
+22-110
+08-114
+10-65
+19-066
+23-089
+10-65
+08-114
+08-114
+22-110
+08-114
+22-110
+08-114
+17-057
+08-114
+22-110
+08-114
+
+153.011.1
+
+112
+
+Elément
+
+Décision
+
 Art. 16 al. 2
 Art. 16 al. 2
 Art. 16 al. 3
@@ -8972,200 +9601,6 @@ Art. 17 al. 1
 Titre 3.2
 Art. 18
 Art. 18 al. 1
-
-17.10.2012
-08.11.2017
-16.11.2022
-18.08.2010
-08.11.2017
-08.11.2017
-08.11.2017
-08.11.2017
-17.10.2012
-08.11.2017
-18.08.2010
-22.02.2006
-18.08.2010
-18.08.2010
-11.11.2020
-18.08.2010
-08.11.2017
-08.11.2017
-08.11.2017
-15.10.2008
-06.11.2019
-15.10.2008
-23.11.2022
-15.10.2008
-18.08.2010
-06.11.2019
-18.08.2010
-15.10.2008
-15.10.2008
-23.11.2022
-15.10.2008
-23.11.2022
-15.10.2008
-08.11.2017
-15.10.2008
-23.11.2022
-15.10.2008
-15.10.2008
-11.11.2020
-15.10.2008
-06.11.2019
-15.10.2008
-15.10.2008
-13.09.2006
-
-Entrée en vigueur
-01.01.2013
-01.01.2018
-01.01.2023
-01.01.2011
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2013
-01.01.2018
-01.01.2011
-01.01.2006
-01.01.2011
-01.01.2011
-01.01.2021
-01.01.2011
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2009
-01.01.2020
-01.01.2009
-01.01.2023
-01.01.2009
-01.01.2011
-01.01.2020
-01.01.2011
-01.01.2009
-01.01.2009
-01.01.2023
-01.01.2009
-01.01.2023
-01.01.2009
-01.01.2018
-01.01.2009
-01.01.2023
-01.01.2009
-01.01.2009
-01.01.2021
-01.01.2009
-01.01.2020
-01.01.2009
-01.01.2009
-01.01.2007
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-abrogé
-modifié
-introduit
-introduit
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-
-12-93
-17-057
-22-099
-10-65
-17-057
-17-057
-17-057
-17-057
-12-93
-17-057
-10-65
-06-34
-10-65
-10-65
-20-117
-10-65
-17-057
-17-057
-17-057
-08-114
-19-066
-08-114
-22-110
-08-114
-10-65
-19-066
-10-65
-08-114
-08-114
-22-110
-08-114
-22-110
-08-114
-17-057
-08-114
-22-110
-08-114
-08-114
-20-117
-08-114
-19-066
-08-114
-08-114
-06-100
-
-153.011.1
-
-110
-
-Elément
-
-Décision
-
 Art. 18 al. 1
 Art. 18 al. 2
 Art. 18 al. 2
@@ -9200,17 +9635,17 @@ Art. 30a
 Art. 30a
 Art. 30a al. 3, a
 Art. 30a al. 3, a
+Art. 30a al. 3, c
 Art. 30a al. 3, d
 Art. 30a al. 4
-Art. 30a al. 4
-Art. 30b
-Art. 30b al. 1, a
-Art. 30b al. 2
-Titre 3.6.2
-Art. 30c
-Art. 31
-Art. 31 al. 2
 
+15.10.2008
+11.11.2020
+15.10.2008
+06.11.2019
+15.10.2008
+15.10.2008
+13.09.2006
 15.10.2008
 13.09.2006
 15.10.2008
@@ -9245,18 +9680,18 @@ Art. 31 al. 2
 17.10.2012
 22.10.2014
 08.11.2017
+29.11.2023
 06.11.2019
 22.10.2014
-06.11.2019
-17.10.2012
-23.11.2022
-23.11.2022
-17.10.2012
-17.10.2012
-23.11.2022
-23.11.2022
 
 Entrée en vigueur
+01.01.2009
+01.01.2021
+01.01.2009
+01.01.2020
+01.01.2009
+01.01.2009
+01.01.2007
 01.01.2009
 01.01.2007
 01.01.2009
@@ -9291,66 +9726,66 @@ Entrée en vigueur
 01.01.2013
 01.01.2015
 01.01.2018
+01.01.2024
 01.01.2020
 01.01.2015
-01.01.2020
-01.01.2013
-01.01.2023
-01.01.2023
-01.01.2013
-01.01.2013
-01.01.2023
-01.01.2023
 
 Modification
 
 Référence ROB
 
 modifié
-introduit
 modifié
 modifié
-modifié
-introduit
-introduit
 modifié
 abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
 titre modifié
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
+08-114
+20-117
+08-114
+19-066
+08-114
+08-114
+06-100
 08-114
 06-100
 08-114
@@ -9385,18 +9820,11 @@ modifié
 12-93
 14-96
 17-057
+23-089
 19-066
 14-96
-19-066
-12-93
-22-110
-22-110
-12-93
-12-93
-22-110
-22-110
 
-111
+113
 
 153.011.1
 
@@ -9404,6 +9832,14 @@ Elément
 
 Décision
 
+Art. 30a al. 4
+Art. 30b
+Art. 30b al. 1, a
+Art. 30b al. 2
+Titre 3.6.2
+Art. 30c
+Art. 31
+Art. 31 al. 2
 Art. 31 al. 2, a
 Art. 31 al. 2, b
 Art. 31 al. 2, c
@@ -9425,10 +9861,12 @@ Art. 34a
 Art. 34a
 Art. 35 al. 1
 Art. 35 al. 2
+Art. 35 al. 2
 Art. 38 al. 1
 Art. 38 al. 1
 Art. 38 al. 1
 Art. 38 al. 1a
+Art. 38 al. 2
 Art. 38 al. 2
 Art. 38 al. 2
 Art. 38 al. 2, a
@@ -9438,17 +9876,15 @@ Art. 38 al. 2, d
 Art. 38 al. 2, e
 Art. 38 al. 2, f
 Art. 38 al. 2, g
-Art. 38 al. 2, h
-Art. 38 al. 3
-Art. 38 al. 3
-Art. 38 al. 3
-Art. 38 al. 4
-Art. 38 al. 4
-Art. 38 al. 4
-Art. 38 al. 4
-Art. 38 al. 5
-Art. 38 al. 5
 
+06.11.2019
+17.10.2012
+23.11.2022
+23.11.2022
+17.10.2012
+17.10.2012
+23.11.2022
+23.11.2022
 23.11.2022
 23.11.2022
 23.11.2022
@@ -9470,12 +9906,14 @@ Art. 38 al. 5
 22.10.2014
 09.11.2016
 18.08.2010
+29.11.2023
 13.09.2006
 09.11.2016
 11.11.2020
 11.11.2020
 18.08.2010
 09.11.2016
+29.11.2023
 18.08.2010
 18.08.2010
 18.08.2010
@@ -9483,18 +9921,16 @@ Art. 38 al. 5
 18.08.2010
 18.08.2010
 18.08.2010
-18.08.2010
-18.08.2010
-09.11.2016
-06.11.2019
-18.08.2010
-19.02.2014
-09.11.2016
-06.11.2019
-13.09.2006
-09.11.2016
 
 Entrée en vigueur
+01.01.2020
+01.01.2013
+01.01.2023
+01.01.2023
+01.01.2013
+01.01.2013
+01.01.2023
+01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
@@ -9516,12 +9952,14 @@ Entrée en vigueur
 01.01.2015
 01.01.2017
 01.01.2011
+01.01.2024
 01.01.2007
 01.01.2017
 01.01.2021
 01.01.2021
 01.01.2011
 01.01.2017
+01.01.2024
 01.01.2011
 01.01.2011
 01.01.2011
@@ -9529,21 +9967,19 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2017
-01.01.2020
-01.01.2011
-01.06.2014
-01.01.2017
-01.01.2020
-01.01.2007
-01.01.2017
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -9568,27 +10004,27 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
-introduit
-introduit
-introduit
-introduit
+modifié
 introduit
 introduit
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
+introduit
+introduit
 
+19-066
+12-93
+22-110
+22-110
+12-93
+12-93
+22-110
+22-110
 22-110
 22-110
 22-110
@@ -9610,12 +10046,14 @@ modifié
 14-96
 16-084
 10-65
+23-089
 06-100
 16-084
 20-117
 20-117
 10-65
 16-084
+23-089
 10-65
 10-65
 10-65
@@ -9623,25 +10061,25 @@ modifié
 10-65
 10-65
 10-65
-10-65
-10-65
-16-084
-19-066
-10-65
-14-28
-16-084
-19-066
-06-100
-16-084
 
 153.011.1
 
-112
+114
 
 Elément
 
 Décision
 
+Art. 38 al. 2, h
+Art. 38 al. 3
+Art. 38 al. 3
+Art. 38 al. 3
+Art. 38 al. 4
+Art. 38 al. 4
+Art. 38 al. 4
+Art. 38 al. 4
+Art. 38 al. 5
+Art. 38 al. 5
 Art. 38 al. 5
 Art. 38 al. 6
 Art. 38 al. 6
@@ -9659,6 +10097,8 @@ Art. 42 al. 1
 Art. 42 al. 1
 Art. 42 al. 1
 Art. 42 al. 1
+Art. 42 al. 1
+Art. 43 al. 1
 Art. 43 al. 1
 Art. 43 al. 1
 Art. 43 al. 1
@@ -9673,20 +10113,18 @@ Art. 45 al. 1
 Art. 45 al. 1
 Art. 45 al. 1
 Art. 45 al. 3
-Art. 46 al. 1
-Art. 46 al. 4
-Art. 47 al. 1, c
-Art. 47 al. 1, d
-Art. 47 al. 1, e
-Art. 47 al. 1, e
-Art. 47 al. 1, g
-Art. 47 al. 1, h
-Art. 47 al. 1, i
-Art. 47 al. 1, k
-Art. 47 al. 1, n
-Art. 47 al. 1, q
-Art. 47 al. 1, q
+Art. 45 al. 3
 
+18.08.2010
+18.08.2010
+09.11.2016
+06.11.2019
+18.08.2010
+19.02.2014
+09.11.2016
+06.11.2019
+13.09.2006
+09.11.2016
 16.11.2022
 28.11.2007
 09.11.2016
@@ -9704,10 +10142,12 @@ Art. 47 al. 1, q
 17.10.2012
 22.10.2014
 08.11.2017
+29.11.2023
 22.02.2006
 17.10.2012
 22.10.2014
 08.11.2017
+29.11.2023
 09.11.2016
 09.11.2016
 13.09.2006
@@ -9718,21 +10158,19 @@ Art. 47 al. 1, q
 06.11.2019
 23.11.2022
 18.08.2010
-18.08.2010
-06.11.2019
-16.11.2022
-18.08.2010
-08.04.2009
-16.11.2022
-18.08.2010
-18.08.2010
-18.08.2010
-18.08.2010
-18.08.2010
-18.08.2010
-19.02.2014
+29.11.2023
 
 Entrée en vigueur
+01.01.2011
+01.01.2011
+01.01.2017
+01.01.2020
+01.01.2011
+01.06.2014
+01.01.2017
+01.01.2020
+01.01.2007
+01.01.2017
 01.01.2023
 01.03.2008
 01.01.2017
@@ -9750,10 +10188,12 @@ Entrée en vigueur
 01.01.2013
 01.01.2015
 01.01.2018
+01.01.2024
 01.01.2006
 01.01.2013
 01.01.2015
 01.01.2018
+01.01.2024
 01.01.2017
 01.01.2017
 01.01.2007
@@ -9764,24 +10204,22 @@ Entrée en vigueur
 01.01.2020
 01.01.2023
 01.01.2011
-01.01.2011
-01.01.2020
-01.01.2023
-01.01.2011
-01.07.2009
-01.01.2023
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.06.2014
+01.01.2024
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -9808,25 +10246,25 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 introduit
-abrogé
-abrogé
-modifié
-abrogé
 modifié
 modifié
 modifié
-abrogé
 modifié
-introduit
 modifié
 
+10-65
+10-65
+16-084
+19-066
+10-65
+14-28
+16-084
+19-066
+06-100
+16-084
 22-100
 08-10
 16-084
@@ -9844,10 +10282,12 @@ modifié
 12-93
 14-96
 17-057
+23-089
 06-34
 12-93
 14-96
 17-057
+23-089
 16-084
 16-084
 06-100
@@ -9858,21 +10298,9 @@ modifié
 19-066
 22-110
 10-65
-10-65
-19-066
-22-100
-10-65
-09-46
-22-100
-10-65
-10-65
-10-65
-10-65
-10-65
-10-65
-14-28
+23-089
 
-113
+115
 
 153.011.1
 
@@ -9880,6 +10308,20 @@ Elément
 
 Décision
 
+Art. 46 al. 1
+Art. 46 al. 1
+Art. 46 al. 4
+Art. 47 al. 1, c
+Art. 47 al. 1, d
+Art. 47 al. 1, e
+Art. 47 al. 1, e
+Art. 47 al. 1, g
+Art. 47 al. 1, h
+Art. 47 al. 1, i
+Art. 47 al. 1, k
+Art. 47 al. 1, n
+Art. 47 al. 1, q
+Art. 47 al. 1, q
 Art. 47 al. 3
 Art. 48
 Art. 48
@@ -9910,21 +10352,21 @@ Art. 52a
 Art. 52b
 Art. 52b al. 1
 Art. 53
-Art. 53
-Art. 56 al. 2
-Art. 56 al. 4
-Art. 57 al. 1
-Art. 57 al. 3
-Art. 58
-Art. 58 al. 1
-Art. 58 al. 2
-Art. 58 al. 3
-Art. 58 al. 4
-Art. 58 al. 5
-Art. 59
-Titre 4.6
-Titre 4.6
 
+18.08.2010
+29.11.2023
+06.11.2019
+16.11.2022
+18.08.2010
+08.04.2009
+16.11.2022
+18.08.2010
+18.08.2010
+18.08.2010
+18.08.2010
+18.08.2010
+18.08.2010
+19.02.2014
 06.11.2019
 13.09.2006
 15.10.2008
@@ -9955,22 +10397,22 @@ Titre 4.6
 13.09.2006
 17.10.2012
 15.10.2008
-17.10.2012
-15.10.2008
-15.10.2008
-06.11.2019
-06.11.2019
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-06.11.2019
-22.10.2014
-11.11.2020
 
 Entrée en vigueur
+01.01.2011
+01.01.2024
+01.01.2020
+01.01.2023
+01.01.2011
+01.07.2009
+01.01.2023
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.06.2014
 01.01.2020
 01.01.2007
 01.01.2009
@@ -10001,25 +10443,25 @@ Entrée en vigueur
 01.01.2007
 01.01.2013
 01.01.2009
-01.01.2013
-01.01.2009
-01.01.2009
-01.01.2020
-01.01.2020
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2020
-01.01.2015
-01.01.2021
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+modifié
 introduit
 modifié
 modifié
@@ -10048,23 +10490,23 @@ modifié
 introduit
 abrogé
 introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-abrogé
 modifié
 modifié
 
+10-65
+23-089
+19-066
+22-100
+10-65
+09-46
+22-100
+10-65
+10-65
+10-65
+10-65
+10-65
+10-65
+14-28
 19-066
 06-100
 08-114
@@ -10095,11 +10537,206 @@ modifié
 06-100
 12-93
 08-114
+
+153.011.1
+
+116
+
+Elément
+
+Décision
+
+Art. 53
+Art. 56 al. 2
+Art. 56 al. 4
+Art. 57 al. 1
+Art. 57 al. 3
+Art. 57 al. 4
+Art. 58
+Art. 58 al. 1
+Art. 58 al. 2
+Art. 58 al. 3
+Art. 58 al. 4
+Art. 58 al. 5
+Art. 59
+Titre 4.6
+Titre 4.6
+Titre 4.6
+Art. 60
+Art. 60 al. 1
+Art. 60 al. 1a
+Art. 60 al. 1b
+Art. 60 al. 2
+Art. 60 al. 3
+Art. 60 al. 3
+Art. 60 al. 4
+Art. 60 al. 4
+Art. 60 al. 4
+Art. 60 al. 5
+Art. 60 al. 5
+Art. 60 al. 6
+Art. 60a
+Art. 60a
+Art. 60a al. 1
+Art. 60a al. 1, a
+Art. 60a al. 1, b
+Art. 60a al. 1a
+Art. 60a al. 3
+Art. 60a al. 3a
+Art. 60a al. 3b
+Art. 60a al. 4
+Art. 60a al. 4
+Art. 60a1
+Art. 60b
+Art. 60c
+Art. 65 al. 1
+
+17.10.2012
+15.10.2008
+15.10.2008
+06.11.2019
+06.11.2019
+29.11.2023
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+06.11.2019
+22.10.2014
+11.11.2020
+29.11.2023
+22.10.2014
+23.11.2022
+23.11.2022
+29.11.2023
+13.09.2006
+17.10.2012
+23.11.2022
+15.10.2008
+17.10.2012
+23.11.2022
+17.10.2012
+29.11.2023
+22.10.2014
+22.10.2014
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+23.11.2022
+29.11.2023
+29.11.2023
+29.11.2023
+23.11.2022
+29.11.2023
+29.11.2023
+22.10.2014
+09.11.2016
+15.10.2008
+
+Entrée en vigueur
+01.01.2013
+01.01.2009
+01.01.2009
+01.01.2020
+01.01.2020
+01.01.2024
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2020
+01.01.2015
+01.01.2021
+01.01.2024
+01.01.2015
+01.01.2023
+01.01.2023
+01.01.2024
+01.01.2007
+01.01.2013
+01.01.2023
+01.01.2009
+01.01.2013
+01.01.2023
+01.01.2013
+01.01.2024
+01.01.2015
+01.01.2015
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2015
+01.01.2017
+01.01.2009
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+
 12-93
 08-114
 08-114
 19-066
 19-066
+23-089
 06-100
 06-100
 06-100
@@ -10109,36 +10746,49 @@ modifié
 19-066
 14-96
 20-117
+23-089
+14-96
+22-110
+22-110
+23-089
+06-100
+12-93
+22-110
+08-114
+12-93
+22-110
+12-93
+23-089
+14-96
+14-96
+23-089
+23-089
+23-089
+23-089
+22-110
+23-089
+23-089
+23-089
+22-110
+23-089
+23-089
+14-96
+16-084
+08-114
+
+117
 
 153.011.1
-
-114
 
 Elément
 
 Décision
 
-Art. 60
-Art. 60 al. 1
-Art. 60 al. 1a
-Art. 60 al. 2
-Art. 60 al. 3
-Art. 60 al. 3
-Art. 60 al. 4
-Art. 60 al. 4
-Art. 60 al. 4
-Art. 60 al. 5
-Art. 60 al. 6
-Art. 60a
-Art. 60a al. 1a
-Art. 60a al. 4
-Art. 60b
-Art. 60c
-Art. 65 al. 1
 Art. 65 al. 1, a
 Art. 65 al. 1, b
 Art. 69
 Art. 69 al. 1
+Art. 73 al. 2
 Titre 5.1.1
 Titre 5.1.1
 Art. 76
@@ -10162,200 +10812,6 @@ Art. 78 al. 2
 Art. 78 al. 2, a
 Art. 78 al. 2, b
 Art. 78 al. 2, c
-
-22.10.2014
-23.11.2022
-23.11.2022
-13.09.2006
-17.10.2012
-23.11.2022
-15.10.2008
-17.10.2012
-23.11.2022
-17.10.2012
-22.10.2014
-22.10.2014
-23.11.2022
-23.11.2022
-22.10.2014
-09.11.2016
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-11.11.2020
-15.10.2008
-11.11.2020
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-11.11.2020
-15.10.2008
-15.10.2008
-15.10.2008
-11.11.2020
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-
-Entrée en vigueur
-01.01.2015
-01.01.2023
-01.01.2023
-01.01.2007
-01.01.2013
-01.01.2023
-01.01.2009
-01.01.2013
-01.01.2023
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2023
-01.01.2023
-01.01.2015
-01.01.2017
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2021
-01.01.2009
-01.01.2021
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2021
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2021
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-Modification
-
-Référence ROB
-
-titre modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-abrogé
-titre modifié
-abrogé
-modifié
-modifié
-introduit
-introduit
-introduit
-abrogé
-modifié
-introduit
-titre modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-
-14-96
-22-110
-22-110
-06-100
-12-93
-22-110
-08-114
-12-93
-22-110
-12-93
-14-96
-14-96
-22-110
-22-110
-14-96
-16-084
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-20-117
-08-114
-20-117
-08-114
-08-114
-08-114
-08-114
-08-114
-20-117
-08-114
-08-114
-08-114
-20-117
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-
-115
-
-153.011.1
-
-Elément
-
-Décision
-
 Art. 78 al. 2, d
 Art. 79
 Art. 79
@@ -10372,6 +10828,200 @@ Titre 5.1.1a
 Art. 79a
 Art. 79a
 Art. 79b
+
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+29.11.2023
+15.10.2008
+11.11.2020
+15.10.2008
+11.11.2020
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+11.11.2020
+15.10.2008
+15.10.2008
+15.10.2008
+11.11.2020
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+11.11.2020
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+28.10.2015
+28.10.2015
+15.10.2008
+15.10.2008
+15.10.2008
+17.10.2012
+17.10.2012
+
+Entrée en vigueur
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2024
+01.01.2009
+01.01.2021
+01.01.2009
+01.01.2021
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2021
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2021
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2021
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2016
+01.01.2016
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2013
+01.01.2013
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+titre modifié
+modifié
+introduit
+modifié
+abrogé
+titre modifié
+abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+modifié
+introduit
+titre modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+titre modifié
+introduit
+
+08-114
+08-114
+08-114
+08-114
+23-089
+08-114
+20-117
+08-114
+20-117
+08-114
+08-114
+08-114
+08-114
+08-114
+20-117
+08-114
+08-114
+08-114
+20-117
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+20-117
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+15-85
+15-85
+08-114
+08-114
+08-114
+12-93
+12-93
+
+153.011.1
+
+118
+
+Elément
+
+Décision
+
 Art. 80 al. 1
 Art. 80 al. 1
 Art. 80 al. 1
@@ -10400,200 +11050,6 @@ Art. 81 al. 1, d
 Art. 81 al. 2
 Art. 81 al. 3
 Art. 81 al. 3
-
-15.10.2008
-15.10.2008
-11.11.2020
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-28.10.2015
-28.10.2015
-15.10.2008
-15.10.2008
-15.10.2008
-17.10.2012
-17.10.2012
-13.09.2006
-28.11.2007
-06.11.2019
-28.10.2015
-08.11.2017
-28.10.2015
-08.11.2017
-06.11.2019
-06.11.2019
-06.11.2019
-08.11.2017
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-28.10.2015
-08.11.2017
-06.11.2019
-13.09.2006
-08.11.2017
-08.11.2017
-08.11.2017
-08.11.2017
-08.11.2017
-08.11.2017
-28.10.2015
-08.11.2017
-
-Entrée en vigueur
-01.01.2009
-01.01.2009
-01.01.2021
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2016
-01.01.2016
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2007
-01.03.2008
-01.01.2020
-01.01.2016
-01.01.2018
-01.01.2016
-01.01.2018
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2018
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2016
-01.01.2018
-01.01.2020
-01.01.2007
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2016
-01.01.2018
-
-Modification
-
-Référence ROB
-
-introduit
-titre modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-titre modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-08-114
-08-114
-20-117
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-15-85
-15-85
-08-114
-08-114
-08-114
-12-93
-12-93
-06-100
-08-10
-19-066
-15-85
-17-057
-15-85
-17-057
-19-066
-19-066
-19-066
-17-057
-19-066
-19-066
-19-066
-19-066
-19-066
-15-85
-17-057
-19-066
-06-100
-17-057
-17-057
-17-057
-17-057
-17-057
-17-057
-15-85
-17-057
-
-153.011.1
-
-116
-
-Elément
-
-Décision
-
 Art. 81 al. 3
 Art. 81 al. 3a
 Art. 81 al. 4
@@ -10610,9 +11066,204 @@ Art. 84d
 Art. 84e
 Art. 84f
 Art. 84g
+
+13.09.2006
+28.11.2007
+06.11.2019
+28.10.2015
+08.11.2017
+28.10.2015
+08.11.2017
+06.11.2019
+06.11.2019
+06.11.2019
+08.11.2017
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+06.11.2019
+28.10.2015
+08.11.2017
+06.11.2019
+13.09.2006
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+28.10.2015
+08.11.2017
+06.11.2019
+08.11.2017
+28.10.2015
+08.11.2017
+06.11.2019
+06.11.2019
+06.11.2019
+22.10.2014
+22.10.2014
+06.11.2019
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+
+Entrée en vigueur
+01.01.2007
+01.03.2008
+01.01.2020
+01.01.2016
+01.01.2018
+01.01.2016
+01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2016
+01.01.2018
+01.01.2020
+01.01.2007
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2016
+01.01.2018
+01.01.2020
+01.01.2018
+01.01.2016
+01.01.2018
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2015
+01.01.2015
+01.01.2020
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+06-100
+08-10
+19-066
+15-85
+17-057
+15-85
+17-057
+19-066
+19-066
+19-066
+17-057
+19-066
+19-066
+19-066
+19-066
+19-066
+15-85
+17-057
+19-066
+06-100
+17-057
+17-057
+17-057
+17-057
+17-057
+17-057
+15-85
+17-057
+19-066
+17-057
+15-85
+17-057
+19-066
+19-066
+19-066
+14-96
+14-96
+19-066
+14-96
+14-96
+14-96
+14-96
+14-96
+14-96
+
+119
+
+153.011.1
+
+Elément
+
+Décision
+
 Art. 84h
 Art. 84h al. 1
 Art. 88 al. 1
+Art. 88 al. 2
 Art. 88 al. 2
 Art. 95 al. 3
 Art. 96 al. 1
@@ -10624,6 +11275,8 @@ Art. 97 al. 3
 Art. 97 al. 4
 Art. 97 al. 5
 Art. 102 al. 1
+Art. 103 al. 1
+Art. 105 al. 1
 Art. 106a
 Art. 108
 Art. 109 al. 1
@@ -10632,33 +11285,31 @@ Art. 109 al. 3
 Art. 110
 Art. 110 al. 1
 Art. 111 al. 2
+Art. 111 al. 2
 Art. 113 al. 3
 Titre 5.3.4
 Titre 5.3.4
 Art. 114a
 Art. 114a al. 1
 Art. 114a al. 1
+Art. 114a al. 2
+Art. 114a al. 3
+Titre 5.3.5
+Art. 114b
+Art. 114b
+Art. 114c
+Titre 5.3.6
+Art. 114d
+Titre 5.4
+Art. 115
+Art. 116
+Art. 117
 
-06.11.2019
-08.11.2017
-28.10.2015
-08.11.2017
-06.11.2019
-06.11.2019
-06.11.2019
-22.10.2014
-22.10.2014
-06.11.2019
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
 22.10.2014
 28.10.2015
 18.08.2010
 18.08.2010
+29.11.2023
 17.10.2012
 15.10.2008
 17.10.2012
@@ -10669,6 +11320,8 @@ Art. 114a al. 1
 23.11.2022
 11.11.2020
 06.11.2019
+29.11.2023
+29.11.2023
 28.11.2007
 17.10.2012
 18.08.2010
@@ -10677,34 +11330,32 @@ Art. 114a al. 1
 23.11.2022
 23.11.2022
 06.11.2019
+29.11.2023
 17.10.2012
 28.11.2007
 23.11.2022
 28.11.2007
 06.11.2019
 23.11.2022
+23.11.2022
+23.11.2022
+28.11.2007
+28.11.2007
+17.10.2012
+17.10.2012
+29.11.2023
+29.11.2023
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
 
 Entrée en vigueur
-01.01.2020
-01.01.2018
-01.01.2016
-01.01.2018
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2015
-01.01.2015
-01.01.2020
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 01.01.2015
 01.01.2016
 01.01.2011
 01.01.2011
+01.01.2024
 01.01.2013
 01.01.2009
 01.01.2013
@@ -10715,6 +11366,8 @@ Entrée en vigueur
 01.01.2023
 01.01.2021
 01.01.2020
+01.01.2024
+01.01.2024
 01.03.2008
 01.01.2013
 01.01.2011
@@ -10723,34 +11376,32 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2020
+01.01.2024
 01.01.2013
 01.03.2008
 01.01.2023
 01.03.2008
 01.01.2020
 01.01.2023
+01.01.2023
+01.01.2023
+01.03.2008
+01.03.2008
+01.01.2013
+01.01.2013
+01.01.2024
+01.01.2024
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Modification
 
 Référence ROB
 
-modifié
-introduit
-introduit
 introduit
 modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 modifié
 modifié
 modifié
@@ -10764,6 +11415,8 @@ abrogé
 modifié
 abrogé
 modifié
+modifié
+abrogé
 introduit
 titre modifié
 modifié
@@ -10773,32 +11426,30 @@ titre modifié
 modifié
 modifié
 modifié
-introduit
 modifié
 introduit
 modifié
+introduit
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+titre modifié
+introduit
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
 
-19-066
-17-057
-15-85
-17-057
-19-066
-19-066
-19-066
-14-96
-14-96
-19-066
-14-96
-14-96
-14-96
-14-96
-14-96
-14-96
 14-96
 15-85
 10-65
 10-65
+23-089
 12-93
 08-114
 12-93
@@ -10809,6 +11460,8 @@ modifié
 22-110
 20-117
 19-066
+23-089
+23-089
 08-10
 12-93
 10-65
@@ -10817,31 +11470,34 @@ modifié
 22-110
 22-110
 19-066
+23-089
 12-93
 08-10
 22-110
 08-10
 19-066
 22-110
-
-117
+22-110
+22-110
+08-10
+08-10
+12-93
+12-93
+23-089
+23-089
+14-96
+14-96
+14-96
+14-96
 
 153.011.1
+
+120
 
 Elément
 
 Décision
 
-Art. 114a al. 2
-Art. 114a al. 3
-Titre 5.3.5
-Art. 114b
-Art. 114b
-Art. 114c
-Titre 5.4
-Art. 115
-Art. 116
-Art. 117
 Art. 118
 Titre 5.5
 Art. 119 al. 1
@@ -10876,17 +11532,17 @@ Art. 123 al. 5
 Art. 123 al. 5
 Art. 123 al. 6
 Art. 123 al. 6
+Art. 125 al. 2
+Art. 125 al. 2
+Art. 125 al. 3
+Art. 126 al. 1
+Art. 126 al. 1
+Art. 126 al. 3
+Art. 128
+Art. 129
+Art. 129
+Art. 129
 
-23.11.2022
-23.11.2022
-28.11.2007
-28.11.2007
-17.10.2012
-17.10.2012
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
 22.10.2014
 22.10.2014
 22.10.2014
@@ -10921,18 +11577,18 @@ Art. 123 al. 6
 22.10.2014
 13.09.2006
 22.10.2014
+13.09.2006
+08.11.2017
+13.09.2006
+13.09.2006
+08.11.2017
+13.09.2006
+06.11.2019
+13.09.2006
+18.08.2010
+17.10.2012
 
 Entrée en vigueur
-01.01.2023
-01.01.2023
-01.03.2008
-01.03.2008
-01.01.2013
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -10967,21 +11623,21 @@ Entrée en vigueur
 01.01.2015
 01.01.2007
 01.01.2015
+01.01.2007
+01.01.2018
+01.01.2007
+01.01.2007
+01.01.2018
+01.01.2007
+01.01.2020
+01.01.2007
+01.01.2011
+01.01.2013
 
 Modification
 
 Référence ROB
 
-modifié
-introduit
-introduit
-introduit
-titre modifié
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
 abrogé
 modifié
 modifié
@@ -11015,18 +11671,18 @@ modifié
 introduit
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+abrogé
+modifié
+modifié
 modifié
 
-22-110
-22-110
-08-10
-08-10
-12-93
-12-93
-14-96
-14-96
-14-96
-14-96
 14-96
 14-96
 14-96
@@ -11061,25 +11717,25 @@ modifié
 14-96
 06-100
 14-96
+06-100
+17-057
+06-100
+06-100
+17-057
+06-100
+19-066
+06-100
+10-65
+12-93
+
+121
 
 153.011.1
-
-118
 
 Elément
 
 Décision
 
-Art. 125 al. 2
-Art. 125 al. 2
-Art. 125 al. 3
-Art. 126 al. 1
-Art. 126 al. 1
-Art. 126 al. 3
-Art. 128
-Art. 129
-Art. 129
-Art. 129
 Art. 129
 Art. 129 al. 2
 Art. 129 al. 3
@@ -11113,18 +11769,18 @@ Art. 136a al. 1
 Art. 136a al. 2
 Art. 136a al. 3
 Art. 136b
+Art. 136b al. 1
 Art. 136b al. 2
+Art. 136b al. 2
+Art. 136b al. 4
+Art. 136b al. 4
+Art. 136b al. 4
+Art. 136b al. 5
+Art. 136c
+Art. 136c al. 1
+Art. 136c al. 2
+Art. 136c al. 3
 
-13.09.2006
-08.11.2017
-13.09.2006
-13.09.2006
-08.11.2017
-13.09.2006
-06.11.2019
-13.09.2006
-18.08.2010
-17.10.2012
 06.11.2019
 28.10.2015
 28.10.2015
@@ -11158,19 +11814,19 @@ Art. 136b al. 2
 23.11.2022
 23.11.2022
 06.11.2019
+29.11.2023
 16.11.2022
+29.11.2023
+11.11.2020
+23.11.2022
+29.11.2023
+23.11.2022
+06.11.2019
+29.11.2023
+29.11.2023
+29.11.2023
 
 Entrée en vigueur
-01.01.2007
-01.01.2018
-01.01.2007
-01.01.2007
-01.01.2018
-01.01.2007
-01.01.2020
-01.01.2007
-01.01.2011
-01.01.2013
 01.01.2020
 01.01.2016
 01.01.2016
@@ -11204,22 +11860,22 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2020
+01.01.2024
 01.01.2023
+01.01.2024
+01.01.2021
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
 abrogé
 abrogé
 modifié
@@ -11254,17 +11910,17 @@ abrogé
 abrogé
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
 
-06-100
-17-057
-06-100
-06-100
-17-057
-06-100
-19-066
-06-100
-10-65
-12-93
 19-066
 15-85
 15-85
@@ -11298,38 +11954,53 @@ modifié
 22-110
 22-110
 19-066
+23-089
 22-100
-
-119
+23-089
+20-117
+22-110
+23-089
+22-110
+19-066
+23-089
+23-089
+23-089
 
 153.011.1
+
+122
 
 Elément
 
 Décision
 
-Art. 136b al. 4
-Art. 136b al. 4
-Art. 136b al. 5
-Art. 136c
 Art. 136d
 Art. 136e
 Art. 136f
+Art. 136f al. 2
 Art. 137 al. 1
 Art. 138 al. 1
 Art. 139 al. 1
 Art. 141 al. 1
+Art. 141 al. 2
+Art. 141 al. 2, a
+Art. 141 al. 2, b
+Art. 141 al. 2, c
+Art. 142a
 Art. 143 al. 1
 Art. 144
+Art. 144 al. 1
 Art. 144 al. 1
 Art. 144 al. 1, a
 Art. 144 al. 1, b
 Art. 144 al. 1, c
 Art. 144 al. 2
+Art. 144 al. 2
 Art. 144 al. 2, a
 Art. 144 al. 2, b
 Art. 144 al. 2, c
 Art. 146 al. 1
+Art. 146 al. 3
 Art. 146 al. 3
 Art. 146 al. 3
 Art. 146 al. 4
@@ -11347,36 +12018,36 @@ Art. 149 al. 2
 Art. 149 al. 2, a
 Art. 149 al. 2, b
 Art. 149 al. 3
-Art. 149 al. 3
-Art. 149 al. 3
-Art. 149 al. 3
-Art. 149a
-Art. 149a
 
-11.11.2020
-23.11.2022
-23.11.2022
 06.11.2019
 06.11.2019
 06.11.2019
-06.11.2019
+29.11.2023
 15.10.2008
 09.11.2016
 17.10.2012
 15.10.2008
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
+29.11.2023
 06.11.2019
 28.11.2007
 17.10.2012
+29.11.2023
 17.10.2012
 17.10.2012
 17.10.2012
 17.10.2012
+29.11.2023
 17.10.2012
 17.10.2012
 17.10.2012
 11.11.2020
 17.10.2012
 23.11.2022
+29.11.2023
 11.11.2020
 28.10.2015
 13.09.2006
@@ -11392,37 +12063,37 @@ Art. 149a
 23.11.2022
 23.11.2022
 13.09.2006
-15.10.2008
-17.10.2012
-23.11.2022
-15.10.2008
-17.10.2012
 
 Entrée en vigueur
-01.01.2021
-01.01.2023
-01.01.2023
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.01.2024
 01.01.2009
 01.01.2017
 01.01.2013
 01.01.2009
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2020
 01.03.2008
 01.01.2013
+01.01.2024
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2024
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2021
 01.01.2013
 01.01.2023
+01.01.2024
 01.01.2021
 01.01.2016
 01.01.2007
@@ -11438,20 +12109,11 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2007
-01.01.2009
-01.01.2013
-01.01.2023
-01.01.2009
-01.01.2013
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -11460,6 +12122,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -11487,36 +12158,36 @@ modifié
 introduit
 introduit
 introduit
-abrogé
-modifié
-modifié
-introduit
-titre modifié
 
-20-117
-22-110
-22-110
 19-066
 19-066
 19-066
-19-066
+23-089
 08-114
 16-084
 12-93
 08-114
+23-089
+23-089
+23-089
+23-089
+23-089
 19-066
 08-10
 12-93
+23-089
 12-93
 12-93
 12-93
 12-93
+23-089
 12-93
 12-93
 12-93
 20-117
 12-93
 22-110
+23-089
 20-117
 15-85
 06-100
@@ -11532,20 +12203,20 @@ titre modifié
 22-110
 22-110
 06-100
-08-114
-12-93
-22-110
-08-114
-12-93
+
+123
 
 153.011.1
-
-120
 
 Elément
 
 Décision
 
+Art. 149 al. 3
+Art. 149 al. 3
+Art. 149 al. 3
+Art. 149a
+Art. 149a
 Art. 149a al. 1
 Art. 149a al. 2
 Art. 149a al. 3
@@ -11558,6 +12229,8 @@ Art. 150 al. 2
 Art. 150 al. 2
 Art. 150 al. 2
 Art. 150 al. 2
+Art. 150 al. 2
+Art. 150 al. 3
 Art. 150 al. 3
 Art. 150 al. 3
 Art. 150 al. 3
@@ -11566,6 +12239,7 @@ Art. 151 al. 5
 Art. 151 al. 5
 Art. 151 al. 6
 Art. 154 al. 1
+Art. 154 al. 3
 Art. 156 al. 1
 Art. 156 al. 1
 Art. 156 al. 1, a
@@ -11578,19 +12252,16 @@ Art. 156 al. 1, b
 Art. 156 al. 1, c
 Art. 156 al. 1, c
 Art. 156 al. 2
+Art. 156 al. 2
 Art. 156 al. 3
 Art. 156 al. 4
 Art. 156 al. 4
-Art. 156 al. 4
-Art. 156 al. 4
-Art. 156 al. 4, a
-Art. 156 al. 4, b
-Art. 156 al. 4, b
-Art. 156 al. 4, c
-Art. 156 al. 4, c
-Art. 156 al. 4, d
-Art. 156 al. 4, d
 
+15.10.2008
+17.10.2012
+23.11.2022
+15.10.2008
+17.10.2012
 17.10.2012
 17.10.2012
 17.10.2012
@@ -11603,14 +12274,17 @@ Art. 156 al. 4, d
 28.11.2007
 17.10.2012
 06.11.2019
+29.11.2023
 28.11.2007
 17.10.2012
 06.11.2019
 11.11.2020
+29.11.2023
 13.09.2006
 22.10.2014
 13.09.2006
 15.10.2008
+29.11.2023
 06.11.2019
 23.11.2022
 17.10.2012
@@ -11623,20 +12297,17 @@ Art. 156 al. 4, d
 17.10.2012
 23.11.2022
 13.09.2006
+29.11.2023
 23.11.2022
 13.09.2006
 17.10.2012
-06.11.2019
-23.11.2022
-23.11.2022
-15.10.2008
-23.11.2022
-15.10.2008
-23.11.2022
-13.09.2006
-23.11.2022
 
 Entrée en vigueur
+01.01.2009
+01.01.2013
+01.01.2023
+01.01.2009
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -11649,14 +12320,17 @@ Entrée en vigueur
 01.03.2008
 01.01.2013
 01.01.2020
+01.01.2024
 01.03.2008
 01.01.2013
 01.01.2020
 01.01.2021
+01.01.2024
 01.01.2007
 01.01.2015
 01.01.2007
 01.01.2009
+01.01.2024
 01.01.2020
 01.01.2023
 01.01.2013
@@ -11669,23 +12343,20 @@ Entrée en vigueur
 01.01.2013
 01.01.2023
 01.01.2007
+01.01.2024
 01.01.2023
 01.01.2007
 01.01.2013
-01.01.2020
-01.01.2023
-01.01.2023
-01.01.2009
-01.01.2023
-01.01.2009
-01.01.2023
-01.01.2007
-01.01.2023
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
+introduit
+titre modifié
 modifié
 modifié
 introduit
@@ -11704,8 +12375,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -11718,19 +12392,16 @@ modifié
 introduit
 modifié
 introduit
+modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
 modifié
 modifié
 
+08-114
+12-93
+22-110
+08-114
+12-93
 12-93
 12-93
 12-93
@@ -11743,14 +12414,17 @@ modifié
 08-10
 12-93
 19-066
+23-089
 08-10
 12-93
 19-066
 20-117
+23-089
 06-100
 14-96
 06-100
 08-114
+23-089
 19-066
 22-110
 12-93
@@ -11763,30 +12437,32 @@ modifié
 12-93
 22-110
 06-100
+23-089
 22-110
 06-100
 12-93
-19-066
-22-110
-22-110
-08-114
-22-110
-08-114
-22-110
-06-100
-22-110
-
-121
 
 153.011.1
+
+124
 
 Elément
 
 Décision
 
+Art. 156 al. 4
+Art. 156 al. 4
+Art. 156 al. 4, a
+Art. 156 al. 4, b
+Art. 156 al. 4, b
+Art. 156 al. 4, c
+Art. 156 al. 4, c
+Art. 156 al. 4, d
+Art. 156 al. 4, d
 Art. 156 al. 4, e
 Art. 156 al. 4, e
 Art. 156 al. 4, e
+Art. 156 al. 4, f
 Art. 156 al. 5
 Art. 156 al. 5
 Art. 156a
@@ -11801,8 +12477,11 @@ Art. 160a
 Art. 160b
 Art. 160b al. 1
 Art. 160b al. 1
+Art. 160b al. 1a
 Art. 160b al. 2
 Art. 160b al. 3
+Art. 160b al. 3
+Art. 160b al. 4
 Art. 160c
 Art. 160c al. 1
 Art. 160c al. 2
@@ -11815,23 +12494,20 @@ Art. 160c al. 4
 Art. 160d
 Art. 160e
 Art. 160f
-Titre 6.6
-Art. 160g
-Art. 160g al. 2
-Art. 161 al. 1
-Art. 161 al. 2
-Art. 161 al. 3
-Art. 162 al. 2
-Art. 163 al. 2, a
-Art. 163 al. 2, c
-Art. 164 al. 1
-Art. 164 al. 1
-Art. 164 al. 1
-Art. 164 al. 1
 
+06.11.2019
+23.11.2022
+23.11.2022
+15.10.2008
+23.11.2022
+15.10.2008
+23.11.2022
+13.09.2006
+23.11.2022
 13.09.2006
 11.11.2020
 23.11.2022
+29.11.2023
 06.11.2019
 23.11.2022
 23.11.2022
@@ -11846,8 +12522,11 @@ Art. 164 al. 1
 13.09.2006
 17.10.2012
 28.10.2015
+29.11.2023
 17.10.2012
 28.10.2015
+29.11.2023
+29.11.2023
 13.09.2006
 06.11.2019
 15.10.2008
@@ -11860,24 +12539,21 @@ Art. 164 al. 1
 13.09.2006
 13.09.2006
 17.10.2012
-06.11.2019
-06.11.2019
-16.11.2022
-23.11.2022
-23.11.2022
-23.11.2022
-17.10.2012
-23.11.2022
-09.11.2016
-09.11.2016
-11.11.2020
-23.11.2022
-11.01.2023
 
 Entrée en vigueur
+01.01.2020
+01.01.2023
+01.01.2023
+01.01.2009
+01.01.2023
+01.01.2009
+01.01.2023
+01.01.2007
+01.01.2023
 01.01.2007
 01.01.2021
 01.01.2023
+01.01.2024
 01.01.2020
 01.01.2023
 01.01.2023
@@ -11892,8 +12568,11 @@ Entrée en vigueur
 01.01.2007
 01.01.2013
 01.01.2016
+01.01.2024
 01.01.2013
 01.01.2016
+01.01.2024
+01.01.2024
 01.01.2007
 01.01.2020
 01.01.2009
@@ -11906,25 +12585,22 @@ Entrée en vigueur
 01.01.2007
 01.01.2007
 01.01.2013
-01.01.2020
-01.01.2020
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2013
-01.01.2023
-01.01.2017
-01.01.2017
-01.01.2021
-01.01.2023
-01.03.2023
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+modifié
+modifié
+modifié
+introduit
+modifié
 modifié
 modifié
 introduit
@@ -11941,6 +12617,9 @@ introduit
 introduit
 modifié
 modifié
+introduit
+modifié
+introduit
 modifié
 introduit
 introduit
@@ -11955,23 +12634,20 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
+19-066
+22-110
+22-110
+08-114
+22-110
+08-114
+22-110
+06-100
+22-110
 06-100
 20-117
 22-110
+23-089
 19-066
 22-110
 22-110
@@ -11986,8 +12662,11 @@ modifié
 06-100
 12-93
 15-85
+23-089
 12-93
 15-85
+23-089
+23-089
 06-100
 19-066
 08-114
@@ -12000,28 +12679,29 @@ modifié
 06-100
 06-100
 12-93
-19-066
-19-066
-22-100
-22-110
-22-110
-22-110
-12-93
-22-110
-16-084
-16-084
-20-117
-22-110
-23-006
+
+125
 
 153.011.1
-
-122
 
 Elément
 
 Décision
 
+Titre 6.6
+Art. 160g
+Art. 160g al. 2
+Art. 160g al. 2
+Art. 161 al. 1
+Art. 161 al. 2
+Art. 161 al. 3
+Art. 162 al. 2
+Art. 163 al. 2, a
+Art. 163 al. 2, c
+Art. 164 al. 1
+Art. 164 al. 1
+Art. 164 al. 1
+Art. 164 al. 1
 Art. 164 al. 1a
 Art. 164 al. 1a
 Art. 164 al. 1a
@@ -12052,21 +12732,21 @@ Art. 176 al. 1
 Art. 177 al. 1
 Art. 178 al. 1
 Art. 178 al. 1a
-Art. 178 al. 2
-Art. 178a
-Art. 179
-Art. 179 al. 1, a
-Art. 179 al. 1, a
-Art. 179 al. 1, b
-Art. 179 al. 1, b
-Art. 180 al. 1
-Art. 180 al. 1, c
-Art. 180 al. 1, c
-Art. 181 al. 1
-Art. 181 al. 1
-Art. 181 al. 1, a
-Art. 181 al. 1, b
 
+06.11.2019
+06.11.2019
+16.11.2022
+29.11.2023
+23.11.2022
+23.11.2022
+23.11.2022
+17.10.2012
+23.11.2022
+09.11.2016
+09.11.2016
+11.11.2020
+23.11.2022
+11.01.2023
 11.11.2020
 23.11.2022
 11.01.2023
@@ -12097,22 +12777,22 @@ Art. 181 al. 1, b
 11.01.2023
 17.10.2012
 23.11.2022
-17.10.2012
-17.10.2012
-13.09.2006
-13.09.2006
-15.10.2008
-13.09.2006
-17.10.2012
-15.10.2008
-13.09.2006
-15.10.2008
-15.10.2008
-23.11.2022
-23.11.2022
-23.11.2022
 
 Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2013
+01.01.2023
+01.01.2017
+01.01.2017
+01.01.2021
+01.01.2023
+01.03.2023
 01.01.2021
 01.01.2023
 01.03.2023
@@ -12143,26 +12823,26 @@ Entrée en vigueur
 01.03.2023
 01.01.2013
 01.01.2023
-01.01.2013
-01.01.2013
-01.01.2007
-01.01.2007
-01.01.2009
-01.01.2007
-01.01.2013
-01.01.2009
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2023
-01.01.2023
-01.01.2023
 
 Modification
 
 Référence ROB
 
 introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -12191,22 +12871,22 @@ introduit
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 introduit
 
+19-066
+19-066
+22-100
+23-089
+22-110
+22-110
+22-110
+12-93
+22-110
+16-084
+16-084
+20-117
+22-110
+23-006
 20-117
 22-110
 23-006
@@ -12237,29 +12917,29 @@ introduit
 23-006
 12-93
 22-110
-12-93
-12-93
-06-100
-06-100
-08-114
-06-100
-12-93
-08-114
-06-100
-08-114
-08-114
-22-110
-22-110
-22-110
-
-123
 
 153.011.1
+
+126
 
 Elément
 
 Décision
 
+Art. 178 al. 2
+Art. 178a
+Art. 179
+Art. 179 al. 1, a
+Art. 179 al. 1, a
+Art. 179 al. 1, b
+Art. 179 al. 1, b
+Art. 180 al. 1
+Art. 180 al. 1, c
+Art. 180 al. 1, c
+Art. 181 al. 1
+Art. 181 al. 1
+Art. 181 al. 1, a
+Art. 181 al. 1, b
 Art. 182 al. 1
 Art. 185
 Art. 185 al. 1
@@ -12286,25 +12966,25 @@ Art. 195 al. 1
 Art. 195 al. 1
 Art. 195 al. 1
 Art. 195 al. 1
+Art. 195 al. 1
 Art. 195 al. 2
 Art. 195 al. 3
 Art. 195 al. 3
-Art. 195 al. 4
-Art. 196 al. 1
-Art. 196 al. 1
-Art. 196 al. 1, a
-Art. 196 al. 1, a
-Art. 196 al. 1, a
-Art. 196 al. 1, a
-Art. 196 al. 1, a
-Art. 196 al. 1, b
-Art. 196 al. 1, b
-Art. 196 al. 1, b
-Art. 196 al. 1, c
-Art. 196 al. 1, c
-Art. 196 al. 1, c
-Art. 196 al. 1, c
 
+17.10.2012
+17.10.2012
+13.09.2006
+13.09.2006
+15.10.2008
+13.09.2006
+17.10.2012
+15.10.2008
+13.09.2006
+15.10.2008
+15.10.2008
+23.11.2022
+23.11.2022
+23.11.2022
 23.11.2022
 15.10.2008
 15.10.2008
@@ -12331,26 +13011,26 @@ Art. 196 al. 1, c
 17.10.2012
 22.10.2014
 06.11.2019
+29.11.2023
 22.10.2014
 22.10.2014
 23.11.2022
-22.10.2014
-13.09.2006
-15.10.2008
-15.10.2008
-18.08.2010
-22.10.2014
-09.11.2016
-06.11.2019
-15.10.2008
-18.08.2010
-22.10.2014
-15.10.2008
-18.08.2010
-22.10.2014
-06.11.2019
 
 Entrée en vigueur
+01.01.2013
+01.01.2013
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2007
+01.01.2013
+01.01.2009
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2023
 01.01.2009
 01.01.2009
@@ -12377,30 +13057,30 @@ Entrée en vigueur
 01.01.2013
 01.01.2015
 01.01.2020
+01.01.2024
 01.01.2015
 01.01.2015
 01.01.2023
-01.01.2015
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2011
-01.01.2015
-01.01.2017
-01.01.2020
-01.01.2009
-01.01.2011
-01.01.2015
-01.01.2009
-01.01.2011
-01.01.2015
-01.01.2020
 
 Modification
 
 Référence ROB
 
 modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
 titre modifié
 modifié
 introduit
@@ -12427,24 +13107,24 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
 introduit
 modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-abrogé
 
+12-93
+12-93
+06-100
+06-100
+08-114
+06-100
+12-93
+08-114
+06-100
+08-114
+08-114
+22-110
+22-110
+22-110
 22-110
 08-114
 08-114
@@ -12471,33 +13151,34 @@ abrogé
 12-93
 14-96
 19-066
+23-089
 14-96
 14-96
 22-110
-14-96
-06-100
-08-114
-08-114
-10-65
-14-96
-16-084
-19-066
-08-114
-10-65
-14-96
-08-114
-10-65
-14-96
-19-066
+
+127
 
 153.011.1
-
-124
 
 Elément
 
 Décision
 
+Art. 195 al. 4
+Art. 196 al. 1
+Art. 196 al. 1
+Art. 196 al. 1, a
+Art. 196 al. 1, a
+Art. 196 al. 1, a
+Art. 196 al. 1, a
+Art. 196 al. 1, a
+Art. 196 al. 1, b
+Art. 196 al. 1, b
+Art. 196 al. 1, b
+Art. 196 al. 1, c
+Art. 196 al. 1, c
+Art. 196 al. 1, c
+Art. 196 al. 1, c
 Art. 196 al. 1, d
 Art. 196 al. 1, d
 Art. 196 al. 1, d
@@ -12505,6 +13186,7 @@ Art. 196 al. 1, e
 Art. 197 al. 1
 Art. 197 al. 1
 Art. 197 al. 1
+Art. 197 al. 2
 Art. 197 al. 2
 Art. 197 al. 2
 Art. 197 al. 3
@@ -12526,23 +13208,22 @@ Art. 204 al. 1
 Art. 204 al. 2
 Art. 204 al. 3, c
 Art. 204 al. 3, d
-Art. 204 al. 3, e
-Art. 204 al. 4
-Art. 207 al. 1
-Art. 209 al. 1
-Art. 209 al. 2
-Art. 209 al. 2, a
-Art. 209 al. 2, b
-Art. 209 al. 2, c
-Art. 209 al. 2, d
-Art. 209 al. 2, e
-Art. 209 al. 2, e
-Art. 209 al. 2, f
-Art. 209 al. 2, f
-Art. 209 al. 2, g
-Art. 209 al. 3
-Art. 209 al. 3
 
+22.10.2014
+13.09.2006
+15.10.2008
+15.10.2008
+18.08.2010
+22.10.2014
+09.11.2016
+06.11.2019
+15.10.2008
+18.08.2010
+22.10.2014
+15.10.2008
+18.08.2010
+22.10.2014
+06.11.2019
 15.10.2008
 18.08.2010
 22.10.2014
@@ -12552,6 +13233,7 @@ Art. 209 al. 3
 09.11.2016
 15.10.2008
 18.08.2010
+29.11.2023
 15.10.2008
 28.10.2015
 15.10.2008
@@ -12571,24 +13253,23 @@ Art. 209 al. 3
 13.09.2006
 09.11.2016
 09.11.2016
-09.11.2016
-13.09.2006
-11.01.2023
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-23.11.2022
-15.10.2008
-23.11.2022
-15.10.2008
-13.09.2006
-15.10.2008
 
 Entrée en vigueur
+01.01.2015
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2015
+01.01.2017
+01.01.2020
+01.01.2009
+01.01.2011
+01.01.2015
+01.01.2009
+01.01.2011
+01.01.2015
+01.01.2020
 01.01.2009
 01.01.2011
 01.01.2015
@@ -12598,6 +13279,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2009
 01.01.2011
+01.01.2024
 01.01.2009
 01.01.2016
 01.01.2009
@@ -12617,30 +13299,30 @@ Entrée en vigueur
 01.01.2007
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2007
-01.03.2023
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2023
-01.01.2009
-01.01.2023
-01.01.2009
-01.01.2007
-01.01.2009
 
 Modification
 
 Référence ROB
 
 introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+introduit
 introduit
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -12666,23 +13348,22 @@ modifié
 modifié
 modifié
 abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-introduit
-abrogé
-introduit
-modifié
-modifié
 
+14-96
+06-100
+08-114
+08-114
+10-65
+14-96
+16-084
+19-066
+08-114
+10-65
+14-96
+08-114
+10-65
+14-96
+19-066
 08-114
 10-65
 14-96
@@ -12692,6 +13373,7 @@ modifié
 16-084
 08-114
 10-65
+23-089
 08-114
 15-85
 08-114
@@ -12711,6 +13393,200 @@ modifié
 06-100
 16-084
 16-084
+
+153.011.1
+
+128
+
+Elément
+
+Décision
+
+Art. 204 al. 3, e
+Art. 204 al. 4
+Art. 207 al. 1
+Art. 209 al. 1
+Art. 209 al. 2
+Art. 209 al. 2, a
+Art. 209 al. 2, b
+Art. 209 al. 2, c
+Art. 209 al. 2, d
+Art. 209 al. 2, e
+Art. 209 al. 2, e
+Art. 209 al. 2, f
+Art. 209 al. 2, f
+Art. 209 al. 2, g
+Art. 209 al. 3
+Art. 209 al. 3
+Art. 209 al. 4
+Art. 210 al. 1
+Art. 210 al. 1
+Art. 211 al. 1
+Art. 211 al. 1
+Art. 211 al. 1
+Art. 211 al. 1
+Art. 211 al. 2
+Art. 211 al. 2
+Art. 211 al. 2
+Art. 211 al. 2, a
+Art. 211 al. 2, a
+Art. 211 al. 2, b
+Art. 211 al. 2, c
+Art. 211 al. 2, c
+Art. 211 al. 2, d
+Art. 211 al. 2, e
+Art. 211 al. 3
+Art. 211 al. 4
+Art. 211 al. 5
+Art. 211 al. 6
+Art. 211 al. 6
+Art. 211 al. 7
+Art. 211 al. 7
+Art. 211 al. 7
+Art. 212 al. 1
+Art. 214 al. 3
+Titre T1
+
+09.11.2016
+13.09.2006
+11.01.2023
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+23.11.2022
+15.10.2008
+23.11.2022
+15.10.2008
+13.09.2006
+15.10.2008
+15.10.2008
+15.10.2008
+23.11.2022
+15.10.2008
+18.08.2010
+06.11.2019
+29.11.2023
+15.10.2008
+18.08.2010
+06.11.2019
+18.08.2010
+29.11.2023
+18.08.2010
+18.08.2010
+06.11.2019
+19.02.2014
+19.02.2014
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+23.03.2011
+18.08.2010
+06.11.2019
+29.11.2023
+15.10.2008
+02.11.2005
+13.09.2006
+
+Entrée en vigueur
+01.01.2017
+01.01.2007
+01.03.2023
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2023
+01.01.2009
+01.01.2023
+01.01.2009
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2023
+01.01.2009
+01.01.2011
+01.01.2020
+01.01.2024
+01.01.2009
+01.01.2011
+01.01.2020
+01.01.2011
+01.01.2024
+01.01.2011
+01.01.2011
+01.01.2020
+01.06.2014
+01.06.2014
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.06.2011
+01.01.2011
+01.01.2020
+01.01.2024
+01.01.2009
+01.07.2005
+01.01.2007
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+
 16-084
 06-100
 23-006
@@ -12727,8 +13603,36 @@ modifié
 08-114
 06-100
 08-114
+08-114
+08-114
+22-110
+08-114
+10-65
+19-066
+23-089
+08-114
+10-65
+19-066
+10-65
+23-089
+10-65
+10-65
+19-066
+14-28
+14-28
+08-114
+08-114
+08-114
+08-114
+11-33
+10-65
+19-066
+23-089
+08-114
+05-132
+06-100
 
-125
+129
 
 153.011.1
 
@@ -12740,31 +13644,6 @@ Modification
 
 Référence ROB
 
-15.10.2008
-15.10.2008
-23.11.2022
-15.10.2008
-18.08.2010
-06.11.2019
-15.10.2008
-18.08.2010
-06.11.2019
-18.08.2010
-18.08.2010
-18.08.2010
-06.11.2019
-19.02.2014
-19.02.2014
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-23.03.2011
-18.08.2010
-06.11.2019
-15.10.2008
-02.11.2005
-13.09.2006
 13.09.2006
 15.10.2008
 15.10.2008
@@ -12777,31 +13656,6 @@ Référence ROB
 09.11.2016
 
 Entrée en vigueur
-01.01.2009
-01.01.2009
-01.01.2023
-01.01.2009
-01.01.2011
-01.01.2020
-01.01.2009
-01.01.2011
-01.01.2020
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2020
-01.06.2014
-01.06.2014
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.06.2011
-01.01.2011
-01.01.2020
-01.01.2009
-01.07.2005
-01.01.2007
 01.01.2007
 01.01.2009
 01.01.2009
@@ -12813,31 +13667,6 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 
-Art. 209 al. 4
-Art. 210 al. 1
-Art. 210 al. 1
-Art. 211 al. 1
-Art. 211 al. 1
-Art. 211 al. 1
-Art. 211 al. 2
-Art. 211 al. 2
-Art. 211 al. 2
-Art. 211 al. 2, a
-Art. 211 al. 2, b
-Art. 211 al. 2, c
-Art. 211 al. 2, c
-Art. 211 al. 2, d
-Art. 211 al. 2, e
-Art. 211 al. 3
-Art. 211 al. 4
-Art. 211 al. 5
-Art. 211 al. 6
-Art. 211 al. 6
-Art. 211 al. 7
-Art. 211 al. 7
-Art. 212 al. 1
-Art. 214 al. 3
-Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
@@ -12855,123 +13684,6 @@ Titre T7
 Art. T7-1
 Titre T8
 Art. T8-1
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-
-08-114
-08-114
-22-110
-08-114
-10-65
-19-066
-08-114
-10-65
-19-066
-10-65
-10-65
-10-65
-19-066
-14-28
-14-28
-08-114
-08-114
-08-114
-08-114
-11-33
-10-65
-19-066
-08-114
-05-132
-06-100
-06-100
-08-114
-08-114
-12-93
-12-93
-15-85
-15-85
-16-084
-16-084
-16-084
-
-09.11.2016
-
-01.01.2017
-
-introduit
-
-16-084
-
-06.11.2019
-06.11.2019
-11.11.2020
-11.11.2020
-06.04.2022
-06.04.2022
-
-01.01.2020
-01.01.2020
-01.01.2021
-01.01.2021
-01.05.2022
-01.05.2022
-
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-
-19-066
-19-066
-20-117
-20-117
-22-037
-22-037
-
-153.011.1
-
-126
-
-Elément
-
-Décision
-
 Titre T9
 Art. T9-1
 Annexe 1
@@ -12996,6 +13708,42 @@ Annexe 1
 Annexe 1
 Annexe 1
 
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+06-100
+08-114
+08-114
+12-93
+12-93
+15-85
+15-85
+16-084
+16-084
+16-084
+
+09.11.2016
+
+01.01.2017
+
+introduit
+
+16-084
+
+06.11.2019
+06.11.2019
+11.11.2020
+11.11.2020
+06.04.2022
+06.04.2022
 23.11.2022
 23.11.2022
 26.10.2005
@@ -13020,7 +13768,12 @@ Annexe 1
 26.10.2016
 09.11.2016
 
-Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2021
+01.01.2021
+01.05.2022
+01.05.2022
 01.01.2023
 01.01.2023
 01.01.2006
@@ -13034,8 +13787,8 @@ Entrée en vigueur
 01.08.2010
 01.01.2011
 01.01.2012
-01.01.2013
 01.01.2012
+01.01.2013
 01.06.2014
 01.01.2014
 01.01.2015
@@ -13045,118 +13798,12 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-
-08.11.2017
-24.10.2018
-20.03.2019
-24.04.2019
-23.10.2019
-06.11.2019
-11.11.2020
-24.03.2021
-30.06.2021
-24.11.2021
-23.11.2022
-
-01.01.2018
-01.01.2019
-01.05.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2021
-01.07.2021
-01.08.2021
-01.01.2022
-01.01.2023
-
-Annexe 2
-Annexe 2
-Annexe 2
-
-13.09.2006
-18.08.2010
-09.11.2016
-
-01.01.2007
-01.01.2011
-01.01.2017
-
-Annexe 2
-Annexe 3
-
-23.11.2022
-23.11.2022
-
-01.01.2023
-01.01.2023
-
-Annexe 4
-
-28.11.2007
-
-01.03.2008
-
-Modification
-
-Référence ROB
-
-introduit
-introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Titre et contenu
-modifiés
-introduit
-
+19-066
+19-066
+20-117
+20-117
+22-037
+22-037
 22-110
 22-110
 05-129
@@ -13180,41 +13827,124 @@ introduit
 16-042
 16-070
 16-084
-17-057
-18-073
-19-017
-19-033
-19-069
-19-066
-20-117
-21-028
-21-057
-21-119
-22-110
-06-100
-10-65
-16-084
-22-110
-22-110
-08-10
 
-127
+08.11.2017
+
+01.01.2018
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+
+Annexe 1
+
+17-057
 
 153.011.1
+
+130
 
 Elément
 
 Décision
 
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+
+24.10.2018
+20.03.2019
+24.04.2019
+23.10.2019
+06.11.2019
+11.11.2020
+24.03.2021
+30.06.2021
+24.11.2021
+23.11.2022
+
+Entrée en vigueur
+01.01.2019
+01.05.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2021
+01.07.2021
+01.08.2021
+01.01.2022
+01.01.2023
+
+Annexe 1
+Annexe 2
+Annexe 2
+Annexe 2
+
+29.11.2023
+13.09.2006
+18.08.2010
+09.11.2016
+
+01.01.2024
+01.01.2007
+01.01.2011
+01.01.2017
+
+Annexe 2
+Annexe 3
+
+23.11.2022
+23.11.2022
+
+01.01.2023
+01.01.2023
+
+Annexe 4
 Annexe 4
 Annexe 4
 Annexe 4
 
+28.11.2007
 18.08.2010
 09.11.2016
 23.11.2022
 
-Entrée en vigueur
+01.03.2008
 01.01.2011
 01.01.2017
 01.01.2023
@@ -13226,7 +13956,44 @@ Référence ROB
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Titre et contenu
+modifiés
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
 
+18-073
+19-017
+19-033
+19-069
+19-066
+20-117
+21-028
+21-057
+21-119
+22-110
+23-089
+06-100
+10-65
+16-084
+22-110
+22-110
+08-10
 10-65
 16-084
 22-110
@@ -13237,7 +14004,7 @@ Contenu modifié
 
 Annexe 1: Classement des fonctions dans les classes de traitement
 conformément à l’article 34, alinéa 2 et à l’article 136d, alinéa 1
-(état au 01.01.2023)
+(état au 01.01.2024)
 Les fonctions signalées par un astérisque (*) sont soumises à l’horaire de travail fondé sur
 la confiance au sens de l’article 136d.
 CT Intitulé de la fonction
@@ -13327,10 +14094,9 @@ CT Intitulé de la fonction
 27
 26
 26
-26
 
 153.011.1-A1
-Cheffe/Chef d’état-major de la Direction de la magistrature*
+Cheffe/Chef d’état-major de la Direction administrative de la magistrature*
 Commandante de la Police cantonale suppléante / Commandant de la Police cantonale suppléant
 Secrétaire générale suppléante / Secrétaire général suppléant*
 Directrice administrative, BFH / Directeur administratif, BFH
@@ -13377,7 +14143,6 @@ Professeure/Professeur extraordinaire
 Cheffe/Chef de l’Office de l’information géographique*
 Direction de section 3
 Cheffe/Chef de section I, poca
-Déléguée/Délégué aux affaires ecclésiastiques et religieuses
 
 3
 26
@@ -13390,6 +14155,9 @@ Déléguée/Délégué aux affaires ecclésiastiques et religieuses
 26
 26
 26
+26
+26
+25
 25
 25
 25
@@ -13424,60 +14192,57 @@ Déléguée/Délégué aux affaires ecclésiastiques et religieuses
 24
 24
 24
-24
-23
-23
 23
 
 153.011.1-A1
+Déléguée/Délégué aux affaires ecclésiastiques et religieuses
 Directrice/Directeur d’établissement II
+Direction INFORAMA
 Spécialiste la
 Conservatrice/Conservateur en chef du registre foncier
 Directrice/Directeur d’institut II, HEP
 Médecin principale/principal
-Cheffe/Chef de service des finances de Direction la
+Direction finances et controlling 6
 Direction de service juridique de Direction 1
 Cheffe/Chef de projet IlI
 Directrice/Directeur du Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee
 Cheffe/Chef d’office régional des poursuites et des faillites
 Direction de section 2
 Cheffe/Chef de section II, poca
-Cheffe/Chef de projet de construction l
 Directrice/Directeur d’établissement III
 Enseignante I / Enseignant I
-Responsable de secteur spécialisé d’un Inforama I
+Direction de domaine spécialisé INFORAMA
 Spécialiste l
 Inspectrice/Inspecteur de la pêche
-Cheffe/Chef de service des ressources humaines l
+Direction RH de Direction 3
 Inspectrice/Inspecteur de la chasse
-Cheffe/Chef de service des finances l
 Psychologue-cheffe Ia / Psychologue-chef Ia
 Cheffe/Chef du service de la promotion de la nature
 Cheffe/Chef de centre d’expertises et d’examens I
+Direction finances et controlling 5
 Cheffe/Chef de clinique I
 Cheffe/Chef de projet IV
+Conduite de projet de construction 6
 Préfète suppléante / Préfet suppléant
+Cheffe/Chef du Bureau cantonal de l’égalité entre la femme et l’homme
 Directrice/Directeur de foyer scolaire
 Direction de section 1
 Cheffe/Chef de section III, Information, poca
-Cheffe/Chef de projet de construction ll
 Enseignante ll / Enseignant II
-Responsable de secteur spécialisé d’un Inforama Il
 Spécialiste ll
 Directrice/Directeur de prison I
-Cheffe/Chef de service des ressources humaines ll
+Direction RH de Direction 2
 Psychologue-cheffe I / Psychologue-chef I
 Réviseuse en chef / Réviseur en chef
-Cheffe/Chef de service des finances ll
 Cheffe/Chef du secrétariat juridique de la Commission des recours en matière fiscale
+Direction finances et controlling 4
 Cheffe/Chef de clinique II
 Cheffe/Chef de projet V
+Conduite de projet de construction 5
+Direction de section INFORAMA
 Inspectrice/Inspecteur scolaire
-Cheffe/Chef du Bureau cantonal de l’égalité entre la femme et l’homme
 Collaboration scientifique 4
 Cheffe/Chef de section IV, poca
-Cheffe/Chef de section IV, Brigade spéciale, poca
-Architecte I / Ingénieure I/Architecte I / Ingénieur I
 
 4
 23
@@ -13511,11 +14276,11 @@ Architecte I / Ingénieure I/Architecte I / Ingénieur I
 23
 23
 23
-22
-22
-22
-22
-22
+23
+23
+23
+23
+23
 22
 22
 22
@@ -13530,6 +14295,7 @@ Architecte I / Ingénieure I/Architecte I / Ingénieur I
 22
 
 153.011.1-A1
+Cheffe/Chef de section IV, Brigade spéciale, poca
 Responsable de secteur d’établissement I
 Responsable de secteur de la pêche I
 Responsable de secteur de l’économie forestière
@@ -13537,47 +14303,46 @@ Responsable de secteur de la chasse
 Direction de domaine 5
 Direction d’agence d’un office des poursuites et des faillites
 Enseignante llI / Enseignant III
-Responsable de secteur spécialisé d’un Inforama III
 Cheffe/Chef de domaine spécialisé de protection de la nature I
 Directrice/Directeur de prison Il
 Greffière/Greffier
 Conservatrice/Conservateur du registre foncier
-Cheffe/Chef de service des ressources humaines lll
+Direction RH de Direction 1
 Architecte TIC I
 Spécialiste TIC I
 Spécialiste de la sécurité TIC I
 Informaticienne I / Informaticien I
-Cheffe/Chef de service des finances lll
+Enseignement INFORAMA 3a
+Enseignement INFORAMA 4a
 Psychologue-cheffe II / Psychologue-chef II
 Éducatrice spécialisée en chef I / Éducateur spécialisé en chef I
 Cheffe/Chef de centre d’expertises et d’examens ll
+Direction finances et controlling 3
 Inspectrice forestière / Inspecteur forestier
 Pasteure/Pasteur, Curé
 Praticienne formatrice / Praticien formateur avec mandat élargi I, HEP
+Conduite de projet de construction 4
 Psychologue Ia
 Experte fiscale en chef / Expert fiscal en chef
 Experte fiscale I / Expert fiscal I
 Cheffe/Chef d’une équipe d’expertes ou d’experts fiscaux
 Inspectrice/Inspecteur des routes
 Suppléante/Suppléant de la cheffe ou du chef de clinique
+Direction d’équipe INFORAMA
+Collaboration technico-scientifique 4
 Collaboration scientifique 3
 Cheffe/Chef de section V, poca
-Architecte II / Ingénieure II/Architecte II / Ingénieur II
 Responsable de secteur d’établissement II
 Responsable de secteur de la pêche II
 Direction de domaine 4
-Responsable du controlling l
+Controlling 3
 Réviseuse/Réviseur de Direction ou de secteur spécialisé I
 Enseignante IV / Enseignant IV
 Cheffe/Chef d’une équipe d’expertes ou d’experts fiscaux spécialisés
 Cheffe/Chef de domaine spécialisé de protection de la nature II
 Directrice/Directeur de prison Ill
-Spécialiste des ressources humaines l
-Architecte TIC II
-Spécialiste TIC II
-Cheffe/Chef de projet TIC I
-Gestionnaire de services TIC I
-Spécialiste de la sécurité TIC II
+Spécialiste RH 3
+Direction RH subordonnée 4
 
 5
 22
@@ -13591,6 +14356,13 @@ Spécialiste de la sécurité TIC II
 22
 22
 22
+22
+22
+22
+22
+22
+22
+22
 21
 21
 21
@@ -13621,63 +14393,56 @@ Spécialiste de la sécurité TIC II
 21
 21
 21
-20
-20
-20
-20
-20
-20
-20
 
 153.011.1-A1
+Architecte TIC II
+Spécialiste TIC II
+Cheffe/Chef de projet TIC I
+Gestionnaire de services TIC I
+Spécialiste de la sécurité TIC II
 Informaticienne II / Informaticien II
-Enseignante-conseillère / Enseignant-conseiller dans un Inforama l
-Cheffe/Chef de service du personnel l
-Cheffe/Chef de service des finances lV
+Conseil et vulgarisation agricoles INFORAMA 1a
+Enseignement INFORAMA 2a
 Cheffe/Chef de l’économie de la pêche
+Direction finances et controlling 2
 Maître-assistante / Maître-assistant
 Praticienne formatrice / Praticien formateur avec mandat élargi II, HEP
+Conduite de projet de construction 3
 Psychologue I
 Experte fiscale II / Expert fiscal II
+Collaboration technico-scientifique 3
 Administratrice/Administrateur d’école I
 Collaboration scientifique 2
 Cheffe/Chef de section VI, poca
-Architecte IIa / Ingénieure IIa/Architecte IIa / Ingénieur IIa
 Médecin-assistante I / Médecin-assistant I
 Responsable de secteur d’établissement III
 Direction de domaine 3
-Responsable du controlling ll
+Controlling 2
 Cheffe/Chef de service I, Police de sûreté, poca
 Cheffe/Chef de service I, Police territoriale, poca
 Cheffe/Chef de service I, Police mobile, poca
 Réviseuse/Réviseur de Direction ou de secteur spécialisé ll
 Enseignante V / Enseignant V
 Experte fiscale spécialisée I / Expert fiscal spécialisé I
-Spécialiste des ressources humaines ll
+Spécialiste RH 2
+Direction RH subordonnée 3
 Architecte TIC III
 Spécialiste TIC III
 Cheffe/Chef de projet TIC II
 Gestionnaire de services TIC II
 Spécialiste de la sécurité TIC III
 Informaticienne Ill / Informaticien III
-Inspectrice/Inspecteur des denrées alimentaires
-Enseignante-conseillère / Enseignant-conseiller dans un Inforama ll
-Cheffe/Chef de service des finances V
+Enseignement INFORAMA 3b
+Enseignement INFORAMA 4b
 Cheffe/Chef d’hôtellerie I
-Cheffe/Chef de service du personnel ll
 Cheffe/Chef du Service central de terminologie
 Cheffe/Chef du Service central de traduction
-Desservante I / Desservant I
+Direction finances et controlling 1
+Conduite de projet de construction 2
 Psychologue II
+Collaboration technico-scientifique 2
 Collaboration scientifique 1
 Directrice/Directeur de bibliothèque
-Collaboration administrative spécialisée 5
-Architecte III / Ingénieure III/Architecte III / Ingénieur III
-Assistante I / Assistant I
-Médecin-assistante II / Médecin-assistante II
-Direction de domaine 2
-Cheffe/Chef de l’administration, poca
-Cheffe/Chef de service, Formation et perfectionnement, poca
 
 6
 20
@@ -13705,18 +14470,18 @@ Cheffe/Chef de service, Formation et perfectionnement, poca
 20
 20
 20
-19
-19
-19
-19
-19
-19
-19
-19
-19
-19
-19
-19
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
 19
 19
 19
@@ -13730,6 +14495,13 @@ Cheffe/Chef de service, Formation et perfectionnement, poca
 19
 
 153.011.1-A1
+Collaboration administrative spécialisée 5
+Assistante I / Assistant I
+Médecin-assistante II / Médecin-assistante II
+Direction de domaine 2
+Cheffe/Chef de l’administration, poca
+Controlling 1
+Cheffe/Chef de service, Formation et perfectionnement, poca
 Cheffe/Chef de service d’établissement I
 Cheffe/Chef de service II, Police de sûreté, poca
 Cheffe/Chef de service II, Police territoriale, poca
@@ -13737,21 +14509,26 @@ Cheffe/Chef de service II, Police mobile, poca
 Cheffe/Chef de service, Centrale d’engagement régionale, poca
 Cheffe/Chef de service, Brigade des accidents, poca
 Psychologue I (titre non universitaire)
-Spécialiste des finances et de la comptabilité l
+Collaboration spécialisée finances et comptabilité 3
 Experte fiscale spécialisée II / Expert fiscal spécialisé II
-Spécialiste des ressources humaines lll
+Conseil RH 5
+Spécialiste RH 1
+Direction RH subordonnée 2
 Spécialiste TIC IV
 Cheffe/Chef de projet TIC III
 Gestionnaire de services TIC III
 Informaticienne IV / Informaticien IV
-Enseignante-conseillère / Enseignant-conseiller dans un Inforama lll
-Cheffe/Chef de la comptabilité l
+Conseil et vulgarisation agricoles INFORAMA 1b
+Enseignement INFORAMA 1a
+Enseignement INFORAMA 2b
 Éducatrice spécialisée en chef II / Éducateur spécialisé en chef II
+Direction finances et comptabilité 2
+Conduite de projet de construction 1
 Psychologue III
-Aménagiste
 Réviseuse I / Réviseur l
 Assistante sociale Ia / Assistant social Ia
 Assistante sociale-thérapeute / Assistant social-thérapeute
+Collaboration technico-scientifique 1
 Traductrice-terminologue I / Traducteur-terminologue I
 Administratrice / Administrateur d’école II
 Collaboratrice / Collaborateur scientifique IV, BFH
@@ -13765,19 +14542,7 @@ Cheffe/Chef de service d’établissement II
 Cheffe/Chef de service III, Police territoriale, poca
 Cheffe/Chef de service III, Police mobile, poca
 Psychologue II (titre non universitaire)
-Spécialiste des finances et de la comptabilité ll
-Cheffe/Chef de groupe, Police de sûreté, poca
-Gestionnaire de services TIC IV
-Informaticienne V / Informaticien V
-Enseignante-conseillère / Enseignant-conseiller dans un Inforama lV
-Cheffe/Chef d’hôtellerie II
-Cheffe/Chef de service du personnel lll
-Cheffe/Chef de la comptabilité ll
-Psychologue IV
-Réviseuse II / Réviseur II
-Assistante sociale I / Assistant social I
-Éducatrice spécialisée I / Éducateur spécialisé I
-Inspectrice des routes suppléante I / Inspecteur des routes suppléant I
+Collaboration spécialisée finances et comptabilité 2
 
 7
 19
@@ -13785,6 +14550,18 @@ Inspectrice des routes suppléante I / Inspecteur des routes suppléant I
 19
 19
 19
+19
+19
+19
+19
+19
+19
+19
+19
+19
+19
+19
+19
 18
 18
 18
@@ -13815,22 +14592,22 @@ Inspectrice des routes suppléante I / Inspecteur des routes suppléant I
 18
 18
 18
-18
-18
-18
-18
-17
-17
-17
-17
-17
-17
-17
-17
 17
 
 153.011.1-A1
-Inspectrice/Inspecteur technique I
+Cheffe/Chef de groupe, Police de sûreté, poca
+Conseil RH 4
+Direction RH subordonnée 1
+Gestionnaire de services TIC IV
+Informaticienne V / Informaticien V
+Cheffe/Chef d’hôtellerie II
+Direction finances et comptabilité 1
+Psychologue IV
+Réviseuse II / Réviseur II
+Assistante sociale I / Assistant social I
+Éducatrice spécialisée I / Éducateur spécialisé I
+Inspectrice des routes suppléante I / Inspecteur des routes suppléant I
+Collaboration technique spécialisée 4
 Terminologue-traductrice / Terminologue-traducteur
 Traductrice-terminologue II / Traducteur-terminologue II
 Administratrice/Administrateur d’école III
@@ -13839,7 +14616,6 @@ Collaboration administrative spécialisée 3
 Assistante I, BFH / Assistant I, BFH
 Assistante III / Assistant III
 Médecin-assistante lV / Médecin-assistant IV
-Cheffe/Chef d’exploitation agricole I
 Cheffe/Chef de service d’établissement III
 Cheffe/Chef de service IV, Police territoriale, poca
 Cheffe/Chef de service IV, Police mobile, poca
@@ -13847,19 +14623,18 @@ Cheffe/Chef de service, Technique, poca
 Cheffe/Chef de service, Circulation, poca
 Infirmière diplômée, cheffe d’unité de soins / Infirmier diplômé, chef d’unité de soins
 Psychologue III (titre non universitaire)
-Spécialiste des finances et de la comptabilité lll
+Collaboration spécialisée finances et comptabilité 1
 Forestière I / Forestier I
 Cheffe/Chef de groupe, Brigade des accidents, poca
+Conseil RH 3
 Gestionnaire de services TIC V
 Informaticienne VI / Informaticien VI
 Cheffe/Chef de laboratoire I
-Enseignante-conseillère / Enseignant-conseiller dans un Inforama V
+Enseignement INFORAMA 1b
 Sous-cheffe/Sous-chef d’hôtellerie I
 Cheffe/Chef de secteur administratif d’école
-Inspectrice laitière / Inspecteur laitier
 Collaboratrice/Collaborateur I, Police de sûreté, poca
-Spécialiste du personnel l
-Technicienne Ia / Technicien Ia
+Collaboration technique spécialisée 3
 Cheffe/Chef d’une équipe d’agentes ou d’agents de taxation I
 Assistante sociale II / Assistant social II
 Éducatrice spécialisée II / Éducateur spécialisé II
@@ -13867,17 +14642,7 @@ Sociothérapeute en établissement d’exécution
 Inspectrice des routes suppléante II / Inspecteur des routes suppléant II
 Direction d’équipe 6
 Experte/Expert de la circulation l
-Cheffe/Chef d’atelier I
-Officière/Officier de l’état civil I
 Collaboration administrative spécialisée 2
-Cheffe/Chef d’exploitation agricole II
-Comptable l
-Cheffe/Chef de service d’établissement IV
-Cheffe/Chef de service V, poca
-Cheffe/Chef de service V, Police territoriale, poca
-Cheffe/Chef de service V, Police mobile, poca
-Infirmière diplômée, cheffe suppléante d’unité de soins / Infirmier diplômé, chef suppléant d’unité de soins
-Psychologue IV (titre non universitaire)
 
 8
 17
@@ -13906,10 +14671,10 @@ Psychologue IV (titre non universitaire)
 17
 17
 17
-16
-16
-16
-16
+17
+17
+17
+17
 16
 16
 16
@@ -13930,54 +14695,54 @@ Psychologue IV (titre non universitaire)
 16
 
 153.011.1-A1
+Cheffe/Chef de service d’établissement IV
+Cheffe/Chef de service V, poca
+Cheffe/Chef de service V, Police territoriale, poca
+Cheffe/Chef de service V, Police mobile, poca
+Infirmière diplômée, cheffe suppléante d’unité de soins / Infirmier diplômé, chef suppléant d’unité de soins
+Psychologue IV (titre non universitaire)
 Surveillante/Surveillant de la pêche I
 Forestière II / Forestier II
 Cheffe/Chef de groupe avec fonctions spéciales, poca
 Cheffe/Chef de groupe, Circulation, poca
+Conseil RH 2
 Technicienne/Technicien support TIC I
 Informaticienne VII / Informaticien VII
 Cheffe/Chef de cuisine I
 Cheffe/Chef de laboratoire IIa
-Enseignante-conseillère / Enseignant-conseiller dans un Inforama Vl
 Responsable du travail et de l’occupation dans un établissement pénitentiaire
 Sous-cheffe/Sous-chef d’hôtellerie II
 Collaboratrice/Collaborateur II, Police de sûreté, poca
 Collaboratrice/Collaborateur, Centrale d’engagement régionale, poca
 Collaboratrice/Collaborateur, Brigade des accidents, poca
 Responsable de réserve naturelle I
-Spécialiste du personnel ll
 Forestière/Forestier de triage
+Collaboration finances et comptabilité 5
 Assistante sociale III / Assistant social III
 Éducatrice spécialisée III / Éducateur spécialisé III
 Inspectrice des routes suppléante III / Inspecteur des routes suppléant III
 Direction d’équipe 5
-Technicienne I / Technicien I
-Inspectrice/Inspecteur technique II
+Collaboration technique spécialisée 2
 Experte/Expert de la circulation ll
-Cheffe/Chef d’atelier II
 Garde-faune I
 Collaboration administrative spécialisée 1
 Assistante II, BFH / Assistant II, BFH
 Agente/Agent de détention Ia
 Agente de détention, cheffe d’équipe / Agent de détention, chef d’équipe
 Responsable de bibliothèque I
-Comptable lI
 Préparatrice en chef / Préparateur en chef
 Infirmière diplômée, cheffe de groupe / Infirmier diplômé, chef de groupe
 Spécialiste en information documentaire
 Surveillante/Surveillant de la pêche II
 Cheffe/Chef de groupe, Police territoriale, poca
 Cheffe/Chef de groupe, Police mobile, poca
+Travail manuel et exploitation 5
+Conseil RH 1
 Technicienne/Technicien support TIC II
 Informaticienne VIII / Informaticien VIII
 Cheffe/Chef de cuisine II
 Cheffe/Chef de laboratoire II
-Enseignante-conseillère / Enseignant-conseiller dans un Inforama Vll
 Cheffe/Chef d’hôtellerie III
-Sous-cheffe/Sous-chef d’hôtellerie III
-Titulaire de maîtrise fédérale I
-Collaboratrice/Collaborateur du travail et de l’occupation dans un établissement pénitentiaire I
-Collaboratrice/Collaborateur avec fonctions spéciales I, poca
 
 9
 16
@@ -13993,8 +14758,8 @@ Collaboratrice/Collaborateur avec fonctions spéciales I, poca
 16
 16
 16
-15
-15
+16
+16
 15
 15
 15
@@ -14030,25 +14795,28 @@ Collaboratrice/Collaborateur avec fonctions spéciales I, poca
 14
 
 153.011.1-A1
+Sous-cheffe/Sous-chef d’hôtellerie III
+Collaboratrice/Collaborateur du travail et de l’occupation dans un établissement pénitentiaire I
+Collaboratrice/Collaborateur avec fonctions spéciales I, poca
 Collaboratrice/Collaborateur I, Circulation, poca
 Responsable de réserve naturelle II
-Spécialiste du personnel lll
 Cheffe/Chef d’une équipe d’agentes ou d’agents de taxation II
+Collaboration finances et comptabilité 4
 Assistante sociale IV / Assistant social IV
 Éducatrice spécialisée IV / Éducateur spécialisé IV
 Cantonnière, cheffe de groupe / Cantonnier, chef de groupe
 Direction d’équipe 4
-Collaboratrice spécialisée technique Ia / Collaborateur spécialisé technique Ia
+Collaboration technique spécialisée 1
 Maîtresse/Maître de formation en hygiène dentaire à l’Université
 Experte/Expert de la circulation lll
 Garde-faune II
-Officière/Officier de l’état civil II
 Collaboration administrative 4
 Agente/Agent de détention I
-Comptable lII
 Infirmière / Infirmier
 Contremaîtresse forestière en chef / Contremaître forestier en chef
+Travail manuel et exploitation 4
 Cheffe/Chef de conciergerie la
+Collaboration RH 3
 Technicienne/Technicien support TIC III
 Informaticienne IX / Informaticien IX
 Cheffe/Chef de cuisine III
@@ -14056,28 +14824,25 @@ Laborantine Ia / Laborantin Ia
 Technicienne-dentiste en chef / Technicien-dentiste en chef
 Responsable de crèche
 Responsable de secrétariat d’école
-Titulaire de maîtrise fédérale II
 Collaboratrice/Collaborateur du travail et de l’occupation dans un établissement pénitentiaire II
 Collaboratrice/Collaborateur avec fonctions spéciales II, poca
 Collaboratrice/Collaborateur II, Circulation, poca
 Collaboratrice/Collaborateur, Police territoriale, poca
 Collaboratrice/Collaborateur, Police mobile, poca
-Assistante/Assistant du personnel l
 Agente/Agent de taxation I
+Collaboration finances et comptabilité 3
 Éducatrice spécialisée V / Éducateur spécialisé V
 Direction d’équipe 3
-Inspectrice/Inspecteur technique III
-Collaboratrice technique spécialisée I / Collaborateur technique spécialisé I
+Collaboration technique 4
 Traductrice-terminologue III / Traducteur-terminologue III
 Experte/Expert de la circulation lV
-Responsable de secteur agricole I
 Collaboration administrative 3
 Agente/Agent de détention II
 Responsable de bibliothèque II
 Contremaîtresse forestière / Contremaître forestier
+Travail manuel et exploitation 3
 Cheffe/Chef de conciergerie I
-Technicienne/Technicien support TIC IV
-Informaticienne X / Informaticien X
+Collaboration RH 2
 
 10
 14
@@ -14094,9 +14859,6 @@ Informaticienne X / Informaticien X
 14
 14
 14
-14
-13
-13
 13
 13
 13
@@ -14128,161 +14890,140 @@ Informaticienne X / Informaticien X
 12
 12
 12
+12
+12
+11
 
 153.011.1-A1
+Technicienne/Technicien support TIC IV
+Informaticienne X / Informaticien X
 Cheffe/Chef de cuisine IV
 Laborantine I / Laborantin I
 Assistante/Assistant en médecine vétérinaire en chef
 Gardienne/Gardien d’animaux en chef
 Sous-cheffe/Sous-chef d’hôtellerie IV
 Collaboratrice/Collaborateur avec fonctions spéciales III, poca
-Collaboratrice/Collaborateur de comptabilité l
-Assistante/Assistant du personnel ll
 Agente/Agent de taxation II
-Artisane spécialisée I / Artisan spécialisé I
+Collaboration finances et comptabilité 2
 Ouvrière spécialisée / Ouvrier spécialisé dans l’entretien des routes I
 Direction d’équipe 2
-Technicienne II / Technicien II
+Collaboration technique 3
 Experte/Expert de la circulation V
-Responsable de secteur agricole II
 Collaboration administrative 2
 Collaboratrice qualifiée d’hôtellerie I / Collaborateur qualifié d’hôtellerie I
 Agente/Agent de détention III
 Bibliothécaire
+Travail manuel et exploitation 2
 Cheffe/Chef de conciergerie II
+Collaboration RH 1
 Laborantine II / Laboratin II
-Collaboratrice/Collaborateur de comptabilité lI
 Surveillante I / Surveillant I
 Aide-éducatrice I / Aide-éducateur I
-Assistante/Assistant du personnel lll
 Préparatrice/Préparateur
-Artisane spécialisée II / Artisan spécialisé II
+Collaboration finances et comptabilité 1
 Ouvrière spécialisée / Ouvrier spécialisé dans l’entretien des routes II
 Direction d’équipe 1
-Collaboratrice technique spécialisée II / Collaborateur technique spécialisé II
+Collaboration technique 2
 Experte/expert de la circulation VI
-Responsable de secteur agricole III
 Technicienne-dentiste I / Technicien-dentiste I
-Officière/Officier de l’état civil III
 Collaboration administrative 1
 Collaboratrice qualifiée d’hôtellerie II / Collaborateur qualifié d’hôtellerie II
-Ouvrière qualifiée I / Ouvrier qualifié I
+Travail manuel et exploitation 1
 Cheffe/Chef de conciergerie III
 Assistante/Assistant auxiliaire
 Assistante/Assistant auxiliaire, BFH
 Laborantine III / Laborantin III
-Ouvrière agricole qualifiée I / Ouvrier agricole qualifié I
 Assistante dentaire cheffe / Assistant dentaire chef
 Aide-éducatrice II / Aide-éducateur II
 Secrétaire d’école spécialisée/spécialisé
 Agente/Agent de taxation III
 Cantonnière I / Cantonnier I
-Inspectrice/Inspecteur technique IV
-
-11
-12
-12
-12
-12
-12
-11
-11
-11
-11
-11
-11
-11
-11
-11
-10
-10
-10
-10
-10
-10
-9
-9
-9
-9
-9
-9
-8
-8
-8
-8
-8
-7
-7
-7
-7
-6
-6
-6
-5
-5
-5
-4
-4
-3
-3
-2
-2
-2
-
-153.011.1-A1
-Collaboratrice technique spécialisée III / Collaborateur technique spécialisé III
+Collaboration technique 1
 Assistante/Assistant en médecine vétérinaire I
 Hygiéniste dentaire
 Technicienne-dentiste II / Technicien-dentiste II
-Dessinatrice/Dessinateur
 Assistance administrative 4
+
+11
+11
+11
+11
+11
+11
+11
+11
+10
+10
+10
+10
+10
+9
+9
+9
+9
+9
+8
+8
+8
+8
+8
+7
+7
+7
+6
+6
+6
+5
+5
+5
+4
+4
+3
+3
+2
+2
+2
+1
+
+153.011.1-A1
+Assistance travail manuel et exploitation 3
 Collaboratrice qualifiée d’hôtellerie III / Collaborateur qualifié d’hôtellerie III
-Ouvrière qualifiée II / Ouvrier qualifié II
 Assistante/Assistant dentaire l
 Assistante socioéducative / Assistant socioéducatif
 Aide-éducatrice III / Aide-éducateur III
 Cantonnière II / Cantonnier II
-Collaboratrice technique spécialisée IV / Collaborateur technique spécialisé IV
 Assistante/Assistant en médecine vétérinaire II
 Assistance administrative 3
-Ouvrière qualifiée III / Ouvrier qualifié III
+Assistance travail manuel et exploitation 2
 Employée/Employé de bibliothèque
 Assistante dentaire ll / Assistant dentaire II
-Collaboratrice technique spécialisée V / Collaborateur technique spécialisé V
 Gardienne/Gardien d’animaux I
 Assistance administrative 2
-Collaboratrice artisane IIa / Collaborateur artisan IIa
+Assistance travail manuel et exploitation 1
 Collaboratrice/Collaborateur de conciergerie
 Laborantine/Laborantin auxiliaire
 Collaboratrice/Collaborateur d’hôtellerie IIa
-Ouvrière agricole qualifiée II / Ouvrier agricole qualifié II
 Assistance administrative 1
 Collaboratrice/Collaborateur d’hôtellerie IIb
 Collaboratrice/Collaborateur de crèche
 Gardienne/Gardien d’animaux II
 Assistante dentaire III / Assistant dentaire III
 Aide administrative 5
-Collaboratrice artisane IIb / Collaborateur artisan IIb
-Dessinatrice/Dessinateur auxiliaire
 Collaboratrice/Collaborateur d’hôtellerie IIc
+Aide travail manuel et exploitation 4
 Aide administrative 4
 Collaboratrice/Collaborateur d’hôtellerie IId
 Aide-éducatrice IV / Aide-éducateur IV
 Aide administrative 3
-Collaboratrice artisane IIIa / Collaborateur artisan IIIa
 Collaboratrice/Collaboratrice d’hôtellerie IIIa
-Collaboratrice artisane IIIb / Collaborateur artisan IIIb
+Aide travail manuel et exploitation 3
 Collaboratrice/Collaborateur d’hôtellerie IIIb
+Aide travail manuel et exploitation 2
 Aide administrative 2
 Collaboratrice/Collaborateur d’hôtellerie IIIc
-Collaboratrice artisane V / Collaborateur artisan V
 Collaboratrice/Collaborateur d’hôtellerie IIId
-Collaboratrice/Collaborateur du service de nettoyage
-
-12
-1
-
-153.011.1-A1
+Aide travail manuel et exploitation 1
+Travail de nettoyage
 Aide administrative 1
 
 1
