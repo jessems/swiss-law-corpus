@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.12"
 title: "Gesetz betreffend die Gehälter der Gerichtsbehörden und der Vertreter der Staatsanwaltschaft"
 lang: "fr"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.12/versions/1657/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.12/versions/3264/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18916"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>concernant le traitement des autorités judiciaires et des représentants du ministère public
 
-du 10.09.2010 (état 01.01.2013)
+du 10.09.2010 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -99,6 +99,8 @@ ordonne:[^1]
 
 <sup>5</sup> Le traitement annuel des substituts I et II est fixé conformément à l'article 5.
 
+<sup>6</sup> Le traitement annuel des greffiers I et II est fixé conformément à l'article 6. \*
+
 ###### Art. 8 Juges cantonaux suppléants
 
 <sup>1</sup> Les juges cantonaux suppléants perçoivent les indemnités suivantes, en sus de l'indemnité de déplacement:
@@ -113,9 +115,9 @@ ordonne:[^1]
 
 <sup>4</sup> Le Tribunal cantonal fixe les indemnités de suppléance et peut, dans des cas particuliers, allouer des indemnités supérieures ou une indemnité annuelle forfaitaire, ne dépassant toutefois pas, y compris le traitement de base, le traitement d'un juge cantonal.
 
-###### Art. 9 Suppléants des magistrats judiciaires de première instance et des représentants du ministère public
+###### Art. 9 Suppléants des magistrats judiciaires de première instance et des représentants du Ministère public et des juges assesseurs \*
 
-<sup>1</sup> Les suppléants des magistrats judiciaires de première instance, les assesseurs et les procureurs extraordinaires perçoivent les indemnités suivantes, en sus de l'indemnité de déplacement:
+<sup>1</sup> Les suppléants des magistrats judiciaires de première instance, les assesseurs et les procureurs extraordinaires perçoivent les indemnités suivantes, en sus de l'indemnité de déplacement: \*
 
 - a) 500 francs par jour;
 - b) 300 francs par demi-journée;
@@ -239,7 +241,9 @@ ordonne:[^1]
 | Procureur | Fr. 135'344.40 | Fr. 189'481.90 |
 | Substitut I (classe 2) | Fr. 123'483.10 | Fr. 172'876.35 |
 | Substitut II (classe 3) | Fr. 119'423.85 | Fr. 167'193.40 |
-| \*\*Majoration | Les titulaires de ces fonctions bénéficient d'une rémunération annuelle forfaitaire supplémentaire de Fr. 5'000.-, soumise à indexation | Les titulaires de ces fonctions bénéficient d'une rémunération annuelle forfaitaire supplémentaire de Fr. 5'000.-, soumise à indexation |
+| Greffier I (classe 4) \* | Fr. 115'499.15 \* | Fr. 161'698.80 \* |
+| Greffier II (classe 5) \* | Fr. 111'699.90 | Fr. 156'379.85 |
+| \*\*Majoration \* | Les titulaires de ces fonctions bénéficient d'une rémunération annuelle forfaitaire supplémentaire de Fr. 5'000.-, soumise à indexation | Les titulaires de ces fonctions bénéficient d'une rémunération annuelle forfaitaire supplémentaire de Fr. 5'000.-, soumise à indexation |
 
 RCV BO/Abl. 38/2010, 52/2010
 
@@ -249,6 +253,14 @@ RCV BO/Abl. 38/2010, 52/2010
 |---|---|---|---|---|
 | 10.09.2010 | 01.01.2011 | Acte législatif | première version | BO/Abl. 38/2010, 52/2010 |
 | 13.09.2012 | 01.01.2013 | Art. 1 al. 4 | modifié | BO/Abl. 39/2012, 52/2012 |
+| 11.03.2022 | 01.01.2024 | Art. 9 | titre modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 9 al. 1 | modifié | RO/AGS 2022-102 |
+| 07.09.2023 | 01.01.2024 | Art. 7 al. 6 | introduit | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 al. 1, Tableau, "Greffier I (classe 4)" | renommé | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 al. 1, Tableau, "Greffier I (classe 4)" / "Salaire annuel minimum (y compris le 13 salaire mensuel)" | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 al. 1, Tableau, "Greffier I (classe 4)" / "Salaire annuel maximum (y compris le 13 salaire mensuel)" | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 al. 1, Tableau, "Greffier II (classe 5)" | introduit | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. A2-1 al. 1, Tableau, "\*\*Majoration" | introduit | RO/AGS 2023-130 |
 
 # Tableau des modifications par disposition
 
@@ -256,5 +268,13 @@ RCV BO/Abl. 38/2010, 52/2010
 |---|---|---|---|---|
 | Acte législatif | 10.09.2010 | 01.01.2011 | première version | BO/Abl. 38/2010, 52/2010 |
 | Art. 1 al. 4 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
+| Art. 7 al. 6 | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
+| Art. 9 | 11.03.2022 | 01.01.2024 | titre modifié | RO/AGS 2022-102 |
+| Art. 9 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. A2-1 al. 1, Tableau, "Greffier I (classe 4)" | 07.09.2023 | 01.01.2024 | renommé | RO/AGS 2023-130 |
+| Art. A2-1 al. 1, Tableau, "Greffier I (classe 4)" / "Salaire annuel minimum (y compris le 13 salaire mensuel)" | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. A2-1 al. 1, Tableau, "Greffier I (classe 4)" / "Salaire annuel maximum (y compris le 13 salaire mensuel)" | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. A2-1 al. 1, Tableau, "Greffier II (classe 5)" | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
+| Art. A2-1 al. 1, Tableau, "\*\*Majoration" | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
