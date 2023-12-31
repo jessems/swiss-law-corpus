@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/749"
 title: "Ordinanza del 15 ottobre 2008 sulla riscossione di emolumenti e tasse da parte dell'Autorità federale di vigilanza sui mercati finanziari (Ordinanza sugli emolumenti e sulle tasse della FINMA, Oem-FINMA)"
 short: "Oem-FINMA"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-749-20230101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-749-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla riscossione di emolumenti e tasse da parte dell’Autorità 
 
 (Ordinanza sugli emolumenti e sulle tasse della FINMA, Oem-FINMA)
 
-del 15 ottobre 2008 (Stato 1° gennaio 2023)
+del 15 ottobre 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -353,20 +353,20 @@ La tassa complementare per gli investimenti collettivi di capitale svizzeri è v
 
 La tassa di base ammonta a:
 
-- a. 3000 franchi per impresa di assicurazione;
-- b. 1500 franchi per cassa malati sottoposta alla vigilanza della FINMA secondo la legge del 17 dicembre 2004[^68] sulla sorveglianza degli assicuratori (LSA);
-- c. 50 000 franchi per gruppo assicurativo;
-- d. 70 000 franchi per conglomerato assicurativo.
+- a. 6000 franchi per impresa di assicurazione;
+- b. 3000 franchi per cassa malati sottoposta alla sorveglianza della FINMA secondo la legge del 17 dicembre 2004[^68] sulla sorveglianza degli assicuratori (LSA);
+- c. 100 000 franchi per gruppo assicurativo;
+- d. 100 000 franchi per conglomerato assicurativo.[^69]
 
 <sup>2</sup> La FINMA determina ogni anno, sulla base del calcolo dei costi di vigilanza assunti dalle imprese di assicurazione e dalle casse malati proporzionalmente al volume di premi di ciascun assoggettato, fino a quale importo totale di premi incassati l’assoggettato deve pagare soltanto la tassa di base. Per il calcolo sono determinanti i premi incassati nell’anno che precede l’anno di assoggettamento in base al conto annuale approvato dell’assoggettato.
 
-<sup>3</sup> La tassa di base dei gruppi e dei conglomerati assicurativi è versata dall’impresa che è designata come interlocutrice secondo l’articolo 191 capoverso 3 dell’ordinanza del 9 novembre 2005[^69] sulla sorveglianza (OS).
+<sup>3</sup> La tassa di base dei gruppi e dei conglomerati assicurativi è versata dall’impresa che è designata come interlocutrice secondo l’articolo 191 capoverso 3 dell’ordinanza del 9 novembre 2005[^70] sulla sorveglianza (OS).
 
 ###### Art. 25 Tassa complementare
 
-<sup>1</sup> L’importo che deve essere finanziato con la tassa complementare è coperto in ragione di quattro quinti dalle imprese di assicurazione e dalle casse malati sottoposte alla vigilanza della FINMA conformemente alla LSA[^70], e in ragione di un quinto dai gruppi e dai conglomerati assicurativi.[^71]
+<sup>1</sup> L’importo che deve essere finanziato con la tassa complementare è coperto in ragione di nove decimi dalle imprese di assicurazione e dalle casse malati sottoposte alla vigilanza della FINMA conformemente alla LSA[^71], e in ragione di un decimo dai gruppi e dai conglomerati assicurativi.[^72]
 
-<sup>1bis</sup> Le imprese di assicurazione e le casse malati pagano una tassa complementare se i premi incassati superano la somma fissata dalla FINMA secondo l’articolo 24 capoverso 2.[^72]
+<sup>1bis</sup> Le imprese di assicurazione e le casse malati pagano una tassa complementare se i premi incassati superano la somma fissata dalla FINMA secondo l’articolo 24 capoverso 2.[^73]
 
 <sup>2</sup> La tassa complementare dovuta da un’impresa di assicurazione o da una cassa malati è calcolata in funzione della sua quota di partecipazione al volume complessivo dei premi incassati. Il calcolo si basa sul conto annuale approvato dell’anno che precede l’anno di assoggettamento.
 
@@ -374,35 +374,35 @@ La tassa di base ammonta a:
 
 L’importo determinante dei premi incassati corrisponde:
 
-- a.[^73]
+- a.[^74]
   per le imprese di assicurazione che esercitano attività assicurative dirette:
   - 1. alle entrate dei premi provenienti dalle attività assicurative dirette in Svizzera, previa deduzione dell’affare ceduto,
   - 2. alle entrate dei premi provenienti dalle attività assicurative dirette che l’impresa stessa esercita all’estero a partire dalla Svizzera (libera prestazione di servizi), previa deduzione dell’affare ceduto, e
   - 3. alle entrate dei premi provenienti dalle attività assicurative dirette esercitate all’estero mediante intermediazione di una succursale all’estero, previa deduzione dell’affare ceduto;
-- b.[^74] per le imprese di assicurazione svizzere che esercitano attività di riassicurazione: a un quinto delle entrate dei premi provenienti dalle attività di riassicurazione, previa deduzione dell’affare retrocesso;
+- b.[^75] per le imprese di assicurazione svizzere che esercitano attività di riassicurazione: a un quinto delle entrate dei premi provenienti dalle attività di riassicurazione, previa deduzione dell’affare retrocesso;
 - c. per le casse malati: alla metà delle entrate dei premi provenienti dai rami assicurativi sottoposti a vigilanza.
 
-<sup>4</sup> La tassa complementare dovuta da un gruppo o da un conglomerato assicurativo è calcolata in funzione della sua quota di partecipazione al totale lordo dei premi, contabilizzati nel mondo intero, incassati da tutti i gruppi e conglomerati assicurativi sottoposti alla sorveglianza svizzera sulle assicurazioni. La base di calcolo è costituita dal conto annuale consolidato e pubblicato dell’anno che precede l’anno di assoggettamento.
+<sup>4</sup> La tassa complementare dovuta da un gruppo o da un conglomerato assicurativo è calcolata in funzione della sua quota di partecipazione al numero totale delle unità giuridiche con personalità giuridica propria appartenenti a un gruppo o a un conglomerato. La base di calcolo è costituita dalle unità notificate dalle società di audit nell’ambito del rapporto consolidato nell’anno che precede l’anno di assoggettamento.[^76]
 
-<sup>5</sup> È assoggettata alla tassa l’impresa che è designata come interlocutrice secondo l’articolo 191 capoverso 3 dell’OS[^75].
+<sup>5</sup> È assoggettata alla tassa l’impresa che è designata come interlocutrice secondo l’articolo 191 capoverso 3 dell’OS[^77].
 
 ###### Art. 26 Costi degli intermediari assicurativi vincolati
 
-I costi per gli intermediari assicurativi vincolati a un’impresa di assicurazione secondo l’articolo 43 capoverso 2 LSA[^76] sono assunti dalle imprese di assicurazione e dalle casse malati.
+I costi per gli intermediari assicurativi vincolati a un’impresa di assicurazione secondo l’articolo 43 capoverso 2 LSA[^78] sono assunti dalle imprese di assicurazione e dalle casse malati.
 
 ## Sezione 5: Intermediari assicurativi non vincolati
 
 ###### Art. 27
 
-<sup>1</sup> Per ogni iscrizione nel registro, gli intermediari assicurativi non vincolati a un’impresa di assicurazione versano una tassa di vigilanza.[^77]
+<sup>1</sup> Per ogni iscrizione nel registro, gli intermediari assicurativi non vincolati a un’impresa di assicurazione versano una tassa di vigilanza.[^79]
 
-<sup>1bis</sup> La tassa di vigilanza è calcolata in maniera che la sua somma copra i costi complessivi dell’ambito di vigilanza degli intermediari assicurativi non vincolati. Essa è ripartita in parti uguali tra il numero di iscrizioni nel registro.[^78]
+<sup>1bis</sup> La tassa di vigilanza è calcolata in maniera che la sua somma copra i costi complessivi dell’ambito di vigilanza degli intermediari assicurativi non vincolati. Essa è ripartita in parti uguali tra il numero di iscrizioni nel registro.[^80]
 
 <sup>2</sup> Sono determinanti le iscrizioni nel registro al 31 dicembre dell’anno che precede l’anno di assoggettamento.
 
 ## Sezione 6: Organismi di autodisciplina
 
-###### Art. 28[^79] Tassa di base
+###### Art. 28[^81] Tassa di base
 
 La tassa di base ammonta a 3000 franchi per organismo di autodisciplina.
 
@@ -420,18 +420,18 @@ Il numero di intermediari finanziari affiliati a un organismo di autodisciplina 
 
 <sup>1</sup>
 
-Il ricavo lordo comprende tutti i ricavi ai sensi dell’articolo 959*b* del Codice delle obbligazioni[^80], dedotti i ricavi:[^81]
+Il ricavo lordo comprende tutti i ricavi ai sensi dell’articolo 959*b* del Codice delle obbligazioni[^82], dedotti i ricavi:[^83]
 
 - a. dai corsi di formazione offerti dagli organismi di autodisciplina;
-- b. dalle revisioni ai sensi della legge del 10 ottobre 1997[^82] sul riciclaggio di denaro (LRD);
+- b. dalle revisioni ai sensi della legge del 10 ottobre 1997[^84] sul riciclaggio di denaro (LRD);
 - c. da multe e pene convenzionali;
-- d.[^83] di un’attività di organismo di vigilanza secondo il titolo terzo LFINMA.
+- d.[^85] di un’attività di organismo di vigilanza secondo il titolo terzo LFINMA.
 
 <sup>2</sup> È determinante il risultato ottenuto alla chiusura dei conti dell’anno che precede l’anno di assoggettamento.
 
 <sup>3</sup> Per gli organismi di autodisciplina integrati nelle strutture commerciali di un’associazione professionale o di un’impresa e che non tengono una contabilità separata, ai fini del calcolo della tassa di sorveglianza è determinante la spesa lorda invece del ricavo lordo.
 
-## Sezione 6a:[^84] Organismi di vigilanza secondo il titolo terzo LFINMA
+## Sezione 6a:[^86] Organismi di vigilanza secondo il titolo terzo LFINMA
 
 ###### Art. 31a Tassa di base
 
@@ -447,11 +447,11 @@ La tassa di base ammonta annualmente a 3000 franchi per organismo di vigilanza.
 
 ## Sezione 7: ...
 
-###### Art. 32–34[^85]
+###### Art. 32–34[^87]
 
 ## Sezione 8: ...
 
-###### Art. 35 e 36[^86]
+###### Art. 35 e 36[^88]
 
 # Capitolo 4: Riserve
 
@@ -467,24 +467,24 @@ La FINMA costituisce ogni anno riserve per ogni ambito di vigilanza corrisponden
 
 Sono abrogate:
 
-- a. l’ordinanza del 2 dicembre 1996[^87] sulla riscossione di tasse e emolumenti da parte della Commissione federale delle banche;
-- b. l’ordinanza del 26 ottobre 2005[^88] sulla tassa di sorveglianza e sugli emolumenti dell’Autorità di controllo per la lotta contro il riciclaggio di denaro.
+- a. l’ordinanza del 2 dicembre 1996[^89] sulla riscossione di tasse e emolumenti da parte della Commissione federale delle banche;
+- b. l’ordinanza del 26 ottobre 2005[^90] sulla tassa di sorveglianza e sugli emolumenti dell’Autorità di controllo per la lotta contro il riciclaggio di denaro.
 
-<sup>2</sup> ...[^89]
+<sup>2</sup> ...[^91]
 
 ###### Art. 39 Disposizione transitoria
 
 Il diritto previgente si applica alla riscossione di emolumenti per le procedure che sono in sospeso al momento dell’entrata in vigore della presente ordinanza.
 
-###### Art. 39a[^90]
+###### Art. 39a[^92]
 
-###### Art. 39b[^91] Disposizione transitoria della modifica del 25 novembre 2015
+###### Art. 39b[^93] Disposizione transitoria della modifica del 25 novembre 2015
 
-<sup>1</sup> Dal 1° gennaio 2016 alle infrastrutture del mercato finanziario di cui all’articolo 159 capoverso 1 della legge federale del 19 giugno 2015[^92] sull’infrastruttura finanziaria si applicano per quanto concerne la riscossione della tassa di base e della tassa complementare gli articoli 19*a*–19*d*.
+<sup>1</sup> Dal 1° gennaio 2016 alle infrastrutture del mercato finanziario di cui all’articolo 159 capoverso 1 della legge federale del 19 giugno 2015[^94] sull’infrastruttura finanziaria si applicano per quanto concerne la riscossione della tassa di base e della tassa complementare gli articoli 19*a*–19*d*.
 
 <sup>2</sup> Le infrastrutture del mercato finanziario di cui all’articolo 159 capoverso 2 della legge sull’infrastruttura finanziaria sono assoggettate alla tassa a partire dal momento del loro riconoscimento o della loro autorizzazione.
 
-###### Art. 39c[^93] Disposizione transitoria della modifica del 18 giugno 2021
+###### Art. 39c[^95] Disposizione transitoria della modifica del 18 giugno 2021
 
 La FINMA esamina le tasse di base di cui all’articolo 19*a* capoverso 1 lettere f e g due anni dopo l’entrata in vigore di questa modifica e redige un rapporto all’attenzione del Consiglio federale.
 
@@ -501,20 +501,20 @@ Allegato
 |  | in franchi |
 |---|---|
 | 1 Ambito delle banche e delle società di intermediazione mobiliare |  |
-| 1.1 Decisione concernente il conferimento di un’autorizzazione in quanto banca o società di intermediazione mobiliare oppure in quanto succursale di una banca estera o una società di intermediazione mobiliare estera (art. 2 e 3 LBCR[^94]; art. 5 e 41–51 della legge del 15 giugno 2018[^95] sugli istituti finanziari [LIsFi]) | 10 000–100 000 |
+| 1.1 Decisione concernente il conferimento di un’autorizzazione in quanto banca o società di intermediazione mobiliare oppure in quanto succursale di una banca estera o una società di intermediazione mobiliare estera (art. 2 e 3 LBCR[^96]; art. 5 e 41–51 della legge del 15 giugno 2018[^97] sugli istituti finanziari [LIsFi]) | 10 000–100 000 |
 | 1.1*a* Decisione concernente il conferimento di un’autorizzazione in quanto rappresentanza di banche o società di intermediazione mobiliare estere (art. 2 LBCR; art. 58 LIsFi) | 5 000–30 000 |
 | 1.2 Decisione concernente il conferimento di un’autorizzazione complementare per banche o società di intermediazione mobiliare e decisione concernente una partecipazione qualificata (art. 3 cpv. 5 e 3<sup>ter</sup> LBCR; art. 8 e 11 cpv. 5 LIsFi) | 1 000–30 000 |
-| 1.3 Decisione concernente il riconoscimento di un’agenzia di rating (art. 6 cpv. 1 dell’ordinanza del 1° giu. 2012[^96] sui fondi propri, OFoP) | <br><br>5 000–30 000 |
+| 1.3 Decisione concernente il riconoscimento di un’agenzia di rating (art. 6 cpv. 1 dell’ordinanza del 1° giu. 2012[^98] sui fondi propri, OFoP) | <br><br>5 000–30 000 |
 | 1.4 ... |  |
 | 1.5 ... |  |
 | 1.6 Decisione concernente la modifica di statuti, contratti di società o regolamenti di una banca o di una società di intermediazione mobiliare (art. 3 cpv. 3 LBCR; art. 8 LIsFi) | 500–10 000 |
-| 1.6*a* Decisione concernente l’autorizzazione di un mutamento di grande importanza per banche o società di intermediazione mobiliare (art. 8*a* cpv. 2 OBCR[^97]; art. 8 cpv. 2 LisFi) | 200–4 000 |
-| 1.7 Decisione in relazione a richieste di decisione preliminare, di deroghe o di agevolazioni in merito alla pubblicità delle partecipazioni secondo gli articoli 120 segg. della legge del 19 giugno 2015[^98] sull’infrastruttura finanziaria | 3 000–30 000 |
+| 1.6*a* Decisione concernente l’autorizzazione di un mutamento di grande importanza per banche o società di intermediazione mobiliare (art. 8*a* cpv. 2 OBCR[^99]; art. 8 cpv. 2 LisFi) | 200–4 000 |
+| 1.7 Decisione in relazione a richieste di decisione preliminare, di deroghe o di agevolazioni in merito alla pubblicità delle partecipazioni secondo gli articoli 120 segg. della legge del 19 giugno 2015[^100] sull’infrastruttura finanziaria | 3 000–30 000 |
 | 1.8 Procedura in relazione alla cessazione volontaria dell’attività dell’azienda (art. 37 LFINMA) per rappresentanze di banche estere e società di intermediazione mobiliare esteri | 500–1 000 |
 | 1.9 Procedura in relazione alla cessazione volontaria dell’attività dell’azienda (art. 37 LFINMA) per banche, società di intermediazione mobiliare nonché succursali di banche estere e di società di intermediazione mobiliare esteri | 3 000–30 000 |
 | 1.10 Comunicazione della prevista istituzione di una presenza o dell’avvio di un’attività all’estero (art. 3 cpv. 7 LBCR e art. 20 OBCR; art. 15 LIsFi) | 1 000–30 000 |
 | 2 Ambito degli investimenti collettivi di capitale |  |
-| 2.1 Decisione concernente il conferimento di un’autorizzazione in quanto direzione di fondo, gestore di patrimoni collettivi o banca depositaria (art. 5, 24 segg. e 32 segg. LIsFi; art. 13 LICol[^99]) | <br><br><br>4 000–50 000 |
+| 2.1 Decisione concernente il conferimento di un’autorizzazione in quanto direzione di fondo, gestore di patrimoni collettivi o banca depositaria (art. 5, 24 segg. e 32 segg. LIsFi; art. 13 LICol[^101]) | <br><br><br>4 000–50 000 |
 | 2.1*a* Decisione concernente il conferimento di un’autorizzazione in quanto SICAV, società in accomandita per investimenti collettivi di capitale o SICAF (art. 13 <br>LICol) | 4 000–30 000 |
 | 2.2 Decisione concernente il conferimento di un’autorizzazione in quanto rappresentante di investimenti collettivi <br>di capitale esteri (art. 13 LICol) | <br><br>2000–20 000 |
 | 2.3 Decisione concernente l’approvazione della modifica dei documenti organizzativi (statuti, regolamento di organizzazione, regolamento di investimento, contratto della società) della direzione di un fondo, SICAV, società in accomandita per investimenti collettivi di capitale, SICAF, gestore di patrimoni collettivi o di un rappresentante di investimenti collettivi di capitale esteri (art. 15 cpv. 1 e 16 LICol; art. 8 LIsFi) | 500–10 000 |
@@ -527,10 +527,10 @@ Allegato
 | 2.10 ... |  |
 | 2.11 Procedura in relazione alla cessazione volontaria dell’attività dell’azienda (art. 37 LFINMA) | 1 000–5 000 |
 | 3 Ambito delle imprese di assicurazione |  |
-| 3.1 Decisione concernente il rilascio dell’autorizzazione ad avviare l’attività assicurativa (art. 3 cpv. 1 e 4 LSA[^100]) | <br>5 000–50 000 |
+| 3.1 Decisione concernente il rilascio dell’autorizzazione ad avviare l’attività assicurativa (art. 3 cpv. 1 e 4 LSA[^102]) | <br>5 000–50 000 |
 | 3.2 Decisione concernente il conferimento dell’autorizzazione a esercitare l’attività in un ulteriore ramo assicurativo (art. 3 cpv. 1 e 4 LSA) | <br><br>2 000–10 000 |
 | 3.3 Decisione concernente l’approvazione di tariffe e condizioni generali d’assicurazione (art. 4 cpv. 2 lett. r LSA) | <br>1 000–12 000 |
-| 3.4 Decisione concernente l’approvazione di valori di liquidazione nell’assicurazione sulla vita al di fuori della previdenza professionale, per valore di liquidazione (art. 91 cpv. 2 della legge del 2 apr. 1908[^101] sul contratto d’assicurazione, LCA e art. 127 OS[^102]) | 500–5 000 |
+| 3.4 Decisione concernente l’approvazione di valori di liquidazione nell’assicurazione sulla vita al di fuori della previdenza professionale, per valore di liquidazione (art. 91 cpv. 2 della legge del 2 apr. 1908[^103] sul contratto d’assicurazione, LCA e art. 127 OS[^104]) | 500–5 000 |
 | 3.5 Decisione concernente l’approvazione di valori di liquidazione nella previdenza professionale (art. 91 cpv. 2 LCA e art. 127 OS) | 1 000–12 000 |
 | 3.6 Decisione concernente le partecipazioni e i trasferimenti nonché le modifiche del piano d’esercizio in relazione con tali transazioni (art. 3 cpv. 2, 4 cpv. 2, 21 e 62 LSA) | <br><br>5 000–50 000 |
 | 3.7 Decisioni concernenti altre modifiche del piano d’esercizio e modifiche nell’attività e nell’organizzazione (art. 4 cpv. 2, 11 cpv. 2 e 27 cpv. 2 LSA; art. 11 cpv. 1, 13 cpv. 2, 19 cpv. 2 e 99 cpv. 2 OS) | <br><br><br>500–12 500 |
@@ -544,14 +544,14 @@ Allegato
 | 4 Ambito degli intermediari assicurativi |  |
 | 4.1 Iscrizione nel registro degli intermediari assicurativi, <br>per persona fisica (art. 43 cpv. 1 LSA) | <br>300–3 000 |
 | 4.2 Iscrizione nel registro degli intermediari assicurativi, <br>per persona giuridica (art. 43 cpv. 1 LSA) | <br>300–3 000 |
-| 4.3 Intervento in caso di attività d’intermediazione proibite (art. 41 e 51 cpv. 2 lett. g LSA; Acc. del 19 dic. 1996[^103] con il Liechtenstein concernente l’assicurazione diretta e l’intermediazione assicurativa) | <br>500–10 000 |
+| 4.3 Intervento in caso di attività d’intermediazione proibite (art. 41 e 51 cpv. 2 lett. g LSA; Acc. del 19 dic. 1996[^105] con il Liechtenstein concernente l’assicurazione diretta e l’intermediazione assicurativa) | <br>500–10 000 |
 | 4.4 Controlli in loco e ispezioni (art. 47 cpv. 1 LSA) | 2 000–30 000 |
 | 5 Ambito degli organismi di autodisciplina |  |
-| 5.1 Procedura di riconoscimento (art. 18 cpv. 1 lett. a e <br>art. 24 segg. LRD[^104]) | <br>9 000–20 000 |
+| 5.1 Procedura di riconoscimento (art. 18 cpv. 1 lett. a e <br>art. 24 segg. LRD[^106]) | <br>9 000–20 000 |
 | 5.2 Mutazioni (art. 24 e 25 LRD) | 200–10 000 |
 | 5.3 ... |  |
 | 5.4 Procedura in relazione alla cessazione volontaria dell’attività dell’azienda (art. 37 LFINMA) | <br>500–5 000 |
-| 6 Ambito degli organismi di vigilanza secondo il titolo terzo LFINMA[^105] |  |
+| 6 Ambito degli organismi di vigilanza secondo il titolo terzo LFINMA[^107] |  |
 | 6.1 Decisione concernente il conferimento di un’autorizzazione in quanto gestore patrimoniale o trustee (art. 5 e 17 segg. LIsFi) | 2 000–20 000 |
 | 6.2 Decisione concernente l’autorizzazione di un mutamento di grande importanza in seno a gestori patrimoniali o trustee (art. 8 cpv. 2 LIsFi) | 200–4 000 |
 | 6.3 Procedura in relazione alla cessazione volontaria dell’attività di gestore patrimoniale o trustee | 500–5 000 |
@@ -630,40 +630,42 @@ Allegato
 [^66]: RS 220
 [^67]: Nuovo testo giusta l’all. 1 n. II 13 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^68]: RS 961.01
-[^69]: RS 961.011
-[^70]: RS 961.01
-[^71]: Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009 (RU 2009 1559).
-[^72]: Introdotto dal n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009 (RU 2009 1559).
-[^73]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6915).
+[^69]: Nuovo testo giusta il n. III 2 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
+[^70]: RS 961.011
+[^71]: RS 961.01
+[^72]: Nuovo testo giusta il n. III 2 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
+[^73]: Introdotto dal n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009 (RU 2009 1559).
 [^74]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6915).
-[^75]: RS 961.011
-[^76]: RS 961.01
-[^77]: Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5597).
-[^78]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5597).
-[^79]: Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009 (RU 2009 1559).
-[^80]: RS 220
-[^81]: Nuovo testo giusta l’all. 1 n. 13 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^82]: RS 955.0
-[^83]: Introdotta dall’all. 1 n. II 13 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^84]: Introdotta dall’all. 1 n. II 13 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^85]: Abrogati dall’all. 1 n. II 13 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^86]: Abrogati dall’all. n. 5 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, con effetto dal 1° gen. 2015 (RU 2014 4295).
-[^87]: [RU 1997 38; 2003 3701; 2006 4307 all. 7 n. 3, 5343]
-[^88]: [RU 2005 5047]
-[^89]: La mod. può essere consultata alla RU 2008 5343.
-[^90]: Introdotto dall’all. n. 5 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari (RU 2014 4295). Abrogato dall’all. 1 n. 13 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
-[^91]: Introdotto dall’all. 1 n. 13 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^92]: RS 958.1
-[^93]: Introdotto dal n. I 9 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^94]: RS 952.0
-[^95]: RS 954.1
-[^96]: RS 952.03
-[^97]: RS 952.02
-[^98]: RS 958.1
-[^99]: RS 951.31
-[^100]: RS 961.01
-[^101]: RS 221.229.1
-[^102]: RS 961.011
-[^103]: RS 0.961.514
-[^104]: RS 955.0
-[^105]: RS 956.1
+[^75]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6915).
+[^76]: Nuovo testo giusta il n. III 2 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
+[^77]: RS 961.011
+[^78]: RS 961.01
+[^79]: Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5597).
+[^80]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5597).
+[^81]: Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009 (RU 2009 1559).
+[^82]: RS 220
+[^83]: Nuovo testo giusta l’all. 1 n. 13 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^84]: RS 955.0
+[^85]: Introdotta dall’all. 1 n. II 13 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^86]: Introdotta dall’all. 1 n. II 13 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^87]: Abrogati dall’all. 1 n. II 13 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^88]: Abrogati dall’all. n. 5 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, con effetto dal 1° gen. 2015 (RU 2014 4295).
+[^89]: [RU 1997 38; 2003 3701; 2006 4307 all. 7 n. 3, 5343]
+[^90]: [RU 2005 5047]
+[^91]: La mod. può essere consultata alla RU 2008 5343.
+[^92]: Introdotto dall’all. n. 5 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari (RU 2014 4295). Abrogato dall’all. 1 n. 13 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
+[^93]: Introdotto dall’all. 1 n. 13 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^94]: RS 958.1
+[^95]: Introdotto dal n. I 9 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^96]: RS 952.0
+[^97]: RS 954.1
+[^98]: RS 952.03
+[^99]: RS 952.02
+[^100]: RS 958.1
+[^101]: RS 951.31
+[^102]: RS 961.01
+[^103]: RS 221.229.1
+[^104]: RS 961.011
+[^105]: RS 0.961.514
+[^106]: RS 955.0
+[^107]: RS 956.1
