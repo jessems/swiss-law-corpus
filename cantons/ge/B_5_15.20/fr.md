@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.20"
 title: "Règlement relatif à l’adaptation des traitements au coût de la vie"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224677/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31527"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ des traitements au coût de la vie
 
 B 5 15.20
 
-du 21 décembre 2022
-(Entrée en vigueur : 1er janvier 2023)
+du 20 décembre 2023
+(Entrée en vigueur : 1er janvier 2024)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du
@@ -30,7 +30,7 @@ personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, 
 arrête :
 Art. 1
 Echelle des traitements
-L'échelle des traitements au 1er janvier 2023 est fixée conformément au tableau suivant :
+L'échelle des traitements au 1er janvier 2024 est fixée conformément au tableau suivant :
 Classe
 
 Minimum
@@ -68,66 +68,66 @@ Maximum
 32
 
 fr.
-53 657
-56 072
-58 596
-61 233
-63 989
-66 869
-69 879
-73 024
-76 311
-79 745
-83 334
-87 085
-91 004
-95 100
-99 380
-103 853
-108 527
-113 411
-118 515
-123 849
-129 423
-135 248
-141 335
-147 696
-154 343
-161 289
-168 548
-176 133
-184 059
+54 194
+56 633
+59 182
+61 846
+64 630
+67 539
+70 579
+73 756
+77 076
+80 545
+84 170
+87 958
+91 917
+96 054
+100 377
+104 894
+109 615
+114 548
+119 703
+125 090
+130 720
+136 603
+142 751
+149 175
+155 888
+162 903
+170 234
+177 895
+185 901
 
 fr.
-74 633
-77 010
-79 640
-83 231
-86 971
-90 419
-94 481
-98 746
-103 191
-107 829
-112 682
-117 743
-123 054
-128 582
-134 368
-140 423
-146 739
-153 349
-160 247
-167 451
-174 993
-182 870
-191 099
-199 686
-208 687
-218 071
-227 888
-238 145
-248 857
+75 382
+77 775
+80 438
+84 056
+87 846
+91 323
+95 431
+99 728
+104 214
+108 909
+113 806
+118 926
+124 285
+129 876
+135 713
+141 820
+148 213
+154 880
+161 859
+169 124
+176 752
+184 701
+193 007
+201 695
+210 770
+220 259
+230 172
+240 521
+251 357
 
 Augmentations annuelles
 Pos. 1 à 3 et 12 à 22
@@ -135,66 +135,66 @@ Pos. 1 à 3 et 12 à 22
 Pos. 4 à 11
 
 fr.
-596
-595
-598
-625
-653
-669
-699
-731
-764
-798
-834
-871
-911
-951
-994
-1 039
-1 086
-1 135
-1 186
-1 239
-1 295
-1 353
-1 414
-1 477
-1 544
-1 613
-1 686
-1 762
-1 841
+602
+601
+604
+631
+660
+676
+706
+738
+771
+806
+842
+880
+920
+961
+1 004
+1 049
+1 097
+1 146
+1 198
+1 251
+1 308
+1 367
+1 428
+1 492
+1 559
+1 630
+1 703
+1 779
+1 860
 
 fr.
-1 579
-1 576
-1 584
-1 656
-1 730
-1 773
-1 852
-1 936
-2 023
-2 114
-2 209
-2 308
-2 412
-2 521
-2 634
-2 753
-2 876
-3 006
-3 141
-3 282
-3 430
-3 585
-3 746
-3 914
-4 091
-4 275
-4 467
-4 668
-4 878
+1 595
+1 591
+1 600
+1 672
+1 747
+1 790
+1 871
+1 955
+2 043
+2 135
+2 231
+2 331
+2 436
+2 546
+2 660
+2 780
+2 905
+3 036
+3 173
+3 315
+3 465
+3 620
+3 783
+3 954
+4 132
+4 317
+4 512
+4 715
+4 927
 Source SILGENEVE PUBLIC, 1
 
 rsGE B 5 15.20: Règlement relatif à l’adaptation des traitements au coût de la vie (RATCV)
@@ -208,10 +208,10 @@ Maximum
 33
 
 fr.
-192 342
+194 267
 
 fr.
-260 062
+262 661
 
 Augmentations annuelles
 Pos. 1 à 3 et 12 à 22
@@ -219,14 +219,14 @@ Pos. 1 à 3 et 12 à 22
 Pos. 4 à 11
 
 fr.
-1 924
+1 943
 
 fr.
-5 098
+5 149
 
 Art. 2
 Indice de référence
-L’indice de référence est celui de fin octobre 2022, soit 104,0 (base décembre 2020).
+L’indice de référence est celui de fin octobre 2023, soit 105,4 (base décembre 2020).
 Art. 3
 Heures supplémentaires
 Dans le cas où des heures supplémentaires effectuées lors des années précédentes doivent être versées à
@@ -234,10 +234,10 @@ des personnes ne travaillant plus au 1er janvier de l'année en cours, le montan
 précédente.
 Art. 4
 Clause abrogatoire
-Le règlement relatif à l'adaptation des traitements au coût de la vie, du 11 décembre 2019, est abrogé.
+Le règlement relatif à l'adaptation des traitements au coût de la vie, du 21 décembre 2022, est abrogé.
 Art. 5
 Entrée en vigueur
-Le présent règlement entre en vigueur le 1er janvier 2023.
+Le présent règlement entre en vigueur le 1er janvier 2024.
 
 RSG
 
@@ -253,8 +253,8 @@ d'adoption
 Entrée en
 vigueur
 
-21.12.2022
+20.12.2023
 
-01.01.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 2
