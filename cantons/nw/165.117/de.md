@@ -1,19 +1,19 @@
 ---
 jurisdiction: "NW"
 number: "165.117"
-title: "Vollzugsverordnung betreffend die Lehrpersonen"
+title: "Verordnung betreffend die Lehrpersonen"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231325/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13179"
 format: "pdf"
 ---
 
 165.117
-Vollzugsverordnung
+Verordnung
 betreffend die Lehrpersonen *
 (Lehrpersonalverordnung, LPV)
-vom 24. Juni 2008 (Stand 1. August 2023)
+vom 24. Juni 2008 (Stand 1. Januar 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -1452,121 +1452,121 @@ L1
 
 19
 
-3'670
+3'781 *
 
-1'873
+1'929 *
 
 94.4
 
-5'872
+6'049 *
 
 L2
 
 20
 
-3'850
+3'966 *
 
-1'965
+2'024 *
 
 94.4
 
-6'160
+6'345 *
 
 L3
 
 21
 
-4'040
+4'162 *
 
-2'062
+2'123 *
 
 94.4
 
-6'464
+6'658 *
 
 L4
 
 22
 
-4'240
+4'368 *
 
-2'164
+2'229 *
 
 94.4
 
-6'784
+6'988 *
 
 L5
 
 23
 
-4'450
+4'584 *
 
-2'271
+2'339 *
 
 94.4
 
-7'120
+7'334 *
 
 L6
 
 24
 
-4'670
+4'811 *
 
-2'384
+2'455 *
 
 94.4
 
-7'472
+7'697 *
 
 L7
 
 25
 
-4'900
+5'047 *
 
-2'501
+2'577 *
 
 94.4
 
-7'840
+8'076 *
 
 L8
 
 26
 
-5'140
+5'295 *
 
-2'623
+2'702 *
 
 94.4
 
-8'224
+8'471 *
 
 L9
 
 27
 
-5'400
+5'562 *
 
-2'756
+2'840 *
 
 94.4
 
-8'640
+8'900 *
 
 L 10
 
 28
 
-5'670
+5'841 *
 
-2'894
+2'981 *
 
 94.4
 
-9'072
+9'345 *
 
 22
 
@@ -1582,73 +1582,73 @@ L 11
 
 29
 
-5'950
+6'129 *
 
-3'037
+3'128 *
 
 94.4
 
-9'520
+9'806 *
 
 L 12
 
 30
 
-6'250
+6'438 *
 
-3'190
+3'285 *
 
 94.4
 
-10'000
+10'300 *
 
 L 13
 
 31
 
-6'560
+6'757 *
 
-3'348
+3'449 *
 
 94.4
 
-10'496
+10'811 *
 
 L 14
 
 32
 
-6'890
+7'097 *
 
-3'517
+3'622 *
 
 94.4
 
-11'024
+11'355 *
 
 L 15
 
 33
 
-7'230
+7'447 *
 
-3'690
+3'802 *
 
 94.4
 
-11'568
+11'916 *
 
 L 16
 
 34
 
-7'590
+7'818 *
 
-3'874
+3'990 *
 
 94.4
 
-12'144
+12'509 *
 
 2
 
@@ -1674,7 +1674,7 @@ L1
 
 19
 
-3'670
+3'781 *
 
 1.80%
 
@@ -1688,7 +1688,7 @@ L2
 
 19
 
-3'850
+3'966 *
 
 1.80%
 
@@ -1702,7 +1702,7 @@ L3
 
 20
 
-4'040
+4'162 *
 
 1.80%
 
@@ -1716,7 +1716,7 @@ L4
 
 20
 
-4'240
+4'368 *
 
 1.80%
 
@@ -1730,7 +1730,7 @@ L5
 
 21
 
-4'450
+4'584 *
 
 1.80%
 
@@ -1744,7 +1744,7 @@ L6
 
 21
 
-4'670
+4'811 *
 
 1.80%
 
@@ -1758,7 +1758,7 @@ L7
 
 22
 
-4'900
+5'047 *
 
 1.80%
 
@@ -1772,7 +1772,7 @@ L8
 
 22
 
-5'140
+5'295 *
 
 1.80%
 
@@ -1786,7 +1786,7 @@ L9
 
 22
 
-5'400
+5'562 *
 
 1.80%
 
@@ -1800,7 +1800,7 @@ L 10
 
 22
 
-5'670
+5'841 *
 
 1.80%
 
@@ -1814,7 +1814,7 @@ L 11
 
 22
 
-5'950
+6'129 *
 
 1.80%
 
@@ -1828,7 +1828,7 @@ L 12
 
 25
 
-6'250
+6'438 *
 
 1.80%
 
@@ -1842,7 +1842,7 @@ L 13
 
 25
 
-6'560
+6'757 *
 
 1.80%
 
@@ -1874,7 +1874,7 @@ L 14
 
 25
 
-6'890
+7'097 *
 
 1.80%
 
@@ -1888,7 +1888,7 @@ L 15
 
 28
 
-7'230
+7'447 *
 
 1.80%
 
@@ -1902,7 +1902,7 @@ L 16
 
 28
 
-7'590
+7'818 *
 
 1.80%
 
@@ -1925,78 +1925,78 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 19
 
-3'780
+3'894 *
 
-3'670
+3'781 *
 
 25
 
-4'433
+4'567 *
 
-4'304
+4'434 *
 
-4'175
+4'301 *
 
 31
 
-4'941
+5'091 *
 
-4'797
+4'943 *
 
-4'654
+4'794 *
 
 37
 
-5'322
+5'483 *
 
-5'167
+5'324 *
 
-5'012
+5'164 *
 
 44
 
-5'534
+5'701 *
 
-5'373
+5'535 *
 
-5'212
-
-50
-
-5'534
-
-5'373
-
-5'212
+5'369 *
 
 24
 
 165.117
 Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
+50
+
+5'701 *
+
+5'535 *
+
+5'369 *
+
 55
 
-5'534
+5'701 *
 
-5'375
+5'535 *
 
-5'212
+5'369 *
 
 60
 
-5'534
+5'701 *
 
-5'375
+5'535 *
 
-5'212
+5'369 *
 
 65
 
-5'534
+5'701 *
 
-5'375
+5'535 *
 
-5'212
+5'369 *
 
 § A2-3
 
@@ -2012,80 +2012,83 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 19
 
-3'966
+4'085 *
 
-3'850
+3'966 *
 
 25
 
-4'651
+4'791 *
 
-4'515
+4'651 *
 
-4'380
+4'512 *
 
 31
 
-5'184
+5'340 *
 
-5'033
+5'184 *
 
-4'882
+5'029 *
 
 37
 
-5'583
+5'752 *
 
-5'421
+5'584 *
 
-5'258
+5'417 *
 
 44
 
-5'805
+5'980 *
 
-5'636
+5'806 *
 
-5'467
+5'632 *
 
 50
 
-5'805
+5'980 *
 
-5'636
+5'806 *
 
-5'467
+5'632 *
 
 55
 
-5'805
+5'980 *
 
-5'636
+5'806 *
 
-5'467
+5'632 *
 
 60
 
-5'805
+5'980 *
 
-5'636
+5'806 *
 
-5'467
-
-65
-
-5'805
-
-5'636
-
-5'467
+5'632 *
 25
 
 165.117
+Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
+unten
+65
+
+5'980 *
+
 § A2-4
-1
 
 L3
+
+1
+
+5'806 *
+
+5'632 *
 
 Lohnband L 3:
 
@@ -2095,85 +2098,83 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 20
 
-4'161
+4'287 *
 
-4'040
+4'162 *
 
 26
 
-4'880
+5'028 *
 
-4'738
+4'881 *
 
-4'596
+4'735 *
 
 32
 
-5'440
+5'604 *
 
-5'281
+5'441 *
 
-5'123
+5'277 *
 
 38
 
-5'859
+6'036 *
 
-5'688
+5'860 *
 
-5'518
+5'684 *
 
 45
 
-6'092
+6'276 *
 
-5'915
+6'093 *
 
-5'737
+5'910 *
 
 50
 
-6'092
+6'276 *
 
-5'915
+6'093 *
 
-5'737
+5'910 *
 
 55
 
-6'092
+6'276 *
 
-5'915
+6'093 *
 
-5'737
+5'910 *
 
 60
 
-6'092
+6'276 *
 
-5'915
+6'093 *
 
-5'737
+5'910 *
 
 65
 
-6'092
+6'276 *
 
-5'915
+6'093 *
 
-5'737
-
-§ A2-5
-
-L4
-
-1
-
-Lohnband L 4:
+5'910 *
 
 26
 
 165.117
+§ A2-5
+1
+
+L4
+
+Lohnband L 4:
 
 2
 
@@ -2181,73 +2182,73 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 20
 
-4'367
+4'499 *
 
-4'240
+4'368 *
 
 26
 
-5'122
+5'276 *
 
-4'973
+5'123 *
 
-4'823
+4'969 *
 
 32
 
-5'709
+5'881 *
 
-5'543
+5'710 *
 
-5'376
+5'539 *
 
 38
 
-6'149
+6'335 *
 
-5'970
+6'150 *
 
-5'791
+5'966 *
 
 45
 
-6'394
+6'587 *
 
-6'207
+6'395 *
 
-6'021
+6'203 *
 
 50
 
-6'394
+6'587 *
 
-6'207
+6'395 *
 
-6'021
+6'203 *
 
 55
 
-6'394
+6'587 *
 
-6'207
+6'395 *
 
-6'021
+6'203 *
 
 60
 
-6'394
+6'587 *
 
-6'207
+6'395 *
 
-6'021
+6'203 *
 
 65
 
-6'394
+6'587 *
 
-6'207
+6'395 *
 
-6'021
+6'203 *
 
 § A2-6
 
@@ -2267,73 +2268,73 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 21
 
-4'584
+4'722 *
 
-4'450
+4'584 *
 
 27
 
-5'376
+5'537 *
 
-5'219
+5'376 *
 
-5'062
+5'215 *
 
 33
 
-5'992
+6'172 *
 
-5'817
+5'992 *
 
-5'643
+5'812 *
 
 39
 
-6'454
+6'648 *
 
-6'266
+6'454 *
 
-6'078
+6'261 *
 
 46
 
-6'710
+6'912 *
 
-6'515
+6'711 *
 
-6'319
+6'510 *
 
 50
 
-6'710
+6'912 *
 
-6'515
+6'711 *
 
-6'319
+6'510 *
 
 55
 
-6'710
+6'912 *
 
-6'515
+6'711 *
 
-6'319
+6'510 *
 
 60
 
-6'710
+6'912 *
 
-6'515
+6'711 *
 
-6'319
+6'510 *
 
 65
 
-6'710
+6'912 *
 
-6'515
+6'711 *
 
-6'319
+6'510 *
 
 § A2-7
 
@@ -2353,73 +2354,73 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 21
 
-4'810
+4'955 *
 
-4'670
+4'811 *
 
 27
 
-5'641
+5'812 *
 
-5'477
+5'642 *
 
-5'313
+5'473 *
 
 33
 
-6'288
+6'478 *
 
-6'105
+6'289 *
 
-5'921
+6'100 *
 
 39
 
-6'773
+6'977 *
 
-6'575
+6'774 *
 
-6'378
+6'571 *
 
 46
 
-7'042
+7'255 *
 
-6'837
+7'043 *
 
-6'632
+6'832 *
 
 50
 
-7'042
+7'255 *
 
-6'837
+7'043 *
 
-6'632
+6'832 *
 
 55
 
-7'042
+7'255 *
 
-6'837
+7'043 *
 
-6'632
+6'832 *
 
 60
 
-7'042
+7'255 *
 
-6'837
+7'043 *
 
-6'632
+6'832 *
 
 65
 
-7'042
+7'255 *
 
-6'837
+7'043 *
 
-6'632
+6'832 *
 
 § A2-8
 
@@ -2439,73 +2440,73 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 22
 
-5'047
+5'198 *
 
-4'900
+5'047 *
 
 28
 
-5'919
+6'097 *
 
-5'747
+5'919 *
 
-5'574
+5'742 *
 
 34
 
-6'597
+6'795 *
 
-6'405
+6'597 *
 
-6'213
+6'400 *
 
 40
 
-7'106
+7'319 *
 
-6'899
+7'106 *
 
-6'692
+6'893 *
 
 47
 
-7'389
+7'610 *
 
-7'174
+7'389 *
 
-6'958
+7'167 *
 
 50
 
-7'389
+7'610 *
 
-7'174
+7'389 *
 
-6'958
+7'167 *
 
 55
 
-7'389
+7'610 *
 
-7'174
+7'389 *
 
-6'958
+7'167 *
 
 60
 
-7'389
+7'610 *
 
-7'174
+7'389 *
 
-6'958
+7'167 *
 
 65
 
-7'389
+7'610 *
 
-7'174
+7'389 *
 
-6'958
+7'167 *
 
 § A2-9
 
@@ -2525,73 +2526,73 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 22
 
-5'294
+5'454 *
 
-5'140
+5'295 *
 
 28
 
-6'209
+6'396 *
 
-6'028
+6'210 *
 
-5'847
+6'024 *
 
 34
 
-6'921
+7'129 *
 
-6'719
+6'922 *
 
-6'517
+6'714 *
 
 40
 
-7'454
+7'679 *
 
-7'237
+7'455 *
 
-7'020
+7'232 *
 
 47
 
-7'751
+7'984 *
 
-7'525
+7'752 *
 
-7'299
+7'519 *
 
 50
 
-7'751
+7'984 *
 
-7'525
+7'752 *
 
-7'299
+7'519 *
 
 55
 
-7'751
+7'984 *
 
-7'525
+7'752 *
 
-7'299
+7'519 *
 
 60
 
-7'751
+7'984 *
 
-7'525
+7'752 *
 
-7'299
+7'519 *
 
 65
 
-7'751
+7'984 *
 
-7'525
+7'752 *
 
-7'299
+7'519 *
 
 § A2-10
 
@@ -2611,73 +2612,73 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 22
 
-5'562
+5'729 *
 
-5'400
+5'562 *
 
 28
 
-6'523
+6'719 *
 
-6'333
+6'523 *
 
-6'143
+6'327 *
 
 34
 
-7'271
+7'489 *
 
-7'059
+7'271 *
 
-6'847
+7'053 *
 
 40
 
-7'831
+8'066 *
 
-7'603
+7'831 *
 
-7'375
+7'596 *
 
 47
 
-8'143
+8'387 *
 
-7'906
+8'143 *
 
-7'668
+7'898 *
 
 50
 
-8'143
+8'387 *
 
-7'906
+8'143 *
 
-7'668
+7'898 *
 
 55
 
-8'143
+8'387 *
 
-7'906
+8'143 *
 
-7'668
+7'898 *
 
 60
 
-8'143
+8'387 *
 
-7'906
+8'143 *
 
-7'668
+7'898 *
 
 65
 
-8'143
+8'387 *
 
-7'906
+8'143 *
 
-7'668
+7'898 *
 
 § A2-11
 
@@ -2697,73 +2698,73 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 22
 
-5'840
+6'016 *
 
-5'670
+5'841 *
 
 28
 
-6'849
+7'056 *
 
-6'650
+6'850 *
 
-6'450
+6'645 *
 
 34
 
-7'634
+7'864 *
 
-7'412
+7'635 *
 
-7'189
+7'406 *
 
 40
 
-8'223
+8'471 *
 
-7'983
+8'224 *
 
-7'744
+7'977 *
 
 47
 
-8'550
+8'808 *
 
-8'301
+8'551 *
 
-8'052
+8'295 *
 
 50
 
-8'550
+8'808 *
 
-8'301
+8'551 *
 
-8'052
+8'295 *
 
 55
 
-8'550
+8'808 *
 
-8'301
+8'551 *
 
-8'052
+8'295 *
 
 60
 
-8'550
+8'808 *
 
-8'301
+8'551 *
 
-8'052
+8'295 *
 
 65
 
-8'550
+8'808 *
 
-8'301
+8'551 *
 
-8'052
+8'295 *
 
 § A2-12
 
@@ -2783,73 +2784,73 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 22
 
-6'129
+6'313 *
 
-5'950
+6'129 *
 
 28
 
-7'188
+7'404 *
 
-6'978
+7'188 *
 
-6'769
+6'972 *
 
 34
 
-8'011
+8'252 *
 
-7'778
+8'012 *
 
-7'545
+7'771 *
 
 40
 
-8'629
+8'889 *
 
-8'378
+8'630 *
 
-8'126
+8'371 *
 
 47
 
-8'972
+9'242 *
 
-8'711
+8'973 *
 
-8'449
+8'704 *
 
 50
 
-8'972
+9'242 *
 
-8'711
+8'973 *
 
-8'449
+8'704 *
 
 55
 
-8'972
+9'242 *
 
-8'711
+8'973 *
 
-8'449
+8'704 *
 
 60
 
-8'972
+9'242 *
 
-8'711
+8'973 *
 
-8'449
+8'704 *
 
 65
 
-8'972
+9'242 *
 
-8'711
+8'973 *
 
-8'449
+8'704 *
 
 § A2-13
 
@@ -2869,65 +2870,65 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 25
 
-6'438
+6'631 *
 
-6'250
+6'438 *
 
 31
 
-7'550
+7'777 *
 
-7'330
+7'550 *
 
-7'110
+7'324 *
 
 37
 
-8'415
+8'668 *
 
-8'170
+8'416 *
 
-7'925
+8'163 *
 
 43
 
-9'064
+9'337 *
 
-8'800
+9'065 *
 
-8'536
+8'793 *
 
 50
 
-9'425
+9'708 *
 
-9'150
+9'425 *
 
-8'876
+9'142 *
 
 55
 
-9'425
+9'708 *
 
-9'150
+9'425 *
 
-8'876
+9'142 *
 
 60
 
-9'425
+9'708 *
 
-9'150
+9'425 *
 
-8'876
+9'142 *
 
 65
 
-9'425
+9'708 *
 
-9'150
+9'425 *
 
-8'876
+9'142 *
 
 § A2-14
 
@@ -2947,65 +2948,65 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 25
 
-6'757
+6'960 *
 
-6'560
+6'757 *
 
 31
 
-7'924
+8'162 *
 
-7'694
+7'925 *
 
-7'463
+7'687 *
 
 37
 
-8'832
+9'098 *
 
-8'575
+8'833 *
 
-8'318
+8'568 *
 
 43
 
-9'514
+9'799 *
 
-9'236
+9'514 *
 
-8'959
+9'228 *
 
 50
 
-9'892
+10'189 *
 
-9'604
+9'892 *
 
-9'316
+9'595 *
 
 55
 
-9'892
+10'189 *
 
-9'604
+9'892 *
 
-9'316
+9'595 *
 
 60
 
-9'892
+10'189 *
 
-9'604
+9'892 *
 
-9'316
+9'595 *
 
 65
 
-9'892
+10'189 *
 
-9'604
+9'892 *
 
-9'316
+9'595 *
 
 § A2-15
 
@@ -3025,65 +3026,65 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 25
 
-7'097
+7'310 *
 
-6'890
+7'097 *
 
 31
 
-8'323
+8'573 *
 
-8'081
+8'323 *
 
-7'838
+8'074 *
 
 37
 
-9'277
+9'556 *
 
-9'007
+9'277 *
 
-8'736
+8'999 *
 
 43
 
-9'992
+10'292 *
 
-9'701
+9'993 *
 
-9'410
+9'693 *
 
 50
 
-10'390
+10'702 *
 
-10'087
+10'390 *
 
-9'784
+10'078 *
 
 55
 
-10'390
+10'702 *
 
-10'087
+10'390 *
 
-9'784
+10'078 *
 
 60
 
-10'390
+10'702 *
 
-10'087
+10'390 *
 
-9'784
+10'078 *
 
 65
 
-10'390
+10'702 *
 
-10'087
+10'390 *
 
-9'784
+10'078 *
 
 § A2-16
 
@@ -3103,65 +3104,65 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 28
 
-7'447
+7'670 *
 
-7'230
+7'447 *
 
 34
 
-8'734
+8'996 *
 
-8'479
+8'734 *
 
-8'225
+8'472 *
 
 40
 
-9'735
+10'027 *
 
-9'451
+9'735 *
 
-9'168
+9'443 *
 
 46
 
-10'485
+10'800 *
 
-10'180
+10'485 *
 
-9'874
+10'171 *
 
 53
 
-10'902
+11'229 *
 
-10'585
+10'902 *
 
-10'267
+10'575 *
 
 55
 
-10'902
+11'229 *
 
-10'585
+10'902 *
 
-10'267
+10'575 *
 
 60
 
-10'902
+11'229 *
 
-10'585
+10'902 *
 
-10'267
+10'575 *
 
 65
 
-10'902
+11'229 *
 
-10'585
+10'902 *
 
-10'267
+10'575 *
 
 § A2-17
 
@@ -3181,65 +3182,65 @@ Lebensalter Bandposition c oben Lohnleitlinie Bandposition c
 unten
 28
 
-7'818
+8'053 *
 
-7'590
+7'818 *
 
 34
 
-9'169
+9'444 *
 
-8'902
+9'169 *
 
-8'635
+8'894 *
 
 40
 
-10'219
+10'526 *
 
-9'922
+10'220 *
 
-9'624
+9'913 *
 
 46
 
-11'007
+11'338 *
 
-10'687
+11'008 *
 
-10'366
+10'678 *
 
 53
 
-11'445
+11'789 *
 
-11'112
+11'446 *
 
-10'778
+11'102 *
 
 55
 
-11'445
+11'789 *
 
-11'112
+11'446 *
 
-10'778
+11'102 *
 
 60
 
-11'445
+11'789 *
 
-11'112
+11'446 *
 
-10'778
+11'102 *
 
 65
 
-11'445
+11'789 *
 
-11'112
+11'446 *
 
-10'778
+11'102 *
 
 A3 Anhang 3: *
 § A3-1
@@ -3247,9 +3248,6 @@ A3 Anhang 3: *
 
 Lohnentwicklungsindex:
 
-39
-
-165.117
 Bandposition sofern erreichbarer Maximal- bei ungenügenden
 lohn noch nicht erreicht
 Leistungen
@@ -3258,7 +3256,12 @@ a
 200
 
 0
+39
 
+165.117
+Bandposition sofern erreichbarer Maximal- bei ungenügenden
+lohn noch nicht erreicht
+Leistungen
 b
 
 150
@@ -3916,7 +3919,3764 @@ jahr)"
 
 2023-027
 
+14.11.2023 01.01.2024
+
+Erlasstitel
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 1" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 1" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 1" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 2" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 2" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 2" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 3" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 3" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 3" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 4" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 4" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 4" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 5" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 5" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 5" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 6" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 6" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
 43
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 6" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 7" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 7" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 7" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 8" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 8" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 8" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 9" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 9" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 9" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 10" / "Funktions- geändert
+lohn, 5/8 des theoretischen Bandmaximums"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 10" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 10" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 11" / "Funktions- geändert
+lohn, 5/8 des theoretischen Bandmaximums"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 11" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 11" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 12" / "Funktions- geändert
+lohn, 5/8 des theoretischen Bandmaximums"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 12" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 12" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 13" / "Funktions- geändert
+lohn, 5/8 des theoretischen Bandmaximums"
+
+2023-041
+
+44
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 13" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 13" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 14" / "Funktions- geändert
+lohn, 5/8 des theoretischen Bandmaximums"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 14" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 14" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 15" / "Funktions- geändert
+lohn, 5/8 des theoretischen Bandmaximums"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 15" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 15" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 16" / "Funktions- geändert
+lohn, 5/8 des theoretischen Bandmaximums"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 16" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L 16" / "theoretisches Bandmaximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 1" / "Minimallohn geändert
+je Monat (62.5%)"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 2" / "Minimallohn geändert
+je Monat (62.5%)"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 3" / "Minimallohn geändert
+je Monat (62.5%)"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 4" / "Minimallohn geändert
+je Monat (62.5%)"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 5" / "Minimallohn geändert
+je Monat (62.5%)"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 6" / "Minimallohn geändert
+je Monat (62.5%)"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 7" / "Minimallohn geändert
+je Monat (62.5%)"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 8" / "Minimallohn geändert
+je Monat (62.5%)"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 9" / "Minimallohn geändert
+je Monat (62.5%)"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 10" / "Minimallohn je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 11" / "Minimallohn je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+45
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 12" / "Minimallohn je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 13" / "Minimallohn je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 14" / "Minimallohn je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 15" / "Minimallohn je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 2, Tabelle, "L 16" / "Minimallohn je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "19" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "19" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "25" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "25" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "25" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "31" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "31" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "31" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "37" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "37" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "37" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "44" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "44" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "44" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "50" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "55" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+2023-041
+
+46
+
+geändert
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "60" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "65" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-2 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "19" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "19" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "25" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "25" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "25" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "31" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "31" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "31" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "37" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "37" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "37" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "44" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "44" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "44" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "50" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "55" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+2023-041
+
+geändert
+
+47
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "60" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "65" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-3 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "20" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "20" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "26" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "26" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "26" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "32" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "32" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "32" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "38" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "38" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "38" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "45" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "45" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "45" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "50" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "55" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+2023-041
+
+48
+
+geändert
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "60" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "65" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-4 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "20" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "20" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "26" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "26" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "26" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "32" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "32" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "32" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "38" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "38" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "38" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "45" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "45" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "45" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "50" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "55" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+2023-041
+
+geändert
+
+49
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "60" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "65" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-5 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "21" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "21" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "27" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "27" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "27" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "33" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "33" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "33" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "39" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "39" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "39" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "46" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "46" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "46" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "50" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "55" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+2023-041
+
+50
+
+geändert
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "60" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "65" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-6 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "21" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "21" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "27" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "27" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "27" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "33" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "33" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "33" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "39" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "39" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "39" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "46" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "46" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "46" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "50" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "55" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+2023-041
+
+geändert
+
+51
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "60" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "65" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-7 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "22" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "22" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "28" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "28" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "28" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "34" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "34" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "34" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "40" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "40" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "40" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "47" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "47" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "47" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "50" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "55" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+2023-041
+
+52
+
+geändert
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "60" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "65" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-8 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "22" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "22" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "28" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "28" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "28" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "34" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "34" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "34" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "40" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "40" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "40" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "47" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "47" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "47" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "50" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "55" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+2023-041
+
+geändert
+
+53
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "60" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "65" / "Lohnleitlinie" geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-9 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "22" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "22" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "28" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "28" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "47" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "47" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "47" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+54
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-10 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "22" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "22" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "28" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "28" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "47" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "47" / "Lohnleitlinie"
+
+2023-041
+
+geändert
+
+55
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "47" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-11 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "22" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "22" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "28" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "28" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+56
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "47" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "47" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "47" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-12 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "25" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "25" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "31" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "31" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "31" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+57
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "37" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "37" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "37" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "43" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "43" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "43" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-13 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "25" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "25" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "31" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "31" / "Lohnleitlinie"
+
+2023-041
+
+58
+
+geändert
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "31" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "37" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "37" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "37" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "43" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "43" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "43" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-14 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "25" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "25" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "31" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+59
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "31" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "31" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "37" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "37" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "37" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "43" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "43" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "43" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "50" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-15 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "28" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+2023-041
+
+60
+
+geändert
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "46" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "46" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "46" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "53" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "53" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "53" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-16 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 1, Bild
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "28" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+61
+
+165.117
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "34" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "40" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "46" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "46" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "46" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "53" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "53" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "53" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "55" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "60" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c oben"
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-17 Abs. 2, Tabelle, "65" / "Bandpositi- geändert
+on c unten"
+
+2023-041
+
+62
 
 165.117
 Änderungstabelle - Nach Artikel
@@ -3941,6 +7701,14 @@ Erlasstitel
 geändert
 
 A 2018, 525
+
+Erlasstitel
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
 
 § 1 Abs. 2
 
@@ -4196,15 +7964,7 @@ A 2018, 525
 
 Titel geändert 2023-027
 
-§ A1-9 Abs. 1, 1.
-
-27.06.2023 01.08.2023
-
-geändert
-
-44
-
-2023-027
+63
 
 165.117
 Element
@@ -4212,6 +7972,14 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A1-9 Abs. 1, 1.
+
+27.06.2023 01.08.2023
+
+geändert
+
+2023-027
 
 § A1-9 Abs. 1, 1a.
 
@@ -4493,15 +8261,7 @@ eingefügt
 
 2023-027
 
-§ A1-22a
-
-27.06.2023 01.08.2023
-
-eingefügt
-
-2023-027
-
-45
+64
 
 165.117
 Element
@@ -4509,6 +8269,14 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A1-22a
+
+27.06.2023 01.08.2023
+
+eingefügt
+
+2023-027
 
 § A1-23
 
@@ -4534,6 +8302,417 @@ geändert
 
 A 2010, 1847
 
+§ A2-1 Abs. 1, Tabelle, "L 1" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 1" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 1" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 2" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 2" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 2" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 3" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 3" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 3" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 4" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 4" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 4" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 5" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 5" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 5" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 6" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 6" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 6" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+65
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "L 7" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 7" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 7" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 8" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 8" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 8" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 9" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 9" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 9" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 10" / "Funktions- 14.11.2023 01.01.2024
+lohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 10" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 10" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 11" / "Funktions- 14.11.2023 01.01.2024
+lohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 11" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 11" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 12" / "Funktions- 14.11.2023 01.01.2024
+lohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 12" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 12" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 13" / "Funktions- 14.11.2023 01.01.2024
+lohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 13" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+geändert
+
+2023-041
+
+66
+
+14.11.2023 01.01.2024
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "L 13" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 14" / "Funktions- 14.11.2023 01.01.2024
+lohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 14" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 14" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 15" / "Funktions- 14.11.2023 01.01.2024
+lohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 15" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 15" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 16" / "Funktions- 14.11.2023 01.01.2024
+lohn, 5/8 des theoretischen Bandmaximums"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 16" / "Effektiver
+Höchstbetrag des Erfahrungslohnanteils"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L 16" / "theoretisches Bandmaximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
 § A2-1 Abs. 2, Tabelle, "Lebensalter (Start- 27.06.2023 01.08.2023
 jahr)"
 
@@ -4541,12 +8720,3350 @@ umbenannt
 
 2023-027
 
+§ A2-1 Abs. 2, Tabelle, "L 1" / "Minimallohn 14.11.2023 01.01.2024
+je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 2" / "Minimallohn 14.11.2023 01.01.2024
+je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 3" / "Minimallohn 14.11.2023 01.01.2024
+je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 4" / "Minimallohn 14.11.2023 01.01.2024
+je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 5" / "Minimallohn 14.11.2023 01.01.2024
+je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 6" / "Minimallohn 14.11.2023 01.01.2024
+je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 7" / "Minimallohn 14.11.2023 01.01.2024
+je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 8" / "Minimallohn 14.11.2023 01.01.2024
+je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 9" / "Minimallohn 14.11.2023 01.01.2024
+je Monat (62.5%)"
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 10" / "Minimallohn je Monat (62.5%)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 11" / "Minimallohn je Monat (62.5%)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+67
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 2, Tabelle, "L 12" / "Minimallohn je Monat (62.5%)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 13" / "Minimallohn je Monat (62.5%)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 14" / "Minimallohn je Monat (62.5%)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 15" / "Minimallohn je Monat (62.5%)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 2, Tabelle, "L 16" / "Minimallohn je Monat (62.5%)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "19" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "19" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "25" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "25" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "25" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "31" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "31" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "31" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "37" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "37" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "37" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "44" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "44" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "44" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "50" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "55" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+68
+
+14.11.2023 01.01.2024
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-2 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "60" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "65" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "19" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "19" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "25" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "25" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "25" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "31" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "31" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "31" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "37" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "37" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "37" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "44" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "44" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "44" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "50" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "55" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+69
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-3 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "60" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "65" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-3 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "20" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "20" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "26" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "26" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "26" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "32" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "32" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "32" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "38" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "38" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "38" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "45" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "45" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "45" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "50" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "55" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+70
+
+14.11.2023 01.01.2024
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-4 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "60" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "65" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "20" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "20" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "26" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "26" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "26" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "32" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "32" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "32" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "38" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "38" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "38" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "45" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "45" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "45" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "50" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "55" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+71
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-5 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "60" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "65" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-5 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "21" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "21" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "27" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "27" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "27" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "33" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "33" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "33" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "39" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "39" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "39" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "46" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "46" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "46" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "50" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "55" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+72
+
+14.11.2023 01.01.2024
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-6 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "60" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "65" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "21" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "21" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "27" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "27" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "27" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "33" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "33" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "33" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "39" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "39" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "39" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "46" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "46" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "46" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "50" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "55" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+73
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-7 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "60" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "65" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-7 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "22" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "22" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "28" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "28" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "28" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "34" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "34" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "34" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "40" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "40" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "40" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "47" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "47" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "47" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "50" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "55" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+74
+
+14.11.2023 01.01.2024
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-8 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "60" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "65" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "22" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "22" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "28" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "28" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "28" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "34" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "34" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "34" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "40" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "40" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "40" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "47" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "47" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "47" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "50" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "50" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "50" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "55" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "55" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "55" / "Bandposition c unten"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+75
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-9 Abs. 2, Tabelle, "60" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "60" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "60" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "65" / "Bandposition c oben"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "65" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-9 Abs. 2, Tabelle, "65" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "22" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "22" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "47" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "47" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "47" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+76
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-10 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-10 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "22" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "22" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "47" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "47" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+77
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-11 Abs. 2, Tabelle, "47" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-11 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "22" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "22" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+78
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-12 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "47" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "47" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "47" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-12 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "25" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "25" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "31" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "31" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "31" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+79
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-13 Abs. 2, Tabelle, "37" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "37" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "37" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "43" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "43" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "43" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-13 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "25" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "25" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "31" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "31" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+80
+
+14.11.2023 01.01.2024
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-14 Abs. 2, Tabelle, "31" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "37" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "37" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "37" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "43" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "43" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "43" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-14 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "25" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "25" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "31" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+81
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-15 Abs. 2, Tabelle, "31" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "31" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "37" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "37" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "37" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "43" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "43" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "43" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "50" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "50" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-15 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+geändert
+
+2023-041
+
+82
+
+14.11.2023 01.01.2024
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-16 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "46" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "46" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "46" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "53" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "53" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "53" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-16 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 1, Bild
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+83
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-17 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "34" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "46" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "46" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "46" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "53" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "53" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "53" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-17 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
+
 Titel A3
 
 geändert
 
 A 2010, 1847
 
-46
+84
 
 19.10.2010 01.12.2010
