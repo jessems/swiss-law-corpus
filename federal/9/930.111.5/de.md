@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/378"
 title: "Verordnung des WBF vom 18. Juni 2010 über den Vollzug der Marktüberwachung nach dem 5. Abschnitt der Verordnung über die Produktesicherheit (ZustV-PrSV)"
 short: "ZustV-PrSV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2010-378-20190101-de-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2010-378-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des WBF<br>über den Vollzug der Marktüberwachung nach dem 5. Abschn
 
 (ZustV-PrSV)[^1]
 
-vom 18. Juni 2010 (Stand am 1. Januar 2019)
+vom 18. Juni 2010 (Stand am 1. Januar 2024)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^2],
 
@@ -88,9 +88,9 @@ Anhang
 | 3. in der Landwirtschaft und im Gartenbau, mit Ausnahme von Produkten gemäss Ziffer 4, | agriss Stiftung Agri-Sicherheit |
 | 4. Beförderungsanlagen ausserhalb von Betrieben, bei denen ein Fördermittel (Kabine, Fahrstuhl, Plattform, Treppenstufen, Fahrband oder ähnliche Einrichtungen) längs einer oder mehrerer Führungen bewegt wird und deren Sicherheit nicht anderweitig bundesrechtlich geregelt ist, mit Ausnahme von Jahrmarktgeräten; | Eidgenössisches Inspektorat für Aufzüge im ausserbetrieblichen Bereich (EIA) |
 | b. Gasgeräte, insbesondere gemäss der Gasgeräteverordnung vom 25. Oktober 2017[^13], sowie weitere Produkte für: |  |
-| 1. Herstellung bis Verwendung von Gasbrenn- und Gastreibstoffen wie Stadtgas, Erdgas, Flüssiggas, Klärgas, Biogas oder ähnliche Gase, | Schweizerischer Verein des Gas- und Wasserfaches (SVGW) |
-| 2. Herstellung bis Verwendung von technischen Gasen und Gasen für den Medizinalbereich, | Schweizerischer Verein für Schweisstechnik (SVS) |
-| 3. gasgestütztes Schweissen, Schneiden und verwandte Verfahren; | Schweizerischer Verein für Schweisstechnik (SVS) |
+| 1. die Herstellung und die Verwendung von Gasbrenn- und Gastreibstoffen wie Stadtgas, Erdgas, Flüssiggas, Klärgas, Biogas oder ähnliche Gase, | Fachverband für Wasser, Gas und Wärme (SVGW) |
+| 2. die Herstellung und die Verwendung von technischen Gasen und Gasen für den Medizinalbereich, | Fachverband für Wasser, Gas und Wärme (SVGW) |
+| 3. gasgestütztes Schweissen, Schneiden und verwandte Verfahren; | Fachverband für Wasser, Gas und Wärme (SVGW) |
 | c. persönliche Schutzausrüstungen, insbesondere gemäss der PSA-Verordnung vom 25. Oktober 2017[^14]: |  |
 | 1. in Betrieben, mit Ausnahme von Produkten gemäss Ziffer 3, | Schweizerische Unfallversicherungsanstalt (Suva) |
 | 2. ausserhalb von Betrieben, insbesondere im Strassenverkehr, Sport und Haushalt, mit Ausnahme von Produkten gemäss Ziffer 3, | Schweizerische Beratungsstelle für Unfallverhütung (bfu) |
@@ -99,8 +99,8 @@ Anhang
 | e. Aufzüge gemäss Artikel 1 der Aufzugsverordnung vom 25. November 2015: |  |
 | 1. in Betrieben, | Schweizerische Unfallversicherungsanstalt (Suva) |
 | 2. ausserhalb von Betrieben; | Eidgenössisches Inspektorat für Aufzüge im ausserbetrieblichen Bereich (EIA) |
-| f. Produkte für nicht gasgestütztes Schweissen, Schneiden und verwandte Verfahren; | Schweizerischer Verein für Schweisstechnik (SVS) |
-| g. Produkte in Wasserversorgungssystemen und Trinkwasserinstallationen; | Schweizerischer Verein des Gas- und Wasserfaches (SVGW) |
+| f. Produkte für nicht gasgestütztes Schweissen, Schneiden und verwandte Verfahren; | Fachverband für Wasser, Gas und Wärme (SVGW) |
+| g. Produkte in Wasserversorgungssystemen und Trinkwasserinstallationen; | Fachverband für Wasser, Gas und Wärme (SVGW) |
 | h. Produkte, die nicht unter die Buchstaben a–g dieses Anhangs fallen: |  |
 | 1. in Betrieben, mit Ausnahme von Produkten gemäss Ziffer 3, | Schweizerische Unfallversicherungsanstalt (Suva) |
 | 2. ausserhalb von Betrieben, insbesondere im Strassenverkehr, Sport und Haushalt, mit Ausnahme von Produkten gemäss Ziffer 3, | Schweizerische Beratungsstelle für Unfallverhütung (bfu) |
@@ -116,9 +116,9 @@ Anhang
 [^8]: Aufgehoben durch Ziff. I der V des WBF vom 22. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5101).
 [^9]: SR 832.20
 [^10]: SR 832.30
-[^11]: [AS 2005 4257, 2009 2573]
+[^11]: [AS 2005 4257; 2009 2573]
 [^12]: SR 819.14
-[^13]: SR 930.116. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 21. April 2018 angepasst.
+[^13]: SR 930.116
 [^14]: SR 930.115. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 21. April 2018 angepasst.
 [^15]: SR 930.114
 [^16]: SR 930.113
