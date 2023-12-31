@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.100"
 title: "Règlement d'exécution de la législation en matière de placement public et d'assurance-chômage"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/225835/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235043/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11917"
 format: "pdf"
 ---
@@ -19,18 +19,18 @@ d'exécution de la législation en matière de placement
 public et d'assurance-chômage (RELPAC)
 
 État au
-25 mai 2021
+1er janvier 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le service de l'emploi et la location de services (LSE), du 6
 octobre 19891) ;
 vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
 d'insolvabilité (LACI), du 25 juin 19822) ;
-vu la loi fédérale sur la partie générale du droit des assurances sociales
-(LPGA), du 6 octobre 20003) ;
+vu la loi fédérale sur la partie générale du droit des assurances sociales (LPGA),
+du 6 octobre 20003) ;
 vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20044) ;
-sur la proposition du conseiller d'État, chef du Département de l'économie et
-de l'action sociale,
+sur la proposition du conseiller d'État, chef du Département de l'économie et de
+l'action sociale,
 arrête :
 
 CHAPITRE PREMIER
@@ -66,8 +66,8 @@ FO 2017 No 18
 4) RSN 813.10
 5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
 immédiat.
 
 1
@@ -96,8 +96,8 @@ présente les décomptes à l'organe de compensation conformément à l'article
 Il se prononce sur les demandes de subvention concernant les mesures du
 marché du travail et établit les rapports, à l'attention de l'organe de
 compensation et de la commission de surveillance, portant sur les décisions
-ayant trait aux mesures du marché du travail conformément à l’article 85,
-lettres h et j LACI.
+ayant trait aux mesures du marché du travail conformément à l’article 85, lettres
+h et j LACI.
 6
 
 Il est responsable de l'exploitation du système d'information et de placement
@@ -123,33 +123,28 @@ L’OMAT effectue par ailleurs également les tâches énumérées à l’articl
 
 ORP
 
-Art. 6 1L'ORP effectue les tâches confiées à l’autorité cantonale par l’article
+Art. 66) 1L'ORP effectue les tâches confiées à l’autorité cantonale par l’article
 85, alinéa 1 LACI ; il est notamment compétent pour :
 a) conseiller les chômeurs et chômeuses et s’efforcer de les placer ;
 b) vérifier que les emplois proposés sont convenables au sens de l'article 16
 LACI et soumettre les cas douteux à l'ORCT ;
 c) procéder à un examen sommaire de l'aptitude au placement des assuré-es
-au sens de l'article 15 LACI et soumettre à l'ORCT les cas dans lesquels
-elle n'est pas clairement établie ;
+au sens de l'article 15 LACI et soumettre à l'ORCT les cas dans lesquels elle
+n'est pas clairement établie ;
 d) octroyer les autorisations d'exercer une activité bénévole au sens de l'article
 15, alinéa 4 LACI ;
-e) exécuter les prescriptions de contrôle au sens de l’article 85, alinéa 1, lettre
-f LACI ;
-f) prononcer des suspensions du droit à l'indemnité jusqu'à 25 jours lorsque
-l'assuré-e ne fait pas tout ce qu'on peut raisonnablement exiger de lui pour
+e) exécuter les prescriptions de contrôle au sens de l’article 85, alinéa 1, lettre f
+LACI ;
+
+6)
 
 2
 
+Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
+
 813.100
-trouver un travail convenable (art. 30, al. 1, let. c LACI) ou lorsqu'il ou elle
-ne se rend pas aux entretiens de conseil et de contrôle auxquels il ou elle
-est convié-e (art. 30, al. 1, let. d LACI) et lorsqu'il ou elle n'observe pas les
-instructions de l'OMAT ou enfreint l'obligation de fournir des
-renseignements spontanément ou sur demande et d'aviser (art. 30, al. 1,
-let. d et e et al. 2 LACI) ;
-g) transmettre le dossier à l'ORCT lorsqu'il juge que la gravité de la faute
-commise par l'assuré-e nécessite une sanction plus sévère ou lorsqu’une
-décision au sens de l’article 8 devrait être prise ;
+f) abrogée ;
+g) abrogée ;
 h) statuer sur les demandes d'allègement de l'obligation de se présenter à
 l'entretien de conseil et de contrôle ainsi que sur la libération temporaire de
 la condition d'aptitude au placement au sens de l'article 25 OACI ;
@@ -169,48 +164,57 @@ Autres
 compétences de
 l'OMAT
 
-Art. 7 L'OMAT est par ailleurs chargé de :
+Art. 77) L'OMAT est par ailleurs chargé de :
 a) entretenir des contacts réguliers avec les entreprises de la région et les
 autres acteurs, privés ou publics, du marché de l'emploi ;
 b) organiser les mesures de marché du travail prévues aux articles 39 et
 suivants LEmpl à l’attention des demandeurs et demandeuses d’emploi, en
-particulier de ceux et celles dont le placement est difficile (art. 28, al. 2
-LSE) ;
+particulier de ceux et celles dont le placement est difficile (art. 28, al. 2 LSE) ;
 c) collaborer au réseau des services publics de l'emploi européens (EURES) ;
 d) statuer sur l’octroi d’allocations de formation (art. 66a et suivants LACI) ;
 e) conseiller les personnes qui sollicitent les indemnités visant à soutenir
 l’activité indépendante et statuer sur l’octroi de celles-ci (art. 71a et suivants
 LACI) ;
 f) statuer sur les demandes d'allocations d'initiation au travail au sens des
-articles 65 et suivants LACI.
+articles 65 et suivants LACI ;
+g) recevoir les annonces de postes vacants au sens de l’article 21a de la loi
+fédérale sur les étrangers et l’intégration (LEI), du 16 décembre 20058).
 
 Section 2 : office des relations et des conditions de travail (ORCT)
 Traitement du
 contentieux
 
-Art. 8 1Sous réserve des compétences figurant à l'article 4 et des
-compétences déléguées à l'OMAT, il exerce les pouvoirs dévolus à l'autorité
-cantonale en vertu de l’article 85 LACI en ce qui concerne :
+Art. 89) 1L’ORCT exerce les pouvoirs dévolus à l’autorité cantonale en vertu de
+l’article 85 LACI en ce qui concerne :
 a) l'examen de l'aptitude au placement (art. 8, al. 1, let. f et art. 15 LACI) ;
 b) le droit aux prestations (art. 85, al. 1, let. b LACI) ;
-c) la suspension ou les restrictions du droit à l'indemnité (art. 30, al. 2 ; 41, al.
-5 et 50 LACI) ;
-d) la détermination de l'aspect convenable des emplois proposés aux assurées (art. 16 LACI).
+c) la suspension ou les restrictions du droit à l'indemnité (art. 30, al. 2 ; 41, al. 5
+et 50 LACI) ;
+d) la détermination de l'aspect convenable des emplois proposés aux assuré-es
+(art. 16 LACI).
+2
+
+Dans ces domaines, il statue en principe sur les cas que lui soumettent les
+caisses de chômage (art. 81, al. 2 LACI), l'ORP ou d'autres organes d'exécution.
+
+7)
+8)
+9)
+
+Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
+RS 142.20
+Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
 
 3
 
 813.100
-2
-
-Dans ces domaines, il statue en principe sur les cas que lui soumettent les
-caisses de chômage (art. 81, al. 2 LACI), l'ORP ou d'autres organes
-d'exécution. Il peut également statuer de sa propre initiative, notamment dans
-les cas mentionnés aux articles 30, alinéa 4 et 85, alinéa 1, lettre d LACI.
+Il peut également statuer de sa propre initiative, notamment dans les cas
+mentionnés aux articles 30, alinéa 4 et 85, alinéa 1, lettre d LACI.
 3
 
-Il se prononce sur les préavis en matière de réduction de l'horaire de travail
-(art. 36 LACI) et détermine les jours pour lesquels l'indemnité en cas
-d'intempéries peut être octroyée (art. 69 OACI).
+Il se prononce sur les préavis en matière de réduction de l'horaire de travail (art.
+36 LACI) et détermine les jours pour lesquels l'indemnité en cas d'intempéries
+peut être octroyée (art. 69 OACI).
 4
 
 Il se prononce sur les demandes de remise de l'obligation de restituer au sens
@@ -222,8 +226,11 @@ questions juridiques liées à l'assurance-chômage (art. 27, al. 1 LPGA).
 
 Contrôles
 
-Art. 10 1L'ORCT procède à des contrôles afin de détecter les abus de
+Art. 1010) 1L'ORCT procède à des contrôles afin de détecter les abus de
 prestations au sens de l'article 50, alinéa 2 LEmpl.
+L’ORCT procède au contrôle du respect de l’obligation d’annonce des postes
+vacants au sens de l’article 21 LEI par les employeurs.
+2
 
 CHAPITRE 3
 Autres institutions
@@ -243,8 +250,8 @@ activités de l'OMAT et des mesures du marché du travail et conseille le servic
 dans ces domaines.
 2
 
-Son organisation et ses compétences font l'objet d'une réglementation
-distincte.
+Son organisation et ses compétences font l'objet d'une réglementation distincte.
+
 Associations de
 défense des
 chômeurs
@@ -268,18 +275,19 @@ conformément à l'article 113 LACI.
 Abrogation
 
 Art. 15 Le règlement concernant l'assurance-chômage (RAC), du 30 août
-20046), et les articles 11 à 15 du règlement d'exécution de la législation
-fédérale et cantonale en matière de licenciements collectifs, de placement
+200411), et les articles 11 à 15 du règlement d'exécution de la législation fédérale
+et cantonale en matière de licenciements collectifs, de placement public et privé
+et de location de services (RSE), du 30 août 200412), sont abrogés.
+10)
 
-6)
+Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
+FO 2004 N° 68
+12) RSN 813.110
+11)
 
 4
 
-FO 2004 N° 68
-
 813.100
-public et privé et de location de services (RSE), du 30 août 20047), sont
-abrogés.
 Entrée en vigueur
 et publication
 
@@ -292,9 +300,5 @@ neuchâteloise.
 
 Arrêté approuvé par le Département fédéral de l'économie, de l’environnement,
 de la formation et de la recherche le 28 septembre 2017.
-
-7)
-
-RSN 813.110
 
 5
