@@ -3,22 +3,24 @@ jurisdiction: "SZ"
 number: "761.111"
 title: "Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206623/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17125"
 format: "pdf"
 ---
 
 761.111
 Jagd- und Wildschutzverordnung (JWV) 1
-
 (Vom 13. März 2018)
 
 Der Regierungsrat des Kantons Schwyz,
 in Ausführung der Bundesgesetzgebung über die Jagd und den Schutz wildlebender Säugetiere und Vögel und gestützt auf §§ 3, 16 Abs. 1, 33 Abs. 3, 60 sowie
 66 Abs. 3 des Jagd- und Wildschutzgesetzes vom 25. Mai 2016 (JWG),
+
 beschliesst:
+
 I. Allgemeine Bestimmungen
+
 §1
 
 Zuständigkeiten
@@ -29,39 +31,50 @@ Das Umweltdepartement ist das zuständige Departement im Sinne von § 4 JWG.
 
 b) Amt für Wald und Natur
 
-1 Das Amt für Wald und Natur ist das zuständige Amt im Sinne von § 5 JWG.
-2 Dem
+1
 
-Amtsvorsteher unterstehen der Abteilungsleiter Jagd und die kantonale
+Das Amt für Wald und Natur ist das zuständige Amt im Sinne von § 5 JWG.
+Dem Amtsvorsteher unterstehen der Abteilungsleiter Jagd und die kantonale
 Wildhut.
-3 Das Amt ist überdies zuständig für:
+3
+Das Amt ist überdies zuständig für:
 a) den Erlass eines Dienstreglements für die Wildhut;
 b) die bedarfsgerechte und zweckdienliche Bekleidung, Ausrüstung und Bewaffnung der Wildhüter;
 c) die Entschädigung für den Einsatz von Diensthunden;
 d) die spezifische Weiterbildung der Wildhüter;
 e) die Bereitstellung von Aus- und Weiterbildungsangeboten für die Jäger;
 f) die Koordination der Zusammenarbeit mit anderen Behörden, Ämtern, Dienststellen und Dritten.
+2
+
 §3
 
 c) Wildhut
 
-1 Die Wildhut unterstützt das Amt betreffend die in § 5 JWG genannten Aufgaben.
-2 Sie nimmt überdies folgende Aufgaben wahr:
+1
 
+Die Wildhut unterstützt das Amt betreffend die in § 5 JWG genannten Aufgaben.
+Sie nimmt überdies folgende Aufgaben wahr:
 a) die Erfassung und Überwachung der Wildbestände und deren Lebensräume;
 b) die Erfassung und Bereitstellung von jagdlichen und wildbiologischen Grundlagen;
 c) den Vollzug der Jagdgesetzgebung in Ausübung ihrer jagdpolizeilichen Pflichten;
 d) die Kontrolle des Jagdbetriebs und Koordination des Einsatzes des Nachsuchepikettdienstes;
-e) die Verzeigung von Widerhandlungen gegen die Jagdgesetzgebung;
-f) die Wildschadenverhütung;
-SRSZ 1.2.2021
+2
+
+SRSZ 1.2.2024
 
 1
 
-761.111
-g) die Beratung, Erfassung, Abwicklung und Koordination bei Wildschäden;
-h) die Vornahme der Wildschadenschätzung;
-i) das Erlegen, Beseitigen oder Verwerten von schadenstiftenden Wildtieren und
+e)
+f)
+g)
+h)
+i)
+
+die Verzeigung von Widerhandlungen gegen die Jagdgesetzgebung;
+die Wildschadenverhütung;
+die Beratung, Erfassung, Abwicklung und Koordination bei Wildschäden;
+die Vornahme der Wildschadenschätzung;
+das Erlegen, Beseitigen oder Verwerten von schadenstiftenden Wildtieren und
 Fallwild;
 j) die Mitarbeit bei wissenschaftlichen Erhebungen und Forschungsarbeiten im
 Bereich Jagd und Wildtiere;
@@ -76,26 +89,29 @@ o) die Beratung in Wildtierfragen bei Bauvorhaben;
 p) die Beratung, Koordination und Mithilfe bei Hege- und Lebensraumverbesserungsmassnahmen.
 
 II. Jagdausübung
+
 A. Jagdausbildung
 §4
 
 Organisation
 
-1 Die Jagdprüfungskommission:
+1
 
+Die Jagdprüfungskommission:
 a) erlässt Weisungen über den Jagdlehrgang und die Jagdprüfung;
 b) legt den Ausbildungsstoff in den Ausschreibungsunterlagen zum Jagdlehrgang
 fest und führt die Jagdprüfung durch;
 c) regelt in einem Leistungsauftrag die Durchführung des Jagdlehrgangs, soweit
 sie diese dem Schwyzer Kantonalen Patentjägerverband (SKPJV) oder Dritten
 überträgt.
-2 Der Jagdlehrgang wird in der Regel in einem zweijährigen Turnus durchgeführt.
+2
+Der Jagdlehrgang wird in der Regel in einem zweijährigen Turnus durchgeführt.
 §5
+1
 
 Ausschluss
 
-1 Vom Jagdlehrgang und von der Jagdprüfung ausgeschlossen werden Personen:
-
+Vom Jagdlehrgang und von der Jagdprüfung ausgeschlossen werden Personen:
 a) denen im Wohnsitzkanton oder Wohnsitzland ein Patent verweigert oder die
 Jagdberechtigung entzogen worden ist;
 b) die sich zum Zeitpunkt der Anmeldung in einem hängigen Verfahren als Beschuldigte wegen Verstössen gegen die Jagdgesetzgebung befinden;
@@ -103,24 +119,27 @@ c) die wegen eines Verbrechens oder Vergehens gegen Leib und Leben, wegen
 verbotener Handlungen an Tieren oder wegen Verbrechen oder Vergehen gegen
 die Jagd- oder Waffengesetzgebung rechtskräftig verurteilt worden sind;
 d) die über keine Berechtigung zum Erwerb von Waffen oder Munition verfügen.
-2 Während des Jagdlehrgangs oder der Jagdprüfung kann die fehlbare Person
-ausserdem von der Jagdprüfungskommission ausgeschlossen werden, wegen:
-a) unwahrer Angaben bei der Anmeldung zum Jagdlehrgang oder zur Jagdprüfung;
 2
 
 761.111
+2
+
+Während des Jagdlehrgangs oder der Jagdprüfung kann die fehlbare Person ausserdem von der Jagdprüfungskommission ausgeschlossen werden, wegen:
+a) unwahrer Angaben bei der Anmeldung zum Jagdlehrgang oder zur Jagdprüfung;
 b) Widerhandlungen gegen die Jagd- oder Waffengesetzgebung.
-3 Die Jagdprüfung gilt bei einem Ausschluss als nicht bestanden.
+3
+Die Jagdprüfung gilt bei einem Ausschluss als nicht bestanden.
 §6
 
 Jagdlehrgang
 a) Anmeldung
 
-1 Die Jagdprüfungskommission veröffentlicht den Jagdlehrgang im Amtsblatt und
+1
 
+Die Jagdprüfungskommission veröffentlicht den Jagdlehrgang im Amtsblatt und
 legt die Teilnehmerzahl fest.
-2 Die Anmeldung umfasst insbesondere:
-
+2
+Die Anmeldung umfasst insbesondere:
 a) das vollständig ausgefüllte Anmeldeformular;
 b) den Auszug aus dem Schweizerischen Strafregister;
 c) den Nachweis über eine ausreichende Jägerhaftpflichtversicherung.
@@ -128,119 +147,131 @@ c) den Nachweis über eine ausreichende Jägerhaftpflichtversicherung.
 
 b) Tragen von Jagdwaffen
 
-1 Das Tragen von Jagdwaffen ist den Auszubildenden nur zu Trainings- und Prü-
+1
 
-fungszwecken auf offiziellen Jagdschiessständen gestattet.
-2 Während der Dauer des Jagdlehrgangs sind die Auszubildenden nicht berechtigt,
+Das Tragen von Jagdwaffen ist den Auszubildenden nur zu Trainings- und Prüfungszwecken auf offiziellen Jagdschiessständen gestattet.
+2
+Während der Dauer des Jagdlehrgangs sind die Auszubildenden nicht berechtigt,
 auf Wildtiere zu schiessen.
-§8
+§83
 
 c) Pflichtleistungen
 
-1 Während des Jagdlehrgangs haben die Auszubildenden folgende Pflichtleistun-
+1
 
-gen zu erfüllen:
+Während des Jagdlehrgangs haben die Auszubildenden folgende Pflichtleistungen zu erfüllen:
 a) Hegetätigkeit;
 b) Teilnahme an den Instruktionskursen;
 c) Ausbildungsveranstaltungen mit der Wildhut;
 d) Jagdbegleitung während der Hoch- und Niederwildjagd;
 e) Nachweis über das Aufbrechen von Schalenwild;
-f) Schiessprüfung;
-g) weitere vorgeschriebene Nachweise.
-2 Die erbrachten Pflichtleistungen haben eine Gültigkeit von fünf Jahren. Die Einträge im Pflichtenheft müssen durch die Ausbildner bestätigt werden.
-3 Die Jagdprüfungskommission bestimmt die Art und Erfüllung der Pflichtleistungen.
+f) Waffenhandhabung und Sicherheit auf der Jagd;
+g) Schiessprüfung;
+h) weitere vorgeschriebene Nachweise.
+2
+Die erbrachten Pflichtleistungen haben eine Gültigkeit von fünf Jahren. Die Einträge im Pflichtenheft müssen durch die Ausbildner bestätigt werden.
+3
+Die Jagdprüfungskommission bestimmt die Art und Erfüllung der Pflichtleistungen.
 §9
 
 Jagdprüfung
 a) Eintrittsprüfung
 
-1 An der Eintrittsprüfung werden die Grundkenntnisse über die Jagd sowie über
+1
 
-die Waffenhandhabung und Sicherheit geprüft. Die Eintrittsprüfung setzt sich
-zusammen aus:
-a) den Grundvoraussetzungen für den Jagdlehrgang;
-b) den Grundkenntnissen über die Jagd sowie über die Waffenhandhabung und
-Sicherheit.
-2 Die Prüfung wird mit erfüllt oder nicht erfüllt bewertet.
-3 Wer die Eintrittsprüfung nicht besteht, wird vom betreffenden Jagdlehrgang und
-den weiteren Prüfungen ausgeschlossen.
-SRSZ 1.2.2021
+An der Eintrittsprüfung werden die Grundkenntnisse über die Jagd sowie über
+die Waffenhandhabung und Sicherheit geprüft. Die Eintrittsprüfung setzt sich zusammen aus:
+SRSZ 1.2.2024
 
 3
 
-761.111
+a) den Grundvoraussetzungen für den Jagdlehrgang;
+b) den Grundkenntnissen über die Jagd sowie über die Waffenhandhabung und
+Sicherheit.
+2
+Die Prüfung wird mit erfüllt oder nicht erfüllt bewertet.
+3
+Wer die Eintrittsprüfung nicht besteht, wird vom betreffenden Jagdlehrgang und
+den weiteren Prüfungen ausgeschlossen.
 § 10
 
 b) Schiessprüfung
 
-1 Die Schiessprüfung setzt sich zusammen aus:
+1
 
+Die Schiessprüfung setzt sich zusammen aus:
 a) Waffenhandhabung und Sicherheit auf der Jagd;
 b) praktische Schiessprüfung mit Büchse und Flinte.
-2 Die praktische Schiessprüfung kann gleichentags einmal wiederholt werden.
-3 Das Prüfungsprogramm sowie die Anforderungen werden mit den Ausschreibungsunterlagen veröffentlicht.
-§ 11
+2
+Die praktische Schiessprüfung kann gleichentags einmal wiederholt werden.
+3
+Das Prüfungsprogramm sowie die Anforderungen werden mit den Ausschreibungsunterlagen veröffentlicht.
+§ 11 4
 
 c) Theorieprüfung
 aa) Inhalt
 
-1 Die Theorieprüfung setzt sich aus folgenden Fächern zusammen:
+1
 
+Die Theorieprüfung setzt sich aus folgenden Fächern zusammen:
 a) Jagdrecht;
-b) Wildkunde und Wildkrankheiten;
+b) Wildkunde, Wildkrankheiten und Wildtiermanagement;
 c) Waffen und Munition;
 d) Ökologie und Hege;
 e) Jagdausübung, Jagdhunde und Wildbrethygiene.
-2 Jedes Fach wird jeweils schriftlich und mündlich geprüft.
+2
+Jedes Fach wird jeweils schriftlich und mündlich geprüft.
 § 12
 
 bb) Bewertung
 
-1 Die Bewertung der schriftlichen und mündlichen Prüfungen erfolgt jeweils mit
+1
 
+Die Bewertung der schriftlichen und mündlichen Prüfungen erfolgt jeweils mit
 den Noten 1 (schlechteste) bis 6 (beste). Halbe Noten sind erlaubt.
-2 Die Note eines Fachs setzt sich aus der schriftlichen und der mündlichen Teil-
-
-note zusammen.
-3 Die Gesamtnote der Theorieprüfung entspricht dem Notendurchschnitt aller Fächer. Diese gilt als bestanden, wenn die Gesamtnote den Wert von 4.0 nicht unterschreitet und sofern:
+2
+Die Note eines Fachs setzt sich aus der schriftlichen und der mündlichen Teilnote zusammen.
+3
+Die Gesamtnote der Theorieprüfung entspricht dem Notendurchschnitt aller Fächer. Diese gilt als bestanden, wenn die Gesamtnote den Wert von 4.0 nicht unterschreitet und sofern:
 a) in keinem Fach eine Note von weniger als 4.0 erreicht wurde und
-b) nicht mehr als zwei aller mündlichen und schriftlichen Teilprüfungen mit einer
-3.0 oder weniger bewertet wurden.
+b) nicht mehr als zwei aller mündlichen und schriftlichen Teilprüfungen mit einer 3.0 oder weniger bewertet wurden.
 § 13
+1
 
 cc) Nachprüfung
 
-1 Erreicht der Kandidat die Gesamtnote 4.0, aber in einem Fach eine Note unter
-
+Erreicht der Kandidat die Gesamtnote 4.0, aber in einem Fach eine Note unter
 4.0, so kann er in diesem Fach die Prüfung anlässlich einer Nachprüfung einmal
 wiederholen. Dabei muss sowohl die mündliche als auch die schriftliche Prüfung
 nochmals abgelegt werden.
-2 Wird bei dieser Nachprüfung nochmals eine Note von weniger als 4.0 erreicht,
+2
+Wird bei dieser Nachprüfung nochmals eine Note von weniger als 4.0 erreicht,
 gilt die ganze Prüfung als nicht bestanden.
+4
+
+761.111
 § 14
 
 Jagdprüfungsausweis
 
 Der Nachweis über die bestandene Jagdprüfung wird durch den Jagdprüfungsausweis erbracht.
-
-4
-
-761.111
 § 15
 
 Ausbildungsgebühren
 a) Ansätze
 
-1 Die Gebühren betragen für:
+1
 
+Die Gebühren betragen für:
 a) den Jagdlehrgang
 Fr. 600.-b) die Eintrittsprüfung
 Fr. 200.-c) die Schiessprüfung
 Fr. 200.-d) die Theorieprüfung
 Fr. 300.-e) eine allfällige Nachprüfung
-Fr. 200.-2 Die Gebühren müssen jeweils vor Lehrgangs- oder Prüfungsantritt beglichen
-sein.
-3 Besteht ein Kandidat eine Prüfung nicht, bricht er den Jagdlehrgang ab oder
+Fr. 200.-2
+Die Gebühren müssen jeweils vor Lehrgangs- oder Prüfungsantritt beglichen sein.
+3
+Besteht ein Kandidat eine Prüfung nicht, bricht er den Jagdlehrgang ab oder
 ergibt sich ein Ausschlussgrund, besteht kein Anrecht auf Rückerstattung der bezahlten Gebühren.
 § 16
 
@@ -254,53 +285,49 @@ Beschwerde
 Gegen die Verfügungen der Jagdprüfungskommission kann nach Massgabe des
 Verwaltungsrechtspflegegesetzes Beschwerde beim Regierungsrat eingereicht
 werden.
+
 B. Jagdpatent
-§ 18
+§ 18 5
 
 Gesuch
 
-Das Gesuch für das Jagdpatent ist auf dem amtlichen Formular innert folgenden
-Fristen bei der Patentausgabestelle einzureichen:
-a) für die Hoch- und Niederwildjagd bis am 1. Juli;
-b) für die Haarraubwild- und Winterjagd bis am 1. Oktober.
+1
+
+Das Gesuch für das Jagdpatent ist, unabhängig von der Patentkategorie, auf dem
+amtlichen Formular bis am 1. Juli bei der Patentausgabestelle einzureichen.
+2
+Bei später eingereichten Gesuchen oder bei Änderungen wird eine zusätzliche
+Gebühr gemäss der Gebührenordnung für die Verwaltung und die Rechtspflege im
+Kanton Schwyz vom 20. Januar 1975 (GebO)6 erhoben.
 § 19
 
 Patentinhalt
 
-1 Das Patent enthält die genauen Personalien des Inhabers, die Patentart, die
+1
 
-Gültigkeitsdauer sowie ein Passfoto.
-2 Zusammen mit dem Patent wird die einschlägige Jagdgesetzgebung abgegeben.
-3 Das Umweltdepartement bestimmt im Rahmen der jährlichen Jagdvorschriften
-
+Das Patent enthält die genauen Personalien des Inhabers, die Patentart, die Gültigkeitsdauer sowie ein Passfoto.
+2
+Zusammen mit dem Patent wird die einschlägige Jagdgesetzgebung abgegeben.
+3
+Das Umweltdepartement bestimmt im Rahmen der jährlichen Jagdvorschriften
 die administrativen Pflichten der Patentinhaber.
-§ 20
-1 Das
-
-Zusatzpatent
-
-Amt kann Zusatzpatente
-§ 57 Abs. 4 JWG zu erfüllen.
-SRSZ 1.2.2021
-
-ausstellen,
-
-um
-
-das
-
-Plansoll
-
-gemäss
+SRSZ 1.2.2024
 
 5
 
-761.111
-2 Zusatzpatente können an Jäger, welche im Besitz eines Patents I, Ia oder II sind,
+§ 20
 
+Zusatzpatent
+
+1
+
+Das Amt kann Zusatzpatente ausstellen, um das Plansoll gemäss
+§ 57 Abs. 4 JWG zu erfüllen.
+2
+Zusatzpatente können an Jäger, welche im Besitz eines Patents I, Ia oder II sind,
 für bestimmte Wildräume und Wildtierkategorien ausgegeben werden.
-3 Übersteigt die voraussichtliche Nachfrage nach Zusatzpatenten das Angebot,
-
+3
+Übersteigt die voraussichtliche Nachfrage nach Zusatzpatenten das Angebot,
 nimmt das Amt die Vergabe in der Reihenfolge der folgenden Kriterien vor:
 a) pro Patent I, Ia oder II höchstens ein Zusatzpatent;
 b) Zeitpunkt der Einreichung des Gesuchs;
@@ -311,8 +338,9 @@ eingereicht werden.
 
 Patentgebühren
 
-1 Patentbewerber mit Wohnsitz im Kanton bezahlen:
+1
 
+Patentbewerber mit Wohnsitz im Kanton bezahlen:
 a) Patent I (Hochwild)
 Fr. 600.-b) Patent Ia (Gams)
 Fr. 350.-c) Patent Ib (Rotwild)
@@ -321,55 +349,61 @@ Fr. 450.-e) Patent III (Haarraubwild)
 Fr. 100.-f) Patent IV (Wasserwild)
 Fr. 100.-g) Patent V (Schwarzwild)
 Fr. 100.-h) Zusatzpatent
-Fr. 150.-2 Wer während 49 Jagdperioden ein Jagdpatent erworben hat, erhält für die
+Fr. 150.-2
+Wer während 49 Jagdperioden ein Jagdpatent erworben hat, erhält für die
 50. Jagdperiode das Patent gebührenfrei. Der Nachweis ist durch den Patenterwerber zu erbringen.
-3 Wer vor Eröffnung der Jagd erkrankt oder verunfallt und die Jagd deshalb nachweislich nicht ausüben kann, hat Anspruch auf Rückerstattung der Patentgebühr
+3
+Wer vor Eröffnung der Jagd erkrankt oder verunfallt und die Jagd deshalb nachweislich nicht ausüben kann, hat Anspruch auf Rückerstattung der Patentgebühr
 abzüglich einer administrativen Gebühr von Fr. 50.--.
 § 22
 
 Gästekarte
 a) Gesuch und Gebühr
 
-1 Das Gesuch für den Erwerb einer Gästekarte erfolgt auf dem amtlichen Formular
+1
 
+Das Gesuch für den Erwerb einer Gästekarte erfolgt auf dem amtlichen Formular
 bei der Patentausgabestelle.
-2 Die Gebühr für die Gästekarte beträgt Fr. 30.-- bis Fr. 100.-- pro Tag und wird
-
+2
+Die Gebühr für die Gästekarte beträgt Fr. 30.-- bis Fr. 100.-- pro Tag und wird
 in den jährlichen Jagdvorschriften festgelegt.
 § 23
+1
 
 b) Pflichten des Gastgebers
 
-1 Der jagdberechtigte Gastgeber:
-
-a) instruiert seinen Jagdgast über die geltenden Jagdvorschriften im Kanton,
-insbesondere über die Abschussvorgaben sowie die zugelassenen Waffen und
+Der jagdberechtigte Gastgeber:
+a) instruiert seinen Jagdgast über die geltenden Jagdvorschriften im Kanton, insbesondere über die Abschussvorgaben sowie die zugelassenen Waffen und
 Munitionsarten;
 b) ist während des gesamten Jagdbetriebs für seinen Jagdgast verantwortlich;
 c) darf pro Patentart jeweils nur einen Jagdgast mitnehmen.
-2 Im Übrigen richtet sich der Umgang mit Jagdgästen nach den jährlichen Jagdvorschriften für die Hoch- und Niederwildjagd.
-
 6
 
 761.111
+2
+
+Im Übrigen richtet sich der Umgang mit Jagdgästen nach den jährlichen Jagdvorschriften für die Hoch- und Niederwildjagd.
+
 C. Jagdausübung
 § 24
 
 Gefährdung Dritter oder Sachwerte
 
-1 Als Gefährdung Dritter oder von Sachwerten bei der Ausübung der Jagd gemäss
+1
 
+Als Gefährdung Dritter oder von Sachwerten bei der Ausübung der Jagd gemäss
 § 26 Abs. 1 Bst. b JWG gelten insbesondere:
 a) der Einsatz einer Waffe bei Angetrunkenheit oder unter Drogeneinfluss im
 Sinne der Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember
-19583;
+19587;
 b) die Missachtung von Sicherheitsvorschriften bei der Handhabung und beim
 Einsatz von Waffen;
 c) Widerhandlungen gemäss den Strafbestimmungen des Waffengesetzes vom
-20. Juni 19974;
+20. Juni 19978;
 d) die Missachtung von jagdpolizeilichen Anordnungen oder Anweisungen der
 Nachsucheführer bei Nachsuchen.
-2 Insbesondere bei Verdacht auf Angetrunkenheit oder Drogeneinfluss zieht die
+2
+Insbesondere bei Verdacht auf Angetrunkenheit oder Drogeneinfluss zieht die
 Wildhut zur Klärung des Sachverhalts die Polizei bei.
 § 25
 
@@ -380,44 +414,67 @@ Kontrollschüsse während der Jagd
 
 Jagdgruppen
 
-1 Bei der Gruppenjagd (Drückjagd) darf eine Gruppe aus höchstens zehn Personen
+1
 
+Bei der Gruppenjagd (Drückjagd) darf eine Gruppe aus höchstens zehn Personen
 bestehen, wovon maximal acht Personen über ein Jagdpatent verfügen.
-2 Gegen die mit Jägern besetzten Wechsel und Stände darf nur im ruhigen Pirsch-
+2
+Gegen die mit Jägern besetzten Wechsel und Stände darf nur im ruhigen Pirschgang und höchstens von drei Personen, wovon mindestens eine über ein Jagdpatent verfügt, gedrückt werden.
+3
+Begleitpersonen ohne Jagd- oder Treiberberechtigung dürfen nur auf die mit Jägern besetzten Stände mitgenommen werden.
+§ 27 9
 
-gang und höchstens von drei Personen, wovon mindestens eine über ein Jagdpatent verfügt, gedrückt werden.
-3 Begleitpersonen ohne Jagd- oder Treiberberechtigung dürfen nur auf die mit
-Jägern besetzten Stände mitgenommen werden.
-§ 27
+Treiberberechtigung
 
-Treiber
-a) Berechtigung
+1
 
-1 Die
-
-Treiberbewilligung berechtigt Personen nach vollendetem 14. Altersjahr,
+Die Treiberbewilligung berechtigt Personen nach vollendetem 14. Altersjahr,
 sich ohne anerkannte Jagdprüfung während der laufenden Jagdsaison als Gehilfe
 unter der Aufsicht des Patentinhabers an der Jagd zu beteiligen.
-2 Das Amt stellt die Bewilligung aus.
+2
+Das Gesuch für die Bewilligung ist mittels amtlichem Formular bei der Patentausgabestelle einzureichen. Mit der Unterschrift bestätigt der Patentinhaber, dass
+sämtliche Voraussetzungen erfüllt sind.
+§ 27a 10
+
+Örtliche Beschränkungen der Jagd
+
+1
+
+Die Jagd ist in den in den Jagdvorschriften bezeichneten Gebieten und den Zugangsbereichen von Bauwerken für Wildtierquerungen verboten.
+SRSZ 1.2.2024
+
+7
+
+2
+
+Im Umkreis von 100 Metern von ständig bewohnten Gebäuden ist die Jagd nur
+ausnahmsweise erlaubt:
+a) wenn sich Wald, eine waldähnliche Bestockung oder eine sichtbehindernde
+Hecke zwischen dem Gebäude und dem Jäger befindet;
+b) bei der Ausübung der Jagd auf Fuchs, Dachs, Steinmarder, Marderhund und
+Waschbär mit Einwilligung des am Grundstück Berechtigten.
+3
+Für die Nachsuche, die Abgabe eines Fangschusses sowie für die Behändigung
+von verendetem oder rechtmässig erlegtem Wild gelten keine zeitlichen oder örtlichen Beschränkungen. Der Wildhüter ist über solche Handlungen unverzüglich
+zu benachrichtigen.
+
 D. Jagdhunde
+
 § 28
 
 Fachgruppe Jagdhundewesen
 a) Organisation
 
-1 Das Amt setzt für das Jagdhundewesen eine Fachgruppe ein, welcher angehö-
+1
 
-ren:
+Das Amt setzt für das Jagdhundewesen eine Fachgruppe ein, welcher angehören:
 a) ein Amtsvertreter als Vorsitzender;
-SRSZ 1.2.2021
-
-7
-
-761.111
 b) ein weiterer Vertreter der Wildhut;
 c) zwei Vertreter des Schwyzer Kantonalen Patentjägerverbands (SKPJV).
-2 Die Fachgruppe kann bei Bedarf externe Fachleute beiziehen.
-§ 29
+2
+Die Fachgruppe kann bei Bedarf externe Fachleute beiziehen.
+
+§ 29 11
 
 b) Aufgaben
 
@@ -425,186 +482,247 @@ Die Fachgruppe Jagdhundewesen ist zuständig für:
 a) die Beratung des Amtes im Bereich der Ausbildung und des Einsatzes der
 Jagdhunde im Jagdbetrieb, insbesondere im Nachsuche- und Apportierwesen,
 der Bodenjagd sowie beim Einsatz von spur- und fährtenlauten Hunden.
-b) die Aus- und Weiterbildung der Nachsucheführer;
-c) den Erlass von Vorschriften für Jagdhundeprüfungen, sofern keine Prüfungen
-nach dem Standard der Arbeitsgemeinschaft für das Jagdhundewesen (AGJ),
-Rassehundeclubs oder der technischen Kommission Jagdhunde (TKJ) angeboten werden;
-d) die Vorbereitung und Durchführung von Jagdhundeprüfungen als Mitglied bei
-der TKJ;
-e) die Organisation und Sicherstellung des Schweisshundepikettdienstes;
-f) weitere Aktivitäten in Zusammenhang mit dem Jagdhundewesen;
-g) die Anerkennung von Jagdhundeprüfungen;
-h) das Erstellen des jährlichen Budgets und die Berichterstattung über die Nachsucheeinsätze zuhanden des Amtes;
-i) das Versicherungs- und Entschädigungswesen für den Einsatz der Nachsuchehunde;
-j) die Zusammenarbeit mit der Polizei und anderen Organisationen.
+b) den Erlass eines Reglements für die Nachsucheorganisation des Kantons
+Schwyz sowie die Organisation und Sicherstellung des Schweisshundepikettdienstes;
+c) den Erlass von Vorschriften für Jagdhundeprüfungen, sofern keine genehmigten Prüfungen der Arbeitsgemeinschaft für das Jagdhundewesen (AGJ) oder
+der technischen Kommission Jagdhunde (TKJ) angeboten werden;
+d) die Vorbereitung und Durchführung von Jagdhundeprüfungen unter dem Patronat eines Mitglieds der AGJ oder TKJ;
+e) weitere Aktivitäten in Zusammenhang mit dem Jagdhundewesen;
+f) die Anerkennung von Jagdhundeprüfungen;
+g) das Erstellen des jährlichen Budgets und die Berichterstattung über die Nachsucheeinsätze zuhanden des Amtes;
+h) das Versicherungs- und Entschädigungswesen für den Einsatz der Nachsuchehunde;
+i) die Zusammenarbeit mit der Polizei und anderen Organisationen.
+8
+
+761.111
 § 30
 
 c) Finanzierung
 
-1 Die Tätigkeiten der Fachgruppe Jagdhundewesen und des Schweisshundepikett-
+1
 
-dienstes werden aus den Patentgebühren finanziert und umfassen folgende Leistungen:
+Die Tätigkeiten der Fachgruppe Jagdhundewesen und des Schweisshundepikettdienstes werden aus den Patentgebühren finanziert und umfassen folgende Leistungen:
 a) die Finanzierung des Schweisshundepikettdienstes;
 b) die Entschädigung der Nachsucheführer;
 c) die Versicherung der Nachsuchehunde;
 d) die Aus- und Weiterbildungskosten der Fachgruppe Jagdhundewesen und des
 Schweisshundepikettdienstes.
-2 Die Fachgruppe beantragt die Höhe der benötigten Mittel und deren Verwendung.
-3 Der Departementsvorsteher entscheidet im Rahmen der jährlichen Jagdvorschriften über die Beiträge für die Tätigkeiten der Fachgruppe Jagdhundewesen
-und des Schweisshundepikettdienstes.
-§ 31
+2
+Die Fachgruppe beantragt die Höhe der benötigten Mittel und deren Verwendung.
+3
+Der Departementsvorsteher entscheidet im Rahmen der jährlichen Jagdvorschriften über die Beiträge für die Tätigkeiten der Fachgruppe Jagdhundewesen und
+des Schweisshundepikettdienstes.
 
-Jagdhundeausbildung
-a) Anlernen von Hunden
+§ 31 12
 
-1 Hunde ohne Prüfung dürfen zu Ausbildungszwecken in Begleitung eines geprüf-
+Jagdhunde
+a) Allgemeines
 
-ten Hundes zum Apportieren oder Nachsuchen von beschossenen und verletzten
-Wildtieren eingesetzt werden.
-8
+1
 
-761.111
-2 Das Anlernen von Jagdhunden unter 24 Monaten innerhalb und ausserhalb der
+Als Jagdhunde gelten Hunde, die eine von der FCI anerkannte Abstammungsurkunde vorweisen können und den folgenden FCI Gruppen zugeteilt werden können:
+a) Terrier (Gruppe 3);
+b) Dachshunde (Gruppe 4);
+c) Lauf- und Schweisshunde (Gruppe 6);
+d) Vorstehhunde (Gruppe 7);
+e) Apportier-, Stöber- und Wasserhunde (Gruppe 8).
+2
+Ferner zugelassen sind Hunde ohne von der FCI anerkannte Abstammungsurkunde (Mischlinge), die in direkter Linie von solchen Hunden oder Kreuzungen
+daraus abstammen.
+3
+In Zweifelsfällen kann das Amt vom Hundehalter Nachweise oder Informationen
+über die Herkunft und Abstammung des Hundes einfordern.
 
-Jagdzeit ist in den Monaten Juli und August in den offenen Jagdgebieten erlaubt.
-Näheres wird in den jährlichen Jagdvorschriften geregelt.
-§ 32
+§ 31a 13
 
-b) Bewilligungen
+b) Nicht zugelassene Hunde
 
-1 Das Amt erteilt die Bewilligungen für die Durchführung von Jagdhundeübungen
+1
 
-und -prüfungen.
-2 Die Ausbildung von Jagdhunden an lebenden Wildtieren ist nur mit Bewilligung
+Für die Jagd nicht zugelassen sind Mischlinge aus jagdlich ungeeigneten Kreuzungen. Die Fachgruppe Jagdhundewesen entscheidet im Zweifelsfall über die
+Zulassung bestimmter geeigneter Kreuzungen.
+2
+Für die Niederwildjagd nicht zugelassen sind:
+a) stumm jagende Jagdhunde;
+b) Vorstehhunde.
+3
+Ausnahmsweise kann das Amt einen Vorstehhund zur Jagd zulassen, der über
+eine Vollgebrauchshundeprüfung verfügt und zum Buschieren verwendet wird.
+4
+Auf der Schneehasenjagd dürfen nur Hunde der Jagdhunderasse der FCI Gruppe
+6 eingesetzt werden, die über eine anerkannte Hasenprüfung verfügen.
+SRSZ 1.2.2024
 
+9
+
+§ 32 14
+
+c) Einsatz und Mitführen von Jagdhunden
+
+Für den Einsatz und das Mitführen von Jagdhunden gelten folgende Bedingungen:
+a) pro Jäger dürfen gleichzeitig höchstens zwei geeignete Jagdhunde eingesetzt
+werden;
+b) Jagdhunde dürfen ausschliesslich zu Jagdzwecken durch Jagdberechtigte,
+Jagdlehrgänger oder Personen mit einer Treiberberechtigung geschnallt werden;
+c) Jagdhunde müssen im jagdlichen Einsatz mit signalfarbenen Halsungen oder
+Westen ausgerüstet und gekennzeichnet werden, die mit dem Namen des
+Hundes und der Telefonnummer des Hundehalters zu versehen sind.
+§ 33 15
+
+d) Ausbildung
+
+1
+
+Jeder Jagdhund muss bis zu seinem dritten Lebensjahr eine Ablege- und Gehorsamsprüfung absolvieren.
+2
+Das Anlernen von Junghunden im Alter von unter 24 Monaten ist vom 15. Juli
+bis 15. August an insgesamt fünf Übungstagen in den offenen Jagdgebieten mit
+Bewilligung des örtlich zuständigen Wildhüters erlaubt.
+3
+Junghunde ohne Prüfung bis zu einem Alter von 24 Monaten dürfen zu Ausbildungszwecken in Begleitung eines zugelassenen Jagdhundes zum Apportieren
+oder Nachsuchen von beschossenen und verletzten Wildtieren eingesetzt werden.
+§ 33a 16
+
+e) Bewilligungen
+
+1
+
+Das Amt erteilt Organisationen die Bewilligung für die Durchführung von Jagdhundeübungen und -prüfungen.
+2
+Die Ausbildung von Jagdhunden an lebenden Wildtieren ist nur mit Bewilligung
 des Amtes und unter besonderer Beachtung der Tierschutzgesetzgebung erlaubt.
-§ 33
 
-Jagdhundeeinsatz
-
-1 Die Jagdhunde dürfen ausschliesslich zu Jagdzwecken und nur durch Jagdbe-
-
-rechtigte, Jagdlehrgänger oder Personen mit einer Treiberberechtigung geschnallt
-werden.
-2 Jagdhunde müssen mit signalfarbenen, mit dem Namen des Hundes und der
-Telefonnummer des Hundehalters gekennzeichneten Halsbändern oder Westen
-ausgerüstet sein.
-3 In Anwendung von § 33 Abs. 1 Bst. b JWG dürfen auf der Niederwildjagd nur
-geprüfte spur- bzw. fährtenlaute Hunde eingesetzt werden.
 E. Nachsuche
-§ 34
+§ 34 17
 
 Organisation
 
-1 Nachsuchen sind grundsätzlich mit den Nachsuchegespannen des Schweiss-
+1
 
-hundepikettdienstes durchzuführen.
-2 Mit Bewilligung der Wildhut können bei Bedarf auch geprüfte Hundegespanne,
+Nachsuchen sind mit den Nachsuchegespannen des Schweisshundepikettdienstes durchzuführen.
+2
+Mit Bewilligung der Wildhut können bei Bedarf auch geprüfte Hundegespanne,
 die nicht dem Schweisshundepikettdienstes angehören, sowie Nachsuchegespanne ohne kantonales Jagdpatent hinzugezogen werden.
-3 Nachsucheführer des Schweisshundepikettdienstes dürfen für den Nachsucheeinsatz ein Motorfahrzeug verwenden, Strassen mit Fahrverboten befahren und
+3
+Nachsucheführer des Schweisshundepikettdienstes dürfen für den Nachsucheeinsatz ein Motorfahrzeug verwenden, Strassen mit Fahrverboten befahren und
 das Fahrzeug im Jagdgebiet parkieren.
-§ 35
+§ 34a 18
+
+Anforderungen an Hunde des Schweisshundepikettdienstes
+
+Hunde im Schweisshundepikettdienst müssen folgende Kriterien erfüllen:
+a) Eintrag im Schweizerischen Hundestammbuch und Besitz der offiziellen Papiere der FCI;
+10
+
+761.111
+b) weitere im Reglement der Nachsucheorganisation festgehaltene Kriterien.
+§ 35 19
 
 Einsatz
 
-1 Auf beschossene Wildtiere ist unter Leitung des Nachsucheführers eine fach-
+1
 
-gerechte Nachsuche durchzuführen.
-2 Die Wildhut ist vor Beginn der Nachsuche zu kontaktieren und über das Ergebnis
+Auf beschossene Wildtiere ist unter Leitung des Nachsucheführers eine zeit- und
+fachgerechte Nachsuche durchzuführen.
+2
+Die Wildhut ist vor Beginn der Nachsuche zu kontaktieren und über das Ergebnis
 der Nachsuche unverzüglich zu informieren.
-3 Den Anweisungen des Nachsucheführers und der Wildhut ist Folge zu leisten.
+3
+Den Anweisungen des Nachsucheführers und der Wildhut ist Folge zu leisten.
 § 36
 
 Erlegung von verletzten Wildtieren
 
-1 Verletzte Wildtiere sind tierschutz- und fachgerecht zu erlösen.
-2 Es ist zulässig, offensichtlich verletzte oder kranke Wildtiere, welche spitz zu-
+1
 
-stehen oder wegflüchten, zu erlegen.
-SRSZ 1.2.2021
+Verletzte Wildtiere sind tierschutz- und fachgerecht zu erlösen.
+Es ist zulässig, offensichtlich verletzte oder kranke Wildtiere, welche spitz zustehen oder wegflüchten, zu erlegen.
+2
 
-9
-
-761.111
-§ 37
+§ 37 20
 
 Aus- und Weiterbildung
 
-1 Die Fachgruppe Jagdhundewesen organisiert einen Grundkurs und mindestens
+1
 
+Die Fachgruppe Jagdhundewesen organisiert einen Grundkurs und mindestens
 fünf jährliche Übungs- oder Weiterbildungsangebote für die Nachsucheführer.
-2 Der Grundkurs ist für Nachsuchegespanne des Nachsuchepikettdienstes obliga-
+2
+Die Nachsucheorganisation kann in ihrem Reglement weitere Pflichtkurse vorschreiben.
 
-torisch.
 F. Selbsthilfemassnahmen
 § 38
 
 Voraussetzungen
 
-1 Wer Selbsthilfemassnahmen nach § 44 JWG anwenden will, hat der Wildhut ein
+1
 
+Wer Selbsthilfemassnahmen nach § 44 JWG anwenden will, hat der Wildhut ein
 Gesuch zu stellen.
-2 Die Wildhut entscheidet über die zulässigen Selbsthilfemassnahmen und erteilt
-
+2
+Die Wildhut entscheidet über die zulässigen Selbsthilfemassnahmen und erteilt
 dem Berechtigten die Bewilligung.
-3 Für die Selbsthilfemassnahmen können in Absprache mit der Wildhut Personen
-
+3
+Für die Selbsthilfemassnahmen können in Absprache mit der Wildhut Personen
 beigezogen werden, die über eine im Kanton anerkannte Jagdberechtigung verfügen.
 § 39
 
 Einschränkungen
 
-1 Muttertiere sind während der Brut- und Aufzuchtzeit geschützt.
-2 Es gelten die publizierten eidgenössischen Schonzeiten gemäss Art. 5 des Bun-
+1
 
-desgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel
-vom 20. Juni 1986 (Jagdgesetz, JSG)5.
-3 Für den Abschuss dürfen nur zulässige Jagdwaffen und Munitionsarten verwendet werden. Ausnahmen können von der Wildhut in Absprache mit dem Amt bewilligt werden.
+Muttertiere sind während der Brut- und Aufzuchtzeit geschützt.
+Es gelten die publizierten eidgenössischen Schonzeiten gemäss Art. 5 des Bundesgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel
+vom 20. Juni 1986 (Jagdgesetz, JSG)21.
+3
+Für den Abschuss dürfen nur zulässige Jagdwaffen und Munitionsarten verwendet werden. Ausnahmen können von der Wildhut in Absprache mit dem Amt bewilligt werden.
+2
+
+SRSZ 1.2.2024
+
+11
+
 III. Wildlebensräume, Wildschutz und Hege
-§ 40
+§ 40 22
 
 Schutz der Lebensräume
 
-1 Störungen durch touristische, sportliche und weitere Freizeitaktivitäten in den
+1
 
-Lebensräumen der wildlebenden Säugetiere und Vögel sind soweit möglich zu
-vermeiden.
-2 Um den Bedürfnissen der Wildtiere nach Nahrung, Deckung und Schutz entsprechen zu können, treffen das Umweltdepartement, das Amt und die Wildhut
-im Rahmen ihrer Zuständigkeiten Massnahmen, um:
+Störungen durch touristische, sportliche und weitere Freizeitaktivitäten in den
+Lebensräumen der wildlebenden Säugetiere und Vögel sind soweit möglich zu vermeiden.
+2
+Um den Bedürfnissen der Wildtiere nach Nahrung, Deckung und Schutz entsprechen zu können, treffen das Umweltdepartement, das Amt und die Wildhut im
+Rahmen ihrer Zuständigkeiten Massnahmen, um:
 a) wildgerechte Lebensräume zu erhalten und aufzuwerten;
 b) die Äsungsbedingungen im Hinblick auf Notzeiten und zur Verhinderung von
 Wildschäden zu verbessern.
-§ 41
-
-Örtliche Beschränkungen der Jagd
-
-1 Die Jagd ist verboten:
-
-a) in den eidgenössischen Jagdbanngebieten und Wasser- und Zugvogelreservaten (WZV);
-10
-
-761.111
-b) in Bereichen von Bauwerken für Wildtierquerungen.
-2 Vorbehalten bleiben die Bestimmungen in den jährlichen Jagdvorschriften.
+3
+Um die Auswirkungen von raumwirksamen Tätigkeiten auf den Lebensraum der
+wildlebenden Säugetiere und Vögel zu beurteilen, kann das Amt vom Gesuchsteller ein wildökologisches Gutachten verlangen.
+§ 41 23
 § 42
 
 Hege
 a) Zweck
 
-1 Die Hege dient der Erhaltung, der Pflege und dem Schutz des einheimischen
+1
 
+Die Hege dient der Erhaltung, der Pflege und dem Schutz des einheimischen
 Wildtierbestands und dessen natürlichen Lebensraumes sowie der Begrenzung der
 Schäden an Wald und landwirtschaftlichen Kulturen.
-2 Die Hege unterstützt die Wildschadensverhütungsmassnahmen.
-3 Die Jäger sind verpflichtet, die Wildtiere zu hegen und die Erhaltung und Vielfalt
+2
+Die Hege unterstützt die Wildschadensverhütungsmassnahmen.
+3
+Die Jäger sind verpflichtet, die Wildtiere zu hegen und die Erhaltung und Vielfalt
 der Lebensräume zu unterstützen.
 § 43
+1
 
 b) Organisation
 
-1 Das Amt ernennt in Absprache mit dem SKPJV einen kantonalen Hegeobmann.
-2 Der kantonale Hegeobmann:
-
+Das Amt ernennt in Absprache mit dem SKPJV einen kantonalen Hegeobmann.
+Der kantonale Hegeobmann:
 a) erlässt unter Einbezug des Amtes, der Hegeobmänner der Vereine sowie der
 Jagdkommission nach Region und Bedarf Hege- und Notfütterungskonzepte;
 b) koordiniert, bearbeitet und plant hegerische Themen und Massnahmen und
@@ -617,6 +735,11 @@ f) erarbeitet die Budgetplanung und den Tätigkeitsbericht zuhanden des Amtes;
 g) verfügt über die zugewiesenen Mittel;
 h) berät und informiert Behörden und Bevölkerung über hegerische Themen und
 Massnahmen.
+2
+
+12
+
+761.111
 § 44
 
 Hegemassnahmen
@@ -634,59 +757,66 @@ f) Schutzmassnahmen zur Verhinderung von Verkehrsunfällen mit Wildtieren.
 
 Finanzierung
 
-1 Die Hegemassnahmen werden aus den Patentgebühren finanziert.
-2 Von Jagdvereinen oder Dritten geleistete Hegearbeiten, Aufwendungen für Ma-
+1
 
-terial und dergleichen können mit Beiträgen aus der Hegekasse gedeckt werden.
-SRSZ 1.2.2021
-
-11
-
-761.111
-3 Das Amt bestimmt die Höhe der Mittel. Die Beiträge für die Hege werden in den
-
+Die Hegemassnahmen werden aus den Patentgebühren finanziert.
+Von Jagdvereinen oder Dritten geleistete Hegearbeiten, Aufwendungen für Material und dergleichen können mit Beiträgen aus der Hegekasse gedeckt werden.
+3
+Das Amt bestimmt die Höhe der Mittel. Die Beiträge für die Hege werden in den
 jährlichen Jagdvorschriften publiziert.
+2
 
 IV. Wildtiermanagement
 § 46
 
 Jagdplanung
 
-1 Die Jagdplanung stützt sich auf folgende Grundlagen:
+1
 
+Die Jagdplanung stützt sich auf folgende Grundlagen:
 a) die geschätzten Wildbestände aufgrund der Frühjahrszählungen ohne Jungtiere und der Herbstzählungen;
 b) die Abschuss- und Fallwildzahlen von mindestens der vergangenen fünf Jahre;
 c) die Wildschadensituation;
 d) den Einfluss von Raubtieren auf die jagdbaren Wildbestände;
 e) die Wildlebensraumsituation wie Witterung, Äsung oder Störungen.
-2 Sie zeigt die folgenden Vorgaben auf:
+2
+Sie zeigt die folgenden Vorgaben auf:
 a) die anzustrebenden Wildbestände und ihre Struktur;
 b) den Wildschadenregulierungsbedarf;
 c) die geplante Jagdstrecke je Wildtierkategorie (Kontingentierung);
 d) die besonderen Massnahmen, die in bestimmten Gebieten für ausgewiesene
 Flächen gelten.
-3 Liegen die Abschüsse in einem Jahr über dem Plansoll, werden diese der Strecke
+3
+Liegen die Abschüsse in einem Jahr über dem Plansoll, werden diese der Strecke
 des nächsten Jahres angerechnet.
 § 47
 
 Zielerreichung
 
-1 Werden die Jagdstrecken gemäss den Zielvorgaben nicht erreicht, kann das Amt
+1
 
+Werden die Jagdstrecken gemäss den Zielvorgaben nicht erreicht, kann das Amt
 die Jägerschaft zur Erfüllung des Plansolls beiziehen.
-2 Das Amt ergreift weitere, für das Erreichen der Ziele der Jagdplanung nötige
+SRSZ 1.2.2024
 
+13
+
+2
+
+Das Amt ergreift weitere, für das Erreichen der Ziele der Jagdplanung nötige
 Massnahmen oder zeigt den dafür zuständigen Stellen den Handlungsbedarf auf
 und beantragt die notwendigen Massnahmen.
 
 V. Wildschaden
+
 A. Zuständigkeiten
 § 48
 
 Wildschadenausschuss
 
-1 Der Wildschadenausschuss ist ein Organ der Jagdkommission und setzt sich aus
+1
 
+Der Wildschadenausschuss ist ein Organ der Jagdkommission und setzt sich aus
 den folgenden Vertretern zusammen:
 a) dem Abteilungsleiter Jagd als Vorsitzender;
 b) einem Vertreter der Wildhut;
@@ -694,329 +824,462 @@ c) einem Vertreter des kantonalen Forstdienstes;
 d) einem Vertreter der Waldeigentümer;
 e) einem Vertreter der Landwirtschaft;
 f) einem Vertreter der Jägerschaft.
-12
-
-761.111
-2 Der
-
-Wildschadenausschuss entscheidet über Beiträge an Wildschadenverhütungsmassnahmen und Entschädigungen bei Wildschäden unter Vorbehalt der
-Zuständigkeiten der Wildhut.
-3 Der Wildschadenausschuss ist ausserdem zuständig für:
+2
+Der Wildschadenausschuss entscheidet über Beiträge an Wildschadenverhütungsmassnahmen und Entschädigungen bei Wildschäden unter Vorbehalt der Zuständigkeiten der Wildhut.
+3
+Der Wildschadenausschuss ist ausserdem zuständig für:
 a) die Budgetplanung für Schutzmittel und Beiträge an Wildschadenverhütungsmassnahmen;
 b) die Behandlung von Streitigkeiten über die Erstellung und Beseitigung von
 Verhütungsmassnahmen, wobei er eng mit den zuständigen Ämtern zusammenarbeitet und bei Bedarf Dritte beiziehen kann;
 c) die Behandlung von Nachschätzungsgesuchen, wozu er bei Bedarf Dritte beiziehen kann.
+
 B. Wildschadenverhütung
-§ 49
+§ 49 24
+1
 
 Grundsatz
 
-1 Die zuständigen kantonalen und kommunalen Behörden treffen im Rahmen ihrer
-
+Die zuständigen kantonalen und kommunalen Behörden treffen im Rahmen ihrer
 Zuständigkeiten die nötigen Massnahmen:
 a) zum Erhalt von lebensraumverträglichen Wildbeständen;
 b) zur Vermeidung oder Beseitigung von Störungen von Wildtieren;
 c) zur Erhaltung nachhaltig nutzbarer, wildgerechter Lebensräume.
-2 Eigentümer und Berechtigte haben zur Verhütung von Wildschäden zumutbare
-und rechtmässige Abwehr- und Selbsthilfemassnahmen zu treffen und die angeordneten Wildschadenverhütungsmassnahmen der zuständigen Behörden umzusetzen.
-3 Verhütungsmassnahmen sind zumutbar, wenn:
-a) die Kosten der betreffenden Massnahmen kleiner sind als die dadurch bewirkte Verringerung des möglichen Schadens oder
-b) Beiträge der öffentlichen Hand an Verhütungsmassnahmen geleistet werden.
+2
+Eigentümer und Berechtigte haben eigenständig zur Verhütung von Wildschäden
+zumutbare und rechtmässige Abwehr- und Selbsthilfemassnahmen zu treffen und
+die angeordneten Wildschadenverhütungsmassnahmen der zuständigen Behörden
+umzusetzen.
+3
+Abwehr- und Selbsthilfemassnahmen sind zumutbar, wenn:
+14
+
+761.111
+a) die Kosten der betreffenden Massnahmen signifikant kleiner sind als die
+dadurch bewirkte Verringerung des möglichen Schadens oder
+b) Beiträge von Dritten an Projekte oder Verhütungsmassnahmen geleistet werden.
 § 50
 
 Beratung und Unterstützung
 
-1 Das Amt berät die Land- und Waldwirtschaft über Massnahmen zur Verhütung
+1
 
+Das Amt berät die Land- und Waldwirtschaft über Massnahmen zur Verhütung
 von Wildschäden und kann bei Bedarf Sachverständige der zuständigen Ämter
 oder externe Fachleute beiziehen.
-2 Die Wildhut kann Schutzmittel an Waldbewirtschafter und Landwirte kostenlos
+2
+Die Wildhut kann Schutzmittel an Waldbewirtschafter und Landwirte kostenlos
 abgeben.
-3 Das Amt kann nach Rücksprache mit dem Wildschadenausschuss und im Rahmen der verfügbaren Mittel weitere Beiträge an Verhütungsmassnahmen leisten.
+3
+Das Amt kann nach Rücksprache mit dem Wildschadenausschuss und im Rahmen der verfügbaren Mittel weitere Beiträge an Verhütungsmassnahmen leisten.
 § 51
 
 Wildschadenverhütung im Wald
 a) Grundsatz
 
-1 Die natürliche Verjüngung mit standortgemässen Baumarten soll durch Wildtiere
+1
 
+Die natürliche Verjüngung mit standortgemässen Baumarten soll durch Wildtiere
 nicht gefährdet werden.
-2 Ist die natürliche Verjüngung gefährdet, ist ein Wald-Wild-Lebensraumkonzept
-
+2
+Ist die natürliche Verjüngung gefährdet, ist ein Wald-Wild-Lebensraumkonzept
 zu erstellen.
-
-SRSZ 1.2.2021
-
-13
-
-761.111
-3 Die Einwirkung durch Wildtiere ist tragbar, wenn:
-
+3
+Die Einwirkung durch Wildtiere ist tragbar, wenn:
 a) die natürliche Verjüngung mit standortgemässen Baumarten zur nachhaltigen
 Walderhaltung ohne besondere Schutzmassnahmen gewährleistet ist;
 b) das Bestockungsziel erreicht werden kann;
 c) regional auf mindestens 75% der Waldfläche die natürliche Verjüngung und
 der Aufwuchs mit standortgemässen Baumarten gewährleistet ist und das Bestockungsziel erreicht werden kann.
-§ 52
+§ 52 25
 
 b) Massnahmen
 
-1 Um den Einfluss der Wildtiere auf die Waldentwicklung beurteilen zu können,
+1
 
-haben die Waldbesitzer auf Anordnung des Amtes für Wald und Naturgefahren
-(AWN) Kontrollzäune im Wildschadenperimeter zu erstellen. Dabei berücksichtigen sie die mögliche natürliche Verjüngung innerhalb der Kontrollzäune.
-2 Fehlt der Aufwuchs im betreffenden Perimeter ausschliesslich wegen Einwirkungen von Wildtieren, sind Pflanzungen im Endabstand vorzunehmen und mit
+Um den Einfluss der Wildtiere auf die Waldentwicklung beurteilen zu können,
+haben die Waldbesitzer auf Anordnung des Amtes für Wald und Natur (AWN) Kontrollzäune im Wildschadenperimeter zu erstellen. Dabei berücksichtigen sie die
+mögliche natürliche Verjüngung innerhalb der Kontrollzäune.
+2
+Fehlt der Aufwuchs im betreffenden Perimeter ausschliesslich wegen Einwirkungen von Wildtieren, sind Pflanzungen im Endabstand vorzunehmen und mit
 Schutzeinrichtungen zu versehen. Massgebend für die Ausführung und die Entschädigung sind die Weisungen des AWN.
-3 Die Schutzeinrichtungen sind zu beseitigen, wenn der Jungwald nicht mehr gefährdet ist oder wenn sie mangels Unterhalt ihren Zweck nicht mehr erfüllen.
-§ 53 6
+3
+Die Schutzeinrichtungen sind zu beseitigen, wenn der Jungwald nicht mehr gefährdet ist oder wenn sie mangels Unterhalt ihren Zweck nicht mehr erfüllen.
+§ 53 26
 
 c) Beiträge
 
-1 Wildschadenverhütungsbeiträge werden an Massnahmen, die dem Schutz der
+1
 
+Wildschadenverhütungsbeiträge werden an Massnahmen, die dem Schutz der
 natürlichen und künstlichen Verjüngung von standortgerechten Baumarten dienen, ausgerichtet, wenn keine oder nur beschränkte Beiträge von Dritten fliessen.
-2 Die Beiträge bemessen sich in der Regel nach der Pauschalierungstabelle des
-AWN. Das zuständige Amt richtet diese im Rahmen der verfügbaren Mittel aus.
-3 Für Verhütungsmassnahmen, die das AWN anordnet und die im Rahmen von
+SRSZ 1.2.2024
+
+15
+
+2
+
+Die Beiträge bemessen sich in der Regel nach der Pauschalierungstabelle des
+AWN und werden im Rahmen der verfügbaren Mittel ausgerichtet.
+3
+Für Verhütungsmassnahmen, die das AWN anordnet und die im Rahmen von
 forstlich subventionierten Projekten zur Ausführung gelangen, werden keine Beiträge ausgerichtet.
-§ 54 7
+§ 54 27
 
 Wildschadenverhütung in der Landwirtschaft
 a) Grundsatz
 
 Die Bewirtschafter erstellen nach den Vorgaben des zuständigen Amtes und des
 Amtes für Landwirtschaft die notwendigen und zumutbaren Wildschadenverhütungsmassnahmen.
-§ 55
+§ 55 28
 
 b) Beiträge
 
-1 Beiträge für Schutzmassnahmen können ausgerichtet werden für:
+1
 
+Beiträge an Verhütungsmassnahmen können ausgerichtet werden für:
 a) Obst- und Beerenkulturen, Hecken (Neuanlagen);
 b) Gemüse ohne Konservengemüse, Kartoffeln und andere Kulturen mit hohem
 Deckungsbeitrag, wenn erste Wildschäden aufgetreten sind;
 c) besonders wildschadengefährdete Wiesen, in welchen wiederholt Schäden
 durch Rotwild verursacht worden sind;
 d) Reben an besonders wildschadengefährdeten Stellen;
-14
-
-761.111
 e) Mais, Konservengemüse, Getreide und andere Kulturen mit tiefem Deckungsbeitrag, sofern durch die Abwehrmassnahmen grosse Schäden verhindert und
-diese nicht in andere Gebiete verlagert werden.
-2 An Stelle von Beiträgen nach Abs. 1 Bst. c kann ein pauschaler Flächenbeitrag
+diese nicht in andere Gebiete verlagert werden;
+f) Nutztierhaltung, sofern die Massnahmen dem Schutz vor Grossraubtieren dienen.
+2
+An Stelle von Beiträgen nach Abs. 1 Bst. c kann ein pauschaler Flächenbeitrag
 ausgerichtet werden. Bei pauschalen Flächenbeiträgen entfällt der Anspruch auf
 die Vergütung von Schäden.
-3 Keine Beiträge werden geleistet für:
+3
+Keine Beiträge werden geleistet für:
 a) das Einzäunen von Liegenschaften zur Nutzung durch Nutz- und Haustiere
 sowie Geflügel;
 b) Massnahmen im Rahmen von Projekten, für die bereits anderweitige Beiträge
 geleistet werden;
-c) zumutbare Schutzmassnahmen gemäss § 49 Abs. 3;
+c) zumutbare Abwehr- und Selbsthilfemassnahmen gemäss § 49 Abs. 3;
 d) Abwehrmassnahmen an Ställen, Remisen und Wirtschaftsgebäuden;
 e) Schutzmassnahmen an Hausgärten;
 f) Umzäunungen von Vorweiden, Weiden oder Alpweiden;
 g) anderweitige Vorkehrungen, wenn der Abstand zwischen dem Waldrand und
 dem schützenswerten Objekt fünf Meter unterschreitet.
+§ 55a 29
+1
+
+Verhütung von Schäden durch Grossraubtiere
+
+Das Amt für Landwirtschaft (AfL) berät die Landwirtschaft über Massnahmen zur
+Verhütung von Schäden durch Grossraubtiere gemäss den Vorgaben der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom
+29. Februar 1988 (Jagdverordnung, JSV)30.
+16
+
+761.111
+2
+
+Es bestimmt die erforderlichen Massnahmen zum Herden- und Bienenschutz
+und kann dafür im Rahmen der verfügbaren Mittel Entschädigungen gemäss § 58
+JWG leisten.
+
 C. Ermittlung von Wildschäden
-§ 56
+§ 56 31
 
 Wildschaden
 
-1 Als Wildschaden gilt derjenige Schaden, den die im Bundesrecht bezeichneten
+1
 
+Als Wildschaden gilt derjenige Schaden, den die im Bundesrecht bezeichneten
 Tierarten an Wald, landwirtschaftlichen Kulturen und Nutztieren verursachen und
 dadurch dem Bewirtschafter ein Nutzungsausfall entsteht.
-2 Bagatellschäden sind Schäden unter einem Betrag von Fr. 150.-- und werden
+2
+Bagatellschäden sind Schäden unter einem Betrag von Fr. 150.-- und werden
 nicht entschädigt.
-3 Für Grossraubwild und geschützte Arten gelten die Regelungen gemäss Art. 9bis,
-Art. 10 und Art. 10ter der Verordnung über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel vom 29. Februar 1988 (Jagdverordnung, JSV)8.
+3
+Für Grossraubwild und geschützte Arten gelten die Regelungen gemäss der Jagdverordnung.
 § 57
 
 Meldung des Schadens
 
-1 Wer als Geschädigter einen Wildschaden feststellt und eine Entschädigung be-
+1
 
-ansprucht, hat dem zuständigen Schätzungsorgan gemäss § 58 nach Feststellung
+Wer als Geschädigter einen Wildschaden feststellt und eine Entschädigung beansprucht, hat dem zuständigen Schätzungsorgan gemäss § 58 nach Feststellung
 des Schadens unverzüglich Meldung zu erstatten.
-2 Der Geschädigte hat das Entschädigungsgesuch auf dem amtlichen Formular
+2
+Der Geschädigte hat das Entschädigungsgesuch auf dem amtlichen Formular
 auszufüllen und reicht dieses dem zuständigen Schätzungsorgan ein.
-3 Dem Entschädigungsgesuch sind alle Unterlagen beizulegen, die zum Nachweis
+3
+Dem Entschädigungsgesuch sind alle Unterlagen beizulegen, die zum Nachweis
 und zur Abklärung des Schadens von Bedeutung sind.
 § 58
 
 Schätzungsorgane
 
-1 Zuständig für die Behandlung von Schadenmeldungen und Entschädigungsge-
+1
 
-suchen sind:
+Zuständig für die Behandlung von Schadenmeldungen und Entschädigungsgesuchen sind:
 a) bei Schäden im Wald der Revierförster und die Wildhut;
 b) bei Schäden in der Landwirtschaft die Wildhut;
 c) bei Schäden in der Landwirtschaft an Spezialkulturen die Wildhut zusammen
 mit einem Sachverständigen des Amtes für Landwirtschaft.
-SRSZ 1.2.2021
-
-15
-
-761.111
-2 Kann über die Entschädigung keine Einigung erzielt werden oder liegt der Schaden
-über Fr. 3000.--, übergibt die Wildhut den Schadenfall dem Wildschadenauschuss.
-3 Der Wildschadenausschuss hat die Wildhut bei der Schätzung des Wildschadens
+2
+Kann über die Entschädigung keine Einigung erzielt werden oder liegt der Schaden über Fr. 3000.--, übergibt die Wildhut den Schadenfall dem Wildschadenauschuss.
+3
+Der Wildschadenausschuss hat die Wildhut bei der Schätzung des Wildschadens
 beizuziehen. Er kann bei Bedarf weitere Sachverständige beiziehen.
-
-§ 59
+§ 59 32
 
 Schätzung
 
-1 Für die Schätzung sind folgende Grundlagen anzuwenden:
+1
 
-a) die Wegleitung für die Schätzung von Kulturschäden des Schweizerischen
-Bauernverbandes;
-b) die Pauschalisierungstabelle und die Wegleitung des AWN.
-2 Sofern nötig, sind in den Waldverjüngungs- und Schadenperimetern die Schadenschätzungen betreffend Verbiss- und Fegeschäden nach vier Jahren zu überprüfen.
+Für die Schätzung sind folgende Grundlagen anzuwenden:
+a) in der Landwirtschaft: die Wegleitung für die Schätzung von Wildschäden des
+AfL und des AWN;
+b) im Wald: die Pauschalierungstabelle und die Wegleitung des AWN;
+c) für Schäden durch Grossraubwild: die Einschätztabellen der nationalen Zuchtverbände.
+SRSZ 1.2.2024
+
+17
+
+2
+
+Sofern nötig, sind in den Waldverjüngungs- und Schadenperimetern die Schadenschätzungen betreffend Verbiss- und Fegeschäden nach vier Jahren zu überprüfen.
 § 60
 
 Mitwirkungspflichten
 
-1 Der Geschädigte oder die ihn vertretende Person hat bei der Schätzung anwe-
+1
 
-send zu sein und an der Feststellung des Schadens mitzuwirken.
-2 Das zuständige Schätzungsorgan eröffnet dem Geschädigten das Schätzungsergebnis schriftlich und unter Beilage des Schätzungsprotokolls.
-3 Der Geschädigte trägt die eigenen Kosten für die Schätzung.
+Der Geschädigte oder die ihn vertretende Person hat bei der Schätzung anwesend
+zu sein und an der Feststellung des Schadens mitzuwirken.
+2
+Das zuständige Schätzungsorgan eröffnet dem Geschädigten das Schätzungsergebnis schriftlich und unter Beilage des Schätzungsprotokolls.
+3
+Der Geschädigte trägt die eigenen Kosten für die Schätzung.
 § 61
 
 Nachschätzung
 
-1 Ist der Geschädigte mit dem Schätzungsergebnis nicht einverstanden, kann er
+1
 
+Ist der Geschädigte mit dem Schätzungsergebnis nicht einverstanden, kann er
 innert 20 Tagen nach Erhalt des Entscheids beim Wildschadenausschuss eine
 Nachschätzung verlangen. Er hat seine Entschädigungsforderung zu begründen.
-2 Die Nachschätzung wird vom Wildschadenausschuss durchgeführt. Alle an der
+2
+Die Nachschätzung wird vom Wildschadenausschuss durchgeführt. Alle an der
 vorgängigen Schätzung anwesenden Parteien haben teilzunehmen.
-3 Der Wildschadenausschuss sowie der Geschädigte können neutrale Schätzer zuziehen.
+3
+Der Wildschadenausschuss sowie der Geschädigte können neutrale Schätzer zuziehen.
 § 62
 
 Nachschätzungsentscheid
 
-1 Der
+1
 
-Wildschadenausschuss eröffnet dem Geschädigten seinen Entscheid in
-Form einer Verfügung und unter Beilage des Protokolls der Nachschätzung.
-2 Er setzt die beteiligten Amtsstellen über seinen Entscheid in Kenntnis.
-3 Wird das Schätzungsergebnis des zuständigen Schätzungsorgans bestätigt oder
+Der Wildschadenausschuss eröffnet dem Geschädigten seinen Entscheid in Form
+einer Verfügung und unter Beilage des Protokolls der Nachschätzung.
+2
+Er setzt die beteiligten Amtsstellen über seinen Entscheid in Kenntnis.
+3
+Wird das Schätzungsergebnis des zuständigen Schätzungsorgans bestätigt oder
 gekürzt, trägt der Geschädigte die Kosten für die gesamte Nachschätzung.
+
 D. Wildschadenentschädigung
-§ 63
+§ 63 33
+1
 
 Grundsätze
 
-1 Wildschadenentschädigungen werden nur für direkte Wildschäden ausgerichtet.
-
+Wildschadenentschädigungen werden nur für direkte Wildschäden ausgerichtet.
 Indirekte Kosten wie Umtriebe, Arbeitsaufwand und dergleichen werden in der
 Regel nicht vergütet.
-16
-
-761.111
-2 Die Vergütung entfällt ganz oder teilweise, wenn der Schaden darauf zurückzu-
-
-führen ist, dass der Geschädigte:
+2
+Die Vergütung entfällt ganz oder teilweise, wenn der Schaden darauf zurückzuführen ist, dass der Geschädigte:
 a) den Schaden nicht unverzüglich nach dessen Feststellung dem zuständigen
 Schätzungsorgan gemeldet hat;
-b) die Einleitung und Durchführung des Schätzungsverfahrens grundlos verzögert und dadurch Massnahmen durch das zuständige Amt oder die Schätzung
-erschwert hat;
+b) die Einleitung und Durchführung des Schätzungsverfahrens grundlos verzögert
+und dadurch Massnahmen durch das zuständige Amt oder die Schätzung erschwert hat;
 c) Wildschadenverhütungsmassnahmen, für welche er Beiträge erhalten hat,
 trotz einer vorhersehbaren Gefährdung des geschädigten Objekts nicht durchgeführt, diese nicht ordnungsgemäss kontrolliert oder unterhalten hat;
+18
+
+761.111
 d) Wildschadenverhütungsmassnahmen nicht zugelassen hat, obwohl deren Duldung zumutbar gewesen wäre;
 e) den Unterhalt üblicher Einrichtungen zur Haltung und zum Schutz von Nutztieren oder deren Obhut vernachlässigt hat;
 f) nicht standortgerechte Baumarten angepflanzt und nicht geschützt hat.
-3 Keine Vergütungen werden für Schäden ausgerichtet:
+3
+Keine Vergütungen werden für Schäden ausgerichtet:
 a) die durch Unterlassung von zumutbaren oder angeordneten Schutzmassnahmen eingetreten sind;
 b) die in Waldungen mit Weidgang, in Baumschulen sowie in Waldungen des
 Kantons, der Bezirke und Gemeinden verursacht wurden;
 c) die durch Tiere, gegen welche Selbsthilfemassnahmen gemäss § 44 JWG ergriffen werden können, verursacht wurden;
-d) die durch andere als in Art. 7 Abs. 1 JSG genannte geschützte Tiere verursacht wurden;
+d) die durch andere als in Art. 7 Abs. 1 JSG genannte geschützte Tiere verursacht
+wurden;
 e) die auf nicht landwirtschaftlichen Nutzflächen, Weiden, Alpweiden, Streuriedern und Hecken entstanden sind;
-f) die versichert werden können oder anderweitig vergütet werden.
+f) die versichert werden können oder anderweitig vergütet werden;
+g) wenn der zumutbare Herdenschutz nicht umgesetzt wurde.
 § 64
 
 Wildschadenentschädigung im Wald
 
-1 Müssen Pflanzungen auf zu verjüngenden Flächen wegen wildtierbedingten Ein-
+1
 
-flusses vorgenommen werden (Baumartenentmischung), sind diese in der Regel
+Müssen Pflanzungen auf zu verjüngenden Flächen wegen wildtierbedingten Einflusses vorgenommen werden (Baumartenentmischung), sind diese in der Regel
 gemäss Pauschalisierungstabelle und Wegleitung des AWN zu entschädigen.
-2 Durch jagdbare Wildtiere verursachter Verbiss-, Fege- und Schälschaden an
+2
+Durch jagdbare Wildtiere verursachter Verbiss-, Fege- und Schälschaden an
 Waldbeständen wird gemäss Pauschalisierungstabelle des AWN durch das Amt
 entschädigt.
-§ 65
+§ 65 34
 
 Wildschadenentschädigung in der Landwirtschaft
 
-1 Der durch jagdbare Wildtiere verursachte Frass-, Tritt-, Kot-, Fege- und Schlag-
+1
 
-schaden an Kulturen, Kulturland, Heuwiesen und Wiesen sowie Schäden an Nutztieren wird durch das Amt entschädigt.
-2 Die Höhe der Entschädigung richtet sich nach der Wegleitung für die Schätzung
-von Kulturschäden des Schweizerischen Bauernverbands sowie bei Nutztieren
-nach den aktuellen Richtwerten bzw. Marktpreisen der Bauernvereinigung des
-Kantons Schwyz.
+Der durch jagdbare Wildtiere verursachte Frass-, Tritt-, Kot-, Fege- und Schlagschaden an Kulturen, Kulturland, Heuwiesen und Wiesen sowie Schäden an Nutztieren wird durch das Amt entschädigt.
+2
+Die Höhe der Entschädigung richtet sich nach den einschlägigen Wegleitungen
+gemäss § 59 Abs. 1.
 
-SRSZ 1.2.2021
-
-17
-
-761.111
 VI. Schlussbestimmungen
-§ 66
+§ 66 35
 
 Übergangsbestimmung
 
-1 Für Jagdhunde, welche nach dem 31. Dezember 2012 geboren wurden und für
+1
 
+Für Jagdhunde, welche nach dem 31. Dezember 2012 geboren wurden und für
 die Baujagd, das Apportieren von Wasserwild oder die Jagd auf Schwarzwild eingesetzt werden, muss eine Prüfung gemäss Art. 2 Abs. 2bis Bst b JSV vorgewiesen
 werden.
-2 Hunde, die gemäss § 33 Abs. 3 eingesetzt werden, benötigen eine Prüfung,
-sofern sie nach dem 1. Januar 2019 geboren sind.
+2
+Hunde, die vor dem 1. Januar 2019 geboren wurden, sind von der Pflicht über
+den Lautnachweis gemäss § 33 Abs. 2 Bst. b JWG befreit.
+SRSZ 1.2.2024
+
+19
+
+3
+
+Jagdhunde, die vor dem 1. Januar 2024 geboren wurden, sind von der Pflicht
+der Gehorsam- und Ablegeprüfung sowie der Hasenprüfung befreit.
+4
+Hunde im Schweisshundepikettdienst, die vor dem 1. Januar 2024 geboren wurden, sind von den zusätzlichen Anforderungen gemäss § 34a befreit.
 § 67
 
 Änderung von Erlassen
 
-Die Vollzugsverordnung zum Kantonalen Waldgesetz vom 18. Dezember 20019
+Die Vollzugsverordnung zum Kantonalen Waldgesetz vom 18. Dezember 200136
 wird wie folgt geändert:
+
 § 8 Abs. 2 Bst. e
-e) zur Nachsuche durch Nachsucheführer des Nachsuchepikettdienstes, zur
-Bergung von erlegtem Wild sowie zur Ausübung der Jagd im Rahmen der jährlichen Jagdvorschriften (Zufahrt zu definierten Jagdausgangspunkten);
+e) zur Nachsuche durch Nachsucheführer des Nachsuchepikettdienstes, zur Bergung von erlegtem Wild sowie zur Ausübung der Jagd im Rahmen der jährlichen Jagdvorschriften (Zufahrt zu definierten Jagdausgangspunkten);
 § 68
 
 Aufhebung von Erlassen
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
-a) Reglement über die Jägerprüfung vom 10. Dezember 199110;
-b) Wildschadenreglement vom 12. März 199111.
+a) Reglement über die Jägerprüfung vom 10. Dezember 1991 37;
+b) Wildschadenreglement vom 12. März 199138.
 § 69
 
 Publikation, Inkrafttreten
 
-1 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
+1
 
+Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
 Gesetzsammlung aufgenommen.
-2 Sie tritt am 1. Mai 2018 in Kraft12.
+2
+Sie tritt am 1. Mai 2018 in Kraft39.
 
-1 GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der
+1
 
-Reorganisation des Umweltdepartements, GS 26-7k) und vom 10. November 2020 (GS 26-27).
-2 Überschrift und Abs. 1 in der Fassung vom 10. November 2020.
-3 SR 741.01.
-4 SR 514.54.
-5 SR 922.0.
-6 Abs. 2 in der Fassung vom 3. Juni 2020.
-7 Fassung vom 3. Juni 2020.
-8 SR 922.01.
-9 SRSZ 313.111.
-10 GS 18-156.
-11 GS 18-120.
-12 Abl
+GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der
+Reorganisation des Umweltdepartements, GS 26-7k), vom 10. November 2020 (GS 26-27) und
+vom 28. November 2023 (GS 27-23).
+2
+Überschrift und Abs. 1 in der Fassung vom 10. November 2020.
+3
+Abs. 1 Bst. f in der Fassung vom und Bst. h neu eingefügt am 28. November 2023, bisherige
+Bst. f und g werden zu Bst. g und h.
+4
+Bst. b in der Fassung vom 28. November 2023.
+5
+Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 28. November 2023.
+6
+SRSZ 173.111.
+7
+SR 741.01.
+8
+SR 514.54.
+9
+Überschrift und Abs. 2 in der Fassung vom 28. November 2023.
+10
+Neu eingefügt am 28. November 2023.
+11
+Bst. b bis d in der Fassung vom und Bst. e aufgehoben am 28. November 2023, bisherige Bst.
+f bis j werden zu Bst. e bis i.
+12
+Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 28. November 2023.
+13
+Neu eingefügt am 28. November 2023.
+14
+Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 28. November 2023.
+15
+Überschrift, Abs. 1 bis 3 in der Fassung vom 28. November 2023.
+16
+Neu eingefügt am 28. November 2023.
+20
 
-2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom
-10. November 2020 am 1. Januar 2021 (Abl 2020 2850) in Kraft getreten.
+761.111
+17
 
+Abs. 1 in der Fassung vom 28. November 2023.
+Neu eingefügt am 28. November 2023.
+19
+Abs. 1 in der Fassung vom 28. November 2023.
+20
+Abs. 2 in der Fassung vom 28. November 2023.
+21
+SR 922.0.
+22
+Abs. 3 neu eingefügt am 28. November 2023.
+23
+Aufgehoben am 28. November 2023.
+24
+Abs. 2 und 3 in der Fassung vom 28. November 2023.
+25
+Abs. 1 in der Fassung vom 28. November 2023.
+26
+Abs. 2 in der Fassung vom 28. November 2023.
+27
+Fassung vom 3. Juni 2020.
+28
+Abs. 1 Einleitungssatz und Abs. 3 Bst. c in der Fassung vom, Abs. 1 Bst. f neu eingefügt am 28.
+November 2023.
+29
+Neu eingefügt am 28. November 2023.
+30
+SR 922.01.
+31
+Abs. 3 in der Fassung vom 28. November 2023.
+32
+Abs. 1 in der Fassung vom 28. November 2023.
+33
+Abs. 3 Bst. g neu eingefügt am 28. November 2023.
+34
+Abs. 2 in der Fassung vom 28. November 2023.
+35
+Abs. 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 28. November 2023.
+36
+SRSZ 313.111.
+37
+GS 18-156.
+38
+GS 18-120.
+39
+Abl 2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 10.
+November 2020 am 1. Januar 2021 (Abl 2020 2850) und vom 28. November 2023 am 1. Januar
+2024 (Abl 2023 2839) in Kraft getreten.
 18
+
+SRSZ 1.2.2024
+
+21
