@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227084/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Vergütungs-, Ausgleichs- und Verzugszinsen
 (Zinsverordnung)
-Vom 6. November 2013 (Stand 1. Januar 2023)
+Vom 6. November 2013 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 223a Abs. 4 und 224a Abs. 4 des Steuergesetzes (StG) vom
@@ -72,6 +72,7 @@ Beschluss
 21.10.2020
 03.11.2021
 26.10.2022
+01.11.2023
 
 Inkrafttreten
 01.01.2015
@@ -83,8 +84,10 @@ Inkrafttreten
 01.01.2021
 01.01.2022
 01.01.2023
+01.01.2024
 
 Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -105,6 +108,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2014/6-15
@@ -116,6 +120,7 @@ AGS Fundstelle
 2020/15-15
 2021/18-17
 2022/18-12
+2023/10-16
 
 3
 
@@ -123,6 +128,7 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -145,6 +151,7 @@ Beschluss
 21.10.2020
 03.11.2021
 26.10.2022
+01.11.2023
 
 Inkrafttreten
 01.01.2015
@@ -156,8 +163,10 @@ Inkrafttreten
 01.01.2021
 01.01.2022
 01.01.2023
+01.01.2024
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -178,10 +187,11 @@ AGS Fundstelle
 2020/15-15
 2021/18-17
 2022/18-12
+2023/10-16
 
 651.313
 
-Anhang 1) (Stand 1. Januar 2023)
+Anhang 1) (Stand 1. Januar 2024)
 
 1)
 
@@ -270,6 +280,14 @@ Verzugszins
 0,3 %
 
 0,3 %
+
+5%
+
+2024
+
+0,75 %
+
+0,75 %
 
 5%
 
