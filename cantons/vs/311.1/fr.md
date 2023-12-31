@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208272/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 d'application du code pénal
 (LACP)
-du 12.05.2016 (état 01.09.2021)
+du 12.05.2016 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 vu les articles 333, 335, 372 et suivants, 381 et suivants et 391 du code pénal suisse (CP);
@@ -22,7 +22,7 @@ vu les articles 31 alinéa 1 lettre a, 32 alinéa 1 et 42 alinéas 1 et 2 de la
 Constitution cantonale;
 vu les articles 40 et 43 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
 sur la proposition du Conseil d'Etat,
-ordonne: 1)
+ordonne:1)
 
 1 Dispositions générales
 Art. 1
@@ -50,10 +50,9 @@ dispositions traitant de l'exécution des peines et mesures.
 
 Elle énonce les dispositions de droit pénal cantonal et communal.
 
-1)
-
 Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
 * Tableaux des modifications à la fin du document
+1)
 
 1
 
@@ -62,8 +61,9 @@ Art. 2
 
 Droit complémentaire
 
-Le Conseil d'Etat édicte, par voie d'ordonnance, le droit complémentaire
-en matière d'exécution des jugements pénaux conformément aux délégations de compétence prévues par la présente loi.
+Le Conseil d'Etat édicte, par voie d'ordonnance, le droit complémentaire en
+matière d'exécution des jugements pénaux conformément aux délégations
+de compétence prévues par la présente loi.
 1
 
 Il édicte les dispositions d'exécution des ordonnances du Conseil fédéral
@@ -88,15 +88,12 @@ a)
 
 b)
 c)
-
 d)
-
 e)
 
 le code de procédure pénale suisse (CPP), la loi fédérale régissant la
 condition pénale des mineurs (DPMin), la loi fédérale sur la procédure
-pénale applicable aux mineurs (PPMin), la loi fédérale sur l'entraide
-internationale en matière pénale (EIMP) et la Convention sur le transfèrement des personnes condamnées;
+pénale applicable aux mineurs (PPMin), la loi fédérale sur l'entraide internationale en matière pénale (EIMP) et la Convention sur le transfèrement des personnes condamnées;
 la loi d'application du code de procédure pénale suisse (LACPP);
 la loi d'application de la loi fédérale régissant la condition pénale des
 mineurs (LADPMin) et la loi d'application de la loi fédérale sur la procédure pénale applicable aux mineurs (LAPPMin);
@@ -109,16 +106,15 @@ Art. 5
 
 Affaires judiciaires et administratives
 
-L'exécution des jugements pénaux est confiée soit aux autorités judiciaires, respectivement au ministère public (chapitre 2.1), soit aux autorités
-administratives (chapitre 2.2).
+L'exécution des jugements pénaux est confiée soit aux autorités judiciaires,
+respectivement au ministère public (chapitre 2.1), soit aux autorités administratives (chapitre 2.2).
 1
 
 2
 
 311.1
-Le département dont relève la sécurité est compétent pour rendre les décisions postérieures à un jugement pénal exécutoire que ni le droit fédéral
-ni la présente loi et ses dispositions d'exécution n'attribuent à une autorité
-judiciaire ou à une autre autorité administrative.
+Le département dont relève la sécurité est compétent pour rendre les décisions postérieures à un jugement pénal exécutoire que ni le droit fédéral ni
+la présente loi et ses dispositions d'exécution n'attribuent à une autorité judiciaire ou à une autre autorité administrative.
 2
 
 2.1 Autorités judiciaires et ministère public
@@ -127,20 +123,20 @@ Art. 6
 Juge du jugement - Juge de la révision
 
 Les décisions postérieures à un jugement pénal exécutoire réservées par
-le droit fédéral à l'autorité de jugement relèvent de cette autorité ou, s'il
-s'agit d'un collège, de son président.
+le droit fédéral à l'autorité de jugement relèvent de cette autorité ou, s'il s'agit
+d'un collège, de son président.
 1
 
-Le prononcé ultérieur de l'internement en lieu et place de la peine priva tive de liberté relève du Tribunal cantonal en tant qu'autorité compétente
-pour la révision.
+Le prononcé ultérieur de l'internement en lieu et place de la peine privative
+de liberté relève du Tribunal cantonal en tant qu'autorité compétente pour la
+révision.
 2
 
 Art. 7
 
 Juge de la nouvelle infraction
 
-Si une mesure urgente doit être prise à l'égard d'un condamné en exécution de peine ou de mesure par l'autorité ayant à connaître d'une nouvelle
-infraction, celle-ci, ou son président s'il s'agit d'un collège, statue à titre provisoire.
+Si une mesure urgente doit être prise à l'égard d'un condamné en exécution de peine ou de mesure par l'autorité ayant à connaître d'une nouvelle infraction, celle-ci, ou son président s'il s'agit d'un collège, statue à titre provisoire.
 1
 
 Art. 8
@@ -159,8 +155,11 @@ Art. 9
 Juge ou tribunal de l'application des peines et mesures
 a) Compétence générale
 
-Sous réserve des compétences que le droit fédéral attribue expressément, au juge du jugement, au juge de la révision, au juge de la nouvelle infraction ou au ministère public, le juge de l'application des peines et mesures statue chaque fois que le droit pénal fédéral réserve la compétence
-du juge pour une décision postérieure à l'entrée en force du jugement pénal.
+Sous réserve des compétences que le droit fédéral attribue expressément,
+au juge du jugement, au juge de la révision, au juge de la nouvelle infraction
+ou au ministère public, le juge de l'application des peines et mesures statue
+chaque fois que le droit pénal fédéral réserve la compétence du juge pour
+une décision postérieure à l'entrée en force du jugement pénal.
 1
 
 3
@@ -170,40 +169,35 @@ Art. 10
 
 b) Compétences spéciales
 
-De plus, et sous les mêmes réserves qu'à l'article 9, il exerce les attribu tions suivantes:
+De plus, et sous les mêmes réserves qu'à l'article 9, il exerce les attributions suivantes:
 1
 
 a)
 b)
-
 c)
-
 d)
-
 e)
 f)
 
 rendre toutes les décisions relatives à la levée d'une mesure institutionnelle ou ambulatoire;
-rendre toutes les décisions relatives à la libération conditionnelle
-d'une mesure thérapeutique institutionnelle ou d'un internement, ainsi
-que prononcer une assistance de probation ou une règle de conduite;
+rendre toutes les décisions relatives à la libération conditionnelle d'une
+mesure thérapeutique institutionnelle ou d'un internement, ainsi que
+prononcer une assistance de probation ou une règle de conduite;
 examiner si les conditions d'un traitement thérapeutique institutionnel
 sont réunies par le condamné à l'internement avant ou pendant son
 exécution et saisir, le cas échéant, le juge du jugement;
-rendre toutes les décisions relatives à la libération conditionnelle
-d'une peine privative de liberté, ainsi que prononcer une assistance
-de probation ou une règle de conduite;
+rendre toutes les décisions relatives à la libération conditionnelle d'une
+peine privative de liberté, ainsi que prononcer une assistance de probation ou une règle de conduite;
 rendre toutes les décisions relatives à l'exécution d'une interdiction
 d'activité, de contact ou de périmètre;
-prolonger, lever ou modifier une règle de conduite ou une mesure
-d'assistance de probation.
+prolonger, lever ou modifier une règle de conduite ou une mesure d'assistance de probation.
 
 Art. 11
 
 c) Compétences du juge unique ou du tribunal
 
-Dans la règle, le juge de l'application des peines et mesures statue
-comme juge unique.
+Dans la règle, le juge de l'application des peines et mesures statue comme
+juge unique.
 1
 
 Dans des cas particuliers, il peut déférer la cause au tribunal de l'application des peines et mesures.
@@ -233,8 +227,8 @@ la commission de dangerosité;
 311.1
 e)
 
-les autorités compétentes selon la législation spéciale pour rendre
-des prononcés pénaux administratifs.
+les autorités compétentes selon la législation spéciale pour rendre des
+prononcés pénaux administratifs.
 
 Demeurent réservées les dispositions de la présente loi et la législation
 spéciale attribuant une compétence particulière à une autre autorité.
@@ -248,19 +242,16 @@ Le département est compétent pour:
 a)
 
 b)
-
 c)
-
 d)
 2
 
 Département
 
-différer à la demande du condamné, pour des motifs sérieux et à
-brève échéance, une fois au plus sauf circonstance exceptionnelle, la
-date fixée pour subir la peine ou la mesure prononcée contre lui, si ce
-délai, assorti au besoin de conditions, paraît compatible avec l'ordre
-public;
+différer à la demande du condamné, pour des motifs sérieux et à brève
+échéance, une fois au plus sauf circonstance exceptionnelle, la date
+fixée pour subir la peine ou la mesure prononcée contre lui, si ce délai,
+assorti au besoin de conditions, paraît compatible avec l'ordre public;
 accorder des facilités pour le paiement de la créance compensatrice
 en cas de nécessité et si cette mesure est de nature à favoriser la réinsertion sociale du condamné;
 fixer la participation du condamné aux frais d'exécution de la peine ou
@@ -293,31 +284,32 @@ la LAPPMin traitant des établissements de détention avant jugement et des
 établissements pour mineurs gérés par le service.
 2
 
-5
-
-311.1
 Art. 15
 1
+
+b) Compétences
 
 Le service est:
 
 a)
+
+l'autorité d'exécution au sens du CP;
+5
+
+311.1
 b)
 2
 
-b) Compétences
-
-l'autorité d'exécution au sens du CP;
 l'autorité compétente au sens du CP lorsque celle-ci n'est pas désignée par une disposition spéciale de la présente loi.
 
 Il assure la direction administrative du réseau probation (art. 16, 57, 58).
 
 Les décisions sont rendues par le chef de service. Sauf disposition légale
-contraire, il peut déléguer ses compétences au chef de l'office ou à un res ponsable d'établissement qui agissent en son nom.
+contraire, il peut déléguer ses compétences au chef de l'office ou à un responsable d'établissement qui agissent en son nom.
 3
 
-Le chef de service arrête dans une directive les compétences déléguées
-à ses représentants.
+Le chef de service arrête dans une directive les compétences déléguées à
+ses représentants.
 4
 
 Il peut confier à des entités publiques ou privées des tâches relatives à
@@ -340,10 +332,10 @@ a)
 
 b)
 
-des partenaires de droit public, notamment la Fondation Addiction Valais, les offices régionaux de placement, l'Hôpital du Valais, les
-centres médico-sociaux régionaux, les autorités de protection de
-l'adulte, les services de l'administration cantonale susceptibles de
-contribuer à la réinsertion des condamnés ainsi que les polices cantonale et municipales;
+des partenaires de droit public, notamment la Fondation Addiction Valais, les offices régionaux de placement, l'Hôpital du Valais, les centres
+médico-sociaux régionaux, les autorités de protection de l'adulte, les
+services de l'administration cantonale susceptibles de contribuer à la
+réinsertion des condamnés ainsi que les polices cantonale et municipales;
 des partenaires de droit privé disposés à soutenir la réinsertion des
 condamnés selon les modalités fixées dans un mandat de prestations.
 
@@ -351,27 +343,27 @@ Les autorités de protection de l'adulte et les partenaires de droit privé ont
 droit à une rémunération arrêtée par mandat de prestations.
 3
 
-Le service prépare les mandats de prestations, organise et coordonne
-l'activité des partenaires du réseau, et rémunère leurs prestations.
+Le service prépare les mandats de prestations, organise et coordonne l'activité des partenaires du réseau, et rémunère leurs prestations.
 4
 
-6
-
-311.1
 Art. 17
 1
-
-b) Missions
 
 L'autorité de probation:
 
 a)
 b)
-c)
-d)
+6
+
+b) Missions
 
 fournit l'assistance de probation au sens du CP;
 assure le suivi des règles de conduite;
+
+311.1
+c)
+d)
+
 fait rapport à l'autorité d'exécution en cas d'insoumission;
 fournit l'assistance sociale facultative au sens du CP.
 
@@ -380,7 +372,8 @@ Art. 18
 Commission pour l'examen de la dangerosité
 a) Statut et composition
 
-La commission pour l'examen de la dangerosité est une commission administrative interdisciplinaire, nommée par le Conseil d'Etat pour une période administrative. Elle peut siéger en sous-commissions.
+La commission pour l'examen de la dangerosité est une commission administrative interdisciplinaire, nommée par le Conseil d'Etat pour une période
+administrative. Elle peut siéger en sous-commissions.
 1
 
 2
@@ -399,8 +392,8 @@ d'un représentant du ministère public;
 d'un juge de l'application des peines et mesures;
 d'un représentant du service;
 d'un avocat inscrit au registre cantonal;
-d'un médecin spécialiste en psychiatrie et psychothérapie disposant
-de connaissances en médecine forensique.
+d'un médecin spécialiste en psychiatrie et psychothérapie disposant de
+connaissances en médecine forensique.
 
 En présence d'un condamné dangereux au sens de l'article 75a alinéas 1
 et 3 CP, le médecin membre de la commission pour l'examen de la dangerosité peut contacter le médecin traitant.
@@ -422,21 +415,20 @@ La commission se prononce sur la dangerosité du condamné pour la collectivité
 sa situation, à sa personnalité, à ses antécédents et à son état mental.
 1
 
-Le juge de l'application des peines et mesures ou le service peut soumettre d'autres condamnés à l'examen de la commission.
+Le juge de l'application des peines et mesures ou le service peut soumettre
+d'autres condamnés à l'examen de la commission.
 2
 
-7
-
-311.1
 Art. 20
 
 Autorités pénales administratives
 
-Les autorités administratives compétentes en première instance pour la
-répression des contraventions veillent à l'exécution des prononcés pénaux
-administratifs.
+Les autorités administratives compétentes en première instance pour la répression des contraventions veillent à l'exécution des prononcés pénaux administratifs.
 1
 
+7
+
+311.1
 Art. 21
 
 Autres autorités
@@ -476,8 +468,7 @@ b)
 c)
 
 le service cantonal de l'action sociale;
-l'autorité de protection de l'enfant et de l'adulte, dans les cas où le
-service cantonal de l'action sociale n'est pas saisi du cas;
+l'autorité de protection de l'enfant et de l'adulte, dans les cas où le service cantonal de l'action sociale n'est pas saisi du cas;
 le conseil municipal, si la commune verse une allocation d'assistance.
 
 Art. 24
@@ -489,17 +480,29 @@ pour recevoir, à des fins statistiques, les annonces en matière d'interruption
 de grossesse.
 1
 
+Art. 24a
+
+e) Préposé à la protection des données et à la transparence
+
+Dans le domaine de la protection des données personnelles, lorsque l’autorité compétente pour le traitement est cantonale, le préposé cantonal à la
+protection des données et à la transparence (préposé cantonal) est compétent en lieu et place du préposé fédéral.
+1
+
 8
 
 311.1
+Une vérification au sens de l’article 349g CP ne peut être effectuée qu’à
+l’encontre d’une autorité assujettie à la surveillance du préposé cantonal.
+2
+
 2.3 Procédures
 Art. 25
 
 Affaires judiciaires
 
 L'autorité judiciaire et le ministère public appliquent les dispositions du
-CPP traitant de la procédure en cas de décisions judiciaires ultérieures indépendantes lorsque, en matière d'exécution des peines et mesures (art. 6
-à 9), le droit fédéral réserve la compétence du juge.
+CPP traitant de la procédure en cas de décisions judiciaires ultérieures indépendantes lorsque, en matière d'exécution des peines et mesures (art. 6 à
+9), le droit fédéral réserve la compétence du juge.
 1
 
 Le juge ou le tribunal de l'application des peines et mesures statuant en
@@ -534,8 +537,7 @@ b)
 le refus de différer la date d'exécution de la peine ou de la mesure;
 une sanction disciplinaire.
 
-Sauf dispositions contraires, les décisions de première instance des autorités administratives sont susceptibles d'un recours de droit administratif
-auprès d'un juge du Tribunal cantonal.
+Sauf dispositions contraires, les décisions de première instance des autorités administratives sont susceptibles d'un recours de droit administratif auprès d'un juge du Tribunal cantonal.
 3
 
 Art. 27
@@ -543,15 +545,15 @@ Art. 27
 Instruction dans les affaires judiciaires et administratives
 a) Obligation de renseigner
 
-Les autorités administratives chargées de l'exécution des peines et mesures se prêtent mutuellement assistance et se communiquent tous les
-renseignements nécessaires à l'accomplissement de leurs missions.
+Les autorités administratives chargées de l'exécution des peines et mesures se prêtent mutuellement assistance et se communiquent tous les renseignements nécessaires à l'accomplissement de leurs missions.
 1
 
 9
 
 311.1
 Les autorités judiciaires, le ministère public, la police cantonale et les polices municipales, ainsi que les services de l'administration cantonale et des
-administrations communales fournissent aux autorités administratives et judiciaires chargées de l'exécution des peines et mesures les renseignements nécessaires à l'accomplissement de leurs missions.
+administrations communales fournissent aux autorités administratives et judiciaires chargées de l'exécution des peines et mesures les renseignements
+nécessaires à l'accomplissement de leurs missions.
 2
 
 Les partenaires de droit public du réseau probation sont astreints à la
@@ -566,9 +568,9 @@ Art. 28
 
 b) Devoir de signalement
 
-Le médecin psychiatre et le psychologue en charge d'un condamné dont
-le caractère dangereux est présumé (art. 75a al. 1 let. a et al. 3 CP) et qui
-est astreint:
+Le médecin psychiatre et le psychologue en charge d'un condamné dont le
+caractère dangereux est présumé (art. 75a al. 1 let. a et al. 3 CP) et qui est
+astreint:
 1
 
 a)
@@ -586,10 +588,10 @@ f)
 à une règle de conduite à caractère médical ou psychothérapeutique
 (art. 94 CP),
 
-sont tenus d'informer par écrit le médecin psychiatre membre de la commission de dangerosité (art. 18 al. 2 let. f) sur les faits pertinents qui
-peuvent avoir une influence, du point de vue de la sécurité publique, sur les
-mesures en cours, sur les allégements dans l'exécution (art. 75a al. 2 CP)
-ou, d'une manière générale, sur l'appréciation de la dangerosité de la personne suivie.
+sont tenus d'informer par écrit le médecin psychiatre membre de la commission de dangerosité (art. 18 al. 2 let. f) sur les faits pertinents qui peuvent
+avoir une influence, du point de vue de la sécurité publique, sur les mesures
+en cours, sur les allégements dans l'exécution (art. 75a al. 2 CP) ou, d'une
+manière générale, sur l'appréciation de la dangerosité de la personne suivie.
 Ils apprécient de cas en cas si l'état de fait dont ils ont connaissance
 constitue un fait pertinent au sens de l'ordonnance, sans pour autant transmettre un diagnostic ni se prononcer sur un risque de récidive.
 2
@@ -603,13 +605,15 @@ prendre les mesures super-provisionnelles et provisionnelles nécessaires. *
 10
 
 311.1
-Lorsque le service ne peut déterminer de manière catégorique si le détenu signalé représente un danger pour la sécurité publique, il convoque
-sans délai la commission de dangerosité et la renseigne sur le fait pertinent
-signalé, à charge pour celle-ci d’évaluer la situation du condamné dangereux et de faire rapport au service. *
+Lorsque le service ne peut déterminer de manière catégorique si le détenu
+signalé représente un danger pour la sécurité publique, il convoque sans délai la commission de dangerosité et la renseigne sur le fait pertinent signalé,
+à charge pour celle-ci d’évaluer la situation du condamné dangereux et de
+faire rapport au service. *
 4
 
-L'autorité administrative ou judiciaire compétente en matière d'exécution
-de la sanction informe le médecin psychiatre ou le psychologue sur le sta tut du condamné à l'égard duquel il a un devoir de signalement.
+L'autorité administrative ou judiciaire compétente en matière d'exécution de
+la sanction informe le médecin psychiatre ou le psychologue sur le statut du
+condamné à l'égard duquel il a un devoir de signalement.
 5
 
 Le Conseil d'Etat arrête dans une ordonnance les faits pertinents à signaler, la Société Médicale du Valais et l'Hôpital du Valais entendus.
@@ -620,8 +624,9 @@ Art. 29
 Droit de grâce
 a) Mémoire-demande
 
-La demande de grâce doit être présentée sous la forme d'un mémoire signé par le condamné ou par son représentant autorisé. Le mémoire doit
-être adressé au Conseil d'Etat au plus tard 40 jours avant le début des ses sions du Grand Conseil réservées à l'examen des demandes de grâce.
+La demande de grâce doit être présentée sous la forme d'un mémoire signé par le condamné ou par son représentant autorisé. Le mémoire doit être
+adressé au Conseil d'Etat au plus tard 40 jours avant le début des sessions
+du Grand Conseil réservées à l'examen des demandes de grâce.
 1
 
 2
@@ -631,27 +636,27 @@ La demande de grâce doit être motivée et accompagnée:
 a)
 b)
 c)
-
 d)
 e)
 
 d'une copie du(des) jugement(s) se rapportant à la cause;
 d'un extrait du casier judiciaire;
 d'une quittance attestant le paiement des frais de justice, le cas
-échéant, d'un exposé des motifs pour lesquels ce paiement n'a pas
-eu lieu;
+échéant, d'un exposé des motifs pour lesquels ce paiement n'a pas eu
+lieu;
 des pièces donnant tous renseignements utiles sur la situation personnelle, familiale, professionnelle et financière du requérant;
 des pièces nécessaires à l'examen des motifs allégués.
 
-Si ces formalités sont observées, la demande doit être traitée sans délai.
-Si elles ne le sont pas après sommation, le Grand Conseil la déclarera irre cevable sur la base du dossier.
+Si ces formalités sont observées, la demande doit être traitée sans délai. Si
+elles ne le sont pas après sommation, le Grand Conseil la déclarera irrecevable sur la base du dossier.
 3
 
 Art. 30
 
 b) Enquête - Rapport
 
-Le Conseil d'Etat procède à une enquête et établit un rapport qui est remis aux députés le jour prévu pour le traitement.
+Le Conseil d'Etat procède à une enquête et établit un rapport qui est remis
+aux députés le jour prévu pour le traitement.
 1
 
 Il sera fait de ce rapport confidentiel un usage compatible avec les principes généraux régissant la protection de la personnalité.
@@ -710,11 +715,13 @@ Art. 33
 
 e) Décision
 
-La décision du Grand Conseil intervient par vote au scrutin secret. Il est
-fait en sorte que l'identité du requérant ne soit pas connue du public.
+La décision du Grand Conseil intervient par vote au scrutin secret. Il est fait
+en sorte que l'identité du requérant ne soit pas connue du public.
 1
 
-La grâce peut comporter la remise partielle ou totale des peines principales et accessoires, consister dans une commutation de peine et être assortie de certaines conditions.
+La grâce peut comporter la remise partielle ou totale des peines principales
+et accessoires, consister dans une commutation de peine et être assortie de
+certaines conditions.
 2
 
 En cas de rejet total ou partiel de la grâce, une nouvelle demande ne peut
@@ -736,8 +743,7 @@ En matière d'exécution des peines et mesures, demeurent réservés:
 a)
 b)
 
-le droit fédéral, en particulier le CP et ses dispositions d'exécution,
-ainsi que le CPP;
+le droit fédéral, en particulier le CP et ses dispositions d'exécution, ainsi que le CPP;
 le concordat latin sur la détention pénale des adultes ainsi que les règlements concordataires et autres actes de la Conférence latine des
 Chefs des Départements de justice et police.
 
@@ -745,8 +751,7 @@ Art. 35
 
 Champ d'application
 
-Le régime juridique de l'exécution des peines et mesures arrêté par la
-présente loi est applicable:
+Le régime juridique de l'exécution des peines et mesures arrêté par la présente loi est applicable:
 1
 
 a)
@@ -760,7 +765,8 @@ aux personnes condamnées par les autorités valaisannes et qui exécutent leur 
 aux personnes condamnées par les autorités d'un autre canton ou de
 la Confédération et dont l'exécution de la sanction est confiée au canton du Valais, les décisions relevant de la compétence des autorités
 du canton de jugement étant toutefois réservées;
-aux personnes condamnées par les autorités valaisannes et qui exécutent leur sanction dans un autre canton, dans la mesure des compétences relevant du canton de jugement et sous réserve de délégation de compétence;
+aux personnes condamnées par les autorités valaisannes et qui exécutent leur sanction dans un autre canton, dans la mesure des compétences relevant du canton de jugement et sous réserve de délégation
+de compétence;
 aux personnes condamnées par un Etat étranger et exécutant leur
 sanction dans le canton du Valais en application de la législation fédérale sur l'entraide pénale internationale ou de la Convention sur le
 transfèrement des personnes condamnées.
@@ -828,12 +834,11 @@ Art. 40
 
 Lignes directrices
 
-Le chef de service élabore les lignes directrices en matière d'exécution
-des sanctions.
+Le chef de service élabore les lignes directrices en matière d'exécution des
+sanctions.
 1
 
-Il veille à leur mise en œuvre, notamment en supervisant et conseillant
-l'office et les établissements de détention.
+Il veille à leur mise en œuvre, notamment en supervisant et conseillant l'office et les établissements de détention.
 2
 
 Il est responsable de l'exécution des jugements pénaux dont la mise en
@@ -850,8 +855,9 @@ Peine pécuniaire - Amende
 
 En règle générale, le service accorde au condamné la faculté de payer la
 peine pécuniaire ou l'amende par acomptes, en fonction du nombre de
-jours-amende ou du montant de la peine. L'exécution doit intervenir dans
-un délai de six mois. Il peut être prolongé jusqu'à une année pour des mo tifs sérieux d'ordre personnel, familial ou professionnel.
+jours-amende ou du montant de la peine. L'exécution doit intervenir dans un
+délai de six mois. Il peut être prolongé jusqu'à une année pour des motifs
+sérieux d'ordre personnel, familial ou professionnel.
 1
 
 A défaut de paiement d'un acompte dans le délai fixé, la procédure de
@@ -860,14 +866,14 @@ du solde dû.
 2
 
 Si le service a de sérieuses raisons de penser que le condamné veut se
-soustraire à la peine pécuniaire, il peut demander des sûretés sous forme
-de gage immobilier grevant un immeuble sis en Suisse, d'un cautionnement
-solidaire donné par une caution domiciliée en Suisse ou d'une garantie bancaire délivrée par un institut ayant son siège en Suisse.
+soustraire à la peine pécuniaire, il peut demander des sûretés sous forme de
+gage immobilier grevant un immeuble sis en Suisse, d'un cautionnement solidaire donné par une caution domiciliée en Suisse ou d'une garantie bancaire délivrée par un institut ayant son siège en Suisse.
 3
 
 Lorsque le recouvrement de l'amende est inexécutable par la voie de la
 poursuite, les autorités administratives compétentes, en première instance,
-pour rendre un prononcé pénal administratif, interviennent auprès du tribunal de l'application des peines et mesures pour demander la conversion de
+pour rendre un prononcé pénal administratif, interviennent auprès du tribunal
+de l'application des peines et mesures pour demander la conversion de
 l'amende en peine privative de liberté de substitution.
 4
 
@@ -929,8 +935,8 @@ dans le rapport.
 2
 
 La personne chargée du traitement ou de la prise en charge psychiatrique
-informe sans délai le service si le condamné se soustrait au traitement ou
-si elle n'est plus en mesure d'assurer le suivi du traitement.
+informe sans délai le service si le condamné se soustrait au traitement ou si
+elle n'est plus en mesure d'assurer le suivi du traitement.
 3
 
 La personne soumise au secret médical doit le respecter au moment de
@@ -954,8 +960,7 @@ attributions relevant de l'autorité judiciaire ou de l'autorité confédérée 
 d'office la procédure devant cette autorité en lui adressant un dossier complet ainsi qu'une proposition.
 2
 
-La personne chargée du traitement est soumise au devoir d'information
-défini à l'article 44 de la présente loi.
+La personne chargée du traitement est soumise au devoir d'information défini à l'article 44 de la présente loi.
 3
 
 Art. 46
@@ -972,22 +977,21 @@ contact et de l'interdiction géographique.
 Le service:
 
 a)
-
 b)
 
 c)
 
 3
 
-introduit d'office la procédure devant le juge de l'application des
-peines et mesures en lui adressant un dossier complet ainsi qu'une
-proposition;
+introduit d'office la procédure devant le juge de l'application des peines
+et mesures en lui adressant un dossier complet ainsi qu'une proposition;
 exécute les décisions, en particulier procède à la programmation et à
-la pose de l'appareil technique pouvant servir à localiser le condamné, informe celui-ci sur les modalités et la finalité de la mesure, ainsi
-que sur la sanction en cas d'infraction à l'interdiction de contact ou de
-périmètre;
-accompagne le condamné pendant la durée de la mesure et prend
-les mesures commandées par les circonstances en cas d'inobservation de l'interdiction.
+la pose de l'appareil technique pouvant servir à localiser le condamné,
+informe celui-ci sur les modalités et la finalité de la mesure, ainsi que
+sur la sanction en cas d'infraction à l'interdiction de contact ou de périmètre;
+accompagne le condamné pendant la durée de la mesure et prend les
+mesures commandées par les circonstances en cas d'inobservation de
+l'interdiction.
 
 La police cantonale:
 
@@ -1005,7 +1009,7 @@ Art. 47
 
 Interdiction de conduire
 
-Le service compétent pour l'admission des personnes à la circulation routière pourvoit à l'exécution de l'interdiction de conduire sur requête du ser vice.
+Le service compétent pour l'admission des personnes à la circulation routière pourvoit à l'exécution de l'interdiction de conduire sur requête du service.
 1
 
 Art. 48
@@ -1031,7 +1035,8 @@ Sa décision est sujette à recours de droit administratif auprès d'un juge du
 Tribunal cantonal.
 3
 
-Sont réservées la détention en phase préparatoire à l'expulsion et la détention en vue d'expulsion consécutive au prononcé d'expulsion de première instance au sens de la loi fédérale sur les étrangers.
+Sont réservées la détention en phase préparatoire à l'expulsion et la détention en vue d'expulsion consécutive au prononcé d'expulsion de première
+instance au sens de la loi fédérale sur les étrangers.
 4
 
 Art. 49
@@ -1062,28 +1067,26 @@ d'Etat.
 Art. 51
 1
 
+b) Mesures d'exécution
+
 Suivant les instructions figurant sur le prononcé confiscatoire, le service:
 
 a)
 b)
 c)
-
 d)
 
 e)
-
 f)
-
-b) Mesures d'exécution
 
 ordonne la destruction, la mise hors d'usage ou/et l'éventuelle restitution des objets dangereux confisqués;
 ordonne, sous réserve de l'allocation au lésé, la destruction des biens
 confisqués dont la valeur est modeste, voire nulle;
 ordonne la réalisation immédiate des biens confisqués sujets à une
 dépréciation rapide ou à un entretien dispendieux et en verse le produit sur un compte de dépôt;
-diffère la réalisation des autres valeurs patrimoniales confisquées jusqu'à l'expiration des délais dans lesquels les lésés et des tiers
-peuvent faire valoir des prétentions, puis en ordonne la réalisation et
-en verse le produit sur un compte de dépôt;
+diffère la réalisation des autres valeurs patrimoniales confisquées jusqu'à l'expiration des délais dans lesquels les lésés et des tiers peuvent
+faire valoir des prétentions, puis en ordonne la réalisation et en verse
+le produit sur un compte de dépôt;
 ordonne la consignation, sur un compte de dépôt distinct, des valeurs
 confisquées sous forme de comptes bancaires, papiers-valeurs et
 sommes d'argent;
@@ -1101,8 +1104,9 @@ La réalisation des valeurs patrimoniales s'opère par vente de gré à gré ou
 par vente aux enchères.
 4
 
-Pour le surplus, une ordonnance du Conseil d'Etat arrête la procédure et
-le concours des autres services de l'administration aux mesures d'exécution de la confiscation.
+Pour le surplus, une ordonnance du Conseil d'Etat arrête la procédure et le
+concours des autres services de l'administration aux mesures d'exécution de
+la confiscation.
 5
 
 Art. 52
@@ -1114,7 +1118,9 @@ Le service pourvoit à l'encaissement de la créance compensatrice.
 
 A défaut d'allocation au lésé dans le jugement pénal, le ministère public, le
 juge de district ou le président du tribunal d'arrondissement qui a connu de
-l'affaire en première instance statue sur la requête du lésé fondée sur l'article 73 alinéa 3 CP. La procédure en cas de décisions judiciaires ultérieures indépendantes s'applique. L'article 267 alinéas 3 à 6 CPP est applicable par analogie.
+l'affaire en première instance statue sur la requête du lésé fondée sur l'article 73 alinéa 3 CP. La procédure en cas de décisions judiciaires ultérieures
+indépendantes s'applique. L'article 267 alinéas 3 à 6 CPP est applicable par
+analogie.
 2
 
 19
@@ -1126,22 +1132,22 @@ Art. 53
 Exécution en milieu ouvert
 
 Le service accompagne le condamné pendant la durée du délai d'épreuve
-lorsque le sursis est assorti d'une assistance de probation ou d'une règle
-de conduite. Il introduit d'office la procédure devant l'autorité compétente
+lorsque le sursis est assorti d'une assistance de probation ou d'une règle de
+conduite. Il introduit d'office la procédure devant l'autorité compétente
 lorsque le condamné se soustrait à la mesure d'accompagnement, lorsque
 celle-ci ne peut plus être exécutée ou n'est plus nécessaire.
 1
 
 Il peut autoriser l'exécution de la peine sous forme de travail d'intérêt général, en fixer les modalités, donner un avertissement au condamné en cas
 d'inobservation et ordonner, le cas échéant, l'exécution de la peine privative
-de liberté. Une ordonnance du Conseil d'Etat arrête les dispositions complémentaires, en particulier celles traitant de la responsabilité de l'Etat, de
-la couverture d'assurance du condamné, des rapports de l'Etat avec les bénéficiaires et de la procédure.
+de liberté. Une ordonnance du Conseil d'Etat arrête les dispositions complémentaires, en particulier celles traitant de la responsabilité de l'Etat, de la
+couverture d'assurance du condamné, des rapports de l'Etat avec les bénéficiaires et de la procédure.
 2
 
-Il peut autoriser l'exécution de tout ou partie de la peine sous forme des
-arrêts domiciliaires (surveillance électronique), en fixer les modalités,
-mettre fin aux arrêts domiciliaires ou limiter le temps libre accordé au
-condamné. Une ordonnance du Conseil d'Etat arrête les dispositions complémentaires, en particulier celles traitant du régime juridique et de la procédure.
+Il peut autoriser l'exécution de tout ou partie de la peine sous forme des arrêts domiciliaires (surveillance électronique), en fixer les modalités, mettre
+fin aux arrêts domiciliaires ou limiter le temps libre accordé au condamné.
+Une ordonnance du Conseil d'Etat arrête les dispositions complémentaires,
+en particulier celles traitant du régime juridique et de la procédure.
 3
 
 Art. 54
@@ -1158,13 +1164,9 @@ l'établissement dans lequel le condamné sera incarcéré. Il arrête la planif
 2
 
 Il rend toutes les décisions relatives à la vie en détention et prononce les
-sanctions disciplinaires. Une ordonnance du Conseil d'Etat arrête la rémunération du condamné effectuant un travail ou suivant une formation, après
-déduction de la participation du condamné aux frais d'exécution qu'il occasionne (art. 60).
+sanctions disciplinaires. Une ordonnance du Conseil d'Etat arrête la rémunération du condamné effectuant un travail ou suivant une formation, après déduction de la participation du condamné aux frais d'exécution qu'il occasionne (art. 60).
 3
 
-20
-
-311.1
 Il introduit d'office la procédure devant l'autorité compétente en matière de
 libération conditionnelle en lui adressant un dossier complet ainsi qu'une
 proposition. Si la libération conditionnelle est assortie d'une assistance de
@@ -1172,18 +1174,20 @@ probation ou d'une règle de conduite, l'article 53 alinéa 1 est applicable par
 analogie.
 4
 
+20
+
+311.1
 Il introduit d'office la procédure devant l'autorité judiciaire compétente pour
-un changement de sanction en lui adressant un dossier complet ainsi
-qu'une proposition.
+un changement de sanction en lui adressant un dossier complet ainsi qu'une
+proposition.
 5
 
 Art. 55
 
 Droits et devoirs de la personne détenue
 
-En complément des prescriptions fédérales et concordataires réglementant le régime de détention, les droits et devoirs de la personne détenue
-sont arrêtés dans une ordonnance du Conseil d'Etat traitant, notamment,
-des domaines suivants:
+En complément des prescriptions fédérales et concordataires réglementant
+le régime de détention, les droits et devoirs de la personne détenue sont arrêtés dans une ordonnance du Conseil d'Etat traitant, notamment, des domaines suivants:
 1
 
 a)
@@ -1208,10 +1212,8 @@ exécution sous le régime de la semi-détention.
 L'ordonnance doit:
 
 a)
-
 b)
 c)
-
 d)
 
 prendre en compte la Recommandation du Comité des Ministres aux
@@ -1219,9 +1221,9 @@ Etats membres du Conseil de l'Europe sur les Règles pénitentiaires
 européennes;
 favoriser un cadre de vie carcérale aligné autant que possible sur les
 aspects positifs de la vie en société;
-ne restreindre les droits de la personne détenue ou ne lui imposer
-des obligations que dans la mesure requise par la privation de liberté
-et par les exigences de la vie collective dans l'établissement;
+ne restreindre les droits de la personne détenue ou ne lui imposer des
+obligations que dans la mesure requise par la privation de liberté et
+par les exigences de la vie collective dans l'établissement;
 limiter le recours aux mesures de contrainte directes aux seuls cas où
 celles-ci sont indispensables au maintien de l'ordre, de la sécurité et
 du bon fonctionnement de l'établissement, ou encore pour des impératifs de sécurité publique.
@@ -1251,15 +1253,13 @@ Le personnel a l'obligation:
 
 a)
 b)
-
 c)
 4
 
 de traiter chaque personne détenue avec humanité et dans le respect
 de sa dignité humaine;
-de s'abstenir d'utiliser la force sauf en cas de légitime défense, de
-tentative d'évasion ou de résistance à un ordre licite, le cas échéant
-en dernier recours et de manière proportionnée;
+de s'abstenir d'utiliser la force sauf en cas de légitime défense, de tentative d'évasion ou de résistance à un ordre licite, le cas échéant en
+dernier recours et de manière proportionnée;
 de collaborer activement avec les autorités de surveillance.
 
 Demeure réservée la législation sur le personnel de l'Etat du Valais.
@@ -1274,29 +1274,31 @@ L'exécution du jugement ou de la décision prescrivant une assistance de
 probation ou des règles de conduite incombe au service.
 1
 
-Le service initie la collaboration avec le partenaire du réseau en mesure
-de favoriser l'intégration sociale du condamné et de lui apporter l'aide nécessaire. Préalablement, il soumet au partenaire du réseau les documents
-utiles et sollicite un rapport si cet échange n'est pas survenu lors du pro noncé du jugement ou de la décision.
+Le service initie la collaboration avec le partenaire du réseau en mesure de
+favoriser l'intégration sociale du condamné et de lui apporter l'aide nécessaire. Préalablement, il soumet au partenaire du réseau les documents utiles
+et sollicite un rapport si cet échange n'est pas survenu lors du prononcé du
+jugement ou de la décision.
 2
 
 3
 
-22
-
 La délégation pour assistance fait l'objet d'un mandat de prestations.
 
-311.1
 L'assistance au condamné peut être pluridisciplinaire. Au moment d'initier
 une collaboration pluridisciplinaire, et en cours d'exercice, le service aménage des entretiens de réseau réunissant tous les partenaires concernés.
 L'entretien de réseau a pour objectifs:
 4
 
 a)
+22
+
+l'identification des problèmes faisant obstacle à l'insertion sociale;
+
+311.1
 b)
 c)
 d)
 
-l'identification des problèmes faisant obstacle à l'insertion sociale;
 le choix des moyens à mettre en œuvre et l'attribution de mandats de
 prestations;
 la définition des étapes du processus d'insertion;
@@ -1311,10 +1313,10 @@ Art. 58
 Prévention de la récidive - Echec de la mise à l'épreuve - Insoumission
 
 Le partenaire en charge d'un mandat fait rapport au service chaque fois
-qu'une décision doit être prise à propos de la prolongation dans le temps
-ou du réaménagement de l'assistance de probation ou des règles de
-conduite, en particulier lorsque la prévention d'une récidive l'impose, en cas
-d'échec de la mise à l'épreuve ou d'insoumission.
+qu'une décision doit être prise à propos de la prolongation dans le temps ou
+du réaménagement de l'assistance de probation ou des règles de conduite,
+en particulier lorsque la prévention d'une récidive l'impose, en cas d'échec
+de la mise à l'épreuve ou d'insoumission.
 1
 
 Le service se détermine à l'attention de l'autorité compétente, d'office ou
@@ -1329,8 +1331,7 @@ L'assistance sociale facultative est assurée par le réseau probation auquel
 peut s'adresser directement la personne intéressée.
 1
 
-Au besoin, le service procède aux démarches nécessaires auprès des
-partenaires du réseau probation.
+Au besoin, le service procède aux démarches nécessaires auprès des partenaires du réseau probation.
 2
 
 3.7 Frais
@@ -1338,32 +1339,31 @@ Art. 60
 
 Frais d'exécution des peines et mesures
 
-Les frais d'exécution des peines et mesures sont à la charge du canton
-de jugement.
+Les frais d'exécution des peines et mesures sont à la charge du canton de
+jugement.
 1
 
-23
-
-311.1
 Toutefois, le condamné exécutant sa sanction en régime de détention, de
-semi-détention, de travail externe, de travail et logement externes ou de
-travail sous surveillance électronique est tenu de participer aux frais de
-l'exécution conformément aux prescriptions de la Conférence latine des
-Chefs des Départements de justice et police. A défaut de prescriptions
-concordataires, la participation est calculée comme il suit:
+semi-détention, de travail externe, de travail et logement externes ou de travail sous surveillance électronique est tenu de participer aux frais de l'exécution conformément aux prescriptions de la Conférence latine des Chefs des
+Départements de justice et police. A défaut de prescriptions concordataires,
+la participation est calculée comme il suit:
 2
 
 a)
-b)
 
 25 pour cent de la rémunération perçue pour sa prestation de travail
 fournie dans l'établissement d'exécution;
+23
+
+311.1
+b)
+
 10 pour cent du gain qu'il réalise par une activité dans le cadre de la
 semi-détention, du travail externe ou du travail effectué sous surveillance électronique, mais au plus à concurrence du prix de pension
 concordataire ou du prix effectif de l'exécution de la peine sous surveillance électronique.
 
-Le condamné qui refuse, sans droit, d'exécuter le travail qui lui est attribué participe aux frais d'exécution de la sanction conformément aux prescriptions concordataires, à défaut à raison de 25 pour cent de son revenu
-et jusqu'à 50 pour cent de sa fortune.
+Le condamné qui refuse, sans droit, d'exécuter le travail qui lui est attribué
+participe aux frais d'exécution de la sanction conformément aux prescriptions concordataires, à défaut à raison de 25 pour cent de son revenu et jusqu'à 50 pour cent de sa fortune.
 3
 
 La décision fixant la participation du condamné aux frais d'exécution pour
@@ -1393,12 +1393,10 @@ de l'exécution anticipée ou du jugement.
 
 Le service vérifie que le détenu soumis à la LAMal est assuré pour les
 soins et signale ce dernier à l'autorité compétente du canton dans lequel il
-était régulièrement établi au moment de l'arrestation, de l'exécution anticipée ou du jugement.
+était régulièrement établi au moment de l'arrestation, de l'exécution anticipée
+ou du jugement.
 3
 
-24
-
-311.1
 Les frais liés au traitement, mais non couverts par la LAMal, constituent
 des frais d'exécution de la peine ou de la mesure.
 4
@@ -1411,6 +1409,9 @@ Le détenu non soumis à la LAMal prend en charge les coûts des prestations don
 travail le permet.
 1
 
+24
+
+311.1
 2
 
 Dans les autres cas, les frais médicaux sont supportés:
@@ -1428,13 +1429,11 @@ Art. 63
 c) Frais dentaires ou ophtalmologiques
 
 Les frais dentaires ou ophtalmologiques, qui ne sont pas à la charge de
-l'assurance obligatoire des soins, sont supportés par le détenu lorsque sa
-situation de fortune ou le produit de son travail le permet.
+l'assurance obligatoire des soins, sont supportés par le détenu lorsque sa situation de fortune ou le produit de son travail le permet.
 1
 
-Dans les autres cas, ces frais sont supportés par le canton de jugement
-ou le canton dont dépend le détenu, dans la mesure où ils sont absolument
-nécessaires au plan médical.
+Dans les autres cas, ces frais sont supportés par le canton de jugement ou
+le canton dont dépend le détenu, dans la mesure où ils sont absolument nécessaires au plan médical.
 2
 
 Art. 64
@@ -1456,7 +1455,9 @@ Art. 66
 
 Risque d'accident et de maladie professionnels
 
-Le service qui place un détenu contre rémunération hors de l'établissement informe l'employeur qu'il doit assurer le détenu contre le risque d'accident et de maladie professionnels.
+Le service qui place un détenu contre rémunération hors de l'établissement
+informe l'employeur qu'il doit assurer le détenu contre le risque d'accident et
+de maladie professionnels.
 1
 
 25
@@ -1468,16 +1469,16 @@ Art. 67
 
 Champ d'application
 
-Le présent chapitre traite de la poursuite, du jugement et de l'exécution
-des infractions prévues par le droit cantonal et par le droit communal.
+Le présent chapitre traite de la poursuite, du jugement et de l'exécution des
+infractions prévues par le droit cantonal et par le droit communal.
 1
 
 Art. 68
 
 Poursuite et jugement des infractions
 
-Les autorités compétentes et la procédure applicable pour la poursuite et
-le jugement des infractions de droit cantonal et de droit communal sont désignées:
+Les autorités compétentes et la procédure applicable pour la poursuite et le
+jugement des infractions de droit cantonal et de droit communal sont désignées:
 1
 
 a)
@@ -1491,8 +1492,8 @@ Art. 69
 Exécution des sanctions
 a) Autorités compétentes
 
-L'exécution des jugements et décisions sanctionnant une infraction de
-droit cantonal ou communal commise par une personne adulte incombe:
+L'exécution des jugements et décisions sanctionnant une infraction de droit
+cantonal ou communal commise par une personne adulte incombe:
 1
 
 a)
@@ -1509,8 +1510,8 @@ Art. 70
 
 b) Droit applicable
 
-Les dispositions du chapitre 3 de la présente loi s'appliquent par analogie
-à l'exécution des sanctions réprimant une infraction de droit cantonal ou de
+Les dispositions du chapitre 3 de la présente loi s'appliquent par analogie à
+l'exécution des sanctions réprimant une infraction de droit cantonal ou de
 droit communal commise par une personne adulte. De plus:
 1
 
@@ -1560,7 +1561,8 @@ Le droit pénal cantonal est applicable à quiconque commet une infraction
 de droit cantonal sur le territoire cantonal.
 1
 
-Le droit pénal communal est applicable à quiconque commet une infraction de droit communal sur le territoire communal.
+Le droit pénal communal est applicable à quiconque commet une infraction
+de droit communal sur le territoire communal.
 2
 
 Art. 73
@@ -1572,24 +1574,23 @@ communal ne sont pas punissables lorsqu'elles ont été commises par négligence
 1
 
 Art. 74
+1
 
 Amende
 
-L'amende ne peut être inférieure à 10 francs, ni supérieure à 10'000
-francs.
-1
+L'amende ne peut être inférieure à 10 francs, ni supérieure à 10'000 francs.
 
 Dans les cas expressément prévus par la loi, l'amende peut atteindre
 100'000 francs.
 2
 
-27
-
-311.1
 En cas de récidive ou de concours d'infractions, l'autorité peut doubler le
 montant de l'amende.
 3
 
+27
+
+311.1
 Lorsque le recouvrement de l'amende est inexécutable par la voie de la
 poursuite, l'autorité administrative compétente, en première instance, pour
 rendre un prononcé pénal administratif, intervient auprès du juge de l'application des peines et mesures pour demander la conversion de l'amende en
@@ -1601,12 +1602,11 @@ Art. 75
 
 Contraventions de police
 
-Dans les limites du droit fédéral, la législation cantonale spéciale définit
-les actes punissables dont la nature ou la gravité n'entraîne pas une incrimination du droit fédéral.
+Dans les limites du droit fédéral, la législation cantonale spéciale définit les
+actes punissables dont la nature ou la gravité n'entraîne pas une incrimination du droit fédéral.
 1
 
-Dans les limites du droit fédéral et du droit cantonal, la commune est
-compétente pour légiférer sur les contraventions de police.
+Dans les limites du droit fédéral et du droit cantonal, la commune est compétente pour légiférer sur les contraventions de police.
 2
 
 Art. 76
@@ -1623,16 +1623,16 @@ Art. 77
 
 Jonction des causes
 
-Le ministère public est compétent pour consentir à une jonction des
-causes par-devant l'autorité de poursuite pénale (art. 20 al. 3 DPA).
+Le ministère public est compétent pour consentir à une jonction des causes
+par-devant l'autorité de poursuite pénale (art. 20 al. 3 DPA).
 1
 
 Art. 78
 
 Perquisition
 
-Le procureur général désigne le procureur ou le fonctionnaire de police
-qui assiste à la perquisition (art. 49 al. 2 DPA).
+Le procureur général désigne le procureur ou le fonctionnaire de police qui
+assiste à la perquisition (art. 49 al. 2 DPA).
 1
 
 28
@@ -1656,15 +1656,12 @@ entendre la personne arrêtée provisoirement et décerner le mandat
 d'arrêt ou ordonner sa mise en liberté (art. 51 al. 3 à 5 DPA);
 recevoir l'avis de plainte contre la mise en liberté de la personne arrêtée provisoirement (art. 51 al. 6 DPA);
 décerner le mandat d'arrêt (art. 51 al. 2 DPA);
-se faire amener l'inculpé placé sous mandat d'arrêt (art. 54 al. 2
-DPA);
+se faire amener l'inculpé placé sous mandat d'arrêt (art. 54 al. 2 DPA);
 interroger l'inculpé placé sous mandat d'arrêt (art. 55 al. 1 DPA);
 prolonger la détention préventive (art. 57 al. 2 DPA);
 veiller à ce que la détention préventive soit exécutée régulièrement
 (art. 58 al. 1 DPA);
-statuer sur une demande de mise en liberté provisoire, tant que le
-dossier n'a pas été transmis au tribunal pour jugement (art. 59 al. 3
-DPA).
+statuer sur une demande de mise en liberté provisoire, tant que le dossier n'a pas été transmis au tribunal pour jugement (art. 59 al. 3 DPA).
 
 Art. 80
 1
@@ -1680,7 +1677,8 @@ b)
 
 lorsque le département fédéral compétent envisage le prononcé d'une
 peine ou d'une mesure privative de liberté (art. 21 al. 1 DPA);
-lorsque la personne touchée par un prononcé pénal de l'administration demande à être jugée par un tribunal (art. 21 al. 2 DPA).
+lorsque la personne touchée par un prononcé pénal de l'administration
+demande à être jugée par un tribunal (art. 21 al. 2 DPA).
 
 Art. 81
 
@@ -1694,8 +1692,7 @@ l'amende a été prononcée par l'administration (art. 10 DPA).
 29
 
 311.1
-5.2 Loi fédérale sur l'entraide internationale en matière pénale (EIMP)
-- Loi fédérale sur la coopération avec la Cour pénale internationale
+5.2 Loi fédérale sur l'entraide internationale en matière pénale (EIMP) Loi fédérale sur la coopération avec la Cour pénale internationale
 (LCPI) - Loi fédérale relative au Traité conclu avec les Etats-Unis
 d'Amérique sur l'entraide judiciaire en matière pénale (LTEJUS)
 Art. 82
@@ -1811,8 +1808,8 @@ Art. T1-1
 
 Droit transitoire
 
-La présente loi s'applique aux affaires et procédures pendantes lors de
-son entrée en vigueur.
+La présente loi s'applique aux affaires et procédures pendantes lors de son
+entrée en vigueur.
 1
 
 T2 Disposition transitoire de la modification du 13.09.2019 *
@@ -1826,7 +1823,7 @@ lors de son entrée en vigueur.
 311.1
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 
 Elément
 
@@ -1914,7 +1911,7 @@ RO/AGS 2021-101,
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
 
 Acte législatif
 
@@ -1934,9 +1931,13 @@ première
 version
 modifié
 
+13.09.2019
+
 01.01.2020
 
 modifié
+
+Titre 5.3
 
 08.06.2021
 
@@ -1988,9 +1989,5 @@ Art. 28 al. 3
 13.09.2019
 
 Art. 28 al. 4
-
-13.09.2019
-
-Titre 5.3
 
 34
