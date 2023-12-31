@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung)"
 lang: "de"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20231015/de/xml/fedlex-data-admin-ch-eli-cc-2013-179-20231015-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2013-179-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über den nationalen Teil des Schengener <br>Informationssystems (
 
 (N-SIS-Verordnung)
 
-vom 8. März 2013 (Stand am 15. Oktober 2023)
+vom 8. März 2013 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1090,7 +1090,7 @@ Die Haftung für Schäden im Zusammenhang mit dem Betrieb des SIS richtet sich n
 Die Datensicherheit richtet sich nach:
 
 - a.[^199] der DSV[^200];
-- b.[^201] der Cyberrisikenverordnung vom 27. Mai 2020[^202];
+- b.[^201] der Informationssicherheitsverordnung vom 8. November 2023[^202];
 - c.[^203] …
 
 <sup>2</sup> Fedpol legt im Bearbeitungsreglement nach Artikel 3 Absatz 2 die organisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und regelt die automatische Protokollierung der Datenbearbeitung und der Dateneinsicht.
@@ -2288,8 +2288,8 @@ Gefahrenhinweise (bewaffnet, gewalttätig, auf der Flucht, selbstmordgefährdet,
 [^198]: SR 170.32
 [^199]: Fassung gemäss Anhang 2 Ziff. II 46 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^200]: SR 235.11
-[^201]: Fassung gemäss Anhang Ziff. 12 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^202]: SR 120.73
+[^201]: Fassung gemäss Anhang 2 Ziff. II 22 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^202]: SR 128.1
 [^203]: Aufgehoben durch Anhang Ziff. 22 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
 [^204]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 651).
 [^205]: Siehe Fussnote zu Artikel 3 Absatz 2.
