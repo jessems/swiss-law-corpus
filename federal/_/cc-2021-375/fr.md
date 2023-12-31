@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/375"
 title: "Ordonnance du DFI du 14 juin 2021concernant la répartition des communes dans les trois régions de loyer définies par la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité et la loi fédérale sur les prestations transitoires pour les chômeurs âgés"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-375-20230101-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-375-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI<br>concernant la répartition des communes dans les trois régions <br>de loyer définies par la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité et la loi fédérale sur les prestations transitoires pour les chômeurs âgés
 
-du 14 juin 2021 (État le 1<sup>er</sup> janvier 2023)
+du 14 juin 2021 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -286,7 +286,6 @@ Annexe 1
 | Courtelary | 3 |
 | Crémines | 3 |
 | Deisswil bei Münchenbuchsee | 2 |
-| Diemerswil | 3 |
 | Diemtigen | 3 |
 | Diessbach bei Büren | 3 |
 | Dotzigen | 2 |
@@ -712,6 +711,7 @@ Annexe 1
 | Unteriberg | 3 |
 | Vorderthal | 3 |
 | Wangen (SZ) | 2 |
+| Wollerau | 2 |
 
 ## Obwald
 
@@ -765,7 +765,7 @@ Annexe 1
 | Walchwil | 2 |
 | Zug | 2 |
 
-### Fribourg
+## Fribourg
 
 | Commune | Région |
 |---|---|
@@ -1393,7 +1393,6 @@ Annexe 1
 | Brugg | 2 |
 | Brunegg | 2 |
 | Buchs (AG) | 2 |
-| Burg (AG) | 2 |
 | Buttwil | 3 |
 | Böttstein | 2 |
 | Bözberg | 3 |
@@ -2296,7 +2295,7 @@ Annexe 1
 | Courroux | 2 |
 | Courtedoux | 3 |
 | Courtételle | 2 |
-| Damphreux | 3 |
+| Damphreux-Lugnez | 3 |
 | Delémont | 2 |
 | Develier | 3 |
 | Ederswiler | 3 |
@@ -2306,7 +2305,6 @@ Annexe 1
 | Haute-Ajoie | 3 |
 | Haute-Sorne | 3 |
 | La Baroche | 3 |
-| La Chaux-des-Breuleux | 3 |
 | Lajoux (JU) | 3 |
 | Le Bémont (JU) | 3 |
 | Le Noirmont | 3 |
@@ -2314,7 +2312,6 @@ Annexe 1
 | Les Breuleux | 3 |
 | Les Enfers | 3 |
 | Les Genevez (JU) | 3 |
-| Lugnez | 3 |
 | Mervelier | 3 |
 | Mettembert | 3 |
 | Montfaucon | 3 |
@@ -2350,8 +2347,14 @@ Annexe 2
 |---|---|
 | La Chaux-de-Fonds | Personne seule: 15 336 2 personnes: 18 204 3 personnes: 19 932 4 personnes et plus: 21 708 |
 | Le Locle | Personne seule: 15 336 2 personnes: 18 204 3 personnes: 19 932 4 personnes et plus: 21 708 |
-| Val-de-Ruz | Personne seule: 16 368 2 personnes: 19 416 3 personnes: 21 264 4 personnes et plus: 23 160 |
+| Val-de-Ruz | Personne seule: 16 188 2 personnes: 19 212 3 personnes: 21 036 4 personnes et plus: 22 920 |
 | Val-de-Travers | Personne seule: 15 336 2 personnes: 18 204 3 personnes: 19 932 4 personnes et plus: 21 708 |
+
+## Vaud
+
+| Commune | Montants maximaux (en francs) |
+|---|---|
+| Oron | Personne seule: 17 040 2 personnes: 20 220 3 personnes: 22 140 4 personnes et plus: 24 120 |
 
 [^1]: RS 831.30
 [^2]: RS 831.301
