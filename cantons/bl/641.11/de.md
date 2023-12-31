@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2022-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/3744/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/3857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für den Kindergarten und die Primarschule
 
-Vom 13.05.2003 (Stand 01.08.2022)
+Vom 13.05.2003 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -22,6 +22,10 @@ gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. M
 beschliesst:
 
 # 1 Allgemeine Bestimmungen
+
+###### § 1a \* Führungsmodell
+
+<sup>2</sup> Die Gemeinden informieren das Amt für Volksschulen und die Abteilung Recht der Bildungs-, Kultur- und Sportdirektion umgehend über die Entscheide zum Führungsmodell ihrer Primarstufe sowie die allenfalls damit verbundenen Änderungen ihrer Gemeindeordnungen, erstmals bis zum 15. Januar 2024. Ausgenommen sind Gemeinden, die ihre Primarstufe bei Inkrafttreten dieser Bestimmung bereits als Kreisschule gemeinsam mit einer oder mehreren anderen Gemeinden führen.
 
 ###### § 1 Geltungsbereich
 
@@ -1016,12 +1020,14 @@ GS 34.0947
 | 07.12.2021 | 01.08.2022 | § 32a Abs. 1, Bst. c. | geändert | GS 2021.110 |
 | 07.12.2021 | 01.08.2022 | § 32a Abs. 1, Bst. d. | geändert | GS 2021.110 |
 | 07.12.2021 | 01.08.2022 | § 32b | eingefügt | GS 2021.110 |
+| 19.12.2023 | 01.01.2024 | § 1a | eingefügt | GS 2024.003 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 13.05.2003 | 01.08.2003 | Erstfassung | GS 34.0947 |
+| § 1a | 19.12.2023 | 01.01.2024 | eingefügt | GS 2024.003 |
 | § 4a | 13.03.2012 | 01.08.2012 | eingefügt | GS 37.860 |
 | § 5 | 10.01.2006 | 01.08.2006 | totalrevidiert | GS 35.857 |
 | § 5 Abs. 1 | 18.06.2013 | 01.08.2015 | geändert | GS 38.0192 |
