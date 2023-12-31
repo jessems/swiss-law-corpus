@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.71"
 title: "Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung"
 lang: "de"
-version: "2022-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/3233/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/3833/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Spezielle Förderung, die Sonderschulung und die heilpä
 
 (Verordnung Sonderpädagogik, Vo SoPä)
 
-Vom 22.06.2021 (Stand 01.08.2022)
+Vom 22.06.2021 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 2007[^3] sowie des Bildungsgesetzes vom 6. Juni 2002[^4] im Bereich der Speziellen Förderung an der Volksschule, der Sonderschulung und der heilpädagogischen Früherziehung. Sie enthält überdies Bestimmungen für die Logopädie auf der Sekundarstufe II.
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 2007[^3] sowie des Bildungsgesetzes vom 6. Juni 2002[^4] im Bereich der Speziellen Förderung an der Volksschule, der Sonderschulung und der heilpädagogischen Früherziehung. Sie enthält überdies Bestimmungen für die Logopädie und individuelle Unterstützungsmassnahmen auf der Sekundarstufe II. \*
 
 <sup>2</sup> Soweit diese Verordnung keine speziellen Bestimmungen enthält, gelten für die Spezielle Förderung und die Sonderschulung sinngemäss die weiteren Bestimmungen der Bildungsgesetzgebung für die öffentlichen Volksschulen.
 
@@ -72,6 +72,10 @@ beschliesst:
 <sup>5</sup> Bei musischer Hochbegabung bestimmt das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, nach erfolgter Abklärung des SPD im Einzelfall eine Fachperson oder eine Fachstelle mit speziellen Kenntnissen und beauftragt sie mit der fachlichen Abklärung.
 
 <sup>6</sup> Die Kommission Leistungssportförderung ist für die Aufnahme in die Angebote der Leistungssportförderung zuständig.
+
+<sup>7</sup> Die Aufnahmekommission der Lehrbetriebe beider Basel ist für die Belegung der Ausbildungsplätze der integrierten betrieblichen Grundbildung zuständig. \*
+
+<sup>8</sup> Die Hauptabteilung Berufsbildung ist zuständig für die Abklärung bezüglich Berufsbildung und beruflicher Integration bei stationären Unterbringungen und die Empfehlung an das Amt für Kind, Jugend und Behindertenangebote. \*
 
 # 2 Spezielle Förderung
 
@@ -169,6 +173,20 @@ beschliesst:
 
 <sup>3</sup> Für die Förderung von Schülerinnen und Schülern der Sekundarstufe I mit einer besonderen sportlichen Leistungsfähigkeit kommen die Bestimmungen der Verordnung über die spezielle Förderung von sportbegabten Jugendlichen vom 31. August 2004[[^6] zur Anwendung.
 
+###### § 13a \* Individuelle Unterstützungsangebote auf der Sekundarstufe II
+
+<sup>1</sup> Schülerinnen, Schüler und Lernende der Sekundarstufe II mit von der Invalidenversicherung nicht anerkannten Behinderungen oder ausgeprägten Beeinträchtigungen in der Sozialkompetenz bzw. schweren Verhaltensauffälligkeiten können mit individuellen Unterstützungsangeboten unterstützt werden.
+
+<sup>2</sup> Individuelle Unterstützungsangebote sind insbesondere:
+
+- a. Lerncoaching bzw. Supervision;
+- b. Sozialpädagogik bzw. Assistenz;
+- c. integrierte betriebliche Grundbildung;
+- d. stationäre Berufsbildung und Berufsintegration in Kombination mit einer stationären Unterbringung;
+- e. Beschulung an einer dem besonderen Bildungsbedarf entsprechend qualifizierten Privatschule.
+
+<sup>3</sup> Individuelle Unterstützungsangebote vermitteln keinen Anspruch auf einen bestimmten Bildungsabschluss auf der Sekundarstufe II oder die Erhöhung der Qualifikationsstufe.
+
 ## 2.3 Ressourcen
 
 ###### § 14 Lektionen-Pool Integrative Spezielle Förderung (ISF), Platzzahlen Einführungs- und Kleinklasse (EK und KK)
@@ -246,6 +264,10 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, überprüft die Lektionen-Pools alle 5 Jahre. Die Bildungs-, Kultur- und Sportdirektion beantragt dem Regierungsrat bei Bedarf deren Anpassung.
 
+###### § 18a \* Ressourcen für individuelle Unterstützungsangebote auf der Sekundarstufe II
+
+<sup>1</sup> Ressourcen für individuelle Unterstützungsangebote auf der Sekundarstufe II stehen entsprechend dem indizierten Bedarf subsidiär zu den Massnahmen der Invalidenversicherung und den Angeboten der speziellen Förderung auf der Sekundarstufe II gemäss § 46a Abs. 1 Bildungsgesetz[^7] zur Verfügung.
+
 ## 2.4 Inanspruchnahme
 
 ###### § 19 Zuweisung ohne Abklärung
@@ -270,7 +292,9 @@ beschliesst:
 
 <sup>4</sup> Die abklärende Fachstelle überweist die Empfehlungen zur Umsetzung von schulischen bzw. logopädischen Massnahmen den Erziehungsberechtigten und der zuständigen Schulleitung und bei Empfehlungen für eine Privatschule oder ein Spezialangebot dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik.
 
-<sup>5</sup> Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit kommen die Bestimmungen der Verordnung über die spezielle Förderung von sportbegabten Jugendlichen vom 31. August 2004[^7] zur Anwendung.
+<sup>5</sup> Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit kommen die Bestimmungen der Verordnung über die spezielle Förderung von sportbegabten Jugendlichen vom 31. August 2004[^8] zur Anwendung.
+
+<sup>6</sup> Abklärungen für individuelle Unterstützungsmassnahmen auf der Sekundarstufe II gemäss § 13a Abs. 2 Bst. a, b und e richten sich sinngemäss nach den §§ 36 bzw. 38. An der Abklärung beteiligt sind die Dienststelle Berufs-, Mittel- und Hochschulen bzw. bei stationären Unterbringungen das Amt für Kind, Jugend und Behindertenangebote sowie in der beruflichen Grundbildung die Lehraufsicht. \*
 
 ###### § 21 Angeordnete Abklärung durch SPD und KJP
 
@@ -301,6 +325,8 @@ beschliesst:
 <sup>7</sup> Die zugewiesenen Massnahmen werden von der zuweisenden Stelle jährlich überprüft.
 
 <sup>8</sup> Massnahmen für Logopädie werden für höchstens 2 Jahre verfügt. Sie können auf Antrag des Logopädischen Dienstes, im Einverständnis mit den Erziehungsberechtigten um maximal 1 Jahr verlängert werden. Bei Schülerinnen und Schülern der Sekundarstufen I und II und der Integrativen Sonderschulung meldet die zuweisende Schulleitung dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, die Zuweisungsentscheide.
+
+<sup>9</sup> Die Zuweisung zu individuellen Unterstützungsmassnahmen auf der Sekundarstufe II erfolgt entsprechend dem Zuständigkeitsbereich durch die Dienststelle Berufs-, Mittel- und Hochschulen bzw. bei stationären Unterbringungen durch das Amt für Kind, Jugend und Behindertenangebote. Im Übrigen richtet sich die Zuweisung sinngemäss nach den §§ 39 und 40. \*
 
 # 3 Sonderschulung
 
@@ -358,7 +384,7 @@ beschliesst:
 
 <sup>2</sup> Die Erziehungsberechtigten beteiligen sich grundsätzlich mit CHF 5.– (bis 13 Jahre) bzw. CHF 7.50 (ab 14 Jahren) an den Kosten für die Mittagsverpflegung.
 
-<sup>3</sup> In stationären Einrichtungen erfolgt die Mittagsbetreuung im Rahmen des Gesamtauftrags. Die Kostenbeteiligung der Erziehungsberechtigten richtet sich nach den Bestimmungen über die Jugendhilfe gemäss Sozialhilfegesetz vom 21. Juni 2001[^8].
+<sup>3</sup> In stationären Einrichtungen erfolgt die Mittagsbetreuung im Rahmen des Gesamtauftrags. Die Kostenbeteiligung der Erziehungsberechtigten richtet sich nach den Bestimmungen über die Jugendhilfe gemäss Sozialhilfegesetz vom 21. Juni 2001[^9].
 
 <sup>4</sup> Bei Integrativer Sonderschulung werden Betreuung und Verpflegung von der Schule bzw. der beauftragten Sonderschuleinrichtung verantwortet und in Zusammenarbeit mit der Regelschule organisiert.
 
@@ -460,7 +486,7 @@ beschliesst:
 
 <sup>1</sup> Ist eine stationäre Unterbringung mit stationärer Beschulung notwendig, überweist die abklärende Fachstelle den Abklärungsbericht mit der Empfehlung zur Umsetzung von schulischen Massnahmen entsprechend dem besonderen Bildungsbedarf, mit Angaben zur Dauer der schulischen Massnahme, den Erziehungsberechtigten und dem Amt für Kind, Jugend und Behindertenangebote.
 
-<sup>2</sup> Die Überweisung von Abklärungsbericht und Empfehlung erfolgt nach Rücksprache betreffend die Unterbringung der Schülerin oder des Schülers mit der Kindesschutzbehörde oder der indizierenden Stelle gemäss § 25 der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^9]. Sie muss vor Beginn der Massnahme erfolgen.
+<sup>2</sup> Die Überweisung von Abklärungsbericht und Empfehlung erfolgt nach Rücksprache betreffend die Unterbringung der Schülerin oder des Schülers mit der Kindesschutzbehörde oder der indizierenden Stelle gemäss § 25 der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^10]. Sie muss vor Beginn der Massnahme erfolgen.
 
 <sup>3</sup> Erlaubt es die soziale Situation und ist eine Beschulung in der Regelschule mit ihrer Speziellen Förderung oder in der Integrativen Sonderschulung nicht ausgeschlossen, wird ein Fachkonvent analog zu § 36 Abs. 3 unter Beizug der Kindesschutzbehörde oder der betreffend die Unterbringung der Schülerin oder des Schülers indizierenden Stelle und der Schulleitung der vorgesehenen Regelschule durchgeführt. Die Erziehungsberechtigten haben die Möglichkeit, ihre Anliegen vorgängig schriftlich oder telefonisch einzubringen.
 
@@ -614,19 +640,19 @@ beschliesst:
 
 ###### § 53 Aufgaben, Schulbeteiligte, Leitung und Aufsicht sowie Disziplinarwesen
 
-<sup>1</sup> Soweit diese Verordnung keine speziellen Regelungen vorsieht, gelten für die kantonalen Sonderschulen sinngemäss die Bestimmungen der Kapitel 4–7 der Verordnung für die Sekundarschule vom 13. Mai 2003[^10].
+<sup>1</sup> Soweit diese Verordnung keine speziellen Regelungen vorsieht, gelten für die kantonalen Sonderschulen sinngemäss die Bestimmungen der Kapitel 4–7 der Verordnung für die Sekundarschule vom 13. Mai 2003[^11].
 
 <sup>2</sup> Das Schulprogramm enthält über die in § 28 der Verordnung für die Sekundarschule genannten Inhalte zusätzlich die Grundsätze der Förderplanung für jedes Kind, jede Schülerin und jeden Schüler bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele sowie deren Erreichung und Überprüfung unter Einbezug der Erziehungsberechtigten.
 
 <sup>3</sup> Der Lehrerinnen- und Lehrerkonvent setzt sich in Abweichung von § 40 der Verordnung für die Sekundarschule aus allen an der Sonderschulung beteiligten Lehr- und Fachpersonen zusammen.
 
-<sup>4</sup> Die Kostenrechnung erfolgt gemäss den Vorgaben der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^11].
+<sup>4</sup> Die Kostenrechnung erfolgt gemäss den Vorgaben der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^12].
 
 <sup>5</sup> Der Schulrat mit 7 Mitgliedern wird durch den Regierungsrat gewählt.
 
 ###### § 54 Unterstellung, Voraussetzungen, Zuständigkeit
 
-<sup>1</sup> Das zuständige Amt unterstellt kantonale Sonderschulen der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^12], sofern diese:
+<sup>1</sup> Das zuständige Amt unterstellt kantonale Sonderschulen der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^13], sofern diese:
 
 - a. Leistungen anbieten, die auf die Schulung und Förderung von Kindern, Schülerinnen und Schülern mit Behinderungen gemäss § 3 ausgerichtet sind;
 - b. über ein Angebot und ein Schul- oder Therapieprogramm verfügen, die dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft entsprechen;
@@ -672,7 +698,7 @@ beschliesst:
 - a. sie die Leistungen für eine bestimmte Gruppe von Kindern, Schülerinnen und Schülern im ganzen Kantonsgebiet anbietet;
 - b. sie die Voraussetzungen gemäss Abs. 1 erfüllt.
 
-<sup>3</sup> Die Anerkennung von stationären Einrichtungen im Sinne des Heimbetriebs richtet sich nach der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^13].
+<sup>3</sup> Die Anerkennung von stationären Einrichtungen im Sinne des Heimbetriebs richtet sich nach der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^14].
 
 ###### § 57 Anerkennungsvoraussetzung für Leistungserbringerinnen und -erbringer der heilpädagogischen Früherziehung und der Psychomotorik
 
@@ -693,7 +719,7 @@ beschliesst:
 
 <sup>2</sup> Das zuständige Amt überprüft die Einhaltung der Anerkennungsvoraussetzungen regelmässig.
 
-<sup>3</sup> Das zuständige Amt kann anerkannte Sonderschuleinrichtungen sowie Fachzentren der heilpädagogischen Früherziehung der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^14] unterstellen, sofern diese deren Bedingungen erfüllen und die Aufnahme von ausserkantonalen Kindern sowie Schülerinnen und Schülern vorsehen.
+<sup>3</sup> Das zuständige Amt kann anerkannte Sonderschuleinrichtungen sowie Fachzentren der heilpädagogischen Früherziehung der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^15] unterstellen, sofern diese deren Bedingungen erfüllen und die Aufnahme von ausserkantonalen Kindern sowie Schülerinnen und Schülern vorsehen.
 
 ###### § 59 Leistungsvereinbarungen
 
@@ -713,7 +739,7 @@ beschliesst:
 
 <sup>2</sup> Die Anerkennung kann in Ausnahmefällen verweigert oder widerrufen werden.
 
-<sup>3</sup> Die Anerkennung von stationären Einrichtungen im Sinne des Heimbetriebs richtet sich nach der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^15].
+<sup>3</sup> Die Anerkennung von stationären Einrichtungen im Sinne des Heimbetriebs richtet sich nach der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^16].
 
 ###### § 62 Anerkennungsvoraussetzung für Leistungserbringerinnen und -erbringer der Sonderschulung
 
@@ -727,7 +753,7 @@ beschliesst:
 - a. die Leistungen für eine bestimmte Gruppe von Kindern, Schülerinnen und Schülern im ganzen Kantonsgebiet anbietet;
 - b. die Voraussetzungen gemäss Abs. 1 erfüllt.
 
-<sup>3</sup> Die Anerkennung von stationären Einrichtungen im Sinne des Heimbetriebes richtet sich nach der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^16].
+<sup>3</sup> Die Anerkennung von stationären Einrichtungen im Sinne des Heimbetriebes richtet sich nach der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^17].
 
 ###### § 63 Zuständigkeit
 
@@ -753,7 +779,7 @@ beschliesst:
 - f. Es bewilligt die Inanspruchnahme von Transporten zu Angeboten der Integrativen Sonderschulung, zu Psychomotorik sowie zum Unterricht in Sonderschulen und die ausserschulische Betreuung an Sonderschulen.
 - g. Es beaufsichtigt die Sonderschulen sowie die Fachzentren für die Durchführung von Massnahmen zur Integrativen Sonderschulung und der Psychomotorik.
 - h. Es überprüft die Erfüllung der Leistungsaufträge, die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der Privatschulen und Spezialangebote im Rahmen der Speziellen Förderung, der Sonderschulen, der Fachzentren für die Durchführung von Massnahmen zur Integrativen Sonderschulung und der Psychomotorik.
-- i. Es ist zuständig für die Umsetzung der Massnahmen im Bereich D (externe Sonderschulung) der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^17].
+- i. Es ist zuständig für die Umsetzung der Massnahmen im Bereich D (externe Sonderschulung) der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^18].
 
 ###### § 66 Amt für Kind, Jugend und Behindertenangebote
 
@@ -763,11 +789,11 @@ beschliesst:
 - b. Es anerkennt Sonderschulen in stationären Einrichtungen und Fachzentren für die heilpädagogische Früherziehung.
 - c. Es schliesst Leistungsvereinbarungen mit stationären Einrichtungen der Sonderschulung, Fachzentren für die heilpädagogische Früherziehung und Anbietern der Sozialberatung ab.
 - d. Es ist zuständig für die Planung und Organisation der stationären Angebote der Sonderschulung und der heilpädagogischen Früherziehung im Kanton.
-- e. Es weist in Übereinstimmung mit dem Entscheid betreffend die Unterbringung gemäss der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^18] den Unterricht in Sonderschulen in stationären Einrichtungen sowie Leistungen der heilpädagogischen Früherziehung zu.
+- e. Es weist in Übereinstimmung mit dem Entscheid betreffend die Unterbringung gemäss der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 2013[^19] den Unterricht in Sonderschulen in stationären Einrichtungen sowie Leistungen der heilpädagogischen Früherziehung zu.
 - f. Es bewilligt die Inanspruchnahme von Transporten zum Unterricht in stationären Einrichtungen und in der heilpädagogischen Früherziehung, wenn damit Leistungen des Kantons verbunden sind.
 - g. Es beaufsichtigt die stationären Einrichtungen der Sonderschulung sowie die Fachzentren für die heilpädagogische Früherziehung.
 - h. Es überprüft die Erfüllung der Leistungsaufträge, die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der stationären Einrichtungen der Sonderschulung sowie der Fachzentren für heilpädagogische Früherziehung.
-- i. Es ist Verbindungsstelle zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^19] in den Bereichen A, B und D.
+- i. Es ist Verbindungsstelle zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^20] in den Bereichen A, B und D.
 
 ###### § 67 Organisation der Logopädischen Dienste
 
@@ -817,17 +843,31 @@ GS 2021.058
 | 25.01.2022 | 01.08.2022 | § 16 Abs. 2 | geändert | GS 2022.020 |
 | 25.01.2022 | 01.08.2022 | § 34 Abs. 6 | geändert | GS 2022.020 |
 | 25.01.2022 | 01.08.2022 | § 35 Abs. 2 | geändert | GS 2022.020 |
+| 05.12.2023 | 01.01.2024 | § 1 Abs. 1 | geändert | GS 2023.095 |
+| 05.12.2023 | 01.01.2024 | § 4 Abs. 7 | eingefügt | GS 2023.095 |
+| 05.12.2023 | 01.01.2024 | § 4 Abs. 8 | eingefügt | GS 2023.095 |
+| 05.12.2023 | 01.01.2024 | § 13a | eingefügt | GS 2023.095 |
+| 05.12.2023 | 01.01.2024 | § 18a | eingefügt | GS 2023.095 |
+| 05.12.2023 | 01.01.2024 | § 20 Abs. 6 | eingefügt | GS 2023.095 |
+| 05.12.2023 | 01.01.2024 | § 22 Abs. 9 | eingefügt | GS 2023.095 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 22.06.2021 | 01.08.2021 | Erstfassung | GS 2021.058 |
+| § 1 Abs. 1 | 05.12.2023 | 01.01.2024 | geändert | GS 2023.095 |
+| § 4 Abs. 7 | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
+| § 4 Abs. 8 | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
+| § 13a | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
 | § 14 Abs. 1, Bst. a., 1. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 | § 14 Abs. 1, Bst. a., 2. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 | § 14 Abs. 1, Bst. b., 1. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 | § 14 Abs. 1, Bst. b., 2. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 | § 16 Abs. 2 | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
+| § 18a | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
+| § 20 Abs. 6 | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
+| § 22 Abs. 9 | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
 | § 34 Abs. 6 | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 | § 35 Abs. 2 | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 
@@ -837,16 +877,17 @@ GS 2021.058
 [^4]: SGS 640
 [^5]: SGS 640.51
 [^6]: SGS 640.51
-[^7]: SGS 640.51
-[^8]: SGS 850
-[^9]: SGS 850.15
-[^10]: SGS 642.11
-[^11]: SGS 855.2
+[^7]: SGS 640
+[^8]: SGS 640.51
+[^9]: SGS 850
+[^10]: SGS 850.15
+[^11]: SGS 642.11
 [^12]: SGS 855.2
-[^13]: SGS 850.15
-[^14]: SGS 855.2
-[^15]: SGS 850.15
+[^13]: SGS 855.2
+[^14]: SGS 850.15
+[^15]: SGS 855.2
 [^16]: SGS 850.15
-[^17]: SGS 855.2
-[^18]: SGS 850.15
-[^19]: SGS 855.2
+[^17]: SGS 850.15
+[^18]: SGS 855.2
+[^19]: SGS 850.15
+[^20]: SGS 855.2
