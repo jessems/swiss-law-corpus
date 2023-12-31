@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "162"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/233077/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/252382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3003"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Information und den Datenschutz (Informationsund Datenschutzgesetz, IDG)
-Vom 10. Februar 2011 (Stand 1. Januar 2022)
+Vom 10. Februar 2011 (Stand 1. Januar 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1 sowie § 6 Abs. 2 Bst. g und § 56 Abs. 2 und 3 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841),
 beschliesst:2)
@@ -123,7 +123,7 @@ bezüglich Arbeitsleistung, wirtschaftliche Lage, Gesundheit, Intimsphäre oder
 Mobilität. *
 8
 Auftragsdatenbearbeiterin oder Auftragsdatenbearbeiter ist die private Person
-oder das öffentliche Organ, die oder das Informationen im Auftrag des öffentli chen Organs bearbeitet, welches für die Bearbeitung verantwortlich ist. *
+oder das öffentliche Organ, die oder das Informationen im Auftrag des öffentlichen Organs bearbeitet, welches für die Bearbeitung verantwortlich ist. *
 5
 
 2 Allgemeine Grundsätze für den Umgang mit Informationen
@@ -132,6 +132,8 @@ Transparenzprinzip
 1
 Das öffentliche Organ gestaltet den Umgang mit Informationen so, dass es
 rasch, umfassend und sachlich informieren kann.
+2
+Dabei beachtet es die Anforderungen des Behindertenrechtegesetzes BL3). *
 § 5
 Informationsverwaltung
 1
@@ -147,11 +149,8 @@ Bearbeiten mehrere öffentliche Organe einen gemeinsamen Informationsbestand, re
 3
 Das verantwortliche öffentliche Organ muss gegenüber der Aufsichtsstelle
 Datenschutz nachweisen können, dass es die Datenschutzbestimmungen einhält. *
-4
-Der Regierungsrat regelt das Nähere für die kantonale Verwaltung, der
-Gemeinderat regelt das Nähere für die kommunale Verwaltung. Soweit
-Gemeinden keine Regelungen erlassen, gelten diejenigen für die kantonale
-Verwaltung. *
+
+3) SGS 109
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -160,6 +159,12 @@ GS 37.1165
 4
 
 162
+
+Der Regierungsrat regelt das Nähere für die kantonale Verwaltung, der
+Gemeinderat regelt das Nähere für die kommunale Verwaltung. Soweit
+Gemeinden keine Regelungen erlassen, gelten diejenigen für die kantonale
+Verwaltung. *
+4
 
 § 7
 Bearbeiten im Auftrag
@@ -205,13 +210,6 @@ sich die Zulässigkeit ausdrücklich aus einem Gesetz ergibt oder
 b.
 dies zur Erfüllung einer im Gesetz ausdrücklich umschriebenen Aufgabe
 erforderlich ist.
-3
-Das Bearbeiten von Personendaten hat nach Treu und Glauben zu erfolgen
-und muss verhältnismässig sein.
-4
-Personendaten dürfen nur so lange bearbeitet werden, als es zur Erfüllung
-der gesetzlichen Aufgabe erforderlich ist. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -219,6 +217,13 @@ GS 37.1165
 5
 
 162
+
+Das Bearbeiten von Personendaten hat nach Treu und Glauben zu erfolgen
+und muss verhältnismässig sein.
+4
+Personendaten dürfen nur so lange bearbeitet werden, als es zur Erfüllung
+der gesetzlichen Aufgabe erforderlich ist. *
+3
 
 § 9a *
 
@@ -263,11 +268,6 @@ Wer Personendaten bearbeitet, hat sich über deren Richtigkeit zu vergewissern. 
 Es sind alle angemessenen Massnahmen zu treffen, damit Daten berichtigt
 oder vernichtet werden, die im Hinblick auf den Zweck ihrer Beschaffung oder
 Bearbeitung unrichtig oder unvollständig sind. *
-§ 11
-Zweckbindung
-1
-Personendaten dürfen nur zu dem Zweck bearbeitet werden, zu dem sie er hoben worden sind, soweit nicht eine gesetzliche Grundlage ausdrücklich eine
-weitere Verwendung vorsieht oder die betroffene Person im Einzelfall einwilligt.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -276,10 +276,14 @@ GS 37.1165
 
 162
 
+§ 11
+Zweckbindung
+1
+Personendaten dürfen nur zu dem Zweck bearbeitet werden, zu dem sie erhoben worden sind, soweit nicht eine gesetzliche Grundlage ausdrücklich eine
+weitere Verwendung vorsieht oder die betroffene Person im Einzelfall einwilligt.
+2
 Zu einem nicht personenbezogenen Zweck darf das öffentliche Organ Personendaten bearbeiten, wenn sie anonymisiert werden, sobald es der Bearbeitungszweck zulässt; aus den Auswertungen dürfen keine Rückschlüsse auf
 betroffene Personen möglich sein.
-2
-
 § 11a * Datenschutz-Folgenabschätzung
 1
 Das verantwortliche öffentliche Organ prüft bei jedem Vorhaben für eine Personendatenbearbeitung, ob voraussichtlich ein hohes Risiko für die Grundrechte der betroffenen Personen besteht.
@@ -312,10 +316,6 @@ Datenvermeidung und Datensparsamkeit bei IT-Systemen
 1
 Das öffentliche Organ gestaltet informationstechnologische Systeme so, dass
 keine oder möglichst wenig personenbezogene und personenbeziehbare Daten anfallen.
-2
-Insbesondere ist von den Möglichkeiten der Anonymisierung und Pseudonymisierung Gebrauch zu machen, soweit dies möglich ist und der Aufwand
-in einem angemessenen Verhältnis zum angestrebten Schutzzweck steht.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -323,6 +323,10 @@ GS 37.1165
 7
 
 162
+
+Insbesondere ist von den Möglichkeiten der Anonymisierung und Pseudonymisierung Gebrauch zu machen, soweit dies möglich ist und der Aufwand
+in einem angemessenen Verhältnis zum angestrebten Schutzzweck steht.
+2
 
 § 14
 Informationspflicht bei der Datenbeschaffung *
@@ -358,15 +362,6 @@ Nicht mehr benötigte Personendaten, die von der gemäss Archivierungsgesetz zus
 Für alle Informationsbestände, die Personendaten enthalten, sind Fristen für
 die Beurteilung festzulegen, ob die Personendaten zur Aufgabenerfüllung noch
 benötigt werden oder ob sie archiviert oder vernichtet werden sollen. *
-§ 15a * Meldung von Datenschutzverletzungen
-1
-Eine Datenschutzverletzung liegt vor, wenn die Sicherheit so verletzt wird,
-dass:
-a.
-bearbeitete Personendaten unwiederbringlich vernichtet werden oder verloren gehen, unbeabsichtigt oder unrechtmässig verändert oder offenbart
-werden; oder
-b.
-Unbefugte Zugang zu solchen Personendaten erhalten.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -376,6 +371,16 @@ GS 37.1165
 
 162
 
+§ 15a * Meldung von Datenschutzverletzungen
+1
+Eine Datenschutzverletzung liegt vor, wenn die Sicherheit so verletzt wird,
+dass:
+a.
+bearbeitete Personendaten unwiederbringlich vernichtet werden oder verloren gehen, unbeabsichtigt oder unrechtmässig verändert oder offenbart
+werden; oder
+b.
+Unbefugte Zugang zu solchen Personendaten erhalten.
+2
 Das verantwortliche öffentliche Organ meldet der Aufsichtsstelle Datenschutz
 (§ 35) ohne unangemessene Verzögerung eine Datenschutzverletzung.
 3
@@ -391,8 +396,6 @@ Das öffentliche Organ informiert die betroffenen Personen, wenn die Umstände d
 Die Benachrichtigung der betroffenen Personen kann ausserdem ganz oder
 teilweise unterbleiben oder aufgeschoben werden, wenn eine Einschränkung
 gemäss § 27 zulässig ist.
-2
-
 § 16
 Qualitätssicherung
 1
@@ -409,13 +412,6 @@ Von allgemeinem Interesse sind Informationen, die Belange von öffentlichem
 Interesse betreffen und für die Meinungsbildung und zur Wahrung der demokratischen Rechte der Bevölkerung von Bedeutung sind.
 3
 Das öffentliche Organ stellt Informationen über seinen Aufbau, seine Zuständigkeiten und über Ansprechpersonen zur Verfügung.
-4
-Über hängige Verfahren darf das öffentliche Organ informieren, wenn dies zur
-Berichtigung oder Vermeidung falscher Meldungen erforderlich ist oder wenn in
-einem besonders schweren oder Aufsehen erregenden Fall angezeigt ist, unverzüglich zu informieren.
-5
-Der Regierungsrat regelt die Informationstätigkeit für die kantonale Verwaltung. Die Informationen erfolgen in sachlicher, einfacher und kostengünstiger
-Weise und vorzugsweise über das Internet.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -424,6 +420,14 @@ GS 37.1165
 9
 
 162
+
+Über hängige Verfahren darf das öffentliche Organ informieren, wenn dies zur
+Berichtigung oder Vermeidung falscher Meldungen erforderlich ist oder wenn in
+einem besonders schweren oder Aufsehen erregenden Fall angezeigt ist, unverzüglich zu informieren.
+5
+Der Regierungsrat regelt die Informationstätigkeit für die kantonale Verwaltung. Die Informationen erfolgen in sachlicher, einfacher und kostengünstiger
+Weise und vorzugsweise über das Internet.
+4
 
 § 18
 Bekanntgabe von Personendaten
@@ -470,10 +474,6 @@ es der Bearbeitungszweck zulässt;
 b.
 die Auswertungen nur so bekannt zu geben, dass keine Rückschlüsse
 auf betroffene Personen möglich sind.
-3
-Privaten werden Personendaten nur bekannt gegeben, wenn sie sich zusätzlich verpflichten, die Daten nicht für andere Zwecke zu bearbeiten und sie nicht
-an Dritte weiter zu geben sowie für die Datensicherung gesorgt ist.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -481,6 +481,10 @@ GS 37.1165
 10
 
 162
+
+Privaten werden Personendaten nur bekannt gegeben, wenn sie sich zusätzlich verpflichten, die Daten nicht für andere Zwecke zu bearbeiten und sie nicht
+an Dritte weiter zu geben sowie für die Datensicherung gesorgt ist.
+3
 
 § 21
 Grenzüberschreitende Bekanntgabe von Personendaten
@@ -522,10 +526,6 @@ Zugang zu Informationen
 1
 Jede Person hat Anspruch auf Zugang zu den bei einem öffentlichen Organ
 im Sinne von § 3 Abs. 1 Bst. a und b vorhandenen Informationen, ausgenommen zu Aufzeichnungen, die nicht fertig gestellt sind.
-2
-In hängigen Verwaltungs- und Verwaltungsbeschwerdeverfahren richtet sich
-der Anspruch auf Zugang zu Informationen nach dem massgeblichen Verfahrensrecht.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -533,6 +533,10 @@ GS 37.1165
 11
 
 162
+
+In hängigen Verwaltungs- und Verwaltungsbeschwerdeverfahren richtet sich
+der Anspruch auf Zugang zu Informationen nach dem massgeblichen Verfahrensrecht.
+2
 
 § 24
 Zugang zu den eigenen Personendaten
@@ -581,10 +585,7 @@ die Bekanntgabe zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist
 oder
 c.
 die um Bekanntgabe ersuchende Person glaubhaft macht, dass die Personendaten zur Durchsetzung ihrer Rechtsansprüche erforderlich sind.
-§ 26a * Aufsichtsrechtliche Anzeige
-1
-Jede Person kann der Aufsichtsstelle Datenschutz (§ 35) Tatsachen anzeigen, wonach ein öffentliches Organ oder eine Auftragsdatenbearbeiterin oder
-ein Auftragsdatenbearbeiter bei der Bearbeitung von sie betreffenden Personendaten gegen die datenschutzrechtlichen Vorschriften verstösst.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -593,9 +594,13 @@ GS 37.1165
 
 12
 
+§ 26a * Aufsichtsrechtliche Anzeige
+1
+Jede Person kann der Aufsichtsstelle Datenschutz (§ 35) Tatsachen anzeigen, wonach ein öffentliches Organ oder eine Auftragsdatenbearbeiterin oder
+ein Auftragsdatenbearbeiter bei der Bearbeitung von sie betreffenden Personendaten gegen die datenschutzrechtlichen Vorschriften verstösst.
+2
 Die anzeigende Person hat nicht die Rechte einer Partei, doch ist ihr innerhalb von höchstens 3 Monaten Auskunft über das Ergebnis oder den Stand der
 Abklärungen zu erteilen.
-2
 
 6 Einschränkungen bei der Bekanntgabe von und beim Zugang zu
 Informationen
@@ -629,10 +634,6 @@ c.
 die Bekanntgabe von oder der Zugang zu Informationen verlangt wird, die
 dem öffentlichen Organ von Dritten freiwillig mitgeteilt worden sind und
 deren Geheimhaltung es zugesichert hat.
-4
-Der Zugang zu den eigenen Personendaten kann namentlich bei Personendaten in Krankheitsgeschichten und Akten des medizinischen und sozialen Bereichs sowie des Straf- und Massnahmenvollzugs ausserdem eingeschränkt
-werden, wenn es wegen der Interessen der um Zugang ersuchenden Person
-erforderlich ist.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -642,6 +643,11 @@ GS 37.1165
 
 162
 
+Der Zugang zu den eigenen Personendaten kann namentlich bei Personendaten in Krankheitsgeschichten und Akten des medizinischen und sozialen Bereichs sowie des Straf- und Massnahmenvollzugs ausserdem eingeschränkt
+werden, wenn es wegen der Interessen der um Zugang ersuchenden Person
+erforderlich ist.
+4
+
 § 28
 Anonymisierung von Personendaten
 1
@@ -650,9 +656,7 @@ Ist der Zugang zu den bei einem öffentlichen Organ vorhandenen Personendaten ni
 Ist eine Anonymisierung nicht oder nicht vollständig möglich, darf das öffentliche Organ den Zugang zu nichtanonymisierten Personendaten gewähren,
 wenn: *
 a. * ein überwiegendes öffentliches Interesse am Zugang zu den nichtanonymisierten Personendaten besteht oder
-*
-b.
-die Voraussetzungen für die Bekanntgabe von Personendaten erfüllt sind
+b. * die Voraussetzungen für die Bekanntgabe von Personendaten erfüllt sind
 (§ 18 ff.).
 
 7 Verfahren auf Zugang zu Informationen
@@ -663,7 +667,7 @@ Wer Zugang zu Informationen gemäss den §§ 23 und 24 erlangen will, stellt
 schriftlich oder mündlich ein Gesuch, das die gewünschte Information hinreichend genau zu bezeichnen hat.
 2
 Die Person, die ein Gesuch auf Zugang zu den eigenen Personendaten stellt,
-muss sich über ihre Identität ausweisen, ausser wenn ihre Identität für das er suchte öffentliche Organ zweifelsfrei feststeht.
+muss sich über ihre Identität ausweisen, ausser wenn ihre Identität für das ersuchte öffentliche Organ zweifelsfrei feststeht.
 § 30
 Prüfung
 1
@@ -673,13 +677,6 @@ Sind Interessen von Drittpersonen oder von anderen öffentlichen Organen im
 Sinne von § 27 betroffen, gibt das öffentliche Organ diesen Personen oder Organen Gelegenheit zur Stellungnahme innert angemessener Frist, ausser
 wenn auch ohne Stellungnahme klar ist, dass der Zugang ganz oder teilweise
 verweigert werden muss.
-§ 31
-Entscheid
-1
-Steht dem Zugang zu Informationen nichts entgegen, gewährt das öffentliche
-Organ der gesuchstellenden Person den Zugang.
-2
-Zieht das öffentliche Organ aufgrund seiner Prüfung oder aufgrund der eingeholten Stellungnahmen die vollständige oder teilweise Abweisung des Zugangsgesuchs in Betracht, teilt es dies der gesuchstellenden Person mit.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -689,13 +686,19 @@ GS 37.1165
 
 162
 
+§ 31
+Entscheid
+1
+Steht dem Zugang zu Informationen nichts entgegen, gewährt das öffentliche
+Organ der gesuchstellenden Person den Zugang.
+2
+Zieht das öffentliche Organ aufgrund seiner Prüfung oder aufgrund der eingeholten Stellungnahmen die vollständige oder teilweise Abweisung des Zugangsgesuchs in Betracht, teilt es dies der gesuchstellenden Person mit.
+3
 Zieht es in Betracht, dem Zugangsgesuch entgegen den eingeholten Stellungnahmen zu entsprechen, teilt es dies den betroffenen Drittpersonen oder
 anderen öffentlichen Organen mit.
 4
 Innert 30 Tagen nach Eingang der Mitteilung gemäss den Abs. 2 und 3 können die gesuchstellende Person und die Drittperson beim öffentlichen Organ
 den Erlass einer anfechtbaren Verfügung verlangen.
-3
-
 § 32
 Gewährung des Zugangs
 1
@@ -734,14 +737,6 @@ bei aufwändigen Verfahren, wie bei komplizierten Verhältnissen oder bei
 umfangreichen Anonymisierungen von Informationen;
 b.
 bei Anfertigung von Kopien oder sonstigen Datenträgern für die gesuchstellende Person.
-3
-Das öffentliche Organ weist die gesuchstellende Person darauf hin, wenn das
-Gesuch mit erheblichen Kostenfolgen verbunden ist; in diesem Fall kann es vor
-der weiteren Gesuchsbearbeitung einen Kostenvorschuss einfordern.
-4
-Eignen sich Informationen für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Markt richtet.
-5
-Der Regierungsrat erlässt einen Gebührentarif.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -750,6 +745,15 @@ GS 37.1165
 15
 
 162
+
+Das öffentliche Organ weist die gesuchstellende Person darauf hin, wenn das
+Gesuch mit erheblichen Kostenfolgen verbunden ist; in diesem Fall kann es vor
+der weiteren Gesuchsbearbeitung einen Kostenvorschuss einfordern.
+4
+Eignen sich Informationen für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Markt richtet.
+5
+Der Regierungsrat erlässt einen Gebührentarif.
+3
 
 8 Die oder der Datenschutzbeauftragte
 § 35
@@ -785,6 +789,15 @@ Personal
 1
 Die oder der Datenschutzbeauftragte ist im Rahmen des vom Landrat beschlossenen Budgetkredits für Anstellungen und Beförderungen der weiteren
 Mitarbeitenden der Aufsichtsstelle zuständig. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1165
+
+16
+
+162
+
 § 38a * Haushaltführung
 1
 Für die Haushaltführung der Aufsichtsstelle gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
@@ -794,16 +807,7 @@ a.
 verfügt in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
 b.
 beschliesst in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.1165
-
-16
-
-162
-
 c.
-
 bewilligt in eigener Kompetenz die Ausgaben, für die nicht der Landrat
 zuständig ist;
 d.
@@ -839,16 +843,10 @@ vermittelt zwischen betroffenen Personen und öffentlichen Organen;
 f.
 nimmt Stellung zu Erlassen, die für den Umgang mit Informationen oder
 den Datenschutz erheblich sind;
-*
-g.
-behandelt aufsichtsrechtliche Anzeigen (§ 26a) und informiert die Anzeigenden über das Ergebnis oder den Stand der Abklärungen;
-*
-h.
-sensibilisiert die öffentlichen Organe für ihre datenschutzrechtlichen
+g. * behandelt aufsichtsrechtliche Anzeigen (§ 26a) und informiert die Anzeigenden über das Ergebnis oder den Stand der Abklärungen;
+h. * sensibilisiert die öffentlichen Organe für ihre datenschutzrechtlichen
 Pflichten sowie die Öffentlichkeit für die Anliegen des Datenschutzes und
 der Transparenz;
-i. * verfolgt die für den Schutz von Personendaten und das Öffentlichkeitsprinzip massgeblichen Entwicklungen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -856,6 +854,10 @@ GS 37.1165
 17
 
 162
+
+i. *
+
+verfolgt die für den Schutz von Personendaten und das Öffentlichkeitsprinzip massgeblichen Entwicklungen.
 
 § 41
 Kontrollbefugnisse
@@ -883,15 +885,13 @@ Das öffentliche Organ, an welches die Empfehlung gerichtet ist, hat in der Rege
 Weisungen zum Bearbeiten von Personendaten
 1
 Wenn ein öffentliches Organ erklärt, der Empfehlung der Aufsichtsstelle nicht
-folgen zu wollen, oder tatsächlich der Empfehlung nicht folgt, kann die Auf sichtsstelle, soweit das Interesse an der Durchsetzung schwer wiegt, ihre Empfehlung oder Teile davon als Weisung in Form einer Verfügung erlassen.
+folgen zu wollen, oder tatsächlich der Empfehlung nicht folgt, kann die Aufsichtsstelle, soweit das Interesse an der Durchsetzung schwer wiegt, ihre Empfehlung oder Teile davon als Weisung in Form einer Verfügung erlassen.
 2
 Keine Weisung kann gegenüber dem Kantonsgericht erlassen werden.
 3
 Die Aufsichtsstelle kann direkt eine Weisung erlassen, wenn absehbar ist,
 dass das öffentliche Organ eine Empfehlung ablehnen oder ihr keine Folge
 leisten wird.
-4
-Das öffentliche Organ, an welches die Weisung gerichtet ist, kann sie mit ei ner Beschwerde gemäss den §§ 27 ff. Verwaltungsverfahrensgesetz beim Regierungsrat anfechten.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -901,11 +901,13 @@ GS 37.1165
 
 162
 
+Das öffentliche Organ, an welches die Weisung gerichtet ist, kann sie mit einer Beschwerde gemäss den §§ 27 ff. Verwaltungsverfahrensgesetz beim Regierungsrat anfechten.
+5
 Anstalten des kantonalen öffentlichen Rechts richten ihre Beschwerde direkt
 an das Kantonsgericht.
 6
 Die Aufsichtsstelle ist beschwerdeberechtigt gegen die Beschwerdeentscheide des Regierungsrats.
-5
+4
 
 § 45
 Zusammenarbeit
@@ -965,33 +967,34 @@ gibt, wird mit Busse bestraft.
 1
 Es werden geändert:
 1.
-Kantonales Statistikgesetz: Das Kantonale Statistikgesetz vom 21. Februar 20083) wird wie folgt geändert: ...4)
+Kantonales Statistikgesetz: Das Kantonale Statistikgesetz vom 21. Februar 20084) wird wie folgt geändert: ...5)
 2.
 Anmeldungs- und Registergesetz; Das Anmeldungs- und Registergesetz
-(ARG) vom 19. Juni 20085) wird wie folgt geändert: ...6)
+(ARG) vom 19. Juni 20086) wird wie folgt geändert: ...7)
 3.
-Landratsgesetz: Das Gesetz vom 21. November 1994 7) über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz, LRG)
-wird wie folgt geändert: ...8)
+Landratsgesetz: Das Gesetz vom 21. November 1994 8) über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz, LRG)
+wird wie folgt geändert: ...9)
 4.
-Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 9) über die
-Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 10)
+Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 198310) über
+die Organisation des Regierungsrates und der kantonalen Verwaltung
+(Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...11)
 5.
-Personalgesetz: Das Gesetz vom 25. September 1997 11) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...12)
+Personalgesetz: Das Gesetz vom 25. September 1997 12) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...13)
 6.
-Archivierungsgesetz: Das Gesetz vom 11. Mai 2006 13) über die Archivierung (Archivierungsgesetz) wird wie folgt geändert: ... 14)
+Archivierungsgesetz: Das Gesetz vom 11. Mai 2006 14) über die Archivierung (Archivierungsgesetz) wird wie folgt geändert: ...15)
 
-3) GS 36.685, SGS 107
-4) Vgl. GS 37.1165.
-5) GS 36.752, SGS 111
-6) Vgl. GS 37.1165.
-7) GS 32.58, SGS 131
-8) Vgl. GS 37.1165.
-9) GS 28.436, SGS 140
-10) Vgl. GS 37.1165.
-11) GS 32.1008, SGS 150
-12) Vgl. GS 37.1165.
-13) GS 35.948, SGS 163
-14) Vgl. GS 37.1165.
+4) GS 36.685, SGS 107
+5) Vgl. GS 37.1165.
+6) GS 36.752, SGS 111
+7) Vgl. GS 37.1165.
+8) GS 32.58, SGS 131
+9) Vgl. GS 37.1165.
+10) GS 28.436, SGS 140
+11) Vgl. GS 37.1165.
+12) GS 32.1008, SGS 150
+13) Vgl. GS 37.1165.
+14) GS 35.948, SGS 163
+15) Vgl. GS 37.1165.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1003,17 +1006,17 @@ GS 37.1165
 
 7.
 
-Gemeindegesetz: Das Gesetz vom 28. Mai 1970 15) über die Organisation
-und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...16)
-Polizeigesetz: Das Polizeigesetz vom 28. November 1996 17) wird wie folgt
-geändert: ...18)
+Gemeindegesetz: Das Gesetz vom 28. Mai 1970 16) über die Organisation
+und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...17)
+Polizeigesetz: Das Polizeigesetz vom 28. November 199618) wird wie folgt
+geändert: ...19)
 
 8.
 
 § 51
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 7. März 199119) über den Schutz von Personendaten (Datenschutzgesetz) wird aufgehoben.
+Das Gesetz vom 7. März 199120) über den Schutz von Personendaten (Datenschutzgesetz) wird aufgehoben.
 
 11 Schlussbestimmungen
 § 52
@@ -1027,14 +1030,14 @@ verlängern.
 § 53
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes. 20)
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.21)
 
-15) GS 24.293, SGS 180
-16) Vgl. GS 37.1165.
-17) GS 32.778, SGS 700
-18) Vgl. GS 37.1165.
-19) GS 30.625
-20) Vom Regierungsrat am 4. Dezember 2012 auf den 1. Januar 2013 in Kraft gesetzt.
+16) GS 24.293, SGS 180
+17) Vgl. GS 37.1165.
+18) GS 32.778, SGS 700
+19) Vgl. GS 37.1165.
+20) GS 30.625
+21) Vom Regierungsrat am 4. Dezember 2012 auf den 1. Januar 2013 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1044,8 +1047,8 @@ GS 37.1165
 
 21
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1169,7 +1172,7 @@ GS 2017.063
 
 01.01.2022
 
-§ 1 Abs. 2, lit. b.
+§ 1 Abs. 2, Bst. b.
 
 geändert
 
@@ -1179,7 +1182,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 2 Abs. 2, lit. a.
+§ 2 Abs. 2, Bst. a.
 
 geändert
 
@@ -1189,7 +1192,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 2 Abs. 2, lit. b.
+§ 2 Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -1199,7 +1202,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 2 Abs. 2, lit. c.
+§ 2 Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -1229,7 +1232,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 3 Abs. 4, lit. a., 2.
+§ 3 Abs. 4, Bst. a., 2.
 
 geändert
 
@@ -1239,7 +1242,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 3 Abs. 4, lit. a., 2bis.
+§ 3 Abs. 4, Bst. a., 2bis.
 
 eingefügt
 
@@ -1249,7 +1252,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 3 Abs. 4, lit. a., 4.
+§ 3 Abs. 4, Bst. a., 4.
 
 geändert
 
@@ -1259,7 +1262,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 3 Abs. 4, lit. a., 5.
+§ 3 Abs. 4, Bst. a., 5.
 
 eingefügt
 
@@ -1429,7 +1432,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 12 Abs. 1, lit. a.
+§ 12 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1442,7 +1445,7 @@ GS 37.1165
 162
 
 22
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1456,7 +1459,7 @@ Publiziert mit
 
 01.01.2022
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1506,7 +1509,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 14 Abs. 2, lit. a.
+§ 14 Abs. 2, Bst. a.
 
 eingefügt
 
@@ -1516,7 +1519,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 14 Abs. 2, lit. b.
+§ 14 Abs. 2, Bst. b.
 
 eingefügt
 
@@ -1526,7 +1529,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 14 Abs. 2, lit. c.
+§ 14 Abs. 2, Bst. c.
 
 eingefügt
 
@@ -1536,7 +1539,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 14 Abs. 2, lit. d.
+§ 14 Abs. 2, Bst. d.
 
 eingefügt
 
@@ -1546,7 +1549,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 14 Abs. 2, lit. e.
+§ 14 Abs. 2, Bst. e.
 
 eingefügt
 
@@ -1556,7 +1559,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 14 Abs. 2, lit. f.
+§ 14 Abs. 2, Bst. f.
 
 eingefügt
 
@@ -1576,7 +1579,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 14 Abs. 3, lit. a.
+§ 14 Abs. 3, Bst. a.
 
 eingefügt
 
@@ -1586,7 +1589,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 14 Abs. 3, lit. b.
+§ 14 Abs. 3, Bst. b.
 
 eingefügt
 
@@ -1596,7 +1599,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 14 Abs. 3, lit. c.
+§ 14 Abs. 3, Bst. c.
 
 eingefügt
 
@@ -1706,7 +1709,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 28 Abs. 2, lit. a.
+§ 28 Abs. 2, Bst. a.
 
 eingefügt
 
@@ -1716,7 +1719,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 28 Abs. 2, lit. b.
+§ 28 Abs. 2, Bst. b.
 
 eingefügt
 
@@ -1736,7 +1739,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 36 Abs. 2, lit. a.
+§ 36 Abs. 2, Bst. a.
 
 eingefügt
 
@@ -1746,7 +1749,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 36 Abs. 2, lit. b.
+§ 36 Abs. 2, Bst. b.
 
 eingefügt
 
@@ -1776,7 +1779,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 40 Abs. 1, lit. b.
+§ 40 Abs. 1, Bst. b.
 
 geändert
 
@@ -1786,7 +1789,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 40 Abs. 1, lit. g.
+§ 40 Abs. 1, Bst. g.
 
 eingefügt
 
@@ -1796,7 +1799,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 40 Abs. 1, lit. h.
+§ 40 Abs. 1, Bst. h.
 
 eingefügt
 
@@ -1806,7 +1809,7 @@ GS 2021.106
 
 01.01.2022
 
-§ 40 Abs. 1, lit. i.
+§ 40 Abs. 1, Bst. i.
 
 eingefügt
 
@@ -1842,6 +1845,26 @@ Inhalt geändert
 
 GS 2021.106
 
+26.01.2023
+
+01.01.2024
+
+§ 4 Abs. 2
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -1850,10 +1873,10 @@ GS 37.1165
 
 23
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1871,7 +1894,7 @@ Erstfassung
 
 GS 37.1165
 
-§ 1 Abs. 2, lit. b.
+§ 1 Abs. 2, Bst. b.
 
 14.01.2021
 
@@ -1881,7 +1904,7 @@ geändert
 
 GS 2021.106
 
-§ 2 Abs. 2, lit. a.
+§ 2 Abs. 2, Bst. a.
 
 14.01.2021
 
@@ -1891,7 +1914,7 @@ geändert
 
 GS 2021.106
 
-§ 2 Abs. 2, lit. b.
+§ 2 Abs. 2, Bst. b.
 
 14.01.2021
 
@@ -1901,7 +1924,7 @@ aufgehoben
 
 GS 2021.106
 
-§ 2 Abs. 2, lit. c.
+§ 2 Abs. 2, Bst. c.
 
 14.01.2021
 
@@ -1931,7 +1954,7 @@ geändert
 
 GS 2021.106
 
-§ 3 Abs. 4, lit. a., 2.
+§ 3 Abs. 4, Bst. a., 2.
 
 14.01.2021
 
@@ -1941,7 +1964,7 @@ geändert
 
 GS 2021.106
 
-§ 3 Abs. 4, lit. a., 2bis.
+§ 3 Abs. 4, Bst. a., 2bis.
 
 14.01.2021
 
@@ -1951,7 +1974,7 @@ eingefügt
 
 GS 2021.106
 
-§ 3 Abs. 4, lit. a., 4.
+§ 3 Abs. 4, Bst. a., 4.
 
 14.01.2021
 
@@ -1961,7 +1984,7 @@ geändert
 
 GS 2021.106
 
-§ 3 Abs. 4, lit. a., 5.
+§ 3 Abs. 4, Bst. a., 5.
 
 14.01.2021
 
@@ -2000,6 +2023,16 @@ GS 2021.106
 eingefügt
 
 GS 2021.106
+
+§ 4 Abs. 2
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
 
 § 6 Abs. 2
 
@@ -2131,7 +2164,7 @@ geändert
 
 GS 2021.106
 
-§ 12 Abs. 1, lit. a.
+§ 12 Abs. 1, Bst. a.
 
 14.01.2021
 
@@ -2141,7 +2174,7 @@ eingefügt
 
 GS 2021.106
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 14.01.2021
 
@@ -2191,7 +2224,7 @@ geändert
 
 GS 2021.106
 
-§ 14 Abs. 2, lit. a.
+§ 14 Abs. 2, Bst. a.
 
 14.01.2021
 
@@ -2201,7 +2234,7 @@ eingefügt
 
 GS 2021.106
 
-§ 14 Abs. 2, lit. b.
+§ 14 Abs. 2, Bst. b.
 
 14.01.2021
 
@@ -2211,7 +2244,7 @@ eingefügt
 
 GS 2021.106
 
-§ 14 Abs. 2, lit. c.
+§ 14 Abs. 2, Bst. c.
 
 14.01.2021
 
@@ -2221,17 +2254,7 @@ eingefügt
 
 GS 2021.106
 
-§ 14 Abs. 2, lit. d.
-
-14.01.2021
-
-01.01.2022
-
-eingefügt
-
-GS 2021.106
-
-§ 14 Abs. 2, lit. e.
+§ 14 Abs. 2, Bst. d.
 
 14.01.2021
 
@@ -2250,7 +2273,7 @@ GS 37.1165
 24
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2258,7 +2281,17 @@ Wirkung
 
 Publiziert mit
 
-§ 14 Abs. 2, lit. f.
+§ 14 Abs. 2, Bst. e.
+
+14.01.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.106
+
+§ 14 Abs. 2, Bst. f.
 
 14.01.2021
 
@@ -2278,7 +2311,7 @@ geändert
 
 GS 2021.106
 
-§ 14 Abs. 3, lit. a.
+§ 14 Abs. 3, Bst. a.
 
 14.01.2021
 
@@ -2288,7 +2321,7 @@ eingefügt
 
 GS 2021.106
 
-§ 14 Abs. 3, lit. b.
+§ 14 Abs. 3, Bst. b.
 
 14.01.2021
 
@@ -2298,7 +2331,7 @@ eingefügt
 
 GS 2021.106
 
-§ 14 Abs. 3, lit. c.
+§ 14 Abs. 3, Bst. c.
 
 14.01.2021
 
@@ -2408,7 +2441,7 @@ geändert
 
 GS 2021.106
 
-§ 28 Abs. 2, lit. a.
+§ 28 Abs. 2, Bst. a.
 
 14.01.2021
 
@@ -2418,7 +2451,7 @@ eingefügt
 
 GS 2021.106
 
-§ 28 Abs. 2, lit. b.
+§ 28 Abs. 2, Bst. b.
 
 14.01.2021
 
@@ -2438,7 +2471,7 @@ geändert
 
 GS 2021.106
 
-§ 36 Abs. 2, lit. a.
+§ 36 Abs. 2, Bst. a.
 
 14.01.2021
 
@@ -2448,7 +2481,7 @@ eingefügt
 
 GS 2021.106
 
-§ 36 Abs. 2, lit. b.
+§ 36 Abs. 2, Bst. b.
 
 14.01.2021
 
@@ -2548,7 +2581,7 @@ geändert
 
 GS 2021.106
 
-§ 40 Abs. 1, lit. b.
+§ 40 Abs. 1, Bst. b.
 
 14.01.2021
 
@@ -2558,7 +2591,7 @@ geändert
 
 GS 2021.106
 
-§ 40 Abs. 1, lit. g.
+§ 40 Abs. 1, Bst. g.
 
 14.01.2021
 
@@ -2568,7 +2601,7 @@ eingefügt
 
 GS 2021.106
 
-§ 40 Abs. 1, lit. h.
+§ 40 Abs. 1, Bst. h.
 
 14.01.2021
 
@@ -2578,7 +2611,7 @@ eingefügt
 
 GS 2021.106
 
-§ 40 Abs. 1, lit. i.
+§ 40 Abs. 1, Bst. i.
 
 14.01.2021
 
@@ -2648,7 +2681,25 @@ Inhalt geändert
 
 GS 2021.106
 
+Anhang 1
+
+26.01.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.088
+
 * Änderungstabellen am Schluss des Erlasses
+
+GS 37.1165
+
+25
+
+* Änderungstabellen am Schluss des Erlasses
+
+162
 
 GS 37.1165
 
@@ -2674,17 +2725,27 @@ In Kraft seit
 
 01.01.2013
 
-> Übersicht Gesetzessammlung des Kantons BL
-www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2. Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+26.01.2023
+
+2023.088
+
+01.01.2024 2022/461, Verfassungsinitiative «Für eine kantonale Behindertengleichstellung»; Gegenvorschlag für ein Gesetz des Kantons Basel-Landschaft über die Rechte von Menschen mit Behinderungen (Behindertenrechtegesetz BL,
+BRG BL)
 
 14.01.2020
 
@@ -2713,6 +2774,9 @@ Gesetz über den Schutz von Personendaten (Datenschutzgesetz)
 GS-Nr.
 
 30.625
+1/2
+
+Vademecum SGS 162
 
 Erlassdatum
 
@@ -2731,4 +2795,4 @@ GS-Nr. In Kraft seit Bemerkungen
 12.12.2007 36.709 01.07.2008 2007/173, Anpassung an Schengen/Dublin
 11.05.2006 35.948 01.10.2006 2005/193, Erlass Archivierungsgesetz
 
-1/1
+2/2
