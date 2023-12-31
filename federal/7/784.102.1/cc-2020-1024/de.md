@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1024"
 title: "Verordnung vom 18. November 2020 über die Nutzung des Funkfrequenzspektrums (VNF)"
 short: "VNF"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1024/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1024-20210101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1024/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1024-20240101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Nutzung des Funkfrequenzspektrums
 
 (VNF)
 
-vom 18. November 2020 (Stand am 1. Januar 2021)
+vom 18. November 2020 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 13*a* Absatz 3, 22 Absätze 2 und 5, 22*a*Absatz 4, 24 Absätze 1 und 3, 26 Absatz 2, 32*a*, 34 Absatz 1<sup>ter</sup>, 59 Absatz 3, 62 und 64 Absatz 2 des Fernmeldegesetzes vom 30. April 1997[^1] (FMG)<br>und auf Artikel 103 des Bundesgesetzes vom 24. März 2006[^2] über Radio und Fernsehen (RTVG),
+gestützt auf die Artikel 13*a* Absatz 3, 22 Absätze 2 und 5, 22*a*Absatz 4, 24 Absätze 1 und 3, 26 Absatz 2, 32*a*, 34 Absatz 1<sup>ter</sup>, 59 Absatz 3, 62 und 64 Absatz 2 des Fernmeldegesetzes vom 30. April 1997[^1] (FMG) <br>und auf Artikel 103 des Bundesgesetzes vom 24. März 2006[^2] über Radio und Fernsehen (RTVG),
 
 verordnet:
 
@@ -63,7 +63,7 @@ Als Störung im Sinne dieser Verordnung gilt die Auswirkung von unerwünschter E
 
 <sup>2</sup> Die Konzessionsbehörde nach Artikel 22 Absatz 2 Buchstabe a FMG teilt den Nutzerinnen und Nutzern innerhalb der konzessionspflichtigen Frequenzbereiche die einzelnen Frequenzen auf der Basis des NaFZ zur Nutzung einer Funkanlage unter bestimmten Bedingungen zu; ausgenommen sind die Frequenzen in den zur militärischen Nutzung bestimmten Bereichen.
 
-<sup>3</sup> In militärisch und zivil gemeinsam zugewiesenen Frequenzbereichen teilt das BAKOM die einzelnen Frequenzen den zivilen Nutzerinnen und Nutzern nach Konsultation der zuständigen militärischen Stelle auf der Basis des NaFZ zu.
+<sup>3</sup> In Frequenzbereichen, die sowohl für militärische als auch zivilen Nutzungen vorgesehen sind, teilt das BAKOM die einzelnen Frequenzen den zivilen Nutzerinnen und Nutzern nach Konsultation der zuständigen militärischen Stelle auf der Basis des NaFZ zu.[^4]
 
 ###### Art. 6 Frequenzklassen
 
@@ -92,14 +92,16 @@ Keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis ist erfo
 - d. mit Funkanlagen, die ausschliesslich für Notrufe auf den dafür vorgesehenen Frequenzen genutzt werden;
 - e. mit nicht ortsfesten reinen Funkempfangsanlagen und mit ortsfesten reinen Funkempfangsanlagen, für die keine internationale Frequenzkoordination erforderlich ist;
 - f. mit Fernmeldeendeinrichtungen für die Nutzung von Fernmeldediensten;
-- g. mit Funkanlagen, die unter der Kontrolle eines Netzes auf konzessionierten Frequenzen senden; ausgenommen sind Frequenznutzungen im *Direct Mode*;
-- h. für deren Zuteilung gemäss dem NaFZ die Armee oder der Zivilschutz zuständig ist.
+- g.[^5] mit Funkanlagen, die unter der Kontrolle eines Netzes auf dessen konzessionierten Frequenzen senden;
+- h.[^6] in Frequenzbereichen, die ausschliesslich für militärische Nutzungen durch die Armee oder den Zivilschutz vorgesehen sind;
+- i.[^7] durch die Armee oder den Zivilschutz in Frequenzbereichen, die sowohl für militärische als auch zivile Nutzungen vorgesehen sind, sofern das BAKOM dieser Nutzung nach Konsultation der zuständigen militärischen Stelle zustimmt;
+- j.[^8] für Funkversuche in abgeschirmten Absorber-Kammern, sofern Störungen ausserhalb der Kammer ausgeschlossen sind.
 
 <sup>3</sup> Das BAKOM erlässt die technischen und administrativen Vorschriften. Es bestimmt insbesondere die Frequenzen nach Absatz 2 Buchstaben a, b und d.
 
 ###### Art. 9 Voraussetzungen für das Erstellen und Betreiben von Funkanlagen
 
-<sup>1</sup> Funkanlagen dürfen nur unter Einhaltung der anwendbaren technischen Schnittstellen-Anforderungen nach Artikel 3 Absatz 1 der Verordnung vom 25. November 2015[^4] über Fernmeldeanlagen (FAV) erstellt und betrieben werden.
+<sup>1</sup> Funkanlagen dürfen nur unter Einhaltung der anwendbaren technischen Schnittstellen-Anforderungen nach Artikel 3 Absatz 1 der Verordnung vom 25. November 2015[^9] über Fernmeldeanlagen (FAV) erstellt und betrieben werden.
 
 <sup>2</sup> Programmierbare Funkanlagen dürfen nur für diejenigen Frequenzen programmiert werden, die in der Konzession beschrieben sind oder deren Gebrauch von der Konzessionspflicht ausgenommen ist. Alle programmierten Frequenzen gelten als genutzte Frequenzen.
 
@@ -108,7 +110,7 @@ Keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis ist erfo
 Funkanlagen dürfen in Luftfahrzeugen nur in den folgenden Fällen genutzt werden:
 
 - a. Sie sind für die Teilnahme am Flugfunk bestimmt.
-- b. Sie sind für die Teilnahme am mobilen öffentlichen Informationsaustausch aus oder zu Luftfahrzeugen im Sinne des Radioreglements vom 17. November 1995[^5] bestimmt.
+- b. Sie sind für die Teilnahme am mobilen öffentlichen Informationsaustausch aus oder zu Luftfahrzeugen im Sinne des Radioreglements vom 17. November 1995[^10] bestimmt.
 - c. Die genutzten Frequenzen unterliegen keiner Einschränkung im Sinne von Artikel 22 Absatz 2 FMG, und die Kommandantin oder der Kommandant erklärt gemäss den anwendbaren luftfahrtrechtlichen Bestimmungen ihr oder sein Einverständnis.
 
 ###### Art. 11 Berechtigte Nutzer und Nutzerinnen von Hochsee-, Rhein- und Flugfunkanlagen
@@ -149,7 +151,7 @@ Folgende Personen dürfen gestützt auf eine Konzession des BAKOM oder auf eine 
 
 <sup>3</sup>
 
-Es erhebt bei der Betreiberin oder beim Betreiber der gestörten oder störenden Anlage eine Gebühr für die entstandenen Ermittlungskosten (Art. 6 der Verordnung vom 18. November 2020[^6] über die Gebühren im Fernmeldebereich, GebV-FMG), wenn der Grund der Störung darin liegt, dass die Anlage:
+Es erhebt bei der Betreiberin oder beim Betreiber der gestörten oder störenden Anlage eine Gebühr für die entstandenen Ermittlungskosten (Art. 6 der Verordnung vom 18. November 2020[^11] über die Gebühren im Fernmeldebereich, GebV-FMG), wenn der Grund der Störung darin liegt, dass die Anlage:
 
 - a. nicht dem Stand der Technik entspricht;
 - b. nicht gemäss den Anweisungen der Herstellerin und den anerkannten Regeln der Technik in Betrieb genommen wurde; oder
@@ -255,10 +257,10 @@ Die Bestimmungen dieses Abschnitts gelten nur für Funkkonzessionen, die ganz od
 
 Eine Funkkonzession wird ohne Ausschreibung erteilt, wenn:
 
-- a. gestützt auf Artikel 47 der Radio- und Fernsehverordnung vom 9. März 2007[^7] von der verfügbaren Übertragungskapazität mindestens 75 Prozent für die Verbreitung von Programmen mit oder ohne Zugangsrecht vorgesehen sind; und
+- a. gestützt auf Artikel 47 der Radio- und Fernsehverordnung vom 9. März 2007[^12] von der verfügbaren Übertragungskapazität mindestens 75 Prozent für die Verbreitung von Programmen mit oder ohne Zugangsrecht vorgesehen sind; und
 - b.
   die Gesuchstellerin:
-  - 1. die Vorgaben des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation nach Artikel 3 Absatz 2 der Rundfunkfrequenz-Richtlinien vom 22. Dezember 2010[^8] erfüllt,
+  - 1. die Vorgaben des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation nach Artikel 3 Absatz 2 der Rundfunkfrequenz-Richtlinien vom 22. Dezember 2010[^13] erfüllt,
   - 2. glaubhaft darlegt, dass sie die erforderlichen Investitionen und den Betrieb finanzieren kann, und
   - 3. Gewähr bietet, dass sie den Vorgaben nach den Artikeln 23 Absatz 1 FMG und 51 Absatz 2 RTVG nachkommt.
 
@@ -306,7 +308,7 @@ Eine Funkversuchskonzession wird nur erteilt, wenn:
 Als technische Leiterin oder technischer Leiter anerkannt sind:
 
 - a. diplomierte Ingenieurinnen und Ingenieure ETH, FH oder HTL der Ausbildungsrichtung Elektrotechnik;
-- b. Elektroingenieurinnen und -ingenieure, die im Register A oder B der Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker[^9] eingetragen sind;
+- b. Elektroingenieurinnen und -ingenieure, die im Register A oder B der Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker[^14] eingetragen sind;
 - c. diplomierte Physikerinnen und Physiker einer schweizerischen Hochschule oder Universität.
 
 <sup>3</sup> Das BAKOM kann im Einzelfall eine Person mit gleichwertiger Ausbildung oder geeigneten Qualifikationen als technische Leiterin oder technischen Leiter anerkennen. Vorbehalten bleiben internationale Abkommen über die Anerkennung von Berufsqualifikationen.
@@ -319,24 +321,24 @@ Als technische Leiterin oder technischer Leiter anerkannt sind:
 
 <sup>1</sup>
 
-Wer das Frequenzspektrum nach den Buchstaben a–f nutzen will, muss dies dem BAKOM vorgängig melden. Dies gilt für:
+Wer das Frequenzspektrum für eine der folgenden Anwendungen nutzen will, muss dies dem BAKOM vorgängig melden:[^15]
 
 - a. bestimmte Frequenzbereiche der Hochsee- oder Rheinschifffahrt oder für den Handsprechfunk mit digitalem Selektivruf (*Digital Selective Calling*; DSC) auf hoher See;
 - b. bestimmte Frequenzbereiche des Flugfunks, der Flugnavigation oder -überwachung;
 - c. unbediente oder fernbediente Amateur-Funkanlagen;
 - d. bestimmte Frequenzbereiche des Amateurfunks;
-- e. GPS-Repeater;
+- e.[^16] Repeater für globale Satellitennavigations-Systeme;
 - f. Bodenradar (*Ground Probing Radar*; GPR).
 
 <sup>2</sup> Die Meldung berechtigt dazu, diejenigen Bereiche zu nutzen, die in den technischen Nutzungsvorschriften des NaFZ festgelegt sind.
 
-<sup>3</sup> Das Frequenzspektrum in einem Bereich nach Absatz 1 Buchstaben a–d darf nur nutzen, wem ein Rufzeichen nach den Artikeln 47*d*–47*f*der Verordnung vom 6. Oktober 1997[^10] über die Adressierungselemente im Fernmeldebereich (AEFV) zugeteilt worden ist.
+<sup>3</sup> Das Frequenzspektrum in einem Bereich nach Absatz 1 Buchstaben a–d darf nur nutzen, wem ein Rufzeichen nach den Artikeln 47*d*–47*f*der Verordnung vom 6. Oktober 1997[^17] über die Adressierungselemente im Fernmeldebereich (AEFV) zugeteilt worden ist.
 
 ###### Art. 34 Art der Meldung und Bescheinigung
 
 <sup>1</sup> Die Meldung muss mit dem vom BAKOM zur Verfügung gestellten Formular eingereicht oder in dem vom BAKOM bezeichneten System elektronisch übermittelt werden.
 
-<sup>2</sup> Das BAKOM stellt eine Bescheinigung nach dem Radioreglement vom 17. November 1995[^11] für die in Artikel 33 Absatz 1 Buchstaben a und b genannten Frequenznutzungen aus.
+<sup>2</sup> Das BAKOM stellt eine Bescheinigung nach dem Radioreglement vom 17. November 1995[^18] für die in Artikel 33 Absatz 1 Buchstaben a und b genannten Frequenznutzungen aus.
 
 ###### Art. 35 Verbot der Frequenznutzung im Rahmen der Meldepflicht
 
@@ -348,21 +350,21 @@ Wer das Frequenzspektrum nach den Buchstaben a–f nutzen will, muss dies dem BA
 
 ###### Art. 36 Grundlagen der Nutzung von Hochsee-, Rhein- und Flugfunkanlagen
 
-<sup>1</sup> Die Nutzung von Funkanlagen auf einem Hochseeschiff richtet sich nach dem Radioreglement vom 17. November 1995[^12].
+<sup>1</sup> Die Nutzung von Funkanlagen auf einem Hochseeschiff richtet sich nach dem Radioreglement vom 17. November 1995[^19].
 
-<sup>2</sup> Die Nutzung von Funkanlagen auf einem Rheinschiff richtet sich nach dem Radioreglement, der Regionalen Vereinbarung vom 18. April 2012[^13] über den Binnenschifffahrtsfunk und dem Handbuch Binnenschifffahrtsfunk[^14].
+<sup>2</sup> Die Nutzung von Funkanlagen auf einem Rheinschiff richtet sich nach dem Radioreglement, der Regionalen Vereinbarung vom 18. April 2012[^20] über den Binnenschifffahrtsfunk und dem Handbuch Binnenschifffahrtsfunk[^21].
 
 <sup>3</sup>
 
 Für die Teilnahme am Flugfunk richtet sich die Nutzung der Funkanlagen nach:
 
 - a. dem Radioreglement;
-- b. Artikel 30 des Übereinkommens vom 7. Dezember 1944[^15] über die internationale Zivilluftfahrt;
-- c. Anhang 10 Band II des Übereinkommens vom 7. Dezember 1944[^16] über die internationale Zivilluftfahrt; vorbehalten bleiben die nach Artikel 38 des Übereinkommens von der Schweiz gemeldeten Abweichungen.
+- b. Artikel 30 des Übereinkommens vom 7. Dezember 1944[^22] über die internationale Zivilluftfahrt;
+- c. Anhang 10 Band II des Übereinkommens vom 7. Dezember 1944[^23] über die internationale Zivilluftfahrt; vorbehalten bleiben die nach Artikel 38 des Übereinkommens von der Schweiz gemeldeten Abweichungen.
 
 ###### Art. 37 Nutzung von Funkanlagen auf einem Hochseeschiff
 
-Wer eine Funkanlage auf einem Hochseeschiff nutzen will, das den Bestimmungen des Internationalen Übereinkommens vom 1. November 1974[^17] zum Schutz des menschlichen Lebens auf See (*Safety of Life at Sea*; SOLAS) unterstellt ist, muss eines der folgenden nach dem Radioreglement vom 17. November 1995[^18] ausgestellten Fähigkeitszeugnisse besitzen:
+Wer eine Funkanlage auf einem Hochseeschiff nutzen will, das den Bestimmungen des Internationalen Übereinkommens vom 1. November 1974[^24] zum Schutz des menschlichen Lebens auf See (*Safety of Life at Sea*; SOLAS) unterstellt ist, muss eines der folgenden nach dem Radioreglement vom 17. November 1995[^25] ausgestellten Fähigkeitszeugnisse besitzen:
 
 - a. Funkelektronikzeugnis 1. Klasse;
 - b. Funkelektronikzeugnis 2. Klasse;
@@ -371,7 +373,7 @@ Wer eine Funkanlage auf einem Hochseeschiff nutzen will, das den Bestimmungen de
 
 ###### Art. 38 Sportschifffahrt mit GMDSS-Anlagen
 
-Wer eine Funkanlage für das weltweite Seenot- und Sicherheitsfunksystem (*Global Maritime Distress and Safety System*; GMDSS) auf einem Wasserfahrzeug der Sportschifffahrt nutzen will, muss eines der folgenden nach dem Radioreglement vom 17. November 1995[^19] ausgestellten Fähigkeitszeugnisse besitzen:
+Wer eine Funkanlage für das weltweite Seenot- und Sicherheitsfunksystem (*Global Maritime Distress and Safety System*; GMDSS) auf einem Wasserfahrzeug der Sportschifffahrt nutzen will, muss eines der folgenden nach dem Radioreglement vom 17. November 1995[^26] ausgestellten Fähigkeitszeugnisse besitzen:
 
 - a. Fähigkeitszeugnis nach Artikel 37;
 - b. allgemeines Betriebszeugnis für die Sportschifffahrt (*Long Range Certifi**cate*);
@@ -379,7 +381,7 @@ Wer eine Funkanlage für das weltweite Seenot- und Sicherheitsfunksystem (*Globa
 
 ###### Art. 39 Sportschifffahrt ohne GMDSS-Anlagen
 
-Wer eine Funkanlage auf einem Wasserfahrzeug der Sportschifffahrt nutzen will, das nicht nach dem weltweiten Seenot- und Sicherheitsfunksystem ausgerüstet ist, muss eines der folgenden nach dem Radioreglement vom 17. November 1995[^20] ausgestellten Fähigkeitszeugnisse besitzen:
+Wer eine Funkanlage auf einem Wasserfahrzeug der Sportschifffahrt nutzen will, das nicht nach dem weltweiten Seenot- und Sicherheitsfunksystem ausgerüstet ist, muss eines der folgenden nach dem Radioreglement vom 17. November 1995[^27] ausgestellten Fähigkeitszeugnisse besitzen:
 
 - a. Fähigkeitszeugnis nach Artikel 37 oder 38;
 - b. allgemeines Zeugnis für Funkerinnen und Funker des beweglichen Hochseefunkdienstes;
@@ -395,7 +397,7 @@ Wer eine Handsprechfunkanlage mit DSC auf hoher See nutzen will, muss eines der 
 Wer eine Sprechfunkanlage auf einem Rheinschiff nutzen will, muss eines der folgenden Fähigkeitszeugnisse besitzen:
 
 - a. Fähigkeitszeugnis nach Artikel 37, 38 oder 39;
-- b. UKW-Sprechfunkausweis nach der Regionalen Vereinbarung vom 18. April 2012[^21] über den Binnenschifffahrtsfunk.
+- b. UKW-Sprechfunkausweis nach der Regionalen Vereinbarung vom 18. April 2012[^28] über den Binnenschifffahrtsfunk.
 
 ###### Art. 42 Fähigkeitszeugnisse für die Teilnahme am Flugfunk
 
@@ -428,7 +430,7 @@ Wer an Bord eines Luftfahrzeugs Funkanlagen für die Teilnahme am Flugfunk nutzt
 
 Das Fähigkeitszeugnis für die Teilnahme am Flugfunk an Bord eines Luftfahrzeugs im Sichtflug setzt voraus:
 
-- a. den besuchten Kurs im Theoriefach Kommunikation für Pilotinnen und Piloten für Leichtluftfahrzeuge oder für Privatpilotinnen und Privatpiloten <br> bei einer Flugschule, die nach Anhang VII oder VIII der Verordnung (EU) Nr. 1178/2011[^22] zur Durchführung dieser Theoriekurse befugt ist;
+- a. den besuchten Kurs im Theoriefach Kommunikation für Pilotinnen und Piloten für Leichtluftfahrzeuge oder für Privatpilotinnen und Privatpiloten <br> bei einer Flugschule, die nach Anhang VII oder VIII der Verordnung (EU) Nr. 1178/2011[^29] zur Durchführung dieser Theoriekurse befugt ist;
 - b. die bestandene Prüfung im Theoriefach Kommunikation für Pilotinnen und Piloten für Leichtluftfahrzeuge oder für Privatpilotinnen und Privatpiloten; und
 - c. die bestandene Tischprüfung im Sichtflug.
 
@@ -440,7 +442,7 @@ Das Fähigkeitszeugnis für die Teilnahme am Flugfunk an Bord eines Luftfahrzeug
 - b. die bestandene Prüfung im Theoriefach Kommunikation zum Erwerb einer Instrumentenflugberechtigung; und
 - c. die bestandene Tischprüfung im Instrumentenflug.
 
-<sup>3</sup> Für die Prüfung im Theoriefach Kommunikation im Sichtflug gelten die von der Agentur der Europäischen Union für Flugsicherheit (EASA) zu Anhang I der Verordnung 1178/2011 herausgegebenen «Acceptable Means of Compliance and Guidance Material to Part-FCL (AMC and GM)»[^23]; AMC 1 FCL.210, Ziffer I.4; FCL.215 und AMC 1 FCL.115; FCL.120, Ziffer I.4.
+<sup>3</sup> Für die Prüfung im Theoriefach Kommunikation im Sichtflug gelten die von der Agentur der Europäischen Union für Flugsicherheit (EASA) zu Anhang I der Verordnung 1178/2011 herausgegebenen «Acceptable Means of Compliance and Guidance Material to Part-FCL (AMC and GM)»[^30]; AMC 1 FCL.210, Ziffer I.4; FCL.215 und AMC 1 FCL.115; FCL.120, Ziffer I.4.
 
 <sup>4</sup> Für die Prüfung im Theoriefach Kommunikation für Instrumentenflug gelten die von der Agentur der Europäischen Union für Flugsicherheit (EASA) zu Anhang I der Verordnung 1178/2011 herausgegebenen «Acceptable Means of Compliance and Guidance Material to Part-FCL (AMC and GM)»; AMC 1 FCL.310; FCL.515(b); FCL.615(b), Ziffer I.4.
 
@@ -458,7 +460,7 @@ Die Teilnahme am Amateurfunkdienst setzt voraus:
   - 2. Radiotelegrafistenausweis,
   - 3. Radiotelefonistenausweis für den Amateurfunk,
   - 4. Einsteigerausweis für Funkamateurinnen und Funkamateure;
-- b. ein vom BAKOM zugeteiltes Rufzeichen nach Artikel 47*f* AEFV[^24].
+- b. ein vom BAKOM zugeteiltes Rufzeichen nach Artikel 47*f* AEFV[^31].
 
 <sup>2</sup> Unbediente Amateurfunkanlagen dürfen nur von Amateurfunkvereinen in Betrieb genommen werden.
 
@@ -533,7 +535,9 @@ Das BAKOM kann ausländische Fähigkeitszeugnisse anerkennen. Vorbehalten bleibe
 
 ###### Art. 53 Bewilligungspflicht und -entzug
 
-<sup>1</sup> Funkanlagen nach Artikel 6 Absatz 2 FAV[^25] dürfen nur mit der Bewilligung des BAKOM in Betrieb genommen, erstellt und betrieben werden.
+<sup>1</sup> Funkanlagen nach Artikel 6 Absatz 2 FAV[^32] dürfen nur mit der Bewilligung des BAKOM in Betrieb genommen, erstellt und betrieben werden.
+
+<sup>1bis</sup> Eine Bewilligung können die Behörden nach Artikel 27 Absatz 4 Buchstaben a–d FAV[^33] beantragen.[^34]
 
 <sup>2</sup> Bei Nichteinhalten der Bewilligung kann das BAKOM diese entschädigungslos entziehen.
 
@@ -547,7 +551,7 @@ Das BAKOM kann ausländische Fähigkeitszeugnisse anerkennen. Vorbehalten bleibe
 
 ###### Art. 55 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Das BAKOM bewilligt den Betrieb von störenden Fernmeldeanlagen sowie von Ortungs- und Überwachungssystemen, welche die Anforderungen nach Artikel 6 Absatz 1 FAV[^26] nicht erfüllen, nur, wenn die Gesuchstellerin darlegen kann, dass durch den Betrieb keine anderen öffentlichen Interessen oder Interessen Dritter übermässig beeinträchtigt werden.
+<sup>1</sup> Das BAKOM bewilligt den Betrieb von störenden Fernmeldeanlagen sowie von Funkanlagen nach Artikel 6 Absatz 2 FAV[^35] nur, wenn die Gesuchstellerin darlegen kann, dass durch den Betrieb keine anderen öffentlichen Interessen oder Interessen Dritter übermässig beeinträchtigt werden.[^36]
 
 <sup>2</sup> Es bewilligt den Betrieb von fest installierten störenden Fernmeldeanlagen, wenn diese ausserhalb der Orte nach Artikel 56 Absatz 1 keine Störungen des Fernmeldeverkehrs verursachen.
 
@@ -557,7 +561,7 @@ Das BAKOM kann ausländische Fähigkeitszeugnisse anerkennen. Vorbehalten bleibe
 
 <sup>2</sup> Mobile störende Fernmeldeanlagen dürfen von den Polizei- und Strafvollzugsbehörden und dem NDB nur betrieben werden, wenn dadurch eine unmittelbare und schwere Gefahr für Leib oder Leben abgewendet werden kann. Nach vorgängiger Benachrichtigung des BAKOM dürfen sie zeitlich befristet mit geringer Leistung auch zur Neutralisierung von Ortungs- und Überwachungssystemen betrieben werden.
 
-<sup>3</sup> Mobile störende Fernmeldeanlagen dürfen von der Armee bei Einsätzen nach Artikel 65 des Militärgesetzes vom 3. Februar 1995[^27] sowie zum Eigenschutz nur betrieben werden, wenn dadurch entweder eine unmittelbare und schwere Gefahr für Leib und Leben oder eine schwere Bedrohung für besondere militärische Güter abgewendet werden kann. Nach vorgängiger Benachrichtigung des BAKOM darf die Armee solche Fernmeldeanlagen auch zur Neutralisierung von Ortungs- und Überwachungssystemen zeitlich befristet mit geringer Leistung betreiben.
+<sup>3</sup> Mobile störende Fernmeldeanlagen dürfen von der Armee bei Einsätzen nach Artikel 65 des Militärgesetzes vom 3. Februar 1995[^37] sowie zum Eigenschutz nur betrieben werden, wenn dadurch entweder eine unmittelbare und schwere Gefahr für Leib und Leben oder eine schwere Bedrohung für besondere militärische Güter abgewendet werden kann. Nach vorgängiger Benachrichtigung des BAKOM darf die Armee solche Fernmeldeanlagen auch zur Neutralisierung von Ortungs- und Überwachungssystemen zeitlich befristet mit geringer Leistung betreiben.
 
 <sup>4</sup> Mobile störende Fernmeldeanlagen dürfen zur Erprobung von Fernmeldeanlagen, die für die Armee bestimmt sind, von der Armee und dem Bundesamt für Rüstung zeitlich und örtlich befristet betrieben werden, sofern dafür eine Sonderbewilligung des BAKOM vorliegt.
 
@@ -581,6 +585,22 @@ Das Gesuch für Änderungen an fest installierten störenden Fernmeldeanlagen, d
 
 <sup>3</sup> Das BAKOM ist über die Ursache der Störung und die eingeleiteten Massnahmen zur Störungsbehebung zu informieren.
 
+# 6a. Kapitel:[^38] Funkanlagen zur Wahrung der öffentlichen Sicherheit, die von Wirtschaftsakteurinnen zu Vorführungs-, Test- oder Reparaturzwecken betrieben werden
+
+###### Art. 59a
+
+<sup>1</sup> Wer eine Funkanlage nach Artikel 6 Absatz 2 FAV[^39] zu Vorführungs-, Test- oder Reparaturzwecken erstellen und betreiben will, benötigt eine Bewilligung des BAKOM.
+
+<sup>2</sup> Das Gesuch richtet sich nach Artikel 54.
+
+<sup>3</sup> Das BAKOM erteilt die Bewilligung, wenn der aktuelle oder zukünftige Regelbetrieb im beanspruchten Frequenzbereich nicht übermässig beeinträchtigt wird.
+
+<sup>4</sup> Es bestimmt den Rahmen des Betriebs bei der Vorführung, insbesondere die Dauer und den Ort der Vorführung sowie die für die Aussendungen zulässigen Frequenzbänder. Aussendungen ausserhalb dieser Bänder müssen so tief wie möglich sein.
+
+<sup>5</sup> Behörden und Personen nach Artikel 27 Absatz 4 FAV dürfen an den Vorführungen teilnehmen.
+
+<sup>6</sup> Bei Nichteinhalten der Bewilligung kann das BAKOM diese entschädigungslos entziehen.
+
 # 7. Kapitel: Schlussbestimmungen
 
 ###### Art. 60 Vollzug
@@ -597,7 +617,7 @@ Das Gesuch für Änderungen an fest installierten störenden Fernmeldeanlagen, d
 
 ###### Art. 62 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 9. März 2007[^28] über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
+Die Verordnung vom 9. März 2007[^40] über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
 
 ###### Art. 63 Übergangsbestimmungen
 
@@ -606,14 +626,14 @@ Die Verordnung vom 9. März 2007[^28] über Frequenzmanagement und Funkkonzessio
 Mit Inkrafttreten dieser Verordnung:
 
 - a. verlieren die Konzessionen zur Teilnahme am Amateurfunkdienst und am Flugfunk sowie die Konzessionen zur Nutzung von Funkanlagen auf Hochsee- und Rheinschiffen ihre Gültigkeit;
-- b. gelten die mit den Konzessionen nach Buchstabe a vergebenen Rufzeichen und Kennungen als zugeteilt im Sinne der Artikel 47*d*–47*f* AEFV[^29];
+- b. gelten die mit den Konzessionen nach Buchstabe a vergebenen Rufzeichen und Kennungen als zugeteilt im Sinne der Artikel 47*d*–47*f* AEFV[^41];
 - c. können die mit den Konzessionen nach Buchstabe a ausgestellten Dokumente «Ship Station Licence», «Aircraft Station Licence» sowie die Lichtbildausweise zum Amateurfunk bis zum Verzicht auf das zugrundeliegende Rufzeichen und die Kennung oder bis zu deren Widerruf weiter genutzt werden;
 - d. gelten Konzessionärinnen und Konzessionäre von nach Buchstabe a vergebenen Konzessionen als gemeldet im Sinne von Artikel 33;
 - e. behalten die gestützt auf bisheriges Recht erworbenen Fähigkeitsausweise ihre Gültigkeit;
-- f. gelten die gestützt auf die Regionale Vereinbarung vom 1. Oktober 1976[^30] über den Rheinfunkdienst erworbene Sprechfunkausweise als UKW-Sprechfunkausweis im Sinne von Artikel 41 Buchstabe b;
+- f. gelten die gestützt auf die Regionale Vereinbarung vom 1. Oktober 1976[^42] über den Rheinfunkdienst erworbene Sprechfunkausweise als UKW-Sprechfunkausweis im Sinne von Artikel 41 Buchstabe b;
 - g. behalten Bordradiotelefonistenausweise ihre Gültigkeit und gelten als Fähigkeitszeugnis für die Teilnahme am Flugfunk im Sichtflug nach Artikel 42 Absatz 2 Buchstabe a.
 
-<sup>2</sup> Funkkonzessionen für die analoge Verbreitung von Radioprogrammen können vom BAKOM auf Gesuch hin bis zum 31. Dezember 2024 verlängert werden, sofern dies für eine geordnete Umsetzung des Übergangs von der analogen auf die digitale Verbreitung erforderlich ist. Das BAKOM kann verlängerte Konzessionen widerrufen, sofern dies für die geordnete Umsetzung des Übergangs von der analogen auf die digitale Verbreitung erforderlich ist. Der Widerruf wird sechs Monate im Voraus verfügt.
+<sup>2</sup> Funkkonzessionen für die analoge Verbreitung von Radioprogrammen behalten ihre Gültigkeit über ihr bisheriges Ablaufdatum hinaus bis zum 31. Dezember 2026.[^43]
 
 ###### Art. 64 Inkrafttreten
 
@@ -622,30 +642,43 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^1]: SR 784.10
 [^2]: SR 784.40
 [^3]: SR 0.784.403.1
-[^4]: SR 784.101.2
-[^5]: SR 0.784.403.1
-[^6]: SR 784.106
-[^7]: SR 784.401
-[^8]: BBl 2011 525
-[^9]: Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker, Weinbergstrasse 47, 8006 Zürich.
-[^10]: SR 784.104
-[^11]: SR 0.784.403.1
-[^12]: SR 0.784.403.1
-[^13]: Der Text der Vereinbarung kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, gegen Bezahlung bezogen oder kostenlos unter www.rainwat.bipt.be > Arrangement abgerufen werden.
-[^14]: Der Text des Handbuchs kann beim Bundesamt für Kommunikation, Zukunftsstrasse 44, 2501 Biel gegen Bezahlung bezogen oder kostenlos unter www.ccr-zkr.org > Dokumente > ZKR Verordnungen abgerufen werden.
-[^15]: SR 0.748.0
-[^16]: Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt unter www.bazl.admin.ch > Für Fachleute > Regulation und Grundlagen kostenlos abgerufen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int) kostenpflichtig bezogen werden.
-[^17]: SR 0.747.363.33
+[^4]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^5]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^6]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^7]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^8]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^9]: SR 784.101.2
+[^10]: SR 0.784.403.1
+[^11]: SR 784.106
+[^12]: SR 784.401
+[^13]: BBl 2011 525
+[^14]: Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker, Weinbergstrasse 47, 8006 Zürich.
+[^15]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^16]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^17]: SR 784.104
 [^18]: SR 0.784.403.1
 [^19]: SR 0.784.403.1
-[^20]: SR 0.784.403.1
-[^21]: Der Text der Vereinbarung kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, gegen Bezahlung bezogen oder kostenlos unter www.rainwat.bipt.be > Arrangement abgerufen werden.
-[^22]: Verordnung (EU) Nr. 1178/2011 der Kommission vom 3. November 2011 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf das fliegende Personal in der Zivilluftfahrt gemäss der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates, in der für die Schweiz gemäss Ziffer 3 des Anhangs des Abkommens vom 21. Juni 1999 (SR 0.748.127.192.68) zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr jeweils verbindlichen Fassung.
-[^23]: «Acceptable Means of Compliance»: Von der EASA festgelegte und zuletzt durch Beschluss vom 18. März 2020 geänderte annehmbare Nachweisverfahren, verabschiedet gemäss den Bestimmungen nach Ziffer 3 des Anhangs des Abkommens vom 21. Juni 1999 (SR 0.784.127.192.68) zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr.
-[^24]: SR 784.104
-[^25]: SR 784.101.2
-[^26]: SR 784.101.2
-[^27]: SR 510.10
-[^28]: [AS 2007 1005 7085, 2008 1913, 2009 5841, 2012 6569, 2014 4171, 2015 425 4425, 2016 119 Art. 30 Abs. 3 179 Art. 43 Abs. 2, 2017 4151 Anhang 4 Ziff. II 13 5931 Anhang Ziff. 1]
-[^29]: SR 784.104
-[^30]: SR 0.747.224.178
+[^20]: Der Text der Vereinbarung kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, gegen Bezahlung bezogen oder kostenlos unter: www.bipt.be > Arrangement abgerufen werden.
+[^21]: Der Text des Handbuchs kann beim Bundesamt für Kommunikation, Zukunftsstrasse 44, 2501 Biel gegen Bezahlung bezogen oder kostenlos unter: www.ccr-zkr.org > Dokumente > ZKR Verordnungen abgerufen werden.
+[^22]: SR 0.748.0
+[^23]: Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt unter: www.bazl.admin.ch > Für Fachleute > Regulation und Grundlagen kostenlos abgerufen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int) kostenpflichtig bezogen werden.
+[^24]: SR 0.747.363.33
+[^25]: SR 0.784.403.1
+[^26]: SR 0.784.403.1
+[^27]: SR 0.784.403.1
+[^28]: Der Text der Vereinbarung kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, gegen Bezahlung bezogen oder kostenlos unter: www.bipt.be > Arrangement abgerufen werden.
+[^29]: Verordnung (EU) Nr. 1178/2011 der Kommission vom 3. November 2011 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf das fliegende Personal in der Zivilluftfahrt gemäss der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates, in der für die Schweiz gemäss Ziffer 3 des Anhangs des Abkommens vom 21. Juni 1999 (SR 0.748.127.192.68) zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr jeweils verbindlichen Fassung.
+[^30]: «Acceptable Means of Compliance»: Von der EASA festgelegte und zuletzt durch Beschluss vom 18. März 2020 geänderte annehmbare Nachweisverfahren, verabschiedet gemäss den Bestimmungen nach Ziffer 3 des Anhangs des Abkommens vom 21. Juni 1999 (SR 0.784.127.192.68) zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr.
+[^31]: SR 784.104
+[^32]: SR 784.101.2
+[^33]: SR 784.101.2
+[^34]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^35]: SR 784.101.2
+[^36]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^37]: SR 510.10
+[^38]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 722).
+[^39]: SR 784.101.2
+[^40]: [AS 2007 1005, 7085; 2008 1913; 2009 5841; 2012 6569; 2014 4171; 2015 425, 4425; 2016 119 Art. 30 Abs. 3, 179 Art. 43 Abs. 2, 2017 4151 Anhang 4 Ziff. II 13, 5931 Anhang Ziff. 1]
+[^41]: SR 784.104
+[^42]: SR 0.747.224.178
+[^43]: Fassung gemäss Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 613).
