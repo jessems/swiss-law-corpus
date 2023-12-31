@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20230101-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>sull’asilo relativa a questioni procedurali
 
 (Ordinanza 1 sull’asilo, OAsi 1)
 
-dell’11 agosto 1999 (Stato 1° gennaio 2023)
+dell’11 agosto 1999 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -762,12 +762,12 @@ Allegato 3
 | Appenzello Interno | 0,2 | Sciaffusa | 1,0 |
 | Basilea Campagna | 3,4 | Svitto | 1,9 |
 | Basilea Città | 2,2 | Soletta | 3,2 |
-| Berna | 12,0 | San Gallo | 5,9 |
+| Berna | 11,9 | San Gallo | 6,0 |
 | Friburgo | 3,8 | Ticino | 4,0 |
 | Ginevra | 5,8 | Turgovia | 3,3 |
 | Glarona | 0,5 | Uri | 0,4 |
 | Grigioni | 2,3 | Vaud | 9,4 |
-| Giura | 0,9 | Vallese | 4,0 |
+| Giura | 0,8 | Vallese | 4,1 |
 | Lucerna | 4,8 | Zugo | 1,5 |
 | Neuchâtel | 2,0 | Zurigo | 17,9 |
 
