@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214592/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233380/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 635.1.1
 Loi sur les droits de mutation et les droits sur les gages
 immobiliers (LDMG)
-du 01.05.1996 (version entrée en vigueur le 01.01.2022)
+du 01.05.1996 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 15 al. 1 de la Constitution du canton de Fribourg du 7 mai 1857;
@@ -339,6 +339,44 @@ g) Acquisition ou accroissement d'une participation
 1
 Pour l'acquisition ou l'accroissement d'une participation dans une société
 immobilière, la base de calcul est donnée par la valeur vénale attribuée à l'immeuble en proportion des actions ou des parts sociales acquises.
+Art. 19a
+
+Transferts immobiliers – Cas particuliers
+h) Acquisition d'un premier logement
+1
+En cas d'acquisition de la propriété juridique d'un premier logement destiné
+à l'habitation principale de l'acquéreur, la base de calcul est réduite de
+500'000 francs lorsque le prix global du terrain et de l'ouvrage n'excède pas
+1'000'000 francs et de 250'000 francs lorsque le prix global se situe entre
+1'000'001 francs et 1'500'000 francs. Si le prix global est supérieur à
+1'500'000 francs ou si la base de calcul est donnée par la valeur du terrain
+uniquement, sans la valeur de la construction, aucune déduction n'est accordée.
+L'habitation doit être affectée essentiellement à l'usage personnel de l'acquéreur, d'une manière immédiate et pendant au moins deux ans, sans interruption, à compter du jour où celui-ci y élit domicile.
+2
+S'il y a plusieurs acquéreurs et que seul l'un d'eux remplit les conditions prévues à l'alinéa 1, le montant exonéré de 500'000 francs respectivement de
+250'000 francs valant pour le logement tout entier est réduit proportionnellement à la part acquise par celui-ci. Il en va de même si l'acquisition porte uniquement sur une part de propriété collective d'un premier logement et que
+l'acquéreur remplit les conditions énoncées à l'alinéa 1.
+Dans tous les cas, une déduction ne peut être admise que pour la première
+part de propriété collective acquise. Toute acquisition de part supplémentaire,
+notamment à l'occasion d'un partage du premier logement, ne donne lieu à
+aucune déduction.
+3
+L'acte notarié contient l'attestation de l'acquéreur selon laquelle la condition
+du premier logement est réalisée et selon laquelle le logement acquis sera utilisé essentiellement et personnellement par celui-ci à des fins d'habitation
+principale, d'une manière immédiate et pendant au moins deux ans.
+8
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
+Si l'une des conditions énoncées à l'alinéa 1 n'est pas réalisée ou cesse de
+l'être, l'acquéreur est tenu de l'annoncer dans les trente jours au registre foncier compétent, qui procède au rappel des droits et des centimes additionnels,
+sauf en cas de décès.
+5
+L'application des dispositions pénales est réservée.
+4
+
 Art. 20
 Gages immobiliers
 1
@@ -369,14 +407,7 @@ sur l'encouragement de la construction et de l'accession à la propriété.
 3
 Ils sont prélevés au taux de 0,35 % pour les cessions des gages immobiliers
 visés à l'alinéa 2.
-
-8
-
-Droits de mutation et droits sur les gages immobiliers – L
-
 4
-
-635.1.1
 
 Autorités d'application
 
@@ -385,7 +416,16 @@ Autorités
 1
 Les autorités d'application sont:
 a) le Conseil d'Etat;
-b) la Direction dont relève l'impôt sur les mutations immobilières 2) (ciaprès: la Direction);
+
+9
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
+b)
+
+la Direction dont relève l'impôt sur les mutations immobilières 2) (ciaprès: la Direction);
 c) les Registres fonciers;
 d) le service chargé de l'encaissement 3).
 2
@@ -414,6 +454,11 @@ Elle statue:
 a) sur les réclamations dans les cas prévus par la présente loi;
 b) sur les cas d'exonération prévus à l'article 9 al. 1 let. a à e bis; ces cas
 peuvent faire l'objet d'une demande d'exonération préalable à l'opération de transfert immobilier;
+c) sur les cas de remise.
+3
+Elle prononce les amendes prévues par la présente loi pour les contraventions et dénonce au juge pénal ordinaire les cas d'infraction visés à l'article 58
+al. 1
+
 2)
 3)
 4)
@@ -425,16 +470,12 @@ Actuellement: Service cantonal des contributions.
 Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de
 l'environnement.
 
-9
+10
 
 Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
 
-c) sur les cas de remise.
-3
-Elle prononce les amendes prévues par la présente loi pour les contraventions et dénonce au juge pénal ordinaire les cas d'infraction visés à l'article 58
-al. 1
 Art. 27
 Attributions – Registres fonciers
 1
@@ -472,17 +513,16 @@ Les parties et leurs représentants à l'acte, l'officier public instrumentant e
 commune concernée doivent fournir les indications complémentaires qui leur
 sont demandées; les articles 142, 149, 159, 160 et 162 de la loi du 6 juin 2000
 sur les impôts cantonaux directs sont au surplus applicables.
+4
+Si les prestations convenues ne sont pas chiffrées ou ne paraissent pas correspondre à la valeur vénale ou réelle, ou si des éléments suffisants font défaut, les Registres fonciers peuvent fixer les droits par appréciation sur la
+base des données dont ils disposent, au besoin après avoir soumis le cas à une
+commission d'estimation.
 
-10
+11
 
 Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
-
-Si les prestations convenues ne sont pas chiffrées ou ne paraissent pas correspondre à la valeur vénale ou réelle, ou si des éléments suffisants font défaut, les Registres fonciers peuvent fixer les droits par appréciation sur la
-base des données dont ils disposent, au besoin après avoir soumis le cas à une
-commission d'estimation.
-4
 
 Art. 30
 Eléments – sans inscription au registre foncier
@@ -516,14 +556,7 @@ parties, elle en indique les motifs essentiels.
 Le bordereau est adressé au débiteur avec l'indication d'un délai de paiement
 de trente jours, des conséquences prévues aux articles 42 et 43 et de la voie
 de droit utilisable.
-
-11
-
-Droits de mutation et droits sur les gages immobiliers – L
-
 6
-
-635.1.1
 
 Voies de droit
 
@@ -535,6 +568,12 @@ Le débiteur peut, dans les trente jours dès la notification du bordereau, inte
 Une réclamation peut également être interjetée, dans les trente jours, contre
 les décisions relatives au rappel, à une contravention, à une restitution de l'indu, à une exonération prise en application de l'article 9 al. 1 let. a à e bis ou à
 l'intérêt moratoire ou rémunératoire.
+12
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 33
 Réclamation – Autorités
 1
@@ -567,13 +606,6 @@ preuve.
 3
 Les décisions sur réclamation doivent être motivées et indiquer la voie de
 droit utilisable.
-
-12
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 Art. 37
 Recours – Décisions sujettes à recours
 1
@@ -587,6 +619,12 @@ Recours – Procédure
 1
 La procédure de recours est régie par le code de procédure et de juridiction
 administrative, sous réserve des dispositions qui suivent.
+13
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 39
 Recours – Effet suspensif
 1
@@ -625,13 +663,6 @@ de l'encaissement dans un délai de trente jours.
 2
 Pour les droits et les centimes additionnels non payés dans le délai, il est dû
 dès l'échéance un intérêt moratoire aux conditions fixées par la Direction.
-
-13
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 Art. 43
 Sommation - Poursuite
 1
@@ -645,6 +676,12 @@ Si le débiteur n'a pas de domicile en Suisse ou si un séquestre a été ordonn
 sur tout ou partie de ses biens, une poursuite peut être introduite sans sommation préalable.
 4
 Les frais de perception sont mis à la charge du débiteur.
+14
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 44
 Garanties
 1
@@ -677,15 +714,8 @@ Rappel
 1
 Lorsque, en raison de faits ou de moyens de preuve que l'autorité compétente ne pouvait pas connaître, une taxation définitive est restée incomplète,
 même en l'absence de faute du débiteur, l'autorité de taxation procède au rappel des droits et des centimes additionnels.
-14
-
-Droits de mutation et droits sur les gages immobiliers – L
 2
-
-635.1.1
-
 L'application des dispositions pénales est réservée.
-
 Art. 48
 Demande en restitution de l'indu – Conditions
 1
@@ -695,7 +725,16 @@ a) lorsque l'opération soumise à prélèvement est frappée d'annulation judic
 b) lorsque les parties ont annulé l'opération soumise à prélèvement et que
 le débiteur apporte la preuve que les conditions d'une cause légale de
 nullité ou d'annulabilité sont réunies;
-c) lorsque la décision en vertu de laquelle il a payé est annulée ou modifiée par suite de réclamation, de recours ou de révision;
+
+15
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
+c)
+
+lorsque la décision en vertu de laquelle il a payé est annulée ou modifiée par suite de réclamation, de recours ou de révision;
 d) lorsque, par erreur, il a payé ce qu'il ne devait pas ou plus qu'il ne devait;
 e) lorsque les conditions posées par l'article 86 de la loi fédérale du 11
 avril 1889 sur la poursuite pour dettes et la faillite sont remplies.
@@ -725,13 +764,6 @@ de soustraction, enfreint intentionnellement ou par négligence une obligation
 qui lui incombe en vertu de la présente loi ou d'une mesure prise en application de celle-ci est passible d'une amende de 1000 francs au plus.
 2
 Dans les cas graves ou de récidive, l'amende est de 10'000 francs au plus.
-
-15
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 Art. 52
 
 Contraventions – Inobservation du devoir d'informer et du devoir
@@ -745,17 +777,24 @@ Dans les cas graves ou de récidive, l'amende est de 5000 francs au plus.
 Les alinéas 1 et 2 sont également applicables à l'officier public instrumentant qui ne respecte pas les délais ou les devoirs de diligence prévus par des
 dispositions légales particulières et relatifs à une réquisition d'inscription au
 registre foncier portant sur une opération soumise aux droits.
+
+16
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 53
 
 Contraventions – Soustraction
 a) Commission
 1
-Le débiteur qui, intentionnellement ou par négligence, aura fait en sorte
-qu'une taxation ne soit pas effectuée alors qu'elle aurait dû l'être, notamment
-en n'annonçant pas dans le délai légal une opération ou la réalisation d'une
-condition fondant un prélèvement, aura fait en sorte qu'une taxation définitive
-soit incomplète ou aura obtenu une restitution illégale ou une remise injustifiée est passible d'une amende allant d'une à quatre fois le montant des droits
-soustraits.
+Est passible d'une amende allant d'une à quatre fois le montant des droits
+soustraits le débiteur qui, intentionnellement ou par négligence:
+a) aura fait en sorte qu'une taxation ne soit pas effectuée alors qu'elle aurait dû l'être, notamment en n'annonçant pas dans le délai légal une opération ou la réalisation d'une condition fondant un prélèvement;
+b) aura fait en sorte qu'une taxation définitive soit incomplète;
+c) aura obtenu une restitution illégale (art. 48), une remise injustifiée (art.
+46) ou une réduction indue de la base de calcul (art. 19a).
 2
 Lorsque le débiteur annonce spontanément la soustraction, l'amende est en
 règle générale réduite jusqu'à la moitié des droits soustraits.
@@ -780,17 +819,10 @@ amende de 10'000 francs au plus. Dans les cas graves ou de récidive,
 l'amende est de 20'000 francs au plus.
 2
 En outre, le paiement solidaire des droits et des centimes additionnels soustraits pourra être exigé de l'instigateur ou du complice.
-16
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
+3
 La présente disposition est également applicable, par analogie, à la personne
 morale qui aura incité, prêté son assistance ou participé, dans l'exercice de
 son activité, à la soustraction commise par un tiers.
-3
-
 Art. 56
 Contraventions – Contravention au profit d'une personne morale
 1
@@ -798,6 +830,13 @@ Lorsqu'une contravention a été commise au profit d'une personne morale,
 celle-ci est punissable de l'amende.
 2
 L'article 55 est par ailleurs réservé à l'égard des organes ou des représentants de la personne morale.
+
+17
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 57
 Contraventions – Procédure
 1
@@ -833,24 +872,22 @@ Droits et centimes additionnels – Taxation
 Le droit de taxer se prescrit par cinq ans à compter du jour de la conclusion
 de l'acte soumis à prélèvement ou de la réalisation d'une condition fondant le
 prélèvement.
-
-17
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
+2
 Il se périme par dix ans à compter de ce jour, sous réserve d'un délai plus
 long du droit de sanctionner.
 3
 En matière d'exploitation de la substance d'un immeuble, le droit de procéder à la taxation annuelle se prescrit par cinq ans à compter de la fin de la période fiscale. La péremption est acquise dix ans après la fin de la période fiscale, sous réserve d'un délai plus long du droit de sanctionner.
-2
-
 Art. 61
 Droits et centimes additionnels – Rappel
 1
 Le droit de procéder au rappel des droits et des centimes additionnels se périme par dix ans à compter du jour où la taxation est devenue définitive, sous
 réserve d'une délai plus long du droit de sanctionner.
+18
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 62
 Droits et centimes additionnels – Créances
 1
@@ -884,14 +921,7 @@ est applicable.
 2
 La péremption est acquise par dix ans à compter du jour où le prononcé est
 devenu définitif.
-
-18
-
-Droits de mutation et droits sur les gages immobiliers – L
-
 10
-
-635.1.1
 
 Dispositions transitoires et finales
 
@@ -904,6 +934,18 @@ Art. 67a Droit transitoire relatif à la modification du 16 octobre 2020
 1
 L'article 9 al. 1 let. a1, de même que les articles 16a, 30 al. 2a et 60 al. 3
 s'appliquent aux opérations passées avant l'entrée en vigueur de la modification du 16 octobre 2020 de la présente loi et ne faisant pas l'objet d'une taxation entrée en force.
+
+19
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
+Art. 67b Droit transitoire relatif à la modification du 6 septembre 2023
+1
+Les modifications introduites par la loi du 6 septembre 2023 (ROF
+2023_072) s'appliquent aux actes donnant lieu au transfert conclus dès le 1 er
+janvier 2024.
 Art. 68
 Modifications – Loi sur les droits d'enregistrement
 1
@@ -930,13 +972,6 @@ Modifications – Loi sur les impôts communaux et paroissiaux
 La loi du 10 mai 1963 sur les impôts communaux et paroissiaux (RSF
 632.1) est modifiée comme il suit:
 ...
-
-19
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 Art. 72
 
 Modifications – Loi portant imposition spéciale des immeubles
@@ -950,6 +985,12 @@ Modifications – Décret relatif aux réserves de terrains à bâtir
 1
 Le décret du 11 mai 1977 relatif aux réserves de terrains à bâtir (RSF 900.4)
 est modifié comme il suit:
+20
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 ...
 Art. 74
 
@@ -982,19 +1023,14 @@ Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la
 date d'entrée en vigueur. 6)
-6)
-
-Date d'entrée en vigueur: 1er janvier 1997 (ACE 10.09.1996).
-
-20
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
 
 Approbation
 La modification du 08.09.2011 a été approuvée par le Département fédéral de
 justice et police le 21.12.2011.
+
+6)
+
+Date d'entrée en vigueur: 1er janvier 1997 (ACE 10.09.1996).
 
 21
 
@@ -1287,6 +1323,12 @@ Elément touché
 16.10.2020
 16.10.2020
 05.11.2021
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
 
 Art. 3 al. 1, c)
 Art. 4 al. 1
@@ -1304,6 +1346,12 @@ Art. 60 al. 3
 Art. 67
 Art. 67a
 Art. 9 al. 1, l)
+Art. 19a
+Art. 53 al. 1
+Art. 53 al. 1, a)
+Art. 53 al. 1, b)
+Art. 53 al. 1, c)
+Art. 67b
 
 Type de
 modification
@@ -1323,6 +1371,12 @@ introduit
 titre modifié
 introduit
 modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -1342,6 +1396,12 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Source (ROF depuis 2002)
 
@@ -1368,12 +1428,6 @@ vigueur
 01.01.2005
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2021
-01.01.2001
-01.01.2003
-01.01.2008
-01.01.2021
 
 Source (ROF depuis 2002)
 
@@ -1393,6 +1447,12 @@ Source (ROF depuis 2002)
 2020_141
 2020_141
 2021_144
+2023_072
+2023_072
+2023_072
+2023_072
+2023_072
+2023_072
 
 Tableau des modifications – Par article
 Elément touché
@@ -1417,12 +1477,6 @@ Art. 11
 Art. 12
 Art. 12
 Art. 14
-Art. 15
-Art. 16a
-Art. 24
-Art. 24
-Art. 24
-Art. 24 al. 2
 
 Type de
 modification
@@ -1443,12 +1497,6 @@ modifié
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 modifié
@@ -1476,12 +1524,6 @@ Adoption
 18.11.2004
 08.10.2013
 08.10.2013
-08.10.2013
-16.10.2020
-06.06.2000
-14.11.2002
-14.09.2007
-16.10.2020
 
 23
 
@@ -1506,15 +1548,16 @@ BL/AGS 1996 f 185 / d 187
 2004_140
 2013_084
 2013_084
-2013_084
-2020_141
-BL/AGS 2000 f 267 / d 259
-2002_120
-2007_090
-2020_141
 
 Droits de mutation et droits sur les gages immobiliers – L
 Elément touché
+Art. 15
+Art. 16a
+Art. 19a
+Art. 24
+Art. 24
+Art. 24
+Art. 24 al. 2
 Art. 24 al. 3
 Art. 24 al. 4
 Art. 26
@@ -1545,6 +1588,10 @@ Art. 46
 Art. 46
 Art. 46
 Art. 50
+Art. 53 al. 1
+Art. 53 al. 1, a)
+Art. 53 al. 1, b)
+Art. 53 al. 1, c)
 Art. 58
 Art. 59
 Art. 60 al. 3
@@ -1553,9 +1600,17 @@ Art. 64
 Art. 67
 Art. 67
 Art. 67a
+Art. 67b
 
 Type de
 modification
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -1587,6 +1642,10 @@ modifié
 modifié
 abrogé
 modifié
+introduit
+introduit
+introduit
+modifié
 modifié
 introduit
 modifié
@@ -1594,8 +1653,16 @@ modifié
 modifié
 titre modifié
 introduit
+introduit
 
 Adoption
+08.10.2013
+16.10.2020
+06.09.2023
+06.06.2000
+14.11.2002
+14.09.2007
+16.10.2020
 16.10.2020
 16.10.2020
 09.10.2008
@@ -1626,6 +1693,10 @@ Adoption
 07.03.2008
 15.12.2015
 31.05.2010
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
 06.10.2006
 31.05.2010
 16.10.2020
@@ -1634,11 +1705,19 @@ Adoption
 08.10.2013
 16.10.2020
 16.10.2020
+06.09.2023
 
 24
 
 Entrée en
 vigueur
+01.01.2014
+01.01.2021
+01.01.2024
+01.01.2001
+01.01.2003
+01.01.2008
+01.01.2021
 01.01.2021
 01.01.2021
 01.01.2009
@@ -1669,6 +1748,10 @@ vigueur
 01.01.2008
 01.01.2016
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2007
 01.01.2011
 01.01.2021
@@ -1677,9 +1760,17 @@ vigueur
 01.01.2014
 01.01.2021
 01.01.2021
+01.01.2024
 
 635.1.1
 Source (ROF depuis 2002)
+2013_084
+2020_141
+2023_072
+BL/AGS 2000 f 267 / d 259
+2002_120
+2007_090
+2020_141
 2020_141
 2020_141
 2008_120
@@ -1710,6 +1801,10 @@ BL/AGS 2000 f 267 / d 259
 2007_090a
 2015_147
 2010_066
+2023_072
+2023_072
+2023_072
+2023_072
 2006_120
 2010_066
 2020_141
@@ -1718,3 +1813,4 @@ BL/AGS 2000 f 267 / d 259
 2013_084
 2020_141
 2020_141
+2023_072

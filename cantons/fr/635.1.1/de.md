@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214592/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 635.1.1
 Gesetz über die Handänderungs- und
 Grundpfandrechtssteuern (HGStG)
-vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2022)
+vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 15 Abs. 1 der Staatsverfassung des Kantons Freiburg
@@ -334,6 +334,45 @@ Grundstücksübertragungen – Besondere Fälle
 g) Erwerb einer Mehrheitsbeteiligung
 1
 Für den Erwerb oder die Vergrösserung einer Beteiligung an einer Immobiliengesellschaft gilt als Bemessungsgrundlage der Verkehrswert der Grundstücke im Verhältnis der erworbenen Aktien oder Gesellschaftsanteile.
+Art. 19a
+
+Grundstücksübertragungen – Besondere Fälle
+h) Ersterwerb von Wohneigentum
+1
+Beim erstmaligen rechtlichen Erwerb von Wohneigentum zur Eigennutzung
+als Hauptwohnsitz wird die Bemessungsgrundlage bei einem Gesamtpreis für
+das Land und das Bauwerk von bis zu 1'000'000 Franken um 500'000 Franken reduziert. Bei einem Gesamtpreis von 1'000'001–1'500'000 Franken wird
+die Bemessungsgrundlage um 250'000 Franken reduziert. Liegt der Gesamtpreis über 1'500'000 Franken oder gilt nur der Landwert als Bemessungsgrundlage, ohne Wert des Bauwerks, so wird kein Abzug gewährt.
+
+8
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
+Das Wohneigentum muss im Wesentlichen der Eigennutzung des Erwerbers
+dienen, und zwar unmittelbar und mindestens zwei Jahre ohne Unterbruch ab
+dem Tag, an dem er dort Wohnsitz nimmt.
+2
+Bei mehreren Erwerbern, von denen nur einer die Voraussetzungen nach
+Absatz 1 erfüllt, wird der Freibetrag von 500'000 Franken beziehungsweise
+von 250'000 Franken für das ganze Wohneigentum im Verhältnis zum von
+dieser Person erworbenen Anteil reduziert. Dasselbe gilt auch, wenn beim
+erstmaligen Eigentumserwerb nur ein Anteil an gemeinschaftlichem Wohneigentum erworben wird und der Erwerber die Voraussetzungen nach Absatz 1
+erfüllt.
+In jedem Fall ist ein Abzug nur für den ersten Anteil am erworbenen
+gemeinschaftlichen Eigentum zulässig. Beim Erwerb weiterer Anteile, namentlich bei einer Teilung des erstmalig erworbenen Wohneigentums, wird
+kein Abzug gewährt.
+3
+Die notarielle Urkunde enthält die Bestätigung des Erwerbers, wonach die
+Bedingung des erstmaligen Wohneigentumserwerbs zur Eigennutzung erfüllt
+ist und das Wohneigentum von ihm unmittelbar und für mindestens zwei Jahre im Wesentlichen und persönlich als Hauptwohnsitz genutzt werden wird.
+4
+Ist eine der Bedingungen nach Absatz 1 nicht erfüllt oder fällt sie weg, so ist
+der Erwerber verpflichtet, dies innerhalb von 30 Tagen dem zuständigen
+Grundbuchamt zu melden, das ausser im Todesfall die Steuern und Zusatzabgaben nachfordert.
+5
+Die Anwendung der Strafbestimmungen bleibt vorbehalten.
 Art. 20
 Grundpfandrechte
 1
@@ -344,13 +383,6 @@ Art. 21
 Grundstücksübertragungen – Handänderungssteuern
 1
 Die Handänderungssteuern werden zum Satz von 1,5 % erhoben.
-
-8
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Art. 22
 Grundstücksübertragungen – Zusatzabgaben der Gemeinden
 1
@@ -359,6 +391,13 @@ Die Zusatzabgabe darf 100 % der Handänderungssteuer nicht übersteigen.
 Anwendbar ist der bei Abschluss des Rechtsgeschäftes geltende Satz.
 3
 Die Gemeinden teilen dem Grundbuchamt ihres Bezirks den Satz ihrer Zusatzabgabe und jede Änderung dieses Satzes mit.
+
+9
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
 Art. 23
 Grundpfandrechte
 1
@@ -390,6 +429,11 @@ Sinne von Artikel 4 Abs. 1 Bst. e sowie die Fälle der nachträglichen Besteueru
 Juni 2000 über die direkten Kantonssteuern.
 4
 Die für die Bau- und Raumplanung zuständige Direktion 5) teilt dem zuständigen Grundbuchamt von Amtes wegen die von ihr ausgestellten Abbaubewilligungen für die Ausbeutung eines Grundstücks mit.
+Art. 25
+Befugnisse – Staatsrat
+1
+Der Staatsrat erlässt die erforderlichen Ausführungsbestimmungen zu diesem Gesetz und übt die Oberaufsicht aus.
+
 2)
 3)
 4)
@@ -400,16 +444,12 @@ Heute: kantonaler Finanzdienst.
 Heute: Kantonale Steuerverwaltung.
 Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 
-9
+10
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
-Art. 25
-Befugnisse – Staatsrat
-1
-Der Staatsrat erlässt die erforderlichen Ausführungsbestimmungen zu diesem Gesetz und übt die Oberaufsicht aus.
 Art. 26
 Befugnisse – Direktion
 1
@@ -446,7 +486,8 @@ Er erhebt für den Staat eine Inkassoprovision, die auf dem Betrag der geschulde
 wird.
 3
 Er ist für die Gewährung einer Stundung oder die Bewilligung von Ratenzahlungen sowie die Grundbuchanmeldung des gesetzlichen Grundpfands zuständig.
-10
+
+11
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -495,7 +536,7 @@ drei Monaten nach Ende der Steuerperiode die für die Festlegung der Bemessungsg
 Die Urkundsperson muss den Schuldner oder seinen Vertreter über seine
 Pflicht zur fristgerechten Meldung in Kenntnis setzen.
 
-11
+12
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -544,7 +585,7 @@ Die Einsprachebehörde kann eine zusätzliche Frist zur Ergänzung der Begründu
 Auf Einsprachen, die weder Anträge noch eine Begründung enthalten, wird
 nicht eingetreten.
 
-12
+13
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -593,7 +634,7 @@ Mitglied der Beschwerdeinstanz oder an einen Gerichtsschreiber-Berichterstatter 
 2
 Die Instruktionsbehörde verfügt über dieselben Befugnisse wie die erstinstanzliche Behörde.
 
-13
+14
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -639,7 +680,7 @@ Sicherung
 Die Bezahlung der Steuern, der Zusatzabgabe und der Verzugszinsen wird
 durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
 
-14
+15
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -689,7 +730,7 @@ Einsprache, einer Beschwerde oder einer Revision aufgehoben oder abgeändert wir
 d) er irrtümlicherweise einen nicht geschuldeten Betrag oder mehr als den
 geschuldeten Betrag bezahlt hat;
 
-15
+16
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -736,7 +777,7 @@ Die Absätze 1 und 2 sind auch auf die Urkundsperson anwendbar, die die
 besonderen gesetzlichen Bestimmungen über Fristen oder die Sorgfaltspflicht
 bei einer Grundbuchanmeldung eines steuerpflichtigen Geschäftes nicht einhält.
 
-16
+17
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -747,11 +788,13 @@ Art. 53
 Übertretungen – Hinterziehung
 a) Vollendete Hinterziehung
 1
-Der Schuldner, der vorsätzlich oder fahrlässig bewirkt, dass eine Veranlagung zu Unrecht unterbleibt, insbesondere indem er ein Geschäft oder das
-Eintreten einer Bedingung, die die Steuererhebung begründet, nicht innert der
-gesetzlichen Frist meldet, dafür sorgt, dass eine rechtskräftige Veranlagung
-unvollständig ist, oder eine unrechtmässige Rückerstattung oder einen ungerechtfertigten Erlass erwirkt, wird mit einer Busse in der Höhe des ein- bis
-vierfachen Betrags der hinterzogenen Steuern bestraft.
+Mit einer Busse in der Höhe des einfachen bis vierfachen Betrags der hinterzogenen Steuern bestraft wird, wer vorsätzlich oder fahrlässig:
+a) bewirkt, dass eine Veranlagung zu Unrecht unterbleibt, insbesondere
+indem er ein Geschäft oder das Eintreten eine Bedingung, welche die
+Steuererhebung begründet, nicht innert der gesetzlichen Frist meldet;
+b) bewirkt, dass eine rechtskräftige Veranlagung unvollständig ist;
+c) eine unrechtmässige Rückerstattung (Art. 48), einen ungerechtfertigten
+Erlass (Art. 46) oder eine unzulässige Reduktion der Bemessungsgrundlage (Art. 19a) erwirkt.
 2
 Bei Selbstanzeige wird die Busse in der Regel bis zur Hälfte des hinterzogenen Steuerbetrags ermässigt.
 3
@@ -786,8 +829,7 @@ Wurde eine Übertretung zugunsten einer juristischen Person begangen, so
 wird diese mit Busse bestraft.
 2
 Der Artikel 55 bleibt im übrigen den Organen oder Vertretern der juristischen Person gegenüber vorbehalten.
-
-17
+18
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -835,7 +877,7 @@ Bei der Ausbeutung eines Grundstücks verjährt das Recht auf jährliche Veranla
 nach Ende der Steuerperiode verwirkt. Vorbehalten bleibt eine längere Frist
 für die Strafverfolgung.
 
-18
+19
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -888,7 +930,7 @@ Art. 67
 Die mit dem Gesetz vom 8. Oktober 2013 eingeführten Änderungen gelten
 für die ab 1. Januar 2014 abgeschlossenen Rechtsgeschäfte, die die Übertragung begründen.
 
-19
+20
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -899,6 +941,10 @@ Art. 67a Übergangsrecht zur Änderung vom 16. Oktober 2020
 Artikel 9 Abs. 1 Bst. a1 sowie die Artikel 16a, 30 Abs. 2a und 60 Abs. 3
 gelten für die vor dem Inkrafttreten der Änderung vom 16. Oktober 2020 dieses Gesetzes abgeschlossenen und noch nicht rechtskräftig veranlagten
 Rechtsgeschäfte.
+Art. 67b Übergangsrecht zur Änderung vom 6. September 2023
+1
+Die mit dem Gesetz vom 6. September 2023 (ASF 2023_072) eingeführten
+Änderungen gelten für die ab 1. Januar 2024 abgeschlossenen Rechtsgeschäfte, welche die Übertragung begründen.
 Art. 68
 Änderungen – Gesetz betreffend die Einregistrierungsgebühren
 1
@@ -926,6 +972,13 @@ Art. 71
 Das Gesetz vom 10. Mai 1963 über die Gemeinde- und Pfarreisteuern (SGF
 632.1) wird wie folgt geändert:
 ...
+
+21
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
 Art. 72
 
 Änderungen – Gesetz betreffend besondere Besteuerung der Immobilien von Gesellschaften, Vereinen und Stiftungen
@@ -933,13 +986,6 @@ Art. 72
 Das Gesetz vom 23. Mai 1957 betreffend besondere Besteuerung der Immobilien von Gesellschaften, Vereinen und Stiftungen (SGF 635.3.1) wird wie
 folgt geändert:
 ...
-
-20
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Art. 73
 Änderungen – Dekret betreffend die Baulandreserven
 1
@@ -976,15 +1022,20 @@ Inkrafttreten
 1
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt
 das Datum des Inkrafttretens. 6)
-
-Genehmigung
-Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
-
 6)
 
 Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.09.1996).
 
-21
+22
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
+Genehmigung
+Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
+
+23
 
 635.1.1
 
@@ -1146,7 +1197,7 @@ geändert
 geändert
 aufgehoben
 
-22
+24
 
 Inkrafttreten
 01.01.1997
@@ -1271,6 +1322,12 @@ Beschluss
 16.10.2020
 16.10.2020
 05.11.2021
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
 
 Berührtes Element
 Art. 4 Abs. 1
@@ -1288,6 +1345,12 @@ Art. 60 Abs. 3
 Art. 67
 Art. 67a
 Art. 9 Abs. 1, l)
+Art. 19a
+Art. 53 Abs. 1
+Art. 53 Abs. 1, a)
+Art. 53 Abs. 1, b)
+Art. 53 Abs. 1, c)
+Art. 67b
 
 Änderungstyp
 geändert
@@ -1305,6 +1368,12 @@ eingefügt
 Titel geändert
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2021
@@ -1322,6 +1391,12 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle (ASF seit 2002)
 2020_141
@@ -1339,6 +1414,12 @@ Quelle (ASF seit 2002)
 2020_141
 2020_141
 2021_144
+2023_072
+2023_072
+2023_072
+2023_072
+2023_072
+2023_072
 
 Inkrafttreten
 01.01.1997
@@ -1364,13 +1445,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2021
-01.01.2001
-01.01.2003
-01.01.2008
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2009
+01.01.2024
 
 Quelle (ASF seit 2002)
 BL/AGS 1996 f 185 / d 187
@@ -1396,13 +1471,7 @@ BL/AGS 1996 f 185 / d 187
 2013_084
 2013_084
 2020_141
-BL/AGS 2000 f 267 / d 259
-2002_120
-2007_090
-2020_141
-2020_141
-2020_141
-2008_120
+2023_072
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1429,13 +1498,7 @@ Art. 12
 Art. 14
 Art. 15
 Art. 16a
-Art. 24
-Art. 24
-Art. 24
-Art. 24 Abs. 2
-Art. 24 Abs. 3
-Art. 24 Abs. 4
-Art. 26
+Art. 19a
 
 Änderungstyp
 Grunderlass
@@ -1461,13 +1524,7 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 eingefügt
-eingefügt
-geändert
 
 Beschluss
 01.05.1996
@@ -1493,20 +1550,21 @@ Beschluss
 08.10.2013
 08.10.2013
 16.10.2020
-06.06.2000
-14.11.2002
-14.09.2007
-16.10.2020
-16.10.2020
-16.10.2020
-09.10.2008
+06.09.2023
 
-23
+25
 
 635.1.1
 
 Handänderungs- und Grundpfandrechtssteuern – G
 Berührtes Element
+Art. 24
+Art. 24
+Art. 24
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 24 Abs. 4
+Art. 26
 Art. 27
 Art. 28
 Art. 28
@@ -1534,6 +1592,10 @@ Art. 46
 Art. 46
 Art. 46
 Art. 50
+Art. 53 Abs. 1
+Art. 53 Abs. 1, a)
+Art. 53 Abs. 1, b)
+Art. 53 Abs. 1, c)
 Art. 58
 Art. 59
 Art. 60 Abs. 3
@@ -1542,8 +1604,16 @@ Art. 64
 Art. 67
 Art. 67
 Art. 67a
+Art. 67b
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1572,6 +1642,10 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -1579,8 +1653,16 @@ geändert
 geändert
 Titel geändert
 eingefügt
+eingefügt
 
 Beschluss
+06.06.2000
+14.11.2002
+14.09.2007
+16.10.2020
+16.10.2020
+16.10.2020
+09.10.2008
 05.11.2003
 14.11.2002
 14.09.2007
@@ -1608,6 +1690,10 @@ Beschluss
 07.03.2008
 15.12.2015
 31.05.2010
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
 06.10.2006
 31.05.2010
 16.10.2020
@@ -1616,10 +1702,18 @@ Beschluss
 08.10.2013
 16.10.2020
 16.10.2020
+06.09.2023
 
-24
+26
 
 Inkrafttreten
+01.01.2001
+01.01.2003
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2009
 01.01.2003
 01.01.2003
 01.01.2008
@@ -1647,6 +1741,10 @@ Inkrafttreten
 01.01.2008
 01.01.2016
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2007
 01.01.2011
 01.01.2021
@@ -1655,8 +1753,16 @@ Inkrafttreten
 01.01.2014
 01.01.2021
 01.01.2021
+01.01.2024
 
 Quelle (ASF seit 2002)
+BL/AGS 2000 f 267 / d 259
+2002_120
+2007_090
+2020_141
+2020_141
+2020_141
+2008_120
 2003_156
 2002_120
 2007_090
@@ -1684,6 +1790,10 @@ BL/AGS 2000 f 267 / d 259
 2007_090a
 2015_147
 2010_066
+2023_072
+2023_072
+2023_072
+2023_072
 2006_120
 2010_066
 2020_141
@@ -1692,3 +1802,4 @@ BL/AGS 2000 f 267 / d 259
 2013_084
 2020_141
 2020_141
+2023_072
