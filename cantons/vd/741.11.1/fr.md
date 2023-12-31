@@ -1,411 +1,153 @@
 ---
 jurisdiction: "VD"
 number: "741.11.1"
-title: "RÈGLEMENT fixant la taxe des véhicules automobiles et des bateaux"
+title: "RÈGLEMENT d'application de la loi du 21 mars 2023 sur la taxe des véhicules automobiles et des bateaux"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194424/fr"
+version: "2024-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2196704/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19420"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2021 (Actuelle)
-Document généré le : 20.01.2021
-
 RÈGLEMENT
-741.11.1
-fixant la taxe des véhicules automobiles et des bateaux
+
+d'application de la loi du 21 mars 2023 sur la taxe des véhicules automobiles et des bateaux
+
 (RTVB)
-du 21 décembre 2005
+
+du 4 octobre 2023
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 1er novembre 2005 sur la taxe des véhicules automobiles et des bateaux [A]
-vu le préavis du Département de la sécurité et de l'environnement
+
+vu la loi du 21 mars 2023 sur la taxe des véhicules automobiles et des bateaux[^1]
+
+vu le préavis du Département de la culture, des infrastructures et des ressources humaines
+
 arrête
-[A] Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (BLV 741.11)
 
-Chapitre I
-Art. 1
+# Chapitre I Généralités
 
-Dispositions générales
-Champ d'application
+###### Art. 1 But
 
-1 Le présent règlement définit les tarifs des taxes annuelles perçues pour chaque genre de véhicules
+<sup>1</sup> Le présent règlement a pour but de compléter et préciser les dispositions de la loi sur la taxe des véhicules automobiles et des bateaux[^1] (ci-après: la loi).
 
-automobiles et de bateaux.
+<sup>2</sup> Il définit notamment les conditions d'exonération, les taux et conditions pour les rabais ou majorations de la taxe.
 
-Art. 2
+# Chapitre II Frais
 
-Principe
+###### Art. 2 Frais de rappel (art. 3 al. 3 de la loi)
 
-1 La taxe est calculée selon les critères déterminés par la loi sur la taxe des véhicules automobiles et
+<sup>1</sup> Le premier rappel, en cas de retard de paiement de la taxe, est effectué sans frais.
 
-des bateaux [A] . Elle est en francs suisses.
+<sup>2</sup> Les frais de deuxième rappel sont fixés à 25 fr.
 
-[A] Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (BLV 741.11)
+###### Art. 3 Frais de remboursement (art. 3 al. 4 de la loi)
 
-Art. 3
+<sup>1</sup> Les frais inhérents au remboursement de la taxe sont les frais effectifs qui sont facturés par les organismes financiers liés au trafic des paiements.
 
-Encaissement et frais
+# Chapitre III Exonérations
 
-1 La taxe est payée en général sur facture mais peut être réclamée au comptant.
-2 Des frais sont prélevés pour les rappels. Les frais de poursuite sont à la charge de l'administré.
-3 Les frais inhérents au remboursement de la taxe sont facturés à l'administré. Les frais postaux
+###### Art. 4 Véhicules automobiles et remorques appartenant aux Communes, associations de communes vaudoises et établissements autonomes de droit public, affectés uniquement à des services gratuits d'utilité publique (art. 4 al. 2 let. a de la loi )
 
-peuvent être mis à la charge de l'administré.
+<sup>1</sup> Les véhicules automobiles et remorques des Communes, associations de communes et établissements autonomes de droit public affectés à un service gratuit d'utilité publique peuvent bénéficier d'une exonération totale de la taxe.
 
-Art. 4
+<sup>2</sup> Le service d'utilité publique est celui qui est offert à l'ensemble de la collectivité, même si l'ensemble de la collectivité ne l'utilise pas.
 
-Rabais 2
+<sup>3</sup> Il est gratuit lorsqu'il est pris en charge par la fiscalité générale et ne fait pas l'objet d'une taxe (forfaitaire ou non), d'un impôt spécifique, d'un émolument ou d'une facturation quelconque.
 
-1 Les rabais mentionnés dans ce règlement ne sont pas cumulables. Le rabais le plus favorable
+###### Art. 5 Voitures automobiles de transport légères appartenant à des personnes morales reconnues d'utilité publique par l'autorité fiscale et affectées uniquement à des services d'utilité publique (art. 4 al. 2 let. b de la loi)
 
-s'applique.
+<sup>1</sup> Les voitures automobiles de transport légères appartenant des personnes morales reconnues de pure utilité publique affectés à des services d'utilité publique peuvent bénéficier d'une exonération de 50% de la taxe.
 
-2
+<sup>2</sup> Les personnes morales doivent être reconnues de pure utilité publique par l'autorité fiscale compétente, conformément à l'article 90, alinéa 1, lettre g de la loi du 4 juillet 2000 sur les impôts directs cantonaux[^2] (LI).
 
-Modifié par le règlement du 18.09.2013 entré en vigueur le 01.01.2014
+<sup>3</sup> Le service d'utilité publique est celui qui est offert à l'ensemble de la collectivité, même si l'ensemble de la collectivité ne l'utilise pas.
 
-1
+###### Art. 6 Voitures automobiles de transports légères appartenant à des personnes qui ne peuvent se déplacer sur plus de quelques centaines de mètres qu'avec des moyens auxiliaires ou en étant accompagné de manière permanente et à des personnes ayant à charge une telle personne (art. 4 al. 2 let. c de la loi)
 
-2 En cas d'exonération partielle de la taxe selon l'article 3, alinéa 2 LTVB[A] , un rabais au sens de
+<sup>1</sup> L'exonération peut être accordée aux personnes à mobilité réduite pour lesquelles un véhicule est indispensable au maintien d'une certaine autonomie au quotidien.
 
-l'article 5, alinéa 2 du présent règlement ne peut être accordé que si celui-ci est plus favorable pour le
-détenteur. Ce rabais est calculé sur l'entier de la taxe.
-[A] Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (BLV 741.11)
+<sup>2</sup> La personne est considérée à mobilité réduite si elle ne peut se déplacer que sur une distance d'environ 200 mètres, soit avec des moyens auxiliaires, soit en étant accompagnée. La cause de la mobilité réduite peut être imputable à l'appareil moteur des jambes ou aux systèmes respiratoires ou sanguins. La mobilité réduite est attestée par un certificat médical.
 
-Chapitre II
-Art. 5
+<sup>3</sup> L'exonération peut également être accordée aux proches aidants qui ont à charge une personne à mobilité réduite au sens de l'alinéa 2 et qui utilisent régulièrement le véhicule (au moins deux fois par semaine) pour son transport dans la vie quotidienne. Est considéré comme proche aidant notamment le-a conjoint-e, partenaire enregistré-e, concubin-e, enfant, père, mère, frère ou sœur qui fournit de façon régulière ou permanente de l'aide ou des soins à une personne à mobilité réduite.
 
-Véhicules automobiles de transport ou de travail
+<sup>4</sup> Le taux d'exonération est fixé selon la situation financière de la détentrice ou du détenteur du véhicule. Elle est :
 
-Barème pour les véhicules automobiles légers de transport 1, 2, 4
+- a. totale si la détentrice ou le détenteur bénéficie d'une prestation complémentaire AVS/AI ou se trouve dans une situation économique difficile au sens de la loi sur l'action sociale[^3] (LASV), de la loi sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont[^4] (LPCFam), de la loi sur le recouvrement et les avances sur pensions alimentaires[^5] (LRAPA) ou de la loi sur l'aide aux études et à la formation professionnelle[^6] (LAEF);
+- b. de 50% dans les autres cas.
 
-1 Il est perçu une taxe de base de CHF 40.- puis
+<sup>5</sup> L'exonération n'est accordée que pour un seul véhicule par bénéficiaire. Le bénéficiaire est la personne à mobilité réduite.
 
--
+<sup>6</sup> L'exonération prend effet au jour du dépôt de la demande.
 
-CHF 0.15 par kg jusqu'à 2000 kg et CHF 0.30 pour chaque kg supplémentaire puis
+<sup>7</sup> La détentrice ou le détenteur doit informer le service[^7] de tout changement de situation. Le service peut procéder à des vérifications en tout temps et demander tous documents utiles.
 
--
+###### Art. 7 Voitures automobiles de transport des entreprises au bénéfice d'une concession fédérale pour les services de transport public de voyageurs par automobiles et des entreprises privées de services postaux de transport de voyageurs (art. 4 al. 2 let. d de la loi)
 
-CHF 2.- par kW jusqu'à 100 kW et CHF 3.- pour chaque kW supplémentaire.
+<sup>1</sup> Les voitures automobiles de transport des entreprises au bénéfice d'une concession fédérale pour les services de transport public de voyageurs par automobiles, ainsi que les entreprises privées de services postaux de transport de voyageurs peuvent bénéficier d'une exonération de 50% de la taxe.
 
-2 La taxe est réduite de 75 % si les véhicules
+<sup>2</sup> Les voitures doivent être utilisées exclusivement à des fins de transports de voyageurs.
 
-a.
+###### Art. 8 Voitures de tourisme légères à motorisation uniquement électrique (art. 4 al. 3 de la loi)
 
-immatriculés pour la première fois jusqu'au 31 décembre 2020, émettent moins de 120 gr de CO2 par
-km;
+<sup>1</sup> Les voitures de tourisme légères, à motorisation uniquement électrique, neuves au sens de l'OETV[^8], immatriculées pour la première fois dès le 1er janvier 2024, sont exonérées de la taxe.
 
-abis. immatriculés pour la première fois dès le 1er janvier 2021, émettent moins de 149 gr de CO2 par km;
-b.
+<sup>2</sup> La durée de l'exonération est de 24 mois dès la date de leur première mise en circulation en Suisse.
 
-...
+# Chapitre IV Rabais et majorations
 
-c.
+###### Art. 9 Voitures automobiles de transport légères jusqu'à 3'500 kg (art. 7 al. 1 et 2 de la loi)[^9]
 
-...
+<sup>1</sup> La taxe des voitures automobiles légères, immatriculées pour la première fois jusqu'au 31 décembre 2020 (selon le cycle d'essai des émissions de CO2 NEDC) :
 
-d.
+- a. est réduite de:
+  - 1. 90% si le véhicule émet moins de 95 gr de CO2 par km;
+  - 2. 75% si le véhicule émet de 95 à 100 gr de CO2 par km;
+  - 3. 60% si le véhicule émet de 101 à 119 gr de CO2 par km.
+- b. est majorée de:
+  - 1. 10% si le véhicule émet entre 150 et 179 gr de CO2 par km;
+  - 2. 15% si le véhicule émet entre 180 et 199 gr de CO2 par km;
+  - 3. 25% si le véhicule émet 200 gr de CO2 par km et plus.
 
-fonctionnent au gaz ou à un carburant naturel (colza, bioéthanol, etc.) et sont spécifiquement
-équipés pour l'usage de ce genre de carburant.
+<sup>2</sup> La taxe des voitures automobiles légères, immatriculées pour la première fois dès le 1er janvier 2021 (selon le cycle d'essai des émissions de CO2 WLTP) :
 
-3 La taxe est réduite de 50% si les véhicules immatriculés avant le 31 décembre 2013 sont équipés pour
+- a. est réduite de:
+  - 1. 90% si le véhicule émet moins de 118 gr de CO2 par km;
+  - 2. 75% si le véhicule émet de 118 à 124 gr de CO2 par km;
+  - 3. 60% si le véhicule émet de 125 à 148 gr de CO2 par km.
+- b. est majorée de:
+  - 1. 10% si le véhicule émet entre 187 et 222 gr de CO2 par km;
+  - 2. 15% si le véhicule émet entre 223 et 247 gr de CO2 par km;
+  - 3. 25% si le véhicule émet 248 gr de CO2 par km et plus.
 
-les véhicules diesel d'un filtre à particules selon la réception par type (champ n° 30) et qui démontre le
-niveau d'émissions des gaz d'échappement du code d'émissions pour le permis de circulation B04 ou
-supérieur (champ n° 72). Le montage après coup d'un filtre à particules ne sera reconnu que si cette
-variante d'équipement est prévue sur la réception par type ou que le détenteur apporte la preuve de la
-conformité du véhicule aux prescriptions CE ou de l'ECE concernant les niveaux des émissions de gaz
-d'échappement et que ce véhicule satisfait également au code d'émissions pour le permis de
-circulation B04 ou supérieur.
+<sup>3</sup> La taxe est majorée de 15% si les émissions de gr de CO2 par km ne sont pas connues.
 
-Art. 6
+###### Art. 10 Voitures automobiles lourdes de transport de personnes et de marchandises, excédant 3'500 kg (art. 7 al. 3 et 4 de la loi)
 
-Barème pour les véhicules automobiles lourds de transport 1, 3
+<sup>1</sup> La taxe des voitures automobiles lourdes de transport de personnes et de marchandises est réduite de 35% pour la catégorie EURO 6 ou assimilées ou supérieures.
 
-1 La taxe est de CHF 560.- jusqu'à 4000 kg et CHF 140.- pour chaque tranche ou fraction de 1000 kg de
+<sup>2</sup> La taxe des voitures automobiles lourdes de transport de personnes et de marchandises à motorisation uniquement électrique est réduite de 90%.
 
-poids supplémentaire.
+###### Art. 11 Bateaux (art. 9 de la loi)
 
-2 La taxe des véhicules automobiles lourds de transport de personnes et de marchandises soumis à la
+<sup>1</sup> La taxe des bateaux à motorisation uniquement électrique est réduite de 90%.
 
-redevance sur le trafic des poids lourds liée aux prestations peut être réduite de :
-a.
+# Chapitre V Dispositions finales
 
-1
-2
-4
-3
+###### Art. 12 Abrogation
 
-20 % pour la catégorie EURO 5 et
+<sup>1</sup> Le présent règlement abroge le règlement du 21 décembre 2005 fixant la taxe des véhicules automobiles et des bateaux.
 
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-Modifié par le règlement du 18.09.2013 entré en vigueur le 01.01.2014
-Modifié par le règlement du 24.06.2020 entré en vigueur le 01.01.2021
-Modifié par le règlement du 13.11.2019 entré en vigueur le 01.01.2020
+###### Art. 13 Entrée en vigueur
 
-2
+<sup>1</sup> Le Département de la culture, des infrastructures et des ressources humaines est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2024.
 
-b.
-
-35 % pour la catégorie EURO 6 et suivants.
-
-3 Les catégories EURO 0, 1, 2, 3 et 4 ne bénéficient d'aucune réduction.
-
-Art. 7
-
-Barème pour les véhicules automobiles de travail lourds et légers
-
-1 La taxe est de CHF 66.- jusqu'à 4000 kg et CHF 7.- pour chaque tranche ou fraction de 1000 kg de
-
-poids supplémentaire.
-
-Art. 8
-
-Barème pour les chariots à moteur industriels
-
-1 La taxe est réduite de 50 % pour les chariots (légers ou lourds) à moteur industriels limités à la vitesse
-
-de 30 km/h.
-
-Chapitre III
-Art. 9
-
-Motocycles de tous genres et monoaxes industriels
-
-Barème pour motocycles et véhicules qui leur sont assimilables
-
-1 La taxe est de
-
- CHF 65.- jusqu'à 50 cm³
- CHF 87.- de plus de 50 cm³ et jusqu'à 100 cm³
-puis CHF 22.- pour chaque tranche ou fraction de 100 cm³ de cylindrée supplémentaire.
-
-Art. 10
-
-Barème pour les monoaxes industriels tirant une remorque
-
-1 La taxe est de CHF 87.-.
-
-Chapitre IV
-Art. 11
-
-Cyclomoteurs
-
-Barème pour les cyclomoteurs
-
-1 La taxe est de CHF 20.-.
-
-Chapitre V
-Art. 12
-
-Véhicules automobiles agricoles
-
-Barème pour les véhicules automobiles agricoles
-
-1 La taxe est de
-
-a.
-
-Tracteurs : CHF 124.-
-
-b.
-
-Chariots à moteur : CHF 74.-
-
-c.
-
-Chariots de travail : CHF 59.-
-
-d.
-
-Monoaxes : CHF 74.-
-
-3
-
-Chapitre VI
-Art. 13
-
-Remorques
-
-Barème pour les remorques agricoles
-
-1 La taxe est de CHF 51.-.
-
-Art. 14
-
-Barème pour les remorques de transport (en kg)
-
-1 La taxe est de
-
-Dès
-
-Jusqu'àCHF
-
--
-
-250
-
-65.-
-
-250
-
-500
-
-129.-
-
-500
-
-1000
-
-194.-
-
-1000 2000
-
-258.-
-
-2000 4000
-
-323.-
-
-4000 8000
-
-387.-
-
-8000 16'000 452.16'00032'000 517.32'00064'000 646.64'000-
-
-904.-
-
-Art. 15
-
-Barème pour les remorques de travail (en kg)
-
-1 La taxe est de
-
-Dès
-
-Jusqu'àCHF
-
--
-
-2000
-
-56.-
-
-2000 4000
-
-61.-
-
-4000 8000
-
-66.-
-
-8000 16'000 72.16'00032'000 78.32'00064'000 95.64'000-
-
-110.4
-
-Chapitre VII
-Art. 16
-
-Véhicules mus par des moteurs électriques
-
-Barème pour les véhicules mus par des moteurs électriques 1
-
-1 La taxe est de
-
-a.
-
-Cyclomoteurs : CHF 9.- ;
-
-b.
-
-Motocycles : CHF 13.- ;
-
-c.
-
-Autres véhicules : CHF 25.- ;
-
-d.
-
-Bateaux : CHF -50% du montant total de la taxe.
-
-Chapitre VIII
-Art. 17
-
-Bateaux
-
-Barème pour les bateaux 1
-
-1 La taxe est de
-
-a.
-
-Bateaux à rames et pédalos : CHF 25.- ;
-
-b.
-
-Pour tout autre bateau : CHF 35.- jusqu'à 5 mètres et CHF 2.- par décimètre supplémentaire ;
-
-c.
-
-Pour tout moteur : CHF 30.- jusqu'à 6 kW, CHF 4.- par kW supplémentaire jusqu'à 200 kW et CHF 8.pour chaque kW supplémentaire. Pour les moteurs couplés, la puissance est additionnée. Pour les
-bateaux avant plusieurs moteurs non couplés, c'est le plus puissant qui est taxé ;
-
-d.
-
-Pour un chaland : CHF 61.- jusqu'à 10 tonnes et CHF 1.- par tonne de charge utile supplémentaire ;
-
-e.
-
-Pour une embarcation de travail sans moteur : CHF 49.-.
-
-Chapitre IX
-Art. 18
-
-Divers
-
-Barème pour les plaques professionnelles
-
-1 La taxe est de
-
-a)Motocycles de tous genres
-
-CHF218.-
-
-b)Véhicules automobiles légères et lourdes de tous genres CHF655.c) Véhicules automobiles agricoles de tous genres
-
-CHF205.-
-
-d)Remorques de tous genres
-
-CHF364.-
-
-e) Bateaux de tous genres
-
-CHF146.-
-
-1
-
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-
-5
-
-Art. 19
-
-Technique d'adaptation du montant de la taxe annuelle à l'indice moyen des prix à
-la consommation
-
-1 L'adaptation du montant de la taxe n'intervient que par tranches d'un ou plusieurs vingtièmes. Elle
-
-entre en vigueur au plus tôt le 1er janvier qui suit l'année en cours de laquelle l'indice a atteint un
-niveau suffisant pour justifier une adaptation d'un vingtième au moins. Les montants fixés dans le
-présent règlement correspondent à l'indice de 106 (base 1993) et 100 (base 2000).
-
-Art. 20
-1 Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement
-
-qui entre en vigueur le 1er janvier 2006.
-
-6
+[^1]: Loi du 21.03.2023 sur la taxe des véhicules automobiles et des bateaux (BLV 741.11)
+[^2]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^3]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^4]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
+[^5]: Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
+[^6]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+[^7]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Ordonnance du 19.06.1995 concernant les exigences techniques requises pour les véhicules routiers, RS 741.41
+[^9]: Historique: Modif. 1 du 19.11.2025 (Modification Al. 1, b, 3; entrée en vigueur au 01.01.2026; Modification Al. 2, b, 3; entrée en vigueur au 01.01.2026) / Modif. 2 du 23.12.2025 (Modification Al. 1, b, 1-3; entrée en vigueur au 01.01.2026; Modification Al. 2, b, 1-3; entrée en vigueur au 01.01.2026; Modification Al. 3; entrée en vigueur au 01.01.2026) / Modif. 3 du 04.11.2026 (Modification Al. 1, a, 1-3; entrée en vigueur au 01.01.2027; Modification Al. 1, b, 3; entrée en vigueur au 01.01.2027; Modification Al. 2, a, 1-3; entrée en vigueur au 01.01.2027; Modification Al. 2, b, 3; entrée en vigueur au 01.01.2027)
