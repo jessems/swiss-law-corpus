@@ -4,8 +4,8 @@ sr: "632.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/164_164_164"
 title: "Bundesgesetz vom 9. Oktober 1981 über die Gewährung von Zollpräferenzen zugunsten der Entwicklungsländer (Zollpräferenzengesetz)"
 lang: "de"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/164_164_164/20070301/de/xml/fedlex-data-admin-ch-eli-cc-1982-164_164_164-20070301-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/164_164_164/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1982-164_164_164-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,13 @@ format: "akn"
 
 Bundesgesetz <br>über die Gewährung von Zollpräferenzen zugunsten der Entwicklungsländer
 
-(Zollpräferenzengesetz)**[^1]**
+(Zollpräferenzengesetz)[^1]
 
-vom 9. Oktober 1981 (Stand am 1. März 2007)
+vom 9. Oktober 1981 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 28 der Bundesverfassung[^2],[^3]<br>nach Einsicht in eine Botschaft des Bundesrates vom 25. Februar 1981[^4]
+gestützt auf Artikel 28 der Bundesverfassung[^2],[^3] <br>nach Einsicht in eine Botschaft des Bundesrates vom 25. Februar 1981[^4]
 
 beschliesst:
 
@@ -43,13 +43,13 @@ Der Bundesrat überprüft periodisch, ob und gegebenenfalls in welchem Ausmass Z
 
 ###### Art. 4 Anhörung und Berichterstattung
 
-<sup>1</sup> Bevor der Bundesrat Massnahmen trifft, hört er die Zollexpertenkommission an.
+<sup>1</sup> Bevor der Bundesrat Massnahmen trifft, hört er die Kommission für Wirtschaftspolitik an.[^9]
 
-<sup>2</sup> Er erstattet der Bundesversammlung jährlich Bericht über die getroffenen Massnahmen.[^9] Die Bundesversammlung beschliesst, ob sie in Kraft bleiben sollen.
+<sup>2</sup> Er erstattet der Bundesversammlung jährlich Bericht über die getroffenen Massnahmen.[^10] Die Bundesversammlung beschliesst, ob sie in Kraft bleiben sollen.
 
-###### Art. 5[^10] Referendum und Inkrafttreten
+###### Art. 5[^11] Referendum und Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss ist allgemeinverbindlich[^11]; er untersteht dem fakultativen Referendum.
+<sup>1</sup> Dieser Beschluss ist allgemeinverbindlich[^12]; er untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Er tritt am 1. März 1982 in Kraft.
 
@@ -61,6 +61,7 @@ Der Bundesrat überprüft periodisch, ob und gegebenenfalls in welchem Ausmass Z
 [^6]: SR 632.10 Anhang
 [^7]: Eingefügt durch Ziff. I des BB vom 4. Okt. 1996, in Kraft seit 1. März 1997 (AS 1997 374; BBl 1996 III 161).
 [^8]: Fassung gemäss Ziff. I des BB vom 4. Okt. 1996, in Kraft seit 1. März 1997 (AS 1997 374; BBl 1996 III 161).
-[^9]: Fassung gemäss Ziff. I 3 des BG vom 24. März 2006 über die Neuregelung der Berichterstattung auf dem Gebiet der Aussenwirtschaftspolitik, in Kraft seit 1. Jan. 2007 (AS 2006 4097; BBl 2006 1831).
-[^10]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. März 2007 (AS 2007 391; BBl 2006 2963).
-[^11]: Heute: Bundesgesetz (Art. 163 Abs. 1 der Bundesverfassung; SR 101).
+[^9]: Fassung gemäss Ziff. I 3 der V vom 9. Dez. 2022 über die Anpassung von Gesetzen infolge der Überprüfung 2022 der ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2024 (AS 2022 843).
+[^10]: Fassung gemäss Ziff. I 3 des BG vom 24. März 2006 über die Neuregelung der Berichterstattung auf dem Gebiet der Aussenwirtschaftspolitik, in Kraft seit 1. Jan. 2007 (AS 2006 4097; BBl 2006 1831).
+[^11]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. März 2007 (AS 2007 391; BBl 2006 2963).
+[^12]: Heute: Bundesgesetz (Art. 163 Abs. 1 der Bundesverfassung; SR 101).
