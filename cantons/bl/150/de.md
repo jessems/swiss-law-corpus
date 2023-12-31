@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2022-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/3353/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/3800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter de
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.07.2022)
+Vom 25.09.1997 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -95,7 +95,7 @@ beschliesst:[^2]
 - g. die Vereinbarkeit der beruflichen Tätigkeit mit Familienpflichten und ausserberuflichen Aktivitäten zum Wohl der Gesellschaft unterstützen;
 - h. die Chancengleichheit für alle gewährleisten;
 - i. das Angebot an Ausbildungsplätzen in den Arbeitsfeldern des Kantons und die aktive Zusammenarbeit mit Ausbildungsinstitutionen fördern;
-- j. die Beschäftigung und Eingliederung von Erwerbslosen und Menschen mit einer Leistungsbeeinträchtigung ermöglichen.
+- j. \* die Beschäftigung und Eingliederung von Erwerbslosen und Menschen mit Behinderungen ermöglichen und fördern.
 
 <sup>2</sup> Der Regierungsrat und das Kantonsgericht wirken auf eine einheitliche Personalpolitik hin und unterstützen sich dabei gegenseitig.
 
@@ -118,6 +118,17 @@ beschliesst:[^2]
 <sup>2</sup> Die Mitarbeitenden sowie die Vorgesetzten fordern und fördern sich gegenseitig und setzen dabei auf Eigenverantwortung.
 
 <sup>3</sup> Die Vorgesetzten streben die Delegation von Aufgaben, Kompetenzen und Verantwortung an. Sie informieren die Mitarbeitenden frühzeitig und vollständig über Tatsachen und Vorhaben, die für deren Tätigkeit von Bedeutung sind.
+
+###### § 9a \* Massnahmen zur Gleichstellung von Menschen mit einer Behinderung
+
+<sup>1</sup> Der Kanton ergreift angemessene Massnahmen zur Gleichstellung von Menschen mit Behinderungen und sorgt insbesondere dafür:
+
+- a. den Anteil der Mitarbeitenden mit Behinderungen an der Gesamtzahl der Mitarbeitenden in der kantonalen Verwaltung zu erhöhen;
+- b. die Beschäftigung von Menschen mit Behinderungen in der kantonalen Verwaltung durch geeignete Strategien und Massnahmen zu fördern;
+- c. die notwendigen Anpassungen der Arbeitsplätze vorzunehmen;
+- d. geeignete Personalentwicklungsmassnahmen anzubieten.
+
+<sup>2</sup> Der Regierungsrat legt periodisch Zielvorgaben zur Gleichstellung von Menschen mit Behinderungen fest, deren Einhaltung durch die Anlaufstelle für die Rechte von Menschen mit Behinderungen geprüft wird.
 
 ## 1.4 Datenschutz
 
@@ -312,6 +323,15 @@ beschliesst:[^2]
 ###### § 28 Gesundheitsschutz
 
 <sup>1</sup> Der Kanton trifft zum Schutze der Gesundheit seiner Mitarbeiterinnen und Mitarbeiter und zur Verhütung von Berufsunfällen und -krankheiten alle Massnahmen, die nach der Erfahrung notwendig, nach dem Stand der Technik möglich und den betrieblichen Verhältnissen angemessen sind.
+
+<sup>2</sup> Er bietet Mitarbeiterinnen und Mitarbeitern, die ihre Arbeit aufgrund einer Behinderung nicht weiter ausüben können, eine ihren Fähigkeiten entsprechende Beschäftigung bei der gleichen Direktion an, soweit dies mit verhältnismässigen Massnahmen möglich ist. \*
+
+<sup>3</sup> Die Begründung eines neuen Arbeitsverhältnisses gemäss Abs. 2 gilt als unverhältnismässig, wenn die Interessen an der Neuanstellung der Mitarbeiterinnen und Mitarbeiter mit Behinderungen in einem Missverhältnis stehen, insbesondere: \*
+
+- a. zum wirtschaftlichen Aufwand für die Direktion;
+- b. zum Aufwand für zusätzliche betriebliche Abläufe.
+
+<sup>4</sup> Das Nähere regelt die Verordnung. \*
 
 ###### § 29 Lohngleichheit
 
@@ -730,7 +750,7 @@ GS 32.1008
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13299)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19404)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -810,6 +830,12 @@ GS 32.1008
 | 13.01.2022 | 01.04.2022 | § 38a Abs. 2 | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | § 71 Abs. 1, Bst. b. | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
+| 26.01.2023 | 01.01.2024 | § 7 Abs. 1, Bst. j. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 9a | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 28 Abs. 2 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 28 Abs. 3 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 28 Abs. 4 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -820,10 +846,12 @@ GS 32.1008
 | § 5 | 12.03.2009 | 01.01.2011 | totalrevidiert | GS 37.96 |
 | § 6 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
 | § 7 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
+| § 7 Abs. 1, Bst. j. | 26.01.2023 | 01.01.2024 | geändert | GS 2023.088 |
 | § 8 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
 | § 8 Abs. 1<sup>bis</sup> | 27.06.2019 | 01.07.2022 | eingefügt | GS 2022.064 |
 | § 8 Abs. 3 | 27.06.2019 | 01.07.2022 | eingefügt | GS 2022.064 |
 | § 9 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
+| § 9a | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
 | § 10a | 16.05.2013 | 01.07.2013 | eingefügt | GS 38.223 |
 | § 10b | 16.05.2013 | 01.07.2013 | eingefügt | GS 38.223 |
 | § 11 Abs. 2 | 16.05.2013 | 01.07.2013 | geändert | GS 38.223 |
@@ -853,6 +881,9 @@ GS 32.1008
 | § 25 | 14.06.2012 | 01.01.2013 | totalrevidiert | GS 37.1140 |
 | § 25a | 09.02.2012 | 01.07.2012 | aufgehoben | GS 37.887 |
 | § 25b | 09.02.2012 | 01.07.2012 | eingefügt | GS 37.887 |
+| § 28 Abs. 2 | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
+| § 28 Abs. 3 | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
+| § 28 Abs. 4 | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
 | § 32 | 17.10.2002 | 01.04.2002 | totalrevidiert | GS 34.1065 |
 | § 35 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
 | § 38 Abs. 1 | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
@@ -889,6 +920,7 @@ GS 32.1008
 | Anhang 1 | 09.02.2017 | 01.01.2018 | Inhalt geändert | GS 2017.075 |
 | Anhang 1 | 27.06.2019 | 01.07.2022 | Inhalt geändert | GS 2022.064 |
 | Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.043 |
+| Anhang 1 | 26.01.2023 | 01.01.2024 | Inhalt geändert | GS 2023.088 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 23. November 1997 angenommen.
