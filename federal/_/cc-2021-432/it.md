@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/432"
 title: "Ordinanza del DFF del 25 giugno 2021 concernente gli interessi moratori e rimuneratori su tasse e imposte (Ordinanza del DFF sui tassi d’interesse)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/432/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-432-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/432/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-432-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFF <br>concernente gli interessi moratori e rimuneratori <br>su t
 
 (Ordinanza del DFF sui tassi d’interesse)
 
-del 25 giugno 2021 (Stato 1° gennaio 2022)
+del 25 giugno 2021 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -60,32 +60,48 @@ I seguenti atti normativi sono abrogati:
 
 ...[^21]
 
-###### Art. 4
+###### Art. 4[^22]
 
 <sup>1</sup>
 
 Nel caso dei dazi, dell’imposta sul valore aggiunto, dell’imposta sugli oli minerali, della tassa sul traffico pesante commisurata alle prestazioni e dell’imposta sulle bevande distillate i tassi d’interesse annui ammontano al:
 
-- a. 4,0 per cento per l’interesse rimuneratorio e l’interesse moratorio dal 1° gennaio 2012 al 31 dicembre 2021;
+- a. 4,0 per cento per l’interesse rimuneratorio e l’interesse moratorio dal 1° gennaio 2012 al 31 dicembre 2023;
 - b. 4,5 per cento per l’interesse rimuneratorio e l’interesse moratorio dal 1° gennaio 2010 al 31 dicembre 2011;
-- c. 5 per cento per l’interesse rimuneratorio e l’interesse moratorio dal 1° gennaio 1995 al 31 dicembre 2009;
-- d. 6 per cento per l’interesse moratorio dal 1° luglio 1990 al 31 dicembre 1994;
-- e. 5 per cento per l’interesse moratorio fino al 30 giugno 1990.
+- c. 5,0 per cento per l’interesse rimuneratorio e l’interesse moratorio dal 1° gennaio 1995 al 31 dicembre 2009;
+- d. 6,0 per cento per l’interesse moratorio dal 1° luglio 1990 al 31 dicembre 1994;
+- e. 5,0 per cento per l’interesse moratorio fino al 30 giugno 1990.
 
-<sup>2</sup> Nel caso delle tasse di bollo e dell’imposta preventiva divenute esigibili prima del 1° gennaio 2022, il tasso dell’interesse moratorio ammonta al 5 per cento fino al 31 dicembre 2021.
+<sup>2</sup>
+
+Nel caso delle tasse di bollo e dell’imposta preventiva i tassi annui dell’interesse moratorio ammontano al:
+
+- a. 4,0 per cento dal 1° gennaio 2022 al 31 dicembre 2023;
+- b. 5,0 per cento fino al 31 dicembre 2021.
 
 <sup>3</sup>
 
 Nel caso dell’imposta federale diretta i tassi annui dell’interesse moratorio e dell’interesse sulle eccedenze d’imposta da restituire nonché i tassi annui dell’interesse rimuneratorio sui pagamenti anticipati ammontano:
 
-- a. dal 1° gennaio 2017 al 31 dicembre 2021, al 3,0 per cento per l’interesse moratorio e l’interesse sulle eccedenze d’imposta da restituire e allo 0 per cento per l’interesse rimuneratorio;
-- b. dal 1° gennaio 2013 al 31 dicembre 2016, al 3,0 per cento per l’interesse moratorio e l’interesse sulle eccedenze d’imposta da restituire e allo 0,25 per cento per l’interesse rimuneratorio;
-- c. nel 2012, al 3,0 per cento per l’interesse moratorio e l’interesse sulle eccedenze d’imposta da restituire e all’1,0 per cento per l’interesse rimuneratorio;
-- d. nel 2011, al 3,5 per cento per l’interesse moratorio e l’interesse sulle eccedenze d’imposta da restituire e all’1,0 per cento per l’interesse rimuneratorio.
+- a. dal 1° gennaio 2022 al 31 dicembre 2023, al 4,0 per cento per l’interesse moratorio e l’interesse sulle eccedenze d’imposta da restituire e allo 0 per cento per l’interesse rimuneratorio;
+- b. dal 1° gennaio 2017 al 31 dicembre 2021, al 3,0 per cento per l’interesse moratorio e l’interesse sulle eccedenze d’imposta da restituire e allo 0 per cento per l’interesse rimuneratorio;
+- c. dal 1° gennaio 2013 al 31 dicembre 2016, al 3,0 per cento per l’interesse moratorio e l’interesse sulle eccedenze d’imposta da restituire e allo 0,25 per cento per l’interesse rimuneratorio;
+- d. nel 2012, al 3,0 per cento per l’interesse moratorio e l’interesse sulle eccedenze d’imposta da restituire e all’1,0 per cento per l’interesse rimuneratorio;
+- e. nel 2011, al 3,5 per cento per l’interesse moratorio e l’interesse sulle eccedenze d’imposta da restituire e all’1,0 per cento per l’interesse rimuneratorio.
 
-<sup>4</sup> Nel caso dell’imposta sul tabacco e dell’imposta sulla birra il tasso dell’interesse rimuneratorio e dell’interesse moratorio ammonta al 5 per cento fino al 31 dicembre 2021.
+<sup>4</sup>
 
-<sup>5</sup> Nel caso dell’imposta sugli autoveicoli il tasso dell’interesse moratorio ammonta al 5 per cento fino al 31 dicembre 2021.
+Nel caso dell’imposta sul tabacco e dell’imposta sulla birra i tassi annui dell’interesse rimuneratorio e dell’interesse moratorio ammontano al:
+
+- a. 4,0 per cento dal 1° gennaio 2022 al 31 dicembre 2023;
+- b. 5,0 per cento fino al 31 dicembre 2021.
+
+<sup>5</sup>
+
+Nel caso dell’imposta sugli autoveicoli i tassi annui dell’interesse moratorio ammontano al:
+
+- a. 4,0 per cento dal 1° gennaio 2022 al 31 dicembre 2023;
+- b. 5,0 per cento fino al 31 dicembre 2021.
 
 ###### Art. 5
 
@@ -97,11 +113,11 @@ Allegato
 
 # Interessi moratori e rimuneratori
 
-Per gli anni civili dal 2022 si applicano i seguenti tassi d’interesse:
+Per gli anni civili dal 2024 si applicano i seguenti tassi d’interesse:
 
-| In vigore per<br>(dall’anno civile) | Interesse moratorio<br>(in percento) | Interesse rimuneratorio <br>sulle eccedenze d’imposta <br>da restituire (in percento) | Interesse rimuneratorio <br>sui pagamenti anticipati volontari (in percento) |
+| In vigore per (dall’anno civile) | Interesse moratorio (in percento) | Interesse rimuneratorio sulle eccedenze d’imposta da restituire (in percento) | Interesse rimuneratorio <br>sui pagamenti anticipati volontari <br>(in percento) |
 |---|---|---|---|
-| 2022 | 4,0 | 4,0 | 0,0 |
+| 2024 | 4,75 | 4,75 | 1,25 |
 
 [^1]: RS 631.0
 [^2]: RS 631.01
@@ -119,8 +135,9 @@ Per gli anni civili dal 2022 si applicano i seguenti tassi d’interesse:
 [^14]: RS 642.21
 [^15]: RS 680.11
 [^16]: [RU 1996 3370]
-[^17]: [RU 2009 6835, 2011 6203, 2013 4489 art. 13, 2016 3573, 2017 5161 all. 2 n. II 8, 2018 1519]
-[^18]: [RU 2007 6823, 2009 5595]
+[^17]: [RU 2009 6835; 2011 6203; 2013 4489 art. 13; 2016 3573; 2017 5161 all. 2 n. II 8; 2018 1519]
+[^18]: [RU 2007 6823; 2009 5595]
 [^19]: [RU 2001 3382]
 [^20]: [RU 1996 3432]
 [^21]: La mod. può essere consultata alla RU2021 432.
+[^22]: Nuovo testo giusta il n. I dell’O del DFF dell’11 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 534).
