@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
 title: "Loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)"
 short: "LTEO"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur la taxe d’exemption de l’obligation de servir
 
 (LTEO)
 
-du 12 juin 1959 (Etat le 1<sup>er</sup> janvier 2022)
+du 12 juin 1959 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -329,25 +329,33 @@ Sont tenues de délivrer des attestations à l’assujetti, à sa demande:
 
 <sup>5</sup> La procédure de réclamation est gratuite; toutefois, les frais des mesures d’enquête que le réclamant a abusivement provoquées peuvent être mis à sa charge, quelle que soit l’issue de la procédure.
 
+###### Art. 30a[^100] Procédures électroniques
+
+<sup>1</sup> Les cantons prévoient la possibilité de recourir à des procédures électroniques. Dans ce cadre, ils assurent conformément au droit cantonal l’authenticité et l’intégrité des données transmises.
+
+<sup>2</sup> Lorsqu’un écrit dont la signature est prescrite par la loi est déposé par voie électronique, les cantons prévoient, en lieu et place de la signature, la possibilité d’une confirmation électronique des données par l’assujetti.
+
+<sup>3</sup> Ils prévoient que l’autorité compétente en matière de taxe d’exemption de l’obligation de servir remet des documents à l’assujetti sous forme électronique avec l’accord de ce dernier.
+
 ###### Art. 31 Recours
 
 <sup>1</sup> Les décisions sur réclamation peuvent, dans les 30 jours suivant leur notification, être attaquées par voie de recours écrit à la commission cantonale de recours. Les dispositions de l’art. 30, al. 2, 3 et 4, sont applicables par analogie.
 
-<sup>2</sup> Si le recourant succombe, les frais de la procédure devant la commission de recours sont, en règle générale, mis à sa charge; s’il n’est débouté que partiellement, les frais de la procédure sont réduits ou exceptionnellement remis. Lorsque le recours est admis, les frais sont mis à la charge du recourant si, en satisfaisant à ses obligations, il avait déjà pu obtenir gain de cause dans l’instance antérieure.[^100]
+<sup>2</sup> Si le recourant succombe, les frais de la procédure devant la commission de recours sont, en règle générale, mis à sa charge; s’il n’est débouté que partiellement, les frais de la procédure sont réduits ou exceptionnellement remis. Lorsque le recours est admis, les frais sont mis à la charge du recourant si, en satisfaisant à ses obligations, il avait déjà pu obtenir gain de cause dans l’instance antérieure.[^101]
 
-<sup>2bis</sup> Le montant des émoluments de justice et de chancellerie, ainsi que des dépens est fixé selon le droit cantonal.[^101]
+<sup>2bis</sup> Le montant des émoluments de justice et de chancellerie, ainsi que des dépens est fixé selon le droit cantonal.[^102]
 
-<sup>3</sup> La décision de l’autorité cantonale de dernière instance peut faire l’objet d’un recours devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^102].[^103]
+<sup>3</sup> La décision de l’autorité cantonale de dernière instance peut faire l’objet d’un recours devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^103].[^104]
 
-###### Art. 31a[^104] Féries
+###### Art. 31a[^105] Féries
 
-Ne s’appliquent pas aux procédures de réclamation et de recours visées aux art. 30 et 31 les féries au sens de l’art. 22*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^105].
+Ne s’appliquent pas aux procédures de réclamation et de recours visées aux art. 30 et 31 les féries au sens de l’art. 22*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^106].
 
 # Chapitre 6 Recouvrement de la taxe
 
-###### Art. 32[^106] Échéance
+###### Art. 32[^107] Échéance
 
-<sup>1</sup> En règle générale, la taxe est exigible[^107] le 1<sup>er</sup> mai de l’année civile qui suit l’année d’assujettissement (terme général d’échéance).
+<sup>1</sup> En règle générale, la taxe est exigible[^108] le 1<sup>er</sup> mai de l’année civile qui suit l’année d’assujettissement (terme général d’échéance).
 
 <sup>2</sup>
 
@@ -361,12 +369,12 @@ Sont échus dès la notification de la décision de taxation:
 La taxe est échue dans tous les cas:
 
 - a. le jour où l’assujetti qui entend quitter durablement le pays prend des dispositions en vue de son départ;
-- b.[^108] lors de l’ouverture de la faillite de l’assujetti, seules étant concernées les taxes exigibles pour les années précédant cette ouverture;
+- b.[^109] lors de l’ouverture de la faillite de l’assujetti, seules étant concernées les taxes exigibles pour les années précédant cette ouverture;
 - c. au décès de l’assujetti.
 
 <sup>4</sup> Le terme d’échéance prévu est maintenu, même si l’assujetti n’a reçu, à cette date, qu’un calcul provisoire de la taxe ou s’il a déposé une réclamation ou un recours contre la taxation.
 
-###### Art. 32a[^109] Perception provisoire et définitive
+###### Art. 32a[^110] Perception provisoire et définitive
 
 <sup>1</sup> La taxe est perçue sur la base de la taxation. Lorsque la taxation n’a pas encore été effectuée au terme d’échéance, la taxe est perçue à titre provisoire. Elle est fixée sur la base de la déclaration pour l’impôt fédéral direct ou sur celle de la taxation de l’impôt fédéral direct précédente, sur celle de la taxation pour la taxe d’exemption précédente ou selon une estimation du montant dû.
 
@@ -374,33 +382,33 @@ La taxe est échue dans tous les cas:
 
 <sup>3</sup> Si les montants perçus sont insuffisants, la différence est exigée; les montants perçus en trop sont restitués. Les conditions auxquelles ces montants portent intérêt sont déterminées par le droit régissant l’impôt fédéral direct.
 
-###### Art. 32b[^110] Paiement
+###### Art. 32b[^111] Paiement
 
 <sup>1</sup> La taxe doit être acquittée dans les 30 jours suivant l’échéance.
 
 <sup>2</sup> Les versements anticipés effectués avant l’échéance portent un intérêt rémunératoire fixé selon les dispositions régissant l’impôt fédéral direct.
 
-###### Art. 32c[^111] Intérêt moratoire
+###### Art. 32c[^112] Intérêt moratoire
 
 <sup>1</sup> Le débiteur de la taxe qui n’a pas acquitté les montants dus dans les délais doit verser un intérêt moratoire. Les dispositions régissant l’impôt fédéral direct sont applicables.
 
 <sup>2</sup> Si, à l’échéance, le débiteur de la taxe n’a pas encore reçu notification du calcul de la taxe et qu’il n’est pas responsable de ce retard, l’intérêt ne commence à courir que 30 jours après la notification.
 
-###### Art. 33[^112] Sommation
+###### Art. 33[^113] Sommation
 
 Lorsqu’une taxe devenue exécutoire n’a pas été payée à l’échéance, une sommation assortie d’un délai supplémentaire de 15 jours est notifiée à l’assujetti.
 
-###### Art. 34[^113] Exécution forcée
+###### Art. 34[^114] Exécution forcée
 
-<sup>1</sup> Lorsqu’une taxe devenue exécutoire n’a pas été payée ensuite de la sommation, une procédure de poursuite est introduite contre le débiteur.[^114]
+<sup>1</sup> Lorsqu’une taxe devenue exécutoire n’a pas été payée ensuite de la sommation, une procédure de poursuite est introduite contre le débiteur.[^115]
 
 <sup>2</sup> Si le débiteur de la taxe n’a pas de domicile en Suisse ou qu’un séquestre a été ordonné sur des biens lui appartenant, la procédure de poursuite peut être introduite sans sommation préalable.
 
-<sup>3</sup> Dans la procédure de poursuite, les décisions de taxation et les décisions sur réclamation et sur recours, une fois entrées en force, produisent les mêmes effets qu’un jugement exécutoire au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^115].
+<sup>3</sup> Dans la procédure de poursuite, les décisions de taxation et les décisions sur réclamation et sur recours, une fois entrées en force, produisent les mêmes effets qu’un jugement exécutoire au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^116].
 
 <sup>4</sup> Il n’est pas nécessaire de produire les créances de taxation dans les inventaires officiels et les appels aux créanciers.
 
-###### Art. 34a[^116] Demande de restitution de taxes payées par erreur
+###### Art. 34a[^117] Demande de restitution de taxes payées par erreur
 
 <sup>1</sup> L’assujetti peut demander la restitution d’un montant de taxe payé par erreur, s’il ne devait pas la taxe ou n’en devait qu’une partie.
 
@@ -408,9 +416,9 @@ Lorsqu’une taxe devenue exécutoire n’a pas été payée à l’échéance, 
 
 <sup>3</sup> La demande en restitution doit être adressée à l’autorité cantonale compétente dans les cinq ans qui suivent la fin de l’année civile au cours de laquelle le paiement a eu lieu. Le rejet de la demande en restitution ouvre les mêmes voies de droit qu’une décision de taxation. Le droit à la restitution s’éteint dix ans après la fin de l’année au cours de laquelle a eu lieu le paiement.
 
-###### Art. 35 Garantie du paiement de la taxe[^117]
+###### Art. 35 Garantie du paiement de la taxe[^118]
 
-<sup>1</sup> Pour les hommes astreints au service qui souhaitent se rendre à l’étranger, l’octroi ou la prolongation d’un congé à l’étranger, accordé dans le cadre du service militaire ou du service civil, peut être soumis à la condition que les taxes dues aient été payées ou que des sûretés aient été fournies pour leur montant.[^118]
+<sup>1</sup> Pour les hommes astreints au service qui souhaitent se rendre à l’étranger, l’octroi ou la prolongation d’un congé à l’étranger, accordé dans le cadre du service militaire ou du service civil, peut être soumis à la condition que les taxes dues aient été payées ou que des sûretés aient été fournies pour leur montant.[^119]
 
 <sup>2</sup> Le Conseil fédéral établit les principes selon lesquels les mesures de garantie doivent être prises. Il veille à ce que les intérêts personnels des assujettis ne subissent pas un trop grand préjudice.
 
@@ -421,24 +429,24 @@ Lorsqu’une taxe devenue exécutoire n’a pas été payée à l’échéance, 
 L’autorité chargée de la perception peut exiger des sûretés pour les taxes de l’année courante et des années antérieures, même si ces taxes ne sont encore ni fixées par une décision passée en force, ni exigibles:
 
 - a. lorsque le recouvrement paraît menacé;
-- b.[^119] lorsque l’assujetti n’a pas de domicile en Suisse et qu’il contrevient aux prescriptions légales en matière de service militaire, de service civil ou de taxe d’exemption, applicables aux Suisses absents du pays;
+- b.[^120] lorsque l’assujetti n’a pas de domicile en Suisse et qu’il contrevient aux prescriptions légales en matière de service militaire, de service civil ou de taxe d’exemption, applicables aux Suisses absents du pays;
 - c. lorsque l’assujetti prend des dispositions pour abandonner son domicile en Suisse.
 
-<sup>2</sup> La demande de sûretés doit indiquer le motif juridique de la garantie, le montant à garantir et l’office qui reçoit les sûretés. Elle est considérée comme une ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^120] et elle est assimilée à un jugement exécutoire au sens de l’art. 80 de cette loi. L’action tendant à la mainlevée du séquestre ne peut être intentée.
+<sup>2</sup> La demande de sûretés doit indiquer le motif juridique de la garantie, le montant à garantir et l’office qui reçoit les sûretés. Elle est considérée comme une ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^121] et elle est assimilée à un jugement exécutoire au sens de l’art. 80 de cette loi. L’action tendant à la mainlevée du séquestre ne peut être intentée.
 
-<sup>3</sup> La demande de sûretés peut, dans les 30 jours qui suivent sa notification, faire l’objet d’un recours devant la commission cantonale de recours. L’art. 31, al. 3, est applicable.[^121]
+<sup>3</sup> La demande de sûretés peut, dans les 30 jours qui suivent sa notification, faire l’objet d’un recours devant la commission cantonale de recours. L’art. 31, al. 3, est applicable.[^122]
 
-<sup>4</sup> Le recours contre les demandes de sûretés n’a pas d’effet suspensif.[^122]
+<sup>4</sup> Le recours contre les demandes de sûretés n’a pas d’effet suspensif.[^123]
 
-###### Art. 37[^123] Sursis et remise
+###### Art. 37[^124] Sursis et remise
 
-<sup>1</sup> Si le paiement de la taxe et des frais dans le délai prescrit met l’assujetti dans de graves difficultés, le délai de paiement peut être prolongé ou l’assujetti autorisé à s’en acquitter par acomptes. Dans de tels cas, on peut renoncer à prélever l’intérêt.[^124]
+<sup>1</sup> Si le paiement de la taxe et des frais dans le délai prescrit met l’assujetti dans de graves difficultés, le délai de paiement peut être prolongé ou l’assujetti autorisé à s’en acquitter par acomptes. Dans de tels cas, on peut renoncer à prélever l’intérêt.[^125]
 
 <sup>2</sup> Les taxes et autres frais peuvent, sur demande écrite de l’intéressé, être remis en tout ou en partie, au cas où leur recouvrement provoquerait des difficultés particulièrement graves pour le débiteur, notamment s’il est dans la gêne ou que le paiement risque de l’y mettre.
 
-###### Art. 38 Prescription[^125]
+###### Art. 38 Prescription[^126]
 
-<sup>1</sup> Les taxes se prescrivent par cinq ans. Le délai de prescription commence à courir à la fin de l’année civile qui suit l’année de l’entrée en force de la décision de taxation définitive pour l’impôt fédéral direct. Une taxe soustraite ne se prescrit pas avant que la poursuite pénale et l’exécution de la peine ne soient prescrites. Les taxes fixées sur la base d’une déclaration particulière se prescrivent par cinq ans à compter de la fin de l’année d’assujettissement.[^126]
+<sup>1</sup> Les taxes se prescrivent par cinq ans. Le délai de prescription commence à courir à la fin de l’année civile qui suit l’année de l’entrée en force de la décision de taxation définitive pour l’impôt fédéral direct. Une taxe soustraite ne se prescrit pas avant que la poursuite pénale et l’exécution de la peine ne soient prescrites. Les taxes fixées sur la base d’une déclaration particulière se prescrivent par cinq ans à compter de la fin de l’année d’assujettissement.[^127]
 
 <sup>2</sup> La prescription ne court pas et est suspendue pendant la durée d’une procédure de réclamation ou de recours et tant qu’aucune des personnes tenues au paiement n’est domiciliée en Suisse.
 
@@ -446,7 +454,7 @@ L’autorité chargée de la perception peut exiger des sûretés pour les taxes
 
 La prescription est interrompue:
 
-- a.[^127] chaque fois qu’une recherche est entreprise pour trouver l’assujetti qui a violé les obligations de déclaration relatives au service militaire ou au service civil;
+- a.[^128] chaque fois qu’une recherche est entreprise pour trouver l’assujetti qui a violé les obligations de déclaration relatives au service militaire ou au service civil;
 - b. chaque fois qu’un acte officiel tendant à fixer ou à recouvrer la taxe est porté à la connaissance d’une personne tenue au paiement;
 - c. chaque fois qu’une personne tenue au paiement reconnaît expressément la créance.
 
@@ -454,7 +462,7 @@ La prescription est interrompue:
 
 <sup>4</sup> La suspension et l’interruption de la prescription ne peuvent la prolonger de plus de cinq ans.
 
-# Chapitre 7[^128] Remboursement de la taxe
+# Chapitre 7[^129] Remboursement de la taxe
 
 ###### Art. 39
 
@@ -477,7 +485,7 @@ La taxe est remboursée à l’homme astreint au service:
 
 # Chapitre 8 Dispositions pénales
 
-###### Art. 40[^129] Fraude en matière de taxe
+###### Art. 40[^130] Fraude en matière de taxe
 
 Celui qui, en vue de se soustraire au paiement d’une taxe ou de se procurer ou de procurer à un tiers quelque autre avantage pécuniaire illicite, aura créé un titre faux, falsifié un titre, fabriqué un titre supposé ou, pour tromper autrui, fait usage d’un tel titre créé, falsifié ou fabriqué par un tiers sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -489,11 +497,11 @@ Celui qui, en vue de se soustraire au paiement d’une taxe ou de se procurer ou
 
 <sup>3</sup> La tentative de soustraction et la complicité sont punissables.
 
-<sup>4</sup> La soustraction et la peine en cas de soustraction se prescrivent par cinq ans.[^130]
+<sup>4</sup> La soustraction et la peine en cas de soustraction se prescrivent par cinq ans.[^131]
 
 <sup>5</sup> L’assujetti est tenu d’acquitter la taxe dont la perception a été omise ou qui a été remboursée ou remise à tort, alors même qu’aucune personne déterminée ne peut être poursuivie ou condamnée. La créance de rappel est notifiée dans une décision de taxation, sous réserve de réclamation et de recours.
 
-###### Art. 42[^131]
+###### Art. 42[^132]
 
 ###### Art. 43 Inobservation de prescriptions d’ordre
 
@@ -501,9 +509,9 @@ Celui qui, intentionnellement ou par négligence, ne se conforme pas, malgré so
 
 ###### Art. 44 Action pénale et jugement
 
-<sup>1</sup> L’action pénale et le jugement des infractions à la présente loi incombent aux autorités du canton chargé de la taxation; ils sont régis par le code de procédure pénale du 5 octobre 2007[^132].[^133]
+<sup>1</sup> L’action pénale et le jugement des infractions à la présente loi incombent aux autorités du canton chargé de la taxation; ils sont régis par le code de procédure pénale du 5 octobre 2007[^133].[^134]
 
-<sup>2</sup> L’administration cantonale chargée de percevoir la taxe d’exemption est compétente pour rendre le jugement lorsque les conditions requises pour prononcer une peine privative de liberté ne sont pas remplies.[^134] Si elle estime que ces conditions sont remplies, elle transmet le dossier à l’autorité chargée de la poursuite pénale.
+<sup>2</sup> L’administration cantonale chargée de percevoir la taxe d’exemption est compétente pour rendre le jugement lorsque les conditions requises pour prononcer une peine privative de liberté ne sont pas remplies.[^135] Si elle estime que ces conditions sont remplies, elle transmet le dossier à l’autorité chargée de la poursuite pénale.
 
 <sup>3</sup> L’administration doit notifier par écrit à l’inculpé le prononcé administratif et l’informer qu’il peut s’adresser à elle dans les 30 jours suivant la notification pour demander à être jugé par un tribunal.
 
@@ -513,11 +521,11 @@ Celui qui, intentionnellement ou par négligence, ne se conforme pas, malgré so
 
 ###### Art. 45
 
-<sup>1</sup> Les cantons versent à la Confédération, dans les 30 jours suivant l’expiration de l’année civile pendant laquelle a eu lieu l’encaissement, le produit brut de la taxe d’exemption, après déduction de la commission de perception.[^135]
+<sup>1</sup> Les cantons versent à la Confédération, dans les 30 jours suivant l’expiration de l’année civile pendant laquelle a eu lieu l’encaissement, le produit brut de la taxe d’exemption, après déduction de la commission de perception.[^136]
 
-<sup>2</sup> Est considérée comme produit brut la somme des taxes encaissées par les cantons en vertu de leur propre compétence en matière de taxation ainsi que les intérêts, après déduction des taxes remboursées en vertu de l’art. 39.[^136]
+<sup>2</sup> Est considérée comme produit brut la somme des taxes encaissées par les cantons en vertu de leur propre compétence en matière de taxation ainsi que les intérêts, après déduction des taxes remboursées en vertu de l’art. 39.[^137]
 
-<sup>3</sup> La commission de perception s’élève à 20 % du produit brut de la taxe.[^137]
+<sup>3</sup> La commission de perception s’élève à 20 % du produit brut de la taxe.[^138]
 
 # Chapitre 10 Dispositions finales et transitoires
 
@@ -525,13 +533,13 @@ Celui qui, intentionnellement ou par négligence, ne se conforme pas, malgré so
 
 L’emploi de documents dans une procédure concernant l’application de la présente loi n’entraîne pas l’obligation d’acquitter des droits de timbre cantonaux.
 
-###### Art. 47 Attribution du Conseil fédéral[^138]
+###### Art. 47 Attribution du Conseil fédéral[^139]
 
-<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il fixe en particulier les règles relatives à la taxation et à la perception de la taxe des assujettis bénéficiant d’un congé pour l’étranger, ainsi que celles qui concernent la révision des décisions passées en force.[^139]
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il fixe en particulier les règles relatives à la taxation et à la perception de la taxe des assujettis bénéficiant d’un congé pour l’étranger, ainsi que celles qui concernent la révision des décisions passées en force.[^140]
 
-<sup>2</sup> Le Conseil fédéral peut déclarer la présente loi applicable aux ressortissants d’États étrangers domiciliés en Suisse, si ces États astreignent les ressortissants suisses à effectuer en personne un service militaire ou un service civil, ou à verser une taxe d’exemption.[^140]
+<sup>2</sup> Le Conseil fédéral peut déclarer la présente loi applicable aux ressortissants d’États étrangers domiciliés en Suisse, si ces États astreignent les ressortissants suisses à effectuer en personne un service militaire ou un service civil, ou à verser une taxe d’exemption.[^141]
 
-<sup>3</sup> ...[^141]
+<sup>3</sup> ...[^142]
 
 ###### Art. 48 Abrogation du droit ancien
 
@@ -541,34 +549,34 @@ L’emploi de documents dans une procédure concernant l’application de la pr�
 
 Sont notamment abrogés:
 
-- a. la loi fédérale du 28 juin 1878 sur la taxe d’exemption du service militaire[^142];
-- b. la loi fédérale du 29 mars 1901 complétant celle du 28 juin 1878 sur la taxe d’exemption du service militaire[^143];
-- c. l’arrêté fédéral du 4 avril 1946 concernant le calcul de la taxe militaire en fonction du service accompli[^144];
-- d. l’art. 166 de l’organisation militaire du 12 avril 1907[^145].
+- a. la loi fédérale du 28 juin 1878 sur la taxe d’exemption du service militaire[^143];
+- b. la loi fédérale du 29 mars 1901 complétant celle du 28 juin 1878 sur la taxe d’exemption du service militaire[^144];
+- c. l’arrêté fédéral du 4 avril 1946 concernant le calcul de la taxe militaire en fonction du service accompli[^145];
+- d. l’art. 166 de l’organisation militaire du 12 avril 1907[^146].
 
-###### Art. 49 Entrée en vigueur[^146]
+###### Art. 49 Entrée en vigueur[^147]
 
 <sup>1</sup> Le Conseil fédéral fixe la date d’entrée en vigueur de la présente loi.
 
-<sup>2</sup> et <sup>3</sup> ...[^147]
+<sup>2</sup> et <sup>3</sup> ...[^148]
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1960[^148]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1960[^149]
 
-# Dispositions transitoires de la modification du 22 juin 1979[^149]
+# Dispositions transitoires de la modification du 22 juin 1979[^150]
 
 II
 
-<sup>1</sup> L’arrêté fédéral du 9 octobre 1964[^150] concernant la taxe d’exemption des hommes astreints aux obligations militaires qui ont l’âge de servir dans le landsturm est abrogé.
+<sup>1</sup> L’arrêté fédéral du 9 octobre 1964[^151] concernant la taxe d’exemption des hommes astreints aux obligations militaires qui ont l’âge de servir dans le landsturm est abrogé.
 
-<sup>2</sup> ...[^151]
+<sup>2</sup> ...[^152]
 
 III
 
 <sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-<sup>2</sup> Le Conseil fédéral fixe l’entrée en vigueur de la présente loi et l’année d’assujettissement à laquelle elle s’applique pour la première fois.[^152]
+<sup>2</sup> Le Conseil fédéral fixe l’entrée en vigueur de la présente loi et l’année d’assujettissement à laquelle elle s’applique pour la première fois.[^153]
 
-# Dispositions transitoires de la modification du 17 juin 1994[^153]
+# Dispositions transitoires de la modification du 17 juin 1994[^154]
 
 III
 
@@ -580,9 +588,9 @@ IV
 
 <sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-<sup>2</sup> Le Conseil fédéral fixe l’entrée en vigueur de la présente loi et l’année d’assujettissement à laquelle elle s’applique pour la première fois.[^154]
+<sup>2</sup> Le Conseil fédéral fixe l’entrée en vigueur de la présente loi et l’année d’assujettissement à laquelle elle s’applique pour la première fois.[^155]
 
-# Dispositions transitoires relatives à la modification du 16 mars 2018[^155]
+# Dispositions transitoires relatives à la modification du 16 mars 2018[^156]
 
 <sup>1</sup> La taxe d’exemption finale visée à l’art. 9*a* est perçue pour la première fois auprès des hommes astreints au service qui sont libérés de l’obligation de servir au cours de l’année qui suit celle où entre en vigueur la présente modification.
 
@@ -687,59 +695,60 @@ IV
 [^97]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
 [^98]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 [^99]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
-[^100]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
-[^101]: Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
-[^102]: RS 173.110
-[^103]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
-[^104]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
-[^105]: RS 172.021
-[^106]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
-[^107]: Nouvelle expression selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837). Il a été tenu compte de cette mod. dans les disp. mentionnées dans ce RO.
-[^108]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
-[^109]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
+[^100]: Introduit par le ch. I 9 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2024 (RO 2021 673; FF 2020 4579).
+[^101]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
+[^102]: Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
+[^103]: RS 173.110
+[^104]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
+[^105]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
+[^106]: RS 172.021
+[^107]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
+[^108]: Nouvelle expression selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837). Il a été tenu compte de cette mod. dans les disp. mentionnées dans ce RO.
+[^109]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
 [^110]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
 [^111]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
-[^112]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
-[^113]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
-[^114]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
-[^115]: RS 281.1
-[^116]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
-[^117]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
-[^118]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
-[^119]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
-[^120]: RS 281.1
-[^121]: Nouvelle teneur selon l’annexe ch. 62 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^122]: Introduit par l’annexe ch. 62 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^123]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
-[^124]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
-[^125]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
-[^126]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
-[^127]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
-[^128]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
-[^129]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
+[^112]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
+[^113]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
+[^114]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
+[^115]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
+[^116]: RS 281.1
+[^117]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
+[^118]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
+[^119]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
+[^120]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
+[^121]: RS 281.1
+[^122]: Nouvelle teneur selon l’annexe ch. 62 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^123]: Introduit par l’annexe ch. 62 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^124]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
+[^125]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
+[^126]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
+[^127]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
+[^128]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
+[^129]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
 [^130]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
-[^131]: Abrogé par le ch. I de la LF du 17 juin 1994, avec effet au 1er janv. 1995 (RO 1994 2777; FF 1993 II 708).
-[^132]: RS 312.0
-[^133]: Nouvelle teneur selon l’annexe 1 ch. II 20 du code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^134]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
-[^135]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 327; FF 1999 7145).
-[^136]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
-[^137]: Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 327; FF 1999 7145).
-[^138]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
-[^139]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
-[^140]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
-[^141]: Introduit par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933). Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
-[^142]: [RS 5 156]
-[^143]: [RS 5 161]
-[^144]: [RS 5 192]
-[^145]: [RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10, 1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043 annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
-[^146]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
-[^147]: Abrogés par le ch. I de la LF du 16 mars 2018, avec effet au 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
-[^148]: ACF du 14 déc. 1959
-[^149]: RO 1979 1733; FF 1978 II 933
-[^150]: [RO 1964 894]
-[^151]: Abrogée par le ch. 8 de l’appendice à la LF du 22 juin 1990, avec effet au 1er janv. 1991 (RO 1990 1882; FF 1989 II 1078).
-[^152]: Elle est applicable pour la première fois à l’année 1979 (al. 2 de l’ACF du 7 nov. 1979; RO 1979 1739).
-[^153]: RO 1994 2777; FF 1993 II 708
-[^154]: Elle est applicable pour la première fois à l’année 1995 (art. 1 du l’O du 9 nov. 1994; RO 1994 2874).
-[^155]: RO 2018 3269; FF 2017 5837
+[^131]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
+[^132]: Abrogé par le ch. I de la LF du 17 juin 1994, avec effet au 1er janv. 1995 (RO 1994 2777; FF 1993 II 708).
+[^133]: RS 312.0
+[^134]: Nouvelle teneur selon l’annexe 1 ch. II 20 du code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^135]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
+[^136]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 327; FF 1999 7145).
+[^137]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707; FF 2002 816).
+[^138]: Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 327; FF 1999 7145).
+[^139]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
+[^140]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
+[^141]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
+[^142]: Introduit par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933). Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
+[^143]: [RS 5 156]
+[^144]: [RS 5 161]
+[^145]: [RS 5 192]
+[^146]: [RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10, 1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043 annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
+[^147]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
+[^148]: Abrogés par le ch. I de la LF du 16 mars 2018, avec effet au 1er janv. 2019 (RO 2018 3269; FF 2017 5837).
+[^149]: ACF du 14 déc. 1959
+[^150]: RO 1979 1733; FF 1978 II 933
+[^151]: [RO 1964 894]
+[^152]: Abrogée par le ch. 8 de l’appendice à la LF du 22 juin 1990, avec effet au 1er janv. 1991 (RO 1990 1882; FF 1989 II 1078).
+[^153]: Elle est applicable pour la première fois à l’année 1979 (al. 2 de l’ACF du 7 nov. 1979; RO 1979 1739).
+[^154]: RO 1994 2777; FF 1993 II 708
+[^155]: Elle est applicable pour la première fois à l’année 1995 (art. 1 du l’O du 9 nov. 1994; RO 1994 2874).
+[^156]: RO 2018 3269; FF 2017 5837
