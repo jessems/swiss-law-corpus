@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/530"
 title: "Verordnung vom 12. August 2015 über das Datenbearbeitungssystem private Sicherheitsdienstleistungen (VDPS)"
 short: "VDPS"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-530-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-530-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Datenbearbeitungssystem private <br>Sicherheitsdienstlei
 
 (VDPS)
 
-vom 12. August 2015 (Stand am 1. September 2023)
+vom 12. August 2015 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -88,10 +88,10 @@ Im DPS können alle Dokumente zu elektronisch gespeicherten Geschäften erfasst 
 
 <sup>1</sup>
 
-Die Daten- und die Informatiksicherheit richten sich nach:
+Die Daten- und die Informationssicherheit richten sich nach:[^5]
 
-- a.[^5] der Datenschutzverordnung vom 31. August 2022[^6];
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^7].[^8]
+- a.[^6] der Datenschutzverordnung vom 31. August 2022[^7];
+- b.[^8] der Informationssicherheitsverordnung vom 8. November 2023[^9].
 
 <sup>2</sup> Die PD erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -99,7 +99,7 @@ Die Daten- und die Informatiksicherheit richten sich nach:
 
 <sup>1</sup> Die Zugriffe auf das DPS und die Änderungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^9]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^10]
 
 # 4. Abschnitt: Aufbewahrung, Archivierung und Vernichtung der Daten
 
@@ -172,8 +172,9 @@ Anhang 3
 [^2]: SR 935.41
 [^3]: Fassung gemäss Anhang 2 Ziff. II 133 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^4]: SR 935.411
-[^5]: Fassung gemäss Anhang 2 Ziff. II 133 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^6]: SR 235.11
-[^7]: SR 120.73
-[^8]: Fassung gemäss Anhang Ziff. 36 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^9]: Fassung gemäss Anhang 2 Ziff. II 133 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^5]: Fassung gemäss Anhang 2 Ziff. II 42 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^6]: Fassung gemäss Anhang 2 Ziff. II 133 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: SR 235.11
+[^8]: Fassung gemäss Anhang 2 Ziff. II 42 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^9]: SR 128.1
+[^10]: Fassung gemäss Anhang 2 Ziff. II 133 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
