@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20220101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die obligatorische berufliche Vorsorge von arbeitslosen Personen
 
-vom 3. März 1997 (Stand am 1. Januar 2022)
+vom 3. März 1997 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -70,7 +70,7 @@ Der koordinierte Tageslohn ist die positive Differenz aus:
 
 <sup>1</sup> Als Grundlage für die Berechnung der Leistungen im Todesfalle oder bei Invalidität gilt der koordinierte Tageslohn jener Kontrollperiode, in welcher das versicherte Ereignis eingetreten ist. Konnte die versicherte Person aufgrund des Ereignisses ihre Kontrollpflicht nicht ordnungsgemäss erfüllen, so gelten die Tage jener Kontrollperiode bis und mit auslösendem Ereignis als kontrolliert.
 
-<sup>2</sup> Die Höhe der Renten berechnet sich aus dem vor dem Beginn der Versicherung angesammelten Altersguthaben sowie der Summe der Altersgutschriften für die vom Beginn der Versicherung bis zum Rentenalter fehlenden Jahre, ohne Zins.[^12]
+<sup>2</sup> Die Höhe der Renten berechnet sich aus dem vor dem Beginn der Versicherung angesammelten Altersguthaben sowie der Summe der Altersgutschriften für die vom Beginn der Versicherung bis zum Erreichen des Referenzalters nach Artikel 13 Absatz 1 BVG fehlenden Jahre, ohne Zins.[^12]
 
 ###### Art. 7 Ausscheiden der arbeitslosen Personen aus der obligatorischen Versicherung
 
@@ -114,7 +114,7 @@ Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 [^9]: Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2551).
 [^10]: Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2551).
 [^11]: Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2551).
-[^12]: Fassung gemäss Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 202).
+[^12]: Fassung gemäss Anhang Ziff. 13 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^13]: Heute: Art. 2 Abs. 3 BVG.
 [^14]: Heute: erneut Abs. 3.
 [^15]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4689).

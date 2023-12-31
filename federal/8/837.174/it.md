@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20220101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sulla previdenza professionale obbligatoria dei disoccupati
 
-del 3 marzo 1997 (Stato 1° gennaio 2022)
+del 3 marzo 1997 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -70,7 +70,7 @@ Il salario giornaliero coordinato equivale alla differenza positiva tra:
 
 <sup>1</sup> Le prestazioni in caso di morte o invalidità si calcolano sulla base del salario giornaliero coordinato del periodo di controllo nel quale si è verificato l’evento assicurato. Nel caso in cui l’assicurato non abbia potuto adempiere il suo obbligo regolamentare di controllo a causa dell’evento, si tiene conto dei giorni del periodo di controllo precedente e sino al verificarsi dell’evento in questione.
 
-<sup>2</sup> L’importo delle rendite è calcolato in base all’avere di vecchiaia acquisito dall’assicurato prima dell’inizio dell’assicurazione e alla somma degli accrediti di vecchiaia per gli anni mancanti dall’inizio dell’assicurazione sino all’età che dà diritto al pensionamento, senza interessi.[^12]
+<sup>2</sup> L’importo delle rendite è calcolato in base all’avere di vecchiaia acquisito dall’assicurato prima dell’inizio dell’assicurazione e alla somma degli accrediti di vecchiaia per gli anni mancanti dall’inizio dell’assicurazione fino al raggiungimento dell’età di riferimento secondo l’articolo 13 capoverso 1 LPP, senza interessi.[^12]
 
 ###### Art. 7 Uscita dall’assicurazione obbligatoria dei disoccupati
 
@@ -114,7 +114,7 @@ La presente ordinanza entra in vigore il 1° luglio 1997.
 [^9]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
 [^10]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
 [^11]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
-[^12]: Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° gen. 2002 (RU 2002 202).
+[^12]: Nuovo testo giusta l’all. n. 13 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^13]: Ora: art. 2 cpv. 3 LPP.
 [^14]: Ora: cpv. 3.
 [^15]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4689).
