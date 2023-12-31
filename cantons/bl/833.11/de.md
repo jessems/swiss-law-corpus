@@ -3,19 +3,20 @@ jurisdiction: "BL"
 number: "833.11"
 title: "Verordnung zum Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/221953/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/258052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3492"
 format: "pdf"
 ---
 
-1
-
 833.11
 
+1
+
 Verordnung
-zum Ergänzungsleistungsgesetz zur AHV und IV
-Vom 18. Dezember 2007 (Stand 1. Januar 2021)
+zum Ergänzungsleistungsgesetz zur AHV und IV *
+(Ergänzungsleistungsverordnung, ELV BL)
+Vom 18. Dezember 2007 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 2, 2a Abs. 1, 2c Abs. 1 sowie 16 Abs. 2 des Ergänzungsleistungsgesetzes zur AHV und IV vom 15. Februar 19731),
 beschliesst:
@@ -103,6 +104,18 @@ GS 36.0471
 Rückerstattung
 1
 Forderungen aus Ergänzungsleistungen gehen den Forderungen aus Zusatzbeiträgen vor.
+§ 3c *
+Anspruchsberechtigung betreutes Wohnen
+1
+Zur Abklärung der Anspruchsberechtigung für das betreute Wohnen dient die
+Verfügung der Sozialversicherungsanstalt.
+2
+Für Personen, welche noch keine Ergänzungsleistungen beziehen, erlässt die
+Sozialversicherungsanstalt nach erfolgter Anmeldung eine Verfügung für zu
+Hause lebende Personen.
+3
+Die anrechenbaren Einnahmen und gegebenenfalls die Ergänzungsleistungen aus der EL-Verfügung dienen der Gemeinde zur Prüfung des Anspruchs
+und zur Festlegung des Umfangs der Beiträge.
 
 2 Alters- und Pflegeheime sowie Spitäler *
 § 4*
@@ -132,34 +145,20 @@ Der Kostenanteil der Personen gemäss Abs. 1 für Pflegeleistungen ist vollumfä
 § 4b *
 Zusatzbeiträge
 1
-Die Finanzierungslücke für die Zusatzbeiträge gemäss § 2abis Ergänzungsleistungsgesetz zur AHV und IV 3) entspricht der Differenz zwischen einerseits
+Die Finanzierungslücke für die Zusatzbeiträge gemäss § 2abis Ergänzungsleistungsgesetz zur AHV und IV3) entspricht der Differenz zwischen einerseits
 den anerkannten Ausgaben gemäss Art. 10 Abs. 2 und 3 ELG4) ohne Berücksichtigung der Obergrenze gemäss § 4a und andererseits der Summe aus den
 anrechenbaren Einnahmen gemäss Art. 11 und Art. 11a ELG5) und der verfügten Höhe der Ergänzungsleistungen gemäss Art. 9 Abs. 1 ELG6). *
-2
-Die Datenmeldung gemäss § 6 Abs. 3 Ergänzungsleistungsgesetz zur AHV
-und IV7) der kantonalen Ausgleichskasse an die Einwohnergemeinden umfasst
-die Zusendung der Kopien der EL-Verfügungen an diese.
-§ 4c *
-Zusatzbeiträge, Gesuch und Verfügung
-1
-Das Gesuch um Zusatzbeiträge gemäss § 2abis Ergänzungsleistungsgesetz
-zur AHV und IV8) ist zusammen mit dem Antrag auf Ergänzungsleistungen der
-Gemeindezweigstelle einzureichen.
 2)
 3)
 4)
 5)
 6)
-7)
-8)
 
 SGS 833
 SGS 833
 SR 831.30
 SR 831.30
 SR 831.30
-SGS 833
-SGS 833
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -169,12 +168,22 @@ GS 36.0471
 
 833.11
 
+Die Datenmeldung gemäss § 6 Abs. 3 Ergänzungsleistungsgesetz zur AHV
+und IV7) der kantonalen Ausgleichskasse an die Einwohnergemeinden umfasst
+die Zusendung der Kopien der EL-Verfügungen an diese.
+2
+
+§ 4c *
+Zusatzbeiträge, Gesuch und Verfügung
+1
+Das Gesuch um Zusatzbeiträge gemäss § 2abis Ergänzungsleistungsgesetz
+zur AHV und IV8) ist zusammen mit dem Antrag auf Ergänzungsleistungen der
+Gemeindezweigstelle einzureichen.
+2
 Die Gemeindezweigstelle leitet das Gesuch um Zusatzbeiträge an den
 Gemeinderat weiter. *
 3
 Der Gemeinderat verfügt die Zusatzbeiträge auf der Grundlage der Ergänzungsleistungsverfügung der kantonalen Ausgleichskasse. *
-2
-
 § 4d *
 Zusatzbeiträge, Auszahlung
 1
@@ -187,7 +196,7 @@ direkt an das Alters- und Pflegeheim bzw. an das Spital ausbezahlt werden.
 § 5
 Persönliche Auslagen
 1
-Der anrechenbare Betrag für persönliche Auslagen der in Heimen oder Spitä lern lebenden Personen beträgt CHF 360.– pro Monat.
+Der anrechenbare Betrag für persönliche Auslagen der in Heimen oder Spitälern lebenden Personen beträgt CHF 360.– pro Monat.
 
 3 Vergütung von Krankheits- und Behinderungskosten
 
@@ -200,16 +209,8 @@ Die §§ 7–24 regeln die Kosten, die gemäss Art. 14 Abs. 1 die Bundesgesetzes
 Die kantonale Ausgleichskasse legt die Vergütungen fest und richtet sie aus. *
 3
 Sie führt vor der Festlegung eine Bedarfsabklärung durch und kann dazu externe Fachpersonen beiziehen. *
-§ 7
-Zeitlich massgebende Kosten
-1
-Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden für
-dasjenige Kalenderjahr vergütet, in dem sie entstanden sind.
-§ 8
-Einreichungsfrist
-1
-Die Kosten gemäss § 7 werden vergütet, wenn:
-a. * die Vergütung innert 15 Monaten nach Rechnungsstellung geltend gemacht wird; und
+7) SGS 833
+8) SGS 833
 9) SR 831.30
 
 * Änderungstabellen am Schluss des Erlasses
@@ -220,10 +221,18 @@ GS 36.0471
 
 833.11
 
+§ 7
+Zeitlich massgebende Kosten
+1
+Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden für
+dasjenige Kalenderjahr vergütet, in dem sie entstanden sind.
+§ 8
+Einreichungsfrist
+1
+Die Kosten gemäss § 7 werden vergütet, wenn:
+a. * die Vergütung innert 15 Monaten nach Rechnungsstellung geltend gemacht wird; und
 b.
-
 die Kosten in einem Zeitabschnitt entstanden sind, während dem Anspruch auf Ergänzungsleistungen bestanden hat.
-
 § 9*
 Höchstbeiträge für Krankheits- und Behinderungskosten
 1
@@ -237,7 +246,7 @@ Anspruch auf Vergütung der Kosten gemäss Art. 14 ELG10) besteht nur im
 Rahmen einer einfachen, wirtschaftlichen und zweckmässigen Leistungserbringung sowie unter der Voraussetzung, dass nicht andere Versicherungen für die
 Kosten aufkommen. *
 2
-Von den anerkannten Kosten für die Betreuung gemäss den §§ 19a–19d werden die monatlichen Hilfslosenentschädigungen der AHV/IV und der Unfallversicherung sowie der monatliche Assistenzbeitrag der IV abgezogen. *
+Von den anerkannten Kosten für die Betreuung gemäss den §§ 19a–19d werden die monatlichen Hilflosenentschädigungen der AHV/IV und der Unfallversicherung sowie der monatliche Assistenzbeitrag der IV abgezogen. *
 2bis
 Kein Abzug gemäss Abs. 2 erfolgt, wenn die Hilflosenentschädigung an den
 Kantonsbeiträgen gemäss der Behindertenhilfegesetzgebung abgezogen worden ist. *
@@ -250,14 +259,6 @@ Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 1
 In der Schweiz entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten
 werden vergütet.
-2
-Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie
-während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können.
-3
-Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
-4
-Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so
-ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
 
 10) SR 831.30
 11) SR 831.30
@@ -269,6 +270,15 @@ GS 36.0471
 6
 
 833.11
+
+Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie
+während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können.
+3
+Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet.
+4
+Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so
+ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
+2
 
 3.2 Kosten für Kostenbeteiligungen, Zahnarzt, Ernährung und Kuren *
 § 12 *
@@ -298,6 +308,18 @@ als CHF 3'000.–, so ist der kantonalen Ausgleichskasse vor der Behandlung
 ein Kostenvoranschlag einzureichen.
 4
 Die Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
+
+12) SR 832.102
+13) Zu beziehen bei der Schweizerischen Unfallversicherungsanstalt, Luzern.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+7
+
+833.11
+
 § 15
 Diätkosten
 1
@@ -310,20 +332,8 @@ Kosten von Erholungskuren
 1
 Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines
 angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem Heim oder Spital durchgeführt worden ist.
-12) SR 832.102
-13) Zu beziehen bei der Schweizerischen Unfallversicherungsanstalt, Luzern.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-833.11
-
-7
-
-Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital gemäss Art. 10 Abs. 2 Bst. a ELG14) begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
 2
-
+Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital gemäss Art. 10 Abs. 2 Bst. a ELG14) begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
 § 17
 Kosten bei vorübergehendem Aufenthalt in einem Heilbad
 1
@@ -335,18 +345,17 @@ Kosten für die Hilfe im Haushalt *
 1
 Kosten für die Hilfe im Haushalt werden vergütet, wenn die Hilfe erbracht
 wird: *
-a. * von Familienangehörigen, die nicht im selben Haushalt wohnen;
-b. * von einer direkt angestellten Person;
+a. * von einer direkt angestellten Person, die nicht im selben Haushalt wohnt;
+b. * …
 c. * von einem anderen Leistungserbringer.
 2
 Die Vergütungen betragen pro Haushalt: *
-a. * im Falle von Abs. 1 Bst. a bis CHF 25.– pro Stunde;
-b. * im Falle von Abs. 1 Bst. b bis CHF 25.– pro Stunde zuzüglich der Kosten
-für die obligatorischen Sozialversicherungen (AHV/IV/EO/ALV/UVG);
-c. * im Falle von Abs. 1 Bst. c bis CHF 27.90 pro Stunde;
-d. * in allen Fällen höchstens CHF 5‘500.– pro Kalenderjahr.
+a. * bis CHF 27.90 pro Stunde;
+b. * …
+c. * …
+d. * höchstens CHF 5‘500.– pro Kalenderjahr.
 3
-Im Falle von Abs. 2 Bst. b werden die Kosten für die obligatorischen Sozialversicherungen direkt an den entsprechenden Träger der Sozialversicherungen überwiesen. *
+…*
 4
 …*
 5
@@ -355,6 +364,15 @@ Im Falle von Abs. 2 Bst. b werden die Kosten für die obligatorischen Sozialvers
 …*
 7
 …*
+14) SR 831.30
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+8
 § 18a *
 
 …
@@ -366,16 +384,6 @@ Kosten für die Betreuung, die zuhause erbracht wird, werden nach Massgabe
 der §§ 19a–19c vergütet. *
 2
 …*
-14) SR 831.30
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-8
-
-833.11
-
 § 19a * Betreuung durch Familienangehörige
 1
 Wird die Betreuung gemäss § 19 durch eine familienangehörige Person erbracht, werden die Kosten nur vergütet, wenn die Person:
@@ -398,6 +406,17 @@ Wird die Betreuung gemäss § 19 durch einen anderen als in den §§ 19a oder
 1
 Kosten für die Betreuung, die in Tages- oder Nachtstrukturen erbracht wird,
 werden nach Angemessenheit vergütet.
+
+15) Art. 22 Abs. 1 UVV, SR 832.202
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+9
+
 3.2b Kosten für Betreuung und Pflege wegen Behinderung, spezielle
 Bestimmungen *
 § 20
@@ -410,30 +429,10 @@ b. * …
 2
 Keine Vergütung erfolgt, wenn die Kosten durch Kantonsbeiträge gemäss der
 Behindertenhilfegesetzgebung vergütet werden. *
-
-15) Art. 22 Abs. 1 UVV, SR 832.202
-16) Gesetz vom 29. September 2016 über die Behindertenhilfe, GS 2016,071, SGS 853.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-833.11
-
-9
-Der Höchstbetrag
-CHF 60‘000.–. *
 3
-
+Der Höchstbetrag gemäss Art. 14 Abs. 3 Bst. a Ziff. 1 ELG17) beträgt
+CHF 60‘000.–. *
 § 21 *
-
-gemäss
-
-Art. 14 Abs. 3 Bst. a Ziff. 1
-
-ELG17)
-
-beträgt
 
 …
 
@@ -458,13 +457,7 @@ sind.
 2
 Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den
 Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
-3
-Tagesstrukturen gemäss § 21 sind den medizinischen Behandlungsorten gemäss Abs. 2 gleichgestellt.
-4
-Bei Personen mit Behinderung in anerkannten Heimen, die für den Transport
-zu und von Werkstätten und Tagesstätten auf private Anbieter für Behindertentransporte angewiesen sind, werden diese Kosten vergütet, sofern eine Bewilligung des Leistungsbezugs gemäss § 14 BHG für den Aufenthalt in der Werkoder Tagesstätte vorliegt. Der Höchstbetrag gemäss Art. 14 Abs. 3 Bst. b ELG
-wird in diesen Fällen auf CHF 25'000.– erhöht. *
-
+16) Gesetz vom 29. September 2016 über die Behindertenhilfe, GS 2016,071, SGS 853.
 17) SR 831.30
 18) SR 831.26
 
@@ -475,6 +468,13 @@ GS 36.0471
 10
 
 833.11
+
+Tagesstrukturen gemäss § 21 sind den medizinischen Behandlungsorten gemäss Abs. 2 gleichgestellt.
+4
+Bei Personen mit Behinderung in anerkannten Heimen, die für den Transport
+zu und von Werkstätten und Tagesstätten auf private Anbieter für Behindertentransporte angewiesen sind, werden diese Kosten vergütet, sofern eine Bewilligung des Leistungsbezugs gemäss § 14 BHG für den Aufenthalt in der Werkoder Tagesstätte vorliegt. Der Höchstbetrag gemäss Art. 14 Abs. 3 Bst. b ELG
+wird in diesen Fällen auf CHF 25'000.– erhöht. *
+3
 
 3.3 Kosten für Hilfsmittel und Hilfsgeräte *
 § 23
@@ -513,18 +513,9 @@ Abklärung
 1
 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder
 dessen Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
-die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invali denhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-2
-Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes
-von einer von der Invalidenversicherung für die Begutachtung von Hörmitteln
-anerkannten Expertenperson bescheinigt sein.
-3
-Die Kosten für die Abklärungen gelten als Kosten im Sinne von
-Art. 14 Abs. 1 Bst. f ELG21).
-
+die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
 19) SR 831.30
 20) SR 831.135.1
-21) SR 831.30
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -534,13 +525,21 @@ GS 36.0471
 
 833.11
 
+Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes
+von einer von der Invalidenversicherung für die Begutachtung von Hörmitteln
+anerkannten Expertenperson bescheinigt sein.
+3
+Die Kosten für die Abklärungen gelten als Kosten im Sinne von
+Art. 14 Abs. 1 Bst. f ELG21).
+2
+
 4 Schlussbestimmungen
 § 25
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Verordnung vom 23. Dezember 1997 22) über die Einführung eines
+die Verordnung vom 23. Dezember 199722) über die Einführung eines
 Freibetrages für selbstbewohnte Liegenschaften bei der Vermögensanrechung bezüglich Abklärung des Ergänzungsleistungsanspruches,
 b.
 die Verordnung vom 2. März 1999 23) zum Ergänzungsleistungsgesetz zur
@@ -550,6 +549,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
+21) SR 831.30
 22) GS 32.1092, SGS 833.22
 23) GS 33.631, SGS 833.11
 
@@ -586,7 +586,7 @@ GS 36.0471
 
 01.10.2008
 
-§ 8 Abs. 1, lit. a.
+§ 8 Abs. 1, Bst. a.
 
 geändert
 
@@ -696,7 +696,7 @@ GS 2016.072
 
 01.01.2017
 
-§ 18 Abs. 5, lit. b.
+§ 18 Abs. 5, Bst. b.
 
 geändert
 
@@ -706,7 +706,7 @@ GS 2016.072
 
 01.01.2017
 
-§ 18 Abs. 5, lit. c.
+§ 18 Abs. 5, Bst. c.
 
 eingefügt
 
@@ -866,7 +866,7 @@ GS 2017.027
 
 01.07.2017
 
-§ 18 Abs. 1, lit. a.
+§ 18 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -876,7 +876,7 @@ GS 2017.027
 
 01.07.2017
 
-§ 18 Abs. 1, lit. b.
+§ 18 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -886,7 +886,7 @@ GS 2017.027
 
 01.07.2017
 
-§ 18 Abs. 1, lit. c.
+§ 18 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -906,7 +906,7 @@ GS 2017.027
 
 01.07.2017
 
-§ 18 Abs. 2, lit. a.
+§ 18 Abs. 2, Bst. a.
 
 eingefügt
 
@@ -916,7 +916,7 @@ GS 2017.027
 
 01.07.2017
 
-§ 18 Abs. 2, lit. b.
+§ 18 Abs. 2, Bst. b.
 
 eingefügt
 
@@ -926,7 +926,7 @@ GS 2017.027
 
 01.07.2017
 
-§ 18 Abs. 2, lit. c.
+§ 18 Abs. 2, Bst. c.
 
 eingefügt
 
@@ -936,7 +936,7 @@ GS 2017.027
 
 01.07.2017
 
-§ 18 Abs. 2, lit. d.
+§ 18 Abs. 2, Bst. d.
 
 eingefügt
 
@@ -1123,7 +1123,7 @@ GS 2017.027
 
 01.07.2017
 
-§ 20 Abs. 1, lit. a.
+§ 20 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -1133,7 +1133,7 @@ GS 2017.027
 
 01.07.2017
 
-§ 20 Abs. 1, lit. b.
+§ 20 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -1253,7 +1253,7 @@ GS 2017.047
 
 01.01.2020
 
-§ 4a Abs. 1, lit. d.
+§ 4a Abs. 1, Bst. d.
 
 geändert
 
@@ -1263,7 +1263,7 @@ GS 2019.054
 
 01.01.2020
 
-§ 4a Abs. 1, lit. e.
+§ 4a Abs. 1, Bst. e.
 
 eingefügt
 
@@ -1339,6 +1339,46 @@ geändert
 
 GS 2021.012
 
+30.05.2023
+
+01.01.2024
+
+§ 3c
+
+eingefügt
+
+GS 2023.038
+
+27.06.2023
+
+01.01.2024
+
+Erlasstitel
+
+geändert
+
+GS 2023.050
+
+27.06.2023
+
+01.01.2024
+
+§ 18 Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.050
+
+27.06.2023
+
+01.01.2024
+
+§ 18 Abs. 1, Bst. b.
+
+aufgehoben
+
+GS 2023.050
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0471
@@ -1346,8 +1386,75 @@ GS 36.0471
 833.11
 
 14
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+27.06.2023
+
+01.01.2024
+
+§ 18 Abs. 2, Bst. a.
+
+geändert
+
+GS 2023.050
+
+27.06.2023
+
+01.01.2024
+
+§ 18 Abs. 2, Bst. b.
+
+aufgehoben
+
+GS 2023.050
+
+27.06.2023
+
+01.01.2024
+
+§ 18 Abs. 2, Bst. c.
+
+aufgehoben
+
+GS 2023.050
+
+27.06.2023
+
+01.01.2024
+
+§ 18 Abs. 2, Bst. d.
+
+geändert
+
+GS 2023.050
+
+27.06.2023
+
+01.01.2024
+
+§ 18 Abs. 3
+
+aufgehoben
+
+GS 2023.050
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+15
+
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -1367,6 +1474,16 @@ Erlass
 Erstfassung
 
 GS 36.0471
+
+Erlasstitel
+
+27.06.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.050
 
 § 1 Abs. 2
 
@@ -1397,6 +1514,16 @@ GS 2021.012
 eingefügt
 
 GS 2021.012
+
+§ 3c
+
+30.05.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.038
 
 Titel 2
 
@@ -1448,7 +1575,7 @@ geändert
 
 GS 2021.012
 
-§ 4a Abs. 1, lit. d.
+§ 4a Abs. 1, Bst. d.
 
 15.10.2019
 
@@ -1458,7 +1585,7 @@ geändert
 
 GS 2019.054
 
-§ 4a Abs. 1, lit. e.
+§ 4a Abs. 1, Bst. e.
 
 15.10.2019
 
@@ -1568,7 +1695,7 @@ eingefügt
 
 GS 2017.027
 
-§ 8 Abs. 1, lit. a.
+§ 8 Abs. 1, Bst. a.
 
 16.09.2008
 
@@ -1688,7 +1815,7 @@ geändert
 
 GS 2017.027
 
-§ 18 Abs. 1, lit. a.
+§ 18 Abs. 1, Bst. a.
 
 09.05.2017
 
@@ -1698,7 +1825,17 @@ eingefügt
 
 GS 2017.027
 
-§ 18 Abs. 1, lit. b.
+§ 18 Abs. 1, Bst. a.
+
+27.06.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.050
+
+§ 18 Abs. 1, Bst. b.
 
 09.05.2017
 
@@ -1708,7 +1845,34 @@ eingefügt
 
 GS 2017.027
 
-§ 18 Abs. 1, lit. c.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+16
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 18 Abs. 1, Bst. b.
+
+27.06.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023.050
+
+§ 18 Abs. 1, Bst. c.
 
 09.05.2017
 
@@ -1728,7 +1892,7 @@ geändert
 
 GS 2017.027
 
-§ 18 Abs. 2, lit. a.
+§ 18 Abs. 2, Bst. a.
 
 09.05.2017
 
@@ -1738,24 +1902,17 @@ eingefügt
 
 GS 2017.027
 
-* Änderungstabellen am Schluss des Erlasses
+§ 18 Abs. 2, Bst. a.
 
-GS 36.0471
+27.06.2023
 
-833.11
+01.01.2024
 
-15
-Element
+geändert
 
-Beschlussdatum
+GS 2023.050
 
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 18 Abs. 2, lit. b.
+§ 18 Abs. 2, Bst. b.
 
 09.05.2017
 
@@ -1765,7 +1922,17 @@ eingefügt
 
 GS 2017.027
 
-§ 18 Abs. 2, lit. c.
+§ 18 Abs. 2, Bst. b.
+
+27.06.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023.050
+
+§ 18 Abs. 2, Bst. c.
 
 09.05.2017
 
@@ -1775,7 +1942,17 @@ eingefügt
 
 GS 2017.027
 
-§ 18 Abs. 2, lit. d.
+§ 18 Abs. 2, Bst. c.
+
+27.06.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023.050
+
+§ 18 Abs. 2, Bst. d.
 
 09.05.2017
 
@@ -1784,6 +1961,16 @@ GS 2017.027
 eingefügt
 
 GS 2017.027
+
+§ 18 Abs. 2, Bst. d.
+
+27.06.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.050
 
 § 18 Abs. 3
 
@@ -1804,6 +1991,16 @@ GS 2016.072
 geändert
 
 GS 2017.027
+
+§ 18 Abs. 3
+
+27.06.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023.050
 
 § 18 Abs. 4
 
@@ -1835,7 +2032,7 @@ aufgehoben
 
 GS 2017.027
 
-§ 18 Abs. 5, lit. b.
+§ 18 Abs. 5, Bst. b.
 
 06.12.2016
 
@@ -1845,7 +2042,7 @@ geändert
 
 GS 2016.072
 
-§ 18 Abs. 5, lit. c.
+§ 18 Abs. 5, Bst. c.
 
 06.12.2016
 
@@ -2025,7 +2222,7 @@ geändert
 
 GS 2017.027
 
-§ 20 Abs. 1, lit. a.
+§ 20 Abs. 1, Bst. a.
 
 09.05.2017
 
@@ -2035,7 +2232,7 @@ aufgehoben
 
 GS 2017.027
 
-§ 20 Abs. 1, lit. b.
+§ 20 Abs. 1, Bst. b.
 
 09.05.2017
 
@@ -2074,6 +2271,23 @@ GS 2017.027
 aufgehoben
 
 GS 2016.072
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+17
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 21 Abs. 3
 
