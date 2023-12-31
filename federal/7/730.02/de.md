@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Verordnung vom 1. November 2017 über die Anforderungen an die Energieeffizienz serienmässig hergestellter Anlagen, Fahrzeuge und Geräte (Energieeffizienzverordnung, EnEV)"
 short: "EnEV"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2017-765-20230701-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-765-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Anforderungen an die Energieeffizienz serienmässig herg
 
 (Energieeffizienzverordnung, EnEV)
 
-vom 1. November 2017 (Stand am 1. Juli 2023)
+vom 1. November 2017 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -280,16 +280,15 @@ Anhang 1.2
 
 - 4.1 Die Angabe der energieverbrauchsrelevanten Eigenschaften und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen und des QR-Codes nach den Anhängen I–IV und VI der Delegierten Verordnung (EU) 2019/2014 vorzunehmen. Soweit EU-Hoheitszeichen und QR-Codes in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
 - 4.2 Die Vorgaben für die bereitzustellenden Informationen bei visuell wahrnehmbarer Werbung, bei technischem Werbematerial für den Fernabsatz und beim Telemarketing richten sich nach Anhang VII der Delegierten Verordnung (EU) 2019/2014.
-- 4.2 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VIII der Delegierten Verordnung (EU) 2019/2014.
+- 4.3 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VIII der Delegierten Verordnung (EU) 2019/2014.
 
 ## 5 Übergangsbestimmung
 
 - Haushaltswaschmaschinen und Haushaltswaschtrockner, welche die ab 1. März 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
-- [tab]
 
 Anhang 1.3
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Haushaltswäschetrockner
 
@@ -301,9 +300,8 @@ Anhang 1.3
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- 2.1 Haushaltswäschetrockner nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn ihr EEI gemäss Anhang II Ziffer 1 der Verordnung (EU) 932/2012 unter 42 liegt.
-- 2.2 Ab 1. Januar 2024 dürfen Haushaltswäschetrockner nach Ziffer 1 mit einer Trocknungsleistung von bis zu 4 kg pro Stunde (Standard-Baumwollprogramm bei vollständiger Befüllung) nur in Verkehr gebracht und abgegeben werden, wenn ihr EEI gemäss Anhang II Ziffer 1 der Verordnung (EU) 932/2012 unter 24 liegt.
-- 2.3 Ab 1. Januar 2024 dürfen Haushaltswäschetrockner nach Ziffer 1 mit einer Trocknungsleistung über 4 kg pro Stunde (Standard-Baumwollprogrammdauer bei vollständiger Befüllung) nur in Verkehr gebracht und abgegeben werden, wenn ihr EEI gemäss Anhang II Ziffer 1 der Verordnung (EU) 932/2012 unter 32 liegt.
+- 2.1 Haushaltswäschetrockner nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn ihr EEI gemäss Anhang II Ziffer 1 der Verordnung (EU) 932/2012 unter 24 liegt.
+- 2.2 Ausgenommen sind für einen Gebrauch in Gemeinschaftsräumen von Mehrfamilienhäusern ausgelegte Haushaltswäschetrockner nach Ziffer 1 mit einer Trocknungsleistung über 4 kg pro Stunde (Standard-Baumwollprogrammdauer bei vollständiger Befüllung). Diese dürfen in Verkehr gebracht und abgegeben werden, wenn ihr EEI gemäss Anhang II Ziffer 1 der Verordnung (EU) 932/2012 unter 32 liegt.
 
 ## 3 Konformitätsbewertungsverfahren
 
@@ -318,7 +316,6 @@ Anhang 1.3
 ## 5 Übergangsbestimmung
 
 - Haushaltswäschetrockner, welche die ab 1. Januar 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
-- [tab]
 
 Anhang 1.4
 
@@ -472,11 +469,10 @@ Anhang 1.12
 ## 5 Übergangsbestimmung
 
 - Elektronische Displays, welche die ab 1. März 2023 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2023 abgegeben werden.
-- [tab]
 
 Anhang 1.13
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Raumklimageräte und Komfortventilatoren
 
@@ -503,7 +499,6 @@ Anhang 1.13
 
 ## 5 Übergangsbestimmung
 
-- [tab]
 - Raumklimageräte und Komfortventilatoren, welche die Anforderungen an die Kennzeichnung gemäss Ziffer 4.2 nicht erfüllen, dürfen ab Datum der Inkraftsetzung der neuen Etiketten nicht mehr in Verkehr gebracht werden. Geräte mit bisherigen Etiketten dürfen ab diesem Datum noch während zwei Jahren abgegeben werden.
 
 Anhang 1.14
@@ -789,7 +784,7 @@ Anhang 1.21
 
 Anhang 1.22
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Lichtquellen und separaten Betriebsgeräten
 
@@ -813,7 +808,7 @@ Anhang 1.22
 
 - 4.1 Die Angabe der energieverbrauchsrelevanten Eigenschaften und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen und des QR-Codes nach den Anhängen I–IV und VI der Delegierten Verordnung (EU) 2019/2015 vorzunehmen. Soweit EU-Hoheitszeichen und QR-Codes in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
 - 4.2 Die Vorgaben für die bereitzustellenden Informationen bei visuell wahrnehmbarer Werbung, bei technischem Werbematerial für den Fernabsatz und beim Telemarketing richten sich nach Anhang VII der Delegierten Verordnung (EU) 2019/2015.
-- 4.2 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VIII der Delegierten Verordnung (EU) 2019/2015.
+- 4.3 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VIII der Delegierten Verordnung (EU) 2019/2015.
 
 ## 5 Übergangsbestimmung
 
@@ -929,7 +924,7 @@ Anhang 2.4
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Set-Top-Boxen nach Ziffer 1 Buchstabe a anhand der Vorgaben und Methoden nach den Anhängen C und E des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top**Boxes within the EU (Version 3.1)* vom 19. Juni 2013[^105] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Set-Top-Boxen nach Ziffer 1 Buchstabe a anhand der Vorgaben und Methoden nach den Anhängen C und E des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU (Version 3.1)* vom 19. Juni 2013[^105] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Set-Top-Boxen nach Ziffer 1 Buchstabe b anhand der Vorgaben und Methoden nach Anhang I der Verordnung (EG) Nr. 107/2009[^106] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.3 Im Rahmen der Konformitätsüberprüfung der Set-Top-Boxen nach Ziffer 1 Buchstabe a testet die Kontrollstelle eine Set-Top-Box anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte dürfen die vorgeschriebenen Werte des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU (Version 3.1)* vom 19. Juni 2013 nicht überschreiten.
 - 3.4 Im Rahmen der Konformitätsüberprüfung der Set-Top-Boxen nach Ziffer 1 Buchstabe b testet die Kontrollstelle eine Set-Top-Box anhand der Vorgaben und Methoden nach Ziffer 3.2; die Messwerte müssen die Anforderungen nach Anhang II der Verordnung (EG) Nr. 107/2009 vorgeschriebenen Werte erfüllen.
@@ -1008,7 +1003,7 @@ Anhang 2.7
 
 - 2.1 Motoren nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 4 und Anhang I Ziffer 1 Buchstabe a der Verordnung (EU) 2019/1781 erfüllen.
 - 2.2 Frequenzumrichter nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 4 und Anhang I Ziffer 3 der Verordnung (EU) 2019/1781 erfüllen.
-- 2.2 Ab 1. Juli 2023 sind für Motoren zusätzlich die Anforderungen nach Anhang I Ziffer 1 Buchstabe b der Verordnung (EU) 2019/1781 zu erfüllen.
+- 2.3 Ab 1. Juli 2023 sind für Motoren zusätzlich die Anforderungen nach Anhang I Ziffer 1 Buchstabe b der Verordnung (EU) 2019/1781 zu erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
@@ -1499,7 +1494,7 @@ Anhang 5
 [^34]: Eingefügt durch Ziff. I der V vom 27. Juni 2018 (AS 2018 2671). Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
 [^35]: SR 741.41
 [^36]: Verordnung (EU) 2019/2019 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Kühlgeräte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 643/2009 der Kommission, ABl. L 315 vom 5.12.2019, S. 187; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^37]: Delegierte Verordnung (EU) 2019/2016 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Kühlgeräten und zur Aufhebung der Delegierten Verordnung (EU) Nr. 1060/2010 der Kommission, ABl. L 315 vom 5.12.2019, S. 102; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
+[^37]: Delegierte Verordnung (EU) 2019/2016 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Kühlgeräten und zur Aufhebung der Delegierten Verordnung (EU) Nr. 1060/2010 der Kommission, ABl. L 315 vom 5.12.2019, S. 102; zuletzt geändert durch Verordnung (EU) 2023/2048, ABl. L 236 vom 26.9.2023, S. 1.
 [^38]: Verordnung (EU) 2019/2023 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Haushaltswaschmaschinen und Haushaltswaschtrockner gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, zur Änderung der Verordnung (EG) Nr. 1275/2008 der Kommission und zur Aufhebung der Verordnung (EU) Nr. 1015/2010 der Kommission, ABl. L 315 vom 5.12.2019, S. 285; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
 [^39]: Delegierte Verordnung (EU) 2019/2014 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates in Bezug auf die Energieverbrauchskennzeichnung von Haushaltswaschmaschinen und Haushaltswaschtrocknern sowie zur Aufhebung der Delegierten Verordnung (EU) Nr. 1061/2010 der Kommission und der Richtlinie 96/60/EG der Kommission, ABl. L 315 vom 5.12.2019, S. 29; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
 [^40]: Verordnung (EU) Nr. 932/2012 der Kommission vom 3. Oktober 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltswäschetrocknern, ABl. L 278 vom 12.10.2012, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
@@ -1521,7 +1516,7 @@ Anhang 5
 [^56]: Verordnung (EU) Nr. 206/2012 der Kommission vom 6. März 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Raumklimageräten und Komfortventilatoren, ABl. L 72 vom 10.3.2012, S. 7; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
 [^57]: Siehe Fussnote zu Ziff. 1.2.
 [^58]: Siehe Fussnote zu Ziff. 1.2.
-[^59]: Delegierte Verordnung (EU) Nr. 626/2011 der Kommission vom 4. Mai 2011 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Kennzeichnung von Luftkonditionierern in Bezug auf den Energieverbrauch, ABl. L 178 vom 6.7.2011; geändert durch Verordnung (EU) Nr. 518/2014, ABl. L 147 vom 17.5.2014, S. 1.
+[^59]: Delegierte Verordnung (EU) Nr. 626/2011 der Kommission vom 4. Mai 2011 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Kennzeichnung von Luftkonditionierern in Bezug auf den Energieverbrauch, ABl. L 178 vom 6.7.2011; zuletzt geändert durch Verordnung (EU) 2023/2048, ABl. L 236 vom 26.9.2023, S. 1.
 [^60]: Verordnung (EU) 2015/1095 der Kommission vom 5. Mai 2015 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von gewerblichen Kühllagerschränken, Schnellkühlern/-frostern, Verflüssigungssätzen und Prozesskühlern, ABl. L 177 vom 8.7.2015, S. 19; geändert durch Verordnung (EU) 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
 [^61]: Siehe Fussnote zu Ziff. 1.2.
 [^62]: Siehe Fussnote zu Ziff. 1.2.
@@ -1551,9 +1546,9 @@ Anhang 5
 [^86]: Siehe Fussnote zu Ziff. 1.2.
 [^87]: Delegierte Verordnung (EU) Nr. 2015/1187 der Kommission vom 27. April 2015 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Festbrennstoffkesseln und Verbundanlagen aus einem Festbrennstoffkessel, Zusatzheizgeräten, Temperaturreglern und Solareinrichtungen, ABl. L 193 vom 21.7.2015, S. 43; zuletzt geändert durch Delegierte Verordnung (EU) 2017/254, ABl. L 38 vom 15.2.2017, S. 1.
 [^88]: Verordnung (EU) 2019/2024 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Kühlgeräte mit Direktverkaufsfunktion gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, ABl. L 315 vom 5.12.2019, S. 313; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^89]: Delegierte Verordnung (EU) 2019/2018 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Kühlgeräten mit Direktverkaufsfunktion, ABl. L 315 vom 5.12.2019, S. 155; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
+[^89]: Delegierte Verordnung (EU) 2019/2018 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Kühlgeräten mit Direktverkaufsfunktion, ABl. L 315 vom 5.12.2019, S. 155; zuletzt geändert durch Verordnung (EU) 2023/2048, ABl. L 236 vom 26.9.2023, S. 1.
 [^90]: Verordnung (EU) 2019/2020 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Lichtquellen und separate Betriebsgeräte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 244/2009, (EG) Nr. 245/2009 und (EU) Nr. 1194/2012 der Kommission, ABl. L 315 vom 5.12.2019, S. 209; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^91]: Delegierte Verordnung (EU) 2019/2015 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates in Bezug auf die Energieverbrauchskennzeichnung von Lichtquellen und zur Aufhebung der Delegierten Verordnung (EU) Nr. 874/2012 der Kommission, ABl. L 315 vom 5.12.2019, S. 68; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
+[^91]: Delegierte Verordnung (EU) 2019/2015 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates in Bezug auf die Energieverbrauchskennzeichnung von Lichtquellen und zur Aufhebung der Delegierten Verordnung (EU) Nr. 874/2012 der Kommission, ABl. L 315 vom 5.12.2019, S. 68; zuletzt geändert durch Verordnung (EU) 2023/2048, ABl. L 236 vom 26.9.2023, S. 1.
 [^92]: Verordnung (EG) Nr. 1275/2008 der Kommission vom 17. Dezember 2008 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Ökodesign-Anforderungen an den Stromverbrauch elektrischer und elektronischer Haushalts- und Bürogeräte im Bereitschafts- und im Aus-Zustand, ABl. L 339 vom 18.12.2008, S. 45; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
 [^93]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^94]: Verordnung (EU) Nr. 617/2013 der Kommission vom 26. Juni 2013 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Computern und Computerservern, Fassung gemäss ABl. L 175 vom 27.6.2013, S. 13; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Ordinanza del 1° novembre 2017 concernente le esigenze per l'efficienza energetica di impianti, veicoli e apparecchi prodotti in serie (Ordinanza sull'efficienza energetica, OEEne)"
 short: "OEEne"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20230701-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le esigenze per l’efficienza energetica di impianti, 
 
 (Ordinanza sull’efficienza energetica, OEEne)
 
-del 1° novembre 2017 (Stato 1° luglio 2023)
+del 1° novembre 2017 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -290,7 +290,7 @@ Allegato 1.3
 
 (art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
 
-# Esigenze per l’efficienza energetica, la commercializzazione e la cessione di asciugabiancheria domestiche con raccordo alla rete
+# Esigenze per l’efficienza energetica, la commercializzazione e la cessione delle asciugabiancheria domestiche con raccordo alla rete
 
 ## 1 Campo d’applicazione
 
@@ -300,9 +300,8 @@ Allegato 1.3
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- 2.1 Le asciugabiancheria domestiche di cui al numero 1 possono essere commercializzate e cedute se il loro indice di efficienza energetica (IEE) conformemente all’allegato II punto 1 del regolamento (UE) 932/2012 è inferiore a 42.
-- 2.2 A partire dal 1° gennaio 2024 le asciugabiancheria domestiche di cui al numero 1 con una potenza di asciugatura pari fino a 4 kg all’ora (programma standard per capi di cotone, a pieno carico) possono essere commercializzate e cedute solamente se il loro indice di efficienza energetica (IEE) conformemente all’allegato II punto 1 del regolamento (UE) 932/2012 è inferiore a 24.
-- 2.3 A partire dal 1° gennaio 2024 le asciugabiancheria domestiche di cui al numero 1 con una potenza di asciugatura superiore a 4 kg all’ora (programma standard per capi di cotone, a pieno carico) possono essere commercializzate e cedute solamente se il loro indice di efficienza energetica (IEE) conformemente all’allegato II punto 1 del regolamento (UE) 932/2012 è inferiore a 32.
+- 2.1 Le asciugabiancheria domestiche di cui al numero 1 possono essere commercializzate e cedute se il loro indice di efficienza energetica (IEE) conformemente all’allegato II numero 1 del regolamento delegato (UE) n. 932/2012 è inferiore a 24.
+- 2.2 Sono escluse le asciugabiancheria domestiche di cui al numero 1 concepite per l’uso negli spazi comuni di immobili plurifamiliari, con una capacità di asciugatura superiore a 4 kg all’ora (durata del programma cotone standard con riempimento completo). Esse possono essere commercializzate e cedute solo se il loro indice di efficienza energetica (IEE) conformemente all’allegato II numero 1 del regolamento delegato (UE) n. 932/2012 è inferiore a 32.
 
 ## 3 Procedura di valutazione della conformità
 
@@ -368,7 +367,7 @@ Allegato 1.6
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- [tab] I forni elettrici di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze della terza fase di cui all’allegato I numero 1.1 del regolamento (UE) n. 66/2014.
+- I forni elettrici di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze della terza fase di cui all’allegato I numero 1.1 del regolamento (UE) n. 66/2014.
 
 ## 3 Procedura di valutazione della conformità
 
@@ -777,7 +776,7 @@ Allegato 1.22
 
 (art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
 
-# Esigenze per l’efficienza energetica, la commercializzazione e la cessione di sorgenti luminose e di unità di alimentazione separate
+# Esigenze per l’efficienza energetica, la commercializzazione e la cessione di sorgenti luminose e unità di alimentazione separate
 
 ## 1 Campo d’applicazione
 
@@ -912,7 +911,7 @@ Allegato 2.4
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera a sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo li allegati C ed E del *Voluntary Industry Agreement to improve the**energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^106]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera a sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo li allegati C ed E del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^106]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera b sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato I del regolamento (CE) n. 107/2009[^107]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.3 Nel quadro della verifica della conformità dei set top box di cui al numero 1 lettera a, l’organo di controllo testa un set top box conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati non possono superare i valori prescritti del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013.
 - 3.4 Nel quadro della verifica della conformità dei set top box di cui al numero 1 lettera b, l’organo di controllo testa un set top box conformemente alle prescrizioni e ai metodi di cui al numero 3.2; i valori misurati devono soddisfare le esigenze secondo l’allegato II del regolamento (CE) n. 107/2009.
@@ -1335,7 +1334,6 @@ Allegato 4.1
 - 3.3 Limiti delle categorie
 - 3.3.1 Il limite tra le categorie B e C è stabilito sulla base dell’equivalente benzina per l’energia primaria (EB-EP) che corrisponde all’obiettivo di cui all’articolo 17*b* capoverso 2 lettera a dell’ordinanza del 30 novembre 2012[^136] sul CO<sub>2</sub>.
 - 3.3.2 I restanti limiti delle categorie sono stabiliti in modo che la differenza tra il limite di una categoria e il successivo limite di categoria superiore o inferiore sia pari di volta in volta al 20 per cento dell’EB-EP corrispondente all’obiettivo
-- 3.4 ...
 
 ## 4 Etichettatura nei punti vendita e alle esposizioni
 
@@ -1474,7 +1472,7 @@ Allegato 5
 [^35]: Introdotto dal n. I dell’O del 27 giu. 2018 (RU 2018 2671). Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
 [^36]: RS 741.41
 [^37]: Regolamento (UE) 2019/2019 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile degli apparecchi di refrigerazione a norma della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e che abroga il regolamento (CE) n. 643/2009 della Commissione, GU L 315 del 5.12.2019, pag. 187; modificato da ultimo dal regolamento (UE) 2021/341, GU L 68 del 26.2.2021, pag. 108.
-[^38]: Regolamento delegato (UE) 2019/2016 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica degli apparecchi di refrigerazione e abroga il regolamento delegato (UE) n. 1060/2010 della Commissione, GU L 315 del 5.12.2019, pag. 102; modificato da ultimo dal regolamento (UE) 2021/340, GU L 68 del 26.2.2021, pag. 62.
+[^38]: Regolamento delegato (UE) 2019/2016 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica dei frigoriferi e abroga il regolamento delegato (UE) n. 1060/2010 della Commissione, GU L 315 del 5.12.2019, pag. 102; modificato da ultimo dal regolamento (UE) 2023/2048, GU L 236 del 26.9.2023, pag. 1.
 [^39]: Regolamento (UE) 2019/2023 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile delle lavatrici per uso domestico e delle lavasciuga biancheria per uso domestico in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio, modifica il regolamento (CE) n. 1275/2008 della Commissione e abroga il regolamento (UE) 1015/2010 della Commissione, GU L 315 del 5.12.2019, pag. 285; modificato da ultimo dal regolamento (UE) 2021/341, GU L 68 del 26.2.2021, pag. 108.
 [^40]: Regolamento delegato (UE) 2019/2014 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica delle lavatrici per uso domestico e delle lavasciuga biancheria per uso domestico e abroga il regolamento delegato (UE) n. 1061/2010 della Commissione e la direttiva 96/60/CE della Commissione, GU L 315 del 5.12.2019, pag. 29; modificato da ultimo dal regolamento (UE) 2021/340, GU L 68 del 26.2.2021, pag. 62.
 [^41]: Regolamento (UE) n. 932/2012 della Commissione, del 3 ottobre 2012, recante modalità di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle asciugabiancheria per uso domestico, GU L 278 del 12.10.2012, pag. 1; modificata da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
@@ -1496,7 +1494,7 @@ Allegato 5
 [^57]: Regolamento (UE) n. 206/2012 della Commissione, del 6 marzo 2012, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei condizionatori d’aria e dei ventilatori, versione della GU L 72 del 10.3.2012, pag. 7; modificata dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^58]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^59]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^60]: Regolamento delegato (UE) n. 626/2011 della Commissione, del 4 maggio 2011, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia dei condizionatori d’aria, GU L 178 del 6.7.2011, pag. 1; modificato dal regolamento (UE) n. 518/2014, GU L 147 del 17.5.2014, pag. 1.
+[^60]: Regolamento delegato (UE) n. 626/2011 della Commissione, del 4 maggio 2011, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia dei condizionatori d’aria, GU L 178 del 6.7.2011; modificato da ultimo dal regolamento (UE) 2023/2048, GU L 236 del 26.9.2023, pag. 1.
 [^61]: Regolamento (UE) 2015/1095 della Commissione, del 5 maggio 2015, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli armadi refrigerati professionali, degli abbattitori, delle unità di condensazione e dei chiller di processo, GU L 177 del 8.7.2015, pag. 19; modificato dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^62]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^63]: Cfr. nota a piè pagina relativa al n. 1.2.
@@ -1526,9 +1524,9 @@ Allegato 5
 [^87]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^88]: Regolamento delegato (UE) n. 2015/1187 della Commissione, del 27 aprile 2015, che integra la direttiva 2010/30/UE per quanto riguarda l’etichettatura energetica delle caldaie a combustibile solido e degli insiemi di caldaia a combustibile solido, apparecchi di riscaldamento supplementari, dispositivi di controllo della temperatura e dispositivi solari, GU L 193 del 21.7.2015, pag. 43; modificato da ultimo dal regolamento (UE) n. 2017/254, GU L 38 del 15.2.2017, pag. 1.
 [^89]: Regolamento (UE) 2019/2024 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile degli apparecchi di refrigerazione con funzione di vendita diretta in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio, GU L 315 del 5.12.2019, pag. 313; modificato da ultimo dal regolamento (UE) 2021/341, GU L 68 del 26.2.2021, pag. 108.
-[^90]: Regolamento delegato (UE) 2019/2018 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica degli apparecchi di refrigerazione con funzione di vendita diretta, GU L 315 del 5.12.2019, pag. 155; modificato da ultimo dal regolamento (UE) 2021/340, GU L 68 del 26.2.2021, pag. 62.
+[^90]: Regolamento delegato (UE) 2019/2018 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica degli apparecchi di refrigerazione con funzione di vendita diretta, GU L 315 del 5.12.2019, pag. 155; modificato da ultimo dal regolamento (UE) 2023/2048, GU L 236 del 26.9.2023, pag. 1.
 [^91]: Regolamento (UE) 2019/2020 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile delle sorgenti luminose e delle unità di alimentazione separate a norma della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 244/2009, (CE) n. 245/2009 e (UE) n. 1194/2012 della Commissione, GU L 315 del 5.12.2019, pag. 209; modificato da ultimo dal regolamento (UE) 2021/341, GU L 68 del 26.2.2021, pag. 108.
-[^92]: Regolamento delegato (UE) 2019/2015 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica delle sorgenti luminose e abroga il regolamento delegato (UE) n. 874/2012 della Commissione, GU L 315 del 5.12.2019, pag. 68; modificato da ultimo dal regolamento (UE) 2021/340, GU L 68 del 26.2.2021, pag. 62.
+[^92]: Regolamento delegato (UE) 2019/2015 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica delle sorgenti luminose e abroga il regolamento delegato (UE) n. 874/2012 della Commissione, GU L 315 del 5.12.2019, pag. 68; modificato da ultimo dal regolamento (UE) 2023/2048, GU L 236 del 26.9.2023, pag. 1.
 [^93]: Regolamento (CE) n. 1275/2008 della Commissione, del 17 dicembre 2008, recante misure di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per quanto riguarda le specifiche di progettazione ecocompatibile relative al consumo di energia elettrica nei modi stand-by e spento e stand-by in rete delle apparecchiature elettriche ed elettroniche domestiche e da ufficio, GU L 339 del 18.12.2008, pag. 45; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^94]: La norma può essere consultata gratuitamente o ottenuta dietro pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^95]: Regolamento (UE) N. 617/2013 della Commissione, del 26 giugno 2013, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di computer e server informatici, versione della GU L 175 del 27.6.2013, pag. 13; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
