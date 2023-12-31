@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/988"
 title: "Ordonnance du 25 novembre 2020 sur la coordination de la transformation numérique et la gouvernance de l'informatique dans l'administration fédérale (Ordonnance sur la transformation numérique et l'informatique, OTNI)"
 short: "OTNI"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-988-20231101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-988-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la coordination de la transformation <br>numérique et la gouv
 
 (Ordonnance sur la transformation numérique et l’informatique, OTNI)
 
-du 25 novembre 2020 (État le 1<sup>er</sup> novembre 2023)
+du 25 novembre 2020 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -54,7 +54,15 @@ Peuvent, sous réserve d’autres dispositions d’organisation contenues dans l
 
 <sup>4</sup> Le secteur TNI de la ChF propose des accords-types.
 
-<sup>5</sup> Il consulte le Centre national pour la cybersécurité pour les accords et les accords-types qui ont une incidence sur la cybersécurité.
+<sup>5</sup> Il consulte l’Office fédéral de la cybersécurité (OFCS) pour tout accord, y compris pour tout accord-type, qui a une incidence sur la cybersécurité.[^5]
+
+###### Art. 2a[^6] Applicabilité aux prestations informatiques indispensables aux engagements de l’armée
+
+<sup>1</sup> Seul le chap. 5 est applicable aux prestations informatiques qui doivent impérativement être à la disposition de l’armée de manière autarcique et permanente pour lui permettre de remplir ses tâches (prestations informatiques indispensables aux engagements de l’armée).
+
+<sup>2</sup> Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) définit les prestations informatiques indispensables aux engagements de l’armée dans un catalogue. Il consulte au préalable le secteur TNI de la ChF.
+
+<sup>3</sup> En cas de différends, le chef du DDPS tranche. L’art. 19 s’applique par analogie.
 
 ###### Art. 3 Responsabilités des départements et de la Chancellerie fédérale
 
@@ -74,13 +82,13 @@ Sauf disposition contraire de la présente ordonnance, les départements et la C
 
 <sup>4</sup> Il gère des services standard et conduit des projets ou des programmes relevant de son domaine de compétences.
 
-<sup>5</sup> Il prépare les affaires du Conseil fédéral relatives à la transformation numérique et à la gouvernance de l’informatique dans l’administration fédérale et exécute les mandats qui en résultent.[^5]
+<sup>5</sup> Il prépare les affaires du Conseil fédéral relatives à la transformation numérique et à la gouvernance de l’informatique dans l’administration fédérale et exécute les mandats qui en résultent.[^7]
 
 <sup>6</sup> Il peut représenter la Confédération dans des organisations dans le domaine de la TNI, tant au niveau national qu’au niveau international.
 
 ## Section 2 Conseil de la transformation numérique et de la gouvernance informatique de la Confédération
 
-###### Art. 5[^6] Rôle
+###### Art. 5[^8] Rôle
 
 <sup>1</sup> Le Conseil de la transformation numérique et de la gouvernance informatique de la Confédération (Conseil TNI) est un organe interdépartemental qui conseille le délégué TNI et les unités administratives dans le cadre de la coordination interdépartementale de la transformation numérique et de la gouvernance informatique.
 
@@ -96,8 +104,9 @@ Le Conseil TNI est composé des personnes suivantes:
 - b. un représentant de chaque département;
 - c. le chargé de mission Administration numérique suisse auprès de la Confédération et des cantons;
 - d. un représentant de la Conférence des prestataires de services informatiques (art. 10);
-- e. un représentant du Centre national pour la cybersécurité;
-- f. un représentant de l’Office fédéral de la statistique (OFS).
+- e.[^9] un représentant de l’OFCS;
+- f. un représentant de l’Office fédéral de la statistique (OFS);
+- g.[^10] un représentant du commandement Cyber, pour autant que la discussion porte sur une décision qui oblige celui-ci.
 
 <sup>2</sup> Il est présidé par le délégué TNI.
 
@@ -168,15 +177,15 @@ Il se compose d’un représentant de chacune des unités administratives suivan
 
 <sup>3</sup> Il est présidé par le représentant du secteur TNI de la ChF.
 
-<sup>4</sup> Un représentant de l’Office fédéral de l’informatique et de la télécommunication et un représentant de la Base d’aide au commandement participent aux séances avec voix consultative.
+<sup>4</sup> Un représentant de l’Office fédéral de l’informatique et de la télécommunication participe aux séances, avec voix consultative.[^11]
 
 # Chapitre 3 Stratégies
 
-## Section 1 Stratégie Administration fédérale numérique[^7]
+## Section 1 Stratégie Administration fédérale numérique[^12]
 
 ###### Art. 13 Responsabilité et contenu
 
-<sup>1</sup> Le Conseil fédéral définit la stratégie de l’administration fédérale en matière de transformation numérique et d’informatique (stratégie Administration fédérale numérique[^8]).
+<sup>1</sup> Le Conseil fédéral définit la stratégie de l’administration fédérale en matière de transformation numérique et d’informatique (stratégie Administration fédérale numérique[^13]).
 
 <sup>2</sup> La stratégie définit les objectifs de la transformation numérique dans l’administration fédérale et les domaines d’action permettant d’atteindre ces objectifs.
 
@@ -202,17 +211,17 @@ Le secteur TNI de la ChF coordonne l’élaboration et la mise en œuvre de la s
 
 <sup>1</sup>
 
-Le secteur TNI de la ChF édicte pour l’ensemble des autorités, organisations et personnes visées à l’art. 2 des directives portant sur:[^9]
+Le secteur TNI de la ChF édicte pour l’ensemble des autorités, organisations et personnes visées à l’art. 2 des directives portant sur:[^14]
 
-- a.[^10] *les stratégies partielles*, à savoir sur les lignes directrices qui définissent l’orientation générale de la transformation numérique et de la gouvernance de l’informatique, la délimitation de leur utilisation et la planification du développement de certains de ses aspects à moyen terme;
-- b.[^11] *les processus*, à savoir sur la manière dont les tâches liées à la transformation numérique et à la gouvernance de l’informatique doivent être accomplies et sur les moyens à employer;
+- a.[^15] *les stratégies partielles*, à savoir sur les lignes directrices qui définissent l’orientation générale de la transformation numérique et de la gouvernance de l’informatique, la délimitation de leur utilisation et la planification du développement de certains de ses aspects à moyen terme;
+- b.[^16] *les processus*, à savoir sur la manière dont les tâches liées à la transformation numérique et à la gouvernance de l’informatique doivent être accomplies et sur les moyens à employer;
 - c. *l’architecture d’entreprise*, à savoir sur l’articulation des processus d’affaires, des modèles de données, des technologies ou des produits et services informatiques, entre les départements;
 - d. *les normes*, à savoir sur la définition des produits, interfaces ou technologies qui découlent de l’architecture d’entreprise et qui sont nécessaires pour assurer l’interopérabilité, la rentabilité ou la sécurité;
 - e. *les services standard*, à savoir sur les prestations en matière de transformation numérique ou d’informatique, gérées de manière centralisée, fréquemment utilisées dans l’administration fédérale et répondant à des exigences identiques ou similaires; une directive définissant un service standard établit notamment la responsabilité de la fourniture et de la gestion du service standard, l’acquisition des prestations, le financement général et le contrôle de la qualité des prestations fournies;
-- f.[^12] *la gestion de portefeuille*, à savoir sur toutes les activités nécessaires à la coordination des programmes, des projets et des autres activités de développement de solutions en matière de transformation numérique et sur le regroupement des applications ou des services informatiques au sein de l’administration fédérale ainsi que sur les mesures qui s’y rapportent et les moyens à employer;
-- g.[^13] *le contrôle de gestion*, à savoir sur la collecte, le traitement, la vérification et l’interprétation d’informations servant à la transformation numérique et à la gouvernance de l’informatique, et les mesures qui s’y rapportent.
+- f.[^17] *la gestion de portefeuille*, à savoir sur toutes les activités nécessaires à la coordination des programmes, des projets et des autres activités de développement de solutions en matière de transformation numérique et sur le regroupement des applications ou des services informatiques au sein de l’administration fédérale ainsi que sur les mesures qui s’y rapportent et les moyens à employer;
+- g.[^18] *le contrôle de gestion*, à savoir sur la collecte, le traitement, la vérification et l’interprétation d’informations servant à la transformation numérique et à la gouvernance de l’informatique, et les mesures qui s’y rapportent.
 
-<sup>2</sup> Il consulte au préalable le Conseil TNI. Il peut consulter un autre organe pour les directives d’importance secondaire.[^14]
+<sup>2</sup> Il consulte au préalable le Conseil TNI. Il peut consulter un autre organe pour les directives d’importance secondaire.[^19]
 
 <sup>3</sup> Il décide de dérogations aux directives qu’il a édictées.
 
@@ -226,7 +235,7 @@ Il peut déléguer des décisions de portée mineure concernant ces dérogations
 
 ###### Art. 18 Directives du chancelier de la Confédération sur des services standard avec obligation d’achat
 
-<sup>1</sup> Le chancelier de la Confédération décide, sur proposition du secteur TNI de la ChF et après avoir entendu la CSG, des directives qui portent sur les services standard avec obligation d’achat et sur les projets clés[^15].
+<sup>1</sup> Le chancelier de la Confédération décide, sur proposition du secteur TNI de la ChF et après avoir entendu la CSG, des directives qui portent sur les services standard avec obligation d’achat et sur les projets clés[^20].
 
 <sup>2</sup> Il décide, après avoir entendu la CSG, de dérogations aux directives qu’il a édictées.
 
@@ -236,11 +245,11 @@ Il peut déléguer des décisions de portée mineure concernant ces dérogations
 
 <sup>1</sup>
 
-La procédure de règlement des différends vise à régler un différend entre des départements ou entre un département et le secteur TNI de la ChF portant sur:[^16]
+La procédure de règlement des différends vise à régler un différend entre des départements ou entre un département et le secteur TNI de la ChF portant sur:[^21]
 
 - a. l’établissement d’une directive du secteur TNI de la ChF;
-- b.[^17] l’octroi d’une dérogation aux directives du secteur TNI de la ChF;
-- c.[^18] l’adoption par un département d’une directive interdépartementale concernant la transformation numérique ou la gouvernance de l’informatique.
+- b.[^22] l’octroi d’une dérogation aux directives du secteur TNI de la ChF;
+- c.[^23] l’adoption par un département d’une directive interdépartementale concernant la transformation numérique ou la gouvernance de l’informatique.
 
 <sup>2</sup> Le département notifie le différend au secteur TNI de la ChF.
 
@@ -252,7 +261,7 @@ La procédure de règlement des différends vise à régler un différend entre 
 
 ###### Art. 20 Objet
 
-Les projets clés de l’administration fédérale sont les projets ou programmes en matière de transformation numérique et de gouvernance de l’informatique qui nécessitent un renforcement de la conduite stratégique et opérationnelle, de la coordination et des vérifications en raison:[^19]
+Les projets clés de l’administration fédérale sont les projets ou programmes en matière de transformation numérique et de gouvernance de l’informatique qui nécessitent un renforcement de la conduite stratégique et opérationnelle, de la coordination et des vérifications en raison:[^24]
 
 - a. des ressources qu’ils requièrent;
 - b. de leur importance stratégique;
@@ -296,7 +305,7 @@ Dans le contexte du GDR, on entend par:
 
 <sup>1</sup>
 
-Dans la mesure où elles sont nécessaires à l’exécution des processus de soutien pris en charge, les données suivantes sont gérées de manière centralisée dans le GDR:[^20]
+Dans la mesure où elles sont nécessaires à l’exécution des processus de soutien pris en charge, les données suivantes sont gérées de manière centralisée dans le GDR:[^25]
 
 - a. numéro d’identification non personnel;
 - b. données d’identification, par ex. nom, prénom, date de naissance;
@@ -307,14 +316,14 @@ Dans la mesure où elles sont nécessaires à l’exécution des processus de so
 - g. coordonnées bancaires, par ex. titulaire du compte, numéro du compte, banque;
 - h. numéros de registre permettant d’identifier de manière univoque une unité GDR;
 - i.
-  autres données, à savoir:[^21]
+  autres données, à savoir:[^26]
   - 1. données comptables internes à la Confédération,
   - 2. données relatives aux rappels,
   - 3. conditions de vente,
-  - 4.[^22] conditions d’achat,
-  - 5.[^23] relations entre les unités GDR.
+  - 4.[^27] conditions d’achat,
+  - 5.[^28] relations entre les unités GDR.
 
-<sup>2</sup> Aucune donnée sensible ne peut être gérée dans le GDR et aucun profilage ne peut y être effectué.[^24]
+<sup>2</sup> Aucune donnée sensible ne peut être gérée dans le GDR et aucun profilage ne peut y être effectué.[^29]
 
 ###### Art. 27 Sources des données
 
@@ -333,7 +342,7 @@ Les données centralisées dans le GDR proviennent des sources suivantes:
   - 5. répertoire officiel des adresses de bâtiments,
   - 6. système d’information géographique de l’Office fédéral de l’agriculture,
   - 7. système d’information central sur la migration,
-  - 8.[^25] registre central des assurés AVS;
+  - 8.[^30] registre central des assurés AVS;
 - d. systèmes d’information de La Poste Suisse pour la validation des adresses des personnes et des entreprises en Suisse;
 - e. banques de données accessibles au public.
 
@@ -348,7 +357,7 @@ Les données centralisées dans le GDR proviennent des sources suivantes:
 Les autorités, organisations et personnes visées à l’art. 2, reçoivent un accès:
 
 - a. aux données visées à l’art. 26, al. 1, let. i, qu’elles gèrent elles-mêmes dans le GDR;
-- b.[^26] aux données visées à l’art. 26, al. 1, let. a à h., dans la mesure où elles en ont besoin pour exécuter des processus de soutien pris en charge, ou en vertu d’autres dispositions dans un but autre que celui de l’exécution des processus de soutien pris en charge.
+- b.[^31] aux données visées à l’art. 26, al. 1, let. a à h., dans la mesure où elles en ont besoin pour exécuter des processus de soutien pris en charge, ou en vertu d’autres dispositions dans un but autre que celui de l’exécution des processus de soutien pris en charge.
 
 <sup>2</sup> L’accès peut être accordé au moyen d’une interface avec les systèmes d’information concernés.
 
@@ -380,7 +389,7 @@ L’AFF peut, au moyen d’une interface, mettre à disposition des données cen
 
 # Chapitre 8 Finances et audit
 
-###### Art. 32 Gestion financière des ressources affectées à la transformation numérique et à l’informatique[^27]
+###### Art. 32 Gestion financière des ressources affectées à la transformation numérique et à l’informatique[^32]
 
 <sup>1</sup> L’inscription au budget et sur le compte d’État de la Confédération des ressources affectées à la transformation numérique et à l’informatique s’effectue en principe de manière décentralisée.
 
@@ -388,7 +397,7 @@ L’AFF peut, au moyen d’une interface, mettre à disposition des données cen
 
 <sup>3</sup> Les fournisseurs internes de prestations tiennent une comptabilité analytique étendue et présentent périodiquement au secteur TNI de la ChF, de manière transparente, les coûts et recettes des services standard.
 
-###### Art. 33 Ressources affectées de manière centralisée[^28]
+###### Art. 33 Ressources affectées de manière centralisée[^33]
 
 <sup>1</sup> Le Conseil fédéral décide, dans le cadre du processus budgétaire de la Confédération, des ressources à affecter de manière centralisée.
 
@@ -409,19 +418,19 @@ Le secteur TNI de la ChF peut attribuer, dans le cadre de l’exécution budgét
 
 <sup>2</sup> Il est effectué par le Contrôle fédéral des finances (CDF).
 
-<sup>3</sup> Les départements, la Chancellerie fédérale et le secteur TNI de la ChF peuvent proposer au CDF des audits dans le domaine de la transformation numérique et de la gouvernance de l’informatique.[^29]
+<sup>3</sup> Les départements, la Chancellerie fédérale et le secteur TNI de la ChF peuvent proposer au CDF des audits dans le domaine de la transformation numérique et de la gouvernance de l’informatique.[^34]
 
 # Chapitre 9 Dispositions finales
 
 ###### Art. 35 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 9 décembre 2011 sur l’informatique et la télécommunication dans l’administration fédérale (OIAF)[^30] est abrogée.
+<sup>1</sup> L’ordonnance du 9 décembre 2011 sur l’informatique et la télécommunication dans l’administration fédérale (OIAF)[^35] est abrogée.
 
 <sup>2</sup> La modification d’autres actes est réglée en annexe.
 
 ###### Art. 36 Dispositions transitoires
 
-<sup>1</sup> Les autorités, organisations et personnes qui, avant l’entrée en vigueur de la présente ordonnance, se sont engagées par un accord avec l’Unité de pilotage informatique de la Confédération (UPIC) à respecter les dispositions de l’OIAF[^31] sont soumises jusqu’au 31 décembre 2023 à la présente ordonnance dans la mesure de l’ancien droit. Elles sont soumises à la présente ordonnance à partir du 1<sup>er</sup> janvier 2024, à moins que l’accord ait été résilié avant cette date. Tous les droits et obligations de l’UPIC prévus dans ces accords passent au secteur TNI de la ChF.
+<sup>1</sup> Les autorités, organisations et personnes qui, avant l’entrée en vigueur de la présente ordonnance, se sont engagées par un accord avec l’Unité de pilotage informatique de la Confédération (UPIC) à respecter les dispositions de l’OIAF[^36] sont soumises jusqu’au 31 décembre 2023 à la présente ordonnance dans la mesure de l’ancien droit. Elles sont soumises à la présente ordonnance à partir du 1<sup>er</sup> janvier 2024, à moins que l’accord ait été résilié avant cette date. Tous les droits et obligations de l’UPIC prévus dans ces accords passent au secteur TNI de la ChF.
 
 <sup>2</sup> Les dérogations à l’OIAF ou aux directives fondées sur l’OIAF qui ont été approuvées avant l’entrée en vigueur de la présente ordonnance conservent leur validité, dans la mesure où elles ne sont pas modifiées ou abrogées par l’autorité compétente au sens de la présente ordonnance.
 
@@ -439,37 +448,42 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^32]
+…[^37]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
 [^3]: RS 120.73
 [^4]: RS 172.010.441
-[^5]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^5]: Nouvelle teneur selon le ch. II 4 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^6]: Introduit par le ch. II 4 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^8]: Nouvelle expression selon le ch. I al. 1 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^9]: Nouvelle teneur selon le ch. II 4 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^10]: Introduite par le ch. II 4 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^11]: Nouvelle teneur selon le ch. II 4 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^13]: Nouvelle expression selon le ch. I al. 1 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^15]: Nouvelle expression selon le ch. I al. 2 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^15]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^18]: Introduite par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^20]: Nouvelle expression selon le ch. I al. 2 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
 [^21]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^23]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^23]: Introduite par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^25]: Introduit par l’annexe ch. II 6 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^27]: Nouvelle expression selon le ch. I al. 3 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561). Il a été tenu compte de cette mod. dans tout le texte.
-[^28]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^28]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
-[^30]: [RO 2011 6093, 2015 4873 ch. III 2, 2016 1783 3445, 2018 1093 annexe 3 ch. II 1, 2020 2107 annexe ch. 1]
-[^31]: [RO 2011 6093; 2015 4873 ch. III 2; 2016 1783, 3445; 2018 1093 annexe 3 ch. II 1; 2020 2107 annexe ch. 1]
-[^32]: Les mod. peuvent être consultées au RO 2020 5871.
+[^30]: Introduit par l’annexe ch. II 6 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^32]: Nouvelle expression selon le ch. I al. 3 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561). Il a été tenu compte de cette mod. dans tout le texte.
+[^33]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 561).
+[^35]: [RO 2011 6093, 2015 4873 ch. III 2, 2016 1783 3445, 2018 1093 annexe 3 ch. II 1, 2020 2107 annexe ch. 1]
+[^36]: [RO 2011 6093; 2015 4873 ch. III 2; 2016 1783, 3445; 2018 1093 annexe 3 ch. II 1; 2020 2107 annexe ch. 1]
+[^37]: Les mod. peuvent être consultées au RO 2020 5871.
