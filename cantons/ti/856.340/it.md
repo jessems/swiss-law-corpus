@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "856.340"
-title: "Decreto esecutivo concernente la determinazione dell’aliquota contributiva a carico dei datori di lavoro affiliati alla Cassa cantonale per gli assegni familiari per l’anno 2022"
+title: "Decreto esecutivo concernente la determinazione dell’aliquota contributiva a carico dei datori di lavoro affiliati alla Cassa cantonale per gli assegni familiari per l’anno 2024"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211295/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233619/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22024"
 format: "pdf"
 ---
@@ -12,22 +12,21 @@ format: "pdf"
 856.340
 Decreto esecutivo
 concernente la determinazione dell’aliquota contributiva a carico dei datori di
-lavoro affiliati alla Cassa cantonale per gli assegni familiari per l’anno 2022
-(del 10 novembre 2021)
+lavoro affiliati alla Cassa cantonale per gli assegni familiari per l’anno 2024
+del 15 novembre 2023 (stato 1° gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli art. 30 e 31 lett. b della legge sugli assegni di famiglia del 18 dicembre 2008 e gli art. 11 cpv.
-1 lett. a, 12 e 16 della legge federale sugli assegni familiari e sugli aiuti finanziari a organizzazioni
-familiari del 24 marzo 2006 (LAFam),
+visti gli articoli 30 e 31 lettera b della legge sugli assegni di famiglia del 18 dicembre 2008;
+visti gli articoli 11 capoverso 1 lettera a, 12 e 16 della legge federale sugli assegni familiari e sugli
+aiuti finanziari a organizzazioni familiari del 24 marzo 2006 (LAFam),
 decreta:
 Art. 1
-Per l’anno 2022 l’aliquota contributiva, incluse le spese amministrative, a carico dei datori
-di lavoro affiliati alla Cassa cantonale per gli assegni familiari corrisponde al 1.95% dei salari
+Per l’anno 2024 l’aliquota contributiva, incluse le spese amministrative, a carico dei datori
+di lavoro affiliati alla Cassa cantonale per gli assegni familiari corrisponde all’1,70 per cento dei salari
 determinanti ai fini dell’AVS.
-1Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi.
 Art. 2
-2Esso entra in vigore il 1° gennaio 2022 e mantiene la sua validità fino al 31 dicembre 2022.
-
-Pubblicato nel BU 2021, 314.
+Il presente decreto esecutivo entra in vigore il 1° gennaio 2024 e mantiene la sua validità
+fino al 31 dicembre 2024.
+Pubblicato nel BU 2023, 302.
 
 1
