@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256"
 title: "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG)"
 short: "StHG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20230101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Harmonisierung der direkten Steuern <br>der Kantone u
 
 (Steuerharmonisierungsgesetz, StHG)[^1]
 
-vom 14. Dezember 1990 (Stand am 1. Januar 2023)
+vom 14. Dezember 1990 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -948,6 +948,14 @@ Für die nachträgliche ordentliche Veranlagung ist zuständig:
 
 ## 1. Kapitel: Verfahrensgrundsätze und Veranlagungsverfahren
 
+###### Art. 38b[^181] Elektronische Verfahren
+
+<sup>1</sup> Die Kantone sehen die Möglichkeit elektronischer Verfahren vor. Dabei stellen sie die Authentizität und Integrität der übermittelten Daten nach kantonalem Recht sicher.
+
+<sup>2</sup> Sie sehen bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der Unterzeichnung die Möglichkeit einer elektronischen Bestätigung der Angaben durch die steuerpflichtige Person vor.
+
+<sup>3</sup> Sie sehen vor, dass die Steuerbehörde der steuerpflichtigen Person mit deren Einverständnis Dokumente in elektronischer Form zustellt.
+
 ###### Art. 39 Amtspflichten
 
 <sup>1</sup> Die mit dem Vollzug der Steuergesetze betrauten Personen sind zur Geheimhaltung verpflichtet. Vorbehalten bleibt die Auskunftspflicht, soweit hiefür eine gesetzliche Grundlage im Bundesrecht oder im kantonalen Recht besteht.
@@ -956,9 +964,9 @@ Für die nachträgliche ordentliche Veranlagung ist zuständig:
 
 <sup>3</sup> Die Behörden des Bundes, der Kantone, Bezirke, Kreise und Gemeinden erteilen den mit dem Vollzug der Steuergesetze betrauten Behörden auf Ersuchen hin alle Auskünfte, die für die Anwendung dieser Gesetze erforderlich sind. Sie können diese Behörden von sich aus darauf aufmerksam machen, wenn sie vermuten, dass eine Veranlagung unvollständig ist.
 
-<sup>4</sup> …[^181]
+<sup>4</sup> …[^182]
 
-###### Art. 39a[^182] Datenbearbeitung
+###### Art. 39a[^183] Datenbearbeitung
 
 <sup>1</sup> Die Eidgenössische Steuerverwaltung und die Behörden nach Artikel 39 Absatz 2 geben einander die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können. Die Behörden nach Artikel 39 Absatz 3 geben der Steuerbehörde die Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können.
 
@@ -1000,9 +1008,9 @@ Es sind alle diejenigen Daten von Steuerpflichtigen weiterzugeben, die zur Veran
 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen:
 
 - a. die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode; oder
-- b.[^183] bei vereinfachter Buchführung nach Artikel 957 Absatz 2 OR[^184]: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.[^185]
+- b.[^184] bei vereinfachter Buchführung nach Artikel 957 Absatz 2 OR[^185]: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.[^186]
 
-<sup>4</sup> Die Art und Weise der Führung und der Aufbewahrung der Dokumente nach Absatz 3 richtet sich nach den Artikeln 957–958*f* OR.[^186]
+<sup>4</sup> Die Art und Weise der Führung und der Aufbewahrung der Dokumente nach Absatz 3 richtet sich nach den Artikeln 957–958*f* OR.[^187]
 
 ###### Art. 43 Bescheinigungspflicht Dritter
 
@@ -1021,8 +1029,8 @@ Den Veranlagungsbehörden müssen für jede Steuerperiode eine Bescheinigung ein
 - a. die juristischen Personen über die den Mitgliedern der Verwaltung und anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten Leistungen ein;
 - b. die Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
 - c. die einfachen Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft;
-- d.[^187] die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind;
-- e.[^188] die Arbeitgeber über die geldwerten Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung und die Ausübung von Mitarbeiteroptionen.
+- d.[^188] die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind;
+- e.[^189] die Arbeitgeber über die geldwerten Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung und die Ausübung von Mitarbeiteroptionen.
 
 ###### Art. 46 Veranlagung
 
@@ -1057,17 +1065,17 @@ Den Veranlagungsbehörden müssen für jede Steuerperiode eine Bescheinigung ein
 Die steuerpflichtige Person kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie:
 
 - a. mit dem Quellensteuerabzug gemäss Bescheinigung nach Artikel 37 nicht einverstanden ist; oder
-- b. die Bescheinigung nach Artikel 37 vom Arbeitgeber nicht erhalten hat.[^189]
+- b. die Bescheinigung nach Artikel 37 vom Arbeitgeber nicht erhalten hat.[^190]
 
-<sup>2bis</sup> Der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.[^190]
+<sup>2bis</sup> Der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.[^191]
 
-<sup>2ter</sup> Er bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben.[^191]
+<sup>2ter</sup> Er bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben.[^192]
 
 <sup>3</sup> Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, so verpflichtet ihn die Veranlagungsbehörde zur Nachzahlung. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt vorbehalten.
 
 <sup>4</sup> Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen.
 
-<sup>5</sup> Die steuerpflichtige Person kann von der Veranlagungsbehörde zur Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde und ein Nachbezug beim Schuldner der steuerbaren Leistung nicht möglich ist.[^192]
+<sup>5</sup> Die steuerpflichtige Person kann von der Veranlagungsbehörde zur Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde und ein Nachbezug beim Schuldner der steuerbaren Leistung nicht möglich ist.[^193]
 
 ## 2. Kapitel: Rekursverfahren
 
@@ -1101,7 +1109,7 @@ Eine rechtskräftige Verfügung oder ein rechtskräftiger Entscheid kann auf Ant
 
 Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und Entscheiden können innert fünf Jahren nach der Eröffnung auf Antrag oder von Amtes wegen von der Behörde berichtigt werden, der sie unterlaufen sind.
 
-###### Art. 53 Ordentliche Nachsteuer[^193]
+###### Art. 53 Ordentliche Nachsteuer[^194]
 
 <sup>1</sup> Ergibt sich aufgrund von Tatsachen oder Beweismitteln, die der Steuerbehörde nicht bekannt waren, dass eine Veranlagung zu Unrecht unterblieben oder eine rechtskräftige Veranlagung unvollständig ist, oder ist eine unterbliebene oder unvollständige Veranlagung auf ein Verbrechen oder Vergehen gegen die Steuerbehörde zurückzuführen, so wird die nicht erhobene Steuer samt Zins als Nachsteuer eingefordert. Wegen ungenügender Bewertung allein kann keine Nachsteuer erhoben werden.
 
@@ -1109,9 +1117,9 @@ Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und Entsche
 
 <sup>3</sup> Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der Steuerperiode, auf die sie sich bezieht.
 
-<sup>4</sup> Wenn bei Einleitung eines Nachsteuerverfahrens ein Strafverfahren wegen Steuerhinterziehung weder eingeleitet wird noch hängig ist noch von vornherein ausgeschlossen werden kann, wird die steuerpflichtige Person auf die Möglichkeit der späteren Einleitung eines solchen Strafverfahrens aufmerksam gemacht.[^194]
+<sup>4</sup> Wenn bei Einleitung eines Nachsteuerverfahrens ein Strafverfahren wegen Steuerhinterziehung weder eingeleitet wird noch hängig ist noch von vornherein ausgeschlossen werden kann, wird die steuerpflichtige Person auf die Möglichkeit der späteren Einleitung eines solchen Strafverfahrens aufmerksam gemacht.[^195]
 
-###### Art. 53a[^195] Vereinfachte Nachbesteuerung von Erben
+###### Art. 53a[^196] Vereinfachte Nachbesteuerung von Erben
 
 <sup>1</sup>
 
@@ -1137,7 +1145,7 @@ Alle Erben haben unabhängig voneinander Anspruch auf eine vereinfachte Nachbest
 
 <sup>3</sup> Tatsachen, die für die Steuerveranlagung von Bedeutung sind, werden festgestellt und im Inventar vorgemerkt.
 
-# Sechster Titel: Steuerstrafrecht[^196]
+# Sechster Titel: Steuerstrafrecht[^197]
 
 ## 1. Kapitel: Verletzung von Verfahrenspflichten und Steuerhinterziehung
 
@@ -1153,7 +1161,7 @@ wer als zum Steuerabzug an der Quelle Verpflichteter vorsätzlich oder fahrläss
 
 wer vorsätzlich oder fahrlässig eine unrechtmässige Rückerstattung oder einen ungerechtfertigten Erlass erwirkt,
 
-wird mit einer Busse entsprechend seinem Verschulden bestraft, die einen Drittel bis das Dreifache, in der Regel das Einfache der hinterzogenen Steuer beträgt.[^197]
+wird mit einer Busse entsprechend seinem Verschulden bestraft, die einen Drittel bis das Dreifache, in der Regel das Einfache der hinterzogenen Steuer beträgt.[^198]
 
 <sup>1bis</sup>
 
@@ -1161,28 +1169,28 @@ Zeigt die steuerpflichtige Person erstmals eine Steuerhinterziehung selbst an, s
 
 - a. die Hinterziehung keiner Steuerbehörde bekannt ist;
 - b. sie die Steuerbehörden bei der Feststellung der hinterzogenen Vermögens- und Einkommenselemente vorbehaltlos unterstützt; und
-- c. sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.[^198]
+- c. sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.[^199]
 
-<sup>1ter</sup> Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach Absatz 1<sup>bis</sup> auf einen Fünftel der hinterzogenen Steuer ermässigt.[^199]
+<sup>1ter</sup> Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach Absatz 1<sup>bis</sup> auf einen Fünftel der hinterzogenen Steuer ermässigt.[^200]
 
 <sup>2</sup> Wer Steuern zu hinterziehen versucht, wird mit einer Busse bestraft, die zwei Drittel der bei vollendeter Begehung auszufällenden Busse beträgt.
 
 <sup>3</sup> Wer zu einer Steuerhinterziehung anstiftet, Hilfe leistet oder als Vertreter des Steuerpflichtigen vorsätzlich eine Steuerhinterziehung bewirkt oder an einer solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestraft und haftet solidarisch für die hinterzogene Steuer. Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder bei Rückfall bis zu 50 000 Franken.
 
-<sup>3bis</sup> Zeigt sich eine Person nach Absatz 3 erstmals selbst an und sind die Voraussetzungen nach Absatz 1<sup>bis</sup> Buchstaben a und b erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.[^200]
+<sup>3bis</sup> Zeigt sich eine Person nach Absatz 3 erstmals selbst an und sind die Voraussetzungen nach Absatz 1<sup>bis</sup> Buchstaben a und b erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.[^201]
 
 <sup>4</sup> Wer Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet ist, verheimlicht oder beiseite schafft, in der Absicht, sie der Inventaraufnahme zu entziehen, sowie
 
 wer hierzu anstiftet, Hilfe leistet oder eine solche Tat begünstigt,
 
-wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit einer Busse bis zu 10 000 Franken, in schweren Fällen oder bei Rückfall bis zu 50 000 Franken bestraft. Der Versuch einer Verheimlichung oder Beiseiteschaffung von Nachlasswerten ist ebenfalls strafbar. Die Strafe kann milder sein als bei vollendeter Begehung.[^201]
+wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit einer Busse bis zu 10 000 Franken, in schweren Fällen oder bei Rückfall bis zu 50 000 Franken bestraft. Der Versuch einer Verheimlichung oder Beiseiteschaffung von Nachlasswerten ist ebenfalls strafbar. Die Strafe kann milder sein als bei vollendeter Begehung.[^202]
 
 <sup>5</sup>
 
 Zeigt sich eine Person nach Absatz 4 erstmals selbst an, so wird von einer Strafverfolgung wegen Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren und wegen allfälliger anderer in diesem Zusammenhang begangener Straftaten abgesehen (straflose Selbstanzeige), wenn:
 
 - a. die Widerhandlung keiner Steuerbehörde bekannt ist; und
-- b. die Person die Verwaltung bei der Berichtigung des Inventars vorbehaltlos unterstützt.[^202]
+- b. die Person die Verwaltung bei der Berichtigung des Inventars vorbehaltlos unterstützt.[^203]
 
 ###### Art. 57 Besondere Fälle
 
@@ -1190,25 +1198,25 @@ Zeigt sich eine Person nach Absatz 4 erstmals selbst an, so wird von einer Straf
 
 <sup>2</sup> Werden im Geschäftsbereich einer juristischen Person Teilnahmehandlungen (Anstiftung, Gehilfenschaft, Mitwirkung) an Steuerhinterziehungen Dritter begangen, so ist Artikel 56 Absatz 3 auf die juristische Person anwendbar.
 
-<sup>3</sup> …[^203]
+<sup>3</sup> …[^204]
 
-<sup>4</sup> Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst. Vorbehalten bleibt Artikel 56 Absatz 3. Die Mitunterzeichnung der Steuererklärung stellt für sich allein keine Widerhandlung nach Artikel 56 Absatz 3 dar.[^204]
+<sup>4</sup> Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst. Vorbehalten bleibt Artikel 56 Absatz 3. Die Mitunterzeichnung der Steuererklärung stellt für sich allein keine Widerhandlung nach Artikel 56 Absatz 3 dar.[^205]
 
 ###### Art. 57<sup>bis</sup> Verfahren
 
-<sup>1</sup> Nach Abschluss der Untersuchung erlässt die zuständige kantonale Behörde eine Verfügung, die sie der betroffenen Person schriftlich eröffnet.[^205]
+<sup>1</sup> Nach Abschluss der Untersuchung erlässt die zuständige kantonale Behörde eine Verfügung, die sie der betroffenen Person schriftlich eröffnet.[^206]
 
-<sup>2</sup> Entscheide der Steuerbehörden bei Hinterziehungstatbeständen sind vor Verwaltungs- und Verwaltungsgerichtsbehörden anfechtbar. Gegen letztinstanzliche kantonale Entscheide kann beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^206] Beschwerde in öffentlich-rechtlichen Angelegenheiten geführt werden. Die Strafgerichtsbarkeit ist ausgeschlossen.[^207]
+<sup>2</sup> Entscheide der Steuerbehörden bei Hinterziehungstatbeständen sind vor Verwaltungs- und Verwaltungsgerichtsbehörden anfechtbar. Gegen letztinstanzliche kantonale Entscheide kann beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^207] Beschwerde in öffentlich-rechtlichen Angelegenheiten geführt werden. Die Strafgerichtsbarkeit ist ausgeschlossen.[^208]
 
 <sup>3</sup> Die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Rekursverfahren gelten sinngemäss.
 
-###### Art. 57a[^208] Eröffnung des Strafverfahrens wegen Steuerhinterziehung
+###### Art. 57a[^209] Eröffnung des Strafverfahrens wegen Steuerhinterziehung
 
 <sup>1</sup> Die Einleitung eines Strafverfahrens wegen Steuerhinterziehung wird der betroffenen Person schriftlich mitgeteilt. Es wird ihr Gelegenheit gegeben, sich zu der gegen sie erhobenen Anschuldigung zu äussern; sie wird auf ihr Recht hingewiesen, die Aussage und ihre Mitwirkung zu verweigern.
 
 <sup>2</sup> Beweismittel aus einem Nachsteuerverfahren dürfen in einem Strafverfahren wegen Steuerhinterziehung nur dann verwendet werden, wenn sie weder unter Androhung einer Veranlagung nach pflichtgemässem Ermessen (Art. 46 Abs. 3) mit Umkehr der Beweislast im Sinne von Artikel 48 Absatz 2 noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.
 
-###### Art. 57b[^209] Selbstanzeige juristischer Personen
+###### Art. 57b[^210] Selbstanzeige juristischer Personen
 
 <sup>1</sup>
 
@@ -1223,7 +1231,7 @@ Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäfts
 Die straflose Selbstanzeige kann auch eingereicht werden:
 
 - a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
-- b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003[^210] (FusG) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
+- b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003[^211] (FusG) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
 - c. nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung (Art. 29 Bst. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
@@ -1234,7 +1242,7 @@ Die straflose Selbstanzeige kann auch eingereicht werden:
 
 <sup>6</sup> Nach Beendigung der Steuerpflicht einer juristischen Person in der Schweiz kann keine Selbstanzeige mehr eingereicht werden.
 
-###### Art. 58[^211] Verjährung der Strafverfolgung
+###### Art. 58[^212] Verjährung der Strafverfolgung
 
 <sup>1</sup> Die Strafverfolgung wegen Verletzung von Verfahrenspflichten verjährt drei Jahre und diejenige wegen versuchter Steuerhinterziehung sechs Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die Steuern zu hinterziehen versucht wurden.
 
@@ -1251,17 +1259,17 @@ Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre n
 
 ###### Art. 59 Steuerbetrug
 
-<sup>1</sup> Wer zum Zweck der Steuerhinterziehung gefälschte, verfälschte oder inhaltlich unwahre Urkunden zur Täuschung gebraucht oder als zum Steuerabzug an der Quelle Verpflichteter abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10 000 Franken verbunden werden.[^212]
+<sup>1</sup> Wer zum Zweck der Steuerhinterziehung gefälschte, verfälschte oder inhaltlich unwahre Urkunden zur Täuschung gebraucht oder als zum Steuerabzug an der Quelle Verpflichteter abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10 000 Franken verbunden werden.[^213]
 
 <sup>2</sup> Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
-<sup>2bis</sup> Liegt eine Selbstanzeige nach Artikel 56 Absatz 1<sup>bis</sup> oder Artikel 57*b* Absatz 1 wegen Steuerhinterziehung vor, so wird von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die zum Zweck der Steuerhinterziehung begangen wurden. Diese Bestimmung ist auch in den Fällen nach den Artikeln 56 Absatz 3<sup>bis</sup> und 57*b* Absätze 3 und 4 anwendbar.[^213]
+<sup>2bis</sup> Liegt eine Selbstanzeige nach Artikel 56 Absatz 1<sup>bis</sup> oder Artikel 57*b* Absatz 1 wegen Steuerhinterziehung vor, so wird von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die zum Zweck der Steuerhinterziehung begangen wurden. Diese Bestimmung ist auch in den Fällen nach den Artikeln 56 Absatz 3<sup>bis</sup> und 57*b* Absätze 3 und 4 anwendbar.[^214]
 
-<sup>2ter</sup> Liegt eine straflose Selbstanzeige wegen Veruntreuung der Quellensteuer vor, so wird auch von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die zum Zweck der Veruntreuung der Quellensteuer begangen wurden. Diese Bestimmung ist auch in den Fällen nach den Artikeln 56 Absatz 3<sup>bis</sup> und 57*b* Absätze 3 und 4 anwendbar.[^214]
+<sup>2ter</sup> Liegt eine straflose Selbstanzeige wegen Veruntreuung der Quellensteuer vor, so wird auch von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die zum Zweck der Veruntreuung der Quellensteuer begangen wurden. Diese Bestimmung ist auch in den Fällen nach den Artikeln 56 Absatz 3<sup>bis</sup> und 57*b* Absätze 3 und 4 anwendbar.[^215]
 
-<sup>3</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches[^215] sind anwendbar, soweit das Gesetz nichts anderes vorschreibt.
+<sup>3</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches[^216] sind anwendbar, soweit das Gesetz nichts anderes vorschreibt.
 
-###### Art. 60[^216] Verjährung der Strafverfolgung
+###### Art. 60[^217] Verjährung der Strafverfolgung
 
 <sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt 15 Jahre nachdem der Täter die letzte strafbare Tätigkeit ausgeführt hat.
 
@@ -1269,11 +1277,11 @@ Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre n
 
 ###### Art. 61 Verfahren und Vollzug
 
-Das Strafverfahren und der Strafvollzug richten sich nach kantonalem Recht, soweit Bundesrecht nichts anderes bestimmt. Entscheide der letzten kantonalen Instanz unterliegen der Beschwerde in Strafsachen an das Bundesgericht.[^217]
+Das Strafverfahren und der Strafvollzug richten sich nach kantonalem Recht, soweit Bundesrecht nichts anderes bestimmt. Entscheide der letzten kantonalen Instanz unterliegen der Beschwerde in Strafsachen an das Bundesgericht.[^218]
 
 # Siebter Titel: …
 
-###### Art. 62–70[^218]
+###### Art. 62–70[^219]
 
 # Achter Titel: Schlussbestimmungen
 
@@ -1285,101 +1293,101 @@ Das Strafverfahren und der Strafvollzug richten sich nach kantonalem Recht, sowe
 
 <sup>2</sup> Die Kantone erteilen den zuständigen Bundesbehörden sämtliche für die Durchführung dieses Gesetzes nötigen Auskünfte und beschaffen ihnen die erforderlichen Unterlagen.
 
-<sup>3</sup> Für die Steuererklärungen und die dazugehörigen Beilagen werden für die ganze Schweiz einheitliche Formulare verwendet.
+<sup>3</sup> Für die Steuererklärungen und die dazugehörigen Beilagen werden für die ganze Schweiz einheitliche Datenformate verwendet. Der Bundesrat bestimmt die hierzu anzuwendenden Datenformate in Zusammenarbeit mit den Kantonen.[^220]
 
 ###### Art. 72 Anpassung der kantonalen Gesetzgebungen
 
-<sup>1</sup> Die Kantone passen ihre Gesetzgebung den Bestimmungen dieses Gesetzes auf den Zeitpunkt von deren Inkrafttreten an. Der Bund nimmt bei der Festlegung des Zeitpunkts der Inkraftsetzung Rücksicht auf die Kantone; er lässt ihnen in der Regel eine Frist von mindestens zwei Jahren für die Anpassung ihrer Gesetzgebung. [^219]
+<sup>1</sup> Die Kantone passen ihre Gesetzgebung den Bestimmungen dieses Gesetzes auf den Zeitpunkt von deren Inkrafttreten an. Der Bund nimmt bei der Festlegung des Zeitpunkts der Inkraftsetzung Rücksicht auf die Kantone; er lässt ihnen in der Regel eine Frist von mindestens zwei Jahren für die Anpassung ihrer Gesetzgebung. [^221]
 
-<sup>2</sup> Nach ihrem Inkrafttreten finden die Bestimmungen dieses Gesetzes direkt Anwendung, wenn ihnen das kantonale Steuerrecht widerspricht. [^220]
+<sup>2</sup> Nach ihrem Inkrafttreten finden die Bestimmungen dieses Gesetzes direkt Anwendung, wenn ihnen das kantonale Steuerrecht widerspricht. [^222]
 
 <sup>3</sup> Die Kantonsregierung erlässt die erforderlichen vorläufigen Vorschriften.
 
-###### Art. 72a[^221]
+###### Art. 72a[^223]
 
-###### Art. 72b[^222]
+###### Art. 72b[^224]
 
-###### Art. 72c[^223]
+###### Art. 72c[^225]
 
-###### Art. 72d[^224]
+###### Art. 72d[^226]
 
-###### Art. 72e[^225]
+###### Art. 72e[^227]
 
-###### Art. 72f[^226]
+###### Art. 72f[^228]
 
-###### Art. 72g[^227]
+###### Art. 72g[^229]
 
-###### Art. 72h[^228]
+###### Art. 72h[^230]
 
-###### Art. 72i[^229]
+###### Art. 72i[^231]
 
-###### Art. 72j[^230]
+###### Art. 72j[^232]
 
-###### Art. 72k[^231]
+###### Art. 72k[^233]
 
-###### Art. 72l[^232]
+###### Art. 72l[^234]
 
-###### Art. 72m[^233]
+###### Art. 72m[^235]
 
-###### Art. 72n[^234]
+###### Art. 72n[^236]
 
-###### Art. 72o[^235]
+###### Art. 72o[^237]
 
-###### Art. 72p[^236]
+###### Art. 72p[^238]
 
-###### Art. 72q[^237]
+###### Art. 72q[^239]
 
-###### Art. 72r[^238]
+###### Art. 72r[^240]
 
-###### Art. 72s[^239]
+###### Art. 72s[^241]
 
-###### Art. 72t[^240] Anpassung der kantonalen Gesetzgebung an die Änderung vom 20. März 2015
+###### Art. 72t[^242] Anpassung der kantonalen Gesetzgebung an die Änderung vom 20. März 2015
 
 <sup>1</sup> Die Kantone passen ihre Gesetzgebung innert zwei Jahren nach Inkrafttreten der Änderung vom 20. März 2015 Artikel 26*a*an.
 
-<sup>2</sup> Nach Ablauf dieser Frist findet Artikel 26*a*direkt Anwendung, wenn ihm das kantonale Steuerrecht widerspricht. Dabei gilt der Betrag nach Artikel 66*a* des Bundesgesetzes vom 14. Dezember 1990[^241] über die direkte Bundessteuer.
+<sup>2</sup> Nach Ablauf dieser Frist findet Artikel 26*a*direkt Anwendung, wenn ihm das kantonale Steuerrecht widerspricht. Dabei gilt der Betrag nach Artikel 66*a* des Bundesgesetzes vom 14. Dezember 1990[^243] über die direkte Bundessteuer.
 
-###### Art. 72u[^242]
+###### Art. 72u[^244]
 
-###### Art. 72v[^243]
+###### Art. 72v[^245]
 
-###### Art. 72w[^244]
+###### Art. 72w[^246]
 
-###### Art. 72x[^245] Anpassung der kantonalen Gesetzgebung an die Änderung vom 29. September 2017
+###### Art. 72x[^247] Anpassung der kantonalen Gesetzgebung an die Änderung vom 29. September 2017
 
 <sup>1</sup> Die Kantone passen ihre Gesetzgebung auf den Zeitpunkt des Inkrafttretens der Änderung vom 29. September 2017 den geänderten Artikeln 7 Absatz 4 Buchstaben l–m sowie 9 Absatz 2 Buchstabe n an.
 
-<sup>2</sup> Ab diesem Zeitpunkt finden die Artikel 7 Absatz 4 Buchstaben l–m sowie 9 Absatz 2 Buchstabe n direkt Anwendung, wenn ihnen das kantonale Steuerrecht widerspricht. Dabei gelten die Beträge nach Artikel 24 Buchstaben i<sup>bis</sup> und j des Bundesgesetzes vom 14. Dezember 1990[^246] über die direkte Bundessteuer.
+<sup>2</sup> Ab diesem Zeitpunkt finden die Artikel 7 Absatz 4 Buchstaben l–m sowie 9 Absatz 2 Buchstabe n direkt Anwendung, wenn ihnen das kantonale Steuerrecht widerspricht. Dabei gelten die Beträge nach Artikel 24 Buchstaben i<sup>bis</sup> und j des Bundesgesetzes vom 14. Dezember 1990[^248] über die direkte Bundessteuer.
 
-###### Art. 72y[^247]
+###### Art. 72y[^249]
 
-###### Art. 72z[^248]
+###### Art. 72z[^250]
 
-###### Art. 72z<sup>bis</sup>[^249]
+###### Art. 72z<sup>bis</sup>[^251]
 
 ###### Art. 73 Beschwerde
 
-<sup>1</sup> Entscheide der letzten kantonalen Instanz, die eine in den Titeln 2–5 und 6 Kapitel 1 geregelte Materie oder den Erlass der kantonalen oder kommunalen Einkommens- und Gewinnsteuer betreffen, unterliegen nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^250] der Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht.[^251]
+<sup>1</sup> Entscheide der letzten kantonalen Instanz, die eine in den Titeln 2–5 und 6 Kapitel 1 geregelte Materie oder den Erlass der kantonalen oder kommunalen Einkommens- und Gewinnsteuer betreffen, unterliegen nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^252] der Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht.[^253]
 
 <sup>2</sup> Beschwerdebefugt sind die Steuerpflichtigen, die nach kantonalem Recht zuständige Behörde und die Eidgenössische Steuerverwaltung.
 
-<sup>3</sup> …[^252]
+<sup>3</sup> …[^254]
 
 ## 2. Kapitel: Vollzug und Änderung des geltenden Rechts
 
 ###### Art. 74 Vollzugsbestimmungen
 
-Der Bundesrat erlässt die Vollzugsbestimmungen. Er regelt insbesondere die Probleme, die sich im interkantonalen Verhältnis, vor allem zwischen Kantonen mit unterschiedlicher Regelung der zeitlichen Bemessung, stellen.[^253]
+Der Bundesrat erlässt die Vollzugsbestimmungen. Er regelt insbesondere die Probleme, die sich im interkantonalen Verhältnis, vor allem zwischen Kantonen mit unterschiedlicher Regelung der zeitlichen Bemessung, stellen.[^255]
 
 ###### Art. 75 Änderung des AHVG
 
-…[^254]
+…[^256]
 
 ## 3. Kapitel: Übergangsbestimmungen
 
 ###### Art. 76 Leistungen aus Militärversicherung
 
-Artikel 47 Absatz 2 des Bundesgesetzes vom 20. September 1949[^255] über die Militärversicherung ist hinsichtlich der Renten und Kapitalleistungen, die nach Inkrafttreten dieses Gesetzes zu laufen beginnen oder fällig werden, nicht anwendbar.
+Artikel 47 Absatz 2 des Bundesgesetzes vom 20. September 1949[^257] über die Militärversicherung ist hinsichtlich der Renten und Kapitalleistungen, die nach Inkrafttreten dieses Gesetzes zu laufen beginnen oder fällig werden, nicht anwendbar.
 
 ###### Art. 77 Reingewinnsteuer
 
@@ -1387,41 +1395,41 @@ Artikel 47 Absatz 2 des Bundesgesetzes vom 20. September 1949[^255] über die Mi
 
 <sup>2</sup> Soweit in den Fällen von Absatz 1 das im Kalenderjahr n zu Ende gehende Geschäftsjahr in das Kalenderjahr n-l zurückreicht, wird die Steuer für diesen Zeitraum nach altem Recht festgesetzt und auf die für den gleichen Zeitraum nach neuem Recht berechnete Steuer angerechnet; ein Überschuss wird nicht zurückerstattet.
 
-###### Art. 78[^256] Arrest
+###### Art. 78[^258] Arrest
 
-Die Kantone können Sicherstellungsverfügungen der zuständigen kantonalen Steuerbehörden den Arrestbefehlen nach Artikel 274 des Bundesgesetzes vom 11. April 1889[^257] über Schuldbetreibung und Konkurs (SchKG) gleichstellen. Der Arrest wird vom zuständigen Betreibungsamt vollzogen. Die Einsprache gegen den Arrestbefehl nach Artikel 278 SchKG ist nicht zulässig.
+Die Kantone können Sicherstellungsverfügungen der zuständigen kantonalen Steuerbehörden den Arrestbefehlen nach Artikel 274 des Bundesgesetzes vom 11. April 1889[^259] über Schuldbetreibung und Konkurs (SchKG) gleichstellen. Der Arrest wird vom zuständigen Betreibungsamt vollzogen. Die Einsprache gegen den Arrestbefehl nach Artikel 278 SchKG ist nicht zulässig.
 
-###### Art. 78a[^258] Kapitalversicherungen mit Einmalprämie
+###### Art. 78a[^260] Kapitalversicherungen mit Einmalprämie
 
 Artikel 7 Absatz 1<sup>ter</sup> ist auf Kapitalversicherungen mit Einmalprämie anwendbar, die nach dem 31. Dezember 1998 abgeschlossen wurden.
 
-###### Art. 78b[^259]
+###### Art. 78b[^261]
 
-###### Art. 78c[^260] Übergangsbestimmungen zur Änderung vom 8. Oktober 2004
+###### Art. 78c[^262] Übergangsbestimmungen zur Änderung vom 8. Oktober 2004
 
-<sup>1</sup> Bussen nach Artikel 57 Absatz 3[^261] sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden.
+<sup>1</sup> Bussen nach Artikel 57 Absatz 3[^263] sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden.
 
 <sup>2</sup> Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht.
 
-###### Art. 78d[^262] Übergangsbestimmung zur Änderung vom 20. März 2008
+###### Art. 78d[^264] Übergangsbestimmung zur Änderung vom 20. März 2008
 
 Auf Erbgänge, die vor Inkrafttreten der Änderung vom 20. März 2008 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht anwendbar.
 
-###### Art. 78e[^263] Übergangsbestimmung zur Änderung vom 28. September 2012
+###### Art. 78e[^265] Übergangsbestimmung zur Änderung vom 28. September 2012
 
-Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom 28. September 2012 des Bundesgesetzes vom 14. Dezember 1990[^264] über die direkte Bundessteuer nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin Artikel 6 des bisherigen Rechts.
+Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom 28. September 2012 des Bundesgesetzes vom 14. Dezember 1990[^266] über die direkte Bundessteuer nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin Artikel 6 des bisherigen Rechts.
 
-###### Art. 78f[^265] Übergangsbestimmung zur Änderung vom 26. September 2014
+###### Art. 78f[^267] Übergangsbestimmung zur Änderung vom 26. September 2014
 
 Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der Änderung vom 26. September 2014 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 
-###### Art. 78g[^266] Übergangsbestimmungen zur Änderung vom 28. September 2018
+###### Art. 78g[^268] Übergangsbestimmungen zur Änderung vom 28. September 2018
 
-<sup>1</sup> Wurden juristische Personen nach Artikel 28 Absätze 2–4[^267] bisherigen Rechts besteuert, so werden die bei Ende dieser Besteuerung bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Falle ihrer Realisation innert den nächsten fünf Jahren gesondert besteuert.
+<sup>1</sup> Wurden juristische Personen nach Artikel 28 Absätze 2–4[^269] bisherigen Rechts besteuert, so werden die bei Ende dieser Besteuerung bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Falle ihrer Realisation innert den nächsten fünf Jahren gesondert besteuert.
 
 <sup>2</sup> Die Höhe der von der juristischen Person geltend gemachten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts wird von der Veranlagungsbehörde mittels Verfügung festgesetzt.
 
-<sup>3</sup> Abschreibungen auf stillen Reserven einschliesslich des selbstgeschaffenen Mehrwerts, die bei Ende der Besteuerung nach Artikel 28 Absätze 2–4 bisherigen Rechts aufgedeckt wurden, werden in die Berechnung der Entlastungsbegrenzung nach Artikel 25*b* einbezogen.[^268]
+<sup>3</sup> Abschreibungen auf stillen Reserven einschliesslich des selbstgeschaffenen Mehrwerts, die bei Ende der Besteuerung nach Artikel 28 Absätze 2–4 bisherigen Rechts aufgedeckt wurden, werden in die Berechnung der Entlastungsbegrenzung nach Artikel 25*b* einbezogen.[^270]
 
 ## 4. Kapitel: Referendum und Inkrafttreten
 
@@ -1431,7 +1439,7 @@ Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1993[^269]
+Datum des Inkrafttretens: 1. Januar 1993[^271]
 
 [^1]: Fassung gemäss Ziff. I 3 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^2]: SR 101
@@ -1613,92 +1621,94 @@ Datum des Inkrafttretens: 1. Januar 1993[^269]
 [^178]: Fassung gemäss Ziff. I 2 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
 [^179]: Fassung gemäss Ziff. I 2 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
 [^180]: Fassung gemäss Ziff. I 2 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
-[^181]: Eingefügt durch Anhang Ziff. 6 des BG vom 23. Juni 2006 (Neue AHV-Versicherten-nummer) (AS 2007 5259; BBl 2006 501). Aufgehoben durch Anhang Ziff. 20 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^182]: Eingefügt durch Ziff. VI 4 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^183]: Fassung gemäss Anhang Ziff. 8 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^184]: SR 220
-[^185]: Fassung gemäss Ziff. I 3 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-[^186]: Eingefügt durch Ziff. I 3 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-[^187]: Fassung gemäss Anhang Ziff. II 7 des Kollektivanlagengesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
-[^188]: Eingefügt durch Ziff. I 2 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
-[^189]: Fassung gemäss Ziff. I 2 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
-[^190]: Eingefügt durch Ziff. I 2 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
+[^181]: Eingefügt durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2024 (AS 2021 673; BBl 2020 4705).
+[^182]: Eingefügt durch Anhang Ziff. 6 des BG vom 23. Juni 2006 (Neue AHV-Versicherten-nummer) (AS 2007 5259; BBl 2006 501). Aufgehoben durch Anhang Ziff. 20 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^183]: Eingefügt durch Ziff. VI 4 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^184]: Fassung gemäss Anhang Ziff. 8 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^185]: SR 220
+[^186]: Fassung gemäss Ziff. I 3 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
+[^187]: Eingefügt durch Ziff. I 3 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
+[^188]: Fassung gemäss Anhang Ziff. II 7 des Kollektivanlagengesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
+[^189]: Eingefügt durch Ziff. I 2 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen, in Kraft seit 1. Jan. 2013 (AS 2011 3259; BBl 2005 575).
+[^190]: Fassung gemäss Ziff. I 2 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
 [^191]: Eingefügt durch Ziff. I 2 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
 [^192]: Eingefügt durch Ziff. I 2 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
-[^193]: Fassung gemäss Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-[^194]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
-[^195]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-[^196]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^197]: Fassung gemäss Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-[^198]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
+[^193]: Eingefügt durch Ziff. I 2 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
+[^194]: Fassung gemäss Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
+[^195]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
+[^196]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
+[^197]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+[^198]: Fassung gemäss Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
 [^199]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
 [^200]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-[^201]: Fassung gemäss Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-[^202]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-[^203]: Aufgehoben durch Ziff. I 2 des BG vom 8. Okt. 2004 über die Aufhebung der Haftung der Erben für Steuerbussen, mit Wirkung seit 1. März 2005 (AS 2005 1051; BBl 2004 1437 1451). Siehe auch Art. 78c hiernach.
-[^204]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
-[^205]: Eingefügt durch Art. 3 Ziff. 8 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abk. zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-[^206]: SR 173.110
-[^207]: Fassung gemäss Anhang Ziff. 58 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^208]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
-[^209]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453, 2009 5683; BBl 2006 8795).
-[^210]: SR 221.301
-[^211]: Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
+[^201]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
+[^202]: Fassung gemäss Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
+[^203]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
+[^204]: Aufgehoben durch Ziff. I 2 des BG vom 8. Okt. 2004 über die Aufhebung der Haftung der Erben für Steuerbussen, mit Wirkung seit 1. März 2005 (AS 2005 1051; BBl 2004 1437 1451). Siehe auch Art. 78c hiernach.
+[^205]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
+[^206]: Eingefügt durch Art. 3 Ziff. 8 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abk. zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
+[^207]: SR 173.110
+[^208]: Fassung gemäss Anhang Ziff. 58 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^209]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern, in Kraft seit 1. Jan. 2008 (AS 2007 2973; BBl 2006 4021 4039).
+[^210]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453, 2009 5683; BBl 2006 8795).
+[^211]: SR 221.301
 [^212]: Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-[^213]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453, 2009 5683; BBl 2006 8795).
+[^213]: Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
 [^214]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453, 2009 5683; BBl 2006 8795).
-[^215]: SR 311.0
-[^216]: Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-[^217]: Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205 1069; BBl 2001 4202).
-[^218]: Aufgehoben durch Ziff. I 2 des BG vom 22. März 2013 über die formelle Bereinigung der zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, mit Wirkung seit 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
-[^219]: Fassung gemäss Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^220]: Fassung gemäss Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^221]: Eingefügt durch Ziff. I 2 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^222]: Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998 (AS 1999 2374; BBl 1999 4). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^223]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis (AS 2001 1050; BBl 2000 3898). Aufgehoben durch Ziff. I 2 des BG vom 25. Sept. 2009 über die steuerliche Entlastung von Familien mit Kindern, mit Wirkung seit 1. Jan. 2011 (AS 2010 455; BBl 2009 4729).
-[^224]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis (AS 2001 1050; BBl 2000 3898). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^225]: Eingefügt durch Anhang Ziff. 8 des Fusionsgesetzes vom 3. Okt. 2003 (AS 2004 2617; BBl 2000 4337). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^226]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2006 über dringende Anpassungen bei der Unternehmensbesteuerung (AS 2006 4883; BBl 2005 4733). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^227]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern (AS 2007 2973; BBl 2006 4021 4039). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^228]: Eingefügt durch Ziff. II 3 des Unternehmenssteuerreformgesetzes II vom 23. März 2007 (AS 2008 2893; BBl 2005 4733). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^229]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige (AS 2008 4453, 2009 5683; BBl 2006 8795). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^230]: Eingefügt durch Ziff. I 2 des BG vom 3. Okt. 2008 über die steuerliche Behandlung von Instandstellungskosten bei Liegenschaften (AS 2009 1515; BBl 2007 7993 8009). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^231]: Eingefügt durch Ziff. I 2 des BG vom 12. Juni 2009 über die steuerliche Abzugsfähigkeit von Zuwendungen an politische Parteien (AS 2010 449; BBl 2008 7463 7485). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^232]: Eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2009 über die steuerliche Entlastung von Familien mit Kindern (AS 2010 455; BBl 2009 4729). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^233]: Eingefügt durch Ziff. I 2 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen (AS 2011 3259; BBl 2005 575). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^234]: Eingefügt durch Ziff. I 2 des BG vom 27. Juni 2011 über die Steuerbefreiung des Feuerwehrsoldes (AS 2012 489; BBl 2010 2855). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^235]: Eingefügt durch Anhang Ziff. 6 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht) (AS 2012 6679; BBl 2008 1589). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^236]: Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Vereinfachungen bei der Besteuerung von Lotteriegewinnen (AS 2012 5977; BBl 2011 6517 6543). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^237]: Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012 (AS 2013 779; BBl 2011 6021). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^238]: Eingefügt durch Ziff. I 2 des BG vom 27. Sept. 2013 über die steuerliche Behandlung der berufsorientierten Aus- und Weiterbildungskosten (AS 2014 1105; BBl 2011 2607). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^239]: Eingefügt durch Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB) (AS 2015 779; BBl 2012 2869). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^240]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2015 über die Gewinnbesteuerung von juristischen Personen mit ideellen Zwecken, in Kraft seit 1. Jan. 2016 (AS 2015 2947; BBl 2014 5369).
-[^241]: SR 642.11
-[^242]: Eingefügt durch Anhang Ziff. II 4 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^243]: Eingefügt durch Ziff. I 2 des BG vom 16. Dez. 2016 (AS 2018 1813; BBl 2015 657). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^244]: Eingefügt durch Ziff. I des BG vom 17. März 2017 (AS 2017 5039; BBl 2016 5357). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^245]: Eingefügt durch Anhang Ziff. II 6 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^246]: SR 642.11
-[^247]: Eingefügt durch Ziff. I 3 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung (AS 2019 2395; BBl 2018 2527). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^248]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Berechnung des Beteiligungsabzugs bei systemrelevanten Banken (AS 2019 1207; BBl 2018 1263). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^249]: Eingefügt durch Ziff. I 2 des BG vom 19. Juni 2020 über die steuerliche Behandlung finanzieller Sanktionen (AS 2020 5121; BBl 2016 8503). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^250]: SR 173.110
-[^251]: Fassung gemäss Ziff. I 3 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-[^252]: Aufgehoben durch Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), mit Wirkung seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-[^253]: Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis, in Kraft seit 1. Jan. 2001 (AS 2001 1050; BBl 2000 3898).
-[^254]: Die Änderung kann unter AS 1991 1256 konsultiert werden.
-[^255]: [AS 1949 1671; 1956 759; 1959 303; 1964 253; 1968 563;1972 897 Art. 15 Ziff. 1; 1982 1676 Anhang Ziff. 5, 2184 Art 116; 1990 1882 Anhang Ziff. 9; 1991 362 Ziff. II, 414. AS 1993 3043 Anhang Ziff. 1]
-[^256]: Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-[^257]: SR 281.1
-[^258]: Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
-[^259]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis (AS 2001 1050; BBl 2000 3898). Aufgehoben durch Ziff. I 2 des BG vom 22. März 2013 über die formelle Bereinigung der zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, mit Wirkung seit 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
-[^260]: Eingefügt durch Ziff. I 2 des BG vom 8. Oktober 2004 über die Aufhebung der Haftung der Erben für Steuerbussen, in Kraft seit 1. März 2005 (AS 2005 1051; BBl 2004 1437 1451).
-[^261]: AS 1991 1256
-[^262]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
-[^263]: Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2014 (AS 2013 779; BBl 2011 6021).
-[^264]: SR 642.11
-[^265]: Eingefügt durch Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-[^266]: Eingefügt durch Ziff. I 3 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 9. Juli 2019 (AS 2019 2395; BBl 2018 2527).
-[^267]: AS 1991 1256, 1998 669
-[^268]: In Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
-[^269]: BRB vom 3. Juni 1991
+[^215]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453, 2009 5683; BBl 2006 8795).
+[^216]: SR 311.0
+[^217]: Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
+[^218]: Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205 1069; BBl 2001 4202).
+[^219]: Aufgehoben durch Ziff. I 2 des BG vom 22. März 2013 über die formelle Bereinigung der zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, mit Wirkung seit 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
+[^220]: Fassung gemäss Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2024 (AS 2021 673; BBl 2020 4705).
+[^221]: Fassung gemäss Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^222]: Fassung gemäss Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^223]: Eingefügt durch Ziff. I 2 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^224]: Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998 (AS 1999 2374; BBl 1999 4). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^225]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis (AS 2001 1050; BBl 2000 3898). Aufgehoben durch Ziff. I 2 des BG vom 25. Sept. 2009 über die steuerliche Entlastung von Familien mit Kindern, mit Wirkung seit 1. Jan. 2011 (AS 2010 455; BBl 2009 4729).
+[^226]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis (AS 2001 1050; BBl 2000 3898). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^227]: Eingefügt durch Anhang Ziff. 8 des Fusionsgesetzes vom 3. Okt. 2003 (AS 2004 2617; BBl 2000 4337). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^228]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2006 über dringende Anpassungen bei der Unternehmensbesteuerung (AS 2006 4883; BBl 2005 4733). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^229]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2006 über Änderungen des Nachsteuerverfahrens und des Strafverfahrens wegen Steuerhinterziehung auf dem Gebiet der direkten Steuern (AS 2007 2973; BBl 2006 4021 4039). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^230]: Eingefügt durch Ziff. II 3 des Unternehmenssteuerreformgesetzes II vom 23. März 2007 (AS 2008 2893; BBl 2005 4733). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^231]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige (AS 2008 4453, 2009 5683; BBl 2006 8795). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^232]: Eingefügt durch Ziff. I 2 des BG vom 3. Okt. 2008 über die steuerliche Behandlung von Instandstellungskosten bei Liegenschaften (AS 2009 1515; BBl 2007 7993 8009). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^233]: Eingefügt durch Ziff. I 2 des BG vom 12. Juni 2009 über die steuerliche Abzugsfähigkeit von Zuwendungen an politische Parteien (AS 2010 449; BBl 2008 7463 7485). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^234]: Eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2009 über die steuerliche Entlastung von Familien mit Kindern (AS 2010 455; BBl 2009 4729). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^235]: Eingefügt durch Ziff. I 2 des BG vom 17. Dez. 2010 über die Besteuerung von Mitarbeiterbeteiligungen (AS 2011 3259; BBl 2005 575). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^236]: Eingefügt durch Ziff. I 2 des BG vom 27. Juni 2011 über die Steuerbefreiung des Feuerwehrsoldes (AS 2012 489; BBl 2010 2855). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^237]: Eingefügt durch Anhang Ziff. 6 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht) (AS 2012 6679; BBl 2008 1589). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^238]: Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Vereinfachungen bei der Besteuerung von Lotteriegewinnen (AS 2012 5977; BBl 2011 6517 6543). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^239]: Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012 (AS 2013 779; BBl 2011 6021). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^240]: Eingefügt durch Ziff. I 2 des BG vom 27. Sept. 2013 über die steuerliche Behandlung der berufsorientierten Aus- und Weiterbildungskosten (AS 2014 1105; BBl 2011 2607). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^241]: Eingefügt durch Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB) (AS 2015 779; BBl 2012 2869). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^242]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2015 über die Gewinnbesteuerung von juristischen Personen mit ideellen Zwecken, in Kraft seit 1. Jan. 2016 (AS 2015 2947; BBl 2014 5369).
+[^243]: SR 642.11
+[^244]: Eingefügt durch Anhang Ziff. II 4 des Energiegesetzes vom 30. Sept. 2016 (AS 2017 6839; BBl 2013 7561). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^245]: Eingefügt durch Ziff. I 2 des BG vom 16. Dez. 2016 (AS 2018 1813; BBl 2015 657). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^246]: Eingefügt durch Ziff. I des BG vom 17. März 2017 (AS 2017 5039; BBl 2016 5357). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^247]: Eingefügt durch Anhang Ziff. II 6 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^248]: SR 642.11
+[^249]: Eingefügt durch Ziff. I 3 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung (AS 2019 2395; BBl 2018 2527). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^250]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Berechnung des Beteiligungsabzugs bei systemrelevanten Banken (AS 2019 1207; BBl 2018 1263). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^251]: Eingefügt durch Ziff. I 2 des BG vom 19. Juni 2020 über die steuerliche Behandlung finanzieller Sanktionen (AS 2020 5121; BBl 2016 8503). Aufgehoben durch Ziff. I 4 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^252]: SR 173.110
+[^253]: Fassung gemäss Ziff. I 3 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
+[^254]: Aufgehoben durch Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), mit Wirkung seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
+[^255]: Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis, in Kraft seit 1. Jan. 2001 (AS 2001 1050; BBl 2000 3898).
+[^256]: Die Änderung kann unter AS 1991 1256 konsultiert werden.
+[^257]: [AS 1949 1671; 1956 759; 1959 303; 1964 253; 1968 563;1972 897 Art. 15 Ziff. 1; 1982 1676 Anhang Ziff. 5, 2184 Art 116; 1990 1882 Anhang Ziff. 9; 1991 362 Ziff. II, 414. AS 1993 3043 Anhang Ziff. 1]
+[^258]: Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
+[^259]: SR 281.1
+[^260]: Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
+[^261]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis (AS 2001 1050; BBl 2000 3898). Aufgehoben durch Ziff. I 2 des BG vom 22. März 2013 über die formelle Bereinigung der zeitlichen Bemessung der direkten Steuern bei den natürlichen Personen, mit Wirkung seit 1. Jan. 2014 (AS 2013 2397; BBl 2011 3593).
+[^262]: Eingefügt durch Ziff. I 2 des BG vom 8. Oktober 2004 über die Aufhebung der Haftung der Erben für Steuerbussen, in Kraft seit 1. März 2005 (AS 2005 1051; BBl 2004 1437 1451).
+[^263]: AS 1991 1256
+[^264]: Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der Nach-besteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige, in Kraft seit 1. Jan. 2010 (AS 2008 4453; BBl 2006 8795).
+[^265]: Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2014 (AS 2013 779; BBl 2011 6021).
+[^266]: SR 642.11
+[^267]: Eingefügt durch Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
+[^268]: Eingefügt durch Ziff. I 3 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 9. Juli 2019 (AS 2019 2395; BBl 2018 2527).
+[^269]: AS 1991 1256, 1998 669
+[^270]: In Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+[^271]: BRB vom 3. Juni 1991

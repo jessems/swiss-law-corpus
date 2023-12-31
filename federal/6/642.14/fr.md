@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256"
 title: "Loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes (LHID)"
 short: "LHID"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20230101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur l’harmonisation des impôts directs des cantons et des 
 
 (LHID)
 
-du 14 décembre 1990 (Etat le 1<sup>er</sup> janvier 2023)
+du 14 décembre 1990 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -944,6 +944,14 @@ Est compétent pour la taxation ordinaire ultérieure:
 
 <sup>2</sup> Les cantons se prêtent gratuitement l’assistance administrative et l’entraide judiciaire pour le prélèvement de l’impôt à la source.
 
+###### Art. 38b[^181] Procédures électroniques
+
+<sup>1</sup> Les cantons prévoient la possibilité de recourir à des procédures électroniques. Dans ce cadre, ils assurent conformément au droit cantonal l’authenticité et l’intégrité des données transmises.
+
+<sup>2</sup> Lorsqu’un écrit dont la signature est prescrite par la loi est déposé par voie électronique, les cantons prévoient, en lieu et place de la signature, la possibilité d’une confirmation électronique des données par le contribuable.
+
+<sup>3</sup> Ils prévoient que l’autorité fiscale remet des documents au contribuable sous forme électronique avec l’accord de ce dernier.
+
 # Titre 5 Procédure
 
 ## Chapitre 1 Principes généraux et procédure de taxation
@@ -956,9 +964,9 @@ Est compétent pour la taxation ordinaire ultérieure:
 
 <sup>3</sup> Les autorités de la Confédération, des cantons, des districts, des cercles et des communes communiquent, sur demande, tous renseignements nécessaires à l’application de la législation fiscale aux autorités chargées de son exécution. Elles peuvent spontanément signaler à celles-ci les cas qui pourraient avoir fait l’objet d’une imposition incomplète.
 
-<sup>4</sup> …[^181]
+<sup>4</sup> …[^182]
 
-###### Art. 39a[^182] Traitement des données
+###### Art. 39a[^183] Traitement des données
 
 <sup>1</sup> L’Administration fédérale des contributions et les autorités citées à l’art. 39, al. 2, échangent les données qui peuvent être utiles à l’accomplissement de leurs tâches. Les autorités citées à l’art. 39, al. 3, communiquent aux autorités fiscales les données qui peuvent être importantes pour l’exécution de la présente loi.
 
@@ -1000,9 +1008,9 @@ Est obligatoire la communication de toutes les données qui peuvent servir à la
 Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration:
 
 - a. les comptes annuels signés (bilan, compte de résultats) concernant la période fiscale, ou
-- b.[^183] en cas de tenue d’une comptabilité simplifiée en vertu de l’art. 957, al. 2, CO[^184]: un relevé des recettes et des dépenses, de l’état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale.[^185]
+- b.[^184] en cas de tenue d’une comptabilité simplifiée en vertu de l’art. 957, al. 2, CO[^185]: un relevé des recettes et des dépenses, de l’état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale.[^186]
 
-<sup>4</sup> Le mode de tenue et de conservation des documents visés à l’al. 3 est régi par les art. 957 à 958*f* CO.[^186]
+<sup>4</sup> Le mode de tenue et de conservation des documents visés à l’al. 3 est régi par les art. 957 à 958*f* CO.[^187]
 
 ###### Art. 43 Attestations de tiers
 
@@ -1021,8 +1029,8 @@ Pour chaque période fiscale, une attestation doit être remise aux autorités f
 - a. les personnes morales, sur les prestations versées aux membres de l’administration et d’autres organes; les fondations, en outre, sur les prestations fournies à leurs bénéficiaires;
 - b. les institutions de la prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations fournies à leurs preneurs de prévoyance ou bénéficiaires;
 - c. les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l’importance pour la taxation de leurs associés, notamment sur les parts de ces derniers au revenu et à la fortune de la société;
-- d.[^187] les placements collectifs qui possèdent des immeubles en propriété directe, sur les éléments déterminants pour l’imposition de ces immeubles.
-- e.[^188] les employeurs, sur les avantages appréciables en argent dérivant de participations de collaborateur proprement dites ainsi que sur l’attribution et l’exercice d’options de collaborateur.
+- d.[^188] les placements collectifs qui possèdent des immeubles en propriété directe, sur les éléments déterminants pour l’imposition de ces immeubles.
+- e.[^189] les employeurs, sur les avantages appréciables en argent dérivant de participations de collaborateur proprement dites ainsi que sur l’attribution et l’exercice d’options de collaborateur.
 
 ###### Art. 46 Taxation
 
@@ -1057,17 +1065,17 @@ Pour chaque période fiscale, une attestation doit être remise aux autorités f
 Le contribuable peut, jusqu’au 31 mars de l’année fiscale qui suit l’échéance de la prestation, exiger que l’autorité de taxation rende une décision relative à l’existence et l’étendue de l’assujettissement:
 
 - a. s’il conteste l’impôt à la source indiqué sur l’attestation mentionnée à l’art. 37, ou
-- b. si l’employeur ne lui a pas remis l’attestation mentionnée à l’art. 37.[^189]
+- b. si l’employeur ne lui a pas remis l’attestation mentionnée à l’art. 37.[^190]
 
-<sup>2bis</sup> Le débiteur de la prestation imposable peut, jusqu’au 31 mars de l’année fiscale qui suit l’échéance de la prestation, exiger que l’autorité de taxation rende une décision relative à l’existence et l’étendue de l’assujettissement.[^190]
+<sup>2bis</sup> Le débiteur de la prestation imposable peut, jusqu’au 31 mars de l’année fiscale qui suit l’échéance de la prestation, exiger que l’autorité de taxation rende une décision relative à l’existence et l’étendue de l’assujettissement.[^191]
 
-<sup>2ter</sup> Il est tenu d’opérer la retenue jusqu’à l’entrée en force de la décision.[^191]
+<sup>2ter</sup> Il est tenu d’opérer la retenue jusqu’à l’entrée en force de la décision.[^192]
 
 <sup>3</sup> Lorsque le débiteur des prestations imposables a opéré une retenue insuffisante ou n’en a effectué aucune, l’autorité de taxation l’oblige à s’acquitter de l’impôt qui n’a pas été retenu. Le droit du débiteur de se retourner contre le contribuable est réservé.
 
 <sup>4</sup> Si le débiteur a opéré une retenue d’impôt trop élevée, il doit restituer la différence au contribuable.
 
-<sup>5</sup> Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n’en a effectué aucune et que l’autorité de taxation n’est pas en mesure de recouvrer ultérieurement cet impôt auprès du débiteur, elle peut obliger le contribuable à acquitter l’impôt à la source dû.[^192]
+<sup>5</sup> Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n’en a effectué aucune et que l’autorité de taxation n’est pas en mesure de recouvrer ultérieurement cet impôt auprès du débiteur, elle peut obliger le contribuable à acquitter l’impôt à la source dû.[^193]
 
 ## Chapitre 2 Procédure de recours
 
@@ -1101,7 +1109,7 @@ Une décision ou un prononcé entré en force peut être révisé en faveur du c
 
 Les erreurs de calcul et de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d’office, être corrigées dans les cinq ans qui suivent la notification par l’autorité qui les a commises.
 
-###### Art. 53 Rappel d’impôt ordinaire[^193]
+###### Art. 53 Rappel d’impôt ordinaire[^194]
 
 <sup>1</sup> Lorsque des moyens de preuve ou des faits jusque là inconnus de l’autorité fiscale permettent d’établir qu’une taxation n’a pas été effectuée alors qu’elle aurait dû l’être, qu’une taxation entrée en force est incomplète ou qu’une taxation non effectuée ou incomplète est due à un crime ou à un délit commis contre l’autorité fiscale, cette dernière procède au rappel de l’impôt qui n’a pas été perçu, y compris les intérêts. Un rappel d’impôt est exclu lorsqu’il n’y a que sous-évaluation des éléments imposables.
 
@@ -1109,9 +1117,9 @@ Les erreurs de calcul et de transcription figurant dans une décision ou un pron
 
 <sup>3</sup> Le droit de procéder au rappel de l’impôt s’éteint quinze ans après la fin de la période fiscale à laquelle il se rapporte.
 
-<sup>4</sup> Si, au moment de l’ouverture de la procédure en rappel d’impôt, aucune procédure pénale pour soustraction d’impôt n’est ouverte ni pendante ni ne peut être exclue d’emblée, le contribuable sera avisé qu’une procédure pénale pour soustraction d’impôt pourra ultérieurement être ouverte contre lui.[^194]
+<sup>4</sup> Si, au moment de l’ouverture de la procédure en rappel d’impôt, aucune procédure pénale pour soustraction d’impôt n’est ouverte ni pendante ni ne peut être exclue d’emblée, le contribuable sera avisé qu’une procédure pénale pour soustraction d’impôt pourra ultérieurement être ouverte contre lui.[^195]
 
-###### Art. 53a[^195] Rappel d’impôt simplifié pour les héritiers
+###### Art. 53a[^196] Rappel d’impôt simplifié pour les héritiers
 
 <sup>1</sup>
 
@@ -1137,7 +1145,7 @@ Chacun des héritiers a droit, indépendamment des autres, au rappel d’impôt 
 
 <sup>3</sup> Les faits revêtant de l’importance pour la taxation sont établis et mentionnés dans l’inventaire.
 
-# Titre 6 Dispositions pénales[^196]
+# Titre 6 Dispositions pénales[^197]
 
 ## Chapitre 1 Violation des obligations de procédure et soustraction d’impôt
 
@@ -1151,7 +1159,7 @@ Celui qui, malgré sommation, aura manqué intentionnellement ou par négligence
 
 - [tab] celui qui, tenu de percevoir un impôt à la source ne l’aura pas retenu ou n’aura pas retenu un montant suffisant, intentionnellement ou par négligence,
 - [tab] celui qui, intentionnellement ou par négligence, aura obtenu une restitution illégale ou une remise injustifiée d’impôt,
-- [tab] sera puni d’une amende proportionnée à sa faute, allant du tiers au triple de l’impôt soustrait; en règle générale, l’amende sera égale au montant simple de l’impôt soustrait.[^197]
+- [tab] sera puni d’une amende proportionnée à sa faute, allant du tiers au triple de l’impôt soustrait; en règle générale, l’amende sera égale au montant simple de l’impôt soustrait.[^198]
 
 <sup>1bis</sup>
 
@@ -1159,28 +1167,28 @@ Lorsque le contribuable dénonce spontanément et pour la première fois une sou
 
 - a. qu’aucune autorité fiscale n’en ait connaissance;
 - b. qu’il collabore sans réserve avec l’administration pour déterminer les éléments de la fortune et du revenu soustraits;
-- c. qu’il s’efforce d’acquitter le rappel d’impôt dû.[^198]
+- c. qu’il s’efforce d’acquitter le rappel d’impôt dû.[^199]
 
-<sup>1ter</sup> Pour toute dénonciation spontanée ultérieure, l’amende est réduite au cinquième de l’impôt soustrait si les conditions prévues à l’al. 1<sup>bis</sup> sont remplies.[^199]
+<sup>1ter</sup> Pour toute dénonciation spontanée ultérieure, l’amende est réduite au cinquième de l’impôt soustrait si les conditions prévues à l’al. 1<sup>bis</sup> sont remplies.[^200]
 
 <sup>2</sup> Celui qui aura tenté de se soustraire à l’impôt sera puni d’une amende correspondant aux deux tiers de celle qui lui aurait été infligée en cas d’infraction consommée.
 
 <sup>3</sup> Celui qui aura incité à une soustraction d’impôt, y aura prêté son assistance, l’aura commise intentionnellement en qualité de représentant du contribuable ou y aura participé sera puni d’une amende fixée indépendamment de la peine encourue par le contribuable. L’amende se montera à 10 000 francs au plus; dans les cas graves et en cas de récidive, elle sera de 50 000 francs au plus. En outre, l’autorité fiscale pourra exiger de lui le paiement solidaire de l’impôt soustrait.
 
-<sup>3bis</sup> Lorsqu’une personne visée à l’al. 3 se dénonce spontanément et pour la première fois et que les conditions prévues à l’al. 1<sup>bis</sup>, let. a et b, sont remplies, il est renoncé à la poursuite pénale et la responsabilité solidaire est supprimée.[^200]
+<sup>3bis</sup> Lorsqu’une personne visée à l’al. 3 se dénonce spontanément et pour la première fois et que les conditions prévues à l’al. 1<sup>bis</sup>, let. a et b, sont remplies, il est renoncé à la poursuite pénale et la responsabilité solidaire est supprimée.[^201]
 
 <sup>4</sup> Celui qui aura dissimulé ou distrait des biens successoraux dont il était tenu d’annoncer l’existence dans la procédure d’inventaire, dans le dessein de les soustraire à l’inventaire,
 
 celui qui aura incité à un tel acte, y aura prêté son assistance ou l’aura favorisé,
 
-sera puni d’une amende de 10 000 francs au plus, fixée indépendamment de la peine encourue par le contribuable; dans les cas graves ou en cas de récidive, l’amende sera de 50 000 francs au plus. La tentative de dissimuler ou de distraire des biens successoraux est également punissable. Une peine plus légère que celle encourue en cas d’infraction consommée peut être prononcée.[^201]
+sera puni d’une amende de 10 000 francs au plus, fixée indépendamment de la peine encourue par le contribuable; dans les cas graves ou en cas de récidive, l’amende sera de 50 000 francs au plus. La tentative de dissimuler ou de distraire des biens successoraux est également punissable. Une peine plus légère que celle encourue en cas d’infraction consommée peut être prononcée.[^202]
 
 <sup>5</sup>
 
 Lorsque une personne au sens de l’al. 4 se dénonce spontanément et pour la première fois, il est renoncé à la poursuite pénale pour dissimulation ou distraction de biens successoraux dans la procédure d’inventaire et pour les autres infractions commises dans le cadre de la procédure d’inventaire (dénonciation spontanée non punissable), à condition:
 
 - a. qu’aucune autorité fiscale n’ait connaissance de l’infraction;
-- b. que la personne concernée collabore sans réserve avec l’administration pour corriger l’inventaire.[^202]
+- b. que la personne concernée collabore sans réserve avec l’administration pour corriger l’inventaire.[^203]
 
 ###### Art. 57 Cas particuliers
 
@@ -1188,25 +1196,25 @@ Lorsque une personne au sens de l’al. 4 se dénonce spontanément et pour la p
 
 <sup>2</sup> L’art. 56, al. 3, est applicable par analogie à la personne morale qui aura incité, prêté son assistance ou participé, dans l’exercice de son activité, à la soustraction commise par un tiers.
 
-<sup>3</sup> …[^203]
+<sup>3</sup> …[^204]
 
-<sup>4</sup> Le contribuable marié qui vit en ménage commun avec son conjoint ne répond que de la soustraction des éléments imposables qui lui sont propres. L’art. 56, al. 3, est réservé. Le seul fait de contresigner la déclaration d’impôts commune n’est pas constitutif d’une infraction au sens de l’art. 56, al. 3.[^204]
+<sup>4</sup> Le contribuable marié qui vit en ménage commun avec son conjoint ne répond que de la soustraction des éléments imposables qui lui sont propres. L’art. 56, al. 3, est réservé. Le seul fait de contresigner la déclaration d’impôts commune n’est pas constitutif d’une infraction au sens de l’art. 56, al. 3.[^205]
 
-###### Art. 57<sup>bis</sup>[^205] Procédure
+###### Art. 57<sup>bis</sup>[^206] Procédure
 
-<sup>1</sup> L’instruction terminée, l’autorité cantonale compétente rend une décision, qui est notifiée par écrit à l’intéressé.[^206]
+<sup>1</sup> L’instruction terminée, l’autorité cantonale compétente rend une décision, qui est notifiée par écrit à l’intéressé.[^207]
 
-<sup>2</sup> Les décisions des autorités fiscales dans les cas de soustraction fiscale peuvent être attaquées devant des autorités ou des juridictions administratives. Les décisions cantonales de dernière instance peuvent faire l’objet d’un recours en matière de droit public devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^207]. La voie pénale est exclue.[^208]
+<sup>2</sup> Les décisions des autorités fiscales dans les cas de soustraction fiscale peuvent être attaquées devant des autorités ou des juridictions administratives. Les décisions cantonales de dernière instance peuvent faire l’objet d’un recours en matière de droit public devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^208]. La voie pénale est exclue.[^209]
 
 <sup>3</sup> Les dispositions relatives aux principes généraux, à la procédure de taxation et à la procédure de recours sont applicables par analogie.
 
-###### Art. 57a[^209] Ouverture d’une procédure pénale pour soustraction d’impôt
+###### Art. 57a[^210] Ouverture d’une procédure pénale pour soustraction d’impôt
 
 <sup>1</sup> L’ouverture d’une procédure pénale pour soustraction d’impôt est communiquée par écrit à la personne concernée. Celle-ci est invitée à s’exprimer sur les griefs retenus à son encontre et informée de son droit de refuser de déposer et de collaborer.
 
 <sup>2</sup> Les moyens de preuve rassemblés dans le cadre de la procédure en rappel d’impôt ne peuvent être utilisés dans la procédure pénale pour soustraction d’impôt que s’ils n’ont été rassemblés ni sous la menace d’une taxation d’office (art. 46, al. 3) avec inversion du fardeau de la preuve au sens de l’art. 48, al. 2, ni sous la menace d’une amende en cas de violation d’une obligation de procédure.
 
-###### Art. 57b[^210] Dénonciation spontanée d’une personne morale
+###### Art. 57b[^211] Dénonciation spontanée d’une personne morale
 
 <sup>1</sup>
 
@@ -1221,7 +1229,7 @@ Lorsqu’une personne morale assujettie à l’impôt dénonce spontanément et 
 La dénonciation spontanée non punissable peut également être déposée:
 
 - a. après une modification de la raison sociale ou un déplacement du siège à l’intérieur du territoire suisse;
-- b. après une transformation au sens des art. 53 à 68 de la loi du 3 octobre 2003 sur la fusion (LFus)[^211], par la nouvelle personne morale, en ce qui concerne les soustractions d’impôt commises avant la transformation;
+- b. après une transformation au sens des art. 53 à 68 de la loi du 3 octobre 2003 sur la fusion (LFus)[^212], par la nouvelle personne morale, en ce qui concerne les soustractions d’impôt commises avant la transformation;
 - c. après une absorption (art. 3, al. 1, let. a, LFus) ou une scission (art. 29, let. b, LFus), par la personne morale qui subsiste, en ce qui concerne les soustractions d’impôt commises avant l’absorption ou la scission.
 
 <sup>3</sup> La dénonciation spontanée non punissable doit être déposée par les organes ou les représentants de la personne morale. La responsabilité solidaire de ces organes ou de ces représentants est supprimée et il est renoncé à la poursuite pénale.
@@ -1232,7 +1240,7 @@ La dénonciation spontanée non punissable peut également être déposée:
 
 <sup>6</sup> Lorsqu’une personne morale cesse d’être assujettie à l’impôt en Suisse, elle ne peut plus déposer de dénonciation spontanée.
 
-###### Art. 58[^212] Prescription de la poursuite pénale
+###### Art. 58[^213] Prescription de la poursuite pénale
 
 <sup>1</sup> La poursuite de la violation d’obligations de procédure se prescrit par trois ans et celle de la tentative de soustraction par six ans, à compter de la clôture définitive de la procédure au cours de laquelle la violation d’obligations de procédure ou la tentative de soustraction a été commise.
 
@@ -1249,17 +1257,17 @@ La poursuite de la soustraction d’impôt consommée se prescrit par dix ans:
 
 ###### Art. 59 Fraude fiscale
 
-<sup>1</sup> Celui qui, dans le but de commettre une soustraction d’impôt, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu ou qui, tenu de percevoir l’impôt à la source détourne à son profit ou à celui d’un tiers les montants perçus, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Une peine avec sursis peut être assortie d’une amende de 10 000 francs au plus.[^213]
+<sup>1</sup> Celui qui, dans le but de commettre une soustraction d’impôt, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu ou qui, tenu de percevoir l’impôt à la source détourne à son profit ou à celui d’un tiers les montants perçus, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Une peine avec sursis peut être assortie d’une amende de 10 000 francs au plus.[^214]
 
 <sup>2</sup> La répression de la soustraction d’impôt est réservée.
 
-<sup>2bis</sup> En cas de dénonciation spontanée d’une soustraction d’impôt au sens des art. 56, al. 1<sup>bis</sup>, ou 57*b*, al. 1, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de soustraire des impôts. Cette disposition s’applique également aux cas visés aux art. 56, al. 3<sup>bis</sup>, et 57*b*, al. 3 et 4.[^214]
+<sup>2bis</sup> En cas de dénonciation spontanée d’une soustraction d’impôt au sens des art. 56, al. 1<sup>bis</sup>, ou 57*b*, al. 1, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de soustraire des impôts. Cette disposition s’applique également aux cas visés aux art. 56, al. 3<sup>bis</sup>, et 57*b*, al. 3 et 4.[^215]
 
-<sup>2ter</sup> En cas de dénonciation spontanée non punissable d’un détournement de l’impôt à la source, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de détourner des impôts à la source. Cette disposition s’applique également aux cas visés aux art. 56, al. 3<sup>bis</sup>, et 57*b*, al. 3 et 4.[^215]
+<sup>2ter</sup> En cas de dénonciation spontanée non punissable d’un détournement de l’impôt à la source, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de détourner des impôts à la source. Cette disposition s’applique également aux cas visés aux art. 56, al. 3<sup>bis</sup>, et 57*b*, al. 3 et 4.[^216]
 
-<sup>3</sup> Les dispositions générales du code pénal[^216] sont applicables, sous réserve des prescriptions légales contraires.
+<sup>3</sup> Les dispositions générales du code pénal[^217] sont applicables, sous réserve des prescriptions légales contraires.
 
-###### Art. 60[^217] Prescription de la poursuite pénale
+###### Art. 60[^218] Prescription de la poursuite pénale
 
 <sup>1</sup> La poursuite pénale des délits fiscaux se prescrit par quinze ans à compter du jour où le délinquant a commis sa dernière infraction.
 
@@ -1267,11 +1275,11 @@ La poursuite de la soustraction d’impôt consommée se prescrit par dix ans:
 
 ###### Art. 61 Procédure et exécution
 
-Sauf disposition contraire du droit fédéral, la procédure pénale et l’exécution de la peine sont régies par la législation cantonale. Les décisions de la dernière instance cantonale peuvent faire l’objet d’un recours en matière pénale devant le Tribunal fédéral.[^218]
+Sauf disposition contraire du droit fédéral, la procédure pénale et l’exécution de la peine sont régies par la législation cantonale. Les décisions de la dernière instance cantonale peuvent faire l’objet d’un recours en matière pénale devant le Tribunal fédéral.[^219]
 
 # Titre 7 …
 
-###### Art. 62 à 70[^219]
+###### Art. 62 à 70[^220]
 
 # Titre 8 Dispositions finales
 
@@ -1283,101 +1291,101 @@ Sauf disposition contraire du droit fédéral, la procédure pénale et l’exé
 
 <sup>2</sup> Les cantons communiquent aux autorités fédérales compétentes tous les renseignements utiles à l’exécution de la présente loi et leur procurent les documents nécessaires.
 
-<sup>3</sup> Les déclarations d’impôt et leurs annexes sont établies sur des formules uniformes dans toute la Suisse.
+<sup>3</sup> Les déclarations d’impôt et leurs annexes sont établies dans des formats de données uniformes dans toute la Suisse. Le Conseil fédéral définit les formats de données à utiliser en collaboration avec les cantons.[^221]
 
 ###### Art. 72 Adaptation des législations cantonales
 
-<sup>1</sup> Les cantons adaptent leur législation aux dispositions de la présente loi pour la date de leur entrée en vigueur. Lorsqu’elle fixe la date d’entrée en vigueur, la Confédération tient compte des cantons; elle leur accorde en règle générale un délai d’au moins deux ans pour adapter leur législation.[^220]
+<sup>1</sup> Les cantons adaptent leur législation aux dispositions de la présente loi pour la date de leur entrée en vigueur. Lorsqu’elle fixe la date d’entrée en vigueur, la Confédération tient compte des cantons; elle leur accorde en règle générale un délai d’au moins deux ans pour adapter leur législation.[^222]
 
-<sup>2</sup> Une fois entrées en vigueur, les dispositions de la présente loi sont d’application directe si le droit fiscal cantonal s’en écarte.[^221]
+<sup>2</sup> Une fois entrées en vigueur, les dispositions de la présente loi sont d’application directe si le droit fiscal cantonal s’en écarte.[^223]
 
 <sup>3</sup> Le gouvernement cantonal édicte les dispositions provisoires nécessaires.
 
-###### Art. 72a[^222]
+###### Art. 72a[^224]
 
-###### Art. 72b[^223]
+###### Art. 72b[^225]
 
-###### Art. 72c[^224]
+###### Art. 72c[^226]
 
-###### Art. 72d[^225]
+###### Art. 72d[^227]
 
-###### Art. 72e[^226]
+###### Art. 72e[^228]
 
-###### Art. 72f[^227]
+###### Art. 72f[^229]
 
-###### Art. 72g[^228]
+###### Art. 72g[^230]
 
-###### Art. 72h[^229]
+###### Art. 72h[^231]
 
-###### Art. 72i[^230]
+###### Art. 72i[^232]
 
-###### Art. 72j[^231]
+###### Art. 72j[^233]
 
-###### Art. 72k[^232]
+###### Art. 72k[^234]
 
-###### Art. 72l[^233]
+###### Art. 72l[^235]
 
-###### Art. 72m[^234]
+###### Art. 72m[^236]
 
-###### Art. 72n[^235]
+###### Art. 72n[^237]
 
-###### Art. 72o[^236]
+###### Art. 72o[^238]
 
-###### Art. 72p[^237]
+###### Art. 72p[^239]
 
-###### Art. 72q[^238]
+###### Art. 72q[^240]
 
-###### Art. 72r[^239]
+###### Art. 72r[^241]
 
-###### Art. 72s[^240]
+###### Art. 72s[^242]
 
-###### Art. 72t[^241] Adaptation des législations cantonales à la modification du 20 mars 2015
+###### Art. 72t[^243] Adaptation des législations cantonales à la modification du 20 mars 2015
 
 <sup>1</sup> Les cantons adaptent leur législation à l’art. 26*a* dans les deux ans qui suivent l’entrée en vigueur de la modification du 20 mars 2015.
 
-<sup>2</sup> À l’expiration de ce délai, l’art. 26*a* est directement applicable si le droit fiscal cantonal s’en écarte. Est applicable le montant fixé à l’art. 66*a* de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^242].
+<sup>2</sup> À l’expiration de ce délai, l’art. 26*a* est directement applicable si le droit fiscal cantonal s’en écarte. Est applicable le montant fixé à l’art. 66*a* de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^244].
 
-###### Art. 72u[^243]
+###### Art. 72u[^245]
 
-###### Art. 72v[^244]
+###### Art. 72v[^246]
 
-###### Art. 72w[^245]
+###### Art. 72w[^247]
 
-###### Art. 72x[^246] Adaptation des législations cantonales à la modification du 29 septembre 2017
+###### Art. 72x[^248] Adaptation des législations cantonales à la modification du 29 septembre 2017
 
 <sup>1</sup> Les cantons adaptent leur législation aux art. 7, al. 4, let l à m, et 9, al. 2, let. n, pour la date de l’entrée en vigueur de la modification du 29 septembre 2017.
 
-<sup>2</sup> À compter de cette date, les art. 7, al. 4, let. l à m, et 9, al. 2, let. n, sont directement applicables si le droit fiscal cantonal s’en écarte. Sont applicables les montants fixés à l’art. 24, let. i<sup>bis</sup> et j, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^247].
+<sup>2</sup> À compter de cette date, les art. 7, al. 4, let. l à m, et 9, al. 2, let. n, sont directement applicables si le droit fiscal cantonal s’en écarte. Sont applicables les montants fixés à l’art. 24, let. i<sup>bis</sup> et j, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^249].
 
-###### Art. 72y[^248]
+###### Art. 72y[^250]
 
-###### Art. 72z[^249]
+###### Art. 72z[^251]
 
-###### Art. 72z<sup>bis</sup> [^250]
+###### Art. 72z<sup>bis</sup> [^252]
 
 ###### Art. 73 Recours
 
-<sup>1</sup> Les décisions cantonales de dernière instance portant sur une matière réglée dans les titres 2 à 5 et 6, chap. 1, ou sur la remise de l’impôt cantonal ou communal sur le revenu et sur le bénéfice peuvent faire l’objet d’un recours en matière de droit public devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^251].[^252]
+<sup>1</sup> Les décisions cantonales de dernière instance portant sur une matière réglée dans les titres 2 à 5 et 6, chap. 1, ou sur la remise de l’impôt cantonal ou communal sur le revenu et sur le bénéfice peuvent faire l’objet d’un recours en matière de droit public devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^253].[^254]
 
 <sup>2</sup> Le contribuable, l’administration fiscale cantonale et l’Administration fédérale des contributions ont le droit de recourir.
 
-<sup>3</sup> …[^253]
+<sup>3</sup> …[^255]
 
 ## Chapitre 2 Exécution et modification du droit en vigueur
 
 ###### Art. 74 Application de la loi
 
-Le Conseil fédéral édicte les dispositions nécessaires à l’application de la présente loi. Il règle notamment les problèmes qui se posent dans les rapports intercantonaux, en particulier dans les relations entre les cantons appliquant une réglementation différente en ce qui concerne le calcul dans le temps.[^254]
+Le Conseil fédéral édicte les dispositions nécessaires à l’application de la présente loi. Il règle notamment les problèmes qui se posent dans les rapports intercantonaux, en particulier dans les relations entre les cantons appliquant une réglementation différente en ce qui concerne le calcul dans le temps.[^256]
 
 ###### Art. 75 Modification de la loi sur l’AVS
 
-…[^255]
+…[^257]
 
 ## Chapitre 3 Dispositions transitoires
 
 ###### Art. 76 Prestations de l’assurance militaire
 
-L’art. 47, al. 2, de la loi fédérale du 20 septembre 1949 sur l’assurance militaire[^256] ne s’applique pas aux rentes et aux prestations en capital qui ont commencé à courir ou sont devenues exigibles après l’entrée en vigueur de la présente loi.
+L’art. 47, al. 2, de la loi fédérale du 20 septembre 1949 sur l’assurance militaire[^258] ne s’applique pas aux rentes et aux prestations en capital qui ont commencé à courir ou sont devenues exigibles après l’entrée en vigueur de la présente loi.
 
 ###### Art. 77 Impôt sur le bénéfice
 
@@ -1385,41 +1393,41 @@ L’art. 47, al. 2, de la loi fédérale du 20 septembre 1949 sur l’assurance 
 
 <sup>2</sup> Si dans les cas visés par l’al. 1, l’exercice commercial s’étend à la fois sur les années civiles n–1 et n, l’impôt correspondant à l’exercice écoulé en n–1 est calculé selon l’ancien droit et déduit de l’impôt calculé selon le nouveau droit, correspondant à la même période; la différence éventuelle n’est pas restituée.
 
-###### Art. 78[^257] Séquestre
+###### Art. 78[^259] Séquestre
 
-Les cantons peuvent disposer que les décisions de sûretés des autorités fiscales cantonales compétentes sont assimilées à des ordonnances de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et faillite (LP)[^258]. Le séquestre est opéré par l’office des poursuite compétent. L’opposition à l’ordonnance du séquestre prévue à l’art. 278 LP est irrecevable.
+Les cantons peuvent disposer que les décisions de sûretés des autorités fiscales cantonales compétentes sont assimilées à des ordonnances de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et faillite (LP)[^260]. Le séquestre est opéré par l’office des poursuite compétent. L’opposition à l’ordonnance du séquestre prévue à l’art. 278 LP est irrecevable.
 
-###### Art. 78a[^259] Assurances de capitaux acquittée au moyen d’une prime unique
+###### Art. 78a[^261] Assurances de capitaux acquittée au moyen d’une prime unique
 
 L’art. 7, al. 1<sup>ter</sup>, s’applique aux assurances de capitaux acquittées au moyen d’une prime unique et conclues après le 31 décembre 1998.
 
-###### Art. 78b[^260]
+###### Art. 78b[^262]
 
-###### Art. 78c[^261] Dispositions transitoires de la modification du 8 octobre 2004
+###### Art. 78c[^263] Dispositions transitoires de la modification du 8 octobre 2004
 
-<sup>1</sup> Les amendes au sens de l’art. 57, al. 3[^262], ne sont plus exécutoires et les autorités fiscales ne sont plus habilitées à réclamer de telles amendes à titre de compensation.
+<sup>1</sup> Les amendes au sens de l’art. 57, al. 3[^264], ne sont plus exécutoires et les autorités fiscales ne sont plus habilitées à réclamer de telles amendes à titre de compensation.
 
 <sup>2</sup> Les personnes concernées peuvent exiger que les inscriptions relatives à ces amendes soient radiées du registre des poursuites.
 
-###### Art. 78d[^263] Disposition transitoire de la modification du 20 mars 2008
+###### Art. 78d[^265] Disposition transitoire de la modification du 20 mars 2008
 
 Les dispositions sur le rappel d’impôt de l’ancien droit s’appliquent aux successions ouvertes avant l’entrée en vigueur de la modification du 20 mars 2008.
 
-###### Art. 78e[^264] Disposition transitoire relative à la modification du 28 septembre 2012
+###### Art. 78e[^266] Disposition transitoire relative à la modification du 28 septembre 2012
 
-Pour les personnes physiques qui sont imposées d’après la dépense au moment de l’entrée en vigueur de la modification du 28 septembre 2012 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^265], l’art. 6 est encore applicable pendant cinq ans.
+Pour les personnes physiques qui sont imposées d’après la dépense au moment de l’entrée en vigueur de la modification du 28 septembre 2012 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^267], l’art. 6 est encore applicable pendant cinq ans.
 
-###### Art. 78f[^266] Disposition transitoire relative à la modification du 26 septembre 2014
+###### Art. 78f[^268] Disposition transitoire relative à la modification du 26 septembre 2014
 
 Le nouveau droit s’applique au jugement des infractions commises au cours de périodes fiscales précédant l’entrée en vigueur de la modification du 26 septembre 2014 s’il est plus favorable que le droit en vigueur au cours de ces périodes fiscales.
 
-###### Art. 78g[^267] Dispositions transitoires concernant la modification du 28 septembre 2018
+###### Art. 78g[^269] Dispositions transitoires concernant la modification du 28 septembre 2018
 
-<sup>1</sup> Si des personnes morales ont été imposées sur la base de l’art. 28, al. 2 à 4[^268], de l’ancien droit, les réserves latentes existant à la fin de cette imposition, y compris la plus-value créée par le contribuable lui-même, doivent, lors de leur réalisation, être imposées séparément dans les cinq ans qui suivent, dans la mesure où elles n’ont pas été imposables jusqu’alors.
+<sup>1</sup> Si des personnes morales ont été imposées sur la base de l’art. 28, al. 2 à 4[^270], de l’ancien droit, les réserves latentes existant à la fin de cette imposition, y compris la plus-value créée par le contribuable lui-même, doivent, lors de leur réalisation, être imposées séparément dans les cinq ans qui suivent, dans la mesure où elles n’ont pas été imposables jusqu’alors.
 
 <sup>2</sup> Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-value qu’il a créée lui-même, est fixé par une décision de l’autorité de taxation.
 
-<sup>3</sup> Les amortissements de réserves latentes, y compris de la plus-value créée par le contribuable lui-même, qui ont été déclarées à la fin de l’imposition fondée sur l’art. 28, al. 2 à 4, de l’ancien droit sont pris en compte dans le calcul de la limitation de la réduction fiscale visée à l’art. 25*b*.[^269]
+<sup>3</sup> Les amortissements de réserves latentes, y compris de la plus-value créée par le contribuable lui-même, qui ont été déclarées à la fin de l’imposition fondée sur l’art. 28, al. 2 à 4, de l’ancien droit sont pris en compte dans le calcul de la limitation de la réduction fiscale visée à l’art. 25*b*.[^271]
 
 ## Chapitre 4 Référendum et entrée en vigueur
 
@@ -1429,7 +1437,7 @@ Le nouveau droit s’applique au jugement des infractions commises au cours de p
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1993[^270]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1993[^272]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
@@ -1611,93 +1619,95 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1993[^270]
 [^178]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
 [^179]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
 [^180]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
-[^181]: Introduit par l’annexe ch. 6 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS) (RO 2007 5259; FF 2006 515). Abrogé par l’annexe ch. 20 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^182]: Introduit par le ch. VI 4 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
-[^183]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^184]: RS 220
-[^185]: Nouvelle teneur selon le ch. I 3 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
-[^186]: Introduit par le ch. I 3 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
-[^187]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 23 juin 2006 sur les placements collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
-[^188]: Introduite par le ch. I 2 de la LF du 17 déc. 2010 sur l’imposition des participations de collaborateurs, en vigueur depuis le 1er janv. 2013 (RO 2011 3259; FF 2005 519).
-[^189]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
-[^190]: Introduit par le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
+[^181]: Introduit par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2024 (RO 2021 673; FF 2020 4579).
+[^182]: Introduit par l’annexe ch. 6 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS) (RO 2007 5259; FF 2006 515). Abrogé par l’annexe ch. 20 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^183]: Introduit par le ch. VI 4 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
+[^184]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^185]: RS 220
+[^186]: Nouvelle teneur selon le ch. I 3 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
+[^187]: Introduit par le ch. I 3 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
+[^188]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 23 juin 2006 sur les placements collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
+[^189]: Introduite par le ch. I 2 de la LF du 17 déc. 2010 sur l’imposition des participations de collaborateurs, en vigueur depuis le 1er janv. 2013 (RO 2011 3259; FF 2005 519).
+[^190]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
 [^191]: Introduit par le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
 [^192]: Introduit par le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
-[^193]: Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
-[^194]: Introduit par le ch. I 2 de la LF du 20 déc. 2006 portant modification de la procédure de rappel d’impôt et de la procédure pénale pour soustraction d’impôt en matière d’imposition directe, en vigueur depuis le 1er janv. 2008 (RO 2007 2973; FF 2006 3843 3861).
-[^195]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
-[^196]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^197]: Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
-[^198]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
+[^193]: Introduit par le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
+[^194]: Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
+[^195]: Introduit par le ch. I 2 de la LF du 20 déc. 2006 portant modification de la procédure de rappel d’impôt et de la procédure pénale pour soustraction d’impôt en matière d’imposition directe, en vigueur depuis le 1er janv. 2008 (RO 2007 2973; FF 2006 3843 3861).
+[^196]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
+[^197]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+[^198]: Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
 [^199]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
 [^200]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
-[^201]: Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
-[^202]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
-[^203]: Abrogé par le ch. I 2 de la LF du 8 oct. 2004 sur la suppression de la responsabilité des héritiers pour les amendes fiscales, avec effet au 1er mars 2005 (RO 2005 1051; FF 2004 1315 1329). Voir aussi l’art. 78c, ci-après.
-[^204]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2006 portant modification de la procédure de rappel d’impôt et de la procédure pénale pour soustraction d’impôt en matière d’imposition directe, en vigueur depuis le 1er janv. 2008 (RO 2007 2973; FF 2006 3843 3861).
-[^205]: Introduit par l’art. 3 ch. 8 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er mars 2008 (RO 2008 447; FF 2004 5593).
-[^206]: Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
-[^207]: RS 173.110
-[^208]: Nouvelle teneur selon l’annexe ch. 58 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^209]: Introduit par le ch. I 2 de la LF du 20 déc. 2006 portant modification de la procédure de rappel d’impôt et de la procédure pénale pour soustraction d’impôt en matière d’imposition directe, en vigueur depuis le 1er janv. 2008 (RO 2007 2973; FF 2006 3843 3861).
-[^210]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453, 2009 5683; FF 2006 8347).
-[^211]: RS 221.301
-[^212]: Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
+[^201]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
+[^202]: Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
+[^203]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
+[^204]: Abrogé par le ch. I 2 de la LF du 8 oct. 2004 sur la suppression de la responsabilité des héritiers pour les amendes fiscales, avec effet au 1er mars 2005 (RO 2005 1051; FF 2004 1315 1329). Voir aussi l’art. 78c, ci-après.
+[^205]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2006 portant modification de la procédure de rappel d’impôt et de la procédure pénale pour soustraction d’impôt en matière d’imposition directe, en vigueur depuis le 1er janv. 2008 (RO 2007 2973; FF 2006 3843 3861).
+[^206]: Introduit par l’art. 3 ch. 8 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er mars 2008 (RO 2008 447; FF 2004 5593).
+[^207]: Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
+[^208]: RS 173.110
+[^209]: Nouvelle teneur selon l’annexe ch. 58 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^210]: Introduit par le ch. I 2 de la LF du 20 déc. 2006 portant modification de la procédure de rappel d’impôt et de la procédure pénale pour soustraction d’impôt en matière d’imposition directe, en vigueur depuis le 1er janv. 2008 (RO 2007 2973; FF 2006 3843 3861).
+[^211]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453, 2009 5683; FF 2006 8347).
+[^212]: RS 221.301
 [^213]: Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
-[^214]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453, 2009 5683; FF 2006 8347).
+[^214]: Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
 [^215]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453, 2009 5683; FF 2006 8347).
-[^216]: RS 311.0
-[^217]: Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
-[^218]: Nouvelle teneur de la phrase selon l’annexe ch. 13 de la LF du 17 juin 2005 sur le TF, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^219]: Abrogés par le ch. I 2 de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, avec effet au 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
-[^220]: Nouvelle teneur selon le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^221]: Nouvelle teneur selon le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^222]: Introduit par le ch. I 2 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés (RO 1998 669; FF 1997 II 1058). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^223]: Introduit par le ch. I 6 de la LF du 19 mars 1999 sur le programme de stabilisation 1998 (RO 1999 2374; FF 1999 3). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^224]: Introduit par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux (RO 2001 1050; FF 2000 3587). Abrogé par le ch. I 2 de la LF du 25 sept. 2009 sur les allégements fiscaux en faveur des familles avec enfants, avec effet au 1er janv. 2011 (RO 2010 455; FF 2009 4237).
-[^225]: Introduit par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux (RO 2001 1050; FF 2000 3587). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^226]: Introduit par l’annexe ch. 8 de la LF du 3 oct. 2003 sur la fusion (RO 2004 2617; FF 2000 3995). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^227]: Introduit par le ch. I 2 de la LF du 23 juin 2006 sur des modification urgentes de l’imposition des entreprises (RO 2006 4883; FF 2005 4469). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^228]: Introduit par le ch. I 2 de la LF du 20 déc. 2006 portant modification de la procédure de rappel d’impôt et de la procédure pénale pour soustraction d’impôt en matière d’imposition directe (RO 2007 2973; FF 2006 3843 3861). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^229]: Introduit par le ch. II 3 de la LF du 23 mars 2007 sur la réforme de l’imposition des entreprises II, en vigueur depuis le 1er janv. 2009 (RO 2008 2893; FF 2005 4469). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^230]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable (RO 2008 4453, 2009 5683; FF 2006 8347). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^231]: Introduit par le ch. I 2 de la LF du 3 oct. 2008 sur le traitement fiscal des frais de remise en état des immeubles (RO 2009 1515; FF 2007 7501 7517). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^232]: Introduit par le ch. I 2 de la LF du 12 juin 2009 sur la déductibilité des versements en faveur de partis politiques (RO 2010 449; FF 2008 6823 6845). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^233]: Introduit par le ch. I 2 de la LF du 25 sept. 2009 sur les allégements fiscaux en faveur des familles avec enfants (RO 2010 455; FF 2009 4237). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^234]: Introduit par le ch. I 2 de la LF du 17 déc. 2010 sur l’imposition des participations de collaborateurs (RO 2011 3259; FF 2005 519). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^235]: Introduit par le ch. I 2 de la LF du 17 juin 2011 (RO 2012 489; FF 2010 2595). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^236]: Introduit par l’annexe ch. 6 de la LF du 23 déc. 2012 (RO 2012 6679; FF 2008 1407). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^237]: Introduite par le ch. I 2 de la LF du 15 juin 2012 sur les simplifications de l’imposition des gains faits dans les loteries (RO 2012 5977; FF 2011 6035 6059). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^238]: Introduit par le ch. I 2 de la LF du 28 sept. 2012 (RO 2013 779; FF 2011 5605). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^239]: Introduit par le ch. I 2 de la LF du 27 sept. 2013 sur l’imposition des frais de formation et de perfectionnement à des fins professionnelles (RO 2014 1105; FF 2011 2429). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^240]: Introduit par le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP) (RO 2015 779; FF 2012 2649). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^241]: Introduit par le ch. I 2 de la LF du 20 mars 2015 sur l’exonération des personnes morales poursuivant des buts idéaux, en vigueur depuis le 1er janv. 2016 (RO 2015 2947; FF 2014 5219).
-[^242]: RS 642.11
-[^243]: Introduit par l’annexe ch. II 4 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^244]: Introduit par le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative (RO 2018 1813; FF 2015 625). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^245]: Introduit par le ch. I de la LF du 17 mars 2017 (RO 2017 5039; FF 2016 5155). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^246]: Introduit par l’annexe ch. II 6 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-[^247]: RS 642.11
-[^248]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS (RO 2019 2395; FF 2018 2565). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^249]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur le calcul de la réduction pour participation pour les banques d’importance systémique (RO 2019 1207; FF 2018 1215). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^250]: Introduit par le ch. I 2 de la LF du 19 juin 2020 sur le traitement fiscal des sanctions financières (RO 2020 5121; FF 2016 8253). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
-[^251]: RS 173.110
-[^252]: Nouvelle teneur selon le ch. I 3 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
-[^253]: Abrogé le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), avec effet au 1er janv. 2017 (RO 2015 779; FF 2012 2649).
-[^254]: Phrase introduite par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
-[^255]: La mod. peut être consultée au RO 1991 1256.
-[^256]: [RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1972 909 art. 15 ch. 1, 1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 app. ch. 9,1991 362 ch. II 414. RO 1993 3043annexe ch. 1]
-[^257]: Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
-[^258]: RS 281.1
-[^259]: Introduit par le ch. I 6 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374; FF 1999 3).
-[^260]: Introduit par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux (RO 2001 1050; FF 2000 3587). Abrogé par le ch. I 2 de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, avec effet au 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
-[^261]: Introduit par le ch. I 2 de la LF du 8 oct. 2004 sur la suppression de la responsabilité des héritiers pour les amendes fiscales, en vigueur depuis le 1er mars 2005 (RO 2005 1051; FF 2004 1315 1329).
-[^262]: RO 1991 1256
-[^263]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
-[^264]: Introduit par le ch. I 2 de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 779; FF 2011 5605).
-[^265]: RS 642.11
-[^266]: Introduit par le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
-[^267]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 9 juil. 2019 (RO 2019 2395; FF 2018 2565).
-[^268]: RO 1991 1256, 1998 669
-[^269]: En vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
-[^270]: ACF du 3 juin 1991
+[^216]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453, 2009 5683; FF 2006 8347).
+[^217]: RS 311.0
+[^218]: Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
+[^219]: Nouvelle teneur de la phrase selon l’annexe ch. 13 de la LF du 17 juin 2005 sur le TF, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^220]: Abrogés par le ch. I 2 de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, avec effet au 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
+[^221]: Nouvelle teneur selon le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2024 (RO 2021 673; FF 2020 4579).
+[^222]: Nouvelle teneur selon le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^223]: Nouvelle teneur selon le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^224]: Introduit par le ch. I 2 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés (RO 1998 669; FF 1997 II 1058). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^225]: Introduit par le ch. I 6 de la LF du 19 mars 1999 sur le programme de stabilisation 1998 (RO 1999 2374; FF 1999 3). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^226]: Introduit par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux (RO 2001 1050; FF 2000 3587). Abrogé par le ch. I 2 de la LF du 25 sept. 2009 sur les allégements fiscaux en faveur des familles avec enfants, avec effet au 1er janv. 2011 (RO 2010 455; FF 2009 4237).
+[^227]: Introduit par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux (RO 2001 1050; FF 2000 3587). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^228]: Introduit par l’annexe ch. 8 de la LF du 3 oct. 2003 sur la fusion (RO 2004 2617; FF 2000 3995). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^229]: Introduit par le ch. I 2 de la LF du 23 juin 2006 sur des modification urgentes de l’imposition des entreprises (RO 2006 4883; FF 2005 4469). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^230]: Introduit par le ch. I 2 de la LF du 20 déc. 2006 portant modification de la procédure de rappel d’impôt et de la procédure pénale pour soustraction d’impôt en matière d’imposition directe (RO 2007 2973; FF 2006 3843 3861). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^231]: Introduit par le ch. II 3 de la LF du 23 mars 2007 sur la réforme de l’imposition des entreprises II, en vigueur depuis le 1er janv. 2009 (RO 2008 2893; FF 2005 4469). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^232]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable (RO 2008 4453, 2009 5683; FF 2006 8347). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^233]: Introduit par le ch. I 2 de la LF du 3 oct. 2008 sur le traitement fiscal des frais de remise en état des immeubles (RO 2009 1515; FF 2007 7501 7517). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^234]: Introduit par le ch. I 2 de la LF du 12 juin 2009 sur la déductibilité des versements en faveur de partis politiques (RO 2010 449; FF 2008 6823 6845). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^235]: Introduit par le ch. I 2 de la LF du 25 sept. 2009 sur les allégements fiscaux en faveur des familles avec enfants (RO 2010 455; FF 2009 4237). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^236]: Introduit par le ch. I 2 de la LF du 17 déc. 2010 sur l’imposition des participations de collaborateurs (RO 2011 3259; FF 2005 519). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^237]: Introduit par le ch. I 2 de la LF du 17 juin 2011 (RO 2012 489; FF 2010 2595). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^238]: Introduit par l’annexe ch. 6 de la LF du 23 déc. 2012 (RO 2012 6679; FF 2008 1407). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^239]: Introduite par le ch. I 2 de la LF du 15 juin 2012 sur les simplifications de l’imposition des gains faits dans les loteries (RO 2012 5977; FF 2011 6035 6059). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^240]: Introduit par le ch. I 2 de la LF du 28 sept. 2012 (RO 2013 779; FF 2011 5605). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^241]: Introduit par le ch. I 2 de la LF du 27 sept. 2013 sur l’imposition des frais de formation et de perfectionnement à des fins professionnelles (RO 2014 1105; FF 2011 2429). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^242]: Introduit par le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP) (RO 2015 779; FF 2012 2649). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^243]: Introduit par le ch. I 2 de la LF du 20 mars 2015 sur l’exonération des personnes morales poursuivant des buts idéaux, en vigueur depuis le 1er janv. 2016 (RO 2015 2947; FF 2014 5219).
+[^244]: RS 642.11
+[^245]: Introduit par l’annexe ch. II 4 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^246]: Introduit par le ch. I 2 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative (RO 2018 1813; FF 2015 625). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^247]: Introduit par le ch. I de la LF du 17 mars 2017 (RO 2017 5039; FF 2016 5155). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^248]: Introduit par l’annexe ch. II 6 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^249]: RS 642.11
+[^250]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS (RO 2019 2395; FF 2018 2565). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^251]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur le calcul de la réduction pour participation pour les banques d’importance systémique (RO 2019 1207; FF 2018 1215). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^252]: Introduit par le ch. I 2 de la LF du 19 juin 2020 sur le traitement fiscal des sanctions financières (RO 2020 5121; FF 2016 8253). Abrogé par le ch. I 4 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, avec effet au 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^253]: RS 173.110
+[^254]: Nouvelle teneur selon le ch. I 3 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
+[^255]: Abrogé le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), avec effet au 1er janv. 2017 (RO 2015 779; FF 2012 2649).
+[^256]: Phrase introduite par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
+[^257]: La mod. peut être consultée au RO 1991 1256.
+[^258]: [RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1972 909 art. 15 ch. 1, 1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 app. ch. 9,1991 362 ch. II 414. RO 1993 3043annexe ch. 1]
+[^259]: Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
+[^260]: RS 281.1
+[^261]: Introduit par le ch. I 6 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374; FF 1999 3).
+[^262]: Introduit par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux (RO 2001 1050; FF 2000 3587). Abrogé par le ch. I 2 de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, avec effet au 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
+[^263]: Introduit par le ch. I 2 de la LF du 8 oct. 2004 sur la suppression de la responsabilité des héritiers pour les amendes fiscales, en vigueur depuis le 1er mars 2005 (RO 2005 1051; FF 2004 1315 1329).
+[^264]: RO 1991 1256
+[^265]: Introduit par le ch. I 2 de la LF du 20 mars 2008 sur la simplification du rappel d’impôt en cas de succession et sur l’introduction de la dénonciation spontanée non punissable, en vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
+[^266]: Introduit par le ch. I 2 de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 779; FF 2011 5605).
+[^267]: RS 642.11
+[^268]: Introduit par le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
+[^269]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 9 juil. 2019 (RO 2019 2395; FF 2018 2565).
+[^270]: RO 1991 1256, 1998 669
+[^271]: En vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^272]: ACF du 3 juin 1991
