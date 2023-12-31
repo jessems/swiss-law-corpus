@@ -1,323 +1,244 @@
 ---
 jurisdiction: "VS"
 number: "726.1"
-title: "Gesetz betreffend den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
+title: "Gesetz über den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/726.1/versions/1558/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/726.1/versions/3248/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19123"
 format: "lexwork"
 ---
 
 726.1
 
-Gesetz<br>betreffend den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen
+Gesetz<br>über den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019
 
 (kGIVöB)
 
-vom 08.05.2003 (Stand 01.01.2012)
+vom 15.03.2023 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
-in Ausführung des GATT-Übereinkommens über das öffentliche Beschaffungswesen vom 15. April 1994;
+eingesehen die Artikel 31, 32, 38 Absatz 2, 42 und 54 der Kantonsverfassung;
 
-in Ausführung des bilateralen Abkommens der Schweiz mit der europäischen Union über das öffentliche Beschaffungswesen vom 21. Juni 1999;
-
-in Ausführung des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995;
-
-eingesehen die Artikel 31 Absatz 3 Buchstabe a, 42 Absatz 2, 54 und 58 der Kantonsverfassung;
+eingesehen Artikel 41 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 
 auf Antrag des Staatsrates,
 
 verordnet:
 
-# 1 Beitritt
+# 1 Beitritt und besondere Bestimmungen
 
-###### Art. 1 Beitritt
+###### Art. 1 Beitrittserklärung
 
-<sup>1</sup> Der Kanton Wallis tritt der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 (IVöB), welche am 15. März 2001 revidiert worden ist, bei.
+<sup>1</sup> Der Kanton Wallis tritt der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 (IVöB) bei.
 
-###### Art. 2 Ausführung
+###### Art. 2 Ausnahmen vom subjektiven Geltungsbereich
 
-<sup>1</sup> Der Staatsrat erlässt in einer Verordnung alle im Hinblick auf die Ausführung der IVöB notwendigen Vorschriften, insbesondere in folgenden Bereichen:
+<sup>1</sup> Der interkantonalen Vereinbarung nicht unterstellt sind:
 
-- a) Ausschreibung und Einladung;
-- b) Eignung der Anbieter;
-- c) Angebote;
-- d) Wettbewerb und parallele Studienaufträge;
-- e) Zuschlag des Auftrages und Vertragsabschluss;
-- f) Überwachung.
+- a) die Walliser Kantonalbank, und
+- b) die öffentlich-rechtlichen Vorsorgeeinrichtungen des Kantons und der Gemeinden für Beschaffungen, die ihr Finanzvermögen betreffen.
 
-# 2 Geltungsbereich
+###### Art. 3 Sprache der öffentlichen Ausschreibung und der Einladung
 
-###### Art. 3 Auftragsarten
+<sup>1</sup> Die öffentliche Ausschreibung der Beschaffungen, die in den Staatsvertragsbereich fallen, hat auf Deutsch und Französisch zu erfolgen.
 
-<sup>1</sup> Das vorliegende Gesetz findet auf alle Arten von öffentlichen Aufträgen Anwendung.
+<sup>2</sup> Die öffentliche Ausschreibung der Beschaffungen, die nicht in den Staatsvertragsbereich fallen, und die Einladung müssen mindestens in der Amtssprache am Ort der Leistungserbringung verfasst sein.
 
-###### Art. 4 Auftragswert
+###### Art. 4 Bestimmung des Wertes von Bauaufträgen, die nicht in den Staatsvertragsbereich fallen
 
-<sup>1</sup> Um zu bestimmen, ob der Schwellenwert erreicht wird, wird der Auftragswert getrennt nach Auftragsarten, nämlich Lieferungs-, Dienstleistungs- oder Bauaufträgen, berechnet.
+<sup>1</sup> Bei Bauaufträgen des Bauhaupt- und Baunebengewerbes, die nicht in den Staatsvertragsbereich fallen, entspricht der Auftragswert dem Wert der Gesamtheit der Leistungen, die im Baukostenplan (BKP) bis 3 Ziffern enthalten sind, mit Ausnahme der in der Verordnung festgelegten Fälle.
 
-<sup>2</sup> Der Begriff des Bauwerks ist für alle Auftragsarten im Staatsvertragsbereich anwendbar. Der Wert eines Bauauftrages wird durch den Gesamtwert der notwendigen Bauaufträge zur Realisierung des Bauwerks bestimmt.
+###### Art. 5 Einladungsverfahren
 
-<sup>3</sup> Für Aufträge im Staatsvertragsbereich können Bauaufträge, die einzeln den Wert von zwei Millionen Franken nicht überschreiten, und zusammengerechnet 20 Prozent des Wertes des gesamten Bauwerks nicht überschreiten, gemäss den anwendbaren kantonalen Bestimmungen im Beschaffungswesen (Bagatellklausel) vergeben werden.
+<sup>1</sup> Die Regeln des offenen Verfahrens finden sinngemäss auf das Einladungsverfahren Anwendung.
 
-<sup>4</sup> Für Aufträge, die nicht in den Staatsvertragsbereich fallen, findet der Begriff des Bauwerks keine Anwendung. Der Auftragswert ist definiert als Gesamtheit der Kosten, welche in einem Baukostenplan (BKP) bis drei Ziffern enthalten sind.
+<sup>2</sup> Die Einladung zur Einreichung eines Angebots enthält in analoger Weise die Angaben gemäss Artikel 35 IVöB.
 
-<sup>5</sup> Ein Auftrag darf nicht in der Absicht aufgeteilt werden, um die Vergabebestimmungen zu umgehen.
+###### Art. 6 Freihändiges Verfahren
 
-<sup>6</sup> Der Auftragswert umfasst alle Formen der Vergütung. Die Mehrwertsteuer wird nicht berücksichtigt.
+<sup>1</sup> Holt der Auftraggeber in einem freihändigen Verfahren gleichzeitig oder nacheinander Vergleichsangebote ein, sollte er sich nicht an mehr als drei Anbieter wenden.
 
-###### Art. 5 Besondere Berechnungsmethoden
+<sup>2</sup> Rabattrunden sind verboten.
 
-<sup>1</sup> Werden mehrere gleichartige Liefer- oder Dienstleistungsaufträge vergeben oder wird ein Liefer- oder Dienstleistungsauftrag in mehrere gleichartige Einzelaufträge (Lose) unterteilt, berechnet sich der Auftragswert wie folgt:
+###### Art. 7 Wettbewerb und parallele Studienaufträge
 
-- a) entweder der tatsächliche Gesamtwert der während der letzten zwölf Monate vergebenen wiederkehrenden Aufträge;
-- b) oder der geschätzte Wert von wiederkehrenden Aufträgen im Geschäftjahr oder in den zwölf Monaten, die dem Erstauftrag folgen.
+<sup>1</sup> Hinsichtlich des Baus, der Renovation oder des Umbaus eines Gebäudes oder einer Kunstbaute sowie im Bereich der Raum- oder Stadtplanung erstellt jeder in Artikel 4 Absatz 1 IVöB genannte Auftraggeber eine Vorstudie, sobald der Gesamtwert des Beschaffungsgegenstands 10 Millionen Franken übersteigt.
 
-<sup>2</sup> Enthält ein Auftrag die Option auf Folgeaufträge, so ist der Gesamtwert massgebend.
+<sup>2</sup> Diese Vorstudie soll zeigen, ob ein Wettbewerb oder parallele Studienaufträge organisiert werden müssen. Die Organisation der Vorstudie fällt in die alleinige Zuständigkeit des Auftraggebers. Die Beurteilung durch den Auftraggeber im Anschluss an die Vorstudie ist kein beschwerdefähiger Entscheid. Der Inhalt der Vorstudie wird in einer Verordnung festgelegt.
 
-<sup>3</sup> Für Liefer- und Dienstleistungsaufträge in der Form von Leasing, Miete oder Miete-Kauf sowie für Aufträge, die nicht ausdrücklich einen Gesamtwert vorsehen, wird der Auftragswert wie folgt berechnet:
+<sup>3</sup> Der Auftraggeber ist nicht verpflichtet, im Anschluss an die Vorstudie einen Wettbewerb oder parallele Studienaufträge zu organisieren, selbst wenn er für den genannten Bau, die Renovation oder den Umbau eines Gebäudes kantonale Subventionen erhält.
 
-- a) bei Verträgen mit bestimmter Dauer der geschätzte Gesamtwert für die Laufzeit des Vertrages, insofern diese bis zu zwölf Monate beträgt, oder der Gesamtwert einschliesslich des geschätzten Restwertes, wenn die Laufzeit länger als zwölf Monate dauert;
-- b) bei Verträgen mit unbestimmter Laufzeit, der für vier Jahre errechnete Wert.
+###### Art. 8 Teilnahmebedingungen
 
-###### Art. 6 Auftraggeber
+<sup>1</sup> Der Auftraggeber vergibt einen öffentlichen Auftrag nur an einen Anbieter, der belegt, dass er und die im Angebot bekannt gegebenen Subunternehmer die Teilnahmebedingungen einhalten.
 
-<sup>1</sup> Auftraggeber im Sinne dieses Gesetzes sind:
+<sup>2</sup> Mit der Angebotseinreichung müssen der Anbieter und die im Angebot bekannt gegebenen Subunternehmer mittels eines vom Kanton erstellten amtlichen Dokuments erklären, dass sie die Teilnahmebedingungen erfüllen. Der bürokratische Aufwand soll für den Anbieter so klein wie möglich gehalten werden.
 
-- a) der Kanton, seine öffentlichrechtlichen Anstalten und Regiebetriebe sowie die öffentlichrechtlichen Körperschaften, an denen er beteiligt ist;
-- b) die Gemeinden, die Burgergemeinden und die Gemeindeverbände;
-- c) die Organisationen und Unternehmen, gleich welcher Rechtsform, die in den Bereichen Gesundheit, Soziales, Wasser, Energie, Umwelt und Verkehr sowie Telekommunikation tätig sind und auf der durch die Dienststelle für Arbeitnehmerschutz und Dienstverhältnisse erstellten und durch den Staatsrat genehmigten Liste aufgeführt sind;
-- d) die Träger von kantonalen oder kommunalen Aufgaben, sofern sie keinen kommerziellen oder industriellen Zweck verfolgen;
-- e) die Verantwortlichen von Objekten und Leistungen, sofern die Gesamtkosten zu 50 Prozent und mehr durch die öffentliche Hand subventioniert werden.
+<sup>3</sup> Vor dem Zuschlag hat der Anbieter, der den Zuschlag voraussichtlich erhält, dem Auftraggeber für sich selbst und für die im Angebot bekannt gegebenen Subunternehmer sämtliche Bestätigungen, die für die Kontrolle der Einhaltung der Teilnahmebedingungen notwendig sind, zukommen zu lassen. Ein Anbieter, der nicht alle Teilnahmebedingungen erfüllt, ist vom Beschaffungsverfahren auszuschliessen.
 
-<sup>2</sup> Die Walliser Kantonalbank ist der IVöB nicht unterstellt.
+<sup>4</sup> Der Staatsrat kann auf dem Verordnungsweg Ausnahmen von der Verpflichtung zur Hinterlegung von Bestätigungen festlegen, insbesondere wenn die Einhaltung der Teilnahmebedingungen mit anderen Mitteln aufgezeigt werden kann oder wenn es kein Organ oder keine Behörde gibt, um diese Bestätigungen auszustellen. Falls kein Organ oder keine Behörde die Einhaltung einer Teilnahmebedingung bestätigen kann, haben der Anbieter und die im Angebot bekannt gegebenen Subunternehmer eine Selbstdeklaration einzureichen.
 
-###### Art. 7 Ständige Listen
+<sup>5</sup> Die Einhaltung der Gesamtarbeitsverträge wird von den eingesetzten paritätischen Berufskommissionen bestätigt. Diese können ihre Aufgaben an öffentliche oder private Organe delegieren.
 
-<sup>1</sup> Der Kanton erstellt und führt in Zusammenarbeit mit den Berufsverbänden ständige Listen qualifizierter Unternehmen und Leistungserbringer. Die Listen können berufsübergreifend sein, einen Bereich abdecken oder sich auf einen Beruf beschränken.
+<sup>6</sup> Für Dienstleistungs- und Lieferaufträge von geringer Bedeutung, die im freihändigen Verfahren gemäss Artikel 21 Absatz 1 IVöB vergeben werden, kann der Auftraggeber auf die Einreichung der Dokumente, die für die Kontrolle der Einhaltung der Teilnahmebedingungen notwendig sind, verzichten. Er kann für diese Beschaffungen auch auf die Einreichung des amtlichen Dokuments verzichten. Der Staatsrat definiert auf dem Verordnungsweg den Begriff der Beschaffungen von geringer Bedeutung.
 
-<sup>2</sup> Um in diese ständigen Listen eingetragen zu werden, muss der Leistungserbringer beziehungsweise die Person, welche das Unternehmen vertritt, die geforderten Berufsfähigkeiten erfüllen; im Übrigen muss das Unternehmen beweisen, dass es seine Verpflichtungen bezüglich der Bezahlung der Sozialabgaben und Sozialbeiträge nachgekommen ist und bestätigen, dass die Arbeitsbedingungen, welche in den Gesamtarbeits- oder Normalarbeitsverträgen am Arbeitsort oder am Geschäftssitz in der Schweiz geregelt sind, eingehalten werden.
+<sup>7</sup> Das Protokoll der Angebotsöffnung wird den Anbietern, den vom Staatsrat bezeichneten kantonalen Dienststellen sowie den zuständigen paritätischen Berufskommissionen und, auf Anfrage, den Berufsverbänden unmittelbar nach der Angebotsöffnung zugestellt.
 
-<sup>3</sup> Eine Verordnung des Staatsrates legt die Kriterien, das Einschreibeverfahren und die Überwachung der eingeschriebenen Anbieter auf diesen Listen fest.
+###### Art. 9 Einhaltung der Arbeitsbedingungen
 
-# 3 Verfahrensarten (siehe Anhang)
+<sup>1</sup> Die Anbieter und die im Angebot bekannt gegebenen Subunternehmer müssen belegen, dass sie die Gesamtheit der für verbindlich erklärten Bestimmungen der Gesamtarbeitsverträge, die normativen Bestimmungen der Gesamtarbeitsverträge oder die Bestimmungen der Normalarbeitsverträge einhalten, die für sie am Ort ihres Sitzes oder ihrer Niederlassung gelten. Fehlen solche, haben sie jene zu beachten, die am Ort der Leistungserbringung gelten.
 
-###### Art. 8 Grundsätze
+<sup>2</sup> Fehlen Bestimmungen gemäss Absatz 1, haben die Anbieter und die im Angebot bekannt gegebenen Subunternehmer die am Ausführungsort üblichen Löhne einzuhalten.
 
-<sup>1</sup> Der Auftraggeber kann immer ein Verfahren höherer Stufe wählen; er hat dann alle diesbezüglichen Bestimmungen und Bedingungen einzuhalten.
+<sup>3</sup> Der Auftraggeber achtet in jedem Fall darauf, dass das Angebot des Anbieters, der den Zuschlag voraussichtlich erhält, im Verhältnis zu den Lohnbedingungen am Ort der Leistungserbringung kein Lohndumping darstellt.
 
-<sup>2</sup> Die Aufträge des Bauhauptgewerbes, deren Auftragswert unter 300'000 Franken liegt, können freihändig vergeben werden. Ab 300'000 Franken bis 500'000 Franken können sie im Einladungsverfahren vergeben werden. Ab 500'000 Franken müssen sie im offenen oder selektiven Verfahren erteilt werden. \*
+<sup>4</sup> Artikel 2 Absatz 1 des Entsendegesetzes bleibt vorbehalten.
 
-<sup>3</sup> Die Aufträge des Baunebengewerbes, deren Auftragswert unter 150'000 Franken liegt, können freihändig vergeben werden. Ab 150'000 Franken bis 250'000 Franken können sie im Einladungsverfahren vergeben werden. Ab 250'000 Franken müssen sie im offenen oder selektiven Verfahren erteilt werden. \*
+###### Art. 10 Verzeichnisse gemäss Artikel 26 Absatz 2 IVöB
 
-<sup>4</sup> Die Dienstleistungsaufträge, deren Auftragswert unter 150'000 Franken liegt, können freihändig vergeben werden. Ab 150'000 Franken bis 250'000 Franken können sie im Einladungsverfahren vergeben werden. Ab 250'000 Franken müssen sie im offenen oder selektiven Verfahren erteilt werden. \*
+<sup>1</sup> Der Kanton kann in Zusammenarbeit mit den paritätischen Berufskommissionen und weiteren betroffenen Institutionen und Organisationen Verzeichnisse erstellen, die der Kontrolle der Einhaltung der Teilnahmebedingungen dienen. Diese Verzeichnisse können berufsübergreifend sein, eine Branche abdecken oder sich auf einen Beruf beschränken. Sie können auch nur die eine oder andere der Teilnahmebedingungen betreffen.
 
-<sup>5</sup> … \*
+<sup>2</sup> Mit einem Kontrollverfahren soll gewährleistet werden, dass die in diese Verzeichnisse aufgenommenen Unternehmen und Leistungserbringer die Teilnahmebedingungen einhalten.
 
-<sup>6</sup> Die Lieferaufträge, deren Auftragswert unter 100'000 Franken liegt, können freihändig vergeben werden. Ab 100'000 Franken bis 250'000 Franken können sie im Einladungsverfahren vergeben werden. Ab 250'000 Franken müssen sie im offenen oder selektiven Verfahren erteilt werden. \*
+<sup>3</sup> Diese Verzeichnisse gelten für alle Auftraggeber des Kantons.
 
-<sup>7</sup> Unter den Voraussetzungen des Artikels 13 können diese Aufträge ausnahmsweise im freihändigen Verfahren vergeben werden.
+<sup>4</sup> Der Staatsrat kann die Aufnahme in ein Verzeichnis gemäss Artikel 26 Absatz 2 IVöB für Aufträge, die im Einladungsverfahren oder im freihändigen Verfahren gemäss Artikel 21 Absatz 1 IVöB vergeben werden, zwingend vorschreiben, ausser für Dienstleistungs- und Lieferaufträge von geringer Bedeutung gemäss Artikel 8 Absatz 6 des vorliegenden Gesetzes.
 
-###### Art. 9 Offenes Verfahren
+###### Art. 11 Vergabe von Unteraufträgen
 
-<sup>1</sup> Der Auftraggeber schreibt den geplanten Auftrag öffentlich aus. Jeder Interessierte kann ein Angebot einreichen.
+<sup>1</sup> Der Auftraggeber kann in der öffentlichen Ausschreibung oder der Einladung die Vergabe von Unteraufträgen begrenzen oder ausschliessen.
 
-###### Art. 10 Selektives Verfahren
+<sup>2</sup> Beabsichtigt ein Anbieter, einen oder mehrere Subunternehmer beizuziehen, hat er bei der Angebotseinreichung die Art und den Umfang der Leistungen, die er an einen Subunternehmer weiterzugeben plant, sowie den Namen und den Sitz oder die Niederlassung aller Subunternehmer, die möglicherweise zur Realisierung der Leistungen beigezogen werden, bekannt zu geben.
 
-<sup>1</sup> Der Auftraggeber schreibt den geplanten Auftrag öffentlich aus. Das Verfahren beinhaltet zwei Etappen:
+<sup>3</sup> Erfüllt einer der im Angebot bekannt gegebenen Subunternehmer die Teilnahmebedingungen oder die vom Auftraggeber festgelegten Eignungskriterien nicht, wird der Anbieter vom öffentlichen Beschaffungsverfahren ausgeschlossen.
 
-- a) die Auswahl der zur Einreichung eines Angebots berücksichtigten Kandidaten;
-- b) die Beurteilung der Angebote.
+<sup>4</sup> Der Auftragnehmer muss dem Auftraggeber mitteilen, welcher oder welche der in seinem Angebot bekannt gegebenen Subunternehmer an der Leistungserbringung mitwirken. Die Mitteilung muss schriftlich erfolgen und bevor mit der Erbringung der an einen Subunternehmer weitergegebenen Leistungen begonnen wird.
 
-<sup>2</sup> Nach Erhalt des Teilnahmeantrags wählt der Auftraggeber unter den qualifizierten Anbietern jene aus, die zur Einreichung eines Angebots berücksichtigt werden.
+<sup>5</sup> Der Beizug von Sub-Subunternehmern ist verboten. Ausnahmsweise kann der Auftraggeber in der öffentlichen Ausschreibung oder der Einladung den Beizug eines Sub-Subunternehmers erlauben, sofern sich dies aus technischen oder organisatorischen Gründen rechtfertigen lässt, namentlich für Vergaben an General- oder Totalunternehmer. In diesem Falle ist nur eine zusätzliche Subunternehmerebene zulässig.
 
-<sup>3</sup> Die Anzahl der zur Angebotseinreichung berücksichtigten Anbieter kann beschränkt werden, wenn es die rationelle Durchführung des Vergabeverfahrens erfordert. Sie darf, wenn es genügend geeignete Anbieter gibt, nicht kleiner als drei sein.
+<sup>6</sup> Arbeiten, die von Subunternehmern ausgeführt werden, die bei der Angebotseinreichung nicht bekannt gegeben wurden, können gestützt auf Artikel 15a Absatz 2 Buchstabe d des kantonalen Ausführungsgesetzes zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit Gegenstand eines Einstellungsentscheids des Auftraggebers sein.
 
-###### Art. 11 Einladungsverfahren
+<sup>7</sup> Der Auftraggeber kann den Anteil des Beizugs von Subunternehmern als Zuschlagskriterium berücksichtigen.
 
-<sup>1</sup> Der Auftraggeber verlangt ohne Ausschreibung mindestens fünf Angebote von qualifizierten Unternehmen oder Leistungserbringer.
+###### Art. 12 Temporärarbeitskräfte
 
-###### Art. 12 Freihändige Verfahren
+<sup>1</sup> Der Auftraggeber kann den Beizug von Temporärarbeitskräften in der öffentlichen Ausschreibung begrenzen. Im Falle einer Begrenzung darf diese nicht weniger als 30 Prozent des gesamten für die Erbringung der Leistung eingesetzten Personalbestands des Anbieters respektive seiner allfälligen Subunternehmer ausmachen.
 
-<sup>1</sup> Der Auftraggeber verlangt ein Angebot direkt bei einem Unternehmen oder Leistungsanbieter.
+<sup>2</sup> Zum Zeitpunkt der Angebotseinreichung bestehende sogenannte "Payrolling-Anstellungen" sind von der Begrenzung der Temporärarbeitskräfte nicht betroffen.
 
-<sup>2</sup> Der Zuschlag kann nicht angefochten werden.
+<sup>3</sup> Hat der Auftraggeber den Beizug von Temporärarbeitskräften begrenzt, muss der Anbieter bei der Angebotseinreichung aufzeigen, dass er selbst und alle im Angebot bekannt gegebenen Subunternehmer in der Lage sein werden, diese Anforderung zu beachten. Im Falle der Nichtbeachtung dieser Anforderung ist der Anbieter auszuschliessen.
 
-###### Art. 13 Freihändige Verfahren in Ausnahmefällen
+<sup>4</sup> Der Auftraggeber gibt in den Ausschreibungsdokumenten die Konventionalstrafen, die dem Auftragnehmer im Falle der Nichtbeachtung voraussichtlich entstehen werden, bekannt.
 
-<sup>1</sup> Ein Auftrag kann direkt und ohne Ausschreibung vergeben werden, wenn eine der folgenden Bedingungen erfüllt ist:
+<sup>5</sup> Die Beachtung der in Absatz 1 festgelegten Anforderungen kann vom Auftraggeber oder von der kantonalen Beschäftigungsinspektion kontrolliert werden. Falls die kantonale Beschäftigungsinspektion einen Verstoss gegen die Anforderungen von Absatz 1 feststellt, bringt sie diese Feststellung dem Auftraggeber zur Kenntnis.
 
-- a) in einem offenen, selektiven oder Einladungsverfahren gehen keine Angebote ein oder kein Anbieter erfüllt die Eignungskriterien;
-- b) in einem offenen, selektiven oder Einladungsverfahren werden ausschliesslich Angebote eingereicht, die aufeinander abgestimmt sind oder die nicht den wesentlichen Anforderungen der Ausschreibung entsprechen;
-- c) aufgrund der technischen oder künstlerischen Besonderheiten des Auftrags oder aus Gründen des Schutzes geistigen Eigentums kommt nur ein Anbieter in Frage und es gibt keine angemessene Alternative;
-- d) aufgrund unvorhersehbarer Ereignisse wird die Beschaffung so dringlich, dass kein offenes oder selektives Verfahren durchgeführt werden kann;
-- e) aufgrund unvorhersehbarer Ereignisse zur Ausführung oder Abrundung eines zuvor im Wettbewerb vergebenen Bauauftrags werden zusätzliche Bauleistungen notwendig, deren Trennung vom ursprünglichen Auftrag aus technischen und wirtschaftlichen Gründen für den Auftraggeber mit erheblichen Schwierigkeiten verbunden wäre. Der Wert der zusätzlichen Bauleistung darf höchstens die Hälfte des Wertes des ursprünglichen Auftrags ausmachen;
-- f) Leistungen zur Ersetzung, Ergänzung oder Erweiterung bereits erbrachter Leistungen müssen dem ursprünglichen Anbieter vergeben werden, weil einzig dadurch die Austauschbarkeit mit schon vorhandenem Material oder Dienstleistungen gewährleistet ist;
-- g) der Auftraggeber beschafft Erstanfertigungen von Gütern (Prototypen) oder neuartige Dienstleistungen, die auf ihr Ersuchen im Rahmen eines Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrags hergestellt oder entwickelt werden;
-- h) der Auftraggeber vergibt einen neuen gleichartigen Bauauftrag, der sich auf einen Grundauftrag bezieht, der im offenen oder selektiven Verfahren vergeben wurde. In der Ausschreibung für das Grundprojekt muss er darauf hingewiesen haben, dass für solche Bauleistungen das freihändige Vergabeverfahren angewendet werden kann;
-- i) der Auftraggeber beschafft Güter an der Warenbörse;
-- j) der Auftraggeber kann Güter im Rahmen einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen, der erheblich unter den üblichen Preisen liegt, insbesondere bei Liquidationsverkäufen;
-- k) die Vertragserfüllung durch den Auftragnehmer ist objektiv nicht mehr möglich.
+<sup>6</sup> Im Falle eines Verstosses gegen die in Absatz 1 festgelegten Anforderungen kann der Auftraggeber die vorgesehenen Konventionalstrafen einfordern. Ein Widerruf des Vergabeentscheids bleibt vorbehalten.
 
-<sup>2</sup> Der Auftraggeber erstellt über jeden freihändig vergebenen Auftrag ein Protokoll. Dieses enthält:
+<sup>7</sup> Der Auftraggeber kann den Anteil des Beizugs von Temporärarbeitskräften als Zuschlagskriterium berücksichtigen.
 
-- a) den Namen des Auftraggebers;
-- b) den Wert und die Art der erbrachten Leistung;
-- c) das Ursprungsland der Leistung;
-- d) die Bestimmung von Absatz 1, wonach der Auftrag freihändig vergeben wurde.
+###### Art. 13 Verzeichnisse gemäss Artikel 28 IVöB
 
-###### Art. 14 Wettbewerb und parallele Studienaufträge
+<sup>1</sup> Der Kanton kann in Zusammenarbeit mit den Berufsverbänden Verzeichnisse von Unternehmen und Leistungserbringern gemäss Artikel 28 IVöB erstellen und nachführen.
 
-<sup>1</sup> Für Auftragsvergebungen kann der Auftraggeber folgende Verfahren durchführen:
+<sup>2</sup> Um in diese Verzeichnisse aufgenommen zu werden, haben die Unternehmen und Leistungserbringer insbesondere die auf dem Verordnungsweg festgelegten Anforderungen in Bezug auf die berufliche Ausbildung zu erfüllen.
 
-- a) Planungswettbewerbe;
-- b) Gesamtleistungswettbewerbe;
-- c) parallele Studienaufträge.
+<sup>3</sup> Diese Verzeichnisse gelten für alle Auftraggeber des Kantons.
 
-<sup>2</sup> Ein qualifiziertes Preisgericht beurteilt die Arbeiten, vergibt die Preise sowie allfällige Vergütungen und schlägt die Auftragnehmer vor.
+###### Art. 14 Minimale Qualitätsanforderung
 
-<sup>3</sup> Die Wettbewerbsregeln finden grundsätzlich auch auf parallele Studienaufträge Anwendung, sofern sie durch ein Expertenkollegium beurteilt werden.
+<sup>1</sup> Der Auftraggeber kann einen Anbieter vom öffentlichen Beschaffungsverfahren ausschliessen, wenn sein Angebot in Bezug auf ein oder mehrere Zuschlagskriterien, welche die Evaluation der Qualität ermöglichen, nicht eine Minimalnote erreicht. Die zu erreichende Minimalnote muss ausdrücklich in der öffentlichen Ausschreibung beziehungsweise der Einladung oder in den Ausschreibungsdokumenten erwähnt werden.
 
-# 4 Rechtsschutz
+<sup>2</sup> Wenn der Auftraggeber die Zwei-Couvert-Methode wählt, hat er zwingend eine zu erreichende Minimalnote gemäss Absatz 1 vorzusehen.
 
-###### Art. 15 Verfügungen
+###### Art. 15 Nachhaltige Entwicklung
 
-<sup>1</sup> Die Verfügungen (Art. 15 IVöB) sind Verfügungen im Sinne von Artikel 5 des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG).
+<sup>1</sup> Der Auftraggeber berücksichtigt bei seinen öffentlichen Beschaffungen die nachhaltige Entwicklung.
 
-###### Art. 16 Rechtsschutz
+<sup>2</sup> Er formuliert zu diesem Zweck technische Anforderungen, Eignungskriterien oder Zuschlagskriterien.
 
-<sup>1</sup> Gegen die in Anwendung dieses Gesetzes erlassenen Verfügungen kann Beschwerde beim Kantonsgericht erhoben werden. Dieses entscheidet endgültig.
+<sup>3</sup> Der Kanton stellt ein Tool zur Berechnung der CO2-Bilanz der Baustelle sowie der Material-, Maschinen- und Personentransporte zur Realisierung des Beschaffungsgegenstands zur Verfügung, mit dem Angebote nach ihren Auswirkungen auf das Klima unterschieden werden können.
 
-<sup>2</sup> Die Beschwerde muss mit ausreichender Begründung innert 10 Tagen seit Eröffnung der Verfügung eingereicht werden.
+<sup>4</sup> Diese Anforderungen und Kriterien dürfen nicht diskriminierend sein oder den Marktzugang behindern.
 
-<sup>3</sup> Das Kantonsgericht muss innert 20 Tagen nach Einreichung der Beschwerde über die Gewährung der aufschiebenden Wirkung der Beschwerde entscheiden.
+<sup>5</sup> Aus Gründen der Vorbildfunktion präzisiert der Staatsrat in einer Weisung, wie Umweltaspekte in den öffentlichen Beschaffungsverfahren der Kantonsverwaltung berücksichtigt werden. Zu diesem Zweck enthält sie präzise, gewichtbare, überprüfbare und unbürokratische Kriterien, insbesondere hinsichtlich der Verwendung von Kreislaufmaterialien, der Energieeffizienz und der Treibhausgasemissionen.
 
-<sup>4</sup> Der Artikel 79a VVRG findet keine Anwendung.
+###### Art. 16 Zustellung und Veröffentlichung der Vergabeentscheide
 
-<sup>5</sup> In Fällen von Beschlagnahmung finden die Bestimmungen der Strafprozessordnung Anwendung.
+<sup>1</sup> In einem offenen Verfahren, selektiven Verfahren, Einladungsverfahren und freihändigen Verfahren gemäss Artikel 21 Absatz 2 IVöB wird der Vergabeentscheid den Anbietern individuell zugestellt. Er ist gleichzeitig den vom Staatsrat bezeichneten kantonalen Dienststellen zuzustellen.
 
-###### Art. 17 Schadenersatz
+<sup>2</sup> Alle Vergabeentscheide gemäss Absatz 1 müssen spätestens 30 Tage nach dem Zuschlag veröffentlicht werden.
 
-<sup>1</sup> Der Auftraggeber haftet für den Schaden, den er durch eine Verfügung verursacht hat, deren Rechtswidrigkeit von der Beschwerdeinstanz festgestellt worden ist.
+###### Art. 17 Festlegung und Verkürzung der Fristen ausserhalb des Staatsvertragsbereichs
 
-<sup>2</sup> Die Haftung nach Absatz 1 beschränkt sich auf die Aufwendungen, die dem Anbieter im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
+<sup>1</sup> Für Beschaffungen, die nicht in den Staatsvertragsbereich fallen, darf die Frist für die Einreichung der Teilnahmeanträge im selektiven Verfahren nicht weniger als 20 Tage ab Veröffentlichung der öffentlichen Ausschreibung betragen.
 
-<sup>3</sup> Das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger vom 10. Mai 1978 ist anwendbar.
+<sup>2</sup> Zusätzlich zu der in Artikel 46 Absatz 4 IVöB vorgesehenen Ausnahme für weitgehend standardisierte Leistungen kann der Auftraggeber die Frist für die Angebotseinreichung bis auf 10 Tage verkürzen:
 
-<sup>4</sup> Für private Auftraggeber ist das Schweizerische Obligationenrecht anwendbar.
+- a) im Falle von nachgewiesener Dringlichkeit;
+- b) wenn er wiederkehrend benötigte Leistungen beschafft und bei einer früheren öffentlichen Ausschreibung oder bei einer früheren Einladung auf die Fristverkürzung hingewiesen hat.
 
-# 5 Überwachung
+###### Art. 18 Rechtsmittel
 
-###### Art. 18 \* Überwachung und Auskünfte
+<sup>1</sup> Alle Entscheide gemäss Artikel 53 Absatz 1 IVöB, die im Rahmen eines öffentlichen Beschaffungsverfahrens getroffen werden, mit Ausnahme der Verfahren gemäss Artikel 21 Absatz 1 IVöB, können unabhängig vom Auftragswert mit Beschwerde an das Kantonsgericht angefochten werden.
 
-<sup>1</sup> Die Überwachung der Anwendung der Bestimmungen über das öffentliche Beschaffungswesen wird durch den Staat sichergestellt.
+# 2 Aufsicht
 
-<sup>2</sup> Ausserdem führt jeder Auftraggeber eine Selbstkontrolle seiner eigenen Vergaben durch.
+###### Art. 19 Aufsichtsbehörde
 
-<sup>3</sup> In den Bereichen, in denen Gesamtarbeitsverträge bestehen, erfolgt die Kontrolle der Arbeitsschutzbestimmungen und der Arbeitsbedingungen, die am Ausführungsort in Kraft sind oder am Hauptsitz des Unternehmens Gültigkeit haben, durch die paritätischen Kommissionen. In den anderen Bereichen erfolgt die Kontrolle der Arbeitsschutzbestimmungen und der Arbeitsbedingungen durch eine Dienststelle des Staates. Dies gilt sowohl für die Dauer des Vergabeverfahrens als auch nach der Vergabe.
+<sup>1</sup> Der Staatsrat ist die Aufsichtsbehörde über die Anwendung der Bestimmungen über das öffentliche Beschaffungswesen.
 
-<sup>4</sup> Der Staat berät die Auftraggeber im Sinne des Gesetzes in juristischen Fragen bezüglich des Ablaufs des Vergabeverfahrens.
+<sup>2</sup> Er ist zuständig für den Erlass von Weisungen gemäss Artikel 45 Absatz 4 IVöB.
 
-<sup>5</sup> Der Staatsrat regelt die Modalitäten der Überwachung und der Selbstkontrolle.
+###### Art. 20 Kontrollen der öffentlichen Beschaffungsverfahren
 
-###### Art. 19 Massnahmen und Sanktionen der Auftraggeber \*
+<sup>1</sup> Jeder Auftraggeber führt eine Selbstkontrolle seiner öffentlichen Beschaffungsverfahren entsprechend den Anordnungen des Staatsrats durch.
 
-<sup>1</sup> Im Falle von Widerhandlungen gegen die Vergabebestimmungen kann der Auftraggeber gegen Anbieter folgende Administrativmassnahmen ergreifen: \*
+<sup>2</sup> Das staatliche Kontrollorgan führt Kontrollen der öffentlichen Beschaffungsverfahren durch. Es ist frei in der Durchführung seiner Untersuchungen. Es kann namentlich Untersuchungen wie auch Anhörungen durchführen und vom kontrollierten Auftraggeber alle nützlichen Belege und Auskünfte einfordern. Nötigenfalls kann es Experten beiziehen.
 
-- a) den Ausschluss des Angebots;
-- b) den Widerruf des Zuschlags;
-- c) den Ausschluss des Anbieters von der Teilnahme an Vergabeverfahren für die Dauer von höchstens fünf Jahren.
-- d) \* …
-- e) \* …
+<sup>3</sup> Der kontrollierte Auftraggeber ist verpflichtet, mit dem staatlichen Kontrollorgan zusammenzuarbeiten.
 
-<sup>2</sup> Zusätzlich zu den Verwaltungsmassnahmen können der Staat und die Gemeinden eine Busse, die 50'000 Franken nicht übersteigt, für Handlungen aussprechen, welche gegen die Ziele des Vergabeverfahrens gerichtet sind. Die Fahrlässigkeit ist ebenfalls strafbar. \*
+<sup>4</sup> Das staatliche Kontrollorgan veröffentlicht jährlich einen Bericht über die Ergebnisse der durchgeführten Kontrollen.
 
-<sup>3</sup> Im Übrigen können der Staat und die Gemeinden den unrechtmässigen Gewinn gemäss Artikel 59 des Schweizerischen Strafgesetzbuches (StGB) beschlagnahmen lassen. Der Ertrag aus der Beschlagnahmung und den Bussen wird dem Staat oder der Gemeinde überwiesen, je nachdem wer für die Vergabe zuständig war. \*
+# 3 Schlussbestimmungen
 
-###### Art. 20 Information
+###### Art. 21 Ausführungsbestimmungen
 
-<sup>1</sup> Die Ausschreibung und die ständigen Listen sind vollumfänglich zu veröffentlichen.
+<sup>1</sup> Der Staatsrat erlässt auf dem Verordnungsweg alle im Hinblick auf die Ausführung der IVöB und des vorliegenden Beitrittsgesetzes notwendigen Bestimmungen.
 
-<sup>2</sup> Alle Zuschläge mit Ausnahme derjenigen, welche in Anwendung des freihändigen Verfahrens gemäss Artikel 12 vergeben werden, sind zu veröffentlichen.
+<sup>2</sup> Insbesondere regelt er:
 
-<sup>3</sup> Jeder Auftraggeber hat die Pflicht, das staatliche Kontrollorgan (Art. 18 Abs. 1) über die Einleitung eines Einladungsverfahrens oder eines freihändigen Verfahrens im Ausnahmefalle zu informieren. \*
+- a) den Inhalt der öffentlichen Ausschreibung beziehungsweise der Einladung für Wettbewerbe und parallele Studienaufträge, die Bestimmung des Wertes der Wettbewerbe und parallelen Studienaufträge, die Modalitäten betreffend die Organisation und den Ablauf dieser Verfahren sowie den Inhalt und die Veröffentlichung des Entscheids des Preisgerichts beziehungsweise des Expertenkollegiums;
+- b) die Aufnahmebedingungen, das Aufnahmeverfahren sowie das Verfahren der Kontrolle der Unternehmen und Leistungserbringer, die in den Verzeichnissen gemäss den Artikeln 10 und 13 aufgenommen sind;
+- c) mögliche weitere Anforderungen in Bezug auf den Inhalt des Protokolls der Angebotsöffnung;
+- d) mögliche weitere Anforderungen in Bezug auf den Inhalt und die Zustellung der Vergabeentscheide;
+- e) die Modalitäten in Bezug auf die Veröffentlichung der Entscheide;
+- f) die Modalitäten der Selbstkontrolle und der Kontrolle der öffentlichen Beschaffungsverfahren.
 
-<sup>4</sup> Die Öffnungsprotokolle sind der Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse sowie den zuständigen paritätischen Kommissionen zuzustellen. \*
+<sup>3</sup> Er bezeichnet die zuständigen Behörden, nämlich:
 
-<sup>5</sup> Der Staatsrat veröffentlicht jährlich einen Bericht über die Ergebnisse der durchgeführten Kontrollen. \*
+- a) die Dienststellen, welche die Auftraggeber beraten und informieren;
+- b) die für die Kontrollen der öffentlichen Beschaffungsverfahren zuständige Dienststelle;
+- c) die Dienststelle, die zuständig ist für die Erstellung der in Artikel 50 IVöB vorgesehenen Statistik der öffentlichen Beschaffungen, die in den Staatsvertragsbereich fallen, sowie der Statistik der Vergaben der kantonalen Verwaltung;
+- d) die für die Erstellung und die Nachführung der in den Artikeln 10 und 13 vorgesehenen Verzeichnisse zuständigen Dienststellen;
+- e) die Dienststellen, denen das Protokoll der Angebotsöffnung und der Vergabeentscheid mitgeteilt werden müssen;
+- f) die für die Entgegennahme und die Übermittlung der Informationen gemäss Artikel 45 Absatz 3 IVöB zuständige Dienststelle.
 
-# 6 Schlussbestimmungen
+<sup>4</sup> Der Staatsrat kann Empfehlungen zuhanden der Auftraggeber abgeben, insbesondere in Bezug auf die Zuschlagskriterien und deren Gewichtung.
 
-###### Art. 21 Übergangsbestimmungen
+<sup>5</sup> Der Staatsrat konsultiert vor jeder grundsätzlichen Änderung der Ausführungsbestimmungen die betroffenen Partner.
 
-<sup>1</sup> Das Gesetz findet auf Vergaben Anwendung, deren Ausschreibung oder Einladung nach seinem Inkrafttreten erfolgt sind.
-
-###### Art. 22 Aufhebung bestehenden Rechts
-
-<sup>1</sup> Das Gesetz betreffend den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 20. Mai 1996 und das Gesetz über das öffentliche Beschaffungswesen vom 23. Juni 1998 sind aufgehoben.
-
-###### Art. 23 Inkrafttreten
-
-<sup>1</sup> Das vorliegende Gesetz wird zum Vollzug des Bundesrechts erlassen und unterliegt nicht der Volksabstimmung.
-
-<sup>2</sup> Dieses Gesetz tritt am 1. Juni 2003 in Kraft.
-
-# A1 Anhang 1
-
-###### Art. A1-1 \* Schwellenwerte für öffentliche Vergaben
-
-<sup>1</sup>
-
-| Art des Verfahrens | Lieferaufträge | Dienstleistungsaufträge | Bauaufträge: Baunebengewerbe | Bauaufträge: Bauhauptgewerbe |
-|---|---|---|---|---|
-| Freihändiges Verfahren | bis Fr. 100'000 | bis Fr. 150'000 | bis Fr. 150'000 | bis Fr. 300'000 |
-| Einladungsverfahren | Fr. 100'000 bis Fr. 250'000 | Fr. 150'000 bis Fr. 250'000 | Fr. 150'000 bis Fr. 250'000 | Fr. 300'000 bis Fr. 500'000 |
-| Offenes/selektives Verfahren | ab Fr. 250'000 | ab Fr. 250'000 | ab Fr. 250'000 | ab Fr. 500'000 |
-
-CSW BO/Abl. 23/2003
+CSW RO/AGS 2023-116
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 08.05.2003 | 01.06.2003 | Erlass | Erstfassung | BO/Abl. 23/2003 |
-| 15.09.2011 | 01.01.2012 | Art. 8 Abs. 2 | geändert | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 8 Abs. 3 | geändert | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 8 Abs. 4 | geändert | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 8 Abs. 5 | aufgehoben | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 8 Abs. 6 | geändert | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 18 | totalrevidiert | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 19 | Titel geändert | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 19 Abs. 1 | geändert | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 19 Abs. 1, d) | aufgehoben | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 19 Abs. 1, e) | aufgehoben | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 19 Abs. 2 | geändert | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 19 Abs. 3 | geändert | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 20 Abs. 3 | eingefügt | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 20 Abs. 4 | eingefügt | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. 20 Abs. 5 | eingefügt | BO/Abl. 38/2011, 52/2011 |
-| 15.09.2011 | 01.01.2012 | Art. A1-1 | totalrevidiert | BO/Abl. 38/2011, 52/2011 |
+| 15.03.2023 | 01.01.2024 | Erlass | Erstfassung | RO/AGS 2023-116 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 08.05.2003 | 01.06.2003 | Erstfassung | BO/Abl. 23/2003 |
-| Art. 8 Abs. 2 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
-| Art. 8 Abs. 3 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
-| Art. 8 Abs. 4 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
-| Art. 8 Abs. 5 | 15.09.2011 | 01.01.2012 | aufgehoben | BO/Abl. 38/2011, 52/2011 |
-| Art. 8 Abs. 6 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
-| Art. 18 | 15.09.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 38/2011, 52/2011 |
-| Art. 19 | 15.09.2011 | 01.01.2012 | Titel geändert | BO/Abl. 38/2011, 52/2011 |
-| Art. 19 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
-| Art. 19 Abs. 1, d) | 15.09.2011 | 01.01.2012 | aufgehoben | BO/Abl. 38/2011, 52/2011 |
-| Art. 19 Abs. 1, e) | 15.09.2011 | 01.01.2012 | aufgehoben | BO/Abl. 38/2011, 52/2011 |
-| Art. 19 Abs. 2 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
-| Art. 19 Abs. 3 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
-| Art. 20 Abs. 3 | 15.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
-| Art. 20 Abs. 4 | 15.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
-| Art. 20 Abs. 5 | 15.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
-| Art. A1-1 | 15.09.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 38/2011, 52/2011 |
+| Erlass | 15.03.2023 | 01.01.2024 | Erstfassung | RO/AGS 2023-116 |
