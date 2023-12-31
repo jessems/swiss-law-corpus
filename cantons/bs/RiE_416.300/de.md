@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 416.300"
 title: "Reglement betreffend Ausrichtung eines Sportpreises"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20416.300/versions/4412/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20416.300/versions/6100/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4778"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 416.300
 
 Reglement betreffend Ausrichtung eines Sportpreises
 
-Vom 10. April 2018 (Stand 1. Mai 2018)
+Vom 10. April 2018 (Stand 1. Januar 2024)
 
 Der Gemeinderat Riehen,
 
@@ -61,9 +61,9 @@ beschliesst:
 
 ###### § 9 Verzicht auf Vergabe
 
-<sup>1</sup> Die Jury kann auf die Vergabe eines Sportpreises verzichten.
+<sup>1</sup> Die Jury kann in begründeten Fällen auf die Vergabe eines Sportpreises verzichten. \*
 
-<sup>2</sup> Die nicht ausbezahlte Preissumme steht während eines laufenden Leistungsauftrags für die zusätzliche Vergabe im Folgejahr zur Verfügung.
+<sup>2</sup> … \*
 
 ###### § 10 Vorschlag
 
@@ -84,11 +84,15 @@ KB 21.04.2018
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 10.04.2018 | 01.05.2018 | Erlass | Erstfassung | KB 21.04.2018 |
+| 19.12.2023 | 01.01.2024 | § 9 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 9 Abs. 2 | aufgehoben | KB 23.12.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.04.2018 | 01.05.2018 | Erstfassung | KB 21.04.2018 |
+| § 9 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 9 Abs. 2 | 19.12.2023 | 01.01.2024 | aufgehoben | KB 23.12.2023 |
 
 [^1]: RiE 111.100
