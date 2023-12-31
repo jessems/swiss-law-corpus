@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.11"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213618/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23901"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ nach den für die amtliche Vermessung geltenden geodätischen Bezugssystemen.
 Grundlage der Informationsebene Liegenschaften der amtlichen Vermessung gemäss Art. 6 Abs. 2 Bst. f der Verordnung vom 18. November
 1992 über die amtliche Vermessung4 erfasst. Soweit zweckmässig, gilt
 dies auch für die behördenverbindlichen Geobasisdaten.
-1. 4. 22 - 116
+1. 1. 24 - 123
 
 1
 
@@ -127,7 +127,7 @@ Stufe C.
 3 Bei der Abgabe von Daten werden Nutzerinnen und Nutzer in
 geeigneter Form über die Qualität, Aktualität und Vollständigkeit der
 Daten informiert.
-1. 4. 22 - 116
+1. 1. 24 - 123
 
 3
 
@@ -217,7 +217,7 @@ d. Festlegung der Geodaten von externen Lieferanten, die durch die
 Abteilung Geoinformation zentral bereitgestellt werden.
 3 Die Umsetzungsstrategie gemäss Abs. 2 lit. b bedarf der Genehmigung durch den Regierungsrat.
 
-1. 4. 22 - 116
+1. 1. 24 - 123
 
 5
 
@@ -267,6 +267,8 @@ Kraft seit 1. Januar 2018.
 Kraft seit 1. Januar 2021.
 9 Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 57; ABl 2021-11-05). In
 Kraft seit 1. Februar 2022.
+10 Fassung gemäss RRB vom 1. November 2023 (OS 78, 538; ABl 2023-11-17).
+In Kraft seit 1. Januar 2024.
 2
 
 6
@@ -275,7 +277,7 @@ Kraft seit 1. Februar 2022.
 
 Kantonale Geoinformationsverordnung (KGeoIV)
 
-Anhang 17
+Anhang 17, 10
 
 Rechtsgrundlage Kanton
 
@@ -340,18 +342,7 @@ ja
 
 ja
 
-17A
-
-Gemeinden
-[ARE]
-
-A
-
-ja
-
-ja
-
-17B
+17
 
 ALN
 
@@ -384,13 +375,24 @@ ja
 
 26A
 
+Gemeinden
+[ALN]
+
+A
+
+ja
+
+ja
+
+26B
+
 Strassenverkehrszählung regionales
 und lokales Netz
-Inventar der historischen Verkehrswege der Schweiz regional
+Inventar der historischen Verkehrswege der Schweiz regional und lokal
 
 LS 700.1
-§§ 203 Abs. 1 lit. c, d und Abs. 2,
-30 Abs. 4 lit. d
+§§ 203 Abs. 1 lit. b, c, d und Abs. 2,
+30 Abs. 4 lit. d, 31 Abs. 2
 
 Identifikator2
 
@@ -407,14 +409,6 @@ des Bundesrechts in der Zuständigkeit von Kanton und Gemeinden
 
 LS 702.11
 §§ 4, 6, 7 lit. c, 23 Abs. 1
-Inventar der historischen Verkehrswege der Schweiz lokal
-
-LS 700.1
-§§ 203 Abs. 1 lit. b, c, d und Abs. 2,
-31 Abs. 2
-LS 702.11
-§§ 4, 6, 7 lit. c, 23 Abs. 1
-
 Übrige Biotope von regionaler
 Bedeutung
 
@@ -431,9 +425,6 @@ LS 700.1
 LS 702.11
 §§ 4, 6, 7 lit. a, 13
 
-1
-2
-
 Kantonales Inventar der Auengebiete
 von nationaler und regionaler
 
@@ -445,11 +436,22 @@ Bedeutung
 LS 702.11
 §§ 4, 6, 7 lit. a, 13
 
+Kantonales Inventar der Auengebiete
+von lokaler Bedeutung
+
+LS 700.1
+§ 203 Abs. 1 lit. g und Abs. 2
+LS 702.11
+§§ 4, 6, 7 lit. a, 13
+
+1
+2
+
 SR 510.62
 Gemäss Anhang 1 der Verordnung vom 21. Mai 2008 über Geoinformation
 (GeoIV; SR 510.620).
 
-1. 4. 22 - 116
+1. 1. 24 - 123
 
 7
 
@@ -467,22 +469,13 @@ Fachstelle]
 Freie Nutzung und
 Weitergabe
 
-Kantonales Inventar der Auengebiete
-von lokaler Bedeutung
+Kantonales Inventar der Hoch- und
+Übergangsmoore von nationaler und
+regionaler Bedeutung
 
 LS 700.1
-§ 203 Abs. 1 lit. g und Abs. 2
-
-Gemeinden
-[ALN]
-
-A
-
-ja
-
-ja
-
-26B
+§ 203 Abs. 1 lit. a, g
+und Abs. 2
 
 ALN
 
@@ -564,17 +557,7 @@ K = Festlegung Kanton)
 Kantonale Geoinformationsverordnung (KGeoIV)
 
 LS 702.11
-§§ 4, 6, 7 lit. a, 13
-Kantonales Inventar der Hoch- und
-Übergangsmoore von nationaler und
-regionaler Bedeutung
-
-LS 700.1
-§ 203 Abs. 1 lit. a, g
-und Abs. 2
-LS 702.11
 §§ 4, 6, 7 lit. a, b, 13
-
 Kantonales Inventar der Hoch- und
 Übergangsmoore von lokaler
 Bedeutung
@@ -718,20 +701,6 @@ ja
 
 56
 
-8
-
-Zuständige Stelle
-gemäss Art. 8 des
-Bundesgesetzes
-vom 5. Oktober
-2007 über
-Geoinformation1
-[Kantonale
-Fachstelle]
-
-Freie Nutzung und
-Weitergabe
-
 Höhen (amtliche Vermessung)
 
 LS 704.1
@@ -764,9 +733,16 @@ ja
 
 58
 
-Liegenschaften (amtliche Vermessung) LS 704.1
-§ 22 Abs. 1 lit. a
+8
 
+Zuständige Stelle
+gemäss Art. 8 des
+Bundesgesetzes
+vom 5. Oktober
+2007 über
+Geoinformation1
+[Kantonale
+Fachstelle]
 Gemeinden
 [ARE]
 
@@ -933,13 +909,19 @@ LS 722.1
 
 Identifikator2
 
-Rechtsgrundlage Kanton
+Liegenschaften (amtliche Vermessung) LS 704.1
+§ 22 Abs. 1 lit. a
 
 Download-Dienst
 
-Bezeichnung
+Freie Nutzung und
+Weitergabe
+
+Rechtsgrundlage Kanton
 
 Zugangsberechtigungsstufe
+
+Bezeichnung
 
 ÖREB-Kataster
 (B = Festlegung Bund,
@@ -1001,9 +983,6 @@ ja
 
 73B
 
-Gemeinden
-[ARE]
-
 A
 
 ja
@@ -1011,8 +990,6 @@ ja
 ja
 
 74
-
-ARE
 
 A
 
@@ -1022,16 +999,42 @@ ja
 
 76
 
+A
+
+ja
+
+ja
+
+79A
+
 LS 701.12
 
 LS 701.12
 Stand der Erschliessung
-Planungszonen
 
-1. 4. 22 - 116
+Gemeinden
+[ARE]
+
+Planungszonen
 
 LS 700.1
 § 346
+
+ARE
+
+Fuss- und Wanderwegnetze
+überkommunal
+
+LS 722.1
+
+AFM8
+
+1. 1. 24 - 123
+
+B
+
+LS 700.1
+§ 30 Abs. 4 lit. d
 
 9
 
@@ -1049,20 +1052,9 @@ Fachstelle]
 Freie Nutzung und
 Weitergabe
 
-Fuss- und Wanderwegnetze
-überkommunal
+Fuss- und Wanderwegnetze kommunal
 
 LS 722.1
-
-AFM8
-
-A
-
-ja
-
-ja
-
-79A
 
 Gemeinden
 [AFM8]
@@ -1096,7 +1088,8 @@ ja
 
 81B
 
-Fuss- und Wanderwegnetze kommunal
+LS 700.1
+§ 31 Abs. 2
 
 Identifikator2
 
@@ -1113,12 +1106,6 @@ Zugangsberechtigungsstufe
 K = Festlegung Kanton)
 
 Kantonale Geoinformationsverordnung (KGeoIV)
-
-LS 700.1
-§ 30 Abs. 4 lit. d
-LS 722.1
-LS 700.1
-§ 31 Abs. 2
 
 Hochwasserschutz und -sicherheit
 (kantonale und regionale Oberflächengewässer, Grundlagendaten)
@@ -1273,14 +1260,6 @@ ja
 
 130
 
-A
-
-ja
-
-ja
-
-131
-
 LS 711.11
 §8
 Gewässerschutzbereiche
@@ -1294,18 +1273,19 @@ Grundwasserschutzzonen
 
 LS 711.1
 §§ 3, 7 Abs. 2 lit. b, 34, 35
-LS 711.11
-§§ 2, 3
-
-10
 
 Gemeinden
 [AWEL]
 
 B
 
-LS 711.1
-§§ 3, 34, 37
+A
+
+ja
+
+ja
+
+131
 
 AWEL
 
@@ -1319,11 +1299,20 @@ ja
 
 132
 
-Identifikator2
-
+LS 711.11
+§§ 2, 3
 Grundwasserschutzareale
 
-Download-Dienst
+LS 711.1
+§§ 3, 34, 37
+LS 711.11
+§ 2 lit. f
+
+10
+
+704.11
+
+Rechtsgrundlage Kanton
 
 Zuständige Stelle
 gemäss Art. 8 des
@@ -1337,22 +1326,10 @@ Fachstelle]
 Freie Nutzung und
 Weitergabe
 
-Rechtsgrundlage Kanton
+Download-Dienst
 
-Zugangsberechtigungsstufe
+Identifikator2
 
-Bezeichnung
-
-ÖREB-Kataster
-(B = Festlegung Bund,
-K = Festlegung Kanton)
-
-704.11
-
-Kantonale Geoinformationsverordnung (KGeoIV)
-
-LS 711.11
-§ 2 lit. f
 Wasserqualität (weitere Erhebungen)
 
 LS 711.11
@@ -1510,6 +1487,16 @@ ja
 
 145
 
+ÖREB-Kataster
+(B = Festlegung Bund,
+K = Festlegung Kan-
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Kantonale Geoinformationsverordnung (KGeoIV)
+
 LS 711.11
 § 3 lit. v
 
@@ -1554,8 +1541,8 @@ ja
 
 153
 
-Gebietsüberwachung
-Schadorganismen
+Gebietsüberwachung besonders
+gefährlicher Schadorganismen
 
 LS 910.1
 § 161
@@ -1611,6 +1598,8 @@ LS 921.11
 
 ALN
 
+B
+
 A
 
 ja
@@ -1619,7 +1608,25 @@ ja
 
 160
 
-1. 4. 22 - 116
+Forstliche Planung (Standortverhältnisse, Waldfunktionen)
+
+LS 921.1
+§ 12
+
+ALN
+
+A
+
+ja
+
+ja
+
+161
+
+LS 921.11
+§4
+
+1. 1. 24 - 123
 
 11
 
@@ -1637,39 +1644,6 @@ Fachstelle]
 Freie Nutzung und
 Weitergabe
 
-Forstliche Planung (Standortverhältnisse, Waldfunktionen)
-
-LS 921.1
-§ 12
-
-ALN
-
-A
-
-ja
-
-ja
-
-161
-
-Identifikator2
-
-Rechtsgrundlage Kanton
-
-Download-Dienst
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-ÖREB-Kataster
-(B = Festlegung Bund,
-K = Festlegung Kanton)
-
-Kantonale Geoinformationsverordnung (KGeoIV)
-
-LS 921.11
-§4
 Gefahrenkarten
 
 LS 724.11
@@ -1789,6 +1763,24 @@ ja
 
 184
 
+Radondatenbank
+
+Identifikator2
+
+Rechtsgrundlage Kanton
+
+Download-Dienst
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+ÖREB-Kataster
+(B = Festlegung Bund,
+K = Festlegung Kanton)
+
+Kantonale Geoinformationsverordnung (KGeoIV)
+
 Rodungen und Rodungsersatz
 
 ALN
@@ -1813,14 +1805,6 @@ ja
 
 187
 
-Radondatenbank
-
-Kantonales Inventar der Kulturgüter
-von lokaler Bedeutung
-
-LS 702.11
-§ 23
-
 Gemeinden
 [ARE]
 
@@ -1830,12 +1814,6 @@ ja
 
 nein 188A
 
-Kantonales Inventar der Kulturgüter
-von regionaler Bedeutung
-
-LS 702.11
-§ 23
-
 ARE
 
 A
@@ -1843,6 +1821,22 @@ A
 ja
 
 nein 188B
+
+Kantonales Inventar der Kulturgüter
+von lokaler Bedeutung
+
+LS 702.11
+§ 23
+LS 101
+Art. 103
+
+Kantonales Inventar der Kulturgüter
+von regionaler Bedeutung
+
+LS 702.11
+§ 23
+LS 101
+Art. 103
 
 Kantonales Inventar der Trockenwiesen
 und -weiden von lokaler Bedeutung
@@ -1893,7 +1887,7 @@ ja
 
 190
 
-K
+B
 
 Planung der Revitalisierungen
 von Gewässern
@@ -1923,7 +1917,7 @@ ja
 
 Stauanlagen unter kantonaler Aufsicht
 
-AWEL
+sWEL
 
 A
 
@@ -1946,13 +1940,28 @@ ja
 
 195
 
+AWEL
+
+A
+
+ja
+
+nein 210A
+
+Lage und angrenzende Bereiche
+gemäss Störfallverordnung
+(Erhebungen der Kantone)
+
 12
+
+LS 710.6
+§ 2 Abs. 3
 
 704.11
 
 Kantonale Geoinformationsverordnung (KGeoIV)
 
-Anhang 27, 9
+Anhang 27, 9, 10
 
 3
 
@@ -2226,7 +2235,7 @@ des kantonalen Rechts in der Zuständigkeit von Kanton und Gemeinden
 Allen Geobasisdaten wird ein eindeutiger numerischer Identifikator zugeordnet.
 Neue Geobasisdaten werden fortlaufend nummeriert.
 
-1. 4. 22 - 116
+1. 1. 24 - 123
 
 13
 
@@ -2907,7 +2916,9 @@ ja
 
 64-ZH
 
-1. 4. 22 - 116
+1. 1. 24 - 123
+
+X
 
 15
 
@@ -2931,15 +2942,15 @@ Priorität
 
 Identifikator3
 
-Inventar der Natur- und Landschaftsschutzobjekte von überkommunaler
-Bedeutung
+Inventar der Naturschutzobjekte
+von überkommunaler Bedeutung
 
 LS 700.1
 § 203
 LS 702.11
-§§ 4–6, 7 lit. a, b, 8, 13–22
+§§ 4–6, 7 lit. a, 8, 13–18 a
 
-ALN/ARE
+ALN
 
 A
 
@@ -2975,10 +2986,10 @@ Inventar der Denkmalschutzobjekte
 von kantonaler und regionaler
 Bedeutung
 
+LS 101
+Art. 103
 LS 700.1
 § 203
-LS 702.11
-§§ 4–6, 7 lit. c, 8, 23–28
 
 ARE
 
@@ -2992,14 +3003,6 @@ ja
 
 67-ZH
 
-Inventar der Denkmalschutzobjekte
-von kommunaler Bedeutung
-
-LS 700.1
-§ 203
-LS 702.11
-§§ 4–6, 7 lit. c, 8, 23–28
-
 Gemeinden [ARE]
 
 A
@@ -3011,6 +3014,26 @@ ja
 2
 
 68-ZH
+
+ÖREB-Kataster
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Kantonale Geoinformationsverordnung (KGeoIV)
+
+LS 702.11
+§§ 4–6, 7 lit. c, 8, 23–28
+Inventar der Denkmalschutzobjekte
+von kommunaler Bedeutung
+
+LS 101
+Art. 103
+LS 700.1
+§ 203
+LS 702.11
+§§ 4–6, 7 lit. c, 8, 23–28
 
 Inventar der archäologischen Zonen
 
@@ -3037,7 +3060,7 @@ kantonaler und regionaler Bedeutung
 LS 700.1
 § 203
 LS 702.11
-§§ 4–6, 7 lit. e, 8, 23–28
+§ 203
 
 ARE
 
@@ -3182,33 +3205,7 @@ ja
 
 82-ZH
 
-Kantonaler Tankkataster
-(ohne Stadt Zürich)
-
-LS 711.11
-§§ 20, 28
-
-AWEL
-
-B
-
-nein
-
-nein
-
-1
-
-83-ZH
-
 16
-
-ÖREB-Kataster
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Kantonale Geoinformationsverordnung (KGeoIV)
 
 704.11
 
@@ -3230,6 +3227,24 @@ Download-Dienst
 Priorität
 
 Identifikator3
+
+Kantonaler Tankkataster
+(ohne Stadt Zürich)
+
+LS 711.11
+§§ 20, 28
+
+AWEL
+
+B
+
+nein
+
+nein
+
+1
+
+83-ZH
 
 Kommunaler Tankkataster
 (nur Stadt Zürich)
@@ -3540,7 +3555,7 @@ ja
 
 99-ZH
 
-1. 4. 22 - 116
+1. 1. 24 - 123
 
 ÖREB-Kataster
 
@@ -3833,13 +3848,14 @@ ja
 
 113-ZH
 
-Strassenverkehrsunfallstatistik (ZH
-ohne Städte Zürich und Winterthur)
+Pläne und Bewilligungen der nicht
+eidgenössisch konzessionierten
+Seilbahnen und Skilifte
 
-LS 741.2
-§ 23
+LS 743.1
+LS 743.2
 
-KAPO
+AFM8
 
 A
 
@@ -3847,9 +3863,9 @@ ja
 
 ja
 
-1
+3
 
-114-ZH
+116-ZH
 
 18
 
@@ -3881,44 +3897,6 @@ Download-Dienst
 Priorität
 
 Identifikator3
-
-Strassenverkehrsunfallstatistik
-(nur Städte Zürich und Winterthur)
-
-LS 741.2
-§§ 23, 27
-
-Gemeinden
-[KAPO]
-
-A
-
-ja
-
-ja
-
-1
-
-115-ZH
-
-Pläne und Bewilligungen der nicht
-eidgenössisch konzessionierten
-Seilbahnen und Skilifte
-
-LS 743.1
-LS 743.2
-
-AFM8
-
-A
-
-ja
-
-ja
-
-3
-
-116-ZH
 
 Verkehrsanordnungen auf Gewässern
 
@@ -4173,7 +4151,25 @@ ja
 
 130-ZH
 
-1. 4. 22 - 116
+Schätzungskreise
+(Gebäudeversicherung)
+
+LS 862.1
+§ 5 Abs. 2
+
+GVZ
+
+A
+
+ja
+
+ja
+
+3
+
+131-ZH
+
+1. 1. 24 - 123
 
 ÖREB-Kataster
 
@@ -4204,24 +4200,6 @@ Download-Dienst
 Priorität
 
 Identifikator3
-
-Schätzungskreise
-(Gebäudeversicherung)
-
-LS 862.1
-§ 5 Abs. 2
-
-GVZ
-
-A
-
-ja
-
-ja
-
-3
-
-131-ZH
 
 Gebäudedaten
 
@@ -4309,27 +4287,6 @@ nein
 1
 
 136-ZH
-
-Tierabfallsammelstellen und
-Einzugsgebiete
-
-LS 916.21
-§5
-LS 916.22
-§ 14
-
-Gemeinden
-[VETA]
-
-A
-
-ja
-
-ja
-
-3
-
-137-ZH
 
 Bieneninspektionskreise und -regionen SR 916.401
 Art. 18aff.
@@ -4507,37 +4464,6 @@ ja
 
 147-ZH
 
-20
-
-ÖREB-Kataster
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Kantonale Geoinformationsverordnung (KGeoIV)
-
-704.11
-
-Rechtsgrundlage
-
-Zuständige Stelle
-gemäss § 6
-Kantonales Geoinformationsgesetz
-vom 24. Oktober
-2011 (KGeoIG)
-[Kantonale
-Fachstelle]
-
-Freie Nutzung und
-Weitergabe
-
-Download-Dienst
-
-Priorität
-
-Identifikator3
-
 Fischfanggebiete (Patentgewässer)
 
 LS 923.1
@@ -4572,6 +4498,37 @@ nein
 
 151-ZH
 
+20
+
+ÖREB-Kataster
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Kantonale Geoinformationsverordnung (KGeoIV)
+
+704.11
+
+Rechtsgrundlage
+
+Zuständige Stelle
+gemäss § 6
+Kantonales Geoinformationsgesetz
+vom 24. Oktober
+2011 (KGeoIG)
+[Kantonale
+Fachstelle]
+
+Freie Nutzung und
+Weitergabe
+
+Download-Dienst
+
+Priorität
+
+Identifikator3
+
 Kindes- und Erwachsenenschutzkreise
 
 LS 232.3
@@ -4603,7 +4560,23 @@ ja
 
 ja
 
-1. 4. 22 - 116
+153-ZH
+
+Inventar der Landschaftsschutzobjekte
+von überkommunaler Bedeutung
+
+LS 700.1
+§ 203
+
+ARE
+
+A
+
+ja
+
+ja
+
+155-ZH
 
 ÖREB-Kataster
 
@@ -4613,15 +4586,18 @@ Zugangsberechtigungsstufe
 
 Kantonale Geoinformationsverordnung (KGeoIV)
 
-21
+LS 702.11
+§§ 4–6, 7 lit. b, 8, 19–22
 
-153-ZH
+1. 1. 24 - 123
+
+21
 
 704.11
 
 Kantonale Geoinformationsverordnung (KGeoIV)
 
-Anhang 37
+Anhang 37, 10
 
 4
 
@@ -4925,35 +4901,25 @@ Neue Geobasisdaten werden fortlaufend nummeriert.
 
 22
 
-Download-Dienst
+704.11
 
-Freie Nutzung und
-Weitergabe
+1. 1. 24 - 123
+
+Bezeichnung
 
 Zuständige
 Stelle
 
 Zugangsberechtigungsstufe
 
-Bezeichnung
+Freie Nutzung und
+Weitergabe
+
+Download-Dienst
 
 Identifikator4
 
-704.11
-
 Kantonale Geoinformationsverordnung (KGeoIV)
-
-Landwirtschaftliche Zonengrenzen
-
-ALN
-
-A
-
-ja
-
-opt.
-
-28-GIS-ZH
 
 Kiesrohstoffkarte
 
@@ -5102,7 +5068,7 @@ opt.
 
 41-GIS-ZH
 
-Feuerbrand-Schutzobjekte
+Feuerbrand, Gebiete geringer Prävalenz
 
 ALN
 
@@ -5288,8 +5254,6 @@ ja
 ja
 
 56-GIS-ZH
-
-1. 4. 22 - 116
 
 23
 
@@ -5543,6 +5507,6 @@ Sachplan FFF
 Sachplan Fruchtfolgeflächen vom 8. April
 1992 (Bundesratsbeschluss, BBl 1992 II 1649)
 
-1. 4. 22 - 116
+1. 1. 24 - 123
 
 25
