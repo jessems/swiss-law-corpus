@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05.01"
 title: "Règlement d’application de la loi sur la faune"
 lang: "fr"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/218941/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/247611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31683"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er octobre 2019
+Dernières modifications au 1er janvier 2024
 
 Règlement d’application de la loi
 sur la faune
@@ -73,6 +73,7 @@ annoncés à la police, au service de la consommation et des affaires vétérina
 Art. 7
 
 Chasse photographique
+
 Source SILGENEVE PUBLIC, 1
 
 rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
@@ -90,33 +91,23 @@ Art. 9
 Divagation des chiens
 1 L’office cantonal(11) est habilité à prendre toute mesure utile contre les chiens dont le comportement est de
 nature à agresser la faune; il est possible de tirer les chiens pris en action de chasse, dont on ne peut se saisir.
-2 Dans les réserves naturelles, dans les réserves biologiques forestières et dans les secteurs mis à ban, les
-chiens ne sont pas admis.
-3 En forêt, les chiens doivent être tenus en laisse du 1 er avril au 15 juillet, ainsi que lorsque le détenteur ne
-possède pas la stricte maîtrise de son animal. L’office cantonal (11) peut désigner des secteurs et fixer des
-conditions, en vue d'assouplir cette obligation.(3)
-4 Pendant les périodes de reproduction de la faune, et aux lieux de passage et de repos de celle-ci, les
-détenteurs de chiens doivent tenir ceux-ci à bonne distance, afin d’éviter tout dérangement pour les animaux.
-5 Les sociétés cynophiles doivent utiliser, pour leurs entraînements et concours, des terrains agréés à cet effet
-par l’office cantonal(11).
-6 Du 15 août au 30 septembre, le mercredi et le jeudi, sous réserve des restrictions précitées, les détenteurs de
+2 Pendant les périodes de reproduction de la faune, et aux lieux de passage et de repos de celle-ci, les
+détenteurs de chiens doivent tenir ceux-ci à bonne distance, afin d’éviter tout dérangement pour les animaux.(13)
+3 Les sociétés cynophiles doivent utiliser, pour leurs entraînements et concours, des terrains agréés à cet effet
+par l’office cantonal.(13)
+4 Du 15 août au 30 septembre, le mercredi et le jeudi, sous réserve des restrictions précitées, les détenteurs de
 chiens d’arrêt domiciliés sur le territoire du canton peuvent les entraîner sur les terrains situés à plus d’un
 kilomètre de la frontière, pour autant que ces terrains ne fassent pas l’objet d’une interdiction d’entraînement
-prise par le Conseil d’Etat.
-7 Ces entraînements ne doivent pas porter atteinte ni à la faune, ni aux cultures.
-Art. 10
-
-Circulation
-Véhicules automobiles
-1 Sur les voies ouvertes à la circulation dans les massifs forestiers, en particulier, il appartient aux conducteurs
-d’adapter la vitesse de leurs véhicules de manière à limiter les dérangements et les atteintes à la faune.
+prise par le Conseil d’Etat.(13)
+5 Ces entraînements ne doivent pas porter atteinte ni à la faune, ni aux cultures. (13)
+Art. 10(13) Survol et utilisation de modèles réduits
 Aéronefs
-2 Le survol des emplacements situés en réserves ou mis à ban pour des objectifs de protection de la faune est
-interdit en dessous des hauteurs minimales fixées par la législation fédérale.(12)
-Modèles réduits d’aéronefs et de bateaux
-3 Les modèles réduits d’aéronefs et de bateaux doivent être utilisés à bonne distance des emplacements situés
-en réserves ou mis à ban, des lieux de passage et de repos de la faune, et en dehors des périodes de
-reproduction de celle-ci.(12)
+1 Le survol des emplacements situés en réserves ou mis à ban pour des objectifs de protection de la faune est
+interdit en dessous des hauteurs minimales fixées par la législation fédérale.
+Modèles réduits d’aéronefs, de bateaux ou d'autres engins motorisés
+2 Les modèles réduits d’aéronefs, de bateaux ou d'autres engins motorisés doivent être utilisés à bonne
+distance des emplacements situés en réserves, sites protégés ou mis à ban, ainsi que des lieux de passage,
+de repos et de tranquillité de la faune.
 
 Chapitre III
 
@@ -139,18 +130,18 @@ Art. 13
 
 Mesures de protection
 Brûlage
-1 Pour la conservation de prairies, intéressantes du point de vue floristique, l’office cantonal (11) peut accorder
-des autorisations de brûlage de la végétation herbacée.
-Source SILGENEVE PUBLIC, 2
-
-rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
+1 Pour la conservation de prairies, intéressantes du point de vue floristique, l’office cantonal(11) peut accorder des
+autorisations de brûlage de la végétation herbacée.
 Produits de traitement
 2 A proximité de biotopes indispensables à la conservation de la faune, il peut être demandé aux intéressés de
-
 limiter ou de supprimer l’emploi de produits toxiques pour celle-ci. Un dédommagement peut leur être versé.
 Art. 14(3) Réserve d'oiseaux d'eau et de migrateurs d'importance internationale, Rade/Rhône
 Le périmètre de la réserve d'oiseaux d'eau et de migrateurs d'importance internationale est jalonné de panneaux
 officiels verts rappelant notamment les restrictions à observer, à savoir :
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
 a) toute navigation autre que celle des bateaux assurant un service public, concessionné ou utilisé à des fins
 scientifiques, de même que les sports nautiques et l'usage de modèles réduits téléguidés, est interdite
 entre la passerelle de Chèvres et le barrage de Chancy-Pougny, du 1er octobre au 31 mars;
@@ -165,98 +156,124 @@ d) les promeneurs à pied ou à vélo, ainsi que les autres utilisateurs, ne doi
 susceptible de déranger les oiseaux;
 e) les chiens doivent être tenus en laisse. Pendant les mois d'octobre à mars, pour ne pas déranger les
 oiseaux d'eau, ils ne sont pas admis sur les berges et dans l'eau. Dans la mesure où les objectifs de
-protection de la nature ne sont pas remis en cause, l’office cantonal (11) peut lever ces restrictions en tout
-ou partie.
-Art. 15
-Zones alluviales d’importance nationale
-Les dispositions générales concernant les zones alluviales d’importance nationale, telles que fixées dans
-l’ordonnance fédérale sur les zones alluviales, du 28 octobre 1992, font l’objet d’un règlement particulier
-d’application.
-Art. 16
-Bas-marais d’importance nationale et régionale
-Les restrictions relatives à ces bas-marais sont fixées dans les plans de site, règlements particuliers et plans
-d’aménagement forestiers approuvés par le Conseil d’Etat.
+protection de la nature ne sont pas remis en cause, l’office cantonal(11) peut lever ces restrictions en tout ou
+partie.
 
 Chapitre IV
 
-Régulation, capture, prévention
+Régulation, capture, prévention et protection
 
-Art. 17
-Levée de l’interdiction de chasser
+Section 1(13)
+
+Régulation
+
+(13)
+
+Art. 15(13) Levée de l’interdiction de chasser
 1 Le Conseil d’Etat fixe, par voie d’arrêté, les espèces animales dont la régulation est autorisée.
-2 Seuls les étourneaux, corneilles, pies et pigeons domestiques retournés à l’état sauvage peuvent être régulés
-par des tiers autorisés.(2)
-3 Seuls les agents de l’office cantonal(11) sont habilités à intervenir, si nécessaire, à l’intérieur des secteurs
-protégés.
-4 Les espèces exotiques apparaissant en milieu libre sont éliminées.
-Art. 18
-Moyens et engins de chasse
-1 Dans l’accomplissement de leur tâche, les agents de l’office cantonal (11) sont habilités à utiliser des moyens
-et engins de chasse prohibés.
+2 Seuls les agents de l’office cantonal(11) sont habilités à intervenir, si nécessaire, à l’intérieur des secteurs
+protégés.(13)
+3 Les espèces exotiques apparaissant en milieu libre sont éliminées. (13)
+Art. 16(13) Moyens et engins de chasse
+1 Dans l’accomplissement de leur tâche, les agents de l’office cantonal (11) sont habilités à utiliser des moyens et
+engins de chasse prohibés.
 2 Ils peuvent se rendre sur les fonds privés pour leurs interventions.
-Art. 19
-Tiers autorisés
-1 L’office cantonal(11) organise périodiquement un contrôle des aptitudes au tir des tiers autorisés, ainsi que des
-armes utilisées.
-2 Ces tiers sont proposés par les communes concernées et choisis par l’office cantonal (11). En cas d’inaptitude
-des personnes, ou de présentation d’armes défectueuses, l’office cantonal(11) refuse l’autorisation sollicitée ou
-la retire si elle a déjà été accordée.
-3 Les frais de contrôle sont à la charge des requérants.
-4 Les tiers autorisés doivent présenter à l’office cantonal (11) une attestation prouvant qu’ils sont au bénéfice
-d’une assurance en responsabilité civile d’au moins 2 millions de francs.
-5 Les autorisations doivent être présentées à toute réquisition des agents de la force publique.
-6 Il n’est pas délivré d’autorisation aux personnes de moins de 18 ans révolus.
-Source SILGENEVE PUBLIC, 3
+Art. 17(13) Entraves
+Il est interdit d’entraver les actions de régulation exécutées sous la direction de l’office cantonal(11).
 
-rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
-7 Les bénéficiaires d’autorisations doivent fournir à l’office cantonal (11) à la fin de chaque année le résultat de
+Section 2(13)
 
-leurs interventions.
-Art. 20
-Entraves
-Il est interdit d’entraver les actions de régulation exécutées sous la direction de l’office cantonal (11).
-Art. 21
 Capture
+
+Art. 18(13) Capture
 1 Les autorisations de capture délivrées par l’office cantonal (11) ne sont valables que pour l’année civile en cours.
 Elles précisent le nom et l’adresse du bénéficiaire, le motif de l’autorisation, le territoire auquel elles s’appliquent,
 les moyens de capture autorisés, l’espèce et le nombre d’individus qui peuvent être capturés, les conditions de
 détention et de remise en liberté et les informations à fournir.
 2 Elles peuvent, dans certains cas, être délivrées à des sociétés reconnues de protection de la nature ou des
 animaux.
-Art. 22
-Taxidermistes
+Art. 19(13) Taxidermistes
 1 L’office cantonal(11), après annonce dans la Feuille d’avis officielle, remet aux instituts, ateliers et particuliers
 qui ont répondu, une formule pour récapitulation annuelle des animaux indigènes naturalisés.
-2 La formule dûment remplie doit être retournée à l’office cantonal (11) au plus tard le 31 janvier suivant l’année
+2 La formule dûment remplie doit être retournée à l’office cantonal(11) au plus tard le 31 janvier suivant l’année
 considérée.
 3 Lorsque l’animal traité provient d’un autre canton, l’office cantonal (11) communique l’information à celui-ci.
-Art. 23
-Prévention des dommages aux cultures
+
+Section 3(13)
+
+Prévention
+
+Art. 20(13) Prévention des dommages aux cultures
 1 Les mesures préventives comprennent notamment la pose et la réfection de clôtures ou de protections et la
 mise en place de répulsifs.
 2 Ces mesures doivent être compatibles avec une exploitation judicieuse du sol.
-Art. 24
-Concours des agents de l’office cantonal(11)
-Pour la mise en place des mesures préventives visées à l’article 23, ainsi que pour la remise en état de cultures
+Art. 21(13) Concours des agents de l’office cantonal(11)
+Source SILGENEVE PUBLIC, 3
+
+rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
+Pour la mise en place des mesures préventives visées à l’article 20, ainsi que pour la remise en état de cultures
 ayant fait l’objet de dommages importants causés par une espèce de gibier au sens de la loi fédérale sur la
 chasse et la protection des mammifères et oiseaux sauvages, du 20 juin 1986, par le castor et le lynx, le
-concours des agents de l’office cantonal(11) peut être sollicité.
-Art. 25(8) Subventions
+concours des agents de l’office cantonal peut être sollicité.
+Art. 22(13) Subventions
 Les mesures préventives pour les dommages aux cultures, nécessaires et reconnues préalablement comme
 telles par l’office cantonal(11), mises en place par le propriétaire, l'usufruitier ou le locataire, font l'objet d'une
 subvention pour les frais d'acquisition de matériels et produits, ainsi que pour les frais d'exploitation, compte
 tenu des moyens financiers du canton.
-Art. 26
-Estimation des dégâts
+Art. 23(13) Estimation des dégâts
 1 L’estimation est faite sur la base des normes utilisées dans l’agriculture, la viticulture, la sylviculture,
 l’arboriculture, l’horticulture et la floriculture. Elle tient compte de l’implantation des cultures, des mesures
-préventives qui auront été prises et des dommages précédemment subis.
-2 Les dégâts aux cultures occasionnés par les étourneaux, corneilles et pies ne font pas l'objet de
-dédommagements, les dégâts causés aux installations étant réservés. (5)
+préventives qui ont été prises et des dommages précédemment subis.
+2 Les dégâts estimés à moins de 100 francs sont considérés comme des cas bagatelle et ne sont pas
+dédommagés.
+
+Section 4(13)
+
+Protection
+
+Art. 24(13) Mesures individuelles de protection
+Les mesures individuelles de protection sont l'effarouchement non létal et le tir.
+Art. 25(13) Effarouchement
+1 Les mesures d'effarouchement ne peuvent viser que les espèces pouvant être chassées au sens de la loi
+fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 20 juin 1986, et de l’ordonnance
+fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 29 février 1988, à l'exclusion
+des espèces protégées, sous réserve des exceptions prévues par le Conseil fédéral.
+2 L'office cantonal peut autoriser des tiers à procéder à l'effarouchement d'espèces visées à l'alinéa 1.
+3 Les autorisations d'effarouchement délivrées par l'office cantonal ne sont valables que pour l'année civile en
+cours. Elles précisent le nom et l'adresse de la personne bénéficiaire, le motif de l'autorisation, le territoire
+auquel elles s'appliquent, les moyens d'effarouchement autorisés, l'espèce qui peut être effarouchée, les
+conditions d'effarouchement et les informations à fournir.
+4 Pour se voir octroyer une autorisation, les tiers doivent répondre aux exigences prévues à l'article 26, alinéas
+6 à 8.
+5 Les personnes propriétaires, usufruitières et locataires, y compris leur personnel, dont les dégâts aux cultures
+et aux animaux de rente peuvent faire l'objet d'un dédommagement au sens de l'article 25 de la loi sur la faune,
+du 7 octobre 1993, peuvent procéder à l'effarouchement des espèces visées à l'alinéa 1 sans autorisation.
+Art. 26(13) Tir
+1 Des tiers autorisés par l'office cantonal (ci-après : tiers autorisés) peuvent, pour protéger les biens et les
+cultures, effectuer des tirs sur les corneilles, les corbeaux freux, les pigeons ramiers et les pigeons domestiques
+retournés à l’état sauvage.
+2 L’office cantonal organise périodiquement un contrôle des tiers autorisés portant sur :
+a) leurs aptitudes au tir;
+b) les armes utilisées;
+c) leur capacité à reconnaître les différentes espèces qui peuvent être tirées et à les distinguer de celles avec
+lesquelles elles pourraient être confondues.
+3 Les tiers autorisés sont proposés par les communes concernées et choisis par l’office cantonal. En cas
+d’inaptitude des personnes, ou de présentation d’armes défectueuses, l’office cantonal refuse l’autorisation
+sollicitée ou la retire si elle a déjà été accordée.
+4 Les frais de contrôle sont à la charge des personnes requérantes.
+5 Les tiers autorisés doivent présenter à l’office cantonal une attestation prouvant qu’ils sont au bénéfice d’une
+assurance en responsabilité civile d’au moins 2 millions de francs.
+6 Les autorisations doivent être présentées à toute réquisition des agentes et agents de la force publique.
+7 Il n’est pas délivré d’autorisation aux personnes de moins de 18 ans révolus.
+8 Les bénéficiaires d’autorisations doivent fournir à l’office cantonal à la fin de chaque année le résultat de leurs
+interventions.
 
 Chapitre V
 
 Surveillance
+Source SILGENEVE PUBLIC, 4
+
+rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
 
 Art. 27
 Tarif des dommages-intérêts
@@ -281,67 +298,67 @@ martres
 300 fr.
 lièvres
 200 fr.
-Source SILGENEVE PUBLIC, 4
-
-rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
 renards
+200 fr.
 chauves-souris
+200 fr.
 lapins de garenne
+100 fr.
 fouines
+100 fr.
 hermines
+100 fr.
 belettes
+100 fr.
 autres mammifères
+50 fr.
 rapaces diurnes et nocturnes
-perdrix
-hérons
-canards
-autres oiseaux protégés
-faisans
-pigeons
-autres oiseaux
-reptiles
-batraciens
-escargots
-œufs
-autres
-
-200 fr.
-200 fr.
-100 fr.
-100 fr.
-100 fr.
-100 fr.
-50 fr.
 1 000 fr.
+perdrix
 300 fr.
+hérons
 300 fr.
+canards
 200 fr.
+autres oiseaux protégés
 200 fr.
+faisans
 200 fr.
+pigeons
 100 fr.
+autres oiseaux
 100 fr.
+reptiles
 100 fr.
+batraciens
 50 fr.
+escargots
 5 fr.
+œufs
 5 fr. à 500 fr.
+autres
 5 fr.
-
 Art. 28
 Remise en état des lieux
 Lors d’atteinte à un biotope, l’office cantonal(11) fixe les modalités et les délais de remise en état des lieux.
 
-Chapitre VI(1)
+Chapitre VI
+
+(1)
+
 Art. 29(1)
 
 Chapitre VII
 
 Dispositions financières
 
-Art. 30
-Emoluments pour autorisations
-Pour les autorisations de tir et de capture d’animaux occasionnant des perturbations délivrées aux tiers
-autorisés, l’office cantonal(11) perçoit un émolument de 25 francs à 500 francs selon l’importance et la durée de
-l’autorisation accordée.
+Art. 30(13) Emoluments
+1 Pour les autorisations de tir et de capture d’animaux occasionnant des perturbations délivrées aux tiers
+autorisés, l’office cantonal perçoit un émolument de 25 francs.
+2 Lorsque le traitement d'une annonce de dégâts due à la faune sauvage nécessite des démarches
+administratives complémentaires, du fait notamment d'indications incomplètes ou inexactes dans le dépôt de la
+requête, ou d'annonces répétées de cas bagatelle, l’office cantonal peut percevoir un émolument de 50 francs
+à 500 francs au maximum destiné à couvrir les frais administratifs supplémentaires.
 Art. 30A(6) Produit de la valeur des animaux séquestrés ou de ceux tirés par les agents officiels
 Le prix de la vente des animaux séquestrés et de ceux récupérés morts ou tirés par les agents officiels, ainsi
 que les modalités de celle-ci, sont définis dans une directive édictée par l’office cantonal(11).
@@ -349,7 +366,9 @@ que les modalités de celle-ci, sont définis dans une directive édictée par l
 Chapitre VIII
 
 Sanctions
+Source SILGENEVE PUBLIC, 5
 
+rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
 Art. 31
 Collaboration intercantonale et internationale
 A leur demande, l’office cantonal(11) communique aux autres cantons et administrations étrangères les
@@ -368,10 +387,36 @@ RSG
 
 Intitulé
 
-M 5 05.01 R d’application de la loi sur la faune
+M 5 05.01 R d’application de la loi sur la
+faune
 Modifications :
 1. n.t. : 2; a. : chap. VI, 29
 2. n.t. : 17/2
+3. n.t. : 9/3, 14
+4. n.t. : rectification selon 7C/1, B 2 05 (2)
+5. n.t. : 25, 26/2
+6. n. : 30A
+7. n.t. : rectification selon 7C/1, B 2 05 (2,
+3/2, 3/3, 6/1, 8/1, 8/2, 9/1, 9/3, 9/5, 13/1,
+14/b, 14/c, 14/e, 17/3, 18/1, 19/1, 19/2,
+19/4, 19/7, 20, 21/1, 22/1, 22/2, 22/3,
+24 (note), 24, 25, 28, 30, 30A, 31)
+8. n.t. : 25
+9. n.t. : 2
+10. n.t. : 6/1
+11. n.t. : rectification selon 7C/1, B 2 05 (2,
+3/2, 3/3, 6/1, 8/1, 8/2, 9/1, 9/3, 9/5, 13/1,
+14/b, 14/c, 14/e, 17/3, 18/1, 19/1, 19/2,
+19/4, 19/7, 20, 21/1, 22/1, 22/2, 22/3,
+24 (note), 24, 25, 28, 30, 30A, 31)
+12. a. : 10/2 (d. : 10/3-4 >> 10/2-3)
+13. n. : section 1 du chap. IV, section 2 du
+chap. IV, section 3 du chap. IV, section 4
+du chap. IV, 24, 25, 26;
+n.t. : 10, chap. IV, 21, 23, 30;
+a. : 9/2, 9/3 (d. : 9/4-7 >> 9/2-5), 15, 16
+(d. : 17-18 >> 15-16), 15/2 (d. : 15/3-4 >>
+15/2-3), 19 (d. : 20-26 >> 17-23)
 
 Date
 d'adoption
@@ -385,38 +430,14 @@ vigueur
 
 27.10.1999
 25.08.2004
-
-04.11.1999
-02.09.2004
-
-Source SILGENEVE PUBLIC, 5
-
-rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
-3. n.t. : 9/3, 14
-4. n.t. : rectification selon 7C/1, B 2 05 (2)
-5. n.t. : 25, 26/2
-6. n. : 30A
-7. n.t. : rectification selon 7C/1, B 2 05 (2, 3/2,
-3/3, 6/1, 8/1, 8/2, 9/1, 9/3, 9/5, 13/1, 14/b,
-14/c, 14/e, 17/3, 18/1, 19/1, 19/2, 19/4, 19/7,
-20, 21/1, 22/1, 22/2, 22/3, 24 (note), 24, 25,
-28, 30, 30A, 31)
-8. n.t. : 25
-9. n.t. : 2
-10. n.t. : 6/1
-11. n.t. : rectification selon 7C/1, B 2 05 (2, 3/2,
-3/3, 6/1, 8/1, 8/2, 9/1, 9/3, 9/5, 13/1, 14/b,
-14/c, 14/e, 17/3, 18/1, 19/1, 19/2, 19/4, 19/7,
-20, 21/1, 22/1, 22/2, 22/3, 24 (note), 24, 25,
-28, 30, 30A, 31)
-12. a. : 10/2 (d. : 10/3-4 >> 10/2-3)
-
 06.12.2004
 30.05.2006
 17.12.2007
 17.03.2008
 11.11.2008
 
+04.11.1999
+02.09.2004
 14.12.2004
 30.05.2006
 29.12.2007
@@ -434,7 +455,9 @@ rsGE M 5 05.01: Règlement d’application de la loi sur la faune (RFaune)
 18.02.2019
 
 18.09.2019
+05.07.2023
 
 01.10.2019
+01.01.2024
 
 Source SILGENEVE PUBLIC, 6
