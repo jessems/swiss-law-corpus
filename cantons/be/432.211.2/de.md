@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231275/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.2
 
 Tagesschulverordnung (TSV)
-vom 28.05.2008 (Stand 01.08.2023)
+vom 28.05.2008 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 14d Absatz 5, 14e Absatz 2, 14f Absatz 3, 14h Absatz 3,
@@ -211,18 +211,18 @@ Massgebendes Einkommen
 1
 Das für die Berechnung der Gebühr massgebende Jahreseinkommen der Eltern, die mit dem Kind in einem gemeinsamen Haushalt wohnen, umfasst
 a * den Nettolohn,
-b
-das steuerpflichtige Ersatzeinkommen,
-c * die erhaltenen Unterhaltsbeiträge, soweit sie nach kantonaler Steuergesetzgebung versteuert werden müssen,
-d
-fünf Prozent des Nettovermögens (Bruttovermögen abzüglich Schulden),
+b * das steuerpflichtige Ersatzeinkommen, wobei dieses bei Selbständigerwerbenden beim Geschäftsgewinn des entsprechenden Jahres angerechnet wird, sofern es die selbständige Tätigkeit betrifft,
 
 5
 
 432.211.2
 
-e
+c*
 
+die erhaltenen Unterhaltsbeiträge, soweit sie nach kantonaler Steuergesetzgebung versteuert werden müssen,
+d
+fünf Prozent des Nettovermögens (Bruttovermögen abzüglich Schulden),
+e
 den in der Steuererklärung ausgewiesenen Geschäftsgewinn (Durchschnitt der vergangenen drei Jahre),
 f * Bruttoerträge aus beweglichem und unbeweglichem Vermögen,
 g * weitere steuerbare Einkünfte.
@@ -258,19 +258,19 @@ Vom massgebenden Einkommen abgezogen werden kann pro Familienmitglied ein Pausch
 a * 3800 Franken bei einer Familiengrösse von drei Personen,
 b * 6000 Franken bei einer Familiengrösse von vier Personen,
 c * 7000 Franken bei einer Familiengrösse von fünf Personen,
-d * 7700 Franken bei einer Familiengrösse von sechs oder mehr Personen.
-2
-Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern und Kinder, denen gegenüber sie unterstützungspflichtig sind).
 
 432.211.2
 
 6
 
+d * 7700 Franken bei einer Familiengrösse von sechs oder mehr Personen.
+2
+Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern und Kinder, denen gegenüber sie unterstützungspflichtig sind).
+3
+
 Kinder, die nicht im gleichen Haushalt leben, werden mitgezählt, sofern für sie
 der Kinderabzug gemäss Artikel 40 Absätze 3 und 4 des Steuergesetzes vom
 21. Mai 2000 (StG1)) zulässig ist.
-3
-
 Art. 15 *
 Gebührenansatz
 1
@@ -283,14 +283,14 @@ a * 12.55 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
 b * 6.27 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 3
 Bis zu einem massgebenden Einkommen von 43'000 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 160'000 Franken wird der Maximalansatz erhoben. *
-4
-
 Die Gebühr für eine Betreuungsstunde wird linear zwischen dem Minimalund dem Maximalansatz entsprechend dem massgebenden Einkommen unter
 Einbezug allfälliger Abzüge festgelegt.
-Die Bildungs- und Kulturdirektion kann die Gebühren jeweils auf Schuljahresbeginn im gleichen Umfang wie die Normlohnkosten gemäss Artikel 8 Absatz 4
-anpassen. *
+4
+
 5
 
+Die Bildungs- und Kulturdirektion kann die Gebühren jeweils auf Schuljahresbeginn im gleichen Umfang wie die Normlohnkosten gemäss Artikel 8 Absatz 4
+anpassen. *
 Art. 16
 Berechnungsformel
 1
@@ -300,9 +300,8 @@ Tiefere Gebühren
 1
 Die Gemeinden können für die Tagesschulangebote tiefere Gebühren als in
 dieser Verordnung vorgeschrieben von den Eltern verlangen.
-2
-
 Erheben die Gemeinden tiefere Gebühren von den Eltern, haben sie die Differenz zum Ertrag, den sie hätten, wenn sie Gebühren gemäss dieser Verordnung erheben würden, selber zu tragen.
+2
 
 1)
 
@@ -352,9 +351,17 @@ Aufgehoben durch V vom 2.11.2011 über die Angebote zur sozialen Integration, BS
 Aufgehoben durch V vom 2.11.2011 über die Angebote zur sozialen Integration, BSG 860.113
 
 432.211.2
-Bern, 28. Mai 2008
 
 8
+
+T3 Übergangsbestimmung der Änderung vom 15.11.2023 *
+Art. T3-1 *
+1
+Die Änderung von Artikel 12 Absatz 1 Buchstabe b ist ab dem 1. August 2024
+anwendbar.
+
+Bern, 28. Mai 2008
+
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
@@ -844,6 +851,9 @@ Beschluss
 25.01.2023
 25.01.2023
 25.01.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 432.211.2
 Inkrafttreten
@@ -868,6 +878,9 @@ Inkrafttreten
 01.08.2023
 01.08.2023
 01.08.2023
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Art. 12 Abs. 1, f
@@ -891,6 +904,9 @@ Art. 8 Abs. 1, b
 Art. 15 Abs. 1
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
+Art. 12 Abs. 1, b
+Titel T3
+Art. T3-1
 
 Änderung
 geändert
@@ -914,6 +930,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-123
@@ -937,6 +956,9 @@ BAG-Fundstelle
 23-008
 23-008
 23-008
+23-077
+23-077
+23-077
 
 432.211.2
 
@@ -975,6 +997,7 @@ Art. 9 Abs. 4
 Art. 11 Abs. 3
 Art. 12
 Art. 12 Abs. 1, a
+Art. 12 Abs. 1, b
 Art. 12 Abs. 1, c
 Art. 12 Abs. 1, f
 Art. 12 Abs. 1, g
@@ -985,7 +1008,6 @@ Art. 12 Abs. 3, b
 Art. 12 Abs. 4
 Art. 12 Abs. 4, a
 Art. 12 Abs. 4, b
-Art. 12 Abs. 4, c
 
 Beschluss
 28.05.2008
@@ -1019,11 +1041,11 @@ Beschluss
 18.01.2012
 18.01.2012
 24.11.2021
+15.11.2023
 24.11.2021
 24.11.2021
 24.11.2021
 13.02.2019
-24.11.2021
 24.11.2021
 24.11.2021
 24.11.2021
@@ -1063,11 +1085,11 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.01.2022
+01.01.2024
 01.01.2022
 01.01.2022
 01.01.2022
 01.04.2019
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1109,13 +1131,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -1151,6 +1173,7 @@ BAG-Fundstelle
 12-20
 12-20
 21-123
+23-077
 21-123
 21-123
 21-123
@@ -1161,10 +1184,10 @@ BAG-Fundstelle
 21-123
 21-123
 21-123
-21-123
 
 13
 Element
+Art. 12 Abs. 4, c
 Art. 12 Abs. 5
 Art. 14
 Art. 14 Abs. 1
@@ -1209,10 +1232,10 @@ Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
-Art. 15 Abs. 2, a
 
 432.211.2
 Beschluss
+24.11.2021
 24.11.2021
 18.01.2012
 03.09.2008
@@ -1257,9 +1280,9 @@ Beschluss
 08.02.2019
 03.03.2020
 27.01.2022
-25.01.2023
 
 Inkrafttreten
+01.01.2022
 01.01.2022
 01.08.2012
 01.08.2008
@@ -1304,9 +1327,9 @@ Inkrafttreten
 01.08.2019
 01.08.2020
 01.08.2022
-01.08.2023
 
 Änderung
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -1351,9 +1374,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
+21-123
 21-123
 12-20
 08-98
@@ -1398,10 +1421,10 @@ BAG-Fundstelle
 19-008
 20-042
 22-008
-23-008
 
 432.211.2
 Element
+Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
@@ -1422,10 +1445,13 @@ Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
+Titel T3
+Art. T3-1
 Anhang 1
 
 14
 Beschluss
+25.01.2023
 22.04.2009
 20.02.2014
 29.01.2016
@@ -1446,9 +1472,12 @@ Beschluss
 13.02.2019
 23.02.2022
 23.02.2022
+15.11.2023
+15.11.2023
 18.01.2012
 
 Inkrafttreten
+01.08.2023
 01.08.2009
 01.08.2014
 01.08.2016
@@ -1469,6 +1498,8 @@ Inkrafttreten
 01.04.2019
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
 01.08.2012
 
 Änderung
@@ -1488,6 +1519,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1495,6 +1529,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+23-008
 09-48
 14-30
 16-015
@@ -1515,6 +1550,8 @@ BAG-Fundstelle
 19-009
 22-015
 22-015
+23-077
+23-077
 12-20
 
 1
