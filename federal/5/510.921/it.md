@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/94"
 title: "Ordinanza del 30 gennaio 2019 sulla ciberdifesa militare (OCDM)"
 short: "OCDM"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/94/20190301/it/xml/fedlex-data-admin-ch-eli-cc-2019-94-20190301-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/94/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2019-94-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla ciberdifesa militare
 
 (OCDM)
 
-del 30 gennaio 2019 (Stato 1° marzo 2019)
+del 30 gennaio 2019 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -26,11 +26,11 @@ ordina:
 
 ###### Art. 1 Oggetto
 
-<sup>1</sup> La presente ordinanza disciplina le misure da adottare nel quadro della ciberdifesa per l’autoprotezione e l’autodifesa dell’esercito e dell’amministrazione militare in caso di attacco ai rispettivi sistemi d’informazione e alle rispettive reti informatiche.
+<sup>1</sup> La presente ordinanza disciplina le misure da adottare nel quadro della ciberdifesa per l’autoprotezione e l’autodifesa dell’esercito e dell’amministrazione militare in caso di attacco alle prestazioni dell’esercito critiche per gli impieghi nel settore delle tecnologie dell’informazione e della comunicazione (prestazioni TIC dell’esercito critiche per gli impieghi).[^2]
 
 <sup>2</sup>
 
-Per ciberdifesa militare si intendono attività su scala globale condotte nel ciberspazio volte a garantire l’autoprotezione e l’autodifesa dei sistemi d’informazione e delle reti informatiche militari mediante attività nel ciberspazio a livello di condotta strategico-militare e operativa; la ciberdifesa militare comprende le attività seguenti:
+Per ciberdifesa militare si intendono attività su scala globale condotte nel ciberspazio volte a proteggere e a difendere le prestazioni TIC dell’esercito critiche per gli impieghi a livello di condotta strategico-militare e operativa; la ciberdifesa militare comprende le attività seguenti:[^3]
 
 - a. ciberdifesa: attività nel ciberspazio volta a identificare attacchi e attività di ciberesplorazione e a proteggere le proprie risorse;
 - b. ciberesplorazione: attività nel ciberspazio volta ad acquisire informazioni nel ciberspazio;
@@ -52,25 +52,27 @@ Le domande per misure soggette ad autorizzazione sono motivate per scritto e con
 - d. numero di infiltrazioni nelle reti e nei sistemi informatici interessati;
 - e. prova della legalità, in particolare della proporzionalità, e valutazione dei rischi dell’attività nel ciberspazio.
 
-###### Art. 4 Competenze della Base d’aiuto alla condotta
+###### Art. 4[^4] Competenze del Comando Ciber
 
-<sup>1</sup> La Base d’aiuto alla condotta (BAC) è competente per la ciberdifesa militare e la garantisce con risorse proprie, ad essa subordinate o ad essa assegnate.
+<sup>1</sup> Il Comando Ciber (Cdo Ci) è competente per la ciberdifesa militare.
 
 <sup>2</sup>
 
-La BAC ha i compiti seguenti:
+Il Cdo Ci ha i compiti seguenti:
 
 - a. esegue mandati concernenti attività nel ciberspazio;
-- b. adotta misure preventive volte all’autoprotezione dei sistemi d’informazione e delle reti informatiche militari;
+- b. adotta misure preventive volte all’autoprotezione delle prestazioni TIC dell’esercito critiche per gli impieghi;
 - c. verifica in via preliminare la fondamentale legalità e la fattibilità di nuove attività nel ciberspazio;
-- d. interrompe l’accesso ai sistemi d’informazione e alle reti informatiche militari;
+- d. interrompe l’accesso a prestazioni TIC dell’esercito critiche per gli impieghi;
 - e. si assicura in maniera autonoma di disporre delle informazioni tecniche necessarie all’assunzione dei compiti;
 - f. valuta reti e sistemi informatici messi in sicurezza che sono stati utilizzati o sfruttati abusivamente per un attacco;
 - g. in coordinamento con le autorità della Confederazione responsabili, cura contatti diretti con servizi tecnici specializzati in Svizzera e all’estero;
 - h. appoggia l’impiego e l’istruzione nel settore della ciberdifesa militare;
 - i. documenta le misure soggette ad autorizzazione nel quadro di un’attività nel ciberspazio.
 
-<sup>3</sup> Le misure soggette ad autorizzazione nel quadro di un’attività nel ciberspazio sono eseguite esclusivamente dal Centro operazioni elettroniche della BAC.
+<sup>3</sup> Adempie i propri compiti con risorse proprie, con risorse a esso subordinate e con risorse a esso attribuite.
+
+<sup>4</sup> Le misure soggette ad autorizzazione nel quadro di un’attività nel ciberspazio sono eseguite esclusivamente dal Servizio delle attività ciber ed elettromagnetiche.
 
 ###### Art. 5 Competenzedel capo dell’esercito
 
@@ -94,9 +96,9 @@ Il Consiglio federale autorizza le misure soggette ad autorizzazione.
 
 <sup>2</sup> La vigilanza interna all’esercito concernente la ciberdifesa militare è subordinata al capo dell’esercito ed è disciplinata da quest’ultimo.
 
-###### Art. 9 Ricerca
+###### Art. 9[^5] Ricerca
 
-D’intesa e in coordinamento con le unità amministrative del DDPS responsabili, la BAC può concludere accordi di cooperazione con istituti di ricerca e università.
+D’intesa con le unità amministrative del DDPS responsabili, il Cdo Ci può concludere accordi di collaborazione con istituti di ricerca e università.
 
 ###### Art. 10 Esecuzione
 
@@ -107,3 +109,7 @@ Il capo del DDPS esegue la presente ordinanza ed emana istruzioni sull’impiego
 La presente ordinanza entra in vigore il 1° marzo 2019.
 
 [^1]: RS 510.10
+[^2]: Nuovo testo giusta il n. II 9 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^3]: Nuovo testo giusta il n. II 9 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^4]: Nuovo testo giusta il n. II 9 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^5]: Nuovo testo giusta il n. II 9 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
