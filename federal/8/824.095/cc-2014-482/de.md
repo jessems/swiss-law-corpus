@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Verordnung vom 20. August 2014 über das Informationssystem des Zivildienstes"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-482-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2014-482-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über das Informationssystem des Zivildienstes
 
-vom 20. August 2014 (Stand am 1. September 2023)
+vom 20. August 2014 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -146,7 +146,7 @@ Das ZIVI übt die Aufsicht aus über:
 Die Datensicherheit richtet sich nach:
 
 - a.[^13] den Artikeln 1–6 der Datenschutzverordnung vom 31. August 2022[^14];
-- b.[^15] der Cyberrisikenverordnung vom 27. Mai 2020[^16];
+- b.[^15] der Informationssicherheitsverordnung vom 8. November 2023[^16];
 - c.[^17] …[^18]
 
 <sup>2</sup> Die nach Artikel 7 berechtigten Behörden und privaten Personen und Institutionen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, damit ihre Personendaten vor Verlust, vor Entwendung und gegen unbefugte Bearbeitung oder Kenntnisnahme geschützt sind.
@@ -391,8 +391,8 @@ Anhang
 [^12]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6699).
 [^13]: Fassung gemäss Anhang 2 Ziff. II 115 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^14]: SR 235.11
-[^15]: Fassung gemäss Anhang Ziff. 31 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^16]: SR 120.73
+[^15]: Fassung gemäss Anhang 2 Ziff. II 39 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^16]: SR 128.1
 [^17]: Aufgehoben durch Anhang Ziff. 31 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
 [^18]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6699).
 [^19]: Fassung gemäss Anhang 2 Ziff. II 115 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
