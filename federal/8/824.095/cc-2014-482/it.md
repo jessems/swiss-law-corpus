@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Ordinanza del 20 agosto 2014 sul sistema d'informazione del servizio civile"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2014-482-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2014-482-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul sistema d’informazione del servizio civile
 
-del 20 agosto 2014 (Stato 1° settembre 2023)
+del 20 agosto 2014 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -146,7 +146,7 @@ Il CIVI esercita la sorveglianza su:
 La sicurezza dei dati si fonda su:
 
 - a.[^13] gli articoli 1–6 dell’ordinanza del 31 agosto 2022[^14] sulla protezione dei dati;
-- b.[^15] l’ordinanza del 27 maggio 2020[^16] sui ciber-rischi;
+- b.[^15] l’ordinanza dell’8 novembre 2023[^16] sulla sicurezza delle informazioni;
 - c.[^17] ...[^18]
 
 <sup>2</sup> Le autorità, i privati e le istituzioni autorizzati secondo l’articolo 7 adottano i provvedimenti organizzativi e tecnici necessari secondo le disposizioni in materia di protezione dei dati affinché i loro dati personali siano protetti dalla perdita, dalla sottrazione e da trattamenti o consultazioni non autorizzati.
@@ -391,8 +391,8 @@ Allegato
 [^12]: Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6699).
 [^13]: Nuovo testo giusta l’all. 2 n. II 115 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^14]: RS 235.11
-[^15]: Nuovo testo giusta l’all. n. 31 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^16]: RS 120.73
+[^15]: Nuovo testo giusta l’all. 2 n. II 39 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^16]: RS 128.1
 [^17]: Abrogata dall’all. n. 31 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
 [^18]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6699).
 [^19]: Nuovo testo giusta l’all. 2 n. II 115 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).

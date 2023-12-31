@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Ordonnance du 20 août 2014 sur le système d'information du service civil"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2014-482-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-482-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le système d’information du service civil
 
-du 20 août 2014 (État le 1<sup>er</sup> septembre 2023)
+du 20 août 2014 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -145,7 +145,7 @@ Le CIVI exerce la surveillance:
 La sécurité des données est régie par les dispositions suivantes:
 
 - a.[^13] les art. 1 à 6 de l’ordonnance du 31 août 2022 sur la protection des données[^14];
-- b.[^15] l’ordonnance du 27 mai 2020 sur les cyberrisques[^16];
+- b.[^15] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^16];
 - c.[^17] …[^18]
 
 <sup>2</sup> Les autorités, les particuliers et les institutions privées autorisées en vertu de l’art. 7 prennent les mesures organisationnelles et techniques requises, conformément au droit de la protection des données, afin de protéger les données personnelles contre toute perte ou tout vol et contre tout traitement ou consultation non autorisés.
@@ -389,12 +389,12 @@ Annexe
 [^12]: Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6699).
 [^13]: Nouvelle teneur selon l’annexe 2 ch. II 115 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^14]: RS 235.11
-[^15]: Nouvelle teneur selon l’annexe ch. 31 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^16]: RS 120.73
+[^15]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^16]: RS 128.1
 [^17]: Abrogée par l’annexe ch. 31 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6699).
 [^19]: Nouvelle teneur selon l’annexe 2 ch. II 115 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^20]: RS 235.1
 [^21]: Nouvelle teneur selon l’annexe 2 ch. II 115 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^22]: [RO 2004 3633, 2007 4525, 2009 1119]
-[^23]: [RO 2004 3633, 2007 4525, 2009 1119]
+[^22]: [RO 2004 3633; 2007 4525; 2009 1119]
+[^23]: [RO 2004 3633; 2007 4525; 2009 1119]
