@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.250"
 title: "Verordnung des Grossen Rates über die Besoldung der Lehrpersonen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.250/versions/2448/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.250/versions/2740/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18090"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Grossen Rates über die Besoldung der Lehrpersonen \*
 
 (LBV)
 
-vom 18.11.1998 (Stand 01.01.2015)
+vom 18.11.1998 (Stand 01.01.2024)
 
 ###### § 1 Geltungsbereich
 
@@ -46,18 +46,16 @@ vom 18.11.1998 (Stand 01.01.2015)
 
 | Lehrpersonen | Lohnband |
 |---|---|
-| Lehrpersonen für Kindergärten \* | 2 \* |
-| Lehrpersonen für Textilarbeit/Werken sowie Hauswirtschaft \* | 2–4 |
-| Primarlehrpersonen \* | 3 |
+| Kindergarten- und Kindergarten-Unterstufen-Lehrpersonen, Primarlehrpersonen \* | 3 |
 | Sonderklassen- und Sonderschullehrpersonen \* | 4–6 |
 | Sekundarlehrpersonen \* | 6 |
-| Berufsschullehrpersonen \* | 4–8 |
+| Berufsfachschullehrpersonen \* | 4–8 |
 | Mittelschullehrpersonen \* | 4–8 |
-| Lehrpersonen für schulische Heilpädagogik \* | 4–6 \* |
+| Schulische Heilpädagoginnen und Schulische Heilpädagogen \* | 4–6 \* |
 
 <sup>2</sup> Der Regierungsrat regelt die Einreihung von weiteren Lehrberufen.
 
-<sup>3</sup> Lehrpersonen, die nicht über einen für die Einreihung des Unterrichtes an einer bestimmten Schulstufe oder einem bestimmten Schultypus erforderlichen Ausbildungsausweis verfügen, sind tiefer zu besolden. \*
+<sup>3</sup> Lehrpersonen, die nicht über einen für die Erteilung des Unterrichts an einer bestimmten Schulstufe oder einem bestimmten Schultypus erforderlichen Ausbildungsausweis verfügen, sind tiefer zu besolden. \*
 
 ###### § 4 Qualifikation
 
@@ -99,15 +97,11 @@ vom 18.11.1998 (Stand 01.01.2015)
 
 ###### § 11 \* Verweis auf die Besoldungsverordnung, Anhörung
 
-<sup>1</sup> Die Bestimmungen der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^3] betreffend die Besoldung unter besonderen Umständen, die Sozialzulagen[^4] und die generelle Besoldungsanpassung gelten auch für die gemäss dieser Verordnung besoldeten Lehrpersonen. \*
+<sup>1</sup> Die Bestimmungen der Verordnung des Grossen Rates über die Besoldung des Staatspersonals (BesVO)[^3] betreffend die Besoldung unter besonderen Umständen, die Auszahlung, die Kinder-, Ausbildungs- und Familienzulagen sowie die generelle Besoldungsanpassung gelten auch für die gemäss dieser Verordnung besoldeten Lehrpersonen. \*
 
 <sup>2</sup> Bei Besoldungsänderungen ist der Verband der Thurgauer Schulgemeinden anzuhören.
 
-###### § 12 \* …
-
-###### § 13 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^5].
+###### § 12–13 \* …
 
 ABl. 51/1999
 
@@ -139,28 +133,34 @@ ABl. 51/1999
 | § 2 Abs. 3 | 12.03.2014 | 01.01.2015 | eingefügt | 12/2014 |
 | § 3 Abs. 1 | 23.02.2005 | 01.01.2006 | geändert | 9/2005 |
 | § 3 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
-| § 3 Abs. 1, Tabelle, "Lehrpersonen für Kindergärten" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
-| § 3 Abs. 1, Tabelle, "Lehrpersonen für Kindergärten" / "Lohnband" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
-| § 3 Abs. 1, Tabelle, "Lehrpersonen für Textilarbeit/Werken sowie Hauswirtschaft" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
-| § 3 Abs. 1, Tabelle, "Primarlehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "" | 25.01.2023 | 01.01.2024 | aufgehoben | 5/2023 |
+| § 3 Abs. 1, Tabelle, "" / "Lohnband" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 3 Abs. 1, Tabelle, "" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "" | 25.01.2023 | 01.01.2024 | aufgehoben | 5/2023 |
+| § 3 Abs. 1, Tabelle, "Kindergarten- und Kindergarten-Unterstufen-Lehrpersonen, Primarlehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Kindergarten- und Kindergarten-Unterstufen-Lehrpersonen, Primarlehrpersonen" | 25.01.2023 | 01.01.2024 | umbenannt | 5/2023 |
 | § 3 Abs. 1, Tabelle, "Sonderklassen- und Sonderschullehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
 | § 3 Abs. 1, Tabelle, "Sekundarlehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
-| § 3 Abs. 1, Tabelle, "Berufsschullehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Berufsfachschullehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Berufsfachschullehrpersonen" | 25.01.2023 | 01.01.2024 | umbenannt | 5/2023 |
 | § 3 Abs. 1, Tabelle, "Mittelschullehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
-| § 3 Abs. 1, Tabelle, "Lehrpersonen für schulische Heilpädagogik" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
-| § 3 Abs. 1, Tabelle, "Lehrpersonen für schulische Heilpädagogik" / "Lohnband" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Schulische Heilpädagoginnen und Schulische Heilpädagogen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Schulische Heilpädagoginnen und Schulische Heilpädagogen" | 25.01.2023 | 01.01.2024 | umbenannt | 5/2023 |
+| § 3 Abs. 1, Tabelle, "Schulische Heilpädagoginnen und Schulische Heilpädagogen" / "Lohnband" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
 | § 3 Abs. 3 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 3 Abs. 3 | 25.01.2023 | 01.01.2024 | geändert | 5/2023 |
 | § 4 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
 | § 5 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
 | § 6 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
 | § 8 Abs. 2 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
 | § 11 | 22.10.2003 | 01.01.2004 | geändert | 43/2003 |
 | § 11 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 11 Abs. 1 | 25.01.2023 | 01.01.2024 | geändert | 5/2023 |
 | § 12 | 22.10.2003 | 01.01.2004 | geändert | 43/2003 |
 | § 12 | 12.03.2014 | 01.01.2015 | aufgehoben | 12/2014 |
+| § 13 | 25.01.2023 | 01.01.2024 | aufgehoben | 5/2023 |
 
 [^1]: Diese Beträge basieren auf dem Stand 1. Januar 2013.
 [^2]: Diese Beträge basieren auf dem Stand 1. Januar 2013.
 [^3]: RB 177.22
-[^4]: Heute: Familienzulagen, vgl. Bundesgesetz über die Familienzulagen und Finanzhilfen an Familienorganisationen (FamZG; SR 836.2)
-[^5]: In Kraft gesetzt auf den 1. Januar 2000.
