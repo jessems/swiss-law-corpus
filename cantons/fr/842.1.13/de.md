@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220438/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/259224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 842.1.13
 Verordnung über die Verbilligung der
 Krankenkassenprämien (VKP)
-vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2022)
+vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Ausführungsgesetz vom 24. November 1995 zum Bundesgesetz über die Krankenversicherung (KVGG);
@@ -39,10 +39,11 @@ Anspruchsberechtigte (Art. 12 KVGG)
 1
 Anspruch auf Prämienverbilligung haben Versicherte und Familien, deren
 jährliches anrechenbares Einkommen folgende Grenzen nicht erreicht:
-a) 36'000 Franken für alleinstehende Personen;
+a) 37'000 Franken für alleinstehende Personen;
 b) 43'400 Franken für alleinstehende Personen mit einem oder mehreren
 unterhaltsberechtigten Kindern;
-c) 63'000 Franken für Ehepaare und eingetragene Partnerschaften.
+c) 65'000 Franken für Ehepaare und eingetragene Partnerschaften.
+
 1
 
 842.1.13
@@ -152,6 +153,8 @@ oder aus dem Ausland soeben im Kanton Freiburg niedergelassen, entspricht das an
 des steuerbaren Vermögens. Das anrechenbare Einkommen wird anhand des tatsächlichen Einkommens während des Kalenderjahrs bestimmt. Allerdings kann die AHV-Kasse das Dossier überprüfen und
 das Einkommen auf ein Jahreseinkommen umrechnen, wenn erwiesen
 ist, dass die versicherte Person ein regelmässiges und dauerhaftes Einkommen erzielt.
+c) Wird eine quellensteuerpflichtige Person nach Artikel 73a und 73b des
+Gesetzes über die direkten Kantonssteuern (DStG) nachträglich ordentlich veranlagt, so wird das anrechenbare Einkommen gemäss Berechnungsregel in Artikel 5 Abs. 1 VKP anhand der nachträglichen ordentlichen Steuerveranlagung bestimmt.
 3
 Zivilstandsänderungen (Heirat, eingetragene Partnerschaft, Scheidung und
 Todesfall eines Ehegatten) sowie Trennungen, die ab dem 1. Januar des laufenden Jahres eintreten, werden erst ab dem 1. Tag des folgenden Jahres auf
@@ -176,7 +179,6 @@ bei der Berechnung der Einkommensgrenze dem Elternteil angerechnet,
 der das höhere anrechenbare Einkommen hat.
 b) Bei ungeteilter Obhut für getrennte oder geschiedene Eltern wird das
 Kind bei der Berechnung der Einkommensgrenze dem Elternteil angerechnet, der die alleinige Obhut hat.
-c) Bei unverheirateten Paaren wird das Kind bei der Berechnung der Einkommensgrenze dem Elternteil angerechnet, der das höhere anrechenbare Einkommen hat.
 
 4
 
@@ -184,9 +186,10 @@ c) Bei unverheirateten Paaren wird das Kind bei der Berechnung der Einkommensgre
 
 Krankenversicherung, Prämienverbilligung – V
 
-d)
+c)
 
-Wird der Unterhaltsbeitrag zugunsten des volljährigen Kindes nicht
+Bei unverheirateten Paaren wird das Kind bei der Berechnung der Einkommensgrenze dem Elternteil angerechnet, der das höhere anrechenbare Einkommen hat.
+d) Wird der Unterhaltsbeitrag zugunsten des volljährigen Kindes nicht
 mehr besteuert und kann dieser auch nicht mehr von den Steuern der
 getrennten oder geschiedenen Eltern abgezogen werden, so wird das
 Kind auf schriftlichen Antrag der betroffenen Person dem Elternteil
@@ -207,12 +210,23 @@ wurde. Diese ist notwendig für den Entscheid.
 b) Lässt sich eine der ordentlichen Steuer unterliegende, materielle Sozialhilfe beziehende Person aus dem Ausland im Kanton Freiburg nieder,
 so wird ein provisorischer Entscheid anhand des Budgets, das vom zuständigen regionalen Sozialdienstes eingereicht wird, gefällt. Unter Berücksichtigung von Artikel 20 KVGG, prüft die AHV-Kasse den Anspruch rückwirkend, sobald ihr die Steuerveranlagung im Sinne von
 Buchstaben a oben vorliegt.
+9
+Hat sich der Zivilstand einer versicherten Person, die materielle Sozialhilfe
+bezieht, geändert (nur Trennung oder Scheidung), so wird anhand der Steuererklärung, die vom zuständigen regionalen Sozialdienst eingereicht wird, und
+nur auf begründetes Gesuch hin, ein provisorischer Entscheid ausgestellt. Die
+AHV-Kasse prüft unter Berücksichtigung von Artikel 20 KVGG den Anspruch rückwirkend, sobald ihr die Steuerveranlagung im Sinne von Buchstabe a des vorangehenden Absatzes vorliegt.
 Art. 6
 Höhe der Prämienverbilligung (Art. 15 KVGG)
 1
 Die Ansätze der Prämienverbilligung werden in der Tabelle im Anhang
 festgesetzt.
-2
+
+5
+
+842.1.13
+
+Krankenversicherung, Prämienverbilligung – V
+
 Für Kinder beträgt der Ansatz der Verbilligung mindestens 80 % der regionalen Durchschnittsprämie, und für junge Erwachsene in Ausbildung bis zum
 25. Altersjahr beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen Durchschnittsprämie.
 3
@@ -222,12 +236,7 @@ nächsten Franken.
 4
 Die Prämienverbilligung darf nicht höher sein als die volle Nettoprämie für
 die obligatorische Krankenpflegeversicherung der versicherten Person.
-
-5
-
-842.1.13
-
-Krankenversicherung, Prämienverbilligung – V
+2
 
 Art. 7
 
@@ -253,27 +262,14 @@ Person geschuldete Nettoprämie der obligatorischen Krankenpflegeversicherung, s
 Die AHV-Kasse ist zuständig, die Einzelheiten der Rückzahlungen zu regeln und entsprechend dem Bundesrecht vom Versicherer die persönlichen
 Angaben der versicherten Personen zu verlangen.
 Art. 8a
-Übergangsbestimmung
-1
-Versicherte, die in der ehemaligen Gemeinde Clavaleyres Wohnsitz haben,
-können für die Jahre 2022 und 2023 bei der AHV-Ausgleichskasse des
-Kantons Freiburg ein Gesuch zur Verbilligung der Krankenkassenprämien
-einreichen.
-2
-Sind die Steuerdaten (Steuerveranlagung oder Quellensteuer) der Kantonalen Steuerverwaltung des Staates Freiburg zum Zeitpunkt der Berechnung
-des Anspruchs noch nicht verfügbar, so erfolgt die Berechnung auf den Besteuerungsgrundlagen des Kantons Bern.
-3
-Für die Berechnung des anrechenbaren Einkommens gelten die Bestimmungen von Artikel 5 Abs. 1, jedoch mit den Zahlen der verfügbaren Veranlagung des Kantons Bern oder des Kantons Freiburg.
+
+…
 
 6
 
 842.1.13
 
 Krankenversicherung, Prämienverbilligung – V
-
-Für quellensteuerpflichtige Personen gelten die Bestimmungen von Artikel
-5 Abs. 2 unter Berücksichtigung des im Kanton Bern oder im Kanton Freiburg steuerbaren Bruttoeinkommens.
-4
 
 Art. 9
 Aufhebung bisherigen Rechts
@@ -341,6 +337,11 @@ Beschluss
 28.06.2021
 14.09.2021
 12.10.2021
+09.10.2023
+09.10.2023
+09.10.2023
+09.10.2023
+09.10.2023
 
 Berührtes Element
 Erlass
@@ -371,6 +372,11 @@ Art. 5 Abs. 6, a)
 Art. 5 Abs. 6, b)
 Art. 8a
 Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, c)
+Art. 5 Abs. 2, c)
+Art. 5 Abs. 9
+Art. 8a
 
 Änderungstyp
 Grunderlass
@@ -401,6 +407,11 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
 
 Inkrafttreten
 01.01.2012
@@ -431,6 +442,11 @@ Inkrafttreten
 01.01.2017
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle (ASF seit 2002)
 2011_111
@@ -461,40 +477,35 @@ Quelle (ASF seit 2002)
 2021_077
 2021_113
 2021_129
+2023_082
+2023_082
+2023_082
+2023_082
+2023_082
 
 Inkrafttreten
 01.01.2012
 01.01.2014
 01.01.2015
 01.01.2017
+01.01.2024
 01.01.2020
 01.01.2022
+01.01.2024
 01.01.2017
 01.01.2014
-01.01.2015
-01.01.2017
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2017
-01.01.2017
 
 Quelle (ASF seit 2002)
 2011_111
 2013_067
 2014_083
 2016_129
+2023_082
 2019_081
 2021_129
+2023_082
 2021_077
 2013_067
-2014_083
-2016_129
-2012_109
-2013_067
-2014_083
-2016_129
-2021_077
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -502,25 +513,15 @@ Erlass
 Art. 2
 Art. 3
 Art. 3
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, c)
 Art. 3 Abs. 1, c)
 Art. 3 Abs. 1, c)
 Art. 3 Abs. 4
 Art. 4
-Art. 4
-Art. 4
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5 Abs. 5
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -536,17 +537,12 @@ Beschluss
 27.08.2013
 04.11.2014
 11.10.2016
+09.10.2023
 14.10.2019
 12.10.2021
+09.10.2023
 28.06.2021
 27.08.2013
-04.11.2014
-11.10.2016
-20.11.2012
-27.08.2013
-04.11.2014
-11.10.2016
-28.06.2021
 
 8
 
@@ -554,8 +550,17 @@ Beschluss
 
 Krankenversicherung, Prämienverbilligung – V
 Berührtes Element
+Art. 4
+Art. 4
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5 Abs. 2, c)
+Art. 5 Abs. 5
 Art. 5 Abs. 6, a)
 Art. 5 Abs. 6, b)
+Art. 5 Abs. 9
 Art. 6
 Art. 6
 Art. 6
@@ -566,6 +571,7 @@ Art. 7a
 Art. 7a
 Art. 7a
 Art. 8a
+Art. 8a
 Anhang 1
 
 Änderungstyp
@@ -575,17 +581,36 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 
 Beschluss
+04.11.2014
+11.10.2016
+20.11.2012
+27.08.2013
+04.11.2014
+11.10.2016
+09.10.2023
 28.06.2021
 28.06.2021
+28.06.2021
+09.10.2023
 20.11.2012
 27.08.2013
 04.11.2014
@@ -596,13 +621,23 @@ Beschluss
 27.08.2013
 04.11.2014
 14.09.2021
+09.10.2023
 11.10.2016
 
 9
 
 Inkrafttreten
+01.01.2015
+01.01.2017
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2017
+01.01.2024
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2024
 01.01.2013
 01.01.2014
 01.01.2015
@@ -613,11 +648,21 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2022
+01.01.2024
 01.01.2017
 
 Quelle (ASF seit 2002)
+2014_083
+2016_129
+2012_109
+2013_067
+2014_083
+2016_129
+2023_082
 2021_077
 2021_077
+2021_077
+2023_082
 2012_109
 2013_067
 2014_083
@@ -628,6 +673,7 @@ Quelle (ASF seit 2002)
 2013_067
 2014_083
 2021_113
+2023_082
 2016_129
 
 842.1.13
