@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/553"
 title: "Ordinanza del 2 settembre 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà (OCRDPP)"
 short: "OCRDPP"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2009-553-20200101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2009-553-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Catasto delle restrizioni di diritto pubblico <br>della proprie
 
 (OCRDPP)
 
-del 2 settembre 2009 (Stato 1° gennaio 2020)
+del 2 settembre 2009 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -137,23 +137,23 @@ L’estratto contiene almeno:
 - c. le indicazioni concernenti le basi legali di cui all’articolo 3 lettera d;
 - d. le informazioni concernenti le modifiche previste o in corso delle restrizioni di diritto pubblico della proprietà di cui all’articolo 8*b* capoverso 1 lettera a.
 
-<sup>3</sup> I dati concernenti le restrizioni di diritto pubblico della proprietà sono sovrapposti al livello d’informazione «Beni immobili» della misurazione ufficiale.
+<sup>3</sup> I dati concernenti le restrizioni di diritto pubblico della proprietà sono sovrapposti ai confini dei fondi secondo i dati della misurazione ufficiale.[^15]
 
 <sup>4</sup> L’estratto informa circa quali contenuti del Catasto vi sono rappresentati e quali vi sono stati omessi.
 
 <sup>5</sup> L’Ufficio federale di topografia emana istruzioni in merito all’allestimento e alla rappresentazione di estratti.
 
-###### Art. 11 e 12[^15]
+###### Art. 11 e 12[^16]
 
 ###### Art. 13 Servizio di ricerca
 
-L’Ufficio federale di topografia rende possibile l’accesso ai Catasti dei Cantoni mediante un servizio di ricerca giusta l’articolo 36 lettera b OGI[^16].
+L’Ufficio federale di topografia rende possibile l’accesso ai Catasti dei Cantoni mediante un servizio di ricerca giusta l’articolo 36 lettera b OGI[^17].
 
 # Sezione 5: Autenticazione
 
 ###### Art. 14 Estratti autenticati
 
-<sup>1</sup> Il Cantone può prevedere l’autenticazione di estratti. Nomina l’ufficio competente per l’allestimento e il rilascio di estratti autenticati.[^17]
+<sup>1</sup> Il Cantone può prevedere l’autenticazione di estratti. Nomina l’ufficio competente per l’allestimento e il rilascio di estratti autenticati.[^18]
 
 <sup>2</sup> Gli estratti autenticati sono rilasciati su richiesta.
 
@@ -162,15 +162,15 @@ L’Ufficio federale di topografia rende possibile l’accesso ai Catasti dei Ca
 Mediante l’autenticazione è ufficialmente attestato che:
 
 - a. i dati riprodotti corrispondono allo stato del Catasto alla data indicata;
-- b. che il livello d’informazione «Beni immobili» corrisponde allo stato alla data indicata.
+- b.[^19] i confini dei fondi secondo i dati della misurazione ufficiale corrispondano allo stato alla data indicata.
 
 <sup>4</sup> I Cantoni disciplinano i dettagli della procedura di autenticazione.
 
-###### Art. 15[^18]
+###### Art. 15[^20]
 
 # Sezione 6: ...
 
-###### Art. 16[^19]
+###### Art. 16[^21]
 
 # Sezione 7: Organizzazione
 
@@ -198,7 +198,7 @@ Esso può segnatamente:
 
 <sup>3</sup> L’Ufficio federale di topografia mette a disposizione per tutti i modelli stabiliti dalla Confederazione strumenti di verifica accessibili a chiunque.
 
-###### Art. 18a[^20] Accordo amministrativo con il Liechtenstein
+###### Art. 18a[^22] Accordo amministrativo con il Liechtenstein
 
 Il DDPS può concludere con il Principato del Liechtenstein un accordo di diritto internazionale denunciabile e di durata limitata concernente il trasferimento integrale o parziale di compiti relativi al Catasto delle restrizioni di diritto pubblico della proprietà del Liechtenstein all’Ufficio federale di topografia, in particolare riguardo al supporto e al controllo della tenuta del Catasto e all’alta vigilanza ai sensi dell’articolo 18.
 
@@ -215,13 +215,13 @@ Il DDPS definisce la strategia della Confederazione per il Catasto.
 Nel quadro dei crediti autorizzati, i contributi della Confederazione sono:
 
 - a. impiegati in ragione di al massimo il 10 per cento in qualità di contributi globali per progetti prioritari;
-- b.[^21] versati in ragione di almeno il 90 per cento in qualità di contributi globali ai costi d’esercizio e di sviluppo sostenuti dai Cantoni.
+- b.[^23] versati in ragione di almeno il 90 per cento in qualità di contributi globali ai costi d’esercizio e di sviluppo sostenuti dai Cantoni.
 
 <sup>2</sup> L’entità del contributo globale per progetti prioritari è convenuta dal DDPS con il Cantone di volta in volta interessato.
 
 <sup>3</sup>
 
-Le risorse per i contributi globali ai costi d’esercizio e di sviluppo sostenuti dai Cantoni sono calcolate in modo da coprire in media circa la metà dei costi d’esercizio e di sviluppo stimati dei Cantoni. Esse sono ripartite tra i singoli Cantoni come segue:[^22]
+Le risorse per i contributi globali ai costi d’esercizio e di sviluppo sostenuti dai Cantoni sono calcolate in modo da coprire in media circa la metà dei costi d’esercizio e di sviluppo stimati dei Cantoni. Esse sono ripartite tra i singoli Cantoni come segue:[^24]
 
 - a. un quinto suddiviso tra i Cantoni in parti uguali;
 - b. tre quinti suddivisi tra i Cantoni in base al rispettivo numero di abitanti;
@@ -262,7 +262,7 @@ L’Ufficio federale di topografia sospende totalmente o in parte i pagamenti ra
 
 <sup>2</sup> Se, al termine della durata del programma, risulta che la prestazione è stata eseguita solo parzialmente, l’Ufficio federale di topografia ne esige la corretta esecuzione da parte del Cantone, stabilendo un termine adeguato.
 
-<sup>3</sup> Se le lacune non sono colmate o la sottrazione allo scopo non è annullata, la restituzione è retta dagli articoli 28 e 29 della legge federale del 5 ottobre 1990[^23] sugli aiuti finanziari e le indennità.
+<sup>3</sup> Se le lacune non sono colmate o la sottrazione allo scopo non è annullata, la restituzione è retta dagli articoli 28 e 29 della legge federale del 5 ottobre 1990[^25] sugli aiuti finanziari e le indennità.
 
 # Sezione 9: Partecipazione
 
@@ -276,19 +276,19 @@ Nel quadro della preparazione di direttive della Confederazione rientranti nel c
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-###### Art. 26 a 30[^24]
+###### Art. 26 a 30[^26]
 
-###### Art. 31[^25] Organo di accompagnamento
+###### Art. 31[^27] Organo di accompagnamento
 
 <sup>1</sup> L’Ufficio federale di topografia istituisce un organo di accompagnamento per il coordinamento dell’introduzione e dello sviluppo del Catasto e per la sorveglianza e l’accompagnamento della valutazione di cui all’articolo 43 LGI.
 
-<sup>2</sup> L’organo di accompagnamento è composto di rappresentanti delle conferenze specialistiche cantonali, dei competenti servizi specializzati della Confederazione, dei Comuni e dell’organo di coordinamento della Confederazione di cui all’articolo 48 OGI[^26].
+<sup>2</sup> L’organo di accompagnamento è composto di rappresentanti delle conferenze specialistiche cantonali, dei competenti servizi specializzati della Confederazione, dei Comuni e dell’organo di coordinamento della Confederazione di cui all’articolo 48 OGI[^28].
 
 <sup>3</sup> L’organo di accompagnamento consiglia l’Ufficio federale di topografia durante l’introduzione e lo sviluppo del Catasto fino a quattro anni d’esercizio dopo la conclusione della valutazione.
 
 <sup>4</sup> L’Ufficio federale di topografia stabilisce in dettaglio i compiti e l’organizzazione dell’organo di accompagnamento.
 
-###### Art. 32[^27] Termine per la valutazione
+###### Art. 32[^29] Termine per la valutazione
 
 Il termine per la valutazione ai sensi dell’articolo 43 capoverso 1 LGI si conclude il 31 dicembre 2021.
 
@@ -304,7 +304,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^28]
+…[^30]
 
 [^1]: RS 210
 [^2]: RS 510.62
@@ -320,17 +320,19 @@ Le ordinanze qui appresso sono modificate come segue:
 [^12]: RS 510.620
 [^13]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
 [^14]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
-[^15]: Abrogati dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
-[^16]: RS 510.620
-[^17]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
-[^18]: Abrogato dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
-[^19]: Abrogato dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
-[^20]: Introdotto dal n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
-[^21]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
-[^22]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
-[^23]: RS 616.1
-[^24]: Abrogati dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
-[^25]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
-[^26]: RS 510.620
+[^15]: Nuovo testo giusta l’all. n. 7 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^16]: Abrogati dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
+[^17]: RS 510.620
+[^18]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^19]: Nuovo testo giusta l’all. n. 7 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^20]: Abrogato dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
+[^21]: Abrogato dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
+[^22]: Introdotto dal n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^23]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^24]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^25]: RS 616.1
+[^26]: Abrogati dal n. I dell’O del 20 set. 2019, con effetto dal 1° gen. 2020 (RU 2019 3095).
 [^27]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
-[^28]: Le mod. possono essere consultate alla RU 2009 4723.
+[^28]: RS 510.620
+[^29]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3095).
+[^30]: Le mod. possono essere consultate alla RU 2009 4723.

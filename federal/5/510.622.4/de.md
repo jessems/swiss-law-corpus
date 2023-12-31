@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/553"
 title: "Verordnung vom 2. September 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV)"
 short: "ÖREBKV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2009-553-20200101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/553/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2009-553-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Kataster der öffentlich-rechtlichen<br>Eigentumsbeschr�
 
 (ÖREBKV)
 
-vom 2. September 2009 (Stand am 1. Januar 2020)
+vom 2. September 2009 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -137,23 +137,23 @@ Er enthält mindestens:
 - c. die Hinweise auf die gesetzlichen Grundlagen nach Artikel 3 Buchstabe d;
 - d. Informationen über geplante oder laufende Änderungen öffentlich-rechtlicher Eigentumsbeschränkungen nach Artikel 8*b*Absatz 1 Buchstabe a.
 
-<sup>3</sup> Die Daten über öffentlich-rechtliche Eigentumsbeschränkungen werden der Informationsebene Liegenschaften der amtlichen Vermessung überlagert.
+<sup>3</sup> Die Daten über öffentlich-rechtliche Eigentumsbeschränkungen werden den Grenzen der Grundstücke gemäss den Daten der amtlichen Vermessung überlagert. [^15]
 
 <sup>4</sup> Der Auszug informiert darüber, welche Inhalte des Katasters dargestellt und welche Inhalte weggelassen werden.
 
 <sup>5</sup> Das Bundesamt für Landestopografie erlässt Weisungen über die Erstellung und Darstellung von Auszügen.
 
-###### Art. 11 und 12[^15]
+###### Art. 11 und 12[^16]
 
 ###### Art. 13 Suchdienst
 
-Das Bundesamt für Landestopografie ermöglicht den Zugang zu den Katastern der Kantone durch einen Suchdienst nach Artikel 36 Buchstabe b GeoIV[^16].
+Das Bundesamt für Landestopografie ermöglicht den Zugang zu den Katastern der Kantone durch einen Suchdienst nach Artikel 36 Buchstabe b GeoIV[^17].
 
 # 5. Abschnitt: Beglaubigung
 
 ###### Art. 14 Beglaubigter Auszug
 
-<sup>1</sup> Der Kanton kann die Beglaubigung von Auszügen vorsehen. Er bezeichnet die für die Erstellung und Abgabe beglaubigter Auszüge zuständige Stelle.[^17]
+<sup>1</sup> Der Kanton kann die Beglaubigung von Auszügen vorsehen. Er bezeichnet die für die Erstellung und Abgabe beglaubigter Auszüge zuständige Stelle.[^18]
 
 <sup>2</sup> Beglaubigte Auszüge werden auf Antrag abgegeben.
 
@@ -162,15 +162,15 @@ Das Bundesamt für Landestopografie ermöglicht den Zugang zu den Katastern der 
 Mit der Beglaubigung wird amtlich bestätigt:
 
 - a. dass die wiedergegebenen Daten dem mit Datum bezeichneten Stand des Katasters entsprechen;
-- b. dass die Informationsebene Liegenschaften dem mit Datum bezeichneten Stand entspricht.
+- b. [^19] dass die Grenzen der Grundstücke gemäss den Daten der amtlichen Vermessung dem mit Datum bezeichneten Stand entsprechen.
 
 <sup>4</sup> Der Kanton regelt die Einzelheiten des Beglaubigungsverfahrens.
 
-###### Art. 15[^18]
+###### Art. 15[^20]
 
 # 6. Abschnitt: …
 
-###### Art. 16[^19]
+###### Art. 16[^21]
 
 # 7. Abschnitt: Organisation
 
@@ -198,7 +198,7 @@ Es kann namentlich:
 
 <sup>3</sup> Es stellt für alle vom Bund vorgegebenen Modelle allgemein zugängliche Prüfinstrumente zur Verfügung.
 
-###### Art. 18a[^20] Verwaltungsvereinbarung mit Liechtenstein
+###### Art. 18a[^22] Verwaltungsvereinbarung mit Liechtenstein
 
 Das VBS kann mit dem Fürstentum Liechtenstein einen kündbaren und befristeten völkerrechtlichen Vertrag über die vollständige oder teilweise Übertragung von Aufgaben betreffend den liechtensteinischen Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen an das Bundesamt für Landestopografie abschliessen, namentlich betreffend die Unterstützung und Kontrolle der Katasterführung und die Oberaufsicht über den Kataster im Sinne von Artikel 18.
 
@@ -215,13 +215,13 @@ Das VBS legt die Strategie des Bundes für den Kataster fest.
 Von den Bundesbeiträgen werden im Rahmen der bewilligten Kredite:
 
 - a. höchstens 10 Prozent als Globalbeiträge für Schwergewichtsprojekte verwendet;
-- b.[^21] mindestens 90 Prozent als Globalbeiträge an die Betriebs- und Weiterentwicklungskosten der Kantone ausgerichtet.
+- b.[^23] mindestens 90 Prozent als Globalbeiträge an die Betriebs- und Weiterentwicklungskosten der Kantone ausgerichtet.
 
 <sup>2</sup> Die Höhe des Globalbeitrags für Schwergewichtsprojekte wird zwischen dem VBS und dem jeweils betroffenen Kanton ausgehandelt.
 
 <sup>3</sup>
 
-Die Mittel für die Globalbeiträge an die Betriebs- und Weiterentwicklungskosten der Kantone werden so bemessen, dass sie durchschnittlich rund die Hälfte der geschätzten Betriebs- und Weiterentwicklungskosten der Kantone decken. Sie werden wie folgt auf die einzelnen Kantone aufgeteilt:[^22]
+Die Mittel für die Globalbeiträge an die Betriebs- und Weiterentwicklungskosten der Kantone werden so bemessen, dass sie durchschnittlich rund die Hälfte der geschätzten Betriebs- und Weiterentwicklungskosten der Kantone decken. Sie werden wie folgt auf die einzelnen Kantone aufgeteilt:[^24]
 
 - a. ein Fünftel zu gleichen Teilen auf alle Kantone;
 - b. drei Fünftel nach der Einwohnerzahl der Kantone;
@@ -262,7 +262,7 @@ Das Bundesamt für Landestopografie hält die Tranchenzahlungen während der Pro
 
 <sup>2</sup> Stellt sich nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so verlangt das Bundesamt für Landestopografie vom Kanton Nachbesserung; es setzt ihm dafür eine angemessene Frist.
 
-<sup>3</sup> Werden die Mängel nicht behoben oder wird eine Zweckentfremdung nicht rückgängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 1990[^23].
+<sup>3</sup> Werden die Mängel nicht behoben oder wird eine Zweckentfremdung nicht rückgängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 1990[^25].
 
 # 9. Abschnitt: Mitwirkung
 
@@ -276,19 +276,19 @@ Bei der Vorbereitung von Vorgaben des Bundes im Geltungsbereich dieser Verordnun
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-###### Art. 26–30[^24]
+###### Art. 26–30[^26]
 
-###### Art. 31[^25] Begleitgremium
+###### Art. 31[^27] Begleitgremium
 
 <sup>1</sup> Zur Koordination der Einführung und der Weiterentwicklung des Katasters sowie zur Überwachung und Begleitung der Evaluation nach Artikel 43 GeoIG setzt das Bundesamt für Landestopografie ein Begleitgremium ein.
 
-<sup>2</sup> Dieses setzt sich zusammen aus Vertreterinnen und Vertretern der kantonalen Fachkonferenzen, der zuständigen Fachstellen des Bundes, der Gemeinden sowie des Koordinationsorgans nach Artikel 48 GeoIV[^26].
+<sup>2</sup> Dieses setzt sich zusammen aus Vertreterinnen und Vertretern der kantonalen Fachkonferenzen, der zuständigen Fachstellen des Bundes, der Gemeinden sowie des Koordinationsorgans nach Artikel 48 GeoIV[^28].
 
 <sup>3</sup> Es berät das Bundesamt für Landestopografie während der Einführung und der Weiterentwicklung bis vier Betriebsjahre nach Abschluss der Evaluation.
 
 <sup>4</sup> Das Bundesamt für Landestopografie legt die Aufgaben und die Organisation des Begleitgremiums im Einzelnen fest.
 
-###### Art. 32[^27] Frist für die Evaluation
+###### Art. 32[^29] Frist für die Evaluation
 
 Die Frist für die Evaluation nach Artikel 43 Absatz 1 GeoIG endet am 31. Dezember 2021.
 
@@ -302,7 +302,7 @@ Anhang
 
 # Aufhebung und Änderung bisherigen Rechts
 
-…[^28]
+…[^30]
 
 [^1]: SR 210
 [^2]: SR 510.62
@@ -318,17 +318,19 @@ Anhang
 [^12]: SR 510.620
 [^13]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
 [^14]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
-[^15]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
-[^16]: SR 510.620
-[^17]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
-[^18]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
-[^19]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
-[^20]: Eingefügt durch Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
-[^21]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
-[^22]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
-[^23]: SR 616.1
-[^24]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
-[^25]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
-[^26]: SR 510.620
+[^15]: Fassung gemäss Anhang Ziff. 7 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^16]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
+[^17]: SR 510.620
+[^18]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^19]: Fassung gemäss Anhang Ziff. 7 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^20]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
+[^21]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
+[^22]: Eingefügt durch Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^23]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^24]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^25]: SR 616.1
+[^26]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3095).
 [^27]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
-[^28]: Die Änderungen können unter AS 2009 4723 konsultiert werden.
+[^28]: SR 510.620
+[^29]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3095).
+[^30]: Die Änderungen können unter AS 2009 4723 konsultiert werden.
