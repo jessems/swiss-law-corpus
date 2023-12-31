@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Lescha federala dals 24 da mars 2006 davart ils supplements da famiglia (Lescha davart ils supplements da famiglia, LSFam)"
 short: "LSFam"
 lang: "rm"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2008-51-20220101-rm-xml-11.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-2008-51-20240101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart ils supplements da famiglia<br>ed ils agids finanzials
 
 (Lescha davart ils supplements da famiglia, LSFam)
 
-dals 24 da mars 2006 (versiun dal 1. da schaner 2022)
+dals 24 da mars 2006 (versiun dal 1. da schaner 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -30,9 +30,9 @@ concluda:
 
 ###### Art. 1
 
-<sup>1</sup> Las disposiziuns da la Lescha federala dals 6 d’october 2000[^8] davart la part generala dal dretg d’assicuranza sociala (LPGA) èn applitgablas per ils supplements da famiglia, uschenavant che questa lescha na prevesa betg expressivamain ina divergenza da la LPGA. L’artitgel 76 alinea 2 e l’artitgel 78 LPGA n’èn betg applitgabels.
+<sup>1</sup> Las disposiziuns da la Lescha federala dals 6 d’october 2000[^8] davart la part generala dal dretg d’assicuranza sociala (LPGA) èn applitgablas per ils supplements da famiglia, uschenavant che questa lescha na prevesa betg expressivamain ina divergenza da la LPGA. Ils artitgels 76 alineas 1<sup>bis</sup> e 2 e 78 LPGA n’èn betg applitgabels.[^9]
 
-<sup>2</sup> Las disposiziuns da la LPGA n’èn betg applitgablas per ils agids finanzials ad organisaziuns da famiglias.[^9]
+<sup>2</sup> Las disposiziuns da la LPGA n’èn betg applitgablas per ils agids finanzials ad organisaziuns da famiglias.[^10]
 
 # Chapitel 2 Disposiziuns generalas
 
@@ -46,12 +46,12 @@ Supplements da famiglia èn prestaziuns finanzialas unicas u periodicas che vegn
 
 Ils supplements da famiglia tenor questa lescha cumpiglian:
 
-- a. il supplement per uffants: el vegn pajà a partir dal cumenzament dal mais da naschientscha da l’uffant fin la fin dal mais che l’uffant cumplenescha il 16. onn da vegliadetgna; sche l’uffant ha il dretg d’in supplement da scolaziun gia avant la cumplenida dal 16. onn da vegliadetgna, vegn pajà quest supplement empè dal supplement per uffants; sche l’uffant è incapabel da gudagnar (art. 7 LPGA[^10]), vegn pajà il supplement per uffants fin la fin dal mais ch’el cumplenescha il 20. onn da vegliadetgna;
-- b. il supplement per scolaziun: el vegn pajà a partir dal cumenzament dal mais che l’uffant cumenza ina scolaziun postobligatorica, il pli baud dentant a partir dal cumenzament dal mais ch’el cumplenescha il 15. onn da vegliadetgna; sche l’uffant frequenta anc la scola obligatorica suenter la cumplenida dal 16. onn da vegliadetgna, vegn il supplement per scolaziun pajà a partir dal cumenzament dal mais suandant; il supplement per scolaziun vegn pajà fin che l’uffant ha terminà la scolaziun, maximalmain dentant fin la fin dal mais ch’el cumplenescha il 25. onn da vegliadetgna.[^11]
+- a. il supplement per uffants: el vegn pajà a partir dal cumenzament dal mais da naschientscha da l’uffant fin la fin dal mais che l’uffant cumplenescha il 16. onn da vegliadetgna; sche l’uffant ha il dretg d’in supplement da scolaziun gia avant la cumplenida dal 16. onn da vegliadetgna, vegn pajà quest supplement empè dal supplement per uffants; sche l’uffant è incapabel da gudagnar (art. 7 LPGA[^11]), vegn pajà il supplement per uffants fin la fin dal mais ch’el cumplenescha il 20. onn da vegliadetgna;
+- b. il supplement per scolaziun: el vegn pajà a partir dal cumenzament dal mais che l’uffant cumenza ina scolaziun postobligatorica, il pli baud dentant a partir dal cumenzament dal mais ch’el cumplenescha il 15. onn da vegliadetgna; sche l’uffant frequenta anc la scola obligatorica suenter la cumplenida dal 16. onn da vegliadetgna, vegn il supplement per scolaziun pajà a partir dal cumenzament dal mais suandant; il supplement per scolaziun vegn pajà fin che l’uffant ha terminà la scolaziun, maximalmain dentant fin la fin dal mais ch’el cumplenescha il 25. onn da vegliadetgna.[^12]
 
 <sup>2</sup> En lur urdens da supplements da famiglia pon ils chantuns prevair per ils supplements per uffants e per scolaziun tariffas minimalas pli autas che quellas ch’èn fixadas en l’artitgel 5. Els pon er prevair supplements da naschientscha e d’adopziun. Las disposiziuns da questa lescha valan er per quels supplements da famiglia. Autras prestaziuns ston vegnir regladas e finanziadas ordaifer ils urdens da supplements da famiglia. Ulteriuras prestaziuns ch’èn previsas tras in contract collectiv u individual da lavur u tras autras regulaziuns na valan betg sco supplements da famiglia en il senn da questa lescha.
 
-<sup>3</sup> Il supplement da naschientscha vegn pajà per mintga uffant ch’è naschì viv u suenter ina gravidanza d’almain 23 emnas. Il Cussegl federal po fixar ulteriuras premissas. Il supplement d’adopziun vegn pajà per mintga uffant minoren che vegn recepì en vista a l’adopziun posteriura. Nagin dretg a quest supplement na resulta tras l’adopziun d’in uffant tenor l’artitgel 264*c* dal Cudesch civil svizzer[^12].[^13]
+<sup>3</sup> Il supplement da naschientscha vegn pajà per mintga uffant ch’è naschì viv u suenter ina gravidanza d’almain 23 emnas. Il Cussegl federal po fixar ulteriuras premissas. Il supplement d’adopziun vegn pajà per mintga uffant minoren che vegn recepì en vista a l’adopziun posteriura. Nagin dretg a quest supplement na resulta tras l’adopziun d’in uffant tenor l’artitgel 264*c* dal Cudesch civil svizzer[^13].[^14]
 
 ###### Art. 4 Uffants che dattan dretg sin supplements
 
@@ -59,7 +59,7 @@ Ils supplements da famiglia tenor questa lescha cumpiglian:
 
 In dretg sin supplements da famiglia dattan:
 
-- a. uffants, cun ils quals igl exista ina relaziun da figlialanza en il senn dal Cudesch civil svizzer[^14];
+- a. uffants, cun ils quals igl exista ina relaziun da figlialanza en il senn dal Cudesch civil svizzer[^15];
 - b. uffants figliasters;
 - c. uffants confidads;
 - d. fragliuns sco er biadias e biadis da la persuna cun dretg sin supplements, sch’ella procura en moda predominanta per lur mantegniment.
@@ -90,8 +90,8 @@ Sche pliras persunas han in dretg sin supplements da famiglia per il medem uffan
 - b. a la persuna che ha la tgira genituriala u che l’aveva fin a la maiorennitad da l’uffant;
 - c. a la persuna, tar la quala l’uffant viva en emprima lingia u tar la quala el ha vivì en emprima lingia fin a sia maiorennitad;
 - d. a la persuna, per la quala l’urden da supplements da famiglia è applitgabel en il chantun da domicil da l’uffant;
-- e.[^15] a la persuna, da la quala l’entrada d’ina activitad da gudogn dependenta suttamessa a la AVS è la pli auta;
-- f.[^16] a la persuna, da la quala l’entrada d’ina activitad da gudogn independenta suttamessa a la AVS è la pli auta.
+- e.[^16] a la persuna, da la quala l’entrada d’ina activitad da gudogn dependenta suttamessa a la AVS è la pli auta;
+- f.[^17] a la persuna, da la quala l’entrada d’ina activitad da gudogn independenta suttamessa a la AVS è la pli auta.
 
 <sup>2</sup> Sch’ils dretgs sin supplements da famiglia da l’emprima e da la segunda persuna cun dretg sin supplements sa drizzan tenor ils urdens da supplements da famiglia da dus differents chantuns, ha la segunda persuna il dretg sin l’import che vegn calculà tenor la tariffa minimala legala en ses chantun, sche quel è pli aut che en l’auter chantun.
 
@@ -101,7 +101,7 @@ Persunas cun dretg sin supplements ch’èn obligadas da pajar contribuziuns da 
 
 ###### Art. 9 Pajament a terzas persunas
 
-<sup>1</sup> Sch’ils supplements da famiglia na vegnan betg duvrads per ils basegns da la persuna, a la quala els èn destinads, po questa persuna u sia represchentanza legala pretender ch’ils supplements da famiglia la vegnian pajads en divergenza da l’artitgel 20 alinea 1 LPGA[^17] er senza depender da l’assistenza.
+<sup>1</sup> Sch’ils supplements da famiglia na vegnan betg duvrads per ils basegns da la persuna, a la quala els èn destinads, po questa persuna u sia represchentanza legala pretender ch’ils supplements da famiglia la vegnian pajads en divergenza da l’artitgel 20 alinea 1 LPGA[^18] er senza depender da l’assistenza.
 
 <sup>2</sup> Sin ina dumonda motivada ed en divergenza da l’artitgel 20 alinea 1 LPGA po il supplement per scolaziun vegnir pajà directamain a l’uffant maioren.
 
@@ -111,7 +111,7 @@ Ils supplements da famiglia na suttastattan betg a l’execuziun sfurzada.
 
 # Chapitel 3 Urdens da supplements da famiglia
 
-## Partiziun 1 Persunas cun activitad da gudogn en professiuns betg agriculas[^18]
+## Partiziun 1 Persunas cun activitad da gudogn en professiuns betg agriculas[^19]
 
 ###### Art. 11 Subordinaziun
 
@@ -119,17 +119,17 @@ Ils supplements da famiglia na suttastattan betg a l’execuziun sfurzada.
 
 A questa lescha èn suttamess:
 
-- a. ils patruns ch’èn obligads da pajar contribuziuns tenor l’artitgel 12 da la Lescha federala dals 20 da december 1946[^19] davart l’assicuranza per vegls e survivents (LAVS);
+- a. ils patruns ch’èn obligads da pajar contribuziuns tenor l’artitgel 12 da la Lescha federala dals 20 da december 1946[^20] davart l’assicuranza per vegls e survivents (LAVS);
 - b. las persunas emploiadas da patruns che n’èn betg obligads da pajar contribuziuns tenor l’artitgel 6 LAVS; e
-- c.[^20] las persunas assicuradas obligatoricamain tar la AVS sco persunas cun activitad da gudogn independenta.
+- c.[^21] las persunas assicuradas obligatoricamain tar la AVS sco persunas cun activitad da gudogn independenta.
 
 <sup>2</sup> Sco patrun da lavur vala, tgi che vegn considerà sco tal tenor la legislaziun federala davart la AVS.
 
 ###### Art. 12 Urden da supplements da famiglia applitgabel
 
-<sup>1</sup> Las persunas ch’èn suttamessas a questa lescha èn obligadas da s’associar ad ina cassa da cumpensaziun per famiglias da quel chantun, en il qual ellas suttastattan a l’urden da supplements da famiglia. Per persunas cun activitad da gudogn independenta vala l’attribuziun a la cassa tenor l’artitgel 17, alinea 2, litera b tenor las medemas reglas sco per ils patruns.[^21]
+<sup>1</sup> Las persunas ch’èn suttamessas a questa lescha èn obligadas da s’associar ad ina cassa da cumpensaziun per famiglias da quel chantun, en il qual ellas suttastattan a l’urden da supplements da famiglia. Per persunas cun activitad da gudogn independenta vala l’attribuziun a la cassa tenor l’artitgel 17, alinea 2, litera b tenor las medemas reglas sco per ils patruns.[^22]
 
-<sup>2</sup> Patruns da lavur e persunas cun activitad da gudogn independenta suttastattan a l’urden da supplements da famiglia da quel chantun, en il qual l’interpresa ha sia sedia giuridica, u sch’ina tala manca, da lur chantun da domicil. Filialas suttastattan a l’urden da supplements da famiglia da quel chantun, en il qual ellas sa chattan. Ils chantuns pon fixar regulaziuns divergentas.[^22]
+<sup>2</sup> Patruns da lavur e persunas cun activitad da gudogn independenta suttastattan a l’urden da supplements da famiglia da quel chantun, en il qual l’interpresa ha sia sedia giuridica, u sch’ina tala manca, da lur chantun da domicil. Filialas suttastattan a l’urden da supplements da famiglia da quel chantun, en il qual ellas sa chattan. Ils chantuns pon fixar regulaziuns divergentas.[^23]
 
 <sup>3</sup> Persunas emploiadas da patruns che n’èn betg obligads da pajar contribuziuns suttastattan a l’urden da supplements da famiglia da quel chantun, en il qual ellas èn registrads per la AVS.
 
@@ -139,7 +139,7 @@ A questa lescha èn suttamess:
 
 <sup>2</sup> Persunas emploiadas da patruns che n’èn betg obligads da pajar contribuziuns han il dretg sin supplements da famiglia. Las prestaziuns sa drizzan tenor l’urden da supplements da famiglia dal chantun confurm a l’artitgel 12 alinea 3. Il dretg sin supplements da famiglia cumenza e scada cun il dretg da salari. Il Cussegl federal regla il dretg sin supplements da famiglia suenter ch’il dretg da salari è scadì.
 
-<sup>2bis</sup> Las persunas assicuradas obligatoricamain da la AVS sco persunas cun activitad da gudogn independenta han il dretg sin supplements da famiglia. Las prestaziuns sa drizzan tenor l’urden da supplements da famiglia dal chantun confurm l’artitgel 12 alinea 2. Il Cussegl federal regla ils detagls davart l’existenza e la scadenza da quest dretg.[^23]
+<sup>2bis</sup> Las persunas assicuradas obligatoricamain da la AVS sco persunas cun activitad da gudogn independenta han il dretg sin supplements da famiglia. Las prestaziuns sa drizzan tenor l’urden da supplements da famiglia dal chantun confurm l’artitgel 12 alinea 2. Il Cussegl federal regla ils detagls davart l’existenza e la scadenza da quest dretg.[^24]
 
 <sup>3</sup> I vegnan pajads mo supplements entirs. Il dretg sin supplements ha, tgi che paja contribuziuns da la AVS per in’entrada da gudogn annuala che correspunda almain al mez import annual da la renta da vegliadetgna minimala cumplaina da la AVS.
 
@@ -148,7 +148,7 @@ A questa lescha èn suttamess:
 Il Cussegl federal regla:
 
 - a. il dretg sin supplements da famiglia e la coordinaziun cun autras prestaziuns en cas d’incapacitad e d’impediment da lavurar;
-- b.[^24] la procedura e la cumpetenza da las cassas da cumpensaziun per famiglias en cas da persunas che han plirs patruns e per persunas che han al medem temp ina activitad da gudogn dependenta ed independenta.
+- b.[^25] la procedura e la cumpetenza da las cassas da cumpensaziun per famiglias en cas da persunas che han plirs patruns e per persunas che han al medem temp ina activitad da gudogn dependenta ed independenta.
 
 ###### Art. 14 Cassas admessas da cumpensaziun per famiglias
 
@@ -178,9 +178,9 @@ Las cassas da cumpensaziun per famiglias han en spezial las suandantas incumbens
 
 <sup>2</sup> Las contribuziuns vegnan calculadas en pertschients da l’entrada ch’è suttamessa a la AVS.
 
-<sup>3</sup> Ils chantuns decidan sch’i valan las medemas contribuziuns entaifer ina cassa da cumpensaziun per famiglias sin las entradas suttamessas a la AVS da persunas emploiadas sco er da persunas cun ina activitad da gudogn independenta.[^25]
+<sup>3</sup> Ils chantuns decidan sch’i valan las medemas contribuziuns entaifer ina cassa da cumpensaziun per famiglias sin las entradas suttamessas a la AVS da persunas emploiadas sco er da persunas cun ina activitad da gudogn independenta.[^26]
 
-<sup>4</sup> Las contribuziuns da persunas cun ina activitad da gudogn independenta vegnan incassadas sulettamain sin quella part da las entradas che correspunda al salari maximal garantì en l’assicuranza obligatorica d’accidents.[^26]
+<sup>4</sup> Las contribuziuns da persunas cun ina activitad da gudogn independenta vegnan incassadas sulettamain sin quella part da las entradas che correspunda al salari maximal garantì en l’assicuranza obligatorica d’accidents.[^27]
 
 ###### Art. 17 Cumpetenzas dals chantuns
 
@@ -207,7 +207,7 @@ Las cassas da cumpensaziun per famiglias èn suttamessas a la surveglianza dals 
 
 ###### Art. 18
 
-Las persunas emploiadas en l’agricultura sco er ils purs cun activitad da gudogn independenta han il dretg da supplements da famiglia tenor la Lescha federala dals 20 da zercladur 1952[^27] davart ils supplements da famiglia en l’agricultura (LSA).
+Las persunas emploiadas en l’agricultura sco er ils purs cun activitad da gudogn independenta han il dretg da supplements da famiglia tenor la Lescha federala dals 20 da zercladur 1952[^28] davart ils supplements da famiglia en l’agricultura (LSA).
 
 ## Partiziun 3 Persunas senza activitad da gudogn
 
@@ -215,9 +215,9 @@ Las persunas emploiadas en l’agricultura sco er ils purs cun activitad da gudo
 
 <sup>1</sup> Persunas ch’èn assicuradas obligatoricamain en la AVS e ch’èn registradas tar la AVS sco persunas senza activitad da gudogn valan sco persunas senza activitad da gudogn. Ellas han il dretg sin supplements da famiglia tenor ils artitgels 3 e 5. L’artitgel 7 alinea 2 n’è betg applitgabel. Cumpetent è il chantun da domicil.
 
-<sup>1bis</sup> Las persunas ch’èn assicuradas obligatoricamain tar la AVS sco persunas emploiadas o sco persunas cun ina activitad da gudogn independenta e che n’arrivan betg al salari minimal tenor l’artitgel 13 alinea 3 valan medemamain sco persunas senza activitad da gudogn.[^28]
+<sup>1bis</sup> Las persunas ch’èn assicuradas obligatoricamain tar la AVS sco persunas emploiadas o sco persunas cun ina activitad da gudogn independenta e che n’arrivan betg al salari minimal tenor l’artitgel 13 alinea 3 valan medemamain sco persunas senza activitad da gudogn.[^29]
 
-<sup>1ter</sup> Mammas dischoccupadas che han il dretg d’ina indemnisaziun en cas da maternitad tenor la Lescha dals 25 da settember 1952[^29] davart l’urden da cumpensaziun dal gudogn, valan – per la durada da quest dretg – medemamain sco persunas senza activitad da gudogn. L’alinea 2 n’è betg applitgabel.[^30]
+<sup>1ter</sup> Mammas dischoccupadas che han il dretg d’ina indemnisaziun en cas da maternitad tenor la Lescha dals 25 da settember 1952[^30] davart l’urden da cumpensaziun dal gudogn, valan – per la durada da quest dretg – medemamain sco persunas senza activitad da gudogn. L’alinea 2 n’è betg applitgabel.[^31]
 
 <sup>2</sup> Il dretg sin supplements da famiglia è collià cun la premissa che l’entrada ch’è suttamessa a la taglia na surpassia betg ina giada e mez l’import d’ina renta da vegliadetgna maximala cumplaina da la AVS e ch’i na vegnian retratgas naginas prestaziuns supplementaras a la AVS/AI.
 
@@ -225,13 +225,13 @@ Las persunas emploiadas en l’agricultura sco er ils purs cun activitad da gudo
 
 <sup>1</sup> Ils supplements da famiglia per persunas senza activitad da gudogn vegnan finanziads dals chantuns.
 
-<sup>2</sup> Ils chantuns pon prevair che persunas senza activitad da gudogn ston pajar ina contribuziun en pertschients da lur contribuziuns da la AVS, sche questas contribuziuns surpassan la contribuziun minimala tenor l’artitgel 10 LAVS[^31].
+<sup>2</sup> Ils chantuns pon prevair che persunas senza activitad da gudogn ston pajar ina contribuziun en pertschients da lur contribuziuns da la AVS, sche questas contribuziuns surpassan la contribuziun minimala tenor l’artitgel 10 LAVS[^32].
 
 ###### Art. 21 Cumpetenzas dals chantuns
 
 Cun resalva da questa lescha e sco cumplettaziun latiers decreteschan ils chantuns las disposiziuns necessarias davart las ulteriuras premissas per retrair supplements da famiglia, davart l’organisaziun e davart la finanziaziun.
 
-# Chapitel 3a[^32] Register davart ils supplements da famiglia
+# Chapitel 3a[^33] Register davart ils supplements da famiglia
 
 ###### Art. 21a Intent
 
@@ -246,15 +246,15 @@ L’uffizi central da cumpensaziun maina in register davart ils supplements da f
 
 <sup>1</sup> Il Cussegl federal designescha ils posts che han access al register davart ils supplements da famiglia cun agid d’ina procedura d’invista.
 
-<sup>2</sup> Accessiblas publicamain èn las infurmaziuns davart il fatg, sch’in supplement da famiglia vegn retratg per in uffant e davart il post che al paja. Per far la dumonda ston vegnir inditgads il numer da la AVS[^33] e la data da naschientscha da l’uffant. Per observar il bainstar da l’uffant po il Cussegl federal fixar excepziuns da l’accessibladad publica.
+<sup>2</sup> Accessiblas publicamain èn las infurmaziuns davart il fatg, sch’in supplement da famiglia vegn retratg per in uffant e davart il post che al paja. Per far la dumonda ston vegnir inditgads il numer da la AVS[^34] e la data da naschientscha da l’uffant. Per observar il bainstar da l’uffant po il Cussegl federal fixar excepziuns da l’accessibladad publica.
 
 ###### Art. 21c Obligaziun d’annunzia
 
 Ils suandants posts communitgeschan immediatamain a l’uffizi central da cumpensaziun las datas ch’èn necessarias per manar il register davart ils supplements da famiglia:
 
 - a. las cassas da cumpensaziun per famiglias tenor l’artitgel 14;
-- b. las cassas da dischoccupaziun tenor ils artitgels 77 e 78 da la Lescha davart l’assicuranza cunter la dischoccupaziun dals 25 da zercladur 1982[^34];
-- c. las cassas da cumpensaziun da la AVS per ademplir lur incumbensas tenor l’artitgel 13 da la Lescha federala dals 20 da zercladur 1952[^35] davart ils supplements da famiglia en l’agricultura e tenor l’artitgel 60 alinea 1 da la Lescha federala dals 19 da zercladur 1959[^36] davart l’assicuranza d’invaliditad;
+- b. las cassas da dischoccupaziun tenor ils artitgels 77 e 78 da la Lescha davart l’assicuranza cunter la dischoccupaziun dals 25 da zercladur 1982[^35];
+- c. las cassas da cumpensaziun da la AVS per ademplir lur incumbensas tenor l’artitgel 13 da la Lescha federala dals 20 da zercladur 1952[^36] davart ils supplements da famiglia en l’agricultura e tenor l’artitgel 60 alinea 1 da la Lescha federala dals 19 da zercladur 1959[^37] davart l’assicuranza d’invaliditad;
 - d. ils posts chantunals ch’èn cumpetents per realisar ils supplements da famiglia per persunas senza activitad da gudogn.
 
 ###### Art. 21d Finanziaziun
@@ -270,7 +270,7 @@ En collavuraziun cun ils posts tenor l’artitgel 21*c* decretescha il Cussegl f
 - c. las mesiras organisatoricas e tecnicas ch’èn necessarias per garantir la protecziun da las datas e la segirezza da las datas;
 - d. la durada da la conservaziun da las datas.
 
-# Chapitel 3b[^37] Agids finanzials ad organisaziuns da famiglias
+# Chapitel 3b[^38] Agids finanzials ad organisaziuns da famiglias
 
 ###### Art. 21f Intent e secturs da promoziun
 
@@ -328,28 +328,28 @@ Agids finanzials pon vegnir concedids ad in’organisaziun da famiglias ch’è 
 
 ###### Art. 22 Particularitads da la giurisdicziun
 
-Davart recurs cunter decisiuns da las cassas da cumpensaziun per famiglias decida – en divergenza da l’artitgel 58 alineas 1 e 2 LPGA[^38] la dretgira d’assicuranzas da quel chantun, dal qual l’urden da supplements da famiglia è applitgabel.
+Davart recurs cunter decisiuns da las cassas da cumpensaziun per famiglias decida – en divergenza da l’artitgel 58 alineas 1 e 2 LPGA[^39] la dretgira d’assicuranzas da quel chantun, dal qual l’urden da supplements da famiglia è applitgabel.
 
 ###### Art. 23 Disposiziuns penalas
 
-Ils artitgels 87 – 91 LAVS[^39] èn applitgabels per persunas che violeschan las prescripziuns da la lescha qua avant maun en ina da las modas che vegn descritta en las disposiziuns da la LAVS.
+Ils artitgels 87 – 91 LAVS[^40] èn applitgabels per persunas che violeschan las prescripziuns da la lescha qua avant maun en ina da las modas che vegn descritta en las disposiziuns da la LAVS.
 
 # Chapitel 5 Relaziun cun il dretg europeic
 
-###### Art. 24[^40]
+###### Art. 24[^41]
 
 <sup>1</sup>
 
-Per las persunas, per las qualas valan u valevan las prescripziuns giuridicas da la segirezza sociala da la Svizra ubain d’in u da plirs stadis commembers da l’Uniun europeica e ch’èn burgaisas da la Svizra u d’in stadi commember da l’Uniun europeica, per fugitivs u per persunas senza naziunalitad cun domicil en Svizra u en in stadi commember da l’Uniun europeica sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la Svizra da l’agiunta II, secziun A da la Cunvegna dals 21 da zercladur 1999[^41] tranter la Confederaziun svizra d’ina vart e l’Uniun europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas (Cunvegna davart la libra circulaziun):
+Per las persunas, per las qualas valan u valevan las prescripziuns giuridicas da la segirezza sociala da la Svizra ubain d’in u da plirs stadis commembers da l’Uniun europeica e ch’èn burgaisas da la Svizra u d’in stadi commember da l’Uniun europeica, per fugitivs u per persunas senza naziunalitad cun domicil en Svizra u en in stadi commember da l’Uniun europeica sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la Svizra da l’agiunta II, secziun A da la Cunvegna dals 21 da zercladur 1999[^42] tranter la Confederaziun svizra d’ina vart e l’Uniun europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas (Cunvegna davart la libra circulaziun):
 
-- a. Ordinaziun (CE) nr. 883/2004[^42];
-- b. Ordinaziun (CE) nr. 987/2009[^43];
-- c. Ordinaziun (CEE) nr. 1408/71[^44];
-- d. Ordinaziun (CEE) nr. 574/72[^45].
+- a. Ordinaziun (CE) nr. 883/2004[^43];
+- b. Ordinaziun (CE) nr. 987/2009[^44];
+- c. Ordinaziun (CEE) nr. 1408/71[^45];
+- d. Ordinaziun (CEE) nr. 574/72[^46].
 
 <sup>2</sup>
 
-Per persunas, per las qualas valan u valevan las prescripziuns giuridicas da la segirezza sociala da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia e ch’èn burgaisas da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia u vivan sco fugitivs u sco persunas senza naziunalitad en Svizra u en il territori da l’Islanda, dal Liechtenstein u da la Norvegia, sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la Svizra da l’appendix 2 tar l’agiunta K da la Convenziun dals 4 da schaner 1960[^46] per la fundaziun da l’Associaziun europeica da commerzi liber (Convenziun da la AECL):
+Per persunas, per las qualas valan u valevan las prescripziuns giuridicas da la segirezza sociala da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia e ch’èn burgaisas da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia u vivan sco fugitivs u sco persunas senza naziunalitad en Svizra u en il territori da l’Islanda, dal Liechtenstein u da la Norvegia, sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la Svizra da l’appendix 2 tar l’agiunta K da la Convenziun dals 4 da schaner 1960[^47] per la fundaziun da l’Associaziun europeica da commerzi liber (Convenziun da la AECL):
 
 - a. Ordinaziun (CE) nr. 883/2004;
 - b. Ordinaziun (CE) nr. 987/2009;
@@ -364,17 +364,18 @@ Per persunas, per las qualas valan u valevan las prescripziuns giuridicas da la 
 
 ###### Art. 25 Applitgabladad da la legislaziun davart la AVS
 
-Las disposiziuns da la legislaziun davart la AVS cun lur eventualas divergenzas da la LPGA[^47] valan confurm al senn per:
+Las disposiziuns da la legislaziun davart la AVS cun lur eventualas divergenzas da la LPGA[^48] valan confurm al senn per:
 
-- a. elavurar datas da persunas (art. 49*a* LAVS[^48]);
+- a.[^49] ils sistems d’infurmaziun (art. 49*a* al. 1 e 2, 49*b* e 72*a* al. 2 lit. b LAVS[^50]);
+- a<sup>bis</sup>.[^51] elavurar datas persunalas (art. 49*f* LAVS);
 - b. communitgar las datas (art. 50*a* LAVS);
 - c. la responsabladad dals patruns (art. 52 LAVS);
 - d. la cumpensaziun (art. 20 LAVS);
 - e. l’autezza dals tschains da retard e da bunificaziun;
-- e<sup>bis</sup>.[^49] la reducziun ed il relasch da contribuziuns (art. 11 LAVS);
-- e<sup>ter</sup>.[^50] la retratga da las contribuziuns (art. 14–16 LAVS);
-- f.[^51] il numer da la AVS (art. 50*c* LAVS);
-- g.[^52] l’applicaziun sistematica dal numer da la AVS (art. 153*b*–153*i* LAVS).
+- e<sup>bis</sup>.[^52] la reducziun ed il relasch da contribuziuns (art. 11 LAVS);
+- e<sup>ter</sup>.[^53] la retratga da las contribuziuns (art. 14–16 LAVS);
+- f.[^54] il numer da la AVS (art. 50*c* LAVS);
+- g.[^55] l’applicaziun sistematica dal numer da la AVS (art. 153*b*–153*i* LAVS).
 
 ###### Art. 26 Prescripziuns dals chantuns
 
@@ -388,19 +389,21 @@ Las disposiziuns da la legislaziun davart la AVS cun lur eventualas divergenzas 
 
 <sup>1</sup> Il Cussegl federal vegn incumbensà cun l’execuziun. El decretescha las disposiziuns executivas ch’èn necessarias per in’applicaziun unitara.
 
-<sup>2</sup> Per ademplir sia funcziun da surveglianza tenor l’artitgel 76 alinea 1 LPGA[^53] po el incumbensar il UFAS da dar directivas als posts ch’èn incaricads d’exequir questa lescha sco er da far statisticas unitaras.[^54]
+<sup>2</sup> Per ademplir sia funcziun da surveglianza tenor l’artitgel 76 alinea 1 LPGA[^56] po el incumbensar il UFAS da dar directivas als posts ch’èn incaricads d’exequir questa lescha sco er da far statisticas unitaras.[^57]
+
+<sup>3</sup> El po incumbensar l’Uffizi federal d’assicuranzas socialas d’ademplir las incumbensas tenor l’artitgel 72*a* alinea 2 litera b LAVS[^58] e tenor l’artitgel 76*a* alinea 2 LPGA.[^59]
 
 ###### Art. 28 Midada dal dretg vertent
 
 La midada dal dretg vertent vegn reglada en l’agiunta.
 
-###### Art. 28a[^55] Disposiziuns transitoricas tar la midada dals 18 da zercladur 2010
+###### Art. 28a[^60] Disposiziuns transitoricas tar la midada dals 18 da zercladur 2010
 
 <sup>1</sup> Ils posts tenor l’artitgel 21*c*ston avair elavurà las datas ch’èn necessarias per metter en funcziun il register davart ils supplements da famiglia il pli tard 3 mais suenter l’entrada en vigur da la midada qua avant maun per communitgar quellas a l’uffizi central da cumpensaziun.
 
 <sup>2</sup> Il Cussegl federal fixescha ils detagls da l’emprima furniziun da datas a l’uffizi central da cumpensaziun.
 
-###### Art. 28b[^56] Disposiziuns transitoricas tar la midada dals 18 da mars 2011
+###### Art. 28b[^61] Disposiziuns transitoricas tar la midada dals 18 da mars 2011
 
 Ils chantuns adatteschan lur ordinaziuns davart ils supplements da famiglia fin a l’entrada en vigur da questa midada.
 
@@ -412,7 +415,7 @@ Ils chantuns adatteschan lur ordinaziuns davart ils supplements da famiglia fin 
 
 <sup>3</sup> Ils artitgels 17 e 26 entran en vigur l’emprim di dal segund mais suenter ch’il termin da referendum è scadì senza ch’el saja vegnì duvrà ubain l’emprim di dal quart mais suenter che la lescha è vegnida acceptada a la votaziun dal pievel.
 
-Entrada in vigur: 1. da schaner 2009[^57]<br>Art. 17 e 26: 1. da mars 2007
+Entrada in vigur: 1. da schaner 2009[^62]<br>Art. 17 e 26: 1. da mars 2007
 
 Agiunta
 
@@ -422,7 +425,7 @@ Agiunta
 
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-...[^58]
+...[^63]
 
 [^1]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
 [^2]: SR 101
@@ -432,53 +435,58 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^6]: BBl 2000 4784
 [^7]: BBl 2004 6941
 [^8]: SR 830.1
-[^9]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
-[^10]: SR 830.1
-[^11]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
-[^12]: SR 210
-[^13]: Versiun da la quarta frasa tenor la cifra 4 da l’agiunta da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^14]: SR 210
-[^15]: Versiun tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^16]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^17]: SR 830.1
-[^18]: Versiun tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^19]: SR 831.10
-[^20]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^21]: Versiun tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^9]: Versiun da la segunda frasa tenor la cifra 8 da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^10]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
+[^11]: SR 830.1
+[^12]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
+[^13]: SR 210
+[^14]: Versiun da la quarta frasa tenor la cifra 4 da l’agiunta da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^15]: SR 210
+[^16]: Versiun tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^17]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^18]: SR 830.1
+[^19]: Versiun tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^20]: SR 831.10
+[^21]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
 [^22]: Versiun tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^23]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^24]: Versiun tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^25]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^23]: Versiun tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^24]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^25]: Versiun tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
 [^26]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^27]: SR 836.1
-[^28]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^29]: SR 834.1
-[^30]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
-[^31]: SR 831.10
-[^32]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi ils 15 d’oct. 2010 (AS 2010 4491; BBl 2009 6101).
-[^33]: Expressiun tenor la cifra 35 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
-[^34]: SR 837.0
-[^35]: SR 836.1
-[^36]: SR 831.20
-[^37]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
-[^38]: SR 830.1
-[^39]: SR 831.10
-[^40]: Versiun tenor la cifra 9 da l’agiunta da la LF dals 21 da zer. 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^41]: SR 0.142.112.681
-[^42]: Ordinaziun (CE) nr. 883/2004 dal Parlament europeic e dal Cussegl dals 29 d’avr. 2004 concernent la coordinaziun dals sistems da la segirezza sociala, ABl. L 166 dals 30 d’avr. 2004, p. 1; ina versiun consolidada nunlianta da questa ordinaziun è publitgada en la SR 0.831.109.268.1.
-[^43]: Ordinaziun (CE) nr. 987/2009 dal Parlament europeic e dal Cussegl dals 16 da sett. 2009 concernent la fixaziun da las modalitads per realisar l’Ordinaziun (CE) nr. 883/2004 concernent la coordinaziun dals sistems da la segirezza sociala (cun agiuntas); ina versiun consolidada nunlianta da questa ordinaziun è publitgada en la SR 0.831.109.268.11.
-[^44]: Ordinaziun (CEE) nr. 1408/71 dal Cussegl dals 14 da zer. 1971 concernent l’applicaziun dals sistems da la segirezza sociala sin las persunas emploiadas, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la communitad.
-[^45]: Ordinaziun (CEE) nr. 574/72 dal Cussegl dals 21 da mars 1972 davart l’execuziun da l’Ordinaziun (CEE) nr. 1408/71 concernent l’applicaziun dals sistems da la segirezza sociala sin las persunas emploiadas, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la Communitad.
-[^46]: SR 0.632.31
-[^47]: SR 830.1
-[^48]: SR 831.10. Guardar actualmain: art. 49b.
-[^49]: Integrà tras la cifra II 2 da la LF dals 17 da mars 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5521; BBl 2016 157).
-[^50]: Integrà tras la cifra II 2 da la LF dals 17 da mars 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5521; BBl 2016 157).
-[^51]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi ils 15. d’oct. 2010 (AS 2010 4491; BBl 2009 6101).
-[^52]: Integrà tras la cifra I da la LF dals 18 da zer. 2010 (AS 2010 4491; BBl 2009 6101). Versiun tenor la cifra 35 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^53]: SR 830.1
-[^54]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
-[^55]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi ils 15 d’oct. 2010 (AS 2010 4491; BBl 2009 6101).
-[^56]: Integrà tras la cifra I da la LF dals 18 da zer. 2011, en vigur dapi il 1. da sett. 2011 (AS 2011 3973; BBl 2009 5991 6009).
-[^57]: COCF dals 31 d’oct. 2007.
-[^58]: Las midadas pon vegnir consultadas en la AS 2008 131.
+[^27]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^28]: SR 836.1
+[^29]: Integrà tenor la cifra I da la LF dals 18 da mars 2011, en vigur dapi il 1. da schan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^30]: SR 834.1
+[^31]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
+[^32]: SR 831.10
+[^33]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi ils 15 d’oct. 2010 (AS 2010 4491; BBl 2009 6101).
+[^34]: Expressiun tenor la cifra 35 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^35]: SR 837.0
+[^36]: SR 836.1
+[^37]: SR 831.20
+[^38]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
+[^39]: SR 830.1
+[^40]: SR 831.10
+[^41]: Versiun tenor la cifra 9 da l’agiunta da la LF dals 21 da zer. 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^42]: SR 0.142.112.681
+[^43]: Ordinaziun (CE) nr. 883/2004 dal Parlament europeic e dal Cussegl dals 29 d’avr. 2004 concernent la coordinaziun dals sistems da la segirezza sociala, ABl. L 166 dals 30 d’avr. 2004, p. 1; ina versiun consolidada nunlianta da questa ordinaziun è publitgada en la SR 0.831.109.268.1.
+[^44]: Ordinaziun (CE) nr. 987/2009 dal Parlament europeic e dal Cussegl dals 16 da sett. 2009 concernent la fixaziun da las modalitads per realisar l’Ordinaziun (CE) nr. 883/2004 concernent la coordinaziun dals sistems da la segirezza sociala (cun agiuntas); ina versiun consolidada nunlianta da questa ordinaziun è publitgada en la SR 0.831.109.268.11.
+[^45]: Ordinaziun (CEE) nr. 1408/71 dal Cussegl dals 14 da zer. 1971 concernent l’applicaziun dals sistems da la segirezza sociala sin las persunas emploiadas, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la communitad.
+[^46]: Ordinaziun (CEE) nr. 574/72 dal Cussegl dals 21 da mars 1972 davart l’execuziun da l’Ordinaziun (CEE) nr. 1408/71 concernent l’applicaziun dals sistems da la segirezza sociala sin las persunas emploiadas, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la Communitad.
+[^47]: SR 0.632.31
+[^48]: SR 830.1
+[^49]: Versiun tenor la cifra 8 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^50]: SR 831.10
+[^51]: Integrà tras la cifra 8 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^52]: Integrà tras la cifra II 2 da la LF dals 17 da mars 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5521; BBl 2016 157).
+[^53]: Integrà tras la cifra II 2 da la LF dals 17 da mars 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5521; BBl 2016 157).
+[^54]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi ils 15. d’oct. 2010 (AS 2010 4491; BBl 2009 6101).
+[^55]: Integrà tras la cifra I da la LF dals 18 da zer. 2010 (AS 2010 4491; BBl 2009 6101). Versiun tenor la cifra 35 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^56]: SR 830.1
+[^57]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avust 2020 (AS 2020 2775; BBl 2019 1019).
+[^58]: SR 831.10
+[^59]: Integrà tras la cifra 8 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^60]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi ils 15 d’oct. 2010 (AS 2010 4491; BBl 2009 6101).
+[^61]: Integrà tras la cifra I da la LF dals 18 da zer. 2011, en vigur dapi il 1. da sett. 2011 (AS 2011 3973; BBl 2009 5991 6009).
+[^62]: COCF dals 31 d’oct. 2007.
+[^63]: Las midadas pon vegnir consultadas en la AS 2008 131.
