@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "221.1"
 title: "Gesetz über Beiträge für familien- und schulergänzende Kinderbetreuung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/221.1/versions/3446/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/221.1/versions/3558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33164"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Beiträge für familien- und schulergänzende Kinderbetreuung
 
 (KiBG)
 
-vom 29.11.2020 (Stand 01.01.2021)
+vom 29.11.2020 (Stand 01.01.2024)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -27,18 +27,18 @@ als Gesetz:[^2]
 
 ###### Art. 1 Grundsatz und Zweck
 
-<sup>1</sup> Der Kanton richtet den politischen Gemeinden im Rahmen der bewilligten Kredite jährliche Beiträge an die familien- und schulergänzende Kinderbetreuung aus.
+<sup>1</sup> Der Kanton richtet den politischen Gemeinden jährliche Beiträge an die familien- und schulergänzende Kinderbetreuung aus.\*
 
 <sup>2</sup> Die Kantonsbeiträge werden vollständig zur Förderung und langfristigen Sicherung eines für Eltern bezahlbaren und qualitativ angemessenen Angebots der familien- und schulergänzenden Kinderbetreuung verwendet. Sie ergänzen bestehende oder geplante Beiträge der politischen Gemeinden.
 
 ###### Art. 2 Umfang der Kantonsbeiträge
 
-<sup>1</sup> Die Kantonsbeiträge für die familien- und schulergänzende Kinderbetreuung je Jahr setzen sich zusammen aus:
+<sup>1</sup> Die Kantonsbeiträge für die familien- und schulergänzende Kinderbetreuung je Jahr betragen 10 Mio. Franken. Allfällige Bundesbeiträge für die familien- und schulergänzende Kinderbetreuung sind darin nicht enthalten.\*
 
-- a) einem Betrag, der sich an der Höhe der Mehreinnahmen aus Einkommenssteuern im Jahr 2020 orientiert, die sich für Kanton und Gemeinden aus dem Nachtrag[^3] zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen vom 27. Juni 2017[^4] ergeben, wenigstens aber 5 Mio. Franken;
-- b) allfälligen Bundesbeiträgen für die familien- und schulergänzende Kinderbetreuung.
+- a)\* …
+- b)\* …
 
-<sup>2</sup> Die Regierung beantragt dem Kantonsrat den Umfang der Kantonsbeiträge im Rahmen des Budgets.
+<sup>2</sup> …\*
 
 ###### Art. 3 Voraussetzungen
 
@@ -48,7 +48,10 @@ als Gesetz:[^2]
   -  der Bestand eines Angebots in der politischen Gemeinde oder
   -  die Ausrichtung von Beiträgen an ein Angebot in oder ausserhalb der Gemeinde oder
   -  die Ausrichtung von Beiträgen an die Eltern für die familien- oder schulergänzende Kinderbetreuung;
-- b) die in diesem Erlass vorgesehenen Kantonsbeiträge vollständig zur Senkung der Drittbetreuungskosten für die Eltern einsetzt.
+- b)\* die in diesem Erlass vorgesehenen Kantonsbeiträge vollständig und nachhaltig für einen oder mehrere der folgenden Zwecke einsetzt:
+  -  zur Senkung der Drittbetreuungskosten für die Eltern;
+  -  zur Ausweitung des Angebots;
+  -  zur Verbesserung des Betreuungsschlüssels.
 
 ###### Art. 4 Verteilschlüssel
 
@@ -85,14 +88,30 @@ nGS 2020-108
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-108 | 29.11.2020 | 01.01.2021 |
+| Art. 1, Abs. 1 | geändert | 2023-075 | 19.11.2023 | 01.01.2024 |
+| Art. 2, Abs. 1 | geändert | 2023-075 | 19.11.2023 | 01.01.2024 |
+| Art. 2, Abs. 1, a) | aufgehoben | 2023-075 | 19.11.2023 | 01.01.2024 |
+| Art. 2, Abs. 1, b) | aufgehoben | 2023-075 | 19.11.2023 | 01.01.2024 |
+| Art. 2, Abs. 2 | aufgehoben | 2023-075 | 19.11.2023 | 01.01.2024 |
+| Art. 3, Abs. 1, b) | geändert | 2023-075 | 19.11.2023 | 01.01.2024 |
+| Art. 3, Abs. 1, b), 1. | eingefügt | 2023-075 | 19.11.2023 | 01.01.2024 |
+| Art. 3, Abs. 1, b), 2. | eingefügt | 2023-075 | 19.11.2023 | 01.01.2024 |
+| Art. 3, Abs. 1, b), 3. | eingefügt | 2023-075 | 19.11.2023 | 01.01.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 29.11.2020 | 01.01.2021 | Erlass | Grunderlass | 2020-108 |
+| 19.11.2023 | 01.01.2024 | Art. 1, Abs. 1 | geändert | 2023-075 |
+| 19.11.2023 | 01.01.2024 | Art. 2, Abs. 1 | geändert | 2023-075 |
+| 19.11.2023 | 01.01.2024 | Art. 2, Abs. 1, a) | aufgehoben | 2023-075 |
+| 19.11.2023 | 01.01.2024 | Art. 2, Abs. 1, b) | aufgehoben | 2023-075 |
+| 19.11.2023 | 01.01.2024 | Art. 2, Abs. 2 | aufgehoben | 2023-075 |
+| 19.11.2023 | 01.01.2024 | Art. 3, Abs. 1, b) | geändert | 2023-075 |
+| 19.11.2023 | 01.01.2024 | Art. 3, Abs. 1, b), 1. | eingefügt | 2023-075 |
+| 19.11.2023 | 01.01.2024 | Art. 3, Abs. 1, b), 2. | eingefügt | 2023-075 |
+| 19.11.2023 | 01.01.2024 | Art. 3, Abs. 1, b), 3. | eingefügt | 2023-075 |
 
 [^1]: ABl 2019-00.011.742.
 [^2]: Abgekürzt KiBG. Vom Kantonsrat erlassen am 20. Mai 2020; in der Volksabstimmung angenommen und rechtsgültig geworden am 29. November 2020; in Vollzug ab 1. Januar 2021.
-[^3]: nGS 2019-046.
-[^4]: sGS 371.1.
