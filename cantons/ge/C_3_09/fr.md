@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 3 09"
 title: "Loi relative au Fonds cantonal d'art contemporain"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/218345/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/246884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31858"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 3 09: Loi relative au Fonds cantonal d'art contemporain (LFCAC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 novembre 2018
+Dernières modifications au 1er janvier 2024
 
 Loi relative au Fonds cantonal
 d'art contemporain
@@ -55,27 +55,30 @@ l'accomplissement des buts décrits à l'article 1.
 2 Ils sont notamment utilisés pour :
 a) effectuer des commandes d'œuvres conçues en rapport aux édifices et espaces publics, aux sites et
 paysages;
-b) acquérir des œuvres mobiles d’art moderne ou contemporain afin d'enrichir la collection d'art de l'Etat (ciaprès : la collection du Fonds);
+b) acquérir des œuvres mobiles d’art contemporain afin d’enrichir la collection d’art de l’Etat (ci-après : la
+collection du Fonds);(5)
 c) accorder des subventions destinées à encourager la commande publique par les communes comme prévu
 à l'article 8;
 d) accorder des subsides et aides diverses à la production artistique ou des bourses de résidences d'artistes;
-e) diffuser les œuvres de la collection du Fonds dans les édifices et espaces publics, dans ceux des
-institutions et établissements de droit public liés à l'Etat ainsi que dans les musées et centres d'art;
-f) coopérer avec les institutions artistiques et culturelles, municipales, cantonales et régionales ou privées,
-dont les activités contribuent au soutien et au développement de l'art contemporain;
-g) informer et sensibiliser les publics à l'utilisation des crédits alloués;
-h) conserver les œuvres de la collection du Fonds conformément à l'article 7, alinéa 2, lettre f.
-Art. 4
-
-Appel et concours
+e) diffuser les œuvres de la collection du Fonds dans des bâtiments et lieux accueillant du public, notamment
+au moyen de prêts à des administrations publiques ou à des entités nationales, internationales ou privées,
+dans le but de les mettre en valeur, tout en leur assurant des conditions satisfaisantes de conservation et
+de sécurité;(5)
+f) coopérer avec les institutions artistiques et culturelles municipales, cantonales, régionales, nationales,
+internationales ou privées, dont les activités contribuent au soutien et à la diffusion de l’art contemporain
+et de la culture;(5)
+g) informer et sensibiliser les publics aux missions, actions et réalisations du Fonds ainsi qu’à l’utilisation des
+crédits alloués;(5)
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 3 09: Loi relative au Fonds cantonal d'art contemporain (LFCAC)
+h) conserver les œuvres de la collection du Fonds conformément à l'article 7, alinéa 2, lettre f.
+Art. 4
+Appel et concours
 1 Les commandes d'œuvres ou de réalisations intégrées sont effectuées soit par appel direct, soit par concours
-
 ouvert, ou sur invitation.
 2 L'attribution de bourses peut également se faire sur concours.
-3 Les jurys appelés à juger les concours sont désignés par l’office cantonal de la culture et du sport (4) pour
+3 Les jurys appelés à juger les concours sont désignés par l’office cantonal de la culture et du sport(4) pour
 chaque concours.
 Art. 5
 Commission consultative
@@ -124,6 +127,10 @@ Art. 9
 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
 
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 3 09: Loi relative au Fonds cantonal d'art contemporain (LFCAC)
+
 RSG
 C 3 09
 
@@ -133,6 +140,15 @@ L relative au Fonds cantonal
 d'art contemporain
 Modifications :
 1. n.t. : 2/1, 2/2
+2. n.t. : rectification selon 7C/1, B 2 05 (1
+phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr.
+1, 8/1, 8/2)
+3. n.t. : rectification selon 7C/1, B 2 05 (1
+phr. 1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1
+phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr.
+1, 8/1, 8/2)
+5. n.t. : 3/2b, 3/2e, 3/2f, 3/2g
 
 Date
 d'adoption
@@ -145,22 +161,9 @@ vigueur
 06.07.2010
 
 04.10.2013
+01.01.2017
 
 01.01.2014
-Source SILGENEVE PUBLIC, 2
-
-rsGE C 3 09: Loi relative au Fonds cantonal d'art contemporain (LFCAC)
-2. n.t. : rectification selon 7C/1, B 2 05 (1
-phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr.
-1, 8/1, 8/2)
-3. n.t. : rectification selon 7C/1, B 2 05 (1
-phr. 1)
-4. n.t. : rectification selon 7C/1, B 2 05 (1
-phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr.
-1, 8/1, 8/2)
-
-01.01.2017
-
 01.01.2017
 
 04.09.2018
@@ -170,5 +173,9 @@ phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr.
 15.11.2018
 
 15.11.2018
+
+01.09.2023
+
+01.01.2024
 
 Source SILGENEVE PUBLIC, 3
