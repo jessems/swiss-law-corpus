@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul trattamento dei dati segnaletici <br>di natura biometrica
 
-del 6 dicembre 2013 (Stato 1° settembre 2023)
+del 6 dicembre 2013 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -156,7 +156,7 @@ Per la pianificazione nonché per test, ottimizzazioni del sistema e formazioni 
 La sicurezza dei dati è retta da:
 
 - a.[^22] l’OPDa[^23];
-- b.[^24] l’ordinanza del 27 maggio 2020[^25] sui ciber-rischi.
+- b.[^24] l’ordinanza dell’8 novembre 2023[^25] sulla sicurezza delle informazioni.
 
 # Sezione 3: Trattamento dei dati in altri sistemi d’informazione
 
@@ -310,8 +310,8 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^21]: RS 312.0
 [^22]: Nuovo testo giusta l’all. 2 n. II 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^23]: RS 235.11
-[^24]: Nuovo testo giusta l’all. n. 20 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^25]: RS 120.73
+[^24]: Nuovo testo giusta l’all. 2 n. II 20 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^25]: RS 128.1
 [^26]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
 [^27]: Nuovo testo giusta l’all. n. 2 dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
 [^28]: Abrogati dall’all. 10 n. II 15 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).

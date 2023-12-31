@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le traitement des données signalétiques biométriques
 
-du 6 décembre 2013 (État le 1<sup>er</sup> septembre 2023)
+du 6 décembre 2013 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -156,7 +156,7 @@ Des données pseudonymisées peuvent être traitées à des fins de planificatio
 La sécurité des données est garantie par:
 
 - a.[^22] l’OPDo[^23];
-- b.[^24] l’ordonnance du 27 mai 2020 sur les cyberrisques[^25].
+- b.[^24] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^25].
 
 # Section 3 Traitement des données dans d’autres systèmes d’information
 
@@ -242,7 +242,7 @@ Les autorités suivantes avertissent le service chargé de la gestion d’AFIS l
 
 ###### Art. 23 Traitement des communications d’effacement
 
-Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^29]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
+<sup>1</sup> Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^29]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
 
 <sup>2</sup> En l’absence d’une telle communication, fedpol efface les données signalétiques biométriques d’une personne 30 ans après la saisie des données signalétiques de la personne concernée.[^30]
 
@@ -310,8 +310,8 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^21]: RS 312.0
 [^22]: Nouvelle teneur selon l’annexe 2 ch. II 44 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^23]: RS 235.11
-[^24]: Nouvelle teneur selon l’annexe ch. 20 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^25]: RS 120.73
+[^24]: Nouvelle teneur selon l’annexe 2 ch. II 20 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^25]: RS 128.1
 [^26]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
 [^27]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 16 juin 2021, en vigueur depuis le 1er août 2023 (RO 2023 325).
 [^28]: Abrogés par l’annexe 10 ch. II 15 de l’O du 19 oct. 2022 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 698).

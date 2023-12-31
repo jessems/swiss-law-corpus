@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Bearbeitung biometrischer <br>erkennungsdienstlicher Daten
 
-vom 6. Dezember 2013 (Stand am 1. September 2023)
+vom 6. Dezember 2013 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -156,7 +156,7 @@ Für die Geschäftsplanung sowie für Tests, Systemoptimierungen und Schulungen 
 Die Datensicherheit richtet sich nach:
 
 - a.[^20] der DSV[^21];
-- b.[^22] der Cyberrisikenverordnung vom 27. Mai 2020[^23].
+- b.[^22] der Informationssicherheitsverordnung vom 8. November 2023[^23].
 
 # 3. Abschnitt: Datenbearbeitung in anderen Informationssystemen
 
@@ -308,8 +308,8 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^19]: SR 312.0
 [^20]: Fassung gemäss Anhang 2 Ziff. II 44 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^21]: SR 235.11
-[^22]: Fassung gemäss Anhang Ziff. 20 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^23]: SR 120.73
+[^22]: Fassung gemäss Anhang 2 Ziff. II 20 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^23]: SR 128.1
 [^24]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
 [^25]: Fassung gemäss Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
 [^26]: Aufgehoben durch Anhang 10 Ziff. II 15 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
