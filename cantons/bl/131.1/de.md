@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2022-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/3222/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/3839/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zum Gesetz über die Organisation und die Geschäftsführung des Landr
 
 (Geschäftsordnung des Landrats)
 
-Vom 21.11.1994 (Stand 01.04.2022)
+Vom 21.11.1994 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### § 9 Zusammensetzung und Höhe der Entschädigung
 
-<sup>1</sup> Die Entschädigung setzt sich zusammen aus einem jährlichen Grundbetrag von CHF 4'400.–, einem Sitzungsgeld von CHF 50.– pro Stunde und einer Wegentschädigung von CHF 0.70 pro Kilometer. \*
+<sup>1</sup> Die Entschädigung setzt sich zusammen aus einem jährlichen Grundbetrag von CHF 4'700.–, einem Sitzungsgeld von CHF 55.– pro Stunde und einer Wegentschädigung von CHF 0.70 pro Kilometer. \*
 
 <sup>2</sup> Mit dem jährlichen Grundbetrag werden die Aufwendungen für Aktenstudium, Partei- und Öffentlichkeitsarbeit, Verpflegung, Erwerbsausfall, Betreuungsaufgaben, sonstige Inkonvenienzen, Vorsorgeaufwand, Versicherung und dergleichen abgegolten.
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>2</sup> Das Landratspräsidium bezieht zusätzlich eine jährliche Repräsentationsentschädigung von CHF 6‘000.–. \*
 
-<sup>3</sup> Die Fraktionspräsidien erhalten eine zusätzliche Entschädigung von CHF 2‘000.– jährlich. \*
+<sup>3</sup> Die Fraktionspräsidien erhalten eine zusätzliche Entschädigung von CHF 2‘150.– jährlich. \*
 
 <sup>4</sup> Über Entschädigungen für andere ausserordentliche Beanspruchungen entscheidet die Geschäftsleitung. \*
 
@@ -102,7 +102,7 @@ beschliesst:
 <sup>1</sup> Den Fraktionen werden folgende Beiträge ausgerichtet:
 
 - a. \* Grundbetrag pro Fraktion und Jahr
-- b. Zusatzbetrag pro Mitglied und Jahr
+- b. \* Zusatzbetrag pro Mitglied und Jahr
 
 ###### § 11a \* Anpassung der Entschädigungen
 
@@ -565,8 +565,9 @@ beschliesst:
 - e. \* Ausführungen über die finanziellen, volkswirtschaftlichen, gesellschaftlichen, ökologischen und wesentlichen regionalen Auswirkungen der Vorlage;
 - e<sup>bis</sup>. \* Ausführungen über die finanziellen und die übrigen Auswirkungen der Vorlage auf die Gemeinden;
 - f. einen Hinweis auf die Übereinstimmung oder Nichtübereinstimmung mit dem Regierungsprogramm oder mit dem Jahresprogramm;
-- g. Ausführungen über die Behandlung parlamentarischer Vorstösse.
-- h. \* Ausführungen über allfällige Auswirkungen im Informatikbereich.
+- g. \* Ausführungen über die Behandlung parlamentarischer Vorstösse;
+- h. \* Ausführungen über allfällige Auswirkungen im Informatikbereich;
+- i. \* Ausführungen über allfällige Auswirkungen auf die Verwirklichung der Behindertengleichstellung.
 
 <sup>2</sup> Vorlagen zu Informatikprojekten müssen Auskunft geben über: \*
 
@@ -894,7 +895,7 @@ GS 32.77
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11815)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19616)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1143,6 +1144,15 @@ GS 32.77
 | 13.01.2022 | 01.04.2022 | § 69a | Titel geändert | GS 2022.010 |
 | 13.01.2022 | 01.04.2022 | § 69a Abs. 1 | geändert | GS 2022.010 |
 | 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.010 |
+| 26.01.2023 | 01.01.2024 | § 58 Abs. 1, Bst. g. | geändert | GS 2023.090 |
+| 26.01.2023 | 01.01.2024 | § 58 Abs. 1, Bst. h. | geändert | GS 2023.090 |
+| 26.01.2023 | 01.01.2024 | § 58 Abs. 1, Bst. i. | eingefügt | GS 2023.090 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.090 |
+| 14.12.2023 | 01.01.2024 | § 9 Abs. 1 | geändert | GS 2023.101 |
+| 14.12.2023 | 01.01.2024 | § 10 Abs. 3 | geändert | GS 2023.101 |
+| 14.12.2023 | 01.01.2024 | § 11 Abs. 1, Bst. a. | geändert | GS 2023.101 |
+| 14.12.2023 | 01.01.2024 | § 11 Abs. 1, Bst. b. | geändert | GS 2023.101 |
+| 14.12.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.101 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1166,6 +1176,7 @@ GS 32.77
 | § 9 Abs. 1 | 20.09.2007 | 01.07.2007 | geändert | GS 36.393 |
 | § 9 Abs. 1 | 03.12.2015 | 01.07.2016 | geändert | GS 2015.080 |
 | § 9 Abs. 1 | 29.08.2019 | 01.07.2019 | geändert | GS 2019.046 |
+| § 9 Abs. 1 | 14.12.2023 | 01.01.2024 | geändert | GS 2023.101 |
 | § 9 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 9 Abs. 3 | 15.06.2017 | 01.07.2017 | geändert | GS 2017.035 |
 | § 10 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
@@ -1178,9 +1189,12 @@ GS 32.77
 | § 10 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 10 Abs. 3 | 03.12.2015 | 01.07.2016 | geändert | GS 2015.080 |
 | § 10 Abs. 3 | 29.08.2019 | 01.07.2019 | geändert | GS 2019.046 |
+| § 10 Abs. 3 | 14.12.2023 | 01.01.2024 | geändert | GS 2023.101 |
 | § 10 Abs. 4 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 11 | 01.12.2005 | 01.01.2006 | totalrevidiert | GS 35.762 |
 | § 11 Abs. 1, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
+| § 11 Abs. 1, Bst. a. | 14.12.2023 | 01.01.2024 | geändert | GS 2023.101 |
+| § 11 Abs. 1, Bst. b. | 14.12.2023 | 01.01.2024 | geändert | GS 2023.101 |
 | § 11a | 01.12.2005 | 01.01.2006 | eingefügt | GS 35.762 |
 | § 11a Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 12 Abs. 1, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
@@ -1297,7 +1311,10 @@ GS 32.77
 | § 58 Abs. 1, Bst. e. | 17.05.2018 | 17.05.2018 | geändert | GS 2018.034 |
 | § 58 Abs. 1, Bst. e. | 13.02.2020 | 01.07.2020 | geändert | GS 2020.015 |
 | § 58 Abs. 1, Bst. e<sup>bis</sup>. | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.263 |
+| § 58 Abs. 1, Bst. g. | 26.01.2023 | 01.01.2024 | geändert | GS 2023.090 |
 | § 58 Abs. 1, Bst. h. | 01.12.2005 | 01.01.2006 | eingefügt | GS 35.762 |
+| § 58 Abs. 1, Bst. h. | 26.01.2023 | 01.01.2024 | geändert | GS 2023.090 |
+| § 58 Abs. 1, Bst. i. | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.090 |
 | § 58 Abs. 2 | 01.12.2005 | 01.01.2006 | eingefügt | GS 35.762 |
 | § 60 | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.065 |
 | § 60 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.065 |
@@ -1391,6 +1408,8 @@ GS 32.77
 | Anhang 1 | 20.05.2021 | 23.07.2021 | Inhalt geändert | GS 2021.068 |
 | Anhang 1 | 16.09.2021 | 01.10.2021 | Inhalt geändert | GS 2021.079 |
 | Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.010 |
+| Anhang 1 | 26.01.2023 | 01.01.2024 | Inhalt geändert | GS 2023.090 |
+| Anhang 1 | 14.12.2023 | 01.01.2024 | Inhalt geändert | GS 2023.101 |
 
 [^1]: SGS 100
 [^2]: SGS 160
