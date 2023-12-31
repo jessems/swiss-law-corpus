@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/727"
 title: "Bundesgesetz vom 19. Dezember 2008 über die Verlagerung des alpenquerenden Güterschwerverkehrs von der Strasse auf die Schiene (Güterverkehrsverlagerungsgesetz, GVVG)"
 short: "GVVG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-727-20220101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2009-727-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Verlagerung des alpenquerenden <br>Güterschwerverkeh
 
 (Güterverkehrsverlagerungsgesetz, GVVG)
 
-vom 19. Dezember 2008 (Stand am 1. Januar 2022)
+vom 19. Dezember 2008 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -83,13 +83,15 @@ Er darf den Höchstsatz innerhalb von 5 Jahren nach einer Erhöhung nur einmal e
 
 Der Reinertrag der Alpentransitbörse wird insbesondere für Massnahmen zur Erreichung des Verlagerungsziels verwendet.
 
-###### Art. 8 Förderung des Schienengüterverkehrs
+###### Art. 8[^5] Förderung des Schienengüterverkehrs
 
-<sup>1</sup> Damit das Verlagerungsziel erreicht wird, kann der Bund Förderungsmassnahmen beschliessen. Dabei wird in erster Linie der unbegleitete kombinierte Verkehr über grosse Distanzen gefördert. Diese Massnahmen dürfen keine diskriminierenden Auswirkungen auf die schweizerischen und ausländischen Transportunternehmen im Güterverkehr haben.
+<sup>1</sup> Damit das Verlagerungsziel erreicht wird, kann der Bund Fördermassnahmen beschliessen. Dabei wird in erster Linie der unbegleitete kombinierte Verkehr gefördert. Diese Massnahmen dürfen keine diskriminierenden Auswirkungen auf die schweizerischen und ausländischen Transportunternehmen im Güterverkehr haben.
 
-<sup>2</sup> Die Höhe der durchschnittlichen Abgeltung pro transportierter Sendung hat von Jahr zu Jahr abzunehmen. ...[^5]
+<sup>2</sup> Im unbegleiteten kombinierten Verkehr hat die Höhe der durchschnittlichen Abgeltung pro transportierte Sendung von Jahr zu Jahr abzunehmen.
 
-<sup>3</sup> Der begleitete kombinierte Verkehr (Rollende Landstrasse) darf nur ergänzend zum unbegleiteten kombinierten Verkehr gefördert werden.
+<sup>3</sup> Der begleitete kombinierte Verkehr (Rollende Landstrasse) kann bis Ende 2028 gefördert werden.
+
+<sup>4</sup> Der Bund kann sich im Jahr nach Einstellung des Betriebs der Rollenden Landstrasse an den Liquidationskosten der Betreiberin beteiligen.
 
 ###### Art. 9 Vollzug
 
@@ -111,6 +113,6 @@ Datum des Inkrafttretens: 1. Januar 2010[^7]
 [^2]: SR 0.740.72
 [^3]: BBl 2007 4377
 [^4]: SR 725.14
-[^5]: Zweiter Satz eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
+[^5]: Fassung gemäss Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 726; BBl 2022 2456).
 [^6]: [AS 2000 2864]
-[^7]: BRB vom 4. Nov. 2009 (AS 2009 5952)
+[^7]: BRB vom 4. Nov. 2009

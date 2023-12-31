@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/727"
 title: "Loi fédérale du 19 décembre 2008 sur le transfert de la route au rail du transport lourd de marchandises à travers les Alpes (Loi sur le transfert du transport de marchandises, LTTM)"
 short: "LTTM"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-727-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-727-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur le transfert de la route au rail du transport lourd de m
 
 (Loi sur le transfert du transport de marchandises, LTTM)
 
-du 19 décembre 2008 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 décembre 2008 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -83,13 +83,15 @@ Il ne peut augmenter le montant maximal qu’une seule fois dans les cinq ans su
 
 Le produit net de la Bourse du transit alpin sert notamment à financer des mesures permettant d’atteindre l’objectif du transfert.
 
-###### Art. 8 Promotion du transport ferroviaire de marchandises
+###### Art. 8[^5] Promotion du transport ferroviaire de marchandises
 
-<sup>1</sup> Afin que l’objectif du transfert soit atteint, la Confédération peut adopter des mesures de promotion. Elle encouragera en premier lieu le trafic combiné non accompagné sur grandes distances. Ces mesures ne doivent pas avoir d’effets discriminatoires sur les entreprises suisses ou étrangères pratiquant le transport de marchandises.
+<sup>1</sup> Afin que l’objectif du transfert soit atteint, la Confédération peut adopter des mesures de promotion. Elle encourage en premier lieu le transport combiné non accompagné. Ces mesures ne doivent pas avoir d’effets discriminatoires sur les entreprises suisses ou étrangères pratiquant le transport de marchandises.
 
-<sup>2</sup> Le montant moyen des indemnités accordées par envoi transporté doit diminuer chaque année. ...[^5]
+<sup>2</sup> Dans le transport combiné non accompagné, le montant moyen des indemnités accordées par envoi transporté doit diminuer chaque année.
 
-<sup>3</sup> La promotion du trafic combiné accompagné (chaussée roulante) ne doit être réalisée qu’en complément de celle du trafic combiné non accompagné.
+<sup>3</sup> Le transport combiné accompagné (chaussée roulante) peut être encouragé jusqu’à la fin de 2028.
+
+<sup>4</sup> L’année qui suit la cessation de l’exploitation de la chaussée roulante, la Confédération peut participer aux frais de liquidation de l’exploitant.
 
 ###### Art. 9 Exécution
 
@@ -111,6 +113,6 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010[^7]
 [^2]: RS 0.740.72
 [^3]: FF 2007 4147
 [^4]: RS 725.14
-[^5]: Phrase introduite par le ch. I 1 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 726; FF 2022 2456).
 [^6]: [RO 2000 2864]
-[^7]: ACF du 4 nov. 2009 (RO 2009 5952).
+[^7]: ACF du 4 nov. 2009
