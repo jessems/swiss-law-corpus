@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Verordnung vom 25. Juni 2008 über die Zulagen und die Datenerfassung im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-521-20220101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-521-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Zulagen und die Datenerfassung im Milchbereich
 
 (Milchpreisstützungsverordnung, MSV)
 
-vom 25. Juni 2008 (Stand am 1. Januar 2022)
+vom 25. Juni 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -47,15 +47,15 @@ Als Verkehrsmilch gilt Milch, die:
 
 ###### Art. 1c[^6] Zulage für verkäste Milch
 
-<sup>1</sup> Die Zulage für verkäste Kuh-, Schaf- und Ziegenmilch beträgt 15 Rappen pro Kilogramm Milch abzüglich des Betrags der Zulage für Verkehrsmilch nach Artikel 2*a*.[^7]
+<sup>1</sup> …[^7]
 
 <sup>2</sup>
 
-Sie wird den Milchproduzenten und Milchproduzentinnen ausgerichtet, wenn die Milch verarbeitet wird zu:
+Für Kuh-, Schaf- und Ziegenmilch wird den Milchproduzenten und Milchproduzentinnen die Zulage für verkäste Milch ausgerichtet, wenn die Milch verarbeitet wird zu:[^8]
 
 - a.
   Käse, der:
-  - 1. die Anforderungen an Käse erfüllt, die das Eidgenössische Departement des Innern (EDI) gestützt auf die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^8] (LGV) in den Ausführungsbestimmungen im Bereich der Lebensmittel tierischer Herkunft erlässt, und
+  - 1. die Anforderungen an Käse erfüllt, die das Eidgenössische Departement des Innern (EDI) gestützt auf die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^9] (LGV) in den Ausführungsbestimmungen im Bereich der Lebensmittel tierischer Herkunft erlässt, und
   - 2. einen Fettgehalt in der Trockenmasse von mindestens 150 g/kg aufweist;
 - b. Rohziger als Rohstoff für Glarner Schabziger; oder
 - c. Werdenberger Sauerkäse, Liechtensteiner Sauerkäse oder Bloderkäse.
@@ -68,23 +68,23 @@ Sie wird den Milchproduzenten und Milchproduzentinnen ausgerichtet, wenn die Mil
 
 <sup>1</sup>
 
-Für Milch, die von Kühen, Schafen und Ziegen ohne Silagefütterung stammt, richtet der Bund den Milchproduzenten und Milchproduzentinnen zusätzlich eine Zulage von 3 Rappen je Kilogramm verkäster Milch aus, wenn:[^9]
+Für Kuh-, Schaf- und Ziegenmilch, die zu Käse verarbeitet wird und aus einer Produktion ohne Silagefütterung stammt, wird den Milchproduzenten und Milchproduzentinnen die Zulage für Fütterung ohne Silage ausgerichtet, wenn:[^10]
 
 - a.
-  diese zu Käse einer der folgenden Festigkeitsstufen nach den Bestimmungen, die das EDI gestützt auf die LGV[^10] im Bereich der Lebensmittel tierischer Herkunft erlässt, verarbeitet wird:[^11]
+  diese zu Käse einer der folgenden Festigkeitsstufen nach den Bestimmungen, die das EDI gestützt auf die LGV[^11] im Bereich der Lebensmittel tierischer Herkunft erlässt, verarbeitet wird:[^12]
   - 1. extra hart,
   - 2. hart,
   - 3. halbhart,
   - 4. weich, sofern der Käse vom Bundesamt für Landwirtschaft (BLW) als geschützte Ursprungsbezeichnung (GUB) eingetragen ist und das Pflichtenheft eine silagefreie Milchviehfütterung vorschreibt; und
-- b. der Käse mindestens einen Fettgehalt in der Trockenmasse von 150 g/kg aufweist.[^12]
+- b. der Käse mindestens einen Fettgehalt in der Trockenmasse von 150 g/kg aufweist.[^13]
 
 <sup>2</sup> Wird in einem Verarbeitungsbetrieb sämtliche Milch vor der Verkäsung mittels Zentrifugieren auf einen bestimmten Fettgehalt eingestellt, so wird die Zulage entsprechend dem Fettgehalt mit dem betreffenden Faktor nach dem Anhang multipliziert.
 
 <sup>3</sup> Die Zulage wird nur für Milch ausgerichtet, die ohne Zusatzstoffe gemäss Lebensmittelgesetzgebung mit Ausnahme von Kulturen, Lab und Salz und ohne Behandlungsmethoden wie Pasteurisation, Baktofugation oder andere Verfahren mit gleicher Wirkung verarbeitet wurde.
 
-###### Art. 2a[^13] Zulage für Verkehrsmilch
+###### Art. 2a[^14] Zulage für Verkehrsmilch
 
-<sup>1</sup> Für Verkehrsmilch, die von Kühen stammt, richtet das BLW den Milchproduzenten und Milchproduzentinnen eine Zulage von 5 Rappen je Kilogramm aus.[^14]
+<sup>1</sup> Für Kuhmilch wird den Milchproduzenten und Milchproduzentinnen die Zulage für Verkehrsmilch in der Höhe von 5 Rappen pro Kilogramm ausgerichtet, sofern es sich um Verkehrsmilch handelt, welche die Anforderungen gemäss den Bestimmungen erfüllt, die das EDI gestützt auf die LGV[^15], die Verordnung vom 23. November 2005[^16] über die Primärproduktion und die Milchprüfungsverordnung vom 20. Oktober 2010[^17] im Bereich der Lebensmittel tierischer Herkunft erlässt.[^18]
 
 <sup>2</sup> Es kann die Höhe der Zulage unter Berücksichtigung der Mengenentwicklung und im Rahmen der bewilligten Mittel anpassen.
 
@@ -92,13 +92,13 @@ Für Milch, die von Kühen, Schafen und Ziegen ohne Silagefütterung stammt, ric
 
 ###### Art. 3 Gesuche
 
-<sup>1</sup> Gesuche um Ausrichtung der Zulagen nach den Artikeln 1*c* und 2 sind von den Milchverwertern und Milchverwerterinnen zu stellen. Sie müssen bei der Administrationsstelle nach Artikel 12 monatlich eingereicht werden.[^15]
+<sup>1</sup> Gesuche um Ausrichtung der Zulagen nach den Artikeln 1*c* und 2 sind von den Milchverwertern und Milchverwerterinnen zu stellen. Sie müssen bei der Administrationsstelle nach Artikel 12 monatlich eingereicht werden.[^19]
 
 <sup>2</sup> Gesuche von Sömmerungsbetrieben sind der Administrationsstelle mindestens jährlich einmal einzureichen.
 
-<sup>3</sup> Gesuche um Ausrichtung der Zulage nach Artikel 2*a* sind von den Milchproduzenten und Milchproduzentinnen zu stellen. Sie müssen bei der Administrationsstelle nach Artikel 12 eingereicht werden.[^16]
+<sup>3</sup> Gesuche um Ausrichtung der Zulage nach Artikel 2*a* sind von den Milchproduzenten und Milchproduzentinnen zu stellen. Sie müssen bei der Administrationsstelle nach Artikel 12 eingereicht werden.[^20]
 
-<sup>4</sup> Der Milchproduzent oder die Milchproduzentin kann den Milchverwerter oder die Milchverwerterin ermächtigen, ein Gesuch nach Artikel 3 Absatz 3 zu stellen.[^17]
+<sup>4</sup> Der Milchproduzent oder die Milchproduzentin kann den Milchverwerter oder die Milchverwerterin ermächtigen, ein Gesuch nach Artikel 3 Absatz 3 zu stellen.[^21]
 
 <sup>5</sup>
 
@@ -106,25 +106,25 @@ Er oder sie muss der Administrationsstelle melden:
 
 - a. die Erteilung einer Ermächtigung;
 - b. die in der Milchdatenbank vorhandene Identifikationsnummer der beauftragten Personen;
-- c. den Entzug einer Ermächtigung.[^18]
+- c. den Entzug einer Ermächtigung.[^22]
 
-###### Art. 4[^19] Zulagenperiode
+###### Art. 4[^23] Zulagenperiode
 
 Zulagen werden für die Periode vom 1. November des Vorjahres bis zum 31. Oktober des laufenden Jahres ausgerichtet.
 
-###### Art. 4a[^20] Später eingereichte Gesuche
+###### Art. 4a[^24] Später eingereichte Gesuche
 
 <sup>1</sup> Für nach dem 15. Dezember des laufenden Jahres eingereichte Gesuche werden keine Zulagen ausgerichtet.
 
-<sup>2</sup> …[^21]
+<sup>2</sup> …[^25]
 
-###### Art. 5[^22] Ausrichtung der Zulagen
+###### Art. 5[^26] Ausrichtung der Zulagen
 
 <sup>1</sup> Das BLW entscheidet über die Gesuche.
 
 <sup>2</sup> Es zahlt die Zulagen aus.
 
-###### Art. 6[^23] Auszahlungs- und Buchführungspflicht
+###### Art. 6[^27] Auszahlungs- und Buchführungspflicht
 
 Die Milchverwerter und Milchverwerterinnen sind verpflichtet, die Zulagen nach den Artikeln 1*c* und 2:
 
@@ -133,13 +133,13 @@ Die Milchverwerter und Milchverwerterinnen sind verpflichtet, die Zulagen nach d
 
 # 3. Abschnitt: Aufzeichnung, Meldung und Aufbewahrung von Milchdaten
 
-###### Art. 7[^24]
+###### Art. 7[^28]
 
 ###### Art. 8 Aufzeichnung und Meldung der Produktionsdaten
 
-<sup>1</sup> Die Milchverwerter und Milchverwerterinnen müssen die Milchmengen, die ihnen die Produzenten und Produzentinnen liefern, täglich aufzeichnen, getrennt nach Betrieb und Sömmerungsbetrieb.[^25]
+<sup>1</sup> Die Milchverwerter und Milchverwerterinnen müssen die Mengen an Kuh-, Schaf- und Ziegenmilch, die ihnen die Produzenten und Produzentinnen liefern, täglich aufzeichnen, getrennt nach Betrieb und Sömmerungsbetrieb.[^29]
 
-<sup>2</sup> Sie müssen der Administrationsstelle bis zum 10. Tag des folgenden Monats die pro Monat je Produzentin und Produzent gelieferte Menge, getrennt nach Betrieb und Sömmerungsbetrieb, melden.[^26]
+<sup>2</sup> Sie müssen der Administrationsstelle bis zum 10. Tag des folgenden Monats die pro Monat je Produzent und Produzentin gelieferte Menge, getrennt nach Betrieb und Sömmerungsbetrieb, melden. Die Meldung muss sich nach den Vorgaben der Administrationsstelle richten.[^30]
 
 <sup>3</sup> Die Produktionsdaten von Sömmerungsbetrieben müssen der Administrationsstelle nach Ablauf der Sömmerungsperiode, spätestens aber bis zum 15. Dezember, gemeldet werden.
 
@@ -147,7 +147,7 @@ Die Milchverwerter und Milchverwerterinnen sind verpflichtet, die Zulagen nach d
 
 <sup>1</sup>
 
-Die Milchverwerter und Milchverwerterinnen haben eine tägliche Verwertungskontrolle zu führen und diese den Inspektionsorganen des BLW auf Verlangen vorzuweisen. Aus der Verwertungskontrolle muss ersichtlich sein, welche Rohstoffmengen:
+Die Milchverwerter und Milchverwerterinnen haben eine tägliche Verwertungskontrolle zu führen und diese den Inspektionsorganen des BLW auf Verlangen vorzuweisen. Aus der Verwertungskontrolle muss ersichtlich sein, welche Mengen an Kuh-, Schaf- und Ziegenmilchrohstoff:[^31]
 
 - a. zugekauft wurden;
 - b unverarbeitet verkauft wurden;
@@ -161,25 +161,32 @@ Für die im Betrieb verarbeitete Rohstoffmenge sind anzugeben:
 - b. die Art der hergestellten Produkte;
 - c. die Menge der hergestellten Produkte.
 
-<sup>3</sup> Die Milchverwerter und Milchverwerterinnen müssen der Administrationsstelle monatlich bis zum 10. Tag des folgenden Monats melden, wie sie die Rohstoffe verwertet haben. Die Meldung muss sich nach der vorgegebenen Struktur der Administrationsstelle richten.[^27]
+<sup>3</sup>
+
+Die Milchverwerter und Milchverwerterinnen müssen der Administrationsstelle melden:
+
+- a. monatlich bis zum 10. Tag des folgenden Monats: wie sie die Rohstoffe verwertet haben, getrennt nach Betrieb und Sömmerungsbetrieb;
+- b. ….[^32]
+
+<sup>3bis</sup> Die Meldungen nach Absatz 3 müssen sich nach den Vorgaben der Administrationsstelle richten.[^33]
 
 <sup>4</sup> Die Verwertungsdaten von Sömmerungsbetrieben müssen der Administrationsstelle nach Ablauf der Sömmerungsperiode, spätestens aber bis zum 15. Dezember, gemeldet werden.
 
 ###### Art. 10 Aufzeichnung und Meldung der Direktvermarktung
 
-<sup>1</sup> Die Direktvermarkter und Direktvermarkterinnen müssen die Milchmenge, die sie für die Direktvermarktung verwenden, täglich in Kilogramm aufzeichnen und die Menge pro Monat und deren Verwertung bis zum 10. Tag des folgenden Monats der Administrationsstelle melden.
+<sup>1</sup> Die Direktvermarkter und Direktvermarkterinnen müssen die Mengen an Kuh-, Schaf- und Ziegenmilch, die sie für die Direktvermarktung verwenden, täglich in Kilogramm aufzeichnen und die Menge pro Monat und deren Verwertung bis zum 10. Tag des folgenden Monats der Administrationsstelle melden.[^34]
 
-<sup>2</sup> Sie können die Milchmenge und deren Verwertung halbjährlich, jeweils bis zum 10. Mai und bis zum 10. November, melden, wenn während eines Monats weniger als 600 kg vermarktet werden.[^28]
+<sup>2</sup> Sie können die Milchmenge und deren Verwertung halbjährlich, jeweils bis zum 10. Mai und bis zum 10. November, melden, wenn während eines Monats weniger als 600 kg vermarktet werden.[^35]
 
-<sup>3</sup> Sömmerungsbetriebe mit Direktvermarktung müssen die Verwertungsdaten nach Artikel 9 sowie die als Vollmilch direkt verkaufte Milch melden.[^29]
+<sup>3</sup> Sömmerungsbetriebe mit Direktvermarktung müssen die Verwertungsdaten nach Artikel 9 sowie die als Vollmilch direkt verkaufte Milch melden.[^36]
 
-###### Art. 11[^30] Aufbewahrung der Daten
+###### Art. 11[^37] Aufbewahrung der Daten
 
-Die Milchverwerter und Milchverwerterinnen, die Direktvermarkter und Direktvermarkterinnen sowie die Milchproduzenten und Milchproduzentinnen müssen die zur Inspektion nötigen Aufzeichnungen, Rapporte und Belege betreffend verkäste Milchmenge und Verkehrsmilchmenge mindestens fünf Jahre aufbewahren.
+Die Milchverwerter und Milchverwerterinnen, die Direktvermarkter und Direktvermarkterinnen sowie die Milchproduzenten und Milchproduzentinnen müssen die zur Inspektion nötigen Aufzeichnungen, Rapporte und Belege betreffend die Menge an verkäster Kuh-, Schaf- und Ziegenmilch und die Menge an Verkehrsmilch, welche von Kühen stammt, mindestens fünf Jahre aufbewahren.
 
 # 4. Abschnitt: Administrationsstelle
 
-###### Art. 12 Aufgaben der Administrationsstelle[^31]
+###### Art. 12 Aufgaben der Administrationsstelle[^38]
 
 <sup>1</sup> Das BLW bezeichnet für die Verwaltung der Zulagen und der Meldung der Milchdaten eine verwaltungsexterne Stelle (Administrationsstelle). Die Administrationsstelle muss rechtlich, organisatorisch und finanziell von den einzelnen milchwirtschaftlichen Organisationen und Unternehmen unabhängig sein.
 
@@ -192,8 +199,8 @@ Die Administrationsstelle hat namentlich folgende Aufgaben:
 - c. Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers und jeder Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen.
 - d. Sie führt über die Zulagen eine Datenbank.
 - e. Sie erhebt weitere Produktions- und Verwertungsdaten.
-- f.[^32] Sie stellt dem BLW die Produktions- und Verwertungsdaten zur Verfügung.
-- g.[^33] Sie verfügt Verwaltungsmassnahmen nach Artikel 169 Absatz 1 Buchstabe a oder h LwG, wenn Meldepflichtige nach den Artikeln 8–10 die Daten trotz Mahnung nicht melden.
+- f.[^39] Sie stellt dem BLW die Produktions- und Verwertungsdaten zur Verfügung.
+- g.[^40] Sie verfügt Verwaltungsmassnahmen nach Artikel 169 Absatz 1 Buchstabe a oder h LwG, wenn Meldepflichtige nach den Artikeln 8–10 die Daten trotz Mahnung nicht melden.
 
 <sup>3</sup> Die Administrationsstelle untersteht der Aufsicht des BLW.
 
@@ -201,7 +208,7 @@ Die Administrationsstelle hat namentlich folgende Aufgaben:
 
 <sup>1</sup> Das BLW legt die Aufgaben der Administrationsstelle in einer Leistungsvereinbarung fest. Umfang, Verfahren, Bedingungen und Abgeltung der verlangten Leistungen sind in dieser Vereinbarung zu regeln.
 
-<sup>2</sup> Die Leistungsvereinbarung wird nach dem Bundesgesetz vom 16. Dezember 1994[^34] über das öffentliche Beschaffungswesen vergeben.
+<sup>2</sup> Die Leistungsvereinbarung wird nach dem Bundesgesetz vom 16. Dezember 1994[^41] über das öffentliche Beschaffungswesen vergeben.
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -209,16 +216,16 @@ Die Administrationsstelle hat namentlich folgende Aufgaben:
 
 <sup>1</sup> Das BLW vollzieht diese Verordnung, soweit damit nicht die Administrationsstelle betraut ist.
 
-<sup>2</sup> Es führt stichprobenweise Inspektionen durch, eröffnet bei Verdacht auf Widerhandlungen eine Untersuchung und verfügt Verwaltungsmassnahmen.[^35]
+<sup>2</sup> Es führt stichprobenweise Inspektionen durch, eröffnet bei Verdacht auf Widerhandlungen eine Untersuchung und verfügt Verwaltungsmassnahmen.[^42]
 
-<sup>3</sup> …[^36]
+<sup>3</sup> …[^43]
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
 Die folgenden Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 7. Dezember 1998[^37] über Zulagen und Beihilfen im Milchbereich,
-- 2. Verordnung des EVD vom 7. Dezember 1998[^38] über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver.
+- 1. Verordnung vom 7. Dezember 1998[^44] über Zulagen und Beihilfen im Milchbereich,
+- 2. Verordnung des EVD vom 7. Dezember 1998[^45] über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver.
 
 ###### Art. 16 Inkrafttreten
 
@@ -257,35 +264,42 @@ Anhang
 [^4]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
 [^5]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
 [^6]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^7]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 902).
-[^8]: SR 817.02
-[^9]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^10]: SR 817.02
-[^11]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^12]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
-[^13]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^14]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 790).
-[^15]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^16]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^17]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^18]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^19]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
-[^20]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
-[^21]: Aufgehoben durch Ziff. I der V vom 21. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3955).
-[^22]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
-[^23]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^24]: Aufgehoben durch Ziff. I der V vom 29. Okt. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4049).
-[^25]: Fassung gemäss Ziff. I der V vom 19. Jan. 2011, in Kraft seit 1. Jan. 2011 (AS 2011 497).
-[^26]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5883).
-[^27]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5883).
-[^28]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^29]: Eingefügt durch Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
-[^30]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
-[^31]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
-[^32]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4049).
-[^33]: Eingefügt durch Ziff. I der V vom 6. Mai 2009 (AS 2009 2603). Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4049).
-[^34]: SR 172.056.1
-[^35]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
-[^36]: Eingefügt durch Ziff. I der V vom 25. Mai 2011 (AS 2011 2411). Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3993).
-[^37]: [AS 1999 1226; 2000 406; 2001 842; 2002 213, 3050; 2003 5491; 2005 2545; 2006 893; 2007 1469 Anhang 4 Ziff. 57]
-[^38]: [AS 1999 1220; 2002 1100; 2003 5495; 2004 4979; 2007 6433]
+[^7]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 705).
+[^8]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705).
+[^9]: SR 817.02
+[^10]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705).
+[^11]: SR 817.02
+[^12]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^13]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^14]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^15]: SR 817.02
+[^16]: SR 916.020
+[^17]: SR 916.351.0
+[^18]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705).
+[^19]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^20]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^21]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^22]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^23]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^24]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^25]: Aufgehoben durch Ziff. I der V vom 21. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3955).
+[^26]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^27]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^28]: Aufgehoben durch Ziff. I der V vom 29. Okt. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4049).
+[^29]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705).
+[^30]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705).
+[^31]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705).
+[^32]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705). Bst. b tritt am 1. Jan. 2025 in Kraft.
+[^33]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705).
+[^34]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705).
+[^35]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^36]: Eingefügt durch Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
+[^37]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 705).
+[^38]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^39]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4049).
+[^40]: Eingefügt durch Ziff. I der V vom 6. Mai 2009 (AS 2009 2603). Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4049).
+[^41]: SR 172.056.1
+[^42]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
+[^43]: Eingefügt durch Ziff. I der V vom 25. Mai 2011 (AS 2011 2411). Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3993).
+[^44]: [AS 1999 1226; 2000 406; 2001 842; 2002 213, 3050; 2003 5491; 2005 2545; 2006 893; 2007 1469 Anhang 4 Ziff. 57]
+[^45]: [AS 1999 1220; 2002 1100; 2003 5495; 2004 4979; 2007 6433]
