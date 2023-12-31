@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordonnance du 28 avril 2004 sur l'état civil (OEC)"
 short: "OEC"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2004-362-20230901-fr-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-362-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’état civil
 
 (OEC)
 
-du 28 avril 2004 (État le 1<sup>er</sup> septembre 2023)
+du 28 avril 2004 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -1403,7 +1403,7 @@ Les données sont saisies selon le jeu de caractères ISO 8859-15[^253].
 
 <sup>1</sup> Les autorités de surveillance et l’OFEC veillent au respect de la protection et de la sécurité des données, dans le cadre de leurs activités de surveillance et d’inspection (art. 84 et 85). Elles pourvoient à ce que les carences en matière de protection et de sécurité des données soient éliminées dans les meilleurs délais.
 
-<sup>2</sup> L’OFEC invite le Préposé fédéral à la protection des données et à la transparence (PFPDT) à prendre position avant de prendre toute mesure concernant des questions de protection et de sécurité des données.[^256]
+<sup>2</sup> L’OFEC consulte le Préposé fédéral à la protection des données et à la transparence et l’Office fédéral de la cybersécurité.[^256]
 
 <sup>3</sup> Il consulte le Centre national pour la cybersécurité.[^257]
 
@@ -2020,7 +2020,7 @@ Droits d’accès
 [^253]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch ou consultée sur le site Internet de l’Organisation internationale de normalisation; www.iso.org.
 [^254]: RS 172.042.110
 [^255]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^256]: Nouvelle teneur selon l’annexe 2 ch. II 27 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^256]: Nouvelle teneur selon le ch. II 6 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
 [^257]: Introduit par l’annexe 2 ch. II 27 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^258]: Introduit par l’annexe 2 ch. II 27 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^259]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 3925).

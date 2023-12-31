@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordinaziun dals 28 d'avrigl 2004 davart il stadi civil (OSC)"
 short: "OSC"
 lang: "rm"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2004-362-20230901-rm-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-2004-362-20240101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun davart il stadi civil
 
 (OSC)
 
-dals 28 d’avrigl 2004 (versiun dal 1. da settember 2023)
+dals 28 d’avrigl 2004 (versiun dal 1. da schaner 2024)
 
 Il Cussegl federal svizzer,
 
@@ -1405,7 +1405,7 @@ Las datas vegnan registradas tenor il set da caracters (norma ISO 8859-15[^254])
 
 <sup>1</sup> Las autoritads da surveglianza ed il UFSC surveglian che la protecziun e la segirezza da las datas vegnia observada en il rom da lur activitad da surveglianza e d’inspecziun (art. 84 ed 85). Els procuran che las mancanzas en connex cun la protecziun e cun la segirezza da las datas vegnian eliminadas uschè svelt sco pussaivel.
 
-<sup>2</sup> Avant ch’il UFSC prenda ina decisiun che pertutga dumondas da la protecziun e da la segirezza da datas, envida el l’Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) da prender posiziun.[^257]
+<sup>2</sup> Il UFSC consultescha l’Incumbensà federal per la protecziun da datas e per la transparenza sco er l’Uffizi federal da la cybersegirezza.[^257]
 
 <sup>3</sup> Il UFSC consultescha il Center naziunal per la cybersegirezza.[^258]
 
@@ -2017,7 +2017,7 @@ Dretgs d’access
 [^254]: La norma pon ins retrair tar l’Associaziun svizra per normas, Sulzerallee 70, 8404 Winterthur; www.snv.ch. Ella po er vegnir consultada en l’internet sin la pagina da l’Organisaziun internaziunala da normalisaziun (www.iso.org).
 [^255]: SR 172.042.110
 [^256]: Versiun tenor la cifra II 2 da l’agiunta da l’O dals 8 da dec. 2017 davart l’emissiun da documents publics electronics e da legalisaziuns electronicas, en vigur dapi il 1. da favr. 2018 (AS 2018 89).
-[^257]: Versiun tenor la cifra II 27 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
+[^257]: Versiun tenor la cifra II 6 da l’O dals 22 da nov. 2023, en vigur dapi il 1. da schan. 2024 (AS 2023 746).
 [^258]: Integrà tras la cifra II 27 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
 [^259]: Integrà tras la cifra II 27 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
 [^260]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
