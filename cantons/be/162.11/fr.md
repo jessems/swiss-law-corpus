@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.11"
 title: "Organisationsreglement des Obergerichts"
 lang: "fr"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/201978/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22276"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ format: "pdf"
 
 Règlement
 d’organisation de la Cour suprême (ROr CS)
-du 23.12.2010 (état au 01.09.2018)
+du 23.12.2010 (état au 01.01.2024)
 
 La Cour suprême du canton de Berne,
 en application de l’article 12 et de l’article 38, alinéa 2, lettre b de la loi du 11
-juin 2009 sur l’organisation des autorités judiciaires et du Ministère public
-(LOJM)1),
+juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)1),
 arrête:
 
 1 Statut et direction
@@ -29,8 +28,9 @@ Art. 1
 La Cour suprême est indépendante dans l’exercice de ses compétences juridictionnelles et n’est soumise qu’au droit.
 2
 
-Dans les limites définies par la loi et sous réserve des tâches et des attributions de la Direction de la magistrature, elle s’administre et administre les autorités judiciaires soumises à sa surveillance elle-même. Ses organes de direction respectent par analogie les principes visant à mettre l’accent sur la direction stratégique, les prestations et les coûts selon l’article 3, alinéas 2, 4 et 5 de
-la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP) 2).
+Dans les limites définies par la loi et sous réserve des tâches et des attributions de la Direction administrative de la magistrature, elle s’administre et administre les autorités judiciaires soumises à sa surveillance elle-même. Ses organes de direction respectent par analogie les principes généraux visant à
+mettre l’accent sur le pilotage des finances et des prestations selon l’article 3
+de la loi du 15 juin 2022 sur les finances (LFin)2). *
 3
 
 Les organes de direction de la Cour suprême se concertent si nécessaire
@@ -60,14 +60,9 @@ Président ou présidente
 1
 Le président ou la présidente accomplit les tâches selon l’article 37 LOJM, en
 particulier il ou elle
-a
-
-représente les juridictions civile et pénale et la juridiction des mineurs du
-canton de Berne vis-à-vis des tiers;
-b
-représente les juridictions civile et pénale et la juridiction des mineurs du
-canton de Berne dans la Direction de la magistrature et informe de ses
-décisions;
+a * représente les juridictions civile et pénale du canton de Berne vis-à-vis
+des tiers;
+b * représente les juridictions civile et pénale du canton de Berne dans la Direction administrative de la magistrature et informe de ses décisions;
 c
 convoque les séances du plénum, du directoire et du directoire élargi et
 les préside;
@@ -82,14 +77,14 @@ Il ou elle rédige chaque année à l’intention du plénum un rapport sur son 
 
 Il ou elle est déchargée des tâches juridictionnelles lui incombant dans la mesure où sa fonction l’exige.
 Art. 3
-Vice-présidents ou vice-présidentes
+Vice-présidents et vice-présidentes *
 1
-Les vice-présidents ou les vice-présidentes suppléent et assistent le président
-ou la présidente dans l’accomplissement de ses tâches.
+Les vice-présidents et les vice-présidentes suppléent et assistent le président
+ou la présidente dans l’accomplissement de ses tâches. *
 2
 
 Ils sont déchargés des tâches juridictionnelles leur incombant dans la mesure
-où leur fonction l’exige.
+où leur fonction l’exige. *
 
 2.2 Plénum
 Art. 4
@@ -113,8 +108,7 @@ Il propose à la Commission de justice du Grand Conseil l’ouverture d’une pr
 Il statue sur les affaires qui lui sont soumises par les sections ou par le directoire.
 5
 
-Il peut soumettre des demandes à la Direction de la magistrature.
-
+Il peut soumettre des demandes à la Direction administrative de la magistrature. *
 Art. 5
 Convocation
 1
@@ -200,7 +194,7 @@ Tâches
 Le directoire est responsable de l’administration du tribunal et est compétent
 pour toutes les affaires qui ne relèvent pas d’un autre organe, en particulier
 pour les affaires selon l’article 39, alinéa 2 LOJM. De plus, il est compétent
-pour
+pour *
 a
 b
 
@@ -220,20 +214,26 @@ répartir les greffiers et les greffières entre les sections;
 g
 définir les principes régissant l’enregistrement, la gestion et l’archivage
 des dossiers;
-h
-mettre en œuvre les décisions de la Direction de la magistrature concernant les finances et la comptabilité;
+h * mettre en œuvre les décisions de la Direction administrative de la magistrature concernant les finances et la comptabilité;
 i
 garantir une formation continue adaptée aux besoins;
-k
-adopter un concept de sécurité et le règlement interne.
-2
-Il peut déléguer la préparation d’affaires et de tâches au secrétariat général
-ainsi qu’à des commissions particulières. *
+k * adopter un concept de sécurité et le règlement interne;
 
 5
 
 162.11
 
+l*
+
+prendre la décision relative à l’aide des juges de première instance et des
+présidents et présidentes des autorités de conciliation auprès des tribunaux de première instance et des autorités de conciliation, en concertation avec les autorités judiciaires concernées et après avoir entendu respectivement les juges concernés et les présidents et présidentes des autorités de conciliation concernés;
+m * conduire des procédures concernant des prétentions litigieuses contre
+des collaborateurs et collaboratrices des juridictions civile et pénale en
+dommages-intérêts ou en réparation du tort moral (art. 104, al. 1a de la loi
+du 16.09.2004 sur le personnel [LPers]3)).
+2
+Il peut déléguer la préparation d’affaires et de tâches au secrétariat général
+ainsi qu’à des commissions particulières. *
 Art. 10
 Convocation et vote
 1
@@ -253,21 +253,30 @@ Si nécessaire, d’autres personnes internes ou externes peuvent être invitée
 5
 
 Le directoire prend ses décisions et arrêtés et procède aux nominations selon
-l’article 46 LOJM. Les articles 7 et 8 sont applicables par analogie.
+l’article 39, alinéa 1a et l’article 46 LOJM. Les articles 7 et 8 sont applicables
+par analogie. *
 6
 
-Dans les domaines de la surveillance technique, seul le président ou la présidente, ainsi que les présidents et présidentes de section ont le droit de vote.
+…*
 
 2.4 Directoire élargi
 Art. 11
 Tâches
 1
 Le directoire élargi est l’organe de coordination inter-instances des juridictions
-civile et pénale et de la juridiction des mineurs.
+civile et pénale. *
 2
 
 Il veille au flux de l’information et à la coordination des intérêts entre la Cour
 suprême et les autorités judiciaires soumises à sa surveillance.
+3)
+
+RSB 153.01
+
+162.11
+
+6
+
 3
 
 Il élabore et discute les fondements sur la base desquels la Cour suprême assume ses fonctions de direction.
@@ -289,20 +298,14 @@ ou l’inscription d’une affaire à l’ordre du jour.
 Les membres sont convoqués aux séances par écrit, avec mention de l’ordre
 du jour. La documentation éventuelle doit y être jointe ou mise à disposition
 pour consultation.
-
-162.11
-
-6
-
 4
 
 Si nécessaire, d’autres personnes internes ou externes peuvent être invitées
 à participer aux séances avec voix consultative.
 5
 
-Le directoire élargi prend ses décisions selon l’article 46 LOJM et l’article 8.
-La présidence est compétente pour décider d’appliquer la procédure de prise
-de décision par voie de circulation.
+Le directoire élargi prend ses décisions selon l’article 39, alinéa 1a et l’article
+46 LOJM ainsi que l’article 8. La présidence est compétente pour décider d’appliquer la procédure de prise de décision par voie de circulation. *
 
 2.5 Secrétariat général
 Art. 13
@@ -313,50 +316,45 @@ Le secrétaire général ou la secrétaire générale organise et dirige le secr
 
 Il ou elle assiste avec ses collaborateurs et ses collaboratrices les autres organes du directoire dans l’accomplissement de leurs tâches. Il ou elle prépare
 les affaires de la présidence, du plénum, du directoire et du directoire élargi et
-met en œuvre leurs décisions.
+met en œuvre leurs décisions. La compétence de l’inspecteur ou de l’inspectrice des tribunaux en matière de surveillance est réservée. *
 3
 
-Il ou elle est responsable, dans les limites des consignes de l’état-major, des
-ressources de la Direction de la magistrature, du personnel, du développement
-du personnel, des finances et de la comptabilité, des infrastructures ainsi que
-de la sécurité dans les juridictions civile et pénale et dans la juridiction des mineurs. *
+Il ou elle est responsable, dans les limites des consignes de l’état-major des
+ressources de la Direction administrative de la magistrature, du personnel, du
+développement du personnel, des finances et de la comptabilité, des infrastructures ainsi que de la sécurité dans les juridictions civile et pénale. *
 4
 
 a
-b
-c
-d
-e
-f
-g
-h
-i
-k
 
 Il ou elle *
 exécute les affaires administratives courantes des organes de direction et
 assure son secrétariat;
-est responsable du procès-verbal des séances du plénum, du directoire et
-du directoire élargi;
-coordonne les rapports des juridictions civile et pénale et de la juridiction
-des mineurs;
-rédige le rapport d’activité;
-élabore les avis en procédure de consultation, les corapports et les prises
-de position, dans la mesure où les sections ne sont pas compétentes;
-gère et surveille des projets des juridictions civile et pénale et de la juridiction des mineurs;
-rédige des circulaires et des instructions, dans la mesure où les sections
-ne sont pas compétentes, et organise leur traduction et leur publication;
-coordonne et se charge de la communication à l’interne comme à l’externe;
-assiste les juges dans leurs activités de communication;
-participe à la mise en oeuvre de mesures de surveillance et de controlling;
 
 7
 
 162.11
 
-l
+b
 
-est responsable de la gestion de la bibliothèque, ainsi que de la documentation de la jurisprudence des juridictions civile et pénale et de la juridiction des mineurs;
+est responsable du procès-verbal des séances du plénum, du directoire et
+du directoire élargi;
+c * coordonne les rapports des juridictions civile et pénale;
+d
+rédige le rapport d’activité;
+e
+élabore les avis en procédure de consultation, les corapports et les prises
+de position, dans la mesure où les sections ne sont pas compétentes;
+f * gère et surveille des projets des juridictions civile et pénale;
+g
+rédige des circulaires et des instructions, dans la mesure où les sections
+ne sont pas compétentes, et organise leur traduction et leur publication;
+h
+coordonne et se charge de la communication à l’interne comme à l’externe;
+i
+assiste les juges dans leurs activités de communication;
+k
+participe à la mise en oeuvre de mesures de surveillance et de controlling;
+l * est responsable de la gestion de la bibliothèque, ainsi que de la documentation de la jurisprudence des juridictions civile et pénale;
 m est responsable du secrétariat de l’autorité de surveillance des avocats et
 de la commission des examens d’avocat;
 n
@@ -371,8 +369,12 @@ de l’information;
 q
 accomplit des tâches particulières sur mandat de la présidence, du plénum, du directoire et du directoire élargi.
 5
-Il ou elle peut représenter la Cour suprême dans des organismes étatiques et
-devant des institutions et des autorités.1)
+Il ou elle peut représenter la Cour suprême dans des organismes cantonaux
+et devant des institutions et des autorités. *
+6
+
+Il ou elle est suppléée par le secrétaire général adjoint ou la secrétaire générale adjointe. Il ou elle peut lui déléguer la compétence professionnelle pour
+certaines tâches et certains domaines. *
 Art. 14 *
 
 …
@@ -381,6 +383,10 @@ Art. 14 *
 Art. 15–17 *
 
 …
+
+162.11
+
+8
 
 2.7 Signature et procès-verbaux
 Art. 18
@@ -401,22 +407,75 @@ Procès-verbaux
 Un procès-verbal est établi lors des séances du plénum, du directoire et du
 directoire élargi.
 
-1)
+2.8 Compétences financières
+Art. 20
+Compétences financières pour les tâches administratives *
+1
+Le président ou la présidente et le secrétaire général ou la secrétaire générale autorisent les dépenses pour les tâches administratives de la Cour suprême jusqu’à concurrence de 30'000 francs, chacun dans sa propre compétence. Une délégation à leurs suppléants ou suppléantes est possible. *
+2
 
-Ancien alinéa 4
+Les dépenses de la Cour suprême et des tribunaux de première instance supérieures à 30'000 francs sont soumises à autorisation du directoire de la Cour
+suprême. La validation financière des pièces comptables est effectuée par le
+secrétaire général ou la secrétaire générale. *
+3
+
+Les compétences financières de la Direction administrative de la magistrature
+sont réservées. *
+Art. 20a *
+
+Compétences financières pour les procédures en matière civile et
+pénale
+1
+Pour les dépenses liées aux procédures en matière civile et pénale, la validation financière des pièces comptables vaut autorisation de dépenses, quel que
+soit le montant (art. 31, al. 1, lit. e de l’ordonnance du 16.11.2022 sur les finances [OFin]4)).
+
+4)
+
+RSB 621.1
+
+9
 
 162.11
 
-8
-
-2.8 Compétences financières
-Art. 20
-1
-Le président ou la présidente est seul compétent pour autoriser les dépenses
-jusqu’à concurrence de 10 000 francs.
 2
 
-Le secrétaire général ou la secrétaire générale est seul compétent pour autoriser les dépenses jusqu’à concurrence de 5 000 francs.
+La direction de la procédure est compétente pour l’examen matériel des dépenses. Si la validation financière des pièces comptables d’une dépense lui incombe, le greffier compétent ou la greffière compétente dans la procédure
+concernée se charge de l'examen matériel.
+3
+
+a
+
+b
+c
+d
+
+La validation financière des pièces comptables est effectuée
+pour les dépenses jusqu’à 30'000 francs dans les procédures des première et deuxième Chambres civiles, de l’Autorité de surveillance en matière de poursuite et de faillite et du Tribunal de la protection de l’enfant et
+de l’adulte, par le président ou la présidente de la Section civile,
+pour les dépenses jusqu’à 30'000 francs dans les procédures du Tribunal
+de commerce, par le président ou la présidente du Tribunal de commerce,
+pour les dépenses jusqu’à 30'000 francs dans les procédures des première, deuxième et troisième Chambres pénales ainsi que de la Chambre
+de recours pénale, par le président ou la présidente de la Section pénale,
+pour les dépenses supérieures à 30'000 francs dans toutes les procédures en matière civile et pénale de la Cour suprême, par le président ou
+la présidente de la Cour suprême ou par son suppléant ou sa suppléante.
+
+Art. 20b *
+
+Compétences financières de la Commission des examens d’avocat et de l’Autorité de surveillance des avocats
+1
+Le président ou la présidente de la Commission des examens d’avocat est
+seule compétente pour autoriser les dépenses de la Commission des examens
+d’avocat jusqu’à concurrence de 30'000 francs.
+2
+
+Le président ou la présidente de l’Autorité de surveillance des avocats est
+seule compétente pour autoriser les dépenses de l’Autorité de surveillance des
+avocats jusqu’à concurrence de 30'000 francs.
+3
+
+Les dépenses de la Commission des examens d’avocat et de l’Autorité de
+surveillance des avocats supérieures à 30'000 francs sont soumises à autorisation du directoire de la Cour suprême. La validation financière des pièces
+comptables est effectuée par le secrétaire général ou la secrétaire générale.
 
 2.9 Information
 Art. 21
@@ -424,6 +483,11 @@ Principes
 1
 Les organes de direction informent de manière appropriée les membres du
 Tribunal et le personnel sur leur activité.
+
+162.11
+
+10
+
 2
 
 Les procès-verbaux des séances du plénum, du directoire et du directoire
@@ -453,13 +517,8 @@ sont attribuées et accomplissent d’autres tâches.
 2
 
 Les juges francophones sont assignés aux deux sections. Un ou une juge au
-moins fait partie du Tribunal du commerce, de l’Autorité de surveillance en matière de poursuite pour dettes et de faillite ainsi que du Tribunal de la protection
-de l’enfant et de l’adulte. *
-
-9
-
-162.11
-
+moins fait partie du Tribunal du commerce, de l’Autorité de surveillance en matière de poursuite et de faillite ainsi que du Tribunal de la protection de l’enfant
+et de l’adulte. *
 3
 
 Pour la composition des sections, les connaissances spécialisées doivent
@@ -479,6 +538,11 @@ pas définie par la loi et le présent règlement.
 
 Les organes des sections sont la présidence de section, la conférence de
 section et les autorités de jugement.
+
+11
+
+162.11
+
 Art. 24
 Présidence de section
 1
@@ -511,25 +575,17 @@ Les séances de la conférence de section font l’objet d’un procès-verbal.
 La conférence de section traite les questions d’organisation de la section. Elle
 est compétente pour
 a
-b
-
 désigner le président suppléant ou la présidente suppléante de la section;
-désigner le greffier ou la greffière en chef sur proposition du président ou
+b * désigner le greffier ou la greffière en chef sur proposition du président ou
 de la présidente de la section;
 c
 déléguer certaines tâches durables aux greffiers et aux greffières.
 4
 Elle soumet des propositions au directoire dans les cas suivants:
 a
-
-approbation de son règlement d’organisation,
-
-162.11
-
-10
-
 b
 
+approbation de son règlement d’organisation,
 désignation du président ou de la présidente de section à l’intention du
 plénum,
 c
@@ -537,7 +593,7 @@ désignation des juges appelés à participer dans d’autres sections ou
 groupes de travail externes.
 5
 Pour garantir l’unité de la jurisprudence, elle peut fixer dans son domaine
-spécialisé la pratique nécessaire et élaborer des circulaires à l’intention des tribunaux de première instance.
+spécialisé la pratique nécessaire et élaborer des circulaires à l’intention des tribunaux de première instance. *
 6
 
 Elle statue sur les projets en procédure de consultation concernant des actes
@@ -546,18 +602,23 @@ législatifs dans son domaine spécialisé.
 
 Elle peut constituer des délégations permanentes ou ad hoc et leur transférer
 des tâches relevant de son domaine de compétences.
+
+162.11
+
+12
+
 Art. 26
 Autorités de jugement de la Section civile
 1
 Les autorités de jugement de la Section civile sont
 a
 b
-c
+c*
 d*
 
 la première et la deuxième Chambre civile,
 le Tribunal de commerce,
-l’Autorité de surveillance en matière de poursuite pour dettes et de faillite,
+l’Autorité de surveillance en matière de poursuite et de faillite,
 le Tribunal de la protection de l’enfant et de l’adulte.
 
 Art. 27
@@ -565,11 +626,8 @@ Autorités de jugement de la Section pénale
 1
 Les autorités de jugement de la Section pénale sont
 a
-b
-
 la Chambre de recours pénale,
-la première et la deuxième Chambre pénale.
-
+b * la première, la deuxième et la troisième Chambre pénale.
 Art. 27a * Répartition des affaires, formation des autorités de jugement
 1
 Les cas entrants sont répartis schématiquement entre les unités juridictionnelles compétentes. La formation des autorités de jugement se fait de la même
@@ -587,13 +645,7 @@ suivants doivent notamment être pris en considération:
 a
 
 équilibre de la charge de travail des juges; à cet égard, le surcroît de travail résultant d’autres fonctions est pris en considération,
-
-11
-
-162.11
-
 b
-
 langue maternelle du ou de la juge rapporteure en fonction de la langue
 du procès,
 c
@@ -604,6 +656,11 @@ e
 absences telles que maladie, vacances, etc.
 4
 Les cas connexes sont en principe traités par la même autorité de jugement.
+
+13
+
+162.11
+
 Art. 28
 Compétences dans la Section civile
 1
@@ -611,17 +668,17 @@ La première et la deuxième Chambre civile connaissent
 a
 
 des litiges faisant l’objet d’un appel (art. 308 à 318 du Code de procédure
-civile suisse du 19 décembre 2008 [CPC] 1)) ou d’un recours (art. 319 à
+civile suisse du 19 décembre 2008 [CPC]5)) ou d’un recours (art. 319 à
 327 CPC);
 b
 des litiges selon l’article 6, alinéas 2 et 3 de la loi portant introduction du
 code de procédure civile, du code de procédure pénale et de la loi sur la
-procédure pénale applicable aux mineurs (LiCPM) 2);
+procédure pénale applicable aux mineurs (LiCPM)6);
 c
 des affaires qui, selon les articles 10, alinéa 2, 17, alinéa 4, 20a, alinéa 3,
 23a, alinéa 1, 26c, alinéa 3, 26e, alinéa 1, 36, alinéa 1, 40b, alinéa 3, 51,
 alinéa 2, 74a, 124, alinéa 2 de la loi du 28 mai 1911 sur l’introduction du
-Code civil suisse (LiCCS)3), font l’objet d’un recours devant la Cour suprême;
+Code civil suisse (LiCCS)7), font l’objet d’un recours devant la Cour suprême;
 d
 des demandes de récusation d’un tribunal régional dans son ensemble
 (art. 18, al. 2 LiCPM);
@@ -633,50 +690,53 @@ des procédures civiles pour lesquelles la législation fédérale ou la législ
 2
 Le Tribunal de commerce connaît des litiges pour lesquels l’article 7 LiCPM
 prévoit sa compétence.
-
-1)
-2)
-3)
-
-RS 272
-RSB 271.1
-RSB 211.1
-
-162.11
-
-12
-
 3
 
-L’Autorité de surveillance en matière de poursuite pour dettes et de faillite
-traite en tant qu’autorité cantonale de surveillance unique selon l’article 13 de
-la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP) 1)
-(art. 10 de la loi du 16 mars 1995 portant introduction de la LP [LiLP] 2), dans la
-version du 11.6.2009) toutes les tâches qui lui sont attribuées dans cette loi et
-dans d’autres actes législatifs fédéraux et cantonaux.
+L’Autorité de surveillance en matière de poursuite et de faillite traite en tant
+qu’autorité cantonale de surveillance unique selon l’article 13 de la loi fédérale
+du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP) 8) (art. 10 de la loi
+du 16 mars 1995 portant introduction de la LP [LiLP] 9), dans la version du
+11.6.2009) toutes les tâches qui lui sont attribuées dans cette loi et dans
+d’autres actes législatifs fédéraux et cantonaux. *
 4
 
 Le Tribunal de la protection de l’enfant et de l’adulte connaît des litiges pour
-lesquels la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS) 3)
-et la loi du 1er février 2012 sur la protection de l’enfant et de l’adulte (LPEA) 4)
+lesquels la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS) 10)
+et la loi du 1er février 2012 sur la protection de l’enfant et de l’adulte (LPEA)11)
 prévoient sa compétence. *
+5)
+
+RS 272
+RSB 271.1
+7)
+RSB 211.1
+8)
+RS 281.1
+9)
+RSB 281.1
+10)
+RSB 211.1
+11)
+RSB 213.316
+6)
+
+162.11
+
+14
+
 Art. 29
 Compétences dans la Section pénale
 1
-La première et la deuxième Chambre pénale connaissent
-a
-
-des jugements des tribunaux régionaux et du Tribunal pénal économique
-qui font l’objet d’un appel selon les articles 398 ss du Code de procédure
-pénale suisse du 5 octobre 2007 (CPP)5),
+La première, la deuxième et la troisième Chambre pénale connaissent *
+a * des jugements qui font l’objet d’un appel selon les articles 398 ss du Code
+de procédure pénale suisse du 5 octobre 2007 (CPP) 12), des décisions judiciaires ultérieures indépendantes et des décisions de confiscation indépendantes des tribunaux régionaux et du Tribunal pénal économique,
 b
 des demandes de révision selon les articles 410 ss CPP,
-c
-des recours selon l’article 81a de la loi du 25 juin 2003 sur l’exécution des
-peines et mesures (LEPM)6) et de l’article 69, alinéa 4 LiCPM,
+c * des recours selon l’article 52 de la loi du 23 janvier 2018 sur l’exécution
+judiciaire (LEJ)13) et de l’article 69, alinéa 4 LiCPM,
 d
-des appels selon l’article 40 de la loi fédérale du 20 mars 2009 sur la pro cédure pénale applicable aux mineurs (procédure pénale applicable aux
-mineurs, PPMin)7).
+des appels selon l’article 40 de la loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (procédure pénale applicable aux
+mineurs, PPMin)14).
 2
 La Chambre de recours pénale est l’autorité de recours selon le CPP et la
 PPMin. *
@@ -689,34 +749,13 @@ juge francophone.
 
 En règle générale, un second ou une seconde juge francophone siège dans
 l’autorité de jugement.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-RS 281.1
-RSB 281.1
-RSB 211.1
-RSB 213.316
-RS 312.0
-RSB 341.1
-RS 312.1
-
-13
-
-162.11
-
 Art. 31
 Secrétariat de section
 1
 Les sections disposent chacune d’un secrétariat de section. Il exécute les travaux de secrétariat qui incombent à la section.
 2
 
-Chaque secrétariat de section est géré par un ou une cheffe. Il ou elle est res ponsable de l’organisation du secrétariat, de la gestion du personnel et de
+Chaque secrétariat de section est géré par un ou une cheffe. Il ou elle est responsable de l’organisation du secrétariat, de la gestion du personnel et de
 l’exécution correcte des travaux qui incombent au secrétariat. La coordination
 avec les collaborateurs et les collaboratrices francophones du secrétariat fait
 également partie de son domaine de tâches.
@@ -727,6 +766,18 @@ la section est chargée de la surveillance technique.
 4
 
 Les secrétariats de section sont tenus de se prêter main-forte.
+
+12)
+
+RS 312.0
+RSB 341.1
+14)
+RS 312.1
+13)
+
+15
+
+162.11
 
 4 Juges
 Art. 32
@@ -762,16 +813,12 @@ La demande de modification du taux d’occupation pendant la période de fonctio
 
 Il n’existe aucun droit à la modification du taux d’occupation.
 
-162.11
-
-14
-
 Art. 35
 Activités annexes et charges publiques
 1
 La demande d’autorisation pour l’exercice d’une activité annexe ou d’une
 charge publique doit être remise au directoire. Celui-ci transmet la requête à la
-Direction de la magistrature avec une proposition à l’intention de la Commission de justice.
+Commission de justice avec une proposition. *
 2
 
 La demande contient les informations nécessaires concernant le type et l’ampleur de l’activité annexe ou de la charge publique, ainsi qu’une estimation du
@@ -783,22 +830,28 @@ Tâches et statut
 1
 Les greffiers et les greffières
 a
+b
+c
 
 rédigent les projets de jugement, sous la responsabilité d’un ou d’une
 juge;
-b
 tiennent le procès-verbal des audiences et des délibérations;
-c
 rédigent les décisions par écrit;
+
+162.11
+
+16
+
 d
-communiquent le dispositif du jugement par écrit;
 e
-établissent sur requête l’attestation d’entrée en force;
 f
-participent si nécessaire à l’instruction des cas;
 g
-se suppléent mutuellement et se prêtent main-forte;
 h
+
+communiquent le dispositif du jugement par écrit;
+établissent sur requête l’attestation d’entrée en force;
+participent si nécessaire à l’instruction des cas;
+se suppléent mutuellement et se prêtent main-forte;
 accomplissent d’autres tâches pour les sections.
 2
 Le juge instructeur ou la juge instructrice peut autoriser un greffier ou une
@@ -817,14 +870,10 @@ section et tient le procès-verbal lors de la conférence de section.
 Sa fonction prend fin au plus tard en même temps que celle du président ou
 de la présidente de la section.
 
-15
-
-162.11
-
 6 Compétences en matière de personnel
 Art. 38
 1
-La Cour suprême règle les compétences en matière de personnel et la formation continue selon les directives de la Direction de la magistrature.
+La Cour suprême règle les compétences en matière de personnel et la formation continue selon les directives de la Direction administrative de la magistrature. *
 2
 
 Pour le traitement de questions internes liées au personnel, le directoire peut
@@ -834,18 +883,23 @@ instituer par voie de règlement une commission administrative. Elle est égalem
 Art. 39
 Sécurité et protection des données
 1
-Le directoire est habilité à ordonner des mesures pour la protection des personnes et des biens, en particulier concernant le contrôle général à entrée du
+Le directoire est habilité à ordonner des mesures pour la protection des personnes et des biens, en particulier concernant le contrôle général à l’entrée du
 bâtiment et des salles d’audience, le contrôle de personnes et de leurs effets,
-ainsi que l’expulsion de personnes du bâtiment.
+ainsi que l’expulsion de personnes du bâtiment. *
 2
 
 De cas en cas, des mesures de sécurité peuvent également être ordonnées
 par le président de l’autorité de jugement, si possible en accord avec le secrétariat général.
+
+17
+
+162.11
+
 3
 
 Le directoire veille à la mise en œuvre des dispositions de la législation sur la
 protection des données, dans la mesure où celle-ci est applicable (art. 4, al. 2,
-lit. c de la loi du 19 février 1986 sur la protection des données [LPD] 1)). Afin de
+lit. c de la loi du 19 février 1986 sur la protection des données [LPD] 15)). Afin de
 garantir la sécurité des données électroniques, il est habilité à édicter des autorisations d’accès et des directives.
 4
 
@@ -864,14 +918,6 @@ interprètes, ainsi que d’autres intervenants ou intervenantes. Ceux-ci doiven
 
 Le directoire est compétent pour décider la levée du secret de fonction pour
 un témoignage devant un tribunal.
-1)
-
-RSB 152.04
-
-162.11
-
-16
-
 Art. 41
 Tenue vestimentaire
 1
@@ -892,12 +938,20 @@ puis, si nécessaire, au sein de la section concernée.
 3
 
 Si ces discussions ne conduisent pas un accord, l’affaire est soumise au président ou à la présidente de la Cour suprême. Il ou elle fait au besoin appel au
-directoire. Celui-ci prend les mesures appropriées. Il peut faire appel à la Direction de la magistrature.
+directoire. Celui-ci prend les mesures appropriées. Il peut faire appel à la Direction administrative de la magistrature. *
+15)
+
+RSB 152.04
+
+162.11
+
+18
+
 4
 
 Si toutes les tentatives internes de règlement du conflit ont échoué et qu’il
 s’agit d’une affaire importante, qui peut avoir une incidence au niveau de la
-haute surveillance, le directoire informe la Direction de la magistrature à l’intention de la Commission de justice.
+haute surveillance, le directoire informe la Commission de justice. *
 
 9 Dispositions finales
 Art. 43
@@ -918,7 +972,7 @@ Au nom de la Cour suprême,
 le président: Trenkel
 le secrétaire général: Kohler
 
-17
+19
 
 162.11
 
@@ -941,6 +995,30 @@ Décision
 12.04.2013
 12.04.2013
 02.07.2018
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
 
 Entrée en vigueur
 01.01.2011
@@ -960,6 +1038,30 @@ Entrée en vigueur
 01.06.2013
 01.06.2013
 01.09.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -984,6 +1086,30 @@ Art. 16
 Art. 17
 Art. 29 al. 2
 Art. 27a
+Art. 1 al. 2
+Art. 2 al. 1, a
+Art. 2 al. 1, b
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 4 al. 5
+Art. 9 al. 1
+Art. 9 al. 1, h
+Art. 9 al. 1, k
+Art. 9 al. 1, l
+Art. 9 al. 1, m
+Art. 10 al. 5
+Art. 10 al. 6
+Art. 11 al. 1
+Art. 12 al. 5
+Art. 13 al. 2
+Art. 13 al. 3
+Art. 13 al. 4, c
+Art. 13 al. 4, f
+Art. 13 al. 4, l
+Art. 13 al. 5
+Art. 13 al. 6
+Art. 20
 
 première version
 modifié
@@ -1002,6 +1128,30 @@ abrogé
 abrogé
 modifié
 introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
 
 11-70
 13-8
@@ -1020,10 +1170,144 @@ introduit
 13-38
 13-38
 18-056
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
 
 162.11
+Décision
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
 
-18
+20
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 20a
+Art. 20b
+Art. 23 al. 2
+Art. 25 al. 3, b
+Art. 25 al. 5
+Art. 26 al. 1, c
+Art. 27 al. 1, b
+Art. 28 al. 3
+Art. 29 al. 1
+Art. 29 al. 1, a
+Art. 29 al. 1, c
+Art. 35 al. 1
+Art. 38 al. 1
+Art. 39 al. 1
+Art. 42 al. 3
+Art. 42 al. 4
+
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+
+21
+
+162.11
 
 Tableau des modifications par disposition
 Elément
@@ -1031,58 +1315,130 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 2
+Art. 2 al. 1, a
+Art. 2 al. 1, b
 Art. 2 al. 1, d
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 4 al. 5
 Art. 8 al. 4
+Art. 9 al. 1
+Art. 9 al. 1, h
+Art. 9 al. 1, k
+Art. 9 al. 1, l
+Art. 9 al. 1, m
 Art. 9 al. 2
+Art. 10 al. 5
+Art. 10 al. 6
+Art. 11 al. 1
+Art. 12 al. 5
+Art. 13 al. 2
+Art. 13 al. 3
 Art. 13 al. 3
 Art. 13 al. 4
+Art. 13 al. 4, c
+Art. 13 al. 4, f
+Art. 13 al. 4, l
+Art. 13 al. 5
+Art. 13 al. 6
 Art. 14
 Titre 2.6
 Art. 15
 Art. 16
 Art. 17
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 20a
+Art. 20b
 Art. 23 al. 2
-Art. 26 al. 1, d
-Art. 27a
-Art. 28 al. 4
-Art. 29 al. 2
-Art. 32 al. 1, c
 
 23.12.2010
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+17.11.2023
+12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
 12.04.2013
 12.04.2013
 12.04.2013
 12.04.2013
 12.04.2013
-12.04.2013
-12.04.2013
-12.04.2013
-12.04.2013
-12.04.2013
-14.12.2012
-14.12.2012
-02.07.2018
-14.12.2012
-12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
 14.12.2012
 
 Entrée en vigueur
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.01.2013
-01.01.2013
-01.09.2018
-01.01.2013
-01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2013
 
 Modification
@@ -1090,37 +1446,198 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 introduit
+titre modifié
+modifié
+modifié
+modifié
 introduit
-introduit
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
+modifié
+modifié
 modifié
 introduit
 introduit
 introduit
 modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 modifié
 
 11-70
+23-108
+23-108
+23-108
+13-38
+23-108
+23-108
+23-108
+23-108
+13-38
+23-108
+23-108
+23-108
+23-108
+23-108
+13-38
+23-108
+23-108
+23-108
+23-108
+23-108
+13-38
+23-108
+13-38
+23-108
+23-108
+23-108
+23-108
+23-108
 13-38
 13-38
 13-38
 13-38
 13-38
-13-38
-13-38
-13-38
-13-38
-13-38
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
 13-8
+
+162.11
+
+22
+
+Elément
+
+Décision
+
+Art. 23 al. 2
+Art. 25 al. 3, b
+Art. 25 al. 5
+Art. 26 al. 1, c
+Art. 26 al. 1, d
+Art. 27 al. 1, b
+Art. 27a
+Art. 28 al. 3
+Art. 28 al. 4
+Art. 29 al. 1
+Art. 29 al. 1, a
+Art. 29 al. 1, c
+Art. 29 al. 2
+Art. 32 al. 1, c
+Art. 35 al. 1
+Art. 38 al. 1
+Art. 39 al. 1
+Art. 42 al. 3
+Art. 42 al. 4
+
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+14.12.2012
+17.11.2023
+02.07.2018
+17.11.2023
+14.12.2012
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+14.12.2012
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2013
+01.01.2024
+01.09.2018
+01.01.2024
+01.01.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+23-108
+23-108
+23-108
+23-108
 13-8
+23-108
 18-056
+23-108
 13-8
+23-108
+23-108
+23-108
 13-38
 13-8
+23-108
+23-108
+23-108
+23-108
+23-108

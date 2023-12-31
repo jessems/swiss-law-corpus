@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.11"
 title: "Organisationsreglement des Obergerichts"
 lang: "de"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/201978/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22276"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 162.11
 
 Organisationsreglement des Obergerichts (OrR OG)
-vom 23.12.2010 (Stand 01.09.2018)
+vom 23.12.2010 (Stand 01.01.2024)
 
 Das Obergericht des Kantons Bern,
-in Ausführung von Artikel 12 und Artikel 38 Absatz 2 Buchstabe b des Gesetzes
-vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG1)),
+in Ausführung von Artikel 12 und Artikel 38 Absatz 2 Buchstabe b des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG1)),
 beschliesst:
 
 1 Stellung und Führung
@@ -28,9 +28,10 @@ Das Obergericht ist in der Rechtsprechung unabhängig und nur dem Recht
 verpflichtet.
 2
 
-Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben und
-Befugnisse der Justizleitung verwaltet es sich und die unter seiner Aufsicht stehenden Gerichtsbehörden selbst. Dabei beachten seine Leitungsorgane sinngemäss die Grundsätze der Führungs-, Leistungs- und Kostenorientierung gemäss Artikel 3 Absatz 2, 4 und 5 des Gesetzes vom 26. März 2002 über die
-Steuerung von Finanzen und Leistungen (FLG)2).
+Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben
+und Befugnisse der Justizverwaltungsleitung verwaltet es sich und die unter
+seiner Aufsicht stehenden Gerichtsbehörden selbst. Dabei beachten seine Leitungsorgane sinngemäss die allgemeinen Grundsätze der Steuerung von Finanzen und Leistungen gemäss Artikel 3 des Finanzhaushaltsgesetzes vom
+15. Juni 2022 (FHG)2). *
 3
 
 Die Leitungsorgane des Obergerichts sprechen sich bei Bedarf mit denjenigen des Verwaltungsgerichts und der Generalstaatsanwaltschaft ab.
@@ -58,13 +59,10 @@ Präsidentin oder Präsident
 1
 Die Präsidentin oder der Präsident nimmt die Aufgaben gemäss Artikel 37
 GSOG wahr, insbesondere
-a
-
-vertritt sie oder er die Zivil-, Straf- und Jugendgerichtsbarkeit des Kantons
-Bern nach aussen,
-b
-vertritt sie oder er die Zivil-, Straf- und Jugendgerichtsbarkeit des Kantons
-Bern in der Justizleitung und informiert über deren Beschlüsse,
+a * vertritt sie oder er die Zivil- und Strafgerichtsbarkeit des Kantons Bern
+nach aussen,
+b * vertritt sie oder er die Zivil- und Strafgerichtsbarkeit des Kantons Bern in
+der Justizverwaltungsleitung und informiert über deren Beschlüsse,
 c
 beruft sie oder er die Sitzungen des Plenums, der Geschäftsleitung und
 der Erweiterten Geschäftsleitung ein und leitet diese,
@@ -75,19 +73,20 @@ Sie oder er kann von den Präsidentinnen und Präsidenten der Abteilungen
 Berichte einfordern und ihnen in administrativen Belangen Weisungen erteilen.
 3
 
-Sie oder er erstattet dem Plenum jährlich Bericht über ihre oder seine Tätig keit.
+Sie oder er erstattet dem Plenum jährlich Bericht über ihre oder seine Tätigkeit.
 4
 
 Sie oder er wird im Umfange seiner oder ihrer Leitungsfunktionen von den
 Aufgaben in der Rechtsprechung entlastet.
 Art. 3
-Vizepräsidentin oder Vizepräsident
+Vizepräsidentinnen und Vizepräsidenten *
 1
-Die Vizepräsidentinnen oder die Vizepräsidenten vertreten und unterstützen
-die Präsidentin oder den Präsidenten bei der Aufgabenerfüllung.
+Die Vizepräsidentinnen und die Vizepräsidenten vertreten und unterstützen
+die Präsidentin oder den Präsidenten bei der Aufgabenerfüllung. *
 2
 
-Sie oder er wird im Umfang ihrer oder seiner Leitungsfunktionen von den Aufgaben in der Rechtsprechung entlastet.
+Sie werden im Umfang ihrer Leitungsfunktionen von den Aufgaben in der
+Rechtsprechung entlastet. *
 
 2.2 Plenum
 Art. 4
@@ -113,7 +112,7 @@ Abberufungsverfahrens für Mitglieder des Obergerichts.
 Es entscheidet über Geschäfte, die ihm von den Abteilungen oder der Geschäftsleitung unterbreitet werden.
 5
 
-Es kann der Justizleitung Anliegen unterbreiten.
+Es kann der Justizverwaltungsleitung Anliegen unterbreiten. *
 
 Art. 5
 Einberufung
@@ -194,8 +193,8 @@ Für die Anstellung der Generalsekretärin oder des Generalsekretärs erarbeitet
 Art. 9
 Aufgaben
 1
-Die Geschäftsleitung ist verantwortlich für die Gerichtsverwaltung und zuständig für alle Angelegenheiten, die nicht einem andern Organ zugewiesen sind,
-insbesondere für die Geschäfte gemäss Artikel 39 Absatz 2 GSOG. Weiter obliegt ihr:
+Die Geschäftsleitung ist verantwortlich für die Gerichtsverwaltung und zuständig für alle Angelegenheiten, die nicht einem anderen Organ zugewiesen sind,
+insbesondere für die Geschäfte gemäss Artikel 39 Absatz 2 GSOG. Weiter obliegt ihr: *
 a
 b
 
@@ -213,22 +212,27 @@ f
 die Zuteilung von Gerichtsschreiberinnen und Gerichtsschreibern auf die
 Abteilungen,
 g
-die Festlegung der Grundsätze betreffend Registratur, Dossierführung und
-Archivierung,
-h
-die Umsetzung der Beschlüsse der Justizleitung betreffend Finanzen und
-Rechnungswesen,
+die Festlegung der Grundsätze betreffend Registratur, Dossierführung
+und Archivierung,
+h * die Umsetzung der Beschlüsse der Justizverwaltungsleitung betreffend Finanzen und Rechnungswesen,
 i
 die Gewährleistung einer den Bedürfnissen angepassten Weiterbildung,
-k
-die Verabschiedung eines Sicherheitskonzepts und der Hausordnung.
-2
-Sie kann die Erledigung von Geschäften und Aufgaben an das Generalsekretariat und an besondere Kommissionen übertragen. *
+k * die Verabschiedung eines Sicherheitskonzepts und der Hausordnung,
 
 5
 
 162.11
 
+l*
+
+der Entscheid über die Aushilfe von erstinstanzlichen Richterinnen und
+Richtern sowie von Vorsitzenden der Schlichtungsbehörden an den erstinstanzlichen Gerichten und an den Schlichtungsbehörden in Absprache mit
+den betroffenen Gerichtsbehörden und nach Anhörung der betroffenen
+Richterinnen und Richter bzw. der betroffenen Vorsitzenden der Schlichtungsbehörden,
+m * die Durchführung von Verfahren über streitige Ansprüche gegen Mitarbeiterinnen und Mitarbeiter der Zivil- und Strafgerichtsbarkeit auf Schadenersatz oder Genugtuung (Art. 104 Abs. 1a des Personalgesetzes vom
+16.09.2004 [PG]3)).
+2
+Sie kann die Erledigung von Geschäften und Aufgaben an das Generalsekretariat und an besondere Kommissionen übertragen. *
 Art. 10
 Einberufung und Abstimmung
 1
@@ -248,21 +252,28 @@ oder externe Personen mit beratender Stimme beigezogen werden.
 5
 
 Die Geschäftsleitung trifft ihre Entscheide, Beschlüsse und Wahlen nach
-Massgabe von Artikel 46 GSOG. Artikel 7 und 8 sind sinngemäss anwendbar.
+Massgabe von Artikel 39 Absatz 1a und Artikel 46 GSOG. Artikel 7 und 8 sind
+sinngemäss anwendbar. *
 6
 
-In Belangen der Fachaufsicht sind ausschliesslich die Präsidentin oder der
-Präsident sowie die Abteilungspräsidentinnen und Abteilungspräsidenten
-stimmberechtigt.
+…*
 
 2.4 Erweiterte Geschäftsleitung
 Art. 11
 Aufgaben
 1
-Die Erweiterte Geschäftsleitung ist das instanzenübergreifende Koordinationsorgan der Zivil-, Straf- und Jugendgerichtsbarkeit.
+Die Erweiterte Geschäftsleitung ist das instanzenübergreifende Koordinationsorgan der Zivil- und Strafgerichtsbarkeit. *
 2
 
 Sie sorgt für den Informationsfluss und die Abstimmung der Interessen zwischen dem Obergericht und den unter seiner Aufsicht stehenden Gerichtsbehörden.
+3)
+
+BSG 153.01
+
+162.11
+
+6
+
 3
 
 Sie erarbeitet und diskutiert Grundlagen, auf deren Basis das Obergericht seine Leitungsfunktionen wahrnehmen kann.
@@ -284,19 +295,14 @@ Traktandierung eines Geschäfts verlangen.
 Die Mitglieder werden zu den Sitzungen schriftlich und unter Angabe der
 Traktanden eingeladen. Allfällige Unterlagen werden der Einladung beigelegt
 oder zur Einsicht aufgelegt.
-
-162.11
-
-6
-
 4
 
 Zu den Sitzungen können bei Bedarf weitere interne oder externe Personen
 mit beratender Stimme beigezogen werden.
 5
 
-Die Erweiterte Geschäftsleitung fasst ihre Beschlüsse nach Massgabe von Artikel 46 GSOG und Artikel 8. Über die Anwendung des Zirkulationsverfahrens
-entscheidet das Präsidium.
+Die Erweiterte Geschäftsleitung fasst ihre Beschlüsse nach Massgabe von
+Artikel 39 Absatz 1a und Artikel 46 GSOG sowie Artikel 8. Über die Anwendung des Zirkulationsverfahrens entscheidet das Präsidium. *
 
 2.5 Generalsekretariat
 Art. 13
@@ -308,47 +314,44 @@ Die Generalsekretärin oder der Generalsekretär organisiert und leitet das Gene
 Sie oder er unterstützt mit ihren oder seinen Mitarbeiterinnen und Mitarbeitern
 die übrigen Organe der Gerichtsleitung bei der Aufgabenerfüllung. Sie oder er
 bereitet die Geschäfte des Präsidiums, des Plenums, der Geschäftsleitung und
-der Erweiterten Geschäftsleitung vor und setzt deren Beschlüsse um.
+der Erweiterten Geschäftsleitung vor und setzt deren Beschlüsse um. Vorbehalten bleibt die Zuständigkeit der Gerichtsinspektorin oder des Gerichtsinspektors in Aufsichtsbelangen. *
 3
 
 Sie oder er ist im Rahmen der Vorgaben der Stabsstelle für Ressourcen der
-Justizleitung verantwortlich für das Personal, die Personalentwicklung, das Finanz- und Rechnungswesen, die Infrastruktur sowie die Sicherheit in der Zivil-,
-Straf- und Jugendgerichtsbarkeit. *
+Justizverwaltungsleitung verantwortlich für das Personal, die Personalentwicklung, das Finanz- und Rechnungswesen, die Infrastruktur sowie die Sicherheit
+in der Zivil- und Strafgerichtsbarkeit. *
 4
 
 a
-b
-c
-d
-e
-f
-g
-h
-i
-k
 
 Sie oder er *
 erledigt das administrative Tagesgeschäft der Leitungsorgane und führt
 deren Sekretariat,
-ist verantwortlich für das Protokoll der Sitzungen des Plenums, der Geschäftsleitung und der Erweiterten Geschäftsleitung,
-koordiniert die Berichterstattung über die Zivil-, Straf- und Jugendgerichtsbarkeit,
-erstellt den Tätigkeitsbericht,
-verfasst die Vernehmlassungen, Mitberichte und Stellungnahmen, soweit
-dafür nicht die Abteilungen zuständig sind,
-führt und überwacht Projekte der Zivil-, Straf- und Jugendgerichtsbarkeit,
-redigiert Kreisschreiben und Weisungen, soweit dafür nicht die Abteilungen zuständig sind, und verantwortet deren Übersetzung und Bekanntmachung,
-koordiniert und besorgt die Kommunikation gegen innen und aussen,
-unterstützt die Richterinnen und Richter bei der fallspezifischen Kommunikation,
-wirkt mit bei der Umsetzung von Massnahmen der Aufsicht und des Controllings,
 
 7
 
 162.11
 
-l
+b
 
-ist verantwortlich für das Bibliothekswesen sowie die Dokumentation der
-Rechtsprechung der Zivil-, Straf- und Jugendgerichtsbarkeit,
+ist verantwortlich für das Protokoll der Sitzungen des Plenums, der Geschäftsleitung und der Erweiterten Geschäftsleitung,
+c * koordiniert die Berichterstattung über die Zivil- und Strafgerichtsbarkeit,
+d
+erstellt den Tätigkeitsbericht,
+e
+verfasst die Vernehmlassungen, Mitberichte und Stellungnahmen, soweit
+dafür nicht die Abteilungen zuständig sind,
+f * führt und überwacht Projekte der Zivil- und Strafgerichtsbarkeit,
+g
+redigiert Kreisschreiben und Weisungen, soweit dafür nicht die Abteilungen zuständig sind, und verantwortet deren Übersetzung und Bekanntmachung,
+h
+koordiniert und besorgt die Kommunikation gegen innen und aussen,
+i
+unterstützt die Richterinnen und Richter bei der fallspezifischen Kommunikation,
+k
+wirkt mit bei der Umsetzung von Massnahmen der Aufsicht und des Controllings,
+l * ist verantwortlich für das Bibliothekswesen sowie die Dokumentation der
+Rechtsprechung der Zivil- und Strafgerichtsbarkeit,
 m ist verantwortlich für das Sekretariat der Anwaltsaufsichtsbehörde und der
 Anwaltsprüfungskommission,
 n
@@ -363,7 +366,11 @@ und sorgt für die Koordination und den Informationsfluss,
 q
 erfüllt Sonderaufgaben im Auftrag des Präsidiums, des Plenums, der Geschäftsleitung und der Erweiterten Geschäftsleitung.
 5
-Sie oder er kann das Obergericht in gesamtstaatlichen Gremien und gegenüber Institutionen und Behörden vertreten.1)
+Sie oder er kann das Obergericht in gesamtstaatlichen Gremien und gegenüber Institutionen und Behörden vertreten. *
+6
+
+Sie oder er wird durch die stellvertretende Generalsekretärin oder den stellvertretenden Generalsekretär vertreten. Sie oder er kann an diese oder diesen
+die fachliche Zuständigkeit für einzelne Aufgaben und Bereiche delegieren. *
 Art. 14 *
 
 …
@@ -372,6 +379,10 @@ Art. 14 *
 Art. 15–17 *
 
 …
+
+162.11
+
+8
 
 2.7 Unterschrift und Protokolle
 Art. 18
@@ -393,24 +404,81 @@ Protokolle
 Über die Sitzungen des Plenums, der Geschäftsleitung und der Erweiterten
 Geschäftsleitung wird ein Protokoll geführt.
 
-1)
+2.8 Finanzkompetenzen
+Art. 20
+Finanzkompetenzen für Verwaltungsaufgaben *
+1
+Die Präsidentin oder der Präsident und die Generalsekretärin oder der Generalsekretär bewilligen Ausgaben für Verwaltungsaufgaben des Obergerichts bis
+zu einer Höhe von 30'000 Franken in je eigener Kompetenz. Eine Delegation
+an die jeweiligen Stellvertreterinnen oder Stellvertreter ist möglich. *
+2
 
-bisherige Absatz 4
+Ausgaben des Obergerichts und der erstinstanzlichen Gerichte über 30'000
+Franken bedürfen einer Ausgabenbewilligung durch die Geschäftsleitung des
+Obergerichts. Die finanzielle Belegfreigabe erfolgt durch die Generalsekretärin
+oder den Generalsekretär. *
+3
+
+Die Finanzkompetenzen der Justizverwaltungsleitung bleiben vorbehalten. *
+
+Art. 20a * Finanzkompetenzen für Verfahren in Zivil- und Strafsachen
+1
+Für die Ausgaben in Zusammenhang mit Verfahren in Zivil- und Strafsachen
+gilt die finanzielle Belegfreigabe unabhängig von der Höhe als Ausgabenbewilligung (Art. 31 Abs. 1 Bst. e der Finanzhaushaltsverordnung vom 16.11.2022
+[FHaV]4)).
+
+4)
+
+BSG 621.1
+
+9
 
 162.11
 
-8
-
-2.8 Finanzkompetenzen
-Art. 20
-Finanzkompetenzen
-1
-Die Präsidentin oder der Präsident entscheidet über Ausgaben bis zu einer
-Höhe von 10 000 Franken in eigener Kompetenz.
 2
 
-Die Generalsekretärin oder der Generalsekretär entscheidet über Ausgaben
-bis zu einer Höhe von 5 000 Franken in eigener Kompetenz.
+Die Verfahrensleitung ist für die materielle Prüfung der Ausgaben zuständig.
+Obliegt ihr bei einer Ausgabe die finanzielle Belegfreigabe, übernimmt die im
+betroffenen Verfahren zuständige Gerichtsschreiberin oder der zuständige Gerichtsschreiber die materielle Prüfung.
+3
+
+a
+
+b
+c
+
+d
+
+Die finanzielle Belegfreigabe erfolgt
+bei Ausgaben bis zu einer Höhe von 30'000 Franken in Verfahren der ersten und zweiten Zivilkammer, der Aufsichtsbehörde in Betreibungs- und
+Konkurssachen und des Kindes- und Erwachsenenschutzgerichts durch
+die Abteilungspräsidentin oder den Abteilungspräsidenten der Zivilabteilung,
+bei Ausgaben bis zu einer Höhe von 30'000 Franken in Verfahren des
+Handelsgerichts durch die Präsidentin oder den Präsidenten des Handelsgerichts,
+bei Ausgaben bis zu einer Höhe von 30'000 Franken in Verfahren der ersten, zweiten und dritten Strafkammer sowie der Beschwerdekammer
+durch die Abteilungspräsidentin oder den Abteilungspräsidenten der Strafabteilung,
+bei Ausgaben über 30'000 Franken in allen Verfahren in Zivil- und Strafsachen des Obergerichts durch die Präsidentin oder den Präsidenten des
+Obergerichts oder durch deren oder dessen Stellvertreterin oder Stellvertreter.
+
+Art. 20b *
+
+Finanzkompetenzen Anwaltsprüfungskommission und Anwaltsaufsicht
+1
+Die Präsidentin oder der Präsident der Anwaltsprüfungskommission bewilligt
+Ausgaben der Anwaltsprüfungskommission bis zu einer Höhe von 30'000 Franken in eigener Kompetenz.
+2
+
+Die Präsidentin oder der Präsident der Anwaltsaufsichtsbehörde bewilligt
+Ausgaben der Anwaltsaufsichtsbehörde bis zu einer Höhe von 30'000 Franken
+in eigener Kompetenz.
+3
+
+Ausgaben der Anwaltsprüfungskommission und der Anwaltsaufsichtsbehörde
+über 30'000 Franken bedürfen einer Ausgabenbewilligung durch die Geschäftsleitung des Obergerichts. Die finanzielle Belegfreigabe erfolgt durch die Generalsekretärin oder den Generalsekretär.
+
+162.11
+
+10
 
 2.9 Information
 Art. 21
@@ -449,11 +517,6 @@ sowie dem Kindes- und Erwachsenenschutzgericht an. *
 
 Bei der Bestellung der Abteilungen sind die fachlichen Kenntnisse der Richterinnen und Richter angemessen zu berücksichtigen. Die Anciennität begründet
 weder Wahl- noch Zuteilungsansprüche.
-
-9
-
-162.11
-
 4
 
 Bei Abteilungsübertritten wird der genaue Zeitpunkt gemeinsam durch beide
@@ -465,6 +528,11 @@ Die Richterinnen und Richter sind bei Bedarf zur Aushilfe in der anderen Abteilu
 
 Die Abteilungen organisieren sich selbst, soweit die Organisation nicht durch
 das Gesetz und durch dieses Reglement vorgegeben ist.
+
+11
+
+162.11
+
 7
 
 Organe der Abteilungen sind das Abteilungspräsidium, die Abteilungskonferenz und die Spruchbehörden.
@@ -500,33 +568,31 @@ Die Mitglieder der Abteilung bilden unter dem Vorsitz der Abteilungspräsidentin
 Die Abteilungskonferenz beschliesst über gerichtsorganisatorische Belange
 der Abteilung. Sie ist zuständig für
 a
-b
-c
 
 die Wahl der stellvertretenden Abteilungspräsidentin oder des stellvertretenden Abteilungspräsidenten,
-die Bestimmung der geschäftsleitenden Gerichtsschreiberin oder des geschäftsleitenden Gerichtsschreibers auf Antrag der Abteilungspräsidentin
-oder des Abteilungspräsidenten,
+b * die Bestimmung der leitenden Gerichtsschreiberin oder des leitenden Gerichtsschreibers auf Antrag der Abteilungspräsidentin oder des Abteilungspräsidenten,
+c
 die Übertragung weiterer dauernder Aufgaben auf die Gerichtsschreiberinnen und Gerichtsschreiber.
-
-162.11
 4
-
-10
-
 Sie stellt der Geschäftsleitung in folgenden Fällen Antrag:
-
 a
 b
+c
 
 Genehmigung ihres Organisationsreglements,
 Wahl der Abteilungspräsidentin oder des Abteilungspräsidenten zuhanden
 des Plenums,
-c
 Bezeichnung der Richterinnen und Richter, die in anderen Abteilungen
 oder in externen Arbeitsgruppen mitwirken.
+
+162.11
+
+12
+
 5
-Sie kann die zur Gewährleistung einer einheitlichen Rechtssprechung in ihrem Fachbereich erforderlichen Praxisfestlegungen treffen und Kreisschreiben
-zuhanden der erstinstanzlichen Gerichte erlassen.
+
+Sie kann die zur Gewährleistung einer einheitlichen Rechtsprechung in ihrem
+Fachbereich erforderlichen Praxisfestlegungen treffen und Kreisschreiben zuhanden der erstinstanzlichen Gerichte erlassen. *
 6
 
 Sie beschliesst über Vernehmlassungsentwürfe zu gesetzgeberischen Vorlagen in ihrem Fachbereich.
@@ -539,7 +605,7 @@ Spruchbehörden der Zivilabteilung
 Die Spruchbehörden der Zivilabteilung sind:
 a
 b
-c
+c*
 d*
 
 die erste und die zweite Zivilkammer,
@@ -552,11 +618,8 @@ Spruchbehörden der Strafabteilung
 1
 Die Spruchbehörden der Strafabteilung sind:
 a
-b
-
 die Beschwerdekammer in Strafsachen,
-die erste und die zweite Strafkammer.
-
+b * die erste, die zweite und die dritte Strafkammer.
 Art. 27a * Fallzuteilung, Spruchkörperzusammensetzung
 1
 Eingehende Fälle werden schematisch auf die zuständigen Gerichtseinheiten
@@ -570,40 +633,41 @@ sachliche Kriterien und Umstände bilden.
 Bei der Bestimmung des Spruchkörpers sind namentlich folgende Kriterien
 und Umstände zu berücksichtigen:
 a
+b
+c
+d
+e
 
 Ausgewogene Belastung der Richterinnen und Richter; dabei ist funktionsbedingten Zusatzbelastungen Rechnung zu tragen,
+Muttersprache der Referentin oder des Referenten je nach Verfahrenssprache,
+Mitwirkung von Mitgliedern beiderlei Geschlechts je nach Natur der Streitsache,
+spezifische Fachkenntnisse in einem bestimmten Fachbereich,
+Abwesenheiten wie Krankheit, Ferien, etc.
 
-11
+13
+4
 
 162.11
 
-b
-
-Muttersprache der Referentin oder des Referenten je nach Verfahrenssprache,
-c
-Mitwirkung von Mitgliedern beiderlei Geschlechts je nach Natur der Streitsache,
-d
-spezifische Fachkenntnisse in einem bestimmten Fachbereich,
-e
-Abwesenheiten wie Krankheit, Ferien, etc.
-4
 Konnexe Fälle werden in der Regel vom gleichen Spruchkörper beurteilt.
+
 Art. 28
 Zuständigkeiten in der Zivilabteilung
 1
 Die erste und die zweite Zivilkammer behandeln
 a
 
-die mit Berufung (Art. 308 bis 318 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 [ZPO] 1) oder Beschwerde (Art. 319 bis 327
+die mit Berufung (Art. 308 bis 318 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 [ZPO]5) oder Beschwerde (Art. 319 bis 327
 ZPO) weitergezogenen Streitigkeiten,
 b
 die Streitigkeiten nach Artikel 6 Absatz 2 und 3 des Einführungsgesetzes
-zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)2),
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)6),
 c
 die Angelegenheiten, die gemäss Artikel 10 Absatz 2, 17 Absatz 4, 20a
-Absatz 3, 23a Absatz 1, 26c Absatz 3, 26e Absatz 1, 36 Absatz 1, 40b Absatz 3, 51 Absatz 2, 74a, 124 Absatz 2 des Gesetzes vom 28. Mai 1911
-betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
-ZBG)3) an das Obergericht weiter gezogen werden können,
+Absatz 3, 23a Absatz 1, 26c Absatz 3, 26e Absatz 1, 36 Absatz 1, 40b
+Absatz 3, 51 Absatz 2, 74a, 124 Absatz 2 des Gesetzes vom 28. Mai
+1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches
+(EG ZBG)7) an das Obergericht weiter gezogen werden können,
 d
 Ablehnungsbegehren eines Regionalgerichts in seiner Gesamtheit (Art.
 18 Abs. 2 EG ZSJ),
@@ -614,45 +678,47 @@ f
 Zivilverfahren, für welche die eidgenössische oder kantonale Gesetzgebung eine einzige kantonale Instanz vorsieht und die keinem anderen Gericht zugewiesen sind.
 2
 Das Handelsgericht behandelt die Streitigkeiten, für die Artikel 7 EG ZSJ seine Zuständigkeit vorsieht.
+3
 
-1)
-2)
-3)
+Die Aufsichtsbehörde in Betreibungs- und Konkurssachen behandelt als einzige kantonale Aufsichtsbehörde gemäss Artikel 13 des Bundesgesetzes vom
+11. April 1889 über Schuldbetreibung und Konkurs (SchKG)8) (Art. 10 des Einführungsgesetzes vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs [EG SchKG]9) in der Fassung vom 11.6.2009) sämtliche ihr
+in diesem Gesetz und weiteren eidgenössischen und kantonalen Erlassen
+übertragenen Aufgaben. *
+
+5)
+6)
+7)
+8)
+9)
 
 SR 272; BBl 2009 21
 BSG 271.1
 BSG 211.1
+SR 281.1
+BSG 281.1
 
 162.11
 
-12
+14
 
-3
-
-Die Aufsichtsbehörde in Betreibungs- und Konkurssachen behandelt als einzige kantonale Aufsichtsbehörde gemäss Artikel 13 des Bundesgesetzes vom 11.
-April 1889 über Schuldbetreibung und Konkurs (SchKG) 1) (Art. 10 des Einführungsgesetzes vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung
-und Konkurs [EG SchKG]2) in der Fassung vom 11.6.2009) sämtliche ihr in diesem Gesetz und weiteren eidgenössischen und kantonalen Erlassen übertragenen Aufgaben.
 4
 
 Das Kindes- und Erwachsenenschutzgericht behandelt die Beschwerden, für
 deren Beurteilung es gemäss dem Gesetz vom 28. Mai 1911 betreffend die
-Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) 3) und dem Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG) 4)
+Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) 10) und dem Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG)11)
 zuständig ist. *
 Art. 29
 Zuständigkeiten in der Strafabteilung
 1
-Die erste und die zweite Strafkammer behandeln:
-a
-
-die mit Berufung gemäss Artikel 398 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)5) weitergezogenen Urteile der Regionalgerichte und des Wirtschaftsstrafgerichts,
+Die erste, die zweite und die dritte Strafkammer behandeln: *
+a * die mit Berufung gemäss Artikel 398 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)12) weitergezogenen Urteile,
+selbständigen nachträglichen Entscheide und selbständigen Einziehungsentscheide der Regionalgerichte und des Wirtschaftsstrafgerichts,
 b
 Revisionsgesuche gemäss Artikel 410 ff. StPO,
-c
-Beschwerden gemäss Artikel 81a des Gesetzes vom 25. Juni 2003 über
-den Straf- und Massnahmenvollzug (SMVG) 6) und Artikel 69 Absatz 4 EG
-ZSJ,
+c * Beschwerden gemäss Artikel 52 des Gesetzes vom 23. Januar 2018 über
+den Justizvollzug (JVG)13) und Artikel 69 Absatz 4 EG ZSJ,
 d
-Berufungen gemäss Artikel 40 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO) 7).
+Berufungen gemäss Artikel 40 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO)14).
 2
 Die Beschwerdekammer in Strafsachen ist Beschwerdeinstanz gemäss StPO
 und JStPO. *
@@ -665,40 +731,38 @@ Richterin oder einen französischsprachigen Richter instruiert und verhandelt.
 
 In die Spruchbehörde nimmt in der Regel eine weitere französischsprachige
 Richterin oder ein weiterer französischsprachiger Richter Einsitz.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-SR 281.1
-BSG 281.1
-BSG 211.1
-BSG 213.316
-SR 312.0; BBl 2007 6977
-BSG 341.1
-SR 312.1; BBl 2009 1993
-
-13
-
-162.11
-
 Art. 31
 Abteilungssekretariat
 1
 Die Abteilungen verfügen je über ein Abteilungssekretariat. Es erledigt die auf
 der Abteilung anfallenden Sekretariatsarbeiten.
+
+10)
+
+BSG 211.1
+BSG 213.316
+12)
+SR 312.0; BBl 2007 6977
+13)
+BSG 341.1
+14)
+SR 312.1; BBl 2009 1993
+11)
+
+15
+
+162.11
+
 2
 
-Jedem Abteilungssekretariat steht eine Leiterin oder ein Leiter vor. Sie oder er
-ist verantwortlich für die Organisation des Sekretariats, die Führung des Personals und die ordnungsgemässe Erledigung der anfallenden Arbeiten. Ihr oder
-ihm obliegt in ihrem oder seinem Fachbereich auch die Koordination mit den
-französischsprachigen Mitarbeiterinnen und Mitarbeitern des Sekretariats.
+Jedem Abteilungssekretariat steht eine Leiterin oder ein Leiter vor. Sie oder
+er ist verantwortlich für die Organisation des Sekretariats, die Führung des Personals und die ordnungsgemässe Erledigung der anfallenden Arbeiten. Ihr
+oder ihm obliegt in ihrem oder seinem Fachbereich auch die Koordination mit
+den französischsprachigen Mitarbeiterinnen und Mitarbeitern des Sekretariats.
 3
 
-Die Abteilungssekretariate stehen unter der administrativen Aufsicht der Generalsekretärin oder des Generalsekretärs. Die fachliche Aufsicht obliegt der jeweiligen Abteilungspräsidentin oder dem jeweiligen Abteilungspräsidenten.
+Die Abteilungssekretariate stehen unter der administrativen Aufsicht der Generalsekretärin oder des Generalsekretärs. Die fachliche Aufsicht obliegt der
+jeweiligen Abteilungspräsidentin oder dem jeweiligen Abteilungspräsidenten.
 4
 
 Die Abteilungssekretariate sind gegenseitig zur Aushilfe verpflichtet.
@@ -737,17 +801,17 @@ ist bei der Geschäftsleitung zuhanden des Plenums einzureichen.
 
 Es besteht kein Anspruch auf Änderung des Beschäftigungsgrads.
 
-162.11
-
-14
-
 Art. 35
 Nebenbeschäftigungen und öffentliche Ämter
 1
 Das Bewilligungsgesuch zur Ausübung einer Nebenbeschäftigung oder eines
 öffentlichen Amtes ist bei der Geschäftsleitung einzureichen. Diese leitet das
-Gesuch mit einem Antrag zuhanden der Justizkommission an die Justizleitung
-weiter.
+Gesuch mit einem Antrag an die Justizkommission weiter. *
+
+162.11
+
+16
+
 2
 
 Das Bewilligungsgesuch enthält die notwendigen Angaben über Art und Umfang der Nebenbeschäftigung oder des öffentlichen Amtes sowie über den Zeitaufwand, der voraussichtlich damit verbunden sein wird.
@@ -759,7 +823,8 @@ Aufgaben und Stellung
 Die Gerichtsschreiberinnen und Gerichtsschreiber
 a
 
-erarbeiten Urteilsentwürfe unter der Verantwortung einer Richterin oder eines Richters,
+erarbeiten Urteilsentwürfe unter der Verantwortung einer Richterin oder
+eines Richters,
 b
 führen das Protokoll an Verhandlungen und Beratungen,
 c
@@ -791,15 +856,16 @@ Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber unterstütz
 Ihre oder seine Amtsdauer endet spätestens mit derjenigen der Präsidentin
 oder des Präsidenten der Abteilung.
 
-15
-
-162.11
-
 6 Personalangelegenheiten
 Art. 38
 1
 Das Obergericht regelt die Zuständigkeiten für Personalangelegenheiten und
-Weiterbildung nach den Vorgaben der Justizleitung.
+Weiterbildung nach den Vorgaben der Justizverwaltungsleitung. *
+
+17
+
+162.11
+
 2
 
 Für die Behandlung betrieblicher Personalangelegenheiten kann die Geschäftsleitung durch Reglement eine Betriebskommission einsetzen. Sie wird
@@ -811,13 +877,13 @@ Sicherheit und Datenschutz
 1
 Die Geschäftsleitung ist befugt, Anordnungen zum Schutz von Personen und
 Sachwerten zu erlassen, insbesondere generelle Eingangskontrollen zum Gebäude und zu den Gerichtssälen anzuordnen, Personen- und Gepäckkontrollen
-zu veranlassen sowie Personen aus dem Gebäude zu weisen.
+zu veranlassen sowie Personen aus dem Gebäude zu weisen. *
 2
 
 Im Einzelfall können Sicherheitsmassnahmen auch durch die jeweiligen Vorsitzenden der Spruchbehörden angeordnet werden, soweit möglich in Absprache mit dem Generalsekretariat.
 3
 
-Die Geschäftsleitung sorgt für die Umsetzung der Vorschriften der Datenschutzgesetzgebung soweit diese anwendbar ist (Art. 4 Abs. 2 Bst. c des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] 1) Sie ist befugt, zur Sicherung der elektronischen Daten Zugangsberechtigungen zu erteilen und Weisungen zu erlassen.
+Die Geschäftsleitung sorgt für die Umsetzung der Vorschriften der Datenschutzgesetzgebung soweit diese anwendbar ist (Art. 4 Abs. 2 Bst. c des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] 15) Sie ist befugt, zur Sicherung der elektronischen Daten Zugangsberechtigungen zu erteilen und Weisungen zu erlassen.
 4
 
 Im Übrigen gelten die Regelungen über die Aktenherausgabe und -einsicht.
@@ -831,19 +897,19 @@ bezüglich Tatsachen, von denen sie bei der Ausübung ihrer dienstlichen Tätigk
 
 Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und
 Dolmetscher sowie weitere Mitwirkende. Diese sind durch die Verfahrensleitung auf die Schweigepflicht und die strafrechtlichen Folgen bei deren Verletzung aufmerksam zu machen.
+3
 
-1)
+Die Geschäftsleitung entscheidet über die Entbindung vom Amtsgeheimnis
+für das Zeugnis vor Gericht.
+
+15)
 
 BSG 152.04
 
 162.11
 
-16
+18
 
-3
-
-Die Geschäftsleitung entscheidet über die Entbindung vom Amtsgeheimnis für
-das Zeugnis vor Gericht.
 Art. 41
 Kleidung
 1
@@ -867,10 +933,10 @@ innerhalb der betroffenen Abteilung zu suchen.
 Führen diese Gespräche nicht zu einer Einigung, wird die Angelegenheit der
 Präsidentin oder dem Präsidenten des Obergerichts unterbreitet. Sie oder er
 zieht bei Bedarf die Geschäftsleitung bei. Diese trifft geeignete Massnahmen.
-Sie kann die Justizleitung einbeziehen.
+Sie kann die Justizverwaltungsleitung einbeziehen. *
 4
 
-Scheitern sämtliche internen Versuche zur Beilegung des Konflikts und handelt es sich um eine wesentliche Angelegenheit, die im Rahmen der Oberaufsicht von Bedeutung sein kann, so informiert die Geschäftsleitung die Justizleitung zuhanden der Justizkommission.
+Scheitern sämtliche internen Versuche zur Beilegung des Konflikts und handelt es sich um eine wesentliche Angelegenheit, die im Rahmen der Oberaufsicht von Bedeutung sein kann, so informiert die Geschäftsleitung die Justizkommission. *
 
 9 Schlussbestimmungen
 Art. 43
@@ -886,17 +952,15 @@ Dieses Reglement tritt am 1. Januar 2011 in Kraft.
 
 Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
 
-17
 Bern, 23. Dezember 2010
 
-162.11
 Im Namen des Obergerichts
 Der Präsident: Trenkel
 Der Generalsekretär: Kohler
 
-162.11
+19
 
-18
+162.11
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -917,6 +981,31 @@ Beschluss
 12.04.2013
 12.04.2013
 02.07.2018
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
 
 Inkrafttreten
 01.01.2011
@@ -936,6 +1025,31 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.09.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Erlass
@@ -955,6 +1069,31 @@ Art. 16
 Art. 17
 Art. 29 Abs. 2
 Art. 27a
+Art. 1 Abs. 2
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 4 Abs. 5
+Art. 9 Abs. 1
+Art. 9 Abs. 1, h
+Art. 9 Abs. 1, k
+Art. 9 Abs. 1, l
+Art. 9 Abs. 1, m
+Art. 10 Abs. 5
+Art. 10 Abs. 6
+Art. 11 Abs. 1
+Art. 12 Abs. 5
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4, c
+Art. 13 Abs. 4, f
+Art. 13 Abs. 4, l
+Art. 13 Abs. 5
+Art. 13 Abs. 6
+Art. 20
+Art. 20 Abs. 1
 
 Änderung
 Erstfassung
@@ -974,6 +1113,31 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 
 BAG-Fundstelle
 11-70
@@ -993,81 +1157,308 @@ BAG-Fundstelle
 13-38
 13-38
 18-056
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
 
-19
+162.11
+Beschluss
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+
+20
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Element
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20a
+Art. 20b
+Art. 23 Abs. 2
+Art. 25 Abs. 3, b
+Art. 25 Abs. 5
+Art. 26 Abs. 1, c
+Art. 27 Abs. 1, b
+Art. 28 Abs. 3
+Art. 29 Abs. 1
+Art. 29 Abs. 1, a
+Art. 29 Abs. 1, c
+Art. 35 Abs. 1
+Art. 38 Abs. 1
+Art. 39 Abs. 1
+Art. 42 Abs. 3
+Art. 42 Abs. 4
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
+
+21
 
 162.11
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
 Art. 2 Abs. 1, d
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 4 Abs. 5
 Art. 8 Abs. 4
+Art. 9 Abs. 1
+Art. 9 Abs. 1, h
+Art. 9 Abs. 1, k
+Art. 9 Abs. 1, l
+Art. 9 Abs. 1, m
 Art. 9 Abs. 2
+Art. 10 Abs. 5
+Art. 10 Abs. 6
+Art. 11 Abs. 1
+Art. 12 Abs. 5
+Art. 13 Abs. 2
+Art. 13 Abs. 3
 Art. 13 Abs. 3
 Art. 13 Abs. 4
+Art. 13 Abs. 4, c
+Art. 13 Abs. 4, f
+Art. 13 Abs. 4, l
+Art. 13 Abs. 5
+Art. 13 Abs. 6
 Art. 14
 Titel 2.6
 Art. 15
 Art. 16
 Art. 17
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20a
+Art. 20b
 Art. 23 Abs. 2
-Art. 26 Abs. 1, d
-Art. 27a
-Art. 28 Abs. 4
-Art. 29 Abs. 2
-Art. 32 Abs. 1, c
+Art. 23 Abs. 2
 
 Beschluss
 23.12.2010
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+17.11.2023
+12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
 12.04.2013
 12.04.2013
 12.04.2013
 12.04.2013
 12.04.2013
-12.04.2013
-12.04.2013
-12.04.2013
-12.04.2013
-12.04.2013
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
 14.12.2012
-14.12.2012
-02.07.2018
-14.12.2012
-12.04.2013
-14.12.2012
+17.11.2023
 
 Inkrafttreten
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2013
-01.01.2013
-01.09.2018
-01.01.2013
-01.06.2013
-01.01.2013
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+Titel geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1077,19 +1468,146 @@ geändert
 
 BAG-Fundstelle
 11-70
+23-108
+23-108
+23-108
+13-38
+23-108
+23-108
+23-108
+23-108
+13-38
+23-108
+23-108
+23-108
+23-108
+23-108
+13-38
+23-108
+23-108
+23-108
+23-108
+23-108
+13-38
+23-108
+13-38
+23-108
+23-108
+23-108
+23-108
+23-108
 13-38
 13-38
 13-38
 13-38
 13-38
-13-38
-13-38
-13-38
-13-38
-13-38
+23-108
+23-108
+23-108
+23-108
+23-108
+23-108
 13-8
+23-108
+
+162.11
+Element
+Art. 25 Abs. 3, b
+Art. 25 Abs. 5
+Art. 26 Abs. 1, c
+Art. 26 Abs. 1, d
+Art. 27 Abs. 1, b
+Art. 27a
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Art. 29 Abs. 1
+Art. 29 Abs. 1, a
+Art. 29 Abs. 1, c
+Art. 29 Abs. 2
+Art. 32 Abs. 1, c
+Art. 35 Abs. 1
+Art. 38 Abs. 1
+Art. 39 Abs. 1
+Art. 42 Abs. 3
+Art. 42 Abs. 4
+
+22
+Beschluss
+17.11.2023
+17.11.2023
+17.11.2023
+14.12.2012
+17.11.2023
+02.07.2018
+17.11.2023
+14.12.2012
+17.11.2023
+17.11.2023
+17.11.2023
+12.04.2013
+14.12.2012
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+17.11.2023
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2013
+01.01.2024
+01.09.2018
+01.01.2024
+01.01.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+23-108
+23-108
+23-108
 13-8
+23-108
 18-056
+23-108
 13-8
+23-108
+23-108
+23-108
 13-38
 13-8
+23-108
+23-108
+23-108
+23-108
+23-108
