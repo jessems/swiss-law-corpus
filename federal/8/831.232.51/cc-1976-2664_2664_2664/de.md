@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)"
 short: "HVI"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20200701/de/xml/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20200701-de-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Abgabe von Hilfsmitteln durch die Invalidenversi
 
 (HVI)[^2]
 
-vom 29. November 1976 (Stand am 1. Juli 2020)
+vom 29. November 1976 (Stand am 1. Januar 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -44,7 +44,7 @@ verordnet:[^4]
 
 <sup>4</sup> Es besteht nur Anspruch auf Hilfsmittel in einfacher, zweckmässiger und wirtschaftlicher Ausführung. Durch eine andere Ausführung bedingte zusätzliche Kosten hat der Versicherte selbst zu tragen. Nennt die Liste im Anhang für ein Hilfsmittel keines der Instrumente, die in Artikel 21<sup>quater</sup> IVG[^8] vorgesehen sind, so werden die effektiven Kosten vergütet.[^9]
 
-<sup>5</sup> Begnügt sich ein Versicherter, der Anspruch auf ein in der Liste des Anhangs aufgeführtes Hilfsmittel hat, mit einem andern, kostengünstigeren Hilfsmittel, das dem gleichen Zwecke wie das ihm zustehende dient, so ist ihm dieses selbst dann abzugeben, wenn es in der Liste nicht aufgeführt ist.[^10]
+<sup>5</sup> …[^10]
 
 ###### Art. 3[^11] Abgabeform
 
@@ -92,13 +92,15 @@ Leihweise abgegebene Hilfsmittel, auf die kein Anspruch mehr besteht und die dem
 
 <sup>2</sup> Muss ein von der Versicherung abgegebenes Hilfsmittel trotz sorgfältigem Gebrauch repariert, angepasst oder teilweise erneuert werden, so übernimmt die Versicherung die Kosten, sofern nicht ein Dritter ersatzpflichtig ist. Von den Versicherten kann eine Kostenbeteiligung verlangt werden. Die Höhe der Kostenbeteiligung ist im Anhang festgelegt.
 
+<sup>2bis</sup> Werden für ein Hilfsmittel, das teurer ist als das Hilfsmittel in der Liste, nach Artikel 21<sup>bis</sup>Absatz 2 IVG[^18] die Kosten übernommen, so werden die Reparaturkosten im selben prozentualen Umfang übernommen.[^19]
+
 <sup>3</sup> An die Kosten für den Betrieb und den Unterhalt von Hilfsmitteln gewährt die Versicherung einen jährlichen Beitrag in der Höhe der effektiven Kosten, höchstens jedoch 485 Franken, sofern im Anhang nicht ein anderer Beitrag festgelegt wird. Betriebs- und Unterhaltskosten für Motorfahrzeuge werden von der Versicherung nicht übernommen.
 
 <sup>4</sup> An die Kosten für die Haltung eines Blindenführhundes gewährt die Versicherung einen monatlichen Beitrag. Dieser ist im Anhang festgelegt.
 
 # 3. Abschnitt: Ersatzleistungen
 
-###### Art. 8[^18] Anspruch auf Kostenvergütung für Hilfsmittel
+###### Art. 8[^20] Anspruch auf Kostenvergütung für Hilfsmittel
 
 <sup>1</sup> Schafft ein Versicherter ein Hilfsmittel nach der im Anhang aufgeführten Liste selber an oder kommt er für die Kosten einer invaliditätsbedingten Anpassung selber auf, so hat er Anspruch auf Ersatz der Kosten, die der Versicherung bei eigener Anschaffung oder Kostenübernahme entstanden wären.
 
@@ -112,29 +114,35 @@ Leihweise abgegebene Hilfsmittel, auf die kein Anspruch mehr besteht und die dem
 
 - a. den Arbeitsweg zu überwinden;
 - b. den Beruf auszuüben oder
-- c. besondere Fähigkeiten zu erwerben, welche die Aufrechterhaltung des Kontakts mit der Umwelt ermöglichen.[^19]
+- c. besondere Fähigkeiten zu erwerben, welche die Aufrechterhaltung des Kontakts mit der Umwelt ermöglichen.[^21]
 
-<sup>2</sup> Die monatliche Vergütung darf weder den Betrag des monatlichen Erwerbseinkommens der versicherten Person noch den anderthalbfachen Mindestbetrag der ordentlichen Altersrente übersteigen.[^20]
+<sup>2</sup> Die jährliche Vergütung darf weder den Betrag des jährlichen Erwerbseinkommens der versicherten Person noch den anderthalbfachen jährlichen Mindestbetrag der Vollrente nach Artikel 34 des Bundesgesetzes vom 20. Dezember 1946[^22] über die Alters- und Hinterlassenenversicherung (AHVG) übersteigen.[^23]
 
 # 4. Abschnitt: Schlussbestimmung
 
 ###### Art. 10
 
-<sup>1</sup> Die Verordnung vom 4. August 1972[^21] über die Abgabe von Hilfsmitteln durch die Invalidenversicherung in Sonderfällen (HV) wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 4. August 1972[^24] über die Abgabe von Hilfsmitteln durch die Invalidenversicherung in Sonderfällen (HV) wird aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Januar 1977 in Kraft.
 
-# Schlussbestimmung der Änderung vom 22. November 2007<sup>[^22]</sup>
+# Schlussbestimmung der Änderung vom 22. November 2007<sup>[^25]</sup>
 
-# Übergangsbestimmung der Änderung vom 25. Mai 2011<sup>[^23]</sup>
+# Übergangsbestimmung der Änderung vom 25. Mai 2011<sup>[^26]</sup>
 
 Für Anträge auf eine Hörgeräteversorgung, die vor Inkrafttreten der Änderung vom 25. Mai 2011 eingereicht wurden, ist diese Änderung erst sechs Jahre nach Abgabe des Hörgerätes anwendbar.
 
-# Übergangsbestimmungen der Änderung vom 28. November 2012<sup>[^24]</sup>
+# Übergangsbestimmungen der Änderung vom 28. November 2012<sup>[^27]</sup>
 
 <sup>1</sup> Anträge auf Schreibmaschinen, Schreibtelefone, Mobiltelefone mit spezieller Software und Faxgeräte, die vor Inkrafttreten der Änderung vom 28. November 2012 eingereicht wurden, werden nach bisherigem Recht beurteilt.
 
 <sup>2</sup> Ein notwendiger Ersatz und Reparaturen der zugesprochenen Geräte werden gemäss Artikel 7 Absatz 2 auch nach Inkrafttreten der Änderung vom 28. November 2012 durch die Versicherung übernommen.
+
+# Übergangsbestimmungen zur Änderung vom 14. November 2023[^28]
+
+<sup>1</sup> Beiträge an die Amortisation von Motorfahrrädern, Kleinmotorrädern und Motorrädern, die vor dem Inkrafttreten der Änderung vom 14. November 2023 angeschafft worden sind, werden nach bisherigem Recht ausgerichtet.
+
+<sup>2</sup> Für Anträge auf eine Kostenübernahme für einen Mobilitätsassistenzhund, einen Epilepsiewarnhund oder einen Autismusbegleithund, der vor Inkrafttreten der Änderung vom 14. November 2023 bei der versicherten Person bereits definitiv als Assistenzhund im Einsatz stand, ist das bisherige Recht anwendbar.
 
 Anhang
 
@@ -184,7 +192,7 @@ Vergütung gemäss Tarifvertrag mit dem Schweizerischen Verband Fuss & Schuh (SS
 | 5.07 | Hörgeräte bei Schwerhörigkeit, sofern das Hörvermögen durch ein solches Gerät namhaft verbessert wird und die versicherte Person sich wesentlich besser mit der Umwelt verständigen kann. Die versicherte Person hat Anspruch auf eine Pauschalvergütung, die höchstens alle sechs Jahre beantragt werden kann; ein früherer Ersatz der Hörgeräte vor Ablauf dieser Frist ist möglich, wenn eine wesentliche Veränderung der Hörfähigkeit dies erfordert. Hörgeräte sind durch Fachpersonen abzugeben. Die Pauschale für eine monaurale Versorgung beträgt 840 Franken, die Pauschale für eine binaurale Versorgung 1650 Franken, jeweils ohne Reparaturen und Batteriekosten. Die Pauschale für Batteriekosten beträgt pro Kalenderjahr 40 Franken bei monauraler Versorgung und 80 Franken bei binauraler Versorgung. Die Pauschale für Reparaturen durch den Hersteller beträgt 200 Franken bei Elektronikschäden und 130 Franken bei allen anderen Schäden. Diese Pauschalen werden frühestens ab dem zweiten Betriebsjahr des Gerätes gewährt. Das Bundesamt für Sozialversicherungen erstellt eine Liste der Hörgeräte, die den Anforderungen der Versicherung genügen und für die eine Pauschalvergütung zugelassen ist. Für den Kauf oder die Reparatur eines Hörgerätes werden die Pauschalen gegen Vorlage des gesamten Rechnungsbetrages und der entsprechenden Belege ausgerichtet. |
 | 5.07.1 | Implantierte und knochenverankerte Hörgeräte Das Bundesamt für Sozialversicherungen legt die Beteiligung der Versicherung an externen Komponenten von implantierten und knochenverankerten Hörgeräten sowie Mittelohrimplantaten fest. Die Dienstleistungspauschale für die Anpassung und die Nachbetreuung für knochenverankerte Hörgeräte und Mittelohrimplantate beträgt für Erwachsene 1000 Franken bei monauraler Versorgung und 1500 Franken bei binauraler Versorgung. Für Kinder unter 18 Jahren beträgt sie 1300 Franken bei monauraler Versorgung und 1950 Franken bei binauraler Versorgung. Die Pauschale wird gegen Vorlage des gesamten Rechnungsbetrages und der entsprechenden Belege ausgerichtet. Die Pauschale für Batteriekosten bei Cochlea-Implantaten beträgt pro Kalen-derjahr 400 Franken bei monauraler Versorgung und 800 Franken bei binauraler Versorgung. Die Pauschale für Batteriekosten bei knochenverankerten Hörgeräten sowie Mittelohrimplantaten beträgt pro Kalenderjahr 60 Franken bei monauraler Versorgung und 120 Franken bei binauraler Versorgung. |
 | 5.07.2* | Härtefallregelung Hörgeräteversorgung Das Bundesamt für Sozialversicherungen legt fest, in welchen Fällen über der Pauschale nach Ziffer 5.07 liegende Beiträge an monaurale und binaurale Versorgungen ausgerichtet werden können. |
-| 5.07.3 | Hörgeräte für Kinder unter 18 Jahren Der Höchstbetrag für die apparative Versorgung und die Nachbetreuung beträgt 2830 Franken bei monauraler Versorgung und 4170 Franken bei binauraler Versorgung, inklusive MWST. Die Kostenvergütung kann höchstens alle sechs Jahre beantragt werden; ein früherer Ersatz der Hörgeräte vor Ablauf dieser Frist ist möglich, wenn eine wesentliche Veränderung der Hörfähigkeit dies erfordert. Die Kostenvergütung wird direkt an die nach der Verordnung vom 25. Mai 2011[^25] über die Zulassung von Pädakustikern und Pädakustikerinnen zugelassenen Pädakustikerinnen und Pädakustiker ausgerichtet. Die Pauschale für Batteriekosten beträgt pro Kalenderjahr 60 Franken bei monauraler Versorgung und 120 Franken bei binauraler Versorgung. Die Reparaturpauschale richtet sich nach Ziff. 5.07. |
+| 5.07.3 | Hörgeräte für Kinder unter 18 Jahren Der Höchstbetrag für die apparative Versorgung und die Nachbetreuung beträgt 2830 Franken bei monauraler Versorgung und 4170 Franken bei binauraler Versorgung, inklusive MWST. Die Kostenvergütung kann höchstens alle sechs Jahre beantragt werden; ein früherer Ersatz der Hörgeräte vor Ablauf dieser Frist ist möglich, wenn eine wesentliche Veränderung der Hörfähigkeit dies erfordert. Die Kostenvergütung wird direkt an die nach der Verordnung vom 25. Mai 2011[^29] über die Zulassung von Pädakustikern und Pädakustikerinnen zugelassenen Pädakustikerinnen und Pädakustiker ausgerichtet. Die Pauschale für Batteriekosten beträgt pro Kalenderjahr 60 Franken bei monauraler Versorgung und 120 Franken bei binauraler Versorgung. Die Reparaturpauschale richtet sich nach Ziff. 5.07. |
 | 5.08 | Sprechhilfegeräte nach Kehlkopfoperationen |
 
 ## 6 …
@@ -209,8 +217,8 @@ Vergütung gemässTarifvertrag mit dem Dachverband der Schweizerischen Handels- 
 
 |  | für Versicherte, die voraussichtlich dauernd eine existenzsichernde Erwerbstätigkeit ausüben und zur Überwindung des Arbeitsweges auf ein persönliches Motorfahrzeug angewiesen sind. |
 |---|---|
-| 10.01* | Motorfahrräder, zwei- bis vierrädrig: Der jährliche Amortisationsbeitrag beträgt 480 Franken für zweirädrige und 2500 Franken für drei- und vierrädrige Motorfahrräder. |
-| 10.02* | Kleinmotorräder und Motorräder: Der jährliche Amortisationsbeitrag beträgt 750 Franken. |
+| 10.01* | … |
+| 10.02* | … |
 | 10.03* | … |
 | 10.04* | Automobile: Der jährliche Amortisationsbeitrag beträgt 3000 Franken. Der Beitrag an einen automatischen Garagentoröffner beträgt 1500 Franken. |
 | 10.05 | Invaliditätsbedingte Abänderungen von Motorfahrzeugen |
@@ -246,10 +254,12 @@ Vergütung gemässTarifvertrag mit dem Dachverband der Schweizerischen Handels- 
 | 14.01 | WC-Dusch- und WC-Trockenanlagen sowie Zusätze zu bestehenden Sanitäreinrichtungen, sofern die versicherte Person ohne einen solchen Behelf nicht zur Durchführung der betreffenden Körperhygiene fähig ist. Die Abgabe erfolgt leihweise. |
 |---|---|
 | 14.02 | Krankenheber: Zur Verwendung im privaten Wohnbereich. Die Abgabe erfolgt leihweise. |
-| 14.03 | Elektrobetten (mit Aufzugbügel, jedoch ohne Matratze und sonstiges Zubehör): Zur Verwendung im privaten Wohnbereich. Die Abgabe erfolgt leihweise. Dauernd Bettlägerige sind vom Anspruch ausgeschlossen. Vergütet wird der Kaufpreis eines Bettes bis zum Höchstbetrag von 2500 Franken inklusive MWST. Der Höchstbetrag an die Auslieferungskosten des Elektrobetts beträgt 250 Franken inklusive MWST. |
+| 14.03 | Elektrobetten (mit Aufzugbügel, jedoch ohne Matratze und sonstiges Zubehör), zur Verwendung im privaten Wohnbereich. Für Versicherte, die darauf angewiesen sind, um zu Bett zu gehen und aufzustehen. Die Abgabe erfolgt leihweise. Dauernd Bettlägerige sind vom Anspruch ausgeschlossen. Vergütet wird der Kaufpreis eines Bettes bis zum Höchstbetrag von 2500 Franken inklusive MWST. Der Höchstbetrag an die Auslieferungskosten des Elektrobetts beträgt 250 Franken inklusive MWST. |
 | 14.04 | Invaliditätsbedingte bauliche Änderungen in der Wohnung: Anpassen von Bade-, Dusch- und WC-Räumen an die Invalidität, Versetzen oder Entfernen von Trennwänden, Verbreitern oder Auswechseln von Wohnungs- und Haustüren, Anbringen von Haltestangen, Handläufen, Zusatzgriffen sowie Wohnungs- und Haustüröffnern, Entfernen von Türschwellen oder Erstellen von Schwellenrampen, Installation von Signalanlagen für hochgradig Schwerhörige, Gehörlose und Taubblinde. Der Höchstbetrag für Signalanlagen beträgt 1300 Franken inkl. MWST. |
 | 14.05 | Hebebühnen, Treppenlifte und Rampen sowie Beseitigung oder Änderung von baulichen Hindernissen im und um den Wohn-, Arbeits-, Ausbildungs- und Schulungsbereich: Für Versicherte, die ohne einen solchen Behelf ihren Aufenthaltsort nicht verlassen können. Der Anspruch besteht nicht bei Aufenthalt im Heim. Die Abgabe von Hebebühnen, Treppenliften und Rampen erfolgt leihweise. |
-| 14.06 | Assistenzhund für körperbehinderte Personen: sofern die Eignung der versicherten Person als Assistenzhundehalterin erwiesen ist und sie dank dieser Hilfe eigenständiger zu Hause leben kann. Der Anspruch besteht nur für schwer körperbehinderte Erwachsene, die eine Entschädigung für eine Hilflosigkeit mindestens leichten Grades beziehen mit ausgewiesener Hilflosigkeit in mindestens zwei der folgenden Bereiche: Fortbewegung/Pflege gesellschaftlicher Kontakte; Aufstehen/Absitzen/Abliegen; Ankleiden/Auskleiden. Die Versicherung leistet zum Zeitpunkt der Abgabe des Assistenzhundes durch eine von der Organisation Assistance Dogs International (ADI) zertifizierte Stelle einen Pauschalbetrag von 15 500 Franken, der sich wie folgt zusammensetzt: 12 500 Franken für die Anschaffungskosten und 3000 Franken für Futter- und Tierarztkosten. Die Leistung kann maximal alle acht Jahre eingefordert werden, für jeden Hund jedoch nur einmal. |
+| 14.06 14.06.1 | Assistenzhunde Mobilitätsassistenzhund für körperbehinderte Personen ab 16 Jahren, sofern die Eignung der versicherten Person als Assistenzhundehalterin erwiesen ist und sie dank dieser Hilfe eigenständiger zu Hause leben kann. Der Anspruch besteht nur für schwer körperbehinderte Personen, die eine Entschädigung für eine Hilflosigkeit mindestens leichten Grades beziehen mit ausgewiesener Hilfebedürftigkeit in mindestens zwei der folgenden Kategorien: Fortbewegung/Pflege gesellschaftlicher Kontakte; Aufstehen/Absitzen/Abliegen; Ankleiden/Auskleiden. Die Abgabestelle des Mobilitätsassistenzhundes muss durch die Organisation Assistance Dogs International (ADI) zertifiziert sein. Die Versicherung vergütet zum Zeitpunkt der Abgabe des Assistenzhundes einen Pauschalbeitrag von 20 280 Franken. Der Beitrag setzt sich wie folgt zusammen: 15 000 Franken für die Anschaffungskosten und 5280 Franken für Futter- und Tierarztkosten. Die Leistung kann maximal alle acht Jahre eingefordert werden, für jeden Hund jedoch nur einmal. |
+| 14.06.2 | Epilepsiewarnhund für Kinder ab 4 Jahren sowie für Erwachsene, sofern die Eignung der versicherten Person oder einer Inhaberin oder eines Inhabers der elterlichen Sorge als Warnhundehalterin oder Warnhundehalter von der Abgabestelle bestätigt wird. Der Anspruch besteht nur, wenn die Epilepsie fachärztlich diagnostiziert ist. Erwachsene müssen zudem dank dem Hund ein Eingliederungsziel nach Artikel 21 Absätze 1 und 2 IVG[^30] erfüllen können. Die Abgabestelle des Epilepsiewarnhundes muss durch die Organisation Assistance Dogs International (ADI) zertifiziert sein. Die Versicherung vergütet einen Pauschalbeitrag von 14 280 Franken. Der Beitrag setzt sich wie folgt zusammen: 9000 Franken für die Anschaffungskosten und 5280 Franken für Futter- und Tierarztkosten. Die Leistung kann maximal alle acht Jahre eingefordert werden, für jeden Hund jedoch nur einmal. |
+| 14.06.3 | Autismusbegleithund für Kinder zwischen 4 und 9 Jahren, sofern die Eignung der versicherten Person und der Inhaberin oder des Inhabers der elterlichen Sorge als Hundehalterin oder Hundehalter von der Abgabestelle bestätigt wird. Der Anspruch besteht nur, wenn eine Autismus-Spektrum-Störung nach Ziffer 405 der Verordnung des EDI vom 3. November 2021[^31] über Geburtsgebrechen ohne medizinische Kontraindikation zur Haltung eines Hundes vorliegt und der Einsatz des Hundes dem Erlernen der sicheren Fortbewegung im öffentlichen Raum dient. Die Abgabestelle des Autismusbegleithundes muss durch die Organisation Assistance Dogs International (ADI) zertifiziert sein. Die Versicherung vergütet einen Pauschalbeitrag von 20 280 Franken. Der Beitrag setzt sich wie folgt zusammen: 15 000 Franken für die Anschaffungskosten und 5280 Franken für Futter- und Tierarztkosten. Die Leistung kann nur einmal eingefordert werden. |
 
 ## 15 Hilfsmittel für den Kontakt mit der Umwelt
 
@@ -274,7 +284,7 @@ Vergütung gemässTarifvertrag mit dem Dachverband der Schweizerischen Handels- 
 [^7]: Fassung gemäss Ziff. I der V des EDI vom 21. Sept. 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1931).
 [^8]: SR 831.20
 [^9]: Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6849).
-[^10]: Eingefügt durch Ziff. I der V des EDI vom 24. Nov. 1988, in Kraft seit 1. Jan. 1989 (AS 1988 2236).
+[^10]: Eingefügt durch Ziff. I der V des EDI vom 24. Nov. 1988, in Kraft seit 1. Jan. 1989 (AS 1988 2236). Aufgehoben durch Ziff. I der V des EDI vom 14. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 677).
 [^11]: Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6039).
 [^12]: Eingefügt durch Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6039).
 [^13]: SR 831.20
@@ -282,11 +292,17 @@ Vergütung gemässTarifvertrag mit dem Dachverband der Schweizerischen Handels- 
 [^15]: Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6039).
 [^16]: Eingefügt durch Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6039).
 [^17]: Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6039).
-[^18]: Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6039).
-[^19]: Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 1985, in Kraft seit 1. Jan. 1986 (AS 1985 2010).
-[^20]: Fassung gemäss Ziff. I der V des EDI vom 6. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1998 3024).
-[^21]: [AS 1972 1752]
-[^22]: AS 2007 6039. Aufgehoben durch Ziff. I der V des EDI vom 28. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6849).
-[^23]: AS 2011 2665
-[^24]: 2012 6849
-[^25]: SR 831.201.26
+[^18]: SR 831.20
+[^19]: Eingefügt durch Ziff. I der V des EDI vom 14. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 677).
+[^20]: Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6039).
+[^21]: Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 1985, in Kraft seit 1. Jan. 1986 (AS 1985 2010).
+[^22]: SR 831.10
+[^23]: Fassung gemäss Ziff. I der V des EDI vom 14. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 677).
+[^24]: [AS 1972 1752]
+[^25]: AS 2007 6039. Aufgehoben durch Ziff. I der V des EDI vom 28. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6849).
+[^26]: AS 2011 2665
+[^27]: AS 2012 6849
+[^28]: AS 2023 677
+[^29]: SR 831.201.26
+[^30]: SR 831.20
+[^31]: SR 831.232.211
