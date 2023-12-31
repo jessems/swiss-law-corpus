@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225929/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les émoluments perçus par le service de la
 consommation et des affaires vétérinaires (SCAV)
 
 Etat au
-1er janvier 2023
+1er janvier 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -169,9 +169,9 @@ Fr.
 Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014, A du 15
 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017 et A du 14 septembre 2022
 (FO 2022 N° 37) avec effet au 1er octobre 2022
-17) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet immédiat, A du 6 décembre 2021
-(FO 2021 N° 49) avec effet immédiat et A du 5 décembre 2022 (FO 2022 N° 49) avec effet au
-1er janvier 2023
+17) Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet immédiat, A du 5 décembre
+2022 (FO 2022 N° 49) avec effet au 1 er janvier 2023 et A du 20 décembre 2023 (FO 2023 N°
+51) avec effet au 1er janvier 2024
 
 2
 
@@ -216,13 +216,14 @@ collecteur de sous-produits animaux
 2.3.
 
 Fr.
+Fr.
+Fr.
+
 100.–
-Fr.
 150.–
-Fr.
 20.–
-selon le tarif horaire
-(art. 1)
+selon le
+tarif horaire (art. 1)
 Fr.
 100.–
 Fr.
@@ -1158,18 +1159,14 @@ selon tarif horaire fixé à l’article premier
 
 11.10
 
-Exceptions
+12.
+12.1
+12.2
 
-Encaissement de redevances redistribuées à des
-tiers:
-– Par entité taxée et par année, à charge du
-tiers bénéficiaire
-Dérogations
-– Dérogation d'horaire pour expositions
-commerciales, pour une année
-Encaissement des taxes de séjour:
-– Par entité taxée et par année, à charge du
-tiers bénéficiaire
+12.3
+12.4
+
+Exceptions
 
 Fr.
 
@@ -1186,6 +1183,52 @@ Fr.
 Fr.
 
 90.–
+
+Fr.
+
+50.– à 150.–
+
+Complément pour intervention du SCAV sur l’outil
+de dessin (tracés ou secteurs déposés imprécis
+ou incomplets)
+Fr.
+
+50.–
+
+Emolument complémentaire pour
+d’autorisation déposée hors délai
+
+50.–
+
+Encaissement de redevances redistribuées à des
+tiers:
+– Par entité taxée et par année, à charge du
+tiers bénéficiaire
+Dérogations
+– Dérogation d'horaire pour expositions
+commerciales, pour une année
+Encaissement des taxes de séjour:
+– Par entité taxée et par année, à charge du
+tiers bénéficiaire
+Manifestations sportives
+Demande d’autorisation
+numérique/autre variante
+
+déposée
+
+par
+
+voie
+
+demande
+
+Emolument complémentaire dans le cas de
+décision spéciale
+
+Fr.
+
+Selon tarif
+horaire (art. 1)
 
 Art. 318) 1Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon
 les règles suivantes:
@@ -1212,6 +1255,16 @@ Art. 3a19) Les structures d'accueil des enfants qui disposent au 31 décembre
 septembre 201020), sont exonérées des émoluments prévus à l'article 2, chiffres
 11.3 et 11.7, pour l'établissement de leur première autorisation.
 
+18)
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 er janvier 2012
+Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1er janvier 2015
+20) RSN 400.1
+19)
+
+10
+
+806.15
 Disposition
 transitoire relative
 à la modification
@@ -1229,19 +1282,8 @@ pour le travail supplémentaire induit.
 Abrogation du droit Art. 4
 en vigueur
 
-18)
-
 Sont abrogées les dispositions légales suivantes:
 
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 er janvier 2012
-Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1er janvier 2015
-20) RSN 400.1
-21) Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
-19)
-
-10
-
-806.15
 - l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
 cantonal, du 22 janvier 200322);
 - l'arrêté concernant les émoluments perçus par le service vétérinaire cantonal,
@@ -1261,11 +1303,12 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-22)
+21)
 
+Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
 FO 2003 N° 8
-FO 2003 N° 88
+23) FO 2003 N° 88
 24) FO 1999 N° 1
-23)
+22)
 
 11
