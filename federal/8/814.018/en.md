@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinance of 12 November 1997 on the Incentive Tax on Volatile Organic Compounds (OVOC)"
 short: "OVOC"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20230101-en-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20240101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Incentive Tax on Volatile Organic Compounds
 
 (OVOC)
 
-of 12 November 1997 (Status as of 1 January 2023)
+of 12 November 1997 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -451,38 +451,38 @@ Annex 1
 |---|---|---|
 | 2914.1100 | acetone | 67-64-1 |
 | 2707.1090 + 2902.2090 | benzene | 71-43-2 |
-| ex[^73] 2915.3980 | benzyl acetate | 140-11-4 |
+| ex[^73] 2915.3900 | benzyl acetate | 140-11-4 |
 | 2906.2100 | benzyl alcohol (phenylmethanol) | 100-51-6 |
-| ex 2909.1999 | **bis(2-ethoxyethyl) ether** (diethylene glycol diethyl ether, diethyl diglycol) | 112-36-7 |
-| ex 2909.1999 | **bis(2-methoxyethyl) ether** (diethylene glycol dimethyl ether, (dimethyl diglycol) | 111-96-6 |
+| ex 2909.1990 | **bis(2-ethoxyethyl) ether** (diethylene glycol diethyl ether, diethyl diglycol) | 112-36-7 |
+| ex 2909.1990 | **bis(2-methoxyethyl) ether** (diethylene glycol dimethyl ether, (dimethyl diglycol) | 111-96-6 |
 | 2711.1390 + ex 2901.1019 | n-butane | 106-97-8 |
 | 2905.1300 | **butan****e-1****-ol** (n-butyl alcohol) | 71-36-3 |
 | ex 2905.1490 | **butan****e****-2-ol** (sec-butyl alcohol) | 78-92-2 |
 | ex 2909.4390 | **2-n-butoxyethanol** (ethylene glycol monobutyl ether, butyl glycol) | 111-76-2 |
 | ex 2909.4390 | **2-(2-n-butoxyethoxy)****ethanol** (diethylen glycol monobutyl ether, butyl diglycol) | 112-34-5 |
-| ex 2915. 3980 | **2-n-butoxyethyl acetate** (ethylene glycol monobutyl ether acetate, butyl glycol acetate) | 112-07-2 |
-| ex 2909.4999 | 1-n-butoxypropan-2-ol (propylene glycol monobutyl ether) | 5131-66-8 |
-| ex 2909.4999 | 1-tert-butoxypropan-2-ol | 57018-52-7 |
+| ex 2915. 3900 | **2-n-butoxyethyl acetate** (ethylene glycol monobutyl ether acetate, butyl glycol acetate) | 112-07-2 |
+| ex 2909.4990 | 1-n-butoxypropan-2-ol (propylene glycol monobutyl ether) | 5131-66-8 |
+| ex 2909.4990 | 1-tert-butoxypropan-2-ol | 57018-52-7 |
 | 2915.3300 | n-butyl acetate | 123-86-4 |
 | ex 2932.2000 | **4-butyrolactone** (tetrahydro-2-furanone) | 96-48-0 |
 | 2902.7090 | **cumene**(isopropylbenzene) | 98-82-8 |
 | 2902.1190 | cyclohexane | 110-82-7 |
 | ex 2914.2200 | cyclohexanone | 108-94-1 |
-| ex 2902.1999 | cyclopentane | 287-92-3 |
-| ex 2902.9099 + ex 3805.9000 | p-cymene | 99-87-6 |
+| ex 2902.1990 | cyclopentane | 287-92-3 |
+| ex 2902.9090 + ex 3805.9000 | p-cymene | 99-87-6 |
 | 2903.1200 | **dichloromethane**(methylene chloride) | 75-09-2 |
-| ex 2909.1999 | **1****,2-diethoxyethane** (ethylene glycol diethyl ether, diethyl glycol) | 629-14-1 |
+| ex 2909.1990 | **1****,2-diethoxyethane** (ethylene glycol diethyl ether, diethyl glycol) | 629-14-1 |
 | 2909.1100 | diethyl ether | 60-29-7 |
-| ex 2909.1999 | **diisopropyl ether** (2-isopropoxypropane) | 108-20-3 |
-| ex 2909.1999 | **1,2-dimethoxyethane** (ethylene glycol dimethyl ether, dimethylglycol) | 110-71-4 |
-| ex 2909.1999 | dimethyl ether | 115-10-6 |
-| ex 2932.9980 | **1,4-dioxane** (diethylene dioxide) | 123-91-1 |
-| ex 2909.1999 | **di****-n-****propyl ether**(propyl ether) | 111-43-3 |
+| ex 2909.1990 | **diisopropyl ether** (2-isopropoxypropane) | 108-20-3 |
+| ex 2909.1990 | **1,2-dimethoxyethane** (ethylene glycol dimethyl ether, dimethylglycol) | 110-71-4 |
+| ex 2909.1990 | dimethyl ether | 115-10-6 |
+| ex 2932.9900 | **1,4-dioxane** (diethylene dioxide) | 123-91-1 |
+| ex 2909.1990 | **di****-n-****propyl ether**(propyl ether) | 111-43-3 |
 | 2915.2100 | acetic acid | 64-19-7 |
 | 2915.2400 | acetic anhydride | 108-24-7 |
 |  | **ethanol,** other than distilled liquids for drinking or consumption (Art. 31 Alcohol Act) | 64-17-5 |
 | ex 2909. 4480 | **2-****ethoxyethanol** (ethylene glycol monoethyl ether, ethyl glycol) | 110-80-5 |
-| ex 2909.4999 | **1-ethoxypropan-2-ol** (propylene glycolmonoethyl ether) | 1569-02-4 |
+| ex 2909.4990 | **1-ethoxypropan-2-ol** (propylene glycolmonoethyl ether) | 1569-02-4 |
 | 2915.3100 | ethyl acetate | 141-78-6 |
 | 2902.6090 | ethyl benzene | 100-41-4 |
 | ex 2915.1300 | ethyl formate | 109-94-4 |
@@ -490,20 +490,20 @@ Annex 1
 | ex 2901.1099 | heptane | 142-82-5 |
 | ex 2901.1099 | hexane | 110-54-3 |
 | ex 2905.1980 | hexan-1-ol | 111-27-3 |
-| ex 2914.4090 | **4-Hydroxy-4-methyl-pentan-2-one** (Diacetone alcohol) | 123-42-2 |
-| 2915.3980 | isobutyl acetate | 110-19-0 |
-| ex 2915.3980 | isopropyl acetate | 108-21-4 |
-| ex 2902.1999 | **d-limonene** ((R)-p-mentha-1,8-dien) | 5989-27-5 |
-| ex 2902.1999 | **dl-limonene** ((RS)-p-mentha-1,8-dien) | 138-86-3 |
-| ex 2902.1999 | **l-limonene** ((S)-p-mentha-1,8-dien) | 5989-54-8 |
+| ex 2914.4000 | **4-Hydroxy-4-methyl-pentan-2-one** (Diacetone alcohol) | 123-42-2 |
+| 2915.3900 | isobutyl acetate | 110-19-0 |
+| ex 2915.3900 | isopropyl acetate | 108-21-4 |
+| ex 2902.1990 | **d-limonene** ((R)-p-mentha-1,8-dien) | 5989-27-5 |
+| ex 2902.1990 | **dl-limonene** ((RS)-p-mentha-1,8-dien) | 138-86-3 |
+| ex 2902.1990 | **l-limonene** ((S)-p-mentha-1,8-dien) | 5989-54-8 |
 | 2905.1190 | methanol | 67-56-1 |
-| ex 2915.3990 | **1-methoxy-2-propyl acetate** (propylene glycol monomethyl ether acetate) | 108-65-6 |
+| ex 2915.3900 | **1-methoxy-2-propyl acetate** (propylene glycol monomethyl ether acetate) | 108-65-6 |
 | ex 2909. 4480 | **2-****methoxy****ethanol** (ethylene glycol monomethyl ether, methyl glycol) | 109-86-4 |
-| ex 2915. 3980 | **2-methoxy ethyl acetate** (methyl glycol acetate) | 110-49-6 |
-| ex 2909.4999 | **1-methoxypropan-2-ol** (propylene glycol monomethyl ether) | 107-98-2 |
-| ex 2915.3980 | methyl acetate | 79-20-9 |
+| ex 2915. 3900 | **2-methoxy ethyl acetate** (methyl glycol acetate) | 110-49-6 |
+| ex 2909.4990 | **1-methoxypropan-2-ol** (propylene glycol monomethyl ether) | 107-98-2 |
+| ex 2915.3900 | methyl acetate | 79-20-9 |
 | ex 2901.1099 | **2-****methyl****butane** (i-pentane) | 78-78-4 |
-| ex 2902.1999 | methylcyclohexane | 108-87-2 |
+| ex 2902.1990 | methylcyclohexane | 108-87-2 |
 | 2914.1200 | **methyl ethyl ketone**(2-butanone, MEK) | 78-93-3 |
 | ex 2915.1300 | methyl formate | 107-31-3 |
 | ex 2901.1099 | **2-methyl pentane** (i-hexane) | 107-83-5 |
@@ -518,12 +518,12 @@ Annex 1
 | ex 2905.1290 | propan-1-ol | 71-23-8 |
 | ex 2905.1290 | **propan-2-ol** (isopropyl alcohol, isopropanol) | 67-63-0 |
 | ex 2909.4480 | **2-propoxyethanol** (ethylene glycol monopropyl ether, propylglycol) | 2807-30-9 |
-| ex 2915.3980 | n-propyl acetate | 109-60-4 |
+| ex 2915.3900 | n-propyl acetate | 109-60-4 |
 | 2903.2300 | **tetrachlorethylene** (perchlorethylene, PER) | 127-18-4 |
 | 2932.1100 | **tetrahydrofuran**(oxolan) | 109-99-9 |
 | 2707.2090 + 2902.3090 | toluene | 108-88-3 |
 | 2903.2200 | trichlorethylene | 79-01-6 |
-| ex 2902.9099 | **trimethylbenzenes** (1,2,3-, 1,2,4- and 1,3,5-trimethylbenzene) | 526-73-8<br>95-63-6<br>108-67-8 |
+| ex 2902.9090 | **trimethylbenzenes** (1,2,3-, 1,2,4- and 1,3,5-trimethylbenzene) | 526-73-8<br>95-63-6<br>108-67-8 |
 | 2902.4190 | o-xylene | 95-47-6 |
 | 2902.4290 | m-xylene | 108-38-3 |
 | 2902.4390 | p-xylene | 106-42-3 |
@@ -533,8 +533,8 @@ Annex 1
 | Custom Tariff No<sup>[^74]</sup> | Group(s) of Substances | CAS No |
 |---|---|---|
 | 2707.5090 | **aromatic hydrocarbon mixtures** (including solvent naphtha)* | various |
-| ex 2909.4999 | butoxypropanols (mixture of isomers) | various |
-| ex 2909.4999 | **dipropylene glycol(mono)methylether** (DPM) (isomers and mixture of isomers) | various |
+| ex 2909.4990 | butoxypropanols (mixture of isomers) | various |
+| ex 2909.4990 | **dipropylene glycol(mono)methylether** (DPM) (isomers and mixture of isomers) | various |
 | 2710.1299 | **light oils and preparations*** | various |
 | ex 2905.1980 | **pentanol**(mixed isomers) | various |
 | 2710.1291 | **petroleum ether and petroleum spirits** (mainly non-aromatic hydrocarbon mixtures) | various |
@@ -576,35 +576,25 @@ Annex 2
 | 3202. | Synthetic organic tanning substances; inorganic tanning substances; tanning preparations, whether or not containing natural substances; enzymatic preparations for pretanning: |
 | 1000 | [tab]– synthetic organic tanning substances |
 | 9000 | [tab]– other |
-| 3203. | Dyes of animal or plant origin (including dye extracts but excluding animal black), whether or not chemically uniform; preparations as specified in Note 3 to this Chapter based on the synthetic organic dyes: |
-| 0010 | [tab]– products listed in Part 1b |
-| 0090 | [tab]– other |
+| 3203.0000 | Dyes of animal or plant origin (including dye extracts but excluding animal black), whether or not chemically uniform; preparations as specified in Note 3 to this Chapter based on the synthetic organic dyes: |
 | 3204. | Synthetic organic dyes, whether or not chemically uniform; preparations as specified in Note 3 to this Chapter based on synthetic organic dyes; synthetic organic products of a kind used as fluorescent brightening agents or as luminophores, whether or not chemically uniform.: |
 |  | [tab]– synthetic organic dyes and preparations based thereon as specified in Note 3 in this Chapter: |
 | 1100 | [tab]– – disperse dyes and preparations based on these dyes |
 |  | [tab]– – acid dyes, whether or not pre-metallised, and preparations based thereon; mordant dyes and preparations based on these dyes: |
-| 1210 | [tab]– – – products listed in Part 1b |
-| 1290 | [tab]– – – other |
-|  | [tab]– – basic dyes and preparations based thereon |
-| 1310 | [tab]– – – products listed in Part 1b |
-| 1390 | [tab]– – – other |
+| 1300 | [tab]– – basic dyes and preparations based thereon |
 | 1400 | [tab]– – direct dyes and preparations based thereon |
 | 1500 | [tab]– – vat dyes (including those usable in that state as pigments) and preparations based thereon. |
 | 1600 | [tab]– – reactive dyes and preparations based thereon. |
 | 1700 | [tab]– – pigments and preparations based thereon. |
 | 1800 | [tab]– carotenoid dyes and preparations based on these dyes |
-|  | [tab]– – other, including mixtures of dyes of at least two subheadings Nos. 3204.11 to 3204.19: |
-| 1910 | [tab]– – – products listed in Part 1b |
-| 1990 | [tab]– – – other |
+| 19000 | [tab]– – other, including mixtures of dyes of at least two subheadings Nos. 3204.11 to 3204.19: |
 | 2000 | [tab]– Synthetic organic products of a kind used in fluorescent brightening agents |
-|  | [tab]– other: |
-| 9010 | [tab]– – products listed in Part 1b |
-| 9090 | [tab]– – other |
+| 9000 | [tab]– other: |
 | 3205.0000 | Colour lakes; preparations as specified in Note 3 to this Chapter based on colour lakes |
 | 3206. | other dyes; preparations as specified in Note 3 to this Chapter, other than those of heading Nos. 3203, 3204 or 3205; inorganic products of a kind used in luminophores, whether or not chemically defined: |
 |  | [tab]– pigments and preparations based on titanium dioxide: |
-| 1900 | [tab]– – other |
 | 1100 | [tab]– – containing 80 % or more by weight of titanium dioxide calculated on the dry weight. |
+| 1900 | [tab]– – other |
 | 2000 | [tab]– pigments and preparations based on chromium compounds |
 |  | [tab]– other dyes and other preparations: |
 | 4100 | [tab]– – ultramarine and preparations based thereon |
@@ -639,9 +629,7 @@ Annex 2
 | 1100 | [tab]– – black |
 | 1900 | [tab]– – other |
 | 9000 | [tab]– other |
-| 9010 | Ink cartridges (with or without integrated print head) intended to be inserted into devices Nos 8443.31, 8443.32 or 8443.39 and containing mechanical or electrical components; solid ink in processed blocks for inserting into devices Nos 8443.31, 8443.32 or 8443.39 |
-| 9090 | [tab]– other |
-| 3301. | Essential oils (terpeneless or not), including concretes and absolutes; resinoids; extracted oleoresins, concentrates of essential oils in fats, in fixed oils, in waxes or the like, obtained by enfleurage or maceration; terpenic by-products of the deterpination of essential oils; aqueous distillates and aqueous solutions of essential oils: |
+| ex 3301. | Essential oils (terpeneless or not), including concretes and absolutes; resinoids; extracted oleoresins, concentrates of essential oils in fats, in fixed oils, in waxes or the like, obtained by enfleurage or maceration; terpenic by-products of the deterpination of essential oils; aqueous distillates and aqueous solutions of essential oils: |
 |  | [tab]– essential oils from citrus fruits: |
 | 1200 | [tab]– – orange oil |
 | 1300 | [tab]– – lemon oil |
@@ -649,12 +637,8 @@ Annex 2
 |  | [tab]– essential oils, other than of citrus fruits: |
 | 2400 | [tab]– – peppermint oil (*Mentha piperita*) |
 | 2500 | [tab]– – other mint oils |
-|  | [tab]– – other: |
-| 2910 | [tab]– – – eucalyptus and sandalwood oils |
-| 2930 | [tab]– – – anise, bay, camphor, ylang-ylang, caraway, spruce needle, geranium, guaiac wood, gurjun balm, kabriuva wood, lavender- and hybrid lavender-, lemongrass, litsea cubeba, clove, palmarosa, petitgrain, patchouli, ruta, rosewood (including Mexican linaloe oil), rosemary, sassafras, shiu (ho), spike, star anise, thyme, vetiver, juniper-, wormwood, cedarwood, cinnamon, citronella oils |
-| 2980 | [tab]– – – other |
-|  | [tab]– – other: |
-| 9090 | [tab]– – other |
+| 2900 | [tab]– – other: |
+| 9000 | [tab]– – – other (as concentrates of essential oils) |
 | 3302. | Mixtures of odiferous substances and mixtures (including alcoholic solutions) based on one or more of these substances, of a kind used as raw materials in industry; other preparations based on odiferous substances, of a kind used for the manufacture of beverages: |
 | 9000 | [tab]– other |
 | 3303.0000 | Perfumes and toilet waters |
@@ -673,9 +657,7 @@ Annex 2
 | 3306. | Preparations for oral or dental hygiene, including dental fixative powders and creams; yarn used to clean the teeth (floss), in individual retail packaging: |
 | 1000 | [tab]– dentrifices |
 | 2000 | [tab]– yarn used to clean the teeth (floss) |
-|  | [tab]– other: |
-| 9010 | [tab]– – dental fixative pastes |
-| 9090 | [tab]– – other |
+| 9010 | [tab]– other: |
 | 3307. | Pre-shave, shaving or after-shave preparations, personal deodorants, bath preparations, depilatories and other perfumery, cosmetic or toilet preparations, not elsewhere specified or included; prepared room deodorizers, whether or not perfumed or having disinfectant properties: |
 | 1000 | [tab]– pre-shave, shaving or after-shave preparations |
 | 2000 | [tab]– personal deodorants and anti-perspirants |
@@ -683,24 +665,18 @@ Annex 2
 |  | [tab]– preparations for perfuming or deodorizing rooms, including odoriferous preparations used during religious rites: |
 | 4100 | [tab]– – «Agarbatti» and other odoriferous preparations which operate by burning |
 | 4900 | – – other |
-|  | [tab]– other: |
-| 9010 | – – solutions for contact lenses or for artificial eyes |
-| 9090 | – – other |
+| 9000 | [tab]– other: |
 | ex 3401. | Soap: organic surface-active agents and preparations for use as soap, in the form of bars, cakes, moulded pieces or shapes, whether or not containing soap; organic surface-active products and preparations for washing the skin, in the form of liquid or cream and put up for retail sale, whether or not containing soap; paper, wadding, felt and nonwovens, or impregnated, coated or covered with soap or detergent:[tab]– Soap and organic surface-active products and preparations, in the form of bars, cakes, moulded pieces or shapes, and paper, wadding, felt and nonwovens, impregnated, coated or covered with soap or detergent: |
-| 1100 | [tab]– – for toilet use, incl. medicated products)[tab]– – other: |
-| 1990 | [tab]– – – other (as normal soap) |
+| 1100 | [tab]– – for toilet use, incl. medicated products) |
+| 1900 | [tab]– – – other (as normal soap) |
 | 3000 | [tab]– organic surface-active products and preparations to wash the skin, as a liquid or cream, and for retail sale, whether or not containing soap |
 | ex 3402. | Organic surface-active agents (other than soap); organic surface-active agents and washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading No 3401; *with the exception of conditioned textile detergents with the tariff numbers 3402.5000/9000.* |
 |  | [tab]– anionic organic surface-active agents, whether or not put up for retail sale: |
 | 3100 | [tab]– – linear alkylbenzene sulfonic acids and their salts |
 | 3900 | [tab]– – other |
 |  | [tab]– other surface-active substances, whether or not put up for retail sale: |
-|  | [tab]– – cationic: |
-| 4110 | [tab]– – – products listed in Part 1b |
-| 4190 | [tab]– – – other |
+| 4100 | [tab]– – cationic: |
 |  | [tab]– – non-ionic: |
-| 4210 | [tab]– – – products listed in Part 1b |
-| 4290 | [tab]– – – other |
 | 4900 | [tab]– – other |
 | 5000 | [tab]– preparations put up for retail sale |
 | 9000 | [tab]– other |
@@ -720,9 +696,8 @@ Annex 2
 | 3506. | Prepared glues and other prepared adhesives, not elsewhere specified or included; products suitable for use as glues or adhesives, put up for retail sale as glues or adhesives, not exceeding a net weight of 1 kg: |
 | 1000 | [tab]– products suitable for use as glues or adhesives put up for retail sale as glues or adhesives, not exceeding a net weight of 1 kg |
 |  | [tab]– other: |
-|  | [tab]– – adhesives based on rubber or plastics (including artificial resins): |
-| 9130 | [tab]– – – transparent adhesive films and curable transparent liquid adhesives of the type used exclusively or primarily in the manufacture of flat screens or touch-sensitive screens |
-| 9180 | [tab]– – – other |
+| 9100 | [tab]– – adhesives based on polymers Nos 3901 to 3913 or rubber: |
+|  | [tab]– – – other |
 |  | – – other: |
 | 9910 | [tab]– – – for animal feed |
 | 9990 | [tab]– – – other |
@@ -740,18 +715,10 @@ Annex 2
 | 6100 | [tab]– – in forms with a net weight not exceeding 300 g |
 | 6900 | [tab]– – other |
 |  | [tab]– other |
-|  | [tab]– – insecticides: |
-| 9120 | [tab]– – with a basis of sulphur or copper compounds |
-| 9180 | [tab]– – – other |
-|  | [tab]– – fungicides: |
-| 9220 | [tab]– – – with a basis of sulphur or copper compounds |
-| 9280 | [tab]– – – other |
-|  | [tab]– – herbicides, anti-sprouting products and plant growth regulators: |
-| 9320 | [tab]– – – with a basis of sulphur or copper compounds |
-| 9380 | [tab]– – – other |
-|  | [tab]– – disinfectants: |
-| 9410 | [tab]– – – products listed in Part 1b |
-| 9480 | [tab]– – – other |
+| 9100 | [tab]– – insecticides: |
+| 9200 | [tab]– – fungicides: |
+| 9300 | [tab]– – herbicides, anti-sprouting products and plant growth regulators: |
+| 9400 | [tab]– – disinfectants: |
 | 9900 | – – other |
 | 3809. | Finishing agents, dye carriers to accelerate the dyeing or fixing of dyestuffs and other products and preparations (for example, dressings and mordants), of a kind used in the textile, paper, leather or like industries, not elsewhere specified or included: |
 |  | [tab]– with a basis of amylaceous substances: |
@@ -795,10 +762,6 @@ Annex 2
 |  | [tab]– other: |
 | 9100 | [tab]– – mixtures and preparations consisting primarily of (5-ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl-methyl methylphosphonate and bis [(5-ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl] methylphosphonate |
 | 9200 | [tab]– – polyglycolester of methylphosphonic acid |
-|  | – – other: |
-|  | [tab]– – preparations for pharmaceutical use, preparations for food stuffs: |
-| 9911 | [tab]– – – products listed in Part 1b |
-| 9919 | [tab]– – – other |
 |  | [tab]– – other: |
 | 9991 | [tab]– – – For animal feeding |
 | 9999 | [tab]– – – other |
@@ -847,16 +810,12 @@ Annex 2
 | 2000 | [tab]– polyethylene having a specific gravity of 0.94 or more |
 | 3000 | [tab]– ethylene vinyl acetate copolymers |
 | 4000 | [tab]– ethylene alpha olefin copolymers with a specific gravity of less than 0.94 |
-|  | [tab]– other: |
-| 9010 | [tab]– – products listed in Part 1b |
-| 9080 | [tab]– – other |
+| 9000 | [tab]– other: |
 | 3902. | Polymers of propylene or other olefins, in primary forms: |
 | 1000 | [tab]– polypropylene |
 | 2000 | [tab]– polyisobutylene |
 | 3000 | [tab]– propylene copolymers |
-|  | [tab]– other: |
-| 9010 | [tab]– – products listed in Part 1b |
-| 9090 | [tab]– – other |
+| 9000 | [tab]– other: |
 | 3903. | Polymers of styrene, in primary forms: |
 |  | [tab]– polystyrene: |
 | 1100 | [tab]– – expansible |
@@ -886,26 +845,16 @@ Annex 2
 | 3000 | [tab]– poly(vinyl alcohol), whether or not containing unhydrolyzed acetate groups |
 |  | [tab]– other: |
 | 9100 | [tab]– – copolymers |
-|  | [tab]– – other: |
-| 9910 | [tab]– – – products listed in Part 1b |
-| 9990 | [tab]– – – other |
+| 9120 | [tab]– – other: |
 | 3906. | Acrylic polymers in primary forms: |
 | 1000 | [tab]– poly(methyl-metacrylate) |
-|  | [tab]– other: |
-| 9010 | [tab]– – products listed in Part 1b |
-| 9090 | [tab]– – other |
+| 9000 | [tab]– other: |
 | 3907. | Polyacetals, other polyethers and epoxy resins, in primary forms polycarbonates, alkyd resins, allyl polyesters and other polyesters, in primary forms: |
-|  | [tab]– polyacetals: |
-| 1010 | [tab]– – products listed in Part 1b |
-| 1090 | [tab]– – other |
+| 1000 | [tab]– polyacetals: |
 |  | [tab]– other polyethers: |
 | 2100 | – – bis(polyoxyethylene) methylphosphonate |
-|  | – – other |
-| 2910 | [tab]– – products listed in Part 1b |
-| 2990 | [tab]– – other |
-|  | [tab]– epoxide resins: |
-| 3010 | [tab]– – products listed in Part 1b |
-| 3090 | [tab]– – other |
+| 2900 | – – other |
+| 3000 | [tab]– epoxide resins: |
 | 4000 | [tab]– polycarbonates |
 | 5000 | [tab]– alkyd resins |
 |  | [tab]– poly(ethylene terephthalate) |
@@ -914,56 +863,36 @@ Annex 2
 | 7000 | [tab]– poly(lactic acid) |
 |  | [tab]– other polyesters: |
 | 9100 | [tab]– – unsaturated |
-|  | [tab]– – other: |
-| 9910 | – – – products listed in Part 1b |
-| 9920 | [tab]– – – thermoplastic copolymers based on aromatic liquid-crystal polyesters |
-| 9970 | – – – other |
+| 9900 | [tab]– – other: |
 | 3908. | Polyamide in primary forms |
 | 1000 | [tab]– polyamide -6, -11, -12, -6,6, -6,9, -6,10 or -6,12 |
 | 9000 | [tab]– other |
 | 3909. | Amino-resins, phenolic resins and polyurethane, in primary forms: |
-|  | [tab]– urea resins; thiourea resins: |
-| 1010 | [tab]– products listed in Part 1b |
-| 1090 | [tab]– – other |
+| 1000 | [tab]– urea resins; thiourea resins: |
 | 2000 | [tab]– melamine resins |
 | 3000 | [tab]– other amino resins |
 | 3100 | [tab]– – Poly(methylene phenyl isocyanate) (raw MDI, polymer MDI) |
 | 3900 | [tab]– – other |
-| 4010 | [tab]– – products listed in Part 1b |
-| 4090 | [tab]– – other |
+| 4000 | [tab]– phenol resins |
 | 5000 | [tab]– polyurethanes |
 | 3910.0000 | Silicone, in primary forms |
 | 3911. | Petroleum resins, coumarone-indene resins, polyterpenes, polysulphides, polysulphones and other products specified in Note 3 to this Chapter, not elsewhere specified or included, in primary forms: |
-|  | [tab]– petroleum resins, coumarone, indene or coumaro-indene resins and polyterpenes: |
-| 1010 | [tab]– – dispersed or dissolved in non-aqueous medium |
-| 1090 | [tab]– – other |
+| 1000 | [tab]– petroleum resins, coumarone, indene or coumaro-indene resins and polyterpenes: |
 | 2000 | [tab]– poly(1,3-phenylene methyl phosphonate) |
-|  | [tab]– other: |
-| 9010 | [tab]– – products listed in Part 1b |
-| 9090 | – – other |
+| 9000 | [tab]– other: |
 | 3912. | Cellulose and its chemical derivates, not elsewhere specified or included, in primary forms: |
 |  | [tab]– cellulose acetate: |
 | 1100 | [tab]– – non-plasticized |
 | 1200 | [tab]– – plasticized |
 | 2000 | [tab]– cellulose nitrates (including collodions) |
 |  | [tab]– cellulose ethers: |
-|  | [tab]– – carboxymethylcellulose and its salts: |
-| 3110 | [tab]– – – products listed in Part 1b |
-| 3190 | [tab]– – – other |
-|  | [tab]– – other: |
-| 3910 | [tab]– – – products listed in Part 1b |
-| 3990 | [tab]– – other |
-|  | [tab]– other: |
-| 9010 | – – products listed in Part 1b |
-| 9090 | – – other |
+| 3100 | [tab]– – carboxymethylcellulose and its salts: |
+| 3900 | [tab]– – – other |
+| 9000 | [tab]– – other: |
 | 3913. | Natural polymers (for example, alginic acid) and modified natural polymers (for example, hardened proteins, chemical derivatives of natural rubber), not elsewhere specified or included, in primary forms: |
 | 1000 | – alginic acid, its salts and esters |
-|  | – other: |
-| 9010 | [tab]– – products listed in Part 1b |
-| 9090 | [tab]– – other |
-| 3914. | Ion-exchangers based on polymers of headings Nos. 3901 to 3913, in primary forms: |
-| 0010 | [tab]– products listed in Part 1b |
-| 0090 | – other |
+| 9000 | – other: |
+| 3914.0000 | Ion-exchangers based on polymers of headings Nos. 3901 to 3913, in primary forms: |
 
 Annex 3
 

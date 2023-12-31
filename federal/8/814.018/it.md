@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV)"
 short: "OCOV"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20230101-it-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla tassa d’incentivazione sui composti <br>organici vo
 
 (OCOV)
 
-del 12 novembre 1997 (Stato 1° gennaio 2023)
+del 12 novembre 1997 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -319,7 +319,7 @@ L’UDSC può accordare un’autorizzazione per l’acquisto di COV temporaneame
 
 <sup>1bis</sup>
 
-Essa può concedere detta autorizzazione anche alle persone che utilizzano una sostanza secondo l’allegato 1 della presente ordinanza, se esse provano che:
+Esso può concedere detta autorizzazione anche alle persone che utilizzano una sostanza secondo l’allegato 1 della presente ordinanza, se esse provano che:
 
 - a. la quota di questa sostanza costituisce almeno il 55 per cento del loro consumo totale di COV;
 - b. utilizzano annualmente almeno una tonnellata di tale sostanza; e
@@ -449,23 +449,23 @@ Allegato 1
 
 | N. di tariffa<sup>[^71]</sup> | Sostanze | N.-CAS |
 |---|---|---|
-| ex[^72] 2915.3980 | acetato di benzile | 140-11-4 |
+| ex[^72] 2915.3900 | acetato di benzile | 140-11-4 |
 | 2915.3300 | acetato di n-butile | 123-86-4 |
-| ex 2915.3980 | **acetato di 2-n-butossietile** | 112-07-2 |
+| ex 2915.3900 | **acetato di 2-n-butossietile** | 112-07-2 |
 | 2915.3100 | acetato di etile | 141-78-6 |
-| ex 2915.3980 | acetato di isobutile | 110-19-0 |
-| ex 2915.3980 | acetato di isopropile | 108-21-4 |
-| ex 2915.3980 | acetato di metile | 79-20-9 |
-| ex 2915.3980 | **acetato di 2-metossietile** | 110-49-6 |
-| ex 2915.3980 | **acetato di 1-metossi-2-propile** | 108-65-6 |
-| ex 2915.3980 | acetato di n-propile | 109-60-4 |
+| ex 2915.3900 | acetato di isobutile | 110-19-0 |
+| ex 2915.3900 | acetato di isopropile | 108-21-4 |
+| ex 2915.3900 | acetato di metile | 79-20-9 |
+| ex 2915.3900 | **acetato di 2-metossietile** | 110-49-6 |
+| ex 2915.3900 | **acetato di 1-metossi-2-propile** | 108-65-6 |
+| ex 2915.3900 | acetato di n-propile | 109-60-4 |
 | 2914.1100 | acetone | 67-64-1 |
 | 2915.2100 | acido acetico | 64-19-7 |
 | 2906.2100 | alcool benzilico (fenimetanolo) | 100-51-6 |
 | 2915.2400 | anidride acetica | 108-24-7 |
 | 2707.1090 + 2902.2090 | benzene | 71-43-2 |
-| ex 2909.1999 | **bis (2-etossietil)****etere**(dietilen glicol dietil etere, dietil carbitolo) | 112-36-7 |
-| ex 2909.1999 | **bis (2-metossietil) etere**(dietilene glicol dimetil etere, dimetil carbitolo) | 111-96-6 |
+| ex 2909.1990 | **bis (2-etossietil)****etere**(dietilen glicol dietil etere, dietil carbitolo) | 112-36-7 |
+| ex 2909.1990 | **bis (2-metossietil) etere**(dietilene glicol dimetil etere, dimetil carbitolo) | 111-96-6 |
 | ex 2711.1390 + ex 2901.1019 | n-butano | 106-97-8 |
 | 2905.1300 | **butan-1-olo** (alcole butilico) | 71-36-3 |
 | ex 2905.1490 | **butan-2-olo** (alcole sec-butilico) | 78-92-2 |
@@ -473,48 +473,48 @@ Allegato 1
 | ex 2932.2000 | **4-butirrolattone** (tetraidro-2-furano) | 96-48-0 |
 | ex 2909.4390 | **2-n-butossietanolo** | 111-76-2 |
 | ex 2909.4390 | **2-(2-n-butossietossi) etanolo**(etere monobutilico di dietilenglicole) | 112-34-5 |
-| ex 2909.4999 | 1-n-butossipropan-2-olo | 5131-66-8 |
-| ex 2909.4999 | 1-tert-butossipropan-2-olo | 57018-52-7 |
-| 2902.1190 | cicloesano | 110-82-7 |
+| ex 2909.4990 | 1-n-butossipropan-2-olo | 5131-66-8 |
 
 | N. di tariffa | Sostanze | N.-CAS |
 |---|---|---|
+| ex 2909.4990 | 1-tert-butossipropan-2-olo | 57018-52-7 |
+| 2902.1190 | cicloesano | 110-82-7 |
 | ex 2914.2200 | cicloesanone | 108-94-1 |
-| ex 2902.1999 | ciclopentano | 287-92-3 |
-| ex 2902.9099 + ex 3805.9000 | p-cimene | 99-87-6 |
+| ex 2902.1990 | ciclopentano | 287-92-3 |
+| ex 2902.9090 + ex 3805.9000 | p-cimene | 99-87-6 |
 | 2902.7090 | **cumene** (isopropilbenzene) | 98-82-8 |
 | 2903.1200 | **diclorometano**(dicloruro di metilene, cloruro di metilene) | 75-09-2 |
-| ex 2909.1999 | **1,2-dietossietano** (etere dietilico di etilenglicole) | 629-14-1 |
-| ex 2909.1999 | **1,2-dimetossietano** | 110-71-4 |
+| ex 2909.1990 | **1,2-dietossietano** (etere dietilico di etilenglicole) | 629-14-1 |
+| ex 2909.1990 | **1,2-dimetossietano** | 110-71-4 |
 | ex 2901.1099 | eptano | 142-82-5 |
 |  | **etanolo**, se si tratta di alcool impropri al consumo come bevande o generi voluttuari (art. 31 legge sull’alcool) | 64-17-5 |
-| ex 2932.9980 | **1,4-diossano** (diossido di dietilene) | 123-91-1 |
-| ex 2909.1999 | **di-n-propil etere** (dipropil etere) | 111-43-3 |
+| ex 2932.9900 | **1,4-diossano** (diossido di dietilene) | 123-91-1 |
+| ex 2909.1990 | **di-n-propil etere** (dipropil etere) | 111-43-3 |
 | ex 2901.1099 | esano | 110-54-3 |
 | ex 2905.1980 | esan-1-olo | 111-27-3 |
 | 2902.6090 | etilbenzene | 100-41-4 |
 | ex 2909. 4480 | **2-etossietanolo** (etere monoetilico di etilenglicole, glicole etilico) | 110-80-5 |
-| ex 2909.4999 | **1-etossipropan-2-olo** (etere 1‑etilico di alfa‑propilenglicole) | 1569-02-4 |
+| ex 2909.4990 | **1-etossipropan-2-olo** (etere 1‑etilico di alfa‑propilenglicole) | 1569-02-4 |
 | 2912.1100 | **formaldeide** (metanale) | 50-00-0 |
 | ex 2915.1300 | formiato di etile | 109-94-4 |
 | ex 2915.1300 | formiato di metile | 107-31-3 |
-| ex 2914.4090 | **4-idrossi-4-metilpentano-2-one** (diacetonalcol) | 123-42-2 |
-| ex 2902.1999 | **D-limonene** ((R)-p-menta-1,8-dien) | 5989-27-5 |
-| ex 2902.1999 + ex 3805.9000 | **DL-limonene** ((RS)‑p‑menta‑1,8‑dien, dipentene) | 138-86-3 |
-| ex 2902.1999 | **L-limonene** ((S)-p-menta-1,8-dien) D‑, DL‑ e L-limoneni derivati da oli essenziali terpenati (ad es. oli essenziali terpenati di arancio, dipentene) | 5989-54-8 |
+| ex 2914.4000 | **4-idrossi-4-metilpentano-2-one** (diacetonalcol) | 123-42-2 |
+| ex 2902.1990 | **D-limonene** ((R)-p-menta-1,8-dien) | 5989-27-5 |
+| ex 2902.1990+ ex 3805.9000 | **DL-limonene** ((RS)‑p‑menta‑1,8‑dien, dipentene) | 138-86-3 |
+| ex 2902.1990 | **L-limonene** ((S)-p-menta-1,8-dien) D‑, DL‑ e L-limoneni derivati da oli essenziali terpenati (ad es. oli essenziali terpenati di arancio, dipentene) | 5989-54-8 |
 | 2905.1190 | metanolo (alcole metilico) | 67-56-1 |
 | ex 2901.1099 | **2-metilbutano** (isopentano) | 78-78-4 |
-| ex 2902.1999 | metilcicloesano | 108-87-2 |
+| ex 2902.1990 | metilcicloesano | 108-87-2 |
 | ex 2901.1099 | **2-metilpentano** (isoesano) | 107-83-5 |
 | 2914.1300 | **4-metilpentan-2-one** (metilisobutilchetone) | 108-10-1 |
 | ex 2711.1390 + ex 2901.1019 | **2-metilpropano** (isobutano) | 75-28-5 |
 | ex 2905.1490 | **2-metilpropan-1-olo** (alcole isobutilico, isobutanolo) | 78-83-1 |
 | ex 2933.7900 | **1-metil-2-pirrolidone** (1-metil-2-pirrolidinona) | 872-50-4 |
 | ex 2909. 4480 | **2-metossietanolo** (glicole metilico, metilossitolo) | 109-86-4 |
-| ex 2909.4999 | **1-metossipropan-2-olo**(etere 1‑metilico di alfa-propilenglicole) | 107-98-2 |
+| ex 2909.4990 | **1-metossipropan-2-olo**(etere 1‑metilico di alfa-propilenglicole) | 107-98-2 |
 | 2909.1100 | ossido di dietile (etere, etere etilico, etere dietilico) | 60-29-7 |
-| ex 2909.1999 | **ossido di diisopropile** | 108-20-3 |
-| ex 2909.1999 | ossido di dimetile | 115-10-6 |
+| ex 2909.1990 | **ossido di diisopropile** | 108-20-3 |
+| ex 2909.1990 | ossido di dimetile | 115-10-6 |
 | ex 2901.1099 | pentano | 109-66-0 |
 | ex 2905.1980 | **pentan-1-olo** (alcole pentilico) | 71-41-0 |
 | ex 2905.1980 | **pentan-2-olo** (metilpropilcarbinolo) | 6032-29-7 |
@@ -526,7 +526,7 @@ Allegato 1
 | 2932.1100 | **tetraidrofurano** (ossolano) | 109-99-9 |
 | 2707.2090 + 2902.3090 | toluene | 108-88-3 |
 | 2903.2200 | tricloroetilene | 79-01-6 |
-| ex 2902.9099 | **trimetilbenzene** (1,2,3‑, 1,2,4‑ e 1,3,5‑trimetilbenzene) | 526-73-8 95-63-6 108-67-8 |
+| ex 2902.9090 | **trimetilbenzene** (1,2,3‑, 1,2,4‑ e 1,3,5‑trimetilbenzene) | 526-73-8 95-63-6 108-67-8 |
 | 2902.4290 | **m-xilene** | 108-38-3 |
 | 2902.4190 | o-xilene | 95-47-6 |
 | 2902.4390 | p-xilene | 106-42-3 |
@@ -535,9 +535,9 @@ Allegato 1
 
 | N. di tariffa[^73] | Gruppi di sostanze | N.-CAS |
 |---|---|---|
-| ex 2909.4999 | butossipropanolo (miscele di isomeri) | diversi |
+| ex 2909.4990 | butossipropanolo (miscele di isomeri) | diversi |
 | 2710.1291 | etere di petrolio nonché benzina e sue frazioni (principalmente miscele d’idrocarburi non aromatici) | diversi |
-| ex 2909.4999 | **etere (mono)metilico di dipropilenglicole**(DPM; isomeri individuali e miscele d’isomeri) | diversi |
+| ex 2909.4990 | **etere (mono)metilico di dipropilenglicole**(DPM; isomeri individuali e miscele d’isomeri) | diversi |
 | 2707.5090 | **miscele d’idrocarburi aromatici**(tra cui solvente nafta)* | diversi |
 | 2710.1299 | **oli leggeri e preparazioni*** | diversi |
 | ex 2905.1980 | **pentanolo** (miscele d’isomeri) | diversi |
@@ -582,30 +582,20 @@ Allegato 2
 | 3202. | Prodotti per concia organici sintetici; prodotti per concia inorganici; preparazioni per concia, anche contenenti prodotti per concia naturali; preparazioni enzimatiche per preconcia: |
 | 1000 | – prodotti per concia organici sintetici |
 | 9000 | – altri |
-| 3203. | Sostanze coloranti di origine vegetale o animale (compresi gli estratti per tinta ma esclusi i neri di origine animale), anche di costituzione chimica definita; preparazioni a base di sostanze coloranti di origine vegetale o animale previste nella nota 3 di questo capitolo: |
-| 0010 | – – prodotti delle liste contenuti nella parte 1b |
-| 0090 | – – altri |
+| 3203.0000 | Sostanze coloranti di origine vegetale o animale (compresi gli estratti per tinta ma esclusi i neri di origine animale), anche di costituzione chimica definita; preparazioni a base di sostanze coloranti di origine vegetale o animale previste nella nota 3 di questo capitolo |
 | 3204. | Sostanze coloranti organiche sintetiche, anche di costituzione chimica definita; preparazioni a base di sostanze coloranti organiche sintetiche previste nella nota 3 di questo capitolo; prodotti organici sintetici dei tipi utilizzati come «agenti fluorescenti di avvivaggio» o come «sostanze luminescenti», anche di costituzione chimica definita: |
 |  | – sostanze coloranti organiche sintetiche e preparazioni a base di tali <br> sostanze coloranti, previste nella nota 3 di questo capitolo: |
 | 1100 | – – coloranti in dispersione e preparazioni a base di tali coloranti |
-|  | – – coloranti acidi, anche metallizzati, e preparazioni a base di tali coloranti;<br> coloranti a mordente e preparazioni a base di tali coloranti: |
-| 1210 | – – – prodotti delle liste contenuti nella parte 1b |
-| 1290 | – – – altri |
-|  | – – coloranti basici e preparazioni a base di tali coloranti: |
-| 1310 | – – – prodotti delle liste contenuti nella parte 1b |
-| 1390 | – – – altri |
+| 1200 | – – coloranti acidi, anche metallizzati, e preparazioni a base di tali coloranti;<br> coloranti a mordente e preparazioni a base di tali coloranti |
+| 1300 | – – coloranti basici e preparazioni a base di tali coloranti |
 | 1400 | – – coloranti diretti e preparazioni a base di tali coloranti |
 | 1500 | – – coloranti al tino (compresi quelli utilizzabili in tale stato come coloranti<br> pigmentari) e preparazioni a base di tali coloranti |
 | 1600 | – – coloranti reattivi e preparazioni a base di tali coloranti |
 | 1700 | – – coloranti pigmentari e preparazioni a base di tali coloranti |
-| 1800 | [tab]– materie coloranti carotenoidi e preparazioni a base di tali materie |
-|  | – – altri, comprese le miscele di sostanze coloranti di almeno due delle voci da 3204.11 a 3204.19: |
-| 1910 | – – prodotti delle liste contenuti nella parte 1b |
-| 1990 | – – altri |
+| 1800 | [tab]– – materie coloranti carotenoidi e preparazioni a base di tali materie |
+| 1900 | – – altri, comprese le miscele di sostanze coloranti di almeno due <br> delle voci da 3204.11 a 3204.19 |
 | 2000 | – prodotti organici sintetici dei tipi utilizzati come «agenti fluorescenti di <br> avvivaggio» |
-|  | – altri: |
-| 9010 | – – prodotti delle liste contenuti nella parte 1b |
-| 9090 | – – altri |
+| 9000 | – altri |
 | 3205. 0000 | Lacche coloranti; preparazioni a base di lacche coloranti, previste nella nota 3 di questo capitolo |
 | 3206. | Altre sostanze coloranti; preparazioni previste nella nota 3 di questo capitolo, diverse da quelle delle voci 3203, 3204 o 3205; prodotti inorganici dei tipi utilizzati come «sostanze luminescenti», anche di costituzione chimica definita: |
 |  | – pigmenti e preparazioni a base di diossido di titanio: |
@@ -644,23 +634,17 @@ Allegato 2
 |  | – inchiostri da stampa: |
 | 1100 | – – neri |
 | 1900 | – – altri |
-|  | – altri: |
-| 9010 | – – cartucce d’inchiostro (con o senza testina di stampa integrata) da <br> inserire negli apparecchi di cui alle sottovoci 8443.31, 8443.32 o <br> 8443.39 e contenenti componenti meccanici o elettrici; inchiostro <br> solido in formati progettati per essere inseriti negli apparecchi di cui alle sottovoci 8443.31, 8443.32 o 8443.39 |
-| 9090 | – – altri |
-| 3301. | Oli essenziali (deterpenati o no) compresi quelli detti «concreti» o «assoluti»;<br>resinoidi; oleoresine d’estrazione; soluzioni concentrate di oli essenziali nei grassi, negli oli fissi, nelle cere o nei prodotti analoghi, ottenute per «enfleurage» o macerazione; sottoprodotti terpenici residuali della deterpenazione degli oli essenziali; acque distillate aromatiche e soluzioni acquose di oli essenziali: |
+| 9000 | – altri |
+| ex 3301. | Oli essenziali (deterpenati o no) compresi quelli detti «concreti» o «assoluti»;<br>resinoidi; oleoresine d’estrazione; soluzioni concentrate di oli essenziali nei grassi, negli oli fissi, nelle cere o nei prodotti analoghi, ottenute per «enfleurage» o macerazione; sottoprodotti terpenici residuali della deterpenazione degli oli essenziali; acque distillate aromatiche e soluzioni acquose di oli essenziali: |
 |  | – oli essenziali di agrumi |
 | 1200 | – – di arancio |
 | 1300 | – – di limone |
 | 1900 | – – altri |
-|  | – oli eterici essenziali diversi da quelli di agrumi: |
+|  | – oli essenziali diversi da quelli di agrumi: |
 | 2400 | – – di menta piperita (Mentha piperita) |
 | 2500 | – – di altra menta |
-|  | – – altri: |
-| 2910 | – – – oli di eucalipto e legno di sandalo |
-| 2930 | – – – oli di anice, oli di anice, di anice stellato (badiana), di assenzio, di balsamo di gurium, di bay (mircia), di cananga, di canfora, di cannella, di carvi, di citronella, di foglie di pino, di garofano, di geranio, di ginepro, di lavanda e lavandina,di legno di cabriuva, di legno di cedro, di legno di gaiaco, di le mongrass, di linaloe o legno di rosa (compreso il linaloe del Messico), di litsea cubeba, di palmarosa, di pasciuli, di petitgrain, di rosmarino, di ruta, di sassafrasso, di shiu, di spigo, di timo, di vetiver |
-| 2980 | – – – altri |
-|  | – – altri: |
-| 9090 | – – – altri |
+| 2900 | – – altri |
+| 9000 | [tab]– altri (diversi dalle soluzioni concentrate di oli essenziali) |
 | 3302. | Miscugli di sostanze odorifere e miscugli (comprese le soluzioni alcoliche) a base di una o più di tali sostanze, dei tipi utilizzati come materie prime per l’industria: altre preparazioni a base di sostanze odorifere, dei tipi utilizzati nell’industria delle bevande: |
 | 9000 | – altri |
 | 3303. 0000 | Profumi e acque da toeletta |
@@ -676,40 +660,32 @@ Allegato 2
 | 2000 | – preparazioni per l’ondulazione o la stiratura, permanenti |
 | 3000 | – lacche per capelli |
 | 9000 | – altre |
-| 3306. | Preparazioni per l’igiene della bocca o dei denti, comprese le polveri e creme per facilitare l’adesione delle dentiere; fili utilizzati per pulire gli spazi fra i denti, imballati per la vendita al minuto (fili dentari): |
+| 3306. | Preparazioni per l’igiene della bocca o dei denti, comprese le polveri e creme per facilitare l’adesione delle dentiere; fili utilizzati per pulire gli spazi fra i denti (fili interdentari), in imballaggi singoli per la vendita al minuto: |
 | 1000 | – dentifrici |
-| 2000 | – fili utilizzati per pulire gli spazi fra i denti (fili dentari) |
-|  | – altri: |
-| 9010 | – – prodotti per facilitare l’adesione delle dentiere |
-| 9090 | – altri |
+| 2000 | – fili utilizzati per pulire gli spazi fra i denti (fili interdentari) |
+| 9000 | – altri |
 | 3307. | Preparazioni prebarba, da barba o dopobarba, deodoranti per la persona, preparazioni per il bagno, prodotti depilatori, altri prodotti per profumeria o per toeletta preparati e altre preparazioni cosmetiche, non nominati né compresi altrove; deodoranti per locali, preparati, anche non profumati, aventi o no proprietà disinfettanti: |
 | 1000 | – preparazioni prebarba, da barba o dopobarba |
 | 2000 | – deodoranti per la persona o contro il sudore |
 | 3000 | – sali profumati e altre preparazioni per il bagno |
-|  | – preparazioni per profumeria o deodoranti per locali, ivi compresi<br> preparazioni odorifere per cerimonie religiose: |
+|  | [tab]– preparazioni per profumare o per deodorare i locali, comprese le preparazioni odorifere per cerimonie religiose: |
 | 4100 | – – «agarbatti» e altre preparazioni odorifere attive tramite combustione |
 | 4900 | – – altri |
-|  | – altri: |
-| 9010 | – – soluzioni liquide per lenti a contatto o per occhi artificiali |
-| 9090 | – altri |
-| ex 3401. | Saponi; prodotti e preparazioni organici tensioattivi da usare come sapone, in barre, pani, pezzi o forme ottenute a stampo, anche contenenti sapone; prodotti e preparazioni organici tensioattivi per la pulizia della pelle, sotto forma di liquido o di crema, condizionati per la vendita al minuto, anche contenenti sapone; carta, ovatte, feltri e stoffe non tessute, impregnati, spalmati o ricoperti di sapone o di detergenti: – saponi; prodotti e preparazioni organici tensioattivi, in barre, pani, pezzi o forme ottenute a stampo; carta, ovatte, feltri e stoffe non tessute,<br> impregnati, spalmati o ricoperti di sapone o di detergenti: |
-| 1100 | – – da toeletta (compresi quelli ad uso medicinale) – – altri: |
-| 1990 | – – – altri (oltre ai saponi ordinari) |
-| 3000 | – prodotti e preparazioni organici tensioattivi per la pulizia della pelle,sotto<br> forma di liquido o di crema, condizionati per la vendita al minuto,anche<br> contenenti sapone |
-| ex 3402. | Agenti organici di superficie (diversi dai saponi); preparazioni tensioattive, preparazioni per liscivie (comprese le preparazioni ausiliarie per lavare) e preparazioni per pulire, anche contenenti sapone, diverse da quelle della voce 3401; tranne i detersivi per tessili pronti all’uso delle voci di tariffa 3402.5000/9000. |
+| 9000 | – altri |
+| ex 3401. | Saponi; prodotti e preparazioni organici tensioattivi da usare come sapone, in barre, pani, pezzi o forme ottenute a stampo, anche contenenti sapone; prodotti e preparazioni organici tensioattivi per la pulizia della pelle, sotto forma di liquido o di crema, condizionati per la vendita al minuto, anche contenenti sapone; carta, ovatte, feltri e stoffe non tessute, impregnati, spalmati o ricoperti di sapone o di detergenti:[tab]– saponi; prodotti e preparazioni organici tensioattivi, in barre, pani, pezzi o forme ottenute a stampo, e carta, ovatte, feltri e stoffe non tessute, impregnati, spalmati o ricoperti di sapone o di detergenti: |
+| 1100 | [tab]– – da toeletta (compresi quelli ad uso medicinale) |
+| 1900 | [tab]– – altri (diversi dai saponi ordinari) |
+| 3000 | [tab]– prodotti e preparazioni organici tensioattivi per la pulizia della pelle, sotto forma di liquido o di crema, condizionati per la vendita al minuto, anche, contenenti sapone |
+| ex 3402. | Agenti organici di superficie (diversi dai saponi); preparazioni tensioattive, preparazioni per liscivie (comprese le preparazioni ausiliarie per lavare) e preparazioni per pulire, anche contenenti sapone, diverse da quelle della voce 3401; tranne i detersivi per tessili pronti all’uso delle voci di tariffa 3402.5000/9000: |
 |  | [tab]– agenti organici di superficie anionici, anche condizionati per la vendita al minuto: |
 | 3100 | [tab]– – acidi solfonici di alchilbenzeni lineari e loro sali |
 | 3900 | [tab]– – altri |
 |  | [tab]– altri agenti organici di superficie, anche condizionati per la vendita al minuto: |
-|  | [tab]– – cationici: |
-| 4110 | [tab]– – – prodotti delle liste contenute nella Parte 1 b |
-| 4190 | [tab]– – – altri |
-|  | [tab]– – non ionici: |
-| 4210 | [tab]– – – prodotti delle liste contenute nella Parte 1 b |
-| 4290 | [tab]– – – altri |
+| 4100 | [tab]– – cationici |
+| 4200 | [tab]– – non ionici |
 | 4900 | [tab]– – altri |
 | 5000 | [tab]– preparazioni condizionate per la vendita al minuto |
-| 9000 | [tab]– andere |
+| 9000 | [tab]– altri |
 | 3403. | Preparazioni lubrificanti (compresi gli oli da taglio, le preparazioni per<br>eliminare il grippaggio dei dadi, le preparazioni antiruggine o anti-<br>corrosione e le preparazioni per la sformatura, a base di lubrificanti) e<br>preparazioni dei tipi utilizzati per l’ensimaggio delle materie tessili, per oliare o ingrassare il cuoio, le pelli o altre materie, escluse quelle contenenti come costituenti di base 70 % o più, in peso, di oli di petrolio o di minerali bituminosi: |
 |  | – contenenti oli di petrolio o di minerali bituminosi: |
 | 1100 | – – preparazioni per il trattamento delle materie tessili, del cuoio, delle pelli. o di altre materie |
@@ -726,9 +702,7 @@ Allegato 2
 | 3506. | Colle e altri adesivi preparati, non nominati né compresi altrove; prodotti di ogni specie da usare come colle o adesivi, condizionati per la vendita al<br>minuto come colle o adesivi, di peso netto non eccedente 1 kg: |
 | 1000 | – prodotti di ogni specie da usare come colle o adesivi, condizionati per la <br> vendita al minuto come colle o adesivi, di peso netto non eccedente 1 kg |
 |  | – altri: |
-|  | – – adesivi a base di polimeri delle voci da 3901 a 3913 o di gomma: |
-| 9130 | – – – pellicole adesive trasparenti e adesivi liquidi trasparenti vulcanizza-<br> bili del tipo usato unicamente o principalmente per la fabbricazione di dispositivi di visualizzazione a schermo piatto o pannelli con <br> schermi tattili |
-| 9180 | – – – altri |
+| 9100 | – – adesivi a base di polimeri delle voci da 3901 a 3913 o di gomma |
 |  | – – altri: |
 | 9910 | – – – per l’alimentazione di animali |
 | 9990 | – – – altri |
@@ -742,23 +716,16 @@ Allegato 2
 |  | – merci indicate nella nota di sottovoci 1 di questo capitolo: |
 | 5200 | – – DDT (ISO) (clofenotano (DCI)), in confezioni con contenuto in peso <br> netto non eccedente 300 g |
 | 5900 | – – altri |
-| 6100 | – merci indicate nella nota di sottovoci 2 di questo capitolo: |
-| 6200 | – – in confezioni con contenuto in peso netto non eccedente 300 g |
-| 6900 | – – in confezioni con contenuto in peso netto superiore a 300 g ma non <br> eccedente 7,5 kg |
-|  | – – altri |
+|  | – merci indicate nella nota di sottovoci 2 di questo capitolo: |
+| 6100 | – – in confezioni con contenuto in peso netto non eccedente 300 g |
+| 6200 | – – in confezioni con contenuto in peso netto superiore a 300 g ma non <br> eccedente 7,5 kg |
+| 6900 | – – altri |
 |  | – altri: |
-| 9120 | – – insetticidi: |
-| 9180 | – – – a base di zolfo o di prodotti cuprici |
-|  | – – – altri |
-| 9220 | – – fungicidi: |
-| 9280 | – – – a base di zolfo o di prodotti cuprici |
-|  | – – – altri |
-| 9320 | – – diserbanti, inibitori di germinazione e regolatori di crescita per piante: |
-| 9380 | – – – a base di zolfo o di prodotti cuprici |
-|  | – – – altri |
-| 9410 | – – disinfettanti: |
-| 9480 | – – – prodotti delle liste contenute nella parte 1b |
-| 9900 | – – – altri |
+| 9100 | – – insetticidi |
+| 9200 | – – fungicidi |
+| 9300 | – – diserbanti, inibitori di germinazione e regolatori di crescita per piante |
+| 9400 | – – disinfettanti |
+| 9900 | – – altri |
 | 3809. | Agenti di apprettatura o di finitura, acceleratori di tintura o di fissaggio di materie coloranti e altri prodotti e preparazioni (p. es., bozzime preparate e preparazioni per la mordenzatura), dei tipi utilizzati nelle industrie tessili, della carta, del cuoio o in industrie simili, non nominati né compresi altrove: |
 |  | – a base di sostanze amilacee: |
 | 1010 | – – per l’alimentazione di animali |
@@ -802,10 +769,6 @@ Allegato 2
 |  | – altri: |
 | 9100 | – – miscele e preparazioni costituite principalmente da (5-etil-2-metil-2-ossido-1,3,2-diossafosfinan-5-il)metil metil metilfosfonato e bis[(5-etil-2-metil-2-ossido-1,3,2-diossafosfinan-5-il)metil] metilfosfonato |
 | 9200 | [tab]– – esteri di poliglicolo di acido metilfosfonico |
-|  | – – altri: |
-|  | – – – preparazioni per usi farmaceutici, preparazioni per le industrie <br> alimentari: |
-| 9911 | – – – – prodotti delle liste contenuti nella parte 1b |
-| 9919 | – – – – altri |
 |  | – – – altri: |
 | 9991 | – – – – per l’alimentazione di animali |
 | 9999 | – – – – altri |
@@ -854,16 +817,12 @@ Allegato 2
 | 2000 | – polietilene di densità uguale o superiore a 0,94 |
 | 3000 | – copolimeri di etilene e di acetato di vinile |
 | 4000 | – copolimeri etilene-alfa-olefine, di densità inferiore a 0,94 |
-|  | – altri: |
-| 9010 | – – prodotti delle liste contenuti nella parte 1b |
-| 9080 | – – altri |
+| 9000 | – altri |
 | 3902. | Polimeri di propilene o di altre olefine, in forme primarie: |
 | 1000 | – polipropilene |
 | 2000 | – poliisobutilene |
 | 3000 | – copolimeri di propilene |
-|  | – altri: |
-| 9010 | – – prodotti delle liste contenuti nella parte 1b |
-| 9090 | – – altri |
+| 9000 | – altri |
 | 3903. | Polimeri di stirene, in forme primarie: |
 |  | – polistirene (polistirolo): |
 | 1100 | – – espansibile |
@@ -893,83 +852,54 @@ Allegato 2
 | 3000 | – poli(vinilalcool), anche contenente gruppi di acetato non idrolizzato |
 |  | – altri: |
 | 9100 | – – copolimeri |
-|  | – – altri: |
-| 9910 | – – – prodotti delle liste contenuti nella parte 1b |
-| 9990 | – – – altri |
+| 9900 | – – altri |
 | 3906. | Polimeri acrilici in forme primarie: |
 | 1000 | – poli(metilmetacrilato) |
-|  | – altri: |
-| 9010 | – – prodotti delle liste contenuti nella parte 1b |
-| 9090 | – – altri |
+| 9000 | – altri |
 | 3907. | Poliacetali, altri polieteri e resine epossidiche, in forme primarie; policarbonati, resine alchidiche, poliesteri allilici e altri poliesteri, in forme primarie: |
-|  | [tab]– poliacetali: |
-| 1010 | [tab]– – prodotti delle liste contenuti nella parte 1b |
-| 1090 | [tab]– – altri |
+| 1000 | [tab]– poliacetali |
 |  | [tab]– altri polieteri: |
 | 2100 | [tab]– – metilfosfonato di bis(poliossietilene) |
-|  | [tab]– – altri: |
-| 2910 | [tab]– – – prodotti delle liste contenute nella parte 1b |
-| 2990 | [tab]– – – altri |
-|  | – resine epossidiche: |
-| 3010 | – – prodotti delle liste contenuti nella parte 1b |
-| 3090 | – – altri |
+| 2900 | [tab]– – altri |
+| 3000 | – resine epossidiche |
 | 4000 | – policarbonati |
 | 5000 | – resine alchidiche |
+|  | [tab]– poli(etilenetereftalato): |
 | 6100 | – – con un indice di viscosità di 78 ml/g o più |
 | 6900 | – – altri |
 | 7000 | – poli(acido lattico) |
 |  | – altri poliesteri: |
 | 9100 | – – non saturi |
-|  | – – altri: |
-| 9910 | – – – prodotti delle liste contenuti nella parte 1b |
-| 9920 | – – – copolimeri termoplastici a base di poliestere aro-<br> matico a cristalli liquidi |
-| 9970 | – – – altri |
+| 9900 | – – altri |
 | 3908. | Poliammidi in forme primarie: |
-| 1000 | – poliammidi -6, -11, -12, -6,6, -6,9, -6,10 o -6, 12: |
-| 9000 | – – altri |
+| 1000 | – poliammidi -6, -11, -12, -6,6, -6,9, -6,10 o -6,12 |
+| 9000 | – altri |
 | 3909. | Resine amminiche, resine fenoliche e poliuretani, in forme primarie: |
-|  | – resine ureiche; resine di tiourato: |
-| 1010 | – prodotti delle liste contenuti nella parte 1b |
-| 1090 | – altri |
+| 1000 | – resine ureiche; resine di tiourato |
 | 2000 | – resine melamminiche |
-|  | – – poli(isocianato di metilenfenile) (MDI greggio, MDI polimerico) |
-| 3100 | – – altri |
-| 3900 | – resine fenoliche: |
-| 4010 | – – prodotti delle liste contenuti nella parte 1b |
-| 4090 | – – altri |
+|  | – altre resine amminiche: |
+| 3100 | – – poli(isocianato di metilenfenile) (MDI greggio, MDI polimerico) |
+| 3900 | – – altri |
+| 4000 | – resine fenoliche |
 | 5000 | – poliuretani |
-| 3910. 0000 | Siliconi in forme primarie: |
+| 3910. 0000 | Siliconi in forme primarie |
 | 3911. | Resine di petrolio, resine di cumarone-indene, politerpeni, polisolfuri, polisolfoni e altri prodotti nominati nella nota 3 di questo capitolo, non nominati né compresi altrove, in forme primarie: |
-|  | – resine di petrolio, resine cumaroniche, resine indeniche, resine di <br> cumarone-indene e politerpeni: |
-| 1010 | – – dispersi o disciolti in veicoli non acquosi |
-| 1090 | – – altri |
+| 1000 | – resine di petrolio, resine cumaroniche, resine indeniche, resine di <br> cumarone-indene e politerpeni |
 | 2000 | [tab]– poli(1,3-fenilene metilfosfonato) |
-|  | – altri: |
-| 9010 | – – prodotti delle liste contenuti nella parte 1b |
-| 9090 | – altri |
+| 9000 | – altri |
 | 3912. | Cellulosa e suoi derivati chimici, non nominati né compresi altrove, in forme primarie: |
 |  | – acetati di cellulosa: |
 | 1100 | – – non plastificati |
 | 1200 | – – plastificati |
 | 2000 | – nitrati di cellulosa (compresi i collodi) |
 |  | – eteri di cellulosa: |
-|  | – – carbossimetilcellulosa e suoi sali: |
-| 3110 | – – – prodotti delle liste contenuti nella parte 1b |
-| 3190 | – – – altri |
-|  | – – altri: |
-| 3910 | – – – prodotti delle liste contenuti nella parte 1b |
-| 3990 | – – – altri |
-|  | – altri: |
-| 9010 | – – prodotti delle liste contenuti nella parte 1b |
-| 9090 | – – altri |
+| 3100 | – – carbossimetilcellulosa e suoi sali |
+| 3900 | – – altri |
+| 9000 | – altri |
 | 3913. | Polimeri naturali (p. es., acido alginico) e polimeri naturali modificati<br>(p. es., proteine indurite, derivati chimici della gomma naturale), non nominati né compresi altrove, in forme primarie: |
 | 1000 | – acido alginico, suoi sali e suoi esteri |
-|  | – altri: |
-| 9010 | – – prodotti delle liste contenuti nella parte 1b |
-| 9090 | – – altri |
-| 3914. | Scambiatori di ioni a base di polimeri delle voci da 3901 a 3913, in forme primarie: |
-| 0010 | – prodotti delle liste contenuti nella parte 1b |
-| 0090 | – altri |
+| 9000 | – altri |
+| 3914.0000 | Scambiatori di ioni a base di polimeri delle voci da 3901 a 3913, in forme primarie |
 
 Allegato 3
 
