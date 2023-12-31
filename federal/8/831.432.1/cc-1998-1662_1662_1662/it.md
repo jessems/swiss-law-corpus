@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662"
 title: "Ordinanza del 22 giugno 1998 sul «Fondo di garanzia LPP» (OFG)"
 short: "OFG"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20120101/it/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20120101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sul «Fondo di garanzia LPP»
 
 (OFG)
 
-del 22 giugno 1998 (Stato 1° gennaio 2012)
+del 22 giugno 1998 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 56 capoversi 3 e 4, 59 capoverso 2 e 97 capoverso 1 della legge federale del 25 giugno 1982[^1] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP),
+visti gli articoli 56 capoversi 3 e 4, 59 capoversi 2 e 3, 59*a* e 97 capoverso 1 della legge federale del 25 giugno 1982[^1] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP),[^2]
 
 ordina:
 
@@ -38,7 +38,7 @@ ordina:
 
 <sup>2</sup> Adempie i compiti conformemente all’articolo 56 LPP.
 
-###### Art. 3[^2] Vigilanza
+###### Art. 3[^3] Vigilanza
 
 La fondazione è sottoposta alla vigilanza della Commissione di alta vigilanza.
 
@@ -56,35 +56,35 @@ Il Consiglio di fondazione è l’organo superiore della fondazione. Si compone 
 
 <sup>1</sup> Un organo di direzione incaricato dal Consiglio di fondazione amministra il fondo di garanzia. Adotta tutti i provvedimenti necessari per adempiere il suo mandato. Rappresenta il fondo di garanzia nelle relazioni con terzi.
 
-<sup>2</sup> I rapporti tra il Consiglio di fondazione e l’organo di direzione sono disciplinati da un contratto. Quest’ultimo è sottoposto all’approvazione della Commissione di alta vigilanza.[^3]
+<sup>2</sup> I rapporti tra il Consiglio di fondazione e l’organo di direzione sono disciplinati da un contratto. Quest’ultimo è sottoposto all’approvazione della Commissione di alta vigilanza.[^4]
 
-<sup>3</sup> L’organo di direzione comunica la propria organizzazione alle autorità di vigilanza, all’istituto collettore e agli istituti di previdenza sottoposti alla legge del 17 dicembre 1993[^4] sul libero passaggio (LFLP) come pure la procedura da seguire per riscuotere i contributi e per far valere le domande di prestazioni.
+<sup>3</sup> L’organo di direzione comunica la propria organizzazione alle autorità di vigilanza, all’istituto collettore e agli istituti di previdenza sottoposti alla legge del 17 dicembre 1993[^5] sul libero passaggio (LFLP) come pure la procedura da seguire per riscuotere i contributi e per far valere le domande di prestazioni.
 
-###### Art. 7[^5] Ufficio di revisione e perito in materia di previdenza professionale
+###### Art. 7[^6] Ufficio di revisione e perito in materia di previdenza professionale
 
 <sup>1</sup> L’ufficio di revisione del fondo di garanzia esamina annualmente la gestione, la contabilità e l’investimento del patrimonio del fondo di garanzia.
 
 <sup>2</sup> Qualora il fondo di garanzia si assuma rischi attuariali, il perito in materia di previdenza professionale verifica periodicamente se il fondo di garanzia offre garanzia di poter adempiere i propri impegni.
 
-###### Art. 8[^6] Rapporto
+###### Art. 8[^7] Rapporto
 
 Il Consiglio di fondazione trasmette il rapporto dell’ufficio di revisione alla Commissione di alta vigilanza e al perito in materia di previdenza professionale.
 
 ###### Art. 9 Elenco degli istituti di previdenza
 
-<sup>1</sup> L’organo di direzione del fondo di garanzia tiene un elenco degli istituti di previdenza assoggettati alla LFLP[^7].
+<sup>1</sup> L’organo di direzione del fondo di garanzia tiene un elenco degli istituti di previdenza assoggettati alla LFLP[^8].
 
 <sup>2</sup> L’elenco contiene nome e indirizzo degli istituti di previdenza assoggettati alla LFLP e indica se un istituto di previdenza è registrato.
 
-<sup>3</sup> Le autorità di vigilanza e la Commissione di alta vigilanza hanno accesso all’elenco.[^8]
+<sup>3</sup> Le autorità di vigilanza e la Commissione di alta vigilanza hanno accesso all’elenco.[^9]
 
 ###### Art. 10 Obbligo di notifica delle autorità di vigilanza
 
-Le autorità di vigilanza notificano entro tre mesi alla direzione del fondo di garanzia i cambiamenti degli istituti di previdenza, assoggettati alla LFLP[^9], in particolare le nuove istituzioni, le fusioni, le soppressioni e i cambiamenti di nome.
+Le autorità di vigilanza notificano entro tre mesi alla direzione del fondo di garanzia i cambiamenti degli istituti di previdenza, assoggettati alla LFLP[^10], in particolare le nuove istituzioni, le fusioni, le soppressioni e i cambiamenti di nome.
 
 ###### Art. 11 Obbligo di notifica degli istituti di previdenza non sottoposti a vigilanza
 
-Gli istituti di previdenza assoggettati alla LFLP[^10] ma non sottoposti a vigilanza notificano entro tre mesi alla direzione del fondo di garanzia i cambiamenti che li riguardano, in particolare le nuove istituzioni, le fusioni, le soppressioni e i cambiamenti di nome.
+Gli istituti di previdenza assoggettati alla LFLP[^11] ma non sottoposti a vigilanza notificano entro tre mesi alla direzione del fondo di garanzia i cambiamenti che li riguardano, in particolare le nuove istituzioni, le fusioni, le soppressioni e i cambiamenti di nome.
 
 # Capitolo 2: Finanziamento
 
@@ -92,15 +92,15 @@ Gli istituti di previdenza assoggettati alla LFLP[^10] ma non sottoposti a vigil
 
 Il fondo di garanzia è finanziato mediante i contributi annui degli istituti di previdenza assoggettati alla LFLP e mediante il reddito del suo patrimonio.
 
-###### Art. 12a[^11] Finanziamento dell’Ufficio centrale del 2° pilastro
+###### Art. 12a[^12] Finanziamento dell’Ufficio centrale del 2° pilastro
 
-<sup>1</sup> Il fondo di garanzia finanzia l’Ufficio centrale del 2° pilastro (art. 56 cpv. 1 lett. f LPP) mediante gli averi depositati su conti o polizze di libero passaggio secondo l’articolo 10 dell’ordinanza del 3 ottobre 1994[^12] sul libero passaggio e trasferiti nel fondo di garanzia secondo l’articolo 41 capoversi 3 e 4 LPP.
+<sup>1</sup> Il fondo di garanzia finanzia l’Ufficio centrale del 2° pilastro (art. 56 cpv. 1 lett. f LPP) mediante gli averi depositati su conti o polizze di libero passaggio secondo l’articolo 10 dell’ordinanza del 3 ottobre 1994[^13] sul libero passaggio e trasferiti nel fondo di garanzia secondo l’articolo 41 capoversi 3 e 4 LPP.
 
 <sup>2</sup> Se questi averi non sono sufficienti, il finanziamento avviene secondo l’articolo 12.
 
 ###### Art. 13 Investimento del patrimonio e contabilità
 
-Il patrimonio del fondo di garanzia è investito conformemente agli articoli 49 e seguenti dell’ordinanza del 18 aprile 1984[^13] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (OPP2). Gli articoli 47 e 48 OPP2 sono applicabili alla contabilità e al rendiconto.
+Il patrimonio del fondo di garanzia è investito conformemente agli articoli 49 e seguenti dell’ordinanza del 18 aprile 1984[^14] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (OPP2). Gli articoli 47 e 48 OPP2 sono applicabili alla contabilità e al rendiconto.
 
 ###### Art. 14 Sistema di contribuzione
 
@@ -110,9 +110,9 @@ Sono finanziati mediante contributi degli istituti di previdenza registrati:
 
 - a. le sovvenzioni per struttura d’età sfavorevole (art. 56 cpv. 1 lett. a LPP);
 - b. gli indennizzi all’istituto collettore per il controllo della riaffiliazione a un istituto di previdenza (art. 56 cpv. 1 lett. d LPP);
-- c. gli indennizzi alle casse di compensazione AVS (art. 56 cpv. 1 lett. h LPP).[^14]
+- c. gli indennizzi alle casse di compensazione AVS (art. 56 cpv. 1 lett. h LPP).[^15]
 
-<sup>1bis</sup> Le altre prestazioni (art. 56 cpv. 1 lett. b, c, e, f e g LPP) sono finanziate mediante contributi di tutti gli istituti di previdenza assoggettati alla LFLP[^15].[^16]
+<sup>1bis</sup> Le altre prestazioni (art. 56 cpv. 1 lett. b, c, d, e, f, g e i LPP) sono finanziate mediante contributi di tutti gli istituti di previdenza assoggettati alla LFLP.[^16]
 
 <sup>2</sup> Le basi di calcolo dei contributi sono fissati per l’anno civile per il quale i contributi sono dovuti.
 
@@ -267,31 +267,31 @@ Sono abrogati:
 La presente ordinanza entra in vigore il 1° luglio 1998.
 
 [^1]: RS 831.40
-[^2]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^3]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^4]: RS 831.42
-[^5]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^6]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^7]: RS 831.42
-[^8]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^9]: RS 831.42
+[^2]: Nuovo testo giusta l’all. n. 4 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^3]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^4]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^5]: RS 831.42
+[^6]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^7]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^8]: RS 831.42
+[^9]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
 [^10]: RS 831.42
-[^11]: Introdotto dal n. 2 dell’all. all’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
-[^12]: RS 831.425
-[^13]: RS 831.441.1
-[^14]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^15]: RS 831.42
-[^16]: Introdotto dal n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^17]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^18]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^11]: RS 831.42
+[^12]: Introdotto dall’all. n. 2 dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
+[^13]: RS 831.425
+[^14]: RS 831.441.1
+[^15]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^16]: Introdotto dall’all. n. 1 dell’O del 10 e 22 giu. 2011 (RU 2011 3435). Nuovo testo giusta l’all. n. 4 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^17]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^18]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
 [^19]: RS 831.42
 [^20]: RS 831.42
-[^21]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^22]: Introdotto dal n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^23]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^24]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^25]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^26]: Nuovo testo giusta il n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^21]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^22]: Introdotto dall’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^23]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^24]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^25]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^26]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
 [^27]: RS 831.42
 [^28]: Introdotto dal n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
 [^29]: Introdotto dal n. II dell’O del 19 apr. 1999 (RU 1999 1773).

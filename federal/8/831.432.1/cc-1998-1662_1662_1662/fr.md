@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662"
 title: "Ordonnance du 22 juin 1998 sur le «fonds de garantie LPP» (OFG)"
 short: "OFG"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20120101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le «fonds de garantie LPP»
 
 (OFG)
 
-du 22 juin 1998 (État le 1<sup>er</sup> janvier 2012)
+du 22 juin 1998 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
-vu les art. 56, al. 3 et 4, 59, al. 2, et 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^1],
+vu les art. 56, al. 3 et 4, 59, al. 2 et 3, 59*a* et 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^1],[^2]
 
 arrête:
 
@@ -40,7 +40,7 @@ arrête:
 
 ###### Art. 3 Surveillance
 
-La fondation est soumise à la surveillance de la Commission de haute surveillance.[^2]
+La fondation est soumise à la surveillance de la Commission de haute surveillance.[^3]
 
 ###### Art. 4 Conseil de fondation
 
@@ -56,63 +56,63 @@ Le conseil de fondation est l’organe supérieur de la fondation. Il se compose
 
 <sup>1</sup> Un organe de direction mandaté par le conseil de fondation administre le fonds de garantie. La direction prend toutes mesures utiles pour exécuter le mandat qui lui est confié. Elle représente le fonds de garantie dans ses relations avec les tiers.
 
-<sup>2</sup> Les rapports entre le conseil de fondation et la direction font l’objet d’un contrat. Celui-ci est soumis à l’approbation de la Commission de haute surveillance.[^3]
+<sup>2</sup> Les rapports entre le conseil de fondation et la direction font l’objet d’un contrat. Celui-ci est soumis à l’approbation de la Commission de haute surveillance.[^4]
 
-<sup>3</sup> La direction communique son organisation aux autorités de surveillance, à l’institution supplétive et aux institutions de prévoyance soumises à la loi du 17 décembre 1993 sur le libre passage (LFLP)[^4] ainsi que la procédure à suivre pour percevoir les cotisations et prétendre des prestations.
+<sup>3</sup> La direction communique son organisation aux autorités de surveillance, à l’institution supplétive et aux institutions de prévoyance soumises à la loi du 17 décembre 1993 sur le libre passage (LFLP)[^5] ainsi que la procédure à suivre pour percevoir les cotisations et prétendre des prestations.
 
-###### Art. 7[^5] Organe de révision et expert en matière de prévoyance professionnelle
+###### Art. 7[^6] Organe de révision et expert en matière de prévoyance professionnelle
 
 <sup>1</sup> L’organe de révision du fonds de garantie contrôle chaque année la gestion, les comptes et les placements de la fortune du fonds.
 
 <sup>2</sup> Lorsque le fonds de garantie assume lui-même des risques de nature actuarielle, l’expert en matière de prévoyance professionnelle examine périodiquement si le fonds offre la garantie de remplir ses engagements.
 
-###### Art. 8[^6] Rapport
+###### Art. 8[^7] Rapport
 
 Le conseil de fondation remet le rapport de l’organe de révision à la Commission de haute surveillance et à l’expert en matière de prévoyance professionnelle.
 
 ###### Art. 9 Liste des institutions de prévoyance
 
-<sup>1</sup> La direction du fonds de garantie tient une liste des institutions de prévoyance soumises à la LFLP[^7].
+<sup>1</sup> La direction du fonds de garantie tient une liste des institutions de prévoyance soumises à la LFLP[^8].
 
 <sup>2</sup> La liste contient le nom et l’adresse des institutions de prévoyance soumises à la LFLP et indique si une institution de prévoyance est enregistrée.
 
-<sup>3</sup> Les autorités de surveillance et la Commission de haute surveillance ont accès à cette liste.[^8]
+<sup>3</sup> Les autorités de surveillance et la Commission de haute surveillance ont accès à cette liste.[^9]
 
 ###### Art. 10 Devoir d’information des autorités de surveillance
 
-Les autorités de surveillance annoncent dans les trois mois à la direction du fonds de garantie les mutations dont ont fait l’objet des institutions de prévoyance soumises à la LFLP[^9]. En particulier, elles lui communiquent les créations d’institutions, les fusions, les dissolutions ou les changements de nom.
+Les autorités de surveillance annoncent dans les trois mois à la direction du fonds de garantie les mutations dont ont fait l’objet des institutions de prévoyance soumises à la LFLP[^10]. En particulier, elles lui communiquent les créations d’institutions, les fusions, les dissolutions ou les changements de nom.
 
 ###### Art. 11 Devoir d’information des institutions de prévoyance non soumises à contrôle
 
-Les institutions de prévoyance soumises à la LFLP[^10] mais non soumises à contrôle annoncent dans les trente jours à la direction du fonds de garantie les mutations les concernant. En particulier, elles lui communiquent les créations d’institutions, les fusions, les dissolutions ou les changements de nom.
+Les institutions de prévoyance soumises à la LFLP[^11] mais non soumises à contrôle annoncent dans les trente jours à la direction du fonds de garantie les mutations les concernant. En particulier, elles lui communiquent les créations d’institutions, les fusions, les dissolutions ou les changements de nom.
 
 # Chapitre 2 Financement
 
 ###### Art. 12 Financement du fonds de garantie
 
-Le fonds de garantie est financé par les cotisations annuelles des institutions de prévoyance soumises à la LFLP[^11] et par le rendement de sa fortune.
+Le fonds de garantie est financé par les cotisations annuelles des institutions de prévoyance soumises à la LFLP[^12] et par le rendement de sa fortune.
 
-###### Art. 12a[^12] Financement de la Centrale du 2<sup>e</sup> pilier
+###### Art. 12a[^13] Financement de la Centrale du 2<sup>e</sup> pilier
 
-<sup>1</sup> Le fonds de garantie finance la Centrale du 2<sup>e</sup> pilier (art. 56, al. 1, let. f, LPP) au moyen des avoirs déposés sur des comptes ou des polices de libre passage au sens de l’art. 10 de l’ordonnance du 3 octobre 1994 sur le libre passage[^13] et qui ont été transférés au fonds de garantie conformément à l’art. 41, al. 3 et 4, LPP.
+<sup>1</sup> Le fonds de garantie finance la Centrale du 2<sup>e</sup> pilier (art. 56, al. 1, let. f, LPP) au moyen des avoirs déposés sur des comptes ou des polices de libre passage au sens de l’art. 10 de l’ordonnance du 3 octobre 1994 sur le libre passage[^14] et qui ont été transférés au fonds de garantie conformément à l’art. 41, al. 3 et 4, LPP.
 
 <sup>2</sup> Si ces avoirs ne suffisent pas, le financement s’effectue selon l’art. 12.
 
 ###### Art. 13 Placement de la fortune et comptabilité
 
-La fortune du fonds de garantie est placée conformément aux art. 49 et suivants de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)[^14]. Les art. 47 et 48 OPP 2 sont applicables en matière de comptabilité et d’établissement des comptes.
+La fortune du fonds de garantie est placée conformément aux art. 49 et suivants de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)[^15]. Les art. 47 et 48 OPP 2 sont applicables en matière de comptabilité et d’établissement des comptes.
 
 ###### Art. 14 Système de cotisations
 
 <sup>1</sup>
 
-Sont financés par les cotisations des institutions de prévoyance enregistrées:[^15]
+Sont financés par les cotisations des institutions de prévoyance enregistrées:[^16]
 
 - a. les subsides pour structure d’âge défavorable (art. 56, al. 1, let. a, LPP);
 - b. les indemnités versées à l’institution supplétive pour le contrôle de la réaffiliation à une institution de prévoyance (art. 56, al. 1, let. d, LPP);
 - c. les indemnités versées aux caisses de compensation AVS (art. 56, al. 1, let. h, LPP).
 
-<sup>1bis</sup> Les autres prestations (art. 56, al. 1, let. b, c, e, f et g, LPP) sont financées par les cotisations de l’ensemble des institutions de prévoyance soumises à la LFLP[^16].[^17]
+<sup>1bis</sup> Les autres prestations (art. 56, al. 1, let. b, c, d, e, f, g et i, LPP) sont financées par les cotisations de l’ensemble des institutions de prévoyance soumises à la LFLP.[^17]
 
 <sup>2</sup> Les bases de calcul des cotisations sont fixées pour l’année civile pour laquelle celles-ci sont effectivement dues.
 
@@ -167,7 +167,7 @@ L’organe de direction du fonds de garantie peut demander aux institutions de p
 
 <sup>2</sup> Le conseil de fondation communique jusqu’au 31 octobre aux institutions de prévoyance les taux applicables pour l’année civile suivante.
 
-###### Art. 19 Echéance des cotisations
+###### Art. 19 Échéance des cotisations
 
 <sup>1</sup> Les cotisations de l’année civile arrivent à échéance le 30 juin de l’année suivante. Elles sont débitées à cette date ou payables jusqu’à cette échéance.
 
@@ -267,34 +267,34 @@ Sont abrogés:
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1998.
 
 [^1]: RS 831.40
-[^2]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^3]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^4]: RS 831.42
-[^5]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^6]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^7]: RS 831.42
-[^8]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^9]: RS 831.42
+[^2]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 750).
+[^3]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^4]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^5]: RS 831.42
+[^6]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^7]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^8]: RS 831.42
+[^9]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
 [^10]: RS 831.42
 [^11]: RS 831.42
-[^12]: Introduit par le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4279, 4653).
-[^13]: RS 831.425
-[^14]: RS 831.441.1
-[^15]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^16]: RS 831.42
-[^17]: Introduit par le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^18]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^19]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^12]: RS 831.42
+[^13]: Introduit par l’annexe ch. 2 de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4279, 4653).
+[^14]: RS 831.425
+[^15]: RS 831.441.1
+[^16]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^17]: Introduit par l’annexe ch. 1 de l’O des 10 et 22 juin 2011 (RO 2011 3435). Nouvelle teneur selon l’annexe ch. 4 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 750).
+[^18]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^19]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
 [^20]: RS 831.42
 [^21]: RS 831.42
-[^22]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^23]: Introduit par le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^24]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^25]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^26]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
-[^27]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^22]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^23]: Introduit par l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^24]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^25]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^26]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^27]: Nouvelle teneur selon l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
 [^28]: RS 831.42
-[^29]: Introduit par le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^29]: Introduit par l’annexe ch. 1 de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
 [^30]: Introduit par le ch. II de l’O du 19 avril 1999 (RO 1999 1773).
 [^31]: [RO 1985 12]
 [^32]: [RO 1986 867; 1989 1900; 1996 2243 ch. I 2.12, 3451]
