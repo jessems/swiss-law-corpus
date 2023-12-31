@@ -4,8 +4,8 @@ sr: "412.101.220.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/614"
 title: "Ordinanza della SEFRI del 18 ottobre 2016 sulla formazione professionale di base Gestrice della cura di tessili / Gestore della cura di tessili con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2016-614-20200101-it-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-614-20240101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Gestrice della cura di tessili / Gestore della cura di tessili <br>con attestato federale di capacità (AFC)
 
-del 18 ottobre 2016 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 18 ottobre 2016 (Stato 1° gennaio 2024)
 
 | 80607 | Gestrice della cura di tessili AFC / Gestore della cura di tessili AFC Fachfrau Textilpflege EFZ / Fachmann Textilpflege EFZ Gestionnaire en entretien des textiles CFC |
 |---|---|
@@ -98,19 +98,19 @@ Lo sviluppo delle competenze operative nei campi di competenze operative a ed e 
 - a. le competenze operative b.2 e c.3 sono obbligatorie per l’orientamento Lavanderia a secco e ad acqua;
 - b. la competenza operativa c.2 è obbligatoria per l’orientamento Lavanderia artigianale/industriale.
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+# Sezione 3:[^5] Sicurezza sul lavoro, protezione della salute, protezione dell’ambiente e sviluppo sostenibile
 
-###### Art. 5[^5]
+###### Art. 5
 
-<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro, alla protezione della salute e alla protezione dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli e della sicurezza in questi tre ambiti.
 
 <sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
+<sup>3</sup> Gli aspetti specifici della professione inerenti allo sviluppo sostenibile sono trasmessi in tutti i luoghi di formazione.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
 
-<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo; tali precauzioni particolari sono fissate nell’allegato 2 del piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Durata della formazione in ciascun luogo di formazione e lingua d’insegnamento
 
@@ -118,45 +118,44 @@ Lo sviluppo delle competenze operative nei campi di competenze operative a ed e 
 
 La formazione professionale pratica in azienda comprende in media quattro giornate a settimana per tutta la durata della formazione professionale di base.
 
-###### Art. 7 Scuola professionale
+###### Art. 7[^6] Scuola professionale
 
-<sup>1</sup> L’insegnamento obbligatorio presso la scuola professionale comprende 1080 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
+<sup>1</sup> L’insegnamento obbligatorio presso la scuola professionale comprende 1080 lezioni. Tali lezioni sono suddivise secondo la tabella seguente:
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | Totale |
 |---|---|---|---|---|
 | a. Conoscenze professionali |  |  |  |  |
-| – elaborazione degli ordini dei clienti | 20 | 20 | 30 | 70 |
-| – Preparazione dei carichi | 40 | 40 | 40 | 120 |
+| – Elaborazione degli ordini dei clienti[tab]Preparazione dei carichi[tab]Rifinitura dei tessili | 80 | 80 | 90 | 250 |
 | – Trattamento dei tessili | 120 | 120 | 110 | 350 |
-| – Rifinitura dei tessili | [tab]20 | [tab]20 | [tab]20 | [tab]60 |
-| Totale conoscenze professionali | 200 | 200 | 200 | 600 |
+| Totale conoscenze professionali | **200** | **200** | **200** | **600** |
 | b. Cultura generale | 120 | 120 | 120 | 360 |
 | c. Educazione fisica | 40 | 40 | 40 | 120 |
-| Totale delle lezioni | 360 | 360 | 360 | 1080 |
+| Totale delle lezioni | **360** | **360** | **360** | **1080** |
 
-<sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
+<sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-<sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale. I Cantoni possono autorizzare altre lingue d’insegnamento.
+<sup>4</sup> La lingua d’insegnamento è la lingua nazionale nella variante standard del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
-<sup>5</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
+<sup>5</sup> È raccomandato l’insegnamento bilingue, vale a dire nella lingua nazionale del luogo in cui si trova la scuola e in un’altra lingua nazionale o in inglese.
 
 ###### Art. 8 Corsi interaziendali
 
 <sup>1</sup> I corsi interaziendali comprendono 13 giornate di otto ore.
 
-<sup>2</sup> Le giornate e i contenuti cono ripartiti in sette corsi come segue:
+<sup>2</sup> Le giornate e i contenuti sono ripartiti in sette corsi come segue:
 
-| Anno | Corsi | Campo di competenze operative/comp. operative/obiettivi di valutazione | Durata |
+| Anno | Corsi | Competenze operative / obiettivi di valutazione | Num. giorni |
 |---|---|---|---|
-| 1. | Corso 1 | Obiettivo di valutazione «riconoscere le situazioni di pericolo e attuare le misure» | 1 giorno |
-| 1. | Corso 2 | Competenza operativa «lavare i tessili con le procedure e gli impianti adeguati» per le persone in formazione dell’orientamento lavanderia a secco e ad acqua; Competenza operativa «lavare a secco o ad acqua i tessili con le procedure e gli impianti adeguati» per le persone in formazione dell’orientamento lavanderia industriale/artigianale | 1 giorno |
-| 1. | Corso 3 | Obiettivo di valutazione «garantire l’igiene personale e aziendale» | 2 giorni |
-| 2. | Corso 4 | Competenza operativa «eseguire la smacchiatura dei tessili» | 2 giorni |
-| 2. | Corso 5 | Obiettivo di valutazione «utilizzare in modo professionale le sostanze chimiche» | 2 giorni |
-| 2. | Corso 6 | Obiettivo di valutazione «effettuare i controlli e la manutenzione degli impianti» | 2 giorni |
-| 3. | Corso 7 | Obiettivo di valutazione «programmare e manovrare gli impianti» | 3 giorni |
+| 1. | 1 | Obiettivo di valutazione «riconoscere le situazioni di pericolo e attuare le misure» | 1 |
+| 1. | 2 | Competenza operativa «lavare i tessili con le procedure e gli impianti adeguati» e obiettivo di valutazione «schizzare lo svolgimento generale e le varie fasi operative di una lavanderia a secco e ad acqua» per le persone in formazione dell’orientamento lavanderia industriale/artigianale; Competenza operativa «lavare a secco o ad acqua i tessili con le procedure e gli impianti adeguati» e obiettivo di valutazione «schizzare lo svolgimento generale e le varie fasi operative di una lavanderia a secco e ad acqua» per le persone in formazione dell’orientamento lavanderia a secco e ad acqua | 1 |
+| 1. | 3 | Obiettivo di valutazione «garantire l’igiene personale e aziendale» | 2 |
+| 2. | 4 | Obiettivo di valutazione «eseguire la smacchiatura dei tessili» | 2 |
+| 2. | 5 | Obiettivo di valutazione «utilizzare in modo professionale le sostanze chimiche» | 2 |
+| 2. | 6 | Obiettivo di valutazione «effettuare i controlli e la manutenzione degli impianti» | 2 |
+| 3. | 7 | Obiettivo di valutazione «programmare e manovrare gli impianti» | 3 |
+| **Totale** | **13**.[^8] |  |  |
 
 <sup>3</sup> Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
 
@@ -164,7 +163,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9] della competente organizzazione del mondo del lavoro.[^10]
 
 <sup>2</sup>
 
@@ -177,7 +176,7 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^7]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^11]
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
@@ -249,19 +248,18 @@ Nelle procedure di qualificazione occorre dimostrare di aver acquisito le compet
 
 Nelle procedure di qualificazione con esame finale vengono esaminate, nel modo indicato, le competenze operative dei seguenti campi di qualificazione:
 
-- a.
-  «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 12 ore. Vale quanto segue:
+- a.[^12]
+  «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di otto ore; vale quanto segue:
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
   - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
-  - 3. è ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali,
-  - 4. il campo di qualificazione comprende i campi di competenze operative sottoelencati con le seguenti ponderazioni:
+  - 3. è ammessa la consultazione della documentazione dell’apprendimento e dei corsi interaziendali,
+  - 4. il campo di qualificazione comprende i campi di competenze operative sottoelencati con le ponderazioni seguenti:
 
 | Voce | Campi di competenze operative | Ponderazione |
 |---|---|---|
-| 1 | Elaborazione degli ordini dei clienti | 10 % |
-| 2 | Preparazione dei carichi | 10 % |
-| 3 | Trattamento dei tessili | 50 % |
-| 4 | Rifinitura dei tessili | 30 % |
+| 1 | Elaborazione degli ordini dei clienti, preparazione dei carichi | 20 % |
+| 2 | Trattamento dei tessili | 50 % |
+| 3 | Rifinitura dei tessili | 30 % |
 
 - b.
   «conoscenze professionali», della durata di tre ore. Vale quanto segue:
@@ -275,7 +273,7 @@ Nelle procedure di qualificazione con esame finale vengono esaminate, nel modo i
 | 3 | Trattamento dei tessili | 90 Min. | 50 % |
 | 4 | Rifinitura dei tessili | 60 Min. | 30 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -338,31 +336,34 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 # Sezione 10: Sviluppo della qualità e organizzazione
 
-###### Art. 22 Commissione svizzera per lo sviluppo professionale e la qualitàdella formazione dei gestori della cura dei tessiliAFC
+###### Art. 22[^14] Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei gestori della cura dei tessili AFC
 
 <sup>1</sup>
 
 La Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei gestori della cura dei tessili AFC è composta da:
 
-- a. 4–5 rappresentanti dell’Associazione svizzera degli specialisti per il trattamento dei tessili ASTT;
-- b. un rappresentante dei docenti di materie professionali;
-- c. almeno un rappresentante della Confederazione e uno dei Cantoni.
+- a. 4–8 rappresentanti dell’Associazione svizzera degli specialisti per il trattamento dei tessili (ASTT);
+- b. almeno un rappresentante delle scuole professionali;
+- c. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.
 
-<sup>2</sup> Le regioni linguistiche sono adeguatamente rappresentate.
+<sup>2</sup>
 
-<sup>3</sup> Gli orientamenti devono essere rappresentati.
+Per la composizione della Commissione vale inoltre quanto segue:
 
-<sup>4</sup> La Commissione si autocostituisce.
+- a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+- b. le regioni linguistiche sono adeguatamente rappresentate;
+- c. gli orientamenti sono rappresentati.
 
-<sup>5</sup>
+<sup>3</sup> La Commissione si autocostituisce.
 
-Essa svolge in particolare i seguenti compiti:
+<sup>4</sup>
 
-- a. verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
-- b. chiede alla competente organizzazione del mondo del lavoro di presentare alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati la rendano necessaria;
-- c. chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di formazione, qualora gli sviluppi osservati lo rendano necessario;
-- d. esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
-- e. esprime un parere riguardo agli strumenti per la promozione della qualità della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
+Essa svolge in particolare i compiti seguenti:
+
+- a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+- b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede all’organizzazione del mondo del lavoro competente di proporre alla SEFRI la corrispondente modifica;
+- c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta all’organizzazione del mondo del lavoro competente una proposta di adeguamento del piano di formazione;
+- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuoverne la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.
 
 ###### Art. 23 Organizzazione e responsabili dei corsi interaziendali
 
@@ -378,7 +379,7 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 24 Abrogazione di altri atti normativi e revoca di un’approvazione
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI dell’11 settembre 2007[^9] sulla formazione professionale di base Addetta alla cura di tessili / Addetto alla cura di tessili con attestato federale di capacità (AFC).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI dell’11 settembre 2007[^15] sulla formazione professionale di base Addetta alla cura di tessili / Addetto alla cura di tessili con attestato federale di capacità (AFC).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione Addetta alla cura di tessili / Addetto alla cura di tessili dell’11 settembre 2007.
 
@@ -387,6 +388,14 @@ Essa svolge in particolare i seguenti compiti:
 <sup>1</sup> Le persone che hanno iniziato la formazione di addetto alla cura di tessili prima del 1° gennaio 2017 la portano a termine in base al diritto anteriore.
 
 <sup>2</sup> Chi ripete la procedura di qualificazione con esame finale per addetto alla cura di tessili AFC entro il 31 dicembre 2021, viene valutato, su richiesta, in base al diritto anteriore.
+
+###### Art. 25a[^16] Disposizioni transitorie della modifica del 16 novembre 2023
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di gestore della cura di tessili AFC prima dell’entrata in vigore della modifica del 16 novembre 2023 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2028.
+
+<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per gestore della cura di tessili AFC entro il 31 dicembre 2028 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+
+<sup>3</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 17 cpv. 1 lett. a) si applicano dal 1° gennaio 2027.
 
 ###### Art. 26 Entrata in vigore
 
@@ -398,8 +407,15 @@ Essa svolge in particolare i seguenti compiti:
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: Nuovo testo giusta il n. I 42 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Nuovo testo giusta il n. II 42 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: RS 412.101.241
-[^7]: Nuovo testo giusta il n. III 16 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^8]: RS 412.101.241
-[^9]: [RU 2007 7029]
+[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^7]: RS 412.101.241
+[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^9]: Il piano del 16 novembre 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^11]: Nuovo testo giusta il n. III 16 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^13]: RS 412.101.241
+[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^15]: [RU 2007 7029]
+[^16]: Introdotto dal n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).

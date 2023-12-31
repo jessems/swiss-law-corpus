@@ -4,8 +4,8 @@ sr: "412.101.220.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/614"
 title: "Ordonnance du SEFRI du 18 octobre 2016 sur la formation professionnelle initiale de gestionnaire en entretien des textiles avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-614-20200101-fr-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-614-20240101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale Gestionnaire en entretien des textiles avec certificat fédéral de capacité (CFC)*
 
-du 18 octobre 2016 (État le 1<sup>er</sup> janvier 2020)
+du 18 octobre 2016 (État le 1<sup>er</sup> janvier 2024)
 
 | 80607 | Gestionnaire en entretien des textiles CFC Fachfrau Textilpflege EFZ / Fachmann Textilpflege EFZ Gestrice della cura di tessili AFC / Gestore della cura di tessili AFC |
 |---|---|
@@ -84,7 +84,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   Traitement des textiles:
   - 1. utiliser et contrôler les procédures techniques et les machines,
   - 2. laver des textiles avec les procédés et les équipements appropriés,
-  - 3. nettoyer ou nettoyer par voie humide les textiles et les équipements avec les procédés appropriés,
+  - 3.[^5] nettoyer ou nettoyer par voie humide les textiles avec les procédés et les équipements appropriés,
   - 4. éliminer les taches sur les textiles avec les procédés appropriés;
 - d.
   Finition des textiles:
@@ -98,19 +98,19 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 - a. les compétences opérationnelles b.2 et c.3 dans le domaine spécifique du nettoyage à sec;
 - b. la compétence opérationnelle c.2 dans le domaine spécifique de la blanchisserie.
 
-# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
+# Section 3[^6] Sécurité au travail, protection de la santé, protection de l’environnement et développement durable
 
-###### Art. 5[^5]
+###### Art. 5
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
+<sup>1</sup> Dès le début de la formation et tout au long de celle-ci, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier les directives et les recommandations relatives à la communication des dangers et des mesures de sécurité dans ces trois domaines.
 
-<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+<sup>3</sup> Les aspects liés au développement durable spécifiques à la profession sont transmis dans tous les lieux de formation.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
 
-<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe 2 du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Étendue de la formation dans les différents lieux de formation et langue d’enseignement
 
@@ -118,29 +118,27 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
-###### Art. 7 École professionnelle
+###### Art. 7[^7] École professionnelle
 
 <sup>1</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1080 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | Total |
 |---|---|---|---|---|
 | a. Connaissances professionnelles |  |  |  |  |
-| – Traitement des commandes de clients | 20 | 20 | 30 | 70 |
-| – Préparation des charges | 40 | 40 | 40 | 120 |
+| – Traitement des commandes de clients[tab]Préparation des charges[tab]Finition des textiles | 80 | 80 | 90 | 250 |
 | – Traitement des textiles | 120 | 120 | 110 | 350 |
-| – Finition des textiles | [tab]20 | [tab]20 | [tab]20 | [tab]60 |
-| Total Connaissances professionnelles | 200 | 200 | 200 | 600 |
+| Total Connaissances professionnelles | **200** | **200** | **200** | **600** |
 | b. Culture générale | 120 | 120 | 120 | 360 |
 | c. Éducation physique | 40 | 40 | 40 | 120 |
-| Total des périodes d’enseignement | 360 | 360 | 360 | 1080 |
+| Total des périodes d’enseignement | **360** | **360** | **360** | **1080** |
 
-<sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
+<sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
-<sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école. Les cantons peuvent admettre d’autres langues d’enseignement.
+<sup>4</sup> La langue d’enseignement est la langue nationale, dans sa forme standard, du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
-<sup>5</sup> L’enseignement bilingue est recommandé dans la langue nationale du lieu d’implantation de l’école et dans une autre langue nationale ou en anglais.
+<sup>5</sup> Les écoles sont encouragées à proposer un enseignement bilingue, dans la langue nationale du lieu où se trouve l’école et dans une autre langue nationale ou en anglais.
 
 ###### Art. 8 Cours interentreprises
 
@@ -148,15 +146,16 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> Les jours et les contenus sont répartis sur 7 cours comme suit:
 
-| Année | Cours | Domaine de compétences opérationnelles/Compétences opérationnelles/ Objectif évaluateur | Durée |
+| Année | Cours | Compétence opérationnelle/objectif évaluateur | Nombre de jours |
 |---|---|---|---|
-| 1 | Cours 1 | Objectif évaluateur «reconnaître les situations dangereuses et appliquer les mesures» | 1 jour |
-| 1 | Cours 2 | Compétence opérationnelle «laver des textiles avec les procédés et les équipements appropriés» pour les personnes en formation ayant opté pour le domaine spécifique «nettoyage à sec»; Compétence opérationnelle «nettoyer ou nettoyer par voie humide les textiles et les équipements avec les procédés appropriés» pour les personnes en formation ayant opté pour le domaine spécifique «blanchisserie» | 1 jour |
-| 1 | Cours 3 | Objectif évaluateur «veiller à sa propre hygiène et à l’hygiène de l’entreprise» | 2 jours |
-| 2 | Cours 4 | Compétence opérationnelle «effectuer le détachage sur les textiles» | 2 jours |
-| 2 | Cours 5 | Objectif évaluateur «manipuler les produits chimiques de manière adéquate» | 2 jours |
-| 2 | Cours 6 | Objectif évaluateur «effectuer la maintenance et l’entretien des équipements» | 2 jours |
-| 3 | Cours 7 | Objectif évaluateur «programmer et contrôler les équipements» | 3 jours |
+| 1 | 1 | Objectif évaluateur «reconnaître les situations dangereuses et appliquer les mesures» | 1 |
+| 1 | 2 | Compétence opérationnelle «laver des textiles avec les procédés et les équipements appropriés» et objectif évaluateur «décrire le déroulement général et les étapes de la procédure dans un nettoyage à sec» pour les personnes en formation ayant opté pour le domaine spécifique «blanchisserie»; Compétence opérationnelle «nettoyer ou nettoyer par voie humide les textiles avec les procédés et les équipements appropriés» et objectif évaluateur «décrire le déroulement général et les étapes de la procédure dans une blanchisserie» pour les personnes en formation ayant opté pour le domaine spécifique «nettoyage à sec» | 1 |
+| 1 | 3 | Objectif évaluateur «veiller à sa propre hygiène et à l’hygiène de l’entreprise» | 2 |
+| 2 | 4 | Objectif évaluateur «effectuer le détachage sur les textiles» | 2 |
+| 2 | 5 | Objectif évaluateur «manipuler les produits chimiques de manière adéquate» | 2 |
+| 2 | 6 | Objectif évaluateur «effectuer la maintenance et l’entretien des équipements» | 2 |
+| 3 | 7 | Objectif évaluateur «programmer et contrôler les équipements» | 3 |
+| **Total** | **13**.[^9] |  |  |
 
 <sup>3</sup> Aucun cours interentreprises n’a lieu durant le dernier semestre de la formation professionnelle initiale.
 
@@ -164,7 +163,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation, édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^10] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.[^11]
 
 <sup>2</sup>
 
@@ -177,7 +176,7 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^7]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^12]
 
 # Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
@@ -249,19 +248,18 @@ Les procédures de qualification visent à démontrer que les compétences opér
 
 La procédure de qualification avec examen final porte sur les compétences opérationnelles dans les domaines de qualification ci-après selon les modalités suivantes:
 
-- a.
-  travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 heures. Les règles suivantes sont applicables:
-  - 1. ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
-  - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
-  - 3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides,
-  - 4. ce domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
+- a.[^13]
+  travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 8 heures; les règles suivantes s’appliquent:
+  - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
+  - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art en fonction des besoins et de la situation,
+  - 3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aide,
+  - 4. le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après, pondérés de la manière suivante:
 
-| Point d’appré-ciation | Domaine de compétences opérationnelles | Pondération |
+| Point d’appréciation | Domaines de compétences opérationnelles | Pondération |
 |---|---|---|
-| 1 | Traitement des commandes de clients | 10 % |
-| 2 | Préparation des charges | 10 % |
-| 3 | Traitement des textiles | 50 % |
-| 4 | Finition des textiles | 30 % |
+| 1 | Traitement des commandes de clients; préparation des charges | 20 % |
+| 2 | Traitement des textiles | 50 % |
+| 3 | Finition des textiles | 30 % |
 
 - b.
   connaissances professionnelles d’une durée de 3 heures. Les règles suivantes sont applicables:
@@ -275,7 +273,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Traitement des textiles | 90 Min. | 50 % |
 | 4 | Finition des textiles | 60 Min. | 30 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -338,31 +336,34 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 # Section 10 Développement de la qualité et organisation
 
-###### Art. 22 Commission suisse pour le développement de la profession et la qualité de la formation desgestionnaires en entretien des textiles CFC
+###### Art. 22[^15] Commission suisse pour le développement de la profession et la qualité de la formation des gestionnaires en entretien des textiles CFC
 
 <sup>1</sup>
 
 La Commission suisse pour le développement de la profession et la qualité de la formation desgestionnaires en entretien des textiles CFC (commission) comprend:
 
-- a. 4 à 5 représentants de l’Association suisse des entreprises d’entretien des textiles (ASET);
-- b. 1 représentant des enseignants des connaissances professionnelles;
+- a. 4 à 8 représentants de l’Association suisse des entreprises d’entretien des textiles (ASET);
+- b. au moins 1 représentant des écoles professionnelles;
 - c. au moins 1 représentant de la Confédération et au moins 1 représentant des cantons.
 
-<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+<sup>2</sup>
 
-<sup>3</sup> Les domaines spécifiques doivent être représentés.
+La composition de la commission doit également:
 
-<sup>4</sup> La commission s’auto-constitue.
+- a. tendre à une représentation paritaire des sexes;
+- b. garantir une représentation équitable des régions linguistiques;
+- c. garantir une représentation de tous les domaines spécifiques.
 
-<sup>5</sup>
+<sup>3</sup> La commission se constitue elle-même.
+
+<sup>4</sup>
 
 Elle est notamment chargée des tâches suivantes:
 
-- a. examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
-- b. demander à l’organisation du monde du travail compétente de proposer au SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
-- c. proposer à l’organisation du monde du travail compétente de modifier le plan de formation, pour autant que les développements constatés requièrent une adaptation de ce dernier;
-- d. prendre position sur les instruments de validation des acquis de l’expérience;
-- e. prendre position sur les instruments servant à promouvoir la qualité de la formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.
+- a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
+- c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
+- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.
 
 ###### Art. 23 Organe responsable et organisation des cours interentreprises
 
@@ -378,7 +379,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte et révocation d’une approbation
 
-<sup>1</sup> L’ordonnance du SEFRI du 11 septembre 2007 sur la formation professionnelle initiale de nettoyeur de textiles avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 11 septembre 2007 sur la formation professionnelle initiale de nettoyeur de textiles avec certificat fédéral de capacité (CFC)[^16] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation de nettoyeur de textiles CFC du 11 septembre 2007 est révoquée.
 
@@ -387,6 +388,14 @@ Elle est notamment chargée des tâches suivantes:
 <sup>1</sup> Les personnes qui ont commencé leur formation de nettoyeur de textiles avant le 1<sup>er</sup> janvier 2017 l’achèvent selon l’ancien droit.
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2021 la procédure de qualification avec examen final de nettoyeur de textiles verront leurs prestations appréciées selon l’ancien droit.
+
+###### Art. 25a[^17] Dispositions transitoires de la modification du 16 novembre 2023
+
+<sup>1</sup> Les personnes qui ont commencé leur formation de gestionnaire en entretien des textiles CFC avant l’entrée en vigueur de la modification du 16 novembre 2023 l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2028.
+
+<sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final de gestionnaire en entretien des textiles CFC jusqu’au 31 décembre 2028 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
+
+<sup>3</sup> Les modifications des dispositions relatives aux procédures de qualification (art. 17, al. 1, let. a) sont applicables au 1<sup>er</sup> janvier 2027.
 
 ###### Art. 26 Entrée en vigueur
 
@@ -398,8 +407,16 @@ Elle est notamment chargée des tâches suivantes:
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: Nouvelle teneur selon le ch. I 42 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^5]: Nouvelle teneur selon le ch. II 42 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: RS 412.101.241
-[^7]: Nouvelle teneur selon le ch. III 16 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^5]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 719).
+[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 719).
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 719).
 [^8]: RS 412.101.241
-[^9]: [RO 2007 7029]
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 719).
+[^10]: Le plan de formation du 16 novembre 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 719).
+[^12]: Nouvelle teneur selon le ch. III 16 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 719).
+[^14]: RS 412.101.241
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 719).
+[^16]: [RO 2007 7029]
+[^17]: Introduit par le ch. I de l’O du SEFRI du 16 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 719).
