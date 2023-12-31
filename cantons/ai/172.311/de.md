@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231258/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/243893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zur
 Personalverordnung *
 (StKB PeV)
-vom 13. April 1999 (Stand 1. August 2023)
+vom 13. April 1999 (Stand 1. Januar 2024)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 3 Abs. 3 der Personalverordnung (PeV) vom 30. November
 1998, *
@@ -52,9 +52,8 @@ entscheidet die Standeskommission.
 Die Standeskommission ist über vorgenommene Anstellungen zu informieren.
 4
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-
 1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 172.311
 Art. 2 *
@@ -976,8 +975,7 @@ Vorgesetzten und den Mitarbeitenden bestimmt, wobei auf die Bedürfnisse
 der Amtsstelle sowie der Kolleginnen und Kollegen Rücksicht zu nehmen ist.
 1
 
-Ergibt sich keine Einigung, entscheidet der Departementsvorsteher oder
-eine durch diesen hierfür bestimmte Person.
+Ergibt sich keine Einigung, entscheidet der Departementsvorsteher oder eine durch diesen hierfür bestimmte Person.
 2
 
 Art. 46 *
@@ -4668,6 +4666,16 @@ eingefügt
 
 2023-5
 
+19.12.2023
+
+01.01.2024
+
+Anhang 2
+
+Inhalt geändert
+
+2023-23
+
 39
 
 172.311
@@ -7639,6 +7647,16 @@ Inhalt geändert
 
 2023-1
 
+Anhang 2
+
+19.12.2023
+
+01.01.2024
+
+Inhalt geändert
+
+2023-23
+
 48
 
 172.311-A2
@@ -7646,7 +7664,7 @@ Inhalt geändert
 Kanton Appenzell Innerrhoden
 
 Anhang: Funktionsstufen
-(Stand 1. Januar 2023)
+(Stand 1. Januar 2024)
 
 Lohnbänder der Funktionsstufen
 
@@ -7660,160 +7678,160 @@ Lohnmaximum
 
 Fr.
 
-49'156.--
+50’286.--
 
 Fr.
 
-68’818.--
+70’401.--
 
 2
 
 Fr.
 
-51’491.--
+52’675.--
 
 Fr.
 
-74’662.--
+76’379.--
 
 3
 
 Fr.
 
-54’322.--
+55’572.--
 
 Fr.
 
-81’484.--
+83’358.--
 
 4
 
 Fr.
 
-57’718.--
+59’046.--
 
 Fr.
 
-89’463.--
+91’520.--
 
 5
 
 Fr.
 
-61’758.--
+63’179.--
 
 Fr.
 
-98’813.--
+101’086.--
 
 6
 
 Fr.
 
-66’545.--
+68’075.--
 
 Fr.
 
-106’472.--
+108’920.--
 
 7
 
 Fr.
 
-72’201.--
+73’861.--
 
 Fr.
 
-115’521.--
+118’178.--
 
 8
 
 Fr.
 
-78’879.--
+80’693.--
 
 Fr.
 
-126’207.--
+129’109.--
 
 9
 
 Fr.
 
-85’584.--
+87’553.--
 
 Fr.
 
-136’935.--
+140’084.--
 
 10
 
 Fr.
 
-92’216.--
+94’337.--
 
 Fr.
 
-147’546.--
+150’940.--
 
 11
 
 Fr.
 
-98’672.--
+100’942.--
 
 Fr.
 
-157’875.--
+161’506.--
 
 12
 
 Fr.
 
-104’839.--
+107’250.--
 
 Fr.
 
-167’742.--
+171’600.--
 
 13
 
 Fr.
 
-110’605.--
+113’149.--
 
 Fr.
 
-176’968.--
+181’038.--
 
 14
 
 Fr.
 
-115’859.--
+118’524.--
 
 Fr.
 
-185’374.--
+189’637.--
 
 15
 
 Fr.
 
-121’362.--
+124’153.--
 
 Fr.
 
-194’179.--
+198’645.--
 
 16
 
 Fr.
 
-127’127.--
+130’051.--
 
 Fr.
 
-203’403.--
+208’081.--
 
 1
