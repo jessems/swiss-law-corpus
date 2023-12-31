@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.17"
 title: "Verordnung über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu Regierungsratsgeschäften"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226444/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23615"
 format: "pdf"
 ---
@@ -17,13 +17,12 @@ Ordonnance
 sur la classification, la publication et l'archivage des documents relatifs
 aux affaires du Conseil-exécutif (Ordonnance sur la classification,
 OCACE)
-du 13.03.2013 (état au 01.03.2023)
+du 13.03.2013 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 36, alinéa 1 de la loi du 2 novembre 1993 sur l’information du public
-(loi sur l’information; LIn)1), l’article 50, alinéa 1, lettre a de la loi du 20 juin 1995
-sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation,
-LOCA)2), l’article 38 de la loi du 19 février 1986 sur la protection des données
+vu l’article 36, alinéa 1 de la loi du 2 novembre 1993 sur l’information et l'aide
+aux médias (LIAM)1), l’article 50, alinéa 1, lettre a de la loi du 20 juin 1995 sur
+l’organisation du Conseil-exécutif et de l’administration (loi d’organisation, LOCA)2), l’article 38 de la loi du 19 février 1986 sur la protection des données
 (LCPD)3) et l'article 27, alinéa 1, lettre a de la loi du 31 mars 2009 sur l'archivage (LArch)4),
 sur proposition de la Chancellerie d’Etat, *
 arrête:
@@ -38,8 +37,11 @@ l’accès du public à ceux-ci.
 
 Dans les limites de la législation sur la protection de l’information et sur la protection des données, elle garantit l’accès du public aux documents relatifs aux
 affaires du Conseil-exécutif et assure la protection des informations non destinées au public, notamment des données personnelles, et la protection du principe de collégialité.
-Constituent une affaire du Conseil-exécutif tous les arrêtés du Conseil-exécutif, les documents qui servent à justifier les propositions et les autres documents éventuels qui concernent l’affaire.
 3
+
+Constituent une affaire du Conseil-exécutif tous les arrêtés du Conseil-exécutif, les documents qui servent à justifier les propositions et les autres documents éventuels qui concernent l’affaire.
+
+1)
 
 RSB 107.1
 RSB 152.01
@@ -49,7 +51,6 @@ RSB 152.04
 RSB 108.1
 * Tableaux des modifications à la fin du document
 13-19
-1)
 2)
 
 152.17
@@ -153,10 +154,10 @@ et à forger l’avis de ses membres sont en principe classés au minimum dans l
 catégorie «interne» et ne sont pas publiés. En font en particulier partie la fiche
 signalétique approuvée par le membre du Conseil-exécutif compétent, les
 éventuelles lettres d’accompagnement et l’ensemble des documents du corapport. *
-La classification de documents dans la catégorie «interne» tient compte des
-principes de la législation sur l’information et la protection des données.
 3
 
+La classification de documents dans la catégorie «interne» tient compte des
+principes de la législation sur l’information et la protection des données.
 Art. 6
 Documents non classifiés
 1
@@ -178,10 +179,10 @@ leurs domaines de compétences respectifs. Elles proposent au Conseil-exécutif 
 Elles définissent leurs compétences de classification dans leur règlement et
 enseignent les règles de traitement des documents relatifs aux affaires du
 Conseil-exécutif classifiés aux personnes qui y ont accès.
-Si plusieurs Directions présentent une proposition conjointe, sa classification
-incombe à la Direction en charge.
 3
 
+Si plusieurs Directions présentent une proposition conjointe, sa classification
+incombe à la Direction en charge.
 Art. 8
 Prescriptions de traitement
 1
@@ -245,10 +246,11 @@ les limites de la législation sur la protection des données, être traités, t
 et conservés dans la mesure où la préparation et le suivi des affaires du
 Conseil-exécutif l'exigent. Les autorités compétentes au sens de l’article 7
 fixent la répartition et les droits d’accès dans leurs domaines de responsabilités. *
-La Chancellerie d’Etat peut fixer des prescriptions de traitement supplémentaires dans des instructions internes.
 6
 
-3 Publication et consultation
+La Chancellerie d’Etat peut fixer des prescriptions de traitement supplémentaires dans des instructions internes.
+
+3 Publication et consultation *
 Art. 9
 Principe
 1
@@ -291,24 +293,27 @@ Art. 12
 Compétences
 1
 La publication sur Internet est du ressort de la Chancellerie d’Etat.
+2
+
 Les Directions sont responsables de la préparation, pour leur publication sur
 Internet, des documents relatifs aux affaires du Conseil-exécutif qui relèvent de
 leurs domaines de compétences. Elles mettent les documents à disposition de
 la Chancellerie d’Etat au format électronique.
-2
-
 Art. 13
-Consultation
+
+Consultation des documents relatifs aux affaires du Conseil-exécutif classifiés *
 1
-La consultation des documents relatifs aux affaires du Conseil-exécutif classifiés est régie par les dispositions sur la consultation des dossiers (Art. 27 ss
-LIn).
+La consultation des documents relatifs aux affaires du Conseil-exécutif classifiés est régie par les dispositions sur l'accès aux informations (art. 27 ss LIAM;
+art. 11, al. 1 et 2 de l'ordonnance du 15.11.2023 sur l'information et l'aide aux
+médias [OIAM]5)). *
 2
 
-Le droit de consulter les documents relatifs aux affaires du Conseil-exécutif
-classés secrets est accordé, en dérogation à l’article 7 de l’ordonnance du 26
-octobre 1994 sur l’information du public (ordonnance sur l’information; OIn) 1),
-par le conseiller ou la conseillère d’Etat compétent ou par le chancelier ou la
-chancelière.
+…*
+
+3
+
+Si la consultation de documents relatifs aux affaires du Conseil-exécutif classifiés est octroyée, l'autorité compétente examine s'il y a lieu de déclassifier le
+document. *
 
 4 Enregistrement et archivage
 Art. 14
@@ -317,7 +322,7 @@ Enregistrement
 La Chancellerie d’Etat enregistre les affaires et les documents confidentiels et
 internes dans des systèmes électroniques prévus à cet effet.
 
-1)
+5)
 
 RSB 107.111
 
@@ -325,12 +330,12 @@ RSB 107.111
 
 152.17
 
+2
+
 Elle édicte des instructions sur les mesures organisationnelles et techniques
 nécessaires à la protection des informations classifiées. Elle tient notamment
 compte des articles 4 et suivants de l’ordonnance du 22 octobre 2008 sur la
-protection des données (OPD)2).
-2
-
+protection des données (OPD)6).
 Art. 15
 Archivage
 1
@@ -349,9 +354,9 @@ Les textes législatifs suivants sont modifiés:
 1.
 2.
 
-Ordonnance du 26 juin 1996 sur les procédures de consultation et de corapport (OPC)3)):
+Ordonnance du 26 juin 1996 sur les procédures de consultation et de corapport (OPC)7)):
 Ordonnance du 18 octobre 1995 sur l’organisation du Conseil-exécutif
-(Ordonnance d’organisation CE; OO CE)4):
+(Ordonnance d’organisation CE; OO CE)8):
 
 Art. 17
 Abrogation d’un acte législatif
@@ -365,9 +370,9 @@ La présente ordonnance entre en vigueur le 1er octobre 2013.
 
 Berne, le 13 mars 2013
 
-2)
-3)
-4)
+6)
+7)
+8)
 
 RSB 152.040.1
 RSB 152.025
@@ -400,6 +405,12 @@ Décision
 21.11.2018
 21.11.2018
 11.01.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 Entrée en vigueur
 01.10.2013
@@ -419,6 +430,12 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.03.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -443,6 +460,12 @@ Art. 8 al. 3a
 Art. 8 al. 4
 Art. 8 al. 5
 Art. 5 al. 2
+Préambule
+Titre 3
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 3
 
 première version
 modifié
@@ -461,6 +484,12 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+introduit
 
 13-19
 18-094
@@ -479,6 +508,12 @@ modifié
 18-094
 18-094
 23-006
+23-075
+23-075
+23-075
+23-075
+23-075
+23-075
 
 9
 
@@ -490,6 +525,7 @@ Elément
 Décision
 
 Texte législatif
+Préambule
 Préambule
 Art. 5 al. 2
 Art. 8 al. 1
@@ -506,9 +542,15 @@ Art. 8 al. 3, f
 Art. 8 al. 3a
 Art. 8 al. 4
 Art. 8 al. 5
+Titre 3
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 3
 
 13.03.2013
 21.11.2018
+15.11.2023
 11.01.2023
 21.11.2018
 21.11.2018
@@ -524,10 +566,16 @@ Art. 8 al. 5
 21.11.2018
 21.11.2018
 21.11.2018
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 Entrée en vigueur
 01.10.2013
 01.01.2019
+01.01.2024
 01.03.2023
 01.01.2019
 01.01.2019
@@ -543,6 +591,11 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Modification
 
@@ -553,6 +606,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 modifié
@@ -565,9 +619,15 @@ introduit
 introduit
 modifié
 modifié
+modifié
+titre modifié
+modifié
+abrogé
+introduit
 
 13-19
 18-094
+23-075
 23-006
 18-094
 18-094
@@ -583,3 +643,8 @@ modifié
 18-094
 18-094
 18-094
+23-075
+23-075
+23-075
+23-075
+23-075
