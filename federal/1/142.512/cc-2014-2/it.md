@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinanza del 18 dicembre 2013 sul sistema centrale d'informazione visti e sul sistema nazionale d'informazione visti (Ordinanza VIS, OVIS)"
 short: "OVIS"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2014-2-20230901-it-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul sistema centrale d’informazione visti<br>e sul sistema nazion
 
 (Ordinanza VIS, OVIS)
 
-del 18 dicembre 2013 (Stato 1° settembre 2023)
+del 18 dicembre 2013 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -356,6 +356,7 @@ Le autorità federali e cantonali competenti per i visti, nonché le autorità c
 - a. i messaggi connessi alla cooperazione consolare concernenti la domanda di visto nonché i messaggi relativi alle domande di trasmissione di documenti legati alla domanda di visto o di copie elettroniche di tali documenti secondo l’articolo 16 paragrafo 3 del regolamento VIS UE[^53];
 - b. i messaggi relativi a dati inesatti figuranti nel C-VIS secondo l’articolo 24 paragrafo 2 del regolamento VIS UE;
 - c. l’informazione, secondo l’articolo 25 paragrafo 2 del regolamento VIS UE, che un richiedente ha acquisito la cittadinanza di uno Stato Schengen;
+
 - d.[^54] le richieste di consultazione e le risposte relative alla consultazione preliminare delle autorità centrali incaricate dei visti secondo l’articolo 22 paragrafo 1 del codice dei visti e l’articolo 16 paragrafo 2 del regolamento VIS UE;
 - e.[^55] le informazioni sui visti rilasciati dai consolati secondo l’articolo 31 paragrafo 1 del codice dei visti e l’articolo 16 paragrafo 3 del regolamento VIS UE a cittadini di determinati Stati di provenienza o a determinate categorie di cittadini.
 
@@ -465,7 +466,7 @@ La responsabilità in caso di danni legati alla gestione di ORBIS è retta dalla
 La sicurezza dei dati è retta da:
 
 - a. [^67] l’OPDa[^68];
-- b.[^69] l’ordinanza del 27 maggio 2020[^70] sui ciber-rischi;
+- b.[^69] l’ordinanza dell’8 novembre 2023[^70]<sup></sup>sulla sicurezza delle informazioni;
 - c.[^71] ...
 
 ###### Art. 35 Statistiche
@@ -859,8 +860,8 @@ Allegato 4
 [^66]: RS 170.32
 [^67]: Nuovo testo giusta l’all. 2 n. II 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^68]: RS 235.11
-[^69]: Nuovo testo giusta l’all. n. 3 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^70]: RS 120.73
+[^69]: Nuovo testo giusta l’all. 2 n. II 5 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^70]: RS 128.1
 [^71]: Abrogata dall’all. n. 4 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
 [^72]: Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
 [^73]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.

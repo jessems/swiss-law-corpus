@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordonnance du 18 décembre 2013 sur le système central d'information sur les visas et sur le système national d'information sur les visas (Ordonnance VIS, OVIS)"
 short: "OVIS"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2014-2-20230901-fr-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système central d’information sur les visas et sur le sy
 
 (Ordonnance VIS, OVIS)
 
-du 18 décembre 2013 (État le 1<sup>er</sup> septembre 2023)
+du 18 décembre 2013 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -340,7 +340,7 @@ Pour autant que l’utilisateur y soit autorisé, une consultation des bases de 
 - a. le système central d’information sur la migration (SYMIC) prévu par l’ordonnance SYMIC du 12 avril 2006[^46];
 - b. le RIPOL prévu par l’ordonnance RIPOL du 26 octobre 2016[^47];
 - c. le Système d’information Schengen (SIS) prévu par l’ordonnance N-SIS du 8 mars 2013[^48];
-- d. la banque de données *Automated Search Facility d**’**Interpol* (ASF-Interpol) prévue par l’ordonnance Interpol du 21 juin 2013[^49];
+- d. la banque de données *Automated Search Facility d’Interpol* (ASF-Interpol) prévue par l’ordonnance Interpol du 21 juin 2013[^49];
 - e. le système d’entrée et de sortie prévu par l’ordonnance du 10 novembre 2021 sur le système d’entrée et de sortie[^50].
 
 ###### Art. 24 VIS Mail
@@ -459,7 +459,7 @@ La responsabilité en cas de dommages liés à l’exploitation d’ORBIS est r�
 La sécurité des données est régie par:
 
 - a.[^66] l’OPDo[^67];
-- b.[^68] l’ordonnance du 27 mai 2020 sur les cyberrisques[^69];
+- b.[^68] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^69];
 - c.[^70] …
 
 ###### Art. 35 Statistiques
@@ -850,8 +850,8 @@ Annexe 4
 [^65]: RS 170.32
 [^66]: Nouvelle teneur selon l’annexe 2 ch. II 7 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^67]: RS 235.11
-[^68]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^69]: RS 120.73
+[^68]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^69]: RS 128.1
 [^70]: Abrogée par l’annexe ch. 4 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
 [^71]: Nouvelle teneur selon le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
 [^72]: Cf. note de bas de page relative à l’art. 2, let. a.
