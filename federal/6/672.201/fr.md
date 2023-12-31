@@ -4,16 +4,16 @@ sr: "672.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163"
 title: "Ordonnance du 22 août 1967 relative à l'imputation d'impôts étrangers prélevés à la source"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
 672.201
 
-Ordonnance <br>relative à l’imputation d’impôts étrangers prélevés à la source **<sup>[^1]</sup>**
+Ordonnance <br>relative à l’imputation d’impôts étrangers prélevés à la source <sup>[^1]</sup>
 
-du 22 août 1967 (Etat le 1<sup>er</sup> janvier 2022)
+du 22 août 1967 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -102,7 +102,7 @@ L’imputation d’impôts étrangers prélevés à la source n’est accordée 
 
 <sup>1</sup> L’imputation d’impôts étrangers prélevés à la source s’effectue sur l’ensemble des impôts perçus par la Confédération, les cantons, les communes et les paroisses et est accordée en un seul montant.
 
-<sup>2</sup> Le montant des impôts étrangers prélevés à la source et imputables correspond à la somme des impôts à la source non récupérables qui ont été perçus dans les États contractants, conformément aux conventions applicables, sur les revenus échus au cours d’une année (année d’échéance); il ne peut toutefois excéder la somme des impôts suisses afférents à ces revenus (montant maximum).
+<sup>2</sup> Le montant des impôts étrangers prélevés à la source et imputables correspond à la somme des impôts à la source non récupérables qui ont été perçus dans les États contractants, conformément aux conventions applicables, sur les revenus échus au cours d’une année (année d’échéance); il ne peut toutefois excéder la somme des impôts suisses afférents à ces revenus (montant maximum). L’impôt complémentaire au sens de l’ordonnance du 22 décembre 2023 sur l’imposition minimale[^20] n’est pas pris en compte pour le calcul du montant maximum.[^21]
 
 <sup>3</sup>
 
@@ -110,7 +110,7 @@ Il est déterminé séparément pour:
 
 - a. les dividendes;
 - b. les intérêts;
-- c. les redevances de licences qui sont imposées en vertu de l’art. 8*a* ou 24*b* LHID[^20];
+- c. les redevances de licences qui sont imposées en vertu de l’art. 8*a* ou 24*b* LHID[^22];
 - d. les redevances de licences qui ne sont pas imposées en vertu de l’art. 8*a* ou 24*b* LHID;
 - e. les revenus de prestations de service;
 - f. les rentes.
@@ -119,21 +119,21 @@ Il est déterminé séparément pour:
 
 ## 2. Montant maximum
 
-### a.[^21] Calcul pour les personnes physiques
+### a.[^23] Calcul pour les personnes physiques
 
-###### Art. 9[^22]
+###### Art. 9[^24]
 
 <sup>1</sup> En ce qui concerne les revenus de la fortune privée, le montant maximum est calculé sur la base des taux appliqués lors du calcul des impôts dus sur les revenus de l’année d’échéance. Le montant maximum est calculé séparément pour les impôts de la Confédération, d’une part, et les impôts des cantons et des communes, d’autre part. Les taux additionnels pour les impôts ecclésiastiques ne sont pas pris en considération.
 
 <sup>2</sup> En ce qui concerne les revenus de la fortune commerciale, le montant maximum est calculé selon l’art. 10; les impôts ecclésiastiques ne sont toutefois pas pris en considération.
 
-<sup>3</sup> Les cantons peuvent prévoir leurs propres tarifs pour le calcul du montant maximum. Ce faisant, ils tiennent compte de l’art. 11, al. 1, LHID[^23]. Ils soumettent leurs tarifs à l’approbation du DFF.
+<sup>3</sup> Les cantons peuvent prévoir leurs propres tarifs pour le calcul du montant maximum. Ce faisant, ils tiennent compte de l’art. 11, al. 1, LHID[^25]. Ils soumettent leurs tarifs à l’approbation du DFF.
 
 <sup>4</sup> Si le requérant prouve que le montant maximum calculé selon l’al. 1 est supérieur au montant accordé sur la base d’un tarif cantonal, la différence doit lui être bonifiée. La preuve de la différence et la demande de remboursement doivent être présentées par écrit à l’autorité fiscale compétente dans un délai de 30 jours à compter du jour où a été notifiée la décision relative à l’imputation d’impôts étrangers prélevés à la source ou la taxation définitive, si celle-ci est établie plus tard.
 
 <sup>5</sup> Le montant maximum ne peut excéder la somme des impôts suisses sur le revenu de l’année d’échéance.
 
-### b.[^24] Calcul pour les personnes morales
+### b.[^26] Calcul pour les personnes morales
 
 ###### Art. 10
 
@@ -141,9 +141,9 @@ Il est déterminé séparément pour:
 
 <sup>2</sup> La fraction d’un impôt sur le bénéfice afférente aux revenus provenant des États contractants se détermine en fractionnant l’impôt selon le rapport existant entre les revenus provenant des États contractants après déduction des intérêts passifs et des dépenses visés à l’art. 11 et l’ensemble du bénéfice net de l’année d’échéance soumis à cet impôt. La fraction ne peut excéder l’impôt effectivement dû.
 
-<sup>3</sup> Si l’impôt sur le bénéfice est imputé à l’impôt sur le capital en vertu de l’art. 30, al. 2, LHID[^25], l’imputation d’impôts étrangers prélevés à la source ne peut pas donner lieu à un impôt cantonal, communal et ecclésiastique inférieur à l’impôt sur le capital avant imputation de l’impôt sur le bénéfice.
+<sup>3</sup> Si l’impôt sur le bénéfice est imputé à l’impôt sur le capital en vertu de l’art. 30, al. 2, LHID[^27], l’imputation d’impôts étrangers prélevés à la source ne peut pas donner lieu à un impôt cantonal, communal et ecclésiastique inférieur à l’impôt sur le capital avant imputation de l’impôt sur le bénéfice.
 
-### c.[^26] Prise en considération des intérêts passifs, des autres dépenses et des déductions fiscales
+### c.[^28] Prise en considération des intérêts passifs, des autres dépenses et des déductions fiscales
 
 ###### Art. 11
 
@@ -161,13 +161,13 @@ Les règles de répartition suivantes s’appliquent à la réduction:
 
 <sup>4</sup> Pour les dividendes et les intérêts touchés par des sociétés de capitaux, des sociétés coopératives, des établissements stables au sens de l’art. 2*a*et des personnes physiques dans leur fortune commerciale, la réduction pour les autres dépenses est fixée à 5 % des dividendes et intérêts comptabilisés.
 
-<sup>5</sup> Pour les produits de licences qui ne sont pas imposés en vertu des art. 8*a* et 24*b* LHID[^27] et les revenus de prestations de service, la réduction pour les intérêts passifs et les autres dépenses est fixée à la moitié du montant brut de ces revenus.
+<sup>5</sup> Pour les produits de licences qui ne sont pas imposés en vertu des art. 8*a* et 24*b* LHID[^29] et les revenus de prestations de service, la réduction pour les intérêts passifs et les autres dépenses est fixée à la moitié du montant brut de ces revenus.
 
 <sup>6</sup> Est réservée la possibilité de prouver que les dépenses effectives visées aux al. 4 ou 5 sont notablement supérieures ou inférieures.
 
 ## 3. ...
 
-###### Art. 12[^28]
+###### Art. 12[^30]
 
 # III. Exercice du droit à l’imputation d’impôts étrangers prélevés à la source
 
@@ -177,15 +177,15 @@ Les règles de répartition suivantes s’appliquent à la réduction:
 
 <sup>1</sup> L’imputation d’impôts étrangers prélevés à la source n’est accordée que sur demande.
 
-<sup>2</sup> La demande doit être présentée selon les prescriptions de l’autorité fiscale du canton dans lequel le requérant résidait à la fin de la période fiscale durant laquelle les revenus sont échus.[^29]
+<sup>2</sup> La demande doit être présentée selon les prescriptions de l’autorité fiscale du canton dans lequel le requérant résidait à la fin de la période fiscale durant laquelle les revenus sont échus.[^31]
 
-<sup>2bis</sup> Les revenus qui font l’objet d’une imposition réduite dans le cadre de l’impôt sur le bénéfice ou sur le revenu doivent être désignés spécialement dans la demande.[^30]
+<sup>2bis</sup> Les revenus qui font l’objet d’une imposition réduite dans le cadre de l’impôt sur le bénéfice ou sur le revenu doivent être désignés spécialement dans la demande.[^32]
 
-<sup>3</sup> Les revenus provenant de la fortune commerciale échus durant l’exercice commercial sont à regrouper dans la même demande.[^31]
+<sup>3</sup> Les revenus provenant de la fortune commerciale échus durant l’exercice commercial sont à regrouper dans la même demande.[^33]
 
 ## 2. Délais
 
-###### Art. 14[^32]
+###### Art. 14[^34]
 
 <sup>1</sup> La demande d’imputation d’impôts étrangers prélevés à la source peut être présentée au plus tôt après l’expiration de la période fiscale au cours de laquelle les revenus sont échus.
 
@@ -195,43 +195,43 @@ Les règles de répartition suivantes s’appliquent à la réduction:
 
 ## 1. Autorités
 
-###### Art. 15[^33]
+###### Art. 15[^35]
 
 L’exécution de l’imputation d’impôts étrangers prélevés à la source incombe aux cantons. Ils désignent les autorités qui sont compétentes pour recevoir les demandes d’imputation d’impôts étrangers prélevés à la source et statuer sur elles.
 
 ## 2. Procédure
 
-### a. Obligations du requérant[^34]
+### a. Obligations du requérant[^36]
 
 ###### Art. 16
 
-Celui qui demande l’imputation d’impôts étrangers prélevés à la source doit renseigner en conscience l’autorité fiscale[^35] sur tous les faits qui peuvent avoir de l’importance pour l’appréciation du droit à l’imputation d’impôts étrangers prélevés à la source. L’art. 48 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^36] (dénommée ci-après «loi sur l’impôt anticipé») est applicable par analogie.
+Celui qui demande l’imputation d’impôts étrangers prélevés à la source doit renseigner en conscience l’autorité fiscale[^37] sur tous les faits qui peuvent avoir de l’importance pour l’appréciation du droit à l’imputation d’impôts étrangers prélevés à la source. L’art. 48 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^38] (dénommée ci-après «loi sur l’impôt anticipé») est applicable par analogie.
 
 ### b. Décision
 
 ###### Art. 17
 
-<sup>1</sup> L’autorité fiscale examine les demandes qui lui sont présentées. Elle dispose à cet effet des mêmes pouvoirs que ceux qui sont attribués pour l’examen des demandes de remboursement de l’impôt fédéral anticipé (art. 50, al. 1 et 3, de la loi sur l’impôt anticipé[^37]).
+<sup>1</sup> L’autorité fiscale examine les demandes qui lui sont présentées. Elle dispose à cet effet des mêmes pouvoirs que ceux qui sont attribués pour l’examen des demandes de remboursement de l’impôt fédéral anticipé (art. 50, al. 1 et 3, de la loi sur l’impôt anticipé[^39]).
 
 <sup>2</sup> Si une demande est rejetée en tout ou en partie, la décision doit être brièvement motivée.
 
-<sup>3</sup> Le montant des impôts étrangers prélevés à la source et imputables est fixé par l’autorité fiscale sous réserve d’un réexamen de la prétention par l’Administration fédérale des contributions (art. 20, al. 3).[^38]
+<sup>3</sup> Le montant des impôts étrangers prélevés à la source et imputables est fixé par l’autorité fiscale sous réserve d’un réexamen de la prétention par l’Administration fédérale des contributions (art. 20, al. 3).[^40]
 
 ### c. Réclamation et recours
 
 ###### Art. 18
 
-Les décisions sur l’imputation d’impôts étrangers prélevés à la source sont soumises aux mêmes moyens de droit que les décisions sur le remboursement par les cantons de l’impôt fédéral anticipé (art. 53 à 56 de la loi sur l’impôt anticipé[^39]).
+Les décisions sur l’imputation d’impôts étrangers prélevés à la source sont soumises aux mêmes moyens de droit que les décisions sur le remboursement par les cantons de l’impôt fédéral anticipé (art. 53 à 56 de la loi sur l’impôt anticipé[^41]).
 
-### d. Paiement ou compensation du montant des impôts étrangers prélevés à la source et imputables[^40]
+### d. Paiement ou compensation du montant des impôts étrangers prélevés à la source et imputables[^42]
 
 ###### Art. 19
 
-<sup>1</sup> Le montant des impôts étrangers prélevés à la source et imputables fixé par l’autorité fiscale est soit versé en espèces soit compensé avec des impôts perçus par la Confédération, le canton, la commune ou la paroisse.[^41]
+<sup>1</sup> Le montant des impôts étrangers prélevés à la source et imputables fixé par l’autorité fiscale est soit versé en espèces soit compensé avec des impôts perçus par la Confédération, le canton, la commune ou la paroisse.[^43]
 
 <sup>2</sup> Les cantons tiennent des registres spéciaux de l’imputation d’impôts étrangers prélevés à la source.
 
-## 3.[^42] Règlement de comptes entre la Confédération et les cantons
+## 3.[^44] Règlement de comptes entre la Confédération et les cantons
 
 ###### Art. 20
 
@@ -242,9 +242,9 @@ Le montant des impôts étrangers prélevés à la source et imputables est rép
 - a. en fonction des taux définis à l’art. 9, al. 1, pour les personnes physiques;
 - b. proportionnellement au montant de l’impôt sur le bénéfice visé à l’art. 10, al. 1, pour les personnes morales.
 
-<sup>2</sup> Les cantons imputent la part de la Confédération à cette dernière. Cette part doit être réduite de la part cantonale aux recettes de l’impôt fédéral direct selon l’art. 196, al. 1, LIFD[^43]. Il appartient aux cantons de répartir entre les cantons et les communes la part des montants de l’imputation qui n’est pas à la charge de la Confédération.
+<sup>2</sup> Les cantons imputent la part de la Confédération à cette dernière. Cette part doit être réduite de la part cantonale aux recettes de l’impôt fédéral direct selon l’art. 196, al. 1, LIFD[^45]. Il appartient aux cantons de répartir entre les cantons et les communes la part des montants de l’imputation qui n’est pas à la charge de la Confédération.
 
-<sup>3</sup> Les art. 57 et 58 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^44] sont applicables au règlement de comptes entre la Confédération et les cantons, ainsi qu’à l’obligation de restituer des versements ou des compensations (art. 19) accordés à tort; l’art. 58, al. 1, 2 et 5, est applicable aussi bien aux montants d’imputation accordés à la charge de la Confédération qu’à ceux qui le sont à la charge d’un canton.
+<sup>3</sup> Les art. 57 et 58 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^46] sont applicables au règlement de comptes entre la Confédération et les cantons, ainsi qu’à l’obligation de restituer des versements ou des compensations (art. 19) accordés à tort; l’art. 58, al. 1, 2 et 5, est applicable aussi bien aux montants d’imputation accordés à la charge de la Confédération qu’à ceux qui le sont à la charge d’un canton.
 
 ###### Art. 21
 
@@ -254,11 +254,11 @@ Le montant des impôts étrangers prélevés à la source et imputables est rép
 
 ###### Art. 22
 
-La revision et la rectification des décisions sur l’imputation d’impôts étrangers prélevés à la source se règlent d’après les art. 59 et 60 de la loi sur l’impôt anticipé[^45].
+La revision et la rectification des décisions sur l’imputation d’impôts étrangers prélevés à la source se règlent d’après les art. 59 et 60 de la loi sur l’impôt anticipé[^47].
 
 # V. …
 
-###### Art. 23[^46]
+###### Art. 23[^48]
 
 # VI. Dispositions finales
 
@@ -266,9 +266,9 @@ La revision et la rectification des décisions sur l’imputation d’impôts é
 
 ###### Art. 24
 
-<sup>1</sup> Le DFF[^47] édicte les dispositions de procédure nécessaires pour l’imputation d’impôts étrangers prélevés à la source.
+<sup>1</sup> Le DFF[^49] édicte les dispositions de procédure nécessaires pour l’imputation d’impôts étrangers prélevés à la source.
 
-<sup>2</sup> En particulier, il approuve les tarifs cantonaux qui sont applicables aux personnes physiques (art. 9, al. 2) et publie la liste des taux d’impôts perçus en vertu d’une convention dans les États contractants et pour lesquels l’imputation d’impôts étrangers prélevés à la source peut être demandée.[^48]
+<sup>2</sup> En particulier, il approuve les tarifs cantonaux qui sont applicables aux personnes physiques (art. 9, al. 2) et publie la liste des taux d’impôts perçus en vertu d’une convention dans les États contractants et pour lesquels l’imputation d’impôts étrangers prélevés à la source peut être demandée.[^50]
 
 ## 2. Entrée en vigueur
 
@@ -278,11 +278,11 @@ La revision et la rectification des décisions sur l’imputation d’impôts é
 
 <sup>2</sup> Elle est applicable aux revenus qui sont échus après le 31 décembre 1966, sauf le cas où une convention prévoit expressément le dégrèvement (art. 1) pour des revenus échus postérieurement à cette date.
 
-<sup>3</sup> …[^49]
+<sup>3</sup> …[^51]
 
-# Disposition finale de la modification du 7 décembre 1981[^50]
+# Disposition finale de la modification du 7 décembre 1981[^52]
 
-# Dispositions finales de la modification du 9 mars 2001[^51]
+# Dispositions finales de la modification du 9 mars 2001[^53]
 
 II
 
@@ -294,11 +294,11 @@ III
 
 <sup>2</sup> Elle entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2001.
 
-# Dispositions transitoires de la modification du 15 octobre 2008[^52]
+# Dispositions transitoires de la modification du 15 octobre 2008[^54]
 
 La présente modification s’applique aux revenus échus après le 31 décembre 2008.
 
-# Disposition transitoire relative à la modification du 13 novembre 2019[^53]
+# Disposition transitoire relative à la modification du 13 novembre 2019[^55]
 
 La présente modification s’applique aux revenus arrivant à échéance après le 31 décembre 2019.
 
@@ -321,37 +321,39 @@ La présente modification s’applique aux revenus arrivant à échéance après
 [^17]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^20]: RS 642.14
-[^21]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^23]: RS 642.14
+[^20]: RS 642.161
+[^21]: Nouvelle teneur selon l’art. 41 de l’O du 22 déc. 2023 sur l’imposition minimal, en vigueur depuis le 1er janv. 2024 (RO 2023 841).
+[^22]: RS 642.14
+[^23]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
 [^25]: RS 642.14
 [^26]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
 [^27]: RS 642.14
-[^28]: Abrogé par le ch. I de l’O du 13 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3873).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^30]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^31]: Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^35]: Nouvelle expression selon le ch. I al. 3 de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^36]: RS 642.21
-[^37]: RS 642.21
-[^38]: Introduit par le ch. I de l’O du 7 déc. 1981 (RO 1981 1996). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^29]: RS 642.14
+[^30]: Abrogé par le ch. I de l’O du 13 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3873).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^32]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^33]: Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^37]: Nouvelle expression selon le ch. I al. 3 de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^38]: RS 642.21
 [^39]: RS 642.21
-[^40]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^40]: Introduit par le ch. I de l’O du 7 déc. 1981 (RO 1981 1996). Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^41]: RS 642.21
 [^42]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^43]: RS 642.11
-[^44]: RS 642.21
-[^45]: RS 642.21
-[^46]: Abrogé par le ch. II 1 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, avec effet au 1er janv. 2022 (RO 2021 704).
-[^47]: Nouvelle expression selon le ch. I al. 4 de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
-[^49]: Abrogé par l’art. 12 de l’O du 7 fév. 1973 relative à la convention germano-suisse de double imposition, avec effet au 1er mars 1973 (RO 1973 294).
-[^50]: RO 1981 1996. Abrogée par le ch. IV 16 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^51]: RO 2001 1060
-[^52]: RO 2008 5073
-[^53]: RO 2019 3873
+[^43]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^45]: RS 642.11
+[^46]: RS 642.21
+[^47]: RS 642.21
+[^48]: Abrogé par le ch. II 1 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, avec effet au 1er janv. 2022 (RO 2021 704).
+[^49]: Nouvelle expression selon le ch. I al. 4 de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
+[^51]: Abrogé par l’art. 12 de l’O du 7 fév. 1973 relative à la convention germano-suisse de double imposition, avec effet au 1er mars 1973 (RO 1973 294).
+[^52]: RO 1981 1996. Abrogée par le ch. IV 16 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^53]: RO 2001 1060
+[^54]: RO 2008 5073
+[^55]: RO 2019 3873
