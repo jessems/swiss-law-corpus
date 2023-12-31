@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.22"
 title: "Verordnung über die Leistungsangebote der Familien-, Kinder- und Jugendförderung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225598/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33703"
 format: "pdf"
 ---
@@ -16,68 +16,70 @@ format: "pdf"
 Verordnung
 über die Leistungsangebote der Familien-, Kinder- und Jugendförderung
 (FKJV)
-vom 24.11.2021 (Stand 01.01.2023)
+vom 24.11.2021 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 316 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)1), Artikel 3 der Verordnung des Bundesrates vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung,
-PAVO)2) und Artikel 46 Absatz 2, Artikel 47 Absatz 2, Artikel 49 Absatz 3, Artikel 58 Absatz 2, Artikel 107 Absatz 3, Artikel 116, Artikel 119 Absatz 2, Artikel
-120 Absatz 2, Artikel 131 und Artikel 138 Absatz 4 des Gesetzes vom 9. März
-2021 über die sozialen Leistungsangebote (SLG)3),
-auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion
+gestützt auf Artikel 316 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)1), Artikel 2 Absatz 2 und Artikel 3 der Verordnung des Bundesrates vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)2), Artikel 8 Absatz 4 des Gesetzes vom 7. März 2022
+über die digitale Verwaltung (DVG)3) sowie Artikel 46 Absatz 2, Artikel 47 Absatz 2, Artikel 49 Absatz 3, Artikel 58 Absatz 2, Artikel 107 Absatz 3, Artikel
+116, Artikel 119 Absatz 2, Artikel 120 Absatz 2, Artikel 131 und Artikel 138 Absatz 4 des Gesetzes vom 9. März 2021 über die sozialen Leistungsangebote
+(SLG)4),
+auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
 1
-Diese Verordnung regelt die Bewilligung und Aufsicht bei Kindertagesstätten
-nach Artikel 107 SLG sowie die Leistungsangebote der Familien-, Kinder- und
-Jugendförderung nach Artikel 37 ff. SLG, namentlich
+Diese Verordnung regelt die Bewilligung und Aufsicht bei Tagesbetreuung
+nach Artikel 107 ff. SLG sowie die Leistungsangebote der Familien-, Kinderund Jugendförderung nach Artikel 37 ff. SLG, namentlich *
 a
 b
+c*
 d
+e
+
+1)
 
 die familienergänzende Kinderbetreuung,
 die offene Kinder- und Jugendarbeit,
+die frühe Förderung,
 die Beratungs- und Informationsangebote für Kinder und Jugendliche mit
 einer Behinderung sowie deren Familien,
-e
 die pädagogisch-therapeutischen Massnahmen.
-2
-Sie findet keine Anwendung auf
-a
-
-Angebote im Geltungsbereich des Gesetzes vom 3. Dezember 2020 über
-die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf
-(KFSG)4),
 
 SR 210
 SR 211.222.338
 3)
-BSG 860.2
+BSG 109.1
 4)
-BSG 213.319
+BSG 860.2
 * Änderungstabellen am Schluss des Erlasses
 21-123
-1)
 2)
 
 860.22
+2
+
+a
 b
 
 2
 
+Sie findet keine Anwendung auf
+Angebote im Geltungsbereich des Gesetzes vom 3. Dezember 2020 über
+die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf
+(KFSG)5),
 Angebote im Geltungsbereich des Volksschulgesetzes vom 19. März
-1992 (VSG)2).
+1992 (VSG)6).
 
 Art. 2
 Erteilung einer Ermächtigung sowie Berichterstattung
 1
 Ermächtigungen an die Gemeinden, Aufwendungen für ein soziales Leistungsangebot im Sinne dieser Verordnung dem Lastenausgleich zuzuführen,
 werden vom Amt für Integration und Soziales (AIS) der Gesundheits-, Sozialund Integrationsdirektion (GSI) verfügt.
-Das AIS kann von ermächtigten Gemeinden regelmässige Berichte zur Zielerreichung verlangen und weitere Vorgaben zur Berichterstattung machen.
 2
 
+Das AIS kann von ermächtigten Gemeinden regelmässige Berichte zur Zielerreichung verlangen und weitere Vorgaben zur Berichterstattung machen.
 Art. 3
 Anpassung und Aufhebung der Ermächtigung
 1
@@ -103,8 +105,10 @@ eine Gemeinde nicht mehr am Gutscheinsystem teilnehmen will.
 2
 Die Anpassung oder Aufhebung der Ermächtigung ist in der Regel sechs Monate im Voraus anzukündigen.
 
-2)
+5)
+6)
 
+BSG 213.319
 BSG 432.210
 
 3
@@ -117,7 +121,7 @@ BSG 432.210
 Art. 4
 Bewilligungspflicht
 1
-Einer Bewilligung als Kindertagesstätte bedarf, wer
+Einer Bewilligung für den Betrieb einer Kindertagesstätte bedarf, wer *
 a
 
 regelmässig tagsüber mehr als ein Kind unter zwölf Jahren ausserhalb eines privaten Haushalts betreut oder
@@ -129,9 +133,8 @@ a
 
 während mindestens zwei Monaten pro Jahr am Stück oder gesamthaft
 39 Wochen pro Jahr angeboten wird sowie
-b
-einen Umfang von mehr als drei Stunden pro Tag oder mehr als sechs
-Stunden pro Woche hat.
+b * einen Umfang pro Kind von mehr als drei Stunden pro Tag oder mehr als
+sechs Stunden pro Woche hat.
 3
 Von der Bewilligungspflicht ausgenommen sind vom Volksschulgesetz erfasste Betreuungsangebote.
 Art. 5
@@ -193,9 +196,9 @@ Infrastruktur
 1
 Standort, Raumangebot, Raumnutzung und Einrichtung der Kindertagesstätte
 sind zur Umsetzung des Angebots geeignet.
-Die Kindertagesstätte erfüllt insbesondere folgende Anforderungen an die Infrastruktur:
 2
 
+Die Kindertagesstätte erfüllt insbesondere folgende Anforderungen an die Infrastruktur:
 a
 b
 
@@ -257,9 +260,10 @@ Versicherungen
 1
 Die Kindertagesstätte hat über diejenigen Versicherungen zu verfügen, die
 das spezifische Betriebsrisiko abdecken.
+2
+
 Sie hat insbesondere eine Haftpflichtversicherung mit ausreichender Deckung
 abzuschliessen.
-2
 
 860.22
 
@@ -295,98 +299,147 @@ Altersdurchmischung.
 Art. 13
 Personal
 1
-Für die Übernahme von Betreuungsverantwortung als qualifiziert gilt folgendes Personal:
-a
-b
+Als Fachpersonal für die Kinderbetreuung (Fachpersonal) gelten Personen
+mit einer Ausbildung in Kindheitspädagogik HF, als Fachfrau oder Fachmann
+Betreuung mit eidgenössischem Fähigkeitszeugnis (EFZ) oder einer mindestens gleichwertigen Ausbildung. *
+2
 
-c
+Als Assistenzpersonal für die Kinderbetreuung (Assistenzpersonal) gelten *
 
-d
-
-Fachfrau oder Fachmann Betreuung mit eidgenössischem Fähigkeitszeugnis (EFZ) oder gleichwertige Ausbildungen,
-bei ausreichendem Lern- und Erfahrungsstand Lernende und Studierende
-einer gleichwertigen höheren Fachausbildung unter 25 Jahren ab dem 2.
-Lehr- oder Studienjahr sowie Lernende und Studierende einer gleichwertigen höheren Fachausbildung ab 25 Jahren,
-Personen, die eine Ausbildungsvereinbarung abgeschlossen haben mit
-dem Ziel, über ein Äquivalenzverfahren ein Eidgenössisches Fähigkeitszeugnis nach Buchstabe a zu erlangen, bei ausreichendem Lern- und Erfahrungsstand und frühestens ab Beginn des Ausbildungsverhältnisses,
-bei Personen unter 25 Jahren zudem frühestens ab einem Jahr berufsspezifischer Arbeitserfahrung,
-Personen, die am 1. Januar 2022 über einen unbefristeten Arbeitsvertrag
-mit der Kindertagesstätte verfügen und in diesem Rahmen Aufgaben mit
-Betreuungsverantwortung übernehmen, bei ausreichendem Lern- und Erfahrungsstand in derselben Kindertagesstätte.
+a * volljährige Personen mit einer Aus- oder Weiterbildung, die ihnen hinreichende Kenntnisse in Pädagogik, Psychologie, Betreuung oder Pflege
+vermittelt hat,
+b * Personen in Ausbildung zu einer Fachperson nach Absatz 1 im zweiten
+und dritten Ausbildungs- bzw. Lehrjahr, wenn sie einen ausreichenden
+Lern- und Erfahrungsstand aufweisen,
+c * volljährige Personen ohne Aus- oder Weiterbildung nach Buchstabe a mit
+mindestens dreijähriger Berufserfahrung in einer Kindertagesstätte oder
+einer bewilligungspflichtigen, sozialpädagogischen Einrichtung, wenn sie
+einen ausreichenden Lern- und Erfahrungsstand aufweisen.
+3
+Personen ohne Qualifikationen nach Absatz 1 und 2 gelten als übriges Personal. *
 
 7
 
 860.22
 
-Als gleichwertig im Sinne von Absatz 1 Buchstabe a gelten anerkannte Ausbildungsabschlüsse als Berufsbildnerin oder Berufsbildner, um Lernende zur
-Fachfrau oder zum Fachmann Betreuung anzuleiten.
+Art. 13a * Betreuungsverantwortung
+1
+Für die Übernahme von Betreuungsverantwortung ist ausschliesslich das
+Fachpersonal qualifiziert.
 2
 
+Assistenzpersonal und Personen in Ausbildung zu einer Fachperson nach Artikel 13 Absatz 1 im ersten Ausbildungs- bzw. Lehrjahr werden nach Massgabe
+der Leitung und unter Aufsicht des anwesenden Fachpersonals in der Kinderbetreuung eingesetzt.
 3
 
-Die GSI kann durch Direktionsverordnung weitere Vorschriften zu den erforderlichen Ausbildungen erlassen.
+Sie dürfen nach Massgabe der Leitung und bei entsprechendem Lern- und
+Erfahrungsstand für einen sachbezogenen, begrenzten Zeitraum allein Kinder
+betreuen, sofern sich Fachpersonal in Rufweite befindet.
+4
+
+Das übrige Personal, ausgenommen die Personen in Ausbildung zu einer
+Fachperson nach Artikel 13 Absatz 1 im ersten Ausbildungs- bzw. Lehrjahr,
+kann nach Massgabe der Leitung und unter Aufsicht des anwesenden Fachpersonals in der Kinderbetreuung eingesetzt werden, sofern die Kinderbetreuung stets gemeinsam mit Fach- oder Assistenzpersonal erfolgt.
 Art. 14
 Leitung
 1
 Auf Leitungsebene verfügt die Kindertagesstätte über Kompetenz in Personal- und Betriebsführung sowie in Pädagogik.
-Als Nachweis über Führungskompetenz gelten Aus- und Weiterbildungstitel
-im Umfang von mindestens 300 Lernstunden, die mindestens die Inhalte Führungsrollen und -aufgaben, Teamentwicklung, Teamdynamik, Mitarbeiterförderung und -beurteilung, Organisations- und Qualitätsentwicklung, betriebswirtschaftliche Grundlagen sowie Arbeitsrecht abdecken.
 2
 
+Als Nachweis über Führungskompetenz gelten Aus- und Weiterbildungstitel
+im Umfang von mindestens 300 Lernstunden, die mindestens die Inhalte Führungsrollen und -aufgaben, Teamentwicklung, Teamdynamik, Mitarbeiterförderung und -beurteilung, Organisations- und Qualitätsentwicklung, betriebswirtschaftliche Grundlagen sowie Arbeitsrecht abdecken.
 3
 
 Als Nachweis über pädagogische Kompetenzen gelten ein Abschluss nach
 Artikel 13 Absatz 1 Buchstabe a sowie drei Jahre (Vollzeitäquivalent) Berufserfahrung in dieser Funktion.
 Art. 15
-Betreuungsschlüssel
 1
-Pro Gruppe muss für die Betreuung der Kinder mindestens das folgende für
-die Übernahme von Betreuungsverantwortung qualifizierte Personal anwesend
-sein:
-a
-b
-c
+…*
 
-für 1 bis 5 Plätze: eine Person,
-für 6 bis 14 Plätze: zwei Personen,
-für zusätzliche 1 bis 7 Plätze: jeweils eine Person.
+Betreuungsschlüssel
+
+1a
+
+Für die Betreuung der Kinder in der Kindertagesstätte muss mindestens das
+folgende Fach- und Assistenzpersonal in der unmittelbaren Kinderbetreuung
+eingesetzt sein (Betreuungsschlüssel): *
+Total
+
+davon Fachpersonen
+
+bei belegten Plätzen wie folgt
+
+1
+
+1
+
+1 bis 5
+
+860.22
+
+8
+
+Total
+
+davon Fachpersonen
+
+bei belegten Plätzen wie folgt
+
 2
-Für die gesamte Kindertagesstätte muss für die Betreuung der Kinder mindestens das folgende für die Übernahme von Betreuungsverantwortung qualifizierte Personal anwesend sein:
-a
-b
-c
 
-für 1 bis 5 Plätze: eine Person,
-für 6 bis 12 Plätze: zwei Personen,
-für zusätzliche 1 bis 6 Plätze: jeweils eine Person.
+1
+
+6 bis 12
+
 3
+
+2
+
+13 bis 18
+
+4
+
+2
+
+19 bis 24
+
+5
+
+3
+
+25 bis 30
+
+6
+
+3
+
+31 bis 36
+
+2
+
+In Kindertagesstätten mit mehr als 36 Plätzen muss in der Kinderbetreuung
+zusätzliches Fach- und Assistenzpersonal entsprechend dem Betreuungsschlüssel nach Absatz 1a eingesetzt werden. *
+2a
+
+Übriges Personal wird beim Betreuungsschlüssel nach Absatz 1a nicht berücksichtigt. *
+3
+
 Bei der Beurteilung des Betreuungsschlüssels sind die Plätze wie folgt zu berechnen:
 a
 b
 c
+d
+e
 
 für Kinder unter zwölf Monaten: 1,5 Plätze,
 für Kinder ab zwölf Monaten vor dem Eintritt in den Kindergarten: 1 Platz,
 für Kinder ab Eintritt in den Kindergarten bis und mit 2. Klasse: 0,75 Plätze,
-
-860.22
-d
-e
-
-8
-
 für Kinder ab der dritten Klasse: 0,5 Plätze,
 für Kinder mit besonderen Bedürfnissen unabhängig vom Alter: 1,5 Plätze.
 
-Art. 16
-Betreuung durch Lernende
-1
-Eine Gruppe darf von Lernenden oder Studierenden einer gleichwertigen höheren Fachausbildung im ersten oder zweiten Lehr- oder Studienjahr nur
-gemeinsam mit mindestens einer qualifizierten Person im Sinne von Artikel 13
-Absatz 1 Buchstabe a betreut werden.
-Lernende im dritten Lehrjahr und Personen ohne spezifische Ausbildung können Gruppen nach Massgabe der Leitung alleine betreuen, es muss aber immer eine qualifizierte Person im Sinne von Artikel 13 Absatz 1 Buchstabe a in
-unmittelbarer Nähe anwesend sein.
-2
+Art. 16 *
+
+…
 
 Art. 17
 Sicherheitsvorkehrungen
@@ -395,12 +448,19 @@ Alle potenziell für Kinder gefährlichen Bereiche sind zu sichern, insbesondere
 die Folgenden:
 a
 
+b
+
 Türen und Fenster sind so gesichert, dass Kinder selbstständig nur in
 ebenfalls kindersichere Bereiche wechseln können. Die Abläufe beim Öffnen von Türen und Fenstern sind so zu gestalten, dass für die Kinder keine Gefahr besteht.
-b
 Alle für Kinder zugänglichen Stromquellen sind gegen Zugriff zu schützen.
 Mindestens in den Nasszellen sind die Stromleitungen zusätzlich mit einem Fehlerstrom-Schutzschalter zu sichern.
+
+9
+
+860.22
+
 2
+
 Sämtliche Chemikalien sind auch während ihrer Benutzung ausserhalb der
 Reichweite von Kindern zu halten.
 Art. 18
@@ -410,30 +470,24 @@ Die Kindertagesstätte verfügt über einen den Erziehungsberechtigten zugängli
 a
 b
 c
-d
-e
-f
 
 Vorgehen bei einer Erkrankung eines Kindes,
 Vorgehen bei einer allergischen Reaktion eines Kindes,
 Vorgehen bei einem Unfall mit Verletzungsfolge für eines oder mehrere
 Kinder,
+d
 Vorgehen im Falle eines Brands,
+e
 Bezeichnung einer Kontaktärztin oder eines Kontaktarztes,
+f
 Regelungen für Notsituationen in Randstunden.
-
-9
-
-860.22
-
-Die Mitarbeiterinnen und Mitarbeiter müssen den Notfallplan kennen und anwenden können.
 2
-
+Die Mitarbeiterinnen und Mitarbeiter müssen den Notfallplan kennen und anwenden können.
 3
 
-Alle Mitarbeiterinnen und Mitarbeiter mit Betreuungsverantwortung müssen
-Kenntnisse in der Kindernothilfe besitzen und diese mindestens alle zwei Jahre
-auffrischen.
+Das Fachpersonal, das Assistenzpersonal sowie Personen in Ausbildung zu
+einer Fachperson nach Artikel 13 Absatz 1 im ersten Ausbildungs- bzw. Lehrjahr müssen Kenntnisse in der Kindernothilfe besitzen und diese mindestens
+alle zwei Jahre auffrischen. *
 Art. 19
 Schutz vor Grenzüberschreitungen
 1
@@ -441,10 +495,19 @@ Kindertagesstätten
 a
 
 dürfen keine Mitarbeiterinnen und Mitarbeiter beschäftigen, die eine Straftat begangen haben, aufgrund der das Kindeswohl gefährdet erscheint,
-b
-holen zu diesem Zweck von allen Mitarbeiterinnen und Mitarbeitern vor
-der Anstellung und anschliessend mindestens alle fünf Jahre einen Privatund einen Sonderprivatauszug aus dem Strafregister ein.
+b * melden dem AIS zu diesem Zweck von allen Mitarbeiterinnen und Mitarbeitern rechtzeitig im Voraus oder spätestens bei Vertragsunterzeichnung
+und danach jährlich die Personalien zur Überprüfung des Leumunds
+durch Einsicht in den Behördenauszug 2 aus dem Strafregister,
+c * stellen Arbeitsverträge, die vor abgeschlossener Leumundsprüfung unterzeichnet werden, unter den Vorbehalt, dass der Behördenauszug 2 zum
+Zeitpunkt der erstmaligen Überprüfung im Zusammenhang mit dem Anstellungsverfahren keine Hinweise auf Straftaten nach Buchstabe a enthält,
+d * stellen sicher, dass neue Mitarbeiterinnen und Mitarbeiter vor abgeschlossener Leumundsprüfung nie allein, sondern nur gemeinsam mit Fachoder Assistenzpersonal in der Kinderbetreuung eingesetzt werden.
+
+860.22
+
+10
+
 2
+
 Jede Kindertagesstätte muss über eine Selbstverpflichtungserklärung verfügen, die von allen Mitarbeiterinnen und Mitarbeitern datiert unterschrieben wird
 und folgende Aspekte abdeckt:
 a
@@ -470,34 +533,31 @@ Die Kindertagesstätten haben bei der Abgabe von Getränken und Nahrungsmitteln 
 Art. 21
 Gesuch
 1
-Das Gesuch um Erteilung einer Betriebsbewilligung ist elektronisch auf dem
-amtlichen Formular, das vom AIS zur Verfügung gestellt wird, einzureichen.
-
-860.22
-
-10
-
-Ebenfalls elektronisch einzureichen sind alle zur Beurteilung des Gesuchs erforderlichen Beilagen, insbesondere
+Das Gesuch um Erteilung einer Betriebsbewilligung ist über die vom AIS zur
+Verfügung gestellte Webapplikation einzureichen. *
 2
 
+Ebenfalls über diese Webapplikation einzureichen sind alle zur Beurteilung
+des Gesuchs erforderlichen Beilagen, insbesondere *
 a
 b
 c
-d
-e
-
-f
 
 Angaben zum Zweck und zur rechtlichen Form der Kindertagesstätte,
 eine Dokumentation zur Betriebsorganisation,
 eine Dokumentation des Standorts mit Mietvertrag sowie Protokoll über
 erfolgte Sicherungsmassnahmen,
+d
 ein pädagogisches Konzept,
-die Anstellungsverträge und Qualifikationsnachweise der Leitungen sowie
-der Mitarbeiterinnen und Mitarbeiter einschliesslich Nachweise über den
-Besuch von Kindernothilfekursen, Privat- und Sonderprivatauszüge sowie
-Selbstverpflichtungserklärungen,
+e * die Personalien, Anstellungsverträge und Qualifikationsnachweise der
+Leitungen sowie der Mitarbeiterinnen und Mitarbeiter einschliesslich
+Nachweise über den Besuch von Kindernothilfekursen sowie Selbstverpflichtungserklärungen,
+f
 ein Notfallplan.
+
+11
+
+860.22
 
 Art. 22
 Überprüfung der Bewilligungsvoraussetzungen
@@ -511,9 +571,10 @@ Art. 23
 Bewilligungserteilung
 1
 Sind die Bewilligungsvoraussetzungen erfüllt, wird die Bewilligung erteilt.
+2
+
 Verfügt eine Kindertagesstätte über mehrere Standorte, wird eine einzige Bewilligung ausgestellt, wenn die Mitarbeiterinnen und Mitarbeiter der Standorte
 einer einzigen Leitung mit direkter Führungsverantwortung unterstehen.
-2
 
 2.1.4 Betriebsführung
 Art. 24
@@ -525,51 +586,50 @@ a
 b
 c
 d
+e
+f
 
 die zum Betrieb der Kindertagesstätte notwendigen strategischen Grundlagen aktuell sind,
 die Infrastruktur jederzeit in einem für die Erbringung des Angebots geeigneten Zustand ist,
 die Leitungsfunktionen durch Personen besetzt sind, die über die nach Artikel 13 und 14 erforderliche Aus- und Weiterbildung sowie die erforderliche Berufs- und Führungserfahrung verfügen,
 das pädagogische Konzept durch alle Mitarbeiterinnen und Mitarbeiter
 eingehalten wird,
-
-11
-
-860.22
-
-e
-
 das physische und psychische Wohlergehen der Kinder jederzeit gesichert ist,
 die Aufgaben, Verantwortlichkeiten und Kompetenzen der Leitungspersonen klar umschrieben und voneinander abgegrenzt sind.
-
-f
 
 Art. 25
 Meldepflichten
 1
-Zusätzlich zu den Meldepflichten nach Artikel 18 PAVO sind dem AIS unverzüglich zu melden
+Zusätzlich zu den Meldepflichten nach Artikel 17 Absatz 3 und Artikel 18 PAVO sind dem AIS unverzüglich zu melden *
 a
 b
-c
 
 Änderungen des pädagogischen Konzepts,
 ausserordentliche Ereignisse, die den Betrieb der Kindertagesstätte oder
 das Wohl einzelner oder mehrerer betreuter Kinder wesentlich beeinträchtigen können sowie damit zusammenhängende getroffene Massnahmen,
+
+860.22
+c
+
+12
+
 schwere Grenzverletzungen oder ein entsprechender Verdacht sowie damit zusammenhängende getroffene Massnahmen.
 
 2.1.5 Aufsicht
 Art. 26
 Kontrollen
 1
-Das AIS führt in den Kindertagestätten regelmässig und in der Regel unangemeldete Kontrollen vor Ort durch.
-Es hat das Recht, jederzeit aktuelle Betreibungsregisterauszüge zu verlangen, die Buchhaltung einzusehen sowie Zwischenjahresabschlüsse anzufordern.
+In den Kindertagestätten werden regelmässig und in der Regel unangemeldete Kontrollen vor Ort durchgeführt. *
 2
 
+Das AIS oder die mit der Kontrolle beauftragte Stelle hat das Recht, jederzeit
+aktuelle Betreibungsregisterauszüge zu verlangen, die Buchhaltung einzusehen sowie Zwischenjahresabschlüsse anzufordern. *
 3
 
 a
 b
 
-Dem AIS
+Dem AIS oder der mit der Kontrolle beauftragten Stelle *
 ist der Zugang zu allen Räumlichkeiten zu gewähren und das Gespräch
 mit allen anwesenden Kindern, Erziehungsberechtigten sowie Mitarbeiterinnen und Mitarbeitern zu ermöglichen,
 sind sämtliche Unterlagen, die zur Wahrnehmung der Aufsicht erforderlich
@@ -589,13 +649,426 @@ es die sofortige Schliessung des Betriebs an.
 2
 Die Frist nach Absatz 1 Buchstabe a wird in Abhängigkeit des Schweregrads
 der Missstände festgelegt.
+3
+
+Erfolgt innert Frist keine Beseitigung der Missstände, entzieht das AIS die Bewilligung.
+
+2.1a Betreuung in Tagesfamilien *
+2.1a.1 Allgemeines *
+Art. 27a * Begriffe
+1
+Personen, die entsprechend Artikel 12 PAVO Kinder unter zwölf Jahren gegen Entgelt regelmässig tagsüber in ihrem Haushalt betreuen, gelten als
+Betreuungspersonen in Tagesfamilien.
+
+13
+2
 
 860.22
 
-12
+Nicht als Betreuung im Sinne von Absatz 1 gelten
 
-Erfolgt innert Frist keine Beseitigung der Missstände, entzieht das AIS die Bewilligung.
+a
+
+die Betreuung von Kindern, die im gleichen Haushalt wie die betreuende
+Person leben,
+b
+die Betreuung durch Personen, die in gerader Linie im ersten oder zweiten Grad oder in der Seitenlinie im zweiten oder dritten Grad mit dem
+betreuten Kind verwandt sind,
+c
+die Unterbringung bei Pflegeeltern gemäss Artikel 8 KFSG.
 3
+Als regelmässig im Sinne von Absatz 1 gilt die Betreuung eines Kindes, die
+a
+b
+
+während mindestens zwei Monaten pro Jahr am Stück oder gesamthaft
+39 Wochen pro Jahr stattfindet und
+einen Umfang von mehr als drei Stunden pro Tag oder mehr als sechs
+Stunden pro Woche hat.
+
+Art. 27b * Übernachtung in Tagesfamilien
+1
+Die regelmässige Betreuung gegen Entgelt von Kindern unter zwölf Jahren im
+eigenen Haushalt auch während der Nacht kann in Abweichung von Artikel 27a
+Absatz 1 als Tagesfamilienbetreuung gelten, solange das Angebot nicht unter
+die Bewilligungspflicht nach Artikel 8 KFSG fällt.
+Art. 27c * Zuständigkeiten
+1
+Zuständige Behörde nach Artikel 12 PAVO ist das AIS.
+2
+
+Bei Betreuungspersonen in Tagesfamilien, die bei einer Tagesfamilienorganisation angestellt sind, obliegt die Wahrnehmung der operationellen Aufsichtsaufgaben nach den Vorgaben des AIS der entsprechenden Tagesfamilienorganisation.
+Art. 27d * Meldepflicht
+1
+Das Angebot der Kinderbetreuung in Tagesfamilien ist meldepflichtig nach Artikel 12 PAVO.
+2
+
+Betreuungspersonen in Tagesfamilien, die nicht bei einer Tagesfamilienorganisation angestellt sind, melden dem AIS zur Erfüllung der Pflicht nach Absatz
+1 ihr Betreuungsangebot einen Monat im Voraus mindestens unter
+a
+b
+c
+
+Einreichung einer Kopie der gültigen Identitätskarte oder des gültigen Reisepasses, bei ausländischen Personen einer Kopie der Aufenthalts- oder
+Niederlassungsbewilligung,
+Angabe des Zeitpunkts, wann die Betreuung aufgenommen wird,
+Angabe von Anzahl und Alter der betreuten Tageskinder einschliesslich
+des jeweiligen Betreuungsumfangs,
+
+860.22
+
+14
+
+d
+
+Angabe von Anzahl und Alter aller sich regelmässig im Haushalt aufhaltenden Personen (inkl. Familienmitgliedern),
+e
+Angabe von Name und Geburtsdatum aller zu ihrem Haushalt gehörenden, volljährigen Personen,
+f
+Angabe der eigenen AHV-Nummer sowie der AHV-Nummer aller zu ihrem
+Haushalt gehörenden, volljährigen und in die Kinderbetreuung involvierten
+Personen,
+g
+Einreichung einer von ihnen und allen zu ihrem Haushalt gehörenden,
+volljährigen Personen unterzeichneten Selbstverpflichtungserklärung nach
+Artikel 19 Absatz 2,
+h
+Angabe von Informationen zu den Wohnverhältnissen (Adresse, Wohnfläche und Anzahl Zimmer).
+3
+Für Betreuungspersonen in Tagesfamilien, die bei einer Tagesfamilienorganisation angestellt sind, erfolgt die Meldung an das AIS durch die entsprechende
+Tagesfamilienorganisation durch Übermittlung der Personalien.
+
+2.1a.2 Voraussetzungen *
+Art. 27e * Anforderungen
+1
+Betreuungspersonen in Tagesfamilien und die zu ihrem Haushalt gehörenden
+Personen müssen durch ihre Persönlichkeit, Gesundheit, erzieherische Eignung und Wohnverhältnisse Gewähr für eine gute Betreuung von allen anwesenden Kindern bieten.
+2
+
+Betreuungspersonen in Tagesfamilien üben die Kinderbetreuung in eigener
+Person aus.
+3
+
+Sie müssen vor oder während des ersten Jahres ihrer Betreuungstätigkeit
+einen Grundbildungskurs für Betreuungspersonen in Tagesfamilien und einen
+Kindernothilfekurs absolvieren.
+4
+
+Betreuungspersonen in Tagesfamilien und die zu ihrem Haushalt gehörenden
+Personen dürfen keine Straftat begangen haben, aufgrund der das Kindeswohl
+gefährdet erscheint, was vor Beginn der Tätigkeit und danach jährlich zu überprüfen ist
+a
+b
+
+durch Einsichtnahme des AIS in den Behördenauszug 2 aus dem Strafregister, soweit nach Bundesrecht zulässig, andernfalls
+durch Einverlangen eines Privatauszugs aus dem Strafregister.
+
+15
+
+860.22
+
+Art. 27f * Betreuungsplätze in Tagesfamilien
+1
+Die maximal zulässige Anzahl Betreuungsplätze, die von Betreuungspersonen in Tagesfamilien gleichzeitig besetzt werden dürfen, ergibt sich aus Artikel
+4 Absatz 1 Buchstabe b.
+2
+
+Bei Beurteilung der nach Absatz 1 maximal belegbaren Betreuungsplätze
+sind alle anwesenden Kinder mitzuzählen, insbesondere auch eigene und unentgeltlich betreute Kinder unter zwölf Jahren sowie Kinder in Pflegeverhältnissen.
+3
+
+Entsprechend ihrem unterschiedlichen Betreuungsbedarf belegen in Tagesfamilien
+a
+b
+c
+
+Kinder unter zwölf Monaten eineinhalb Betreuungsplätze,
+Kinder über zwölf Monaten und unter zwölf Jahren einen Betreuungsplatz,
+Kinder mit besonderen Bedürfnissen unabhängig des Alters eineinhalb
+Betreuungsplätze,
+d
+Pflegekinder unter zwölf Jahren eineinhalb Betreuungsplätze,
+e
+gegen Entgelt betreute Kinder im schulpflichtigen Alter ab zwölf Jahren
+bei gleichzeitiger Anwesenheit von Kindern unter zwölf Jahren einen halben Betreuungsplatz.
+4
+In Abweichung von Absatz 1 dürfen in Tagesfamilien während der Mittagstischbetreuung
+a
+b
+
+sieben Betreuungsplätze belegt werden oder
+zehn Betreuungsplätze belegt werden, sofern zusätzlich eine weitere zum
+Haushalt gehörende, volljährige Person anwesend ist.
+
+2.1a.3 Aufsicht *
+Art. 27g *
+1
+Im Rahmen der operationellen Aufsichtsaufgaben werden in Tagesfamilien so
+oft als nötig, mindestens aber einmal jährlich Kontrollen vor Ort durchgeführt
+und darüber Protokoll geführt.
+2
+
+Falls erforderlich, erlässt das AIS eine Verfügung nach Artikel 12 Absatz 3
+PAVO.
+3
+
+Im Übrigen gelten die Artikel 26 und 27 sinngemäss.
+
+860.22
+
+16
+
+2.1b Bewilligung und Aufsicht Tagesfamilienorganisationen *
+2.1b.1 Allgemeines *
+Art. 27h * Bewilligungspflicht
+1
+Einer Bewilligung für den Betrieb einer Tagesfamilienorganisation bedarf, wer
+die regelmässige Betreuung von Kindern durch die bei ihnen angestellten
+Betreuungspersonen in Tagesfamilien vermittelt.
+Art. 27i * Zuständige Behörde
+1
+Das AIS ist zuständige Bewilligungs- und Aufsichtsbehörde für alle Tagesfamilienorganisationen nach Artikel 27h.
+2
+
+a
+b
+
+Es ist in diesem Bereich zuständig für
+die Erteilung und den Entzug von Bewilligungen für Tagesfamilienorganisationen,
+die Anordnung von Massnahmen gegen Inhaberinnen und Inhaber einer
+Bewilligung.
+
+2.1b.2 Bewilligungsvoraussetzungen *
+Art. 27k * Grundsätze
+1
+Die Bewilligung für den Betrieb einer Tagesfamilienorganisation setzt voraus,
+dass
+a
+
+die organisatorischen Grundsätze und Betriebsprozesse so beschrieben
+sind, dass die Tagesfamilienorganisation ihre Aufgaben umfassend und in
+erforderlicher Qualität erfüllen kann,
+b
+ein pädagogisches Konzept vorliegt, das die Förderung des Kindeswohls
+gewährleistet und festlegt, nach welchen anerkannten pädagogischen
+Grundsätzen die Kinderbetreuung ausgerichtet wird,
+c
+die Tagesfamilienorganisation über ausreichend Personal zur Erfüllung ihrer Aufgaben mit den erforderlichen fachlichen Kompetenzen und Qualifikationen verfügt,
+d
+die Tagesfamilienorganisation über eine solide wirtschaftliche Grundlage
+verfügt, die einen längerfristigen Bestand des Betriebs sicherstellt.
+2
+Folgende Aspekte der Betriebsorganisation sind geregelt und für die Erziehungsberechtigten einsehbar:
+a
+b
+
+die rechtliche Organisation,
+die Zuständigkeiten und Verantwortlichkeiten,
+
+17
+
+860.22
+
+c
+d
+e
+
+die Sicherstellung der Qualität in allen relevanten Bereichen,
+die Zusammenarbeit mit den Erziehungsberechtigten,
+sämtliche von den Erziehungsberechtigten zu tragenden Kosten im Zusammenhang mit der Betreuung.
+3
+Für die erforderlichen fachlichen Kompetenzen und Qualifikationen gelten in
+einer Tagesfamilienorganisation die folgenden Mindestanforderungen an das
+Personal:
+a
+b
+c
+d
+
+Die Geschäftsleitung verfügt über Kompetenzen in Personal- und
+Betriebsführung.
+Vermittlerinnen und Vermittler verfügen über eine Grundausbildung mit
+EFZ und haben zudem einen Lehrgang «Vermittlerin/Vermittler von Tagesfamilien» absolviert.
+Betreuungspersonen in Tagesfamilien haben einen Grundbildungskurs für
+Betreuungspersonen in Tagesfamilien und einen Kindernothilfekurs absolviert.
+Mitarbeiterinnen und Mitarbeiter der Tagesfamilienorganisation verfügen
+über einen Abschluss in Kindheitspädagogik HF, als Fachfrau oder Fachmann Betreuung EFZ oder eine mindestens gleichwertige Ausbildung
+wenn sie
+1
+Aufsichtsaufgaben wahrnehmen,
+2
+zuständig sind für fachliche Beratung und Begleitung der Betreuungspersonen in Tagesfamilien.
+
+Art. 27l * Schutz vor Grenzüberschreitungen
+1
+Tagesfamilienorganisationen dürfen keine Mitarbeiterinnen und Mitarbeiter
+beschäftigen, die eine Straftat begangen haben, aufgrund der das Kindeswohl
+gefährdet erscheint.
+2
+
+a
+
+b
+
+Zu diesem Zweck
+melden sie dem AIS von allen in die Kinderbetreuung involvierten Personen in ihren Tagesfamilien vor deren erstmaligen Betreuungstätigkeit und
+danach jährlich die Personalien zur Überprüfung des Leumunds durch
+Einsicht in den Behördenauszug 2 aus dem Strafregister,
+melden sie dem AIS von der geschäftsführenden sowie den mit der Vermittlung, der Aufsicht oder der Beratung und Begleitung der Betreuungspersonen in Tagesfamilien betrauten Personen vor deren Anstellung und
+danach mindestens alle fünf Jahre die Personalien zur Überprüfung des
+Leumunds durch Einsicht in den Behördenauszug 2 aus dem Strafregister,
+
+860.22
+
+18
+
+c
+
+holen sie von allfälligen weiteren zum Haushalt ihrer Betreuungspersonen
+in Tagesfamilien gehörenden, volljährigen Personen vor der erstmaligen
+Betreuungstätigkeit in dieser Tagesfamilie und danach jährlich einen Privatauszug aus dem Strafregister ein.
+3
+Jede Tagesfamilienorganisation verfügt über eine Selbstverpflichtungserklärung nach Artikel 19 Absatz 2, die von allen Betreuungspersonen in Tagesfamilien, von allfälligen weiteren zum Haushalt ihrer Betreuungspersonen in Tagesfamilien gehörenden, volljährigen Personen sowie von der geschäftsführenden
+und den mit der Vermittlung, der Aufsicht oder der Beratung und Begleitung der
+Betreuungspersonen in Tagesfamilien betrauten Personen datiert unterschrieben wird.
+
+2.1b.3 Bewilligungsverfahren *
+Art. 27m * Gesuch
+1
+Das Gesuch um Erteilung einer Bewilligung für den Betrieb einer Tagesfamilienorganisation ist dem AIS über die vom AIS zur Verfügung gestellte Webapplikation einzureichen.
+2
+
+Ebenfalls über diese Webapplikation einzureichen sind alle zur Beurteilung
+des Gesuchs erforderlichen Beilagen, insbesondere
+a
+
+b
+c
+d
+e
+f
+
+Angaben und Unterlagen zur gesuchstellenden Person,
+1
+bei juristischen Personen: Rechtsform, Statuten, aktuelle Auszüge
+aus Handelsregister und Betreibungsregister, Organe,
+2
+bei natürlichen Personen: Aktueller Auszug aus dem Betreibungsregister und Kopie einer gültigen Identitätskarte oder eines gültigen
+Reisepasses bzw. bei ausländischen Personen Kopie der Aufenthalts- oder Niederlassungsbewilligung,
+eine Dokumentation zur Betriebsorganisation,
+ein pädagogisches Konzept,
+ein Konzept zur Sicherstellung der Betreuungsqualität,
+die Eröffnungsbilanz, das Budget für das erste Betriebsjahr und ein Finanzplan über die ersten drei Betriebsjahre,
+die Personalien sowie die Anstellungsverträge und die Qualifikationsnachweise der geschäftsführenden und der mit der Vermittlung, der Aufsicht
+oder der Beratung und Begleitung der Betreuungspersonen in Tagesfamilien betrauten Personen der TFO,
+
+19
+
+860.22
+
+g
+
+von den geschäftsführenden und den mit der Vermittlung, der Aufsicht
+oder der Beratung und Begleitung der Betreuungspersonen in Tagesfamilien betrauten Personen der TFO unterzeichnete Selbstverpflichtungserklärungen nach Artikel 19 Absatz 2.
+
+Art. 27n * Bewilligungserteilung
+1
+Das AIS prüft, ob die Anforderungen für die Erteilung der Bewilligung für den
+Betrieb einer Tagesfamilienorganisation erfüllt sind.
+2
+
+Sind die Bewilligungsvoraussetzungen erfüllt, wird die Bewilligung erteilt.
+
+2.1b.4 Betriebsführung *
+Art. 27o * Aufgaben der Tagesfamilienorganisation
+1
+Der Betrieb einer Tagesfamilienorganisation beinhaltet insbesondere die Erfüllung der nachfolgenden Aufgaben:
+a
+b
+c
+d
+e
+f
+g
+
+h
+i
+
+Abschliessen von Arbeitsverträgen mit Betreuungspersonen in Tagesfamilien, welche die Anforderungen nach Artikel 27e erfüllen,
+Vermitteln einer regelmässigen Betreuung von Kindern durch bei ihr
+angestellte Betreuungspersonen in Tagesfamilien,
+Abschliessen der Betreuungsverträge mit den Erziehungsberechtigten,
+Rechnungsstellung über die Betreuungskosten bei den Erziehungsberechtigten,
+fachliche Begleitung der Betreuungspersonen in Tagesfamilien,
+Sicherstellen der Betreuungsqualität,
+Sicherstellen eines Weiterbildungsangebots für Vermittlerinnen und Vermittler, Betreuungspersonen in Tagesfamilien und Mitarbeiterinnen und
+Mitarbeiter mit Aufsichts- und Beratungsaufgaben sowie Gewährleistung,
+dass dieses regelmässig genutzt wird,
+Gewährleisten, dass für Betreuung nach Artikel 27a Absatz 2 durch bei
+der Tagesfamilienorganisation angestellte Betreuungspersonen in Tagesfamilien keine Betreuungsgutscheine entgegengenommen werden,
+Durchführen und Dokumentieren der operationellen Aufsichtsaufgaben
+nach Artikel 27c Absatz 2.
+
+Art. 27p * Meldepflichten
+1
+Die Tagesfamilienorganisationen stellen den Vollzug der Meldepflicht nach
+Artikel 12 Absatz 1 PAVO sicher, indem sie dem AIS unverzüglich nach Abschluss des Arbeitsvertrags die Personalien und die Wohnadresse der Betreuungsperson in Tagesfamilien übermitteln.
+
+860.22
+2
+
+20
+
+Sie sind verpflichtet, dem AIS
+
+a
+
+jährlich ein Verzeichnis mit den Personalien aller in die Kinderbetreuung
+involvierten Personen in ihren Tagesfamilien zuzustellen,
+b
+Meldung zu machen bei festgestellten Mängeln oder Schwierigkeiten bei
+der Tagesfamilienbetreuung, die sich nicht im Rahmen ihrer arbeitsrechtlichen Weisungsbefugnis beheben lassen,
+c
+Meldung zu machen bei Kündigung eines Anstellungsverhältnisses mit einer Betreuungsperson in Tagesfamilien aufgrund von Mängeln oder
+Schwierigkeiten.
+3
+Wesentliche Änderungen, welche die Bewilligungsvoraussetzungen betreffen,
+sind dem AIS rechtzeitig im Voraus zu melden.
+Art. 27q * Entschädigung
+1
+Für die Wahrnehmung der operationellen Aufsichtsaufgaben nach Artikel 27c
+Absatz 2 werden die Tagesfamilienorganisationen mit einem jährlichen
+Pauschalbetrag von 200 Franken pro Tagesfamilie entschädigt.
+2
+
+Bei unterjähriger Anstellung oder Kündigung einer Betreuungsperson in Tagesfamilien wird die Entschädigung nur geschuldet, wenn in diesem Jahr mindestens der standardisierte jährliche Aufsichtsbesuch einschliesslich Protokollierung stattgefunden hat.
+3
+
+Die GSI passt die Pauschale gemäss Absatz 1 jährlich dem für das Kantonspersonal beschlossenen Lohnsummenwachstum an.
+
+2.1b.5 Aufsicht *
+Art. 27r *
+1
+Das AIS
+a
+
+prüft regelmässig die für die Bewilligung der Tagesfamilienorganisation
+massgeblichen Dokumente, die Dokumentation der Aufsichtstätigkeit
+nach Artikel 27c Absatz 2 sowie allfällige weitere verlangte Unterlagen,
+b
+bildet sich falls erforderlich auf weitere geeignete Weise, insbesondere
+durch Kontrolle vor Ort, Besprechungen und Erkundigungen, ein Urteil
+über die ausgeübte Tätigkeit der Tagesfamilienorganisation.
+2
+Es kann im Rahmen seiner Aufsicht über die Tagesfamilienorganisation auch
+stichprobenweise Besuche nach Artikel 27g bei deren Tagesfamilien durchführen.
+3
+
+Im Übrigen gelten die Artikel 26 und 27 sinngemäss.
+
+21
+
+860.22
 
 2.2 Betreuungsgutscheine
 2.2.1 Allgemeines
@@ -611,10 +1084,10 @@ Kontingentierung
 1
 Die Wohnsitzgemeinde kann die Ausgabe von Betreuungsgutscheinen nach
 den verfügbaren Mitteln begrenzen.
-Begrenzt die Wohnsitzgemeinde die Ausgabe von Betreuungsgutscheinen,
-hat sie
 2
 
+Begrenzt die Wohnsitzgemeinde die Ausgabe von Betreuungsgutscheinen,
+hat sie
 a
 b
 
@@ -636,13 +1109,19 @@ b
 grundsätzlich für Kinder bis zum Abschluss des Kindergartens,
 für schulpflichtige Kinder nach Abschluss des Kindergartens, wenn die
 Betreuung durch eine Tagesfamilie erbracht wird.
+1a
+Werden nach Absatz 1 Buchstabe b Betreuungsgutscheine ausgerichtet, gilt
+in Abweichung von Artikel 27a Absatz 1 auch die Betreuung von Kindern ab
+zwölf Jahren als Betreuung in Tagesfamilien, ansonsten gelten die Artikel 27a
+ff. *
 2
+
 Wohnsitzgemeinden können die Zielgruppe betreffend schulpflichtige Kinder
 einschränken.
 
-13
-
 860.22
+
+22
 
 Art. 31
 Grundsätze
@@ -667,55 +1146,9 @@ Pflegeeltern, die für die Betreuung ihrer Pflegekinder Betreuungsgutscheine bea
 Partnerinnen oder Partner von Erziehungsberechtigten, die nach Artikel
 61 Absatz 1 ein gemeinsames Gesuch um Betreuungsgutscheine einreichen.
 
-Art. 32
-Tagesfamilienorganisationen
-1
-Tagesfamilienorganisationen vermitteln die regelmässige Betreuung von Kindern durch die bei ihnen angestellten Tageseltern und begleiten diese fachlich.
-Sie schliessen mit den Erziehungsberechtigten die Betreuungsverträge ab
-und stellen ihnen die Betreuungskosten in Rechnung.
-2
+Art. 32–33 *
 
-3
-
-a
-b
-c
-
-Nicht als Betreuung durch Tageseltern gelten:
-die Betreuung von Kindern, die im gleichen Haushalt wie die betreuende
-Person leben,
-die Betreuung durch Personen, die in gerader Linie im ersten oder zweiten Grad oder in der Seitenlinie im zweiten oder dritten Grad mit dem
-betreuten Kind verwandt sind,
-die dauerhafte Platzierung bei Pflegeeltern.
-
-Art. 33
-Qualitätssicherung durch Tagesfamilienorganisationen
-1
-Tagesfamilienorganisationen sind dafür verantwortlich, dass die Qualität der
-Betreuung in den Tagesfamilien sichergestellt ist.
-2
-
-a
-b
-
-Insbesondere sind sie dafür besorgt, dass
-die organisatorischen und pädagogischen Grundsätze sowie die Aufgaben der Vermittlungsstelle umschrieben sind,
-die Eignung der Tageseltern und der Infrastruktur regelmässig überprüft
-wird,
-
-860.22
-c
-d
-e
-f
-
-14
-
-die Vermittlerinnen und Vermittler über eine den Anforderungen entsprechende Grundausbildung verfügen,
-die Tageseltern der Meldepflicht nach Artikel 12 Absatz 1 PAVO nachkommen,
-die Tageseltern einen Einführungskurs besuchen,
-ein Angebot an Weiterbildung für Vermittlerinnen und Vermittler und für
-Tageseltern besteht und regelmässig genutzt wird.
+…
 
 Art. 34
 
@@ -739,23 +1172,29 @@ Tagesfamilienorganisationen müssen ihren Sitz, Kindertagesstätten ihren
 Standort im Kanton haben.
 3
 
-Tagesfamilienorganisationen haben zusätzlich die Voraussetzungen nach Artikel 33 zu erfüllen.
+…*
+
 Art. 35
 Zulassungsverfahren
 1
 Die Zulassung zum Betreuungsgutscheinsystem wird den Leistungserbringern auf Gesuch hin und gestützt auf die eingereichten Belege durch das AIS
 erteilt.
-Die Leistungserbringer müssen dem AIS alle betreffend die Zulassungsvoraussetzungen wesentlichen Änderungen unverzüglich melden.
+
+23
+
+860.22
+
+1a
+
+Das Gesuch um Zulassung zum Betreuungsgutscheinsystem und die Belege
+sind über die vom AIS zur Verfügung gestellte Webapplikation einzureichen. *
 2
 
+Die Leistungserbringer müssen dem AIS alle betreffend die Zulassungsvoraussetzungen wesentlichen Änderungen unverzüglich melden.
 3
 
 Sind die Voraussetzungen für die Zulassung nicht mehr erfüllt oder werden
 die Vorgaben der vorliegenden Verordnung verletzt, hebt das AIS die Zulassung auf; die Artikel 26 und 27 gelten sinngemäss.
-
-15
-
-860.22
 
 2.2.2 Bedarf
 Art. 36
@@ -778,11 +1217,11 @@ f
 deren Kinder eine soziale oder sprachliche Indikation aufweisen.
 2
 Einen zusätzlichen Bedarf haben Erziehungsberechtigte, deren Kinder aufgrund ihrer besonderen Bedürfnisse einen ausserordentlichen Betreuungsoder Förderaufwand aufweisen, der höhere Betreuungskosten verursacht.
+3
+
 Ist vor einer durch einen Betreuungsgutschein vergünstigten Kinderbetreuung
 eine vorgängige Eingewöhnung erforderlich, so besteht der Bedarf bereits
 einen Monat vor dem eigentlichen Bedarf nach Absatz 1.
-3
-
 Art. 37
 Erforderliches Beschäftigungspensum
 1
@@ -794,18 +1233,19 @@ einen Betreuungsgutschein.
 Die Wohnsitzgemeinde kann in begründeten Einzelfällen einen Betreuungsgutschein ausgeben, obwohl das erforderliche Beschäftigungspensum nach Artikel 38 Absatz 1 und 2 nicht erreicht wird, wobei die Differenz zwischen dem
 erforderlichen und dem effektiven Beschäftigungspensum nicht mehr als 20
 Prozent betragen darf.
-Bei einem Bedarf nach Artikel 36 Absatz 1 Buchstabe f besteht kein erforderliches Beschäftigungspensum.
-3
 
 860.22
 
-16
+24
 
+3
+
+Bei einem Bedarf nach Artikel 36 Absatz 1 Buchstabe f besteht kein erforderliches Beschäftigungspensum.
 Art. 38
 Umfang des erforderlichen Beschäftigungspensums
 1
 Das erforderliche, gemeinsame Beschäftigungspensum bei einem Bedarf
-nach Artikel 36 Absatz 1 Buchstabe a bis e beträgt bei gemeinsamer Gesuch stellung von zwei Erziehungsberechtigten mit gemeinsamer oder alternierender
+nach Artikel 36 Absatz 1 Buchstabe a bis e beträgt bei gemeinsamer Gesuchstellung von zwei Erziehungsberechtigten mit gemeinsamer oder alternierender
 Obhut mindestens
 a
 b
@@ -849,22 +1289,22 @@ sein und gelten längstens für eine Gutscheinperiode.
 3
 
 Der von einer Ärztin oder einem Arzt bestätigte Umfang der Betreuungsunfähigkeit wird dem nach Artikel 38 erforderlichen Beschäftigungspensum angerechnet.
+
+25
+
+860.22
+
 Art. 41
 Soziale und sprachliche Indikation
 1
 Eine soziale Indikation nach Artikel 36 Absatz 1 Buchstabe f liegt vor, wenn
 einem Kind aufgrund seiner sozialen Situation ohne familienergänzende Kinderbetreuung eine Benachteiligung droht.
-
-17
-
-860.22
+2
 
 Eine sprachliche Indikation nach Artikel 36 Absatz 1 Buchstabe f liegt vor bei
 einem mindestens zweijährigen Kind vor Eintritt in den Kindergarten, wenn ihm
 im Hinblick auf den Volksschuleintritt aufgrund seiner sprachlichen Situation
 ohne familienergänzende Kinderbetreuung eine Benachteiligung droht.
-2
-
 3
 
 Bei Vorliegen einer sprachlichen Indikation hat die Betreuung durch einen geeigneten Leistungserbringer in der Amtssprache zu erfolgen, in der das betroffene Kind der Förderung bedarf.
@@ -898,20 +1338,20 @@ Allgemeines
 Das anspruchsberechtigte Betreuungspensum bezeichnet die maximale
 Betreuungsdauer pro Monat, die durch einen Betreuungsgutschein vergünstigt
 wird.
+2
+
 Ein anspruchsberechtigtes Betreuungspensum aufgrund eines Bedarfs nach
 Artikel 36 Absatz 1 Buchstabe f kann nicht mit jenem aus einem anderen Bedarfsgrund kumuliert werden; das anspruchsberechtigte Betreuungspensum
 richtet sich nach dem höheren Prozentsatz.
-2
+
+860.22
+
+26
 
 3
 
 Der Anspruch auf einen Betreuungsgutschein wird monatsweise berechnet;
 ein in einem Monat nicht vollständig ausgeschöpfter Anspruch kann nicht in einem anderen Monat beansprucht werden.
-
-860.22
-
-18
-
 Art. 44
 Bei einem Bedarf nach Artikel 36 Absatz 1 Buchstabe a bis e
 1
@@ -930,10 +1370,10 @@ bei alleiniger Gesuchstellung das tatsächliche Beschäftigungspensum zuzüglich
 2
 Die Wohnsitzgemeinde kann den Zuschlag von 20 Prozent nach Absatz 1
 Buchstabe a, b und c reduzieren oder gänzlich auf diesen verzichten.
-Wird das erforderliche Beschäftigungspensum nicht erreicht und besteht ein
-begründeter Einzelfall nach Artikel 37 Absatz 2, beträgt das anspruchsberechtigte Pensum maximal 20 Prozent.
 3
 
+Wird das erforderliche Beschäftigungspensum nicht erreicht und besteht ein
+begründeter Einzelfall nach Artikel 37 Absatz 2, beträgt das anspruchsberechtigte Pensum maximal 20 Prozent.
 Art. 45
 Bei einem Bedarf nach Artikel 36 Absatz 1 Buchstabe f
 1
@@ -949,28 +1389,29 @@ b
 Die anspruchsberechtigten Betreuungspensen nach Absatz 1 Buchstabe a
 und b können nicht miteinander kumuliert werden; das anspruchsberechtigte
 Betreuungspensum richtet sich nach dem höheren Prozentsatz.
-Die GSI definiert die Fachstellen im Sinne von Absatz 1 in einer Direktionsverordnung.
 3
+
+Die GSI definiert die Fachstellen im Sinne von Absatz 1 in einer Direktionsverordnung.
 
 2.2.4 Vergünstigtes Betreuungspensum
 Art. 46
 Grundsätzliches
 1
 Beim vergünstigten Betreuungspensum handelt es sich um die Betreuungsdauer pro Monat, die durch einen Betreuungsgutschein vergünstigt wird.
+
+27
+
+860.22
+
 2
 
 Das vergünstigte Betreuungspensum entspricht dem mit dem Leistungserbringer vereinbarten Betreuungspensum nach Artikel 47 ff., maximal aber dem
 anspruchsberechtigten Betreuungspensum nach Artikel 43 ff.
-
-19
-
-860.22
+3
 
 Besteht ein Bedarf einzig aufgrund einer sprachlichen Indikation nach Artikel
 36 Absatz 1 Buchstabe f, entspricht das vergünstigte Betreuungspensum dem
 anspruchsberechtigten Betreuungspensum nach Artikel 45.
-3
-
 Art. 47
 
 Berechnung des vereinbarten Betreuungspensums im Allgemeinen
@@ -1029,20 +1470,21 @@ Werden im Rahmen des Gutscheinsystems Übernachtungen angeboten, so
 werden pro Nacht pauschal zwei Betreuungsstunden angerechnet; muss das
 Kind während der Nacht intensiv betreut werden, so können diese effektiven
 Betreuungsstunden zusätzlich angerechnet werden.
+
+860.22
+
+28
+
 Art. 50
 Kindergartenzeit
 1
 Die Zeit, die ein Kind im Kindergarten verbringt, darf nicht an das vereinbarte
 Betreuungspensum angerechnet werden.
-
-860.22
-
-20
+2
 
 Bei Kindern, die den Kindergarten in einer Kita mit einem integrierten privaten
 Kindergartenangebot besuchen, werden vom vereinbarten Betreuungspensum
 pauschal 30 Prozentpunkte abgezogen.
-2
 
 2.2.5 Höhe des Betreuungsgutscheins
 Art. 51
@@ -1061,13 +1503,12 @@ unterhaltspflichtig sind und
 b
 den volljährigen Kindern der Erziehungsberechtigten sofern für sie der
 Kinderabzug nach Artikel 40 Absatz 3 und 4 des Steuergesetzes vom 21.
-Mai 2000 (StG)1) zulässig ist.
+Mai 2000 (StG)7) zulässig ist.
 2
 Bei Kindern, die bei Pflegeeltern wohnen, werden die Verhältnisse der Pflegeeltern herangezogen.
-Pflegekinder zählen nicht zur Familiengrösse der Pflegeeltern, wenn diese
-eine Pflegeentschädigung erhalten.
 3
 
+Pflegekinder zählen nicht zur Familiengrösse der Pflegeeltern, wenn diese eine Pflegeentschädigung erhalten.
 Art. 53
 Massgebendes und anrechenbares Einkommen
 1
@@ -1076,37 +1517,33 @@ Das massgebende Einkommen berechnet sich aus dem anrechenbaren Einkommen minus d
 
 Anrechenbar ist das Einkommen der gesuchstellenden Erziehungsberechtigten nach Absatz 3 minus
 a
+b
+7)
 
 die geleisteten Unterhaltsbeiträge, soweit sie nach kantonaler Steuergesetzgebung steuerlich in Abzug gebracht werden können, und
-b
 die steuerlich berücksichtigten Schuldzinsen und Gewinnungskosten.
-3
-Das Einkommen der Gesuchstellenden umfasst
-a
-b
-1)
-
-den Nettolohn,
-das steuerpflichtige Ersatzeinkommen,
 BSG 661.11
 
-21
+29
+3
 
 860.22
 
+Das Einkommen der Gesuchstellenden umfasst
+
+a
+den Nettolohn,
+b * das steuerpflichtige Ersatzeinkommen, wobei dieses bei Selbständigerwerbenden beim Geschäftsgewinn des entsprechenden Jahres angerechnet wird, sofern es die selbständige Tätigkeit betrifft,
 c
-
 die erhaltenen Unterhaltsbeiträge, soweit sie nach kantonaler Steuergesetzgebung versteuert werden müssen,
-Bruttoerträge aus beweglichem und unbeweglichem Vermögen,
-den in der Steuererklärung ausgewiesenen Geschäftsgewinn (Durchschnitt der vergangenen drei Jahre),
-fünf Prozent des Nettovermögens und
-weitere steuerbare Einkünfte.
-
 d
+Bruttoerträge aus beweglichem und unbeweglichem Vermögen,
 e
+den in der Steuererklärung ausgewiesenen Geschäftsgewinn (Durchschnitt der vergangenen drei Jahre),
 f
+fünf Prozent des Nettovermögens und
 g
-
+weitere steuerbare Einkünfte.
 Art. 54
 Familienabzug
 1
@@ -1135,10 +1572,10 @@ Die Vergünstigung pro Monat berechnet sich linear nach dem massgebenden
 Einkommen nach Artikel 53 und 54 und der maximalen Vergünstigung sowie
 nach dem vergünstigten Betreuungspensum; die Berechnung erfolgt nach den
 Formeln im Anhang 1.
-Bei einem Betreuungspensum von 100 Prozent bestehen pro Monat folgende
-Vergünstigungen:
 2
 
+Bei einem Betreuungspensum von 100 Prozent bestehen pro Monat folgende
+Vergünstigungen:
 a
 b
 
@@ -1146,24 +1583,23 @@ b
 220 Stunden bei einer Betreuung in einer Tagesfamilie.
 3
 Ein Bedarf nach Artikel 36 Absatz 2 wird durch eine Pauschale abgegolten.
+
+860.22
+
+30
+
 Art. 56
 Maximale Vergünstigung
 1
 Die maximale Vergünstigung für Kinder unter zwölf Monaten liegt bei
 a
-b
 
 150 Franken pro 20 Prozent Betreuung pro Woche in einer Kindertagesstätte,
+b
 12.75 Franken pro Betreuungsstunde in einer Tagesfamilie.
-
-860.22
-
-22
-
+2
 Die maximale Vergünstigung für Kinder ab zwölf Monaten vor Eintritt in den
 Kindergarten liegt bei
-2
-
 a
 
 100 Franken pro 20 Prozent Betreuung pro Woche in einer Kindertagesstätte,
@@ -1194,19 +1630,20 @@ Minimalbeitrag
 1
 Der Minimalbeitrag der Erziehungsberechtigten beträgt
 a
+b
 
 7 Franken pro 20 Prozent Betreuung pro Woche in einer Kindertagesstätte,
-b
 0.70 Franken pro Betreuungsstunde bei einer Tagesfamilie.
-2
-Übersteigen die Kosten für das vergünstigte Betreuungspensum nach Abzug
-des Betreuungsgutscheins den Minimalbeitrag nach Absatz 1 nicht oder nicht
-vollumfänglich, zieht die Wohnsitzgemeinde die Differenz vom Betreuungsgutschein ab.
 
-23
+31
 
 860.22
 
+2
+
+Übersteigen die Kosten für das vergünstigte Betreuungspensum nach Abzug
+des Betreuungsgutscheins den Minimalbeitrag nach Absatz 1 nicht oder nicht
+vollumfänglich, zieht die Wohnsitzgemeinde die Differenz vom Betreuungsgutschein ab.
 Art. 59
 
 Pauschale für ausserordentlichen Betreuungs- oder Förderaufwand
@@ -1220,8 +1657,9 @@ b
 4.25 Franken pro Betreuungsstunde in einer Tagesfamilie.
 2
 Die Ausrichtung der Pauschale setzt voraus, dass ein grundsätzlicher Anspruch auf einen Betreuungsgutschein besteht.
-Die Pauschale wird ab dem Zeitpunkt ausbezahlt, ab dem der ausserordentliche Betreuungs- oder Förderaufwand vom Leistungserbringer in Rechnung gestellt wird und für den eine Fachstelle den Bedarf feststellt.
 3
+
+Die Pauschale wird ab dem Zeitpunkt ausbezahlt, ab dem der ausserordentliche Betreuungs- oder Förderaufwand vom Leistungserbringer in Rechnung gestellt wird und für den eine Fachstelle den Bedarf feststellt.
 
 2.2.6 Verfahren zur Erlangung von Betreuungsgutscheinen
 Art. 60
@@ -1232,8 +1670,18 @@ Erziehungsberechtigte reichen das Gesuch um Betreuungsgutscheine grundsätzlich 
 
 Eine alleinige Gesuchstellung ist vorbehältlich Artikel 61 Absatz 2 Buchstabe
 b möglich bei alleiniger Obhut und bei Erziehungsberechtigten mit alternierender Obhut.
-Das AIS stellt zur Unterstützung der Gesuchseinreichung eine Webapplikation zur Verfügung.
 3
+
+Das AIS stellt zur Unterstützung der Gesuchseinreichung eine Webapplikation zur Verfügung.
+4
+
+Erziehungsberechtigte dürfen ihr Gesuch auch auf Papier einreichen, diesfalls
+sind die Gemeinden verpflichtet, die Daten in der Webapplikation nach Absatz
+3 zu erfassen. *
+
+860.22
+
+32
 
 Art. 61
 Weiteres zur Gesuchstellung
@@ -1249,15 +1697,9 @@ in einer Ehe,
 einer eingetragenen Partnerschaft oder
 in einem Konkubinat leben und gemeinsame Kinder haben oder das
 Konkubinat länger als zwei Jahre dauert.
-
-860.22
-
-24
-
+2
 Hat eine Erziehungsberechtigte oder ein Erziehungsberechtigter die alleinige
 Obhut, muss sie oder er
-2
-
 a
 
 ein alleiniges Gesuch stellen, wenn eine Unterhaltvereinbarung abgeschlossen worden ist oder wird oder keine Unterhaltsvereinbarung abgeschlossen werden kann,
@@ -1272,15 +1714,15 @@ Art. 62
 Verfügung
 1
 Die Wohnsitzgemeinde prüft das Gesuch und verfügt über die Gutscheinberechtigung und deren Höhe.
-Begünstigende Entscheide können in anderer Form mitgeteilt werden, auf
-Verlangen ist jedoch auch für diese Entscheide eine Verfügung zu erlassen.
 2
 
+Begünstigende Entscheide können in anderer Form mitgeteilt werden, auf
+Verlangen ist jedoch auch für diese Entscheide eine Verfügung zu erlassen.
 3
 
-Ein Betreuungsgutschein wird
-
 a
+
+Ein Betreuungsgutschein wird
 
 befristet und maximal für die Dauer einer Gutscheinperiode ausgestellt,
 die jeweils vom 1. August bis zum 31. Juli dauert,
@@ -1290,6 +1732,11 @@ Beginn des Betreuungsverhältnisses ausgestellt, wobei in begründeten
 Ausnahmefällen auf einen früheren Zeitpunkt abgestellt werden kann.
 4
 Die GSI kann die Einzelheiten durch Direktionsverordnung regeln.
+
+33
+
+860.22
+
 Art. 63
 Mitwirkungspflicht
 1
@@ -1307,18 +1754,14 @@ a
 b
 c
 d
+e
+f
+g
 
 den Bedarfsgrund nach Artikel 36,
 das anrechenbare Einkommen nach Artikel 53,
 die Familiengrösse nach Artikel 52,
 das Alter des Kindes,
-
-25
-e
-f
-g
-
-860.22
 den Leistungserbringer,
 das vereinbarte Betreuungspensum und
 die Kosten für das vereinbarte Betreuungspensum.
@@ -1328,7 +1771,7 @@ Datenbearbeitung
 1
 Die Wohnsitzgemeinde kann die Angaben der Erziehungsberechtigten bei
 den Steuerbehörden und auf der Gemeinderegistersysteme-Plattform (GERES) mit dem Zugriff auf die erforderlichen Daten gemäss der Verordnung vom
-20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V) 1)
+20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V)8)
 überprüfen.
 
 2.2.7 Anpassung des Betreuungsgutscheins
@@ -1336,14 +1779,23 @@ Art. 65
 Änderung der Verhältnisse
 1
 Vorbehältlich Absatz 2 und 3 melden die Erziehungsberechtigten der Wohnsitzgemeinde umgehend Änderungen der Verhältnisse, die bezüglich des Anspruchs und der Höhe des Betreuungsgutscheins relevant sind.
-Eine Erhöhung des effektiven Beschäftigungspensums muss nur gemeldet
-werden, wenn eine Erhöhung des vergünstigten Betreuungspensums nach Artikel 46 beantragt wird.
 2
 
+Eine Erhöhung des effektiven Beschäftigungspensums muss nur gemeldet
+werden, wenn eine Erhöhung des vergünstigten Betreuungspensums nach Artikel 46 beantragt wird.
 3
 
 Die Leistungserbringer melden der Wohnsitzgemeinde für jeden Monat das
 vereinbarte Betreuungspensum im Sinne von Artikel 47 ff. und die dafür verrechneten Betreuungskosten.
+
+8)
+
+BSG 152.051
+
+860.22
+
+34
+
 Art. 66
 Voraussetzungen
 1
@@ -1355,9 +1807,6 @@ d
 e
 f
 g
-h
-
-1)
 
 bei einer Veränderung des anspruchsberechtigten Betreuungspensums,
 bei einer Veränderung des vergünstigten Betreuungspensums,
@@ -1367,19 +1816,13 @@ beim Wechsel oder Wegfall eines Leistungserbringers,
 bei der Inanspruchnahme eines zusätzlichen Leistungserbringers,
 bei Vorliegen eines ausserordentlichen Betreuungs- oder Förderaufwands
 nach Artikel 36 Absatz 2,
+h
 bei einer Korrektur der Gesuchsangaben aufgrund von Tatsachen, die bei
 der Gesuchseinreichung noch nicht vorgelegen oder der Wohnsitzgemeinde nicht bekannt gewesen sind, insbesondere nach Artikel 64,
-BSG 152.051
-
-860.22
-
-26
-
 i
-
 beim Bezug wirtschaftlicher Hilfe nach den Vorschriften des Gesetzes
 vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz,
-SHG)1),
+SHG)9),
 k
 bei Erziehungsberechtigten mit einem massgebenden Einkommen von
 weniger als 80'000 Franken im Falle einer Senkung ihres anrechenbaren
@@ -1396,39 +1839,39 @@ Art. 67
 Zeitpunkt im Allgemeinen
 1
 Hat die Anpassung eine Erhöhung des Betreuungsgutscheins zur Folge, erfolgt sie grundsätzlich auf den Folgemonat nach Einreichung aller Belege, wobei sie ausnahmsweise früher erfolgen kann.
-Hat die Anpassung eine Herabsetzung des Betreuungsgutscheins zur Folge,
-erfolgt sie auf den Folgemonat des Eintretens des Anpassungsgrunds.
 2
 
+Hat die Anpassung eine Herabsetzung des Betreuungsgutscheins zur Folge,
+erfolgt sie auf den Folgemonat des Eintretens des Anpassungsgrunds.
 Art. 68
 Zeitpunkt in Sonderfällen
 1
 Anpassungen nach Artikel 66 Absatz 1 Buchstabe h erfolgen für die ganze
 Gutscheinperiode bzw. für die betroffene Zeitspanne.
+9)
+
+BSG 860.1
+
+35
+
+860.22
+
 2
 
 Anpassungen nach Artikel 66 Absatz 1 Buchstabe b, sofern die Änderung innerhalb des anspruchsberechtigten Betreuungspensums liegt, sowie nach Artikel 66 Absatz 1 Buchstabe c erfolgen auf den Zeitpunkt der Änderung.
-Änderungen nach Absatz 2 werden in der Regel zusammengefasst, müssen
-aber spätestens auf Ende der Gutscheinperiode erfolgen.
 3
 
+Änderungen nach Absatz 2 werden in der Regel zusammengefasst, müssen
+aber spätestens auf Ende der Gutscheinperiode erfolgen.
 Art. 69
 Aufhebung des Betreuungsgutscheins
 1
 Der Betreuungsgutschein wird bei fehlendem Bedarf nach Artikel 36 oder
-beim Wegzug der Erziehungsberechtigten aus der Wohnsitzgemeinde auf
-Ende des Monats aufgehoben.
+beim Wegzug der Erziehungsberechtigten aus der Wohnsitzgemeinde auf Ende des Monats aufgehoben.
 2
 
 Bezüglich des Wegzugs ist der letzte ganze Tag in der bisherigen Gemeinde
 relevant.
-1)
-
-BSG 860.1
-
-27
-
-860.22
 
 2.2.8 Auszahlung und Abrechnung
 Art. 70
@@ -1446,14 +1889,19 @@ Unterbrechung der Auszahlung
 1
 Bei einer Abwesenheit des Kindes im Betreuungsverhältnis des Leistungserbringers ab 30 aufeinanderfolgenden Kalendertagen wird die Auszahlung des
 Betreuungsgutscheins unterbrochen.
-Fehlt das Kind aufgrund von Krankheit oder Unfall oder einem anderen unverschuldeten und vorübergehenden Grund, wird die Auszahlung des Betreuungsgutscheins nicht unterbrochen.
 2
 
+Fehlt das Kind aufgrund von Krankheit oder Unfall oder einem anderen unverschuldeten und vorübergehenden Grund, wird die Auszahlung des Betreuungsgutscheins nicht unterbrochen.
 3
 
 Kann die familienergänzende Betreuung des Kindes aus Gründen, die beim
 Leistungserbringer liegen, nicht erfolgen, werden diese Kalendertage nicht als
 Abwesenheit nach Absatz 1 gerechnet.
+
+860.22
+
+36
+
 Art. 72
 Meldung von Abwesenheiten
 1
@@ -1463,14 +1911,10 @@ Art. 73
 Abrechnung
 1
 Die Abrechnungen zwischen der Wohnsitzgemeinde und den Leistungserbringern sind mindestens nach Abschluss der Gutscheinperiode und nach Beendigung des Kalenderjahres zu bereinigen.
-Die Wohnsitzgemeinden können bei den Leistungserbringern Einsicht in die
-Rechnungen an die Erziehungsberechtigten verlangen.
 2
 
-860.22
-
-28
-
+Die Wohnsitzgemeinden können bei den Leistungserbringern Einsicht in die
+Rechnungen an die Erziehungsberechtigten verlangen.
 Art. 74
 Weitere Vorgaben
 1
@@ -1486,8 +1930,8 @@ die nach kantonalem Recht ausgerichteten Betreuungsgutscheine abzüglich eines S
 2
 
 Für Aufwendungen für ausgerichtete Betreuungsgutscheine für Personen
-nach Artikel 2 Absatz 1 des Gesetzes vom 3. Dezember 2019 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG) 1) und nach Artikel 6 des Einführungsgesetzes vom 9. Dezember 2019 zum Ausländer- und Integrationsgesetz
-sowie zum Asylgesetz (EG AIG und AsylG)2) besteht kein Selbstbehalt.
+nach Artikel 2 Absatz 1 des Gesetzes vom 3. Dezember 2019 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG) 10) und nach Artikel 6 des Einführungsgesetzes vom 9. Dezember 2019 zum Ausländer- und Integrationsgesetz
+sowie zum Asylgesetz (EG AIG und AsylG)11) besteht kein Selbstbehalt.
 
 3 Offene Kinder- und Jugendarbeit
 3.1 Allgemeines
@@ -1497,13 +1941,21 @@ Ziele
 Die offene Kinder- und Jugendarbeit ist auf folgende Ziele ausgerichtet:
 a
 b
+10)
+11)
+
+soziale, kulturelle, politische und berufliche Integration,
+selbstständige und verantwortungsbewusste Lebensführung,
+BSG 861.1
+BSG 122.20
+
+37
 c
 d
 e
 f
 
-soziale, kulturelle, politische und berufliche Integration,
-selbstständige und verantwortungsbewusste Lebensführung,
+860.22
 Mitwirkung,
 Gesundheitsförderung und Prävention,
 Stärkung der Kinder- und Jugendkultur,
@@ -1514,19 +1966,9 @@ Zielgruppe
 1
 Die offene Kinder- und Jugendarbeit richtet sich primär an alle Kinder und Jugendlichen von 6 bis 20 Jahren, an nicht institutionell organisierte Gruppen von
 Kindern und Jugendlichen sowie an deren Umfeld.
-Die Leistungsangebote der Gemeinden richten sich grundsätzlich an das gesamte Altersspektrum nach Absatz 1.
 2
 
-1)
-2)
-
-BSG 861.1
-BSG 122.20
-
-29
-
-860.22
-
+Die Leistungsangebote der Gemeinden richten sich grundsätzlich an das gesamte Altersspektrum nach Absatz 1.
 Art. 78
 Leistungsangebote des Kantons
 1
@@ -1551,13 +1993,17 @@ Art. 79
 Leistungsangebote der Gemeinden
 1
 Die Gemeinden stellen die Leistungsangebote bereit, die auf eine oder mehrere Gemeinden ausgerichtet sind.
-Sie erbringen die Leistungen entweder selbst oder schliessen Leistungsverträge mit Leistungserbringern ab.
 2
 
+Sie erbringen die Leistungen entweder selbst oder schliessen Leistungsverträge mit Leistungserbringern ab.
 3
 
 Die Ermächtigung nach Artikel 2 wird in der Regel für eine Dauer von vier
 Jahren ausgestellt.
+
+860.22
+
+38
 
 3.2 Anforderungen an die Leistungsangebote der Gemeinden
 Art. 80
@@ -1566,29 +2012,24 @@ Konzeptionelle Grundlagen
 Die Leistungserbringer verfügen über die für die professionelle Angebotsbereitstellung notwendigen konzeptionellen Grundlagen.
 2
 
-a
-b
-c
-d
-e
-f
-
 Sie bezeichnen darin insbesondere
+
+a
+
 die übergeordneten Ziele der Leistungsangebote der verschiedenen Leistungsbereiche,
+b
 die Altersgruppen, an die sich die Leistungsangebote richten,
+c
 die personellen Ressourcen und die Zusammensetzung des Personals,
+d
 eine effektive Leistungs- und Wirkungskontrolle,
+e
 die Kompetenzen im Hinblick auf die strategischen und operativen Führungs- und Entscheidungsfunktionen und
+f
 die Vorgehensweise hinsichtlich der Sicherstellung einer altersgerechten
 Mitwirkung der Kinder- und Jugendlichen.
-
-860.22
 3
-
-30
-
 Die Leistungsangebote müssen konfessionell und politisch neutral sein.
-
 Art. 81
 Ermächtigungen und Einzugsgebiet
 1
@@ -1598,11 +2039,11 @@ Das AIS erteilt Ermächtigungen für Leistungsangebote der offenen Kinderund Jug
 
 Ein Einzugsgebiet charakterisiert sich dadurch, dass die Leistungen für die
 ganze Region aus einer Hand gesteuert, konzipiert und erbracht werden.
+3
+
 In begründeten Einzelfällen, insbesondere in grenznahen Gebieten, kann das
 AIS Ermächtigungen für Gemeinden oder Einzugsgebiete ausstellen, welche
 die Anforderungen nicht erfüllen.
-3
-
 Art. 82
 Leistungsbereiche
 1
@@ -1616,6 +2057,11 @@ Information und Beratung und
 Entwicklung und Fachberatung.
 2
 Die Gemeinden oder Einzugsgebiete mit mehreren Gemeinden bieten Leistungsangebote in allen Leistungsbereichen an.
+
+39
+
+860.22
+
 Art. 83
 Leistungsbereich Animation und Begleitung
 1
@@ -1631,11 +2077,6 @@ Leistungsbereich Entwicklung und Fachberatung
 1
 Der Leistungsbereich Entwicklung und Fachberatung richtet sich primär an Institutionen, Behörden sowie Gemeinwesen und umfasst die Förderung von geeigneten Rahmenbedingungen und Strukturen für die Anliegen von Kindern
 und Jugendlichen.
-
-31
-
-860.22
-
 Art. 86
 Personal
 1
@@ -1667,6 +2108,11 @@ Art. 87
 Zusammenarbeit
 1
 Die offene Kinder- und Jugendarbeit arbeitet mit relevanten lokalen und regionalen Institutionen und Behörden zusammen.
+
+860.22
+
+40
+
 Art. 88
 Standorte und Räumlichkeiten
 1
@@ -1678,22 +2124,18 @@ Die Gemeinden bestimmen für die von ihnen bereitgestellten Leistungsangebote ei
 ist.
 2
 
-a
-b
-
 Die von den Gemeinden bestimmte Behörde
+
+a
+
 stellt sicher, dass die Fachstellen oder Leistungserbringer die kantonalen
 Vorgaben im Zusammenhang mit der Leistungserbringung und der Abrechnung der Kosten einhalten,
+b
 führt ein angemessenes Leistungs- und Wirkungscontrolling durch und
 verlangt die erforderlichen Nachweise.
-
-860.22
-
-32
-
+3
 Sie kann für die Ausübung der Aufsicht unabhängige, sachkundige Personen
 oder Fachstellen beiziehen.
-3
 
 3.3 Lastenausgleichsberechtigte Aufwendungen der Gemeinden
 Art. 90
@@ -1703,9 +2145,9 @@ Das AIS legt in den Ermächtigungen die Bemessungsgrundlage für die Berechnung 
 2
 
 Als anrechenbar gelten die Beiträge an den Nettoaufwand der Leistungserbringer, soweit damit der Höchstbetrag nach Absatz 1 nicht überschritten wird.
-Der Nettoaufwand entspricht dem Personal- und Sachaufwand für das Leistungsangebot abzüglich des Ertrags mit Ausnahme freiwilliger zweckbestimmter Zuwendungen Dritter sowie Mitgliederbeiträgen an die Leistungserbringer.
 3
 
+Der Nettoaufwand entspricht dem Personal- und Sachaufwand für das Leistungsangebot abzüglich des Ertrags mit Ausnahme freiwilliger zweckbestimmter Zuwendungen Dritter sowie Mitgliederbeiträgen an die Leistungserbringer.
 4
 
 Beträgt der Personalaufwand weniger als 70 Prozent des Höchstbetrags der
@@ -1715,13 +2157,20 @@ Art. 91
 Höchstbetrag der anrechenbaren Aufwendungen
 1
 Der Höchstbetrag der anrechenbaren Aufwendungen besteht aus
-a * einem Grundbetrag von 81.86 Franken multipliziert mit der Anzahl Kinder
+a * einem Grundbetrag von 84.07 Franken multipliziert mit der Anzahl Kinder
 und Jugendliche bis zum vollendeten 20. Lebensjahr im entsprechenden
 Einzugsgebiet und
+
+41
+
+860.22
+
 b
+
 einem Zusatzbetrag gemäss Soziallastenindex.
-2
 Der Soziallastenindex wird zur Verteilung einer von der GSI in einer Direktionsverordnung definierten Gesamtsumme der Zusatzbeträge verwendet.
+2
+
 3
 
 Die Berechnung des Zusatzbetrags erfolgt gemäss der im Anhang 2 wiedergegebenen Formel.
@@ -1731,14 +2180,10 @@ Bemessungsgrundlagen
 Die GSI kann den Grundbetrag nach Artikel 91 Absatz 1 Buchstabe a jeweils
 auf Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal
 beschlossenen Anhebung der Gehälter anpassen.
-Die in der Ermächtigungsverfügung festgelegte Anzahl Kinder und Jugendliche bis zum vollendeten 20. Lebensjahr und der Zusatzbetrag pro Gemeinde
-gelten für die ganze Ermächtigungsperiode.
 2
 
-33
-
-860.22
-
+Die in der Ermächtigungsverfügung festgelegte Anzahl Kinder und Jugendliche bis zum vollendeten 20. Lebensjahr und der Zusatzbetrag pro Gemeinde
+gelten für die ganze Ermächtigungsperiode.
 Art. 93
 Fristen
 1
@@ -1748,7 +2193,7 @@ AIS einzureichen.
 2
 
 Gesuche, die nach der Frist nach Absatz 1 eingereicht werden, müssen bis
-spätestens am 31. März des Folgejahres eingereicht werden, und die entspre chende Ermächtigung erfolgt ab dem darauffolgenden Jahresbeginn und lediglich bis zum Ablauf der laufenden, vierjährigen Ermächtigungsperiode.
+spätestens am 31. März des Folgejahres eingereicht werden, und die entsprechende Ermächtigung erfolgt ab dem darauffolgenden Jahresbeginn und lediglich bis zum Ablauf der laufenden, vierjährigen Ermächtigungsperiode.
 
 4 Frühe Förderung
 Art. 94
@@ -1759,20 +2204,24 @@ bereit.
 Art. 95
 1
 Das AIS
+a
+b
 
 Hausbesuchsprogramme
 
-a
-
 stellt Hausbesuchsprogramme durch Abschluss von Leistungsverträgen
 bereit und
-b
 finanziert einen Drittel der Kosten.
+
+860.22
 2
-Die Gemeinden können unter Übernahme der Restfinanzierung
+
 a
 b
 
+42
+
+Die Gemeinden können unter Übernahme der Restfinanzierung
 Dritte, die über einen Leistungsvertrag nach Absatz 1 verfügen, mit der
 Durchführung des Hausbesuchsprogramms in ihrer Gemeinde beauftragen,
 im Rahmen eines Leistungsvertrags nach Absatz 1 Hausbesuchsprogramme durchführen.
@@ -1790,10 +2239,6 @@ die freiwillig in Anspruch genommen werden können und nicht Teil des Volksschul
 2
 
 Die Leistungsangebote werden vom AIS bereitgestellt.
-
-860.22
-
-34
 
 Art. 97
 Zielgruppe und Subsidiarität
@@ -1821,7 +2266,13 @@ die heilpädagogische Früherziehung,
 die Logopädie,
 die Psychomotorik und
 Massnahmen zur Erlernung einer Kommunikationsform bei Sinnesbeeinträchtigungen.
+
+43
+
+860.22
+
 2
+
 Durch bedarfsentsprechende und angemessene Massnahmen sollen die Entwicklungs- und Bildungsziele erreicht werden.
 Art. 99
 Zielgruppen
@@ -1836,13 +2287,9 @@ Lebensjahr.
 2
 Beiträge für heilpädagogische Früherziehung können für Kinder bis längstens
 am 30. September nach Eintritt in die erste Primarstufe geleistet werden.
-Beiträge für Massnahmen zur Ermöglichung der gegenseitigen Kommunikation werden bei entsprechendem Bedarf auch für Personen geleistet, die Kindern und Jugendlichen mit Sinnesbeeinträchtigungen besonders nahestehen.
 3
 
-35
-
-860.22
-
+Beiträge für Massnahmen zur Ermöglichung der gegenseitigen Kommunikation werden bei entsprechendem Bedarf auch für Personen geleistet, die Kindern und Jugendlichen mit Sinnesbeeinträchtigungen besonders nahestehen.
 Art. 100
 Voraussetzungen
 1
@@ -1872,9 +2319,14 @@ Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannte o
 
 Die Durchführung der pädagogisch-therapeutischen Massnahmen hat sich
 nach den Qualitätsrichtlinien der entsprechenden Berufsverbände zu richten.
+3
+
 Die GSI kann durch Direktionsverordnung weitergehende Vorschriften zur
 Qualität und zu den Anforderungen erlassen.
-3
+
+860.22
+
+44
 
 Art. 102
 Umfang
@@ -1893,13 +2345,9 @@ der individuellen Entwicklungs- und Bildungsziele.
 2
 Es besteht ein Anspruch auf angemessene Massnahmen zur Erreichung der
 individuellen Entwicklungs- und Bildungsziele.
-Der Anspruch auf Leistungen entsteht frühestens zum Zeitpunkt der Gesuchseinreichung.
 3
 
-860.22
-
-36
-
+Der Anspruch auf Leistungen entsteht frühestens zum Zeitpunkt der Gesuchseinreichung.
 Art. 103
 Unentgeltlichkeit und Subsidiarität
 1
@@ -1919,9 +2367,18 @@ Interkantonales Verhältnis
 Die Übernahme der Kosten für pädagogisch-therapeutische Massnahmen
 von Kindern und Jugendlichen in einer ausserkantonalen Institution bestimmt
 sich nach der Interkantonalen Vereinbarung vom 20. September 2002 für
-Soziale Einrichtungen (IVSE)1).
-Ist der andere Kanton dieser Vereinbarung nicht beigetreten, erfolgt die Abgeltung gemäss Vereinbarung mit dem anderen Kanton.
+Soziale Einrichtungen (IVSE)12).
 2
+
+Ist der andere Kanton dieser Vereinbarung nicht beigetreten, erfolgt die Abgeltung gemäss Vereinbarung mit dem anderen Kanton.
+
+12)
+
+BSG 862.71-1
+
+45
+
+860.22
 
 Art. 106
 Kostenübernahmegarantie im interkantonalen Verhältnis
@@ -1940,22 +2397,14 @@ Heilpädagogische Früherziehung
 1
 Ein Bedarf im Sinne dieser Verordnung an heilpädagogischer Früherziehung
 liegt vor bei Kindern mit Entwicklungsverzögerungen, -einschränkungen oder gefährdungen.
-Übernommen werden können die Kosten für auf einen längeren Zeitraum
-ausgerichtete Behandlungen sowie für niederschwellige und kürzere Interventionen.
 2
 
-1)
-
-BSG 862.71-1
-
-37
-
-860.22
+Übernommen werden können die Kosten für auf einen längeren Zeitraum
+ausgerichtete Behandlungen sowie für niederschwellige und kürzere Interventionen.
+3
 
 Die Behandlungen erfolgen grundsätzlich unter Einbezug des familiären Kontextes im privaten Umfeld des Kindes; in begründeten Fällen können sie auch
 in Gruppensettings stattfinden.
-3
-
 Art. 108
 Logopädie
 1
@@ -1976,9 +2425,9 @@ der Stimme oder
 des Schluckens.
 2
 Ein Bedarf kann zudem bei kumulativ auftretenden leichten und mittleren Störungen in mehreren Bereichen nach Absatz 1 vorliegen.
-Das Vorliegen eines Bedarfs richtet sich nach den aktuellen Diagnoseverfahren und berücksichtigt des Weiteren insbesondere
 3
 
+Das Vorliegen eines Bedarfs richtet sich nach den aktuellen Diagnoseverfahren und berücksichtigt des Weiteren insbesondere
 a
 b
 c
@@ -1988,6 +2437,10 @@ die Dauer der vorliegenden Störung,
 den Leidensdruck,
 die Beeinträchtigungen aufgrund der Störung,
 das Alter.
+
+860.22
+
+46
 
 Art. 109
 Psychomotorik
@@ -2009,21 +2462,16 @@ Verhalten oder
 körperlicher Ausdruck.
 2
 Ein Bedarf kann zudem bei kumulativ auftretenden leichten und mittleren Störungen in mehreren Bereichen nach Absatz 1 vorliegen.
-Das Vorliegen eines Bedarfs richtet sich nach den aktuellen Diagnoseverfahren und berücksichtigt des Weiteren insbesondere
 3
 
+Das Vorliegen eines Bedarfs richtet sich nach den aktuellen Diagnoseverfahren und berücksichtigt des Weiteren insbesondere
 a
 b
-
-die Dauer der vorliegenden Störung,
-den Leidensdruck,
-
-860.22
 c
 d
 
-38
-
+die Dauer der vorliegenden Störung,
+den Leidensdruck,
 die Beeinträchtigungen aufgrund der Störung,
 das Alter.
 
@@ -2047,14 +2495,18 @@ durch Leistungsvertrag oder
 nach Tarifen bemessen durch direkte Auszahlung an die Leistungserbringer, wenn einer Leistungsempfängerin oder einem Leistungsempfänger
 eine Massnahme bewilligt worden ist.
 
+47
+
+860.22
+
 Art. 112
 Tarifverträge
 1
 Die GSI vereinbart mit den Berufsverbänden der Therapeutinnen und Therapeuten die Tarife für die Entschädigung der pädagogisch-therapeutischen
 Massnahmen.
-Es können Zeittarife, Einzelleistungstarife oder Pauschaltarife vereinbart werden, und es ist auf eine betriebswirtschaftliche Bemessung, effiziente Durchführung und sachgerechte Struktur zu achten.
 2
 
+Es können Zeittarife, Einzelleistungstarife oder Pauschaltarife vereinbart werden, und es ist auf eine betriebswirtschaftliche Bemessung, effiziente Durchführung und sachgerechte Struktur zu achten.
 3
 
 Kommt keine Einigung zustande, gilt der bestehende Tarifvertrag weiter, bis
@@ -2070,10 +2522,6 @@ Kostentragung durch Berechtigte
 1
 Die Berechtigten haben die Kosten für unentschuldbar versäumte Sitzungen
 selbst zu tragen.
-
-39
-
-860.22
 
 6.4 Transportkosten
 Art. 115
@@ -2096,6 +2544,11 @@ Kostenübernahme
 1
 Die zuständige Stelle übernimmt grundsätzlich die Kosten, die den Preisen
 der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen.
+
+860.22
+
+48
+
 2
 
 Beiträge für Transporte durch private Transportunternehmen oder Privatpersonen werden bewilligt, wenn diese notwendig sind.
@@ -2103,10 +2556,10 @@ Art. 117
 Weitere Transportkosten
 1
 Fahrauslagen für eine unerlässliche Begleitperson werden für Fahrten vergütet, bei welchen die Leistungsempfängerin oder der Leistungsempfänger anwesend ist.
-Fahrauslagen einer Früherzieherin oder eines Früherziehers werden entschädigt, wenn eine heilpädagogische Früherziehung notwendigerweise im Umfeld
-des Kindes erfolgen muss.
 2
 
+Fahrauslagen einer Früherzieherin oder eines Früherziehers werden entschädigt, wenn eine heilpädagogische Früherziehung notwendigerweise im Umfeld
+des Kindes erfolgen muss.
 Art. 118
 Kriterien
 1
@@ -2115,16 +2568,11 @@ massgebend, insbesondere
 a
 b
 c
+d
 
 das Alter und die Behinderung der Leistungsempfängerinnen und Leistungsempfänger,
 die Länge des Wegs zur Durchführungsstelle,
 die vorhandenen Verkehrsverbindungen und
-
-860.22
-d
-
-40
-
 die zur Verfügung stehenden Transportmöglichkeiten.
 
 Art. 119
@@ -2136,15 +2584,23 @@ Art. 120
 Bemessung der Transportkosten
 1
 Die Entschädigung von Transporten ausserhalb des öffentlichen Verkehrs erfolgt grundsätzlich nach Kilometertarifen.
-Die GSI kann die Einzelheiten durch Direktionsverordnung regeln und in dieser insbesondere Kilometertarife festlegen.
 2
 
+Die GSI kann die Einzelheiten durch Direktionsverordnung regeln und in dieser insbesondere Kilometertarife festlegen.
 3
 
 Die Kilometertarife für von Privatpersonen durchgeführte Transporte dürfen
 die vom Regierungsrat nach Artikel 113 Absatz 2 der Personalverordnung vom
-18. Mai 2005 (PV)1) festgesetzten Kilometerentschädigungen für Dienstfahrten
+18. Mai 2005 (PV)13) festgesetzten Kilometerentschädigungen für Dienstfahrten
 mit privaten Motorfahrzeugen nicht überschreiten.
+
+13)
+
+BSG 153.011.1
+
+49
+
+860.22
 
 6.5 Verfahren
 Art. 121
@@ -2153,9 +2609,9 @@ Gesuch
 Das Verfahren zur Gewährung von Beiträgen oder Entschädigungen oder zur
 Bewilligung von Massnahmen wird auf Gesuch hin und in Ausnahmefällen von
 Amtes wegen eröffnet.
-Die Berechtigten haben die Gesuche bei der zuständigen Stelle auf dem amtlichen Formular einzureichen, das im Internet abrufbar ist.
 2
 
+Die Berechtigten haben die Gesuche bei der zuständigen Stelle auf dem amtlichen Formular einzureichen, das im Internet abrufbar ist.
 Art. 122
 Abklärung
 1
@@ -2163,26 +2619,18 @@ Mit dem Gesuch ist grundsätzlich ein Bericht einer geeigneten Abklärungsstelle
 2
 
 Die zuständige Stelle achtet dabei auf die Unabhängigkeit der den Bedarf abklärenden Stellen gegenüber den Durchführungsstellen.
+3
+
 Berichte von bereits konsultierten Ärztinnen und Ärzten, Therapeutinnen und
 Therapeuten sowie Fachstellen oder anderen Fachpersonen sind dem Gesuch
 beizulegen, soweit sie mit diesem in Zusammenhang stehen.
-3
-
 4
 
 a
-1)
+b
 
 Die GSI kann in einer Direktionsverordnung
 die Kriterien festlegen, die eine Abklärungsstelle erfüllen muss,
-BSG 153.011.1
-
-41
-
-860.22
-
-b
-
 die Rahmenbedingungen der Abklärungen und Abklärungsinstrumente
 definieren.
 
@@ -2191,10 +2639,10 @@ Entscheid
 1
 Die zuständige Stelle trifft und eröffnet ihre Entscheide grundsätzlich durch
 Verfügung.
-Begünstigende Entscheide können in anderer Form mitgeteilt werden, auf
-Verlangen ist jedoch auch für diese Entscheide eine Verfügung zu erlassen.
 2
 
+Begünstigende Entscheide können in anderer Form mitgeteilt werden, auf
+Verlangen ist jedoch auch für diese Entscheide eine Verfügung zu erlassen.
 Art. 124
 Verfahrenskosten
 1
@@ -2206,6 +2654,11 @@ Art. 125
 Aufsicht
 1
 Die Kindertagesstätten, die über eine Bewilligung nach bisherigem Recht verfügen, unterstehen ab Inkrafttreten dieser Verordnung der Aufsicht des AIS.
+
+860.22
+
+50
+
 2
 
 Das AIS führt innerhalb von 24 Monaten nach Inkrafttreten dieser Verordnung
@@ -2215,10 +2668,10 @@ Bewilligungen
 1
 Die nach bisherigem Recht erteilten unbefristeten Betriebsbewilligungen bleiben gültig bis zum Erhalt der nach dem ersten Aufsichtsbesuch ausgestellten
 Betriebsbewilligung, sofern der Aufsichtsbesuch nicht einen Entzug der Bewilligung zur Folge hat.
-Hinsichtlich des Entzugs einer nach bisherigen Recht erteilten unbefristeten
-Bewilligung richtet sich das Vorgehen nach Artikel 27.
 2
 
+Hinsichtlich des Entzugs einer nach bisherigen Recht erteilten unbefristeten
+Bewilligung richtet sich das Vorgehen nach Artikel 27.
 3
 
 Die Erteilung einer Bewilligung nach neuem Recht ist für bereits vor Inkrafttreten dieser Verordnung betriebene Kindertagesstätten gebührenfrei.
@@ -2227,11 +2680,6 @@ Meldepflicht Tagesfamilien
 1
 Während der zweijährigen Übergangsfrist nach Artikel 139 Absatz 1 SLG ist
 die Behörde nach Artikel 12 Absatz 1 PAVO die Kindes- und Erwachsenenschutzbehörde.
-
-860.22
-
-42
-
 Art. 128
 
 Kindertagesstätten mit sozialpädagogischer Ausrichtung für schulpflichtige Kinder
@@ -2256,10 +2704,15 @@ Betreuungsgutscheine
 1
 Nach bisherigem Recht verfügte Betreuungsgutscheine bleiben bis längstens
 31. Juli 2022 gültig.
-Gesuche um Betreuungsgutscheine betreffend die Monate Januar bis Juli
-2022 beurteilen sich nach bisherigem Recht.
+
+51
+
+860.22
+
 2
 
+Gesuche um Betreuungsgutscheine betreffend die Monate Januar bis Juli
+2022 beurteilen sich nach bisherigem Recht.
 Art. 131
 Anforderungen an das Personal von Kindertagesstätten
 1
@@ -2275,28 +2728,32 @@ Offene Kinder- und Jugendarbeit
 Die erste vierjährige Ermächtigungsperiode dauert vom 1. Januar 2023 bis
 zum 31. Dezember 2026, diesbezüglich können Gesuche um Erteilung einer
 Ermächtigung in Abweichung von Artikel 93 Absatz 1 bis am 30. Juni 2022 eingereicht werden.
-Die Leistungsangebote der offenen Kinder- und Jugendarbeit haben die Anforderungen dieser Verordnung spätestens ab dem 1. Januar 2023 zu erfüllen.
 2
 
-43
-
-860.22
+Die Leistungsangebote der offenen Kinder- und Jugendarbeit haben die Anforderungen dieser Verordnung spätestens ab dem 1. Januar 2023 zu erfüllen.
+3
 
 Die bestehenden Ermächtigungen behalten bis zur Ausstellung einer Ermächtigung nach dieser Verordnung, längstens jedoch bis am 31. Dezember 2022,
 ihre Gültigkeit.
-3
-
 Art. 133
 Pädagogisch-therapeutische Massnahmen
 1
 Gestützt auf die Verordnung vom 8. Mai 2013 über die sonderpädagogischen
-Massnahmen (Sonderpädagogikverordnung, SPMV)1) erlassene Verfügungen
+Massnahmen (Sonderpädagogikverordnung, SPMV)14) erlassene Verfügungen
 betreffend pädagogisch-therapeutische Massnahmen, betreffend heilpädagogische Unterstützung und betreffend Transportkosten bleiben bis längstens am
 31. Juli 2022 gültig.
 2
 
 Zuständigkeit, Vollzug und Finanzierung richten sich ab Inkrafttreten dieser
 Verordnung nach neuem Recht.
+
+14)
+
+BSG 432.281
+
+860.22
+
+52
 
 8 Schlussbestimmungen
 Art. 134
@@ -2308,9 +2765,9 @@ b
 c
 
 Verordnung vom 30. Juni 2021 über die Organisation und die Aufgaben
-der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)2),
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)3),
-Tagesschulverordnung vom 28. Mai 2008 (TSV)4).
+der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)15),
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)16),
+Tagesschulverordnung vom 28. Mai 2008 (TSV)17).
 
 Art. 135
 Aufhebung von Erlassen
@@ -2319,94 +2776,913 @@ Folgende Erlasse werden aufgehoben:
 a
 b
 
-Verordnung vom 8. Mai 2013 über die sonderpädagogischen Massnahmen (Sonderpädagogikverordnung, SPMV)5),
-Verordnung vom 2. November 2011 über die Angebote der sozialen Integration (ASIV)6).
+Verordnung vom 8. Mai 2013 über die sonderpädagogischen Massnahmen (Sonderpädagogikverordnung, SPMV)18),
+Verordnung vom 2. November 2011 über die Angebote der sozialen Integration (ASIV)19).
 
 Art. 136
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2022 in Kraft.
-1)
-2)
-3)
-4)
-5)
-6)
 
-BSG 432.281
+T1 Übergangsbestimmungen der Änderung vom 15.11.2023 *
+Art. T1-1 * Bestehende Tagesfamilienorganisationen
+1
+Tagesfamilienorganisationen die ihre Tätigkeit nachweislich vor dem 1. Januar 2024 aufgenommen haben,
+a
+
+müssen bis spätestens am 31. Dezember 2025 über eine Bewilligung
+nach Artikel 108 Absatz 1 SLG verfügen,
+b
+haben das Bewilligungsgesuch bis spätestens am 30. Juni 2025 einzureichen.
+2
+Tagesfamilienorganisationen mit Sitz in der Einwohnergemeinde Moutier, die
+ihre Tätigkeit nachweislich vor dem 1. Januar 2024 aufgenommen haben, bedürfen keiner Bewilligung nach Artikel 108 Absatz 1 SLG und sind nicht verpflichtet ein Bewilligungsgesuch einzureichen.
+15)
+
 BSG 152.221.121
 BSG 154.21
+17)
 BSG 432.211.2
+18)
 BSG 432.281
+19)
 BSG 860.113
+16)
+
+53
 
 860.22
+
+3
+
+Bei Bewilligungsgesuchen im Anwendungsbereich von Absatz 1 haben die
+Gesuchstellenden in Abweichung von Artikel 27m Absatz 2
+a
+
+ihre letzte Jahresrechnung und das aktuelle Jahresbudget anstelle von
+Eröffnungsbilanz, Budget und Finanzplan einzureichen,
+b
+das aktuelle Verzeichnis der angestellten Betreuungspersonen in Tagesfamilien (Namen und Adressen) und der Personalien aller in die Kinderbetreuung involvierten Personen in ihren Tagesfamilien einzureichen.
+4
+Werden während der Übergangsfrist nach Absatz 1 Buchstabe a vor Bewilligungserteilung oder nach Absatz 2 Missstände festgestellt, gilt Artikel 27 sinngemäss.
+Art. T1-2 * Webapplikation für das Bewilligungsverfahren TFO
+1
+Sofern die Webapplikation nach Artikel 27m zum Zeitpunkt des Inkrafttretens
+dieser Änderung noch nicht zur Verfügung steht, sind die Gesuche nach den
+Vorgaben des AIS einzureichen.
+Art. T1-3 * Bisherige Mitarbeiterinnen und Mitarbeiter
+1
+Mitarbeiterinnen und Mitarbeiter einer TFO, die bis zum 31. Dezember 2023
+angestellt und für Aufsichtsaufgaben oder fachliche Beratung und Begleitung
+der Betreuungspersonen in Tagesfamilien zuständig waren, jedoch nicht über
+eine Ausbildung nach Artikel 27k Absatz 3 Buchstabe d verfügen, dürfen in der
+gleichen TFO weiterhin mit diesen Aufgaben betraut werden, wenn sie den
+Lehrgang «Vermittlerin/Vermittler von Tagesfamilien» bereits absolviert oder
+bis zum 31. Dezember 2025 absolviert haben.
+Art. T1-4 * Anwendbarkeit von Artikel 53 Absatz 3 Buchstabe b
+1
+Die Änderung von Artikel 53 Absatz 3 Buchstabe b ist ab dem 1. August 2024
+anwendbar.
+
 Bern, 24. November 2021
 
-44
 Im Namen des Regierungsrates
 Die Präsidentin: Simon
 Der Staatskanzler: Auer
 
-45
-
 860.22
+
+54
 
 Änderungstabelle - nach Beschluss
 Beschluss
 24.11.2021
 01.02.2022
 31.01.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Erlass
 Art. 91 Abs. 1, a
 Art. 91 Abs. 1, a
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 1, c
+Art. 4 Abs. 1
+Art. 4 Abs. 2, b
+Art. 13 Abs. 1
+Art. 13 Abs. 1, a
+Art. 13 Abs. 1, b
+Art. 13 Abs. 1, c
+Art. 13 Abs. 1, d
+Art. 13 Abs. 2
+Art. 13 Abs. 2, a
+Art. 13 Abs. 2, b
+Art. 13 Abs. 2, c
+Art. 13 Abs. 3
+Art. 13a
+Art. 15 Abs. 1
+Art. 15 Abs. 1a
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
+Art. 15 Abs. 2, c
+Art. 15 Abs. 2a
+Art. 16
+Art. 18 Abs. 3
+Art. 19 Abs. 1, b
+Art. 19 Abs. 1, c
+Art. 19 Abs. 1, d
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 2, e
+Art. 25 Abs. 1
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 26 Abs. 3
+Titel 2.1a
+Titel 2.1a.1
+Art. 27a
+Art. 27b
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-123
 22-009
 23-009
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+
+55
+Beschluss
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+16.01.2024
+
+860.22
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Element
+Art. 27c
+Art. 27d
+Titel 2.1a.2
+Art. 27e
+Art. 27f
+Titel 2.1a.3
+Art. 27g
+Titel 2.1b
+Titel 2.1b.1
+Art. 27h
+Art. 27i
+Titel 2.1b.2
+Art. 27k
+Art. 27l
+Titel 2.1b.3
+Art. 27m
+Art. 27n
+Titel 2.1b.4
+Art. 27o
+Art. 27p
+Art. 27q
+Titel 2.1b.5
+Art. 27r
+Art. 30 Abs. 1a
+Art. 32
+Art. 33
+Art. 34 Abs. 3
+Art. 35 Abs. 1a
+Art. 53 Abs. 3, b
+Art. 60 Abs. 4
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. 91 Abs. 1, a
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+24-004
 
 860.22
 
-46
+56
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
-Art. 91 Abs. 1, a
-Art. 91 Abs. 1, a
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 1, c
+Art. 4 Abs. 1
+Art. 4 Abs. 2, b
+Art. 13 Abs. 1
+Art. 13 Abs. 1, a
+Art. 13 Abs. 1, b
+Art. 13 Abs. 1, c
+Art. 13 Abs. 1, d
+Art. 13 Abs. 2
+Art. 13 Abs. 2, a
+Art. 13 Abs. 2, b
+Art. 13 Abs. 2, c
+Art. 13 Abs. 3
+Art. 13a
+Art. 15 Abs. 1
+Art. 15 Abs. 1a
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
+Art. 15 Abs. 2, c
+Art. 15 Abs. 2a
+Art. 16
+Art. 18 Abs. 3
+Art. 19 Abs. 1, b
+Art. 19 Abs. 1, c
+Art. 19 Abs. 1, d
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 2, e
+Art. 25 Abs. 1
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 26 Abs. 3
+Titel 2.1a
+Titel 2.1a.1
+Art. 27a
+Art. 27b
+Art. 27c
+Art. 27d
 
 Beschluss
 24.11.2021
-01.02.2022
-31.01.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 Inkrafttreten
 01.01.2022
-01.01.2022
-01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-123
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+
+57
+Element
+Titel 2.1a.2
+Art. 27e
+Art. 27f
+Titel 2.1a.3
+Art. 27g
+Titel 2.1b
+Titel 2.1b.1
+Art. 27h
+Art. 27i
+Titel 2.1b.2
+Art. 27k
+Art. 27l
+Titel 2.1b.3
+Art. 27m
+Art. 27n
+Titel 2.1b.4
+Art. 27o
+Art. 27p
+Art. 27q
+Titel 2.1b.5
+Art. 27r
+Art. 30 Abs. 1a
+Art. 32
+Art. 33
+Art. 34 Abs. 3
+Art. 35 Abs. 1a
+Art. 53 Abs. 3, b
+Art. 60 Abs. 4
+Art. 91 Abs. 1, a
+Art. 91 Abs. 1, a
+Art. 91 Abs. 1, a
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+
+860.22
+Beschluss
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+01.02.2022
+31.01.2023
+16.01.2024
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
 22-009
 23-009
+24-004
+23-077
+23-077
+23-077
+23-077
+23-077
 
 1
 
