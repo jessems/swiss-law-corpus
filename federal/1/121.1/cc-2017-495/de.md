@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/495"
 title: "Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV)"
 short: "NDV"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2017-495-20220601-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-495-20240101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Nachrichtendienst
 
 (Nachrichtendienstverordnung, NDV)
 
-vom 16. August 2017 (Stand am 1. Juni 2022)
+vom 16. August 2017 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -281,15 +281,15 @@ Der NDB kann durch Kabelaufklärung sicherheitspolitisch bedeutsame Informatione
 
 ###### Art. 26 Durchführender Dienst
 
-<sup>1</sup> Die Kabelaufklärung wird vom Zentrum für elektronische Operationen (ZEO) durchgeführt.
+<sup>1</sup> Die Kabelaufklärung wird vom Dienst für Cyber- und elektromagnetische Aktionen (CEA) durchgeführt.[^8]
 
-<sup>2</sup> Der NDB vereinbart mit dem ZEO die Grundsätze der Zusammenarbeit sowie der Auftragserteilung und -erledigung.
+<sup>2</sup> Der NDB vereinbart mit dem CEA[^9] die Grundsätze der Zusammenarbeit sowie der Auftragserteilung und -erledigung.
 
-<sup>3</sup> Das ZEO stellt den Kontakt zu den Betreiberinnen von leitungsgebundenen Netzen und den Anbieterinnen von Telekommunikationsdienstleistungen für alle Belange der Kabelaufklärung sicher.
+<sup>3</sup> Das CEA stellt den Kontakt zu den Betreiberinnen von leitungsgebundenen Netzen und den Anbieterinnen von Telekommunikationsdienstleistungen für alle Belange der Kabelaufklärung sicher.
 
-###### Art. 27 Aufgaben des ZEO
+###### Art. 27 Aufgaben des CEA
 
-<sup>1</sup> Das ZEO holt bei den Betreiberinnen von leitungsgebundenen Netzen und den Anbieterinnen von Telekommunikationsdienstleistungen die für die Erstellung der Anträge und die Durchführung der Kabelaufklärungsaufträge erforderlichen technischen Angaben ein; es kann sich diese falls notwendig erklären lassen und die Vervollständigung oder eine Aktualisierung verlangen.
+<sup>1</sup> Das CEA holt bei den Betreiberinnen von leitungsgebundenen Netzen und den Anbieterinnen von Telekommunikationsdienstleistungen die für die Erstellung der Anträge und die Durchführung der Kabelaufklärungsaufträge erforderlichen technischen Angaben ein; es kann sich diese falls notwendig erklären lassen und die Vervollständigung oder eine Aktualisierung verlangen.
 
 <sup>2</sup> Es bearbeitet die Kabelaufklärungsaufträge des NDB.
 
@@ -297,11 +297,11 @@ Der NDB kann durch Kabelaufklärung sicherheitspolitisch bedeutsame Informatione
 
 <sup>4</sup> Es kann dem NDB vorschlagen, im Rahmen der genehmigten und freigegebenen Kategorien zusätzliche Suchbegriffe in laufende Aufträge aufzunehmen. Diese Suchbegriffe können auch aus Erkenntnissen aus anderen Aufträgen, namentlich der Funkaufklärung, hervorgehen.
 
-<sup>5</sup> Das ZEO stellt durch interne Massnahmen sicher, dass die Auftragserfüllung im Rahmen der Genehmigung erfolgt.
+<sup>5</sup> Das CEA stellt durch interne Massnahmen sicher, dass die Auftragserfüllung im Rahmen der Genehmigung erfolgt.
 
 ###### Art. 28 Datenbearbeitung
 
-<sup>1</sup> Das ZEO vernichtet die im Rahmen der Kabelaufklärung gewonnenen Resultate spätestens im Zeitpunkt der Beendigung des betreffenden Kabelaufklärungsauftrags.
+<sup>1</sup> Das CEA vernichtet die im Rahmen der Kabelaufklärung gewonnenen Resultate spätestens im Zeitpunkt der Beendigung des betreffenden Kabelaufklärungsauftrags.
 
 <sup>2</sup> Es vernichtet die erfassten Kommunikationen im Zeitpunkt der Beendigung des Auftrags, spätestens aber 18 Monate nach deren Erfassung.
 
@@ -309,9 +309,9 @@ Der NDB kann durch Kabelaufklärung sicherheitspolitisch bedeutsame Informatione
 
 ###### Art. 29 Aufgaben der Betreiberinnen von leitungsgebundenen Netzen und der Anbieterinnen von Telekommunikationsdienstleistungen
 
-<sup>1</sup> Die Betreiberinnen von leitungsgebundenen Netzen und die Anbieterinnen von Telekommunikationsdienstleistungen melden dem ZEO, welche Stelle für die Bearbeitung zuständig ist.
+<sup>1</sup> Die Betreiberinnen von leitungsgebundenen Netzen und die Anbieterinnen von Telekommunikationsdienstleistungen melden dem CEA, welche Stelle für die Bearbeitung zuständig ist.
 
-<sup>2</sup> Sie gewähren dem ZEO Zutritt zu den für die Kabelaufklärung benötigten Räumen, um die Installation von technischen Komponenten zu ermöglichen, die für die Durchführung von Kabelaufklärungsaufträgen notwendig sind.
+<sup>2</sup> Sie gewähren dem CEA Zutritt zu den für die Kabelaufklärung benötigten Räumen, um die Installation von technischen Komponenten zu ermöglichen, die für die Durchführung von Kabelaufklärungsaufträgen notwendig sind.
 
 ###### Art. 30 Entschädigung der Betreiberinnen von leitungsgebundenen Netzen und der Anbieterinnen von Telekommunikationsdienstleistungen
 
@@ -319,7 +319,7 @@ Die Entschädigung der Betreiberinnen von leitungsgebundenen Netzen und der Anbi
 
 ###### Art. 31 Kontakte zu ausländischen Fachstellen
 
-Nachrichtendienstliche Kontakte des ZEO zu ausländischen Fachstellen erfolgen über den NDB.
+Nachrichtendienstliche Kontakte des CEA zu ausländischen Fachstellen erfolgen über den NDB.
 
 # 3. Kapitel: Besondere Bestimmungen über den Datenschutz
 
@@ -333,7 +333,7 @@ Nachrichtendienstliche Kontakte des ZEO zu ausländischen Fachstellen erfolgen �
 
 <sup>4</sup> Die Bekanntgabe von Personendaten ist untersagt, wenn ihr überwiegende öffentliche oder private Interessen entgegenstehen.
 
-###### Art. 33[^8] Ordentliche Bekanntgabe von Lagebeurteilungen <br>und Daten durch kantonale Vollzugsbehörden
+###### Art. 33[^10] Ordentliche Bekanntgabe von Lagebeurteilungen <br>und Daten durch kantonale Vollzugsbehörden
 
 <sup>1</sup>
 
@@ -354,7 +354,7 @@ Die kantonalen Vollzugsbehörden können Lagebeurteilungen und Daten insbesonder
 
 <sup>4</sup> Der NDB kann der kantonalen Dienstaufsicht die Zustimmung in die Einsicht in Lagebeurteilungen oder Daten, die der Kanton im Auftrag des Bundes bearbeitet, für bestimmte Kategorien von Daten und Empfängerinnen und Empfängern erteilen.
 
-###### Art. 33a[^9] Dringliche Bekanntgabe von Lagebeurteilungen <br>und Daten durch kantonale Vollzugsbehörden
+###### Art. 33a[^11] Dringliche Bekanntgabe von Lagebeurteilungen <br>und Daten durch kantonale Vollzugsbehörden
 
 <sup>1</sup> Eine kantonale Vollzugsbehörde kann bei Dringlichkeit Lagebeurteilungen und Daten anderen Behörden oder Dritten ohne Zustimmung des NDB bekanntgeben, sofern sie diese nicht rechtzeitig einholen kann und die Bekanntgabe notwendig ist, um eine unmittelbar drohende, schwere Gefahr für die innere oder äussere Sicherheit oder für ein fundamentales Rechtsgut wie Leib und Leben oder Eigentum von erheblichem Sachwert abzuwehren.
 
@@ -372,7 +372,7 @@ Die Bekanntgabe von Informationen an Strafverfolgungsbehörden zur Verwendung in
 
 <sup>2</sup> Der NDB kann Personendaten mit ausländischen Behörden auch mittels gemeinsamer Übermittlungseinrichtungen sowie über internationale automatisierte Informationssysteme nach Artikel 12 Absatz 1 Buchstabe e NDG direkt austauschen.
 
-<sup>3</sup> Er beachtet im Verkehr mit ausländischen Strafverfolgungsbehörden die Bestimmungen des Rechtshilfegesetzes vom 20. März 1981[^10].
+<sup>3</sup> Er beachtet im Verkehr mit ausländischen Strafverfolgungsbehörden die Bestimmungen des Rechtshilfegesetzes vom 20. März 1981[^12].
 
 <sup>4</sup> Er setzt bei der Bekanntgabe von Personendaten die empfangende Stelle über die Bewertung und die Aktualität der Daten in Kenntnis.
 
@@ -475,7 +475,7 @@ Dienstleistungen nach Artikel 69 NDG sind insbesondere hinsichtlich Anlass, Inha
 
 ###### Art. 43 Gebühren
 
-<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^11] und der Gebührenverordnung VBS vom 8. November 2006[^12].
+<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^13] und der Gebührenverordnung VBS vom 8. November 2006[^14].
 
 <sup>2</sup>
 
@@ -616,7 +616,7 @@ Die Aufhebung und die Änderung anderer Erlasse sind in Anhang 4 geregelt.
 
 <sup>1</sup> Die 50-jährige Schutzfrist für Archivgut, das vom NDB oder einer seiner Vorgängerorganisationen stammt und sich beim Inkrafttreten dieser Verordnung bereits im Bundesarchiv befindet, wird um 30 Jahre verlängert.
 
-<sup>2</sup> In Archivgut mit nach Absatz 1 verlängerter Schutzfrist wird vorbehältlich Artikel 12 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^13] Einsicht gewährt, wenn der betroffene ausländische Sicherheitsdienst keine Vorbehalte gegen die Einsichtnahme geltend macht.
+<sup>2</sup> In Archivgut mit nach Absatz 1 verlängerter Schutzfrist wird vorbehältlich Artikel 12 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^15] Einsicht gewährt, wenn der betroffene ausländische Sicherheitsdienst keine Vorbehalte gegen die Einsichtnahme geltend macht.
 
 ###### Art. 58 Inkrafttreten
 
@@ -722,27 +722,27 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
     - 9.2.4 zur Beurteilung der Lage in den Migrationsorten,
   - 9.3
     dem fedpol:
-    - 9.3.1 zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 7. Oktober 1994[^14] über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten
+    - 9.3.1 zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 7. Oktober 1994[^16] über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten
     - 9.3.2 zum Vollzug von bilateralen oder internationalen Polizeikooperationsabkommen
     - 9.3.3 zur Behandlung polizeilicher Rechtshilfeersuchen
     - 9.3.4 zur Aufnahme in das automatisierte Polizeifahndungssystem (RIPOL)
-    - 9.3.5 zum Schutz von Personen und Gebäuden nach der Verordnung vom 27. Juni 2001[^15] über das Sicherheitswesen in Bundesverantwortung
+    - 9.3.5 zum Schutz von Personen und Gebäuden nach der Verordnung vom 27. Juni 2001[^17] über das Sicherheitswesen in Bundesverantwortung
     - 9.3.6 zum Schutz schweizerischer Vertretungen im Ausland
     - 9.3.7 zur Durchführung von Objekt-, Informations- und Wertschutzmassnahmen im In- und Ausland
     - 9.3.8 der Sektion Ausweisschriften, der Zentralstelle Sprengstoff und Pyrotechnik sowie der Zentralstelle Waffen: zur Erfüllung ihrer gesetzlichen Aufgaben
     - 9.3.9 zur Aussprechung von Fernhaltemassnahmen und Ausweisungen
-    - 9.3.10 zur Beschlagnahme von Propagandamaterial sowie zur Löschung und Sperrung von Websites nach Artikel 13*e* des Bundesgesetzes vom 21. März 1997[^16] über die Massnahmen zur Wahrung der inneren Sicherheit
+    - 9.3.10 zur Beschlagnahme von Propagandamaterial sowie zur Löschung und Sperrung von Websites nach Artikel 13*e* des Bundesgesetzes vom 21. März 1997[^18] über die Massnahmen zur Wahrung der inneren Sicherheit
     - 9.3.11 für die Sicherheit von Personen im Zeugenschutzprogramm sowie von deren nahestehenden Angehörigen
     - 9.3.12 für die Sicherheit von Passagieren schweizerischer Luftfahrzeuge
-    - 9.3.13 zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 21. März 1997[^17] über Massnahmen zur Wahrung der inneren Sicherheit;
+    - 9.3.13 zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 21. März 1997[^19] über Massnahmen zur Wahrung der inneren Sicherheit;
 - 10.
   dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport:
   - 10.1
-    den Stäben der Armee:
+    den Kommandos und Stäben der Armee:
     - 10.1.1 im Zusammenhang mit der Beurteilung der Bedrohungslage und sicherheitspolitisch bedeutsamer Informationen über das Ausland sowie im Zusammenhang mit den Einsatzgebieten der Armee im Ausland
     - 10.1.2 im Zusammenhang mit Assistenzdiensten im In- und Ausland
     - 10.1.3 zur Beurteilung von in Umlauf gebrachten Krankheitserregern und chemischen Substanzen
-    - 10.1.4 zur Beurteilung der Sicherheit von EDV-Systemen und ‑Datenbanken des Bundes gegen Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann,
+    - 10.1.4 zur Beurteilung der Informatiksicherheit des Bundes vor Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann,
   - 10.2 dem Generalsekretariat: für die Beurteilung der Bedrohungslage und für die sicherheitspolitischen Interessen der Schweiz,
   - 10.3
     den Organen für militärische Sicherheit:
@@ -753,9 +753,15 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
   - 10.4
     dem Bundesamt für Bevölkerungsschutz:
     - 10.4.1 dem Geschäftsbereich Bevölkerungsschutzpolitik im Zusammenhang mit dem Schutz kritischer Infrastrukturen
-    - 10.4.2 der Nationalen Alarmzentrale: im Hinblick auf die Beschaffung, Analyse und Verbreitung von Informationen nach der Bevölkerungsschutzverordnung vom 11. November 2020[^18]
+    - 10.4.2 der Nationalen Alarmzentrale: im Hinblick auf die Beschaffung, Analyse und Verbreitung von Informationen nach der Bevölkerungsschutzverordnung vom 11. November 2020
     - 10.4.3 dem Labor Spiez: im Zusammenhang mit Informationen und Erkenntnissen zur ABC-Sicherheit,
-  - 10.5 der Fachstelle für Personensicherheitsprüfungen: zur Durchführung von Personensicherheitsprüfungen;
+  - 10.5
+    dem Staatssekretariat für Sicherheitspolitik: zur Beurteilung der Bedrohungslage und für die Wahrung von sicherheitspolitischen Interessen der Schweiz:
+    - 10.5.1 der Fachstelle des Bundes für Informationssicherheit: im Zusammenhang mit der Wahrung der Informationssicherheit,
+    - 10.5.2 der Fachstelle für Personensicherheitsprüfungen: zur Durchführung von Personensicherheitsprüfungen,
+    - 10.5.3 der Fachstelle für Betriebssicherheit: zur Durchführung von Betriebssicherheitsverfahren,
+  - 10.6 dem Bundesamt für Cybersicherheit: im Zusammenhang mit dem Schutz der Schweiz vor Cyberbedrohungen,
+  - 10.7 dem Bundesamt für Rüstung: im Rahmen von Projekten im Bereich der Entwicklung von technischen Lösungen und Sicherheitsanalysen;
 - 11.
   dem Eidgenössischen Finanzdepartement:
   - 11.1
@@ -772,7 +778,7 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
   dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung:
   - 12.1
     dem Staatssekretariat für Wirtschaft:
-    - 12.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 1996[^19] und des Güterkontrollgesetzes vom 13. Dezember 1996[^20]
+    - 12.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 1996[^20] und des Güterkontrollgesetzes vom 13. Dezember 1996[^21]
     - 12.1.2 zur Ergreifung von Massnahmen auf dem Gebiet des Aussenwirtschaftsrechts
     - 12.1.3 zur Vorbereitung oder Durchführung eines polizeilichen Ermittlungsverfahrens
     - 12.1.4 zur Beurteilung der wirtschaftlichen und wirtschaftspolitischen Lage in den Interessensgebieten der Schweiz,
@@ -786,7 +792,7 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
     dem Bundesamt für Energie:
     - 13.2.1 im Zusammenhang mit dem Vollzug der Kernenergiegesetzgebung
     - 13.2.2 im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des Aussenwirtschaftsrechts,
-  - 13.3 dem Eidgenössischen Nuklearsicherheitsinspektorat: im Zusammenhang mit dem Vollzug der Strahlenschutzgesetzgebung und der Aufgaben nach Artikel 2 Absatz 1 des Bundesgesetzes vom 22. Juni 2007[^21] über das Eidgenössische Nuklearsicherheitsinspektorat,
+  - 13.3 dem Eidgenössischen Nuklearsicherheitsinspektorat: im Zusammenhang mit dem Vollzug der Strahlenschutzgesetzgebung und der Aufgaben nach Artikel 2 Absatz 1 des Bundesgesetzes vom 22. Juni 2007[^22] über das Eidgenössische Nuklearsicherheitsinspektorat,
   - 13.4 dem Bundesamt für Umwelt: im Zusammenhang mit dem Vollzug der Umweltschutzgesetzgebung;
 - 14. Behörden und Amtsstellen des Bundes, der Kantone und der Gemeinden, wenn es zu deren Sicherheit oder zur Abwehr einer unmittelbar drohenden Gefahr notwendig ist.
 
@@ -800,14 +806,14 @@ I
 
 Die folgenden Verordnungen werden aufgehoben:
 
-- 1. BWIS-Abgeltungsverordnung vom 1. Dezember 1999[^22];
-- 2. Verordnung vom 4. Dezember 2009[^23] über den Nachrichtendienst des Bundes.
+- 1. BWIS-Abgeltungsverordnung vom 1. Dezember 1999[^23];
+- 2. Verordnung vom 4. Dezember 2009[^24] über den Nachrichtendienst des Bundes.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^24]
+…[^25]
 
 [^1]: SR 121
 [^2]: SR 172.010
@@ -816,20 +822,21 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^5]: SR 172.021
 [^6]: SR 173.32
 [^7]: SR 312.0
-[^8]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 670).
-[^9]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 670).
-[^10]: SR 351.1
-[^11]: SR 172.041.1
-[^12]: SR 172.045.103
-[^13]: SR 152.1
-[^14]: SR 360
-[^15]: [AS 2001 1741; 2007 6657 Anhang Ziff. 1; 2008 4295; 2014 2291; 2017 4151 Anhang 4 Ziff. II 2]. Siehe heute: die V vom 24. Juni 2020 (SR 120.72).
-[^16]: SR 120
-[^17]: SR 120
-[^18]: SR 520.12
-[^19]: SR 514.51
-[^20]: SR 946.202
-[^21]: SR 732.2
-[^22]: [AS 2000 61; 2001 1369; 2006 5249; 2008 6305 Anhang Ziff. 5; 2009 6937 Anhang 4 Ziff. II 3]
-[^23]: [AS 2009 6937;2010 3865;2012 3767, 5527 Art. 15 Ziff. 2, 6731 Anhang Ziff. 1; 2013 3041 Ziff. I 2; 2014 3231 Art. 46;2016 2577 Anhang Ziff. II 1; 2017 707]
-[^24]: Die Änderungen können unter AS 2017 4151 konsultiert werden.
+[^8]: Fassung gemäss Ziff. II 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^9]: Ausdruck gemäss Ziff. II 1 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^10]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 670).
+[^11]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 670).
+[^12]: SR 351.1
+[^13]: SR 172.041.1
+[^14]: SR 172.045.103
+[^15]: SR 152.1
+[^16]: SR 360
+[^17]: [AS 2001 1741; 2007 6657 Anhang Ziff. 1; 2008 4295; 2014 2291; 2017 4151 Anhang 4 Ziff. II 2]. Siehe heute: die V vom 24. Juni 2020 (SR 120.72).
+[^18]: SR 120
+[^19]: SR 120
+[^20]: SR 514.51
+[^21]: SR 946.202
+[^22]: SR 732.2
+[^23]: [AS 2000 61; 2001 1369; 2006 5249; 2008 6305 Anhang Ziff. 5; 2009 6937 Anhang 4 Ziff. II 3]
+[^24]: [AS 2009 6937;2010 3865;2012 3767, 5527 Art. 15 Ziff. 2, 6731 Anhang Ziff. 1; 2013 3041 Ziff. I 2; 2014 3231 Art. 46;2016 2577 Anhang Ziff. II 1; 2017 707]
+[^25]: Die Änderungen können unter AS 2017 4151 konsultiert werden.
