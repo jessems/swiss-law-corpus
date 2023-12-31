@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)"
 short: "FiG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-283-20220101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2002-283-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Filmproduktion und Filmkultur
 
 (Filmgesetz, FiG)
 
-vom 14. Dezember 2001 (Stand am 1. Januar 2022)
+vom 14. Dezember 2001 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -78,9 +78,16 @@ Der Bund kann Finanzhilfen und andere Formen der Unterstützung leisten für die
 
 Der Bund kann herausragende Leistungen in der Filmproduktion und Filmkultur mit Preisen und auf andere Weise auszeichnen.
 
-###### Art. 8[^4] Selektive, erfolgsabhängige und standortbezogene Filmförderung
+###### Art. 8[^4] Filmförderung[^5]
 
-<sup>1</sup> Die Finanzhilfen werden nach Qualitätskriterien (selektive Förderung), nach Erfolgskriterien (erfolgsabhängige Filmförderung) oder nach standortbezogenen Kriterien (Standortförderung) zugesprochen.
+<sup>1</sup>
+
+Die Finanzhilfen werden zugesprochen:
+
+- a. nach Qualitätskriterien (selektive Förderung);
+- b. nach Erfolgskriterien (erfolgsabhängige Filmförderung);
+- c. nach standortbezogenen Kriterien (Standortförderung); oder
+- d. nach Massgabe des geleisteten Beitrags zur Vielfalt und Qualität des Filmangebots in allen Landesteilen (Vielfaltsförderung).[^6]
 
 <sup>2</sup> Das Eidgenössische Departement des Innern (EDI) legt die Voraussetzungen, insbesondere die Reinvestitionsverpflichtungen, und das Verfahren fest.
 
@@ -88,13 +95,15 @@ Der Bund kann herausragende Leistungen in der Filmproduktion und Filmkultur mit 
 
 <sup>1</sup> Der Bund kann einen Bereich der Filmförderung einer privatrechtlichen Organisation übertragen, wenn Dritte einen wichtigen Beitrag an die entsprechende Förderung leisten.
 
-<sup>2</sup> Der Bundesrat beschliesst im Einzelfall über den Grundsatz der Übertragung. Das EDI[^5] legt die Rahmenbedingungen fest und ernennt die Vertreter oder Vertreterinnen des Bundes.
+<sup>2</sup> Der Bundesrat beschliesst im Einzelfall über den Grundsatz der Übertragung. Das EDI[^7] legt die Rahmenbedingungen fest und ernennt die Vertreter oder Vertreterinnen des Bundes.
 
 <sup>3</sup> Der Bund schliesst mit der Organisation einen Leistungsvertrag ab, der die gegenseitigen Verpflichtungen regelt. Der Leistungsvertrag sieht ein Schiedsgericht vor, das über Streitigkeiten zwischen der Organisation und den Berechtigten endgültig entscheidet.
 
 ###### Art. 10 Leistungsvereinbarungen
 
-Der Bund kann mit juristischen Personen, die regelmässig Finanzhilfen beziehen, Leistungsvereinbarungen abschliessen.
+<sup>1</sup> Der Bund kann mit juristischen Personen, die regelmässig Finanzhilfen beziehen, Leistungsvereinbarungen abschliessen.
+
+<sup>2</sup> Ausgeschlossen sind wiederkehrende Betriebsbeiträge an gewinnorientierte Unternehmen.[^8]
 
 ## 3. Abschnitt: Förderungskonzepte und Evaluation
 
@@ -116,27 +125,33 @@ Der Bund kann mit juristischen Personen, die regelmässig Finanzhilfen beziehen,
 
 ## 4. Abschnitt: Finanzhilfen und andere Formen der Unterstützung
 
-###### Art. 13[^6] Formen der Finanzhilfen
+###### Art. 13[^9] Formen der Finanzhilfen
 
-<sup>1</sup> Finanzhilfen werden im Rahmen der bewilligten Kredite als nicht rückzahlbare Geldleistungen, Defizitgarantien, Zinszuschüsse, Sachleistungen oder bedingt rückzahlbare Darlehen ausgerichtet.[^7]
+<sup>1</sup> Finanzhilfen werden im Rahmen der bewilligten Kredite als nicht rückzahlbare Geldleistungen, Defizitgarantien, Zinszuschüsse, Sachleistungen oder bedingt rückzahlbare Darlehen ausgerichtet.[^10]
 
 <sup>2</sup> Eine Unterstützung kann auch durch Beratung oder Abgabe von Empfehlungen sowie durch die Übernahme von Patronaten oder durch andere nicht geldwerte Leistungen erfolgen.
 
 ###### Art. 14 Entscheide über Finanzhilfen und andere Formen der Unterstützung
 
-<sup>1</sup> Finanzhilfen und andere Formen der Unterstützung werden vom zuständigen Bundesamt[^8] (Bundesamt) zugesprochen.
+<sup>1</sup> Finanzhilfen und andere Formen der Unterstützung werden vom Bundesamt für Kultur (BAK)[^11] zugesprochen.
 
-<sup>2</sup> Wenn es dem Bundesamt an Sachkenntnis mangelt, lässt es die Gesuche durch Fachkommissionen oder beauftragte Experten oder Expertinnen begutachten.
+<sup>2</sup> Wenn es dem BAK an Sachkenntnis mangelt, lässt es die Gesuche durch Fachkommissionen oder beauftragte Experten oder Expertinnen begutachten.
 
-<sup>3</sup> …[^9]
+<sup>3</sup> …[^12]
 
 ###### Art. 15 Bereitstellung und Verteilung der Mittel
 
-<sup>1</sup> Die Finanzierung der Filmförderung richtet sich nach Artikel 27 des Kulturförderungsgesetzes vom 11. Dezember 2009<sup>[^10]</sup>.[^11]
+<sup>1</sup> Die Finanzierung der Filmförderung richtet sich nach Artikel 27 des Kulturförderungsgesetzes vom 11. Dezember 2009<sup>[^13]</sup>.[^14]
 
-<sup>2</sup> Einnahmen aus der Abgabe zur Förderung der Angebotsvielfalt, Beiträge von Fernsehveranstaltern sowie allfällige Leistungen und Zuwendungen Dritter werden in der Finanzrechnung vereinnahmt und zweckgebunden für die Filmförderung verwendet.
+<sup>2</sup>
 
-<sup>3</sup> Das Bundesamt teilt die zur Verfügung stehenden Mittel jährlich den Förderungsbereichen nach den Artikeln 3–6 zu. Dabei berücksichtigt sie die Förderungskonzepte und legt in den jeweiligen Förderungsbereichen die Höchstbeiträge fest, die den einzelnen Projekten zugesprochen werden können.
+Einnahmen aus der Abgabe zur Förderung der Angebotsvielfalt, Beiträge von Fernsehveranstaltern und Online-Filmanbietern sowie allfällige Leistungen und Zuwendungen Dritter werden in der Finanzrechnung vereinnahmt. Die Verwendungszwecke sind:
+
+- a. Aufgaben nach den Artikeln 3–6;
+- b. Aufgaben im Zusammenhang mit der Erhebung der Abgabe;
+- c. Aufgaben im Zusammenhang mit dem Vollzug des 3*a*. Kapitels.[^15]
+
+<sup>3</sup> Das BAK teilt die zur Verfügung stehenden Mittel jährlich den Förderungsbereichen nach den Artikeln 3–6 zu. Dabei berücksichtigt es die Förderungskonzepte und legt in den jeweiligen Förderungsbereichen die Höchstbeiträge fest, die den einzelnen Projekten zugesprochen werden können.
 
 ## 5. Abschnitt: Ausschluss von der Filmförderung
 
@@ -184,15 +199,21 @@ Die Angebotsvielfalt in einer Kinoregion ist gewährleistet, wenn die angebotene
 
 <sup>1</sup> Die vom Bund unterstützten Filme müssen in mehr als einer Landessprache zur Verfügung stehen.
 
-<sup>2</sup> Ein Unternehmen darf einen Filmtitel nur dann für die öffentliche Erstaufführung im Kino oder für die weitere Werknutzung verwerten, wenn es für das ganze Gebiet der Schweiz die Rechte für alle in der Schweiz zur Verwertung gelangenden Sprachversionen besitzt.[^12]
+<sup>2</sup> Ein Unternehmen darf einen Filmtitel nur dann für die öffentliche Erstaufführung im Kino oder für die weitere Werknutzung verwerten, wenn es für das ganze Gebiet der Schweiz die Rechte für alle in der Schweiz zur Verwertung gelangenden Sprachversionen besitzt.[^16]
 
-<sup>3</sup> Ausgenommen ist die Verwertung durch Fernsehveranstalter in Programmen nach Artikel 2 Buchstabe a des Bundesgesetzes vom 24. März 2006<sup>[^13]</sup> über Radio und Fernsehen.[^14]
+<sup>3</sup> Ausgenommen ist die Verwertung durch Fernsehveranstalter in Programmen nach Artikel 2 Buchstabe a des Bundesgesetzes vom 24. März 2006<sup>[^17]</sup> über Radio und Fernsehen.[^18]
+
+###### Art. 19a[^19] Zugang zum Filmerbe
+
+<sup>1</sup> Vom Bund unterstützte Filme sind in der Stiftung «Cinémathèque Suisse» hinterlegt.
+
+<sup>2</sup> Nach Ablauf von fünf Jahren seit ihrer Veröffentlichung können sie der Öffentlichkeit zugänglich gemacht werden.
 
 ###### Art. 20 Evaluation und Nachbesserung
 
-<sup>1</sup> Das Bundesamt evaluiert auf Grund der Angaben von Artikel 24 periodisch die Wirkung der Tätigkeiten und Massnahmen nach Artikel 17. Es veröffentlicht die Ergebnisse der Evaluation und gibt der Branche, insbesondere den Trägerorganisationen von Vereinbarungen nach Artikel 17 Absatz 3, Gelegenheit zur Stellungnahme.
+<sup>1</sup> Das BAK evaluiert auf Grund der Angaben von Artikel 24 periodisch die Wirkung der Tätigkeiten und Massnahmen nach Artikel 17. Es veröffentlicht die Ergebnisse der Evaluation und gibt der Branche, insbesondere den Trägerorganisationen von Vereinbarungen nach Artikel 17 Absatz 3, Gelegenheit zur Stellungnahme.
 
-<sup>2</sup> Stellt das Bundesamt bei der Evaluation fest, dass die Angebotsvielfalt in einer Kinoregion fehlt, fordert es die beteiligten Verleih- und Vorführunternehmen auf, innert angemessener Frist Massnahmen zur Wiederherstellung der Angebotsvielfalt zu treffen.
+<sup>2</sup> Stellt das BAK bei der Evaluation fest, dass die Angebotsvielfalt in einer Kinoregion fehlt, fordert es die beteiligten Verleih- und Vorführunternehmen auf, innert angemessener Frist Massnahmen zur Wiederherstellung der Angebotsvielfalt zu treffen.
 
 <sup>3</sup> In Bezug auf Verleih- und Vorführunternehmen, die eine Vereinbarung nach Artikel 17 Absatz 3 unterzeichnet haben, ergeht der Auftrag an die Trägerorganisation. Diese trifft selbstständig die notwendigen Massnahmen, um innert angemessener Frist die Angebotsvielfalt wiederherzustellen.
 
@@ -222,21 +243,116 @@ Die Angebotsvielfalt in einer Kinoregion ist gewährleistet, wenn die angebotene
 
 <sup>2</sup> Registriert werden kann nur, wer Wohnsitz oder Sitz in der Schweiz hat.
 
-<sup>3</sup> Ist das Unternehmen eine juristische Person, so müssen die Mitglieder der Geschäftsleitung Wohnsitz in der Schweiz haben. Wechsel des leitenden Personals sind dem Bundesamt zu melden.
+<sup>3</sup> Ist das Unternehmen eine juristische Person, so müssen die Mitglieder der Geschäftsleitung Wohnsitz in der Schweiz haben. Wechsel des leitenden Personals sind dem BAK zu melden.
 
 ###### Art. 24 Meldepflichten
 
-<sup>1</sup> Die geförderten Produktionsunternehmen melden jährlich die Titel und die technischen Angaben sowie die Auswertungsergebnisse im In- und Ausland der von ihnen hergestellten Filme.
+<sup>1</sup> …[^20]
 
 <sup>2</sup> Die Verleihunternehmen melden monatlich die verliehenen Filmtitel, die Vorführorte, die bespielten Leinwände und die pro Filmtitel und Leinwand erreichten Eintritte.
 
 <sup>3</sup> Die Vorführunternehmen in den Schlüsselstädten melden wöchentlich, die übrigen Vorführunternehmen monatlich, die vorgeführten Filmtitel, die bespielten Leinwände und die pro Filmtitel und Leinwand erreichten Eintritte.
 
-<sup>3bis</sup> Unternehmen, die Filme für die Werknutzung ausserhalb der Kinos verwerten, melden jährlich die Verwertungsergebnisse der Filme nach Sprachversionen.[^15]
+<sup>3bis</sup> …[^21]
 
 <sup>4</sup> Die Meldungen erfolgen an den Bund oder an eine von ihm anerkannte Organisation.
 
-<sup>5</sup> Die Daten nach den Absätzen 2, 3 und 3<sup>bis</sup> werden periodisch veröffentlicht.[^16]
+<sup>5</sup> Die Daten nach den Absätzen 2 und 3 werden periodisch veröffentlicht.[^22]
+
+# 3a. Kapitel:[^23] Vorschriften zur Förderung der Vielfalt des Filmangebots ausserhalb des Kinos
+
+## 1. Abschnitt: Vielfalt des Filmangebots
+
+###### Art. 24a
+
+<sup>1</sup> Unternehmen, die in der Schweiz Filme über elektronische Abruf- oder Abonnementsdienste anbieten, müssen zur Förderung der Angebotsvielfalt sicherstellen, dass mindestens 30 Prozent der Filme europäische Filme sind und dass diese Filme besonders gekennzeichnet und gut auffindbar sind.
+
+<sup>2</sup> Die Pflicht nach Absatz 1 gilt auch für Unternehmen, die ihren Sitz im Ausland haben und auf das schweizerische Publikum abzielen.
+
+<sup>3</sup>
+
+Der Bundesrat nimmt Unternehmen von der Pflicht nach Absatz 1 aus, wenn:
+
+- a. sie einen bestimmten Mindestumsatz nicht erreichen;
+- b. sie nur vereinzelt Filme anbieten; oder
+- c. die Verpflichtung unverhältnismässig oder deren Einhaltung unmöglich erscheint, namentlich wegen der Art der angebotenen Filme, der thematischen Ausrichtung des Angebots oder weil Angebote Dritter unverändert angeboten werden.
+
+## 2. Abschnitt: Berücksichtigung des unabhängigen Schweizer Filmschaffens
+
+###### Art. 24b Grundsatz
+
+<sup>1</sup> Unternehmen, die in der Schweiz Filme in ihren Programmen zeigen oder über elektronische Abruf- oder Abonnementsdienste anbieten, müssen jährlich mindestens 4 Prozent ihrer Bruttoeinnahmen für das unabhängige Schweizer Filmschaffen aufwenden oder eine entsprechende Ersatzabgabe bezahlen. Eine Ersatzabgabe wird fällig, wenn die Investitionspflicht im Mittel über einen Zeitraum von vierJahren nicht erreicht wird.
+
+<sup>2</sup> Die Pflicht nach Absatz 1 gilt auch für Unternehmen, die ihren Sitz im Ausland haben und auf das schweizerische Publikum abzielen.
+
+<sup>3</sup> Der vorliegende Abschnitt ist nicht auf die Schweizerische Radio- und Fernsehgesellschaft (SRG) anwendbar.
+
+<sup>4</sup> Der Bundesrat erstattet vier Jahre nach Inkraftsetzen dieser Bestimmung einen Bericht über den Umfang der Investitionspflicht beziehungsweise der Ersatzabgabe gemäss den Absätzen 1 und 2 sowie über die Wirkungen dieser Investitionen und Abgaben auf das schweizerische Filmschaffen und die investitions- und abgabepflichtigen Unternehmen.
+
+###### Art. 24c Anrechenbare Aufwendungen
+
+<sup>1</sup> Anrechenbar sind Aufwendungen für den Ankauf, die Produktion oder Koproduktion von Schweizer Filmen und anerkannten schweizerisch-ausländischen Koproduktionen, die an vom Auftraggeber unabhängige Dritte fliessen. Der Filmbegriff richtet sich nach Artikel 2.
+
+<sup>2</sup>
+
+Anrechenbar sind die Aufwendungen für:
+
+- a. den Erwerb der Auswertungsrechte für das eigene Angebot von den Rechteinhabern und -inhaberinnen und Vergütungen für die Filmnutzung nach dem Urheberrechtsgesetz vom 9. Oktober 1992[^24] an die zugelassenen Verwertungsgesellschaften;
+- b. die Herstellung von Auftragsfilmen;
+- c. die Produktion oder Koproduktion von Schweizer Filmen sowie Koproduktionen im Rahmen eines internationalen Abkommens;
+- d. die Bewerbung und Vermittlung von Filmen schweizerischer Herkunft oder die Stärkung des Filmstandorts Schweiz, insgesamt bis maximal 500 000 Franken pro Jahr und Fernsehprogramm;
+- e. vom BAK anerkannte Filmförderungsinstitutionen.
+
+<sup>3</sup> Von den Aufwendungen sind allfällige Kultur- und Filmförderungssubventionen des Bundes, der Kantone und Gemeinden sowie der mehrheitlich von diesen getragenen oder durch öffentliche Abgaben finanzierten Institutionen abzuziehen.
+
+###### Art. 24d Bruttoeinnahmen
+
+<sup>1</sup> Bei Unternehmen, die ihren Sitz im Ausland haben, sind nur die aus der Schweiz zufliessenden Bruttoeinnahmen massgeblich.
+
+<sup>2</sup> Bei Unternehmen, die Netze betreiben, sind nur die aus dem Filmangebot zufliessenden Bruttoeinnahmen massgeblich.
+
+###### Art. 24e Verfahren
+
+<sup>1</sup> Der Bundesrat regelt das Verfahren für die Festsetzung und den Bezug der Ersatzabgabe sowie die Zusammenarbeit mit den in- und ausländischen Behörden. Er berücksichtigt dabei die berechtigten Interessen der betroffenen Unternehmen an der Wahrung ihrer Geschäftsgeheimnisse.
+
+<sup>2</sup>
+
+Unternehmen sind von der Verpflichtung zur Berücksichtigung des unabhängigen Schweizer Filmschaffens ausgenommen, wenn:
+
+- a. sie einen bestimmten Mindestumsatz nicht erreichen;
+- b. sie nur vereinzelt Filme zeigen oder anbieten; oder
+- c. die Verpflichtung unverhältnismässig oder deren Einhaltung unmöglich erscheint, namentlich wegen der Art der angebotenen Filme oder der thematischen Ausrichtung des Angebots, aufgrund der geringen Reichweite des Fernsehprogramms oder weil Programme oder Angebote Dritter unverändert angeboten werden.
+
+###### Art. 24f Amtshilfe
+
+Schweizerische Behörden geben dem BAK kostenlos diejenigen Daten weiter, die für den Vollzug dieses Kapitels von Bedeutung sein können. Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern zugänglich gemacht.
+
+## 3. Abschnitt: Registrierungs-, Berichterstattungs- und Meldepflichten
+
+###### Art. 24g Registrierungspflicht
+
+<sup>1</sup> Unternehmen, die in der Schweiz Filme in ihrem Programm zeigen oder über elektronische Abruf- oder Abonnementsdienste anbieten, müssen sich in ein öffentliches Register des Bundes eintragen.
+
+<sup>2</sup> Ist ein Unternehmen nicht im Schweizerischen Handelsregister eingetragen, so muss es im Register nach Absatz 1 ein Zustellungsdomizil in der Schweiz angeben, und es müssen die verantwortlichen Personen genannt werden.
+
+<sup>3</sup> Änderungen sind dem BAK ohne Verzug zu melden.
+
+###### Art. 24h Berichterstattungspflichten
+
+<sup>1</sup>
+
+Unternehmen nach Artikel 24*g* Absatz 1 müssen dem BAK jährlich:
+
+- a. einen Bericht vorlegen, aus dem hervorgeht, ob und wie die Verpflichtungen nach Artikel 24*a* Absatz 1 erfüllt werden;
+- b. die zur Kontrolle der Verpflichtung nach Artikel 24*b* notwendigen Angaben melden, namentlich die von ihnen erzielten Bruttoeinnahmen sowie die geltend gemachten Aufwendungen für den Ankauf, die Produktion oder die Koproduktion von Schweizer Filmen und anerkannten schweizerisch-ausländischen Koproduktionen.
+
+<sup>2</sup> Unternehmen, die nach Artikel 24*a* Absatz 3 oder 24*e* Absatz 2 ausgenommen sind, berichten, wenn sich die für ihre Ausnahme massgeblichen Umstände verändert haben.
+
+###### Art. 24i Meldepflicht
+
+<sup>1</sup> Unternehmen, die in der Schweiz gegen Entgelt Filme über elektronische Abruf- oder Abonnementsdienste anbieten, müssen dem Bund die Anzahl Abrufe pro Filmtitel melden.
+
+<sup>2</sup> Die Daten werden periodisch veröffentlicht.
 
 # 4. Kapitel: Kommissionen
 
@@ -256,7 +372,7 @@ Die Filmkommission ist insbesondere anzuhören:
 
 <sup>4</sup> Das EDI regelt Organisation und Verfahren. Es kann Ausschüsse der Filmkommission vorsehen und mit bestimmten Aufgaben betrauen.
 
-###### Art. 26[^17] Fachkommissionen
+###### Art. 26[^25] Fachkommissionen
 
 <sup>1</sup> Zur Begutachtung von Förderungsgesuchen werden Fachkommissionen eingesetzt.
 
@@ -266,13 +382,13 @@ Die Filmkommission ist insbesondere anzuhören:
 
 ###### Art. 27 Widerhandlung gegen die Registrierungspflicht
 
-<sup>1</sup> Wer vorsätzlich der Registrierungspflicht nach Artikel 23 nicht nachkommt, wird mit Busse bestraft.
+<sup>1</sup> Wer vorsätzlich der Registrierungspflicht nach Artikel 23 Absätze 2 und 3 oder 24*g* Absätze 1 und 2 nicht nachkommt, wird mit Busse bestraft.[^26]
 
 <sup>2</sup> Wird die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu 20 000 Franken.
 
 ###### Art. 28 Widerhandlung gegen die Meldepflicht
 
-<sup>1</sup> Wer es als Mitglied der Geschäftsleitung eines meldepflichtigen Unternehmens trotz Mahnung unterlässt, die geschuldeten Angaben nach Artikel 24 zu liefern oder vorsätzlich falsche Angaben macht, wird mit Busse bestraft.
+<sup>1</sup> Wer es als Mitglied der Geschäftsleitung eines Unternehmens trotz Mahnung unterlässt, die geschuldeten Angaben nach Artikel 24 Absätze 2 und 3, 24*h* oder 24*i* Absatz 1 zu liefern oder vorsätzlich falsche Angaben macht, wird mit Busse bestraft.[^27]
 
 <sup>2</sup> Wird die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu 20 000 Franken.
 
@@ -294,17 +410,17 @@ Die Filmkommission ist insbesondere anzuhören:
 
 ###### Art. 31 Zuständigkeit für die Strafverfolgung
 
-<sup>1</sup> Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundesgesetz vom 22. März 1974[^18] über das Verwaltungsstrafrecht.
+<sup>1</sup> Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundesgesetz vom 22. März 1974[^28] über das Verwaltungsstrafrecht.
 
 <sup>2</sup> Verfolgende und urteilende Verwaltungsbehörde des Bundes ist das EDI.
 
 # 6. Kapitel: Verfahren und internationale Zusammenarbeit
 
-###### Art. 32[^19] Verfahren und Rechtsmittel
+###### Art. 32[^29] Verfahren und Rechtsmittel
 
 <sup>1</sup> Das Verfahren und die Rechtsmittel richten sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^30]
 
 <sup>3</sup> In Beschwerdeverfahren gegen Verfügungen über Finanzhilfen ist die Rüge der Unangemessenheit unzulässig.
 
@@ -316,7 +432,8 @@ Zur Förderung der internationalen Beziehungen auf dem Gebiet des Films kann der
 - b. die finanzielle Beteiligung an internationalen Produktionen;
 - c. die Promotion von Filmen;
 - d. kulturelle Bestrebungen im Bereich des Films;
-- e. die finanzielle Beteiligung an internationalen Förderungsmassnahmen.
+- e. die finanzielle Beteiligung an internationalen Förderungsmassnahmen;
+- f.[^31] die behördliche Zusammenarbeit, den Datenschutz und die Anrechenbarkeit von finanziellen Beiträgen und Abgaben im Zusammenhang mit grenzüberschreitenden Tätigkeiten.
 
 # 7. Kapitel: Schlussbestimmungen
 
@@ -328,13 +445,13 @@ Zur Förderung der internationalen Beziehungen auf dem Gebiet des Films kann der
 
 ###### Art. 35 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 28. September 1962[^21] über das Filmwesen wird aufgehoben.
+Das Bundesgesetz vom 28. September 1962[^32] über das Filmwesen wird aufgehoben.
 
 ###### Art. 36 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^22]
+…[^33]
 
 ###### Art. 37 Referendum und Inkrafttreten
 
@@ -342,28 +459,39 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 2002[^23]
+Datum des Inkrafttretens: 1. August 2002[^34]
 
 [^1]: SR 101
 [^2]: BBl 2000 5429
 [^3]: Fassung gemäss Anhang Ziff. 17 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
 [^4]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Juli 2016 (AS 2015 5637; BBl 2015 497).
-[^5]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^6]: Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^7]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
-[^8]: Zurzeit das Bundesamt für Kultur.
-[^9]: Aufgehoben durch Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^10]: SR 442.1
-[^11]: Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^12]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^13]: SR 784.40
-[^14]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^5]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^6]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^7]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^8]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^9]: Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^10]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^11]: Ausdruck gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131). Die Änd. wurde in den in der AS genannten Bestimmungen berücksichtigt.
+[^12]: Aufgehoben durch Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^13]: SR 442.1
+[^14]: Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^15]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
 [^16]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^17]: Fassung gemäss Ziff. I 2.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^18]: SR 313.0
-[^19]: Fassung gemäss Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^20]: Aufgehoben durch Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, mit Wirkung seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^21]: [AS 1962 1706, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4, 1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18]
-[^22]: Die Änderungen können unter AS 2002 1904 konsultiert werden.
-[^23]: BRB vom 3. Juli 2002
+[^17]: SR 784.40
+[^18]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^19]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^20]: Aufgehoben durch Ziff. I des BG vom 1. Okt. 2021, mit Wirkung seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^21]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (AS 2015 5637; BBl 2015 497). Aufgehoben durch Ziff. I des BG vom 1. Okt. 2021, mit Wirkung seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^22]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^23]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^24]: SR 231.1
+[^25]: Fassung gemäss Ziff. I 2.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^26]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^27]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^28]: SR 313.0
+[^29]: Fassung gemäss Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^30]: Aufgehoben durch Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, mit Wirkung seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^31]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^32]: [AS 1962 1706, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4, 1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18]
+[^33]: Die Änderungen können unter AS 2002 1904 konsultiert werden.
+[^34]: BRB vom 3. Juli 2002
