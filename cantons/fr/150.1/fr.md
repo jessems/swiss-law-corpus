@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7482/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7924/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Code de procédure et de juridiction administrative
 
 (CPJA)
 
-du 23.05.1991 (version entrée en vigueur le 01.01.2022)
+du 23.05.1991 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -589,6 +589,14 @@ Le refus doit être motivé.
 <sup>2</sup> Les décisions qui peuvent faire l'objet d'un recours au Tribunal fédéral doivent répondre aux exigences de l'article 112 de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral.
 
 <sup>3</sup> Le Tribunal cantonal peut rendre ses jugements en ne communiquant que le dispositif. Il informe les parties que la rédaction de la motivation intégrale peut être demandée dans les trente jours dès la notification de celui-ci.
+
+###### Art. 66a Soutien automatisé à la prise de décision
+
+<sup>1</sup> Si une autorité utilise des algorithmes pour l'aider à former son raisonnement en fait ou en droit lors de la prise d'une décision, elle est tenue d'en faire mention systématiquement dans la partie de la décision qui contient la motivation.
+
+<sup>2</sup> A la demande du ou de la destinataire de la décision, l'autorité lui communique sous une forme intelligible la logique et les critères des algorithmes utilisés, à moins qu'un intérêt public prépondérant ne s'y oppose.
+
+<sup>3</sup> La demande n'a pas d'effet suspensif, sauf décision contraire de l'autorité, et elle n'entraine aucune interruption de délai.
 
 ###### Art. 67 Renonciation à la motivation
 
@@ -1312,6 +1320,19 @@ Le refus doit être motivé.
 
 <sup>2</sup> Le service en charge de l'informatique et des télécommunications[^4] fixe les moyens techniques à mettre en œuvre.
 
+###### Art. A1-4a Décisions individuelles automatisées
+
+<sup>1</sup> Si une décision au sens de l'article 4 est prise sur le seul fondement d'un traitement de données personnelles automatisé, elle doit obligatoirement être présentée comme telle.
+
+<sup>2</sup> A la demande de la personne faisant l'objet d'une décision automatisée, l'organe qui a émis la décision lui communique sous une forme intelligible la logique et les critères à la base de celle-ci, à moins qu'un intérêt public prépondérant ne s'y oppose.
+
+<sup>3</sup> Sauf dans les cas où il n'existe pas de droit d'être entendu avant la décision, toute personne faisant l'objet d'une décision individuelle automatisée peut, dans les 30 jours, déposer une réclamation auprès de l'organe qui l'a émise, lorsque:
+
+- a) la décision est selon toute vraisemblance entachée d'une erreur non juridique, et
+- b) l'erreur en question est imputable à la machine qui l'a rendue.
+
+<sup>4</sup> L'organe qui a émis la décision procède à un réexamen sommaire et gratuit des opérations de traitement accomplies.
+
 ###### Art. A1-5 Notification et observation des délais
 
 <sup>1</sup> Les dispositions d'exécution déterminent le moment où une décision transmise par voie électronique est réputée notifiée.
@@ -1419,6 +1440,8 @@ BL/AGS 1991 f 242 / d 244
 | 09.09.2021 | Art. 39 al. 1 | modifié | 01.01.2022 | 2021_111 |
 | 09.09.2021 | Art. 145b al. 3 | modifié | 01.01.2022 | 2021_111 |
 | 09.09.2021 | Art. 148 al. 3 | introduit | 01.01.2022 | 2021_111 |
+| 12.10.2023 | Art. 66a | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. A1-4a | introduit | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -1454,6 +1477,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 59 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 66 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 66 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 66a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 68 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 72 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 74 | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
@@ -1511,6 +1535,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. A1-2 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-3 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-4 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
+| Art. A1-4a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. A1-5 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-6 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
 

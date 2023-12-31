@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7482/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7924/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2022)
+vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -589,6 +589,14 @@ Die Weigerung ist zu begründen.
 <sup>2</sup> Entscheide, die der Beschwerde an das Bundesgericht unterliegen, müssen den Anforderungen von Artikel 112 des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht entsprechen.
 
 <sup>3</sup> Das Kantonsgericht kann seine Urteile durch blosse Mitteilung der Entscheidformel abgeben. Es informiert die Parteien darüber, dass die Redaktion der gesamten Begründung innert 30 Tagen nach der Eröffnung verlangt werden kann.
+
+###### Art. 66a Automatisierte Unterstützung bei der Entscheidungsfindung
+
+<sup>1</sup> Verwendet eine Behörde Algorithmen zur Unterstützung ihrer faktischen oder rechtlichen Argumentation bei der Entscheidfindung, so muss sie dies im Begründungsteil des Entscheids systematisch erwähnen.
+
+<sup>2</sup> Die Behörde teilt der Adressatin oder dem Adressaten des Entscheids auf Gesuch hin die Logik und die Kriterien der verwendeten Algorithmen in verständlicher Form mit, sofern dem nicht ein überwiegendes öffentliches Interesse entgegensteht.
+
+<sup>3</sup> Das Gesuch hat keine aufschiebende Wirkung, sofern die Behörde nichts anderes beschliesst, und bewirkt keine Fristunterbrechung.
 
 ###### Art. 67 Verzicht auf die Begründung
 
@@ -1312,6 +1320,19 @@ Die Weigerung ist zu begründen.
 
 <sup>2</sup> Das Amt, das für Informatik und Telekommunikation zuständig ist [^4], legt die technischen Mittel, die eingesetzt werden müssen, fest.
 
+###### Art. A1-4a Automatisierte Einzelentscheide
+
+<sup>1</sup> Wenn ein Entscheid im Sinne von Artikel 4 allein auf der Grundlage einer automatisierten Bearbeitung von Personendaten getroffen wird, muss er zwingend als solcher dargestellt werden.
+
+<sup>2</sup> Auf Gesuch der Person, die von einem automatisierten Entscheid betroffen ist, teilt ihr das Organ, das den Entscheid gefällt hat, in verständlicher Form das Funktionieren und die Kriterien der Algorithmen, die dem Entscheid zugrundeliegen, mit, sofern dem nicht ein überwiegendes öffentliches Interesse entgegensteht.
+
+<sup>3</sup> Ausser in Fällen, in denen es kein Recht auf Anhörung vor dem Entscheid gibt, kann jede Person, die von einem automatisierten Einzelentscheid betroffen ist, innerhalb von 30 Tagen eine Beschwerde beim Organ einreichen, das den Entscheid gefällt hat, wenn:
+
+- a) der Entscheid höchstwahrscheinlich einen nichtjuristischen Fehler enthält und
+- b) ein Fehler der Maschine, die den Entscheid gefällt hat, zuzurechnen ist.
+
+<sup>4</sup> Das Organ, das den Entscheid gefällt hat, überprüft die durchgeführten Bearbeitungsoperationen summarisch und kostenlos.
+
 ###### Art. A1-5 Zustellung und Einhalten der Fristen
 
 <sup>1</sup> In den Ausführungsbestimmungen wird festgehalten, in welchem Moment ein Entscheid, der auf elektronischem Weg übermittelt wurde, als zugestellt gilt.
@@ -1419,6 +1440,8 @@ BL/AGS 1991 f 242 / d 244
 | 09.09.2021 | Art. 39 Abs. 1 | geändert | 01.01.2022 | 2021_111 |
 | 09.09.2021 | Art. 145b Abs. 3 | geändert | 01.01.2022 | 2021_111 |
 | 09.09.2021 | Art. 148 Abs. 3 | eingefügt | 01.01.2022 | 2021_111 |
+| 12.10.2023 | Art. 66a | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. A1-4a | eingefügt | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1454,6 +1477,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 59 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 66 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 66 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 66a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 68 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 72 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 74 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
@@ -1511,6 +1535,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. A1-2 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-3 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-4 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
+| Art. A1-4a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. A1-5 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-6 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
 
