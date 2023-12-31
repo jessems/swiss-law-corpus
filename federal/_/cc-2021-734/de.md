@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/734"
 title: "Verordnung vom 10. November 2021 über das Einreise- und Ausreisesystem (EESV)"
 short: "EESV"
 lang: "de"
-version: "2023-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20230913/de/xml/fedlex-data-admin-ch-eli-cc-2021-734-20230913-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-734-20240101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Einreise- und Ausreisesystem
 
 (EESV)
 
-vom 10. November 2021 (Stand am 13. September 2023)
+vom 10. November 2021 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -226,7 +226,7 @@ Das SEM berichtigt, ergänzt oder löscht auf Gesuch hin Daten von Drittstaatsan
 Die Datensicherheit für die Bundesbehörden richtet sich zudem nach:
 
 - a.[^14] der Datenschutzverordnung vom 31. August 2022[^15];
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^16].
+- b.[^16] der Informationssicherheitsverordnung vom 8. November 2023[^17].
 
 ###### Art. 21 Statistiken
 
@@ -238,7 +238,7 @@ Die Datensicherheit für die Bundesbehörden richtet sich zudem nach:
 
 ###### Art. 22 Verantwortung für die Datenbearbeitung (Art. 103f Bst. g AIG)
 
-Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 2017/2226[^17]. Es ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
+Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 2017/2226[^18]. Es ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
 
 ###### Art. 23 Aufsicht über die Datenbearbeitung (Art. 103f Bst. f AIG)
 
@@ -246,7 +246,7 @@ Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 
 
 <sup>2</sup> Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er die nationale Ansprechstelle.
 
-<sup>3</sup> Er ist die nationale Aufsichtsbehörde nach Artikel 55 Absatz 2 der Verordnung (EU) 2017/2226[^18]. Er ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
+<sup>3</sup> Er ist die nationale Aufsichtsbehörde nach Artikel 55 Absatz 2 der Verordnung (EU) 2017/2226[^19]. Er ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
 
 # 7. Abschnitt: Inkrafttreten
 
@@ -262,12 +262,12 @@ Anhang 1
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^19] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^20] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^21] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^22] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^23] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^24] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^20] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^21] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^22] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^23] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^24] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^25] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 Anhang 2
 
@@ -297,8 +297,6 @@ Zugangsberechtigte Stellen:
 - KAPO kantonale oder kommunale Polizeibehörden, die im Rahmen von ausländerrechtlichen Aufgaben im Hoheitsgebiet der Schweiz tätig sind
 - GREPO kantonale Polizeibehörden, die für die Kontrolle der Schengen-Aussengrenzen verantwortlich sind
 - MIGRA kantonale Migrationsbehörden oder Gemeindebehörden, auf welche die Kantone entsprechende Kompetenzen übertragen haben
-- [tab]
-- [tab]
 
 # Datenkatalog EES
 
@@ -325,7 +323,7 @@ Zugangsberechtigte Stellen:
 | Datum und Uhrzeit der Einreise | A | B | A | A | B | B | B | B | B | B |
 | Grenzübergangsstelle der Einreise | A | B | A | A | B | B | B | B | B | B |
 | Zuständige Behörde | A | B | A | A | B | B | B | B | B | B |
-| Familienangehörige oder Familienangehöriger einer Drittstaatsangehörigen oder eines Drittstaatsangehörigen nach Art. 2 Abs. 3 Bst. b der Verordnung (EU) 2017/2226[^25] (ja/nein) | A | A | A | A | A | A | A | A | A | A |
+| Familienangehörige oder Familienangehöriger einer Drittstaatsangehörigen oder eines Drittstaatsangehörigen nach Art. 2 Abs. 3 Bst. b der Verordnung (EU) 2017/2226[^26] (ja/nein) | A | A | A | A | A | A | A | A | A | A |
 | Nummer der Visumvignette | A | A | A | A | A | A | A | A | A | A |
 | Code des ausstellenden Staates der Visumvignette | A | A | A | A | A | A | A | A | A | A |
 | Gültigkeitsdauer des Visums: Datum des Gültigkeitsbeginns und Ablaufdatum | A | A | A | A | A | A | A | A | A | A |
@@ -380,13 +378,14 @@ Zugangsberechtigte Stellen:
 [^13]: Siehe Fussnote zu Art. 1 Bst. a.
 [^14]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^15]: SR 235.11
-[^16]: SR 120.73
-[^17]: Siehe Fussnote zu Art. 1 Bst. a.
+[^16]: Fassung gemäss Anhang 2 Ziff. II 3 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^17]: SR 128.1
 [^18]: Siehe Fussnote zu Art. 1 Bst. a.
-[^19]: SR 0.362.31
-[^20]: SR 0.362.1
-[^21]: SR 0.362.11
-[^22]: SR 0.362.32
-[^23]: SR 0.362.33
-[^24]: SR 0.362.311
-[^25]: Siehe Fussnote zu Art. 1 Bst. a.
+[^19]: Siehe Fussnote zu Art. 1 Bst. a.
+[^20]: SR 0.362.31
+[^21]: SR 0.362.1
+[^22]: SR 0.362.11
+[^23]: SR 0.362.32
+[^24]: SR 0.362.33
+[^25]: SR 0.362.311
+[^26]: Siehe Fussnote zu Art. 1 Bst. a.
