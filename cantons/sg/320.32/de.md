@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.32"
 title: "Taxordnung der Spitalregion Rheintal Werdenberg Sarganserland, des Spitals Linth und der Spitalregion Fürstenland Toggenburg"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/220778/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17299"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Taxordnung
 der Spitalregion Rheintal Werdenberg Sarganserland, des Spitals
 Linth und der Spitalregion Fürstenland Toggenburg
-vom 17. Mai 2017 (Stand 1. September 2022)
+vom 17. Mai 2017 (Stand 1. Januar 2024)
 
 Der Verwaltungsrat der Spitalverbunde
 erlässt
@@ -42,13 +42,11 @@ Art. 2
 Taxtarif
 
 Der Verwaltungsrat der Spitalverbunde erlässt gestützt auf diesen Erlass einen
-Taxtarif für die drei regionalen Spitalverbunde und die Rettung St.Gallen, welche
-die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthalten.*
+Taxtarif für die drei regionalen Spitalverbunde und die Rettung St.Gallen AG, welche die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthalten.*
 1
 
-Die Preise für Leistungen, für welche der Taxtarif Rettung St.Gallen keine Regelung trifft, werden durch die in der Rettung St.Gallen zusammenarbeitenden
-Spitalverbunde mit den Leistungsempfängern oder Garanten durch Vereinbarung
-geregelt (z.B. für Nonmedical-Einsätze, Seniorennotruf, Pistenrettung, Sonderfahrten, Rückholungen aus dem Ausland usw.).*
+Die Preise für Leistungen, für welche der Taxtarif Rettung St.Gallen AG keine
+Regelung trifft, werden durch die Rettung St.Gallen AG mit den Leistungsempfängern oder Garanten durch Vereinbarung geregelt.*
 2
 
 1
@@ -65,7 +63,7 @@ Art. 2bis*
 Regio 144
 
 Die Preise für sämtliche Rettungs- und Transportdienstleistungen der Regio 144
-werden durch die zuständigen Organe der Regio 144 3 festgelegt oder mit den Leistungsempfängern oder Garanten durch Vereinbarung geregelt.
+werden durch die zuständigen Organe der Regio 1443 festgelegt oder mit den Leistungsempfängern oder Garanten durch Vereinbarung geregelt.
 1
 
 Für Leistungen eines Rettungsdienstes mit von einem Spitalverbund delegierten
@@ -292,7 +290,7 @@ Vgl. Art. 49 des BG über die Krankenversicherung vom 18. März 1994, SR 832.10.
 5
 
 320.32
-b) Pauschalen für unbewertete SwissDRG-Fallpauschalen 13;
+b) Pauschalen für unbewertete SwissDRG-Fallpauschalen13;
 c) Zusatzentgelte14;
 d) Taxen für besondere Leistungen;
 e)* …
@@ -412,7 +410,7 @@ bedingte Mehrleistungen;
 k) Kosten für Einweisungs- und Entlassungstransporte;
 l) Kosten für Transporte privater Natur und medizinisch nicht indizierte Verlegungstransporte sowie die Beförderung privater Begleitpersonen;
 m) Sachbeschädigungen;
-n) Mittel und Gegenstände der Mittel- und Gegenstände-Liste (MiGeL) 20 sowie
+n) Mittel und Gegenstände der Mittel- und Gegenstände-Liste (MiGeL)20 sowie
 andere Utensilien, Materialien und Medikamente die beim Austritt abgegeben
 werden;
 o) besondere Leistungen im Todesfall.
@@ -425,13 +423,13 @@ Art. 20
 Publikation
 
 Dieser Erlass wird in der Gesetzessammlung des Kantons St.Gallen sowie auf den
-Internetseiten der drei regionalen Spitalverbunde 21 publiziert.22
+Internetseiten der drei regionalen Spitalverbunde21 publiziert.22
 1
 
 Die Taxtarife der drei regionalen Spitalverbunde und der Rettung St.Gallen werden auf deren Internetseiten23 publiziert.*
 2
 
-Die Pauschalpreisreglemente für Selbstzahlerinnen und Selbstzahler der drei regionalen Spitalverbunde werden auf deren jeweiliger Internetseite 24 publiziert.*
+Die Pauschalpreisreglemente für Selbstzahlerinnen und Selbstzahler der drei regionalen Spitalverbunde werden auf deren jeweiliger Internetseite24 publiziert.*
 3
 
 20
@@ -455,6 +453,8 @@ www.srrws.ch; www.spital-linth.ch; www.srft.ch.
 Bestimmung
 Erlass
 Art. 2, Abs. 1
+Art. 2, Abs. 1
+Art. 2, Abs. 2
 Art. 2, Abs. 2
 Art. 2bis
 Art. 4
@@ -477,7 +477,9 @@ Art. 20, Abs. 3
 Änderungstyp
 Grunderlass
 geändert
+geändert
 eingefügt
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -498,7 +500,9 @@ geändert
 
 nGS-Fundstelle
 2017-040
-------2021-069
+--2023-088
+--2023-088
+--2021-069
 2021-069
 2021-069
 2021-069
@@ -518,7 +522,9 @@ nGS-Fundstelle
 Erlassdatum
 17.05.2017
 01.07.2021
+14.12.2023
 01.07.2021
+14.12.2023
 01.07.2021
 01.07.2021
 01.07.2021
@@ -540,7 +546,9 @@ Erlassdatum
 Vollzugsbeginn
 01.06.2017
 01.09.2021
+01.01.2024
 01.09.2021
+01.01.2024
 01.09.2021
 01.09.2021
 01.09.2021
@@ -573,14 +581,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
 2017-040
 ------2021-069
-2021-069
-2021-069
 2021-069
 2021-069
 2021-069
@@ -605,13 +609,9 @@ Erlassdatum
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.07.2021
 
 Vollzugsbeginn
 01.06.2017
-01.09.2021
-01.09.2021
 01.09.2021
 01.09.2021
 01.09.2021
@@ -639,8 +639,6 @@ Art. 15, Abs. 1
 Art. 15, Abs. 1, e)
 Art. 16, Abs. 1, f)
 Art. 17, Abs. 1, a)
-Art. 17, Abs. 1, b)
-Art. 17, Abs. 2
 
 9
 
@@ -650,7 +648,11 @@ Erlassdatum
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
+01.07.2021
 06.07.2022
+14.12.2023
+14.12.2023
 
 10
 
@@ -659,25 +661,41 @@ Vollzugsbeginn
 01.09.2021
 01.09.2021
 01.09.2021
+01.09.2021
+01.09.2021
 01.09.2022
+01.01.2024
+01.01.2024
 
 Bestimmung
+Art. 17, Abs. 1, b)
+Art. 17, Abs. 2
 Art. 17, Abs. 2bis
 Art. 17, Abs. 3
 Art. 20, Abs. 2
 Art. 20, Abs. 3
 Art. 15, Abs. 1, e)
+Art. 2, Abs. 1
+Art. 2, Abs. 2
 
 Änderungstyp
+geändert
+aufgehoben
 eingefügt
 eingefügt
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 
 nGS-Fundstelle
 2021-069
 2021-069
 2021-069
 2021-069
+2021-069
+2021-069
 2022-043
+2023-088
+2023-088
