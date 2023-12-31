@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223676/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -17,6 +17,7 @@ Verordnung
 zum Sozialhilfegesetz (SHV)14
 (vom 21. Oktober 1981)1
 Der Regierungsrat beschliesst:
+
 A. Behörden und ihre Aufgaben
 I. Fürsorgebehörde
 § 1. 1 Die Fürsorgebehörde trifft die zur Erfüllung ihrer Aufga- Organisation,
@@ -37,14 +38,15 @@ II. Bezirksrat
 die Fürsorgesich nach dem Gemeindegesetz2.
 behörden
 2 Die vom Bezirksrat nach dem Gesetz betreffend die Organisation
-der Bezirksbehörden3 bestellten Referenten überprüfen mindestens alle
+3
+der Bezirksbehörden bestellten Referenten überprüfen mindestens alle
 zwei Jahre die Hilfstätigkeit der Fürsorgebehörden. Sie sind berechtigt, Hilfeempfänger zu besuchen.
 § 5. 1 Die der Aufsicht im Sinne von § 8 Abs. 3 des Sozialhilfe- Heimaufsicht
 gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einmal zu besuchen.
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 1
 
@@ -132,7 +134,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 3
 
@@ -221,7 +223,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 5
 
@@ -312,7 +314,7 @@ b. Erstellung und Zustellung von Kopien des Observationsmaterials.
 § 48 a Abs. 6 des Sozialhilfegesetzes getrennt vom Sozialhilfedossier Vernichtung
 auf.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 7
 
@@ -369,8 +371,10 @@ Verordnung zum Sozialhilfegesetz (SHV)
 Wohngemeinde des Hilfesuchenden nicht feststeht oder er über keinen Wohnsitz verfügt und die Hilfe ohne Mitwirkung der Aufenthaltsgemeinde geleistet worden ist.9
 
 § 37.8 Die Kostenanteile an die wirtschaftliche Hilfe der Gemein- Staatsbeiträge
-den werden durch das Kantonale Sozialamt16 festgesetzt und ausge- a. Zuständigkeit
+den werden durch das Kantonale Sozialamt16 festgesetzt und ausge- für wirtschaftliche Hilfe26
 richtet.
+a. Zuständigkeit
+
 § 38. 1 Die beitragsberechtigten Aufwendungen der Gemeinden b. Anrechenbare Kosten
 werden aufgrund der abgeschlossenen Gutsrechnung ermittelt.
 2 Anrechenbar sind die nach Abzug der Einnahmen verbleibenden
@@ -385,6 +389,10 @@ oder welche die Gemeinde wegen Nichtbeachtung von Bestimmungen
 müssen die erforderlichen Angaben und Unterlagen enthalten, deren
 Umfang das Kantonale Sozialamt16 bestimmt. Es kann Einblick in die
 Rechnungsführung der gesuchstellenden Fürsorgebehörde nehmen.
+§ 40 a.25 Die Ausrichtung von Staatsbeiträgen an Organisationen Staatsbeiträge
+gemäss § 46 Abs. 2 SHG5 setzt voraus, dass diese kantonsweit tätig sind, für Heime
+ihre Dienstleistungen nach wirtschaftlichen Gesichtspunkten erbringen
+und an den Dienstleistungen ein öffentliches Interesse besteht.
 
 E. Schlussbestimmungen
 § 41. Bestehende private Heime, die nach neuem Recht einer BetriebsBetriebsbewilligung bedürfen, haben innert sechs Monaten seit Inkraft- bewilligungen
@@ -393,19 +401,8 @@ treten dieser Verordnung bei der Sicherheitsdirektion11 um eine Bewil- für
 Heime;
 ligung nachzusuchen.
 Übergangsfrist
-§ 42. Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kosten- Vorläufige
-tragung für wirtschaftliche Hilfe nach neuem Recht auf sie übergeht, Hilfepflicht
-Streitigbleibt die bisher unterstützungspflichtige Gemeinde bis zum Entscheid bei
-keiten
-11
-5
-der Sicherheitsdirektion gemäss § 9 lit. e des Gesetzes vorläufig hilfepflichtig.
-§ 43. 1 Die Rückerstattung von Unterstützungen, die aufgrund des Bisherige
-Gesetzes über die Armenfürsorge7 ausgerichtet worden sind, erfolgt Unternach neuem Recht, sofern das bisherige Recht für den Betroffenen stützungen;
-anwendbares
-nicht günstiger ist.
-Recht
-1. 1. 23 - 119
+
+1. 1. 24 - 123
 
 9
 
@@ -413,6 +410,23 @@ Recht
 
 Verordnung zum Sozialhilfegesetz (SHV)
 
+Vorläufige
+Hilfepflicht
+bei Streitigkeiten
+
+§ 42. Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kostentragung für wirtschaftliche Hilfe nach neuem Recht auf sie übergeht,
+bleibt die bisher unterstützungspflichtige Gemeinde bis zum Entscheid
+der Sicherheitsdirektion11 gemäss § 9 lit. e des Gesetzes5 vorläufig hilfepflichtig.
+
+Bisherige
+Unterstützungen;
+anwendbares
+Recht
+
+§ 43. 1 Die Rückerstattung von Unterstützungen, die aufgrund des
+Gesetzes über die Armenfürsorge7 ausgerichtet worden sind, erfolgt
+nach neuem Recht, sofern das bisherige Recht für den Betroffenen
+nicht günstiger ist.
 2 Dasselbe gilt im Rekursverfahren für die Beurteilung von Art und
 Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt
 worden sind.
@@ -439,6 +453,12 @@ vom Dezember 2004 spätestens ab dem 1. Oktober 2005 an.
 2 Sie teilen den Empfängerinnen und Empfängern von wirtschaftlicher Hilfe mit, welche Fassung der SKOS-Richtlinien für sie von
 Anfang April bis Ende September 2005 gilt.
 
+10
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
+851.11
+
 Übergangsbestimmung zur Änderung vom 25. Mai 2011 (OS 66, 495)
 Die Gemeinden wenden die neuen Beträge gemäss Kapitel B.2.2
 der SKOS-Richtlinien spätestens nach vier Monaten ab Inkraftsetzung
@@ -448,11 +468,6 @@ der Verordnungsänderung an.
 (OS 66, 904)
 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden für
 das Jahr 2011 werden gemäss bisherigem Recht nach dem Finanzkraftindex für das Jahr 2011 bemessen.
-10
-
-Verordnung zum Sozialhilfegesetz (SHV)
-
-851.11
 
 Übergangsbestimmung zur Änderung vom 4. Dezember 2012
 (OS 68, 96)
@@ -468,6 +483,14 @@ Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätesten
 (OS 71, 453)
 Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätestens ab dem 1. Mai 2017 an.
 
+1. 1. 24 - 123
+
+11
+
+851.11
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
 Übergangsbestimmung zur Änderung vom 17. April 2019 (OS 74, 386)
 Die Gemeinden wenden die Teuerungsanpassung spätestens nach
 vier Monaten nach Inkrafttreten der Verordnungsänderung an.
@@ -475,14 +498,6 @@ vier Monaten nach Inkrafttreten der Verordnungsänderung an.
 Übergangsbestimmungen zur Änderung vom 23. September 2020
 (OS 75, 544)
 Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätestens ab dem 1. Mai 2021 an.
-
-1. 1. 23 - 119
-
-11
-
-851.11
-
-Verordnung zum Sozialhilfegesetz (SHV)
 
 Übergangsbestimmungen zur Änderung vom 16. Dezember 2020
 (OS 76, 60)
@@ -503,7 +518,17 @@ LS 131.1.
 5 LS 851.1.
 6 SR 851.1.
 7 OS 33, 511; heute aufgehoben.
-8 Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
+2
+
+12
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
+851.11
+
+8
+
+Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
 9 Fassung gemäss RRB vom 11. Februar 1998 (OS 54, 494). In Kraft seit 1. Januar 1998.
 10 Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April 2005.
 11 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
@@ -516,17 +541,7 @@ seit 1. September 2008.
 seit 1. September 2008.
 15 Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
-2
-
-12
-
-Verordnung zum Sozialhilfegesetz (SHV)
-
-851.11
-
-16
-
-Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
+16 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 387; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
 17 Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft
 seit 1. August 2011.
@@ -544,6 +559,10 @@ Kraft seit 1. April 2021.
 Kraft seit 1. Juli 2021.
 24 Fassung gemäss RRB vom 30. November 2022 (OS 77, 599; ABl 2022-12-09).
 In Kraft seit 1. Januar 2023.
-1. 1. 23 - 119
+25 Eingefügt durch RRB vom 19. April 2023 (OS 78, 301; ABl 2023-05-05). In Kraft
+seit 1. Januar 2024.
+26 Fassung gemäss RRB vom 19. April 2023 (OS 78, 301; ABl 2023-05-05). In Kraft
+seit 1. Januar 2024.
+1. 1. 24 - 123
 
 13
