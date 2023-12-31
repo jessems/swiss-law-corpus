@@ -1,549 +1,129 @@
 ---
 jurisdiction: "AI"
 number: "817.010"
-title: "Verordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
+title: "Einführungsverordnung zum Lebensmittelgesetz"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/4630/de"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/817.010/versions/2250/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1288"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 817.010
 
-Verordnung zum Bundesgesetz über
-Lebensmittel und Gebrauchsgegenstände *
-(LGV)
-vom 30. Oktober 1995 (Stand 1. Dezember 2014)
-Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
-1872 und Art. 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (Lebensmittelgesetz, LMG), *
+Einführungsverordnung zum Lebensmittelgesetz
+
+(EV LMG)
+
+vom 04.12.2023 (Stand 01.01.2024)
+
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und Art. 50 Abs. 1 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014 (Lebensmittelgesetz, LMG),
+
 beschliesst:
 
-A. Geltungsbereich
-Art. 1 *
+###### Art. 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Diese Verordnung regelt den kantonalen Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände.
 
-Die Verordnung regelt den Vollzug des Lebensmittelgesetzes, soweit er
-dem Kanton obliegt.
-1
+###### Art. 2 Zuständigkeit des Kantons
 
-B. Aufsicht und Organisation
-Art. 2
+<sup>1</sup> Der Kanton vollzieht das Bundesrecht über Lebensmittel und Gebrauchsgegenstände, soweit nach eidgenössischem und kantonalem Recht keine anderen Zuständigkeiten festgelegt sind.
 
-Aufsicht
+###### Art. 3 Zusammenarbeit mit anderen Kantonen
 
-Die Standeskommission wählt den Kantonschemiker1), die Lebensmittelinspektoren sowie die Lebensmittelkontrolleure und erlässt einen Gebührentarif.
-1
+<sup>1</sup> Die Standeskommission kann mit anderen Kantonen Vereinbarungen über einen gemeinsamen Vollzug und den Betrieb gemeinsamer Einrichtungen abschliessen.
 
-Sie kann für den Vollzug der Lebensmittelkontrolle mit anderen Kantonen
-Vereinbarungen abschliessen.
-2
+###### Art. 4 Zuständigkeit der Bezirke
 
-Das Gesundheits- und Sozialdepartement übt die unmittelbare Aufsicht
-über den Vollzug der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände aus. *
-3
+<sup>1</sup> Die Bezirke können Fachpersonen für die Durchführung der Pilzkontrolle stellen.
 
-1)
+###### Art. 5 Aufsicht
 
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>1</sup> Die Standeskommission übt die Aufsicht über den Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände aus.
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>2</sup> Das Gesundheits- und Sozialdepartement nimmt die unmittelbare Aufsicht wahr, soweit der Vollzug der Kantonschemikerin oder dem Kantonschemiker obliegt.
 
-817.010
-4
+<sup>3</sup> Das Land- und Forstwirtschaftsdepartement nimmt die unmittelbare Aufsicht wahr, soweit der Vollzug der Kantonstierärztin oder dem Kantonstierarzt obliegt.
 
-Kanton Appenzell Innerrhoden
+<sup>4</sup> Die Standeskommission wählt die Kantonschemikerin oder den Kantonschemiker sowie die Kantonstierärztin oder den Kantonstierarzt.
 
-Es genehmigt die Ausbildungsreglemente für die Lebensmittelkontrolleure.
+###### Art. 6 Vollzugsbehörden
 
-Art. 3
+<sup>1</sup> Vollzugsbehörde des Gesundheits- und Sozialdepartements ist das Interkantonale Labor, Vollzugsbehörde des Land- und Forstwirtschaftsdepartements ist das Veterinäramt.
 
-Vollzugsorgane und Aufgaben
+<sup>2</sup> Das Interkantonale Labor ist zuständige Vollzugsbehörde, soweit der Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände der Kantonschemikerin oder dem Kantonschemiker obliegt.
 
-Die Lebensmittelkontrolle (einschliesslich die Trinkwasserkontrolle) wird
-vollzogen:
-1
+<sup>3</sup> Das Veterinäramt ist zuständige Vollzugsbehörde, soweit der Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände der Kantonstierärztin oder dem Kantonstierarzt obliegt.
 
-a)
-b)
+<sup>4</sup> Das Interkantonale Labor und das Veterinäramt koordinieren, sofern erforderlich, ihre Vollzugstätigkeiten und stellen sich gegenseitig die zur Erfüllung ihrer gesetzlichen Aufgaben benötigten Daten zur Verfügung.
 
-vom Kantonschemiker und den ihm unterstellten Laboratorien,
-Lebensmittelinspektoren und Lebensmittelkontrolleuren;
-vom Kantonstierarzt und den ihm unterstellten kantonalen Behörden.
+###### Art. 7 Vollzugsorgane und Zuständigkeiten
 
-Im jeweiligen Zuständigkeitsbereich fallen namentlich folgende Aufgaben
-und Zuständigkeiten an:
-2
+<sup>1</sup> Die Kantonschemikerin oder der Kantonschemiker vollzieht die Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände, soweit nicht die Kantonstierärztin oder der Kantonstierarzt zuständig ist.
 
-a) *
-b) *
-c)
-d)
-e)
-f)
+<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt ist in folgenden Bereichen zuständig:
 
-die Durchführung der Kontrolle gemäss Art. 24–Art. 27 LMG;
-die Anordnung von Massnahmen gemäss Art. 28–Art. 31 LMG;
-die Bewilligungserteilung;
-die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen
-gemäss Art. 41 Abs. 2 LMG;
-die Zusammenarbeit mit dem Bund;
-die Information der Öffentlichkeit gemäss Art. 43 LMG.
+- a) Primärproduktion von Lebensmitteln tierischer Herkunft;
+- b) Schlachtung und Fleischkontrolle.
 
-Die Laboratorien untersuchen Lebensmittel und Gebrauchsgegenstände.
-Sie können, soweit erforderlich, weitere kantonale Fachstellen für besondere
-Aufgaben beiziehen.
-3
+<sup>3</sup> Die Kantonschemikerin oder der Kantonschemiker und die Kantonstierärztin oder der Kantonstierarzt können Aufgaben an die ihnen unterstellten Vollzugsorgane delegieren.
 
-Die Lebensmittelinspektoren vollziehen die Lebensmittelkontrolle im Aussendienst. Sie koordinieren und kontrollieren die Tätigkeit allfälliger Lebensmittelkontrolleure.
-4
+###### Art. 8 Schlachttier- und Fleischuntersuchung
 
-Die Vollzugsorgane der Lebensmittelkontrolle beurteilen die Gesuchsunterlagen für Neubauten, Umbauten und Einrichtungen von Betrieben, welche
-der Lebensmittelgesetzgebung unterstehen, auf deren Rechtmässigkeit.
-5
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ernennt die Fleischkontrollorgane und organisiert die Fleischkontrolle.
 
-Art. 4
+<sup>2</sup> Die Fleischkontrollorgane melden der Kantonstierärztin oder dem Kantonstierarzt Verstösse gegen die Tierschutz-, Tierseuchen-, Lebensmittel- und Heilmittelgesetzgebung.
 
-Abgrenzung zwischen den kantonalen Zuständigkeiten
+###### Art. 9 Schlachtung von krankem Schlachtvieh, Notschlachtung
 
-Der Kantonschemiker leitet die Lebensmittelkontrolle, soweit sie nicht dem
-Kantonstierarzt übertragen ist.
-1
+<sup>1</sup> Die Schlachtung von krankem Schlachtvieh darf nur in den von der Kantonstierärztin oder dem Kantonstierarzt bezeichneten Schlachtbetrieben erfolgen.
 
-Der Kantonstierarzt leitet die Lebensmittelkontrolle im Bereich der Tierhaltung, der Schlachtung und der Zerlegebetriebe, die einer Schlachtanlage
-angegliedert sind. Auf kantonstierärztlichen Antrag hin führt das kantonale
-Laboratorium soweit möglich mikrobiologische und chemische Untersuchungen im kantonstierärztlichen Zuständigkeitsbereich durch. *
-2
+<sup>2</sup> Krankes Schlachtvieh muss zeitlich oder örtlich getrennt von anderen Tieren geschlachtet werden. Die Schlachttierkörper sind bis zur abgeschlossenen Beurteilung durch die Fleischkontrollorgane getrennt von anderen Schlachtkörpern gekühlt aufzubewahren.
 
-2
+<sup>3</sup> Die Bezirke sorgen dafür, dass für Notschlachtungen geeignete Anlagen zur Verfügung stehen. Für Notschlachtungen dürfen kostendeckende Gebühren in Rechnung gestellt werden.
 
-Kanton Appenzell Innerrhoden
+###### Art. 10 Ergebnisse von Trinkwasseruntersuchungen
 
-817.010
+<sup>1</sup> Die Vollzugsbehörde kann Ergebnisse von Trinkwasseruntersuchungen in geeigneter Form veröffentlichen.
 
-Der Kantonschemiker und der Kantonstierarzt koordinieren ihre Vollzugstätigkeit.
-3
+###### Art. 11 Öffentlich zugängliche Bäder
 
-Art. 5
+<sup>1</sup> Die Betreiberin oder der Betreiber eines öffentlich zugänglichen Bads informiert die Besucherinnen und Besucher über die Resultate der amtlichen und der im Rahmen der Selbstkontrolle durchgeführten Untersuchungen in geeigneter Form.
 
-Information über Trinkwasser
+<sup>2</sup> Als anerkannte Regeln der Technik gelten für öffentlich zugängliche Bäder grundsätzlich die Normen des Schweizerischen Ingenieur- und Architektenvereins (SIA).
 
-Die Betreiber von öffentlichen Wasserversorgungsanlagen informieren
-jährlich mindestens einmal umfassend über die Qualität des Trinkwassers.
-1
+###### Art. 12 Gebühren und Entschädigungen
 
-Art. 6 *
+<sup>1</sup> Für behördliche Verrichtungen wie die Erteilung von Bewilligungen, Inspektionen, Kontrollen und weitere Dienstleistungen erheben die Vollzugsorgane nach Vorgabe des Bundesrechts Gebühren.
 
-Pilzkontrolle
+<sup>2</sup> Die Standeskommission erlässt einen Gebührentarif für die Kontrolle von Lebensmitteln und Gebrauchsgegenständen sowie für die Schlachttier- und Fleischuntersuchung und regelt die Entschädigung der amtlich beauftragten Kontrollorgane.
 
-Die Bezirke können Pilzkontrolleure für die Durchführung der amtlichen
-Pilzkontrolle bestellen.
-1
+<sup>3</sup> Die Gebühren für die Kontrolle von Lebensmitteln und Gebrauchsgegenständen werden auf der Basis von Aufwandpunkten erhoben.
 
-Art. 7
+###### Art. 13 Rechtsschutz
 
-Strafverfolgung
+<sup>1</sup> Beschwerdeinstanz nach Art. 69 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014 ist die Standeskommission.
 
-Die Strafverfolgung von Widerhandlungen gegen Vorschriften der Bundesgesetzgebung über Lebensmittel- und Gebrauchsgegenstände sowie gestützt darauf erlassener kantonaler Vollzugsbestimmungen und Verfügungen
-richtet sich nach der Strafprozessgesetzgebung. *
-1
+###### Art. 14 Mitteilung von Strafentscheiden
 
-Den Vollzugsorganen kommen bei der Erfüllung ihrer Vollzugsaufgaben
-sinngemäss die gleichen Befugnisse wie der Kantonspolizei zu. Namentlich
-untersuchen sie strafbare Handlungen im Bereich der Lebensmittelgesetzgebung, erheben die nötigen Beweismittel und verzeigen der Widerhandlung
-verdächtige Personen der Staatsanwaltschaft. *
-2
+<sup>1</sup> Die Strafbehörden teilen abschliessende Strafentscheide, welche aufgrund der Strafbestimmungen der Lebensmittelgesetzgebung ergehen, den für den Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände zuständigen Behörden mit.
 
-Soweit erforderlich können die Vollzugsorgane die Mitwirkung der Kantonspolizei beanspruchen.
-3
+###### Art. 15 Inkrafttreten
 
-C. Gebühren
-Art. 8
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 
-Umfang
+cGS 2023-21
 
-Die kantonalen Vollzugsorgane erheben für ihre Verwaltungstätigkeit Gebühren, soweit das eidgenössische Lebensmittelrecht dies zulässt.
-1
+# Änderungstabelle – Nach Beschluss
 
-Art. 9
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 04.12.2023 | 01.01.2024 | Erlass | Erstfassung | 2023-21 |
 
-Entschädigung für Proben
+# Änderungstabelle – Nach Artikel
 
-Auf Gesuch hin werden dem Betroffenen vom Kanton nicht beanstandete
-Proben gemäss Art. 25 Abs. 4 LMG zum Ankaufswert vergütet, sofern sie
-den vom Bundesrat festgelegten Mindestwert erreichen.
-1
-
-3
-
-817.010
-
-Kanton Appenzell Innerrhoden
-
-Der Vergütungsanspruch erlischt ein Jahr nach Zustellung des Untersuchungsberichtes.
-2
-
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
-
-Art. 12 *
-
-…
-
-Art. 13 *
-
-…
-
-D. Schlussbestimmung
-Art. 14
-
-Inkrafttreten
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1996 in Kraft.
-1
-
-4
-
-817.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-30.10.1995
-
-01.01.1996
-
-Erlass
-
-Erstfassung
-
--
-
-25.10.2004
-
-25.10.2004
-
-Erlasstitel
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Ingress
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 1
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 2 Abs. 3
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 3 Abs. 2, a)
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 3 Abs. 2, b)
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 4 Abs. 2
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 6
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 7 Abs. 2
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 10
-
-aufgehoben
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 11
-
-aufgehoben
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 12
-
-aufgehoben
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 13
-
-aufgehoben
-
--
-
-01.12.2014
-
-01.12.2014
-
-Art. 7 Abs. 1
-
-geändert
-
--
-
-5
-
-817.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-30.10.1995
-
-01.01.1996
-
-Erstfassung
-
--
-
-Erlasstitel
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Ingress
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 1
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 2 Abs. 3
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 3 Abs. 2, a)
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 3 Abs. 2, b)
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 4 Abs. 2
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 6
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 7 Abs. 1
-
-01.12.2014
-
-01.12.2014
-
-geändert
-
--
-
-Art. 7 Abs. 2
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 10
-
-25.10.2004
-
-25.10.2004
-
-aufgehoben
-
--
-
-Art. 11
-
-25.10.2004
-
-25.10.2004
-
-aufgehoben
-
--
-
-Art. 12
-
-25.10.2004
-
-25.10.2004
-
-aufgehoben
-
--
-
-Art. 13
-
-25.10.2004
-
-25.10.2004
-
-aufgehoben
-
--
-
-6
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 04.12.2023 | 01.01.2024 | Erstfassung | 2023-21 |
