@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "831.211"
 title: "Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/831.211/versions/2150/show_as_json"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/831.211/versions/2247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1484"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, 
 
 (StKB GEL)
 
-vom 13.05.2008 (Stand 01.01.2020)
+vom 13.05.2008 (Stand 01.01.2024)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -29,19 +29,19 @@ beschliesst:
 
 <sup>1</sup> Bei einem Aufenthalt in Institutionen der Gesundheitsversorgung werden an die nach Abzug der Leistungen der Krankenversicherer verbleibenden Heimtaxen höchstens folgende Beiträge vergütet: \*
 
-- a) \* bei einem Betreuungsaufwand der Stufe 0 des Bewohner-Einstufungs- und Abrechnungs-Systems (BESA): bis zu Fr. 143.-- pro Tag;
-- b) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 1: bis zu Fr. 147.-- pro Tag;
-- c) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 2: bis zu Fr. 167.-- pro Tag;
-- d) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 3: bis zu Fr. 176.-- pro Tag;
-- e) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 4: bis zu Fr. 181.-- pro Tag;
-- f) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 5: bis zu Fr. 184.-- pro Tag;
-- g) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 6: bis zu Fr. 190.-- pro Tag;
-- h) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 7: bis zu Fr. 192.-- pro Tag;
-- i) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 8: bis zu Fr. 192.-- pro Tag;
-- j) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 9: bis zu Fr. 192.-- pro Tag;
-- k) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 10: bis zu Fr. 190.-- pro Tag;
-- l) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 11: bis zu Fr. 184.-- pro Tag;
-- m) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 12: bis zu Fr. 176.-- pro Tag.
+- a) \* bei einem Betreuungsaufwand der Stufe 0 des Bewohner-Einstufungs- und Abrechnungs-Systems (BESA): bis zu Fr. 148.-- pro Tag;
+- b) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 1: bis zu Fr. 152.-- pro Tag;
+- c) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 2: bis zu Fr. 172.-- pro Tag;
+- d) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 3: bis zu Fr. 181.-- pro Tag;
+- e) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 4: bis zu Fr. 186.-- pro Tag;
+- f) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 5: bis zu Fr. 189.-- pro Tag;
+- g) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 6: bis zu Fr. 195.-- pro Tag;
+- h) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 7: bis zu Fr. 197.-- pro Tag;
+- i) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 8: bis zu Fr. 197.-- pro Tag;
+- j) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 9: bis zu Fr. 197.-- pro Tag;
+- k) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 10: bis zu Fr. 195.-- pro Tag;
+- l) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 11: bis zu Fr. 189.-- pro Tag;
+- m) \* bei einem Betreuungsaufwand gemäss BESA-Stufe 12: bis zu Fr. 181.-- pro Tag.
 
 <sup>2</sup> Bei einem Betreuungsaufwand gemäss BESA-Stufe 0 bis und mit 6 wird von einem Aufenthalt in einem Altersheim, ab BESA-Stufe 7 von einem Aufenthalt in einem Pflegeheim ausgegangen. Bei Institutionen, die das BESA-System nicht anwenden, bestimmt die AHV-Ausgleichskasse die Einstufung in sinngemässer Anwendung der BESA-Richtlinien.
 
@@ -252,6 +252,19 @@ cGS -
 | 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, k) | geändert | 2019-41 |
 | 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, l) | geändert | 2019-41 |
 | 05.11.2019 | 01.01.2020 | Art. 1 Abs. 1, m) | geändert | 2019-41 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, a) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, b) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, c) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, d) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, e) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, f) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, g) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, h) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, i) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, j) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, k) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, l) | geändert | 2023-19 |
+| 21.11.2023 | 01.01.2024 | Art. 1 Abs. 1, m) | geändert | 2023-19 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -264,17 +277,30 @@ cGS -
 | Art. 1 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | - |
 | Art. 1 Abs. 1 | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
 | Art. 1 Abs. 1, a) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, a) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, b) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, b) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, c) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, c) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, d) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, d) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, e) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, e) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, f) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, f) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, g) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, g) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, h) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, h) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, i) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, i) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, j) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, j) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, k) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, k) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, l) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, l) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 1, m) | 05.11.2019 | 01.01.2020 | geändert | 2019-41 |
+| Art. 1 Abs. 1, m) | 21.11.2023 | 01.01.2024 | geändert | 2023-19 |
 | Art. 1 Abs. 3 | 03.01.2017 | 03.01.2017 | geändert | - |
 | Art. 1 Abs. 4 | 03.01.2017 | 03.01.2017 | geändert | - |
