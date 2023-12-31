@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/236542/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ Kanton Zug
 Verordnung
 zum Schulgesetz *
 (Schulverordnung; SchulV)
-Vom 7. Juli 1992 (Stand 1. Oktober 2021)
+Vom 7. Juli 1992 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Zug,
-in Vollziehung des Schulgesetzes vom 27. September 19901),
+in Vollziehung des Schulgesetzes (SchulG) vom 27. September 19901), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -266,6 +266,38 @@ Administrative Daten von Schülern sind deren Name und Vorname, Geburtsdatum, Ad
 6
 
 412.111
+§ 10b *
+Kantonale Leistungstests
+1
+Die Direktion für Bildung und Kultur führt im Rahmen des Bildungsmonitorings kantonale Leistungstests durch und legt die Durchführungszeitpunkte fest. Die Ergebnisse der kantonalen Leistungstests dienen
+a) der individuellen Förderung der Schülerinnen und der Schüler;
+b) zur Standortbestimmung im Hinblick auf die weitere schulische oder
+berufliche Laufbahn;
+c) der Unterrichts- und Schulentwicklung;
+d) als Information über die Wirksamkeit des kantonalen Bildungssystems.
+2
+Über einen Schülerfragebogen können Daten erhoben werden, die der Darstellung der Testergebnisse nach Geschlecht, der sozioökonomischen Herkunft und der Muttersprache der Schülerinnen und Schüler dienen. Die Daten werden ausschliesslich anonymisiert ausgewertet.
+3
+Die Lehrperson erhält die individuellen Testergebnisse der Schülerinnen
+und Schüler ihrer Klasse, die Testergebnisse ihrer Klasse sowie die anonymisierten Testergebnisse aller anderen teilnehmenden Klassen desselben
+Schuljahrs. Sie kann die Ergebnisse des Tests der übernehmenden Lehrperson weitergeben. Sie teilt den Schülerinnen und Schülern sowie deren Erziehungsberechtigten die individuellen Testergebnisse in geeigneter Form
+mit.
+4
+Die Schulleitung erhält die Testergebnisse der Klassen ihrer Schuleinheit,
+das Gesamtergebnis ihrer Schuleinheit und die anonymisierten Testergebnisse der anderen teilnehmenden Schuleinheiten. Sie kann Einsicht in die
+individuellen Testergebnisse einzelner Schülerinnen und Schüler ihrer
+Schuleinheit nehmen, soweit es für die Aufgabenerfüllung erforderlich ist.
+5
+Der Gemeinderat erhält das Gesamtergebnis seiner Schulen und die anonymisierten Gesamtergebnisse aller teilnehmenden Schulen.
+6
+Die Direktion für Bildung und Kultur erhält die Testergebnisse aller teilnehmenden Klassen und Schulen. Der Bildungsrat erhält die anonymisierten
+Gesamtergebnisse der Gemeinden. Die Direktion für Bildung und Kultur informiert die Öffentlichkeit in angemessener Weise.
+7
+Die Direktion für Bildung und Kultur und die gemeindlichen Schulen treffen je die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests anfallen.
+
+7
+
+412.111
 2bis. Sonderschulung *
 § 11 *
 Verfahren
@@ -300,9 +332,9 @@ Einrichtungen IVSE1) Kostenübernahmegarantien beantragt und Vergütungen beansp
 …*
 1)
 
-BGS 861.52
+8
 
-7
+BGS 861.52
 
 412.111
 3
@@ -346,7 +378,7 @@ Aufgaben
 1
 Der Schularzt: *
 a) * berät Schulbehörden, Trägerschaften von Privatschulen, die Lehrerschaft, die Erziehungsberechtigten sowie die Schülerinnen und Schüler in allen die Schule belangenden Fragen der Gesundheitspflege sowie der Sozial- und Präventivmedizin;
-8
+9
 
 412.111
 b) * überwacht den Gesundheitszustand aller Schüler. Zu diesem Zweck
@@ -388,7 +420,7 @@ a) einen jährlichen Untersuch
 b) die konservierende Behandlung
 c) die Behandlung beitragsberechtigter kieferorthopädischer Fälle.
 
-9
+10
 
 412.111
 3
@@ -428,7 +460,7 @@ b) * Abklärung von Lern- und Leistungsproblemen bei Schülern bzw. Lernenden, w
 Lehrvertrag verfügen sowie bei Jugendlichen und jungen Erwachsenen ohne abgeschlossene Erstausbildung mit Wohnort im
 Kanton Zug;
 
-10
+11
 
 412.111
 c) * Beratung und Begleitung der Erziehungsberechtigten, des Schülers,
@@ -466,9 +498,9 @@ der Schüler des Gymnasiums der Kantonsschule Zug und der Kantonsschule Menzinge
 …*
 § 20 *
 
-…
+12
 
-11
+…
 
 412.111
 § 21
@@ -510,7 +542,7 @@ Sport oder früher von der ETH und kantonalen Universitäten erteilten Lehrdiplo
 6
 …*
 
-12
+13
 
 412.111
 7
@@ -546,9 +578,9 @@ aufgenommen wurde.
 1
 …*
 
-Entzug der Lehrberechtigung
+14
 
-13
+Entzug der Lehrberechtigung
 
 412.111
 2
@@ -588,9 +620,9 @@ c) Mut und Energie zu schöpfen, in der eigenen Alltagsarbeit auf Bestehendes au
 
 1)
 
-14
-
 BGS 411.2
+
+15
 
 412.111
 2
@@ -633,11 +665,11 @@ regeln.
 § 30 *
 1)
 
+16
+
 …
 
 BGS 412.35
-
-15
 
 412.111
 § 31 *
@@ -683,9 +715,9 @@ dass mindestens 50 % des Kantonsbeitrags den Zuger Schülerinnen und
 Schülern zugute kommen muss. *
 1)
 
-16
-
 BGS 412.11
+
+17
 
 412.111
 3
@@ -728,7 +760,7 @@ Sie hat folgende Aufgaben:
 a) sie berät den Regierungsrat und die Gemeinden;
 b) * sie fördert im Sinne ihres Leitbildes Qualität und Stellenwert der Allgemeinen Weiterbildung;
 c) sie fördert Koordination und Zusammenarbeit in der Weiterbildung;
-17
+18
 
 412.111
 d) sie fördert die Information über die Weiterbildung;
@@ -773,13 +805,13 @@ Schuljahr 2016/17 erfolgt gestaffelt ab dem 7. Schuljahr. *
 4)
 5)
 
-18
-
 GS 19, 739
 GS 21, 315
 GS 19, 145
 GS 22, 773
 GS 21, 151
+
+19
 
 412.111
 § 41
@@ -787,7 +819,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. August 1992 in Kraft.
 
-19
+20
 
 412.111
 
@@ -830,8 +862,6 @@ Beschluss
 21.08.2007
 21.08.2007
 
-20
-
 Inkrafttreten
 01.08.1992
 01.08.1995
@@ -984,6 +1014,8 @@ GS 29, 309
 GS 29, 309
 GS 29, 309
 
+21
+
 412.111
 Beschluss
 21.08.2007
@@ -1025,6 +1057,8 @@ Beschluss
 12.07.2011
 12.07.2011
 12.07.2011
+
+22
 
 Inkrafttreten
 01.08.2007
@@ -1190,8 +1224,6 @@ GS 31, 197
 GS 31, 197
 GS 31, 197
 
-21
-
 412.111
 Beschluss
 12.07.2011
@@ -1233,8 +1265,6 @@ Beschluss
 09.07.2013
 09.07.2013
 09.07.2013
-
-22
 
 Inkrafttreten
 01.08.2011
@@ -1400,6 +1430,8 @@ GS 2013/038
 GS 2013/038
 GS 2013/038
 
+23
+
 412.111
 Beschluss
 09.07.2013
@@ -1441,6 +1473,8 @@ Beschluss
 12.07.2016
 28.03.2017
 28.03.2017
+
+24
 
 Inkrafttreten
 01.08.2013
@@ -1606,8 +1640,6 @@ GS 2016/027
 GS 2017/019
 GS 2017/019
 
-23
-
 412.111
 Beschluss
 28.03.2017
@@ -1644,8 +1676,8 @@ Beschluss
 21.09.2021
 21.09.2021
 21.09.2021
-
-24
+04.06.2024
+04.06.2024
 
 Inkrafttreten
 01.08.2019
@@ -1682,6 +1714,8 @@ Inkrafttreten
 01.10.2021
 01.10.2021
 01.10.2021
+01.01.2024
+01.01.2024
 
 Element
 § 6 Abs. 1, b), 2.
@@ -1718,6 +1752,8 @@ Erlasstitel
 § 15 Abs. 1
 § 16 Abs. 1
 § 17a
+Ingress
+§ 10b
 
 Änderung
 geändert
@@ -1752,6 +1788,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -1790,6 +1828,10 @@ GS 2021/047
 GS 2021/047
 GS 2021/047
 GS 2021/047
+GS 2024/037
+GS 2024/037
+
+25
 
 412.111
 
@@ -1798,6 +1840,7 @@ Element
 Erlass
 Erlasstitel
 Erlasstitel
+Ingress
 § 1 Abs. 2
 § 1 Abs. 2
 § 2 Abs. 2
@@ -1830,12 +1873,14 @@ Erlasstitel
 § 6 Abs. 1, b), 2.
 § 6 Abs. 1, b), 3.
 § 6 Abs. 1, b), 4.
-§ 6 Abs. 1, b), 5.
+
+26
 
 Beschluss
 07.07.1992
 21.08.2007
 21.09.2021
+04.06.2024
 21.08.2007
 09.07.2013
 27.11.2012
@@ -1868,12 +1913,12 @@ Beschluss
 28.03.2017
 28.03.2017
 28.03.2017
-28.03.2017
 
 Inkrafttreten
 01.08.1992
 01.08.2007
 01.10.2021
+01.01.2024
 01.08.2007
 01.08.2013
 01.01.2013
@@ -1906,10 +1951,10 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1944,12 +1989,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 GS Fundstelle
 GS 24, 55
 GS 29, 309
 GS 2021/047
+GS 2024/037
 GS 29, 309
 GS 2013/038
 GS 31, 687
@@ -1982,12 +2027,10 @@ GS 2017/019
 GS 2017/019
 GS 2017/019
 GS 2017/019
-GS 2017/019
-
-25
 
 412.111
 Element
+§ 6 Abs. 1, b), 5.
 § 6 Abs. 1, b), 6.
 § 6 Abs. 1, c)
 § 6 Abs. 1, c), 1.
@@ -2025,12 +2068,10 @@ Element
 § 10 Abs. 2
 § 10 Abs. 3
 § 10a
-Titel 2bis.
-§ 11
-
-26
+§ 10b
 
 Beschluss
+28.03.2017
 28.03.2017
 23.11.1999
 28.03.2017
@@ -2068,10 +2109,10 @@ Beschluss
 09.07.2013
 09.07.2013
 09.07.2013
-15.01.2008
-15.01.2008
+04.06.2024
 
 Inkrafttreten
+01.08.2019
 01.08.2019
 01.08.2000
 01.08.2019
@@ -2109,8 +2150,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.01.2008
-01.01.2008
+01.01.2024
 
 Änderung
 geändert
@@ -2121,6 +2161,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -2151,9 +2192,9 @@ geändert
 geändert
 eingefügt
 eingefügt
-totalrevidiert
 
 GS Fundstelle
+GS 2017/019
 GS 2017/019
 GS 26, 483
 GS 2017/019
@@ -2191,11 +2232,14 @@ GS 2013/038
 GS 2013/038
 GS 2013/038
 GS 2013/038
-GS 29, 623
-GS 29, 623
+GS 2024/037
+
+27
 
 412.111
 Element
+Titel 2bis.
+§ 11
 § 11bis
 § 11bis Abs. 2
 § 11bis Abs. 3
@@ -2233,10 +2277,12 @@ Element
 § 17a
 § 18 Abs. 1, a)
 § 18 Abs. 1, a)
-§ 18 Abs. 1, b)
-§ 18 Abs. 1, c)
+
+28
 
 Beschluss
+15.01.2008
+15.01.2008
 15.01.2008
 09.07.2013
 09.07.2013
@@ -2274,10 +2320,10 @@ Beschluss
 21.09.2021
 12.07.2011
 09.07.2013
-12.07.2011
-12.07.2011
 
 Inkrafttreten
+01.01.2008
+01.01.2008
 01.01.2008
 01.08.2013
 01.08.2013
@@ -2315,11 +2361,11 @@ Inkrafttreten
 01.10.2021
 01.08.2011
 01.08.2013
-01.08.2011
-01.08.2011
 
 Änderung
 eingefügt
+totalrevidiert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2354,12 +2400,12 @@ totalrevidiert
 geändert
 aufgehoben
 eingefügt
-geändert
-geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 29, 623
+GS 29, 623
 GS 29, 623
 GS 2013/038
 GS 2013/038
@@ -2397,13 +2443,11 @@ GS 28, 949
 GS 2021/047
 GS 31, 197
 GS 2013/038
-GS 31, 197
-GS 31, 197
-
-27
 
 412.111
 Element
+§ 18 Abs. 1, b)
+§ 18 Abs. 1, c)
 § 18 Abs. 1, d)
 § 18 Abs. 1, e)
 § 18 Abs. 1, f)
@@ -2441,12 +2485,10 @@ Titel 4a
 § 23bis Abs. 1
 § 23bis Abs. 2
 Titel 5.
-§ 24
-§ 24 Abs. 1
-
-28
 
 Beschluss
+12.07.2011
+12.07.2011
 12.07.2011
 12.07.2011
 12.07.2011
@@ -2484,10 +2526,10 @@ Beschluss
 09.07.2013
 09.07.2013
 09.07.2013
-15.01.2008
-09.07.2013
 
 Inkrafttreten
+01.08.2011
+01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -2525,11 +2567,11 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.01.2008
-01.08.2013
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -2566,10 +2608,10 @@ eingefügt
 aufgehoben
 geändert
 aufgehoben
-totalrevidiert
-geändert
 
 GS Fundstelle
+GS 31, 197
+GS 31, 197
 GS 31, 197
 GS 31, 197
 GS 31, 197
@@ -2607,11 +2649,13 @@ GS 29, 623
 GS 2013/038
 GS 2013/038
 GS 2013/038
-GS 29, 623
-GS 2013/038
+
+29
 
 412.111
 Element
+§ 24
+§ 24 Abs. 1
 § 24 Abs. 2
 § 25
 § 25
@@ -2647,7 +2691,11 @@ Titel 10.
 § 38
 § 40 Abs. 2
 
+30
+
 Beschluss
+15.01.2008
+09.07.2013
 27.03.2018
 21.08.2007
 15.01.2008
@@ -2684,6 +2732,8 @@ Beschluss
 12.07.2016
 
 Inkrafttreten
+01.01.2008
+01.08.2013
 01.01.2018
 01.08.2007
 01.01.2008
@@ -2720,6 +2770,8 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+totalrevidiert
+geändert
 aufgehoben
 aufgehoben
 wieder in Kraft
@@ -2756,6 +2808,8 @@ totalrevidiert
 eingefügt
 
 GS Fundstelle
+GS 29, 623
+GS 2013/038
 GS 2018/013
 GS 29, 309
 GS 29, 623
@@ -2790,5 +2844,3 @@ GS 29, 623
 GS 2013/038
 GS 25, 563
 GS 2016/027
-
-29
