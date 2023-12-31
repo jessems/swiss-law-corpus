@@ -3,20 +3,19 @@ jurisdiction: "SZ"
 number: "761.100"
 title: "Jagd- und Wildschutzgesetz"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/219110/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16762"
 format: "pdf"
 ---
 
 761.100
 Jagd- und Wildschutzgesetz (JWG) 1
-
 (Vom 25. Mai 2016)
-
 Der Kantonsrat des Kantons Schwyz,
 in Ausführung der Bundesgesetzgebung über die Jagd und den Schutz wildlebender Säugetiere und Vögel, nach Einsicht in Bericht und Vorlage des Regierungsrates,
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -38,8 +37,9 @@ Jagdregal und Jagdsystem
 
 gebung über alle jagdbaren und geschützten wildlebenden Säugetiere und Vögel.
 2 Die Jagd wird nach dem Patentsystem ausgeübt.
+
 II. Organisation und Zuständigkeiten
-§3
+§32
 
 Regierungsrat
 
@@ -48,27 +48,26 @@ Regierungsrat
 die erforderlichen Ausführungsbestimmungen.
 2 Der Regierungsrat ist zuständig für:
 
-a) die Anstellung des Jagdverwalters und der Wildhüter;
-b) den Erlass von Schutzbestimmungen für kantonal gefährdete Tierarten;
-c) den Erlass von Vorschriften über die Jagdprüfung und über die Verhütung und
+a) den Erlass von Schutzbestimmungen für kantonal gefährdete Tierarten;
+b) den Erlass von Vorschriften über die Jagdprüfung und über die Verhütung und
 Entschädigung von Wildschäden;
-d) die Bewilligung des Abschusses einzelner Schaden stiftender geschützter
-Tiere und deren Bestandesregulierung, ausgenommen geschütztes Schalenwild;
-SRSZ 1.2.2023
+c) die Bewilligung des Abschusses einzelner Schaden stiftender geschützter Tiere
+und deren Bestandesregulierung, ausgenommen geschütztes Schalenwild;
+d) die Bewilligung zur Aussetzung einheimischer wildlebender Säugetiere und
+Vögel;
+SRSZ 1.2.2024
 
 1
 
 761.100
-e) die Bewilligung zur Aussetzung einheimischer wildlebender Säugetiere und
-Vögel;
-f) Vernehmlassungen zuhanden des Bundes zu Bewilligungsgesuchen für Bauten und Anlagen, die den Schutz der wildlebenden Säugetiere und Vögel beeinträchtigen können;
-g) die Mitwirkung an der Ausscheidung von Jagdbanngebieten sowie Wasser- und
+e) Vernehmlassungen zuhanden des Bundes zu Bewilligungsgesuchen für Bauten und Anlagen, die den Schutz der wildlebenden Säugetiere und Vögel beeinträchtigen können;
+f) die Mitwirkung an der Ausscheidung von Jagdbanngebieten sowie Wasser- und
 Zugvogelreservaten in der Zuständigkeit des Bundes;
-h) den Abschluss von Programmvereinbarungen mit dem Bund;
-i) die Ernennung der Jagd- und der Jagdprüfungskommissionsmitglieder;
-j) die Ausscheidung von Wildtierkorridoren, die in Richt- und Nutzungsplanung
+g) den Abschluss von Programmvereinbarungen mit dem Bund;
+h) die Ernennung der Jagd- und der Jagdprüfungskommissionsmitglieder;
+i) die Ausscheidung von Wildtierkorridoren, die in Richt- und Nutzungsplanung
 zu berücksichtigen sind.
-§4
+§43
 
 Departement
 
@@ -76,15 +75,14 @@ Departement
 
 keit der damit beauftragten Kommissionen und Amtsstellen.
 2 Es ist zuständig für:
-a) die Vereidigung des Jagdverwalters und der Wildhüter;
-b) den Erlass der jährlichen Jagdvorschriften, insbesondere der jährlichen Streckenvorgabe, räumlich differenzierter jagdplanerischer Massnahmen und der
+a) den Erlass der jährlichen Jagdvorschriften, insbesondere der jährlichen Streckenvorgabe, räumlich differenzierter jagdplanerischer Massnahmen und der
 Wildvorweis- und Abschusskontrollpflicht der Jäger;
-c) den Erlass der Vorschriften für Hegeabschüsse von geschütztem Schalenwild;
-d) die Ausscheidung von kantonalen Jagdbanngebieten, Wasser- und Zugvogelreservaten im Rahmen von kantonalen Nutzungsplanverfahren;
-e) die Anerkennung von ausserkantonalen und ausländischen Jagdprüfungen,
+b) den Erlass der Vorschriften für Hegeabschüsse von geschütztem Schalenwild;
+c) die Ausscheidung von kantonalen Jagdbanngebieten, Wasser- und Zugvogelreservaten im Rahmen von kantonalen Nutzungsplanverfahren;
+d) die Anerkennung von ausserkantonalen und ausländischen Jagdprüfungen,
 sofern die ausländischen Jägerprüfungen dieselben Anforderungen wie die
 schweizerische Jagdprüfung erfüllen.
-§5
+§54
 
 Amt
 
@@ -97,30 +95,35 @@ a) Organisation, Führung und Ausrüstung der Wildhüter;
 b) die Instruktion und die Beaufsichtigung der Jäger;
 c) die Erteilung der Patente, die Patentverweigerungen und den Entzug von Jagdberechtigungen nach einer rechtskräftigen Verurteilung durch den Richter;
 d) die Erarbeitung von jagdlichen und wildbiologischen Grundlagen, die für den
-Schutz und die nachhaltige Bewirtschaftung des Wildbestandes notwendig
-sind;
+Schutz und die nachhaltige Bewirtschaftung des Wildbestands und für die
+weidmännische Jagdausübung notwendig sind;
 e) die Abfassung von Rechenschafts- und Jahresberichten sowie die Abrechnungen über die eidgenössischen Jagdbanngebiete und die Vereinbarungen mit
 dem Bund;
 f) die Führung einer Liste der im Kanton wohnhaften Personen, die geschützte
 Tiere präparieren sowie die Erteilung von Ausnahmebewilligungen für den
 Handel mit alten, restaurierten Präparaten geschützter Tiere;
 g) die Anordnung von Massnahmen gegen einzelne Tiere jagdbarer Arten;
+h) die Erteilung von Bewilligungen zur Markierung jagdbarer Säugetiere und Vögel;
+i) das Einfordern von Schadenersatz für Schäden, die dem Kanton durch Vergehen oder Übertretungen gemäss Jagdgesetzgebung entstanden sind.
 2
 
 761.100
-h) die Erteilung von Bewilligungen zur Markierung jagdbarer Säugetiere und
-Vögel;
-i) das Einfordern von Schadenersatz für Schäden, die dem Kanton durch Vergehen oder Übertretungen gemäss Jagdgesetzgebung entstanden sind.
-§6
+§65
 
 Jagdkommission
 a) Zusammensetzung
 
 1 Die Jagdkommission besteht aus:
 
-a) dem Vorsteher des zuständigen Departements, der den Vorsitz führt;
-b) dem Vorsteher des zuständigen Amtes;
-c) sieben durch den Regierungsrat zu ernennende Mitglieder, wobei die Wildhüter, der kantonale Forstdienst, die Waldeigentümer, die Landwirtschaft,
+a)
+b)
+c)
+d)
+
+dem Vorsteher des zuständigen Departements, der den Vorsitz führt;
+dem Vorsteher des zuständigen Amtes;
+dem Jagdverwalter, als beratendes Mitglied ohne Stimmrecht;
+sieben durch den Regierungsrat zu ernennende Mitglieder, wobei die Wildhüter, der kantonale Forstdienst, die Waldeigentümer, die Landwirtschaft,
 sowie die kantonalen Schutzverbände mit je einer Person und der kantonale
 Patentjägerverband mit zwei Personen vertreten sind.
 2 Bei Bedarf können für einzelne Beratungsgegenstände Dritte beigezogen werden.
@@ -132,18 +135,18 @@ Der Jagdkommission obliegen:
 a) die Beratung des Vorstehers des zuständigen Departements betreffend Jagd,
 Wild- und Artenschutz;
 b) die Behandlung der Gesuche um Beiträge an Wildschadenverhütungsmassnahmen und Wildschäden. Sie kann diese Aufgaben einem kommissionseigenen, nach Schutz- und Nutzinteressen paritätisch zusammengesetzten Ausschuss übertragen.
-§8
+§86
 
 Jagdprüfungskommission
 
 1 Die Jagdprüfungskommission besteht aus:
 
-a) dem Vorsteher des zuständigen Amtes, welcher den Vorsitz führt;
+a) dem Jagdverwalter, welcher den Vorsitz führt;
 b) fünf vom Regierungsrat für eine Amtsdauer von vier Jahren ernannten Mitgliedern.
 2 Der Jagdprüfungskommission obliegt die Vorbereitung und Durchführung des
 Jagdlehrganges und der Jagdprüfung gemäss den geltenden Jagdprüfungsvorschriften.
 3 Sie kann die Durchführung des Jagdlehrganges Dritten übertragen.
-§9
+§97
 
 Jagdpolizei
 
@@ -153,18 +156,17 @@ sind Organe der gerichtlichen Polizei.
 2 Die Jagdpolizeiorgane sind berechtigt:
 
 a) sich die Ausweise vorzeigen zu lassen;
-b) Wild, Jagdpatente sowie jegliche Waffen und Jagdgeräte zu kontrollieren und
-bei Gefahr oder begründetem Verdacht auf ein Jagdvergehen sicherzustellen;
-c) bei begründetem Verdacht auf ein Jagdvergehen den Inhalt von Rucksäcken,
-Taschen, Transportmitteln und Motorfahrzeugen zu untersuchen;
-SRSZ 1.2.2023
+b) Wild, Jagdpatente sowie jegliche Waffen, Munition und Jagdgeräte zu kontrollieren und bei Gefahr oder begründetem Verdacht auf eine Widerhandlung
+gegen die Jagdgesetzgebung sicherzustellen;
+c) bei begründetem Verdacht auf eine Widerhandlung gegen die Jagdgesetzgebung die angehaltene Person zu verpflichten, mitgeführte Sachen vorzuzeigen
+sowie Behältnisse oder Fahrzeuge zu öffnen.
+3 Sie zeigen Widerhandlungen gegen die Jagdgesetzgebung bei der zuständigen
+Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt. Vorbehalten bleiben administrative Massnahmen nach § 63a.
+SRSZ 1.2.2024
 
 3
 
 761.100
-d) bei begründetem Verdacht mit Ermächtigung der Polizei Räume und Einrichtungen zu durchsuchen.
-3 Sie zeigen Widerhandlungen gegen die Jagdgesetzgebung bei der zuständigen
-Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
 III. Jagdausübung
 A. Jagdberechtigung
 § 10
@@ -185,37 +187,42 @@ a) wenn die Jagd während mehr als zehn Jahren nicht mehr ausgeübt worden ist,
 wobei die Tätigkeit als Wildhüter der Jagdausübung gleichgestellt ist;
 b) wenn die Jagdberechtigung durch den Richter oder vom zuständigen Amt nach
 einer rechtskräftigen Verurteilung durch den Richter entzogen worden ist.
-§ 12
+§ 12 8
 
 Entzug der Jagdberechtigung
 
-Die Jagdberechtigung wird vom zuständigen Amt nach einer rechtskräftigen Verurteilung durch einen Richter für mindestens ein Jahr und höchstens zehn Jahre
-entzogen, wenn der Jagdberechtigte:
+Die Jagdberechtigung wird vom zuständigen Amt nach einer rechtskräftigen strafrechtlichen Verurteilung für mindestens ein Jahr und höchstens zehn Jahre entzogen, wenn der Jagdberechtigte:
 a) vorweisungspflichtiges Wild in Umgehung der Kontrollpflicht als Jagdberechtigter oder Gehilfe liegen lässt, wegschafft, verheimlicht oder verwertet oder
 den Versuch dazu unternimmt;
-b) ein in Art. 17 des Bundesgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 1986 (Jagdgesetz, JSG) genanntes Vergehen fahrlässig begeht.
-§ 13
+b) ein in Art. 17 des Bundesgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 1986 (Jagdgesetz, JSG)9 genanntes Vergehen begeht.
+§ 13 10
 
 Wiedererlangen der Jagdberechtigung
 
-1 Beim Entzug der Jagdberechtigung nach § 11 Bst. a kann die Jagdberechtigung
+1 Beim Entzug der Jagdberechtigung nach § 12 Bst. a kann die Jagdberechtigung
 
-erst durch das erneute Bestehen des vollständigen Jagdlehrganges und der Jagdprüfung wieder erworben werden.
-2 Beim Entzug der Jagdberechtigung nach § 11 Bst. b kann die Jagdberechtigung
-erst durch das erneute Bestehen des ganzen oder eines Teils des Jagdlehrganges
+erst durch das erneute Bestehen des vollständigen Jagdlehrgangs und der Jagdprüfung wieder erworben werden.
+2 Beim Entzug der Jagdberechtigung nach § 12 Bst. b kann die Jagdberechtigung
+erst durch das erneute Bestehen des ganzen oder eines Teils des Jagdlehrgangs
 wieder erworben werden. Das zuständige Amt bestimmt im Einzelfall die zu bestehenden Prüfungsfächer.
-4
-
-761.100
 B. Patente
-§ 14
+§ 14 11
 
 Grundsatz
 
 1 Jagdpatente
 
 sind persönlich, nicht übertragbar und werden nur an Personen
-abgegeben, die im Kanton Schwyz jagdberechtigt sind und sofern keine Patentverweigerungsgründe nach den §§ 23 und 25 vorliegen.
+
+abgegeben:
+4
+
+761.100
+a) die im Kanton Schwyz jagdberechtigt sind;
+b) gegen die keine Patentverweigerungs- oder entzugsgründe nach den §§ 23
+und 25 vorliegen und
+c) die sich im Rahmen der Einreichung des Patentgesuchs verpflichtet haben,
+die jährlichen Jagdvorschriften einzuhalten.
 2 Sie sind für ein Jagdjahr im ganzen für die Jagd offenen Kantonsgebiet gültig
 und müssen jährlich erneuert werden.
 3 Sie sind bei der Ausübung der Jagd stets mitzuführen und auf Verlangen den
@@ -262,7 +269,7 @@ e) Patent V Fr. 400.-- bis Fr. 700.--.
 2 Werden die Patente Ia und Ib gemeinsam gelöst, ist dafür eine Gebühr im Rahmenansatz von Abs. 1 Bst. a vorzusehen.
 3 Die Gebühren für Patent III entfallen, sofern Patent I, II oder V vorgängig gelöst
 wird.
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 5
 
@@ -277,7 +284,7 @@ Ausserkantonale Patentbewerber
 die im Zeitpunkt der Gesuchseinreichung nicht mindestens
 sechs Monate Wohnsitz im Kanton Schwyz haben, sind den ausserkantonalen
 Patentbewerbern gleichgestellt.
-§ 19
+§ 19 12
 
 Pflichten des Patentinhabers
 
@@ -286,7 +293,8 @@ a) angeordnete administrative Pflichten sowie angeordnete Wildvorweis- und Absch
 b) bei der Wildschadenverhütung, der Hege und bei der Bekämpfung von Tierseuchen mitzuhelfen;
 c) dem zuständigen Amt mitzuteilen, wenn sich bezüglich der Patentverweigerungsgründe Änderungen ergeben;
 d) die Jagd weid- und tierschutzgerecht auszuüben;
-e) den periodischen Treffsicherheitsnachweis zu erbringen.
+e) den periodischen Treffsicherheitsnachweis zu erbringen;
+f) Jagdhunde nur gemäss § 33 einzusetzen.
 § 20
 
 Kontingentierung
@@ -316,21 +324,25 @@ Erteilung und Abgabe von Patenten und Gästekarten
 
 formationen bei den mitwirkungspflichtigen Bewerbern oder den zuständigen kantonalen und kommunalen Amtsstellen ein und erteilt die Patente.
 2 Es gibt die Patente und Gästekarten ab oder kann Dritte mit dieser Aufgabe betrauen.
-3 Wird die Abgabe Dritten übertragen, so sind in einer Leistungsvereinbarung mindestens deren Aufgaben und die Beitragsleistungen des Kantons festzulegen.
 6
 
 761.100
-§ 23
+3 Wird die Abgabe Dritten übertragen, so sind in einer Leistungsvereinbarung min-
 
-Patentverweigerung
+destens deren Aufgaben und die Beitragsleistungen des Kantons festzulegen.
+§ 23 13
+
+Patentverweigerung und -widerruf
 
 1 Zum Bezug eines Patentes nicht berechtigt sind Bewerber:
 
 a) welchen die Jagdberechtigung entzogen ist;
-b) die zu einer unbedingt vollziehbaren Freiheitsstrafe von mindestens sechs Monaten verurteilt wurden, bis fünf Jahre nach Beendigung des Strafvollzuges;
+b) die zu einer unbedingt vollziehbaren Freiheitsstrafe von mindestens sechs
+Monaten verurteilt wurden, bis fünf Jahre nach Beendigung des Strafvollzuges;
 c) die geschuldete Jagdbussen, Wertersatz, Verfahrenskosten oder Patentgebühren noch nicht bezahlt haben;
-d) die wegen körperlichen oder geistigen Krankheiten für eine weidgerechte
-Jagdausübung und Waffenhandhabung keine Gewähr bieten;
+d) die wegen physischer und psychischer Beeinträchtigungen keine Gewähr für
+eine weidgerechte Jagdausübung, die Einhaltung der Jagdvorschriften oder
+die Waffenhandhabung bieten;
 e) die nicht im Besitz einer Waffe sein dürfen;
 f) welche falsche Angaben zu ihren Personalien oder ihrer Jagdberechtigung
 machen;
@@ -339,7 +351,13 @@ g) die den periodischen Treffsicherheitsnachweis nicht erbracht haben.
 a) die wegen unsachgemässem Umgang mit Waffen einen Unfall oder Schaden
 verursacht haben und deswegen verurteilt wurden, soweit nicht die Jagdberechtigung entzogen wurde;
 b) die wegen Verstössen gegen die Tierschutzgesetzgebung verurteilt worden
-sind.
+sind;
+c) die wegen einer Widerhandlung gegen die Jagdgesetzgebung rechtskräftig verurteilt wurden.
+3 Das Patent wird umgehend widerrufen und im Folgejahr verweigert, wenn dem
+Bewerber:
+a) vorsätzliche Verletzungen der Pflichten gemäss § 19 nachgewiesen werden;
+b) wiederholt fahrlässige Verletzungen der Pflichten gemäss § 19 nachgewiesen
+werden und er deswegen vom Amt schriftlich verwarnt wurde.
 § 24
 
 Meldepflichten und Dateneinsichtsrechte
@@ -349,33 +367,35 @@ Meldepflichten und Dateneinsichtsrechte
 digen kantonalen und kommunalen Stellen Auskünfte über Patentbewerber einzuholen hinsichtlich von:
 a) Vorstrafen und hängigen Strafverfahren;
 b) Erwachsenenschutzmassnahmen;
-c) Hinderungsgründen nach Art. 8 des Bundesgesetzes über Waffen, Waffenzubehör und Munition vom 20. Juni 1997 (Waffengesetz, WG).2
+c) Hinderungsgründen nach Art. 8 des Bundesgesetzes über Waffen, Waffenzubehör und Munition vom 20. Juni 1997 (Waffengesetz, WG).14
 2 Die angefragten Stellen sind ermächtigt und verpflichtet, dem zuständigen Amt
 die Auskünfte zu erteilen.
 3 Ändern sich die Verhältnisse hinsichtlich der Auskunft über den einzelnen Patentinhaber während der Jagd, hat die angefragte kantonale oder kommunale
 Stelle dies von sich aus dem zuständigen Amt unverzüglich mitzuteilen.
-§ 25
-
-Kontrolle
-
-1 Das zuständige Amt ist jederzeit berechtigt, zur Überprüfung der Patentverwei-
-
-gerungsgründe oder der Teilnahmevoraussetzungen am Jagdlehrgang Nachweise
-einzufordern.
-2 Werden diese Nachweise nicht erbracht, kann das Patent oder die Teilnahme am
-Jagdlehrgang verweigert werden.
-§ 26
-
-Patententzug
-
-1 Die Jagdpolizeiorgane entziehen dem Patentinhaber das Patent vorsorglich:
-
-a) bei Wilderei;
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 7
 
 761.100
+§ 25 15
+
+Kontrolle und Nachweise
+
+1 Das zuständige Amt ist jederzeit berechtigt, zur Überprüfung der Patentverwei-
+
+gerungs- oder Widerrufsgründe oder der Teilnahmevoraussetzungen am Jagdlehrgang Nachweise vom Jäger einzufordern.
+2 Es kann bei Verdacht auf physische und psychische Beeinträchtigungen, die
+keine Gewähr für eine weidgerechte Jagdausübung bieten, vom Jäger nötigenfalls
+ein vertrauensärztliches Zeugnis zu verlangen. Der Vertrauensarzt ist in diesem
+Umfang vom Arztgeheimnis entbunden.
+3 Werden diese Nachweise nicht erbracht, kann das Patent verweigert oder widerrufen sowie die Teilnahme am Jagdlehrgang untersagt werden.
+§ 26 16
+
+Vorsorglicher Patententzug
+
+1 Die Jagdpolizeiorgane entziehen dem Patentinhaber das Patent vorsorglich:
+
+a) bei Wilderei;
 b) nach Vorfällen, bei denen ein Patentinhaber bei der Ausübung der Jagd Dritte
 oder Sachwerte gefährdet hat;
 c) wenn ein Patentverweigerungsgrund nach der Patenterteilung eintritt.
@@ -384,7 +404,7 @@ Jagd nicht wieder aufnehmen.
 3 Das zuständige Amt ist ermächtigt, das Jagdpatent so lange zurück zu halten, bis
 der Vorfall geklärt ist oder allfällige strafrechtliche oder administrative Massnahmen rechtskräftig sind. Das entsprechende Verfahren ist unmittelbar einzuleiten.
 C. Jagdausbildung
-§ 27
+§ 27 17
 
 Jagdlehrgang
 
@@ -395,7 +415,8 @@ b) die Bedingungen zum Erwerb eines Jagdpatents gemäss § 10 Bst. c und d
 erfüllt.
 2 Wer bei der Anmeldung für den Jagdlehrgang falsche Angaben macht, wird von
 der Teilnahme ausgeschlossen.
-§ 28
+3 Das zuständige Amt kann die Anzahl zugelassener Jagdlehrgangsteilnehmer beschränken.
+§ 28 18
 
 Jagdprüfung
 
@@ -404,8 +425,12 @@ Jagdprüfung
 lehrganges.
 2 Die Jagdprüfung besteht aus einer praktischen Schiessprüfung, einer praktischen
 Prüfung zur Waffenhandhabung und Sicherheit auf der Jagd sowie aus einer theoretischen Prüfung. Sie hat dem schweizerischen Ausbildungsstandard zu genügen.
-3 Wird die Jagdprüfung unter Vorspiegelung falscher Tatsachen absolviert, verliert
-sie ihre Gültigkeit.
+3 Wird die Jagdprüfung unter Vorspiegelung falscher Tatsachen absolviert, ist sie
+ungültig. Die Ungültigkeit einer Jagdprüfung ist per Verfügung festzustellen. Einer
+dagegen erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
+8
+
+761.100
 D. Jagdausübung
 § 29
 
@@ -418,19 +443,16 @@ Jagdbare Arten
 
 Das zuständige Departement regelt die Jagd auf jagdbare Arten in den jährlichen
 Jagdvorschriften.
-§ 31
+§ 31 19
 
 Jagdwaffen, Munition und Ausrüstung
 a) Zulässigkeit
 
-1 Das zuständige Departement bestimmt in den jährlichen Jagdvorschriften die
+1 Das zuständige Departement bestimmt in den jährlichen Jagdvorschriften die er-
 
-erlaubten Jagdwaffen, die dazugehörige Munition und die Ausrüstung, insbesondere die vorschriftsgemässe Kennzeichnung der Jäger und Jagdbeteiligten.
-8
-
-761.100
+laubten Jagdwaffen, die dazugehörige Munition, die Hilfsmittel und die Ausrüstung,
+insbesondere die vorschriftsgemässe Kennzeichnung der Jäger und Jagdbeteiligten.
 2 Die Jagdwaffen haben im Hinblick auf die Auftreffenergie und Ballistik sowie auf
-
 die Schussdistanzen eine tierschutzgerechte Jagd sicherzustellen und in einem
 schiesstüchtigen Zustand zu sein.
 3 Für seuchenpolizeiliche und hegerische Massnahmen kann das zuständige Departement unter Vorbehalt der Bundesgesetzgebung ausnahmsweise die Verwendung anderer Waffen, Munitionsarten und Geräte bewilligen.
@@ -443,23 +465,30 @@ b) Einschiessen und Mittragen von Waffen
 lagen gestattet. Vorbehalten bleibt das Einschiessen während der Jagdzeit bei
 Problemen mit der Waffe.
 2 An Schontagen ist das Mittragen von Jagdwaffen ausschliesslich zwecks sicheren Deponierens für die am Folgetag aufzunehmende Jagd erlaubt.
-§ 33
+§ 33 20
 
 Jagdhunde
-a) Einsatz
+a) Zulassung und Einsatz
 
-1 Zulässig sind alle Jagdhunderassen und deren Mischlinge, sofern sie folgende
+1 Auf der Jagd dürfen nur Jagdhunde eingesetzt werden. Als Jagdhunde gelten alle
 
-Bedingungen erfüllen:
-a) auf der Hochwildjagd (Patent I): alle Jagdhunde die über eine Schweiss- oder
-Ablege- und Gehorsamsprüfung verfügen und nicht zum Stöbern verwendet
-werden, sowie alle Jagdhunde auf der Schweisshundepikettliste;
-b) auf der Niederwildjagd (Patent II): lautjagende Hunde;
-c) für die Nachsuche, Bau- und Wasserwildjagd sowie für die Schwarzwildjagd:
-alle Jagdhunde, die über eine anerkannte Prüfung im entsprechenden Einsatzbereich verfügen.
-2 Jagdhunde sind unter Vermerk zur jeweiligen Aus- und Weiterbildung im Patent
-einzutragen und vorschriftsgemäss zu kennzeichnen.
-3 Der Regierungsrat regelt den Einsatz der Jagdhunde und die Prüfungsanforderungen im Sinne einer tierschutzgerechten Jagd.
+Jagdhunderassen gemäss der Definition des Internationalen Kynologischen Verbandes (FCI) und deren Mischlinge, die über eine bestandene Ablege- und Gehorsamsprüfung oder eine anerkannte gleichwertige Prüfung verfügen.
+2 Für deren Einsatz gelten zudem folgende Einschränkungen:
+a) auf der Hochwildjagd dürfen nur Jagdhunde des Schweisshundepiketts mitgeführt werden;
+b) auf der Niederwildjagd sind lautjagende Jagdhunde zugelassen, sofern sie über
+einen Lautnachweis oder eine anerkannte gleichwertige Prüfung verfügen;
+c) auf der Bau-, Wasserwild-, Schneehasen- sowie Schwarzwildjagd sind alle
+Jagdhunde zugelassen, sofern sie über eine anerkannte Prüfung im entsprechenden Einsatzbereich verfügen;
+SRSZ 1.2.2024
+
+9
+
+761.100
+d) für die Nachsuche zugelassen sind Jagdhunde des Schweisshundepikettdienstes, sowie nach vorgängiger Zustimmung des Wildhüters Hunde, die über
+die erforderliche anerkannte Prüfung verfügen.
+3 Die Jagdhunde sind unter Vermerk zur jeweiligen Aus- und Weiterbildung im
+Patent einzutragen und vorschriftsgemäss zu kennzeichnen. Die gültigen Prüfungsausweise und weiteren Nachweise sind beim Einsatz mitzuführen.
+4 Der Regierungsrat regelt die Prüfungsanforderungen und Einzelheiten des Einsatzes im Sinne einer tierschutzgerechten Jagd.
 § 34
 
 b) Organisation und Ausbildung
@@ -478,11 +507,6 @@ a) Grundsätze
 verboten.
 2 Die falknerische Haltung von Greifvögeln kann bewilligt werden, sofern:
 
-SRSZ 1.2.2023
-
-9
-
-761.100
 a) die Greifvögel zur Beizjagd gehalten werden;
 b) eine Berechtigung zur Beizjagd vorliegt und
 c) die Greifvögel die Möglichkeit zum Freiflug haben.
@@ -510,11 +534,14 @@ a) Verwendung
 1 Motorfahrzeuge dürfen als Transportmittel bis zur Aufnahme der Jagd verwendet
 
 werden und sind zu kennzeichnen.
+10
+
+761.100
+2 Die
+
 Verwendung von Luftfahrzeugen für die Jagdausübung ist grundsätzlich
 untersagt.
 3 Das zuständige Departement regelt die Ausnahmen in den jährlichen Jagdvorschriften.
-2 Die
-
 § 38
 
 b) Spezialfälle
@@ -526,25 +553,23 @@ das Bergen von Schalenwild erlaubt.
 
 Wildhüter oder Mitglieder des Schweisshundepiketts und des Bergens von erlegtem Schalenwild darf das Motorfahrzeug nach Aufnahme der Jagd gleichentags
 zur Jagdausübung nicht mehr benutzt werden.
-3 Bei nachfolgender Wiederaufnahme der Jagd ist das Motorfahrzeug auf den vorherigen Standort zurück zu führen und die Jagd von dort aus wieder aufzunehmen.
+3 Bei nachfolgender Wiederaufnahme der Jagd ist das Motorfahrzeug auf den
+vorherigen Standort zurück zu führen und die Jagd von dort aus wieder aufzunehmen.
 § 39
 
 Verbotene Methoden und Hilfsmittel
 
 Neben den Beschränkungen gemäss Art. 2 der Verordnung über die Jagd und den
-Schutz wildlebender Säugetiere und Vögel vom 29. Februar 1988 (Jagdverordnung, JSV)3 sind nachfolgende Methoden und Hilfsmittel bei der Jagdausübung
+Schutz wildlebender Säugetiere und Vögel vom 29. Februar 1988 (Jagdverordnung, JSV)21 sind nachfolgende Methoden und Hilfsmittel bei der Jagdausübung
 untersagt:
 a) die Schussabgabe ohne Einsicht in das Zielgelände und ohne sicheren Kugelfang im Hinterland;
-10
-
-761.100
 b) die Schussabgabe aus dem Motorfahrzeug unter Vorbehalt der Lusserjagd;
 c) die Durchführung von Treib- und Drückjagd durch Personen, die weder im
 Besitz eines Jagdpatents oder einer kantonalen Treiberberechtigung sind,
 noch den Jagdlehrgang absolvieren;
 d) jegliches Aufjagen des Wildes mit Gegenständen oder Treibschüssen;
 e) die Ausübung der Jagd auf Skiern und ähnlichen Fortbewegungsmitteln.
-§ 40
+§ 40 22
 
 Unweidmännisches Verhalten
 
@@ -558,7 +583,13 @@ den Wildhüter;
 d) das Unterlassen der raschen Tötung eines angeschossenen Wildes nach Vorgabe der Jagdverordnung;
 e) gewalttätiges, ausfälliges Verhalten oder fahrlässige Gefährdung Dritter oder
 von Sachwerten während der Jagdausübung;
-f) wiederholte Irrtumsabschüsse in schwerwiegenden Fällen.
+f) der irrtümliche Abschuss, der aus Grobfahrlässigkeit erfolgt, sowie wiederholte Irrtumsabschüsse in schwerwiegenden Fällen.
+
+SRSZ 1.2.2024
+
+11
+
+761.100
 § 41
 
 Irrtums- und Fehlabschuss
@@ -582,17 +613,16 @@ b) Führende Tiere
 über den Milchgehalt des Gesäuges nicht, so lässt das zuständige Amt das Gesäuge wissenschaftlich begutachten.
 2 Bestätigt die Begutachtung den Befund über den Milchgehalt, trägt der Erleger
 die Untersuchungskosten, andernfalls gehen sie zulasten des Kantons.
-§ 43
+§ 43 23
 
 Schutz von Besitz und Eigentum
 
-Ohne die Bewilligung des Berechtigten darf die Jagd nicht ausgeübt werden in
+1 Ohne die Bewilligung des Berechtigten darf die Jagd nicht ausgeübt werden in
+
 Gebäuden und deren nächsten Umgebung, auf Friedhöfen, in Baumschulen, Parkund Gartenanlagen sowie bis nach der Ernte in Weinbergen, Obstgärten und Gemüsepflanzungen.
-SRSZ 1.2.2023
-
-11
-
-761.100
+2 Fehlschüsse auf nicht dem Jagdregal und der Jagdgesetzgebung unterliegende
+Tiere (z. B. Haustiere) oder der Beschuss von Dritteigentum sind unabhängig von
+Schäden oder der privatrechtlichen Vereinbarung mit dem Geschädigten unverzüglich der Wildhut oder dem zuständigen Amt zu melden.
 § 44
 
 Selbsthilfe
@@ -612,6 +642,9 @@ a) unverzüglich an einer geeigneten Stelle freizulassen; oder
 b) falls keine Freilassung möglich ist, entsprechend der Tierschutzgesetzgebung
 zu töten und zu entsorgen.
 
+12
+
+761.100
 IV. Wildlebensräume, Wildschutz, Wildkrankheiten
 A. Wildlebensräume
 § 45
@@ -644,9 +677,6 @@ b) Bauten und Anlagen
 eines Wildtierkorridors konkret gefährden, ist nur zulässig, wenn daran ein gegenüber der ungeschmälerten Erhaltung des Wildtierkorridors gleich- oder höherwertiges nationales Interesse besteht.
 2 Wenn ein nach Abs. 1 unzulässiges Projekt geeignete Massnahmen zur Minimierung der Beeinträchtigung eines Wildtierkorridors beinhaltet, kann das zuständige
 Amt eine Ausnahmebewilligung erteilen.
-12
-
-761.100
 B. Wildschutz
 § 48
 
@@ -667,6 +697,11 @@ b) Aussetzen
 
 willigung des Regierungsrates.
 2 Vorbehalten bleibt die Zuständigkeit des Bundes.
+SRSZ 1.2.2024
+
+13
+
+761.100
 § 50
 
 Streunende Hunde und Katzen
@@ -701,11 +736,6 @@ Schutz der Wildtiere
 Strassenstrecken zu signalisieren und in Absprache mit dem zuständigen Amt die
 notwendigen Massnahmen zu ergreifen, um Zusammenstösse mit Strassenbenützern möglichst zu vermeiden.
 2 Das mutwillige Stören von Wildtieren ist verboten.
-SRSZ 1.2.2023
-
-13
-
-761.100
 C. Wildkrankheiten
 § 53
 
@@ -729,6 +759,9 @@ erlegen.
 
 a) offensichtlich kranke und verletzte Wildtiere unter Vorbehalt der geschützten
 Wildtiere zu erlegen;
+14
+
+761.100
 b) Abschüsse und Sichtungen umgehend der Wildhut zu melden und
 c) der Wildhut das erlegte Wild vorzuweisen und auf Anweisung abzugeben.
 3 Die Wildhut kann Jagdberechtigte ausserhalb der Jagdzeit beauftragen, Hegeabschüsse für sie zu tätigen.
@@ -753,32 +786,42 @@ Das zuständige Amt sorgt dafür, dass die Bevölkerung über die Lebensweise de
 wildlebenden Säugetiere und Vögel, ihre Bedürfnisse und ihren Schutz sowie über
 die Bedeutung der Jagd informiert wird.
 § 57
-1 Die
 
 Bestandesregulierung
+
+1 Die
 
 Jagdplanung bezüglich des Schalenwildes ist insbesondere aufgrund der
 Bestandeszahlen, Jagdstrecken und der Fallwildzahlen sowie der nachgewiesenen
 Wildschäden jährlich festzulegen. Die Planung kann bei Notwendigkeit räumlich
 differenziert erfolgen.
-
-14
-
-761.100
 2 Sie soll:
-
 a) einen natürlichen Alters- und Geschlechtsaufbau sowie eine gebietsangepasste Bestandesdichte zum Ziel haben;
 b) einen für den Lebensraum sowie die Land- und Forstwirtschaft tragbaren Wildbestand anstreben.
 3 Der Kanton unterstützt mit der Jagd den Erhalt sämtlicher Waldfunktionen, insbesondere die Schutzfunktion, die nachhaltige Bewirtschaftung der Wälder sowie
 die natürliche Verjüngung mit standortgemässen Baumarten und vermeidet untragbare Schäden an landwirtschaftlichen Kulturen.
 4 Werden die Jagdstrecken gemäss Zielvorgaben nicht erreicht, ist das zuständige
 Amt verpflichtet, das Plansoll zu erfüllen.
-§ 58
+§ 58 24
 
 Verhütung und Entschädigung von Wildschäden
 
-Der Kanton leistet an Massnahmen zur Verhütung von Wildschäden sowie an
-Schäden, die wildlebende Säugetiere und Vögel anrichten, im Rahmen der Bundesgesetzgebung eine angemessene Entschädigung.
+1 Der Kanton leistet im Rahmen der Bundesgesetzgebung eine angemessene Ent-
+
+schädigung an:
+a) Massnahmen zur Verhütung von Wildschäden;
+b) Schäden, die wildlebende Säugetiere und Vögel anrichten.
+
+SRSZ 1.2.2024
+
+15
+
+761.100
+2 Er leistet zusätzlich eine angemessene Entschädigung an:
+
+a) Massnahmen zur Verhütung von Wildschäden;
+b) Massnahmen zur Verhütung von Schäden, die Grossraubtiere anrichten;
+c) zumutbare Schutzmassnahmen vor Grossraubtieren.
 § 59
 
 Fütterung von Wildtieren
@@ -788,9 +831,7 @@ Fütterung von Wildtieren
 für Schalenwild, ist grundsätzlich verboten.
 sind private Winterfütterungen von Singvögeln in Hausnähe
 sowie die Bestückung von Lusserplätzen durch Jäger anlässlich der Lusserjagd.
-3 Das zuständige Amt kann Ausnahmen für Fütterungsstellen von Schalenwild
-bewilligen, wenn dies für das Überleben der Wildtiere oder der Reduktion von
-Wildschäden unumgänglich ist und die Zustimmung des Grundeigentümers vorliegt.
+3 Das zuständige Amt kann Ausnahmen für Fütterungsstellen von Schalenwild bewilligen, wenn dies für das Überleben der Wildtiere oder der Reduktion von Wildschäden unumgänglich ist und die Zustimmung des Grundeigentümers vorliegt.
 2 Ausgenommen
 
 § 60
@@ -806,21 +847,15 @@ stellt zur Erfüllung der Aufgaben geeignete Instrumente zur Verfügung.
 3 Er regelt die Rechte und Pflichten von Nutztierhaltern in Bezug auf Präventions-
 
 massnahmen und Entschädigungen.
-
 VI. Verfahren und Rechtsschutz
 § 61
 1 Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entschei-
 
-den richtet sich nach dem Verwaltungsrechtspflegegesetz vom 6. Juni 1974 (VRP).4
+den richtet sich nach dem Verwaltungsrechtspflegegesetz vom 6. Juni 1974 (VRP).25
 2 Abweichende Bestimmungen dieses Gesetzes und des Bundesrechts bleiben
 vorbehalten.
-SRSZ 1.2.2023
-
-15
-
-761.100
 VII. Strafbestimmungen
-§ 62 5
+§ 62 26
 
 Übertretungen
 
@@ -833,26 +868,29 @@ c) den Abschuss nicht rechtzeitig meldet (§ 19 Bst. a);
 d) die Abschussmeldung unvollständig oder fehlerhaft ausfüllt (§ 19 Bst. a);
 e) die Jagd nicht tierschutzgerecht ausübt (§ 19 Bst. d);
 f) die Jagd- und Schussabgabezeiten oder die Schonzeiten missachtet (§ 29);
-g) unerlaubte Jagdwaffen oder Munition verwendet (§§ 31 und 32);
+g) unerlaubte Jagdwaffen, Munition oder Hilfsmittel verwendet (§§ 31 und 32);
+16
+
+761.100
 h) während der Jagdausübung nicht vorschriftsgemäss gekennzeichnet ist (§ 31
 Abs. 1);
-i) einen nicht zugelassenen Hund auf der Jagd mitführt oder jagen lässt (§ 33);
-j) …
-k) einen Hund auf der Jagd mitführt, der nicht im Jagdpatent eingetragen oder
-nicht vorschriftsgemäss gekennzeichnet ist (§§ 31 und 33);
-l) das Verbot der Beizjagd oder des freien Fliegenlassens von Greifvögeln missachtet (§ 35);
-m) die Vorschriften des Transportmitteleinsatzes zur Jagdausübung (inklusive
+i) einen Hund entgegen den Vorschriften auf der Jagd einsetzt (§ 33);
+j) das Verbot der Beizjagd oder des freien Fliegenlassens von Greifvögeln missachtet (§ 35);
+k) die Vorschriften des Transportmitteleinsatzes zur Jagdausübung (inklusive
 Bergung) missachtet (§§ 37 und 38);
-n) bei der Jagdausübung verbotene Methoden oder Hilfsmittel verwendet (§ 39);
-o) das Verbot unweidmännischen Verhaltens missachtet (§ 40);
-p) geschütztes Rot-, Gams- oder Rehwild erlegt (§ 41);
-q) ohne Bewilligung des Berechtigten die Jagd in oder auf dessen Besitz oder
+l) bei der Jagdausübung verbotene Methoden oder Hilfsmittel verwendet (§ 39);
+m) das Verbot unweidmännischen Verhaltens missachtet (§ 40);
+n) geschütztes Rot-, Gams- oder Rehwild erlegt (§ 41);
+o) ohne Bewilligung des Berechtigten die Jagd in oder auf dessen Besitz oder
 Eigentum ausübt (§ 43);
-r) die Vorschriften über die Selbsthilfe missachtet (§ 44);
-s) mutwillig Wildtiere stört (§ 52 Abs. 2);
-t) Wildtiere füttert oder Fütterungsstellen errichtet (§ 59 Abs. 1).
+p) die Vorschriften über die Selbsthilfe missachtet (§ 44);
+q) mutwillig Wildtiere stört (§ 52 Abs. 2);
+r) Wildtiere füttert oder Fütterungsstellen errichtet (§ 59 Abs. 1);
+s) die Sicherheitsbestimmungen gemäss den Jagdvorschriften missachtet;
+t) seinen Meldepflichten nicht rechtzeitig, unvollständig oder fehlerhaft nachkommt;
+u) bei der Jagdausübung Tiere erlegt, die nicht der Jagdgesetzgebung unterstehen oder Eigentum Dritter beschädigt (§ 43 Abs. 2).
 2 Versuch und Gehilfenschaft sind strafbar.
-3 Vorbehalten bleiben die Strafbestimmungen des Bundesrechts.
+3 Vorbehalten bleiben die Strafbestimmungen des Bundesrechts sowie administrative Massnahmen.
 § 63
 
 Mitteilungspflichten
@@ -861,15 +899,26 @@ Mitteilungspflichten
 
 die Strafbestimmungen nach § 62 oder das Jagdgesetz beziehen, sind dem zuständigen Amt zuzustellen.
 2 Das zuständige Amt hat von Strafbehörden verfügte Entzüge der Jagdberechtigung dem Bundesamt mitzuteilen.
+§ 63a 27
+
+Administrative Massnahmen
+
+Bei Verstössen gegen die kantonale Jagdgesetzgebung können die folgenden administrativen Massnahmen ergriffen werden:
+a) schriftliche Verwarnung;
+b) Patentverweigerung oder -widerruf (§ 23);
+c) Entzug der Jagdberechtigung (§ 12);
+d) Sicherstellung von Tieren, Waffen, Munition, Fanggeräten und Hilfsmitteln (§ 9).
 VIII. Schlussbestimmungen
 § 64
 
 Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieses Erlasses werden folgende Erlasse aufgehoben:
-a) Gesetz über die Jagd vom 23. März 1972;6
-b) Jagd- und Wildschutzgesetz (JWG) vom 20. Dezember 1989.7
-16
+a) Gesetz über die Jagd vom 23. März 1972;28
+b) Jagd- und Wildschutzgesetz (JWG) vom 20. Dezember 1989.29
+SRSZ 1.2.2024
+
+17
 
 761.100
 § 65
@@ -877,7 +926,7 @@ b) Jagd- und Wildschutzgesetz (JWG) vom 20. Dezember 1989.7
 Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-a) Kantonales Fischereigesetz (KFG) vom 18. März 20098
+a) Kantonales Fischereigesetz (KFG) vom 18. März 200930
 § 20 Bst. g und h (neu)
 (Der Regierungsrat erlässt Schutzbestimmungen und bezeichnet die zulässigen
 Gerätschaften. Er regelt namentlich:)
@@ -886,38 +935,56 @@ Fische, Krebse und Fischnährtiere sowie deren Lebensräume erforderlich ist;
 h) die Führung der Fangstatistik.
 § 33 Abs. 1 Bst. l und m (neu)
 1 (Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:)
-l) bei der Fischereiausübung das Fischereipatent oder die Gästekarte nicht mitführt;
+
+l)
+
+bei der Fischereiausübung das Fischereipatent oder die Gästekarte nicht mitführt;
 m) die maximalen Tagesfangzahlen missachtet.
-b) Kantonales Ordnungsbussengesetz (KOBG)9
+b) Kantonales Ordnungsbussengesetz (KOBG)31
 Anhang
 3.1
 
-3.2
+18
 
 Verstoss gegen das Lagerungs- oder Campierverbot
 (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum
-Schutze des Frauenwinkels vom 5. Mai 1980 [VSF]10;
+Schutze des Frauenwinkels vom 5. Mai 1980 [VSF]32;
 § 4 Bst. a i.V.m. § 15 Bst. a der Verordnung zum Schutze
-des Aahorns vom 18. Februar 2009 [VSA]11;
+des Aahorns vom 18. Februar 2009 [VSA]33;
 § 3 Abs. 3 Bst. b i.V.m. § 12 der Verordnung zum
-Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN]12;
+Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN]34;
 § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum
-Schutze der Bätzimatt vom 11. Oktober 1983 [VSB]13;
+Schutze der Bätzimatt vom 11. Oktober 1983 [VSB]35;
 § 3 Abs. 2 Bst. b i.V.m. § 14 Abs. 1 der Verordnung
 zum Schutze der Gebiete Sägel und Schutt sowie des
-Lauerzersees vom 16. Dezember 1986 [VSS]14;
+Lauerzersees vom 16. Dezember 1986 [VSS]36;
 § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung
 betreffend die Moorlandschaft Rothenthurm
-vom 6. September 2007 [VMR]15;
+vom 6. September 2007 [VMR]37;
 § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze
 der Gebiete Schwantenau, Roblosen, Breitried,
 Schützenried, Oberer Sihlsee und Allmig
-vom 29. August 1994 [VSR]16;
+vom 29. August 1994 [VSR]38;
 § 4 Abs. 1 Bst. b i.V.m. § 21 Bst. d der Verordnung
 betreffend Nutzung und Schutz der Ibergeregg
-vom 18. Dezember 2008 [VSI]17)
+vom 18. Dezember 2008 [VSI]39)
 
 150.--
+
+761.100
+3.2
+
+3.3
+
+3.4
+
+3.5
+
+3.6
+
+3.7
+
+3.8
 
 Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d
 i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m.
@@ -925,17 +992,6 @@ i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m.
 i.V.m. § 15 Bst. a VSA)
 
 250.--
-
-SRSZ 1.2.2023
-
-17
-
-761.100
-3.3
-
-3.4
-
-3.5
 
 Verstoss gegen die Hundeleinenpflicht (§ 3 Abs. 2 Bst. f
 i.V.m. § 19 Bst. a VSF; § 4 Bst. d i.V.m. § 15 Bst. a VSA;
@@ -967,20 +1023,16 @@ VMR; § 5 Abs. 1, 2 und 3 i.V.m. § 21 VSR;
 
 50.--
 
-3.6
-
 Verstoss gegen das Befahrungsverbot mit einem
 Motorfahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c
 VSF; § 7 Abs. 2 i.V.m. § 15 Bst. c VSA; § 6 Abs. 3
-i.V.m.
-§ 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB;
+i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB;
 § 3 Abs. 2 Bst. k i.V.m. § 14 Abs. 1 VSS;
 § 4 Abs. 2 i.V.m. § 26 Bst. c VMR;
 § 5 Abs. 3 i.V.m. § 21 VSR; § 4 Abs. 1 Bst. a und
 § 10 i.V.m. § 21 Bst. c und d VSI)
-100.--
 
-3.7
+100.--
 
 Verstoss gegen das Badeverbot (§ 5 Abs. 2 i.V.m.
 § 19 Bst. c VSF; § 10 Abs. 2 i.V.m. § 15 Bst. d VSA;
@@ -998,19 +1050,18 @@ Durchfahrverbot (§ 5 Abs. 2 i.V.m. § 19 Bst. c VSF;
 
 100.--
 
-3.8
+SRSZ 1.2.2024
 
+19
+
+761.100
 3.9
-
-18
 
 Verstoss gegen das Pflückverbot für Pflanzen, Pilze und
 Beeren (§ 6 Abs. 2 Bst. e i.V.m. § 19 Bst. c VSF;
 § 6 Abs. 2 Bst. e i.V.m. § 12 VSN; § 6 Abs. 2 Bst. e i.V.m.
 § 12 VSB; § 7 Abs. 2 Bst. e i.V.m. § 14 Abs. 1 VSS;
 § 4 Abs. 1 Bst. g und § 11 Abs. 2 Bst. g i.V.m.
-
-761.100
 § 26 Bst. c VMR; § 4 Bst. h i.V.m. § 21 VSR;
 § 4 Abs. 1 Bst. g i.V.m. § 21 Bst. d VSI)
 
@@ -1019,7 +1070,7 @@ Beeren (§ 6 Abs. 2 Bst. e i.V.m. § 19 Bst. c VSF;
 Nichtmitführen des Jagdpatents oder der
 Gästekarte bei der Jagdausübung (§§ 14 Abs. 3 und 21
 i.V.m. § 62 Abs. 1 Bst. a des Jagd- und
-Wildschutzgesetzes vom 25. Mai 2016 [JWG]18)
+Wildschutzgesetzes vom 25. Mai 2016 [JWG]40)
 
 50.--
 
@@ -1078,24 +1129,6 @@ Ausübung der Jagd (§ 37 Abs. 1 i.V.m.
 
 50.--
 
-Missachtung der Verwendungsvorschriften für Transportmittel
-hinsichtlich der Verwendung bestimmter Fahrzeuge, des
-Verwendungszeitpunkts oder des Verwendungsorts
-(§§ 37 und 38i.V.m. § 62 Abs. 1 Bst. m JWG)
-
-50.--
-
-Verwendung von verbotenen Methoden oder Hilfsmitteln
-bei der Selbsthilfe (§ 44 i.V.m.
-§ 62 Abs. 1 Bst. r JWG)
-
-50.--
-
-Mutwillige Störung von Wildtieren (§ 52 Abs. 2 i.V.m.
-§ 62 Abs. 1 Bst. s JWG)
-
-50.--
-
 4.1
 
 4.6
@@ -1106,17 +1139,26 @@ Mutwillige Störung von Wildtieren (§ 52 Abs. 2 i.V.m.
 
 4.9
 
-4.10
+4.10 Missachtung der Verwendungsvorschriften für Transportmittel
+hinsichtlich der Verwendung bestimmter Fahrzeuge, des
+Verwendungszeitpunkts oder des Verwendungsorts
+(§§ 37 und 38i.V.m. § 62 Abs. 1 Bst. m JWG)
+20
 
-4.11
-
-4.12
-
-SRSZ 1.2.2023
-
-19
+50.--
 
 761.100
+4.11 Verwendung von verbotenen Methoden oder Hilfsmitteln
+bei der Selbsthilfe (§ 44 i.V.m.
+§ 62 Abs. 1 Bst. r JWG)
+
+50.--
+
+4.12 Mutwillige Störung von Wildtieren (§ 52 Abs. 2 i.V.m.
+§ 62 Abs. 1 Bst. s JWG)
+
+50.--
+
 5.1
 
 5.2
@@ -1129,7 +1171,7 @@ SRSZ 1.2.2023
 
 Nichtmitführen des Fischereipatents oder der Gästekarte
 bei der Fischereiausübung (§ 11 des Kantonalen
-Fischereigesetzes vom 18. März 2009 [KFG]19
+Fischereigesetzes vom 18. März 2009 [KFG]41
 i.V.m. § 33 Abs. 1 Bst. l KFG)
 
 50.--
@@ -1185,35 +1227,60 @@ Referendum, Publikation, Inkrafttreten
 
 verfassung.
 2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt nach der Genehmigung durch den Bund den Zeitpunkt des Inkrafttretens.20
-
-1 GS 24-72 mit Änderungen vom 17. November 2021 (KOBG, GS 26-56d).
-2 SR 514.54.
-3 SR 922.01.
-4 SRSZ 234.110.
-5 Abs. 1 Bst. i in der Fassung vom und Bst. a und j aufgehoben am 17. November 2021.
-6 GS 16-132.
-7 GS 18-1.
-
-20
-
-761.100
-8 SRSZ 771.110.
-9 SRSZ 233.210.
-10 SRSZ 722.111.
-11 SRSZ 722.112.
-12 SRSZ 722.113.
-13 SRSZ 722.114.
-14 SRSZ 722.211.
-15 SRSZ 722.311.
-16 SRSZ 722.313.
-17 SRSZ 722.314.
-18 SRSZ 761.100.
-19 SRSZ 771.110.
-20 1. Mai 2018 (Abl 2018 689); Änderungen vom 17. November 2021 am 1. April 2022 (Abl 2022
-
-821) in Kraft getreten.
-
-SRSZ 1.2.2023
+3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt nach der Genehmigung durch den Bund den Zeitpunkt des Inkrafttretens.42
+SRSZ 1.2.2024
 
 21
+
+761.100
+1 GS 24-72 mit Änderungen vom 17. November 2021 (KOBG, GS 26-56d) und vom 26. April 2023
+
+(GS 27-5).
+2 Abs. 2 Bst. a aufgehoben am 26. April 2023, bisherige Bst. b bis j werden zu Bst. a bis i.
+3 Abs. 2 Bst. a aufgehoben am 26. April 2023, bisherige Bst. b bis e werden zu Bst. a bis d.
+4 Abs. 2 Bst. d in der Fassung vom 26. April 2023.
+5 Abs. 1 Bst. c in der Fassung vom und Bst. d neu eingefügt am 26. April 2023, bisheriger Bst. c
+
+wird zu Bst. d.
+6 Abs. 1 Bst. d in der Fassung vom 26. April 2023.
+7 Abs. 2 Bst b und c, Abs. 3 in der Fassung vom, Abs. 2 Bst. d aufgehoben am 26. April 2023.
+8 Einleitungssatz und Bst. b in der Fassung vom 26. April 2023.
+9 SR 922.0.
+10 Abs. 1 und 2 in der Fassung vom 26. April 2023.
+11 Abs. 1 in der Fassung vom 26. April 2023.
+12 Bst. f neu eingefügt am 26. April 2023.
+13 Überschrift und Abs. 1 Bst. d in der Fassung vom, Abs. 2 Bst. c und Abs. 3 neu eingefügt am
+26. April 2023.
+14 SR 514.54.
+15 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 26. April 2023.
+16 Überschrift in der Fassung vom 26. April 2023.
+17 Abs. 3 neu eingefügt am 26. April 2023.
+18 Abs. 3 in der Fassung vom 26. April 2023.
+19 Abs. 1 in der Fassung vom 26. April 2023.
+20 Überschrift, Abs. 1 bis 3, Abs. 4 neu eingefügt am 26. April 2023.
+21 SR 922.01.
+22 Bst. f in der Fassung vom 26. April 2023.
+23 Abs. 2 neu eingefügt am 26. April 2023.
+24 Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 26. April 2023.
+25 SRSZ 234.110.
+26 Abs. 1 Bst. a aufgehoben am 17. November 2021; Abs. 1 Bst. g und i bis t sowie Abs. 3 in der
+Fassung vom, Bst. u neu eingefügt am 26. April 2023.
+27 Neu eingefügt am 26. April 2023.
+28 GS 16-132.
+29 GS 18-1.
+30 SRSZ 771.110.
+31 SRSZ 233.210.
+32 SRSZ 722.111.
+33 SRSZ 722.112.
+34 SRSZ 722.113.
+35 SRSZ 722.114.
+36 SRSZ 722.211.
+37 SRSZ 722.311.
+38 SRSZ 722.313.
+39 SRSZ 722.314.
+40 SRSZ 761.100.
+41 SRSZ 771.110.
+42 1. Mai 2018 (Abl 2018 689); Änderungen vom 17. November 2021 am 1. April 2022 (Abl 2022
+821) und vom 26. April 2023 am 1. Januar 2024 (Abl 2023 2834) in Kraft getreten.
+
+22
