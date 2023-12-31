@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230763/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.01.2023)
+vom 13.11.2013 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -44,15 +44,17 @@ Für die interkantonalen Kommissionen für kulturelle Fragen gelten die interkan
 Art. 2
 1
 Der Kanton gewährt in der Regel Beiträge von höchstens 50 Prozent des ausgewiesenen Finanzbedarfs für kulturelles Wirken.
+2
+
 Er kann unter den Voraussetzungen nach Artikel 14 Absatz 2 KKFG weitergehende Beiträge gewähren, namentlich für die bernische Filmförderung oder
 dann, wenn der Kanton als zweisprachiger Lebensraum dadurch in besonderer
 Weise gestärkt wird.
-2
+
+1)
 
 BSG 423.11
 * Änderungstabellen am Schluss des Erlasses
 13-103
-1)
 
 423.411.1
 
@@ -105,10 +107,10 @@ Art. 5
 Beiträge
 1
 Der Kanton kann Bibliotheken mit Beiträgen unterstützen, wenn die Trägerschaft der Bibliothek politisch und konfessionell neutral ist.
-Er richtet an Schulbibliotheken von Privatschulen nur Beiträge aus, wenn die
-Schule Staatsbeiträge erhält.
 2
 
+Er richtet an Schulbibliotheken von Privatschulen nur Beiträge aus, wenn die
+Schule Staatsbeiträge erhält.
 Art. 6
 Kurse
 1
@@ -119,9 +121,10 @@ Grund- und Aufbaukurse an.
 
 423.411.1
 
+2
+
 Die Grundkurse sind für das Personal von Bibliotheken im Kanton Bern unentgeltlich. Der Kanton kann die Kosten für Aufbaukurse ganz oder teilweise
 übernehmen.
-2
 
 2.4 Regionale Organisation der Gemeinden
 Art. 7
@@ -131,7 +134,7 @@ Gemeindeverbände in den Regionen gewähren, in denen keine Regionalkonferenz be
 2
 
 Die finanzielle Unterstützung der Regionalkonferenzen richtet sich nach dem
-Gemeindegesetz vom 16. März 1998 (GG)1).
+Gemeindegesetz vom 16. März 1998 (GG)2).
 
 3 Unterstützung der Kulturinstitutionen von regionaler Bedeutung
 3.1 Allgemeines
@@ -143,10 +146,10 @@ Art. 9
 Beitragspflichtige Gemeinden
 1
 Die Gebiete der Regionen richten sich nach Anhang 1 zur Verordnung vom
-24. Oktober 2007 über die Regionalkonferenzen (RKV)2).
-Die Unterstützung einer Kulturinstitution erfolgt durch alle Gemeinden der Region oder im Rahmen von Teilregionen.
+24. Oktober 2007 über die Regionalkonferenzen (RKV)3).
 2
 
+Die Unterstützung einer Kulturinstitution erfolgt durch alle Gemeinden der Region oder im Rahmen von Teilregionen.
 Art. 10
 Kulturinstitutionen, Standortgemeinde, Teilregionen
 1
@@ -162,8 +165,8 @@ allfällige Teilregionen und die den einzelnen Teilregionen angehörenden
 Gemeinden.
 2
 Ist die Region in Teilregionen unterteilt, bezeichnet der Anhang 1 die Kulturinstitutionen und deren Standortgemeinden für jede Teilregion. *
-1)
 2)
+3)
 
 BSG 170.11
 BSG 170.211
@@ -178,15 +181,15 @@ Art. 11
 Die Gemeinden einer Region oder Teilregion mit Ausnahme der Standortgemeinde beteiligen sich an dem auf sie entfallenden Anteil der Betriebsbeiträge
 im Verhältnis zur durchschnittlichen mittleren Wohnbevölkerung während der
 dem Vertragsschluss vorausgegangenen drei Jahre nach dem Gesetz vom 27.
-November 2000 über den Finanz- und Lastenausgleich (FILAG)2).
+November 2000 über den Finanz- und Lastenausgleich (FILAG)4).
 2
 
 Bestimmt die regionale Organisation der Gemeinden nichts anderes, wird der
 Betrag pro Einwohnerin oder Einwohner nach der Erreichbarkeit der Kulturinstitutionen mit öffentlichen oder privaten Verkehrsmitteln abgestuft.
-Die regionale Organisation der Gemeinden kann den Betrag pro Einwohnerin
-oder Einwohner nach anderen geeigneten Kriterien abstufen oder auf eine Abstufung verzichten.
 3
 
+Die regionale Organisation der Gemeinden kann den Betrag pro Einwohnerin
+oder Einwohner nach anderen geeigneten Kriterien abstufen oder auf eine Abstufung verzichten.
 4
 
 Sie kann besonderen Leistungen der Gemeinden im Bereich der Kulturförderung Rechnung tragen.
@@ -197,11 +200,11 @@ Mindestinhalt
 1
 Die Leistungsverträge mit den Kulturinstitutionen regeln mindestens die in Artikel 4 genannten Punkte sowie die Betriebsbeiträge der einzelnen Gemeinden
 und allfälliger weiterer verpflichteter öffentlich-rechtlicher Körperschaften.
+2
+
 Richtet der Kanton anstelle von Betriebsbeiträgen an die Kulturinstitutionen
 einen Beitrag an die regionale Organisation der Gemeinden aus (Art. 20
 KKFG), entfällt die Regelung der Betriebsbeiträge des Kantons.
-2
-
 Art. 13
 Vorbereitung
 1
@@ -212,7 +215,7 @@ Standortgemeinde.
 Die Standortgemeinde bezieht den Kanton, die regionale Organisation der
 Gemeinden und weitere am Vertrag beteiligte Parteien, die bedeutende Beiträge leisten, rechtzeitig und in geeigneter Weise mit ein.
 
-2)
+4)
 
 BSG 631.1
 
@@ -220,9 +223,9 @@ BSG 631.1
 
 423.411.1
 
-Sie bereitet Leistungsverträge, die Beiträge von mehr als einer Million Franken pro Jahr vorsehen, gemeinsam mit dem Kanton und der regionalen Organisation der Gemeinden vor.
 3
 
+Sie bereitet Leistungsverträge, die Beiträge von mehr als einer Million Franken pro Jahr vorsehen, gemeinsam mit dem Kanton und der regionalen Organisation der Gemeinden vor.
 4
 
 Die Vorbereitung der Kostenverteilung unter den Gemeinden mit Ausnahme
@@ -249,10 +252,10 @@ aus dem Kulturförderungsfonds ausgerichtet.
 
 Beitragsgesuche sind rechtzeitig vor Beginn der Tätigkeit einzureichen, für die
 um einen Beitrag ersucht wird.
-Das Amt für Kultur informiert die Kulturschaffenden, die Kulturinstitutionen
-und die kulturellen Organisationen in geeigneter Weise über das Gesuchsverfahren.
 3
 
+Das Amt für Kultur informiert die Kulturschaffenden, die Kulturinstitutionen
+und die kulturellen Organisationen in geeigneter Weise über das Gesuchsverfahren.
 Art. 16
 Zuständigkeiten
 1
@@ -271,17 +274,17 @@ c * für Beiträge über 50'000 bis 200'000 Franken die Bildungs- und Kulturdire
 
 6
 
-Für Beiträge bis 10'000 Franken, die den Verwaltungskreis Biel/Bienne betreffen, ist die oder der Beauftragte für französischsprachige und zweisprachige Angelegenheiten des Amts für Kultur anstelle der Abteilung zuständig. *
 2a
 
+Für Beiträge bis 10'000 Franken, die den Verwaltungskreis Biel/Bienne betreffen, ist die oder der Beauftragte für französischsprachige und zweisprachige Angelegenheiten des Amts für Kultur anstelle der Abteilung zuständig. *
 3
 
 Im Übrigen ist die Gesetzgebung über das Sonderstatut des Berner Juras und
 über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne bei der Zuständigkeit für die Gewährung von Beiträgen zu beachten. *
-Über die Gewährung von Beiträgen von mehr als 200'000 Franken entscheidet das Organ, das über die entsprechenden verfassungsmässigen Ausgabenbefugnisse verfügt. Die Bildungs- und Kulturdirektion entscheidet über die Ablehnung des Gesuchs oder leitet dieses an das für die Gewährung des Beitrags
-zuständige Organ weiter. *
 4
 
+Über die Gewährung von Beiträgen von mehr als 200'000 Franken entscheidet das Organ, das über die entsprechenden verfassungsmässigen Ausgabenbefugnisse verfügt. Die Bildungs- und Kulturdirektion entscheidet über die Ablehnung des Gesuchs oder leitet dieses an das für die Gewährung des Beitrags
+zuständige Organ weiter. *
 Art. 17
 Bewirtschaftung
 1
@@ -316,10 +319,10 @@ Die zuständige Stelle der zuständigen Direktion kann für die Vorbereitung bes
 
 423.411.1
 
-Sie kann insbesondere eine Jury mit der Durchführung eines Wettbewerbs
-und der Beurteilung der eingereichten Arbeiten beauftragen.
 2
 
+Sie kann insbesondere eine Jury mit der Durchführung eines Wettbewerbs
+und der Beurteilung der eingereichten Arbeiten beauftragen.
 3
 
 Für nicht ständige Gremien gelten die Artikel 39 bis 45 und 47 sinngemäss,
@@ -351,14 +354,14 @@ Art. 21
 Rechtliche Stellung
 1
 Die Amtsdauer, die Altersgrenze und die Aufgaben der Vertreterinnen und
-Vertreter des Kantons richten sich unter Vorbehalt von Absatz 2 nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und Kantonsvertreter1), soweit für die Kulturinstitutionen und die kulturellen Organisationen keine anderslautenden besonderen Regelungen gelten.
+Vertreter des Kantons richten sich unter Vorbehalt von Absatz 2 nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und Kantonsvertreter5), soweit für die Kulturinstitutionen und die kulturellen Organisationen keine anderslautenden besonderen Regelungen gelten.
 2
 
 Personen können den Kanton auch nach Erreichen der Altersgrenze nach
 dieser Verordnung vertreten, wenn eine laufende Amtszeit beendet werden soll
 oder wenn dies aus anderen Gründen angezeigt erscheint.
 
-1)
+5)
 
 BSG 153.15
 
@@ -455,10 +458,10 @@ und weitere besondere Massnahmen.
 3
 Das Amt für Kultur kann die Kommissionen mit der Prüfung oder Vorbereitung
 besonderer Geschäfte beauftragen.
-Die Kommissionen haben keine Entscheidbefugnis und können Dritten keine
-entgeltlichen Aufträge erteilen.
 4
 
+Die Kommissionen haben keine Entscheidbefugnis und können Dritten keine
+entgeltlichen Aufträge erteilen.
 Art. 26
 Kommissionen für allgemeine kulturelle Fragen
 1
@@ -468,9 +471,9 @@ und interdisziplinären kulturellen Fragen.
 
 Sie sorgen für den kulturellen Austausch.
 
-Sie koordinieren ihre Arbeit untereinander sowie mit den kantonalen Fachkommissionen und den interkantonalen Kommissionen für kulturelle Fragen.
 3
 
+Sie koordinieren ihre Arbeit untereinander sowie mit den kantonalen Fachkommissionen und den interkantonalen Kommissionen für kulturelle Fragen.
 Art. 27
 Bibliothekskommission
 1
@@ -511,11 +514,11 @@ auf den Erwerb von Kunstwerken und in Fragen betreffend Kunst im öffentlichen R
 Die zuständigen Stellen hören die Kunstkommission vor der Erteilung von
 Aufträgen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten
 und Anlagen an.
+3
+
 Die Bau- und Verkehrsdirektion hört die Kunstkommission vor dem Erlass von
 Regelungen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten
 und Anlagen an. *
-3
-
 Art. 30
 Besondere Aufgaben der Filmkommission
 1
@@ -533,9 +536,10 @@ Art. 32
 Mitgliederzahl
 1
 Die Kulturkommissionen bestehen aus fünf bis zehn Mitgliedern.
+2
+
 Die Bildungs- und Kulturdirektion bestimmt die Mitgliederzahl der einzelnen
 Kommissionen. *
-2
 
 11
 
@@ -553,10 +557,10 @@ Regel mit der Präsidentin oder dem Präsidenten, vertreten.
 In der französischsprachigen Kommission für allgemeine kulturelle Fragen
 sind die Kunstkommission, die Musikkommission und die Filmkommission sowie die interkantonalen Kommissionen für besondere Kultursparten mit je einer
 französischsprachigen Person vertreten.
-Der Bernjurassische Rat schlägt für die französischsprachige Kommission
-höchstens vier weitere Personen aus dem Berner Jura bindend vor.
 3
 
+Der Bernjurassische Rat schlägt für die französischsprachige Kommission
+höchstens vier weitere Personen aus dem Berner Jura bindend vor.
 Art. 34
 Bibliothekskommission
 1
@@ -570,19 +574,19 @@ Art. 35
 Fachkommissionen
 1
 Die Fachkommissionen setzen sich aus Fachpersonen der betreffenden Kultursparte zusammen.
+2
+
 In der Filmkommission muss ein Drittel, in den übrigen Fachkommissionen
 die Mehrheit der Mitglieder im Kanton Bern wohnhaft oder überwiegend im
 Kanton beruflich tätig sein. *
-2
-
 3
 
 Die Kulturschaffenden, die künstlerischen Ausdrucksformen der Sparte, die
 Regionen und die Geschlechter müssen angemessen vertreten sein.
-In der Kunstkommission, der Musikkommission und der Filmkommission müssen die französische Sprache und die frankofone Kultur angemessen vertreten
-sein.
 4
 
+In der Kunstkommission, der Musikkommission und der Filmkommission müssen die französische Sprache und die frankofone Kultur angemessen vertreten
+sein.
 Art. 36
 Unvereinbarkeit
 1
@@ -603,11 +607,11 @@ Die Amtsdauer der Mitglieder der Kulturkommissionen beträgt vier Jahre.
 
 Sie beginnt für jedes Mitglied individuell mit der Ernennung.
 
+3
+
 Die Mitglieder der Bibliothekskommission können nach Ablauf der Amtsdauer
 für zwei weitere Amtsdauern, die Mitglieder der übrigen Kommissionen können
 für eine weitere Amtsdauer ernannt werden.
-3
-
 Art. 38
 Ernennung
 1
@@ -616,11 +620,11 @@ Die Bildungs- und Kulturdirektion ernennt die Mitglieder der Kulturkommissionen 
 
 Die Bau- und Verkehrsdirektion wirkt bei der Ernennung der Mitglieder der
 Kunstkommission mit. *
+3
+
 Vor der Ernennung von Mitgliedern der französischsprachigen Kommission
 für allgemeine kulturelle Fragen aus dem Verwaltungskreis Biel/Bienne hört die
 Bildungs- und Kulturdirektion den Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne an. *
-3
-
 4
 
 Die Bildungs- und Kulturdirektion hört *
@@ -631,10 +635,10 @@ Art. 39
 Beschlussfähigkeit, Beschlüsse
 1
 Die Kulturkommissionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-Sie beschliessen mit der Mehrheit der Stimmenden. Die Präsidentin oder der
-Präsident stimmt mit und gibt im Fall der Stimmengleichheit den Stichentscheid.
 2
 
+Sie beschliessen mit der Mehrheit der Stimmenden. Die Präsidentin oder der
+Präsident stimmt mit und gibt im Fall der Stimmengleichheit den Stichentscheid.
 3
 
 Die Kommissionen können Beschlüsse auf dem Zirkulationsweg fassen,
@@ -643,8 +647,8 @@ Art. 40
 Ausstand
 1
 Die Pflicht zum Ausstand richtet sich nach Artikel 59 des Personalgesetzes
-vom 16. September 2004 (PG)1).
-1)
+vom 16. September 2004 (PG)6).
+6)
 
 BSG 153.01
 
@@ -665,10 +669,10 @@ Art. 42
 Verhältnis zur Verwaltung
 1
 Die zuständige Stelle entscheidet über die Anträge der Kulturkommissionen.
-Die für die Geschäftsstelle verantwortlichen Mitarbeiterinnen und Mitarbeiter
-des Kantons nehmen mit beratender Stimme und Antragsrecht an den Sitzungen der Kulturkommissionen teil. Die zuständige Stelle kann für bestimmte Geschäfte weitere Personen mit beratender Stimme und Antragsrecht an die Sitzungen entsenden.
 2
 
+Die für die Geschäftsstelle verantwortlichen Mitarbeiterinnen und Mitarbeiter
+des Kantons nehmen mit beratender Stimme und Antragsrecht an den Sitzungen der Kulturkommissionen teil. Die zuständige Stelle kann für bestimmte Geschäfte weitere Personen mit beratender Stimme und Antragsrecht an die Sitzungen entsenden.
 Art. 43
 Konstituierung
 1
@@ -690,12 +694,12 @@ Taggeld und Auslagenersatz
 1
 Die Mitglieder der Kulturkommissionen haben Anspruch auf ein Taggeld und
 Auslagenersatz nach Massgabe der Verordnung vom 2. Juli 1980 über die
-Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1).
-Freischaffende und selbständigerwerbende Mitglieder haben Anspruch auf
-ein doppeltes Taggeld.
+Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen7).
 2
 
-1)
+Freischaffende und selbständigerwerbende Mitglieder haben Anspruch auf
+ein doppeltes Taggeld.
+7)
 
 BSG 152.256
 
@@ -721,12 +725,12 @@ Art. 48
 Betriebsbeiträge, Leistungsverträge
 1
 Betriebsbeiträge an die Kulturinstitutionen von nationaler Bedeutung nach Artikel 3 werden ab dem Inkrafttreten dieser Verordnung nach den Bestimmungen dieser Verordnung ausgerichtet.
+2
+
 Die Betriebsbeiträge an die Kulturinstitutionen von regionaler Bedeutung in
 den einzelnen Regionen nach Artikeln 8 ff. werden ab dem 1. Januar 2017
 oder ab dem durch den Regierungsrat festgelegten früheren Zeitpunkt (Art. 40
 Abs. 3 KKFG) nach den Bestimmungen dieser Verordnung ausgerichtet.
-2
-
 3
 
 Bis zur Neuordnung nach Absatz 2 gilt für die Betriebsbeiträge an die betreffenden Kulturinstitutionen das bisherige Recht, insbesondere gemäss den in
@@ -734,10 +738,10 @@ Artikel 51 Ziffern 3 bis 7 genannten Verordnungen. Die nach bisherigem Recht
 abgeschlossenen Subventionsverträge mit Ausnahme der Verträge betreffend
 das Zentrum Paul Klee und das Kunstmuseum Bern behalten bis zum Ablauf
 ihrer Geltungsdauer, längstens bis zum 31. Dezember 2016, ihre Gültigkeit.
-Die Artikel 4 und 11 bis 14 finden auf Leistungsverträge Anwendung, die nach
-dem Inkrafttreten dieser Verordnung abgeschlossen werden.
 4
 
+Die Artikel 4 und 11 bis 14 finden auf Leistungsverträge Anwendung, die nach
+dem Inkrafttreten dieser Verordnung abgeschlossen werden.
 Art. 49
 Amtsdauer von Kommissionsmitgliedern
 1
@@ -759,8 +763,8 @@ Folgende Erlasse werden geändert:
 2.
 
 Verordnung vom 10. Juni 1998 über die Leistungen des Kantons an
-Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV)1):
-Lotterieverordnung vom 20. Oktober 2004 (LV)2):
+Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV)8):
+Lotterieverordnung vom 20. Oktober 2004 (LV)9):
 
 Art. 51
 Aufhebung von Erlassen
@@ -803,8 +807,8 @@ der kantonalen Kulturförderungsgesetzgebung ausgerichtet.
 
 Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund dieser Änderung werden ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich nach
 Artikel 29b FILAG angerechnet.
-1)
-2)
+8)
+9)
 
 BSG 706.111
 BSG 935.520
@@ -830,32 +834,38 @@ Art. T3-1 *
 Die Betriebsbeiträge an die Kulturinstitutionen nach Artikel A1-1 Absatz 5
 Buchstabe b sowie nach Artikel A1-4 Absatz 2 Buchstabe b und n werden bis
 am 31. Dezember 2023 nach den Bestimmungen des bisherigen Rechts ausgerichtet.
+2
+
 Die Betriebsbeiträge an die Kulturinstitutionen nach Artikel A1-1 Absatz 4
 Buchstabe k und Absatz 5 Buchstabe c sowie nach Artikel A1-4 Absatz 2
 Buchstabe q bis t werden ab dem 1. Januar 2024 nach den Bestimmungen dieser Änderung ausgerichtet.
-2
-
 3
 
 Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund dieser Änderung werden ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich nach
 Artikel 29b FILAG angerechnet.
 
-A1 Anhang 1: zu Artikel 10 *
-Art. A1-1 * Region Biel/Bienne-Seeland-Jura bernois *
+T4 Übergangsbestimmung der Änderung vom 22.11.2023 *
+Art. T4-1 *
 1
-Zur Region Biel/Bienne-Seeland-Jura bernois gehören die Gemeinden nach
-Artikel A1-1 Absatz 2 der Verordnung vom 24. Oktober 2007 über die Regionalkonferenzen (RKV)1). Sie ist unterteilt in zwei Teilregionen. *
+Die Betriebsbeiträge an die Kulturinstitutionen nach Artikel A1-2 Absatz 2
+Buchstabe f und nach Artikel A1-5 Absatz 5 Buchstabe g werden ab dem 1. Januar 2025 nach den Bestimmungen dieser Änderung ausgerichtet.
 2
 
-1)
-
-Zur Teilregion Biel/Bienne-Seeland gehören folgende Gemeinden:
-
-BSG 170.211
+Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund der zusätzlichen Kulturinstitutionen nach Absatz 1 werden ab dem Zeitpunkt ihres
+Eintretens dem Lastenausgleich nach Artikel 29b FILAG angerechnet.
 
 17
 
 423.411.1
+
+A1 Anhang 1: zu Artikel 10 *
+Art. A1-1 * Region Biel/Bienne-Seeland-Jura bernois *
+1
+Zur Region Biel/Bienne-Seeland-Jura bernois gehören die Gemeinden nach
+Artikel A1-1 Absatz 2 der Verordnung vom 24. Oktober 2007 über die Regionalkonferenzen (RKV)10). Sie ist unterteilt in zwei Teilregionen. *
+2
+
+Zur Teilregion Biel/Bienne-Seeland gehören folgende Gemeinden:
 
 Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen,
 Epsach, Erlach, Leubringen, Finsterhennen, Gals, Gampelen, Grossaffoltern,
@@ -883,6 +893,9 @@ d*
 e*
 f*
 g*
+h
+i*
+10)
 
 Theater Orchester Biel Solothurn (Standortgemeinde Biel/Bienne),
 Nebia - Bienne spectaculaire (Standortgemeinde Biel/Bienne),
@@ -891,9 +904,15 @@ Neues Museum Biel (Standortgemeinde Biel/Bienne),
 Centre d'art Pasquart (Standortgemeinde Biel/Bienne),
 Photoforum Pasquart (Standortgemeinde Biel/Bienne),
 La Grenouille - Theaterzentrum junges Publikum Biel / Centre théâtre jeune public Bienne (Standortgemeinde Biel/Bienne),
-h
 Bieler Fototage (Standortgemeinde Biel/Bienne),
-i * Festival du Film Français d'Helvétie (Standortgemeinde Biel/Bienne),
+Festival du Film Français d'Helvétie (Standortgemeinde Biel/Bienne),
+
+BSG 170.211
+
+423.411.1
+
+18
+
 k * KartellCulturel (Standortgemeinde Biel/Bienne, Nidau).
 5
 Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Seeland unterstützt:
@@ -901,14 +920,8 @@ a
 Kulturfabrik KUFA (Standortgemeinde Lyss),
 b* …
 c * Centre Albert Anker (Standortgemeinde Ins).
-
-423.411.1
-
-18
-
-Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Jura bernois unterstützt: *
 6
-
+Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Jura bernois unterstützt: *
 a
 b
 c
@@ -943,21 +956,24 @@ Folgende Kulturinstitutionen werden in der Region Oberaargau unterstützt:
 a
 b
 c*
-d
-e
 
 Museum Langenthal (Standortgemeinde Langenthal),
 Stadttheater Langenthal (Standortgemeinde Langenthal),
 Bibliothek Oberaargau (Standortgemeinde Herzogenbuchsee, Huttwil,
 Langenthal),
+d
 Kunsthaus Langenthal (Standortgemeinde Langenthal),
-Kulturzentrum Chrämerhuus (Standortgemeinde Langenthal).
-
+e * Kulturzentrum Chrämerhuus (Standortgemeinde Langenthal),
+f * KreuzKellerBühne (Standortgemeinde Herzogenbuchsee).
 Art. A1-3 * Region Emmental
 1
 Zur Region Emmental gehören die Gemeinden nach Artikel A1-3 Absatz 2
 RKV. *
+
+19
 2
+
+423.411.1
 
 Folgende Kulturinstitutionen werden in der Region Emmental unterstützt:
 
@@ -967,6 +983,7 @@ c*
 d
 e*
 f*
+g*
 
 Casino Theater Burgdorf (Standortgemeinde Burgdorf),
 Stadtbibliothek Burgdorf (Standortgemeinde Burgdorf),
@@ -974,12 +991,8 @@ Museum Schloss Burgdorf (Standortgemeinde Burgdorf),
 Regionalbibliothek Langnau (Standortgemeinde Langnau),
 Regionalmuseum Chüechlihus (Standortgemeinde Langnau),
 Museum Franz Gertsch (Standortgemeinde Burgdorf),
+Gotthelf Zentrum Emmental Lützelflüh (Standortgemeinde Lützelflüh).
 
-19
-
-423.411.1
-
-g * Gotthelf Zentrum Emmental Lützelflüh (Standortgemeinde Lützelflüh).
 Art. A1-4 * Region Bern-Mittelland
 1
 Zur Region Bern-Mittelland gehören die Gemeinden nach Artikel A1-4 Absatz
@@ -989,45 +1002,31 @@ Zur Region Bern-Mittelland gehören die Gemeinden nach Artikel A1-4 Absatz
 Folgende Kulturinstitutionen werden in der Region Bern-Mittelland unterstützt:
 
 a
-b*
-c
-d
-e*
-f*
-g*
-h
-i
-k
-l
-m
-n*
-o*
-p*
-q*
-r*
-s*
-t*
-
 BeJazz (Standortgemeinde Köniz),
-…
+b* …
+c
 Bernisches Historisches Museum (Standortgemeinde Bern),
+d
 Buskers Bern (Standortgemeinde Bern),
-Camerata Bern (Standortgemeinde Bern),
-Das Theater an der Effingerstrasse (Standortgemeinde Bern),
-Bühnen Bern (Standortgemeinde Bern),
+e * Camerata Bern (Standortgemeinde Bern),
+f * Das Theater an der Effingerstrasse (Standortgemeinde Bern),
+g * Bühnen Bern (Standortgemeinde Bern),
+h
 Kornhausbibliothek (Standortgemeinde Bern),
+i
 Kornhausforum (Standortgemeinde Bern),
+k
 Kulturhof Schloss Köniz (Standortgemeinde Köniz),
+l
 La Cappella (Standortgemeinde Bern),
-Mühle Hunziken (Standortgemeinde Rubigen),
+m–n *
 …
-Swiss Jazz Orchestra (Standortgemeinde Bern),
-Museum Schloss Jegenstorf (Standortgemeinde Jegenstorf),
-Bären Buchsi (Standortgemeinde Münchenbuchsee),
-Heitere Fahne (Standortgemeinde Bern, Köniz),
-Berner Puppen Theater (Standortgemeinde Bern),
-Kulturfabrikbiglen (Standortgemeinde Biglen, Jaberg, Konolfingen, Landiswil, Muri bei Bern, Oberdiessbach, Oberthal).
-
+o * Swiss Jazz Orchestra (Standortgemeinde Bern),
+p * Museum Schloss Jegenstorf (Standortgemeinde Jegenstorf),
+q * Bären Buchsi (Standortgemeinde Münchenbuchsee),
+r * Heitere Fahne (Standortgemeinde Bern, Köniz),
+s * Berner Puppen Theater (Standortgemeinde Bern),
+t * Kulturfabrikbiglen (Standortgemeinde Biglen, Jaberg, Konolfingen, Landiswil, Muri bei Bern, Oberdiessbach, Oberthal).
 Art. A1-5 * Region Thun Oberland-West
 1
 Zur Region Thun Oberland-West gehören die Gemeinden nach Artikel A1-5
@@ -1036,15 +1035,15 @@ Absatz 2 RKV. Sie ist unterteilt in drei Teilregionen. *
 
 Zur Teilregion Thun gehören folgende Gemeinden:
 
-Amsoldingen, Blumenstein, Buchholterberg, Burgistein, Eriz, Fahrni, Forst-Längenbühl, Gurzelen, Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Reutigen, Seftigen, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn,
-Wattenwil, Zwieselberg. *
-3
-
-Zur Teilregion Frutigen-Niedersimmental gehören folgende Gemeinden:
-
 423.411.1
 
 20
+
+Amsoldingen, Blumenstein, Buchholterberg, Burgistein, Eriz, Fahrni, Forst-Längenbühl, Gurzelen, Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Reutigen, Seftigen, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn,
+Wattenwil. *
+3
+
+Zur Teilregion Frutigen-Niedersimmental gehören folgende Gemeinden:
 
 Adelboden, Aeschi bei Spiez, Därstetten, Diemtigen, Erlenbach im Simmental,
 Frutigen, Kandergrund, Kandersteg, Krattigen, Oberwil im Simmental, Reichenbach im Kandertal, Spiez, Wimmis.
@@ -1058,18 +1057,16 @@ Boltigen, Gsteig, Lauenen, Lenk, Saanen, St. Stephan, Zweisimmen.
 Folgende Kulturinstitutionen werden in der Teilregion Thun unterstützt:
 
 a
-b
-c
-d
-e
-f
-
 Kunstmuseum Thun und Thun-Panorama (Standortgemeinde Thun),
+b
 Stadtbibliothek Thun (Standortgemeinde Thun),
-Gastspieltheater der Kunstgesellschaft Thun (Standortgemeinde Thun),
+c * Theater in Thun (Standortgemeinde Thun),
+d
 Museumsschloss Thun (Standortgemeinde Thun),
+e
 Schlosskonzerte Thun (Standortgemeinde Thun),
-Museum Schloss Oberhofen (Standortgemeinde Oberhofen).
+f * Museum Schloss Oberhofen (Standortgemeinde Oberhofen),
+g * Bachwochen Thun (Standortgemeinde Thun).
 6
 Folgende Kulturinstitutionen werden in der Teilregion Frutigen-Niedersimmental unterstützt:
 a
@@ -1096,7 +1093,11 @@ Art. A1-6 * Region Oberland-Ost
 1
 Zur Region Oberland-Ost gehören die Gemeinden nach Artikel A1-6 Absatz 2
 RKV. *
+
+21
 2
+
+423.411.1
 
 Folgende Kulturinstitutionen werden in der Region Oberland-Ost unterstützt:
 
@@ -1109,13 +1110,11 @@ e*
 Kunsthaus Interlaken (Standortgemeinde Interlaken, Matten, Unterseen),
 Interlaken Classics (Standortgemeinde Interlaken, Matten, Unterseen),
 Musikfestwoche Meiringen (Standortgemeinde Meiringen),
-Stiftung Holzbildhauerei Brienz (Standortgemeinde Brienz),
+Schweizer Holzbildhauerei Stiftung Brienz (Standortgemeinde Brienz),
 Bödeli Bibliothek Interlaken (Standortgemeinde Interlaken, Matten, Unterseen).
 
-21
 Bern, 13. November 2013
 
-423.411.1
 Im Namen des Regierungsrates
 Der Präsident: Neuhaus
 Der Staatsschreiber: Auer
@@ -1655,6 +1654,30 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 
+08.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+22.11.2023
+22.11.2023
+
+01.01.2024
+01.01.2024
+
+22.11.2023
+
+01.01.2024
+
+22.11.2023
+
+01.01.2024
+
 Element
 Art. A1-1 Abs. 5,
 b
@@ -1690,6 +1713,17 @@ Art. 30 Abs. 1
 Art. 35 Abs. 2
 Art. A1-2 Abs. 2,
 c
+Art. A1-5 Abs. 2
+Titel T4
+Art. T4-1
+Art. A1-2 Abs. 2,
+e
+Art. A1-2 Abs. 2, f
+Art. A1-4 Abs. 2,
+m
+Art. A1-5 Abs. 5,
+c
+Art. A1-5 Abs. 5, f
 
 Änderung
 aufgehoben
@@ -1761,9 +1795,63 @@ geändert
 22-104
 22-104
 
+geändert
+eingefügt
+eingefügt
+geändert
+
+23-071
+23-084
+23-084
+23-084
+
+eingefügt
+aufgehoben
+
+23-084
+23-084
+
+geändert
+
+23-084
+
+geändert
+
+23-084
+
 25
 
 423.411.1
+
+Beschluss
+22.11.2023
+
+Inkrafttreten
+01.01.2024
+
+22.11.2023
+
+01.01.2024
+
+Element
+Art. A1-5 Abs. 5,
+g
+Art. A1-6 Abs. 2,
+d
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+23-084
+
+geändert
+
+23-084
+
+423.411.1
+
+26
 
 Änderungstabelle - nach Artikel
 Element
@@ -1808,7 +1896,7 @@ Titel T2
 Art. T2-1
 Titel T3
 Art. T3-1
-Titel A1
+Titel T4
 
 Beschluss
 13.11.2013
@@ -1852,7 +1940,7 @@ Beschluss
 27.11.2019
 08.06.2022
 08.06.2022
-14.05.2014
+22.11.2023
 
 Inkrafttreten
 01.01.2014
@@ -1896,7 +1984,7 @@ Inkrafttreten
 01.04.2020
 01.08.2022
 01.08.2022
-01.07.2014
+01.01.2024
 
 Änderung
 Erstfassung
@@ -1984,10 +2072,12 @@ BAG-Fundstelle
 20-001
 22-048
 22-048
-14-50
+23-084
 
-423.411.1
+27
 Element
+Art. T4-1
+Titel A1
 Titel A1
 Art. A1-1
 Art. A1-1
@@ -2023,20 +2113,20 @@ Art. A1-2
 Art. A1-2 Abs. 1
 Art. A1-2 Abs. 2,
 c
+Art. A1-2 Abs. 2,
+e
+Art. A1-2 Abs. 2, f
 Art. A1-3
 Art. A1-3 Abs. 1
 Art. A1-3 Abs. 2,
 c
 Art. A1-3 Abs. 2,
 e
-Art. A1-3 Abs. 2, f
-Art. A1-3 Abs. 2,
-g
-Art. A1-4
-Art. A1-4
 
-26
+423.411.1
 Beschluss
+22.11.2023
+14.05.2014
 09.09.2015
 17.09.2014
 09.09.2015
@@ -2049,6 +2139,8 @@ Beschluss
 08.06.2022
 
 Inkrafttreten
+01.01.2024
+01.07.2014
 01.11.2015
 01.12.2014
 01.11.2015
@@ -2061,6 +2153,8 @@ Inkrafttreten
 01.08.2022
 
 Änderung
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2073,6 +2167,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+23-084
+14-50
 15-63
 14-83
 15-63
@@ -2180,18 +2276,30 @@ geändert
 22-048
 22-104
 
+22.11.2023
+
+01.01.2024
+
+geändert
+
+23-084
+
+22.11.2023
 09.09.2015
 08.06.2022
 27.11.2019
 
+01.01.2024
 01.11.2015
 01.08.2022
 01.04.2020
 
+eingefügt
 geändert
 geändert
 geändert
 
+23-084
 15-63
 22-048
 20-001
@@ -2204,32 +2312,13 @@ geändert
 
 20-001
 
-27.11.2019
-27.11.2019
-
-01.04.2020
-01.04.2020
-
-eingefügt
-eingefügt
-
-20-001
-20-001
-
-14.05.2014
-17.09.2014
-
-01.07.2014
-01.12.2014
-
-eingefügt
-geändert
-
-14-50
-14-83
-
-27
+423.411.1
 Element
+Art. A1-3 Abs. 2, f
+Art. A1-3 Abs. 2,
+g
+Art. A1-4
+Art. A1-4
 Art. A1-4
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 2,
@@ -2239,6 +2328,8 @@ e
 Art. A1-4 Abs. 2, f
 Art. A1-4 Abs. 2,
 g
+Art. A1-4 Abs. 2,
+m
 Art. A1-4 Abs. 2,
 n
 Art. A1-4 Abs. 2,
@@ -2258,8 +2349,204 @@ Art. A1-4 Abs. 2, t
 Art. A1-5
 Art. A1-5 Abs. 1
 Art. A1-5 Abs. 2
+Art. A1-5 Abs. 2
+Art. A1-5 Abs. 5,
+c
+Art. A1-5 Abs. 5, f
+Art. A1-5 Abs. 5,
+g
 Art. A1-6
 Art. A1-6 Abs. 1
+Art. A1-6 Abs. 2,
+d
+
+28
+Beschluss
+27.11.2019
+27.11.2019
+
+Inkrafttreten
+01.04.2020
+01.04.2020
+
+Änderung
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+20-001
+20-001
+
+14.05.2014
+17.09.2014
+09.09.2015
+08.06.2022
+08.06.2022
+
+01.07.2014
+01.12.2014
+01.11.2015
+01.08.2022
+01.08.2022
+
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+
+14-50
+14-83
+15-63
+22-048
+22-048
+
+08.06.2022
+
+01.08.2022
+
+geändert
+
+22-048
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+
+geändert
+geändert
+
+22-048
+22-048
+
+22.11.2023
+
+01.01.2024
+
+aufgehoben
+
+23-084
+
+23.05.2018
+
+01.07.2018
+
+geändert
+
+18-041
+
+08.06.2022
+
+01.08.2022
+
+aufgehoben
+
+22-048
+
+23.05.2018
+
+01.07.2018
+
+eingefügt
+
+18-041
+
+23.05.2018
+
+01.07.2018
+
+eingefügt
+
+18-041
+
+08.06.2022
+
+01.08.2022
+
+geändert
+
+22-048
+
+08.06.2022
+
+01.08.2022
+
+eingefügt
+
+22-048
+
+08.06.2022
+08.06.2022
+
+01.08.2022
+01.08.2022
+
+eingefügt
+eingefügt
+
+22-048
+22-048
+
+08.06.2022
+09.09.2015
+08.06.2022
+27.11.2019
+08.11.2023
+22.11.2023
+
+01.08.2022
+01.11.2015
+01.08.2022
+01.04.2020
+01.01.2024
+01.01.2024
+
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-048
+15-63
+22-048
+20-001
+23-071
+23-084
+
+22.11.2023
+22.11.2023
+
+01.01.2024
+01.01.2024
+
+geändert
+eingefügt
+
+23-084
+23-084
+
+09.09.2015
+08.06.2022
+27.11.2019
+
+01.11.2015
+01.08.2022
+01.04.2020
+
+geändert
+geändert
+geändert
+
+15-63
+22-048
+20-001
+
+29
+Element
 Art. A1-6 Abs. 2,
 d
 Art. A1-6 Abs. 2,
@@ -2267,136 +2554,16 @@ e
 
 423.411.1
 Beschluss
-09.09.2015
-08.06.2022
-08.06.2022
+22.11.2023
 
 Inkrafttreten
-01.11.2015
-01.08.2022
-01.08.2022
+01.01.2024
 
 Änderung
 geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
-15-63
-22-048
-22-048
-
-08.06.2022
-
-01.08.2022
-
-geändert
-
-22-048
-
-08.06.2022
-08.06.2022
-
-01.08.2022
-01.08.2022
-
-geändert
-geändert
-
-22-048
-22-048
-
-23.05.2018
-
-01.07.2018
-
-geändert
-
-18-041
-
-08.06.2022
-
-01.08.2022
-
-aufgehoben
-
-22-048
-
-23.05.2018
-
-01.07.2018
-
-eingefügt
-
-18-041
-
-23.05.2018
-
-01.07.2018
-
-eingefügt
-
-18-041
-
-08.06.2022
-
-01.08.2022
-
-geändert
-
-22-048
-
-08.06.2022
-
-01.08.2022
-
-eingefügt
-
-22-048
-
-08.06.2022
-08.06.2022
-
-01.08.2022
-01.08.2022
-
-eingefügt
-eingefügt
-
-22-048
-22-048
-
-08.06.2022
-09.09.2015
-08.06.2022
-27.11.2019
-09.09.2015
-08.06.2022
-27.11.2019
-
-01.08.2022
-01.11.2015
-01.08.2022
-01.04.2020
-01.11.2015
-01.08.2022
-01.04.2020
-
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-22-048
-15-63
-22-048
-20-001
-15-63
-22-048
-20-001
+23-084
 
 27.11.2019
 
