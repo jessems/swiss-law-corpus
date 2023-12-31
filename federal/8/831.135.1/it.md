@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387"
 title: "Ordinanza del 28 agosto 1978 sulla consegna di mezzi ausiliari da parte dell'assicurazione per la vecchiaia (OMAV)"
 short: "OMAV"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20180701/it/xml/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20180701-it-xml-9.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1387_1387_1387/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1978-1387_1387_1387-20240101-it-xml-8.xml"
 format: "akn"
 ---
 
 831.135.1
 
-Ordinanza <br>sulla consegna di mezzi ausiliari da parte dell’assicurazione per la vecchiaia
+Ordinanza<br>sulla consegna di mezzi ausiliari<br>da parte dell’assicurazione per la vecchiaia
 
 (OMAV)
 
-del 28 agosto 1978 (Stato 1° luglio 2018)
+del 28 agosto 1978 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale dell’interno,
 
@@ -34,53 +34,53 @@ La presente ordinanza definisce il diritto degli assicurati all’assegnazione d
 
 <sup>2</sup> Nella misura in cui la lista non dispone in altro modo, l’assicurazione paga un contributo alle spese del 75 per cento del prezzo netto.[^4]
 
-###### Art. 3 Inizio e fine del diritto
+###### Art. 3[^5] Inizio e fine del diritto
 
-Il diritto alle prestazioni inizia al più presto il primo giorno del mese a partire dal quale è percepita una rendita di vecchiaia, al più tardi con il raggiungimento dell’età di pensionamento secondo l’articolo 21 capoverso 1 LAVS[^5].[^6] Esso si estingue allorché le condizioni non sono più adempite.
+Il diritto alle prestazioni inizia al più presto il primo giorno del mese a partire dal quale è percepita la totalità della rendita di vecchiaia, al più tardi con il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^6]. Esso si estingue allorché le condizioni non sono più adempite.
 
 ###### Art. 4[^7] Diritto ai mezzi ausiliari nel caso di una precedente consegna tramite l’AI
 
-I beneficiari di una rendita di vecchiaia domiciliati in svizzera, assegnatari di mezzi ausiliari o di sussidi per le spese ai sensi degli articoli 21 e 21<sup>bis</sup> della legge del 19 giugno 1959[^8] sull’assicurazione per l’invalidità (LAI) nel momento in cui nasce il diritto a una rendita AVS continuano ad averne diritto nella medesima misura fintanto che le condizioni determinanti sono adempite e salvo disposizioni contrarie della presente ordinanza. Per il resto, le corrispondenti disposizioni dell’assicurazione per l’invalidità sono applicabili per analogia.
+I beneficiari di una rendita di vecchiaia domiciliati in svizzera, assegnatari di mezzi ausiliari o di sussidi per le spese ai sensi degli articoli 21 e 21<sup>ter</sup>[^8] della legge del 19 giugno 1959[^9] sull’assicurazione per l’invalidità (LAI) nel momento in cui nasce il diritto a una rendita AVS continuano ad averne diritto nella medesima misura fintanto che le condizioni determinanti sono adempite e salvo disposizioni contrarie della presente ordinanza. Per il resto, le corrispondenti disposizioni dell’assicurazione per l’invalidità sono applicabili per analogia.
 
-###### Art. 5[^9] Convenzioni con i fornitori di mezzi ausiliari
+###### Art. 5[^10] Convenzioni con i fornitori di mezzi ausiliari
 
 L’Ufficio federale delle assicurazioni sociali può concludere convenzioni con gli istituti per l’aiuto alla vecchiaia o con i fornitori di mezzi ausiliari per la consegna di mezzi ausiliari.
 
-###### Art. 6[^10] Procedura
+###### Art. 6[^11] Procedura
 
-<sup>1</sup> Per la procedura, gli articoli 65 a 79<sup>bis</sup> dell’ordinanza del 17 gennaio 1961[^11] sull’assicurazione per l’invalidità (OAI) si applicano per analogia. La domanda deve essere indirizzata alla cassa di compensazione competente per il versamento della rendita di vecchiaia.
+<sup>1</sup> Per la procedura, gli articoli 65 a 79<sup>bis</sup> dell’ordinanza del 17 gennaio 1961[^12] sull’assicurazione per l’invalidità (OAI) si applicano per analogia. La domanda deve essere indirizzata alla cassa di compensazione competente per il versamento della rendita di vecchiaia.
 
-<sup>2</sup> ...[^12]
+<sup>2</sup> ...[^13]
 
-<sup>3</sup> L’ufficio AI esamina il diritto alle prestazioni. Se è applicata la procedura semplificata di cui all’articolo 51 della legge federale del 6 ottobre 2000[^13] sulla parte generale del diritto delle assicurazioni sociali, l’ufficio AI emette una comunicazione. Se deve essere emanata una decisione, è competente la cassa di compensazione del Cantone in cui ha sede l’ufficio AI.[^14]
+<sup>3</sup> L’ufficio AI esamina il diritto alle prestazioni. Se è applicata la procedura semplificata di cui all’articolo 51 della legge federale del 6 ottobre 2000[^14] sulla parte generale del diritto delle assicurazioni sociali, l’ufficio AI emette una comunicazione. Se deve essere emanata una decisione, è competente la cassa di compensazione del Cantone in cui ha sede l’ufficio AI.[^15]
 
-<sup>4</sup> ...[^15]
+<sup>4</sup> ...[^16]
 
-###### Art. 7[^16]
+###### Art. 7[^17]
 
 ###### Art. 8 Modificazione di un’altra ordinanza
 
-...[^17]
+...[^18]
 
 ###### Art. 9 Disposizioni finali
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1979.
 
-<sup>2</sup> a <sup>4</sup> ...[^18]
+<sup>2 a <sup>4</sup></sup> ...[^19]
 
-# Disposizioni finali della modifica del 25 maggio 1992[^19]
+# Disposizioni finali della modifica del 25 maggio 1992[^20]
 
-La modificazione del 25 maggio 1992 si applica a ogni ufficio AI e alle casse di compensazione a decorrere dall’entrata in vigore della legge cantonale d’introduzione (disp. trans. della modifica della LAI del 22 mar. 1991[^20], in vigore dal 1° gen. 1992).
+La modificazione del 25 maggio 1992 si applica a ogni ufficio AI e alle casse di compensazione a decorrere dall’entrata in vigore della legge cantonale d’introduzione (disp. trans. della modifica della LAI del 22 mar. 1991[^21], in vigore dal 1° gen. 1992).
 
-# Disposizione transitoria della modifica del 20 dicembre 2006[^21]
+# Disposizione transitoria della modifica del 20 dicembre 2006[^22]
 
 Per le carrozzelle prese in locazione prima del 1° gennaio 2007, l’assicurazione può continuare a rimborsare le spese di locazione alle condizioni attuali, ma solo fino al 31 dicembre 2007.
 
-# Disposizione transitoria della modifica del 25 maggio 2011[^22]
+# Disposizione transitoria della modifica del 25 maggio 2011[^23]
 
 Per le richieste di protesizzazione con apparecchi acustici inoltrate prima dell’entrata in vigore della modifica del 25 maggio 2011, quest’ultima si applica alla scadenza di un periodo di cinque anni a contare dalla consegna dell’apparecchio.
 
-# Disposizione transitoria della modifica del 14 maggio 2018[^23]
+# Disposizione transitoria della modifica del 14 maggio 2018[^24]
 
 Per le richieste di protesizzazione con apparecchi acustici inoltrate prima dell’entrata in vigore della modifica del 14 maggio 2018, quest’ultima si applica alla scadenza di un periodo di cinque anni a contare dalla consegna dell’apparecchio.
 
@@ -92,7 +92,7 @@ Allegato
 - **2** **…**
 - **4** **Calzature**
 - 4.51 *Scarpe ortopediche su misura e scarpe ortopediche fabbricate in serie inclusi i costi di produzione,*
-- allorché sono adattate individualmente a una forma o a una funzione patologica del piede, oppure sostituiscono un apparecchio ortopedico. La prestazione dell’assicurazione può essere richiesta al massimo ogni due anni, a meno che ragioni mediche giustifichino un nuovo acquisto di scarpe ortopediche su misura prima della scadenza di questo termine.
+- allorché sono adattate individualmente a una forma o a una funzione patologica del piede, oppure sostituiscono un apparecchio ortopedico. La prestazione dell’assicurazione può essere richiesta una volta per anno civile, a meno che ragioni mediche giustifichino un nuovo acquisto prima della scadenza di questo termine.
 - **5** **Mezzi ausiliari per il cranio e la faccia**
 - 5.51 …
 - 5.52 *Epitesi della faccia*
@@ -102,7 +102,7 @@ Allegato
 - 5.57 *Apparecchi acustici*
 - La condizione per il rimborso è che l’assicurato/a soffra di una grave ipoacusia e che la posa di un tale apparecchio permetta di migliorare notevolmente la sua acutezza uditiva e di facilitare considerevolmente i contatti con il suo ambiente.
 - L’assicurato/a ha diritto al rimborso forfettario di uno o due apparecchi acustici al massimo ogni cinque anni; la sostituzione dell’apparecchio prima del termine è possibile se resa necessaria da una modifica sostanziale dell’acutezza uditiva. Gli apparecchi acustici devono essere consegnati da specialisti.
-- Il forfait ammonta al 75 per cento del corrispondente forfait dell’assicurazione invalidità (AI) secondo il numero 5.07 dell’allegato dell’ordinanza del DFI del 29 novembre 1976[^24] sulla consegna di mezzi ausiliari da parte dell’assicurazione per l’invalidità (OMAI). Il diritto si limita alla protesizzazione con apparecchi acustici; non sussiste alcun diritto a ulteriori partecipazioni ai costi da parte dell’assicurazione.
+- Il forfait ammonta al 75 per cento del corrispondente forfait dell’assicurazione invalidità (AI) secondo il numero 5.07 dell’allegato dell’ordinanza del DFI del 29 novembre 1976[^25] sulla consegna di mezzi ausiliari da parte dell’assicurazione per l’invalidità (OMAI). Il diritto si limita alla protesizzazione con apparecchi acustici; non sussiste alcun diritto a ulteriori partecipazioni ai costi da parte dell’assicurazione.
 - Il forfait è versato unicamente per apparecchi acustici che rispondono ai requisiti dell’assicurazione.
 - Esso è versato dietro presentazione dell’importo totale della fattura e dei relativi documenti giustificativi.
 - 5.57.1 *Disposizioni particolari per apparecchi acustici impiantanti o ad ancoraggio osseo e per impianti dell’orecchio medio*
@@ -123,23 +123,24 @@ Allegato
 [^2]: RS 831.10
 [^3]: Nuovo testo giusta il n. I dell’O del DFI del 9 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2402).
 [^4]: Introdotto dal n. I dell’O del DFI del 9 ott, 1992, in vigore dal 1° gen. 1993 (RU 1992 2402).
-[^5]: RS 831.10
-[^6]: Nuovo testo del per. giusta il n. I dell’O del DFI dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3718).
+[^5]: Nuovo testo giusta il n. I dell’O del DFI del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 507).
+[^6]: RS 831.10
 [^7]: Nuovo testo giusta il n. I dell’O del DFI del 21 set. 1982, in vigore dal 1° gen. 1983 (RU 1981 1930).
-[^8]: RS 831.20
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5765).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 13 nov. 1985, in vigore dal 1° gen. 1986 (RU 1985 2007).
-[^11]: RS 831.201
-[^12]: Abrogato dal n. I dell’O del DFI del 20 dic. 2006, con effetto dal 1° gen. 2007 (RU 2006 5765).
-[^13]: RS 830.1
-[^14]: Nuovo testo giusta il n. I dell’O del DFI dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3718).
-[^15]: Abrogato dal n. I dell’O del DFI del 25 mag. 1992, con effetto dal 1° lug. 1992 (RU 1992 1249).
-[^16]: Abrogato dal n. I dell’O del DFI del 13 nov. 1985, con effetto dal 1° gen. 1986 (RU 1985 2007).
-[^17]: La mod. può essere consultata alla RU 1978 1387.
-[^18]: Abrogati dal n. I dell’O del DFI del 25 mag. 1992, con effetto dal 1° lug. 1992 (RU 1992 1249).
-[^19]: RU 1992 1249
-[^20]: RS 831.20 in fine.
-[^21]: RU 2006 5765
-[^22]: RU 2011 2657
-[^23]: RU 2018 2245
-[^24]: RS 831.232.51
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2012.
+[^9]: RS 831.20
+[^10]: Nuovo testo giusta il n. I dell’O del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5765).
+[^11]: Nuovo testo giusta il n. I dell’O del DFI del 13 nov. 1985, in vigore dal 1° gen. 1986 (RU 1985 2007).
+[^12]: RS 831.201
+[^13]: Abrogato dal n. I dell’O del DFI del 20 dic. 2006, con effetto dal 1° gen. 2007 (RU 2006 5765).
+[^14]: RS 830.1
+[^15]: Nuovo testo giusta il n. I dell’O del DFI dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3718).
+[^16]: Abrogato dal n. I dell’O del DFI del 25 mag. 1992, con effetto dal 1° lug. 1992 (RU 1992 1249).
+[^17]: Abrogato dal n. I dell’O del DFI del 13 nov. 1985, con effetto dal 1° gen. 1986 (RU 1985 2007).
+[^18]: La mod. può essere consultata alla RU 1978 1387.
+[^19]: Abrogati dal n. I dell’O del DFI del 25 mag. 1992, con effetto dal 1° lug. 1992 (RU 1992 1249).
+[^20]: RU 1992 1249
+[^21]: RS 831.20 in fine.
+[^22]: RU 2006 5765
+[^23]: RU 2011 2657
+[^24]: RU 2018 2245
+[^25]: RS 831.232.51
