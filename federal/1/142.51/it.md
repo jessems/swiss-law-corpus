@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/301"
 title: "Legge federale del 20 giugno 2003 sul sistema d'informazione per il settore degli stranieri e dell'asilo (LSISA)"
 short: "LSISA"
 lang: "it"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20231015/it/xml/fedlex-data-admin-ch-eli-cc-2006-301-20231015-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-301-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sul sistema d’informazione per il settore degli stranieri <
 
 (LSISA)
 
-del 20 giugno 2003 (Stato 15 ottobre 2023)
+del 20 giugno 2003 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -185,8 +185,8 @@ La SEM può permettere alle seguenti autorità o servizi di accedere con procedu
 
 - a.[^61] autorità cantonali e comunali competenti in materia di stranieri, autorità cantonali e comunali di polizia, autorità cantonali di aiuto sociale e autorità cantonali preposte al mercato del lavoro e alle questioni in materia di cittadinanza, per l’adempimento dei loro compiti in materia di stranieri, nonché autorità cantonali e comunali di polizia, per l’identificazione di persone;
 - a<sup>bis</sup>.[^62] autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale (CP)[^63] o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^64] (CPM);
-- b.[^65] autorità incaricate dai Cantoni di controllare l’adempimento dell’obbligo di annunciare i posti vacanti di cui all’articolo 21*a* capoversi 3 e 4 LStrI[^66];
-- c.[^67]
+- b.[^65] ...
+- c.[^66]
   autorità federali competenti in materia di sicurezza interna, esclusivamente per l’identificazione delle persone nell’ambito di:
   - 1. scambi di informazioni di polizia,
   - 2. inchieste di polizia di sicurezza e di polizia giudiziaria,
@@ -199,59 +199,59 @@ La SEM può permettere alle seguenti autorità o servizi di accedere con procedu
   - 6<sup>bis</sup>. lotta all’uso abusivo di precursori di sostanze esplodenti,
   - 7. controllo di documenti d’identità,
   - 8. ricerche di persone scomparse,
-  - 9. controllo delle registrazioni nel sistema di ricerca informatizzato di polizia di cui all’articolo 15 della legge federale del 13 giugno 2008[^68] sui sistemi d’informazione di polizia della Confederazione (LSIP);
+  - 9. controllo delle registrazioni nel sistema di ricerca informatizzato di polizia di cui all’articolo 15 della legge federale del 13 giugno 2008[^67] sui sistemi d’informazione di polizia della Confederazione (LSIP);
 - d. autorità di ricorso della Confederazione, per l’istruzione dei ricorsi interposti presso di esse;
 - e. posti di frontiera delle autorità cantonali di polizia e Corpo delle guardie di confine, per i controlli d’identità e il rilascio di visti eccezionali;
 - f. rappresentanze svizzere all’estero e missioni svizzere, per l’esame delle richieste di visto e per l’adempimento dei loro compiti nell’ambito dell’applicazione della legislazione concernente la cittadinanza svizzera;
 - g. Segretariato di Stato e Direzione politica del Dipartimento federale degli affari esteri, per l’esame e la decisione relativi alle richieste di visto nella sfera di competenza del Dipartimento federale degli affari esteri;
 - h. Centrale di compensazione, per l’esame delle domande di prestazioni nonché per l’assegnazione e la verifica del numero AVS;
 - i. autorità fiscali cantonali, per l’adempimento dei loro compiti in materia di riscossione dell’imposta alla fonte;
-- j.[^69] uffici dello stato civile e relative autorità di vigilanza: per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica nonché per evitare l’elusione del diritto in materia di stranieri giusta gli articoli 97*a* capoverso 1 del Codice civile<sup>[^70]</sup> e 6 capoverso 2 della legge del 18 giugno 2004<sup>[^71]</sup> sull’unione domestica registrata;
-- k.[^72] Servizio di protezione dei testimoni della Confederazione conformemente alla legge federale del 23 dicembre 2011[^73] sulla protezione extraprocessuale dei testimoni, per adempiere i suoi compiti;
-- l.[^74]
+- j.[^68] uffici dello stato civile e relative autorità di vigilanza: per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica nonché per evitare l’elusione del diritto in materia di stranieri giusta gli articoli 97*a* capoverso 1 del Codice civile<sup>[^69]</sup> e 6 capoverso 2 della legge del 18 giugno 2004<sup>[^70]</sup> sull’unione domestica registrata;
+- k.[^71] Servizio di protezione dei testimoni della Confederazione conformemente alla legge federale del 23 dicembre 2011[^72] sulla protezione extraprocessuale dei testimoni, per adempiere i suoi compiti;
+- l.[^73]
   Servizio delle attività informative della Confederazione:
-  - 1. per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^75] sulle attività informative (LAIn),
-  - 2. per l’adempimento dei suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi dell’articolo 14 lettera d LCit[^76], nonché della LStrI[^77] e della LAsi[^78],
+  - 1. per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^74] sulle attività informative (LAIn),
+  - 2. per l’adempimento dei suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi dell’articolo 14 lettera d LCit[^75], nonché della LStrI[^76] e della LAsi[^77],
   - 3. per l’esame di misure di respingimento e di allontanamento ai sensi della LStrI;
-- m.[^79] servizio incaricato dell’allestimento dei documenti di viaggio;
-- n.[^80] autorità o servizi designati dai Cantoni, per la ricezione delle domande di rilascio di documenti di viaggio;
-- o.[^81] autorità o servizi designati dai Cantoni, per la registrazione dell’immagine del viso e delle impronte digitali in relazione al rilascio di documenti di viaggio;
-- p[^82]. Ufficio federale di polizia, per l’esame di misure di respingimento e di allontanamento ai sensi della LStrI.
+- m.[^78] servizio incaricato dell’allestimento dei documenti di viaggio;
+- n.[^79] autorità o servizi designati dai Cantoni, per la ricezione delle domande di rilascio di documenti di viaggio;
+- o.[^80] autorità o servizi designati dai Cantoni, per la registrazione dell’immagine del viso e delle impronte digitali in relazione al rilascio di documenti di viaggio;
+- p[^81]. Ufficio federale di polizia, per l’esame di misure di respingimento e di allontanamento ai sensi della LStrI.
 
 <sup>2</sup>
 
-La SEM può permettere alle seguenti autorità o servizi di accedere con procedura di richiamo ai dati del settore dell’asilo che ha trattato o ha fatto trattare nel sistema d’informazione:[^83]
+La SEM può permettere alle seguenti autorità o servizi di accedere con procedura di richiamo ai dati del settore dell’asilo che ha trattato o ha fatto trattare nel sistema d’informazione:[^82]
 
-- a.[^84] autorità cantonali e comunali competenti in materia di stranieri, autorità cantonali e comunali di polizia, autorità cantonali di aiuto sociale e autorità cantonali preposte al mercato del lavoro, per l’adempimento dei loro compiti in materia di asilo, nonché autorità cantonali e comunali di polizia, per l’identificazione di persone;
-- b.[^85] autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM;
-- c.[^86]
-  autorità federali competenti in materia di sicurezza interna:[^87]
-  - 1.[^88] esclusivamente per l’identificazione delle persone nell’ambito di scambi di informazioni di polizia, inchieste di polizia di sicurezza e di polizia giudiziaria, procedure d’estradizione, assistenza giudiziaria e amministrativa, perseguimento ed esecuzione penali in via sostitutiva, lotta al riciclaggio di denaro, al traffico di stupefacenti e alla criminalità organizzata, lotta all’uso abusivo di precursori di sostanze esplodenti, controllo di documenti d’identità, ricerche di persone scomparse, controllo delle registrazioni nel sistema di ricerca informatizzato di polizia di cui all’articolo 15 LSIP e valutazione dell’indegnità ai sensi dell’articolo 53 LAsi,
+- a.[^83] autorità cantonali e comunali competenti in materia di stranieri, autorità cantonali e comunali di polizia, autorità cantonali di aiuto sociale e autorità cantonali preposte al mercato del lavoro, per l’adempimento dei loro compiti in materia di asilo, nonché autorità cantonali e comunali di polizia, per l’identificazione di persone;
+- b.[^84] autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM;
+- c.[^85]
+  autorità federali competenti in materia di sicurezza interna:[^86]
+  - 1.[^87] esclusivamente per l’identificazione delle persone nell’ambito di scambi di informazioni di polizia, inchieste di polizia di sicurezza e di polizia giudiziaria, procedure d’estradizione, assistenza giudiziaria e amministrativa, perseguimento ed esecuzione penali in via sostitutiva, lotta al riciclaggio di denaro, al traffico di stupefacenti e alla criminalità organizzata, lotta all’uso abusivo di precursori di sostanze esplodenti, controllo di documenti d’identità, ricerche di persone scomparse, controllo delle registrazioni nel sistema di ricerca informatizzato di polizia di cui all’articolo 15 LSIP e valutazione dell’indegnità ai sensi dell’articolo 53 LAsi,
   - 2. per l’adempimento dei compiti di cui all’articolo 99 LAsi;
 - d. autorità di ricorso della Confederazione, per l’istruzione dei ricorsi giusta la LAsi;
 - e. posti di frontiera delle autorità cantonali di polizia e Corpo delle guardie di confine, per i controlli d’identità e il rilascio di visti eccezionali;
 - f. Controllo federale delle finanze, per la vigilanza finanziaria;
 - g. Centrale di compensazione, per l’esame delle domande di prestazioni nonché per l’assegnazione e la verifica del numero AVS;
 - h. autorità fiscali cantonali, per i loro compiti in materia di riscossione dell’imposta alla fonte;
-- i.[^89] uffici dello stato civile e relative autorità di vigilanza: per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica nonché per evitare l’elusione del diritto in materia di stranieri giusta gli articoli 97*a* capoverso 1 del Codice civile e 6 capoverso 2 della legge del 18 giugno 2004 sull’unione domestica registrata;
-- j.[^90] Servizio di protezione dei testimoni della Confederazione conformemente alla legge federale del 23 dicembre 2011 sulla protezione extraprocessuale dei testimoni, per adempiere i suoi compiti;
-- k.[^91] autorità competenti in materia di visti, per verificare se un richiedente il visto è o è stato oggetto di una procedura d’asilo;
-- l.[^92] Servizio delle attività informative della Confederazione, esclusivamente per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a LAIn, nonché per adempiere i suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi dell’articolo 14 lettera d LCit, nonché della LStrI e della LAsi;
-- m.[^93] servizio incaricato dell’allestimento dei documenti di viaggio;
-- n.[^94] autorità o servizi designati dai Cantoni, per la ricezione delle domande di rilascio di documenti di viaggio;
-- o.[^95] autorità o servizi designati dai Cantoni, per la registrazione dell’immagine del viso e delle impronte digitali in relazione al rilascio di documenti di viaggio.
+- i.[^88] uffici dello stato civile e relative autorità di vigilanza: per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica nonché per evitare l’elusione del diritto in materia di stranieri giusta gli articoli 97*a* capoverso 1 del Codice civile e 6 capoverso 2 della legge del 18 giugno 2004 sull’unione domestica registrata;
+- j.[^89] Servizio di protezione dei testimoni della Confederazione conformemente alla legge federale del 23 dicembre 2011 sulla protezione extraprocessuale dei testimoni, per adempiere i suoi compiti;
+- k.[^90] autorità competenti in materia di visti, per verificare se un richiedente il visto è o è stato oggetto di una procedura d’asilo;
+- l.[^91] Servizio delle attività informative della Confederazione, esclusivamente per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a LAIn, nonché per adempiere i suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi dell’articolo 14 lettera d LCit, nonché della LStrI e della LAsi;
+- m.[^92] servizio incaricato dell’allestimento dei documenti di viaggio;
+- n.[^93] autorità o servizi designati dai Cantoni, per la ricezione delle domande di rilascio di documenti di viaggio;
+- o.[^94] autorità o servizi designati dai Cantoni, per la registrazione dell’immagine del viso e delle impronte digitali in relazione al rilascio di documenti di viaggio.
 
 ###### Art. 10 Concessione dell’accesso
 
-<sup>1</sup> La decisione relativa alla concessione dell’accesso al sistema d’informazione alle autorità di cui all’articolo 9 spetta alla SEM.[^96] L’accesso delle autorità di cui all’articolo 9 capoverso 1 lettera b non necessita di tale decisione.[^97]
+<sup>1</sup> La decisione relativa alla concessione dell’accesso al sistema d’informazione alle autorità di cui all’articolo 9 spetta alla SEM.[^95] ...[^96]
 
 <sup>2</sup> I collaboratori delle autorità che hanno diritto d’accesso al sistema d’informazione possono accedere, su richiesta, esclusivamente ai dati necessari all’adempimento dei loro compiti giusta l’articolo 9.
 
 ###### Art. 11 Concessione dell’accesso a terzi incaricati
 
-<sup>1</sup> Se la SEM o le autorità partecipanti al sistema d’informazione menzionate nell’articolo 7 capoverso 1 affidano a un terzo, in virtù di un’autorizzazione legale, l’adempimento di compiti giusta la LStrI[^98], la LAsi[^99] o la LCit[^100], l’ufficio federale competente ai sensi dell’articolo 3 capoversi 2 o 3 può concedere a questo terzo di accedere, mediante procedura di richiamo, ai dati personali trattati nel sistema d’informazione necessari all’adempimento dei suoi compiti legali.[^101]
+<sup>1</sup> Se la SEM o le autorità partecipanti al sistema d’informazione menzionate nell’articolo 7 capoverso 1 affidano a un terzo, in virtù di un’autorizzazione legale, l’adempimento di compiti giusta la LStrI[^97], la LAsi[^98] o la LCit[^99], l’ufficio federale competente ai sensi dell’articolo 3 capoversi 2 o 3 può concedere a questo terzo di accedere, mediante procedura di richiamo, ai dati personali trattati nel sistema d’informazione necessari all’adempimento dei suoi compiti legali.[^100]
 
-<sup>2</sup> La SEM si assicura che i terzi incaricati rispettino le prescrizioni applicabili in materia di protezione dei dati e di sicurezza informatica.[^102]
+<sup>2</sup> La SEM si assicura che i terzi incaricati rispettino le prescrizioni applicabili in materia di protezione dei dati e di sicurezza informatica.[^101]
 
 <sup>3</sup> Il Consiglio federale disciplina i particolari.
 
@@ -259,42 +259,42 @@ La SEM può permettere alle seguenti autorità o servizi di accedere con procedu
 
 ###### Art. 12 Ripresa da parte dei Cantoni
 
-<sup>1</sup> Il Dipartimento federale di giustizia e polizia può autorizzare le autorità cantonali, per fini di razionalizzazione, a riprendere nei loro sistemi d’informazione i dati di persone per le quali sono competenti giusta la LStrI[^103], la LAsi[^104] o la LCit[^105].[^106]
+<sup>1</sup> Il Dipartimento federale di giustizia e polizia può autorizzare le autorità cantonali, per fini di razionalizzazione, a riprendere nei loro sistemi d’informazione i dati di persone per le quali sono competenti giusta la LStrI[^102], la LAsi[^103] o la LCit[^104].[^105]
 
-<sup>2</sup> La richiesta va indirizzata alla SEM.[^107]
+<sup>2</sup> La richiesta va indirizzata alla SEM.[^106]
 
 ###### Art. 13 Comunicazione di serie di dati o elenchi elettronici
 
 <sup>1</sup>
 
-La SEM può comunicare alle seguenti autorità od organizzazioni, per l’adempimento dei loro compiti legali, sotto forma di serie di dati o elenchi elettronici, i dati personali del settore degli stranieri che ha trattato o ha fatto trattare nel sistema d’informazione:[^108]
+La SEM può comunicare alle seguenti autorità od organizzazioni, per l’adempimento dei loro compiti legali, sotto forma di serie di dati o elenchi elettronici, i dati personali del settore degli stranieri che ha trattato o ha fatto trattare nel sistema d’informazione:[^107]
 
 - a. autorità di cui all’articolo 9 capoverso 1;
-- b. autorità federale cui compete l’allestimento della statistica giusta la legge federale del 9 ottobre 1992[^109] sulla statistica federale;
+- b. autorità federale cui compete l’allestimento della statistica giusta la legge federale del 9 ottobre 1992[^108] sulla statistica federale;
 - c. terzi incaricati giusta l’articolo 11.
 
 <sup>2</sup>
 
-La SEM può comunicare alle seguenti autorità od organizzazioni, per l’adempimento dei loro compiti legali, sotto forma di serie di dati o elenchi elettronici, i dati personali del settore dell’asilo che ha trattato o ha fatto trattare nel sistema d’informazione:[^110]
+La SEM può comunicare alle seguenti autorità od organizzazioni, per l’adempimento dei loro compiti legali, sotto forma di serie di dati o elenchi elettronici, i dati personali del settore dell’asilo che ha trattato o ha fatto trattare nel sistema d’informazione:[^109]
 
 - a. autorità di cui all’articolo 9 capoverso 2;
 - b. autorità federale cui compete l’allestimento della statistica giusta la legge federale del 9 ottobre 1992 sulla statistica federale;
 - c. terzi incaricati giusta l’articolo 11;
-- d. Organizzazione svizzera d’aiuto ai rifugiati, per il coordinamento dei compiti che la LAsi[^111] affida alle istituzioni di soccorso autorizzate;
+- d. Organizzazione svizzera d’aiuto ai rifugiati, per il coordinamento dei compiti che la LAsi[^110] affida alle istituzioni di soccorso autorizzate;
 - e. terzi incaricati della gestione dei conti di garanzia in virtù della LAsi, per l’adempimento dei loro compiti;
 - f. Cassa di compensazione svizzera e casse di compensazione cantonali, per l’adempimento dei loro compiti in materia di finanziamento dei contributi minimi dell’AVS per i richiedenti l’asilo senza attività lucrativa.
 
-###### Art. 14[^112] Comunicazione nel caso specifico
+###### Art. 14[^111] Comunicazione nel caso specifico
 
 Nel caso specifico, la SEM può, su richiesta scritta e motivata, comunicare ad altre autorità i dati personali del sistema d’informazione di cui esse necessitano per l’adempimento dei loro compiti legali.
 
-###### Art. 15[^113] Comunicazione all’estero
+###### Art. 15[^112] Comunicazione all’estero
 
-La comunicazione di dati personali all’estero è retta dagli articoli 16 e 17 LPD[^114], 105–107, 111*a*–111*d* e 111*i* LStrI[^115] nonché 97, 98, 102*a*<sup>bis</sup>, 102*b* e 102*c* LAsi[^116].
+La comunicazione di dati personali all’estero è retta dagli articoli 16 e 17 LPD[^113], 105–107, 111*a*–111*d* e 111*i* LStrI[^114] nonché 97, 98, 102*a*<sup>bis</sup>, 102*b* e 102*c* LAsi[^115].
 
 # Sezione 5: Disposizioni esecutive
 
-###### Art. 16[^117] Obbligo di vigilanza delle autorità cantonali della protezione dei dati
+###### Art. 16[^116] Obbligo di vigilanza delle autorità cantonali della protezione dei dati
 
 Le autorità cantonali della protezione dei dati vigilano sul rispetto della protezione dei dati nella loro sfera di competenza.
 
@@ -311,13 +311,13 @@ Il Consiglio federale emana le disposizioni esecutive. Disciplina segnatamente:
 
 ###### Art. 18 Modifica del diritto vigente
 
-...[^118]
+...[^117]
 
-###### Art. 18a[^119] Disposizioni transitorie della modifica dell’11 dicembre 2009
+###### Art. 18a[^118] Disposizioni transitorie della modifica dell’11 dicembre 2009
 
 Fino alla loro abrogazione al momento dell’introduzione del sistema nazionale visti, gli articoli 4 capoverso 1 lettera c e 8*a* hanno il tenore seguente:
 
-...[^120]
+...[^119]
 
 ###### Art. 19 Referendum ed entrata in vigore
 
@@ -325,7 +325,7 @@ Fino alla loro abrogazione al momento dell’introduzione del sistema nazionale 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 29 maggio 2006[^121]
+Data dell’entrata in vigore: 29 maggio 2006[^120]
 
 Allegato
 
@@ -335,20 +335,20 @@ Allegato
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. Accordo del 26 ottobre 2004[^122] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
-- b. Accordo del 26 ottobre 2004[^123] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Accordo del 17 dicembre 2004[^124] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. Accordo del 28 aprile 2005[^125] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. Protocollo del 28 febbraio 2008[^126] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004[^121] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. Accordo del 26 ottobre 2004[^122] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Accordo del 17 dicembre 2004[^123] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. Accordo del 28 aprile 2005[^124] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. Protocollo del 28 febbraio 2008[^125] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 # 2. Accordi di associazione alla normativa di Dublino
 
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-- a. Accordo del 26 ottobre 2004[^127] tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^128] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^129] tra tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^130] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^126] tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in uno degli Stati membri o in Svizzera (AAD);
+- b. Accordo del 17 dicembre 2004[^127] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^128] tra tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^129] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
 
 [^1]: RS 101
 [^2]: FF 2002 4181
@@ -415,68 +415,67 @@ Gli accordi di associazione alla normativa di Dublino comprendono:
 [^63]: RS 311.0
 [^64]: RS 321.0
 [^65]: Nuovo testo giusta l’art. 4 n. 1 della LF del 27 set. 2019 sulla partecipazione ai costi dei Cantoni per i controlli concernenti l’obbligo di annunciare i posti vacanti, in vigore dal 1° gen. 2020 al 31 dic. 2023 (RU 2020 811; FF 2019 2341).
-[^66]: RS 142.20
-[^67]: Nuovo testo giusta l’all. n. 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2023 (RU 2021 565; 2022 352; FF 2019 3935).
-[^68]: RS 361
-[^69]: Introdotta dal n. II 1 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
-[^70]: RS 210
-[^71]: RS 211.231
-[^72]: Introdotta dall’all. n. 2 della LF del 23 dic. 2011 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6715; FF 2011 1).
-[^73]: RS 312.2
-[^74]: Introdotta dall’all. n. 2 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione (RU 2015 3023; FF 2013 2195). Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^75]: RS 121
-[^76]: RS 141.0
-[^77]: RS 142.20
-[^78]: RS 142.31
+[^66]: Nuovo testo giusta l’all. n. 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2023 (RU 2021 565; 2022 352; FF 2019 3935).
+[^67]: RS 361
+[^68]: Introdotta dal n. II 1 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+[^69]: RS 210
+[^70]: RS 211.231
+[^71]: Introdotta dall’all. n. 2 della LF del 23 dic. 2011 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6715; FF 2011 1).
+[^72]: RS 312.2
+[^73]: Introdotta dall’all. n. 2 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione (RU 2015 3023; FF 2013 2195). Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^74]: RS 121
+[^75]: RS 141.0
+[^76]: RS 142.20
+[^77]: RS 142.31
+[^78]: Introdotta dall’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
 [^79]: Introdotta dall’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
 [^80]: Introdotta dall’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
-[^81]: Introdotta dall’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
-[^82]: Introdotta dal n. I 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^83]: Nuovo testo giusta l’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^84]: Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 che adegua disposizioni concernenti la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011 (RU 2011 95; FF 2010 51).
-[^85]: Nuovo testo giusta l’all. 1 n. 3 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2023 16; FF 2020 3117).
-[^86]: Nuovo testo giusta l’all. n. II 2 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^87]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^88]: Nuovo testo giusta l’all. n. 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2023 (RU 2021 565; 2022 352; FF 2019 3935).
-[^89]: Introdotta dal n. II 1 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
-[^90]: Introdotta dall’all. n. 2 della LF del 23 dic. 2011 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6715; FF 2011 1).
-[^91]: Introdotta dall’all. n. 2 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^92]: Introdotta dall’all. n. II 2 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^81]: Introdotta dal n. I 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^82]: Nuovo testo giusta l’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^83]: Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 che adegua disposizioni concernenti la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011 (RU 2011 95; FF 2010 51).
+[^84]: Nuovo testo giusta l’all. 1 n. 3 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2023 16; FF 2020 3117).
+[^85]: Nuovo testo giusta l’all. n. II 2 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^86]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^87]: Nuovo testo giusta l’all. n. 4 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° gen. 2023 (RU 2021 565; 2022 352; FF 2019 3935).
+[^88]: Introdotta dal n. II 1 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+[^89]: Introdotta dall’all. n. 2 della LF del 23 dic. 2011 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6715; FF 2011 1).
+[^90]: Introdotta dall’all. n. 2 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^91]: Introdotta dall’all. n. II 2 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^92]: Introdotta dall’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
 [^93]: Introdotta dall’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
 [^94]: Introdotta dall’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
-[^95]: Introdotta dall’all. n. 2 della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
-[^96]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
-[^97]: Secondo per. introdotto dall’art. 4 n. 1 della LF del 27 set. 2019 sulla partecipazione ai costi dei Cantoni per i controlli concernenti l’obbligo di annunciare i posti vacanti, in vigore dal 1° gen. 2020 al 31 dic. 2023 (RU 2020 811; FF 2019 2341).
-[^98]: RS 142.20
-[^99]: RS 142.31
-[^100]: RS 141.0
-[^101]: Nuovo testo giusta l’all. n. II 2 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-[^102]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
-[^103]: RS 142.20
-[^104]: RS 142.31
-[^105]: RS 141.0
-[^106]: Nuovo testo giusta l’all. n. II 2 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+[^95]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
+[^96]: Secondo per. introdotto dall’art. 4 n. 1 della LF del 27 set. 2019 sulla partecipazione ai costi dei Cantoni per i controlli concernenti l’obbligo di annunciare i posti vacanti, in vigore dal 1° gen. 2020 al 31 dic. 2023 (RU 2020 811; FF 2019 2341).
+[^97]: RS 142.20
+[^98]: RS 142.31
+[^99]: RS 141.0
+[^100]: Nuovo testo giusta l’all. n. II 2 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+[^101]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
+[^102]: RS 142.20
+[^103]: RS 142.31
+[^104]: RS 141.0
+[^105]: Nuovo testo giusta l’all. n. II 2 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+[^106]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
 [^107]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
-[^108]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
-[^109]: RS 431.01
-[^110]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
-[^111]: RS 142.31
-[^112]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
-[^113]: Nuovo testo giusta l’all. 1 n. II 6 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^114]: RS 235.1
-[^115]: RS 142.20; cfr. anche art. 127 LStrI
-[^116]: RS 142.31
-[^117]: Nuovo testo giusta l’all. 1 n. II 6 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^118]: Le mod. possono essere consultate alla RU 2006 1931.
-[^119]: Introdotto dall’art. 2 n. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
-[^120]: Le mod. possono essere consultate alla RU 2010 2063.
-[^121]: DCF del 12 apr. 2006.
-[^122]: RS 0.362.31
-[^123]: RS 0.362.1
-[^124]: RS 0.362.32
-[^125]: RS 0.362.33
-[^126]: RS 0.362.311
-[^127]: RS 0.142.392.68
-[^128]: RS 0.360.598.1
-[^129]: RS 0.142.393.141
-[^130]: RS 0.142.395.141
+[^108]: RS 431.01
+[^109]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
+[^110]: RS 142.31
+[^111]: Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
+[^112]: Nuovo testo giusta l’all. 1 n. II 6 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^113]: RS 235.1
+[^114]: RS 142.20; cfr. anche art. 127 LStrI
+[^115]: RS 142.31
+[^116]: Nuovo testo giusta l’all. 1 n. II 6 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^117]: Le mod. possono essere consultate alla RU 2006 1931.
+[^118]: Introdotto dall’art. 2 n. 2 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
+[^119]: Le mod. possono essere consultate alla RU 2010 2063.
+[^120]: DCF del 12 apr. 2006.
+[^121]: RS 0.362.31
+[^122]: RS 0.362.1
+[^123]: RS 0.362.32
+[^124]: RS 0.362.33
+[^125]: RS 0.362.311
+[^126]: RS 0.142.392.68
+[^127]: RS 0.360.598.1
+[^128]: RS 0.142.393.141
+[^129]: RS 0.142.395.141
