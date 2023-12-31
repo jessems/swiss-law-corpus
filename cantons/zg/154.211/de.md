@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.211"
 title: "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2022-07-02"
-source: "https://www.lexfind.ch/tolv/219534/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/243049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19814"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Kanton Zug
 154.211
 
 Vollziehungsverordnung zum Gesetz über das
-Arbeitsverhältnis des Staatspersonals
-(Personalverordnung)
-Vom 12. Dezember 1994 (Stand 2. Juli 2022)
+Arbeitsverhältnis des Staatspersonals *
+(Personalverordnung, PVO)
+Vom 12. Dezember 1994 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 73 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September 19941),
@@ -54,7 +54,7 @@ GS 24, 591
 
 Auf die Mitarbeiterinnen und Mitarbeiter gemäss Abs. 1 Bst. c bis e sind
 die personalrechtlichen Bestimmungen nur insoweit anwendbar, als es mit
-den entsprechenden spezialgesetzlichen Regelungen1) vereinbar ist. *
+den entsprechenden spezialgesetzlichen Regelungen2) vereinbar ist. *
 3
 Beim Aushilfspersonal handelt es sich um Personen, die stellvertretend die
 Arbeit vorübergehend ausfallender Mitarbeiterinnen und Mitarbeiter übernehmen (z. B. bei Krankheit, Militärdienst, Beurlaubung). *
@@ -65,7 +65,7 @@ Zivilrechtliches Arbeitsverhältnis
 1
 Lernende sind Personen, die befristet zum Zwecke ihrer Ausbildung beim
 Kanton in einem zivilrechtlichen Arbeitsverhältnis gemäss Art. 344 ff. OR
-2)
+3)
 tätig sind. *
 2
 …*
@@ -82,13 +82,13 @@ Der Regierungsrat, das Obergericht und das Verwaltungsgericht können
 ihre gesetzlichen Zuständigkeiten an Direktionen sowie an die Ämter und
 Abteilungen gemäss Gesetz über die Organisation der Staatsverwaltung delegieren. Eine weitergehende Delegation ist nur mit dem Einverständnis des
 Regierungsrates, im Bereich der Justizverwaltung mit dem Einverständnis
-des Obergerichts bzw. des Verwaltungsgerichts zulässig.3) 4) *
+des Obergerichts bzw. des Verwaltungsgerichts zulässig.4) 5) *
 
-1)
 2)
 3)
-
 4)
+
+5)
 
 2
 
@@ -110,7 +110,7 @@ und Amtsleiter ist die zuständige Direktionsvorsteherin bzw. der zuständige
 Direktionsvorsteher verantwortlich. Die Verantwortlichen können die damit zusammenhängenden Aufgaben delegieren. *
 4
 Die zuständigen Stellen führen die Personaldossiers nach den Vorgaben
-und Grundsätzen der Verordnung über die Aktenführung4). Die Dossiers
+und Grundsätzen der Verordnung über die Aktenführung6). Die Dossiers
 werden entweder unter Verwendung des hierfür vom Personalamt zur Verfügung gestellten Systems vollständig elektronisch oder vollständig physisch geführt. *
 5
 Das Personalamt führt eine Datensammlung mit Kopien der ihm zugestellten gehaltsrelevanten Personalakten. *
@@ -122,11 +122,11 @@ des Personalrechts nötig sind. *
 2
 Die Direktionen, die Staatskanzlei und die Ämter treffen die personalrelevanten Entscheide nach Rücksprache mit dem Personalamt. Es sind dies
 insbesondere *
-a) * Festlegung der Anstellungsbedingungen und Besoldungseinreihungen;
-b) * Beförderungen;
+a) * Festlegung der Anstellungsbedingungen und Lohneinreihungen;
+b) * individuelle Lohnerhöhungen und Einmalzulagen;
 c) * personalrechtliche Massnahmen;
 d) * Modalitäten einer einvernehmlichen Auflösung;
-e) * Abschluss einer Weiterbildungsvereinbarung.
+e) * Abschluss einer Bildungsvereinbarung.
 2a
 Von der Pflicht zur Rücksprache ausgenommen sind personalrelevante
 Entscheide im Bereich der Justizverwaltung, der Datenschutzstelle sowie
@@ -139,7 +139,7 @@ grundsätzlicher personalrechtlicher Bedeutung. *
 Das Personalamt führt ein Personalhandbuch sowie eine Sammlung der
 wichtigsten personalrechtlichen Entscheide und berichtet der Finanzdirektion zuhanden des Regierungsrats regelmässig über die Einhaltung und die
 einheitliche Anwendung der personalrechtlichen Bestimmungen. *
-4)
+6)
 
 BGS 152.42
 
@@ -167,8 +167,7 @@ d) plant und entwickelt in Zusammenarbeit mit weiteren Stellen organisatorische,
 e) begutachtet Fragen aus den einzelnen Arbeitsverhältnissen und nimmt
 mittels Mitberichten in personalrechtlichen Rechtsmittelverfahren
 Stellung;
-f)
-plant und organisiert die zentrale Weiterbildung, führt Schulungsmassnahmen durch oder gibt sie Dritten in Auftrag;
+f) * plant und organisiert die zentrale Fort- und Weiterbildung, führt Schulungsmassnahmen durch oder gibt sie Dritten in Auftrag;
 g) koordiniert und überwacht die Ausbildung von kaufmännischen Lernenden, unterstützt die Berufsbildenden in allen anderen Lehrberufen
 sowie bei Praktika und berät die Direktionen bei der Schaffung neuer
 Lehrstellen und Praktikumsplätze;
@@ -288,10 +287,11 @@ teilweisem Aufschub des Bezugs der Altersleistungen, möglich.
 Die Mitarbeiterin oder der Mitarbeiter hat der vorgesetzten Stelle mindestens sechs Monate vor Erreichen der Altersgrenze mitzuteilen, dass und unter welchen Bedingungen sie bzw. er gewillt ist, die Pensionierung aufzuschieben.
 3
 Die Weiterbeschäftigung nach Erreichen der Altersgrenze erfolgt im Rahmen eines befristeten Arbeitsverhältnisses und nach den hierfür geltenden
-Bestimmungen. Im Hinblick auf die Ausrichtung der Treue- und Erfahrungszulage und des Dienstaltersgeschenks, sind zur Berechnung der
-massgebenden Dienstjahre die Dienstzeiten vor und nach Erreichen der Altersgrenze zusammenzuzählen. Bei einer Wiederaufnahme der Tätigkeit im
-Rahmen eines Arbeitsverhältnisses als Aushilfe oder Hilfskraft nach ordentlicher Pensionierung wird weder die Treue- und Erfahrungszulage noch ein
-allfälliges Dienstaltersgeschenk ausgerichtet.
+Bestimmungen. Im Hinblick auf die Ausrichtung des Dienstaltersgeschenks,
+sind zur Berechnung der massgebenden Dienstjahre die Dienstzeiten vor
+und nach Erreichen der Altersgrenze zusammenzuzählen. Aus der Wiederaufnahme der Tätigkeit im Rahmen eines Arbeitsverhältnisses als Aushilfe
+oder Hilfskraft nach ordentlicher Pensionierung ergibt sich kein Anspruch
+auf ein weiteres Dienstaltersgeschenk. *
 
 7
 
@@ -306,35 +306,38 @@ Bestehen Zweifel, ob an einer Tatsache ein öffentliches oder ein schützenswert
 Ausstandspflicht
 1
 Bezüglich der Ausstandsgründe gelten die einschlägigen Vorschriften des
-Verwaltungsrechtspflegegesetzes1) und der Geschäftsordnung des Regierungsrats2). *
+Verwaltungsrechtspflegegesetzes7) und der Geschäftsordnung des Regierungsrats8). *
 2
 Mitarbeiterinnen und Mitarbeiter, die nach diesen Vorschriften zum Ausstand verpflichtet sind, haben dies der vorgesetzten Stelle zu melden. In
 Zweifelsfällen entscheidet die zuständige Direktion.
 3
 Die Ausstandspflicht der Rechtspflegeorgane regelt die Schweizerische
-Zivilprozessordnung3), die Schweizerische Strafprozessordnung 4), das Gerichtsorganisationsgesetz5) und das Verwaltungsrechtspflegegesetz6). *
+Zivilprozessordnung9), die Schweizerische Strafprozessordnung10), das Gerichtsorganisationsgesetz11) und das Verwaltungsrechtspflegegesetz12). *
 § 13
 Stellvertretung
 1
 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, sich bei Abwesenheit nach den Weisungen der vorgesetzten Stelle gegenseitig zu vertreten.
-Daraus entsteht kein Anspruch auf Entschädigung. Vorbehalten bleiben abweichende Beschlüsse des Regierungsrats im Einzelfall bei längerfristigen
-Absenzen (z. B. langdauernde Krankheit oder Dienstleistung, Mutterschaftsurlaub). *
+Daraus entsteht kein Anspruch auf Entschädigung. Vorbehalten bleibt die
+Ausrichtung einer Funktionszulage gemäss § 6 Abs. 1 Bst. b der Verordnung über Referenzfunktionen, Einreihungsplan und Lohneinreihung
+(Lohneinreihungsverordnung; LEVO)13) *
 
-1)
-2)
-3)
-4)
-5)
-6)
-
-8
+7)
 
 BGS 162.1
 BGS 151.1
+9)
 SR 272
+10)
 SR 312.0
+11)
 BGS 161.1
+12)
 BGS 162.1
+13)
+BGS 154.234
+8)
+
+8
 
 154.211
 § 13a *
@@ -345,8 +348,7 @@ Mit Genehmigung der Leiterin bzw. des Leiters des Amts können Mitarbeiterinnen 
 Der Begriff mobil-flexible Arbeit steht für ein hybrides Arbeitsmodell mit
 orts- und zeitunabhängiger Arbeit. *
 2
-Mobil-flexible Arbeit liegt vor, wenn Mitarbeiterinnen und Mitarbeiter
-ihre Arbeitsleistung regelmässig ganz oder teilweise an einem auswärtigen,
+Mobil-flexible Arbeit liegt vor, wenn Mitarbeiterinnen und Mitarbeiter ihre Arbeitsleistung regelmässig ganz oder teilweise an einem auswärtigen,
 mit der kantonalen Informatikstruktur vernetzten Arbeitsort erbringen. *
 3
 Nicht als mobil-flexible Arbeit gilt der gelegentliche Fernzugriff auf die
@@ -392,7 +394,8 @@ zuständige Stelle.
 § 14b *
 Nebenerwerb
 1
-Als Nebenerwerb gilt eine üblicherweise besoldete Tätigkeit, die ausserhalb des bestehenden Arbeitsverhältnisses mit dem Kanton stattfindet, unabhängig von deren Umfang. Der Nebenerwerb kann wirtschaftlicher, politischer oder ideeller Natur sein.
+Als Nebenerwerb gilt eine üblicherweise gegen Lohn ausgeübte Tätigkeit,
+die ausserhalb des bestehenden Arbeitsverhältnisses mit dem Kanton stattfindet, unabhängig von deren Umfang. Der Nebenerwerb kann wirtschaftlicher, politischer oder ideeller Natur sein. *
 2
 Nebenerwerbstätigkeiten von Mitarbeiterinnen und Mitarbeitern, welche
 mit einem Beschäftigungsumfang von unter 50 % angestellt sind, gelten als
@@ -419,8 +422,8 @@ Meldepflicht
 1
 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, den Eintritt und die
 Änderung sämtlicher Tatsachen, die auf die Berechnung und Ausrichtung
-des Gehaltes sowie der Zulagen, Entschädigungen und Vergütungen aller
-Art Einfluss haben, unaufgefordert dem Personalamt zu melden.
+des Lohns sowie der Zulagen, Entschädigungen und Vergütungen aller Art
+Einfluss haben, unaufgefordert dem Personalamt zu melden. *
 
 10
 
@@ -442,11 +445,11 @@ Werden von Mitarbeiterinnen und Mitarbeitern in Erfüllung ihrer dienstlichen Ob
 Meldung von Missständen
 1
 Mitarbeiterinnen und Mitarbeiter können Missstände im Sinne von § 28 bis
-Personalgesetz1) der Ombudsstelle des Kantons Zug melden.
+Personalgesetz14) der Ombudsstelle des Kantons Zug melden.
 2
 Soweit diese Verordnung keine abweichenden Regelungen enthält, sind
 für das Verfahren zur Meldung von Missständen die Bestimmungen über
-das Verfahren im Gesetz über die Ombudsstelle2) sinngemäss anwendbar.
+das Verfahren im Gesetz über die Ombudsstelle15) sinngemäss anwendbar.
 § 17b *
 Aufgaben der Meldestelle
 1
@@ -456,8 +459,8 @@ Die Ombudsstelle klärt die meldenden Mitarbeiterinnen und Mitarbeiter
 Erachtet die Ombudsstelle die Anordnung einer Massnahme als geboten,
 so informiert sie die unmittelbar vorgesetzte oder eine andere übergeordnete
 Stelle der vom Missstand betroffenen Verwaltungs-, Gerichts- oder kantonalen Schulabteilung bzw. das zuständige Organ der vom Missstand betroffenen Anstalt über die Meldung.
-1)
-2)
+14)
+15)
 
 BGS 154.21
 BGS 156.1
@@ -479,21 +482,34 @@ beabsichtigte als auch über umgesetzte Massnahmen.
 § 17d *
 Geschenkannahmeverbot
 1
-Als Geschenke und Vorteile gelten geldwerte Zuwendungen wie Sachund Geldleistungen, Einladungen zum Essen oder zu Veranstaltungen, Vergütungen oder Rabatte usw.
+Als Geschenke und Vorteile gelten geldwerte Zuwendungen wie Sachleistungen, Einladungen zum Essen oder zu Veranstaltungen, Vergütungen oder
+Rabatte usw. *
+1a
+Die Annahme von Bargeld ist grundsätzlich untersagt. Ausgenommen
+hiervon sind Bargeldbeträge bis zu 50 Franken, die eine erbrachte Dienstleistung honorieren, sofern sie einer Gemeinschaftskasse zugeführt werden,
+von welcher ein grösserer Personenkreis profitiert. Auch die Annahme solcher Geldgeschenke steht unter dem Vorbehalt von Abs. 2 Bst. b. *
 2
 Ein Geschenk oder Vorteil von geringem Wert liegt vor und darf angenommen werden, wenn:
-a) der Wert des Geschenks oder Vorteils nicht mehr als 150 Franken beträgt, wobei mehrere Geschenke von der gleichen Geberin bzw. dem
-gleichen Geber innerhalb eines Jahres zur Bestimmung des Werts zusammenzuzählen sind; und
-b) das Geschenk oder der Vorteil nicht geeignet ist, einen Beschaffungsoder Entscheid-Prozess zu beeinflussen; und
-c) das Geschenk oder der Vorteil eine erbrachte Dienstleistung honoriert
-oder Ausdruck einer allgemeinen Wertschätzung des Kantons oder
-seiner Vertreterin bzw. seines Vertreters ist.
+a) * der Wert des Sachgeschenks oder Vorteils nicht mehr als 100 Franken
+beträgt, wobei mehrere Geschenke von der gleichen Geberin bzw.
+dem gleichen Geber innerhalb eines Jahres zur Bestimmung des Werts
+zusammenzuzählen sind; und
+b) * das Geschenk oder der Vorteil weder geeignet ist, einen Beschaffungs- oder Entscheid-Prozess zu beeinflussen noch den Anschein der
+Käuflichkeit oder Befangenheit des Beschenkten zu erwecken.
+c) * …
 3
-Bestehen Zweifel, ob ein Geschenk von geringem Wert vorliegt, entscheidet die vorgesetzte Stelle über die Zulässigkeit der Annahme.
+Bestehen Zweifel, ob ein Geschenk oder eine Vorteilsannahme von geringem Wert vorliegt, entscheidet die vorgesetzte Stelle über die Zulässigkeit
+der Annahme. *
 4
 Die Direktionen bzw. das Ober- oder Verwaltungsgericht können das Geschenkannahmeverbot für einzelne Ämter oder Abteilungen weiter
 einschränken.
+5
+Vom Geschenkannahmeverbot nicht erfasst werden unabhängig von ihrem
+Wert die über das Portal iZug veröffentlichten standardisierten Vergünstigungen für Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung. *
 
+12
+
+154.211
 4.2. Lohn und lohnähnliche Vergütungen
 § 18
 Auszahlung
@@ -501,28 +517,23 @@ Auszahlung
 Die Auszahlung von Löhnen und lohnähnlichen Entschädigungen erfolgt
 auf Bank- oder Postcheckkonti. Barauszahlung ist nur ausnahmsweise beim
 Vorliegen besonderer Umstände zulässig.
-
-12
-
-154.211
 § 19
 Dienstaltersgeschenk
 1
-Bei Beendigung des Arbeitsverhältnisses zwischen dem 30. und dem 35.
-Dienstjahr wird das zweite Dienstaltersgeschenk anteilsmässig zu je einem
-Fünftel pro vollendetes oder mindestens zur Hälfte erfülltes Dienstjahr ausgerichtet.
+Wird das Dienstaltersgeschenk in Form von Urlaub bezogen, so entspricht
+ein Viertel eines Monatslohns 5 Arbeitstagen und die Hälfte eines Monatslohns 10 Arbeitstagen. *
 2
-Wird die Hälfte des Dienstaltersgeschenks als Urlaub bezogen, so beträgt
-dieser 11 Arbeitstage. Massgebend für die Anrechnung der Stundenzahl dieser 11 Arbeitstage ist der Durchschnitt aus der Anzahl der täglichen Sollstunden während der letzten fünf Dienstjahre einschliesslich des Monats des
-Dienstjubiläums. Der Urlaub ist in der Regel spätestens im auf die Entstehung des Anspruchs folgenden Kalenderjahr zu beziehen. Beim Vorliegen
-besonderer Gründe kann die zuständige Direktion Ausnahmen bewilligen. *
+Massgebend für die Anrechnung der Stundenzahl dieser Urlaubstage ist
+der Durchschnitt aus der Anzahl der täglichen Sollstunden während der letzten zwei Dienstjahre einschliesslich des Monats des Dienstjubiläums. Der
+Urlaub ist in der Regel spätestens im auf die Entstehung des Anspruchs folgenden Kalenderjahr zu beziehen. Beim Vorliegen besonderer Gründe kann
+die zuständige Direktion Ausnahmen bewilligen. *
 § 20
 Entgelt für ausserordentliche Inanspruchnahme
 1
 Mitarbeiterinnen und Mitarbeiter, die funktionsgemäss mit einer gewissen
 Regelmässigkeit während der arbeitsfreien Zeit eingesetzt werden oder deren Dienst mit besonderen Belastungen verbunden ist, haben, sofern diese
-Beanspruchung nicht mit dem Gehalt abgegolten ist, Anspruch auf besondere Entschädigungen und Zulagen (z. B. Belastungs-, Pikett-, Nacht- und
-Sonntagsdienst-, Schichtdienstzulagen). *
+Beanspruchung nicht mit dem Lohn abgegolten ist, Anspruch auf besondere
+Entschädigungen und Zulagen (z. B. Belastungs-, Pikett-, Nacht- und Sonntagsdienst-, Schichtdienstzulagen). *
 2
 Der Regierungsrat regelt das Nähere.
 § 21 *
@@ -537,6 +548,9 @@ Abs. 2, fallen in die Staatskasse. *
 2
 Vorbehalten bleiben anderslautende gesetzliche Vorschriften oder Verfügungen der Direktionen, z. B. für den Fall, dass die Leistungen ausnahmsweise ausserhalb der Arbeitszeiten erbracht werden. Diese bedürfen der Zustimmung der Finanzdirektion. *
 
+13
+
+154.211
 4.3. Spesenersatz
 § 23 *
 
@@ -545,9 +559,7 @@ Vorbehalten bleiben anderslautende gesetzliche Vorschriften oder Verfügungen de
 § 24 *
 
 …
-13
 
-154.211
 § 25 *
 
 …
@@ -560,22 +572,9 @@ Vorbehalten bleiben anderslautende gesetzliche Vorschriften oder Verfügungen de
 
 …
 
-§ 28
-Fort- und Weiterbildungskosten
-1
-Soweit die Mitarbeiterinnen und Mitarbeiter zur beruflichen Fort- und
-Weiterbildung bzw. zur Aus- und Zusatzbildung durch Teilnahme an bestimmten Veranstaltungen (Kurse, Seminare, Tagungen zur Fachausbildung, Führungsschulung oder zum Erfahrungsaustausch) verpflichtet werden, trägt der Kanton die Kosten. *
-2
-An die Kosten der freiwilligen Fort- und Weiterbildung bzw. Zusatzbildung kann ein Beitrag bewilligt werden, sofern die Fort- und Weiterbildung
-bzw. Zusatzbildung im Interesse des Kantons liegt. Die Beitragsleistung
-kann für den Fall, dass das Arbeitsverhältnis innerhalb einer bestimmten
-Frist nach Beendigung der Weiterbildung seitens der Mitarbeiterin oder des
-Mitarbeiters gekündigt wird, unter dem Vorbehalt der Rückerstattung bewilligt werden. *
-3
-…*
-4
-Die Voraussetzungen und den Umfang der Kostenbeteiligung des Kantons
-sowie der Rückerstattungsverpflichtung der Mitarbeiterinnen und Mitarbeiter legt der Regierungsrat in einem separaten Reglement1) fest. *
+§ 28 *
+
+…
 
 4.4. Rechnungsstellung
 § 29
@@ -585,25 +584,26 @@ Besondere Entschädigungen wie Zulagen, sofern es sich nicht um feste
 und regelmässig ausbezahlte Entschädigungen handelt, ferner die Entschädigungen für Überstundenarbeit sowie die Spesenentschädigungen sind mit
 detaillierter Abrechnung in der Regel vierteljährlich, spätestens jedoch am
 15. Januar für das vorausgegangene Kalenderjahr geltend zu machen. *
-
-1)
-
-14
-
-Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals; BGS 154.215
-
-154.211
 § 29a *
 Rechtsschutz
 1
-Gewähren die Direktionen den Mitarbeiterinnen und Mitarbeitern Rechtsschutz nach § 56bis Personalgesetz2), so haben diese Anspruch auf:
+Gewähren die Direktionen den Mitarbeiterinnen und Mitarbeitern Rechtsschutz nach § 56bis Personalgesetz16), so haben diese Anspruch auf:
 a) Deckung bzw. Übernahme der Anwaltskosten für eine Rechtsvertreterin oder einen Rechtsvertreter nach freier Wahl bis zu einem Stundenansatz von maximal 300 Franken.
 b) Ersatz der ihrer Rechtsvertreterin oder ihrem Rechtsvertreter entstandenen Barauslagen (bezahlte Gerichtskosten, Reisespesen, Porto und
 Telefonauslagen, Fotokopien etc.). Der Ersatz notwendiger Auslagen
 kann von der Rechtsvertreterin oder dem Rechtsvertreter pauschal mit
 3 % des Honorars, höchstens 1000 Franken, berechnet werden.
 c) Übernahme der ihnen auferlegten Gerichts- und Parteikosten;
-d) Übernahme der ihnen auferlegten Prozessentschädigung an die Gegenpartei;
+16)
+
+14
+
+BGS 154.21
+
+154.211
+d)
+
+Übernahme der ihnen auferlegten Prozessentschädigung an die Gegenpartei;
 e) Übernahme der Kosten für das Inkasso der ihnen aus dem Rechtsfall
 zustehenden Forderungen;
 f)
@@ -618,6 +618,10 @@ Ergibt das Verfahren, dass die Mitarbeiterin bzw. der Mitarbeiter die
 Amtspflichten vorsätzlich verletzt hat, so hat sie bzw. er die übernommenen
 Kosten vollumfänglich zurückzuerstatten. Hat sie bzw. er grobfahrlässig gehandelt, so hat sie bzw. er die übernommenen Kosten in einem dem Grad
 des Verschuldens entsprechenden Verhältnis zurückzuerstatten.
+3
+Ausnahmsweise kann die Übernahme eines höheren als des in Absatz 1
+Bst. a, b, g und h genannten Stundenansatzes bzw. Auslagenersatzes bewilligt werden, wenn sich dies zu Wahrung der Rechte der Mitarbeiterin oder
+des Mitarbeiters als notwendig erweist. *
 
 4.5. Ferien und Urlaub
 § 30 *
@@ -632,13 +636,6 @@ des Verschuldens entsprechenden Verhältnis zurückzuerstatten.
 
 …
 
-2)
-
-BGS 154.21
-
-15
-
-154.211
 § 33 *
 
 …
@@ -651,7 +648,9 @@ BGS 154.21
 § 35 *
 
 …
+15
 
+154.211
 § 36 *
 
 …
@@ -670,10 +669,10 @@ Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden
 Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung zum
-Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 19671).
+Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 196717).
 § 40
 
-2)
+18)
 
 § 41 *
 
@@ -683,8 +682,8 @@ Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten 
 
 …
 
-1)
-2)
+17)
+18)
 
 16
 
@@ -1305,26 +1304,132 @@ GS 2022/038
 154.211
 Beschluss
 21.06.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
 
 20
 
 Inkrafttreten
 02.07.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 § 13a Abs. 3
+Erlasstitel
+§ 3a Abs. 2, a)
+§ 3a Abs. 2, b)
+§ 3a Abs. 2, e)
+§ 3b Abs. 1, f)
+§ 10b Abs. 3
+§ 13 Abs. 1
+§ 14b Abs. 1
+§ 16 Abs. 1
+§ 17d Abs. 1
+§ 17d Abs. 1a
+§ 17d Abs. 2, a)
+§ 17d Abs. 2, b)
+§ 17d Abs. 2, c)
+§ 17d Abs. 3
+§ 17d Abs. 5
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 20 Abs. 1
+§ 28
+§ 29a Abs. 3
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 2022/038
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
 
 154.211
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 1
 § 1 Abs. 1, a)
 § 1 Abs. 1, b)
@@ -1348,21 +1453,21 @@ Erlass
 § 3a Abs. 1
 § 3a Abs. 2
 § 3a Abs. 2, a)
+§ 3a Abs. 2, a)
+§ 3a Abs. 2, b)
 § 3a Abs. 2, b)
 § 3a Abs. 2, c)
 § 3a Abs. 2, d)
+§ 3a Abs. 2, e)
 § 3a Abs. 2, e)
 § 3a Abs. 2a
 § 3a Abs. 3
 § 3a Abs. 4
 § 3a Abs. 4
-§ 3b
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 2, a)
 
 Beschluss
 12.12.1994
+22.11.2022
 07.07.2015
 07.07.2015
 07.07.2015
@@ -1386,21 +1491,21 @@ Beschluss
 07.07.2015
 07.07.2015
 07.07.2015
+22.11.2022
+07.07.2015
+22.11.2022
 07.07.2015
 07.07.2015
 07.07.2015
-07.07.2015
+22.11.2022
 07.07.2015
 06.01.2004
 06.01.2004
-07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
 07.07.2015
 
 Inkrafttreten
 01.01.1995
+01.01.2024
 18.07.2015
 18.07.2015
 18.07.2015
@@ -1424,21 +1529,21 @@ Inkrafttreten
 18.07.2015
 18.07.2015
 18.07.2015
+01.01.2024
+18.07.2015
+01.01.2024
 18.07.2015
 18.07.2015
 18.07.2015
-18.07.2015
+01.01.2024
 18.07.2015
 01.01.2004
 01.01.2004
-18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
 18.07.2015
 
 Änderung
 Erstfassung
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1462,21 +1567,21 @@ totalrevidiert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
-eingefügt
+geändert
 
 GS Fundstelle
 GS 24, 591
+GS 2023/082
 GS 2015/033
 GS 2015/033
 GS 2015/033
@@ -1500,23 +1605,27 @@ GS 26, 471
 GS 2015/033
 GS 2015/033
 GS 2015/033
+GS 2023/082
+GS 2015/033
+GS 2023/082
 GS 2015/033
 GS 2015/033
 GS 2015/033
-GS 2015/033
+GS 2023/082
 GS 2015/033
 GS 28, 7
 GS 28, 7
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
 GS 2015/033
 
 21
 
 154.211
 Element
+§ 3b
+§ 3b Abs. 1, f)
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 2, a)
 § 4 Abs. 2, b)
 § 4 Abs. 2, c)
 §5
@@ -1536,9 +1645,11 @@ Element
 § 10 Abs. 3
 § 10a
 § 10b
+§ 10b Abs. 3
 § 11 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 3
+§ 13 Abs. 1
 § 13 Abs. 1
 § 13a
 § 13a
@@ -1549,18 +1660,16 @@ Element
 § 14
 § 14a
 § 14b
-§ 15
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 15 Abs. 4
-§ 15 Abs. 5
-§ 15 Abs. 6
-§ 16 Abs. 2
 
 22
 
 Beschluss
 07.07.2015
+22.11.2022
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
 07.07.2015
 07.07.2015
 07.07.2015
@@ -1579,10 +1688,12 @@ Beschluss
 03.06.2008
 07.07.2015
 07.07.2015
+22.11.2022
 07.07.2015
 07.07.2015
 14.12.2010
 07.07.2015
+22.11.2022
 07.07.2015
 21.06.2022
 21.06.2022
@@ -1592,16 +1703,14 @@ Beschluss
 04.10.2011
 07.07.2015
 07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
 
 Inkrafttreten
 18.07.2015
+01.01.2024
+18.07.2015
+18.07.2015
+18.07.2015
+18.07.2015
 18.07.2015
 18.07.2015
 18.07.2015
@@ -1620,10 +1729,12 @@ Inkrafttreten
 01.01.2009
 18.07.2015
 18.07.2015
+01.01.2024
 18.07.2015
 18.07.2015
 01.01.2011
 18.07.2015
+01.01.2024
 18.07.2015
 02.07.2022
 02.07.2022
@@ -1633,16 +1744,14 @@ Inkrafttreten
 01.01.2012
 18.07.2015
 18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
 
 Änderung
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -1665,25 +1774,25 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
 eingefügt
 geändert
 geändert
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
 aufgehoben
 eingefügt
 eingefügt
 
 GS Fundstelle
 GS 2015/033
+GS 2023/082
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2015/033
 GS 2015/033
 GS 2015/033
 GS 2015/033
@@ -1702,10 +1811,12 @@ GS 29, 947
 GS 29, 947
 GS 2015/033
 GS 2015/033
+GS 2023/082
 GS 2015/033
 GS 2015/033
 GS 30, 801
 GS 2015/033
+GS 2023/082
 GS 2015/033
 GS 2022/038
 GS 2022/038
@@ -1715,16 +1826,18 @@ GS 2022/038
 GS 31, 301
 GS 2015/033
 GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
 
 154.211
 Element
+§ 14b Abs. 1
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 4
+§ 15 Abs. 5
+§ 15 Abs. 6
+§ 16 Abs. 1
+§ 16 Abs. 2
 § 16 Abs. 3
 § 17 Abs. 1
 Titel 4.1a.
@@ -1732,7 +1845,17 @@ Titel 4.1a.
 § 17b
 § 17c
 § 17d
+§ 17d Abs. 1
+§ 17d Abs. 1a
+§ 17d Abs. 2, a)
+§ 17d Abs. 2, b)
+§ 17d Abs. 2, c)
+§ 17d Abs. 3
+§ 17d Abs. 5
+§ 19 Abs. 1
 § 19 Abs. 2
+§ 19 Abs. 2
+§ 20 Abs. 1
 § 20 Abs. 1
 § 21
 § 21
@@ -1743,12 +1866,183 @@ Titel 4.1a.
 § 25
 § 26
 § 27
+§ 28
 § 28 Abs. 1
+
+Beschluss
+22.11.2022
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+22.11.2022
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+07.07.2015
+22.11.2022
+07.07.2015
+22.11.2022
+26.11.1996
+04.10.2011
+07.07.2015
+07.07.2015
+10.08.2010
+10.08.2010
+10.08.2010
+10.08.2010
+10.08.2010
+22.11.2022
+07.07.2015
+
+Inkrafttreten
+01.01.2024
+18.07.2015
+18.07.2015
+18.07.2015
+18.07.2015
+18.07.2015
+18.07.2015
+01.01.2024
+18.07.2015
+18.07.2015
+18.07.2015
+18.07.2015
+18.07.2015
+18.07.2015
+18.07.2015
+18.07.2015
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+18.07.2015
+01.01.2024
+18.07.2015
+01.01.2024
+01.01.1997
+01.01.2012
+18.07.2015
+18.07.2015
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2024
+18.07.2015
+
+Änderung
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 2023/082
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2023/082
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2015/033
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2023/082
+GS 2015/033
+GS 2023/082
+GS 2015/033
+GS 2023/082
+GS 25, 429
+GS 31, 301
+GS 2015/033
+GS 2015/033
+GS 30, 561
+GS 30, 561
+GS 30, 561
+GS 30, 561
+GS 30, 561
+GS 2023/082
+GS 2015/033
+
+23
+
+154.211
+Element
 § 28 Abs. 2
 § 28 Abs. 3
 § 28 Abs. 4
 § 29 Abs. 1
 § 29a
+§ 29a Abs. 3
 § 30
 § 31
 § 32
@@ -1764,32 +2058,17 @@ Titel 4.1a.
 § 36
 § 37
 § 41
+§ 42
+
+24
 
 Beschluss
 07.07.2015
 07.07.2015
 07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
-26.11.1996
-04.10.2011
-07.07.2015
-07.07.2015
-10.08.2010
-10.08.2010
-10.08.2010
-10.08.2010
 10.08.2010
 07.07.2015
-07.07.2015
-07.07.2015
-07.07.2015
-10.08.2010
-07.07.2015
+22.11.2022
 04.10.2011
 04.10.2011
 25.08.2015
@@ -1805,32 +2084,15 @@ Beschluss
 04.10.2011
 04.10.2011
 07.07.2015
+07.07.2015
 
 Inkrafttreten
 18.07.2015
 18.07.2015
 18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
-01.01.1997
-01.01.2012
-18.07.2015
-18.07.2015
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 18.07.2015
-18.07.2015
-18.07.2015
-18.07.2015
-01.01.2011
-18.07.2015
+01.01.2024
 01.01.2012
 01.01.2012
 01.01.2016
@@ -1846,31 +2108,14 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 18.07.2015
+18.07.2015
 
 Änderung
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 geändert
 aufgehoben
 eingefügt
 geändert
+eingefügt
 eingefügt
 aufgehoben
 aufgehoben
@@ -1883,6 +2128,7 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1892,27 +2138,9 @@ GS Fundstelle
 GS 2015/033
 GS 2015/033
 GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 25, 429
-GS 31, 301
-GS 2015/033
-GS 2015/033
-GS 30, 561
-GS 30, 561
-GS 30, 561
-GS 30, 561
 GS 30, 561
 GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 2015/033
-GS 30, 561
-GS 2015/033
+GS 2023/082
 GS 31, 301
 GS 31, 301
 GS 2015/055
@@ -1928,23 +2156,4 @@ GS 29, 947
 GS 31, 301
 GS 31, 301
 GS 2015/033
-
-23
-
-154.211
-Element
-§ 42
-
-24
-
-Beschluss
-07.07.2015
-
-Inkrafttreten
-18.07.2015
-
-Änderung
-aufgehoben
-
-GS Fundstelle
 GS 2015/033
