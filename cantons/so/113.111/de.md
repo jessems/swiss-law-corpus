@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.111"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/4859/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/5312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15334"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die politischen Rechte
 
 (GpR)
 
-Vom 22.09.1996 (Stand 01.09.2019)
+Vom 22.09.1996 (Stand 01.01.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -63,10 +63,10 @@ beschliesst:
 
 <sup>1</sup> Stimmberechtigt sind Stimmfähige, die tatsächlich am Orte wohnen und nicht anderswo im Stimmregister eingetragen sind:[^3]\*
 
-- a)\* in der Einwohnergemeinde: Schweizer und Schweizerinnen, die ihre Schriften hinterlegt haben;
-- b) in der Bürgergemeinde: Ortsbürger und Ortsbürgerinnen, die sich angemeldet haben;
+- a)\* in der Einwohnergemeinde: Schweizer und Schweizerinnen, die zur Niederlassung angemeldet sind;
+- b)\* in der Bürgergemeinde: Ortsbürger und Ortsbürgerinnen, die zur Niederlassung angemeldet sind;
 - c)\* in der Kirchgemeinde: die unter Buchstabe a) aufgeführten Einwohner und Einwohnerinnen des Kirchgemeindegebietes, die der betreffenden Konfession angehören sowie die niedergelassenen Ausländer und Ausländerinnen, denen die Kirchgemeinde das Stimmrecht gewährt hat;
-- d) in kantonalen Angelegenheiten: Schweizer und Schweizerinnen, welche in einer solothurnischen Einwohnergemeinde ihre Schriften hinterlegt haben.
+- d)\* in kantonalen Angelegenheiten: Schweizer und Schweizerinnen, welche in einer solothurnischen Einwohnergemeinde zur Niederlassung angemeldet sind.
 
 <sup>2</sup> Das Stimmrechtsdomizil in eidgenössischen, in kantonalen und in regionalen Angelegenheiten befindet sich in der Einwohnergemeinde, in welcher der oder die Stimmfähige stimmberechtigt ist (politischer Wohnsitz).
 
@@ -102,7 +102,7 @@ beschliesst:
 
 <sup>1</sup> Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung von Amtes wegen zu prüfen.
 
-<sup>2</sup> Personen mit unklaren Wohnverhältnissen haben nachzuweisen, dass sie nicht an einem anderen Ort, wo der Heimatschein oder ein Heimatausweis deponiert ist, im Stimmregister eingetragen sind.
+<sup>2</sup> Personen mit unklaren Wohnverhältnissen haben nachzuweisen, dass sie nicht an einem anderen Ort, wo sie zur Niederlassung oder zum Aufenthalt angemeldet sind, im Stimmregister eingetragen sind.\*
 
 <sup>3</sup> Bestehen beim Wahlbüro begründete Zweifel oder werden Tatsachen geltend gemacht, die den Ausschluss von der Stimmberechtigung bewirken könnten, verlangt es schriftliche Beweise.
 
@@ -1582,6 +1582,10 @@ GS 93, 1060
 | 08.05.2019 | 01.09.2019 | § 126 Abs. 4 | eingefügt | GS 2019, 18 |
 | 08.05.2019 | 01.09.2019 | § 127 | Sachüberschrift geändert | GS 2019, 18 |
 | 08.05.2019 | 01.09.2019 | § 127<sup>bis</sup> | eingefügt | GS 2019, 18 |
+| 07.09.2022 | 01.01.2024 | § 5 Abs. 1, a) | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 5 Abs. 1, b) | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 5 Abs. 1, d) | geändert | GS 2022, 35 |
+| 07.09.2022 | 01.01.2024 | § 10 Abs. 2 | geändert | GS 2022, 35 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1591,8 +1595,12 @@ GS 93, 1060
 | § 4 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 5 Abs. 1 | 26.01.2005 | 01.06.2005 | geändert | - |
 | § 5 Abs. 1, a) | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 5 Abs. 1, a) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
+| § 5 Abs. 1, b) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 5 Abs. 1, c) | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 5 Abs. 1, d) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 9 Abs. 2 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 10 Abs. 2 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 35 |
 | § 23<sup>bis</sup> | 06.12.2006 | 01.05.2007 | eingefügt | - |
 | § 23<sup>bis</sup> Abs. 5 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 28 | 28.01.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 2 |
