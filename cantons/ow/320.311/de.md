@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "320.311"
 title: "Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten"
 lang: "de"
-version: "2020-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/320.311/versions/1856/show_as_json"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/320.311/versions/1901/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13114"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung<br>über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten
 
-vom 12.10.2010 (Stand 01.01.2020)
+vom 12.10.2010 (Stand 01.01.2024)
 
 Die Kantone Obwalden, Nidwalden und Uri
 
@@ -85,7 +85,7 @@ vereinbaren:
 <sup>1</sup> Ein Anteil von 40 Prozent der jährlichen Kosten gemäss Art. 9 dieser Vereinbarung wird als Grundbeitrag, der in jedem Fall zu entrichten ist, wie folgt aufgeteilt:
 
 - 1. \* Kanton Nidwalden
-- 2. Kanton Obwalden
+- 2. \* Kanton Obwalden
 - 3. \* Kanton Uri
 
 <sup>2</sup> Dieser Kostenteiler beruht auf der durchschnittlichen Beanspruchung der Jahre 2005 bis 2009. Er wird jeweils nach drei Jahren, erstmals wieder auf 1. Januar 2014, aufgrund der durchschnittlichen Beanspruchung der letzten fünf Jahre überprüft und durch die Vertragsparteien neu festgelegt.
@@ -112,6 +112,15 @@ vereinbaren:
 
 <sup>2</sup> Sie kann unter Beobachtung einer Kündigungsfrist von sechs Monaten auf das Ende eines Kalenderjahres gekündigt werden.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2010, 60
+
+Kostenteiler von Art. 11 Abs. 1 vom Regierungsrat gestützt auf Art. 11 Abs. 2 angepasst am:
+
+- 7. April 2020, rückwirkend auf den 1. Januar 2020 (OGS 2020, 11)
+- 2. Juli 2024, rückwirkend auf den 1. Januar 2024 (OGS 2024, 30)
+
 OGS 2010, 60
 
 # Änderungstabelle - Nach Beschluss
@@ -121,6 +130,8 @@ OGS 2010, 60
 | 12.10.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 60 |
 | 07.04.2020 | 01.01.2020 | Art. 11 Abs. 1, 1. | geändert | OGS 2020, 11 |
 | 07.04.2020 | 01.01.2020 | Art. 11 Abs. 1, 3. | geändert | OGS 2020, 11 |
+| 02.07.2024 | 01.01.2024 | Art. 11 Abs. 1, 1. | geändert | OGS 2024, 30 |
+| 02.07.2024 | 01.01.2024 | Art. 11 Abs. 1, 2. | geändert | OGS 2024, 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -128,6 +139,8 @@ OGS 2010, 60
 |---|---|---|---|---|
 | Erlass | 12.10.2010 | 01.01.2011 | Erstfassung | OGS 2010, 60 |
 | Art. 11 Abs. 1, 1. | 07.04.2020 | 01.01.2020 | geändert | OGS 2020, 11 |
+| Art. 11 Abs. 1, 1. | 02.07.2024 | 01.01.2024 | geändert | OGS 2024, 30 |
+| Art. 11 Abs. 1, 2. | 02.07.2024 | 01.01.2024 | geändert | OGS 2024, 30 |
 | Art. 11 Abs. 1, 3. | 07.04.2020 | 01.01.2020 | geändert | OGS 2020, 11 |
 
 [^1]: OGS 1997, 2
